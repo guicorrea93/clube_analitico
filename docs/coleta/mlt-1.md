@@ -933,6 +933,7 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 ## O que não deu para coletar
 
 - **Datas de 1909/10 a 1991/92 e de 1993/94 a 1995/96:** nenhuma fonte tem a data jogo a jogo (só algumas fichas de desempate da Wikipédia); esses jogos ficam só com o placar da matriz. Em 1996/97 e 1997/98 a RSSSF dá os dias da rodada ("[Aug 24,25,26]"), e só 31 e 21 jogos têm a data; em 1992/93 a RSSSF tem as datas, mas sem o mando (86 dos 90 jogos casados pelo par e pelo placar).
+- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** 198 jogos de 1996/97 e 1997/98 com só os dias da rodada na RSSSF ("Round 1 [Aug 24,25,26]", "Round 2 [Sep 5-7]", "Round 6 [Oct 15, Nov 8, Dec 3]"): 198 sem data, com "data entre ... (a página dá só o intervalo)" na observação (do 1º ao último dia do colchete), e 0 com a data exata de outra fonte (0 fora do intervalo); nessas temporadas não há o ogol nem as fichas da Wikipédia.
 - **Rodadas antes de 1995/96:** não há (1993/94: a matriz da RSSSF, sem rodada).
 - **2010/11, 2011/12 e 2025/26:** a RSSSF só tem as tabelas; a data, a hora e a rodada são as do ogol, sem a 3ª fonte do placar.
 - **Autores dos gols:** só em 2004/05 (as rodadas da RSSSF); as fichas do ogol não foram baixadas.

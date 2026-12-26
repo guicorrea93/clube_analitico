@@ -12,8 +12,9 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - RSSSF: tabelas finais de 1895/96 a 2007/08 (belghist.html; de 1898/99 a 1903/04, grupos e torneio final), lista de campeões e de artilheiros (desde 1945/46);
 - engsoccerdata e football-data: conferência de placar de 1995/96 em diante; hora e estatísticas do football-data;
 - ESPN (liga `bel.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+- transfermarkt (calendário de 1988/89 a 2005/06, 2010/11 e 2015/16): só para conferir a hora do ogol (PE-55); em `data/coleta/bel-1/transfermarkt/`.
 
-**Hora:** a hora local de Bruxelas (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora em parte das temporadas.
+**Hora:** a hora local de Bruxelas (PE-T1): a da ESPN (em UTC) e a do football-data (no horário de Londres), convertidas; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). A hora do ogol (no horário de Brasília, convertida) só entra onde faltam as duas, nas temporadas em que ela bate com outra fonte em 95% ou mais dos jogos conferidos (PE-55, seção abaixo): onde dá para conferir, ela erra 1 hora em parte das temporadas. Para conferir as temporadas sem a ESPN e o football-data, o calendário do transfermarkt (1988/89 a 2005/06, 2010/11 e 2015/16).
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Nos play-offs (2009/10+), a classificação final é a do play-off do título, depois os outros clubes pela fase regular e o play-off de rebaixamento; os pontos são os oficiais (a metade da fase regular, arredondada para cima, mais os do play-off) e a diferença para a soma de todos os jogos fica em `ajuste_pontos`. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
@@ -144,6 +145,41 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 | 2023/24 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 16 | 313 | 884 | 877 | 4 / 0 | Club Brugge | — |
 | 2024/25 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 16 | 313 | 863 | 849 | 4 / 0 | Union Saint-Gilloise | — |
 | 2025/26 | ogol + football-data + ESPN + Wikipédia | 16 | 313 | 837 | 835 | 4 / 0 | Club Brugge | — |
+
+## Hora do ogol onde faltava (PE-55)
+
+Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
+
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
+|---|---|---|---|---|---|---|---|
+| 1988/89 | 306 | 305 | 303 | 99,3% | transfermarkt | 304 | 2 |
+| 1989/90 | 306 | 306 | 306 | 100,0% | transfermarkt | 306 | 0 |
+| 1994/95 | 306 | 306 | 0 | 0,0% | transfermarkt | 0 | — |
+| 1997/98 | 306 | 296 | 290 | 98,0% | transfermarkt | 300 | 6 |
+| 1998/99 | 306 | 302 | 299 | 99,0% | transfermarkt | 303 | 3 |
+| 2004/05 | 304 | 279 | 263 | 94,3% | transfermarkt | 0 | — |
+| 2005/06 | 306 | 301 | 289 | 96,0% | transfermarkt | 294 | 12 |
+| 2006/07 | 1 | 305 | 296 | 97,0% | ESPN/football-data | 1 | 0 |
+| 2007/08 | 1 | 289 | 258 | 89,3% | ESPN/football-data | 0 | — |
+| 2008/09 | 1 | 303 | 303 | 100,0% | ESPN/football-data | 1 | 0 |
+| 2009/10 | 66 | 202 | 201 | 99,5% | ESPN/football-data | 66 | 0 |
+| 2010/11 | 33 | 237 | 231 | 97,5% | ESPN/football-data | 33 | 0 |
+| 2011/12 | 61 | 239 | 234 | 97,9% | ESPN/football-data | 61 | 0 |
+| 2012/13 | 57 | 208 | 179 | 86,1% | ESPN/football-data | 0 | — |
+| 2013/14 | 75 | 224 | 217 | 96,9% | ESPN/football-data | 75 | 0 |
+| 2014/15 | 69 | 233 | 231 | 99,1% | ESPN/football-data | 69 | 0 |
+| 2015/16 | 59 | 239 | 188 | 78,7% | ESPN/football-data | 0 | — |
+| 2016/17 | 88 | 237 | 233 | 98,3% | ESPN/football-data | 88 | 0 |
+| 2017/18 | 91 | 240 | 239 | 99,6% | ESPN/football-data | 91 | 0 |
+| 2018/19 | 92 | 240 | 238 | 99,2% | ESPN/football-data | 92 | 0 |
+| 2020/21 | 24 | 306 | 306 | 100,0% | ESPN/football-data | 24 | 0 |
+| 2021/22 | 24 | 306 | 304 | 99,3% | ESPN/football-data | 24 | 0 |
+| 2022/23 | 24 | 306 | 306 | 100,0% | ESPN/football-data | 24 | 0 |
+| 2023/24 | 1 | 312 | 310 | 99,4% | ESPN/football-data | 1 | 0 |
+| 2024/25 | 1 | 312 | 310 | 99,4% | ESPN/football-data | 1 | 0 |
+| 2025/26 | 1 | 312 | 308 | 98,7% | ESPN/football-data | 1 | 0 |
+
+Total: 2159 jogos ganharam a hora do ogol; 750 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -803,11 +839,13 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 ### 1988/89
 
 - placar diferente na matriz da Wikipédia — Sint-Truiden x Kortrijk: ogol 3-0; Wikipédia 3-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 303 de 305 jogos conferidos (99,3%): entra a hora do ogol em 304; 2 ficam sem hora, porque o transfermarkt dá outra: Racing Mechelen x Sint-Truiden (1988-08-17: ogol 20:00, transfermarkt 18:30); Beerschot VAC x Antwerp (1988-09-02: ogol 20:00, transfermarkt 20:30)
 
 ### 1989/90
 
 - placar diferente na matriz da Wikipédia — Gent x KSK Beveren: ogol 2-0; Wikipédia 2-1
 - placar diferente na matriz da Wikipédia — KSV Waregem x Gent: ogol 0-3; Wikipédia 0-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 306 de 306 jogos conferidos (100,0%): entra a hora do ogol em 306
 
 ### 1990/91
 
@@ -831,6 +869,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 ### 1994/95
 
 - Eendracht Aalst x KV Mechelen (1995-03-19): placar corrigido para 1-1 (o ogol dá 0-0; a matriz da Wikipédia e as tabelas da RSSSF e da Wikipédia (gols de Aalst e Mechelen) dão 1-1)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 0 de 306 jogos conferidos (0,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1995/96
 
@@ -869,10 +908,12 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - placar diferente no football-data — Antwerp x Harelbeke (1998-02-28): ogol 0-2, football-data 1-3
 - placar diferente no football-data — KFC Lommel SK x Antwerp (1997-08-22): ogol 5-2, football-data 1-2
 - placar diferente no football-data — Harelbeke x Antwerp (1997-09-28): ogol 3-1, football-data 2-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 290 de 296 jogos conferidos (98,0%): entra a hora do ogol em 300; 6 ficam sem hora, porque o transfermarkt dá outra: Anderlecht x Westerlo (1997-12-06: ogol 15:00, transfermarkt 20:00); Charleroi x Antwerp (1997-12-06: ogol 15:00, transfermarkt 20:00); Gent x Genk (1997-12-06: ogol 15:00, transfermarkt 20:00); KFC Lommel SK x Sint-Truiden (1997-12-06: ogol 15:00, transfermarkt 20:00); Lokeren x KSK Beveren (1997-12-06: ogol 15:00, transfermarkt 20:00); Standard Liège x Lierse (1997-12-06: ogol 15:00, transfermarkt 20:00)
 
 ### 1998/99
 
 - Charleroi x Lierse (1998-09-23): DA no ogol; fica 5-0 pela matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 299 de 302 jogos conferidos (99,0%): entra a hora do ogol em 303; 3 ficam sem hora, porque o transfermarkt dá outra: Standard Liège x Germinal Beerschot (1998-10-24: ogol 21:00, transfermarkt 20:00); Eendracht Aalst x Gent (1999-01-24: ogol 20:00, transfermarkt 15:00); Genk x Anderlecht (1999-05-09: ogol 20:00, transfermarkt 15:00)
 
 ### 1999/00
 
@@ -916,6 +957,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 - Gent x Germinal Beerschot (2004-08-07): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Genk', 'Standard Liège'])
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 304 jogos; o ogol bate com a outra fonte (transfermarkt) em 263 de 279 jogos conferidos (94,3%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2005/06
 
@@ -926,15 +968,18 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - placar diferente na matriz da Wikipédia — Lokeren x KSK Beveren: ogol 1-2; Wikipédia 1-1; engsoccerdata 1-2; football-data 1-2
 - tabela publicada x jogos (Wikipédia) — Cercle Brugge tabela [34, 10, 8, 16, 38, 56, 38] jogos [34, 10, 7, 17, 38, 61, 37]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 289 de 301 jogos conferidos (96,0%): entra a hora do ogol em 294; 12 ficam sem hora, porque o transfermarkt dá outra: Standard Liège x Lierse (2005-08-06: ogol 20:00, transfermarkt 18:00); Charleroi x Germinal Beerschot (2005-08-07: ogol 20:00, transfermarkt 18:00); Genk x Charleroi (2005-08-14: ogol 20:00, transfermarkt 20:30); Anderlecht x Germinal Beerschot (2005-08-20: ogol 20:00, transfermarkt 18:00); Zulte Waregem x Sint-Truiden (2005-10-22: ogol 20:00, transfermarkt 20:15); Lokeren x Lierse (2005-11-09: ogol 20:30, transfermarkt 21:30); Genk x Club Brugge (2005-12-11: ogol 18:00, transfermarkt 19:00); RAA Louviéroise x Germinal Beerschot (2006-02-19: ogol 20:30, transfermarkt 21:30)...
 
 ### 2006/07
 
 - placar diferente no engsoccerdata — Roeselare x Charleroi (2007-02-17): ogol 1-3, engsoccerdata 1-2
 - placar diferente no football-data — Roeselare x Charleroi (2007-02-17): ogol 1-3, football-data 1-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 296 de 305 jogos conferidos (97,0%): entra a hora do ogol em 1
 
 ### 2007/08
 
 - FC Brussels x Genk (2007-12-08): DA no ogol; fica 0-5 pela matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 258 de 289 jogos conferidos (89,3%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2008/09
 
@@ -945,6 +990,7 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - placar diferente na ESPN — Gent x Anderlecht (2009-02-18): ogol 1-2, ESPN 0-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Standard Liège', 'Anderlecht'])
 - desempate pelo título fora da tabela: Standard e Anderlecht terminaram empatados em pontos e vitórias; o título foi decidido em dois jogos (Anderlecht 1-1 Standard e Standard 1-0 Anderlecht)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 303 de 303 jogos conferidos (100,0%): entra a hora do ogol em 1
 
 ### 2009/10
 
@@ -957,14 +1003,16 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - placar diferente na ESPN — KV Mechelen x Zulte Waregem (2010-03-21): ogol 2-1, ESPN 0-1
 - placar diferente na ESPN — Zulte Waregem x Kortrijk (2010-05-08): ogol 1-2, ESPN 0-5
 - Excelsior Mouscron saiu em dezembro de 2009 (falência); os jogos dele foram anulados (20 jogos na matriz da Wikipédia, fora do pacote); fica no fim, zerado
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 66 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 201 de 202 jogos conferidos (99,5%): entra a hora do ogol em 66
 
 ### 2010/11
 
 - placar diferente na ESPN — Charleroi x Cercle Brugge (2010-12-04): ogol 0-3, ESPN 0-5
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 33 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 231 de 237 jogos conferidos (97,5%): entra a hora do ogol em 33
 
 ### 2011/12
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 61 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 234 de 239 jogos conferidos (97,9%): entra a hora do ogol em 61
 
 ### 2012/13
 
@@ -975,14 +1023,17 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - tabela do Play-off do título (Wikipédia) x jogos — Genk tabela [10, 3, 3, 4, 11, 13, 40] jogos [10, 3, 3, 4, 11, 12, 40]
 - tabela do Play-off de rebaixamento (Wikipédia) x jogos — Cercle Brugge tabela [4, 3, 0, 1, 3, 2, 9] jogos [4, 3, 0, 1, 5, 3, 9]
 - tabela do Play-off de rebaixamento (Wikipédia) x jogos — Germinal Beerschot tabela [4, 1, 0, 3, 2, 3, 6] jogos [4, 1, 0, 3, 3, 5, 6]
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 57 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 179 de 208 jogos conferidos (86,1%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2013/14
 
 - placar diferente na ESPN — Genk x Charleroi (2013-12-26): ogol 0-3, ESPN 0-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 75 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 217 de 224 jogos conferidos (96,9%): entra a hora do ogol em 75
 
 ### 2014/15
 
 - placar diferente na ESPN — Lierse x Anderlecht (2014-09-13): ogol 2-2, ESPN 3-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 69 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 231 de 233 jogos conferidos (99,1%): entra a hora do ogol em 69
 - artilharia só na Wikipédia (a RSSSF não tem a temporada): Aleksandar Mitrović 20
 
 ### 2015/16
@@ -990,21 +1041,24 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - placar diferente na ESPN — Lokeren x Royal Excel Mouscron (2015-09-19): ogol 1-2, ESPN 0-1
 - placar diferente na ESPN — Genk x Royal Excel Mouscron (2015-10-23): ogol 0-4, ESPN 0-2
 - placar diferente na ESPN — Kortrijk x Anderlecht (2015-10-29): ogol 1-1, ESPN 0-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 59 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 188 de 239 jogos conferidos (78,7%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 - gols do artilheiro Jérémy Perbet: RSSSF 20, Wikipédia (lista) 22; ficam 22 — a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); o artigo en da temporada dá 22 no quadro (sport.be), como a lista en; a RSSSF dá 20, a contagem da fase regular
 
 ### 2016/17
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 88 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 233 de 237 jogos conferidos (98,3%): entra a hora do ogol em 88
 
 ### 2017/18
 
 - Lierse x Waasland-Beveren (2018-05-11): DA no ogol; fica 0-5 pela matriz da Wikipédia
 - Zulte Waregem x Lierse (2018-05-18): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - placar diferente na matriz da Wikipédia — KV Mechelen x Genk: ogol 3-2; Wikipédia 3-1; engsoccerdata 3-2; football-data 3-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 91 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 239 de 240 jogos conferidos (99,6%): entra a hora do ogol em 91
 
 ### 2018/19
 
 - Standard Liège x Anderlecht (2019-04-12): SUSP no ogol; fica 5-0 pela matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 92 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 238 de 240 jogos conferidos (99,2%): entra a hora do ogol em 92
 
 ### 2019/20
 
@@ -1017,11 +1071,14 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 ### 2020/21
 
 - placar diferente na matriz da Wikipédia — Oostende x Sint-Truiden: ogol 3-1; Wikipédia 1-3; engsoccerdata 3-1; football-data 3-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 24 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 306 de 306 jogos conferidos (100,0%): entra a hora do ogol em 24
 
 ### 2021/22
 
 - OH Leuven x KV Mechelen (2022-01-15): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - Union Saint-Gilloise x Beerschot (2022-04-10): DA no ogol; fica 5-0 pela matriz da Wikipédia
+- hora diferente na ESPN (20:00) e no football-data (18:30): Beerschot x Cercle Brugge (2021-07-27); fica 20:00 (o ogol dá a mesma)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 24 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 304 de 306 jogos conferidos (99,3%): entra a hora do ogol em 24
 - gols do artilheiro Deniz Undav: RSSSF 25, Wikipédia (lista) 26; ficam 26 — a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); a Pro League (Pro League Awards, 25/05/2022) dá 26, como a lista en; a RSSSF dá 25, a contagem da fase regular
 
 ### 2022/23
@@ -1029,19 +1086,28 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - Standard Liège x Anderlecht (2022-10-23): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - Charleroi x KV Mechelen (2022-11-12): AJ no ogol; fica 0-5 pela matriz da Wikipédia
 - placar diferente na matriz da Wikipédia — Genk x Seraing: ogol 4-0; Wikipédia 2-0; engsoccerdata 4-0; football-data 4-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 24 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 306 de 306 jogos conferidos (100,0%): entra a hora do ogol em 24
 - gols do artilheiro Hugo Cuypers: RSSSF 27, Wikipédia (lista) 24; ficam 27 — a contagem oficial da Pro League é a da temporada inteira, com os play-offs (D-17; artigo en da temporada 2021–22: "the official statistics were calculated after the play-offs"); o artigo en da temporada dá 27 pelo ranking "goalsoverall" da Pro League, como a RSSSF; a lista en dá 24, a contagem da fase regular
 
 ### 2023/24
 
 - Standard Liège x Westerlo (2024-05-10): DA no ogol; fica 0-5 pela matriz da Wikipédia
+- hora diferente na ESPN (14:00) e no football-data (13:30): Sint-Truiden x Genk (2024-01-28); fica 13:30 (o ogol dá a mesma)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 310 de 312 jogos conferidos (99,4%): entra a hora do ogol em 1
 
 ### 2024/25
 
 - Antwerp x Beerschot (2024-09-29): placar corrigido para 5-0 (o ogol dá 4-0; football-data, engsoccerdata, ESPN, matriz e tabela da Wikipédia dão 5-0)
+- hora diferente na ESPN (18:30) e no football-data (18:34): Beerschot x Westerlo (2025-03-16); fica 18:30 (o ogol dá a mesma)
+- hora diferente na ESPN (16:15) e no football-data (16:00): Club Brugge x Gent (2025-05-01); fica 16:00 (o ogol dá a mesma)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 310 de 312 jogos conferidos (99,4%): entra a hora do ogol em 1
 
 ### 2025/26
 
-- sem ocorrências
+- hora diferente na ESPN (21:00) e no football-data (20:45): Dender x Zulte Waregem (2025-11-07); fica 20:45 (o ogol dá a mesma)
+- hora diferente na ESPN (18:45) e no football-data (18:30): Anderlecht x RAAL La Louvière (2026-02-15); fica 18:30 (o ogol dá a mesma)
+- hora diferente na ESPN (19:30) e no football-data (19:15): Sint-Truiden x Zulte Waregem (2026-02-15); fica 19:15 (o ogol dá a mesma)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 308 de 312 jogos conferidos (98,7%): entra a hora do ogol em 1
 
 ## Identidade dos clubes
 

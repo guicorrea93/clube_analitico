@@ -8,6 +8,10 @@
 "hora": "17:00",
 "publico": 8494,
 "resto": "27 lipca, 17:00 (8494)",
+"id_mecz": "69799",
+"linhas": [
+"Mariusz Śrutwa 87 - Marek Szemoński 13, 89"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -20,6 +24,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "27 lipca, 18:00 (6000)",
+"id_mecz": "69800",
+"linhas": [
+"Ryszard Wieczorek 59 (k), 83, Piotr Sowisz 79 - Annor Aziz 72"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -32,6 +40,11 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "27 lipca, 18:00 (4500)",
+"id_mecz": "69801",
+"linhas": [
+"Janusz Świerad 72",
+"W 90. minucie Jarosław Giszka (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -44,6 +57,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "27 lipca, 17:00 (4000)",
+"id_mecz": "69802",
+"linhas": [
+"Rafał Oprzondek 57, Bogdan Prusek 59 - Rafał Kaczmarczyk 24"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -56,6 +73,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "27 lipca, 17:00 (5000)",
+"id_mecz": "69803",
+"linhas": [
+"Rafał Pawlak 23 (s), Dariusz Kasperek 63, Zbigniew Ilski 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -68,6 +89,7 @@
 "hora": "18:00",
 "publico": 4559,
 "resto": "27 lipca, 18:00 (4559)",
+"id_mecz": "69804",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -80,6 +102,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "28 lipca, 18:00 (1500)",
+"id_mecz": "69805",
+"linhas": [
+"Artur Wichniarek 54, Adam Majewski 72 - Mariusz Krzywda 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -92,6 +118,10 @@
 "hora": "11:00",
 "publico": 2000,
 "resto": "28 lipca, 11:00 (2000)",
+"id_mecz": "69806",
+"linhas": [
+"Sławomir Wojciechowski 50, Grzegorz Borawski 80 - Janusz Bodzioch 26"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -104,6 +134,10 @@
 "hora": "11:00",
 "publico": 6000,
 "resto": "28 lipca, 11:00 (6000)",
+"id_mecz": "69807",
+"linhas": [
+"Dariusz Jackiewicz 19, 66 - Marcin Mięciel 45"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -116,6 +150,10 @@
 "hora": "17:00",
 "publico": 4458,
 "resto": "31 lipca, 17:00 (4458)",
+"id_mecz": "69808",
+"linhas": [
+"Dariusz Gęsior 50, Maciej Mizia 74, Witold Wawrzyczek 90 - Sławomir Paluch 37, Jacek Polak 41"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -128,6 +166,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "31 lipca, 17:00 (6000)",
+"id_mecz": "69809",
+"linhas": [
+"Artur Bugaj 35"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -140,6 +182,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "31 lipca, 17:00 (1000)",
+"id_mecz": "69810",
+"linhas": [
+"Andrzej Szczypkowski 41, 65, Zbigniew Grzybowski 45, Zbigniew Czajkowski 75 - Bogdan Pikuta 29, Adam Ledwoń 36 (k), Sławomir Wojciechowski 74, Bartosz Karwan 76"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -152,6 +198,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "31 lipca, 17:00 (6000)",
+"id_mecz": "69811",
+"linhas": [
+"Marek Saganowski 7 - Zbigniew Wyciszkiewicz 42"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -164,6 +214,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "31 lipca, 17:00 (6000)",
+"id_mecz": "69812",
+"linhas": [
+"Daniel Dyluś 48 (k), 76"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -176,6 +230,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "31 lipca, 17:00 (4500)",
+"id_mecz": "69813",
+"linhas": [
+"Adrian Sobczyński 81 - Bogdan Prusek 10, Krystian Szuster 70, Krzysztof Bizacki 79"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -188,6 +246,10 @@
 "hora": "17:15",
 "publico": 5000,
 "resto": "31 lipca, 17:15 (5000)",
+"id_mecz": "69814",
+"linhas": [
+"Bartłomiej Jamróz 55, Mariusz Krzywda 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -200,6 +262,11 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "31 lipca, 17:00 (3000)",
+"id_mecz": "69815",
+"linhas": [
+"Emmanuel Tetteh 8, 14 - Piotr Reiss 78",
+"W 23. minucie Grzegorz Wędzyński (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -212,6 +279,10 @@
 "hora": "17:00",
 "publico": 6704,
 "resto": "31 lipca, 17:00 (6704)",
+"id_mecz": "69816",
+"linhas": [
+"Cornelius Udebuluzor 77, 79 - Jacek Zieliński II 7, Dariusz Solnica 35, Marcin Mięciel 57"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -224,6 +295,10 @@
 "hora": "18:00",
 "publico": 6448,
 "resto": "3 sierpnia, 18:00 (6448)",
+"id_mecz": "69817",
+"linhas": [
+"Sławomir Paluch 56"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -236,6 +311,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "3 sierpnia, 18:00 (1500)",
+"id_mecz": "69818",
+"linhas": [
+"Krzysztof Piskuła 34, 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -248,6 +327,7 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "3 sierpnia, 17:00 (4500)",
+"id_mecz": "69819",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -260,6 +340,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "3 sierpnia, 17:00 (2500)",
+"id_mecz": "69820",
+"linhas": [
+"Bartłomiej Jamróz 9, Moussa Yahaya 65"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -272,6 +356,10 @@
 "hora": "18:00",
 "publico": 2811,
 "resto": "3 sierpnia, 18:00 (2811)",
+"id_mecz": "69821",
+"linhas": [
+"Marek Citko 13, Jacek Dembiński 50, 81, Marek Koniarek 51"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -284,6 +372,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "3 sierpnia, 17:00 (2000)",
+"id_mecz": "69822",
+"linhas": [
+"Sławomir Wojciechowski 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -296,6 +388,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "3 sierpnia, 18:00 (3000)",
+"id_mecz": "69823",
+"linhas": [
+"Marcin Mięciel 70, Jacek Zieliński II 90 - Jacek Magiera 31"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -308,6 +404,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "4 sierpnia, 18:00 (4500)",
+"id_mecz": "69824",
+"linhas": [
+"Dariusz Tataj 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -320,6 +420,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "4 sierpnia, 17:00 (2500)",
+"id_mecz": "69825",
+"linhas": [
+"Tomasz Suwary 3, Adam Fedoruk 58, Radosław Biliński 62 - Jarosław Krzyżanowski 38, Wojciech Górski 68"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -332,6 +436,10 @@
 "hora": "18:00",
 "publico": 5611,
 "resto": "10 sierpnia, 18:00 (5611)",
+"id_mecz": "69826",
+"linhas": [
+"Ryszard Wieczorek 79 (k) - Piotr Prabucki 38, Piotr Reiss 83"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -344,6 +452,10 @@
 "hora": "17:00",
 "publico": 1300,
 "resto": "10 sierpnia, 17:00 (1300)",
+"id_mecz": "69827",
+"linhas": [
+"Bogdan Prusek 77 - Jacek Dąbrowski 3, Emmanuel Tetteh 64"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -356,6 +468,10 @@
 "hora": "17:00",
 "publico": 1695,
 "resto": "10 sierpnia, 17:00 (1695)",
+"id_mecz": "69828",
+"linhas": [
+"Tomasz Lenart 41 - Radosław Biliński 43, Adam Fedoruk 60"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -368,6 +484,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "10 sierpnia, 17:00 (7000)",
+"id_mecz": "69829",
+"linhas": [
+"Sylwester Czereszewski 31 (k) - Sławomir Wojciechowski 63 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -380,6 +500,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "10 sierpnia, 17:00 (7000)",
+"id_mecz": "69830",
+"linhas": [
+"Sylwester Szkudlarek 15, Sławomir Suchomski 57"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -392,6 +516,10 @@
 "hora": "17:00",
 "publico": 3804,
 "resto": "10 sierpnia, 17:00 (3804)",
+"id_mecz": "69831",
+"linhas": [
+"Paweł Skrzypek 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -404,6 +532,10 @@
 "hora": "17:00",
 "publico": 5569,
 "resto": "11 sierpnia, 17:00 (5569)",
+"id_mecz": "69832",
+"linhas": [
+"Mariusz Śrutwa 85 - Guy Feutchine 18"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -416,6 +548,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "11 sierpnia, 17:00 (3000)",
+"id_mecz": "69833",
+"linhas": [
+"Marcin Mięciel 60"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -428,6 +564,10 @@
 "hora": "13:00",
 "publico": 1500,
 "resto": "11 sierpnia, 13:00 (1500)",
+"id_mecz": "69834",
+"linhas": [
+"Bartłomiej Jamróz 27"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -440,6 +580,11 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "14 sierpnia, 18:00 (2000)",
+"id_mecz": "69835",
+"linhas": [
+"Piotr Prabucki 65",
+"W 33. minucie Piotr Reiss (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -452,6 +597,7 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "14 sierpnia, 17:00 (4000)",
+"id_mecz": "69836",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -464,6 +610,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "14 sierpnia, 17:00 (3500)",
+"id_mecz": "69837",
+"linhas": [
+"Bogdan Prusek 6, Robert Wilk 20 - Mirosław Bąk 51"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -476,6 +626,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "14 sierpnia, 18:00 (3500)",
+"id_mecz": "69838",
+"linhas": [
+"Bartosz Tarachulski 20, Jacek Dąbrowski 53"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -488,6 +642,10 @@
 "hora": "18:00",
 "publico": 2108,
 "resto": "14 sierpnia, 18:00 (2108)",
+"id_mecz": "69839",
+"linhas": [
+"Sławomir Majak 45, Marek Bajor 75"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -500,6 +658,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "14 sierpnia, 17:00 (2000)",
+"id_mecz": "69840",
+"linhas": [
+"Sławomir Suchomski 26"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -512,6 +674,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "14 sierpnia, 16:00 (2500)",
+"id_mecz": "69841",
+"linhas": [
+"Piotr Dubiela 63 - Jacek Płuciennik 50"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -524,6 +690,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "14 sierpnia, 18:00 (3000)",
+"id_mecz": "69842",
+"linhas": [
+"Dariusz Solnica 8, Jacek Bednarz 23, Marcin Jałocha 30"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -536,6 +706,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "14 sierpnia, 17:00 (4000)",
+"id_mecz": "69843",
+"linhas": [
+"Paweł Skrzypek 37"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -548,6 +722,10 @@
 "hora": "17:00",
 "publico": 3779,
 "resto": "17 sierpnia, 17:00 (3779)",
+"id_mecz": "69844",
+"linhas": [
+"Mariusz Śrutwa 85 - Tomasz Moskal 61"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -560,6 +738,10 @@
 "hora": "17:00",
 "publico": 5084,
 "resto": "17 sierpnia, 17:00 (5084)",
+"id_mecz": "69845",
+"linhas": [
+"Hubert Szewczyk 57, Ryszard Wieczorek 59, Krzysztof Zagórski 88, 90, Andrzej Jasiński I 89 - Robert Wilk 66 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -572,6 +754,10 @@
 "hora": "17:00",
 "publico": 1291,
 "resto": "17 sierpnia, 17:00 (1291)",
+"id_mecz": "69846",
+"linhas": [
+"Krzysztof Przała 25 - Sebastian Synoradzki 78"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -584,6 +770,7 @@
 "hora": "17:00",
 "publico": 8500,
 "resto": "17 sierpnia, 17:00 (8500)",
+"id_mecz": "69847",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -596,6 +783,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "17 sierpnia, 17:00 (4000)",
+"id_mecz": "69848",
+"linhas": [
+"Jacek Berensztajn 18, 87, Janusz Prucheński 53 - Jacek Ziober 2"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -608,6 +799,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "17 sierpnia, 17:00 (1500)",
+"id_mecz": "69849",
+"linhas": [
+"Dariusz Romuzga 20, Waldemar Adamczyk 77 - Sławomir Wojciechowski 10, Adam Bała 39, Grzegorz Borawski 64"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -620,6 +815,10 @@
 "hora": "17:30",
 "publico": 6000,
 "resto": "17 sierpnia, 17:30 (6000)",
+"id_mecz": "69850",
+"linhas": [
+"Ryszard Czerwiec 33, Marek Citko 64, Sławomir Majak 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -632,6 +831,10 @@
 "hora": "17:00",
 "publico": 2617,
 "resto": "17 sierpnia, 17:00 (2617)",
+"id_mecz": "69851",
+"linhas": [
+"Tomasz Hajto 15, Dariusz Koseła 47 (k) - Grzegorz Szeliga 8, Zbigniew Czajkowski 63"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -644,6 +847,10 @@
 "hora": "13:00",
 "publico": 1500,
 "resto": "18 sierpnia, 13:00 (1500)",
+"id_mecz": "69852",
+"linhas": [
+"Adam Majewski 66"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -656,6 +863,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "24 sierpnia, 17:00 (4000)",
+"id_mecz": "69853",
+"linhas": [
+"Janusz Świerad 83"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -668,6 +879,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "24 sierpnia, 16:00 (3000)",
+"id_mecz": "69854",
+"linhas": [
+"Krystian Szuster 13, Krzysztof Bizacki 51, Bogdan Prusek 53, 63, 76 - Krzysztof Piskuła 15, Artur Wichniarek 30, Paweł Bocian 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -680,6 +895,10 @@
 "hora": "17:00",
 "publico": 3800,
 "resto": "24 sierpnia, 17:00 (3800)",
+"id_mecz": "69855",
+"linhas": [
+"Jarosław Góra 28, Tomasz Moskal 71, 85 - Krzysztof Zagórski 73"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -692,6 +911,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "24 sierpnia, 17:00 (2500)",
+"id_mecz": "69856",
+"linhas": [
+"Zdzisław Strojek 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -704,6 +927,10 @@
 "hora": "16:00",
 "publico": 2900,
 "resto": "24 sierpnia, 16:00 (2900)",
+"id_mecz": "69857",
+"linhas": [
+"Adam Fedoruk 15, Mariusz Tomziński 65, Dariusz Jackiewicz 76"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -716,6 +943,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "24 sierpnia, 18:00 (3500)",
+"id_mecz": "69858",
+"linhas": [
+"Ryszard Staniek 39 (k), Cezary Kucharski 55, Dariusz Czykier 70 - Artur Lamch 79, Jacek Berensztajn 88 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -728,6 +959,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "24 sierpnia, 16:30 (4000)",
+"id_mecz": "69859",
+"linhas": [
+"Robert Kugiel 18 - Andrzej Kretek 45 (s), Jacek Płuciennik 59, Zbigniew Wachowicz 82, Arkadiusz Klimek 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -740,6 +975,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "24 sierpnia, 17:00 (2500)",
+"id_mecz": "69860",
+"linhas": [
+"Radosław Kałużny 71, 81 - Tomasz Kłos 53"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -752,6 +991,10 @@
 "hora": "13:00",
 "publico": 4243,
 "resto": "25 sierpnia, 13:00 (4243)",
+"id_mecz": "69861",
+"linhas": [
+"Jacek Dembiński 44, 59, Marek Citko 55"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -764,6 +1007,10 @@
 "hora": "18:00",
 "publico": 4229,
 "resto": "7 września, 18:00 (4229)",
+"id_mecz": "69862",
+"linhas": [
+"Witold Wawrzyczek 47 - Sławomir Wojciechowski 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -776,6 +1023,10 @@
 "hora": "18:00",
 "publico": 1000,
 "resto": "7 września, 18:00 (1000)",
+"id_mecz": "69863",
+"linhas": [
+"Artur Wichniarek 26, Piotr Reiss 56, Krzysztof Piskuła 71 - Jarosław Góra 55"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -788,6 +1039,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "7 września, 16:00 (1500)",
+"id_mecz": "69864",
+"linhas": [
+"Arkadiusz Wiereszko 20, Janusz Świerad 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -800,6 +1055,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "7 września, 15:30 (3000)",
+"id_mecz": "69865",
+"linhas": [
+"Mariusz Kukiełka 67 - Jacek Magiera 36"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -812,6 +1071,10 @@
 "hora": "11:30",
 "publico": 1000,
 "resto": "7 września, 11:30 (1000)",
+"id_mecz": "69866",
+"linhas": [
+"Mariusz Wawrów 24, Waldemar Adamczyk 65 (k) - Marcin Mięciel 36"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -824,6 +1087,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "7 września, 16:00 (1000)",
+"id_mecz": "69867",
+"linhas": [
+"Emmanuel Tetteh 71 - Grzegorz Wódkiewicz 73"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -836,6 +1103,10 @@
 "hora": "17:00",
 "publico": 1244,
 "resto": "7 września, 17:00 (1244)",
+"id_mecz": "69868",
+"linhas": [
+"Grzegorz Lekki 14 - Daniel Dubicki 43, 46, Sylvester Okosun 47, Marcin Danielewicz 57"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -848,6 +1119,10 @@
 "hora": "13:00",
 "publico": 6500,
 "resto": "8 września, 13:00 (6500)",
+"id_mecz": "69869",
+"linhas": [
+"Sylwester Czereszewski 30, Rafał Kaczmarczyk 57, Kiriłł Rybakow 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -860,6 +1135,10 @@
 "hora": "16:00",
 "publico": 6574,
 "resto": "18 września, 16:00 (6574)",
+"id_mecz": "69879",
+"linhas": [
+"Ryszard Wieczorek 1 (k) - Sławomir Majak 7"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -872,6 +1151,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "14 września, 16:00 (3000)",
+"id_mecz": "69870",
+"linhas": [
+"Bogdan Prusek 8, Robert Wilk 63 - Marcin Kuźba 32, Mariusz Nosal 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -884,6 +1167,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "14 września, 16:00 (4500)",
+"id_mecz": "69871",
+"linhas": [
+"Bogdan Szczęsny 68 - Arkadiusz Wiereszko 21, Guy Feutchine 61, Janusz Świerad 74"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -896,6 +1183,10 @@
 "hora": "17:00",
 "publico": 2907,
 "resto": "14 września, 17:00 (2907)",
+"id_mecz": "69872",
+"linhas": [
+"Daniel Dubicki 23, 89, Tomasz Kłos 38, Tomasz Lenart 42 - Rafał Kaczmarczyk 51, Adam Zejer 68"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -908,6 +1199,10 @@
 "hora": "13:00",
 "publico": 4045,
 "resto": "15 września, 13:00 (4045)",
+"id_mecz": "69873",
+"linhas": [
+"Andrij Mychalczuk 87, Marcin Zając 90 - Piotr Reiss 9, 28"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -920,6 +1215,10 @@
 "hora": "11:00",
 "publico": 2000,
 "resto": "15 września, 11:00 (2000)",
+"id_mecz": "69874",
+"linhas": [
+"Kazimierz Węgrzyn 21, Bogdan Pikuta 33, 69, Sławomir Wojciechowski 60 - Krzysztof Zagórski 15"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -932,6 +1231,10 @@
 "hora": "11:00",
 "publico": 3000,
 "resto": "15 września, 11:00 (3000)",
+"id_mecz": "69875",
+"linhas": [
+"Jacek Ziober 33"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -944,6 +1247,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "15 września, 17:00 (7000)",
+"id_mecz": "69876",
+"linhas": [
+"Jacek Bednarz 33, Piotr Mosór 51, Cezary Kucharski 58"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -956,6 +1263,11 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "15 września, 16:00 (3000)",
+"id_mecz": "69877",
+"linhas": [
+"Jacek Magiera 75",
+"W 38. minucie Paweł Skrzypek (Raków Częstochowa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -968,6 +1280,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "15 września, 14:00 (1500)",
+"id_mecz": "69878",
+"linhas": [
+"Andrzej Szczypkowski 3, Wojciech Górski 79, Zbigniew Grzybowski 83 - Mariusz Kukiełka 57, Sławomir Suchomski 72"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -980,6 +1296,7 @@
 "hora": "16:00",
 "publico": 700,
 "resto": "20 września, 16:00 (700)",
+"id_mecz": "69880",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -992,6 +1309,10 @@
 "hora": "17:00",
 "publico": 6027,
 "resto": "21 września, 17:00 (6027)",
+"id_mecz": "69881",
+"linhas": [
+"Dariusz Gęsior 73 - Marcin Mięciel 58"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1004,6 +1325,10 @@
 "hora": "16:00",
 "publico": 6234,
 "resto": "21 września, 16:00 (6234)",
+"id_mecz": "69882",
+"linhas": [
+"Mirosław Staniek 42, Jacek Polak 68, 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1016,6 +1341,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "21 września, 17:00 (3000)",
+"id_mecz": "69883",
+"linhas": [
+"W 33. minucie Piotr Prabucki (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1028,6 +1357,10 @@
 "hora": "11:00",
 "publico": 7000,
 "resto": "21 września, 11:00 (7000)",
+"id_mecz": "69884",
+"linhas": [
+"Guy Feutchine 74 - Bogdan Zając 75 (s), Jacek Dembiński 79"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1040,6 +1373,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "21 września, 16:00 (2500)",
+"id_mecz": "69885",
+"linhas": [
+"Krystian Szuster 43"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1052,6 +1389,7 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "21 września, 15:30 (4000)",
+"id_mecz": "69886",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1064,6 +1402,10 @@
 "hora": "17:00",
 "publico": 2884,
 "resto": "21 września, 17:00 (2884)",
+"id_mecz": "69887",
+"linhas": [
+"Cornelius Udebuluzor 62, Dariusz Koseła 70 (k), Marcin Kuźba 72 - Daniel Dyluś 89"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1076,6 +1418,10 @@
 "hora": "15:30",
 "publico": 2000,
 "resto": "22 września, 15:30 (2000)",
+"id_mecz": "69888",
+"linhas": [
+"Bartosz Tarachulski 6, 27, Tomasz Unton 47 - Grzegorz Skwara 25"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1088,6 +1434,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "12 października, 17:00 (7000)",
+"id_mecz": "69889",
+"linhas": [
+"Piotr Mosór 7, Jacek Kacprzak 16, Dariusz Solnica 38, Cezary Kucharski 58, 61 - Krzysztof Zagórski 72"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1100,6 +1450,10 @@
 "hora": "14:00",
 "publico": 4500,
 "resto": "12 października, 14:00 (4500)",
+"id_mecz": "69890",
+"linhas": [
+"Jacek Magiera 38"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1112,6 +1466,10 @@
 "hora": "17:00",
 "publico": 2937,
 "resto": "12 października, 17:00 (2937)",
+"id_mecz": "69891",
+"linhas": [
+"Grzegorz Krysiak 55 - Waldemar Adamczyk 38"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1124,6 +1482,10 @@
 "hora": "14:30",
 "publico": 6000,
 "resto": "12 października, 14:30 (6000)",
+"id_mecz": "69892",
+"linhas": [
+"Jacek Płuciennik 34 - Sławomir Suchomski 37, 58"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1136,6 +1498,10 @@
 "hora": "12:00",
 "publico": 5500,
 "resto": "13 października, 12:00 (5500)",
+"id_mecz": "69893",
+"linhas": [
+"Bogusław Cygan 72 - Mieczysław Agafon 39"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1148,6 +1514,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "13 października, 17:00 (4000)",
+"id_mecz": "69894",
+"linhas": [
+"Paweł Wojtala 50, Paweł Miąszkiewicz 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1160,6 +1530,10 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "13 października, 13:00 (4000)",
+"id_mecz": "69895",
+"linhas": [
+"Jan Furtok 75, Grzegorz Borawski 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1172,6 +1546,10 @@
 "hora": "12:15",
 "publico": 5000,
 "resto": "13 października, 12:15 (5000)",
+"id_mecz": "69896",
+"linhas": [
+"Grzegorz Wódkiewicz 59"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1184,6 +1562,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "13 października, 14:00 (2500)",
+"id_mecz": "69897",
+"linhas": [
+"Zbigniew Czajkowski 12, Radosław Jasiński 67 - Jacek Dąbrowski 35"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1196,6 +1578,10 @@
 "hora": "15:00",
 "publico": 3292,
 "resto": "19 października, 15:00 (3292)",
+"id_mecz": "69898",
+"linhas": [
+"Arkadiusz Bąk 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1208,6 +1594,7 @@
 "hora": "15:00",
 "publico": 4020,
 "resto": "19 października, 15:00 (4020)",
+"id_mecz": "69899",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1220,6 +1607,10 @@
 "hora": "16:00",
 "publico": 15000,
 "resto": "19 października, 16:00 ( 15 000 )",
+"id_mecz": "69900",
+"linhas": [
+"Cezary Kucharski 2, 76"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1232,6 +1623,10 @@
 "hora": "11:00",
 "publico": 3500,
 "resto": "19 października, 11:00 (3500)",
+"id_mecz": "69901",
+"linhas": [
+"Tomasz Kulawik 12, Janusz Świerad 52 (k) - Jacek Ziober 27"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1244,6 +1639,7 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "19 października, 14:00 (5000)",
+"id_mecz": "69902",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1256,6 +1652,10 @@
 "hora": "14:00",
 "publico": 7000,
 "resto": "19 października, 14:00 (7000)",
+"id_mecz": "69903",
+"linhas": [
+"Jacek Dembiński 34, Radosław Michalski 54"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1268,6 +1668,10 @@
 "hora": "15:00",
 "publico": 1500,
 "resto": "19 października, 15:00 (1500)",
+"id_mecz": "69904",
+"linhas": [
+"Waldemar Adamczyk 65"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1280,6 +1684,10 @@
 "hora": "14:00",
 "publico": 1000,
 "resto": "19 października, 14:00 (1000)",
+"id_mecz": "69905",
+"linhas": [
+"Dariusz Dziekanowski 56 - Tomasz Kłos 77"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1292,6 +1700,10 @@
 "hora": "16:00",
 "publico": 2826,
 "resto": "19 października, 16:00 (2826)",
+"id_mecz": "69906",
+"linhas": [
+"Arkadiusz Kampka 18, Tomasz Hajto 71 - Sławomir Suchomski 5"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1304,6 +1716,10 @@
 "hora": "17:00",
 "publico": 2908,
 "resto": "22 października, 17:00 (2908)",
+"id_mecz": "69907",
+"linhas": [
+"Marek Citko 10 (k), Jacek Dembiński 43, Sławomir Majak 45"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1316,6 +1732,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "23 października, 17:00 (2500)",
+"id_mecz": "69908",
+"linhas": [
+"Sławomir Wojciechowski 47 (k) - Bogusław Cygan 4"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1328,6 +1748,7 @@
 "hora": "15:00",
 "publico": 1500,
 "resto": "23 października, 15:00 (1500)",
+"id_mecz": "69909",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1340,6 +1761,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "23 października, 17:00 (3000)",
+"id_mecz": "69910",
+"linhas": [
+"Dariusz Solnica 35, Ryszard Staniek 70 - Tomasz Kulawik 47"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1352,6 +1777,10 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "23 października, 14:00 (3000)",
+"id_mecz": "69911",
+"linhas": [
+"Jacek Magiera 46, 66"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1364,6 +1793,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "23 października, 14:00 (1500)",
+"id_mecz": "69912",
+"linhas": [
+"Sławomir Paluch 48"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1376,6 +1809,7 @@
 "hora": "17:00",
 "publico": 2638,
 "resto": "23 października, 17:00 (2638)",
+"id_mecz": "69913",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1388,6 +1822,10 @@
 "hora": "14:15",
 "publico": 4500,
 "resto": "23 października, 14:15 (4500)",
+"id_mecz": "69914",
+"linhas": [
+"Arkadiusz Klimek 40, Andrzej Jankowski 69 (k), Sylwester Czereszewski 81, Jacek Płuciennik 89 - Piotr Burlikowski 73 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1400,6 +1838,10 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "23 października, 15:00 (4000)",
+"id_mecz": "69915",
+"linhas": [
+"Grzegorz Cheda 57, Jacek Berensztajn 85 - Janusz Prucheński 39 (s), Grzegorz Motyka 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1412,6 +1854,10 @@
 "hora": "14:00",
 "publico": 4500,
 "resto": "26 października, 14:00 (4500)",
+"id_mecz": "69916",
+"linhas": [
+"Cezary Kucharski 2"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1424,6 +1870,10 @@
 "hora": "17:00",
 "publico": 3727,
 "resto": "26 października, 17:00 (3727)",
+"id_mecz": "69917",
+"linhas": [
+"Daniel Bogusz 4, Andrij Mychalczuk 60, Sławomir Majak 69, Radosław Michalski 82"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1436,6 +1886,10 @@
 "hora": "15:00",
 "publico": 2994,
 "resto": "26 października, 15:00 (2994)",
+"id_mecz": "69918",
+"linhas": [
+"Marek Szemoński 5, Cornelius Udebuluzor 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1448,6 +1902,10 @@
 "hora": "15:00",
 "publico": 4658,
 "resto": "27 października, 15:00 (4658)",
+"id_mecz": "69919",
+"linhas": [
+"Arkadiusz Bąk 9 - Andriej Siniczin 57"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1460,6 +1918,7 @@
 "hora": "11:00",
 "publico": 5184,
 "resto": "27 października, 11:00 (5184)",
+"id_mecz": "69920",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1472,6 +1931,10 @@
 "hora": "11:00",
 "publico": 4500,
 "resto": "27 października, 11:00 (4500)",
+"id_mecz": "69921",
+"linhas": [
+"Grzegorz Skwara 57, 73, Robert Załęski 71"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1484,6 +1947,10 @@
 "hora": "12:15",
 "publico": 0,
 "resto": "27 października, 12:15 (0)",
+"id_mecz": "69922",
+"linhas": [
+"Jarosław Góra 2, Dariusz Tataj 72"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1496,6 +1963,10 @@
 "hora": "13:30",
 "publico": 2000,
 "resto": "27 października, 13:30 (2000)",
+"id_mecz": "69923",
+"linhas": [
+"Radosław Kałużny 8"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1508,6 +1979,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "27 października, 14:00 (4000)",
+"id_mecz": "69924",
+"linhas": [
+"Sławomir Suchomski 72"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1520,6 +1995,10 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "31 października, 14:00 (3000)",
+"id_mecz": "69925",
+"linhas": [
+"Dariusz Gęsior 45, Mariusz Śrutwa 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1532,6 +2011,10 @@
 "hora": "16:00",
 "publico": 5500,
 "resto": "2 listopada, 16:00 (5500)",
+"id_mecz": "69926",
+"linhas": [
+"Tomasz Hajto 71 (s)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1544,6 +2027,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "2 listopada, 17:00 (3000)",
+"id_mecz": "69927",
+"linhas": [
+"Jacek Kacprzak 74"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1556,6 +2043,10 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "2 listopada, 14:00 (5000)",
+"id_mecz": "69928",
+"linhas": [
+"Janusz Bodzioch 11 - Grzegorz Wagner 72"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1568,6 +2059,10 @@
 "hora": "15:00",
 "publico": 2566,
 "resto": "2 listopada, 15:00 (2566)",
+"id_mecz": "69929",
+"linhas": [
+"Mirosław Trzeciak 3, 7 - Piotr Reiss 37"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1580,6 +2075,10 @@
 "hora": "11:00",
 "publico": 4500,
 "resto": "3 listopada, 11:00 (4500)",
+"id_mecz": "69930",
+"linhas": [
+"Artur Bugaj 51 - Ryszard Czerwiec 57, Paweł Wojtala 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1592,6 +2091,7 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "3 listopada, 14:00 (2500)",
+"id_mecz": "69931",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1604,6 +2104,10 @@
 "hora": "12:00",
 "publico": 8000,
 "resto": "3 listopada, 12:00 (8000)",
+"id_mecz": "69932",
+"linhas": [
+"Arkadiusz Klimek 9, Paweł Primel 44 (s), Jacek Płuciennik 80 - Piotr Jegor 37"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1616,6 +2120,10 @@
 "hora": "12:00",
 "publico": 1000,
 "resto": "3 listopada, 12:00 (1000)",
+"id_mecz": "69933",
+"linhas": [
+"Marcin Żewłakow 7"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1628,6 +2136,7 @@
 "hora": "12:00",
 "publico": 2500,
 "resto": "16 listopada, 12:00 (2500)",
+"id_mecz": "69934",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1640,6 +2149,10 @@
 "hora": "19:00",
 "publico": 15000,
 "resto": "16 listopada, 19:00 ( 15 000 )",
+"id_mecz": "69935",
+"linhas": [
+"Jacek Dembiński 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1652,6 +2165,10 @@
 "hora": "16:00",
 "publico": 4300,
 "resto": "16 listopada, 16:00 (4300)",
+"id_mecz": "69936",
+"linhas": [
+"Sławomir Wojciechowski 46, Mariusz Muszalik 65, Jan Furtok 75, Bartosz Karwan 88 - Jacek Ziober 6"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1664,6 +2181,10 @@
 "hora": "15:00",
 "publico": 2800,
 "resto": "16 listopada, 15:00 (2800)",
+"id_mecz": "69937",
+"linhas": [
+"Marcin Żewłakow 11"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1676,6 +2197,11 @@
 "hora": "12:00",
 "publico": 4200,
 "resto": "17 listopada, 12:00 (4200)",
+"id_mecz": "69938",
+"linhas": [
+"Mirosław Jaworski 19, Dariusz Gęsior 81 - Moussa Yahaya 40, Arkadiusz Kaliszan 84",
+"W 33. minucie Waldemar Adamczyk (Hutnik Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1688,6 +2214,10 @@
 "hora": "11:00",
 "publico": 5217,
 "resto": "17 listopada, 11:00 (5217)",
+"id_mecz": "69939",
+"linhas": [
+"Jacek Polak 23, Mirosław Staniek 31, Sławomir Paluch 68, Ryszard Wieczorek 81 (k) - Jacek Berensztajn 54"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1700,6 +2230,10 @@
 "hora": "11:00",
 "publico": 0,
 "resto": "17 listopada, 11:00 (0)",
+"id_mecz": "69940",
+"linhas": [
+"Paweł Gadziała 22"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1712,6 +2246,10 @@
 "hora": "13:00",
 "publico": 0,
 "resto": "17 listopada, 13:00 (0)",
+"id_mecz": "69941",
+"linhas": [
+"Zbigniew Murdza 8, Arkadiusz Wiereszko 18, Grzegorz Pater 90 - Tomasz Kłos 1, Mirosław Trzeciak 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1724,6 +2262,7 @@
 "hora": "12:00",
 "publico": 0,
 "resto": "17 listopada, 12:00 (0)",
+"id_mecz": "69942",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1736,6 +2275,10 @@
 "hora": "14:00",
 "publico": 1000,
 "resto": "23 listopada, 14:00 (1000)",
+"id_mecz": "69943",
+"linhas": [
+"Piotr Dubiela 39, Bartosz Jurkowski 58, Jacek Ziober 74 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1748,6 +2291,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "23 listopada, 16:00 (4000)",
+"id_mecz": "69944",
+"linhas": [
+"Cezary Kucharski 56, Dariusz Solnica 71 - Artur Adamus 24"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1760,6 +2307,10 @@
 "hora": "15:00",
 "publico": 2286,
 "resto": "23 listopada, 15:00 (2286)",
+"id_mecz": "69945",
+"linhas": [
+"Mirosław Trzeciak 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1772,6 +2323,10 @@
 "hora": "11:00",
 "publico": 2000,
 "resto": "23 listopada, 11:00 (2000)",
+"id_mecz": "69946",
+"linhas": [
+"Mariusz Kukiełka 66 - Krzysztof Piskuła 15"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1784,6 +2339,10 @@
 "hora": "12:00",
 "publico": 3000,
 "resto": "23 listopada, 12:00 (3000)",
+"id_mecz": "69947",
+"linhas": [
+"Marcin Janus 5"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1796,6 +2355,10 @@
 "hora": "12:00",
 "publico": 8000,
 "resto": "24 listopada, 12:00 (8000)",
+"id_mecz": "69948",
+"linhas": [
+"Marek Citko 15, Paweł Wojtala 38, Jacek Dembiński 51, Paweł Miąszkiewicz 89"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1808,6 +2371,10 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "24 listopada, 13:00 (4000)",
+"id_mecz": "69949",
+"linhas": [
+"Radosław Jasiński 88"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1820,6 +2387,10 @@
 "hora": "12:00",
 "publico": 5000,
 "resto": "24 listopada, 12:00 (5000)",
+"id_mecz": "69950",
+"linhas": [
+"Andrzej Jasiński II 76"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1832,6 +2403,10 @@
 "hora": "12:00",
 "publico": 700,
 "resto": "24 listopada, 12:00 (700)",
+"id_mecz": "69951",
+"linhas": [
+"Waldemar Adamczyk 18 - Piotr Sowisz 6, Jacek Polak 45"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1844,6 +2419,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "30 listopada, 19:00 (5000)",
+"id_mecz": "69952",
+"linhas": [
+"Jacek Kacprzak 14, 61"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1856,6 +2435,10 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "30 listopada, 12:00 (2000)",
+"id_mecz": "69953",
+"linhas": [
+"Piotr Bański 62 - Jan Furtok 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1868,6 +2451,10 @@
 "hora": "13:00",
 "publico": 3000,
 "resto": "30 listopada, 13:00 (3000)",
+"id_mecz": "69954",
+"linhas": [
+"Zbigniew Grzybowski 39, Radosław Jasiński 68 - Paweł Wojtala 38, Zbigniew Wyciszkiewicz 82"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1880,6 +2467,10 @@
 "hora": "15:00",
 "publico": 2537,
 "resto": "30 listopada, 15:00 (2537)",
+"id_mecz": "69955",
+"linhas": [
+"Mirosław Trzeciak 14, 46, Grzegorz Krysiak 29, 37 (k), Rafał Niżnik 81 - Tomasz Stelmach 35, Józef Kostek 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1892,6 +2483,10 @@
 "hora": "11:00",
 "publico": 1500,
 "resto": "30 listopada, 11:00 (1500)",
+"id_mecz": "69956",
+"linhas": [
+"Sławomir Suchomski 21 - Adam Dąbrowski 61, Krzysztof Łętocha 78"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1904,6 +2499,10 @@
 "hora": "11:00",
 "publico": 500,
 "resto": "30 listopada, 11:00 (500)",
+"id_mecz": "69957",
+"linhas": [
+"Arkadiusz Kaliszan 75 - Tomasz Bekas 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1916,6 +2515,10 @@
 "hora": "16:00",
 "publico": 5251,
 "resto": "30 listopada, 16:00 (5251)",
+"id_mecz": "69958",
+"linhas": [
+"Tomasz Hajto 62"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1928,6 +2531,10 @@
 "hora": "12:00",
 "publico": 4000,
 "resto": "1 grudnia, 12:00 (4000)",
+"id_mecz": "69959",
+"linhas": [
+"Daniel Dyluś 61 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1940,6 +2547,10 @@
 "hora": "11:00",
 "publico": 3000,
 "resto": "1 grudnia, 11:00 (3000)",
+"id_mecz": "69960",
+"linhas": [
+"Sławomir Paluch 30, Krzysztof Zagórski 36"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1952,6 +2563,10 @@
 "hora": "15:15",
 "publico": 8655,
 "resto": "5 marca, 15:15 (8655)",
+"id_mecz": "69961",
+"linhas": [
+"Jacek Polak 23, Krzysztof Zagórski 59 - Mariusz Śrutwa 21"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1964,6 +2579,10 @@
 "hora": "15:00",
 "publico": 0,
 "resto": "5 marca, 15:00 (0)",
+"id_mecz": "69962",
+"linhas": [
+"Adam Majewski 72, Sékou Dramé 83 - Gražvydas Mikulėnas 23, Michał Żewłakow 40"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1976,6 +2595,7 @@
 "hora": "15:00",
 "publico": 10000,
 "resto": "5 marca, 15:00 ( 10 000 )",
+"id_mecz": "69963",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -1988,6 +2608,10 @@
 "hora": "15:30",
 "publico": 2000,
 "resto": "5 marca, 15:30 (2000)",
+"id_mecz": "69964",
+"linhas": [
+"Dariusz Fornalak 31 (s), Adrian Sobczyński 85, Artur Lamch 89"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2000,6 +2624,10 @@
 "hora": "15:30",
 "publico": 6500,
 "resto": "5 marca, 15:30 (6500)",
+"id_mecz": "69965",
+"linhas": [
+"Grzegorz Pawłuszek 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2012,6 +2640,10 @@
 "hora": "17:00",
 "publico": 17000,
 "resto": "5 marca, 17:00 ( 17 000 )",
+"id_mecz": "69966",
+"linhas": [
+"Marcin Danielewicz 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2024,6 +2656,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "5 marca, 17:00 (2500)",
+"id_mecz": "69967",
+"linhas": [
+"Radosław Jasiński 37, Zbigniew Czajkowski 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2036,6 +2672,10 @@
 "hora": "15:00",
 "publico": 2500,
 "resto": "5 marca, 15:00 (2500)",
+"id_mecz": "69968",
+"linhas": [
+"Paweł Kryszałowicz 58"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2048,6 +2688,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "5 marca, 17:00 (6000)",
+"id_mecz": "69969",
+"linhas": [
+"Tomasz Sokołowski I 36, Piotr Mosór 74"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2060,6 +2704,7 @@
 "hora": "15:00",
 "publico": 5807,
 "resto": "8 marca, 15:00 (5807)",
+"id_mecz": "69970",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2072,6 +2717,10 @@
 "hora": "15:00",
 "publico": 8000,
 "resto": "8 marca, 15:00 (8000)",
+"id_mecz": "69971",
+"linhas": [
+"Jan Spychalski 36 - Cezary Kucharski 13"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2084,6 +2733,10 @@
 "hora": "17:30",
 "publico": 3789,
 "resto": "8 marca, 17:30 (3789)",
+"id_mecz": "69972",
+"linhas": [
+"Mirosław Trzeciak 26 - Adam Bała 75"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2096,6 +2749,11 @@
 "hora": "15:00",
 "publico": 15000,
 "resto": "8 marca, 15:00 ( 15 000 )",
+"id_mecz": "69973",
+"linhas": [
+"Daniel Dyluś 33",
+"W 23. minucie Jacek Dembiński (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2108,6 +2766,10 @@
 "hora": "15:00",
 "publico": 5500,
 "resto": "8 marca, 15:00 (5500)",
+"id_mecz": "69974",
+"linhas": [
+"Jacek Berensztajn 19, Sławomir Suchomski 48, Dariusz Patalan 77 - Tomasz Moskal 38, Igor Gołaszewski 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2120,6 +2782,7 @@
 "hora": "14:18",
 "publico": 1000,
 "resto": "8 marca, 14:18 (1000)",
+"id_mecz": "69975",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2132,6 +2795,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "8 marca, 14:00 (2500)",
+"id_mecz": "69976",
+"linhas": [
+"Bartosz Tarachulski 49"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2144,6 +2811,10 @@
 "hora": "14:30",
 "publico": 5235,
 "resto": "8 marca, 14:30 (5235)",
+"id_mecz": "69977",
+"linhas": [
+"Marek Szemoński 27, Piotr Sowisz 77 (s) - Sławomir Paluch 50"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2156,6 +2827,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "9 marca, 14:00 (4000)",
+"id_mecz": "69978",
+"linhas": [
+"Radosław Kałużny 29, Edward Cecot 73, Radosław Jasiński 85 - Piotr Dubiela 58"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2168,6 +2843,10 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "15 marca, 15:00 (5000)",
+"id_mecz": "69979",
+"linhas": [
+"Tomasz Kulawik 66 - Mariusz Śrutwa 28"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2180,6 +2859,10 @@
 "hora": "19:00",
 "publico": 3770,
 "resto": "15 marca, 19:00 (3770)",
+"id_mecz": "69980",
+"linhas": [
+"Sławomir Majak 29"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2192,6 +2875,11 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "15 marca, 17:30 (5000)",
+"id_mecz": "69981",
+"linhas": [
+"Arkadiusz Szczygieł 19, 29 - Paweł Gadziała 81",
+"W 44. minucie Adam Ledwoń (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2204,6 +2892,10 @@
 "hora": "15:00",
 "publico": 2000,
 "resto": "15 marca, 15:00 (2000)",
+"id_mecz": "69982",
+"linhas": [
+"Piotr Dubiela 17, Mirosław Kalita 27 - Daniel Dubicki 9, Tomasz Kłos 62"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2216,6 +2908,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "15 marca, 17:00 (8000)",
+"id_mecz": "69983",
+"linhas": [
+"Jacek Manuszewski 19 (s), Cezary Kucharski 90 - Zbigniew Grzybowski 60"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2228,6 +2924,7 @@
 "hora": "15:00",
 "publico": 6000,
 "resto": "15 marca, 15:00 (6000)",
+"id_mecz": "69984",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2240,6 +2937,10 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "16 marca, 12:00 (2000)",
+"id_mecz": "69985",
+"linhas": [
+"Piotr Reiss 54, 89, Krzysztof Piskuła 77 - Jacek Polak 79"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2252,6 +2953,7 @@
 "hora": "12:00",
 "publico": 5500,
 "resto": "16 marca, 12:00 (5500)",
+"id_mecz": "69986",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2264,6 +2966,10 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "16 marca, 12:00 (2000)",
+"id_mecz": "69987",
+"linhas": [
+"Grzegorz Wędzyński 19"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2276,6 +2982,10 @@
 "hora": "15:45",
 "publico": 3072,
 "resto": "22 marca, 15:45 (3072)",
+"id_mecz": "69988",
+"linhas": [
+"Mariusz Śrutwa 11, 15 (k), Mirosław Bąk 50"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2288,6 +2998,11 @@
 "hora": "17:30",
 "publico": 6565,
 "resto": "22 marca, 17:30 (6565)",
+"id_mecz": "69989",
+"linhas": [
+"Rafał Niżnik 35 (k), Mirosław Trzeciak 40 - Cezary Kucharski 8",
+"W 19. minucie Cezary Kucharski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2300,6 +3015,10 @@
 "hora": "15:00",
 "publico": 8000,
 "resto": "22 marca, 15:00 (8000)",
+"id_mecz": "69990",
+"linhas": [
+"Jacek Płuciennik 6 - Alexander Tyč 24, Paweł Kryszałowicz 64, Bogdan Prusek 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2312,6 +3031,10 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "22 marca, 15:30 (4000)",
+"id_mecz": "69991",
+"linhas": [
+"Jacek Berensztajn 59 (k) - Sławomir Wojciechowski 67"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2324,6 +3047,7 @@
 "hora": "15:00",
 "publico": 2000,
 "resto": "22 marca, 15:00 (2000)",
+"id_mecz": "69992",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2336,6 +3060,10 @@
 "hora": "15:00",
 "publico": 4200,
 "resto": "22 marca, 15:00 (4200)",
+"id_mecz": "69993",
+"linhas": [
+"Piotr Reiss 7, Krzysztof Piskuła 73"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2348,6 +3076,10 @@
 "hora": "12:00",
 "publico": 5789,
 "resto": "23 marca, 12:00 (5789)",
+"id_mecz": "69994",
+"linhas": [
+"Roman Skorupa 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2360,6 +3092,10 @@
 "hora": "13:00",
 "publico": 3500,
 "resto": "23 marca, 13:00 (3500)",
+"id_mecz": "69995",
+"linhas": [
+"Radosław Kałużny 43, Andrzej Jaskot 51 - Grzegorz Skwara 56"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2372,6 +3108,10 @@
 "hora": "12:00",
 "publico": 1500,
 "resto": "23 marca, 12:00 (1500)",
+"id_mecz": "69996",
+"linhas": [
+"Arkadiusz Bąk 16, Gražvydas Mikulėnas 67, Jacek Dąbrowski 76, Mariusz Pawlak 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2384,6 +3124,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "5 kwietnia, 16:00 (3000)",
+"id_mecz": "69997",
+"linhas": [
+"Adam Dąbrowski 73 - Adam Majewski 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2396,6 +3140,10 @@
 "hora": "17:00",
 "publico": 3400,
 "resto": "5 kwietnia, 17:00 (3400)",
+"id_mecz": "69998",
+"linhas": [
+"Sławomir Majak 2, Daniel Bogusz 34, Andrij Mychalczuk 73, Paweł Miąszkiewicz 88"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2408,6 +3156,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "5 kwietnia, 16:00 (3500)",
+"id_mecz": "69999",
+"linhas": [
+"Bartosz Karwan 58"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2420,6 +3172,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "5 kwietnia, 16:00 (1000)",
+"id_mecz": "70000",
+"linhas": [
+"Radosław Biliński 71 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2432,6 +3188,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "5 kwietnia, 17:30 (8000)",
+"id_mecz": "70001",
+"linhas": [
+"Jacek Zieliński II 25, Cezary Kucharski 67 - Arkadiusz Klimek 19"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2444,6 +3204,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "5 kwietnia, 16:00 (4000)",
+"id_mecz": "70002",
+"linhas": [
+"Grzegorz Skwara 16, Jan Spychalski 74 - Tomasz Kłos 38"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2456,6 +3220,11 @@
 "hora": "12:00",
 "publico": 2960,
 "resto": "6 kwietnia, 12:00 (2960)",
+"id_mecz": "70003",
+"linhas": [
+"Dariusz Kasperek 79 - Arkadiusz Gaca 11",
+"W 90. minucie Witold Wawrzyczek (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2468,6 +3237,10 @@
 "hora": "14:00",
 "publico": 2200,
 "resto": "6 kwietnia, 14:00 (2200)",
+"id_mecz": "70004",
+"linhas": [
+"Bogusław Lizak 53 - Marcin Kuźba 2"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2480,6 +3253,9 @@
 "hora": "16:00",
 "publico": 750,
 "resto": "5 kwietnia, 16:00 (750)",
+"linhas": [
+"mecz nie doszedł do skutku, bowiem drużyna Sokoła stawiła się tylko w sile pięciu graczy - Antonio Felix, Prince Matore, Janusz Nawrocki, Albert Świetlik i Jacek Zajdler."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2492,6 +3268,10 @@
 "hora": "16:00",
 "publico": 5160,
 "resto": "9 kwietnia, 16:00 (5160)",
+"id_mecz": "70005",
+"linhas": [
+"Mariusz Śrutwa 88 - Sławomir Majak 66, Jacek Dembiński 71"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2504,6 +3284,11 @@
 "hora": "16:30",
 "publico": 4500,
 "resto": "9 kwietnia, 16:30 (4500)",
+"id_mecz": "70006",
+"linhas": [
+"Marcin Malinowski 45, Mariusz Nosal 71, Ireneusz Adamski 76 (s) - Paweł Małolepszy 90",
+"W 36. minucie Ryszard Wieczorek (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2516,6 +3301,11 @@
 "hora": "17:00",
 "publico": 1200,
 "resto": "9 kwietnia, 17:00 (1200)",
+"id_mecz": "70007",
+"linhas": [
+"Piotr Reiss 41",
+"W 64. minucie Artur Wichniarek (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2528,6 +3318,10 @@
 "hora": "17:30",
 "publico": 2410,
 "resto": "9 kwietnia, 17:30 (2410)",
+"id_mecz": "70008",
+"linhas": [
+"Daniel Dubicki 3, Maciej Terlecki 65 - Zbigniew Grzybowski 53"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2540,6 +3334,10 @@
 "hora": "16:00",
 "publico": 6000,
 "resto": "9 kwietnia, 16:00 (6000)",
+"id_mecz": "70009",
+"linhas": [
+"Piotr Bański 40"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2552,6 +3350,11 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "9 kwietnia, 16:00 (7000)",
+"id_mecz": "70010",
+"linhas": [
+"Piotr Włodarczyk 45",
+"W 68. minucie Jacek Berensztajn (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2564,6 +3367,7 @@
 "hora": "16:00",
 "publico": 1200,
 "resto": "9 kwietnia, 16:00 (1200)",
+"id_mecz": "70011",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2576,6 +3380,10 @@
 "hora": "15:00",
 "publico": 1300,
 "resto": "9 kwietnia, 15:00 (1300)",
+"id_mecz": "70012",
+"linhas": [
+"Gražvydas Mikulėnas 53 - Michał Chałbiński 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2588,6 +3396,10 @@
 "hora": "17:00",
 "publico": 3474,
 "resto": "9 kwietnia, 17:00 (3474)",
+"id_mecz": "70013",
+"linhas": [
+"Marcin Kuźba 80, 82, 90 - Robert Szopa 60"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2600,6 +3412,10 @@
 "hora": "16:00",
 "publico": 600,
 "resto": "12 kwietnia, 16:00 (600)",
+"id_mecz": "70014",
+"linhas": [
+"Robert Szopa 30"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2612,6 +3428,10 @@
 "hora": "18:00",
 "publico": 2526,
 "resto": "12 kwietnia, 18:00 (2526)",
+"id_mecz": "70015",
+"linhas": [
+"Marek Citko 17, Mirosław Szymkowiak 75 - Piotr Jegor 52"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2624,6 +3444,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "12 kwietnia, 16:00 (4000)",
+"id_mecz": "70016",
+"linhas": [
+"Sławomir Wojciechowski 23"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2636,6 +3460,10 @@
 "hora": "15:30",
 "publico": 1500,
 "resto": "12 kwietnia, 15:30 (1500)",
+"id_mecz": "70017",
+"linhas": [
+"Jacek Dąbrowski 78"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2648,6 +3476,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "12 kwietnia, 17:00 (7000)",
+"id_mecz": "70018",
+"linhas": [
+"Marcin Mięciel 61, Tomasz Sokołowski I 75"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2660,6 +3492,10 @@
 "hora": "12:00",
 "publico": 3200,
 "resto": "13 kwietnia, 12:00 (3200)",
+"id_mecz": "70019",
+"linhas": [
+"Józef Kostek 34"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2672,6 +3508,10 @@
 "hora": "11:00",
 "publico": 3000,
 "resto": "13 kwietnia, 11:00 (3000)",
+"id_mecz": "70020",
+"linhas": [
+"Krzysztof Stępień 49 - Sławomir Suchomski 51, Dariusz Patalan 55"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2684,6 +3524,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "13 kwietnia, 14:00 (2500)",
+"id_mecz": "70021",
+"linhas": [
+"Andrzej Jaskot 55"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2696,6 +3540,10 @@
 "hora": "17:30",
 "publico": 2495,
 "resto": "13 kwietnia, 17:30 (2495)",
+"id_mecz": "70022",
+"linhas": [
+"Mirosław Trzeciak 8, 66, Daniel Dubicki 45, Ireneusz Komar 81 - Maciej Krzętowski 47"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2708,6 +3556,7 @@
 "hora": "16:30",
 "publico": 6380,
 "resto": "19 kwietnia, 16:30 (6380)",
+"id_mecz": "70023",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2720,6 +3569,10 @@
 "hora": "15:30",
 "publico": 5500,
 "resto": "19 kwietnia, 15:30 (5500)",
+"id_mecz": "70024",
+"linhas": [
+"Maciej Bykowski 76 - Marek Citko 81, Andrij Mychalczuk 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2732,6 +3585,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "19 kwietnia, 17:00 (5000)",
+"id_mecz": "70025",
+"linhas": [
+"Andrzej Jankowski 63 - Maciej Terlecki 37"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2744,6 +3601,10 @@
 "hora": "16:00",
 "publico": 5400,
 "resto": "19 kwietnia, 16:00 (5400)",
+"id_mecz": "70026",
+"linhas": [
+"Dariusz Patalan 55"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2756,6 +3617,10 @@
 "hora": "15:00",
 "publico": 1500,
 "resto": "19 kwietnia, 15:00 (1500)",
+"id_mecz": "70027",
+"linhas": [
+"Bappa 49, Grzegorz Motyka 57, Arkadiusz Kaliszan 80 - Jan Spychalski 18"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2768,6 +3633,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "19 kwietnia, 17:30 (8000)",
+"id_mecz": "70028",
+"linhas": [
+"Gražvydas Mikulėnas 44 - Cezary Kucharski 55"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2780,6 +3649,10 @@
 "hora": "17:00",
 "publico": 3205,
 "resto": "19 kwietnia, 17:00 (3205)",
+"id_mecz": "70029",
+"linhas": [
+"Marcin Kuźba 10, Grzegorz Lekki 34, Dariusz Dźwigała 47, Arkadiusz Kampka 49, 71, Piotr Rocki 88"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2792,6 +3665,10 @@
 "hora": "16:00",
 "publico": 2951,
 "resto": "20 kwietnia, 16:00 (2951)",
+"id_mecz": "70030",
+"linhas": [
+"Mirosław Bąk 12, Krzysztof Bizacki 39 - Radosław Biliński 6 (k), Bogdan Prusek 33"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2804,6 +3681,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "20 kwietnia, 16:00 (4500)",
+"id_mecz": "70031",
+"linhas": [
+"Robert Szopa 67"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2816,6 +3697,11 @@
 "hora": "18:00",
 "publico": 4418,
 "resto": "3 maja, 18:00 (4418)",
+"id_mecz": "70032",
+"linhas": [
+"Andrij Mychalczuk 22",
+"W 21. minucie Marek Citko (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2828,6 +3714,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "3 maja, 17:00 (2000)",
+"id_mecz": "70033",
+"linhas": [
+"Adam Kryger 54"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2840,6 +3730,7 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "3 maja, 17:00 (3000)",
+"id_mecz": "70034",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2852,6 +3743,10 @@
 "hora": "15:30",
 "publico": 4500,
 "resto": "3 maja, 15:30 (4500)",
+"id_mecz": "70035",
+"linhas": [
+"Krzysztof Stępień 9, Adam Fedoruk 68"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2864,6 +3759,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "3 maja, 17:00 (5500)",
+"id_mecz": "70036",
+"linhas": [
+"Grzegorz Pawłuszek 62 - Dariusz Dźwigała 48"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2876,6 +3775,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "4 maja, 17:00 (2500)",
+"id_mecz": "70037",
+"linhas": [
+"Bogusław Lizak 7, Piotr Przerywacz 23, Edward Cecot 42 - Bappa 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2888,6 +3791,10 @@
 "hora": "17:30",
 "publico": 3705,
 "resto": "4 maja, 17:30 (3705)",
+"id_mecz": "70038",
+"linhas": [
+"Daniel Dubicki 5, Tomasz Kłos 64"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2900,6 +3807,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "4 czerwca, 18:00 (4000)",
+"id_mecz": "70075",
+"linhas": [
+"Dariusz Czykier 24 (k), 57 (k), Sylwester Czereszewski 74 - Mirosław Bąk 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2924,6 +3835,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "7 maja, 16:30 (2000)",
+"id_mecz": "70039",
+"linhas": [
+"Mariusz Śrutwa 19 (k), Piotr Rowicki 40"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2936,6 +3851,10 @@
 "hora": "17:30",
 "publico": 9000,
 "resto": "7 maja, 17:30 (9000)",
+"id_mecz": "70040",
+"linhas": [
+"Dariusz Czykier 37 (k), Marcin Mięciel 47, Jacek Kacprzak 73"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2948,6 +3867,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "7 maja, 17:00 (3500)",
+"id_mecz": "70041",
+"linhas": [
+"Krzysztof Piskuła 64 - Damian Łukasik 20 (s)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2960,6 +3883,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "7 maja, 17:00 (3500)",
+"id_mecz": "70042",
+"linhas": [
+"Adam Dąbrowski 32 - Bartosz Karwan 10, Sławomir Wojciechowski 16, Adam Kucz 36"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2972,6 +3899,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "7 maja, 17:00 (4000)",
+"id_mecz": "70043",
+"linhas": [
+"Janusz Prucheński 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2984,6 +3915,10 @@
 "hora": "14:30",
 "publico": 600,
 "resto": "7 maja, 14:30 (600)",
+"id_mecz": "70044",
+"linhas": [
+"Ryszard Fudali 10, Bappa 35"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -2996,6 +3931,10 @@
 "hora": "16:00",
 "publico": 0,
 "resto": "7 maja, 16:00 (0)",
+"id_mecz": "70045",
+"linhas": [
+"Gražvydas Mikulėnas 5 - Paweł Piotrowski 43"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3008,6 +3947,10 @@
 "hora": "18:00",
 "publico": 3413,
 "resto": "7 maja, 18:00 (3413)",
+"id_mecz": "70046",
+"linhas": [
+"Andrzej Orzeszek 63, Marcin Kuźba 65"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3032,6 +3975,10 @@
 "hora": "18:00",
 "publico": 4555,
 "resto": "10 maja, 18:00 (4555)",
+"id_mecz": "70047",
+"linhas": [
+"Rafał Siadaczka 11, Paweł Miąszkiewicz 49, Zbigniew Wyciszkiewicz 65, Sławomir Majak 66"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3044,6 +3991,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "10 maja, 18:00 (2000)",
+"id_mecz": "70048",
+"linhas": [
+"Mirosław Kalita 82 - Robert Szopa 43"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3056,6 +4007,10 @@
 "hora": "17:30",
 "publico": 0,
 "resto": "10 maja, 17:30 (0)",
+"id_mecz": "70049",
+"linhas": [
+"Tomasz Sokołowski I 70 - Grzegorz Król 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3068,6 +4023,7 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "10 maja, 16:30 (3000)",
+"id_mecz": "70050",
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3080,6 +4036,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "10 maja, 17:00 (5000)",
+"id_mecz": "70051",
+"linhas": [
+"Piotr Gruszka 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3092,6 +4052,10 @@
 "hora": "16:45",
 "publico": 2000,
 "resto": "11 maja, 16:45 (2000)",
+"id_mecz": "70052",
+"linhas": [
+"Radosław Jasiński 64 - Krzysztof Bizacki 45"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3104,6 +4068,10 @@
 "hora": "17:30",
 "publico": 3698,
 "resto": "11 maja, 17:30 (3698)",
+"id_mecz": "70053",
+"linhas": [
+"Mirosław Trzeciak 14, 24, 49, Rodrigo 44 - Arkadiusz Bąk 75, Gražvydas Mikulėnas 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3116,6 +4084,10 @@
 "hora": "12:00",
 "publico": 5500,
 "resto": "11 maja, 12:00 (5500)",
+"id_mecz": "70054",
+"linhas": [
+"Rafał Kaczmarczyk 62, Paweł Gadziała 78 - Waldemar Adamczyk 82 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3140,6 +4112,10 @@
 "hora": "17:00",
 "publico": 1200,
 "resto": "14 maja, 17:00 (1200)",
+"id_mecz": "70055",
+"linhas": [
+"Piotr Reiss 57 - Edward Cecot 12, Bogusław Lizak 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3152,6 +4128,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "14 maja, 17:00 (1500)",
+"id_mecz": "70056",
+"linhas": [
+"Radosław Biliński 12 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3164,6 +4144,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "14 maja, 17:00 (3500)",
+"id_mecz": "70057",
+"linhas": [
+"Jan Spychalski 18 - Grzegorz Pater 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3176,6 +4160,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "14 maja, 17:00 (4500)",
+"id_mecz": "70058",
+"linhas": [
+"Arkadiusz Klimek 28, 34 - Mirosław Bąk 7, Sebastian Nowak 24 (s)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3188,6 +4176,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "14 maja, 17:00 (4000)",
+"id_mecz": "70059",
+"linhas": [
+"Gražvydas Mikulėnas 18, Jacek Dąbrowski 45"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3200,6 +4192,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "14 maja, 17:00 (1500)",
+"id_mecz": "70060",
+"linhas": [
+"Arkadiusz Kaliszan 45, Waldemar Adamczyk 48 (k)"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3212,6 +4208,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "4 czerwca, 19:00 (2000)",
+"id_mecz": "70074",
+"linhas": [
+"Sławomir Wojciechowski 45, 63, Adam Ledwoń 48 - Sławomir Majak 5, 69, Jacek Dembiński 46, Zbigniew Wyciszkiewicz 47"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3224,6 +4224,10 @@
 "hora": "17:30",
 "publico": 2069,
 "resto": "5 czerwca, 17:30 (2069)",
+"id_mecz": "70076",
+"linhas": [
+"Mirosław Trzeciak 43 - Krzysztof Zagórski 31, 84"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3248,6 +4252,10 @@
 "hora": "18:00",
 "publico": 3600,
 "resto": "17 maja, 18:00 (3600)",
+"id_mecz": "70061",
+"linhas": [
+"Sławomir Paluch 60, Krzysztof Zagórski 82 - Radosław Jasiński 57"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3260,6 +4268,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "17 maja, 17:00 (1000)",
+"id_mecz": "70062",
+"linhas": [
+"Tomasz Augustyniak 2 - Jan Spychalski 36"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3272,6 +4284,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "17 maja, 17:00 (6000)",
+"id_mecz": "70063",
+"linhas": [
+"Jacek Matyja 17 - Cezary Kucharski 13, Dariusz Czykier 20, Jacek Bednarz 87"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3284,6 +4300,10 @@
 "hora": "14:00",
 "publico": 4675,
 "resto": "17 maja, 14:00 (4675)",
+"id_mecz": "70064",
+"linhas": [
+"Paweł Miąszkiewicz 26"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3296,6 +4316,10 @@
 "hora": "17:00",
 "publico": 2438,
 "resto": "18 maja, 17:00 (2438)",
+"id_mecz": "70065",
+"linhas": [
+"Krzysztof Bizacki 23, Mariusz Śrutwa 77 - Mirosław Trzeciak 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3308,6 +4332,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "18 maja, 17:00 (1500)",
+"id_mecz": "70066",
+"linhas": [
+"Sławomir Wojciechowski 45, Adam Bała 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3320,6 +4348,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "18 maja, 17:00 (2500)",
+"id_mecz": "70067",
+"linhas": [
+"Paweł Kloc 48 - Dariusz Patalan 3"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3332,6 +4364,10 @@
 "hora": "12:00",
 "publico": 0,
 "resto": "18 maja, 12:00 (0)",
+"id_mecz": "70068",
+"linhas": [
+"Andrzej Kacprzak 33 - Andrzej Jasiński II 65"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3356,6 +4392,11 @@
 "hora": "17:00",
 "publico": 2851,
 "resto": "24 maja, 17:00 (2851)",
+"id_mecz": "70069",
+"linhas": [
+"Mariusz Śrutwa 80, Mirosław Bąk 86",
+"W 74. minucie Maciej Mizia (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3368,6 +4409,11 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "24 maja, 18:00 (3500)",
+"id_mecz": "70070",
+"linhas": [
+"Ryszard Wieczorek 1, 24, Sławomir Paluch 85 - Andrzej Biedrzycki 45",
+"W 60. minucie Mirosław Staniek (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3380,6 +4426,11 @@
 "hora": "18:00",
 "publico": 1000,
 "resto": "24 maja, 18:00 (1000)",
+"id_mecz": "70071",
+"linhas": [
+"Przemysław Urbaniak 11, Maciej Bykowski 13, Artur Wichniarek 55, Krzysztof Piskuła 84 - Mirosław Trzeciak 34",
+"W 3. minucie Piotr Reiss (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3392,6 +4443,10 @@
 "hora": "17:30",
 "publico": 700,
 "resto": "24 maja, 17:30 (700)",
+"id_mecz": "70072",
+"linhas": [
+"Arkadiusz Kaliszan 12 (s), Gražvydas Mikulėnas 16, Bartosz Tarachulski 43, 66, Grzegorz Wędzyński 48 - Grzegorz Motyka 3"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3404,6 +4459,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "25 maja, 18:00 (3000)",
+"id_mecz": "70073",
+"linhas": [
+"Łukasz Surma 40, Robert Szopa 74"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3416,6 +4475,10 @@
 "hora": "18:00",
 "publico": 5400,
 "resto": "7 czerwca, 18:00 (5400)",
+"id_mecz": "70077",
+"linhas": [
+"Zbigniew Wyciszkiewicz 2, Paweł Miąszkiewicz 5, 58, Jacek Dembiński 83"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3428,6 +4491,10 @@
 "hora": "18:00",
 "publico": 4707,
 "resto": "21 czerwca, 18:00 (4707)",
+"id_mecz": "70085",
+"linhas": [
+"Marcin Kuźba 7, 89, Tomasz Hajto 77 - Jan Furtok 50"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3464,6 +4531,10 @@
 "hora": "17:00",
 "publico": 1200,
 "resto": "18 czerwca, 17:00 (1200)",
+"id_mecz": "70078",
+"linhas": [
+"Radosław Biliński 14, Piotr Dubiela 85"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3476,6 +4547,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "18 czerwca, 17:00 ( 10 000 )",
+"id_mecz": "70079",
+"linhas": [
+"Cezary Kucharski 11, Sylwester Czereszewski 57 - Sławomir Majak 88, Dariusz Gęsior 90, Andrij Mychalczuk 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3488,6 +4563,10 @@
 "hora": "17:00",
 "publico": 1281,
 "resto": "18 czerwca, 17:00 (1281)",
+"id_mecz": "70080",
+"linhas": [
+"Mirosław Trzeciak 16, 82, Rodrigo 21, Rafał Pawlak 48, Daniel Dubicki 86"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3500,6 +4579,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "18 czerwca, 17:00 (5500)",
+"id_mecz": "70081",
+"linhas": [
+"Daniel Dyluś 45, Andrzej Jasiński II 81, Rafał Kaczmarczyk 83"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3512,6 +4595,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "18 czerwca, 17:00 (3000)",
+"id_mecz": "70082",
+"linhas": [
+"Jacek Berensztajn 36, Sławomir Konkiewicz 44"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3524,6 +4611,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "18 czerwca, 17:00 (2500)",
+"id_mecz": "70083",
+"linhas": [
+"Waldemar Adamczyk 10, Dariusz Romuzga 44, Michał Stolarz 71 - Mirosław Bąk 40, 68, Maciej Mizia 62 (k), Krzysztof Bizacki 75, Mamia Dżikia 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3536,6 +4627,11 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "18 czerwca, 17:00 (5000)",
+"id_mecz": "70084",
+"linhas": [
+"Mariusz Malinowski I 19 - Łukasz Gorszkow 76",
+"W 32. minucie Tomasz Hajto (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3572,6 +4668,10 @@
 "hora": "17:30",
 "publico": 4626,
 "resto": "25 czerwca, 17:30 (4626)",
+"id_mecz": "70086",
+"linhas": [
+"Mariusz Śrutwa 50, 80"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3584,6 +4684,10 @@
 "hora": "17:30",
 "publico": 3382,
 "resto": "25 czerwca, 17:30 (3382)",
+"id_mecz": "70087",
+"linhas": [
+"Sławomir Paluch 17, Roman Skorupa 35, Krzysztof Zagórski 78 - Waldemar Adamczyk 82, 90"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3596,6 +4700,10 @@
 "hora": "17:30",
 "publico": 1200,
 "resto": "25 czerwca, 17:30 (1200)",
+"id_mecz": "70088",
+"linhas": [
+"Piotr Reiss 61 - Sławomir Suchomski 67"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3608,6 +4716,10 @@
 "hora": "17:30",
 "publico": 4500,
 "resto": "25 czerwca, 17:30 (4500)",
+"id_mecz": "70089",
+"linhas": [
+"Grzegorz Pater 13, Adam Dąbrowski 15 (k), Tomasz Kulawik 32, 68, Arkadiusz Wiereszko 90 - Andrzej Jasiński II 61, Arkadiusz Klimek 81"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3620,6 +4732,10 @@
 "hora": "17:30",
 "publico": 18000,
 "resto": "25 czerwca, 17:30 ( 18 000 )",
+"id_mecz": "70090",
+"linhas": [
+"Jacek Dembiński 26, 38, 48, 59, 63 (k) - Grzegorz Skwara 74"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3632,6 +4748,10 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "25 czerwca, 17:30 (5000)",
+"id_mecz": "70091",
+"linhas": [
+"Adam Ledwoń 76 - Cezary Kucharski 24, 56, Tomasz Sokołowski I 26"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },
@@ -3644,6 +4764,10 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "25 czerwca, 17:30 (1500)",
+"id_mecz": "70092",
+"linhas": [
+"Marcin Kuźba 43 - Bogdan Prusek 33"
+],
 "pagina": "I liga 1996/1997",
 "url": "http://www.90minut.pl/liga/0/liga550.html"
 },

@@ -8,6 +8,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "21 lipca, 17:00 (8000)",
+"id_mecz": "4404",
+"linhas": [
+"Kamil Kosowski 50"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -20,6 +24,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "21 lipca, 17:00 (4500)",
+"id_mecz": "4405",
+"linhas": [
+"Michał Chałbiński 28, 56, Paweł Sibik 41 - Dariusz Dudek 10 (s)"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -32,6 +40,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "21 lipca, 17:00 (2000)",
+"id_mecz": "4406",
+"linhas": [
+"Arkadiusz Bąk 4, Maciej Bykowski 32, 68, Igor Gołaszewski 60 (k) - Sebastian Olszar 29"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -44,6 +56,10 @@
 "hora": "17:30",
 "publico": 2500,
 "resto": "21 lipca, 17:30 (2500)",
+"id_mecz": "4410",
+"linhas": [
+"Nerijus Radžius 63, Aleksandr Osipowicz 90"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -56,6 +72,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "28 lipca, 17:00 (2000)",
+"id_mecz": "4423",
+"linhas": [
+"Jarosław Krzyżanowski 13, Ireneusz Kowalski 29, Aleksandr Osipowicz 45 - Piotr Rocki 73"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -68,6 +88,7 @@
 "hora": "17:15",
 "publico": 2500,
 "resto": "28 lipca, 17:15 (2500)",
+"id_mecz": "4424",
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -80,6 +101,11 @@
 "hora": "17:00",
 "publico": 9000,
 "resto": "29 lipca, 17:00 (9000)",
+"id_mecz": "4427",
+"linhas": [
+"Tomasz Frankowski 33, Grzegorz Pater 51 - Kazimierz Moskal 15 (s), Arkadiusz Bąk 81",
+"W 33. minucie Maciej Żurawski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -92,6 +118,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "11 września, 17:00 (2500)",
+"id_mecz": "4502",
+"linhas": [
+"Sławomir Suchomski 88"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -104,6 +134,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "4 sierpnia, 17:00 (2000)",
+"id_mecz": "4438",
+"linhas": [
+"Igor Gołaszewski 58 (k) - Krzysztof Gajtkowski 48, Igor Gołaszewski 53 (s)"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -116,6 +150,10 @@
 "hora": "17:30",
 "publico": 4000,
 "resto": "4 sierpnia, 17:30 (4000)",
+"id_mecz": "4441",
+"linhas": [
+"Sergiusz Wiechowski 73, Mariusz Jop 86, 90 - Kamil Kosowski 72, Olgierd Moskalewicz 84"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -128,6 +166,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "5 sierpnia, 17:00 (6000)",
+"id_mecz": "4443",
+"linhas": [
+"Piotr Rocki 62"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -140,6 +182,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "12 września, 17:00 (4500)",
+"id_mecz": "4507",
+"linhas": [
+"Tomasz Żelazowski 56, 79 - Aleksandr Osipowicz 12"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -152,6 +198,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "11 sierpnia, 17:00 (2000)",
+"id_mecz": "4453",
+"linhas": [
+"Tomasz Moskała 37"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -164,6 +214,11 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "11 sierpnia, 17:00 (4000)",
+"id_mecz": "4454",
+"linhas": [
+"Paweł Sibik 59, Jacek Matyja 84",
+"W 35. minucie Sławomir Suchomski (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -176,6 +231,11 @@
 "hora": "17:15",
 "publico": 2500,
 "resto": "11 sierpnia, 17:15 (2500)",
+"id_mecz": "4455",
+"linhas": [
+"Piotr Gierczak 90 - Mirosław Szymkowiak 39, Tomasz Frankowski 80",
+"W 48. minucie Grzegorz Bonk (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -188,6 +248,10 @@
 "hora": "16:30",
 "publico": 7000,
 "resto": "12 sierpnia, 16:30 (7000)",
+"id_mecz": "4457",
+"linhas": [
+"Arkadiusz Bąk 45"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -200,6 +264,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "17 sierpnia, 17:00 (4000)",
+"id_mecz": "4461",
+"linhas": [
+"Marek Zając 27"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -212,6 +280,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "18 sierpnia, 17:00 (5000)",
+"id_mecz": "4462",
+"linhas": [
+"Adam Bała 20, Tomasz Moskała 37 - Przemysław Cichoń 52, Jarosław Popiela 59"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -224,6 +296,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "18 sierpnia, 17:00 (2500)",
+"id_mecz": "4463",
+"linhas": [
+"Tomasz Romaniuk 28 (k) - Mariusz Malinowski I 32"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -236,6 +312,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "18 sierpnia, 17:30 (2000)",
+"id_mecz": "4465",
+"linhas": [
+"Daniel Bogusz 34 - Sebastian Olszar 56, 85"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -248,6 +328,10 @@
 "hora": "16:00",
 "publico": 7500,
 "resto": "25 sierpnia, 16:00 (7500)",
+"id_mecz": "4478",
+"linhas": [
+"Tomasz Żelazowski 30, Wojciech Małocha 37, Jarosław Popiela 42"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -260,6 +344,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "25 sierpnia, 18:00 (3000)",
+"id_mecz": "4481",
+"linhas": [
+"Stanisław Wróbel 84 - Tomasz Moskała 20"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -272,6 +360,10 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "26 sierpnia, 15:00 (5000)",
+"id_mecz": "4482",
+"linhas": [
+"Maciej Żurawski 48 (k), Grzegorz Niciński 54, 69, Mirosław Szymkowiak 71"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -284,6 +376,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "26 sierpnia, 16:00 (2500)",
+"id_mecz": "4484",
+"linhas": [
+"Maciej Bykowski 65, 70 - Łukasz Sosin 20, 68"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -296,6 +392,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "8 września, 17:00 (3500)",
+"id_mecz": "4495",
+"linhas": [
+"Marek Kubisz 65 - Maciej Żurawski 16, 22, 29, 42, 47"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -308,6 +408,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "8 września, 17:00 (3000)",
+"id_mecz": "4496",
+"linhas": [
+"Piotr Przerywacz 42, Andrzej Niedzielan 45, Nerijus Radžius 81 - Piotr Gierczak 86"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -320,6 +424,10 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "8 września, 17:30 (1500)",
+"id_mecz": "4500",
+"linhas": [
+"Piotr Dziewicki 17, Tomasz Moskal 73, Igor Gołaszewski 87"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -332,6 +440,10 @@
 "hora": "14:30",
 "publico": 2500,
 "resto": "9 września, 14:30 (2500)",
+"id_mecz": "4501",
+"linhas": [
+"Łukasz Sosin 30, Paweł Sibik 61 (k) - Jarosław Popiela 45"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -344,6 +456,11 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "14 września, 19:00 (2000)",
+"id_mecz": "4508",
+"linhas": [
+"Adam Bała 10, 59, Marek Kubisz 50, Mariusz Muszalik 54 - Łukasz Sosin 5, Wojciech Górski 61",
+"W 49. minucie Marek Kubisz (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -356,6 +473,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "15 września, 16:00 (2000)",
+"id_mecz": "4509",
+"linhas": [
+"Enkeleid Dobi 6, Jacek Manuszewski 20"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -368,6 +489,7 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "15 września, 17:30 (1500)",
+"id_mecz": "4512",
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -380,6 +502,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "16 września, 16:00 (3000)",
+"id_mecz": "4513",
+"linhas": [
+"Wojciech Małocha 61"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -392,6 +518,10 @@
 "hora": "15:00",
 "publico": 6000,
 "resto": "22 września, 15:00 (6000)",
+"id_mecz": "4532",
+"linhas": [
+"Tomasz Żelazowski 78 - Piotr Gierczak 26, Adam Kompała 39"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -404,6 +534,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "22 września, 16:00 (3000)",
+"id_mecz": "4533",
+"linhas": [
+"Piotr Rocki 12, Michał Chałbiński 62, Dariusz Dudek 84"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -416,6 +550,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "22 września, 17:30 (3000)",
+"id_mecz": "4537",
+"linhas": [
+"Sergiusz Wiechowski 36, Patryk Rachwał 53"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -428,6 +566,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "23 września, 14:00 (4000)",
+"id_mecz": "4538",
+"linhas": [
+"Igor Gołaszewski 32 (k), Arkadiusz Bąk 88"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -440,6 +582,10 @@
 "hora": "19:00",
 "publico": 1500,
 "resto": "28 września, 19:00 (1500)",
+"id_mecz": "4540",
+"linhas": [
+"Stanisław Wróbel 86 - Marcin Malinowski 14, Paweł Sibik 63 (k), Michał Chałbiński 73"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -452,6 +598,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "29 września, 16:00 (2000)",
+"id_mecz": "4542",
+"linhas": [
+"Edward Cecot 3, Ireneusz Kowalski 35, 84, Tomasz Romaniuk 74 (k) - Tomasz Żelazowski 7, 53, Rafał Lasocki 60"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -464,6 +614,10 @@
 "hora": "14:30",
 "publico": 7000,
 "resto": "30 września, 14:30 (7000)",
+"id_mecz": "4545",
+"linhas": [
+"Olgierd Moskalewicz 76, Maciej Żurawski 90"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -476,6 +630,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "30 września, 16:00 (2000)",
+"id_mecz": "4546",
+"linhas": [
+"Krzysztof Gajtkowski 13, Tomasz Moskała 15"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -488,6 +646,10 @@
 "hora": "15:00",
 "publico": 2500,
 "resto": "13 października, 15:00 (2500)",
+"id_mecz": "4573",
+"linhas": [
+"Igor Gołaszewski 45 (k), Maciej Bykowski 89"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -500,6 +662,10 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "13 października, 17:30 (5000)",
+"id_mecz": "4577",
+"linhas": [
+"Marek Szemoński 80 - Łukasz Sosin 5, 62"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -512,6 +678,10 @@
 "hora": "14:30",
 "publico": 7000,
 "resto": "14 października, 14:30 (7000)",
+"id_mecz": "4578",
+"linhas": [
+"Dickson Choto 1 (s), Maciej Żurawski 90 (k) - Grzegorz Lekki 21"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -524,6 +694,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "14 października, 14:30 (3000)",
+"id_mecz": "4579",
+"linhas": [
+"Aleksandr Osipowicz 15, Marcin Kubsik 87 - Marek Kubisz 19 (k), Adam Bała 57"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -536,6 +710,10 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "20 października, 14:00 (5000)",
+"id_mecz": "4581",
+"linhas": [
+"Tomasz Żelazowski 31"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -548,6 +726,11 @@
 "hora": "14:00",
 "publico": 3500,
 "resto": "20 października, 14:00 (3500)",
+"id_mecz": "4582",
+"linhas": [
+"Arkadiusz Bąk 20, 36, Maciej Bykowski 63, 72",
+"W 17. minucie Igor Gołaszewski (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -560,6 +743,10 @@
 "hora": "17:15",
 "publico": 2000,
 "resto": "20 października, 17:15 (2000)",
+"id_mecz": "4585",
+"linhas": [
+"Robert Kolasa 68 (k) - Sławomir Suchomski 73"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -572,6 +759,10 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "21 października, 14:30 (5000)",
+"id_mecz": "4586",
+"linhas": [
+"Łukasz Sosin 45"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -584,6 +775,10 @@
 "hora": "14:30",
 "publico": 4000,
 "resto": "26 października, 14:30 (4000)",
+"id_mecz": "4588",
+"linhas": [
+"Enkeleid Dobi 59, Jarosław Krzyżanowski 79, Bogusław Lizak 81 - Mauro Cantoro 45, Maciej Żurawski 51, 65, Kamil Kosowski 89"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -596,6 +791,11 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "26 października, 19:00 (5000)",
+"id_mecz": "4589",
+"linhas": [
+"Tomasz Moskała 23",
+"W 65. minucie Marek Kubisz (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -608,6 +808,10 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "27 października, 15:00 (4000)",
+"id_mecz": "4592",
+"linhas": [
+"Łukasz Sosin 27, Jacek Matyja 37, Ariel Jakubowski 87"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -620,6 +824,7 @@
 "hora": "17:30",
 "publico": 3500,
 "resto": "27 października, 17:30 (3500)",
+"id_mecz": "4595",
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -632,6 +837,10 @@
 "hora": "13:30",
 "publico": 1000,
 "resto": "3 listopada, 13:30 (1000)",
+"id_mecz": "4596",
+"linhas": [
+"Adam Kompała 7, Stanisław Wróbel 66 - Marcin Adamski 63, Bogusław Lizak 79"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -644,6 +853,10 @@
 "hora": "13:30",
 "publico": 4500,
 "resto": "3 listopada, 13:30 (4500)",
+"id_mecz": "4597",
+"linhas": [
+"Michał Chałbiński 37, 81, Paweł Sibik 86"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -656,6 +869,11 @@
 "hora": "13:30",
 "publico": 3500,
 "resto": "3 listopada, 13:30 (3500)",
+"id_mecz": "4598",
+"linhas": [
+"Igor Gołaszewski 6, Mariusz Malinowski I 38, Mateusz Bartczak 66 (k)",
+"W 85. minucie Sławomir Rutka (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -668,6 +886,10 @@
 "hora": "13:30",
 "publico": 6000,
 "resto": "3 listopada, 13:30 (6000)",
+"id_mecz": "4599",
+"linhas": [
+"Maciej Żurawski 21, Mirosław Szymkowiak 64, Mauro Cantoro 86"
+],
 "pagina": "I liga 2001/2002, grupa: A",
 "url": "http://www.90minut.pl/liga/0/liga39.html"
 },
@@ -680,6 +902,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "21 lipca, 17:00 (3000)",
+"id_mecz": "4407",
+"linhas": [
+"Tomasz Dawidowski 38, 73, Mariusz Kukiełka 46"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -692,6 +918,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "21 lipca, 17:00 (2500)",
+"id_mecz": "4408",
+"linhas": [
+"Krzysztof Bizacki 14, Mariusz Śrutwa 30 - Abel Salami 79"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -704,6 +934,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "21 lipca, 17:00 (5000)",
+"id_mecz": "4409",
+"linhas": [
+"Sławomir Nazaruk 41"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -716,6 +950,11 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "22 lipca, 17:00 (4500)",
+"id_mecz": "4411",
+"linhas": [
+"Jerzy Podbrożny 20, 90, Robert Dymkowski 50",
+"W 90. minucie Mirosław Kalita (RKS Radomsko) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -728,6 +967,10 @@
 "hora": "20:00",
 "publico": 0,
 "resto": "27 lipca, 20:00 (0)",
+"id_mecz": "4421",
+"linhas": [
+"Mariusz Piekarski 85 - Jacek Dembiński 33, Tomasz Dawidowski 38"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -740,6 +983,7 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "28 lipca, 15:00 (5000)",
+"id_mecz": "4422",
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -752,6 +996,7 @@
 "hora": "17:30",
 "publico": 9000,
 "resto": "28 lipca, 17:30 (9000)",
+"id_mecz": "4425",
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -764,6 +1009,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "28 lipca, 17:30 (2000)",
+"id_mecz": "4426",
+"linhas": [
+"Krzysztof Kłosiński 29, Grzegorz Rasiak 38 - Michał Stolarz 1, Krzysztof Szewczyk 52, Piotr Włodarczyk 63, Remigiusz Jezierski 90"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -776,6 +1025,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "3 sierpnia, 19:00 (5000)",
+"id_mecz": "4437",
+"linhas": [
+"Łukasz Surma 30 (s), Bartosz Karwan 33, 84, Cezary Kucharski 77"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -788,6 +1041,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "4 sierpnia, 17:00 (5000)",
+"id_mecz": "4439",
+"linhas": [
+"Jacek Dembiński 16 - Maciej Stolarczyk 36"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -800,6 +1057,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "4 sierpnia, 17:00 (5000)",
+"id_mecz": "4440",
+"linhas": [
+"Sławomir Nazaruk 43 - Piotr Bajera 64, Krzysztof Kowalczyk 66"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -812,6 +1073,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "4 sierpnia, 17:30 (3000)",
+"id_mecz": "4442",
+"linhas": [
+"Grzegorz Rasiak 35"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -824,6 +1089,10 @@
 "hora": "17:30",
 "publico": 3500,
 "resto": "11 sierpnia, 17:30 (3500)",
+"id_mecz": "4456",
+"linhas": [
+"Andrzej Dziuba 30"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -836,6 +1105,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "12 sierpnia, 17:00 (3000)",
+"id_mecz": "4458",
+"linhas": [
+"Cezary Kucharski 67 - Krzysztof Kłosiński 66"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -848,6 +1121,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "12 sierpnia, 17:00 (7000)",
+"id_mecz": "4459",
+"linhas": [
+"Paweł Holc 51 (k) - Kazimierz Węgrzyn 33"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -860,6 +1137,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "12 sierpnia, 17:00 (6000)",
+"id_mecz": "4460",
+"linhas": [
+"Piotr Włodarczyk 6 (k) - Jarosław Bieniuk 12, Marek Zieńczuk 29"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -872,6 +1153,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "18 sierpnia, 17:00 (2500)",
+"id_mecz": "4464",
+"linhas": [
+"Tomasz Dawidowski 36 (k), Marek Zieńczuk 45, Mariusz Kukiełka 80 - Krzysztof Kowalczyk 25, Marcin Florek 70"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -884,6 +1169,10 @@
 "hora": "17:30",
 "publico": 2500,
 "resto": "18 sierpnia, 17:30 (2500)",
+"id_mecz": "4466",
+"linhas": [
+"Jacek Paszulewicz 3, Odartey Lamptey 38, 69, Jarosław Araszkiewicz 76 - Bartłomiej Jamróz 72"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -896,6 +1185,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "18 sierpnia, 17:30 (3000)",
+"id_mecz": "4467",
+"linhas": [
+"Radosław Wróblewski 22, Stanko Svitlica 34 - Artur Prokop 7 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -908,6 +1201,11 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "18 sierpnia, 17:30 (5000)",
+"id_mecz": "4468",
+"linhas": [
+"Maciej Kaczorowski 6, Dariusz Dźwigała 13 - Dariusz Filipczak 90",
+"W 27. minucie Piotr Włodarczyk (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -920,6 +1218,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "25 sierpnia, 16:00 (2000)",
+"id_mecz": "4479",
+"linhas": [
+"Krzysztof Bizacki 4, Mariusz Śrutwa 74 - Krzysztof Szewczyk 42, Rafał Naskręt 83"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -932,6 +1234,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "25 sierpnia, 17:00 (3500)",
+"id_mecz": "4480",
+"linhas": [
+"Mirosław Kalita 13, Radosław Kowalczyk 58 - Tomasz Dawidowski 29, Mariusz Kukiełka 85"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -944,6 +1250,11 @@
 "hora": "15:00",
 "publico": 9000,
 "resto": "26 sierpnia, 15:00 (9000)",
+"id_mecz": "4483",
+"linhas": [
+"Tomasz Lenart 37 - Cezary Kucharski 17, 67, Stanko Svitlica 20, 90, Adam Majewski 73, Bartosz Karwan 79",
+"W 90. minucie Paweł Holc (Stomil Olsztyn) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -956,6 +1267,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "26 sierpnia, 17:30 (3000)",
+"id_mecz": "4485",
+"linhas": [
+"Dariusz Dźwigała 20"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -968,6 +1283,10 @@
 "hora": "20:00",
 "publico": 6500,
 "resto": "7 września, 20:00 (6500)",
+"id_mecz": "4494",
+"linhas": [
+"Tomasz Jarzębowski 9, Jacek Magiera 51, Bartosz Karwan 59"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -980,6 +1299,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "8 września, 17:00 (1000)",
+"id_mecz": "4497",
+"linhas": [
+"Marek Zieńczuk 87, Grzegorz Król 90"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -992,6 +1315,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "8 września, 17:00 (2000)",
+"id_mecz": "4498",
+"linhas": [
+"Grzegorz Rasiak 14, Odartey Lamptey 79"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1004,6 +1331,7 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "8 września, 17:00 (3000)",
+"id_mecz": "4499",
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1016,6 +1344,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "15 września, 16:00 (3000)",
+"id_mecz": "4510",
+"linhas": [
+"Robert Górski 37"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1028,6 +1360,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "15 września, 16:30 (3000)",
+"id_mecz": "4511",
+"linhas": [
+"Robert Dymkowski 17, Jerzy Podbrożny 85 - Igor Sypniewski 71"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1040,6 +1376,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "16 września, 16:30 (3000)",
+"id_mecz": "4514",
+"linhas": [
+"Grzegorz Rasiak 57 - Jarosław Bieniuk 90"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1052,6 +1392,10 @@
 "hora": "16:30",
 "publico": 6000,
 "resto": "16 września, 16:30 (6000)",
+"id_mecz": "4515",
+"linhas": [
+"Łukasz Mierzejewski 19, Bartosz Karwan 39 (k), Moussa Yahaya 70 - Ireneusz Gortowski 30, Dariusz Sztylka 33, Remigiusz Jezierski 35, 57"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1064,6 +1408,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "22 września, 16:00 (3000)",
+"id_mecz": "4534",
+"linhas": [
+"Mirosław Kalita 45, Igor Sypniewski 56"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1076,6 +1424,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "22 września, 16:00 (2500)",
+"id_mecz": "4535",
+"linhas": [
+"Mariusz Śrutwa 21, 37, 90"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1088,6 +1440,10 @@
 "hora": "16:30",
 "publico": 5000,
 "resto": "22 września, 16:30 (5000)",
+"id_mecz": "4536",
+"linhas": [
+"Sławomir Nazaruk 7, Ireneusz Gortowski 17, Remigiusz Jezierski 52, 60 - Benedykt Nocoń 20, Piotr Stokowiec 43, Grzegorz Rasiak 67"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1100,6 +1456,11 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "23 września, 17:00 (5000)",
+"id_mecz": "4539",
+"linhas": [
+"Bartosz Bosacki 81 - Moussa Yahaya 16, Cezary Kucharski 79",
+"W 44. minucie Bartosz Karwan (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1112,6 +1473,10 @@
 "hora": "15:30",
 "publico": 2500,
 "resto": "29 września, 15:30 (2500)",
+"id_mecz": "4541",
+"linhas": [
+"Maciej Stolarczyk 10, Veselin Đoković 41, Robert Dymkowski 81 - Leszek Pokładowski 69 (s)"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1124,6 +1489,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "29 września, 16:00 (1500)",
+"id_mecz": "4543",
+"linhas": [
+"Igor Sypniewski 66, Marcin Folc 84"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1136,6 +1505,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "29 września, 16:00 (3500)",
+"id_mecz": "4544",
+"linhas": [
+"Piotr Bajera 26, Abel Salami 64, Paweł Holc 67 - Dariusz Filipczak 84"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1148,6 +1521,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "30 września, 17:00 (6000)",
+"id_mecz": "4547",
+"linhas": [
+"Bartosz Karwan 15 - Krzysztof Bizacki 26"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1160,6 +1537,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "12 października, 19:00 (2000)",
+"id_mecz": "4572",
+"linhas": [
+"Marek Zieńczuk 53 - Marcin Wasilewski 2"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1172,6 +1553,10 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "13 października, 15:00 (4000)",
+"id_mecz": "4574",
+"linhas": [
+"Grzegorz Rasiak 21, 55 (k) - Cezary Kucharski 23, Bartosz Karwan 37, Mariusz Piekarski 85"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1184,6 +1569,10 @@
 "hora": "15:30",
 "publico": 4500,
 "resto": "13 października, 15:30 (4500)",
+"id_mecz": "4575",
+"linhas": [
+"Radosław Biliński 42, Dariusz Gęsior 73 (k), Jerzy Podbrożny 77"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1196,6 +1585,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "13 października, 16:00 (2500)",
+"id_mecz": "4576",
+"linhas": [
+"Mariusz Śrutwa 13"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1208,6 +1601,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "19 października, 19:00 (3000)",
+"id_mecz": "4580",
+"linhas": [
+"Tomasz Fornalik 47, Mariusz Śrutwa 69 (k), Rafał Grzelak 86"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1220,6 +1617,7 @@
 "hora": "14:00",
 "publico": 2000,
 "resto": "20 października, 14:00 (2000)",
+"id_mecz": "4583",
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1232,6 +1630,10 @@
 "hora": "15:00",
 "publico": 6000,
 "resto": "20 października, 15:00 (6000)",
+"id_mecz": "4584",
+"linhas": [
+"Paweł Drumlak 29, 58, Kazimierz Węgrzyn 39, Jerzy Podbrożny 84 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1244,6 +1646,7 @@
 "hora": "14:30",
 "publico": 6000,
 "resto": "21 października, 14:30 (6000)",
+"id_mecz": "4587",
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1256,6 +1659,10 @@
 "hora": "14:30",
 "publico": 2500,
 "resto": "27 października, 14:30 (2500)",
+"id_mecz": "4590",
+"linhas": [
+"Grzegorz Rasiak 48 (k), Kazimierz Węgrzyn 56 (s)"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1268,6 +1675,10 @@
 "hora": "14:45",
 "publico": 4000,
 "resto": "27 października, 14:45 (4000)",
+"id_mecz": "4591",
+"linhas": [
+"Remigiusz Jezierski 14"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1280,6 +1691,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "27 października, 17:00 (1500)",
+"id_mecz": "4593",
+"linhas": [
+"Grzegorz Król 49 (k), 76, 81, Marek Zieńczuk 51, Mariusz Kukiełka 71"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1292,6 +1707,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "27 października, 17:00 (5500)",
+"id_mecz": "4594",
+"linhas": [
+"Aleksandar Vuković 9, Cezary Kucharski 52"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1304,6 +1723,10 @@
 "hora": "13:30",
 "publico": 8000,
 "resto": "4 listopada, 13:30 (8000)",
+"id_mecz": "4600",
+"linhas": [
+"Aleksandar Vuković 10, Stanko Svitlica 19, Cezary Kucharski 39"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1316,6 +1739,11 @@
 "hora": "13:30",
 "publico": 3000,
 "resto": "4 listopada, 13:30 (3000)",
+"id_mecz": "4601",
+"linhas": [
+"Igor Sypniewski 63 (k)",
+"W 66. minucie Igor Sypniewski (RKS Radomsko) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1328,6 +1756,10 @@
 "hora": "13:30",
 "publico": 4000,
 "resto": "4 listopada, 13:30 (4000)",
+"id_mecz": "4602",
+"linhas": [
+"Mariusz Śrutwa 45 (k), 90 (k) - Jacek Dembiński 28, Mariusz Kukiełka 57 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1340,6 +1772,10 @@
 "hora": "13:30",
 "publico": 3000,
 "resto": "4 listopada, 13:30 (3000)",
+"id_mecz": "4603",
+"linhas": [
+"W 30. minucie Grzegorz Rasiak (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: B",
 "url": "http://www.90minut.pl/liga/0/liga40.html"
 },
@@ -1352,6 +1788,10 @@
 "hora": "20:00",
 "publico": 5500,
 "resto": "16 listopada, 20:00 (5500)",
+"id_mecz": "4612",
+"linhas": [
+"Tomasz Sokołowski I 34 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1364,6 +1804,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "16 listopada, 20:00 (3000)",
+"id_mecz": "4613",
+"linhas": [
+"Mariusz Śrutwa 28, Krzysztof Bizacki 59, Jan Woś 69 - Igor Gołaszewski 41"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1376,6 +1820,7 @@
 "hora": "13:00",
 "publico": 1500,
 "resto": "17 listopada, 13:00 (1500)",
+"id_mecz": "4614",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1388,6 +1833,10 @@
 "hora": "13:00",
 "publico": 6000,
 "resto": "18 listopada, 13:00 (6000)",
+"id_mecz": "4619",
+"linhas": [
+"Mauro Cantoro 27, Maciej Żurawski 41, 90"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1400,6 +1849,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "23 listopada, 19:00 (7000)",
+"id_mecz": "4625",
+"linhas": [
+"Marek Kubisz 41, Marcin Janus 43 - Jan Woś 39"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1412,6 +1865,10 @@
 "hora": "13:00",
 "publico": 5000,
 "resto": "24 listopada, 13:00 (5000)",
+"id_mecz": "4626",
+"linhas": [
+"Maciej Żurawski 40"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1424,6 +1881,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "24 listopada, 17:00 (1000)",
+"id_mecz": "4630",
+"linhas": [
+"Jacek Dembiński 21, Grzegorz Król 23 - Łukasz Sosin 75"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1436,6 +1897,7 @@
 "hora": "13:00",
 "publico": 2000,
 "resto": "25 listopada, 13:00 (2000)",
+"id_mecz": "4631",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1448,6 +1910,10 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "1 marca, 19:00 (8000)",
+"id_mecz": "19058",
+"linhas": [
+"Jacek Magiera 65, Sylwester Czereszewski 80, Cezary Kucharski 90 - Marek Zieńczuk 33, Jacek Dembiński 88"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1460,6 +1926,10 @@
 "hora": "14:30",
 "publico": 4500,
 "resto": "2 marca, 14:30 (4500)",
+"id_mecz": "19059",
+"linhas": [
+"Krzysztof Gajtkowski 26"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1472,6 +1942,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "2 marca, 14:30 (3000)",
+"id_mecz": "19060",
+"linhas": [
+"Mariusz Malinowski I 35, Bartosz Tarachulski 66"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1484,6 +1958,10 @@
 "hora": "14:30",
 "publico": 9000,
 "resto": "3 marca, 14:30 (9000)",
+"id_mecz": "19065",
+"linhas": [
+"Maciej Żurawski 43, 90 (k) - Krzysztof Bizacki 27"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1496,6 +1974,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "8 marca, 19:00 ( 10 000 )",
+"id_mecz": "19068",
+"linhas": [
+"Robert Dymkowski 29, Piotr Dubiela 90 - Sylwester Czereszewski 70, Cezary Kucharski 79"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1508,6 +1990,10 @@
 "hora": "14:30",
 "publico": 4000,
 "resto": "9 marca, 14:30 (4000)",
+"id_mecz": "19069",
+"linhas": [
+"Bartosz Tarachulski 6, 87, Igor Gołaszewski 18, Sebastian Kęska 85 - Mirosław Szymkowiak 12, Tomasz Frankowski 54"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1520,6 +2006,11 @@
 "hora": "14:30",
 "publico": 4000,
 "resto": "9 marca, 14:30 (4000)",
+"id_mecz": "19070",
+"linhas": [
+"Paweł Sibik 34",
+"W 38. minucie Mariusz Śrutwa (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1532,6 +2023,11 @@
 "hora": "14:30",
 "publico": 1000,
 "resto": "9 marca, 14:30 (1000)",
+"id_mecz": "19071",
+"linhas": [
+"Jacek Kowalczyk 45 (s), Remigiusz Sobociński 79, 83, Jacek Dembiński 82",
+"W 17. minucie Grzegorz Król (Amica Wronki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1544,6 +2040,11 @@
 "hora": "20:00",
 "publico": 13000,
 "resto": "15 marca, 20:00 ( 13 000 )",
+"id_mecz": "19076",
+"linhas": [
+"Bartosz Karwan 76",
+"W 45. minucie Tomasz Sokołowski I (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1556,6 +2057,10 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "16 marca, 14:30 (5000)",
+"id_mecz": "19077",
+"linhas": [
+"Paweł Skrzypek 57, Leszek Pokładowski 90"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1568,6 +2073,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "16 marca, 14:30 (3000)",
+"id_mecz": "19078",
+"linhas": [
+"Artur Andruszczak 43, Krzysztof Gajtkowski 61 - Łukasz Sosin 40"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1580,6 +2089,10 @@
 "hora": "18:15",
 "publico": 1500,
 "resto": "16 marca, 18:15 (1500)",
+"id_mecz": "19082",
+"linhas": [
+"Remigiusz Sobociński 64, Dariusz Gęsior 69"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1592,6 +2105,10 @@
 "hora": "15:00",
 "publico": 7000,
 "resto": "19 marca, 15:00 (7000)",
+"id_mecz": "19084",
+"linhas": [
+"Marcin Baszczyński 42 - Krzysztof Gajtkowski 41"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1604,6 +2121,10 @@
 "hora": "15:00",
 "publico": 1500,
 "resto": "19 marca, 15:00 (1500)",
+"id_mecz": "19085",
+"linhas": [
+"Mateusz Bartczak 29"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1616,6 +2137,10 @@
 "hora": "15:15",
 "publico": 3000,
 "resto": "20 marca, 15:15 (3000)",
+"id_mecz": "19087",
+"linhas": [
+"Sylwester Czereszewski 42"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1628,6 +2153,7 @@
 "hora": "18:30",
 "publico": 1500,
 "resto": "20 marca, 18:30 (1500)",
+"id_mecz": "19090",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1640,6 +2166,11 @@
 "hora": "20:00",
 "publico": 2500,
 "resto": "22 marca, 20:00 (2500)",
+"id_mecz": "19092",
+"linhas": [
+"Tomasz Dawidowski 19, Jarosław Bieniuk 85 - Igor Sypniewski 75",
+"W 82. minucie Mauro Cantoro (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1652,6 +2183,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "23 marca, 14:30 (3000)",
+"id_mecz": "19093",
+"linhas": [
+"Dariusz Dźwigała 5 (k), Robert Dymkowski 56 - Michał Chałbiński 71"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1664,6 +2199,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "23 marca, 14:30 (3000)",
+"id_mecz": "19094",
+"linhas": [
+"W 18. minucie Marcin Janus (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1676,6 +2215,10 @@
 "hora": "18:15",
 "publico": 8000,
 "resto": "23 marca, 18:15 (8000)",
+"id_mecz": "19098",
+"linhas": [
+"Sylwester Czereszewski 51, Tomasz Kiełbowicz 82 - Marek Suker 37"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1688,6 +2231,10 @@
 "hora": "14:30",
 "publico": 2500,
 "resto": "30 marca, 14:30 (2500)",
+"id_mecz": "19874",
+"linhas": [
+"W 25. minucie Jan Woś (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1700,6 +2247,10 @@
 "hora": "14:30",
 "publico": 9000,
 "resto": "30 marca, 14:30 (9000)",
+"id_mecz": "19875",
+"linhas": [
+"Maciej Żurawski 29 (k) - Łukasz Sosin 71 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1712,6 +2263,10 @@
 "hora": "14:30",
 "publico": 6000,
 "resto": "30 marca, 14:30 (6000)",
+"id_mecz": "19876",
+"linhas": [
+"Mirosław Sznaucner 33, Marek Świerczewski 52 (k), Krzysztof Gajtkowski 73 - Cezary Kucharski 12, Sylwester Czereszewski 30, Stanko Svitlica 83"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1724,6 +2279,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "30 marca, 18:00 (4000)",
+"id_mecz": "19880",
+"linhas": [
+"Grzegorz Król 88"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1736,6 +2295,10 @@
 "hora": "20:00",
 "publico": 13000,
 "resto": "5 kwietnia, 20:00 ( 13 000 )",
+"id_mecz": "19881",
+"linhas": [
+"Sylwester Czereszewski 33, Tomasz Sokołowski I 79, Stanko Svitlica 90"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1748,6 +2311,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "6 kwietnia, 16:00 (3000)",
+"id_mecz": "19882",
+"linhas": [
+"Krzysztof Piskuła 9 (s), Łukasz Sosin 10 - Grzegorz Król 32, 34"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1760,6 +2327,10 @@
 "hora": "18:15",
 "publico": 4500,
 "resto": "6 kwietnia, 18:15 (4500)",
+"id_mecz": "19887",
+"linhas": [
+"Mariusz Śrutwa 42, Bartłomiej Jamróz 77"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1772,6 +2343,10 @@
 "hora": "18:00",
 "publico": 12000,
 "resto": "7 kwietnia, 18:00 ( 12 000 )",
+"id_mecz": "19888",
+"linhas": [
+"Jacek Kosmalski 54 - Maciej Żurawski 37 (k), Tomasz Frankowski 68"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1784,6 +2359,7 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "12 kwietnia, 19:00 (6000)",
+"id_mecz": "19910",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1796,6 +2372,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "13 kwietnia, 16:00 (1500)",
+"id_mecz": "19911",
+"linhas": [
+"Mariusz Malinowski I 20 (k), Maciej Bykowski 86 - Marek Saganowski 70"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1808,6 +2388,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "13 kwietnia, 16:00 (4000)",
+"id_mecz": "19912",
+"linhas": [
+"Krzysztof Gajtkowski 78"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1820,6 +2404,10 @@
 "hora": "18:15",
 "publico": 3500,
 "resto": "13 kwietnia, 18:15 (3500)",
+"id_mecz": "19916",
+"linhas": [
+"Mamia Dżikia 22 - Tomasz Frankowski 68, Maciej Żurawski 81"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1832,6 +2420,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "19 kwietnia, 20:00 ( 10 000 )",
+"id_mecz": "20007",
+"linhas": [
+"Kazimierz Moskal 7, Maciej Żurawski 21, 26 (k), Tomasz Frankowski 79 (k) - Wojciech Szymanek 13"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1844,6 +2436,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "20 kwietnia, 16:00 (2500)",
+"id_mecz": "20008",
+"linhas": [
+"Marcin Nowacki 28, Marek Saganowski 47, Jacek Matyja 87 - Jan Woś 5"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1856,6 +2452,10 @@
 "hora": "18:15",
 "publico": 10000,
 "resto": "20 kwietnia, 18:15 ( 10 000 )",
+"id_mecz": "20013",
+"linhas": [
+"Cezary Kucharski 21"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1868,6 +2468,11 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "21 kwietnia, 17:00 (4500)",
+"id_mecz": "20014",
+"linhas": [
+"Jerzy Podbrożny 58 (k)",
+"W 4. minucie Marek Świerczewski (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1880,6 +2485,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "24 kwietnia, 16:00 (2000)",
+"id_mecz": "20015",
+"linhas": [
+"Marcin Kuś 35, Igor Gołaszewski 41, Paweł Skrzypek 55 (s), Maciej Bykowski 60, Bartosz Tarachulski 79"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1892,6 +2501,7 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "24 kwietnia, 16:00 (2000)",
+"id_mecz": "20016",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1904,6 +2514,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "24 kwietnia, 16:00 (1000)",
+"id_mecz": "20017",
+"linhas": [
+"Mamia Dżikia 69, Łukasz Surma 76 - Tomasz Dawidowski 19"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1916,6 +2530,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "24 kwietnia, 19:00 ( 10 000 )",
+"id_mecz": "20021",
+"linhas": [
+"Tomasz Frankowski 2 - Stanko Svitlica 69"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1928,6 +2546,7 @@
 "hora": "17:15",
 "publico": 16000,
 "resto": "28 kwietnia, 17:15 ( 16 000 )",
+"id_mecz": "20027",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1940,6 +2559,10 @@
 "hora": "17:15",
 "publico": 4000,
 "resto": "28 kwietnia, 17:15 (4000)",
+"id_mecz": "20028",
+"linhas": [
+"Tomasz Frankowski 74"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1952,6 +2575,10 @@
 "hora": "17:15",
 "publico": 2000,
 "resto": "28 kwietnia, 17:15 (2000)",
+"id_mecz": "20029",
+"linhas": [
+"Dariusz Dźwigała 49 (k) - Jan Woś 8"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1964,6 +2591,10 @@
 "hora": "17:15",
 "publico": 1500,
 "resto": "28 kwietnia, 17:15 (1500)",
+"id_mecz": "20030",
+"linhas": [
+"Tomasz Dawidowski 14, 73, Piotr Dziewicki 26 (s), Jacek Dembiński 45"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1976,6 +2607,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "4 maja, 17:00 (3500)",
+"id_mecz": "20031",
+"linhas": [
+"Bartłomiej Jamróz 90 - Cezary Kucharski 29"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -1988,6 +2623,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "4 maja, 17:00 (6000)",
+"id_mecz": "20032",
+"linhas": [
+"Tomasz Frankowski 26"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -2000,6 +2639,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "4 maja, 17:00 (2500)",
+"id_mecz": "20033",
+"linhas": [
+"Dariusz Dudek 41 - Jacek Kosmalski 80"
+],
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -2012,6 +2655,7 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "4 maja, 17:00 (3000)",
+"id_mecz": "20034",
 "pagina": "I liga 2001/2002, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/0/liga41.html"
 },
@@ -2024,6 +2668,11 @@
 "hora": "13:00",
 "publico": 2000,
 "resto": "17 listopada, 13:00 (2000)",
+"id_mecz": "4615",
+"linhas": [
+"Rafał Witkowski 31 - Edward Cecot 6, Ireneusz Kowalski 45",
+"W 47. minucie Rafał Witkowski (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2036,6 +2685,7 @@
 "hora": "13:00",
 "publico": 3000,
 "resto": "17 listopada, 13:00 (3000)",
+"id_mecz": "4616",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2048,6 +2698,10 @@
 "hora": "13:00",
 "publico": 1500,
 "resto": "17 listopada, 13:00 (1500)",
+"id_mecz": "4617",
+"linhas": [
+"Remigiusz Jezierski 89, Piotr Jawny 90 - Tomasz Żelazowski 51, 79"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2060,6 +2714,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "17 listopada, 17:00 (3000)",
+"id_mecz": "4618",
+"linhas": [
+"Marcin Zając 26, Daniel Bogusz 45 - Bogdan Jóźwiak 10, Marcin Folc 58"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2072,6 +2730,10 @@
 "hora": "13:00",
 "publico": 500,
 "resto": "23 listopada, 13:00 (500)",
+"id_mecz": "4624",
+"linhas": [
+"Marcin Ludwikowski 28 (s) - Patryk Rachwał 39"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2084,6 +2746,7 @@
 "hora": "13:00",
 "publico": 1000,
 "resto": "24 listopada, 13:00 (1000)",
+"id_mecz": "4627",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2096,6 +2759,7 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "24 listopada, 13:00 (4000)",
+"id_mecz": "4628",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2108,6 +2772,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "24 listopada, 16:00 (2000)",
+"id_mecz": "4629",
+"linhas": [
+"Błażej Radler 90"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2120,6 +2788,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "2 marca, 14:30 (3000)",
+"id_mecz": "19061",
+"linhas": [
+"Dariusz Jackiewicz 75 (k), Krzysztof Kłosiński 88 - Piotr Gierczak 41, Stanisław Wróbel 69, 89"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2132,6 +2804,11 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "2 marca, 14:30 (5000)",
+"id_mecz": "19062",
+"linhas": [
+"Abel Salami 65, Dariusz Preis 69 - Grzegorz Niciński 11, Ireneusz Kowalski 23",
+"W 85. minucie Zbigniew Grzybowski (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2144,6 +2821,10 @@
 "hora": "14:30",
 "publico": 6000,
 "resto": "2 marca, 14:30 (6000)",
+"id_mecz": "19063",
+"linhas": [
+"Piotr Jawny 68 - Sławomir Wojciechowski 62, Marcin Bojarski 78"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2156,6 +2837,10 @@
 "hora": "18:15",
 "publico": 7500,
 "resto": "2 marca, 18:15 (7500)",
+"id_mecz": "19064",
+"linhas": [
+"Arkadiusz Bąk 31, Damian Seweryn 61"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2168,6 +2853,10 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "9 marca, 14:30 (5000)",
+"id_mecz": "19072",
+"linhas": [
+"Maciej Terlecki 65 - Artur Januszewski 6 (s)"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2180,6 +2869,10 @@
 "hora": "14:30",
 "publico": 1500,
 "resto": "9 marca, 14:30 (1500)",
+"id_mecz": "19073",
+"linhas": [
+"Damian Seweryn 51"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2192,6 +2885,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "9 marca, 14:30 (3000)",
+"id_mecz": "19074",
+"linhas": [
+"Grzegorz Niciński 1 - Marcin Bojarski 17"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2204,6 +2901,10 @@
 "hora": "14:30",
 "publico": 4000,
 "resto": "10 marca, 14:30 (4000)",
+"id_mecz": "19075",
+"linhas": [
+"Piotr Cetnarowicz 50, Jacek Dąbrowski 65"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2216,6 +2917,12 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "16 marca, 14:30 (5000)",
+"id_mecz": "19079",
+"linhas": [
+"Mirosław Siara 79 - Dariusz Jackiewicz 77, Tomasz Wieszczycki 89",
+"W 8. minucie Rafał Lasocki (KSZO Ostrowiec Świętokrzyski) nie wykorzystał rzutu karnego.",
+"W 31. minucie Grzegorz Rasiak (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2228,6 +2935,7 @@
 "hora": "14:30",
 "publico": 3500,
 "resto": "16 marca, 14:30 (3500)",
+"id_mecz": "19080",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2240,6 +2948,10 @@
 "hora": "14:30",
 "publico": 5500,
 "resto": "16 marca, 14:30 (5500)",
+"id_mecz": "19081",
+"linhas": [
+"Piotr Gierczak 39 - Bartosz Ślusarski 29"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2252,6 +2964,10 @@
 "hora": "14:30",
 "publico": 6500,
 "resto": "17 marca, 14:30 (6500)",
+"id_mecz": "19083",
+"linhas": [
+"Edward Cecot 80"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2264,6 +2980,7 @@
 "hora": "14:30",
 "publico": 1000,
 "resto": "20 marca, 14:30 (1000)",
+"id_mecz": "19086",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2276,6 +2993,10 @@
 "hora": "15:30",
 "publico": 1000,
 "resto": "20 marca, 15:30 (1000)",
+"id_mecz": "19088",
+"linhas": [
+"Grzegorz Rasiak 52 - Tomasz Lenart 21, Marek Kwiatkowski II 25"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2288,6 +3009,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "20 marca, 15:30 (3000)",
+"id_mecz": "19089",
+"linhas": [
+"Marcin Folc 28, 83, Dawid Banaczek 57"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2300,6 +3025,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "20 marca, 19:00 (6000)",
+"id_mecz": "19091",
+"linhas": [
+"Arkadiusz Bąk 71 (k), Maxwell Kalu 89"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2312,6 +3041,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "23 marca, 14:30 (3000)",
+"id_mecz": "19095",
+"linhas": [
+"Tomasz Moskała 15, Dariusz Jackiewicz 89"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2324,6 +3057,10 @@
 "hora": "14:30",
 "publico": 4500,
 "resto": "23 marca, 14:30 (4500)",
+"id_mecz": "19096",
+"linhas": [
+"Jarosław Popiela 33 (k), Rafał Lasocki 35 - Grzegorz Niciński 22, 80"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2336,6 +3073,7 @@
 "hora": "14:30",
 "publico": 6000,
 "resto": "23 marca, 14:30 (6000)",
+"id_mecz": "19097",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2348,6 +3086,10 @@
 "hora": "17:15",
 "publico": 4000,
 "resto": "24 marca, 17:15 (4000)",
+"id_mecz": "19099",
+"linhas": [
+"Tomasz Prasnal 12, Michał Probierz 29, 71, Andrzej Niedzielan 41 - Sławomir Wojciechowski 16"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2360,6 +3102,10 @@
 "hora": "15:00",
 "publico": 2000,
 "resto": "29 marca, 15:00 (2000)",
+"id_mecz": "19873",
+"linhas": [
+"Ireneusz Kowalski 61"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2372,6 +3118,10 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "30 marca, 14:30 (5000)",
+"id_mecz": "19877",
+"linhas": [
+"Wojciech Małocha 20, Jacek Maciorowski 30 (s), Piotr Cetnarowicz 87 - Marcin Wasilewski 73"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2384,6 +3134,10 @@
 "hora": "14:30",
 "publico": 4500,
 "resto": "30 marca, 14:30 (4500)",
+"id_mecz": "19878",
+"linhas": [
+"Andrzej Niedzielan 48, Piotr Gierczak 75, 80, Sebastian Olszar 90"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2396,6 +3150,10 @@
 "hora": "15:15",
 "publico": 6000,
 "resto": "30 marca, 15:15 (6000)",
+"id_mecz": "19879",
+"linhas": [
+"Dawid Banaczek 45"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2408,6 +3166,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "6 kwietnia, 16:00 (4000)",
+"id_mecz": "19883",
+"linhas": [
+"Emmanuel Ekwueme 10, Bartosz Ślusarski 90"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2420,6 +3182,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "6 kwietnia, 16:00 (2000)",
+"id_mecz": "19884",
+"linhas": [
+"Tomasz Wieszczycki 1"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2432,6 +3198,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "6 kwietnia, 16:00 (4500)",
+"id_mecz": "19885",
+"linhas": [
+"Marcin Kłosowski 9"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2444,6 +3214,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "6 kwietnia, 16:00 (3500)",
+"id_mecz": "19886",
+"linhas": [
+"Marcin Wasilewski 48 (k) - Rafał Naskręt 18 (s), Adam Kompała 69"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2456,6 +3230,12 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "13 kwietnia, 16:00 (4500)",
+"id_mecz": "19913",
+"linhas": [
+"Adam Kompała 9, Piotr Gierczak 31",
+"W 55. minucie Dariusz Jackiewicz (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego.",
+"W 61. minucie Piotr Gierczak (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2468,6 +3248,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "13 kwietnia, 16:00 (1000)",
+"id_mecz": "19914",
+"linhas": [
+"Enkeleid Dobi 37, Tomasz Romaniuk 42, Aleksandr Osipowicz 88 - Maciej Terlecki 76 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2480,6 +3264,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "13 kwietnia, 16:00 (3000)",
+"id_mecz": "19915",
+"linhas": [
+"Olgierd Moskalewicz 60 - Sławomir Nazaruk 15"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2492,6 +3280,7 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "14 kwietnia, 14:30 (5000)",
+"id_mecz": "19917",
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2504,6 +3293,10 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "20 kwietnia, 16:00 (8000)",
+"id_mecz": "20009",
+"linhas": [
+"Dariusz Sztylka 25, Krzysztof Szewczyk 46, Sławomir Nazaruk 55 - Maciej Terlecki 16 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2516,6 +3309,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "20 kwietnia, 16:00 (4000)",
+"id_mecz": "20010",
+"linhas": [
+"Jacek Paszulewicz 29 (k) - Grzegorz Rasiak 63 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2528,6 +3325,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "20 kwietnia, 16:00 (3500)",
+"id_mecz": "20011",
+"linhas": [
+"Ireneusz Kowalski 35, Bogusław Lizak 83, 85"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2540,6 +3341,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "20 kwietnia, 16:00 (5000)",
+"id_mecz": "20012",
+"linhas": [
+"Rafał Lasocki 71 (s) - Jacek Dąbrowski 34"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2552,6 +3357,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "24 kwietnia, 16:00 (3500)",
+"id_mecz": "20018",
+"linhas": [
+"Tomasz Moskała 26, 60, Grzegorz Rasiak 68, 89"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2564,6 +3373,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "24 kwietnia, 16:00 (4500)",
+"id_mecz": "20019",
+"linhas": [
+"Maciej Terlecki 88 - Radosław Kowalczyk 77"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2576,6 +3389,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "24 kwietnia, 16:00 (5000)",
+"id_mecz": "20020",
+"linhas": [
+"Grzegorz Niciński 85 - Marcin Wasilewski 28 (k), Sławomir Nazaruk 70"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2588,6 +3405,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "24 kwietnia, 19:00 (4000)",
+"id_mecz": "20022",
+"linhas": [
+"Kazimierz Węgrzyn 58, Arkadiusz Bąk 73 (k)"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2600,6 +3421,10 @@
 "hora": "16:00",
 "publico": 6500,
 "resto": "27 kwietnia, 16:00 (6500)",
+"id_mecz": "20023",
+"linhas": [
+"Kelechi Iheanacho 53 - Grzegorz Rasiak 10, Tomasz Moskała 89"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2612,6 +3437,10 @@
 "hora": "16:00",
 "publico": 10000,
 "resto": "27 kwietnia, 16:00 ( 10 000 )",
+"id_mecz": "20024",
+"linhas": [
+"Ireneusz Gortowski 65 - Marcin Zając 15"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2624,6 +3453,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "27 kwietnia, 16:00 (4000)",
+"id_mecz": "20025",
+"linhas": [
+"Sebastian Olszar 9, Andrzej Niedzielan 20, Adam Kompała 75 - Edward Cecot 41"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2636,6 +3469,10 @@
 "hora": "16:00",
 "publico": 5500,
 "resto": "27 kwietnia, 16:00 (5500)",
+"id_mecz": "20026",
+"linhas": [
+"Jacek Dąbrowski 62, Arkadiusz Bilski 71 - Radosław Kowalczyk 80"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2648,6 +3485,10 @@
 "hora": "17:15",
 "publico": 4000,
 "resto": "5 maja, 17:15 (4000)",
+"id_mecz": "20035",
+"linhas": [
+"Tomasz Moskała 39, Grzegorz Rasiak 42 - Ireneusz Gortowski 25"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2660,6 +3501,10 @@
 "hora": "17:15",
 "publico": 1000,
 "resto": "5 maja, 17:15 (1000)",
+"id_mecz": "20036",
+"linhas": [
+"Grzegorz Niciński 34 (s)"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2672,6 +3517,10 @@
 "hora": "17:15",
 "publico": 5000,
 "resto": "5 maja, 17:15 (5000)",
+"id_mecz": "20037",
+"linhas": [
+"Maxwell Kalu 14, Emmanuel Ekwueme 30, Arkadiusz Bąk 49, Jacek Paszulewicz 65 - Grzegorz Lech 34"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 },
@@ -2684,6 +3533,10 @@
 "hora": "17:15",
 "publico": 2000,
 "resto": "5 maja, 17:15 (2000)",
+"id_mecz": "20038",
+"linhas": [
+"Adam Kompała 40, 59"
+],
 "pagina": "I liga 2001/2002, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/0/liga42.html"
 }

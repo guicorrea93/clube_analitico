@@ -716,6 +716,9 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "20 maja, 17:00 (3000)",
+"linhas": [
+"przerwany w 84. minucie przy stanie 1-5 / uznano wynik z boiska"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1028,6 +1031,9 @@
 "hora": "15:30",
 "publico": null,
 "resto": "1 lipca, 15:30",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1076,6 +1082,9 @@
 "hora": "17:30",
 "publico": 1000,
 "resto": "8 lipca, 17:30 (1000)",
+"linhas": [
+"na boisku 7-0"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1148,6 +1157,9 @@
 "hora": "17:30",
 "publico": 1000,
 "resto": "15 lipca, 17:30 (1000)",
+"linhas": [
+"na boisku 2-0"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1388,6 +1400,9 @@
 "hora": "17:30",
 "publico": 1000,
 "resto": "5 sierpnia, 17:30 (1000)",
+"linhas": [
+"na boisku 0-1"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1448,6 +1463,9 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "12 sierpnia, 17:00 (2000)",
+"linhas": [
+"na boisku 1-1"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1472,6 +1490,9 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "15 sierpnia, 17:00 (1500)",
+"linhas": [
+"na boisku 2-1"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1544,6 +1565,9 @@
 "hora": "14:30",
 "publico": 2000,
 "resto": "26 sierpnia, 14:30 (2000)",
+"linhas": [
+"mecz przerwany w 82. minucie przy stanie 3-4"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1580,6 +1604,9 @@
 "hora": "16:45",
 "publico": null,
 "resto": "26 sierpnia, 16:45",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1724,6 +1751,9 @@
 "hora": null,
 "publico": null,
 "resto": "9 września",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1736,6 +1766,9 @@
 "hora": null,
 "publico": null,
 "resto": "9 września",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1796,6 +1829,9 @@
 "hora": "11:00",
 "publico": 5000,
 "resto": "23 września, 11:00 (5000)",
+"linhas": [
+"mecz przerwany w 2. minucie przy stanie 0-0"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -1856,6 +1892,9 @@
 "hora": null,
 "publico": null,
 "resto": "23 września",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2048,6 +2087,9 @@
 "hora": "15:00",
 "publico": null,
 "resto": "14 października, 15:00",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2156,6 +2198,9 @@
 "hora": null,
 "publico": null,
 "resto": "21 października",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2192,6 +2237,9 @@
 "hora": null,
 "publico": null,
 "resto": "28 października",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2216,6 +2264,9 @@
 "hora": "11:30",
 "publico": 2000,
 "resto": "1 listopada, 11:30 (2000)",
+"linhas": [
+"na boisku 0-4"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2252,6 +2303,9 @@
 "hora": null,
 "publico": null,
 "resto": "1 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2324,6 +2378,9 @@
 "hora": null,
 "publico": null,
 "resto": "4 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2384,6 +2441,9 @@
 "hora": null,
 "publico": null,
 "resto": "11 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2504,6 +2564,9 @@
 "hora": null,
 "publico": null,
 "resto": "25 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 },
@@ -2516,6 +2579,9 @@
 "hora": null,
 "publico": null,
 "resto": "25 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1928",
 "url": "http://www.90minut.pl/liga/1/liga11134.html"
 }

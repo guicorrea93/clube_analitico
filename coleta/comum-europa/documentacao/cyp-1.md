@@ -232,7 +232,7 @@ Registradas em `coleta/cyp-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem datas e rodadas até 1995/96 (só a matriz da Wikipédia).
+- Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem datas e rodadas até 1999/00 (só a matriz da Wikipédia; o ogol tem os jogos desde 2000/01). De 1997/98 a 1999/00, a página da RSSSF dá só o intervalo de cada rodada: 522 jogos levam 'data entre ... (a página dá só o intervalo)' na observação (D-228). A mesma página daria a rodada desses jogos e o dia de uns poucos.
 - Matrizes antigas incompletas (anos 1930 a 1950 e algumas depois): a classificação fica com os números publicados quando a matriz não fecha (observação na linha).
 - Fora do escopo (decisão do Guilherme, 27/11/2026): os campeonatos não oficiais de 1931/32 a 1933/34 e as temporadas sem campeão (1941/42 a 1943/44, 1958/59, 1963/64 e 2019/20).
 - A hora é a local de Nicósia, pelo ogol (no horário de Brasília, convertida), desde 2005/06; 2004/05 fica sem hora e 2005/06 só com 53 de 182, porque o ogol dá a marca de hora desconhecida.
@@ -242,6 +242,7 @@ Registradas em `coleta/cyp-1/importar.py`; cada uma também aparece no relatóri
 - Pontos 3-2-1 de 1960/61 a 1969/70, como a RSSSF anota (a Wikipédia calcula com 2-1-0).
 - Identidade: AEK Larnaca separado do EPA e do Pezoporikos; AEP Paphos separado do Evagoras e do APOP Paphos; APOEL, AEL Limassol, EPA Larnaca e Olympiakos Nicosia com o mesmo nome do gre-1.
 - 2008/09: APOEL x Omonia suspenso, como derrota para os dois (a tabela da Wikipédia); 2007/08 e 2008/09: grupos intermediário e de rebaixamento pela matriz da Wikipédia (o ogol não tem).
+- 1999/00, AEL x Apollon: as rodadas da RSSSF dão AEL 3-1 Apollon (R5) e Apollon 2-1 AEL (R17). A matriz da própria RSSSF e a da Wikipédia dão AEL 1-2 Apollon e Apollon 1-3 AEL, ou seja, o mando invertido nos dois jogos. Fica a matriz, com aviso na observação. As tabelas não decidem.
 
 ## 10. Arquivos
 

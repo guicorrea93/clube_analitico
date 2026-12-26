@@ -9,9 +9,11 @@ Fontes (cada uma numa pasta de data/coleta/lva-1/):
   wiki   Wikipédia em inglês: artigo de cada temporada ("1922 Latvian Football Championship", "1930 Latvian Higher
          League", "1937–38 Latvian Higher League", "1991 Latvian SSR Higher League"), com os modelos de tabela, e o
          artigo da liga ("Latvian Higher League", com os campeões).
+  kazhe  kazhe.lv ("Latvijas futbola vēsture 1907-1940"): a página de cada ano, de 1921 a 1940, com a matriz da liga
+         antes da guerra (ajustes de 25/12/2026).
 A ESPN ("lva.1" e "lat.1" respondem 400) e o football-data não têm a liga letã.
 
-Uso: python coleta/lva-1/baixar.py ogol rsssf wiki
+Uso: python coleta/lva-1/baixar.py ogol rsssf wiki kazhe
 """
 from __future__ import annotations
 
@@ -98,6 +100,17 @@ def ogol(faixa: str | None = None) -> None:
         js = calendario(eds[r], int(r[:4]), cache)
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"ogol {t}: {len(js)} jogos, {sum(1 for j in js if j['rodada'])} com rodada", flush=True)
+
+
+def kazhe() -> None:
+    """As páginas por ano do kazhe.lv ("Latvijas futbola vēsture 1907-1940"), de 1921 a 1940, com a matriz da liga antes
+    da guerra (ajustes de 25/12/2026; lidas por kazhe.py). O endereço com "www" responde 404 e tem o certificado de outro
+    nome: vale o https://kazhe.lv/."""
+    pasta = DADOS / "kazhe"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for a in range(1921, 1941):
+        b = pegar(f"https://kazhe.lv/futbols/gadi/{a}", pasta / f"gadi_{a}.html", espera=3)
+        print(f"kazhe {a}: {len(b or b'')} bytes", flush=True)
 
 
 if __name__ == "__main__":

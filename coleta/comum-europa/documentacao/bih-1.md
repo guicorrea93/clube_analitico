@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1293 | 63% | 0% | 95% | 1% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 2762 | 100% | 14% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2762 | 99% | 14% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2154 | 100% | 88% | 94% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1170 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -163,9 +163,9 @@ Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas na liga de 1997/98 e 1998/99: o ogol não tem os jogos antes de 2002/03 e a RSSSF dá as rodadas sem data. Também sem data em 13 jogos de 2000/01 e na rodada preliminar de 1994/95. Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga, e só as fichas do play-off de 1997/98 e 1999/00 trazem autores.
+- Sem datas na liga de 1997/98 e 1998/99: o ogol não tem os jogos antes de 2002/03, e a RSSSF dá as rodadas sem data. Também ficam sem data 13 jogos de 2000/01 e a rodada preliminar de 1994/95. Pela D-228 (25/12/2026), mais 20 jogos ficam sem data, os das rodadas 24 e 29 de 2002/03: a RSSSF dá só "[Mar 15,16]" e "[Apr 19,20]", e o ogol e o transfermarkt põem os 10 jogos de cada intervalo no 1º dia, o da rodada. Esses 20 e os 11 da 41ª rodada de 2000/01 ("[Jun 9,10]") levam "data entre ... (a página dá só o intervalo)" na observação. Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga, e só as fichas do play-off de 1997/98 e 1999/00 trazem autores.
 - 1995/96: a matriz da Wikipédia e as rodadas da RSSSF dão os mesmos placares, mas não fecham com as tabelas publicadas (iguais entre si) nos gols de 7 clubes; ficam os números publicados. 1994/95: a RSSSF inverte o mando de 17 jogos e dá outro placar a Natron x Sloboda (3-1 para o Sloboda, contra 3-4 na Wikipédia); fica a Wikipédia, que dá as datas.
-- Artilheiros: faltam os de 1994/95, 1998/99 e 1999/00 (os artigos não têm), e o clube dos de 2000/01 e 2001/02 (só a ficha do artigo, sem a tabela).
+- Artilheiros: faltam os de 1994/95, 1998/99 e 1999/00, que os artigos não têm (a lista "Topscorers" da RSSSF bih00.html é a da liga da Republika Srpska). Falta também o clube do de 2001/02, Ivica Huljev, que só aparece na ficha do artigo. O clube do de 2000/01, Dželaludin Muharemović (Željezničar Sarajevo), vem do texto do artigo e da RSSSF bih01.html (ARTILHEIRO_CLUBE, 25/12/2026).
 - Fora do escopo (decisão do Guilherme, 22/12/2026): as ligas da Herceg-Bosna e da Republika Srpska (1993/94 a 2001/02, sem os jogos nas fontes), o play-off da Intertoto de 1999/00, as barragens com a 2ª divisão e 2026/27.
 - Sem hora de 2002/03 a 2007/08: o ogol só tem a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília). Depois, a hora local, convertida do horário de Brasília.
 

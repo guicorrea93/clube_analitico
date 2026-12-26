@@ -8,7 +8,8 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 
 **Fontes:**
 - RSSSF (Andreas Werner e outros): página de cada temporada, com rodada, data e placar de cada jogo e a tabela final; lista de campeões e de artilheiros;
-- Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949.
+- Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949;
+- ogol ("Liga da Rep. Democrática Alemã"): jogos só de 1984/85 a 1990/91, com rodada e placar e sem data; servem só para os nomes dos clubes no ogol (`nomes_fonte` do `clubes.csv`, de onde saem os escudos; CL4-036) e conferem os jogos da RSSSF. Antes de 1984/85 o ogol só traz o campeão de cada edição.
 
 **Regras:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), marcado `awd`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da tabela da RSSSF (sem ela, a da Wikipédia).
 
@@ -271,33 +272,36 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 
 ### 1984/85
 
-- sem ocorrências
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 
 ### 1985/86
 
-- sem ocorrências
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 
 ### 1986/87
 
 - placar diferente na matriz da Wikipédia — VfB Leipzig x Union Berlin: RSSSF 2-2; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Union Berlin x VfB Leipzig: RSSSF 0-1; Wikipédia 2-2
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 
 ### 1987/88
 
 - placar diferente na matriz da Wikipédia — BFC Dynamo x Dynamo Dresden: RSSSF 1-0; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Chemnitzer FC x Carl Zeiss Jena: RSSSF 1-1; Wikipédia 3-1
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 
 ### 1988/89
 
-- sem ocorrências
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 
 ### 1989/90
 
-- sem ocorrências
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 
 ### 1990/91
 
 - tabela publicada (RSSSF) x jogos — BFC Dynamo tabela [26, 7, 8, 11, 25, 39, 26] jogos [26, 7, 8, 11, 25, 39, 22]
+- ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 - pontos da tabela da RSSSF diferentes dos jogos sem a outra fonte confirmar: BFC Dynamo 26 (jogos 22); fica 22, sem punição
 
 ## Identidade dos clubes

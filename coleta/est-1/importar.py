@@ -813,6 +813,50 @@ def _data_rs(txt: str | None, t: str) -> str | None:
 RODADAS_RS: dict[str, list[dict]] = {}
 
 
+# D-228 (Guilherme, 25/12/2026): o jogo cuja página dá só um intervalo de dias ("[Aug 2,3]", "[Aug 16-18]", "[May 29 -
+# Jun 3]") fica sem data, com "data entre ... (a página dá só o intervalo)" na observação. O intervalo com hífen vale até
+# 31 dias; a lista de dias ("[Oct 28, Nov 4]") só até 7 (mais é a data de dois jogos). Com "?" ("[Jun 7,8?]"), nem o
+# intervalo é certo: fica sem data, sem a observação.
+_MES_IV = r"([A-Za-z]{3})[a-z]*\.?"
+_INTERVALOS = (re.compile(rf"^{_MES_IV}\s*(\d{{1,2}})\s*([-,&/])\s*(\d{{1,2}})$"),                     # Aug 2,3
+               re.compile(rf"^{_MES_IV}\s*(\d{{1,2}})\s*([-,])\s*{_MES_IV}\s*(\d{{1,2}})$"))           # May 29 - Jun 3
+
+
+def _intervalo_rs(txt: str | None, t: str) -> tuple[str, str] | None:
+    """D-228: "Aug 2,3" -> ("1997-08-02", "1997-08-03") (o ano como em _data_rs); None se não for um intervalo."""
+    s = (txt or "").strip().strip("[]").strip()
+    m = _INTERVALOS[0].match(s)
+    if m:
+        m1, d1, sep, d2 = m.groups()
+        m2 = m1
+    else:
+        m = _INTERVALOS[1].match(s)
+        if not m:
+            return None
+        m1, d1, sep, m2, d2 = m.groups()
+    a, b = _data_rs(f"{m1} {d1}", t), _data_rs(f"{m2} {d2}", t)
+    if not a or not b:
+        return None
+    dias = (date.fromisoformat(b) - date.fromisoformat(a)).days
+    return (a, b) if 1 <= dias <= (31 if sep == "-" else 7) else None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"2 e 3/08"; se atravessa o mês, "29/05 e 03/06" (como o cze-1)."""
+    a, b = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if (a.year, a.month) == (b.year, b.month):
+        return f"{a.day} e {b.day}/{b.month:02d}"
+    return f"{a:%d/%m} e {b:%d/%m}"
+
+
+def texto_intervalo(iv: tuple[str, str], data: str | None = None, fonte: str = "") -> str:
+    """D-228: "data entre 2 e 3/08 (a página dá só o intervalo)"; com a data exata de outra fonte que cai fora do
+    intervalo, "a RSSSF dá só o intervalo (entre ...); a data do <fonte>, que fica, cai fora dele" (como o cze-1)."""
+    if data and not iv[0] <= data <= iv[1]:
+        return f"a RSSSF dá só o intervalo (entre {dias_intervalo(iv)}); a data do {fonte}, que fica, cai fora dele"
+    return "" if data else f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 def _fecha_txt(s: str) -> bool:
     """O texto dos autores (entre parênteses ou colchetes) já fechou?"""
     return s.count("(") <= s.count(")") and s.count("[") <= s.count("]")
@@ -833,6 +877,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
         RODADAS_RS[t] = []
         return []
     res, secao, na_liga, rodada, data = [], "", True, None, None
+    iv = None   # (o intervalo de dias do cabeçalho, D-228)
     tabela_vista = False   # (o índice do topo vem antes da tabela; a copa, depois: só ela encerra a liga)
     linhas = pg[0].split("\n")
     i = 0
@@ -859,14 +904,15 @@ def rodadas_rsssf(t: str) -> list[dict]:
         m = re.match(r"^Round (\d+)\s*(?:\[(.*?)\])?", st)
         if m and not l[0].isspace():
             rodada, data = int(m.group(1)), _data_rs((m.group(2) or "").split(".")[0], t)
+            iv = _intervalo_rs((m.group(2) or "").split(".")[0], t)
             na_liga = True
             continue
         m = re.match(r"^\[([A-Za-z]{3}[a-z]*\.?\s+\d{1,2})\]", st)
         if m and not l[0].isspace():   # "[Aug 7]": a data dos jogos de baixo
-            data = _data_rs(m.group(1), t)
+            data, iv = _data_rs(m.group(1), t), None
             continue
         if re.match(r"^\[[^\]]*\]\s*$", st) and not l[0].isspace():   # "[?]", "[Jun 6?]", "[Aug 9,10]": sem data
-            data = None
+            data, iv = None, _intervalo_rs(st, t)
             continue
         if l[0].isspace() or not na_liga or rodada is None or re.match(r"(?i)^(nb|note|g:)\b", st):
             continue
@@ -929,7 +975,8 @@ def rodadas_rsssf(t: str) -> list[dict]:
                     g += " " + linhas[i].strip()
                     i += 1
             gols_txt = g
-        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data), "a": a_.strip(),
+        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data),
+                    "intervalo": None if d_jogo or incerta else iv, "a": a_.strip(),
                     "b": b_.strip(), "gm": gm_, "gv": gv_, "nota": "; ".join(texto_n) or None, "awd": awd,
                     "anulado": any(re.search(r"(?i)annul", n) for n in notas), "gols_txt": gols_txt})
     res = [r for r in res if not r["anulado"]]
@@ -1158,6 +1205,9 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if r.get("intervalo"):   # (D-228: sem data, com o intervalo na observação; com a data de outra fonte, ela fica)
+            j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"], j["data"], "ogol")) if x)
+            j["intervalo"] = r["intervalo"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r.get("awd") or r["nota"] and re.search(r"(?i)award|technical", r["nota"]):
             j["especial"] = "awd"
@@ -1209,6 +1259,10 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
     total = sum(len(e["jogos"]) for e in etapas)
     casados = sum(1 for e in etapas for j in e["jogos"] if j.get("_rs"))
     sem = [r for r in rs if not r.get("_j")]
+    iv_ = [j for e in etapas for j in e["jogos"] if j.get("intervalo")]
+    if iv_:   # (D-228)
+        ocorr.append(f"D-228: {len(iv_)} jogos com só o intervalo de dias na RSSSF ficam sem data, com \"data entre ... (a "
+                     f"página dá só o intervalo)\" ({sum(1 for j in iv_ if j['data'])} com a data de outra fonte)")
     ocorr.append((f"RSSSF (tabela de resultados): {casados} de {total} jogos da matriz com o par da RSSSF" if cruz else
                   f"RSSSF rodada a rodada: {casados} de {total} jogos da matriz com a rodada"
                   f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)")
@@ -3850,7 +3904,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
         "- **Datas de 1929 a 1997/98:** a matriz da Wikipédia e a RSSSF não as têm (só a final de 1928 e o mata-mata, pela "
-        "Wikipédia em estoniano, e o desempate de 1993/94); em 1997/98, as rodadas da RSSSF dão a data de parte dos jogos.",
+        "Wikipédia em estoniano, e o desempate de 1993/94); em 1997/98, as rodadas da RSSSF dão a data de parte dos jogos (as "
+        "rodadas com só o intervalo de dias ficam sem data, com \"data entre ... (a página dá só o intervalo)\" na "
+        "observação: D-228).",
         "- **Mando de 1992:** a RSSSF dá só a tabela de resultados (cada jogo dos dois lados); o mandante do pacote é o da "
         "linha de cima.",
         "- **Autores dos gols:** a RSSSF não os tem de 1992 a 1996/97 nem de 2008 a 2021 e de 2023 a 2025; nos outros anos, "

@@ -599,6 +599,10 @@ def jogo_rs(t: str, x: dict, tipo: str, sec: str, ocorr: list[str]) -> dict | No
         j["obs"] = "com prorrogação"
     elif re.search(r"(?i)result confirmed", nota):
         j["obs"] = f"{motivo_rs(nota)}; resultado mantido"
+    if x.get("intervalo") and not j["data"]:   # D-228 (até 1932/33 não há nenhum)
+        d1, d2 = x["intervalo"]
+        txt = f"{d1[8:]} e {d2[8:]}/{d2[5:7]}" if d1[:7] == d2[:7] else f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+        j["obs"] = "; ".join(o for o in (j["obs"], f"data entre {txt} (a página dá só o intervalo)") if o)
     return j
 
 
@@ -1617,6 +1621,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Autores dos gols e cartões** antes da cobertura da ESPN.",
         "- **Rodadas até 1932/33** (só a data).",
         "- **O grupo de acesso e rebaixamento de 1987/88 a 2002/03** (com clubes da 2ª divisão; fora do escopo).",
+        "- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 (\"[May 17-18]\", "
+        "7 jogos), que vem do ogol: os 7 ficam com o dia exato dele (17 ou 18/05), todos dentro do intervalo. Nas páginas "
+        "lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com \"data entre ...\".",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

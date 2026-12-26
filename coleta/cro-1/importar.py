@@ -467,6 +467,19 @@ def carregar_ogol(t: str) -> list[dict]:
         d_rs = min(validas)[1] if validas else j["data"]
         if d_rs != j["data"]:
             j["data_rs"] = d_rs
+    # D-228: rodada de vários dias na RSSSF ("[Nov 15,16]"), sem o dia de cada jogo: fica o dia do ogol; se ele cair fora
+    # do intervalo, a observação diz
+    ivs = intervalos_rsssf(t)
+    for j in res:
+        if not j["data"] or j["gm"] is None:
+            continue
+        cand = [x for x in ivs if j["m"] in x[0] and j["v"] in x[1] and (x[2], x[3]) == (j["gm"], j["gv"])]
+        if len(cand) != 1:
+            continue
+        j["intervalo_rs"] = d1, d2 = cand[0][4]
+        if not d1 <= j["data"] <= d2:
+            j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF "
+                                                       f"({data_entre(d1, d2)}); fica a do ogol") if x)
     return res
 
 
@@ -521,6 +534,10 @@ FIM_1A_DIVISAO = re.compile(r"^(Croatia 1B|Croatia 2nd|Second|2\.\s*HNL|Druga|Pr
 
 
 MESES = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+# D-228: cabeçalho de rodada de vários dias ("[Nov 15,16]", "[Mar 24-25]", "[Oct 31, Nov 1]", "[Aug 30-Sep 1]")
+_MES_RS = (r"(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|"
+            r"Nov(?:ember)?|Dec(?:ember)?)")   # (o nome do mês inteiro: "[Marek 3, 5]" é autor de gol)
+INTERVALO_RS = re.compile(rf"\[{_MES_RS}\.?\s+(\d{{1,2}})\s*(?:-|,|&|and)\s*(?:{_MES_RS}\.?\s+)?(\d{{1,2}})\s*\]")
 ROMANOS = {r: i for i, r in enumerate("I II III IV V VI VII VIII IX X XI XII".split(), 1)}
 LINHA_TABELA = re.compile(r"^\s*\d+\.?\s*[^\s\d].*?\s\d+\s+\d+\s+\d+\s+\d+\s+\d+\s*[-:\s]\s*\d+")
 _CLUBES_1A: dict[str, set] = {}
@@ -546,7 +563,13 @@ def jogos_rsssf(t: str) -> list[dict]:
     pg = pagina_rsssf(t)
     if not pg:
         return []
-    res, data, dentro = [], None, False
+    res, data, intervalo, dentro = [], None, None, False
+
+    def iso(mes: int, dia: int) -> str | None:
+        try:
+            return date(ano_inicio(t) if mes >= 7 else ano_fim(t), mes, dia).isoformat()
+        except ValueError:
+            return None
     linhas = pg[0].split("\n")
     for i, l in enumerate(linhas):
         if not dentro:
@@ -554,10 +577,21 @@ def jogos_rsssf(t: str) -> list[dict]:
             continue
         if FIM_1A_DIVISAO.match(l):
             break
-        m = re.search(r"\[([A-Z][a-z]{2}) (\d+)", l) if re.match(r"^\s*(\[|Round)", l) else None
+        cab = re.match(r"^\s*(\[|Round)", l)
+        # D-228: cabeçalho de vários dias ("[Nov 15,16]", "[Oct 31, Nov 1]"): os jogos ficam sem o dia, com o intervalo
+        # (antes ficavam com o 1º dia)
+        iv = INTERVALO_RS.search(l) if cab else None
+        if iv:
+            d1 = iso(MESES[iv.group(1)[:3]], int(iv.group(2)))
+            d2 = iso(MESES[(iv.group(3) or iv.group(1))[:3]], int(iv.group(4)))
+            if d1 and d2 and d1 < d2:
+                data, intervalo = None, (d1, d2)
+                continue
+        m = re.search(r"\[([A-Z][a-z]{2}) (\d+)", l) if cab else None
         if m and m.group(1) in MESES:
             mes = MESES[m.group(1)]
             data = f"{ano_inicio(t) if mes >= 7 else ano_fim(t)}-{mes:02d}-{int(m.group(2)):02d}"
+            intervalo = None
             continue
         # 2025/26: "  1    1.8.2025.  Lokomotiva Zagreb  Vukovar 1991       1  0" (rodada, data, mandante, visitante, gols)
         m = re.match(r"^\s*\d+\s+(\d+)\.(\d+)\.(\d{4})\.\s+(\S.*?)\s{2,}(\S.*?)\s+(\d+)\s+(\d+)\s*$", l)
@@ -582,11 +616,15 @@ def jogos_rsssf(t: str) -> list[dict]:
             aw = re.search(r"awarded (\d+)[-:](\d+)", nota)
             res.append({"m": nome_rs(m.group(1)), "v": nome_rs(m.group(2)), "gm": int(aw.group(1)) if aw else None,
                         "gv": int(aw.group(2)) if aw else None, "data": data, "awd": True, "nota": nota})
+            if intervalo:
+                res[-1]["intervalo"] = intervalo
             continue
         m = re.match(r"^\s*(\S.*?)\s+(\d+)\s*-\s*(\d+)\s+(\S.*?)(?:\s{2,}|\t|\[|$)", l)
-        if m and data:
+        if m and (data or intervalo):
             res.append({"m": nome_rs(m.group(1)), "v": nome_rs(m.group(4)), "gm": int(m.group(2)), "gv": int(m.group(3)),
                         "data": data, "awd": False, "nota": ""})
+            if intervalo:
+                res[-1]["intervalo"] = intervalo
     cs = clubes_1a(t)
     return [x for x in res if x["m"] & cs and x["v"] & cs and not x["m"] & x["v"]]
 
@@ -594,6 +632,21 @@ def jogos_rsssf(t: str) -> list[dict]:
 def datas_rsssf(t: str) -> list[tuple[set, set, int, int, str]]:
     return [(x["m"], x["v"], x["gm"], x["gv"], x["data"]) for x in jogos_rsssf(t)
             if x["data"] and x["gm"] is not None and not x["awd"]]
+
+
+def intervalos_rsssf(t: str) -> list[tuple[set, set, int, int, tuple[str, str]]]:
+    """Jogos sob um cabeçalho de vários dias na página da temporada da RSSSF (D-228), com o intervalo (1º dia, último)."""
+    return [(x["m"], x["v"], x["gm"], x["gv"], x["intervalo"]) for x in jogos_rsssf(t)
+            if x.get("intervalo") and x["gm"] is not None and not x["awd"]]
+
+
+def data_entre(d1: str, d2: str) -> str:
+    """D-228: "data entre 20 e 21/05", ou "data entre 30/11 e 01/12" quando o intervalo atravessa o mês (e com o ano, se
+    atravessar o ano)."""
+    a, b = date.fromisoformat(d1), date.fromisoformat(d2)
+    if a.year != b.year:
+        return f"data entre {a:%d/%m/%Y} e {b:%d/%m/%Y}"
+    return f"data entre {a:%d} e {b:%d/%m}" if a.month == b.month else f"data entre {a:%d/%m} e {b:%d/%m}"
 
 
 def nome_rs_1(s: str) -> str | None:
@@ -1207,9 +1260,9 @@ def main() -> None:
             # ---- ogol x página da RSSSF (jogos com data): placar ou mando diferentes, quando a matriz da Wikipédia concorda
             # com a RSSSF; o placar só muda se não fechar pior com as tabelas (o mando não muda as tabelas)
             for x in jogos_rsssf(t):
-                if x["awd"] or not x["data"] or x["gm"] is None:
+                if x["awd"] or not (x["data"] or x.get("intervalo")) or x["gm"] is None:
                     continue
-                d_x = date.fromisoformat(x["data"])
+                d_x = date.fromisoformat(x["data"] or x["intervalo"][0])   # (D-228: o 1º dia do intervalo, só para casar)
 
                 def perto(j):
                     return j["data"] and abs((date.fromisoformat(j["data"]) - d_x).days) <= 3 and j["fonte"] == "ogol" \
@@ -1247,8 +1300,8 @@ def main() -> None:
             # na observação)
             for x in awd_rsssf(t):
                 cand = [j for j in jogos if j["m"] in x["m"] and j["v"] in x["v"] and j["fonte"] == "ogol"]
-                if len(cand) > 1 and x["data"]:
-                    d_x = date.fromisoformat(x["data"])
+                if len(cand) > 1 and (x["data"] or x.get("intervalo")):
+                    d_x = date.fromisoformat(x["data"] or x["intervalo"][0])   # (D-228: o 1º dia do intervalo, só para casar)
                     cand = [j for j in cand if j["data"] and abs((date.fromisoformat(j["data"]) - d_x).days) <= 3]
                 if len(cand) > 1 and x["gm"] is not None:
                     cand = [j for j in cand if (j["gm"], j["gv"]) == (x["gm"], x["gv"])] or cand
@@ -1276,6 +1329,11 @@ def main() -> None:
                 ocorr[t].append(f"{len(outra)} datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data "
                                 f"da rodada; ex.: {outra[0]['m']} x {outra[0]['v']}, ogol {outra[0]['data']}, RSSSF "
                                 f"{outra[0]['data_rs']})")
+            iv = [j for j in jogos if j.get("intervalo_rs")]
+            if iv:
+                fora_iv = sum(1 for j in iv if not j["intervalo_rs"][0] <= j["data"] <= j["intervalo_rs"][1])
+                ocorr[t].append(f"{len(iv)} jogos de rodadas de vários dias na RSSSF (\"[Nov 15,16]\"), sem o dia de cada "
+                                f"jogo: fica o dia do ogol (D-228); {fora_iv} fora do intervalo")
             for x in fd.get(t, []):
                 cand = [j for j in jogos if (j["m"], j["v"]) == (x["m"], x["v"]) and j["data"] == x["data"]
                         and j["fonte"] == "ogol" and not j["especial"] and (j["gm"], j["gv"]) != (x["gm"], x["gv"])]

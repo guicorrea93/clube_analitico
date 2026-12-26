@@ -17,12 +17,13 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1963/64-2024/25;
 - football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
-- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-ger-1/` para os escudos;
+- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-ger-1/` para os escudos; hora onde faltam a da ESPN e a do football-data (PE-55);
 - ESPN (liga `ger.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- transfermarkt: autores dos gols que faltam (DE-010) e, em 1963/64 e de 1980/81 a 2000/01, a hora do calendário, só para conferir a do ogol (PE-55; em `data/coleta/ger-1/transfermarkt/`);
 - RSSSF: tabela final de cada temporada e lista de artilheiros de cada temporada (com o clube); até 1962/63, os jogos da fase final (tablesd/duit1903.html ... duit1944.html e duithist4763.html) e a lista de campeões (duitchamp.html);
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista de campeões (com os gols do artilheiro); até 1962/63, a ficha das partidas com "football box" (estádio, público, árbitro, gols com minuto).
 
-**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Berlim). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
+**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Berlim): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 0, saldo de gols em 57, média de gols em 6); é ele que ordena a classificação rodada a rodada.
 
@@ -47,9 +48,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 221 | 94% | 0% | 0% | 3% | 3% | 3% | 0% | 3% | 0.0 |
 | 1960s | 2076 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 93% | 0.0 |
 | 1970s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 97% | 0.0 |
-| 1980s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 97% | 0.0 |
-| 1990s | 3134 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 98% | 0.0 |
-| 2000s | 3060 | 100% | 90% | 100% | 90% | 72% | 20% | 90% | 100% | 3.6 |
+| 1980s | 3060 | 100% | 71% | 100% | 0% | 0% | 0% | 0% | 97% | 0.0 |
+| 1990s | 3134 | 100% | 85% | 100% | 0% | 0% | 0% | 0% | 98% | 0.0 |
+| 2000s | 3060 | 100% | 100% | 100% | 90% | 72% | 20% | 90% | 100% | 3.6 |
 | 2010s | 3060 | 100% | 100% | 100% | 100% | 97% | 0% | 100% | 100% | 3.8 |
 | 2020s | 1836 | 100% | 100% | 100% | 100% | 84% | 0% | 100% | 100% | 4.0 |
 
@@ -322,6 +323,11 @@ Registradas em `coleta/ger-1/importar.py`; cada uma também aparece no relatóri
 - Era antiga (1902/03-1962/63, em antigo.py): entra só a fase final; as ligas regionais (Oberligen, Gauligen e as ligas de antes) ficam de fora (são outras competições, por região).
 - Era antiga: gols com autor só nas partidas com ficha (football box) na Wikipédia, quase sempre a final; não há lista de artilheiros da fase final.
 - Era antiga: a classificação final é o campeão, o vice e depois a fase alcançada (na mesma fase, posição no grupo e campanha); não existe classificação oficial além do campeão e do vice.
+- Hora local de Berlim (PE-T1): de 2001/02 em diante, a da ESPN e a do football-data, na ordem da PE-57. De 1980/81 a 2000/01 entra a hora do ogol (PE-55), conferida com o calendário do transfermarkt (de 95,7% a 99,3% de jogos iguais em cada temporada). Ficam sem hora 1986/87, 1989/90 e 1991/92, porque nelas o ogol bate com o transfermarkt em 92,2%, 93,2% e 94,8%, abaixo dos 95%. Também ficam sem hora os 117 jogos em que o transfermarkt dá outra hora. Antes de 1980/81 não há hora, porque o ogol só tem a hora desconhecida.
+
+**Com o agente de revisão:** decisões da coleta que ele confere.
+
+- Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos da RSSSF estão na 2. Bundesliga 1999/2000 (duit00) e no DFB-Pokal (duit97); nas eras antigas (duit1903 a duit1944 e duithist4763) toda data de jogo é de um dia só.
 
 ## 10. Arquivos
 

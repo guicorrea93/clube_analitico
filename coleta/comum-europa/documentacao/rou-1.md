@@ -252,7 +252,7 @@ Registradas em `coleta/rou-1/importar.py`; cada uma também aparece no relatóri
 - Datas do ogol sem 3ª fonte: dois jogos do mesmo clube no mesmo dia em 1961/62, 1981/82, 1989/90 e as rodadas 29 e 30 de 1994/95 (20/05/1995); cinco datas fora da temporada corrigidas para o mesmo dia e mês no ano dela e uma pelo football-data.
 - 1920/21: campeão o Unirea Tricolor, pela Wikipédia (a lista da RSSSF dá o Venus, com dúvida); algumas temporadas da matriz (1933/34, 1940/41) não fecham com as tabelas: ficam os números publicados.
 - Fora do escopo (decisão do Guilherme, 16/12/2026): o torneio de guerra de 1942/43, as fases regionais de 1921/22 a 1931/32, os play-offs pela vaga europeia e as barragens com a 2ª divisão, e 2026/27.
-- A hora é a local de Bucareste, pelo ogol (no horário de Brasília, convertida) desde 2004/05, conferida com o football-data (97,8% iguais); 2003/04 fica sem hora e 2004/05 com 138 de 240, porque o ogol dá a marca de hora desconhecida.
+- A hora é a local de Bucareste, pelo ogol (no horário de Brasília, convertida) desde 2004/05 e pelo football-data desde 2012/13, conferidos entre si (97,8% iguais). Na ordem da PE-57 (25/12/2026), quando as duas fontes divergem vale o football-data: 88 jogos de 2012/13 a 2024/25, listados nas ocorrências. 2003/04 fica sem hora e 2004/05 com 138 de 240, porque o ogol dá a marca de hora desconhecida.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
@@ -260,6 +260,7 @@ Registradas em `coleta/rou-1/importar.py`; cada uma também aparece no relatóri
 - 1932/33, 1933/34 e 1937/38: dois grupos (matriz da Wikipédia) e final de ida e volta (RSSSF, sem data); o campeão e o vice pela final, os outros pela posição no grupo. Desde 2015/16, play-off e play-out com a metade dos pontos da fase regular (em ajuste_pontos).
 - Identidade 1 (16/12/2026): FCSB = CCA/Steaua; Universitatea Craiova (CS) e FC U Craiova 1948; Farul antigo e FCV Farul (Viitorul); o Dinamo Orașul Stalin e o Dinamo Cluj juntos (Dinamo Brașov); os Politehnica Timișoara de 2002 a 2011 juntos com o FC Politehnica; o ogol de 1997/98 dá o Universitatea Cluj como CFR Cluj; o de 1954 a 1956, o Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.
 - W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).
+- D-228 (25/12/2026): só a página de 1998/99 da RSSSF tem rodadas da liga com intervalo de datas (a 6ª, "[Sep 12,13]", e a 22ª, "[Apr 2-4]"; 18 jogos), todos com a data exata do ogol. 17 caem dentro do intervalo; o Ceahlăul x Argeș (11/09/1998) cai fora e fica com a data do ogol, com a observação (FORA_DO_INTERVALO).
 
 ## 10. Arquivos
 

@@ -8,6 +8,8 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 **Hora:** a hora local do jogo, no horário de Budapeste (`Europe/Budapest`; PE-T1): 4609 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. 575 horas do ogol ficam de fora (574 passam da meia-noite no horário local e 1 cai antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
 
+**Datas (D-228):** 16 jogos sem data (da matriz da Wikipédia) estão sob um intervalo de datas na página da temporada na RSSSF ("[Sep 26,27]") e levam "data entre ... (a página dá só o intervalo)" na observação; 0 não casam. Nos jogos com data (do ogol), fica o dia do ogol, com aviso se cair fora do intervalo.
+
 **Fontes:**
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos até 1999/00 e em 2000/01 e 2001/02, cujas fases o ogol não separa), tabelas (ordem oficial, punições) e confrontos de colocação de 1970;
 - ogol (zerozero): base dos jogos desde 2002/03, com data, hora e rodada; datas de 2000/01 e 2001/02; calendários em `data/cache/ogol-hun-1/`;
@@ -623,6 +625,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 - tabela da RSSSF x jogos — BVSC tabela [34, 7, 6, 21, 34, 53, 26] jogos [34, 7, 6, 21, 34, 53, 27] (a tabela da Wikipédia fecha com os jogos)
 - Gázszer não está na temporada seguinte, mas não caiu: jogou 1999/00 até a 17ª rodada e vendeu a vaga ao Pécsi MFC (magyarfutball; D-70)
+- D-228: 8 jogos sem data sob um intervalo de datas na página da RSSSF ("[Sep 26,27]"): "data entre ... (a página dá só o intervalo)" na observação
 
 ### 1999/00
 
@@ -637,6 +640,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - os jogos da matriz não fecham com as tabelas publicadas em 6 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 10 posições (ex.: ['Pécsi MFC', 'Győri ETO'])
 - 291 jogos para 18 clubes (esperados 272)
+- D-228: 8 jogos sem data sob um intervalo de datas na página da RSSSF ("[Sep 26,27]"): "data entre ... (a página dá só o intervalo)" na observação
 
 ### 2000/01
 

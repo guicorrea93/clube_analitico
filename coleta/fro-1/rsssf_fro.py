@@ -18,7 +18,8 @@ Uso como biblioteca:
   texto(arq) -> texto sem HTML
   hist(arq) -> {ano: {"tabelas": [[linha, ...], ...], "notas": [str], "texto": str}}
   torneio(texto_da_secao, ano) -> {"jogos": [...], "tabelas": {(fase, grupo): [linha, ...]}, "notas": [...]}
-  jogos(texto, ano) -> [{"rodada", "data", "m", "v", "gm", "gv", "nota", "secao", "gols_txt", "awd", "venc_awd"}]
+  jogos(texto, ano) -> [{"rodada", "data", "m", "v", "gm", "gv", "nota", "secao", "gols_txt", "awd", "venc_awd",
+                         "intervalo"}] ("intervalo": (1º dia, último) da rodada de vários dias, D-228)
   tabelas(texto) -> [[linha, ...], ...] (as tabelas da 1ª divisão)
   autores(txt, gm, gv) -> (gols do mandante, gols do visitante) ou None
 """
@@ -191,8 +192,25 @@ def _data(txt: str, ano: int) -> tuple[str | None, str | None]:
     return data_valida(ano, mes_de(m.group(1)), int(m.group(2))), (m.group(3) or "").strip() or None
 
 
+def intervalo_de(txt: str | None, ano: int) -> tuple[str, str] | None:
+    """Intervalo de datas entre colchetes (D-228): "[Jun 28,29]", "[Apr 25-26]", "[Jun 28-Jul 5]" -> (1º dia, último dia).
+    None se não for um intervalo."""
+    m = re.match(r"^\[([A-Za-z]+)\.?\s*(\d{1,2})((?:\s*(?:[-,/]|and)\s*(?:[A-Za-z]+\.?\s*)?\d{1,2})+)\s*\]$", (txt or "").strip())
+    if not m or not mes_de(m.group(1)):
+        return None
+    m1 = m2 = mes_de(m.group(1))
+    dias = re.findall(r"(?:([A-Za-z]+)\.?\s*)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra and palavra.lower() != "and":
+            if not mes_de(palavra):
+                return None
+            m2 = mes_de(palavra)
+    d1, d2 = data_valida(ano, m1, int(m.group(2))), data_valida(ano, m2, int(dias[-1][1]))
+    return (d1, d2) if d1 and d2 and d1 < d2 else None
+
+
 def jogos(t: str, ano: int) -> list[dict]:
-    res, rodada, data, secao = [], None, None, "liga"
+    res, rodada, data, secao, iv = [], None, None, "liga", None
     em_rodadas = pausa = tabela = False
     for l in t.split("\n"):
         s = l.strip()
@@ -215,6 +233,7 @@ def jogos(t: str, ano: int) -> list[dict]:
         if m and not l[0].isspace():
             rodada, em_rodadas, secao = int(m.group(1)), True, "liga"
             data = _data(m.group(2), ano)[0] if m.group(2) else None
+            iv = intervalo_de(m.group(2), ano) if m.group(2) else None   # (D-228: "Round 9 [Jun 28,29]")
             continue
         if re.match(r"(?i)^all results\s*:?\s*$", s):
             em_rodadas = True
@@ -223,8 +242,11 @@ def jogos(t: str, ano: int) -> list[dict]:
         # existe (os autores dos gols também vêm entre colchetes)
         d_, _ = _data(s, ano) if s.startswith("[") else (None, None)
         if d_ or (not l[0].isspace() and s.startswith("[") and (DATA.match(s) or re.match(r"^\[\s*\]$", s))):
-            data = d_
+            data, iv = d_, None
             em_rodadas = True
+            continue
+        if not l[0].isspace() and intervalo_de(s, ano):   # (o intervalo sozinho na linha, "[Jun 28,29]": D-228)
+            data, iv, em_rodadas = None, intervalo_de(s, ano), True
             continue
         if not em_rodadas:
             continue
@@ -261,7 +283,8 @@ def jogos(t: str, ano: int) -> list[dict]:
         res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(4).strip(),
                     "gm": int(m.group(2)), "gv": int(m.group(3)), "nota": awd or (nota.strip("[]() ") if nota else None),
                     "secao": secao, "gols_txt": None, "awd": bool(awd), "venc_awd": venc,
-                    "anulado": bool(nota and re.search(r"(?i)annul", nota))})   # (1953 e 1964: "[annulled]")
+                    "anulado": bool(nota and re.search(r"(?i)annul", nota)),   # (1953 e 1964: "[annulled]")
+                    "intervalo": None if data or (nota and _data(nota, ano)[0]) else iv})
     return res
 
 

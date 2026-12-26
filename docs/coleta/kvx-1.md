@@ -6,6 +6,8 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 
 **Total:** 4904 jogos (4453 com data, 4904 com rodada), 12519 gols, 39 clubes. Gols com autor: 1159, os das rodadas da RSSSF de 2003/04 a 2006/07 (só nos jogos em que os autores batem com o placar). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
 
+**Intervalo de datas (D-228, 25/12/2026):** 383 jogos sob intervalo de datas nas rodadas da RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"), de 2002/03 a 2005/06 e em 2011/12 e 2012/13: ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação; nenhuma outra fonte dá o dia deles (0 com a data de outra fonte).
+
 **Fontes:**
 - ogol (zerozero: "liga-kosovo"): base dos jogos desde 2016/17, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-kvx-1/`;
 - Wikipédia (en): os artigos de temporada desde 2007/08 ("2007–08 Football Superleague of Kosovo"...): a matriz de resultados (base dos jogos de 2007/08 a 2015/16; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas) e os artilheiros (a ficha do artigo e a tabela "Top goalscorers"); não há artigo antes de 2007/08;
@@ -97,6 +99,7 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 ### 2002/03
 
 - RSSSF rodada a rodada: 182 jogos (168 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
+- 14 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2003/04
 
@@ -104,16 +107,19 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 - Gjilani: o Gjilani foi desclassificado depois de não comparecer na 12ª e na 13ª rodadas, e todos os jogos dele foram anulados (RSSSF, kosovo04.html: "Gjilani have been automatically relegated following two no-shows in rounds 12 and 13 [...] All their matches were annulled"); os 13 jogos dele ficam no pacote sem placar (n/p), com o de campo na observação, e ele fica no fim da classificação, sem números
 - Getoari não está na temporada seguinte, mas não caiu: desistiu ou foi excluído antes de 2004/05, sem se inscrever em nenhuma das 3 primeiras divisões, o que salvou o Vëllaznimi da queda (RSSSF, kosovo04.html: "Getoari either withdrew or were disqualified for the 2004/05 season")
 - rebaixados (Besiana, Vushtrria) diferentes da marca da RSSSF (Besiana, Getoari, Vushtrria)
+- 84 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2004/05
 
 - Llapi x Kosova VR Prishtinë (rodada 13): abandonado (abandoned at 1-1 in 45') e jogado de novo (1-0): fica o jogo novo
 - RSSSF rodada a rodada: 192 jogos (124 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Ferizaj', 'Drita'])
+- 66 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2005/06
 
 - RSSSF rodada a rodada: 192 jogos (177 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
+- 15 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2006/07
 
@@ -158,11 +164,13 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 ### 2011/12
 
 - RSSSF rodada a rodada: 198 de 198 jogos da matriz com a rodada (132 com a data)
+- 66 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2012/13
 
 - Besa Peja 2-0 Drita: a RSSSF dá o mando ao contrário (Drita 0-2 Besa, rodada 28); fica o da matriz, com a rodada da RSSSF
 - RSSSF rodada a rodada: 198 de 198 jogos da matriz com a rodada (60 com a data)
+- 138 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2013/14
 

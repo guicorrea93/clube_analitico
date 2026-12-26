@@ -13251,7 +13251,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0097,1996/97,Liga,,20,1997-03-08,,SV Ried,Grazer AK,3,0,,,,,,,ogol,ogol:1107107,,,
 1996-97-0098,1996/97,Liga,,20,1997-03-08,,Sturm Graz,Wacker Innsbruck,1,1,,,,,,,ogol,ogol:1107106,,,
 1996-97-0099,1996/97,Liga,,20,1997-03-09,,Rapid Viena,Austria Viena,3,0,,,,,,,ogol,ogol:1107108,,,
-1996-97-0100,1996/97,Liga,,20,1997-03-11,,Admira Wacker,VÖEST Linz,0,3,,,awd,,,,ogol,ogol:1107109,,"resultado decidido fora de campo (RSSSF: ""[awarded 0-3 as Admira/Wacker made [11' Ilarjonow; 5' Huspek] 4 substitutions]"")",
+1996-97-0100,1996/97,Liga,,20,1997-03-11,,Admira Wacker,VÖEST Linz,0,3,,,awd,,,,ogol,ogol:1107109,,"resultado decidido fora de campo (RSSSF: ""[awarded 0-3 as Admira/Wacker made [11' Ilarjonow; 5' Huspek] 4 substitutions]""); a RSSSF dá só o intervalo da rodada (data entre 08 e 09/03); fica a data do ogol, fora dele",
 1996-97-0101,1996/97,Liga,,21,1997-03-12,,Austria Viena,Sturm Graz,0,1,,,,,,,ogol,ogol:1107110,,,
 1996-97-0102,1996/97,Liga,,21,1997-03-12,,Grazer AK,Rapid Viena,1,0,,,,,,,ogol,ogol:1107112,,,
 1996-97-0103,1996/97,Liga,,21,1997-03-12,,LASK,SV Ried,3,0,,,,,,,ogol,ogol:1107113,,,

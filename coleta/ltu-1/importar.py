@@ -13,8 +13,9 @@ Escopo (Guilherme, 23/12/2026, opção A e identidade 1): ver coleta/ltu-1/edico
                  (a rodada vem da RSSSF).
 As trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1).
 Tabelas publicadas: Wikipédia (ordem oficial, punições) e RSSSF (a página de cada temporada e a litohist.html), casadas pelo
-nome e pelos números. Campeões: RSSSF (litochamp.html); artilheiros: RSSSF (litotops.html). Sem a ESPN e sem o
-football-data (não têm a liga lituana).
+nome e pelos números. Campeões: RSSSF (litochamp.html); artilheiros: RSSSF (litotops.html). Autores dos gols: RSSSF, nas
+rodadas da página da temporada (2004, 2006, o começo de 2007, 2022 e 2026; rsssf_autores.py, na pasta do lva-1). Sem a
+ESPN e sem o football-data (não têm a liga lituana).
 
 Pontos: 2-1-0 até 1994/95; 3-1-0 desde 1995/96.
 
@@ -42,6 +43,8 @@ import clubes_ltu as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
+sys.path.append(str(AQUI.parent / "lva-1"))   # o leitor dos autores dos gols da RSSSF (coleta/lva-1/rsssf_autores.py), no fim da busca
+import rsssf_autores  # noqa: E402
 from edicoes import (DADOS, ENTREGUERRAS, GRUPOS, INTERROMPIDA, MODERNAS, OGOL_DESDE, RAIZ, TEMPORADAS,  # noqa: E402
                      ano_fim, ano_inicio, nome_oficial, outono_primavera, rsssf_nome, rsssf_url, wiki_titulo)
 from pacote import gravar  # noqa: E402
@@ -472,8 +475,8 @@ def ler_wiki(t: str) -> dict:
 def hora_ogol(t: str, lista: list) -> list:
     """A hora do ogol, que vem no horário de Brasília, na hora local (PE-T1, 24/12/2026; fuso.hora_local). A que
     cai depois da meia-noite, no dia seguinte, fica sem hora (como no rus-1): é a que o ogol dá ao jogo sem horário (da
-    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda; em parte desses jogos, a
-    certa é a do dia seguinte (alb-1 2023/24, pelo transfermarkt), e o relatório avisa."""
+    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data fica 1 dia antes (a meia-noite da
+    Europa do dia do jogo, vista de Brasília): data_hora_desconhecida a troca pela da RSSSF, quando ela confirma."""
     res, n, cedo = [], 0, 0
     for o in lista:
         if isinstance(o, dict) and o.get("hora"):
@@ -481,7 +484,7 @@ def hora_ogol(t: str, lista: list) -> list:
             jogado = o.get("gols_mandante") is not None and o.get("resultado") not in ("ADI", "ANU", "DA")
             if mudou_dia(o.get("data"), o["hora"], "ogol", "ltu-1"):
                 n += jogado
-                o = dict(o, hora=None)
+                o = dict(o, hora=None, hora_desc=True)   # (a data pode estar 1 dia antes: data_hora_desconhecida)
             else:
                 h = hora_local(o.get("data"), o["hora"], "ogol", "ltu-1")
                 if h and h < "08:00":   # (antes das 8 da manhã: erro do ogol, como nos 5 de 2015/16 do gib-1)
@@ -492,7 +495,7 @@ def hora_ogol(t: str, lista: list) -> list:
     if n:
         OGOL_AVISOS[t].append(f"{n} jogo{'s' if n > 1 else ''} do ogol com a hora (de Brasília) depois da meia-noite na "
                               f"hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): fica{'m' if n > 1 else ''} "
-                              "sem hora, com a data do ogol, que pode estar um dia antes")
+                              "sem hora; a data do ogol, que pode estar um dia antes, vai pela RSSSF quando ela confirma (abaixo)")
     if cedo:
         OGOL_AVISOS[t].append(f"{cedo} jogo{'s' if cedo > 1 else ''} do ogol com a hora antes das 8 da manhã na hora local "
                               f"(um erro do ogol): fica{'m' if cedo > 1 else ''} sem hora")
@@ -546,7 +549,8 @@ def carregar_ogol(t: str) -> list[dict]:
         rod = CORRIGE_RODADA.get(str(o["id"]))
         if corr:   # (o placar só muda quando o motivo diz)
             ob = f"{o_q} corrigid{'a' if o_q == 'data' else 'o'}: {corr[3]}"
-        res.append({"data": o["data"], "hora": o.get("hora") or None, "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+        res.append({"data": o["data"], "hora": o.get("hora") or None, "hora_desc": bool(o.get("hora_desc")), "m": m, "v": v,
+                    "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"],
                     "rodada": rod[0] if rod else int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
@@ -812,6 +816,63 @@ def _data_rs(txt: str | None, t: str) -> str | None:
     return f"{_ano_do_mes(MESES[m.group(1)], t)}-{MESES[m.group(1)]:02d}-{int(m.group(2)):02d}"
 
 
+# D-228 (Guilherme, 25/12/2026): o jogo cuja página dá só um intervalo de dias fica sem data, com "data entre ... (a
+# página dá só o intervalo)" na observação. Formas: "29-30 Mar", "13-14-Apr", "12-24 Aug", "31 May - 1 Jun", "Aug 9,10",
+# "Jun 6, 7", "Jul 27-Aug 9". O intervalo com hífen vale até 31 dias; a lista de dias ("Sep 11, 24") só até 7 (mais é
+# a data de dois jogos, não o intervalo de uma rodada).
+_MES_IV = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
+_INTERVALOS = (
+    re.compile(rf"^(\d{{1,2}})\s*([-,&])\s*(\d{{1,2}})[\s-]+{_MES_IV}$"),                          # 29-30 Mar
+    re.compile(rf"^(\d{{1,2}})\s+{_MES_IV}\s*(-)\s*(\d{{1,2}})\s+{_MES_IV}$"),                     # 31 May - 1 Jun
+    re.compile(rf"^{_MES_IV}[\s-]*(\d{{1,2}})\s*([-,&/])\s*(\d{{1,2}})$"),                         # Aug 9,10
+    re.compile(rf"^{_MES_IV}[\s-]*(\d{{1,2}})\s*(-)\s*{_MES_IV}[\s-]*(\d{{1,2}})$"),              # Jul 27-Aug 9
+)
+
+
+def _intervalo_rs(txt: str | None, t: str) -> tuple[str, str] | None:
+    """D-228: o intervalo de dias de "txt" (ver acima) -> ("1991-03-29", "1991-03-30"); None se não for um."""
+    s = re.sub(r"\s+(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*$", "", (txt or "").strip().strip("[]").strip())
+    for k, rx in enumerate(_INTERVALOS):
+        m = rx.match(s)
+        if not m:
+            continue
+        g = m.groups()
+        if k == 0:
+            d1, sep, d2, m1 = g
+            m2 = m1
+        elif k == 1:
+            d1, m1, sep, d2, m2 = g
+        elif k == 2:
+            m1, d1, sep, d2 = g
+            m2 = m1
+        else:
+            m1, d1, sep, m2, d2 = g
+        try:
+            a = date(_ano_do_mes(MESES[m1], t), MESES[m1], int(d1))
+            b = date(_ano_do_mes(MESES[m2], t), MESES[m2], int(d2))
+        except (KeyError, ValueError):
+            return None
+        dias = (b - a).days
+        return (a.isoformat(), b.isoformat()) if 1 <= dias <= (31 if sep == "-" else 7) else None
+    return None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"29 e 30/03"; se atravessa o mês, "31/05 e 01/06" (como o cze-1)."""
+    a, b = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if (a.year, a.month) == (b.year, b.month):
+        return f"{a.day} e {b.day}/{b.month:02d}"
+    return f"{a:%d/%m} e {b:%d/%m}"
+
+
+def texto_intervalo(iv: tuple[str, str], data: str | None = None, fonte: str = "") -> str:
+    """D-228: "data entre 29 e 30/03 (a página dá só o intervalo)"; com a data exata de outra fonte que cai fora do
+    intervalo, "a RSSSF dá só o intervalo (entre ...); a data do <fonte>, que fica, cai fora dele" (como o cze-1)."""
+    if data and not iv[0] <= data <= iv[1]:
+        return f"a RSSSF dá só o intervalo (entre {dias_intervalo(iv)}); a data do {fonte}, que fica, cai fora dele"
+    return "" if data else f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 def _linha_data(st: str, t: str) -> tuple[bool, str | None]:
     """A linha de data da rodada: (é linha de data, a data). "[Jul 10]", "15 May", "9-Jun", "9 Aug Sat", "6 Jul in
     Ukmerge" e "20-Apr-96" dão a data; os intervalos ("29-30 Mar", "13-14-Apr", "31 May - 1 Jun", "[Aug 9,10]") só a
@@ -882,13 +943,15 @@ def rodadas_rsssf(t: str) -> list[dict]:
     if not pg:
         return []
     res, secao, rodada, data, comecou, pausa, liga_vista = [], "", None, None, False, False, False
-    for l in pg[0].split("\n"):
+    iv = None   # (o intervalo de dias da linha de data, D-228)
+    linhas_pg = pg[0].split("\n")
+    for i_l, l in enumerate(linhas_pg):
         st = l.strip()
         if not st:
             continue
         recuo = l[:1].isspace()
         if not recuo and SECAO_LIGA.match(st):
-            secao, rodada, data, pausa = st.rstrip(":"), None, None, False
+            secao, rodada, data, pausa, iv = st.rstrip(":"), None, None, False, None
             continue
         # (depois da tabela da liga, a copa e as divisões de baixo encerram a leitura, mesmo sem as rodadas: 2011 e 2012)
         if (comecou or liga_vista) and not recuo and SECAO_FIM.match(st):
@@ -901,12 +964,13 @@ def rodadas_rsssf(t: str) -> list[dict]:
             comecou, pausa = True, False
             rodada = _romano(m.group(2))
             data = _data_rs(m.group(3), t) if m.group(3) else None
+            iv = _intervalo_rs(m.group(3), t) if m.group(3) and "postponed" not in m.group(3) else None
             continue
         if not comecou or pausa or recuo:
             continue
         eh_data, d_ = _linha_data(st, t)
         if eh_data:
-            data = d_
+            data, iv = d_, (None if d_ else _intervalo_rs(st, t))
             continue
         # (linha de tabela, separador, nota e o fim de uma nota da linha de cima; a hora na frente é linha de jogo)
         if (re.match(r"^\d+[.\s]|^[-=_]+$|^(NB|Note)\b", st) and not re.match(r"^\d{1,2}[.:]\d{2}\s+\S", st)) or \
@@ -918,10 +982,13 @@ def rodadas_rsssf(t: str) -> list[dict]:
         notas = j.pop("notas")
         d_jogo = next((_data_rs(n, t) for n in notas if _data_rs(n, t)), None)
         incerta = any("?" in n or "later" in n for n in notas)
-        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data), "a": j["a"].strip(),
+        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data),
+                    "intervalo": None if d_jogo or incerta else iv, "a": j["a"].strip(),
                     "b": j["b"].strip(), "gm": j["gm"], "gv": j["gv"],
                     "nota": "; ".join(n.strip() for n in notas if not _data_rs(n, t) and not re.search(r"\d+\s*$", n)
-                                      and "Att" not in n) or None})
+                                      and "Att" not in n) or None,
+                    # (os autores dos gols: o bloco recuado logo abaixo; ajustes de 25/12/2026, rsssf_autores)
+                    "autores_txt": rsssf_autores.bloco(linhas_pg, i_l, mesma_linha=False)})
     return res
 
 
@@ -990,6 +1057,9 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if r.get("intervalo"):   # (D-228: sem data, com o intervalo na observação; com a data de outra fonte, ela fica)
+            j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"], j["data"], "ogol")) if x)
+            j["intervalo"] = r["intervalo"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award", r["nota"]):
             j["especial"] = "awd"
@@ -1041,6 +1111,10 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
     total = sum(len(e["jogos"]) for e in etapas)
     casados = sum(1 for e in etapas for j in e["jogos"] if j.get("_rs"))
     sem = [r for r in rs if not r.get("_j")]
+    iv_ = [j for e in etapas for j in e["jogos"] if j.get("intervalo")]
+    if iv_:   # (D-228)
+        ocorr.append(f"D-228: {len(iv_)} jogos com só o intervalo de dias na RSSSF ficam sem data, com \"data entre ... (a "
+                     f"página dá só o intervalo)\" ({sum(1 for j in iv_ if j['data'])} com a data de outra fonte)")
     ocorr.append(f"RSSSF rodada a rodada: {casados} de {total} jogos da matriz com a rodada"
                  f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)"
                  + (f"; {len(sem)} jogos da RSSSF sem par na matriz (ex.: {sem[0]['a']} {sem[0]['gm']}-{sem[0]['gv']} "
@@ -1840,6 +1914,47 @@ def rodadas_pela_rsssf(t: str, jogos: list[dict], cs: set, ocorr: list[str]) -> 
             j["rodada"] = None
     ocorr.append(f"rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em {casados} de {len(jogos)} jogos (o mesmo par e "
                  f"o mesmo placar)" + (f"; {len(jogos) - casados} ficam sem rodada" if casados < len(jogos) else ""))
+
+
+# Data dos jogos do ogol com a hora desconhecida (ajustes de 25/12/2026; seção 3a das pendências da Europa, "Data dos jogos
+# com a hora desconhecida"): o ogol guarda o jogo sem horário na meia-noite da Europa do dia do jogo, e a mostra em
+# Brasília, às 19:00 ou 20:00 do dia anterior; a data que ele dá fica 1 dia antes. Conferido com as datas exatas da
+# RSSSF (o mesmo par e o mesmo placar): na grande maioria desses jogos a RSSSF dá o dia seguinte ao do ogol.
+def data_hora_desconhecida(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """Nos jogos do ogol com a hora desconhecida ("hora_desc", de hora_ogol), fica a data exata da RSSSF quando ela é o
+    dia seguinte ao do ogol (o mesmo par e o mesmo placar; com dois jogos do par, o mais perto). Sem a RSSSF, com a mesma
+    data ou com outra diferença, fica a do ogol. A conta vai às ocorrências da temporada."""
+    alvo = [j for j in jogos if j.get("hora_desc") and j.get("data") and j.get("gm") is not None]
+    if not alvo:
+        return
+    cs = {j["m"] for j in jogos} | {j["v"] for j in jogos}
+    rs = [r for r in rodadas_rsssf(t) if r.get("data")]
+    for r in rs:
+        r["A"], r["B"] = nome_rs_curto(r["a"], cs, t), nome_rs_curto(r["b"], cs, t)
+    mudou, iguais, outra, sem, ex = 0, 0, 0, 0, []
+    for j in alvo:
+        cand = [r for r in rs if j["m"] in r["A"] and j["v"] in r["B"] and (r["gm"], r["gv"]) == (j["gm"], j["gv"])]
+        if not cand:
+            sem += 1
+            continue
+        r = min(cand, key=lambda r: abs((date.fromisoformat(r["data"]) - date.fromisoformat(j["data"])).days))
+        dif = (date.fromisoformat(r["data"]) - date.fromisoformat(j["data"])).days
+        if dif == 1:
+            j["obs"] = "; ".join(x for x in (j.get("obs"), f"data da RSSSF ({r['data']}); o ogol dá {j['data']}, o dia "
+                                             f"anterior, com a hora que ele põe quando não a tem (a meia-noite da Europa "
+                                             f"vista de Brasília)") if x)
+            if len(ex) < 3:
+                ex.append(f"{j['m']} x {j['v']} (ogol {j['data']}, RSSSF {r['data']})")
+            j["data_ogol"], j["data"] = j["data"], r["data"]
+            mudou += 1
+        elif dif == 0:
+            iguais += 1
+        else:
+            outra += 1
+    ocorr.append(f"data dos {len(alvo)} jogos do ogol com a hora desconhecida, pela RSSSF: {mudou} ficam com o dia seguinte, "
+                 f"o da RSSSF" + (f" (ex.: {'; '.join(ex)})" if ex else "") + f"; {iguais} com a mesma data nas duas"
+                 + (f"; {outra} com outra diferença (fica a do ogol)" if outra else "")
+                 + (f"; {sem} sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)" if sem else ""))
 
 
 # ------------------------------------------------------------------ artilheiros
@@ -2946,6 +3061,18 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        # ---- autores dos gols pelas rodadas da RSSSF (2004, 2006, o começo de 2007, 2022 e 2026, onde a página traz;
+        # ajustes de 25/12/2026): o mesmo par, a rodada ou a data, o mesmo placar e a conta que fecha
+        if ano_inicio(t) >= 1990:
+            cs_au = {j["m"] for j in jogos} | {j["v"] for j in jogos}
+            n_au, av_au, conf_au = rsssf_autores.ligar(jogos, rodadas_rsssf(t), lambda s_: nome_rs_curto(s_, cs_au, t),
+                                                       ja_tem=lambda j_: bool(j_.get("autores_rs")))
+            ocorr[t].extend(rsssf_autores.resumo(jogos, n_au, av_au, conf_au))
+
+        # ---- data dos jogos do ogol com a hora desconhecida, pela RSSSF (ajustes de 25/12/2026)
+        if era_ogol:
+            data_hora_desconhecida(t, jogos, ocorr[t])
+
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))
@@ -3151,9 +3278,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "(incompletas), 1942 e 1942/43 (guerra), a liga da RSS da Lituânia (1945-1989), o grupo B de 1996/97 (2º nível pela "
         "RSSSF), as barragens com a I Lyga e 2027.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols, {len(tab['clubes'])} clubes, "
-        f"{len(tab['gols'])} gols com autor (o mata-mata de 1990, pela Wikipédia em lituano). Sem a ESPN e sem o "
-        "football-data (não têm a liga lituana): sem cartões. De 1922 a 1938/39, só as tabelas finais e os placares das "
-        "finais, dos desempates e dos jogos regionais sem tabela.", "",
+        f"{len(tab['gols'])} gols com autor ({sum(1 for g in tab['gols'] if g['fonte'] != 'RSSSF')} no mata-mata de 1990, "
+        f"pela Wikipédia em lituano, e {sum(1 for g in tab['gols'] if g['fonte'] == 'RSSSF')} pela RSSSF: o jogo extra de "
+        "1994/95 e as rodadas de 2004, 2006, do começo de 2007, de 2022 e de 2026). Sem a ESPN e sem o football-data (não "
+        "têm a liga lituana): sem cartões, e sem autores dos gols nas outras temporadas. De 1922 a 1938/39, só as tabelas "
+        "finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.", "",
         "**Fontes:**",
         "- ogol (zerozero, \"liga-lituana\"): base dos jogos desde 2005, com data, hora (a do ogol, que vem no "
         "horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições "
@@ -3164,8 +3293,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- RSSSF: as tabelas finais e os placares das finais de 1922 a 1938/39 (tablesl/litohist.html), a página de cada "
         "temporada (lito90.html a lito99b.html, lito00.html a lito09.html, lito2010.html a lito2026.html: as tabelas; os "
         "jogos rodada a rodada de 1991, 1991/92, 1995/96, 1996/97 e de 1997/98 a 2026, menos 2011, 2012 e 2025, com a rodada "
-        "e a data dos jogos da matriz e o voto na conferência do ogol; o mata-mata de 1991 e o jogo extra de 1994/95), a "
-        "lista de campeões (litochamp.html) e a de artilheiros (litotops.html).", "",
+        "e a data dos jogos da matriz e o voto na conferência do ogol; o mata-mata de 1991 e o jogo extra de 1994/95; os "
+        "autores dos gols, debaixo de cada jogo, em 2004, 2006, no começo de 2007, em 2022 e em 2026, só no jogo do mesmo par "
+        "e do mesmo placar, quando a conta fecha: `coleta/lva-1/rsssf_autores.py`), a lista de campeões "
+        "(litochamp.html) e a de artilheiros (litotops.html).", "",
         "**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela "
         "calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando "
         "melhoram a conferência da temporada inteira (trava do isr-1); com a RSSSF como 3ª fonte, as correções ficam "
@@ -3222,9 +3353,15 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **1990:** a Aukščiausioji lyga só tem a tabela (sem matriz em nenhuma fonte achada); os jogos dos clubes lituanos "
         "na Liga Báltica ficam fora (só citados).",
         "- **Datas de 1991 a 2004:** a RSSSF dá a data de cada rodada, muitas vezes como intervalo de dias (\"16-17 Aug\"): "
-        "esses jogos ficam sem data; de 1992/93 a 1994/95 a RSSSF só tem as tabelas, e os jogos da matriz ficam sem data e "
-        "sem rodada.",
-        "- **Autores dos gols:** a RSSSF tem parte deles (algumas temporadas desde 2004); não foram lidos.",
+        "esses jogos (1991, 1991/92, 1995/96 e 1996/97) ficam sem data, com \"data entre ... (a página dá só o intervalo)\" "
+        "na observação (D-228); de 1992/93 a 1994/95 a RSSSF só tem as tabelas, e os jogos da matriz ficam sem data e sem "
+        "rodada.",
+        "- **Data dos jogos do ogol sem hora (2005 a 2007):** o ogol dá o dia anterior (a meia-noite da Europa vista de "
+        "Brasília); fica a data da RSSSF quando ela tem o jogo com o dia seguinte; sem ela, a do ogol, que pode estar 1 dia "
+        "antes.",
+        "- **Autores dos gols:** só onde a RSSSF os traz, em 2004, 2006, no começo de 2007, em 2022 e em 2026 (lidos nos "
+        "ajustes de 25/12/2026), além do mata-mata de 1990 e do jogo extra de 1994/95; nas outras temporadas nenhuma fonte em "
+        "lote os tem.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

@@ -4,12 +4,13 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 
 **Edições:** 54, de 1922 a 2026: os títulos da Letônia independente na lista da RSSSF ("as independent state"). O campeonato letão de 1922 a 1926 (o grupo de Riga, com o jogo ou o torneio final com a província), a Virslīga de 1927 a 1939/40 (outono-primavera de 1937/38 a 1939/40; não houve campeão em 1937) e o campeonato desde 1991 (1991 ainda com o nome da RSS; Virslīga desde 1992). Ficam de fora 1921 (abandonado), 1940/41 e 1941 (interrompidos), 1942 a 1945 (guerra), a liga da RSS da Letônia (1946-1990), as barragens com a 2ª divisão e 2027.
 
-**Total:** 4957 jogos (4003 com data, 4149 com rodada), 14569 gols, 82 clubes. Sem a ESPN e sem o football-data (não têm a liga letã): sem autores dos gols nem cartões. De 1922 a 1939/40, só as tabelas finais (sem os jogos da liga).
+**Total:** 5185 jogos (4003 com data, 4149 com rodada), 15467 gols (4276 com o autor, pela RSSSF, em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026), 82 clubes. Sem a ESPN e sem o football-data (não têm a liga letã): sem cartões, e sem autores dos gols nas outras temporadas. De 1922 a 1939/40, as tabelas finais e, em 1924, 1925, 1926, 1928, 1934, 1936 e 1939/40, os jogos da liga pelo kazhe.lv (228, sem datas).
 
 **Fontes:**
 - ogol (zerozero, "liga-leta"): base dos jogos desde 2005, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1992 a 2004 vêm vazias; 2008 só com a 1ª fase; de 2005 a 2007 a rodada do ogol vai de 1 a 12 e fica a da RSSSF); calendários em `data/cache/ogol-lva-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2004 e dos grupos finais de 2008, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, só as tabelas (cópia da RSSSF);
-- RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de 2008 e o voto na conferência do ogol), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html).
+- RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de 2008 e o voto na conferência do ogol; os autores dos gols, na linha do jogo ou debaixo dela (em 1997, entre parênteses), em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026, só no jogo do mesmo par e do mesmo placar, quando a conta fecha: `coleta/lva-1/rsssf_autores.py`), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html);
+- kazhe.lv ("Latvijas futbola vēsture 1907-1940", a página de cada ano, `data/coleta/lva-1/kazhe/`): a matriz de resultados da liga antes da guerra (sem datas; a linha é o mandante; no turno único de 1924 a 1926 a matriz não diz o mando). Os jogos só entram na temporada em que a matriz está inteira e a tabela calculada dela é igual, clube a clube, à tabela publicada (`kazhe.py` e `jogos_kazhe`); nas outras, os gols de alguns clubes diferem da RSSSF e fica só a tabela.
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1); com a RSSSF como 3ª fonte, as correções ficam listadas (CORRIGE_OGOL, CORRIGE_MANDO, PLACAR_OGOL_CERTO, CORRIGE_PAR_MATRIZ). Rebaixado = clube que não está na temporada seguinte, depois de buscar o motivo (fusão, desistência, licença negada e exclusão não são queda em campo: D-18). Clube excluído com os resultados anulados (Gulbene 2015, Babīte 2017, Ventspils 2021): os jogos ficam sem placar (n/p) e ele fica no fim, sem números. Pontos: 2 por vitória até 1994, 3 desde 1995.
 
@@ -21,39 +22,39 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 |---|---|---|---|---|---|---|---|
 | 1922 | 6 | 0 | 0 | 0 | 1 / 0 | Kaiserwald | — |
 | 1923 | 6 | 1 | 4 | 0 | 1 / 0 | Kaiserwald | — |
-| 1924 | 5 | 1 | 6 | 0 | 1 / 0 | RFK Riga | — |
-| 1925 | 6 | 1 | 7 | 0 | 1 / 0 | RFK Riga | — |
-| 1926 | 6 | 0 | 0 | 0 | 2 / 0 | RFK Riga | — |
+| 1924 | 5 | 11 | 31 | 0 | 1 / 0 | RFK Riga | — |
+| 1925 | 6 | 16 | 74 | 0 | 1 / 0 | RFK Riga | — |
+| 1926 | 6 | 15 | 80 | 0 | 2 / 0 | RFK Riga | — |
 | 1927 | 4 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
-| 1928 | 5 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
+| 1928 | 5 | 20 | 87 | 0 | 1 / 0 | Olimpia Liepaja | — |
 | 1929 | 5 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
 | 1930 | 7 | 0 | 0 | 0 | 1 / 0 | RFK Riga | — |
 | 1931 | 8 | 0 | 0 | 0 | 0 / 1 | RFK Riga | — |
 | 1932 | 8 | 1 | 4 | 0 | 1 / 0 | ASK | — |
 | 1933 | 8 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
-| 1934 | 8 | 0 | 0 | 0 | 1 / 0 | RFK Riga | — |
+| 1934 | 8 | 56 | 202 | 0 | 1 / 0 | RFK Riga | — |
 | 1935 | 8 | 0 | 0 | 0 | 1 / 0 | RFK Riga | — |
-| 1936 | 8 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
+| 1936 | 8 | 56 | 202 | 0 | 1 / 0 | Olimpia Liepaja | — |
 | 1937/38 | 7 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
 | 1938/39 | 8 | 0 | 0 | 0 | 1 / 0 | Olimpia Liepaja | — |
-| 1939/40 | 8 | 0 | 0 | 0 | 0 / 1 | RFK Riga | — |
+| 1939/40 | 8 | 56 | 235 | 0 | 0 / 1 | RFK Riga | — |
 | 1991 | 20 | 280 | 932 | 0 | 4 / 2 | Skonto | — |
 | 1992 | 12 | 133 | 408 | 0 | 1 / 1 | Skonto | — |
 | 1993 | 10 | 90 | 263 | 0 | 0 / 2 | Skonto | — |
 | 1994 | 12 | 132 | 340 | 0 | 2 / 0 | Skonto | — |
 | 1995 | 10 | 132 | 411 | 0 | 5 / 1 | Skonto | — |
 | 1996 | 10 | 144 | 432 | 0 | 6 / 0 | Skonto | — |
-| 1997 | 9 | 108 | 313 | 0 | 2 / 0 | Skonto | — |
+| 1997 | 9 | 108 | 313 | 281 | 2 / 0 | Skonto | — |
 | 1998 | 8 | 112 | 393 | 0 | 2 / 0 | Skonto | — |
-| 1999 | 8 | 112 | 365 | 0 | 1 / 1 | Skonto | — |
-| 2000 | 8 | 112 | 318 | 0 | 2 / 0 | Skonto | — |
-| 2001 | 8 | 112 | 384 | 0 | 2 / 0 | Skonto | — |
-| 2002 | 8 | 112 | 367 | 0 | 2 / 0 | Skonto | — |
-| 2003 | 8 | 112 | 428 | 0 | 2 / 0 | Skonto | — |
-| 2004 | 8 | 112 | 344 | 0 | 2 / 0 | Skonto | — |
-| 2005 | 8 | 112 | 348 | 0 | 2 / 0 | Liepājas Metalurgs | — |
-| 2006 | 8 | 112 | 303 | 0 | 2 / 0 | Ventspils | — |
-| 2007 | 8 | 112 | 302 | 0 | 2 / 0 | Ventspils | — |
+| 1999 | 8 | 112 | 365 | 362 | 1 / 1 | Skonto | — |
+| 2000 | 8 | 112 | 318 | 312 | 2 / 0 | Skonto | — |
+| 2001 | 8 | 112 | 384 | 384 | 2 / 0 | Skonto | — |
+| 2002 | 8 | 112 | 367 | 367 | 2 / 0 | Skonto | — |
+| 2003 | 8 | 112 | 428 | 428 | 2 / 0 | Skonto | — |
+| 2004 | 8 | 112 | 344 | 339 | 2 / 0 | Skonto | — |
+| 2005 | 8 | 112 | 348 | 345 | 2 / 0 | Liepājas Metalurgs | — |
+| 2006 | 8 | 112 | 303 | 293 | 2 / 0 | Ventspils | — |
+| 2007 | 8 | 112 | 302 | 109 | 2 / 0 | Ventspils | — |
 | 2008 | 10 | 144 | 356 | 0 | 6 / 0 | Ventspils | — |
 | 2009 | 9 | 144 | 485 | 0 | 1 / 1 | Liepājas Metalurgs | — |
 | 2010 | 10 | 135 | 416 | 0 | 2 / 0 | Skonto | — |
@@ -68,88 +69,98 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 | 2019 | 9 | 144 | 384 | 0 | 2 / 0 | Riga FC | — |
 | 2020 | 10 | 135 | 415 | 0 | 2 / 0 | Riga FC | — |
 | 2021 | 9 | 125 | 338 | 0 | 2 / 0 | RFS | — |
-| 2022 | 10 | 180 | 536 | 0 | 2 / 0 | Valmiera | — |
+| 2022 | 10 | 180 | 536 | 533 | 2 / 0 | Valmiera | — |
 | 2023 | 10 | 180 | 523 | 0 | 2 / 0 | RFS | — |
 | 2024 | 10 | 180 | 554 | 0 | 2 / 0 | RFS | Valmiera -9 pontos |
 | 2025 | 10 | 180 | 534 | 0 | 2 / 0 | Riga FC | — |
-| 2026 | 10 | 180 | 526 | 0 | 1 / 1 | RFS | — |
+| 2026 | 10 | 180 | 526 | 523 | 1 / 1 | RFS | — |
 
 ## Conferência e ocorrências, temporada a temporada
 
 ### 1922
 
-- sem ocorrências
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 3 de 6 clubes (ex.: Kaiserwald: 44-11 gols e 18 pontos nos jogos do kazhe.lv, 43-11 e 18 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 
 ### 1923
 
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 4 de 6 clubes (ex.: Kaiserwald: 47-9 gols e 16 pontos nos jogos do kazhe.lv, 44-8 e 16 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 - Kaiserwald 4-0 LNJS: final (jogo final entre o campeão de Riga e o da província (RSSSF, lethist.html); sem data, sem o local e sem o mando)
 
 ### 1924
 
+- kazhe.lv: os jogos de Kaiserwald saem (desistiu, e a tabela publicada não os conta)
+- jogos da liga pelo kazhe.lv (10, a matriz da página de 1924): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada; turno único, e a matriz não diz o mando (o clube da linha fica como mandante)
 - RFK Riga 5-1 Cēsu VB: final (jogo final entre o campeão de Riga e o da província (RSSSF, lethist.html); sem data, sem o local e sem o mando)
 - o Kaiserwald desistiu depois de 2 rodadas, quando a federação proibiu os jogadores estrangeiros (RSSSF, lethist.html: "Kaiserwald withdrew after 2 rounds"); fica fora da tabela
 
 ### 1925
 
+- jogos da liga pelo kazhe.lv (15, a matriz da página de 1925): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada; turno único, e a matriz não diz o mando (o clube da linha fica como mandante)
 - RFK Riga 4-3 Olimpia Liepaja: final (jogo final entre o campeão de Riga e o da província (RSSSF, lethist.html); sem data, sem o local e sem o mando)
 
 ### 1926
 
+- jogos da liga pelo kazhe.lv (15, a matriz da página de 1926): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada; turno único, e a matriz não diz o mando (o clube da linha fica como mandante)
 - torneio final (RFK, Olimpija, ASK de Daugavpils, 1. Jelgavas SB e Valkas SB): só a tabela, numa fase à parte, fora da classificação (a classificação é a do grupo de Riga, como a fase nacional do hun-1, D-72); o RFK venceu os dois
 
 ### 1927
 
-- sem ocorrências
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 2 de 4 clubes (ex.: Liepājas Olimpija: 13-7 gols e 10 pontos nos jogos do kazhe.lv, 12-5 e 10 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 
 ### 1928
 
-- sem ocorrências
+- jogos da liga pelo kazhe.lv (20, a matriz da página de 1928): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada
 
 ### 1929
 
-- sem ocorrências
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 3 de 5 clubes (ex.: Olimpija: 34-8 gols e 14 pontos nos jogos do kazhe.lv, 27-9 e 14 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 
 ### 1930
 
-- sem ocorrências
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 3 de 7 clubes (ex.: ASK: 28-21 gols e 11 pontos nos jogos do kazhe.lv, 25-21 e 11 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 
 ### 1931
 
 - tabela (liga) da Wikipédia x RSSSF: Cēsu Sporta biedrība: Wikipédia [14, 1, 1, 12, 15, 45, 3], RSSSF [14, 1, 1, 12, 13, 43, 3]
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 3 de 8 clubes (ex.: Union: 31-31 gols e 15 pontos nos jogos do kazhe.lv, 30-30 e 15 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 - Cēsu Sporta biedrība: a Wikipédia, que cita a lethist.html da RSSSF, dá 15-45 gols; a RSSSF dá 13-43 (os totais da tabela da RSSSF fecham: 210 marcados e 210 sofridos)
 
 ### 1932
 
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 3 de 8 clubes (ex.: Vanderers: 26-17 gols e 20 pontos nos jogos do kazhe.lv, 24-17 e 20 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 - ASK 3-1 Riga Vanderer: desempate (jogo extra pelo título, com os dois empatados em pontos no 1º lugar (RSSSF, lethist.html: "Additional match to decide the champions"); sem data e sem o local)
 
 ### 1933
 
-- sem ocorrências
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 4 de 8 clubes (ex.: RFK: 40-21 gols e 20 pontos nos jogos do kazhe.lv, 38-21 e 20 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 
 ### 1934
 
-- sem ocorrências
+- jogos da liga pelo kazhe.lv (56, a matriz da página de 1934): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada
 
 ### 1935
 
-- sem ocorrências
+- kazhe.lv: a matriz da liga tem 55 jogos e 8 clubes, e a tabela publicada pede 56 jogos e 8 clubes (faltam resultados); fica sem os jogos, só com a tabela publicada
 
 ### 1936
 
+- jogos da liga pelo kazhe.lv (56, a matriz da página de 1936): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada
 - V Kuze não está na temporada seguinte, mas não caiu: jogou a temporada seguinte (1937/38) e desistiu depois de 7 rodadas (RSSSF, lethist.html: "V. Kuze withdrew after 7 rounds"): não caiu em 1936
 
 ### 1937/38
 
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 2 de 7 clubes (ex.: Vanderers: 33-15 gols e 12 pontos nos jogos do kazhe.lv, 31-15 e 12 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 - o V. Kuze desistiu depois de 7 rodadas (RSSSF, lethist.html: "V. Kuze withdrew after 7 rounds"); fica fora da tabela
 
 ### 1938/39
 
-- sem ocorrências
+- kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em 4 de 8 clubes (ex.: Olimpija: 51-13 gols e 23 pontos nos jogos do kazhe.lv, 45-12 e 23 na tabela publicada); fica sem os jogos, só com a tabela publicada (PE-T2: uma fonte contra a outra, sem a terceira)
 
 ### 1939/40
 
 - a RSSSF dá ao Riga Vanderer (Rīgas Vilki) 5-2-6 em 14 jogos (soma 13); a Wikipédia dá 5-2-7, que fecha com os 14 jogos e os 12 pontos: fica a Wikipédia
 - tabela (liga) da Wikipédia x RSSSF: Riga Vanderer: Wikipédia [14, 5, 2, 7, 29, 26, 12], RSSSF [14, 5, 2, 6, 29, 26, 12]
+- jogos da liga pelo kazhe.lv (56, a matriz da página de 1940): a tabela calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem rodada
 
 ### 1991
 
@@ -201,12 +212,16 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 ### 1997
 
 - link corrigido: a matriz da Wikipédia liga o Daugava Rīga ao FC Daugava (de Daugavpils, fundado em 2001) e o Universitāte ao FK Jelgava (fundado em 2004); a tabela do mesmo artigo liga os dois ao Torpedo Rīga e ao RAF Jelgava, como as temporadas de antes: ficam os da tabela
+- D-228: 63 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 107 de 108 jogos da matriz com a rodada (44 com a data); 1 jogos da RSSSF sem par na matriz (ex.: Lokomotive 2-3 FK Valmiera, rodada 27)
 - RAF Jelgava não está na temporada seguinte, mas não caiu: o Universitāte (RAF Jelgava) recusou-se a jogar a Virslīga de 1998 por problemas financeiros (RSSSF, let98.html: "Universitate refused to play in Virsliga due to financial problems")
 - rebaixados (Lokomotīve Daugavpils) diferentes da marca da Wikipédia (Lokomotīve Daugavpils, RAF Jelgava)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 89 jogos, 281 gols
+- autores da RSSSF fora: Lokomotīve Daugavpils 1-1 Valmiera (rodada 9): os autores da RSSSF não fecham com o placar ("[Molotkovs 67, Krasovskis 49]"); sem autores
 
 ### 1998
 
+- D-228: 19 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (93 com a data)
 - Torpedo Rīga não está na temporada seguinte, mas não caiu: o LU/Daugava (Torpedo Rīga) foi dissolvido, e o FK Rīga, novo, ficou com a vaga (RSSSF, let99.html: "LU/Daugava were dissolved; their place is taken by newly founded FK Riga")
 - rebaixados (Ranto-Miks) diferentes da marca da Wikipédia (Ranto-Miks, Torpedo Rīga)
@@ -215,32 +230,41 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (103 com a data)
 - tabela da RSSSF x jogos — Policijas FK tabela [28, 5, 5, 19, 25, 93, 20] jogos [28, 5, 5, 18, 25, 93, 20] (a tabela da Wikipédia fecha com os jogos)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 104 jogos, 362 gols
 
 ### 2000
 
 - RSSSF rodada a rodada: 111 de 112 jogos da matriz com a rodada (111 com a data); 1 jogos da RSSSF sem par na matriz (ex.: LU Daugava 2-4 Dinaburg     Laurisas 25, Cernovs 43 - Prihodko 48, Dubrovin 56,, rodada 17)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 101 jogos, 312 gols
 
 ### 2001
 
+- D-228: 49 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (60 com a data)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 110 jogos, 384 gols
 
 ### 2002
 
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (112 com a data)
 - Policijas FK não está na temporada seguinte, mas não caiu: o PFK/Daugava desistiu de 2003 por dificuldades financeiras, e o Auda, que tinha caído, ficou com a vaga (RSSSF, let03.html: "kept their place due to the withdrawal of PFK/Daugava Rîga due to financial difficulties")
 - rebaixados (—) diferentes da marca da Wikipédia (Policijas FK)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 107 jogos, 367 gols
 
 ### 2003
 
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (112 com a data)
 - Valmiera não está na temporada seguinte, mas não caiu: o Gauja (Valmiera) desistiu de 2004 por problemas financeiros, e a vaga foi ao Ditton (RSSSF, let04.html: "Gauja Valmiera withdrew due to financial troubles, their place was given to Ditton")
 - rebaixados (RKB-Arma) diferentes da marca da Wikipédia (RKB-Arma, Valmiera)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 105 jogos, 428 gols
 
 ### 2004
 
 - placar diferente na RSSSF — Daugava Daugavpils x Dinaburg (rodada 5): matriz 0-4, RSSSF 0-1 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente na RSSSF — Dinaburg x Daugava Daugavpils (rodada 26): matriz 1-0, RSSSF 4-0 (fica a matriz, que fecha melhor com as tabelas)
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (112 com a data)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 104 jogos, 339 gols
+- autores da RSSSF fora: Daugava Daugavpils x Dinaburg (rodada 5): a RSSSF dá 0-1, e os jogos do par no pacote estão 0-4 e 2-0; sem autores
+- autores da RSSSF fora: Dinaburg x Daugava Daugavpils (rodada 26): placar 1-0 no pacote e 4-0 na RSSSF; sem autores
 
 ### 2005
 
@@ -248,17 +272,23 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - 110 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Dinaburg x Daugava Rīga (2003) (2005-04-09, 19:00 no ogol); Liepājas Metalurgs x Olimps (2005-04-09, 19:00 no ogol); FK Rīga x Ventspils (2005-04-09, 19:00 no ogol); Venta x Skonto (2005-04-09, 19:00 no ogol); FK Rīga x Liepājas Metalurgs (2005-04-15, 19:00 no ogol); e mais 105
 - Ventspils x Dinaburg: o ogol não tem o jogo; entra 3-1 pela matriz da Wikipédia, sem data
 - Olimps x Daugava Rīga (2003): o ogol não tem o jogo; entra 1-1 pela matriz da Wikipédia, sem data
+- autores dos gols pela RSSSF (rodadas da página da temporada): 107 jogos, 345 gols
+- data dos 110 jogos do ogol com a hora desconhecida, pela RSSSF: 84 ficam com o dia seguinte, o da RSSSF (ex.: Dinaburg x Daugava Rīga (2003) (ogol 2005-04-09, RSSSF 2005-04-10); Liepājas Metalurgs x Olimps (ogol 2005-04-09, RSSSF 2005-04-10); FK Rīga x Ventspils (ogol 2005-04-09, RSSSF 2005-04-10)); 0 com a mesma data nas duas; 2 com outra diferença (fica a do ogol); 24 sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)
 
 ### 2006
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 111 de 111 jogos (o mesmo par e o mesmo placar)
 - 111 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Daugava Rīga (2003) x Daugava Daugavpils (2006-04-07, 19:00 no ogol); FK Rīga x Ventspils (2006-04-07, 19:00 no ogol); Dinaburg x Dižvanagi (2006-04-07, 19:00 no ogol); Skonto x Liepājas Metalurgs (2006-04-08, 19:00 no ogol); Liepājas Metalurgs x Daugava Rīga (2003) (2006-04-14, 19:00 no ogol); e mais 106
 - Dinaburg x Daugava Daugavpils: o ogol não tem o jogo; entra 1-0 pela matriz da Wikipédia, sem data
+- autores dos gols pela RSSSF (rodadas da página da temporada): 101 jogos, 293 gols
+- data dos 111 jogos do ogol com a hora desconhecida, pela RSSSF: 55 ficam com o dia seguinte, o da RSSSF (ex.: Daugava Rīga (2003) x Daugava Daugavpils (ogol 2006-04-07, RSSSF 2006-04-08); FK Rīga x Ventspils (ogol 2006-04-07, RSSSF 2006-04-08); Dinaburg x Dižvanagi (ogol 2006-04-07, RSSSF 2006-04-08)); 0 com a mesma data nas duas; 4 com outra diferença (fica a do ogol); 52 sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)
 
 ### 2007
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 112 de 112 jogos (o mesmo par e o mesmo placar)
 - 39 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Liepājas Metalurgs x Daugava Daugavpils (2007-04-06, 19:00 no ogol); Daugava Rīga (2003) x Dinaburg (2007-04-06, 19:00 no ogol); FK Rīga x Ventspils (2007-04-06, 19:00 no ogol); Skonto x Olimps (2007-04-06, 19:00 no ogol); Olimps x Daugava Rīga (2003) (2007-04-13, 19:00 no ogol); e mais 34
+- autores dos gols pela RSSSF (rodadas da página da temporada): 37 jogos, 109 gols
+- data dos 39 jogos do ogol com a hora desconhecida, pela RSSSF: 17 ficam com o dia seguinte, o da RSSSF (ex.: Olimps x Daugava Rīga (2003) (ogol 2007-04-13, RSSSF 2007-04-14); Ventspils x Skonto (ogol 2007-04-14, RSSSF 2007-04-15); FK Rīga x Liepājas Metalurgs (ogol 2007-04-18, RSSSF 2007-04-19)); 0 com a mesma data nas duas; 22 sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)
 
 ### 2008
 
@@ -286,6 +316,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 6 posições (ex.: ['Daugava Rīga (2003)', 'Olimps'])
 - Dinaburg não está na temporada seguinte, mas não caiu: excluído em 7/10/2009 por apostas nos próprios jogos, com os jogos que faltavam dados por W.O. de 0-3 (RSSSF, let09.html: "excluded and relegated on Oct 7 due to betting on own matches; remaining matches awarded 0-3 losses"; Wikipédia); a exclusão não é queda em campo (D-18)
 - rebaixados (RFS) diferentes da marca da Wikipédia (Dinaburg, RFS)
+- data dos 1 jogos do ogol com a hora desconhecida, pela RSSSF: 0 ficam com o dia seguinte, o da RSSSF; 1 com a mesma data nas duas
 
 ### 2010
 
@@ -321,6 +352,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - 2 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Skonto x Daugava Daugavpils (2013-08-03, 22:00 no ogol); Metta x Jelgava (2013-08-03, 00:00 no ogol)
 - RSSSF — Augšdaugavas NSS x Liepājas Metalurgs: ogol 1-2, 2-10, RSSSF 1-3
 - Liepājas Metalurgs não está na temporada seguinte, mas não caiu: dissolvido depois de 2013, com a falência do patrocinador, e substituído pelo FK Liepāja (RSSSF, let2014.html: "SK Liepājas Metalurgs were replaced by FK Liepāja"; Wikipédia, artigo do clube)
+- data dos 2 jogos do ogol com a hora desconhecida, pela RSSSF: 0 ficam com o dia seguinte, o da RSSSF; 1 com a mesma data nas duas; 1 com outra diferença (fica a do ogol)
 
 ### 2014
 
@@ -397,6 +429,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - Liepāja x Tukums 2000: o ogol dá 2023-10-28 (fora da temporada); fica 2022-10-28, o mesmo dia e mês no ano da temporada (perto dos outros jogos da rodada 34)
 - Spartaks Jūrmala não está na temporada seguinte, mas não caiu: sem licença para 2023 (RSSSF, let2022.html: "Denied License")
 - rebaixados (—) diferentes da marca da Wikipédia (Spartaks Jūrmala)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 167 jogos, 533 gols
 
 ### 2023
 
@@ -418,6 +451,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - tabela da Wikipédia x jogos — RFS tabela [35, 28, 5, 2, 87, 24, 89] jogos [36, 29, 5, 2, 90, 24, 92] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Riga FC tabela [35, 25, 8, 2, 95, 33, 83] jogos [36, 25, 8, 3, 95, 36, 83] (a tabela da RSSSF fecha com os jogos)
 - 180 jogos para 10 clubes (esperados 179)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 169 jogos, 523 gols
 
 ## Identidade dos clubes
 
@@ -428,6 +462,7 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 
 ## O que não deu para coletar
 
-- **Jogos de 1922 a 1939/40:** só as tabelas finais (a RSSSF e a Wikipédia); os placares estão no kazhe.lv ("Futbols Latvijā 1907-1940"), fonte para depois.
-- **Datas de 1991 a 1995:** não há fonte com a data de cada jogo (1991 e 1995 em matrizes; de 1992 a 1994, a matriz da Wikipédia sem datas); de 1996 a 2004, as datas são as da rodada na RSSSF (algumas rodadas só com o intervalo de dias ficam sem data).
-- **Autores dos gols:** a RSSSF tem parte deles (quase todos de 2002 a 2006, 2022 e 2026); não foram lidos.
+- **Jogos de 1922 a 1939/40:** o kazhe.lv tem a matriz de quase todas as temporadas, mas em 1922, 1923, 1927, 1929 a 1933, 1937/38 e 1938/39 a tabela calculada dela não fecha com a tabela publicada (RSSSF e Wikipédia) nos gols de alguns clubes, e em 1935 falta um resultado (a célula vem ":12"): sem uma 3ª fonte (os jornais da época), essas temporadas ficam só com a tabela. Não há datas.
+- **Datas de 1991 a 1995:** não há fonte com a data de cada jogo (1991 e 1995 em matrizes; de 1992 a 1994, a matriz da Wikipédia sem datas); de 1996 a 2004, as datas são as da rodada na RSSSF (as rodadas com só o intervalo de dias, em 1997, 1998 e 2001, ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação: D-228).
+- **Data dos jogos do ogol sem hora (2005 a 2007):** o ogol dá o dia anterior (a meia-noite da Europa vista de Brasília); fica a data da RSSSF quando ela tem o jogo com o dia seguinte; sem ela, a do ogol, que pode estar 1 dia antes.
+- **Autores dos gols:** só onde a RSSSF os traz, em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026 (lidos nos ajustes de 25/12/2026); nas outras temporadas nenhuma fonte em lote os tem.

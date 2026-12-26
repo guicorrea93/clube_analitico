@@ -17,13 +17,14 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1888/89-2024/25, menos 2022/23;
 - football-data.co.uk: base de 2022/23 e 2025/26; de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time (chutes, faltas, escanteios, cartões; 2000/01+);
-- ogol: rodada de cada jogo (só nas temporadas com rodadas fixas: 1992/93, 1993/94 e de 1995/96 em diante) e conferência de placar; calendários guardados em `data/cache/ogol-eng-1/` para os escudos;
+- ogol: rodada de cada jogo (só nas temporadas com rodadas fixas: 1992/93, 1993/94 e de 1995/96 em diante) e conferência de placar; hora onde faltam a da ESPN e a do football-data (PE-55); calendários guardados em `data/cache/ogol-eng-1/` para os escudos;
 - ESPN (liga `eng.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- transfermarkt (calendário de 1992/93 a 2000/01): só para conferir a hora do ogol (PE-55); em `data/coleta/eng-1/transfermarkt/`;
 - RSSSF (engpaul/FLA, Paul Felton e Barry Spencer): tabela final publicada até 2006/07 e matriz de resultados (1888/89-1938/39, menos 1925/26) — conferência jogo a jogo;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições), lista de campeões e lista de artilheiros;
 - BDFutbol (1960/61+): árbitro com o nome completo e estádio onde a ESPN não tem; autores dos 12 jogos em que os gols da ESPN não fecham com o placar (ficha de cada jogo).
 
-**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Londres. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
+**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Londres: duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
 ## 3. Conferência
 
@@ -49,8 +50,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4620 | 100% | 0% | 0% | 100% | 0% | 75% | 0% | 0% | 0.0 |
 | 1970s | 4620 | 100% | 0% | 0% | 100% | 0% | 87% | 0% | 0% | 0.0 |
 | 1980s | 4414 | 100% | 0% | 0% | 100% | 0% | 86% | 0% | 0% | 0.0 |
-| 1990s | 4128 | 100% | 0% | 68% | 100% | 0% | 100% | 0% | 0% | 0.0 |
-| 2000s | 3800 | 100% | 90% | 100% | 100% | 90% | 100% | 100% | 90% | 2.9 |
+| 1990s | 4128 | 100% | 9% | 68% | 100% | 0% | 100% | 0% | 0% | 0.0 |
+| 2000s | 3800 | 100% | 100% | 100% | 100% | 90% | 100% | 100% | 90% | 2.9 |
 | 2010s | 3800 | 100% | 100% | 100% | 100% | 98% | 100% | 100% | 100% | 3.5 |
 | 2020s | 2280 | 100% | 100% | 100% | 100% | 84% | 100% | 100% | 100% | 3.9 |
 
@@ -238,6 +239,7 @@ Registradas em `coleta/eng-1/importar.py`; cada uma também aparece no relatóri
 
 - Autores dos gols e cartões antes de 2001/02: nenhuma fonte em lote; seria jogo a jogo (ficha do ogol).
 - Nomes de jogadores da ESPN: os casos em formato de documento (sobrenomes na frente) que repetem um jogador com o nome de jogo no mesmo clube e temporada foram trocados (coleta/comum-europa/nomes_jogadores.py, aplicado em todas as ligas; varredura de 24/11/2026). Os outros ~2 mil nomes de 3 palavras ou mais são quase todos nomes de verdade ("Kevin De Bruyne"); a ESPN não dá o código do jogador para conferir um a um.
+- Hora local de Londres (PE-T1): de 2001/02 em diante, a da ESPN e a do football-data; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). Em 1999/00 e 2000/01 entra a hora do ogol (PE-55), conferida com o calendário do transfermarkt (99 de 99 e 375 de 379 jogos iguais), e 7 jogos dessas duas temporadas ficam sem hora. Antes de 1999/00 não há hora: em 1993/94 o ogol dá 1 hora a menos que o transfermarkt, de 1992/93 a 1998/99 o transfermarkt quase não tem a hora e, antes disso, o ogol só tem a hora desconhecida.
 
 ## 10. Arquivos
 

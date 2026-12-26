@@ -8,6 +8,10 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "29 lipca, 19:00 (8000)",
+"id_mecz": "341264",
+"linhas": [
+"Cléber 22 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -20,6 +24,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "29 lipca, 19:00 (5000)",
+"id_mecz": "341266",
+"linhas": [
+"Cezary Czpak 18 (k) - Tomasz Jarzębowski 36, Grzegorz Fonfara 40, Radosław Matusiak 73"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -32,6 +40,10 @@
 "hora": "20:00",
 "publico": 9500,
 "resto": "28 lipca, 20:00 (9500)",
+"id_mecz": "341267",
+"linhas": [
+"Krzysztof Sokalski 12, Bartosz Iwan 55 - Piotr Rocki 7"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -44,6 +56,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "29 lipca, 20:00 ( 10 000 )",
+"id_mecz": "341268",
+"linhas": [
+"Élton 44, Hugo Alcântara 47, Roger 74 (k) - Piotr Giza 10"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -56,6 +72,10 @@
 "hora": "18:00",
 "publico": 3020,
 "resto": "30 lipca, 18:00 (3020)",
+"id_mecz": "341269",
+"linhas": [
+"Marcin Chmiest 61"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -68,6 +88,11 @@
 "hora": "19:00",
 "publico": 14000,
 "resto": "30 lipca, 19:00 ( 14 000 )",
+"id_mecz": "341382",
+"linhas": [
+"Marcin Wasilewski 73, Piotr Reiss 88, Marcin Zając 90 - Paweł Sobczak 17, Žarko Belada 52",
+"W 50. minucie Jacek Dembiński (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -80,6 +105,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "29 lipca, 19:00 ( 10 000 )",
+"id_mecz": "341383",
+"linhas": [
+"Grzegorz Bonin 17, Marcin Robak 73, Paweł Golański 77"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -92,6 +121,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "29 lipca, 19:00 (6000)",
+"id_mecz": "341385",
+"linhas": [
+"Ensar Arifović 13, Rafał Niżnik 22, Grzegorz Kmiecik 62, Adrian Świątek 84"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -104,6 +137,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "5 sierpnia, 19:00 (4000)",
+"id_mecz": "341271",
+"linhas": [
+"Tomasz Moskała 13"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -116,6 +153,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "5 sierpnia, 20:00 (3000)",
+"id_mecz": "341272",
+"linhas": [
+"Szymon Kaźmierowski 50 - Édson 7"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -128,6 +169,10 @@
 "hora": "19:30",
 "publico": 7000,
 "resto": "4 sierpnia, 19:30 (7000)",
+"id_mecz": "341273",
+"linhas": [
+"Radosław Matusiak 11"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -140,6 +185,7 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "5 sierpnia, 19:00 (5000)",
+"id_mecz": "341274",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -152,6 +198,11 @@
 "hora": "19:00",
 "publico": null,
 "resto": "5 sierpnia, 19:00",
+"id_mecz": "341275",
+"linhas": [
+"Piotr Celeban 11, Ânderson 39, Andradina 89",
+"bez udziału publiczności"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -164,6 +215,7 @@
 "hora": "20:00",
 "publico": 9500,
 "resto": "4 sierpnia, 20:00 (9500)",
+"id_mecz": "341276",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -176,6 +228,7 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "5 sierpnia, 19:00 (6000)",
+"id_mecz": "341390",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -188,6 +241,7 @@
 "hora": "18:00",
 "publico": 10898,
 "resto": "6 sierpnia, 18:00 ( 10 898 )",
+"id_mecz": "341397",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -200,6 +254,10 @@
 "hora": "20:00",
 "publico": 12243,
 "resto": "12 sierpnia, 20:00 ( 12 243 )",
+"id_mecz": "341278",
+"linhas": [
+"Krzysztof Kotorowski 34 (s), Marcin Kaczmarek 37 - Marcin Wasilewski 48, Bartosz Bosacki 73"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -212,6 +270,10 @@
 "hora": "19:00",
 "publico": 6151,
 "resto": "13 sierpnia, 19:00 (6151)",
+"id_mecz": "341279",
+"linhas": [
+"Branko Radovanović 54, Marek Penksa 61"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -224,6 +286,7 @@
 "hora": "19:00",
 "publico": 9350,
 "resto": "12 sierpnia, 19:00 (9350)",
+"id_mecz": "341280",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -236,6 +299,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "12 sierpnia, 19:00 (5000)",
+"id_mecz": "341281",
+"linhas": [
+"Arkadiusz Aleksander 38, Tomasz Moskal 53"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -248,6 +315,10 @@
 "hora": "20:00",
 "publico": 8360,
 "resto": "11 sierpnia, 20:00 (8360)",
+"id_mecz": "341282",
+"linhas": [
+"Andrzej Tychowski 9, Saša Bogunović 30 - Łukasz Madej 45"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -260,6 +331,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "12 sierpnia, 19:00 (7000)",
+"id_mecz": "341283",
+"linhas": [
+"Miroslav Radović 58 - Tomasz Wróbel 76, Łukasz Garguła 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -272,6 +347,7 @@
 "hora": "19:00",
 "publico": 2300,
 "resto": "12 sierpnia, 19:00 (2300)",
+"id_mecz": "341284",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -284,6 +360,11 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "12 sierpnia, 19:00 (3500)",
+"id_mecz": "341285",
+"linhas": [
+"Michał Chałbiński 4, Łukasz Piszczek 41, 50, Wojciech Łobodziński 52 - Piotr Giza 17, Dariusz Pawlusiński 31, Tomasz Moskała 40",
+"W 87. minucie Maciej Iwański (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -296,6 +377,10 @@
 "hora": "19:00",
 "publico": 13148,
 "resto": "19 sierpnia, 19:00 ( 13 148 )",
+"id_mecz": "341286",
+"linhas": [
+"Arkadiusz Bąk 75, Marcin Wachowicz 80, Marcin Wasilewski 85 - Dawid Kucharski 36 (s), Tomasz Moskała 58, Dariusz Pawlusiński 62, Piotr Giza 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -308,6 +393,7 @@
 "hora": "19:00",
 "publico": 1000,
 "resto": "19 sierpnia, 19:00 (1000)",
+"id_mecz": "341287",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -320,6 +406,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "19 sierpnia, 19:00 (5000)",
+"id_mecz": "341288",
+"linhas": [
+"Mariusz Ujek 5, Radosław Matusiak 26 (k), Jacek Popek 29, Paweł Strąk 53, Łukasz Garguła 85 - Marcin Chmiest 71"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -332,6 +422,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "19 sierpnia, 20:00 (8000)",
+"id_mecz": "341289",
+"linhas": [
+"Ensar Arifović 45, Rafał Niżnik 67 (k) - Tomasz Hajto 36 (s)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -344,6 +438,7 @@
 "hora": "20:00",
 "publico": 8616,
 "resto": "18 sierpnia, 20:00 (8616)",
+"id_mecz": "341290",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -356,6 +451,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "19 sierpnia, 19:00 (4000)",
+"id_mecz": "341292",
+"linhas": [
+"Tomáš Došek 14, Tomáš Michálek 87 - Danilo 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -368,6 +467,10 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "19 sierpnia, 19:00 (3500)",
+"id_mecz": "341411",
+"linhas": [
+"Andrzej Kubica 57"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -380,6 +483,10 @@
 "hora": "19:15",
 "publico": 8000,
 "resto": "20 sierpnia, 19:15 (8000)",
+"id_mecz": "341413",
+"linhas": [
+"Piotr Brożek 63, Branko Radovanović 89"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -392,6 +499,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "26 sierpnia, 19:00 (6000)",
+"id_mecz": "341295",
+"linhas": [
+"Leândro 41 - Mariusz Zganiacz 36"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -404,6 +515,7 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "27 sierpnia, 18:00 (4000)",
+"id_mecz": "341296",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -416,6 +528,10 @@
 "hora": "19:00",
 "publico": 6854,
 "resto": "26 sierpnia, 19:00 (6854)",
+"id_mecz": "341297",
+"linhas": [
+"Bartosz Iwan 34 (k) - Olgierd Moskalewicz 30"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -428,6 +544,10 @@
 "hora": "20:15",
 "publico": 7083,
 "resto": "26 sierpnia, 20:15 (7083)",
+"id_mecz": "341298",
+"linhas": [
+"Dickson Choto 7, Piotr Włodarczyk 10, Édson 54 - Tomasz Moskal 77, Artur Prokop 90 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -440,6 +560,10 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "26 sierpnia, 19:00 (2500)",
+"id_mecz": "341299",
+"linhas": [
+"Bogusław Wyparło 84 (s) - Robert Kolendowicz 26, Łukasz Madej 31"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -452,6 +576,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "25 sierpnia, 20:00 (5000)",
+"id_mecz": "341300",
+"linhas": [
+"Michał Chałbiński 6, Manuel Arboleda 65 - Jacek Popek 29"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -464,6 +592,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "25 sierpnia, 20:00 (3000)",
+"id_mecz": "341301",
+"linhas": [
+"Piotr Bania 72 - Szymon Kaźmierowski 20"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -476,6 +608,10 @@
 "hora": "19:15",
 "publico": 14591,
 "resto": "27 sierpnia, 19:15 ( 14 591 )",
+"id_mecz": "341414",
+"linhas": [
+"Marcin Wasilewski 7, Zbigniew Zakrzewski 29, Piotr Reiss 56 - Arkadiusz Głowacki 53, Bartosz Bosacki 82 (s), Piotr Brożek 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -488,6 +624,11 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "9 września, 16:00 (4000)",
+"id_mecz": "341303",
+"linhas": [
+"Łukasz Garguła 38, Dariusz Pietrasiak 70 - Piotr Bania 45",
+"żółte kartki Gizy i Bojarskiego nie wliczają się do rejestru kartek, jako pokazane niesłusznie"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -500,6 +641,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "9 września, 18:00 (6000)",
+"id_mecz": "341304",
+"linhas": [
+"Dariusz Kłus 54, Rafał Niżnik 71 - Maciej Iwański 51, Michał Chałbiński 56"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -512,6 +657,10 @@
 "hora": "18:00",
 "publico": 10000,
 "resto": "9 września, 18:00 ( 10 000 )",
+"id_mecz": "341305",
+"linhas": [
+"Arkadiusz Aleksander 61, Jacek Kowalczyk 67 (s) - Marcin Chmiest 48, Mariusz Muszalik 59"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -524,6 +673,10 @@
 "hora": "20:00",
 "publico": 11000,
 "resto": "8 września, 20:00 ( 11 000 )",
+"id_mecz": "341306",
+"linhas": [
+"Olgierd Moskalewicz 28 - Roger 63 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -536,6 +689,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "8 września, 19:00 (3000)",
+"id_mecz": "341307",
+"linhas": [
+"Tomáš Michálek 49, Paweł Sobczak 68 - Bartłomiej Grzelak 45, Krzysztof Sokalski 79"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -548,6 +705,10 @@
 "hora": "18:00",
 "publico": 8172,
 "resto": "9 września, 18:00 (8172)",
+"id_mecz": "341308",
+"linhas": [
+"Marcin Kaczmarek 45, Maciej Kowalczyk 61"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -560,6 +721,7 @@
 "hora": "14:30",
 "publico": 7000,
 "resto": "10 września, 14:30 (7000)",
+"id_mecz": "341309",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -572,6 +734,10 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "9 września, 18:00 (5500)",
+"id_mecz": "341422",
+"linhas": [
+"Adrian Sikora 60"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -584,6 +750,10 @@
 "hora": "18:00",
 "publico": 12000,
 "resto": "16 września, 18:00 ( 12 000 )",
+"id_mecz": "341310",
+"linhas": [
+"Ânderson 71 - Zbigniew Zakrzewski 6, Arkadiusz Bąk 51, Piotr Reiss 88"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -596,6 +766,10 @@
 "hora": "18:00",
 "publico": 6500,
 "resto": "17 września, 18:00 (6500)",
+"id_mecz": "341311",
+"linhas": [
+"Andrzej Kubica 19 - Dariusz Dudka 33"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -608,6 +782,10 @@
 "hora": "18:15",
 "publico": 6471,
 "resto": "16 września, 18:15 (6471)",
+"id_mecz": "341312",
+"linhas": [
+"Maciej Kowalczyk 23"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -620,6 +798,11 @@
 "hora": "19:15",
 "publico": 7503,
 "resto": "17 września, 19:15 (7503)",
+"id_mecz": "341313",
+"linhas": [
+"Élton 4, Dawid Janczyk 19, Roger 51, Miroslav Radović 76, Tomasz Kiełbowicz 89",
+"W 90. minucie Édson (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -632,6 +815,10 @@
 "hora": "18:00",
 "publico": 2300,
 "resto": "16 września, 18:00 (2300)",
+"id_mecz": "341314",
+"linhas": [
+"Marcin Chmiest 13 - Olgierd Moskalewicz 62"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -644,6 +831,10 @@
 "hora": "18:00",
 "publico": 5621,
 "resto": "16 września, 18:00 (5621)",
+"id_mecz": "341315",
+"linhas": [
+"Vidas Alunderis 16 - Błażej Radler 45"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -656,6 +847,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "15 września, 20:00 (5000)",
+"id_mecz": "341316",
+"linhas": [
+"Jacek Wiśniewski 90 - Tomasz Hajto 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -668,6 +863,10 @@
 "hora": "18:00",
 "publico": 2876,
 "resto": "16 września, 18:00 (2876)",
+"id_mecz": "341317",
+"linhas": [
+"Dariusz Pietrasiak 1 (s) - Marcin Truszkowski 85"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -680,6 +879,10 @@
 "hora": "16:00",
 "publico": 15221,
 "resto": "24 września, 16:00 ( 15 221 )",
+"id_mecz": "341318",
+"linhas": [
+"Piotr Reiss 33 - Dariusz Pietrasiak 36"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -692,6 +895,10 @@
 "hora": "18:00",
 "publico": 3250,
 "resto": "23 września, 18:00 (3250)",
+"id_mecz": "341319",
+"linhas": [
+"Ensar Arifović 32 - Piotr Rocki 10"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -704,6 +911,11 @@
 "hora": "15:00",
 "publico": 12000,
 "resto": "24 września, 15:00 ( 12 000 )",
+"id_mecz": "341320",
+"linhas": [
+"Artur Prokop 24, 84, Tomasz Moskal 43, 70, Dariusz Stachowiak 89 - Paweł Szwajdych 45",
+"W 9. minucie Marcin Bojarski (Cracovia) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -716,6 +928,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "23 września, 18:00 (5000)",
+"id_mecz": "341321",
+"linhas": [
+"Grzegorz Niciński 19, Janusz Dziedzic 22, Petr Pokorný 78 (s)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -728,6 +944,10 @@
 "hora": "18:00",
 "publico": 2021,
 "resto": "23 września, 18:00 (2021)",
+"id_mecz": "341322",
+"linhas": [
+"Vahan Gevorgyan 77 - Adam Gmitrzuk 5"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -740,6 +960,10 @@
 "hora": "20:15",
 "publico": 15500,
 "resto": "23 września, 20:15 ( 15 500 )",
+"id_mecz": "341323",
+"linhas": [
+"Veselin Đoković 5, Piotr Bagnicki 36, Mariusz Zganiacz 81 (k) - Dawid Janczyk 52"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -752,6 +976,10 @@
 "hora": "20:00",
 "publico": 12000,
 "resto": "22 września, 20:00 ( 12 000 )",
+"id_mecz": "341324",
+"linhas": [
+"Mauro Cantoro 14, Cléber 53"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -764,6 +992,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "23 września, 18:00 (6000)",
+"id_mecz": "341325",
+"linhas": [
+"Élton 32, 82, Kamil Grosicki 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -776,6 +1008,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "30 września, 18:00 (4000)",
+"id_mecz": "341326",
+"linhas": [
+"Arkadiusz Bąk 27, Henry Quinteros 35, 82"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -788,6 +1024,11 @@
 "hora": "18:15",
 "publico": 5439,
 "resto": "30 września, 18:15 (5439)",
+"id_mecz": "341327",
+"linhas": [
+"Andradina 29 (k)",
+"żółta kartka Rzeźniczaka nie wlicza się do rejestru kartek, jako pokazana niesłusznie"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -800,6 +1041,10 @@
 "hora": "18:30",
 "publico": 11198,
 "resto": "1 października, 18:30 ( 11 198 )",
+"id_mecz": "341328",
+"linhas": [
+"Marcin Burkhardt 75 - Paweł Brożek 48"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -812,6 +1057,10 @@
 "hora": "18:00",
 "publico": 3100,
 "resto": "30 września, 18:00 (3100)",
+"id_mecz": "341329",
+"linhas": [
+"Marcin Chmiest 84 - Maciej Kowalczyk 19, Paweł Sasin 75"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -824,6 +1073,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "30 września, 18:00 (4000)",
+"id_mecz": "341330",
+"linhas": [
+"Michał Chałbiński 46, Łukasz Mierzejewski 79 - Paweł Magdoń 90 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -836,6 +1089,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "30 września, 18:00 (5000)",
+"id_mecz": "341331",
+"linhas": [
+"Tomasz Moskała 20 - Andrij Hryszczenko 84"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -848,6 +1105,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "30 września, 18:00 (3000)",
+"id_mecz": "341332",
+"linhas": [
+"Błażej Telichowski 17, Michał Goliński 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -860,6 +1121,10 @@
 "hora": "20:00",
 "publico": 6870,
 "resto": "29 września, 20:00 (6870)",
+"id_mecz": "341333",
+"linhas": [
+"Piotr Klepczarek I 27 - Dariusz Kłus 28, Grzegorz Kmiecik 45"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -872,6 +1137,10 @@
 "hora": "20:00",
 "publico": 16206,
 "resto": "13 października, 20:00 ( 16 206 )",
+"id_mecz": "341334",
+"linhas": [
+"Henry Quinteros 24, Zbigniew Zakrzewski 45, 61, Marcin Zając 83"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -884,6 +1153,10 @@
 "hora": "20:30",
 "publico": 10000,
 "resto": "14 października, 20:30 ( 10 000 )",
+"id_mecz": "341335",
+"linhas": [
+"Artur Prokop 40 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -896,6 +1169,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "14 października, 18:00 (7000)",
+"id_mecz": "341336",
+"linhas": [
+"Janusz Dziedzic 8, Grzegorz Pilch 76 - Adrian Sikora 13, 31, 86, Błażej Telichowski 26"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -908,6 +1185,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "14 października, 18:00 (2000)",
+"id_mecz": "341337",
+"linhas": [
+"Marcin Bojarski 20, Tomasz Moskała 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -920,6 +1201,10 @@
 "hora": "18:15",
 "publico": 11711,
 "resto": "14 października, 18:15 ( 11 711 )",
+"id_mecz": "341338",
+"linhas": [
+"Mariusz Zganiacz 11 - Manuel Arboleda 8, Wojciech Łobodziński 41"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -932,6 +1217,10 @@
 "hora": "18:00",
 "publico": 11000,
 "resto": "14 października, 18:00 ( 11 000 )",
+"id_mecz": "341339",
+"linhas": [
+"Radosław Sobolewski 21, Branko Radovanović 23, Jakub Błaszczykowski 53, Cléber 65 (k), Paweł Kryszałowicz 79, 88"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -944,6 +1233,10 @@
 "hora": "17:00",
 "publico": 13000,
 "resto": "15 października, 17:00 ( 13 000 )",
+"id_mecz": "341340",
+"linhas": [
+"Sebastian Szałachowski 52"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -956,6 +1249,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "14 października, 18:00 (4000)",
+"id_mecz": "341341",
+"linhas": [
+"Artur Andruszczak 85 - Bartłomiej Grzelak 7, 56, 90, Stefano Napoleoni 10, Krzysztof Sokalski 78"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -968,6 +1265,10 @@
 "hora": "19:00",
 "publico": 9500,
 "resto": "20 października, 19:00 (9500)",
+"id_mecz": "341342",
+"linhas": [
+"Bartłomiej Konieczny 2, Stefano Napoleoni 22, Krzysztof Sokalski 81 - Henry Quinteros 64, Piotr Reiss 74"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -980,6 +1281,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "21 października, 18:00 (8000)",
+"id_mecz": "341343",
+"linhas": [
+"Dawid Janczyk 3, Dickson Choto 32, Sebastian Szałachowski 55, Júnior 88, Élton 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -992,6 +1297,10 @@
 "hora": "18:00",
 "publico": 2799,
 "resto": "21 października, 18:00 (2799)",
+"id_mecz": "341344",
+"linhas": [
+"Jan Woś 26, Marcin Radzewicz 87 - Andradina 38 (k), Julcimar 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1004,6 +1313,7 @@
 "hora": "16:30",
 "publico": 9000,
 "resto": "22 października, 16:30 (9000)",
+"id_mecz": "341345",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1016,6 +1326,10 @@
 "hora": "18:15",
 "publico": 5500,
 "resto": "21 października, 18:15 (5500)",
+"id_mecz": "341346",
+"linhas": [
+"Marcin Bojarski 69"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1028,6 +1342,10 @@
 "hora": "18:00",
 "publico": 1914,
 "resto": "21 października, 18:00 (1914)",
+"id_mecz": "341347",
+"linhas": [
+"Michał Goliński 60 - Paweł Magdoń 52"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1040,6 +1358,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "21 października, 18:00 (4500)",
+"id_mecz": "341348",
+"linhas": [
+"Mariusz Ujek 29, Łukasz Garguła 53 - Krzysztof Przytuła 74, Janusz Dziedzic 85"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1052,6 +1374,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "21 października, 18:00 (6000)",
+"id_mecz": "341349",
+"linhas": [
+"Arkadiusz Mysona 71, Łukasz Madej 85"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1064,6 +1390,10 @@
 "hora": "19:00",
 "publico": 12550,
 "resto": "28 października, 19:00 ( 12 550 )",
+"id_mecz": "341350",
+"linhas": [
+"Zbigniew Zakrzewski 36, Marcin Wasilewski 72"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1076,6 +1406,7 @@
 "hora": "18:00",
 "publico": 9000,
 "resto": "28 października, 18:00 (9000)",
+"id_mecz": "341351",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1088,6 +1419,10 @@
 "hora": "18:00",
 "publico": 1200,
 "resto": "28 października, 18:00 (1200)",
+"id_mecz": "341352",
+"linhas": [
+"Radosław Matusiak 26, 36, Mariusz Ujek 42, Tomasz Wróbel 65"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1100,6 +1435,10 @@
 "hora": "14:30",
 "publico": 8675,
 "resto": "29 października, 14:30 (8675)",
+"id_mecz": "341353",
+"linhas": [
+"Marcin Robak 38, 42"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1112,6 +1451,10 @@
 "hora": "18:15",
 "publico": 15000,
 "resto": "28 października, 18:15 ( 15 000 )",
+"id_mecz": "341354",
+"linhas": [
+"Cléber 1, 42 (k), Paweł Brożek 28"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1124,6 +1467,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "28 października, 18:00 (4500)",
+"id_mecz": "341355",
+"linhas": [
+"Kamil Grosicki 81 - Michał Stasiak 7, Maciej Iwański 52, Michał Chałbiński 60"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1136,6 +1483,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "28 października, 18:00 (2500)",
+"id_mecz": "341356",
+"linhas": [
+"Veljko Nikitović 77, Piotr Bronowicki 82"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1148,6 +1499,11 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "27 października, 20:00 ( 10 000 )",
+"id_mecz": "341357",
+"linhas": [
+"Roger 22 (k)",
+"Komisja Ligi odstąpiła od wymierzenia kary dla Júniora za czerwoną kartkę, która została pokazana niesłusznie"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1160,6 +1516,10 @@
 "hora": "20:00",
 "publico": 13000,
 "resto": "3 listopada, 20:00 ( 13 000 )",
+"id_mecz": "341358",
+"linhas": [
+"Sebastian Szałachowski 54, 60, Miroslav Radović 86 - Piotr Reiss 65, Zbigniew Zakrzewski 81"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1172,6 +1532,10 @@
 "hora": "16:00",
 "publico": 2700,
 "resto": "4 listopada, 16:00 (2700)",
+"id_mecz": "341359",
+"linhas": [
+"Marcin Chmiest 17, 55, 79"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1184,6 +1548,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "4 listopada, 18:00 (3000)",
+"id_mecz": "341360",
+"linhas": [
+"Łukasz Piszczek 31 - Grzegorz Szymanek 42"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1196,6 +1564,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "4 listopada, 16:00 (3000)",
+"id_mecz": "341361",
+"linhas": [
+"Dariusz Pawlusiński 25"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1208,6 +1580,10 @@
 "hora": "14:30",
 "publico": 1877,
 "resto": "5 listopada, 14:30 (1877)",
+"id_mecz": "341362",
+"linhas": [
+"Radosław Sobolewski 31 (s), Vlade Lazarevski 39 - Paweł Kryszałowicz 75, Paweł Brożek 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1220,6 +1596,10 @@
 "hora": "20:15",
 "publico": 3500,
 "resto": "4 listopada, 20:15 (3500)",
+"id_mecz": "341363",
+"linhas": [
+"Dariusz Pietrasiak 49, Radosław Matusiak 79, Mariusz Ujek 83 - Marcin Robak 66, Piotr Bagnicki 84"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1232,6 +1612,7 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "3 listopada, 19:00 (4000)",
+"id_mecz": "341364",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1244,6 +1625,10 @@
 "hora": "16:00",
 "publico": 6860,
 "resto": "4 listopada, 16:00 (6860)",
+"id_mecz": "341365",
+"linhas": [
+"Janusz Dziedzic 41, Olgierd Moskalewicz 88"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1256,6 +1641,10 @@
 "hora": "20:00",
 "publico": 10894,
 "resto": "10 listopada, 20:00 ( 10 894 )",
+"id_mecz": "341366",
+"linhas": [
+"Jakub Wilk 41 - Grzegorz Niciński 70"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1268,6 +1657,10 @@
 "hora": "19:00",
 "publico": 1500,
 "resto": "10 listopada, 19:00 (1500)",
+"id_mecz": "341367",
+"linhas": [
+"Paweł Magdoń 48 - Błażej Radler 2, Arkadiusz Aleksander 62, Rafał Andraszak 71"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1280,6 +1673,10 @@
 "hora": "15:30",
 "publico": 10463,
 "resto": "11 listopada, 15:30 ( 10 463 )",
+"id_mecz": "341368",
+"linhas": [
+"Marcin Kaczmarek 72"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1292,6 +1689,10 @@
 "hora": "18:00",
 "publico": 9000,
 "resto": "11 listopada, 18:00 (9000)",
+"id_mecz": "341369",
+"linhas": [
+"Jakub Błaszczykowski 64, Paweł Brożek 73 - Mariusz Ujek 1, Radosław Matusiak 5, 23, Tomasz Jarzębowski 51"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1304,6 +1705,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "10 listopada, 19:00 (3000)",
+"id_mecz": "341370",
+"linhas": [
+"Batata 82 - Piotr Piechniak 37"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1316,6 +1721,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "10 listopada, 19:00 (3000)",
+"id_mecz": "341371",
+"linhas": [
+"Aleksandar Bajevski 26 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1328,6 +1737,10 @@
 "hora": "19:00",
 "publico": 5500,
 "resto": "10 listopada, 19:00 (5500)",
+"id_mecz": "341372",
+"linhas": [
+"Michał Chałbiński 68, Łukasz Piszczek 75"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1340,6 +1753,10 @@
 "hora": "19:00",
 "publico": 9200,
 "resto": "10 listopada, 19:00 (9200)",
+"id_mecz": "341373",
+"linhas": [
+"Dawid Janczyk 12, Miroslav Radović 87"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1352,6 +1769,7 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "18 listopada, 16:00 (4500)",
+"id_mecz": "341374",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1364,6 +1782,10 @@
 "hora": "18:15",
 "publico": 10500,
 "resto": "18 listopada, 18:15 ( 10 500 )",
+"id_mecz": "341375",
+"linhas": [
+"Michał Chałbiński 45"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1376,6 +1798,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "18 listopada, 16:00 (4500)",
+"id_mecz": "341376",
+"linhas": [
+"Piotr Giza 45, 63 - Adrian Budka 23"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1388,6 +1814,10 @@
 "hora": "16:00",
 "publico": 1200,
 "resto": "18 listopada, 16:00 (1200)",
+"id_mecz": "341377",
+"linhas": [
+"Jarosław Lato 69 - Przemysław Kulig 60"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1400,6 +1830,10 @@
 "hora": "16:00",
 "publico": 5500,
 "resto": "18 listopada, 16:00 (5500)",
+"id_mecz": "341378",
+"linhas": [
+"Radosław Matusiak 52"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1412,6 +1846,10 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "19 listopada, 16:00 (7000)",
+"id_mecz": "341379",
+"linhas": [
+"Ensar Arifović 7, 46 - Maciej Stolarczyk 30"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1424,6 +1862,10 @@
 "hora": "18:00",
 "publico": 7500,
 "resto": "18 listopada, 18:00 (7500)",
+"id_mecz": "341381",
+"linhas": [
+"Janusz Dziedzic 21, 27, 77 (k), Krzysztof Przytuła 44 - Sławomir Peszko 51"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1436,6 +1878,10 @@
 "hora": "20:00",
 "publico": 9516,
 "resto": "17 listopada, 20:00 (9516)",
+"id_mecz": "341500",
+"linhas": [
+"Maciej Kowalczyk 16, 59, Mariusz Zganiacz 23 (k), 53 (k) - Arkadiusz Aleksander 26, Tomasz Łuczywek 79"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1448,6 +1894,10 @@
 "hora": "16:00",
 "publico": 4882,
 "resto": "3 marca, 16:00 (4882)",
+"id_mecz": "341262",
+"linhas": [
+"Tomáš Došek 61 - Przemysław Pitry 2"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1460,6 +1910,10 @@
 "hora": "18:15",
 "publico": 9160,
 "resto": "3 marca, 18:15 (9160)",
+"id_mecz": "341263",
+"linhas": [
+"Grzegorz Bonin 27 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1472,6 +1926,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "3 marca, 16:00 (5000)",
+"id_mecz": "341265",
+"linhas": [
+"Ensar Arifović 64"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1484,6 +1942,10 @@
 "hora": "14:30",
 "publico": 10000,
 "resto": "4 marca, 14:30 ( 10 000 )",
+"id_mecz": "341384",
+"linhas": [
+"Paweł Brożek 35, 45, Jean Paulista 51, Patryk Małecki 82"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1496,6 +1958,11 @@
 "hora": "19:00",
 "publico": 4300,
 "resto": "2 marca, 19:00 (4300)",
+"id_mecz": "341386",
+"linhas": [
+"Rafał Boguski 13, Tomasz Jarzębowski 44, 56, Carlo Costly 68, 80, Dariusz Pietrasiak 72",
+"W 64. minucie Łukasz Garguła (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1508,6 +1975,7 @@
 "hora": "16:00",
 "publico": 2806,
 "resto": "3 marca, 16:00 (2806)",
+"id_mecz": "341387",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1520,6 +1988,7 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "2 marca, 20:00 (5000)",
+"id_mecz": "341388",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1532,6 +2001,10 @@
 "hora": "18:00",
 "publico": 4200,
 "resto": "3 marca, 18:00 (4200)",
+"id_mecz": "341389",
+"linhas": [
+"Michał Chałbiński 18"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1544,6 +2017,11 @@
 "hora": "18:15",
 "publico": 17313,
 "resto": "10 marca, 18:15 ( 17 313 )",
+"id_mecz": "341270",
+"linhas": [
+"Michał Stasiak 29, Michał Chałbiński 78",
+"W 90. minucie Andrzej Szczypkowski (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1556,6 +2034,10 @@
 "hora": "16:00",
 "publico": 4350,
 "resto": "10 marca, 16:00 (4350)",
+"id_mecz": "341277",
+"linhas": [
+"Marcin Robak 12"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1568,6 +2050,10 @@
 "hora": "16:00",
 "publico": 2900,
 "resto": "10 marca, 16:00 (2900)",
+"id_mecz": "341391",
+"linhas": [
+"Piotr Giza 6"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1580,6 +2066,10 @@
 "hora": "20:00",
 "publico": 10200,
 "resto": "9 marca, 20:00 ( 10 200 )",
+"id_mecz": "341392",
+"linhas": [
+"Adrian Sikora 65"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1592,6 +2082,10 @@
 "hora": "16:00",
 "publico": 8420,
 "resto": "11 marca, 16:00 (8420)",
+"id_mecz": "341393",
+"linhas": [
+"Dawid Nowak 12, 58, Jakub Rzeźniczak 37 (s)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1604,6 +2098,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "10 marca, 16:00 (4000)",
+"id_mecz": "341394",
+"linhas": [
+"Miroslav Opsenica 82"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1616,6 +2114,7 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "10 marca, 16:00 (3500)",
+"id_mecz": "341395",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1628,6 +2127,11 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "10 marca, 16:00 (8000)",
+"id_mecz": "341396",
+"linhas": [
+"Jean Paulista 2, Radosław Sobolewski 37 - Olgierd Moskalewicz 62, Bartosz Ława 87",
+"żółtą kartką został także ukarany Tomasz Dawidowski - rezerwowy zawodnik gospodarzy"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1640,6 +2144,10 @@
 "hora": "18:45",
 "publico": 16000,
 "resto": "17 marca, 18:45 ( 16 000 )",
+"id_mecz": "341398",
+"linhas": [
+"Jakub Wilk 24, Piotr Reiss 50, Przemysław Pitry 77"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1652,6 +2160,7 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "17 marca, 16:00 (5000)",
+"id_mecz": "341399",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1664,6 +2173,10 @@
 "hora": "16:00",
 "publico": 6000,
 "resto": "17 marca, 16:00 (6000)",
+"id_mecz": "341400",
+"linhas": [
+"Olgierd Moskalewicz 45, Damian Nawrocik 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1676,6 +2189,10 @@
 "hora": "16:00",
 "publico": 4026,
 "resto": "17 marca, 16:00 (4026)",
+"id_mecz": "341401",
+"linhas": [
+"Artur Prokop 45, Błażej Radler 52 - Veljko Nikitović 25, Michał Łabędzki 69, Tomasz Lisowski 71"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1688,6 +2205,7 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "16 marca, 20:00 (8000)",
+"id_mecz": "341402",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1700,6 +2218,10 @@
 "hora": "17:00",
 "publico": 7500,
 "resto": "18 marca, 17:00 (7500)",
+"id_mecz": "341403",
+"linhas": [
+"Aleksandar Vuković 31 (s), Tomasz Jarzębowski 32, Rafał Boguski 61 - Hugo Alcântara 54"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1712,6 +2234,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "17 marca, 16:00 (1500)",
+"id_mecz": "341404",
+"linhas": [
+"Mate Lacić 50 - Marcin Malinowski 78"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1724,6 +2250,11 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "17 marca, 16:00 (3500)",
+"id_mecz": "341405",
+"linhas": [
+"Dariusz Pawlusiński 15, Jacek Wiśniewski 17 - Łukasz Piszczek 31, Maciej Iwański 61, 73 (k), Robert Kolendowicz 77",
+"W 34. minucie Michał Chałbiński (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1736,6 +2267,11 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "2 maja, 19:00 (5000)",
+"id_mecz": "341291",
+"linhas": [
+"Olgierd Moskalewicz 24, Marcin Wachowicz 38, 64, Janusz Dziedzic 60, Damian Nawrocik 68 - Rafał Niżnik 89 (k)",
+"w pierwotnym terminie odwołany z powodu zawieszenia w rozgrywkach Arki Gdynia i Górnika Łęczna"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1748,6 +2284,7 @@
 "hora": "20:00",
 "publico": 13389,
 "resto": "31 marca, 20:00 ( 13 389 )",
+"id_mecz": "341293",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1760,6 +2297,11 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "30 marca, 20:00 (4500)",
+"id_mecz": "341406",
+"linhas": [
+"Dariusz Pawlusiński 23, Paweł Nowak 49, Marcin Bojarski 71",
+"W 88. minucie Marcin Bojarski (Cracovia) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1772,6 +2314,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "31 marca, 18:00 (7000)",
+"id_mecz": "341407",
+"linhas": [
+"Maciej Iwański 26 (k), Michał Stasiak 77 - Michał Goliński 21"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1784,6 +2330,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "31 marca, 16:00 (4000)",
+"id_mecz": "341408",
+"linhas": [
+"Stanisław Wróbel 38"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1796,6 +2346,10 @@
 "hora": "17:00",
 "publico": 12000,
 "resto": "1 kwietnia, 17:00 ( 12 000 )",
+"id_mecz": "341409",
+"linhas": [
+"Piotr Włodarczyk 22, Marcin Smoliński 54 - Marius Kižys 84"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1808,6 +2362,10 @@
 "hora": "16:00",
 "publico": 7500,
 "resto": "31 marca, 16:00 (7500)",
+"id_mecz": "341410",
+"linhas": [
+"Piotr Kuklis 50, Saša Bogunović 67 - Błażej Radler 35"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1820,6 +2378,11 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "31 marca, 16:00 (2500)",
+"id_mecz": "341412",
+"linhas": [
+"Julcimar 88 - Vahan Gevorgyan 56, Tomáš Michálek 90",
+"czerwoną kartką został także ukarany po meczu Felipe - rezerwowy zawodnik gospodarzy"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1832,6 +2395,7 @@
 "hora": "18:30",
 "publico": 14000,
 "resto": "7 kwietnia, 18:30 ( 14 000 )",
+"id_mecz": "341294",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1844,6 +2408,10 @@
 "hora": "16:00",
 "publico": 9065,
 "resto": "7 kwietnia, 16:00 (9065)",
+"id_mecz": "341415",
+"linhas": [
+"Maciej Kowalczyk 18, Krzysztof Gajtkowski 44 - Piotr Celeban 37"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1856,6 +2424,11 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "15 maja, 18:00 (3000)",
+"id_mecz": "341416",
+"linhas": [
+"Tomasz Zahorski 16",
+"w pierwotnym terminie odwołany z powodu zawieszenia w rozgrywkach Górnika Łęczna"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1868,6 +2441,9 @@
 "hora": "19:00",
 "publico": null,
 "resto": "16 maja, 19:00",
+"linhas": [
+"w pierwotnym terminie odwołany z powodu zawieszenia w rozgrywkach Arki Gdynia; w drugim terminie Widzew zrezygnował z wyjazdu na mecz"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1880,6 +2456,10 @@
 "hora": "16:00",
 "publico": 14000,
 "resto": "7 kwietnia, 16:00 ( 14 000 )",
+"id_mecz": "341418",
+"linhas": [
+"Rafał Andraszak 69"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1892,6 +2472,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "7 kwietnia, 16:00 (3000)",
+"id_mecz": "341419",
+"linhas": [
+"Ensar Arifović 63 - Jakub Grzegorzewski 60"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1904,6 +2488,10 @@
 "hora": "20:00",
 "publico": 6500,
 "resto": "5 kwietnia, 20:00 (6500)",
+"id_mecz": "341420",
+"linhas": [
+"Dawid Nowak 15, Łukasz Garguła 35, 79 - Grzegorz Bartczak 77"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1916,6 +2504,7 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "7 kwietnia, 16:00 (2500)",
+"id_mecz": "341421",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1928,6 +2517,10 @@
 "hora": "16:00",
 "publico": 14560,
 "resto": "14 kwietnia, 16:00 ( 14 560 )",
+"id_mecz": "341302",
+"linhas": [
+"Igor Kozioł 26 (s), Jacek Dembiński 72 - Adrian Sikora 51, 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1940,6 +2533,11 @@
 "hora": "14:30",
 "publico": 4000,
 "resto": "15 kwietnia, 14:30 (4000)",
+"id_mecz": "341423",
+"linhas": [
+"Jacek Wiśniewski 21, Paweł Nowak 52 - Rafał Boguski 43",
+"żółta kartka Kowalczyka nie wlicza się do rejestru kartek, jako pokazana niesłusznie"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1952,6 +2550,10 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "13 kwietnia, 20:00 (7000)",
+"id_mecz": "341424",
+"linhas": [
+"Michał Chałbiński 72 - Adam Marciniak 82"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1964,6 +2566,7 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "14 kwietnia, 18:00 (5500)",
+"id_mecz": "341425",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1976,6 +2579,10 @@
 "hora": "18:00",
 "publico": 7500,
 "resto": "14 kwietnia, 18:00 (7500)",
+"id_mecz": "341426",
+"linhas": [
+"Miroslav Radović 3, Maciej Korzym 73, Bartłomiej Grzelak 83 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -1988,6 +2595,7 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "14 kwietnia, 18:00 (7000)",
+"id_mecz": "341427",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2000,6 +2608,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "14 kwietnia, 18:00 (2000)",
+"id_mecz": "341428",
+"linhas": [
+"Ferdinand Chi Fon 85 - Krzysztof Gajtkowski 35, Marcin Robak 45, Michał Trzeciakiewicz 73"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2012,6 +2624,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "14 kwietnia, 18:00 (4000)",
+"id_mecz": "341429",
+"linhas": [
+"Piotr Celeban 49 - Hristu Chiacu 89"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2024,6 +2640,10 @@
 "hora": "18:00",
 "publico": 11043,
 "resto": "18 kwietnia, 18:00 ( 11 043 )",
+"id_mecz": "341430",
+"linhas": [
+"Piotr Reiss 38, 43, 74"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2036,6 +2656,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "18 kwietnia, 18:00 (7000)",
+"id_mecz": "341431",
+"linhas": [
+"Piotr Brożek 59, Jean Paulista 73 - Łukasz Masłowski 56"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2048,6 +2672,10 @@
 "hora": "20:00",
 "publico": 9133,
 "resto": "17 kwietnia, 20:00 (9133)",
+"id_mecz": "341432",
+"linhas": [
+"Grzegorz Bonin 59 (k), Krzysztof Gajtkowski 69, Michał Trzeciakiewicz 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2060,6 +2688,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "17 kwietnia, 18:00 (7000)",
+"id_mecz": "341433",
+"linhas": [
+"Piotr Włodarczyk 25, 84, Roger 61"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2072,6 +2704,11 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "18 kwietnia, 18:00 (4000)",
+"id_mecz": "341434",
+"linhas": [
+"Stanisław Wróbel 56",
+"W 82. minucie Janusz Dziedzic (Arka Gdynia) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2084,6 +2721,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "18 kwietnia, 18:00 (6000)",
+"id_mecz": "341435",
+"linhas": [
+"Tomasz Laskowski 24 (s), Adam Danch 73 (s), Michał Chałbiński 80"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2096,6 +2737,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "18 kwietnia, 18:00 (3000)",
+"id_mecz": "341436",
+"linhas": [
+"Ensar Arifović 8, Marius Kižys 18 - Piotr Bania 75"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2108,6 +2753,10 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "18 kwietnia, 20:00 (4500)",
+"id_mecz": "341437",
+"linhas": [
+"Dawid Nowak 70"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2120,6 +2769,7 @@
 "hora": "18:15",
 "publico": 6600,
 "resto": "21 kwietnia, 18:15 (6600)",
+"id_mecz": "341438",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2132,6 +2782,10 @@
 "hora": "18:00",
 "publico": 2569,
 "resto": "21 kwietnia, 18:00 (2569)",
+"id_mecz": "341439",
+"linhas": [
+"Piotr Rocki 23, Filip Ivanovski 65"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2144,6 +2798,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "21 kwietnia, 18:00 (3500)",
+"id_mecz": "341440",
+"linhas": [
+"Paweł Nowak 19, 27, Tomasz Moskała 25 - Dawid Jarka 84"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2156,6 +2814,10 @@
 "hora": "18:00",
 "publico": 6500,
 "resto": "21 kwietnia, 18:00 (6500)",
+"id_mecz": "341441",
+"linhas": [
+"Łukasz Piszczek 29, 65, 79, Michał Chałbiński 58, Manuel Arboleda 63, Rui Miguel 89"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2168,6 +2830,10 @@
 "hora": "18:00",
 "publico": 2700,
 "resto": "21 kwietnia, 18:00 (2700)",
+"id_mecz": "341442",
+"linhas": [
+"Adam Czerkas 66"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2180,6 +2846,10 @@
 "hora": "20:00",
 "publico": 12500,
 "resto": "20 kwietnia, 20:00 ( 12 500 )",
+"id_mecz": "341443",
+"linhas": [
+"Aleksandar Vuković 45, Piotr Włodarczyk 68, 87"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2192,6 +2862,7 @@
 "hora": "17:00",
 "publico": 7500,
 "resto": "22 kwietnia, 17:00 (7500)",
+"id_mecz": "341444",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2204,6 +2875,11 @@
 "hora": "18:00",
 "publico": 1300,
 "resto": "21 kwietnia, 18:00 (1300)",
+"id_mecz": "341445",
+"linhas": [
+"Ferdinand Chi Fon 82, Tomasz Zahorski 85, Dariusz Jarecki 89 - Przemysław Kulig 39 (s), Andradina 49 (k)",
+"żółtą kartką został także ukarany Tiago Martins - rezerwowy zawodnik gości"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2216,6 +2892,10 @@
 "hora": "18:00",
 "publico": 10223,
 "resto": "28 kwietnia, 18:00 ( 10 223 )",
+"id_mecz": "341446",
+"linhas": [
+"Piotr Reiss 22"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2228,6 +2908,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "28 kwietnia, 18:00 (4000)",
+"id_mecz": "341447",
+"linhas": [
+"Stefano Napoleoni 62"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2240,6 +2924,10 @@
 "hora": "20:00",
 "publico": 14000,
 "resto": "27 kwietnia, 20:00 ( 14 000 )",
+"id_mecz": "341448",
+"linhas": [
+"Paweł Brożek 47, Cléber 66 (k), Jean Paulista 70 - Maciej Korzym 60"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2252,6 +2940,11 @@
 "hora": "16:00",
 "publico": 7683,
 "resto": "28 kwietnia, 16:00 (7683)",
+"id_mecz": "341449",
+"linhas": [
+"Jakub Grzegorzewski 71",
+"W 14. minucie Paweł Sasin (Korona Kielce) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2264,6 +2957,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "28 kwietnia, 18:00 (2500)",
+"id_mecz": "341450",
+"linhas": [
+"Marcin Pietroń 20, Maciej Iwański 68 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2276,6 +2973,11 @@
 "hora": "19:10",
 "publico": 6000,
 "resto": "28 kwietnia, 19:10 (6000)",
+"id_mecz": "341451",
+"linhas": [
+"Łukasz Kowalski 6, Marcin Wachowicz 42, Damian Nawrocik 70, Janusz Dziedzic 90 (k) - Krzysztof Sobieraj 26 (s), Marcin Bojarski 53",
+"mecz zaplanowany na 19:00 rozpoczął się z 10-minutowym opóźnieniem"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2288,6 +2990,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "28 kwietnia, 18:00 (5000)",
+"id_mecz": "341452",
+"linhas": [
+"Dawid Jarka 14, Jarosław Białek 66 (k) - Takesure Chinyama 41, 42, Piotr Rocki 55"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2300,6 +3006,10 @@
 "hora": "17:15",
 "publico": 7000,
 "resto": "29 kwietnia, 17:15 (7000)",
+"id_mecz": "341453",
+"linhas": [
+"Dawid Nowak 39"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2312,6 +3022,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "5 maja, 18:00 (7000)",
+"id_mecz": "341454",
+"linhas": [
+"Grzegorz Kmiecik 76 - Rafał Murawski 43, Piotr Reiss 44"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2324,6 +3038,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "4 maja, 20:00 (5000)",
+"id_mecz": "341455",
+"linhas": [
+"Jacek Popek 28, Carlo Costly 41, 69 - Dawid Jarka 30"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2336,6 +3054,10 @@
 "hora": "18:00",
 "publico": 2470,
 "resto": "5 maja, 18:00 (2470)",
+"id_mecz": "341456",
+"linhas": [
+"Jarosław Lato 38, Takesure Chinyama 89 - Grzegorz Jakosz 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2348,6 +3070,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "5 maja, 18:00 (2500)",
+"id_mecz": "341457",
+"linhas": [
+"Marcin Bojarski 14, Piotr Bania 63 (k) - Ireneusz Kowalski 21, Karol Gregorek 56"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2360,6 +3086,10 @@
 "hora": "18:00",
 "publico": 10000,
 "resto": "5 maja, 18:00 ( 10 000 )",
+"id_mecz": "341458",
+"linhas": [
+"Marcin Pietroń 48, 57"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2372,6 +3102,10 @@
 "hora": "18:00",
 "publico": 5400,
 "resto": "5 maja, 18:00 (5400)",
+"id_mecz": "341459",
+"linhas": [
+"Jakub Grzegorzewski 53, Daniel Rygel 77 - Dariusz Dudka 4"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2384,6 +3118,11 @@
 "hora": "14:30",
 "publico": 8000,
 "resto": "6 maja, 14:30 (8000)",
+"id_mecz": "341460",
+"linhas": [
+"Piotr Włodarczyk 32, Miroslav Radović 50, Thiago 89 (s) - Julcimar 38",
+"W 89. minucie Piotr Włodarczyk (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2396,6 +3135,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "6 maja, 16:00 (4500)",
+"id_mecz": "341461",
+"linhas": [
+"Stefano Napoleoni 13, Paweł Głowacki 17 (s), Sławomir Szeliga 63"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2408,6 +3151,10 @@
 "hora": "19:00",
 "publico": 18000,
 "resto": "9 maja, 19:00 ( 18 000 )",
+"id_mecz": "341462",
+"linhas": [
+"Zbigniew Zakrzewski 12, 75, Dimitrije Injac 53, Marcin Zając 56, Piotr Reiss 64, 69 - Joseph Oshadogan 23"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2420,6 +3167,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "9 maja, 19:00 (4000)",
+"id_mecz": "341463",
+"linhas": [
+"Tomasz Zahorski 32 - Toni Golem 41 (s), Aleksandar Vuković 49"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2432,6 +3183,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "9 maja, 19:00 (2000)",
+"id_mecz": "341464",
+"linhas": [
+"Andradina 81 (k) - Dariusz Dudek 15, Jakub Grzegorzewski 22, 78"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2444,6 +3199,7 @@
 "hora": "18:45",
 "publico": 10000,
 "resto": "9 maja, 18:45 ( 10 000 )",
+"id_mecz": "341465",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2456,6 +3212,10 @@
 "hora": "20:00",
 "publico": 5773,
 "resto": "8 maja, 20:00 (5773)",
+"id_mecz": "341466",
+"linhas": [
+"Maciej Kowalczyk 59 - Dariusz Kłus 12, Piotr Giza 44"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2468,6 +3228,7 @@
 "hora": "19:00",
 "publico": 1500,
 "resto": "8 maja, 19:00 (1500)",
+"id_mecz": "341467",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2480,6 +3241,10 @@
 "hora": "19:00",
 "publico": 5500,
 "resto": "9 maja, 19:00 (5500)",
+"id_mecz": "341468",
+"linhas": [
+"Damian Nawrocik 87 - Carlo Costly 5, Jacek Popek 49, Łukasz Garguła 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2492,6 +3257,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "9 maja, 19:00 (6000)",
+"id_mecz": "341469",
+"linhas": [
+"Tomasz Moskal 18 - Tomasz Kłos 62"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2504,6 +3273,10 @@
 "hora": "18:00",
 "publico": 10000,
 "resto": "12 maja, 18:00 ( 10 000 )",
+"id_mecz": "341470",
+"linhas": [
+"Bartłomiej Socha 81 - Zbigniew Zakrzewski 58, Piotr Reiss 71 (k)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2516,6 +3289,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "12 maja, 18:00 (3500)",
+"id_mecz": "341471",
+"linhas": [
+"Marcin Wachowicz 23"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2528,6 +3305,10 @@
 "hora": "18:00",
 "publico": 4800,
 "resto": "12 maja, 18:00 (4800)",
+"id_mecz": "341472",
+"linhas": [
+"Mariusz Ujek 27, 62 - Sławomir Peszko 33"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2540,6 +3321,10 @@
 "hora": "20:00",
 "publico": 1560,
 "resto": "11 maja, 20:00 (1560)",
+"id_mecz": "341473",
+"linhas": [
+"Adrian Sikora 48"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2552,6 +3337,7 @@
 "hora": "18:45",
 "publico": 6500,
 "resto": "13 maja, 18:45 (6500)",
+"id_mecz": "341474",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2564,6 +3350,10 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "12 maja, 18:00 (5500)",
+"id_mecz": "341475",
+"linhas": [
+"Mateusz Bartczak 4, Rui Miguel 15, Wojciech Łobodziński 29, Vidas Alunderis 35, Dariusz Jackiewicz 79, Dawid Banaczek 87 - Andradina 32 (k), Tiago Martins 82"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2576,6 +3366,10 @@
 "hora": "18:00",
 "publico": 2600,
 "resto": "12 maja, 18:00 (2600)",
+"id_mecz": "341476",
+"linhas": [
+"Jakub Grzegorzewski 9, Marcin Nowacki 76 - Przemysław Kulig 14"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2588,6 +3382,10 @@
 "hora": "20:00",
 "publico": 12500,
 "resto": "12 maja, 20:00 ( 12 500 )",
+"id_mecz": "341477",
+"linhas": [
+"Bartłomiej Grzelak 18, Aleksandar Vuković 87"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2600,6 +3398,10 @@
 "hora": "19:30",
 "publico": 26000,
 "resto": "19 maja, 19:30 ( 26 000 )",
+"id_mecz": "341478",
+"linhas": [
+"Marcin Zając 11, 39, Zbigniew Zakrzewski 72 - Piotr Włodarczyk 59"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2612,6 +3414,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "19 maja, 18:00 (5000)",
+"id_mecz": "341479",
+"linhas": [
+"Joseph Oshadogan 66 (k) - Jakub Biskup 45, Jakub Grzegorzewski 53"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2624,6 +3430,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "18 maja, 20:00 (3000)",
+"id_mecz": "341480",
+"linhas": [
+"Michał Łabędzki 11, Tomasz Zahorski 21 - Łukasz Piszczek 75"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2636,6 +3446,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "19 maja, 18:00 (3000)",
+"id_mecz": "341481",
+"linhas": [
+"Tomasz Moskała 52, Paweł Nowak 73"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2648,6 +3462,10 @@
 "hora": "18:00",
 "publico": 9000,
 "resto": "19 maja, 18:00 (9000)",
+"id_mecz": "341482",
+"linhas": [
+"Jarosław Lato 20, Filip Ivanovski 49, Adrian Sikora 74, Piotr Świerczewski 80"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2660,6 +3478,10 @@
 "hora": "17:00",
 "publico": 8481,
 "resto": "18 maja, 17:00 (8481)",
+"id_mecz": "341483",
+"linhas": [
+"Paweł Magdoń 1 (s), Grzegorz Bonin 25 (k), Marcin Kaczmarek 60, Marcin Robak 64, Maciej Kowalczyk 71 - Mariusz Ujek 37, 70, Carlo Costly 55"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2672,6 +3494,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "19 maja, 17:00 (3000)",
+"id_mecz": "341484",
+"linhas": [
+"Lumír Sedláček 38, Tomáš Došek 65 - Grzegorz Kmiecik 37"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2684,6 +3510,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "19 maja, 18:00 (8000)",
+"id_mecz": "341485",
+"linhas": [
+"Tomasz Mazurkiewicz 3, Bartosz Karwan 27, Marcin Wachowicz 70"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2696,6 +3526,10 @@
 "hora": "19:00",
 "publico": 9000,
 "resto": "22 maja, 19:00 (9000)",
+"id_mecz": "341486",
+"linhas": [
+"Marcin Wachowicz 16, 27, Olgierd Moskalewicz 24 - Rafał Murawski 9"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2708,6 +3542,10 @@
 "hora": "19:00",
 "publico": 12000,
 "resto": "22 maja, 19:00 ( 12 000 )",
+"id_mecz": "341487",
+"linhas": [
+"Robert Gubiec 51 (s), Bartłomiej Socha 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2720,6 +3558,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "22 maja, 19:00 (3000)",
+"id_mecz": "341488",
+"linhas": [
+"Marius Kižys 5, Łukasz Madej 70 - Hermes 90"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2732,6 +3574,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "22 maja, 19:00 (7000)",
+"id_mecz": "341489",
+"linhas": [
+"Paweł Strąk 85 - Jean Paulista 6, Dariusz Dudka 71"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2744,6 +3590,10 @@
 "hora": "19:00",
 "publico": 1360,
 "resto": "22 maja, 19:00 (1360)",
+"id_mecz": "341490",
+"linhas": [
+"Adrian Sikora 11, 22, Jarosław Lato 45 - Andradina 79"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2756,6 +3606,11 @@
 "hora": "19:00",
 "publico": null,
 "resto": "22 maja, 19:00",
+"id_mecz": "341491",
+"linhas": [
+"Tomasz Moskała 2, 48, 77, Paweł Nowak 36, Dariusz Kłus 75",
+"mecz bez udziału publiczności"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2768,6 +3623,10 @@
 "hora": "19:00",
 "publico": 7500,
 "resto": "22 maja, 19:00 (7500)",
+"id_mecz": "341492",
+"linhas": [
+"Marcin Pietroń 13, Rui Miguel 54, Łukasz Piszczek 60, 65 - Saša Bogunović 48, 49"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2780,6 +3639,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "22 maja, 19:00 (5000)",
+"id_mecz": "341493",
+"linhas": [
+"Jakub Grzegorzewski 31 - Roger 4, Piotr Włodarczyk 29"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2792,6 +3655,7 @@
 "hora": "18:00",
 "publico": 4922,
 "resto": "26 maja, 18:00 (4922)",
+"id_mecz": "341380",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2804,6 +3668,7 @@
 "hora": "18:00",
 "publico": 15000,
 "resto": "26 maja, 18:00 ( 15 000 )",
+"id_mecz": "341494",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2816,6 +3681,10 @@
 "hora": "18:00",
 "publico": 13000,
 "resto": "26 maja, 18:00 ( 13 000 )",
+"id_mecz": "341495",
+"linhas": [
+"Piotr Włodarczyk 31 - Manuel Arboleda 45, Michał Stasiak 74"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2828,6 +3697,10 @@
 "hora": "18:00",
 "publico": 6500,
 "resto": "26 maja, 18:00 (6500)",
+"id_mecz": "341496",
+"linhas": [
+"Joseph Oshadogan 18 - Jacek Wiśniewski 45, Paweł Nowak 51, Piotr Stawarczyk 63 (s)"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2840,6 +3713,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "26 maja, 18:00 (2000)",
+"id_mecz": "341497",
+"linhas": [
+"Kamil Stachyra 85 - Piotr Rocki 21, 37, Adrian Sikora 57"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2852,6 +3729,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "26 maja, 18:00 (2000)",
+"id_mecz": "341498",
+"linhas": [
+"Rafał Boguski 13, Dawid Nowak 80"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2864,6 +3745,7 @@
 "hora": "18:00",
 "publico": 10000,
 "resto": "26 maja, 18:00 ( 10 000 )",
+"id_mecz": "341499",
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 },
@@ -2876,6 +3758,10 @@
 "hora": "18:00",
 "publico": 1000,
 "resto": "26 maja, 18:00 (1000)",
+"id_mecz": "341501",
+"linhas": [
+"Lumír Sedláček 40"
+],
 "pagina": "Orange Ekstraklasa 2006/2007",
 "url": "http://www.90minut.pl/liga/0/liga2525.html"
 }

@@ -31,6 +31,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 import clubes_bih as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, RAIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
@@ -746,6 +747,34 @@ def rodadas_rsssf(t: str, trecho: tuple | None = None) -> list[dict]:
                                                   + ([f"originally {mo.group(1)}-{mo.group(2)}"] if mo else [])) if x)
                     or None})
     return res
+
+
+N_D228: Counter = Counter()   # D-228, a conta das 32 temporadas (vai para o relatório)
+
+
+def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """D-228 (regra comum do Guilherme, 25/12/2026; intervalos.py): o jogo sob intervalo de datas nas rodadas da RSSSF
+    ("Round 41 [Jun 9,10]") fica sem data, com "data entre 9 e 10/06 (a página dá só o intervalo)". Em 2000/01 o leitor
+    (_data_rs) já o deixava sem data; faltava a observação. Em 2002/03 (rodadas 24 e 29, "[Mar 15,16]" e "[Apr 19,20]") o
+    ogol põe os 10 jogos de cada intervalo no 1º dia (o transfermarkt também): é o dia da rodada, não o de cada jogo, e o
+    jogo fica sem data, como no cze-1."""
+    pg = pagina_rsssf(t)
+    if not pg:
+        return
+    ini, fim = RS_TRECHO.get(t, (r"^(Premijer Liga \d{4}/\d{2}|Final Table:)", RS_FIM))
+    bls = intervalos.blocos(pg[0], ano_inicio(t), ini, fim)
+    if not bls:
+        return
+    cs = {c for j in jogos for c in (j["m"], j["v"])}
+    n, sem_par = intervalos.aplicar(jogos, bls, lambda nome: nome_rs_curto(nome, cs, t), "ogol")
+    N_D228.update(n)
+    if n["sob intervalo"]:
+        ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 24 [Mar 15,16]\"): ficam sem data, "
+                     f"com \"data entre ...\" (D-228)"
+                     + (f"; em {n['sem data (o ogol põe a rodada num dia só)']} o ogol põe todos os jogos do intervalo num "
+                        f"dia só, o da rodada" if n["sem data (o ogol põe a rodada num dia só)"] else ""))
+    for x in sem_par:
+        ocorr.append(f"D-228: jogo da RSSSF sob intervalo sem par no pacote — {x}")
 
 
 def nome_rs_curto(nome: str, cs: set, t: str) -> set:
@@ -1747,6 +1776,17 @@ def _tabela_artilheiros(t: str, W: dict) -> list[tuple[str, str | None, int]]:
     return res
 
 
+# o clube do artilheiro da ficha sem a linha na tabela "Top goalscorers" (25/12/2026; pendência da seção 6 do
+# pendencias-europa.md): (temporada, nome) -> (chave do clube, de onde vem, a fonte curta). O de 2001/02 (Ivica Huljev,
+# 15 gols) segue sem o clube: nenhuma fonte baixada o dá nessa temporada.
+ARTILHEIRO_CLUBE: dict[tuple, tuple[str, str, str]] = {
+    ("2000/01", "Dželaludin Muharemović"): (
+        "Željezničar Sarajevo", "texto do artigo (\"Željezničar striker Dželaludin Muharemović became top goalscorer with "
+        "31\") e pela RSSSF (bih01.html: os gols dele pelo Željezničar na copa de 2000/01, nas quartas e na final)",
+        "texto do artigo e RSSSF bih01.html"),
+}
+
+
 def artilheiros_wiki(t: str, W: dict, ocorr: list[str]) -> list[dict]:
     """O artilheiro (ou os empatados no 1º lugar): o "top_goalscorer" da ficha do artigo da temporada (nome e gols) e o
     clube pela tabela "Top goalscorers"; sem a ficha, os da tabela com o maior número de gols."""
@@ -1766,12 +1806,18 @@ def artilheiros_wiki(t: str, W: dict, ocorr: list[str]) -> list[dict]:
             if linha and linha[2] != int(g.group(1)):
                 ocorr.append(f"artilheiro: {n} com {g.group(1)} gols na ficha do artigo e {linha[2]} na tabela \"Top "
                              f"goalscorers\" (fica o da ficha)")
-            if not linha:
+            clube_txt = ARTILHEIRO_CLUBE.get((t, n))
+            if not linha and clube_txt:
+                ocorr.append(f"artilheiro: {n} ({g.group(1)} gols, ficha do artigo) sem a linha na tabela \"Top goalscorers\": "
+                             f"o clube ({clube_txt[0]}) pelo {clube_txt[1]}")
+            elif not linha:
                 ocorr.append(f"artilheiro: {n} ({g.group(1)} gols, ficha do artigo) sem a linha na tabela \"Top goalscorers\": "
                              f"sem o clube")
             res.append({"temporada": t, "jogador": ARTILHEIROS_NOME.get(n, n),
-                        "clube": clubes.exibicao(linha[1]) if linha and linha[1] else None, "gols": int(g.group(1)),
-                        "fonte": fonte + " ficha e tabela Top goalscorers" if linha else fonte + " ficha"})
+                        "clube": (clubes.exibicao(linha[1]) if linha and linha[1] else
+                                  clubes.exibicao(clube_txt[0]) if clube_txt else None), "gols": int(g.group(1)),
+                        "fonte": fonte + " ficha e tabela Top goalscorers" if linha else
+                        fonte + " ficha" + (f"; clube: {clube_txt[2]}" if clube_txt else "")})
         return res
     if not tab_:
         return []
@@ -2777,9 +2823,12 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        d228(t, jogos, ocorr[t])
+
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
-            jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))
+            jogos.sort(key=lambda j: (j.get("_data_ord") or j["data"] or "9999", j["rodada"] or 0,
+                                      ORDEM_FASES.get(j["fase"], 50), j["m"]))
         else:
             jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99, j["data"] or "",
                                       j["m"], j["v"]))
@@ -2991,6 +3040,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols, {len(tab['clubes'])} clubes. "
         f"Gols com autor: {len(tab['gols'])}, só os das fichas da Wikipédia do play-off de 1997/98 e 1999/00. Sem a ESPN e "
         "sem o football-data (não têm a liga bósnia): sem cartões.", "",
+        f"**Intervalo de datas (D-228, 25/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas nas rodadas "
+        "da RSSSF (2000/01, \"Round 41 [Jun 9,10]\"; 2002/03, \"Round 24 [Mar 15,16]\" e \"Round 29 [Apr 19,20]\"): "
+        "ficam sem data, com \"data entre ... (a página dá só o intervalo)\" na observação. Nos de 2002/03, o ogol (e o "
+        "transfermarkt) põe os 10 jogos de cada intervalo no 1º dia, o da rodada, e não o dia de cada jogo.", "",
         "**Fontes:**",
         "- ogol (zerozero: \"liga-bosnia\"): base dos jogos desde 2002/03, com data, hora (convertida do horário de "
         "Brasília para a hora local) e rodada (2000/01 e 2001/02 vêm "

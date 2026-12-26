@@ -447,10 +447,12 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 ### 1997
 
+- 5 jogos de rodadas de vários dias na RSSSF ("Round 9 [Jun 28,29]", sem o dia de cada jogo; D-228): sem data, com o intervalo na observação
 - RSSSF rodada a rodada: 90 de 90 jogos da matriz com a rodada (35 com a data)
 
 ### 1998
 
+- 5 jogos de rodadas de vários dias na RSSSF ("Round 9 [Jun 28,29]", sem o dia de cada jogo; D-228): sem data, com o intervalo na observação
 - RSSSF rodada a rodada: 90 de 90 jogos da matriz com a rodada (85 com a data)
 
 ### 1999
@@ -537,6 +539,8 @@ Gerado por `python coleta/fro-1/importar.py`. Pacote em `data/coleta/fro-1/pacot
 
 ### 2009
 
+- B68 x IF Fuglafjorour (2009-06-21): rodada 13 no lugar da 4 (a RSSSF dá o B68 2-1 ÍF na rodada 13, em 21/06 (far09.html); o ogol, na 4)
+- IF Fuglafjorour x B68 (2009-06-21): rodada 4 no lugar da 13 (a RSSSF dá o ÍF 3-2 B68 na rodada 4, em 26/04 (far09.html); o ogol, na 13)
 - 1 jogo do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: HB Tórshavn x Víkingur Gøta (2009-04-26, 20:00 no ogol)
 - ÍF Fuglafjørður x B68 Toftir (3-2): fica 2009-04-26, a data da RSSSF; o ogol dá 2009-06-21, o dia de outro jogo de um dos dois clubes
 - 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: AB Argir x NSÍ Runavík, ogol 2009-08-08, RSSSF 2009-08-09)

@@ -112,6 +112,35 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Dinamo de 25/04/1990, interrompido, foi jogado de novo e decidiu a queda), a federação ampliou a 1ª divisão "
                 "para 19 clubes em 1990/91 (RSSSF, joeg90.html e joeghist.html)"],
 }
+# o mata-mata (1923 a 1926, 1932, 1936 e 1945) conferido com as chaves da Wikipédia em 25/12/2026 (pendência da seção 6
+# do pendencias-europa.md): 55 jogos, 50 iguais à RSSSF; os 5 abaixo diferem, sem 3ª fonte. Fica a RSSSF (o vencedor do
+# confronto é o mesmo nas duas; no 1932 e no 1945 a RSSSF traz os autores, que fecham com o placar dela), com a nota.
+# (temporada, data, mandante, visitante) -> observação
+CHAVE_WIKI: dict[tuple, str] = {
+    ("1924", "1924-09-07", "Hajduk Split", "Građanski Zagreb"):
+        "a chave da Wikipédia dá 4-4 (agregado 9-4 com o desempate); fica o 3-3 da RSSSF, sem 3ª fonte",
+    ("1925", "1925-06-14", "Ilirija", "Bačka 1901"): "a chave da Wikipédia dá 0-3; fica o 2-3 da RSSSF, sem 3ª fonte",
+    ("1925", "1925-06-14", "Jugoslavija", "Hajduk Split"):
+        "a Wikipédia dá um jogo só (3-2 na prorrogação); a RSSSF dá este 2-2 e a continuação de 16/06 (3-2): ficam os "
+        "dois jogos da RSSSF",
+    ("1925", "1925-06-16", "Jugoslavija", "Hajduk Split"):
+        "a Wikipédia dá um jogo só (3-2 na prorrogação), sem o 2-2 de 14/06",
+    ("1932", "1932-10-09", "Concordia", "Viktorija Zagreb"):
+        "a chave da Wikipédia dá 3-0 (agregado 6-0); fica o 7-3 da RSSSF, que traz os 10 autores dos gols; sem 3ª fonte",
+    ("1945", "1945-09-03", "Srbija", "Crna Gora"):
+        "a chave da Wikipédia dá 2-0; fica o 2-1 da RSSSF, que traz os 3 autores dos gols; sem 3ª fonte",
+}
+CHAVE_USADA: set = set()
+# placar da linha da RSSSF trocado, com prova de duas fontes: (temporada, mandante e visitante como na RSSSF, placar da
+# RSSSF) -> (gols, gols, observação). 1936, 1/8 de final: a RSSSF escreve "Građanski (Niš) 1-2 Građanski (Skoplje)", mas
+# os autores que ela mesma dá ("[Tričković (2); Atanacković]", o Atanacković é do Građanski Skopje, que ele também
+# marca na volta) e a chave da Wikipédia (2-1, agregado 2-5) dão 2-1 (conferência de 25/12/2026)
+PLACAR_RSSSF: dict[tuple, tuple] = {
+    ("1936", "Građanski (Niš)", "Građanski (Skoplje)", 1, 2):
+        (2, 1, "placar 2-1 pela chave da Wikipédia (agregado 2-5) e pelos autores da própria RSSSF (Tričković 2; "
+               "Atanacković); a linha da RSSSF dá 1-2"),
+}
+PLACAR_USADO: set = set()
 # nome curto da RSSSF que a busca entre os clubes da temporada não resolve: (temporada, nome) -> chave
 NOME_TEMPORADA: dict[tuple, str] = {("1945", "Vojvodina"): "Vojvodina (seleção)"}
 
@@ -408,6 +437,12 @@ def jogos_rs(t: str, R: dict, nomes_t: Nomes, etapas: list[dict], ocorr: list[st
              "autores": r["autores"] if r["autores"] and r["especial"] is None else None, "nota": r["nota"]}
         if r["nota"]:
             j["obs"].append(f"RSSSF: {r['nota']}")
+        k_pl = (t, r["a"], r["b"], r["gm"], r["gv"])
+        if k_pl in PLACAR_RSSSF:
+            j["gm"], j["gv"], motivo = PLACAR_RSSSF[k_pl]
+            j["obs"].append(motivo)
+            PLACAR_USADO.add(k_pl)
+            ocorr.append(f"{r['a']} x {r['b']}: {motivo}")
         if r["especial"] == "awd":
             j["obs"].append("resultado dado fora de campo (RSSSF: \"awd\")")
         # o grupo pela tabela que tem os dois clubes (1952: os jogos dos grupos A e B vêm juntos, rodada a rodada)
@@ -759,6 +794,11 @@ def main() -> None:
                                   "nomes_fonte": "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))})
     tab["paises"] = PAISES
     tab["artilheiros"] = artilheiros(ocorr, tab)
+    faltou = (set(CHAVE_WIKI) - CHAVE_USADA) | (set(PLACAR_RSSSF) - PLACAR_USADO)
+    if faltou:
+        raise SystemExit(f"CHAVE_WIKI sem o jogo no pacote: {sorted(faltou)}")
+    for k_ in sorted(CHAVE_WIKI):   # a conferência com as chaves da Wikipédia, na temporada do relatório
+        ocorr[k_[0]].append(f"placar diferente na chave da Wikipédia — {k_[2]} x {k_[3]} ({k_[1]}): {CHAVE_WIKI[k_]}")
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab)
 
@@ -995,6 +1035,10 @@ def fechar(t, pts, W, R, etapas, jogos, ocorr, nomes, tab, camp_rs, clubes_de, s
             obs.insert(0, "jogo de desempate (RSSSF)")
         if j.get("pen"):
             obs.append(f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 1 ponto e o perdedor nenhum)")
+        k_chave = (t, j["data"], clubes.exibicao(j["m"]), clubes.exibicao(j["v"]))
+        if k_chave in CHAVE_WIKI:
+            obs.append(CHAVE_WIKI[k_chave])
+            CHAVE_USADA.add(k_chave)
         if j["fonte"] == "Wikipédia (matriz)" and not j["data"]:
             pass
         tab["partidas"].append({

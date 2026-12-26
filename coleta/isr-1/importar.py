@@ -44,6 +44,22 @@ LONDRES = ZoneInfo("Europe/London")
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 MEIA_NOITE: dict = defaultdict(list)   # jogos com a hora do ogol de quando ele não a tem
+# PE-57 (Guilherme, 25/12/2026): de onde veio a hora e os jogos em que as fontes de hora não concordam
+N_HORA: Counter = Counter()
+HORA_DIVERGE: dict = defaultdict(list)   # temporada -> jogos com a ESPN e o ogol (ou o football-data) em horas diferentes
+
+
+def escolher_hora(horas: dict[str, str | None]) -> tuple[str | None, str | None]:
+    """PE-57 (Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o
+    football-data, depois o ogol. `horas` = {"ESPN": h, "football-data": h, "ogol": h} (hora local ou None) ->
+    (hora, fonte)."""
+    ok = [(f, horas.get(f)) for f in ("ESPN", "football-data", "ogol") if horas.get(f)]
+    for f, h in ok:
+        if sum(1 for _, h2 in ok if h2 == h) >= 2:
+            return h, f
+    return (ok[0][1], ok[0][0]) if ok else (None, None)
+
+
 PROXIMA = "2026/27"   # a temporada depois da última do escopo (o ogol já tem: só para saber quem caiu)
 # dois grupos, a final e a disputa do 3º lugar (jogo único)
 FINAL_GRUPOS: set = set()
@@ -2039,20 +2055,30 @@ def main() -> None:
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
             # hora local (PE-T1): a do ogol vem no horário de Brasília; a do football-data, no do Reino Unido; a da ESPN, em
             # UTC. A hora do ogol que passa da meia-noite na hora local é a que ele põe quando não tem a hora (a meia-noite
-            # do dia do jogo, vista de Brasília: 19:00 a 22:00): fica sem hora, contada nas ocorrências da temporada
-            hora = None
+            # do dia do jogo, vista de Brasília: 19:00 a 22:00): fica sem hora, contada nas ocorrências da temporada.
+            # Hora local antes das 08:00 também não entra. Entre as fontes, a ordem da PE-57 (escolher_hora)
+            horas = {}
             for fonte_h, d_h, h_h in (("ogol", j["data"], j["hora"]), ("football-data", (x or {}).get("data"),
                                                                         (x or {}).get("hora"))):
-                if hora or not (d_h and h_h):
+                if not (d_h and h_h):
                     continue
                 if fuso.mudou_dia(d_h, h_h, fonte_h, "isr-1"):
                     MEIA_NOITE[t].append(f"{j['m']} x {j['v']} ({d_h}, {h_h} no {fonte_h})")
                     continue
-                hora = fuso.hora_local(d_h, h_h, fonte_h, "isr-1")
-            if not hora and e:
+                h_l = fuso.hora_local(d_h, h_h, fonte_h, "isr-1")
+                if h_l and h_l >= "08:00":
+                    horas[fonte_h] = h_l
+            if e:
                 local = e["utc"].astimezone(OSLO)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                if local.date().isoformat() == j["data"] and local.strftime("%H:%M") >= "08:00":
+                    horas["ESPN"] = local.strftime("%H:%M")
+            hora, fonte_hora = escolher_hora(horas)
+            N_HORA[fonte_hora or "sem"] += 1
+            if len(horas) > 1 and len(set(horas.values())) == 1:
+                N_HORA["iguais"] += 1
+            if len(set(horas.values())) > 1:
+                HORA_DIVERGE[t].append(f"{j['m']} x {j['v']} ({j['data']}: "
+                                       + ", ".join(f"{f} {h}" for f, h in sorted(horas.items())) + f"; fica {hora})")
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
@@ -2216,6 +2242,9 @@ def main() -> None:
         ocorr[t_].append(f"{len(js)} jogo{'s' if len(js) > 1 else ''} com a hora da fonte depois da meia-noite na hora "
                          f"local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: "
                          + "; ".join(js[:5]) + (f"; e mais {len(js) - 5}" if len(js) > 5 else ""))
+    for t_, js in HORA_DIVERGE.items():   # PE-57: a ESPN vence o ogol quando os dois não concordam
+        ocorr[t_].append(f"{len(js)} jogo{'s' if len(js) > 1 else ''} com a hora da ESPN diferente da do ogol (fica a da "
+                         f"ESPN, PE-57): " + "; ".join(js[:5]) + (f"; e mais {len(js) - 5}" if len(js) > 5 else ""))
     relatorio(linhas_rel, ocorr, tab, criterios, mapa_espn)
 
 
@@ -2234,6 +2263,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "1946/47, no Mandato Britânico), as barragens com a 2ª divisão e 2026/27.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_hora} com a hora local), {gols} gols, {len(tab['clubes'])} clubes. ESPN de 2016/17 a "
         "2024/25 (os lances, com os autores dos gols e os cartões, só em 2020/21).", "",
+        f"**Hora:** a hora local de Israel (PE-T1, `coleta/comum-europa/fuso.py`): {N_HORA['ogol']} pelo ogol e "
+        f"{N_HORA['ESPN']} pela ESPN ({N_HORA['iguais']} delas iguais à do ogol). Ordem da PE-57 (Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; "
+        f"sem isso, a ESPN, depois o football-data (que não tem a liga), depois o ogol. A ESPN e o ogol dão horas "
+        f"diferentes em {sum(len(v) for v in HORA_DIVERGE.values())} jogos (fica a da ESPN; lista nas ocorrências da "
+        f"temporada). A hora desconhecida do ogol e a hora local antes das 08:00 não entram.", "",
         "**Fontes:**",
         "- ogol (zerozero, \"liga-israelita\"): base dos jogos desde 1985/86, com data, hora (no horário de Brasília; no pacote, a hora local de Israel) e rodada (as edições de antes "
         "vêm vazias); calendários em `data/cache/ogol-isr-1/`;",

@@ -8,6 +8,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "9 sierpnia, 19:00 (5000)",
+"id_mecz": "87809",
+"linhas": [
+"Jerzy Podbrożny 28 (k), Juliano 44 - Łukasz Mierzejewski 79, Sergiusz Wiechowski 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -20,6 +24,10 @@
 "hora": "20:00",
 "publico": 5500,
 "resto": "8 sierpnia, 20:00 (5500)",
+"id_mecz": "87810",
+"linhas": [
+"Radosław Sobolewski 7, Sebastian Mila 45, Piotr Rocki 74, Andrzej Niedzielan 83"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -32,6 +40,10 @@
 "hora": "17:30",
 "publico": 6000,
 "resto": "10 sierpnia, 17:30 (6000)",
+"id_mecz": "87811",
+"linhas": [
+"Marcin Nowacki 12 - Tomasz Sokołowski I 42"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -44,6 +56,10 @@
 "hora": "17:30",
 "publico": 4500,
 "resto": "9 sierpnia, 17:30 (4500)",
+"id_mecz": "87812",
+"linhas": [
+"Grzegorz Skwara 45, Mirosław Budka 81, Krzysztof Kłosiński 90 - Marcin Wasilewski 87"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -56,6 +72,10 @@
 "hora": "19:00",
 "publico": 16000,
 "resto": "9 sierpnia, 19:00 ( 16 000 )",
+"id_mecz": "87814",
+"linhas": [
+"Zbigniew Zakrzewski 38 - Krzysztof Bukalski 22, Adrian Sikora 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -68,6 +88,11 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "9 sierpnia, 17:00 (3500)",
+"id_mecz": "87815",
+"linhas": [
+"Mirosław Szymkowiak 10, Daniel Dubicki 33",
+"W 90. minucie Tomasz Moskal (Górnik Polkowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -80,6 +105,11 @@
 "hora": "19:00",
 "publico": 1800,
 "resto": "9 sierpnia, 19:00 (1800)",
+"id_mecz": "87904",
+"linhas": [
+"Paweł Kryszałowicz 32, Jarosław Bieniuk 69",
+"mecz przeniesiony do Wronek w związku z nieprzystosowaniem stadionu Polonii do rozgrywek"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -92,6 +122,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "16 sierpnia, 19:00 (5000)",
+"id_mecz": "87817",
+"linhas": [
+"Vladimir Sladojević 71"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -104,6 +138,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "15 sierpnia, 20:00 (5000)",
+"id_mecz": "87818",
+"linhas": [
+"Jacek Dembiński 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -116,6 +154,7 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "17 sierpnia, 17:00 (5000)",
+"id_mecz": "87819",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -128,6 +167,7 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "16 sierpnia, 19:00 (8000)",
+"id_mecz": "87820",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -140,6 +180,10 @@
 "hora": "19:15",
 "publico": 4000,
 "resto": "17 sierpnia, 19:15 (4000)",
+"id_mecz": "87821",
+"linhas": [
+"Radosław Sobolewski 19, Sebastian Mila 68, Andrzej Niedzielan 86 (k), Grzegorz Rasiak 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -152,6 +196,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "17 sierpnia, 17:00 (4000)",
+"id_mecz": "87822",
+"linhas": [
+"Piotr Włodarczyk 61 - Mariusz Muszalik 23, Przemysław Urbaniak 90 (s)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -164,6 +212,11 @@
 "hora": "20:15",
 "publico": 7000,
 "resto": "16 sierpnia, 20:15 (7000)",
+"id_mecz": "87907",
+"linhas": [
+"Daniel Dubicki 9, 27, Maciej Stolarczyk 41, Tomasz Frankowski 81",
+"mecz przeniesiony do Krakowa w związku z nieprzystosowaniem stadionu Szczakowianki do rozgrywek (później miejsce Szczakowianki zajął Świt)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -176,6 +229,7 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "23 sierpnia, 19:00 (3000)",
+"id_mecz": "87823",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -188,6 +242,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "23 sierpnia, 19:00 (3000)",
+"id_mecz": "87824",
+"linhas": [
+"Jacek Ziarkowski 45"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -200,6 +258,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "23 sierpnia, 17:00 (5500)",
+"id_mecz": "87825",
+"linhas": [
+"Mariusz Liberda 76 (s)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -212,6 +274,12 @@
 "hora": "19:15",
 "publico": 6000,
 "resto": "24 sierpnia, 19:15 (6000)",
+"id_mecz": "87826",
+"linhas": [
+"Aleksandar Vuković 74",
+"W 37. minucie Igor Gołaszewski (Polonia Warszawa) nie wykorzystał rzutu karnego.",
+"na stadionie Legii"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -224,6 +292,10 @@
 "hora": "19:00",
 "publico": 13000,
 "resto": "23 sierpnia, 19:00 ( 13 000 )",
+"id_mecz": "87827",
+"linhas": [
+"Piotr Reiss 2, Łukasz Madej 51, Bartosz Ślusarski 60, Damian Nawrocik 76 - Raimondas Vilėniškis 17"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -236,6 +308,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "23 sierpnia, 17:30 (2000)",
+"id_mecz": "87828",
+"linhas": [
+"Marcin Wojtarowicz 76"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -248,6 +324,10 @@
 "hora": "20:15",
 "publico": 8500,
 "resto": "22 sierpnia, 20:15 (8500)",
+"id_mecz": "87829",
+"linhas": [
+"Maciej Żurawski 66 (k), Tomasz Frankowski 73"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -260,6 +340,7 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "30 sierpnia, 17:00 (4000)",
+"id_mecz": "87830",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -272,6 +353,11 @@
 "hora": "18:15",
 "publico": 4000,
 "resto": "30 sierpnia, 18:15 (4000)",
+"id_mecz": "87831",
+"linhas": [
+"Paweł Kryszałowicz 9, 15",
+"W 2. minucie Marek Zieńczuk (Amica Wronki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -284,6 +370,11 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "31 sierpnia, 17:00 (2500)",
+"id_mecz": "87832",
+"linhas": [
+"Marcin Janus 2, Ireneusz Jeleń 52, 68",
+"W 8. minucie Marcin Jeziorny (Górnik Polkowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -296,6 +387,11 @@
 "hora": "20:00",
 "publico": 12000,
 "resto": "29 sierpnia, 20:00 ( 12 000 )",
+"id_mecz": "87833",
+"linhas": [
+"Marek Saganowski 60, Tomasz Kiełbowicz 62 - Artur Boruc 75 (s)",
+"czerwona kartka dla Dicksona Choto została anulowana jako pokazana niesłusznie, w związku z czym zawodnik nie odbywał kary"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -308,6 +404,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "31 sierpnia, 17:00 (4000)",
+"id_mecz": "87834",
+"linhas": [
+"Andrzej Niedzielan 19, Wojciech Szymanek 24 (s) - Dariusz Dźwigała 23, Maciej Nuckowski 69"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -320,6 +420,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "30 sierpnia, 19:00 (4000)",
+"id_mecz": "87835",
+"linhas": [
+"Sylwester Czereszewski 66"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -332,6 +436,10 @@
 "hora": "15:00",
 "publico": 2000,
 "resto": "31 sierpnia, 15:00 (2000)",
+"id_mecz": "87836",
+"linhas": [
+"Marcin Bojarski 36, Krzysztof Gajtkowski 76"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -344,6 +452,11 @@
 "hora": "19:00",
 "publico": 2200,
 "resto": "13 września, 19:00 (2200)",
+"id_mecz": "87837",
+"linhas": [
+"Marcin Radzewicz 44, Wojciech Myszor 56 - Maxwell Kalu 11, 68",
+"W 61. minucie Sergiusz Wiechowski (Świt Nowy Dwór Mazowiecki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -356,6 +469,10 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "14 września, 15:00 (5000)",
+"id_mecz": "87838",
+"linhas": [
+"Paweł Bugała 26, Grzegorz Skwara 35, Sylwester Czereszewski 51, Mirosław Budka 88 - Marcin Bojarski 85 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -368,6 +485,10 @@
 "hora": "18:15",
 "publico": 16000,
 "resto": "13 września, 18:15 ( 16 000 )",
+"id_mecz": "87840",
+"linhas": [
+"Piotr Reiss 45 - Radosław Sobolewski 9, Grzegorz Rasiak 75, Andrzej Niedzielan 77"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -380,6 +501,7 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "12 września, 19:00 (5000)",
+"id_mecz": "87841",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -392,6 +514,10 @@
 "hora": "19:00",
 "publico": 6500,
 "resto": "13 września, 19:00 (6500)",
+"id_mecz": "87842",
+"linhas": [
+"Mirosław Szymkowiak 51, Maciej Żurawski 73, 85 (k) - Ireneusz Jeleń 28"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -404,6 +530,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "13 września, 19:00 (5000)",
+"id_mecz": "87843",
+"linhas": [
+"Grzegorz Jakosz 11 - Marek Zieńczuk 25, Paweł Kryszałowicz 44"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -416,6 +546,11 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "13 września, 19:00 (4000)",
+"id_mecz": "87930",
+"linhas": [
+"Michał Goliński 65, Bruno 80 - Dariusz Dźwigała 18",
+"mecz przeniesiony do Łodzi w związku z nieprzystosowaniem stadionu Polonii do rozgrywek"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -428,6 +563,11 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "20 września, 19:00 (2000)",
+"id_mecz": "87844",
+"linhas": [
+"Paweł Kryszałowicz 1",
+"w Warszawie"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -440,6 +580,10 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "20 września, 19:00 (3500)",
+"id_mecz": "87845",
+"linhas": [
+"Ireneusz Jeleń 28, Dariusz Gęsior 85 - Rafał Niżnik 82 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -452,6 +596,10 @@
 "hora": "20:00",
 "publico": 13000,
 "resto": "19 września, 20:00 ( 13 000 )",
+"id_mecz": "87846",
+"linhas": [
+"Aleksandar Vuković 52, Stanko Svitlica 53, Jacek Magiera 75, Łukasz Surma 80 - Piotr Brożek 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -464,6 +612,11 @@
 "hora": "16:30",
 "publico": 3500,
 "resto": "20 września, 16:30 (3500)",
+"id_mecz": "87847",
+"linhas": [
+"Grzegorz Rasiak 16, Tomasz Romaniuk 32 (s), Lumír Sedláček 36, Marcin Zając 48 - Tomasz Moskal 27 (k)",
+"W 18. minucie Andrzej Niedzielan (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -476,6 +629,10 @@
 "hora": "19:15",
 "publico": 11000,
 "resto": "21 września, 19:15 ( 11 000 )",
+"id_mecz": "87848",
+"linhas": [
+"Adam Cichon 65 - Piotr Reiss 50"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -488,6 +645,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "20 września, 19:00 (3000)",
+"id_mecz": "87849",
+"linhas": [
+"Stanisław Wróbel 19 (k) - Dariusz Dźwigała 71"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -500,6 +661,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "20 września, 19:00 (4000)",
+"id_mecz": "87850",
+"linhas": [
+"Mariusz Nosal 32, Przemysław Pałkus 77"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -512,6 +677,10 @@
 "hora": "18:15",
 "publico": 5500,
 "resto": "27 września, 18:15 (5500)",
+"id_mecz": "87851",
+"linhas": [
+"Sylwester Czereszewski 45"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -524,6 +693,10 @@
 "hora": "18:30",
 "publico": 2000,
 "resto": "4 listopada, 18:30 (2000)",
+"id_mecz": "87852",
+"linhas": [
+"Bartosz Tarachulski 38 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -536,6 +709,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "27 września, 19:00 ( 10 000 )",
+"id_mecz": "87853",
+"linhas": [
+"Zbigniew Zakrzewski 88 - Stanisław Wróbel 6, Krzysztof Gajtkowski 32"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -548,6 +725,10 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "27 września, 19:00 (3500)",
+"id_mecz": "87854",
+"linhas": [
+"Tomasz Moskal 12, Maciej Soboń 18 - Piotr Włodarczyk 20 (k), 67 (k), Piotr Matys 74"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -560,6 +741,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "28 września, 18:00 (8000)",
+"id_mecz": "87855",
+"linhas": [
+"Maciej Żurawski 21, 41, Paweł Brożek 79 - Grzegorz Rasiak 2, Radosław Sobolewski 6"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -572,6 +757,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "26 września, 20:00 (5000)",
+"id_mecz": "87856",
+"linhas": [
+"Krzysztof Bukalski 20 (k), Adrian Sikora 50 - Stanko Svitlica 7, 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -584,6 +773,10 @@
 "hora": "19:00",
 "publico": 1500,
 "resto": "27 września, 19:00 (1500)",
+"id_mecz": "87857",
+"linhas": [
+"Jacek Dembiński 16, Paweł Kryszałowicz 21, Mamia Dżikia 87 - Dariusz Gęsior 28, Ireneusz Jeleń 36"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -596,6 +789,12 @@
 "hora": "18:15",
 "publico": 1500,
 "resto": "4 października, 18:15 (1500)",
+"id_mecz": "87858",
+"linhas": [
+"Artur Wyczałkowski 62 - Andrzej Kobylański 9, Nikołaj Branfiłow 63",
+"W 35. minucie Dariusz Romuzga (Wisła Płock) nie wykorzystał rzutu karnego.",
+"w Warszawie"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -608,6 +807,10 @@
 "hora": "19:00",
 "publico": 12000,
 "resto": "3 października, 19:00 ( 12 000 )",
+"id_mecz": "87859",
+"linhas": [
+"Stanko Svitlica 77, 90, Marek Saganowski 90 - Marek Zieńczuk 33"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -620,6 +823,7 @@
 "hora": "17:15",
 "publico": 2000,
 "resto": "5 października, 17:15 (2000)",
+"id_mecz": "87860",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -632,6 +836,10 @@
 "hora": "16:00",
 "publico": 6500,
 "resto": "4 października, 16:00 (6500)",
+"id_mecz": "87861",
+"linhas": [
+"Lélo 87 - Grzegorz Pater 4, Maciej Żurawski 53, Mariusz Jop 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -644,6 +852,11 @@
 "hora": "18:15",
 "publico": 3500,
 "resto": "4 października, 18:15 (3500)",
+"id_mecz": "87862",
+"linhas": [
+"Stanisław Wróbel 32 (k)",
+"W 54. minucie Tomasz Moskal (Górnik Polkowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -656,6 +869,10 @@
 "hora": "18:15",
 "publico": 3000,
 "resto": "4 października, 18:15 (3000)",
+"id_mecz": "87863",
+"linhas": [
+"Marcin Nowacki 73 (k), 82"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -668,6 +885,10 @@
 "hora": "18:15",
 "publico": 5500,
 "resto": "4 października, 18:15 (5500)",
+"id_mecz": "87864",
+"linhas": [
+"Sylwester Czereszewski 5, Grzegorz Skwara 90 - Rafał Szwed 77"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -680,6 +901,10 @@
 "hora": "18:30",
 "publico": 2000,
 "resto": "15 listopada, 18:30 (2000)",
+"id_mecz": "87865",
+"linhas": [
+"Maciej Nuckowski 54"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -692,6 +917,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "17 października, 20:00 (8000)",
+"id_mecz": "87866",
+"linhas": [
+"Piotr Reiss 13 (k), 37, 61, Bartosz Ślusarski 89, Krzysztof Piskuła 90 - Mirosław Budka 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -704,6 +933,10 @@
 "hora": "18:15",
 "publico": 2500,
 "resto": "18 października, 18:15 (2500)",
+"id_mecz": "87867",
+"linhas": [
+"Waldemar Żelasko 22, Marcin Narwojsz 73, Sebastian Gorząd 82 - Aleksander Kwiek 51, Arkadiusz Żyluk 57 (s), Mariusz Nosal 78"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -716,6 +949,10 @@
 "hora": "17:15",
 "publico": 9500,
 "resto": "19 października, 17:15 (9500)",
+"id_mecz": "87868",
+"linhas": [
+"Brasília 1, Maciej Żurawski 9, 76, Tomasz Frankowski 36, Mirosław Szymkowiak 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -728,6 +965,10 @@
 "hora": "18:15",
 "publico": 5000,
 "resto": "18 października, 18:15 (5000)",
+"id_mecz": "87869",
+"linhas": [
+"Adrian Sikora 2, Michał Karwan 5, Dimityr Makrijew 84 - Piotr Włodarczyk 6, 61, Sławomir Nazaruk 13"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -740,6 +981,10 @@
 "hora": "18:15",
 "publico": 3500,
 "resto": "18 października, 18:15 (3500)",
+"id_mecz": "87870",
+"linhas": [
+"Jacek Dembiński 9"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -752,6 +997,10 @@
 "hora": "18:15",
 "publico": 8000,
 "resto": "18 października, 18:15 (8000)",
+"id_mecz": "87871",
+"linhas": [
+"Andrzej Kobylański 67 (k), Dariusz Gęsior 82 - Stanko Svitlica 40"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -764,6 +1013,11 @@
 "hora": "17:15",
 "publico": 7000,
 "resto": "26 października, 17:15 (7000)",
+"id_mecz": "87872",
+"linhas": [
+"Marek Gołębiewski 88 - Marek Saganowski 3, Łukasz Surma 50, Stanko Svitlica 70",
+"w Warszawie"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -776,6 +1030,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "25 października, 18:00 (1500)",
+"id_mecz": "87873",
+"linhas": [
+"Grzegorz Rasiak 45, Tomasz Wieszczycki 63 - Vahan Gevorgyan 12, Dariusz Gęsior 55"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -788,6 +1046,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "25 października, 18:00 (4500)",
+"id_mecz": "87874",
+"linhas": [
+"Rafał Pawlak 28, 64 - Tomasz Dawidowski 49, Jarosław Bieniuk 81"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -800,6 +1062,7 @@
 "hora": "20:15",
 "publico": 4500,
 "resto": "25 października, 20:15 (4500)",
+"id_mecz": "87875",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -812,6 +1075,10 @@
 "hora": "19:00",
 "publico": 4500,
 "resto": "24 października, 19:00 (4500)",
+"id_mecz": "87876",
+"linhas": [
+"Mariusz Nosal 13, Radim Sáblík 25, Marek Sokołowski 38 - Piotr Brożek 54, Maciej Żurawski 75 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -824,6 +1091,11 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "25 października, 18:00 (5000)",
+"id_mecz": "87877",
+"linhas": [
+"Paweł Bugała 67",
+"W 65. minucie Milan Bosanac (Górnik Polkowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -836,6 +1108,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "25 października, 18:00 (5000)",
+"id_mecz": "87878",
+"linhas": [
+"Bartosz Tarachulski 36 - Damian Nawrocik 32"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -848,6 +1124,11 @@
 "hora": "19:00",
 "publico": 9000,
 "resto": "29 października, 19:00 (9000)",
+"id_mecz": "87879",
+"linhas": [
+"Damian Nawrocik 6, Piotr Reiss 31, 59, 78, Zbigniew Zakrzewski 88 - Mariusz Unierzyski 65",
+"W 45. minucie Jerzy Podbrożny (Świt Nowy Dwór Mazowiecki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -860,6 +1141,7 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "29 października, 19:00 (2000)",
+"id_mecz": "87880",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -872,6 +1154,11 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "30 października, 18:00 (8000)",
+"id_mecz": "87881",
+"linhas": [
+"Mariusz Jop 6, Maciej Żurawski 33, Maciej Stolarczyk 86, Brasília 88",
+"niektóre źródła zaliczają bramkę Stolarczyka Pawłowi Brożkowi"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -884,6 +1171,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "29 października, 18:00 (3500)",
+"id_mecz": "87882",
+"linhas": [
+"Dimityr Makrijew 25, Adrian Sikora 53, Aco Stojkov 60 - Łukasz Masłowski 63"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -896,6 +1187,10 @@
 "hora": "19:00",
 "publico": 500,
 "resto": "29 października, 19:00 (500)",
+"id_mecz": "87883",
+"linhas": [
+"Krzysztof Sadzawicki 8 (s), Tomasz Dawidowski 15, Marcin Burkhardt 41, Paweł Kryszałowicz 61"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -908,6 +1203,11 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "29 października, 19:00 (4000)",
+"id_mecz": "87884",
+"linhas": [
+"Sławomir Peszko 44, Maciej Terlecki 90, Andrzej Kobylański 90 (k) - Piotr Włodarczyk 40",
+"od 61. minuty w bramce Widzewa stał obrońca Bogdan Zając"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -920,6 +1220,10 @@
 "hora": "20:00",
 "publico": 12000,
 "resto": "29 października, 20:00 ( 12 000 )",
+"id_mecz": "87885",
+"linhas": [
+"Stanko Svitlica 8 - Marcin Zając 73"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -932,6 +1236,11 @@
 "hora": "15:30",
 "publico": 500,
 "resto": "9 listopada, 15:30 (500)",
+"id_mecz": "87886",
+"linhas": [
+"Grzegorz Rasiak 28, 49, Mariusz Pawlak 58 (k), Sebastian Mila 84",
+"w Warszawie"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -944,6 +1253,10 @@
 "hora": "20:00",
 "publico": 9000,
 "resto": "7 listopada, 20:00 (9000)",
+"id_mecz": "87887",
+"linhas": [
+"Stanko Svitlica 68"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -956,6 +1269,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "8 listopada, 18:00 (2000)",
+"id_mecz": "87888",
+"linhas": [
+"Sebastian Kęska 28, Mariusz Muszalik 44"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -968,6 +1285,10 @@
 "hora": "18:15",
 "publico": 3000,
 "resto": "8 listopada, 18:15 (3000)",
+"id_mecz": "87889",
+"linhas": [
+"Marek Sokołowski 8, Łukasz Masłowski 23 - Jan Cios 9 (s), Mateusz Bartczak 30"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -980,6 +1301,11 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "8 listopada, 18:00 (5000)",
+"id_mecz": "87890",
+"linhas": [
+"Jarosław Popiela 25, 90",
+"W 48. minucie Piotr Soczewka (Górnik Łęczna) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -992,6 +1318,10 @@
 "hora": "18:10",
 "publico": 4500,
 "resto": "9 listopada, 18:10 (4500)",
+"id_mecz": "87891",
+"linhas": [
+"Arkadiusz Głowacki 63 (s), Jarosław Mazurkiewicz 90 - Maciej Stolarczyk 11, Paweł Brożek 23, Maciej Żurawski 29, 36 (k), Mauro Cantoro 89"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1004,6 +1334,10 @@
 "hora": "18:00",
 "publico": 12000,
 "resto": "8 listopada, 18:00 ( 12 000 )",
+"id_mecz": "87892",
+"linhas": [
+"Piotr Reiss 87 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1016,6 +1350,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "22 listopada, 18:00 (2500)",
+"id_mecz": "87893",
+"linhas": [
+"Bartłomiej Jamróz 90 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1028,6 +1366,10 @@
 "hora": "18:15",
 "publico": 10000,
 "resto": "22 listopada, 18:15 ( 10 000 )",
+"id_mecz": "87894",
+"linhas": [
+"Damian Gorawski 4, 61, Tomasz Frankowski 43, Maciej Stolarczyk 45 - Damian Nawrocik 21, Arkadiusz Kaliszan 74"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1040,6 +1382,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "22 listopada, 18:00 (4000)",
+"id_mecz": "87895",
+"linhas": [
+"Paweł Buśkiewicz 54"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1052,6 +1398,10 @@
 "hora": "17:15",
 "publico": 1000,
 "resto": "23 listopada, 17:15 (1000)",
+"id_mecz": "87896",
+"linhas": [
+"Paweł Kryszałowicz 70, 73, 79 - Piotr Soczewka 61, Grzegorz Skwara 82"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1064,6 +1414,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "22 listopada, 18:00 (3500)",
+"id_mecz": "87897",
+"linhas": [
+"Ireneusz Jeleń 28, 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1076,6 +1430,10 @@
 "hora": "18:00",
 "publico": 12000,
 "resto": "22 listopada, 18:00 ( 12 000 )",
+"id_mecz": "87898",
+"linhas": [
+"Dariusz Dudek 8"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1088,6 +1446,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "22 listopada, 18:00 (4000)",
+"id_mecz": "87899",
+"linhas": [
+"Tomasz Wieszczycki 48 (k), Piotr Piechniak 60"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1100,6 +1462,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "13 marca, 18:00 (3500)",
+"id_mecz": "87813",
+"linhas": [
+"Rafał Szwed 84 - Arkadiusz Bąk 24, 88, Antoni Łukasiewicz 61 (s), Jacek Dembiński 69, 79"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1112,6 +1478,7 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "13 marca, 18:00 (3000)",
+"id_mecz": "87900",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1124,6 +1491,10 @@
 "hora": "17:15",
 "publico": 3500,
 "resto": "14 marca, 17:15 (3500)",
+"id_mecz": "87901",
+"linhas": [
+"Grzegorz Rasiak 13, 90, Sebastian Mila 26, Radim Sáblík 36, Adrian Sikora 43, Marcin Zając 88"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1136,6 +1507,10 @@
 "hora": "19:00",
 "publico": 12000,
 "resto": "12 marca, 19:00 ( 12 000 )",
+"id_mecz": "87902",
+"linhas": [
+"Marek Saganowski 5 (k), Jacek Magiera 77 - Aleksander Kwiek 82 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1148,6 +1523,7 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "13 marca, 18:00 (6000)",
+"id_mecz": "87903",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1160,6 +1536,7 @@
 "hora": "18:30",
 "publico": 4500,
 "resto": "24 marca, 18:30 (4500)",
+"id_mecz": "87905",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1172,6 +1549,10 @@
 "hora": "18:15",
 "publico": 10000,
 "resto": "13 marca, 18:15 ( 10 000 )",
+"id_mecz": "87906",
+"linhas": [
+"Maciej Żurawski 10, 62 - Milan Bosanac 17"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1184,6 +1565,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "20 marca, 18:00 (3500)",
+"id_mecz": "87816",
+"linhas": [
+"Artur Wyczałkowski 60 - Mauro Cantoro 45, Maciej Żurawski 51"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1196,6 +1581,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "20 marca, 18:00 (3500)",
+"id_mecz": "87908",
+"linhas": [
+"Tomasz Moskal 7, Jarosław Krzyżanowski 28, Marcin Jeziorny 42 - Krzysztof Bukalski 76"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1208,6 +1597,7 @@
 "hora": "19:00",
 "publico": 21000,
 "resto": "19 marca, 19:00 ( 21 000 )",
+"id_mecz": "87909",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1220,6 +1610,7 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "20 marca, 18:00 (3500)",
+"id_mecz": "87910",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1232,6 +1623,10 @@
 "hora": "16:00",
 "publico": 7500,
 "resto": "21 marca, 16:00 (7500)",
+"id_mecz": "87911",
+"linhas": [
+"Piotr Włodarczyk 5, Marek Saganowski 57, 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1244,6 +1639,10 @@
 "hora": "18:15",
 "publico": 4500,
 "resto": "20 marca, 18:15 (4500)",
+"id_mecz": "87912",
+"linhas": [
+"Tomasz Wieszczycki 19, Adrian Sikora 48"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1256,6 +1655,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "20 marca, 18:00 (3500)",
+"id_mecz": "87913",
+"linhas": [
+"Paweł Brożek 9, Admir Adžem 66"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1268,6 +1671,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "27 marca, 18:00 (2000)",
+"id_mecz": "87914",
+"linhas": [
+"Grzegorz Kaliciak 5, Aidas Preikšaitis 29 - Paweł Brożek 25"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1280,6 +1687,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "27 marca, 18:00 (4500)",
+"id_mecz": "87915",
+"linhas": [
+"Marek Kubisz 82"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1292,6 +1703,10 @@
 "hora": "15:00",
 "publico": 2500,
 "resto": "28 marca, 15:00 (2500)",
+"id_mecz": "87916",
+"linhas": [
+"Tomasz Moskała 35, Marcin Zając 45, Grzegorz Rasiak 62, Bartosz Ślusarski 77"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1304,6 +1719,10 @@
 "hora": "20:00",
 "publico": 14000,
 "resto": "26 marca, 20:00 ( 14 000 )",
+"id_mecz": "87917",
+"linhas": [
+"Marek Saganowski 11, 20, 34, Piotr Włodarczyk 15, Łukasz Surma 22, Paweł Kieszek 81 (s), Wojciech Szymanek 85 (s) - Krzysztof Bąk 90, Igor Gołaszewski 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1316,6 +1735,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "27 marca, 18:00 (4500)",
+"id_mecz": "87918",
+"linhas": [
+"Dariusz Romuzga 23, Ireneusz Jeleń 42, Vahan Gevorgyan 59, 76 - Andrzej Kobylański 27 (s), Zbigniew Zakrzewski 45, Rafał Lasocki 87, Michał Goliński 89"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1328,6 +1751,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "27 marca, 18:00 (2000)",
+"id_mecz": "87919",
+"linhas": [
+"Marcin Burkhardt 33, Marek Zieńczuk 58, Zbigniew Grzybowski 79"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1340,6 +1767,10 @@
 "hora": "18:15",
 "publico": 5000,
 "resto": "27 marca, 18:15 (5000)",
+"id_mecz": "87920",
+"linhas": [
+"Damian Gorawski 7, Nikola Mijailović 24, Maciej Żurawski 63, 86"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1352,6 +1783,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "3 kwietnia, 19:00 (3000)",
+"id_mecz": "87921",
+"linhas": [
+"Jarosław Popiela 84 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1364,6 +1799,10 @@
 "hora": "17:30",
 "publico": 10000,
 "resto": "4 kwietnia, 17:30 ( 10 000 )",
+"id_mecz": "87922",
+"linhas": [
+"Tomasz Frankowski 88, Tomasz Kłos 90 - Marek Zieńczuk 78"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1376,6 +1815,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "3 kwietnia, 19:00 (4000)",
+"id_mecz": "87923",
+"linhas": [
+"Dariusz Gęsior 78 (s) - Ireneusz Jeleń 45, 86"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1388,6 +1831,10 @@
 "hora": "18:30",
 "publico": 29000,
 "resto": "3 kwietnia, 18:30 ( 29 000 )",
+"id_mecz": "87924",
+"linhas": [
+"Piotr Włodarczyk 54"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1400,6 +1847,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "3 kwietnia, 19:00 (4000)",
+"id_mecz": "87925",
+"linhas": [
+"Paweł Sobczak 23, 51, Dariusz Dźwigała 82 (k) - Sebastian Mila 33"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1412,6 +1863,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "3 kwietnia, 19:00 (7000)",
+"id_mecz": "87926",
+"linhas": [
+"Janusz Wolański 11, Sebastian Szałachowski 87 - Rafał Pawlak 50"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1424,6 +1879,11 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "3 kwietnia, 19:00 (3500)",
+"id_mecz": "87927",
+"linhas": [
+"Mariusz Nosal 26",
+"czerwona kartka dla Wojciecha Górskiego została anulowana jako pokazana niesłusznie, w związku z czym zawodnik nie odbywał kary"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1436,6 +1896,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "10 kwietnia, 17:00 (4500)",
+"id_mecz": "87839",
+"linhas": [
+"Dariusz Dźwigała 44 (k) - Łukasz Masłowski 86"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1448,6 +1912,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "10 kwietnia, 17:00 (1500)",
+"id_mecz": "87928",
+"linhas": [
+"Branko Rašić 54, 60, Artur Wyczałkowski 86 - Marek Kubisz 21"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1460,6 +1928,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "10 kwietnia, 17:00 (2500)",
+"id_mecz": "87929",
+"linhas": [
+"Paweł Brożek 36 - Janusz Wolański 14"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1472,6 +1944,10 @@
 "hora": "18:15",
 "publico": 5300,
 "resto": "10 kwietnia, 18:15 (5300)",
+"id_mecz": "87931",
+"linhas": [
+"Bartosz Ślusarski 67, Radek Mynář 86 - Rafał Lasocki 2, Piotr Reiss 24, Mariusz Liberda 60 (s), Paweł Kaczorowski 69"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1484,6 +1960,10 @@
 "hora": "19:00",
 "publico": 9000,
 "resto": "8 kwietnia, 19:00 (9000)",
+"id_mecz": "87932",
+"linhas": [
+"Marek Saganowski 11, Piotr Włodarczyk 82, Łukasz Surma 88"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1496,6 +1976,10 @@
 "hora": "17:00",
 "publico": 7500,
 "resto": "10 kwietnia, 17:00 (7500)",
+"id_mecz": "87933",
+"linhas": [
+"Ireneusz Jeleń 10, 18, Dariusz Gęsior 37, 39 - Kalu Uche 6, Mirosław Szymkowiak 41, Maciej Żurawski 76, Tomasz Frankowski 88"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1508,6 +1992,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "10 kwietnia, 17:00 (2500)",
+"id_mecz": "87934",
+"linhas": [
+"Remigiusz Sobociński 24, Paweł Kryszałowicz 37"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1520,6 +2008,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "17 kwietnia, 19:00 (2000)",
+"id_mecz": "87935",
+"linhas": [
+"Arkadiusz Bąk 43, Jacek Dembiński 61 - Sergiusz Wiechowski 16, Artur Wyczałkowski 84"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1532,6 +2024,10 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "17 kwietnia, 19:00 (2500)",
+"id_mecz": "87936",
+"linhas": [
+"Vladimir Sladojević 68 (k) - Ireneusz Jeleń 45"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1544,6 +2040,10 @@
 "hora": "18:30",
 "publico": 10000,
 "resto": "17 kwietnia, 18:30 ( 10 000 )",
+"id_mecz": "87937",
+"linhas": [
+"Tomasz Frankowski 45"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1556,6 +2056,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "16 kwietnia, 19:00 (4000)",
+"id_mecz": "87938",
+"linhas": [
+"Tomasz Moskała 15, Miroslav Drobňák 37, Radim Sáblík 52"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1568,6 +2072,10 @@
 "hora": "17:15",
 "publico": 17000,
 "resto": "18 kwietnia, 17:15 ( 17 000 )",
+"id_mecz": "87939",
+"linhas": [
+"Zbigniew Zakrzewski 40 - Bartosz Ława 42"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1580,6 +2088,10 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "17 kwietnia, 19:00 (3500)",
+"id_mecz": "87940",
+"linhas": [
+"Łukasz Jarosiewicz 8"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1592,6 +2104,10 @@
 "hora": "19:00",
 "publico": 6500,
 "resto": "17 kwietnia, 19:00 (6500)",
+"id_mecz": "87941",
+"linhas": [
+"Marek Sokołowski 47"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1604,6 +2120,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "24 kwietnia, 19:00 (2000)",
+"id_mecz": "87942",
+"linhas": [
+"Mariusz Zganiacz 66"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1616,6 +2136,11 @@
 "hora": "19:00",
 "publico": 2200,
 "resto": "24 kwietnia, 19:00 (2200)",
+"id_mecz": "87943",
+"linhas": [
+"Jan Woś 84",
+"W 89. minucie Paweł Sobczak (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1628,6 +2153,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "24 kwietnia, 19:00 (2000)",
+"id_mecz": "87944",
+"linhas": [
+"Przemysław Pluta 89 (k) - Michał Goliński 5, Piotr Reiss 8"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1640,6 +2169,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "24 kwietnia, 19:00 (4000)",
+"id_mecz": "87945",
+"linhas": [
+"Adam Cichon 70, Juliano 80"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1652,6 +2185,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "23 kwietnia, 20:00 (5000)",
+"id_mecz": "87946",
+"linhas": [
+"Miroslav Drobňák 8 - Tomasz Frankowski 3, 69, 73, Marcin Zając 31 (s), Kalu Uche 80, Maciej Żurawski 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1664,6 +2201,11 @@
 "hora": "17:15",
 "publico": 11000,
 "resto": "25 kwietnia, 17:15 ( 11 000 )",
+"id_mecz": "87947",
+"linhas": [
+"Tomasz Sokołowski I 12, Marek Saganowski 72",
+"W 25. minucie Marek Saganowski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1676,6 +2218,10 @@
 "hora": "18:15",
 "publico": 4000,
 "resto": "24 kwietnia, 18:15 (4000)",
+"id_mecz": "87948",
+"linhas": [
+"Dariusz Romuzga 28, Vahan Gevorgyan 55, Ireneusz Jeleń 59 - Arkadiusz Bąk 83"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1688,6 +2234,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "3 maja, 19:00 (5000)",
+"id_mecz": "87949",
+"linhas": [
+"Ireneusz Jeleń 51, 76"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1700,6 +2250,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "3 maja, 19:00 (5000)",
+"id_mecz": "87950",
+"linhas": [
+"Marek Saganowski 62"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1712,6 +2266,10 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "3 maja, 19:00 (3500)",
+"id_mecz": "87951",
+"linhas": [
+"João Paulo 61, Filipe 66 - Adrian Sikora 79, Marcin Zając 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1724,6 +2282,10 @@
 "hora": "19:15",
 "publico": 10000,
 "resto": "2 maja, 19:15 ( 10 000 )",
+"id_mecz": "87952",
+"linhas": [
+"Kalu Uche 47, Marcin Baszczyński 67, Piotr Brożek 90 - Lélo 81"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1736,6 +2298,7 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "3 maja, 19:00 (2500)",
+"id_mecz": "87953",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1748,6 +2311,11 @@
 "hora": "19:00",
 "publico": 9000,
 "resto": "3 maja, 19:00 (9000)",
+"id_mecz": "87954",
+"linhas": [
+"Zbigniew Zakrzewski 15, Piotr Reiss 90",
+"W 69. minucie Krzysztof Bizacki (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1760,6 +2328,10 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "3 maja, 19:00 (2500)",
+"id_mecz": "87955",
+"linhas": [
+"Paweł Sobczak 19, Bartosz Tarachulski 24, Paweł Głowacki 89"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1772,6 +2344,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "8 maja, 19:00 (3000)",
+"id_mecz": "87956",
+"linhas": [
+"Łukasz Mierzejewski 32, Branko Rašić 57 - Dariusz Dźwigała 23"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1784,6 +2360,11 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "8 maja, 19:00 (6000)",
+"id_mecz": "87957",
+"linhas": [
+"Mirosław Budka 37 (k) - Łukasz Madej 13, 74",
+"żółtą kartką został także ukarany Krzysztof Kotorowski - rezerwowy bramkarz drużyny gości"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1796,6 +2377,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "8 maja, 19:00 (2000)",
+"id_mecz": "87958",
+"linhas": [
+"Grzegorz Pater 60"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1808,6 +2393,10 @@
 "hora": "17:15",
 "publico": 5000,
 "resto": "9 maja, 17:15 (5000)",
+"id_mecz": "87959",
+"linhas": [
+"Damian Gorawski 5, Mauro Cantoro 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1820,6 +2409,10 @@
 "hora": "19:00",
 "publico": 5500,
 "resto": "8 maja, 19:00 (5500)",
+"id_mecz": "87960",
+"linhas": [
+"Adam Cichon 81 - Michał Chałbiński 20, Paweł Buśkiewicz 69"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1832,6 +2425,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "7 maja, 20:00 (3000)",
+"id_mecz": "87961",
+"linhas": [
+"Bartosz Ślusarski 34 - Marek Zieńczuk 75"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1844,6 +2441,11 @@
 "hora": "20:15",
 "publico": 11000,
 "resto": "8 maja, 20:15 ( 11 000 )",
+"id_mecz": "87962",
+"linhas": [
+"Jacek Magiera 47, Piotr Włodarczyk 77",
+"W 88. minucie Marek Saganowski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1856,6 +2458,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "14 maja, 20:00 ( 10 000 )",
+"id_mecz": "87963",
+"linhas": [
+"Piotr Włodarczyk 27, 73, 89 (k) - Branko Rašić 28"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1868,6 +2474,10 @@
 "hora": "18:30",
 "publico": 4000,
 "resto": "15 maja, 18:30 (4000)",
+"id_mecz": "87964",
+"linhas": [
+"Adrian Sikora 22"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1880,6 +2490,10 @@
 "hora": "19:00",
 "publico": 1400,
 "resto": "15 maja, 19:00 (1400)",
+"id_mecz": "87965",
+"linhas": [
+"Dawid Kucharski 2, Marek Zieńczuk 44, 47, 54, Jacek Dembiński 52, Arkadiusz Bąk 84"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1892,6 +2506,10 @@
 "hora": "19:00",
 "publico": 3600,
 "resto": "15 maja, 19:00 (3600)",
+"id_mecz": "87966",
+"linhas": [
+"João Paulo 90 - Dawid Plizga 69"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1904,6 +2522,10 @@
 "hora": "19:45",
 "publico": 10000,
 "resto": "16 maja, 19:45 ( 10 000 )",
+"id_mecz": "87967",
+"linhas": [
+"Tomasz Frankowski 74, 77 - Marek Kubisz 87"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1916,6 +2538,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "15 maja, 19:00 (3000)",
+"id_mecz": "87968",
+"linhas": [
+"Daniel Dubicki 53, Łukasz Nawotczyński 74"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1928,6 +2554,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "14 maja, 20:00 (8000)",
+"id_mecz": "87969",
+"linhas": [
+"Antoni Łukasiewicz 90 (s)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1940,6 +2570,10 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "22 maja, 19:00 (2500)",
+"id_mecz": "87970",
+"linhas": [
+"Karol Bilski 44"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1952,6 +2586,12 @@
 "hora": "19:00",
 "publico": 3500,
 "resto": "22 maja, 19:00 (3500)",
+"id_mecz": "87971",
+"linhas": [
+"Grzegorz Pater 7",
+"W 7. minucie Grzegorz Pater (Górnik Polkowice) nie wykorzystał rzutu karnego.",
+"W 29. minucie Dariusz Dźwigała (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1964,6 +2604,10 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "21 maja, 20:00 (7000)",
+"id_mecz": "87972",
+"linhas": [
+"Maciej Stolarczyk 44"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1976,6 +2620,11 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "22 maja, 19:00 (3000)",
+"id_mecz": "87973",
+"linhas": [
+"Wojciech Grzyb 83 (k) - Michał Chałbiński 53, 90",
+"W 78. minucie Mariusz Nosal (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -1988,6 +2637,7 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "22 maja, 19:00 (2500)",
+"id_mecz": "87974",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2000,6 +2650,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "23 maja, 15:00 (3000)",
+"id_mecz": "87975",
+"linhas": [
+"Radosław Becalik 27, Łukasz Masłowski 78 - Klaudiusz Ząbecki 20"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2012,6 +2666,10 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "22 maja, 20:00 (4000)",
+"id_mecz": "87976",
+"linhas": [
+"Sebastian Mila 29, 39 - Piotr Włodarczyk 11, Marek Saganowski 78"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2024,6 +2682,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "8 czerwca, 19:00 (4000)",
+"id_mecz": "87977",
+"linhas": [
+"Adrian Sikora 34, 44, Sebastian Mila 52 - Karol Bilski 89"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2036,6 +2698,10 @@
 "hora": "19:00",
 "publico": 5500,
 "resto": "8 czerwca, 19:00 (5500)",
+"id_mecz": "87978",
+"linhas": [
+"Tomasz Sokołowski I 10, 49, Marek Saganowski 21 (k), 69, 88, Artur Boruc 65 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2048,6 +2714,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "8 czerwca, 19:00 (4000)",
+"id_mecz": "87979",
+"linhas": [
+"Grzegorz Fonfara 70 (s) - Dawid Plizga 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2060,6 +2730,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "8 czerwca, 19:00 (2000)",
+"id_mecz": "87980",
+"linhas": [
+"Jacek Dembiński 27, Remigiusz Sobociński 47 - Marek Kubisz 84"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2072,6 +2746,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "8 czerwca, 19:00 (2000)",
+"id_mecz": "87981",
+"linhas": [
+"Mirosław Budka 58 (k)"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2084,6 +2762,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "8 czerwca, 19:00 ( 10 000 )",
+"id_mecz": "87982",
+"linhas": [
+"Tomasz Frankowski 6, 44, Kalu Uche 16, Maciej Żurawski 70 - Igor Gołaszewski 39"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2096,6 +2778,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "8 czerwca, 19:00 (4000)",
+"id_mecz": "87983",
+"linhas": [
+"Zbigniew Wójcik 77, Błażej Telichowski 85"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2108,6 +2794,7 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "11 czerwca, 19:00 (3000)",
+"id_mecz": "87984",
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2120,6 +2807,11 @@
 "hora": "19:00",
 "publico": 25000,
 "resto": "11 czerwca, 19:00 ( 25 000 )",
+"id_mecz": "87985",
+"linhas": [
+"Bartosz Bosacki 22, Michał Goliński 81 - Mirosław Szymkowiak 59, Tomasz Frankowski 76",
+"Decyzją PZPN (na wniosek Lecha i za zgodą Wisły) mecz był równocześnie spotkaniem o... Superpuchar Polski. W przypadku remisu o zdobyciu trofeum zadecydowały rzuty karne / karne: 4-1"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2132,6 +2824,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "11 czerwca, 19:00 (5000)",
+"id_mecz": "87986",
+"linhas": [
+"Krzysztof Bąk 73, Piotr Plewnia 77"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2144,6 +2840,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "11 czerwca, 19:00 (6000)",
+"id_mecz": "87987",
+"linhas": [
+"Mirosław Budka 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2156,6 +2856,11 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "30 maja, 19:00 (2000)",
+"id_mecz": "87988",
+"linhas": [
+"Roman Madej 76 - Ireneusz Jeleń 17, 83",
+"przełożony ze względu na start Odry w Pucharze Intertoto"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2168,6 +2873,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "11 czerwca, 19:00 (4000)",
+"id_mecz": "87989",
+"linhas": [
+"Krzysztof Gajtkowski 30, 85 - Piotr Włodarczyk 7, Marek Saganowski 24, Jacek Magiera 54, Tomasz Jarzębowski 90"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 },
@@ -2180,6 +2889,11 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "11 czerwca, 19:00 (3000)",
+"id_mecz": "87990",
+"linhas": [
+"Robert Górski 73",
+"mecz przerwany w 84. minucie przy stanie 0-1 z powodu wtargnięcia kibiców gospodarzy na murawę"
+],
 "pagina": "I liga 2003/2004",
 "url": "http://www.90minut.pl/liga/0/liga632.html"
 }

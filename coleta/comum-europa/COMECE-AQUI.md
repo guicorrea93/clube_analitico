@@ -4,7 +4,7 @@ Para o agente de coleta Europa (agente 3) que for continuar este trabalho. Leia 
 `docs/agentes-internacionais-COMECE-AQUI.md`, que traz o formato do pacote, as pastas de cada agente e as regras de
 identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 22/11/2026.
+Última atualização: 25/12/2026.
 
 **Documentação completa:** `coleta/comum-europa/documentacao/`. Tem o índice (`README.md`) e uma ficha por liga, com:
 - tudo o que o pacote tem;
@@ -799,6 +799,14 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    mudanças comuns da seção 4b. Fontes novas da etapa 2: transfermarkt (swe-1, cro-1, ger-1), hnl.hr e HNS (cro-1),
    jornais do letempsarchives.ch (fra-1, sui-1) e Wikipédias sueca, croata, dinamarquesa, francesa e holandesa.
 
+   **Ajustes de 25/12/2026 (ordem do Guilherme e recado da revisão):** campeonato novo parado; só ajustes e consertos da
+   revisão, com prova e fechando com a fonte de referência; o que muda campeão, vice ou títulos volta ao Guilherme
+   antes. **Congeladas, sem commit:** urs-1, rus-1, ukr-1, blr-1, kaz-1, geo-1, arm-1, aze-1, mda-1 (esperam a 1ª
+   revisão). Liga sem a 1ª revisão só vai para ela depois dos ajustes. Regra D-228: jogo com intervalo de datas na
+   página fica sem data, com a nota "data entre ... (a página dá só o intervalo)". O que foi feito, as decisões novas
+   (PE-58 a PE-64) e as ligas prontas para a 1ª revisão estão na seção 3b de `docs/coleta/pendencias-europa.md`; o
+   recado, no fim de `docs/coleta/pedidos-europa.md`.
+
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia
      antiga;
@@ -1159,6 +1167,17 @@ antigas, o ogol pode trazer a hora local sem converter (Portugal 1935-1954, Fran
 - **Temporada com fases:** a classificação é a tabela publicada da última fase (D-74); conferir se os grupos finais somam
   os pontos, dividem ao meio ou levam só os jogos entre os clubes do grupo.
 - **Datas:** `testar_carga.py` trava data impossível ou fora da temporada (RC5-046).
+
+**Armadilhas de 25/12/2026:**
+- **D-228 e o dia da rodada:** o ogol põe, em muitas temporadas antigas, todos os jogos de uma rodada no mesmo dia.
+  Quando a RSSSF dá o intervalo, esse dia não é dia exato: confira se o ogol dá dias diferentes dentro do intervalo
+  antes de usar a data dele.
+- **Hora desconhecida e o dia:** nas temporadas em que o ogol dá a hora desconhecida, a data dele pode estar 1 dia antes
+  em toda a temporada (mkd-1, ltu-1). Compare com a RSSSF.
+- **Kreuztabelle da Wikipédia em alemão:** quando a matriz inglesa é cópia de outra temporada (irl-1 1950/51), a
+  Kreuztabelle alemã pode ter os placares certos; só vale se somar as tabelas finais.
+- **Módulos de mesmo nome:** duas ligas com um módulo próprio de mesmo nome (artilheiros_fontes.py no and-1 e no fin-1)
+  quebravam o `documentar.py`; ele agora limpa todo módulo carregado da pasta de uma liga.
 
 ## 7. Decisões do Guilherme já tomadas
 

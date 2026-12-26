@@ -170,15 +170,17 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 ### 2005/06
 
 - 197 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
+- jogos com a hora desconhecida do ogol casados com a RSSSF: 181 com o dia seguinte na RSSSF, 4 com o mesmo dia, 1 com outro dia: a data fica a da RSSSF, o dia seguinte, nos 181
 - Bregalnica Štip x Cementarnica 55 (2006-03-21): fica 2-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-0, que fecha pior com as tabelas
-- 182 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Vëllazërimi 77 x Vardar, ogol 2005-08-05, RSSSF 2005-08-07)
+- 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Vëllazërimi 77 x Vardar, ogol 2005-08-05, RSSSF 2005-08-07)
 - Belasica x Renova: o ogol não tem o jogo; entra 0-2 pela matriz da Wikipédia, sem data
 - placar diferente na matriz da Wikipédia — Bashkimi (1947) x Cementarnica 55: ogol 2-1, 3-2; Wikipédia 3-2, 2-0
 
 ### 2006/07
 
 - 192 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
-- 177 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Pelister x Makedonija G.P., ogol 2006-08-05, RSSSF 2006-08-06)
+- jogos com a hora desconhecida do ogol casados com a RSSSF: 167 com o dia seguinte na RSSSF, 0 com o mesmo dia, 10 com outro dia: a data fica a da RSSSF, o dia seguinte, nos 167
+- 10 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rabotnički x Pelister, ogol 2006-08-19, RSSSF 2006-08-18)
 - placar diferente na matriz da Wikipédia — Bregalnica Štip x Pelister: ogol 0-0, 0-4; Wikipédia 0-4, 0-1
 - placar diferente na matriz da Wikipédia — Napredok x Vardar: ogol 1-3; Wikipédia 1-3, 5-3
 - placar diferente na matriz da Wikipédia — Pelister x Sileks: ogol 2-0; Wikipédia 1-0
@@ -198,6 +200,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 - o Bashkimi (1947) foi dissolvido antes do início (RSSSF, fyrom09.html: "Baškimi (Kumanovo) were dissolved"): a liga teve 11 clubes, em três turnos (30 jogos cada)
 - Milano Kumanovë: o ogol põe o Milano de Kumanovo na página do FK Kumanovo (código 9797), que não jogou a 1ª divisão nessas temporadas; a Wikipédia (KF Milano Kumanovë) e a RSSSF ("Milano (Kumanovo)") dão o Milano
 - 9 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
+- jogos com a hora desconhecida do ogol casados com a RSSSF: 0 com o dia seguinte na RSSSF, 8 com o mesmo dia, 0 com outro dia: a data do ogol fica (a RSSSF não confirma o dia seguinte em 95% deles)
 - 18 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Milano Kumanovë x Metalurg Skopje, ogol 2008-08-03, RSSSF 2008-08-06)
 - placar diferente na matriz da Wikipédia — Milano Kumanovë x Pelister: ogol 3-1, 4-1; Wikipédia 3-0, 4-1
 

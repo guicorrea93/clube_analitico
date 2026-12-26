@@ -10,8 +10,16 @@ Fontes (cada uma numa pasta de data/coleta/irl-1/):
          Division", "2003 League of Ireland Premier Division"), com os modelos de tabela, e o artigo da liga.
   espn   ESPN ("irl.1"): jogos com gols e cartões, de 2010 a 2025 (a API só responde um dia por vez).
   fd     football-data (/new/IRL.csv): placar e hora de 2012 a 2026.
+  wikide Wikipédia em alemão: os artigos de 1944/45, 1945/46, 1948/49, 1949/50 e 1950/51 ("League of Ireland
+         1950/51"), com a matriz de resultados ("Kreuztabelle"): a de 1950/51 falta no artigo em inglês (a dele é cópia da de
+         1949/50; PE-23), e as outras corrigem placares da matriz em inglês (CORRIGE_MATRIZ); em
+         data/coleta/irl-1/wikipedia-de/.
+  footdk foot.dk: a tabela final de 1950/51 (Irstilling.asp?SeasonID=30, a fonte que o artigo em inglês cita), em
+         data/coleta/irl-1/footdk/. O foot.dk não tem os jogos da Irlanda (só a tabela final, o artilheiro e as páginas
+         dos clubes, também só com as tabelas); a tabela e o artilheiro são iguais aos da Wikipédia e da RSSSF
+         (conferido em 25/12/2026).
 
-Uso: python coleta/irl-1/baixar.py ogol rsssf wiki espn fd
+Uso: python coleta/irl-1/baixar.py ogol rsssf wiki espn fd wikide footdk
 """
 from __future__ import annotations
 
@@ -41,9 +49,9 @@ def rsssf() -> None:
         print(f"rsssf {url.rsplit('/', 1)[1]}: {len(d or b'')} bytes", flush=True)
 
 
-def wikitextos(titulos: list[str], espera: float = 4.0) -> dict[str, str | None]:
+def wikitextos(titulos: list[str], espera: float = 4.0, lingua: str = "en") -> dict[str, str | None]:
     """Wikitexto de vários artigos numa chamada só da API (até 20 por vez: menos pedidos, menos HTTP 429), seguindo os
-    redirecionamentos: {título pedido: texto ou None}."""
+    redirecionamentos: {título pedido: texto ou None}. `lingua`: a Wikipédia ("en"; "de" na wikide)."""
     import time
     import urllib.error
     import urllib.parse
@@ -56,7 +64,7 @@ def wikitextos(titulos: list[str], espera: float = 4.0) -> dict[str, str | None]
                                     "titles": "|".join(grupo), "redirects": 1, "format": "json", "formatversion": 2})
         for tentativa in range(10):   # 429: espera de 60 a 120 s e tenta de novo
             try:
-                req = urllib.request.Request(f"https://en.wikipedia.org/w/api.php?{q}", headers=ua)
+                req = urllib.request.Request(f"https://{lingua}.wikipedia.org/w/api.php?{q}", headers=ua)
                 with urllib.request.urlopen(req, timeout=60) as r:
                     js = json.loads(r.read())["query"]
                 break
@@ -149,6 +157,26 @@ def espn(desde: str | None = None) -> None:
         js = dias("irl.1", sorted(lista), CACHE / "espn-europa")
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"espn {a}: {len(js)} jogos, {sum(1 for j in js if j['lances'])} com lances", flush=True)
+
+
+def wikide() -> None:
+    """A matriz de 1950/51 na Wikipédia em alemão (PE-23: MATRIZ_DE no importar.py) e as de 1944/45, 1945/46, 1948/49 e
+    1949/50 (os placares que corrigem a matriz do artigo em inglês: CORRIGE_MATRIZ)."""
+    pasta = DADOS / "wikipedia-de"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for titulo in (f"League of Ireland {t}" for t in ("1944/45", "1945/46", "1948/49", "1949/50", "1950/51")):
+        arq = pasta / f"{titulo.replace('/', '-')}.wiki"
+        if arq.exists():
+            continue
+        txt = wikitextos([titulo], lingua="de").get(titulo)
+        if txt:
+            arq.write_text(txt, encoding="utf-8")
+        print(f"wiki (de) {titulo}: {len(txt or '')}", flush=True)
+
+
+def footdk() -> None:
+    d = pegar("https://foot.dk/Irstilling.asp?SeasonID=30", DADOS / "footdk" / "Irstilling_30.html", espera=3.0)
+    print(f"foot.dk Irstilling 1950/51: {len(d or b'')} bytes", flush=True)
 
 
 def fd() -> None:

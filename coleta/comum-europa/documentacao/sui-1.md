@@ -232,6 +232,7 @@ Registradas em `coleta/sui-1/importar.py`; cada uma também aparece no relatóri
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **Rodadas até 1932/33** (só a data).
 - **O grupo de acesso e rebaixamento de 1987/88 a 2002/03** (com clubes da 2ª divisão; fora do escopo).
+- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 ("[May 17-18]", 7 jogos), que vem do ogol: os 7 ficam com o dia exato dele (17 ou 18/05), todos dentro do intervalo. Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com "data entre ...".
 
 ## 9. Pendências
 
@@ -243,6 +244,7 @@ Registradas em `coleta/sui-1/importar.py`; cada uma também aparece no relatóri
 - Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.
 - Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).
 - A hora é a local de Zurique (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde 1970/71; até 1969/70 o ogol já dá a hora local e ela fica como vem. De 1933/34 a 1967/68 só um terço dos jogos tem hora, porque o ogol põe 00:00, 23:00 ou 01:00 (a marca de hora desconhecida) nos outros.
+- Intervalo de datas (D-228): na 1ª divisão, a RSSSF dá só o intervalo numa rodada, a 24ª de 1968/69 ("[May 17-18]"); os 7 jogos vêm do ogol, com o dia exato, todos dentro do intervalo. Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

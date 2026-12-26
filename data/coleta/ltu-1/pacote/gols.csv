@@ -1,6 +1,1805 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-95-0133,Inkaras Kaunas,Maciulevicius,31,,normal,RSSSF
 1994-95-0133,Inkaras Kaunas,Maciulevicius,55,,normal,RSSSF
+2004-0001,Atlantas,Kestutis Deveika,55,,normal,RSSSF
+2004-0002,Ekranas,Mindaugas Gardzijauskas,10,,normal,RSSSF
+2004-0002,Ekranas,Vitalijus Kavaliauskas,65,,normal,RSSSF
+2004-0002,Ekranas,Povilas Lukšys,69,,normal,RSSSF
+2004-0003,Vėtra,Šarunas Litvinas,87,,normal,RSSSF
+2004-0003,Sūduva,Tomas Radzinevicius,90,,normal,RSSSF
+2004-0004,FBK Kaunas,Tadas Papeckys,80,,normal,RSSSF
+2004-0004,FBK Kaunas,Ričardas Beniušis,90,,normal,RSSSF
+2004-0004,Šilutė,Oleg Mozgovoy,8,,normal,RSSSF
+2004-0005,Atlantas,Martynas Karalius,45,,normal,RSSSF
+2004-0005,Atlantas,Martynas Karalius,81,,normal,RSSSF
+2004-0006,Ekranas,Mantas Savėnas,39,,normal,RSSSF
+2004-0006,Ekranas,Povilas Lukšys,72,,normal,RSSSF
+2004-0006,Ekranas,Vitalijus Kavaliauskas,81,,normal,RSSSF
+2004-0006,Ekranas,Vitalijus Kavaliauskas,88,,normal,RSSSF
+2004-0006,Ekranas,Mindaugas Gardzijauskas,90,,normal,RSSSF
+2004-0007,FBK Kaunas,Tomas Kančelskis,90,,normal,RSSSF
+2004-0008,Žalgiris,Algis Jankauskas,43,,normal,RSSSF
+2004-0009,Ekranas,Povilas Lukšys,25,,normal,RSSSF
+2004-0010,FBK Kaunas,Irmantas Zelmikas,7,,normal,RSSSF
+2004-0010,FBK Kaunas,Rimantas Žvingilas,36,,normal,RSSSF
+2004-0010,FBK Kaunas,Ričardas Beniušis,75,,normal,RSSSF
+2004-0012,FC Vilnius,Tomas Rimas,52,,normal,RSSSF
+2004-0012,FC Vilnius,Arturas Segzda,79,,normal,RSSSF
+2004-0012,FC Vilnius,Nerijus Astrauskas,86,,normal,RSSSF
+2004-0014,FC Vilnius,Mindaugas Panka,8,,normal,RSSSF
+2004-0014,FC Vilnius,Mindaugas Panka,29,,normal,RSSSF
+2004-0014,FC Vilnius,Nerijus Astrauskas,18,,normal,RSSSF
+2004-0014,FC Vilnius,Mindaugas Puodžiunas,59,,normal,RSSSF
+2004-0014,Sūduva,Tomas Radzinevicius,5,,normal,RSSSF
+2004-0015,Vėtra,Darvydas Šernas,49,,normal,RSSSF
+2004-0016,Žalgiris,Tadas Gražiunas,42,,normal,RSSSF
+2004-0016,Žalgiris,Virmantas Lemezis,61,,normal,RSSSF
+2004-0016,Žalgiris,Marijanas Choruzijus,78,,penalti,RSSSF
+2004-0016,Ekranas,Povilas Lukšys,90,,normal,RSSSF
+2004-0017,Ekranas,Mantas Savėnas,7,,normal,RSSSF
+2004-0017,Ekranas,Povilas Lukšys,60,,normal,RSSSF
+2004-0017,Vėtra,Awanayeri Douglas,10,,normal,RSSSF
+2004-0017,Vėtra,Valerijus Mizigurskis,80,,normal,RSSSF
+2004-0018,FBK Kaunas,Marius Bezykornovas,48,,penalti,RSSSF
+2004-0019,Atlantas,Mantas Šernius,16,,normal,RSSSF
+2004-0020,Šilutė,Nerijus Maciulis,88,,normal,RSSSF
+2004-0020,Sūduva,Gvidas Grigas,51,,normal,RSSSF
+2004-0021,Sūduva,Kristian Sagna,32,,normal,RSSSF
+2004-0021,Atlantas,Mantas Šernius,9,,normal,RSSSF
+2004-0022,Ekranas,Povilas Lukšys,51,,normal,RSSSF
+2004-0024,Vėtra,Nerijus Vasiliauskas,53,,normal,RSSSF
+2004-0024,FBK Kaunas,Darius Gvildys,43,,normal,RSSSF
+2004-0024,FBK Kaunas,Darius Sanajevas,89,,normal,RSSSF
+2004-0025,Atlantas,Vidas Alunderis,21,,normal,RSSSF
+2004-0025,Atlantas,Andrius Puotkalis,88,,normal,RSSSF
+2004-0026,Ekranas,Vitalijus Kavaliauskas,21,,normal,RSSSF
+2004-0026,Ekranas,Povilas Lukšys,72,,normal,RSSSF
+2004-0027,Vėtra,Nerijus Vasiliauskas,32,,normal,RSSSF
+2004-0027,Vėtra,Darvydas Šernas,70,,normal,RSSSF
+2004-0028,Sūduva,Viktar Afanasenko,90,,normal,RSSSF
+2004-0028,Žalgiris,Vidas Kaušpadas,16,,normal,RSSSF
+2004-0028,Žalgiris,Karolis Jasaitis,64,,normal,RSSSF
+2004-0028,Žalgiris,Karolis Jasaitis,77,,normal,RSSSF
+2004-0029,Ekranas,Mantas Savėnas,42,,normal,RSSSF
+2004-0029,Ekranas,Mantas Savėnas,61,,normal,RSSSF
+2004-0029,Ekranas,Vitalijus Kavaliauskas,56,,normal,RSSSF
+2004-0029,Ekranas,Povilas Lukšys,90,,normal,RSSSF
+2004-0029,FC Vilnius,Valerian Katsitadze,63,,normal,RSSSF
+2004-0030,Vėtra,Nerijus Sasnauskas,22,,normal,RSSSF
+2004-0031,Šilutė,Mantas Mirauskas,24,,normal,RSSSF
+2004-0031,Šilutė,Milan Pastva,88,,normal,RSSSF
+2004-0031,FBK Kaunas,Marius Bezykornovas,39,,normal,RSSSF
+2004-0031,FBK Kaunas,Martin Opic,45,,normal,RSSSF
+2004-0033,Vėtra,Nerijus Sasnauskas,62,,normal,RSSSF
+2004-0033,Atlantas,Kestutis Deveika,50,,normal,RSSSF
+2004-0034,FBK Kaunas,Ričardas Beniušis,23,,normal,RSSSF
+2004-0035,Sūduva,Tomas Radzinevicius,89,,normal,RSSSF
+2004-0035,Ekranas,Aurimas Kučys,70,,normal,RSSSF
+2004-0035,Ekranas,Arūnas Klimavičius,86,,normal,RSSSF
+2004-0036,Šilutė,Oleg Mozgovoy,83,,normal,RSSSF
+2004-0036,Žalgiris,Joksas,36,,normal,RSSSF
+2004-0036,Žalgiris,Karolis Jasaitis,38,,normal,RSSSF
+2004-0036,Žalgiris,Andrejus Tereskinas,47,,normal,RSSSF
+2004-0036,Žalgiris,Marijanas Choruzijus,68,,penalti,RSSSF
+2004-0037,Atlantas,Dainius Zernys,27,,penalti,RSSSF
+2004-0037,Atlantas,Martynas Karalius,69,,normal,RSSSF
+2004-0037,Ekranas,Povilas Lukšys,15,,normal,RSSSF
+2004-0038,Šilutė,Aleksandras Veseljevas,18,,normal,RSSSF
+2004-0038,Šilutė,Svajunas Cesnulis,21,,normal,RSSSF
+2004-0038,Šilutė,Svajunas Cesnulis,60,,normal,RSSSF
+2004-0038,Šilutė,Nerijus Maciulis,56,,normal,RSSSF
+2004-0039,Sūduva,Tomas Radzinevicius,56,,normal,RSSSF
+2004-0039,FBK Kaunas,Ričardas Beniušis,7,,normal,RSSSF
+2004-0039,FBK Kaunas,Andrius Gedgaudas,15,,normal,RSSSF
+2004-0041,FBK Kaunas,Rimantas Žvingilas,69,,normal,RSSSF
+2004-0042,Ekranas,Povilas Lukšys,17,,normal,RSSSF
+2004-0042,Ekranas,Povilas Lukšys,72,,normal,RSSSF
+2004-0042,Ekranas,Vitalijus Kavaliauskas,56,,normal,RSSSF
+2004-0042,Ekranas,Vitalijus Kavaliauskas,90,,normal,RSSSF
+2004-0043,Sūduva,Gvidas Grigas,3,,normal,RSSSF
+2004-0043,Sūduva,Audrius Tolis,27,,normal,RSSSF
+2004-0045,Šilutė,A.Rimkevicius,87,,normal,RSSSF
+2004-0046,FC Vilnius,Nerijus Astrauskas,57,,normal,RSSSF
+2004-0047,Sūduva,Giedrius Slavickas,4,,normal,RSSSF
+2004-0047,Sūduva,Gintas Širmelis,85,,normal,RSSSF
+2004-0047,Šilutė,Nerijus Maciulis,17,,normal,RSSSF
+2004-0047,Šilutė,Deividas Lunskis,43,,normal,RSSSF
+2004-0047,Šilutė,Artūras Rimkevičius,67,,normal,RSSSF
+2004-0047,Šilutė,Artūras Rimkevičius,88,,normal,RSSSF
+2004-0047,Šilutė,Svajunas Cesnulis,71,,normal,RSSSF
+2004-0047,Šilutė,Zigmantas Butkus,86,,normal,RSSSF
+2004-0048,Žalgiris,Virmantas Lemezis,15,,normal,RSSSF
+2004-0048,Žalgiris,Aliliujevas,79,,normal,RSSSF
+2004-0049,Atlantas,Donatas Navikas,15,,normal,RSSSF
+2004-0050,Sūduva,Vidas Adomaitis,66,,normal,RSSSF
+2004-0050,Ekranas,Arūnas Klimavičius,3,,normal,RSSSF
+2004-0050,Ekranas,Vitalijus Kavaliauskas,64,,normal,RSSSF
+2004-0051,Vėtra,Darvydas Šernas,2,,normal,RSSSF
+2004-0051,Vėtra,Vytautas Karvelis,27,,penalti,RSSSF
+2004-0052,Atlantas,Laurisas,64,,normal,RSSSF
+2004-0053,Žalgiris,Andrejus Maksimovicius,7,,normal,RSSSF
+2004-0053,Žalgiris,Vidas Kaušpadas,17,,normal,RSSSF
+2004-0053,Žalgiris,Vidas Kaušpadas,52,,normal,RSSSF
+2004-0053,Sūduva,Giedrius Slavickas,83,,normal,RSSSF
+2004-0054,Ekranas,Povilas Lukšys,17,,normal,RSSSF
+2004-0054,Ekranas,Povilas Lukšys,62,,normal,RSSSF
+2004-0054,Ekranas,Audrius Banevičius,29,,normal,RSSSF
+2004-0054,Ekranas,Deivydas Venckus,87,,normal,RSSSF
+2004-0055,Vėtra,Vytautas Karvelis,39,,normal,RSSSF
+2004-0055,Sūduva,Vidas Adomaitis,64,,normal,RSSSF
+2004-0056,FBK Kaunas,Rimantas Žvingilas,21,,normal,RSSSF
+2004-0056,FBK Kaunas,Rimantas Žvingilas,57,,normal,RSSSF
+2004-0056,FBK Kaunas,Rimantas Žvingilas,63,,normal,RSSSF
+2004-0056,FBK Kaunas,Oleg Mozgovoy,43,,contra,RSSSF
+2004-0057,Atlantas,Laurisas,7,,normal,RSSSF
+2004-0057,Atlantas,Vidas Alunderis,22,,normal,RSSSF
+2004-0057,Atlantas,Andrius Puotkalis,54,,normal,RSSSF
+2004-0058,Atlantas,Zydrunas Grudzinskas,23,,contra,RSSSF
+2004-0058,Atlantas,Donatas Navikas,77,,normal,RSSSF
+2004-0058,Vėtra,Kochanauskas,67,,normal,RSSSF
+2004-0059,FBK Kaunas,Andrius Gedgaudas,90,,normal,RSSSF
+2004-0060,Atlantas,Dainius Zernys,57,,penalti,RSSSF
+2004-0061,Žalgiris,Vileniskis,35,,normal,RSSSF
+2004-0061,Žalgiris,Mindaugas Cepas,45,,normal,RSSSF
+2004-0061,Žalgiris,Stesko,71,,contra,RSSSF
+2004-0062,FBK Kaunas,Rimantas Žvingilas,29,,normal,RSSSF
+2004-0062,Sūduva,Tomas Radzinevicius,20,,normal,RSSSF
+2004-0063,FC Vilnius,Minikovas,68,,normal,RSSSF
+2004-0063,Šilutė,Svajunas Cesnulis,38,,normal,RSSSF
+2004-0064,Atlantas,Darius Ramonas,83,,normal,RSSSF
+2004-0064,FBK Kaunas,Andrius Gedgaudas,17,,normal,RSSSF
+2004-0064,FBK Kaunas,Marius Bezykornovas,69,,normal,RSSSF
+2004-0065,FC Vilnius,Mindaugas Panka,5,,normal,RSSSF
+2004-0065,FC Vilnius,Arturas Jeršovas,58,,normal,RSSSF
+2004-0066,Šilutė,Sarunas,16,,normal,RSSSF
+2004-0067,Žalgiris,Mindaugas Cepas,48,,normal,RSSSF
+2004-0067,Ekranas,Mindaugas Gardzijauskas,19,,normal,RSSSF
+2004-0067,Ekranas,Mantas Savėnas,34,,normal,RSSSF
+2004-0067,Ekranas,Povilas Lukšys,69,,normal,RSSSF
+2004-0068,Vėtra,Šarunas Litvinas,80,,normal,RSSSF
+2004-0068,Šilutė,Kizys,81,,normal,RSSSF
+2004-0069,Ekranas,Arūnas Klimavičius,16,,normal,RSSSF
+2004-0069,Ekranas,Vitalijus Kavaliauskas,83,,normal,RSSSF
+2004-0070,FBK Kaunas,Tadas Papeckys,33,,normal,RSSSF
+2004-0070,FBK Kaunas,Andrius Velička,47,,normal,RSSSF
+2004-0070,FBK Kaunas,Andrius Velička,51,,normal,RSSSF
+2004-0071,Atlantas,Pilibaitis,2,,normal,RSSSF
+2004-0071,Atlantas,Pilibaitis,47,,normal,RSSSF
+2004-0071,Atlantas,Martynas Karalius,61,,normal,RSSSF
+2004-0071,Atlantas,Labukas,65,,normal,RSSSF
+2004-0072,Šilutė,Zigmantas Butkus,90,,normal,RSSSF
+2004-0072,Sūduva,Kristian Sagna,74,,normal,RSSSF
+2004-0073,FBK Kaunas,Ričardas Beniušis,58,,normal,RSSSF
+2004-0073,FBK Kaunas,Eimontas Poderis,81,,normal,RSSSF
+2004-0073,Šilutė,Zigmantas Butkus,51,,normal,RSSSF
+2004-0074,Atlantas,Vidas Alunderis,25,,normal,RSSSF
+2004-0074,Atlantas,Aivaras Laurišas,46,,normal,RSSSF
+2004-0074,Sūduva,Viktar Afanasenka,42,,normal,RSSSF
+2004-0075,FBK Kaunas,Andrius Velička,30,,normal,RSSSF
+2004-0075,FBK Kaunas,Ričardas Beniušis,83,,normal,RSSSF
+2004-0076,Šilutė,Rimkevicius,38,,normal,RSSSF
+2004-0076,Šilutė,Kizys,47,,normal,RSSSF
+2004-0076,Ekranas,Mindaugas Gardzijauskas,60,,normal,RSSSF
+2004-0077,Žalgiris,Vidas Kaušpadas,5,,normal,RSSSF
+2004-0077,FC Vilnius,Donatas Vencevicius,45,,penalti,RSSSF
+2004-0078,Atlantas,Laurisas,11,,normal,RSSSF
+2004-0078,Atlantas,Andrius Puotkalis,31,,normal,RSSSF
+2004-0078,Atlantas,Andrius Puotkalis,88,,normal,RSSSF
+2004-0078,Atlantas,Martynas Karalius,65,,normal,RSSSF
+2004-0078,Atlantas,Dainius Zernys,77,,penalti,RSSSF
+2004-0078,Šilutė,Smitas,19,,normal,RSSSF
+2004-0078,Šilutė,Kizys,24,,normal,RSSSF
+2004-0078,Šilutė,Paulauskas,74,,normal,RSSSF
+2004-0079,Ekranas,Mantas Savėnas,57,,normal,RSSSF
+2004-0079,Ekranas,Mantas Savėnas,70,,normal,RSSSF
+2004-0079,Ekranas,Mantas Savėnas,76,,penalti,RSSSF
+2004-0080,Vėtra,Kochanauskas,12,,normal,RSSSF
+2004-0080,Vėtra,Darvydas Šernas,28,,normal,RSSSF
+2004-0080,FC Vilnius,Mekokishvili,77,,normal,RSSSF
+2004-0081,Žalgiris,Vidas Kaušpadas,38,,normal,RSSSF
+2004-0081,Sūduva,Tomas Radzinevicius,51,,normal,RSSSF
+2004-0082,Atlantas,Ringys,21,,normal,RSSSF
+2004-0084,Sūduva,Kristian Sagna,66,,normal,RSSSF
+2004-0084,Sūduva,Vidas Adomaitis,90,,normal,RSSSF
+2004-0084,Vėtra,Awenayeri Douglas,13,,normal,RSSSF
+2004-0085,Ekranas,Aurimas Kučys,10,,normal,RSSSF
+2004-0085,Ekranas,Mantas Savėnas,32,,normal,RSSSF
+2004-0085,Ekranas,Mantas Savėnas,90,,normal,RSSSF
+2004-0085,Ekranas,Gediminas Paulauskas,89,,normal,RSSSF
+2004-0085,Sūduva,Kristian Sagna,3,,normal,RSSSF
+2004-0085,Sūduva,Kristian Sagna,22,,normal,RSSSF
+2004-0085,Sūduva,Davit Cigladze,16,,normal,RSSSF
+2004-0086,FBK Kaunas,Ivaskievicius,4,,normal,RSSSF
+2004-0086,FBK Kaunas,Andrius Gedgaudas,72,,normal,RSSSF
+2004-0087,Vėtra,Rolandas Vaineikis,40,,normal,RSSSF
+2004-0087,Vėtra,Nerijus Sasnauskas,60,,normal,RSSSF
+2004-0087,Vėtra,Kochanauskas,75,,normal,RSSSF
+2004-0087,Vėtra,Darvydas Šernas,80,,normal,RSSSF
+2004-0088,Šilutė,Rimkevicius,5,,normal,RSSSF
+2004-0088,Šilutė,Kizys,53,,normal,RSSSF
+2004-0088,Šilutė,Kizys,66,,normal,RSSSF
+2004-0088,Šilutė,Stankevicius,71,,normal,RSSSF
+2004-0089,FBK Kaunas,Andrius Velička,4,,normal,RSSSF
+2004-0089,Vėtra,Rolandas Vaineikis,42,,normal,RSSSF
+2004-0090,Žalgiris,Tomas Mikuckis,32,,normal,RSSSF
+2004-0090,Žalgiris,Vileniskis,57,,normal,RSSSF
+2004-0090,Šilutė,A.Rimkevicius,63,,normal,RSSSF
+2004-0091,Ekranas,Mindaugas Gardzijauskas,45,,normal,RSSSF
+2004-0092,Ekranas,Giedrius Tomkevičius,30,,normal,RSSSF
+2004-0092,Ekranas,Povilas Lukšys,45,,normal,RSSSF
+2004-0092,Ekranas,Kestutis Mikolaitis,90,,normal,RSSSF
+2004-0093,Sūduva,Saulius Butkus,29,,normal,RSSSF
+2004-0093,Sūduva,Giedrius Slavickas,72,,normal,RSSSF
+2004-0093,FBK Kaunas,Tadas Papeckys,33,,normal,RSSSF
+2004-0093,FBK Kaunas,Kęstutis Ivaškevičius,55,,normal,RSSSF
+2004-0093,FBK Kaunas,Andrius Velička,86,,normal,RSSSF
+2004-0094,Šilutė,Stankevicius,84,,normal,RSSSF
+2004-0094,FC Vilnius,Donatas Vencevicius,65,,penalti,RSSSF
+2004-0095,Žalgiris,Tadas Gražiunas,31,,normal,RSSSF
+2004-0095,Vėtra,Darvydas Šernas,8,,normal,RSSSF
+2004-0095,Vėtra,Saulius Kijanskas,68,,normal,RSSSF
+2004-0096,Ekranas,Mantas Savėnas,5,,normal,RSSSF
+2004-0096,Ekranas,Povilas Lukšys,54,,normal,RSSSF
+2004-0096,Ekranas,Makrytski,83,,normal,RSSSF
+2004-0096,Žalgiris,Vileniskis,86,,normal,RSSSF
+2004-0097,FBK Kaunas,Ivaskievicius,12,,normal,RSSSF
+2004-0097,FBK Kaunas,Ivaskievicius,30,,normal,RSSSF
+2004-0097,FBK Kaunas,Tadas Papeckys,17,,normal,RSSSF
+2004-0097,FBK Kaunas,Tadas Papeckys,24,,normal,RSSSF
+2004-0097,FBK Kaunas,Ričardas Beniušis,59,,normal,RSSSF
+2004-0097,Atlantas,Soblinskas,82,,normal,RSSSF
+2004-0098,Sūduva,Tomas Radzinevicius,47,,normal,RSSSF
+2004-0098,Sūduva,Kristian Sagna,83,,normal,RSSSF
+2004-0099,Vėtra,Gediminas Butrimavičius,80,,normal,RSSSF
+2004-0100,Vėtra,Preiksaitis,66,,normal,RSSSF
+2004-0100,Ekranas,Vitalijus Kavaliauskas,48,,normal,RSSSF
+2004-0100,Ekranas,Gediminas Paulauskas,51,,normal,RSSSF
+2004-0100,Ekranas,Povilas Lukšys,56,,normal,RSSSF
+2004-0101,Atlantas,Laurisas,28,,normal,RSSSF
+2004-0101,Atlantas,Andrius Puotkalis,43,,normal,RSSSF
+2004-0101,Atlantas,Veseljev,75,,normal,RSSSF
+2004-0101,FC Vilnius,Vytautas Lukša,53,,normal,RSSSF
+2004-0101,FC Vilnius,Ramūnas Radavičius,72,,normal,RSSSF
+2004-0102,Sūduva,Giedrius Klevinskas,15,,normal,RSSSF
+2004-0102,Sūduva,Saulius Butkus,36,,normal,RSSSF
+2004-0102,Sūduva,Andrius Urbšys,90,,normal,RSSSF
+2004-0102,Šilutė,Audrius Andriekus,62,,normal,RSSSF
+2004-0103,Ekranas,Makrytski,43,,normal,RSSSF
+2004-0103,Ekranas,Povilas Lukšys,50,,normal,RSSSF
+2004-0103,Ekranas,Mantas Savėnas,89,,normal,RSSSF
+2004-0104,Žalgiris,Vidas Kaušpadas,77,,normal,RSSSF
+2004-0104,FBK Kaunas,Ričardas Beniušis,21,,normal,RSSSF
+2004-0104,FBK Kaunas,Marius Bezykornovas,30,,normal,RSSSF
+2004-0104,FBK Kaunas,Marius Bezykornovas,90,,normal,RSSSF
+2004-0104,FBK Kaunas,Andrius Velička,57,,normal,RSSSF
+2004-0104,FBK Kaunas,Andrius Velička,89,,penalti,RSSSF
+2004-0105,Sūduva,Tomas Radzinevicius,4,,normal,RSSSF
+2004-0106,Ekranas,Povilas Lukšys,34,,normal,RSSSF
+2004-0107,FBK Kaunas,Andrius Gedgaudas,88,,normal,RSSSF
+2004-0108,FC Vilnius,Andzejus Sivinskis,72,,normal,RSSSF
+2004-0108,Žalgiris,Tadas Gražiunas,26,,normal,RSSSF
+2004-0108,Žalgiris,Vidas Kaušpadas,58,,normal,RSSSF
+2004-0109,FBK Kaunas,Andrius Velička,57,,normal,RSSSF
+2004-0109,FBK Kaunas,Andrius Velička,90,,penalti,RSSSF
+2004-0110,FC Vilnius,Vytautas Lukša,45,,normal,RSSSF
+2004-0110,Vėtra,Gediminas Butrimavičius,63,,normal,RSSSF
+2004-0110,Vėtra,Gediminas Butrimavičius,90,,normal,RSSSF
+2004-0110,Vėtra,Darvydas Šernas,75,,normal,RSSSF
+2004-0111,Žalgiris,Michail Choružij,33,,normal,RSSSF
+2004-0111,Žalgiris,Arturas Steško,70,,normal,RSSSF
+2004-0111,Žalgiris,Karolis Jasaitis,78,,normal,RSSSF
+2006-0001,Ekranas,Arūnas Klimavičius,14,,normal,RSSSF
+2006-0001,Ekranas,Mantas Savėnas,18,,penalti,RSSSF
+2006-0002,FC Vilnius,Vytautas Lukša,7,,normal,RSSSF
+2006-0002,FC Vilnius,Adilson Granemann,85,,normal,RSSSF
+2006-0003,Sūduva,Mantas Samusiovas,5,,normal,RSSSF
+2006-0004,Vėtra,Serhiy Kuznetsov,59,,normal,RSSSF
+2006-0004,Šilutė,Tadas Papečkys,79,,normal,RSSSF
+2006-0005,Žalgiris,Andrius Puotkalis,90,,penalti,RSSSF
+2006-0005,FBK Kaunas,Ričardas Beniušis,75,,normal,RSSSF
+2006-0005,FBK Kaunas,Giedrius Barevičius,77,,normal,RSSSF
+2006-0007,FBK Kaunas,Marius Žaliūkas,35,,normal,RSSSF
+2006-0007,FBK Kaunas,Ričardas Beniušis,48,,normal,RSSSF
+2006-0007,Atlantas,Maksym Morozov,51,,penalti,RSSSF
+2006-0008,FC Šiauliai,Illya Halyuza,10,,normal,RSSSF
+2006-0008,FC Šiauliai,Illya Halyuza,22,,normal,RSSSF
+2006-0008,FC Šiauliai,Illya Halyuza,81,,normal,RSSSF
+2006-0008,FC Šiauliai,Viktar Afanasenka,36,,normal,RSSSF
+2006-0008,FC Šiauliai,Andrius Šidlauskas,75,,normal,RSSSF
+2006-0009,Sūduva,Daviti Chigladze,66,,penalti,RSSSF
+2006-0010,Ekranas,Mantas Savėnas,50,,normal,RSSSF
+2006-0010,Ekranas,Mantas Savėnas,77,,penalti,RSSSF
+2006-0014,Vėtra,Serhiy Kuznetsov,28,,normal,RSSSF
+2006-0014,Vėtra,Serhiy Kuznetsov,58,,normal,RSSSF
+2006-0015,FBK Kaunas,Gvidas Juška,10,,normal,RSSSF
+2006-0015,FBK Kaunas,Givi Kvaratskhelia,68,,normal,RSSSF
+2006-0015,FBK Kaunas,Kęstutis Ivaškevičius,90,,normal,RSSSF
+2006-0016,FBK Kaunas,Kęstutis Ivaškevičius,7,,normal,RSSSF
+2006-0016,FBK Kaunas,Andrius Velička,55,,normal,RSSSF
+2006-0016,FBK Kaunas,Arkadiusz Klimek,76,,normal,RSSSF
+2006-0016,FC Vilnius,Tomas Ražanauskas,43,,normal,RSSSF
+2006-0016,FC Vilnius,Rinaldo Neto,90,,normal,RSSSF
+2006-0017,FC Šiauliai,Illya Halyuza,35,,penalti,RSSSF
+2006-0017,FC Šiauliai,Gediminas Butavičius,68,,normal,RSSSF
+2006-0017,FC Šiauliai,Andrius Šidlauskas,90,,normal,RSSSF
+2006-0017,Atlantas,Edvinas Lukoševičius,86,,normal,RSSSF
+2006-0018,Vėtra,Serhiy Kuznetsov,33,,normal,RSSSF
+2006-0019,Šilutė,Mindaugas Grigalevičius,44,,penalti,RSSSF
+2006-0019,Ekranas,Egidijus Varnas,5,,normal,RSSSF
+2006-0019,Ekranas,Mantas Savėnas,55,,normal,RSSSF
+2006-0019,Ekranas,Mantas Savėnas,55,,penalti,RSSSF
+2006-0020,Žalgiris,Igoris Morinas,28,,normal,RSSSF
+2006-0020,Žalgiris,Raimondas Vilėniškis,36,,normal,RSSSF
+2006-0020,Nevėžis,Marius Bezykornovas,90,,penalti,RSSSF
+2006-0021,Ekranas,Mantas Savėnas,60,,penalti,RSSSF
+2006-0021,FC Vilnius,Müller da Silva,76,,normal,RSSSF
+2006-0022,FBK Kaunas,Givi Kvaratskhelia,55,,normal,RSSSF
+2006-0022,FBK Kaunas,Kęstutis Ivaškevičius,58,,normal,RSSSF
+2006-0022,FBK Kaunas,Edin Pehlić,61,,normal,RSSSF
+2006-0022,FBK Kaunas,Giedrius Barevičius,87,,normal,RSSSF
+2006-0023,Sūduva,Gvidas Grigas,14,,normal,RSSSF
+2006-0023,Sūduva,Darius Maciulevičius,49,,normal,RSSSF
+2006-0023,Sūduva,Christian Sagna,83,,normal,RSSSF
+2006-0024,Šilutė,Tadas Papečkys,79,,normal,RSSSF
+2006-0024,FC Šiauliai,Illya Halyuza,11,,penalti,RSSSF
+2006-0025,Atlantas,Andrius Bartkus,78,,normal,RSSSF
+2006-0026,Atlantas,Maksym Morozov,41,,normal,RSSSF
+2006-0026,Nevėžis,Vitalis Stankevičius,81,,normal,RSSSF
+2006-0027,FC Šiauliai,Illya Halyuza,52,,normal,RSSSF
+2006-0028,Sūduva,Andrius Urbšys,81,,normal,RSSSF
+2006-0028,FBK Kaunas,Andrius Velička,3,,normal,RSSSF
+2006-0028,FBK Kaunas,Andrius Velička,73,,normal,RSSSF
+2006-0028,FBK Kaunas,Edin Pehlić,60,,normal,RSSSF
+2006-0029,Vėtra,Serhiy Kuznetsov,2,,normal,RSSSF
+2006-0029,Vėtra,German Lovchev,6,,normal,RSSSF
+2006-0030,Žalgiris,Eimantas Poderis,19,,normal,RSSSF
+2006-0031,Atlantas,Maksym Morozov,35,,normal,RSSSF
+2006-0031,Atlantas,Donatas Navikas,37,,normal,RSSSF
+2006-0031,Šilutė,Mindaugas Grigalevičius,90,,normal,RSSSF
+2006-0033,FBK Kaunas,Andrius Velička,13,,normal,RSSSF
+2006-0033,FBK Kaunas,Edin Pehlić,75,,normal,RSSSF
+2006-0034,Žalgiris,Eimantas Poderis,29,,normal,RSSSF
+2006-0034,Žalgiris,Eimantas Poderis,38,,penalti,RSSSF
+2006-0034,Žalgiris,Tadas Labukas,64,,normal,RSSSF
+2006-0036,Ekranas,Sergiu Pogreban,68,,normal,RSSSF
+2006-0036,Ekranas,Egidijus Varnas,90,,normal,RSSSF
+2006-0037,FBK Kaunas,Andrius Velička,29,,normal,RSSSF
+2006-0037,FBK Kaunas,Linas Pilibaitis,65,,normal,RSSSF
+2006-0038,Vėtra,Darvydas Šernas,49,,normal,RSSSF
+2006-0039,Ekranas,Povilas Lukšys,22,,normal,RSSSF
+2006-0039,FBK Kaunas,Kęstutis Ivaškevičius,57,,normal,RSSSF
+2006-0039,FBK Kaunas,Edin Pehlić,87,,normal,RSSSF
+2006-0040,FC Šiauliai,Illya Halyuza,8,,penalti,RSSSF
+2006-0040,FC Šiauliai,Gediminas Butavičius,41,,normal,RSSSF
+2006-0040,Sūduva,Karolis Jasaitis,67,,normal,RSSSF
+2006-0042,Nevėžis,Vitalis Stankevičius,23,,normal,RSSSF
+2006-0042,Nevėžis,Vitalis Stankevičius,65,,normal,RSSSF
+2006-0042,Šilutė,Marius Kižys,61,,normal,RSSSF
+2006-0043,Žalgiris,Tadas Labukas,27,,normal,RSSSF
+2006-0043,Vėtra,Julius Raliukonis,82,,normal,RSSSF
+2006-0044,Atlantas,Donatas Navikas,48,,normal,RSSSF
+2006-0044,Atlantas,Valdas Trakys,90,,normal,RSSSF
+2006-0044,Vėtra,Dejan Milošeski,83,,normal,RSSSF
+2006-0045,FC Šiauliai,Viktar Afanasenka,12,,normal,RSSSF
+2006-0045,FBK Kaunas,Ričardas Beniušis,3,,normal,RSSSF
+2006-0045,FBK Kaunas,Andrius Velička,43,,normal,RSSSF
+2006-0046,Ekranas,Vitalijus Kavaliauskas,14,,normal,RSSSF
+2006-0046,Ekranas,Vitalijus Kavaliauskas,37,,normal,RSSSF
+2006-0046,Ekranas,Vitalijus Kavaliauskas,47,,normal,RSSSF
+2006-0046,Ekranas,Povilas Lukšys,24,,normal,RSSSF
+2006-0047,FC Vilnius,Mindaugas Panka,44,,penalti,RSSSF
+2006-0049,Sūduva,Vaidas Slavickas,75,,normal,RSSSF
+2006-0049,Vėtra,Bobi Božinovski,42,,normal,RSSSF
+2006-0050,Nevėžis,Deivydas Venckus,17,,normal,RSSSF
+2006-0050,Žalgiris,Andrius Puotkalis,7,,normal,RSSSF
+2006-0050,Žalgiris,Tadas Labukas,50,,normal,RSSSF
+2006-0050,Žalgiris,Tadas Labukas,90,,normal,RSSSF
+2006-0050,Žalgiris,Eimantas Poderis,69,,normal,RSSSF
+2006-0050,Žalgiris,Valerijus Mižigurskis,82,,normal,RSSSF
+2006-0051,Atlantas,Andrius Bartkus,80,,normal,RSSSF
+2006-0053,FC Vilnius,Rodnei de Lima,48,,normal,RSSSF
+2006-0053,FC Vilnius,Rodnei de Lima,61,,normal,RSSSF
+2006-0053,FBK Kaunas,Mindaugas Bagužis,6,,normal,RSSSF
+2006-0053,FBK Kaunas,Kęstutis Ivaškevičius,32,,normal,RSSSF
+2006-0054,Nevėžis,Marius Činikas,3,,normal,RSSSF
+2006-0054,FBK Kaunas,Rolandas Slepakovas,6,,contra,RSSSF
+2006-0054,FBK Kaunas,Ričardas Beniušis,41,,normal,RSSSF
+2006-0054,FBK Kaunas,Edin Pehlić,89,,normal,RSSSF
+2006-0055,Sūduva,Karolis Jasaitis,50,,normal,RSSSF
+2006-0055,Ekranas,Mantas Samusiovas,18,,contra,RSSSF
+2006-0055,Ekranas,Arūnas Klimavičius,64,,normal,RSSSF
+2006-0055,Ekranas,Egidijus Varnas,69,,normal,RSSSF
+2006-0055,Ekranas,Povilas Lukšys,75,,normal,RSSSF
+2006-0056,Vėtra,Aidas Preikšaitis,30,,penalti,RSSSF
+2006-0056,FC Šiauliai,Nerijus Sasnauskas,69,,contra,RSSSF
+2006-0057,Šilutė,Mindaugas Grigalevičius,87,,normal,RSSSF
+2006-0057,Atlantas,Yevgeniy Polyakov,33,,normal,RSSSF
+2006-0057,Atlantas,Maksym Morozov,77,,normal,RSSSF
+2006-0058,Žalgiris,Igoris Morinas,90,,normal,RSSSF
+2006-0058,FC Vilnius,Müller da Silva,80,,normal,RSSSF
+2006-0059,Ekranas,Aurimas Kučys,2,,normal,RSSSF
+2006-0059,Ekranas,Žilvinas Žudys,17,,contra,RSSSF
+2006-0059,Ekranas,Vitalijus Kavaliauskas,77,,normal,RSSSF
+2006-0059,Ekranas,Egidijus Varnas,80,,normal,RSSSF
+2006-0059,Vėtra,Aidas Preikšaitis,66,,penalti,RSSSF
+2006-0060,FBK Kaunas,Andrius Velička,17,,normal,RSSSF
+2006-0060,FBK Kaunas,Andrius Velička,79,,normal,RSSSF
+2006-0060,FBK Kaunas,Edin Pehlić,61,,normal,RSSSF
+2006-0061,FC Šiauliai,Andrius Šidlauskas,68,,normal,RSSSF
+2006-0061,FC Vilnius,Vytautas Lukša,78,,normal,RSSSF
+2006-0062,Nevėžis,Laurynas Rimavičius,24,,normal,RSSSF
+2006-0062,Nevėžis,Marius Činikas,87,,normal,RSSSF
+2006-0062,Atlantas,Maksym Morozov,36,,normal,RSSSF
+2006-0062,Atlantas,Edvinas Lukoševičius,53,,normal,RSSSF
+2006-0062,Atlantas,Valdas Trakys,71,,normal,RSSSF
+2006-0063,Šilutė,Mirijanas Choružis,8,,contra,RSSSF
+2006-0064,Vėtra,Serhiy Kuznetsov,80,,normal,RSSSF
+2006-0064,FBK Kaunas,Irmantas Zelmikas,30,,normal,RSSSF
+2006-0064,FBK Kaunas,Kęstutis Ivaškevičius,45,,normal,RSSSF
+2006-0064,FBK Kaunas,Andrius Velička,66,,normal,RSSSF
+2006-0064,FBK Kaunas,Arkadiusz Klimek,79,,normal,RSSSF
+2006-0067,Šilutė,Mindaugas Grigalevičius,56,,normal,RSSSF
+2006-0068,Sūduva,Karolis Jasaitis,45,,normal,RSSSF
+2006-0068,Sūduva,Darius Maciulevičius,79,,normal,RSSSF
+2006-0069,Sūduva,Christian Sagna,41,,normal,RSSSF
+2006-0069,FC Vilnius,Rinaldo Neto,66,,normal,RSSSF
+2006-0070,Žalgiris,Eimantas Poderis,76,,normal,RSSSF
+2006-0070,Žalgiris,Gerdas Aleksa,82,,normal,RSSSF
+2006-0070,FC Šiauliai,Viktar Afanasenka,5,,normal,RSSSF
+2006-0070,FC Šiauliai,Illya Halyuza,52,,normal,RSSSF
+2006-0070,FC Šiauliai,Gediminas Butavičius,86,,normal,RSSSF
+2006-0071,Atlantas,Valdas Trakys,69,,normal,RSSSF
+2006-0071,Atlantas,Maksym Morozov,90,,penalti,RSSSF
+2006-0072,FBK Kaunas,Gvidas Juška,11,,normal,RSSSF
+2006-0072,FBK Kaunas,Gvidas Juška,71,,normal,RSSSF
+2006-0072,FBK Kaunas,Gvidas Juška,82,,normal,RSSSF
+2006-0072,FBK Kaunas,Kęstutis Ivaškevičius,56,,normal,RSSSF
+2006-0072,FBK Kaunas,Arkadiusz Klimek,68,,normal,RSSSF
+2006-0072,FBK Kaunas,Arkadiusz Klimek,83,,normal,RSSSF
+2006-0072,Šilutė,Artūras Rimkevičius,65,,penalti,RSSSF
+2006-0073,Ekranas,Arūnas Klimavičius,28,,normal,RSSSF
+2006-0073,Ekranas,Povilas Lukšys,29,,normal,RSSSF
+2006-0073,Ekranas,Povilas Lukšys,90,2,normal,RSSSF
+2006-0073,Ekranas,Giedrius Tomkevičius,32,,normal,RSSSF
+2006-0073,Ekranas,Mantas Savėnas,54,,normal,RSSSF
+2006-0073,Nevėžis,Mindaugas Daunoravičius,86,,normal,RSSSF
+2006-0074,FBK Kaunas,Irmantas Zelmikas,35,,normal,RSSSF
+2006-0074,FBK Kaunas,Arkadiusz Klimek,37,,normal,RSSSF
+2006-0074,FBK Kaunas,Andrius Velička,60,,normal,RSSSF
+2006-0075,FC Vilnius,Rinaldo Neto,55,,normal,RSSSF
+2006-0075,FC Vilnius,Mindaugas Panka,78,,normal,RSSSF
+2006-0075,Šilutė,Vadimas Petrenka,89,,normal,RSSSF
+2006-0076,Sūduva,Vidas Adomaitis,57,,normal,RSSSF
+2006-0076,Sūduva,Tomas Miklinevičius,61,,normal,RSSSF
+2006-0076,Sūduva,Mantas Samusiovas,90,3,normal,RSSSF
+2006-0076,Žalgiris,Tadas Labukas,39,,normal,RSSSF
+2006-0077,Atlantas,Maksym Morozov,53,,penalti,RSSSF
+2006-0077,FBK Kaunas,Edin Pehlić,18,,normal,RSSSF
+2006-0077,FBK Kaunas,Egidijus Žukauskas,51,,contra,RSSSF
+2006-0078,Ekranas,Donatas Petrauskas,28,,normal,RSSSF
+2006-0079,FC Šiauliai,Saulius Butkus,67,,normal,RSSSF
+2006-0079,FC Šiauliai,Saulius Butkus,85,,normal,RSSSF
+2006-0079,FC Šiauliai,Gediminas Butavičius,87,,penalti,RSSSF
+2006-0080,Sūduva,Darius Maciulevičius,14,,normal,RSSSF
+2006-0080,Sūduva,Vidas Adomaitis,51,,normal,RSSSF
+2006-0080,Sūduva,Christian Sagna,64,,normal,RSSSF
+2006-0081,Nevėžis,Marius Činikas,24,,normal,RSSSF
+2006-0081,FC Vilnius,Rinaldo Neto,20,,normal,RSSSF
+2006-0081,FC Vilnius,Rodnei de Lima,22,,normal,RSSSF
+2006-0081,FC Vilnius,Rodnei de Lima,84,,normal,RSSSF
+2006-0081,FC Vilnius,Mindaugas Panka,75,,normal,RSSSF
+2006-0081,FC Vilnius,Müller da Silva,77,,normal,RSSSF
+2006-0082,Atlantas,Donatas Navikas,43,,normal,RSSSF
+2006-0082,Atlantas,Andrius Gedgaudas,51,,normal,RSSSF
+2006-0082,Atlantas,Aivaras Laurišas,64,,normal,RSSSF
+2006-0083,FBK Kaunas,Ričardas Beniušis,78,,normal,RSSSF
+2006-0083,FBK Kaunas,Giedrius Barevičius,87,,normal,RSSSF
+2006-0083,Žalgiris,Igoris Morinas,62,,normal,RSSSF
+2006-0084,FC Šiauliai,Vaidas Viktoravičius,47,,normal,RSSSF
+2006-0084,FC Šiauliai,Vaidas Viktoravičius,76,,normal,RSSSF
+2006-0084,FC Šiauliai,Illya Halyuza,48,,normal,RSSSF
+2006-0084,FC Šiauliai,Andrius Šidlauskas,83,,normal,RSSSF
+2006-0084,Ekranas,Povilas Lukšys,58,,normal,RSSSF
+2006-0085,Ekranas,Ričardas Beniušis,25,,normal,RSSSF
+2006-0086,FC Vilnius,Akanni Wasiu,90,,normal,RSSSF
+2006-0086,Atlantas,Aivaras Laurišas,2,,normal,RSSSF
+2006-0086,Atlantas,Aivaras Laurišas,81,,normal,RSSSF
+2006-0086,Atlantas,Taras Danylyuk,61,,normal,RSSSF
+2006-0086,Atlantas,Maksym Morozov,85,,normal,RSSSF
+2006-0087,Sūduva,Andrius Urbšys,52,,normal,RSSSF
+2006-0087,FC Šiauliai,Gediminas Butavičius,50,,normal,RSSSF
+2006-0088,Žalgiris,Iulian Bursuc,74,,normal,RSSSF
+2006-0089,Šilutė,Ilgiz Fattahov,34,,normal,RSSSF
+2006-0089,Nevėžis,Vitalis Stankevičius,56,,normal,RSSSF
+2006-0089,Nevėžis,Marius Činikas,61,,normal,RSSSF
+2006-0090,FC Vilnius,Juca Viana,79,,normal,RSSSF
+2006-0091,Ekranas,Mindaugas Gardzijauskas,90,,normal,RSSSF
+2006-0091,Nevėžis,Vitalis Stankevičius,70,,normal,RSSSF
+2006-0092,FBK Kaunas,Andrius Velička,12,,penalti,RSSSF
+2006-0092,FBK Kaunas,Marius Žaliūkas,40,,normal,RSSSF
+2006-0093,Sūduva,Andrius Urbšys,22,,normal,RSSSF
+2006-0093,Sūduva,Darius Maciulevičius,38,,normal,RSSSF
+2006-0093,Žalgiris,Igoris Morinas,4,,normal,RSSSF
+2006-0093,Žalgiris,Andrius Puotkalis,65,,penalti,RSSSF
+2006-0093,Žalgiris,Gerdas Aleksa,65,,normal,RSSSF
+2006-0094,Vėtra,Aidas Preikšaitis,31,,penalti,RSSSF
+2006-0094,Vėtra,Aidas Preikšaitis,76,,normal,RSSSF
+2006-0094,Atlantas,Aivaras Laurišas,45,,normal,RSSSF
+2006-0095,Sūduva,Ottavio Braga,16,,normal,RSSSF
+2006-0095,Sūduva,Ottavio Braga,71,,normal,RSSSF
+2006-0095,Sūduva,Daviti Chigladze,62,,normal,RSSSF
+2006-0095,Atlantas,Maksym Morozov,30,,normal,RSSSF
+2006-0096,Šilutė,Bogdans Nesterenko,11,,normal,RSSSF
+2006-0096,Vėtra,Dejan Milošeski,17,,normal,RSSSF
+2006-0096,Vėtra,Serhiy Kuznetsov,27,,normal,RSSSF
+2006-0097,FBK Kaunas,Edin Pehlić,42,,normal,RSSSF
+2006-0098,Vėtra,Serhiy Kuznetsov,52,,normal,RSSSF
+2006-0100,Žalgiris,Igoris Morinas,41,,normal,RSSSF
+2006-0100,Žalgiris,Eimantas Poderis,49,,normal,RSSSF
+2006-0100,Ekranas,Povilas Lukšys,58,,normal,RSSSF
+2006-0100,Ekranas,Povilas Lukšys,66,,penalti,RSSSF
+2006-0102,Šilutė,Maksim Berdnik,42,,penalti,RSSSF
+2006-0102,Sūduva,Ottavio Braga,2,,normal,RSSSF
+2006-0102,Sūduva,Darius Maciulevičius,25,,penalti,RSSSF
+2006-0102,Sūduva,Aleksandrs Abramenko,32,,normal,RSSSF
+2006-0102,Sūduva,Giedrius Klevinskas,45,,normal,RSSSF
+2006-0103,Nevėžis,Marius Činikas,18,,normal,RSSSF
+2006-0103,Nevėžis,Deivydas Venckus,64,,normal,RSSSF
+2006-0103,Nevėžis,Marius Bezykornovas,90,,normal,RSSSF
+2006-0103,Vėtra,German Lovchev,42,,normal,RSSSF
+2006-0103,Vėtra,Robertas Vėževičius,70,,normal,RSSSF
+2006-0104,FBK Kaunas,Andrius Velička,34,,penalti,RSSSF
+2006-0104,FBK Kaunas,Andrius Velička,45,,normal,RSSSF
+2006-0104,FBK Kaunas,Edin Pehlić,41,,normal,RSSSF
+2006-0104,FBK Kaunas,Ričardas Beniušis,79,,normal,RSSSF
+2006-0105,Sūduva,Daviti Chigladze,61,,penalti,RSSSF
+2006-0105,Sūduva,Tomas Miklinevičius,87,,normal,RSSSF
+2006-0105,FC Vilnius,Rinaldo Neto,83,,normal,RSSSF
+2006-0106,Žalgiris,Iulian Bursuc,22,,normal,RSSSF
+2006-0106,Žalgiris,Mirijanas Choružis,35,,penalti,RSSSF
+2006-0106,FC Šiauliai,Marijušas Krukovskis,90,,contra,RSSSF
+2006-0107,Ekranas,Povilas Lukšys,59,,normal,RSSSF
+2006-0107,Ekranas,Povilas Lukšys,84,,normal,RSSSF
+2006-0107,Ekranas,Arūnas Klimavičius,77,,normal,RSSSF
+2006-0107,Atlantas,Edvinas Lukoševičius,61,,normal,RSSSF
+2006-0108,Vėtra,Robertas Vėževičius,4,,normal,RSSSF
+2006-0108,Vėtra,Aidas Preikšaitis,34,,normal,RSSSF
+2006-0108,Vėtra,Darvydas Šernas,44,,normal,RSSSF
+2006-0108,Vėtra,Serhiy Kuznetsov,80,,normal,RSSSF
+2006-0109,Atlantas,Donatas Navikas,51,,normal,RSSSF
+2006-0110,Žalgiris,Valerijus Mižigurskis,84,,normal,RSSSF
+2006-0110,Žalgiris,Tadas Labukas,90,,normal,RSSSF
+2006-0111,FC Vilnius,Müller da Silva,28,,penalti,RSSSF
+2006-0111,FC Šiauliai,Andrius Šidlauskas,89,,normal,RSSSF
+2006-0112,Nevėžis,Vitalis Stankevičius,90,,normal,RSSSF
+2006-0112,Sūduva,Darius Maciulevičius,55,,normal,RSSSF
+2006-0112,Sūduva,Tomas Mikuckis,60,,normal,RSSSF
+2006-0112,Sūduva,Ottavio Braga,70,,normal,RSSSF
+2006-0113,FBK Kaunas,Andrius Velička,80,,normal,RSSSF
+2006-0113,Vėtra,Serhiy Kuznetsov,25,,normal,RSSSF
+2006-0113,Vėtra,Serhiy Kuznetsov,61,,normal,RSSSF
+2006-0114,FC Šiauliai,Illya Halyuza,78,,penalti,RSSSF
+2006-0114,FC Šiauliai,Deividas Lunskis,88,,normal,RSSSF
+2006-0114,Šilutė,Ilgiz Fattahov,45,,normal,RSSSF
+2006-0115,Žalgiris,Eimantas Poderis,26,,normal,RSSSF
+2006-0115,Žalgiris,Dmitriy Shikurin,90,,normal,RSSSF
+2006-0115,Žalgiris,Igoris Morinas,90,1,normal,RSSSF
+2006-0115,Atlantas,Donatas Navikas,62,,normal,RSSSF
+2006-0116,Ekranas,Mantas Savėnas,35,,normal,RSSSF
+2006-0116,Ekranas,Mantas Savėnas,79,,penalti,RSSSF
+2006-0117,Atlantas,Anton Kocherga,55,,normal,RSSSF
+2006-0117,FC Šiauliai,Vaidas Viktoravičius,74,,normal,RSSSF
+2006-0118,Nevėžis,Rolandas Slepakovas,35,,normal,RSSSF
+2006-0118,Žalgiris,Tadas Labukas,55,,normal,RSSSF
+2006-0118,Žalgiris,Tadas Labukas,80,,normal,RSSSF
+2006-0118,Žalgiris,Iulian Bursuc,66,,normal,RSSSF
+2006-0118,Žalgiris,Eimantas Poderis,89,,normal,RSSSF
+2006-0119,Ekranas,Ruslans Mihalčuks,24,,normal,RSSSF
+2006-0120,FC Vilnius,Juca Viana,72,,normal,RSSSF
+2006-0120,FBK Kaunas,Ričardas Beniušis,10,,normal,RSSSF
+2006-0120,FBK Kaunas,Ričardas Beniušis,12,,normal,RSSSF
+2006-0120,FBK Kaunas,Edin Pehlić,68,,normal,RSSSF
+2006-0121,Vėtra,Egidijus Juška,31,,normal,RSSSF
+2006-0121,Vėtra,Nerijus Sasnauskas,44,,normal,RSSSF
+2006-0121,Sūduva,Giedrius Slavickas,60,,normal,RSSSF
+2006-0123,Atlantas,Andrius Gedgaudas,25,,normal,RSSSF
+2006-0123,Atlantas,Martynas Karalius,30,,normal,RSSSF
+2006-0123,Atlantas,Martynas Karalius,67,,normal,RSSSF
+2006-0123,Atlantas,Ivo Begić,53,,normal,RSSSF
+2006-0123,Šilutė,Marius Kižys,41,,normal,RSSSF
+2006-0124,FBK Kaunas,Dainius Kunevičius,31,,normal,RSSSF
+2006-0124,Nevėžis,Marius Činikas,21,,penalti,RSSSF
+2006-0125,Vėtra,Serhiy Kuznetsov,5,,normal,RSSSF
+2006-0125,Vėtra,Serhiy Kuznetsov,24,,normal,RSSSF
+2006-0125,Vėtra,Maksut Azizi,56,,normal,RSSSF
+2006-0125,Vėtra,Egidijus Juška,62,,normal,RSSSF
+2006-0126,Sūduva,Aleksandrs Abramenko,45,,normal,RSSSF
+2006-0126,Ekranas,Vitalijus Kavaliauskas,39,,normal,RSSSF
+2006-0126,Ekranas,Mantas Savėnas,69,,normal,RSSSF
+2006-0126,Ekranas,Povilas Lukšys,77,,normal,RSSSF
+2006-0127,Atlantas,Maksym Morozov,24,,normal,RSSSF
+2006-0127,FC Vilnius,Vytautas Lukša,17,,normal,RSSSF
+2006-0127,FC Vilnius,Aivaras Laurišas,64,,normal,RSSSF
+2006-0128,FBK Kaunas,Ričardas Beniušis,40,,normal,RSSSF
+2006-0129,FC Šiauliai,Vasiliy Monakov,56,,normal,RSSSF
+2006-0129,Sūduva,Tomas Miklinevičius,66,,normal,RSSSF
+2006-0130,Žalgiris,Igoris Morinas,6,,normal,RSSSF
+2006-0130,Vėtra,Serhiy Kuznetsov,90,,normal,RSSSF
+2006-0131,Nevėžis,Vitalis Stankevičius,31,,normal,RSSSF
+2006-0131,Nevėžis,Vitalis Stankevičius,32,,normal,RSSSF
+2006-0131,Nevėžis,Mindaugas Daunoravičius,58,,normal,RSSSF
+2006-0131,Šilutė,Mindaugas Grigalevičius,22,,penalti,RSSSF
+2006-0131,Šilutė,Mindaugas Grigalevičius,73,,normal,RSSSF
+2006-0131,Šilutė,Mindaugas Grigalevičius,75,,normal,RSSSF
+2006-0131,Šilutė,Tomas Vyšniauskas,79,,normal,RSSSF
+2006-0133,FC Šiauliai,Illya Halyuza,4,,normal,RSSSF
+2006-0133,FC Šiauliai,Andrius Šidlauskas,9,,normal,RSSSF
+2006-0133,FC Šiauliai,Andrius Šidlauskas,15,,normal,RSSSF
+2006-0134,Nevėžis,Vitalis Stankevičius,39,,normal,RSSSF
+2006-0134,Nevėžis,Vitalis Stankevičius,90,,normal,RSSSF
+2006-0134,Nevėžis,Marius Činikas,65,,normal,RSSSF
+2006-0134,Ekranas,Mantas Savėnas,7,,normal,RSSSF
+2006-0134,Ekranas,Mantas Savėnas,24,,normal,RSSSF
+2006-0134,Ekranas,Sergiu Pogreban,27,,normal,RSSSF
+2006-0134,Ekranas,Vitalijus Kavaliauskas,38,,normal,RSSSF
+2006-0134,Ekranas,Povilas Lukšys,83,,normal,RSSSF
+2006-0134,Ekranas,Vaidotas Šlekys,90,,normal,RSSSF
+2006-0135,Šilutė,Mindaugas Grigalevičius,29,,normal,RSSSF
+2006-0135,FC Vilnius,Vytautas Lukša,40,,normal,RSSSF
+2006-0135,FC Vilnius,Paulinho Maciel,75,,normal,RSSSF
+2006-0135,FC Vilnius,Aivaras Laurišas,90,,normal,RSSSF
+2006-0137,FBK Kaunas,Rafael Gaúcho,66,,normal,RSSSF
+2006-0137,Atlantas,Rimantas Žvingilas,85,,normal,RSSSF
+2006-0138,Ekranas,Mantas Savėnas,82,,penalti,RSSSF
+2006-0138,Ekranas,Mantas Savėnas,89,,normal,RSSSF
+2006-0138,Ekranas,Arūnas Klimavičius,85,,normal,RSSSF
+2006-0138,Ekranas,Ruslans Mihalčuks,90,,normal,RSSSF
+2006-0138,Žalgiris,Igoris Morinas,15,,normal,RSSSF
+2006-0138,Žalgiris,Tadas Labukas,33,,normal,RSSSF
+2006-0138,Žalgiris,Iulian Bursuc,58,,normal,RSSSF
+2006-0139,Sūduva,Andrius Urbšys,3,,normal,RSSSF
+2006-0139,Sūduva,Aleksandrs Abramenko,45,,normal,RSSSF
+2006-0140,Vėtra,Dejan Milošeski,62,,normal,RSSSF
+2006-0141,Nevėžis,Mindaugas Daunoravičius,41,,normal,RSSSF
+2006-0141,Nevėžis,Vitalis Stankevičius,69,,normal,RSSSF
+2006-0141,FC Šiauliai,Illya Halyuza,19,,normal,RSSSF
+2006-0141,FC Šiauliai,Illya Halyuza,27,,normal,RSSSF
+2006-0141,FC Šiauliai,Illya Halyuza,81,,penalti,RSSSF
+2006-0141,FC Šiauliai,Hennadiy Shchekotylin,33,,normal,RSSSF
+2006-0141,FC Šiauliai,Hennadiy Shchekotylin,71,,normal,RSSSF
+2006-0142,Sūduva,Darius Maciulevičius,17,,normal,RSSSF
+2006-0143,FBK Kaunas,Ričardas Beniušis,61,,normal,RSSSF
+2006-0143,FBK Kaunas,Arkadiusz Klimek,76,,normal,RSSSF
+2006-0143,Žalgiris,Raimondas Vilėniškis,54,,normal,RSSSF
+2006-0143,Žalgiris,Valerijus Mižigurskis,90,,normal,RSSSF
+2006-0144,FC Šiauliai,Illya Halyuza,40,,normal,RSSSF
+2006-0144,Ekranas,Vitalijus Kavaliauskas,37,,normal,RSSSF
+2006-0144,Ekranas,Vitalijus Kavaliauskas,56,,normal,RSSSF
+2006-0144,Ekranas,Mantas Savėnas,85,,penalti,RSSSF
+2006-0145,Vėtra,Nerijus Sasnauskas,9,,normal,RSSSF
+2006-0145,Vėtra,Dejan Milošeski,21,,normal,RSSSF
+2006-0145,Vėtra,Julius Raliukonis,30,,normal,RSSSF
+2006-0145,Vėtra,Maksut Azizi,89,,normal,RSSSF
+2006-0145,Vėtra,Rolandas Karčemarskas,90,,normal,RSSSF
+2006-0145,Šilutė,Mindaugas Grigalevičius,38,,normal,RSSSF
+2006-0146,FC Vilnius,Aivaras Laurišas,16,,normal,RSSSF
+2006-0146,FC Vilnius,Aivaras Laurišas,32,,normal,RSSSF
+2006-0146,FC Vilnius,Rinaldo Neto,21,,normal,RSSSF
+2006-0146,FC Vilnius,Müller da Silva,35,,normal,RSSSF
+2006-0146,FC Vilnius,Ramūnas Radavičius,82,,normal,RSSSF
+2006-0147,Vėtra,Julius Raliukonis,39,,normal,RSSSF
+2006-0147,Vėtra,Egidijus Juška,72,,normal,RSSSF
+2006-0147,Atlantas,Donatas Navikas,15,,normal,RSSSF
+2006-0147,Atlantas,Martynas Karalius,85,,normal,RSSSF
+2006-0148,Ekranas,Vitalijus Kavaliauskas,11,,normal,RSSSF
+2006-0148,Ekranas,Vitalijus Kavaliauskas,70,,normal,RSSSF
+2006-0148,Ekranas,Vitalijus Kavaliauskas,74,,normal,RSSSF
+2006-0148,Šilutė,Marius Kižys,78,,normal,RSSSF
+2006-0149,FBK Kaunas,Givi Kvaratskhelia,4,,normal,RSSSF
+2006-0149,FBK Kaunas,Linas Pilibaitis,29,,normal,RSSSF
+2006-0149,FC Vilnius,Paulinho Maciel,70,,normal,RSSSF
+2006-0151,Sūduva,Karolis Jasaitis,21,,normal,RSSSF
+2006-0151,Vėtra,Maksut Azizi,31,,normal,RSSSF
+2006-0151,Vėtra,Rolandas Karčemarskas,81,,normal,RSSSF
+2006-0152,Žalgiris,Valerijus Mižigurskis,25,,normal,RSSSF
+2006-0152,Žalgiris,Igoris Morinas,34,,normal,RSSSF
+2006-0152,Žalgiris,Eimantas Poderis,36,,penalti,RSSSF
+2006-0152,Nevėžis,Marius Činikas,63,,normal,RSSSF
+2006-0152,Nevėžis,Vitalis Stankevičius,90,,penalti,RSSSF
+2006-0153,Atlantas,Anton Kocherga,85,,normal,RSSSF
+2006-0153,Ekranas,Vitalijus Kavaliauskas,4,,normal,RSSSF
+2006-0153,Ekranas,Arūnas Klimavičius,13,,normal,RSSSF
+2006-0153,Ekranas,Mantas Savėnas,66,,penalti,RSSSF
+2006-0154,FC Vilnius,Müller da Silva,14,,normal,RSSSF
+2006-0154,FC Vilnius,Akanni Wasiu,50,,normal,RSSSF
+2006-0154,FC Vilnius,Tomas Ražanauskas,78,,normal,RSSSF
+2006-0154,FC Vilnius,Aivaras Laurišas,90,,normal,RSSSF
+2006-0154,FC Vilnius,Aivaras Laurišas,90,1,normal,RSSSF
+2006-0154,Sūduva,Aleksandrs Abramenko,6,,normal,RSSSF
+2006-0154,Sūduva,Tomas Mikuckis,62,,normal,RSSSF
+2006-0154,Sūduva,Darius Maciulevičius,90,,normal,RSSSF
+2006-0155,Žalgiris,Valerijus Mižigurskis,78,,normal,RSSSF
+2006-0155,Žalgiris,Eimantas Poderis,90,,normal,RSSSF
+2006-0156,Vėtra,Serhiy Kuznetsov,12,,normal,RSSSF
+2006-0156,Vėtra,Serhiy Kuznetsov,73,,normal,RSSSF
+2006-0157,FBK Kaunas,Andrius Bartkus,41,,normal,RSSSF
+2006-0157,FBK Kaunas,Rafael Gaúcho,73,,normal,RSSSF
+2006-0157,FBK Kaunas,Ričardas Beniušis,74,,normal,RSSSF
+2006-0158,Atlantas,Maksym Morozov,38,,normal,RSSSF
+2006-0158,Atlantas,Maksym Morozov,53,,normal,RSSSF
+2006-0158,Žalgiris,Raimondas Vilėniškis,54,,normal,RSSSF
+2006-0158,Žalgiris,Valerijus Mižigurskis,79,,normal,RSSSF
+2006-0159,FC Vilnius,Müller da Silva,21,,penalti,RSSSF
+2006-0159,FC Vilnius,Aurimas Kučys,90,,normal,RSSSF
+2006-0160,Šilutė,Ilgiz Fattahov,5,,normal,RSSSF
+2006-0161,Sūduva,Aleksandrs Abramenko,42,,normal,RSSSF
+2006-0161,Sūduva,Darius Maciulevičius,72,,normal,RSSSF
+2006-0162,FBK Kaunas,Arkadiusz Klimek,32,,normal,RSSSF
+2006-0163,Atlantas,Duško Vranešević,18,,normal,RSSSF
+2006-0163,Atlantas,Maksym Morozov,60,,normal,RSSSF
+2006-0164,Ekranas,Donatas Petrauskas,32,,normal,RSSSF
+2006-0165,FBK Kaunas,Edin Pehlić,16,,normal,RSSSF
+2006-0165,FBK Kaunas,Rafael Gaúcho,90,,normal,RSSSF
+2006-0166,FC Vilnius,Akanni Wasiu,21,,normal,RSSSF
+2006-0166,FC Vilnius,Aivaras Laurišas,77,,normal,RSSSF
+2006-0167,Žalgiris,Igoris Morinas,21,,normal,RSSSF
+2006-0167,Žalgiris,Tadas Labukas,59,,normal,RSSSF
+2006-0168,Atlantas,Donatas Navikas,42,,normal,RSSSF
+2006-0168,Atlantas,Martynas Karalius,52,,normal,RSSSF
+2006-0168,FBK Kaunas,Gvidas Juška,62,,normal,RSSSF
+2006-0169,Nevėžis,Saulius Butkus,40,,normal,RSSSF
+2006-0169,Nevėžis,Vitalis Stankevičius,68,,normal,RSSSF
+2006-0169,FC Vilnius,Rodnei da Lima,53,,normal,RSSSF
+2006-0169,FC Vilnius,Mindaugas Panka,90,,normal,RSSSF
+2006-0170,Vėtra,Darvydas Šernas,65,,normal,RSSSF
+2006-0170,Vėtra,Serhiy Kuznetsov,73,,normal,RSSSF
+2006-0171,Sūduva,Nerijus Mačiulis,60,,normal,RSSSF
+2006-0172,Nevėžis,Kęstutis Mykolaitis,56,,normal,RSSSF
+2006-0172,Nevėžis,Marius Činikas,86,,normal,RSSSF
+2006-0172,FBK Kaunas,Arkadiusz Klimek,15,,normal,RSSSF
+2006-0172,FBK Kaunas,Rafael Gaúcho,25,,normal,RSSSF
+2006-0172,FBK Kaunas,Rafael Gaúcho,50,,normal,RSSSF
+2006-0172,FBK Kaunas,Rafael Gaúcho,89,,normal,RSSSF
+2006-0172,FBK Kaunas,Tomas Kančelskis,62,,penalti,RSSSF
+2006-0172,FBK Kaunas,Ričardas Beniušis,88,,normal,RSSSF
+2006-0173,Vėtra,Serhiy Kuznetsov,11,,normal,RSSSF
+2006-0173,Vėtra,Aidas Preikšaitis,44,,normal,RSSSF
+2006-0173,FC Šiauliai,Illya Halyuza,84,,normal,RSSSF
+2006-0174,Šilutė,Deividas Gražys,35,,normal,RSSSF
+2006-0175,Žalgiris,Igoris Morinas,86,,normal,RSSSF
+2006-0175,FC Vilnius,Vytautas Lukša,50,,normal,RSSSF
+2006-0176,FBK Kaunas,Edin Pehlić,2,,normal,RSSSF
+2006-0176,FBK Kaunas,Edin Pehlić,18,,normal,RSSSF
+2006-0176,FBK Kaunas,Ričardas Beniušis,74,,normal,RSSSF
+2006-0176,FBK Kaunas,Ričardas Beniušis,84,,normal,RSSSF
+2006-0177,Atlantas,Andrius Gedgaudas,63,,normal,RSSSF
+2006-0178,Sūduva,Darius Maciulevičius,34,,normal,RSSSF
+2006-0178,Sūduva,Nerijus Mačiulis,45,,normal,RSSSF
+2006-0179,Žalgiris,Igoris Morinas,21,,normal,RSSSF
+2006-0180,Šilutė,Gintas Podelis,54,,normal,RSSSF
+2006-0180,Nevėžis,Kęstutis Smilginas,72,,normal,RSSSF
+2006-0180,Nevėžis,Marius Bezykornovas,79,,normal,RSSSF
+2007-0001,Atlantas,Luka Aničić,31,,normal,RSSSF
+2007-0001,Žalgiris,Igoris Morinas,79,,normal,RSSSF
+2007-0001,Žalgiris,Edvinas Lukoševičius,90,,normal,RSSSF
+2007-0002,Ekranas,Vitalijus Kavaliauskas,1,,normal,RSSSF
+2007-0002,Ekranas,Giedrius Tomkevičius,55,,normal,RSSSF
+2007-0003,Interas Visaginas,Artūras Jeršovas,32,,normal,RSSSF
+2007-0003,Interas Visaginas,Artūras Jeršovas,57,,normal,RSSSF
+2007-0003,FBK Kaunas,Ričardas Beniušis,2,,normal,RSSSF
+2007-0003,FBK Kaunas,Audrius Kšanavičius,22,,normal,RSSSF
+2007-0003,FBK Kaunas,Mindaugas Bagužis,55,,normal,RSSSF
+2007-0004,Sūduva,Alyaksandr Sobal,26,,normal,RSSSF
+2007-0004,Sūduva,Willer Oliveira,53,,normal,RSSSF
+2007-0004,Sūduva,Serhiy Kozyuberda,62,,normal,RSSSF
+2007-0004,Sūduva,Gvidas Juška,64,,normal,RSSSF
+2007-0004,Šilutė,Tadas Straleckas,45,,normal,RSSSF
+2007-0006,Žalgiris,Nikolajus Misiukas,72,,normal,RSSSF
+2007-0008,FBK Kaunas,Ričardas Beniušis,4,,normal,RSSSF
+2007-0008,FBK Kaunas,Givi Kvaratskhelia,16,,normal,RSSSF
+2007-0008,FC Šiauliai,Vaidas Viktoravičius,84,,normal,RSSSF
+2007-0009,Interas Visaginas,Anton Navumau,23,,normal,RSSSF
+2007-0009,Šilutė,Marius Bezykornovas,73,,normal,RSSSF
+2007-0010,Vėtra,Vitalis Stankevičius,4,,normal,RSSSF
+2007-0010,Vėtra,Vitalis Stankevičius,33,,penalti,RSSSF
+2007-0010,Atlantas,Luka Aničić,79,,normal,RSSSF
+2007-0011,Atlantas,Luka Aničić,40,,normal,RSSSF
+2007-0011,Ekranas,Linas Klimavičius,67,,normal,RSSSF
+2007-0012,FC Vilnius,Kleyr dos Santos,28,,normal,RSSSF
+2007-0012,FC Vilnius,Kleyr dos Santos,83,,normal,RSSSF
+2007-0012,FBK Kaunas,Ričardas Beniušis,62,,normal,RSSSF
+2007-0012,FBK Kaunas,Ričardas Beniušis,66,,normal,RSSSF
+2007-0013,FC Šiauliai,Viktor Raskov,32,,normal,RSSSF
+2007-0013,FC Šiauliai,Viktor Raskov,47,,normal,RSSSF
+2007-0013,FC Šiauliai,Viktor Raskov,69,,normal,RSSSF
+2007-0013,FC Šiauliai,Vaidas Viktoravičius,76,,normal,RSSSF
+2007-0013,Interas Visaginas,Anton Navumau,85,,penalti,RSSSF
+2007-0014,Sūduva,Ottavio Braga,60,,normal,RSSSF
+2007-0016,Ekranas,Vitalijus Kavaliauskas,62,,normal,RSSSF
+2007-0016,Sūduva,Serhiy Kozyuberda,84,,normal,RSSSF
+2007-0017,FBK Kaunas,Ričardas Beniušis,34,,normal,RSSSF
+2007-0017,FBK Kaunas,Ričardas Beniušis,57,,normal,RSSSF
+2007-0017,FBK Kaunas,Ričardas Beniušis,66,,normal,RSSSF
+2007-0017,FBK Kaunas,Rafael Gaścho,68,,normal,RSSSF
+2007-0018,FC Šiauliai,Valery Tsyhanenka,83,,normal,RSSSF
+2007-0019,FC Vilnius,Andreson Ribas,4,,normal,RSSSF
+2007-0019,FC Vilnius,Müller Santos,20,,normal,RSSSF
+2007-0019,FC Vilnius,Adilson Granemann,66,,normal,RSSSF
+2007-0020,Vėtra,Severino Lima,20,,normal,RSSSF
+2007-0020,Žalgiris,Edvinas Lukoševičius,60,,normal,RSSSF
+2007-0022,FC Vilnius,Rodolfo de Oliveira,23,,normal,RSSSF
+2007-0022,FC Vilnius,Rodnei de Lima,28,,normal,RSSSF
+2007-0022,FC Šiauliai,Viktor Raskov,63,,normal,RSSSF
+2007-0023,Sūduva,Willer Oliveira,75,,normal,RSSSF
+2007-0023,FBK Kaunas,Ričardas Beniušis,72,,normal,RSSSF
+2007-0024,Vėtra,Andrius Sanajevas,26,,contra,RSSSF
+2007-0024,Vėtra,Severino Lima,65,,normal,RSSSF
+2007-0024,Vėtra,Algis Jankauskas,86,,normal,RSSSF
+2007-0025,Žalgiris,Edvinas Lukoševičius,25,,normal,RSSSF
+2007-0027,FBK Kaunas,Ričardas Beniušis,63,,normal,RSSSF
+2007-0027,Žalgiris,Valerijus Mižigurskis,33,,normal,RSSSF
+2007-0028,FC Vilnius,Müller Santos,28,,normal,RSSSF
+2007-0028,FC Vilnius,Tadas Kijanskas,45,,contra,RSSSF
+2007-0028,FC Vilnius,Kleyr dos Santos,70,,normal,RSSSF
+2007-0028,FC Vilnius,Kleyr dos Santos,81,,normal,RSSSF
+2007-0029,FC Šiauliai,Viktor Raskov,77,,normal,RSSSF
+2007-0029,Atlantas,Donatas Navikas,5,,normal,RSSSF
+2007-0029,Atlantas,Mateo Silić,21,,normal,RSSSF
+2007-0029,Atlantas,Andrius Petreikis,50,,normal,RSSSF
+2007-0030,Sūduva,Willer Oliveira,20,,normal,RSSSF
+2007-0030,Sūduva,Willer Oliveira,90,,penalti,RSSSF
+2007-0030,Sūduva,Nerijus Mačiulis,38,,normal,RSSSF
+2007-0030,Sūduva,Nerijus Mačiulis,39,,normal,RSSSF
+2007-0030,Sūduva,Gvidas Juška,45,,normal,RSSSF
+2007-0030,Sūduva,Artūras Kėrys,76,,normal,RSSSF
+2007-0030,Sūduva,Serhiy Kozyuberda,83,,normal,RSSSF
+2007-0031,Atlantas,Luka Aničić,63,,normal,RSSSF
+2007-0031,FC Vilnius,Kleyr dos Santos,5,,normal,RSSSF
+2007-0031,FC Vilnius,Müller Santos,30,,penalti,RSSSF
+2007-0032,FC Šiauliai,Mindaugas Lukoševičius,34,,normal,RSSSF
+2007-0032,FC Šiauliai,Viktor Raskov,59,,normal,RSSSF
+2007-0033,Ekranas,Deimantas Bička,9,,normal,RSSSF
+2007-0033,Ekranas,Deimantas Bička,46,,normal,RSSSF
+2007-0033,Ekranas,Gediminas Vičius,26,,contra,RSSSF
+2007-0033,Ekranas,Vitalijus Kavaliauskas,52,,normal,RSSSF
+2007-0033,Ekranas,Vitalijus Kavaliauskas,90,,normal,RSSSF
+2007-0034,Žalgiris,Igoris Morinas,35,,normal,RSSSF
+2007-0034,Žalgiris,Igoris Morinas,48,,penalti,RSSSF
+2007-0034,Žalgiris,Nikolajus Misiukas,88,,normal,RSSSF
+2007-0034,Interas Visaginas,Denisas Gordejus,50,,normal,RSSSF
+2007-0034,Interas Visaginas,Povilas Krasnovskis,56,,normal,RSSSF
+2007-0036,Šilutė,Marius Bezykornovas,30,,normal,RSSSF
+2007-0036,Šilutė,Tadas Straleckas,51,,normal,RSSSF
+2007-0037,FBK Kaunas,Marius Činikas,82,,normal,RSSSF
+2007-0037,Ekranas,Mantas Savėnas,62,,normal,RSSSF
+2007-0038,FC Vilnius,Kleyr dos Santos,47,,normal,RSSSF
+2007-0038,FC Vilnius,Müller Santos,75,,normal,RSSSF
+2007-0038,FC Vilnius,Rodnei de Lima,85,,normal,RSSSF
+2007-0038,Sūduva,Tomas Miklinevičius,90,,normal,RSSSF
+2007-0039,Žalgiris,Nikolajus Misiukas,82,,normal,RSSSF
+2007-0040,Vėtra,Gediminas Butrimavičius,26,,normal,RSSSF
+2007-0040,Vėtra,Vitalis Stankevičius,50,,normal,RSSSF
+2007-0041,Ekranas,Mantas Savėnas,10,,penalti,RSSSF
+2007-0041,Ekranas,Mantas Savėnas,55,,normal,RSSSF
+2007-0041,Ekranas,Mantas Savėnas,83,,normal,RSSSF
+2007-0041,Ekranas,Povilas Lukšys,56,,normal,RSSSF
+2007-0041,Ekranas,Dainius Gleveckas,81,,normal,RSSSF
+2007-0041,Ekranas,Vitalijus Kavaliauskas,86,,normal,RSSSF
+2007-0041,Interas Visaginas,Povilas Krasnovskis,22,,normal,RSSSF
+2007-0042,Sūduva,Willer Oliveira,61,,normal,RSSSF
+2007-0043,Vėtra,Egidijus Juška,32,,normal,RSSSF
+2007-0043,Vėtra,Rolandas Karčemarskas,76,,normal,RSSSF
+2007-0043,FC Šiauliai,Oleksandr Zabara,90,1,normal,RSSSF
+2007-0044,Žalgiris,Valerijus Mižigurskis,88,,normal,RSSSF
+2007-0044,FC Vilnius,Kleyr dos Santos,15,,normal,RSSSF
+2007-0044,FC Vilnius,Müller Santos,55,,normal,RSSSF
+2007-0045,FBK Kaunas,Mindaugas Bagužis,16,,normal,RSSSF
+2007-0045,FBK Kaunas,Rafael Gaścho,50,,penalti,RSSSF
+2007-0045,FBK Kaunas,Mantas Fridrikas,60,,normal,RSSSF
+2007-0045,FBK Kaunas,Pascal Mendy,70,,normal,RSSSF
+2007-0046,Ekranas,Povilas Lukšys,49,,normal,RSSSF
+2007-0046,Ekranas,Povilas Lukšys,90,,normal,RSSSF
+2007-0046,FC Šiauliai,Intars Kirhners,43,,normal,RSSSF
+2007-0047,FBK Kaunas,Ričardas Beniušis,13,,normal,RSSSF
+2007-0047,FBK Kaunas,Ričardas Beniušis,72,,normal,RSSSF
+2007-0047,FBK Kaunas,Ričardas Beniušis,84,,normal,RSSSF
+2007-0047,FBK Kaunas,Rafael Gaścho,31,,normal,RSSSF
+2007-0047,FBK Kaunas,Pascal Mendy,45,,normal,RSSSF
+2007-0047,FBK Kaunas,Artūras Rimkevičius,49,,normal,RSSSF
+2007-0047,FBK Kaunas,Aleh Strakhanovich,68,,normal,RSSSF
+2007-0047,FBK Kaunas,Edin Pehlić,71,,normal,RSSSF
+2007-0048,Vėtra,Pedro Botelho,38,,normal,RSSSF
+2007-0048,FC Vilnius,Müller Santos,17,,normal,RSSSF
+2007-0048,FC Vilnius,Vytautas Lukša,30,,normal,RSSSF
+2007-0049,Šilutė,Tadas Straleckas,6,,normal,RSSSF
+2007-0049,Sūduva,Willer Oliveira,35,,normal,RSSSF
+2007-0049,Sūduva,Giedrius Klevinskas,43,,normal,RSSSF
+2007-0049,Sūduva,Gvidas Juška,78,,normal,RSSSF
+2007-0050,Žalgiris,Aleksandras Romašovas,86,,normal,RSSSF
+2007-0050,Atlantas,Luka Aničić,57,,normal,RSSSF
+2007-0051,Vėtra,Severino Lima,8,,normal,RSSSF
+2007-0051,Vėtra,Severino Lima,20,,normal,RSSSF
+2007-0051,Vėtra,Julius Raliukonis,77,,normal,RSSSF
+2007-0052,FBK Kaunas,Rafael Gaścho,14,,normal,RSSSF
+2007-0052,FBK Kaunas,Ričardas Beniušis,28,,normal,RSSSF
+2007-0052,FBK Kaunas,Artūras Rimkevičius,51,,normal,RSSSF
+2007-0052,FBK Kaunas,Mindaugas Grigalevičius,75,,normal,RSSSF
+2007-0054,Atlantas,Kazimieras Gnedojus,18,,normal,RSSSF
+2007-0054,Atlantas,Bogdans Ņesterenko,28,,normal,RSSSF
+2007-0054,Atlantas,Luka Aničiý,41,,penalti,RSSSF
+2007-0054,Vėtra,Denis Tselyuk,81,,normal,RSSSF
+2007-0056,Interas Visaginas,Rinaldo Neto,36,,normal,RSSSF
+2007-0056,Interas Visaginas,Nerijus Astrauskas,54,,normal,RSSSF
+2007-0056,Interas Visaginas,Nerijus Astrauskas,84,,normal,RSSSF
+2007-0057,Sūduva,Andrius Urbšys,21,,normal,RSSSF
+2007-0057,Žalgiris,Igoris Morinas,89,,normal,RSSSF
+2007-0059,Ekranas,Povilas Lukšys,70,,normal,RSSSF
+2007-0059,Atlantas,Mindaugas Daunoravičius,35,,normal,RSSSF
+2007-0059,Atlantas,Luka Aničiý,82,,normal,RSSSF
+2007-0060,FBK Kaunas,Mindaugas Grigalevičius,63,,normal,RSSSF
+2007-0061,Interas Visaginas,Nerijus Astrauskas,87,,normal,RSSSF
+2007-0061,FC Šiauliai,Viktor Raskov,48,,normal,RSSSF
+2007-0061,FC Šiauliai,Viktor Raskov,72,,normal,RSSSF
+2007-0061,FC Šiauliai,Vaidas Šilėnas,49,,normal,RSSSF
+2007-0061,FC Šiauliai,Mantas Kuklys,64,,normal,RSSSF
+2007-0063,Žalgiris,Eimantas Poderis,31,,penalti,RSSSF
+2007-0063,Žalgiris,Igoris Morinas,62,,normal,RSSSF
+2007-0119,FBK Kaunas,Ričardas Beniušis,5,,normal,RSSSF
+2007-0137,FC Vilnius,Kleyr dos Santos,87,,normal,RSSSF
+2007-0137,Ekranas,Sergiu Pogreban,76,,normal,RSSSF
+2007-0137,Ekranas,Povilas Lukšys,82,,normal,RSSSF
+2022-0001,Žalgiris,Francis Kyeremeh,17,,normal,RSSSF
+2022-0001,Žalgiris,Francis Kyeremeh,43,,normal,RSSSF
+2022-0001,Žalgiris,Nicolás Gorobsov,40,,normal,RSSSF
+2022-0001,Žalgiris,Ovidijus Verbickas,46,,normal,RSSSF
+2022-0001,Žalgiris,Marko Milićković,72,,normal,RSSSF
+2022-0001,Žalgiris,Donatas Kazlauskas,83,,normal,RSSSF
+2022-0002,Hegelmann,Ignas Kružikas,69,,normal,RSSSF
+2022-0002,Hegelmann,Vilius Armanavičius,90,1,normal,RSSSF
+2022-0002,Kauno Žalgiris,Gratas Sirgėdas,53,,normal,RSSSF
+2022-0005,Jonava,Tadas Eliošius,84,,normal,RSSSF
+2022-0005,Hegelmann,Augustinas Klimavičius,25,,normal,RSSSF
+2022-0005,Hegelmann,Lazar Sajčić,31,,normal,RSSSF
+2022-0005,Hegelmann,Lazar Sajčić,58,,normal,RSSSF
+2022-0005,Hegelmann,Lucas Martorell,33,,contra,RSSSF
+2022-0006,Panevėžys,Rokas Stanulevičius,49,,normal,RSSSF
+2022-0007,Riteriai,Matas Ramanauskas,38,,normal,RSSSF
+2022-0008,Sūduva,Simonas Urbys,7,,normal,RSSSF
+2022-0008,Sūduva,Aleksandar Živanović,27,,normal,RSSSF
+2022-0008,Sūduva,Olivier Rommens,74,,normal,RSSSF
+2022-0010,Panevėžys,Ernestas Veliulis,65,,normal,RSSSF
+2022-0011,Kauno Žalgiris,Benas Anisas,3,,normal,RSSSF
+2022-0011,Kauno Žalgiris,Michael Thuíque,36,,normal,RSSSF
+2022-0011,Džiugas Telšiai,Dovydas Virkšas,67,,normal,RSSSF
+2022-0012,Žalgiris,Mantas Kuklys,15,,normal,RSSSF
+2022-0012,Žalgiris,Petar Mamić,28,,normal,RSSSF
+2022-0013,FA Šiauliai,Dominykas Kubilinskas,5,,normal,RSSSF
+2022-0013,FA Šiauliai,Eligijus Jankauskas,64,,normal,RSSSF
+2022-0013,FA Šiauliai,Daniel Romanovskij,66,,normal,RSSSF
+2022-0014,Riteriai,Artūr Dolžnikov,7,,normal,RSSSF
+2022-0014,Riteriai,Aleksandr Levšin,90,,normal,RSSSF
+2022-0015,Jonava,Marius Ganusauskas,90,2,normal,RSSSF
+2022-0015,Banga Gargždai,Darius Zubauskas,51,,normal,RSSSF
+2022-0015,Banga Gargždai,Darius Zubauskas,57,,normal,RSSSF
+2022-0015,Banga Gargždai,Ignas Venckus,79,,normal,RSSSF
+2022-0016,Sūduva,Kule Mbombo,4,,normal,RSSSF
+2022-0016,Kauno Žalgiris,Shermar Martina,90,,normal,RSSSF
+2022-0017,Panevėžys,Ariagner Smith,78,,normal,RSSSF
+2022-0018,Hegelmann,Salif Cissé,66,,normal,RSSSF
+2022-0019,Žalgiris,Marko Milićković,45,1,normal,RSSSF
+2022-0019,Žalgiris,Francis Kyeremeh,87,,normal,RSSSF
+2022-0020,Banga Gargždai,Karolis Žebrauskas,28,,normal,RSSSF
+2022-0020,Banga Gargždai,Shogo Yoshikawa,32,,penalti,RSSSF
+2022-0020,Banga Gargždai,Darius Zubauskas,66,,normal,RSSSF
+2022-0020,Džiugas Telšiai,Ivo Braz,8,,normal,RSSSF
+2022-0020,Džiugas Telšiai,Ivo Braz,63,,normal,RSSSF
+2022-0020,Džiugas Telšiai,Rokas Krušnauskas,90,3,normal,RSSSF
+2022-0021,Riteriai,Gytis Paulauskas,13,,normal,RSSSF
+2022-0021,Riteriai,Gytis Paulauskas,64,,normal,RSSSF
+2022-0021,Riteriai,Tomáš Vestenický,24,,normal,RSSSF
+2022-0021,Riteriai,Felipe Brisola,59,,normal,RSSSF
+2022-0021,Riteriai,Mindaugas Grigaravičius,84,,normal,RSSSF
+2022-0022,Džiugas Telšiai,Aivars Emsis,20,,penalti,RSSSF
+2022-0022,Hegelmann,Vilius Armanavičius,66,,normal,RSSSF
+2022-0023,Kauno Žalgiris,Egidijus Vaitkūnas,61,,normal,RSSSF
+2022-0023,Kauno Žalgiris,Mohamed Bahlouli,69,,normal,RSSSF
+2022-0023,Žalgiris,Mantas Kuklys,57,,normal,RSSSF
+2022-0023,Žalgiris,Oliver Buff,81,,normal,RSSSF
+2022-0024,Panevėžys,Linas Klimavičius,48,,normal,RSSSF
+2022-0024,Panevėžys,Ulysse Diallo,81,,normal,RSSSF
+2022-0024,Sūduva,Justinas Januševskij,66,,normal,RSSSF
+2022-0026,Kauno Žalgiris,Linas Pilibaitis,66,,normal,RSSSF
+2022-0026,Kauno Žalgiris,Michael Thuíque,80,,normal,RSSSF
+2022-0027,Sūduva,Yevhen Protasov,90,4,normal,RSSSF
+2022-0027,Džiugas Telšiai,Lukas Ankudinovas,45,,normal,RSSSF
+2022-0029,FA Šiauliai,Felipe Brisola,67,,contra,RSSSF
+2022-0030,Hegelmann,Yukiyoshi Karashima,5,,normal,RSSSF
+2022-0030,Hegelmann,Gavi Thompson,54,,normal,RSSSF
+2022-0031,Panevėžys,Wanderson Melo,40,,normal,RSSSF
+2022-0031,Panevėžys,Mitar Ćuković,61,,normal,RSSSF
+2022-0031,Panevėžys,Elivelton Dantas,82,,penalti,RSSSF
+2022-0031,Panevėžys,Domantas Vaičekauskas,90,,normal,RSSSF
+2022-0033,Riteriai,Dmytro Bilonoh,88,,normal,RSSSF
+2022-0034,Hegelmann,Yukiyoshi Karashima,55,,normal,RSSSF
+2022-0035,Džiugas Telšiai,Aivars Emsis,17,,normal,RSSSF
+2022-0035,Džiugas Telšiai,Jorge Eduardo,84,,normal,RSSSF
+2022-0035,Džiugas Telšiai,Ivo Braz,90,3,normal,RSSSF
+2022-0035,Žalgiris,Fabien Ourega,8,,normal,RSSSF
+2022-0035,Žalgiris,Saulius Mikoliūnas,41,,normal,RSSSF
+2022-0035,Žalgiris,Mathias Oyewusi,48,,normal,RSSSF
+2022-0035,Žalgiris,Mantas Kuklys,67,,normal,RSSSF
+2022-0035,Žalgiris,Marko Milićković,90,,normal,RSSSF
+2022-0036,Banga Gargždai,Shogo Yoshikawa,23,,penalti,RSSSF
+2022-0036,Banga Gargždai,Pijus Srėbalius,73,,normal,RSSSF
+2022-0036,Banga Gargždai,Robertas Vėževičius,90,5,normal,RSSSF
+2022-0036,Kauno Žalgiris,Mohamed Bahlouli,19,,normal,RSSSF
+2022-0037,Panevėžys,Elivelton Dantas,30,,normal,RSSSF
+2022-0037,Panevėžys,Nasko Milev,39,,normal,RSSSF
+2022-0037,Panevėžys,Ariagner Smith,62,,normal,RSSSF
+2022-0038,Hegelmann,Lazar Sajčić,60,,normal,RSSSF
+2022-0038,Riteriai,Gytis Paulauskas,45,,normal,RSSSF
+2022-0039,Džiugas Telšiai,Jorge Eduardo,78,,normal,RSSSF
+2022-0041,Riteriai,Dmytro Bilonoh,62,,normal,RSSSF
+2022-0043,Hegelmann,Ibrahim Olaosebikan,68,,normal,RSSSF
+2022-0043,Hegelmann,Hugo Figueredo,90,1,normal,RSSSF
+2022-0043,Žalgiris,Josip Tadić,36,,normal,RSSSF
+2022-0043,Žalgiris,Renan Oliveira,65,,normal,RSSSF
+2022-0044,Panevėžys,Nasko Milev,23,,normal,RSSSF
+2022-0044,Panevėžys,Wanderson Melo,79,,normal,RSSSF
+2022-0045,Sūduva,Kule Mbombo,44,,normal,RSSSF
+2022-0045,Sūduva,Saïd Hamulić,90,5,normal,RSSSF
+2022-0047,Kauno Žalgiris,Michael Thuíque,67,,normal,RSSSF
+2022-0047,Hegelmann,Vilius Armanavičius,6,,penalti,RSSSF
+2022-0047,Hegelmann,Hugo Figueredo,25,,normal,RSSSF
+2022-0047,Hegelmann,Lazar Sajčić,54,,normal,RSSSF
+2022-0048,Žalgiris,Nicolás Gorobsov,5,,normal,RSSSF
+2022-0048,Žalgiris,Mantas Kuklys,16,,normal,RSSSF
+2022-0048,Žalgiris,Renan Oliveira,20,,normal,RSSSF
+2022-0048,Žalgiris,Josip Tadić,52,,normal,RSSSF
+2022-0048,Žalgiris,Francis Kyeremeh,68,,normal,RSSSF
+2022-0049,Panevėžys,Rokas Stanulevičius,8,,normal,RSSSF
+2022-0049,Panevėžys,Elivelto Dantas,45,,normal,RSSSF
+2022-0049,Panevėžys,Ernestas Veliulis,79,,normal,RSSSF
+2022-0050,Sūduva,Kule Mbombo,57,,normal,RSSSF
+2022-0050,Sūduva,Rokas Lekiatas,84,,contra,RSSSF
+2022-0051,Žalgiris,Ovidijus Verbickas,33,,normal,RSSSF
+2022-0052,Hegelmann,Augustinas Klimavičius,6,,normal,RSSSF
+2022-0052,Hegelmann,Mantas Fridrikas,30,,normal,RSSSF
+2022-0052,Hegelmann,Vilius Armanavičius,55,,penalti,RSSSF
+2022-0052,Hegelmann,Alex Souza,65,,normal,RSSSF
+2022-0053,Kauno Žalgiris,Moussa Sangare,58,,normal,RSSSF
+2022-0053,Kauno Žalgiris,Michael Thuíque,78,,normal,RSSSF
+2022-0053,Panevėžys,Nasko Milev,7,,normal,RSSSF
+2022-0054,Sūduva,Saïd Hamulić,40,,normal,RSSSF
+2022-0055,Riteriai,Dominykas Barauskas,21,,normal,RSSSF
+2022-0055,Riteriai,Dmytro Bilonoh,64,,normal,RSSSF
+2022-0055,Riteriai,Gytis Paulauskas,73,,normal,RSSSF
+2022-0056,FA Šiauliai,Justas Petravičius,34,,normal,RSSSF
+2022-0056,FA Šiauliai,Justas Petravičius,47,,normal,RSSSF
+2022-0056,FA Šiauliai,Deividas Dovydaitis,65,,normal,RSSSF
+2022-0057,Panevėžys,Rokas Stanulevičius,56,,normal,RSSSF
+2022-0057,Hegelmann,Lazar Sajčić,37,,normal,RSSSF
+2022-0058,Džiugas Telšiai,Péricles Maier,55,,normal,RSSSF
+2022-0058,Kauno Žalgiris,Mohamed Bahlouli,23,,normal,RSSSF
+2022-0058,Kauno Žalgiris,Mohamed Bahlouli,59,,normal,RSSSF
+2022-0059,Sūduva,Saïd Hamulić,66,,penalti,RSSSF
+2022-0059,Riteriai,Artūr Dolžnikov,79,,normal,RSSSF
+2022-0060,Žalgiris,Petar Mamić,4,,normal,RSSSF
+2022-0060,Žalgiris,Nemanja Ljubisavljević,90,8,normal,RSSSF
+2022-0060,Banga Gargždai,Gonçalo Vieira,41,,normal,RSSSF
+2022-0061,Banga Gargždai,Valdas Paulauskas,18,,normal,RSSSF
+2022-0061,Jonava,Vladyslav Khameliuk,3,,normal,RSSSF
+2022-0062,Sūduva,Saïd Hamulić,22,,normal,RSSSF
+2022-0062,Sūduva,Saïd Hamulić,34,,normal,RSSSF
+2022-0062,Sūduva,Vaidas Slavickas,26,,normal,RSSSF
+2022-0063,Žalgiris,Mathias Oyewusi,35,,normal,RSSSF
+2022-0065,Panevėžys,Ariagner Smith,90,,normal,RSSSF
+2022-0066,Hegelmann,Augustinas Klimavičius,11,,normal,RSSSF
+2022-0066,Hegelmann,Vilius Armanavičius,62,,normal,RSSSF
+2022-0067,Sūduva,Olivier Rommens,42,,normal,RSSSF
+2022-0067,Sūduva,Xabi Auzmendi,45,1,normal,RSSSF
+2022-0067,Panevėžys,Wanderson Melo,12,,normal,RSSSF
+2022-0068,FA Šiauliai,Rokas Lekiatas,85,,normal,RSSSF
+2022-0068,Banga Gargždai,Renan Paulino,24,,normal,RSSSF
+2022-0069,Žalgiris,Renan Oliveira,2,,normal,RSSSF
+2022-0069,Kauno Žalgiris,Marko Pejić,4,,normal,RSSSF
+2022-0069,Kauno Žalgiris,Moussa Sangare,49,,normal,RSSSF
+2022-0070,Riteriai,Plamen Dimov,4,,normal,RSSSF
+2022-0071,Banga Gargždai,Modestas Vainikaitis,89,,normal,RSSSF
+2022-0072,Džiugas Telšiai,Ivo Braz,37,,normal,RSSSF
+2022-0072,Džiugas Telšiai,Vaidas Slavickas,57,,contra,RSSSF
+2022-0072,Sūduva,Kule Mbombo,26,,normal,RSSSF
+2022-0072,Sūduva,Kule Mbombo,83,,penalti,RSSSF
+2022-0073,Riteriai,Gytis Paulauskas,47,,normal,RSSSF
+2022-0073,FA Šiauliai,Daniel Romanovskij,65,,normal,RSSSF
+2022-0074,Kauno Žalgiris,Lucas Martorell,37,,contra,RSSSF
+2022-0074,Kauno Žalgiris,Linas Pilibaitis,46,,normal,RSSSF
+2022-0074,Kauno Žalgiris,Moussa Sangare,59,,normal,RSSSF
+2022-0074,Kauno Žalgiris,Michael Thuíque,85,,normal,RSSSF
+2022-0075,Žalgiris,Renan Oliveira,9,,normal,RSSSF
+2022-0075,Žalgiris,Renan Oliveira,27,,normal,RSSSF
+2022-0076,Riteriai,Rokas Filipavičius,47,,normal,RSSSF
+2022-0076,Riteriai,Tomáš Vestenický,69,,normal,RSSSF
+2022-0076,Riteriai,Gytis Paulauskas,84,,normal,RSSSF
+2022-0076,Riteriai,Dmytro Bilonoh,90,1,normal,RSSSF
+2022-0077,Hegelmann,Augustinas Klimavičius,46,,normal,RSSSF
+2022-0077,Hegelmann,Alex Souza,73,,normal,RSSSF
+2022-0077,Sūduva,Saïd Hamulić,69,,normal,RSSSF
+2022-0077,Sūduva,Aleksandar Živanović,85,,normal,RSSSF
+2022-0078,Kauno Žalgiris,Karolis Šilkaitis,30,,normal,RSSSF
+2022-0079,Panevėžys,Wanderson Melo,9,,normal,RSSSF
+2022-0079,Panevėžys,Ariagner Smith,11,,normal,RSSSF
+2022-0079,Panevėžys,Ariagner Smith,68,,normal,RSSSF
+2022-0079,Panevėžys,Joshua Akpudje,32,,normal,RSSSF
+2022-0079,Panevėžys,Aironas Trakšelis,49,,normal,RSSSF
+2022-0080,Žalgiris,Renan Oliveira,54,,normal,RSSSF
+2022-0080,Žalgiris,Josip Tadić,57,,normal,RSSSF
+2022-0080,Džiugas Telšiai,Jorge Eduardo,75,,normal,RSSSF
+2022-0081,Panevėžys,Ariagner Smith,9,,normal,RSSSF
+2022-0081,FA Šiauliai,Deividas Šešplaukis,45,3,normal,RSSSF
+2022-0081,FA Šiauliai,Deividas Šešplaukis,49,,normal,RSSSF
+2022-0082,Hegelmann,Alex Souza,8,,normal,RSSSF
+2022-0082,Hegelmann,Augustinas Klimavičius,26,,normal,RSSSF
+2022-0082,Hegelmann,Augustinas Klimavičius,62,,normal,RSSSF
+2022-0083,Džiugas Telšiai,Dovydas Virkšas,30,,normal,RSSSF
+2022-0083,Džiugas Telšiai,Péricles Maier,74,,penalti,RSSSF
+2022-0084,Kauno Žalgiris,Karolis Šilkaitis,89,,normal,RSSSF
+2022-0084,Banga Gargždai,Shogo Yoshikawa,22,,penalti,RSSSF
+2022-0085,Žalgiris,Nicolás Gorobsov,37,,normal,RSSSF
+2022-0085,Žalgiris,Renan Oliveira,41,,normal,RSSSF
+2022-0085,Žalgiris,Fabien Ourega,64,,normal,RSSSF
+2022-0085,Žalgiris,Francis Kyeremeh,80,,normal,RSSSF
+2022-0085,Žalgiris,Francis Kyeremeh,85,,normal,RSSSF
+2022-0086,Žalgiris,Renan Oliveira,8,,normal,RSSSF
+2022-0086,Žalgiris,Gustas Jarusevičius,62,,normal,RSSSF
+2022-0086,Hegelmann,Yukiyoshi Karashima,85,,normal,RSSSF
+2022-0087,Banga Gargždai,Vaidas Magdušauskas,18,,normal,RSSSF
+2022-0087,Panevėžys,Ariagner Smith,12,,normal,RSSSF
+2022-0087,Panevėžys,Wanderson Melo,79,,normal,RSSSF
+2022-0088,Sūduva,Kule Mbombo,48,,normal,RSSSF
+2022-0088,Sūduva,Kule Mbombo,74,,normal,RSSSF
+2022-0088,Sūduva,Tiago Almeida,63,,normal,RSSSF
+2022-0088,Sūduva,Giedrius Matulevičius,86,,normal,RSSSF
+2022-0089,Riteriai,Lucas Dias,75,,penalti,RSSSF
+2022-0089,Kauno Žalgiris,Linas Pilibaitis,90,2,normal,RSSSF
+2022-0090,FA Šiauliai,Olexiy Shchebetun,13,,penalti,RSSSF
+2022-0090,FA Šiauliai,Olexiy Shchebetun,17,,normal,RSSSF
+2022-0090,FA Šiauliai,Olexiy Shchebetun,89,,normal,RSSSF
+2022-0090,Džiugas Telšiai,Yudai Koike,18,,normal,RSSSF
+2022-0090,Džiugas Telšiai,Jorge Eduardo,69,,normal,RSSSF
+2022-0091,Hegelmann,Vilius Armanavičius,19,,normal,RSSSF
+2022-0091,Hegelmann,Vilius Armanavičius,36,,normal,RSSSF
+2022-0091,Hegelmann,Vilius Armanavičius,64,,normal,RSSSF
+2022-0091,Hegelmann,Vilius Armanavičius,83,,penalti,RSSSF
+2022-0091,Hegelmann,Yukiyoshi Karashima,59,,normal,RSSSF
+2022-0092,Sūduva,Xabi Auzmendi,20,,penalti,RSSSF
+2022-0092,Sūduva,Xabi Auzmendi,73,,normal,RSSSF
+2022-0092,FA Šiauliai,Olexiy Shchebetun,50,,penalti,RSSSF
+2022-0093,Džiugas Telšiai,Akseli Kalermo,70,,contra,RSSSF
+2022-0093,Riteriai,Lucas Dias,38,,normal,RSSSF
+2022-0093,Riteriai,Rokas Filipavičius,82,,normal,RSSSF
+2022-0093,Riteriai,Rokas Filipavičius,90,2,normal,RSSSF
+2022-0093,Riteriai,Tomas Dombrauskis,90,4,normal,RSSSF
+2022-0094,FA Šiauliai,Olexiy Shchebetun,11,,normal,RSSSF
+2022-0094,FA Šiauliai,Deividas Šešplaukis,16,,normal,RSSSF
+2022-0094,FA Šiauliai,Deividas Šešplaukis,61,,normal,RSSSF
+2022-0094,Riteriai,Artūr Dolžnikov,5,,normal,RSSSF
+2022-0094,Riteriai,Dmytro Bilonoh,83,,normal,RSSSF
+2022-0095,Hegelmann,Matheus Marcondele,18,,normal,RSSSF
+2022-0095,Hegelmann,Gavi Thompson,27,,normal,RSSSF
+2022-0095,Hegelmann,Alex Souza,43,,normal,RSSSF
+2022-0095,Hegelmann,Ibrahim Olaosebikan,55,,normal,RSSSF
+2022-0095,Hegelmann,Ignas Kružikas,59,,normal,RSSSF
+2022-0095,Hegelmann,Tslil Nekhemya,71,,normal,RSSSF
+2022-0096,Banga Gargždai,Ignas Venckus,90,3,normal,RSSSF
+2022-0097,Riteriai,Valdemar Borovskij,22,,normal,RSSSF
+2022-0097,Riteriai,Rokas Filipavičius,90,6,normal,RSSSF
+2022-0097,Džiugas Telšiai,Dovydas Virkšas,44,,normal,RSSSF
+2022-0098,Jonava,Juozas Lubas,73,,normal,RSSSF
+2022-0098,FA Šiauliai,Olexiy Shchebetun,45,3,penalti,RSSSF
+2022-0098,FA Šiauliai,Daniel Romanovskij,68,,normal,RSSSF
+2022-0098,FA Šiauliai,Daniel Romanovskij,87,,normal,RSSSF
+2022-0099,Panevėžys,Nasko Milev,20,,normal,RSSSF
+2022-0099,Panevėžys,Edvinas Girdvainis,57,,contra,RSSSF
+2022-0099,Kauno Žalgiris,Gratas Sirgėdas,90,6,normal,RSSSF
+2022-0100,Banga Gargždai,Robertas Vėževičius,85,,normal,RSSSF
+2022-0100,Hegelmann,Vilius Armanavičius,65,,normal,RSSSF
+2022-0101,Banga Gargždai,Darius Zubauskas,52,,normal,RSSSF
+2022-0101,Džiugas Telšiai,Aivars Emsis,69,,normal,RSSSF
+2022-0102,Riteriai,Rokas Filipavičius,25,,normal,RSSSF
+2022-0102,Riteriai,Rokas Filipavičius,35,,normal,RSSSF
+2022-0102,Riteriai,Rokas Filipavičius,53,,normal,RSSSF
+2022-0102,FA Šiauliai,Olexiy Shchebetun,83,,normal,RSSSF
+2022-0103,Hegelmann,Mantas Fridrikas,10,,normal,RSSSF
+2022-0104,Kauno Žalgiris,Anton Fase,17,,normal,RSSSF
+2022-0104,Kauno Žalgiris,Edvinas Girdvainis,64,,normal,RSSSF
+2022-0104,Sūduva,Kule Mbombo,29,,penalti,RSSSF
+2022-0104,Sūduva,Xabi Auzmendi,45,1,normal,RSSSF
+2022-0106,Džiugas Telšiai,Léo Antônio,9,,penalti,RSSSF
+2022-0106,Džiugas Telšiai,Olexiy Zbun,28,,normal,RSSSF
+2022-0106,Jonava,Juan Jorrín,76,,normal,RSSSF
+2022-0106,Jonava,Juan Jorrín,86,,normal,RSSSF
+2022-0107,Žalgiris,Fabien Ourega,59,,normal,RSSSF
+2022-0107,Žalgiris,Marko Milićković,82,,normal,RSSSF
+2022-0107,Banga Gargždai,Karolis Žebrauskas,83,,normal,RSSSF
+2022-0108,Kauno Žalgiris,Divine Naah,7,,normal,RSSSF
+2022-0108,Kauno Žalgiris,Michael Thuíque,87,,normal,RSSSF
+2022-0109,Sūduva,Linas Klimavičius,27,,contra,RSSSF
+2022-0109,Sūduva,Linas Klimavičius,59,,contra,RSSSF
+2022-0109,Sūduva,Giedrius Matulevičius,45,,normal,RSSSF
+2022-0109,Sūduva,Kule Mbombo,62,,normal,RSSSF
+2022-0109,Panevėžys,Seydina Keita,69,,normal,RSSSF
+2022-0110,Hegelmann,Klaudijus Upstas,30,,normal,RSSSF
+2022-0110,Hegelmann,Alex Souza,40,,normal,RSSSF
+2022-0110,Hegelmann,Lazar Sajčić,55,,normal,RSSSF
+2022-0110,Hegelmann,Samuel Odeoibo,62,,normal,RSSSF
+2022-0110,Hegelmann,Salif Cissé,78,,normal,RSSSF
+2022-0111,Jonava,Genaras Samsonik,35,,normal,RSSSF
+2022-0111,Kauno Žalgiris,Anton Fase,43,,normal,RSSSF
+2022-0111,Kauno Žalgiris,Edvinas Kloniūnas,49,,normal,RSSSF
+2022-0112,Panevėžys,Pijus Širvys,90,,normal,RSSSF
+2022-0112,FA Šiauliai,Matijus Remeikis,18,,contra,RSSSF
+2022-0112,FA Šiauliai,Deividas Šešplaukis,90,5,normal,RSSSF
+2022-0114,Riteriai,Artūr Dolžnikov,1,,normal,RSSSF
+2022-0114,Žalgiris,Deividas Malžinskas,6,,contra,RSSSF
+2022-0114,Žalgiris,Renan Oliveira,39,,penalti,RSSSF
+2022-0114,Žalgiris,Renan Oliveira,68,,normal,RSSSF
+2022-0114,Žalgiris,Josip Tadić,56,,normal,RSSSF
+2022-0114,Žalgiris,Mathias Oyewusi,87,,normal,RSSSF
+2022-0115,FA Šiauliai,Daniel Romanovskij,26,,normal,RSSSF
+2022-0115,FA Šiauliai,Olexiy Shchebetun,76,,penalti,RSSSF
+2022-0115,Džiugas Telšiai,Léo Antônio,30,,penalti,RSSSF
+2022-0115,Džiugas Telšiai,Léo Antônio,33,,normal,RSSSF
+2022-0116,Hegelmann,Samuel Odeoibo,26,,normal,RSSSF
+2022-0116,Kauno Žalgiris,Anton Fase,71,,normal,RSSSF
+2022-0117,Panevėžys,Ariagner Smith,24,,normal,RSSSF
+2022-0117,Panevėžys,Jeffrey Sarpong,45,1,normal,RSSSF
+2022-0117,Banga Gargždai,Renan Paulino,58,,normal,RSSSF
+2022-0118,Sūduva,Danylo Kondrakov,36,,normal,RSSSF
+2022-0118,Sūduva,Xabi Auzmendi,68,,normal,RSSSF
+2022-0118,Riteriai,Rokas Filipavičius,11,,normal,RSSSF
+2022-0119,Žalgiris,Renan Oliveira,38,,normal,RSSSF
+2022-0119,Žalgiris,Josip Tadić,59,,penalti,RSSSF
+2022-0119,Žalgiris,Josip Tadić,81,,normal,RSSSF
+2022-0119,Jonava,Marius Ganusauskas,87,,normal,RSSSF
+2022-0120,Riteriai,Dejan Milićević,26,,normal,RSSSF
+2022-0121,Sūduva,Kule Mbombo,7,,normal,RSSSF
+2022-0121,Sūduva,Kule Mbombo,37,,normal,RSSSF
+2022-0122,Panevėžys,Nasko Milev,13,,normal,RSSSF
+2022-0122,Panevėžys,Nasko Milev,38,,normal,RSSSF
+2022-0122,Panevėžys,Adnan Bašić,90,2,normal,RSSSF
+2022-0122,Džiugas Telšiai,Aldaír Ferreira,69,,normal,RSSSF
+2022-0122,Džiugas Telšiai,Noel Mbo,70,,normal,RSSSF
+2022-0123,Kauno Žalgiris,Anton Fase,42,,normal,RSSSF
+2022-0123,Kauno Žalgiris,Nerijus Valskis,55,,normal,RSSSF
+2022-0123,Kauno Žalgiris,Sincere Seth,82,,normal,RSSSF
+2022-0124,Hegelmann,Lazar Sajčić,20,,normal,RSSSF
+2022-0124,Žalgiris,Ivan Tatomirović,35,,normal,RSSSF
+2022-0124,Žalgiris,Mathias Oyewusi,37,,normal,RSSSF
+2022-0124,Žalgiris,Marko Milićković,45,3,normal,RSSSF
+2022-0124,Žalgiris,Fabien Ourega,72,,normal,RSSSF
+2022-0125,Hegelmann,Matheus Marcondele,62,,normal,RSSSF
+2022-0125,Panevėžys,Jeffrey Sarpong,26,,normal,RSSSF
+2022-0126,Džiugas Telšiai,Noel Mbo,88,,normal,RSSSF
+2022-0126,Žalgiris,Renan Oliveira,41,,normal,RSSSF
+2022-0127,Riteriai,Gytis Paulauskas,52,,normal,RSSSF
+2022-0127,Riteriai,Matas Ramanauskas,65,,normal,RSSSF
+2022-0127,Jonava,Tadas Eliošius,12,,normal,RSSSF
+2022-0128,Kauno Žalgiris,Michael Thuíque,71,,normal,RSSSF
+2022-0129,Sūduva,Olivier Rommens,38,,normal,RSSSF
+2022-0129,Sūduva,Danylo Kondrakov,60,,normal,RSSSF
+2022-0129,Hegelmann,Vilius Armanavičius,72,,penalti,RSSSF
+2022-0130,Banga Gargždai,Robertas Vėževičius,18,,normal,RSSSF
+2022-0130,Banga Gargždai,Robertas Vėževičius,20,,normal,RSSSF
+2022-0130,Banga Gargždai,Robertas Vėževičius,41,,normal,RSSSF
+2022-0130,Banga Gargždai,Robertas Vėževičius,44,,normal,RSSSF
+2022-0130,Banga Gargždai,Ignas Venckus,74,,normal,RSSSF
+2022-0131,Kauno Žalgiris,Tomas Rapalavičius,14,,contra,RSSSF
+2022-0131,Kauno Žalgiris,Edvinas Girdvainis,52,,normal,RSSSF
+2022-0131,Kauno Žalgiris,Nerijus Valskis,59,,normal,RSSSF
+2022-0131,Kauno Žalgiris,Nerijus Valskis,64,,normal,RSSSF
+2022-0131,Kauno Žalgiris,Anton Fase,61,,normal,RSSSF
+2022-0131,Džiugas Telšiai,Domas Jankevičius,82,,normal,RSSSF
+2022-0132,Riteriai,Nemanja Lakić-Pesić,89,,normal,RSSSF
+2022-0133,Džiugas Telšiai,Olexiy Zbun,22,,normal,RSSSF
+2022-0133,Džiugas Telšiai,Aldaír Ferreira,62,,normal,RSSSF
+2022-0133,Sūduva,Giedrius Matulevičius,55,,normal,RSSSF
+2022-0134,Jonava,Tadas Eliošius,14,,normal,RSSSF
+2022-0134,Panevėžys,Elivelto Dantas,18,,penalti,RSSSF
+2022-0135,FA Šiauliai,Daniel Romanovskij,54,,normal,RSSSF
+2022-0135,Banga Gargždai,Rimvydas Sadauskas,59,,contra,RSSSF
+2022-0136,Žalgiris,Kipras Kažukolovas,85,,normal,RSSSF
+2022-0136,Žalgiris,Renan Oliveira,90,3,normal,RSSSF
+2022-0138,Kauno Žalgiris,Linas Pilibaitis,15,,penalti,RSSSF
+2022-0138,Kauno Žalgiris,Gratas Sirgėdas,49,,penalti,RSSSF
+2022-0138,Jonava,Vadym Mashchenko,5,,normal,RSSSF
+2022-0139,Hegelmann,Alex Souza,45,,normal,RSSSF
+2022-0140,FA Šiauliai,Daniel Romanovskij,60,,normal,RSSSF
+2022-0141,Sūduva,Markas Beneta,12,,normal,RSSSF
+2022-0141,Sūduva,Danylo Kondrakov,24,,penalti,RSSSF
+2022-0142,Žalgiris,Mathias Oyewusi,25,,normal,RSSSF
+2022-0142,Žalgiris,Donatas Kazlauskas,35,,normal,RSSSF
+2022-0142,Žalgiris,Renan Oliveira,90,3,normal,RSSSF
+2022-0142,Riteriai,Mindaugas Grigaravičius,63,,penalti,RSSSF
+2022-0143,Žalgiris,Aleksandar Živanović,23,,contra,RSSSF
+2022-0144,Hegelmann,Vilius Armanavičius,15,,penalti,RSSSF
+2022-0144,Hegelmann,Alex Souza,68,,normal,RSSSF
+2022-0144,FA Šiauliai,Olexiy Shchebetun,64,,normal,RSSSF
+2022-0145,Džiugas Telšiai,Olexiy Zbun,21,,normal,RSSSF
+2022-0146,Panevėžys,Jeffrey Sarpong,90,4,normal,RSSSF
+2022-0146,Panevėžys,Jeffrey Sarpong,90,6,normal,RSSSF
+2022-0147,Džiugas Telšiai,Olexiy Zbun,69,,normal,RSSSF
+2022-0148,Banga Gargždai,Valdas Paulauskas,90,3,normal,RSSSF
+2022-0148,Panevėžys,Nasko Milev,14,,normal,RSSSF
+2022-0149,Žalgiris,Nahuel Machado,10,,contra,RSSSF
+2022-0149,Žalgiris,Francis Kyeremeh,17,,normal,RSSSF
+2022-0149,Žalgiris,Renan Oliveira,41,,normal,RSSSF
+2022-0149,Žalgiris,Donatas Kazlauskas,50,,normal,RSSSF
+2022-0150,Kauno Žalgiris,Anton Fase,31,,normal,RSSSF
+2022-0150,Hegelmann,Tslil Nekhemya,43,,normal,RSSSF
+2022-0151,Riteriai,Deimantas Rimpa,14,,normal,RSSSF
+2022-0151,Riteriai,Nemanja Lakić-Pesić,90,6,normal,RSSSF
+2022-0151,Sūduva,Nicolas Taravel,20,,normal,RSSSF
+2022-0151,Sūduva,Aleksandar Živanović,28,,normal,RSSSF
+2022-0151,Sūduva,Aleksandar Živanović,43,,normal,RSSSF
+2022-0152,FA Šiauliai,Eligijus Jankauskas,10,,normal,RSSSF
+2022-0152,FA Šiauliai,Gabrielius Micevičius,43,,normal,RSSSF
+2022-0153,Žalgiris,Donatas Kazlauskas,45,,normal,RSSSF
+2022-0154,Kauno Žalgiris,Nerijus Valskis,32,,normal,RSSSF
+2022-0154,Kauno Žalgiris,Divine Naah,42,,normal,RSSSF
+2022-0155,Riteriai,Dmytro Bilonoh,68,,normal,RSSSF
+2022-0155,Riteriai,Dmytro Bilonoh,90,3,normal,RSSSF
+2022-0155,Banga Gargždai,Robertas Vėževičius,69,,normal,RSSSF
+2022-0155,Banga Gargždai,Carlos Eduardo,90,10,penalti,RSSSF
+2022-0157,Kauno Žalgiris,Anton Fase,25,,normal,RSSSF
+2022-0158,Sūduva,Danylo Kondrakov,52,,normal,RSSSF
+2022-0159,Žalgiris,Donatas Kazlauskas,35,,normal,RSSSF
+2022-0159,Žalgiris,Mathias Oyewusi,63,,normal,RSSSF
+2022-0159,Hegelmann,Vilius Armanavičius,26,,normal,RSSSF
+2022-0160,FA Šiauliai,Eligijus Jankauskas,38,,normal,RSSSF
+2022-0160,FA Šiauliai,Daniel Romanovskij,41,,normal,RSSSF
+2022-0161,Riteriai,Dejan Milićević,47,,penalti,RSSSF
+2022-0161,Riteriai,Artūr Dolžnikov,77,,normal,RSSSF
+2022-0161,Riteriai,Rokas Filipavičius,83,,normal,RSSSF
+2022-0162,Kauno Žalgiris,Anton Fase,32,,normal,RSSSF
+2022-0162,Kauno Žalgiris,Mohamed Bahlouli,52,,normal,RSSSF
+2022-0162,Kauno Žalgiris,Philipp Schellnegger,73,,normal,RSSSF
+2022-0163,Panevėžys,Jovan Čađenović,7,,penalti,RSSSF
+2022-0163,Panevėžys,Elivelto Dantas,17,,normal,RSSSF
+2022-0163,Panevėžys,Jeffrey Sarpong,90,5,normal,RSSSF
+2022-0163,Hegelmann,Alex Souza,19,,normal,RSSSF
+2022-0164,Žalgiris,Marko Milićković,14,,normal,RSSSF
+2022-0164,Žalgiris,Fabien Ourega,39,,normal,RSSSF
+2022-0164,Žalgiris,Meinardas Mikulėnas,61,,normal,RSSSF
+2022-0164,Žalgiris,Meinardas Mikulėnas,86,,normal,RSSSF
+2022-0164,Žalgiris,Vilius Piliukaitis,74,,normal,RSSSF
+2022-0164,Žalgiris,Matas Vareika,89,,normal,RSSSF
+2022-0166,Sūduva,Xabi Auzmendi,37,,penalti,RSSSF
+2022-0166,Žalgiris,Mathias Oyewusi,21,,normal,RSSSF
+2022-0166,Žalgiris,Mathias Oyewusi,58,,normal,RSSSF
+2022-0167,Riteriai,Mindaugas Grigaravičius,60,,normal,RSSSF
+2022-0167,Riteriai,Dmytro Bilonoh,80,,normal,RSSSF
+2022-0168,Panevėžys,Ulysse Diallo,45,1,normal,RSSSF
+2022-0169,Banga Gargždai,Valdas Paulauskas,13,,normal,RSSSF
+2022-0169,Banga Gargždai,Robertas Vėževičius,80,,normal,RSSSF
+2022-0170,Kauno Žalgiris,Gratas Sirgėdas,33,,penalti,RSSSF
+2022-0170,Kauno Žalgiris,Egidijus Vaitkūnas,69,,normal,RSSSF
+2022-0170,Kauno Žalgiris,Linas Pilibaitis,78,,normal,RSSSF
+2022-0171,FA Šiauliai,Olexiy Shchebetun,28,,penalti,RSSSF
+2022-0171,FA Šiauliai,Olexiy Shchebetun,69,,normal,RSSSF
+2022-0171,FA Šiauliai,Eligijus Jankauskas,52,,normal,RSSSF
+2022-0172,Hegelmann,Augustinas Klimavičius,21,,normal,RSSSF
+2022-0172,Hegelmann,Yukiyoshi Karashima,23,,normal,RSSSF
+2022-0173,Riteriai,Rokas Filipavičius,45,1,normal,RSSSF
+2022-0173,Riteriai,Mindaugas Grigaravičius,54,,normal,RSSSF
+2022-0173,Panevėžys,Ulysse Diallo,28,,normal,RSSSF
+2022-0174,Žalgiris,Petar Mamić,21,,normal,RSSSF
+2022-0174,Žalgiris,Renan Oliveira,35,,penalti,RSSSF
+2022-0175,Žalgiris,Kipras Kažukolovas,10,,normal,RSSSF
+2022-0175,Žalgiris,Kipras Kažukolovas,43,,normal,RSSSF
+2022-0175,Žalgiris,Meinardas Mikulėnas,32,,normal,RSSSF
+2022-0175,Žalgiris,Mathias Oyewusi,77,,normal,RSSSF
+2022-0175,Žalgiris,Renan Oliveira,87,,penalti,RSSSF
+2022-0176,Banga Gargždai,Ernestas Stočkūnas,25,,normal,RSSSF
+2022-0176,Banga Gargždai,Robertas Vėževičius,50,,normal,RSSSF
+2022-0176,FA Šiauliai,Daniel Romanovskij,11,,normal,RSSSF
+2022-0176,FA Šiauliai,Olexiy Shchebetun,31,,normal,RSSSF
+2022-0176,FA Šiauliai,Olexiy Shchebetun,38,,normal,RSSSF
+2022-0177,Hegelmann,Samuel Odeoibo,58,,normal,RSSSF
+2022-0177,Hegelmann,Yukiyoshi Karashima,68,,normal,RSSSF
+2022-0177,Riteriai,Mindaugas Grigaravičius,51,,normal,RSSSF
+2022-0177,Riteriai,Gytis Paulauskas,54,,normal,RSSSF
+2022-0178,Panevėžys,Elivelto Dantas,18,,normal,RSSSF
+2022-0178,Panevėžys,Ergys Kaçe,29,,normal,RSSSF
+2022-0178,Jonava,Juozas Lubas,11,,normal,RSSSF
+2022-0179,Sūduva,Tomas Rapalavičius,35,,contra,RSSSF
+2022-0179,Džiugas Telšiai,Jurgis Jankauskas,70,,normal,RSSSF
+2022-0180,Žalgiris,Donatas Kazlauskas,76,,normal,RSSSF
+2022-0180,Žalgiris,Ovidijus Verbickas,83,,normal,RSSSF
+2022-0180,Kauno Žalgiris,Philipp Schellnegger,1,,normal,RSSSF
+2022-0180,Kauno Žalgiris,Gratas Sirgėdas,35,,penalti,RSSSF
+2022-0180,Kauno Žalgiris,Anton Fase,51,,normal,RSSSF
+2026-0001,Žalgiris,Liviu Antal,24,,penalti,RSSSF
+2026-0001,Žalgiris,Nikola Petković,79,,normal,RSSSF
+2026-0001,Džiugas Telšiai,Denys Bunčukov,40,,normal,RSSSF
+2026-0001,Džiugas Telšiai,Ibrahim Cissé,89,,normal,RSSSF
+2026-0001,Džiugas Telšiai,Ronald Sobowale,90,6,normal,RSSSF
+2026-0002,Banga Gargždai,Aaron Olugbogi,60,,penalti,RSSSF
+2026-0002,Banga Gargždai,Ignas Venckus,74,,normal,RSSSF
+2026-0004,TransINVEST,Edvinas Girdvainis,1,,normal,RSSSF
+2026-0004,TransINVEST,Xabi Auzmendi,58,,normal,RSSSF
+2026-0004,FA Šiauliai,Daniel Romanovskij,60,,normal,RSSSF
+2026-0004,FA Šiauliai,Patrikas Pranckus,62,,normal,RSSSF
+2026-0006,Žalgiris,Deividas Šešplaukis,37,,normal,RSSSF
+2026-0006,Žalgiris,Deividas Šešplaukis,48,,normal,RSSSF
+2026-0006,Žalgiris,Justinas Januševskij,50,,contra,RSSSF
+2026-0006,Žalgiris,Juryj Kiendyš,64,,normal,RSSSF
+2026-0006,Panevėžys,Rokas Rasimavičius,16,,normal,RSSSF
+2026-0007,Hegelmann,Abdel K. Njoya,25,,normal,RSSSF
+2026-0007,Džiugas Telšiai,Ronald Sobowale,73,,normal,RSSSF
+2026-0008,Kauno Žalgiris,Motiejus Burba,36,,normal,RSSSF
+2026-0011,Džiugas Telšiai,Valentino Vermeulen,31,,normal,RSSSF
+2026-0011,Kauno Žalgiris,Fabien Ourega,9,,normal,RSSSF
+2026-0011,Kauno Žalgiris,Léo Ribeiro,78,,normal,RSSSF
+2026-0012,Žalgiris,Liviu Antal,7,,penalti,RSSSF
+2026-0012,Žalgiris,Liviu Antal,37,,penalti,RSSSF
+2026-0013,Panevėžys,Rokas Rasimavičius,45,,normal,RSSSF
+2026-0013,Hegelmann,Abdel K. Njoya,90,3,normal,RSSSF
+2026-0014,Sūduva,Žygimantas Baltrūnas,34,,normal,RSSSF
+2026-0014,Sūduva,Dominykas Barauskas,69,,contra,RSSSF
+2026-0016,Kauno Žalgiris,Fabien Ourega,8,,normal,RSSSF
+2026-0016,Kauno Žalgiris,Léo Ribeiro,32,,normal,RSSSF
+2026-0016,Kauno Žalgiris,Amine Benchaib,35,,normal,RSSSF
+2026-0016,Kauno Žalgiris,Amine Benchaib,90,,penalti,RSSSF
+2026-0017,Žalgiris,Giedrius Matulevičius,17,,normal,RSSSF
+2026-0018,Hegelmann,Vilius Armanavičius,45,3,penalti,RSSSF
+2026-0018,FA Šiauliai,Chidera Nwoga,87,,normal,RSSSF
+2026-0020,TransINVEST,Jeudi Stevenson,63,,normal,RSSSF
+2026-0022,Džiugas Telšiai,Denys Bunčukov,64,,normal,RSSSF
+2026-0023,Kauno Žalgiris,Léo Ribeiro,3,,normal,RSSSF
+2026-0023,Kauno Žalgiris,Gratas Sirgėdas,38,,normal,RSSSF
+2026-0023,Kauno Žalgiris,Amine Benchaib,57,,normal,RSSSF
+2026-0023,Kauno Žalgiris,Dāvis Ikaunieks,75,,normal,RSSSF
+2026-0023,Kauno Žalgiris,Damjan Pavlović,80,,normal,RSSSF
+2026-0025,Žalgiris,Nikola Petković,25,,normal,RSSSF
+2026-0025,TransINVEST,Xabi Auzmendi,45,1,normal,RSSSF
+2026-0025,TransINVEST,Domantas Šluta,73,,normal,RSSSF
+2026-0027,Panevėžys,Kwadwo Asamoah,81,,normal,RSSSF
+2026-0028,Kauno Žalgiris,Amine Benchaib,65,,penalti,RSSSF
+2026-0028,Sūduva,Steve Lawson,89,,penalti,RSSSF
+2026-0033,Hegelmann,Abdel K. Njoya,45,6,normal,RSSSF
+2026-0033,Hegelmann,Barry Isaac,47,,normal,RSSSF
+2026-0033,Hegelmann,Esmilis Kaušinis,66,,normal,RSSSF
+2026-0033,TransINVEST,Jehor Hlušač,82,,normal,RSSSF
+2026-0034,Džiugas Telšiai,Ibrahim Cissé,74,,penalti,RSSSF
+2026-0035,Kauno Žalgiris,Fabien Ourega,43,,normal,RSSSF
+2026-0035,Kauno Žalgiris,Amine Benchaib,46,,normal,RSSSF
+2026-0035,Kauno Žalgiris,Léo Ribeiro,57,,normal,RSSSF
+2026-0037,Banga Gargždai,Vaidas Magdušauskas,27,,normal,RSSSF
+2026-0037,Banga Gargždai,Vaidas Magdušauskas,74,,normal,RSSSF
+2026-0037,Sūduva,Omran Haydary,70,,normal,RSSSF
+2026-0038,Kauno Žalgiris,Motiejus Burba,6,,normal,RSSSF
+2026-0038,Kauno Žalgiris,Fabien Ourega,31,,normal,RSSSF
+2026-0038,Kauno Žalgiris,Fabien Ourega,58,,normal,RSSSF
+2026-0038,Kauno Žalgiris,Amine Benchaib,39,,normal,RSSSF
+2026-0038,Kauno Žalgiris,Dāvis Ikaunieks,88,,normal,RSSSF
+2026-0039,Džiugas Telšiai,Deitonas Vinckus,90,3,normal,RSSSF
+2026-0040,TransINVEST,Jehor Hlušač,15,,normal,RSSSF
+2026-0040,Panevėžys,Elivelto Dantas,12,,normal,RSSSF
+2026-0040,Panevėžys,Edvin Muratović,35,,penalti,RSSSF
+2026-0042,Žalgiris,Paulius Golubickas,77,,normal,RSSSF
+2026-0042,Banga Gargždai,Simão Júnior,25,,normal,RSSSF
+2026-0043,FA Šiauliai,Nedas Garbaliauskas,50,,normal,RSSSF
+2026-0043,FA Šiauliai,Lazar Vuković,87,,normal,RSSSF
+2026-0043,FA Šiauliai,Rui Batalha,90,,normal,RSSSF
+2026-0043,Panevėžys,Edvin Muratović,40,,penalti,RSSSF
+2026-0044,Kauno Žalgiris,Dāvis Ikaunieks,90,4,penalti,RSSSF
+2026-0044,TransINVEST,Jehor Hlušač,40,,normal,RSSSF
+2026-0044,TransINVEST,Jehor Hlušač,55,,normal,RSSSF
+2026-0045,Sūduva,Faustas Steponavičius,14,,normal,RSSSF
+2026-0045,Sūduva,Steve Lawson,52,,penalti,RSSSF
+2026-0045,Sūduva,Lucky Tom,83,,normal,RSSSF
+2026-0045,Džiugas Telšiai,Ronald Sobowale,17,,normal,RSSSF
+2026-0045,Džiugas Telšiai,Josh Okpolokpo,70,,normal,RSSSF
+2026-0047,Sūduva,Amadou Sabo,19,,normal,RSSSF
+2026-0048,Banga Gargždai,Rokas Filipavičius,59,,normal,RSSSF
+2026-0048,Banga Gargždai,Aaron Olugbogi,66,,normal,RSSSF
+2026-0048,Hegelmann,Vilius Armanavičius,78,,penalti,RSSSF
+2026-0049,Žalgiris,Liviu Antal,30,,penalti,RSSSF
+2026-0049,Žalgiris,Juryj Kiendyš,62,,normal,RSSSF
+2026-0049,Žalgiris,Bryan Teixeira,90,6,normal,RSSSF
+2026-0050,TransINVEST,Stefan Milošević,26,,normal,RSSSF
+2026-0050,TransINVEST,Stefan Milošević,66,,normal,RSSSF
+2026-0050,TransINVEST,Xabi Auzmendi,35,,normal,RSSSF
+2026-0050,TransINVEST,Xabi Auzmendi,67,,normal,RSSSF
+2026-0051,Banga Gargždai,Ignas Venckus,15,,normal,RSSSF
+2026-0051,Banga Gargždai,Misaki Sato,17,,normal,RSSSF
+2026-0051,Kauno Žalgiris,Aldayr Hernández,38,,normal,RSSSF
+2026-0051,Kauno Žalgiris,Anton Tolordava,90,5,normal,RSSSF
+2026-0052,Džiugas Telšiai,Ronald Sobowale,5,,normal,RSSSF
+2026-0052,Džiugas Telšiai,Ronald Sobowale,68,,normal,RSSSF
+2026-0052,Džiugas Telšiai,Denis Ževžikovas,45,,normal,RSSSF
+2026-0053,FA Šiauliai,Patrikas Pranckus,52,,normal,RSSSF
+2026-0053,FA Šiauliai,Karolis Žebrauskas,75,,normal,RSSSF
+2026-0053,Sūduva,Faustas Steponavičius,21,,normal,RSSSF
+2026-0055,Panevėžys,Elivelto Dantas,58,,penalti,RSSSF
+2026-0055,Panevėžys,Isaac Asante,90,4,normal,RSSSF
+2026-0055,Žalgiris,Liviu Antal,45,3,normal,RSSSF
+2026-0056,Kauno Žalgiris,Fabien Ourega,2,,normal,RSSSF
+2026-0056,Kauno Žalgiris,Amine Benchaib,34,,normal,RSSSF
+2026-0056,Džiugas Telšiai,Denis Ževžikovas,56,,normal,RSSSF
+2026-0056,Džiugas Telšiai,Bacary Sané,90,2,normal,RSSSF
+2026-0058,Hegelmann,Matijus Remeikis,6,,normal,RSSSF
+2026-0058,Hegelmann,Matijus Remeikis,57,,normal,RSSSF
+2026-0058,Hegelmann,Abdel K. Njoya,8,,normal,RSSSF
+2026-0058,Panevėžys,Olexandr Kurcev,31,,normal,RSSSF
+2026-0058,Panevėžys,Isaac Asante,90,2,normal,RSSSF
+2026-0059,TransINVEST,Jeudi Stevenson,90,3,normal,RSSSF
+2026-0059,Sūduva,Lucky Tom,84,,normal,RSSSF
+2026-0060,Žalgiris,Grigore Turda,41,,normal,RSSSF
+2026-0060,Žalgiris,Petar Bosančić,50,,normal,RSSSF
+2026-0060,Žalgiris,Nikola Petković,90,4,normal,RSSSF
+2026-0060,FA Šiauliai,Juryj Kiendyš,64,,contra,RSSSF
+2026-0062,Hegelmann,Samuel Oum Gouet,22,,normal,RSSSF
+2026-0062,FA Šiauliai,Rui Batalha,10,,penalti,RSSSF
+2026-0063,Banga Gargždai,Ignas Venckus,42,,normal,RSSSF
+2026-0063,Banga Gargždai,Aaron Appiah,90,6,penalti,RSSSF
+2026-0063,TransINVEST,Jehor Hlušač,3,,normal,RSSSF
+2026-0063,TransINVEST,Hideyasu Tanaka,23,,normal,RSSSF
+2026-0064,Panevėžys,Isaac Asante,90,4,normal,RSSSF
+2026-0064,Kauno Žalgiris,Yukiyoshi Karashima,9,,normal,RSSSF
+2026-0065,Sūduva,Meinardas Mikulėnas,67,,normal,RSSSF
+2026-0065,Žalgiris,Juryj Kiendyš,74,,normal,RSSSF
+2026-0067,Banga Gargždai,Ignas Venckus,52,,normal,RSSSF
+2026-0068,Hegelmann,Abdel K. Njoya,20,,normal,RSSSF
+2026-0068,Hegelmann,Abdel K. Njoya,90,,normal,RSSSF
+2026-0068,Sūduva,Ibrahima Seck,18,,normal,RSSSF
+2026-0068,Sūduva,Yusuke Omori,78,,normal,RSSSF
+2026-0070,TransINVEST,Xabi Auzmendi,36,,normal,RSSSF
+2026-0071,Sūduva,Ibrahima Seck,59,,normal,RSSSF
+2026-0071,Sūduva,Yusuke Omori,90,5,normal,RSSSF
+2026-0071,Kauno Žalgiris,Anton Tolordava,90,2,normal,RSSSF
+2026-0072,Džiugas Telšiai,Ibrahim Cissé,20,,penalti,RSSSF
+2026-0072,Džiugas Telšiai,Iker Scotto,71,,normal,RSSSF
+2026-0072,Džiugas Telšiai,Denis Ževžikovas,81,,normal,RSSSF
+2026-0072,TransINVEST,Jehor Hlušač,24,,penalti,RSSSF
+2026-0072,TransINVEST,Stefan Milošević,54,,normal,RSSSF
+2026-0073,Panevėžys,Joël Bopesu,14,,normal,RSSSF
+2026-0074,Žalgiris,Marko Capan,28,,normal,RSSSF
+2026-0074,Hegelmann,Wesley Arcanjo,19,,normal,RSSSF
+2026-0074,Hegelmann,Wesley Arcanjo,37,,normal,RSSSF
+2026-0074,Hegelmann,Abdel K. Njoya,71,,normal,RSSSF
+2026-0077,TransINVEST,Stefan Milošević,9,,normal,RSSSF
+2026-0077,TransINVEST,Hideyasu Tanaka,35,,normal,RSSSF
+2026-0077,Hegelmann,Vedad Radonja,62,,normal,RSSSF
+2026-0078,Banga Gargždai,Ignas Venckus,60,,normal,RSSSF
+2026-0078,FA Šiauliai,Divine Naah,40,,normal,RSSSF
+2026-0079,Džiugas Telšiai,Valentino Vermeulen,5,,normal,RSSSF
+2026-0079,Džiugas Telšiai,Ronald Sobowale,26,,normal,RSSSF
+2026-0079,Džiugas Telšiai,Iker Scotto,65,,penalti,RSSSF
+2026-0079,Džiugas Telšiai,Vilius Piliukaitis,80,,penalti,RSSSF
+2026-0080,Žalgiris,Nikola Petković,58,,normal,RSSSF
+2026-0081,Džiugas Telšiai,Ronald Sobowale,38,,normal,RSSSF
+2026-0081,Džiugas Telšiai,Denys Bunčukov,42,,normal,RSSSF
+2026-0081,Džiugas Telšiai,Valentino Vermeulen,54,,normal,RSSSF
+2026-0081,Džiugas Telšiai,Tomas Stelmokas,90,5,normal,RSSSF
+2026-0081,FA Šiauliai,Nedas Garbaliauskas,59,,normal,RSSSF
+2026-0081,FA Šiauliai,Nedas Garbaliauskas,65,,normal,RSSSF
+2026-0081,FA Šiauliai,Lazar Vuković,77,,penalti,RSSSF
+2026-0082,Panevėžys,Salomon Kouadio,54,,normal,RSSSF
+2026-0082,TransINVEST,Jehor Hlušač,11,,penalti,RSSSF
+2026-0082,TransINVEST,Xabi Auzmendi,25,,normal,RSSSF
+2026-0085,Hegelmann,Abdel K. Njoya,38,,normal,RSSSF
+2026-0085,Kauno Žalgiris,Nosa Edokpolor,20,,normal,RSSSF
+2026-0086,Sūduva,Amadou Sabo,11,,normal,RSSSF
+2026-0086,Sūduva,Steve Lawson,90,1,normal,RSSSF
+2026-0086,FA Šiauliai,Daniel Romanovskij,7,,normal,RSSSF
+2026-0087,Žalgiris,Juryj Kiendyš,31,,normal,RSSSF
+2026-0087,Žalgiris,Nikola Petković,35,,penalti,RSSSF
+2026-0087,Žalgiris,Marko Capan,83,,normal,RSSSF
+2026-0088,Hegelmann,Vilius Armanavičius,62,,normal,RSSSF
+2026-0088,Džiugas Telšiai,Ronald Sobowale,74,,normal,RSSSF
+2026-0089,Banga Gargždai,Rokas Filipavičius,57,,normal,RSSSF
+2026-0090,Banga Gargždai,Aaron Olugbogi,9,,normal,RSSSF
+2026-0090,Banga Gargždai,Rokas Filipavičius,54,,normal,RSSSF
+2026-0090,Banga Gargždai,Maksim Andrejev,81,,normal,RSSSF
+2026-0091,Panevėžys,Kwadwo Asamoah,42,,normal,RSSSF
+2026-0091,Panevėžys,Kwadwo Asamoah,52,,normal,RSSSF
+2026-0091,Panevėžys,Olexandr Kurcev,43,,normal,RSSSF
+2026-0091,FA Šiauliai,Artem Baftalovśkyj,45,2,normal,RSSSF
+2026-0091,FA Šiauliai,Nedas Garbaliauskas,66,,normal,RSSSF
+2026-0092,TransINVEST,Hideyasu Tanaka,11,,normal,RSSSF
+2026-0092,Kauno Žalgiris,Franco Baldassarra,84,,normal,RSSSF
+2026-0092,Kauno Žalgiris,Renan Oliveira,89,,normal,RSSSF
+2026-0093,Džiugas Telšiai,Denys Bunčukov,64,,normal,RSSSF
+2026-0093,Sūduva,Frankline Tangiri,3,,normal,RSSSF
+2026-0093,Sūduva,Frankline Tangiri,57,,normal,RSSSF
+2026-0094,Banga Gargždai,Misaki Sato,77,,normal,RSSSF
+2026-0094,Banga Gargždai,Dovydas Norvilas,90,3,normal,RSSSF
+2026-0096,FA Šiauliai,Artem Baftalovśkyj,32,,normal,RSSSF
+2026-0096,TransINVEST,Hideyasu Tanaka,44,,normal,RSSSF
+2026-0096,TransINVEST,Hideyasu Tanaka,47,,normal,RSSSF
+2026-0096,TransINVEST,Martynas Dapkus,62,,contra,RSSSF
+2026-0097,Panevėžys,Kwadwo Asamoah,40,,normal,RSSSF
+2026-0097,Sūduva,Steve Lawson,76,,normal,RSSSF
+2026-0097,Sūduva,Miano van den Bos,90,8,contra,RSSSF
+2026-0099,Panevėžys,Marko Bačanin,90,,normal,RSSSF
+2026-0099,Hegelmann,Abdel Njoya,69,,normal,RSSSF
+2026-0100,Žalgiris,Lazar Vuković,47,,contra,RSSSF
+2026-0100,Žalgiris,Nikola Petković,57,,normal,RSSSF
+2026-0100,Žalgiris,Marko Capan,63,,normal,RSSSF
+2026-0102,Kauno Žalgiris,Renan Oliveira,7,,normal,RSSSF
+2026-0102,Kauno Žalgiris,Amine Benchaib,23,,normal,RSSSF
+2026-0102,Kauno Žalgiris,Amine Benchaib,57,,penalti,RSSSF
+2026-0103,TransINVEST,Xabi Auzmendi,37,,normal,RSSSF
+2026-0103,Banga Gargždai,Sidas Praleika,8,,normal,RSSSF
+2026-0103,Banga Gargždai,Ignas Venckus,77,,normal,RSSSF
+2026-0103,Banga Gargždai,Ignas Venckus,86,,normal,RSSSF
+2026-0104,Kauno Žalgiris,Rokas Lekiatas,8,,normal,RSSSF
+2026-0104,Kauno Žalgiris,Haris Kadrič,42,,normal,RSSSF
+2026-0104,Kauno Žalgiris,Fabien Ourega,68,,normal,RSSSF
+2026-0104,Kauno Žalgiris,Gratas Sirgėdas,72,,normal,RSSSF
+2026-0105,Džiugas Telšiai,Ibrahim Cissé,38,,penalti,RSSSF
+2026-0106,Žalgiris,Stanislav Bileńkyj,23,,normal,RSSSF
+2026-0106,Žalgiris,Nikola Petković,41,,normal,RSSSF
+2026-0106,Žalgiris,Nikola Petković,50,,normal,RSSSF
+2026-0106,TransINVEST,Stefan Milošević,69,,normal,RSSSF
+2026-0107,Sūduva,Sidy Sanokho,11,,normal,RSSSF
+2026-0107,Sūduva,Amadou Sabo,34,,normal,RSSSF
+2026-0107,Sūduva,Henry Uzochukwu,43,,normal,RSSSF
+2026-0107,Sūduva,Frankline Tangiri,50,,normal,RSSSF
+2026-0107,Sūduva,Meinardas Mikulėnas,70,,normal,RSSSF
+2026-0107,Hegelmann,Donatas Kazlauskas,52,,normal,RSSSF
+2026-0108,Hegelmann,Vilius Armanavičius,19,,penalti,RSSSF
+2026-0108,Hegelmann,Wesley Arcanjo,23,,normal,RSSSF
+2026-0109,TransINVEST,Amadou Traoré,70,,normal,RSSSF
+2026-0110,Hegelmann,Dominykas Pašilys,10,,normal,RSSSF
+2026-0110,Hegelmann,Wesley Arcanjo,51,,normal,RSSSF
+2026-0110,Žalgiris,Liviu Antal,19,,penalti,RSSSF
+2026-0110,Žalgiris,Nikola Petković,73,,penalti,RSSSF
+2026-0110,Žalgiris,Nikola Petković,90,2,normal,RSSSF
+2026-0111,Hegelmann,Domas Slendzoka,72,,normal,RSSSF
+2026-0111,TransINVEST,Mykola Musolitin,17,,normal,RSSSF
+2026-0111,TransINVEST,Xabi Auzmendi,52,,normal,RSSSF
+2026-0112,FA Šiauliai,Daniel Romanovskij,43,,normal,RSSSF
+2026-0112,Banga Gargždai,Aaron Olugbogi,27,,normal,RSSSF
+2026-0112,Banga Gargždai,Deividas Malžinskas,45,4,normal,RSSSF
+2026-0112,Banga Gargždai,Sidas Praleika,90,1,normal,RSSSF
+2026-0113,Panevėžys,Ernestas Burdzilauskas,27,,normal,RSSSF
+2026-0113,Džiugas Telšiai,Brendan Asomugha,87,,normal,RSSSF
+2026-0114,Kauno Žalgiris,Léo Ribeiro,32,,normal,RSSSF
+2026-0114,Kauno Žalgiris,Motiejus Burba,37,,normal,RSSSF
+2026-0115,Sūduva,Frankline Tangiri,5,,normal,RSSSF
+2026-0115,Sūduva,Sidy Sanokho,45,,normal,RSSSF
+2026-0115,Sūduva,Steve Lawson,54,,normal,RSSSF
+2026-0116,FA Šiauliai,Dāvis Ikaunieks,16,,normal,RSSSF
+2026-0116,FA Šiauliai,Divine Naah,52,,normal,RSSSF
+2026-0116,FA Šiauliai,Daniel Romanovskij,70,,normal,RSSSF
+2026-0116,Džiugas Telšiai,Vilius Piliukaitis,5,,normal,RSSSF
+2026-0116,Džiugas Telšiai,"Pedro ""Bahia"" Viana",21,,normal,RSSSF
+2026-0116,Džiugas Telšiai,"Pedro ""Bahia"" Viana",27,,normal,RSSSF
+2026-0116,Džiugas Telšiai,"Pedro ""Bahia"" Viana",57,,normal,RSSSF
+2026-0117,Panevėžys,Marko Bačanin,34,,normal,RSSSF
+2026-0117,Panevėžys,Marko Bačanin,46,,normal,RSSSF
+2026-0118,Kauno Žalgiris,Leon Kreković,,,normal,RSSSF
+2026-0118,TransINVEST,Stefan Milošević,48,,penalti,RSSSF
+2026-0119,Žalgiris,Juryj Kiendyš,33,,normal,RSSSF
+2026-0119,Žalgiris,Matas Vareika,90,1,normal,RSSSF
+2026-0119,Banga Gargždai,Ignas Venckus,35,,normal,RSSSF
+2026-0119,Banga Gargždai,Deividas Malžinskas,54,,normal,RSSSF
+2026-0119,Banga Gargždai,Rokas Filipavičius,66,,normal,RSSSF
+2026-0120,Sūduva,Rati Grigalava,60,,normal,RSSSF
+2026-0120,Sūduva,Lucky Tom,81,,normal,RSSSF
+2026-0121,FA Šiauliai,Deividas Dovydaitis,9,,normal,RSSSF
+2026-0122,Hegelmann,Artem Ščedryj,46,,normal,RSSSF
+2026-0122,Banga Gargždai,Misaki Sato,21,,normal,RSSSF
+2026-0123,Sūduva,Frankline Tangiri,58,,normal,RSSSF
+2026-0123,Sūduva,Moutir Chajia,81,,normal,RSSSF
+2026-0124,Žalgiris,Ivan S. Lytvynenko,59,,normal,RSSSF
+2026-0124,Žalgiris,Stanislav Bileńkyj,90,5,normal,RSSSF
+2026-0125,TransINVEST,Dominykas Barauskas,37,,normal,RSSSF
+2026-0125,TransINVEST,Amadou Traoré,74,,normal,RSSSF
+2026-0125,TransINVEST,Nana Akosah-Bempah,90,1,normal,RSSSF
+2026-0127,FA Šiauliai,Lazar Vuković,57,,normal,RSSSF
+2026-0127,Sūduva,Steve Lawson,38,,normal,RSSSF
+2026-0127,Sūduva,Moutir Chajia,73,,normal,RSSSF
+2026-0128,Panevėžys,Deividas Šešplaukis,21,,contra,RSSSF
+2026-0128,Panevėžys,Salomon Kouadio,44,,normal,RSSSF
+2026-0129,Džiugas Telšiai,Deitonas Vinckus,4,,normal,RSSSF
+2026-0129,Džiugas Telšiai,Ronald Sobowale,86,,normal,RSSSF
+2026-0129,Hegelmann,Darrell Tibell,53,,normal,RSSSF
+2026-0129,Hegelmann,Darrell Tibell,88,,normal,RSSSF
+2026-0130,Panevėžys,Ernestas Burdzilauskas,17,,normal,RSSSF
+2026-0130,Panevėžys,Strahinja Kerkez,76,,normal,RSSSF
+2026-0130,Panevėžys,Ernestas Veliulis,89,,normal,RSSSF
+2026-0131,Kauno Žalgiris,Gratas Sirgėdas,13,,normal,RSSSF
+2026-0131,Kauno Žalgiris,Ibrahim Cissé,38,,contra,RSSSF
+2026-0131,Kauno Žalgiris,Motiejus Burba,48,,normal,RSSSF
+2026-0131,Kauno Žalgiris,Gabriel Debeljuh,56,,normal,RSSSF
+2026-0131,Kauno Žalgiris,Renan Oliveira,77,,normal,RSSSF
+2026-0132,TransINVEST,Xabi Auzmendi,59,,normal,RSSSF
+2026-0132,Sūduva,Lucky Tom,90,,normal,RSSSF
+2026-0132,Sūduva,Amadou Sabo,90,4,normal,RSSSF
+2026-0133,Žalgiris,Danny Lupano,90,2,normal,RSSSF
+2026-0134,Hegelmann,Abdoul Harouna,66,,normal,RSSSF
+2026-0134,Panevėžys,Isaac Asante,39,,normal,RSSSF
+2026-0134,Panevėžys,Abdoul Harouna,51,,contra,RSSSF
+2026-0134,Panevėžys,Kwadwo Asamoah,57,,normal,RSSSF
+2026-0135,Kauno Žalgiris,Yukiyoshi Karashima,4,,normal,RSSSF
+2026-0135,Kauno Žalgiris,Gabriel Debeljuh,30,,normal,RSSSF
+2026-0135,Kauno Žalgiris,Amine Benchaib,69,,normal,RSSSF
+2026-0135,Kauno Žalgiris,Renan Oliveira,73,,normal,RSSSF
+2026-0135,Kauno Žalgiris,Leon Kreković,90,4,normal,RSSSF
+2026-0135,Sūduva,Jehor Cykalo,88,,normal,RSSSF
+2026-0137,Kauno Žalgiris,Leon Kreković,83,,normal,RSSSF
+2026-0139,Banga Gargždai,Ričardas Šveikauskas,70,,contra,RSSSF
+2026-0139,TransINVEST,Xabi Auzmendi,32,,normal,RSSSF
+2026-0139,TransINVEST,Stefan Milošević,49,,normal,RSSSF
+2026-0139,TransINVEST,Til Mavretič,89,,penalti,RSSSF
+2026-0140,Žalgiris,Maras Vareika,5,,normal,RSSSF
+2026-0140,Žalgiris,Maras Vareika,45,,normal,RSSSF
+2026-0140,Žalgiris,Stanislav Bileńkyj,51,,normal,RSSSF
+2026-0140,Kauno Žalgiris,Leon Kreković,8,,normal,RSSSF
+2026-0140,Kauno Žalgiris,Leon Kreković,20,,normal,RSSSF
+2026-0141,Banga Gargždai,Deividas Malžinskas,47,,normal,RSSSF
+2026-0141,Banga Gargždai,Aaron Appiah,77,,normal,RSSSF
+2026-0142,TransINVEST,Xabi Auzmendi,41,,normal,RSSSF
+2026-0142,TransINVEST,Stefan Milošević,50,,normal,RSSSF
+2026-0142,TransINVEST,Mykola Musolitin,55,,normal,RSSSF
+2026-0143,Kauno Žalgiris,Motiejus Burba,53,,normal,RSSSF
+2026-0143,Kauno Žalgiris,Franco Baldassarra,90,3,normal,RSSSF
+2026-0144,Hegelmann,Wesley Arcanjo,90,5,penalti,RSSSF
+2026-0144,Sūduva,Ibrahima Seck,34,,normal,RSSSF
+2026-0145,Žalgiris,Matas Vareika,6,,normal,RSSSF
+2026-0145,Žalgiris,Aleksandar Živanović SRB,14,,contra,RSSSF
+2026-0145,Žalgiris,Bryan Teixeira,71,,normal,RSSSF
+2026-0145,Žalgiris,Bryan Teixeira,81,,normal,RSSSF
+2026-0146,Džiugas Telšiai,"Pedro ""Bahia"" Viana",48,,normal,RSSSF
+2026-0146,Džiugas Telšiai,Ronald Sobowale,88,,normal,RSSSF
+2026-0146,Džiugas Telšiai,Brendan Asomugha,90,2,normal,RSSSF
+2026-0146,TransINVEST,Xabi Auzmendi,40,,normal,RSSSF
+2026-0146,TransINVEST,Mykola Musolitin,50,,normal,RSSSF
+2026-0146,TransINVEST,Chidera Nwoga,82,,normal,RSSSF
+2026-0147,Panevėžys,Strahinja Kerkez,58,,normal,RSSSF
+2026-0147,Panevėžys,Parfait Bizoza,90,3,normal,RSSSF
+2026-0147,Banga Gargždai,Aaron Appiah,44,,normal,RSSSF
+2026-0148,Žalgiris,Paulius Golubickas,31,,normal,RSSSF
+2026-0148,Žalgiris,Stanislav Bileńkyj,59,,normal,RSSSF
+2026-0148,Žalgiris,Matas Vareika,71,,normal,RSSSF
+2026-0148,Žalgiris,Bryan Silva Teixeira,90,2,normal,RSSSF
+2026-0148,Hegelmann,Wesley Arcanjo,34,,normal,RSSSF
+2026-0149,Kauno Žalgiris,Renan do Carmo de Oliveira,90,3,normal,RSSSF
+2026-0150,TransINVEST,Mykola Musolitin,4,,normal,RSSSF
+2026-0150,TransINVEST,Xabi Auzmendi,90,2,normal,RSSSF
+2026-0152,Džiugas Telšiai,"Pedro ""Bahia"" Viana",29,,normal,RSSSF
+2026-0152,Džiugas Telšiai,Ronald Sobowale,79,,normal,RSSSF
+2026-0152,Panevėžys,Isaac Asante,35,,normal,RSSSF
+2026-0154,FA Šiauliai,Nedas Garbaliauskas,65,,normal,RSSSF
+2026-0154,FA Šiauliai,Lazar Vuković,78,,penalti,RSSSF
+2026-0154,Džiugas Telšiai,Ronald Sobowale,8,,normal,RSSSF
+2026-0155,Hegelmann,Dominykas Pašilys,3,,normal,RSSSF
+2026-0155,Kauno Žalgiris,Leon Kreković,29,,normal,RSSSF
+2026-0155,Kauno Žalgiris,Gabriel Debeljuh,32,,normal,RSSSF
+2026-0155,Kauno Žalgiris,Gabriel Debeljuh,78,,normal,RSSSF
+2026-0155,Kauno Žalgiris,Ivan Fiolić,90,1,normal,RSSSF
+2026-0156,Panevėžys,Isaac Asante,52,,normal,RSSSF
+2026-0157,Sūduva,Ibrahima Seck,27,,normal,RSSSF
+2026-0157,Sūduva,Faustas Steponavičius,54,,normal,RSSSF
+2026-0157,Banga Gargždai,Rokas Filipavičius,32,,normal,RSSSF
+2026-0158,Banga Gargždai,Umaro Candé,53,,normal,RSSSF
+2026-0158,Žalgiris,Stanislav Bileńkyj,29,,normal,RSSSF
+2026-0158,Žalgiris,Nikola Petković,75,,normal,RSSSF
+2026-0159,Panevėžys,Rokas Rasimavičius,26,,normal,RSSSF
+2026-0159,FA Šiauliai,Edgaras Bierontas,42,,normal,RSSSF
+2026-0159,FA Šiauliai,Lazar Vuković,44,,normal,RSSSF
+2026-0160,Sūduva,Amadou Sabo,43,,normal,RSSSF
+2026-0160,Sūduva,Faustas Steponavičius,45,,normal,RSSSF
+2026-0160,Džiugas Telšiai,Ronald Sobowale,8,,normal,RSSSF
+2026-0161,TransINVEST,Mykola Musolitin,38,,normal,RSSSF
+2026-0161,TransINVEST,Edvinas Girdvainis,45,,normal,RSSSF
+2026-0161,TransINVEST,Chidera Nwoga,66,,normal,RSSSF
+2026-0161,TransINVEST,Xabi Auzmendi,86,,normal,RSSSF
+2026-0161,Kauno Žalgiris,Motiejus Burba,29,,normal,RSSSF
 1990-0001,Žalgiris,Gediminas Šugžda,34,,normal,Wikipédia (lt)
 1990-0001,Žalgiris,Gediminas Šugžda,41,,penalti,Wikipédia (lt)
 1990-0001,Žalgiris,Aidas Preikšaitis,63,,normal,Wikipédia (lt)

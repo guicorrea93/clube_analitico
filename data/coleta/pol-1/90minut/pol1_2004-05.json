@@ -8,6 +8,10 @@
 "hora": "20:00",
 "publico": 10500,
 "resto": "31 lipca, 20:00 ( 10 500 )",
+"id_mecz": "169589",
+"linhas": [
+"Tomasz Frankowski 31, 43, Maciej Żurawski 68, 84 (k), Tomasz Kłos 80 - Grzegorz Wędzyński 22"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -20,6 +24,11 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "23 października, 15:30 (3000)",
+"id_mecz": "169590",
+"linhas": [
+"Piotr Stokowiec 43",
+"przełożony z uwagi na remont stadionu Polonii"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -32,6 +41,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "31 lipca, 18:00 (4000)",
+"id_mecz": "169591",
+"linhas": [
+"Michał Goliński 23, 75, Krzysztof Gajtkowski 60"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -44,6 +57,7 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "31 lipca, 18:00 (4500)",
+"id_mecz": "169592",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -56,6 +70,10 @@
 "hora": "19:00",
 "publico": 18000,
 "resto": "1 sierpnia, 19:00 ( 18 000 )",
+"id_mecz": "169593",
+"linhas": [
+"Grzegorz Matlak 6 (k) - Piotr Włodarczyk 32, Tomasz Sokołowski I 63"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -68,6 +86,10 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "30 lipca, 20:00 (7000)",
+"id_mecz": "169595",
+"linhas": [
+"Zbigniew Murdza 74 (k), Rafał Piętka 83 - Kazimierz Węgrzyn 22, Paweł Nowak 24, 43, Piotr Bania 38, Marcin Bojarski 72"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -80,6 +102,11 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "31 lipca, 18:00 (2500)",
+"id_mecz": "169685",
+"linhas": [
+"Tomasz Szewczuk 42 - Paweł Kryszałowicz 5, Jacek Dembiński 35",
+"zamieniono gospodarza - po przeniesieniu meczu drugiej kolejki Legia - Amica do Wronek, Amica grałaby trzy mecze u siebie z rzędu"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -92,6 +119,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "7 sierpnia, 18:00 (5000)",
+"id_mecz": "169596",
+"linhas": [
+"Sylwester Czereszewski 28, Sławomir Nazaruk 65, 83 - Piotr Bania 61"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -104,6 +135,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "7 sierpnia, 18:00 (1500)",
+"id_mecz": "169597",
+"linhas": [
+"Marek Kubisz 63 - Łukasz Mierzejewski 83, Paweł Strąk 86"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -116,6 +151,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "7 sierpnia, 18:00 (4000)",
+"id_mecz": "169599",
+"linhas": [
+"Jarosław Popiela 77 (k), Paweł Buśkiewicz 88, Michał Chałbiński 89, Krzysztof Bukalski 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -128,6 +167,10 @@
 "hora": "17:00",
 "publico": 14000,
 "resto": "8 sierpnia, 17:00 ( 14 000 )",
+"id_mecz": "169600",
+"linhas": [
+"Zbigniew Zakrzewski 3, Michał Goliński 13, Łukasz Madej 56, Damian Nawrocik 86 - Patryk Rachwał 63, Dariusz Gęsior 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -140,6 +183,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "7 sierpnia, 18:00 (3000)",
+"id_mecz": "169601",
+"linhas": [
+"Jacek Ziarkowski 17, Sebastian Mila 52, Bartosz Ślusarski 63 - Grzegorz Kmiecik 34, 39"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -152,6 +199,10 @@
 "hora": "19:30",
 "publico": 10500,
 "resto": "7 sierpnia, 19:30 ( 10 500 )",
+"id_mecz": "169602",
+"linhas": [
+"Mirosław Szymkowiak 56, Tomasz Frankowski 67, 74, Maciej Żurawski 77"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -164,6 +215,11 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "6 sierpnia, 20:00 (5000)",
+"id_mecz": "169689",
+"linhas": [
+"Jacek Dembiński 63 - Bartosz Karwan 29",
+"zamieniono gospodarza z uwagi na remont murawy na stadionie Legii"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -176,6 +232,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "21 sierpnia, 18:00 (4000)",
+"id_mecz": "169603",
+"linhas": [
+"Benjamin Imeh 64"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -188,6 +248,11 @@
 "hora": "17:45",
 "publico": 4500,
 "resto": "21 sierpnia, 17:45 (4500)",
+"id_mecz": "169604",
+"linhas": [
+"Maciej Żurawski 25, 56, Tomasz Frankowski 44",
+"W 88. minucie Marcin Kuźba (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -200,6 +265,10 @@
 "hora": "20:15",
 "publico": 3500,
 "resto": "21 sierpnia, 20:15 (3500)",
+"id_mecz": "169605",
+"linhas": [
+"Sebastian Mila 66"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -212,6 +281,10 @@
 "hora": "20:00",
 "publico": 12000,
 "resto": "20 sierpnia, 20:00 ( 12 000 )",
+"id_mecz": "169606",
+"linhas": [
+"Grzegorz Matlak 34, Tomasz Parzy 83, Cláudio Milar 90 - Piotr Reiss 39 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -224,6 +297,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "21 sierpnia, 18:00 (1500)",
+"id_mecz": "169607",
+"linhas": [
+"Paweł Kryszałowicz 9 - Jarosław Popiela 50 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -236,6 +313,10 @@
 "hora": "19:30",
 "publico": 10000,
 "resto": "21 sierpnia, 19:30 ( 10 000 )",
+"id_mecz": "169609",
+"linhas": [
+"Piotr Giza 14, Arkadiusz Baran 49 - Tomasz Szewczuk 45, 59, Piotr Rocki 55"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -248,6 +329,10 @@
 "hora": "19:15",
 "publico": 7000,
 "resto": "22 sierpnia, 19:15 (7000)",
+"id_mecz": "169699",
+"linhas": [
+"zamieniono gospodarza - po przeniesieniu meczu drugiej kolejki Legia - Amica do Wronek, Legia grałaby trzy mecze na wyjeździe z rzędu"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -260,6 +345,10 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "28 sierpnia, 18:00 (5500)",
+"id_mecz": "169610",
+"linhas": [
+"Remigiusz Jezierski 57 - Piotr Rocki 20, Marek Kubisz 65"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -272,6 +361,11 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "29 sierpnia, 16:00 (8000)",
+"id_mecz": "169611",
+"linhas": [
+"Marek Saganowski 29, Piotr Włodarczyk 46 - Paweł Drumlak 37",
+"W 88. minucie Piotr Włodarczyk (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -284,6 +378,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "28 sierpnia, 18:00 (3500)",
+"id_mecz": "169612",
+"linhas": [
+"Arkadiusz Aleksander 14 - Zbigniew Murdza 88"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -296,6 +394,10 @@
 "hora": "18:15",
 "publico": 8000,
 "resto": "29 sierpnia, 18:15 (8000)",
+"id_mecz": "169613",
+"linhas": [
+"Zbigniew Grzybowski 6, Paweł Kryszałowicz 69, Marcin Kikut 72, 74"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -308,6 +410,10 @@
 "hora": "20:00",
 "publico": 2000,
 "resto": "27 sierpnia, 20:00 (2000)",
+"id_mecz": "169614",
+"linhas": [
+"Ivica Križanac 50, Bartosz Ślusarski 79"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -320,6 +426,10 @@
 "hora": "20:15",
 "publico": 10500,
 "resto": "28 sierpnia, 20:15 ( 10 500 )",
+"id_mecz": "169615",
+"linhas": [
+"Damian Gorawski 4, Maciej Żurawski 27, Tomasz Frankowski 30, 32"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -332,6 +442,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "28 sierpnia, 18:00 (3500)",
+"id_mecz": "169616",
+"linhas": [
+"Sebastian Olszar 41 (k), Piotr Stokowiec 80"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -344,6 +458,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "11 września, 18:00 (3000)",
+"id_mecz": "169617",
+"linhas": [
+"Grzegorz Kmiecik 13, Paweł Brożek 51, Krzysztof Markowski 59, Artur Andruszczak 77"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -356,6 +474,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "11 września, 18:00 (3500)",
+"id_mecz": "169618",
+"linhas": [
+"Ireneusz Jeleń 45 (k), 61, 87, Paweł Sobczak 80 - Igor Gołaszewski 23 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -368,6 +490,10 @@
 "hora": "17:00",
 "publico": 15000,
 "resto": "12 września, 17:00 ( 15 000 )",
+"id_mecz": "169619",
+"linhas": [
+"Tomasz Frankowski 5, 43, 74, Marcin Kuźba 82, Maciej Żurawski 83"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -380,6 +506,10 @@
 "hora": "18:15",
 "publico": 3500,
 "resto": "11 września, 18:15 (3500)",
+"id_mecz": "169620",
+"linhas": [
+"Jacek Dembiński 75 - Bartosz Ślusarski 32, Rafał Kaczmarczyk 51, Adrian Sikora 84"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -392,6 +522,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "11 września, 18:00 (7000)",
+"id_mecz": "169621",
+"linhas": [
+"Petr Pokorný 35, Wojciech Łobodziński 67"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -404,6 +538,7 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "10 września, 20:00 (7000)",
+"id_mecz": "169622",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -416,6 +551,10 @@
 "hora": "18:00",
 "publico": 3400,
 "resto": "11 września, 18:00 (3400)",
+"id_mecz": "169623",
+"linhas": [
+"Piotr Włodarczyk 7"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -428,6 +567,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "19 września, 17:00 (5000)",
+"id_mecz": "169624",
+"linhas": [
+"Remigiusz Jezierski 37 - Mirko Poledica 25, Łukasz Surma 43"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -440,6 +583,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "18 września, 18:00 (4000)",
+"id_mecz": "169625",
+"linhas": [
+"Paweł Wojciechowski 23, Krzysztof Bukalski 59"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -452,6 +599,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "17 września, 20:00 ( 10 000 )",
+"id_mecz": "169626",
+"linhas": [
+"Paweł Drumlak 22, Piotr Bania 70"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -464,6 +615,10 @@
 "hora": "18:15",
 "publico": 4000,
 "resto": "18 września, 18:15 (4000)",
+"id_mecz": "169627",
+"linhas": [
+"Ivica Križanac 13, 81, Marcin Zając 90 - Wojciech Łobodziński 35"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -476,6 +631,10 @@
 "hora": "15:00",
 "publico": 10000,
 "resto": "19 września, 15:00 ( 10 000 )",
+"id_mecz": "169628",
+"linhas": [
+"Tomasz Frankowski 70 - Jacek Dembiński 86 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -488,6 +647,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "18 września, 18:00 (3500)",
+"id_mecz": "169629",
+"linhas": [
+"Jacek Kosmalski 6 (k), Konrad Gołoś 9, Ivan Udarević 57 - Przemysław Kaźmierczak 21, Paweł Magdoń 45 (k), Tomasz Parzy 60"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -500,6 +663,7 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "18 września, 18:00 (3000)",
+"id_mecz": "169630",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -512,6 +676,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "25 września, 18:00 (3500)",
+"id_mecz": "169631",
+"linhas": [
+"Paweł Sobczak 54 (k), Dariusz Gęsior 75, Dariusz Romuzga 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -524,6 +692,10 @@
 "hora": "18:00",
 "publico": 10000,
 "resto": "25 września, 18:00 ( 10 000 )",
+"id_mecz": "169632",
+"linhas": [
+"Cláudio Milar 18, 77, Artur Bugaj 34, Mariusz Masternak 74 - Artur Andruszczak 37, Stanisław Wróbel 52 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -536,6 +708,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "25 września, 18:00 (2000)",
+"id_mecz": "169633",
+"linhas": [
+"Przemysław Łudziński 89"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -548,6 +724,10 @@
 "hora": "18:15",
 "publico": 7000,
 "resto": "25 września, 18:15 (7000)",
+"id_mecz": "169634",
+"linhas": [
+"Rafał Piętka 52 - Maciej Żurawski 20, 29, Marek Zieńczuk 38, 64, Tomasz Frankowski 55, Damian Gorawski 61, Marcin Kuźba 74"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -560,6 +740,10 @@
 "hora": "17:00",
 "publico": 7500,
 "resto": "26 września, 17:00 (7500)",
+"id_mecz": "169635",
+"linhas": [
+"Marcin Bojarski 69 (k), 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -572,6 +756,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "25 września, 18:00 (2500)",
+"id_mecz": "169636",
+"linhas": [
+"Piotr Rocki 53, 67, Wojciech Grzyb 57 (k) - Paweł Sasin 15"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -584,6 +772,11 @@
 "hora": "18:30",
 "publico": 6000,
 "resto": "20 października, 18:30 (6000)",
+"id_mecz": "169637",
+"linhas": [
+"Marek Jóźwiak 37, Tomasz Kiełbowicz 43 - Michał Chałbiński 50",
+"przełożony z uwagi na remont murawy na stadionie Legii"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -596,6 +789,10 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "2 października, 15:30 (4000)",
+"id_mecz": "169638",
+"linhas": [
+"Sebastian Szałachowski 36, Remigiusz Jezierski 65"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -608,6 +805,10 @@
 "hora": "13:00",
 "publico": 17000,
 "resto": "3 października, 13:00 ( 17 000 )",
+"id_mecz": "169639",
+"linhas": [
+"Michał Goliński 31 - Marek Saganowski 9"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -620,6 +821,10 @@
 "hora": "15:30",
 "publico": 2500,
 "resto": "2 października, 15:30 (2500)",
+"id_mecz": "169640",
+"linhas": [
+"Marcin Zając 27"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -632,6 +837,7 @@
 "hora": "16:00",
 "publico": 11000,
 "resto": "3 października, 16:00 ( 11 000 )",
+"id_mecz": "169641",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -644,6 +850,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "2 października, 15:30 (3000)",
+"id_mecz": "169642",
+"linhas": [
+"Adam Cichon 50 - Grzegorz Niciński 31"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -656,6 +866,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "3 października, 16:00 (3000)",
+"id_mecz": "169643",
+"linhas": [
+"Artur Andruszczak 18 - Jacek Dembiński 8, 77, Filip Burkhardt 33, Karol Gregorek 62"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -668,6 +882,10 @@
 "hora": "15:30",
 "publico": 3500,
 "resto": "2 października, 15:30 (3500)",
+"id_mecz": "169644",
+"linhas": [
+"Paweł Sobczak 32, Dariusz Gęsior 45, 78 - Cláudio Milar 25, Tomasz Parzy 36"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -680,6 +898,10 @@
 "hora": "15:30",
 "publico": 8000,
 "resto": "16 października, 15:30 (8000)",
+"id_mecz": "169645",
+"linhas": [
+"Tomasz Parzy 42, Batata 64 - Cezary Kucharski 57"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -692,6 +914,10 @@
 "hora": "15:30",
 "publico": 2000,
 "resto": "16 października, 15:30 (2000)",
+"id_mecz": "169646",
+"linhas": [
+"Jacek Dembiński 25, Paweł Kryszałowicz 62 - Arkadiusz Klimek 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -704,6 +930,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "16 października, 18:00 (1500)",
+"id_mecz": "169647",
+"linhas": [
+"Grzegorz Niciński 36, 46, 62, Wojciech Łobodziński 40, 69, Dariusz Jackiewicz 51, Łukasz Piszczek 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -716,6 +946,10 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "15 października, 19:00 (8000)",
+"id_mecz": "169648",
+"linhas": [
+"Piotr Giza 18, Piotr Bania 39 - Jacek Kosmalski 47"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -728,6 +962,11 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "17 października, 17:00 (4000)",
+"id_mecz": "169649",
+"linhas": [
+"Piotr Rocki 28 (k) - Tomasz Frankowski 7, Marek Zieńczuk 17",
+"W 10. minucie Maciej Żurawski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -740,6 +979,10 @@
 "hora": "18:15",
 "publico": 8000,
 "resto": "16 października, 18:15 (8000)",
+"id_mecz": "169650",
+"linhas": [
+"Mićo Vranješ 49"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -752,6 +995,10 @@
 "hora": "15:30",
 "publico": 2500,
 "resto": "16 października, 15:30 (2500)",
+"id_mecz": "169651",
+"linhas": [
+"Michał Chałbiński 13 - Krzysztof Gajtkowski 54, Błażej Telichowski 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -764,6 +1011,10 @@
 "hora": "15:30",
 "publico": 5500,
 "resto": "30 października, 15:30 (5500)",
+"id_mecz": "169652",
+"linhas": [
+"Veljko Nikitović 19 (k), Remigiusz Jezierski 66"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -776,6 +1027,10 @@
 "hora": "15:30",
 "publico": 2500,
 "resto": "30 października, 15:30 (2500)",
+"id_mecz": "169653",
+"linhas": [
+"Sebastian Mila 48, Marcin Zając 56, Mićo Vranješ 82 - Arkadiusz Aleksander 51"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -788,6 +1043,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "29 października, 20:00 ( 10 000 )",
+"id_mecz": "169654",
+"linhas": [
+"Tomasz Kłos 3, Maciej Żurawski 67 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -800,6 +1059,11 @@
 "hora": "15:30",
 "publico": 2300,
 "resto": "30 października, 15:30 (2300)",
+"id_mecz": "169655",
+"linhas": [
+"Wojciech Szymanek 60",
+"W 27. minucie Piotr Rocki (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -812,6 +1076,10 @@
 "hora": "15:30",
 "publico": 5000,
 "resto": "30 października, 15:30 (5000)",
+"id_mecz": "169656",
+"linhas": [
+"Stanisław Wróbel 68 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -824,6 +1092,10 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "30 października, 15:30 (4000)",
+"id_mecz": "169657",
+"linhas": [
+"Ireneusz Jeleń 14 (k), 53"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -836,6 +1108,10 @@
 "hora": "18:15",
 "publico": 6000,
 "resto": "30 października, 18:15 (6000)",
+"id_mecz": "169658",
+"linhas": [
+"Krzysztof Michalski 52"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -848,6 +1124,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "7 listopada, 17:00 (1500)",
+"id_mecz": "169659",
+"linhas": [
+"Marcin Burkhardt 12"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -860,6 +1140,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "6 listopada, 18:00 (3000)",
+"id_mecz": "169660",
+"linhas": [
+"Wojciech Łobodziński 14, Dariusz Jackiewicz 43 - Przemysław Kaźmierczak 49, Łukasz Trałka 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -872,6 +1156,10 @@
 "hora": "15:30",
 "publico": 6000,
 "resto": "6 listopada, 15:30 (6000)",
+"id_mecz": "169661",
+"linhas": [
+"Piotr Bania 32, 56, 90 (k), Piotr Giza 66"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -884,6 +1172,11 @@
 "hora": "15:30",
 "publico": 2200,
 "resto": "6 listopada, 15:30 (2200)",
+"id_mecz": "169662",
+"linhas": [
+"Marek Kubisz 60 (k), Marcin Dymkowski 68 - Paweł Brożek 51, Grzegorz Fonfara 57",
+"W 4. minucie Jan Woś (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -896,6 +1189,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "5 listopada, 20:00 ( 10 000 )",
+"id_mecz": "169663",
+"linhas": [
+"Marcin Smoliński 30, Marek Saganowski 33 (k), 35, Tomasz Sokołowski I 47 - Łukasz Jarosiewicz 55"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -908,6 +1205,10 @@
 "hora": "15:00",
 "publico": 6500,
 "resto": "7 listopada, 15:00 (6500)",
+"id_mecz": "169664",
+"linhas": [
+"Michał Chałbiński 58 - Marek Zieńczuk 9, Tomasz Frankowski 13, Maciej Żurawski 36"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -920,6 +1221,10 @@
 "hora": "18:15",
 "publico": 9000,
 "resto": "6 listopada, 18:15 (9000)",
+"id_mecz": "169665",
+"linhas": [
+"Łukasz Madej 9, Michał Goliński 27 - Zbigniew Wójcik 39 (s), Piotr Piechniak 77"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -932,6 +1237,11 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "14 listopada, 15:00 (4000)",
+"id_mecz": "169666",
+"linhas": [
+"Sławomir Nazaruk 39, Veljko Nikitović 90 - Ivica Križanac 39",
+"W 45. minucie Veljko Nikitović (Górnik Łęczna) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -944,6 +1254,10 @@
 "hora": "17:45",
 "publico": 9000,
 "resto": "13 listopada, 17:45 (9000)",
+"id_mecz": "169667",
+"linhas": [
+"Mauro Cantoro 37, Tomasz Frankowski 47, 56, 58 - Piotr Reiss 88 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -956,6 +1270,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "13 listopada, 15:30 (3000)",
+"id_mecz": "169668",
+"linhas": [
+"Jarosław Mazurkiewicz 44, Łukasz Jarosiewicz 85 - Arkadiusz Aleksander 65"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -968,6 +1286,10 @@
 "hora": "15:30",
 "publico": 5000,
 "resto": "13 listopada, 15:30 (5000)",
+"id_mecz": "169669",
+"linhas": [
+"Piotr Włodarczyk 37, Marek Saganowski 48, 59"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -980,6 +1302,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "23 października, 17:00 (3000)",
+"id_mecz": "169670",
+"linhas": [
+"Paweł Sobczak 3"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -992,6 +1318,10 @@
 "hora": "15:30",
 "publico": 13000,
 "resto": "13 listopada, 15:30 ( 13 000 )",
+"id_mecz": "169671",
+"linhas": [
+"César Fernando Silvera 51 - Piotr Bania 85"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1004,6 +1334,10 @@
 "hora": "15:30",
 "publico": 800,
 "resto": "13 listopada, 15:30 (800)",
+"id_mecz": "169672",
+"linhas": [
+"Łukasz Mierzejewski 30, 55"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1016,6 +1350,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "20 listopada, 18:00 (2000)",
+"id_mecz": "169673",
+"linhas": [
+"Andrzej Szczypkowski 90 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1028,6 +1366,10 @@
 "hora": "18:15",
 "publico": 6500,
 "resto": "20 listopada, 18:15 (6500)",
+"id_mecz": "169674",
+"linhas": [
+"Filip Burkhardt 73"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1040,6 +1382,10 @@
 "hora": "15:30",
 "publico": 1500,
 "resto": "20 listopada, 15:30 (1500)",
+"id_mecz": "169675",
+"linhas": [
+"Tomasz Szewczuk 19"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1052,6 +1398,10 @@
 "hora": "15:30",
 "publico": 5500,
 "resto": "20 listopada, 15:30 (5500)",
+"id_mecz": "169676",
+"linhas": [
+"Marek Saganowski 5, 40 (k) - Mamia Dżikia 10"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1064,6 +1414,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "20 listopada, 15:30 (3000)",
+"id_mecz": "169677",
+"linhas": [
+"Michał Chałbiński 4, Piotr Brożek 9, Jarosław Popiela 27, Arkadiusz Aleksander 72 - Grzegorz Kmiecik 43"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1076,6 +1430,11 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "19 listopada, 19:00 (4000)",
+"id_mecz": "169678",
+"linhas": [
+"Piotr Reiss 90 - Jacek Kosmalski 71 (k)",
+"W 83. minucie Piotr Reiss (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1088,6 +1447,10 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "21 listopada, 20:00 (4500)",
+"id_mecz": "169679",
+"linhas": [
+"Bartosz Ślusarski 6, Panče Ḱumbev 87 - Tomasz Frankowski 34, 63, Maciej Żurawski 50, 80 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1100,6 +1463,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "20 kwietnia, 18:00 (1500)",
+"id_mecz": "169594",
+"linhas": [
+"Jacek Dembiński 2, Rafał Murawski 86 - Piotr Rocki 14, 83"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1112,6 +1479,10 @@
 "hora": "18:30",
 "publico": 7000,
 "resto": "20 kwietnia, 18:30 (7000)",
+"id_mecz": "169680",
+"linhas": [
+"Sebastian Szałachowski 1, Grzegorz Wędzyński 42 - Marcin Baszczyński 36, Maciej Żurawski 58"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1124,6 +1495,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "13 marca, 16:00 (1000)",
+"id_mecz": "169681",
+"linhas": [
+"Mićo Vranješ 30, Bartosz Ślusarski 40, 54, Marcin Zając 49, Adrian Sikora 85"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1136,6 +1511,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "20 kwietnia, 18:00 (6000)",
+"id_mecz": "169682",
+"linhas": [
+"Krzysztof Gajtkowski 25, Piotr Świerczewski 43, Damian Nawrocik 90 - Dawid Plizga 38"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1148,6 +1527,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "20 kwietnia, 18:00 (2000)",
+"id_mecz": "169683",
+"linhas": [
+"Marcel Lička 11"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1160,6 +1543,10 @@
 "hora": "20:00",
 "publico": 9000,
 "resto": "11 marca, 20:00 (9000)",
+"id_mecz": "169684",
+"linhas": [
+"Marek Saganowski 48, Piotr Włodarczyk 70, Tomasz Kiełbowicz 75"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1172,6 +1559,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "19 kwietnia, 18:00 (4500)",
+"id_mecz": "169686",
+"linhas": [
+"Marcin Bojarski 19"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1184,6 +1575,11 @@
 "hora": "18:15",
 "publico": 7000,
 "resto": "19 marca, 18:15 (7000)",
+"id_mecz": "169598",
+"linhas": [
+"Marek Saganowski 11 (k) - Paweł Kryszałowicz 90",
+"W 53. minucie Marek Saganowski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1196,6 +1592,7 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "18 marca, 19:00 (6000)",
+"id_mecz": "169687",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1208,6 +1605,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "19 marca, 18:00 (3500)",
+"id_mecz": "169688",
+"linhas": [
+"Łukasz Piszczek 10 - Jacek Ziarkowski 45"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1220,6 +1621,10 @@
 "hora": "15:30",
 "publico": 10000,
 "resto": "19 marca, 15:30 ( 10 000 )",
+"id_mecz": "169690",
+"linhas": [
+"Arkadiusz Aleksander 54, Michał Chałbiński 73"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1232,6 +1637,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "19 marca, 15:30 (3000)",
+"id_mecz": "169691",
+"linhas": [
+"Dariusz Gęsior 5, Marcin Wasilewski 51 - Maciej Scherfchen 15"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1244,6 +1653,11 @@
 "hora": "15:30",
 "publico": null,
 "resto": "19 marca, 15:30",
+"id_mecz": "169692",
+"linhas": [
+"Dawid Plizga 68 - Michał Goliński 11, Bartosz Ślusarski 45, Andrej Porázik 74",
+"bez udziału publiczności"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1256,6 +1670,10 @@
 "hora": "15:00",
 "publico": 3500,
 "resto": "20 marca, 15:00 (3500)",
+"id_mecz": "169693",
+"linhas": [
+"Jacek Kosmalski 9 - Radosław Sobolewski 16, Maciej Żurawski 68 (k), Tomasz Frankowski 78"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1268,6 +1686,7 @@
 "hora": "18:15",
 "publico": 7500,
 "resto": "2 kwietnia, 18:15 (7500)",
+"id_mecz": "169608",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1280,6 +1699,11 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "23 marca, 18:00 (4000)",
+"id_mecz": "169694",
+"linhas": [
+"Łukasz Madej 38 - Jacek Kosmalski 90",
+"W 86. minucie Jarosław Popiela (Górnik Łęczna) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1292,6 +1716,10 @@
 "hora": "18:00",
 "publico": 8500,
 "resto": "12 marca, 18:00 (8500)",
+"id_mecz": "169695",
+"linhas": [
+"Marek Zieńczuk 12"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1304,6 +1732,11 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "2 kwietnia, 18:00 (2500)",
+"id_mecz": "169696",
+"linhas": [
+"Andrej Porázik 66 - Ireneusz Jeleń 32, Dariusz Gęsior 69",
+"W 90. minucie Mićo Vranješ (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1316,6 +1749,11 @@
 "hora": "18:30",
 "publico": 3000,
 "resto": "1 maja, 18:30 (3000)",
+"id_mecz": "169698",
+"linhas": [
+"Piotr Brożek 50 - Jacek Dembiński 86",
+"w pierwotnym terminie (2 kwietnia, 18:00) nie odbył się z powodu choroby Ojca Świętego"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1328,6 +1766,11 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "13 kwietnia, 18:00 (2000)",
+"id_mecz": "169700",
+"linhas": [
+"Krzysztof Przytuła 18",
+"w pierwotnym terminie (2 kwietnia, 18:00) nie odbył się z powodu choroby Ojca Świętego"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1340,6 +1783,11 @@
 "hora": "18:39",
 "publico": 7000,
 "resto": "27 kwietnia, 18:39 (7000)",
+"id_mecz": "252624",
+"linhas": [
+"Damian Nawrocik 80",
+"kontynuacja meczu; w pierwotnym terminie (1 kwietnia, 20:00) mecz przerwany przy stanie 0-1 w 39. minucie z powodu fałszywej informacji o śmierci Ojca Świętego"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1352,6 +1800,10 @@
 "hora": "18:00",
 "publico": 1800,
 "resto": "9 kwietnia, 18:00 (1800)",
+"id_mecz": "169701",
+"linhas": [
+"Sławomir Nazaruk 18, Andrzej Kubica 23, Sebastian Szałachowski 25, 45, Cezary Kucharski 67"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1364,6 +1816,11 @@
 "hora": "15:30",
 "publico": 8000,
 "resto": "10 kwietnia, 15:30 (8000)",
+"id_mecz": "169702",
+"linhas": [
+"Marcin Bojarski 90",
+"W 90. minucie Łukasz Surma (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1376,6 +1833,10 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "9 kwietnia, 18:00 (4500)",
+"id_mecz": "169703",
+"linhas": [
+"Filipe 41 (s) - Michał Chałbiński 75"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1388,6 +1849,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "9 kwietnia, 18:00 (5000)",
+"id_mecz": "169704",
+"linhas": [
+"Waldemar Piątek 62 (s)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1400,6 +1865,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "9 kwietnia, 18:00 (8000)",
+"id_mecz": "169705",
+"linhas": [
+"Radim Sáblík 88 (s)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1412,6 +1881,10 @@
 "hora": "18:15",
 "publico": 7000,
 "resto": "9 kwietnia, 18:15 (7000)",
+"id_mecz": "169706",
+"linhas": [
+"Ireneusz Jeleń 62 - Maciej Żurawski 36"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1424,6 +1897,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "9 kwietnia, 18:00 (4000)",
+"id_mecz": "169707",
+"linhas": [
+"Dawid Plizga 21, Tadeusz Bartnik 64 - Ivan Udarević 44, Igor Gołaszewski 58, Łukasz Wijas 72 (s)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1436,6 +1913,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "16 kwietnia, 18:00 (5000)",
+"id_mecz": "169708",
+"linhas": [
+"Sebastian Szałachowski 49, Andrzej Kubica 72, Grzegorz Wędzyński 83, Grzegorz Bronowicki 88 - Grzegorz Kmiecik 77, Krzysztof Markowski 87"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1448,6 +1929,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "16 kwietnia, 18:00 (3500)",
+"id_mecz": "169709",
+"linhas": [
+"Grzegorz Jakosz 74 - Ireneusz Jeleń 29, 76, Mitar Peković 57, Vahan Gevorgyan 88"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1460,6 +1945,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "17 kwietnia, 17:00 (8000)",
+"id_mecz": "169710",
+"linhas": [
+"Tomasz Frankowski 89 - Cláudio Milar 26"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1472,6 +1961,10 @@
 "hora": "18:15",
 "publico": 3000,
 "resto": "16 kwietnia, 18:15 (3000)",
+"id_mecz": "169711",
+"linhas": [
+"Bartosz Ślusarski 39, 42, Adrian Sikora 76, Marek Sokołowski 82"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1484,6 +1977,10 @@
 "hora": "18:00",
 "publico": 9000,
 "resto": "16 kwietnia, 18:00 (9000)",
+"id_mecz": "169712",
+"linhas": [
+"Maciej Scherfchen 41, Piotr Reiss 51"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1496,6 +1993,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "16 kwietnia, 18:00 (4000)",
+"id_mecz": "169713",
+"linhas": [
+"Michał Chałbiński 55"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1508,6 +2009,10 @@
 "hora": "17:15",
 "publico": 6000,
 "resto": "17 kwietnia, 17:15 (6000)",
+"id_mecz": "169714",
+"linhas": [
+"Jan Woś 56"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1520,6 +2025,11 @@
 "hora": "18:15",
 "publico": 4500,
 "resto": "23 kwietnia, 18:15 (4500)",
+"id_mecz": "169715",
+"linhas": [
+"Paweł Kaczorowski 40 - Cezary Kucharski 43",
+"niektóre źródła zaliczają bramkę dla Górnika Grzegorzowi Wędzyńskiemu"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1532,6 +2042,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "23 kwietnia, 18:00 (4000)",
+"id_mecz": "169716",
+"linhas": [
+"Marcin Dymkowski 8 - Piotr Brożek 55, Marcel Lička 63"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1544,6 +2058,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "23 kwietnia, 18:00 (5000)",
+"id_mecz": "169717",
+"linhas": [
+"Piotr Bania 2, Łukasz Skrzyński 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1556,6 +2074,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "22 kwietnia, 19:00 (4000)",
+"id_mecz": "169718",
+"linhas": [
+"Andrzej Szczypkowski 78 (k) - Marcin Radzewicz 18"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1568,6 +2090,10 @@
 "hora": "15:00",
 "publico": 4500,
 "resto": "24 kwietnia, 15:00 (4500)",
+"id_mecz": "169719",
+"linhas": [
+"Jakub Błaszczykowski 75"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1580,6 +2106,10 @@
 "hora": "18:00",
 "publico": 11000,
 "resto": "23 kwietnia, 18:00 ( 11 000 )",
+"id_mecz": "169720",
+"linhas": [
+"Rafał Grzelak 46 - Jacek Kosmalski 83"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1592,6 +2122,7 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "23 kwietnia, 18:00 (3500)",
+"id_mecz": "169721",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1604,6 +2135,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "1 maja, 18:00 (5000)",
+"id_mecz": "169722",
+"linhas": [
+"Andrzej Kubica 15, Sebastian Szałachowski 46, Grzegorz Wędzyński 60 - Adrian Mierzejewski 47, Žarko Belada 86"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1616,6 +2151,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "3 maja, 18:00 (3000)",
+"id_mecz": "169723",
+"linhas": [
+"Tadeusz Bartnik 30 - Rafał Grzelak 28"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1628,6 +2167,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "4 maja, 18:00 (1500)",
+"id_mecz": "169724",
+"linhas": [
+"Adam Cichon 42"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1640,6 +2183,10 @@
 "hora": "17:30",
 "publico": 9000,
 "resto": "2 maja, 17:30 (9000)",
+"id_mecz": "169725",
+"linhas": [
+"Maciej Żurawski 53, 90, Marek Zieńczuk 56, Tomasz Frankowski 58, 66, Maciej Stolarczyk 83"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1652,6 +2199,10 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "2 maja, 20:00 (4500)",
+"id_mecz": "169726",
+"linhas": [
+"Bartosz Ślusarski 17, Mićo Vranješ 49, Adrian Sikora 90 - Piotr Giza 66"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1664,6 +2215,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "3 maja, 18:00 (5000)",
+"id_mecz": "169727",
+"linhas": [
+"Piotr Reiss 12"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1676,6 +2231,7 @@
 "hora": "18:30",
 "publico": 4000,
 "resto": "4 maja, 18:30 (4000)",
+"id_mecz": "169728",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1688,6 +2244,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "7 maja, 18:00 (3000)",
+"id_mecz": "169729",
+"linhas": [
+"Remigiusz Jezierski 61, Sebastian Szałachowski 81, Andrzej Kubica 85"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1700,6 +2260,10 @@
 "hora": "18:30",
 "publico": 8000,
 "resto": "7 maja, 18:30 (8000)",
+"id_mecz": "169730",
+"linhas": [
+"Bartosz Karwan 9, 60, Tomasz Kiełbowicz 11"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1712,6 +2276,10 @@
 "hora": "19:15",
 "publico": 2000,
 "resto": "8 maja, 19:15 (2000)",
+"id_mecz": "169731",
+"linhas": [
+"Wojciech Myszor 86 - Piotr Piechniak 41, 53"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1724,6 +2292,10 @@
 "hora": "20:00",
 "publico": 6500,
 "resto": "6 maja, 20:00 (6500)",
+"id_mecz": "169732",
+"linhas": [
+"Tomasz Frankowski 22"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1736,6 +2308,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "7 maja, 18:00 (2500)",
+"id_mecz": "169733",
+"linhas": [
+"Maciej Iwański 30, Grzegorz Niciński 75, Wojciech Łobodziński 77"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1748,6 +2324,10 @@
 "hora": "18:00",
 "publico": 1000,
 "resto": "7 maja, 18:00 (1000)",
+"id_mecz": "169734",
+"linhas": [
+"Paweł Kryszałowicz 15"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1760,6 +2340,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "7 maja, 18:00 (6000)",
+"id_mecz": "169735",
+"linhas": [
+"Cláudio Milar 15 (k), Andradina 22"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1772,6 +2356,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "14 maja, 18:00 (6000)",
+"id_mecz": "169736",
+"linhas": [
+"Cezary Kucharski 89 - Andradina 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1784,6 +2372,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "14 maja, 18:00 (3000)",
+"id_mecz": "169737",
+"linhas": [
+"Ireneusz Jeleń 7, 31"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1796,6 +2388,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "14 maja, 18:00 (2000)",
+"id_mecz": "169738",
+"linhas": [
+"Tadeusz Bartnik 39, Wojciech Krauze 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1808,6 +2404,10 @@
 "hora": "20:00",
 "publico": 5000,
 "resto": "13 maja, 20:00 (5000)",
+"id_mecz": "169739",
+"linhas": [
+"Dariusz Dźwigała 30, Grzegorz Jakosz 84 - Piotr Bania 4, Arkadiusz Baran 17, Łukasz Szczoczarz 58"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1820,6 +2420,10 @@
 "hora": "19:30",
 "publico": 9000,
 "resto": "14 maja, 19:30 (9000)",
+"id_mecz": "169740",
+"linhas": [
+"Maciej Żurawski 20, 75, Marek Zieńczuk 57 - Wojciech Myszor 16"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1832,6 +2436,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "14 maja, 17:00 (4000)",
+"id_mecz": "169741",
+"linhas": [
+"Adrian Sikora 38, 45, Marcin Radzewicz 69 - Marek Saganowski 8, 33"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1844,6 +2452,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "13 maja, 19:00 (6000)",
+"id_mecz": "169742",
+"linhas": [
+"Maciej Scherfchen 24, Zbigniew Zakrzewski 66 - Michał Chałbiński 28"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1856,6 +2468,10 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "21 maja, 18:00 (5500)",
+"id_mecz": "169743",
+"linhas": [
+"Piotr Reiss 15, 40, Paweł Bugała 59"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1868,6 +2484,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "21 maja, 18:00 (2000)",
+"id_mecz": "169744",
+"linhas": [
+"Adrian Sikora 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1880,6 +2500,10 @@
 "hora": "19:00",
 "publico": 13000,
 "resto": "22 maja, 19:00 ( 13 000 )",
+"id_mecz": "169745",
+"linhas": [
+"Tomasz Sokołowski I 20, Piotr Włodarczyk 29, 34, 70, Jacek Magiera 60 - Maciej Żurawski 85"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1892,6 +2516,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "21 maja, 18:00 (1500)",
+"id_mecz": "169746",
+"linhas": [
+"Mariusz Zganiacz 1, Marcin Drzymont 90 - Benjamin Imeh 78"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1904,6 +2532,10 @@
 "hora": "18:00",
 "publico": 3200,
 "resto": "21 maja, 18:00 (3200)",
+"id_mecz": "169747",
+"linhas": [
+"Piotr Bania 74 (k), Mirosław Widuch 77 (s)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1916,6 +2548,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "21 maja, 18:00 (2000)",
+"id_mecz": "169748",
+"linhas": [
+"Marko Čolaković 31"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1928,6 +2564,7 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "21 maja, 18:00 (3000)",
+"id_mecz": "169749",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1940,6 +2577,11 @@
 "hora": "18:30",
 "publico": 5500,
 "resto": "25 maja, 18:30 (5500)",
+"id_mecz": "169750",
+"linhas": [
+"Sebastian Szałachowski 23",
+"W 30. minucie Grzegorz Wędzyński (Górnik Łęczna) nie wykorzystał rzutu karnego."
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1952,6 +2594,10 @@
 "hora": "18:30",
 "publico": 6000,
 "resto": "25 maja, 18:30 (6000)",
+"id_mecz": "169751",
+"linhas": [
+"Andradina 16 - Grzegorz Bartczak 59"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1964,6 +2610,10 @@
 "hora": "18:30",
 "publico": 6000,
 "resto": "25 maja, 18:30 (6000)",
+"id_mecz": "169752",
+"linhas": [
+"Paweł Sobczak 76, 89, Sławomir Peszko 85"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1976,6 +2626,11 @@
 "hora": "18:30",
 "publico": 2000,
 "resto": "25 maja, 18:30 (2000)",
+"id_mecz": "169753",
+"linhas": [
+"Krzysztof Markowski 23 (k) - Jan Woś 90",
+"mecz przerwany w 90. minucie przy stanie 1-1 z powodu wtargnięcia kibiców na boisko"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -1988,6 +2643,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "25 maja, 18:00 (2000)",
+"id_mecz": "169754",
+"linhas": [
+"Tomasz Kiełbowicz 20, 31 (k), Piotr Włodarczyk 51, Bartosz Karwan 73, Marek Saganowski 77"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2000,6 +2659,10 @@
 "hora": "18:00",
 "publico": 9000,
 "resto": "25 maja, 18:00 (9000)",
+"id_mecz": "169755",
+"linhas": [
+"Marcin Baszczyński 25, Maciej Żurawski 89 - Marcel Lička 86"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2012,6 +2675,10 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "24 maja, 20:00 (4500)",
+"id_mecz": "169756",
+"linhas": [
+"Andrej Porázik 50"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2024,6 +2691,7 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "9 czerwca, 19:00 (2000)",
+"id_mecz": "169757",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2036,6 +2704,10 @@
 "hora": "19:00",
 "publico": 11000,
 "resto": "9 czerwca, 19:00 ( 11 000 )",
+"id_mecz": "169758",
+"linhas": [
+"Rafał Lasocki 9, Zbigniew Zakrzewski 23, Piotr Reiss 90 - Marek Zieńczuk 3"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2048,6 +2720,10 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "9 czerwca, 19:00 (2500)",
+"id_mecz": "169759",
+"linhas": [
+"Dariusz Dźwigała 79"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2060,6 +2736,10 @@
 "hora": "19:00",
 "publico": 4500,
 "resto": "9 czerwca, 19:00 (4500)",
+"id_mecz": "169760",
+"linhas": [
+"Marek Saganowski 14, Jacek Magiera 31"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2072,6 +2752,10 @@
 "hora": "19:00",
 "publico": 1500,
 "resto": "9 czerwca, 19:00 (1500)",
+"id_mecz": "169761",
+"linhas": [
+"Ireneusz Jeleń 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2084,6 +2768,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "9 czerwca, 19:00 (4000)",
+"id_mecz": "169762",
+"linhas": [
+"Marcin Bojarski 20, Michał Świstak 23, Piotr Giza 85, Piotr Bania 88 - Rafał Grzelak 51, Artur Bugaj 90"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2096,6 +2784,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "9 czerwca, 19:00 (2000)",
+"id_mecz": "169763",
+"linhas": [
+"Wojciech Łobodziński 32 - Dawid Banaczek 77"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2108,6 +2800,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "12 czerwca, 19:00 (4000)",
+"id_mecz": "169764",
+"linhas": [
+"Andrzej Kubica 26, Sebastian Szałachowski 80 - Tomasz Salamoński 83 (k)"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2120,6 +2816,11 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "12 czerwca, 19:00 (2000)",
+"id_mecz": "169765",
+"linhas": [
+"Marcin Burkhardt 74, Łukasz Skrzyński 84 (s), Dawid Banaczek 90 - Marcin Bojarski 8, Arkadiusz Baran 57",
+"niektóre źródła przypisują samobójczą bramkę Skrzyńskiego Bieniukowi"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2132,6 +2833,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "12 czerwca, 19:00 (5000)",
+"id_mecz": "169766",
+"linhas": [
+"Radek Divecký 11, Andradina 14, 51, Łukasz Trałka 85 - Marek Kubisz 78"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2144,6 +2849,7 @@
 "hora": "19:00",
 "publico": 9000,
 "resto": "12 czerwca, 19:00 (9000)",
+"id_mecz": "169767",
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2156,6 +2862,11 @@
 "hora": "19:00",
 "publico": null,
 "resto": "12 czerwca, 19:00",
+"id_mecz": "169768",
+"linhas": [
+"Krzysztof Markowski 90 (k)",
+"bez udziału publiczności"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2168,6 +2879,10 @@
 "hora": "19:00",
 "publico": 2500,
 "resto": "12 czerwca, 19:00 (2500)",
+"id_mecz": "169769",
+"linhas": [
+"Piotr Reiss 25, Zbigniew Zakrzewski 37"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 },
@@ -2180,6 +2895,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "12 czerwca, 19:00 ( 10 000 )",
+"id_mecz": "169770",
+"linhas": [
+"Maciej Żurawski 49, 84, Tomasz Frankowski 53"
+],
 "pagina": "Idea Ekstraklasa 2004/2005",
 "url": "http://www.90minut.pl/liga/0/liga1329.html"
 }

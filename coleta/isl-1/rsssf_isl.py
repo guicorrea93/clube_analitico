@@ -136,6 +136,23 @@ def _data(txt: str, ano: int) -> tuple[str | None, str | None]:
     return data_valida(ano, mes_de(m.group(1)), int(m.group(2))), (m.group(3) or "").strip() or None
 
 
+def intervalo_de(txt: str | None, ano: int) -> tuple[str, str] | None:
+    """Intervalo de datas entre colchetes (D-228): "[Jul 6,7]", "[May 18-19]", "[Jun 30, Jul 1]" -> (1º dia, último dia).
+    None se não for um intervalo."""
+    m = re.match(r"^\[([A-Za-z]+)\.?\s*(\d{1,2})((?:\s*(?:[-,/]|and)\s*(?:[A-Za-z]+\.?\s*)?\d{1,2})+)\s*\]$", (txt or "").strip())
+    if not m or not mes_de(m.group(1)):
+        return None
+    m1 = m2 = mes_de(m.group(1))
+    dias = re.findall(r"(?:([A-Za-z]+)\.?\s*)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra and palavra.lower() != "and":
+            if not mes_de(palavra):
+                return None
+            m2 = mes_de(palavra)
+    d1, d2 = data_valida(ano, m1, int(m.group(2))), data_valida(ano, m2, int(dias[-1][1]))
+    return (d1, d2) if d1 and d2 and d1 < d2 else None
+
+
 MESES_IS = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "maí": 5, "jún": 6, "júl": 7, "ágú": 8, "ág": 8, "sep": 9, "okt": 10,
             "nóv": 11, "des": 12}
 
@@ -164,20 +181,22 @@ def jogos_1996(t: str, ano: int) -> list[dict]:
 def jogos_1997(t: str, ano: int) -> list[dict]:
     """1997: "Round 1 [May 19]", "IBV - Akranes    3:1 (0:0)" e os gols em ordem ("1:0 Tryggvi Gudmundsson (57)", "3:1
     Milan Jankovic (75 o.g.)"): o lado do gol é o do placar que sobe. Os autores vão prontos em "autores"."""
-    res, rodada, data = [], None, None
+    res, rodada, data, iv = [], None, None, None
     for l in t.split("\n"):
         s = l.strip()
         if re.match(r"(?i)^(final table|iceland cup)", s) and res and len(res) >= 90:
             break
         m = re.match(r"(?i)^round\s+(\d+)\s*(\[.*\])?", s)
-        if m:
+        if m:   # (o intervalo, "Round 9 [Jul 6,7]": D-228)
             rodada, data = int(m.group(1)), (_data(m.group(2), ano)[0] if m.group(2) else None)
+            iv = intervalo_de(m.group(2), ano) if m.group(2) else None
             continue
         m = re.match(r"^(\S.*?)\s+-\s+(\S.*?)\s{2,}(\d+):(\d+)\s*(?:\(\d+:\d+\))?\s*(\[[^\]]*\])?\s*$", s)
         if m and rodada:   # (o jogo fora do dia da rodada: "IBV - Skallagrimur  3:1 (0:0)  [Jun 29]")
-            res.append({"rodada": rodada, "data": (_data(m.group(5), ano)[0] if m.group(5) else data), "m": m.group(1).strip(), "v": m.group(2).strip(),
+            d_jogo = _data(m.group(5), ano)[0] if m.group(5) else None
+            res.append({"rodada": rodada, "data": d_jogo or data, "m": m.group(1).strip(), "v": m.group(2).strip(),
                         "gm": int(m.group(3)), "gv": int(m.group(4)), "nota": None, "secao": "liga", "gols_txt": None,
-                        "awd": False, "_seq": []})
+                        "awd": False, "_seq": [], "intervalo": None if d_jogo else iv})
             continue
         m = re.match(r"^(\d+):(\d+)\s+(.+?)\s*\((\d*)\s*(o\.?g\.?)?\)?\s*$", s)
         if m and res and rodada:
@@ -205,7 +224,7 @@ def jogos(t: str, ano: int) -> list[dict]:
         return jogos_1996(t, ano)
     if re.search(r"(?m)^\S.*? - \S.*?\s{2,}\d+:\d+ \(\d+:\d+\)\s*$", t):
         return jogos_1997(t, ano)
-    res, rodada, data, secao = [], None, None, "liga"
+    res, rodada, data, secao, iv = [], None, None, "liga", None
     mao, cab = None, None   # (desempate: "First Leg" = 1, "Second Leg" = 2; o colchete do título sem a data, "[Mar 1973]")
     em_rodadas = pausa = False
     for l in t.split("\n"):
@@ -227,6 +246,7 @@ def jogos(t: str, ano: int) -> list[dict]:
         if m and not l[0].isspace():
             rodada, em_rodadas, secao = int(m.group(1)), True, "liga"
             data = _data(m.group(2), ano)[0] if m.group(2) else None
+            iv = intervalo_de(m.group(2), ano) if m.group(2) else None   # (D-228: "Round 1 [May 18,19]")
             continue
         # desempate depois da tabela: "Relegation Playoff [Aug 31, Laugardalsvöllur]", "UEFA Cup Playoff",
         # "Championship Playoff" e "First Leg [Sep 25, Laugardalsvöllur]"
@@ -241,14 +261,17 @@ def jogos(t: str, ano: int) -> list[dict]:
             mb = re.search(r"\[.*\]", s)
             data = _data(mb.group(0), ano)[0] if mb else None
             cab = mb.group(0).strip("[] ") if mb and not data else None
-            rodada = None
+            rodada, iv = None, None
+            continue
+        if not l[0].isspace() and intervalo_de(s, ano):   # (o intervalo sozinho na linha, "[May 18,19]": D-228)
+            data, iv, em_rodadas = None, intervalo_de(s, ano), True
             continue
         # a data sozinha na linha ("[Jun 12]"; recuada em 1961: " [Aug 13]"); "[ ]" (1969) é o jogo sem data. A linha recuada
         # só é data com o nome de um mês de verdade e um dia que existe (os autores dos gols também vêm entre colchetes)
         d_, _ = _data(s, ano) if s.startswith("[") else (None, None)
         if (d_ and (not l[0].isspace() or DATA.match(s))) or (not l[0].isspace() and s.startswith("[") and (
                 DATA.match(s) or re.match(r"(?i)^\[(first|second) leg", s) or re.match(r"^\[\s*\]$", s))):
-            data = d_
+            data, iv = d_, None
             continue
         if not em_rodadas:
             continue
@@ -276,7 +299,8 @@ def jogos(t: str, ano: int) -> list[dict]:
         res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(4).strip(),
                     "gm": int(m.group(2)), "gv": int(m.group(3)), "nota": awd or (nota.strip("[]() ") if nota else None),
                     "secao": secao, "gols_txt": None, "awd": bool(awd), "mao": mao if secao != "liga" else None,
-                    "cabecalho": cab if secao != "liga" else None})
+                    "cabecalho": cab if secao != "liga" else None,
+                    "intervalo": None if data or (nota and _data(nota, ano)[0]) else iv})
     return res
 
 

@@ -34,7 +34,7 @@ Ordem combinada com o Guilherme (24/12/2026):
 
 **Respondidas em 24/12/2026: o Guilherme aprovou todas as recomendações das seções 2 e 3 ("aprovo").** Mudam o pacote:
 PE-T1 (hora local, etapa própria), PE-T2 (mlt-1), PE-T3 (fin-1), PE-T5 (observação do Vardar no mkd-1), PE-09 (bih-1),
-PE-24 (irl-1), PE-29 (ltu-1), PE-31 (lux-1) e PE-44 (observação no smr-1); o PE-23 vai para a etapa 4. As outras ficam
+PE-24 (irl-1), PE-29 (ltu-1), PE-31 (lux-1) e PE-44 (observação no smr-1); o PE-23 foi feito em 25/12 (seção 3b). As outras ficam
 como estão.
 
 - **PE-T1, hora dos jogos:** o rus-1 converte a hora do ogol (horário de Brasília) para a de Moscou, com a ESPN na
@@ -71,7 +71,7 @@ fin-1 (32 nomes curtos na exibição); PE-T5 no mkd-1 (a observação do Vardar 
 não caíram); PE-24 no irl-1 (31 jogos anulados como n/p: 17 do Dublin City em 2006, 14 do Monaghan em 2012); PE-29 no
 ltu-1 (o Sakalas Šiauliai com chave própria; o Kareda de 2000 não caiu, D-18); PE-31 no lux-1 (21 jogos de 1909/10);
 PE-44 no smr-1 (o vencedor do play-off do 2º lugar na observação de 2022/23 a 2025/26). A PE-T1 (hora local) foi
-aplicada depois (seção 3a); falta a PE-23 (etapa 4).
+aplicada depois (seção 3a), e a PE-23 em 25/12 (seção 3b).
 
 51 itens (os que já estão nas regras da seção 2 ficaram só lá); a etapa 3 os junta com a recomendação em cada um.
 
@@ -159,7 +159,8 @@ aplicada depois (seção 3a); falta a PE-23 (etapa 4).
    PUBLICADOS_CONFIRMADOS do kvx-1).
 - **PE-23 (irl-1):** 1950/51 ficou sem jogos, porque a matriz da Wikipédia é cópia da de 1949/50. Decidir se vale
    procurar outra fonte: o artigo cita o foot.dk, e a RSSSF não tem a página da temporada. **Recomendação:** procurar o
-   foot.dk na etapa 4 (fontes).
+   foot.dk na etapa 4 (fontes). **Feito em 25/12/2026** (seção 3b): o foot.dk só tem a tabela; os 90 jogos vêm da
+   Kreuztabelle da Wikipédia em alemão, que fecha com as 3 tabelas finais.
 - **PE-24 (irl-1):** Os jogos anulados do Dublin City (2006) e do Monaghan United (2012) estão nas rodadas da RSSSF
    (ier06, ier2012). Decidir se entram como n/p, sem placar, com o resultado de campo na observação. **Recomendação:**
    entram como n/p, sem placar, com o resultado de campo na observação (como no yug-1 e no urs-1).
@@ -269,7 +270,7 @@ Junto foram: as mudanças comuns da seção 4b (o `_consertar` do `nomes_jogador
 dependia de um conjunto (o laço da troca de mando) em 28 importadores. As regras que a conversão ensinou (hora
 desconhecida do ogol, temporadas antigas na hora local, erros de 1 hora, fusos dentro do país) estão na docstring do
 `fuso.py`.
-**Decisões novas da hora local** (para o Guilherme):
+**Decisões novas da hora local** (o Guilherme aprovou as três recomendações em 25/12/2026):
 
 - **PE-55, encher a hora onde ela falta:** o ogol tem uma hora com cara de jogo em jogos que hoje estão sem hora (cerca
    de 4.600 no eng-1, 6.240 no ger-1, 2.909 no bel-1, 1.571 no tur-1 e 610 no gre-1, quase todos antes da ESPN). Os
@@ -295,6 +296,84 @@ desconhecida do ogol, temporadas antigas na hora local, erros de 1 hora, fusos d
    1969/70 (temporada mista).
 - **esp-1:** o Osasuna x Athletic Bilbao de 29/08/2004 está com o estádio "Estadio de la Cerámica, Villarreal", dado
    pela ESPN (o Osasuna joga no El Sadar).
+
+## 3b. Ajustes da revisão e etapa 4 (25/12/2026)
+
+Ordem do Guilherme e recado da revisão de 25/12/2026: campeonato novo parado; ajuste do que já existe liberado junto com
+os consertos da revisão (os altos primeiro); ajuste em liga sem a 1ª revisão antes dela; as 9 ligas do lote 1 da Europa
+(urs-1, rus-1, ukr-1, blr-1, kaz-1, geo-1, arm-1, aze-1, mda-1) congeladas, sem commit; só entra o que tem prova e fecha
+com a fonte de referência; o que muda campeão, vice ou títulos volta ao Guilherme antes. Regra nova D-228: jogo com
+intervalo de datas na página fica sem data, com a nota "data entre ...". A etapa 4 (fontes), que estava rodando, foi
+parada; as partes prontas e testadas das ligas liberadas foram reaplicadas, e o resto refeito.
+
+**O que foi feito:**
+
+- **Altos da revisão:** CRO1-001, CRO1-002 e SWE1-001 já estavam corrigidos na etapa 2 (a1bdab5c, seção 4).
+- **D-228 nas ligas revisadas:** aut-1 (159 jogos com o dia exato do ogol; 1 fora do intervalo), cyp-1 (522 jogos com a
+   nota), hun-1 (16 com a nota), cze-1 (428 sem data, com a nota; `rsssf_cze.jogos(..., dois_dias=True)`), den-1 (60 sem
+   data e 60 com o dia do ogol; 4 fora do intervalo), gre-1 (335 com o dia do football-data; 60 trocam o do ogol), sui-1
+   e swe-1 (só o relatório), cro-1. Sem caso: eng, esp, ita, ger, fra, por, ned, sco, bel, tur, tch, pol, nor.
+- **PE-55 (hora do ogol onde falta, temporadas com 95% de acerto):** eng-1, ger-1, bel-1, tur-1, esp-1 e gre-1 (8.375
+   jogos ao todo; gre-1 312). **PE-57** (ordem única das fontes de hora): gre-1 (8 jogos), rou-1 (88), isr-1 (29), irl-1
+   (110), nir-1 e wal-1 (com a ESPN casada por dia, par e placar).
+- **Autores dos gols:** pol-1 (22.802 pelas fichas do 90minut.pl), lva-1 (4.276 pela RSSSF) e ltu-1 (1.799, com o leitor
+   `coleta/lva-1/rsssf_autores.py`).
+- **Artilheiros:** fin-1 (105 linhas, de 1930 a 2026, `coleta/fin-1/artilheiros_fontes.py`), and-1, smr-1, gib-1, mlt-1
+   e lux-1.
+- **PT-020 (por-1):** árbitro em 10.840 jogos (de 1989/90 em diante; 174 árbitros) e público de 4.542 para 10.292, pelas
+   fichas do transfermarkt (`coleta/por-1/tm_arbitros.py`), conferido com o ogol em 721 jogos (719 iguais).
+- **PT-010 (por-1), em parte:** o Belenenses x Sporting de 1938/39 fica em 26/02/1939, pelo Diário de Lisboa de
+   27/02/1939, p. 2 (casacomum.org, cota 05764.028.07194), em `data/coleta/por-1/correcoes/datas.csv`. O de 1939/40
+   (Académico do Porto com 2 jogos no mesmo dia) segue sem fonte.
+- **CL4-036 (gdr-1), em parte:** o ogol tem a DDR-Oberliga só de 1984/85 a 1990/91
+   (`/competicao/liga-da-rep-democratica-alema/1662`): 20 dos 52 clubes ganharam o "ogol:" em `nomes_fonte`. Os outros
+   32 seguem sem escudo (o agente 1 roda `baixar_escudos.py --ogol`).
+- **PE-23 (irl-1):** os 90 jogos de 1950/51 pela Kreuztabelle da Wikipédia em alemão (somam as 3 tabelas finais, que
+   concordam); a mesma fonte consertou 6 placares de 4 temporadas (`CORRIGE_MATRIZ`). O irl-1 ainda não está pronto para
+   a 1ª revisão: 8 temporadas da matriz não fecham.
+- **yug-1 1936:** Građanski Niš x Građanski Skopje passa de 1-2 para 2-1 (duas fontes); muda a ordem do 5º ao 12º, não
+   muda campeão nem vice. 4 placares divergentes ficam, com a nota.
+- **Notas da D-228 nas ligas sem a 1ª revisão:** rou-1, srb-1 (151), svn-1 (328 sem data), bih-1, kvx-1 (383), alb-1 (87
+   sem data), est-1, and-1, smr-1, gib-1, mlt-1, lux-1 (203), irl-1, nir-1, wal-1, isl-1 e fro-1.
+- **Sem mudança:** bul-1, svk-1 e mne-1 (conferidas, nada a ajustar).
+- **Não deu:** FR-017, o que falta (o letempsarchives.ch segue em 429; as edições estão anotadas em `fra-1/baixar.py`,
+   seção 5); kazhe.lv no lva-1 (a cobertura não fecha); PT-010 de 1939/40.
+
+**Decisões novas** (para o Guilherme; nenhuma muda campeão, vice ou títulos):
+
+- **PE-58, D-228 quando o ogol põe a rodada num dia só:** a página da RSSSF dá o intervalo ("Round 3 [Oct 2-4]") e o
+   ogol põe todos os jogos da rodada no mesmo dia (o da rodada, não o do jogo). Os agentes não contaram o ogol como dia
+   exato: os jogos ficaram sem data, com a nota "data entre ..." (cze-1 428, svn-1 328, alb-1 87, den-1 60, bih-1 20).
+   Onde o ogol dá dias diferentes dentro do intervalo, ou o football-data dá o dia (gre-1 335), o dia ficou.
+   **Recomendação:** manter (é a leitura da D-228: o dia da rodada não é o dia do jogo).
+- **PE-59, o dia seguinte da RSSSF nos jogos com a hora desconhecida:** no mkd-1 (2005/06 e 2006/07, 348 jogos) e no
+   ltu-1 (2005 a 2007, 387 jogos), o ogol dá o dia anterior em toda a temporada (a meia-noite da Europa vista de
+   Brasília) e a RSSSF dá o dia seguinte. A data passou a ser a da RSSSF, com a observação, só nas temporadas em que a
+   RSSSF confirma o dia seguinte em 95% ou mais (mínimo de 20 jogos), como na PE-55 (`DIA_SEGUINTE_RSSSF`).
+   **Recomendação:** manter. A alternativa é deixar a data do ogol, com a observação.
+- **PE-60, os outros jogos com a hora desconhecida e o dia em dúvida:** no lva-1 e no ltu-1 sobram 138 jogos em que o
+   ogol tem a hora desconhecida e o dia está provavelmente 1 dia antes, mas sem a 2ª fonte que confirme.
+   **Recomendação:** manter a data do ogol (a regra: só entra o que fecha com a fonte de referência), com a nota no
+   relatório.
+- **PE-61, and-1 "Round 12 [Mar 9 or 16]":** a página dá dois dias possíveis, não um intervalo. Hoje os jogos têm a data
+   do ogol. **Recomendação:** ficar sem data, com a nota "data 09/03 ou 16/03 (a página dá as duas)", como na D-228,
+   quando não houver outra fonte.
+- **PE-62, smr-1, artilheiros de uma fonte só:** 1985/86 (Bernardini) e 1998/99 ("Renzi") vêm só da Wikipédia em
+   italiano. **Recomendação:** manter, com a fonte na linha.
+- **PE-63, a hora do ogol jogo a jogo nas temporadas abaixo de 95%:** cerca de 1.550 jogos em que o ogol e o
+   transfermarkt dão a mesma hora, em 6 temporadas que não passaram na PE-55 (ger-1 1986/87, 1989/90 e 1991/92; bel-1
+   2004/05; tur-1 2005/06; gre-1 2004/05). Pela PE-T2 (duas fontes que concordam), eles poderiam ter a hora.
+   **Recomendação:** pôr, só nos jogos em que as duas concordam.
+- **PE-64, pol-1, dois jogos com três horas diferentes:** a ESPN, o football-data e o ogol dão três horas. A PE-57 ao pé
+   da letra troca a hora de hoje pela da ESPN. **Recomendação:** aplicar a PE-57 (fica a da ESPN).
+
+**Mudanças comuns propostas** (não aplicadas; ficam para quando o Guilherme liberar mexer em várias ligas):
+
+- um módulo comum de intervalos e datas da D-228 (hoje copiado em svn, bih, kvx, alb, and, smr, srb, swe, hun, cro);
+- `escolher_hora` (PE-57) no `fuso.py` (hoje copiada em rou, isr, fra, irl, nir, wal);
+- `rsssf_autores.py` e `artilheiros_fontes.py` para `coleta/comum-europa/` (hoje em lva-1, fin-1 e and-1; o
+   `documentar.py` já limpa os módulos de mesmo nome entre uma liga e outra);
+- no `clubes_gre`, o padrão "Ethnikos A/Astir"; no nor-1, o `FIM_LIGA`.
 
 ## 4. Achados da revisão abertos para a coleta Europa
 
@@ -399,29 +478,31 @@ e 3 ficaram para depois (seção 5). O texto completo de cada um está no recado
 
 ## 5. Fontes que ficaram para depois
 
-- **por-1 (PT-010):** 2 datas (1938/39 Belenenses x Sporting; 1939/40 Académico do Porto com 2 jogos no mesmo dia)
+- **PE-55 (hora do ogol onde ela falta):** **Feito em 25/12** (seção 3b). eng-1, ger-1, bel-1, tur-1 e gre-1 (e as outras com jogos sem hora): pôr a
+   hora do ogol só nas temporadas em que ele bate com outra fonte em 95% ou mais dos jogos conferidos.
+- **por-1 (PT-010):** **Feito em parte em 25/12** (1938/39; seção 3b).  2 datas (1938/39 Belenenses x Sporting; 1939/40 Académico do Porto com 2 jogos no mesmo dia)
    esperam um jornal português (Diário de Lisboa ou Os Sports, umas 4 edições).
-- **por-1 (PT-020):** o árbitro de cada jogo, pelas fichas do transfermarkt: cerca de 11 mil fichas desde 1990/91 (9 a
+- **por-1 (PT-020):** **Feito em 25/12** (seção 3b). o árbitro de cada jogo, pelas fichas do transfermarkt: cerca de 11 mil fichas desde 1990/91 (9 a
    10 horas de download), em lotes de 2 ou 3 temporadas.
-- **gdr-1 (CL4-036):** os escudos: achar a DDR-Oberliga no ogol e baixar os cerca de 43 calendários, ou pôr as páginas
+- **gdr-1 (CL4-036):** **Feito em parte em 25/12** (20 dos 52 clubes; seção 3b).  os escudos: achar a DDR-Oberliga no ogol e baixar os cerca de 43 calendários, ou pôr as páginas
    dos 47 clubes no `baixar_escudos.py` (seção 4b).
 - **fra-1 (FR-017, o que falta):** 1945/46 Bordeaux x Sète e 1950/51 Lille x Toulouse: as edições do Journal de Genève
    estão achadas (JDG_1950_09_25 p. 6, JDG_1951_02_12 p. 5; provavelmente JDG_1945_09_03 p. 2), mas o letempsarchives.ch
    passou a responder 429. Basta pôr essas edições em JORNAIS no baixar.py.
-- **pol-1:** os autores dos gols nas fichas do 90minut.pl desde 1988/89 (cerca de 10 mil fichas); de 1927 a 1962 o site
+- **pol-1:** **Feito em 25/12** (seção 3b). os autores dos gols nas fichas do 90minut.pl desde 1988/89 (cerca de 10 mil fichas); de 1927 a 1962 o site
    não tem os autores (POL1-004 não é erro).
-- **and-1:** Os artilheiros só existem desde 2011/12 (10 temporadas, 11 linhas) e em 6 delas falta o clube. As listas da
+- **and-1:** **Feito em 25/12** (seção 3b). Os artilheiros só existem desde 2011/12 (10 temporadas, 11 linhas) e em 6 delas falta o clube. As listas da
    RSSSF ("Topscorer" em algumas páginas) e as tabelas "Regular season top goalscorers" dos artigos ficaram como fonte
    possível para depois.
 - **arm-1:** Fonte possível para depois: os autores dos gols na RSSSF (2000, 2002 a 2010 e desde 2022/23). Não foram
    lidos.
-- **fin-1:** Artilheiros vazios: a lista de artilheiros da RSSSF não foi baixada (fonte possível para depois).
+- **fin-1:** **Feito em 25/12** (seção 3b). Artilheiros vazios: a lista de artilheiros da RSSSF não foi baixada (fonte possível para depois).
 - **kaz-1:** Possível para depois: os autores dos gols de 1997 a 1999 nas rodadas da RSSSF, em outro formato
    ("Antonov'54", "Sveshnikov(15)").
-- **ltu-1:** Os autores dos gols da RSSSF (em algumas temporadas desde 2004) não foram lidos, como na lva-1.
+- **ltu-1:** **Feito em 25/12** (seção 3b). Os autores dos gols da RSSSF (em algumas temporadas desde 2004) não foram lidos, como na lva-1.
 - **lva-1:** kazhe.lv para os jogos de antes da guerra (1922-1939/40): ficou para depois, como foi decidido. Pede um
    leitor novo e a conferência da cobertura.
-- **lva-1:** Autores dos gols: a RSSSF tem os de 2002-2006, 2022 e 2026 nas páginas das temporadas. É fonte possível
+- **lva-1:** **Feito em 25/12** (seção 3b). Autores dos gols: a RSSSF tem os de 2002-2006, 2022 e 2026 nas páginas das temporadas. É fonte possível
    para uma rodada futura.
 - **rus-1:** Autores dos gols de 1992 a 2006: a RSSSF os traz em todas as rodadas. Fica como fonte possível para um
    leitor próprio depois.
@@ -561,7 +642,8 @@ e 3 ficaram para depois (seção 5). O texto completo de cada um está no recado
 
 ## 7. Para o agente 1 e para a revisão
 
-- **1ª revisão:** 35 das 58 ligas da Europa ainda não a tiveram (rou-1, ukr-1, aze-1, isr-1, svn-1, svk-1, bul-1, srb-1,
+- **1ª revisão (25/12/2026):** prontas, com os ajustes feitos: rou-1, svn-1, svk-1, bul-1, srb-1, yug-1, isr-1, isl-1, lva-1, bih-1, kvx-1, fin-1, fro-1, alb-1, mkd-1, ltu-1, gib-1, and-1, mlt-1, est-1, nir-1, lux-1, mne-1, wal-1, smr-1. Ainda não: irl-1 (8 temporadas da matriz não fecham). Congeladas pela revisão: urs-1, rus-1, ukr-1, blr-1, kaz-1, geo-1, arm-1, aze-1, mda-1.
+- **1ª revisão (antes):** 35 das 58 ligas da Europa ainda não a tiveram (rou-1, ukr-1, aze-1, isr-1, svn-1, svk-1, bul-1, srb-1,
    yug-1, rus-1 e as 25 do multiagente além delas: isl, irl, arm, lva, bih, kvx, fin, kaz, mda, fro, alb, mkd, blr, ltu,
    gib, and, mlt, est, geo, nir, lux, mne, wal, smr e urs). Pela regra do projeto, liga nova só vai ao site depois dela.
 - **Carga:** as ligas da fase 1 ainda não carregadas; os pacotes refeitos em 24/12 (alb, bul, cyp, gre, isr, ita, lux,

@@ -7,12 +7,15 @@ Fontes (cada uma numa pasta de data/coleta/pol-1/):
   rsssf  RSSSF: tabelas finais e torneios de 1920 a 2000/01 (polhist.html), página de cada temporada depois, lista de
          campeões (polchamp.html) e de artilheiros (poltops.html).
   wiki   Wikipédia em inglês: artigo de cada temporada (matriz, tabela final, punições, fichas), com os modelos.
-Sem ESPN para a Polônia.
+  minut  90minut.pl: página da liga de cada temporada (data, hora local, público e, desde 1988/89, autores dos gols),
+         em data/coleta/pol-1/90minut/; páginas em data/cache/90minut-pol-1/.
+Sem ESPN para a Polônia (a API da ESPN não tem a "pol.1").
 
-Uso: python coleta/pol-1/baixar.py ogol fd rsssf wiki
+Uso: python coleta/pol-1/baixar.py ogol fd rsssf wiki minut
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -75,11 +78,30 @@ MESES_PL = {"stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "c
             "września": 9, "października": 10, "listopada": 11, "grudnia": 12}
 
 
+def _linhas_90(td: str) -> list[str]:
+    """Texto da linha que vem logo abaixo do jogo na página da liga (autores dos gols, "Robert Warzycha 30 - Ryszard
+    Tarasiewicz 87", e notas em itálico), um item por trecho separado por <br>, sem as marcas do HTML."""
+    res = []
+    for p in re.split(r"<br\s*/?>", td):
+        txt = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", p))).strip()
+        if txt:
+            res.append(txt)
+    return res
+
+
 def _jogos_90(t: str, temporada: str) -> list[dict]:
-    """Jogos de uma página de liga do 90minut: mandante, placar, visitante e "2 sierpnia, 19:00 (16 000)"."""
+    """Jogos de uma página de liga do 90minut: mandante, placar, visitante e "2 sierpnia, 19:00 (16 000)". Desde 1988/89
+    (menos 1990/91 a 1993/94) o jogo tem ficha (id_mecz) e a linha de baixo traz os autores dos gols (`linhas`)."""
     a1 = int(temporada[:4])
     res = []
+    ultimo = None
     for linha in re.findall(r"<tr align=\"left\">(.*?)</tr>", t, flags=re.S):
+        if 'colspan="4"' in linha:   # linha de baixo do jogo: autores dos gols e notas
+            td = re.search(r'<td colspan="4">(.*?)</td>', linha, flags=re.S)
+            if ultimo is not None and td and _linhas_90(td.group(1)):
+                ultimo.setdefault("linhas", []).extend(_linhas_90(td.group(1)))
+            continue
+        ultimo = None
         cels = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip()
                 for c in re.findall(r"<td[^>]*>(.*?)</td>", linha, flags=re.S)]
         if len(cels) < 4:
@@ -87,6 +109,7 @@ def _jogos_90(t: str, temporada: str) -> list[dict]:
         p = re.match(r"^(\d+)-(\d+)", cels[1])
         if not p:
             continue
+        mecz = re.search(r"id_mecz=(\d+)", linha)
         d = re.match(r"^(\d{1,2}) (\w+)(?: (\d{4}))?", cels[3])
         data = None
         if d and d.group(2) in MESES_PL:
@@ -98,13 +121,16 @@ def _jogos_90(t: str, temporada: str) -> list[dict]:
         res.append({"m": cels[0], "v": cels[2], "gm": int(p.group(1)), "gv": int(p.group(2)), "data": data,
                     "hora": h.group(1) if h else None,
                     "publico": int(pub.group(1).replace(" ", "")) if pub and pub.group(1).strip() else None,
-                    "resto": cels[3]})
+                    "resto": cels[3], **({"id_mecz": mecz.group(1)} if mecz else {})})
+        ultimo = res[-1]
     return res
 
 
-def minut() -> None:
-    """90minut.pl: data, hora e público de cada jogo da 1ª divisão (POL1-003, POL1-004). O arquivo de temporadas
-    (archsezon.php) leva às páginas da liga ("Liga 1928", "I liga 1975/1976", "I liga 1952, grupa: I", "Ekstraklasa")."""
+def minut(refazer: str | None = None) -> None:
+    """90minut.pl: data, hora, público e autores dos gols de cada jogo da 1ª divisão (POL1-003, POL1-004; autores na etapa
+    4 das pendências, 25/12/2026). O arquivo de temporadas (archsezon.php) leva às páginas da liga ("Liga 1928", "I liga
+    1975/1976", "I liga 1952, grupa: I", "Ekstraklasa"). `minut=refazer` grava de novo os JSON das temporadas já baixadas,
+    lendo as páginas guardadas em data/cache/90minut-pol-1/ (não baixa nada que já esteja lá)."""
     base = "http://www.90minut.pl"
     pasta, cache = DADOS / "90minut", CACHE / "90minut-pol-1"
     pasta.mkdir(parents=True, exist_ok=True)
@@ -116,7 +142,7 @@ def minut() -> None:
         sezony.setdefault(t, sid)
     for t in TEMPORADAS:
         destino = pasta / f"pol1_{t.replace('/', '-')}.json"
-        if destino.exists() or t not in sezony:
+        if (destino.exists() and not refazer) or t not in sezony:
             continue
         pg = pegar(f"{base}/archsezon.php?id_sezon={sezony[t]}", cache / f"archsezon_{sezony[t]}.html", espera=2)
         pg = pg.decode("iso-8859-2", "replace")
@@ -127,8 +153,8 @@ def minut() -> None:
             ligas = [(u, r) for u, r in ligas if "ekstraklasa" in r.lower()]
         jogos = []
         for u, rot in ligas:
-            html = pegar(base + u, cache / u.rsplit("/", 1)[1], espera=2).decode("iso-8859-2", "replace")
-            for j in _jogos_90(html, t):
+            pagina = pegar(base + u, cache / u.rsplit("/", 1)[1], espera=2).decode("iso-8859-2", "replace")
+            for j in _jogos_90(pagina, t):
                 jogos.append(dict(j, pagina=rot.strip(), url=base + u))
         destino.write_text(json.dumps(jogos, ensure_ascii=False, indent=0), encoding="utf-8")
         print(f"90minut {t}: {len(jogos)} jogos em {len(ligas)} páginas", flush=True)

@@ -11,8 +11,10 @@ matriz, com a rodada, a data e o 3º placar das páginas de temporada da RSSSF (
 isr-1). Tabelas publicadas: Wikipédia (ordem oficial, punições) e RSSSF (finhist.html até 2019; as páginas de temporada
 de 2020 a 2025), casadas pelo nome e pelos números. Os desempates entre clubes da 1ª divisão (título, posição) da
 finhist.html entram na fase "Desempate"; o mata-mata do título de 1984, 1985 e 1990, pela finhist.html e pelos
-{{OneLegResult}}/{{TwoLegResult}} da Wikipédia. Campeões: RSSSF (finchamp.html). Autores dos gols: as rodadas da RSSSF (de
-1999 a 2006) e as fichas das finais da Wikipédia em finlandês. Sem a ESPN (a liga "fin.1" não tem jogos).
+{{OneLegResult}}/{{TwoLegResult}} da Wikipédia. Campeões: RSSSF (finchamp.html). Artilheiros: o voto da RSSSF
+(fintops.html), da Wikipédia (en e fi), do ogol e do transfermarkt (ajustes de 25/12/2026; `artilheiros`). Autores dos
+gols: as rodadas da RSSSF (de 1999 a 2006) e as fichas das finais da Wikipédia em finlandês. Sem a ESPN (a liga "fin.1"
+não tem jogos).
 
 Uso: python coleta/fin-1/importar.py
 """
@@ -58,6 +60,7 @@ LOCAL = fuso.fuso(SLUG)   # fuso dos jogos (coleta/comum-europa/fuso.py; PE-T1)
 MEIA_NOITE_EUROPA = (ZoneInfo("Europe/Paris"), ZoneInfo("Europe/Lisbon"), LOCAL,   # (hora_ogol)
                      ZoneInfo(fuso.FUSO_FONTE["ogol"]))
 MEIA_NOITE_OGOL: dict[str, list[str]] = defaultdict(list)   # jogos com a hora que o ogol põe quando não a tem
+HORA_PE57: dict[str, list[str]] = defaultdict(list)   # jogos cuja hora não é a do ogol (PE-57: a do football-data)
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 PROXIMA = "2027"   # a temporada depois da última do escopo (o ogol ainda não tem: os rebaixados de 2026 pela marca)
@@ -616,11 +619,28 @@ def rodadas_rsssf(t: str) -> list[dict]:
         pg = pagina_rsssf(t)
         res = []
         for j in (rsssf_fin.jogos(pg[0], ano_inicio(t)) if pg else []):
-            res.append({"secao": "" if j["secao"] == "liga" else j["secao"], "rodada": j["rodada"], "data": j["data"], "a": j["m"], "b": j["v"], "gm": j["gm"],
+            res.append({"secao": "" if j["secao"] == "liga" else j["secao"], "rodada": j["rodada"], "data": j["data"],
+                        "intervalo": j.get("intervalo"), "a": j["m"], "b": j["v"], "gm": j["gm"],
                         "gv": j["gv"], "nota": j["nota"], "awd": j["awd"], "gols_txt": j["gols_txt"],
                         "autores": j.get("autores")})
         RODADAS_RS[t] = res
     return RODADAS_RS[t]
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"2 e 4/05"; se atravessa o mês, "30/05 e 01/06" (como o cze-1)."""
+    a, b = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if (a.year, a.month) == (b.year, b.month):
+        return f"{a.day} e {b.day}/{b.month:02d}"
+    return f"{a:%d/%m} e {b:%d/%m}"
+
+
+def texto_intervalo(iv: tuple[str, str], data: str | None = None, fonte: str = "") -> str:
+    """D-228: "data entre 2 e 4/05 (a página dá só o intervalo)"; com a data exata de outra fonte que cai fora do
+    intervalo, "a RSSSF dá só o intervalo (entre ...); a data do <fonte>, que fica, cai fora dele" (como o cze-1)."""
+    if data and not iv[0] <= data <= iv[1]:
+        return f"a RSSSF dá só o intervalo (entre {dias_intervalo(iv)}); a data do {fonte}, que fica, cai fora dele"
+    return "" if data else f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
 
 
 def autores_rs(r: dict) -> tuple | None:
@@ -692,6 +712,9 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if r.get("intervalo"):   # (D-228: sem data, com o intervalo na observação; com a data de outra fonte, ela fica)
+            j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"], j["data"], "ogol")) if x)
+            j["intervalo"] = r["intervalo"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award", r["nota"]):
             j["especial"] = "awd"
@@ -799,6 +822,10 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
     total = sum(len(e["jogos"]) for e in etapas)
     casados = sum(1 for e in etapas for j in e["jogos"] if j.get("_rs"))
     sem = [r for r in rs if not r.get("_j")]
+    iv_ = [j for e in etapas for j in e["jogos"] if j.get("intervalo")]
+    if iv_:   # (D-228)
+        ocorr.append(f"D-228: {len(iv_)} jogos com só o intervalo de dias na RSSSF ficam sem data, com \"data entre ... (a "
+                     f"página dá só o intervalo)\" ({sum(1 for j in iv_ if j['data'])} com a data de outra fonte)")
     ocorr.append(f"RSSSF rodada a rodada: {casados} de {total} jogos da matriz com a rodada"
                  f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)"
                  + (f"; {len(sem)} jogos da RSSSF sem par na matriz (ex.: {sem[0]['a']} {sem[0]['gm']}-{sem[0]['gv']} "
@@ -2208,9 +2235,133 @@ def montar_fase_final(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> lis
 
 
 # ------------------------------------------------------------------ artilheiros
-def artilheiros(ocorr) -> list[dict]:
-    """(A RSSSF tem a lista dos artilheiros da Finlândia, mas ela não foi baixada nesta coleta: fica vazia.)"""
-    return []
+# Etapa 4 (25/12/2026): votam a lista da RSSSF (fintops.html), a ficha do artigo da temporada e as listas "Top scorers"
+# dos artigos "Mestaruussarja" e "Veikkausliiga" (en), a "Maalikuninkaat" do "Veikkausliiga" (fi), as estatísticas de cada
+# edição do ogol (desde 2008: antes ele não tem os autores dos gols) e a lista do transfermarkt (só nas temporadas de fase
+# única: nas que têm grupo do título e de rebaixamento, ela é só da 1ª fase, como as "Preliminary stage topscorers" da
+# RSSSF). PE-T2: duas fontes de sites diferentes que concordam valem contra uma (coleta/fin-1/artilheiros_fontes.py).
+from artilheiros_fontes import alvo_link, lista_wiki, ler_ogol, ler_tm, mesmo, nome_link, tabela_da_secao  # noqa: E402
+from artilheiros_fontes import topo as topo_lista, votar  # noqa: E402
+
+FONTE_RS_TOPS = "RSSSF (tablesf/fintops.html)"
+# o mesmo artilheiro com a grafia que o voto não reconhece sozinho: grafia -> a da RSSSF
+APELIDOS_ARTILHEIRO = {"Valeri Popovitš": "Valeri Popovitch", "Valeriy Popovich": "Valeri Popovitch"}
+
+
+def _clube_wiki(alvo: str | None, texto: str, t: str) -> str | None:
+    return (clubes.link(alvo, texto, t) if alvo else None) or clubes.esd(texto, t) or (clubes.esd(alvo, t) if alvo else None)
+
+
+def rsssf_tops() -> dict[str, list[tuple]]:
+    """A lista principal da fintops.html (até "Preliminary stage topscorers"), em colunas: "1930  Holger Salin  HIFK
+    Helsinki  9  7"; o empatado na linha de baixo, sem o ano. O nome entre aspas com a nota ('"Luiz Antonio" [1]') fica
+    sem as aspas e sem a nota. As listas da 1ª fase e da liga interna da SPL (1945 a 1948) ficam de fora."""
+    txt = rsssf_fin.texto(DADOS / "rsssf" / "fintops.html").split("Preliminary stage topscorers")[0]
+    res, t = defaultdict(list), None
+    for ln in txt.split("\n"):
+        m = re.match(r"^(\d{4})?\s+(\S.*?)\s{2,}(\S.*?)\s{2,}(\d+)\s+(\d+)", ln)
+        if not m:
+            continue
+        t = m.group(1) or t
+        nome = re.sub(r'^"(.*)"$', r"\1", re.sub(r"\s*\[\d+\]", "", m.group(2)).strip())
+        res[t].append((nome, clubes.esd(m.group(3), t), int(m.group(4))))
+    return res
+
+
+def _ano_wiki(cel: str) -> str | None:
+    m = re.search(r"\[\[[^\]|]*?(\d{4})[^\]]*\|", cel) or re.search(r"(\d{4})", cel)
+    return m.group(1) if m else None
+
+
+def listas_wiki() -> tuple[dict, dict]:
+    """(en, fi): temporada -> [(jogador, clube, gols)] das listas "Top scorers" (en, "Mestaruussarja" até 1989 e
+    "Veikkausliiga" desde 1990) e "Maalikuninkaat" (fi, "Veikkausliiga")."""
+    en: dict[str, list] = defaultdict(list)
+    for arq in ("Mestaruussarja", "Veikkausliiga"):
+        f = DADOS / "wikipedia" / f"{arq}.wiki"
+        tb = tabela_da_secao(f.read_text(encoding="utf-8"), "Top scorers") if f.exists() else None
+        for t, lst in (lista_wiki(tb, _ano_wiki) if tb else {}).items():
+            if not en.get(t):
+                en[t] = [(j, _clube_wiki(a, x, t), g) for j, (a, x), g in lst]
+    fi: dict[str, list] = defaultdict(list)
+    f = DADOS / "wikifi" / "Veikkausliiga.wiki"
+    tb = tabela_da_secao(f.read_text(encoding="utf-8"), "Maalikuninkaat") if f.exists() else None
+    for t, lst in (lista_wiki(tb, _ano_wiki) if tb else {}).items():
+        fi[t] = [(j, _clube_wiki(a, x, t), g) for j, (a, x), g in lst]
+    return en, fi
+
+
+def ficha_en(t: str) -> list[tuple]:
+    """O "top_goalscorer" da ficha do artigo da temporada: "[[Holger Salin]], [[HIFK Helsinki]]<br>[[Olof Strömsten]],
+    [[KIF Helsinki]] (9)", "[[Aleksandr Kokko]]<br />[[Henri Myntti]]<br />(13 goals each)", "[[Aleksei Kangaskolkka]]<br />16
+    goals". Sem o número de gols ("[[Lee Erwin (footballer)|Lee Erwin]]", 2022), fica vazio."""
+    tit = wiki_titulo(t)
+    f = DADOS / "wikipedia" / f"{tit}.wiki"
+    if not tit or not f.exists():
+        return []
+    m = re.search(r"\|\s*top_goalscorer\s*=([^\n]*)", f.read_text(encoding="utf-8"))
+    if not m:
+        return []
+    v = re.sub(r"<ref.*?(?:</ref>|/>)", "", m.group(1))
+    g = re.search(r"\((\d+)(?:\s*goals?)?(?:\s*each)?\)", v) or re.search(r"(\d+)\s*goals", v)
+    if not g:
+        return []
+    res = []
+    for parte in re.split(r"<br\s*/?>", v[:g.start()]):
+        lks = re.findall(r"\[\[[^\]]+\]\]", parte)
+        if not lks:
+            continue
+        alvo, texto = alvo_link(lks[1]) if len(lks) > 1 else (None, "")
+        res.append((nome_link(lks[0]), _clube_wiki(alvo, texto, t) if len(lks) > 1 else None, int(g.group(1))))
+    return res
+
+
+def artilheiros(tab: dict, ocorr) -> list[dict]:
+    """O voto das fontes, temporada a temporada; o clube tem de estar na classificação da temporada."""
+    rs, (en_l, fi_l) = rsssf_tops(), listas_wiki()
+    da_liga = defaultdict(set)
+    for x in tab["classificacao_final"]:
+        da_liga[x["temporada"]].add(CHAVE_DE_EXIBICAO.get(x["clube"], x["clube"]))
+    fases = Counter(f["temporada"] for f in tab["fases"] if f["fase"] != "Desempate")
+    pref = {"wiki-en": 0, "wiki-fi": 1, "rsssf": 2, "ogol": 3, "tm": 4}
+    res = []
+    for t in LIGA:
+        fontes = [{"site": "rsssf", "fonte": FONTE_RS_TOPS, "artilheiros": rs.get(t, [])},
+                  {"site": "wiki-en", "fonte": f"Wikipédia ({wiki_titulo(t)}) ficha", "artilheiros": ficha_en(t)},
+                  {"site": "wiki-en", "fonte": "Wikipédia (" + ("Mestaruussarja" if int(t) < 1990 else "Veikkausliiga")
+                   + ", Top scorers)", "artilheiros": en_l.get(t, [])},
+                  {"site": "wiki-fi", "fonte": "Wikipédia (fi) (Veikkausliiga, Maalikuninkaat)", "artilheiros": fi_l.get(t, [])}]
+        og = None
+        if t in OGOL_COM_JOGOS:
+            og = ler_ogol(next(iter(sorted((DADOS / "ogol" / "artilheiros").glob(f"artilheiros_{t}_*.html"))), Path("-")))
+        fontes.append({"site": "ogol", "fonte": "ogol (estatísticas da edição)",
+                       "artilheiros": [(j, clubes.esd(c, t) if c else None, g) for j, c, g in topo_lista(og)]})
+        tm = ler_tm(DADOS / "transfermarkt" / f"tm_{t}.html")
+        if tm and fases[t] > 1:
+            ocorr[t].append("artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): "
+                            + ", ".join(f"{j} {g}" for j, c, g in topo_lista(tm)))
+            tm = None
+        fontes.append({"site": "tm", "fonte": "transfermarkt (torschuetzenliste)",
+                       "artilheiros": [(j, clubes.esd(c, t) if c else None, g) for j, c, g in topo_lista(tm)]})
+        escolhidos, oc = votar([f for f in fontes if f["artilheiros"]], APELIDOS_ARTILHEIRO)
+        ocorr[t].extend(oc)
+        cs = da_liga.get(t, set())
+        # o nome: o da Wikipédia em inglês, depois a finlandesa, a RSSSF, o ogol e o transfermarkt (os nomes com os
+        # acentos: "Bojan Radulović", que a RSSSF escreve "Bojan Radulovic")
+        for x in escolhidos:
+            mesmos = sorted(((pref[f["site"]], a) for f in fontes for a in f["artilheiros"]
+                             if mesmo(a[0], x["jogador"], APELIDOS_ARTILHEIRO)),
+                            key=lambda y: y[0])
+            nome = mesmos[0][1][0] if mesmos else x["jogador"]
+            votos = Counter(a[1] for _, a in mesmos if a[1] and a[1] in cs)
+            c = votos.most_common(1)[0][0] if votos else None
+            outros = {clubes.exibicao(a[1]) for _, a in mesmos if a[1]} - ({clubes.exibicao(c)} if c else set())
+            if outros:
+                ocorr[t].append(f"artilheiro {nome}: clube {clubes.exibicao(c) if c else '(nenhum da temporada)'} "
+                                f"(outras fontes: {', '.join(sorted(outros))})")
+            res.append({"temporada": t, "jogador": ARTILHEIROS_NOME.get(nome, nome),
+                        "clube": clubes.exibicao(c) if c else None, "gols": x["gols"], "fonte": " + ".join(x["fontes"])})
+    return res
 
 
 # ------------------------------------------------------------------ principal
@@ -3283,11 +3434,22 @@ def main() -> None:
             if j["fonte"] != "ogol":
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"{'rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia'}:{j['n' + lado]}"].add(t)
-            hora = j["hora"]   # (a hora do ogol, já na hora local: hora_ogol; a do football-data não entra)
-            if not hora and e:
+            # a hora (PE-57, Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o
+            # football-data, depois o ogol (as três já na hora local; a do ogol pela hora_ogol, sem a hora desconhecida)
+            h_espn = h_fd = None
+            if e:
                 local = e["utc"].astimezone(LOCAL)
                 if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+                    h_espn = local.strftime("%H:%M")
+            if x and x.get("hora") and j["data"] and not fuso.mudou_dia(j["data"], x["hora"], "football-data", SLUG):
+                h_fd = fuso.hora_local(j["data"], x["hora"], "football-data", SLUG)
+                h_fd = h_fd if h_fd and h_fd >= "08:00" else None
+            horas = [h for h in (h_espn, h_fd, j["hora"]) if h]
+            hora = next((h for h in horas if horas.count(h) >= 2), horas[0] if horas else None)
+            if hora and hora != j["hora"]:
+                HORA_PE57[t].append(f"{j['m']} x {j['v']} ({j['data']}): {hora}, "
+                                    f"{'do football-data' if hora == h_fd else 'da ESPN'}" +
+                                    (f"; o ogol dá {j['hora']}" if j["hora"] else " (o ogol não tem a hora)"))
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
@@ -3332,6 +3494,12 @@ def main() -> None:
                                             "jogador": JOGADOR_NOME.get(nome, nome), "minuto": mi,
                                             "acrescimo": ac, "tipo": tipo, "fonte": j.get("autores_fonte") or "RSSSF"})
                 autor_ano += j["gm"] + j["gv"]
+
+        if HORA_PE57.get(t):   # (PE-57)
+            js_ = HORA_PE57[t]
+            ocorr[t].append(f"hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois "
+                            f"o football-data, depois o ogol), diferente da do ogol em {len(js_)} jogo{'s' if len(js_) > 1 else ''}: "
+                            + "; ".join(js_[:6]) + (f"; e mais {len(js_) - 6}" if len(js_) > 6 else ""))
 
         # ---- classificação rodada a rodada (era do ogol)
         reg = [j for j in jogos if j["fase"] in ("Liga", "Fase regular")]
@@ -3446,7 +3614,7 @@ def main() -> None:
                                                           + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}"
                                                              for n, a, b in EPOCAS.get(clubes.exibicao(c), [])])})
     tab["paises"] = [{"codigo": "FIN", "nome": "Finlândia", "confederacao": "UEFA"}]
-    tab["artilheiros"] = artilheiros(ocorr)
+    tab["artilheiros"] = artilheiros(tab, ocorr)
     da_liga = defaultdict(set)
     for x in tab["classificacao_final"]:
         da_liga[x["temporada"]].add(x["clube"])
@@ -3494,6 +3662,13 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols ({autores} com autor), "
         f"{len(tab['clubes'])} clubes. A ESPN tem a liga (\"fin.1\"), mas sem nenhum jogo: sem cartões.", "",
         "**Fontes:**",
+        "- Artilheiros (ajustes de 25/12/2026): votam a lista da RSSSF (tablesf/fintops.html, a principal; as da 1ª fase e da "
+        "liga interna da SPL ficam fora), a ficha de cada artigo e as listas \"Top scorers\" dos artigos \"Mestaruussarja\" "
+        "e \"Veikkausliiga\" (en), a lista \"Maalikuninkaat\" do \"Veikkausliiga\" (fi), as estatísticas de cada edição "
+        "do ogol (desde 2008; antes ele não tem os autores dos gols) e a lista do transfermarkt (só nas temporadas de fase "
+        "única: nas outras ela é só da 1ª fase). Duas fontes de sites diferentes que concordam valem contra uma (PE-T2; o "
+        "artigo da temporada e a lista na mesma Wikipédia contam como um site); o nome é o da Wikipédia em inglês e o clube "
+        "o que mais fontes dão, entre os da classificação (`artilheiros`, `coleta/fin-1/artilheiros_fontes.py`);",
         "- Wikipédia (fi): os artigos da era de copa (\"Jalkapallon suomenmestaruuskilpailut 1908\" a 1929, 1942, 1945 a "
         "1947; \"Jalkapallon cup-kilpailu 1940\"), com as tabelas de cada rodada, as chaves ({{4RoundBracket-Byes}}, "
         "{{Turnauspuu16}}) e as fichas ({{Jalkapallo-ottelu}}: data, estádio, público, árbitro, autores dos gols), e as ligas "
@@ -3560,7 +3735,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Mando no mata-mata da era de copa:** o artigo em finlandês nem sempre diz quem jogou em casa (a ordem é a dele).",
         "- **Autores dos gols:** só as rodadas da RSSSF de 1999 a 2001 e de 2004 a 2006 (2002 e 2003 sem os autores) e as "
         "fichas das finais na Wikipédia em finlandês; sem cartões (a ESPN não tem os jogos).",
-        "- **Artilheiros:** a lista da RSSSF não foi baixada nesta coleta.",
+        "- **Artilheiros:** fora da liga não há artilheiro (a era de copa, 1940, 1942 e a fase final SPL x TUL de 1945 a "
+        "1947: a RSSSF só dá o artilheiro da liga interna da SPL, a 1ª fase, que não é o da temporada inteira). Sem "
+        "artilheiro, porque as fontes divergem e nenhuma versão tem duas fontes: "
+        + ", ".join(t for t in LIGA if t not in {a["temporada"] for a in tab["artilheiros"]}) + " (ver as ocorrências).",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

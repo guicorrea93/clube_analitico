@@ -78,6 +78,42 @@ def data_colchete(txt: str | None, temporada: str) -> str | None:
     return data_valida(ano, mes, int(m.group(2)))
 
 
+def intervalo_colchete(txt: str | None, temporada: str) -> tuple[str, str] | None:
+    """D-228 (Guilherme, 25/12/2026): (1º dia, último dia) do colchete de vários dias, que fica sem data: "[Oct 2,3]",
+    "[Sep 18-20]", "[Apr 30, May 1]", "[Apr 18,19,20]". None no colchete de um dia só, no que não começa pelo mês ou com
+    outro texto ("[May 8, Stade Josy Barthel]")."""
+    if not txt:
+        return None
+    s = txt.strip().strip("[]").strip()
+    if not re.fullmatch(r"[A-Za-z]+\.?\s*\d{1,2}(?:\s*(?:[-,]\s*)?(?:[A-Za-z]+\.?\s*)?\d{1,2})+", s):
+        return None
+    mes, dias = None, []
+    for palavra, dia in re.findall(r"(?:([A-Za-z]+)\.?\s*)?(\d{1,2})", s):
+        if palavra:
+            mes = mes_de(palavra)
+            if not mes:
+                return None
+        d = data_valida(ano_do_mes(temporada, mes), mes, int(dia))
+        if not d:
+            return None
+        dias.append(d)
+    return (dias[0], dias[-1]) if len(dias) > 1 and dias[0] < dias[-1] else None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"2 e 3/10"; se atravessa o mês, "30/04 e 01/05"."""
+    a1, m1, d1 = iv[0].split("-")
+    a2, m2, d2 = iv[1].split("-")
+    if (a1, m1) == (a2, m2):
+        return f"{int(d1)} e {int(d2)}/{m2}"
+    return f"{d1}/{m1} e {d2}/{m2}"
+
+
+def texto_intervalo(iv: tuple[str, str]) -> str:
+    """Observação do jogo sem data (D-228): "data entre 2 e 3/10 (a página dá só o intervalo)"."""
+    return f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 # ------------------------------------------------------------------ luxhist.html
 CABECALHO = re.compile(r"^\s*(?:Luxembourg Championship|Premiere Division|Division d'Honneur|Division Nationale|Season)\s+"
                        r"(\d{4})-(\d{4})\s*$|^\s*Luxembo?urg\s+(\d{4})/(\d{2})\s*$")
@@ -359,6 +395,7 @@ def jogos(t: str, temporada: str) -> list[dict]:
     """Os jogos da página: as rodadas da liga e as fases finais, cada um com a seção ("", "Championship Playoff",
     "Relegation Playoff, group A")."""
     res, rodada, data = [], None, None
+    iv = None   # (D-228: o intervalo de datas da rodada, "Round 5 [Oct 2,3]")
     titulos: list[str] = []
     for l in _corpo(t):
         s = l.strip()
@@ -368,6 +405,7 @@ def jogos(t: str, temporada: str) -> list[dict]:
         if m and not l[0].isspace():
             rodada = int(m.group(1))
             data = data_colchete(m.group(2), temporada)
+            iv = None if data else intervalo_colchete(m.group(2), temporada)
             continue
         sem_data = re.sub(r"\s*\[.*$", "", s).strip()
         ns = nova_secao(sem_data, titulos) if not l[0].isspace() and not re.search(r"\d\s*-\s*\d", sem_data) else None
@@ -376,12 +414,14 @@ def jogos(t: str, temporada: str) -> list[dict]:
             rodada = None
             mb = re.search(r"\[.*?\]", s)
             data = data_colchete(mb.group(0), temporada) if mb else None
+            iv = None if data or not mb else intervalo_colchete(mb.group(0), temporada)
             continue
         if re.match(r"(?i)^(final tables?|table|table at abandonment|halfway table)\s*:?\s*$", s):
             rodada = None
             continue
         if s.startswith("[") and not l[0].isspace() and re.match(r"^\[[A-Za-z]+\.?\s+\d", s):
             data = data_colchete(s, temporada)
+            iv = None if data else intervalo_colchete(s, temporada)
             continue
         if s.startswith("[") and l[0].isspace() and res:
             res[-1]["gols_txt"] = ((res[-1]["gols_txt"] or "") + " " + s).strip()
@@ -414,7 +454,8 @@ def jogos(t: str, temporada: str) -> list[dict]:
         d_jogo = next((data_colchete(n, temporada) for n in notas if data_colchete(n, temporada)), None)
         nota_txt = "; ".join(n.strip() for n in notas if not data_colchete(n, temporada)) or \
             ((nota or "").strip("() ") if nota and not notas else None)
-        res.append({"rodada": rodada, "data": d_jogo or data, "m": a.strip(), "v": b.strip(), "gm": int(gm), "gv": int(gv),
+        res.append({"rodada": rodada, "data": d_jogo or data, "intervalo": None if d_jogo or data else iv,
+                    "m": a.strip(), "v": b.strip(), "gm": int(gm), "gv": int(gv),
                     "nota": awd or nota_txt, "secao": " / ".join(titulos), "gols_txt": None, "awd": bool(awd),
                     "mando": True})
     return res

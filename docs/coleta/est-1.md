@@ -226,6 +226,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ### 1997/98
 
+- D-228: 22 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 83 de 86 jogos da matriz com a rodada (49 com a data); 3 jogos da RSSSF sem par na matriz (ex.: Lelle 2-1 Jõhvi, rodada 6)
 - tabela da Wikipédia x jogos — Lantana Tallinn tabela [10, 4, 3, 3, 13, 9, 25] jogos [10, 4, 3, 3, 17, 17, 25] (a tabela da RSSSF fecha com os jogos)
 
@@ -457,6 +458,6 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ## O que não deu para coletar
 
-- **Datas de 1929 a 1997/98:** a matriz da Wikipédia e a RSSSF não as têm (só a final de 1928 e o mata-mata, pela Wikipédia em estoniano, e o desempate de 1993/94); em 1997/98, as rodadas da RSSSF dão a data de parte dos jogos.
+- **Datas de 1929 a 1997/98:** a matriz da Wikipédia e a RSSSF não as têm (só a final de 1928 e o mata-mata, pela Wikipédia em estoniano, e o desempate de 1993/94); em 1997/98, as rodadas da RSSSF dão a data de parte dos jogos (as rodadas com só o intervalo de dias ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação: D-228).
 - **Mando de 1992:** a RSSSF dá só a tabela de resultados (cada jogo dos dois lados); o mandante do pacote é o da linha de cima.
 - **Autores dos gols:** a RSSSF não os tem de 1992 a 1996/97 nem de 2008 a 2021 e de 2023 a 2025; nos outros anos, ficam só os jogos em que a conta fecha com o placar. Sem a ESPN, sem cartões.

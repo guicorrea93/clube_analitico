@@ -8,6 +8,11 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "6 sierpnia, 18:00 (3000)",
+"id_mecz": "695238",
+"linhas": [
+"Grzegorz Fonfara 10, Grzegorz Kuświk 84",
+"mecz pierwotnie zaplanowany na 17:45 rozpoczął się z 15-minutowym opóźnieniem z powodu zmiany sędziów"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -20,6 +25,10 @@
 "hora": "20:00",
 "publico": 9000,
 "resto": "6 sierpnia, 20:00 (9000)",
+"id_mecz": "695254",
+"linhas": [
+"Artur Sobiech 17, Adrian Mierzejewski 69"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -32,6 +41,10 @@
 "hora": "19:15",
 "publico": 9324,
 "resto": "7 sierpnia, 19:15 (9324)",
+"id_mecz": "695289",
+"linhas": [
+"Andrzej Niedzielan 66 - Mateusz Bartczak 76"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -44,6 +57,7 @@
 "hora": "14:45",
 "publico": 6500,
 "resto": "8 sierpnia, 14:45 (6500)",
+"id_mecz": "695300",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -56,6 +70,11 @@
 "hora": "18:45",
 "publico": 15000,
 "resto": "16 sierpnia, 18:45 ( 15 000 )",
+"id_mecz": "695321",
+"linhas": [
+"Marcin Komorowski 77, Maciej Iwański 90 - Bartosz Ślusarski 4 (k)",
+"przełożony z powodu meczu towarzyskiego Legia - Arsenal FC związanego z otwarciem nowego stadionu Legii"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -68,6 +87,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "8 sierpnia, 17:00 (8000)",
+"id_mecz": "695384",
+"linhas": [
+"czerwona kartka Alexisa Norambueny nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -80,6 +103,10 @@
 "hora": "15:45",
 "publico": 9600,
 "resto": "7 sierpnia, 15:45 (9600)",
+"id_mecz": "695402",
+"linhas": [
+"Darvydas Šernas 84 - Artjoms Rudņevs 77"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -92,6 +119,11 @@
 "hora": "19:15",
 "publico": 4000,
 "resto": "8 sierpnia, 19:15 (4000)",
+"id_mecz": "695410",
+"linhas": [
+"Patryk Małecki 24",
+"na Stadionie Suche Stawy"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -104,6 +136,11 @@
 "hora": "17:45",
 "publico": 3100,
 "resto": "13 sierpnia, 17:45 (3100)",
+"id_mecz": "695226",
+"linhas": [
+"Jarosław Fojut 12 (s), Piotr Polczak 15 - Vuk Sotirović 10, Cristián Díaz 34, 51",
+"na Stadionie Suche Stawy"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -116,6 +153,10 @@
 "hora": "14:45",
 "publico": 5330,
 "resto": "14 sierpnia, 14:45 (5330)",
+"id_mecz": "695262",
+"linhas": [
+"Tomasz Frankowski 20 (k), 30, Maciej Makuszewski 76 - Marcin Żewłakow 39"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -128,6 +169,10 @@
 "hora": "19:15",
 "publico": 10327,
 "resto": "15 sierpnia, 19:15 ( 10 327 )",
+"id_mecz": "695287",
+"linhas": [
+"Andrzej Niedzielan 18 - Darvydas Šernas 33, 60"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -140,6 +185,7 @@
 "hora": "18:15",
 "publico": 13700,
 "resto": "14 sierpnia, 18:15 ( 13 700 )",
+"id_mecz": "695305",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -152,6 +198,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "14 sierpnia, 17:00 (3000)",
+"id_mecz": "695341",
+"linhas": [
+"Szymon Sawala 36 - Paweł Buzała 88"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -164,6 +214,10 @@
 "hora": "20:00",
 "publico": 5500,
 "resto": "13 sierpnia, 20:00 (5500)",
+"id_mecz": "695358",
+"linhas": [
+"Bruno 48, Euzebiusz Smolarek 79, Adrian Mierzejewski 84"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -176,6 +230,10 @@
 "hora": "19:15",
 "publico": 5000,
 "resto": "15 sierpnia, 19:15 (5000)",
+"id_mecz": "695378",
+"linhas": [
+"Krzysztof Nykiel 21, Gábor Straka 31"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -188,6 +246,10 @@
 "hora": "19:15",
 "publico": 10123,
 "resto": "14 sierpnia, 19:15 ( 10 123 )",
+"id_mecz": "695428",
+"linhas": [
+"Kamil Wilczek 49 - Tomasz Zahorski 15, Adrian Świątek 64"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -200,6 +262,11 @@
 "hora": "19:15",
 "publico": 3000,
 "resto": "21 sierpnia, 19:15 (3000)",
+"id_mecz": "695202",
+"linhas": [
+"Filip Burkhardt 43 (k), Tadas Labukas 90",
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -212,6 +279,10 @@
 "hora": "14:45",
 "publico": 2800,
 "resto": "21 sierpnia, 14:45 (2800)",
+"id_mecz": "695240",
+"linhas": [
+"Marcin Żewłakow 19, Tomasz Wróbel 31, Grzegorz Kuświk 85 - Sebastian Olszar 52, Maciej Jankowski 82"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -224,6 +295,11 @@
 "hora": "17:15",
 "publico": 6200,
 "resto": "22 sierpnia, 17:15 (6200)",
+"id_mecz": "695294",
+"linhas": [
+"Paweł Nowak 25 - Tomasz Kupisz 41, Andrius Skerla 82",
+"przerwa w meczu została przedłużona do 30 minut z powodu ulewy"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -236,6 +312,10 @@
 "hora": "17:00",
 "publico": 13500,
 "resto": "22 sierpnia, 17:00 ( 13 500 )",
+"id_mecz": "695306",
+"linhas": [
+"Marián Jarabica 10 (s), Sławomir Peszko 52, Artjoms Rudņevs 61, 86 (k), Jakub Wilk 69"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -248,6 +328,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "21 sierpnia, 17:00 (3000)",
+"id_mecz": "695340",
+"linhas": [
+"Andrzej Niedzielan 51"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -260,6 +344,10 @@
 "hora": "17:45",
 "publico": 4500,
 "resto": "20 sierpnia, 17:45 (4500)",
+"id_mecz": "695364",
+"linhas": [
+"Artur Sobiech 52, Euzebiusz Smolarek 73 - Mateusz Bartczak 26"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -272,6 +360,10 @@
 "hora": "20:00",
 "publico": 8500,
 "resto": "20 sierpnia, 20:00 (8500)",
+"id_mecz": "695388",
+"linhas": [
+"Maciej Rybus 80"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -284,6 +376,10 @@
 "hora": "16:00",
 "publico": 9560,
 "resto": "21 sierpnia, 16:00 (9560)",
+"id_mecz": "695408",
+"linhas": [
+"Dragan Paljić 34"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -296,6 +392,10 @@
 "hora": "17:15",
 "publico": 12500,
 "resto": "29 sierpnia, 17:15 ( 12 500 )",
+"id_mecz": "695255",
+"linhas": [
+"Mariusz Magiera 82"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -308,6 +408,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "29 sierpnia, 17:00 (6000)",
+"id_mecz": "695266",
+"linhas": [
+"Tomasz Frankowski 71, Kamil Grosicki 87"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -320,6 +424,10 @@
 "hora": "17:45",
 "publico": 8841,
 "resto": "27 sierpnia, 17:45 (8841)",
+"id_mecz": "695276",
+"linhas": [
+"Andrzej Niedzielan 4"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -332,6 +440,10 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "28 sierpnia, 17:00 (6500)",
+"id_mecz": "695301",
+"linhas": [
+"Piotr Wiśniewski 40, Paweł Buzała 62"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -344,6 +456,10 @@
 "hora": "20:00",
 "publico": 18000,
 "resto": "27 sierpnia, 20:00 ( 18 000 )",
+"id_mecz": "695322",
+"linhas": [
+"Marcin Żewłakow 11, 39"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -356,6 +472,7 @@
 "hora": "18:15",
 "publico": 9000,
 "resto": "28 sierpnia, 18:15 (9000)",
+"id_mecz": "695405",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -368,6 +485,11 @@
 "hora": "14:45",
 "publico": 3000,
 "resto": "28 sierpnia, 14:45 (3000)",
+"id_mecz": "695419",
+"linhas": [
+"Patryk Małecki 20, Maciej Żurawski 53 - Clemence Matawu 43",
+"na Stadionie Suche Stawy"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -380,6 +502,11 @@
 "hora": "19:15",
 "publico": 8548,
 "resto": "28 sierpnia, 19:15 (8548)",
+"id_mecz": "695425",
+"linhas": [
+"Arkadiusz Woźniak 5",
+"przerwa w meczu została przedłużona do 55 minut z powodu awarii oświetlenia"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -392,6 +519,11 @@
 "hora": "19:15",
 "publico": 3200,
 "resto": "11 września, 19:15 (3200)",
+"id_mecz": "695212",
+"linhas": [
+"Maciej Szmatiuk 31 - Darvydas Šernas 16",
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -404,6 +536,12 @@
 "hora": "14:45",
 "publico": 3200,
 "resto": "11 września, 14:45 (3200)",
+"id_mecz": "695217",
+"linhas": [
+"Radosław Matusiak 24, 53 - Piotr Gierczak 19, Tomasz Zahorski 34, Grzegorz Bonin 62",
+"W 69. minucie Bartosz Ślusarski (Cracovia) nie wykorzystał rzutu karnego.",
+"na Stadionie Suche Stawy"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -416,6 +554,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "11 września, 17:00 (2500)",
+"id_mecz": "695235",
+"linhas": [
+"Janusz Gol 72"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -428,6 +570,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "10 września, 20:00 (6000)",
+"id_mecz": "695273",
+"linhas": [
+"Kamil Grosicki 5, Tomasz Frankowski 43 (k) - Paweł Brożek 4"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -440,6 +586,10 @@
 "hora": "17:45",
 "publico": 3173,
 "resto": "10 września, 17:45 (3173)",
+"id_mecz": "695349",
+"linhas": [
+"Szymon Sawala 52, Mariusz Ujek 69"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -452,6 +602,10 @@
 "hora": "17:15",
 "publico": 6000,
 "resto": "12 września, 17:15 (6000)",
+"id_mecz": "695355",
+"linhas": [
+"Bruno 7 - Tomasz Brzyski 40 (s), Andrzej Niedzielan 62, 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -464,6 +618,10 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "12 września, 17:00 (6500)",
+"id_mecz": "695373",
+"linhas": [
+"Wojciech Grzyb 29"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -476,6 +634,10 @@
 "hora": "18:15",
 "publico": 8500,
 "resto": "11 września, 18:15 (8500)",
+"id_mecz": "695387",
+"linhas": [
+"Cristián Díaz 44 (k) - Sławomir Peszko 23, Artjoms Rudņevs 51"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -488,6 +650,11 @@
 "hora": "17:00",
 "publico": 3200,
 "resto": "19 września, 17:00 (3200)",
+"id_mecz": "695203",
+"linhas": [
+"Tadas Labukas 68",
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -500,6 +667,10 @@
 "hora": "14:45",
 "publico": 7485,
 "resto": "18 września, 14:45 (7485)",
+"id_mecz": "695247",
+"linhas": [
+"Tomasz Zahorski 72"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -512,6 +683,10 @@
 "hora": "20:00",
 "publico": 6500,
 "resto": "17 września, 20:00 (6500)",
+"id_mecz": "695291",
+"linhas": [
+"Bédi Buval 30"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -524,6 +699,10 @@
 "hora": "18:45",
 "publico": 18476,
 "resto": "10 listopada, 18:45 ( 18 476 )",
+"id_mecz": "695314",
+"linhas": [
+"Artjoms Rudņevs 50, Jakub Wilk 72 - Adrian Mierzejewski 9 (k), Bruno 27"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -536,6 +715,10 @@
 "hora": "19:15",
 "publico": 6000,
 "resto": "18 września, 19:15 (6000)",
+"id_mecz": "695345",
+"linhas": [
+"Dariusz Jarecki 51"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -548,6 +731,10 @@
 "hora": "17:00",
 "publico": 9451,
 "resto": "18 września, 17:00 (9451)",
+"id_mecz": "695407",
+"linhas": [
+"Marcin Robak 28 (k), 48, 76, Darvydas Šernas 70, 72 - Piotr Ćwielong 32, Waldemar Sobota 89"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -560,6 +747,10 @@
 "hora": "20:00",
 "publico": 18000,
 "resto": "17 września, 20:00 ( 18 000 )",
+"id_mecz": "695415",
+"linhas": [
+"Paweł Brożek 44, Cezary Wilk 72 - Aleksandar Vuković 47, Andrzej Niedzielan 83"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -572,6 +763,10 @@
 "hora": "18:15",
 "publico": 10217,
 "resto": "18 września, 18:15 ( 10 217 )",
+"id_mecz": "695433",
+"linhas": [
+"Dawid Plizga 55, Wojciech Kędziora 79 - Ivica Vrdoljak 89 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -584,6 +779,10 @@
 "hora": "18:15",
 "publico": 14300,
 "resto": "25 września, 18:15 ( 14 300 )",
+"id_mecz": "695215",
+"linhas": [
+"Norbert Witkowski 3 (s), Bartosz Ślusarski 59"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -596,6 +795,10 @@
 "hora": "17:00",
 "publico": 5200,
 "resto": "26 września, 17:00 (5200)",
+"id_mecz": "695243",
+"linhas": [
+"Maciej Małkowski 60 - Rafał Boguski 81 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -608,6 +811,10 @@
 "hora": "17:15",
 "publico": 6000,
 "resto": "26 września, 17:15 (6000)",
+"id_mecz": "695274",
+"linhas": [
+"Kamil Grosicki 78, Tomasz Kupisz 83"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -620,6 +827,10 @@
 "hora": "17:45",
 "publico": 11575,
 "resto": "24 września, 17:45 ( 11 575 )",
+"id_mecz": "695286",
+"linhas": [
+"Krzysztof Wołczek 57 (s), Jacek Markiewicz 84 - Łukasz Gikiewicz 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -632,6 +843,10 @@
 "hora": "14:45",
 "publico": 6255,
 "resto": "25 września, 14:45 (6255)",
+"id_mecz": "695293",
+"linhas": [
+"Abdou Razack Traoré 17, 75, Marko Bajić 32, Paweł Buzała 61, Aleksandr Sazankow 79 - Marcin Wodecki 26"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -644,6 +859,10 @@
 "hora": "20:00",
 "publico": 22304,
 "resto": "24 września, 20:00 ( 22 304 )",
+"id_mecz": "695327",
+"linhas": [
+"Michał Kucharczyk 38, Bruno Mezenga 88 - Siergiej Kriwiec 9"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -656,6 +875,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "25 września, 17:00 (4500)",
+"id_mecz": "695359",
+"linhas": [
+"Artur Sobiech 2, Janusz Gancarczyk 41 - Mariusz Ujek 5, Michal Hanek 15"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -668,6 +891,10 @@
 "hora": "19:15",
 "publico": 6500,
 "resto": "25 września, 19:15 (6500)",
+"id_mecz": "695377",
+"linhas": [
+"Arkadiusz Piech 78 - Piotr Grzelczak 37"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -680,6 +907,10 @@
 "hora": "14:45",
 "publico": 3000,
 "resto": "2 października, 14:45 (3000)",
+"id_mecz": "695209",
+"linhas": [
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -692,6 +923,10 @@
 "hora": "14:45",
 "publico": 5300,
 "resto": "3 października, 14:45 (5300)",
+"id_mecz": "695236",
+"linhas": [
+"Jacek Popek 63"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -704,6 +939,10 @@
 "hora": "18:15",
 "publico": 6220,
 "resto": "2 października, 18:15 (6220)",
+"id_mecz": "695248",
+"linhas": [
+"Andrius Skerla 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -716,6 +955,10 @@
 "hora": "19:15",
 "publico": 17034,
 "resto": "2 października, 19:15 ( 17 034 )",
+"id_mecz": "695326",
+"linhas": [
+"Bédi Buval 70, Hubert Wołąkiewicz 88, Paweł Nowak 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -728,6 +971,10 @@
 "hora": "17:45",
 "publico": 4000,
 "resto": "1 października, 17:45 (4000)",
+"id_mecz": "695347",
+"linhas": [
+"Miroslav Barčík 5, Dariusz Jarecki 64 - Bruno Pinheiro 29, Piotr Grzelczak 79"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -740,6 +987,10 @@
 "hora": "17:15",
 "publico": 4200,
 "resto": "3 października, 17:15 (4200)",
+"id_mecz": "695370",
+"linhas": [
+"Andrzej Niedzielan 19"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -752,6 +1003,7 @@
 "hora": "20:00",
 "publico": 15600,
 "resto": "1 października, 20:00 ( 15 600 )",
+"id_mecz": "695422",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -764,6 +1016,7 @@
 "hora": "17:00",
 "publico": 7125,
 "resto": "2 października, 17:00 (7125)",
+"id_mecz": "695426",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -776,6 +1029,10 @@
 "hora": "15:00",
 "publico": 10000,
 "resto": "17 października, 15:00 ( 10 000 )",
+"id_mecz": "695225",
+"linhas": [
+"Bartłomiej Dudzic 56, Łukasz Mierzejewski 82 - Maciej Sadlok 42, Maciej Jankowski 45, Łukasz Janoszka 66"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -788,6 +1045,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "17 października, 17:00 (7000)",
+"id_mecz": "695258",
+"linhas": [
+"Aleksander Kwiek 83"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -800,6 +1061,11 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "16 października, 17:00 (6000)",
+"id_mecz": "695268",
+"linhas": [
+"Tomasz Frankowski 29, 48, Tadas Kijanskas 90",
+"na boisku 3-0; w drużynie gości wystąpił nieuprawniony zawodnik - Clemence Matawu; uznano wynik z boiska"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -812,6 +1078,10 @@
 "hora": "19:15",
 "publico": 10251,
 "resto": "16 października, 19:15 ( 10 251 )",
+"id_mecz": "695277",
+"linhas": [
+"Zlatko Tanevski 19 (s), Maciej Tataj 55, Andradina 76 (k) - Maciej Małkowski 51"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -824,6 +1094,10 @@
 "hora": "17:15",
 "publico": 11811,
 "resto": "17 października, 17:15 ( 11 811 )",
+"id_mecz": "695290",
+"linhas": [
+"Piotr Wiśniewski 78"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -836,6 +1110,10 @@
 "hora": "18:15",
 "publico": 20000,
 "resto": "16 października, 18:15 ( 20 000 )",
+"id_mecz": "695319",
+"linhas": [
+"Mateusz Bartczak 74"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -848,6 +1126,10 @@
 "hora": "14:45",
 "publico": 6500,
 "resto": "16 października, 14:45 (6500)",
+"id_mecz": "695390",
+"linhas": [
+"Łukasz Piątek 42 (s), Przemysław Kaźmierczak 90 - Dariusz Pietrasiak 59, Bruno 75"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -860,6 +1142,10 @@
 "hora": "20:00",
 "publico": 9600,
 "resto": "15 października, 20:00 (9600)",
+"id_mecz": "695403",
+"linhas": [
+"Ivica Vrdoljak 16"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -872,6 +1158,11 @@
 "hora": "17:00",
 "publico": 2800,
 "resto": "23 października, 17:00 (2800)",
+"id_mecz": "695201",
+"linhas": [
+"Mirko Ivanovski 40",
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -884,6 +1175,10 @@
 "hora": "14:45",
 "publico": 11400,
 "resto": "24 października, 14:45 ( 11 400 )",
+"id_mecz": "695251",
+"linhas": [
+"Marcin Wodecki 44, 67"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -896,6 +1191,10 @@
 "hora": "20:00",
 "publico": 14479,
 "resto": "22 października, 20:00 ( 14 479 )",
+"id_mecz": "695282",
+"linhas": [
+"Pavol Staňo 28 - Michał Kucharczyk 6, Ivica Vrdoljak 35 (k), Maciej Iwański 65, Miroslav Radović 88"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -908,6 +1207,7 @@
 "hora": "17:45",
 "publico": 3600,
 "resto": "22 października, 17:45 (3600)",
+"id_mecz": "695346",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -920,6 +1220,10 @@
 "hora": "14:45",
 "publico": 4800,
 "resto": "23 października, 14:45 (4800)",
+"id_mecz": "695351",
+"linhas": [
+"Łukasz Trałka 7, Artur Sobiech 17, Daniel Gołębiewski 69"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -932,6 +1236,10 @@
 "hora": "19:15",
 "publico": 9500,
 "resto": "23 października, 19:15 (9500)",
+"id_mecz": "695399",
+"linhas": [
+"Marcin Robak 8, 17, Mindaugas Panka 43, Piotr Grzelczak 55 - Tomasz Frankowski 77"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -944,6 +1252,10 @@
 "hora": "18:15",
 "publico": 15000,
 "resto": "23 października, 18:15 ( 15 000 )",
+"id_mecz": "695416",
+"linhas": [
+"Patryk Małecki 30, Radosław Sobolewski 46, Paweł Brożek 67 (k), Andraž Kirm 69, 83 - Krzysztof Bąk 11, Tomasz Dawidowski 82"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -956,6 +1268,7 @@
 "hora": "17:00",
 "publico": 8568,
 "resto": "24 października, 17:00 (8568)",
+"id_mecz": "695436",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -968,6 +1281,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "30 października, 17:00 (8000)",
+"id_mecz": "695223",
+"linhas": [
+"Dariusz Jarecki 73"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -980,6 +1297,10 @@
 "hora": "17:45",
 "publico": 5200,
 "resto": "29 października, 17:45 (5200)",
+"id_mecz": "695242",
+"linhas": [
+"Marcin Drzymont 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -992,6 +1313,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "29 października, 20:00 (6000)",
+"id_mecz": "695269",
+"linhas": [
+"Tomasz Frankowski 86"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1004,6 +1329,10 @@
 "hora": "16:15",
 "publico": 7635,
 "resto": "30 października, 16:15 (7635)",
+"id_mecz": "695295",
+"linhas": [
+"Maciej Korzym 80"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1016,6 +1345,10 @@
 "hora": "17:00",
 "publico": 23792,
 "resto": "31 października, 17:00 ( 23 792 )",
+"id_mecz": "695318",
+"linhas": [
+"Dimitrije Injac 52, Siergiej Kriwiec 67, Semir Štilić 80 (k), Mateusz Możdżeń 90 - Paweł Brożek 49"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1028,6 +1361,10 @@
 "hora": "17:15",
 "publico": 19239,
 "resto": "31 października, 17:15 ( 19 239 )",
+"id_mecz": "695323",
+"linhas": [
+"Miroslav Radović 88, Bruno Mezenga 90 - Daniel Sikorski 53"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1040,6 +1377,7 @@
 "hora": "14:45",
 "publico": 5782,
 "resto": "30 października, 14:45 (5782)",
+"id_mecz": "695365",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1052,6 +1390,10 @@
 "hora": "19:15",
 "publico": 8000,
 "resto": "30 października, 19:15 (8000)",
+"id_mecz": "695394",
+"linhas": [
+"Przemysław Kaźmierczak 22, Vuk Sotirović 49, Remigiusz Jezierski 74 - Przemysław Kocot 79"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1064,6 +1406,11 @@
 "hora": "19:15",
 "publico": 3200,
 "resto": "6 listopada, 19:15 (3200)",
+"id_mecz": "695204",
+"linhas": [
+"Tadas Labukas 12, Paweł Zawistowski 69 - Andradina 44",
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1076,6 +1423,10 @@
 "hora": "20:00",
 "publico": 11000,
 "resto": "5 listopada, 20:00 ( 11 000 )",
+"id_mecz": "695228",
+"linhas": [
+"Nourdin Boukhari 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1088,6 +1439,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "6 listopada, 17:00 (3000)",
+"id_mecz": "695241",
+"linhas": [
+"Vuk Sotirović 50"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1100,6 +1455,10 @@
 "hora": "14:45",
 "publico": 9000,
 "resto": "6 listopada, 14:45 (9000)",
+"id_mecz": "695253",
+"linhas": [
+"Michał Jonczyk 25 - Mariusz Magiera 60 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1112,6 +1471,10 @@
 "hora": "15:45",
 "publico": 21963,
 "resto": "6 listopada, 15:45 ( 21 963 )",
+"id_mecz": "695324",
+"linhas": [
+"Andrius Skerla 44 (s), Jakub Rzeźniczak 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1124,6 +1487,10 @@
 "hora": "14:45",
 "publico": 4500,
 "resto": "7 listopada, 14:45 (4500)",
+"id_mecz": "695356",
+"linhas": [
+"Adrian Mierzejewski 46 - Abdou Razack Traoré 29, 55 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1136,6 +1503,10 @@
 "hora": "17:15",
 "publico": 7500,
 "resto": "7 listopada, 17:15 (7500)",
+"id_mecz": "695372",
+"linhas": [
+"Łukasz Janoszka 61"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1148,6 +1519,10 @@
 "hora": "20:00",
 "publico": 7520,
 "resto": "5 listopada, 20:00 (7520)",
+"id_mecz": "695438",
+"linhas": [
+"Dawid Plizga 14"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1160,6 +1535,10 @@
 "hora": "17:15",
 "publico": 13967,
 "resto": "14 listopada, 17:15 ( 13 967 )",
+"id_mecz": "695279",
+"linhas": [
+"Aleksandar Vuković 85 - Kamil Grosicki 9"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1172,6 +1551,10 @@
 "hora": "18:15",
 "publico": 20556,
 "resto": "13 listopada, 18:15 ( 20 556 )",
+"id_mecz": "695311",
+"linhas": [
+"Sławomir Peszko 52, Artjoms Rudņevs 58"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1184,6 +1567,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "13 listopada, 14:30 (3000)",
+"id_mecz": "695335",
+"linhas": [
+"Mariusz Ujek 34, Marciano Bruma 36 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1196,6 +1583,10 @@
 "hora": "19:00",
 "publico": 3200,
 "resto": "13 listopada, 19:00 (3200)",
+"id_mecz": "695360",
+"linhas": [
+"Artur Sobiech 53, 80, Euzebiusz Smolarek 59 - Maciej Jankowski 24"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1208,6 +1599,10 @@
 "hora": "16:45",
 "publico": 8000,
 "resto": "13 listopada, 16:45 (8000)",
+"id_mecz": "695383",
+"linhas": [
+"Przemysław Kaźmierczak 10, Vuk Sotirović 18, Piotr Celeban 80, 84"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1220,6 +1615,11 @@
 "hora": "20:00",
 "publico": 9200,
 "resto": "12 listopada, 20:00 (9200)",
+"id_mecz": "695396",
+"linhas": [
+"Łukasz Broź 59, Adrian Budka 83 - Bartosz Ślusarski 27, Bartłomiej Dudzic 89",
+"W 81. minucie Radosław Matusiak (Cracovia) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1232,6 +1632,10 @@
 "hora": "20:00",
 "publico": 18000,
 "resto": "12 listopada, 20:00 ( 18 000 )",
+"id_mecz": "695418",
+"linhas": [
+"Paweł Brożek 41, 60 (k), Patryk Małecki 50, Cezary Wilk 84"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1244,6 +1648,10 @@
 "hora": "15:00",
 "publico": 6617,
 "resto": "14 listopada, 15:00 (6617)",
+"id_mecz": "695427",
+"linhas": [
+"Mateusz Bartczak 77 - Maciej Małkowski 26"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1256,6 +1664,10 @@
 "hora": "17:15",
 "publico": 2900,
 "resto": "21 listopada, 17:15 (2900)",
+"id_mecz": "695239",
+"linhas": [
+"Dawid Nowak 4, 6, 71 (k) - Daniel Gołębiewski 56, 62"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1268,6 +1680,10 @@
 "hora": "20:00",
 "publico": 8511,
 "resto": "19 listopada, 20:00 (8511)",
+"id_mecz": "695249",
+"linhas": [
+"Tomasz Zahorski 25, Daniel Sikorski 71 - Pavol Staňo 89"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1280,6 +1696,10 @@
 "hora": "19:15",
 "publico": 6000,
 "resto": "20 listopada, 19:15 (6000)",
+"id_mecz": "695261",
+"linhas": [
+"Kamil Grosicki 18, 39, Tomasz Kupisz 42, Marcin Burkhardt 63 - Saïdi Ntibazonkiza 48, 72"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1292,6 +1712,10 @@
 "hora": "16:00",
 "publico": 6343,
 "resto": "20 listopada, 16:00 (6343)",
+"id_mecz": "695302",
+"linhas": [
+"Ivans Lukjanovs 67, Paweł Buzała 72, Piotr Wiśniewski 90 - Piotr Kuklis 70"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1304,6 +1728,10 @@
 "hora": "17:00",
 "publico": 21929,
 "resto": "20 listopada, 17:00 ( 21 929 )",
+"id_mecz": "695313",
+"linhas": [
+"Artjoms Rudņevs 6"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1316,6 +1744,11 @@
 "hora": "20:00",
 "publico": 21255,
 "resto": "19 listopada, 20:00 ( 21 255 )",
+"id_mecz": "695320",
+"linhas": [
+"Ivica Vrdoljak 40 (k), Bruno Mezenga 81, Tomasz Kiełbowicz 90",
+"żółta kartka Marciano Brumy nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1328,6 +1761,11 @@
 "hora": "14:45",
 "publico": 8271,
 "resto": "20 listopada, 14:45 (8271)",
+"id_mecz": "695391",
+"linhas": [
+"Wojciech Grzyb 63 (s), Piotr Celeban 71 - Andrej Komac 79",
+"W 24. minucie Przemysław Kaźmierczak (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1340,6 +1778,10 @@
 "hora": "14:45",
 "publico": 17832,
 "resto": "21 listopada, 14:45 ( 17 832 )",
+"id_mecz": "695424",
+"linhas": [
+"Andraž Kirm 88"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1352,6 +1794,11 @@
 "hora": "14:45",
 "publico": 3000,
 "resto": "27 listopada, 14:45 (3000)",
+"id_mecz": "695211",
+"linhas": [
+"Tadas Labukas 40, 44 (k) - Przemysław Kaźmierczak 28 (k), 45",
+"na Narodowym Stadionie Rugby"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1364,6 +1811,10 @@
 "hora": "17:45",
 "publico": 4779,
 "resto": "26 listopada, 17:45 (4779)",
+"id_mecz": "695216",
+"linhas": [
+"Bartłomiej Dudzic 86, Marcin Krzywicki 89, Dariusz Pawlusiński 90 - Łukasz Bocian 7, Dawid Nowak 50"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1376,6 +1827,7 @@
 "hora": "18:15",
 "publico": 9971,
 "resto": "27 listopada, 18:15 (9971)",
+"id_mecz": "695281",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1388,6 +1840,11 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "26 listopada, 20:00 (4500)",
+"id_mecz": "695343",
+"linhas": [
+"Miroslav Radović 76",
+"W 4. minucie David Kobylík (Polonia Bytom) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1400,6 +1857,10 @@
 "hora": "14:45",
 "publico": 5263,
 "resto": "28 listopada, 14:45 (5263)",
+"id_mecz": "695363",
+"linhas": [
+"Dariusz Pietrasiak 18 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1412,6 +1873,7 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "28 listopada, 17:00 (5000)",
+"id_mecz": "695369",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1424,6 +1886,10 @@
 "hora": "19:15",
 "publico": 7500,
 "resto": "27 listopada, 19:15 (7500)",
+"id_mecz": "695398",
+"linhas": [
+"Darvydas Šernas 37 (k), Marcin Robak 71, 89, Velibor Đurić 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1436,6 +1902,11 @@
 "hora": "17:00",
 "publico": 4419,
 "resto": "27 listopada, 17:00 (4419)",
+"id_mecz": "695431",
+"linhas": [
+"Mateusz Bartczak 9, Wojciech Kędziora 86, Szymon Pawłowski 89 - Abdou Razack Traoré 67 (k)",
+"W 56. minucie Szymon Pawłowski (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1448,6 +1919,11 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "25 lutego, 20:00 (8000)",
+"id_mecz": "695213",
+"linhas": [
+"Patryk Małecki 89",
+"w pierwotnym terminie (4 grudnia, 17:00) odwołany z powodu złych warunków atmosferycznych"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1460,6 +1936,11 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "25 lutego, 20:00 ( 10 000 )",
+"id_mecz": "695222",
+"linhas": [
+"Marián Jarabica 35, Alexandru Suvorov 49 (k), Saïdi Ntibazonkiza 65 - Michał Kucharczyk 45, Michal Hubník 61, Jakub Wawrzyniak 78",
+"w pierwotnym terminie (4 grudnia, 18:15) odwołany z powodu złych warunków atmosferycznych / żółtą kartką został ukarany także rezerwowy zawodnik gospodarzy - Szymon Gąsiński"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1472,6 +1953,11 @@
 "hora": "18:15",
 "publico": 6000,
 "resto": "8 marca, 18:15 (6000)",
+"id_mecz": "695271",
+"linhas": [
+"Tomasz Frankowski 62 (k) - Przemysław Kaźmierczak 38",
+"w pierwotnym terminie (3 grudnia, 20:00) odwołany z powodu złych warunków atmosferycznych / w drugim terminie (26 lutego, 18:15) odwołany z powodu złego stanu boiska"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1484,6 +1970,11 @@
 "hora": "17:00",
 "publico": 18000,
 "resto": "27 lutego, 17:00 ( 18 000 )",
+"id_mecz": "695317",
+"linhas": [
+"Jakub Wilk 32",
+"w pierwotnym terminie (5 grudnia, 17:00) odwołany z powodu złych warunków atmosferycznych"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1496,6 +1987,11 @@
 "hora": "14:45",
 "publico": 2300,
 "resto": "26 lutego, 14:45 (2300)",
+"id_mecz": "695337",
+"linhas": [
+"Łukasz Tymiński 53 - Dawid Nowak 68",
+"w pierwotnym terminie (3 grudnia, 20:00) odwołany z powodu złych warunków atmosferycznych"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1508,6 +2004,10 @@
 "hora": "15:00",
 "publico": 3500,
 "resto": "27 lutego, 15:00 (3500)",
+"id_mecz": "695353",
+"linhas": [
+"w pierwotnym terminie (5 grudnia, 15:00) odwołany z powodu złych warunków atmosferycznych"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1520,6 +2020,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "26 lutego, 17:00 (5500)",
+"id_mecz": "695371",
+"linhas": [
+"w pierwotnym terminie (4 grudnia, 14:45) odwołany z powodu złych warunków atmosferycznych"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1532,6 +2036,11 @@
 "hora": "19:15",
 "publico": 5812,
 "resto": "26 lutego, 19:15 (5812)",
+"id_mecz": "695430",
+"linhas": [
+"Michał Stasiak 6 - Andrzej Niedzielan 10",
+"w pierwotnym terminie (4 grudnia, 19:15) odwołany z powodu złych warunków atmosferycznych"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1544,6 +2053,10 @@
 "hora": "19:15",
 "publico": 10500,
 "resto": "5 marca, 19:15 ( 10 500 )",
+"id_mecz": "695206",
+"linhas": [
+"Bartosz Ślusarski 85, Artjoms Rudņevs 88, Tomasz Mikołajczak 89"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1556,6 +2069,7 @@
 "hora": "18:15",
 "publico": 2330,
 "resto": "5 marca, 18:15 (2330)",
+"id_mecz": "695233",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1568,6 +2082,10 @@
 "hora": "14:45",
 "publico": 7700,
 "resto": "5 marca, 14:45 (7700)",
+"id_mecz": "695259",
+"linhas": [
+"Aleksander Kwiek 36, Michal Gašparík 45, 68, Daniel Sikorski 58, Róbert Jež 90 - Szymon Pawłowski 62"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1580,6 +2098,10 @@
 "hora": "17:00",
 "publico": 6370,
 "resto": "6 marca, 17:00 (6370)",
+"id_mecz": "695298",
+"linhas": [
+"Abdou Razack Traoré 76 (k), 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1592,6 +2114,10 @@
 "hora": "17:00",
 "publico": 22894,
 "resto": "6 marca, 17:00 ( 22 894 )",
+"id_mecz": "695329",
+"linhas": [
+"Maciej Sadlok 26 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1604,6 +2130,7 @@
 "hora": "17:45",
 "publico": 7600,
 "resto": "4 marca, 17:45 (7600)",
+"id_mecz": "695381",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1616,6 +2143,10 @@
 "hora": "17:00",
 "publico": 6700,
 "resto": "5 marca, 17:00 (6700)",
+"id_mecz": "695400",
+"linhas": [
+"Nika Dzalamidze 20, Ugochukwu Ukah 28, Adrian Budka 71 - Andradina 23"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1628,6 +2159,10 @@
 "hora": "20:00",
 "publico": 13850,
 "resto": "4 marca, 20:00 ( 13 850 )",
+"id_mecz": "695421",
+"linhas": [
+"Andraž Kirm 17, Tomáš Jirsák 50, Maor Melikson 80 - Wojciech Grzyb 49"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1640,6 +2175,10 @@
 "hora": "17:15",
 "publico": 11936,
 "resto": "13 marca, 17:15 ( 11 936 )",
+"id_mecz": "695221",
+"linhas": [
+"Mateusz Klich 28"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1652,6 +2191,10 @@
 "hora": "20:00",
 "publico": 8965,
 "resto": "11 marca, 20:00 (8965)",
+"id_mecz": "695245",
+"linhas": [
+"Adam Banaś 24, Marcin Wodecki 79 - Emil Noll 38, 52"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1664,6 +2207,10 @@
 "hora": "19:15",
 "publico": 5800,
 "resto": "12 marca, 19:15 (5800)",
+"id_mecz": "695265",
+"linhas": [
+"Jarosław Lato 60 - Grzegorz Sandomierski 54 (s), Abdou Razack Traoré 57"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1676,6 +2223,10 @@
 "hora": "14:45",
 "publico": 5986,
 "resto": "12 marca, 14:45 (5986)",
+"id_mecz": "695283",
+"linhas": [
+"Andrzej Niedzielan 47, Sander Puri 54, Maciej Korzym 77 - Przemysław Trytko 19, Hernâni 44 (s), Marcin Radzewicz 71"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1688,6 +2239,11 @@
 "hora": "20:00",
 "publico": 14458,
 "resto": "11 marca, 20:00 ( 14 458 )",
+"id_mecz": "695331",
+"linhas": [
+"Ariel Borysiuk 7 - Przemysław Kaźmierczak 28, Sebastian Mila 49",
+"W 71. minucie Przemysław Kaźmierczak (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1700,6 +2256,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "12 marca, 17:00 (5000)",
+"id_mecz": "695367",
+"linhas": [
+"Maciej Jankowski 24, Wojciech Grzyb 59 - Maciej Małkowski 74"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1712,6 +2272,11 @@
 "hora": "18:15",
 "publico": 15900,
 "resto": "12 marca, 18:15 ( 15 900 )",
+"id_mecz": "695423",
+"linhas": [
+"Patryk Małecki 44, Andraž Kirm 78",
+"W 78. minucie Andraž Kirm (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1724,6 +2289,10 @@
 "hora": "15:15",
 "publico": 7124,
 "resto": "13 marca, 15:15 (7124)",
+"id_mecz": "695435",
+"linhas": [
+"Michał Stasiak 13"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1736,6 +2305,11 @@
 "hora": "17:45",
 "publico": 7140,
 "resto": "18 marca, 17:45 (7140)",
+"id_mecz": "695214",
+"linhas": [
+"Denis Glavina 21 - Mouhamadou Traoré 35",
+"mecz przerwany w 43. minucie na pięć minut z powodu awarii oświetlenia"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1748,6 +2322,10 @@
 "hora": "19:15",
 "publico": 8500,
 "resto": "19 marca, 19:15 (8500)",
+"id_mecz": "695219",
+"linhas": [
+"Mateusz Klich 50, Aleksejs Višņakovs 73, Saïdi Ntibazonkiza 81"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1760,6 +2338,11 @@
 "hora": "14:45",
 "publico": 4000,
 "resto": "20 marca, 14:45 (4000)",
+"id_mecz": "695237",
+"linhas": [
+"Marcin Żewłakow 36, Maciej Małkowski 90",
+"W 26. minucie Ivica Vrdoljak (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1772,6 +2355,10 @@
 "hora": "18:15",
 "publico": 23000,
 "resto": "19 marca, 18:15 ( 23 000 )",
+"id_mecz": "695309",
+"linhas": [
+"Semir Štilić 61, 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1784,6 +2371,10 @@
 "hora": "17:15",
 "publico": 4200,
 "resto": "20 marca, 17:15 (4200)",
+"id_mecz": "695348",
+"linhas": [
+"Marcin Radzewicz 2, Dariusz Jarecki 63 - Andraž Kirm 18, Patryk Małecki 69 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1796,6 +2387,10 @@
 "hora": "14:45",
 "publico": 3671,
 "resto": "19 marca, 14:45 (3671)",
+"id_mecz": "695362",
+"linhas": [
+"Adrian Budka 70"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1808,6 +2403,11 @@
 "hora": "20:00",
 "publico": 9800,
 "resto": "18 marca, 20:00 (9800)",
+"id_mecz": "695368",
+"linhas": [
+"Marek Zieńczuk 52, Arkadiusz Piech 62, Marcin Malinowski 64",
+"mecz przerwany w 48. minucie na dziewięć minut z powodu awarii oświetlenia"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1820,6 +2420,10 @@
 "hora": "17:00",
 "publico": 8370,
 "resto": "19 marca, 17:00 (8370)",
+"id_mecz": "695386",
+"linhas": [
+"Przemysław Kaźmierczak 56, Piotr Ćwielong 67 - Luka Vučko 83"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1832,6 +2436,10 @@
 "hora": "17:15",
 "publico": 9100,
 "resto": "3 kwietnia, 17:15 (9100)",
+"id_mecz": "695246",
+"linhas": [
+"Daniel Sikorski 18"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1844,6 +2452,10 @@
 "hora": "19:15",
 "publico": 6476,
 "resto": "2 kwietnia, 19:15 (6476)",
+"id_mecz": "695284",
+"linhas": [
+"Pavol Staňo 2 - Artur Sobiech 7, Adrian Mierzejewski 12, Euzebiusz Smolarek 19 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1856,6 +2468,7 @@
 "hora": "17:45",
 "publico": 6233,
 "resto": "1 kwietnia, 17:45 (6233)",
+"id_mecz": "695292",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1868,6 +2481,10 @@
 "hora": "20:00",
 "publico": 21928,
 "resto": "1 kwietnia, 20:00 ( 21 928 )",
+"id_mecz": "695316",
+"linhas": [
+"Siergiej Kriwiec 31, Vojo Ubiparip 40 - Sebastian Mila 23 (k), Dariusz Sztylka 52"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1880,6 +2497,10 @@
 "hora": "16:15",
 "publico": 17300,
 "resto": "2 kwietnia, 16:15 ( 17 300 )",
+"id_mecz": "695330",
+"linhas": [
+"Maciej Rybus 8, Miroslav Radović 24 - Arkadiusz Piech 45, 64, 66"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1892,6 +2513,7 @@
 "hora": "17:00",
 "publico": 8426,
 "resto": "2 kwietnia, 17:00 (8426)",
+"id_mecz": "695395",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1904,6 +2526,11 @@
 "hora": "14:45",
 "publico": 18000,
 "resto": "3 kwietnia, 14:45 ( 18 000 )",
+"id_mecz": "695414",
+"linhas": [
+"Andraž Kirm 26, Cwetan Genkow 63",
+"W 77. minucie Tomasz Frankowski (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1916,6 +2543,10 @@
 "hora": "14:45",
 "publico": 5216,
 "resto": "2 kwietnia, 14:45 (5216)",
+"id_mecz": "695434",
+"linhas": [
+"Szymon Pawłowski 85, 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1928,6 +2559,10 @@
 "hora": "17:00",
 "publico": 9343,
 "resto": "9 kwietnia, 17:00 (9343)",
+"id_mecz": "695220",
+"linhas": [
+"Vule Trivunović 18, Mateusz Klich 48, Aleksejs Višņakovs 58"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1940,6 +2575,10 @@
 "hora": "17:45",
 "publico": 2300,
 "resto": "8 kwietnia, 17:45 (2300)",
+"id_mecz": "695232",
+"linhas": [
+"Marcin Żewłakow 9 - Grzegorz Bonin 26"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1952,6 +2591,10 @@
 "hora": "17:15",
 "publico": 5875,
 "resto": "10 kwietnia, 17:15 (5875)",
+"id_mecz": "695260",
+"linhas": [
+"Marcin Burkhardt 72"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1964,6 +2607,12 @@
 "hora": "16:45",
 "publico": 7216,
 "resto": "10 kwietnia, 16:45 (7216)",
+"id_mecz": "695288",
+"linhas": [
+"Maciej Korzym 68, Cezary Wilk 90 (s) - Cwetan Genkow 12, 65",
+"W 34. minucie Andradina (Korona Kielce) nie wykorzystał rzutu karnego.",
+"W 51. minucie Patryk Małecki (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1976,6 +2625,10 @@
 "hora": "18:15",
 "publico": 16327,
 "resto": "9 kwietnia, 18:15 ( 16 327 )",
+"id_mecz": "695334",
+"linhas": [
+"Ivica Vrdoljak 45 (k), Michal Hubník 90 - David Abwo 14, Iñaki Astiz 87 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -1988,6 +2641,10 @@
 "hora": "20:00",
 "publico": 5460,
 "resto": "8 kwietnia, 20:00 (5460)",
+"id_mecz": "695357",
+"linhas": [
+"Artur Sobiech 83"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2000,6 +2657,10 @@
 "hora": "14:45",
 "publico": 8799,
 "resto": "9 kwietnia, 14:45 (8799)",
+"id_mecz": "695374",
+"linhas": [
+"Błażej Telichowski 59, Grzegorz Podstawek 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2012,6 +2673,10 @@
 "hora": "19:15",
 "publico": 8400,
 "resto": "9 kwietnia, 19:15 (8400)",
+"id_mecz": "695392",
+"linhas": [
+"Łukasz Madej 85, Sebastian Mila 90 (k) - Sebastian Madera 55, Nika Dzalamidze 73"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2024,6 +2689,10 @@
 "hora": "14:45",
 "publico": 8220,
 "resto": "17 kwietnia, 14:45 (8220)",
+"id_mecz": "695200",
+"linhas": [
+"Wojciech Kaczmarek 13 (s), Tadas Labukas 15, Mirko Ivanovski 78"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2036,6 +2705,7 @@
 "hora": "20:00",
 "publico": 7896,
 "resto": "15 kwietnia, 20:00 (7896)",
+"id_mecz": "695250",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2048,6 +2718,10 @@
 "hora": "15:45",
 "publico": 36240,
 "resto": "16 kwietnia, 15:45 ( 36 240 )",
+"id_mecz": "695312",
+"linhas": [
+"Artjoms Rudņevs 83"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2060,6 +2734,10 @@
 "hora": "14:45",
 "publico": 3000,
 "resto": "16 kwietnia, 14:45 (3000)",
+"id_mecz": "695344",
+"linhas": [
+"Łukasz Piątek 14, Daniel Gołębiewski 89"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2072,6 +2750,10 @@
 "hora": "17:15",
 "publico": 8200,
 "resto": "17 kwietnia, 17:15 (8200)",
+"id_mecz": "695385",
+"linhas": [
+"Pavol Staňo 74"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2084,6 +2766,10 @@
 "hora": "17:00",
 "publico": 9600,
 "resto": "16 kwietnia, 17:00 (9600)",
+"id_mecz": "695406",
+"linhas": [
+"żółte kartki Niki Dzalamidze i Wojciecha Grzyba nie są wliczane do rejestru kartek jako pokazane niesłusznie"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2096,6 +2782,10 @@
 "hora": "20:00",
 "publico": 16500,
 "resto": "15 kwietnia, 20:00 ( 16 500 )",
+"id_mecz": "695412",
+"linhas": [
+"Maor Melikson 48, Cwetan Genkow 55, Cezary Wilk 80 - Mate Lacić 62"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2108,6 +2798,11 @@
 "hora": "19:15",
 "publico": 6879,
 "resto": "16 kwietnia, 19:15 (6879)",
+"id_mecz": "695429",
+"linhas": [
+"Tadas Kijanskas 42 (k), Ermin Seratlić 64",
+"mecz przerwany w 76. minucie na 19 minut z powodu awarii oświetlenia"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2120,6 +2815,10 @@
 "hora": "17:45",
 "publico": 7833,
 "resto": "21 kwietnia, 17:45 (7833)",
+"id_mecz": "695229",
+"linhas": [
+"Miloš Kosanović 34, Alexandru Suvorov 90 - Mouhamadou Traoré 20, Dawid Plizga 70"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2132,6 +2831,10 @@
 "hora": "20:00",
 "publico": 5900,
 "resto": "20 kwietnia, 20:00 (5900)",
+"id_mecz": "695263",
+"linhas": [
+"Tomasz Frankowski 20, Hermes 66"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2144,6 +2847,10 @@
 "hora": "14:45",
 "publico": 8327,
 "resto": "23 kwietnia, 14:45 (8327)",
+"id_mecz": "695285",
+"linhas": [
+"Maciej Jankowski 29"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2156,6 +2863,10 @@
 "hora": "16:45",
 "publico": 7120,
 "resto": "23 kwietnia, 16:45 (7120)",
+"id_mecz": "695297",
+"linhas": [
+"Abdou Razack Traoré 23, Ivans Lukjanovs 59 - Krzysztof Bąk 7 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2168,6 +2879,7 @@
 "hora": "19:15",
 "publico": 17441,
 "resto": "23 kwietnia, 19:15 ( 17 441 )",
+"id_mecz": "695307",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2180,6 +2892,10 @@
 "hora": "19:15",
 "publico": 4107,
 "resto": "23 kwietnia, 19:15 (4107)",
+"id_mecz": "695350",
+"linhas": [
+"Łukasz Trałka 28, Adrian Mierzejewski 45 (k), 85, Łukasz Piątek 50"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2192,6 +2908,10 @@
 "hora": "20:00",
 "publico": 8370,
 "resto": "21 kwietnia, 20:00 (8370)",
+"id_mecz": "695393",
+"linhas": [
+"Radosław Sobolewski 2 (s), Łukasz Gikiewicz 64"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2204,6 +2924,10 @@
 "hora": "17:00",
 "publico": 7400,
 "resto": "23 kwietnia, 17:00 (7400)",
+"id_mecz": "695404",
+"linhas": [
+"Préjuce Nakoulma 31 (k), Marcin Juszczyk 65 (s), Przemysław Oziębała 90 - Błażej Telichowski 74"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2216,6 +2940,10 @@
 "hora": "17:30",
 "publico": 10170,
 "resto": "1 maja, 17:30 ( 10 170 )",
+"id_mecz": "695205",
+"linhas": [
+"Emil Noll 35, Tadas Labukas 88 - Paweł Nowak 89, Luka Vučko 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2228,6 +2956,10 @@
 "hora": "14:45",
 "publico": 2100,
 "resto": "30 kwietnia, 14:45 (2100)",
+"id_mecz": "695234",
+"linhas": [
+"Maciej Tataj 90 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2240,6 +2972,10 @@
 "hora": "20:00",
 "publico": 16448,
 "resto": "29 kwietnia, 20:00 ( 16 448 )",
+"id_mecz": "695332",
+"linhas": [
+"Alejandro Cabral 65"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2252,6 +2988,10 @@
 "hora": "17:00",
 "publico": 2800,
 "resto": "30 kwietnia, 17:00 (2800)",
+"id_mecz": "695339",
+"linhas": [
+"Miroslav Barčík 15, Blažej Vaščák 34, Dariusz Jarecki 38 - Ermin Seratlić 50, Andrius Skerla 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2264,6 +3004,10 @@
 "hora": "19:15",
 "publico": 4820,
 "resto": "30 kwietnia, 19:15 (4820)",
+"id_mecz": "695361",
+"linhas": [
+"Waldemar Sobota 81"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2276,6 +3020,10 @@
 "hora": "15:15",
 "publico": 4430,
 "resto": "1 maja, 15:15 (4430)",
+"id_mecz": "695366",
+"linhas": [
+"Andrej Komac 13"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2288,6 +3036,10 @@
 "hora": "16:15",
 "publico": 15830,
 "resto": "30 kwietnia, 16:15 ( 15 830 )",
+"id_mecz": "695413",
+"linhas": [
+"Michal Gašparík 24, Daniel Sikorski 81"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2300,6 +3052,11 @@
 "hora": "20:30",
 "publico": 12155,
 "resto": "29 kwietnia, 20:30 ( 12 155 )",
+"id_mecz": "695432",
+"linhas": [
+"Mouhamadou Traoré 79",
+"od 17. minuty z powodu kontuzji arbitra sędziował Tomasz Garbowski (Kluczbork)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2312,6 +3069,10 @@
 "hora": "14:45",
 "publico": 7731,
 "resto": "7 maja, 14:45 (7731)",
+"id_mecz": "695224",
+"linhas": [
+"Vule Trivunović 6, Alexandru Suvorov 45, Aleksejs Višņakovs 79 - Euzebiusz Smolarek 51"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2324,6 +3085,10 @@
 "hora": "17:15",
 "publico": 2100,
 "resto": "8 maja, 17:15 (2100)",
+"id_mecz": "695230",
+"linhas": [
+"Dawid Nowak 62 - Mirko Ivanovski 43"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2336,6 +3101,10 @@
 "hora": "19:15",
 "publico": 5800,
 "resto": "7 maja, 19:15 (5800)",
+"id_mecz": "695272",
+"linhas": [
+"Tomasz Frankowski 90 - Piotr Grzelczak 2, Darvydas Šernas 32 (k), 34"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2348,6 +3117,10 @@
 "hora": "14:45",
 "publico": 10020,
 "resto": "8 maja, 14:45 ( 10 020 )",
+"id_mecz": "695303",
+"linhas": [
+"Cwetan Genkow 17, Andraž Kirm 30, Michaił Siwakow 87"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2360,6 +3133,11 @@
 "hora": "18:15",
 "publico": null,
 "resto": "7 maja, 18:15",
+"id_mecz": "695308",
+"linhas": [
+"Artjoms Rudņevs 14, Semir Štilić 70",
+"bez udziału publiczności"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2372,6 +3150,11 @@
 "hora": "20:00",
 "publico": null,
 "resto": "6 maja, 20:00",
+"id_mecz": "695325",
+"linhas": [
+"Alejandro Cabral 45, Miroslav Radović 80, 90 - Grzegorz Lech 33",
+"bez udziału publiczności"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2384,6 +3167,10 @@
 "hora": "17:45",
 "publico": 4235,
 "resto": "6 maja, 17:45 (4235)",
+"id_mecz": "695379",
+"linhas": [
+"Wojciech Grzyb 41, Maciej Jankowski 85 - Mouhamadou Traoré 67, Kamil Wilczek 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2396,6 +3183,7 @@
 "hora": "17:00",
 "publico": 8370,
 "resto": "7 maja, 17:00 (8370)",
+"id_mecz": "695389",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2408,6 +3196,10 @@
 "hora": "16:15",
 "publico": 6775,
 "resto": "11 maja, 16:15 (6775)",
+"id_mecz": "695210",
+"linhas": [
+"Łukasz Janoszka 6, Maciej Jankowski 66"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2420,6 +3212,10 @@
 "hora": "20:45",
 "publico": 9852,
 "resto": "10 maja, 20:45 (9852)",
+"id_mecz": "695252",
+"linhas": [
+"Daniel Sikorski 90 - Jakub Wawrzyniak 59"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2432,6 +3228,10 @@
 "hora": "20:45",
 "publico": 5626,
 "resto": "11 maja, 20:45 (5626)",
+"id_mecz": "695280",
+"linhas": [
+"Vlastimir Jovanović 24, Andrzej Niedzielan 52 - Pavol Staňo 67 (s), Łukasz Surma 84, Paweł Nowak 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2444,6 +3244,10 @@
 "hora": "16:15",
 "publico": 4381,
 "resto": "10 maja, 16:15 (4381)",
+"id_mecz": "695336",
+"linhas": [
+"Mateusz Żytko 89 (k) - Saïdi Ntibazonkiza 32, Alexandru Suvorov 83 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2456,6 +3260,10 @@
 "hora": "18:30",
 "publico": 5523,
 "resto": "10 maja, 18:30 (5523)",
+"id_mecz": "695354",
+"linhas": [
+"Bruno 75, Artur Sobiech 82"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2468,6 +3276,10 @@
 "hora": "18:30",
 "publico": 7000,
 "resto": "11 maja, 18:30 (7000)",
+"id_mecz": "695397",
+"linhas": [
+"Piotr Grzelczak 34 - Dawid Nowak 86"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2480,6 +3292,10 @@
 "hora": "20:00",
 "publico": 18000,
 "resto": "11 maja, 20:00 ( 18 000 )",
+"id_mecz": "695417",
+"linhas": [
+"Cwetan Genkow 73"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2492,6 +3308,10 @@
 "hora": "20:45",
 "publico": 10723,
 "resto": "10 maja, 20:45 ( 10 723 )",
+"id_mecz": "695437",
+"linhas": [
+"Piotr Celeban 63"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2504,6 +3324,7 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "13 maja, 20:00 (6000)",
+"id_mecz": "695267",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2516,6 +3337,10 @@
 "hora": "14:45",
 "publico": 4103,
 "resto": "14 maja, 14:45 (4103)",
+"id_mecz": "695275",
+"linhas": [
+"Paweł Sobolewski 20"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2528,6 +3353,7 @@
 "hora": "18:15",
 "publico": 6012,
 "resto": "14 maja, 18:15 (6012)",
+"id_mecz": "695299",
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2540,6 +3366,10 @@
 "hora": "19:15",
 "publico": 15582,
 "resto": "14 maja, 19:15 ( 15 582 )",
+"id_mecz": "695315",
+"linhas": [
+"Jacek Kiełb 37"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2552,6 +3382,10 @@
 "hora": "20:00",
 "publico": 4300,
 "resto": "13 maja, 20:00 (4300)",
+"id_mecz": "695338",
+"linhas": [
+"Mateusz Żytko 80 (k) - Róbert Jež 64, 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2564,6 +3398,11 @@
 "hora": "17:00",
 "publico": null,
 "resto": "14 maja, 17:00",
+"id_mecz": "695382",
+"linhas": [
+"Sebastian Mila 11 (k), Tomasz Szewczuk 51, Cristián Díaz 52, 90 - Marcin Żewłakow 14, Dawid Nowak 39",
+"bez udziału publiczności"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2576,6 +3415,11 @@
 "hora": "17:15",
 "publico": null,
 "resto": "15 maja, 17:15",
+"id_mecz": "695409",
+"linhas": [
+"Krzysztof Ostrowski 41, Darvydas Šernas 73 - Szymon Pawłowski 67",
+"bez udziału publiczności"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2588,6 +3432,10 @@
 "hora": "14:45",
 "publico": 17500,
 "resto": "15 maja, 14:45 ( 17 500 )",
+"id_mecz": "695411",
+"linhas": [
+"Maor Melikson 17"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2600,6 +3448,10 @@
 "hora": "19:15",
 "publico": 6120,
 "resto": "21 maja, 19:15 (6120)",
+"id_mecz": "695208",
+"linhas": [
+"Maciej Szmatiuk 4, Tadas Labukas 62 - Emil Drozdowicz 55"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2612,6 +3464,10 @@
 "hora": "17:00",
 "publico": 9053,
 "resto": "21 maja, 17:00 (9053)",
+"id_mecz": "695227",
+"linhas": [
+"Sławomir Szeliga 28 - Piotr Grzelczak 29, 41"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2624,6 +3480,10 @@
 "hora": "17:45",
 "publico": 1200,
 "resto": "20 maja, 17:45 (1200)",
+"id_mecz": "695244",
+"linhas": [
+"Dawid Plizga 58 (k), Grzegorz Fonfara 83 (s)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2636,6 +3496,10 @@
 "hora": "20:00",
 "publico": 7218,
 "resto": "20 maja, 20:00 (7218)",
+"id_mecz": "695256",
+"linhas": [
+"Tadeusz Socha 8 (s), Mariusz Pawelec 20 (s), Grzegorz Bonin 69 - Rok Elsner 39"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2648,6 +3512,11 @@
 "hora": "14:45",
 "publico": 2500,
 "resto": "21 maja, 14:45 (2500)",
+"id_mecz": "695264",
+"linhas": [
+"Tomasz Frankowski 52, 85, Tomasz Kupisz 64, 76",
+"W 14. minucie Marcin Burkhardt (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2660,6 +3529,10 @@
 "hora": "14:45",
 "publico": 6823,
 "resto": "22 maja, 14:45 (6823)",
+"id_mecz": "695296",
+"linhas": [
+"Abdou Razack Traoré 78 (k), 80 - Bartosz Ślusarski 35"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2672,6 +3545,10 @@
 "hora": "15:45",
 "publico": 19236,
 "resto": "21 maja, 15:45 ( 19 236 )",
+"id_mecz": "695333",
+"linhas": [
+"Alejandro Cabral 45 (k), Sebastian Szałachowski 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2684,6 +3561,10 @@
 "hora": "17:15",
 "publico": 5412,
 "resto": "22 maja, 17:15 (5412)",
+"id_mecz": "695375",
+"linhas": [
+"Tomasz Brzyski 10, Euzebiusz Smolarek 32, Bruno 66"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2696,6 +3577,11 @@
 "hora": "19:00",
 "publico": 7580,
 "resto": "25 maja, 19:00 (7580)",
+"id_mecz": "695207",
+"linhas": [
+"Maciej Szmatiuk 67, 69 - Manú 28, Miroslav Radović 45, Michał Kucharczyk 49, 60, Ariel Borysiuk 85",
+"żółta kartka Marcelo Moretto nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2708,6 +3594,10 @@
 "hora": "19:00",
 "publico": 9041,
 "resto": "25 maja, 19:00 (9041)",
+"id_mecz": "695218",
+"linhas": [
+"Mateusz Klich 25, Alexandru Suvorov 52, Andraž Struna 87"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2720,6 +3610,10 @@
 "hora": "19:00",
 "publico": 4231,
 "resto": "25 maja, 19:00 (4231)",
+"id_mecz": "695278",
+"linhas": [
+"Andrzej Niedzielan 65 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2732,6 +3626,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "25 maja, 19:00 (3000)",
+"id_mecz": "695342",
+"linhas": [
+"Marcin Radzewicz 90 - Jakub Wilk 36, Semir Štilić 81"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2744,6 +3642,10 @@
 "hora": "19:00",
 "publico": 4654,
 "resto": "25 maja, 19:00 (4654)",
+"id_mecz": "695352",
+"linhas": [
+"W 83. minucie Mateusz Cetnarski (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2756,6 +3658,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "25 maja, 19:00 (4000)",
+"id_mecz": "695376",
+"linhas": [
+"Łukasz Janoszka 42 - Piotr Ćwielong 3, Rok Elsner 32"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2768,6 +3674,10 @@
 "hora": "19:00",
 "publico": 7500,
 "resto": "25 maja, 19:00 (7500)",
+"id_mecz": "695401",
+"linhas": [
+"Piotr Grzelczak 4"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2780,6 +3690,11 @@
 "hora": "19:00",
 "publico": null,
 "resto": "25 maja, 19:00",
+"id_mecz": "695439",
+"linhas": [
+"Andraž Kirm 42, Maor Melikson 57 (k), Andrés Ríos 90",
+"bez udziału publiczności"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2792,6 +3707,10 @@
 "hora": "17:00",
 "publico": 2100,
 "resto": "29 maja, 17:00 (2100)",
+"id_mecz": "695231",
+"linhas": [
+"Grzegorz Kuświk 56"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2804,6 +3723,10 @@
 "hora": "17:00",
 "publico": 8651,
 "resto": "29 maja, 17:00 (8651)",
+"id_mecz": "695257",
+"linhas": [
+"Róbert Jež 11, 49, Michael Bemben 57, 90"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2816,6 +3739,10 @@
 "hora": "17:00",
 "publico": 5565,
 "resto": "29 maja, 17:00 (5565)",
+"id_mecz": "695270",
+"linhas": [
+"Tomasz Frankowski 53, Rafał Grodzicki 78 (s) - Maciej Jankowski 43"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2828,6 +3755,10 @@
 "hora": "17:00",
 "publico": 9239,
 "resto": "29 maja, 17:00 (9239)",
+"id_mecz": "695304",
+"linhas": [
+"Abdou Razack Traoré 7 - Arkadiusz Woźniak 47, Łukasz Hanzel 84"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2840,6 +3771,10 @@
 "hora": "17:00",
 "publico": 15337,
 "resto": "29 maja, 17:00 ( 15 337 )",
+"id_mecz": "695310",
+"linhas": [
+"Semir Štilić 26, Ivan Đurđević 39, Artjoms Rudņevs 54, Jakub Wilk 87"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2852,6 +3787,10 @@
 "hora": "17:00",
 "publico": 15625,
 "resto": "29 maja, 17:00 ( 15 625 )",
+"id_mecz": "695328",
+"linhas": [
+"Marcin Radzewicz 30 (s), Sebastian Szałachowski 44, Miroslav Radović 67, 84"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2864,6 +3803,10 @@
 "hora": "17:00",
 "publico": 8370,
 "resto": "29 maja, 17:00 (8370)",
+"id_mecz": "695380",
+"linhas": [
+"Cristián Díaz 46, 63, 66, Dariusz Sztylka 82, Marián Kelemen 85 (k)"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 },
@@ -2876,6 +3819,10 @@
 "hora": "17:00",
 "publico": 24000,
 "resto": "29 maja, 17:00 ( 24 000 )",
+"id_mecz": "695420",
+"linhas": [
+"Euzebiusz Smolarek 22, Łukasz Trałka 39"
+],
 "pagina": "Ekstraklasa 2010/2011",
 "url": "http://www.90minut.pl/liga/0/liga4991.html"
 }

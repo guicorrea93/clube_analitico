@@ -357,6 +357,7 @@ Registradas em `coleta/ita-1/importar.py`; cada uma também aparece no relatóri
 - Era antiga: as 36 classificações de grupo que diferem dos jogos e a identidade dos clubes antigos (clubes_ita.py, _ANTIGOS).
 - Era antiga (revisão de 03/12/2026): vice = o finalista derrotado quando a última fase do campeão é uma final (1901 Genoa, 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia; RC4-004); mando invertido no jogo de volta do calendário da it.wiki (RC4-005); finais em tabela simples lidas (1921/22, 1923/24 a 1925/26).
 - Era antiga (revisão de 03/12/2026, 2ª parte): datas com "&nbsp;" e "1° apr." lidas, cada data só pelas linhas do rowspan e linhas de tabela escritas em várias linhas de texto juntadas (713 jogos sem data caem para 138; RC4-007); o calendário de um lado só (data, jogo, placar) é o jogo como escrito, sem inverter o mando (128 jogos de 1921/22 CCI, 1922/23 e 1924/25 voltam ao mando certo); 1912/13: os 6 jogos das seções que o regulamento manteve no grupo final ficam uma vez só (RC4-006) e o "Verona" da tabela é o Hellas de 1907; 1909: fichas lidas antes do calendário não duplicam o jogo; fases em português e na ordem das datas (RC4-008).
+- Regra D-228 (25/12/2026), intervalo de datas: o único intervalo nas fontes da 1ª divisão é a 30ª rodada de 1947/48 na RSSSF (ital48.html, '15-22 apr 1948'). Os 10 jogos têm o dia exato do engsoccerdata e do ogol (Inter x Livorno em 15/04 e os outros em 21/04), todos dentro do intervalo, e ficam como estão. A Wikipédia it não dá intervalo em nenhuma célula de data de jogo.
 
 ## 10. Arquivos
 

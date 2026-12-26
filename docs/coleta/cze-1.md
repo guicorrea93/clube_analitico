@@ -11,6 +11,8 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 - Wikipédia (en): tabelas da fase regular e dos grupos (ordem oficial, punições), matriz de resultados (conferência e placar dos jogos decididos fora de campo);
 - RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de campeões e de artilheiros.
 
+**Datas (D-228):** 428 jogos estão sob um intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]", de 1996/97 a 2000/01). Sem outra fonte com o dia de cada jogo, 428 ficam sem data, com "data entre ..." na observação: o ogol põe todos os jogos de cada intervalo num dia só, o da rodada (como na CZE1-002).
+
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a da Wikipédia. Com grupos (2018/19, 2019/20 e desde 2021/22), a classificação final é o grupo do título, depois do 7º ao 10º pela fase regular, depois o grupo de rebaixamento, com os números de todos os jogos da liga (o play-off europeu fica fora da conta). 2 pontos por vitória em 1993/94 e 3 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (confronto direto em 33, saldo em 0, vitórias em 0).
@@ -74,27 +76,29 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 
 ### 1996/97
 
-- sem ocorrências
+- 110 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
 
 ### 1997/98
 
 - placar diferente na matriz da Wikipédia — Viktoria Plzeň x Lázně Bohdaneč: ogol 1-2; Wikipédia 0-0 (RSSSF = ogol)
+- 208 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
 
 ### 1998/99
 
 - 50 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
+- 32 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
 
 ### 1999/00
 
 - 42 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
-- 20 jogos de rodadas de dois dias na RSSSF ("[Nov 20,21]"), sem o dia de cada jogo: fica a data do ogol (RC5-129)
+- 68 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
 
 ### 2000/01
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Teplice', 'Bohemians 1905'])
 - 78 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
-- 10 jogos de rodadas de dois dias na RSSSF ("[Nov 20,21]"), sem o dia de cada jogo: fica a data do ogol (RC5-129)
+- 10 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
 
 ### 2001/02
 

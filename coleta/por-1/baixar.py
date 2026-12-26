@@ -12,8 +12,10 @@ Fontes (cada uma numa pasta de data/coleta/por-1/):
   espn   ESPN (liga por.1): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
   fichas ogol: ficha dos jogos sem autor (lista do importador, fichas_pendentes.json).
   tm     transfermarkt: ficha dos jogos que seguem sem autor (lista do importador, tm_pendentes.json; PT-019).
+  arbitros  transfermarkt: calendário e ficha de todos os jogos desde 1989/90, para o árbitro e o público (PT-020;
+         ~10.900 fichas, 3 s entre pedidos, umas 9 horas; retomável; "arbitros=2017-2019" baixa só essas temporadas).
 
-Uso: python coleta/por-1/baixar.py ogol esd fd rsssf wiki espn (depois do importador: fichas tm)
+Uso: python coleta/por-1/baixar.py ogol esd fd rsssf wiki espn arbitros (depois do importador: fichas tm)
 """
 from __future__ import annotations
 
@@ -160,6 +162,50 @@ def tm() -> None:
     arq = DADOS / "tm_pendentes.json"
     if arq.exists():
         transfermarkt.baixar(json.loads(arq.read_text(encoding="utf-8")), CACHE / "tm-por-1", "PO1", pegar)
+
+
+def arbitros(faixa: str | None = None) -> None:
+    """PT-020: calendário do transfermarkt de cada temporada desde 1989/90 e a ficha de cada jogo dele (árbitro e público),
+    da temporada mais recente para a mais antiga, 3 s entre pedidos. Em data/cache/tm-por-1/ (cal/<ano>.html,
+    fichas/<id>.html): o que já foi baixado não baixa de novo, então dá para parar e rodar de novo. faixa "2017-2019": só
+    essas temporadas (rodado em lotes de 2-3 temporadas). Uma página que não é calendário ou ficha de jogo (bloqueio do
+    site) é apagada e o download para (saída 2); um erro do site que persiste depois das tentativas do pegar espera 10
+    minutos e tenta de novo, e no 4º erro para (saída 2)."""
+    import time
+    import transfermarkt
+    cache = CACHE / "tm-por-1"
+    ini, _, fim = (faixa or f"1989-{TEMPORADAS[-1]}").partition("-")
+    erros = 0
+
+    def baixa(url: str, arq: Path, marca: bytes) -> bytes | None:
+        nonlocal erros
+        while True:
+            try:
+                d = pegar(url, arq, espera=3.0)
+                break
+            except Exception as e:   # 403/429/5xx persistentes
+                erros += 1
+                print(f"transfermarkt {url}: {e!r} (erro {erros})", flush=True)
+                if erros > 3:
+                    print("transfermarkt: erros seguidos; parei (rode de novo depois, o cache fica)", flush=True)
+                    raise SystemExit(2)
+                time.sleep(600)
+        if d is not None and marca not in d:
+            arq.unlink(missing_ok=True)
+            print(f"transfermarkt {url}: a página não é a esperada ({len(d)} bytes); parei", flush=True)
+            raise SystemExit(2)
+        return d
+
+    for a in range(int(fim or ini), int(ini) - 1, -1):
+        d = baixa(transfermarkt.URL_CAL.format(comp="PO1", ano=a), cache / "cal" / f"{a}.html", b"ergebnis-link")
+        ids = list(dict.fromkeys(x["id"] for x in transfermarkt.calendario((d or b"").decode("utf-8", "replace"))))
+        falta = [i for i in ids if not (cache / "fichas" / f"{i}.html").exists()]
+        print(f"transfermarkt {temporada(a)}: {len(ids)} jogos no calendário, {len(falta)} fichas a baixar", flush=True)
+        for k, tid in enumerate(falta, 1):
+            baixa(transfermarkt.URL_FICHA.format(id=tid), cache / "fichas" / f"{tid}.html", b'class="sb-team')
+            if k % 50 == 0 or k == len(falta):
+                print(f"transfermarkt {temporada(a)}: {k}/{len(falta)} fichas", flush=True)
+        print(f"transfermarkt {temporada(a)}: completa", flush=True)
 
 
 if __name__ == "__main__":

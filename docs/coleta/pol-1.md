@@ -4,16 +4,18 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 **Edições:** 98, de 1921 a 2025/26: os 98 títulos que a federação reconhece (torneios entre os campeões regionais em 1921-1926, 1946 e 1947; liga de 1927 a 1938 e desde 1948; 1962 só com a primavera).
 
-**Total:** 19667 jogos, 53029 gols, 103 clubes. Sem autores dos gols e cartões; público do 90minut onde ele tem.
+**Total:** 19667 jogos, 53029 gols, 103 clubes. Sem cartões; público do 90minut onde ele tem.
 
-**Hora:** a hora local de Varsóvia (PE-T1), em 18870 jogos: 18868 pelo 90minut, que dá a hora local, e 2 pelo ogol, que vem no horário de Brasília e entra convertida. Sem hora: o 00:00 do ogol (hora desconhecida, nos jogos dos anos 1960), a hora do ogol que, convertida, cai em outro dia (0 jogos, nas ocorrências da temporada) e a do ogol antes de 2004/05 (2 jogos sem o 90minut), que dá 1 hora a mais que a do 90minut e a do transfermarkt em quase todos os jogos.
+**Autores dos gols:** 22802 gols com autor, pelo 90minut.pl, nas 34 temporadas em que o site tem as fichas dos jogos (1988/89, 1989/90 e de 1994/95 a 2025/26): 8174 dos 8183 jogos com gols dessas temporadas (fora os 19 decididos fora de campo, sem gols de campo no placar). Os autores ficam na linha de baixo de cada jogo, na página da liga (os do mandante, um traço e os do visitante; "(k)" pênalti, "(s)" gol contra). Só entram quando o jogo casa com o do pacote pelo par, pelo placar e (no mando ao contrário) pelo dia, e a soma de cada lado fecha com o placar; os 9 jogos que não fecham ficam sem autores, com o motivo nas ocorrências da temporada. Sem autores antes de 1988/89 e de 1990/91 a 1993/94: o 90minut não tem as fichas e nenhuma outra fonte em lote cobre a Polônia (sem ESPN).
+
+**Hora:** a hora local de Varsóvia (PE-T1), em 18870 jogos: 18859 pelo 90minut, que dá a hora local; 9 pelo football-data e pelo ogol, que concordam entre si contra o 90minut (PE-57: duas fontes valem contra uma; o 90minut costuma dar a hora em que o jogo começou de fato, com o atraso); 0 pelo football-data (horário do Reino Unido, convertido) e 2 pelo ogol (horário de Brasília, convertido) onde falta a do 90minut. A do ogol só vale nas temporadas em que bate com a do 90minut em 95% ou mais dos jogos (PE-55): 2005/06, 2006/07, 2007/08, 2008/09, 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26. Sem hora: o 00:00 do ogol (hora desconhecida, de 1962/63 a 1998/99), a hora do ogol que, convertida, cai em outro dia (0 jogos) e a do ogol nas temporadas em que ela não bate com o 90minut (2 jogos, nas ocorrências da temporada; de 1999/00 a 2003/04 ela dá 1 hora a mais que a do 90minut e a do transfermarkt em quase todos os jogos).
 
 **Fontes:**
 - RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições, bônus), matriz de resultados (base dos jogos de 1927 a 1962, conferência depois), fichas das finais de 1923, do desempate de 1925 e do mata-mata de 1946;
 - ogol (zerozero): base dos jogos desde 1962/63, com data, hora (no horário de Brasília, convertida) e rodada; calendários em `data/cache/ogol-pol-1/`;
-- 90minut.pl: data (até 2005/06), hora local e público de cada jogo;
-- football-data: conferência dos placares desde 2012/13.
+- 90minut.pl: data (até 2005/06), hora local, público e, desde 1988/89 (menos 1990/91 a 1993/94), autores dos gols de cada jogo;
+- football-data: conferência dos placares e da hora desde 2012/13.
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; nos torneios, o grupo final ou a final e depois a posição no grupo; em 1962, os play-offs de classificação). Pontos 2-1-0 até 1994/95 e 3-1-0 depois; bônus de 1986/87 a 1989/90 e pontos da fase regular divididos por dois de 2013/14 a 2019/20, em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (em 1938, a marca da tabela).
 
@@ -552,6 +554,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Śląsk Wrocław', 'Widzew Łódź'])
 - 90minut: "GKS Jastrzębie (Jastrzębie Zdrój)" casado com GKS Jastrzębie pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 52 datas do 90minut
+- 90minut: autores dos gols em 217 de 217 jogos com gols (566 de 566 gols)
 
 ### 1989/90
 
@@ -560,6 +563,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Stal Mielec tabela [30, 8, 10, 12, 27, 37, 26] jogos [30, 8, 10, 12, 27, 38, 26]
 - tabela da Wikipédia x jogos — Jagiellonia Białystok tabela [29, 3, 13, 13, 19, 45, 13] jogos [30, 3, 13, 14, 19, 45, 13]
 - 90minut: 240 de 240 jogos casados (data, hora e público); 67 datas do 90minut
+- 90minut: autores dos gols em 205 de 205 jogos com gols (484 de 484 gols)
 
 ### 1990/91
 
@@ -571,12 +575,14 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Ruch Chorzów tabela [30, 7, 11, 12, 25, 34, 25] jogos [30, 7, 11, 12, 25, 35, 25]
 - tabela da RSSSF x jogos — Zawisza Bydgoszcz tabela [30, 8, 8, 14, 27, 41, 23] jogos [30, 8, 7, 15, 27, 41, 23] (a tabela da Wikipédia fecha com os jogos)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 56 datas do 90minut
+- 90minut: sem os autores dos gols nesta temporada (o site não tem as fichas dos jogos)
 
 ### 1991/92
 
 - tabela da Wikipédia x jogos — Igloopol Dębica tabela [34, 2, 7, 25, 15, 76, 11] jogos [34, 2, 7, 25, 14, 76, 11]
 - tabela da RSSSF x jogos — Igloopol Dębica tabela [34, 2, 7, 25, 15, 76, 11] jogos [34, 2, 7, 25, 14, 76, 11]
 - 90minut: 306 de 306 jogos casados (data, hora e público); 72 datas do 90minut
+- 90minut: sem os autores dos gols nesta temporada (o site não tem as fichas dos jogos)
 
 ### 1992/93
 
@@ -594,6 +600,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Olimpia Poznań tabela [34, 7, 7, 20, 28, 56, 21] jogos [33, 7, 7, 19, 27, 49, 21] (a tabela da Wikipédia fecha com os jogos)
 - 304 jogos para 18 clubes (esperados 306)
 - 90minut: 304 de 304 jogos casados (data, hora e público); 54 datas do 90minut
+- 90minut: sem os autores dos gols nesta temporada (o site não tem as fichas dos jogos)
 
 ### 1993/94
 
@@ -609,6 +616,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — Warta Poznań tabela [34, 11, 8, 15, 30, 43, 30] jogos [34, 11, 8, 15, 32, 45, 30] (a tabela da Wikipédia fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Siarka Tarnobrzeg', 'Polonia Varsóvia'])
 - 90minut: 306 de 306 jogos casados (data, hora e público); 60 datas do 90minut
+- 90minut: sem os autores dos gols nesta temporada (o site não tem as fichas dos jogos)
 
 ### 1994/95
 
@@ -619,12 +627,17 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - Sokół Pniewy não está na temporada seguinte, mas não caiu: mudou-se para Tychy (Sokół Tychy, hoje GKS Tychy, que ficou com a vaga em 1995/96)
 - Olimpia Poznań não está na temporada seguinte, mas não caiu: fundiu-se com o Lechia Gdańsk (Olimpia/Lechia Gdańsk, que ficou com a vaga em 1995/96)
 - 90minut: 306 de 306 jogos casados (data, hora e público); 52 datas do 90minut
+- 90minut: autores dos gols em 270 de 271 jogos com gols (732 de 735 gols)
+- Widzew Łódź x Wisła Płock (1995-05-10, 3-0): sem autores dos gols — os autores do 90minut somam 2-0 e o placar é 3-0 ("Dariusz Podolski 21, Zbigniew Wyciszkiewicz 33")
 
 ### 1995/96
 
 - tabela da RSSSF x jogos — Zagłębie Lubin tabela [34, 11, 11, 12, 34, 35, 32] jogos [34, 11, 11, 12, 34, 35, 44] (a tabela da Wikipédia fecha com os jogos)
 - 90minut: "Lechia/Olimpia Gdańsk" casado com Olimpia-Lechia Gdańsk pelos jogos (34 placares iguais)
 - 90minut: 306 de 306 jogos casados (data, hora e público); 1 datas do 90minut
+- 90minut: autores dos gols em 270 de 272 jogos com gols (769 de 775 gols)
+- Olimpia-Lechia Gdańsk x GKS Katowice (1995-08-30, 0-3): sem autores dos gols — o 90minut não tem a ficha do jogo nem os autores (placar sem jogo, talvez W.O.)
+- Olimpia-Lechia Gdańsk x Lech Poznań (1995-10-01, 0-3): sem autores dos gols — o 90minut não tem a ficha do jogo nem os autores (placar sem jogo, talvez W.O.)
 
 ### 1996/97
 
@@ -640,16 +653,21 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - GKS Tychy x ŁKS Łódź (1997-06-25): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Śląsk Wrocław x Zagłębie Lubin (1997-06-25): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - 90minut: 306 de 306 jogos casados (data, hora e público); 5 datas do 90minut
+- 90minut: autores dos gols em 269 de 270 jogos com gols (728 de 764 gols)
+- Śląsk Wrocław x Legia Varsóvia (1997-06-08, 0-3): sem autores dos gols — o 90minut não tem a ficha do jogo nem os autores (placar sem jogo, talvez W.O.)
+- 90minut: 11 jogos decididos fora de campo, sem autores (o placar não é o de campo): GKS Tychy x Odra Wodzisław (1997-04-05, 0-3); Śląsk Wrocław x GKS Tychy (1997-05-03, 3-0); GKS Tychy x Widzew Łódź (1997-05-07, 0-3); GKS Katowice x GKS Tychy (1997-05-10, 3-0); Legia Varsóvia x GKS Tychy (1997-05-14, 3-0); GKS Tychy x Amica Wronki (1997-05-17, 0-3); GKS Tychy x Raków Częstochowa (1997-05-24, 0-3); Raków Częstochowa x Śląsk Wrocław (1997-06-18, 3-0); Zagłębie Lubin x GKS Tychy (1997-06-18, 3-0); GKS Tychy x ŁKS Łódź (1997-06-25, 0-3); Śląsk Wrocław x Zagłębie Lubin (1997-06-25, 0-3)
 
 ### 1997/98
 
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (32 placares iguais)
 - 90minut: "KSZO Ostrowiec Świętokrzyski" casado com KSZO Ostrowiec pelos jogos (32 placares iguais)
 - 90minut: 306 de 306 jogos casados (data, hora e público); 1 datas do 90minut
+- 90minut: autores dos gols em 282 de 282 jogos com gols (730 de 730 gols)
 
 ### 1998/99
 
 - 90minut: 240 de 240 jogos casados (data, hora e público); 1 datas do 90minut
+- 90minut: autores dos gols em 220 de 220 jogos com gols (608 de 608 gols)
 
 ### 1999/00
 
@@ -664,6 +682,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da RSSSF x jogos — ŁKS Łódź tabela [30, 7, 7, 16, 29, 42, 28] jogos [30, 7, 7, 16, 28, 42, 28]
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 225 de 225 jogos com gols (672 de 675 gols)
+- 90minut: 1 jogo decidido fora de campo, sem autores (o placar não é o de campo): Polonia Varsóvia x Wisła Płock (1999-11-06, 3-0)
 
 ### 2000/01
 
@@ -671,6 +691,9 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Ruch Radzionków tabela [30, 9, 4, 17, 29, 51, 31] jogos [30, 9, 4, 17, 27, 51, 31]
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 220 de 221 jogos com gols (612 de 615 gols)
+- Ruch Radzionków x Ruch Chorzów (2001-06-09, 0-3): sem autores dos gols — os autores do 90minut somam 2-3 e o placar é 0-3 ("Rafał Jarosz 17, Marian Janoszka 71 (k) - Jan Woś 60, Mariusz Śrutwa 89, 90"); nota do 90minut: "na boisku 2-3, zagrał nieuprawniony Marcin Klaczka"
+- artilheiro Tomasz Frankowski (Wisła Cracóvia): 18 gols pela RSSSF; os autores do 90minut dão 19 (fica o número da RSSSF; falta uma 3ª fonte)
 
 ### 2001/02
 
@@ -679,6 +702,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - 90minut: "KSZO Ostrowiec Świętokrzyski" casado com KSZO Ostrowiec pelos jogos (26 placares iguais)
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
 - 90minut: 224 de 224 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 199 de 199 jogos com gols (562 de 562 gols)
 
 ### 2002/03
 
@@ -692,6 +716,9 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - 90minut: "Szczakowianka Jaworzno" casado com Szczakowianka pelos jogos (26 placares iguais)
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 239 datas do 90minut
+- 90minut: autores dos gols em 216 de 217 jogos com gols (643 de 649 gols)
+- Legia Varsóvia x Wisła Płock (2003-05-11, 3-0): sem autores dos gols — os autores do 90minut somam 1-0 e o placar é 3-0 ("Tomasz Kiełbowicz 24"); nota do 90minut: "na boisku 1-0, pomiędzy 59. a 65. minutą na boisku było sześciu obcokrajowców w barwach gości"
+- 90minut: 1 jogo decidido fora de campo, sem autores (o placar não é o de campo): Ruch Chorzów x Pogoń Szczecin (2003-06-03, 3-0)
 
 ### 2003/04
 
@@ -704,13 +731,21 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Widzew Łódź tabela [26, 4, 7, 15, 25, 52, 19] jogos [26, 4, 7, 15, 25, 50, 19]
 - 90minut: "Świt Nowy Dwór Mazowiecki" casado com Świt Nowy Dwór pelos jogos (24 placares iguais)
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (23 placares iguais)
+- Widzew Łódź x Polonia Varsóvia (2004-04-10, 1-1): o 90minut dá o mando ao contrário (Polonia Warszawa 1-1 Widzew Łódź, no mesmo dia); os autores dos gols vêm dele, cada um com o seu clube; o mando fica o do ogol
 - 90minut: 180 de 182 jogos casados (data, hora e público); 1 datas do 90minut
+- Widzew Łódź x Polonia Varsóvia (2004-04-10): sem hora; a do ogol (18:00, convertida) não entra, porque na temporada ela bate com a do 90minut em 0 de 180 jogos (menos de 95%, PE-55)
+- Widzew Łódź x Dyskobolia (2004-06-11): sem hora; a do ogol (20:00, convertida) não entra, porque na temporada ela bate com a do 90minut em 0 de 180 jogos (menos de 95%, PE-55)
+- 90minut: autores dos gols em 165 de 165 jogos com gols (499 de 500 gols)
+- 90minut: 1 jogo decidido fora de campo, sem autores (o placar não é o de campo): Widzew Łódź x Dyskobolia (2004-06-11, 0-1)
 
 ### 2004/05
 
 - GKS Katowice x Odra Wodzisław (2005-05-25): fica 0-3 pela matriz da Wikipédia; o ogol dá 1-1, que fecha pior com as tabelas
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (26 placares iguais)
 - 90minut: 182 de 182 jogos casados (data, hora e público); 12 datas do 90minut
+- 90minut: autores dos gols em 168 de 170 jogos com gols (493 de 498 gols)
+- Lech Poznań x Pogoń Szczecin (2005-04-27, 1-1): sem autores dos gols — a linha do 90minut não separa mandante e visitante ("Damian Nawrocik 80"); nota do 90minut: "kontynuacja meczu; w pierwotnym terminie (1 kwietnia, 20:00) mecz przerwany przy stanie 0-1 w 39. minucie z powodu fałsz"
+- GKS Katowice x Odra Wodzisław (2005-05-25, 0-3): sem autores dos gols — os autores do 90minut somam 1-1 e o placar é 0-3 ("Krzysztof Markowski 23 (k) - Jan Woś 90"); nota do 90minut: "mecz przerwany w 90. minucie przy stanie 1-1 z powodu wtargnięcia kibiców na boisko"
 
 ### 2005/06
 
@@ -720,6 +755,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - rebaixados pela temporada seguinte ['Polonia Varsóvia']; marcados na tabela da Wikipédia ['Lech Poznań', 'Polonia Varsóvia']
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 4 datas do 90minut
+- 90minut: autores dos gols em 212 de 212 jogos com gols (557 de 557 gols)
 
 ### 2006/07
 
@@ -735,6 +771,8 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - placar diferente na matriz da Wikipédia — Wisła Płock x Górnik Zabrze: ogol 1-3; Wikipédia 0-1
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 207 de 207 jogos com gols (621 de 624 gols)
+- 90minut: 1 jogo decidido fora de campo, sem autores (o placar não é o de campo): Arka Gdynia x Widzew Łódź (2007-05-16, 3-0)
 
 ### 2007/08
 
@@ -752,17 +790,21 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - Dyskobolia não está na temporada seguinte, mas não caiu: fundiu-se com a Polonia Varsóvia, que ficou com a vaga em 2008/09
 - 90minut: "Dyskobolia Grodzisk Wielkopolski" casado com Dyskobolia pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 214 de 214 jogos com gols (577 de 577 gols)
 
 ### 2008/09
 
 - Górnik Zabrze x Piast Gliwice: o ogol tem o par duas vezes com o mesmo mandante; a matriz da Wikipédia dá Piast Gliwice 1-0 Górnik Zabrze no returno; fica o ogol (a troca não fecha melhor)
 - placar diferente na matriz da Wikipédia — Górnik Zabrze x Piast Gliwice: ogol 0-1, 1-0; Wikipédia 1-0
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 9 posições (ex.: ['Jagiellonia Białystok', 'Ruch Chorzów'])
+- Górnik Zabrze x Piast Gliwice (2009-04-03, 0-1): o 90minut dá o mando ao contrário (Piast Gliwice 1-0 Górnik Zabrze, no mesmo dia); os autores dos gols vêm dele, cada um com o seu clube; o mando fica o do ogol
 - 90minut: 239 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 214 de 214 jogos com gols (524 de 524 gols)
 
 ### 2009/10
 
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 216 de 216 jogos com gols (532 de 532 gols)
 
 ### 2010/11
 
@@ -770,18 +812,23 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Zagłębie Lubin tabela [30, 10, 9, 11, 31, 41, 39] jogos [30, 10, 9, 11, 31, 38, 39]
 - tabela da Wikipédia x jogos — Korona Kielce tabela [30, 10, 7, 13, 34, 49, 37] jogos [30, 10, 7, 13, 34, 48, 37]
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 215 de 215 jogos com gols (578 de 578 gols)
 
 ### 2011/12
 
 - Polonia Varsóvia x Lechia Gdańsk: o ogol tem o par duas vezes com o mesmo mandante; a matriz da Wikipédia dá Lechia Gdańsk 1-3 Polonia Varsóvia no returno; fica o ogol (a troca não fecha melhor)
 - placar diferente na matriz da Wikipédia — Polonia Varsóvia x Lechia Gdańsk: ogol 1-0, 3-1; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Polonia Varsóvia x Podbeskidzie: ogol 2-1; Wikipédia 2-2
+- Polonia Varsóvia x Lechia Gdańsk (2011-12-02, 3-1): o 90minut dá o mando ao contrário (Lechia Gdańsk 1-3 Polonia Warszawa, no mesmo dia); os autores dos gols vêm dele, cada um com o seu clube; o mando fica o do ogol
 - 90minut: 239 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 213 de 213 jogos com gols (527 de 527 gols)
 
 ### 2012/13
 
 - rebaixados pela temporada seguinte ['GKS Bełchatów', 'Polonia Varsóvia']; marcados na tabela da Wikipédia ['GKS Bełchatów']
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- Legia Varsóvia x Śląsk Wrocław (2013-06-02): hora 16:00 pelo football-data e pelo ogol, que concordam; o 90minut dá 16:15 (PE-57)
+- 90minut: autores dos gols em 223 de 223 jogos com gols (598 de 598 gols)
 
 ### 2013/14
 
@@ -790,24 +837,33 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- Jagiellonia Białystok x Lech Poznań (2013-10-31): hora 20:30 pelo football-data e pelo ogol, que concordam; o 90minut dá 20:45 (PE-57)
+- Jagiellonia Białystok x Śląsk Wrocław (2013-11-23): hora 18:00 pelo football-data e pelo ogol, que concordam; o 90minut dá 18:10 (PE-57)
+- Wisła Cracóvia x Pogoń Szczecin (2013-12-16): hora 18:00 pelo football-data e pelo ogol, que concordam; o 90minut dá 18:15 (PE-57)
+- 90minut: autores dos gols em 266 de 266 jogos com gols (780 de 786 gols)
+- 90minut: 2 jogos decididos fora de campo, sem autores (o placar não é o de campo): Legia Varsóvia x Jagiellonia Białystok (2014-03-02, 0-3); Zagłębie Lubin x Widzew Łódź (2014-05-31, 0-3)
+- artilheiro Marcin Robak (Pogoń Szczecin): 22 gols pela RSSSF; os autores do 90minut dão 21 (fica o número da RSSSF; falta uma 3ª fonte)
 
 ### 2014/15
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 276 de 276 jogos com gols (790 de 790 gols)
 
 ### 2015/16
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 269 de 269 jogos com gols (778 de 778 gols)
 
 ### 2016/17
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 2 posições (ex.: ['Jagiellonia Białystok', 'Lech Poznań'])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 2 posições (ex.: ['Arka Gdynia', 'Cracovia'])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 268 de 268 jogos com gols (812 de 812 gols)
 
 ### 2017/18
 
@@ -816,45 +872,62 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (saldo) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 1 posições (ex.: ['Sandecja Nowy Sącz'])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- Jagiellonia Białystok x Wisła Płock (2018-04-07): hora 18:00 pelo football-data e pelo ogol, que concordam; o 90minut dá 18:10 (PE-57)
+- Legia Varsóvia x Pogoń Szczecin (2018-04-07): hora 18:00 pelo football-data e pelo ogol, que concordam; o 90minut dá 18:15 (PE-57)
+- 90minut: autores dos gols em 267 de 267 jogos com gols (775 de 781 gols)
+- 90minut: 2 jogos decididos fora de campo, sem autores (o placar não é o de campo): Piast Gliwice x Górnik Zabrze (2018-03-03, 0-3); Lech Poznań x Legia Varsóvia (2018-05-20, 0-3)
 
 ### 2018/19
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 2 posições (ex.: ['Cracovia', 'Jagiellonia Białystok'])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 1 posições (ex.: ['Zagłębie Sosnowiec'])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 277 de 277 jogos com gols (823 de 823 gols)
 
 ### 2019/20
 
 - nenhum critério calculado reproduz a ordem oficial (Grupo do título); o mais próximo (confronto) difere em 0 posições (ex.: [])
 - nenhum critério calculado reproduz a ordem oficial (Grupo de rebaixamento); o mais próximo (confronto) difere em 5 posições (ex.: ['Górnik Zabrze', 'Raków Częstochowa'])
 - 90minut: 296 de 296 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 274 de 274 jogos com gols (767 de 767 gols)
 
 ### 2020/21
 
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 216 de 216 jogos com gols (589 de 589 gols)
 
 ### 2021/22
 
 - 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 287 de 287 jogos com gols (818 de 818 gols)
 
 ### 2022/23
 
 - Piast Gliwice x Lechia Gdańsk (2023-05-27): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 0-1, que fecha pior com as tabelas
 - 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
+- Widzew Łódź x Jagiellonia Białystok (2023-02-03): hora 20:30 pelo football-data e pelo ogol, que concordam; o 90minut dá 21:00 (PE-57)
+- 90minut: autores dos gols em 282 de 283 jogos com gols (755 de 758 gols)
+- Piast Gliwice x Lechia Gdańsk (2023-05-27, 3-0): sem autores dos gols — os autores do 90minut somam 1-0 e o placar é 3-0 ("Marco Terrazzino 30"); nota do 90minut: "mecz przerwany w 80. minucie przy stanie 0-1 z powodu użycia środków pirotechnicznych"
+- artilheiro Marc Gual (Jagiellonia Białystok): 16 gols pela RSSSF; os autores do 90minut dão 15 (fica o número da RSSSF; falta uma 3ª fonte)
 
 ### 2023/24
 
 - 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 281 de 281 jogos com gols (823 de 823 gols)
 
 ### 2024/25
 
 - 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
+- 90minut: autores dos gols em 288 de 288 jogos com gols (843 de 843 gols)
 
 ### 2025/26
 
 - Jagiellonia Białystok x Wisła Płock (2025-09-19): fica 1-2 pela matriz da Wikipédia (igual ao football-data); o ogol dá 1-0
 - Wisła Płock x Jagiellonia Białystok (2026-03-21): fica 0-1 pela matriz da Wikipédia (igual ao football-data); o ogol dá 2-1
 - 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
+- Arka Gdynia x Cracovia (2025-10-04): hora 20:15 pelo football-data e pelo ogol, que concordam; o 90minut dá 20:25 (PE-57)
+- Motor Lublin x Wisła Płock (2025-11-08): hora 17:30 pelo football-data e pelo ogol, que concordam; o 90minut dá 17:40 (PE-57)
+- 90minut: autores dos gols em 283 de 283 jogos com gols (837 de 837 gols)
 
 ## Identidade dos clubes
 
@@ -866,5 +939,6 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 - **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro placar.
 - **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.
-- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.
+- **Autores dos gols antes de 1988/89 e de 1990/91 a 1993/94:** o 90minut não tem as fichas desses jogos (de 1927 a 1962 ele não tem os autores, POL1-004) e nenhuma fonte em lote cobre a Polônia (sem ESPN).
+- **Cartões, estádio e árbitro:** nenhuma fonte em lote (o football-data não traz cartões da Polônia). A ficha de cada jogo no 90minut (mecz.php, desde 1988/89, menos 1990/91 a 1993/94) traz o árbitro e as escalações: fonte possível para depois (cerca de 9 mil fichas). Público só onde o 90minut tem.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.

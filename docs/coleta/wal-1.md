@@ -6,7 +6,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 
 **Total:** 8963 jogos (7327 com data, 6923 com rodada), 28192 gols (11603 com autor: 3248 da RSSSF e 8355 da ESPN), 44 clubes. Sem cartões.
 
-**Hora:** a hora local do País de Gales (PE-T1), em 5208 jogos: a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 935 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 21:00 em Brasília; quase todos de 1999/2000 a 2001/02) ficam sem hora. Nenhum jogo muda de dia com a conversão.
+**Hora:** a hora local do País de Gales (PE-T1), em 5443 jogos, pela ordem única das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas que concordam valem contra uma; sem isso, a da ESPN (desde 2010/11; UTC, no dia do jogo, com o mesmo par e o mesmo placar; 101 jogos com ela no lugar da do ogol e 235 sem a do ogol), depois a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 935 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 21:00 em Brasília; quase todos de 1999/2000 a 2001/02) ficam sem hora. Nenhum jogo muda de dia com a conversão.
 
 **Fontes:**
 - Wikipédia (en): a matriz de resultados de cada temporada (desde 2010/11, a da fase regular e as dos dois grupos do split; em 2019/20 só a da fase regular), base dos jogos; a tabela da temporada (ordem oficial, ajustes, notas; desde 2010/11 com os pontos acumulados, os 6 primeiros no grupo do título);
@@ -133,6 +133,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - tabela da Wikipédia x jogos — Rhyl tabela [32, 7, 2, 23, 40, 80, 23] jogos [32, 7, 2, 23, 41, 81, 23] (a tabela da RSSSF fecha com os jogos)
 - tabela da RSSSF x jogos — Aberystwyth Town tabela [32, 16, 9, 7, 59, 48, 57] jogos [32, 16, 9, 7, 59, 47, 57] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Conwy Borough tabela [32, 14, 7, 11, 55, 49, 49] jogos [32, 14, 7, 11, 54, 49, 49] (a tabela da Wikipédia fecha com os jogos)
+- 70 jogos de rodadas de vários dias na RSSSF ("Round 5 [Sep 18,19]", sem o dia de cada jogo; D-228): 70 sem data, com o intervalo na observação
 
 ### 1999/00
 
@@ -149,6 +150,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - tabela da RSSSF x jogos — Rhayader Town tabela [34, 9, 7, 18, 34, 47, 36] jogos [34, 9, 7, 18, 34, 47, 34]
 - tabela da RSSSF x jogos — Conwy Borough tabela [34, 6, 4, 24, 33, 97, 20] jogos [34, 6, 5, 23, 33, 97, 20]
 - Inter Cardiff não está na temporada seguinte, mas não caiu: 16º, fora da zona de rebaixamento, fundiu-se em 2000 com o time da UWIC no UWIC Inter Cardiff, que jogou 2000/01 (Wikipédia, Inter Cardiff F.C.: "In 2000, Inter Cardiff merged with ... UWIC to form UWIC Inter Cardiff F.C."): fusão, não queda em campo (D-18)
+- 9 jogos de rodadas de vários dias na RSSSF ("Round 5 [Sep 18,19]", sem o dia de cada jogo; D-228): 9 com o dia do ogol (0 fora do intervalo, com o aviso na observação)
 
 ### 2000/01
 
@@ -237,6 +239,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - RSSSF: 72 de 192 jogos com par nela
 - placar diferente — Airbus UK Broughton x Aberystwyth Town (2010-08-28): matriz da Wikipédia 3-1, ogol 3-0 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente — Bala Town x Haverfordwest County (2011-04-30): matriz da Wikipédia 2-0, ogol 1-0 (fica a matriz, que fecha melhor com as tabelas)
+- 14 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Llanelli Town x Newtown (2010-09-19): 14:30 pela ESPN, 14:00 no ogol; Airbus UK Broughton x Neath (2010-10-17): 14:00 pela ESPN, 14:30 no ogol; Airbus UK Broughton x Newtown (2010-10-20): 19:30 pela ESPN, 14:00 no ogol; Bangor City x Port Talbot Town (2010-12-04): 15:00 pela ESPN, 14:30 no ogol; Bangor City x Prestatyn Town (2010-12-29): 19:30 pela ESPN, 14:30 no ogol; e mais 9
 
 ### 2011/12
 
@@ -246,6 +249,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - tabela (Grupo do título) da Wikipédia x jogos — Llanelli Town tabela [32, 18, 5, 9, 63, 36, 59] jogos [32, 18, 5, 9, 63, 37, 59] (a tabela da RSSSF fecha com os jogos)
 - tabela (Grupo de rebaixamento) da Wikipédia x jogos — Aberystwyth Town tabela [32, 8, 10, 14, 44, 50, 33] jogos [32, 8, 10, 14, 45, 50, 33] (a tabela da RSSSF fecha com os jogos)
 - Neath não está na temporada seguinte, mas não caiu: 3º, rebaixado por não obter a licença da federação (RSSSF, wal2012.html: "Neath demoted for failing to obtain a FAW license"): exclusão pela licença, não queda em campo (D-18)
+- 15 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): The New Saints x Bala Town (2011-08-12): 19:45 pela ESPN, 19:30 no ogol; Bangor City x Llanelli Town (2011-08-13): 15:45 pela ESPN, 14:30 no ogol; Neath x Airbus UK Broughton (2011-09-04): 15:00 pela ESPN, 14:30 no ogol; Airbus UK Broughton x Aberystwyth Town (2011-09-16): 19:45 pela ESPN, 19:30 no ogol; Afan Lido x Bala Town (2011-10-08): 14:45 pela ESPN, 15:45 no ogol; e mais 10
 
 ### 2012/13
 
@@ -256,18 +260,21 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - Bala Town x Connah's Quay Nomads (2013-04-27): fica 1-0 (RSSSF e ogol), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-5
 - Connah's Quay Nomads x Bala Town (2013-03-15): fica 0-5 (RSSSF e ogol), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 1-0
 - tabela (Grupo de rebaixamento) da Wikipédia x jogos — Aberystwyth Town tabela [32, 9, 10, 13, 37, 58, 37] jogos [32, 9, 10, 13, 40, 59, 37] (a tabela da RSSSF fecha com os jogos)
+- 5 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Newtown x Carmarthen Town (2012-10-20): 15:45 pela ESPN, 19:30 no ogol; Llanelli Town x Connah's Quay Nomads (2012-11-11): 14:30 pela ESPN, 19:30 no ogol; Carmarthen Town x Prestatyn Town (2012-11-17): 15:45 pela ESPN, 14:30 no ogol; The New Saints x Connah's Quay Nomads (2012-12-21): 19:45 pela ESPN, 14:30 no ogol; Port Talbot Town x The New Saints (2013-03-24): 15:30 pela ESPN, 14:30 no ogol
 
 ### 2013/14
 
 - 3 jogos do ogol dos play-offs de vaga europeia (fases F, SF), fora do escopo
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
+- 22 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Carmarthen Town x Prestatyn Town (2014-01-04): 14:45 pela ESPN, 14:30 no ogol; Carmarthen Town x Aberystwyth Town (2014-01-25): 14:00 pela ESPN, 19:30 no ogol; Bangor City x Newtown (2014-03-04): 19:45 pela ESPN, 19:30 no ogol; Rhyl x Bangor City (2014-03-15): 17:30 pela ESPN, 14:30 no ogol; Aberystwyth Town x Afan Lido (2014-03-28): 19:30 pela ESPN, 20:30 no ogol; e mais 17
 
 ### 2014/15
 
 - 3 jogos do ogol dos play-offs de vaga europeia (fases F, SF), fora do escopo
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
+- 12 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Bangor City x Connah's Quay Nomads (2014-10-24): 19:30 pela ESPN, 19:45 no ogol; Bangor City x The New Saints (2014-11-07): 19:45 pela ESPN, 19:30 no ogol; Prestatyn Town x Bangor City (2014-12-21): 13:00 pela ESPN, 14:30 no ogol; Bangor City x Bala Town (2015-01-02): 19:45 pela ESPN, 19:30 no ogol; Bala Town x Airbus UK Broughton (2015-03-22): 13:00 pela ESPN, 19:45 no ogol; e mais 7
 
 ### 2015/16
 
@@ -276,6 +283,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - RSSSF: 192 de 192 jogos com par nela
 - placar diferente — Port Talbot Town x Carmarthen Town (2016-02-12): matriz da Wikipédia 0-2, ogol 0-3 (fica a matriz, que fecha melhor com as tabelas)
 - Port Talbot Town não está na temporada seguinte, mas não caiu: 10º, rebaixado por não obter a licença para 2016/17 (RSSSF, wal2016.html: "Port Talbot Town are relegated after failing to obtain a license for 2016/17; because of this, Rhyl remain at the top level"): exclusão pela licença, não queda em campo (D-18)
+- 9 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Llandudno x Aberystwyth Town (2015-08-22): 17:15 pela ESPN, 14:30 no ogol; Llandudno x Newtown (2015-09-04): 19:30 pela ESPN, 19:45 no ogol; Port Talbot Town x Aberystwyth Town (2015-09-04): 19:30 pela ESPN, 19:45 no ogol; Airbus UK Broughton x Haverfordwest County (2015-09-26): 14:30 pela ESPN, 15:00 no ogol; Carmarthen Town x Newtown (2015-09-26): 14:30 pela ESPN, 15:00 no ogol; e mais 4
 
 ### 2016/17
 
@@ -283,6 +291,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - 3 jogos do ogol dos play-offs de vaga europeia (fases F, SF), fora do escopo
 - ogol: 190 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
+- 6 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Bangor City x Bala Town (2016-08-27): 17:15 pela ESPN, 19:45 no ogol; Cefn Druids x Bala Town (2016-10-21): 20:00 pela ESPN, 19:45 no ogol; Cardiff Met x Rhyl (2016-10-30): 15:00 pela ESPN, 16:00 no ogol; The New Saints x Connah's Quay Nomads (2016-10-30): 15:00 pela ESPN, 16:00 no ogol; Aberystwyth Town x Bangor City (2016-12-20): 20:00 pela ESPN, 19:45 no ogol; e mais 1
 
 ### 2017/18
 
@@ -290,11 +299,13 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
 - Bangor City não está na temporada seguinte, mas não caiu: 2º, não recebeu a licença para 2018/19 (RSSSF, wal2018.html: "Bangor City were denied a first level license for 2018/19"): exclusão pela licença, não queda em campo (D-18)
+- 7 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Cefn Druids x Aberystwyth Town (2017-08-25): 19:45 pela ESPN, 20:00 no ogol; Newtown x Barry Town United (2017-11-18): 14:00 pela ESPN, 14:30 no ogol; Connah's Quay Nomads x Aberystwyth Town (2017-12-08): 19:45 pela ESPN, 20:00 no ogol; Connah's Quay Nomads x The New Saints (2018-02-24): 14:00 pela ESPN, 19:45 no ogol; Carmarthen Town x Aberystwyth Town (2018-02-25): 17:15 pela ESPN, 20:00 no ogol; e mais 2
 
 ### 2018/19
 
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
+- 1 jogo com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Newtown x Llanelli Town (2018-11-10): 15:30 pela ESPN, 14:30 no ogol
 
 ### 2019/20
 
@@ -308,6 +319,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - ogol: 153 de 153 jogos com par nele
 - suspensa pela covid-19 depois de 4 rodadas do split (a última em 07/03/2020) e abandonada em 19/05/2020; a classificação final foi pela média de pontos por jogo, com o Connah's Quay Nomads campeão (2,15 contra 2,00 do The New Saints) e o Carmarthen Town e o Airbus UK Broughton rebaixados (RSSSF, wal2020.html: "final ranking based on points/match average; Connah's Quay Nomads declared champions")
 - campeão declarado: o Connah's Quay Nomads, 1º pela média de pontos por jogo (RSSSF, wal2020.html: "Connah's Quay Nomads declared champions")
+- 3 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Caernarfon Town x Newtown (2019-09-27): 20:00 pela ESPN, 19:45 no ogol; Connah's Quay Nomads x Caernarfon Town (2019-10-15): 19:45 pela ESPN, 20:00 no ogol; Penybont x Cefn Druids (2019-10-27): 14:30 pela ESPN, 15:30 no ogol
 
 ### 2020/21
 
@@ -326,12 +338,14 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - 3 jogos do ogol dos play-offs de vaga europeia (fases 1PE, 2PE), fora do escopo
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
+- 3 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Haverfordwest County x Connah's Quay Nomads (2023-01-31): 20:15 pela ESPN, 19:45 no ogol; Aberystwyth Town x Pontypridd United (2023-02-18): 12:45 pela ESPN, 14:30 no ogol; Aberystwyth Town x Airbus UK Broughton (2023-04-08): 15:00 pela ESPN, 14:30 no ogol
 
 ### 2023/24
 
 - 3 jogos do ogol dos play-offs de vaga europeia (fases 1PE, 2PE), fora do escopo
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
+- 3 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Barry Town United x Connah's Quay Nomads (2023-09-09): 14:45 pela ESPN, 14:30 no ogol; Colwyn Bay x Cardiff Met (2023-09-30): 14:30 pela ESPN, 14:45 no ogol; Colwyn Bay x Pontypridd United (2024-04-06): 14:30 pela ESPN, 15:30 no ogol
 
 ### 2024/25
 
@@ -339,6 +353,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - ogol: 192 de 192 jogos com par nele
 - RSSSF: 192 de 192 jogos com par nela
 - Penybont x Haverfordwest County (2024-12-03): fica 1-0 (RSSSF e ogol), que fecha melhor com as tabelas; a matriz da Wikipédia dá 1-1
+- 1 jogo com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Bala Town x Penybont (2025-04-19): 12:45 pela ESPN, 13:00 no ogol
 
 ### 2025/26
 

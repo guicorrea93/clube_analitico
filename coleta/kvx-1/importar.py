@@ -31,6 +31,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 import clubes_kvx as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_kvx  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -681,6 +682,30 @@ def rodadas_rsssf(t: str, trecho: tuple | None = None) -> list[dict]:
         if (t, r["rodada"]) in DATA_RS_ERRADA:
             r["data"] = None
     return res
+
+
+N_D228: Counter = Counter()   # D-228, a conta das 33 temporadas (vai para o relatório)
+
+
+def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """D-228 (regra comum do Guilherme, 25/12/2026; intervalos.py): o jogo sob intervalo de datas nas rodadas da RSSSF
+    ("Round 4 [Sep 13,14]", "[Oct 30,31]", "Round 12 [Oct 22-24]") fica sem data, com "data entre 13 e 14/09 (a página dá
+    só o intervalo)". O leitor da RSSSF (rsssf_kvx._data) já deixava esses jogos sem data; faltava a observação. Aqui
+    nenhuma outra fonte dá o dia: o ogol só começa em 2016/17, e a página da RSSSF de 2016/17 em diante não tem intervalo."""
+    arq = DADOS / "rsssf" / f"{rsssf_nome(t)}.html"
+    if not arq.exists():
+        return
+    bls = intervalos.blocos("\n".join(rsssf_kvx.trecho(texto_rsssf(arq))), ano_inicio(t))
+    if not bls:
+        return
+    cs = {c for j in jogos for c in (j["m"], j["v"])}
+    n, sem_par = intervalos.aplicar(jogos, bls, lambda nome: nome_rs_curto(nome, cs, t), "ogol")
+    N_D228.update(n)
+    if n["sob intervalo"]:
+        ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 4 [Sep 13,14]\", \"[Oct 30,31]\"): "
+                     f"ficam sem data, com \"data entre ...\" (D-228)")
+    for x in sem_par:
+        ocorr.append(f"D-228: jogo da RSSSF sob intervalo sem par no pacote — {x}")
 
 
 def nome_rs_curto(nome: str, cs: set, t: str) -> set:
@@ -2831,9 +2856,12 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        d228(t, jogos, ocorr[t])
+
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
-            jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))
+            jogos.sort(key=lambda j: (j.get("_data_ord") or j["data"] or "9999", j["rodada"] or 0,
+                                      ORDEM_FASES.get(j["fase"], 50), j["m"]))
         else:
             jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99, j["data"] or "",
                                       j["m"], j["v"]))
@@ -3045,6 +3073,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols, {len(tab['clubes'])} clubes. "
         f"Gols com autor: {len(tab['gols'])}, os das rodadas da RSSSF de 2003/04 a 2006/07 (só nos jogos em que os autores "
         "batem com o placar). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.", "",
+        f"**Intervalo de datas (D-228, 25/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas nas rodadas "
+        "da RSSSF (\"Round 4 [Sep 13,14]\", \"[Oct 30,31]\"), de 2002/03 a 2005/06 e em 2011/12 e 2012/13: ficam sem data, "
+        "com \"data entre ... (a página dá só o intervalo)\" na observação; nenhuma outra fonte dá o dia deles"
+        f" ({N_D228['data exata de outra fonte']} com a data de outra fonte).", "",
         "**Fontes:**",
         "- ogol (zerozero: \"liga-kosovo\"): base dos jogos desde 2016/17, com data, hora (convertida do horário de "
         "Brasília para a hora local) e rodada (as edições de antes vêm "

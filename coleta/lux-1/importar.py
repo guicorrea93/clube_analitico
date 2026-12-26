@@ -920,6 +920,10 @@ def etapa_rs(secao: str, etapas: list[dict]) -> dict | None:
     return None
 
 
+# D-228: as contas da regra do intervalo de datas, para o relatório
+N_D228: Counter = Counter()
+
+
 def externos_rsssf(t: str, etapas: list[dict], cs: set, ocorr: list[str]) -> list[dict]:
     """Os jogos das rodadas da página de temporada da RSSSF (a liga, por fase)."""
     pg = pagina_rsssf(t)
@@ -1074,6 +1078,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
                 j = _jogo(x["m"], x["v"], x["gm"], x["gv"], e["fase"], e["grupo"], fonte=fonte, nm=x["nm"], nv=x["nv"],
                           obs=f"jogo que a matriz da Wikipédia não tem: placar d{_art(fonte)} {fonte}")
                 j["data"], j["rodada"] = x.get("data"), x.get("rodada")
+                if fonte == "RSSSF" and x.get("intervalo"):
+                    j["_iv"] = x["intervalo"]   # (D-228)
                 j["hora"] = x.get("hora") if fonte == "ogol" else None
                 j["fonte_id"] = f"ogol:{x['id']}" if x.get("id") else None
                 if x.get("wo") or (x.get("nota") and re.search(r"(?i)award", x["nota"])):
@@ -1089,6 +1095,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
             sobras += sem_x
         for j, x, tipo in pares:
             j.setdefault("ext", {})[fonte] = (x["gm"], x["gv"], tipo)
+            if fonte == "RSSSF" and x.get("intervalo"):
+                j["_iv"] = x["intervalo"]   # (D-228: a RSSSF dá só o intervalo de datas da rodada)
             if com_data:
                 if x.get("data") and (not j["data"] or fonte == "ogol"):
                     if j["data"] and j["data"] != x["data"]:
@@ -1965,6 +1973,18 @@ def main() -> None:
             obs = j["obs"]
             if j.get("data_outra"):
                 obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá a data {j['data_outra']}") if x_)
+            iv = j.get("_iv")
+            if iv:   # D-228 (Guilherme, 25/12/2026): a RSSSF dá só o intervalo de datas ("Round 5 [Oct 2,3]")
+                N_D228["sob intervalo"] += 1
+                if not j["data"]:
+                    obs = "; ".join(x_ for x_ in (obs, rsssf_lux.texto_intervalo(iv)) if x_)
+                    N_D228["sem data"] += 1
+                else:
+                    N_D228["data exata de outra fonte"] += 1
+                    if not iv[0] <= j["data"] <= iv[1]:
+                        N_D228["fora do intervalo"] += 1
+                        obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá só o intervalo (entre {rsssf_lux.dias_intervalo(iv)}); "
+                                                           "a data de outra fonte, que fica, cai fora dele") if x_)
             tab["partidas"].append({
                 "id": pid, "temporada": t, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                 "hora": j["hora"], "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
@@ -2169,6 +2189,12 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "- **Datas de 1916/17 a 1995/96:** nenhuma fonte tem a data jogo a jogo; esses jogos ficam só com o placar das "
         "matrizes. De 1910/11 a 1915/16 as datas vêm das rodadas das páginas da RSSSF (lux1911.html a lux1916.html), onde "
         "o par e o placar casam; em 1996/97 e 1997/98 a RSSSF dá os dias da rodada, e só parte dos jogos tem a data.",
+        f"- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** {N_D228['sob intervalo']} jogos de 1996/97 a 2000/01 com "
+        "só os dias da rodada na RSSSF (\"Round 5 [Oct 2,3]\", \"Round 5 [Sep 18-20]\", \"Round 1 [Apr 30, May 1]\"): "
+        f"{N_D228['sem data']} sem data, com \"data entre ... (a página dá só o intervalo)\" na observação (do 1º ao último "
+        f"dia do colchete), e {N_D228['data exata de outra fonte']} com a data exata de outra fonte "
+        f"({N_D228['fora do intervalo']} fora do intervalo); o ogol só tem a liga desde 2006/07. Os outros intervalos das "
+        "páginas (lux05, lux07, lux2012, lux2018, lux2023) são da copa.",
         "- **Rodadas antes de 1996/97:** não há (a matriz não tem rodada), salvo as dos primeiros anos.",
         "- **Autores dos gols:** só onde as rodadas da RSSSF os dão (2004/05 a 2009/10); as fichas do ogol não foram "
         "baixadas. Artilheiros: só desde 1987/88 (luxtops.html).",

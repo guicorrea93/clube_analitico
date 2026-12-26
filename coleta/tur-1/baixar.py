@@ -9,8 +9,10 @@ Fontes (cada uma numa pasta de data/coleta/tur-1/):
   rsssf  RSSSF: tabelas finais (turkhist.html), lista de campeões (turkchamp.html) e de artilheiros (turktops.html).
   wiki   Wikipédia em inglês: artigo de cada temporada (tabela final, punições), lista de campeões.
   espn   ESPN (liga tur.1): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+  tm_horas  transfermarkt, calendário (2001/02 a 2005/06): hora de cada jogo, para conferir a do
+            ogol (PE-55). Páginas em data/cache/tm-tur-1/cal/.
 
-Uso: python coleta/tur-1/baixar.py ogol esd fd rsssf wiki espn
+Uso: python coleta/tur-1/baixar.py ogol esd fd rsssf wiki espn tm_horas
 """
 from __future__ import annotations
 
@@ -159,6 +161,50 @@ def antigo() -> None:
         if txt:
             arq.write_text(txt, encoding="utf-8")
         print(f"wiki {t}: {len(txt or '')}", flush=True)
+
+
+# PE-55 (25/12/2026): temporadas em que faltam a hora da ESPN e a do football-data e o ogol tem a hora; o calendário
+# do transfermarkt confere a do ogol
+TM_HORAS = ("TR1", (2001, 2002, 2003, 2004, 2005))
+
+
+def calendario_horas(texto: str) -> list[dict]:
+    """Jogos do calendário do transfermarkt (gesamtspielplan) com a hora: a hora vem na linha do 1º jogo de cada horário
+    ("3:30 PM", na página em inglês, no horário da Europa Central) e fica em branco nos jogos seguintes do mesmo horário;
+    numa data nova sem hora, o jogo fica sem hora. O 12:00 AM (00:00) é a hora desconhecida."""
+    import html
+    import re
+    res, data, hora = [], None, None
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", texto, re.S):
+        d = re.search(r'class="hide-for-small">[^<]*<a href="[^"]*datum/(\d{4}-\d{2}-\d{2})', tr)
+        if d:
+            data, hora = d.group(1), None
+        h = re.search(r"(\d{1,2}):(\d{2})\s*(AM|PM)", tr)
+        if h:
+            hora = f"{int(h.group(1)) % 12 + (12 if h.group(3) == 'PM' else 0):02d}:{h.group(2)}"
+        m = (re.search(r'class="ergebnis-link" id="(\d+)"[^>]*>\s*(\d+):(\d+)\s*<', tr)
+             or re.search(r'<a [^>]*href="[^"]*/spielbericht/(\d+)"[^>]*>\s*(\d+):(\d+)\s*<', tr))
+        if not m:
+            continue
+        times = re.findall(r'<a title="([^"]+)" href="[^"]*/spielplan/verein/', tr)
+        res.append({"id": m.group(1), "data": data, "hora": hora, "m": html.unescape(times[0]) if times else "",
+                    "v": html.unescape(times[-1]) if len(times) > 1 else "", "gm": int(m.group(2)), "gv": int(m.group(3))})
+    return res
+
+
+def tm_horas() -> None:
+    """Calendário do transfermarkt com a hora de cada jogo, para conferir a hora do ogol onde ela falta (PE-55,
+    25/12/2026). As páginas ficam em data/cache/tm-tur-1/cal/<ano>.html; os jogos (código, data, hora como na página, no
+    horário da Europa Central, clubes e placar), em data/coleta/tur-1/transfermarkt/horas_<ano>.json."""
+    comp, anos = TM_HORAS
+    for a in anos:
+        d = pegar(f"https://www.transfermarkt.com/x/gesamtspielplan/wettbewerb/{comp}?saison_id={a}",
+                  CACHE / "tm-tur-1" / "cal" / f"{a}.html", espera=3.0)
+        jogos = calendario_horas((d or b"").decode("utf-8", "replace"))
+        destino = DADOS / "transfermarkt" / f"horas_{a}.json"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text("[\n" + ",\n".join(json.dumps(j, ensure_ascii=False) for j in jogos) + "\n]\n", encoding="utf-8")
+        print(f"transfermarkt {a}: {len(jogos)} jogos, {sum(1 for j in jogos if j['hora'])} com hora", flush=True)
 
 
 if __name__ == "__main__":

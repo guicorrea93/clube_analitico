@@ -14,6 +14,8 @@ leitura para na primeira seção que não é da 1ª divisão.
 Uso como biblioteca:
   texto(arq) -> texto sem HTML
   jogos(texto, ano) -> [{"rodada", "data" (AAAA-MM-DD ou None), "m", "v", "gm", "gv", "resto"}]
+  jogos(texto, ano, dois_dias=True) -> idem, com "intervalo" ((1º dia, último dia) ou None) e "bloco" (D-228)
+  intervalo_de(texto, ano) -> (1º dia, último dia) do intervalo "[Nov 20,21]", "[Jul 31, Aug 1]"... ou None
   tabelas(texto) -> [[linha da tabela, ...], ...] (uma lista por "Final Table")
 """
 from __future__ import annotations
@@ -63,12 +65,54 @@ def data_valida(a: int, m: int, d: int) -> str | None:
         return None
 
 
+# intervalo de datas entre colchetes (D-228): "[Nov 20,21]", "[Mar 11-12]", "[Mar 25,26,28]", "[Jul 31, Aug 1]",
+# "[Nov 29-Dec 1]", "[Aug 30,31, Sep 1]"
+INTERVALO = re.compile(r"\[([A-Za-z]+)\.?\s*(\d{1,2})((?:\s*(?:[-,]|and)\s*(?:[A-Za-z]+\.?\s*)?\d{1,2})+)\s*\]")
+
+
+def intervalo_de(s: str, ano: int) -> tuple[str, str] | None:
+    """(1º dia, último dia) do primeiro intervalo entre colchetes em `s` (D-228). O ano é o da temporada (`ano`) de julho
+    em diante e o seguinte antes de julho, como nas datas simples. None se não houver intervalo, se uma palavra não for mês
+    ou se um dia não existir."""
+    m = INTERVALO.search(s)
+    if not m or not mes_de(m.group(1)):
+        return None
+    m1 = m2 = mes_de(m.group(1))
+    dias = re.findall(r"(?:([A-Za-z]+)\.?\s*)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra and palavra.lower() != "and":
+            if not mes_de(palavra):
+                return None
+            m2 = mes_de(palavra)
+    d1 = data_valida(ano + (1 if m1 < 7 else 0), m1, int(m.group(2)))
+    d2 = data_valida(ano + (1 if m2 < 7 else 0), m2, int(dias[-1][1]))
+    return (d1, d2) if d1 and d2 and d1 < d2 else None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"20 e 21/11"; se atravessa o mês, "30/11 e 01/12"."""
+    d1, d2 = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if (d1.year, d1.month) == (d2.year, d2.month):
+        return f"{d1.day} e {d2.day}/{d2.month:02d}"
+    return f"{d1.day:02d}/{d1.month:02d} e {d2.day:02d}/{d2.month:02d}"
+
+
+def texto_intervalo(iv: tuple[str, str]) -> str:
+    """Observação do jogo sem data (D-228): "data entre 20 e 21/11 (a página dá só o intervalo)"; se atravessa o mês,
+    "data entre 30/11 e 01/12 (a página dá só o intervalo)"."""
+    return f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 def jogos(t: str, ano: int, dois_dias: bool = False) -> list[dict]:
-    """Com `dois_dias` (só o cze-1, RC5-129), o cabeçalho de dois dias ("[Nov 20,21]", "[Feb 19, 20]", "[Mar 11-12]") é
-    lido: os jogos dele ficam sem data e com o "intervalo" (1º dia, 2º dia). Sem ele (o padrão, que os outros importadores
-    usam), o cabeçalho é ignorado como antes e a data do bloco anterior continua valendo."""
+    """Com `dois_dias` (RC5-129; D-228), o cabeçalho de intervalo de datas é lido, em qualquer das formas de
+    `intervalo_de`, solto ("[Nov 20,21]") ou na linha da rodada ("Round 3 [Oct 2-4]"): os jogos dele ficam sem data e com o
+    "intervalo" (1º dia, último dia); cada jogo leva também o "bloco" (o número do cabeçalho, para juntar os jogos do mesmo
+    intervalo). O intervalo solto tem de começar na margem (a linha de autores dos gols vem recuada: "[Jun 19, 42]" é o Jun
+    que marcou). Sem `dois_dias` (o padrão, que os importadores de aut, cro, cyp, hun, sui, swe e tch usam), o cabeçalho é
+    ignorado como antes e a data do bloco anterior continua valendo."""
     res, rodada, data = [], None, None
     intervalo = None
+    bloco = 0
     em_rodadas = False
     for l in t.split("\n"):
         s = l.strip()
@@ -77,16 +121,18 @@ def jogos(t: str, ano: int, dois_dias: bool = False) -> list[dict]:
         m = re.match(r"(?i)^round\s+(\d+)\b", s)
         if m:
             rodada, data, em_rodadas, intervalo = int(m.group(1)), None, True, None
+            bloco += 1
+            if dois_dias:
+                intervalo = intervalo_de(s[m.end():], ano)
             continue
         if em_rodadas and FIM_LIGA.match(s):
             break
-        m = re.match(r"^\[([A-Za-z]+)\.?\s+(\d{1,2})\s*[,-]\s*(\d{1,2})\]$", s) if dois_dias else None
-        if m and em_rodadas and mes_de(m.group(1)):
-            mes = mes_de(m.group(1))
-            a_ = ano + (1 if mes < 7 else 0)
-            d1, d2 = data_valida(a_, mes, int(m.group(2))), data_valida(a_, mes, int(m.group(3)))
-            data, intervalo = None, ((d1, d2) if d1 and d2 else None)
-            continue
+        if dois_dias and em_rodadas and not l[:1].isspace() and INTERVALO.fullmatch(s):
+            iv = intervalo_de(s, ano)
+            if iv:
+                data, intervalo = None, iv
+                bloco += 1
+                continue
         # "[Sep 26]", "[Sept. 26]", "[September 26]"; a palavra tem de ser o nome do mês (RC5-041: "[Janda 82]" é o autor
         # de um gol, não "Jan 82") e a data tem de existir
         m = re.match(r"^\[([A-Za-z]+)\.?\s+(\d{1,2})\]$", s)
@@ -94,6 +140,7 @@ def jogos(t: str, ano: int, dois_dias: bool = False) -> list[dict]:
             mes = mes_de(m.group(1))
             data = data_valida(ano + (1 if mes < 7 else 0), mes, int(m.group(2)))
             intervalo = None
+            bloco += 1
             continue
         if not em_rodadas or rodada is None:
             continue
@@ -105,14 +152,14 @@ def jogos(t: str, ano: int, dois_dias: bool = False) -> list[dict]:
             res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(4).strip(),
                         "gm": int(m.group(2)), "gv": int(m.group(3)), "resto": (m.group(5) or "").strip()})
             if dois_dias:
-                res[-1]["intervalo"] = intervalo
+                res[-1]["intervalo"], res[-1]["bloco"] = intervalo, bloco
             continue
         m = JOGO2.match(l)
         if m and not re.match(r"^\s*\d+\.", l):
             res.append({"rodada": rodada, "data": data, "m": m.group(1).strip(), "v": m.group(2).strip(),
                         "gm": int(m.group(3)), "gv": int(m.group(4)), "resto": (m.group(5) or "").strip()})
             if dois_dias:
-                res[-1]["intervalo"] = intervalo
+                res[-1]["intervalo"], res[-1]["bloco"] = intervalo, bloco
     return res
 
 

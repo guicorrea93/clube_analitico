@@ -16,7 +16,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 **Fontes:**
 
 - RSSSF (Andreas Werner e outros): página de cada temporada, com rodada, data e placar de cada jogo e a tabela final; lista de campeões e de artilheiros;
-- Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949.
+- Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949;
+- ogol ("Liga da Rep. Democrática Alemã"): jogos só de 1984/85 a 1990/91, com rodada e placar e sem data; servem só para os nomes dos clubes no ogol (`nomes_fonte` do `clubes.csv`, de onde saem os escudos; CL4-036) e conferem os jogos da RSSSF. Antes de 1984/85 o ogol só traz o campeão de cada edição.
 
 **Regras da importação:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), marcado `awd`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da tabela da RSSSF (sem ela, a da Wikipédia).
 
@@ -150,12 +151,13 @@ Registradas em `coleta/gdr-1/importar.py`; cada uma também aparece no relatóri
 - Punições de pontos (1961/62 Erzgebirge Aue, 1967/68 Vorwärts Frankfurt/Oder, 1973/74 Stahl Riesa): só quando a RSSSF e a Wikipédia concordam, ou com a fonte em PUNICOES (GDR1-002); o motivo de cada uma não está nas fontes.
 - Datas: 1949/50 sem datas (a RSSSF não dá) e a rodada 16 de 1971/72 sem a linha de data; as outras rodadas pela linha de data da RSSSF, nunca com a data da rodada anterior (GDR1-001).
 - Jogos extras fora da tabela (GDR1-003): desempates de 1949/50 (12º lugar), 1950/51 e 1952/53 (título) e o play-off do rebaixamento de 1983/84 (sem data na RSSSF).
-- Escudos: o ogol não tem a DDR-Oberliga num endereço achável; os escudos dos clubes da RDA ficam para o agente 1 (páginas da Wikipédia; CL4-036).
+- Escudos (CL4-036): o ogol tem a liga ("Liga da Rep. Democrática Alemã", /competicao/liga-da-rep-democratica-alema/1662), mas só com os jogos de 1984/85 a 1990/91, sem data. Os nomes do ogol de 20 dos 52 clubes estão em nomes_fonte e os calendários em data/cache/ogol-gdr-1/. Os 32 clubes que só jogaram antes de 1984/85 precisam de outra fonte de escudo (páginas da Wikipédia no baixar_escudos.py do agente 1).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo Dresden, como a RSSSF); as 19 tabelas que diferem dos jogos.
 - Decisões de 04/12/2026: mudança de cidade imposta pelo regime = o mesmo clube (D-29 a e c: Empor Lauter/Hansa Rostock, Vorwärts Leipzig/Berlim/Frankfurt); SG Planitz e Planitzer SC no FSV Zwickau (D-64 e); Waggonbau/Motor Dessau no Dessau 05, e o SG Friedrichstadt à parte do Dresdner SC (D-64 f); o SC Lokomotive Leipzig (1954-1963) no VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a alemã liga ao Chemie).
+- D-228 (intervalo de datas): nenhum caso. Todas as linhas de data das páginas da RSSSF são de um dia só, e cada "ROUND" zera a data (GDR1-001), sem herdar a da rodada anterior.
 
 ## 10. Arquivos
 

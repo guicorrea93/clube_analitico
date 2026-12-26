@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 1207 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1732 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1905 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2404 | 42% | 0% | 61% | 0% | 0% | 0% | 0% | 3% | 0.0 |
+| 1990s | 2404 | 38% | 0% | 61% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 2000s | 1880 | 100% | 14% | 100% | 0% | 0% | 0% | 0% | 80% | 0.0 |
 | 2010s | 1840 | 100% | 92% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1094 | 100% | 100% | 99% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -238,7 +238,8 @@ Registradas em `coleta/alb-1/importar.py`; cada uma também aparece no relatóri
 - 1950: a Wikipédia só tem a tabela final, acumulada (16 jogos). A RSSSF tem a da 1ª fase e as dos dois grupos finais, por isso a tabela dela não é conferida nesse ano.
 - Artilheiro só nas 13 temporadas cuja página da RSSSF o traz.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): os torneios da ocupação italiana (1939, 1940 e 1942), a 1948/49 anulada (alba49.html), as barragens com a 2ª divisão e 2026/27.
-- A hora do ogol, que vem no horário de Brasília, vai para a hora local em hora_ogol (fuso.hora_local); a que cai depois da meia-noite local fica sem hora, com aviso na temporada.
+- A hora do ogol vem no horário de Brasília e passa para a hora local em hora_ogol (fuso.hora_local). A que cai depois da meia-noite local é a hora desconhecida, e o jogo fica sem hora, com aviso na temporada. Os 4 jogos de 2023/24 com essa hora ficam no dia seguinte, o da RSSSF e do transfermarkt (CORRIGE_OGOL, 25/12/2026). Os 2 de 2008/09 ficam com a data do ogol, que é também a da RSSSF.
+- Intervalo de datas (D-228, 25/12/2026): 143 jogos de 1996/97 a 1998/99 estão sob intervalo nas rodadas da RSSSF ("Round 2 [Sep 20,21]"). Ficam sem data, com "data entre ... (a página dá só o intervalo)", 95 deles: os 8 de 1996/97, sem outra fonte, e 87 de 1997/98 e 1998/99, em rodadas em que o ogol põe todos os jogos do intervalo num dia só, o da rodada. Os outros 48, de 1998/99, ficam com a data do ogol, que dá dias diferentes no intervalo; 24 deles caem fora do intervalo, quase sempre 1 dia antes, e a observação diz.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

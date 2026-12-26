@@ -8,6 +8,10 @@
 "hora": "18:00",
 "publico": 10101,
 "resto": "19 lipca, 18:00 ( 10 101 )",
+"id_mecz": "1493182",
+"linhas": [
+"Bartosz Bida 6, Jesús Imaz 18, Taras Romanczuk 80"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -20,6 +24,10 @@
 "hora": "17:30",
 "publico": 13285,
 "resto": "21 lipca, 17:30 ( 13 285 )",
+"id_mecz": "1493183",
+"linhas": [
+"Sandro Kulenović 58 - Adam Buksa 61, Zvonimir Kožulj 83"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -32,6 +40,7 @@
 "hora": "20:30",
 "publico": 5452,
 "resto": "19 lipca, 20:30 (5452)",
+"id_mecz": "1493184",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -44,6 +53,10 @@
 "hora": "20:00",
 "publico": 4698,
 "resto": "20 lipca, 20:00 (4698)",
+"id_mecz": "1493185",
+"linhas": [
+"Jorge Félix 6 - Paweł Tomczyk 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -56,6 +69,11 @@
 "hora": "15:00",
 "publico": 3365,
 "resto": "20 lipca, 15:00 (3365)",
+"id_mecz": "1493186",
+"linhas": [
+"Adnan Kovačević 49 (k)",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -68,6 +86,10 @@
 "hora": "17:30",
 "publico": 14613,
 "resto": "20 lipca, 17:30 ( 14 613 )",
+"id_mecz": "1493187",
+"linhas": [
+"Dino Štiglec 62"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -80,6 +102,11 @@
 "hora": "18:00",
 "publico": 5316,
 "resto": "22 lipca, 18:00 (5316)",
+"id_mecz": "1493188",
+"linhas": [
+"Dominik Furman 48 (k) - Igor Angulo 75",
+"W 14. minucie Igor Angulo (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -92,6 +119,10 @@
 "hora": "15:00",
 "publico": 5013,
 "resto": "21 lipca, 15:00 (5013)",
+"id_mecz": "1493189",
+"linhas": [
+"Damjan Bohar 5 - Rafael Lopes 23"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -104,6 +135,10 @@
 "hora": "17:30",
 "publico": 8043,
 "resto": "27 lipca, 17:30 (8043)",
+"id_mecz": "1493190",
+"linhas": [
+"Sergiu Hanca 90 - Łukasz Sekulski 16, Maksymilian Rozwandowicz 56 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -116,6 +151,10 @@
 "hora": "18:00",
 "publico": 17067,
 "resto": "26 lipca, 18:00 ( 17 067 )",
+"id_mecz": "1493191",
+"linhas": [
+"Jesús Jiménez 73"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -128,6 +167,10 @@
 "hora": "20:00",
 "publico": 12583,
 "resto": "27 lipca, 20:00 ( 12 583 )",
+"id_mecz": "1493192",
+"linhas": [
+"Tomáš Petrášek 81"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -140,6 +183,10 @@
 "hora": "15:00",
 "publico": 11692,
 "resto": "28 lipca, 15:00 ( 11 692 )",
+"id_mecz": "1493193",
+"linhas": [
+"Michal Papadopulos 45 - Arvydas Novikovas 25, Walerian Gwilia 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -152,6 +199,10 @@
 "hora": "20:30",
 "publico": 16616,
 "resto": "26 lipca, 20:30 ( 16 616 )",
+"id_mecz": "1493194",
+"linhas": [
+"Darko Jevtić 13 (k), Christian Gytkjær 72, 90, Kamil Jóźwiak 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -164,6 +215,7 @@
 "hora": "17:30",
 "publico": 13270,
 "resto": "28 lipca, 17:30 ( 13 270 )",
+"id_mecz": "1493195",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -176,6 +228,10 @@
 "hora": "18:00",
 "publico": 3897,
 "resto": "29 lipca, 18:00 (3897)",
+"id_mecz": "1493196",
+"linhas": [
+"Zvonimir Kožulj 76, Srđan Spiridonović 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -188,6 +244,10 @@
 "hora": "17:30",
 "publico": 12794,
 "resto": "28 lipca, 17:30 ( 12 794 )",
+"id_mecz": "1493197",
+"linhas": [
+"Erik Expósito 84, Łukasz Broź 88 (k) - Jorge Félix 31"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -200,6 +260,10 @@
 "hora": "18:00",
 "publico": 7345,
 "resto": "2 sierpnia, 18:00 (7345)",
+"id_mecz": "1493198",
+"linhas": [
+"Adam Deja 51 - Jakub Żubrowski 18"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -212,6 +276,7 @@
 "hora": "17:30",
 "publico": 15298,
 "resto": "4 sierpnia, 17:30 ( 15 298 )",
+"id_mecz": "1493199",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -224,6 +289,10 @@
 "hora": "20:00",
 "publico": 5452,
 "resto": "3 sierpnia, 20:00 (5452)",
+"id_mecz": "1493200",
+"linhas": [
+"Dani Ramírez 32 - João Amaral 4, Darko Jevtić 34"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -236,6 +305,7 @@
 "hora": "17:30",
 "publico": 4219,
 "resto": "4 sierpnia, 17:30 (4219)",
+"id_mecz": "1493201",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -248,6 +318,11 @@
 "hora": "17:30",
 "publico": 3167,
 "resto": "3 sierpnia, 17:30 (3167)",
+"id_mecz": "1493202",
+"linhas": [
+"Felicio Brown Forbes 19 - Emir Azemović 8 (s), Rafael Lopes 45, Cornel Râpă 56",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -260,6 +335,10 @@
 "hora": "18:00",
 "publico": 15007,
 "resto": "5 sierpnia, 18:00 ( 15 007 )",
+"id_mecz": "1493203",
+"linhas": [
+"Chuca 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -272,6 +351,11 @@
 "hora": "15:00",
 "publico": 5511,
 "resto": "4 sierpnia, 15:00 (5511)",
+"id_mecz": "1493204",
+"linhas": [
+"Dominik Furman 84 - Artur Sobiech 12, Rafał Wolski 74",
+"żółtą kartką, a w 83. minucie czerwoną kartką został także ukarany rezerwowy zawodnik gości - Flávio Paixão"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -284,6 +368,10 @@
 "hora": "20:30",
 "publico": 4003,
 "resto": "2 sierpnia, 20:30 (4003)",
+"id_mecz": "1493205",
+"linhas": [
+"Patryk Szysz 70, Łukasz Poręba 78 - Patryk Klimala 39, Jesús Imaz 66"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -296,6 +384,10 @@
 "hora": "17:30",
 "publico": 7698,
 "resto": "11 sierpnia, 17:30 (7698)",
+"id_mecz": "1493206",
+"linhas": [
+"Sergiu Hanca 35"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -308,6 +400,10 @@
 "hora": "20:00",
 "publico": 17968,
 "resto": "10 sierpnia, 20:00 ( 17 968 )",
+"id_mecz": "1493207",
+"linhas": [
+"Igor Sapała 63 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -320,6 +416,10 @@
 "hora": "20:30",
 "publico": 32307,
 "resto": "9 sierpnia, 20:30 ( 32 307 )",
+"id_mecz": "1493208",
+"linhas": [
+"Darko Jevtić 14 - Róbert Pich 6 (k), Łukasz Broź 16, 26"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -332,6 +432,10 @@
 "hora": "18:00",
 "publico": 13348,
 "resto": "12 sierpnia, 18:00 ( 13 348 )",
+"id_mecz": "1493209",
+"linhas": [
+"Artur Sobiech 25 - Ognjen Mudrinski 74"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -344,6 +448,11 @@
 "hora": "15:00",
 "publico": 5277,
 "resto": "11 sierpnia, 15:00 (5277)",
+"id_mecz": "1493210",
+"linhas": [
+"Artur Bogusz 77 (s)",
+"W 70. minucie Maksymilian Rozwandowicz (ŁKS Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -356,6 +465,10 @@
 "hora": "15:00",
 "publico": 3947,
 "resto": "10 sierpnia, 15:00 (3947)",
+"id_mecz": "1493211",
+"linhas": [
+"Kóstas Triantafyllópoulos 55"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -368,6 +481,11 @@
 "hora": "18:00",
 "publico": 7419,
 "resto": "18 września, 18:00 (7419)",
+"id_mecz": "1493212",
+"linhas": [
+"Grzegorz Kuświk 40",
+"w pierwotnym terminie (11 sierpnia, 17:30) odwołany z powodu występu drużyny gości w eliminacjach Ligi Europy / w drugim terminie (16 września, 20:30) odwołany"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -380,6 +498,10 @@
 "hora": "17:30",
 "publico": 5125,
 "resto": "10 sierpnia, 17:30 (5125)",
+"id_mecz": "1493213",
+"linhas": [
+"Saša Živec 3, Patryk Szysz 65"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -392,6 +514,10 @@
 "hora": "17:30",
 "publico": 10098,
 "resto": "17 sierpnia, 17:30 ( 10 098 )",
+"id_mecz": "1493214",
+"linhas": [
+"żółtą kartką został także ukarany rezerwowy zawodnik gospodarzy - Marcin Staniszewski"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -404,6 +530,10 @@
 "hora": "20:00",
 "publico": 10656,
 "resto": "17 sierpnia, 20:00 ( 10 656 )",
+"id_mecz": "1493215",
+"linhas": [
+"Ivan Runje 5, Bartosz Bida 45, Jesús Imaz 70 - Łukasz Wolsztyński 58"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -416,6 +546,10 @@
 "hora": "18:00",
 "publico": 6019,
 "resto": "19 sierpnia, 18:00 (6019)",
+"id_mecz": "1493216",
+"linhas": [
+"Sebastian Kowalczyk 17"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -428,6 +562,10 @@
 "hora": "17:30",
 "publico": 13017,
 "resto": "18 sierpnia, 17:30 ( 13 017 )",
+"id_mecz": "1493217",
+"linhas": [
+"Marko Vešović 19"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -440,6 +578,10 @@
 "hora": "15:00",
 "publico": 3779,
 "resto": "18 sierpnia, 15:00 (3779)",
+"id_mecz": "1493218",
+"linhas": [
+"Piotr Parzyszek 32"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -452,6 +594,11 @@
 "hora": "17:30",
 "publico": 3607,
 "resto": "18 sierpnia, 17:30 (3607)",
+"id_mecz": "1493219",
+"linhas": [
+"Felicio Brown Forbes 41, Igor Sapała 51 - Artur Sobiech 90 (k)",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -464,6 +611,10 @@
 "hora": "15:00",
 "publico": 16702,
 "resto": "17 sierpnia, 15:00 ( 16 702 )",
+"id_mecz": "1493220",
+"linhas": [
+"Róbert Pich 30, Mateusz Cholewiak 87 - Rubio 71"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -476,6 +627,10 @@
 "hora": "20:30",
 "publico": 17045,
 "resto": "16 sierpnia, 20:30 ( 17 045 )",
+"id_mecz": "1493221",
+"linhas": [
+"Paweł Brożek 23, 90, David Niepsuj 44, Vukan Savićević 61"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -488,6 +643,10 @@
 "hora": "15:00",
 "publico": 7341,
 "resto": "24 sierpnia, 15:00 (7341)",
+"id_mecz": "1493222",
+"linhas": [
+"Rafael Lopes 30, Sergiu Hanca 45 (k), Pelle van Amersfoort 89 - Dawit Schirtladze 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -500,6 +659,10 @@
 "hora": "15:00",
 "publico": 18573,
 "resto": "25 sierpnia, 15:00 ( 18 573 )",
+"id_mecz": "1493223",
+"linhas": [
+"Kamil Zapolnik 24, Jesús Jiménez 45, Igor Angulo 90 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -512,6 +675,10 @@
 "hora": "20:30",
 "publico": 12251,
 "resto": "23 sierpnia, 20:30 ( 12 251 )",
+"id_mecz": "1493224",
+"linhas": [
+"Jesús Imaz 33, 38, 66 - Paweł Brożek 44, Aleksander Buksa 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -524,6 +691,10 @@
 "hora": "17:30",
 "publico": 13691,
 "resto": "24 sierpnia, 17:30 ( 13 691 )",
+"id_mecz": "1493225",
+"linhas": [
+"Sławomir Peszko 54 - Przemysław Płacheta 37"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -536,6 +707,10 @@
 "hora": "17:30",
 "publico": 5452,
 "resto": "25 sierpnia, 17:30 (5452)",
+"id_mecz": "1493226",
+"linhas": [
+"Łukasz Sekulski 4, 60 (k) - Dominik Nagy 51, Jarosław Niezgoda 72, 81"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -548,6 +723,10 @@
 "hora": "18:00",
 "publico": 3894,
 "resto": "26 sierpnia, 18:00 (3894)",
+"id_mecz": "1493227",
+"linhas": [
+"Srđan Spiridonović 14 - Ricardinho 11, Dominik Furman 48"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -560,6 +739,11 @@
 "hora": "20:00",
 "publico": 4018,
 "resto": "24 sierpnia, 20:00 (4018)",
+"id_mecz": "1493228",
+"linhas": [
+"Petr Schwarz 51 (k), 74 (k) - Karlo Muhar 30, Christian Gytkjær 32, 84",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -572,6 +756,10 @@
 "hora": "17:30",
 "publico": 3467,
 "resto": "25 sierpnia, 17:30 (3467)",
+"id_mecz": "1493229",
+"linhas": [
+"Jorge Félix 10, Piotr Parzyszek 52, Gerard Badía 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -584,6 +772,10 @@
 "hora": "18:00",
 "publico": 6321,
 "resto": "30 sierpnia, 18:00 (6321)",
+"id_mecz": "1493230",
+"linhas": [
+"Dawit Schirtladze 55"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -596,6 +788,10 @@
 "hora": "20:30",
 "publico": 5261,
 "resto": "30 sierpnia, 20:30 (5261)",
+"id_mecz": "1493231",
+"linhas": [
+"Ivan Runje 43, Jesús Imaz 58"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -608,6 +804,10 @@
 "hora": "17:30",
 "publico": 25768,
 "resto": "1 września, 17:30 ( 25 768 )",
+"id_mecz": "1493232",
+"linhas": [
+"Paweł Tomczyk 88 - Cornel Râpă 27, Pelle van Amersfoort 68"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -620,6 +820,10 @@
 "hora": "20:00",
 "publico": 13084,
 "resto": "1 września, 20:00 ( 13 084 )",
+"id_mecz": "1493233",
+"linhas": [
+"Jarosław Niezgoda 5, 10, 52 (k) - Tomáš Petrášek 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -632,6 +836,10 @@
 "hora": "17:30",
 "publico": 4875,
 "resto": "31 sierpnia, 17:30 (4875)",
+"id_mecz": "1493234",
+"linhas": [
+"Jorge Félix 87 (k) - Sławomir Peszko 55, Žarko Udovičić 69"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -644,6 +852,10 @@
 "hora": "15:00",
 "publico": 24968,
 "resto": "1 września, 15:00 ( 24 968 )",
+"id_mecz": "1493235",
+"linhas": [
+"Róbert Pich 4 - Adam Buksa 22"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -656,6 +868,10 @@
 "hora": "20:00",
 "publico": 14616,
 "resto": "31 sierpnia, 20:00 ( 14 616 )",
+"id_mecz": "1493236",
+"linhas": [
+"Michał Mak 19, Paweł Brożek 23, 84, Kamil Wojtkowski 58 - Saša Živec 27, Saša Balić 37"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -668,6 +884,10 @@
 "hora": "15:00",
 "publico": 6019,
 "resto": "31 sierpnia, 15:00 (6019)",
+"id_mecz": "1493237",
+"linhas": [
+"Grzegorz Kuświk 3, Giorgi Merebaszwili 75 - Łukasz Sekulski 18"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -680,6 +900,10 @@
 "hora": "18:00",
 "publico": 6586,
 "resto": "16 września, 18:00 (6586)",
+"id_mecz": "1493238",
+"linhas": [
+"Tomáš Huk 42 (s), Michał Rakoczy 47"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -692,6 +916,7 @@
 "hora": "17:30",
 "publico": 17450,
 "resto": "15 września, 17:30 ( 17 450 )",
+"id_mecz": "1493239",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -704,6 +929,7 @@
 "hora": "20:30",
 "publico": 19308,
 "resto": "13 września, 20:30 ( 19 308 )",
+"id_mecz": "1493240",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -716,6 +942,10 @@
 "hora": "20:00",
 "publico": 7073,
 "resto": "14 września, 20:00 (7073)",
+"id_mecz": "1493241",
+"linhas": [
+"Erik Pačinda 47 - Paweł Brożek 38 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -728,6 +958,10 @@
 "hora": "17:30",
 "publico": 14008,
 "resto": "14 września, 17:30 ( 14 008 )",
+"id_mecz": "1493242",
+"linhas": [
+"Sławomir Peszko 23, Michał Nalepa 33 - Christian Gytkjær 45"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -740,6 +974,10 @@
 "hora": "15:00",
 "publico": 3829,
 "resto": "15 września, 15:00 (3829)",
+"id_mecz": "1493243",
+"linhas": [
+"Adam Buksa 64"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -752,6 +990,11 @@
 "hora": "15:00",
 "publico": 2511,
 "resto": "14 września, 15:00 (2511)",
+"id_mecz": "1493244",
+"linhas": [
+"Jarosław Jach 31, Felicio Brown Forbes 80",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -764,6 +1007,10 @@
 "hora": "18:00",
 "publico": 2876,
 "resto": "13 września, 18:00 (2876)",
+"id_mecz": "1493245",
+"linhas": [
+"Saša Živec 14, Alan Czerwiński 29, Damjan Bohar 44, Bartosz Slisz 90, Dawid Pakulski 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -776,6 +1023,10 @@
 "hora": "17:30",
 "publico": 13053,
 "resto": "22 września, 17:30 ( 13 053 )",
+"id_mecz": "1493246",
+"linhas": [
+"Mateusz Wdowiak 66 - Jarosław Niezgoda 33 (k), Walerian Gwilia 47"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -788,6 +1039,10 @@
 "hora": "20:30",
 "publico": 11947,
 "resto": "20 września, 20:30 ( 11 947 )",
+"id_mecz": "1493247",
+"linhas": [
+"Paweł Tomczyk 39 (k) - Patryk Klimala 22"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -800,6 +1055,10 @@
 "hora": "17:30",
 "publico": 11708,
 "resto": "21 września, 17:30 ( 11 708 )",
+"id_mecz": "1493248",
+"linhas": [
+"Maciej Gajos 36, Lukáš Haraslín 52"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -812,6 +1071,10 @@
 "hora": "15:00",
 "publico": 5160,
 "resto": "21 września, 15:00 (5160)",
+"id_mecz": "1493249",
+"linhas": [
+"Rafał Kujawa 52 - Dawit Schirtladze 21, 43, Michał Nalepa 58, Maciej Jankowski 72"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -824,6 +1087,10 @@
 "hora": "18:00",
 "publico": 4260,
 "resto": "20 września, 18:00 (4260)",
+"id_mecz": "1493250",
+"linhas": [
+"Jorge Félix 78 (k), Michał Skóraś 81 (s) - Felicio Brown Forbes 6"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -836,6 +1103,10 @@
 "hora": "15:00",
 "publico": 3821,
 "resto": "22 września, 15:00 (3821)",
+"id_mecz": "1493251",
+"linhas": [
+"Hubert Matynia 24 - Igor Angulo 73"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -848,6 +1119,10 @@
 "hora": "20:00",
 "publico": 20434,
 "resto": "21 września, 20:00 ( 20 434 )",
+"id_mecz": "1493252",
+"linhas": [
+"Erik Expósito 22, 38, 90, Dino Štiglec 65 - Filip Starzyński 32 (k), Bartosz Kopacz 45, Saša Živec 63, Bartosz Slisz 68"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -860,6 +1135,10 @@
 "hora": "12:30",
 "publico": 4317,
 "resto": "22 września, 12:30 (4317)",
+"id_mecz": "1493253",
+"linhas": [
+"Dominik Furman 16, Damian Michalski 76 - Paweł Brożek 28"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -872,6 +1151,7 @@
 "hora": "12:30",
 "publico": 6039,
 "resto": "29 września, 12:30 (6039)",
+"id_mecz": "1493254",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -884,6 +1164,10 @@
 "hora": "20:00",
 "publico": 15662,
 "resto": "28 września, 20:00 ( 15 662 )",
+"id_mecz": "1493255",
+"linhas": [
+"Jesús Jiménez 39 - Kamil Jóźwiak 24, Tymoteusz Puchacz 43, Christian Gytkjær 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -896,6 +1180,10 @@
 "hora": "15:00",
 "publico": 9414,
 "resto": "29 września, 15:00 (9414)",
+"id_mecz": "1493256",
+"linhas": [
+"Juan Cámara 41, Jesús Imaz 90 - Sebastian Kowalczyk 56, Adam Buksa 74 (k), Adam Frączczak 85"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -908,6 +1196,10 @@
 "hora": "20:30",
 "publico": 3651,
 "resto": "27 września, 20:30 (3651)",
+"id_mecz": "1493257",
+"linhas": [
+"Milan Radin 79"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -920,6 +1212,10 @@
 "hora": "17:30",
 "publico": 19796,
 "resto": "28 września, 17:30 ( 19 796 )",
+"id_mecz": "1493258",
+"linhas": [
+"Mateusz Wieteska 12 - Michał Nalepa 38, Błażej Augustyn 52"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -932,6 +1228,11 @@
 "hora": "15:00",
 "publico": 2578,
 "resto": "28 września, 15:00 (2578)",
+"id_mecz": "1493259",
+"linhas": [
+"Felicio Brown Forbes 42 - Mateusz Szwoch 53, Piotr Tomasik 90",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -944,6 +1245,10 @@
 "hora": "17:30",
 "publico": 33000,
 "resto": "29 września, 17:30 ( 33 000 )",
+"id_mecz": "1493260",
+"linhas": [
+"Sergiu Hanca 73"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -956,6 +1261,11 @@
 "hora": "18:00",
 "publico": 4155,
 "resto": "30 września, 18:00 (4155)",
+"id_mecz": "1493261",
+"linhas": [
+"Damjan Bohar 16, 57, Saša Živec 20 - Piotr Pyrdoł 50",
+"żółtą kartką został także ukarany rezerwowy zawodnik gości - Patryk Bryła"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -968,6 +1278,10 @@
 "hora": "15:00",
 "publico": 8783,
 "resto": "6 października, 15:00 (8783)",
+"id_mecz": "1493262",
+"linhas": [
+"Ołeksij Dytiatjew 35 - Szymon Matuszek 13"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -980,6 +1294,10 @@
 "hora": "17:30",
 "publico": 15089,
 "resto": "5 października, 17:30 ( 15 089 )",
+"id_mecz": "1493263",
+"linhas": [
+"Darko Jevtić 40, Christian Gytkjær 73, Kamil Jóźwiak 77, Filip Marchwiński 84"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -992,6 +1310,10 @@
 "hora": "20:00",
 "publico": 8863,
 "resto": "5 października, 20:00 (8863)",
+"id_mecz": "1493264",
+"linhas": [
+"Artur Sobiech 67 - Błażej Augustyn 9 (s), Damjan Bohar 63"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1004,6 +1326,10 @@
 "hora": "12:30",
 "publico": 5168,
 "resto": "6 października, 12:30 (5168)",
+"id_mecz": "1493265",
+"linhas": [
+"Rafał Kujawa 27, 29, 66, Jan Grzesik 59 - Adnan Kovačević 43 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1016,6 +1342,10 @@
 "hora": "17:30",
 "publico": 6813,
 "resto": "6 października, 17:30 (6813)",
+"id_mecz": "1493266",
+"linhas": [
+"Piotr Parzyszek 57, Jorge Félix 68"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1028,6 +1358,10 @@
 "hora": "15:00",
 "publico": 3672,
 "resto": "5 października, 15:00 (3672)",
+"id_mecz": "1493267",
+"linhas": [
+"Srđan Spiridonović 2 - Jakub Bartkowski 8 (s), Kamil Kościelny 14"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1040,6 +1374,10 @@
 "hora": "20:30",
 "publico": 12072,
 "resto": "4 października, 20:30 ( 12 072 )",
+"id_mecz": "1493268",
+"linhas": [
+"Róbert Pich 57 - Juan Cámara 69"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1052,6 +1390,10 @@
 "hora": "18:00",
 "publico": 4003,
 "resto": "4 października, 18:00 (4003)",
+"id_mecz": "1493269",
+"linhas": [
+"Ricardinho 29, Damian Michalski 35, Piotr Tomasik 59, Mikołaj Kwietniewski 90 - Michał Nalepa 74"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1064,6 +1406,10 @@
 "hora": "15:00",
 "publico": 13011,
 "resto": "20 października, 15:00 ( 13 011 )",
+"id_mecz": "1493270",
+"linhas": [
+"Michał Nalepa 75, Marko Vejinović 90 - Flávio Paixão 51, Artur Sobiech 53"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1076,6 +1422,10 @@
 "hora": "17:30",
 "publico": 12869,
 "resto": "20 października, 17:30 ( 12 869 )",
+"id_mecz": "1493271",
+"linhas": [
+"Igor Angulo 79 - Dani Ramírez 50"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1088,6 +1438,10 @@
 "hora": "20:00",
 "publico": 8622,
 "resto": "19 października, 20:00 (8622)",
+"id_mecz": "1493272",
+"linhas": [
+"Patryk Klimala 11, 55, Taras Romanczuk 82 - Rafael Lopes 9, 59"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1100,6 +1454,10 @@
 "hora": "15:00",
 "publico": 3621,
 "resto": "19 października, 15:00 (3621)",
+"id_mecz": "1493273",
+"linhas": [
+"Ricardinho 22"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1112,6 +1470,10 @@
 "hora": "17:30",
 "publico": 25401,
 "resto": "19 października, 17:30 ( 25 401 )",
+"id_mecz": "1493274",
+"linhas": [
+"Arvydas Novikovas 63, Maciej Rosołek 76 - Darko Jevtić 55"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1124,6 +1486,11 @@
 "hora": "18:00",
 "publico": 3041,
 "resto": "21 października, 18:00 (3041)",
+"id_mecz": "1493275",
+"linhas": [
+"Piotr Malinowski 90",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1136,6 +1503,10 @@
 "hora": "20:30",
 "publico": 13685,
 "resto": "18 października, 20:30 ( 13 685 )",
+"id_mecz": "1493276",
+"linhas": [
+"David Niepsuj 57 - Piotr Parzyszek 25, 50"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1148,6 +1519,10 @@
 "hora": "18:00",
 "publico": 4661,
 "resto": "18 października, 18:00 (4661)",
+"id_mecz": "1493277",
+"linhas": [
+"Adam Buksa 6"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1160,6 +1535,10 @@
 "hora": "18:00",
 "publico": 8764,
 "resto": "25 października, 18:00 (8764)",
+"id_mecz": "1493278",
+"linhas": [
+"Cornel Râpă 58, Rafael Lopes 71"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1172,6 +1551,10 @@
 "hora": "20:30",
 "publico": 12417,
 "resto": "25 października, 20:30 ( 12 417 )",
+"id_mecz": "1493279",
+"linhas": [
+"Christian Gytkjær 90 - Jakub Tosik 23, Damjan Bohar 67"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1184,6 +1567,10 @@
 "hora": "20:00",
 "publico": 9357,
 "resto": "26 października, 20:00 (9357)",
+"id_mecz": "1493280",
+"linhas": [
+"Artur Sobiech 52 (k) - Jesús Jiménez 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1196,6 +1583,11 @@
 "hora": "17:30",
 "publico": 18670,
 "resto": "27 października, 17:30 ( 18 670 )",
+"id_mecz": "1493281",
+"linhas": [
+"Luquinhas 1, José Kanté 18, 32, 53, Arvydas Novikovas 74, Paweł Wszołek 80, Jarosław Niezgoda 90",
+"W 53. minucie José Kanté (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1208,6 +1600,11 @@
 "hora": "15:00",
 "publico": 5160,
 "resto": "26 października, 15:00 (5160)",
+"id_mecz": "1493282",
+"linhas": [
+"Dani Ramírez 7, Ricardo Guima 25",
+"W 68. minucie Łukasz Sekulski (ŁKS Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1220,6 +1617,10 @@
 "hora": "17:30",
 "publico": 4800,
 "resto": "26 października, 17:30 (4800)",
+"id_mecz": "1493283",
+"linhas": [
+"Jorge Félix 57"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1232,6 +1633,10 @@
 "hora": "15:00",
 "publico": 10532,
 "resto": "27 października, 15:00 ( 10 532 )",
+"id_mecz": "1493284",
+"linhas": [
+"Michał Chrapek 2, Erik Expósito 58 - Marko Vejinović 81 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1244,6 +1649,10 @@
 "hora": "12:30",
 "publico": 7098,
 "resto": "27 października, 12:30 (7098)",
+"id_mecz": "1493285",
+"linhas": [
+"Alan Uryga 25, Mateusz Szwoch 69, Jakub Rzeźniczak 81 - Patryk Klimala 56"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1256,6 +1665,10 @@
 "hora": "17:30",
 "publico": 7416,
 "resto": "3 listopada, 17:30 (7416)",
+"id_mecz": "1493286",
+"linhas": [
+"Jarosław Niezgoda 78"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1268,6 +1681,10 @@
 "hora": "17:30",
 "publico": 8612,
 "resto": "2 listopada, 17:30 (8612)",
+"id_mecz": "1493287",
+"linhas": [
+"Pelle van Amersfoort 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1280,6 +1697,10 @@
 "hora": "15:00",
 "publico": 15219,
 "resto": "3 listopada, 15:00 ( 15 219 )",
+"id_mecz": "1493288",
+"linhas": [
+"Szymon Matuszek 56 - Przemysław Wiśniewski 51 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1292,6 +1713,10 @@
 "hora": "12:30",
 "publico": 8444,
 "resto": "3 listopada, 12:30 (8444)",
+"id_mecz": "1493289",
+"linhas": [
+"Bartosz Kwiecień 65, Patryk Klimala 78"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1304,6 +1729,10 @@
 "hora": "15:00",
 "publico": 3271,
 "resto": "2 listopada, 15:00 (3271)",
+"id_mecz": "1493290",
+"linhas": [
+"Michal Papadopulos 20"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1316,6 +1745,10 @@
 "hora": "20:00",
 "publico": 3697,
 "resto": "2 listopada, 20:00 (3697)",
+"id_mecz": "1493291",
+"linhas": [
+"Srđan Spiridonović 21 - Thomas Rogne 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1328,6 +1761,11 @@
 "hora": "20:30",
 "publico": 2574,
 "resto": "4 listopada, 20:30 (2574)",
+"id_mecz": "1493292",
+"linhas": [
+"Tomáš Petrášek 83",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1340,6 +1778,10 @@
 "hora": "18:00",
 "publico": 7706,
 "resto": "4 listopada, 18:00 (7706)",
+"id_mecz": "1493293",
+"linhas": [
+"Krzysztof Mączyński 13, Róbert Pich 42, Michał Chrapek 62 - Damian Michalski 78"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1352,6 +1794,7 @@
 "hora": "15:00",
 "publico": 22179,
 "resto": "10 listopada, 15:00 ( 22 179 )",
+"id_mecz": "1493294",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1364,6 +1807,10 @@
 "hora": "17:30",
 "publico": 12161,
 "resto": "10 listopada, 17:30 ( 12 161 )",
+"id_mecz": "1493295",
+"linhas": [
+"Zvonimir Kožulj 9"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1376,6 +1823,10 @@
 "hora": "17:30",
 "publico": 18445,
 "resto": "9 listopada, 17:30 ( 18 445 )",
+"id_mecz": "1493296",
+"linhas": [
+"Paweł Wszołek 28, 55, Paweł Bochniewicz 54 (s), Arvydas Novikovas 58, Jarosław Niezgoda 63 - Przemysław Wiśniewski 75"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1388,6 +1839,10 @@
 "hora": "18:00",
 "publico": 5160,
 "resto": "8 listopada, 18:00 (5160)",
+"id_mecz": "1493297",
+"linhas": [
+"Jan Sobociński 13 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1400,6 +1855,10 @@
 "hora": "20:30",
 "publico": 4134,
 "resto": "8 listopada, 20:30 (4134)",
+"id_mecz": "1493298",
+"linhas": [
+"Jorge Félix 7, 76, Gerard Badía 25 - Jesús Imaz 50"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1412,6 +1871,10 @@
 "hora": "20:00",
 "publico": 10076,
 "resto": "9 listopada, 20:00 ( 10 076 )",
+"id_mecz": "1493299",
+"linhas": [
+"Maciej Jankowski 72"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1424,6 +1887,7 @@
 "hora": "15:00",
 "publico": 4212,
 "resto": "9 listopada, 15:00 (4212)",
+"id_mecz": "1493300",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1436,6 +1900,10 @@
 "hora": "12:30",
 "publico": 3657,
 "resto": "10 listopada, 12:30 (3657)",
+"id_mecz": "1493301",
+"linhas": [
+"Damjan Bohar 14, Bartosz Białek 42 - Petr Schwarz 20, Sebastian Musiolik 83"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1448,6 +1916,10 @@
 "hora": "18:00",
 "publico": 7236,
 "resto": "25 listopada, 18:00 (7236)",
+"id_mecz": "1493302",
+"linhas": [
+"David Jablonský 75, Diego Ferraresso 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1460,6 +1932,10 @@
 "hora": "18:00",
 "publico": 8201,
 "resto": "22 listopada, 18:00 (8201)",
+"id_mecz": "1493303",
+"linhas": [
+"Igor Angulo 11, 71 - Ricardinho 16, Giorgi Merebaszwili 40"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1472,6 +1948,10 @@
 "hora": "15:00",
 "publico": 6275,
 "resto": "24 listopada, 15:00 (6275)",
+"id_mecz": "1493304",
+"linhas": [
+"Patryk Klimala 65, Adam Danch 83 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1484,6 +1964,10 @@
 "hora": "15:00",
 "publico": 4116,
 "resto": "23 listopada, 15:00 (4116)",
+"id_mecz": "1493305",
+"linhas": [
+"Kamil Piątkowski 4 (s), Adnan Kovačević 26 (k), Erik Pačinda 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1496,6 +1980,10 @@
 "hora": "20:30",
 "publico": 8241,
 "resto": "22 listopada, 20:30 (8241)",
+"id_mecz": "1493306",
+"linhas": [
+"Christian Gytkjær 45 (k), 56, João Amaral 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1508,6 +1996,10 @@
 "hora": "20:00",
 "publico": 7674,
 "resto": "23 listopada, 20:00 (7674)",
+"id_mecz": "1493307",
+"linhas": [
+"Lukáš Haraslín 23, Flávio Paixão 28, 49 - Jan Sobociński 9"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1520,6 +2012,10 @@
 "hora": "17:30",
 "publico": 3739,
 "resto": "23 listopada, 17:30 (3739)",
+"id_mecz": "1493308",
+"linhas": [
+"Adam Buksa 37, 74 (k), Srđan Spiridonović 67 - Jarosław Niezgoda 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1532,6 +2028,10 @@
 "hora": "17:30",
 "publico": 13155,
 "resto": "24 listopada, 17:30 ( 13 155 )",
+"id_mecz": "1493309",
+"linhas": [
+"Wojciech Golla 45, Krzysztof Mączyński 77 - Jakub Błaszczykowski 9 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1544,6 +2044,10 @@
 "hora": "15:00",
 "publico": 5072,
 "resto": "30 listopada, 15:00 (5072)",
+"id_mecz": "1493310",
+"linhas": [
+"Michał Nalepa 45 (k) - Hubert Matynia 72"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1556,6 +2060,10 @@
 "hora": "20:00",
 "publico": 14119,
 "resto": "30 listopada, 20:00 ( 14 119 )",
+"id_mecz": "1493311",
+"linhas": [
+"Luquinhas 35, Jarosław Niezgoda 44 (k), Walerian Gwilia 69, José Kanté 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1568,6 +2076,10 @@
 "hora": "15:00",
 "publico": 5160,
 "resto": "1 grudnia, 15:00 (5160)",
+"id_mecz": "1493312",
+"linhas": [
+"Dani Ramírez 52 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1580,6 +2092,10 @@
 "hora": "17:30",
 "publico": 4006,
 "resto": "30 listopada, 17:30 (4006)",
+"id_mecz": "1493313",
+"linhas": [
+"Róbert Pich 57 (k), Jakub Łabojko 76, Przemysław Płacheta 86"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1592,6 +2108,11 @@
 "hora": "12:30",
 "publico": 2381,
 "resto": "1 grudnia, 12:30 (2381)",
+"id_mecz": "1493314",
+"linhas": [
+"Jakub Wójcicki 65 (s), Sebastian Musiolik 90 - Bartosz Bida 28",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1604,6 +2125,10 @@
 "hora": "17:30",
 "publico": 10089,
 "resto": "1 grudnia, 17:30 ( 10 089 )",
+"id_mecz": "1493315",
+"linhas": [
+"Flávio Paixão 31"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1616,6 +2141,10 @@
 "hora": "20:30",
 "publico": 4501,
 "resto": "29 listopada, 20:30 (4501)",
+"id_mecz": "1493316",
+"linhas": [
+"Tymoteusz Puchacz 33, Christian Gytkjær 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1628,6 +2157,10 @@
 "hora": "18:00",
 "publico": 2212,
 "resto": "29 listopada, 18:00 (2212)",
+"id_mecz": "1493317",
+"linhas": [
+"Damjan Bohar 18, Bartosz Białek 60"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1640,6 +2173,10 @@
 "hora": "12:30",
 "publico": 7238,
 "resto": "8 grudnia, 12:30 (7238)",
+"id_mecz": "1493318",
+"linhas": [
+"Janusz Gol 52, Kamil Pestka 58, Pelle van Amersfoort 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1652,6 +2189,10 @@
 "hora": "20:30",
 "publico": 9612,
 "resto": "6 grudnia, 20:30 (9612)",
+"id_mecz": "1493319",
+"linhas": [
+"Łukasz Wolsztyński 56, Jesús Jiménez 75, 90, Igor Angulo 87 (k) - Paweł Brożek 3, Chuca 58"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1664,6 +2205,10 @@
 "hora": "15:00",
 "publico": 4511,
 "resto": "7 grudnia, 15:00 (4511)",
+"id_mecz": "1493320",
+"linhas": [
+"Damjan Bohar 18"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1676,6 +2221,10 @@
 "hora": "18:00",
 "publico": 3472,
 "resto": "6 grudnia, 18:00 (3472)",
+"id_mecz": "1493321",
+"linhas": [
+"Maciej Jankowski 10"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1688,6 +2237,10 @@
 "hora": "17:30",
 "publico": 9830,
 "resto": "7 grudnia, 17:30 (9830)",
+"id_mecz": "1493322",
+"linhas": [
+"João Amaral 59, Kamil Jóźwiak 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1700,6 +2253,10 @@
 "hora": "20:00",
 "publico": 7021,
 "resto": "7 grudnia, 20:00 (7021)",
+"id_mecz": "1493323",
+"linhas": [
+"Flávio Paixão 34, 57 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1712,6 +2269,10 @@
 "hora": "15:00",
 "publico": 3486,
 "resto": "8 grudnia, 15:00 (3486)",
+"id_mecz": "1493324",
+"linhas": [
+"David Stec 8"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1724,6 +2285,12 @@
 "hora": "17:30",
 "publico": 31819,
 "resto": "8 grudnia, 17:30 ( 31 819 )",
+"id_mecz": "1493325",
+"linhas": [
+"Paweł Wszołek 14, José Kanté 73, Luquinhas 83",
+"W 8. minucie Róbert Pich (Śląsk Wrocław) nie wykorzystał rzutu karnego.",
+"mecz przerwany w 23. minucie na 12 minut z powodu użycia środków pirotechnicznych"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1736,6 +2303,10 @@
 "hora": "18:00",
 "publico": 3820,
 "resto": "13 grudnia, 18:00 (3820)",
+"id_mecz": "1493326",
+"linhas": [
+"Mateusz Młyński 12, Maciej Jankowski 75 - Filip Starzyński 22 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1748,6 +2319,10 @@
 "hora": "17:30",
 "publico": 5973,
 "resto": "15 grudnia, 17:30 (5973)",
+"id_mecz": "1493327",
+"linhas": [
+"Jesús Imaz 44, 82 (k), Tomáš Přikryl 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1760,6 +2335,10 @@
 "hora": "15:00",
 "publico": 4728,
 "resto": "15 grudnia, 15:00 (4728)",
+"id_mecz": "1493328",
+"linhas": [
+"Erik Pačinda 43"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1772,6 +2351,10 @@
 "hora": "20:00",
 "publico": 15612,
 "resto": "14 grudnia, 20:00 ( 15 612 )",
+"id_mecz": "1493329",
+"linhas": [
+"Jarosław Niezgoda 22, 74, José Kanté 27 - Dominik Furman 35 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1784,6 +2367,10 @@
 "hora": "12:30",
 "publico": 3892,
 "resto": "15 grudnia, 12:30 (3892)",
+"id_mecz": "1493330",
+"linhas": [
+"Piotr Parzyszek 53, Jorge Félix 88 - Maciej Wolski 25"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1796,6 +2383,11 @@
 "hora": "15:00",
 "publico": 2275,
 "resto": "14 grudnia, 15:00 (2275)",
+"id_mecz": "1493331",
+"linhas": [
+"Sebastian Musiolik 18, Petr Schwarz 82 (k) - Jesús Jiménez 5",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1808,6 +2400,11 @@
 "hora": "17:30",
 "publico": null,
 "resto": "14 grudnia, 17:30",
+"id_mecz": "1493332",
+"linhas": [
+"Mateusz Cholewiak 26 - Darko Jevtić 84",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1820,6 +2417,10 @@
 "hora": "20:30",
 "publico": 10523,
 "resto": "13 grudnia, 20:30 ( 10 523 )",
+"id_mecz": "1493333",
+"linhas": [
+"Lukas Klemenz 39"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1832,6 +2433,10 @@
 "hora": "18:00",
 "publico": 7836,
 "resto": "20 grudnia, 18:00 (7836)",
+"id_mecz": "1493334",
+"linhas": [
+"Tomáš Vestenický 57, Rafael Lopes 73"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1844,6 +2449,12 @@
 "hora": "20:00",
 "publico": 10025,
 "resto": "21 grudnia, 20:00 ( 10 025 )",
+"id_mecz": "1493335",
+"linhas": [
+"Igor Angulo 4, 86, Jesús Jiménez 59",
+"W 22. minucie Jesús Imaz (Jagiellonia Białystok) nie wykorzystał rzutu karnego.",
+"W 69. minucie Taras Romanczuk (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1856,6 +2467,10 @@
 "hora": "20:30",
 "publico": 7641,
 "resto": "19 grudnia, 20:30 (7641)",
+"id_mecz": "1493336",
+"linhas": [
+"Ľubomír Šatka 74 - Maciej Jankowski 45"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1868,6 +2483,10 @@
 "hora": "15:00",
 "publico": 7843,
 "resto": "21 grudnia, 15:00 (7843)",
+"id_mecz": "1493337",
+"linhas": [
+"Daniel Bartl 59 (k), Sebastian Musiolik 63, Michał Skóraś 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1880,6 +2499,10 @@
 "hora": "18:00",
 "publico": 4852,
 "resto": "19 grudnia, 18:00 (4852)",
+"id_mecz": "1493338",
+"linhas": [
+"Dani Ramírez 33 (k), 90 (k) - Maciej Sadlok 14, Jakub Błaszczykowski 43 (k), Maksymilian Rozwandowicz 45 (s), Vullnet Basha 77"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1892,6 +2515,10 @@
 "hora": "18:00",
 "publico": 3656,
 "resto": "20 grudnia, 18:00 (3656)",
+"id_mecz": "1493339",
+"linhas": [
+"Matej Pučko 50"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1904,6 +2531,10 @@
 "hora": "17:30",
 "publico": 2318,
 "resto": "21 grudnia, 17:30 (2318)",
+"id_mecz": "1493340",
+"linhas": [
+"Giorgi Merebaszwili 16, 57 - Gerard Badía 35"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1916,6 +2547,10 @@
 "hora": "20:30",
 "publico": 6063,
 "resto": "20 grudnia, 20:30 (6063)",
+"id_mecz": "1493341",
+"linhas": [
+"Bartosz Białek 56, Damjan Bohar 82 - Jarosław Niezgoda 32"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1928,6 +2563,10 @@
 "hora": "18:00",
 "publico": 6815,
 "resto": "7 lutego, 18:00 (6815)",
+"id_mecz": "1493342",
+"linhas": [
+"Sergiu Hanca 37"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1940,6 +2579,7 @@
 "hora": "15:00",
 "publico": 7109,
 "resto": "8 lutego, 15:00 (7109)",
+"id_mecz": "1493343",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1952,6 +2592,10 @@
 "hora": "17:30",
 "publico": 10872,
 "resto": "8 lutego, 17:30 ( 10 872 )",
+"id_mecz": "1493344",
+"linhas": [
+"Christian Gytkjær 67 (k), Tymoteusz Puchacz 81, Jakub Moder 87"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1964,6 +2608,10 @@
 "hora": "17:30",
 "publico": 19502,
 "resto": "9 lutego, 17:30 ( 19 502 )",
+"id_mecz": "1493345",
+"linhas": [
+"Maciej Rosołek 70, Domagoj Antolić 85 (k), José Kanté 88 - Łukasz Piątek 53"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1976,6 +2624,10 @@
 "hora": "15:00",
 "publico": 4112,
 "resto": "9 lutego, 15:00 (4112)",
+"id_mecz": "1493346",
+"linhas": [
+"Jorge Félix 17 (k), Jakub Czerwiński 78"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -1988,6 +2640,10 @@
 "hora": "20:30",
 "publico": 10201,
 "resto": "7 lutego, 20:30 ( 10 201 )",
+"id_mecz": "1493347",
+"linhas": [
+"Krzysztof Mączyński 71 (k), Michał Chrapek 90 - Flávio Paixão 6, 46"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2000,6 +2656,10 @@
 "hora": "20:00",
 "publico": 15410,
 "resto": "8 lutego, 20:00 ( 15 410 )",
+"id_mecz": "1493348",
+"linhas": [
+"Alon Turgeman 28, Kamil Wojtkowski 56, Aleksander Buksa 87"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2012,6 +2672,10 @@
 "hora": "12:30",
 "publico": 4231,
 "resto": "9 lutego, 12:30 (4231)",
+"id_mecz": "1493349",
+"linhas": [
+"Michális Maniás 9 (s), Jakub Rzeźniczak 72 - Srđan Spiridonović 77 (k), Marcin Listkowski 80, Paweł Cibicki 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2024,6 +2688,10 @@
 "hora": "17:30",
 "publico": 12247,
 "resto": "16 lutego, 17:30 ( 12 247 )",
+"id_mecz": "1493350",
+"linhas": [
+"Ľubomír Šatka 47 (s), Sergiu Hanca 68 (k) - Kamil Jóźwiak 23"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2036,6 +2704,11 @@
 "hora": "18:00",
 "publico": 9468,
 "resto": "14 lutego, 18:00 (9468)",
+"id_mecz": "1493351",
+"linhas": [
+"Igor Angulo 83, Paweł Bochniewicz 90",
+"W 17. minucie Igor Angulo (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2048,6 +2721,7 @@
 "hora": "12:30",
 "publico": 7518,
 "resto": "16 lutego, 12:30 (7518)",
+"id_mecz": "1493352",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2060,6 +2734,12 @@
 "hora": "20:30",
 "publico": 7139,
 "resto": "14 lutego, 20:30 (7139)",
+"id_mecz": "1493353",
+"linhas": [
+"Flávio Paixão 63",
+"W 33. minucie Flávio Paixão (Lechia Gdańsk) nie wykorzystał rzutu karnego.",
+"żółtą kartką został także ukarany rezerwowy zawodnik gospodarzy - Zlatan Alomerović"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2072,6 +2752,7 @@
 "hora": "15:00",
 "publico": 5160,
 "resto": "15 lutego, 15:00 (5160)",
+"id_mecz": "1493354",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2084,6 +2765,10 @@
 "hora": "17:30",
 "publico": 3856,
 "resto": "15 lutego, 17:30 (3856)",
+"id_mecz": "1493355",
+"linhas": [
+"W 5. minucie Erik Expósito (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2096,6 +2781,12 @@
 "hora": "20:00",
 "publico": 4153,
 "resto": "15 lutego, 20:00 (4153)",
+"id_mecz": "1493356",
+"linhas": [
+"Sebastian Musiolik 22, Petr Schwarz 79 (k) - Luquinhas 46, José Kanté 74",
+"W 50. minucie Daniel Bartl (Raków Częstochowa) nie wykorzystał rzutu karnego.",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2108,6 +2799,10 @@
 "hora": "15:00",
 "publico": 4349,
 "resto": "16 lutego, 15:00 (4349)",
+"id_mecz": "1493357",
+"linhas": [
+"Vukan Savićević 64"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2120,6 +2815,10 @@
 "hora": "15:00",
 "publico": 4367,
 "resto": "22 lutego, 15:00 (4367)",
+"id_mecz": "1493358",
+"linhas": [
+"Mateusz Młyński 72, Marko Vejinović 88, Nemanja Mihajlović 90 - Miłosz Szczepański 4, Tomáš Petrášek 39"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2132,6 +2831,11 @@
 "hora": "17:30",
 "publico": 12693,
 "resto": "23 lutego, 17:30 ( 12 693 )",
+"id_mecz": "1493359",
+"linhas": [
+"Dušan Kuciak 81 (s), Filip Marchwiński 89",
+"mecz przerwany w 64. minucie na 13 minut z powodu obrzucenia murawy przedmiotami przez kibiców gości"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2144,6 +2848,10 @@
 "hora": "17:30",
 "publico": 17075,
 "resto": "22 lutego, 17:30 ( 17 075 )",
+"id_mecz": "1493360",
+"linhas": [
+"Tomáš Přikryl 7 (s), José Kanté 30, 57, Tomáš Pekhart 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2156,6 +2864,10 @@
 "hora": "18:00",
 "publico": 5150,
 "resto": "21 lutego, 18:00 (5150)",
+"id_mecz": "1493361",
+"linhas": [
+"W 90. minucie Zvonimir Kožulj (Pogoń Szczecin) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2168,6 +2880,10 @@
 "hora": "20:00",
 "publico": 4176,
 "resto": "22 lutego, 20:00 (4176)",
+"id_mecz": "1493362",
+"linhas": [
+"Sebastian Milewski 59"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2180,6 +2896,10 @@
 "hora": "20:30",
 "publico": 8196,
 "resto": "21 lutego, 20:30 (8196)",
+"id_mecz": "1493363",
+"linhas": [
+"Dino Štiglec 3, Filip Raičević 6 - Israel Puerto 84 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2192,6 +2912,10 @@
 "hora": "15:00",
 "publico": 17354,
 "resto": "23 lutego, 15:00 ( 17 354 )",
+"id_mecz": "1493364",
+"linhas": [
+"Aleksander Buksa 5, Jakub Błaszczykowski 63"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2204,6 +2928,10 @@
 "hora": "12:30",
 "publico": 2127,
 "resto": "23 lutego, 12:30 (2127)",
+"id_mecz": "1493365",
+"linhas": [
+"Torgil Gjertsen 75 - Damjan Bohar 70"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2216,6 +2944,10 @@
 "hora": "15:00",
 "publico": 7064,
 "resto": "1 marca, 15:00 (7064)",
+"id_mecz": "1493366",
+"linhas": [
+"Marko Vejinović 57 - Ricardo Guima 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2228,6 +2960,10 @@
 "hora": "17:30",
 "publico": 10087,
 "resto": "29 lutego, 17:30 ( 10 087 )",
+"id_mecz": "1493367",
+"linhas": [
+"Erik Jirka 20, Igor Angulo 33, Jesús Jiménez 62 - Paweł Cibicki 76"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2240,6 +2976,10 @@
 "hora": "20:30",
 "publico": 6886,
 "resto": "28 lutego, 20:30 (6886)",
+"id_mecz": "1493368",
+"linhas": [
+"Bogdan Țîru 41 - Jakub Moder 62"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2252,6 +2992,10 @@
 "hora": "12:30",
 "publico": 4150,
 "resto": "1 marca, 12:30 (4150)",
+"id_mecz": "1493369",
+"linhas": [
+"Michal Papadopulos 61 - Flávio Paixão 18, Maciej Gajos 89"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2264,6 +3008,10 @@
 "hora": "20:00",
 "publico": 20813,
 "resto": "29 lutego, 20:00 ( 20 813 )",
+"id_mecz": "1493370",
+"linhas": [
+"Domagoj Antolić 20, Walerian Gwilia 44 - Sergiu Hanca 51 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2276,6 +3024,11 @@
 "hora": "18:00",
 "publico": 2011,
 "resto": "28 lutego, 18:00 (2011)",
+"id_mecz": "1493371",
+"linhas": [
+"Daniel Bartl 16, Felicio Brown Forbes 80",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2288,6 +3041,10 @@
 "hora": "15:00",
 "publico": 13893,
 "resto": "29 lutego, 15:00 ( 13 893 )",
+"id_mecz": "1493372",
+"linhas": [
+"Ľubomír Tupta 10, Jakub Błaszczykowski 50 (k) - Dominik Furman 23, Alan Uryga 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2300,6 +3057,10 @@
 "hora": "17:30",
 "publico": 5623,
 "resto": "1 marca, 17:30 (5623)",
+"id_mecz": "1493373",
+"linhas": [
+"Saša Živec 56, 79, Patryk Szysz 68 - Filip Marković 83"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2312,6 +3073,10 @@
 "hora": "20:30",
 "publico": 14154,
 "resto": "3 marca, 20:30 ( 14 154 )",
+"id_mecz": "1493374",
+"linhas": [
+"Jakub Błaszczykowski 53 (k), Hebert 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2324,6 +3089,10 @@
 "hora": "18:00",
 "publico": 8634,
 "resto": "3 marca, 18:00 (8634)",
+"id_mecz": "1493375",
+"linhas": [
+"Dani Ramírez 3, Kamil Jóźwiak 54, Christian Gytkjær 80, 86 - Piotr Krawczyk 35"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2336,6 +3105,11 @@
 "hora": "20:30",
 "publico": 13055,
 "resto": "4 marca, 20:30 ( 13 055 )",
+"id_mecz": "1493376",
+"linhas": [
+"Paweł Wszołek 57, Mateusz Cholewiak 90",
+"żółtą kartką został także ukarany rezerwowy zawodnik gości - Radosław Cierzniak"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2348,6 +3122,10 @@
 "hora": "18:00",
 "publico": 4712,
 "resto": "4 marca, 18:00 (4712)",
+"id_mecz": "1493377",
+"linhas": [
+"Carlos Moros Gracia 18, Antonio Domínguez 33 (k), Adam Ratajczyk 55 - Carlos Moros Gracia 29 (s), Bartosz Białek 74"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2360,6 +3138,10 @@
 "hora": "20:30",
 "publico": 3363,
 "resto": "4 marca, 20:30 (3363)",
+"id_mecz": "1493378",
+"linhas": [
+"Piotr Parzyszek 29"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2372,6 +3154,10 @@
 "hora": "20:30",
 "publico": 2895,
 "resto": "3 marca, 20:30 (2895)",
+"id_mecz": "1493379",
+"linhas": [
+"Paweł Cibicki 54 - Maciej Makuszewski 34, Ariel Borysiuk 69"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2384,6 +3170,10 @@
 "hora": "18:00",
 "publico": 6149,
 "resto": "4 marca, 18:00 (6149)",
+"id_mecz": "1493380",
+"linhas": [
+"Przemysław Płacheta 43, Erik Expósito 84 - Erik Pačinda 64"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2396,6 +3186,10 @@
 "hora": "18:00",
 "publico": 1714,
 "resto": "3 marca, 18:00 (1714)",
+"id_mecz": "1493381",
+"linhas": [
+"Damian Michalski 9 (s), Tomáš Petrášek 60"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2408,6 +3202,10 @@
 "hora": "15:00",
 "publico": 4010,
 "resto": "7 marca, 15:00 (4010)",
+"id_mecz": "1493382",
+"linhas": [
+"Marko Vejinović 90 - Torgil Gjertsen 18, Alan Uryga 62"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2420,6 +3218,10 @@
 "hora": "20:30",
 "publico": 8974,
 "resto": "6 marca, 20:30 (8974)",
+"id_mecz": "1493383",
+"linhas": [
+"Jesús Jiménez 26, Erik Jirka 56, Stávros Vassilantonópoulos 71 - Rafael Lopes 5, Michał Helik 68"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2432,6 +3234,11 @@
 "hora": "20:00",
 "publico": 7543,
 "resto": "7 marca, 20:00 (7543)",
+"id_mecz": "1493384",
+"linhas": [
+"Martin Pospíšil 56 (k)",
+"żółta kartka Márka Tamása nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2444,6 +3251,10 @@
 "hora": "18:00",
 "publico": 4678,
 "resto": "9 marca, 18:00 (4678)",
+"id_mecz": "1493385",
+"linhas": [
+"Adnan Kovačević 53 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2456,6 +3267,10 @@
 "hora": "17:30",
 "publico": 18941,
 "resto": "8 marca, 17:30 ( 18 941 )",
+"id_mecz": "1493386",
+"linhas": [
+"Domagoj Antolić 12 - Jorge Félix 35, Gerard Badía 52"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2468,6 +3283,10 @@
 "hora": "12:30",
 "publico": 3007,
 "resto": "8 marca, 12:30 (3007)",
+"id_mecz": "1493387",
+"linhas": [
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2480,6 +3299,10 @@
 "hora": "15:00",
 "publico": 21281,
 "resto": "8 marca, 15:00 ( 21 281 )",
+"id_mecz": "1493388",
+"linhas": [
+"Vukan Savićević 6 - Christian Gytkjær 39"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2492,6 +3315,10 @@
 "hora": "17:30",
 "publico": 2311,
 "resto": "7 marca, 17:30 (2311)",
+"id_mecz": "1493389",
+"linhas": [
+"Saša Balić 16, Filip Starzyński 40 (k), 59, Bartosz Białek 83 - Conrado 4, Łukasz Zwoliński 23 (k), Jaroslav Mihalík 41, 55"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2504,6 +3331,11 @@
 "hora": "15:00",
 "publico": null,
 "resto": "31 maja, 15:00",
+"id_mecz": "1493390",
+"linhas": [
+"Przemysław Mystkowski 88",
+"bez udziału publiczności / w pierwotnym terminie (15 marca, 15:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2516,6 +3348,11 @@
 "hora": "20:00",
 "publico": null,
 "resto": "30 maja, 20:00",
+"id_mecz": "1493391",
+"linhas": [
+"Tomáš Pekhart 17",
+"bez udziału publiczności / w pierwotnym terminie (14 marca, 20:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2528,6 +3365,11 @@
 "hora": "17:30",
 "publico": null,
 "resto": "31 maja, 17:30",
+"id_mecz": "1493392",
+"linhas": [
+"Flávio Paixão 50 (k), 76, 90 (k), Łukasz Zwoliński 87 - Marko Vejinović 60 (k), 82 (k), Rafał Pietrzak 71 (s)",
+"bez udziału publiczności / w pierwotnym terminie (15 marca, 17:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2540,6 +3382,11 @@
 "hora": "15:00",
 "publico": null,
 "resto": "30 maja, 15:00",
+"id_mecz": "1493393",
+"linhas": [
+"Giórgos Giakoumákis 36",
+"bez udziału publiczności / w pierwotnym terminie (13 marca, 18:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2552,6 +3399,11 @@
 "hora": "17:30",
 "publico": null,
 "resto": "30 maja, 17:30",
+"id_mecz": "1493394",
+"linhas": [
+"Jorge Félix 1, Piotr Parzyszek 11, 64, Patryk Tuszyński 85",
+"bez udziału publiczności / w pierwotnym terminie (14 marca, 17:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2564,6 +3416,11 @@
 "hora": "20:30",
 "publico": null,
 "resto": "29 maja, 20:30",
+"id_mecz": "1493395",
+"linhas": [
+"Dejan Dražić 7, Damjan Bohar 27, Bartosz Białek 42",
+"bez udziału publiczności / w pierwotnym terminie (14 marca, 15:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2576,6 +3433,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "29 maja, 18:00",
+"id_mecz": "1493396",
+"linhas": [
+"Michał Chrapek 90 (k) - Felicio Brown Forbes 83",
+"bez udziału publiczności / w pierwotnym terminie (13 marca, 20:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2588,6 +3450,11 @@
 "hora": "12:30",
 "publico": null,
 "resto": "31 maja, 12:30",
+"id_mecz": "1493397",
+"linhas": [
+"Dawid Kocyła 15 - Adnan Kovačević 30, Marcin Cebula 34, Petteri Forsell 67, Jacek Kiełb 87",
+"bez udziału publiczności / w pierwotnym terminie (16 marca, 18:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2600,6 +3467,12 @@
 "hora": "15:00",
 "publico": null,
 "resto": "7 czerwca, 15:00",
+"id_mecz": "1493398",
+"linhas": [
+"Adam Danch 82, Marko Vejinović 90 - Michał Chrapek 12 (k)",
+"W 90. minucie Marko Vejinović (Arka Gdynia) nie wykorzystał rzutu karnego.",
+"bez udziału publiczności / w pierwotnym terminie (22 marca, 15:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2612,6 +3485,11 @@
 "hora": "20:30",
 "publico": null,
 "resto": "5 czerwca, 20:30",
+"id_mecz": "1493399",
+"linhas": [
+"Erik Jirka 19, 66 - Łukasz Zwoliński 79, 87",
+"bez udziału publiczności / w pierwotnym terminie (20 marca, 20:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2624,6 +3502,11 @@
 "hora": "15:00",
 "publico": null,
 "resto": "6 czerwca, 15:00",
+"id_mecz": "1493400",
+"linhas": [
+"Bartosz Bida 67, Jakov Puljić 90 - Cillian Sheridan 29, Dominik Furman 61 (k)",
+"bez udziału publiczności / w pierwotnym terminie (21 marca, 15:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2636,6 +3519,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "5 czerwca, 18:00",
+"id_mecz": "1493401",
+"linhas": [
+"Petteri Forsell 14 - Sebastian Milewski 65, Jorge Félix 76",
+"bez udziału publiczności / w pierwotnym terminie (22 marca, 12:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2648,6 +3536,11 @@
 "hora": "20:00",
 "publico": null,
 "resto": "6 czerwca, 20:00",
+"id_mecz": "1493402",
+"linhas": [
+"Kamil Drygas 64",
+"bez udziału publiczności / w pierwotnym terminie (21 marca, 20:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2660,6 +3553,11 @@
 "hora": "12:30",
 "publico": null,
 "resto": "7 czerwca, 12:30",
+"id_mecz": "1493403",
+"linhas": [
+"Jarosław Jach 49 - Carlos Moros Gracia 32",
+"w Bełchatowie / bez udziału publiczności / w pierwotnym terminie (20 marca, 18:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2672,6 +3570,11 @@
 "hora": "17:30",
 "publico": null,
 "resto": "7 czerwca, 17:30",
+"id_mecz": "1493404",
+"linhas": [
+"Łukasz Burliga 29 - Tomáš Pekhart 57, 70, Walerian Gwilia 76",
+"bez udziału publiczności / w pierwotnym terminie (22 marca, 17:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2684,6 +3587,11 @@
 "hora": "17:30",
 "publico": null,
 "resto": "6 czerwca, 17:30",
+"id_mecz": "1493405",
+"linhas": [
+"Filip Starzyński 8 (k), 40 (k), Saša Živec 26 - Christian Gytkjær 21, Jakub Kamiński 76, Dani Ramírez 88 (k)",
+"bez udziału publiczności / w pierwotnym terminie (21 marca, 17:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2696,6 +3604,11 @@
 "hora": "20:30",
 "publico": null,
 "resto": "9 czerwca, 20:30",
+"id_mecz": "1493406",
+"linhas": [
+"Jakub Moder 22, Christian Gytkjær 31, Dani Ramírez 57, Jakub Kamiński 61",
+"bez udziału publiczności / w pierwotnym terminie (4 kwietnia, 17:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2708,6 +3621,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "9 czerwca, 18:00",
+"id_mecz": "1493407",
+"linhas": [
+"Łukasz Zwoliński 46 - Pelle van Amersfoort 33, 89, Mario Maloča 51 (s)",
+"bez udziału publiczności / w pierwotnym terminie (5 kwietnia, 17:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2720,6 +3638,11 @@
 "hora": "20:30",
 "publico": null,
 "resto": "10 czerwca, 20:30",
+"id_mecz": "1493408",
+"linhas": [
+"Paweł Wszołek 44, Adam Marciniak 50 (s), Luquinhas 57, Mateusz Cholewiak 62, Vamara Sanogo 86 - Adam Danch 1",
+"bez udziału publiczności / w pierwotnym terminie (4 kwietnia, 20:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2732,6 +3655,11 @@
 "hora": "20:30",
 "publico": null,
 "resto": "10 czerwca, 20:30",
+"id_mecz": "1493409",
+"linhas": [
+"Jakov Puljić 12, Arkadiusz Malarz 27 (s), Martin Pospíšil 69 (k)",
+"bez udziału publiczności / w pierwotnym terminie (4 kwietnia, 15:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2744,6 +3672,10 @@
 "hora": "18:00",
 "publico": null,
 "resto": "9 czerwca, 18:00",
+"id_mecz": "1493410",
+"linhas": [
+"bez udziału publiczności / w pierwotnym terminie (3 kwietnia, 20:30) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2756,6 +3688,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "10 czerwca, 18:00",
+"id_mecz": "1493411",
+"linhas": [
+"Jakub Błaszczykowski 10 (k), Rafał Janicki 77, Vukan Savićević 88 - Petr Schwarz 59, Felicio Brown Forbes 68 (k)",
+"bez udziału publiczności / w pierwotnym terminie (5 kwietnia, 15:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2768,6 +3705,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "10 czerwca, 18:00",
+"id_mecz": "1493412",
+"linhas": [
+"Damian Michalski 37 - Róbert Pich 71, Przemysław Płacheta 86",
+"bez udziału publiczności / w pierwotnym terminie (6 kwietnia, 18:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2780,6 +3722,11 @@
 "hora": "20:30",
 "publico": null,
 "resto": "9 czerwca, 20:30",
+"id_mecz": "1493413",
+"linhas": [
+"Damjan Bohar 78 (k) - Ľubomír Guldan 34 (s)",
+"bez udziału publiczności / w pierwotnym terminie (3 kwietnia, 18:00) odwołany z powodu zagrożenia epidemicznego"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2792,6 +3739,10 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493414",
+"linhas": [
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2804,6 +3755,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493415",
+"linhas": [
+"Pelle van Amersfoort 83 - Mateusz Szwoch 70",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2816,6 +3772,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493416",
+"linhas": [
+"Jesús Jiménez 29, Igor Angulo 59",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2828,6 +3789,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493417",
+"linhas": [
+"Piotr Parzyszek 24 (k), Tom Hateley 85 (k)",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2840,6 +3806,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493418",
+"linhas": [
+"Christian Gytkjær 48, 65 (k), 68",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2852,6 +3823,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493419",
+"linhas": [
+"Santeri Hostikka 4 - Maciej Gajos 30",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2864,6 +3840,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493420",
+"linhas": [
+"Tomáš Petrášek 47, Felicio Brown Forbes 73 - Bartosz Białek 60",
+"w Bełchatowie / bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2876,6 +3857,11 @@
 "hora": "18:00",
 "publico": null,
 "resto": "14 czerwca, 18:00",
+"id_mecz": "1493421",
+"linhas": [
+"Filip Marković 4, Dino Štiglec 17, Przemysław Płacheta 23, Erik Expósito 74",
+"bez udziału publiczności"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2888,6 +3874,10 @@
 "hora": "17:30",
 "publico": 5220,
 "resto": "21 czerwca, 17:30 (5220)",
+"id_mecz": "1583823",
+"linhas": [
+"Walerian Gwilia 35, 53"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2900,6 +3890,10 @@
 "hora": "15:00",
 "publico": 3185,
 "resto": "21 czerwca, 15:00 (3185)",
+"id_mecz": "1583824",
+"linhas": [
+"Damian Węglarz 76 (s) - Ivan Runje 23, Bartosz Bida 73"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2912,6 +3906,10 @@
 "hora": "17:30",
 "publico": 1193,
 "resto": "20 czerwca, 17:30 (1193)",
+"id_mecz": "1583825",
+"linhas": [
+"Jakub Moder 66, Pedro Tiba 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2924,6 +3922,11 @@
 "hora": "12:30",
 "publico": 994,
 "resto": "21 czerwca, 12:30 (994)",
+"id_mecz": "1583826",
+"linhas": [
+"Kenny Saief 27",
+"W 36. minucie Łukasz Zwoliński (Lechia Gdańsk) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2936,6 +3939,10 @@
 "hora": "20:30",
 "publico": 4173,
 "resto": "19 czerwca, 20:30 (4173)",
+"id_mecz": "1583827",
+"linhas": [
+"Giórgos Giakoumákis 18, Ognjen Gnjatić 86 (s), Igor Angulo 90 - Petteri Forsell 59, Grzegorz Szymusik 79"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2948,6 +3955,11 @@
 "hora": "20:00",
 "publico": 769,
 "resto": "20 czerwca, 20:00 (769)",
+"id_mecz": "1583828",
+"linhas": [
+"Kamil Kościelny 20, David Tijanić 55, Igor Sapała 78 - Aleksander Buksa 72",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2960,6 +3972,10 @@
 "hora": "18:00",
 "publico": 857,
 "resto": "19 czerwca, 18:00 (857)",
+"id_mecz": "1583829",
+"linhas": [
+"Damjan Bohar 45"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2972,6 +3988,7 @@
 "hora": "15:00",
 "publico": 699,
 "resto": "20 czerwca, 15:00 (699)",
+"id_mecz": "1583830",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2984,6 +4001,7 @@
 "hora": "20:30",
 "publico": 3636,
 "resto": "24 czerwca, 20:30 (3636)",
+"id_mecz": "1583831",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -2996,6 +4014,10 @@
 "hora": "19:00",
 "publico": 4416,
 "resto": "25 czerwca, 19:00 (4416)",
+"id_mecz": "1583832",
+"linhas": [
+"Przemysław Płacheta 60, 79, Erik Expósito 62 - Rafael Lopes 47, 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3008,6 +4030,10 @@
 "hora": "18:00",
 "publico": 3967,
 "resto": "24 czerwca, 18:00 (3967)",
+"id_mecz": "1583833",
+"linhas": [
+"Flávio Paixão 74 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3020,6 +4046,7 @@
 "hora": "20:30",
 "publico": 5113,
 "resto": "24 czerwca, 20:30 (5113)",
+"id_mecz": "1583834",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3032,6 +4059,10 @@
 "hora": "20:30",
 "publico": 871,
 "resto": "23 czerwca, 20:30 (871)",
+"id_mecz": "1583835",
+"linhas": [
+"Jan Sobociński 85 - Stávros Vassilantonópoulos 44, Igor Angulo 59 (k), Giórgos Giakoumákis 61"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3044,6 +4075,10 @@
 "hora": "20:30",
 "publico": 4016,
 "resto": "23 czerwca, 20:30 (4016)",
+"id_mecz": "1583836",
+"linhas": [
+"Jakub Błaszczykowski 19 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3056,6 +4091,10 @@
 "hora": "18:00",
 "publico": 1336,
 "resto": "23 czerwca, 18:00 (1336)",
+"id_mecz": "1583837",
+"linhas": [
+"Piotr Malinowski 5"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3068,6 +4107,10 @@
 "hora": "18:00",
 "publico": 1492,
 "resto": "23 czerwca, 18:00 (1492)",
+"id_mecz": "1583838",
+"linhas": [
+"Michał Nalepa 22 (k), Maciej Jankowski 42, 69 - Bartosz Białek 45, Dejan Dražić 66"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3080,6 +4123,10 @@
 "hora": "17:30",
 "publico": 5550,
 "resto": "27 czerwca, 17:30 (5550)",
+"id_mecz": "1583839",
+"linhas": [
+"Maciej Rosołek 84 - Jorge Félix 59 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3092,6 +4139,10 @@
 "hora": "17:30",
 "publico": 5781,
 "resto": "28 czerwca, 17:30 (5781)",
+"id_mecz": "1583840",
+"linhas": [
+"Israel Puerto 76, Jakub Łabojko 85 - Christian Gytkjær 17, Jakub Moder 82 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3104,6 +4155,10 @@
 "hora": "18:00",
 "publico": 2812,
 "resto": "29 czerwca, 18:00 (2812)",
+"id_mecz": "1583841",
+"linhas": [
+"Benedikt Zech 22 (s), Pelle van Amersfoort 76 - Ricardo Nunes 90"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3116,6 +4171,10 @@
 "hora": "15:00",
 "publico": 2866,
 "resto": "28 czerwca, 15:00 (2866)",
+"id_mecz": "1583842",
+"linhas": [
+"Jakov Puljić 45 - Łukasz Zwoliński 47, 74"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3128,6 +4187,10 @@
 "hora": "20:00",
 "publico": 4268,
 "resto": "27 czerwca, 20:00 (4268)",
+"id_mecz": "1583843",
+"linhas": [
+"Alon Turgeman 47"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3140,6 +4203,10 @@
 "hora": "15:00",
 "publico": 680,
 "resto": "27 czerwca, 15:00 (680)",
+"id_mecz": "1583844",
+"linhas": [
+"Cillian Sheridan 19, Piotr Tomasik 38"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3152,6 +4219,11 @@
 "hora": "18:00",
 "publico": 730,
 "resto": "26 czerwca, 18:00 (730)",
+"id_mecz": "1583845",
+"linhas": [
+"Kamil Piątkowski 29, Petr Schwarz 43, Kamil Kościelny 65 - Patryk Kun 56 (s), Marcus Vinícius 81",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3164,6 +4236,10 @@
 "hora": "20:30",
 "publico": 885,
 "resto": "26 czerwca, 20:30 (885)",
+"id_mecz": "1583846",
+"linhas": [
+"Jewgienij Baszkirow 21, 67 - Petteri Forsell 45"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3176,6 +4252,10 @@
 "hora": "17:30",
 "publico": 8167,
 "resto": "4 lipca, 17:30 (8167)",
+"id_mecz": "1583847",
+"linhas": [
+"Kamil Jóźwiak 24, Jakub Kamiński 29 - Igor Lewczuk 71"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3188,6 +4268,10 @@
 "hora": "17:30",
 "publico": 1471,
 "resto": "5 lipca, 17:30 (1471)",
+"id_mecz": "1583848",
+"linhas": [
+"Piotr Parzyszek 36"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3200,6 +4284,10 @@
 "hora": "15:00",
 "publico": 952,
 "resto": "5 lipca, 15:00 (952)",
+"id_mecz": "1583849",
+"linhas": [
+"Kamil Drygas 3, Adam Frączczak 35 (k) - Tomáš Přikryl 82, Jakov Puljić 90 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3212,6 +4300,10 @@
 "hora": "20:00",
 "publico": 4768,
 "resto": "4 lipca, 20:00 (4768)",
+"id_mecz": "1583850",
+"linhas": [
+"Rafael Lopes 48, Michal Sipľak 70, Sergiu Hanca 90 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3224,6 +4316,11 @@
 "hora": "18:00",
 "publico": 657,
 "resto": "6 lipca, 18:00 (657)",
+"id_mecz": "1583851",
+"linhas": [
+"Hubert Adamczyk 68",
+"W 82. minucie Dominik Furman (Wisła Płock) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3236,6 +4333,11 @@
 "hora": "15:00",
 "publico": 711,
 "resto": "4 lipca, 15:00 (711)",
+"id_mecz": "1583852",
+"linhas": [
+"Fran Tudor 69 - Ľubomír Guldan 10, Damjan Bohar 43",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3248,6 +4350,10 @@
 "hora": "20:30",
 "publico": 1046,
 "resto": "3 lipca, 20:30 (1046)",
+"id_mecz": "1583853",
+"linhas": [
+"Themistoklís Tzimópoulos 81 - Michał Nalepa 6"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3260,6 +4366,12 @@
 "hora": "18:00",
 "publico": 928,
 "resto": "3 lipca, 18:00 (928)",
+"id_mecz": "1583854",
+"linhas": [
+"Pirulo 9 - Alon Turgeman 45, 52 (k)",
+"W 64. minucie Rafał Boguski (Wisła Kraków) nie wykorzystał rzutu karnego.",
+"żółtą kartką został także ukarany rezerwowy zawodnik gospodarzy - Dawid Arndt"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3272,6 +4384,10 @@
 "hora": "17:30",
 "publico": 7200,
 "resto": "11 lipca, 17:30 (7200)",
+"id_mecz": "1583855",
+"linhas": [
+"Tomáš Pekhart 23, Walerian Gwilia 75"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3284,6 +4400,10 @@
 "hora": "17:30",
 "publico": 6432,
 "resto": "12 lipca, 17:30 (6432)",
+"id_mecz": "1583856",
+"linhas": [
+"Dani Ramírez 5, Robert Gumny 22, Kamil Jóźwiak 45 - Omran Haydary 42, Zé Gomes 47"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3296,6 +4416,10 @@
 "hora": "15:00",
 "publico": 1439,
 "resto": "12 lipca, 15:00 (1439)",
+"id_mecz": "1583857",
+"linhas": [
+"Piotr Parzyszek 12, Jorge Félix 14"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3308,6 +4432,10 @@
 "hora": "12:30",
 "publico": 5668,
 "resto": "12 lipca, 12:30 (5668)",
+"id_mecz": "1583858",
+"linhas": [
+"Israel Puerto 29, Przemysław Płacheta 45 - Adam Frączczak 23 (k), Kacper Smoliński 84"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3320,6 +4448,10 @@
 "hora": "20:30",
 "publico": 3869,
 "resto": "10 lipca, 20:30 (3869)",
+"id_mecz": "1583859",
+"linhas": [
+"Igor Angulo 20, 71, Jarosław Jach 60 (s), Jesús Jiménez 86 - Petr Schwarz 4 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3332,6 +4464,10 @@
 "hora": "18:00",
 "publico": 1224,
 "resto": "10 lipca, 18:00 (1224)",
+"id_mecz": "1583860",
+"linhas": [
+"Mateusz Szwoch 49"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3344,6 +4480,11 @@
 "hora": "20:00",
 "publico": 4223,
 "resto": "11 lipca, 20:00 (4223)",
+"id_mecz": "1583861",
+"linhas": [
+"Alon Turgeman 7 - Daniel Szelągowski 34",
+"W 18. minucie Alon Turgeman (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3356,6 +4497,10 @@
 "hora": "15:00",
 "publico": 1579,
 "resto": "11 lipca, 15:00 (1579)",
+"id_mecz": "1583862",
+"linhas": [
+"Marcus Vinícius 19, Michał Nalepa 41 (k), Maciej Jankowski 45 - Samu Corral 55, Łukasz Sekulski 85"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3368,6 +4513,7 @@
 "hora": "20:30",
 "publico": 5747,
 "resto": "15 lipca, 20:30 (5747)",
+"id_mecz": "1583863",
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3380,6 +4526,10 @@
 "hora": "20:30",
 "publico": 3216,
 "resto": "15 lipca, 20:30 (3216)",
+"id_mecz": "1583864",
+"linhas": [
+"Đorđe Crnomarković 80 (s) - Christian Gytkjær 25, Filip Marchwiński 72"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3392,6 +4542,11 @@
 "hora": "20:30",
 "publico": 859,
 "resto": "15 lipca, 20:30 (859)",
+"id_mecz": "1583865",
+"linhas": [
+"Tomás Podstawski 21",
+"W 90. minucie Gerard Badía (Piast Gliwice) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3404,6 +4559,10 @@
 "hora": "20:30",
 "publico": 3315,
 "resto": "15 lipca, 20:30 (3315)",
+"id_mecz": "1583866",
+"linhas": [
+"Taras Romanczuk 12, Jakov Puljić 72 - Márk Tamás 41"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3416,6 +4575,10 @@
 "hora": "20:30",
 "publico": 1872,
 "resto": "14 lipca, 20:30 (1872)",
+"id_mecz": "1583867",
+"linhas": [
+"Marcus Vinícius 48 - Michał Koj 13, Alasana Manneh 82"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3428,6 +4591,10 @@
 "hora": "20:30",
 "publico": 1153,
 "resto": "14 lipca, 20:30 (1153)",
+"id_mecz": "1583868",
+"linhas": [
+"Filip Starzyński 31, Saša Živec 38, Łukasz Poręba 57 - Alon Turgeman 9"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3440,6 +4607,10 @@
 "hora": "20:30",
 "publico": 968,
 "resto": "14 lipca, 20:30 (968)",
+"id_mecz": "1583869",
+"linhas": [
+"Michał Trąbka 16, Samu Corral 51, 71 - Samu Corral 13 (s), Maciej Wolski 39 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3452,6 +4623,10 @@
 "hora": "20:30",
 "publico": 727,
 "resto": "14 lipca, 20:30 (727)",
+"id_mecz": "1583870",
+"linhas": [
+"Ángel García 30, Dawid Kocyła 41, 44 - Alan Uryga 1 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3464,6 +4639,10 @@
 "hora": "17:30",
 "publico": 6255,
 "resto": "19 lipca, 17:30 (6255)",
+"id_mecz": "1583871",
+"linhas": [
+"Damian Warchoł 90 - Marcin Listkowski 38, Adam Frączczak 81"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3476,6 +4655,10 @@
 "hora": "17:30",
 "publico": 1961,
 "resto": "19 lipca, 17:30 (1961)",
+"id_mecz": "1583872",
+"linhas": [
+"Tomasz Jodłowiec 74 - Mateusz Wdowiak 29"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3488,6 +4671,10 @@
 "hora": "17:30",
 "publico": 6723,
 "resto": "19 lipca, 17:30 (6723)",
+"id_mecz": "1583873",
+"linhas": [
+"Krzysztof Mączyński 19 - Omran Haydary 17, Márk Tamás 56 (s)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3500,6 +4687,10 @@
 "hora": "17:30",
 "publico": 8483,
 "resto": "19 lipca, 17:30 (8483)",
+"id_mecz": "1583874",
+"linhas": [
+"Pedro Tiba 6, Christian Gytkjær 13, 39, Jakub Kamiński 31"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3512,6 +4703,10 @@
 "hora": "17:30",
 "publico": 4217,
 "resto": "18 lipca, 17:30 (4217)",
+"id_mecz": "1583875",
+"linhas": [
+"Bartosz Białek 12, Filip Starzyński 67 (k)"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3524,6 +4719,11 @@
 "hora": "17:30",
 "publico": 4623,
 "resto": "18 lipca, 17:30 (4623)",
+"id_mecz": "1583876",
+"linhas": [
+"Oskar Zawada 41",
+"W 67. minucie Marcin Wasilewski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3536,6 +4736,11 @@
 "hora": "17:30",
 "publico": 783,
 "resto": "18 lipca, 17:30 (783)",
+"id_mecz": "1583877",
+"linhas": [
+"Sebastian Musiolik 84, Felicio Brown Forbes 90 - Alan Uryga 39",
+"w Bełchatowie"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 },
@@ -3548,6 +4753,10 @@
 "hora": "17:30",
 "publico": 1519,
 "resto": "18 lipca, 17:30 (1519)",
+"id_mecz": "1583878",
+"linhas": [
+"Iwo Kaczmarski 72, Daniel Szelągowski 89"
+],
 "pagina": "PKO Ekstraklasa 2019/2020",
 "url": "http://www.90minut.pl/liga/1/liga10549.html"
 }

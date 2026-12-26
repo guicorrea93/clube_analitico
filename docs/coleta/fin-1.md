@@ -7,6 +7,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 **Total:** 13060 jogos (5732 com data, 4663 com rodada), 40422 gols (2830 com autor), 159 clubes. A ESPN tem a liga ("fin.1"), mas sem nenhum jogo: sem cartões.
 
 **Fontes:**
+- Artilheiros (ajustes de 25/12/2026): votam a lista da RSSSF (tablesf/fintops.html, a principal; as da 1ª fase e da liga interna da SPL ficam fora), a ficha de cada artigo e as listas "Top scorers" dos artigos "Mestaruussarja" e "Veikkausliiga" (en), a lista "Maalikuninkaat" do "Veikkausliiga" (fi), as estatísticas de cada edição do ogol (desde 2008; antes ele não tem os autores dos gols) e a lista do transfermarkt (só nas temporadas de fase única: nas outras ela é só da 1ª fase). Duas fontes de sites diferentes que concordam valem contra uma (PE-T2; o artigo da temporada e a lista na mesma Wikipédia contam como um site); o nome é o da Wikipédia em inglês e o clube o que mais fontes dão, entre os da classificação (`artilheiros`, `coleta/fin-1/artilheiros_fontes.py`);
 - Wikipédia (fi): os artigos da era de copa ("Jalkapallon suomenmestaruuskilpailut 1908" a 1929, 1942, 1945 a 1947; "Jalkapallon cup-kilpailu 1940"), com as tabelas de cada rodada, as chaves ({{4RoundBracket-Byes}}, {{Turnauspuu16}}) e as fichas ({{Jalkapallo-ottelu}}: data, estádio, público, árbitro, autores dos gols), e as ligas internas da SPL de 1945 a 1947 (tabela e matriz {{Fb r}}); leitor `coleta/fin-1/wiki_fi.py`;
 - ogol (zerozero: "liga-finlandesa"): base dos jogos em 1991, 1992, 2000, 2001 e desde 2003, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-fin-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1930 a 1990 e de 1993 a 1999 e 2002; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas);
@@ -290,6 +291,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 1944
 
 - 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): Vasa IFK 5-1 TPS
+- artilheiro: Urho Teräs 9 (RSSSF (tablesf/fintops.html), Wikipédia (Mestaruussarja, Top scorers)); Leo Turunen 9 (RSSSF (tablesf/fintops.html), Wikipédia (Mestaruussarja, Top scorers)), com fontes de dois sites ou mais; ficam de fora: Urho Teräs 14 (Wikipédia (1944 Mestaruussarja) ficha), uma fonte só (ou um site só); Leo Turunen 14 (Wikipédia (1944 Mestaruussarja) ficha), uma fonte só (ou um site só)
+- artilheiro Leo Turunen: clube Sudet (outras fontes: HJK)
 
 ### 1945
 
@@ -410,7 +413,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1968
 
-- sem ocorrências
+- artilheiro: as fontes divergem e nenhuma versão tem duas fontes (fica sem artilheiro): Tommy Lindholm 22 (RSSSF (tablesf/fintops.html)); Tommy Lindholm 23 (Wikipédia (Mestaruussarja, Top scorers))
 
 ### 1969
 
@@ -531,6 +534,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - mata-mata do título (RSSSF, finhist.html): 17 jogos; campeão HJK, vice Kuusysi, 3º MP
 - 1 jogo(s) de desempate depois da tabela (fase "Desempate", fora dos números da liga; RSSSF, finhist.html): OTP 2-1 KPV
 - play-off do título: HJK campeão e Kuusysi vice (a liga: Kuusysi em 1º); a classificação traz os dois em 1º e 2º, depois a ordem da liga
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Marek Czakon 16
+- artilheiro: Marek Czakon 16 (RSSSF (tablesf/fintops.html), Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat)), com fontes de dois sites ou mais; ficam de fora: Kimmo Tarkkio 16 (RSSSF (tablesf/fintops.html)), uma fonte só (ou um site só)
 
 ### 1991
 
@@ -542,7 +547,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1993
 
-- sem ocorrências
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Antti Sumiala 16
 
 ### 1994
 
@@ -558,7 +563,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1996
 
-- sem ocorrências
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Luiz António 13
 
 ### 1997
 
@@ -566,12 +571,14 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 1998
 
+- D-228: 110 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 135 de 135 jogos da matriz com a rodada (25 com a data)
 - PK-35 não está na temporada seguinte, mas não caiu: o PK-35 virou o Jokerit antes de 1999 (RSSSF, fin99.html: "PK-35 Helsinki changed name to Jokerit Helsinki before this season"; finhist.html: "a new club founded on the divisional place of PK-35 Helsinki"); a Wikipédia tem artigos separados para os dois
 
 ### 1999
 
 - RSSSF rodada a rodada: 160 de 172 jogos da matriz com a rodada (160 com a data)
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Valeriy Popovich 20
 
 ### 2000
 
@@ -585,6 +592,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 ### 2002
 
 - RSSSF rodada a rodada: 160 de 160 jogos da matriz com a rodada (160 com a data)
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Petteri Kaijasilta 13
 
 ### 2003
 
@@ -661,16 +669,19 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 - RoPS x FC Lahti (2013-04-21): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - 8 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: KuPS x RoPS, ogol 2013-05-18, RSSSF 2013-05-17)
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 4 jogos: RoPS x FC Lahti (2013-04-21): 15:00, do football-data; o ogol dá 18:30; IFK Mariehamn x HJK (2013-06-27): 18:45, do football-data; o ogol dá 18:30; RoPS x Jaro (2013-08-03): 16:00, do football-data (o ogol não tem a hora); IFK Mariehamn x MyPa (2013-09-16): 18:30, do football-data; o ogol dá 19:00
 
 ### 2014
 
 - IFK Mariehamn x VPS (2014-04-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - HJK x RoPS (2014-10-26): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 0-3, que fecha pior com as tabelas
 - RSSSF — HJK x RoPS: ogol 3-0, RSSSF 0-3
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 2 jogos: SJK x TPS (2014-09-21): 16:00, do football-data; o ogol dá 18:30; HJK x RoPS (2014-10-26): 14:00, do football-data; o ogol dá 15:00
 
 ### 2015
 
 - tabela da Wikipédia x jogos — Inter Turku tabela [33, 13, 10, 10, 45, 34, 49] jogos [33, 13, 10, 10, 45, 35, 49] (a tabela da RSSSF fecha com os jogos)
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 6 jogos: SJK x FC Lahti (2015-09-13): 17:30, do football-data; o ogol dá 18:30; FC Lahti x RoPS (2015-10-25): 13:00, do football-data; o ogol dá 14:00; HIFK x Inter Turku (2015-10-25): 13:00, do football-data; o ogol dá 14:00; IFK Mariehamn x VPS (2015-10-25): 13:00, do football-data; o ogol dá 14:00; KTP x Ilves (2015-10-25): 13:00, do football-data; o ogol dá 14:00; KuPS x HJK (2015-10-25): 13:00, do football-data; o ogol dá 14:00
 
 ### 2016
 
@@ -678,6 +689,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - KePS x SJK (2016-04-09): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 2-0, que fecha pior com as tabelas
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: VPS x SJK, ogol 2016-09-21, RSSSF 2016-04-21)
 - nota da tabela sem tradução: 'PK-35 Vantaa were deducted 6 points for overdue debts.'
+- artilheiro: Roope Riski 17 (RSSSF (tablesf/fintops.html), Wikipédia (2016 Veikkausliiga) ficha, Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat), ogol (estatísticas da edição), transfermarkt (torschuetzenliste)), com fontes de dois sites ou mais; ficam de fora: Alfredo Morelos 17 (ogol (estatísticas da edição)), uma fonte só (ou um site só)
 
 ### 2017
 
@@ -686,7 +698,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 
 ### 2018
 
-- sem ocorrências
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 2 jogos: Inter Turku x Honka (2018-10-21): 14:30, do football-data; o ogol dá 14:35; KePS x IFK Mariehamn (2018-10-21): 14:30, do football-data; o ogol dá 14:35
 
 ### 2019
 
@@ -702,14 +714,19 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - football-data — HJK x IFK Mariehamn (2019-10-27): ogol 2-1, 3-0, football-data 1-1
 - football-data — IFK Mariehamn x Honka (2019-10-30): ogol 2-2, football-data 1-2
 - football-data — Honka x IFK Mariehamn (2019-11-03): ogol 1-3, 3-0, football-data 1-0
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 2 jogos: RoPS x HIFK (2019-05-03): 18:30, do football-data; o ogol dá 18:35; Inter Turku x RoPS (2019-05-07): 18:30, do football-data; o ogol dá 18:35
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Filip Valencic 15
 
 ### 2020
 
-- sem ocorrências
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 3 jogos: IFK Mariehamn x Inter Turku (2020-08-05): 18:30, do football-data; o ogol dá 17:30; FC Lahti x Ilves (2020-08-09): 18:30, do football-data; o ogol dá 17:30; HIFK x TPS (2020-08-10): 18:30, do football-data; o ogol dá 17:30
+- artilheiro: Roope Riski 16 (RSSSF (tablesf/fintops.html), Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat), ogol (estatísticas da edição), transfermarkt (torschuetzenliste)), com fontes de dois sites ou mais; ficam de fora: Albion Ademi 12 (Wikipédia (2020 Veikkausliiga) ficha), uma fonte só (ou um site só); Roope Riski 12 (Wikipédia (2020 Veikkausliiga) ficha), uma fonte só (ou um site só)
 
 ### 2021
 
 - 1 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: HJK x Inter Turku, ogol 2021-10-24, RSSSF 2021-10-23)
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Benjamin Källman 10
+- artilheiro: Benjamin Kallman 14 (RSSSF (tablesf/fintops.html), Wikipédia (2021 Veikkausliiga) ficha, Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat), ogol (estatísticas da edição)); Ariel Ngueukam 14 (RSSSF (tablesf/fintops.html), Wikipédia (2021 Veikkausliiga) ficha, Wikipédia (Veikkausliiga, Top scorers), ogol (estatísticas da edição)), com fontes de dois sites ou mais; ficam de fora: Tuco 14 (Wikipédia (fi) (Veikkausliiga, Maalikuninkaat)), uma fonte só (ou um site só)
 
 ### 2022
 
@@ -722,6 +739,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - football-data — AC Oulu x VPS (2022-10-22): ogol 0-6, football-data 0-0
 - football-data — VPS x Haka (2022-10-26): ogol 3-3, football-data 0-3
 - football-data — Haka x VPS (2022-10-30): ogol 0-2, football-data 1-2
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Lee Erwin 14
+- artilheiro: Lee Erwin 20 (RSSSF (tablesf/fintops.html), Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat)), com fontes de dois sites ou mais; ficam de fora: Lee Erwin 17 (ogol (estatísticas da edição)), uma fonte só (ou um site só)
 
 ### 2023
 
@@ -736,6 +755,7 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - football-data — Honka x AC Oulu (2023-10-28): ogol 4-1, football-data 5-0
 - football-data — Honka x VPS (2023-11-01): ogol 1-0, 0-3, football-data 0-1
 - football-data — VPS x Honka (2023-11-05): ogol 0-0, football-data 1-0
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Bojan Radulović 15
 
 ### 2024
 
@@ -750,16 +770,21 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - football-data — Haka x IF Gnistan (2024-10-26): ogol 1-2, football-data 2-2
 - football-data — Haka x SJK (2024-10-30): ogol 2-0, 0-3, football-data 1-2
 - football-data — SJK x Haka (2024-11-02): ogol 2-1, football-data 2-2
+- hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 1 jogo: KuPS x VPS (2024-05-10): 18:00, do football-data; o ogol dá 18:15
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Santeri Haarala 10, Ashley Coffey 10, Mads Borchers 10
+- artilheiro: Ashley Coffey 12 (RSSSF (tablesf/fintops.html), Wikipédia (2024 Veikkausliiga) ficha, Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat), ogol (estatísticas da edição)); Jaime Moreno 12 (RSSSF (tablesf/fintops.html), Wikipédia (2024 Veikkausliiga) ficha, Wikipédia (Veikkausliiga, Top scorers), Wikipédia (fi) (Veikkausliiga, Maalikuninkaat), ogol (estatísticas da edição)), com fontes de dois sites ou mais; ficam de fora: Joakim Latonen 12 (ogol (estatísticas da edição)), uma fonte só (ou um site só)
 
 ### 2025
 
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - 2 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Haka x IF Gnistan, ogol 2025-04-05, RSSSF 2025-06-11)
 - placar diferente na matriz da Wikipédia — Haka x Inter Turku: ogol 0-1; Wikipédia 0-2
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Kasper Paananen 13
 
 ### 2026
 
-- sem ocorrências
+- artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Adeleke Akinyemi 13
+- artilheiro: Mads Borchers 22 (Wikipédia (fi) (Veikkausliiga, Maalikuninkaat), ogol (estatísticas da edição)), com fontes de dois sites ou mais; ficam de fora: Rasmus Karjalainen 7 (Wikipédia (2026 Veikkausliiga) ficha), uma fonte só (ou um site só)
 
 ## Identidade dos clubes
 
@@ -775,4 +800,4 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - **Datas de 1930 a 1990 e de 1993 a 1997:** a matriz não tem as datas e a RSSSF só tem as tabelas (fora os desempates e o mata-mata de 1984, 1985 e 1990, sem data); 1911, 1915 e a copa de 1945 também sem data.
 - **Mando no mata-mata da era de copa:** o artigo em finlandês nem sempre diz quem jogou em casa (a ordem é a dele).
 - **Autores dos gols:** só as rodadas da RSSSF de 1999 a 2001 e de 2004 a 2006 (2002 e 2003 sem os autores) e as fichas das finais na Wikipédia em finlandês; sem cartões (a ESPN não tem os jogos).
-- **Artilheiros:** a lista da RSSSF não foi baixada nesta coleta.
+- **Artilheiros:** fora da liga não há artilheiro (a era de copa, 1940, 1942 e a fase final SPL x TUL de 1945 a 1947: a RSSSF só dá o artilheiro da liga interna da SPL, a 1ª fase, que não é o da temporada inteira). Sem artilheiro, porque as fontes divergem e nenhuma versão tem duas fontes: 1968 (ver as ocorrências).

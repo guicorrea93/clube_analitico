@@ -18,7 +18,8 @@ Uso como biblioteca:
   texto(arq) -> texto sem HTML
   campeoes(texto) -> {"1992/93": "Cwmbran Town", ...}
   tabelas(texto) -> [{"secao": str, "linhas": [{"posicao", "nome", "jogos", ..., "pontos", "ajuste", "resto"}]}]
-  jogos(texto, temporada) -> [{"rodada", "data", "m", "v", "gm", "gv", "nota", "secao", "gols_txt", "publico"}]
+  jogos(texto, temporada) -> [{"rodada", "data", "m", "v", "gm", "gv", "nota", "secao", "gols_txt", "publico",
+                               "intervalo"}] ("intervalo": (1º dia, último, dúvida) da rodada de vários dias, D-228)
   cruzada(texto) -> os jogos da matriz de 1997/98
   autores(txt, gm, gv) -> (gols do mandante, gols do visitante) ou None
 """
@@ -73,6 +74,28 @@ def data_colchete(txt: str | None, temporada: str) -> str | None:
         return None
     mes = mes_de(m.group(1))
     return data_valida(ano_do_mes(temporada, mes), mes, int(m.group(2)))
+
+
+def intervalo_colchete(txt: str | None, temporada: str) -> tuple[str, str, bool] | None:
+    """Intervalo de datas (D-228): "[Sep 18,19]", "[Sep 7-9]", "[Mar 31-Apr 3?]", "[Nov 5/6]" -> (1º dia, último dia, dúvida:
+    o "?" da RSSSF). None se não for um intervalo."""
+    if not txt:
+        return None
+    s = txt.strip().strip("[]").strip()
+    duvida = s.endswith("?")
+    m = re.match(r"^([A-Za-z]+)\.?\s*(\d{1,2})((?:\s*(?:[-,/]|and)\s*(?:[A-Za-z]+\.?\s*)?\d{1,2})+)\s*\??$", s)
+    if not m or not mes_de(m.group(1)):
+        return None
+    m1 = m2 = mes_de(m.group(1))
+    dias = re.findall(r"(?:([A-Za-z]+)\.?\s*)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra and palavra.lower() != "and":
+            if not mes_de(palavra):
+                return None
+            m2 = mes_de(palavra)
+    d1 = data_valida(ano_do_mes(temporada, m1), m1, int(m.group(2)))
+    d2 = data_valida(ano_do_mes(temporada, m2), m2, int(dias[-1][1]))
+    return (d1, d2, duvida) if d1 and d2 and d1 < d2 else None
 
 
 def campeoes(t: str) -> dict[str, str]:
@@ -178,7 +201,7 @@ def jogos(t: str, temporada: str) -> list[dict]:
     "Championship Playoff", "Relegation Playoff" depois)."""
     if re.search(r"(?m)^\s*Results:\s*$", t) and re.search(r"(?m)^\s*\S.*?\s+v\.\s+\S", t):
         return jogos_por_data(t, temporada)
-    res, rodada, data = [], None, None
+    res, rodada, data, iv = [], None, None, None
     secao = ""
     pula_nota = False   # (a nota de um jogo abandonado que continua na linha de baixo)
     for l in _corpo(t):
@@ -191,22 +214,23 @@ def jogos(t: str, temporada: str) -> list[dict]:
             continue
         if SECAO.match(s) and not l[0].isspace():
             secao = SECAO.match(s).group(1).title()
-            rodada, data = None, None
+            rodada, data, iv = None, None, None
             continue
         m = re.match(r"(?i)^(?:round|roudn)\s+(\d+)\b\s*(\[.*\])?", s)
         if m and not l[0].isspace():
             rodada = int(m.group(1))
-            data = data_colchete(m.group(2), temporada)
+            data, iv = data_colchete(m.group(2), temporada), intervalo_colchete(m.group(2), temporada)   # (D-228)
             continue
         m = re.match(r"(?i)^moved matches\s*(\[.*\])?", s)
         if m:
-            rodada, data = None, data_colchete(m.group(1), temporada)
+            rodada, data, iv = None, data_colchete(m.group(1), temporada), intervalo_colchete(m.group(1), temporada)
             continue
         if re.match(r"(?i)^(final tables?|table)\s*:?\s*$", s) or _linha_tab(l):
-            rodada, data = None, None
+            rodada, data, iv = None, None, None
             continue
         if s.startswith("[") and not l[0].isspace():
             data = None if "not played" in s else data_colchete(s, temporada)
+            iv = intervalo_colchete(s, temporada)
             if "not played" in s:
                 data = "nao_jogado"
             continue
@@ -243,7 +267,7 @@ def jogos(t: str, temporada: str) -> list[dict]:
             ((nota or "").strip("() ") if nota and not notas else None)
         res.append({"rodada": rodada, "data": d_jogo or (data if data != "nao_jogado" else None), "m": a.strip(),
                     "v": b.strip(), "gm": int(gm), "gv": int(gv), "nota": nota_txt, "secao": secao, "gols_txt": None,
-                    "publico": None, "_aberto": None})
+                    "publico": None, "_aberto": None, "intervalo": None if d_jogo else iv})
         if nota and "[" in nota and "]" not in nota:
             pula_nota = True
     for j in res:

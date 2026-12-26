@@ -1299,3 +1299,4 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **Rodadas até 1932/33** (só a data).
 - **O grupo de acesso e rebaixamento de 1987/88 a 2002/03** (com clubes da 2ª divisão; fora do escopo).
+- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 ("[May 17-18]", 7 jogos), que vem do ogol: os 7 ficam com o dia exato dele (17 ou 18/05), todos dentro do intervalo. Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com "data entre ...".

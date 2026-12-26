@@ -9,13 +9,14 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1888/89-2024/25, menos 2022/23;
 - football-data.co.uk: base de 2022/23 e 2025/26; de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time (chutes, faltas, escanteios, cartões; 2000/01+);
-- ogol: rodada de cada jogo (só nas temporadas com rodadas fixas: 1992/93, 1993/94 e de 1995/96 em diante) e conferência de placar; calendários guardados em `data/cache/ogol-eng-1/` para os escudos;
+- ogol: rodada de cada jogo (só nas temporadas com rodadas fixas: 1992/93, 1993/94 e de 1995/96 em diante) e conferência de placar; hora onde faltam a da ESPN e a do football-data (PE-55); calendários guardados em `data/cache/ogol-eng-1/` para os escudos;
 - ESPN (liga `eng.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- transfermarkt (calendário de 1992/93 a 2000/01): só para conferir a hora do ogol (PE-55); em `data/coleta/eng-1/transfermarkt/`;
 - RSSSF (engpaul/FLA, Paul Felton e Barry Spencer): tabela final publicada até 2006/07 e matriz de resultados (1888/89-1938/39, menos 1925/26) — conferência jogo a jogo;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições), lista de campeões e lista de artilheiros;
 - BDFutbol (1960/61+): árbitro com o nome completo e estádio onde a ESPN não tem; autores dos 12 jogos em que os gols da ESPN não fecham com o placar (ficha de cada jogo).
 
-**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Londres. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
+**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local de Londres: duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
 | Temporada | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|---|
@@ -147,6 +148,27 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 | 2024/25 | engsoccerdata + ogol + football-data + ESPN + Wikipédia | 20 | 380 (380) | 1115 | 1115 | 1 / 0 | Liverpool | — |
 | 2025/26 | football-data + ogol + ESPN + Wikipédia | 20 | 380 (380) | 1045 | 1045 | 1 / 0 | Arsenal | — |
 
+## Hora do ogol onde faltava (PE-55)
+
+Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
+
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
+|---|---|---|---|---|---|---|---|
+| 1888/89 | 1 | 0 | 0 | — | — | 0 | — |
+| 1963/64 | 1 | 0 | 0 | — | — | 0 | — |
+| 1989/90 | 38 | 0 | 0 | — | — | 0 | — |
+| 1992/93 | 461 | 5 | 1 | 20,0% | transfermarkt | 0 | — |
+| 1993/94 | 462 | 451 | 36 | 8,0% | transfermarkt | 0 | — |
+| 1994/95 | 462 | 15 | 0 | 0,0% | transfermarkt | 0 | — |
+| 1995/96 | 379 | 1 | 0 | 0,0% | transfermarkt | 0 | — |
+| 1996/97 | 380 | 5 | 5 | 100,0% | transfermarkt | 0 | — |
+| 1997/98 | 380 | 4 | 4 | 100,0% | transfermarkt | 0 | — |
+| 1998/99 | 375 | 11 | 0 | 0,0% | transfermarkt | 0 | — |
+| 1999/00 | 378 | 99 | 99 | 100,0% | transfermarkt | 378 | 0 |
+| 2000/01 | 379 | 379 | 375 | 98,9% | transfermarkt | 375 | 4 |
+
+Total: 753 jogos ganharam a hora do ogol; 2943 ficaram sem hora.
+
 ## Conferência e ocorrências, temporada a temporada
 
 ### 1888/89
@@ -157,6 +179,7 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 - placar diferente na matriz da RSSSF — Wolverhampton Wanderers x Everton: base 5-0, RSSSF 4-0
 - tabela publicada x jogos (RSSSF) — Wolverhampton Wanderers tabela [22, 12, 4, 6, 50, 37, 28] jogos [22, 12, 4, 6, 51, 37, 28]
 - tabela publicada x jogos (RSSSF) — Everton tabela [22, 9, 2, 11, 35, 46, 20] jogos [22, 9, 2, 11, 35, 47, 20]
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1889/90
 
@@ -451,6 +474,7 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 ### 1963/64
 
 - sem rodadas fixas nesta temporada (no ogol há clubes com mais de um jogo na mesma "rodada"): a rodada fica vazia e não há tabela rodada a rodada
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1964/65
 
@@ -561,6 +585,7 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 ### 1989/90
 
 - sem rodadas fixas nesta temporada (no ogol há clubes com mais de um jogo na mesma "rodada"): a rodada fica vazia e não há tabela rodada a rodada
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 38 jogos; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1990/91
 
@@ -575,41 +600,46 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 ### 1992/93
 
 - data diferente no ogol em 1 jogos (ex.: Wimbledon x Manchester United: base 1993-05-09, ogol 1993-05-08); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 461 jogos; o ogol bate com a outra fonte (transfermarkt) em 1 de 5 jogos conferidos (20,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1993/94
 
 - 3 datas corrigidas (o 11v11 e o ogol concordam contra a base; conferência da revisão, EN-005): Ipswich Town x Sheffield United (1994-02-26 -> 1994-02-22); Newcastle United x Ipswich Town (1994-03-22 -> 1994-03-23); Wimbledon x Leeds United (1994-03-27 -> 1994-03-26)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 462 jogos; o ogol bate com a outra fonte (transfermarkt) em 36 de 451 jogos conferidos (8,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1994/95
 
 - 2 datas corrigidas (o 11v11 e o ogol concordam contra a base; conferência da revisão, EN-005): Everton x Leeds United (1994-12-04 -> 1994-12-05); Blackburn Rovers x Crystal Palace (1995-04-19 -> 1995-04-20)
 - sem rodadas fixas nesta temporada (no ogol há clubes com mais de um jogo na mesma "rodada"): a rodada fica vazia e não há tabela rodada a rodada
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 462 jogos; o ogol bate com a outra fonte (transfermarkt) em 0 de 15 jogos conferidos (0,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1995/96
 
 - 11 datas corrigidas (o 11v11 e o ogol concordam contra a base; conferência da revisão, EN-005): West Ham United x Manchester United (1996-01-23 -> 1996-01-22); Arsenal x Bolton Wanderers (1996-05-04 -> 1996-05-05); Chelsea x Blackburn Rovers (1996-05-04 -> 1996-05-05); Coventry City x Leeds United (1996-05-04 -> 1996-05-05) ...
 - data diferente no ogol em 1 jogos (ex.: Leeds United x Southampton: base 1996-04-03, ogol 1996-04-30); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 379 jogos; o ogol bate com a outra fonte (transfermarkt) em 0 de 1 jogos conferidos (0,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1996/97
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 380 jogos; o ogol bate com a outra fonte (transfermarkt) em 5 de 5 jogos conferidos (100,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1997/98
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 380 jogos; o ogol bate com a outra fonte (transfermarkt) em 4 de 4 jogos conferidos (100,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1998/99
 
 - 1 datas corrigidas (o 11v11 e o ogol concordam contra a base; conferência da revisão, EN-005): Manchester United x Derby County (1999-02-02 -> 1999-02-03)
 - data diferente no ogol em 1 jogos (ex.: Chelsea x Leeds United: base 1999-05-05, ogol 1999-05-04); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 375 jogos; o ogol bate com a outra fonte (transfermarkt) em 0 de 11 jogos conferidos (0,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1999/00
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 378 jogos; o ogol bate com a outra fonte (transfermarkt) em 99 de 99 jogos conferidos (100,0%): entra a hora do ogol em 378
 
 ### 2000/01
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 379 jogos; o ogol bate com a outra fonte (transfermarkt) em 375 de 379 jogos conferidos (98,9%): entra a hora do ogol em 375; 4 ficam sem hora, porque o transfermarkt dá outra: Everton x Charlton Athletic (2000-08-23: ogol 20:00, transfermarkt 16:00); Southampton x Coventry City (2000-08-23: ogol 19:45, transfermarkt 16:00); Leeds United x Manchester United (2001-03-03: ogol 11:30, transfermarkt 15:00); Newcastle United x Arsenal (2001-05-15: ogol 20:00, transfermarkt 19:45)
 
 ### 2001/02
 
@@ -694,7 +724,7 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 
 ### 2020/21
 
-- sem ocorrências
+- hora diferente na ESPN (20:15) e no football-data (20:00): Chelsea x Brighton & Hove Albion (2021-04-20); fica 20:00 (o ogol dá a mesma)
 
 ### 2021/22
 
@@ -702,19 +732,21 @@ Gerado por `python coleta/eng-1/importar.py`. Pacote em `data/coleta/eng-1/pacot
 
 ### 2022/23
 
-- sem ocorrências
+- hora diferente na ESPN (20:15) e no football-data (20:00): Fulham x Tottenham Hotspur (2023-01-23); fica 20:00 (o ogol dá a mesma)
+- hora diferente na ESPN (15:15) e no football-data (15:00): Tottenham Hotspur x AFC Bournemouth (2023-04-15); fica 15:00 (o ogol dá a mesma)
 
 ### 2023/24
 
-- sem ocorrências
+- hora diferente na ESPN (13:00) e no football-data (12:30): Arsenal x Nottingham Forest (2023-08-12); fica 12:30 (o ogol dá a mesma)
 
 ### 2024/25
 
-- sem ocorrências
+- hora diferente na ESPN (15:15) e no football-data (15:00): Ipswich Town x Everton (2024-10-19); fica 15:15 (o ogol dá a mesma)
 
 ### 2025/26
 
-- sem ocorrências
+- hora diferente na ESPN (19:40) e no football-data (19:30): Crystal Palace x Burnley (2026-02-11); fica 19:40 (o ogol dá a mesma)
+- hora diferente na ESPN (12:45) e no football-data (12:30): Brighton & Hove Albion x Liverpool (2026-03-21); fica 12:30 (o ogol dá a mesma)
 
 ## Identidade dos clubes
 

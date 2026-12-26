@@ -18,8 +18,9 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, de 1996/97 em diante; ficha dos jogos decididos fora de campo; calendários guardados em `data/cache/ogol-por-1/` para os escudos;
 - RSSSF: tabela final e matriz de resultados de 1934/35 a 2004/05 (conferência jogo a jogo), tabela final das temporadas seguintes, lista de campeões e de artilheiros (com o clube);
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
-- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas por time;
+- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido) e estatísticas por time (os arquivos de Portugal não trazem o árbitro);
 - ESPN (liga `por.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
+- transfermarkt: ficha de cada jogo de 1989/90 em diante (revisão PT-020; `coleta/por-1/tm_arbitros.py`, fichas em `data/cache/tm-por-1/`): o árbitro e, nos jogos sem o público da ESPN, o público. Cada ficha é casada pelo par mandante x visitante (único na temporada) e só entra com o mesmo placar (a data diferente fica anotada na temporada, e vale a do pacote); uma grafia por árbitro (a do perfil do transfermarkt, com os acentos), conferida com a ficha do ogol numa amostra de cada temporada;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial, punições e marca de rebaixamento).
 
 **Regras da importação:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (decisão PE-T1; Lisboa, e Açores nos jogos em casa do Santa Clara): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em Lisboa). A hora do ogol só entra de 1996/97 em diante, onde foi conferida (com o transfermarkt e com a ESPN); antes, o transfermarkt quase não tem hora, e a que tem (1935/36 a 1953/54) mostra que o ogol traz a hora local, não a de Brasília. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (até 1944/45 não havia rebaixamento: os participantes saíam dos campeonatos regionais). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente em outra fonte numa temporada em que as tabelas publicadas fecham com o ogol é erro da outra fonte e fica só anotado; quando a outra fonte e as tabelas publicadas concordam contra o ogol, o placar é corrigido (CORRECOES e TRIBUNAL em `importar.py`, com o motivo).
@@ -44,11 +45,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 1820 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 1820 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2342 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 2746 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 3134 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 10% | 0.0 |
-| 2000s | 2796 | 100% | 75% | 100% | 34% | 33% | 0% | 0% | 100% | 1.7 |
-| 2010s | 2796 | 100% | 100% | 100% | 92% | 74% | 0% | 33% | 100% | 5.7 |
-| 2020s | 1836 | 100% | 100% | 100% | 100% | 83% | 0% | 100% | 100% | 5.5 |
+| 1980s | 2746 | 100% | 0% | 100% | 0% | 11% | 11% | 0% | 0% | 0.0 |
+| 1990s | 3134 | 100% | 19% | 100% | 0% | 100% | 100% | 0% | 10% | 0.0 |
+| 2000s | 2796 | 100% | 75% | 100% | 34% | 94% | 100% | 0% | 100% | 1.7 |
+| 2010s | 2796 | 100% | 100% | 100% | 92% | 97% | 99% | 33% | 100% | 5.7 |
+| 2020s | 1836 | 100% | 100% | 100% | 100% | 84% | 100% | 100% | 100% | 5.5 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -220,8 +221,8 @@ Registradas em `coleta/por-1/importar.py`; cada uma também aparece no relatóri
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
-- **1938/39:** Belenenses x Sporting (6ª rodada) em 06/02/1939, um dia depois de os dois jogarem a 5ª: a data é do ogol, o transfermarkt repete e não há terceira fonte (revisão PT-010). Fica a data do ogol
-- **1939/40:** Académico do Porto com dois jogos em 04/02/1940 (x Sporting, 2ª rodada, e Porto x Académico, 3ª): as datas são do ogol, o transfermarkt repete e não há terceira fonte (revisão PT-010). Ficam as do ogol
+- **1938/39:** Belenenses x Sporting (6ª rodada): o ogol e o transfermarkt dão 06/02/1939, um dia depois de os dois jogarem a 5ª; o Diário de Lisboa de 27/02/1939 (p. 2, crônica de Tavares da Silva; casacomum.org, cota 05764.028.07194) conta o jogo "de ontem" nas Salésias, com os gols de Soeiro e Peyroteo, e o de 06/02/1939 (p. 9) só traz a 5ª rodada. Fica 26/02/1939, o dia do resto da 6ª rodada (revisão PT-010)
+- **1939/40:** Académico do Porto com dois jogos em 04/02/1940 (x Sporting, 2ª rodada, e Porto x Académico, 3ª): as datas são do ogol e o transfermarkt repete. O Diário de Lisboa de 05/02/1940 (p. 5; casacomum.org, cota 05766.030.07580) mostra que nesse dia o Sporting jogou com o Belenenses no Lumiar (jogo terminado antes da hora pelo árbitro, por causa da chuva; o ogol tem o Sporting 4-1 Belenenses da 3ª rodada em 21/03/1940); o de 29/01/1940 mostra os jogadores do Sporting na seleção, em Paris, em 28/01/1940. O Académico x Sporting não foi em 04/02/1940, mas nenhuma fonte achada dá o dia certo. Ficam as datas do ogol (revisão PT-010)
 - **1947/48:** a tabela da Wikipédia erra gols, vitórias ou empates de algum clube; a da RSSSF fecha com os jogos (Atlético CP)
 - **1986/87:** Braga x Benfica (31/05/1987): derrota para os dois no tribunal; as tabelas da RSSSF e da Wikipédia en contam o 1-1 de campo e não fecham nesses dois clubes; a da Wikipédia pt conta a decisão (Benfica 48, Braga 25 e 11º)
 - **1990/91:** a tabela da Wikipédia troca os números do Marítimo e do Farense; a da RSSSF fecha com os jogos / a matriz da RSSSF traz trocadas as colunas 13 e 14 (Gil Vicente e Famalicão): desfeita a troca, os 380 placares batem com o ogol
@@ -233,11 +234,15 @@ Registradas em `coleta/por-1/importar.py`; cada uma também aparece no relatóri
 - **2007/08:** Porto com 75 pontos: os 6 descontados em 2008 (caso Apito Final) foram devolvidos em 2017 pelo Conselho de Justiça da FPF, como nas Wikipédias pt e en (decisão D-20 a); União de Leiria com 3 pontos a menos, como na RSSSF (sem fonte da devolução). A ordem é a mesma nos dois casos / Boavista rebaixado pelo caso Apito Final (terminou em 9º); o Paços de Ferreira, 15º, ficou na 1ª divisão
 - **2008/09:** a tabela da RSSSF dá 46 pontos ao Leixões (os jogos dão 45, como na Wikipédia) / Estrela da Amadora rebaixado por dívidas (terminou em 11º); o Belenenses, 15º, ficou na 1ª divisão
 - **2019/20:** a tabela da Wikipédia dá um gol pró e um contra a menos ao Gil Vicente e ao Paços de Ferreira; os jogos fecham com a RSSSF, o football-data e o engsoccerdata / Vitória de Setúbal e Desportivo das Aves rebaixados por não cumprirem as regras de licenciamento; o Portimonense, 17º, ficou na 1ª divisão
+- **1993/94:** árbitro do Belenenses x Vitória de Setúbal (02/06/1994): o transfermarkt dá Hugo Soares Dias Figueiredo (perfil 44053, só este jogo) e o ogol, Manuel Soares Dias; sem terceira fonte, fica o do transfermarkt (revisão PT-020)
+- **2010/11:** árbitro do Sporting x Vitória de Guimarães (08/11/2010): o transfermarkt dá Elmano Santos e o ogol, André Gralha; sem terceira fonte, fica o do transfermarkt (revisão PT-020)
+- **2022/23:** árbitro de 4 jogos (Rio Ave x Portimonense, Chaves x Santa Clara, Paços de Ferreira x Gil Vicente e Vizela x Chaves): o transfermarkt dá Bruno Costa (perfil 37361, Bruno Miguel Martins Costa, AF Braga), outro que o Bruno José Costa (perfil 39767, AF Viana do Castelo) dos outros jogos; o ogol dá Bruno Pires Costa (AF Viana do Castelo) nos dois perfis. Sem terceira fonte, fica o do transfermarkt (revisão PT-020)
 
 ## 8. O que não deu para coletar
 
 - **Autores dos gols e cartões antes da ESPN:** nenhuma fonte em lote traz.
-- **Público e estádio antes da ESPN:** nenhuma fonte em lote.
+- **Público antes de 1989/90 e estádio antes da ESPN:** nenhuma fonte em lote (a ficha do transfermarkt traz o estádio, mas não foi lido).
+- **Árbitro antes de 1989/90:** nenhuma fonte em lote (numa amostra de 3 fichas do transfermarkt por temporada, de 1975/76 a 1988/89, nenhuma traz o árbitro).
 - **Play-offs de manutenção (contra clubes da 2ª divisão):** ficam de fora (entram com a 2ª divisão).
 - **Campeonato de Portugal (1921/22 a 1937/38, em mata-mata):** é outra competição; fica de fora.
 - **Zonas europeias:** a classificação rodada a rodada marca só título e rebaixamento.
@@ -249,9 +254,14 @@ Registradas em `coleta/por-1/importar.py`; cada uma também aparece no relatóri
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
 - Autores dos gols: RSSSF (1999/00-2005/06, onde a soma fecha), ficha do ogol (2001/02, que a RSSSF não traz, e os jogos em que a ESPN falta ou não fecha) e ESPN (2006/07+). Antes de 1999/00, nenhuma fonte em lote. Sem autor ficam 103 jogos de 2001/02 e 27 de 2010/11 (a ficha do ogol também não fecha).
-- Revisão PT-020: árbitro e público só jogo a jogo (transfermarkt, ~11 mil páginas, ou a ficha do ogol); o football-data de Portugal não traz árbitro.
-- Revisão PT-010: Belenenses x Sporting (1938/39) e os dois jogos do Académico do Porto em 04/02/1940 (1939/40) ficam com a data do ogol; o transfermarkt repete o ogol e não há terceira fonte (anotado em EXPLICACOES).
+- Árbitro (revisão PT-020): pela ficha do transfermarkt de cada jogo, de 1989/90 em diante (10.840 dos 10.868 jogos; antes, nenhuma fonte em lote: numa amostra de 1975/76 a 1988/89 nenhuma ficha traz o árbitro). Ficam sem árbitro 28 jogos: 26 fichas sem o árbitro e 2 de placar diferente do pacote (Benfica x Leça e Leça x Boavista, 1995/96). Uma grafia por pessoa (perfil do transfermarkt, com os acentos; correções em GRAFIA e MESMA_PESSOA de coleta/por-1/tm_arbitros.py), conferida com a ficha do ogol em 721 jogos (719 iguais). Onde as duas diferem, fica o transfermarkt, sem terceira fonte: Belenenses x V. Setúbal de 02/06/1994, Sporting x V. Guimarães de 08/11/2010 e 4 jogos de 2022/23 do Bruno Costa (perfil 37361). Público: o da ESPN; nos jogos sem ele, o do transfermarkt (5.750 jogos, de 1989/90 em diante).
+- Revisão PT-010: o Belenenses x Sporting de 1938/39 fica em 26/02/1939, pelo Diário de Lisboa de 27/02/1939 (casacomum.org, cota 05764.028.07194; o ogol e o transfermarkt davam 06/02/1939). O Académico do Porto x Sporting de 1939/40 segue com a data do ogol, 04/02/1940, embora o Diário de Lisboa de 05/02/1940 mostre que nesse dia o Sporting jogou no Lumiar: nenhuma fonte achada dá o dia certo (anotado em EXPLICACOES).
 - Hora (PE-T1): de 1996/97 em diante, na hora de Lisboa (Açores nos jogos em casa do Santa Clara). Antes, o ogol traz a hora local sem converter (1935/36-1953/54, conferido com o transfermarkt) ou o 00:00 (hora desconhecida), e o transfermarkt quase não tem hora. Esses jogos ficam sem hora.
+
+**Com o agente de revisão:** decisões da coleta que ele confere.
+
+- D-228 (intervalo de datas): nenhum caso. As datas são as do ogol, todas de dia exato, ou as das correções; as páginas da RSSSF (port00-port2026) não dão datas ao pacote e não têm intervalo de datas nos jogos da liga.
+- PT-020 (25/12/2026): árbitro de 0 para 10.840 jogos e público de 4.542 para 10.292, pelas fichas do transfermarkt de 1989/90 a 2025/26 (10.864 fichas, casadas pelo par mandante x visitante com o placar conferido). 111 fichas com a data a mais de 1 dia da do pacote ficam anotadas no relatório (65 em 1990/91), e vale a data do pacote.
 
 ## 10. Arquivos
 

@@ -284,10 +284,14 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
 - Datas dos 356 jogos dos anos 1930 que nenhuma fonte tem.
 - Revisão FR-009 (decisão PE-53, 24/12/2026): nos 99 jogos de 1948/49 a 1998/99 em que o transfermarkt e o ogol diferem da base por 1 ou 2 dias, fica a data da base. A lista, com a 3ª fonte quando há (6 jogos, nos artigos de temporada da Wikipédia fr), está no relatório (seção "Datas com 1 ou 2 dias de diferença") e em data/coleta/fra-1/correcoes/datas_1_2_dias.csv. Só o jornal (L'Équipe na Gallica) decidiria, jogo a jogo.
-- Revisão FR-017: 4 pares de jogos em que a Wikipédia fr e o pari-et-gagne.com dão outro mando ou placar (1935/36, 1937/38, 1945/46, 1950/51); fontes divididas (em 1937/38 o ogol e a RSSSF ficam com a base); fica a base (anotado em EXPLICACOES). Só o jornal da época decidiria.
+- Revisão FR-017: em 1935/36 e 1937/38, o jornal do dia seguinte decidiu (Gazette de Lausanne e Journal de Genève). Em 1945/46 (Bordeaux x Sète) e 1950/51 (Lille x Toulouse), a Wikipédia fr e o pari-et-gagne.com dão o outro mando ou placar e fica a base, anotada em EXPLICACOES. Edições do Journal de Genève a conferir no letempsarchives.ch: JDG_1945_09_03 (p. 2?), JDG_1946_01_21, JDG_1950_09_25 (p. 6) e JDG_1951_02_12 (p. 5). Em 25/12/2026 o PDF respondeu 429 em 3 tentativas espaçadas; tentar de novo outro dia com `baixar.py jornais`.
 - Revisão FR-005: a vitória do Marseille sobre o Bordeaux em 27/10/1946 (0-0 no tribunal) vem das tabelas das Wikipédias e fecha com elas; só o L'Équipe de 28/10/1946 decidiria.
 - Árbitro: os arquivos do football-data da França não trazem (revisão FR-022); seria jogo a jogo pelo transfermarkt.
 - Hora (PE-T1, hora de Paris): só em 1996/97 e de 2001/02 em diante. Em 1997/98 e 1998/99 o ogol dá 1 hora a mais que o transfermarkt e a Wikipédia fr. Antes, o ogol quase só tem o 00:00 (hora desconhecida) ou uma hora que não é a de Brasília (1946/47-1950/51). Esses jogos ficam sem hora.
+
+**Com o agente de revisão:** decisões da coleta que ele confere.
+
+- Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos das páginas da RSSSF (fran01, fran02, fran98) são da Division 2 e das copas, e o importador não lê data de jogo da RSSSF; as datas são do engsoccerdata, ogol, football-data e ESPN, com o dia exato.
 
 ## 10. Arquivos
 

@@ -6,7 +6,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 **Total:** 21657 jogos, 59299 gols, 143 clubes. Sem a ESPN: os autores dos gols só nas fichas da Wikipédia do mata-mata de 1921/22 a 1931/32.
 
-**Hora:** a hora local do jogo, no horário de Bucareste (`Europe/Bucharest`; PE-T1): 6243 pelo ogol (no horário de Brasília), 40 pelo football-data (no horário do Reino Unido), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. Conferência: ogol e football-data dão a mesma hora em 3981 de 4069 jogos. 139 horas do ogol ficam de fora (138 passam da meia-noite no horário local e 1 cai antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
+**Hora:** a hora local do jogo, no horário de Bucareste (`Europe/Bucharest`; PE-T1): 2174 pelo ogol (no horário de Brasília), 4109 pelo football-data (no horário do Reino Unido), convertidas por `coleta/comum-europa/fuso.py`. Ordem da PE-57 (Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol. Conferência: ogol e football-data dão a mesma hora em 3981 de 4069 jogos. 139 horas do ogol ficam de fora (138 passam da meia-noite no horário local e 1 cai antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
 
 **Fontes:**
 - Wikipédia (en): tabela final dos torneios de 1909/10 a 1920/21; fichas do mata-mata (data, estádio, árbitro, gols); matriz de resultados da Divizia A (base dos jogos de 1932/33 a 1940/41 e de 1954) e tabelas (ordem oficial, punições);
@@ -609,36 +609,42 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 - jogo do ogol fora do pacote: Rapid București 2-1 Concordia Chiajna de 13/07/2013, que o ogol põe na liga de 2012/13 (fase "POff", com prorrogação): não está na Wikipédia nem na RSSSF, e as tabelas contam 34 jogos de cada clube
 - football-data — Rapid București x Concordia Chiajna (2013-07-13): ogol 0-0, football-data 1-1
+- 5 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Astra Giurgiu x Dinamo București (2012-09-02: football-data 17:00, ogol 18:00; fica 17:00); CFR Cluj x Petrolul Ploiești (2012-09-02: football-data 20:50, ogol 22:00; fica 20:50); FCSB x Oțelul Galați (2012-09-02: football-data 18:55, ogol 20:00; fica 18:55); FCSB x Astra Giurgiu (2012-12-10: football-data 20:30, ogol 19:00; fica 20:30); Politehnica Iași (2010) x FC Vaslui (2013-05-30: football-data 18:00, ogol 20:30; fica 18:00)
 
 ### 2013/14
 
 - placar diferente na matriz da Wikipédia — Petrolul Ploiești x Concordia Chiajna: ogol 2-0; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Petrolul Ploiești x Corona Brașov: ogol 3-0; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — FC Vaslui x Concordia Chiajna: ogol 0-0; Wikipédia 1-0
+- 19 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Ceahlăul Piatra Neamț x Pandurii Târgu Jiu (2013-08-11: football-data 19:00, ogol 17:00; fica 19:00); CFR Cluj x Pandurii Târgu Jiu (2013-09-22: football-data 19:30, ogol 20:30; fica 19:30); Concordia Chiajna x Astra Giurgiu (2013-10-05: football-data 17:00, ogol 19:00; fica 17:00); Corona Brașov x FC Vaslui (2013-10-18: football-data 19:45, ogol 20:30; fica 19:45); Concordia Chiajna x FC Vaslui (2013-12-13: football-data 17:30, ogol 18:30; fica 17:30); e mais 14
 
 ### 2014/15
 
 - rebaixados (Ceahlăul Piatra Neamț, FC Brașov, Gaz Metan Mediaș, Oțelul Galați, Rapid București, Universitatea Cluj) diferentes da marca da Wikipédia (Gaz Metan Mediaș)
+- 15 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Politehnica Iași (2010) x Concordia Chiajna (2014-09-26: football-data 21:00, ogol 18:30; fica 21:00); Pandurii Târgu Jiu x Oțelul Galați (2014-09-29: football-data 18:30, ogol 21:00; fica 18:30); Pandurii Târgu Jiu x Concordia Chiajna (2014-11-04: football-data 17:00, ogol 18:30; fica 17:00); Rapid București x Politehnica Iași (2010) (2014-11-04: football-data 15:00, ogol 21:00; fica 15:00); Concordia Chiajna x FCSB (2014-11-09: football-data 20:00, ogol 20:30; fica 20:00); e mais 10
 
 ### 2015/16
 
-- sem ocorrências
+- 7 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Universitatea Craiova x Astra Giurgiu (2015-07-26: football-data 18:30, ogol 18:25; fica 18:30); Universitatea Craiova x FCSB (2015-08-23: football-data 18:00, ogol 18:30; fica 18:00); FCV Farul Constanța x Petrolul Ploiești (2015-09-26: football-data 20:00, ogol 21:00; fica 20:00); Universitatea Craiova x Pandurii Târgu Jiu (2015-09-26: football-data 17:00, ogol 17:30; fica 17:00); Concordia Chiajna x Dinamo București (2015-09-28: football-data 21:00, ogol 22:00; fica 21:00); e mais 2
 
 ### 2016/17
 
 - ASA 2013 Târgu Mureș x Pandurii Târgu Jiu (2016-12-18): SUSP no ogol; fica 3-0 pela matriz da Wikipédia
+- 5 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): ASA 2013 Târgu Mureș x Gaz Metan Mediaș (2016-10-30: football-data 18:00, ogol 19:00; fica 18:00); Politehnica Iași (2010) x FCSB (2016-10-30: football-data 20:30, ogol 21:30; fica 20:30); FC Botoșani x ACS Poli Timișoara (2016-10-31: football-data 20:30, ogol 21:30; fica 20:30); FCV Farul Constanța x FC Voluntari (2016-10-31: football-data 18:00, ogol 19:00; fica 18:00); FC Voluntari x ASA 2013 Târgu Mureș (2017-04-08: football-data 14:30, ogol 14:40; fica 14:30)
 
 ### 2017/18
 
+- 3 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): CFR Cluj x Gaz Metan Mediaș (2017-10-29: football-data 18:00, ogol 19:00; fica 18:00); Dinamo București x FCV Farul Constanța (2017-10-30: football-data 20:45, ogol 21:45; fica 20:45); Sepsi OSK x FC Botoșani (2017-10-30: football-data 18:00, ogol 19:00; fica 18:00)
 - artilheiro por dois clubes na temporada (Viitorul/CFR Cluj): fica o primeiro, Viitorul
 
 ### 2018/19
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Politehnica Iași (2010)', 'FC Voluntari'])
+- 16 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Dinamo București x FCV Farul Constanța (2018-08-13: football-data 21:00, ogol 21:05; fica 21:00); Gaz Metan Mediaș x Universitatea Craiova (2018-09-15: football-data 21:00, ogol 21:05; fica 21:00); Dunărea Călărași x Gaz Metan Mediaș (2018-10-28: football-data 14:00, ogol 15:00; fica 14:00); Sepsi OSK x CFR Cluj (2018-10-28: football-data 21:00, ogol 22:00; fica 21:00); Concordia Chiajna x Dinamo București (2018-10-29: football-data 21:00, ogol 22:00; fica 21:00); e mais 11
 
 ### 2019/20
 
-- sem ocorrências
+- 8 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): FCSB x FCV Farul Constanța (2019-09-01: football-data 21:00, ogol 21:05; fica 21:00); Academica Clinceni x Astra Giurgiu (2019-09-13: football-data 17:30, ogol 18:00; fica 17:30); Academica Clinceni x Universitatea Craiova (2019-10-27: football-data 15:00, ogol 16:00; fica 15:00); Dinamo București x FCV Farul Constanța (2019-10-27: football-data 20:30, ogol 21:30; fica 20:30); Sepsi OSK x Gaz Metan Mediaș (2019-11-10: football-data 16:00, ogol 16:05; fica 16:00); e mais 3
 
 ### 2020/21
 
@@ -646,6 +652,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - football-data — Chindia Târgoviște x FCV Farul Constanța (2021-05-27): ogol 1-1, 0-2, football-data 2-3
 - football-data — Sepsi OSK x FCV Farul Constanța (2021-05-30): ogol 1-1, football-data 1-0
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (media) difere em 2 posições (ex.: ['UTA Arad', 'FCV Farul Constanța'])
+- 8 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Argeș Pitești x FC Botoșani (2020-08-21: football-data 18:15, ogol 17:15; fica 18:15); Astra Giurgiu x FCSB (2020-08-22: football-data 21:00, ogol 20:00; fica 21:00); FCV Farul Constanța x UTA Arad (2020-08-22: football-data 15:30, ogol 14:30; fica 15:30); Sepsi OSK x Universitatea Craiova (2020-08-22: football-data 18:00, ogol 17:00; fica 18:00); Academica Clinceni x CFR Cluj (2020-08-23: football-data 18:00, ogol 17:00; fica 18:00); e mais 3
 
 ### 2021/22
 
@@ -672,12 +679,14 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - football-data — Oțelul Galați x Universitatea Cluj (2024-05-19): ogol 1-1, 1-0, football-data 0-2
 - football-data — Universitatea Craiova x Universitatea Cluj (2024-05-26): ogol 2-2, football-data 2-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Dinamo București', 'FC Botoșani'])
+- 1 jogo com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Oțelul Galați x Sepsi OSK (2023-12-12: football-data 20:45, ogol 17:00; fica 20:45)
 
 ### 2024/25
 
 - placar diferente na matriz da Wikipédia — UTA Arad x Politehnica Iași (2010): ogol 0-0; Wikipédia 0-0, 0-4
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Petrolul Ploiești', 'UTA Arad'])
 - hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: Oțelul Galați x Unirea Slobozia (2025-04-18, 19:00 no ogol)
+- 1 jogo com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Universitatea Cluj x CFR Cluj (2024-12-09: football-data 20:30, ogol 22:00; fica 20:30)
 
 ### 2025/26
 

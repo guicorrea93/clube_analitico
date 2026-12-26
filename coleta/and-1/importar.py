@@ -7,7 +7,8 @@ fonte do placar) e, desde 2008/09, a data, a hora e a rodada do ogol pelo par e 
 em 2008/09 e 2009/10 ele só tem a 1ª fase). A base é a matriz também nos anos do ogol, como no mda-1 desde 2022/23: o ogol
 não separa as fases (a 1ª fase em três turnos de 2016/17 a 2021/22, os grupos finais como "POff" e "POut" sem rodada).
 Tabelas publicadas: Wikipédia (ordem oficial, punições) e RSSSF (a página de cada temporada), casadas pelo nome e pelos
-números. Campeões: RSSSF (andochamp.html); artilheiros: a ficha e a tabela "Top goalscorers" dos artigos da Wikipédia.
+números. Campeões: RSSSF (andochamp.html); artilheiros: o voto da Wikipédia (en e es), da RSSSF, do ogol e do
+transfermarkt (ajuste de 25/12/2026; `artilheiros`).
 Sem autores dos gols (a RSSSF não os traz na liga), sem a ESPN e sem o football-data.
 
 O importador veio do do mda-1 (as funções que só a Moldávia usava ficaram, vazias) e, para as edições só com o campeão ou
@@ -91,7 +92,8 @@ EXTRAS_OGOL: dict[str, list[tuple]] = {}
 FASES_OGOL = {"1R", "2R", "1E", "QF", "SF", "F"}
 FASE_PLAYOFF: dict[str, str] = {}
 PLAYOFF: set = set()
-ARTILHEIROS_NOME: dict[str, str] = {}
+# o mesmo jogador com outra grafia nas fontes dos artilheiros: fica a do artigo dele na Wikipédia em inglês
+ARTILHEIROS_NOME: dict[str, str] = {"Guillaume López": "Guillaume Lopez"}
 # nome da lista de campeões da RSSSF -> chave (quando o cadastro não o reconhece sozinho)
 CAMPEAO_RSSSF: dict[str, str] = {}
 # clube que desistiu no meio da temporada, com os jogos restantes dados por 3-0 aos adversários ("DA" no ogol, sem placar):
@@ -705,6 +707,47 @@ def _data_rs(txt: str | None, t: str) -> str | None:
         return None
 
 
+# intervalo de datas entre colchetes (D-228): "Dec 17-20", "Nov 20,21", "Jul 31, Aug 1", "Nov 29-Dec 1"
+INTERVALO_RS = re.compile(r"^\s*([A-Za-z]{3})\.?\s*(\d{1,2})((?:\s*[-,]\s*(?:[A-Za-z]{3}\.?\s*)?\d{1,2})+)\s*$")
+
+
+def _intervalo_rs(txt: str | None, t: str) -> tuple[str, str] | None:
+    """D-228 (Guilherme, 25/12/2026): (1º dia, último dia) do intervalo de datas que a RSSSF dá no lugar da data da rodada
+    ("Round 5 [Dec 17-20]", 1996/97). O ano como em `_data_rs`. "Mar 9 or 16" (uma das duas) não é intervalo."""
+    m = INTERVALO_RS.match(txt or "")
+    if not m or m.group(1).title() not in MESES:
+        return None
+    m1 = m2 = MESES[m.group(1).title()]
+    dias = re.findall(r"(?:([A-Za-z]{3})\.?\s*)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra:
+            if palavra.title() not in MESES:
+                return None
+            m2 = MESES[palavra.title()]
+    try:
+        d1 = date(ano_inicio(t) + (0 if m1 >= 8 else 1), m1, int(m.group(2)))
+        d2 = date(ano_inicio(t) + (0 if m2 >= 8 else 1), m2, int(dias[-1][1]))
+    except ValueError:
+        return None
+    return (d1.isoformat(), d2.isoformat()) if d1 < d2 else None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"17 e 20/12"; se atravessa o mês, "30/11 e 01/12"."""
+    d1, d2 = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if (d1.year, d1.month) == (d2.year, d2.month):
+        return f"{d1.day} e {d2.day}/{d2.month:02d}"
+    return f"{d1.day:02d}/{d1.month:02d} e {d2.day:02d}/{d2.month:02d}"
+
+
+def texto_intervalo(iv: tuple[str, str]) -> str:
+    """"data entre 17 e 20/12 (a página dá só o intervalo)" (D-228)."""
+    return f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
+# D-228: as contas da regra, para o relatório
+N_D228: Counter = Counter()
+
 RODADAS_RS: dict[str, list[dict]] = {}
 
 
@@ -722,6 +765,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
     if not pg:
         return []
     res, secao, na_liga, rodada, data = [], "", True, None, None
+    intervalo = None   # (D-228: o intervalo de datas da rodada, "Round 5 [Dec 17-20]")
     tabela_vista = False   # (o índice do topo vem antes da tabela; a copa, depois: só ela encerra a liga)
     linhas = pg[0].split("\n")
     i = 0
@@ -752,11 +796,12 @@ def rodadas_rsssf(t: str) -> list[dict]:
             rodada = int(m.group(1) or m.group(2))
             notas_r = re.findall(r"\[([^\]]*)\]", m.group(3))
             data = None if any("?" in n for n in notas_r) else next((_data_rs(n, t) for n in notas_r if _data_rs(n, t)), None)
+            intervalo = None if data else next((_intervalo_rs(n, t) for n in notas_r if _intervalo_rs(n, t)), None)
             na_liga = True
             continue
         m = re.match(r"^\[([A-Za-z]{3}\s+\d{1,2})\]", st)
         if m and not l[0].isspace():   # "[Oct 4]": a data dos jogos de baixo
-            data = _data_rs(m.group(1), t)
+            data, intervalo = _data_rs(m.group(1), t), None
             continue
         if l[0].isspace() or not na_liga or rodada is None or re.match(r"(?i)^(nb|note|free)\b", st):
             continue
@@ -801,7 +846,8 @@ def rodadas_rsssf(t: str) -> list[dict]:
         d_jogo = next((_data_rs(n, t) for n in notas if _data_rs(n, t)), None)
         sem_dia = any(re.search(r"(?i)\?|unknown|later", n) for n in notas)
         texto_n = [n.strip() for n in notas if not _data_rs(n, t) and NOTA_RS.search(n)]
-        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if sem_dia else data), "a": a_.strip(),
+        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if sem_dia else data),
+                    "intervalo": None if d_jogo or sem_dia else intervalo, "a": a_.strip(),
                     "b": b_.strip(), "gm": gm_, "gv": gv_, "nota": "; ".join(texto_n) or None, "awd": awd, "dois": dois,
                     "anulado": any(re.search(r"(?i)annul", n) for n in notas), "gols_txt": None})
     # (os jogos anulados, "[annulled]", ficam fora: os clubes deles estão em FORA_ANULADOS)
@@ -901,6 +947,17 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if r.get("intervalo"):   # D-228: a RSSSF dá só o intervalo da rodada
+            N_D228["sob intervalo"] += 1
+            if not j["data"]:
+                j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"])) if x)
+                N_D228["sem data"] += 1
+            else:
+                N_D228["data exata de outra fonte"] += 1
+                if not r["intervalo"][0] <= j["data"] <= r["intervalo"][1]:
+                    N_D228["fora do intervalo"] += 1
+                    j["obs"] = "; ".join(x for x in (j["obs"], f"a RSSSF dá só o intervalo (entre {dias_intervalo(r['intervalo'])}); "
+                                                     f"a data do ogol, que fica, cai fora dele") if x)
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award|technical", r["nota"]):
             j["especial"] = "awd"
@@ -1942,6 +1999,242 @@ def artilheiros_wiki(t: str, W: dict, ocorr: list[str]) -> list[dict]:
     topo = max(x[2] for x in tab_)
     return [{"temporada": t, "jogador": ARTILHEIROS_NOME.get(n, n), "clube": clubes.exibicao(c) if c else None, "gols": g,
              "fonte": fonte + " tabela Top goalscorers"} for n, c, g in tab_ if g == topo]
+
+
+# ------------------------------------------------------------------ artilheiros: as outras fontes (ajuste de 25/12/2026)
+# A ficha e a tabela do artigo da temporada (artilheiros_wiki) votam com a lista do artigo da liga ("Primera Divisió",
+# "Top scorers"), a RSSSF (a linha "Topscorer" de 1996/97, 1997/98 e 2003/04), a Wikipédia em espanhol (a ficha e a tabela
+# do artigo da temporada e a coluna "Goleador" do artigo da liga), as estatísticas do ogol (desde 2016/17: antes o ogol
+# não tem os autores dos gols) e o transfermarkt (só nas temporadas de fase única: nas do split, de 2000/01 a 2021/22,
+# a lista dele é só da fase regular, como a "Regular season top goalscorers" de 2016/17). PE-T2: duas fontes que
+# concordam valem contra uma (artilheiros_fontes.votar).
+from artilheiros_fontes import DOIS_CLUBES, ler_ogol, ler_tm, topo as topo_lista, votar  # noqa: E402
+
+FONTE_EN_LISTA = "Wikipédia (Primera Divisió, Top scorers)"
+FONTE_ES_LISTA = "Wikipédia (es) (Primera División de Andorra, Historial)"
+# nome da RSSSF com o patrocínio que o cadastro não reconhece (o clube pelos números, clubes_and.py)
+RSSSF_ARTILHEIRO_CLUBE = {"Don Pernil Santa Coloma": "FC Santa Coloma"}
+
+
+def _limpo_wiki(s: str) -> str:
+    s = re.sub(r"<ref.*?(?:</ref>|/>)", "", s, flags=re.S)
+    s = re.sub(r"\{\{(?:flagicon|bandera|flag|small)\|[^{}]*\}\}", "", s, flags=re.I)
+    return s.replace("'''", "").replace("''", "").strip()
+
+
+def _clube_wiki(cel: str, t: str) -> str | None:
+    lk = re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", cel)
+    if lk:
+        return clubes.link(lk.group(1).strip(), None, t) or clubes.esd(limpar(lk.group(2) or lk.group(1)), t)
+    n = limpar(_limpo_wiki(cel)).strip()
+    return clubes.esd(n, t) if n and n != "-" else None
+
+
+def _jog_wiki(cel: str) -> str:
+    """O nome visível do jogador ("[[Rafael Sanchez Pedrosa|Rafael Sánchez]]" -> "Rafael Sánchez"; "{{ill|Faysal
+    Chouaib|fr}}" -> "Faysal Chouaib")."""
+    cel = re.sub(r"\{\{ill\|([^|{}]+)[^{}]*\}\}", r"\1", _limpo_wiki(cel))
+    lk = re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", cel)
+    nome = (lk.group(2) or lk.group(1)) if lk else limpar(cel)
+    return re.sub(r"\s*\([^)]*\)$", "", nome).strip()
+
+
+def lista_en() -> dict[str, list[tuple]]:
+    """A tabela "Top scorers" do artigo "Primera Divisió": temporada -> [(jogador, clube, gols)] (o rowspan de 2006/07 e a
+    célula com dois nomes de 2021/22)."""
+    arq = DADOS / "wikipedia" / "Primera Divisió.wiki"
+    txt = arq.read_text(encoding="utf-8")
+    i = txt.find("==Top scorers==")
+    corpo = txt[i:txt.find("\n|}", i)]
+    res, t = defaultdict(list), None
+    for ln in re.split(r"\n\|-[^\n]*", corpo)[1:]:
+        cels = [c.strip() for l in ln.strip().split("\n") if l.startswith("|") for c in l[1:].split("||")]
+        cels = [c for c in cels]
+        m = re.search(r"\[\[(\d{4})[–-](\d{2,4}) Primera Divisió", ln)
+        if m:
+            t = f"{m.group(1)}/{m.group(2)[-2:]}"
+            cels = cels[1:]
+        if t is None or len(cels) < 3:
+            continue
+        # (2021/22: os dois nomes e os dois clubes em linhas da mesma célula)
+        jogs = [x for x in re.split(r"\n", ln) if re.search(r"\{\{flagicon", x)]
+        if len(jogs) > 1:
+            cl = [x for x in re.split(r"\n", ln) if re.fullmatch(r"\|?\[\[[^\]]+\]\]", x.strip())]
+            g = int(re.findall(r"\n\|\s*(\d+)\s*$", ln)[-1]) if re.findall(r"\n\|\s*(\d+)\s*$", ln) else None
+            for k, j in enumerate(jogs):
+                c = _clube_wiki(cl[k], t) if k < len(cl) else None
+                if g:
+                    res[t].append((_jog_wiki(j.lstrip("|")), c, g))
+            continue
+        jog, clube, gols = cels[0], cels[1], cels[-1]
+        if not re.fullmatch(r"\d+", limpar(gols).strip()):
+            continue
+        res[t].append((_jog_wiki(jog), _clube_wiki(clube, t), int(limpar(gols).strip())))
+    return res
+
+
+def es_titulo(t: str) -> str:
+    return f"Primera División de Andorra {t[:4]}-{'2000' if t == '1999/00' else t[-2:]}"
+
+
+def lista_es() -> dict[str, list[tuple]]:
+    """A coluna "Goleador" do "Historial" do artigo "Primera División de Andorra" (es): "{{bandera|AND}} Patricio González
+    - '''25''' ([[CE Principat|Principat]])", com os empatados separados por <br/>."""
+    arq = DADOS / "wikipedia-es" / "Primera División de Andorra.wiki"
+    if not arq.exists():
+        return {}
+    txt = arq.read_text(encoding="utf-8")
+    i = txt.find("== Historial ==")
+    res = defaultdict(list)
+    for r in txt[i:txt.find("\n|}", i)].split('|- align="center"')[1:]:
+        cels = [c.strip() for c in r.strip().split("\n")]
+        m = re.search(r"(\d{4})-(\d{2,4})", cels[0])
+        if not m or len(cels) < 5:
+            continue
+        t = f"{m.group(1)}/{m.group(2)[-2:]}"
+        for parte in re.split(r"<br\s*/?>", cels[4]):
+            g = re.search(r"-\s*'''(\d+)'''\s*\((.*)\)\s*$", parte.strip())
+            if g:
+                res[t].append((_jog_wiki(parte[:g.start()].split("|", 2)[-1] if parte.lstrip().startswith("|") else
+                                         parte[:g.start()]), _clube_wiki(g.group(2), t), int(g.group(1))))
+    return res
+
+
+def temporada_es(t: str) -> tuple[list[tuple], str] | None:
+    """O artigo da temporada na Wikipédia em espanhol: a ficha ("|est1 = {{bandera|AND}} [[Victor Bernat]] (16)", os
+    empatados com <br />) com o clube pela tabela "Máximos goleadores" / "Goleadores"; sem a ficha, os primeiros da
+    tabela. -> ([(jogador, clube, gols)], texto da fonte)."""
+    arq = DADOS / "wikipedia-es" / f"{es_titulo(t)}.wiki"
+    if not arq.exists():
+        return None
+    txt = arq.read_text(encoding="utf-8")
+    fonte = f"Wikipédia (es) ({es_titulo(t)})"
+    tab_ = []
+    m = re.search(r"(?m)^==+\s*(?:Máximos goleadores|Goleadores|Tabla de goleadores)\s*==+\s*$", txt)
+    if m:
+        sec = txt[m.end():]
+        k = sec.find("{|")
+        corpo = sec[k:sec.find("\n|}", k)] if k >= 0 else ""
+        for ln in re.split(r"\n\|-[^\n]*", corpo)[1:]:
+            cels = [c.strip() for l in ln.strip().split("\n") if l[:1] in ("|", "!") for c in l[1:].split("||")]
+            cels = [re.sub(r"^\s*(?:align|style|bgcolor|colspan)[^|]*\|", "", c).strip() for c in cels]
+            ij = next((i for i, c in enumerate(cels) if re.search(r"\{\{(bandera|flag)", c, re.I)), None)
+            if ij is None or ij + 2 >= len(cels):
+                continue
+            g = re.sub(r"\D", "", limpar(cels[ij + 2]))
+            if g:
+                tab_.append((_jog_wiki(cels[ij]), _clube_wiki(cels[ij + 1], t), int(g)))
+    fi = re.search(r"\|\s*est1\s*=([^\n]*)", txt)
+    ficha = []
+    if fi and limpar(_limpo_wiki(fi.group(1))).strip():
+        v = fi.group(1)
+        clube_f = None
+        partes = re.split(r"<br\s*/?>", v)
+        for p in partes:
+            g = re.search(r"\((\d+)(?:\s*goles)?\)", p)
+            if g:
+                ficha.append([_jog_wiki(p[:g.start()]), None, int(g.group(1))])
+            elif re.search(r"\[\[", p):   # (2017/18: o clube depois do <br/>)
+                clube_f = _clube_wiki(p, t)
+        for x in ficha:
+            linha = next((y for y in tab_ if mesmo_nome(y[0], x[0])), None)
+            x[1] = (linha[1] if linha else None) or clube_f
+        if ficha:
+            return [tuple(x) for x in ficha], fonte + " ficha"
+    if tab_:
+        return topo_lista(tab_), fonte + " tabela Máximos goleadores"
+    return None
+
+
+def mesmo_nome(a: str, b: str) -> bool:
+    from artilheiros_fontes import mesmo
+    return mesmo(a, b)
+
+
+def rsssf_artilheiro(t: str) -> list[tuple]:
+    """A linha "Topscorer:" (1996/97: "Patricio Gonzalez Fernandez (CE Principat) - 25"; 1997/98: "Rafael Sanchez Pedrosa
+    (Don Pernil Santa Coloma)  36") ou "Topscorer Overall:" (2003/04: "16 Jorge Filipe Sa Silva Carneiro (Sant Julià)")."""
+    p = pagina_rsssf(t)
+    if not p:
+        return []
+    m = re.search(r"(?m)^Topscorer(?: Overall)?:\s*\n(.+)$", p[0])
+    if not m:
+        return []
+    ln = m.group(1).strip()
+    a = re.match(r"^(\d+)\s+(.+?)\s*\(([^)]+)\)$", ln) or None
+    b = re.match(r"^(.+?)\s*\(([^)]+)\)\s*-?\s*(\d+)$", ln)
+    if a:
+        nome, clube, gols = a.group(2), a.group(3), int(a.group(1))
+    elif b:
+        nome, clube, gols = b.group(1), b.group(2), int(b.group(3))
+    else:
+        return []
+    c = clubes.esd(RSSSF_ARTILHEIRO_CLUBE.get(clube, clube), t)
+    return [(nome, c, gols)]
+
+
+def artilheiros(tab: dict, wikis: dict, ocorr: dict) -> list[dict]:
+    """O voto das fontes, temporada a temporada; o clube tem de estar na classificação da temporada."""
+    en_l, es_l = lista_en(), lista_es()
+    da_liga = defaultdict(set)
+    for x in tab["classificacao_final"]:
+        da_liga[x["temporada"]].add(x["clube"])
+    fases = Counter(f["temporada"] for f in tab["fases"])
+    res = []
+    for t in TEMPORADAS:
+        fontes = []
+        if t in wikis:
+            # (as ocorrências do artigo sozinho: a do clube que falta deixa de valer, porque as outras fontes o dão)
+            oc_en: list[str] = []
+            en_t = artilheiros_wiki(t, wikis[t], oc_en)
+            ocorr[t].extend(o for o in oc_en if not o.endswith("sem o clube"))
+            if en_t:
+                fontes.append({"site": "wiki-en", "fonte": en_t[0]["fonte"],
+                               "artilheiros": [(a["jogador"], a["clube"], a["gols"]) for a in en_t]})
+        fontes.append({"site": "wiki-en", "fonte": FONTE_EN_LISTA, "artilheiros": en_l.get(t, [])})
+        rs = rsssf_artilheiro(t)
+        fontes.append({"site": "rsssf", "fonte": f"RSSSF ({rsssf_nome(t)}.html, Topscorer)", "artilheiros": rs})
+        es_t = temporada_es(t)
+        if es_t:
+            fontes.append({"site": "wiki-es", "fonte": es_t[1], "artilheiros": es_t[0]})
+        fontes.append({"site": "wiki-es", "fonte": FONTE_ES_LISTA, "artilheiros": es_l.get(t, [])})
+        arq_og = next(iter(sorted((DADOS / "ogol" / "artilheiros").glob(f"artilheiros_{t.replace('/', '-')}_*.html"))),
+                      Path("-"))
+        og = ler_ogol(arq_og)
+        fontes.append({"site": "ogol", "fonte": "ogol (estatísticas da edição)",
+                       "artilheiros": [(j, clubes.esd(c, t) if c else None, g) for j, c, g in topo_lista(og)]})
+        tm = ler_tm(DADOS / "transfermarkt" / f"tm_{t.replace('/', '-')}.html")
+        if tm and fases[t] > 1:
+            ocorr[t].append("artilheiro: a lista do transfermarkt é só da fase regular (fica fora do voto): "
+                            + ", ".join(f"{j} {g}" for j, c, g in topo_lista(tm)))
+            tm = None
+        fontes.append({"site": "tm", "fonte": "transfermarkt (torschuetzenliste)",
+                       "artilheiros": [(j, clubes.esd(c, t) if c else None, g) for j, c, g in topo_lista(tm)]})
+        escolhidos, oc = votar([f for f in fontes if f["artilheiros"]])
+        ocorr[t].extend(oc)
+        for x in escolhidos:
+            cs = da_liga.get(t, set())
+            # o nome: o da 1ª fonte (na ordem acima) que traz o jogador, mesmo com outro número de gols; o clube: o que
+            # mais sites dão a ele (com qualquer número de gols), entre os da classificação da temporada
+            mesmos = [(f["site"], a) for f in fontes for a in f["artilheiros"] if mesmo_nome(a[0], x["jogador"])]
+            x["jogador"] = mesmos[0][1][0] if mesmos else x["jogador"]
+            x["clubes"] = [(a[1], site) for site, a in mesmos if a[1]]
+            # (um voto por site: o artigo da temporada e o da liga na mesma Wikipédia contam um só)
+            votos = Counter(c for c, _ in dict.fromkeys(x["clubes"]) if c and clubes.exibicao(c) in cs)
+            c = votos.most_common(1)[0][0] if votos else None
+            outros = {clubes.exibicao(k) for k, _ in x["clubes"] if k} - ({clubes.exibicao(c)} if c else set())
+            if outros:
+                ocorr[t].append(f"artilheiro {x['jogador']}: clube {clubes.exibicao(c) if c else '(nenhum da temporada)'} "
+                                f"(outras fontes: {', '.join(sorted(outros))})")
+            # (o artilheiro que jogou por dois clubes na temporada: fica o clube do voto, com a lista do ogol)
+            dois = next((v for (a_, j_), v in DOIS_CLUBES.items() if a_ == arq_og.name and mesmo_nome(j_, x["jogador"])),
+                        None)
+            if dois:
+                ocorr[t].append(f"artilheiro {x['jogador']}: jogou por dois clubes na temporada (ogol: {', '.join(dois)}); "
+                                f"fica {clubes.exibicao(c) if c else '(nenhum)'}, o clube que as fontes dão")
+            res.append({"temporada": t, "jogador": ARTILHEIROS_NOME.get(x["jogador"], x["jogador"]),
+                        "clube": clubes.exibicao(c) if c else None, "gols": x["gols"], "fonte": " + ".join(x["fontes"])})
+    return res
 
 
 
@@ -3289,7 +3582,7 @@ def main() -> None:
                                                           + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}"
                                                              for n, a, b in EPOCAS.get(clubes.exibicao(c), [])])})
     tab["paises"] = [{"codigo": "AND", "nome": "Andorra", "confederacao": "UEFA"}]
-    tab["artilheiros"] = [a for t in LIGA for a in artilheiros_wiki(t, wikis[t], ocorr[t])]
+    tab["artilheiros"] = artilheiros(tab, wikis, ocorr)
     da_liga = defaultdict(set)
     for x in tab["classificacao_final"]:
         da_liga[x["temporada"]].add(x["clube"])
@@ -3368,8 +3661,16 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "cartões.", "",
         "**Fontes:**",
         "- Wikipédia (en): a matriz de resultados de cada fase (a base dos jogos de 1996/97 a 2025/26) e as tabelas (ordem "
-        "oficial, punições, notas); a ficha e a tabela \"Top scorers\" dos artigos para os artilheiros (só desde 2011/12: "
-        "antes os artigos não os trazem);",
+        "oficial, punições, notas); para os artilheiros, a ficha e a tabela \"Top scorers\" de cada artigo e a tabela \"Top "
+        "scorers\" do artigo da liga (\"Primera Divisió\");",
+        "- Artilheiros (ajuste de 25/12/2026): votam a Wikipédia em inglês, a RSSSF (a linha \"Topscorer\" de 1996/97, 1997/98 "
+        "e 2003/04), a Wikipédia em espanhol (a ficha e a tabela \"Máximos goleadores\" de cada temporada e a coluna "
+        "\"Goleador\" do artigo \"Primera División de Andorra\", em `data/coleta/and-1/wikipedia-es/`), as estatísticas de "
+        "cada edição do ogol (desde 2016/17; antes ele não tem os autores dos gols) e a lista do transfermarkt (só desde "
+        "2022/23: nas temporadas do split ela é só da fase regular). Duas fontes de sites diferentes que concordam valem "
+        "contra uma (PE-T2; o artigo da temporada e o da liga na mesma Wikipédia contam como um site); com o mesmo jogador "
+        "em dois números de dois sites cada, fica o do artigo da temporada em inglês; o clube é o que mais fontes dão, entre "
+        "os da classificação (`artilheiros`, `coleta/and-1/artilheiros_fontes.py`);",
         "- RSSSF: a página de cada temporada (tablesa/ando96.html a ando09.html, ando2010.html a ando2026.html): as tabelas "
         "de cada fase e os jogos rodada a rodada (a rodada e a data, `casar_rsssf`: em 1996/97 a data da rodada quando a "
         "página a dá, em 1997/98 só as rodadas 12 a 22, desde 1998/99 todas; 2011/12 só com as tabelas cruzadas e 2025/26 "
@@ -3437,8 +3738,24 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Datas:** " + ", ".join(f"{t}, {n} jogos sem data" for t, n in sorted(sem_data.items())) + " (em 1996/97, a "
         "RSSSF não dá a data de algumas rodadas; em 1997/98, ela só tem as rodadas 12 a 22). A hora só vem do ogol, desde "
         "2008/09 (em 2008/09 e 2009/10, só na 1ª fase).",
+        f"- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** {N_D228['sob intervalo']} jogos com só o intervalo de "
+        f"datas na RSSSF (a rodada 5 de 1996/97, \"Round 5 [Dec 17-20]\"): {N_D228['sem data']} sem data, com \"data entre "
+        f"17 e 20/12 (a página dá só o intervalo)\" na observação, {N_D228['data exata de outra fonte']} com a data exata "
+        f"de outra fonte ({N_D228['fora do intervalo']} fora do intervalo); não há outra fonte de datas em 1996/97. A "
+        "rodada 12 de 1996/97 (\"[Mar 9 or 16]\", uma das duas datas) também fica sem data. Os outros intervalos das "
+        "páginas da RSSSF (\"[Nov 21-22]\" em ando00.html, \"[Mar 30 and Apr 6]\" em ando2011.html) são da copa e da "
+        "2ª divisão.",
+        "- **Hora de manhã (conferida em 25/12/2026):** os 3 jogos antes das 11:00 são UE Santa Coloma x FC Santa Coloma "
+        "(25/10/2009, 10:30), Inter Club d'Escaldes x Penya Encarnada (16/05/2025, 10:30) e Rànger's x Carroi (12/10/2025, "
+        "10:00); nenhum é de 2023/24. O calendário do transfermarkt (gesamtspielplan AND1, na hora da Europa Central) dá "
+        "as mesmas horas nos dois de 2024/25 e 2025/26; o de 2009/10 fica com a hora do ogol, sem outra fonte (o "
+        "transfermarkt só tem a liga desde 2014/15). Ficam como estão.",
         "- **Autores dos gols:** a RSSSF não os traz na liga, a ESPN não tem a liga e o ogol só tem fichas parciais: nenhum "
         "gol com o autor. Sem cartões.",
+        "- **Artilheiros:** sem nenhuma fonte em " + ", ".join(t for t in TEMPORADAS if t not in {a["temporada"] for a in
+        tab["artilheiros"]}) + " (a RSSSF só tem a linha \"Topscorer\" em 1996/97, 1997/98 e 2003/04, as Wikipédias "
+        "deixam essas temporadas em branco, o ogol não tem os autores dos gols antes de 2016/17 e o transfermarkt não tem "
+        "a liga antes de 2014/15).",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

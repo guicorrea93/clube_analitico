@@ -1268,6 +1268,9 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "7 sierpnia, 17:00 (3000)",
+"linhas": [
+"przerwany w 85. minucie przy stanie 3-0 / uznano wynik z boiska"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -1280,6 +1283,9 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "7 sierpnia, 17:00 (2500)",
+"linhas": [
+"na boisku 6-2"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -1400,6 +1406,9 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "15 sierpnia, 17:00 (2000)",
+"linhas": [
+"przerwany w 85. minucie przy stanie 2-0 / uznano wynik z boiska"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -1784,6 +1793,9 @@
 "hora": "15:30",
 "publico": 15000,
 "resto": "25 września, 15:30 ( 15 000 )",
+"linhas": [
+"przerwany w 73. minucie przy stanie 0-2 / uznano wynik z boiska"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -2036,6 +2048,9 @@
 "hora": null,
 "publico": null,
 "resto": "23 października",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -2048,6 +2063,9 @@
 "hora": "14:00",
 "publico": null,
 "resto": "30 października, 14:00",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -2156,6 +2174,9 @@
 "hora": null,
 "publico": null,
 "resto": "6 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -2168,6 +2189,9 @@
 "hora": null,
 "publico": null,
 "resto": "13 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 },
@@ -2180,6 +2204,9 @@
 "hora": null,
 "publico": null,
 "resto": "13 listopada",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1927",
 "url": "http://www.90minut.pl/liga/1/liga11133.html"
 }

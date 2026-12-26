@@ -4,12 +4,12 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 **Edições:** 56, de 1922 a 2026: os títulos da Lituânia independente na lista da RSSSF ("as independent state"). O campeonato de 1922 a 1938/39 (a liga de Kaunas em 1922 e 1923; grupos regionais e final de 1924 a 1930 e em 1935; liga nacional nos outros anos; "1937" é a 1ª temporada de outono a primavera, como na RSSSF) e o de desde 1990 (1990 com a Aukščiausioji lyga e o mata-mata de 8; outono-primavera de 1991/92 a 1998/99; o outono de transição de 1999; ano civil desde 2000). Ficam de fora 1939/40 (abandonada), 1941 e 1943/44 (incompletas), 1942 e 1942/43 (guerra), a liga da RSS da Lituânia (1945-1989), o grupo B de 1996/97 (2º nível pela RSSSF), as barragens com a I Lyga e 2027.
 
-**Total:** 5719 jogos (4824 com data, 5123 com rodada), 15700 gols, 120 clubes, 35 gols com autor (o mata-mata de 1990, pela Wikipédia em lituano). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
+**Total:** 5719 jogos (4824 com data, 5123 com rodada), 15700 gols, 120 clubes, 1834 gols com autor (33 no mata-mata de 1990, pela Wikipédia em lituano, e 1801 pela RSSSF: o jogo extra de 1994/95 e as rodadas de 2004, 2006, do começo de 2007, de 2022 e de 2026). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões, e sem autores dos gols nas outras temporadas. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
 
 **Fontes:**
 - ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1991 a 2004, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, as tabelas (cópia da RSSSF), conferidas com a RSSSF; Wikipédia (lt): o mata-mata de 1990 ("1990 m. Lietuvos futbolo lyga");
-- RSSSF: as tabelas finais e os placares das finais de 1922 a 1938/39 (tablesl/litohist.html), a página de cada temporada (lito90.html a lito99b.html, lito00.html a lito09.html, lito2010.html a lito2026.html: as tabelas; os jogos rodada a rodada de 1991, 1991/92, 1995/96, 1996/97 e de 1997/98 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz e o voto na conferência do ogol; o mata-mata de 1991 e o jogo extra de 1994/95), a lista de campeões (litochamp.html) e a de artilheiros (litotops.html).
+- RSSSF: as tabelas finais e os placares das finais de 1922 a 1938/39 (tablesl/litohist.html), a página de cada temporada (lito90.html a lito99b.html, lito00.html a lito09.html, lito2010.html a lito2026.html: as tabelas; os jogos rodada a rodada de 1991, 1991/92, 1995/96, 1996/97 e de 1997/98 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz e o voto na conferência do ogol; o mata-mata de 1991 e o jogo extra de 1994/95; os autores dos gols, debaixo de cada jogo, em 2004, 2006, no começo de 2007, em 2022 e em 2026, só no jogo do mesmo par e do mesmo placar, quando a conta fecha: `coleta/lva-1/rsssf_autores.py`), a lista de campeões (litochamp.html) e a de artilheiros (litotops.html).
 
 **Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1); com a RSSSF como 3ª fonte, as correções ficam listadas. Rebaixado = clube que não está na temporada seguinte, depois de buscar o motivo (fusão, desistência, licença negada e exclusão não são queda em campo: D-18). Clube excluído com os resultados anulados: os jogos ficam sem placar (n/p) e ele fica no fim, sem números. Pontos: 2 por vitória até 1994/95, 3 desde 1995/96. Nas edições com grupos regionais, mata-mata ou jogo extra, os números da classificação são os da liga ou dos grupos (o mata-mata e os desempates ficam fora, como as finais da lva-1), e a ordem é a do título: o campeão, o vice e os eliminados em cada fase.
 
@@ -52,10 +52,10 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 | 2001 | 10 | 180 | 487 | 0 | 1 / 1 | FBK Kaunas | — |
 | 2002 | 9 | 144 | 385 | 0 | 2 / 0 | FBK Kaunas | — |
 | 2003 | 8 | 112 | 297 | 0 | 2 / 0 | FBK Kaunas | — |
-| 2004 | 8 | 112 | 289 | 0 | 2 / 0 | FBK Kaunas | — |
+| 2004 | 8 | 112 | 289 | 287 | 2 / 0 | FBK Kaunas | — |
 | 2005 | 10 | 180 | 506 | 0 | 2 / 0 | Ekranas | — |
-| 2006 | 10 | 180 | 491 | 0 | 2 / 0 | FBK Kaunas | — |
-| 2007 | 10 | 180 | 558 | 0 | 2 / 0 | FBK Kaunas | — |
+| 2006 | 10 | 180 | 491 | 491 | 2 / 0 | FBK Kaunas | — |
+| 2007 | 10 | 180 | 558 | 169 | 2 / 0 | FBK Kaunas | — |
 | 2008 | 8 | 112 | 266 | 0 | 2 / 0 | Ekranas | — |
 | 2009 | 8 | 112 | 302 | 0 | 2 / 0 | Ekranas | — |
 | 2010 | 11 | 151 | 370 | 0 | 2 / 0 | Ekranas | Atletas Kaunas -6 pontos |
@@ -70,11 +70,11 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 | 2019 | 8 | 127 | 405 | 0 | 4 / 0 | Sūduva | — |
 | 2020 | 6 | 60 | 156 | 0 | 2 / 0 | Žalgiris | — |
 | 2021 | 10 | 180 | 493 | 0 | 2 / 0 | Žalgiris | Dainava -3 pontos |
-| 2022 | 10 | 180 | 471 | 0 | 2 / 0 | Žalgiris | — |
+| 2022 | 10 | 180 | 471 | 471 | 2 / 0 | Žalgiris | — |
 | 2023 | 10 | 180 | 431 | 0 | 2 / 0 | Panevėžys | — |
 | 2024 | 10 | 180 | 423 | 0 | 2 / 0 | Žalgiris | — |
 | 2025 | 10 | 180 | 479 | 0 | 2 / 0 | Kauno Žalgiris | — |
-| 2026 | 10 | 161 | 381 | 0 | 2 / 0 | Kauno Žalgiris | — |
+| 2026 | 10 | 161 | 381 | 381 | 2 / 0 | Kauno Žalgiris | — |
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -197,12 +197,14 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 - mata-mata pelo título (RSSSF, lito91.html, com as datas): semifinal Ekranas 1-0 Žalgiris; semifinal Neris Vilnius 2-1 FBK Kaunas; semifinal Žalgiris 4-1 Ekranas; semifinal FBK Kaunas 1-2 Neris Vilnius; disputa do 3º lugar FBK Kaunas 3-1 Ekranas; final Žalgiris 3-1 Neris Vilnius
 - Atlantas x Kareda Kaunas (rodada 10): fica 3-0 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 3-1
+- D-228: 97 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 105 de 105 jogos da matriz com a rodada (8 com a data)
 - Vilija Kaunas não está na temporada seguinte, mas não caiu: fundiu-se com o Banga Kaunas (o FBK Kaunas) no verão de 1991 (Wikipédia, artigo do FBK Kaunas: "Banga Kaunas was merged with FK Vilija Kaunas in the summer of 1991")
 - rebaixados (Sūduva) diferentes da marca da Wikipédia (Sūduva, Vilija Kaunas)
 
 ### 1991/92
 
+- D-228: 100 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 169 de 169 jogos da matriz com a rodada (69 com a data)
 - Mažeikiai não está na temporada seguinte, mas não caiu: jogou 1992/93 com o nome de ROMAR Mažeikiai (RSSSF, lito92.html: "Atmosfera -> Yovaras -> FK -> Romar Mazeikiai"); o ROMAR tem artigo próprio na Wikipédia e fica separado (identidade 1), mas não houve queda
 - artilheiro por dois clubes na temporada (Granitas,Sakalas): fica o primeiro
@@ -236,6 +238,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 - a reorganização de 1996/97 juntou na 1ª divisão os 8 clubes do grupo A (os do grupo do título de 1995/96, com o Žalgiris-2 depois da barragem com o Banga) e mandou os do grupo B, que a RSSSF trata como o 2º nível, para o "I Lyga Group B" (decisão do Guilherme, 23/12/2026): os clubes do grupo de rebaixamento de 1995/96 ficam como rebaixados (a Wikipédia só marca o Alsa e o JR Klaipėda/Sirijus, que caíram para a 3ª)
 - placar diferente na RSSSF — Žalgiris-2 Vilnius x FBK Kaunas (rodada 22): matriz 1-2, RSSSF 2-0 (fica a matriz, que fecha melhor com as tabelas)
 - placar diferente na RSSSF — FBK Kaunas x Žalgiris-2 Vilnius (rodada 29): matriz 2-0, RSSSF 2-1 (fica a matriz, que fecha melhor com as tabelas)
+- D-228: 12 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 161 de 203 jogos da matriz com a rodada (44 com a data); 5 jogos da RSSSF sem par na matriz (ex.: Klaipeda 1-3 ROMAR, rodada 1)
 - 4 jogos do ROMAR Mažeikiai anulados (n/p, sem placar; o de campo na observação; a matriz da Wikipédia não os tem, a RSSSF sim): o ROMAR, campeão de 1993/94, recusou-se a seguir no campeonato depois de 4 rodadas, por falta de jogadores e com problemas financeiros, e a federação o tirou da liga, com os jogos anulados (RSSSF, lito96.html: "ROMAR refused to take part ... The Lithuanian FA threw ROMAR out of the league and replaced them by LJR Alsa Vilnius"; os anulados entre parênteses); fica fora da tabela, como na Wikipédia
 - Žalgiris-2 Vilnius não está na temporada seguinte, mas não caiu: ganhou a barragem pela vaga no grupo A de 1996/97 (RSSSF, lito96.html: "To Group A: Zalgiris 2 Vilnius - Banga Gargzdai 1-1 2-1") e o jogou como Žalgiris-Volmeta (a RSSSF de 1996/97 chama o clube de "Zalgiris 2 Vilnius" nas primeiras rodadas); na Wikipédia, os dois nomes são links vermelhos diferentes (identidade 1)
@@ -248,6 +251,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 - placar diferente na RSSSF — FBK Kaunas x Inkaras Kaunas (rodada 20): matriz 0-1, RSSSF 1-0 (fica a matriz, que fecha melhor com as tabelas)
 - Inkaras Kaunas x Kareda Kaunas (rodada 19): fica 2-2 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 3-1
 - Inkaras Kaunas x Žalgiris (rodada 28): fica 2-1 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 1-1
+- D-228: 24 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (79 com a data)
 - tabela da RSSSF x jogos — Panerys Vilnius tabela [28, 6, 8, 14, 20, 40, 25] jogos [28, 6, 8, 14, 20, 40, 26] (a tabela da Wikipédia fecha com os jogos)
 - Žalgiris-Volmeta Vilnius não está na temporada seguinte, mas não caiu: jogou 1997/98 com o nome de Geležinis Vilkas (RSSSF, lito97.html: "Zalgiris-Volmeta Vilnius renamed Gelezinis Vilkas Vilnius"), que a Wikipédia liga ao artigo FK Geležinis Vilkas (identidade 1): não caiu
@@ -303,10 +307,12 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 ### 2004
 
 - RSSSF rodada a rodada: 112 de 112 jogos da matriz com a rodada (112 com a data)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 104 jogos, 287 gols
+- autores da RSSSF fora: Šilutė 1-1 Atlantas (rodada 28): os autores da RSSSF não fecham com o placar ("[Marius Kižys 65]"); sem autores
 
 ### 2005
 
-- 180 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
+- 180 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora; a data do ogol, que pode estar um dia antes, vai pela RSSSF quando ela confirma (abaixo)
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Sūduva x Vėtra: ogol 2-0, 2-2; Wikipédia 1-1, 2-0
 - placar diferente na matriz da Wikipédia — Vėtra x Sūduva: ogol 1-0, 1-1; Wikipédia 1-0, 2-2
@@ -314,17 +320,20 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 - RSSSF — Vėtra x Nevėžis: ogol 1-0, 6-0, RSSSF 2-1
 - RSSSF — FBK Kaunas x Atlantas: ogol 2-1, 3-1, RSSSF 2-0
 - RSSSF — Sūduva x Vėtra: ogol 2-2, 2-0, RSSSF 1-1
+- data dos 180 jogos do ogol com a hora desconhecida, pela RSSSF: 171 ficam com o dia seguinte, o da RSSSF (ex.: Žalgiris x Šilutė (ogol 2005-04-11, RSSSF 2005-04-12); FBK Kaunas x FC Šiauliai (ogol 2005-04-11, RSSSF 2005-04-12); Ekranas x FC Vilnius (ogol 2005-04-11, RSSSF 2005-04-12)); 5 com a mesma data nas duas; 4 sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)
 
 ### 2006
 
 - a Wikipédia marca o Šilutė como rebaixado (perdeu a barragem com o Interas nos pênaltis), mas ele ficou na 1ª divisão porque o Alytis Alytus, que tinha subido, desistiu (RSSSF, lito06.html: "Šilutė remained at the top level")
-- 180 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
+- 180 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora; a data do ogol, que pode estar um dia antes, vai pela RSSSF quando ela confirma (abaixo)
 - rebaixados (Nevėžis) diferentes da marca da Wikipédia (Nevėžis, Šilutė)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 163 jogos, 491 gols
+- data dos 180 jogos do ogol com a hora desconhecida, pela RSSSF: 180 ficam com o dia seguinte, o da RSSSF (ex.: Žalgiris x FBK Kaunas (ogol 2006-04-14, RSSSF 2006-04-15); Ekranas x FC Šiauliai (ogol 2006-04-14, RSSSF 2006-04-15); Vėtra x Šilutė (ogol 2006-04-14, RSSSF 2006-04-15)); 0 com a mesma data nas duas
 
 ### 2007
 
 - rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em 179 de 179 jogos (o mesmo par e o mesmo placar)
-- 76 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
+- 76 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora; a data do ogol, que pode estar um dia antes, vai pela RSSSF quando ela confirma (abaixo)
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - Vėtra x Interas Visaginas: o ogol não tem o jogo; entra 3-0 pela matriz da Wikipédia, com a data e a rodada da RSSSF (2007-11-04)
 - 1 jogos que entraram pela matriz da Wikipédia (ou anulados) com a data e a rodada da RSSSF (o mesmo par e o mesmo placar)
@@ -332,6 +341,8 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 - placar diferente na matriz da Wikipédia — Interas Visaginas x FBK Kaunas: ogol 2-3; Wikipédia 2-3, 1-6
 - FC Vilnius não está na temporada seguinte, mas não caiu: 7º; excluído ou desistente pouco antes de 2008 (RSSSF, lito08.html: "FK Vilnius excluded or withdrawn shortly before start season"); a saída não é queda em campo (D-18)
 - rebaixados (Interas Visaginas) diferentes da marca da Wikipédia (FC Vilnius, Interas Visaginas)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 55 jogos, 169 gols
+- data dos 76 jogos do ogol com a hora desconhecida, pela RSSSF: 36 ficam com o dia seguinte, o da RSSSF (ex.: Žalgiris x Sūduva (ogol 2007-04-09, RSSSF 2007-04-10); Interas Visaginas x Sūduva (ogol 2007-04-24, RSSSF 2007-04-25); FC Šiauliai x Atlantas (ogol 2007-04-24, RSSSF 2007-04-25)); 0 com a mesma data nas duas; 4 com outra diferença (fica a do ogol); 36 sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)
 
 ### 2008
 
@@ -470,7 +481,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 ### 2022
 
-- sem ocorrências
+- autores dos gols pela RSSSF (rodadas da página da temporada): 165 jogos, 471 gols
 
 ### 2023
 
@@ -488,6 +499,8 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 - 17 jogos do Riteriai anulados (n/p, sem placar; o de campo na observação): a federação cassou a licença do Riteriai depois da 17ª rodada e o expulsou; como ele jogou menos da metade dos jogos, os resultados saíram da tabela (RSSSF, lito2026.html: "After Round 17, the LFF revoked the Riteriai's Toplyga license and expelled them from the league. Because they played less than half their games, their results were removed from the table"; Wikipédia: "DR")
 - 19 jogos "ANU" no ogol, sem o jogo na matriz da Wikipédia, nas tabelas e na RSSSF (não jogados nem contados), fora do pacote: rodadas 18 a 36; ex.: TransINVEST x Riteriai (2026-06-16); Riteriai x Hegelmann (2026-06-22); Riteriai x Kauno Žalgiris (2026-06-28)
+- autores dos gols pela RSSSF (rodadas da página da temporada): 128 jogos, 381 gols
+- autores da RSSSF fora: 14 jogos da RSSSF com autores que estão sem placar no pacote (resultado anulado; ex.: Riteriai x Zalgiris Kn, rodada 1); sem autores
 
 ## Identidade dos clubes
 
@@ -502,5 +515,6 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 - **Jogos de 1922 a 1938/39:** só as tabelas finais (a RSSSF e a Wikipédia) e os placares das finais e dos desempates, sem datas; fonte para depois: os jornais da época ("Lietuvos sportas") e o lfe.lt.
 - **1990:** a Aukščiausioji lyga só tem a tabela (sem matriz em nenhuma fonte achada); os jogos dos clubes lituanos na Liga Báltica ficam fora (só citados).
-- **Datas de 1991 a 2004:** a RSSSF dá a data de cada rodada, muitas vezes como intervalo de dias ("16-17 Aug"): esses jogos ficam sem data; de 1992/93 a 1994/95 a RSSSF só tem as tabelas, e os jogos da matriz ficam sem data e sem rodada.
-- **Autores dos gols:** a RSSSF tem parte deles (algumas temporadas desde 2004); não foram lidos.
+- **Datas de 1991 a 2004:** a RSSSF dá a data de cada rodada, muitas vezes como intervalo de dias ("16-17 Aug"): esses jogos (1991, 1991/92, 1995/96 e 1996/97) ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação (D-228); de 1992/93 a 1994/95 a RSSSF só tem as tabelas, e os jogos da matriz ficam sem data e sem rodada.
+- **Data dos jogos do ogol sem hora (2005 a 2007):** o ogol dá o dia anterior (a meia-noite da Europa vista de Brasília); fica a data da RSSSF quando ela tem o jogo com o dia seguinte; sem ela, a do ogol, que pode estar 1 dia antes.
+- **Autores dos gols:** só onde a RSSSF os traz, em 2004, 2006, no começo de 2007, em 2022 e em 2026 (lidos nos ajustes de 25/12/2026), além do mata-mata de 1990 e do jogo extra de 1994/95; nas outras temporadas nenhuma fonte em lote os tem.

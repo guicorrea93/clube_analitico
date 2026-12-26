@@ -14,7 +14,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 - RSSSF (José Vicente Tejedor Carnicero e outros): tabela final de todas as temporadas e matriz de resultados até 1999/2000 (conferência jogo a jogo); artilheiros até 1999/2000;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições), lista de campeões, artilheiros pela contagem oficial da liga (súmulas da LFP; "List of La Liga top scorers") e Troféu Pichichi (do jornal Marca, que a liga não reconhece; anotado quando difere).
 
-**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Madri; Canárias nos jogos em casa do Las Palmas e do Tenerife). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96.
+**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Madri; Canárias nos jogos em casa do Las Palmas e do Tenerife): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96.
 
 **Desempate:** a regra espanhola em todas as temporadas (revisão QE-001): pontos, confronto direto (pontos e saldo entre os empatados, de novo entre os que seguem empatados), saldo de gols e gols pró. Ela reproduz a ordem oficial em 95 de 95 temporadas. Na classificação rodada a rodada, o confronto só vale depois de jogados todos os jogos entre os empatados.
 
@@ -115,6 +115,21 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 | 2023/24 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 20 | 380 (380) | 1005 | 1005 | 2 / 0 | Real Madrid | — |
 | 2024/25 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 20 | 380 (380) | 995 | 995 | 2 / 0 | Barcelona | — |
 | 2025/26 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 20 | 380 (380) | 1024 | 1024 | 2 / 0 | Barcelona | — |
+
+## Hora do ogol onde faltava (PE-55)
+
+Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
+
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
+|---|---|---|---|---|---|---|---|
+| 1986/87 | 1 | 0 | 0 | — | — | 0 | — |
+| 1994/95 | 1 | 0 | 0 | — | — | 0 | — |
+| 1996/97 | 1 | 0 | 0 | — | — | 0 | — |
+| 1999/00 | 2 | 0 | 0 | — | — | 0 | — |
+| 2004/05 | 2 | 365 | 350 | 95,9% | ESPN/football-data | 2 | 0 |
+| 2007/08 | 1 | 378 | 369 | 97,6% | ESPN/football-data | 1 | 0 |
+
+Total: 3 jogos ganharam a hora do ogol; 5 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -386,6 +401,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 - Real Valladolid x Las Palmas (17/12/1986): o ogol traz 0-0; a base, a matriz e a tabela da RSSSF e a da Wikipédia fecham com 2-1: erro do ogol
 - 1986/87: com a ampliação para 20 clubes, os três últimos do grupo de rebaixamento jogaram uma liguilla em turno único, que mandou um só para a 2ª divisão: Racing 1-1 Cádiz (24/06/1987; Racing 4-3 nos pênaltis), Cádiz 1-1 Osasuna (28/06; Cádiz 4-3 nos pênaltis) e Osasuna 2-0 Racing (30/06). Osasuna 3 pontos, Cádiz 2, Racing 1: caiu o Racing (cadizcf.com, racinguismo.com, RSSSF). Esses jogos não contam como Primera División (Wikipédia es), e a classificação oficial continua a do grupo de rebaixamento: 16º Osasuna, 17º Racing (rebaixado) e 18º Cádiz (Wikipédia es e RSSSF)
 - placar diferente no ogol — Real Valladolid x UD Las Palmas (1986-12-17): base 2-1, ogol 0-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1987/88
 
@@ -418,7 +434,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 
 ### 1994/95
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1995/96
 
@@ -426,7 +442,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 
 ### 1996/97
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1997/98
 
@@ -440,6 +456,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 
 - Valencia x Mallorca (20/06/2000): o ogol traz 2-0; a base, o football-data, a matriz da RSSSF e as tabelas fecham com 3-0: erro do ogol
 - data diferente no ogol em 2 jogos (ex.: CD Numancia x Real Betis: base 2000-05-20, ogol 2000-05-21); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 2 jogos; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 2000/01
 
@@ -473,6 +490,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 - placar corrigido: CA Osasuna x Albacete de 4-2 para 3-2 — o engsoccerdata traz 4-2; ogol, football-data, ESPN e as tabelas da RSSSF e da Wikipédia trazem 3-2
 - Real Madrid x Real Sociedad: começou em 12/12/2004 e foi suspenso aos 88 minutos, com 1-1 (ameaça de bomba); completado em 05/01/2005
 - ESPN com 378 de 380 jogos (ex. sem ESPN: Real Sociedad x FC Barcelona, 2005-05-28)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 2 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 350 de 365 jogos conferidos (95,9%): entra a hora do ogol em 2
 - hora da ESPN sem valor (00:00 do Pacífico, 2004-08-28T07:00Z) em Atletico Madrid x Malaga CF (2004-08-28): fica a do ogol (15:00 de Brasília = 20:00 local)
 - hora da ESPN sem valor (00:00 do Pacífico, 2004-08-28T07:00Z) em CD Numancia x Real Betis (2004-08-28): fica a do ogol (15:00 de Brasília = 20:00 local)
 - hora da ESPN sem valor (00:00 do Pacífico, 2004-08-28T07:00Z) em Espanyol Barcelona x Deportivo La Coruna (2004-08-28): fica a do ogol (17:00 de Brasília = 22:00 local)
@@ -516,6 +534,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 
 - data diferente no ogol em 1 jogos (ex.: FC Barcelona x Real Murcia: base 2008-01-12, ogol 2008-01-13); fica a da base
 - ESPN com 379 de 380 jogos (ex. sem ESPN: Real Betis x Athletic Bilbao, 2008-03-15)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 369 de 378 jogos conferidos (97,6%): entra a hora do ogol em 1
 - gols da ESPN não batem com o placar — Real Madrid 2-1 Atletico Madrid: ESPN 4-2 (descartados)
 
 ### 2008/09
@@ -600,6 +619,7 @@ Gerado por `python coleta/esp-1/importar.py`. Pacote em `data/coleta/esp-1/pacot
 ### 2022/23
 
 - ESPN com 375 de 380 jogos (ex. sem ESPN: UD Almeria x Real Betis, 2023-02-11)
+- hora diferente na ESPN (21:30) e no football-data (21:00): Elche CF x RCD Mallorca (2022-10-10); fica 21:00 (o ogol dá a mesma)
 
 ### 2023/24
 

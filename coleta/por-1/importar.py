@@ -5,9 +5,10 @@ par mandante x visitante, que é único na temporada (turno e returno), com:
   RSSSF          tabela final e matriz de resultados de 1934/35 a 2004/05 (porthist*.html: conferência jogo a jogo); tabela
                  final das temporadas seguintes; listas de campeões e de artilheiros;
   engsoccerdata  1994/95-2024/25: conferência de placar;
-  football-data  1994/95-2025/26: conferência de placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas
-                 por time;
+  football-data  1994/95-2025/26: conferência de placar; hora (2019/20+, no horário do Reino Unido) e estatísticas por time
+                 (os arquivos de Portugal não trazem o árbitro);
   ESPN           2006/07+: hora (UTC), estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
+  transfermarkt  1989/90+: árbitro e, onde a ESPN não tem, público, pela ficha de cada jogo (PT-020, tm_arbitros.py);
   Wikipédia      tabela final de cada temporada (ordem oficial, punições, marca de rebaixamento).
 
 Regras: o placar é o do ogol; jogo decidido fora de campo entra com o resultado oficial (TRIBUNAL, com o motivo da ficha do
@@ -41,11 +42,15 @@ import transfermarkt  # noqa: E402
 from rsssf_por import ler as ler_hist  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
 import fuso  # noqa: E402
+import tm_arbitros  # noqa: E402
 
 SLUG = "por-1"
 LISBOA = fuso.fuso(SLUG)   # hora local portuguesa (Europe/Lisbon)
 ACORES = ZoneInfo("Atlantic/Azores")   # jogos em casa do Santa Clara (Ponta Delgada): hora local dos Açores
 N_HORA: Counter = Counter()   # de onde veio a hora de cada jogo (PE-T1), para o relatório
+N_ARB: Counter = Counter()   # árbitro e público pelo transfermarkt (PT-020), para o relatório
+ARB_DESDE = 1989   # a ficha do transfermarkt traz o árbitro de 1989/90 em diante (amostra de 3 fichas por temporada de
+# 1975/76 a 1988/89: nenhuma com árbitro nem público)
 # temporadas em que a hora do ogol entra (está no horário de Brasília, conferida): de 1996/97 a 2004/05 com o calendário do
 # transfermarkt (1.180 de 1.259 jogos iguais) e de 2006/07 a 2017/18 com a ESPN (2.901 de 2.950 iguais). Em 2005/06 o
 # transfermarkt dá 1 hora a mais em 114 jogos, como na fra-1 de 2005/06 a 2008/09, em que a ESPN e o ogol concordam contra
@@ -138,7 +143,8 @@ OBS_CLASSIF: dict[tuple, str] = {
                                   "1932, como no ogol (decisão D-24 c)",
     (1946, "SL Elvas"): "fundiu-se em 1947 com o Elvas FC no O Elvas CAD, que ficou com o lugar na 1ª divisão (decisão D-24 d)",
 }
-# datas corrigidas (revisão PT-010 e PT-011): data/coleta/por-1/correcoes/datas.csv
+# datas corrigidas (revisão PT-010 e PT-011): data/coleta/por-1/correcoes/datas.csv; a fonte "Diário de Lisboa ..."
+# (jornal da época, casacomum.org) vale contra o ogol e o transfermarkt e vai para a observação do jogo
 CORRECOES_DIR = DADOS / "correcoes"
 DATAS: dict[str, list] = {}
 # artilheiro com o número errado na lista da RSSSF: (ano, jogador) -> (gols, motivo) (revisão PT-012)
@@ -170,10 +176,16 @@ NAO_REBAIXADOS = {
 # explicação de cada divergência que sobra entre fontes (vai para o relatório, antes das ocorrências da temporada)
 WIKI_ERRA = "a tabela da Wikipédia erra gols, vitórias ou empates de algum clube; a da RSSSF fecha com os jogos"
 EXPLICACOES: dict[int, list[str]] = {
-    1938: ["Belenenses x Sporting (6ª rodada) em 06/02/1939, um dia depois de os dois jogarem a 5ª: a data é do ogol, o "
-           "transfermarkt repete e não há terceira fonte (revisão PT-010). Fica a data do ogol"],
+    1938: ["Belenenses x Sporting (6ª rodada): o ogol e o transfermarkt dão 06/02/1939, um dia depois de os dois jogarem a 5ª; "
+           "o Diário de Lisboa de 27/02/1939 (p. 2, crônica de Tavares da Silva; casacomum.org, cota 05764.028.07194) conta o "
+           "jogo \"de ontem\" nas Salésias, com os gols de Soeiro e Peyroteo, e o de 06/02/1939 (p. 9) só traz a 5ª rodada. "
+           "Fica 26/02/1939, o dia do resto da 6ª rodada (revisão PT-010)"],
     1939: ["Académico do Porto com dois jogos em 04/02/1940 (x Sporting, 2ª rodada, e Porto x Académico, 3ª): as datas são do "
-           "ogol, o transfermarkt repete e não há terceira fonte (revisão PT-010). Ficam as do ogol"],
+           "ogol e o transfermarkt repete. O Diário de Lisboa de 05/02/1940 (p. 5; casacomum.org, cota 05766.030.07580) mostra "
+           "que nesse dia o Sporting jogou com o Belenenses no Lumiar (jogo terminado antes da hora pelo árbitro, por causa da "
+           "chuva; o ogol tem o Sporting 4-1 Belenenses da 3ª rodada em 21/03/1940); o de 29/01/1940 mostra os jogadores do "
+           "Sporting na seleção, em Paris, em 28/01/1940. O Académico x Sporting não foi em 04/02/1940, mas nenhuma fonte achada "
+           "dá o dia certo. Ficam as datas do ogol (revisão PT-010)"],
     1947: [WIKI_ERRA + " (Atlético CP)"],
     1986: ["Braga x Benfica (31/05/1987): derrota para os dois no tribunal; as tabelas da RSSSF e da Wikipédia en contam o 1-1 "
            "de campo e não fecham nesses dois clubes; a da Wikipédia pt conta a decisão (Benfica 48, Braga 25 e 11º)"],
@@ -201,6 +213,18 @@ EXPLICACOES: dict[int, list[str]] = {
            "Vitória de Setúbal e Desportivo das Aves rebaixados por não cumprirem as regras de licenciamento; o Portimonense, 17º, "
            "ficou na 1ª divisão"],
 }
+# PT-020: árbitro do transfermarkt diferente do da ficha do ogol, sem terceira fonte: fica o do transfermarkt
+for _a, _txt in {
+    1993: "árbitro do Belenenses x Vitória de Setúbal (02/06/1994): o transfermarkt dá Hugo Soares Dias Figueiredo (perfil "
+          "44053, só este jogo) e o ogol, Manuel Soares Dias; sem terceira fonte, fica o do transfermarkt (revisão PT-020)",
+    2010: "árbitro do Sporting x Vitória de Guimarães (08/11/2010): o transfermarkt dá Elmano Santos e o ogol, André Gralha; "
+          "sem terceira fonte, fica o do transfermarkt (revisão PT-020)",
+    2022: "árbitro de 4 jogos (Rio Ave x Portimonense, Chaves x Santa Clara, Paços de Ferreira x Gil Vicente e Vizela x Chaves): "
+          "o transfermarkt dá Bruno Costa (perfil 37361, Bruno Miguel Martins Costa, AF Braga), outro que o Bruno José Costa "
+          "(perfil 39767, AF Viana do Castelo) dos outros jogos; o ogol dá Bruno Pires Costa (AF Viana do Castelo) nos dois "
+          "perfis. Sem terceira fonte, fica o do transfermarkt (revisão PT-020)",
+}.items():
+    EXPLICACOES.setdefault(_a, []).append(_txt)
 
 COMPETICAO = {
     "slug": "por-1", "nome": "Campeonato Português", "nome_curto": "Português", "tipo": "liga", "nivel": 1,
@@ -620,6 +644,12 @@ def main() -> None:
             if j is None:
                 raise SystemExit(f"{T}: jogo da correção de data não encontrado: {x}")
             j["data"], j["data_errada"] = x["data_certa"], x["data_errada"]
+            if x["fonte"].startswith("Diário de Lisboa"):   # PT-010: jornal da época contra o ogol e o transfermarkt
+                errada = "/".join(reversed(x["data_errada"].split("-")))
+                j["obs_data"] = f"data do {x['fonte']}; o ogol e o transfermarkt dão {errada}"
+                ocorr[a].append(f"data corrigida: {x['mandante']} x {x['visitante']} de {errada} para "
+                                f"{'/'.join(reversed(x['data_certa'].split('-')))} — {x['fonte']} (revisão {x['achado']})")
+                continue
             n_datas += 1
         if n_datas:
             ocorr[a].append(f"{n_datas} datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em "
@@ -857,6 +887,7 @@ def main() -> None:
 
         # ---- partidas, gols, cartões, estatísticas
         rs_gols = gols_rsssf(a, jogos) if 1999 <= a <= 2005 else {}
+        tm_arb = arbitros(a, jogos, ocorr[a])
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = autor_ano = 0
         n_hora = Counter()
@@ -877,14 +908,22 @@ def main() -> None:
                        f"resultado dado fora de campo; em campo, {j['campo']}" if j.get("campo") else "resultado dado fora de campo")
             elif j.get("campo_valeu"):
                 obs = "jogo interrompido aos 86 minutos por invasão de campo; as tabelas publicadas contam o 1-1 de campo"
+            if j.get("obs_data"):
+                obs = "; ".join(x_ for x_ in (obs, j["obs_data"]) if x_)
+            f_tm = tm_arb.get((j["m"], j["v"]))
+            arbitro = tm_arbitros.nome(f_tm) if f_tm else None
+            publico = (e or {}).get("publico") or (f_tm or {}).get("publico") or None
+            if arbitro or (publico and not (e or {}).get("publico")):
+                fontes.append("transfermarkt")
+                ids.append(f"transfermarkt:{f_tm['id']}")
             tab["partidas"].append({
                 "id": pid, "temporada": T, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                 "hora": hora, "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
                 "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": None, "penaltis_visitante": None,
                 "resultado_especial": "awd" if j.get("especial") else None,
                 "estadio": (e or {}).get("estadio"), "cidade": (e or {}).get("cidade"),
-                "publico": (e or {}).get("publico") or None, "fonte": " + ".join(fontes), "fonte_id": "|".join(ids),
-                "gols_texto": None, "observacao": obs, "arbitro": (x or {}).get("Referee") or None,
+                "publico": publico, "fonte": " + ".join(fontes), "fonte_id": "|".join(ids),
+                "gols_texto": None, "observacao": obs, "arbitro": arbitro,
                 "_derrota_dois": j.get("vencedor") == "nenhum"})
             gols_ano += j["gm"] + j["gv"]
             com_autor = False
@@ -1012,6 +1051,69 @@ def main() -> None:
     relatorio(linhas_rel, ocorr, tab, mapa_espn, criterios)
 
 
+def arbitros(a: int, jogos: list[dict], ocorr_a: list) -> dict[tuple, dict]:
+    """PT-020: a ficha do transfermarkt de cada jogo (desde 1989/90), casada pelo par mandante x visitante, com placar e data
+    conferidos (tm_arbitros.casar). Só entra a temporada com todas as fichas do calendário baixadas (nada de temporada pela
+    metade). Ocorrências da temporada: fichas que não entram, o nome conferido com a ficha do ogol (quando já baixada) e o
+    público conferido com o da ESPN."""
+    if a < ARB_DESDE:
+        return {}
+    lista, falta, cal = tm_arbitros.fichas(CACHE / "tm-por-1", a)
+    if falta:
+        N_ARB["temporadas_faltam"] += 1
+        ocorr_a.append("árbitro: " + ("sem o calendário do transfermarkt" if falta < 0 else
+                                      f"faltam {falta} fichas do transfermarkt") +
+                       f"; a temporada fica sem árbitro até baixar tudo (python coleta/por-1/baixar.py arbitros={a}-{a})")
+        return {}
+    casados, avisos = tm_arbitros.casar(jogos, lista, cal)
+    ocorr_a.extend(f"árbitro: {x}" for x in avisos)
+    sem = [j for j in jogos if (j["m"], j["v"]) not in casados]
+    if sem:
+        ocorr_a.append(f"árbitro: {len(sem)} jogos sem ficha do transfermarkt casada: "
+                       + "; ".join(f"{j['m']} x {j['v']} ({j['data']})" for j in sem[:10]) + (" ..." if len(sem) > 10 else ""))
+    dd = [(j, casados[(j["m"], j["v"])]) for j in jogos if casados.get((j["m"], j["v"]), {}).get("data_diferente")]
+    if dd:
+        N_ARB["datas_diferentes"] += len(dd)
+        ocorr_a.append(f"árbitro: {len(dd)} fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na "
+                       "temporada e o placar bate: o árbitro entra e fica a data do pacote): "
+                       + "; ".join(f"{j['m']} x {j['v']} ({j['data']}; transfermarkt {f['data']})" for j, f in dd))
+    n_conf = n_iguais = 0
+    difs, pub = [], Counter()
+    for j in jogos:
+        f = casados.get((j["m"], j["v"]))
+        if f is None:
+            continue
+        o, e = j.get("ogol"), j.get("espn")
+        arq = FICHAS / f"{o['id']}.html" if o else None
+        if f["arbitro"] and arq is not None and arq.exists():
+            a_og = tm_arbitros.arbitro_ogol(arq.read_text(encoding="utf-8", errors="replace"))
+            if a_og:
+                n_conf += 1
+                if tm_arbitros.mesmo_nome(tm_arbitros.nome(f), a_og):
+                    n_iguais += 1
+                else:
+                    difs.append(f"{j['m']} x {j['v']} ({j['data']}): transfermarkt {tm_arbitros.nome(f)}, ogol {a_og}")
+        p_es = (e or {}).get("publico") or None
+        if f["publico"] and p_es:
+            pub["pub_iguais" if int(p_es) == f["publico"] else "pub_perto" if abs(int(p_es) - f["publico"]) <= 0.05 * int(p_es)
+                else "pub_diferentes"] += 1
+        elif f["publico"]:
+            pub["pub_novos"] += 1
+    com = sum(1 for f in casados.values() if f["arbitro"])
+    N_ARB.update({"jogos": len(jogos), "com": com, "conferidos": n_conf, "iguais": n_iguais, "temporadas": 1, **pub})
+    if com < len(casados):
+        ocorr_a.append(f"árbitro: {len(casados) - com} fichas do transfermarkt sem o árbitro")
+    if n_conf:
+        ocorr_a.append(f"árbitro (transfermarkt): conferido com a ficha do ogol em {n_conf} jogos, {n_iguais} iguais"
+                       + (f"; diferentes (fica o do transfermarkt): {'; '.join(difs)}" if difs else ""))
+    if pub["pub_novos"]:
+        ocorr_a.append(f"público: {pub['pub_novos']} jogos sem o público da ESPN ficam com o do transfermarkt")
+    if pub["pub_iguais"] + pub["pub_perto"] + pub["pub_diferentes"]:
+        ocorr_a.append(f"público: o da ESPN fica; o do transfermarkt é igual em {pub['pub_iguais']} jogos, a até 5% em "
+                       f"{pub['pub_perto']} e diferente em {pub['pub_diferentes']}")
+    return casados
+
+
 def gols_rsssf(a: int, jogos: list[dict]) -> dict[tuple, tuple]:
     """Autores dos gols pela página da RSSSF da temporada (tablesp/port00.html ... port06.html; revisão PT-019): os nomes da
     RSSSF ("Vitoria G") viram clubes por votação (mesma rodada e mesmo placar, quando só um jogo serve)."""
@@ -1095,7 +1197,12 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "contam hoje entre os da 1ª divisão), Primeira Divisão (1938/39 a 1998/99) e Primeira Liga.", "",
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['gols'])} gols com autor (ESPN), {len(tab['cartoes'])} cartões, "
         f"{len(tab['clubes'])} clubes. {sum(1 for x in tab['partidas'] if x['hora'])} jogos com hora local: "
-        f"{N_HORA['football-data']} pelo football-data, {N_HORA['ESPN'] + N_HORA['ESPN, contra o football-data']} pela ESPN e {N_HORA['ogol']} pelo ogol.", "",
+        f"{N_HORA['football-data']} pelo football-data, {N_HORA['ESPN'] + N_HORA['ESPN, contra o football-data']} pela ESPN e {N_HORA['ogol']} pelo ogol. "
+        f"{sum(1 for x in tab['partidas'] if x['arbitro'])} jogos com o árbitro, pela ficha do transfermarkt ({N_ARB['temporadas']} "
+        f"temporadas completas desde 1989/90, {N_ARB['jogos']} jogos; conferido com a ficha do ogol em {N_ARB['conferidos']} "
+        f"jogos, {N_ARB['iguais']} iguais; {N_ARB['datas_diferentes']} fichas com a data a mais de 1 dia da do pacote, que fica); "
+        f"{sum(1 for x in tab['partidas'] if x['publico'])} com o público "
+        f"({N_ARB['pub_novos']} deles pelo transfermarkt, onde a ESPN não tem).", "",
         "**Fontes:**",
         "- ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos "
         "sem football-data e sem ESPN, de 1996/97 em diante; ficha dos jogos decididos fora de campo; "
@@ -1103,9 +1210,14 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "- RSSSF: tabela final e matriz de resultados de 1934/35 a 2004/05 (conferência jogo a jogo), tabela final das temporadas "
         "seguintes, lista de campeões e de artilheiros (com o clube);",
         "- engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;",
-        "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e "
-        "estatísticas por time;",
+        "- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido) e "
+        "estatísticas por time (os arquivos de Portugal não trazem o árbitro);",
         "- ESPN (liga `por.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;",
+        "- transfermarkt: ficha de cada jogo de 1989/90 em diante (revisão PT-020; `coleta/por-1/tm_arbitros.py`, fichas em "
+        "`data/cache/tm-por-1/`): o árbitro e, nos jogos sem o público da ESPN, o público. Cada ficha é casada pelo par "
+        "mandante x visitante (único na temporada) e só entra com o mesmo placar (a data diferente fica anotada na temporada, "
+        "e vale a do pacote); uma grafia por árbitro "
+        "(a do perfil do transfermarkt, com os acentos), conferida com a ficha do ogol numa amostra de cada temporada;",
         "- Wikipédia (en): tabela final de cada temporada (ordem oficial, punições e marca de rebaixamento).", "",
         "**Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols "
         "pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando "
@@ -1152,7 +1264,10 @@ def relatorio(linhas, ocorr, tab, mapa_espn, criterios) -> None:
         "",
         "## O que não deu para coletar", "",
         "- **Autores dos gols e cartões antes da ESPN:** nenhuma fonte em lote traz.",
-        "- **Público e estádio antes da ESPN:** nenhuma fonte em lote.",
+        "- **Público antes de 1989/90 e estádio antes da ESPN:** nenhuma fonte em lote (a ficha do transfermarkt traz o "
+        "estádio, mas não foi lido).",
+        "- **Árbitro antes de 1989/90:** nenhuma fonte em lote (numa amostra de 3 fichas do transfermarkt por temporada, de "
+        "1975/76 a 1988/89, nenhuma traz o árbitro).",
         "- **Play-offs de manutenção (contra clubes da 2ª divisão):** ficam de fora (entram com a 2ª divisão).",
         "- **Campeonato de Portugal (1921/22 a 1937/38, em mata-mata):** é outra competição; fica de fora.",
         "- **Zonas europeias:** a classificação rodada a rodada marca só título e rebaixamento.",

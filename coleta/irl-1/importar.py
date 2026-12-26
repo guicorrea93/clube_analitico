@@ -45,6 +45,8 @@ LOCAL = fuso.fuso(SLUG)   # fuso dos jogos (coleta/comum-europa/fuso.py; PE-T1)
 MEIA_NOITE_EUROPA = (ZoneInfo("Europe/Paris"), ZoneInfo("Europe/Lisbon"), LOCAL,   # (hora_ogol)
                      ZoneInfo(fuso.FUSO_FONTE["ogol"]))
 MEIA_NOITE_OGOL: dict[str, list[str]] = defaultdict(list)   # jogos com a hora que o ogol põe quando não a tem
+N_D228: dict[str, tuple] = {}   # D-228: temporada -> (jogos sob intervalo na RSSSF, casados com o ogol, fora do intervalo)
+rs_iv: dict[str, list[tuple]] = defaultdict(list)   # D-228: jogos das rodadas de vários dias na RSSSF
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 PROXIMA = "2027"   # a temporada depois da última do escopo (ainda sem jogos: em 2026, a marca da Wikipédia)
@@ -360,8 +362,8 @@ def ler_wiki(t: str) -> dict:
             if k in CORRIGE_MATRIZ:
                 USADOS_MATRIZ.add(k)
                 gm2, gv2, fonte = CORRIGE_MATRIZ[k]
-                j["troca"] = "; ".join(x for x in (j.get("troca"), f"placar de {fonte}; a matriz da Wikipédia (en) e a "
-                                                   f"RSSSF dão {j['gm']}-{j['gv']}, que não fecha com as tabelas") if x)
+                j["troca"] = "; ".join(x for x in (j.get("troca"), f"placar da {fonte}; a matriz da Wikipédia (en) dá "
+                                                   f"{j['gm']}-{j['gv']}, que não fecha com as tabelas") if x)
                 j["gm"], j["gv"] = gm2, gv2
         # célula "–" com a nota de resultado dado fora de campo ("The match was rated with 2–0 points", 1993/94): W.O. sem
         # placar e sem o vencedor; o vencedor sai das tabelas publicadas (resolver_wo)
@@ -380,7 +382,72 @@ def ler_wiki(t: str) -> dict:
             vazios.append({"m": ma, "v": mb, "nm": g["nomes"].get(a, a), "nv": g["nomes"].get(b, b), "nota": limpar(n)})
         blocos.append({"clubes": {c for j in jogos for c in (j["m"], j["v"])}, "jogos": jogos,
                        "caminho": caminho(mm.start()), "vazios": vazios})
+    if t in MATRIZ_DE:   # a matriz que falta no artigo em inglês, pela Wikipédia em alemão (PE-23)
+        jogos = matriz_de(t)
+        blocos.append({"clubes": {c for j in jogos for c in (j["m"], j["v"])}, "jogos": jogos, "caminho": None, "vazios": []})
     return {"tbs": tbs, "blocos": blocos, "texto": txt, "ident": ident, "caminho": caminho}
+
+
+# matriz de resultados da Wikipédia em alemão ("Kreuztabelle"), para a temporada sem a matriz no artigo em inglês (PE-23):
+# temporada -> (arquivo em data/coleta/irl-1/wikipedia-de/, {link do artigo em alemão: chave do cadastro}, prova)
+MATRIZ_DE: dict[str, tuple[str, dict[str, str], str]] = {
+    "1950/51": ("League of Ireland 1950-51.wiki",
+                {"Cork Athletic": "Cork Athletic", "Sligo Rovers": "Sligo Rovers", "Drumcondra FC": "Drumcondra",
+                 "Shelbourne FC": "Shelbourne", "Bohemians Dublin": "Bohemian", "Shamrock Rovers": "Shamrock Rovers",
+                 "Transport FC": "Transport", "Dundalk FC": "Dundalk", "Waterford FC": "Waterford",
+                 "Limerick FC": "Limerick"},
+                "os 90 jogos somam, nos 10 clubes, os jogos, vitórias, empates, derrotas e gols das tabelas finais da "
+                "Wikipédia em inglês, da RSSSF (ierhist.html) e do foot.dk (Irstilling.asp?SeasonID=30), que concordam; só 4 "
+                "dos placares são iguais aos de 1949/50; nas temporadas vizinhas, a Kreuztabelle do artigo em alemão é igual "
+                "à matriz do artigo em inglês (1951/52 e 1952/53: os 90 placares; 1949/50: 87 de 90, e os 3 outros corrigem a "
+                "matriz em inglês, CORRIGE_MATRIZ; o mesmo em 1944/45, 1945/46 e 1948/49, com 1 jogo)"),
+}
+
+
+def matriz_de(t: str) -> list[dict]:
+    """Os jogos da "Kreuztabelle" do artigo da Wikipédia em alemão: uma linha por mandante ("| style=\"text-align:left;\" |
+    [[Cork Athletic]] || 4:2 || 3:3 ..."), na ordem das colunas, com a diagonal vazia ("class=\"hintergrundfarbe5\" |")."""
+    arq, nomes, _prova = MATRIZ_DE[t]
+    txt = (DADOS / "wikipedia-de" / arq).read_text(encoding="utf-8")
+    k = txt[txt.index("== Kreuztabelle"):]
+    k = k[:k.index("|}")]
+    linhas = re.findall(r"\|\s*style=\"text-align:left;\"\s*\|\s*\[\[([^\]|]+)[^\]]*\]\]([^\n]*)\n((?:\|(?!-)[^\n]*\n)*)", k)
+    ordem = [nomes[n.strip()] for n, _, _ in linhas]
+    jogos = []
+    for i, (n, resto, mais) in enumerate(linhas):
+        cel = re.findall(r"(\d+):(\d+)|hintergrundfarbe5", resto + " " + mais)
+        if len(cel) != len(ordem) or cel[i] != ("", ""):
+            raise SystemExit(f"{t}: Kreuztabelle da Wikipédia em alemão com a linha do {n} fora do formato")
+        for j_, (gm, gv) in enumerate(cel):
+            if j_ == i:
+                continue
+            jogos.append({"m": ordem[i], "v": ordem[j_], "nm": n.strip(), "nv": linhas[j_][0].strip(), "gm": int(gm),
+                          "gv": int(gv), "pen": None, "nota": None, "wo": False,
+                          "fonte_m": "Wikipédia em alemão (matriz)", "nomes_de": "wikipedia-de"})
+    return jogos
+
+
+HORA_TROCADA: dict[str, list[str]] = defaultdict(list)   # jogos com outra hora que a da base pela PE-57 (hora_jogo)
+
+
+def hora_jogo(t: str, j: dict, e: dict | None, x: dict | None) -> str | None:
+    """Hora local do jogo pela ordem única das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas fontes que
+    concordam valem contra uma; sem isso, a ESPN (UTC, quando cai no dia do jogo), depois o football-data (hora de
+    Londres), depois a da base (a do ogol, ver hora_ogol). Antes, a da base vinha na frente. O jogo cuja hora muda vai às
+    ocorrências da temporada (HORA_TROCADA)."""
+    h_es = None
+    if e:
+        local = e["utc"].astimezone(LOCAL)
+        if local.date().isoformat() == j["data"]:
+            h_es = local.strftime("%H:%M")
+    h_fd = fuso.hora_local(x["data"], x["hora"], "football-data", SLUG) if x and x.get("hora") else None
+    h_base = None if j["fonte"] == "football-data" and h_fd else j["hora"]   # (a base já é o football-data)
+    cands = [h for h in (h_es, h_fd, h_base) if h]
+    hora = next((h for h in cands if cands.count(h) >= 2), cands[0] if cands else None)
+    if h_base and hora != h_base:
+        fonte = "pela ESPN" if hora == h_es else "pelo football-data"
+        HORA_TROCADA[t].append(f"{j['m']} x {j['v']} ({j['data']}): {hora} {fonte}, {h_base} no {j['fonte']}")
+    return hora
 
 
 def hora_ogol(t: str, o: dict, m: str, v: str) -> str | None:
@@ -658,6 +725,38 @@ def _data_rs(txt: str | None, t: str) -> str | None:
     return f"{ano_inicio(t) if mes >= 7 else ano_inicio(t) + 1}-{mes:02d}-{int(m.group(2)):02d}"
 
 
+def _intervalo_rs(txt: str | None, t: str) -> tuple[str, str] | None:
+    """Intervalo de datas da rodada na RSSSF (D-228): "Nov 21-23", "Jan 2,3", "Mar 1,2,3", "Jan 29-Feb 1", "Oct 30, Nov 1",
+    "Dec 31, Jan 1" -> (1º dia, último dia), com o ano como em _data_rs. None se não for um intervalo."""
+    m = re.match(r"^\s*([A-Z][a-z]{2})\.?\s*(\d{1,2})((?:\s*[-,]\s*(?:[A-Z][a-z]{2}\.?\s*)?\d{1,2})+)\s*$", txt or "")
+    if not m or m.group(1) not in MESES:
+        return None
+    m1 = m2 = MESES[m.group(1)]
+    dias = re.findall(r"(?:([A-Z][a-z]{2})\.?\s*)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra:
+            if palavra not in MESES:
+                return None
+            m2 = MESES[palavra]
+    try:
+        d1 = date(ano_inicio(t) + (0 if m1 >= 7 else 1), m1, int(m.group(2)))
+        d2 = date(ano_inicio(t) + (0 if m2 >= 7 else 1), m2, int(dias[-1][1]))
+    except ValueError:
+        return None
+    return (d1.isoformat(), d2.isoformat()) if d1 < d2 else None
+
+
+def data_entre(iv: tuple[str, str]) -> str:
+    """D-228: "data entre 21 e 23/11"; se atravessa o mês, "data entre 29/01 e 01/02"; se atravessa o ano, "data entre
+    31/12/1997 e 01/01/1998"."""
+    d1, d2 = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if d1.year != d2.year:
+        return f"data entre {d1:%d/%m/%Y} e {d2:%d/%m/%Y}"
+    if d1.month == d2.month:
+        return f"data entre {d1.day} e {d2.day}/{d2.month:02d}"
+    return f"data entre {d1:%d/%m} e {d2:%d/%m}"
+
+
 def rodadas_rsssf(t: str) -> list[dict]:
     """Os jogos da liga, rodada a rodada, na página da temporada da RSSSF (1995/96 a 2002/03): "Round 3 [Aug 22]" ou
     "Round 1" seguido de "[Aug 7]", e "Sartid         1-3 Radnicki K   [nota]" (os autores dos gols, na linha de baixo,
@@ -665,7 +764,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
     pg = pagina_rsssf(t)
     if not pg:
         return []
-    res, secao, na_liga, rodada, data = [], "", True, None, None
+    res, secao, na_liga, rodada, data, iv = [], "", True, None, None, None
     for l in pg[0].split("\n"):
         st = l.strip()
         if not st:
@@ -682,12 +781,12 @@ def rodadas_rsssf(t: str) -> list[dict]:
                 na_liga = False
                 continue
         m = re.match(r"^Round (\d+)\s*(?:\[(.*?)\])?", st)
-        if m and not l[0].isspace():
-            rodada, data = int(m.group(1)), _data_rs(m.group(2), t)
+        if m and not l[0].isspace():   # (o intervalo, "Round 13 [Nov 21-23]": D-228)
+            rodada, data, iv = int(m.group(1)), _data_rs(m.group(2), t), _intervalo_rs(m.group(2), t)
             continue
         m = re.match(r"^\[([^\]]*)\]\s*$", st)
         if m and not l[0].isspace():   # "[Aug 7]": a data dos jogos de baixo
-            data = _data_rs(m.group(1), t)
+            data, iv = _data_rs(m.group(1), t), _intervalo_rs(m.group(1), t)
             continue
         if l[0].isspace() or not na_liga or rodada is None:
             continue
@@ -703,7 +802,11 @@ def rodadas_rsssf(t: str) -> list[dict]:
         notas = re.findall(r"\[([^\]]*)\]?", m.group(5) or "")
         d_jogo = next((_data_rs(n, t) for n in notas if _data_rs(n, t)), None)
         incerta = any("?" in n or "later" in n for n in notas)
+        # (a data no começo da nota, "[Jan 28; originally abandoned at 1-1 in 47' due to fog]", é a do jogo: o intervalo da
+        # rodada não vale para ele; D-228)
+        d_nota = any(_data_rs(n.split(";")[0], t) for n in notas)
         res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data), "a": m.group(1).strip(),
+                    "intervalo": None if d_jogo or incerta or d_nota else iv,
                     "b": m.group(4).strip(), "gm": int(m.group(2)), "gv": int(m.group(3)),
                     "nota": "; ".join(n.strip() for n in notas if not _data_rs(n, t)) or None})
     return res
@@ -771,6 +874,8 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if not j["data"] and r.get("intervalo"):   # D-228: a rodada de vários dias fica sem data, com o intervalo
+            j["obs"] = "; ".join(x for x in (j["obs"], f"{data_entre(r['intervalo'])} (a página dá só o intervalo)") if x)
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award", r["nota"]):
             j["especial"] = "awd"
@@ -1035,7 +1140,8 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
             if j.get("troca"):
                 obs = "; ".join(x for x in (obs, j["troca"]) if x)
             js.append({"m": j["m"], "v": j["v"], "nm": j["nm"], "nv": j["nv"], "gm": j["gm"], "gv": j["gv"], "fase": "Liga",
-                       "grupo": None, "rodada": None, "data": None, "hora": None, "fonte": "Wikipédia (matriz)",
+                       "grupo": None, "rodada": None, "data": None, "hora": None,
+                       "fonte": j.get("fonte_m") or "Wikipédia (matriz)", "nomes_de": j.get("nomes_de"),
                        "fonte_id": None, "especial": "awd" if j["wo"] else None, "pen": j["pen"],
                        "campo": (0, 0) if j["wo"] or j.get("passados") else None, "obs": obs})
         if j.get("passados"):   # (resultado anulado: as tabelas contam o de campo sem os gols)
@@ -1089,6 +1195,12 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
              "fonte_tb": url_wiki(t)}
         return {"etapas": [e], "jogos": js, "ordem": None, "formato": "pontos corridos (turno e returno); sem os jogos (só a "
                 "tabela final)", "fonte_ordem": "Wikipédia (ordem oficial)", "numeros": "publicados", "ogol": False}
+    for (t_, m_, v_, gm_, gv_), (gm2, gv2, fonte_) in CORRIGE_MATRIZ.items():   # (a 3ª fonte que corrige a matriz)
+        if t_ == t:
+            ocorr.append(f"{m_} x {v_}: fica {gm2}-{gv2}, pela {fonte_}; a matriz da Wikipédia (en) dá {gm_}-{gv_}")
+    if t in MATRIZ_DE and any(j["fonte"] == "Wikipédia em alemão (matriz)" for j in js):
+        ocorr.append(f"os jogos vêm da matriz da Wikipédia em alemão ({len(js)} jogos; PE-23): "
+                     f"{MATRIZ_COPIADA[t]}; {MATRIZ_DE[t][2]}")
     e = {"fase": "Liga", "grupo": None, "tb": tb, "rs": None, "jogos": js, "base": [], "sem_jogos": False}
     return {"etapas": [e], "jogos": js, "ordem": None, "formato": "pontos corridos (turno e returno); sem datas (só a matriz "
             "de resultados)", "fonte_ordem": "Wikipédia (ordem oficial)", "numeros": None, "ogol": False}
@@ -1110,7 +1222,8 @@ TROCA_MATRIZ: dict[str, list[tuple]] = {
                  "os jogos do Brideville somam a linha do Limerick nas tabelas da Wikipédia e da RSSSF (20 jogos, 6-4-10, "
                  "27-44) e os do Limerick, a do Brideville (7-2-11, 39-57); trocados, os dois fecham com as duas tabelas")],
 }
-# matriz da Wikipédia que é cópia da de outra temporada: temporada -> o que houve (os jogos ficam de fora)
+# matriz da Wikipédia que é cópia da de outra temporada: temporada -> o que houve (a matriz fica de fora; os jogos vêm de
+# MATRIZ_DE, quando há)
 MATRIZ_COPIADA: dict[str, str] = {
     "1950/51": ("a matriz de resultados do artigo da Wikipédia de 1950/51 é a de 1949/50 (os 90 placares iguais, e os jogos "
                 "somam a tabela de 1949/50), e a RSSSF não tem a página da temporada"),
@@ -1141,7 +1254,26 @@ PONTOS_PASSADOS: dict[tuple, tuple] = {
 USADOS_PASSADOS: set = set()
 # placar da matriz que não fecha com as tabelas e que uma 3ª fonte resolve: (temporada, mandante, visitante, gols, gols) ->
 # (gols, gols, fonte)
-CORRIGE_MATRIZ: dict[tuple, tuple] = {}
+# placar da matriz da Wikipédia (en) que uma 3ª fonte corrige: (temporada, mandante, visitante, gols, gols) -> (gols, gols,
+# fonte). A Kreuztabelle do artigo em alemão difere da matriz em inglês só nesses jogos (1944/45, 1945/46 e 1948/49: 1;
+# 1949/50: 3), e com ela todos os clubes da temporada fecham exatamente com as tabelas finais da Wikipédia e da RSSSF
+# (ierhist.html), que concordam; com os da matriz em inglês, não fecham (a RSSSF não tem os jogos dessas temporadas: a
+# ier49.html, de 1948/49, só tem a tabela)
+
+
+def _de(t: str) -> str:
+    return (f"Kreuztabelle da Wikipédia em alemão (League of Ireland {t}), com a qual os clubes fecham com as tabelas da "
+            f"Wikipédia e da RSSSF")
+
+
+CORRIGE_MATRIZ: dict[tuple, tuple] = {
+    ("1944/45", "Cork United", "Shelbourne", 5, 4): (5, 2, _de("1944/45")),
+    ("1945/46", "Drumcondra", "Shelbourne", 4, 1): (4, 3, _de("1945/46")),
+    ("1948/49", "Transport", "Shelbourne", 3, 1): (2, 2, _de("1948/49")),
+    ("1949/50", "Dundalk", "Bohemian", 2, 1): (0, 1, _de("1949/50")),
+    ("1949/50", "Shamrock Rovers", "Waterford", 4, 1): (1, 0, _de("1949/50")),
+    ("1949/50", "Bohemian", "Drumcondra", 0, 0): (0, 3, _de("1949/50")),
+}
 USADOS_MATRIZ: set = set()
 DATAS_FINAL: dict[str, tuple] = {}
 ANULADOS_CLUBE: dict[str, tuple] = {}
@@ -2086,12 +2218,15 @@ def main() -> None:
             rs_jogos = []
             for r in rodadas_rsssf(t):
                 a_, b_ = nome_rs_curto(r["a"], cs_rs, t), nome_rs_curto(r["b"], cs_rs, t)
+                if r.get("intervalo") and a_ and b_:   # (D-228: o jogo de uma rodada de vários dias)
+                    rs_iv[t].append((set(a_), set(b_), r["gm"], r["gv"], r["intervalo"], r["rodada"]))
                 if len(a_) == 1 and len(b_) == 1:
                     rs_jogos.append({"cm": a_.pop(), "cv": b_.pop(), "gm": r["gm"], "gv": r["gv"], "m": r["a"], "v": r["b"]})
             if rs_jogos:
                 pares = Counter((j["m"], j["v"], j["gm"], j["gv"]) for j in jogos)
                 iguais = sum(1 for x in rs_jogos if pares[(x["cm"], x["cv"], x["gm"], x["gv"])])
                 if iguais < 0.9 * len(rs_jogos):
+                    rs_iv[t] = []
                     ocorr[t].append(f"jogos da página da RSSSF fora da conferência: só {iguais} de {len(rs_jogos)} batem com o "
                                     f"ogol (a página mistura outras competições ou a leitura falhou)")
                     rs_jogos = []
@@ -2755,6 +2890,38 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        # ---- D-228: jogo do ogol numa rodada de vários dias da RSSSF ("Round 13 [Nov 21-23]", sem o dia de cada jogo): fica
+        # o dia do ogol; se ele cair fora do intervalo, a observação diz. O jogo do ogol é o do mesmo par e placar (a liga de
+        # três turnos repete o par): o da mesma rodada, ou, sem ele, o de data mais perto do intervalo (até 21 dias); um jogo
+        # do ogol para cada jogo da RSSSF
+        if rs_iv.get(t):
+            n_iv = fora_iv = 0
+            usados_iv = set()
+            for a_, b_, gm_, gv_, iv, rod_ in rs_iv[t]:
+                cand = [j for j in jogos if j["data"] and j["fonte"] == "ogol" and id(j) not in usados_iv
+                        and j["m"] in a_ and j["v"] in b_ and (j["gm"], j["gv"]) == (gm_, gv_)]
+                mesma = [j for j in cand if j["rodada"] == rod_]
+
+                def longe(j):
+                    d_ = date.fromisoformat(j["data"])
+                    return max(0, (date.fromisoformat(iv[0]) - d_).days, (d_ - date.fromisoformat(iv[1])).days)
+                if len(mesma) == 1:
+                    j = mesma[0]
+                else:
+                    perto = sorted((longe(j), k) for k, j in enumerate(cand) if longe(j) <= 21)
+                    if not perto or len(perto) > 1 and perto[0][0] == perto[1][0]:
+                        continue
+                    j = cand[perto[0][1]]
+                usados_iv.add(id(j))
+                n_iv += 1
+                if not iv[0] <= j["data"] <= iv[1]:
+                    fora_iv += 1
+                    j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF ({data_entre(iv)}); "
+                                                               f"fica a do ogol") if x)
+            N_D228[t] = (len(rs_iv[t]), n_iv, fora_iv)
+            ocorr[t].append(f"{n_iv} jogos de rodadas de vários dias na RSSSF (\"[Nov 21-23]\", sem o dia de cada jogo; D-228): "
+                            f"fica o dia do ogol" + (f"; {fora_iv} caem fora do intervalo (aviso na observação)" if fora_iv else
+                                                     ", todos dentro do intervalo"))
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))
@@ -2770,13 +2937,7 @@ def main() -> None:
                 for lado in ("m", "v"):
                     nomes[j[lado]][f"{j.get('nomes_de') or ('rsssf' if j['fonte'] == 'RSSSF' else 'wikipedia')}:"
                                    f"{j['n' + lado]}"].add(t)
-            hora = j["hora"]
-            if not hora and x and x.get("hora"):
-                hora = fuso.hora_local(x["data"], x["hora"], "football-data", SLUG)
-            elif not hora and e:
-                local = e["utc"].astimezone(LOCAL)
-                if local.date().isoformat() == j["data"]:
-                    hora = local.strftime("%H:%M")
+            hora = hora_jogo(t, j, e, x)
             fontes = [j["fonte"]] + (["football-data"] if x and j["fonte"] != "football-data" else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
@@ -2821,6 +2982,11 @@ def main() -> None:
                                             "acrescimo": ac, "tipo": tipo, "fonte": j.get("fonte_autores", "RSSSF")})
                 autor_ano += j["gm"] + j["gv"]
 
+        if HORA_TROCADA.get(t):   # (PE-57: hora_jogo)
+            js_ = HORA_TROCADA[t]
+            ocorr[t].append(f"{len(js_)} jogo{'s' if len(js_) > 1 else ''} com outra hora que a da base, pela ordem única das "
+                            f"fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): "
+                            + "; ".join(js_[:5]) + (f"; e mais {len(js_) - 5}" if len(js_) > 5 else ""))
         # ---- classificação rodada a rodada (era do ogol)
         reg = [j for j in jogos if j["fase"] in ("Liga", "Fase regular")]
         if reg and all(j["rodada"] for j in reg) and len({j["grupo"] for j in reg}) == 1:   # (e os anos com a RSSSF)
@@ -2955,7 +3121,7 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
     com_rodada = sum(1 for x in tab["partidas"] if x["rodada"])
     com_hora = sum(1 for x in tab["partidas"] if x["hora"])
     cr = Counter(c for c, _ in criterios.values())
-    fecham = sum(1 for x in linhas if x[6] == 0 and x[5] > 0)   # (1950/51, sem os jogos, não é conferida)
+    fecham = sum(1 for x in linhas if x[6] == 0 and x[5] > 0)   # (temporada sem os jogos não é conferida)
     out = [
         "# Campeonato Irlandês — coleta de dados", "",
         "Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacote/`.", "",
@@ -2978,6 +3144,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- Wikipédia (en): a matriz de resultados (base dos jogos de 1921/22 a 1995/96, sem datas; depois, conferência jogo a "
         "jogo, com a trava do isr-1) e as tabelas (ordem oficial, punições, notas); os jogos extras pelo título (1961/62, "
         "1970/71 e o triangular de 1992/93) pelo texto e pelas fichas dos artigos;",
+        "- Wikipédia (de): a matriz de resultados (\"Kreuztabelle\") de 1950/51, a temporada em que a matriz do artigo em "
+        "inglês é cópia da de 1949/50 (MATRIZ_DE, PE-23); foot.dk (Irstilling.asp?SeasonID=30): a tabela final de 1950/51, "
+        "a 3ª conferência dela (o site não tem os jogos da Irlanda);",
         "- RSSSF: as tabelas finais de 1921/22 a 2006 (tablesi/ierhist.html) e as páginas das temporadas que existem (ier49, "
         "ier67, ier94 a ier09, ier2010 a ier2025; a de 2026 ainda não existe): conferência das tabelas e, nas rodadas, voto "
         "na conferência do ogol e a rodada dos jogos de 1995/96; os jogos anulados do Dublin City em 2006 (n/p); a lista de "
@@ -2993,7 +3162,8 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "não está na 1ª divisão na temporada seguinte, depois de buscar o motivo; até 1983/84 a liga não tinha rebaixamento "
         "(os clubes eram eleitos), e ninguém fica como rebaixado. Pontos: 2 por vitória, menos 1981/82 (pontos por mando: "
         "vitória em casa 3, fora 4; empate em casa 1, fora 2; o ponto a mais de fora em `ajuste_pontos`), 1982/83 (3 por "
-        "vitória) e desde 1993/94 (3 por vitória).", "",
+        "vitória) e desde 1993/94 (3 por vitória). Hora (ordem única das fontes, decisão do Guilherme de 25/12/2026): duas "
+        "fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data, depois a do ogol.", "",
         "**Formatos:** pontos corridos em turno e returno até 1986/87 (8 a 16 clubes); três turnos de 1987/88 a 1991/92 e de "
         "1994/95 a 2002/03; 1992/93 e 1993/94, 22 jogos de todos contra todos e depois os 6 primeiros e os 6 últimos em dois "
         "grupos, com os pontos levados (32 jogos, uma tabela só); quatro turnos em 2003, 2004 e desde 2009 (2020: só 18 "
@@ -3028,7 +3198,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "RSSSF dessas temporadas só têm tabelas (a de 1995/96 dá as rodadas, sem o dia).",
         "- **Placar de uma fonte só de 1921/22 a 1995/96:** a matriz da Wikipédia, conferida só pelos totais das tabelas da "
         "Wikipédia e da RSSSF.",
-        "- **1950/51 sem os jogos:** a matriz do artigo da Wikipédia é a de 1949/50; a edição fica com a tabela final.",
+        "- **1950/51 de uma fonte só, sem datas:** a matriz do artigo em inglês é a de 1949/50, a RSSSF não tem a página da "
+        "temporada e o foot.dk (a fonte que o artigo cita) só tem a tabela final e o artilheiro; os jogos vêm da matriz do "
+        "artigo em alemão (Kreuztabelle), que fecha exatamente com as três tabelas finais (PE-23).",
         "- **Placar dos jogos anulados do Dublin City (2006) e do Monaghan United (2012):** o ogol e a matriz da Wikipédia "
         "não têm os jogos. Eles entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do "
         "Guilherme, 24/12/2026): os do Dublin City pelas rodadas da RSSSF (ier06.html, com a rodada e a data); os do "

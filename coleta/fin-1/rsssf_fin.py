@@ -172,12 +172,27 @@ def _data(txt: str, ano: int) -> tuple[str | None, str | None]:
     return data_valida(ano, mes_de(m.group(1)), int(m.group(2))), (m.group(3) or "").strip() or None
 
 
+def intervalo(txt: str | None, ano: int) -> tuple[str, str] | None:
+    """D-228 (Guilherme, 25/12/2026): a rodada em vários dias ("[May 2-4]", "[May 30-Jun 1]") -> ("1998-05-02",
+    "1998-05-04"); os jogos dela ficam sem data, com "data entre ... (a página dá só o intervalo)". None se não for um
+    intervalo (de 1 a 31 dias)."""
+    m = re.match(r"^\[([A-Za-z]+)\.?\s+(\d{1,2})\s*-\s*(?:([A-Za-z]+)\.?\s+)?(\d{1,2})\]\s*$", (txt or "").strip())
+    if not m or not mes_de(m.group(1)) or (m.group(3) and not mes_de(m.group(3))):
+        return None
+    a = data_valida(ano, mes_de(m.group(1)), int(m.group(2)))
+    b = data_valida(ano, mes_de(m.group(3) or m.group(1)), int(m.group(4)))
+    if not a or not b or not 1 <= (date.fromisoformat(b) - date.fromisoformat(a)).days <= 31:
+        return None
+    return a, b
+
+
 LIGA_SEC = re.compile(r"(?i)^(regular stage|playoff stage|championship playoff|relegation playoff|championship group|"
                       r"relegation group|preliminary stage|extra round \d+|first stage|moved matches)")
 
 
 def jogos(t: str, ano: int) -> list[dict]:
     res, rodada, data, secao = [], None, None, "liga"
+    iv = None   # (o intervalo de dias da rodada, D-228)
     em_rodadas = False
     for l in t.split("\n"):
         s = l.strip()
@@ -192,16 +207,18 @@ def jogos(t: str, ano: int) -> list[dict]:
                 rodada = None
                 mb = re.search(r"\[.*\]", s)
                 data = _data(mb.group(0), ano)[0] if mb else None
+                iv = intervalo(mb.group(0), ano) if mb else None
                 em_rodadas = True
             continue
         m = re.match(r"(?i)^round\s+(\d+)\b\s*(\[.*\])?", s)
         if m and not l[0].isspace():
             rodada, em_rodadas = int(m.group(1)), True
             data = _data(m.group(2), ano)[0] if m.group(2) else None
+            iv = intervalo(m.group(2), ano) if m.group(2) else None
             continue
         d_, _ = _data(s, ano) if s.startswith("[") else (None, None)
         if not l[0].isspace() and s.startswith("[") and (d_ or DATA.match(s) or re.match(r"^\[[A-Za-z]+\.?\s+\d", s)):
-            data = d_
+            data, iv = d_, (None if d_ else intervalo(s, ano))
             continue
         if not em_rodadas:
             continue
@@ -226,12 +243,13 @@ def jogos(t: str, ano: int) -> list[dict]:
         if not m or l[0].isspace() and not awd:
             continue
         nota = (m.group(5) or "").strip() or None
-        data_j = data
+        data_j, iv_j = data, iv
         if nota and nota.startswith("["):   # (a data do jogo remarcado: "[May 6]")
             dj, _ = _data(nota, ano)
             if dj:
-                data_j, nota = dj, None
-        res.append({"rodada": rodada, "data": data_j, "m": m.group(1).strip(), "v": m.group(4).strip(),
+                data_j, iv_j, nota = dj, None, None
+        res.append({"rodada": rodada, "data": data_j, "intervalo": None if data_j else iv_j, "m": m.group(1).strip(),
+                    "v": m.group(4).strip(),
                     "gm": int(m.group(2)), "gv": int(m.group(3)), "nota": awd or (nota.strip("[]() ") if nota else None),
                     "secao": secao, "gols_txt": None, "awd": bool(awd)})
     return res

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 65, de 1923 a 1991/92.
-- **Jogos:** 12170; **gols:** 34563; **gols com autor:** 20855 (60%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 12170; **gols:** 34563; **gols com autor:** 20858 (60%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 95; **artilheiros:** 64 temporadas com artilheiro (74 linhas, com empates).
 - **Classificação final:** 65 temporadas; **rodada a rodada:** 39 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1734 linhas, de 116 tabelas.
@@ -35,7 +35,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1920s | 96 | 100% | 0% | 52% | 0% | 0% | 0% | 0% | 43% | 0.0 |
-| 1930s | 1138 | 100% | 0% | 70% | 0% | 0% | 0% | 0% | 47% | 0.0 |
+| 1930s | 1138 | 100% | 0% | 70% | 0% | 0% | 0% | 0% | 48% | 0.0 |
 | 1940s | 385 | 100% | 0% | 51% | 0% | 0% | 0% | 0% | 82% | 0.0 |
 | 1950s | 1624 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 91% | 0.0 |
 | 1960s | 2170 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 94% | 0.0 |
@@ -198,7 +198,7 @@ Registradas em `coleta/yug-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols só pela RSSSF, de 1927 a 1979/80 e no 1945, sem minutos, e só quando o número de autores fecha com o placar. De 1980/81 em diante não há nenhum. Não há cartões, público nem árbitros.
 - 16 das 59 temporadas com tabela não fecham inteiras, quase sempre por erro de digitação de uma das tabelas, com a outra fechando com os jogos.
 - Em 1987/88, a matriz não fecha com as tabelas no Partizan, no Sloboda e no Vardar, e não há 3ª fonte jogo a jogo. De 1988/89 a 1991/92, alguns empates não têm o vencedor dos pênaltis (2 em 1990/91, 1 em 1991/92). Nesses casos ficam os números e os pontos publicados.
-- As fases de grupos e de qualificação do entreguerras e o 1945/46 só têm a RSSSF: a Wikipédia tem só a fase final. O mata-mata (1923 a 1926, 1932, 1936 e 1945) não foi conferido com as chaves da Wikipédia.
+- As fases de grupos e de qualificação do entreguerras e o 1945/46 só têm a RSSSF: a Wikipédia tem só a fase final. O mata-mata (1923 a 1926, 1932, 1936 e 1945) foi conferido com as chaves da Wikipédia em 25/12/2026: dos 72 jogos das chaves, 67 são iguais à RSSSF. Ficam os placares da RSSSF, com a nota e sem 3ª fonte, em 1924 (Hajduk x Građanski 3-3; a Wikipédia dá 4-4), 1925 (Ilirija x Bačka 2-3; 0-3), 1932 (Concordia x Viktorija 7-3; 3-0) e 1945 (Srbija x Crna Gora 2-1; 2-0). Em 1925, a RSSSF dá Jugoslavija x Hajduk em dois jogos (2-2 e a continuação, 3-2), e a Wikipédia em um só (3-2 na prorrogação).
 - Fora do escopo (decisão do Guilherme, 22/12/2026): o 1934 (cancelado), o torneio de 1935/36 (abandonado), 1940/41 a 1944/45, as ligas regionais, as copas (do rei, de inverno, o Opozicioni Kup) e as barragens com a 2ª divisão.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
@@ -211,6 +211,7 @@ Registradas em `coleta/yug-1/importar.py`; cada uma também aparece no relatóri
 - Anulados: em 1977/78, dois jogos do Borac foram anulados e repetidos (vale o novo). Em 1991/92, 8 jogos do Željezničar ficam como n/p (em itálico na matriz). Em 1939/40, o Slavija Osijek x Split foi abandonado e as tabelas não o contam (n/p).
 - Identidade 1 pelos redirecionamentos de 22/12/2026: BSK e Metalac são o OFK Beograd; Pobeda (1946/47) é o Vardar; Građanski Niš é o Radnički Niš. O HAŠK fica como um clube só ('HAŠK', 'NK HAŠK' e 'HAŠK Mladost' nos links). O 'Prishtina' (FC Prishtina) fica separado do 'Priština' do srb-1. As seleções de 1945 têm o país YUG.
 - Não caíram: Naša Krila em 1950 (dissolvido); Dinamo, Hajduk, Osijek, Rijeka e Olimpija em 1990/91 (saíram para as ligas croata e eslovena); os bósnios e os macedônios em 1991/92. O Vardar em 1963/64 (terremoto de Skopje) e o Velež em 1989/90 (liga de 19) ficaram, apesar da marca de rebaixado.
+- 1936, 1/8 de final: Građanski Niš (Radnički Niš) 2-1 Građanski Skopje, pela chave da Wikipédia (agregado 2-5) e pelos autores da própria RSSSF (Tričković 2; Atanacković); a linha da RSSSF dá 1-2 (PLACAR_RSSSF, 25/12/2026). A troca muda a ordem do 5º ao 12º lugar da classificação de 1936 (campeão e vice iguais). Ver também o 1925 Jugoslavija x Hajduk: um jogo ou dois.
 
 ## 10. Arquivos
 

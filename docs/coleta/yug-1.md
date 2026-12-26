@@ -4,7 +4,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 
 **Edições:** 65, de 1923 a 1991/92 (escopo A e identidade 1, Guilherme, 22/12/2026): os 62 títulos "tradicionais" da lista de campeões da RSSSF (1923 a 1990/91, sem o 1945, que ela não conta), o torneio das seleções de 1945 (campeã: a Sérvia), o grupo final sérvio de 1945/46 (Crvena zvezda; título reconhecido pela federação sérvia em 2019) e o 1991/92 (sem os croatas e o esloveno; a srb-1 começa em 1992/93). No entreguerras, todas as fases nacionais da RSSSF (qualificação, grupos, fase final, mata-mata), sem as ligas regionais. Ficam de fora o 1934 (cancelado), o torneio de 1935/36 (abandonado em 15/12/1935, antes do mata-mata de 1936), 1940/41 a 1944/45, as copas, o Opozicioni Kup e as barragens.
 
-**Total:** 12170 jogos (10627 com data, 10040 com rodada), 34563 gols (20855 com autor), 95 clubes.
+**Total:** 12170 jogos (10627 com data, 10040 com rodada), 34563 gols (20858 com autor), 95 clubes.
 
 **Fontes:**
 - RSSSF: a página de cada temporada (tabless/shs23.html, tablesj/joeg24.html a joeg87.html), jogo a jogo, com a rodada, a data e (1927 a 1979/80) os autores dos gols, e as tabelas (leitor `coleta/yug-1/rsssf_yug.py`: o formato de Terzić até 1979/80 e o de Bešir de 1980/81 a 1986/87); joeg90 a joeg92 (só as tabelas; 1991/92 com resultados parciais); a lista de campeões (joegchamp.html) e a de artilheiros (joegtops.html);
@@ -27,7 +27,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 | 1932 | 25 | 120 | 549 | 51 | 4 / 0 | Concordia | — |
 | 1933 | 12 | 112 | 426 | 394 | 0 / 2 | OFK Beograd | — |
 | 1934/35 | 23 | 168 | 696 | 328 | 7 / 0 | OFK Beograd | — |
-| 1936 | 14 | 26 | 97 | 72 | 0 / 0 | OFK Beograd | — |
+| 1936 | 14 | 26 | 97 | 75 | 0 / 0 | OFK Beograd | — |
 | 1936/37 | 11 | 92 | 349 | 304 | 1 / 1 | Građanski Zagreb | — |
 | 1937/38 | 10 | 90 | 318 | 302 | 2 / 0 | HAŠK | — |
 | 1938/39 | 12 | 132 | 444 | 408 | 1 / 1 | OFK Beograd | — |
@@ -90,10 +90,14 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 ### 1924
 
 - quartas de final: Somborski SK passou sem jogo (bye)
+- placar diferente na chave da Wikipédia — Hajduk Split x Građanski Zagreb (1924-09-07): a chave da Wikipédia dá 4-4 (agregado 9-4 com o desempate); fica o 3-3 da RSSSF, sem 3ª fonte
 
 ### 1925
 
 - quartas de final: Slavija (Osijek) passou sem jogo (bye)
+- placar diferente na chave da Wikipédia — Ilirija x Bačka 1901 (1925-06-14): a chave da Wikipédia dá 0-3; fica o 2-3 da RSSSF, sem 3ª fonte
+- placar diferente na chave da Wikipédia — Jugoslavija x Hajduk Split (1925-06-14): a Wikipédia dá um jogo só (3-2 na prorrogação); a RSSSF dá este 2-2 e a continuação de 16/06 (3-2): ficam os dois jogos da RSSSF
+- placar diferente na chave da Wikipédia — Jugoslavija x Hajduk Split (1925-06-16): a Wikipédia dá um jogo só (3-2 na prorrogação), sem o 2-2 de 14/06
 
 ### 1926
 
@@ -142,7 +146,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 
 ### 1932
 
-- sem ocorrências
+- placar diferente na chave da Wikipédia — Concordia x Viktorija Zagreb (1932-10-09): a chave da Wikipédia dá 3-0 (agregado 6-0); fica o 7-3 da RSSSF, que traz os 10 autores dos gols; sem 3ª fonte
 
 ### 1933
 
@@ -171,6 +175,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 
 ### 1936
 
+- Građanski (Niš) x Građanski (Skoplje): placar 2-1 pela chave da Wikipédia (agregado 2-5) e pelos autores da própria RSSSF (Tričković 2; Atanacković); a linha da RSSSF dá 1-2
 - quartas de final: BSK (Beograd) passou sem jogo (bye)
 - quartas de final: BSK (Beograd) passou sem jogo (bye)
 
@@ -214,7 +219,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 
 ### 1945
 
-- sem ocorrências
+- placar diferente na chave da Wikipédia — Srbija x Crna Gora (1945-09-03): a chave da Wikipédia dá 2-0; fica o 2-1 da RSSSF, que traz os 3 autores dos gols; sem 3ª fonte
 
 ### 1945/46
 

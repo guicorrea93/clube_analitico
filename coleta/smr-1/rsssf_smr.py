@@ -61,6 +61,34 @@ def _data_colchete(txt: str, ano_inicio: int) -> tuple[bool, str | None]:
     return False, None
 
 
+def intervalo_colchete(txt: str, ano_inicio: int) -> tuple[str, str] | None:
+    """D-228 (Guilherme, 25/12/2026): (1º dia, último dia) do colchete de dois dias ou mais ("[Mar 1,2]", "[Dec 8, 9]",
+    "[May 24,26]"), que fica sem data; None no colchete de um dia só ou sem data."""
+    for m in re.finditer(r"\[([^\]]*)\]", txt or ""):
+        d = re.match(r"^\s*([A-Z][a-z]{2})\s+(\d{1,2})((?:\s*[,-]\s*\d{1,2})*)\b", m.group(1))
+        if d and d.group(1) in MESES:
+            if not d.group(3).strip():
+                return None
+            d1 = _data(d.group(1), d.group(2), ano_inicio)
+            d2 = _data(d.group(1), re.findall(r"\d{1,2}", d.group(3))[-1], ano_inicio)
+            return (d1, d2) if d1 < d2 else None
+    return None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"1 e 2/03"; se atravessa o mês, "30/11 e 01/12"."""
+    a1, m1, d1 = iv[0].split("-")
+    a2, m2, d2 = iv[1].split("-")
+    if (a1, m1) == (a2, m2):
+        return f"{int(d1)} e {int(d2)}/{m2}"
+    return f"{d1}/{m1} e {d2}/{m2}"
+
+
+def texto_intervalo(iv: tuple[str, str]) -> str:
+    """Observação do jogo sem data (D-228): "data entre 1 e 2/03 (a página dá só o intervalo)"."""
+    return f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 def _nota(resto: str) -> tuple[str, bool, tuple | None]:
     """O colchete depois do placar: (texto, prorrogação, pênaltis (gols do mandante, do visitante) ou None)."""
     txt = " ".join(re.findall(r"\[([^\]]*)\]?", resto or "")) or (resto or "").strip()
@@ -81,6 +109,7 @@ def ler(texto: str, ano_inicio: int) -> dict:
         inicio = cd[1] + 1
     tabelas, jogos = [], []
     modo, fase, grupo, rodada, data, perna = "liga", 1, None, None, None, None
+    intervalo = None   # (D-228: o intervalo de datas que vale para os jogos de baixo, no lugar da data)
     tab = None
     ultimo = None
     seq = 0
@@ -173,15 +202,19 @@ def ler(texto: str, ano_inicio: int) -> dict:
                 if re.search(r"(?i)inter", resto or ""):
                     grupo = None
             achou, d = _data_colchete(resto, ano_inicio)
-            data = d if achou else (None if not re.match(r"(?i)(first|second) legs?", nome) else data)
+            perna_ = re.match(r"(?i)(first|second) legs?", nome)
+            data = d if achou else (None if not perna_ else data)
+            intervalo = intervalo_colchete(resto, ano_inicio) if achou else (None if not perna_ else intervalo)
             tab = bloco = None
             continue
         md = DATA.match(s)
         if md:
             data = None if md.group(3).strip() else _data(md.group(1), md.group(2), ano_inicio)
+            intervalo = intervalo_colchete(s, ano_inicio)
             continue
         if re.match(r"^\s*(\[[^\]]*\]\s*)+$", s) and _data_colchete(s, ano_inicio)[0]:
             data = _data_colchete(s, ano_inicio)[1]   # "[round 2 winners] [Apr 23]" (1998/99)
+            intervalo = intervalo_colchete(s, ano_inicio)
             continue
         mj = JOGO.match(s)
         mtr = None if mj else JOGO_TRACO.match(s)
@@ -199,7 +232,7 @@ def ler(texto: str, ano_inicio: int) -> dict:
                 awd = esp == "awd"
             nota, aet, pen = _nota(resto)
             j = {"seq": seq, "linha": n, "modo": modo, "fase": fase, "grupo": grupo if modo == "liga" else None,
-                 "rodada_rs": rodada, "perna": perna, "data": data, "m": m_.strip(), "v": v_.strip(), "gm": gm, "gv": gv,
+                 "rodada_rs": rodada, "perna": perna, "data": data, "intervalo": None if data else intervalo, "m": m_.strip(), "v": v_.strip(), "gm": gm, "gv": gv,
                  "awd": awd, "esp": me.group(2) if me else None, "nota": nota, "aet": aet, "pen": pen, "gols_txt": None,
                  "nota_aberta": (resto or "").count("[") > (resto or "").count("]")}
             if awd and gm is None:   # "Virtus awd Murata [awarded 3-0, ...]": o placar dado

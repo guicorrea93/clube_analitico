@@ -429,8 +429,8 @@ def ler_wiki(t: str) -> dict:
 def hora_ogol(t: str, lista: list) -> list:
     """A hora do ogol, que vem no horário de Brasília, na hora local (PE-T1, 24/12/2026; fuso.hora_local). A que
     cai depois da meia-noite, no dia seguinte, fica sem hora (como no rus-1): é a que o ogol dá ao jogo sem horário (da
-    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda; em parte desses jogos, a
-    certa é a do dia seguinte (alb-1 2023/24, pelo transfermarkt), e o relatório avisa."""
+    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda aqui; em 2005/06 e 2006/07
+    a certa é a do dia seguinte, a da RSSSF, e ela entra em carregar_ogol (DIA_SEGUINTE_RSSSF, 25/12/2026)."""
     res, n, cedo = [], 0, 0
     for o in lista:
         if isinstance(o, dict) and o.get("hora"):
@@ -438,7 +438,7 @@ def hora_ogol(t: str, lista: list) -> list:
             jogado = o.get("gols_mandante") is not None and o.get("resultado") not in ("ADI", "ANU", "DA")
             if mudou_dia(o.get("data"), o["hora"], "ogol", "mkd-1"):
                 n += jogado
-                o = dict(o, hora=None)
+                o = dict(o, hora=None, _hora_desconhecida=True)   # (a data pode ser o dia seguinte: DIA_SEGUINTE_RSSSF)
             else:
                 h = hora_local(o.get("data"), o["hora"], "ogol", "mkd-1")
                 if h and h < "08:00":   # (antes das 8 da manhã: erro do ogol, como nos 5 de 2015/16 do gib-1)
@@ -454,6 +454,18 @@ def hora_ogol(t: str, lista: list) -> list:
         OGOL_AVISOS[t].append(f"{cedo} jogo{'s' if cedo > 1 else ''} do ogol com a hora antes das 8 da manhã na hora local "
                               f"(um erro do ogol): fica{'m' if cedo > 1 else ''} sem hora")
     return res
+
+
+# observação a mais no jogo do ogol: id -> texto (25/12/2026: os 4 jogos de 15/03/2026 às 10:00, a hora que o ogol dá
+# como 06:00 de Brasília, fora do padrão das outras rodadas; o transfermarkt, gesamtspielplan_2025.html, dá outra hora e,
+# em dois, outro dia; sem uma 3ª fonte, fica o ogol)
+OBS_OGOL: dict[str, str] = {
+    "12108987": "o transfermarkt dá 14/03/2026 às 12:00; fica o ogol (15/03 às 10:00), falta uma 3ª fonte",
+    "12108985": "o transfermarkt dá 14/03/2026 às 14:30; fica o ogol (15/03 às 10:00), falta uma 3ª fonte",
+    "12108990": "o transfermarkt dá a hora 12:00; fica o ogol (10:00), falta uma 3ª fonte",
+    "12108986": "o transfermarkt dá a hora 14:30; fica o ogol (10:00), falta uma 3ª fonte",
+}
+DIA_SEGUINTE_MINIMO = 20   # (DIA_SEGUINTE_RSSSF: o mínimo de jogos com a hora desconhecida casados com a RSSSF)
 
 
 def carregar_ogol(t: str) -> list[dict]:
@@ -510,7 +522,8 @@ def carregar_ogol(t: str) -> list[dict]:
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"],
                     "rodada": rod[0] if rod else int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
-                    "especial": None, "obs": "; ".join(x for x in ((ob if corr else ""), (f"rodada corrigida: {rod[1]}" if rod else ""),
+                    "especial": None, "obs": "; ".join(x for x in (OBS_OGOL.get(str(o["id"]), ""), (ob if corr else ""),
+                                                                   (f"rodada corrigida: {rod[1]}" if rod else ""),
                                                                    (f"mando e placar corrigidos: {mando[4]}" if mando else ""))
                                                        if x) or None, "pen": None, "mando_certo": str(o["id"]) in MANDO_OGOL_CERTO,
                     "regular": bool(r) or not (o["fase"] or ""),
@@ -561,6 +574,29 @@ def carregar_ogol(t: str) -> list[dict]:
         d_rs = min(validas)[1] if validas else j["data"]
         if d_rs != j["data"]:
             j["data_rs"] = d_rs
+        if j["ogol"].get("_hora_desconhecida"):   # (DIA_SEGUINTE_RSSSF)
+            seguinte = (date.fromisoformat(j["data"]) + timedelta(days=1)).isoformat()
+            j["_desc_rs"] = "seguinte" if d_rs == seguinte else "igual" if d_rs == j["data"] else "outra"
+    # DIA_SEGUINTE_RSSSF (25/12/2026, achado da PE-T1): o jogo com a hora desconhecida do ogol (19:00 a 22:00 de
+    # Brasília, a meia-noite local do dia seguinte) tem, em parte das temporadas, a data 1 dia antes. Fica o dia
+    # seguinte, o da RSSSF (a data da rodada da página e o horário do próprio ogol, passado para a hora local, concordam),
+    # só nos jogos em que a RSSSF dá o dia seguinte e só na temporada em que ela o dá em 95% ou mais dos jogos com a
+    # hora desconhecida casados com ela (mínimo de 20), como na PE-55. Nas outras, a data do ogol fica.
+    desc = Counter(j["_desc_rs"] for j in res if j.get("_desc_rs"))
+    vale = desc["seguinte"] >= DIA_SEGUINTE_MINIMO and desc["seguinte"] >= 0.95 * (desc["seguinte"] + desc["igual"])
+    if desc:
+        OGOL_AVISOS[t].append(f"jogos com a hora desconhecida do ogol casados com a RSSSF: {desc['seguinte']} com o dia "
+                              f"seguinte na RSSSF, {desc['igual']} com o mesmo dia, {desc['outra']} com outro dia"
+                              + (": a data fica a da RSSSF, o dia seguinte, nos " + str(desc["seguinte"]) if vale else
+                                 ": a data do ogol fica (a RSSSF não confirma o dia seguinte em 95% deles)"))
+    for j in res:
+        if vale and j.get("_desc_rs") == "seguinte":
+            d0 = date.fromisoformat(j["data"])
+            j["obs"] = "; ".join(x for x in (j["obs"], f"data da RSSSF, o dia seguinte; o ogol dá {d0.day:02d}/"
+                                             f"{d0.month:02d}/{d0.year} com a hora desconhecida (a meia-noite local do "
+                                             f"dia seguinte, vista de Brasília)") if x)
+            j["data_ogol_dia"], j["data"] = j["data"], j["data_rs"]
+            j.pop("data_rs", None)
     return res
 
 

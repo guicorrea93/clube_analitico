@@ -212,6 +212,9 @@
 "hora": "16:30",
 "publico": 4500,
 "resto": "5 maja, 16:30 (4500)",
+"linhas": [
+"mecz przerwany w 50. minucie przy stanie 0-1"
+],
 "pagina": "Liga 1935",
 "url": "http://www.90minut.pl/liga/1/liga11144.html"
 },
@@ -440,6 +443,9 @@
 "hora": "17:30",
 "publico": 4500,
 "resto": "20 czerwca, 17:30 (4500)",
+"linhas": [
+"przerwany w 85. minucie przy stanie 1-0 / uznano wynik z boiska"
+],
 "pagina": "Liga 1935",
 "url": "http://www.90minut.pl/liga/1/liga11144.html"
 },

@@ -238,6 +238,7 @@ Registradas em `coleta/swe-1/importar.py`; cada uma também aparece no relatóri
 - Allsvenskan de 1924/25 a 1929/30: edições não oficiais (oficial = não), com o vencedor e o vice. Play-off do título (1982 a 1990): o campeão e o vice em 1º e 2º, depois a ordem da liga; os jogos do play-off ficam fora dos números. 1991 e 1992: a Mästerskapsserien com a metade dos pontos da 1ª fase.
 - Identidade pelos links das duas Wikipédias (os mesmos artigos); "Örgryte IS 2" é o segundo time do Örgryte nas finais de 1897 e 1901. 1933/34: o Malmö FF, excluído depois de 13 rodadas, sem números.
 - PE-52: o IK Sleipner 1-3 IFK Stockholm da 1ª eliminatória de 1915 sai (a ficha copia a do jogo de 06/09/1914); PE-54: o Örgryte IS 0-1 AIK de 1998 fica sem data (ogol 05/04, transfermarkt 11/06, RSSSF 12/06).
+- D-228 (intervalo de datas, regra do Guilherme de 25/12/2026): nenhum jogo do pacote tem a data tirada de um intervalo. A data da Allsvenskan é a do ogol (o dia exato); ela só é trocada pela do transfermarkt quando esta é igual ao dia da RSSSF ou à do football-data. O intervalo da RSSSF serve só para conferir. Só 1998 tem rodadas de vários dias na página (zwed98, "[Apr 25-26]"): são 146 jogos, todos com o dia do ogol dentro do intervalo. O importador casa 109 deles; os outros 37 aparecem na página com nomes que o cadastro não lê ("Oster", "V Frolunda"). Se o dia do ogol cair fora do intervalo, a observação do jogo diz. Na copa (1896 a 1925, Wikipédia em sueco), os 703 campos de data dão o dia exato, sem intervalo.
 
 ## 10. Arquivos
 

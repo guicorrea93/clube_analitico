@@ -12,8 +12,9 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - Wikipédia (en): tabelas e matriz de resultados de cada temporada (conferência jogo a jogo);
 - engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do football-data;
 - ESPN (liga `tur.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+- transfermarkt (calendário de 2001/02 a 2005/06): só para conferir a hora do ogol (PE-55); em `data/coleta/tur-1/transfermarkt/`.
 
-**Hora:** a hora local de Istambul (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora em parte das temporadas.
+**Hora:** a hora local de Istambul (PE-T1): a da ESPN (em UTC) e a do football-data (no horário de Londres), convertidas; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). A hora do ogol (no horário de Brasília, convertida) só entra onde faltam as duas, nas temporadas em que ela bate com outra fonte em 95% ou mais dos jogos conferidos (PE-55, seção abaixo): onde dá para conferir, ela erra 1 hora em parte das temporadas. Para conferir as temporadas sem a ESPN e o football-data, o calendário do transfermarkt (2001/02 a 2005/06).
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). 2 pontos por vitória até 1986/87, 3 a partir de 1987/88. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
@@ -118,6 +119,37 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 | 2023/24 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 20 | 380 | 1062 | 1056 | 1 / 0 | Galatasaray | Kayserispor -3 pontos; İstanbulspor -3 pontos |
 | 2024/25 | ogol + engsoccerdata + football-data + ESPN + Wikipédia | 19 | 342 | 1004 | 1001 | 1 / 0 | Galatasaray | Adana Demirspor -12 pontos |
 | 2025/26 | ogol + football-data + ESPN + Wikipédia | 18 | 306 | 812 | 812 | 1 / 0 | Galatasaray | — |
+
+## Hora do ogol onde faltava (PE-55)
+
+Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
+
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
+|---|---|---|---|---|---|---|---|
+| 1959 | 2 | 0 | 0 | — | — | 0 | — |
+| 1963/64 | 6 | 0 | 0 | — | — | 0 | — |
+| 1992/93 | 1 | 0 | 0 | — | — | 0 | — |
+| 1993/94 | 1 | 0 | 0 | — | — | 0 | — |
+| 1995/96 | 1 | 0 | 0 | — | — | 0 | — |
+| 1996/97 | 1 | 0 | 0 | — | — | 0 | — |
+| 1999/00 | 1 | 0 | 0 | — | — | 0 | — |
+| 2001/02 | 306 | 303 | 0 | 0,0% | transfermarkt | 0 | — |
+| 2002/03 | 305 | 290 | 1 | 0,3% | transfermarkt | 0 | — |
+| 2003/04 | 306 | 294 | 2 | 0,7% | transfermarkt | 0 | — |
+| 2004/05 | 271 | 246 | 130 | 52,8% | transfermarkt | 0 | — |
+| 2005/06 | 306 | 295 | 261 | 88,5% | transfermarkt | 0 | — |
+| 2006/07 | 1 | 305 | 302 | 99,0% | ESPN/football-data | 1 | 0 |
+| 2007/08 | 4 | 279 | 247 | 88,5% | ESPN/football-data | 0 | — |
+| 2008/09 | 2 | 304 | 197 | 64,8% | ESPN/football-data | 0 | — |
+| 2009/10 | 8 | 262 | 247 | 94,3% | ESPN/football-data | 0 | — |
+| 2010/11 | 2 | 304 | 304 | 100,0% | ESPN/football-data | 2 | 0 |
+| 2011/12 | 30 | 294 | 261 | 88,8% | ESPN/football-data | 0 | — |
+| 2012/13 | 8 | 295 | 274 | 92,9% | ESPN/football-data | 0 | — |
+| 2013/14 | 4 | 302 | 282 | 93,4% | ESPN/football-data | 0 | — |
+| 2014/15 | 3 | 299 | 290 | 97,0% | ESPN/football-data | 3 | 0 |
+| 2015/16 | 1 | 305 | 280 | 91,8% | ESPN/football-data | 0 | — |
+
+Total: 6 jogos ganharam a hora do ogol; 1564 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -293,6 +325,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - ... e mais 5 pares com placar diferente na matriz da Wikipédia
 - tabela do Grupos Grupo Branco (RSSSF) x jogos — Beşiktaş tabela [14, 8, 2, 4, 22, 17, 18] jogos [14, 8, 2, 4, 22, 16, 18]
 - tabela do Grupos Grupo Branco (RSSSF) x jogos — Hacettepe tabela [14, 5, 1, 8, 15, 20, 11] jogos [14, 5, 1, 8, 14, 20, 11]
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 2 jogos; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1959/60
 
@@ -399,6 +432,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 
 - a federação deu derrota ao Karşıyaka no 4-0 contra o Kasımpaşa (23/05/1964), acusado de manipulação, e por isso ele caiu, com mais pontos que o Beykoz; depois o Danıştay (Conselho de Estado) devolveu a vitória, e o Karşıyaka voltou à 1ª divisão em 1966/67 (Wikipédia turca; TUR1-012)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Beykoz', 'Karşıyaka'])
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 6 jogos; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1964/65
 
@@ -576,11 +610,13 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 ### 1992/93
 
 - placar diferente na matriz da Wikipédia — Karşıyaka x Beşiktaş: ogol 2-2; Wikipédia 2-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1993/94
 
 - placar diferente na matriz da Wikipédia — Beşiktaş x Galatasaray: ogol 0-1; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Galatasaray x Beşiktaş: ogol 1-1; Wikipédia 1-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1994/95
 
@@ -599,6 +635,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente no football-data — Galatasaray x Kayseri Erciyesspor (1996-02-11): ogol 5-0, football-data 4-0
 - placar diferente no football-data — Fenerbahçe x Denizlispor (1995-10-14): ogol 0-0, football-data 2-0
 - placar diferente no football-data — Gaziantepspor x Denizlispor (1995-11-19): ogol 3-2, football-data 1-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1996/97
 
@@ -609,6 +646,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente no football-data — Kocaelispor x Gençlerbirliği (1997-05-11): ogol 3-2, football-data 3-1
 - placar diferente no football-data — Trabzonspor x Denizlispor (1997-05-11): ogol 3-1, football-data 2-1
 - placar diferente no football-data — Zeytinburnuspor x İstanbulspor (1997-05-18): ogol 1-2, football-data 0-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1997/98
 
@@ -624,6 +662,7 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 ### 1999/00
 
 - Antalyaspor x İstanbulspor (1999-08-08): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 2000/01
 
@@ -637,22 +676,26 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente no engsoccerdata — Gençlerbirliği x Samsunspor (2001-08-18): ogol 2-2, engsoccerdata 2-0
 - placar diferente no football-data — Samsunspor x Gençlerbirliği (2002-01-23): ogol 0-2, football-data 2-2
 - placar diferente no football-data — Gençlerbirliği x Samsunspor (2001-08-18): ogol 2-2, football-data 2-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 0 de 303 jogos conferidos (0,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2002/03
 
 - İstanbulspor: 1 gol contra a mais na tabela da Wikipédia (o ogol e a matriz concordam)
 - tabela publicada (Wikipédia) x jogos — İstanbulspor tabela [34, 12, 7, 15, 42, 48, 43] jogos [34, 12, 7, 15, 42, 47, 43]
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 305 jogos; o ogol bate com a outra fonte (transfermarkt) em 1 de 290 jogos conferidos (0,3%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2003/04
 
 - Çaykur Rizespor x Trabzonspor (2003-09-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - placar diferente no engsoccerdata — Beşiktaş x Samsunspor (2004-01-25): ogol 0-4, engsoccerdata 1-4
 - placar diferente no football-data — Beşiktaş x Samsunspor (2004-01-25): ogol 0-4, football-data 1-4
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 2 de 294 jogos conferidos (0,7%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2004/05
 
 - placar diferente na matriz da Wikipédia — Beşiktaş x Gençlerbirliği: ogol 0-0; Wikipédia 1-1; engsoccerdata 0-0; football-data 0-0
 - placar diferente na matriz da Wikipédia — Beşiktaş x İstanbulspor: ogol 2-1; Wikipédia 0-0; engsoccerdata 2-1; football-data 2-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 271 jogos; o ogol bate com a outra fonte (transfermarkt) em 130 de 246 jogos conferidos (52,8%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2005/06
 
@@ -660,28 +703,32 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - Trabzonspor x Diyarbakırspor (2006-04-16): placar corrigido para 3-0 (o ogol dá 2-1; matriz da Wikipédia, football-data e engsoccerdata dão 3-0, e a tabela da Wikipédia fecha)
 - Gaziantepspor x Malatyaspor (2006-05-14): placar corrigido para 1-0 (o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha)
 - Samsunspor x Diyarbakırspor (2006-05-14): placar corrigido para 1-0 (o ogol dá 0-1; matriz da Wikipédia, football-data e engsoccerdata dão 1-0, e a tabela da Wikipédia fecha)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 261 de 295 jogos conferidos (88,5%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2006/07
 
 - Manisaspor x Sakaryaspor (2007-03-17): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 302 de 305 jogos conferidos (99,0%): entra a hora do ogol em 1
 
 ### 2007/08
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 4 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 247 de 279 jogos conferidos (88,5%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2008/09
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 2 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 197 de 304 jogos conferidos (64,8%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2009/10
 
 - Diyarbakırspor x Bursaspor (2010-03-06): WO no ogol; fica 0-3 pela matriz da Wikipédia
 - Ankaraspor: 34 jogos marcados `awd` — a federação rebaixou o Ankaraspor em 07/10/2009, com efeito imediato, pela ligação dos dirigentes com os do Ankaragücü; todos os 34 jogos dele valeram 3-0 para os adversários
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 8 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 247 de 262 jogos conferidos (94,3%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2010/11
 
 - placar diferente na ESPN — İstanbul Başakşehir x Antalyaspor (2011-05-07): ogol 1-1, ESPN 0-1
 - placar diferente na ESPN — Kayserispor x Gaziantepspor (2011-05-15): ogol 1-2, ESPN 0-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 2 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 304 de 304 jogos conferidos (100,0%): entra a hora do ogol em 2
 
 ### 2011/12
 
@@ -723,10 +770,12 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente na ESPN — İstanbul Başakşehir x Orduspor (2011-09-20): ogol 1-1, ESPN 0-1
 - placar diferente na ESPN — İstanbul Başakşehir x Karabükspor (2012-02-09): ogol 2-2, ESPN 1-2
 - placar diferente na ESPN — Trabzonspor x Gaziantepspor (2012-02-10): ogol 4-0, ESPN 4-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 30 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 261 de 294 jogos conferidos (88,8%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2012/13
 
 - placar diferente na ESPN — Kasımpaşa x Karabükspor (2012-08-24): ogol 2-1, ESPN 1-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 8 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 274 de 295 jogos conferidos (92,9%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2013/14
 
@@ -734,14 +783,17 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - placar diferente na matriz da Wikipédia — Akhisarspor x Antalyaspor: ogol 0-0; Wikipédia 1-0; engsoccerdata 0-0; football-data 0-0
 - placar diferente na matriz da Wikipédia — Akhisarspor x Beşiktaş: ogol 3-3; Wikipédia 2-3; engsoccerdata 3-3; football-data 3-3
 - placar diferente na ESPN — Kasımpaşa x Beşiktaş (2014-02-11): ogol 0-3, ESPN 2-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 4 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 282 de 302 jogos conferidos (93,4%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2014/15
 
 - placar diferente na ESPN — Kasımpaşa x Balıkesirspor (2015-05-12): ogol 2-3, ESPN 2-0
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 3 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 290 de 299 jogos conferidos (97,0%): entra a hora do ogol em 3
 
 ### 2015/16
 
 - placar diferente na ESPN — Eskişehirspor x Kayserispor (2015-10-23): ogol 1-3, ESPN 1-2
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 280 de 305 jogos conferidos (91,8%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2016/17
 
@@ -771,6 +823,9 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 ### 2021/22
 
 - placar diferente na matriz da Wikipédia — Sivasspor x Yeni Malatyaspor: ogol 2-1; Wikipédia 1-2; engsoccerdata 2-1; football-data 2-1
+- hora diferente na ESPN (18:00) e no football-data (17:00): Kayserispor x İstanbul Başakşehir (2022-01-19); fica 17:00 (o ogol dá a mesma)
+- hora diferente na ESPN (20:00) e no football-data (17:00): Gaziantep FK x Yeni Malatyaspor (2022-02-23); fica 20:00 (o ogol dá a mesma)
+- hora diferente na ESPN (20:15) e no football-data (20:00): Çaykur Rizespor x Trabzonspor (2022-03-18); fica 20:00 (o ogol dá a mesma)
 
 ### 2022/23
 
@@ -803,6 +858,30 @@ Gerado por `python coleta/tur-1/importar.py`. Pacote em `data/coleta/tur-1/pacot
 - Gaziantep FK x İstanbulspor (2023-06-03): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Fenerbahçe x Gaziantep FK (2023-06-07): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - Hatayspor x Galatasaray (2023-06-07): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- hora diferente na ESPN (21:30) e no football-data (21:00): Adana Demirspor x Trabzonspor (2022-09-12); fica 21:30 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (16:00): Adana Demirspor x Hatayspor (2023-03-05); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (16:00): Gaziantep FK x Galatasaray (2023-03-05); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (13:30): Hatayspor x Konyaspor (2023-03-12); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (16:00): Ümraniyespor x Gaziantep FK (2023-03-12); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (21:00): Gaziantep FK x Trabzonspor (2023-03-19); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (21:00): Kayserispor x Hatayspor (2023-03-19); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Gaziantep FK x Kasımpaşa (2023-04-02); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Hatayspor x Sivasspor (2023-04-02); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Adana Demirspor x Gaziantep FK (2023-04-09); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Alanyaspor x Hatayspor (2023-04-09); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Beşiktaş x Hatayspor (2023-04-19); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Gaziantep FK x Alanyaspor (2023-04-23); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Hatayspor x Ankaragücü (2023-04-23); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Kayserispor x Gaziantep FK (2023-04-30); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): İstanbul Başakşehir x Hatayspor (2023-04-30); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Gaziantep FK x Karagümrük (2023-05-07); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Hatayspor x İstanbulspor (2023-05-07); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Beşiktaş x Gaziantep FK (2023-05-17); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Giresunspor x Hatayspor (2023-05-17); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Gaziantep FK x Giresunspor (2023-05-21); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (19:00) e no football-data (20:00): Hatayspor x Fenerbahçe (2023-05-21); fica 19:00 (o ogol dá a mesma)
+- hora diferente na ESPN (16:00) e no football-data (20:00): Fenerbahçe x Gaziantep FK (2023-06-07); fica 16:00 (o ogol dá a mesma)
+- hora diferente na ESPN (16:00) e no football-data (20:00): Hatayspor x Galatasaray (2023-06-07); fica 16:00 (o ogol dá a mesma)
 
 ### 2023/24
 

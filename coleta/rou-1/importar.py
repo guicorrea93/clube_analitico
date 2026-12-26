@@ -53,6 +53,7 @@ LOCAL = fuso.fuso("rou-1")   # fuso dos jogos (FUSO_LIGA de coleta/comum-europa/
 N_HORA: Counter = Counter()
 CONF_HORA: Counter = Counter()
 MARCAS: dict = defaultdict(list)   # (temporada, "dia" ou "fora") -> jogos
+HORA_DIVERGE: dict = defaultdict(list)   # PE-57: temporada -> jogos com as fontes de hora em horas diferentes
 OGOL_HORA_LOCAL: set = set()   # temporadas em que o ogol já dá a hora local (nenhuma nesta liga)
 
 
@@ -75,8 +76,16 @@ def hora_ogol(data: str | None, hora: str | None, t: str, jogo: str) -> str | No
     return local
 
 
-def contar_hora(hora_e: str | None, hora_o: str | None, hora_f: str | None) -> None:
-    N_HORA["espn" if hora_e else "ogol" if hora_o else "football-data" if hora_f else "sem"] += 1
+def escolher_hora(hora_e: str | None, hora_f: str | None, hora_o: str | None) -> str | None:
+    """PE-57 (Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data,
+    depois o ogol."""
+    ok = [h for h in (hora_e, hora_f, hora_o) if h]
+    return next((h for h in ok if ok.count(h) >= 2), ok[0] if ok else None)
+
+
+def contar_hora(hora_e: str | None, hora_o: str | None, hora_f: str | None, hora: str | None = None) -> None:
+    N_HORA["espn" if hora and hora == hora_e else "football-data" if hora and hora == hora_f else "ogol" if hora else
+           "sem"] += 1
     for (a, ha), (b, hb) in ((("ogol", hora_o), ("ESPN", hora_e)), (("football-data", hora_f), ("ESPN", hora_e)),
                              (("ogol", hora_o), ("football-data", hora_f))):
         if ha and hb:
@@ -96,8 +105,9 @@ def texto_hora() -> str:
     dia = sum(len(v) for (t, k), v in MARCAS.items() if k == "dia")
     fora = sum(len(v) for (t, k), v in MARCAS.items() if k == "fora")
     txt = (f"**Hora:** a hora local do jogo, no horário de Bucareste (`{LOCAL.key}`; PE-T1): "
-           f"{', '.join(de) or 'nenhuma'}, convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o "
-           f"ogol; depois, o football-data.")
+           f"{', '.join(de) or 'nenhuma'}, convertidas por `coleta/comum-europa/fuso.py`. Ordem da PE-57 (Guilherme, "
+           f"25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o "
+           f"ogol.")
     if conf:
         txt += f" Conferência: {'; '.join(conf)}."
     if dia or fora:
@@ -121,6 +131,15 @@ ORDEM_FASES = {"Liga": 0, "Fase regular": 0, "Primeira fase": 0, "Grupo do títu
 # jogo do ogol com data ou placar errados, pelo código: id -> (data, gols, gols, motivo)
 CORRIGE_OGOL: dict[str, tuple] = {
     "8656639": ("2022-03-21", 1, 0, "o ogol dá 01/04/2023 (o jogo do play-out de 2022/23); data do football-data"),
+}
+# D-228 (Guilherme, 25/12/2026): rodada da RSSSF com intervalo de datas e o jogo com a data exata do ogol fora dele: fica
+# a do ogol, com a observação (como o cze-1, RC5-129). As páginas de temporada da RSSSF (roem99.html em diante) não são
+# lidas pelo importador; a conferência (25/12/2026) achou na liga só dois cabeçalhos de intervalo, ambos em roem99.html
+# (1998/99): "Round 6 [Sep 12,13]" e "Round 22 [Apr 2-4]", com 18 jogos, todos com a data do ogol; 17 caem dentro do
+# intervalo e este, fora. Os outros intervalos das páginas são da copa e da 2ª divisão. id do ogol -> observação
+FORA_DO_INTERVALO: dict[str, str] = {
+    "8466836": "data do ogol (11/09/1998) fora do intervalo da RSSSF, que dá a 6ª rodada entre 12 e 13/09 (a página dá só "
+               "o intervalo); sem 3ª fonte, fica a do ogol",
 }
 # mando e placar do ogol trocados, sem a matriz da Wikipédia na temporada: id -> (mandante, visitante, gols, gols, motivo)
 CORRIGE_MANDO: dict[str, tuple] = {}
@@ -1884,11 +1903,17 @@ def main() -> None:
                 if fuso.mudou_dia(x["data"], x["hora"], "football-data", "rou-1"):
                     ocorr[t].append(f"hora do football-data que passa da meia-noite no horário de Bucareste: "
                                     f"{j['m']} x {j['v']} ({x['data']} {x['hora']} no Reino Unido)")
-            hora = hora_e or hora_o or hora_f
-            contar_hora(hora_e, hora_o, hora_f)
+            hora = escolher_hora(hora_e, hora_f, hora_o)
+            contar_hora(hora_e, hora_o, hora_f, hora)
+            if len({h for h in (hora_e, hora_f, hora_o) if h}) > 1:
+                HORA_DIVERGE[t].append(f"{j['m']} x {j['v']} ({j['data']}: " + ", ".join(
+                    f"{f_} {h_}" for f_, h_ in (("ESPN", hora_e), ("football-data", hora_f), ("ogol", hora_o)) if h_)
+                    + f"; fica {hora})")
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            if str(j.get("fonte_id") or "").removeprefix("ogol:") in FORA_DO_INTERVALO:
+                obs = "; ".join(x_ for x_ in (obs, FORA_DO_INTERVALO[str(j["fonte_id"]).removeprefix("ogol:")]) if x_)
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)
@@ -2016,6 +2041,11 @@ def main() -> None:
             if js_m:
                 ocorr[t].append(f"hora do ogol que {txt} (a marca de hora desconhecida do ogol), fica sem hora: "
                                 + (f"{len(js_m)} jogos" if len(js_m) > 5 else "; ".join(js_m)))
+        if HORA_DIVERGE.get(t):   # PE-57: sem duas fontes de acordo, o football-data vence o ogol
+            js_h = HORA_DIVERGE[t]
+            ocorr[t].append(f"{len(js_h)} jogo{'s' if len(js_h) > 1 else ''} com a hora do football-data diferente da do ogol "
+                            f"(fica a do football-data, PE-57): " + "; ".join(js_h[:5])
+                            + (f"; e mais {len(js_h) - 5}" if len(js_h) > 5 else ""))
         tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": esperados, "tabelas_conferidas": conferidas,
                                    "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})

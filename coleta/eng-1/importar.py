@@ -2,9 +2,11 @@
 
 Base dos jogos: engsoccerdata (2022/23 e 2025/26 vêm do football-data, que o engsoccerdata não tem). Cada jogo é casado pelo
 par mandante x visitante, que é único na temporada (turno e returno), com:
-  ogol           rodada oficial e conferência de placar (clubes casados pelo código do ogol, por votação);
+  ogol           rodada oficial e conferência de placar (clubes casados pelo código do ogol, por votação); hora
+                 onde faltam a da ESPN e a do football-data (PE-55);
   football-data  1993/94+: hora (2019/20+), árbitro e estatísticas por time (2000/01+); conferência de placar;
   ESPN           2001/02+: hora, estádio, público, gols e cartões com minuto (clubes casados pelo código da ESPN);
+  transfermarkt  1992/93-2000/01: hora do calendário, só para conferir a do ogol onde faltam as outras (PE-55);
   RSSSF          até 2006/07: tabela final publicada e, quando há, a matriz de resultados (conferência jogo a jogo);
   Wikipédia      tabela final de todas as temporadas (ordem oficial, punições), campeões e artilheiros.
 
@@ -31,6 +33,7 @@ sys.path.insert(0, str(AQUI))
 import clubes_eng  # noqa: E402
 from edicoes import DADOS, RAIZ, TEMPORADAS, nome_oficial, temporada, wiki_titulo  # noqa: E402
 from fuso import hora_local, mudou_dia  # noqa: E402
+import transfermarkt  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
 import bdfutbol  # noqa: E402
@@ -316,12 +319,140 @@ def ordenar(t: dict[str, list[int]], ajuste: dict[str, int], a: int) -> list[str
     return sorted(t, key=k)
 
 
+# ---- hora (PE-57 e PE-55, decisões do Guilherme de 25/12/2026)
+# PE-57: a hora de cada jogo segue uma ordem só: duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a
+# do football-data, depois a do ogol.
+# PE-55: a hora do ogol (no horário de Brasília, convertida) só entra num jogo sem a hora da ESPN e do football-data nas
+# temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no
+# mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos e, sem elas, a do calendário do transfermarkt
+# (Europe/Berlin; data/coleta/eng-1/transfermarkt/horas_<ano>.json, `baixar.py tm_horas`). A hora desconhecida (00:00,
+# ou a que cai noutro dia ou fora das 08:00-22:59 locais) não conta e não entra. Num jogo em que o transfermarkt dá outra
+# hora, o jogo fica sem hora, com o aviso no relatório.
+PE55_MINIMO, PE55_ACORDO = 20, 0.95
+PE55: list[tuple] = []   # (temporada, sem hora com a do ogol, conferidos, iguais, fonte, aprovada, ganharam, recusados)
+
+
+def hora_real(data: str | None, hora: str | None, fonte: str) -> str | None:
+    """A hora da fonte na hora local da liga, quando é a de um jogo do dia; None no 00:00 (hora desconhecida), quando cai
+    noutro dia ou fora das 08:00-22:59."""
+    if not data or not hora or hora[:5] == "00:00":
+        return None
+    loc = hora_local(data, hora, fonte, "eng-1")
+    if not loc or mudou_dia(data, hora, fonte, "eng-1") or not "08:00" <= loc <= "22:59":
+        return None
+    return loc
+
+
+def carregar_tm_horas() -> dict[int, list[dict]]:
+    """Calendário do transfermarkt com a hora de cada jogo (só as temporadas baixadas para a PE-55)."""
+    return {int(arq.stem.split("_")[1]): json.loads(arq.read_text(encoding="utf-8"))
+            for arq in sorted((DADOS / "transfermarkt").glob("horas_*.json"))}
+
+
+def pct(k: int, n: int) -> str:
+    return f"{100 * k / n:.1f}%".replace(".", ",") if n else "—"
+
+
+def horas_temporada(T: str, jogos: list[dict], fontes: dict[int, tuple], tm_cal: list[dict] | None,
+                    ocorr_a: list) -> dict[int, str | None]:
+    """A hora de cada jogo da temporada (id(j) -> hora local ou None), pela PE-57 e pela PE-55. fontes[id(j)] = (ESPN,
+    football-data, ogol), cada uma na hora local ou None."""
+    tm = {}
+    if tm_cal:
+        por_id = {x["id"]: x for x in tm_cal}
+        for j in jogos:
+            tid = transfermarkt.achar(tm_cal, j["data"], j["gm"], j["gv"], j["m"], j["v"]) if j["data"] else None
+            if tid and por_id[tid]["data"] == j["data"]:
+                tm[id(j)] = hora_real(j["data"], por_id[tid]["hora"], "transfermarkt")
+    n = iguais = 0
+    fontes_conf = set()
+    for j in jogos:
+        es, fd, og = fontes[id(j)]
+        outra = es or fd or tm.get(id(j))
+        if og and outra:
+            n += 1
+            iguais += og == outra
+            fontes_conf.add("ESPN/football-data" if es or fd else "transfermarkt")
+    aprovada = n >= PE55_MINIMO and iguais >= PE55_ACORDO * n
+    res, cand, ganharam, recusados = {}, 0, 0, []
+    for j in jogos:
+        es, fd, og = fontes[id(j)]
+        votos = [h for h in (es, fd, og) if h]
+        hora = next((h for h in votos if votos.count(h) >= 2), None) or es or fd
+        if es and fd and es != fd:
+            ocorr_a.append(f"hora diferente na ESPN ({es}) e no football-data ({fd}): {j['m']} x {j['v']} ({j['data']}); "
+                           f"fica {hora}" + (" (o ogol dá a mesma)" if og == hora else " (a da ESPN, PE-57)"))
+        if hora is None and og:
+            cand += 1
+            if aprovada and tm.get(id(j)) in (None, og):
+                hora = og
+                ganharam += 1
+            elif aprovada:
+                recusados.append(f"{j['m']} x {j['v']} ({j['data']}: ogol {og}, transfermarkt {tm[id(j)]})")
+        res[id(j)] = hora
+    if cand:
+        fonte = " e ".join(sorted(fontes_conf)) or "—"
+        PE55.append((T, cand, n, iguais, fonte, aprovada, ganharam, len(recusados)))
+        txt = (f"hora do ogol onde faltam a da ESPN e a do football-data (PE-55): {cand} jogo{'s' if cand > 1 else ''}; ")
+        if not n:
+            txt += "não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora"
+        else:
+            txt += f"o ogol bate com a outra fonte ({fonte}) em {iguais} de {n} jogos conferidos ({pct(iguais, n)}): "
+            if aprovada:
+                txt += f"entra a hora do ogol em {ganharam}"
+                if recusados:
+                    txt += (f"; {len(recusados)} fica{'m' if len(recusados) > 1 else ''} sem hora, porque o transfermarkt dá "
+                            "outra: " + "; ".join(recusados[:8]) + ("..." if len(recusados) > 8 else ""))
+            else:
+                txt += "fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)"
+        ocorr_a.append(txt)
+    return res
+
+
+def secao_pe55() -> list[str]:
+    """A tabela da PE-55 no relatório."""
+    if not PE55:
+        return []
+    out = ["## Hora do ogol onde faltava (PE-55)", "",
+           "Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra "
+           "nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local "
+           "em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do "
+           "football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa "
+           "Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e "
+           "não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.", "",
+           "| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | "
+           "Sem hora (o transfermarkt dá outra) |",
+           "|---|---|---|---|---|---|---|---|"]
+    for T, cand, n, iguais, fonte, aprovada, ganharam, rec in PE55:
+        out.append(f"| {T} | {cand} | {n} | {iguais} | {pct(iguais, n)} | {fonte} | {ganharam} | {rec if aprovada else '—'} |")
+    out += ["", f"Total: {sum(x[6] for x in PE55)} jogos ganharam a hora do ogol; "
+                f"{sum(x[1] - x[6] for x in PE55)} ficaram sem hora.", ""]
+    return out
+
+
+
+def fontes_hora(j: dict, ocorr_a: list) -> tuple:
+    """(ESPN, football-data, ogol): a hora local de Londres que cada fonte dá ao jogo, ou None (PE-T1). O football-data já
+    vem no horário do Reino Unido; a ESPN, em UTC, só vale quando a data local é a do jogo; o ogol, no horário de Brasília,
+    só com a mesma data e uma hora de jogo (hora_real)."""
+    o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
+    fd_h = hora_local(data_fd(x["Date"]), x["Time"], "football-data", "eng-1") if x and x.get("Time") else None
+    es_h = None
+    if e and e["data"] == j["data"]:
+        es_h = hora_local(e["data_hora"][:10], e["data_hora"][11:16], "espn", "eng-1")
+        if mudou_dia(e["data_hora"][:10], e["data_hora"][11:16], "espn", "eng-1"):
+            ocorr_a.append(f"hora da ESPN que passa da meia-noite em Londres: {j['m']} x {j['v']} ({j['data']} {es_h})")
+    og_h = hora_real(o["data"], o.get("hora"), "ogol") if o and o.get("data") == j["data"] else None
+    return es_h, fd_h, og_h
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     base = carregar_base()
     fd = carregar_fd()
     ogol = carregar_ogol()
     espn = carregar_espn()
+    tm_horas = carregar_tm_horas()
     wiki = carregar_wiki()
     camp_wiki = campeoes_wiki()
     deducoes = {(int(x["Season"]), x["team"]): int(x["deduction"]) for x in ler_csv(DADOS / "engsoccerdata" / "deductions.csv")
@@ -604,18 +735,13 @@ def main() -> None:
 
         # ---- partidas, gols, cartões, estatísticas
         jogos.sort(key=lambda j: (j["data"], j["rodada"] or 0, j["m"]))
+        # hora local de Londres (PE-T1), na ordem da PE-57, e a do ogol onde falta (PE-55)
+        horas = horas_temporada(T, jogos, {id(j): fontes_hora(j, ocorr[a]) for j in jogos}, tm_horas.get(a), ocorr[a])
         gols_ano = autor_ano = 0
         for i, j in enumerate(jogos, 1):
             pid = f"{a}-{i:04d}"
             o, e, x = j.get("ogol"), j.get("espn"), j.get("fd")
-            # hora local de Londres (PE-T1): a do football-data (já no horário do Reino Unido) ou a da ESPN (UTC)
-            hora = None
-            if x and x.get("Time"):
-                hora = hora_local(data_fd(x["Date"]), x["Time"], "football-data", "eng-1")
-            elif e and e["data"] == j["data"]:
-                hora = hora_local(e["data_hora"][:10], e["data_hora"][11:16], "espn", "eng-1")
-                if mudou_dia(e["data_hora"][:10], e["data_hora"][11:16], "espn", "eng-1"):
-                    ocorr[a].append(f"hora da ESPN que passa da meia-noite em Londres: {j['m']} x {j['v']} ({j['data']} {hora})")
+            hora = horas[id(j)]
             ids = [f"ogol:{o['id']}"] if o else []
             if e:
                 ids.append(f"espn:{e['id']}")
@@ -773,8 +899,11 @@ def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, sem_rodada_real) -> None
         "- football-data.co.uk: base de 2022/23 e 2025/26; de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time "
         "(chutes, faltas, escanteios, cartões; 2000/01+);",
         "- ogol: rodada de cada jogo (só nas temporadas com rodadas fixas: 1992/93, 1993/94 e de 1995/96 em diante) e conferência de "
-        "placar; calendários guardados em `data/cache/ogol-eng-1/` para os escudos;",
+        "placar; hora onde faltam a da ESPN e a do football-data (PE-55); calendários guardados em `data/cache/ogol-eng-1/` "
+        "para os escudos;",
         "- ESPN (liga `eng.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;",
+        "- transfermarkt (calendário de 1992/93 a 2000/01): só para conferir a hora do ogol (PE-55); em "
+        "`data/coleta/eng-1/transfermarkt/`;",
         "- RSSSF (engpaul/FLA, Paul Felton e Barry Spencer): tabela final publicada até 2006/07 e matriz de resultados (1888/89-1938/39, "
         "menos 1925/26) — conferência jogo a jogo;",
         "- Wikipédia (en): tabela final de cada temporada (ordem oficial e punições), lista de campeões e lista de artilheiros;",
@@ -782,13 +911,16 @@ def relatorio(linhas, ocorr, tab, mapa_ogol, mapa_espn, sem_rodada_real) -> None
         "ESPN não fecham com o placar (ficha de cada jogo).", "",
         "**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols "
         "pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando "
-        "a soma bate com o placar. Hora local de Londres. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.", "",
+        "a soma bate com o placar. Hora local de Londres: duas fontes que concordam valem contra uma; sem isso, a da ESPN, "
+        "depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte "
+        "(PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte.", "",
         "| Temporada | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |",
         "|---|---|---|---|---|---|---|---|---|",
     ]
     for T, f, n, j, og, g, au, ok, dv, camp, pun in linhas:
         out.append(f"| {T} | {f} | {n} | {j} ({og}) | {g} | {au} | {ok} / {dv} | {camp} | {pun or '—'} |")
-    out += ["", "## Conferência e ocorrências, temporada a temporada", ""]
+    out += [""] + secao_pe55()
+    out += ["## Conferência e ocorrências, temporada a temporada", ""]
     for T, *_ in linhas:
         a = int(T[:4])
         out.append(f"### {T}")

@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 54, de 1922 a 2026.
-- **Jogos:** 4957; **gols:** 14569; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 5185; **gols:** 15467; **gols com autor:** 4276 (28%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 82; **artilheiros:** 35 temporadas com artilheiro (40 linhas, com empates).
 - **Classificação final:** 54 temporadas; **rodada a rodada:** 26 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1008 linhas, de 108 tabelas.
@@ -17,7 +17,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - ogol (zerozero, "liga-leta"): base dos jogos desde 2005, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de 1992 a 2004 vêm vazias; 2008 só com a 1ª fase; de 2005 a 2007 a rodada do ogol vai de 1 a 12 e fica a da RSSSF); calendários em `data/cache/ogol-lva-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2004 e dos grupos finais de 2008, sem datas; depois, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); antes da guerra, só as tabelas (cópia da RSSSF);
-- RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de 2008 e o voto na conferência do ogol), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html).
+- RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de 2008 e o voto na conferência do ogol; os autores dos gols, na linha do jogo ou debaixo dela (em 1997, entre parênteses), em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026, só no jogo do mesmo par e do mesmo placar, quando a conta fecha: `coleta/lva-1/rsssf_autores.py`), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html);
+- kazhe.lv ("Latvijas futbola vēsture 1907-1940", a página de cada ano, `data/coleta/lva-1/kazhe/`): a matriz de resultados da liga antes da guerra (sem datas; a linha é o mandante; no turno único de 1924 a 1926 a matriz não diz o mando). Os jogos só entram na temporada em que a matriz está inteira e a tabela calculada dela é igual, clube a clube, à tabela publicada (`kazhe.py` e `jogos_kazhe`); nas outras, os gols de alguns clubes diferem da RSSSF e fica só a tabela.
 
 **Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1); com a RSSSF como 3ª fonte, as correções ficam listadas (CORRIGE_OGOL, CORRIGE_MANDO, PLACAR_OGOL_CERTO, CORRIGE_PAR_MATRIZ). Rebaixado = clube que não está na temporada seguinte, depois de buscar o motivo (fusão, desistência, licença negada e exclusão não são queda em campo: D-18). Clube excluído com os resultados anulados (Gulbene 2015, Babīte 2017, Ventspils 2021): os jogos ficam sem placar (n/p) e ele fica no fim, sem números. Pontos: 2 por vitória até 1994, 3 desde 1995.
 
@@ -36,12 +37,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1920s | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1243 | 28% | 0% | 36% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1184 | 95% | 25% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1920s | 63 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 169 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1243 | 28% | 0% | 36% | 0% | 0% | 0% | 0% | 17% | 0.0 |
+| 2000s | 1184 | 95% | 25% | 100% | 0% | 0% | 0% | 0% | 71% | 0.0 |
 | 2010s | 1366 | 100% | 94% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 1160 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 1160 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 31% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -191,9 +192,10 @@ Registradas em `coleta/lva-1/importar.py`; cada uma também aparece no relatóri
 
 ## 8. O que não deu para coletar
 
-- **Jogos de 1922 a 1939/40:** só as tabelas finais (a RSSSF e a Wikipédia); os placares estão no kazhe.lv ("Futbols Latvijā 1907-1940"), fonte para depois.
-- **Datas de 1991 a 1995:** não há fonte com a data de cada jogo (1991 e 1995 em matrizes; de 1992 a 1994, a matriz da Wikipédia sem datas); de 1996 a 2004, as datas são as da rodada na RSSSF (algumas rodadas só com o intervalo de dias ficam sem data).
-- **Autores dos gols:** a RSSSF tem parte deles (quase todos de 2002 a 2006, 2022 e 2026); não foram lidos.
+- **Jogos de 1922 a 1939/40:** o kazhe.lv tem a matriz de quase todas as temporadas, mas em 1922, 1923, 1927, 1929 a 1933, 1937/38 e 1938/39 a tabela calculada dela não fecha com a tabela publicada (RSSSF e Wikipédia) nos gols de alguns clubes, e em 1935 falta um resultado (a célula vem ":12"): sem uma 3ª fonte (os jornais da época), essas temporadas ficam só com a tabela. Não há datas.
+- **Datas de 1991 a 1995:** não há fonte com a data de cada jogo (1991 e 1995 em matrizes; de 1992 a 1994, a matriz da Wikipédia sem datas); de 1996 a 2004, as datas são as da rodada na RSSSF (as rodadas com só o intervalo de dias, em 1997, 1998 e 2001, ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação: D-228).
+- **Data dos jogos do ogol sem hora (2005 a 2007):** o ogol dá o dia anterior (a meia-noite da Europa vista de Brasília); fica a data da RSSSF quando ela tem o jogo com o dia seguinte; sem ela, a do ogol, que pode estar 1 dia antes.
+- **Autores dos gols:** só onde a RSSSF os traz, em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026 (lidos nos ajustes de 25/12/2026); nas outras temporadas nenhuma fonte em lote os tem.
 
 ## 9. Pendências
 
@@ -201,21 +203,22 @@ Registradas em `coleta/lva-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- De 1922 a 1939/40, só as tabelas finais. A da Wikipédia é cópia da lethist.html da RSSSF e foi conferida com ela linha a linha. Não há os jogos da liga; os placares estão no kazhe.lv ('Futbols Latvijā 1907-1940'), fonte para depois e que pede um leitor novo. Entram só as finais de 1923 a 1925 e o jogo extra de 1932, da RSSSF, sem data.
-- Sem datas de 1991 a 1995. 1991 e 1995 vêm em matrizes; de 1992 a 1994 há só a matriz da Wikipédia. De 1996 a 2004 as datas são as da rodada na RSSSF; as rodadas que a RSSSF dá só como intervalo de dias ('Aug 9,10') e os adiados de 1996 ficam sem data. Sem autores dos gols e sem cartões: a ESPN e o football-data não têm a liga. A RSSSF tem os autores de quase todos os jogos de 2002 a 2006 e de todos de 2022 e 2026, mas eles não foram lidos.
+- De 1922 a 1939/40 entram as tabelas finais da Wikipédia, que copiam a lethist.html da RSSSF e foram conferidas com ela linha a linha. Em 1924, 1925, 1926, 1928, 1934, 1936 e 1939/40 entram também os 228 jogos da liga pela matriz do kazhe.lv, sem data e sem rodada: só nas temporadas em que a matriz está inteira e a tabela calculada dela é igual, clube a clube, à publicada. No turno único de 1924 a 1926 a matriz não diz o mando, e o clube da linha fica como mandante. Nas outras 11 temporadas, a matriz do kazhe.lv difere da tabela publicada nos gols de alguns clubes (em 1935 falta um resultado): fica só a tabela, à espera de uma 3ª fonte (os jornais da época). Entram também as finais de 1923 a 1925 e o jogo extra de 1932, da RSSSF, sem data.
+- Sem datas de 1991 a 1995: 1991 e 1995 vêm em matrizes, e de 1992 a 1994 há só a matriz da Wikipédia. De 1996 a 2004 as datas são as da rodada na RSSSF. Os 131 jogos das rodadas que a RSSSF dá só como intervalo de dias (1997, 1998 e 2001) ficam sem data, com 'data entre ... (a página dá só o intervalo)' (D-228); os adiados de 1996 também ficam sem data. Sem cartões: a ESPN e o football-data não têm a liga. Autores dos gols só onde a RSSSF os traz e a conta fecha com o placar: em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026 (4.276 gols em 1.301 jogos).
 - 1992: a matriz da Wikipédia fecha com a tabela dela. A tabela da RSSSF dá 3 gols a menos ao Skonto e ao Metalurgs e 3 a menos sofridos ao Dinaburg e ao Dilar, e não há 3ª fonte jogo a jogo. 1993: nenhum placar entre Skonto e Olimpija Rīga fecha as duas linhas das tabelas; a classificação fica com os números publicados. 2012: o ogol dá dois jogos do Metalurgs em 29/07, e a RSSSF de 2012 só tem a matriz.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): 1921 (abandonado), 1940/41 e 1941 (interrompidos), 1942 a 1945 (guerra), a liga da RSS da Letônia (1946-1990), as barragens com a 2ª divisão e 2027.
-- Sem hora de 2005 a 2007: o ogol só tem a hora que ele põe quando não a tem. Depois, a hora local, convertida do horário de Brasília.
+- Sem hora de 2005 a 2007: o ogol só tem a hora que ele põe quando não a tem, e nesses jogos dá o dia anterior (a meia-noite da Europa vista de Brasília). 156 jogos ficam com a data da RSSSF, o dia seguinte. Os 98 que a RSSSF não tem com o dia exato, e 6 com outra diferença, ficam com a data do ogol, que pode estar 1 dia antes. Depois de 2007, a hora é a local, convertida do horário de Brasília.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
-- Base: o ogol desde 2005, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. De 1992 a 2004 e nos grupos finais de 2008 (o ogol só tem a 1ª fase), a base é a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (casar_rsssf). De 2005 a 2007, a rodada vem da RSSSF, porque a do ogol vai só de 1 a 12. 1991 sai das matrizes da RSSSF (montar_1991); de 1922 a 1939/40, só tabelas (montar_antigas). 2 pontos até 1994, 3 desde 1995.
+- Base: o ogol desde 2005, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. De 1992 a 2004 e nos grupos finais de 2008 (o ogol só tem a 1ª fase), a base é a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (casar_rsssf). De 2005 a 2007, a rodada vem da RSSSF, porque a do ogol vai só de 1 a 12. 1991 sai das matrizes da RSSSF (montar_1991). De 1922 a 1939/40 saem as tabelas e, em 7 temporadas, os jogos do kazhe.lv (montar_antigas, jogos_kazhe, coleta/lva-1/kazhe.py). 2 pontos até 1994, 3 desde 1995.
 - Correções com fonte. ogol: 2 placares de Tukums x Liepāja em 2022; 6 datas (2009 e a 12ª rodada de 2013); 5 mandos (2009 e 2013); 2 placares do ogol mantidos contra a matriz em 2014 (PLACAR_OGOL_CERTO); o W.O. de 0-3 do Riga FC x RFS na última rodada de 2026; os W.O. do Dinaburg excluído em 2009. Matriz: o 3º turno do Skonto em 1997 estava em colunas trocadas (CORRIGE_PAR_MATRIZ); os links do Daugava e do Universitāte de 1997 foram corrigidos. Anulados (n/p, o clube no fim e sem números): Gulbene 2015, Babīte 2017, Ventspils 2021.
 - Não caíram (D-18): VEF 1994 (fusão no DAG Liepāja), Interskonto 1994 (sem motivo nas fontes), Universitāte 1997, LU/Daugava 1998, PFK/Daugava 2002, Gauja 2003, Daugava Daugavpils, FK Rīga e Vindava em 2008, Dinaburg 2009 (excluído), Blāzma 2010, Metalurgs 2013, os dois Daugava de 2014 (excluídos), Skonto 2015, Jelgava 2020, Noah 2021, Spartaks 2022 e Valmiera 2024 (rebaixado à força). Antes da guerra: V Kuze 1936. Identidade: o Olimpija Liepāja de 1990 a 1993 é o Liepājas Metalurgs; o Interskonto, o Skonto/Metāls e o Ķīmiķis ficam à parte (NOME_TEMPORADA); o ogol usa um só código para dois clubes em 5 casos (OGOL_TEMPORADA).
+- Ajustes de 25/12/2026, antes da 1ª revisão. Os jogos do kazhe.lv entram só onde a matriz fecha, clube a clube, com a tabela publicada. Os autores dos gols das rodadas da RSSSF saem por coleta/lva-1/rsssf_autores.py, que o ltu-1 também usa; em 1997 o formato é entre parênteses. Também entram a D-228 e a data dos jogos do ogol com a hora desconhecida pela RSSSF (data_hora_desconhecida). Os pedaços de autores que iam para a observação como nota da RSSSF (76 jogos de 1999 a 2001) saíram. Os 3 jogos com autores da RSSSF que não fecham ficam sem autores, com aviso no relatório.
 
 ## 10. Arquivos
 
-- Código: `coleta/lva-1/` (`edicoes.py`, `baixar.py`, `importar.py`); cadastro dos clubes em `coleta/comum-europa/clubes_lva.py`.
+- Código: `coleta/lva-1/` (`edicoes.py`, `baixar.py`, `importar.py`, leitor da RSSSF); cadastro dos clubes em `coleta/comum-europa/clubes_lva.py`.
 - Fontes baixadas: `data/coleta/lva-1/` (uma pasta por fonte); calendários do ogol (escudos) em `data/cache/ogol-lva-1/`.
 - Pacote: `data/coleta/lva-1/pacote/`; relatório: `docs/coleta/lva-1.md`.
 - Refazer do zero: `python coleta/lva-1/baixar.py ...` (ver o docstring), `python coleta/lva-1/importar.py`, `python coleta/comum-europa/testar_carga.py lva-1 <pasta temporária>` e `python coleta/comum-europa/documentar.py`.

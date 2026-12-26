@@ -186,7 +186,7 @@ Registradas em `coleta/est-1/importar.py`; cada uma também aparece no relatóri
 
 ## 8. O que não deu para coletar
 
-- **Datas de 1929 a 1997/98:** a matriz da Wikipédia e a RSSSF não as têm (só a final de 1928 e o mata-mata, pela Wikipédia em estoniano, e o desempate de 1993/94); em 1997/98, as rodadas da RSSSF dão a data de parte dos jogos.
+- **Datas de 1929 a 1997/98:** a matriz da Wikipédia e a RSSSF não as têm (só a final de 1928 e o mata-mata, pela Wikipédia em estoniano, e o desempate de 1993/94); em 1997/98, as rodadas da RSSSF dão a data de parte dos jogos (as rodadas com só o intervalo de dias ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação: D-228).
 - **Mando de 1992:** a RSSSF dá só a tabela de resultados (cada jogo dos dois lados); o mandante do pacote é o da linha de cima.
 - **Autores dos gols:** a RSSSF não os tem de 1992 a 1996/97 nem de 2008 a 2021 e de 2023 a 2025; nos outros anos, ficam só os jogos em que a conta fecha com o placar. Sem a ESPN, sem cartões.
 
@@ -196,10 +196,10 @@ Registradas em `coleta/est-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1929 a 1997/98, a não ser no mata-mata de 1921 a 1928 (Wikipédia em estoniano), no desempate de 1993/94 e em parte das rodadas de 1997/98 (RSSSF): a matriz da Wikipédia e as tabelas de resultados da RSSSF não as têm, e o ogol vem vazio antes de 1999. Em 1992, a RSSSF só dá a tabela de resultados, com cada jogo dos dois lados: o mandante do pacote é o clube da linha de cima, e o mando real não está nas fontes. Sem cartões (a ESPN e o football-data não têm a liga). Autores dos gols: só no mata-mata (Wikipédia em estoniano), no desempate de 1993/94 e nas rodadas da RSSSF de 1997/98 a 2007, 2022 e 2026; a RSSSF não os tem de 1992 a 1996/97, de 2008 a 2021 e de 2023 a 2025.
+- Sem datas de 1929 a 1997/98, a não ser no mata-mata de 1921 a 1928 (Wikipédia em estoniano), no desempate de 1993/94 e em parte das rodadas de 1997/98 (RSSSF): a matriz da Wikipédia e as tabelas de resultados da RSSSF não as têm, e o ogol vem vazio antes de 1999. Os 22 jogos das 6 rodadas de 1997/98 que a RSSSF dá só como intervalo de dias ficam sem data, com 'data entre ... (a página dá só o intervalo)' (D-228). A 9ª rodada da primavera de 1998 ('[Jun 7,8?]') fica sem data e sem a nota, porque nem o intervalo é certo. Em 1992, a RSSSF só dá a tabela de resultados, com cada jogo dos dois lados: o mandante do pacote é o clube da linha de cima, e o mando real não está nas fontes. Sem cartões (a ESPN e o football-data não têm a liga). Autores dos gols: só no mata-mata (Wikipédia em estoniano), no desempate de 1993/94 e nas rodadas da RSSSF de 1997/98 a 2007, 2022 e 2026; a RSSSF não os tem de 1992 a 1996/97, de 2008 a 2021 e de 2023 a 2025.
 - Em 1932, a matriz da Wikipédia dá um gol a menos ao Narva THK e um gol sofrido a menos ao Puhkekodu que as duas tabelas: a classificação fica com os números publicados. Em 2025, o ogol dá dois jogos do Flora e do Paide em 21/06, e a RSSSF desse ano não tem as rodadas para dizer qual data está errada. A ordem de 1995/96 (a fase regular) e a de 2017 não saem de nenhum critério calculado; ficam as oficiais.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): 1941 e 1944 (não disputados), 1942 e 1943 (guerra), a liga da RSS da Estônia (1945 a 1991), os torneios de acesso, as barragens com a Esiliiga e 2027. Em 1928 entra só a final do Liiduklass (TJK 4-1 Merkur), sem as rodadas distritais. Os jogos de 1993/94 do Tevalte, desclassificado, valem para os adversários, e ele fica no fim da classificação sem números, como na tabela oficial.
-- A hora do ogol vai convertida para a de Tallinn. De 1999 a 2002, ela cai depois da meia-noite local, é a do jogo sem horário, e fica sem hora: a hora dos jogos do ogol existe desde 2003.
+- A hora do ogol vai convertida para a de Tallinn. De 1999 a 2002, ela cai depois da meia-noite local, é a do jogo sem horário, e fica sem hora: a hora dos jogos do ogol existe desde 2003. A data desses jogos sem hora bate com a da RSSSF (406 de 431 conferidos), ao contrário do lva-1 e do ltu-1, e fica a do ogol.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

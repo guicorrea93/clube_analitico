@@ -36,8 +36,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 2142 | 87% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1856 | 97% | 43% | 97% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 2142 | 83% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 1856 | 84% | 43% | 97% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1800 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1062 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -127,7 +127,7 @@ Registradas em `coleta/svn-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de 1996/97 (o ogol não as tem) e nos grupos finais de 2004/05 (só a matriz).
+- Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas das temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de 1996/97 (o ogol não as tem), nos grupos finais de 2004/05 (só a matriz) e nos 328 jogos de 1997/98 a 2001/02 sob intervalo de datas nas rodadas da RSSSF ("Round 7 [Sep 18,19]"). Nesses o ogol, e o transfermarkt de 1999/00 a 2001/02, põe todos os jogos de cada intervalo num dia só, o da rodada. Eles ficam com "data entre ... (a página dá só o intervalo)" na observação (D-228, 25/12/2026, como no cze-1).
 - 1993/94: o Svoboda Ljubljana não está em 1994/95, sem o motivo nas fontes (fica como rebaixado).
 - Fora do escopo (decisão do Guilherme, 22/12/2026): a liga da república da Eslovênia na Iugoslávia (1920 a 1991), as barragens com a 2ª divisão e 2026/27.
 

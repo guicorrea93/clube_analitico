@@ -407,6 +407,11 @@ def carregar_ogol(t: str) -> list[dict]:
         if len(cand) != 1:
             continue
         ds = cand[0][4]
+        if len(ds) > 1:   # D-228: rodada de vários dias na RSSSF ("[Apr 25-26]"), sem o dia de cada jogo: fica o dia do ogol
+            j["intervalo_rs"] = ds
+            if j["data"] not in ds:
+                j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF "
+                                                           f"({data_entre(ds[0], ds[-1])}); fica a do ogol") if x)
         if j["data"] in ds:
             continue
         # data do ogol fora da temporada, com o mesmo dia e mês da RSSSF: o ano do ogol está errado
@@ -547,6 +552,15 @@ def datas_expr(expr: str, ano: int) -> tuple[str, ...] | None:
             res.append(d1.isoformat())
             d1 += timedelta(days=1)
     return tuple(res) or None
+
+
+def data_entre(d1: str, d2: str) -> str:
+    """D-228: "data entre 20 e 21/05", ou "data entre 30/11 e 01/12" quando o intervalo atravessa o mês (e com o ano, se
+    atravessar o ano)."""
+    a, b = date.fromisoformat(d1), date.fromisoformat(d2)
+    if a.year != b.year:
+        return f"data entre {a:%d/%m/%Y} e {b:%d/%m/%Y}"
+    return f"data entre {a:%d} e {b:%d/%m}" if a.month == b.month else f"data entre {a:%d/%m} e {b:%d/%m}"
 
 
 def datas_rsssf(t: str) -> list[tuple[set, set, int, int, tuple[str, ...]]]:
@@ -1407,6 +1421,11 @@ def main() -> None:
                 ocorr[t].append(f"{len(outra)} datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data "
                                 f"da rodada; ex.: {outra[0]['m']} x {outra[0]['v']}, ogol {outra[0]['data']}, RSSSF "
                                 f"{outra[0]['data_rs']})")
+            iv = [j for j in jogos if j.get("intervalo_rs")]
+            if iv:
+                fora_iv = sum(1 for j in iv if j["data"] not in j["intervalo_rs"])
+                ocorr[t].append(f"{len(iv)} jogos de rodadas de vários dias na RSSSF (\"[Apr 25-26]\"), sem o dia de cada jogo: "
+                                f"fica o dia do ogol (D-228); {fora_iv} fora do intervalo")
             for x in fd.get(t, []):
                 cand = [j for j in jogos if (j["m"], j["v"]) == (x["m"], x["v"]) and j["data"] == x["data"]
                         and j["fonte"] == "ogol" and not j["especial"] and (j["gm"], j["gv"]) != (x["gm"], x["gv"])]

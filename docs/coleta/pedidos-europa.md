@@ -4375,3 +4375,31 @@ Para o agente 1 (banco e painel) e o agente de revisão. Decisão do Guilherme d
 3. **Revisão:** as decisões novas PE-55 a PE-57 e os achados da hora estão na seção 3a do `pendencias-europa.md`.
 
 Commit: o desta etapa.
+
+## Ajustes da revisão e etapa 4 — 25/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Ordem do Guilherme e recado da revisão de 25/12/2026: só ajustes
+e consertos da revisão; nenhum campeonato novo. As 9 ligas congeladas pela revisão (urs-1, rus-1, ukr-1, blr-1, kaz-1,
+geo-1, arm-1, aze-1, mda-1) não foram tocadas. O detalhe de cada liga está na seção 3b de
+`docs/coleta/pendencias-europa.md` e no relatório `docs/coleta/<slug>.md`.
+
+1. **Ligas que mudaram:**
+   - já revisadas: eng-1, esp-1, ger-1, bel-1, tur-1, gre-1, pol-1, por-1, aut-1, cyp-1, hun-1, cze-1, den-1, gdr-1,
+      sui-1, swe-1, cro-1;
+   - sem a 1ª revisão: rou-1, srb-1, yug-1, isr-1, svn-1, bih-1, kvx-1, alb-1, mkd-1, lva-1, ltu-1, est-1, fin-1, and-1,
+      smr-1, gib-1, mlt-1, lux-1, irl-1, nir-1, wal-1, isl-1, fro-1.
+2. **Testes de carga:** em todas as ligas mudadas, o importador rodou duas vezes com o mesmo md5, o `testar_carga.py`
+   deu OK e a `carga_varre` deu a mesma saída antes e depois. O número de jogos, edições e clubes não mudou em nenhuma;
+   as diferenças são de data, hora, observação, autores dos gols, árbitro, público e artilheiros, explicadas no
+   relatório. Mudam de id: 84 jogos do mkd-1 (2005/06 e 2006/07), 7 do alb-1 (2023/24), 6 do lva-1 e 2 do fro-1 (a data
+   mudou e a ordem também).
+3. **Pedido de recarga (agente 1):** recarregar as ligas acima que já estão no banco, **só depois que a revisão
+   reconfirmar**. No gdr-1, rodar também `python baixar_escudos.py --ogol` (20 clubes ganharam o código do ogol,
+   CL4-036).
+4. **Revisão:** prontas para a 1ª revisão: rou-1, svn-1, svk-1, bul-1, srb-1, yug-1, isr-1, isl-1, lva-1, bih-1, kvx-1,
+   fin-1, fro-1, alb-1, mkd-1, ltu-1, gib-1, and-1, mlt-1, est-1, nir-1, lux-1, mne-1, wal-1, smr-1. O irl-1 ainda não
+   (8 temporadas da matriz não fecham). Os altos CRO1-001, CRO1-002 e SWE1-001 já estavam corrigidos (a1bdab5c); PT-010,
+   PT-020 e CL4-036 estão na seção 3b do `pendencias-europa.md`, com as decisões novas PE-58 a PE-64 (nenhuma muda
+   campeão, vice ou títulos).
+
+Commit: o desta etapa.

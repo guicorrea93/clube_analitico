@@ -8,6 +8,10 @@
 "hora": "17:00",
 "publico": 7500,
 "resto": "22 lipca, 17:00 (7500)",
+"id_mecz": "4019",
+"linhas": [
+"Tomasz Frankowski 20, Ryszard Czerwiec 52, Marek Zając 65, Maciej Żurawski 75"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -20,6 +24,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "22 lipca, 17:00 (7000)",
+"id_mecz": "4020",
+"linhas": [
+"Sławomir Nazaruk 38"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -32,6 +40,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "22 lipca, 17:00 (4000)",
+"id_mecz": "4021",
+"linhas": [
+"Paweł Holc 26, 70 (k), Rafał Szwed 47 - Michał Chałbiński 35"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -44,6 +56,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "22 lipca, 17:30 (8000)",
+"id_mecz": "4025",
+"linhas": [
+"Marcin Mięciel 59"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -56,6 +72,10 @@
 "hora": "17:30",
 "publico": 4000,
 "resto": "22 lipca, 17:30 (4000)",
+"id_mecz": "4026",
+"linhas": [
+"Tomasz Augustyniak 14 (s), Krzysztof Bizacki 72 (k) - Marek Wleciałowski 10 (s)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -68,6 +88,10 @@
 "hora": "18:30",
 "publico": 3500,
 "resto": "22 lipca, 18:30 (3500)",
+"id_mecz": "4028",
+"linhas": [
+"Paweł Kryszałowicz 37"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -80,6 +104,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "22 lipca, 20:00 (6000)",
+"id_mecz": "4029",
+"linhas": [
+"Jarosław Maćkiewicz 57"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -92,6 +120,7 @@
 "hora": "18:00",
 "publico": 4500,
 "resto": "23 lipca, 18:00 (4500)",
+"id_mecz": "4032",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -104,6 +133,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "29 lipca, 16:30 (4000)",
+"id_mecz": "4042",
+"linhas": [
+"Giuliano 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -116,6 +149,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "29 lipca, 16:30 (4000)",
+"id_mecz": "4043",
+"linhas": [
+"Dariusz Żuraw 10, Arkadiusz Klimek 34, Zbigniew Grzybowski 51 - Krzysztof Piskuła 6, Mirosław Siara 83"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -128,6 +165,7 @@
 "hora": "16:30",
 "publico": 2900,
 "resto": "29 lipca, 16:30 (2900)",
+"id_mecz": "4044",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -140,6 +178,10 @@
 "hora": "17:00",
 "publico": 3085,
 "resto": "29 lipca, 17:00 (3085)",
+"id_mecz": "4045",
+"linhas": [
+"Marek Szemoński 31, Adam Kompała 47 (k), 66 (k), Shingi Kawondera 63 - Łukasz Surma 16"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -152,6 +194,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "29 lipca, 17:00 (3500)",
+"id_mecz": "4046",
+"linhas": [
+"Marek Zając 10, Tomasz Frankowski 23, Maciej Żurawski 65 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -164,6 +210,11 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "29 lipca, 17:30 (2000)",
+"id_mecz": "4047",
+"linhas": [
+"Arkadiusz Bąk 17, Igor Gołaszewski 19, Paweł Kaczorowski 29, Emmanuel Olisadebe 67 - Rafał Szwed 40",
+"W 10. minucie Arkadiusz Bąk (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -176,6 +227,10 @@
 "hora": "17:30",
 "publico": 1095,
 "resto": "29 lipca, 17:30 (1095)",
+"id_mecz": "4048",
+"linhas": [
+"Robertas Poškus 47, 54, Rafał Pawlak 65 - Marek Saganowski 73, Mariusz Nosal 76"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -188,6 +243,10 @@
 "hora": "18:00",
 "publico": 15000,
 "resto": "29 lipca, 18:00 ( 15 000 )",
+"id_mecz": "4049",
+"linhas": [
+"Brasília 26, Robert Dymkowski 80"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -200,6 +259,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "5 sierpnia, 16:30 (2500)",
+"id_mecz": "4059",
+"linhas": [
+"Jacek Manuszewski 61, Arkadiusz Klimek 65, 90 - Rafał Jarosz 45"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -212,6 +275,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "5 sierpnia, 17:00 (4000)",
+"id_mecz": "4060",
+"linhas": [
+"Piotr Włodarczyk 38, 52 - Piotr Jegor 50, Piotr Kuś 81"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -224,6 +291,10 @@
 "hora": "17:00",
 "publico": 9000,
 "resto": "5 sierpnia, 17:00 (9000)",
+"id_mecz": "4061",
+"linhas": [
+"Marek Zając 10, Maciej Żurawski 53 (k) - Rafał Pawlak 48, Marcin Zając 66"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -236,6 +307,10 @@
 "hora": "17:30",
 "publico": 1000,
 "resto": "5 sierpnia, 17:30 (1000)",
+"id_mecz": "4062",
+"linhas": [
+"Maxwell Kalu 58, Dariusz Jackiewicz 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -248,6 +323,10 @@
 "hora": "17:30",
 "publico": 7000,
 "resto": "5 sierpnia, 17:30 (7000)",
+"id_mecz": "4063",
+"linhas": [
+"Marcin Mięciel 45, 87, Marek Citko 50 - Jacek Kacprzak 58"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -260,6 +339,10 @@
 "hora": "18:00",
 "publico": 2900,
 "resto": "5 sierpnia, 18:00 (2900)",
+"id_mecz": "4064",
+"linhas": [
+"Robert Dymkowski 23"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -272,6 +355,10 @@
 "hora": "17:30",
 "publico": 3500,
 "resto": "6 sierpnia, 17:30 (3500)",
+"id_mecz": "4065",
+"linhas": [
+"Mariusz Nosal 59 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -284,6 +371,7 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "6 sierpnia, 17:30 (5000)",
+"id_mecz": "4066",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -296,6 +384,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "12 sierpnia, 17:00 (3500)",
+"id_mecz": "4099",
+"linhas": [
+"Piotr Matys 69"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -308,6 +400,10 @@
 "hora": "17:30",
 "publico": 15000,
 "resto": "12 sierpnia, 17:30 ( 15 000 )",
+"id_mecz": "4100",
+"linhas": [
+"Robert Dymkowski 2, Piotr Mosór 67 (k), Grzegorz Mielcarski 79 - Mariusz Nosal 23, Radosław Sobolewski 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -320,6 +416,7 @@
 "hora": "18:00",
 "publico": 12000,
 "resto": "12 sierpnia, 18:00 ( 12 000 )",
+"id_mecz": "4101",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -332,6 +429,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "13 sierpnia, 16:00 (2000)",
+"id_mecz": "4102",
+"linhas": [
+"Rafał Witkowski 14 (k), Jarosław Araszkiewicz 37"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -344,6 +445,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "13 sierpnia, 16:30 (2500)",
+"id_mecz": "4103",
+"linhas": [
+"Arkadiusz Bąk 37, Tomasz Wieszczycki 70, Mirosław Milewski 90 (s) - Sławomir Nazaruk 46"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -356,6 +461,10 @@
 "hora": "16:30",
 "publico": 3500,
 "resto": "13 sierpnia, 16:30 (3500)",
+"id_mecz": "4104",
+"linhas": [
+"Grzegorz Rasiak 8, Michał Chałbiński 43 - Mariusz Śrutwa 68 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -368,6 +477,10 @@
 "hora": "16:30",
 "publico": 3500,
 "resto": "13 sierpnia, 16:30 (3500)",
+"id_mecz": "4105",
+"linhas": [
+"Rafał Oprzondek 48 - Remigiusz Sobociński 12, 40"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -380,6 +493,10 @@
 "hora": "17:00",
 "publico": 4620,
 "resto": "13 sierpnia, 17:00 (4620)",
+"id_mecz": "4106",
+"linhas": [
+"Adam Kompała 64 - Radosław Kałużny 19, 21"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -392,6 +509,10 @@
 "hora": "16:00",
 "publico": 10000,
 "resto": "19 sierpnia, 16:00 ( 10 000 )",
+"id_mecz": "4107",
+"linhas": [
+"Tomasz Frankowski 85 (k) - Sergiusz Wiechowski 34, 80"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -404,6 +525,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "19 sierpnia, 16:30 (2000)",
+"id_mecz": "4108",
+"linhas": [
+"Marian Janoszka 37 (k), Roman Madej 87 - Krzysztof Kłosiński 34"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -416,6 +541,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "19 sierpnia, 16:30 (3000)",
+"id_mecz": "4109",
+"linhas": [
+"Jerzy Podbrożny 26 (k), Zbigniew Grzybowski 53, Arkadiusz Klimek 61, 67 - Robertas Poškus 4, Andrius Gedgaudas 14"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -428,6 +557,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "19 sierpnia, 17:00 (4500)",
+"id_mecz": "4110",
+"linhas": [
+"Maciej Sawicki 56"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -440,6 +573,11 @@
 "hora": "17:30",
 "publico": 9000,
 "resto": "19 sierpnia, 17:30 (9000)",
+"id_mecz": "4111",
+"linhas": [
+"Giuliano 60 - Marek Szemoński 68",
+"W 13. minucie Mariusz Piekarski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -452,6 +590,10 @@
 "hora": "17:30",
 "publico": 2474,
 "resto": "19 sierpnia, 17:30 (2474)",
+"id_mecz": "4112",
+"linhas": [
+"Igor Gołaszewski 25, Tomasz Kiełbowicz 77, Tomasz Wieszczycki 87"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -464,6 +606,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "19 sierpnia, 17:30 (3000)",
+"id_mecz": "4113",
+"linhas": [
+"Jacek Dąbrowski 59 - Grzegorz Rasiak 40, Michał Chałbiński 80"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -476,6 +622,11 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "19 sierpnia, 17:30 (2000)",
+"id_mecz": "4114",
+"linhas": [
+"Jarosław Bieniuk 25 - Bartosz Bosacki 89 (s)",
+"W 52. minucie Marek Świerczewski (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -488,6 +639,11 @@
 "hora": "16:00",
 "publico": 21000,
 "resto": "26 sierpnia, 16:00 ( 21 000 )",
+"id_mecz": "4115",
+"linhas": [
+"Rafał Siadaczka 24 (s) - Radosław Wróblewski 56",
+"W 43. minucie Sylwester Czereszewski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -500,6 +656,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "26 sierpnia, 17:00 (2500)",
+"id_mecz": "4116",
+"linhas": [
+"Daniel Gacek 86 - Zbigniew Grzybowski 66"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -512,6 +672,10 @@
 "hora": "17:30",
 "publico": 1505,
 "resto": "26 sierpnia, 17:30 (1505)",
+"id_mecz": "4117",
+"linhas": [
+"Daniel Bogusz 41, 54, Adam Kryger 52 - Wojciech Grzyb 1"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -524,6 +688,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "26 sierpnia, 17:30 (3000)",
+"id_mecz": "4118",
+"linhas": [
+"Marek Świerczewski 75 - Jarosław Lato 40"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -536,6 +704,11 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "27 sierpnia, 16:00 (2500)",
+"id_mecz": "4119",
+"linhas": [
+"Igor Gołaszewski 13",
+"W 64. minucie Mariusz Nosal (Orlen Płock) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -548,6 +721,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "27 sierpnia, 16:30 (4000)",
+"id_mecz": "4120",
+"linhas": [
+"Marcin Baszczyński 45, Radosław Kałużny 75"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -560,6 +737,7 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "27 sierpnia, 17:00 (4000)",
+"id_mecz": "4121",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -572,6 +750,10 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "27 sierpnia, 17:30 (1500)",
+"id_mecz": "4122",
+"linhas": [
+"Marek Zieńczuk 39, Tomasz Sokołowski II 76 - Jarosław Araszkiewicz 36, Krzysztof Majda 57"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -584,6 +766,10 @@
 "hora": "16:00",
 "publico": 5500,
 "resto": "9 września, 16:00 (5500)",
+"id_mecz": "4139",
+"linhas": [
+"Kazimierz Węgrzyn 18"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -596,6 +782,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "9 września, 16:00 (1500)",
+"id_mecz": "4140",
+"linhas": [
+"Dmytro Koszakow 73 - Robertas Poškus 57"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -608,6 +798,10 @@
 "hora": "16:30",
 "publico": 5000,
 "resto": "9 września, 16:30 (5000)",
+"id_mecz": "4141",
+"linhas": [
+"Piotr Żaba 37 (k), 89, Rafał Jarosz 52 - Piotr Gierczak 74"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -620,6 +814,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "9 września, 17:00 (5500)",
+"id_mecz": "4142",
+"linhas": [
+"Jarosław Lato 35 - Grzegorz Król 57"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -632,6 +830,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "9 września, 17:30 (8000)",
+"id_mecz": "4143",
+"linhas": [
+"Marcin Mięciel 66, Marek Citko 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -644,6 +846,11 @@
 "hora": "17:30",
 "publico": 4000,
 "resto": "9 września, 17:30 (4000)",
+"id_mecz": "4144",
+"linhas": [
+"Marek Saganowski 67 - Paweł Holc 63, Austin Hamlet 84",
+"W 80. minucie Bartosz Jurkowski (Orlen Płock) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -656,6 +863,7 @@
 "hora": "17:30",
 "publico": 3844,
 "resto": "9 września, 17:30 (3844)",
+"id_mecz": "4145",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -668,6 +876,10 @@
 "hora": "16:00",
 "publico": 10000,
 "resto": "10 września, 16:00 ( 10 000 )",
+"id_mecz": "4146",
+"linhas": [
+"Tomasz Frankowski 49 (k), 79, Kamil Kosowski 65, Olgierd Moskalewicz 69"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -680,6 +892,10 @@
 "hora": "16:00",
 "publico": 9000,
 "resto": "16 września, 16:00 (9000)",
+"id_mecz": "4163",
+"linhas": [
+"Dariusz Gęsior 88"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -692,6 +908,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "16 września, 16:30 (2000)",
+"id_mecz": "4164",
+"linhas": [
+"Jerzy Podbrożny 67 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -704,6 +924,7 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "16 września, 17:30 (3000)",
+"id_mecz": "4165",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -716,6 +937,10 @@
 "hora": "20:00",
 "publico": 1500,
 "resto": "16 września, 20:00 (1500)",
+"id_mecz": "4166",
+"linhas": [
+"Daniel Gacek 12 - Krzysztof Kłosiński 33, Krzysztof Majda 41"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -728,6 +953,7 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "17 września, 14:00 (5000)",
+"id_mecz": "4167",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -740,6 +966,10 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "17 września, 16:00 (7000)",
+"id_mecz": "4168",
+"linhas": [
+"Grzegorz Niciński 8, Marek Zając 64, Tomasz Frankowski 81"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -752,6 +982,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "17 września, 16:00 (3500)",
+"id_mecz": "4169",
+"linhas": [
+"Piotr Stokowiec 56, Maciej Kowalczyk 59, Marcin Janus 80 (k) - Damian Gorawski 88, 89"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -764,6 +998,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "17 września, 17:30 (2000)",
+"id_mecz": "4170",
+"linhas": [
+"Remigiusz Sobociński 28, 31, Dariusz Jackiewicz 90 - Andrij Mychalczuk 60"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -776,6 +1014,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "30 września, 15:00 (3000)",
+"id_mecz": "4187",
+"linhas": [
+"Krzysztof Kłosiński 38, Bogdan Prusek 58 - Brasília 67"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -788,6 +1030,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "30 września, 15:30 (3000)",
+"id_mecz": "4188",
+"linhas": [
+"Paweł Sibik 88"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -800,6 +1046,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "30 września, 16:00 (1500)",
+"id_mecz": "4189",
+"linhas": [
+"Rafał Pawlak 58"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -812,6 +1062,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "30 września, 17:30 (3000)",
+"id_mecz": "4190",
+"linhas": [
+"Paweł Bocian 28, Marek Saganowski 50 - Marcin Janus 53 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -824,6 +1078,10 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "30 września, 20:00 (7000)",
+"id_mecz": "4191",
+"linhas": [
+"Jacek Zieliński II 45 (k), Marek Citko 61 - Paweł Holc 82"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -836,6 +1094,10 @@
 "hora": "13:00",
 "publico": 8500,
 "resto": "1 października, 13:00 (8500)",
+"id_mecz": "4192",
+"linhas": [
+"Olgierd Moskalewicz 61, 87, Tomasz Frankowski 88 (k) - Krzysztof Bukalski 31"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -848,6 +1110,10 @@
 "hora": "14:00",
 "publico": 3500,
 "resto": "1 października, 14:00 (3500)",
+"id_mecz": "4193",
+"linhas": [
+"Emmanuel Olisadebe 16"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -860,6 +1126,10 @@
 "hora": "17:30",
 "publico": 2385,
 "resto": "1 października, 17:30 (2385)",
+"id_mecz": "4194",
+"linhas": [
+"Bartłomiej Jamróz 21, Robert Górski 26, Krzysztof Bizacki 29 - Paweł Kryszałowicz 15"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -872,6 +1142,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "14 października, 14:00 (1500)",
+"id_mecz": "4195",
+"linhas": [
+"Kamil Jakubiak 4, 65 - Ireneusz Waluś 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -884,6 +1158,10 @@
 "hora": "14:00",
 "publico": 3500,
 "resto": "14 października, 14:00 (3500)",
+"id_mecz": "4196",
+"linhas": [
+"Paweł Holc 48 (k) - Jerzy Podbrożny 2, 4, Arkadiusz Klimek 37"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -896,6 +1174,10 @@
 "hora": "15:00",
 "publico": 10000,
 "resto": "14 października, 15:00 ( 10 000 )",
+"id_mecz": "4197",
+"linhas": [
+"Grzegorz Mielcarski 49, Kazimierz Węgrzyn 61, Paweł Drumlak 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -908,6 +1190,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "14 października, 15:30 (3000)",
+"id_mecz": "4198",
+"linhas": [
+"Grzegorz Rasiak 47, Rafał Ruta 54 - Krzysztof Kłosiński 44"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -920,6 +1206,11 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "14 października, 16:00 (5000)",
+"id_mecz": "4199",
+"linhas": [
+"Moussa Yahaya 90 (k)",
+"W 40. minucie Jacek Zieliński II (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -932,6 +1223,10 @@
 "hora": "17:30",
 "publico": 2500,
 "resto": "14 października, 17:30 (2500)",
+"id_mecz": "4200",
+"linhas": [
+"Bartosz Tarachulski 83 - Mariusz Nosal 59"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -944,6 +1239,10 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "14 października, 17:30 (1500)",
+"id_mecz": "4201",
+"linhas": [
+"Grzegorz Król 8, 66, Paweł Kryszałowicz 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -956,6 +1255,10 @@
 "hora": "14:00",
 "publico": 9000,
 "resto": "15 października, 14:00 (9000)",
+"id_mecz": "4202",
+"linhas": [
+"Grzegorz Niciński 87"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -968,6 +1271,7 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "21 października, 14:00 (2500)",
+"id_mecz": "4205",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -980,6 +1284,7 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "21 października, 14:00 (3000)",
+"id_mecz": "4206",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -992,6 +1297,10 @@
 "hora": "17:00",
 "publico": 2291,
 "resto": "21 października, 17:00 (2291)",
+"id_mecz": "4207",
+"linhas": [
+"Adam Kompała 49 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1004,6 +1313,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "21 października, 17:30 (8000)",
+"id_mecz": "4208",
+"linhas": [
+"Marek Citko 68, Piotr Jawny 70 (s), Cezary Kucharski 80 - Piotr Stokowiec 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1016,6 +1329,10 @@
 "hora": "17:30",
 "publico": 2500,
 "resto": "21 października, 17:30 (2500)",
+"id_mecz": "4209",
+"linhas": [
+"Dariusz Dudka 3 (s), Paweł Bocian 86 (k) - Paweł Kryszałowicz 20, Grzegorz Król 32, 70, 90, Mariusz Kukiełka 64 (k), Tomasz Dawidowski 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1028,6 +1345,11 @@
 "hora": "14:00",
 "publico": 8000,
 "resto": "22 października, 14:00 (8000)",
+"id_mecz": "4210",
+"linhas": [
+"Radosław Kałużny 60, Olgierd Moskalewicz 63",
+"W 5. minucie Tomasz Frankowski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1040,6 +1362,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "22 października, 14:00 (4000)",
+"id_mecz": "4211",
+"linhas": [
+"Grzegorz Lewandowski 14"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1052,6 +1378,10 @@
 "hora": "15:00",
 "publico": 8000,
 "resto": "22 października, 15:00 (8000)",
+"id_mecz": "4212",
+"linhas": [
+"Robertas Poškus 16, 45, Rafał Pawlak 38, 40 - Paweł Sibik 6 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1064,6 +1394,10 @@
 "hora": "13:00",
 "publico": 2000,
 "resto": "28 października, 13:00 (2000)",
+"id_mecz": "4215",
+"linhas": [
+"Maciej Scherfchen 55, Tomasz Kiełbowicz 71, Arkadiusz Kaliszan 88 - Robertas Poškus 40"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1076,6 +1410,10 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "28 października, 14:00 (5000)",
+"id_mecz": "4216",
+"linhas": [
+"Marcin Janus 55 (k), Piotr Stokowiec 64 - Zbigniew Grzybowski 86 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1088,6 +1426,7 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "28 października, 14:00 (3000)",
+"id_mecz": "4217",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1100,6 +1439,7 @@
 "hora": "15:00",
 "publico": 2600,
 "resto": "28 października, 15:00 (2600)",
+"id_mecz": "4218",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1112,6 +1452,10 @@
 "hora": "16:00",
 "publico": 2856,
 "resto": "28 października, 16:00 (2856)",
+"id_mecz": "4219",
+"linhas": [
+"Bartłomiej Jamróz 85 - Giuliano 25, Marcin Mięciel 47, Bartosz Karwan 84, Cezary Kucharski 89"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1124,6 +1468,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "28 października, 17:00 (2500)",
+"id_mecz": "4220",
+"linhas": [
+"Łukasz Gorszkow 52, Gražvydas Mikulėnas 54, Marcin Bojarski 85"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1136,6 +1484,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "29 października, 17:00 (2500)",
+"id_mecz": "4221",
+"linhas": [
+"Tomasz Frankowski 3, Ryszard Czerwiec 23, Łukasz Sosin 61, 73, Olgierd Moskalewicz 88"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1148,6 +1500,10 @@
 "hora": "17:30",
 "publico": 4000,
 "resto": "29 października, 17:30 (4000)",
+"id_mecz": "4222",
+"linhas": [
+"Paweł Kryszałowicz 45 - Dariusz Gęsior 45 (k), Paweł Drumlak 67"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1160,6 +1516,10 @@
 "hora": "20:15",
 "publico": 2754,
 "resto": "3 listopada, 20:15 (2754)",
+"id_mecz": "4223",
+"linhas": [
+"Adam Kompała 45 (k), Piotr Gierczak 72 - Arkadiusz Bąk 54"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1172,6 +1532,10 @@
 "hora": "13:00",
 "publico": 8000,
 "resto": "4 listopada, 13:00 (8000)",
+"id_mecz": "4224",
+"linhas": [
+"Tomasz Frankowski 15, 60, Olgierd Moskalewicz 17, Łukasz Sosin 82"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1184,6 +1548,10 @@
 "hora": "13:30",
 "publico": 2000,
 "resto": "4 listopada, 13:30 (2000)",
+"id_mecz": "4225",
+"linhas": [
+"Mieczysław Agafon 24, Daniel Kosmeľ 36"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1196,6 +1564,10 @@
 "hora": "14:00",
 "publico": 9000,
 "resto": "4 listopada, 14:00 (9000)",
+"id_mecz": "4226",
+"linhas": [
+"Grzegorz Mielcarski 58, Dariusz Dźwigała 87 - Paweł Sibik 7"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1208,6 +1580,11 @@
 "hora": "16:00",
 "publico": 1900,
 "resto": "4 listopada, 16:00 (1900)",
+"id_mecz": "4227",
+"linhas": [
+"Daniel Bogusz 23 - Maciej Sawicki 38",
+"W 84. minucie Rafał Pawlak (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1220,6 +1597,10 @@
 "hora": "17:30",
 "publico": 7000,
 "resto": "4 listopada, 17:30 (7000)",
+"id_mecz": "4228",
+"linhas": [
+"Giuliano 59 (k) - Paweł Miąszkiewicz 19"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1232,6 +1613,10 @@
 "hora": "13:00",
 "publico": 3000,
 "resto": "5 listopada, 13:00 (3000)",
+"id_mecz": "4229",
+"linhas": [
+"Bogdan Prusek 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1244,6 +1629,11 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "5 listopada, 14:00 (3000)",
+"id_mecz": "4230",
+"linhas": [
+"Mariusz Śrutwa 45, Krzysztof Bizacki 80",
+"W 86. minucie Jerzy Podbrożny (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1256,6 +1646,11 @@
 "hora": "12:00",
 "publico": 3500,
 "resto": "11 listopada, 12:00 (3500)",
+"id_mecz": "4233",
+"linhas": [
+"Piotr Włodarczyk 48 - Mariusz Lewandowski 84 (k)",
+"W 3. minucie Piotr Jawny (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1268,6 +1663,10 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "11 listopada, 13:00 (4000)",
+"id_mecz": "4234",
+"linhas": [
+"Emmanuel Olisadebe 44 - Brasília 19 (k), Dariusz Gęsior 89"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1280,6 +1679,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "11 listopada, 14:00 (2500)",
+"id_mecz": "4235",
+"linhas": [
+"Piotr Matys 3"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1292,6 +1695,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "11 listopada, 16:00 (3500)",
+"id_mecz": "4236",
+"linhas": [
+"Robert Górski 37 - Wojciech Górski 71 (k), Marian Janoszka 88"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1304,6 +1711,11 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "11 listopada, 17:00 (4000)",
+"id_mecz": "4237",
+"linhas": [
+"Gražvydas Mikulėnas 4, 80, Marcin Bojarski 58 - Mirosław Szymkowiak 24",
+"W 86. minucie Gražvydas Mikulėnas (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1316,6 +1728,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "11 listopada, 17:30 (2000)",
+"id_mecz": "4238",
+"linhas": [
+"Vahan Gevorgyan 90 - Zbigniew Grzybowski 35 (k), 67, Enkeleid Dobi 70"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1328,6 +1744,10 @@
 "hora": "13:00",
 "publico": 10000,
 "resto": "12 listopada, 13:00 ( 10 000 )",
+"id_mecz": "4239",
+"linhas": [
+"Tomasz Frankowski 45 (k), 70 (k), Marek Zając 66 - Tomasz Jarzębowski 24, Giuliano 56, 62 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1340,6 +1760,10 @@
 "hora": "17:30",
 "publico": 1000,
 "resto": "12 listopada, 17:30 (1000)",
+"id_mecz": "4240",
+"linhas": [
+"Paweł Kryszałowicz 18, Dariusz Jackiewicz 28, 53, Grzegorz Król 38"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1352,6 +1776,11 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "18 listopada, 12:00 (2000)",
+"id_mecz": "4241",
+"linhas": [
+"Grzegorz Skwara 51, Damian Gorawski 86",
+"W 20. minucie Krzysztof Bizacki (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1364,6 +1793,10 @@
 "hora": "13:00",
 "publico": 1850,
 "resto": "18 listopada, 13:00 (1850)",
+"id_mecz": "4242",
+"linhas": [
+"Paweł Sibik 65 (k), Marcin Gadomski 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1376,6 +1809,10 @@
 "hora": "13:00",
 "publico": 7000,
 "resto": "18 listopada, 13:00 (7000)",
+"id_mecz": "4243",
+"linhas": [
+"Daniel Dubicki 26"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1388,6 +1825,11 @@
 "hora": "13:00",
 "publico": 3500,
 "resto": "18 listopada, 13:00 (3500)",
+"id_mecz": "4244",
+"linhas": [
+"Wojciech Myszor 39 (k), Marian Janoszka 83 - Marek Saganowski 86 (k)",
+"W 68. minucie Marian Janoszka (Ruch Radzionków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1400,6 +1842,10 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "18 listopada, 15:30 (4000)",
+"id_mecz": "4245",
+"linhas": [
+"W 48. minucie Adam Kompała (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1412,6 +1858,10 @@
 "hora": "16:00",
 "publico": 925,
 "resto": "18 listopada, 16:00 (925)",
+"id_mecz": "4246",
+"linhas": [
+"Michał Stolarz 29, Piotr Włodarczyk 54, 90 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1424,6 +1874,10 @@
 "hora": "20:15",
 "publico": 7000,
 "resto": "18 listopada, 20:15 (7000)",
+"id_mecz": "4247",
+"linhas": [
+"Marcin Mięciel 45, Tomasz Jarzębowski 50, Giuliano 85"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1436,6 +1890,10 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "19 listopada, 13:00 (4000)",
+"id_mecz": "4248",
+"linhas": [
+"Dariusz Żuraw 9, 63, Arkadiusz Klimek 60, 70 - Łukasz Sosin 49, Tomasz Frankowski 67"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1448,6 +1906,10 @@
 "hora": "14:00",
 "publico": 3300,
 "resto": "10 marca, 14:00 (3300)",
+"id_mecz": "4263",
+"linhas": [
+"Maciej Bykowski 57, Tomasz Wieszczycki 71, Arkadiusz Bąk 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1460,6 +1922,10 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "10 marca, 14:00 (5000)",
+"id_mecz": "4264",
+"linhas": [
+"Tomasz Frankowski 3 (k), 39 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1472,6 +1938,10 @@
 "hora": "14:30",
 "publico": 14000,
 "resto": "10 marca, 14:30 ( 14 000 )",
+"id_mecz": "4265",
+"linhas": [
+"Dariusz Dźwigała 90 (k) - Tomasz Moskała 40, Adam Bała 87"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1484,6 +1954,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "10 marca, 15:00 (3000)",
+"id_mecz": "4266",
+"linhas": [
+"Artur Januszewski 7 (s), Piotr Rocki 56 - Maciej Sawicki 80"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1496,6 +1970,10 @@
 "hora": "15:00",
 "publico": 2500,
 "resto": "10 marca, 15:00 (2500)",
+"id_mecz": "4267",
+"linhas": [
+"Maciej Nuckowski 53 - Jarosław Maćkiewicz 45, Mariusz Nosal 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1508,6 +1986,10 @@
 "hora": "16:00",
 "publico": 5010,
 "resto": "10 marca, 16:00 (5010)",
+"id_mecz": "4268",
+"linhas": [
+"Daniel Bogusz 39"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1520,6 +2002,11 @@
 "hora": "17:15",
 "publico": 5200,
 "resto": "10 marca, 17:15 (5200)",
+"id_mecz": "4269",
+"linhas": [
+"Ireneusz Kościelniak 37, Błażej Radler 61",
+"W 90. minucie Adam Kompała (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1532,6 +2019,10 @@
 "hora": "14:30",
 "publico": 4000,
 "resto": "11 marca, 14:30 (4000)",
+"id_mecz": "4270",
+"linhas": [
+"Arkadiusz Klimek 43, Jacek Manuszewski 44, 61 - Radosław Wróblewski 26"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1544,6 +2035,10 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "17 marca, 14:00 (3000)",
+"id_mecz": "4275",
+"linhas": [
+"Maciej Bykowski 18, Arkadiusz Bąk 33, Tomasz Wieszczycki 89 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1556,6 +2051,10 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "17 marca, 15:00 (4000)",
+"id_mecz": "4276",
+"linhas": [
+"Tomasz Moskała 17, Moussa Yahaya 80 - Jacek Berensztajn 40, Dariusz Dudek 79"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1568,6 +2067,10 @@
 "hora": "15:00",
 "publico": 9000,
 "resto": "17 marca, 15:00 (9000)",
+"id_mecz": "4277",
+"linhas": [
+"Łukasz Sosin 90 - Krzysztof Kłosiński 23"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1580,6 +2083,11 @@
 "hora": "16:00",
 "publico": 6529,
 "resto": "17 marca, 16:00 (6529)",
+"id_mecz": "4278",
+"linhas": [
+"Jan Woś 45 (k), Damian Gorawski 60, Mariusz Śrutwa 88 - Piotr Gierczak 59, Grzegorz Bonk 90",
+"W 90. minucie Grzegorz Bonk (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1592,6 +2100,10 @@
 "hora": "17:30",
 "publico": 8500,
 "resto": "17 marca, 17:30 (8500)",
+"id_mecz": "4279",
+"linhas": [
+"Marcin Mięciel 49, 86, Cezary Kucharski 76"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1604,6 +2116,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "17 marca, 17:30 (8000)",
+"id_mecz": "4280",
+"linhas": [
+"Radosław Sobolewski 4, 67, Vahan Gevorgyan 38, Jarosław Popiela 65 - Zbigniew Wyciszkiewicz 50"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1616,6 +2132,10 @@
 "hora": "20:00",
 "publico": 1000,
 "resto": "17 marca, 20:00 (1000)",
+"id_mecz": "4281",
+"linhas": [
+"Tomasz Sokołowski II 41 - Arkadiusz Klimek 45"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1628,6 +2148,10 @@
 "hora": "14:30",
 "publico": 5500,
 "resto": "18 marca, 14:30 (5500)",
+"id_mecz": "4282",
+"linhas": [
+"Jacek Paszulewicz 66"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1640,6 +2164,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "30 marca, 19:00 (5000)",
+"id_mecz": "4285",
+"linhas": [
+"Marcin Zając 18, Bartosz Tarachulski 33, Rafał Kaczmarczyk 56"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1652,6 +2180,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "31 marca, 15:00 (3000)",
+"id_mecz": "4286",
+"linhas": [
+"Paweł Holc 51, Piotr Matys 75 - Tomasz Dawidowski 66 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1664,6 +2196,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "31 marca, 15:30 (3000)",
+"id_mecz": "4287",
+"linhas": [
+"Marian Janoszka 57, Roman Madej 80 - Zbigniew Grzybowski 72"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1676,6 +2212,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "31 marca, 16:00 (5000)",
+"id_mecz": "4288",
+"linhas": [
+"Marcin Mięciel 84"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1688,6 +2228,10 @@
 "hora": "16:00",
 "publico": 2300,
 "resto": "31 marca, 16:00 (2300)",
+"id_mecz": "4289",
+"linhas": [
+"Paweł Sibik 34 - Jacek Paszulewicz 58"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1700,6 +2244,11 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "31 marca, 16:00 (8000)",
+"id_mecz": "4290",
+"linhas": [
+"Brasília 45, Jerzy Podbrożny 71, Grzegorz Mielcarski 72 - Mariusz Śrutwa 23, Mamia Dżikia 87, Bartłomiej Jamróz 89",
+"W 85. minucie Brasília (Pogoń Szczecin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1712,6 +2261,10 @@
 "hora": "17:15",
 "publico": 2253,
 "resto": "31 marca, 17:15 (2253)",
+"id_mecz": "4291",
+"linhas": [
+"Shingi Kawondera 71"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1724,6 +2277,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "1 kwietnia, 14:30 (3000)",
+"id_mecz": "4292",
+"linhas": [
+"Arkadiusz Bąk 35 - Marek Kubisz 72"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1736,6 +2293,7 @@
 "hora": "20:00",
 "publico": 13000,
 "resto": "6 kwietnia, 20:00 ( 13 000 )",
+"id_mecz": "4295",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1748,6 +2306,10 @@
 "hora": "15:00",
 "publico": 2500,
 "resto": "7 kwietnia, 15:00 (2500)",
+"id_mecz": "4296",
+"linhas": [
+"Moussa Yahaya 39 (k), 47"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1760,6 +2322,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "7 kwietnia, 16:00 (5000)",
+"id_mecz": "4297",
+"linhas": [
+"Tomasz Wieszczycki 56"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1772,6 +2338,10 @@
 "hora": "16:00",
 "publico": 3911,
 "resto": "7 kwietnia, 16:00 (3911)",
+"id_mecz": "4298",
+"linhas": [
+"Damian Gorawski 55, 68, Krzysztof Bizacki 58"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1784,6 +2354,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "7 kwietnia, 16:00 (3000)",
+"id_mecz": "4299",
+"linhas": [
+"Dariusz Żuraw 64 - Maciej Nuckowski 42, Odartey Lamptey 45, Dmytro Koszakow 85"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1796,6 +2370,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "7 kwietnia, 17:00 (1500)",
+"id_mecz": "4300",
+"linhas": [
+"Mirosław Siara 1, Tomasz Dawidowski 14, 41"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1808,6 +2386,10 @@
 "hora": "17:30",
 "publico": 7500,
 "resto": "7 kwietnia, 17:30 (7500)",
+"id_mecz": "4301",
+"linhas": [
+"Jarosław Popiela 72 - Dariusz Gęsior 45, Paweł Drumlak 64, Grzegorz Mielcarski 90, 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1820,6 +2402,10 @@
 "hora": "14:30",
 "publico": 8000,
 "resto": "8 kwietnia, 14:30 (8000)",
+"id_mecz": "4302",
+"linhas": [
+"Maciej Żurawski 12, 80, Olgierd Moskalewicz 63"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1832,6 +2418,10 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "14 kwietnia, 13:00 (4000)",
+"id_mecz": "4305",
+"linhas": [
+"Tomasz Wieszczycki 78 - Sławomir Paluch 15, Rafał Grzelak 76"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1844,6 +2434,10 @@
 "hora": "15:00",
 "publico": 3500,
 "resto": "14 kwietnia, 15:00 (3500)",
+"id_mecz": "4306",
+"linhas": [
+"Marek Świerczewski 8, 90, Marek Kubisz 43, Tomasz Moskała 64 - Tomasz Sokołowski II 5"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1856,6 +2450,10 @@
 "hora": "16:00",
 "publico": 16000,
 "resto": "14 kwietnia, 16:00 ( 16 000 )",
+"id_mecz": "4307",
+"linhas": [
+"W 10. minucie Tomasz Frankowski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1868,6 +2466,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "14 kwietnia, 16:00 (3000)",
+"id_mecz": "4308",
+"linhas": [
+"Bartosz Tarachulski 49"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1880,6 +2482,11 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "14 kwietnia, 16:00 (2000)",
+"id_mecz": "4309",
+"linhas": [
+"Piotr Orliński 40 (k) - Dariusz Filipczak 6, Krzysztof Sadzawicki 50",
+"W 52. minucie Piotr Jawny (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1892,6 +2499,10 @@
 "hora": "16:00",
 "publico": 1650,
 "resto": "14 kwietnia, 16:00 (1650)",
+"id_mecz": "4310",
+"linhas": [
+"Piotr Rocki 26, Paweł Sibik 58 (k), 70, Jacek Matyja 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1904,6 +2515,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "14 kwietnia, 16:00 (2000)",
+"id_mecz": "4311",
+"linhas": [
+"Jacek Kacprzak 64, Krzysztof Kłosiński 70, Dmytro Koszakow 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1916,6 +2531,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "14 kwietnia, 18:00 (3500)",
+"id_mecz": "4312",
+"linhas": [
+"Shingi Kawondera 56"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1928,6 +2547,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "20 kwietnia, 19:00 ( 10 000 )",
+"id_mecz": "4315",
+"linhas": [
+"Wojciech Kowalczyk 16, Tomasz Jarzębowski 22, 74 - Paweł Drumlak 6, Grzegorz Kaliciak 26"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1940,6 +2563,10 @@
 "hora": "16:00",
 "publico": 2800,
 "resto": "21 kwietnia, 16:00 (2800)",
+"id_mecz": "4316",
+"linhas": [
+"Sławomir Paluch 2, Łukasz Kościuczuk 17 (s), Krzysztof Bizacki 50, Łukasz Surma 90 - Rafał Szwed 62"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1952,6 +2579,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "21 kwietnia, 16:30 (2000)",
+"id_mecz": "4317",
+"linhas": [
+"Rafał Jarosz 74"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1964,6 +2595,10 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "21 kwietnia, 17:00 (6500)",
+"id_mecz": "4318",
+"linhas": [
+"Radosław Kałużny 80, Paweł Brożek 85 - Paweł Sibik 87"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1976,6 +2611,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "21 kwietnia, 17:00 (4000)",
+"id_mecz": "4319",
+"linhas": [
+"Łukasz Gorszkow 60"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -1988,6 +2627,10 @@
 "hora": "17:00",
 "publico": 1200,
 "resto": "21 kwietnia, 17:00 (1200)",
+"id_mecz": "4320",
+"linhas": [
+"Aleksandr Osipowicz 55, Grzegorz Lewandowski 58 - Tomasz Prasnal 31, Grzegorz Bonk 84"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2000,6 +2643,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "21 kwietnia, 17:30 (3000)",
+"id_mecz": "4321",
+"linhas": [
+"Maciej Bykowski 32"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2012,6 +2659,10 @@
 "hora": "14:30",
 "publico": 2500,
 "resto": "22 kwietnia, 14:30 (2500)",
+"id_mecz": "4322",
+"linhas": [
+"Piotr Piechniak 65 - Tomasz Dawidowski 70"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2024,6 +2675,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "27 kwietnia, 19:00 (7000)",
+"id_mecz": "4323",
+"linhas": [
+"Tomasz Moskała 23 - Jan Woś 81"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2036,6 +2691,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "28 kwietnia, 16:00 (3500)",
+"id_mecz": "4324",
+"linhas": [
+"Grzegorz Rasiak 59 - Marcin Mięciel 28, 79, 90, Wojciech Kowalczyk 32, Marek Citko 86"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2048,6 +2707,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "28 kwietnia, 16:00 (5000)",
+"id_mecz": "4325",
+"linhas": [
+"Marek Kwiatkowski II 27"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2060,6 +2723,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "28 kwietnia, 17:00 (2000)",
+"id_mecz": "4326",
+"linhas": [
+"Piotr Włodarczyk 61"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2072,6 +2739,10 @@
 "hora": "17:00",
 "publico": 1250,
 "resto": "28 kwietnia, 17:00 (1250)",
+"id_mecz": "4327",
+"linhas": [
+"Jacek Dembiński 58 - Odartey Lamptey 39, Dmytro Koszakow 86"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2084,6 +2755,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "28 kwietnia, 17:00 (8000)",
+"id_mecz": "4328",
+"linhas": [
+"Robert Dymkowski 86 - Zbigniew Grzybowski 60"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2096,6 +2771,11 @@
 "hora": "17:15",
 "publico": 3165,
 "resto": "28 kwietnia, 17:15 (3165)",
+"id_mecz": "4329",
+"linhas": [
+"Marcin Klaczka 13",
+"W 82. minucie Adam Kompała (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2108,6 +2788,10 @@
 "hora": "14:30",
 "publico": 5000,
 "resto": "29 kwietnia, 14:30 (5000)",
+"id_mecz": "4330",
+"linhas": [
+"Ryszard Czerwiec 15, Maciej Żurawski 74 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2120,6 +2804,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "2 maja, 16:30 (3000)",
+"id_mecz": "4331",
+"linhas": [
+"Odartey Lamptey 48, 68 - Jarosław Araszkiewicz 86 (s)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2132,6 +2820,10 @@
 "hora": "17:00",
 "publico": 1059,
 "resto": "2 maja, 17:00 (1059)",
+"id_mecz": "4332",
+"linhas": [
+"Tomasz Dawidowski 24"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2144,6 +2836,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "2 maja, 17:00 (2000)",
+"id_mecz": "4333",
+"linhas": [
+"Rafał Jarosz 8"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2156,6 +2852,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "2 maja, 17:00 (1500)",
+"id_mecz": "4334",
+"linhas": [
+"Zbigniew Grzybowski 46"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2168,6 +2868,10 @@
 "hora": "17:00",
 "publico": 8500,
 "resto": "2 maja, 17:00 (8500)",
+"id_mecz": "4335",
+"linhas": [
+"Olgierd Moskalewicz 32, 37"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2180,6 +2884,11 @@
 "hora": "17:00",
 "publico": 3622,
 "resto": "2 maja, 17:00 (3622)",
+"id_mecz": "4336",
+"linhas": [
+"Damian Gorawski 19, Jan Woś 31 (k), Rafał Grzelak 50 - Jacek Paszulewicz 90",
+"W 20. minucie Dariusz Filipczak (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2192,6 +2901,7 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "2 maja, 17:30 (3000)",
+"id_mecz": "4337",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2204,6 +2914,10 @@
 "hora": "18:00",
 "publico": 12000,
 "resto": "2 maja, 18:00 ( 12 000 )",
+"id_mecz": "4338",
+"linhas": [
+"Giuliano 57"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2216,6 +2930,10 @@
 "hora": "15:00",
 "publico": 6000,
 "resto": "5 maja, 15:00 (6000)",
+"id_mecz": "4339",
+"linhas": [
+"Krzysztof Kowalczyk 14, Paweł Holc 79 - Cezary Kucharski 61"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2228,6 +2946,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "5 maja, 17:00 (3000)",
+"id_mecz": "4340",
+"linhas": [
+"Tomasz Dawidowski 21, Remigiusz Sobociński 84 - Damian Gorawski 54"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2240,6 +2962,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "5 maja, 17:00 (4500)",
+"id_mecz": "4341",
+"linhas": [
+"Radosław Sobolewski 43"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2252,6 +2978,10 @@
 "hora": "17:00",
 "publico": 1200,
 "resto": "5 maja, 17:00 (1200)",
+"id_mecz": "4342",
+"linhas": [
+"Piotr Dziewicki 7, Maciej Bykowski 18"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2264,6 +2994,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "5 maja, 17:00 (4000)",
+"id_mecz": "4343",
+"linhas": [
+"Paweł Drumlak 41, Brasília 88"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2276,6 +3010,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "5 maja, 17:00 (2000)",
+"id_mecz": "4344",
+"linhas": [
+"Grzegorz Rasiak 18, 64 - Dariusz Koseła 45, Rafał Jarosz 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2288,6 +3026,10 @@
 "hora": "17:15",
 "publico": 2031,
 "resto": "5 maja, 17:15 (2031)",
+"id_mecz": "4345",
+"linhas": [
+"Jacek Dembiński 18, Bartosz Tarachulski 64"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2300,6 +3042,10 @@
 "hora": "15:00",
 "publico": 6000,
 "resto": "6 maja, 15:00 (6000)",
+"id_mecz": "4346",
+"linhas": [
+"Tomasz Frankowski 14, 89, Grzegorz Pater 79"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2312,6 +3058,11 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "9 maja, 16:30 (2000)",
+"id_mecz": "4347",
+"linhas": [
+"Artur Kościuk 10 (s) - Grzegorz Rasiak 48",
+"W 6. minucie Paweł Sibik (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2324,6 +3075,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "9 maja, 17:00 (4500)",
+"id_mecz": "4348",
+"linhas": [
+"Daniel Bogusz 49"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2336,6 +3091,10 @@
 "hora": "17:00",
 "publico": 9000,
 "resto": "9 maja, 17:00 (9000)",
+"id_mecz": "4349",
+"linhas": [
+"Mirosław Szymkowiak 67, 69 - Marek Zając 3 (s), Sławomir Nazaruk 88"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2348,6 +3107,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "9 maja, 17:00 (3500)",
+"id_mecz": "4350",
+"linhas": [
+"Rafał Jarosz 35 - Arkadiusz Kaliszan 1"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2360,6 +3123,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "9 maja, 17:00 (2500)",
+"id_mecz": "4351",
+"linhas": [
+"Marcin Narwojsz 47, Enkeleid Dobi 79"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2372,6 +3139,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "9 maja, 17:30 (2000)",
+"id_mecz": "4352",
+"linhas": [
+"Radosław Sobolewski 14, Łukasz Pachelski 58, Vahan Gevorgyan 64 - Mariusz Śrutwa 23, 28, 45, Łukasz Madej 87"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2384,6 +3155,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "9 maja, 18:00 (7000)",
+"id_mecz": "4353",
+"linhas": [
+"Moussa Yahaya 39, Tomasz Moskała 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2396,6 +3171,10 @@
 "hora": "19:00",
 "publico": 1404,
 "resto": "2 czerwca, 19:00 (1404)",
+"id_mecz": "4381",
+"linhas": [
+"Piotr Gierczak 60"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2408,6 +3187,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "12 maja, 16:30 (3000)",
+"id_mecz": "4354",
+"linhas": [
+"Mariusz Pawlak 49 (k) - Jacek Kacprzak 25"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2420,6 +3203,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "12 maja, 17:00 (6000)",
+"id_mecz": "4355",
+"linhas": [
+"Marcin Wasilewski 36 - Giuliano 75"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2432,6 +3219,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "12 maja, 17:00 (4000)",
+"id_mecz": "4356",
+"linhas": [
+"Grzegorz Mielcarski 49, 78 - Adam Kompała 11"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2444,6 +3235,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "12 maja, 17:00 (1000)",
+"id_mecz": "4357",
+"linhas": [
+"Mariusz Kukiełka 16 (k), Jarosław Popiela 43 (s)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2456,6 +3251,10 @@
 "hora": "17:00",
 "publico": 2100,
 "resto": "12 maja, 17:00 (2100)",
+"id_mecz": "4358",
+"linhas": [
+"Artur Kościuk 41, Andrij Mychalczuk 57 (s) - Bartosz Tarachulski 12, Jacek Dembiński 51"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2468,6 +3267,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "12 maja, 17:00 (3500)",
+"id_mecz": "4359",
+"linhas": [
+"Zbigniew Grzybowski 58, 87"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2480,6 +3283,10 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "12 maja, 18:00 (5500)",
+"id_mecz": "4360",
+"linhas": [
+"Mariusz Śrutwa 40, Łukasz Surma 88 - Grzegorz Pater 85"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2492,6 +3299,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "13 maja, 17:00 (5000)",
+"id_mecz": "4361",
+"linhas": [
+"Piotr Matys 33"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2504,6 +3315,10 @@
 "hora": "20:00",
 "publico": 6500,
 "resto": "18 maja, 20:00 (6500)",
+"id_mecz": "4363",
+"linhas": [
+"Mariusz Piekarski 38"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2516,6 +3331,10 @@
 "hora": "16:00",
 "publico": 6000,
 "resto": "19 maja, 16:00 (6000)",
+"id_mecz": "4364",
+"linhas": [
+"Tomasz Frankowski 41 - Radosław Sobolewski 51, Vahan Gevorgyan 65"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2528,6 +3347,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "19 maja, 17:00 (6000)",
+"id_mecz": "4365",
+"linhas": [
+"Zbigniew Grzybowski 14 (k) - Piotr Włodarczyk 49, Jacek Paszulewicz 67, Krzysztof Sadzawicki 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2540,6 +3363,11 @@
 "hora": "17:00",
 "publico": 7500,
 "resto": "19 maja, 17:00 (7500)",
+"id_mecz": "4366",
+"linhas": [
+"Dariusz Dźwigała 24, Robert Dymkowski 90 - Mariusz Kukiełka 69",
+"W 88. minucie Brasília (Pogoń Szczecin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2552,6 +3380,7 @@
 "hora": "17:00",
 "publico": 1965,
 "resto": "19 maja, 17:00 (1965)",
+"id_mecz": "4367",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2564,6 +3393,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "19 maja, 17:00 (2500)",
+"id_mecz": "4368",
+"linhas": [
+"Mariusz Lewandowski 58"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2576,6 +3409,10 @@
 "hora": "17:15",
 "publico": 7611,
 "resto": "19 maja, 17:15 (7611)",
+"id_mecz": "4369",
+"linhas": [
+"Piotr Gierczak 90 - Grzegorz Rasiak 72"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2588,6 +3425,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "20 maja, 17:00 (3500)",
+"id_mecz": "4370",
+"linhas": [
+"Moussa Yahaya 16"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2600,6 +3441,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "23 maja, 17:00 (2500)",
+"id_mecz": "4371",
+"linhas": [
+"Piotr Rocki 23, 52, Michał Chałbiński 70, Paweł Adamczyk 90"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2612,6 +3457,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "23 maja, 17:00 (5000)",
+"id_mecz": "4372",
+"linhas": [
+"Edward Cecot 45"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2624,6 +3473,10 @@
 "hora": "17:00",
 "publico": 2314,
 "resto": "23 maja, 17:00 (2314)",
+"id_mecz": "4373",
+"linhas": [
+"Sławomir Paluch 80 - Zbigniew Grzybowski 53 (k), Enkeleid Dobi 62"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2636,6 +3489,11 @@
 "hora": "17:15",
 "publico": 2000,
 "resto": "23 maja, 17:15 (2000)",
+"id_mecz": "4374",
+"linhas": [
+"Piotr Gierczak 33, Andrejs Prohorenkovs 61",
+"W 55. minucie Sebastian Kęska (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2648,6 +3506,10 @@
 "hora": "17:30",
 "publico": 6000,
 "resto": "23 maja, 17:30 (6000)",
+"id_mecz": "4375",
+"linhas": [
+"Dariusz Romuzga 11"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2660,6 +3522,11 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "23 maja, 17:30 (1500)",
+"id_mecz": "4376",
+"linhas": [
+"Marek Kubisz 42 - Krzysztof Kłosiński 81",
+"W 16. minucie Moussa Yahaya (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2672,6 +3539,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "23 maja, 18:00 (2500)",
+"id_mecz": "4377",
+"linhas": [
+"Remigiusz Sobociński 31, Maxwell Kalu 90 - Kazimierz Moskal 38"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2684,6 +3555,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "23 maja, 18:00 (5000)",
+"id_mecz": "4378",
+"linhas": [
+"Leszek Pisz 66 - Marian Janoszka 81 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2696,6 +3571,10 @@
 "hora": "17:00",
 "publico": 12000,
 "resto": "9 czerwca, 17:00 ( 12 000 )",
+"id_mecz": "4383",
+"linhas": [
+"Wojciech Kowalczyk 87 - Maciej Żurawski 11 (k), Grzegorz Pater 73"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2708,6 +3587,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "9 czerwca, 17:00 (2000)",
+"id_mecz": "4384",
+"linhas": [
+"Aleksandr Osipowicz 62, Zbigniew Grzybowski 90 - Mariusz Nosal 66"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2720,6 +3603,10 @@
 "hora": "17:00",
 "publico": 8197,
 "resto": "9 czerwca, 17:00 (8197)",
+"id_mecz": "4385",
+"linhas": [
+"Jacek Wiśniewski 21, Sebastian Olszar 71"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2732,6 +3619,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "9 czerwca, 17:00 (4000)",
+"id_mecz": "4386",
+"linhas": [
+"Brasília 4, Grzegorz Mielcarski 9, Grzegorz Kaliciak 57 - Igor Gołaszewski 16, Arkadiusz Bąk 69, Sebastian Kęska 79, Mateusz Bartczak 82"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2744,6 +3635,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "9 czerwca, 17:00 (2000)",
+"id_mecz": "4387",
+"linhas": [
+"Maciej Nuckowski 76 - Krzysztof Szewczyk 50, Piotr Włodarczyk 75"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2756,6 +3651,7 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "9 czerwca, 17:00 (5000)",
+"id_mecz": "4388",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2768,6 +3664,11 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "9 czerwca, 17:00 (3000)",
+"id_mecz": "4389",
+"linhas": [
+"Rafał Jarosz 17, Marian Janoszka 71 (k) - Jan Woś 60, Mariusz Śrutwa 89, 90",
+"na boisku 2-3, zagrał nieuprawniony Marcin Klaczka"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2780,6 +3681,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "9 czerwca, 17:00 (2000)",
+"id_mecz": "4390",
+"linhas": [
+"Jacek Berensztajn 43 (k), Paweł Sibik 50 - Remigiusz Sobociński 29"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2792,6 +3697,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "13 czerwca, 17:00 (3000)",
+"id_mecz": "4391",
+"linhas": [
+"Mariusz Kukiełka 65, Grzegorz Król 81 (k), Krzysztof Piskuła 84 - Tomasz Mazurkiewicz 50, Marcin Mięciel 66"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2804,6 +3713,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "13 czerwca, 17:00 (3000)",
+"id_mecz": "4392",
+"linhas": [
+"Tomasz Moskała 10 - Piotr Gierczak 89 (k)"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2816,6 +3729,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "13 czerwca, 17:00 (6000)",
+"id_mecz": "4393",
+"linhas": [
+"Ferdinand Chi Fon 9"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2828,6 +3745,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "13 czerwca, 17:00 ( 10 000 )",
+"id_mecz": "4394",
+"linhas": [
+"Maciej Żurawski 12, Olgierd Moskalewicz 48, Tomasz Frankowski 76"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2840,6 +3761,10 @@
 "hora": "17:00",
 "publico": 2300,
 "resto": "13 czerwca, 17:00 (2300)",
+"id_mecz": "4395",
+"linhas": [
+"Mateusz Bartczak 41 - Jacek Matyja 37, Grzegorz Rasiak 73"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2852,6 +3777,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "13 czerwca, 17:00 (1000)",
+"id_mecz": "4396",
+"linhas": [
+"Łukasz Pachelski 4, 77, Bartłomiej Grzelak 33, 66, Mariusz Nosal 70 (k), Wojciech Łobodziński 72 - Piotr Żaba 62 (k), 86 (k), Dariusz Koseła 83"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2864,6 +3793,7 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "13 czerwca, 17:00 (4500)",
+"id_mecz": "4397",
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 },
@@ -2876,6 +3806,10 @@
 "hora": "17:00",
 "publico": 1856,
 "resto": "13 czerwca, 17:00 (1856)",
+"id_mecz": "4398",
+"linhas": [
+"Jan Woś 52 (k), 87, 90 (k), Mariusz Śrutwa 62 - Odartey Lamptey 29, Tomasz Fornalik 33 (s), Krzysztof Kłosiński 74"
+],
 "pagina": "I liga 2000/2001",
 "url": "http://www.90minut.pl/liga/0/liga28.html"
 }

@@ -165,13 +165,14 @@ Registradas em `coleta/nor-1/importar.py`; cada uma também aparece no relatóri
 - Norgesserien (1937/38, 1938/39, 1947/48): só um grupo por temporada tem os jogos (Distrito V, grupo B, na Wikipédia em norueguês); os outros ficam com a tabela publicada.
 - Sem datas e rodadas até 1960/61 (só matrizes e tabelas do mata-mata). Autores dos gols e cartões só com a ESPN (2008-2025) e, para os gols, com as páginas da RSSSF (1999-2003 e 2005); antes, nenhuma fonte em lote.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): Prøveligaen de 1914-16, 1939/40 (interrompida) e a copa (fase 2); 2026 entra quando a temporada terminar.
-- Hora local de Oslo (PE-T1): a da ESPN desde 2008; antes, a do ogol convertida do horário de Brasília. Fica sem hora em 2000, 2002, 2003 e 2007, porque o ogol dá 1 hora a mais que o transfermarkt, e nos jogos em que a hora do ogol cai no dia seguinte (194, quase todos de 2004 e 2005).
+- Hora local de Oslo (PE-T1): a da ESPN desde 2008; antes, a do ogol convertida do horário de Brasília. Ficam sem hora 2000, 2002, 2003 e 2007, porque o ogol dá 1 hora a mais que o transfermarkt (na conferência da PE-55, em 25/12/2026: 0 de 9, 0 de 8, 0 de 175 e 33 de 178 jogos iguais). Também ficam sem hora os jogos em que a hora do ogol cai no dia seguinte (194, quase todos de 2004 e 2005).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade: clube e departamento de futebol com artigos separados na Wikipédia como um clube só (Vålerengens IF e Vålerenga Fotball, como a RSSSF; Mjøndalen, Sogndal, Ranheim, Strømsgodset, Kongsvinger, Lyn); refundados à parte (Sarpsborg FK x Sarpsborg 08, Kristiansund FK x BK, Sandefjord BK x Sandefjord Fotball, que o ogol junta num código).
 - Norgesserien: classificação pelo mata-mata e depois pela posição no grupo, com os números da tabela do grupo; jogos extras do mata-mata sem o mando (a Wikipédia não diz).
 - 1987: o vencedor dos pênaltis de Molde x Lillestrøm (0-0) saiu da contagem da tabela da Wikipédia (o placar dos pênaltis não está nas fontes).
+- D-228 (25/12/2026): conferida, sem caso. Todas as datas vêm do ogol; a RSSSF é lida só para placar e autores, e na seção da liga não há intervalo (os de noo00, noo02 e noo03 são da Copa).
 
 ## 10. Arquivos
 

@@ -8,6 +8,8 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 **Hora:** a hora local do jogo, no horário de Nicósia (`Asia/Nicosia`; PE-T1): 4253 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. 316 horas do ogol ficam de fora (316 passam da meia-noite no horário local): é a marca de hora desconhecida do ogol.
 
+**Datas (D-228):** de 1997/98 a 1999/00 os jogos vêm da matriz da Wikipédia, sem data; a página da temporada na RSSSF dá só o intervalo de cada rodada ("Round 1 [Sep 20,21]"). 522 jogos levam "data entre ... (a página dá só o intervalo)" na observação (2 com o mando inverso nas rodadas da RSSSF, com aviso); 2 a página data à parte e 0 não casam. Os jogos das rodadas sem data na página ficam sem nota.
+
 **Fontes:**
 - Wikipédia (en): tabelas e matriz de resultados (base dos jogos até 1995/96, conferência depois);
 - ogol (zerozero): base dos jogos desde 1996/97, com data, hora e rodada; calendários em `data/cache/ogol-cyp-1/`;
@@ -502,15 +504,18 @@ Gerado por `python coleta/cyp-1/importar.py`. Pacote em `data/coleta/cyp-1/pacot
 
 ### 1997/98
 
-- sem ocorrências
+- D-228: 175 jogos sob intervalo de datas na página da RSSSF ("Round 1 [Sep 20,21]"): ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação
 
 ### 1998/99
 
-- sem ocorrências
+- D-228: 166 jogos sob intervalo de datas na página da RSSSF ("Round 1 [Sep 20,21]"): ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação
 
 ### 1999/00
 
 - APOP Paphos não está na temporada seguinte, mas não caiu: fundiu-se com o Evagoras Paphos e formou o AEP Paphos em 2000
+- D-228: Apollon Limassol 1-3 AEL Limassol: nas rodadas da RSSSF o mando é o inverso (AEL 3-1 Apollon); fica o da matriz da Wikipédia, igual à matriz da própria RSSSF
+- D-228: AEL Limassol 1-2 Apollon Limassol: nas rodadas da RSSSF o mando é o inverso (Apollon 2-1 AEL); fica o da matriz da Wikipédia, igual à matriz da própria RSSSF
+- D-228: 181 jogos sob intervalo de datas na página da RSSSF ("Round 1 [Sep 20,21]"): ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação
 
 ### 2000/01
 

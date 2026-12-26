@@ -4,9 +4,9 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 
 **Edições:** 125, de 1890/91 a 2025/26: os 125 títulos oficiais da lista da RSSSF (tablesn/nilchamp.html), 1890/91 a 1914/15, 1919/20 a 1939/40 e 1947/48 a 2025/26. Até 1920/21, a Irish League da ilha inteira, com os clubes de Dublin (Bohemian, Shelbourne, Tritonville, com o país IRL); depois, a liga da Irlanda do Norte. Ficam de fora as 11 temporadas não oficiais das guerras (Belfast & District League de 1915/16 a 1918/19 e Northern Regional League de 1940/41 a 1946/47), as barragens com a 2ª divisão, os play-offs da vaga europeia e 2026/27. 1905/06 tem o título dividido (Cliftonville e Distillery, coluna `co_campeao`, D-07).
 
-**Total:** 18005 jogos (6414 com data, 6544 com rodada, 3864 com hora), 61650 gols, 47 clubes; 6105 gols com autor (5361 da ESPN, nos jogos de 2008/09 a 2015/16 e de 2020/21 que ela traz com os lances; 726 da página da RSSSF de 2004/05; 18 das fichas dos desempates na Wikipédia); 37 cartões (ESPN). 106 das 125 temporadas fecham inteiras com as tabelas publicadas.
+**Total:** 18005 jogos (6414 com data, 6544 com rodada, 4066 com hora), 61650 gols, 47 clubes; 6105 gols com autor (5361 da ESPN, nos jogos de 2008/09 a 2015/16 e de 2020/21 que ela traz com os lances; 726 da página da RSSSF de 2004/05; 18 das fichas dos desempates na Wikipédia); 37 cartões (ESPN). 106 das 125 temporadas fecham inteiras com as tabelas publicadas.
 
-**Hora:** a hora local de Belfast (PE-T1), em 3864 jogos: a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 11 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 22:00 em Brasília) ficam sem hora. Nenhum jogo muda de dia com a conversão.
+**Hora:** a hora local de Belfast (PE-T1), em 4066 jogos, pela ordem única das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas que concordam valem contra uma; sem isso, a da ESPN (UTC, no dia do jogo e com o mesmo placar), depois a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`); 62 jogos ficam com a hora da ESPN no lugar da do ogol. Pela PE-55, 0 jogo sem hora fica com a do ogol, numa temporada em que ele bate com a ESPN em 95% ou mais dos jogos conferidos. 11 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 22:00 em Brasília) ficam sem hora. Nenhum jogo muda de dia com a conversão.
 
 **Fontes:**
 - ogol (zerozero: "liga-norte-irlandesa/264"): base dos jogos desde 2003/04, com data, hora e rodada (as edições de antes vêm vazias); as edições pelo id (a página da competição não tem o seletor); calendários em `data/cache/ogol-nir-1/`;
@@ -730,6 +730,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - placar diferente na ESPN — Bangor x Dungannon Swifts (2009-04-25): 1-3, ESPN 1-2
 - 3 jogos sem data no ogol ("0000-00-00") ficam com a data da ESPN (o mesmo par e o mesmo placar)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Dungannon Swifts', 'Bangor'])
+- 9 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Institute x Ballymena United (2008-09-06): 14:00 pela ESPN, 15:00 no ogol; Cliftonville x Linfield (2008-10-27): 19:30 pela ESPN, 19:45 no ogol; Crusaders x Bangor (2008-11-15): 15:00 pela ESPN, 16:00 no ogol; Dungannon Swifts x Ballymena United (2008-11-15): 15:00 pela ESPN, 16:00 no ogol; Glenavon x Coleraine (2008-11-15): 15:00 pela ESPN, 16:00 no ogol; e mais 4
 
 ### 2009/10
 
@@ -751,6 +752,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - RSSSF — Cliftonville x Lisburn Distillery: ogol 1-0, RSSSF 3-0
 - RSSSF — Crusaders x Ballymena United: ogol 0-2, RSSSF 2-2
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Dungannon Swifts', 'Portadown'])
+- 19 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Ballymena United x Glenavon (2009-09-01): 19:45 pela ESPN, 20:00 no ogol; Glenavon x Coleraine (2009-09-05): 15:00 pela ESPN, 14:00 no ogol; Institute x Ballymena United (2009-09-05): 15:00 pela ESPN, 14:00 no ogol; Portadown x Dungannon Swifts (2009-09-05): 15:00 pela ESPN, 14:00 no ogol; Newry City (1923) x Cliftonville (2009-09-06): 14:00 pela ESPN, 13:00 no ogol; e mais 14
 
 ### 2010/11
 
@@ -759,10 +761,12 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - Glentoran x Linfield: o ogol não tem o jogo; entra 1-2 pela matriz da Wikipédia, sem data
 - 31 jogos sem data no ogol ("0000-00-00") ficam com a data da ESPN (o mesmo par e o mesmo placar)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 5 posições (ex.: ['Portadown', 'Lisburn Distillery'])
+- 1 jogo com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Donegal Celtic x Glentoran (2010-08-28): 14:00 pela ESPN, 15:00 no ogol
 
 ### 2011/12
 
 - placar diferente na ESPN — Glenavon x Lisburn Distillery (2011-10-15): 5-2, ESPN 4-2
+- 2 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Dungannon Swifts x Carrick Rangers (2011-08-26): 20:00 pela ESPN, 19:45 no ogol; Ballymena United x Glentoran (2012-01-17): 19:45 pela ESPN, 19:05 no ogol
 
 ### 2012/13
 
@@ -771,6 +775,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - placar diferente na ESPN — Glentoran x Donegal Celtic (2012-08-11): 3-1, ESPN 2-0
 - placar diferente na ESPN — Donegal Celtic x Lisburn Distillery (2013-03-16): 0-3, ESPN 2-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Ballinamallard United', 'Coleraine'])
+- 3 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Cliftonville x Glentoran (2012-08-25): 14:05 pela ESPN, 14:00 no ogol; Donegal Celtic x Glenavon (2012-08-31): 19:45 pela ESPN, 15:00 no ogol; Crusaders x Cliftonville (2013-04-22): 19:15 pela ESPN, 19:45 no ogol
 
 ### 2013/14
 
@@ -779,6 +784,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - Glenavon x Ards (2013-09-14): fica 4-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-4, que fecha pior com as tabelas
 - 1 jogos sem a rodada no ogol ficam com a da RSSSF (nil2014.html; o mesmo par e o mesmo placar)
 - placar diferente na ESPN — Ards x Glentoran (2014-02-15): 2-1, ESPN 2-0
+- 11 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Crusaders x Ards (2013-10-12): 15:00 pela ESPN, 15:15 no ogol; Linfield x Dungannon Swifts (2013-10-12): 15:00 pela ESPN, 15:45 no ogol; Warrenpoint Town x Glentoran (2013-10-12): 15:00 pela ESPN, 15:15 no ogol; Warrenpoint Town x Linfield (2014-01-04): 13:30 pela ESPN, 15:00 no ogol; Ards x Dungannon Swifts (2014-01-18): 17:30 pela ESPN, 15:00 no ogol; e mais 6
 
 ### 2014/15
 
@@ -789,6 +795,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - placar diferente na matriz da Wikipédia — Ballinamallard United x Dungannon Swifts: ogol 1-0, 1-1, 2-0; Wikipédia 2-0, 1-0
 - placar diferente na matriz da Wikipédia — Dungannon Swifts x Ballinamallard United: ogol 2-0; Wikipédia 1-1, 2-0
 - RSSSF — Coleraine x Institute: ogol 3-1, RSSSF 0-3
+- 8 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Crusaders x Institute (2014-09-26): 19:45 pela ESPN, 20:45 no ogol; Ballinamallard United x Coleraine (2014-10-10): 20:00 pela ESPN, 19:45 no ogol; Glentoran x Crusaders (2014-10-11): 14:00 pela ESPN, 15:00 no ogol; Dungannon Swifts x Glenavon (2014-11-28): 19:45 pela ESPN, 20:00 no ogol; Coleraine x Dungannon Swifts (2015-01-23): 20:00 pela ESPN, 15:00 no ogol; e mais 3
 
 ### 2015/16
 
@@ -800,6 +807,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - 1 jogos sem a rodada no ogol ficam com a da RSSSF (nil2016.html; o mesmo par e o mesmo placar)
 - placar diferente na ESPN — Warrenpoint Town x Ballinamallard United (2015-08-08): 0-3, ESPN 0-1
 - placar diferente na ESPN — Linfield x Glentoran (2015-10-10): 1-1, ESPN 0-1
+- 4 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Ballinamallard United x Glenavon (2015-10-07): 20:00 pela ESPN, 19:45 no ogol; Ballinamallard United x Warrenpoint Town (2015-10-30): 20:00 pela ESPN, 15:00 no ogol; Warrenpoint Town x Ballinamallard United (2016-02-12): 19:45 pela ESPN, 20:00 no ogol; Carrick Rangers x Crusaders (2016-03-19): 15:00 pela ESPN, 19:45 no ogol
 
 ### 2016/17
 
@@ -827,12 +835,14 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - 15 jogos sem a rodada no ogol ficam com a da RSSSF (nil2017.html; o mesmo par e o mesmo placar)
 - placar diferente na ESPN — Carrick Rangers x Dungannon Swifts (2016-09-24): 0-3, ESPN 0-2
 - placar diferente na ESPN — Glentoran x Glenavon (2017-02-11): 0-0, ESPN 2-1
+- 1 jogo com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Dungannon Swifts x Ballinamallard United (2016-12-26): 15:00 pela ESPN, 19:45 no ogol
 
 ### 2017/18
 
 - 3 jogos do play-off da vaga europeia (depois da liga, entre os de baixo da Section A e o 1º da Section B), fora do pacote: Cliftonville x Ballymena United (2018-05-09); Linfield x Glentoran (2018-05-09); Cliftonville x Glentoran (2018-05-12)
 - split: 30 jogos com a rodada da RSSSF e 0 com a data dela (o ogol não as dá)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Ballymena United', 'Glentoran'])
+- 3 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Glenavon x Coleraine (2017-11-04): 15:00 pela ESPN, 15:15 no ogol; Ballymena United x Ballinamallard United (2018-03-26): 20:00 pela ESPN, 19:00 no ogol; Warrenpoint Town x Crusaders (2018-03-26): 19:45 pela ESPN, 18:45 no ogol
 
 ### 2018/19
 
@@ -868,6 +878,7 @@ Gerado por `python coleta/nir-1/importar.py`. Pacote em `data/coleta/nir-1/pacot
 - Newry City x Portadown (2022-12-04): fica 3-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-3, que fecha pior com as tabelas
 - placar diferente na ESPN — Carrick Rangers x Coleraine (2022-08-23): 2-4, ESPN 1-4
 - placar diferente na ESPN — Ballymena United x Larne (2023-02-21): 0-3, ESPN 0-2
+- 1 jogo com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Ballymena United x Newry City (2023-01-24): 20:00 pela ESPN, 19:45 no ogol
 
 ### 2023/24
 

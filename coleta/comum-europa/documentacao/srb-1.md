@@ -155,7 +155,7 @@ Registradas em `coleta/srb-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98 (o ogol não tem os jogos; a RSSSF só tem as rodadas da IA, quase sempre sem o dia do jogo); sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para depois).
+- Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98 (o ogol não tem os jogos; a RSSSF só tem as rodadas da IA, quase sempre sem o dia do jogo). Os 151 jogos das rodadas que a RSSSF dá em dois dias ("Round 1 [Aug 9,10]"; 47 em 1996/97 e 104 em 1997/98) ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação (D-228). Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para depois).
 - 1993/94 (a IB: Rudar Pljevlja, Hajduk Kula e Jastrebac) e 1997/98 (a IB): a matriz não fecha com as tabelas e a RSSSF não tem as rodadas da IB para conferir.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): a liga iugoslava de 1923 a 1991/92 (a competição seguinte, yug-1), as barragens com a 2ª divisão e 2026/27.
 

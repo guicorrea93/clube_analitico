@@ -4,7 +4,9 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 
 **Edições:** 32, de 1994/95 a 2025/26: os títulos nacionais reconhecidos pela federação (N/FSBiH) e pela RSSSF (escopo A, Guilherme, 22/12/2026). 1994/95: o torneio curto da NSBiH (grupos regionais, rodada preliminar e grupo final em Zenica). 1995/96 a 1999/00: a 1ª liga da NSBiH (só os clubes bosníacos); em 1997/98 e 1999/00, o play-off do título com os clubes croatas (Herceg-Bosna) é a fase final da edição; em 1998/99 o play-off foi cancelado e o campeão é o 1º da liga. 2000/01 e 2001/02: a Premijer Liga da Federação (bosníacos e croatas). Desde 2002/03, a Premijer Liga nacional (com os clubes da Republika Srpska). 2019/20 interrompida pela covid-19, com o Sarajevo declarado campeão. Ficam de fora as ligas da Herceg-Bosna e da Republika Srpska (sem os jogos nas fontes), o play-off da Intertoto de 1999/00, as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 7379 jogos (6882 com data, 7195 com rodada), 18869 gols, 61 clubes. Gols com autor: 22, só os das fichas da Wikipédia do play-off de 1997/98 e 1999/00. Sem a ESPN e sem o football-data (não têm a liga bósnia): sem cartões.
+**Total:** 7379 jogos (6862 com data, 7195 com rodada), 18869 gols, 61 clubes. Gols com autor: 22, só os das fichas da Wikipédia do play-off de 1997/98 e 1999/00. Sem a ESPN e sem o football-data (não têm a liga bósnia): sem cartões.
+
+**Intervalo de datas (D-228, 25/12/2026):** 31 jogos sob intervalo de datas nas rodadas da RSSSF (2000/01, "Round 41 [Jun 9,10]"; 2002/03, "Round 24 [Mar 15,16]" e "Round 29 [Apr 19,20]"): ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação. Nos de 2002/03, o ogol (e o transfermarkt) põe os 10 jogos de cada intervalo no 1º dia, o da rodada, e não o dia de cada jogo.
 
 **Fontes:**
 - ogol (zerozero: "liga-bosnia"): base dos jogos desde 2002/03, com data, hora (convertida do horário de Brasília para a hora local) e rodada (2000/01 e 2001/02 vêm vazias; antes, não há edição); calendários em `data/cache/ogol-bih-1/`;
@@ -141,7 +143,8 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 - Krajina Cazin x Zrinjski Mostar (rodada 23): fica 0-2 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 0-3
 - Željezničar Sarajevo x Čelik Zenica (rodada 42): fica 0-0 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - RSSSF rodada a rodada: 461 de 462 jogos da matriz com a rodada (449 com a data); 1 jogos da RSSSF sem par na matriz (ex.: Sirko Brijeg 4-0 Derzelez Zenica, rodada 14)
-- artilheiro: Dželaludin Muharemović (31 gols, ficha do artigo) sem a linha na tabela "Top goalscorers": sem o clube
+- 11 jogos sob intervalo de datas na RSSSF ("Round 24 [Mar 15,16]"): ficam sem data, com "data entre ..." (D-228)
+- artilheiro: Dželaludin Muharemović (31 gols, ficha do artigo) sem a linha na tabela "Top goalscorers": o clube (Željezničar Sarajevo) pelo texto do artigo ("Željezničar striker Dželaludin Muharemović became top goalscorer with 31") e pela RSSSF (bih01.html: os gols dele pelo Željezničar na copa de 2000/01, nas quartas e na final)
 
 ### 2001/02
 
@@ -163,6 +166,7 @@ Gerado por `python coleta/bih-1/importar.py`. Pacote em `data/coleta/bih-1/pacot
 - placar diferente na matriz da Wikipédia — Zrinjski Mostar x Sarajevo: ogol 0-2; Wikipédia 2-0
 - tabela da Wikipédia x jogos — Žepče tabela [38, 14, 11, 13, 48, 50, 53] jogos [38, 14, 11, 13, 49, 50, 53] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Jedinstvo Bihać tabela [38, 15, 5, 18, 59, 62, 50] jogos [38, 15, 5, 18, 59, 63, 50] (a tabela da RSSSF fecha com os jogos)
+- 20 jogos sob intervalo de datas na RSSSF ("Round 24 [Mar 15,16]"): ficam sem data, com "data entre ..." (D-228); em 20 o ogol põe todos os jogos do intervalo num dia só, o da rodada
 - artilheiro: Emir Obuća com 24 gols na ficha do artigo e 23 na tabela "Top goalscorers" (fica o da ficha)
 
 ### 2003/04

@@ -2526,30 +2526,30 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0017,Renova,Bajlozov,30,,normal,RSSSF
 2005-06-0017,Renova,Saiti,67,,normal,RSSSF
 2005-06-0018,Bashkimi (1947),Miserdovski,35,,normal,RSSSF
-2005-06-0019,Vëllazërimi 77,Bajrami,42,,normal,RSSSF
-2005-06-0020,Belasica,Pandev,28,,normal,RSSSF
-2005-06-0020,Belasica,Pandev,51,,normal,RSSSF
-2005-06-0020,Pobeda (1941),Boic,9,,normal,RSSSF
-2005-06-0020,Pobeda (1941),Boic,37,,normal,RSSSF
-2005-06-0020,Pobeda (1941),Emerson,73,,normal,RSSSF
-2005-06-0020,Pobeda (1941),Emerson,85,,normal,RSSSF
-2005-06-0020,Pobeda (1941),Nacev,81,,normal,RSSSF
-2005-06-0021,Vardar,Naumov,18,,normal,RSSSF
-2005-06-0021,Vardar,Gligorovski,67,,normal,RSSSF
-2005-06-0021,Vardar,Scepanovic,80,,normal,RSSSF
-2005-06-0022,Makedonija G.P.,Milosevic,63,,normal,RSSSF
-2005-06-0023,Rabotnički,Mihajlovic,45,,normal,RSSSF
-2005-06-0023,Rabotnički,Ignatov,54,,normal,RSSSF
-2005-06-0023,Rabotnički,Pejcic,87,,normal,RSSSF
-2005-06-0023,Sileks,Ristic,90,,normal,RSSSF
-2005-06-0025,Cementarnica 55,Spasovski,9,,normal,RSSSF
-2005-06-0026,Pobeda (1941),Emerson,56,,normal,RSSSF
-2005-06-0026,Pobeda (1941),Manevski,90,,normal,RSSSF
-2005-06-0026,Renova,Iseni,89,,normal,RSSSF
-2005-06-0027,Vardar,Ristovski,37,,normal,RSSSF
-2005-06-0027,Vardar,Naumov,61,,normal,RSSSF
-2005-06-0027,Belasica,Pandev,73,,normal,RSSSF
-2005-06-0028,Makedonija G.P.,Ivanovski,66,,normal,RSSSF
+2005-06-0019,Rabotnički,Mihajlovic,45,,normal,RSSSF
+2005-06-0019,Rabotnički,Ignatov,54,,normal,RSSSF
+2005-06-0019,Rabotnički,Pejcic,87,,normal,RSSSF
+2005-06-0019,Sileks,Ristic,90,,normal,RSSSF
+2005-06-0021,Vëllazërimi 77,Bajrami,42,,normal,RSSSF
+2005-06-0022,Belasica,Pandev,28,,normal,RSSSF
+2005-06-0022,Belasica,Pandev,51,,normal,RSSSF
+2005-06-0022,Pobeda (1941),Boic,9,,normal,RSSSF
+2005-06-0022,Pobeda (1941),Boic,37,,normal,RSSSF
+2005-06-0022,Pobeda (1941),Emerson,73,,normal,RSSSF
+2005-06-0022,Pobeda (1941),Emerson,85,,normal,RSSSF
+2005-06-0022,Pobeda (1941),Nacev,81,,normal,RSSSF
+2005-06-0023,Vardar,Naumov,18,,normal,RSSSF
+2005-06-0023,Vardar,Gligorovski,67,,normal,RSSSF
+2005-06-0023,Vardar,Scepanovic,80,,normal,RSSSF
+2005-06-0024,Makedonija G.P.,Milosevic,63,,normal,RSSSF
+2005-06-0026,Cementarnica 55,Spasovski,9,,normal,RSSSF
+2005-06-0027,Pobeda (1941),Emerson,56,,normal,RSSSF
+2005-06-0027,Pobeda (1941),Manevski,90,,normal,RSSSF
+2005-06-0027,Renova,Iseni,89,,normal,RSSSF
+2005-06-0028,Vardar,Ristovski,37,,normal,RSSSF
+2005-06-0028,Vardar,Naumov,61,,normal,RSSSF
+2005-06-0028,Belasica,Pandev,73,,normal,RSSSF
+2005-06-0029,Makedonija G.P.,Ivanovski,66,,normal,RSSSF
 2005-06-0030,Sileks,Gjilas,5,,contra,RSSSF
 2005-06-0030,Sileks,Brkovic,41,,normal,RSSSF
 2005-06-0030,Sileks,Todorovski,53,,normal,RSSSF
@@ -2675,7 +2675,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0071,Makedonija G.P.,Ismaili,65,,normal,RSSSF
 2005-06-0072,Renova,Lena,29,,normal,RSSSF
 2005-06-0072,Sileks,Ristic,65,,normal,RSSSF
-2005-06-0073,Vardar,Nuhiji,74,,normal,RSSSF
+2005-06-0074,Vardar,Nuhiji,74,,normal,RSSSF
 2005-06-0075,Rabotnički,Ignatov,45,,normal,RSSSF
 2005-06-0076,Shkëndija,Aleksovski,15,,normal,RSSSF
 2005-06-0076,Shkëndija,Emini,79,,normal,RSSSF
@@ -2711,40 +2711,40 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0083,Vëllazërimi 77,Osmani,43,,normal,RSSSF
 2005-06-0083,Vëllazërimi 77,Bajrami,65,,normal,RSSSF
 2005-06-0083,Vëllazërimi 77,Bajrami,67,,normal,RSSSF
-2005-06-0085,Cementarnica 55,Georgievski,69,,normal,RSSSF
-2005-06-0085,Cementarnica 55,Bozinovski,80,,normal,RSSSF
-2005-06-0086,Shkëndija,Aleksovski,24,,normal,RSSSF
-2005-06-0086,Shkëndija,Memedi,45,,normal,RSSSF
-2005-06-0086,Makedonija G.P.,Ivanovski,54,,normal,RSSSF
-2005-06-0087,Sileks,Ristic,1,,normal,RSSSF
-2005-06-0087,Sileks,Ristic,5,,normal,RSSSF
-2005-06-0087,Rabotnički,Nedzipi,65,,normal,RSSSF
-2005-06-0087,Rabotnički,Pejcic,74,,normal,RSSSF
-2005-06-0087,Rabotnički,Ilijoski,78,,normal,RSSSF
-2005-06-0087,Rabotnički,Ilijoski,84,,normal,RSSSF
-2005-06-0088,Vëllazërimi 77,Abelunde,2,,normal,RSSSF
-2005-06-0088,Vëllazërimi 77,Krstev,27,,normal,RSSSF
-2005-06-0088,Bashkimi (1947),Miserdovski,49,,normal,RSSSF
-2005-06-0088,Bashkimi (1947),Elmazovski,83,,normal,RSSSF
-2005-06-0089,Pobeda (1941),Manevski,23,,normal,RSSSF
-2005-06-0089,Pobeda (1941),Nacev,40,,normal,RSSSF
-2005-06-0089,Pobeda (1941),Emerson,56,,normal,RSSSF
-2005-06-0091,Bashkimi (1947),Presilski,16,,normal,RSSSF
-2005-06-0091,Bashkimi (1947),Miserdovski,35,,normal,RSSSF
-2005-06-0091,Bashkimi (1947),Miserdovski,65,,normal,RSSSF
-2005-06-0091,Cementarnica 55,Miloseski,40,,normal,RSSSF
-2005-06-0091,Cementarnica 55,Toleksi,85,,normal,RSSSF
-2005-06-0092,Vardar,Naumov,68,,normal,RSSSF
-2005-06-0092,Vardar,Arben Nuhii,77,,normal,RSSSF
-2005-06-0093,Bregalnica Štip,Davitkov,50,,normal,RSSSF
-2005-06-0093,Sileks,Brkovic,58,,normal,RSSSF
-2005-06-0093,Sileks,Brkovic,88,,normal,RSSSF
-2005-06-0094,Makedonija G.P.,Brnjarcevski,50,,normal,RSSSF
-2005-06-0094,Makedonija G.P.,Ivanovski,52,,normal,RSSSF
-2005-06-0094,Makedonija G.P.,Milosevic,79,,normal,RSSSF
-2005-06-0095,Rabotnički,Tarjcov,2,,normal,RSSSF
-2005-06-0095,Rabotnički,Ignatov,18,,penalti,RSSSF
-2005-06-0095,Rabotnički,Ignatov,26,,normal,RSSSF
+2005-06-0085,Pobeda (1941),Manevski,23,,normal,RSSSF
+2005-06-0085,Pobeda (1941),Nacev,40,,normal,RSSSF
+2005-06-0085,Pobeda (1941),Emerson,56,,normal,RSSSF
+2005-06-0087,Cementarnica 55,Georgievski,69,,normal,RSSSF
+2005-06-0087,Cementarnica 55,Bozinovski,80,,normal,RSSSF
+2005-06-0088,Shkëndija,Aleksovski,24,,normal,RSSSF
+2005-06-0088,Shkëndija,Memedi,45,,normal,RSSSF
+2005-06-0088,Makedonija G.P.,Ivanovski,54,,normal,RSSSF
+2005-06-0089,Sileks,Ristic,1,,normal,RSSSF
+2005-06-0089,Sileks,Ristic,5,,normal,RSSSF
+2005-06-0089,Rabotnički,Nedzipi,65,,normal,RSSSF
+2005-06-0089,Rabotnički,Pejcic,74,,normal,RSSSF
+2005-06-0089,Rabotnički,Ilijoski,78,,normal,RSSSF
+2005-06-0089,Rabotnički,Ilijoski,84,,normal,RSSSF
+2005-06-0090,Vëllazërimi 77,Abelunde,2,,normal,RSSSF
+2005-06-0090,Vëllazërimi 77,Krstev,27,,normal,RSSSF
+2005-06-0090,Bashkimi (1947),Miserdovski,49,,normal,RSSSF
+2005-06-0090,Bashkimi (1947),Elmazovski,83,,normal,RSSSF
+2005-06-0091,Rabotnički,Tarjcov,2,,normal,RSSSF
+2005-06-0091,Rabotnički,Ignatov,18,,penalti,RSSSF
+2005-06-0091,Rabotnički,Ignatov,26,,normal,RSSSF
+2005-06-0092,Bashkimi (1947),Presilski,16,,normal,RSSSF
+2005-06-0092,Bashkimi (1947),Miserdovski,35,,normal,RSSSF
+2005-06-0092,Bashkimi (1947),Miserdovski,65,,normal,RSSSF
+2005-06-0092,Cementarnica 55,Miloseski,40,,normal,RSSSF
+2005-06-0092,Cementarnica 55,Toleksi,85,,normal,RSSSF
+2005-06-0093,Vardar,Naumov,68,,normal,RSSSF
+2005-06-0093,Vardar,Arben Nuhii,77,,normal,RSSSF
+2005-06-0094,Bregalnica Štip,Davitkov,50,,normal,RSSSF
+2005-06-0094,Sileks,Brkovic,58,,normal,RSSSF
+2005-06-0094,Sileks,Brkovic,88,,normal,RSSSF
+2005-06-0095,Makedonija G.P.,Brnjarcevski,50,,normal,RSSSF
+2005-06-0095,Makedonija G.P.,Ivanovski,52,,normal,RSSSF
+2005-06-0095,Makedonija G.P.,Milosevic,79,,normal,RSSSF
 2005-06-0096,Renova,Lena,68,,normal,RSSSF
 2005-06-0096,Renova,Simoski,70,,normal,RSSSF
 2005-06-0097,Cementarnica 55,Geogievski,18,,normal,RSSSF
@@ -2779,16 +2779,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0107,Belasica,Savic,44,,normal,RSSSF
 2005-06-0108,Sileks,Jablan,14,,normal,RSSSF
 2005-06-0108,Vëllazërimi 77,Angelov,78,,normal,RSSSF
-2005-06-0109,Bashkimi (1947),Isufi,33,,normal,RSSSF
-2005-06-0109,Bashkimi (1947),Da Silva,38,,normal,RSSSF
-2005-06-0110,Cementarnica 55,Bozinovski,29,,normal,RSSSF
-2005-06-0110,Cementarnica 55,Milososki,90,1,penalti,RSSSF
-2005-06-0111,Pobeda (1941),Krstev,5,,normal,RSSSF
-2005-06-0111,Pobeda (1941),Banduliev,54,,normal,RSSSF
-2005-06-0111,Pobeda (1941),Gesoski,90,4,normal,RSSSF
-2005-06-0111,Rabotnički,Vajs,4,,normal,RSSSF
-2005-06-0111,Rabotnički,P.Stojanov,73,,normal,RSSSF
-2005-06-0111,Rabotnički,Velkovski,79,,normal,RSSSF
+2005-06-0110,Bashkimi (1947),Isufi,33,,normal,RSSSF
+2005-06-0110,Bashkimi (1947),Da Silva,38,,normal,RSSSF
+2005-06-0111,Cementarnica 55,Bozinovski,29,,normal,RSSSF
+2005-06-0111,Cementarnica 55,Milososki,90,1,penalti,RSSSF
+2005-06-0112,Pobeda (1941),Krstev,5,,normal,RSSSF
+2005-06-0112,Pobeda (1941),Banduliev,54,,normal,RSSSF
+2005-06-0112,Pobeda (1941),Gesoski,90,4,normal,RSSSF
+2005-06-0112,Rabotnički,Vajs,4,,normal,RSSSF
+2005-06-0112,Rabotnički,P.Stojanov,73,,normal,RSSSF
+2005-06-0112,Rabotnički,Velkovski,79,,normal,RSSSF
 2005-06-0113,Vardar,Trickovski,83,,normal,RSSSF
 2005-06-0114,Vëllazërimi 77,Lazarevski,57,,normal,RSSSF
 2005-06-0115,Bashkimi (1947),Isufi,41,,normal,RSSSF
@@ -2821,13 +2821,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0125,Renova,Isufi,25,,normal,RSSSF
 2005-06-0126,Vardar,Naumov,48,,normal,RSSSF
 2005-06-0126,Vardar,Naumov,69,,normal,RSSSF
-2005-06-0127,Makedonija G.P.,Ivanovski,3,,normal,RSSSF
-2005-06-0127,Makedonija G.P.,Milosevic,40,,normal,RSSSF
-2005-06-0127,Makedonija G.P.,Dimovski,68,,normal,RSSSF
-2005-06-0128,Rabotnički,Stepanovski,93,,normal,RSSSF
-2005-06-0129,Bregalnica Štip,Davitkov,37,,normal,RSSSF
-2005-06-0129,Bregalnica Štip,Tonev,74,,normal,RSSSF
-2005-06-0129,Cementarnica 55,Jovanovski,57,,normal,RSSSF
+2005-06-0127,Bregalnica Štip,Davitkov,37,,normal,RSSSF
+2005-06-0127,Bregalnica Štip,Tonev,74,,normal,RSSSF
+2005-06-0127,Cementarnica 55,Jovanovski,57,,normal,RSSSF
+2005-06-0128,Makedonija G.P.,Ivanovski,3,,normal,RSSSF
+2005-06-0128,Makedonija G.P.,Milosevic,40,,normal,RSSSF
+2005-06-0128,Makedonija G.P.,Dimovski,68,,normal,RSSSF
+2005-06-0129,Rabotnički,Stepanovski,93,,normal,RSSSF
 2005-06-0130,Shkëndija,Despotovski,75,,normal,RSSSF
 2005-06-0130,Shkëndija,Emurlahu,82,,normal,RSSSF
 2005-06-0130,Vardar,Tanevski,48,,penalti,RSSSF
@@ -2842,18 +2842,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0133,Rabotnički,Nuhii,24,,normal,RSSSF
 2005-06-0133,Rabotnički,Pejcic,77,,normal,RSSSF
 2005-06-0133,Rabotnički,Stepanovski,86,,normal,RSSSF
-2005-06-0134,Bashkimi (1947),Ajdini,7,,normal,RSSSF
-2005-06-0134,Bashkimi (1947),Ali,14,,normal,RSSSF
-2005-06-0134,Bashkimi (1947),Da Silva,60,,normal,RSSSF
-2005-06-0134,Bashkimi (1947),Georgievski,66,,normal,RSSSF
-2005-06-0134,Bashkimi (1947),Elmazovski,83,,normal,RSSSF
-2005-06-0134,Bashkimi (1947),Isufi,,,normal,RSSSF
-2005-06-0135,Makedonija G.P.,Sadzakov,84,,contra,RSSSF
-2005-06-0135,Sileks,Ristic,15,,normal,RSSSF
-2005-06-0136,Pobeda (1941),Kapinkovski,44,,penalti,RSSSF
-2005-06-0137,Shkëndija,Emrulahu,65,,penalti,RSSSF
-2005-06-0137,Renova,Petrevski,29,,normal,RSSSF
-2005-06-0137,Renova,Petrevski,53,,normal,RSSSF
+2005-06-0135,Bashkimi (1947),Ajdini,7,,normal,RSSSF
+2005-06-0135,Bashkimi (1947),Ali,14,,normal,RSSSF
+2005-06-0135,Bashkimi (1947),Da Silva,60,,normal,RSSSF
+2005-06-0135,Bashkimi (1947),Georgievski,66,,normal,RSSSF
+2005-06-0135,Bashkimi (1947),Elmazovski,83,,normal,RSSSF
+2005-06-0135,Bashkimi (1947),Isufi,,,normal,RSSSF
+2005-06-0136,Makedonija G.P.,Sadzakov,84,,contra,RSSSF
+2005-06-0136,Sileks,Ristic,15,,normal,RSSSF
+2005-06-0137,Pobeda (1941),Kapinkovski,44,,penalti,RSSSF
+2005-06-0138,Shkëndija,Emrulahu,65,,penalti,RSSSF
+2005-06-0138,Renova,Petrevski,29,,normal,RSSSF
+2005-06-0138,Renova,Petrevski,53,,normal,RSSSF
 2005-06-0140,Bashkimi (1947),Jancevski,14,,normal,RSSSF
 2005-06-0140,Bashkimi (1947),Jancevski,72,,normal,RSSSF
 2005-06-0140,Vëllazërimi 77,Spasovski,88,,normal,RSSSF
@@ -2910,19 +2910,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0162,Vëllazërimi 77,Presilski,86,,normal,RSSSF
 2005-06-0162,Sileks,Ristic,47,,normal,RSSSF
 2005-06-0162,Sileks,Todorovski,88,,normal,RSSSF
-2005-06-0163,Bashkimi (1947),Jancevski,22,,normal,RSSSF
-2005-06-0163,Vardar,Naumov,15,,normal,RSSSF
-2005-06-0164,Rabotnički,P.Stojanov,20,,normal,RSSSF
-2005-06-0164,Rabotnički,Ilijoski,24,,normal,RSSSF
-2005-06-0164,Rabotnički,Nuhiji,89,,normal,RSSSF
-2005-06-0165,Cementarnica 55,Toleski,45,,penalti,RSSSF
-2005-06-0165,Cementarnica 55,Toleski,70,,normal,RSSSF
-2005-06-0165,Cementarnica 55,Tunevski,84,,normal,RSSSF
-2005-06-0165,Sileks,Todorovski,24,,normal,RSSSF
-2005-06-0165,Sileks,Leskarovski,81,,normal,RSSSF
-2005-06-0166,Pobeda (1941),Tancevski,62,,normal,RSSSF
-2005-06-0166,Vëllazërimi 77,Spasovski,63,,normal,RSSSF
-2005-06-0166,Vëllazërimi 77,Demiri,73,,normal,RSSSF
+2005-06-0164,Bashkimi (1947),Jancevski,22,,normal,RSSSF
+2005-06-0164,Vardar,Naumov,15,,normal,RSSSF
+2005-06-0165,Rabotnički,P.Stojanov,20,,normal,RSSSF
+2005-06-0165,Rabotnički,Ilijoski,24,,normal,RSSSF
+2005-06-0165,Rabotnički,Nuhiji,89,,normal,RSSSF
+2005-06-0166,Cementarnica 55,Toleski,45,,penalti,RSSSF
+2005-06-0166,Cementarnica 55,Toleski,70,,normal,RSSSF
+2005-06-0166,Cementarnica 55,Tunevski,84,,normal,RSSSF
+2005-06-0166,Sileks,Todorovski,24,,normal,RSSSF
+2005-06-0166,Sileks,Leskarovski,81,,normal,RSSSF
+2005-06-0167,Pobeda (1941),Tancevski,62,,normal,RSSSF
+2005-06-0167,Vëllazërimi 77,Spasovski,63,,normal,RSSSF
+2005-06-0167,Vëllazërimi 77,Demiri,73,,normal,RSSSF
 2005-06-0168,Makedonija G.P.,Ivanovski,62,,normal,RSSSF
 2005-06-0169,Bregalnica Štip,Ademov,15,,normal,RSSSF
 2005-06-0169,Bregalnica Štip,Ademov,25,,normal,RSSSF
@@ -2940,21 +2940,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0173,Vardar,Naumov,45,,normal,RSSSF
 2005-06-0173,Shkëndija,Savevski,65,,normal,RSSSF
 2005-06-0173,Shkëndija,Emini,87,,normal,RSSSF
-2005-06-0175,Bashkimi (1947),Statovci,17,,normal,RSSSF
-2005-06-0175,Bashkimi (1947),Gasi,63,,normal,RSSSF
-2005-06-0175,Bregalnica Štip,Gjilas,40,,normal,RSSSF
-2005-06-0175,Bregalnica Štip,Lazarev,65,,normal,RSSSF
-2005-06-0175,Bregalnica Štip,Dimitrovski,70,,normal,RSSSF
-2005-06-0176,Belasica,Savic,16,,normal,RSSSF
-2005-06-0176,Belasica,Savic,42,,normal,RSSSF
-2005-06-0176,Belasica,Savic,63,,normal,RSSSF
-2005-06-0176,Belasica,Savic,88,,normal,RSSSF
-2005-06-0176,Sileks,Ristic,17,,normal,RSSSF
-2005-06-0176,Sileks,Ristic,26,,normal,RSSSF
-2005-06-0176,Sileks,Ristic,30,,normal,RSSSF
-2005-06-0176,Sileks,Ristic,66,,normal,RSSSF
-2005-06-0176,Sileks,Ristic,68,,normal,RSSSF
-2005-06-0176,Sileks,Goreski,39,,normal,RSSSF
+2005-06-0177,Bashkimi (1947),Statovci,17,,normal,RSSSF
+2005-06-0177,Bashkimi (1947),Gasi,63,,normal,RSSSF
+2005-06-0177,Bregalnica Štip,Gjilas,40,,normal,RSSSF
+2005-06-0177,Bregalnica Štip,Lazarev,65,,normal,RSSSF
+2005-06-0177,Bregalnica Štip,Dimitrovski,70,,normal,RSSSF
+2005-06-0178,Belasica,Savic,16,,normal,RSSSF
+2005-06-0178,Belasica,Savic,42,,normal,RSSSF
+2005-06-0178,Belasica,Savic,63,,normal,RSSSF
+2005-06-0178,Belasica,Savic,88,,normal,RSSSF
+2005-06-0178,Sileks,Ristic,17,,normal,RSSSF
+2005-06-0178,Sileks,Ristic,26,,normal,RSSSF
+2005-06-0178,Sileks,Ristic,30,,normal,RSSSF
+2005-06-0178,Sileks,Ristic,66,,normal,RSSSF
+2005-06-0178,Sileks,Ristic,68,,normal,RSSSF
+2005-06-0178,Sileks,Goreski,39,,normal,RSSSF
 2005-06-0179,Makedonija G.P.,Ivanovski,8,,penalti,RSSSF
 2005-06-0179,Makedonija G.P.,Ivanovski,13,,normal,RSSSF
 2005-06-0179,Makedonija G.P.,Ivanovski,19,,normal,RSSSF
@@ -3026,22 +3026,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0005,Vardar,Naumov,8,,normal,RSSSF
 2006-07-0005,Vardar,Banduliev,58,,normal,RSSSF
 2006-07-0005,Pobeda (1941),Gesoski,23,,normal,RSSSF
-2006-07-0007,Renova,Toleski,68,,penalti,RSSSF
-2006-07-0007,Shkëndija,Idrizi,58,,normal,RSSSF
-2006-07-0007,Shkëndija,Emurlahu,66,,normal,RSSSF
-2006-07-0008,Vardar,Naumov,18,,normal,RSSSF
-2006-07-0009,Bashkimi (1947),Jancevski,69,,normal,RSSSF
-2006-07-0010,Bregalnica Štip,Bajlozov,23,,normal,RSSSF
-2006-07-0010,Bregalnica Štip,Gocevski,85,,normal,RSSSF
-2006-07-0010,Makedonija G.P.,Despotovski,16,,normal,RSSSF
-2006-07-0010,Makedonija G.P.,Brnjarcevski,45,,normal,RSSSF
-2006-07-0010,Makedonija G.P.,Ivanovski,90,,normal,RSSSF
-2006-07-0011,Pobeda (1941),Gesovski,3,,normal,RSSSF
-2006-07-0011,Pobeda (1941),Meglenski,43,,normal,RSSSF
-2006-07-0011,Pobeda (1941),Tancevski,53,,normal,RSSSF
-2006-07-0011,Napredok,Stojanovski,60,,normal,RSSSF
-2006-07-0011,Napredok,Stojanovski,69,,normal,RSSSF
-2006-07-0012,Rabotnički,Mihajlovic,22,,normal,RSSSF
+2006-07-0007,Rabotnički,Mihajlovic,22,,normal,RSSSF
+2006-07-0008,Renova,Toleski,68,,penalti,RSSSF
+2006-07-0008,Shkëndija,Idrizi,58,,normal,RSSSF
+2006-07-0008,Shkëndija,Emurlahu,66,,normal,RSSSF
+2006-07-0009,Vardar,Naumov,18,,normal,RSSSF
+2006-07-0010,Bashkimi (1947),Jancevski,69,,normal,RSSSF
+2006-07-0011,Bregalnica Štip,Bajlozov,23,,normal,RSSSF
+2006-07-0011,Bregalnica Štip,Gocevski,85,,normal,RSSSF
+2006-07-0011,Makedonija G.P.,Despotovski,16,,normal,RSSSF
+2006-07-0011,Makedonija G.P.,Brnjarcevski,45,,normal,RSSSF
+2006-07-0011,Makedonija G.P.,Ivanovski,90,,normal,RSSSF
+2006-07-0012,Pobeda (1941),Gesovski,3,,normal,RSSSF
+2006-07-0012,Pobeda (1941),Meglenski,43,,normal,RSSSF
+2006-07-0012,Pobeda (1941),Tancevski,53,,normal,RSSSF
+2006-07-0012,Napredok,Stojanovski,60,,normal,RSSSF
+2006-07-0012,Napredok,Stojanovski,69,,normal,RSSSF
 2006-07-0013,Makedonija G.P.,Polozani,36,,normal,RSSSF
 2006-07-0013,Makedonija G.P.,Milosevic,76,,normal,RSSSF
 2006-07-0013,Makedonija G.P.,Stojanovski,85,,normal,RSSSF
@@ -3054,10 +3054,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0017,Sileks,Natkov,85,,normal,RSSSF
 2006-07-0018,Vardar,Naumov,69,,normal,RSSSF
 2006-07-0018,Bregalnica Štip,Mineev,40,,normal,RSSSF
-2006-07-0019,Bashkimi (1947),Jancevski,72,,normal,RSSSF
-2006-07-0019,Bashkimi (1947),Elmazovski,34,,normal,RSSSF
-2006-07-0019,Makedonija G.P.,Polozani,23,,normal,RSSSF
-2006-07-0019,Makedonija G.P.,Ismaili,43,,normal,RSSSF
+2006-07-0020,Bashkimi (1947),Jancevski,72,,normal,RSSSF
+2006-07-0020,Bashkimi (1947),Elmazovski,34,,normal,RSSSF
+2006-07-0020,Makedonija G.P.,Polozani,23,,normal,RSSSF
+2006-07-0020,Makedonija G.P.,Ismaili,43,,normal,RSSSF
 2006-07-0021,Pobeda (1941),Meglenski,44,,penalti,RSSSF
 2006-07-0022,Renova,Fatic,41,,normal,RSSSF
 2006-07-0023,Vardar,Vandeir,9,,normal,RSSSF
@@ -3103,22 +3103,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0034,Rabotnički,Nedzipi,41,,normal,RSSSF
 2006-07-0035,Sileks,Ristic,15,,normal,RSSSF
 2006-07-0036,Pelister,Talevski,65,,normal,RSSSF
-2006-07-0037,Shkëndija,Emurlahu,5,,normal,RSSSF
-2006-07-0037,Shkëndija,Emurlahu,32,,normal,RSSSF
-2006-07-0037,Shkëndija,Idrizi,77,,normal,RSSSF
-2006-07-0037,Bregalnica Štip,Krstevski,74,,normal,RSSSF
-2006-07-0038,Sileks,Dimov,11,,normal,RSSSF
-2006-07-0038,Sileks,Ristic,85,,normal,RSSSF
-2006-07-0038,Sileks,Ristic,90,,normal,RSSSF
-2006-07-0038,Napredok,Stojanovski,4,,normal,RSSSF
-2006-07-0038,Napredok,Stojanovski,57,,normal,RSSSF
-2006-07-0038,Napredok,Nastov,72,,normal,RSSSF
-2006-07-0039,Renova,F.Nuhiu,3,,normal,RSSSF
-2006-07-0039,Renova,Bekiri,24,,normal,RSSSF
-2006-07-0039,Renova,Bekiri,85,,normal,RSSSF
-2006-07-0040,Makedonija G.P.,Ivanovski,27,,normal,RSSSF
-2006-07-0040,Makedonija G.P.,Scepanovic,30,,normal,RSSSF
-2006-07-0040,Makedonija G.P.,Milosevic,59,,normal,RSSSF
+2006-07-0038,Shkëndija,Emurlahu,5,,normal,RSSSF
+2006-07-0038,Shkëndija,Emurlahu,32,,normal,RSSSF
+2006-07-0038,Shkëndija,Idrizi,77,,normal,RSSSF
+2006-07-0038,Bregalnica Štip,Krstevski,74,,normal,RSSSF
+2006-07-0039,Sileks,Dimov,11,,normal,RSSSF
+2006-07-0039,Sileks,Ristic,85,,normal,RSSSF
+2006-07-0039,Sileks,Ristic,90,,normal,RSSSF
+2006-07-0039,Napredok,Stojanovski,4,,normal,RSSSF
+2006-07-0039,Napredok,Stojanovski,57,,normal,RSSSF
+2006-07-0039,Napredok,Nastov,72,,normal,RSSSF
+2006-07-0040,Renova,F.Nuhiu,3,,normal,RSSSF
+2006-07-0040,Renova,Bekiri,24,,normal,RSSSF
+2006-07-0040,Renova,Bekiri,85,,normal,RSSSF
+2006-07-0041,Makedonija G.P.,Ivanovski,27,,normal,RSSSF
+2006-07-0041,Makedonija G.P.,Scepanovic,30,,normal,RSSSF
+2006-07-0041,Makedonija G.P.,Milosevic,59,,normal,RSSSF
 2006-07-0043,Pobeda (1941),Meglenski,15,,normal,RSSSF
 2006-07-0043,Pobeda (1941),Meglenski,90,,normal,RSSSF
 2006-07-0043,Pobeda (1941),Savic,80,,normal,RSSSF
@@ -3135,10 +3135,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0048,Rabotnički,Novakov,10,,contra,RSSSF
 2006-07-0048,Rabotnički,Stankovski,37,,normal,RSSSF
 2006-07-0048,Rabotnički,Stankovski,88,,normal,RSSSF
-2006-07-0049,Rabotnički,Stankovski,27,,normal,RSSSF
-2006-07-0049,Vardar,Masev,45,,normal,RSSSF
-2006-07-0050,Bashkimi (1947),Jancevski,47,,normal,RSSSF
-2006-07-0050,Bashkimi (1947),Jancevski,80,,normal,RSSSF
+2006-07-0050,Rabotnički,Stankovski,27,,normal,RSSSF
+2006-07-0050,Vardar,Masev,45,,normal,RSSSF
+2006-07-0051,Bashkimi (1947),Jancevski,47,,normal,RSSSF
+2006-07-0051,Bashkimi (1947),Jancevski,80,,normal,RSSSF
 2006-07-0052,Pelister,Mojsov,8,,normal,RSSSF
 2006-07-0052,Pelister,Momirovski,49,,normal,RSSSF
 2006-07-0052,Pelister,Talevski,80,,normal,RSSSF
@@ -3186,27 +3186,27 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0066,Renova,Toleski,22,,normal,RSSSF
 2006-07-0066,Renova,Toleski,49,,normal,RSSSF
 2006-07-0066,Renova,Toleski,75,,normal,RSSSF
-2006-07-0067,Rabotnički,Pejcic,7,,normal,RSSSF
-2006-07-0067,Rabotnički,Pejcic,72,,normal,RSSSF
-2006-07-0067,Rabotnički,Pejcic,92,,normal,RSSSF
-2006-07-0067,Rabotnički,Trajcov,37,,normal,RSSSF
-2006-07-0067,Rabotnički,Stupic,39,,contra,RSSSF
-2006-07-0067,Rabotnički,Aleksovski,90,,normal,RSSSF
-2006-07-0067,Sileks,Aksentiev,40,,normal,RSSSF
-2006-07-0067,Sileks,Todorovski,82,,normal,RSSSF
-2006-07-0069,Bashkimi (1947),Stojanovski,6,,normal,RSSSF
-2006-07-0069,Bashkimi (1947),Jancevski,24,,normal,RSSSF
-2006-07-0069,Bashkimi (1947),Jancevski,29,,normal,RSSSF
-2006-07-0069,Bashkimi (1947),Jancevski,60,,normal,RSSSF
-2006-07-0069,Bashkimi (1947),Jancevski,82,,normal,RSSSF
-2006-07-0069,Bashkimi (1947),Kerimi,78,,normal,RSSSF
-2006-07-0069,Shkëndija,Mustafi,62,,normal,RSSSF
-2006-07-0070,Bregalnica Štip,Georgiev,29,,normal,RSSSF
-2006-07-0070,Bregalnica Štip,Iliev,31,,normal,RSSSF
-2006-07-0070,Bregalnica Štip,Iliev,35,,normal,RSSSF
-2006-07-0070,Bregalnica Štip,Mandak,65,,normal,RSSSF
-2006-07-0070,Bregalnica Štip,Mandak,70,,normal,RSSSF
-2006-07-0070,Vëllazërimi 77,Krivokapic,45,,normal,RSSSF
+2006-07-0068,Rabotnički,Pejcic,7,,normal,RSSSF
+2006-07-0068,Rabotnički,Pejcic,72,,normal,RSSSF
+2006-07-0068,Rabotnički,Pejcic,92,,normal,RSSSF
+2006-07-0068,Rabotnički,Trajcov,37,,normal,RSSSF
+2006-07-0068,Rabotnički,Stupic,39,,contra,RSSSF
+2006-07-0068,Rabotnički,Aleksovski,90,,normal,RSSSF
+2006-07-0068,Sileks,Aksentiev,40,,normal,RSSSF
+2006-07-0068,Sileks,Todorovski,82,,normal,RSSSF
+2006-07-0070,Bashkimi (1947),Stojanovski,6,,normal,RSSSF
+2006-07-0070,Bashkimi (1947),Jancevski,24,,normal,RSSSF
+2006-07-0070,Bashkimi (1947),Jancevski,29,,normal,RSSSF
+2006-07-0070,Bashkimi (1947),Jancevski,60,,normal,RSSSF
+2006-07-0070,Bashkimi (1947),Jancevski,82,,normal,RSSSF
+2006-07-0070,Bashkimi (1947),Kerimi,78,,normal,RSSSF
+2006-07-0070,Shkëndija,Mustafi,62,,normal,RSSSF
+2006-07-0071,Bregalnica Štip,Georgiev,29,,normal,RSSSF
+2006-07-0071,Bregalnica Štip,Iliev,31,,normal,RSSSF
+2006-07-0071,Bregalnica Štip,Iliev,35,,normal,RSSSF
+2006-07-0071,Bregalnica Štip,Mandak,65,,normal,RSSSF
+2006-07-0071,Bregalnica Štip,Mandak,70,,normal,RSSSF
+2006-07-0071,Vëllazërimi 77,Krivokapic,45,,normal,RSSSF
 2006-07-0072,Pobeda (1941),Meglenski,8,,normal,RSSSF
 2006-07-0072,Pobeda (1941),Savic,43,,normal,RSSSF
 2006-07-0072,Pobeda (1941),Dameski,61,,normal,RSSSF
@@ -3306,18 +3306,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0102,Shkëndija,Emurlahu,81,,normal,RSSSF
 2006-07-0102,Shkëndija,Mustafi,87,,normal,RSSSF
 2006-07-0102,Napredok,Levkov,37,,normal,RSSSF
-2006-07-0103,Shkëndija,Velija,3,,normal,RSSSF
-2006-07-0103,Shkëndija,Arifi,72,,normal,RSSSF
-2006-07-0103,Shkëndija,Mustafi,83,,normal,RSSSF
-2006-07-0105,Pobeda (1941),Meglenski,45,3,penalti,RSSSF
-2006-07-0105,Rabotnički,Pejcic,29,,normal,RSSSF
-2006-07-0106,Renova,Redzep,40,,normal,RSSSF
-2006-07-0106,Renova,Saveski,46,,normal,RSSSF
-2006-07-0106,Bashkimi (1947),Stojanovski,41,,normal,RSSSF
-2006-07-0106,Bashkimi (1947),Jancevski,47,,normal,RSSSF
-2006-07-0107,Vardar,Ristevski,16,,normal,RSSSF
-2006-07-0107,Vardar,Naumov,23,,normal,RSSSF
-2006-07-0107,Pelister,Blazeski,10,,normal,RSSSF
+2006-07-0105,Shkëndija,Velija,3,,normal,RSSSF
+2006-07-0105,Shkëndija,Arifi,72,,normal,RSSSF
+2006-07-0105,Shkëndija,Mustafi,83,,normal,RSSSF
+2006-07-0106,Pobeda (1941),Meglenski,45,3,penalti,RSSSF
+2006-07-0106,Rabotnički,Pejcic,29,,normal,RSSSF
+2006-07-0107,Renova,Redzep,40,,normal,RSSSF
+2006-07-0107,Renova,Saveski,46,,normal,RSSSF
+2006-07-0107,Bashkimi (1947),Stojanovski,41,,normal,RSSSF
+2006-07-0107,Bashkimi (1947),Jancevski,47,,normal,RSSSF
+2006-07-0108,Vardar,Ristevski,16,,normal,RSSSF
+2006-07-0108,Vardar,Naumov,23,,normal,RSSSF
+2006-07-0108,Pelister,Blazeski,10,,normal,RSSSF
 2006-07-0110,Bashkimi (1947),Alimi,45,,normal,RSSSF
 2006-07-0110,Bashkimi (1947),Limani,81,,normal,RSSSF
 2006-07-0110,Pobeda (1941),Savic,9,,normal,RSSSF
@@ -3436,40 +3436,40 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0154,Shkëndija,A.Toleski,,,normal,RSSSF
 2006-07-0154,Bashkimi (1947),Alimi,,,normal,RSSSF
 2006-07-0155,Rabotnički,Ilijoski,85,,normal,RSSSF
-2006-07-0157,Pobeda (1941),Stojkovic,8,,normal,RSSSF
-2006-07-0157,Pobeda (1941),Gesoski,44,,normal,RSSSF
-2006-07-0157,Pobeda (1941),Savic,51,,normal,RSSSF
-2006-07-0157,Pelister,Glavevski,43,,normal,RSSSF
-2006-07-0158,Renova,Beciri,23,,normal,RSSSF
-2006-07-0159,Bashkimi (1947),Stojkovic,69,,normal,RSSSF
-2006-07-0159,Sileks,Stupic,45,,normal,RSSSF
-2006-07-0159,Sileks,Natkov,54,,normal,RSSSF
-2006-07-0159,Sileks,Todorovski,59,,normal,RSSSF
-2006-07-0159,Sileks,Tancevski,87,,normal,RSSSF
-2006-07-0160,Makedonija G.P.,Krivokapic,40,,normal,RSSSF
-2006-07-0160,Makedonija G.P.,Ismaili,60,,normal,RSSSF
-2006-07-0160,Makedonija G.P.,Jovanovski,79,,normal,RSSSF
-2006-07-0160,Makedonija G.P.,Milosavljevic,82,,normal,RSSSF
-2006-07-0161,Napredok,Trpenovski,77,,normal,RSSSF
-2006-07-0161,Napredok,Askov,83,,normal,RSSSF
-2006-07-0161,Shkëndija,D.Dimitrovski,47,,normal,RSSSF
+2006-07-0158,Pobeda (1941),Stojkovic,8,,normal,RSSSF
+2006-07-0158,Pobeda (1941),Gesoski,44,,normal,RSSSF
+2006-07-0158,Pobeda (1941),Savic,51,,normal,RSSSF
+2006-07-0158,Pelister,Glavevski,43,,normal,RSSSF
+2006-07-0159,Renova,Beciri,23,,normal,RSSSF
+2006-07-0160,Bashkimi (1947),Stojkovic,69,,normal,RSSSF
+2006-07-0160,Sileks,Stupic,45,,normal,RSSSF
+2006-07-0160,Sileks,Natkov,54,,normal,RSSSF
+2006-07-0160,Sileks,Todorovski,59,,normal,RSSSF
+2006-07-0160,Sileks,Tancevski,87,,normal,RSSSF
+2006-07-0161,Makedonija G.P.,Krivokapic,40,,normal,RSSSF
+2006-07-0161,Makedonija G.P.,Ismaili,60,,normal,RSSSF
+2006-07-0161,Makedonija G.P.,Jovanovski,79,,normal,RSSSF
+2006-07-0161,Makedonija G.P.,Milosavljevic,82,,normal,RSSSF
+2006-07-0162,Napredok,Trpenovski,77,,normal,RSSSF
+2006-07-0162,Napredok,Askov,83,,normal,RSSSF
+2006-07-0162,Shkëndija,D.Dimitrovski,47,,normal,RSSSF
 2006-07-0163,Pobeda (1941),Itua,1,,normal,RSSSF
 2006-07-0163,Pobeda (1941),Gesoski,6,,normal,RSSSF
 2006-07-0163,Pobeda (1941),Nacev,22,,normal,RSSSF
 2006-07-0163,Pobeda (1941),Obradovic,83,,normal,RSSSF
-2006-07-0166,Renova,Jancevski,74,,normal,RSSSF
-2006-07-0166,Renova,Gjurcevski,90,,normal,RSSSF
-2006-07-0167,Sileks,Pavlovic,25,,normal,RSSSF
-2006-07-0167,Sileks,Pavlovic,74,,normal,RSSSF
-2006-07-0167,Sileks,Stupic,46,,normal,RSSSF
-2006-07-0167,Sileks,Stupic,55,,normal,RSSSF
-2006-07-0167,Sileks,Stupic,85,,penalti,RSSSF
-2006-07-0167,Sileks,Natkov,70,,normal,RSSSF
+2006-07-0167,Renova,Jancevski,74,,normal,RSSSF
+2006-07-0167,Renova,Gjurcevski,90,,normal,RSSSF
+2006-07-0168,Sileks,Pavlovic,25,,normal,RSSSF
+2006-07-0168,Sileks,Pavlovic,74,,normal,RSSSF
+2006-07-0168,Sileks,Stupic,46,,normal,RSSSF
+2006-07-0168,Sileks,Stupic,55,,normal,RSSSF
+2006-07-0168,Sileks,Stupic,85,,penalti,RSSSF
+2006-07-0168,Sileks,Natkov,70,,normal,RSSSF
 2006-07-0169,Rabotnički,Velkovski,90,,normal,RSSSF
 2006-07-0169,Renova,Jancevski,56,,normal,RSSSF
-2006-07-0170,Bashkimi (1947),Alimi,18,,normal,RSSSF
-2006-07-0170,Bashkimi (1947),Alimi,45,,normal,RSSSF
-2006-07-0170,Bregalnica Štip,Varadinovski,84,,normal,RSSSF
+2006-07-0172,Bashkimi (1947),Alimi,18,,normal,RSSSF
+2006-07-0172,Bashkimi (1947),Alimi,45,,normal,RSSSF
+2006-07-0172,Bregalnica Štip,Varadinovski,84,,normal,RSSSF
 2006-07-0173,Shkëndija,Idrizi,24,,normal,RSSSF
 2006-07-0173,Shkëndija,Idrizi,47,,normal,RSSSF
 2006-07-0173,Shkëndija,Ferati,58,,normal,RSSSF

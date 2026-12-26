@@ -339,6 +339,75 @@ def pagina_rsssf(t: str) -> tuple[str, str] | None:
     return None
 
 
+# ------------------------------------------------------------------ D-228 (intervalo de datas na página da RSSSF)
+# nomes curtos das rodadas da RSSSF (1997/98 a 1999/00) que o cadastro não lê; "Ethnikos" (1998/99) é o Ethnikos Achna,
+# o único Ethnikos da liga nessa temporada (o Assia estava na 2ª divisão)
+RSSSF_CURTOS = {"AEK": "AEK Larnaca", "Anagennisi": "Anagennisi Deryneia", "Ethnikos Ach": "Ethnikos Achna",
+                "Ethnikos As": "Ethnikos Assia", "Ethnikos Ass": "Ethnikos Assia", "Ethnikos": "Ethnikos Achna",
+                "ENP": "Enosis Paralimni"}
+N_D228: Counter = Counter()
+
+
+def nome_rsssf(n: str) -> str | None:
+    n = n.strip()
+    return RSSSF_CURTOS.get(n) or clubes.esd(n)
+
+
+def datas_d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """D-228 (decisão do Guilherme, 25/12/2026): o jogo que a página da temporada na RSSSF põe sob um intervalo de datas
+    ("Round 1 [Sep 20,21]"; 1997/98 a 1999/00) fica sem data, com "data entre 20 e 21/09 (a página dá só o intervalo)" na
+    observação. Só os jogos sem data no pacote (os da matriz da Wikipédia), casados pelo par e pelo placar; o jogo que a
+    página data à parte ("Alki 0-6 APOEL [Mar 3]") não está sob o intervalo. A linha "APOEL awd Anorthosis [awd 0-2; ...]"
+    é lida à parte."""
+    pg = pagina_rsssf(t)
+    if not pg or "Results by round" not in pg[0]:
+        return
+    txt = pg[0][pg[0].index("Results by round"):]
+    txt = txt.split("Teams home grounds")[0]
+    lidos = rsssf.jogos(txt, ano_inicio(t), dois_dias=True)
+    for x in lidos:   # "APOEL         awd Anorthosis      [awd 0-2; abd at 0-0 in 46' ...]" (o leitor lê errado)
+        m = re.match(r"^(.*?)\s+awd\s+(.*?)\s*\[awd\s+(\d+)-(\d+)", x["m"] + " " + x["resto"])
+        if m:
+            x.update(m=m.group(1), v=m.group(2), gm=int(m.group(3)), gv=int(m.group(4)), resto="")
+    liga = {c for j in jogos for c in (j["m"], j["v"])}
+    usados = set()
+    for x in lidos:
+        iv = x.get("intervalo")
+        if not iv:
+            continue
+        if re.search(r"\[[A-Za-z]+\.?\s+\d{1,2}\]", x.get("resto") or ""):
+            N_D228["com o dia na própria linha"] += 1
+            continue
+        m, v = nome_rsssf(x["m"]), nome_rsssf(x["v"])
+        if m not in liga or v not in liga:
+            N_D228["sem nome no cadastro"] += 1
+            ocorr.append(f"D-228: nome da RSSSF que o cadastro não lê: {x['m']} {x['gm']}-{x['gv']} {x['v']}")
+            continue
+        cand = [j for j in jogos if (j["m"], j["v"]) == (m, v) and (j["gm"], j["gv"]) == (x["gm"], x["gv"])
+                and id(j) not in usados and not j["data"]]
+        mando = None
+        if not cand:   # o mesmo jogo com o mando trocado (1999/00, AEL x Apollon: as rodadas da RSSSF contra a matriz dela)
+            cand = [j for j in jogos if (j["m"], j["v"]) == (v, m) and (j["gm"], j["gv"]) == (x["gv"], x["gm"])
+                    and id(j) not in usados and not j["data"]]
+            mando = (f"nas rodadas da RSSSF o mando é o inverso ({x['m']} {x['gm']}-{x['gv']} {x['v']}); fica o da matriz da "
+                     f"Wikipédia, igual à matriz da própria RSSSF")
+        if not cand:
+            N_D228["sem par no pacote"] += 1
+            ocorr.append(f"D-228: jogo sob intervalo na RSSSF sem par no pacote: {x['m']} {x['gm']}-{x['gv']} {x['v']}")
+            continue
+        j = cand[0]
+        usados.add(id(j))
+        j["obs"] = "; ".join(y for y in (j.get("obs"), rsssf.texto_intervalo(iv), mando) if y)
+        N_D228["com a nota"] += 1
+        if mando:
+            N_D228["mando inverso"] += 1
+            ocorr.append(f"D-228: {j['m']} {j['gm']}-{j['gv']} {j['v']}: {mando}")
+    n = len(usados)
+    if n:
+        ocorr.append(f"D-228: {n} jogos sob intervalo de datas na página da RSSSF (\"Round 1 [Sep 20,21]\"): ficam sem data, "
+                     f"com \"data entre ... (a página dá só o intervalo)\" na observação")
+
+
 # ------------------------------------------------------------------ tabela
 def calcular(jogos: list[dict], pts) -> dict[str, list[int]]:
     """J V E D GP GC Pts Extra (o ponto a mais do vencedor nos pênaltis de 1987)."""
@@ -1025,6 +1094,8 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        if not era_ogol:   # D-228: nota de intervalo de datas nos jogos da matriz que a RSSSF põe sob um intervalo
+            datas_d228(t, jogos, ocorr[t])
         # ---- partidas, gols e cartões
         if era_ogol:
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
@@ -1191,6 +1262,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem autores dos gols e cartões (sem ESPN e sem "
         "football-data para Chipre).", "",
         texto_hora(), "",
+        f"**Datas (D-228):** de 1997/98 a 1999/00 os jogos vêm da matriz da Wikipédia, sem data; a página da temporada na "
+        f"RSSSF dá só o intervalo de cada rodada (\"Round 1 [Sep 20,21]\"). {N_D228['com a nota']} jogos levam \"data entre "
+        f"... (a página dá só o intervalo)\" na observação ({N_D228['mando inverso']} com o mando inverso nas rodadas da "
+        f"RSSSF, com aviso); {N_D228['com o dia na própria linha']} a página data à parte e {N_D228['sem par no pacote']} não "
+        f"casam. Os jogos das rodadas sem data na página ficam sem nota.", "",
         "**Fontes:**",
         "- Wikipédia (en): tabelas e matriz de resultados (base dos jogos até 1995/96, conferência depois);",
         "- ogol (zerozero): base dos jogos desde 1996/97, com data, hora e rodada; calendários em `data/cache/ogol-cyp-1/`;",

@@ -13,10 +13,10 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2001,180,180,1,1,487,0,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
 2002,144,144,2,0,385,0,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
 2003,112,112,2,0,297,0,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
-2004,112,112,2,0,289,0,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
+2004,112,112,2,0,289,287,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
 2005,180,180,2,0,506,0,campeão Ekranas; lista da RSSSF: Ekranas Panevėžys
-2006,180,180,2,0,491,0,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
-2007,180,180,2,0,558,0,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
+2006,180,180,2,0,491,491,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
+2007,180,180,2,0,558,169,campeão FBK Kaunas; lista da RSSSF: FBK Kaunas
 2008,112,112,2,0,266,0,campeão Ekranas; lista da RSSSF: Ekranas Panevėžys
 2009,112,112,2,0,302,0,campeão Ekranas; lista da RSSSF: Ekranas Panevėžys
 2010,151,135,2,0,370,0,campeão Ekranas; lista da RSSSF: Ekranas Panevėžys
@@ -31,11 +31,11 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2019,127,,4,0,405,0,campeão Sūduva; lista da RSSSF: Sūduva Marijampolė
 2020,60,60,2,0,156,0,campeão Žalgiris; lista da RSSSF: Žalgiris Vilnius
 2021,180,180,2,0,493,0,campeão Žalgiris; lista da RSSSF: Žalgiris Vilnius
-2022,180,180,2,0,471,0,campeão Žalgiris; lista da RSSSF: Žalgiris Vilnius
+2022,180,180,2,0,471,471,campeão Žalgiris; lista da RSSSF: Žalgiris Vilnius
 2023,180,180,2,0,431,0,campeão Panevėžys; lista da RSSSF: FK Panevėžys
 2024,180,180,2,0,423,0,campeão Žalgiris; lista da RSSSF: Žalgiris Vilnius
 2025,180,180,2,0,479,0,campeão Kauno Žalgiris; lista da RSSSF: Kauno Žalgiris
-2026,161,144,2,0,381,0,campeão Kauno Žalgiris; lista da RSSSF: Kauno Žalgiris
+2026,161,144,2,0,381,381,campeão Kauno Žalgiris; lista da RSSSF: Kauno Žalgiris
 1922,0,,1,0,0,0,campeão LFLS Kaunas; lista da RSSSF: LFLS Kaunas; só as tabelas finais e os placares das finais
 1923,0,,1,0,0,0,campeão LFLS Kaunas; lista da RSSSF: LFLS Kaunas; só as tabelas finais e os placares das finais
 1924,1,,2,0,3,0,campeão Kovas Kaunas; lista da RSSSF: Kovas Kaunas; só as tabelas finais e os placares das finais

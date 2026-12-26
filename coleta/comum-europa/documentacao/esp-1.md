@@ -22,7 +22,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - RSSSF (José Vicente Tejedor Carnicero e outros): tabela final de todas as temporadas e matriz de resultados até 1999/2000 (conferência jogo a jogo); artilheiros até 1999/2000;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições), lista de campeões, artilheiros pela contagem oficial da liga (súmulas da LFP; "List of La Liga top scorers") e Troféu Pichichi (do jornal Marca, que a liga não reconhece; anotado quando difere).
 
-**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Madri; Canárias nos jogos em casa do Las Palmas e do Tenerife). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96.
+**Regras da importação:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Madri; Canárias nos jogos em casa do Las Palmas e do Tenerife): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96.
 
 **Desempate:** a regra espanhola em todas as temporadas (revisão QE-001): pontos, confronto direto (pontos e saldo entre os empatados, de novo entre os que seguem empatados), saldo de gols e gols pró. Ela reproduz a ordem oficial em 95 de 95 temporadas. Na classificação rodada a rodada, o confronto só vale depois de jogados todos os jogos entre os empatados.
 
@@ -188,6 +188,11 @@ Registradas em `coleta/esp-1/importar.py`; cada uma também aparece no relatóri
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
 - Autores dos gols e cartões antes de 2001/02: a RSSSF tem de 2000/01 em diante; antes, jogo a jogo (ficha do ogol).
+- Hora local (Madri, ou Canárias nos jogos em casa do Las Palmas e do Tenerife): de 2001/02 em diante, a da ESPN e a do football-data, na ordem da PE-57. A hora do ogol entra nos 12 jogos em que a ESPN dá a hora falsa e em 3 jogos sem as duas, em 2004/05 e 2007/08 (PE-55: o ogol bate com a ESPN e o football-data em 95,9% e 97,6%). Antes de 2001/02 não há hora, porque o ogol quase só tem a hora desconhecida.
+
+**Com o agente de revisão:** decisões da coleta que ele confere.
+
+- Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos estão nos playoffs da Segunda B e na Copa del Rey (span01, span02) e no torneio de qualificação de 1929, que não está no pacote.
 
 ## 10. Arquivos
 

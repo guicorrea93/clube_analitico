@@ -234,6 +234,57 @@ def mata_mata(a: int, camp: dict, tab, nomes, ocorr) -> tuple:
     return (T, "Wikipédia (en)", len(ordem), len(jogos), gols, 0, 0, clubes.exibicao(campeao), "")
 
 
+def ogol_nomes(a: int, jogos: list[dict], nomes, ocorr) -> None:
+    """CL4-036: os nomes do ogol (calendários de data/coleta/gdr-1/ogol/, baixados por `baixar.py ogol`) vão para os
+    nomes_fonte do clubes.csv, de onde o baixar_escudos.py do agente 1 tira os escudos. O ogol só tem os jogos de 1984/85 a
+    1990/91, sem data ("0000-00-00"). O código do clube no ogol é casado pelos jogos de mesma rodada e mesmo placar que só
+    têm um par possível na RSSSF (voto por código, como o Mapa do ger-1); depois cada jogo do ogol é conferido com o da RSSSF
+    pelo par: diferença de rodada ou de placar vira ocorrência e nada do pacote muda."""
+    import json
+    arq = DADOS / "ogol" / f"gdr1_{a}.json"
+    og = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
+    if not og:
+        return
+    por_rp = defaultdict(list)
+    for j in jogos:
+        por_rp[(j["rodada"], j["gm"], j["gv"])].append(j)
+    votos = defaultdict(Counter)
+    for o in og:
+        cand = por_rp.get((o["rodada"], o["gols_mandante"], o["gols_visitante"]), [])
+        if len(cand) == 1:
+            votos[o["mandante_id"]][cand[0]["m"]] += 1
+            votos[o["visitante_id"]][cand[0]["v"]] += 1
+    mapa = {cod: c.most_common(1)[0][0] for cod, c in votos.items()}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{temporada(a)}: dois códigos do ogol no mesmo clube: {mapa}")
+    sem = sorted({o[k] for o in og for k in ("mandante", "visitante") if o[k + "_id"] not in mapa})
+    if sem:
+        ocorr[a].append(f"ogol: nomes sem clube casado: {', '.join(sem)}")
+    pares = defaultdict(list)
+    for j in jogos:
+        pares[(j["m"], j["v"])].append(j)
+    iguais, dif = 0, []
+    for o in og:
+        m, v = mapa.get(o["mandante_id"]), mapa.get(o["visitante_id"])
+        if m is None or v is None:
+            continue
+        nomes[m][f"ogol:{o['mandante']}"].add(a)
+        nomes[v][f"ogol:{o['visitante']}"].add(a)
+        js = pares.get((m, v), [])
+        if any((j["rodada"], j["gm"], j["gv"]) == (o["rodada"], o["gols_mandante"], o["gols_visitante"]) for j in js):
+            iguais += 1
+        else:
+            rs_ = "; ".join(f"rodada {j['rodada']}, {j['gm']}-{j['gv']}" for j in js) or "não há o jogo"
+            dif.append(f"{clubes.exibicao(m)} x {clubes.exibicao(v)}: ogol rodada {o['rodada']}, "
+                       f"{o['gols_mandante']}-{o['gols_visitante']}; RSSSF {rs_}")
+    ocorr[a].append(f"ogol (nomes para os escudos, CL4-036): {iguais} de {len(og)} jogos com a mesma rodada e o mesmo placar da "
+                    f"RSSSF; o ogol não traz as datas")
+    for d in dif[:10]:
+        ocorr[a].append(f"jogo diferente no ogol — {d}")
+    if len(dif) > 10:
+        ocorr[a].append(f"... e mais {len(dif) - 10} jogos diferentes no ogol")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     camp = campeoes()
@@ -325,6 +376,7 @@ def main() -> None:
             ocorr[a].append(f"placar diferente na matriz da Wikipédia — {d}")
         if len(dif) > 10:
             ocorr[a].append(f"... e mais {len(dif) - 10} pares com placar diferente na matriz da Wikipédia")
+        ogol_nomes(a, jogos, nomes, ocorr)
         # ---- ordem oficial e critério
         base = tb_rs if tb_rs and len(tb_rs) == n else (linhas_w if tb_w else None)
         if base:
@@ -493,7 +545,10 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "**Fontes:**",
         "- RSSSF (Andreas Werner e outros): página de cada temporada, com rodada, data e placar de cada jogo e a tabela final; "
         "lista de campeões e de artilheiros;",
-        "- Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949.", "",
+        "- Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949;",
+        "- ogol (\"Liga da Rep. Democrática Alemã\"): jogos só de 1984/85 a 1990/91, com rodada e placar e sem data; servem só "
+        "para os nomes dos clubes no ogol (`nomes_fonte` do `clubes.csv`, de onde saem os escudos; CL4-036) e conferem os "
+        "jogos da RSSSF. Antes de 1984/85 o ogol só traz o campeão de cada edição.", "",
         "**Regras:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), "
         "marcado `awd`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da "
         "tabela da RSSSF (sem ela, a da Wikipédia).", "",

@@ -48,6 +48,8 @@ LOCAL = fuso.fuso(SLUG)   # fuso dos jogos (coleta/comum-europa/fuso.py; PE-T1)
 MEIA_NOITE_EUROPA = (ZoneInfo("Europe/Paris"), ZoneInfo("Europe/Lisbon"), LOCAL,   # (hora_ogol)
                      ZoneInfo(fuso.FUSO_FONTE["ogol"]))
 MEIA_NOITE_OGOL: dict[str, list[str]] = defaultdict(list)   # jogos com a hora que o ogol põe quando não a tem
+rs_iv: dict[str, list[tuple]] = defaultdict(list)   # D-228: jogos das rodadas de vários dias na RSSSF
+N_D228: dict[str, tuple] = {}   # D-228: temporada -> (jogos sob intervalo na RSSSF, casados com o ogol, fora do intervalo)
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 PENALTIS: set = set()
 PROXIMA = "2027"   # a temporada depois da última do escopo (o ogol ainda não tem: os rebaixados de 2026 pela marca)
@@ -571,6 +573,14 @@ def awd_rsssf(t: str) -> list[tuple[set, set, str]]:
 RODADAS_RS: dict[str, list[dict]] = {}
 
 
+def data_entre(iv: tuple[str, str]) -> str:
+    """D-228: "data entre 6 e 7/07"; se atravessa o mês, "data entre 30/06 e 01/07"."""
+    d1, d2 = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if d1.month == d2.month:
+        return f"data entre {d1.day} e {d2.day}/{d2.month:02d}"
+    return f"data entre {d1:%d/%m} e {d2:%d/%m}"
+
+
 def rodadas_rsssf(t: str) -> list[dict]:
     """Os jogos da liga, rodada a rodada, na página da temporada da RSSSF (rsssf_isl.jogos): só a liga (e, desde 2022, os
     grupos finais, rodadas 23 a 27); os desempates depois da tabela ficam em desempates_rsssf."""
@@ -582,7 +592,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
                 continue
             res.append({"secao": "", "rodada": j["rodada"], "data": j["data"], "a": j["m"], "b": j["v"], "gm": j["gm"],
                         "gv": j["gv"], "nota": j["nota"], "awd": j["awd"], "gols_txt": j["gols_txt"],
-                        "autores": j.get("autores")})
+                        "autores": j.get("autores"), "intervalo": j.get("intervalo")})
         RODADAS_RS[t] = res
     return RODADAS_RS[t]
 
@@ -1971,6 +1981,8 @@ def main() -> None:
             rs_jogos = []
             for r in rodadas_rsssf(t):
                 a_, b_ = nome_rs_curto(r["a"], cs_rs, t), nome_rs_curto(r["b"], cs_rs, t)
+                if r.get("intervalo") and a_ and b_:   # (D-228: o jogo de uma rodada de vários dias)
+                    rs_iv[t].append((set(a_), set(b_), r["gm"], r["gv"], r["intervalo"], r["rodada"]))
                 if len(a_) == 1 and len(b_) == 1:
                     rs_jogos.append({"cm": a_.pop(), "cv": b_.pop(), "gm": r["gm"], "gv": r["gv"], "m": r["a"], "v": r["b"],
                                      "r": r})
@@ -1978,6 +1990,7 @@ def main() -> None:
                 pares = Counter((j["m"], j["v"], j["gm"], j["gv"]) for j in jogos)
                 iguais = sum(1 for x in rs_jogos if pares[(x["cm"], x["cv"], x["gm"], x["gv"])])
                 if iguais < 0.9 * len(rs_jogos):
+                    rs_iv[t] = []
                     ocorr[t].append(f"jogos da página da RSSSF fora da conferência: só {iguais} de {len(rs_jogos)} batem com o "
                                     f"ogol (a página mistura outras competições ou a leitura falhou)")
                     rs_jogos = []
@@ -2663,6 +2676,37 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        # ---- D-228: jogo do ogol numa rodada de vários dias da RSSSF ("Round 9 [Jul 6,7]", sem o dia de cada jogo): fica o
+        # dia do ogol; se ele cair fora do intervalo, a observação diz. O jogo do ogol é o do mesmo par e placar: o da mesma
+        # rodada, ou, sem ele, o de data mais perto do intervalo (até 21 dias); um jogo do ogol para cada jogo da RSSSF
+        if rs_iv.get(t):
+            n_iv = fora_iv = 0
+            usados_iv = set()
+            for a_, b_, gm_, gv_, iv, rod_ in rs_iv[t]:
+                cand = [j for j in jogos if j["data"] and j["fonte"] == "ogol" and id(j) not in usados_iv
+                        and j["m"] in a_ and j["v"] in b_ and (j["gm"], j["gv"]) == (gm_, gv_)]
+                mesma = [j for j in cand if j["rodada"] == rod_]
+
+                def longe(j):
+                    d_ = date.fromisoformat(j["data"])
+                    return max(0, (date.fromisoformat(iv[0]) - d_).days, (d_ - date.fromisoformat(iv[1])).days)
+                if len(mesma) == 1:
+                    j = mesma[0]
+                else:
+                    perto = sorted((longe(j), k) for k, j in enumerate(cand) if longe(j) <= 21)
+                    if not perto or len(perto) > 1 and perto[0][0] == perto[1][0]:
+                        continue
+                    j = cand[perto[0][1]]
+                usados_iv.add(id(j))
+                n_iv += 1
+                if not iv[0] <= j["data"] <= iv[1]:
+                    fora_iv += 1
+                    j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF ({data_entre(iv)}); "
+                                                               f"fica a do ogol") if x)
+            N_D228[t] = (len(rs_iv[t]), n_iv, fora_iv)
+            ocorr[t].append(f"{n_iv} jogos de rodadas de vários dias na RSSSF (\"Round 9 [Jul 6,7]\", sem o dia de cada jogo; "
+                            f"D-228): fica o dia do ogol" + (f"; {fora_iv} caem fora do intervalo (aviso na observação)" if fora_iv
+                                                             else ", todos dentro do intervalo"))
         # ---- partidas, gols e cartões
         if t == "1929":   # (a eliminatória na ordem das fontes)
             pass

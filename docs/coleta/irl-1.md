@@ -4,19 +4,20 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 **Edições:** 106, de 1921/22 a 2026: a liga da República da Irlanda inteira, os 106 títulos da lista da RSSSF (ierchamp.html). A League of Ireland em divisão única (1921/22 a 1984/85), a Premier Division de inverno (1985/86 a 2001/02), a temporada curta de transição 2002/03 (julho de 2002 a janeiro de 2003, edição própria) e a Premier Division de ano civil (2003 a 2026). O Derry City (da Irlanda do Norte, na liga desde 1985/86) tem o país NIR. Ficam de fora a Irish League de antes de 1921 (de toda a ilha; é a da Irlanda do Norte), as barragens com a First Division e 2027.
 
-**Total:** 16099 jogos (5709 com data, 5895 com rodada, 4270 com hora), 48367 gols, 50 clubes; 3161 gols com autor (ESPN, nos jogos de 2009 a 2016 e em parte dos de 2021, os que ela traz com os lances; e os das fichas da Wikipédia em dois jogos extras pelo título); 0 cartões (a ESPN não traz os cartões desta liga). 80 das 106 temporadas fecham inteiras com as tabelas publicadas.
+**Total:** 16189 jogos (5709 com data, 5895 com rodada, 4270 com hora), 48701 gols, 50 clubes; 3161 gols com autor (ESPN, nos jogos de 2009 a 2016 e em parte dos de 2021, os que ela traz com os lances; e os das fichas da Wikipédia em dois jogos extras pelo título); 0 cartões (a ESPN não traz os cartões desta liga). 85 das 106 temporadas fecham inteiras com as tabelas publicadas.
 
 **Fontes:**
 - ogol (zerozero: "liga-rep-irlanda-116"): base dos jogos desde 1996/97, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); as edições pelo id, porque o ogol dá o rótulo do ano do fim ("1997" = 1996/97) e repete "2003" (2002/03 e 2003); calendários em `data/cache/ogol-irl-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1921/22 a 1995/96, sem datas; depois, conferência jogo a jogo, com a trava do isr-1) e as tabelas (ordem oficial, punições, notas); os jogos extras pelo título (1961/62, 1970/71 e o triangular de 1992/93) pelo texto e pelas fichas dos artigos;
+- Wikipédia (de): a matriz de resultados ("Kreuztabelle") de 1950/51, a temporada em que a matriz do artigo em inglês é cópia da de 1949/50 (MATRIZ_DE, PE-23); foot.dk (Irstilling.asp?SeasonID=30): a tabela final de 1950/51, a 3ª conferência dela (o site não tem os jogos da Irlanda);
 - RSSSF: as tabelas finais de 1921/22 a 2006 (tablesi/ierhist.html) e as páginas das temporadas que existem (ier49, ier67, ier94 a ier09, ier2010 a ier2025; a de 2026 ainda não existe): conferência das tabelas e, nas rodadas, voto na conferência do ogol e a rodada dos jogos de 1995/96; os jogos anulados do Dublin City em 2006 (n/p); a lista de campeões (ierchamp.html) e a de artilheiros (iertops.html);
 - football-data (/new/IRL.csv, 2012 a 2026): voto nos placares e a hora (a de Londres, convertida para a hora local); os jogos anulados do Monaghan United em 2012 (n/p); ESPN (irl.1, consulta de um dia, de 2009 a 2025; nada em 2008 e 2026): autores dos gols (só de 2009 a 2016 e em parte de 2021), hora, estádio e público.
 
-**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números, e só com o mesmo número de jogos) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira. Matriz que não fecha com as duas tabelas (que concordam entre si): a classificação fica com os números publicados (observação na linha). Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo; até 1983/84 a liga não tinha rebaixamento (os clubes eram eleitos), e ninguém fica como rebaixado. Pontos: 2 por vitória, menos 1981/82 (pontos por mando: vitória em casa 3, fora 4; empate em casa 1, fora 2; o ponto a mais de fora em `ajuste_pontos`), 1982/83 (3 por vitória) e desde 1993/94 (3 por vitória).
+**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números, e só com o mesmo número de jogos) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira. Matriz que não fecha com as duas tabelas (que concordam entre si): a classificação fica com os números publicados (observação na linha). Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo; até 1983/84 a liga não tinha rebaixamento (os clubes eram eleitos), e ninguém fica como rebaixado. Pontos: 2 por vitória, menos 1981/82 (pontos por mando: vitória em casa 3, fora 4; empate em casa 1, fora 2; o ponto a mais de fora em `ajuste_pontos`), 1982/83 (3 por vitória) e desde 1993/94 (3 por vitória). Hora (ordem única das fontes, decisão do Guilherme de 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data, depois a do ogol.
 
 **Formatos:** pontos corridos em turno e returno até 1986/87 (8 a 16 clubes); três turnos de 1987/88 a 1991/92 e de 1994/95 a 2002/03; 1992/93 e 1993/94, 22 jogos de todos contra todos e depois os 6 primeiros e os 6 últimos em dois grupos, com os pontos levados (32 jogos, uma tabela só); quatro turnos em 2003, 2004 e desde 2009 (2020: só 18 rodadas, pela pandemia); três turnos de 2005 a 2008 e de 2012 a 2017. Jogo extra pelo título em 1961/62 e 1970/71; triangular em 1992/93 (Cork City campeão); 1940/41 sem o jogo extra (o Waterford recusou, o título foi dado ao Cork United).
 
-**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 98 tabelas, confronto direto em 1, número de vitórias em 0, média de gols em 6).
+**Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 99 tabelas, confronto direto em 1, número de vitórias em 0, média de gols em 6).
 
 | Temporada | Clubes | Jogos | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Punições |
 |---|---|---|---|---|---|---|---|
@@ -43,13 +44,13 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 | 1941/42 | 10 | 90 | 370 | 0 | 1 / 1 | Cork United | St James's Gate +2 pontos; Limerick -2 pontos |
 | 1942/43 | 10 | 90 | 339 | 0 | 0 / 2 | Cork United | — |
 | 1943/44 | 8 | 56 | 222 | 0 | 2 / 0 | Shelbourne | — |
-| 1944/45 | 8 | 56 | 231 | 0 | 0 / 2 | Cork United | — |
-| 1945/46 | 8 | 56 | 256 | 0 | 0 / 2 | Cork United | — |
+| 1944/45 | 8 | 56 | 229 | 0 | 2 / 0 | Cork United | — |
+| 1945/46 | 8 | 56 | 258 | 0 | 2 / 0 | Cork United | — |
 | 1946/47 | 8 | 56 | 228 | 0 | 2 / 0 | Shelbourne | — |
 | 1947/48 | 8 | 56 | 194 | 0 | 2 / 0 | Drumcondra | — |
-| 1948/49 | 10 | 90 | 332 | 0 | 0 / 2 | Drumcondra | — |
-| 1949/50 | 10 | 90 | 319 | 0 | 0 / 2 | Cork Athletic | — |
-| 1950/51 | 10 | 0 | 0 | 0 | 0 / 0 | Cork Athletic | — |
+| 1948/49 | 10 | 90 | 332 | 0 | 2 / 0 | Drumcondra | — |
+| 1949/50 | 10 | 90 | 316 | 0 | 2 / 0 | Cork Athletic | — |
+| 1950/51 | 10 | 90 | 337 | 0 | 2 / 0 | Cork Athletic | — |
 | 1951/52 | 12 | 132 | 521 | 0 | 2 / 0 | St Patrick's Athletic (Dublin) | — |
 | 1952/53 | 12 | 132 | 484 | 0 | 2 / 0 | Shelbourne | — |
 | 1953/54 | 12 | 132 | 462 | 0 | 2 / 0 | Shamrock Rovers | — |
@@ -246,20 +247,12 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 ### 1944/45
 
-- tabela da Wikipédia x jogos — Cork United tabela [14, 11, 0, 3, 59, 24, 22] jogos [14, 11, 0, 3, 59, 26, 22]
-- tabela da Wikipédia x jogos — Shelbourne tabela [14, 5, 3, 6, 21, 21, 13] jogos [14, 5, 3, 6, 23, 21, 13]
-- tabela da RSSSF x jogos — Cork United tabela [14, 11, 0, 3, 59, 24, 22] jogos [14, 11, 0, 3, 59, 26, 22]
-- tabela da RSSSF x jogos — Shelbourne tabela [14, 5, 3, 6, 21, 21, 13] jogos [14, 5, 3, 6, 23, 21, 13]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- Cork United x Shelbourne: fica 5-2, pela Kreuztabelle da Wikipédia em alemão (League of Ireland 1944/45), com a qual os clubes fecham com as tabelas da Wikipédia e da RSSSF; a matriz da Wikipédia (en) dá 5-4
 - Brideville não está na temporada seguinte, mas não caiu: a liga não tinha rebaixamento até 1984/85 (não havia 2ª divisão; a First Division começou em 1985/86): os clubes eram eleitos e reeleitos a cada temporada, e quem saiu não foi reeleito, desistiu ou se dissolveu (Wikipédia, artigos das temporadas: "not re-elected", "resigned", "elected to the League")
 
 ### 1945/46
 
-- tabela da Wikipédia x jogos — Drumcondra tabela [14, 8, 3, 3, 37, 34, 19] jogos [14, 8, 3, 3, 37, 32, 19]
-- tabela da Wikipédia x jogos — Shelbourne tabela [14, 3, 2, 9, 26, 44, 8] jogos [14, 3, 2, 9, 24, 44, 8]
-- tabela da RSSSF x jogos — Drumcondra tabela [14, 8, 3, 3, 37, 34, 19] jogos [14, 8, 3, 3, 37, 32, 19]
-- tabela da RSSSF x jogos — Shelbourne tabela [14, 3, 2, 9, 26, 44, 8] jogos [14, 3, 2, 9, 24, 44, 8]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
+- Drumcondra x Shelbourne: fica 4-3, pela Kreuztabelle da Wikipédia em alemão (League of Ireland 1945/46), com a qual os clubes fecham com as tabelas da Wikipédia e da RSSSF; a matriz da Wikipédia (en) dá 4-1
 
 ### 1946/47
 
@@ -271,31 +264,17 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 ### 1948/49
 
-- tabela da Wikipédia x jogos — Shelbourne tabela [18, 9, 5, 4, 39, 23, 23] jogos [18, 9, 4, 5, 38, 24, 22]
-- tabela da Wikipédia x jogos — Transport tabela [18, 5, 8, 5, 35, 41, 18] jogos [18, 6, 7, 5, 36, 40, 19]
-- tabela da RSSSF x jogos — Shelbourne tabela [18, 9, 5, 4, 39, 23, 23] jogos [18, 9, 4, 5, 38, 24, 22]
-- tabela da RSSSF x jogos — Transport tabela [18, 5, 8, 5, 35, 41, 18] jogos [18, 6, 7, 5, 36, 40, 19]
-- os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Shelbourne', 'Dundalk'])
+- Transport x Shelbourne: fica 2-2, pela Kreuztabelle da Wikipédia em alemão (League of Ireland 1948/49), com a qual os clubes fecham com as tabelas da Wikipédia e da RSSSF; a matriz da Wikipédia (en) dá 3-1
 
 ### 1949/50
 
-- tabela da Wikipédia x jogos — Drumcondra tabela [18, 9, 6, 3, 32, 21, 24] jogos [18, 8, 7, 3, 29, 21, 23]
-- tabela da Wikipédia x jogos — Waterford tabela [18, 6, 8, 4, 40, 32, 20] jogos [18, 6, 8, 4, 41, 35, 20]
-- tabela da Wikipédia x jogos — Dundalk tabela [18, 7, 5, 6, 35, 31, 19] jogos [18, 8, 5, 5, 37, 31, 21]
-- tabela da Wikipédia x jogos — Shamrock Rovers tabela [18, 7, 4, 7, 39, 30, 18] jogos [18, 7, 4, 7, 42, 31, 18]
-- tabela da Wikipédia x jogos — Bohemian tabela [18, 2, 4, 12, 16, 46, 8] jogos [18, 1, 5, 12, 16, 45, 7]
-- tabela da RSSSF x jogos — Drumcondra tabela [18, 9, 6, 3, 32, 21, 24] jogos [18, 8, 7, 3, 29, 21, 23]
-- tabela da RSSSF x jogos — Waterford tabela [18, 6, 8, 4, 40, 32, 20] jogos [18, 6, 8, 4, 41, 35, 20]
-- tabela da RSSSF x jogos — Dundalk tabela [18, 7, 5, 6, 35, 31, 19] jogos [18, 8, 5, 5, 37, 31, 21]
-- tabela da RSSSF x jogos — Shamrock Rovers tabela [18, 7, 4, 7, 39, 30, 18] jogos [18, 7, 4, 7, 42, 31, 18]
-- tabela da RSSSF x jogos — Bohemian tabela [18, 2, 4, 12, 16, 46, 8] jogos [18, 1, 5, 12, 16, 45, 7]
-- os jogos da matriz não fecham com as tabelas publicadas em 5 clubes: a classificação final fica com os números publicados (observação na linha)
-- nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Shelbourne', 'Waterford'])
+- Dundalk x Bohemian: fica 0-1, pela Kreuztabelle da Wikipédia em alemão (League of Ireland 1949/50), com a qual os clubes fecham com as tabelas da Wikipédia e da RSSSF; a matriz da Wikipédia (en) dá 2-1
+- Shamrock Rovers x Waterford: fica 1-0, pela Kreuztabelle da Wikipédia em alemão (League of Ireland 1949/50), com a qual os clubes fecham com as tabelas da Wikipédia e da RSSSF; a matriz da Wikipédia (en) dá 4-1
+- Bohemian x Drumcondra: fica 0-3, pela Kreuztabelle da Wikipédia em alemão (League of Ireland 1949/50), com a qual os clubes fecham com as tabelas da Wikipédia e da RSSSF; a matriz da Wikipédia (en) dá 0-0
 
 ### 1950/51
 
-- sem os jogos: a matriz de resultados do artigo da Wikipédia de 1950/51 é a de 1949/50 (os 90 placares iguais, e os jogos somam a tabela de 1949/50), e a RSSSF não tem a página da temporada; a classificação é a tabela publicada (Wikipédia e RSSSF)
+- os jogos vêm da matriz da Wikipédia em alemão (90 jogos; PE-23): a matriz de resultados do artigo da Wikipédia de 1950/51 é a de 1949/50 (os 90 placares iguais, e os jogos somam a tabela de 1949/50), e a RSSSF não tem a página da temporada; os 90 jogos somam, nos 10 clubes, os jogos, vitórias, empates, derrotas e gols das tabelas finais da Wikipédia em inglês, da RSSSF (ierhist.html) e do foot.dk (Irstilling.asp?SeasonID=30), que concordam; só 4 dos placares são iguais aos de 1949/50; nas temporadas vizinhas, a Kreuztabelle do artigo em alemão é igual à matriz do artigo em inglês (1951/52 e 1952/53: os 90 placares; 1949/50: 87 de 90, e os 3 outros corrigem a matriz em inglês, CORRIGE_MATRIZ; o mesmo em 1944/45, 1945/46 e 1948/49, com 1 jogo)
 
 ### 1951/52
 
@@ -549,6 +528,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na matriz da Wikipédia — Finn Harps x Bohemian: ogol 1-2, 2-2; Wikipédia 1-2, 3-3
 - RSSSF — Shamrock Rovers x Shelbourne: ogol 6-4, RSSSF 0-2
 - RSSSF — Derry City x Shelbourne: ogol 1-1, RSSSF 2-2
+- 35 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228): fica o dia do ogol; 7 caem fora do intervalo (aviso na observação)
 
 ### 1997/98
 
@@ -558,10 +538,12 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na matriz da Wikipédia — Shamrock Rovers x Derry City: ogol 1-0, 3-1; Wikipédia 1-0, 3-0
 - placar diferente na matriz da Wikipédia — Dundalk x University College Dublin: ogol 1-1, 1-2; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — University College Dublin x Dundalk: ogol 1-3; Wikipédia 1-1, 1-3
+- 117 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228): fica o dia do ogol; 2 caem fora do intervalo (aviso na observação)
 
 ### 1998/99
 
 - 197 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Dundalk x Sligo Rovers (1998-08-27, 19:00 no ogol); Bohemian x Finn Harps (1998-08-28, 19:00 no ogol); Shelbourne x Shamrock Rovers (1998-08-28, 19:00 no ogol); Waterford x University College Dublin (1998-08-28, 19:00 no ogol); Bray Wanderers x Cork City (1998-08-30, 19:00 no ogol); e mais 192
+- 35 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228): fica o dia do ogol; 2 caem fora do intervalo (aviso na observação)
 
 ### 1999/00
 
@@ -634,12 +616,14 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - Cork City não está na temporada seguinte, mas não caiu: expulso da Premier Division depois que a holding do clube foi liquidada pela Justiça (Wikipédia: "Cork City were expelled from Premier Division after its holding company was wound up by the High Court"); o clube recomeçou na First Division de 2010
 - Derry City não está na temporada seguinte, mas não caiu: expulso da Premier Division por pagar os jogadores com contratos paralelos, decisão tomada depois do fim da temporada (Wikipédia: "Derry City were expelled from Premier Division after accusations of making extra payments to players using unofficial secondary contracts"); o clube recomeçou na First Division de 2010; o Bray Wanderers, que tinha perdido a barragem, ficou
 - rebaixados (—) diferentes da marca da Wikipédia (Cork City, Derry City)
+- 8 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Galway United x Sligo Rovers (2009-03-27): 19:35 pela ESPN, 19:45 no ogol; Sligo Rovers x Bray Wanderers (2009-04-07): 19:45 pela ESPN, 20:00 no ogol; Dundalk x Bohemian (2009-07-10): 19:45 pela ESPN, 20:00 no ogol; Sligo Rovers x Dundalk (2009-08-08): 19:45 pela ESPN, 20:00 no ogol; Sligo Rovers x Bohemian (2009-09-01): 19:45 pela ESPN, 20:00 no ogol; e mais 3
 
 ### 2010
 
 - placar diferente na ESPN — Galway United x Drogheda United (2010-08-20): 2-1, ESPN 1-1
 - Sporting Fingal não está na temporada seguinte, mas não caiu: desistiu da liga por problemas financeiros pouco antes da temporada de 2011 e se dissolveu (Wikipédia, tabela de 2010: "Sporting Fingal withdrew from League of Ireland due to financial difficulties shortly before the 2011 League of Ireland Premier Division")
 - rebaixados (—) diferentes da marca da Wikipédia (Sporting Fingal)
+- 4 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Shamrock Rovers x Bray Wanderers (2010-04-23): 19:45 pela ESPN, 20:00 no ogol; St Patrick's Athletic (Dublin) x Sligo Rovers (2010-04-23): 19:45 pela ESPN, 19:35 no ogol; Shamrock Rovers x Sligo Rovers (2010-04-26): 20:00 pela ESPN, 19:45 no ogol; St Patrick's Athletic (Dublin) x Galway United (2010-07-02): 19:45 pela ESPN, 20:00 no ogol
 
 ### 2011
 
@@ -647,6 +631,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na ESPN — Dundalk x St Patrick's Athletic (Dublin) (2011-06-13): 1-2, ESPN 1-0
 - placar diferente na ESPN — Shamrock Rovers x Derry City (2011-06-13): 1-1, ESPN 1-0
 - placar diferente na ESPN — Bohemian x Sligo Rovers (2011-10-21): 0-3, ESPN 0-1
+- 16 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Bohemian x Shamrock Rovers (2011-04-15): 19:35 pela ESPN, 19:45 no ogol; Sligo Rovers x Bohemian (2011-04-22): 19:35 pela ESPN, 19:45 no ogol; Dundalk x Shamrock Rovers (2011-05-02): 14:00 pela ESPN, 13:00 no ogol; Sligo Rovers x Derry City (2011-05-02): 15:00 pela ESPN, 14:00 no ogol; Bray Wanderers x St Patrick's Athletic (Dublin) (2011-05-06): 19:45 pela ESPN, 18:45 no ogol; e mais 11
 
 ### 2012
 
@@ -654,6 +639,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - 14 jogos anulados do Monaghan United pelo football-data (data e hora), 12 com o mesmo placar na matriz da RSSSF (ier2012.html): entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do Guilherme, 24/12/2026); 14 com a rodada (a do ogol em que o adversário folga)
 - 14 jogos do Monaghan United anulados (n/p, sem placar; o de campo na observação): desistiu da liga no meio da temporada (junho de 2012), e todos os jogos dele foram anulados (Wikipédia: "Monaghan United announced their withdrawal from the league"; RSSSF, ier2012.html: "withdrew; all matches annulled"); o ogol não tem os jogos
 - placar diferente na matriz da Wikipédia — University College Dublin x Cork City: ogol 1-0, 3-1; Wikipédia 1-0, 3-2
+- 11 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Drogheda United x Shamrock Rovers (2012-03-02): 19:05 pelo football-data, 19:45 no ogol; Bohemian x Shelbourne (2012-03-09): 19:45 pelo football-data, 18:45 no ogol; Bray Wanderers x Derry City (2012-03-09): 19:45 pelo football-data, 18:45 no ogol; Cork City x Drogheda United (2012-03-09): 19:45 pelo football-data, 18:45 no ogol; Dundalk x St Patrick's Athletic (Dublin) (2012-03-09): 19:45 pelo football-data, 18:45 no ogol; e mais 6
 
 ### 2013
 
@@ -668,6 +654,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na ESPN — Derry City x Drogheda United (2013-08-16): 0-2, ESPN 0-1
 - placar diferente na ESPN — Dundalk x Drogheda United (2013-09-08): 1-0, ESPN 0-0
 - placar diferente na ESPN — Shamrock Rovers x Bray Wanderers (2013-09-30): 3-0, ESPN 1-0
+- 6 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Dundalk x Cork City (2013-04-26): 19:35 pela ESPN, 19:45 no ogol; Shamrock Rovers x Bohemian (2013-05-17): 19:05 pela ESPN, 19:00 no ogol; St Patrick's Athletic (Dublin) x Cork City (2013-07-26): 19:45 pela ESPN, 20:00 no ogol; St Patrick's Athletic (Dublin) x Dundalk (2013-09-20): 19:30 pela ESPN, 19:45 no ogol; Bray Wanderers x St Patrick's Athletic (Dublin) (2013-09-26): 20:00 pela ESPN, 19:45 no ogol; e mais 1
 
 ### 2014
 
@@ -675,10 +662,12 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na matriz da Wikipédia — Bohemian x Cork City: ogol 2-0; Wikipédia 0-2
 - placar diferente na matriz da Wikipédia — Sligo Rovers x Dundalk: ogol 0-1, 1-1; Wikipédia 0-1
 - tabela da Wikipédia x jogos — Bohemian tabela [33, 9, 13, 11, 40, 41, 40] jogos [33, 9, 13, 11, 42, 43, 40] (a tabela da RSSSF fecha com os jogos)
+- 12 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Athlone Town x Dundalk (2014-04-21): 17:00 pela ESPN, 19:45 no ogol; Bohemian x Sligo Rovers (2014-04-21): 15:00 pela ESPN, 19:45 no ogol; Derry City x Limerick (2014-04-21): 15:00 pela ESPN, 19:45 no ogol; Drogheda United x St Patrick's Athletic (Dublin) (2014-04-21): 18:00 pela ESPN, 19:45 no ogol; Shamrock Rovers x Bray Wanderers (2014-04-21): 19:00 pela ESPN, 19:45 no ogol; e mais 7
 
 ### 2015
 
 - placar diferente na ESPN — Sligo Rovers x Bohemian (2015-10-17): 0-2, ESPN 0-1
+- 39 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Bohemian x Longford Town (2015-04-10): 19:45 pela ESPN, 18:45 no ogol; Derry City x Shamrock Rovers (2015-04-10): 19:45 pela ESPN, 18:45 no ogol; Dundalk x Drogheda United (2015-04-10): 19:45 pela ESPN, 18:45 no ogol; Galway United x Sligo Rovers (2015-04-10): 19:45 pela ESPN, 18:45 no ogol; St Patrick's Athletic (Dublin) x Cork City (2015-04-10): 19:45 pela ESPN, 18:45 no ogol; e mais 34
 
 ### 2016
 
@@ -687,20 +676,22 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 ### 2017
 
 - placar diferente na matriz da Wikipédia — Bohemian x Bray Wanderers: ogol 0-0, 3-2; Wikipédia 3-2, 0-1
+- 2 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Derry City x Bray Wanderers (2017-09-22): 19:45 pela ESPN, 14:30 no ogol; Limerick x Galway United (2017-10-20): 19:45 pela ESPN, 20:10 no ogol
 
 ### 2018
 
-- sem ocorrências
+- 1 jogo com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Cork City x Dundalk (2018-04-27): 19:15 pela ESPN, 19:45 no ogol
 
 ### 2019
 
 - University College Dublin x Bohemian (2019-07-15): fica 3-0 pela matriz da Wikipédia; o ogol dá 1-0, que fecha pior com as tabelas
 - football-data — University College Dublin x Bohemian (2019-07-15): ogol 0-2, 3-0, football-data 1-0
 - placar diferente na ESPN — University College Dublin x Bohemian (2019-07-15): 3-0, ESPN 1-0
+- 8 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Finn Harps x Sligo Rovers (2019-03-01): 20:00 pela ESPN, 20:05 no ogol; Finn Harps x Shamrock Rovers (2019-03-22): 20:00 pela ESPN, 20:05 no ogol; Cork City x Shamrock Rovers (2019-04-05): 19:45 pela ESPN, 19:50 no ogol; Finn Harps x Bohemian (2019-04-12): 20:00 pela ESPN, 20:05 no ogol; Finn Harps x Shamrock Rovers (2019-05-20): 20:00 pela ESPN, 20:05 no ogol; e mais 3
 
 ### 2020
 
-- sem ocorrências
+- 2 jogos com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): St Patrick's Athletic (Dublin) x Shamrock Rovers (2020-08-16): 17:00 pela ESPN, 19:45 no ogol; Bohemian x St Patrick's Athletic (Dublin) (2020-08-22): 14:00 pela ESPN, 18:45 no ogol
 
 ### 2021
 
@@ -739,7 +730,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 ### 2024
 
-- sem ocorrências
+- 1 jogo com outra hora que a da base, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, ESPN, football-data e ogol): Derry City x Waterford (2024-06-03): 18:00 pela ESPN, 17:00 no ogol
 
 ### 2025
 
@@ -761,6 +752,6 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 - **Datas de 1921/22 a 1995/96:** o ogol não tem os jogos, e a matriz da Wikipédia não traz datas; as páginas da RSSSF dessas temporadas só têm tabelas (a de 1995/96 dá as rodadas, sem o dia).
 - **Placar de uma fonte só de 1921/22 a 1995/96:** a matriz da Wikipédia, conferida só pelos totais das tabelas da Wikipédia e da RSSSF.
-- **1950/51 sem os jogos:** a matriz do artigo da Wikipédia é a de 1949/50; a edição fica com a tabela final.
+- **1950/51 de uma fonte só, sem datas:** a matriz do artigo em inglês é a de 1949/50, a RSSSF não tem a página da temporada e o foot.dk (a fonte que o artigo cita) só tem a tabela final e o artilheiro; os jogos vêm da matriz do artigo em alemão (Kreuztabelle), que fecha exatamente com as três tabelas finais (PE-23).
 - **Placar dos jogos anulados do Dublin City (2006) e do Monaghan United (2012):** o ogol e a matriz da Wikipédia não têm os jogos. Eles entram sem placar (n/p), com o placar de campo na observação, fora das tabelas (decisão do Guilherme, 24/12/2026): os do Dublin City pelas rodadas da RSSSF (ier06.html, com a rodada e a data); os do Monaghan pelo football-data (data e hora), conferidos com a matriz da RSSSF (ier2012.html, que não tem datas). Os dois clubes ficam no fim da classificação, sem números.
 - **Autores dos gols antes de 2009, de 2017 a 2020 e de 2022 a 2026, e os cartões:** a ESPN não traz os lances nesses anos (nem os cartões em nenhum); a RSSSF traz os autores nas páginas de 1999/2000 a 2009 (fonte possível para depois).

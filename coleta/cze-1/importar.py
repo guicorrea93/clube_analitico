@@ -20,6 +20,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -38,6 +39,7 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "cze-1.md"
 N_HORA: Counter = Counter()   # hora local: do ogol convertida, ou descartada (PE-T1), para o relatório
+N_D228: Counter = Counter()   # jogos sob intervalo de datas na RSSSF (D-228), para o relatório
 
 
 def hora_ogol(o: dict, fora: list[str], m: str, v: str) -> str | None:
@@ -465,12 +467,13 @@ def main() -> None:
         # ---- RSSSF jogo a jogo: conferência dos placares e autores dos gols (1998/99 a 2011/12 trazem os autores)
         autores_ok = 0
         if pg:
-            rj = rsssf.jogos(pg[0], a, dois_dias=True)   # RC5-129: o cabeçalho de dois dias é lido
+            rj = rsssf.jogos(pg[0], a, dois_dias=True)   # RC5-129, D-228: o cabeçalho de intervalo é lido
             res_rj = [(x, clubes.esd(x["m"], a), clubes.esd(x["v"], a)) for x in rj]
             validos = [(x, m_, v_) for x, m_, v_ in res_rj if m_ in liga and v_ in liga]
             if len(validos) >= 0.9 * esperados:   # página legível (as mais antigas misturam a Copa e outras divisões)
                 usados, dif_rs, rs_ok = set(), [], set()
-                datas_rs = intervalos = 0
+                datas_rs = 0
+                blocos_iv = defaultdict(list)   # D-228: bloco de intervalo da RSSSF -> [(intervalo, jogo do ogol)]
                 for x, m_, v_ in validos:
                     cand = [j for j in jogos if (j["m"], j["v"]) == (m_, v_) and id(j) not in usados]
                     j = next((j for j in cand if (j["gm"], j["gv"]) == (x["gm"], x["gv"])), None)
@@ -489,14 +492,12 @@ def main() -> None:
                             j["obs"] = (j.get("obs") + "; " if j.get("obs") else "") + f"data da RSSSF; o ogol dá {j['data']}"
                             j["data"] = x["data"]
                             datas_rs += 1
-                        # RC5-129: rodada de dois dias na RSSSF ("[Nov 20,21]"), sem o dia de cada jogo: fica a data do
-                        # ogol; se ela cair fora dos dois dias, a observação diz (1999/00: as 20 caem dentro)
-                        iv = x.get("intervalo")
-                        if a <= 2008 and not x["data"] and iv and j["data"]:
-                            intervalos += 1
-                            if not iv[0] <= j["data"] <= iv[1]:
-                                j["obs"] = ((j.get("obs") + "; " if j.get("obs") else "") +
-                                            f"a RSSSF dá a rodada em {iv[0]} e {iv[1]}, sem o dia de cada jogo; fica a do ogol")
+                        # D-228 (antes RC5-129): intervalo na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]"), sem o dia de
+                        # cada jogo; o tratamento é por bloco, depois deste laço
+                        if not x["data"] and x.get("intervalo") and j["data"]:
+                            blocos_iv[x["bloco"]].append((x["intervalo"], j))
+                    elif not x["data"] and x.get("intervalo"):
+                        N_D228["placar diferente (fica a data do ogol)"] += 1
                     if x.get("gols_txt") and (j["gm"], j["gv"]) == (x["gm"], x["gv"]) and not j.get("especial"):
                         au = rsssf.autores(x["gols_txt"], x["gm"], x["gv"])
                         if au:
@@ -504,9 +505,41 @@ def main() -> None:
                 if datas_rs:
                     ocorr[a].append(f"{datas_rs} datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo "
                                     f"da rodada)")
-                if intervalos:
-                    ocorr[a].append(f"{intervalos} jogos de rodadas de dois dias na RSSSF (\"[Nov 20,21]\"), sem o dia de cada "
-                                    f"jogo: fica a data do ogol (RC5-129)")
+                # D-228: o jogo sob intervalo fica sem data, com "data entre ...", a não ser que outra fonte dê o dia exato.
+                # Aqui só há o ogol, e em todos os blocos de intervalo (1996/97 a 2000/01) ele põe os jogos do bloco num dia
+                # só, o da rodada (como na CZE1-002), e não o de cada jogo: esses ficam sem data. Bloco em que o ogol dá
+                # dias diferentes (nenhum hoje) fica com a data do ogol, com aviso se ela cair fora do intervalo.
+                sem_d = fora_iv = exatos = 0
+                for lst in blocos_iv.values():
+                    dias = {j["data"] for _, j in lst}
+                    rodada_toda = len(lst) > 1 and len(dias) == 1
+                    for iv, j in lst:
+                        obs = None
+                        if rodada_toda:
+                            d_og = date.fromisoformat(j["data"])
+                            obs = (f"{rsssf.texto_intervalo(iv)}; o ogol põe os {len(lst)} jogos do intervalo em "
+                                   f"{d_og.day:02d}/{d_og.month:02d}/{d_og.year}, o dia da rodada")
+                            j["data_ord"], j["data"], j["sem_hora"] = j["data"], None, True
+                            sem_d += 1
+                        elif not iv[0] <= j["data"] <= iv[1]:
+                            obs = (f"a RSSSF dá só o intervalo (entre {rsssf.dias_intervalo(iv)}); a data do ogol, que fica, "
+                                   f"cai fora dele")
+                            fora_iv += 1
+                        else:
+                            exatos += 1
+                        if obs:
+                            j["obs"] = (j.get("obs") + "; " if j.get("obs") else "") + obs
+                N_D228["sob intervalo"] += sem_d + fora_iv + exatos
+                N_D228["sem data"] += sem_d
+                N_D228["data exata de outra fonte"] += exatos + fora_iv
+                N_D228["fora do intervalo"] += fora_iv
+                if sem_d:
+                    ocorr[a].append(f"{sem_d} jogos sob intervalo de datas na RSSSF (\"[Nov 20,21]\", \"Round 3 [Aug 13-15]\") "
+                                    f"ficam sem data, com \"data entre ...\" (D-228): o ogol põe os jogos de cada intervalo "
+                                    f"num dia só, o da rodada")
+                if exatos or fora_iv:
+                    ocorr[a].append(f"{exatos + fora_iv} jogos sob intervalo de datas na RSSSF ficam com a data do ogol, que dá "
+                                    f"dias diferentes no bloco (D-228)" + (f"; {fora_iv} fora do intervalo" if fora_iv else ""))
                 for d in dif_rs[:10]:
                     ocorr[a].append(f"placar diferente na RSSSF — {d}")
                 # diferença com a matriz da Wikipédia em que a RSSSF concorda com o ogol: erro da matriz
@@ -516,13 +549,14 @@ def main() -> None:
                     ocorr[a].append(f"... e mais {len(dif_rs) - 10} jogos com placar diferente na RSSSF")
 
         # ---- partidas
-        jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
+        # a ordem (e o id) segue a data de antes da D-228, para o id de cada jogo não mudar
+        jogos.sort(key=lambda j: (j.get("data_ord") or j["data"] or "9999", j["rodada"] or 0, j["m"]))
         gols_ano = 0
         fora = []
         for i, j in enumerate(jogos, 1):
             tab["partidas"].append({
                 "id": f"{a}-{i:04d}", "temporada": T, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
-                "data": j["data"], "hora": hora_ogol(j["ogol"], fora, j["m"], j["v"]), "mandante": clubes.exibicao(j["m"]),
+                "data": j["data"], "hora": None if j.get("sem_hora") else hora_ogol(j["ogol"], fora, j["m"], j["v"]), "mandante": clubes.exibicao(j["m"]),
                 "visitante": clubes.exibicao(j["v"]), "gols_mandante": j["gm"], "gols_visitante": j["gv"],
                 "penaltis_mandante": None, "penaltis_visitante": None, "resultado_especial": j.get("especial"),
                 "estadio": None, "cidade": None, "publico": None, "fonte": "ogol", "fonte_id": f"ogol:{j['ogol']['id']}",
@@ -632,6 +666,12 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "(conferência e placar dos jogos decididos fora de campo);",
         "- RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de "
         "campeões e de artilheiros.", "",
+        f"**Datas (D-228):** {N_D228['sob intervalo']} jogos estão sob um intervalo de datas na RSSSF (\"[Nov 20,21]\", "
+        f"\"Round 3 [Aug 13-15]\", de 1996/97 a 2000/01). Sem outra fonte com o dia de cada jogo, {N_D228['sem data']} "
+        f"ficam sem data, com \"data entre ...\" na observação: o ogol põe todos os jogos de cada intervalo num dia só, o "
+        f"da rodada (como na CZE1-002)." + (f" Ficam com a data do ogol, que dá dias diferentes no bloco, "
+                                            f"{N_D228['data exata de outra fonte']} ({N_D228['fora do intervalo']} fora do "
+                                            f"intervalo, com aviso)." if N_D228['data exata de outra fonte'] else ""), "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "da Wikipédia. Com grupos (2018/19, 2019/20 e desde 2021/22), a classificação final é o grupo do título, depois do "
         "7º ao 10º pela fase regular, depois o grupo de rebaixamento, com os números de todos os jogos da liga (o play-off "

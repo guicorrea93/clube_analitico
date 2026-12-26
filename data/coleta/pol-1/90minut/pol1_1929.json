@@ -560,6 +560,9 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "9 czerwca, 17:00 (4000)",
+"linhas": [
+"przerwany w 88. minucie przy stanie 1-0 / uznano wynik z boiska"
+],
 "pagina": "Liga 1929",
 "url": "http://www.90minut.pl/liga/1/liga11135.html"
 },
@@ -1472,6 +1475,9 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "29 września, 16:00 (2000)",
+"linhas": [
+"na boisku 2-1"
+],
 "pagina": "Liga 1929",
 "url": "http://www.90minut.pl/liga/1/liga11135.html"
 },
@@ -1484,6 +1490,9 @@
 "hora": "15:30",
 "publico": 1000,
 "resto": "6 października, 15:30 (1000)",
+"linhas": [
+"mecz przerwany w 86. minucie przy stanie 3-2"
+],
 "pagina": "Liga 1929",
 "url": "http://www.90minut.pl/liga/1/liga11135.html"
 },

@@ -565,6 +565,36 @@ def casar(js: list[dict], xs: list[dict]) -> tuple[list[tuple], list[dict], list
     return pares, sem, livres
 
 
+N_D228: dict[str, Counter] = defaultdict(Counter)   # D-228: temporada -> {"sob intervalo", "com data", "sem data", "fora"}
+
+
+def data_entre(d1: str, d2: str) -> str:
+    """D-228: "data entre 18 e 19/09"; se atravessa o mês, "data entre 31/03 e 03/04"."""
+    a, b = date.fromisoformat(d1), date.fromisoformat(d2)
+    if a.year != b.year:
+        return f"data entre {a:%d/%m/%Y} e {b:%d/%m/%Y}"
+    return f"data entre {a.day} e {b.day}/{b.month:02d}" if a.month == b.month else f"data entre {a:%d/%m} e {b:%d/%m}"
+
+
+def iv_rsssf(t: str, j: dict) -> str | None:
+    """D-228 (decisão do Guilherme, 25/12/2026): o jogo de uma rodada de vários dias na RSSSF ("Round 5 [Sep 18,19]", sem o
+    dia de cada jogo) fica sem data, com o intervalo na observação; com o dia de outra fonte (o ogol), fica esse dia, e a
+    observação diz se ele cai fora do intervalo."""
+    iv = j.get("iv_rs")
+    if not iv:
+        return None
+    d1, d2, duvida = iv
+    N_D228[t]["sob intervalo"] += 1
+    if not j["data"]:
+        N_D228[t]["sem data"] += 1
+        return f"{data_entre(d1, d2)} (a página dá só o intervalo{', com \"?\"' if duvida else ''})"
+    N_D228[t]["com data"] += 1
+    if not d1 <= j["data"] <= d2:
+        N_D228[t]["fora"] += 1
+        return f"o ogol dá um dia fora do intervalo da RSSSF ({data_entre(d1, d2)}); fica a do ogol"
+    return None
+
+
 def esperados_fase(e: dict) -> int | None:
     """Os jogos da fase pela tabela publicada (sem os da fase regular, quando ela acumula)."""
     rows = e["wiki"] or e["rs"]
@@ -610,6 +640,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, ocor
                     j["data"] = x["data"]
                 elif x.get("data") and j["data"] != x["data"]:
                     j["data_rs"] = x["data"]
+                if x.get("intervalo"):   # (D-228: a rodada de vários dias, no jogo que o casar juntou; ver iv_rsssf)
+                    j["iv_rs"] = x["intervalo"]
                 j["rodada"] = j["rodada"] or x.get("rodada")
                 if x.get("publico"):
                     j["publico"] = x["publico"]
@@ -793,6 +825,42 @@ def carregar_espn() -> dict[str, list[dict]]:
                 continue
             res[x["data_hora"][:10]].append(x)
     return res
+
+
+LOCAL = fuso.fuso(SLUG)   # fuso dos jogos (coleta/comum-europa/fuso.py)
+HORA_TROCADA: dict[str, list[str]] = defaultdict(list)   # jogos com outra hora que a do ogol pela PE-57 (hora_jogo)
+HORA_ESPN: Counter = Counter()   # jogos com a hora da ESPN: "trocou" (no lugar da do ogol) e "encheu" (sem a do ogol)
+
+
+def espn_do_jogo(t: str, j: dict, espn_dia: dict) -> dict | None:
+    """O jogo da ESPN do mesmo dia, do mesmo par (um só) e com o mesmo placar."""
+    if not j["data"] or j["gm"] is None:
+        return None
+    cands = [x for x in espn_dia.get(j["data"], [])
+             if (clubes.esd(x["mandante"], t), clubes.esd(x["visitante"], t)) == (j["m"], j["v"])]
+    if len(cands) != 1 or (int(cands[0]["gols_mandante"]), int(cands[0]["gols_visitante"])) != (j["gm"], j["gv"]):
+        return None
+    return cands[0]
+
+
+def hora_jogo(t: str, j: dict, x: dict | None) -> str | None:
+    """Hora local do jogo pela ordem única das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas fontes que
+    concordam valem contra uma; sem isso, a da ESPN (UTC, quando cai no dia do jogo), depois a do ogol (a liga não tem o
+    football-data). Antes, só a do ogol."""
+    h_es = None
+    if x:
+        u = datetime.fromisoformat(x["data_hora"].replace("Z", "+00:00")).astimezone(LOCAL)
+        if u.date().isoformat() == j["data"]:
+            h_es = u.strftime("%H:%M")
+    h_og = j["hora"]
+    cands = [h for h in (h_es, h_og) if h]
+    hora = next((h for h in cands if cands.count(h) >= 2), cands[0] if cands else None)
+    if h_og and hora != h_og:
+        HORA_TROCADA[t].append(f"{j['m']} x {j['v']} ({j['data']}): {hora} pela ESPN, {h_og} no ogol")
+        HORA_ESPN["trocou"] += 1
+    elif hora and not h_og:
+        HORA_ESPN["encheu"] += 1
+    return hora
 
 
 def gols_espn(x: dict, j: dict) -> list[tuple] | None:
@@ -1060,13 +1128,17 @@ def main() -> None:
             obs = j["obs"]
             if j.get("data_rs"):
                 obs = junta(obs, f"a RSSSF dá a data {j['data_rs']}")
+            obs = junta(obs, iv_rsssf(t, j))
+            x_es = espn_do_jogo(t, j, espn_dia)   # (a hora pela ordem das fontes: hora_jogo, PE-57)
+            hora = hora_jogo(t, j, x_es)
             tab["partidas"].append({
                 "id": pid, "temporada": t, "fase": j["fase"], "grupo": None, "rodada": j["rodada"], "data": j["data"],
-                "hora": j["hora"], "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
+                "hora": hora, "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
                 "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": None, "penaltis_visitante": None,
                 "resultado_especial": j["especial"], "estadio": None, "cidade": None, "publico": j["publico"],
-                "fonte": j["fonte"], "fonte_id": j["fonte_id"], "gols_texto": None, "observacao": obs, "arbitro": None,
-                "_derrota_dois": False})
+                "fonte": j["fonte"] + (" + ESPN" if x_es else ""),
+                "fonte_id": "|".join(i for i in (j["fonte_id"], f"espn:{x_es['id']}" if x_es else None) if i) or None,
+                "gols_texto": None, "observacao": obs, "arbitro": None, "_derrota_dois": False})
             gols_ano += j["gm"] + j["gv"]
             if j["especial"]:
                 continue
@@ -1090,6 +1162,18 @@ def main() -> None:
                                         "jogador": nome, "minuto": mi, "acrescimo": ac, "tipo": tipo, "fonte": fonte_g})
                 autor_ano += j["gm"] + j["gv"]
                 espn_ano += fonte_g == "ESPN"
+        if HORA_TROCADA.get(t):   # (PE-57: hora_jogo)
+            js_ = HORA_TROCADA[t]
+            ocorr[t].append(f"{len(js_)} jogo{'s' if len(js_) > 1 else ''} com outra hora que a do ogol, pela ordem única das "
+                            f"fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): "
+                            + "; ".join(js_[:5]) + (f"; e mais {len(js_) - 5}" if len(js_) > 5 else ""))
+        if N_D228.get(t):   # (D-228: iv_rsssf)
+            n_ = N_D228[t]
+            ocorr[t].append(f"{n_['sob intervalo']} jogos de rodadas de vários dias na RSSSF (\"Round 5 [Sep 18,19]\", sem o dia "
+                            f"de cada jogo; D-228): " + (f"{n_['sem data']} sem data, com o intervalo na observação" if n_['sem data']
+                                                         else "") + ("; " if n_['sem data'] and n_['com data'] else "")
+                            + (f"{n_['com data']} com o dia do ogol ({n_['fora']} fora do intervalo, com o aviso na "
+                               f"observação)" if n_['com data'] else ""))
         # ---- classificação rodada a rodada (liga de uma fase com todas as rodadas)
         if len(etapas) == 1 and all(j["rodada"] for j in jogos):
             pos_reb = {p for p, c in enumerate(ordem, 1) if c in rebaixados}
@@ -1153,8 +1237,11 @@ def hora_texto(tab: dict) -> str:
     ids = [i[5:] for x in tab["partidas"] for i in (x["fonte_id"] or "").split("|") if i.startswith("ogol:")]
     n_meia = sum(1 for i in ids if i in MEIA_NOITE_OGOL)
     outro = sum(len(outro_dia(t, tab)) for t in sorted(OUTRO_DIA))
-    return (f"**Hora:** a hora local do País de Gales (PE-T1), em {sum(1 for x in tab['partidas'] if x['hora'])} jogos: "
-            f"a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). "
+    return (f"**Hora:** a hora local do País de Gales (PE-T1), em {sum(1 for x in tab['partidas'] if x['hora'])} jogos, "
+            f"pela ordem única das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas que concordam valem contra uma; "
+            f"sem isso, a da ESPN (desde 2010/11; UTC, no dia do jogo, com o mesmo par e o mesmo placar; "
+            f"{HORA_ESPN['trocou']} jogos com ela no lugar da do ogol e {HORA_ESPN['encheu']} sem a do ogol), depois a do "
+            f"ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). "
             f"{n_meia} jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a "
             f"21:00 em Brasília; quase todos de 1999/2000 a 2001/02) ficam sem hora. "
             + (f"{outro} jogos com a hora local noutro dia ficam sem hora (nas ocorrências da temporada)." if outro else "Nenhum jogo muda de dia com a conversão."))

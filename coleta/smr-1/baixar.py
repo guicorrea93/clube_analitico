@@ -9,9 +9,14 @@ Fontes (cada uma numa pasta de data/coleta/smr-1/):
   links  os redirecionamentos dos links de clube das tabelas e matrizes (para a identidade 1).
   ogol   ogol (zerozero, "liga-sao-marino"): calendário das edições desde 2008/09 (as de antes vêm vazias), pelo id da
          edição (OGOL_ID em edicoes.py). Páginas em data/cache/ogol-smr-1/.
+  artilheiros  (ajuste de 25/12/2026) as fontes dos artilheiros: os artigos de cada temporada na Wikipédia em italiano
+         ("Campionato sammarinese di calcio 1985-1986" a "... 2011-2012" e "Campionato Sammarinese 2012-2013" em diante;
+         a ficha e a "Classifica marcatori"), em wikipedia-it/; as estatísticas de
+         cada edição do ogol (ogol/artilheiros/) e a lista do transfermarkt (SMR1, em transfermarkt/), lidas por
+         coleta/and-1/artilheiros_fontes.py. A lista "Top scorers" do artigo da liga em inglês já vem com o wiki.
 A ESPN ("smr.1" responde 400) e o football-data não têm a liga samarinesa.
 
-Uso: python coleta/smr-1/baixar.py rsssf wiki links ogol
+Uso: python coleta/smr-1/baixar.py rsssf wiki links ogol artilheiros
 """
 from __future__ import annotations
 
@@ -141,6 +146,34 @@ def ogol() -> None:
         js = calendario(OGOL_ID[t], int(t[:4]), cache)
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"ogol {t}: {len(js)} jogos, {sum(1 for j in js if j['rodada'])} com rodada", flush=True)
+
+
+def it_titulo(t: str) -> str:
+    """O artigo da temporada na Wikipédia em italiano: "Campionato sammarinese di calcio 1985-1986" até 2011/12 e
+    "Campionato Sammarinese 2012-2013" desde 2012/13."""
+    a = int(t[:4])
+    return f"Campionato sammarinese di calcio {a}-{a + 1}" if a < 2012 else f"Campionato Sammarinese {a}-{a + 1}"
+
+
+def artilheiros() -> None:
+    """Ajuste de 25/12/2026: as fontes dos artilheiros (ver o cabeçalho)."""
+    from wikipedia import wikitexto
+    sys.path.append(str(AQUI.parent / "and-1"))
+    from artilheiros_fontes import baixar_ogol, baixar_tm
+    pasta = DADOS / "wikipedia-it"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for t in TEMPORADAS:
+        arq = pasta / f"{it_titulo(t)}.wiki"
+        if arq.exists():
+            continue
+        txt = wikitexto("it", it_titulo(t), espera=3.0)
+        if txt is None:
+            print(f"wiki it: não achei '{it_titulo(t)}'", flush=True)
+            continue
+        arq.write_text(txt, encoding="utf-8")
+        print(f"wiki it {it_titulo(t)}: {len(txt)}", flush=True)
+    baixar_ogol(pegar, dict(OGOL_ID), DADOS / "ogol" / "artilheiros")
+    baixar_tm(pegar, "SMR1", {t: int(t[:4]) for t in TEMPORADAS}, DADOS / "transfermarkt")
 
 
 if __name__ == "__main__":

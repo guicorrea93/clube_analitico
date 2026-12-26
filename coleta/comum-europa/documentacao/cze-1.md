@@ -36,7 +36,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 1680 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 27% | 0.0 |
+| 1990s | 1680 | 75% | 0% | 100% | 0% | 0% | 0% | 0% | 27% | 0.0 |
 | 2000s | 2400 | 100% | 58% | 100% | 0% | 0% | 0% | 0% | 96% | 0.0 |
 | 2010s | 2467 | 100% | 99% | 97% | 0% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 1687 | 100% | 100% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -137,11 +137,13 @@ Registradas em `coleta/cze-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols só de 1998/99 a 2011/12 (página da RSSSF, quando a conta fecha com o placar: 7.121 gols); antes e depois, nenhuma fonte em lote (a ESPN e o football-data não cobrem a Tchéquia). Sem cartões, público, estádio e árbitro: só a ficha de cada jogo no ogol, jogo a jogo.
 - Jogos de acesso e rebaixamento contra clubes da 2ª divisão ficam de fora.
 - A liga tchecoslovaca (1925-1993) e a do Protetorado (1938/39-1943/44) ficam na competição da Tchecoslováquia (decisão do Guilherme, 25/11/2026).
+- De 1996/97 a 2000/01, 428 jogos ficam sem data (D-228): a página da RSSSF dá só o intervalo da rodada ("Round 21 [Mar 25,26,28]", "[Nov 20,21]"), e o ogol, a única outra fonte com data, põe todos os jogos de cada intervalo num dia só, o da rodada (como na CZE1-002). A observação traz "data entre ... (a página dá só o intervalo)" e o dia que o ogol dá.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade: o Dukla Praha histórico (1993/94) separado do 1. FK Příbram (o ogol usa o mesmo código) e do FK Dukla Praha de hoje; Bohemians 1905 x Bohemians de Střížkov (2008/09 e 2009/10).
 - Classificação com grupos (2018/19, 2019/20, desde 2021/22): do 7º ao 10º pela fase regular (o play-off europeu não muda a posição).
+- D-228 (25/12/2026): o leitor rsssf_cze.jogos(dois_dias=True) passa a ler todo intervalo de datas, também na linha da rodada e quando atravessa o mês. Os 428 jogos sob intervalo (1996/97 a 2000/01) ficam sem data, com "data entre ...". Isso substitui o RC5-129, que deixava a data do ogol: nos 55 intervalos, o ogol põe os jogos num dia só. O id dos jogos não muda.
 
 ## 10. Arquivos
 

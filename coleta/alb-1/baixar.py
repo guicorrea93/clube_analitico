@@ -9,9 +9,10 @@ Fontes (cada uma numa pasta de data/coleta/alb-1/):
          Championship", "2003–04 Kategoria Superiore"), os modelos de tabela que ele chamar e o artigo da liga.
   redir  os redirecionamentos dos links de clube das tabelas e das matrizes (para o cadastro, identidade 1):
          wikipedia/_redirecionamentos.json.
+  transfermarkt  calendário da 2023/24 (gesamtspielplan, ALB1): a 2ª fonte de data dos jogos com a hora desconhecida
+                 do ogol (25/12/2026).
 A ESPN ("alb.1" responde 400) e o football-data não têm a liga albanesa.
-
-Uso: python coleta/alb-1/baixar.py ogol rsssf wiki redir
+Uso: python coleta/alb-1/baixar.py ogol rsssf wiki redir transfermarkt
 """
 from __future__ import annotations
 
@@ -166,6 +167,14 @@ def ogol(faixa: str | None = None) -> None:
         js = calendario(ed, int(t[:4]), cache)
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"ogol {t} (edição {ed}): {len(js)} jogos, {sum(1 for j in js if j['rodada'])} com rodada", flush=True)
+
+
+def transfermarkt() -> None:
+    """transfermarkt (ALB1): o calendário da 2023/24 (gesamtspielplan), a 2ª fonte de data e hora para a data dos 4 jogos com a hora desconhecida do ogol (19:00 e 21:00 de Brasília)
+    (25/12/2026). A página fica em data/coleta/alb-1/transfermarkt/; o importador lê a data e a hora (Europe/Berlin)."""
+    url = f"https://www.transfermarkt.com/x/gesamtspielplan/wettbewerb/ALB1?saison_id=2023"
+    d = pegar(url, DADOS / "transfermarkt" / "gesamtspielplan_2023.html", espera=3.0)
+    print(f"transfermarkt 2023/24: {len(d or b'')} bytes", flush=True)
 
 
 if __name__ == "__main__":

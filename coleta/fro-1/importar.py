@@ -71,7 +71,13 @@ OGOL_AVISOS: dict[str, list[str]] = defaultdict(list)
 SEM_PLACAR_OGOL: dict[str, list[dict]] = defaultdict(list)
 OGOL_CLUBE_ERRADO: dict[tuple, tuple[str, str]] = {}
 CLUBE_OGOL_JOGO: dict[str, tuple[str, str, str]] = {}
-CORRIGE_RODADA: dict[str, tuple[int, str]] = {}
+CORRIGE_RODADA: dict[str, tuple[int, str]] = {
+    # 2009: o ogol troca as rodadas dos dois ÍF x B68 (e põe os dois em 21/06). A RSSSF (far09.html) dá ÍF 3-2 B68 na
+    # rodada 4 (26/04, a data que o pacote já usa, com a dos outros 4 jogos da rodada no ogol) e B68 2-1 ÍF na 13 (21/06,
+    # com os outros jogos da rodada 13 no ogol)
+    "740300": (4, "a RSSSF dá o ÍF 3-2 B68 na rodada 4, em 26/04 (far09.html); o ogol, na 13"),
+    "740257": (13, "a RSSSF dá o B68 2-1 ÍF na rodada 13, em 21/06 (far09.html); o ogol, na 4"),
+}
 COMPLETA_FD: set = set()
 TRIANGULAR: set = set()
 EXCLUI_CLUBE: dict[str, tuple] = {}
@@ -415,6 +421,9 @@ def carregar_ogol(t: str) -> list[dict]:
             o = dict(o, mandante=o["visitante"], visitante=o["mandante"], gols_mandante=mando[2], gols_visitante=mando[3])
         r = re.match(r"^R(\d+)$", o["fase"] or "")
         rod = CORRIGE_RODADA.get(str(o["id"]))
+        if rod:
+            OGOL_AVISOS[t].append(f"{o['mandante']} x {o['visitante']} ({o['data']}): rodada {rod[0]} no lugar da "
+                                  f"{o.get('rodada')} ({rod[1]})")
         if corr:   # (o placar só muda quando o motivo diz)
             ob = f"{o_q} corrigid{'a' if o_q == 'data' else 'o'}: {corr[3]}"
         res.append({"data": o["data"], "hora": hora_ogol(t, o, m, v), "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
@@ -598,6 +607,14 @@ RODADAS_RS: dict[str, list[dict]] = {}
 ANULADOS_RS: dict[str, list[dict]] = defaultdict(list)
 
 
+def data_entre(iv: tuple[str, str]) -> str:
+    """D-228: "data entre 28 e 29/06"; se atravessa o mês, "data entre 28/06 e 05/07"."""
+    d1, d2 = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if d1.month == d2.month:
+        return f"data entre {d1.day} e {d2.day}/{d2.month:02d}"
+    return f"data entre {d1:%d/%m} e {d2:%d/%m}"
+
+
 def rodadas_rsssf(t: str) -> list[dict]:
     """Os jogos da liga, rodada a rodada, na página da temporada da RSSSF (rsssf_fro.jogos): só a liga (e, desde 2022, os
     grupos finais, rodadas 23 a 27); os desempates depois da tabela ficam em desempates_rsssf."""
@@ -614,7 +631,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
                 continue
             res.append({"secao": "", "rodada": j["rodada"], "data": j["data"], "a": j["m"], "b": j["v"], "gm": j["gm"],
                         "gv": j["gv"], "nota": j["nota"], "awd": j["awd"], "gols_txt": j["gols_txt"],
-                        "autores": j.get("autores"), "venc_awd": j.get("venc_awd")})
+                        "autores": j.get("autores"), "venc_awd": j.get("venc_awd"), "intervalo": j.get("intervalo")})
         RODADAS_RS[t] = res
     return RODADAS_RS[t]
 
@@ -748,6 +765,9 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if not j["data"] and r.get("intervalo"):   # D-228: a rodada de vários dias fica sem data, com o intervalo
+            j["obs"] = "; ".join(x for x in (j["obs"], f"{data_entre(r['intervalo'])} (a página dá só o intervalo)") if x)
+            j["_iv"] = True
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award", r["nota"]):
             j["especial"] = "awd"
@@ -887,6 +907,10 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
                      "oficiais: " + "; ".join(f"{x['m']} {x['gm']}-{x['gv']} {x['v']} ({x['data'] or 'sem data'})"
                                               for x in ANULADOS_RS[t]))
     sem = [r for r in rs if not r.get("_j")]
+    n_iv = sum(1 for e in etapas for j in e["jogos"] if j.get("_iv"))
+    if n_iv:   # (D-228: marca)
+        ocorr.append(f"{n_iv} jogos de rodadas de vários dias na RSSSF (\"Round 9 [Jun 28,29]\", sem o dia de cada jogo; "
+                     f"D-228): sem data, com o intervalo na observação")
     ocorr.append(f"RSSSF rodada a rodada: {casados} de {total} jogos da matriz com a rodada"
                  f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)"
                  + (f"; {len(sem)} jogos da RSSSF sem par na matriz (ex.: {sem[0]['a']} {sem[0]['gm']}-{sem[0]['gv']} "

@@ -6,6 +6,8 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 
 **Total:** 16314 jogos (8355 com data, 5580 com a hora local), 40670 gols, 51 clubes. ESPN de 2016/17 a 2024/25 (os lances, com os autores dos gols e os cartões, só em 2020/21).
 
+**Hora:** a hora local de Israel (PE-T1, `coleta/comum-europa/fuso.py`): 3439 pelo ogol e 2141 pela ESPN (2106 delas iguais à do ogol). Ordem da PE-57 (Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data (que não tem a liga), depois o ogol. A ESPN e o ogol dão horas diferentes em 29 jogos (fica a da ESPN; lista nas ocorrências da temporada). A hora desconhecida do ogol e a hora local antes das 08:00 não entram.
+
 **Fontes:**
 - ogol (zerozero, "liga-israelita"): base dos jogos desde 1985/86, com data, hora (no horário de Brasília; no pacote, a hora local de Israel) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-isr-1/`;
 - Wikipédia (en): matriz de resultados (base dos jogos de 1949/50 a 1984/85, sem datas; depois, conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);
@@ -568,7 +570,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 
 ### 2016/17
 
-- sem ocorrências
+- 4 jogos com a hora da ESPN diferente da do ogol (fica a da ESPN, PE-57): Hapoel Be'er Sheva x Maccabi Tel Aviv (2016-10-30: ESPN 21:00, ogol 22:00; fica 21:00); Maccabi Petah Tikva x Hapoel Ironi Kiryat Shmona (2016-10-30: ESPN 19:00, ogol 20:00; fica 19:00); Beitar Jerusalem x Bnei Yehuda Tel Aviv (2016-10-31: ESPN 20:30, ogol 21:30; fica 20:30); Hapoel Tel Aviv x Bnei Yehuda Tel Aviv (2017-04-01: ESPN 18:05, ogol 18:00; fica 18:05)
 
 ### 2017/18
 
@@ -576,10 +578,12 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - placar diferente na ESPN — Hapoel Acre x Maccabi Petah Tikva (2017-11-25): 0-3, ESPN 0-1
 - placar diferente na ESPN — Bnei Sakhnin x Hapoel Acre (2017-12-16): 2-1, ESPN 0-1
 - placar diferente na ESPN — F.C. Ashdod x Hapoel Ironi Kiryat Shmona (2018-05-13): 1-2, ESPN 0-0
+- 10 jogos com a hora da ESPN diferente da do ogol (fica a da ESPN, PE-57): Maccabi Netanya x Hapoel Acre (2017-08-26: ESPN 20:15, ogol 20:00; fica 20:15); Hapoel Ironi Ashkelon x Hapoel Acre (2017-09-16: ESPN 19:30, ogol 20:00; fica 19:30); Hapoel Acre x Bnei Yehuda Tel Aviv (2017-09-23: ESPN 18:00, ogol 20:00; fica 18:00); Maccabi Tel Aviv x Hapoel Acre (2017-10-29: ESPN 20:10, ogol 20:00; fica 20:10); Hapoel Acre x Maccabi Petah Tikva (2017-11-25: ESPN 20:30, ogol 18:00; fica 20:30); e mais 5
 
 ### 2018/19
 
 - placar diferente na ESPN — Bnei Sakhnin x F.C. Ashdod (2018-11-12): 4-3, ESPN 4-1
+- 5 jogos com a hora da ESPN diferente da do ogol (fica a da ESPN, PE-57): Hapoel Hadera x Hapoel Tel Aviv (2018-08-25: ESPN 18:45, ogol 18:00; fica 18:45); Bnei Sakhnin x Hapoel Hadera (2018-09-29: ESPN 18:45, ogol 21:45; fica 18:45); Beitar Jerusalem x Bnei Sakhnin (2019-03-31: ESPN 20:30, ogol 19:30; fica 20:30); Maccabi Petah Tikva x Hapoel Ra'anana (2019-03-31: ESPN 19:00, ogol 18:00; fica 19:00); Hapoel Haifa x Hapoel Tel Aviv (2019-04-01: ESPN 20:30, ogol 19:30; fica 20:30)
 
 ### 2019/20
 
@@ -593,6 +597,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - placar diferente na ESPN — Hapoel Ironi Kiryat Shmona x Sektzia Ness Ziona (2020-07-02): 1-0, ESPN 0-0
 - placar diferente na ESPN — Maccabi Netanya x Hapoel Kfar Saba (2020-07-02): 0-1, ESPN 0-0
 - placar diferente na ESPN — F.C. Ashdod x Hapoel Hadera (2020-07-02): 3-1, ESPN 0-0
+- 9 jogos com a hora da ESPN diferente da do ogol (fica a da ESPN, PE-57): Bnei Yehuda Tel Aviv x Beitar Jerusalem (2019-10-27: ESPN 20:15, ogol 21:15; fica 20:15); Sektzia Ness Ziona x Hapoel Hadera (2019-10-27: ESPN 19:00, ogol 20:00; fica 19:00); Maccabi Tel Aviv x Hapoel Be'er Sheva (2019-10-28: ESPN 20:15, ogol 21:15; fica 20:15); Beitar Jerusalem x Hapoel Be'er Sheva (2020-05-30: ESPN 20:45, ogol 20:15; fica 20:45); Bnei Yehuda Tel Aviv x Hapoel Kfar Saba (2020-06-01: ESPN 20:15, ogol 19:15; fica 20:15); e mais 4
 
 ### 2020/21
 
@@ -622,6 +627,7 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 - tabela da RSSSF x jogos — Hapoel Be'er Sheva tabela [35, 24, 7, 4, 75, 28, 78] jogos [36, 24, 8, 4, 75, 28, 78] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Bnei Sakhnin tabela [32, 10, 6, 16, 26, 44, 36] jogos [33, 10, 7, 16, 26, 44, 36] (a tabela da Wikipédia fecha com os jogos)
 - artilheiro por dois clubes na temporada (Hapoel H.\Maccabi H.): fica o primeiro, Hapoel Haifa
+- 1 jogo com a hora da ESPN diferente da do ogol (fica a da ESPN, PE-57): Beitar Jerusalem x Maccabi Haifa (2024-10-22: ESPN 19:30, ogol 21:30; fica 19:30)
 
 ### 2025/26
 

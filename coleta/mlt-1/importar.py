@@ -683,6 +683,10 @@ def etapa_rs(secao: str, etapas: list[dict]) -> dict | None:
     return None
 
 
+# D-228: as contas da regra do intervalo de datas, para o relatório
+N_D228: Counter = Counter()
+
+
 def externos_rsssf(t: str, etapas: list[dict], cs: set, ocorr: list[str]) -> tuple[list[dict], list[dict]]:
     """Os jogos das rodadas da RSSSF (a liga, por fase) e as decisões depois da tabela da página da temporada."""
     pg = pagina_rsssf(t)
@@ -831,6 +835,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
                 j = _jogo(x["m"], x["v"], x["gm"], x["gv"], e["fase"], e["grupo"], fonte=fonte, nm=x["nm"], nv=x["nv"],
                           obs=f"jogo que a matriz da Wikipédia não tem: placar d{'o' if fonte == 'ogol' else 'a'} {fonte}")
                 j["data"], j["rodada"] = x.get("data"), x.get("rodada")
+                if fonte == "RSSSF" and x.get("intervalo"):
+                    j["_iv"] = x["intervalo"]   # (D-228)
                 j["hora"] = x.get("hora") if fonte == "ogol" else None
                 j["fonte_id"] = f"ogol:{x['id']}" if x.get("id") else None
                 if x.get("nota") and re.search(r"(?i)award", x["nota"]):
@@ -847,6 +853,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
         for j, x, tipo in pares:
             n_casados += 1
             j.setdefault("ext", {})[fonte] = (x["gm"], x["gv"], tipo)
+            if fonte == "RSSSF" and x.get("intervalo"):
+                j["_iv"] = x["intervalo"]   # (D-228: a RSSSF dá só o intervalo de datas da rodada)
             if com_data:
                 if x.get("data") and (not j["data"] or fonte == "ogol"):
                     if j["data"] and j["data"] != x["data"]:
@@ -1682,6 +1690,18 @@ def main() -> None:
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis") if x_)
             if j.get("data_outra"):
                 obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá a data {j['data_outra']}") if x_)
+            iv = j.get("_iv")
+            if iv:   # D-228 (Guilherme, 25/12/2026): a RSSSF dá só o intervalo de datas ("Round 3 [Sep 7,8,9]")
+                N_D228["sob intervalo"] += 1
+                if not j["data"]:
+                    obs = "; ".join(x_ for x_ in (obs, rsssf_mlt.texto_intervalo(iv)) if x_)
+                    N_D228["sem data"] += 1
+                else:
+                    N_D228["data exata de outra fonte"] += 1
+                    if not iv[0] <= j["data"] <= iv[1]:
+                        N_D228["fora do intervalo"] += 1
+                        obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá só o intervalo (entre {rsssf_mlt.dias_intervalo(iv)}); "
+                                                           "a data de outra fonte, que fica, cai fora dele") if x_)
             tab["partidas"].append({
                 "id": pid, "temporada": t, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
                 "hora": j["hora"], "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
@@ -1854,6 +1874,11 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "de desempate da Wikipédia); esses jogos ficam só com o placar da matriz. Em 1996/97 e 1997/98 a RSSSF dá os dias "
         "da rodada (\"[Aug 24,25,26]\"), e só 31 e 21 jogos têm a data; em 1992/93 a RSSSF tem as datas, mas sem o mando "
         "(86 dos 90 jogos casados pelo par e pelo placar).",
+        f"- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** {N_D228['sob intervalo']} jogos de 1996/97 e 1997/98 "
+        "com só os dias da rodada na RSSSF (\"Round 1 [Aug 24,25,26]\", \"Round 2 [Sep 5-7]\", \"Round 6 [Oct 15, Nov 8, "
+        f"Dec 3]\"): {N_D228['sem data']} sem data, com \"data entre ... (a página dá só o intervalo)\" na observação (do "
+        f"1º ao último dia do colchete), e {N_D228['data exata de outra fonte']} com a data exata de outra fonte "
+        f"({N_D228['fora do intervalo']} fora do intervalo); nessas temporadas não há o ogol nem as fichas da Wikipédia.",
         "- **Rodadas antes de 1995/96:** não há (1993/94: a matriz da RSSSF, sem rodada).",
         "- **2010/11, 2011/12 e 2025/26:** a RSSSF só tem as tabelas; a data, a hora e a rodada são as do ogol, sem a 3ª "
         "fonte do placar.",

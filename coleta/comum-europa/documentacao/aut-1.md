@@ -205,7 +205,8 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).
-- **Datas conferidas:** cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
+- **Datas conferidas:** cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
+- **Rodadas com só o intervalo de datas na RSSSF** ("Round 9 [Sep 14,15]", 159 jogos de 1996/97 e 1997/98; D-228): todos ficam com o dia exato do ogol; o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.
 
 ## 9. Pendências
 
@@ -215,7 +216,7 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 
 - Autores dos gols e cartões só onde a ESPN cobre.
 - De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
-- Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte.
+- Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte. Nas rodadas em que a RSSSF dá só o intervalo de datas ("Round 9 [Sep 14,15]"; 159 jogos de 1996/97 e 1997/98), fica o dia exato do ogol (D-228); o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97, em 11/03/1997 pelo ogol, 8 e 9/03 pela RSSSF) leva a observação.
 - Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).
 - A hora é a local de Viena (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde 1998/99; de 1911/12 a 1964/65 o ogol já dá a hora local e ela fica como vem; de 1965/66 a 1997/98 não há hora.
 

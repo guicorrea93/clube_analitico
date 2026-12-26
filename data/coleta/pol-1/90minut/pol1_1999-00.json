@@ -8,6 +8,7 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "16 lipca, 19:00 (8000)",
+"id_mecz": "3692",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -20,6 +21,11 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "17 lipca, 16:00 (3000)",
+"id_mecz": "3693",
+"linhas": [
+"Tomasz Dawidowski 4 (k), Tomasz Sokołowski II 36, Paweł Kryszałowicz 60 - Adam Kompała 19, 45",
+"W 65. minucie Tomasz Dawidowski (Amica Wronki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -32,6 +38,10 @@
 "hora": "16:30",
 "publico": 3500,
 "resto": "17 lipca, 16:30 (3500)",
+"id_mecz": "3694",
+"linhas": [
+"Moses Molongo 26, Zbigniew Grzybowski 72 - Maciej Żurawski 82 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -44,6 +54,10 @@
 "hora": "16:30",
 "publico": 4500,
 "resto": "17 lipca, 16:30 (4500)",
+"id_mecz": "3695",
+"linhas": [
+"Maciej Bykowski 89"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -56,6 +70,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "17 lipca, 16:30 (2500)",
+"id_mecz": "3696",
+"linhas": [
+"Bogdan Prusek 19 - Robert Dymkowski 64, Dariusz Fornalak 83 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -68,6 +86,7 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "17 lipca, 18:00 (8000)",
+"id_mecz": "3697",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -80,6 +99,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "18 lipca, 16:00 (5000)",
+"id_mecz": "3698",
+"linhas": [
+"Tomasz Frankowski 13, Ryszard Czerwiec 26, Sławomir Paluch 40"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -92,6 +115,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "21 lipca, 18:00 (2000)",
+"id_mecz": "3699",
+"linhas": [
+"Radosław Michalski 34 - Jacek Dąbrowski 87"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -104,6 +131,10 @@
 "hora": "16:00",
 "publico": 6000,
 "resto": "24 lipca, 16:00 (6000)",
+"id_mecz": "3700",
+"linhas": [
+"Bartosz Jurkowski 26 (k), Aidas Preikšaitis 47, Tomas Ramelis 49, 90, Paweł Holc 90 - Grzegorz Matlak 24, Tomasz Rybarczyk 51"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -116,6 +147,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "24 lipca, 16:30 (3000)",
+"id_mecz": "3701",
+"linhas": [
+"Ireneusz Kowalski 9, Moses Molongo 48 - Paweł Kryszałowicz 13, Mariusz Kukiełka 36"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -128,6 +163,10 @@
 "hora": "16:30",
 "publico": 3217,
 "resto": "24 lipca, 16:30 (3217)",
+"id_mecz": "3702",
+"linhas": [
+"Krzysztof Bizacki 5, 76, Piotr Włodarczyk 23, 56 - Dariusz Gęsior 7"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -140,6 +179,10 @@
 "hora": "16:30",
 "publico": 4866,
 "resto": "24 lipca, 16:30 (4866)",
+"id_mecz": "3703",
+"linhas": [
+"Austin Hamlet 72"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -152,6 +195,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "24 lipca, 18:00 (6000)",
+"id_mecz": "3704",
+"linhas": [
+"Piotr Rocki 2, Robert Kolasa 25 - Bartosz Karwan 16, Maciej Sawicki 61"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -164,6 +211,10 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "24 lipca, 19:00 (8000)",
+"id_mecz": "3705",
+"linhas": [
+"Maciej Żurawski 23 - Robert Dymkowski 25"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -176,6 +227,11 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "25 lipca, 17:00 (7000)",
+"id_mecz": "3706",
+"linhas": [
+"Tomasz Frankowski 20, Olgierd Moskalewicz 38, Sékou Dramé 51 (s) - Mieczysław Agafon 81",
+"W 65. minucie Tomasz Frankowski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -188,6 +244,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "25 sierpnia, 17:00 (1000)",
+"id_mecz": "3738",
+"linhas": [
+"Tomasz Moskal 24, 66 (k), Emmanuel Olisadebe 33, 90 - Robert Sierka 44"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -200,6 +260,10 @@
 "hora": "16:00",
 "publico": 5500,
 "resto": "31 lipca, 16:00 (5500)",
+"id_mecz": "3707",
+"linhas": [
+"Paweł Miąszkiewicz 20, Mariusz Nosal 23"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -212,6 +276,10 @@
 "hora": "16:30",
 "publico": 3200,
 "resto": "31 lipca, 16:30 (3200)",
+"id_mecz": "3708",
+"linhas": [
+"Jacek Matyja 28, Piotr Jegor 69, Łukasz Sosin 78 - Adam Kompała 23, 45, Piotr Rocki 72"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -224,6 +292,10 @@
 "hora": "16:30",
 "publico": 5000,
 "resto": "31 lipca, 16:30 (5000)",
+"id_mecz": "3709",
+"linhas": [
+"Marian Janoszka 16 - Jarosław Potok 50, Bartłomiej Jamróz 81"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -236,6 +308,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "31 lipca, 16:30 (2000)",
+"id_mecz": "3710",
+"linhas": [
+"Tomasz Moskal 71"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -248,6 +324,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "31 lipca, 17:00 (8000)",
+"id_mecz": "3711",
+"linhas": [
+"Rafał Piotrowski 55, Robert Dymkowski 78 (k), Leszek Pokładowski 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -260,6 +340,11 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "31 lipca, 18:00 (5000)",
+"id_mecz": "3712",
+"linhas": [
+"Tomasz Sokołowski II 68",
+"W 77. minucie Dariusz Jackiewicz (Amica Wronki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -272,6 +357,10 @@
 "hora": "19:00",
 "publico": 5000,
 "resto": "31 lipca, 19:00 (5000)",
+"id_mecz": "3713",
+"linhas": [
+"Piotr Mosór 5, Sylwester Czereszewski 48 (k) - Maciej Nuckowski 8, Radosław Jasiński 67 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -284,6 +373,10 @@
 "hora": "20:00",
 "publico": 3500,
 "resto": "31 lipca, 20:00 (3500)",
+"id_mecz": "3714",
+"linhas": [
+"Dariusz Gęsior 19, Artur Wichniarek 40 (k), 89 - Marek Zając 4, Olgierd Moskalewicz 27, Tomasz Frankowski 50, 73"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -296,6 +389,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "6 sierpnia, 16:00 (4000)",
+"id_mecz": "3715",
+"linhas": [
+"Marek Zając 10, Tomasz Frankowski 56"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -308,6 +405,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "6 sierpnia, 18:00 (3500)",
+"id_mecz": "3716",
+"linhas": [
+"Tomasz Dawidowski 55 - Sylwester Czereszewski 21 (k), Marcin Mięciel 24"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -320,6 +421,10 @@
 "hora": "16:30",
 "publico": 3500,
 "resto": "7 sierpnia, 16:30 (3500)",
+"id_mecz": "3717",
+"linhas": [
+"Robert Bubnowicz 5"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -332,6 +437,11 @@
 "hora": "16:30",
 "publico": 2965,
 "resto": "7 sierpnia, 16:30 (2965)",
+"id_mecz": "3718",
+"linhas": [
+"Krzysztof Bizacki 6, Zbigniew Małachowski 38 (s), Maciej Mizia 82 (k), Damian Gorawski 84 - Krzysztof Zagórski 2",
+"W 28. minucie Piotr Włodarczyk (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -344,6 +454,10 @@
 "hora": "17:00",
 "publico": 2700,
 "resto": "7 sierpnia, 17:00 (2700)",
+"id_mecz": "3719",
+"linhas": [
+"Michał Probierz 1, Adam Kompała 54, 87 (k), Shingi Kawondera 81 - Robert Wilk 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -356,6 +470,10 @@
 "hora": "17:30",
 "publico": 800,
 "resto": "7 sierpnia, 17:30 (800)",
+"id_mecz": "3720",
+"linhas": [
+"Emmanuel Olisadebe 14, 23, Tomasz Moskal 57, Igor Gołaszewski 80"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -368,6 +486,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "7 sierpnia, 18:00 (4000)",
+"id_mecz": "3721",
+"linhas": [
+"Maciej Żurawski 39 - Maciej Bykowski 8, Cezary Kucharski 68"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -380,6 +502,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "27 października, 18:00 (8000)",
+"id_mecz": "3838",
+"linhas": [
+"Zbigniew Wyciszkiewicz 41, Tomasz Wieszczycki 90 - Tomasz Kiełbowicz 8, 25, Marcin Zając 83"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -392,6 +518,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "14 sierpnia, 16:00 (4000)",
+"id_mecz": "3722",
+"linhas": [
+"Waldemar Adamczyk 43 (k), 60 - Paweł Pasik 52"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -404,6 +534,10 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "14 sierpnia, 16:00 (8000)",
+"id_mecz": "3723",
+"linhas": [
+"Robert Dymkowski 26 - Piotr Włodarczyk 19"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -416,6 +550,7 @@
 "hora": "16:00",
 "publico": 9000,
 "resto": "14 sierpnia, 16:00 (9000)",
+"id_mecz": "3724",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -428,6 +563,10 @@
 "hora": "16:30",
 "publico": 2600,
 "resto": "14 sierpnia, 16:30 (2600)",
+"id_mecz": "3725",
+"linhas": [
+"Tomasz Sokołowski II 76, Paweł Kryszałowicz 86"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -440,6 +579,10 @@
 "hora": "16:30",
 "publico": 4500,
 "resto": "14 sierpnia, 16:30 (4500)",
+"id_mecz": "3726",
+"linhas": [
+"Rafał Oprzondek 18"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -452,6 +595,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "14 sierpnia, 16:30 (4000)",
+"id_mecz": "3727",
+"linhas": [
+"Grzegorz Motyka 65 - Olgierd Moskalewicz 66, Marek Zając 82"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -464,6 +611,10 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "15 sierpnia, 17:30 (5000)",
+"id_mecz": "3728",
+"linhas": [
+"Jacek Zieliński II 30 - Justin Nnorom 70"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -476,6 +627,10 @@
 "hora": "19:00",
 "publico": 3128,
 "resto": "15 sierpnia, 19:00 (3128)",
+"id_mecz": "3729",
+"linhas": [
+"Rafał Pawlak 32 - Piotr Gierczak 78"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -488,6 +643,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "21 sierpnia, 16:00 (3000)",
+"id_mecz": "3730",
+"linhas": [
+"Radosław Jasiński 33"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -500,6 +659,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "21 sierpnia, 16:00 (2500)",
+"id_mecz": "3731",
+"linhas": [
+"Paweł Kryszałowicz 4, Mariusz Kukiełka 65 - Dariusz Romuzga 42"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -512,6 +675,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "21 sierpnia, 16:00 (3000)",
+"id_mecz": "3732",
+"linhas": [
+"Maciej Scherfchen 62 - Mariusz Pawlak 19, Maciej Mielcarz 38 (s), Igor Gołaszewski 54"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -524,6 +691,10 @@
 "hora": "16:30",
 "publico": 3894,
 "resto": "21 sierpnia, 16:30 (3894)",
+"id_mecz": "3733",
+"linhas": [
+"Marek Saganowski 44 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -536,6 +707,10 @@
 "hora": "16:30",
 "publico": 4200,
 "resto": "21 sierpnia, 16:30 (4200)",
+"id_mecz": "3734",
+"linhas": [
+"Grzegorz Bonk 9, 72, Piotr Gierczak 33, 61, 65"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -548,6 +723,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "21 sierpnia, 17:30 (3000)",
+"id_mecz": "3735",
+"linhas": [
+"Tomasz Sokołowski I 7 - Przemysław Pluta 57"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -560,6 +739,10 @@
 "hora": "16:00",
 "publico": 4098,
 "resto": "22 sierpnia, 16:00 (4098)",
+"id_mecz": "3736",
+"linhas": [
+"Bartłomiej Jamróz 36, Sławomir Paluch 37, Rafał Kwieciński 60"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -572,6 +755,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "22 sierpnia, 17:00 (4500)",
+"id_mecz": "3737",
+"linhas": [
+"Olgierd Moskalewicz 50 - Rafał Piotrowski 79"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -584,6 +771,10 @@
 "hora": "16:00",
 "publico": 10000,
 "resto": "28 sierpnia, 16:00 ( 10 000 )",
+"id_mecz": "3739",
+"linhas": [
+"Bartosz Jurkowski 64 (k) - Mariusz Jop 85"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -596,6 +787,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "28 sierpnia, 16:30 (3000)",
+"id_mecz": "3740",
+"linhas": [
+"Marian Janoszka 59"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -608,6 +803,10 @@
 "hora": "16:30",
 "publico": 1500,
 "resto": "28 sierpnia, 16:30 (1500)",
+"id_mecz": "3741",
+"linhas": [
+"Adam Kompała 5, 75"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -620,6 +819,7 @@
 "hora": "17:00",
 "publico": 11000,
 "resto": "28 sierpnia, 17:00 ( 11 000 )",
+"id_mecz": "3742",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -632,6 +832,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "28 sierpnia, 17:00 (3000)",
+"id_mecz": "3743",
+"linhas": [
+"Maciej Mizia 37, 87"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -644,6 +848,10 @@
 "hora": "16:00",
 "publico": 2700,
 "resto": "29 sierpnia, 16:00 (2700)",
+"id_mecz": "3744",
+"linhas": [
+"Piotr Jegor 22 (k), Łukasz Sosin 26, 59, Mirosław Staniek 34"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -656,6 +864,10 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "29 sierpnia, 16:00 (8000)",
+"id_mecz": "3745",
+"linhas": [
+"Paweł Miąszkiewicz 17, Mariusz Nosal 37, Mieczysław Agafon 55 - Jacek Magiera 78"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -668,6 +880,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "29 sierpnia, 19:00 (2000)",
+"id_mecz": "3746",
+"linhas": [
+"Artur Wichniarek 4 (k), 89 (k), Daniel Bogusz 53 - Tomasz Dawidowski 73, 83 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -680,6 +896,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "11 września, 16:00 (2000)",
+"id_mecz": "3763",
+"linhas": [
+"Tomasz Dawidowski 21 (k) - Rafał Jarosz 49"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -692,6 +912,10 @@
 "hora": "16:00",
 "publico": 2900,
 "resto": "11 września, 16:00 (2900)",
+"id_mecz": "3764",
+"linhas": [
+"Jacek Matyja 36 - Paweł Miąszkiewicz 7, Waldemar Adamczyk 19"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -704,6 +928,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "11 września, 17:00 (1000)",
+"id_mecz": "3765",
+"linhas": [
+"Rafał Majka 32"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -716,6 +944,10 @@
 "hora": "18:00",
 "publico": 3916,
 "resto": "11 września, 18:00 (3916)",
+"id_mecz": "3766",
+"linhas": [
+"Robert Górski 45 - Bartosz Jurkowski 83 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -728,6 +960,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "11 września, 19:00 (7000)",
+"id_mecz": "3767",
+"linhas": [
+"Marcin Mięciel 37, Sylwester Czereszewski 75 - Marcin Zając 25"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -740,6 +976,10 @@
 "hora": "14:30",
 "publico": 7000,
 "resto": "12 września, 14:30 (7000)",
+"id_mecz": "3768",
+"linhas": [
+"Kazimierz Węgrzyn 59, Olgierd Moskalewicz 66 - Igor Gołaszewski 6, Emmanuel Olisadebe 29, Piotr Dziewicki 75"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -752,6 +992,10 @@
 "hora": "16:30",
 "publico": 5300,
 "resto": "12 września, 16:30 (5300)",
+"id_mecz": "3769",
+"linhas": [
+"Grzegorz Bonk 51, Adam Kompała 77 - Artur Bugaj 50, Dariusz Fornalak 59 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -764,6 +1008,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "12 września, 18:00 (6000)",
+"id_mecz": "3770",
+"linhas": [
+"Krzysztof Piskuła 28 (k) - Sławomir Paluch 18, Krzysztof Bizacki 68"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -776,6 +1024,11 @@
 "hora": "14:00",
 "publico": 8336,
 "resto": "18 września, 14:00 (8336)",
+"id_mecz": "3773",
+"linhas": [
+"Krzysztof Bizacki 89 - Grzegorz Pater 65",
+"W 89. minucie Rafał Szwed (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -788,6 +1041,10 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "18 września, 16:00 (8000)",
+"id_mecz": "3774",
+"linhas": [
+"Maciej Bykowski 17"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -800,6 +1057,10 @@
 "hora": "16:00",
 "publico": 1550,
 "resto": "18 września, 16:00 (1550)",
+"id_mecz": "3775",
+"linhas": [
+"Igor Gołaszewski 65"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -812,6 +1073,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "18 września, 17:00 (5000)",
+"id_mecz": "3776",
+"linhas": [
+"Bartosz Ława 86"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -824,6 +1089,10 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "19 września, 16:00 (7000)",
+"id_mecz": "3777",
+"linhas": [
+"Mieczysław Agafon 39, Waldemar Adamczyk 86 - Maciej Żurawski 90 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -836,6 +1105,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "19 września, 16:00 (2500)",
+"id_mecz": "3778",
+"linhas": [
+"Piotr Bielak 4 - Piotr Dubiela 79"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -848,6 +1121,10 @@
 "hora": "16:30",
 "publico": 1766,
 "resto": "19 września, 16:30 (1766)",
+"id_mecz": "3779",
+"linhas": [
+"Dariusz Gęsior 80 - Łukasz Sosin 9"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -860,6 +1137,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "19 września, 16:30 (4000)",
+"id_mecz": "3780",
+"linhas": [
+"Tomasz Grozmani 43 - Bartosz Karwan 27"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -872,6 +1153,10 @@
 "hora": "16:00",
 "publico": 1800,
 "resto": "25 września, 16:00 (1800)",
+"id_mecz": "3782",
+"linhas": [
+"Maciej Nuckowski 3, Dariusz Żuraw 52"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -884,6 +1169,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "25 września, 16:00 (2000)",
+"id_mecz": "3783",
+"linhas": [
+"Dmytro Koszakow 18, Dariusz Jackiewicz 54 - Robert Dymkowski 31, Ryszard Remień 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -896,6 +1185,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "25 września, 16:00 (3000)",
+"id_mecz": "3784",
+"linhas": [
+"W 50. minucie Piotr Jegor (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -908,6 +1201,7 @@
 "hora": "16:00",
 "publico": 6500,
 "resto": "25 września, 16:00 (6500)",
+"id_mecz": "3785",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -920,6 +1214,10 @@
 "hora": "16:30",
 "publico": 4412,
 "resto": "25 września, 16:30 (4412)",
+"id_mecz": "3786",
+"linhas": [
+"Austin Hamlet 30, Robert Górski 58 - Bartłomiej Jamróz 41, Łukasz Surma 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -932,6 +1230,10 @@
 "hora": "18:30",
 "publico": 3700,
 "resto": "25 września, 18:30 (3700)",
+"id_mecz": "3787",
+"linhas": [
+"Emmanuel Ekwueme 76"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -944,6 +1246,10 @@
 "hora": "16:30",
 "publico": 6000,
 "resto": "26 września, 16:30 (6000)",
+"id_mecz": "3788",
+"linhas": [
+"Maciej Żurawski 38, 45, Krzysztof Piskuła 54, Jacek Kubicki 78 - Tomasz Frankowski 20"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -956,6 +1262,10 @@
 "hora": "19:00",
 "publico": 6000,
 "resto": "26 września, 19:00 (6000)",
+"id_mecz": "3789",
+"linhas": [
+"Sylwester Czereszewski 13, 16 (k), 50, Bartosz Karwan 84, Jacek Bednarz 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -968,6 +1278,10 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "2 października, 14:00 (5000)",
+"id_mecz": "3790",
+"linhas": [
+"Wojciech Myszor 38, 47 - Mariusz Nosal 15"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -980,6 +1294,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "2 października, 14:00 (2500)",
+"id_mecz": "3791",
+"linhas": [
+"Mariusz Lewandowski 4 (s) - Jacek Manuszewski 88"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -992,6 +1310,10 @@
 "hora": "15:00",
 "publico": 1000,
 "resto": "2 października, 15:00 (1000)",
+"id_mecz": "3792",
+"linhas": [
+"Łukasz Sosin 40"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1004,6 +1326,10 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "2 października, 15:00 (5000)",
+"id_mecz": "3793",
+"linhas": [
+"Ryszard Czerwiec 43"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1016,6 +1342,10 @@
 "hora": "16:00",
 "publico": 6908,
 "resto": "2 października, 16:00 (6908)",
+"id_mecz": "3794",
+"linhas": [
+"Rafał Kwieciński 25, Piotr Włodarczyk 30 - Grzegorz Bonk 14"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1028,6 +1358,10 @@
 "hora": "12:00",
 "publico": 8000,
 "resto": "3 października, 12:00 (8000)",
+"id_mecz": "3795",
+"linhas": [
+"Marcin Szulik 88 - Paweł Pęczak 68"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1040,6 +1374,10 @@
 "hora": "15:30",
 "publico": 8000,
 "resto": "3 października, 15:30 (8000)",
+"id_mecz": "3796",
+"linhas": [
+"Paweł Drumlak 31, Ferdinand Chi Fon 52 - Sylwester Czereszewski 36, 83 (k), Jacek Bednarz 51, Adam Majewski 67"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1052,6 +1390,11 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "3 października, 17:00 (3500)",
+"id_mecz": "3797",
+"linhas": [
+"Sławomir Gula 15, Artur Wichniarek 51 - Jarosław Maćkiewicz 28, Krzysztof Piskuła 66",
+"W 90. minucie Artur Wichniarek (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1064,6 +1407,10 @@
 "hora": "14:00",
 "publico": 1000,
 "resto": "16 października, 14:00 (1000)",
+"id_mecz": "3822",
+"linhas": [
+"Dariusz Jackiewicz 47, Paweł Kryszałowicz 74, Mariusz Kukiełka 77 (k), Grzegorz Król 90, Kostiantyn Panin 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1076,6 +1423,10 @@
 "hora": "14:30",
 "publico": 2500,
 "resto": "16 października, 14:30 (2500)",
+"id_mecz": "3823",
+"linhas": [
+"Maciej Faltyński 28 (s)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1088,6 +1439,10 @@
 "hora": "15:00",
 "publico": 2300,
 "resto": "16 października, 15:00 (2300)",
+"id_mecz": "3824",
+"linhas": [
+"Justin Evans 10 - Bogdan Prusek 77"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1100,6 +1455,10 @@
 "hora": "16:00",
 "publico": 2936,
 "resto": "16 października, 16:00 (2936)",
+"id_mecz": "3825",
+"linhas": [
+"Adam Kompała 51"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1112,6 +1471,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "16 października, 17:00 (4000)",
+"id_mecz": "3826",
+"linhas": [
+"Jacek Kubicki 34 - Jacek Paszulewicz 48"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1124,6 +1487,10 @@
 "hora": "18:05",
 "publico": 6500,
 "resto": "16 października, 18:05 (6500)",
+"id_mecz": "3827",
+"linhas": [
+"Cezary Kucharski 30 (s), Sylwester Czereszewski 42, Marcin Mięciel 64, Mariusz Śrutwa 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1136,6 +1503,7 @@
 "hora": "14:00",
 "publico": 3500,
 "resto": "17 października, 14:00 (3500)",
+"id_mecz": "3828",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1148,6 +1516,11 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "17 października, 18:00 (2500)",
+"id_mecz": "3829",
+"linhas": [
+"Dariusz Gęsior 39, Artur Wichniarek 59 - Marian Janoszka 67",
+"W 57. minucie Dariusz Gęsior (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1160,6 +1533,10 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "23 października, 12:00 (2000)",
+"id_mecz": "3830",
+"linhas": [
+"Dariusz Fornalak 13 (k), Paweł Drumlak 38 - Mariusz Nosal 58 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1172,6 +1549,10 @@
 "hora": "13:00",
 "publico": 5000,
 "resto": "23 października, 13:00 (5000)",
+"id_mecz": "3831",
+"linhas": [
+"Tomas Ramelis 42, Artur Januszewski 52 - Łukasz Sosin 63 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1184,6 +1565,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "23 października, 14:00 (4000)",
+"id_mecz": "3832",
+"linhas": [
+"Marian Janoszka 43, Rafał Jarosz 55, Wojciech Grzyb 67, 69 - Sławomir Suchomski 65"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1196,6 +1581,10 @@
 "hora": "16:00",
 "publico": 3461,
 "resto": "23 października, 16:00 (3461)",
+"id_mecz": "3833",
+"linhas": [
+"Jacek Paszulewicz 16, Tomasz Wieszczycki 45 - Piotr Gierczak 52, 54"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1208,6 +1597,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "24 października, 14:00 (1500)",
+"id_mecz": "3834",
+"linhas": [
+"Grzegorz Motyka 90 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1220,6 +1613,10 @@
 "hora": "14:30",
 "publico": 3500,
 "resto": "24 października, 14:30 (3500)",
+"id_mecz": "3835",
+"linhas": [
+"Arkadiusz Bąk 90 (k) - Marcin Mięciel 7"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1232,6 +1629,10 @@
 "hora": "14:30",
 "publico": 4500,
 "resto": "24 października, 14:30 (4500)",
+"id_mecz": "3836",
+"linhas": [
+"Brasília 5, Kazimierz Moskal 54, Tomasz Kulawik 88, Mariusz Jop 89"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1244,6 +1645,10 @@
 "hora": "16:00",
 "publico": 3200,
 "resto": "24 października, 16:00 (3200)",
+"id_mecz": "3837",
+"linhas": [
+"Piotr Włodarczyk 76 - Mariusz Kukiełka 56"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1256,6 +1661,10 @@
 "hora": "13:30",
 "publico": 3500,
 "resto": "30 października, 13:30 (3500)",
+"id_mecz": "3839",
+"linhas": [
+"Wojciech Myszor 65, Robert Sierka 86"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1268,6 +1677,10 @@
 "hora": "14:00",
 "publico": 3500,
 "resto": "30 października, 14:00 (3500)",
+"id_mecz": "3840",
+"linhas": [
+"Piotr Jegor 40, Jan Woś 45, 74 - Piotr Dziewicki 88"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1280,6 +1693,7 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "30 października, 16:00 (3000)",
+"id_mecz": "3841",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1292,6 +1706,10 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "30 października, 16:00 (7000)",
+"id_mecz": "3842",
+"linhas": [
+"Mariusz Nosal 45 (k) - Bartosz Jurkowski 85 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1304,6 +1722,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "30 października, 17:00 (3500)",
+"id_mecz": "3843",
+"linhas": [
+"Jacek Kubicki 19 - Piotr Gierczak 86"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1316,6 +1738,10 @@
 "hora": "18:00",
 "publico": 2372,
 "resto": "30 października, 18:00 (2372)",
+"id_mecz": "3844",
+"linhas": [
+"Łukasz Masłowski 89 - Dariusz Szubert 33, 66"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1328,6 +1754,11 @@
 "hora": "18:05",
 "publico": 8000,
 "resto": "30 października, 18:05 (8000)",
+"id_mecz": "3845",
+"linhas": [
+"Sylwester Czereszewski 27, Mariusz Śrutwa 49, 77 - Rafał Kwieciński 78",
+"W 27. minucie Sylwester Czereszewski (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1340,6 +1771,10 @@
 "hora": "14:00",
 "publico": 2000,
 "resto": "31 października, 14:00 (2000)",
+"id_mecz": "3846",
+"linhas": [
+"Jacek Manuszewski 30"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1352,6 +1787,7 @@
 "hora": "18:00",
 "publico": 2308,
 "resto": "5 listopada, 18:00 (2308)",
+"id_mecz": "3847",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1364,6 +1800,11 @@
 "hora": "12:00",
 "publico": 1200,
 "resto": "6 listopada, 12:00 (1200)",
+"id_mecz": "3848",
+"linhas": [
+"Arkadiusz Kaliszan 13, Jarosław Mazurkiewicz 46",
+"na boisku 2-0, zbyt wielu (czterech) obcokrajowców w drużynie Petro"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1376,6 +1817,10 @@
 "hora": "14:30",
 "publico": 9000,
 "resto": "6 listopada, 14:30 (9000)",
+"id_mecz": "3849",
+"linhas": [
+"Rafał Piotrowski 36, Dariusz Szubert 64, Leszek Pokładowski 73, Bartosz Ława 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1388,6 +1833,10 @@
 "hora": "16:00",
 "publico": 3976,
 "resto": "6 listopada, 16:00 (3976)",
+"id_mecz": "3850",
+"linhas": [
+"Krzysztof Bizacki 50 (k), 64 (k), Marcin Folga 75 - Łukasz Sosin 85"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1400,6 +1849,10 @@
 "hora": "13:00",
 "publico": 4000,
 "resto": "7 listopada, 13:00 (4000)",
+"id_mecz": "3851",
+"linhas": [
+"Jarosław Araszkiewicz 52 - Paweł Kaczorowski 65, Krzysztof Piskuła 88"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1412,6 +1865,10 @@
 "hora": "13:00",
 "publico": 8000,
 "resto": "7 listopada, 13:00 (8000)",
+"id_mecz": "3852",
+"linhas": [
+"Cezary Kucharski 8, 53 - Daniel Bogusz 5, Sławomir Gula 51"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1424,6 +1881,10 @@
 "hora": "13:30",
 "publico": 8000,
 "resto": "7 listopada, 13:30 (8000)",
+"id_mecz": "3853",
+"linhas": [
+"Radosław Kałużny 31 - Artur Sarnat 90 (s)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1436,6 +1897,10 @@
 "hora": "17:30",
 "publico": 0,
 "resto": "7 listopada, 17:30 (0)",
+"id_mecz": "3854",
+"linhas": [
+"Zbigniew Wyciszkiewicz 28, Tomasz Wieszczycki 45, Batata 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1448,6 +1913,10 @@
 "hora": "12:00",
 "publico": 6725,
 "resto": "4 marca, 12:00 (6725)",
+"id_mecz": "3855",
+"linhas": [
+"Zbigniew Wyciszkiewicz 29 - Tomasz Sokołowski I 18"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1460,6 +1929,10 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "4 marca, 14:00 (3000)",
+"id_mecz": "3856",
+"linhas": [
+"Bartosz Jurkowski 31 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1472,6 +1945,10 @@
 "hora": "14:30",
 "publico": 6000,
 "resto": "4 marca, 14:30 (6000)",
+"id_mecz": "3857",
+"linhas": [
+"Tomasz Frankowski 10, Maciej Żurawski 27, Grzegorz Pater 86 - Łukasz Sosin 43"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1484,6 +1961,11 @@
 "hora": "16:15",
 "publico": 4810,
 "resto": "4 marca, 16:15 (4810)",
+"id_mecz": "3858",
+"linhas": [
+"Krzysztof Bizacki 15 (k), 50, Bartłomiej Jamróz 26 - Vahan Gevorgyan 89",
+"W 83. minucie Krzysztof Bizacki (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1496,6 +1978,10 @@
 "hora": "16:30",
 "publico": 2572,
 "resto": "4 marca, 16:30 (2572)",
+"id_mecz": "3859",
+"linhas": [
+"Adam Kompała 43 (k) - Dariusz Jackiewicz 72, Grzegorz Król 86, 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1508,6 +1994,10 @@
 "hora": "12:00",
 "publico": 3000,
 "resto": "5 marca, 12:00 (3000)",
+"id_mecz": "3860",
+"linhas": [
+"Sławomir Suchomski 45, 62"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1520,6 +2010,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "5 marca, 14:00 (4000)",
+"id_mecz": "3861",
+"linhas": [
+"Tomasz Kiełbowicz 48"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1532,6 +2026,10 @@
 "hora": "15:00",
 "publico": 15000,
 "resto": "5 marca, 15:00 ( 15 000 )",
+"id_mecz": "3862",
+"linhas": [
+"Dariusz Szubert 3"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1544,6 +2042,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "11 marca, 14:00 (2500)",
+"id_mecz": "3871",
+"linhas": [
+"Emmanuel Olisadebe 13, Tomasz Kiełbowicz 68"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1556,6 +2058,10 @@
 "hora": "15:00",
 "publico": 13000,
 "resto": "11 marca, 15:00 ( 13 000 )",
+"id_mecz": "3872",
+"linhas": [
+"Ferdinand Chi Fon 46, Bartosz Ława 56, Robert Dymkowski 70, Dariusz Fornalak 90 (k) - Jarosław Maćkiewicz 44, Bartosz Ślusarski 83, Sławomir Suchomski 89 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1568,6 +2074,10 @@
 "hora": "15:00",
 "publico": 1000,
 "resto": "11 marca, 15:00 (1000)",
+"id_mecz": "3873",
+"linhas": [
+"Rafał Witkowski 33, 72, Krzysztof Kłosiński 61 - Marcin Szulik 16, Cezary Kucharski 30"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1580,6 +2090,7 @@
 "hora": "18:10",
 "publico": 8000,
 "resto": "11 marca, 18:10 (8000)",
+"id_mecz": "3874",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1592,6 +2103,10 @@
 "hora": "14:00",
 "publico": 6000,
 "resto": "12 marca, 14:00 (6000)",
+"id_mecz": "3875",
+"linhas": [
+"Kamil Szarnecki 75 - Tomasz Frankowski 70"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1604,6 +2119,10 @@
 "hora": "14:00",
 "publico": 3100,
 "resto": "12 marca, 14:00 (3100)",
+"id_mecz": "3876",
+"linhas": [
+"Paweł Sibik 48 (k), Michał Chałbiński 63"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1616,6 +2135,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "12 marca, 15:00 (3000)",
+"id_mecz": "3877",
+"linhas": [
+"Rafał Pawlak 42"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1628,6 +2151,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "12 marca, 16:00 (1000)",
+"id_mecz": "3878",
+"linhas": [
+"Dariusz Jackiewicz 12 - Jerzy Podbrożny 25 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1640,6 +2167,10 @@
 "hora": "15:00",
 "publico": 2000,
 "resto": "15 marca, 15:00 (2000)",
+"id_mecz": "3879",
+"linhas": [
+"Arkadiusz Bąk 59"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1652,6 +2183,10 @@
 "hora": "15:00",
 "publico": 1500,
 "resto": "15 marca, 15:00 (1500)",
+"id_mecz": "3880",
+"linhas": [
+"Daniel Dubicki 17, Ireneusz Kowalski 39 - Marcin Mięciel 68, Rafał Majka 79 (s), Marek Citko 85"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1664,6 +2199,10 @@
 "hora": "15:00",
 "publico": 1500,
 "resto": "15 marca, 15:00 (1500)",
+"id_mecz": "3881",
+"linhas": [
+"Austin Hamlet 5 - Radosław Sobolewski 16, Vahan Gevorgyan 21"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1676,6 +2215,10 @@
 "hora": "15:15",
 "publico": 6000,
 "resto": "15 marca, 15:15 (6000)",
+"id_mecz": "3882",
+"linhas": [
+"Tomasz Frankowski 3, Marek Zając 14, Maciej Żurawski 42 - Robertas Poškus 28"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1688,6 +2231,10 @@
 "hora": "15:15",
 "publico": 2000,
 "resto": "15 marca, 15:15 (2000)",
+"id_mecz": "3883",
+"linhas": [
+"Paweł Holc 2 - Dariusz Dźwigała 29"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1700,6 +2247,10 @@
 "hora": "16:00",
 "publico": 2734,
 "resto": "15 marca, 16:00 (2734)",
+"id_mecz": "3884",
+"linhas": [
+"Bartłomiej Jamróz 89, Mariusz Śrutwa 90 (k) - Rafał Jarosz 72"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1712,6 +2263,11 @@
 "hora": "16:30",
 "publico": 2200,
 "resto": "15 marca, 16:30 (2200)",
+"id_mecz": "3885",
+"linhas": [
+"Łukasz Sosin 47, Paweł Sibik 90",
+"W 36. minucie Adam Kompała (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1724,6 +2280,10 @@
 "hora": "18:00",
 "publico": 2900,
 "resto": "15 marca, 18:00 (2900)",
+"id_mecz": "3886",
+"linhas": [
+"Sławomir Suchomski 64 (k), Bartosz Ślusarski 85 - Paweł Kryszałowicz 25"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1736,6 +2296,10 @@
 "hora": "14:00",
 "publico": 3500,
 "resto": "18 marca, 14:00 (3500)",
+"id_mecz": "3887",
+"linhas": [
+"Paweł Holc 9 - Paweł Bocian 57"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1748,6 +2312,10 @@
 "hora": "14:00",
 "publico": 5500,
 "resto": "18 marca, 14:00 (5500)",
+"id_mecz": "3888",
+"linhas": [
+"Mariusz Nosal 59"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1760,6 +2328,10 @@
 "hora": "14:30",
 "publico": 3500,
 "resto": "18 marca, 14:30 (3500)",
+"id_mecz": "3889",
+"linhas": [
+"Piotr Nikodem 19, Wojciech Grzyb 53, Robert Sierka 62, Józef Żymańczyk 90 - Wojciech Grzyb 73 (s)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1772,6 +2344,10 @@
 "hora": "15:00",
 "publico": 2000,
 "resto": "18 marca, 15:00 (2000)",
+"id_mecz": "3890",
+"linhas": [
+"Krzysztof Bizacki 31, 82, Mariusz Śrutwa 52"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1784,6 +2360,10 @@
 "hora": "15:00",
 "publico": 2460,
 "resto": "18 marca, 15:00 (2460)",
+"id_mecz": "3891",
+"linhas": [
+"Paweł Sibik 18 - Daniel Dubicki 64"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1796,6 +2376,10 @@
 "hora": "16:00",
 "publico": 19300,
 "resto": "18 marca, 16:00 ( 19 300 )",
+"id_mecz": "3892",
+"linhas": [
+"Gražvydas Mikulėnas 66, Arkadiusz Bąk 72"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1808,6 +2392,10 @@
 "hora": "18:10",
 "publico": 10000,
 "resto": "18 marca, 18:10 ( 10 000 )",
+"id_mecz": "3893",
+"linhas": [
+"Sylwester Czereszewski 70, 79"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1820,6 +2408,10 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "19 marca, 15:00 (4000)",
+"id_mecz": "3894",
+"linhas": [
+"Robertas Poškus 21, 33"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1832,6 +2424,10 @@
 "hora": "12:00",
 "publico": 14000,
 "resto": "25 marca, 12:00 ( 14 000 )",
+"id_mecz": "3897",
+"linhas": [
+"Sławomir Suchomski 82 (k) - Bartosz Karwan 83, Michał Goliński 88 (s)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1844,6 +2440,11 @@
 "hora": "15:00",
 "publico": 4200,
 "resto": "25 marca, 15:00 (4200)",
+"id_mecz": "3898",
+"linhas": [
+"Tomasz Wieszczycki 59 (k), 67",
+"W 41. minucie Arkadiusz Bąk (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1856,6 +2457,10 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "25 marca, 15:00 (5000)",
+"id_mecz": "3899",
+"linhas": [
+"Kazimierz Węgrzyn 20, Brasília 29, Marek Zając 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1868,6 +2473,10 @@
 "hora": "15:00",
 "publico": 1848,
 "resto": "25 marca, 15:00 (1848)",
+"id_mecz": "3900",
+"linhas": [
+"Marek Saganowski 83"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1880,6 +2489,10 @@
 "hora": "16:00",
 "publico": 3604,
 "resto": "25 marca, 16:00 (3604)",
+"id_mecz": "3901",
+"linhas": [
+"Piotr Włodarczyk 2, Bartłomiej Jamróz 85 - Rafał Piotrowski 21, Dariusz Szubert 24"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1892,6 +2505,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "25 marca, 16:30 (2000)",
+"id_mecz": "3902",
+"linhas": [
+"Rafał Pawlak 83"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1904,6 +2521,10 @@
 "hora": "16:30",
 "publico": 1500,
 "resto": "25 marca, 16:30 (1500)",
+"id_mecz": "3903",
+"linhas": [
+"Paweł Kryszałowicz 36"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1916,6 +2537,10 @@
 "hora": "14:00",
 "publico": 4500,
 "resto": "26 marca, 14:00 (4500)",
+"id_mecz": "3904",
+"linhas": [
+"Rafał Majka 8, Jerzy Podbrożny 33, 54, Daniel Dubicki 36, Dariusz Żuraw 61"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1928,6 +2553,10 @@
 "hora": "13:30",
 "publico": 15000,
 "resto": "1 kwietnia, 13:30 ( 15 000 )",
+"id_mecz": "3905",
+"linhas": [
+"Robert Dymkowski 17, Paweł Drumlak 56, Maciej Faltyński 63 - Olgierd Moskalewicz 15, Radosław Kałużny 49, Tomasz Frankowski 76"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1940,6 +2569,10 @@
 "hora": "14:00",
 "publico": 1200,
 "resto": "1 kwietnia, 14:00 (1200)",
+"id_mecz": "3906",
+"linhas": [
+"Emmanuel Olisadebe 28, 54, Tomasz Wieszczycki 32, 46, Tomasz Ciesielski 67"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1952,6 +2585,7 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "1 kwietnia, 14:00 (4000)",
+"id_mecz": "3907",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1964,6 +2598,10 @@
 "hora": "15:00",
 "publico": 4200,
 "resto": "1 kwietnia, 15:00 (4200)",
+"id_mecz": "3908",
+"linhas": [
+"Rafał Siadaczka 34, Jacek Bednarz 78"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1976,6 +2614,7 @@
 "hora": "15:00",
 "publico": 3500,
 "resto": "1 kwietnia, 15:00 (3500)",
+"id_mecz": "3909",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -1988,6 +2627,10 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "1 kwietnia, 15:30 (4000)",
+"id_mecz": "3910",
+"linhas": [
+"Robert Sierka 83"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2000,6 +2643,10 @@
 "hora": "16:00",
 "publico": 800,
 "resto": "1 kwietnia, 16:00 (800)",
+"id_mecz": "3911",
+"linhas": [
+"Maciej Nuckowski 83, Krzysztof Kłosiński 90 - Cláudio Milar 37"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2012,6 +2659,10 @@
 "hora": "16:30",
 "publico": 1385,
 "resto": "1 kwietnia, 16:30 (1385)",
+"id_mecz": "3912",
+"linhas": [
+"Rafał Pawlak 2, 87 (k) - Daniel Dubicki 5"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2024,6 +2675,10 @@
 "hora": "20:00",
 "publico": 1500,
 "resto": "7 kwietnia, 20:00 (1500)",
+"id_mecz": "3915",
+"linhas": [
+"Remigiusz Sobociński 50, Grzegorz Król 64"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2036,6 +2691,10 @@
 "hora": "14:00",
 "publico": 6021,
 "resto": "8 kwietnia, 14:00 (6021)",
+"id_mecz": "3916",
+"linhas": [
+"Krzysztof Bizacki 24, 37 - Tomasz Szuflita 34 (s), Marcin Baszczyński 41 (s)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2048,6 +2707,10 @@
 "hora": "14:30",
 "publico": 3500,
 "resto": "8 kwietnia, 14:30 (3500)",
+"id_mecz": "3917",
+"linhas": [
+"Olgierd Moskalewicz 40, Radosław Kałużny 55, Maciej Żurawski 77, 84 - Piotr Zajączkowski 70, Bartosz Jurkowski 75 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2060,6 +2723,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "8 kwietnia, 16:00 (4000)",
+"id_mecz": "3918",
+"linhas": [
+"Paweł Sibik 22"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2072,6 +2739,10 @@
 "hora": "16:30",
 "publico": 5202,
 "resto": "8 kwietnia, 16:30 (5202)",
+"id_mecz": "3919",
+"linhas": [
+"Adam Kompała 80 (k) - Bogdan Prusek 30, Krzysztof Kłosiński 52"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2084,6 +2755,10 @@
 "hora": "16:30",
 "publico": 2359,
 "resto": "8 kwietnia, 16:30 (2359)",
+"id_mecz": "3920",
+"linhas": [
+"Łukasz Madej 5, Rafał Grzelak 7, Artur Kościuk 37, Marek Saganowski 67 - Dariusz Dźwigała 9, 26, Ferdinand Chi Fon 79"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2096,6 +2771,10 @@
 "hora": "18:10",
 "publico": 10000,
 "resto": "8 kwietnia, 18:10 ( 10 000 )",
+"id_mecz": "3921",
+"linhas": [
+"Marcin Mięciel 45"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2108,6 +2787,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "9 kwietnia, 14:00 (2500)",
+"id_mecz": "3922",
+"linhas": [
+"Jerzy Podbrożny 6, 90, Zbigniew Grzybowski 73 - Rafał Jarosz 3, 10, Krzysztof Markowski 36"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2120,6 +2803,10 @@
 "hora": "15:00",
 "publico": 4200,
 "resto": "15 kwietnia, 15:00 (4200)",
+"id_mecz": "3927",
+"linhas": [
+"Mirosław Staniek 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2132,6 +2819,10 @@
 "hora": "16:00",
 "publico": 4909,
 "resto": "15 kwietnia, 16:00 (4909)",
+"id_mecz": "3928",
+"linhas": [
+"Piotr Włodarczyk 23, 85"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2144,6 +2835,10 @@
 "hora": "16:00",
 "publico": 6000,
 "resto": "15 kwietnia, 16:00 (6000)",
+"id_mecz": "3929",
+"linhas": [
+"Paweł Holc 45"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2156,6 +2851,11 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "15 kwietnia, 16:00 (3500)",
+"id_mecz": "3930",
+"linhas": [
+"Rafał Andraszak 12, Paweł Kryszałowicz 25, 90",
+"W 49. minucie Bartłomiej Wilk (Ruch Radzionków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2168,6 +2868,11 @@
 "hora": "16:30",
 "publico": 15000,
 "resto": "15 kwietnia, 16:30 ( 15 000 )",
+"id_mecz": "3931",
+"linhas": [
+"Rafał Szwed 34",
+"W 87. minucie Dariusz Fornalak (Pogoń Szczecin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2180,6 +2885,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "15 kwietnia, 20:00 ( 10 000 )",
+"id_mecz": "3932",
+"linhas": [
+"Marcin Zając 16, 34, Dariusz Gęsior 90 - Sylwester Czereszewski 19, Marcin Mięciel 58"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2192,6 +2901,10 @@
 "hora": "14:00",
 "publico": 6000,
 "resto": "16 kwietnia, 14:00 (6000)",
+"id_mecz": "3933",
+"linhas": [
+"Mateusz Bartczak 87, Tomasz Kiełbowicz 90 - Arkadiusz Bąk 36 (s)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2204,6 +2917,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "16 kwietnia, 16:00 (2500)",
+"id_mecz": "3934",
+"linhas": [
+"Jacek Kacprzak 5"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2216,6 +2933,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "21 kwietnia, 16:00 (3000)",
+"id_mecz": "3939",
+"linhas": [
+"Daniel Dubicki 42, Dariusz Żuraw 54, 69 - Robert Dymkowski 26"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2228,6 +2949,10 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "22 kwietnia, 12:00 (2000)",
+"id_mecz": "3940",
+"linhas": [
+"Emmanuel Olisadebe 27, Igor Gołaszewski 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2240,6 +2965,10 @@
 "hora": "14:30",
 "publico": 8000,
 "resto": "22 kwietnia, 14:30 (8000)",
+"id_mecz": "3941",
+"linhas": [
+"Kazimierz Węgrzyn 35, 49, Maciej Żurawski 56 (k), Tomasz Kulawik 89"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2252,6 +2981,10 @@
 "hora": "15:10",
 "publico": 6000,
 "resto": "22 kwietnia, 15:10 (6000)",
+"id_mecz": "3942",
+"linhas": [
+"Tomasz Jarzębowski 6, Adam Majewski 24, Sylwester Czereszewski 36, Bartosz Karwan 66 - Rafał Jarosz 41, 43"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2264,6 +2997,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "22 kwietnia, 16:30 (3000)",
+"id_mecz": "3943",
+"linhas": [
+"Tomasz Rybarczyk 80"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2276,6 +3013,10 @@
 "hora": "16:30",
 "publico": 2538,
 "resto": "22 kwietnia, 16:30 (2538)",
+"id_mecz": "3944",
+"linhas": [
+"Rafał Szwed 16"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2288,6 +3029,10 @@
 "hora": "16:30",
 "publico": 3500,
 "resto": "22 kwietnia, 16:30 (3500)",
+"id_mecz": "3945",
+"linhas": [
+"Michał Chałbiński 28, Bartłomiej Socha 83"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2300,6 +3045,10 @@
 "hora": "20:15",
 "publico": 15000,
 "resto": "10 maja, 20:15 ( 15 000 )",
+"id_mecz": "3964",
+"linhas": [
+"Jarosław Maćkiewicz 71"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2312,6 +3061,10 @@
 "hora": "14:30",
 "publico": 5500,
 "resto": "29 kwietnia, 14:30 (5500)",
+"id_mecz": "3947",
+"linhas": [
+"Tomasz Kulawik 43, Marek Zając 48"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2324,6 +3077,10 @@
 "hora": "15:00",
 "publico": 2842,
 "resto": "29 kwietnia, 15:00 (2842)",
+"id_mecz": "3948",
+"linhas": [
+"Maciej Mizia 37, Krzysztof Bizacki 45, Marcin Baszczyński 77"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2336,6 +3093,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "29 kwietnia, 16:00 (4000)",
+"id_mecz": "3949",
+"linhas": [
+"Arkadiusz Bąk 44"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2348,6 +3109,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "29 kwietnia, 16:00 (4000)",
+"id_mecz": "3950",
+"linhas": [
+"Cezary Kucharski 87 - Jacek Manuszewski 17"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2360,6 +3125,11 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "29 kwietnia, 16:00 (7000)",
+"id_mecz": "3951",
+"linhas": [
+"Paweł Kryszałowicz 26, 49, Remigiusz Sobociński 69",
+"W 37. minucie Dariusz Fornalak (Pogoń Szczecin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2372,6 +3142,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "29 kwietnia, 16:00 (3000)",
+"id_mecz": "3952",
+"linhas": [
+"Józef Żymańczyk 47, 62 - Michał Chałbiński 46"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2384,6 +3158,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "30 kwietnia, 14:00 (4000)",
+"id_mecz": "3953",
+"linhas": [
+"Jacek Kacprzak 79"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2396,6 +3174,10 @@
 "hora": "17:15",
 "publico": 3000,
 "resto": "17 maja, 17:15 (3000)",
+"id_mecz": "3975",
+"linhas": [
+"Jacek Magiera 41, Rafał Kaczmarczyk 54, Dariusz Gęsior 66, Artūras Steško 90 - Mariusz Nosal 60, 64 (k), Emeka Obidile 67"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2408,6 +3190,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "6 maja, 16:00 (3500)",
+"id_mecz": "3956",
+"linhas": [
+"Zbigniew Grzybowski 19, Paweł Pasik 73 - Tomasz Wieszczycki 90"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2420,6 +3206,10 @@
 "hora": "16:00",
 "publico": 7536,
 "resto": "6 maja, 16:00 (7536)",
+"id_mecz": "3957",
+"linhas": [
+"Adam Kompała 55 (k) - Mariusz Śrutwa 45, Sławomir Paluch 67"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2432,6 +3222,10 @@
 "hora": "16:30",
 "publico": 1200,
 "resto": "6 maja, 16:30 (1200)",
+"id_mecz": "3958",
+"linhas": [
+"Kazimierz Moskal 7, Arkadiusz Głowacki 53"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2444,6 +3238,10 @@
 "hora": "16:30",
 "publico": 2250,
 "resto": "6 maja, 16:30 (2250)",
+"id_mecz": "3959",
+"linhas": [
+"Jacek Kacprzak 30, Krzysztof Kłosiński 55"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2456,6 +3254,10 @@
 "hora": "20:15",
 "publico": 8000,
 "resto": "6 maja, 20:15 (8000)",
+"id_mecz": "3960",
+"linhas": [
+"Jarosław Maćkiewicz 12, Marek Szemoński 57, Sławomir Suchomski 68 (k) - Rafał Pawlak 25, 41, Daniel Bogusz 36, Sławomir Gula 52, 76"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2468,6 +3270,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "7 maja, 16:00 (4000)",
+"id_mecz": "3961",
+"linhas": [
+"Mariusz Nosal 54 - Józef Żymańczyk 5, Jacek Popek 36 (s), Wojciech Grzyb 66"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2480,6 +3286,10 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "7 maja, 17:30 (2000)",
+"id_mecz": "3962",
+"linhas": [
+"Grzegorz Król 19 - Cezary Kucharski 23"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2492,6 +3302,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "7 maja, 20:00 (6000)",
+"id_mecz": "3963",
+"linhas": [
+"Bartosz Karwan 10, Tomasz Sokołowski I 44, 77, Sylwester Czereszewski 82 (k), Mariusz Piekarski 86 - Paweł Drumlak 41"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2504,6 +3318,11 @@
 "hora": "16:00",
 "publico": 2772,
 "resto": "13 maja, 16:00 (2772)",
+"id_mecz": "3967",
+"linhas": [
+"Arkadiusz Klimek 40, Bogusław Lizak 88",
+"W 32. minucie Krzysztof Bizacki (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2516,6 +3335,10 @@
 "hora": "16:00",
 "publico": 9000,
 "resto": "13 maja, 16:00 (9000)",
+"id_mecz": "3968",
+"linhas": [
+"Piotr Matys 61"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2528,6 +3351,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "13 maja, 16:00 (3000)",
+"id_mecz": "3969",
+"linhas": [
+"Wojciech Grzyb 9, Robert Sierka 43, 90, Rafał Jarosz 63 - Robertas Poškus 26"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2540,6 +3367,10 @@
 "hora": "16:30",
 "publico": 15000,
 "resto": "13 maja, 16:30 ( 15 000 )",
+"id_mecz": "3970",
+"linhas": [
+"Marek Saganowski 14"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2552,6 +3383,7 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "13 maja, 17:00 (6000)",
+"id_mecz": "3971",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2564,6 +3396,10 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "14 maja, 14:00 (5000)",
+"id_mecz": "3972",
+"linhas": [
+"Igor Gołaszewski 35, Emmanuel Olisadebe 36, 77, Tomasz Kiełbowicz 89"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2576,6 +3412,10 @@
 "hora": "14:30",
 "publico": 5500,
 "resto": "14 maja, 14:30 (5500)",
+"id_mecz": "3973",
+"linhas": [
+"Tomasz Frankowski 6, 25, 45, 52, Arkadiusz Głowacki 59, Maciej Żurawski 77 - Adam Kompała 44 (k), 69 (k), Piotr Gierczak 84"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2588,6 +3428,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "14 maja, 16:30 (3000)",
+"id_mecz": "3974",
+"linhas": [
+"Jacek Kacprzak 4, Dmytro Koszakow 65, Piotr Piechniak 70 - Mirosław Budka 14"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2600,6 +3444,10 @@
 "hora": "20:00",
 "publico": 2000,
 "resto": "19 maja, 20:00 (2000)",
+"id_mecz": "3976",
+"linhas": [
+"Maxwell Kalu 72 - Piotr Włodarczyk 21, 58, 75, Sławomir Paluch 28"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2612,6 +3460,10 @@
 "hora": "11:00",
 "publico": 2500,
 "resto": "20 maja, 11:00 (2500)",
+"id_mecz": "3977",
+"linhas": [
+"Kamil Szarnecki 9, Mariusz Nosal 16, 38 (k) - Rafał Andruszko 57"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2624,6 +3476,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "20 maja, 16:00 (3500)",
+"id_mecz": "3978",
+"linhas": [
+"Arkadiusz Klimek 39, Jerzy Podbrożny 71 (k), Zbigniew Grzybowski 77 - Tomasz Frankowski 18, Kamil Kosowski 58"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2636,6 +3492,10 @@
 "hora": "16:30",
 "publico": 1500,
 "resto": "20 maja, 16:30 (1500)",
+"id_mecz": "3979",
+"linhas": [
+"Rafał Pawlak 45, 84 - Krzysztof Kłosiński 22, 39, Jarosław Araszkiewicz 52"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2648,6 +3508,10 @@
 "hora": "16:30",
 "publico": 1600,
 "resto": "20 maja, 16:30 (1600)",
+"id_mecz": "3980",
+"linhas": [
+"Michał Chałbiński 5, 29, Łukasz Sosin 63 - Paweł Holc 54"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2660,6 +3524,10 @@
 "hora": "18:10",
 "publico": 12000,
 "resto": "20 maja, 18:10 ( 12 000 )",
+"id_mecz": "3981",
+"linhas": [
+"Emmanuel Olisadebe 67, Tomasz Wieszczycki 73, Maciej Bykowski 77"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2672,6 +3540,10 @@
 "hora": "19:00",
 "publico": 1800,
 "resto": "20 maja, 19:00 (1800)",
+"id_mecz": "3982",
+"linhas": [
+"Adam Kompała 13, 42, Piotr Gierczak 35 - Marcin Krysiński 72"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2684,6 +3556,10 @@
 "hora": "20:15",
 "publico": 16000,
 "resto": "20 maja, 20:15 ( 16 000 )",
+"id_mecz": "3983",
+"linhas": [
+"Jarosław Maćkiewicz 12, 49, 53 - Tomasz Sobczak 30"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2696,6 +3572,11 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "24 maja, 17:00 (5000)",
+"id_mecz": "3984",
+"linhas": [
+"Jacek Matyja 3 (s), Mariusz Pawlak 9, Tomasz Kiełbowicz 18, Gražvydas Mikulėnas 85 - Michał Chałbiński 86",
+"W 11. minucie Maciej Bykowski (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2708,6 +3589,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "24 maja, 17:00 (4500)",
+"id_mecz": "3985",
+"linhas": [
+"Sylwester Czereszewski 17"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2720,6 +3605,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "24 maja, 17:00 (4500)",
+"id_mecz": "3986",
+"linhas": [
+"Radosław Kałużny 2 - Remigiusz Sobociński 69"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2732,6 +3621,11 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "24 maja, 17:00 (2000)",
+"id_mecz": "3987",
+"linhas": [
+"Dmytro Koszakow 16, Jacek Kacprzak 43 - Józef Żymańczyk 45",
+"W 72. minucie Rafał Witkowski (Dyskobolia Grodzisk Wielkopolski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2744,6 +3638,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "24 maja, 17:00 (4000)",
+"id_mecz": "3988",
+"linhas": [
+"Dariusz Dźwigała 30 (k), Rafał Andruszko 33 - Dariusz Gęsior 23, Robertas Poškus 27, Rafał Pawlak 42"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2756,6 +3654,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "24 maja, 17:00 (3000)",
+"id_mecz": "3989",
+"linhas": [
+"Marcin Szulik 60, Bartosz Jurkowski 71 (k) - Mariusz Nosal 30 (k), Kamil Szarnecki 50"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2768,6 +3670,10 @@
 "hora": "17:00",
 "publico": 1978,
 "resto": "24 maja, 17:00 (1978)",
+"id_mecz": "3990",
+"linhas": [
+"Robert Kolasa 29, Piotr Gierczak 55, Adam Kompała 75, 90 (k)"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2780,6 +3686,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "24 maja, 17:00 (8000)",
+"id_mecz": "3991",
+"linhas": [
+"Marek Saganowski 15, 73, Łukasz Madej 48, Zbigniew Wyciszkiewicz 84 - Dariusz Żuraw 51, Rafał Majka 82"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2792,6 +3702,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "28 maja, 17:00 ( 10 000 )",
+"id_mecz": "3992",
+"linhas": [
+"Tomasz Frankowski 33, 38"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2804,6 +3718,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "28 maja, 17:00 (6000)",
+"id_mecz": "3993",
+"linhas": [
+"Vahan Gevorgyan 38, Mariusz Nosal 80 - Igor Gołaszewski 86"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2816,6 +3734,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "28 maja, 17:00 (6000)",
+"id_mecz": "3994",
+"linhas": [
+"Marcin Malinowski 55, Paweł Sibik 81 - Łukasz Surma 39, Sławomir Paluch 84"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2828,6 +3750,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "28 maja, 17:00 (3000)",
+"id_mecz": "3995",
+"linhas": [
+"Arkadiusz Klimek 22, Jerzy Podbrożny 31 - Dariusz Marzec 44"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2840,6 +3766,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "28 maja, 17:00 (1500)",
+"id_mecz": "3996",
+"linhas": [
+"Krzysztof Piskuła 14 (k), Remigiusz Sobociński 67 - Cláudio Milar 51"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2852,6 +3782,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "28 maja, 17:00 (3000)",
+"id_mecz": "3997",
+"linhas": [
+"Marcin Zając 54, Dariusz Gęsior 71 - Cezary Kucharski 7, 14"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2864,6 +3798,7 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "28 maja, 17:00 ( 10 000 )",
+"id_mecz": "3998",
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 },
@@ -2876,6 +3811,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "28 maja, 17:00 (3000)",
+"id_mecz": "3999",
+"linhas": [
+"Tomasz Fornalik 35"
+],
 "pagina": "I liga 1999/2000",
 "url": "http://www.90minut.pl/liga/0/liga27.html"
 }

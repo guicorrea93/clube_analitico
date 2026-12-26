@@ -80,7 +80,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 ### 1996/97
 
 - Rad 1-2 Mladost Lučani: jogo a mais na matriz da Wikipédia (a RSSSF tem os 198 jogos da Liga IA, sem este; sem ele, as tabelas fecham): fora do pacote
-- RSSSF rodada a rodada: 396 de 396 jogos da matriz com a rodada (155 com a data); 2 jogos da RSSSF sem par na matriz (ex.: Loznica 0-0 Buducnost, rodada 33)
+- RSSSF rodada a rodada: 396 de 396 jogos da matriz com a rodada (155 com a data; 47 sem data, com o intervalo da rodada na observação, D-228); 2 jogos da RSSSF sem par na matriz (ex.: Loznica 0-0 Buducnost, rodada 33)
 - tabela (Liga IA) da Wikipédia x jogos — Proleter Zrenjanin tabela [33, 12, 6, 15, 48, 46, 42] jogos [33, 12, 6, 15, 48, 49, 42] (a tabela da RSSSF fecha com os jogos)
 
 ### 1997/98
@@ -89,7 +89,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - Rad x Čukarički (rodada 23): fica 2-1 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - Budućnost Podgorica x Čukarički (rodada 24): fica 2-1 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 2-0
 - Budućnost Podgorica x Hajduk Kula (rodada 26): fica 1-0 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 0-0
-- RSSSF rodada a rodada: 198 de 396 jogos da matriz com a rodada (51 com a data)
+- RSSSF rodada a rodada: 198 de 396 jogos da matriz com a rodada (51 com a data; 104 sem data, com o intervalo da rodada na observação, D-228)
 - tabela (Liga IB) da Wikipédia x jogos — OFK Beograd tabela [33, 19, 8, 6, 61, 34, 65] jogos [33, 19, 8, 6, 61, 35, 65]
 - tabela (Liga IB) da Wikipédia x jogos — Smederevo tabela [33, 19, 6, 8, 46, 23, 63] jogos [33, 19, 6, 8, 45, 23, 63]
 - tabela (Liga IB) da Wikipédia x jogos — Sutjeska Nikšić tabela [33, 8, 8, 17, 34, 43, 32] jogos [33, 8, 8, 17, 34, 44, 32]

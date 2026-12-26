@@ -4,7 +4,9 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 
 **Edições:** 87, de 1930 a 2025/26: os títulos oficiais da lista da RSSSF (albachamp.html, "Number of Wins (87; does not include tournaments 1939-1942)"): 1930 a 1934, 1936 e 1937; 1945 a 1961; 1962/63 a 1966/67; 1968; 1969/70 a 2025/26. Ficam de fora os torneios da ocupação italiana (1939, 1940 e 1942, que a federação não reconhece), a 1948/49 anulada (alba49.html; a de 1949 é a alba49a.html), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 13820 jogos (5828 com data, 6263 com rodada), 33206 gols (3909 com autor), 47 clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.
+**Total:** 13820 jogos (5741 com data, 6263 com rodada), 33206 gols (3909 com autor), 47 clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.
+
+**Intervalo de datas (D-228, 25/12/2026):** 143 jogos sob intervalo de datas nas rodadas da RSSSF (1996/97 a 1998/99: "Round 18 [Aug 2,3]", "Round 6 [Oct 17,18,20]"). Ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação, 95: os de 1996/97 (sem outra fonte) e os das rodadas em que o ogol põe todos os jogos do intervalo num dia só, o da rodada. Ficam com a data do ogol, que dá dias diferentes no intervalo, 48 (em 1998/99; 24 caem fora do intervalo, quase sempre 1 dia antes, e a observação diz).
 
 **Fontes:**
 - ogol (zerozero: "liga-albanesa"): base dos jogos desde 1997/98, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-alb-1/`; a 2026/27, para saber quem caiu em 2025/26;
@@ -612,16 +614,19 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 - Dinamo City x Skënderbeu (2-2): a RSSSF dá o jogo na outra casa (rodada 22, Skënderbeu x Olimpik); fica o mando da matriz da Wikipédia, com a rodada e a data da RSSSF
 - RSSSF rodada a rodada: 192 de 193 jogos da matriz com a rodada (32 com a data)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Albpetrol', 'Luftëtari'])
+- 8 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): 8 ficam sem data, com "data entre ..."
 
 ### 1997/98
 
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Partizani Tirana x Apolonia, ogol 1997-10-23, RSSSF 1997-10-15)
+- 72 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): 72 ficam sem data, com "data entre ..." (72 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
 
 ### 1998/99
 
 - Vllaznia x Elbasani (1999-05-11): fica 3-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 2-0, que fecha pior com as tabelas
 - 133 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Laçi x Vllaznia, ogol 1998-09-18, RSSSF 1998-09-19)
 - 239 jogos do ogol sem a rodada: a rodada da RSSSF (o mesmo par e o mesmo placar)
+- 63 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): 15 ficam sem data, com "data entre ..." (15 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada); 48 ficam com a data do ogol, que dá dias diferentes no intervalo (24 fora dele)
 
 ### 1999/00
 
@@ -793,11 +798,14 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 
 ### 2023/24
 
-- 4 jogos do ogol com a hora (de Brasília) depois da meia-noite na hora local, no dia seguinte (a hora que o ogol dá ao jogo sem horário): ficam sem hora, com a data do ogol, que pode estar um dia antes
+- Erzeni x Dinamo City: data corrigida para 2023-09-17 (a RSSSF (alba2024.html, 4ª rodada) e o transfermarkt dão 17/09/2023; o ogol dá 16/09 com a hora desconhecida (19:00 de Brasília, a meia-noite do dia 17 na Albânia))
+- Dinamo City x Teuta: data corrigida para 2023-10-22 (a RSSSF (alba2024.html, 9ª rodada) e o transfermarkt dão 22/10/2023; o ogol dá 21/10 com a hora desconhecida (21:00 de Brasília, a meia-noite do dia 22 na Albânia))
+- Vllaznia x Dinamo City: data corrigida para 2024-05-04 (a RSSSF (alba2024.html, 34ª rodada) e o transfermarkt dão 04/05/2024; o ogol dá 03/05 com a hora desconhecida (19:00 de Brasília, a meia-noite do dia 4 na Albânia))
+- Partizani Tirana x Skënderbeu: data corrigida para 2024-05-04 (a RSSSF (alba2024.html, 34ª rodada) e o transfermarkt dão 04/05/2024; o ogol dá 03/05 com a hora desconhecida (19:00 de Brasília, a meia-noite do dia 4 na Albânia))
 - decisão Vllaznia x Skënderbeu: a ficha da Wikipédia dá Skënderbeu 3-2 Vllaznia; fica a RSSSF (2-3)
 - decisão Egnatia x Partizani Tirana: a ficha da Wikipédia dá Partizani Tirana 0-1 Egnatia; fica a RSSSF (1-0)
 - 4 jogo(s) depois da tabela (fora dos números da liga): semifinal Partizani Tirana 1-0 Skënderbeu (2024-05-17); semifinal Egnatia 0-0 Vllaznia (2024-05-19); disputa do 3º lugar Vllaznia 2-3 Skënderbeu (2024-05-24); final Egnatia 1-0 Partizani Tirana (2024-05-26)
-- 9 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Laçi x Erzeni, ogol 2023-08-27, RSSSF 2023-08-26)
+- 5 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Laçi x Erzeni, ogol 2023-08-27, RSSSF 2023-08-26)
 - placar diferente na matriz da Wikipédia — Egnatia x Vllaznia: ogol 0-0, 0-1, 3-0; Wikipédia 3-0, 0-1
 - placar diferente na matriz da Wikipédia — Partizani Tirana x Egnatia: ogol 0-1, 1-1, 1-1; Wikipédia 1-1, 1-1
 - placar diferente na matriz da Wikipédia — Partizani Tirana x Skënderbeu: ogol 1-0, 1-0, 1-1; Wikipédia 1-1, 1-0

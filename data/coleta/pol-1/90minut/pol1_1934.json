@@ -260,6 +260,9 @@
 "hora": null,
 "publico": 2000,
 "resto": "3 maja (2000)",
+"linhas": [
+"na boisku 1-1"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -332,6 +335,9 @@
 "hora": "11:00",
 "publico": 1000,
 "resto": "13 maja, 11:00 (1000)",
+"linhas": [
+"na boisku 0-0"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1028,6 +1034,9 @@
 "hora": null,
 "publico": null,
 "resto": "2 września",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1088,6 +1097,9 @@
 "hora": null,
 "publico": null,
 "resto": "16 września",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1100,6 +1112,9 @@
 "hora": "12:00",
 "publico": null,
 "resto": "23 września, 12:00",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1208,6 +1223,9 @@
 "hora": null,
 "publico": null,
 "resto": "30 września",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1256,6 +1274,9 @@
 "hora": "14:30",
 "publico": null,
 "resto": "7 października, 14:30",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1328,6 +1349,9 @@
 "hora": null,
 "publico": null,
 "resto": "21 października",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1424,6 +1448,9 @@
 "hora": "12:00",
 "publico": null,
 "resto": "1 listopada, 12:00",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1496,6 +1523,9 @@
 "hora": "13:15",
 "publico": 2500,
 "resto": "11 listopada, 13:15 (2500)",
+"linhas": [
+"mecz przerwany w 85. minucie przy stanie 1-0"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 },
@@ -1568,6 +1598,9 @@
 "hora": "12:00",
 "publico": null,
 "resto": "25 listopada, 12:00",
+"linhas": [
+"nie odbył się"
+],
 "pagina": "Liga 1934",
 "url": "http://www.90minut.pl/liga/1/liga11143.html"
 }

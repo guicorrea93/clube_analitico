@@ -8,6 +8,7 @@
 "hora": "19:00",
 "publico": 17000,
 "resto": "10 sierpnia, 19:00 ( 17 000 )",
+"id_mecz": "515836",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -20,6 +21,10 @@
 "hora": "20:00",
 "publico": 14000,
 "resto": "8 sierpnia, 20:00 ( 14 000 )",
+"id_mecz": "515860",
+"linhas": [
+"Hernán Rengifo 45, Robert Lewandowski 67 - Tomasz Jarzębowski 49, Tomasz Wróbel 77, Luis Henríquez 81 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -32,6 +37,10 @@
 "hora": "20:00",
 "publico": 9000,
 "resto": "8 sierpnia, 20:00 (9000)",
+"id_mecz": "515874",
+"linhas": [
+"Bartłomiej Grzelak 11, Maciej Iwański 49 (k) - Marek Sokołowski 41, Daniel Mąka 44"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -44,6 +53,7 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "9 sierpnia, 14:00 (4000)",
+"id_mecz": "515895",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -56,6 +66,10 @@
 "hora": "18:00",
 "publico": 10000,
 "resto": "9 sierpnia, 18:00 ( 10 000 )",
+"id_mecz": "515947",
+"linhas": [
+"Paweł Brożek 62"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -68,6 +82,11 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "9 sierpnia, 20:00 (8000)",
+"id_mecz": "515974",
+"linhas": [
+"Vuk Sotirović 16 - Łukasz Trałka 56",
+"W 54. minucie Vuk Sotirović (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -80,6 +99,11 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "9 sierpnia, 16:00 (3000)",
+"id_mecz": "515978",
+"linhas": [
+"Krzysztof Kukulski 44, Paweł Gamla 68 (k)",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -92,6 +116,10 @@
 "hora": "19:00",
 "publico": 12000,
 "resto": "10 sierpnia, 19:00 ( 12 000 )",
+"id_mecz": "515997",
+"linhas": [
+"Dariusz Żuraw 51 - Éverton 71"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -104,6 +132,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "15 sierpnia, 18:00 (3500)",
+"id_mecz": "515789",
+"linhas": [
+"Dariusz Pawlusiński 6, 58"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -116,6 +148,10 @@
 "hora": "20:00",
 "publico": 3500,
 "resto": "16 sierpnia, 20:00 (3500)",
+"id_mecz": "515807",
+"linhas": [
+"Paweł Brożek 29, 89"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -128,6 +164,7 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "16 sierpnia, 16:00 (2500)",
+"id_mecz": "515825",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -140,6 +177,10 @@
 "hora": "17:00",
 "publico": 9000,
 "resto": "17 sierpnia, 17:00 (9000)",
+"id_mecz": "515847",
+"linhas": [
+"Manuel Arboleda 25, Semir Štilić 39 (k), Éverton 81 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -152,6 +193,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "17 sierpnia, 17:00 (5000)",
+"id_mecz": "515909",
+"linhas": [
+"Arkadiusz Aleksander 1, 26"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -164,6 +209,10 @@
 "hora": "20:00",
 "publico": 6500,
 "resto": "16 sierpnia, 20:00 (6500)",
+"id_mecz": "515928",
+"linhas": [
+"Marcin Zając 21, Martin Fabuš 66 - Andrzej Rybski 60"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -176,6 +225,11 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "15 sierpnia, 20:00 (7000)",
+"id_mecz": "515996",
+"linhas": [
+"Marcin Wachowicz 39",
+"W 42. minucie Bartosz Ława (Arka Gdynia) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -188,6 +242,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "16 sierpnia, 18:00 (3500)",
+"id_mecz": "516020",
+"linhas": [
+"Marek Bažík 77 (k) - Vuk Sotirović 64"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -200,6 +258,10 @@
 "hora": "18:15",
 "publico": 16000,
 "resto": "23 sierpnia, 18:15 ( 16 000 )",
+"id_mecz": "515861",
+"linhas": [
+"Robert Lewandowski 10, Bartosz Bosacki 58, Rafał Murawski 68"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -212,6 +274,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "24 sierpnia, 17:00 (4000)",
+"id_mecz": "515877",
+"linhas": [
+"Miroslav Radović 55, 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -224,6 +290,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "23 sierpnia, 20:00 (3000)",
+"id_mecz": "515889",
+"linhas": [
+"Mariusz Mowlik 17 (k) - Piotr Piechniak 48, Filip Ivanovski 85"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -236,6 +306,10 @@
 "hora": "20:00",
 "publico": 9000,
 "resto": "22 sierpnia, 20:00 (9000)",
+"id_mecz": "515932",
+"linhas": [
+"Marcin Sobczak 32, 77 - Jakub Zabłocki 13"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -248,6 +322,10 @@
 "hora": "20:00",
 "publico": 11000,
 "resto": "22 sierpnia, 20:00 ( 11 000 )",
+"id_mecz": "515935",
+"linhas": [
+"Paweł Brożek 27, Dariusz Pietrasiak 47 (s) - Cléber 69 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -260,6 +338,10 @@
 "hora": "15:00",
 "publico": 11000,
 "resto": "24 sierpnia, 15:00 ( 11 000 )",
+"id_mecz": "515948",
+"linhas": [
+"Marcin Kaczmarek 37, Maciej Kowalczyk 89"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -272,6 +354,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "23 sierpnia, 18:00 (6000)",
+"id_mecz": "515971",
+"linhas": [
+"Janusz Gancarczyk 15, 73, Sebastian Mila 38, Krzysztof Wołczek 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -284,6 +370,11 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "23 sierpnia, 16:00 (3000)",
+"id_mecz": "515991",
+"linhas": [
+"Stanisław Wróbel 50 - Zbigniew Zakrzewski 36, 39",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -296,6 +387,10 @@
 "hora": "19:30",
 "publico": 6500,
 "resto": "31 sierpnia, 19:30 (6500)",
+"id_mecz": "515792",
+"linhas": [
+"Dariusz Pawlusiński 25 (k) - Rafał Boguski 67"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -308,6 +403,10 @@
 "hora": "20:00",
 "publico": 3000,
 "resto": "29 sierpnia, 20:00 (3000)",
+"id_mecz": "515809",
+"linhas": [
+"Filip Ivanovski 21, 24, 67"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -320,6 +419,10 @@
 "hora": "17:45",
 "publico": 3000,
 "resto": "29 sierpnia, 17:45 (3000)",
+"id_mecz": "515819",
+"linhas": [
+"Dawid Jarka 56, Rafał Kujawa 70"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -332,6 +435,10 @@
 "hora": "17:00",
 "publico": 17000,
 "resto": "31 sierpnia, 17:00 ( 17 000 )",
+"id_mecz": "515833",
+"linhas": [
+"Takesure Chinyama 19, Sebastian Szałachowski 40, Roger 71"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -344,6 +451,10 @@
 "hora": "19:45",
 "publico": 8000,
 "resto": "30 sierpnia, 19:45 (8000)",
+"id_mecz": "515855",
+"linhas": [
+"Łukasz Tumicz 15, 66"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -356,6 +467,10 @@
 "hora": "17:30",
 "publico": 5800,
 "resto": "30 sierpnia, 17:30 (5800)",
+"id_mecz": "515911",
+"linhas": [
+"Maciej Korzym 15, Piotr Gierczak 37, Sławomir Szary 43 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -368,6 +483,10 @@
 "hora": "16:45",
 "publico": 13000,
 "resto": "31 sierpnia, 16:45 ( 13 000 )",
+"id_mecz": "515998",
+"linhas": [
+"Zbigniew Zakrzewski 32, 68 - Robert Lewandowski 23"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -380,6 +499,10 @@
 "hora": "15:15",
 "publico": 4000,
 "resto": "30 sierpnia, 15:15 (4000)",
+"id_mecz": "516019",
+"linhas": [
+"Marcin Komorowski 9, 41, 69, Hubert Jaromin 90 - Karol Piątek 61 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -392,6 +515,12 @@
 "hora": "16:45",
 "publico": 17000,
 "resto": "14 września, 16:45 ( 17 000 )",
+"id_mecz": "515840",
+"linhas": [
+"Piotr Madejski 11",
+"W 34. minucie Tomasz Hajto (Górnik Zabrze) nie wykorzystał rzutu karnego.",
+"mecz przerwany w 41. minucie na 12 minut z powodu zamieszek na trybunach"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -404,6 +533,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "13 września, 18:00 (4000)",
+"id_mecz": "515886",
+"linhas": [
+"Takesure Chinyama 70, Miroslav Radović 87"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -416,6 +549,10 @@
 "hora": "17:45",
 "publico": 4000,
 "resto": "12 września, 17:45 (4000)",
+"id_mecz": "515892",
+"linhas": [
+"Dawid Jarka 38"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -428,6 +565,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "12 września, 20:00 (6000)",
+"id_mecz": "515918",
+"linhas": [
+"Marcin Sobczak 54, Artur Sobiech 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -440,6 +581,10 @@
 "hora": "17:00",
 "publico": 14000,
 "resto": "14 września, 17:00 ( 14 000 )",
+"id_mecz": "515938",
+"linhas": [
+"Rafał Boguski 51 - Rafał Murawski 5, Robert Lewandowski 8, 58, Tomasz Bandrowski 40"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -452,6 +597,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "13 września, 17:30 (8000)",
+"id_mecz": "515956",
+"linhas": [
+"Piotr Kasperkiewicz 54, Maciej Rogalski 73, Paweł Buzała 89 - Dariusz Dudek 43"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -464,6 +613,10 @@
 "hora": "15:15",
 "publico": 5000,
 "resto": "13 września, 15:15 (5000)",
+"id_mecz": "515965",
+"linhas": [
+"Tomasz Szewczuk 41, 90 - Marcin Drzymont 69"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -476,6 +629,10 @@
 "hora": "19:45",
 "publico": 4000,
 "resto": "13 września, 19:45 (4000)",
+"id_mecz": "516009",
+"linhas": [
+"Daniel Mąka 64, 87, 89, Szymon Kaźmierowski 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -488,6 +645,10 @@
 "hora": "20:00",
 "publico": 2500,
 "resto": "19 września, 20:00 (2500)",
+"id_mecz": "515788",
+"linhas": [
+"Roger 45, Takesure Chinyama 61, Piotr Giza 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -500,6 +661,10 @@
 "hora": "19:45",
 "publico": 3500,
 "resto": "20 września, 19:45 (3500)",
+"id_mecz": "515806",
+"linhas": [
+"Radek Mynář 53, Krzysztof Gajtkowski 67, 86 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -512,6 +677,10 @@
 "hora": "17:30",
 "publico": 2500,
 "resto": "20 września, 17:30 (2500)",
+"id_mecz": "515823",
+"linhas": [
+"Tomasz Jarzębowski 73"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -524,6 +693,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "19 września, 20:00 ( 10 000 )",
+"id_mecz": "515839",
+"linhas": [
+"Jerzy Brzęczek 55 - Tomasz Szewczuk 59, Piotr Celeban 64"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -536,6 +709,10 @@
 "hora": "19:45",
 "publico": 11000,
 "resto": "21 września, 19:45 ( 11 000 )",
+"id_mecz": "515852",
+"linhas": [
+"Mauro Cantoro 25, Rafał Boguski 83"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -548,6 +725,10 @@
 "hora": "17:15",
 "publico": 15000,
 "resto": "21 września, 17:15 ( 15 000 )",
+"id_mecz": "515870",
+"linhas": [
+"Zlatko Tanevski 14"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -560,6 +741,10 @@
 "hora": "15:15",
 "publico": 2500,
 "resto": "20 września, 15:15 (2500)",
+"id_mecz": "515917",
+"linhas": [
+"Maciej Małkowski 44, Maciej Korzym 53, Arkadiusz Aleksander 61, 75 - Grzegorz Podstawek 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -572,6 +757,10 @@
 "hora": "17:30",
 "publico": 9000,
 "resto": "21 września, 17:30 (9000)",
+"id_mecz": "516000",
+"linhas": [
+"Marcin Pietroń 27, Przemysław Trytko 51, Bartosz Ława 73, Damian Nawrocik 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -584,6 +773,10 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "27 września, 17:30 (5000)",
+"id_mecz": "515885",
+"linhas": [
+"Édson 11, Kamil Glik 36 (s), Takesure Chinyama 55 - Łukasz Krzycki 85"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -596,6 +789,10 @@
 "hora": "16:45",
 "publico": 6000,
 "resto": "28 września, 16:45 (6000)",
+"id_mecz": "515893",
+"linhas": [
+"Rafał Murawski 16, Hernán Rengifo 40, Piotr Reiss 79"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -608,6 +805,10 @@
 "hora": "15:15",
 "publico": 2700,
 "resto": "27 września, 15:15 (2700)",
+"id_mecz": "515905",
+"linhas": [
+"Carlo Costly 49, 74"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -620,6 +821,7 @@
 "hora": "19:45",
 "publico": 7000,
 "resto": "27 września, 19:45 (7000)",
+"id_mecz": "515922",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -632,6 +834,10 @@
 "hora": "18:15",
 "publico": 11000,
 "resto": "27 września, 18:15 ( 11 000 )",
+"id_mecz": "515946",
+"linhas": [
+"Arkadiusz Głowacki 8, Paweł Brożek 18, 69, Júnior Díaz 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -644,6 +850,7 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "26 września, 20:00 ( 10 000 )",
+"id_mecz": "515949",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -656,6 +863,10 @@
 "hora": "16:45",
 "publico": 6000,
 "resto": "28 września, 16:45 (6000)",
+"id_mecz": "515963",
+"linhas": [
+"Dariusz Sztylka 14 - Paweł Nowak 27"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -668,6 +879,10 @@
 "hora": "17:45",
 "publico": 6000,
 "resto": "26 września, 17:45 (6000)",
+"id_mecz": "516011",
+"linhas": [
+"Jakub Zabłocki 14, Grzegorz Podstawek 87"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -680,6 +895,11 @@
 "hora": "20:00",
 "publico": 1800,
 "resto": "3 października, 20:00 (1800)",
+"id_mecz": "515797",
+"linhas": [
+"Grzegorz Podstawek 22",
+"W 69. minucie Grzegorz Podstawek (Polonia Bytom) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -692,6 +912,10 @@
 "hora": "19:45",
 "publico": 3200,
 "resto": "4 października, 19:45 (3200)",
+"id_mecz": "515805",
+"linhas": [
+"Filip Ivanovski 40, 72"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -704,6 +928,10 @@
 "hora": "17:30",
 "publico": 2500,
 "resto": "4 października, 17:30 (2500)",
+"id_mecz": "515821",
+"linhas": [
+"Dawid Nowak 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -716,6 +944,10 @@
 "hora": "14:30",
 "publico": 14000,
 "resto": "5 października, 14:30 ( 14 000 )",
+"id_mecz": "515837",
+"linhas": [
+"Przemysław Pitry 54 - Radosław Sobolewski 84"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -728,6 +960,11 @@
 "hora": "17:45",
 "publico": 8000,
 "resto": "3 października, 17:45 (8000)",
+"id_mecz": "515854",
+"linhas": [
+"Paweł Zawistowski 6, Piotr Celeban 42 (s) - Sebastian Mila 9 (k), Tomasz Szewczuk 87",
+"żółta kartka Roberta Szczota nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -740,6 +977,7 @@
 "hora": "17:00",
 "publico": 24000,
 "resto": "5 października, 17:00 ( 24 000 )",
+"id_mecz": "515863",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -752,6 +990,11 @@
 "hora": "15:15",
 "publico": 1500,
 "resto": "4 października, 15:15 (1500)",
+"id_mecz": "515985",
+"linhas": [
+"Marcin Radzewicz 45, Marcin Folc 82 - Kamil Bartosiewicz 68",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -764,6 +1007,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "3 października, 20:00 (8000)",
+"id_mecz": "516004",
+"linhas": [
+"Paweł Buzała 64"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -776,6 +1023,10 @@
 "hora": "20:00",
 "publico": 3500,
 "resto": "17 października, 20:00 (3500)",
+"id_mecz": "515798",
+"linhas": [
+"Jarosław Lato 50 - Jakub Kaszuba 3"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -788,6 +1039,7 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "18 października, 18:00 (5000)",
+"id_mecz": "515894",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -800,6 +1052,10 @@
 "hora": "17:45",
 "publico": 2450,
 "resto": "17 października, 17:45 (2450)",
+"id_mecz": "515907",
+"linhas": [
+"Maciej Małkowski 18 - Pavol Staňo 33"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -812,6 +1068,10 @@
 "hora": "17:00",
 "publico": 9000,
 "resto": "19 października, 17:00 (9000)",
+"id_mecz": "515923",
+"linhas": [
+"Tomasz Brzyski 17, Marcin Nowacki 30"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -824,6 +1084,10 @@
 "hora": "19:45",
 "publico": 10000,
 "resto": "18 października, 19:45 ( 10 000 )",
+"id_mecz": "515945",
+"linhas": [
+"Rafał Boguski 45, Paweł Brożek 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -836,6 +1100,10 @@
 "hora": "16:45",
 "publico": 9000,
 "resto": "19 października, 16:45 (9000)",
+"id_mecz": "515951",
+"linhas": [
+"Maciej Rogalski 33"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -848,6 +1116,10 @@
 "hora": "17:30",
 "publico": 7000,
 "resto": "18 października, 17:30 (7000)",
+"id_mecz": "515976",
+"linhas": [
+"Sebastian Mila 16, Tomasz Szewczuk 73 - Ânderson 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -860,6 +1132,10 @@
 "hora": "15:15",
 "publico": 4500,
 "resto": "18 października, 15:15 (4500)",
+"id_mecz": "516010",
+"linhas": [
+"Jakub Zabłocki 8 - Tomasz Jarzębowski 19, Mateusz Cetnarski 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -872,6 +1148,7 @@
 "hora": "15:15",
 "publico": 3000,
 "resto": "25 października, 15:15 (3000)",
+"id_mecz": "515790",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -884,6 +1161,10 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "24 października, 20:00 (4000)",
+"id_mecz": "515814",
+"linhas": [
+"Piotr Klepczarek I 70 - Marcin Drzymont 10 (s), Filip Ivanovski 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -896,6 +1177,10 @@
 "hora": "17:30",
 "publico": 10500,
 "resto": "25 października, 17:30 ( 10 500 )",
+"id_mecz": "515834",
+"linhas": [
+"Tomasz Zahorski 19, Marko Bajić 84"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -908,6 +1193,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "24 października, 20:00 (8000)",
+"id_mecz": "515853",
+"linhas": [
+"Ensar Arifović 26, Robert Szczot 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -920,6 +1209,10 @@
 "hora": "18:15",
 "publico": 18000,
 "resto": "25 października, 18:15 ( 18 000 )",
+"id_mecz": "515869",
+"linhas": [
+"Robert Lewandowski 6 - Janusz Gancarczyk 29"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -932,6 +1225,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "26 października, 17:00 ( 10 000 )",
+"id_mecz": "515882",
+"linhas": [
+"Bartłomiej Grzelak 38, Takesure Chinyama 67 - Paweł Brożek 34"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -944,6 +1241,10 @@
 "hora": "17:45",
 "publico": 2700,
 "resto": "24 października, 17:45 (2700)",
+"id_mecz": "515987",
+"linhas": [
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -956,6 +1257,10 @@
 "hora": "19:45",
 "publico": 9000,
 "resto": "25 października, 19:45 (9000)",
+"id_mecz": "516007",
+"linhas": [
+"Dariusz Żuraw 10 (k) - Grzegorz Podstawek 47, 54, Tomasz Owczarek 62"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -968,6 +1273,10 @@
 "hora": "14:30",
 "publico": 14000,
 "resto": "2 listopada, 14:30 ( 14 000 )",
+"id_mecz": "515830",
+"linhas": [
+"Grzegorz Bonin 31, Piotr Madejski 63 - Dawid Nowak 28, Mariusz Ujek 76 (k), Łukasz Garguła 85"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -980,6 +1289,10 @@
 "hora": "16:45",
 "publico": 7500,
 "resto": "2 listopada, 16:45 (7500)",
+"id_mecz": "515843",
+"linhas": [
+"Damir Kojašević 69, Ensar Arifović 78"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -992,6 +1305,10 @@
 "hora": "20:00",
 "publico": 12000,
 "resto": "31 października, 20:00 ( 12 000 )",
+"id_mecz": "515865",
+"linhas": [
+"Jakub Wilk 26, Semir Štilić 49, Robert Lewandowski 53 - Maciej Korzym 9"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1004,6 +1321,10 @@
 "hora": "19:00",
 "publico": 7000,
 "resto": "2 listopada, 19:00 (7000)",
+"id_mecz": "515883",
+"linhas": [
+"Takesure Chinyama 37, 44, Édson 79"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1016,6 +1337,7 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "31 października, 20:00 (4000)",
+"id_mecz": "515899",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1028,6 +1350,10 @@
 "hora": "17:00",
 "publico": 12000,
 "resto": "2 listopada, 17:00 ( 12 000 )",
+"id_mecz": "515942",
+"linhas": [
+"Paweł Brożek 13, Júnior Díaz 44"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1040,6 +1366,11 @@
 "hora": "17:30",
 "publico": 2000,
 "resto": "31 października, 17:30 (2000)",
+"id_mecz": "515992",
+"linhas": [
+"Maciej Michniewicz 62",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1052,6 +1383,10 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "31 października, 17:30 (5000)",
+"id_mecz": "515994",
+"linhas": [
+"Marek Sokołowski 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1064,6 +1399,7 @@
 "hora": "17:30",
 "publico": 3600,
 "resto": "8 listopada, 17:30 (3600)",
+"id_mecz": "515801",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1076,6 +1412,10 @@
 "hora": "17:45",
 "publico": 2500,
 "resto": "7 listopada, 17:45 (2500)",
+"id_mecz": "515813",
+"linhas": [
+"Mariusz Ujek 16, Łukasz Garguła 82, Dawid Nowak 85"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1088,6 +1428,7 @@
 "hora": "16:45",
 "publico": 7000,
 "resto": "9 listopada, 16:45 (7000)",
+"id_mecz": "515906",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1100,6 +1441,7 @@
 "hora": "19:45",
 "publico": 9000,
 "resto": "8 listopada, 19:45 (9000)",
+"id_mecz": "515931",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1112,6 +1454,7 @@
 "hora": "16:00",
 "publico": 13000,
 "resto": "8 listopada, 16:00 ( 13 000 )",
+"id_mecz": "515940",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1124,6 +1467,11 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "9 listopada, 17:00 ( 10 000 )",
+"id_mecz": "515953",
+"linhas": [
+"Robert Lewandowski 45, Semir Štilić 54, 73",
+"W 54. minucie Semir Štilić (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1136,6 +1484,10 @@
 "hora": "15:15",
 "publico": 6000,
 "resto": "8 listopada, 15:15 (6000)",
+"id_mecz": "515975",
+"linhas": [
+"Daniel Koczon 62"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1148,6 +1500,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "7 listopada, 20:00 (6000)",
+"id_mecz": "516014",
+"linhas": [
+"Rafał Grzyb 77"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1160,6 +1516,7 @@
 "hora": "15:15",
 "publico": 3000,
 "resto": "11 listopada, 15:15 (3000)",
+"id_mecz": "515796",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1172,6 +1529,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "11 listopada, 17:30 (3000)",
+"id_mecz": "515810",
+"linhas": [
+"Radek Mynář 79 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1184,6 +1545,10 @@
 "hora": "19:30",
 "publico": 4500,
 "resto": "11 listopada, 19:30 (4500)",
+"id_mecz": "515818",
+"linhas": [
+"Łukasz Garguła 37"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1196,6 +1561,11 @@
 "hora": "19:45",
 "publico": 7000,
 "resto": "12 listopada, 19:45 (7000)",
+"id_mecz": "515846",
+"linhas": [
+"Hermes 36",
+"W 36. minucie Hermes (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1208,6 +1578,10 @@
 "hora": "19:30",
 "publico": 5500,
 "resto": "12 listopada, 19:30 (5500)",
+"id_mecz": "515912",
+"linhas": [
+"Paweł Brożek 90, Patryk Małecki 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1220,6 +1594,10 @@
 "hora": "19:45",
 "publico": 6500,
 "resto": "11 listopada, 19:45 (6500)",
+"id_mecz": "515929",
+"linhas": [
+"Marcin Zając 68 - Tomasz Szewczuk 50, Janusz Gancarczyk 57"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1232,6 +1610,10 @@
 "hora": "17:30",
 "publico": 7000,
 "resto": "12 listopada, 17:30 (7000)",
+"id_mecz": "515955",
+"linhas": [
+"Maciej Rogalski 21 (k), Łukasz Trałka 41 - Kamil Bartosiewicz 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1244,6 +1626,10 @@
 "hora": "17:30",
 "publico": 6000,
 "resto": "12 listopada, 17:30 (6000)",
+"id_mecz": "516013",
+"linhas": [
+"Grzegorz Podstawek 63 - Jakub Wilk 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1256,6 +1642,10 @@
 "hora": "16:45",
 "publico": 10000,
 "resto": "16 listopada, 16:45 ( 10 000 )",
+"id_mecz": "515828",
+"linhas": [
+"Paweł Nowak 30, Dariusz Pawlusiński 78 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1268,6 +1658,10 @@
 "hora": "17:30",
 "publico": 7500,
 "resto": "15 listopada, 17:30 (7500)",
+"id_mecz": "515857",
+"linhas": [
+"Szymon Matuszek 14, Ensar Arifović 89 - Andrius Skerla 76 (s), Jakub Zabłocki 78"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1280,6 +1674,10 @@
 "hora": "16:45",
 "publico": 16000,
 "resto": "16 listopada, 16:45 ( 16 000 )",
+"id_mecz": "515859",
+"linhas": [
+"Hernán Rengifo 5, 6"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1292,6 +1690,10 @@
 "hora": "20:00",
 "publico": 11000,
 "resto": "14 listopada, 20:00 ( 11 000 )",
+"id_mecz": "515884",
+"linhas": [
+"Maciej Iwański 10, Takesure Chinyama 32, Panče Ḱumbev 40, Jakub Wawrzyniak 69"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1304,6 +1706,10 @@
 "hora": "19:45",
 "publico": 3000,
 "resto": "15 listopada, 19:45 (3000)",
+"id_mecz": "515896",
+"linhas": [
+"Martin Fabuš 48"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1316,6 +1722,10 @@
 "hora": "18:15",
 "publico": 14500,
 "resto": "15 listopada, 18:15 ( 14 500 )",
+"id_mecz": "515943",
+"linhas": [
+"Patryk Małecki 69 (k), Paweł Brożek 72, 78 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1328,6 +1738,11 @@
 "hora": "15:15",
 "publico": 3500,
 "resto": "15 listopada, 15:15 (3500)",
+"id_mecz": "515986",
+"linhas": [
+"Marcin Malinowski 64",
+"w Wodzisławiu Śląskim; Piast gospodarzem"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1340,6 +1755,10 @@
 "hora": "17:45",
 "publico": 5120,
 "resto": "14 listopada, 17:45 (5120)",
+"id_mecz": "515995",
+"linhas": [
+"Bartosz Ława 46, Łukasz Kowalski 58"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1352,6 +1771,10 @@
 "hora": "18:45",
 "publico": 3000,
 "resto": "22 listopada, 18:45 (3000)",
+"id_mecz": "515787",
+"linhas": [
+"Ivan Đurđević 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1364,6 +1787,10 @@
 "hora": "18:15",
 "publico": 2200,
 "resto": "22 listopada, 18:15 (2200)",
+"id_mecz": "515800",
+"linhas": [
+"Filip Ivanovski 37, Māris Smirnovs 78 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1376,6 +1803,10 @@
 "hora": "14:15",
 "publico": 2000,
 "resto": "22 listopada, 14:15 (2000)",
+"id_mecz": "515816",
+"linhas": [
+"Dawid Nowak 20, Łukasz Garguła 84"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1388,6 +1819,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "22 listopada, 16:30 (2500)",
+"id_mecz": "515916",
+"linhas": [
+"W 72. minucie Sławomir Szary (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1400,6 +1835,12 @@
 "hora": "20:00",
 "publico": 7000,
 "resto": "21 listopada, 20:00 (7000)",
+"id_mecz": "515924",
+"linhas": [
+"Takesure Chinyama 64",
+"W 22. minucie Wojciech Grzyb (Ruch Chorzów) nie wykorzystał rzutu karnego.",
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1412,6 +1853,10 @@
 "hora": "15:30",
 "publico": 6000,
 "resto": "23 listopada, 15:30 (6000)",
+"id_mecz": "515960",
+"linhas": [
+"mecz pierwotnie zaplanowany na 14:30 rozpoczął się z 60-minutowym opóźnieniem z powodu złego stanu murawy"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1424,6 +1869,10 @@
 "hora": "16:45",
 "publico": 9400,
 "resto": "23 listopada, 16:45 (9400)",
+"id_mecz": "515973",
+"linhas": [
+"Sebastian Mila 10, Krzysztof Ostrowski 69 - Antoni Łukasiewicz 76 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1436,6 +1885,10 @@
 "hora": "19:45",
 "publico": 4000,
 "resto": "21 listopada, 19:45 (4000)",
+"id_mecz": "516015",
+"linhas": [
+"Grzegorz Podstawek 35, Jakub Zabłocki 51 - Gábor Vayer 44, Mladen Kašćelan 70 (k), Adam Czerkas 75"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1448,6 +1901,10 @@
 "hora": "15:15",
 "publico": 2500,
 "resto": "29 listopada, 15:15 (2500)",
+"id_mecz": "515786",
+"linhas": [
+"Dariusz Pawlusiński 35, 62"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1460,6 +1917,7 @@
 "hora": "19:15",
 "publico": 2700,
 "resto": "30 listopada, 19:15 (2700)",
+"id_mecz": "515811",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1472,6 +1930,10 @@
 "hora": "17:45",
 "publico": 2500,
 "resto": "28 listopada, 17:45 (2500)",
+"id_mecz": "515815",
+"linhas": [
+"Piotr Kuklis 63"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1484,6 +1946,10 @@
 "hora": "19:15",
 "publico": 3500,
 "resto": "30 listopada, 19:15 (3500)",
+"id_mecz": "515908",
+"linhas": [
+"Semir Štilić 22"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1496,6 +1962,11 @@
 "hora": "18:15",
 "publico": 6500,
 "resto": "29 listopada, 18:15 (6500)",
+"id_mecz": "515927",
+"linhas": [
+"Michał Pulkowski 78",
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1508,6 +1979,10 @@
 "hora": "20:00",
 "publico": 11000,
 "resto": "28 listopada, 20:00 ( 11 000 )",
+"id_mecz": "515954",
+"linhas": [
+"Paweł Buzała 21, Piotr Wiśniewski 67 - Rafał Kosznik 12 (s), Takesure Chinyama 28, 57"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1520,6 +1995,10 @@
 "hora": "19:45",
 "publico": 6000,
 "resto": "29 listopada, 19:45 (6000)",
+"id_mecz": "515970",
+"linhas": [
+"Piotr Celeban 29, Sebastian Dudek 56 (k), Sebastian Mila 74"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1532,6 +2011,11 @@
 "hora": "17:30",
 "publico": 4500,
 "resto": "29 listopada, 17:30 (4500)",
+"id_mecz": "516021",
+"linhas": [
+"Tomasz Owczarek 17",
+"W 17. minucie Tomasz Owczarek (Polonia Bytom) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1544,6 +2028,11 @@
 "hora": "17:50",
 "publico": 14000,
 "resto": "6 grudnia, 17:50 ( 14 000 )",
+"id_mecz": "515831",
+"linhas": [
+"Dariusz Kołodziej 54",
+"mecz pierwotnie zaplanowany na 17:30 rozpoczął się z 20-minutowym opóźnieniem z powodu wypadku autokaru kibiców gości"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1556,6 +2045,10 @@
 "hora": "14:45",
 "publico": 15000,
 "resto": "7 grudnia, 14:45 ( 15 000 )",
+"id_mecz": "515872",
+"linhas": [
+"Hernán Rengifo 22, 59, Jakub Wilk 40"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1568,6 +2061,10 @@
 "hora": "16:15",
 "publico": 5000,
 "resto": "6 grudnia, 16:15 (5000)",
+"id_mecz": "515875",
+"linhas": [
+"Maciej Rybus 55, Takesure Chinyama 83, Piotr Giza 84"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1580,6 +2077,10 @@
 "hora": "17:45",
 "publico": 3000,
 "resto": "5 grudnia, 17:45 (3000)",
+"id_mecz": "515898",
+"linhas": [
+"Adam Czerkas 72, Rafał Kujawa 84 - Maciej Kowalczyk 52"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1592,6 +2093,10 @@
 "hora": "20:00",
 "publico": 12000,
 "resto": "5 grudnia, 20:00 ( 12 000 )",
+"id_mecz": "515941",
+"linhas": [
+"Rafał Boguski 52, 62, 77 - Damian Seweryn 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1604,6 +2109,10 @@
 "hora": "19:45",
 "publico": 7476,
 "resto": "6 grudnia, 19:45 (7476)",
+"id_mecz": "515972",
+"linhas": [
+"Krzysztof Pilarz 24 (s), Sebastian Dudek 50 (k), Vuk Sotirović 62 - Tomasz Brzyski 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1616,6 +2125,11 @@
 "hora": "15:15",
 "publico": 1500,
 "resto": "6 grudnia, 15:15 (1500)",
+"id_mecz": "515979",
+"linhas": [
+"Igor Kozioł 73, Radosław Majewski 89",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1628,6 +2142,10 @@
 "hora": "14:45",
 "publico": 7000,
 "resto": "7 grudnia, 14:45 (7000)",
+"id_mecz": "515993",
+"linhas": [
+"Marcin Wachowicz 71, Zbigniew Zakrzewski 84 - Łukasz Tupalski 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1640,6 +2158,10 @@
 "hora": "14:45",
 "publico": 5000,
 "resto": "28 lutego, 14:45 (5000)",
+"id_mecz": "515795",
+"linhas": [
+"Bartosz Ślusarski 73"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1652,6 +2174,7 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "27 lutego, 20:00 (4000)",
+"id_mecz": "515803",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1664,6 +2187,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "1 marca, 17:00 (5000)",
+"id_mecz": "515817",
+"linhas": [
+"Janusz Dziedzic 59, Mariusz Ujek 85 - Semir Štilić 3, 58, Robert Lewandowski 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1676,6 +2203,10 @@
 "hora": "19:15",
 "publico": 7000,
 "resto": "28 lutego, 19:15 (7000)",
+"id_mecz": "515856",
+"linhas": [
+"Tomasz Frankowski 26, 29, Paweł Zawistowski 74"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1688,6 +2219,10 @@
 "hora": "16:45",
 "publico": 4000,
 "resto": "1 marca, 16:45 (4000)",
+"id_mecz": "515910",
+"linhas": [
+"Vahan Gevorgyan 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1700,6 +2235,11 @@
 "hora": "16:00",
 "publico": 40000,
 "resto": "28 lutego, 16:00 ( 40 000 )",
+"id_mecz": "515921",
+"linhas": [
+"Adam Banaś 47",
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1712,6 +2252,10 @@
 "hora": "17:00",
 "publico": 12000,
 "resto": "28 lutego, 17:00 ( 12 000 )",
+"id_mecz": "515959",
+"linhas": [
+"Maciej Kowalczyk 76 - Jarosław Fojut 52"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1724,6 +2268,10 @@
 "hora": "17:45",
 "publico": 5000,
 "resto": "27 lutego, 17:45 (5000)",
+"id_mecz": "516018",
+"linhas": [
+"Michał Zieliński 70 - Rafał Boguski 73"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1736,6 +2284,10 @@
 "hora": "20:00",
 "publico": 15000,
 "resto": "6 marca, 20:00 ( 15 000 )",
+"id_mecz": "515841",
+"linhas": [
+"Damian Gorawski 28, Robert Szczot 80 - Marcin Pietroń 13, Dariusz Żuraw 35"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1748,6 +2300,10 @@
 "hora": "17:00",
 "publico": 15000,
 "resto": "8 marca, 17:00 ( 15 000 )",
+"id_mecz": "515862",
+"linhas": [
+"Robert Lewandowski 48"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1760,6 +2316,10 @@
 "hora": "17:00",
 "publico": 5700,
 "resto": "8 marca, 17:00 (5700)",
+"id_mecz": "515880",
+"linhas": [
+"Maciej Rybus 27, Maciej Iwański 63 (k), Piotr Giza 69, Roger 83"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1772,6 +2332,10 @@
 "hora": "17:45",
 "publico": 5500,
 "resto": "6 marca, 17:45 (5500)",
+"id_mecz": "515888",
+"linhas": [
+"Piotr Świerczewski 23, Nerijus Radžius 54, Piotr Polczak 88 (s), Dejan Đenić 90 - Dariusz Pawlusiński 11, Paweł Nowak 19, 62"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1784,6 +2348,10 @@
 "hora": "18:15",
 "publico": 10000,
 "resto": "7 marca, 18:15 ( 10 000 )",
+"id_mecz": "515934",
+"linhas": [
+"Paweł Brożek 26, 73 - Adrian Mierzejewski 55"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1796,6 +2364,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "7 marca, 17:00 ( 10 000 )",
+"id_mecz": "515957",
+"linhas": [
+"Krzysztof Bąk 60, Jakub Kawa 81"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1808,6 +2380,11 @@
 "hora": "19:15",
 "publico": 8000,
 "resto": "7 marca, 19:15 (8000)",
+"id_mecz": "515977",
+"linhas": [
+"Peter Hricko 33 (s), Przemysław Łudziński 57, 65",
+"W 90. minucie Sebastian Mila (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1820,6 +2397,11 @@
 "hora": "14:45",
 "publico": 2000,
 "resto": "7 marca, 14:45 (2000)",
+"id_mecz": "515980",
+"linhas": [
+"Sebastian Olszar 25",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1832,6 +2414,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "14 marca, 17:00 (6000)",
+"id_mecz": "515793",
+"linhas": [
+"Bartosz Ślusarski 52, Przemysław Kulig 57, Dariusz Pawlusiński 73 - Łukasz Surma 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1844,6 +2430,10 @@
 "hora": "17:45",
 "publico": 3000,
 "resto": "13 marca, 17:45 (3000)",
+"id_mecz": "515804",
+"linhas": [
+"Daniel Mąka 90 - Rafał Kujawa 45, Adam Czerkas 76, Vahan Gevorgyan 88"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1856,6 +2446,7 @@
 "hora": "18:15",
 "publico": 4500,
 "resto": "14 marca, 18:15 (4500)",
+"id_mecz": "515822",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1868,6 +2459,10 @@
 "hora": "14:45",
 "publico": 17000,
 "resto": "15 marca, 14:45 ( 17 000 )",
+"id_mecz": "515832",
+"linhas": [
+"Adam Marciniak 54 - Paweł Strąk 90 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1880,6 +2475,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "13 marca, 20:00 (8000)",
+"id_mecz": "515848",
+"linhas": [
+"Tomasz Frankowski 28, Dariusz Jarecki 62 - Takesure Chinyama 22"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1892,6 +2491,10 @@
 "hora": "14:45",
 "publico": 3000,
 "resto": "14 marca, 14:45 (3000)",
+"id_mecz": "515914",
+"linhas": [
+"W 81. minucie Jan Woś (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1904,6 +2507,10 @@
 "hora": "14:45",
 "publico": 6000,
 "resto": "15 marca, 14:45 (6000)",
+"id_mecz": "516006",
+"linhas": [
+"Marcin Bojarski 53"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1916,6 +2523,10 @@
 "hora": "19:15",
 "publico": 8000,
 "resto": "14 marca, 19:15 (8000)",
+"id_mecz": "516017",
+"linhas": [
+"Artur Sobiech 37, Remigiusz Jezierski 50, Wojciech Grzyb 61"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1928,6 +2539,10 @@
 "hora": "18:30",
 "publico": 16000,
 "resto": "21 marca, 18:30 ( 16 000 )",
+"id_mecz": "515871",
+"linhas": [
+"mecz pierwotnie zaplanowany na 18:15 rozpoczął się z 15-minutowym opóźnieniem z powodu transmisji meczu rugby w Canal+ Sport"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1940,6 +2555,7 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "20 marca, 20:00 (4000)",
+"id_mecz": "515876",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1952,6 +2568,10 @@
 "hora": "14:45",
 "publico": 6000,
 "resto": "21 marca, 14:45 (6000)",
+"id_mecz": "515890",
+"linhas": [
+"Mateusz Cetnarski 52, Dawid Nowak 88"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1964,6 +2584,11 @@
 "hora": "17:00",
 "publico": null,
 "resto": "21 marca, 17:00",
+"id_mecz": "515926",
+"linhas": [
+"Maciej Małkowski 43",
+"mecz bez udziału publiczności / na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1976,6 +2601,10 @@
 "hora": "17:00",
 "publico": 13000,
 "resto": "22 marca, 17:00 ( 13 000 )",
+"id_mecz": "515933",
+"linhas": [
+"Radosław Sobolewski 47, Marcelo 64, Patryk Małecki 66, Piotr Ćwielong 79 - Paweł Sasin 25"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -1988,6 +2617,10 @@
 "hora": "14:45",
 "publico": 9000,
 "resto": "22 marca, 14:45 (9000)",
+"id_mecz": "515962",
+"linhas": [
+"Michał Zieliński 70"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2000,6 +2633,11 @@
 "hora": "19:15",
 "publico": 8500,
 "resto": "21 marca, 19:15 (8500)",
+"id_mecz": "515964",
+"linhas": [
+"Łukasz Trałka 7",
+"W 57. minucie Przemysław Łudziński (Śląsk Wrocław) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2012,6 +2650,11 @@
 "hora": "17:45",
 "publico": 2000,
 "resto": "20 marca, 17:45 (2000)",
+"id_mecz": "515982",
+"linhas": [
+"Kamil Wilczek 75 - Kamil Grosicki 40",
+"w Wodzisławiu Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2024,6 +2667,7 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "4 kwietnia, 17:00 (4500)",
+"id_mecz": "515791",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2036,6 +2680,10 @@
 "hora": "19:15",
 "publico": 3000,
 "resto": "4 kwietnia, 19:15 (3000)",
+"id_mecz": "515812",
+"linhas": [
+"Hubert Jaromin 9 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2048,6 +2696,10 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "3 kwietnia, 20:00 (4000)",
+"id_mecz": "515824",
+"linhas": [
+"Jacek Popek 48, Dawid Nowak 54 - Marek Gancarczyk 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2060,6 +2712,10 @@
 "hora": "14:45",
 "publico": 7200,
 "resto": "5 kwietnia, 14:45 (7200)",
+"id_mecz": "515849",
+"linhas": [
+"Paweł Zawistowski 17, 82, Tomasz Frankowski 50, 67"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2072,6 +2728,10 @@
 "hora": "17:00",
 "publico": 17500,
 "resto": "5 kwietnia, 17:00 ( 17 500 )",
+"id_mecz": "515867",
+"linhas": [
+"Semir Štilić 82 - Peter Šinglár 51"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2084,6 +2744,11 @@
 "hora": "14:45",
 "publico": 3500,
 "resto": "4 kwietnia, 14:45 (3500)",
+"id_mecz": "515913",
+"linhas": [
+"Deivydas Matulevičius 87",
+"po meczu żółtą kartką został ukarany także zawodnik gości - Paweł Kapsa"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2096,6 +2761,10 @@
 "hora": "17:45",
 "publico": 4000,
 "resto": "3 kwietnia, 17:45 (4000)",
+"id_mecz": "515981",
+"linhas": [
+"Mariusz Muszalik 35"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2108,6 +2777,10 @@
 "hora": "18:15",
 "publico": 8000,
 "resto": "4 kwietnia, 18:15 (8000)",
+"id_mecz": "515999",
+"linhas": [
+"Takesure Chinyama 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2120,6 +2793,10 @@
 "hora": "20:00",
 "publico": 4500,
 "resto": "11 kwietnia, 20:00 (4500)",
+"id_mecz": "515873",
+"linhas": [
+"Takesure Chinyama 20, Maciej Rybus 28, Piotr Giza 31, Iñaki Astiz 89"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2132,6 +2809,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "9 kwietnia, 20:00 (6000)",
+"id_mecz": "515901",
+"linhas": [
+"Marcin Smoliński 38, Vahan Gevorgyan 47, Piotr Świerczewski 54"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2144,6 +2825,11 @@
 "hora": "15:30",
 "publico": 6000,
 "resto": "11 kwietnia, 15:30 (6000)",
+"id_mecz": "515919",
+"linhas": [
+"Wojciech Grzyb 25 - Filip Ivanovski 14, Tomasz Jodłowiec 18, Tomasz Brzyski 85 (s)",
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2156,6 +2842,10 @@
 "hora": "17:30",
 "publico": 12000,
 "resto": "11 kwietnia, 17:30 ( 12 000 )",
+"id_mecz": "515937",
+"linhas": [
+"Marcin Baszczyński 3"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2168,6 +2858,10 @@
 "hora": "13:15",
 "publico": 9000,
 "resto": "11 kwietnia, 13:15 (9000)",
+"id_mecz": "515950",
+"linhas": [
+"Łukasz Surma 45 - Jacek Popek 14, Dawid Nowak 73"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2180,6 +2874,10 @@
 "hora": "20:00",
 "publico": 8000,
 "resto": "9 kwietnia, 20:00 (8000)",
+"id_mecz": "515966",
+"linhas": [
+"Sebastian Dudek 83 - Adam Banaś 17"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2192,6 +2890,10 @@
 "hora": "17:45",
 "publico": 4300,
 "resto": "11 kwietnia, 17:45 (4300)",
+"id_mecz": "515983",
+"linhas": [
+"Jakub Smektała 70 - Semir Štilić 40, Marcin Kikut 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2204,6 +2906,10 @@
 "hora": "17:45",
 "publico": 5000,
 "resto": "9 kwietnia, 17:45 (5000)",
+"id_mecz": "516016",
+"linhas": [
+"Rafał Grzyb 28 - Deivydas Matulevičius 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2216,6 +2922,10 @@
 "hora": "17:45",
 "publico": 3500,
 "resto": "17 kwietnia, 17:45 (3500)",
+"id_mecz": "515794",
+"linhas": [
+"Dariusz Pawlusiński 45 - Tomasz Szewczuk 63"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2228,6 +2938,10 @@
 "hora": "19:15",
 "publico": 3200,
 "resto": "18 kwietnia, 19:15 (3200)",
+"id_mecz": "515808",
+"linhas": [
+"Peter Čvirik 24 (s) - Jakub Zabłocki 32"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2240,6 +2954,10 @@
 "hora": "14:45",
 "publico": 2500,
 "resto": "18 kwietnia, 14:45 (2500)",
+"id_mecz": "515820",
+"linhas": [
+"Mate Lacić 25, Mateusz Cetnarski 44, Dawid Nowak 64"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2252,6 +2970,10 @@
 "hora": "17:00",
 "publico": 16000,
 "resto": "18 kwietnia, 17:00 ( 16 000 )",
+"id_mecz": "515842",
+"linhas": [
+"Adam Banaś 52, Dawid Jarka 58"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2264,6 +2986,10 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "19 kwietnia, 16:00 (7000)",
+"id_mecz": "515851",
+"linhas": [
+"Kamil Grosicki 70"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2276,6 +3002,10 @@
 "hora": "18:15",
 "publico": 16000,
 "resto": "18 kwietnia, 18:15 ( 16 000 )",
+"id_mecz": "515864",
+"linhas": [
+"Bartosz Bosacki 90 - Rafał Kujawa 43"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2288,6 +3018,10 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "17 kwietnia, 20:00 (4000)",
+"id_mecz": "515984",
+"linhas": [
+"Takesure Chinyama 65"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2300,6 +3034,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "19 kwietnia, 17:00 (7000)",
+"id_mecz": "516003",
+"linhas": [
+"Marcelo 28"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2312,6 +3050,11 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "26 kwietnia, 17:00 (6000)",
+"id_mecz": "515878",
+"linhas": [
+"Takesure Chinyama 10 - Robert Lewandowski 75",
+"żółta kartka Macieja Iwańskiego nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2324,6 +3067,10 @@
 "hora": "16:00",
 "publico": 5500,
 "resto": "26 kwietnia, 16:00 (5500)",
+"id_mecz": "515900",
+"linhas": [
+"Jakub Smektała 60"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2336,6 +3083,11 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "25 kwietnia, 17:00 (3000)",
+"id_mecz": "515904",
+"linhas": [
+"Vlade Lazarevski 65 (s) - Łukasz Trałka 62",
+"W 90. minucie Maciej Małkowski (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2348,6 +3100,11 @@
 "hora": "14:45",
 "publico": 6000,
 "resto": "25 kwietnia, 14:45 (6000)",
+"id_mecz": "515920",
+"linhas": [
+"Krzysztof Janus 56",
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2360,6 +3117,10 @@
 "hora": "20:00",
 "publico": 14000,
 "resto": "24 kwietnia, 20:00 ( 14 000 )",
+"id_mecz": "515936",
+"linhas": [
+"Paweł Brożek 29, 83, Rafał Boguski 72 - Adam Banaś 14"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2372,6 +3133,11 @@
 "hora": "16:00",
 "publico": 12000,
 "resto": "25 kwietnia, 16:00 ( 12 000 )",
+"id_mecz": "515961",
+"linhas": [
+"Piotr Wiśniewski 75, Paweł Buzała 79 - Przemysław Trytko 90",
+"żółtą kartką został ukarany także rezerwowy zawodnik gospodarzy - Tomasz Midzierski"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2384,6 +3150,10 @@
 "hora": "19:15",
 "publico": 7000,
 "resto": "25 kwietnia, 19:15 (7000)",
+"id_mecz": "515967",
+"linhas": [
+"Vuk Sotirović 28, Kamil Biliński 86"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2396,6 +3166,10 @@
 "hora": "17:45",
 "publico": 6000,
 "resto": "24 kwietnia, 17:45 (6000)",
+"id_mecz": "516008",
+"linhas": [
+"Adrian Klepczyński 87"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2408,6 +3182,10 @@
 "hora": "14:45",
 "publico": 6000,
 "resto": "3 maja, 14:45 (6000)",
+"id_mecz": "515783",
+"linhas": [
+"Bartosz Ślusarski 56"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2420,6 +3198,10 @@
 "hora": "17:45",
 "publico": 4000,
 "resto": "1 maja, 17:45 (4000)",
+"id_mecz": "515827",
+"linhas": [
+"Janusz Gol 22, Dawid Nowak 32 (k), 87 - Łukasz Gikiewicz 9"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2432,6 +3214,10 @@
 "hora": "19:15",
 "publico": 15500,
 "resto": "2 maja, 19:15 ( 15 500 )",
+"id_mecz": "515838",
+"linhas": [
+"Mariusz Magiera 9, Dariusz Kołodziej 86"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2444,6 +3230,10 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "2 maja, 17:00 (6500)",
+"id_mecz": "515850",
+"linhas": [
+"Kamil Grosicki 85 - Tomasz Moskal 12, Marcin Wodecki 86"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2456,6 +3246,10 @@
 "hora": "17:00",
 "publico": 15500,
 "resto": "3 maja, 17:00 ( 15 500 )",
+"id_mecz": "515866",
+"linhas": [
+"Robert Lewandowski 45 - Tomasz Brzyski 66"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2468,6 +3262,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "2 maja, 16:00 (4000)",
+"id_mecz": "515879",
+"linhas": [
+"Robert Sierant 90 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2480,6 +3278,10 @@
 "hora": "20:00",
 "publico": 4000,
 "resto": "1 maja, 20:00 (4000)",
+"id_mecz": "515988",
+"linhas": [
+"Kamil Wilczek 23 - Patryk Małecki 73"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2492,6 +3294,10 @@
 "hora": "14:45",
 "publico": 5500,
 "resto": "2 maja, 14:45 (5500)",
+"id_mecz": "516005",
+"linhas": [
+"Zbigniew Zakrzewski 60, Grzegorz Niciński 76, Jarosław Fojut 90 (s) - Sebastian Dudek 15 (k), Tomasz Szewczuk 25, Marek Gancarczyk 64"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2504,6 +3310,10 @@
 "hora": "14:45",
 "publico": 2000,
 "resto": "9 maja, 14:45 (2000)",
+"id_mecz": "515799",
+"linhas": [
+"Grzegorz Fonfara 73 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2516,6 +3326,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "9 maja, 17:00 (6000)",
+"id_mecz": "515891",
+"linhas": [
+"Rafał Kujawa 44, Marcin Adamski 59"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2528,6 +3342,10 @@
 "hora": "19:15",
 "publico": 4200,
 "resto": "9 maja, 19:15 (4200)",
+"id_mecz": "515903",
+"linhas": [
+"Tomasz Moskal 15, Sławomir Szeliga 85 (s) - Dariusz Pawlusiński 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2540,6 +3358,10 @@
 "hora": "14:45",
 "publico": 8850,
 "resto": "10 maja, 14:45 (8850)",
+"id_mecz": "515930",
+"linhas": [
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2552,6 +3374,10 @@
 "hora": "17:00",
 "publico": 15000,
 "resto": "10 maja, 17:00 ( 15 000 )",
+"id_mecz": "515939",
+"linhas": [
+"Marcelo 36"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2564,6 +3390,11 @@
 "hora": "17:45",
 "publico": null,
 "resto": "8 maja, 17:45",
+"id_mecz": "515952",
+"linhas": [
+"Peter Čvirik 31, Karol Piątek 43, Łukasz Surma 48 - Thiago Cionek 33",
+"bez udziału publiczności / czerwona kartka Pawła Buzały nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2576,6 +3407,10 @@
 "hora": "16:15",
 "publico": 9000,
 "resto": "9 maja, 16:15 (9000)",
+"id_mecz": "515968",
+"linhas": [
+"Robert Lewandowski 12, Manuel Arboleda 58"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2588,6 +3423,10 @@
 "hora": "20:00",
 "publico": 6000,
 "resto": "8 maja, 20:00 (6000)",
+"id_mecz": "516022",
+"linhas": [
+"Adrian Klepczyński 84, Michał Zieliński 87 - Dariusz Żuraw 58 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2600,6 +3439,10 @@
 "hora": "19:15",
 "publico": 5000,
 "resto": "16 maja, 19:15 (5000)",
+"id_mecz": "515784",
+"linhas": [
+"Piotr Polczak 38"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2612,6 +3455,10 @@
 "hora": "17:00",
 "publico": 15000,
 "resto": "16 maja, 17:00 ( 15 000 )",
+"id_mecz": "515835",
+"linhas": [
+"Dariusz Kołodziej 43, Jacek Kowalczyk 44 (s)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2624,6 +3471,10 @@
 "hora": "14:45",
 "publico": 6000,
 "resto": "16 maja, 14:45 (6000)",
+"id_mecz": "515844",
+"linhas": [
+"Kamil Grosicki 14, Tomasz Frankowski 73 - Adrian Mierzejewski 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2636,6 +3487,10 @@
 "hora": "20:00",
 "publico": 16000,
 "resto": "15 maja, 20:00 ( 16 000 )",
+"id_mecz": "515868",
+"linhas": [
+"Robert Lewandowski 84"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2648,6 +3503,10 @@
 "hora": "17:45",
 "publico": 4000,
 "resto": "16 maja, 17:45 (4000)",
+"id_mecz": "515887",
+"linhas": [
+"Adrian Paluchowski 4, 65, Piotr Giza 90 - Michał Zieliński 45"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2660,6 +3519,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "17 maja, 17:00 (6000)",
+"id_mecz": "515897",
+"linhas": [
+"Patryk Małecki 25, Piotr Ćwielong 58, Paweł Brożek 78, 90"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2672,6 +3535,10 @@
 "hora": "14:45",
 "publico": 4000,
 "resto": "17 maja, 14:45 (4000)",
+"id_mecz": "515990",
+"linhas": [
+"Tomasz Szewczuk 56"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2684,6 +3551,10 @@
 "hora": "17:45",
 "publico": 6500,
 "resto": "15 maja, 17:45 (6500)",
+"id_mecz": "516002",
+"linhas": [
+"Dariusz Żuraw 32 (k) - Remigiusz Jezierski 12, Wojciech Grzyb 21"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2696,6 +3567,7 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "23 maja, 17:00 (7000)",
+"id_mecz": "515785",
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2708,6 +3580,11 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "23 maja, 17:00 (5000)",
+"id_mecz": "515802",
+"linhas": [
+"Filip Ivanovski 41, 64, Daniel Gołębiewski 55 - Rafał Murawski 56, Luis Henríquez 62, Hernán Rengifo 79",
+"żółtą kartką został także ukarany Radosław Majdan - rezerwowy zawodnik gospodarzy"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2720,6 +3597,10 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "23 maja, 17:00 (3500)",
+"id_mecz": "515826",
+"linhas": [
+"Tomasz Wróbel 11 - Grzegorz Niciński 43"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2732,6 +3613,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "23 maja, 17:00 (4000)",
+"id_mecz": "515915",
+"linhas": [
+"Jakub Smektała 20, Sebastian Olszar 23"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2744,6 +3629,11 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "23 maja, 17:00 (6500)",
+"id_mecz": "515925",
+"linhas": [
+"Wojciech Grzyb 61 (k), Tomasz Brzyski 77",
+"na Stadionie Śląskim"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2756,6 +3646,10 @@
 "hora": "17:00",
 "publico": 13000,
 "resto": "23 maja, 17:00 ( 13 000 )",
+"id_mecz": "515958",
+"linhas": [
+"Paweł Buzała 1, Karol Piątek 64 (k) - Paweł Brożek 49, Marek Zieńczuk 77, Wojciech Łobodziński 81, 86"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2768,6 +3662,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "23 maja, 17:00 ( 10 000 )",
+"id_mecz": "515969",
+"linhas": [
+"Marek Gancarczyk 68 - Jakub Rzeźniczak 14"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2780,6 +3678,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "23 maja, 17:00 (4500)",
+"id_mecz": "516012",
+"linhas": [
+"Jacek Trzeciak 3 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2792,6 +3694,10 @@
 "hora": "17:00",
 "publico": 19000,
 "resto": "30 maja, 17:00 ( 19 000 )",
+"id_mecz": "515829",
+"linhas": [
+"Daniel Mąka 89"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2804,6 +3710,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "30 maja, 17:00 (5500)",
+"id_mecz": "515845",
+"linhas": [
+"Thiago Cionek 24 (s), Jakub Tosik 89"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2816,6 +3726,10 @@
 "hora": "17:00",
 "publico": 17500,
 "resto": "30 maja, 17:00 ( 17 500 )",
+"id_mecz": "515858",
+"linhas": [
+"Hernán Rengifo 12, 67 - Sławomir Szeliga 46, Tomasz Moskała 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2828,6 +3742,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "30 maja, 17:00 (5000)",
+"id_mecz": "515881",
+"linhas": [
+"Roger 33, Maciej Iwański 42 (k), Takesure Chinyama 89, 90 - Pavol Baláž 45 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2840,6 +3758,10 @@
 "hora": "17:00",
 "publico": 5500,
 "resto": "30 maja, 17:00 (5500)",
+"id_mecz": "515902",
+"linhas": [
+"Mladen Kašćelan 58 (k), Robert Sierant 72 (k)"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2852,6 +3774,10 @@
 "hora": "17:00",
 "publico": 15600,
 "resto": "30 maja, 17:00 ( 15 600 )",
+"id_mecz": "515944",
+"linhas": [
+"Radosław Sobolewski 27, Marek Zieńczuk 82"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2864,6 +3790,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "30 maja, 17:00 (4500)",
+"id_mecz": "515989",
+"linhas": [
+"Piotr Wiśniewski 36, Jakub Zabłocki 44"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 },
@@ -2876,6 +3806,10 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "30 maja, 17:00 (6500)",
+"id_mecz": "516001",
+"linhas": [
+"Dariusz Żuraw 7 (k), Grzegorz Niciński 79 - Tomasz Moskal 29"
+],
 "pagina": "Ekstraklasa 2008/2009",
 "url": "http://www.90minut.pl/liga/0/liga3782.html"
 }

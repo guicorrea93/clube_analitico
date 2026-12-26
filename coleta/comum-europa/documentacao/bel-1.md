@@ -20,6 +20,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - RSSSF: tabelas finais de 1895/96 a 2007/08 (belghist.html; de 1898/99 a 1903/04, grupos e torneio final), lista de campeões e de artilheiros (desde 1945/46);
 - engsoccerdata e football-data: conferência de placar de 1995/96 em diante; hora e estatísticas do football-data;
 - ESPN (liga `bel.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+- transfermarkt (calendário de 1988/89 a 2005/06, 2010/11 e 2015/16): só para conferir a hora do ogol (PE-55); em `data/coleta/bel-1/transfermarkt/`.
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Nos play-offs (2009/10+), a classificação final é a do play-off do título, depois os outros clubes pela fase regular e o play-off de rebaixamento; os pontos são os oficiais (a metade da fase regular, arredondada para cima, mais os do play-off) e a diferença para a soma de todos os jogos fica em `ajuste_pontos`. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
@@ -47,11 +48,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 2392 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 2400 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2906 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 3060 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2990 | 100% | 37% | 98% | 37% | 0% | 0% | 0% | 33% | 1.4 |
-| 2010s | 3030 | 100% | 77% | 79% | 72% | 31% | 0% | 23% | 45% | 2.1 |
-| 2020s | 1929 | 100% | 96% | 89% | 96% | 80% | 0% | 96% | 95% | 3.9 |
+| 1980s | 3060 | 100% | 20% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 3060 | 100% | 20% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2990 | 100% | 49% | 98% | 37% | 0% | 0% | 0% | 33% | 1.4 |
+| 2010s | 3030 | 100% | 94% | 79% | 72% | 31% | 0% | 23% | 45% | 2.1 |
+| 2020s | 1929 | 100% | 100% | 89% | 96% | 80% | 0% | 96% | 95% | 3.9 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -253,6 +254,7 @@ Registradas em `coleta/bel-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols e cartões: só com a ESPN (2006/07+), que não tem lances de 2011/12 a 2014/15 nem dos play-offs; antes e nesses anos, jogo a jogo (ficha do ogol).
 - Jogos de play-off de acesso e rebaixamento contra clubes da 2ª divisão (até 2008/09) ficam de fora; desde 2016/17 os clubes da 2ª divisão no play-off europeu entram nos jogos, mas não na classificação final.
 - Artilheiros só desde 1945/46 (lista da RSSSF).
+- Hora local de Bruxelas (PE-T1): a da ESPN e a do football-data, na ordem da PE-57. Onde as duas faltam, entra a hora do ogol (PE-55), só nas temporadas em que ela bate com outra fonte em 95% ou mais: 1988/89, 1989/90, 1997/98, 1998/99 e 2005/06, conferidas com o calendário do transfermarkt, e os jogos de play-off de 2009/10 em diante, conferidos com a ESPN e o football-data da mesma temporada. Não há hora antes de 1988/89, de 1990/91 a 1996/97 e de 1999/00 a 2004/05. Em 1994/95 o ogol dá 1 hora a menos que o transfermarkt, e em 2004/05 bate só em 94,3%. Os play-offs de 2012/13 e 2015/16 e os jogos que faltam de 2007/08 também ficam sem hora, porque o ogol erra 1 hora em parte dessas temporadas.
 
 ## 10. Arquivos
 

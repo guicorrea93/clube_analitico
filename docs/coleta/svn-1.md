@@ -4,7 +4,9 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 
 **Edições:** 35: a PrvaLiga da Eslovênia independente, de 1991/92 a 2025/26. Ficam de fora a liga da república da Eslovênia na Iugoslávia (1920 a 1991, regional, abaixo da 1ª divisão iugoslava), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 6860 jogos (6527 com data, 3643 com a hora local), 18835 gols, 47 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovena): sem autores dos gols nem cartões.
+**Total:** 6860 jogos (6199 com data, 3643 com a hora local), 18835 gols, 47 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovena): sem autores dos gols nem cartões.
+
+**Intervalo de datas (D-228, 25/12/2026):** 328 jogos sob intervalo de datas nas rodadas da RSSSF (1997/98 a 2001/02: "Round 7 [Sep 18,19]", "Round 9 [Oct 2-4]"). O ogol põe os jogos de cada intervalo num dia só, o da rodada, e não o de cada jogo: 328 ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação, que diz também o dia que o ogol dá.
 
 **Fontes:**
 - ogol (zerozero, "liga-eslovena"): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Eslovênia) e rodada; calendários em `data/cache/ogol-svn-1/`;
@@ -92,7 +94,7 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 
 ### 1997/98
 
-- sem ocorrências
+- 20 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 20 ficam sem data, com "data entre ..." (20 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
 
 ### 1998/99
 
@@ -101,14 +103,17 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 ### 1999/00
 
 - placar diferente na matriz da Wikipédia — Dravograd x Beltinci: ogol 2-0, 3-1; Wikipédia 2-0, 2-0
+- 75 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 75 ficam sem data, com "data entre ..." (75 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
 
 ### 2000/01
 
 - NK Primorje x Dravograd: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
+- 160 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 160 ficam sem data, com "data entre ..." (160 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
 
 ### 2001/02
 
 - placar diferente na matriz da Wikipédia — Triglav Kranj x Domžale: ogol 1-1; Wikipédia 1-1, 1-1
+- 73 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 73 ficam sem data, com "data entre ..." (73 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
 
 ### 2002/03
 

@@ -721,6 +721,10 @@ def vencedor_wo(r: dict, t: str) -> str | None:
     return lados[0] if len(lados) == 1 else None
 
 
+# D-228: as contas da regra do intervalo de datas, para o relatório
+N_D228: Counter = Counter()
+
+
 def rodadas_rsssf(t: str, trecho: tuple | None = None) -> list[dict]:
     """Os jogos da 1ª divisão, rodada a rodada, na página da temporada da RSSSF (rsssf_gib.rodadas): [{secao, rodada,
     data, a, b, gm, gv, especial ("awd", "abd", "n/p"), campo (o placar de campo do W.O.), nota}]. O W.O. ("awd", "w/o",
@@ -1628,7 +1632,9 @@ def liga_rsssf(t: str, W: dict, pts, ocorr: list[str]) -> dict:
     if t in RODADA_PELA_ORDEM:
         ocorr.append(f"rodadas: {RODADA_PELA_ORDEM[t]}")
     for j in jogos:
-        j.pop("_r", None)
+        r_ = j.pop("_r", None)
+        if r_ and r_.get("intervalo"):   # (D-228: o intervalo de datas da rodada vai até a gravação das partidas)
+            j["_iv"] = r_["intervalo"]
     ordem = None
     if grupos:
         ordem = [x["clube"] for nome in ("Grupo do título", "Grupo de rebaixamento") for e in etapas if e["fase"] == nome
@@ -3045,6 +3051,18 @@ def main() -> None:
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            iv = j.get("_iv") or (j.get("_rs") or {}).get("intervalo")
+            if iv:   # D-228 (Guilherme, 25/12/2026): a RSSSF dá só o intervalo de datas da rodada ("Round 1 [Oct 6-9]")
+                N_D228["sob intervalo"] += 1
+                if not j["data"]:
+                    obs = "; ".join(x_ for x_ in (obs, rsssf_gib.texto_intervalo(iv)) if x_)
+                    N_D228["sem data"] += 1
+                else:
+                    N_D228["data exata de outra fonte"] += 1
+                    if not iv[0] <= j["data"] <= iv[1]:
+                        N_D228["fora do intervalo"] += 1
+                        obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá só o intervalo (entre {rsssf_gib.dias_intervalo(iv)}); "
+                                                           "a data do ogol, que fica, cai fora dele") if x_)
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)
@@ -3327,6 +3345,12 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "1998/99 é parcial, de 10 a 13 jogos por clube); os gols de 1993/94 não fecham, como a própria RSSSF anota.",
         "- **Datas:** 1999/00 quase sem datas (a RSSSF só dá a rodada, salvo 10 jogos); de 2000/01 a 2012/13, a data do dia "
         "ou da rodada na RSSSF (as rodadas de mais de um dia ficam sem a data); hora só desde 2013/14 (ogol).",
+        f"- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** {N_D228['sob intervalo']} jogos com só o intervalo de "
+        "datas na RSSSF (as rodadas de 2001/02, como \"Round 1 [Oct 6-9]\" e \"[Nov 3-6]\"; os outros intervalos das "
+        "páginas, em gib2011.html e gib2016.html, são da copa): "
+        f"{N_D228['sem data']} sem data, com \"data entre ... (a página dá só o intervalo)\" na observação, e "
+        f"{N_D228['data exata de outra fonte']} com a data exata de outra fonte ({N_D228['fora do intervalo']} fora do "
+        "intervalo); o ogol só tem a liga desde 2013/14.",
         "- **Autores dos gols e cartões:** só os das fichas do ogol desde 2017/18 (as de 2013/14 a 2016/17 vêm sem os "
         "autores; a RSSSF não os traz na liga; a ESPN e o football-data não têm a liga); sem cartões.",
         "- **Artilheiros:** só os da Wikipédia, desde 2011/12 (a ficha do artigo ou a tabela \"Top goalscorers\").",

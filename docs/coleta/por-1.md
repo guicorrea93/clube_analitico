@@ -4,14 +4,15 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 **Edições:** 92, de 1934/35 a 2025/26: Campeonato da Liga (1934/35 a 1937/38, experimental; os títulos contam hoje entre os da 1ª divisão), Primeira Divisão (1938/39 a 1998/99) e Primeira Liga.
 
-**Total:** 20978 jogos, 59544 gols, 19532 gols com autor (ESPN), 30915 cartões, 73 clubes. 7323 jogos com hora local: 2140 pelo football-data, 3443 pela ESPN e 1740 pelo ogol.
+**Total:** 20978 jogos, 59544 gols, 19532 gols com autor (ESPN), 30915 cartões, 73 clubes. 7323 jogos com hora local: 2140 pelo football-data, 3443 pela ESPN e 1740 pelo ogol. 10840 jogos com o árbitro, pela ficha do transfermarkt (37 temporadas completas desde 1989/90, 10868 jogos; conferido com a ficha do ogol em 721 jogos, 719 iguais; 111 fichas com a data a mais de 1 dia da do pacote, que fica); 10292 com o público (5750 deles pelo transfermarkt, onde a ESPN não tem).
 
 **Fontes:**
 - ogol (zerozero): base dos jogos de todas as temporadas, com a rodada oficial; hora (no horário de Brasília) dos jogos sem football-data e sem ESPN, de 1996/97 em diante; ficha dos jogos decididos fora de campo; calendários guardados em `data/cache/ogol-por-1/` para os escudos;
 - RSSSF: tabela final e matriz de resultados de 1934/35 a 2004/05 (conferência jogo a jogo), tabela final das temporadas seguintes, lista de campeões e de artilheiros (com o clube);
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): conferência de placar de 1994/95 a 2024/25;
-- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido), árbitro e estatísticas por time;
+- football-data.co.uk: de 1994/95 em diante confere o placar; hora (2019/20+, no horário do Reino Unido) e estatísticas por time (os arquivos de Portugal não trazem o árbitro);
 - ESPN (liga `por.1`): hora (UTC), estádio, público, gols e cartões com minuto e jogador, nas temporadas que ela cobre;
+- transfermarkt: ficha de cada jogo de 1989/90 em diante (revisão PT-020; `coleta/por-1/tm_arbitros.py`, fichas em `data/cache/tm-por-1/`): o árbitro e, nos jogos sem o público da ESPN, o público. Cada ficha é casada pelo par mandante x visitante (único na temporada) e só entra com o mesmo placar (a data diferente fica anotada na temporada, e vale a do pacote); uma grafia por árbitro (a do perfil do transfermarkt, com os acentos), conferida com a ficha do ogol numa amostra de cada temporada;
 - Wikipédia (en): tabela final de cada temporada (ordem oficial, punições e marca de rebaixamento).
 
 **Regras:** o placar é o do ogol; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (decisão PE-T1; Lisboa, e Açores nos jogos em casa do Santa Clara): a do football-data, que vem no horário do Reino Unido; senão a da ESPN, em UTC, quando cai no dia do jogo; senão a do ogol, que vem no horário de Brasília, quando o ogol dá o mesmo dia; todas convertidas com `coleta/comum-europa/fuso.py`. O 00:00 do ogol é hora desconhecida e fica sem hora (cru, ou já convertido para Brasília, quando passa da meia-noite em Lisboa). A hora do ogol só entra de 1996/97 em diante, onde foi conferida (com o transfermarkt e com a ESPN); antes, o transfermarkt quase não tem hora, e a que tem (1935/36 a 1953/54) mostra que o ogol traz a hora local, não a de Brasília. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (até 1944/45 não havia rebaixamento: os participantes saíam dos campeonatos regionais). 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente em outra fonte numa temporada em que as tabelas publicadas fecham com o ogol é erro da outra fonte e fica só anotado; quando a outra fonte e as tabelas publicadas concordam contra o ogol, o placar é corrigido (CORRECOES e TRIBUNAL em `importar.py`, com o motivo).
@@ -136,11 +137,12 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 1938/39
 
-- Belenenses x Sporting (6ª rodada) em 06/02/1939, um dia depois de os dois jogarem a 5ª: a data é do ogol, o transfermarkt repete e não há terceira fonte (revisão PT-010). Fica a data do ogol
+- Belenenses x Sporting (6ª rodada): o ogol e o transfermarkt dão 06/02/1939, um dia depois de os dois jogarem a 5ª; o Diário de Lisboa de 27/02/1939 (p. 2, crônica de Tavares da Silva; casacomum.org, cota 05764.028.07194) conta o jogo "de ontem" nas Salésias, com os gols de Soeiro e Peyroteo, e o de 06/02/1939 (p. 9) só traz a 5ª rodada. Fica 26/02/1939, o dia do resto da 6ª rodada (revisão PT-010)
+- data corrigida: Belenenses x Sporting de 06/02/1939 para 26/02/1939 — Diário de Lisboa de 27/02/1939, p. 2 (crônica do jogo "de ontem" nas Salésias) (revisão PT-010)
 
 ### 1939/40
 
-- Académico do Porto com dois jogos em 04/02/1940 (x Sporting, 2ª rodada, e Porto x Académico, 3ª): as datas são do ogol, o transfermarkt repete e não há terceira fonte (revisão PT-010). Ficam as do ogol
+- Académico do Porto com dois jogos em 04/02/1940 (x Sporting, 2ª rodada, e Porto x Académico, 3ª): as datas são do ogol e o transfermarkt repete. O Diário de Lisboa de 05/02/1940 (p. 5; casacomum.org, cota 05766.030.07580) mostra que nesse dia o Sporting jogou com o Belenenses no Lumiar (jogo terminado antes da hora pelo árbitro, por causa da chuva; o ogol tem o Sporting 4-1 Belenenses da 3ª rodada em 21/03/1940); o de 29/01/1940 mostra os jogadores do Sporting na seleção, em Paris, em 28/01/1940. O Académico x Sporting não foi em 04/02/1940, mas nenhuma fonte achada dá o dia certo. Ficam as datas do ogol (revisão PT-010)
 
 ### 1940/41
 
@@ -410,6 +412,7 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 ### 1989/90
 
 - resultado decidido fora de campo: Nacional da Madeira x Belenenses fica 3-0 (ogol DA) — o Belenenses escalou irregularmente o avançado Macaé e perdeu por 3-0 (ficha do ogol; matriz da RSSSF)
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 2 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 - 277 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
@@ -420,11 +423,18 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Marítimo tabela [38, 14, 6, 18, 46, 47, 34] jogos [38, 12, 10, 16, 37, 48, 34]
 - tabela publicada x jogos (Wikipédia) — Farense tabela [38, 12, 10, 16, 37, 48, 34] jogos [38, 14, 6, 18, 46, 47, 34]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- árbitro: 65 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Braga x União da Madeira (1990-09-08; transfermarkt 1990-09-02); Marítimo x Farense (1990-10-13; transfermarkt 1990-12-30); Benfica x Gil Vicente (1990-10-31; transfermarkt 1990-08-19); Vitória de Setúbal x União da Madeira (1990-10-31; transfermarkt 1990-08-19); Farense x Benfica (1990-12-15; transfermarkt 1990-12-18); Marítimo x Sporting (1990-12-16; transfermarkt 1990-12-18); Nacional da Madeira x Beira-Mar (1991-02-17; transfermarkt 1991-03-30); Benfica x Vitória de Setúbal (1991-03-30; transfermarkt 1991-03-11); Sporting x Famalicão (1991-03-30; transfermarkt 1991-03-11); Beira-Mar x União da Madeira (1991-03-30; transfermarkt 1991-03-11); Vitória de Guimarães x Belenenses (1991-03-30; transfermarkt 1991-03-11); Marítimo x Nacional da Madeira (1991-03-30; transfermarkt 1991-03-11); Farense x Salgueiros (1991-03-30; transfermarkt 1991-03-11); Gil Vicente x Estrela da Amadora (1991-03-30; transfermarkt 1991-03-11); Penafiel x Boavista (1991-03-30; transfermarkt 1991-03-11); Tirsense x Chaves (1991-03-30; transfermarkt 1991-03-11); Boavista x Salgueiros (1991-04-03; transfermarkt 1991-03-30); Braga x Sporting (1991-04-03; transfermarkt 1991-03-30); Chaves x Porto (1991-04-03; transfermarkt 1991-03-30); União da Madeira x Gil Vicente (1991-04-03; transfermarkt 1991-03-30); Famalicão x Benfica (1991-04-03; transfermarkt 1991-03-30); Tirsense x Farense (1991-04-03; transfermarkt 1991-03-30); Vitória de Setúbal x Marítimo (1991-04-03; transfermarkt 1991-03-30); Estrela da Amadora x Vitória de Guimarães (1991-04-03; transfermarkt 1991-03-30); Belenenses x Penafiel (1991-04-03; transfermarkt 1991-03-30); Sporting x Chaves (1991-04-06; transfermarkt 1991-03-31); Benfica x Braga (1991-04-07; transfermarkt 1991-03-31); Porto x Tirsense (1991-04-07; transfermarkt 1991-03-31); Salgueiros x Belenenses (1991-04-07; transfermarkt 1991-03-31); Beira-Mar x Vitória de Setúbal (1991-04-07; transfermarkt 1991-03-31); Vitória de Guimarães x União da Madeira (1991-04-07; transfermarkt 1991-03-31); Marítimo x Famalicão (1991-04-07; transfermarkt 1991-03-31); Farense x Boavista (1991-04-07; transfermarkt 1991-03-31); Gil Vicente x Nacional da Madeira (1991-04-07; transfermarkt 1991-03-31); Penafiel x Estrela da Amadora (1991-04-07; transfermarkt 1991-03-31); Braga x Marítimo (1991-04-13; transfermarkt 1991-04-07); Chaves x Benfica (1991-04-13; transfermarkt 1991-04-07); União da Madeira x Penafiel (1991-04-13; transfermarkt 1991-04-07); Porto x Farense (1991-04-14; transfermarkt 1991-04-07); Famalicão x Beira-Mar (1991-04-14; transfermarkt 1991-04-07); Tirsense x Sporting (1991-04-14; transfermarkt 1991-04-07); Vitória de Setúbal x Gil Vicente (1991-04-14; transfermarkt 1991-04-07); Estrela da Amadora x Salgueiros (1991-04-14; transfermarkt 1991-04-07); Belenenses x Boavista (1991-04-14; transfermarkt 1991-04-07); Nacional da Madeira x Vitória de Guimarães (1991-04-14; transfermarkt 1991-04-07); Sporting x Porto (1991-04-20; transfermarkt 1991-04-14); Boavista x Estrela da Amadora (1991-04-20; transfermarkt 1991-04-14); Benfica x Tirsense (1991-04-21; transfermarkt 1991-04-14); Salgueiros x União da Madeira (1991-04-21; transfermarkt 1991-04-14); Beira-Mar x Braga (1991-04-21; transfermarkt 1991-04-14); Vitória de Guimarães x Vitória de Setúbal (1991-04-21; transfermarkt 1991-04-14); Marítimo x Chaves (1991-04-21; transfermarkt 1991-04-14); Farense x Belenenses (1991-04-21; transfermarkt 1991-04-14); Gil Vicente x Famalicão (1991-04-21; transfermarkt 1991-04-14); Penafiel x Nacional da Madeira (1991-04-21; transfermarkt 1991-04-14); Famalicão x Vitória de Guimarães (1991-04-27; transfermarkt 1991-04-21); Nacional da Madeira x Salgueiros (1991-04-27; transfermarkt 1991-04-21); Porto x Benfica (1991-04-28; transfermarkt 1991-04-21); Sporting x Farense (1991-04-28; transfermarkt 1991-04-21); Braga x Gil Vicente (1991-04-28; transfermarkt 1991-04-21); Chaves x Beira-Mar (1991-04-28; transfermarkt 1991-04-21); União da Madeira x Boavista (1991-04-28; transfermarkt 1991-04-21); Tirsense x Marítimo (1991-04-28; transfermarkt 1991-04-21); Vitória de Setúbal x Penafiel (1991-04-28; transfermarkt 1991-04-21); Estrela da Amadora x Belenenses (1991-04-28; transfermarkt 1991-04-21)
+- árbitro: 1 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 380 jogos sem o público da ESPN ficam com o do transfermarkt
 - 219 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 - 103 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1991/92
 
+- árbitro: 2 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Farense x Porto (1992-01-11; transfermarkt 1991-10-05); Chaves x Benfica (1992-04-30; transfermarkt 1992-03-15)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 1 jogos, 1 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 288 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1992/93
@@ -432,12 +442,19 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - a tabela da Wikipédia erra gols, vitórias ou empates de algum clube; a da RSSSF fecha com os jogos (Porto: 57 gols pró; os jogos dão 59)
 - tabela publicada x jogos (Wikipédia) — Porto tabela [34, 24, 6, 4, 57, 17, 54] jogos [34, 24, 6, 4, 59, 17, 54]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- árbitro: 3 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Porto x Estoril (1992-08-25; transfermarkt 1992-08-22); Benfica x Paços de Ferreira (1992-12-16; transfermarkt 1992-08-22); Benfica x Sporting (1993-03-21; transfermarkt 1993-03-28)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 277 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 - 4 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1993/94
 
+- árbitro do Belenenses x Vitória de Setúbal (02/06/1994): o transfermarkt dá Hugo Soares Dias Figueiredo (perfil 44053, só este jogo) e o ogol, Manuel Soares Dias; sem terceira fonte, fica o do transfermarkt (revisão PT-020)
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 20 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Braga x Porto (1993-09-22; transfermarkt 1993-09-19); Porto x Estrela da Amadora (1993-10-29; transfermarkt 1993-10-31); Estoril x Sporting (1993-11-30; transfermarkt 1993-11-28); Vitória de Setúbal x Famalicão (1993-12-12; transfermarkt 1993-12-10); Vitória de Guimarães x Boavista (1993-12-12; transfermarkt 1993-12-10); Gil Vicente x Porto (1993-12-12; transfermarkt 1993-12-10); Salgueiros x Braga (1993-12-12; transfermarkt 1993-12-10); União da Madeira x Estoril (1993-12-12; transfermarkt 1993-12-10); Belenenses x Marítimo (1993-12-12; transfermarkt 1993-12-10); Paços de Ferreira x Farense (1993-12-12; transfermarkt 1993-12-10); Sporting x Beira-Mar (1993-12-13; transfermarkt 1993-12-10); Gil Vicente x Beira-Mar (1994-01-02; transfermarkt 1993-12-29); Beira-Mar x Vitória de Guimarães (1994-01-30; transfermarkt 1994-01-09); Porto x Braga (1994-02-25; transfermarkt 1994-02-27); Boavista x Paços de Ferreira (1994-02-25; transfermarkt 1994-02-27); Boavista x Vitória de Setúbal (1994-03-11; transfermarkt 1994-03-13); Estrela da Amadora x Porto (1994-04-08; transfermarkt 1994-04-10); Sporting x Estoril (1994-04-28; transfermarkt 1994-04-30); Porto x Sporting (1994-05-03; transfermarkt 1994-04-24); União da Madeira x Porto (1994-05-10; transfermarkt 1994-04-30)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 11 jogos, 10 iguais; diferentes (fica o do transfermarkt): Belenenses x Vitória de Setúbal (1994-06-02): transfermarkt Hugo Soares Dias Figueiredo, ogol Manuel Soares Dias
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 283 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 - 1 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
@@ -452,6 +469,8 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (RSSSF) — Sporting tabela [34, 22, 9, 3, 57, 22, 53] jogos [34, 23, 9, 2, 59, 21, 55]
 - tabela publicada x jogos (RSSSF) — Benfica tabela [34, 22, 5, 7, 61, 28, 49] jogos [34, 21, 5, 8, 60, 30, 47]
 - tabela publicada x jogos (Wikipédia) — Benfica tabela [34, 21, 5, 8, 61, 28, 47] jogos [34, 21, 5, 8, 60, 30, 47]
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 305 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1995/96
@@ -462,16 +481,26 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Benfica tabela [34, 22, 7, 5, 56, 25, 73] jogos [34, 22, 7, 5, 57, 27, 73]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - a ordem da RSSSF não sai de nenhum critério de desempate e a da Wikipédia sai: fica a da Wikipédia
+- árbitro: ficha 2856469 do transfermarkt (SL Benfica 4-1 Leça FC, 1995-10-27): placar diferente do pacote (3-1); fica sem árbitro
+- árbitro: ficha 2856599 do transfermarkt (Leça FC 0-2 Boavista FC, 1996-02-11): placar diferente do pacote (0-3); fica sem árbitro
+- árbitro: 2 jogos sem ficha do transfermarkt casada: Benfica x Leça (1995-10-27); Leça x Boavista (1996-02-11)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 304 jogos sem o público da ESPN ficam com o do transfermarkt
 - 32 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 - 273 jogos com hora só no ogol, antes de 1996/97 (a hora do ogol só foi conferida de 1996/97 em diante; ver as regras): ficam sem hora
 
 ### 1996/97
 
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 33 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1997/98
 
 - 3 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 2 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Farense x Porto (1998-04-03; transfermarkt 1998-04-05); Leça x Boavista (1998-05-10; transfermarkt 1998-05-03)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 9 jogos, 9 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 33 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1998/99
@@ -480,35 +509,54 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
 - tabela publicada x jogos (Wikipédia) — Académica tabela [34, 4, 9, 21, 30, 70, 21] jogos [34, 4, 9, 21, 30, 71, 21]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- árbitro: 1 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Benfica x União de Leiria (1998-10-30; transfermarkt 1998-11-01)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 23 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 1999/00
 
 - 6 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 2 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Santa Clara x Sporting (1999-08-20; transfermarkt 1999-08-22); Braga x União de Leiria (2000-02-25; transfermarkt 2000-02-27)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 22 jogos, 22 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 22 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2000/01
 
 - 6 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 4 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 17 jogos, 17 iguais
+- público: 305 jogos sem o público da ESPN ficam com o do transfermarkt
 - 245 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2001/02
 
 - 3 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 277 jogos, 277 iguais
+- público: 305 jogos sem o público da ESPN ficam com o do transfermarkt
 - 129 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2002/03
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 1 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 9 jogos, 9 iguais
+- público: 183 jogos sem o público da ESPN ficam com o do transfermarkt
 - 230 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2003/04
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 2 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 12 jogos, 12 iguais
+- público: 250 jogos sem o público da ESPN ficam com o do transfermarkt
 - 26 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2004/05
 
+- árbitro (transfermarkt): conferido com a ficha do ogol em 13 jogos, 13 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 32 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2005/06
@@ -517,11 +565,18 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - o Belenenses terminou em 15º, na zona de rebaixamento, e ficou na 1ª divisão: o Gil Vicente foi rebaixado no lugar dele (caso Mateus, jogador inscrito irregularmente)
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
 - fica a ordem da RSSSF: 13º Naval e 14º Académica (39 pontos, com o Belenenses): confronto direto entre os três (Naval 7, Académica 5, Belenenses 4), como na RSSSF e na Wikipédia pt (revisão PT-005, decisão D-19 c)
+- árbitro: 5 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): União de Leiria x Belenenses (2006-01-23; transfermarkt 2006-01-21); Paços de Ferreira x Boavista (2006-01-27; transfermarkt 2006-01-29); Vitória de Setúbal x Porto (2006-03-10; transfermarkt 2006-03-12); Naval 1º de Maio x Nacional da Madeira (2006-03-17; transfermarkt 2006-03-19); Nacional da Madeira x Belenenses (2006-04-07; transfermarkt 2006-04-09)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 12 jogos, 12 iguais
+- público: 306 jogos sem o público da ESPN ficam com o do transfermarkt
 - 28 jogos com a hora do ogol à meia-noite de Lisboa ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 
 ### 2006/07
 
 - 2 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 8 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Boavista x Estrela da Amadora (2006-11-24; transfermarkt 2006-11-26); Sporting x Benfica (2006-12-01; transfermarkt 2006-12-03); Belenenses x Braga (2006-12-08; transfermarkt 2006-12-10); Marítimo x Belenenses (2006-12-15; transfermarkt 2006-12-17); Boavista x Marítimo (2007-01-12; transfermarkt 2007-01-14); União de Leiria x Porto (2007-01-26; transfermarkt 2007-01-28); Benfica x Boavista (2007-02-02; transfermarkt 2007-02-04); Sporting x Desportivo das Aves (2007-02-23; transfermarkt 2007-02-25)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 10 jogos, 10 iguais
+- público: 4 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 94 jogos, a até 5% em 27 e diferente em 115
 - gols da ESPN não batem com o placar — Vitória de Setúbal 1-1 Académica: ESPN 0-1 (descartados)
 - gols da ESPN não batem com o placar — Belenenses 0-2 Boavista: ESPN 0-1 (descartados)
 - gols da ESPN não batem com o placar — Académica 1-3 Nacional da Madeira: ESPN 0-3 (descartados)
@@ -536,6 +591,9 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - ajuste de pontos de Porto: +0 (tabela publicada -6) — 6 pontos descontados em 2008 (caso Apito Final) e devolvidos em 2017 pelo Conselho de Justiça da FPF
 - tabela publicada x jogos (RSSSF) — Porto tabela [30, 24, 3, 3, 60, 13, 69] jogos [30, 24, 3, 3, 60, 13, 75]
 - tabela publicada x jogos (Wikipédia) — União de Leiria tabela [30, 3, 7, 20, 25, 53, 16] jogos [30, 3, 7, 20, 25, 53, 13]
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 4 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 73 jogos, a até 5% em 35 e diferente em 128
 
 ### 2008/09
 
@@ -544,6 +602,9 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
 - placar diferente na ESPN — Vitória de Setúbal x Braga (2009-04-05): ogol 0-3, ESPN 0-2
 - tabela publicada x jogos (RSSSF) — Leixões tabela [30, 12, 9, 9, 30, 31, 46] jogos [30, 12, 9, 9, 30, 31, 45]
+- árbitro (transfermarkt): conferido com a ficha do ogol em 17 jogos, 17 iguais
+- público: 4 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 58 jogos, a até 5% em 31 e diferente em 147
 - gols da ESPN não batem com o placar — Sporting 3-1 Trofense: ESPN 4-1 (descartados)
 - gols da ESPN não batem com o placar — Trofense 1-2 Leixões: ESPN 1-3 (descartados)
 - gols da ESPN não batem com o placar — Belenenses 1-0 Académica: ESPN 2-0 (descartados)
@@ -556,11 +617,18 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 2009/10
 
+- árbitro (transfermarkt): conferido com a ficha do ogol em 9 jogos, 9 iguais
+- público: 17 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 71 jogos, a até 5% em 28 e diferente em 124
 - gols da ESPN não batem com o placar — Porto 3-0 Nacional da Madeira: ESPN 6-0 (descartados)
 
 ### 2010/11
 
+- árbitro do Sporting x Vitória de Guimarães (08/11/2010): o transfermarkt dá Elmano Santos e o ogol, André Gralha; sem terceira fonte, fica o do transfermarkt (revisão PT-020)
 - ESPN com 239 de 240 jogos (ex. sem ESPN: Beira-Mar x Marítimo, 2010-09-18)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 99 jogos, 98 iguais; diferentes (fica o do transfermarkt): Sporting x Vitória de Guimarães (2010-11-08): transfermarkt Elmano Santos, ogol André Gralha
+- público: 27 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 64 jogos, a até 5% em 28 e diferente em 121
 - gols da ESPN não batem com o placar — Braga 3-1 Portimonense: ESPN 6-2 (descartados)
 - gols da ESPN não batem com o placar — Naval 1º de Maio 0-1 Porto: ESPN 0-2 (descartados)
 - gols da ESPN não batem com o placar — Paços de Ferreira 1-0 Sporting: ESPN 2-0 (descartados)
@@ -653,6 +721,9 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 2011/12
 
+- árbitro (transfermarkt): conferido com a ficha do ogol em 21 jogos, 21 iguais
+- público: 150 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 29 jogos, a até 5% em 8 e diferente em 53
 - gols da ESPN não batem com o placar — Gil Vicente 2-2 Benfica: ESPN 4-4 (descartados)
 - gols da ESPN não batem com o placar — Vitória de Guimarães 0-1 Porto: ESPN 0-2 (descartados)
 - gols da ESPN não batem com o placar — União de Leiria 1-2 Académica: ESPN 2-4 (descartados)
@@ -669,11 +740,18 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 2012/13
 
+- árbitro (transfermarkt): conferido com a ficha do ogol em 9 jogos, 9 iguais
+- público: 220 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 10 jogos, a até 5% em 1 e diferente em 8
 - gols da ESPN não batem com o placar — Estoril 2-0 Vitória de Guimarães: ESPN 4-0 (descartados)
 
 ### 2013/14
 
 - jogo acrescentado: Benfica 2-0 Sporting (2014-02-11) — falta no calendário do ogol; o football-data e o engsoccerdata trazem 2-0 em 11/02/2014 (o jogo da 18ª rodada, adiado); as tabelas da RSSSF e da Wikipédia só fecham com ele
+- árbitro: 4 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 12 jogos, 12 iguais
+- público: 221 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 7 jogos, a até 5% em 0 e diferente em 11
 - gols da ESPN não batem com o placar — Sporting 5-1 Arouca: ESPN 5-0 e gol sem clube (descartados)
 - gols da ESPN não batem com o placar — Arouca 1-2 Estoril: ESPN 0-2 e gol sem clube (descartados)
 - gols da ESPN não batem com o placar — Arouca 1-0 Rio Ave: ESPN 0-0 e gol sem clube (descartados)
@@ -681,23 +759,35 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 
 ### 2014/15
 
-- sem ocorrências
+- árbitro: 3 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 219 jogos, a até 5% em 11 e diferente em 76
 
 ### 2015/16
 
 - 1 datas corrigidas: o football-data e o transfermarkt concordam contra o ogol (lista em data/coleta/por-1/correcoes/datas.csv)
+- árbitro: 9 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: 4 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 301 jogos, a até 5% em 1 e diferente em 0
 
 ### 2016/17
 
+- árbitro: 2 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Moreirense x CD Feirense (2017-02-02; transfermarkt 2017-01-30); Rio Ave x Braga (2017-02-02; transfermarkt 2017-01-30)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 9 jogos, 9 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 306 jogos, a até 5% em 0 e diferente em 0
 - gols da ESPN não batem com o placar — Tondela 0-1 Belenenses: ESPN 0-2 (descartados)
 
 ### 2017/18
 
 - Belenenses não está na temporada seguinte, mas não foi rebaixado: a SAD separou-se do clube em 2018 e seguiu na 1ª divisão como Belenenses SAD (clube à parte); o CF Os Belenenses recomeçou nas divisões distritais, sem ter sido rebaixado em campo
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 305 jogos, a até 5% em 0 e diferente em 1
 
 ### 2018/19
 
-- sem ocorrências
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 305 jogos, a até 5% em 0 e diferente em 1
 
 ### 2019/20
 
@@ -707,35 +797,52 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 - tabela publicada x jogos (Wikipédia) — Paços de Ferreira tabela [34, 11, 6, 17, 35, 51, 39] jogos [34, 11, 6, 17, 36, 52, 39]
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
 - rebaixados: pela temporada seguinte ['Desportivo das Aves', 'Vitória de Setúbal']; marca da Wikipédia ['Vitória de Setúbal']
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 216 jogos, a até 5% em 0 e diferente em 0
 - 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2020/21
 
 - Rio Ave perdeu o play-off de manutenção (contra um clube da 2ª divisão) e foi rebaixado
+- árbitro: 2 fichas do transfermarkt sem o árbitro
+- árbitro (transfermarkt): conferido com a ficha do ogol em 7 jogos, 7 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 5 jogos, a até 5% em 1 e diferente em 0
 
 ### 2021/22
 
 - ESPN com 305 de 306 jogos (ex. sem ESPN: Belenenses SAD x Benfica, 2021-11-27)
 - Moreirense perdeu o play-off de manutenção (contra um clube da 2ª divisão) e foi rebaixado
+- árbitro (transfermarkt): conferido com a ficha do ogol em 9 jogos, 9 iguais
+- público: 1 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 301 jogos, a até 5% em 2 e diferente em 1
 - 1 jogos com a hora do football-data diferente da ESPN e do ogol, que concordam entre si: fica a da ESPN
 
 ### 2022/23
 
+- árbitro de 4 jogos (Rio Ave x Portimonense, Chaves x Santa Clara, Paços de Ferreira x Gil Vicente e Vizela x Chaves): o transfermarkt dá Bruno Costa (perfil 37361, Bruno Miguel Martins Costa, AF Braga), outro que o Bruno José Costa (perfil 39767, AF Viana do Castelo) dos outros jogos; o ogol dá Bruno Pires Costa (AF Viana do Castelo) nos dois perfis. Sem terceira fonte, fica o do transfermarkt (revisão PT-020)
 - ESPN com 301 de 306 jogos (ex. sem ESPN: Arouca x Santa Clara, 2023-02-11)
 - Marítimo perdeu o play-off de manutenção (contra um clube da 2ª divisão) e foi rebaixado
+- árbitro (transfermarkt): conferido com a ficha do ogol em 16 jogos, 16 iguais
+- público: 5 jogos sem o público da ESPN ficam com o do transfermarkt
+- público: o da ESPN fica; o do transfermarkt é igual em 297 jogos, a até 5% em 4 e diferente em 0
 - gols da ESPN não batem com o placar — Porto 2-1 Casa Pia: ESPN 4-2 (descartados)
 
 ### 2023/24
 
 - Portimonense perdeu o play-off de manutenção (contra um clube da 2ª divisão) e foi rebaixado
+- árbitro: 1 fichas do transfermarkt com a data a mais de 1 dia da do pacote (o par é único na temporada e o placar bate: o árbitro entra e fica a data do pacote): Vizela x Gil Vicente (2023-09-01; transfermarkt 2023-09-03)
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 306 jogos, a até 5% em 0 e diferente em 0
 
 ### 2024/25
 
-- sem ocorrências
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 303 jogos, a até 5% em 0 e diferente em 2
 
 ### 2025/26
 
-- sem ocorrências
+- árbitro (transfermarkt): conferido com a ficha do ogol em 8 jogos, 8 iguais
+- público: o da ESPN fica; o do transfermarkt é igual em 305 jogos, a até 5% em 1 e diferente em 0
 
 ## Identidade dos clubes
 
@@ -747,7 +854,8 @@ Gerado por `python coleta/por-1/importar.py`. Pacote em `data/coleta/por-1/pacot
 ## O que não deu para coletar
 
 - **Autores dos gols e cartões antes da ESPN:** nenhuma fonte em lote traz.
-- **Público e estádio antes da ESPN:** nenhuma fonte em lote.
+- **Público antes de 1989/90 e estádio antes da ESPN:** nenhuma fonte em lote (a ficha do transfermarkt traz o estádio, mas não foi lido).
+- **Árbitro antes de 1989/90:** nenhuma fonte em lote (numa amostra de 3 fichas do transfermarkt por temporada, de 1975/76 a 1988/89, nenhuma traz o árbitro).
 - **Play-offs de manutenção (contra clubes da 2ª divisão):** ficam de fora (entram com a 2ª divisão).
 - **Campeonato de Portugal (1921/22 a 1937/38, em mata-mata):** é outra competição; fica de fora.
 - **Zonas europeias:** a classificação rodada a rodada marca só título e rebaixamento.

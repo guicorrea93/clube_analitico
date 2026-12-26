@@ -12,8 +12,11 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - ogol (zerozero): base dos jogos de 1993/94 em diante, com data e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-gre-1/` para os escudos;
 - engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do football-data;
 - ESPN (liga `gre.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
+- transfermarkt (calendário de 2004/05, 2005/06 e 2013/14): só para conferir a hora do ogol (PE-55); em `data/coleta/gre-1/transfermarkt/`.
 
-**Hora:** a hora local de Atenas (PE-T1): a do football-data (no horário de Londres) e, sem ela, a da ESPN (em UTC), convertidas. A hora do ogol (no horário de Brasília) não entra: onde a ESPN permite conferir, ela erra 1 hora em parte das temporadas.
+**Hora:** a hora local de Atenas (PE-T1): a da ESPN (em UTC) e a do football-data (no horário de Londres), convertidas; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). A hora do ogol (no horário de Brasília, convertida) só entra onde faltam as duas, nas temporadas em que ela bate com outra fonte em 95% ou mais dos jogos conferidos (PE-55, seção abaixo): onde dá para conferir, ela erra 1 hora em parte das temporadas. Para conferir as temporadas sem a ESPN e o football-data, o calendário do transfermarkt (2004/05, 2005/06 e 2013/14).
+
+**Datas (D-228):** 335 jogos estão sob um intervalo de datas na página da temporada na RSSSF ("Round 3 [Oct 2-4]", em 1998/99 e 1999/00). Ficam com o dia exato do football-data (igual ao do engsoccerdata) 335; em 60 ele troca o dia do ogol, que põe a maior parte dessas rodadas num dia só. 4 caem fora do intervalo (adiados ou antecipados), com aviso. Sem data, com "data entre ...": 0.
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Pontos: 3 por vitória, 2 por empate e 1 por derrota até 1972/73; 2-1-0 de 1973/74 a 1991/92; 3-1-0 desde 1992/93 (`pontos_vitoria` traz o da vitória; o sistema 3-2-1 vai na observação da edição). Jogos-desempate (título, 3º lugar) entram na fase "Desempate", fora da tabela. Play-off europeu de 2007/08 a 2016/17: fora da classificação. Desde 2019/20, a classificação final é a ordem dos grupos do play-off, com os números de todos os jogos e o ajuste (metade dos pontos no play-off europeu, punições) em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (os cipriotas voltaram à liga deles).
 
@@ -111,6 +114,31 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 | 2023/24 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 14 | 240 | 713 | 707 | 4 / 0 | PAOK | — |
 | 2024/25 | ogol + engsoccerdata + football-data + ESPN + RSSSF + Wikipédia | 14 | 236 | 578 | 569 | 5 / 0 | Olympiacos | — |
 | 2025/26 | ogol + football-data + ESPN + RSSSF + Wikipédia | 14 | 236 | 606 | 601 | 5 / 0 | AEK Atenas | — |
+
+## Hora do ogol onde faltava (PE-55)
+
+Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
+
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
+|---|---|---|---|---|---|---|---|
+| 2004/05 | 212 | 212 | 158 | 74,5% | transfermarkt | 0 | — |
+| 2005/06 | 240 | 232 | 227 | 97,8% | transfermarkt | 235 | 5 |
+| 2006/07 | 1 | 229 | 218 | 95,2% | ESPN/football-data | 1 | 0 |
+| 2007/08 | 7 | 217 | 135 | 62,2% | ESPN/football-data | 0 | — |
+| 2008/09 | 17 | 231 | 66 | 28,6% | ESPN/football-data | 0 | — |
+| 2009/10 | 13 | 239 | 142 | 59,4% | ESPN/football-data | 0 | — |
+| 2010/11 | 14 | 238 | 139 | 58,4% | ESPN/football-data | 0 | — |
+| 2011/12 | 17 | 223 | 209 | 93,7% | ESPN/football-data | 0 | — |
+| 2012/13 | 13 | 226 | 199 | 88,1% | ESPN/football-data | 0 | — |
+| 2013/14 | 12 | 306 | 305 | 99,7% | ESPN/football-data | 12 | 0 |
+| 2014/15 | 22 | 289 | 288 | 99,7% | ESPN/football-data | 22 | 0 |
+| 2015/16 | 24 | 228 | 225 | 98,7% | ESPN/football-data | 24 | 0 |
+| 2016/17 | 12 | 240 | 235 | 97,9% | ESPN/football-data | 12 | 0 |
+| 2017/18 | 2 | 238 | 234 | 98,3% | ESPN/football-data | 2 | 0 |
+| 2018/19 | 1 | 239 | 230 | 96,2% | ESPN/football-data | 1 | 0 |
+| 2024/25 | 3 | 233 | 233 | 100,0% | ESPN/football-data | 3 | 0 |
+
+Total: 312 jogos ganharam a hora do ogol; 298 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -580,6 +608,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x Veria: ogol 2-0; Wikipédia 1-0 (football-data e engsoccerdata = ogol)
 - placar diferente no engsoccerdata — PAOK x Olympiacos (1998-10-31): ogol 1-2, engsoccerdata 0-2
 - placar diferente no football-data — PAOK x Olympiacos (1998-10-31): ogol 1-2, football-data 0-2
+- D-228: 269 jogos sob intervalo de datas na RSSSF ("Round 3 [Oct 2-4]"): 269 com o dia exato de outra fonte (o football-data, igual ao engsoccerdata; 48 trocam o dia do ogol, que põe a rodada num dia só), 0 sem data, 3 com a data fora do intervalo (aviso na observação)
 - tabela publicada x jogos (RSSSF) — Olympiacos tabela [34, 27, 4, 3, 82, 21, 85] jogos [34, 27, 4, 3, 82, 22, 85] (a tabela da Wikipédia fecha com os jogos)
 - tabela publicada x jogos (RSSSF) — PAOK tabela [34, 19, 5, 10, 51, 31, 62] jogos [34, 19, 5, 10, 52, 31, 62] (a tabela da Wikipédia fecha com os jogos)
 
@@ -588,6 +617,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Aris Salônica x Panionios: ogol 5-1; Wikipédia 3-2, 5-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Iraklis x Aris Salônica: ogol 2-0; Wikipédia 2-0, 2-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Iraklis x Panionios: ogol 1-2; Wikipédia 1-2, 2-2 (football-data e engsoccerdata = ogol)
+- D-228: 66 jogos sob intervalo de datas na RSSSF ("Round 3 [Oct 2-4]"): 66 com o dia exato de outra fonte (o football-data, igual ao engsoccerdata; 12 trocam o dia do ogol, que põe a rodada num dia só), 0 sem data, 1 com a data fora do intervalo (aviso na observação)
 - tabela publicada x jogos (RSSSF) — AEK Atenas tabela [34, 20, 6, 6, 69, 39, 66] jogos [34, 20, 6, 8, 69, 39, 66] (a tabela da Wikipédia fecha com os jogos)
 - tabela publicada x jogos (RSSSF) — Xanthi tabela [34, 11, 8, 16, 36, 43, 41] jogos [34, 11, 8, 15, 36, 43, 41] (a tabela da Wikipédia fecha com os jogos)
 
@@ -613,11 +643,13 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - o clube da liga era o Chalkidona (Wikipédia, engsoccerdata); ele se fundiu com o Atromitos em 2005 e o ogol põe a temporada no código do Atromitos
 - placar diferente no engsoccerdata — Aris Salônica x Iraklis (2005-05-15): ogol 0-2, engsoccerdata 1-2
 - Chalkidona não está na temporada seguinte, mas não caiu: fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, Ergotelis e Kerkyra)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 212 jogos; o ogol bate com a outra fonte (transfermarkt) em 158 de 212 jogos conferidos (74,5%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2005/06
 
 - placar diferente na matriz da Wikipédia — Levadiakos x PAOK: ogol 2-2; Wikipédia 1-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Xanthi x PAOK: ogol 1-0; Wikipédia 1-1 (football-data e engsoccerdata = ogol)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 240 jogos; o ogol bate com a outra fonte (transfermarkt) em 227 de 232 jogos conferidos (97,8%): entra a hora do ogol em 235; 5 ficam sem hora, porque o transfermarkt dá outra: Xanthi x Apollon Kalamarias (2005-09-18: ogol 17:00, transfermarkt 18:00); Olympiacos x Akratitos (2005-09-24: ogol 18:00, transfermarkt 17:00); Apollon Kalamarias x Egaleo (2005-10-15: ogol 18:00, transfermarkt 17:45); Atromitos x Levadiakos (2005-10-15: ogol 16:00, transfermarkt 15:30); Egaleo x AEK Atenas (2006-02-04: ogol 19:00, transfermarkt 17:45)
 
 ### 2006/07
 
@@ -630,6 +662,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Ionikos x Ergotelis: ogol 1-3; Wikipédia 0-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Ergotelis: ogol 1-0; Wikipédia 3-1 (football-data e engsoccerdata = ogol)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 4 posições (ex.: ['Larissa', 'Xanthi'])
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 218 de 229 jogos conferidos (95,2%): entra a hora do ogol em 1
 
 ### 2007/08
 
@@ -651,6 +684,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - tabela publicada x jogos (Wikipédia) — Aris Salônica tabela [30, 14, 8, 8, 32, 20, 50] jogos [30, 14, 8, 8, 33, 20, 50] (a tabela da RSSSF fecha com os jogos)
 - tabela publicada x jogos (Wikipédia) — Iraklis tabela [30, 8, 11, 11, 28, 33, 35] jogos [30, 8, 11, 11, 28, 34, 35] (a tabela da RSSSF fecha com os jogos)
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 7 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 135 de 217 jogos conferidos (62,2%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2008/09
 
@@ -666,6 +700,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x AEK Atenas: ogol 1-1; Wikipédia 0-1, 1-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Larissa: ogol 1-0; Wikipédia 1-0, 1-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 0-0; Wikipédia 0-0, 0-1 (football-data e engsoccerdata = ogol)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 17 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 66 de 231 jogos conferidos (28,6%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2009/10
 
@@ -681,6 +716,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x AEK Atenas: ogol 0-1; Wikipédia 0-1, 1-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Aris Salônica: ogol 4-1; Wikipédia 2-0, 4-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Olympiacos: ogol 1-2; Wikipédia 1-0, 1-2 (football-data e engsoccerdata = ogol)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 13 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 142 de 239 jogos conferidos (59,4%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2010/11
 
@@ -697,6 +733,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x Olympiacos Volos: ogol 1-1; Wikipédia 1-1, 5-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 0-1; Wikipédia 0-1, 2-1 (football-data e engsoccerdata = ogol)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 6 posições (ex.: ['Atromitos', 'AO Kerkyra'])
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 14 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 139 de 238 jogos conferidos (58,4%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2011/12
 
@@ -716,6 +753,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 1-3; Wikipédia 1-0, 1-3 (football-data e engsoccerdata = ogol)
 - placar diferente na ESPN — AO Kerkyra x Panetolikos (2011-09-17): ogol 2-3, ESPN 1-2
 - placar diferente na ESPN — Levadiakos x AO Kerkyra (2012-03-04): ogol 4-3, ESPN 2-1
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 17 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 209 de 223 jogos conferidos (93,7%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2012/13
 
@@ -734,6 +772,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAS Giannina x PAOK: ogol 1-3; Wikipédia 1-2, 1-3 (football-data e engsoccerdata = ogol)
 - placar diferente na ESPN — Olympiacos x Platanias (2012-12-01): ogol 2-1, ESPN 2-0
 - tabela da RSSSF com outros clubes: ['AEK Atenas', 'AO Kerkyra', 'Aris Salônica', 'Levadiakos', 'OFI Creta', 'Panionios', 'Panthrakikos', 'Platanias', 'Veria', 'Xanthi']
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 13 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 199 de 226 jogos conferidos (88,1%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2013/14
 
@@ -749,6 +788,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x Asteras Tripolis: ogol 2-0; Wikipédia 1-1, 2-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Atromitos: ogol 2-0; Wikipédia 2-0, 3-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 2-1; Wikipédia 1-0, 2-1 (football-data e engsoccerdata = ogol)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 12 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 305 de 306 jogos conferidos (99,7%): entra a hora do ogol em 12
 
 ### 2014/15
 
@@ -792,6 +832,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x Atromitos: ogol 2-1; Wikipédia 0-1, 2-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 1-2; Wikipédia 0-1, 1-2 (football-data e engsoccerdata = ogol)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 8 posições (ex.: ['AEL Kalloni', 'Panthrakikos'])
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 22 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 288 de 289 jogos conferidos (99,7%): entra a hora do ogol em 22
 
 ### 2015/16
 
@@ -814,6 +855,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - tabela publicada x jogos (RSSSF) — Atromitos tabela [30, 12, 6, 12, 26, 31, 42] jogos [30, 12, 6, 12, 26, 31, 39] (a tabela da Wikipédia fecha com os jogos)
 - tabela do Play-off europeu (Wikipédia) x jogos — AEK Atenas tabela [6, 2, 1, 3, 5, 7, 9] jogos [6, 2, 1, 3, 6, 7, 9]
 - tabela do Play-off europeu (Wikipédia) x jogos — Panionios tabela [6, 1, 1, 4, 2, 7, 4] jogos [6, 1, 1, 4, 2, 8, 4]
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 24 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 225 de 228 jogos conferidos (98,7%): entra a hora do ogol em 24
 
 ### 2016/17
 
@@ -831,16 +873,19 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 3-0; Wikipédia 2-3, 3-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panionios: ogol 1-0; Wikipédia 1-0, 1-0 (football-data e engsoccerdata = ogol)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 4 posições (ex.: ['Asteras Tripolis', 'Larissa'])
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 12 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 235 de 240 jogos conferidos (97,9%): entra a hora do ogol em 12
 
 ### 2017/18
 
 - PAOK x Olympiacos (2018-02-25): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - PAOK x AEK Atenas (2018-03-11): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - tabela publicada x jogos (RSSSF) — Panathinaikos tabela [30, 10, 10, 10, 30, 30, 29] jogos [30, 10, 10, 10, 30, 30, 32] (a tabela da Wikipédia fecha com os jogos)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 2 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 234 de 238 jogos conferidos (98,3%): entra a hora do ogol em 2
 
 ### 2018/19
 
 - Panathinaikos x Olympiacos (2019-03-17): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 230 de 239 jogos conferidos (96,2%): entra a hora do ogol em 1
 
 ### 2019/20
 
@@ -861,6 +906,10 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x Atromitos: ogol 2-1; Wikipédia 1-1, 2-1
 - ... e mais 43 pares com placar diferente na matriz da Wikipédia
 - tabela publicada x jogos (RSSSF) — Xanthi tabela [26, 8, 6, 12, 21, 32, 30] jogos [26, 8, 6, 12, 21, 32, 18] (a tabela da Wikipédia fecha com os jogos)
+- hora diferente na ESPN (22:00) e no football-data (21:30): AEK Atenas x Xanthi (2019-08-25); fica 22:00 (o ogol dá a mesma)
+- hora diferente na ESPN (18:45) e no football-data (19:00): Atromitos x Larissa (2019-08-25); fica 18:45 (o ogol dá a mesma)
+- hora diferente na ESPN (20:00) e no football-data (19:30): Atromitos x Panathinaikos (2019-10-20); fica 20:00 (o ogol dá a mesma)
+- hora diferente na ESPN (16:45) e no football-data (17:15): Panionios x Asteras Tripolis (2019-10-20); fica 16:45 (o ogol dá a mesma)
 
 ### 2020/21
 
@@ -880,6 +929,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Aris Salônica x Asteras Tripolis: ogol 1-0; Wikipédia 1-0, 2-0
 - placar diferente na matriz da Wikipédia — Aris Salônica x Olympiacos: ogol 1-2; Wikipédia 1-1, 1-2
 - ... e mais 43 pares com placar diferente na matriz da Wikipédia
+- hora diferente na ESPN (19:30) e no football-data (17:15): Apollon Smyrnis x PAOK (2020-11-08); fica 19:30 (o ogol dá a mesma)
 
 ### 2021/22
 
@@ -899,6 +949,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x Apollon Smyrnis: ogol 1-0; Wikipédia 1-0, 2-2
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x Atromitos: ogol 6-2; Wikipédia 0-0, 6-2
 - ... e mais 43 pares com placar diferente na matriz da Wikipédia
+- hora diferente na ESPN (18:00) e no football-data (19:30): Lamia x Panathinaikos (2021-11-22); fica 18:00 (o ogol dá a mesma)
 
 ### 2022/23
 
@@ -939,6 +990,8 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x Kifisia: ogol 3-3; Wikipédia 1-2, 3-3
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x OFI Creta: ogol 3-0; Wikipédia 1-1, 3-0
 - ... e mais 43 pares com placar diferente na matriz da Wikipédia
+- hora diferente na ESPN (19:30) e no football-data (19:00): Atromitos x Panserraikos (2023-11-11); fica 19:30 (o ogol dá a mesma)
+- hora diferente na ESPN (21:00) e no football-data (20:00): Panathinaikos x PAS Giannina (2024-01-03); fica 21:00 (o ogol dá a mesma)
 
 ### 2024/25
 
@@ -958,6 +1011,7 @@ Gerado por `python coleta/gre-1/importar.py`. Pacote em `data/coleta/gre-1/pacot
 - placar diferente na matriz da Wikipédia — Kallithea x Volos NFC: ogol 2-0; Wikipédia 1-1, 2-0
 - placar diferente na matriz da Wikipédia — Atromitos x Aris Salônica: ogol 1-1; Wikipédia 1-1, 1-1 (football-data e engsoccerdata = ogol)
 - ... e mais 39 pares com placar diferente na matriz da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 3 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 233 de 233 jogos conferidos (100,0%): entra a hora do ogol em 3
 
 ### 2025/26
 

@@ -9,7 +9,9 @@ Três eras, três bases de jogos:
 - de 1962/63 em diante: o calendário do ogol (data, hora e rodada), o clube pelo código do ogol; conferido com a matriz da
   Wikipédia, a tabela e a matriz da RSSSF (até 2000/01) e o football-data (desde 2012/13).
 Tabelas publicadas: Wikipédia (ordem oficial, punições, bônus) e RSSSF (polhist.html, até 2000/01). Campeões: RSSSF
-(polchamp.html); artilheiros: RSSSF (poltops.html, com a grafia de polhist.html quando ela traz o nome).
+(polchamp.html); artilheiros: RSSSF (poltops.html, com a grafia de polhist.html quando ela traz o nome). Data (até
+2005/06), hora local, público e autores dos gols (desde 1988/89, menos 1990/91 a 1993/94): 90minut.pl (`aplicar_90minut`,
+`autores_90`). Hora: PE-55 e PE-57 (ver HORA_OGOL_MINIMO e a escolha da hora no laço das partidas).
 
 Pontos: 2-1-0 até 1994/95, 3-1-0 depois. De 1986/87 a 1989/90, +1 ponto pela vitória por 3 gols ou mais e -1 pela derrota
 por 3 ou mais (em `ajuste_pontos`). De 2013/14 a 2019/20, os pontos da fase regular divididos por dois antes dos grupos
@@ -51,10 +53,15 @@ RELATORIO = RAIZ / "docs" / "coleta" / "pol-1.md"
 URL_HIST = "https://www.rsssf.org/tablesp/polhist.html"
 DOIS, TRES = (2, 1, 0), (3, 1, 0)
 N_HORA: Counter = Counter()   # de onde veio a hora local (PE-T1), para o relatório
-# a hora do ogol só entra (onde o 90minut não tem) desde esta temporada: antes, convertida, ela dá 1 hora a mais que
-# a do 90minut em quase todos os jogos de 1999/00 a 2003/04, e o transfermarkt fica com o 90minut (385 de 396 jogos
-# de 2001/02 e 2003/04 iguais ao 90minut; o ogol, 1 hora a mais em 339 de 396); conferência de 24/12/2026, PE-T1
-HORA_OGOL_DESDE = "2004/05"
+# PE-55 (Guilherme, 25/12/2026): a hora do ogol só entra (onde falta a do 90minut) nas temporadas em que ela, convertida,
+# bate com a do 90minut em 95% ou mais dos jogos conferidos (no mínimo 20 jogos). Antes de 2005/06 ela dá 1 hora a mais
+# que a do 90minut em quase todos os jogos de 1999/00 a 2003/04 (o transfermarkt fica com o 90minut: 385 de 396 jogos de
+# 2001/02 e 2003/04 iguais; conferência de 24/12/2026, PE-T1) e bate em 77% em 2004/05; de 1962/63 a 1998/99 o ogol só
+# tem o 00:00 (hora desconhecida)
+HORA_OGOL_MINIMO = 0.95
+HORA_OGOL_CONFERIDOS = 20
+TAXA_OGOL: dict[str, tuple[int, int]] = {}   # temporada -> (iguais, conferidos), para o relatório
+N_GOLS: Counter = Counter()   # autores dos gols do 90minut, para o relatório
 
 
 def aviso_hora_fora(fora: list[str], cidade: str) -> str:
@@ -299,7 +306,7 @@ def football_data() -> dict[str, list[dict]]:
             d, mth, y = x["Date"].split("/")
             res[f"{a}/{b[-2:]}"].append({"data": f"{y if len(y) == 4 else '20' + y}-{mth}-{d}", "m": clubes.esd(x["Home"]),
                                          "v": clubes.esd(x["Away"]), "nm": x["Home"], "nv": x["Away"],
-                                         "gm": int(x["HG"]), "gv": int(x["AG"])})
+                                         "gm": int(x["HG"]), "gv": int(x["AG"]), "hora": x.get("Time") or None})
     return res
 
 
@@ -738,6 +745,35 @@ def artilheiros(hist: dict[str, str], ocorr) -> list[dict]:
     return res
 
 
+def _dobra_nome(s: str) -> str:
+    return _dobra(s.replace("æ", "ae").replace("Æ", "Ae").replace("ø", "o").replace("Ø", "O").replace("đ", "d"))
+
+
+def conferir_artilheiros(tab: dict, ocorr) -> None:
+    """Artilheiros da RSSSF x autores dos gols do 90minut (sem os gols contra), nas temporadas com autores: a grafia do
+    90minut (com os diacríticos, "Paweł Brożek") fica quando o nome dobrado é o mesmo no mesmo clube; a diferença de gols
+    vai para as ocorrências da temporada (duas fontes, sem a 3ª: fica o número da RSSSF)."""
+    temp = {p["id"]: p["temporada"] for p in tab["partidas"]}
+    cont = defaultdict(Counter)
+    grafia = {}
+    for g in tab["gols"]:
+        if g["tipo"] != "contra":
+            k = (temp[g["partida_id"]], g["clube"], _dobra_nome(g["jogador"]))
+            cont[k[0]][k[1:]] += 1
+            grafia[k] = g["jogador"]
+    for a in tab["artilheiros"]:
+        t = a["temporada"]
+        if t not in cont or not a["clube"]:
+            continue
+        k = (a["clube"], _dobra_nome(a["jogador"]))
+        if (t, *k) in grafia:
+            a["jogador"] = grafia[(t, *k)]
+        n = cont[t].get(k, 0)
+        if n != a["gols"]:
+            ocorr[t].append(f"artilheiro {a['jogador']} ({a['clube']}): {a['gols']} gols pela RSSSF; os autores do 90minut dão "
+                            f"{n} (fica o número da RSSSF; falta uma 3ª fonte)")
+
+
 # ------------------------------------------------------------------ 90minut
 DATAS_90MINUT_ATE = "2005/06"   # até aqui a data do 90minut vale sobre a do ogol (POL1-003; o ogol põe o sábado da rodada)
 
@@ -747,9 +783,65 @@ DATAS_90MINUT_ATE = "2005/06"   # até aqui a data do 90minut vale sobre a do og
 NOME_ERRADO_OGOL = {"LKS Nedza"}
 
 
+# ------------------------------------------------------------------ autores dos gols (90minut)
+# Etapa 4 das pendências (25/12/2026): a página da liga do 90minut traz, na linha de baixo de cada jogo, os autores dos
+# gols ("Robert Warzycha 30 - Ryszard Tarasiewicz 87": os do mandante, " - ", os do visitante; "(k)" pênalti, "(s)" gol
+# contra, no lado de quem ganhou o gol). É o mesmo texto da ficha do jogo (mecz.php), conferido numa amostra; as notas
+# (pênalti perdido, jogo decidido fora de campo, estádio) vêm em outras linhas. O site só tem os autores desde 1988/89, e
+# de 1990/91 a 1993/94 não tem as fichas (nem os autores); de 1927 a 1962 não tem os autores (POL1-004, não é erro).
+AUTORES_90MINUT_DESDE = "1988/89"
+_ITEM_90 = re.compile(r"^(?:(?P<nome>\D.*?) )?(?P<min>\d{1,3})(?:\s*\+\s*(?P<ac>\d{1,2}))?(?: \((?P<t>[ks])\))?$")
+TIPO_90 = {"k": "penalti", "s": "contra"}
+
+
+def _lado_90(txt: str) -> list[tuple] | None:
+    """"Tomasz Frankowski 31, 43, Maciej Żurawski 68, 84 (k)" -> [(nome, minuto, acréscimo, tipo)]; None fora da forma."""
+    gols, nome = [], None
+    for item in txt.split(", "):
+        m = _ITEM_90.match(item.strip())
+        if not m:
+            return None
+        nome = m.group("nome").strip() if m.group("nome") else nome
+        if not nome or not 1 <= int(m.group("min")) <= 130:
+            return None
+        gols.append((nome, int(m.group("min")), int(m.group("ac")) if m.group("ac") else None,
+                     TIPO_90.get(m.group("t"), "normal")))
+    return gols
+
+
+def _linha_90(txt: str) -> list[list[tuple]] | None:
+    partes = [_lado_90(p) for p in txt.split(" - ")]
+    return partes if len(partes) <= 2 and all(p is not None for p in partes) else None
+
+
+def autores_90(linhas: list[str], gm: int, gv: int) -> tuple[list[tuple] | None, str | None]:
+    """Gols de um jogo pela linha do 90minut: ([(lado, nome, minuto, acréscimo, tipo)], None) quando a soma de cada lado
+    fecha com o placar; (None, motivo) quando não fecha ou a linha não tem a forma de autores."""
+    if gm + gv == 0:
+        return [], None
+    cand = [(l, _linha_90(l)) for l in linhas]
+    cand = [(l, p) for l, p in cand if p is not None]
+    notas = [l for l in linhas if all(l != c for c, _ in cand)]
+    nota = f"; nota do 90minut: \"{notas[0][:120]}\"" if notas else ""
+    if not cand:
+        return None, "sem a linha dos autores no 90minut" + nota
+    if len(cand) > 1:
+        return None, "duas linhas de autores no 90minut" + nota
+    txt, partes = cand[0]
+    if len(partes) == 1:
+        if gm and gv:
+            return None, f"a linha do 90minut não separa mandante e visitante (\"{txt}\"){nota}"
+        partes = [partes[0], []] if gm else [[], partes[0]]
+    if (len(partes[0]), len(partes[1])) != (gm, gv):
+        return None, (f"os autores do 90minut somam {len(partes[0])}-{len(partes[1])} e o placar é {gm}-{gv} "
+                      f"(\"{txt}\"){nota}")
+    return [(lado, *g) for lado, p in (("m", partes[0]), ("v", partes[1])) for g in p], None
+
+
 def aplicar_90minut(t: str, jogos: list[dict], ocorr: list[str], nomes) -> None:
-    """Data, hora e público do 90minut.pl (POL1-003, POL1-004), casados pelo par e pelo placar. A data entra onde o jogo
-    não tem (até 1962) e, até 2005/06, no lugar da do ogol."""
+    """Data, hora, público e autores dos gols do 90minut.pl (POL1-003, POL1-004), casados pelo par e pelo placar. A data
+    entra onde o jogo não tem (até 1962) e, até 2005/06, no lugar da do ogol. Os autores, desde 1988/89, só quando a soma
+    de cada lado fecha com o placar."""
     arq = DADOS / "90minut" / f"pol1_{t.replace('/', '-')}.json"
     if not arq.exists():
         return
@@ -799,12 +891,33 @@ def aplicar_90minut(t: str, jogos: list[dict], ocorr: list[str], nomes) -> None:
         nomes[j["v"]][f"90minut:{x['v']}"].add(t)
         j["hora"] = (x["hora"] and x["hora"].zfill(5)) or j.get("hora")   # hora local polonesa ("9:30" -> "09:30")
         j["publico"] = x["publico"]
+        if ano_inicio(t) >= ano_inicio(AUTORES_90MINUT_DESDE) and x.get("id_mecz"):
+            j["gols90"], j["gols90_motivo"] = autores_90(x.get("linhas", []), j["gm"], j["gv"])
+        elif ano_inicio(t) >= ano_inicio(AUTORES_90MINUT_DESDE) and any(y.get("id_mecz") for y in m90):
+            j["gols90"], j["gols90_motivo"] = None, ("o 90minut não tem a ficha do jogo nem os autores (placar sem jogo, "
+                                                     "talvez W.O.)")
         if x["data"] and x["data"] != j["data"] and (not j["data"] or ano_inicio(t) <= ano_inicio(DATAS_90MINUT_ATE)):
             if j["data"]:
                 j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"data do 90minut; o ogol dá {j['data']}"
             j["data"] = x["data"]
             datas += 1
         j["fonte"] += " + 90minut"
+    # autores de um jogo que o 90minut dá com o mando ao contrário (mesmo dia, mesmos clubes, placar invertido): os gols
+    # vão para o clube de cada lado no 90minut; o mando do pacote não muda (achado para a revisão, sem 3ª fonte aqui)
+    if ano_inicio(t) >= ano_inicio(AUTORES_90MINUT_DESDE):
+        for j in jogos:
+            if "gols90" in j or j["gm"] is None or j.get("especial"):
+                continue
+            cand = [y for y in idx.get((j["v"], j["m"], j["gv"], j["gm"]), []) if y["data"] == j["data"] and y.get("id_mecz")]
+            if len(cand) != 1:
+                continue
+            idx[(j["v"], j["m"], j["gv"], j["gm"])].remove(cand[0])
+            g, motivo = autores_90(cand[0].get("linhas", []), j["gv"], j["gm"])
+            j["gols90"] = [({"m": "v", "v": "m"}[lado], *resto) for lado, *resto in g] if g else g
+            j["gols90_motivo"] = motivo
+            ocorr.append(f"{j['m']} x {j['v']} ({j['data']}, {j['gm']}-{j['gv']}): o 90minut dá o mando ao contrário "
+                         f"({cand[0]['m']} {cand[0]['gm']}-{cand[0]['gv']} {cand[0]['v']}, no mesmo dia); os autores dos gols "
+                         f"vêm dele, cada um com o seu clube; o mando fica o do ogol")
     ocorr.append(f"90minut: {casados} de {len(jogos)} jogos casados (data, hora e público); {datas} datas do 90minut"
                  + (f"; nomes sem cadastro: {', '.join(sorted(sem_nome))}" if sem_nome else ""))
 
@@ -1194,24 +1307,58 @@ def main() -> None:
             jogos.sort(key=lambda j: (ordem_fase[j["fase"]], j["grupo"] or "", j["data"] or "", j["m"], j["v"]))
         else:
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))
-        gols_ano = 0
+        gols_ano = autor_ano = 0
         rot_id = t.replace("/", "-")
         fora = []
-        for i, j in enumerate(jogos, 1):
-            # hora local de Varsóvia (PE-T1): a do 90minut; sem ela, a do ogol, que vem no horário de Brasília, convertida
-            # (sem o 00:00 do ogol, hora desconhecida, e sem a hora que, convertida, cai em outro dia)
-            if j["hora"]:
-                N_HORA["90minut"] += 1
-            elif j.get("hora_ogol") and j["hora_ogol"] != "00:00" and ano_inicio(t) < ano_inicio(HORA_OGOL_DESDE):
-                N_HORA["ogol antigo"] += 1
-            elif j.get("hora_ogol") and j["hora_ogol"] != "00:00":
+        # ---- hora local de Varsóvia (PE-T1): a do 90minut, que dá a hora local; a do ogol vem no horário de Brasília e a
+        # do football-data no do Reino Unido, convertidas (sem o 00:00 do ogol, hora desconhecida, e sem a hora que,
+        # convertida, cai em outro dia). PE-55: a do ogol só vale nas temporadas em que bate com a do 90minut em 95% ou
+        # mais. PE-57: duas fontes que concordam valem contra uma; sem isso, fica a do 90minut (a hora local da liga),
+        # depois a do football-data, depois a do ogol
+        fd_hora = defaultdict(list)
+        for x in fd.get(t, []):
+            if x["hora"]:
+                fd_hora[(x["data"], x["m"], x["v"])].append(fuso.hora_local(x["data"], x["hora"], "football-data", "pol-1"))
+        for j in jogos:
+            j["hora_og"] = None
+            if j.get("hora_ogol") and j["hora_ogol"] != "00:00":
                 d_og = j["ogol"]["data"]
                 if fuso.mudou_dia(d_og, j["hora_ogol"], "ogol", "pol-1"):
-                    N_HORA["outro dia"] += 1
-                    fora.append(f"{j['m']} x {j['v']} ({d_og}, {j['hora_ogol']} de Brasília)")
+                    j["hora_og_fora"] = f"{j['m']} x {j['v']} ({d_og}, {j['hora_ogol']} de Brasília)"
                 else:
-                    j["hora"] = fuso.hora_local(d_og, j["hora_ogol"], "ogol", "pol-1")
-                    N_HORA["ogol"] += 1
+                    j["hora_og"] = fuso.hora_local(d_og, j["hora_ogol"], "ogol", "pol-1")
+        conf = [j for j in jogos if j["hora"] and j["hora_og"]]
+        TAXA_OGOL[t] = (sum(j["hora"] == j["hora_og"] for j in conf), len(conf))
+        ogol_vale = len(conf) >= HORA_OGOL_CONFERIDOS and TAXA_OGOL[t][0] >= HORA_OGOL_MINIMO * len(conf)
+        for j in jogos:
+            h_fd = fd_hora.get((j["data"], j["m"], j["v"]), [None])
+            h_fd = h_fd[0] if len(h_fd) == 1 else None
+            h_og = j["hora_og"] if ogol_vale else None
+            if j["hora"]:
+                if h_fd and h_fd == h_og and h_fd != j["hora"]:   # PE-57: football-data e ogol juntos contra o 90minut
+                    j["obs"] = ((j["obs"] + "; ") if j["obs"] else "") + (
+                        f"hora do football-data e do ogol ({h_fd}), que concordam; o 90minut dá {j['hora']} (PE-57)")
+                    ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): hora {h_fd} pelo football-data e pelo ogol, que "
+                                    f"concordam; o 90minut dá {j['hora']} (PE-57)")
+                    j["hora"] = h_fd
+                    N_HORA["football-data e ogol"] += 1
+                else:
+                    N_HORA["90minut"] += 1
+            elif h_fd:
+                j["hora"] = h_fd
+                N_HORA["football-data"] += 1
+            elif h_og:
+                j["hora"] = h_og
+                N_HORA["ogol"] += 1
+            elif j.get("hora_og_fora"):
+                N_HORA["outro dia"] += 1
+                fora.append(j["hora_og_fora"])
+            elif j["hora_og"]:
+                N_HORA["ogol sem conferência"] += 1
+                ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): sem hora; a do ogol ({j['hora_og']}, convertida) "
+                                f"não entra, porque na temporada ela bate com a do 90minut em {TAXA_OGOL[t][0]} de "
+                                f"{TAXA_OGOL[t][1]} jogos (menos de 95%, PE-55)")
+        for i, j in enumerate(jogos, 1):
             for lado in ("m", "v"):
                 if not j["fonte"].startswith("ogol"):   # "ogol + 90minut" também
                     nomes[j[lado]][f"{'rsssf' if 'RSSSF' in j['fonte'] else 'wikipedia'}:{j['n' + lado]}"].add(t)
@@ -1224,6 +1371,34 @@ def main() -> None:
                 "fonte_id": j["fonte_id"], "gols_texto": None, "observacao": j["obs"], "arbitro": None,
                 "_derrota_dois": bool(j.get("dois"))})
             gols_ano += (j["gm"] or 0) + (j["gv"] or 0)
+            if j["especial"]:   # resultado decidido fora de campo: o placar não é o de campo, os gols de campo não entram
+                j["gols90"] = None
+            for lado, nome, minuto, acr, tipo in sorted(j.get("gols90") or [], key=lambda g: (g[2], g[3] or 0)):
+                tab["gols"].append({"partida_id": f"{rot_id}-{i:04d}", "clube": clubes.exibicao(j[lado]), "jogador": nome,
+                                    "minuto": minuto, "acrescimo": acr, "tipo": tipo, "fonte": "90minut"})
+                autor_ano += 1
+        if ano_inicio(t) >= ano_inicio(AUTORES_90MINUT_DESDE):
+            com_gols = [j for j in jogos if (j["gm"] or 0) + (j["gv"] or 0) > 0 and not j["especial"]]
+            fora_campo = [j for j in jogos if (j["gm"] or 0) + (j["gv"] or 0) > 0 and j["especial"]]
+            sem = [j for j in com_gols if not j.get("gols90")]
+            if any("gols90" in j for j in jogos):
+                N_GOLS["temporadas"] += 1
+                N_GOLS["gols"] += gols_ano
+                N_GOLS["com autor"] += autor_ano
+                N_GOLS["jogos com gols"] += len(com_gols)
+                N_GOLS["jogos sem autor"] += len(sem)
+                N_GOLS["fora de campo"] += len(fora_campo)
+                ocorr[t].append(f"90minut: autores dos gols em {len(com_gols) - len(sem)} de {len(com_gols)} jogos com gols "
+                                f"({autor_ano} de {gols_ano} gols)")
+                for j in sem:
+                    motivo = j.get("gols90_motivo") or "jogo sem par no 90minut (outro placar ou outro mando)"
+                    ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}, {j['gm']}-{j['gv']}): sem autores dos gols — {motivo}")
+                if fora_campo:
+                    ocorr[t].append(f"90minut: {len(fora_campo)} {'jogo decidido' if len(fora_campo) == 1 else 'jogos decididos'} "
+                                    f"fora de campo, sem autores (o placar não é o de campo): " +
+                                    "; ".join(f"{j['m']} x {j['v']} ({j['data']}, {j['gm']}-{j['gv']})" for j in fora_campo))
+            else:
+                ocorr[t].append("90minut: sem os autores dos gols nesta temporada (o site não tem as fichas dos jogos)")
 
         if fora:
             ocorr[t].append(aviso_hora_fora(fora, "Varsóvia"))
@@ -1295,7 +1470,7 @@ def main() -> None:
         for k, f in enumerate(sorted(fases_ed, key=lambda f: ORDEM_FASES.get(f, 50)), 1):
             tab["fases"].append({"ordem": k, **fases_ed[f]})
         tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": None, "tabelas_conferidas": conferidas,
-                                   "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": 0,
+                                   "tabelas_divergentes": divergentes, "gols": gols_ano, "gols_com_autor": autor_ano,
                                    "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}"})
         linhas_rel.append((t, len(ordem), len(jogos), gols_ano, conferidas, divergentes, clubes.exibicao(campeao), pun))
         print(f"{t}: {len(jogos)} jogos, {len(ordem)} clubes, tabelas {conferidas} ok / {divergentes} div, "
@@ -1309,6 +1484,7 @@ def main() -> None:
                      {"codigo": "UKR", "nome": "Ucrânia", "confederacao": "UEFA"},
                      {"codigo": "LTU", "nome": "Lituânia", "confederacao": "UEFA"}]
     tab["artilheiros"] = artilheiros(hist, ocorr)
+    conferir_artilheiros(tab, ocorr)
     gravar(PACOTE, COMPETICAO, tab)
     relatorio(linhas_rel, ocorr, tab, criterios)
 
@@ -1322,14 +1498,28 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacote/`.", "",
         f"**Edições:** {len(linhas)}, de 1921 a 2025/26: os 98 títulos que a federação reconhece (torneios entre os campeões "
         "regionais em 1921-1926, 1946 e 1947; liga de 1927 a 1938 e desde 1948; 1962 só com a primavera).", "",
-        f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem autores dos gols e cartões; público do "
-        "90minut onde ele tem.", "",
-        f"**Hora:** a hora local de Varsóvia (PE-T1), em {N_HORA['90minut'] + N_HORA['ogol']} jogos: {N_HORA['90minut']} "
-        f"pelo 90minut, que dá a hora local, e {N_HORA['ogol']} pelo ogol, que vem no horário de Brasília e entra "
-        f"convertida. Sem hora: o 00:00 do ogol (hora desconhecida, nos jogos dos anos 1960), a hora do ogol "
-        f"que, convertida, cai em outro dia ({N_HORA['outro dia']} jogos, nas ocorrências da temporada) e a do ogol antes "
-        f"de {HORA_OGOL_DESDE} ({N_HORA['ogol antigo']} jogos sem o 90minut), que dá 1 hora a mais que a do 90minut e a "
-        "do transfermarkt em quase todos os jogos.", "",
+        f"**Total:** {jogos} jogos, {gols} gols, {len(tab['clubes'])} clubes. Sem cartões; público do 90minut onde ele "
+        "tem.", "",
+        f"**Autores dos gols:** {N_GOLS['com autor']} gols com autor, pelo 90minut.pl, nas {N_GOLS['temporadas']} "
+        f"temporadas em que o site tem as fichas dos jogos (1988/89, 1989/90 e de 1994/95 a 2025/26): "
+        f"{N_GOLS['jogos com gols'] - N_GOLS['jogos sem autor']} dos {N_GOLS['jogos com gols']} jogos com gols dessas "
+        f"temporadas (fora os {N_GOLS['fora de campo']} decididos fora de campo, sem gols de campo no placar). Os autores ficam na "
+        f"linha de baixo de cada jogo, na página da liga (os do mandante, um traço e os do visitante; \"(k)\" pênalti, "
+        f"\"(s)\" gol contra). Só entram quando o jogo casa com o do pacote pelo par, pelo placar e (no mando ao contrário) "
+        f"pelo dia, e a soma de cada lado fecha com o placar; os {N_GOLS['jogos sem autor']} jogos que não fecham ficam sem "
+        f"autores, com o motivo nas ocorrências da temporada. Sem autores antes de 1988/89 e de 1990/91 a 1993/94: o 90minut não tem as fichas e "
+        f"nenhuma outra fonte em lote cobre a Polônia (sem ESPN).", "",
+        f"**Hora:** a hora local de Varsóvia (PE-T1), em {sum(N_HORA[k] for k in ('90minut', 'football-data e ogol', 'football-data', 'ogol'))} "
+        f"jogos: {N_HORA['90minut']} pelo 90minut, que dá a hora local; {N_HORA['football-data e ogol']} pelo football-data "
+        f"e pelo ogol, que concordam entre si contra o 90minut (PE-57: duas fontes valem contra uma; o 90minut costuma dar "
+        f"a hora em que o jogo começou de fato, com o atraso); {N_HORA['football-data']} pelo football-data (horário do Reino "
+        f"Unido, convertido) e {N_HORA['ogol']} pelo ogol (horário de Brasília, convertido) onde falta a do 90minut. A do "
+        f"ogol só vale nas temporadas em que bate com a do 90minut em 95% ou mais dos jogos (PE-55): "
+        f"{', '.join(t for t, (a, b) in TAXA_OGOL.items() if b >= HORA_OGOL_CONFERIDOS and a >= HORA_OGOL_MINIMO * b)}. "
+        f"Sem hora: o 00:00 do ogol (hora desconhecida, de 1962/63 a 1998/99), a hora do ogol que, convertida, cai em outro "
+        f"dia ({N_HORA['outro dia']} jogos) e a do ogol nas temporadas em que ela não bate com o 90minut "
+        f"({N_HORA['ogol sem conferência']} jogos, nas ocorrências da temporada; de 1999/00 a 2003/04 ela dá 1 hora a mais "
+        f"que a do 90minut e a do transfermarkt em quase todos os jogos).", "",
         "**Fontes:**",
         "- RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada "
         "temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;",
@@ -1337,8 +1527,9 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "a 1962, conferência depois), fichas das finais de 1923, do desempate de 1925 e do mata-mata de 1946;",
         "- ogol (zerozero): base dos jogos desde 1962/63, com data, hora (no horário de Brasília, convertida) e rodada; "
         "calendários em `data/cache/ogol-pol-1/`;",
-        "- 90minut.pl: data (até 2005/06), hora local e público de cada jogo;",
-        "- football-data: conferência dos placares desde 2012/13.", "",
+        "- 90minut.pl: data (até 2005/06), hora local, público e, desde 1988/89 (menos 1990/91 a 1993/94), autores dos gols "
+        "de cada jogo;",
+        "- football-data: conferência dos placares e da hora desde 2012/13.", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (Wikipédia; nos torneios, o grupo final ou a final e depois a posição no grupo; em 1962, os play-offs de "
         "classificação). Pontos 2-1-0 até 1994/95 e 3-1-0 depois; bônus de 1986/87 a 1989/90 e pontos da fase regular "
@@ -1371,8 +1562,11 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "placar.",
         "- **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do "
         "Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.",
-        "- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o "
-        "football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.",
+        "- **Autores dos gols antes de 1988/89 e de 1990/91 a 1993/94:** o 90minut não tem as fichas desses jogos (de 1927 "
+        "a 1962 ele não tem os autores, POL1-004) e nenhuma fonte em lote cobre a Polônia (sem ESPN).",
+        "- **Cartões, estádio e árbitro:** nenhuma fonte em lote (o football-data não traz cartões da Polônia). A ficha de "
+        "cada jogo no 90minut (mecz.php, desde 1988/89, menos 1990/91 a 1993/94) traz o árbitro e as escalações: fonte "
+        "possível para depois (cerca de 9 mil fichas). Público só onde o 90minut tem.",
         "- **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)

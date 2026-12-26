@@ -8,6 +8,10 @@
 "hora": "20:30",
 "publico": 5025,
 "resto": "18 lipca, 20:30 (5025)",
+"id_mecz": "1049214",
+"linhas": [
+"Tomasz Nowak 28 - Maciej Sadlok 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -20,6 +24,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "21 lipca, 18:00 (3000)",
+"id_mecz": "1049216",
+"linhas": [
+"Błażej Augustyn 5, Mateusz Zachara 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -32,6 +40,10 @@
 "hora": "18:00",
 "publico": 5782,
 "resto": "19 lipca, 18:00 (5782)",
+"id_mecz": "1049237",
+"linhas": [
+"Patryk Tuszyński 6, 29 - Piotr Wiśniewski 45, Marek Wasiluk 69 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -44,6 +56,11 @@
 "hora": "15:30",
 "publico": null,
 "resto": "20 lipca, 15:30",
+"id_mecz": "1049269",
+"linhas": [
+"Vojo Ubiparip 19, 84, 90, Dawid Kownacki 36",
+"bez udziału publiczności"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -56,6 +73,10 @@
 "hora": "20:30",
 "publico": 8699,
 "resto": "19 lipca, 20:30 (8699)",
+"id_mecz": "1049292",
+"linhas": [
+"Bartosz Ślusarski 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -68,6 +89,10 @@
 "hora": "18:00",
 "publico": 3250,
 "resto": "18 lipca, 18:00 (3250)",
+"id_mecz": "1049331",
+"linhas": [
+"Bartłomiej Konieczny 9, Marek Sokołowski 53 - Łukasz Zwoliński 29, Maciej Dąbrowski 87, Adam Frączczak 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -80,6 +105,10 @@
 "hora": "18:00",
 "publico": 10180,
 "resto": "20 lipca, 18:00 ( 10 180 )",
+"id_mecz": "1049378",
+"linhas": [
+"Sebastian Mila 7, Róbert Pich 79"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -92,6 +121,10 @@
 "hora": "15:30",
 "publico": 2998,
 "resto": "20 lipca, 15:30 (2998)",
+"id_mecz": "1049401",
+"linhas": [
+"Jorge Kadú 67, Luís Carlos 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -104,6 +137,10 @@
 "hora": "20:30",
 "publico": 8308,
 "resto": "26 lipca, 20:30 (8308)",
+"id_mecz": "1049178",
+"linhas": [
+"Dawid Nowak 4 - Jakub Kosecki 23, Tomasz Jodłowiec 47, Ivica Vrdoljak 74 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -116,6 +153,10 @@
 "hora": "18:00",
 "publico": 3100,
 "resto": "25 lipca, 18:00 (3100)",
+"id_mecz": "1049190",
+"linhas": [
+"Bartosz Ślusarski 6 (k), Mateusz Mak 15"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -128,6 +169,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "27 lipca, 18:00 (3000)",
+"id_mecz": "1049221",
+"linhas": [
+"Mateusz Zachara 58 - Łukasz Teodorczyk 19"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -140,6 +185,10 @@
 "hora": "20:30",
 "publico": 14641,
 "resto": "25 lipca, 20:30 ( 14 641 )",
+"id_mecz": "1049285",
+"linhas": [
+"Maciej Makuszewski 29"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -152,6 +201,10 @@
 "hora": "18:00",
 "publico": 7377,
 "resto": "26 lipca, 18:00 (7377)",
+"id_mecz": "1049348",
+"linhas": [
+"Adam Frączczak 45, Łukasz Zwoliński 56, Takuya Murayama 59, Wojciech Golla 77 - Róbert Pich 40"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -164,6 +217,11 @@
 "hora": "15:30",
 "publico": 1000,
 "resto": "27 lipca, 15:30 (1000)",
+"id_mecz": "1049353",
+"linhas": [
+"Piotr Stawarczyk 65 - Lukáš Bielák 31, Miroslav Božok 63",
+"w Gliwicach"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -176,6 +234,10 @@
 "hora": "18:00",
 "publico": 4277,
 "resto": "28 lipca, 18:00 (4277)",
+"id_mecz": "1049390",
+"linhas": [
+"Maciej Jankowski 77 - Jan Polák 49"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -188,6 +250,10 @@
 "hora": "15:30",
 "publico": 2873,
 "resto": "27 lipca, 15:30 (2873)",
+"id_mecz": "1049400",
+"linhas": [
+"Bernardo Vasconcelos 85 - Dani Quintana 48, Mateusz Piątkowski 64, 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -200,6 +266,10 @@
 "hora": "18:00",
 "publico": 4053,
 "resto": "4 sierpnia, 18:00 (4053)",
+"id_mecz": "1049202",
+"linhas": [
+"Łukasz Mierzejewski 40 - Michał Mak 7"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -212,6 +282,10 @@
 "hora": "18:00",
 "publico": 6780,
 "resto": "1 sierpnia, 18:00 (6780)",
+"id_mecz": "1049231",
+"linhas": [
+"Maciej Gajos 56, Michał Pazdan 87 - Deniss Rakels 25"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -224,6 +298,10 @@
 "hora": "18:00",
 "publico": 5741,
 "resto": "2 sierpnia, 18:00 (5741)",
+"id_mecz": "1049256",
+"linhas": [
+"Jacek Kiełb 28, Paweł Golański 49 - Hernâni 32, Maksymilian Rogalski 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -236,6 +314,10 @@
 "hora": "18:00",
 "publico": 16264,
 "resto": "3 sierpnia, 18:00 ( 16 264 )",
+"id_mecz": "1049274",
+"linhas": [
+"Hubert Wołąkiewicz 59 (k), Barry Douglas 83 - Łukasz Garguła 17, 28, Wilde-Donald Guerrier 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -248,6 +330,10 @@
 "hora": "20:30",
 "publico": 12351,
 "resto": "2 sierpnia, 20:30 ( 12 351 )",
+"id_mecz": "1049294",
+"linhas": [
+"Marek Saganowski 66 - Igor Lewczuk 25 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -260,6 +346,10 @@
 "hora": "20:30",
 "publico": 4458,
 "resto": "1 sierpnia, 20:30 (4458)",
+"id_mecz": "1049313",
+"linhas": [
+"Rubén Jurado 22 - Piotr Wiśniewski 20, 53, Stojan Vranješ 65 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -272,6 +362,10 @@
 "hora": "15:30",
 "publico": 3201,
 "resto": "3 sierpnia, 15:30 (3201)",
+"id_mecz": "1049332",
+"linhas": [
+"Maciej Korzym 49, Tomasz Górkiewicz 59, Damian Chmiel 62"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -284,6 +378,10 @@
 "hora": "15:30",
 "publico": 6839,
 "resto": "3 sierpnia, 15:30 (6839)",
+"id_mecz": "1049380",
+"linhas": [
+"Róbert Pich 7, 28 - Kamil Drygas 32"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -296,6 +394,10 @@
 "hora": "18:00",
 "publico": 7192,
 "resto": "8 sierpnia, 18:00 (7192)",
+"id_mecz": "1049175",
+"linhas": [
+"Boubacar Dialiba 38, Marcin Budziński 90 - Przemysław Trytko 79 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -308,6 +410,11 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "9 sierpnia, 18:00 (3500)",
+"id_mecz": "1049198",
+"linhas": [
+"Michał Mak 44 (k), Kamil Poźniak 81",
+"W 30. minucie Błażej Telichowski (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -320,6 +427,10 @@
 "hora": "20:30",
 "publico": 3000,
 "resto": "8 sierpnia, 20:30 (3000)",
+"id_mecz": "1049219",
+"linhas": [
+"Róbert Jež 29 (k), 60, Mateusz Zachara 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -332,6 +443,10 @@
 "hora": "15:30",
 "publico": 25529,
 "resto": "10 sierpnia, 15:30 ( 25 529 )",
+"id_mecz": "1049282",
+"linhas": [
+"Stojan Vranješ 36 (k) - Łukasz Teodorczyk 80, 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -344,6 +459,11 @@
 "hora": "20:30",
 "publico": 10344,
 "resto": "9 sierpnia, 20:30 ( 10 344 )",
+"id_mecz": "1049293",
+"linhas": [
+"Ivica Vrdoljak 46, 64 (k), Jakub Kosecki 49, Orlando Sá 70, 80",
+"żółtą kartką został ukarany także rezerwowy zawodnik gości - Sergiusz Prusak"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -356,6 +476,7 @@
 "hora": "18:00",
 "publico": 7583,
 "resto": "11 sierpnia, 18:00 (7583)",
+"id_mecz": "1049345",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -368,6 +489,10 @@
 "hora": "18:00",
 "publico": 5783,
 "resto": "10 sierpnia, 18:00 (5783)",
+"id_mecz": "1049393",
+"linhas": [
+"Rafał Boguski 18 (k), Paweł Brożek 83 - Daniel Dziwniel 43, Michał Efir 73"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -380,6 +505,10 @@
 "hora": "15:30",
 "publico": 1873,
 "resto": "10 sierpnia, 15:30 (1873)",
+"id_mecz": "1049406",
+"linhas": [
+"Jorge Kadú 33 - Dariusz Kołodziej 49, Damian Chmiel 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -392,6 +521,10 @@
 "hora": "15:30",
 "publico": 3058,
 "resto": "16 sierpnia, 15:30 (3058)",
+"id_mecz": "1049215",
+"linhas": [
+"Grzegorz Bonin 10, 42, Fedor Černych 32, 50, Sebastian Szałachowski 87 - Jakub Wójcicki 39, Kamil Drygas 53"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -404,6 +537,10 @@
 "hora": "20:30",
 "publico": 7435,
 "resto": "15 sierpnia, 20:30 (7435)",
+"id_mecz": "1049238",
+"linhas": [
+"Michał Żyro 14, Miroslav Radović 25, Michał Kucharczyk 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -416,6 +553,10 @@
 "hora": "18:00",
 "publico": 6582,
 "resto": "15 sierpnia, 18:00 (6582)",
+"id_mecz": "1049249",
+"linhas": [
+"Rafał Kosznik 27, Róbert Jež 65, Roman Gergel 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -428,6 +569,10 @@
 "hora": "20:30",
 "publico": 13174,
 "resto": "16 sierpnia, 20:30 ( 13 174 )",
+"id_mecz": "1049271",
+"linhas": [
+"Szymon Pawłowski 73 - Marcin Robak 21"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -440,6 +585,10 @@
 "hora": "18:00",
 "publico": 5111,
 "resto": "16 sierpnia, 18:00 (5111)",
+"id_mecz": "1049317",
+"linhas": [
+"Grzegorz Kuświk 13"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -452,6 +601,10 @@
 "hora": "18:00",
 "publico": 3200,
 "resto": "18 sierpnia, 18:00 (3200)",
+"id_mecz": "1049322",
+"linhas": [
+"Sylwester Patejuk 72 - Pawieł Komołow 83"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -464,6 +617,7 @@
 "hora": "15:30",
 "publico": 8151,
 "resto": "17 sierpnia, 15:30 (8151)",
+"id_mecz": "1049366",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -476,6 +630,10 @@
 "hora": "18:00",
 "publico": 6016,
 "resto": "17 sierpnia, 18:00 (6016)",
+"id_mecz": "1049388",
+"linhas": [
+"Maciej Sadlok 51, Semir Štilić 56, 90 - Stojan Vranješ 26 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -488,6 +646,10 @@
 "hora": "15:30",
 "publico": 6143,
 "resto": "23 sierpnia, 15:30 (6143)",
+"id_mecz": "1049180",
+"linhas": [
+"Deleu 60 - Maciej Korzym 17, Damian Chmiel 56, 79"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -500,6 +662,7 @@
 "hora": "18:00",
 "publico": 3200,
 "resto": "25 sierpnia, 18:00 (3200)",
+"id_mecz": "1049194",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -512,6 +675,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "23 sierpnia, 18:00 (3000)",
+"id_mecz": "1049218",
+"linhas": [
+"Łukasz Madej 54, 67"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -524,6 +691,10 @@
 "hora": "20:30",
 "publico": 6435,
 "resto": "23 sierpnia, 20:30 (6435)",
+"id_mecz": "1049243",
+"linhas": [
+"Mateusz Piątkowski 23 - Sebastian Mila 65 (k), Lukáš Droppa 85, Krzysztof Ostrowski 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -536,6 +707,10 @@
 "hora": "15:30",
 "publico": 12729,
 "resto": "24 sierpnia, 15:30 ( 12 729 )",
+"id_mecz": "1049296",
+"linhas": [
+"Orlando Sá 63, Marek Saganowski 76"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -548,6 +723,10 @@
 "hora": "20:30",
 "publico": 8548,
 "resto": "22 sierpnia, 20:30 (8548)",
+"id_mecz": "1049349",
+"linhas": [
+"Semir Štilić 25, Paweł Brożek 36, 75"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -560,6 +739,10 @@
 "hora": "18:00",
 "publico": 7500,
 "resto": "24 sierpnia, 18:00 (7500)",
+"id_mecz": "1049357",
+"linhas": [
+"W 87. minucie Marcin Kamiński (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -572,6 +755,10 @@
 "hora": "18:00",
 "publico": 1564,
 "resto": "22 sierpnia, 18:00 (1564)",
+"id_mecz": "1049403",
+"linhas": [
+"Antonio Čolak 53, Maciej Makuszewski 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -584,6 +771,10 @@
 "hora": "15:30",
 "publico": 4179,
 "resto": "30 sierpnia, 15:30 (4179)",
+"id_mecz": "1049211",
+"linhas": [
+"Shpëtim Hasani 48, 55, Grzegorz Bonin 50, Fedor Černych 74 - Marcin Robak 42, 64"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -596,6 +787,10 @@
 "hora": "20:30",
 "publico": 4610,
 "resto": "30 sierpnia, 20:30 (4610)",
+"id_mecz": "1049250",
+"linhas": [
+"Mateusz Piątkowski 27, 43, Jan Pawłowski 81"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -608,6 +803,10 @@
 "hora": "18:00",
 "publico": 14884,
 "resto": "31 sierpnia, 18:00 ( 14 884 )",
+"id_mecz": "1049261",
+"linhas": [
+"Kasper Hämäläinen 46 - Marcin Budziński 22"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -620,6 +819,10 @@
 "hora": "15:30",
 "publico": 14293,
 "resto": "31 sierpnia, 15:30 ( 14 293 )",
+"id_mecz": "1049287",
+"linhas": [
+"Stojan Vranješ 49, Antonio Čolak 81, Kevin Friesenbichler 90 - Filip Starzyński 25, Jakub Kowalski 59, Eduards Višņakovs 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -632,6 +835,10 @@
 "hora": "18:00",
 "publico": 3292,
 "resto": "29 sierpnia, 18:00 (3292)",
+"id_mecz": "1049320",
+"linhas": [
+"Rubén Jurado 62, 78, Kamil Wilczek 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -644,6 +851,10 @@
 "hora": "15:30",
 "publico": 3500,
 "resto": "31 sierpnia, 15:30 (3500)",
+"id_mecz": "1049329",
+"linhas": [
+"Anton Sloboda 8, Maciej Korzym 38 - Orlando Sá 25"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -656,6 +867,10 @@
 "hora": "18:00",
 "publico": 9793,
 "resto": "30 sierpnia, 18:00 (9793)",
+"id_mecz": "1049369",
+"linhas": [
+"Flávio Paixão 34, 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -668,6 +883,10 @@
 "hora": "20:30",
 "publico": 16832,
 "resto": "29 sierpnia, 20:30 ( 16 832 )",
+"id_mecz": "1049382",
+"linhas": [
+"Rafał Boguski 24"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -680,6 +899,10 @@
 "hora": "15:30",
 "publico": 5624,
 "resto": "13 września, 15:30 (5624)",
+"id_mecz": "1049172",
+"linhas": [
+"Miroslav Čovilo 44, Deniss Rakels 80 - Fedor Černych 4"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -692,6 +915,10 @@
 "hora": "18:00",
 "publico": 3300,
 "resto": "14 września, 18:00 (3300)",
+"id_mecz": "1049192",
+"linhas": [
+"Bartosz Ślusarski 37 - Piotr Grzelczak 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -704,6 +931,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "14 września, 15:30 (3000)",
+"id_mecz": "1049224",
+"linhas": [
+"Adam Danch 27 - Gerard Badía 2, Bartosz Szeliga 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -716,6 +947,10 @@
 "hora": "18:00",
 "publico": 7350,
 "resto": "13 września, 18:00 (7350)",
+"id_mecz": "1049236",
+"linhas": [
+"Mateusz Piątkowski 5"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -728,6 +963,10 @@
 "hora": "18:00",
 "publico": 6142,
 "resto": "15 września, 18:00 (6142)",
+"id_mecz": "1049255",
+"linhas": [
+"Kamil Sylwestrzak 39, Jacek Kiełb 66 - Pavol Staňo 44"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -740,6 +979,10 @@
 "hora": "20:30",
 "publico": 16187,
 "resto": "13 września, 20:30 ( 16 187 )",
+"id_mecz": "1049303",
+"linhas": [
+"Miroslav Radović 13, 85, Dossa Júnior 21, 42 - Sebastian Mila 34, Róbert Pich 48, Flávio Paixão 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -752,6 +995,10 @@
 "hora": "20:30",
 "publico": 5829,
 "resto": "12 września, 20:30 (5829)",
+"id_mecz": "1049347",
+"linhas": [
+"Maciej Dąbrowski 90 - Grzegorz Kuświk 31"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -764,6 +1011,10 @@
 "hora": "18:00",
 "publico": 2653,
 "resto": "12 września, 18:00 (2653)",
+"id_mecz": "1049410",
+"linhas": [
+"Luís Carlos 58, Wágner 60 - Jakub Wójcicki 1 (s), Paweł Brożek 74, Mariusz Stępiński 79, Semir Štilić 89 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -776,6 +1027,10 @@
 "hora": "18:00",
 "publico": 5288,
 "resto": "22 września, 18:00 (5288)",
+"id_mecz": "1049204",
+"linhas": [
+"żółtą kartką został ukarany także rezerwowy zawodnik gospodarzy - Veljko Nikitović"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -788,6 +1043,10 @@
 "hora": "20:30",
 "publico": 11078,
 "resto": "20 września, 20:30 ( 11 078 )",
+"id_mecz": "1049275",
+"linhas": [
+"Zaur Sadajew 12, Gergő Lovrencsics 18, Kasper Hämäläinen 43, Darko Jevtić 51 (k), 82, Szymon Pawłowski 66 - André Micael 32, Wágner 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -800,6 +1059,10 @@
 "hora": "20:30",
 "publico": 13141,
 "resto": "19 września, 20:30 ( 13 141 )",
+"id_mecz": "1049286",
+"linhas": [
+"Marcin Robak 38"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -812,6 +1075,10 @@
 "hora": "15:30",
 "publico": 4100,
 "resto": "20 września, 15:30 (4100)",
+"id_mecz": "1049306",
+"linhas": [
+"Bartosz Szeliga 17, Gerard Badía 33, Rubén Jurado 41, Kamil Wilczek 67 - Mateusz Żytko 49 (k), Miroslav Čovilo 81"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -824,6 +1091,10 @@
 "hora": "18:00",
 "publico": 3250,
 "resto": "20 września, 18:00 (3250)",
+"id_mecz": "1049324",
+"linhas": [
+"Ołeksandr Szeweluchin 2, Mateusz Zachara 70, 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -836,6 +1107,10 @@
 "hora": "15:30",
 "publico": 5560,
 "resto": "21 września, 15:30 (5560)",
+"id_mecz": "1049352",
+"linhas": [
+"Adrian Basta 6"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -848,6 +1123,10 @@
 "hora": "18:00",
 "publico": 7669,
 "resto": "19 września, 18:00 (7669)",
+"id_mecz": "1049371",
+"linhas": [
+"Flávio Paixão 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -860,6 +1139,10 @@
 "hora": "18:00",
 "publico": 31289,
 "resto": "21 września, 18:00 ( 31 289 )",
+"id_mecz": "1049389",
+"linhas": [
+"Orlando Sá 50, Ondrej Duda 90, Miroslav Radović 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -872,6 +1155,10 @@
 "hora": "18:00",
 "publico": 14114,
 "resto": "28 września, 18:00 ( 14 114 )",
+"id_mecz": "1049184",
+"linhas": [
+"Miroslav Čovilo 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -884,6 +1171,10 @@
 "hora": "18:00",
 "publico": 3067,
 "resto": "27 września, 18:00 (3067)",
+"id_mecz": "1049196",
+"linhas": [
+"Pawieł Komołow 2"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -896,6 +1187,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "28 września, 15:30 (3000)",
+"id_mecz": "1049222",
+"linhas": [
+"Mariusz Magiera 30, Wojciech Łuczak 79 - Antonio Čolak 48, 64"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -908,6 +1203,10 @@
 "hora": "18:00",
 "publico": 5775,
 "resto": "29 września, 18:00 (5775)",
+"id_mecz": "1049240",
+"linhas": [
+"Mateusz Piątkowski 12, 39, Maciej Gajos 15, Nika Dzalamidze 87 - Róbert Demjan 52, 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -920,6 +1219,10 @@
 "hora": "18:00",
 "publico": 4665,
 "resto": "26 września, 18:00 (4665)",
+"id_mecz": "1049254",
+"linhas": [
+"Przemysław Trytko 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -932,6 +1235,10 @@
 "hora": "20:30",
 "publico": 25934,
 "resto": "27 września, 20:30 ( 25 934 )",
+"id_mecz": "1049297",
+"linhas": [
+"Tomasz Brzyski 76, Dossa Júnior 90 - Marcin Kamiński 33, Dariusz Formella 39"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -944,6 +1251,10 @@
 "hora": "20:30",
 "publico": 11171,
 "resto": "26 września, 20:30 ( 11 171 )",
+"id_mecz": "1049368",
+"linhas": [
+"Krzysztof Ostrowski 63, Sebastian Mila 90 - Miroslav Božok 62"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -956,6 +1267,10 @@
 "hora": "15:30",
 "publico": 2123,
 "resto": "27 września, 15:30 (2123)",
+"id_mecz": "1049408",
+"linhas": [
+"Alvarinho 2 - Filip Starzyński 31 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -968,6 +1283,11 @@
 "hora": "15:30",
 "publico": 3815,
 "resto": "4 października, 15:30 (3815)",
+"id_mecz": "1049205",
+"linhas": [
+"Fedor Černych 37",
+"W 70. minucie Tomasz Nowak (Górnik Łęczna) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -980,6 +1300,11 @@
 "hora": "18:00",
 "publico": 18717,
 "resto": "5 października, 18:00 ( 18 717 )",
+"id_mecz": "1049262",
+"linhas": [
+"Kasper Hämäläinen 17, 71, Arkadiusz Malarz 51 (s), Gergő Lovrencsics 81, Darko Jevtić 86",
+"w 4. minucie mecz został przerwany na 8 minut z powodu zadymienia boiska"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -992,6 +1317,10 @@
 "hora": "18:00",
 "publico": 12510,
 "resto": "4 października, 18:00 ( 12 510 )",
+"id_mecz": "1049276",
+"linhas": [
+"Maciej Makuszewski 5"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1004,6 +1333,10 @@
 "hora": "15:30",
 "publico": 7714,
 "resto": "5 października, 15:30 (7714)",
+"id_mecz": "1049314",
+"linhas": [
+"Kamil Wilczek 16, 36, 76 - Ondrej Duda 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1016,6 +1349,10 @@
 "hora": "18:00",
 "publico": 3200,
 "resto": "3 października, 18:00 (3200)",
+"id_mecz": "1049333",
+"linhas": [
+"Damian Chmiel 30, Krzysztof Chrapek 70 - Piotr Celeban 21, Flávio Paixão 50"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1028,6 +1365,11 @@
 "hora": "15:30",
 "publico": 6128,
 "resto": "5 października, 15:30 (6128)",
+"id_mecz": "1049350",
+"linhas": [
+"Adam Frączczak 23, Łukasz Zwoliński 28, 63",
+"W 74. minucie Łukasz Zwoliński (Pogoń Szczecin) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1040,6 +1382,10 @@
 "hora": "20:30",
 "publico": 8700,
 "resto": "4 października, 20:30 (8700)",
+"id_mecz": "1049354",
+"linhas": [
+"Grzegorz Kuświk 17 - Wojciech Łuczak 29, Łukasz Madej 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1052,6 +1398,10 @@
 "hora": "20:30",
 "publico": 11244,
 "resto": "3 października, 20:30 ( 11 244 )",
+"id_mecz": "1049385",
+"linhas": [
+"Michał Pazdan 53, Mateusz Piątkowski 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1064,6 +1414,10 @@
 "hora": "18:00",
 "publico": 6112,
 "resto": "17 października, 18:00 (6112)",
+"id_mecz": "1049182",
+"linhas": [
+"Adam Marciniak 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1076,6 +1430,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "19 października, 18:00 (3000)",
+"id_mecz": "1049229",
+"linhas": [
+"Semir Štilić 38, 78, Paweł Brożek 48, 61, 83"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1088,6 +1446,10 @@
 "hora": "18:00",
 "publico": 21196,
 "resto": "18 października, 18:00 ( 21 196 )",
+"id_mecz": "1049241",
+"linhas": [
+"Maciej Gajos 10, Mateusz Piątkowski 43, 81, Nika Dzalamidze 45, 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1100,6 +1462,10 @@
 "hora": "15:30",
 "publico": 7401,
 "resto": "19 października, 15:30 (7401)",
+"id_mecz": "1049251",
+"linhas": [
+"Olivier Kapo 16, Kamil Sylwestrzak 90 - Kasper Hämäläinen 5, Szymon Pawłowski 28"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1112,6 +1478,10 @@
 "hora": "20:30",
 "publico": 18171,
 "resto": "17 października, 20:30 ( 18 171 )",
+"id_mecz": "1049298",
+"linhas": [
+"Orlando Sá 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1124,6 +1494,10 @@
 "hora": "15:30",
 "publico": 3204,
 "resto": "18 października, 15:30 (3204)",
+"id_mecz": "1049323",
+"linhas": [
+"Róbert Demjan 68"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1136,6 +1510,10 @@
 "hora": "15:30",
 "publico": 14746,
 "resto": "18 października, 15:30 ( 14 746 )",
+"id_mecz": "1049375",
+"linhas": [
+"Flávio Paixão 46, 51, Róbert Pich 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1148,6 +1526,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "20 października, 18:00 (2000)",
+"id_mecz": "1049397",
+"linhas": [
+"Piotr Petasz 49, Michał Masłowski 88 - Adam Mójta 33 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1160,6 +1542,10 @@
 "hora": "18:00",
 "publico": 2830,
 "resto": "24 października, 18:00 (2830)",
+"id_mecz": "1049188",
+"linhas": [
+"Andreja Prokić 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1172,6 +1558,10 @@
 "hora": "15:30",
 "publico": 14882,
 "resto": "26 października, 15:30 ( 14 882 )",
+"id_mecz": "1049263",
+"linhas": [
+"Muhamed Keïta 81"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1184,6 +1574,10 @@
 "hora": "15:30",
 "publico": 13966,
 "resto": "25 października, 15:30 ( 13 966 )",
+"id_mecz": "1049288",
+"linhas": [
+"Kevin Friesenbichler 80 - Tiago Valente 6 (s), Flávio Paixão 11 (k), 23, 50"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1196,6 +1590,10 @@
 "hora": "15:30",
 "publico": 3829,
 "resto": "25 października, 15:30 (3829)",
+"id_mecz": "1049310",
+"linhas": [
+"Maciej Gajos 34, Patryk Tuszyński 86"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1208,6 +1606,10 @@
 "hora": "18:00",
 "publico": 4354,
 "resto": "25 października, 18:00 (4354)",
+"id_mecz": "1049336",
+"linhas": [
+"Takuya Murayama 59, 84 - Marcin Budziński 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1220,6 +1622,10 @@
 "hora": "18:00",
 "publico": 4254,
 "resto": "27 października, 18:00 (4254)",
+"id_mecz": "1049356",
+"linhas": [
+"Radek Dejmek 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1232,6 +1638,10 @@
 "hora": "20:30",
 "publico": 10709,
 "resto": "24 października, 20:30 ( 10 709 )",
+"id_mecz": "1049391",
+"linhas": [
+"Dariusz Pietrasiak 62 (s), Łukasz Burliga 75, Semir Štilić 85 (k) - Maciej Iwański 38, 55 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1244,6 +1654,10 @@
 "hora": "18:00",
 "publico": 4600,
 "resto": "26 października, 18:00 (4600)",
+"id_mecz": "1049404",
+"linhas": [
+"Wágner 65 - Jakub Rzeźniczak 31, Michał Żyro 40"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1256,6 +1670,10 @@
 "hora": "15:30",
 "publico": 5234,
 "resto": "2 listopada, 15:30 (5234)",
+"id_mecz": "1049185",
+"linhas": [
+"Deniss Rakels 56"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1268,6 +1686,10 @@
 "hora": "18:00",
 "publico": 4033,
 "resto": "31 października, 18:00 (4033)",
+"id_mecz": "1049207",
+"linhas": [
+"Patrik Mráz 23 - Antonio Čolak 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1280,6 +1702,10 @@
 "hora": "13:00",
 "publico": 3000,
 "resto": "2 listopada, 13:00 (3000)",
+"id_mecz": "1049226",
+"linhas": [
+"Mateusz Zachara 8 - Mateusz Matras 42"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1292,6 +1718,10 @@
 "hora": "20:30",
 "publico": 12307,
 "resto": "3 listopada, 20:30 ( 12 307 )",
+"id_mecz": "1049232",
+"linhas": [
+"Bartosz Ślusarski 22"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1304,6 +1734,10 @@
 "hora": "20:30",
 "publico": 7089,
 "resto": "31 października, 20:30 (7089)",
+"id_mecz": "1049259",
+"linhas": [
+"Kyryło Petrow 33, Richárd Guzmics 61 (s), Olivier Kapo 85 - Łukasz Burliga 55, Radek Dejmek 78 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1316,6 +1750,10 @@
 "hora": "18:00",
 "publico": 12918,
 "resto": "2 listopada, 18:00 ( 12 918 )",
+"id_mecz": "1049302",
+"linhas": [
+"Orlando Sá 37 (k), Adam Ryczkowski 69 - Grzegorz Kuświk 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1328,6 +1766,10 @@
 "hora": "18:00",
 "publico": 3150,
 "resto": "3 listopada, 18:00 (3150)",
+"id_mecz": "1049330",
+"linhas": [
+"Marek Sokołowski 67 (k), 90 - Kamil Wilczek 18, Konstantin Vassiljev 28, Hebert 63, Bartosz Szeliga 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1340,6 +1782,10 @@
 "hora": "15:30",
 "publico": 22687,
 "resto": "2 listopada, 15:30 ( 22 687 )",
+"id_mecz": "1049372",
+"linhas": [
+"Mateusz Machaj 70 - Darko Jevtić 2"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1352,6 +1798,10 @@
 "hora": "18:00",
 "publico": 2670,
 "resto": "8 listopada, 18:00 (2670)",
+"id_mecz": "1049186",
+"linhas": [
+"Adam Mójta 86 (k) - Bartosz Kapustka 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1364,6 +1814,10 @@
 "hora": "20:30",
 "publico": 12991,
 "resto": "7 listopada, 20:30 ( 12 991 )",
+"id_mecz": "1049270",
+"linhas": [
+"Dawid Kownacki 6 - Bartosz Śpiączka 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1376,6 +1830,10 @@
 "hora": "15:30",
 "publico": 8991,
 "resto": "8 listopada, 15:30 (8991)",
+"id_mecz": "1049281",
+"linhas": [
+"Antonio Čolak 90 - Olivier Kapo 25, Vlastimir Jovanović 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1388,6 +1846,7 @@
 "hora": "18:00",
 "publico": 3852,
 "resto": "7 listopada, 18:00 (3852)",
+"id_mecz": "1049308",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1400,6 +1859,10 @@
 "hora": "18:00",
 "publico": 8324,
 "resto": "9 listopada, 18:00 (8324)",
+"id_mecz": "1049344",
+"linhas": [
+"Rafał Murawski 14, Adam Frączczak 38 - Jakub Rzeźniczak 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1412,6 +1875,10 @@
 "hora": "15:30",
 "publico": 4100,
 "resto": "9 listopada, 15:30 (4100)",
+"id_mecz": "1049355",
+"linhas": [
+"Filip Starzyński 31 (k), Jakub Kowalski 41, Grzegorz Kuświk 45, 79, Michał Efir 77 - Taras Romanczuk 18, Patryk Tuszyński 81"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1424,6 +1891,11 @@
 "hora": "20:30",
 "publico": 14242,
 "resto": "8 listopada, 20:30 ( 14 242 )",
+"id_mecz": "1049394",
+"linhas": [
+"Paweł Brożek 68 - Flávio Paixão 17 (k)",
+"żółta kartka Krzysztofa Danielewicza nie jest wliczana do rejestru kartek jako pokazana niesłusznie i została zaliczona Tomowi Hateleyowi"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1436,6 +1908,10 @@
 "hora": "15:30",
 "publico": 1686,
 "resto": "9 listopada, 15:30 (1686)",
+"id_mecz": "1049399",
+"linhas": [
+"Kamil Drygas 24 - Bartosz Iwan 6, Roman Gergel 74"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1448,6 +1924,10 @@
 "hora": "18:00",
 "publico": 5114,
 "resto": "24 listopada, 18:00 (5114)",
+"id_mecz": "1049173",
+"linhas": [
+"Deniss Rakels 20 - Mateusz Zachara 41, 68"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1460,6 +1940,10 @@
 "hora": "20:30",
 "publico": 4765,
 "resto": "21 listopada, 20:30 (4765)",
+"id_mecz": "1049193",
+"linhas": [
+"Jakub Kosecki 33, Ondrej Duda 44, Jakub Rzeźniczak 75"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1472,6 +1956,10 @@
 "hora": "18:00",
 "publico": 5801,
 "resto": "22 listopada, 18:00 (5801)",
+"id_mecz": "1049260",
+"linhas": [
+"Piotr Malarczyk 10, Olivier Kapo 62 - Michał Masłowski 45, Radek Dejmek 48 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1484,6 +1972,10 @@
 "hora": "15:30",
 "publico": 8805,
 "resto": "23 listopada, 15:30 (8805)",
+"id_mecz": "1049280",
+"linhas": [
+"Sebastian Madera 5 (s) - Łukasz Tymiński 37"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1496,6 +1988,10 @@
 "hora": "18:00",
 "publico": 5173,
 "resto": "23 listopada, 18:00 (5173)",
+"id_mecz": "1049312",
+"linhas": [
+"Kamil Wilczek 47, Bartosz Szeliga 50, Tomasz Podgórski 86 - Szymon Pawłowski 3, Marcin Kamiński 68"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1508,6 +2004,10 @@
 "hora": "15:30",
 "publico": 4314,
 "resto": "22 listopada, 15:30 (4314)",
+"id_mecz": "1049346",
+"linhas": [
+"Łukasz Zwoliński 37 - Damian Chmiel 9, Maciej Iwański 90 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1520,6 +2020,10 @@
 "hora": "18:00",
 "publico": 5300,
 "resto": "21 listopada, 18:00 (5300)",
+"id_mecz": "1049363",
+"linhas": [
+"Grzegorz Kuświk 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1532,6 +2036,10 @@
 "hora": "15:30",
 "publico": 10032,
 "resto": "22 listopada, 15:30 ( 10 032 )",
+"id_mecz": "1049383",
+"linhas": [
+"Rafał Boguski 14, Emmanuel Sarki 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1544,6 +2052,10 @@
 "hora": "18:00",
 "publico": 3894,
 "resto": "28 listopada, 18:00 (3894)",
+"id_mecz": "1049212",
+"linhas": [
+"Łukasz Mierzejewski 45, Fedor Černych 49, Tomasz Nowak 61 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1556,6 +2068,7 @@
 "hora": "15:30",
 "publico": 6513,
 "resto": "29 listopada, 15:30 (6513)",
+"id_mecz": "1049245",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1568,6 +2081,10 @@
 "hora": "18:00",
 "publico": 4541,
 "resto": "29 listopada, 18:00 (4541)",
+"id_mecz": "1049247",
+"linhas": [
+"Kamil Sylwestrzak 32, Przemysław Trytko 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1580,6 +2097,10 @@
 "hora": "15:30",
 "publico": 12749,
 "resto": "30 listopada, 15:30 ( 12 749 )",
+"id_mecz": "1049264",
+"linhas": [
+"Kasper Hämäläinen 11, Szymon Pawłowski 36, Tomasz Kędziora 63"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1592,6 +2113,10 @@
 "hora": "18:00",
 "publico": 12510,
 "resto": "1 grudnia, 18:00 ( 12 510 )",
+"id_mecz": "1049291",
+"linhas": [
+"Adam Marciniak 10 (s), Orlando Sá 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1604,6 +2129,7 @@
 "hora": "20:30",
 "publico": 5450,
 "resto": "28 listopada, 20:30 (5450)",
+"id_mecz": "1049319",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1616,6 +2142,10 @@
 "hora": "15:30",
 "publico": 3250,
 "resto": "29 listopada, 15:30 (3250)",
+"id_mecz": "1049328",
+"linhas": [
+"Pavol Staňo 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1628,6 +2158,10 @@
 "hora": "18:00",
 "publico": 8297,
 "resto": "30 listopada, 18:00 (8297)",
+"id_mecz": "1049377",
+"linhas": [
+"Paweł Zieliński 54 - Takuya Murayama 33"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1640,6 +2174,10 @@
 "hora": "18:00",
 "publico": 4563,
 "resto": "6 grudnia, 18:00 (4563)",
+"id_mecz": "1049174",
+"linhas": [
+"Deniss Rakels 70 - Mateusz Piątkowski 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1652,6 +2190,10 @@
 "hora": "15:30",
 "publico": 2158,
 "resto": "6 grudnia, 15:30 (2158)",
+"id_mecz": "1049187",
+"linhas": [
+"Adrian Basta 27 - Fedor Černych 17"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1664,6 +2206,10 @@
 "hora": "20:30",
 "publico": 3000,
 "resto": "5 grudnia, 20:30 (3000)",
+"id_mecz": "1049223",
+"linhas": [
+"Iñaki Astiz 12, Michał Żyro 33, Miroslav Radović 56, Orlando Sá 81"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1676,6 +2222,11 @@
 "hora": "15:30",
 "publico": 7619,
 "resto": "7 grudnia, 15:30 (7619)",
+"id_mecz": "1049284",
+"linhas": [
+"Piotr Wiśniewski 28, 35, 52 - Kamil Wilczek 75",
+"w 64. minucie mecz został przerwany na 12 minut z powodu zadymienia boiska"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1688,6 +2239,10 @@
 "hora": "15:30",
 "publico": 3214,
 "resto": "6 grudnia, 15:30 (3214)",
+"id_mecz": "1049341",
+"linhas": [
+"Łukasz Zwoliński 18, Takuya Murayama 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1700,6 +2255,10 @@
 "hora": "18:00",
 "publico": 3465,
 "resto": "8 grudnia, 18:00 (3465)",
+"id_mecz": "1049361",
+"linhas": [
+"Rołand Gigołajew 40, Grzegorz Kuświk 55"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1712,6 +2271,10 @@
 "hora": "18:00",
 "publico": 17263,
 "resto": "7 grudnia, 18:00 ( 17 263 )",
+"id_mecz": "1049387",
+"linhas": [
+"Łukasz Burliga 9 - Tomasz Kędziora 54, Zaur Sadajew 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1724,6 +2287,10 @@
 "hora": "18:00",
 "publico": 1247,
 "resto": "5 grudnia, 18:00 (1247)",
+"id_mecz": "1049409",
+"linhas": [
+"Sebastian Mila 86"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1736,6 +2303,10 @@
 "hora": "18:00",
 "publico": 7200,
 "resto": "14 grudnia, 18:00 (7200)",
+"id_mecz": "1049208",
+"linhas": [
+"Fedor Černych 9, 42, Patrik Mráz 26 - Ondrej Duda 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1748,6 +2319,10 @@
 "hora": "15:30",
 "publico": 7185,
 "resto": "13 grudnia, 15:30 (7185)",
+"id_mecz": "1049234",
+"linhas": [
+"Przemysław Frankowski 27"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1760,6 +2335,10 @@
 "hora": "18:00",
 "publico": 5368,
 "resto": "12 grudnia, 18:00 (5368)",
+"id_mecz": "1049246",
+"linhas": [
+"Przemysław Trytko 59 - Marcin Budziński 7, Deniss Rakels 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1772,6 +2351,11 @@
 "hora": "18:00",
 "publico": 16029,
 "resto": "13 grudnia, 18:00 ( 16 029 )",
+"id_mecz": "1049267",
+"linhas": [
+"Dariusz Formella 32",
+"W 58. minucie Kasper Hämäläinen (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1784,6 +2368,10 @@
 "hora": "18:00",
 "publico": 3506,
 "resto": "15 grudnia, 18:00 (3506)",
+"id_mecz": "1049316",
+"linhas": [
+"Kamil Wilczek 62"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1796,6 +2384,10 @@
 "hora": "15:30",
 "publico": 3037,
 "resto": "14 grudnia, 15:30 (3037)",
+"id_mecz": "1049335",
+"linhas": [
+"Piotr Malinowski 33, Bartosz Śpiączka 71 - Alvarinho 24"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1808,6 +2400,10 @@
 "hora": "15:30",
 "publico": 6827,
 "resto": "13 grudnia, 15:30 (6827)",
+"id_mecz": "1049364",
+"linhas": [
+"Łukasz Surma 21 - Paweł Brożek 16, 75"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1820,6 +2416,10 @@
 "hora": "20:30",
 "publico": 7315,
 "resto": "12 grudnia, 20:30 (7315)",
+"id_mecz": "1049367",
+"linhas": [
+"Marco Paixão 61, Flávio Paixão 80 (k) - Bartosz Ślusarski 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1832,6 +2432,11 @@
 "hora": "15:30",
 "publico": 8156,
 "resto": "15 lutego, 15:30 (8156)",
+"id_mecz": "1049183",
+"linhas": [
+"Marcin Budziński 88 - Peter Grajciar 51",
+"żółtą kartką został ukarany także rezerwowy zawodnik gości - Mariusz Pawełek"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1844,6 +2449,10 @@
 "hora": "15:30",
 "publico": 2537,
 "resto": "14 lutego, 15:30 (2537)",
+"id_mecz": "1049195",
+"linhas": [
+"Arkadiusz Piech 68 - Maciej Iwański 16 (k), 37"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1856,6 +2465,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "16 lutego, 18:00 (3000)",
+"id_mecz": "1049220",
+"linhas": [
+"Szymon Skrzypczak 82 - Radek Dejmek 56"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1868,6 +2481,10 @@
 "hora": "20:30",
 "publico": 14363,
 "resto": "13 lutego, 20:30 ( 14 363 )",
+"id_mecz": "1049289",
+"linhas": [
+"Piotr Grzelczak 54"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1880,6 +2497,11 @@
 "hora": "18:00",
 "publico": 20663,
 "resto": "15 lutego, 18:00 ( 20 663 )",
+"id_mecz": "1049295",
+"linhas": [
+"Hélio Pinto 84 - Maciej Gajos 12, 86, Patryk Tuszyński 53",
+"W 26. minucie Maciej Gajos (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1892,6 +2514,10 @@
 "hora": "18:00",
 "publico": 9684,
 "resto": "14 lutego, 18:00 (9684)",
+"id_mecz": "1049342",
+"linhas": [
+"Marcin Robak 3 - Paulus Arajuuri 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1904,6 +2530,10 @@
 "hora": "15:30",
 "publico": 6650,
 "resto": "14 lutego, 15:30 (6650)",
+"id_mecz": "1049360",
+"linhas": [
+"Grzegorz Kuświk 50, Jakub Kowalski 57"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1916,6 +2546,7 @@
 "hora": "18:00",
 "publico": 1210,
 "resto": "13 lutego, 18:00 (1210)",
+"id_mecz": "1049398",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1928,6 +2559,10 @@
 "hora": "15:30",
 "publico": 3359,
 "resto": "21 lutego, 15:30 (3359)",
+"id_mecz": "1049203",
+"linhas": [
+"Rafał Kosznik 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1940,6 +2575,7 @@
 "hora": "18:00",
 "publico": 11006,
 "resto": "22 lutego, 18:00 ( 11 006 )",
+"id_mecz": "1049253",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1952,6 +2588,11 @@
 "hora": "15:30",
 "publico": 16672,
 "resto": "22 lutego, 15:30 ( 16 672 )",
+"id_mecz": "1049272",
+"linhas": [
+"Zaur Sadajew 6, Kasper Hämäläinen 34 - Filip Starzyński 78 (k)",
+"W 20. minucie Marcin Kamiński (Lech Poznań) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1964,6 +2605,7 @@
 "hora": "15:30",
 "publico": 15624,
 "resto": "21 lutego, 15:30 ( 15 624 )",
+"id_mecz": "1049290",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1976,6 +2618,10 @@
 "hora": "18:00",
 "publico": 2909,
 "resto": "23 lutego, 18:00 (2909)",
+"id_mecz": "1049307",
+"linhas": [
+"Kamil Wilczek 48, Gerard Badía 59, Tomasz Podgórski 82 - Arkadiusz Piech 13"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -1988,6 +2634,10 @@
 "hora": "18:00",
 "publico": 4568,
 "resto": "20 lutego, 18:00 (4568)",
+"id_mecz": "1049321",
+"linhas": [
+"Maciej Iwański 79 (k) - Miroslav Čovilo 64"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2000,6 +2650,10 @@
 "hora": "18:00",
 "publico": 9097,
 "resto": "21 lutego, 18:00 (9097)",
+"id_mecz": "1049370",
+"linhas": [
+"Karol Mackiewicz 13"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2012,6 +2666,10 @@
 "hora": "20:30",
 "publico": 9083,
 "resto": "20 lutego, 20:30 (9083)",
+"id_mecz": "1049392",
+"linhas": [
+"Paweł Brożek 24 - Marcin Robak 43 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2024,6 +2682,7 @@
 "hora": "20:30",
 "publico": 9151,
 "resto": "27 lutego, 20:30 (9151)",
+"id_mecz": "1049176",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2036,6 +2695,10 @@
 "hora": "15:30",
 "publico": 3446,
 "resto": "28 lutego, 15:30 (3446)",
+"id_mecz": "1049199",
+"linhas": [
+"Arkadiusz Piech 15, 75, Arkadiusz Głowacki 26 (s) - Arkadiusz Głowacki 36"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2048,6 +2711,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "28 lutego, 18:00 (3000)",
+"id_mecz": "1049228",
+"linhas": [
+"Roman Gergel 5, Łukasz Madej 74, Mariusz Magiera 85 (k) - Marco Paixão 44, Mateusz Machaj 53, Flávio Paixão 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2060,6 +2727,10 @@
 "hora": "15:30",
 "publico": 15359,
 "resto": "1 marca, 15:30 ( 15 359 )",
+"id_mecz": "1049235",
+"linhas": [
+"Patryk Tuszyński 87 (k) - Olivier Kapo 53, Radek Dejmek 61"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2072,6 +2743,10 @@
 "hora": "18:00",
 "publico": 12690,
 "resto": "1 marca, 18:00 ( 12 690 )",
+"id_mecz": "1049300",
+"linhas": [
+"Adam Ryczkowski 12, Ondrej Duda 53 (k), Orlando Sá 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2084,6 +2759,10 @@
 "hora": "18:00",
 "publico": 4484,
 "resto": "2 marca, 18:00 (4484)",
+"id_mecz": "1049338",
+"linhas": [
+"Grzegorz Bonin 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2096,6 +2775,10 @@
 "hora": "18:00",
 "publico": 5568,
 "resto": "27 lutego, 18:00 (5568)",
+"id_mecz": "1049358",
+"linhas": [
+"Filip Starzyński 57 (k) - Kevin Friesenbichler 45 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2108,6 +2791,10 @@
 "hora": "15:30",
 "publico": 1295,
 "resto": "28 lutego, 15:30 (1295)",
+"id_mecz": "1049405",
+"linhas": [
+"Cornel Predescu 58, Mica 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2120,6 +2807,10 @@
 "hora": "18:00",
 "publico": 3498,
 "resto": "9 marca, 18:00 (3498)",
+"id_mecz": "1049201",
+"linhas": [
+"Patrik Mráz 12, Miroslav Božok 25 - Miroslav Čovilo 9"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2132,6 +2823,10 @@
 "hora": "20:30",
 "publico": 18523,
 "resto": "6 marca, 20:30 ( 18 523 )",
+"id_mecz": "1049265",
+"linhas": [
+"Barry Douglas 86, Tomasz Kędziora 90 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2144,6 +2839,10 @@
 "hora": "18:00",
 "publico": 9851,
 "resto": "7 marca, 18:00 (9851)",
+"id_mecz": "1049277",
+"linhas": [
+"Antonio Čolak 80"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2156,6 +2855,10 @@
 "hora": "15:30",
 "publico": 8102,
 "resto": "7 marca, 15:30 (8102)",
+"id_mecz": "1049309",
+"linhas": [
+"Gerard Badía 43, Bartosz Szeliga 64 - Rafał Kosznik 35, Piotr Brożek 87 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2168,6 +2871,10 @@
 "hora": "15:30",
 "publico": 4875,
 "resto": "8 marca, 15:30 (4875)",
+"id_mecz": "1049326",
+"linhas": [
+"Marek Sokołowski 24, Maciej Korzym 90 - Rafael Porcellis 22, Luís Carlos 40"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2180,6 +2887,10 @@
 "hora": "18:00",
 "publico": 5562,
 "resto": "6 marca, 18:00 (5562)",
+"id_mecz": "1049362",
+"linhas": [
+"Bartłomiej Babiarz 25, Grzegorz Kuświk 28 - Marcin Robak 34"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2192,6 +2903,10 @@
 "hora": "18:00",
 "publico": 21005,
 "resto": "8 marca, 18:00 ( 21 005 )",
+"id_mecz": "1049374",
+"linhas": [
+"Marco Paixão 41 - Jakub Rzeźniczak 18, Tomasz Jodłowiec 32, Michał Kucharczyk 73"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2204,6 +2919,10 @@
 "hora": "15:30",
 "publico": 9190,
 "resto": "7 marca, 15:30 (9190)",
+"id_mecz": "1049395",
+"linhas": [
+"Alvarinho 12"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2216,6 +2935,10 @@
 "hora": "18:00",
 "publico": 5428,
 "resto": "13 marca, 18:00 (5428)",
+"id_mecz": "1049179",
+"linhas": [
+"Hebert 37 (s), Deniss Rakels 60, Erik Jendrišek 76 - Kamil Wilczek 49"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2228,6 +2951,11 @@
 "hora": "18:00",
 "publico": 3218,
 "resto": "16 marca, 18:00 (3218)",
+"id_mecz": "1049197",
+"linhas": [
+"Eduards Višņakovs 88",
+"W 90. minucie Marcin Flis (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2240,6 +2968,10 @@
 "hora": "15:30",
 "publico": 2648,
 "resto": "14 marca, 15:30 (2648)",
+"id_mecz": "1049225",
+"linhas": [
+"Rafał Kosznik 25, Mariusz Magiera 41 (k), 44 (k) - Damian Chmiel 35, 79, Bartosz Śpiączka 58"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2252,6 +2984,10 @@
 "hora": "15:30",
 "publico": 10138,
 "resto": "14 marca, 15:30 ( 10 138 )",
+"id_mecz": "1049233",
+"linhas": [
+"Mateusz Piątkowski 45, 59 - Grzegorz Bonin 49"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2264,6 +3000,10 @@
 "hora": "15:30",
 "publico": 7918,
 "resto": "15 marca, 15:30 (7918)",
+"id_mecz": "1049258",
+"linhas": [
+"Jacek Kiełb 26, 33 - Marco Paixão 4, Róbert Pich 47"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2276,6 +3016,10 @@
 "hora": "18:00",
 "publico": 26527,
 "resto": "15 marca, 18:00 ( 26 527 )",
+"id_mecz": "1049304",
+"linhas": [
+"Michał Żyro 28, Boban Jović 90 (s) - Łukasz Burliga 16, Paweł Brożek 48 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2288,6 +3032,10 @@
 "hora": "20:30",
 "publico": 5284,
 "resto": "13 marca, 20:30 (5284)",
+"id_mecz": "1049343",
+"linhas": [
+"Sebastian Mila 19"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2300,6 +3048,10 @@
 "hora": "18:00",
 "publico": 4893,
 "resto": "14 marca, 18:00 (4893)",
+"id_mecz": "1049402",
+"linhas": [
+"Josip Barišić 33"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2312,6 +3064,10 @@
 "hora": "20:30",
 "publico": 6302,
 "resto": "20 marca, 20:30 (6302)",
+"id_mecz": "1049213",
+"linhas": [
+"Tomasz Nowak 90 - Flávio Paixão 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2324,6 +3080,10 @@
 "hora": "18:00",
 "publico": 41545,
 "resto": "22 marca, 18:00 ( 41 545 )",
+"id_mecz": "1049268",
+"linhas": [
+"Barry Douglas 66, Kasper Hämäläinen 70 - Michał Kucharczyk 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2336,6 +3096,10 @@
 "hora": "20:30",
 "publico": 12493,
 "resto": "21 marca, 20:30 ( 12 493 )",
+"id_mecz": "1049279",
+"linhas": [
+"Antonio Čolak 10"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2348,6 +3112,11 @@
 "hora": "15:30",
 "publico": 4288,
 "resto": "22 marca, 15:30 (4288)",
+"id_mecz": "1049311",
+"linhas": [
+"Kamil Wilczek 36 - Jacek Kiełb 72 (k), Leândro 80",
+"W 60. minucie Olivier Kapo (Korona Kielce) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2360,6 +3129,10 @@
 "hora": "15:30",
 "publico": 4034,
 "resto": "22 marca, 15:30 (4034)",
+"id_mecz": "1049325",
+"linhas": [
+"Róbert Demjan 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2372,6 +3145,10 @@
 "hora": "18:00",
 "publico": 3384,
 "resto": "20 marca, 18:00 (3384)",
+"id_mecz": "1049337",
+"linhas": [
+"Marcin Robak 58, 67 (k), 73 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2384,6 +3161,10 @@
 "hora": "15:30",
 "publico": 6248,
 "resto": "21 marca, 15:30 (6248)",
+"id_mecz": "1049365",
+"linhas": [
+"Martin Konczkowski 37 - André Micael 24, Josip Barišić 31"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2396,6 +3177,10 @@
 "hora": "18:00",
 "publico": 23307,
 "resto": "21 marca, 18:00 ( 23 307 )",
+"id_mecz": "1049381",
+"linhas": [
+"Semir Štilić 16, Paweł Brożek 53 - Marcin Budziński 54"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2408,6 +3193,10 @@
 "hora": "13:00",
 "publico": 6143,
 "resto": "4 kwietnia, 13:00 (6143)",
+"id_mecz": "1049177",
+"linhas": [
+"Marcin Budziński 21, Deniss Rakels 44 (k), Piotr Polczak 49 - Piotr Grzelczak 40, Stojan Vranješ 47"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2420,6 +3209,10 @@
 "hora": "18:00",
 "publico": 4085,
 "resto": "4 kwietnia, 18:00 (4085)",
+"id_mecz": "1049191",
+"linhas": [
+"Łukasz Wroński 72 - Muhamed Keïta 26, Paulus Arajuuri 74"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2432,6 +3225,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "6 kwietnia, 15:30 (3000)",
+"id_mecz": "1049227",
+"linhas": [
+"Błażej Augustyn 21, Roman Gergel 85 - Grzegorz Kuświk 14, 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2444,6 +3241,10 @@
 "hora": "18:00",
 "publico": 11784,
 "resto": "6 kwietnia, 18:00 ( 11 784 )",
+"id_mecz": "1049244",
+"linhas": [
+"Patryk Tuszyński 16, 90 - Paweł Brożek 46, Wilde-Donald Guerrier 71"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2456,6 +3257,10 @@
 "hora": "13:00",
 "publico": 5878,
 "resto": "6 kwietnia, 13:00 (5878)",
+"id_mecz": "1049248",
+"linhas": [
+"Jacek Kiełb 66, Kamil Sylwestrzak 71"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2468,6 +3273,10 @@
 "hora": "20:30",
 "publico": 11382,
 "resto": "4 kwietnia, 20:30 ( 11 382 )",
+"id_mecz": "1049299",
+"linhas": [
+"Michał Kucharczyk 26, Orlando Sá 65"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2480,6 +3289,7 @@
 "hora": "15:30",
 "publico": 8149,
 "resto": "4 kwietnia, 15:30 (8149)",
+"id_mecz": "1049376",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2492,6 +3302,10 @@
 "hora": "20:30",
 "publico": 4283,
 "resto": "7 kwietnia, 20:30 (4283)",
+"id_mecz": "1049407",
+"linhas": [
+"Alvarinho 16, Jakub Świerczok 70 - Marcin Robak 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2504,6 +3318,10 @@
 "hora": "15:30",
 "publico": 2738,
 "resto": "12 kwietnia, 15:30 (2738)",
+"id_mecz": "1049200",
+"linhas": [
+"Arkadiusz Piech 9 - Alvarinho 33, Mica 35, 69, Jakub Świerczok 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2516,6 +3334,7 @@
 "hora": "18:00",
 "publico": 3192,
 "resto": "13 kwietnia, 18:00 (3192)",
+"id_mecz": "1049210",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2528,6 +3347,11 @@
 "hora": "18:00",
 "publico": 24308,
 "resto": "12 kwietnia, 18:00 ( 24 308 )",
+"id_mecz": "1049266",
+"linhas": [
+"Gergő Lovrencsics 58 - Luís Carlos 65",
+"W 22. minucie Rafael Porcellis (Korona Kielce) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2540,6 +3364,10 @@
 "hora": "15:30",
 "publico": 36500,
 "resto": "11 kwietnia, 15:30 ( 36 500 )",
+"id_mecz": "1049283",
+"linhas": [
+"Maciej Makuszewski 86"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2552,6 +3380,10 @@
 "hora": "18:00",
 "publico": 5007,
 "resto": "11 kwietnia, 18:00 (5007)",
+"id_mecz": "1049318",
+"linhas": [
+"Łukasz Hanzel 71, Juanito 84 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2564,6 +3396,10 @@
 "hora": "20:30",
 "publico": 4851,
 "resto": "11 kwietnia, 20:30 (4851)",
+"id_mecz": "1049340",
+"linhas": [
+"Łukasz Zwoliński 64, 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2576,6 +3412,10 @@
 "hora": "18:00",
 "publico": 5877,
 "resto": "10 kwietnia, 18:00 (5877)",
+"id_mecz": "1049351",
+"linhas": [
+"Grzegorz Kuświk 3, Rołand Gigołajew 21, Filip Starzyński 36"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2588,6 +3428,10 @@
 "hora": "20:30",
 "publico": 12304,
 "resto": "10 kwietnia, 20:30 ( 12 304 )",
+"id_mecz": "1049384",
+"linhas": [
+"Wilde-Donald Guerrier 5 - Erik Grendel 53"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2600,6 +3444,11 @@
 "hora": "20:30",
 "publico": 6355,
 "resto": "18 kwietnia, 20:30 (6355)",
+"id_mecz": "1049181",
+"linhas": [
+"Łukasz Zwoliński 35",
+"w 82. minucie mecz został przerwany na 7 minut z powodu niewłaściwego zachowania kibiców"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2612,6 +3461,10 @@
 "hora": "15:30",
 "publico": 6143,
 "resto": "19 kwietnia, 15:30 (6143)",
+"id_mecz": "1049206",
+"linhas": [
+"Filipp Rudik 22 - Zaur Sadajew 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2624,6 +3477,10 @@
 "hora": "18:00",
 "publico": 2650,
 "resto": "20 kwietnia, 18:00 (2650)",
+"id_mecz": "1049217",
+"linhas": [
+"Rafał Kosznik 29, Ołeksandr Szeweluchin 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2636,6 +3493,10 @@
 "hora": "18:00",
 "publico": 8881,
 "resto": "18 kwietnia, 18:00 (8881)",
+"id_mecz": "1049239",
+"linhas": [
+"Łukasz Tymiński 20, Taras Romanczuk 43 - Paweł Moskwik 74"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2648,6 +3509,7 @@
 "hora": "18:00",
 "publico": 7686,
 "resto": "17 kwietnia, 18:00 (7686)",
+"id_mecz": "1049257",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2660,6 +3522,10 @@
 "hora": "18:00",
 "publico": 16603,
 "resto": "19 kwietnia, 18:00 ( 16 603 )",
+"id_mecz": "1049305",
+"linhas": [
+"Michał Żyro 57, Michał Kucharczyk 65"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2672,6 +3538,10 @@
 "hora": "20:30",
 "publico": 6188,
 "resto": "17 kwietnia, 20:30 (6188)",
+"id_mecz": "1049334",
+"linhas": [
+"Maciej Iwański 18 (k), Tomasz Górkiewicz 41 - Wilde-Donald Guerrier 37, 71"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2684,6 +3554,10 @@
 "hora": "15:30",
 "publico": 11651,
 "resto": "18 kwietnia, 15:30 ( 11 651 )",
+"id_mecz": "1049373",
+"linhas": [
+"Mateusz Machaj 20 (k), Piotr Celeban 54, Marco Paixão 86"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2696,6 +3570,7 @@
 "hora": "18:00",
 "publico": 2513,
 "resto": "25 kwietnia, 18:00 (2513)",
+"id_mecz": "1049189",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2708,6 +3583,10 @@
 "hora": "20:30",
 "publico": 22175,
 "resto": "25 kwietnia, 20:30 ( 22 175 )",
+"id_mecz": "1049273",
+"linhas": [
+"Kasper Hämäläinen 56, Paulus Arajuuri 83"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2720,6 +3599,10 @@
 "hora": "15:30",
 "publico": 23990,
 "resto": "26 kwietnia, 15:30 ( 23 990 )",
+"id_mecz": "1049278",
+"linhas": [
+"Stojan Vranješ 39, Bruno Nazário 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2732,6 +3615,10 @@
 "hora": "13:00",
 "publico": 4644,
 "resto": "26 kwietnia, 13:00 (4644)",
+"id_mecz": "1049315",
+"linhas": [
+"Hebert 85, Kornel Osyra 87, Kamil Wilczek 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2744,6 +3631,11 @@
 "hora": "15:30",
 "publico": 7826,
 "resto": "25 kwietnia, 15:30 (7826)",
+"id_mecz": "1049339",
+"linhas": [
+"Rafał Kosznik 45 (s), Łukasz Zwoliński 59, Maksymilian Rogalski 90 - Mariusz Magiera 76",
+"żółtą kartką został także ukarany rezerwowy zawodnik gości - Seweryn Gancarczyk"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2756,6 +3648,10 @@
 "hora": "20:30",
 "publico": 9284,
 "resto": "24 kwietnia, 20:30 (9284)",
+"id_mecz": "1049359",
+"linhas": [
+"W 34. minucie Guilherme (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2768,6 +3664,10 @@
 "hora": "18:00",
 "publico": 10079,
 "resto": "26 kwietnia, 18:00 ( 10 079 )",
+"id_mecz": "1049386",
+"linhas": [
+"Wilde-Donald Guerrier 36, Maciej Jankowski 53"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2780,6 +3680,10 @@
 "hora": "18:00",
 "publico": 4820,
 "resto": "24 kwietnia, 18:00 (4820)",
+"id_mecz": "1049396",
+"linhas": [
+"Miroslav Čovilo 40, Boubacar Dialiba 64, Damian Dąbrowski 80"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2792,6 +3696,10 @@
 "hora": "20:30",
 "publico": 5114,
 "resto": "29 kwietnia, 20:30 (5114)",
+"id_mecz": "1049171",
+"linhas": [
+"Miroslav Čovilo 58, Deniss Rakels 70, Dariusz Zjawiński 80 - Sebastian Olszar 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2804,6 +3712,10 @@
 "hora": "20:30",
 "publico": 3043,
 "resto": "29 kwietnia, 20:30 (3043)",
+"id_mecz": "1049209",
+"linhas": [
+"Grzegorz Bonin 26 - Kamil Wilczek 29, 63"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2816,6 +3728,10 @@
 "hora": "20:30",
 "publico": 3000,
 "resto": "29 kwietnia, 20:30 (3000)",
+"id_mecz": "1049230",
+"linhas": [
+"Róbert Jež 1, 84 - Josip Barišić 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2828,6 +3744,10 @@
 "hora": "20:30",
 "publico": 10068,
 "resto": "29 kwietnia, 20:30 ( 10 068 )",
+"id_mecz": "1049242",
+"linhas": [
+"Przemysław Frankowski 27, Patryk Tuszyński 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2840,6 +3760,10 @@
 "hora": "20:30",
 "publico": 5769,
 "resto": "29 kwietnia, 20:30 (5769)",
+"id_mecz": "1049252",
+"linhas": [
+"Olivier Kapo 7, Luís Carlos 13, Rafael Porcellis 71 - Kevin Friesenbichler 14, Maciej Makuszewski 18"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2852,6 +3776,10 @@
 "hora": "20:30",
 "publico": 13958,
 "resto": "29 kwietnia, 20:30 ( 13 958 )",
+"id_mecz": "1049301",
+"linhas": [
+"Guilherme 50, Igor Lewczuk 69 - Łukasz Zwoliński 3"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2864,6 +3792,10 @@
 "hora": "20:30",
 "publico": 5632,
 "resto": "29 kwietnia, 20:30 (5632)",
+"id_mecz": "1049327",
+"linhas": [
+"Dariusz Formella 48, Kasper Hämäläinen 88"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2876,6 +3808,10 @@
 "hora": "20:30",
 "publico": 14791,
 "resto": "29 kwietnia, 20:30 ( 14 791 )",
+"id_mecz": "1049379",
+"linhas": [
+"Róbert Pich 68"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2888,6 +3824,10 @@
 "hora": "15:30",
 "publico": 25037,
 "resto": "9 maja, 15:30 ( 25 037 )",
+"id_mecz": "1138690",
+"linhas": [
+"Ivica Vrdoljak 54 - Darko Jevtić 47, Karol Linetty 49"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2900,6 +3840,10 @@
 "hora": "20:30",
 "publico": 11416,
 "resto": "8 maja, 20:30 ( 11 416 )",
+"id_mecz": "1138691",
+"linhas": [
+"Przemysław Frankowski 46 - Róbert Pich 55"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2912,6 +3856,10 @@
 "hora": "20:30",
 "publico": 8724,
 "resto": "9 maja, 20:30 (8724)",
+"id_mecz": "1138692",
+"linhas": [
+"Rafał Boguski 5, Łukasz Garguła 46, Łukasz Burliga 50, Paweł Brożek 66 - Roman Gergel 2"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2924,6 +3872,10 @@
 "hora": "18:00",
 "publico": 6458,
 "resto": "9 maja, 18:00 (6458)",
+"id_mecz": "1138693",
+"linhas": [
+"Łukasz Zwoliński 16 - Antonio Čolak 62, Stojan Vranješ 65 (k), Gérson 73"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2936,6 +3888,10 @@
 "hora": "18:00",
 "publico": 5531,
 "resto": "8 maja, 18:00 (5531)",
+"id_mecz": "1138694",
+"linhas": [
+"Filip Starzyński 45, Marek Zieńczuk 83"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2948,6 +3904,10 @@
 "hora": "18:00",
 "publico": 3647,
 "resto": "11 maja, 18:00 (3647)",
+"id_mecz": "1138695",
+"linhas": [
+"Csaba Horváth 32, Kamil Wilczek 47 (k) - Fedor Černych 52, Miroslav Božok 54, Shpëtim Hasani 79"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2960,6 +3920,10 @@
 "hora": "15:30",
 "publico": 3677,
 "resto": "10 maja, 15:30 (3677)",
+"id_mecz": "1138696",
+"linhas": [
+"Damian Chmiel 76, Maciej Iwański 88 (k) - Iwan Majewskij 52, Josip Barišić 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2972,6 +3936,10 @@
 "hora": "18:00",
 "publico": 5209,
 "resto": "10 maja, 18:00 (5209)",
+"id_mecz": "1138697",
+"linhas": [
+"Erik Jendrišek 12 - Arkadiusz Piech 86"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2984,6 +3952,11 @@
 "hora": "18:00",
 "publico": 15768,
 "resto": "17 maja, 18:00 ( 15 768 )",
+"id_mecz": "1138698",
+"linhas": [
+"Flávio Paixão 6 - Tomasz Jodłowiec 34",
+"żółtą kartką został ukarany także rezerwowy zawodnik gości - Arkadiusz Malarz"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -2996,6 +3969,10 @@
 "hora": "15:30",
 "publico": 22515,
 "resto": "17 maja, 15:30 ( 22 515 )",
+"id_mecz": "1138699",
+"linhas": [
+"Dawid Kownacki 52 - Patryk Tuszyński 60, 67, Maciej Gajos 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3008,6 +3985,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "17 maja, 15:30 (3000)",
+"id_mecz": "1138700",
+"linhas": [
+"Roman Gergel 58, Łukasz Madej 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3020,6 +4001,10 @@
 "hora": "20:30",
 "publico": 18032,
 "resto": "15 maja, 20:30 ( 18 032 )",
+"id_mecz": "1138701",
+"linhas": [
+"Maciej Makuszewski 37, Kevin Friesenbichler 73 - Rafał Boguski 60, Jean Barrientos 69"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3032,6 +4017,10 @@
 "hora": "18:00",
 "publico": 4283,
 "resto": "15 maja, 18:00 (4283)",
+"id_mecz": "1138702",
+"linhas": [
+"Alvarinho 5, 10 (k), Josip Barišić 45 - Piotr Malarczyk 56"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3044,6 +4033,10 @@
 "hora": "15:30",
 "publico": 3086,
 "resto": "16 maja, 15:30 (3086)",
+"id_mecz": "1138703",
+"linhas": [
+"Mateusz Cetnarski 20, 34, Marcin Budziński 60"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3056,6 +4049,10 @@
 "hora": "20:30",
 "publico": 6735,
 "resto": "16 maja, 20:30 (6735)",
+"id_mecz": "1138704",
+"linhas": [
+"Michał Efir 60 - Konstantin Vassiljev 19"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3068,6 +4065,10 @@
 "hora": "18:00",
 "publico": 2340,
 "resto": "16 maja, 18:00 (2340)",
+"id_mecz": "1138705",
+"linhas": [
+"Bartosz Śpiączka 13, Dariusz Kołodziej 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3080,6 +4081,10 @@
 "hora": "20:30",
 "publico": 17977,
 "resto": "20 maja, 20:30 ( 17 977 )",
+"id_mecz": "1138706",
+"linhas": [
+"Orlando Sá 90 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3092,6 +4097,10 @@
 "hora": "20:30",
 "publico": 8445,
 "resto": "20 maja, 20:30 (8445)",
+"id_mecz": "1138707",
+"linhas": [
+"Semir Štilić 43, Mariusz Stępiński 86 - Adam Frączczak 58, Rafał Murawski 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3104,6 +4113,10 @@
 "hora": "18:00",
 "publico": 15377,
 "resto": "20 maja, 18:00 ( 15 377 )",
+"id_mecz": "1138708",
+"linhas": [
+"Dawid Kownacki 12, Szymon Pawłowski 17, 28"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3116,6 +4129,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "20 maja, 18:00 (3000)",
+"id_mecz": "1138709",
+"linhas": [
+"Sebastian Mila 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3128,6 +4145,10 @@
 "hora": "18:00",
 "publico": 4569,
 "resto": "19 maja, 18:00 (4569)",
+"id_mecz": "1138710",
+"linhas": [
+"Jacek Kiełb 76 - Shpëtim Hasani 2, Veljko Nikitović 34, Fedor Černych 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3140,6 +4161,10 @@
 "hora": "20:30",
 "publico": 5142,
 "resto": "19 maja, 20:30 (5142)",
+"id_mecz": "1138711",
+"linhas": [
+"Erik Jendrišek 56, Deniss Rakels 58, Marcin Budziński 77 - Jakub Świerczok 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3152,6 +4177,10 @@
 "hora": "20:30",
 "publico": 3238,
 "resto": "19 maja, 20:30 (3238)",
+"id_mecz": "1138712",
+"linhas": [
+"Konstantin Vassiljev 5, 7, Kamil Wilczek 61, 70, 81 (k), 90 - Arkadiusz Piech 13 (k), Łukasz Wroński 90, Damian Zbozień 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3164,6 +4193,10 @@
 "hora": "18:00",
 "publico": 4563,
 "resto": "19 maja, 18:00 (4563)",
+"id_mecz": "1138713",
+"linhas": [
+"Rafał Grodzicki 52, Rołand Gigołajew 61"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3176,6 +4209,10 @@
 "hora": "18:00",
 "publico": 8158,
 "resto": "23 maja, 18:00 (8158)",
+"id_mecz": "1138714",
+"linhas": [
+"Orlando Sá 76"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3188,6 +4225,10 @@
 "hora": "20:30",
 "publico": 16553,
 "resto": "23 maja, 20:30 ( 16 553 )",
+"id_mecz": "1138715",
+"linhas": [
+"Patryk Tuszyński 87, Jan Pawłowski 89 - Maciej Jankowski 42"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3200,6 +4241,10 @@
 "hora": "18:00",
 "publico": 23921,
 "resto": "24 maja, 18:00 ( 23 921 )",
+"id_mecz": "1138716",
+"linhas": [
+"Stojan Vranješ 90 (k) - Kasper Hämäläinen 30, Szymon Pawłowski 74"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3212,6 +4257,10 @@
 "hora": "15:30",
 "publico": 5875,
 "resto": "23 maja, 15:30 (5875)",
+"id_mecz": "1138717",
+"linhas": [
+"Marco Paixão 49 - Bartosz Iwan 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3224,6 +4273,10 @@
 "hora": "20:30",
 "publico": 6137,
 "resto": "22 maja, 20:30 (6137)",
+"id_mecz": "1138718",
+"linhas": [
+"Deniss Rakels 16 (k) - Kamil Sylwestrzak 21"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3236,6 +4289,10 @@
 "hora": "15:30",
 "publico": 4171,
 "resto": "24 maja, 15:30 (4171)",
+"id_mecz": "1138719",
+"linhas": [
+"Hebert 44, Konstantin Vassiljev 76 - Idrissa Cissé 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3248,6 +4305,10 @@
 "hora": "18:00",
 "publico": 4309,
 "resto": "25 maja, 18:00 (4309)",
+"id_mecz": "1138720",
+"linhas": [
+"Michał Helik 58, Paweł Baranowski 79 (s) - Arkadiusz Piech 28, 63, 70, 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3260,6 +4321,10 @@
 "hora": "18:00",
 "publico": 2843,
 "resto": "22 maja, 18:00 (2843)",
+"id_mecz": "1138721",
+"linhas": [
+"Alvarinho 14 - Veljko Nikitović 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3272,6 +4337,10 @@
 "hora": "15:30",
 "publico": 24429,
 "resto": "31 maja, 15:30 ( 24 429 )",
+"id_mecz": "1138722",
+"linhas": [
+"Jakub Rzeźniczak 60"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3284,6 +4353,10 @@
 "hora": "20:30",
 "publico": 6986,
 "resto": "30 maja, 20:30 (6986)",
+"id_mecz": "1138723",
+"linhas": [
+"Flávio Paixão 77"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3296,6 +4369,10 @@
 "hora": "18:00",
 "publico": 27538,
 "resto": "31 maja, 18:00 ( 27 538 )",
+"id_mecz": "1138724",
+"linhas": [
+"Karol Linetty 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3308,6 +4385,10 @@
 "hora": "15:30",
 "publico": 15553,
 "resto": "31 maja, 15:30 ( 15 553 )",
+"id_mecz": "1138725",
+"linhas": [
+"Erik Grendel 27 (s), Patryk Tuszyński 29, Taras Romanczuk 79 - Michał Pazdan 31 (s), Szymon Skrzypczak 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3320,6 +4401,10 @@
 "hora": "20:30",
 "publico": 5408,
 "resto": "29 maja, 20:30 (5408)",
+"id_mecz": "1138726",
+"linhas": [
+"Przemysław Trytko 36, Rafael Porcellis 90 - Paweł Moskwik 54"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3332,6 +4417,10 @@
 "hora": "18:00",
 "publico": 4609,
 "resto": "29 maja, 18:00 (4609)",
+"id_mecz": "1138727",
+"linhas": [
+"Boubacar Dialiba 73, 78, 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3344,6 +4433,10 @@
 "hora": "15:30",
 "publico": 4209,
 "resto": "30 maja, 15:30 (4209)",
+"id_mecz": "1138728",
+"linhas": [
+"Grzegorz Kuświk 52"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3356,6 +4449,10 @@
 "hora": "18:00",
 "publico": 2813,
 "resto": "30 maja, 18:00 (2813)",
+"id_mecz": "1138729",
+"linhas": [
+"Maciej Małkowski 60 - Mica 8, Josip Barišić 11, 63, Jakub Świerczok 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3368,6 +4465,7 @@
 "hora": "20:30",
 "publico": 24678,
 "resto": "3 czerwca, 20:30 ( 24 678 )",
+"id_mecz": "1138730",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3380,6 +4478,10 @@
 "hora": "20:30",
 "publico": 11221,
 "resto": "3 czerwca, 20:30 ( 11 221 )",
+"id_mecz": "1138731",
+"linhas": [
+"Róbert Pich 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3392,6 +4494,10 @@
 "hora": "20:30",
 "publico": 3000,
 "resto": "3 czerwca, 20:30 (3000)",
+"id_mecz": "1138732",
+"linhas": [
+"Konrad Nowak 4 - Szymon Pawłowski 9, Kasper Hämäläinen 12, 17, Zaur Sadajew 30, Darko Jevtić 58, 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3404,6 +4510,10 @@
 "hora": "20:30",
 "publico": 4125,
 "resto": "3 czerwca, 20:30 (4125)",
+"id_mecz": "1138733",
+"linhas": [
+"Dominik Kun 70 - Igors Tarasovs 22, Patryk Tuszyński 37, Karol Świderski 80"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3416,6 +4526,11 @@
 "hora": "20:30",
 "publico": 2627,
 "resto": "2 czerwca, 20:30 (2627)",
+"id_mecz": "1138734",
+"linhas": [
+"Kamil Wacławczyk 48, Paweł Baranowski 90 - Jacek Kiełb 21, Olivier Kapo 90",
+"żółtą kartką został ukarany także rezerwowy zawodnik gospodarzy - Maciej Małkowski"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3428,6 +4543,10 @@
 "hora": "20:30",
 "publico": 3738,
 "resto": "2 czerwca, 20:30 (3738)",
+"id_mecz": "1138735",
+"linhas": [
+"Bartłomiej Konieczny 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3440,6 +4559,7 @@
 "hora": "20:30",
 "publico": 3322,
 "resto": "2 czerwca, 20:30 (3322)",
+"id_mecz": "1138736",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3452,6 +4572,10 @@
 "hora": "20:30",
 "publico": 7541,
 "resto": "2 czerwca, 20:30 (7541)",
+"id_mecz": "1138737",
+"linhas": [
+"Piotr Polczak 20"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3464,6 +4588,10 @@
 "hora": "18:00",
 "publico": 16606,
 "resto": "7 czerwca, 18:00 ( 16 606 )",
+"id_mecz": "1138738",
+"linhas": [
+"Michał Kucharczyk 15, Mariusz Magiera 56 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3476,6 +4604,7 @@
 "hora": "18:00",
 "publico": 41556,
 "resto": "7 czerwca, 18:00 ( 41 556 )",
+"id_mecz": "1138739",
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3488,6 +4617,10 @@
 "hora": "18:00",
 "publico": 17748,
 "resto": "7 czerwca, 18:00 ( 17 748 )",
+"id_mecz": "1138740",
+"linhas": [
+"Patryk Tuszyński 79 (k), Filip Modelski 89, Taras Romanczuk 90, Maciej Gajos 90 (k) - Nikola Leković 42, Antonio Čolak 56"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3500,6 +4633,10 @@
 "hora": "18:00",
 "publico": 8135,
 "resto": "7 czerwca, 18:00 (8135)",
+"id_mecz": "1138741",
+"linhas": [
+"Flávio Paixão 13, 69 (k) - Rafał Murawski 56"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3512,6 +4649,10 @@
 "hora": "20:30",
 "publico": 7736,
 "resto": "5 czerwca, 20:30 (7736)",
+"id_mecz": "1138742",
+"linhas": [
+"Luís Carlos 31, 44, Jacek Kiełb 66 (k) - Dariusz Kołodziej 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3524,6 +4665,10 @@
 "hora": "20:30",
 "publico": 4269,
 "resto": "5 czerwca, 20:30 (4269)",
+"id_mecz": "1138743",
+"linhas": [
+"Shpëtim Hasani 23"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3536,6 +4681,10 @@
 "hora": "20:30",
 "publico": 4774,
 "resto": "5 czerwca, 20:30 (4774)",
+"id_mecz": "1138744",
+"linhas": [
+"Bartosz Kapustka 14, Erik Jendrišek 71, Dariusz Zjawiński 73"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 },
@@ -3548,6 +4697,10 @@
 "hora": "20:30",
 "publico": 5120,
 "resto": "5 czerwca, 20:30 (5120)",
+"id_mecz": "1138745",
+"linhas": [
+"Rołand Gigołajew 33, Filip Starzyński 58 (k), Eduards Višņakovs 70 - Josip Barišić 46, Kamil Drygas 80"
+],
 "pagina": "T-Mobile Ekstraklasa 2014/2015",
 "url": "http://www.90minut.pl/liga/0/liga7466.html"
 }

@@ -221,6 +221,10 @@ def ler_rs(t: str) -> dict:
     return d
 
 
+# D-228: as contas da regra do intervalo de datas, para o relatório
+N_D228: Counter = Counter()
+
+
 def url_wiki(t: str) -> str:
     return f"https://en.wikipedia.org/wiki/{wiki_titulo(t).replace(' ', '_')}"
 
@@ -976,6 +980,310 @@ def jogos_playoff(t: str, W: dict, R: dict, O: list[dict], ocorr: list[str], nom
     return res
 
 
+# ------------------------------------------------------------------ artilheiros (ajuste de 25/12/2026)
+# O artilheiro da temporada pelo voto das fontes (PE-T2: duas fontes de sites diferentes que concordam valem contra uma;
+# o artigo da temporada e a lista da liga na mesma Wikipédia contam como um site só): a Wikipédia em inglês (a ficha e a
+# tabela "Top scorers" do artigo da temporada, e a tabela "Top scorers" do artigo da liga, "Campionato Sammarinese di
+# Calcio"), a Wikipédia em italiano (o "miglior marcatore" da ficha e a "Classifica marcatori" do artigo da temporada, em
+# data/coleta/smr-1/wikipedia-it/), a RSSSF (a linha "Topscorer" de 1990/91, 1997/98, 1998/99 e 2004/05 e a lista
+# "GOALSCORERS" de 2003/04), as estatísticas de cada edição do ogol (desde 2019/20: antes ele não tem os autores dos gols) e
+# a lista do transfermarkt (desde 2013/14). Cada fonte dá o seu topo; o voto e a leitura do ogol e do transfermarkt estão em
+# coleta/and-1/artilheiros_fontes.py. O clube tem de ser um da classificação da temporada.
+sys.path.append(str(AQUI.parent / "and-1"))
+from artilheiros_fontes import DOIS_CLUBES, ler_ogol, ler_tm, mesmo, tabela_da_secao, topo as topo_lista, votar  # noqa: E402
+
+# a mesma pessoa com outra grafia numa fonte (fica a do artigo dele na Wikipédia em inglês)
+ARTILHEIROS_APELIDOS = {
+    "Davide Vanucci": "Damiano Vannucci",   # (RSSSF, sanm98.html: o Vannucci do Virtus, 21 gols, como na lista da liga)
+}
+FLAG = r"\{\{(?:flagicon|#invoke:flag\|icon|flag|bandiera)\|[^{}]*\}\}"
+
+
+def _limpo(s: str) -> str:
+    s = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", s, flags=re.S | re.I)
+    return s.replace("'''", "").replace("''", "")
+
+
+def _nome_jog(s: str) -> str:
+    """"[[Roberto Gatti (footballer, born 1975)|Roberto Gatti]]" -> "Roberto Gatti"; "[[Klauss (footballer)]]" -> "Klauss"."""
+    s = _limpo(s).strip()
+    lk = re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", s)
+    nome = (lk.group(2) or lk.group(1)) if lk else re.sub(r"\{\{[^{}]*\}\}|<[^>]+>", "", s)
+    return re.sub(r"\s*\([^)]*\)\s*$", "", html.unescape(nome)).strip(" *;:")
+
+
+def clube_art(txt: str | None, t: str) -> str | None:
+    """O clube de uma célula ou nome de fonte: o link da Wikipédia, o nome do cadastro, o nome sem o ano ("La Fiorita
+    1967", no transfermarkt), sem o "FC" do fim ("Tre Fiori FC") ou sem o "Calcio" do modelo italiano ("{{Calcio Cosmos}}")."""
+    if not txt:
+        return None
+    txt = _limpo(txt)
+    lk = re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", txt)
+    if lk:
+        c = clubes.link(lk.group(1).strip(), (lk.group(2) or lk.group(1)).strip(), t)
+        if c:
+            return c
+        txt = lk.group(2) or lk.group(1)
+    txt = re.sub(r"^\{\{\s*Calcio\s+([^{}|]+)\}\}$", r"\1", txt.strip())
+    txt = re.sub(r"\{\{[^{}]*\}\}|<[^>]+>", "", txt).strip(" ()'")
+    for n in (txt, re.sub(r"\s+\d{4}$", "", txt), re.sub(r"\s+F\.?C\.?$", "", txt)):
+        c = clubes.esd(n, t) if n else None
+        if c:
+            return c
+    return None
+
+
+def _linhas_tabela(tabela: str) -> list[tuple[str, str | None, int]]:
+    """As linhas de uma tabela de artilheiros da Wikipédia (Posição, Jogador, Clube, Gols, em qualquer forma: células em
+    linhas próprias, separadas por "||" ou por " | " na mesma linha, a posição como cabeçalho "!"): [(jogador, célula do
+    clube, gols)]; o jogador sem os gols (rowspan dos empatados) fica com os da linha de cima."""
+    res, gols_ant = [], None
+    for bloco in re.split(r"\n\|-[^\n]*", tabela)[1:]:
+        b = _limpo(bloco)
+        mf = re.search(FLAG + r"\s*(\[\[[^\]]+\]\]|[^|\n{}]+)", b, flags=re.I)
+        if not mf:
+            continue
+        jog = _nome_jog(mf.group(1))
+        resto = b[mf.end():]
+        # as células depois do jogador: a 1ª é o clube, a última com um número é a dos gols
+        cels = [re.sub(r"^\s*(?:style=\"[^\"]*\"|align=\"?\w+\"?|rowspan=\"?\d+\"?)\s*\|", "", c).strip()
+                for c in re.split(r"\n\s*[|!]|\|\||\s\|\s", resto)]
+        cels = [c for c in cels if c and not c.startswith("}") and
+                not re.fullmatch(r"(?:style|align|rowspan|colspan|bgcolor)\s*=\s*\"?[^\"|]*\"?", c)]
+        clube = cels[0] if cels and not re.fullmatch(r"\d+(?:\s*\(\d+\))?", cels[0]) else None
+        nums = [int(re.match(r"\d+", c).group(0)) for c in cels if re.fullmatch(r"\d{1,2}(?:\s*\(\d+\))?", c)]
+        gols = nums[-1] if nums else gols_ant
+        if gols is None or not jog:
+            continue
+        gols_ant = gols
+        res.append((jog, clube, gols))
+    return res
+
+
+def _ficha(txt: str, campo: str) -> list[tuple[str, str | None, int]]:
+    """A ficha: "top_goalscorer = [[Cristian Rubén Menin]] (12)", "Alberto Cannini<br />Denis Iencinella<br />(17 goals)",
+    "miglior marcatore = '''Campionato'''<br />{{Bandiera|SMR}} [[Denis Iencinella]] (17)<br />... '''Play-off'''...": os
+    jogadores com os gols (só os do campeonato, antes do "Play-off")."""
+    m = re.search(rf"(?im)^\|\s*{campo}\s*=(.*)$", txt)
+    if not m:
+        return []
+    v = re.split(r"(?i)'''\s*play-?off", re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", m.group(1), flags=re.S | re.I))[0]
+    v = v.replace("'''", "").replace("''", "")
+    partes = [x for x in re.split(r"<br\s*/?>", v) if re.sub(r"\{\{[^{}]*\}\}", "", x).strip()]
+    res, sem = [], []
+    for x in partes:
+        x = re.sub(r"\{\{small\|([^{}]*)\}\}", r"\1", x)
+        g = re.search(r"\(\s*(\d+)(?:\s*goals?)?\s*\)", x)
+        nome = _nome_jog(re.sub(r"\(\s*\d+[^)]*\)", "", re.sub(FLAG, "", x, flags=re.I)))
+        if nome.lower() in ("campionato", "play-off", "playoff"):
+            nome = ""
+        if g:
+            for n in sem:   # ("Alberto Cannini<br />Denis Iencinella<br />(17 goals)": os gols valem para os de cima)
+                res.append((n, None, int(g.group(1))))
+            sem = []
+            if nome:
+                res.append((nome, None, int(g.group(1))))
+        elif nome:
+            sem.append(nome)
+    return res
+
+
+def _com_clube(ficha: list[tuple], tab: list[tuple]) -> list[tuple]:
+    """Os primeiros da ficha (sem o artilheiro das finais, "Enrico Cibelli (3)" em 2011/12), com o clube da tabela."""
+    return [(n, next((c for n2, c, _ in tab if mesmo(n, n2, ARTILHEIROS_APELIDOS)), None), g)
+            for n, _, g in topo_lista(ficha)]
+
+
+def wiki_en_temporada(t: str) -> list[tuple[str, list[tuple]]]:
+    arq = DADOS / "wikipedia" / f"{wiki_titulo(t)}.wiki"
+    if not arq.exists():
+        return []
+    txt = arq.read_text(encoding="utf-8")
+    tb = tabela_da_secao(txt, r"top (?:goal)?scorers?")
+    tab = _linhas_tabela(tb) if tb else []
+    fonte = f"Wikipédia ({wiki_titulo(t)})"
+    res = []
+    fi = _ficha(txt, r"top_?goal_?scorer")
+    if fi:
+        res.append((fonte + " ficha", _com_clube(fi, tab)))
+    if tab:
+        res.append((fonte + " tabela Top scorers", topo_lista(tab)))
+    return res
+
+
+def lista_en() -> dict[str, list[tuple]]:
+    """A tabela "Top scorers" do artigo "Campionato Sammarinese di Calcio": temporada -> [(jogador, célula do clube,
+    gols)], com os empatados de uma célula (separados por <br />) casados um a um com os clubes."""
+    txt = (DADOS / "wikipedia" / "Campionato Sammarinese di Calcio.wiki").read_text(encoding="utf-8")
+    tb = tabela_da_secao(txt, r"top scorers") or ""
+    res: dict[str, list] = {}
+    for bloco in re.split(r"\n\|-[^\n]*", tb)[1:]:
+        m = re.search(r"\[\[(\d{4})[–-](\d{2})\s+Campionato[^\]]*\]\]'*", bloco)
+        if not m:
+            continue
+        t = f"{m.group(1)}/{m.group(2)}"
+        b = re.sub(r"\n\|\}.*$", "", _limpo(bloco[m.end():]), flags=re.S)   # (a última linha vem com o fim da tabela)
+        cels = [c.strip() for c in re.split(r"\n\||\|\|", b) if c.strip()]
+        cels = [re.sub(r"^(?:align=\"?\w+\"?|bgcolor=\w+|style=\"[^\"]*\")\s*\|", "", c).strip() for c in cels]
+        if len(cels) < 3:
+            continue
+        jogs = [x for x in re.split(r"<br\s*/?>", cels[0]) if re.sub(FLAG, "", x, flags=re.I).strip()]
+        cls = [x for x in re.split(r"<br\s*/?>", cels[1]) if x.strip()]
+        g = re.search(r"\d+", cels[-1])
+        if not g:
+            continue
+        for k, j in enumerate(jogs):
+            res.setdefault(t, []).append((_nome_jog(re.sub(FLAG, "", j, flags=re.I)),
+                                          cls[k] if k < len(cls) else None, int(g.group(0))))
+    return res
+
+
+def it_arquivo(t: str) -> Path:
+    a = int(t[:4])
+    nome = f"Campionato sammarinese di calcio {a}-{a + 1}" if a < 2012 else f"Campionato Sammarinese {a}-{a + 1}"
+    return DADOS / "wikipedia-it" / f"{nome}.wiki"
+
+
+def wiki_it_temporada(t: str) -> list[tuple[str, list[tuple]]]:
+    """O artigo da temporada na Wikipédia em italiano: o "miglior marcatore" da ficha e a "Classifica marcatori" (o modelo
+    {{Classifica marcatori|reti=..|nome=..|squadra=..}} ou, em 2007/08, a lista "; 12 goal" / "* jogador ''(clube)''" dos
+    dois grupos)."""
+    arq = it_arquivo(t)
+    if not arq.exists():
+        return []
+    txt = arq.read_text(encoding="utf-8")
+    fonte = f"Wikipédia (it) ({arq.stem})"
+    tab = []
+    m = re.search(r"(?im)^==+\s*classifica marcatori[^=\n]*==+", txt)
+    if m:
+        prox = re.search(r"(?m)^==\s*[^=]", txt[m.end():])
+        sec = txt[m.end():m.end() + prox.start()] if prox else txt[m.end():]
+        for x in re.finditer(r"\{\{Classifica marcatori\|((?:\{\{[^{}]*\}\}|[^{}])*)\}\}", sec):
+            campos = dict(re.findall(r"(\w+)\s*=\s*((?:\{\{[^{}]*\}\}|\[\[[^\]]*\]\]|[^|])*)", x.group(1)))
+            if campos.get("reti", "").strip().isdigit() and campos.get("nome"):
+                tab.append((_nome_jog(campos["nome"]), campos.get("squadra"), int(campos["reti"])))
+        gols = None
+        for ln in sec.split("\n"):   # (2007/08)
+            mg = re.match(r"^;\s*(\d+)\s*goal", ln.strip())
+            if mg:
+                gols = int(mg.group(1))
+                continue
+            mj = re.match(r"^\*\s*(.*?)\s*''\((.*)\)''", ln.strip())
+            if mj and gols:
+                tab.append((_nome_jog(re.sub(FLAG, "", mj.group(1), flags=re.I)), mj.group(2), gols))
+    res = []
+    fi = _ficha(txt, r"miglior marcatore")
+    if fi:
+        res.append((fonte + " ficha", _com_clube(fi, tab)))
+    if tab:
+        res.append((fonte + " Classifica marcatori", topo_lista(tab)))
+    return res
+
+
+def rsssf_artilheiro(t: str) -> list[tuple]:
+    """"Topscorer: Stefano De Luigi (Faetano) 13" (1990/91); "Topscorer:" e, embaixo, "Davide Vanucci (Virtus)   21"
+    (1997/98) ou "Gualtieri [Pennarossa]  21" (1998/99, um por grupo); "Topscorers:" e "19 Matteo Pazzaglia   Montevito"
+    (2004/05: fica a lista da temporada inteira, não a da "regular season"); "GOALSCORERS (Regular season):" e "Damiano
+    Vannucci           Virtus         15(3)" (2003/04)."""
+    arq = DADOS / "rsssf" / f"{rsssf_nome(t)}.html"
+    if not arq.exists():
+        return []
+    linhas = texto_rsssf(arq).split("\n")
+    listas = []
+    for i, l in enumerate(linhas):
+        m = re.match(r"(?i)^\s*(topscorers?|goalscorers)\b\s*(\(regular season\))?\s*:\s*(.*)$", l)
+        if not m:
+            continue
+        lista = [m.group(3)] if m.group(3).strip() else []
+        k = i + 1
+        while k < len(linhas) and len(lista) < 12:
+            x = linhas[k]
+            if re.match(r"(?i)^\s*(girone|cup|serie|championship|topscorer|goalscorer|nb\b)", x):
+                break
+            if not x.strip() and lista and k + 1 < len(linhas) and not linhas[k + 1].strip():
+                break
+            if x.strip():
+                lista.append(x)
+            k += 1
+        lidos = []
+        for x in lista:
+            x = x.strip()
+            a = re.match(r"^(\d+)\s+(\S.*?)\s{2,}(\S.*)$", x)                                  # 19 Matteo Pazzaglia   Montevito
+            b = re.match(r"^(\S.*?)\s*[(\[]([^)\]]+)[)\]]\s*-?\s*(\d+)$", x)                  # De Luigi (Faetano) 13
+            c = re.match(r"^(\S.*?)\s{2,}(\S.*?)\s{2,}(\d+)(?:\(\d+\))?(?:\s*\[.*\])?$", x)   # Vannucci  Virtus  15(3)
+            if a:
+                lidos.append((a.group(2), a.group(3).strip(), int(a.group(1))))
+            elif b:
+                lidos.append((b.group(1), b.group(2), int(b.group(3))))
+            elif c:
+                lidos.append((c.group(1), c.group(2), int(c.group(3))))
+        listas.append((bool(m.group(2)), lidos))
+    # (a lista da temporada inteira vale mais que a da fase regular; as de cada grupo, de 1998/99, juntas)
+    inteiras = [x for regular, lst in listas if not regular for x in lst]
+    return topo_lista(inteiras or [x for _, lst in listas for x in lst])
+
+
+def artilheiros(tab: dict, ocorr: dict) -> list[dict]:
+    en_l = lista_en()
+    da_liga = defaultdict(set)
+    for x in tab["classificacao_final"]:
+        da_liga[x["temporada"]].add(x["clube"])
+    res = []
+    for t in TEMPORADAS:
+        fontes = []
+        for f, lst in wiki_en_temporada(t):
+            fontes.append({"site": "wiki-en", "fonte": f, "artilheiros": lst})
+        fontes.append({"site": "wiki-en", "fonte": "Wikipédia (Campionato Sammarinese di Calcio, Top scorers)",
+                       "artilheiros": en_l.get(t, [])})
+        for f, lst in wiki_it_temporada(t):
+            fontes.append({"site": "wiki-it", "fonte": f, "artilheiros": lst})
+        fontes.append({"site": "rsssf", "fonte": f"RSSSF ({rsssf_nome(t)}.html, Topscorer)", "artilheiros": rsssf_artilheiro(t)})
+        arq_og = next(iter(sorted((DADOS / "ogol" / "artilheiros").glob(f"artilheiros_{t.replace('/', '-')}_*.html"))),
+                      Path("-"))
+        fontes.append({"site": "ogol", "fonte": "ogol (estatísticas da edição)", "artilheiros": topo_lista(ler_ogol(arq_og))})
+        fontes.append({"site": "tm", "fonte": "transfermarkt (torschuetzenliste)",
+                       "artilheiros": topo_lista(ler_tm(DADOS / "transfermarkt" / f"tm_{t.replace('/', '-')}.html"))})
+        fontes = [f for f in fontes if f["artilheiros"]]
+        for f in fontes:   # (o nome da mesma pessoa com outra grafia)
+            f["artilheiros"] = [(ARTILHEIROS_APELIDOS.get(j, j), c, g) for j, c, g in f["artilheiros"]]
+        escolhidos, oc = votar(fontes, ARTILHEIROS_APELIDOS)
+        ocorr[t].extend(oc)
+        cs = da_liga.get(t, set())
+        for x in escolhidos:
+            # o nome: o da 1ª fonte (na ordem acima) que traz o jogador; o clube: o que mais sites dão a ele (com
+            # qualquer número de gols), entre os da classificação da temporada; no empate, o da 1ª fonte
+            mesmos = [(f["site"], a) for f in fontes for a in f["artilheiros"]
+                      if mesmo(a[0], x["jogador"], ARTILHEIROS_APELIDOS)]
+            nome = mesmos[0][1][0] if mesmos else x["jogador"]
+            por_site: dict[str, set] = {}   # (um voto por site: o artigo e a lista da liga na mesma Wikipédia contam um só)
+            for site, a in mesmos:
+                c = clube_art(a[1], t)
+                if c and clubes.exibicao(c) in cs:
+                    por_site.setdefault(c, set()).add(site)
+            votos = Counter({k: len(v) for k, v in por_site.items()})
+            c = votos.most_common(1)[0][0] if votos else None
+            outros = {clubes.exibicao(k) for k in votos} - ({clubes.exibicao(c)} if c else set())
+            if len(votos) > 1 and votos.most_common(2)[0][1] == votos.most_common(2)[1][1]:
+                ocorr[t].append(f"artilheiro {nome}: as fontes de sites diferentes dão clubes diferentes em igual número "
+                                f"({', '.join(sorted(clubes.exibicao(k) for k in votos))}); fica {clubes.exibicao(c)}")
+            elif outros:
+                ocorr[t].append(f"artilheiro {nome}: clube {clubes.exibicao(c)} (outras fontes: {', '.join(sorted(outros))})")
+            if c is None:
+                ocorr[t].append(f"artilheiro {nome}: sem o clube (nenhuma fonte dá um clube da temporada)")
+            if len(nome.split()) == 1:
+                ocorr[t].append(f"artilheiro {nome}: a fonte dá só o sobrenome ({', '.join(x['fontes'])})")
+            if t == "1998/99":
+                ocorr[t].append("artilheiro: a RSSSF dá o de cada grupo (Gualtieri, Pennarossa, 21 gols, no grupo A; Renzi, "
+                                "Tre Penne, 22, no B); fica o de mais gols")
+            dois = next((v for (a_, j_), v in DOIS_CLUBES.items() if a_ == arq_og.name and mesmo(j_, nome)), None)
+            if dois:
+                ocorr[t].append(f"artilheiro {nome}: jogou por dois clubes na temporada (ogol: {', '.join(dois)}); fica "
+                                f"{clubes.exibicao(c) if c else '(nenhum)'}, o clube que as fontes dão")
+            res.append({"temporada": t, "jogador": nome, "clube": clubes.exibicao(c) if c else None, "gols": x["gols"],
+                        "fonte": " + ".join(x["fontes"])})
+    return res
+
+
 # ------------------------------------------------------------------ principal
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -1300,6 +1608,18 @@ def main() -> None:
                 j["obs"].append(f"a RSSSF dá a data {j['data_rs']} (fica a do ogol)")
             if j.get("data_wiki"):
                 j["obs"].append("data da ficha da Wikipédia")
+            iv = fs["rs"].get("intervalo") if "rs" in fs else None
+            if iv:   # D-228 (Guilherme, 25/12/2026): a RSSSF dá só o intervalo de datas ("[Mar 1,2]", "[May 24,26]")
+                N_D228["sob intervalo"] += 1
+                if not j["data"]:
+                    j["obs"].append(rsssf_smr.texto_intervalo(iv))
+                    N_D228["sem data"] += 1
+                else:
+                    N_D228["data exata de outra fonte"] += 1
+                    if not iv[0] <= j["data"] <= iv[1]:
+                        N_D228["fora do intervalo"] += 1
+                        j["obs"].append(f"a RSSSF dá só o intervalo (entre {rsssf_smr.dias_intervalo(iv)}); a data "
+                                        f"{'da ficha da Wikipédia' if j.get('data_wiki') else 'do ogol'}, que fica, cai fora dele")
             if j.get("nota_wiki"):
                 j["obs"].append("nota da matriz da Wikipédia: \"" + j["nota_wiki"] + "\"")
             tab["partidas"].append({
@@ -1390,7 +1710,7 @@ def main() -> None:
     if faltam:
         raise SystemExit(f"clubes da classificação fora do clubes.csv: {faltam}")
     tab["paises"] = [{"codigo": "SMR", "nome": "San Marino", "confederacao": "UEFA"}]
-    tab["artilheiros"] = []
+    tab["artilheiros"] = artilheiros(tab, ocorr)
     if SEM_TRADUCAO:
         raise SystemExit("notas das tabelas sem tradução (pôr no MANUAL do notas_wiki.py): " + "; ".join(f"{t} {k}" for t, k in SEM_TRADUCAO))
     gravar(PACOTE, COMPETICAO, tab)
@@ -1451,6 +1771,7 @@ def formato(t: str, etapas: list[dict], po: list[dict]) -> str:
 
 
 def relatorio(linhas, ocorr, tab, criterios) -> None:
+    ocorr_rel = ocorr
     jogos = len(tab["partidas"])
     gols = sum(int(x["gols_mandante"] or 0) + int(x["gols_visitante"] or 0) for x in tab["partidas"])
     com_data = sum(1 for x in tab["partidas"] if x["data"])
@@ -1487,9 +1808,24 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         + ". A RSSSF dá as datas desde 1998/99 (menos as rodadas de dois dias, como \"[Dec 8, 9]\", e alguns jogos do "
         "play-off); antes, só a da 1ª rodada de 1985/86 e a de algumas finais. Em 2010/11 e 2011/12 a RSSSF só tem as tabelas e o play-off, e a base é a matriz da "
         "Wikipédia (sem datas). A hora só vem do ogol (2008/09, só a fase de grupos; 2012/13; desde 2018/19).",
+        f"- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** {N_D228['sob intervalo']} jogos com só o intervalo de "
+        "datas na RSSSF (as rodadas de dois dias, como \"Round 16 [Mar 8,9]\" ou \"[Dec 8, 9]\", e os jogos do play-off "
+        f"de 2000/01 a 2002/03, como \"[May 24,26]\"): {N_D228['sem data']} sem data, com \"data entre ... (a página dá só o "
+        f"intervalo)\" na observação, e {N_D228['data exata de outra fonte']} com a data exata de outra fonte (a ficha "
+        f"football box da Wikipédia ou o ogol; {N_D228['fora do intervalo']} fora do intervalo).",
         f"- **Autores dos gols:** {autores} gols, das rodadas da RSSSF (quase todos de 2004/05; nas outras temporadas, só "
         "alguns jogos), quando a conta fecha com o placar. A ESPN não tem a liga e o ogol não foi usado para as fichas. Sem "
         "cartões.",
+        f"- **Artilheiros (ajuste de 25/12/2026):** {len({a['temporada'] for a in tab['artilheiros']})} temporadas, pelo voto "
+        "das fontes (duas de sites diferentes que concordam valem contra uma; `artilheiros`): a Wikipédia em inglês (a ficha "
+        "e a tabela \"Top scorers\" de cada temporada e a lista do artigo da liga), a Wikipédia em italiano (a ficha e a "
+        "\"Classifica marcatori\", em `data/coleta/smr-1/wikipedia-it/`), a RSSSF (só em 1990/91, 1997/98, 1998/99, 2003/04 e "
+        "2004/05), o ogol (desde 2019/20) e o transfermarkt (desde 2013/14). Sem nenhuma fonte em "
+        + ", ".join(t for t in TEMPORADAS if t not in {a["temporada"] for a in tab["artilheiros"]} and
+                    not any(o.startswith("artilheiro: as fontes divergem") for o in ocorr_rel.get(t, [])))
+        + "; com as fontes divergentes e nenhuma versão com dois sites (fica sem artilheiro, com as versões nas "
+        "ocorrências): " + ", ".join(t for t in TEMPORADAS if any(o.startswith("artilheiro: as fontes divergem")
+                                                                    for o in ocorr_rel.get(t, []))) + ".",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

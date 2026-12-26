@@ -1115,11 +1115,13 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1996/97
 
-- 24 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Rapid Viena x Austria Viena, ogol 1996-08-11, RSSSF 1996-08-10)
+- 64 jogos de rodadas com só o intervalo de datas na RSSSF ("[Sep 14,15]"): fica o dia exato do ogol (D-228); 1 fora do intervalo (Admira Wacker x VÖEST Linz, 1997-03-11)
+- 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: SV Ried x Red Bull Salzburg, ogol 1996-08-25, RSSSF 1996-08-24)
 
 ### 1997/98
 
-- 29 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Red Bull Salzburg x Rapid Viena, ogol 1997-07-27, RSSSF 1997-07-26)
+- 95 jogos de rodadas com só o intervalo de datas na RSSSF ("[Sep 14,15]"): fica o dia exato do ogol (D-228); 0 fora do intervalo
+- 6 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Sturm Graz x Rapid Viena, ogol 1997-08-31, RSSSF 1997-08-30)
 
 ### 1998/99
 
@@ -1285,4 +1287,5 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).
-- **Datas conferidas:** cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
+- **Datas conferidas:** cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
+- **Rodadas com só o intervalo de datas na RSSSF** ("Round 9 [Sep 14,15]", 159 jogos de 1996/97 e 1997/98; D-228): todos ficam com o dia exato do ogol; o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.

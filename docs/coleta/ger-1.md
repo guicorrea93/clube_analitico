@@ -9,12 +9,13 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 **Fontes:**
 - engsoccerdata (GitHub jalapic/engsoccerdata, licença GPL >= 2): base dos jogos, 1963/64-2024/25;
 - football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
-- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-ger-1/` para os escudos;
+- ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-ger-1/` para os escudos; hora onde faltam a da ESPN e a do football-data (PE-55);
 - ESPN (liga `ger.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
+- transfermarkt: autores dos gols que faltam (DE-010) e, em 1963/64 e de 1980/81 a 2000/01, a hora do calendário, só para conferir a do ogol (PE-55; em `data/coleta/ger-1/transfermarkt/`);
 - RSSSF: tabela final de cada temporada e lista de artilheiros de cada temporada (com o clube); até 1962/63, os jogos da fase final (tablesd/duit1903.html ... duit1944.html e duithist4763.html) e a lista de campeões (duitchamp.html);
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista de campeões (com os gols do artilheiro); até 1962/63, a ficha das partidas com "football box" (estádio, público, árbitro, gols com minuto).
 
-**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Berlim). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
+**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Berlim): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 0, saldo de gols em 57, média de gols em 6); é ele que ordena a classificação rodada a rodada.
 
@@ -144,6 +145,40 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 | 2023/24 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 985 | 985 | 2 / 0 | Bayer Leverkusen | — |
 | 2024/25 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 959 | 957 | 2 / 0 | Bayern de Munique | — |
 | 2025/26 | engsoccerdata + ogol + football-data + ESPN + RSSSF + Wikipédia | 18 | 306 (306) | 990 | 990 | 2 / 0 | Bayern de Munique | — |
+
+## Hora do ogol onde faltava (PE-55)
+
+Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
+
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
+|---|---|---|---|---|---|---|---|
+| 1963/64 | 8 | 7 | 0 | 0,0% | transfermarkt | 0 | — |
+| 1972/73 | 1 | 0 | 0 | — | — | 0 | — |
+| 1977/78 | 1 | 0 | 0 | — | — | 0 | — |
+| 1980/81 | 148 | 144 | 142 | 98,6% | transfermarkt | 146 | 2 |
+| 1981/82 | 294 | 285 | 279 | 97,9% | transfermarkt | 288 | 6 |
+| 1982/83 | 300 | 290 | 285 | 98,3% | transfermarkt | 295 | 5 |
+| 1983/84 | 293 | 286 | 283 | 99,0% | transfermarkt | 290 | 3 |
+| 1984/85 | 303 | 303 | 290 | 95,7% | transfermarkt | 290 | 13 |
+| 1985/86 | 295 | 289 | 280 | 96,9% | transfermarkt | 286 | 9 |
+| 1986/87 | 296 | 282 | 260 | 92,2% | transfermarkt | 0 | — |
+| 1987/88 | 291 | 281 | 271 | 96,4% | transfermarkt | 281 | 10 |
+| 1988/89 | 302 | 292 | 287 | 98,3% | transfermarkt | 297 | 5 |
+| 1989/90 | 297 | 281 | 262 | 93,2% | transfermarkt | 0 | — |
+| 1990/91 | 303 | 298 | 293 | 98,3% | transfermarkt | 298 | 5 |
+| 1991/92 | 375 | 364 | 345 | 94,8% | transfermarkt | 0 | — |
+| 1992/93 | 298 | 289 | 282 | 97,6% | transfermarkt | 291 | 7 |
+| 1993/94 | 306 | 297 | 293 | 98,7% | transfermarkt | 302 | 4 |
+| 1994/95 | 306 | 306 | 297 | 97,1% | transfermarkt | 297 | 9 |
+| 1995/96 | 303 | 303 | 290 | 95,7% | transfermarkt | 290 | 13 |
+| 1996/97 | 302 | 301 | 293 | 97,3% | transfermarkt | 294 | 8 |
+| 1997/98 | 304 | 304 | 299 | 98,4% | transfermarkt | 299 | 5 |
+| 1998/99 | 303 | 289 | 281 | 97,2% | transfermarkt | 295 | 8 |
+| 1999/00 | 303 | 303 | 301 | 99,3% | transfermarkt | 301 | 2 |
+| 2000/01 | 304 | 304 | 301 | 99,0% | transfermarkt | 301 | 3 |
+| 2001/02 | 1 | 301 | 300 | 99,7% | ESPN/football-data | 1 | 0 |
+
+Total: 5142 jogos ganharam a hora do ogol; 1095 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -413,6 +448,7 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 - 2 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 2 jogos (ex.: VfB Stuttgart x Werder Bremen: base 1964-03-30, ogol 1964-01-25); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Eintracht Braunschweig, Wikipédia Werder Bremen); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 8 jogos; o ogol bate com a outra fonte (transfermarkt) em 0 de 7 jogos conferidos (0,0%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1964/65
 
@@ -476,6 +512,7 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 
 - 1 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 3 jogos (ex.: Werder Bremen x Bor. Monchengladbach: base 1972-12-06, ogol 1972-12-13); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1973/74
 
@@ -501,6 +538,7 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 - 5 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 6 jogos (ex.: Eintracht Frankfurt x 1. FC Kaiserslautern: base 1977-10-01, ogol 1977-09-01); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 6 posições (ex.: RSSSF Fortuna Dusseldorf, Wikipédia VfB Stuttgart); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; não há outra fonte de hora local para conferir o ogol nesta temporada: fica sem hora
 
 ### 1978/79
 
@@ -521,102 +559,118 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 - 3 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 3 jogos (ex.: Arminia Bielefeld x Eintracht Frankfurt: base 1981-02-03, ogol 1981-01-24); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF 1. FC Nurnberg, Wikipédia Fortuna Dusseldorf); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 148 jogos; o ogol bate com a outra fonte (transfermarkt) em 142 de 144 jogos conferidos (98,6%): entra a hora do ogol em 146; 2 ficam sem hora, porque o transfermarkt dá outra: MSV Duisburg x TSV 1860 Munchen (1980-08-19: ogol 20:00, transfermarkt 19:30); VfL Bochum x 1. FC Kaiserslautern (1980-09-05: ogol 20:00, transfermarkt 19:30)
 
 ### 1981/82
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 294 jogos; o ogol bate com a outra fonte (transfermarkt) em 279 de 285 jogos conferidos (97,9%): entra a hora do ogol em 288; 6 ficam sem hora, porque o transfermarkt dá outra: Bayer Leverkusen x VfB Stuttgart (1981-11-28: ogol 20:00, transfermarkt 15:30); Werder Bremen x VfB Stuttgart (1981-12-19: ogol 20:00, transfermarkt 15:30); Borussia Dortmund x Karlsruher SC (1982-04-28: ogol 15:30, transfermarkt 20:00); Eintracht Frankfurt x SV Darmstadt 98 (1982-04-28: ogol 15:30, transfermarkt 20:00); MSV Duisburg x Bayern Munchen (1982-04-28: ogol 15:30, transfermarkt 20:00); VfB Stuttgart x Arminia Bielefeld (1982-04-28: ogol 15:30, transfermarkt 20:00)
 
 ### 1982/83
 
 - 4 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: FC Schalke 04 x Bayern Munchen: base 1982-12-05, ogol 1982-12-04); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 300 jogos; o ogol bate com a outra fonte (transfermarkt) em 285 de 290 jogos conferidos (98,3%): entra a hora do ogol em 295; 5 ficam sem hora, porque o transfermarkt dá outra: 1. FC Kaiserslautern x Hertha BSC (1982-08-20: ogol 19:30, transfermarkt 20:00); Borussia Dortmund x VfB Stuttgart (1982-08-20: ogol 20:00, transfermarkt 19:30); VfB Stuttgart x FC Schalke 04 (1982-08-24: ogol 15:30, transfermarkt 20:00); Borussia Dortmund x VfL Bochum (1982-11-19: ogol 20:00, transfermarkt 19:30); Borussia Dortmund x 1. FC Nurnberg (1983-03-11: ogol 20:00, transfermarkt 19:30)
 
 ### 1983/84
 
 - data diferente no ogol em 1 jogos (ex.: Eintracht Frankfurt x Bayer Leverkusen: base 1983-08-24, ogol 1984-08-24); fica a da base
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 293 jogos; o ogol bate com a outra fonte (transfermarkt) em 283 de 286 jogos conferidos (99,0%): entra a hora do ogol em 290; 3 ficam sem hora, porque o transfermarkt dá outra: Bayer 05 Uerdingen x Eintracht Frankfurt (1983-08-19: ogol 15:30, transfermarkt 20:00); Waldhof Mannheim x VfB Stuttgart (1984-02-04: ogol 15:30, transfermarkt 14:30); Bayer Leverkusen x Fortuna Dusseldorf (1984-03-31: ogol 15:30, transfermarkt 15:00)
 
 ### 1984/85
 
 - 4 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF VfL Bochum, Wikipédia FC Schalke 04); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 303 jogos; o ogol bate com a outra fonte (transfermarkt) em 290 de 303 jogos conferidos (95,7%): entra a hora do ogol em 290; 13 ficam sem hora, porque o transfermarkt dá outra: VfB Stuttgart x Waldhof Mannheim (1984-10-20: ogol 15:30, transfermarkt 17:00); Bayer Leverkusen x VfB Stuttgart (1984-11-30: ogol 20:00, transfermarkt 19:30); Werder Bremen x Bayern Munchen (1985-02-09: ogol 20:00, transfermarkt 15:30); VfL Bochum x FC Schalke 04 (1985-02-16: ogol 20:00, transfermarkt 15:30); Waldhof Mannheim x Werder Bremen (1985-03-09: ogol 14:30, transfermarkt 15:30); Eintracht Frankfurt x Bayern Munchen (1985-04-03: ogol 15:30, transfermarkt 20:00); FC Schalke 04 x Bayer 05 Uerdingen (1985-04-03: ogol 15:30, transfermarkt 20:00); Fortuna Dusseldorf x 1. FC Koln (1985-04-03: ogol 15:30, transfermarkt 20:00)...
 
 ### 1985/86
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 295 jogos; o ogol bate com a outra fonte (transfermarkt) em 280 de 289 jogos conferidos (96,9%): entra a hora do ogol em 286; 9 ficam sem hora, porque o transfermarkt dá outra: 1. FC Koln x Werder Bremen (1985-09-04: ogol 15:30, transfermarkt 20:00); 1. FC Nurnberg x Bayer Leverkusen (1985-09-04: ogol 15:30, transfermarkt 20:00); Hamburger SV x Bor. Monchengladbach (1985-09-04: ogol 15:30, transfermarkt 20:00); Hannover 96 x VfB Stuttgart (1985-09-04: ogol 15:30, transfermarkt 20:00); VfB Stuttgart x Hannover 96 (1986-02-08: ogol 15:30, transfermarkt 14:30); 1. FC Saarbrucken x VfB Stuttgart (1986-02-25: ogol 19:30, transfermarkt 20:00); Bayer Leverkusen x Borussia Dortmund (1986-03-21: ogol 20:00, transfermarkt 19:30); Hamburger SV x FC Schalke 04 (1986-04-15: ogol 15:30, transfermarkt 20:00)...
 
 ### 1986/87
 
 - 1 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: FC 08 Homburg x Hamburger SV: base 1987-04-15, ogol 1987-04-14); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 4 posições (ex.: RSSSF Werder Bremen, Wikipédia Borussia Dortmund); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 296 jogos; o ogol bate com a outra fonte (transfermarkt) em 260 de 282 jogos conferidos (92,2%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1987/88
 
 - ordem diferente entre RSSSF e Wikipédia em 8 posições (ex.: RSSSF 1. FC Koln, Wikipédia Bayern Munchen); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 291 jogos; o ogol bate com a outra fonte (transfermarkt) em 271 de 281 jogos conferidos (96,4%): entra a hora do ogol em 281; 10 ficam sem hora, porque o transfermarkt dá outra: Bayer Leverkusen x Borussia Dortmund (1987-11-13: ogol 20:00, transfermarkt 19:30); Bayer 05 Uerdingen x Karlsruher SC (1988-03-23: ogol 15:30, transfermarkt 20:00); Bayern Munchen x 1. FC Koln (1988-03-23: ogol 15:30, transfermarkt 20:00); Borussia Dortmund x Werder Bremen (1988-03-23: ogol 15:30, transfermarkt 20:00); Waldhof Mannheim x Eintracht Frankfurt (1988-03-23: ogol 15:30, transfermarkt 20:00); Bor. Monchengladbach x FC Schalke 04 (1988-05-03: ogol 15:30, transfermarkt 20:00); Borussia Dortmund x Bayer 05 Uerdingen (1988-05-03: ogol 15:30, transfermarkt 20:00); Eintracht Frankfurt x Werder Bremen (1988-05-03: ogol 15:30, transfermarkt 20:00)...
 
 ### 1988/89
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 302 jogos; o ogol bate com a outra fonte (transfermarkt) em 287 de 292 jogos conferidos (98,3%): entra a hora do ogol em 297; 5 ficam sem hora, porque o transfermarkt dá outra: FC St. Pauli x VfB Stuttgart (1988-08-26: ogol 20:00, transfermarkt 18:15); FC St. Pauli x 1. FC Kaiserslautern (1988-09-09: ogol 20:00, transfermarkt 17:45); Bayer Leverkusen x FC St. Pauli (1988-09-13: ogol 20:00, transfermarkt 17:45); FC St. Pauli x Borussia Dortmund (1988-10-22: ogol 15:00, transfermarkt 15:30); FC St. Pauli x Bayern Munchen (1988-11-05: ogol 14:30, transfermarkt 14:00)
 
 ### 1989/90
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF FC St. Pauli, Wikipédia 1. FC Kaiserslautern); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 297 jogos; o ogol bate com a outra fonte (transfermarkt) em 262 de 281 jogos conferidos (93,2%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1990/91
 
 - 1 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: Hertha BSC x Hamburger SV: base 1991-04-26, ogol 1991-04-20); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Hamburger SV, Wikipédia Eintracht Frankfurt); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 303 jogos; o ogol bate com a outra fonte (transfermarkt) em 293 de 298 jogos conferidos (98,3%): entra a hora do ogol em 298; 5 ficam sem hora, porque o transfermarkt dá outra: Bayer Leverkusen x 1. FC Koln (1990-11-10: ogol 15:30, transfermarkt 15:00); Hamburger SV x Werder Bremen (1991-03-15: ogol 15:30, transfermarkt 20:00); Bayern Munchen x Fortuna Dusseldorf (1991-04-02: ogol 15:30, transfermarkt 20:00); Hertha BSC x VfL Bochum (1991-04-02: ogol 15:30, transfermarkt 20:00); Werder Bremen x 1. FC Nurnberg (1991-04-17: ogol 15:30, transfermarkt 20:00)
 
 ### 1991/92
 
 - a base para em 25/04/1992 (faltam as 4 últimas rodadas da temporada de 20 clubes, depois da reunificação): os 40 jogos entram pelo ogol, e as tabelas da RSSSF e da Wikipédia fecham com o conjunto
 - a base não fecha nesta temporada (340 jogos): montada pelo calendário do ogol (380 jogos), com 340 jogos da base
 - 40 jogos só no ogol, que entram com o placar do ogol: Werder Bremen 1-1 Hamburger SV (1992-04-28); 1. FC Kaiserslautern 2-2 Werder Bremen (1992-05-01); 1. FC Nurnberg 1-0 Bayer Leverkusen (1992-05-01); Bayern Munchen 5-2 SG Wattenscheid 09 (1992-05-01); 1. FC Koln 3-1 Hansa Rostock (1992-05-02); Borussia Dortmund 2-2 Bor. Monchengladbach (1992-05-02) ...
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 375 jogos; o ogol bate com a outra fonte (transfermarkt) em 345 de 364 jogos conferidos (94,8%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 1992/93
 
 - resultado do tribunal: Bayer 05 Uerdingen x Eintracht Frankfurt fica 2-0 (em campo, 2-5) — o Frankfurt escalou 4 estrangeiros; a DFB deu o 2-0 ao Uerdingen
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF SG Wattenscheid 09, Wikipédia 1. FC Nurnberg); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 298 jogos; o ogol bate com a outra fonte (transfermarkt) em 282 de 289 jogos conferidos (97,6%): entra a hora do ogol em 291; 7 ficam sem hora, porque o transfermarkt dá outra: Bor. Monchengladbach x VfL Bochum (1992-08-22: ogol 15:00, transfermarkt 15:30); Hamburger SV x 1. FC Nurnberg (1992-08-25: ogol 15:30, transfermarkt 20:00); SG Wattenscheid 09 x Bayer Leverkusen (1992-11-27: ogol 20:00, transfermarkt 19:30); SG Wattenscheid 09 x Dynamo Dresden (1993-03-19: ogol 19:30, transfermarkt 20:00); VfB Stuttgart x Bayer 05 Uerdingen (1993-04-03: ogol 15:30, transfermarkt 14:30); Bayer 05 Uerdingen x FC Schalke 04 (1993-05-01: ogol 20:00, transfermarkt 15:30); Karlsruher SC x Bayern Munchen (1993-05-23: ogol 18:00, transfermarkt 20:15)
 
 ### 1993/94
 
 - Dynamo Dresden: 4 pontos a menos (licença); a Wikipédia desconta, a tabela da RSSSF não
 - tabela publicada x jogos (RSSSF) — Dynamo Dresden tabela [34, 10, 14, 10, 33, 44, 34] jogos [34, 10, 14, 10, 33, 44, 30]
 - ordem diferente entre RSSSF e Wikipédia em 6 posições (ex.: RSSSF Borussia Dortmund, Wikipédia Bayer Leverkusen); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 293 de 297 jogos conferidos (98,7%): entra a hora do ogol em 302; 4 ficam sem hora, porque o transfermarkt dá outra: Eintracht Frankfurt x Bor. Monchengladbach (1993-11-27: ogol 20:00, transfermarkt 15:30); SC Freiburg x Bayern Munchen (1993-11-27: ogol 20:00, transfermarkt 15:30); VfB Stuttgart x Werder Bremen (1993-11-27: ogol 20:00, transfermarkt 15:30); 1. FC Koln x Hamburger SV (1994-04-15: ogol 20:00, transfermarkt 19:30)
 
 ### 1994/95
 
 - resultado do tribunal: Eintracht Frankfurt x Bayern Munchen fica 2-0 (em campo, 2-5) — o Bayern escalou 4 amadores; a DFB deu o 2-0 ao Frankfurt
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 306 jogos; o ogol bate com a outra fonte (transfermarkt) em 297 de 306 jogos conferidos (97,1%): entra a hora do ogol em 297; 9 ficam sem hora, porque o transfermarkt dá outra: 1. FC Kaiserslautern x Eintracht Frankfurt (1994-08-23: ogol 21:15, transfermarkt 20:15); Bayer Leverkusen x Eintracht Frankfurt (1994-08-28: ogol 15:30, transfermarkt 18:00); MSV Duisburg x Bayern Munchen (1994-09-02: ogol 20:00, transfermarkt 19:30); SC Freiburg x Werder Bremen (1994-09-02: ogol 20:00, transfermarkt 19:30); Hamburger SV x VfL Bochum (1994-10-09: ogol 15:30, transfermarkt 18:00); MSV Duisburg x Hamburger SV (1994-10-30: ogol 15:30, transfermarkt 18:00); Borussia Dortmund x Werder Bremen (1994-11-06: ogol 18:00, transfermarkt 20:00); Werder Bremen x Borussia Dortmund (1995-05-07: ogol 18:00, transfermarkt 20:00)...
 
 ### 1995/96
 
 - placar diferente no ogol — Bayer 05 Uerdingen x Eintracht Frankfurt (1995-08-19): base 1-1, ogol 0-2
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF FC St. Pauli, Wikipédia Bayer Leverkusen); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 303 jogos; o ogol bate com a outra fonte (transfermarkt) em 290 de 303 jogos conferidos (95,7%): entra a hora do ogol em 290; 13 ficam sem hora, porque o transfermarkt dá outra: Hansa Rostock x Bayern Munchen (1995-11-10: ogol 20:00, transfermarkt 19:30); Werder Bremen x 1. FC Koln (1995-12-01: ogol 15:30, transfermarkt 20:00); 1. FC Koln x Hansa Rostock (1995-12-10: ogol 18:00, transfermarkt 15:30); Werder Bremen x SC Freiburg (1996-03-15: ogol 20:00, transfermarkt 19:30); VfB Stuttgart x Borussia Dortmund (1996-03-16: ogol 15:30, transfermarkt 20:00); Bor. Monchengladbach x Bayern Munchen (1996-04-07: ogol 18:00, transfermarkt 20:00); Hansa Rostock x Bayer 05 Uerdingen (1996-04-09: ogol 20:00, transfermarkt 19:30); Hamburger SV x SC Freiburg (1996-04-10: ogol 15:30, transfermarkt 20:00)...
 
 ### 1996/97
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF Hansa Rostock, Wikipédia Arminia Bielefeld); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 302 jogos; o ogol bate com a outra fonte (transfermarkt) em 293 de 301 jogos conferidos (97,3%): entra a hora do ogol em 294; 8 ficam sem hora, porque o transfermarkt dá outra: Bayern Munchen x VfL Bochum (1996-08-21: ogol 18:30, transfermarkt 19:30); Fortuna Dusseldorf x VfL Bochum (1996-10-13: ogol 15:30, transfermarkt 18:00); SC Freiburg x Borussia Dortmund (1997-03-08: ogol 15:00, transfermarkt 15:30); Bayer Leverkusen x Bayern Munchen (1997-03-09: ogol 18:00, transfermarkt 19:00); FC St. Pauli x Borussia Dortmund (1997-03-27: ogol 19:30, transfermarkt 20:00); MSV Duisburg x Hamburger SV (1997-03-27: ogol 20:00, transfermarkt 19:30); Bayer Leverkusen x Werder Bremen (1997-04-25: ogol 19:30, transfermarkt 20:00); MSV Duisburg x TSV 1860 Munchen (1997-04-25: ogol 20:00, transfermarkt 19:30)
 
 ### 1997/98
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 304 jogos; o ogol bate com a outra fonte (transfermarkt) em 299 de 304 jogos conferidos (98,4%): entra a hora do ogol em 299; 5 ficam sem hora, porque o transfermarkt dá outra: MSV Duisburg x Hansa Rostock (1997-10-15: ogol 20:00, transfermarkt 19:30); MSV Duisburg x Bor. Monchengladbach (1997-10-31: ogol 20:00, transfermarkt 19:30); Karlsruher SC x TSV 1860 Munchen (1997-12-13: ogol 14:30, transfermarkt 15:30); FC Schalke 04 x Bayern Munchen (1998-03-08: ogol 18:45, transfermarkt 19:45); Bayern Munchen x Bayer Leverkusen (1998-04-26: ogol 19:45, transfermarkt 18:00)
 
 ### 1998/99
 
 - ordem diferente entre RSSSF e Wikipédia em 6 posições (ex.: RSSSF FC Schalke 04, Wikipédia TSV 1860 Munchen); fica a da Wikipédia
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 303 jogos; o ogol bate com a outra fonte (transfermarkt) em 281 de 289 jogos conferidos (97,2%): entra a hora do ogol em 295; 8 ficam sem hora, porque o transfermarkt dá outra: Eintracht Frankfurt x 1. FC Nurnberg (1998-09-27: ogol 15:30, transfermarkt 18:00); Hansa Rostock x Werder Bremen (1998-10-03: ogol 20:00, transfermarkt 15:30); Bayern Munchen x Borussia Dortmund (1998-10-04: ogol 18:00, transfermarkt 20:00); MSV Duisburg x VfB Stuttgart (1998-10-04: ogol 20:00, transfermarkt 18:00); 1. FC Nurnberg x FC Schalke 04 (1999-03-05: ogol 20:30, transfermarkt 20:00); MSV Duisburg x Hansa Rostock (1999-03-05: ogol 19:00, transfermarkt 19:30); VfB Stuttgart x MSV Duisburg (1999-04-03: ogol 20:00, transfermarkt 15:30); Bayern Munchen x Hertha BSC (1999-05-09: ogol 15:30, transfermarkt 18:00)
 
 ### 1999/00
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 303 jogos; o ogol bate com a outra fonte (transfermarkt) em 301 de 303 jogos conferidos (99,3%): entra a hora do ogol em 301; 2 ficam sem hora, porque o transfermarkt dá outra: Bayer Leverkusen x SpVgg Unterhaching (1999-12-18: ogol 17:30, transfermarkt 15:30); SpVgg Unterhaching x Eintracht Frankfurt (2000-02-06: ogol 15:30, transfermarkt 17:30)
 
 ### 2000/01
 
-- sem ocorrências
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 304 jogos; o ogol bate com a outra fonte (transfermarkt) em 301 de 304 jogos conferidos (99,0%): entra a hora do ogol em 301; 3 ficam sem hora, porque o transfermarkt dá outra: SpVgg Unterhaching x VfL Wolfsburg (2000-10-15: ogol 15:30, transfermarkt 17:30); Bayer Leverkusen x 1. FC Kaiserslautern (2000-11-26: ogol 18:00, transfermarkt 17:30); TSV 1860 Munchen x SpVgg Unterhaching (2000-11-26: ogol 17:30, transfermarkt 18:00)
 
 ### 2001/02
 
 - ESPN com 305 de 306 jogos (ex. sem ESPN: Bayern Munchen x 1. FC Kaiserslautern, 2001-10-20)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 300 de 301 jogos conferidos (99,7%): entra a hora do ogol em 1
 - gols da ESPN não batem com o placar — VfB Stuttgart 2-0 FC St. Pauli: ESPN 3-0 (descartados)
 
 ### 2002/03
@@ -729,11 +783,14 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 
 ### 2024/25
 
+- hora diferente na ESPN (20:45) e no football-data (20:30): Borussia Dortmund x Bayer Leverkusen (2025-01-10); fica 20:30 (o ogol dá a mesma)
 - gols da ESPN não batem com o placar — 1. FC Union Berlin 0-2 VfL Bochum: ESPN 1-1 (descartados)
 
 ### 2025/26
 
 - VfL Wolfsburg rebaixado: 16º, perdeu o play-off para o SC Paderborn (0-0 em Wolfsburg, 1-2 em Paderborn; Wikipédia)
+- hora diferente na ESPN (15:45) e no football-data (15:30): Bor. Monchengladbach x Bayern Munchen (2025-10-25); fica 15:30 (o ogol dá a mesma)
+- hora diferente na ESPN (20:40) e no football-data (20:30): 1. FSV Mainz 05 x Hamburger SV (2026-02-20); fica 20:30 (o ogol dá a mesma)
 
 ## Identidade dos clubes
 

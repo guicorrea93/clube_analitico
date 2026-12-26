@@ -8,9 +8,10 @@ Fontes (cada uma numa pasta de data/coleta/mkd-1/):
          (tablesf/fyrom93.html ... fyrom09.html, fyrom2010.html ... fyrom2019.html, tablesn/nmkd2020.html ... nmkd2026.html).
   wiki   Wikipédia em inglês: artigo de cada temporada ("1992–93 Macedonian First Football League" ...; 1999/00 é
          "1999–2000 ..."), com os modelos de tabela, e o artigo da liga.
+  transfermarkt  calendário da 2025/26 (gesamtspielplan, MAZ1): a 2ª fonte da hora dos 4 jogos de 15/03/2026
+                 (25/12/2026).
 A ESPN ("mkd.1", "mac.1" e "fyr.1" respondem HTTP 400) e o football-data não têm a liga macedônia.
-
-Uso: python coleta/mkd-1/baixar.py ogol rsssf wiki
+Uso: python coleta/mkd-1/baixar.py ogol rsssf wiki transfermarkt
 """
 from __future__ import annotations
 
@@ -103,6 +104,14 @@ def ogol(faixa: str | None = None) -> None:
         js = calendario(ed_comp[r], int(r[:4]), cache)
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"ogol {t}: {len(js)} jogos, {sum(1 for j in js if j['rodada'])} com rodada", flush=True)
+
+
+def transfermarkt() -> None:
+    """transfermarkt (MAZ1): o calendário da 2025/26 (gesamtspielplan), a 2ª fonte de data e hora para a hora dos 4 jogos de 15/03/2026 que o ogol dá às 10:00
+    (25/12/2026). A página fica em data/coleta/mkd-1/transfermarkt/; o importador lê a data e a hora (Europe/Berlin)."""
+    url = f"https://www.transfermarkt.com/x/gesamtspielplan/wettbewerb/MAZ1?saison_id=2025"
+    d = pegar(url, DADOS / "transfermarkt" / "gesamtspielplan_2025.html", espera=3.0)
+    print(f"transfermarkt 2025/26: {len(d or b'')} bytes", flush=True)
 
 
 if __name__ == "__main__":

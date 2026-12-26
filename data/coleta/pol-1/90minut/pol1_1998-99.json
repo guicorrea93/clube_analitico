@@ -8,6 +8,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "24 lipca, 18:00 (8000)",
+"id_mecz": "69253",
+"linhas": [
+"Rafał Jarosz 12, Marian Janoszka 13 (k), 30, Józef Żymańczyk 16, Tomasz Fornalik 71"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -20,6 +24,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "25 lipca, 16:30 (2500)",
+"id_mecz": "69254",
+"linhas": [
+"Paweł Kryszałowicz 25, Dariusz Jackiewicz 90 - Krzysztof Piskuła 58"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -32,6 +40,10 @@
 "hora": "16:30",
 "publico": 1400,
 "resto": "25 lipca, 16:30 (1400)",
+"id_mecz": "69255",
+"linhas": [
+"Marcin Florek 76"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -44,6 +56,10 @@
 "hora": "19:00",
 "publico": 3000,
 "resto": "25 lipca, 19:00 (3000)",
+"id_mecz": "69256",
+"linhas": [
+"Marcin Mięciel 64 - Dariusz Żuraw 89"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -56,6 +72,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "25 lipca, 16:30 (3000)",
+"id_mecz": "69257",
+"linhas": [
+"Tomasz Moskal 75"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -68,6 +88,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "25 lipca, 16:30 (3000)",
+"id_mecz": "69258",
+"linhas": [
+"Rafał Niżnik 30, Tomasz Wieszczycki 49 - Arkadiusz Kampka 66, Michał Probierz 79 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -80,6 +104,10 @@
 "hora": "16:30",
 "publico": 9000,
 "resto": "26 lipca, 16:30 (9000)",
+"id_mecz": "69259",
+"linhas": [
+"Grzegorz Pater 34, Tomasz Kulawik 55 - Mirosław Staniek 77"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -92,6 +120,10 @@
 "hora": "19:00",
 "publico": 2300,
 "resto": "16 września, 19:00 (2300)",
+"id_mecz": "69301",
+"linhas": [
+"Krzysztof Bizacki 38 - Dariusz Lewandowski 3"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -104,6 +136,10 @@
 "hora": "18:00",
 "publico": 7000,
 "resto": "31 lipca, 18:00 (7000)",
+"id_mecz": "69260",
+"linhas": [
+"Jacek Chańko 38 - Sylwester Czereszewski 26, Marcin Mięciel 88"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -116,6 +152,10 @@
 "hora": "16:30",
 "publico": 8000,
 "resto": "1 sierpnia, 16:30 (8000)",
+"id_mecz": "69261",
+"linhas": [
+"Tomasz Fornalik 74 - Dariusz Jackiewicz 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -128,6 +168,10 @@
 "hora": "16:30",
 "publico": 5500,
 "resto": "1 sierpnia, 16:30 (5500)",
+"id_mecz": "69262",
+"linhas": [
+"Piotr Jegor 5 (k), Mariusz Nosal 36 - Mariusz Śrutwa 36, 59"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -140,6 +184,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "1 sierpnia, 16:30 (2500)",
+"id_mecz": "69263",
+"linhas": [
+"Moses Molongo 27 - Dariusz Patalan 29, Grzegorz Cheda 64"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -152,6 +200,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "1 sierpnia, 16:30 (3000)",
+"id_mecz": "69264",
+"linhas": [
+"Piotr Reiss 7, Robert Wilk 19, 59 - Mariusz Muszalik 40"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -164,6 +216,10 @@
 "hora": "16:30",
 "publico": 2835,
 "resto": "1 sierpnia, 16:30 (2835)",
+"id_mecz": "69265",
+"linhas": [
+"Arkadiusz Kampka 12"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -176,6 +232,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "2 sierpnia, 19:00 (4000)",
+"id_mecz": "69266",
+"linhas": [
+"Robert Sikorski 43 - Dzidosław Żuberek 70"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -188,6 +248,12 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "2 sierpnia, 16:30 (2500)",
+"id_mecz": "69267",
+"linhas": [
+"Donatas Vencevičius 87 - Marcin Jałocha 13 (s), Grzegorz Niciński 72, Tomasz Frankowski 77",
+"W 50. minucie Arkadiusz Bąk (Polonia Warszawa) nie wykorzystał rzutu karnego.",
+"W 89. minucie Gražvydas Mikulėnas (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -200,6 +266,10 @@
 "hora": "16:30",
 "publico": 3200,
 "resto": "8 sierpnia, 16:30 (3200)",
+"id_mecz": "69268",
+"linhas": [
+"Artur Andruszczak 39"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -212,6 +282,10 @@
 "hora": "16:00",
 "publico": 400,
 "resto": "18 listopada, 16:00 (400)",
+"id_mecz": "69366",
+"linhas": [
+"Grzegorz Król 31, 34 - Marek Citko 9, Radosław Michalski 11, Dariusz Gęsior 83"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -224,6 +298,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "18 listopada, 17:00 (5000)",
+"id_mecz": "69367",
+"linhas": [
+"Paweł Skrzypek 11"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -236,6 +314,10 @@
 "hora": "12:00",
 "publico": 1000,
 "resto": "18 listopada, 12:00 (1000)",
+"id_mecz": "69368",
+"linhas": [
+"Marek Jakóbczak 84"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -248,6 +330,11 @@
 "hora": "13:00",
 "publico": 4500,
 "resto": "18 listopada, 13:00 (4500)",
+"id_mecz": "69369",
+"linhas": [
+"Marek Zając 3 (s)",
+"W 5. minucie Tomasz Frankowski (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -260,6 +347,7 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "18 listopada, 16:00 (1000)",
+"id_mecz": "69370",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -272,6 +360,10 @@
 "hora": "17:00",
 "publico": 709,
 "resto": "18 listopada, 17:00 (709)",
+"id_mecz": "69371",
+"linhas": [
+"Eddy Dombraye 14, Rafał Niżnik 81 - Mariusz Nosal 62"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -284,6 +376,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "18 listopada, 17:00 (1500)",
+"id_mecz": "69372",
+"linhas": [
+"Piotr Rocki 22, 54, Michał Probierz 25 (k), Piotr Gierczak 29"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -296,6 +392,10 @@
 "hora": "16:00",
 "publico": 11000,
 "resto": "23 września, 16:00 ( 11 000 )",
+"id_mecz": "69310",
+"linhas": [
+"Józef Żymańczyk 15 - Piotr Mosór 65, Bartosz Karwan 86"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -308,6 +408,10 @@
 "hora": "19:00",
 "publico": 2000,
 "resto": "23 września, 19:00 (2000)",
+"id_mecz": "69311",
+"linhas": [
+"Paweł Kryszałowicz 3, 6, Grzegorz Król 51, Dariusz Jackiewicz 80 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -320,6 +424,10 @@
 "hora": "16:00",
 "publico": 3700,
 "resto": "23 września, 16:00 (3700)",
+"id_mecz": "69312",
+"linhas": [
+"Piotr Gierczak 37"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -332,6 +440,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "23 września, 16:00 (1000)",
+"id_mecz": "69313",
+"linhas": [
+"Jacek Dąbrowski 5, Bartosz Tarachulski 12 - Tomasz Wieszczycki 82"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -344,6 +456,10 @@
 "hora": "15:00",
 "publico": 1800,
 "resto": "23 września, 15:00 (1800)",
+"id_mecz": "69314",
+"linhas": [
+"Krzysztof Bizacki 26, Mariusz Śrutwa 44"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -356,6 +472,10 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "23 września, 16:00 (8000)",
+"id_mecz": "69315",
+"linhas": [
+"Tomas Ramelis 12 - Tomasz Kulawik 48, Krzysztof Bukalski 75"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -368,6 +488,10 @@
 "hora": "18:00",
 "publico": 6000,
 "resto": "23 września, 18:00 (6000)",
+"id_mecz": "69316",
+"linhas": [
+"Piotr Reiss 62, 74, Krzysztof Piskuła 88"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -380,6 +504,10 @@
 "hora": "17:30",
 "publico": 2652,
 "resto": "23 września, 17:30 (2652)",
+"id_mecz": "69317",
+"linhas": [
+"Radosław Michalski 37, Dariusz Gęsior 53 - Piotr Mandrysz 73 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -392,6 +520,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "21 sierpnia, 17:00 (8000)",
+"id_mecz": "69269",
+"linhas": [
+"Grzegorz Niciński 53, Tomasz Frankowski 89 - Jarosław Araszkiewicz 10"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -404,6 +536,10 @@
 "hora": "17:00",
 "publico": 2056,
 "resto": "21 sierpnia, 17:00 (2056)",
+"id_mecz": "69270",
+"linhas": [
+"Bartłomiej Jamróz 25"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -416,6 +552,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "22 sierpnia, 16:30 (2500)",
+"id_mecz": "69271",
+"linhas": [
+"Artur Wichniarek 17, 75"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -428,6 +568,10 @@
 "hora": "17:30",
 "publico": 3000,
 "resto": "22 sierpnia, 17:30 (3000)",
+"id_mecz": "69272",
+"linhas": [
+"Sylwester Czereszewski 8, 14, Jacek Magiera 87 - Paweł Kryszałowicz 71"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -440,6 +584,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "22 sierpnia, 16:30 (2000)",
+"id_mecz": "69273",
+"linhas": [
+"Wojciech Górski 9 (k), Bogusław Lizak 45"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -452,6 +600,10 @@
 "hora": "16:30",
 "publico": 3096,
 "resto": "22 sierpnia, 16:30 (3096)",
+"id_mecz": "69274",
+"linhas": [
+"Grzegorz Lekki 71, Piotr Gierczak 89"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -464,6 +616,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "22 sierpnia, 16:30 (3000)",
+"id_mecz": "69275",
+"linhas": [
+"Piotr Mandrysz 85"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -476,6 +632,10 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "23 sierpnia, 14:00 (3000)",
+"id_mecz": "69276",
+"linhas": [
+"Dariusz Patalan 69, 73 - Marian Janoszka 55"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -488,6 +648,10 @@
 "hora": "16:30",
 "publico": 7000,
 "resto": "29 sierpnia, 16:30 (7000)",
+"id_mecz": "69277",
+"linhas": [
+"Robert Sierka 5 - Grzegorz Niciński 16"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -500,6 +664,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "29 sierpnia, 16:30 (3000)",
+"id_mecz": "69278",
+"linhas": [
+"Adam Bała 58 - Bartosz Karwan 65, 77, Mariusz Luncik 83 (s)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -512,6 +680,10 @@
 "hora": "16:30",
 "publico": 1200,
 "resto": "29 sierpnia, 16:30 (1200)",
+"id_mecz": "69279",
+"linhas": [
+"Michał Żewłakow 31, Emmanuel Olisadebe 71 - Olgierd Moskalewicz 25, Piotr Mandrysz 80 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -524,6 +696,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "29 sierpnia, 16:30 (2000)",
+"id_mecz": "69280",
+"linhas": [
+"Zbigniew Wójcik 58, Grzegorz Lekki 73 (s), Wojciech Górski 88 (k) - Grzegorz Lekki 8, Piotr Gierczak 23, Dariusz Dźwigała 76"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -536,6 +712,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "29 sierpnia, 16:30 (4000)",
+"id_mecz": "69281",
+"linhas": [
+"Piotr Reiss 7, Adam Majewski 23, Maciej Żurawski 44, 85, Jarosław Araszkiewicz 67"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -548,6 +728,11 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "30 sierpnia, 16:30 (3000)",
+"id_mecz": "69282",
+"linhas": [
+"Paweł Kryszałowicz 65, Grzegorz Król 82",
+"W 58. minucie Paweł Kryszałowicz (Amica Wronki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -560,6 +745,10 @@
 "hora": "12:00",
 "publico": 6000,
 "resto": "30 sierpnia, 12:00 (6000)",
+"id_mecz": "69283",
+"linhas": [
+"Marek Kwiatkowski II 62"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -572,6 +761,11 @@
 "hora": "16:30",
 "publico": 2766,
 "resto": "29 sierpnia, 16:30 (2766)",
+"id_mecz": "69284",
+"linhas": [
+"Radosław Michalski 29, Artur Wichniarek 32",
+"W 8. minucie Maciej Terlecki (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -584,6 +778,10 @@
 "hora": "19:00",
 "publico": 10000,
 "resto": "9 września, 19:00 ( 10 000 )",
+"id_mecz": "69285",
+"linhas": [
+"Bartosz Karwan 72"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -596,6 +794,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "9 września, 16:00 (2500)",
+"id_mecz": "69286",
+"linhas": [
+"Jacek Krzynówek 45 (k) - Artur Andruszczak 26, Adam Kucz 54"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -608,6 +810,11 @@
 "hora": "16:30",
 "publico": 8000,
 "resto": "9 września, 16:30 (8000)",
+"id_mecz": "69287",
+"linhas": [
+"Tomasz Kulawik 52",
+"W 43. minucie Bogdan Zając (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -620,6 +827,10 @@
 "hora": "19:00",
 "publico": 4500,
 "resto": "9 września, 19:00 (4500)",
+"id_mecz": "69288",
+"linhas": [
+"Mariusz Śrutwa 81"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -632,6 +843,10 @@
 "hora": "20:00",
 "publico": 1500,
 "resto": "9 września, 20:00 (1500)",
+"id_mecz": "69289",
+"linhas": [
+"Artur Bugaj 53 - Jarosław Araszkiewicz 24, Piotr Reiss 47"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -644,6 +859,10 @@
 "hora": "18:00",
 "publico": 3359,
 "resto": "9 września, 18:00 (3359)",
+"id_mecz": "69290",
+"linhas": [
+"Daniel Gacek 74 - Bartosz Jurkowski 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -656,6 +875,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "9 września, 18:00 (3000)",
+"id_mecz": "69291",
+"linhas": [
+"Olgierd Moskalewicz 11, 65, Piotr Mandrysz 49 - Andrzej Szczypkowski 72, Wojciech Górski 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -668,6 +891,10 @@
 "hora": "16:30",
 "publico": 3100,
 "resto": "9 września, 16:30 (3100)",
+"id_mecz": "69292",
+"linhas": [
+"Ryszard Staniek 11, 79 - Gražvydas Mikulėnas 27, Arkadiusz Bąk 78"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -680,6 +907,10 @@
 "hora": "16:30",
 "publico": 4500,
 "resto": "12 września, 16:30 (4500)",
+"id_mecz": "69293",
+"linhas": [
+"Robert Sierka 40, 85, Marian Janoszka 45 (k), Grzegorz Bonk 61"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -692,6 +923,10 @@
 "hora": "15:30",
 "publico": 1200,
 "resto": "12 września, 15:30 (1200)",
+"id_mecz": "69294",
+"linhas": [
+"Grzegorz Król 69, 85"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -704,6 +939,10 @@
 "hora": "16:30",
 "publico": 2968,
 "resto": "12 września, 16:30 (2968)",
+"id_mecz": "69295",
+"linhas": [
+"Marcin Florek 86 - Ryszard Czerwiec 32, Grzegorz Pater 72"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -716,6 +955,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "12 września, 16:00 (1500)",
+"id_mecz": "69296",
+"linhas": [
+"Moses Molongo 35, Andrzej Szczypkowski 66, Wojciech Górski 73 (k), Arkadiusz Klimek 89 - Mariusz Nosal 32, 70, Ryszard Staniek 59, 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -728,6 +971,10 @@
 "hora": "16:30",
 "publico": 6000,
 "resto": "12 września, 16:30 (6000)",
+"id_mecz": "69297",
+"linhas": [
+"Piotr Reiss 22 (k), Arkadiusz Głowacki 42, Jarosław Araszkiewicz 75 - Daniel Gacek 62"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -740,6 +987,10 @@
 "hora": "17:30",
 "publico": 7000,
 "resto": "13 września, 17:30 (7000)",
+"id_mecz": "69298",
+"linhas": [
+"Bartosz Karwan 2, Jacek Magiera 34, Sylwester Czereszewski 88 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -752,6 +1003,10 @@
 "hora": "12:00",
 "publico": 6000,
 "resto": "13 września, 12:00 (6000)",
+"id_mecz": "69299",
+"linhas": [
+"Piotr Orliński 43, Bartosz Jurkowski 70, Marcin Szulik 87 - Rafał Piotrowski 44"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -764,6 +1019,11 @@
 "hora": "16:00",
 "publico": 3120,
 "resto": "13 września, 16:00 (3120)",
+"id_mecz": "69300",
+"linhas": [
+"Mirosław Szymkowiak 14, Artur Wichniarek 16, 38, Radosław Michalski 58 - Bartosz Tarachulski 90",
+"W 75. minucie Artur Wichniarek (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -776,6 +1036,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "18 września, 16:00 (4000)",
+"id_mecz": "69302",
+"linhas": [
+"Maciej Bykowski 63, Jacek Krzynówek 66 (k), 90 (k) - Daniel Bogusz 38, Artur Wichniarek 52"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -788,6 +1052,10 @@
 "hora": "15:30",
 "publico": 14000,
 "resto": "19 września, 15:30 ( 14 000 )",
+"id_mecz": "69303",
+"linhas": [
+"Tomasz Frankowski 4, Grzegorz Niciński 46, Grzegorz Kaliciak 69, Daniel Dubicki 76 - Bartosz Karwan 20"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -800,6 +1068,10 @@
 "hora": "16:30",
 "publico": 5734,
 "resto": "19 września, 16:30 (5734)",
+"id_mecz": "69304",
+"linhas": [
+"Daniel Gacek 82 - Grzegorz Bonk 39"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -812,6 +1084,10 @@
 "hora": "16:30",
 "publico": 8000,
 "resto": "19 września, 16:30 (8000)",
+"id_mecz": "69305",
+"linhas": [
+"Olgierd Moskalewicz 9, Piotr Mandrysz 64 - Robert Wilk 3, Krzysztof Piskuła 45, Jarosław Araszkiewicz 49"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -824,6 +1100,11 @@
 "hora": "16:00",
 "publico": 2900,
 "resto": "19 września, 16:00 (2900)",
+"id_mecz": "69306",
+"linhas": [
+"Mariusz Nosal 84 - Marek Bęben 29 (s)",
+"W 64. minucie Ryszard Staniek (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -836,6 +1117,11 @@
 "hora": "16:00",
 "publico": 1200,
 "resto": "19 września, 16:00 (1200)",
+"id_mecz": "69307",
+"linhas": [
+"Bartosz Tarachulski 66, Arkadiusz Bąk 80, 90 - Moses Molongo 61",
+"W 43. minucie Donatas Vencevičius (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -848,6 +1134,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "20 września, 16:00 (4000)",
+"id_mecz": "69308",
+"linhas": [
+"Krzysztof Bizacki 78, Mariusz Śrutwa 90 - Marek Kubisz 72"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -860,6 +1150,10 @@
 "hora": "17:00",
 "publico": 1412,
 "resto": "20 września, 17:00 (1412)",
+"id_mecz": "69309",
+"linhas": [
+"Rafał Pawlak 43, 75"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -872,6 +1166,11 @@
 "hora": "16:30",
 "publico": 6000,
 "resto": "26 września, 16:30 (6000)",
+"id_mecz": "69318",
+"linhas": [
+"Marian Janoszka 55, 58, Roman Cegiełka 77 - Olgierd Moskalewicz 31, Rafał Piotrowski 57",
+"W 58. minucie Marian Janoszka (Ruch Radzionków) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -884,6 +1183,7 @@
 "hora": "17:30",
 "publico": 1500,
 "resto": "26 września, 17:30 (1500)",
+"id_mecz": "69319",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -896,6 +1196,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "26 września, 16:30 (2000)",
+"id_mecz": "69320",
+"linhas": [
+"Paweł Miąszkiewicz 86 - Rafał Niżnik 38"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -908,6 +1212,10 @@
 "hora": "15:00",
 "publico": 4000,
 "resto": "26 września, 15:00 (4000)",
+"id_mecz": "69321",
+"linhas": [
+"Krzysztof Bukalski 20, Ryszard Czerwiec 26, Tomasz Frankowski 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -920,6 +1228,11 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "26 września, 16:00 (4000)",
+"id_mecz": "69322",
+"linhas": [
+"Piotr Reiss 19, 45 (k), 87 (k)",
+"w Grodzisku Wielkopolskim"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -932,6 +1245,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "26 września, 16:30 (3000)",
+"id_mecz": "69323",
+"linhas": [
+"Artur Wichniarek 38 - Bogusław Lizak 16"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -944,6 +1261,10 @@
 "hora": "19:00",
 "publico": 8000,
 "resto": "27 września, 19:00 (8000)",
+"id_mecz": "69324",
+"linhas": [
+"Bartosz Karwan 15, Sylwester Czereszewski 33"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -956,6 +1277,10 @@
 "hora": "12:00",
 "publico": 6000,
 "resto": "27 września, 12:00 (6000)",
+"id_mecz": "69325",
+"linhas": [
+"Marcin Szulik 50"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -968,6 +1293,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "2 października, 18:00 (3000)",
+"id_mecz": "69326",
+"linhas": [
+"Robert Kolasa 63, Michał Probierz 80 (k) - Paweł Miąszkiewicz 47"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -980,6 +1309,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "3 października, 17:00 (2000)",
+"id_mecz": "69327",
+"linhas": [
+"Mariusz Śrutwa 77 - Jacek Krzynówek 10"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -992,6 +1325,10 @@
 "hora": "16:30",
 "publico": 2402,
 "resto": "3 października, 16:30 (2402)",
+"id_mecz": "69328",
+"linhas": [
+"Rafał Niżnik 10 (k) - Bartosz Karwan 46"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1004,6 +1341,10 @@
 "hora": "15:30",
 "publico": 2700,
 "resto": "3 października, 15:30 (2700)",
+"id_mecz": "69329",
+"linhas": [
+"Mariusz Nosal 9, Rafał Policht 60, 64 - Rafał Jarosz 6"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1016,6 +1357,10 @@
 "hora": "15:00",
 "publico": 700,
 "resto": "3 października, 15:00 (700)",
+"id_mecz": "69330",
+"linhas": [
+"Tomasz Moskal 85 - Maciej Żurawski 6, Piotr Reiss 80"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1028,6 +1373,10 @@
 "hora": "15:30",
 "publico": 1800,
 "resto": "3 października, 15:30 (1800)",
+"id_mecz": "69331",
+"linhas": [
+"Wojciech Górski 74 (k), Andrzej Niedzielan 79, 89 - Jacek Chańko 62"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1040,6 +1389,10 @@
 "hora": "14:00",
 "publico": 11000,
 "resto": "4 października, 14:00 ( 11 000 )",
+"id_mecz": "69332",
+"linhas": [
+"Tomasz Frankowski 36, 84 (k), Grzegorz Pater 79 - Radosław Michalski 13 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1052,6 +1405,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "4 października, 17:00 (2500)",
+"id_mecz": "69333",
+"linhas": [
+"Robert Dymkowski 10, 60, Olgierd Moskalewicz 78 - Dariusz Jackiewicz 53, Mirosław Kalita 84"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1064,6 +1421,10 @@
 "hora": "16:30",
 "publico": 1500,
 "resto": "17 października, 16:30 (1500)",
+"id_mecz": "69334",
+"linhas": [
+"Bartosz Bosacki 20, Grzegorz Król 38 (k), Piotr Dubiela 64 - Przemysław Pluta 81"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1076,6 +1437,10 @@
 "hora": "16:30",
 "publico": 1500,
 "resto": "17 października, 16:30 (1500)",
+"id_mecz": "69335",
+"linhas": [
+"Marek Kubisz 10"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1088,6 +1453,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "17 października, 14:30 (3000)",
+"id_mecz": "69336",
+"linhas": [
+"Marek Jakóbczak 6, Bartosz Hinc 89 - Tomasz Cebula 33, Dzidosław Żuberek 41, Rafał Niżnik 61"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1100,6 +1469,11 @@
 "hora": "14:00",
 "publico": 11000,
 "resto": "17 października, 14:00 ( 11 000 )",
+"id_mecz": "69337",
+"linhas": [
+"Tomasz Frankowski 53, 88, Kazimierz Węgrzyn 66, 85 - Krzysztof Bizacki 57",
+"W 56. minucie Krzysztof Bizacki (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1112,6 +1486,10 @@
 "hora": "16:00",
 "publico": 8000,
 "resto": "17 października, 16:00 (8000)",
+"id_mecz": "69338",
+"linhas": [
+"Piotr Reiss 9 (k), 51, Jarosław Araszkiewicz 19, Krzysztof Piskuła 62"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1124,6 +1502,10 @@
 "hora": "16:30",
 "publico": 2100,
 "resto": "17 października, 16:30 (2100)",
+"id_mecz": "69339",
+"linhas": [
+"Artur Wichniarek 43, Mirosław Szymkowiak 54, 66, Radosław Michalski 64, 90 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1136,6 +1518,7 @@
 "hora": "14:00",
 "publico": 5000,
 "resto": "18 października, 14:00 (5000)",
+"id_mecz": "69340",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1148,6 +1531,10 @@
 "hora": "17:30",
 "publico": 6000,
 "resto": "18 października, 17:30 (6000)",
+"id_mecz": "69341",
+"linhas": [
+"Tomasz Sobczak 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1160,6 +1547,11 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "23 października, 18:00 (3000)",
+"id_mecz": "69342",
+"linhas": [
+"Mariusz Śrutwa 62, Krzysztof Bizacki 73 - Artur Wichniarek 57",
+"W 16. minucie Marcin Baszczyński (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1172,6 +1564,11 @@
 "hora": "16:30",
 "publico": 2809,
 "resto": "24 października, 16:30 (2809)",
+"id_mecz": "69343",
+"linhas": [
+"Grzegorz Pater 19, Tomasz Frankowski 22 (k), 34",
+"W 45. minucie Rafał Niżnik (Łódzki KS) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1184,6 +1581,11 @@
 "hora": "16:30",
 "publico": 3100,
 "resto": "24 października, 16:30 (3100)",
+"id_mecz": "69344",
+"linhas": [
+"Piotr Gierczak 31 - Dariusz Patalan 24, Maciej Bykowski 27, 72",
+"W 51. minucie Michał Probierz (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1196,6 +1598,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "24 października, 14:30 (3000)",
+"id_mecz": "69345",
+"linhas": [
+"Wojciech Szala 5, Paweł Miąszkiewicz 38"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1208,6 +1614,10 @@
 "hora": "14:00",
 "publico": 1300,
 "resto": "24 października, 14:00 (1300)",
+"id_mecz": "69346",
+"linhas": [
+"Grzegorz Wędzyński 2 (k), Gražvydas Mikulėnas 49, 66, 70 - Grzegorz Król 13 (k), Paweł Kryszałowicz 89 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1220,6 +1630,10 @@
 "hora": "12:00",
 "publico": 4500,
 "resto": "24 października, 12:00 (4500)",
+"id_mecz": "69347",
+"linhas": [
+"Krzysztof Piskuła 27, Maciej Żurawski 42"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1232,6 +1646,10 @@
 "hora": "14:00",
 "publico": 7000,
 "resto": "25 października, 14:00 (7000)",
+"id_mecz": "69348",
+"linhas": [
+"Robert Sikorski 47, Cezary Kucharski 77 (s), Robert Dymkowski 90 - Sylwester Czereszewski 45 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1244,6 +1662,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "25 października, 14:00 (1500)",
+"id_mecz": "69349",
+"linhas": [
+"Moses Molongo 37 - Józef Żymańczyk 53, Rafał Jarosz 68"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1256,6 +1678,10 @@
 "hora": "13:30",
 "publico": 6500,
 "resto": "30 października, 13:30 (6500)",
+"id_mecz": "69350",
+"linhas": [
+"Tomasz Kulawik 5, Ryszard Czerwiec 62 - Mieczysław Agafon 40"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1268,6 +1694,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "30 października, 16:00 (2000)",
+"id_mecz": "69351",
+"linhas": [
+"Bartłomiej Jamróz 40 - Rafał Pawlak 32, Rafał Niżnik 87"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1280,6 +1710,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "30 października, 18:00 (4000)",
+"id_mecz": "69352",
+"linhas": [
+"Artur Wichniarek 2, 78, Daniel Bogusz 56"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1292,6 +1726,10 @@
 "hora": "13:30",
 "publico": 4500,
 "resto": "31 października, 13:30 (4500)",
+"id_mecz": "69353",
+"linhas": [
+"Grzegorz Bonk 72"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1304,6 +1742,10 @@
 "hora": "12:00",
 "publico": 400,
 "resto": "31 października, 12:00 (400)",
+"id_mecz": "69354",
+"linhas": [
+"Dariusz Jackiewicz 84, Grzegorz Król 90 - Paweł Piotrowski 79"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1316,6 +1758,10 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "31 października, 16:30 (2000)",
+"id_mecz": "69355",
+"linhas": [
+"Grzegorz Oberaj 85 - Arkadiusz Kaliszan 20, Arkadiusz Bąk 51, Gražvydas Mikulėnas 57"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1328,6 +1774,7 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "31 października, 17:00 (3000)",
+"id_mecz": "69356",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1340,6 +1787,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "31 października, 14:00 (1500)",
+"id_mecz": "69357",
+"linhas": [
+"Dariusz Patalan 35, Marek Jakóbczak 56"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1352,6 +1803,10 @@
 "hora": "17:30",
 "publico": 10021,
 "resto": "14 listopada, 17:30 ( 10 021 )",
+"id_mecz": "69358",
+"linhas": [
+"Mirosław Szymkowiak 22"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1364,6 +1819,10 @@
 "hora": "16:00",
 "publico": 7000,
 "resto": "14 listopada, 16:00 (7000)",
+"id_mecz": "69359",
+"linhas": [
+"Piotr Gierczak 57, Piotr Rocki 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1376,6 +1835,10 @@
 "hora": "16:30",
 "publico": 6000,
 "resto": "14 listopada, 16:30 (6000)",
+"id_mecz": "69360",
+"linhas": [
+"Grzegorz Pater 34, Daniel Dubicki 60, Tomasz Kulawik 86, Tomasz Frankowski 89"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1388,6 +1851,10 @@
 "hora": "14:00",
 "publico": 2450,
 "resto": "14 listopada, 14:00 (2450)",
+"id_mecz": "69361",
+"linhas": [
+"W 90. minucie Piotr Jegor (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1400,6 +1867,7 @@
 "hora": "12:00",
 "publico": 0,
 "resto": "14 listopada, 12:00 (0)",
+"id_mecz": "69362",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1412,6 +1880,10 @@
 "hora": "12:00",
 "publico": 2500,
 "resto": "14 listopada, 12:00 (2500)",
+"id_mecz": "69363",
+"linhas": [
+"Marek Kwiatkowski II 27, Tomas Ramelis 34, Aidas Preikšaitis 38, Jacek Chańko 75 - Marek Bajor 3"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1424,6 +1896,11 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "14 listopada, 14:00 (3000)",
+"id_mecz": "69364",
+"linhas": [
+"Maciej Żurawski 28 - Józef Żymańczyk 33, Marian Janoszka 90 (k)",
+"w Grodzisku Wielkopolskim"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1436,6 +1913,11 @@
 "hora": "14:00",
 "publico": 1200,
 "resto": "15 listopada, 14:00 (1200)",
+"id_mecz": "69365",
+"linhas": [
+"Arkadiusz Klimek 40, 54, Wojciech Górski 74, Andrzej Niedzielan 88",
+"W 63. minucie Wojciech Górski (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1448,6 +1930,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "26 lutego, 18:00 (5000)",
+"id_mecz": "69373",
+"linhas": [
+"Jarosław Maćkiewicz 9, Maciej Żurawski 59 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1460,6 +1946,7 @@
 "hora": "13:00",
 "publico": 4100,
 "resto": "27 lutego, 13:00 (4100)",
+"id_mecz": "69374",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1472,6 +1959,10 @@
 "hora": "16:00",
 "publico": 4500,
 "resto": "27 lutego, 16:00 (4500)",
+"id_mecz": "69375",
+"linhas": [
+"Dariusz Solnica 16"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1484,6 +1975,10 @@
 "hora": "11:00",
 "publico": 4300,
 "resto": "27 lutego, 11:00 (4300)",
+"id_mecz": "69376",
+"linhas": [
+"Kazimierz Węgrzyn 26, Tomasz Kulawik 41"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1496,6 +1991,10 @@
 "hora": "13:00",
 "publico": 1000,
 "resto": "27 lutego, 13:00 (1000)",
+"id_mecz": "69377",
+"linhas": [
+"Tomasz Moskal 13, Emmanuel Olisadebe 56, Grzegorz Wędzyński 72, Mariusz Pawlak 77"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1508,6 +2007,10 @@
 "hora": "12:00",
 "publico": 6500,
 "resto": "27 lutego, 12:00 (6500)",
+"id_mecz": "69378",
+"linhas": [
+"Marcin Florek 43, Jacek Chańko 90 - Paweł Holc 80 (s)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1520,6 +2023,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "27 lutego, 16:00 (3500)",
+"id_mecz": "69379",
+"linhas": [
+"Artur Wichniarek 39, 57 - Józef Żymańczyk 30"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1532,6 +2039,7 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "28 lutego, 14:00 (4000)",
+"id_mecz": "69380",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1544,6 +2052,10 @@
 "hora": "16:00",
 "publico": 1000,
 "resto": "6 marca, 16:00 (1000)",
+"id_mecz": "69381",
+"linhas": [
+"Paweł Kryszałowicz 67"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1556,6 +2068,10 @@
 "hora": "17:30",
 "publico": 8000,
 "resto": "6 marca, 17:30 (8000)",
+"id_mecz": "69382",
+"linhas": [
+"Sylwester Czereszewski 22"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1568,6 +2084,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "6 marca, 15:00 (3000)",
+"id_mecz": "69383",
+"linhas": [
+"Andrzej Szczypkowski 14"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1580,6 +2100,10 @@
 "hora": "14:00",
 "publico": 6000,
 "resto": "6 marca, 14:00 (6000)",
+"id_mecz": "69384",
+"linhas": [
+"Tomasz Frankowski 18 - Emmanuel Olisadebe 60, 73, Arkadiusz Bąk 86"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1592,6 +2116,10 @@
 "hora": "15:30",
 "publico": 2957,
 "resto": "6 marca, 15:30 (2957)",
+"id_mecz": "69385",
+"linhas": [
+"Mariusz Nosal 48, 65"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1604,6 +2132,10 @@
 "hora": "16:30",
 "publico": 12000,
 "resto": "6 marca, 16:30 ( 12 000 )",
+"id_mecz": "69386",
+"linhas": [
+"Robert Górski 52 - Damir Maretić 69"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1616,6 +2148,10 @@
 "hora": "16:00",
 "publico": 4200,
 "resto": "6 marca, 16:00 (4200)",
+"id_mecz": "69387",
+"linhas": [
+"Artur Wichniarek 78"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1628,6 +2164,10 @@
 "hora": "14:00",
 "publico": 3000,
 "resto": "7 marca, 14:00 (3000)",
+"id_mecz": "69388",
+"linhas": [
+"Mariusz Muszalik 56 - Maciej Żurawski 14, Jarosław Maćkiewicz 55"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1640,6 +2180,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "13 marca, 14:00 (4000)",
+"id_mecz": "69389",
+"linhas": [
+"Rafał Jarosz 39 - Zbigniew Mandziejewicz 23"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1652,6 +2196,10 @@
 "hora": "14:30",
 "publico": 8000,
 "resto": "13 marca, 14:30 (8000)",
+"id_mecz": "69390",
+"linhas": [
+"Piotr Gierczak 33"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1664,6 +2212,10 @@
 "hora": "14:30",
 "publico": 3300,
 "resto": "13 marca, 14:30 (3300)",
+"id_mecz": "69391",
+"linhas": [
+"Arkadiusz Kampka 14, Mariusz Nosal 65 - Robert Górski 85 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1676,6 +2228,10 @@
 "hora": "14:00",
 "publico": 2500,
 "resto": "13 marca, 14:00 (2500)",
+"id_mecz": "69392",
+"linhas": [
+"Tomasz Moskal 13, Jacek Dąbrowski 68, Bartosz Tarachulski 77"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1688,6 +2244,7 @@
 "hora": "16:00",
 "publico": 16000,
 "resto": "13 marca, 16:00 ( 16 000 )",
+"id_mecz": "69393",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1700,6 +2257,10 @@
 "hora": "14:00",
 "publico": 4000,
 "resto": "14 marca, 14:00 (4000)",
+"id_mecz": "69394",
+"linhas": [
+"Radosław Kałużny 25, Tomasz Frankowski 41, 85"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1712,6 +2273,10 @@
 "hora": "12:00",
 "publico": 1500,
 "resto": "14 marca, 12:00 (1500)",
+"id_mecz": "69395",
+"linhas": [
+"Maciej Bykowski 45, Piotr Szarpak 69"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1724,6 +2289,10 @@
 "hora": "16:00",
 "publico": 4473,
 "resto": "14 marca, 16:00 (4473)",
+"id_mecz": "69396",
+"linhas": [
+"Artur Wichniarek 17, 89, Zbigniew Czajkowski 22"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1736,6 +2305,7 @@
 "hora": "16:00",
 "publico": 1594,
 "resto": "20 marca, 16:00 (1594)",
+"id_mecz": "69397",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1748,6 +2318,10 @@
 "hora": "17:30",
 "publico": 4500,
 "resto": "20 marca, 17:30 (4500)",
+"id_mecz": "69398",
+"linhas": [
+"Mariusz Śrutwa 52 - Rafał Jarosz 55"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1760,6 +2334,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "20 marca, 15:00 (3000)",
+"id_mecz": "69399",
+"linhas": [
+"Marek Jakóbczak 90 - Jarosław Maćkiewicz 34, 45, Maciej Żurawski 71"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1772,6 +2350,10 @@
 "hora": "15:15",
 "publico": 4000,
 "resto": "20 marca, 15:15 (4000)",
+"id_mecz": "69400",
+"linhas": [
+"Grzegorz Pater 22, Ryszard Czerwiec 56, Marek Zając 79"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1784,6 +2366,10 @@
 "hora": "15:30",
 "publico": 1578,
 "resto": "20 marca, 15:30 (1578)",
+"id_mecz": "69401",
+"linhas": [
+"W 45. minucie Krzysztof Bizacki (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1796,6 +2382,7 @@
 "hora": "16:00",
 "publico": 10000,
 "resto": "20 marca, 16:00 ( 10 000 )",
+"id_mecz": "69402",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1808,6 +2395,10 @@
 "hora": "16:30",
 "publico": 3000,
 "resto": "20 marca, 16:30 (3000)",
+"id_mecz": "69403",
+"linhas": [
+"Mariusz Nosal 73"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1820,6 +2411,10 @@
 "hora": "15:00",
 "publico": 5000,
 "resto": "20 marca, 15:00 (5000)",
+"id_mecz": "69404",
+"linhas": [
+"Maciej Stolarczyk 14 (k) - Daniel Bogusz 30, Radosław Michalski 52"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1832,6 +2427,10 @@
 "hora": "15:00",
 "publico": 3000,
 "resto": "2 kwietnia, 15:00 (3000)",
+"id_mecz": "69405",
+"linhas": [
+"Moses Molongo 38, Arkadiusz Klimek 51 - Tomasz Wieszczycki 19, Marek Saganowski 56"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1844,6 +2443,10 @@
 "hora": "16:00",
 "publico": 6000,
 "resto": "2 kwietnia, 16:00 (6000)",
+"id_mecz": "69406",
+"linhas": [
+"Piotr Matys 87"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1856,6 +2459,11 @@
 "hora": "17:00",
 "publico": 3111,
 "resto": "2 kwietnia, 17:00 (3111)",
+"id_mecz": "69407",
+"linhas": [
+"Dariusz Gęsior 68",
+"W 13. minucie Dariusz Dźwigała (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1868,6 +2476,10 @@
 "hora": "15:30",
 "publico": 4000,
 "resto": "3 kwietnia, 15:30 (4000)",
+"id_mecz": "69408",
+"linhas": [
+"Marian Janoszka 50 - Jacek Krzynówek 76"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1880,6 +2492,10 @@
 "hora": "16:00",
 "publico": 4000,
 "resto": "3 kwietnia, 16:00 (4000)",
+"id_mecz": "69409",
+"linhas": [
+"Marcin Mięciel 66, 77"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1892,6 +2508,10 @@
 "hora": "16:00",
 "publico": 3700,
 "resto": "3 kwietnia, 16:00 (3700)",
+"id_mecz": "69410",
+"linhas": [
+"Przemysław Pluta 62, Mariusz Nosal 78, Rafał Policht 85"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1904,6 +2524,10 @@
 "hora": "12:00",
 "publico": 2000,
 "resto": "3 kwietnia, 12:00 (2000)",
+"id_mecz": "69411",
+"linhas": [
+"Mariusz Pawlak 37"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1916,6 +2540,10 @@
 "hora": "20:00",
 "publico": 15000,
 "resto": "3 kwietnia, 20:00 ( 15 000 )",
+"id_mecz": "69412",
+"linhas": [
+"Krzysztof Piskuła 14 - Tomasz Frankowski 6, Grzegorz Kaliciak 11, Ryszard Czerwiec 32"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1928,6 +2556,7 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "10 kwietnia, 17:30 (5000)",
+"id_mecz": "69413",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1940,6 +2569,10 @@
 "hora": "16:00",
 "publico": 2000,
 "resto": "10 kwietnia, 16:00 (2000)",
+"id_mecz": "69414",
+"linhas": [
+"Jacek Krzynówek 78 (k) - Tomasz Dawidowski 35"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1952,6 +2585,10 @@
 "hora": "16:30",
 "publico": 2244,
 "resto": "10 kwietnia, 16:30 (2244)",
+"id_mecz": "69415",
+"linhas": [
+"Krzysztof Bizacki 16, Piotr Włodarczyk 31 - Krzysztof Piskuła 60"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1964,6 +2601,11 @@
 "hora": "16:30",
 "publico": 10969,
 "resto": "10 kwietnia, 16:30 ( 10 969 )",
+"id_mecz": "69416",
+"linhas": [
+"Paweł Holc 17 (s), Robert Górski 87",
+"W 85. minucie Robert Górski (Łódzki KS) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1976,6 +2618,10 @@
 "hora": "16:30",
 "publico": 1200,
 "resto": "10 kwietnia, 16:30 (1200)",
+"id_mecz": "69417",
+"linhas": [
+"Daniel Gacek 39, Piotr Gierczak 89 - Bogusław Lizak 45, 56"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -1988,6 +2634,10 @@
 "hora": "15:30",
 "publico": 3000,
 "resto": "10 kwietnia, 15:30 (3000)",
+"id_mecz": "69418",
+"linhas": [
+"Andrzej Rycak 50"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2000,6 +2650,10 @@
 "hora": "16:00",
 "publico": 4900,
 "resto": "10 kwietnia, 16:00 (4900)",
+"id_mecz": "69419",
+"linhas": [
+"Piotr Jegor 64 (k), Paweł Sibik 66 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2012,6 +2666,10 @@
 "hora": "15:15",
 "publico": 5000,
 "resto": "11 kwietnia, 15:15 (5000)",
+"id_mecz": "69420",
+"linhas": [
+"Marek Zając 8, Tomasz Kulawik 18, 43, Grzegorz Pater 35, Ryszard Czerwiec 87, 88"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2024,6 +2682,10 @@
 "hora": "16:00",
 "publico": 6500,
 "resto": "17 kwietnia, 16:00 (6500)",
+"id_mecz": "69421",
+"linhas": [
+"Marian Janoszka 17 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2036,6 +2698,11 @@
 "hora": "16:30",
 "publico": 1414,
 "resto": "17 kwietnia, 16:30 (1414)",
+"id_mecz": "69422",
+"linhas": [
+"Marek Kubisz 90 - Bartosz Hinc 15",
+"W 75. minucie Mirosław Widuch (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2048,6 +2715,10 @@
 "hora": "15:30",
 "publico": 1000,
 "resto": "17 kwietnia, 15:30 (1000)",
+"id_mecz": "69423",
+"linhas": [
+"Tomasz Moskal 51, Arkadiusz Bąk 90 - Dariusz Jackiewicz 46"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2060,6 +2731,10 @@
 "hora": "16:30",
 "publico": 1500,
 "resto": "17 kwietnia, 16:30 (1500)",
+"id_mecz": "69424",
+"linhas": [
+"Maciej Nuckowski 55, Wojciech Górski 58"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2072,6 +2747,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "17 kwietnia, 16:00 (3000)",
+"id_mecz": "69425",
+"linhas": [
+"Krzysztof Piskuła 8, Leszek Zawadzki 43, Maciej Żurawski 60 - Tomasz Wieszczycki 75"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2084,6 +2763,10 @@
 "hora": "14:00",
 "publico": 1500,
 "resto": "18 kwietnia, 14:00 (1500)",
+"id_mecz": "69426",
+"linhas": [
+"Maxwell Kalu 41 - Olgierd Moskalewicz 8, Marek Zając 48, Tomasz Frankowski 66"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2096,6 +2779,10 @@
 "hora": "12:00",
 "publico": 4500,
 "resto": "18 kwietnia, 12:00 (4500)",
+"id_mecz": "69427",
+"linhas": [
+"Aidas Preikšaitis 45, Krzysztof Kowalczyk 89 - Grzegorz Lekki 84"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2108,6 +2795,11 @@
 "hora": "16:00",
 "publico": 9000,
 "resto": "18 kwietnia, 16:00 (9000)",
+"id_mecz": "69428",
+"linhas": [
+"Artur Wichniarek 42, Sebastian Nowak 44 (s), Radosław Michalski 80 - Cezary Kucharski 61, Marcin Mięciel 68",
+"W 90. minucie Radosław Michalski (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2120,6 +2812,10 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "23 kwietnia, 17:00 (4000)",
+"id_mecz": "69429",
+"linhas": [
+"Radosław Kałużny 47, Grzegorz Niciński 54, Tomasz Frankowski 73, Marek Zając 88 - Tomasz Owczarek 77"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2132,6 +2828,10 @@
 "hora": "18:00",
 "publico": 1500,
 "resto": "23 kwietnia, 18:00 (1500)",
+"id_mecz": "69430",
+"linhas": [
+"Daniel Gacek 45 - Jarosław Maćkiewicz 73, Maciej Żurawski 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2144,6 +2844,10 @@
 "hora": "13:30",
 "publico": 4000,
 "resto": "24 kwietnia, 13:30 (4000)",
+"id_mecz": "69431",
+"linhas": [
+"Jacek Berensztajn 90 (k) - Mariusz Śrutwa 37, 72"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2156,6 +2860,7 @@
 "hora": "16:30",
 "publico": 1835,
 "resto": "24 kwietnia, 16:30 (1835)",
+"id_mecz": "69432",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2168,6 +2873,10 @@
 "hora": "16:30",
 "publico": 9125,
 "resto": "24 kwietnia, 16:30 (9125)",
+"id_mecz": "69433",
+"linhas": [
+"Robert Sierka 40"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2180,6 +2889,10 @@
 "hora": "16:00",
 "publico": 3000,
 "resto": "24 kwietnia, 16:00 (3000)",
+"id_mecz": "69434",
+"linhas": [
+"Paweł Drumlak 54, 61 - Tomas Ramelis 45, Marcin Florek 75"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2192,6 +2905,11 @@
 "hora": "17:00",
 "publico": 3500,
 "resto": "24 kwietnia, 17:00 (3500)",
+"id_mecz": "69435",
+"linhas": [
+"Moses Molongo 88",
+"W 61. minucie Mariusz Nosal (Odra Wodzisław Śląski) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2204,6 +2922,10 @@
 "hora": "16:00",
 "publico": 5000,
 "resto": "24 kwietnia, 16:00 (5000)",
+"id_mecz": "69436",
+"linhas": [
+"Arkadiusz Bąk 45, Arkadiusz Kaliszan 47 - Rafał Kaczmarczyk 15"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2216,6 +2938,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "30 kwietnia, 16:30 (4000)",
+"id_mecz": "69437",
+"linhas": [
+"Piotr Włodarczyk 86 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2228,6 +2954,10 @@
 "hora": "19:30",
 "publico": 10000,
 "resto": "30 kwietnia, 19:30 ( 10 000 )",
+"id_mecz": "69438",
+"linhas": [
+"Radosław Wróblewski 31 - Radosław Kałużny 28, 76"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2240,6 +2970,10 @@
 "hora": "20:00",
 "publico": 10000,
 "resto": "30 kwietnia, 20:00 ( 10 000 )",
+"id_mecz": "69439",
+"linhas": [
+"Jarosław Maćkiewicz 7, Maciej Żurawski 79 - Robert Dymkowski 58, 81"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2252,6 +2986,7 @@
 "hora": "16:30",
 "publico": 8000,
 "resto": "1 maja, 16:30 (8000)",
+"id_mecz": "69440",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2264,6 +2999,11 @@
 "hora": "16:30",
 "publico": 2000,
 "resto": "1 maja, 16:30 (2000)",
+"id_mecz": "69441",
+"linhas": [
+"Mariusz Kukiełka 65 - Michał Osiński 53, Rafał Pawlak 61",
+"W 90. minucie Mariusz Kukiełka (Amica Wronki) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2276,6 +3016,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "1 maja, 17:00 (4500)",
+"id_mecz": "69442",
+"linhas": [
+"Moses Molongo 31"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2288,6 +3032,10 @@
 "hora": "16:30",
 "publico": 6000,
 "resto": "1 maja, 16:30 (6000)",
+"id_mecz": "69443",
+"linhas": [
+"Rafał Szwed 42, Tomas Ramelis 63, Piotr Matys 76 - Piotr Jegor 43 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2300,6 +3048,10 @@
 "hora": "16:30",
 "publico": 2813,
 "resto": "1 maja, 16:30 (2813)",
+"id_mecz": "69444",
+"linhas": [
+"Maciej Terlecki 84"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2312,6 +3064,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "8 maja, 17:00 (7000)",
+"id_mecz": "69445",
+"linhas": [
+"Piotr Szarpak 69 (s), Tomasz Frankowski 72, 73, Daniel Dubicki 80"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2324,6 +3080,10 @@
 "hora": "16:30",
 "publico": 4000,
 "resto": "8 maja, 16:30 (4000)",
+"id_mecz": "69446",
+"linhas": [
+"Bartosz Karwan 26"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2336,6 +3096,11 @@
 "hora": "16:30",
 "publico": 10469,
 "resto": "8 maja, 16:30 ( 10 469 )",
+"id_mecz": "69447",
+"linhas": [
+"Rafał Pawlak 12, Tomasz Wieszczycki 37, Eddy Dombraye 84 - Marek Kubisz 4, Adam Kucz 57",
+"W 69. minucie Adam Kucz (GKS Katowice) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2348,6 +3113,7 @@
 "hora": "16:30",
 "publico": 1150,
 "resto": "8 maja, 16:30 (1150)",
+"id_mecz": "69448",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2360,6 +3126,10 @@
 "hora": "17:00",
 "publico": 2500,
 "resto": "8 maja, 17:00 (2500)",
+"id_mecz": "69449",
+"linhas": [
+"Piotr Mandrysz 49, Robert Dymkowski 71, Dariusz Solnica 82 - Marian Janoszka 35, Józef Żymańczyk 52"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2372,6 +3142,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "8 maja, 17:00 (3000)",
+"id_mecz": "69450",
+"linhas": [
+"Rafał Policht 51, Mariusz Nosal 85"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2384,6 +3158,10 @@
 "hora": "16:00",
 "publico": 1800,
 "resto": "8 maja, 16:00 (1800)",
+"id_mecz": "69451",
+"linhas": [
+"Piotr Matys 53"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2396,6 +3174,10 @@
 "hora": "16:00",
 "publico": 1500,
 "resto": "8 maja, 16:00 (1500)",
+"id_mecz": "69452",
+"linhas": [
+"Dariusz Gęsior 87"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2408,6 +3190,10 @@
 "hora": "16:00",
 "publico": 3500,
 "resto": "12 maja, 16:00 (3500)",
+"id_mecz": "69453",
+"linhas": [
+"Rafał Jarosz 38, Marian Janoszka 89 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2420,6 +3206,10 @@
 "hora": "16:30",
 "publico": 2500,
 "resto": "12 maja, 16:30 (2500)",
+"id_mecz": "69454",
+"linhas": [
+"Maxwell Kalu 67, Paweł Kryszałowicz 71"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2432,6 +3222,10 @@
 "hora": "16:30",
 "publico": 2076,
 "resto": "12 maja, 16:30 (2076)",
+"id_mecz": "69455",
+"linhas": [
+"Marek Kubisz 66 - Adam Kompała 18"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2444,6 +3238,10 @@
 "hora": "19:00",
 "publico": 4000,
 "resto": "12 maja, 19:00 (4000)",
+"id_mecz": "69456",
+"linhas": [
+"Marcin Mięciel 14, Mariusz Śrutwa 26, Bartosz Karwan 33 - Tomasz Wieszczycki 55, 79"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2456,6 +3254,10 @@
 "hora": "16:30",
 "publico": 1000,
 "resto": "12 maja, 16:30 (1000)",
+"id_mecz": "69457",
+"linhas": [
+"Piotr Włodarczyk 8, Krzysztof Bizacki 67"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2468,6 +3270,10 @@
 "hora": "16:30",
 "publico": 5000,
 "resto": "12 maja, 16:30 (5000)",
+"id_mecz": "69458",
+"linhas": [
+"Piotr Matys 63 - Arkadiusz Klimek 26"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2480,6 +3286,10 @@
 "hora": "18:00",
 "publico": 5000,
 "resto": "12 maja, 18:00 (5000)",
+"id_mecz": "69459",
+"linhas": [
+"Mariusz Pawlak 9"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2492,6 +3302,10 @@
 "hora": "17:30",
 "publico": 6000,
 "resto": "12 maja, 17:30 (6000)",
+"id_mecz": "69460",
+"linhas": [
+"Andrij Mychalczuk 21 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2504,6 +3318,10 @@
 "hora": "13:00",
 "publico": 2500,
 "resto": "15 maja, 13:00 (2500)",
+"id_mecz": "69461",
+"linhas": [
+"Piotr Włodarczyk 22 - Grzegorz Pater 88"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2516,6 +3334,10 @@
 "hora": "16:30",
 "publico": 9888,
 "resto": "15 maja, 16:30 (9888)",
+"id_mecz": "69462",
+"linhas": [
+"Rafał Pawlak 14, 61 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2528,6 +3350,10 @@
 "hora": "16:00",
 "publico": 2500,
 "resto": "15 maja, 16:00 (2500)",
+"id_mecz": "69463",
+"linhas": [
+"Jacek Wiśniewski 9"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2540,6 +3366,10 @@
 "hora": "17:00",
 "publico": 2800,
 "resto": "15 maja, 17:00 (2800)",
+"id_mecz": "69464",
+"linhas": [
+"Mariusz Nosal 48"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2552,6 +3382,7 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "15 maja, 17:00 (1000)",
+"id_mecz": "69465",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2564,6 +3395,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "15 maja, 18:00 (2000)",
+"id_mecz": "69466",
+"linhas": [
+"Moses Molongo 59 - Jarosław Maćkiewicz 24, Krzysztof Piskuła 45"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2576,6 +3411,10 @@
 "hora": "17:30",
 "publico": 7000,
 "resto": "16 maja, 17:30 (7000)",
+"id_mecz": "69467",
+"linhas": [
+"Maciej Stolarczyk 34 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2588,6 +3427,10 @@
 "hora": "12:00",
 "publico": 7000,
 "resto": "16 maja, 12:00 (7000)",
+"id_mecz": "69468",
+"linhas": [
+"Tomas Ramelis 22, Aidas Preikšaitis 68 - Maciej Terlecki 57"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2600,6 +3443,11 @@
 "hora": "17:00",
 "publico": 4000,
 "resto": "22 maja, 17:00 (4000)",
+"id_mecz": "69469",
+"linhas": [
+"Marian Janoszka 25 (k), Wojciech Grzyb 70, Roman Cegiełka 90 - Arkadiusz Klimek 37, Paweł Piotrowski 56, Moses Molongo 72",
+"W 30. minucie Dariusz Żuraw (Zagłębie Lubin) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2612,6 +3460,10 @@
 "hora": "16:30",
 "publico": 1000,
 "resto": "22 maja, 16:30 (1000)",
+"id_mecz": "69470",
+"linhas": [
+"Andrzej Przerada 38"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2624,6 +3476,10 @@
 "hora": "16:30",
 "publico": 1334,
 "resto": "22 maja, 16:30 (1334)",
+"id_mecz": "69471",
+"linhas": [
+"Artur Andruszczak 72 - Paweł Sibik 10"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2636,6 +3492,10 @@
 "hora": "17:00",
 "publico": 2000,
 "resto": "22 maja, 17:00 (2000)",
+"id_mecz": "69472",
+"linhas": [
+"Jacek Berensztajn 37 - Tomasz Sobczak 70"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2648,6 +3508,10 @@
 "hora": "17:00",
 "publico": 7800,
 "resto": "22 maja, 17:00 (7800)",
+"id_mecz": "69473",
+"linhas": [
+"Olgierd Moskalewicz 53 - Zbigniew Wyciszkiewicz 45"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2660,6 +3524,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "22 maja, 18:00 (4000)",
+"id_mecz": "69474",
+"linhas": [
+"Jarosław Maćkiewicz 50 - Aidas Preikšaitis 62"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2672,6 +3540,10 @@
 "hora": "18:00",
 "publico": 2429,
 "resto": "22 maja, 18:00 (2429)",
+"id_mecz": "69475",
+"linhas": [
+"Marek Citko 34 - Piotr Włodarczyk 83 (k)"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2684,6 +3556,11 @@
 "hora": "12:00",
 "publico": 5500,
 "resto": "23 maja, 12:00 (5500)",
+"id_mecz": "69476",
+"linhas": [
+"Marcin Mięciel 14, 88",
+"w pierwotnym terminie (22 maja, 19:00) mecz się nie odbył z powodu zalanego boiska"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2696,6 +3573,7 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "26 maja, 17:00 (6500)",
+"id_mecz": "69477",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2708,6 +3586,10 @@
 "hora": "17:00",
 "publico": 2300,
 "resto": "26 maja, 17:00 (2300)",
+"id_mecz": "69478",
+"linhas": [
+"Piotr Rocki 20, Tomasz Prasnal 47 - Grzegorz Niciński 63, Tomasz Frankowski 84"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2720,6 +3602,10 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "26 maja, 17:00 (6000)",
+"id_mecz": "69479",
+"linhas": [
+"Piotr Mandrysz 69"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2732,6 +3618,10 @@
 "hora": "17:00",
 "publico": 3400,
 "resto": "26 maja, 17:00 (3400)",
+"id_mecz": "69480",
+"linhas": [
+"Mariusz Nosal 34 - Maciej Murawski 16, Jacek Magiera 64"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2744,6 +3634,10 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "26 maja, 17:00 (1000)",
+"id_mecz": "69481",
+"linhas": [
+"Tomasz Moskal 11, Grzegorz Wędzyński 78"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2756,6 +3650,10 @@
 "hora": "17:00",
 "publico": 1800,
 "resto": "26 maja, 17:00 (1800)",
+"id_mecz": "69482",
+"linhas": [
+"Arkadiusz Klimek 21"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2768,6 +3666,7 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "26 maja, 17:00 (6000)",
+"id_mecz": "69483",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2780,6 +3679,10 @@
 "hora": "17:00",
 "publico": 12000,
 "resto": "26 maja, 17:00 ( 12 000 )",
+"id_mecz": "69484",
+"linhas": [
+"Justin Nnorom 90, Jarosław Maćkiewicz 90"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2792,6 +3695,10 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "29 maja, 17:00 (5000)",
+"id_mecz": "69485",
+"linhas": [
+"Józef Żymańczyk 29, 56, 62, Grzegorz Bonk 75 - Adam Majewski 58"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2804,6 +3711,7 @@
 "hora": "17:00",
 "publico": 1000,
 "resto": "29 maja, 17:00 (1000)",
+"id_mecz": "69486",
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2816,6 +3724,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "29 maja, 17:00 (1500)",
+"id_mecz": "69487",
+"linhas": [
+"Dariusz Dudek 36, Artur Adamus 49 - Henryk Cackowski 18, Maciej Nuckowski 43"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2828,6 +3740,10 @@
 "hora": "17:00",
 "publico": 8000,
 "resto": "29 maja, 17:00 (8000)",
+"id_mecz": "69488",
+"linhas": [
+"Bartosz Karwan 24, 83, Maciej Sawicki 88"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2840,6 +3756,11 @@
 "hora": "17:00",
 "publico": 300,
 "resto": "29 maja, 17:00 (300)",
+"id_mecz": "69489",
+"linhas": [
+"Grzegorz Rasiak 63 - Jan Woś 77",
+"W 60. minucie Jacek Berensztajn (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2852,6 +3773,10 @@
 "hora": "17:00",
 "publico": 10000,
 "resto": "29 maja, 17:00 ( 10 000 )",
+"id_mecz": "69490",
+"linhas": [
+"Olgierd Moskalewicz 8, 45, Tomasz Frankowski 65, Tomasz Kulawik 76"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2864,6 +3789,10 @@
 "hora": "17:00",
 "publico": 2800,
 "resto": "29 maja, 17:00 (2800)",
+"id_mecz": "69491",
+"linhas": [
+"Piotr Włodarczyk 14, Maciej Mizia 52 - Piotr Gierczak 36"
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 },
@@ -2876,6 +3805,11 @@
 "hora": "17:00",
 "publico": 6000,
 "resto": "29 maja, 17:00 (6000)",
+"id_mecz": "69492",
+"linhas": [
+"Artur Wichniarek 8, 45 (k), 64, Dariusz Gęsior 20, Arkadiusz Świętosławski 42",
+"W 67. minucie Artur Wichniarek (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "I liga 1998/1999",
 "url": "http://www.90minut.pl/liga/0/liga548.html"
 }

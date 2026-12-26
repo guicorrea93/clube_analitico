@@ -8,9 +8,13 @@ Fontes (cada uma numa pasta de data/coleta/and-1/):
          temporada (tablesa/ando96.html ... ando09.html, ando2010.html ... ando2026.html; 1994/95 não tem página).
   wiki   Wikipédia em inglês: artigo de cada temporada ("1995–96 Primera Divisió" ... "2025–26 Primera Divisió", com
          "1999–2000"), com os modelos de tabela, e o artigo da liga ("Primera Divisió"). 1994/95 não tem artigo.
+  wiki_es  Wikipédia em espanhol: o artigo da liga ("Primera División de Andorra") e o de cada temporada, para os
+         artilheiros (ajuste de 25/12/2026). Em data/coleta/and-1/wikipedia-es/.
+  ogol_artilheiros  ogol: a lista de artilheiros de cada edição (estatísticas), em data/coleta/and-1/ogol/artilheiros/.
+  tm_artilheiros    transfermarkt: a lista de artilheiros de cada temporada (AND1), em data/coleta/and-1/transfermarkt/.
 A ESPN ("and.1" responde 400) e o football-data não têm a liga andorrana.
 
-Uso: python coleta/and-1/baixar.py ogol rsssf wiki
+Uso: python coleta/and-1/baixar.py ogol rsssf wiki wiki_es ogol_artilheiros tm_artilheiros
 """
 from __future__ import annotations
 
@@ -68,6 +72,44 @@ def wiki() -> None:
             arq.write_text(txt, encoding="utf-8")
             print(f"wiki {titulo}: {len(txt)}", flush=True)
         _modelos(pasta, titulo)
+
+
+def es_titulo(t: str) -> str:
+    """O artigo da temporada na Wikipédia em espanhol: "Primera División de Andorra 1996-97" ("1999-2000")."""
+    return f"Primera División de Andorra {t[:4]}-{'2000' if t == '1999/00' else t[-2:]}"
+
+
+def wiki_es() -> None:
+    """Ajuste de 25/12/2026, artilheiros: o artigo da liga na Wikipédia em espanhol ("Primera División de Andorra", a
+    coluna "Goleador" do "Historial") e o de cada temporada (o "Máximo goleador" da ficha e a tabela "Máximos
+    goleadores"). Em data/coleta/and-1/wikipedia-es/."""
+    from wikipedia import wikitexto
+    pasta = DADOS / "wikipedia-es"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for titulo in ["Primera División de Andorra"] + [es_titulo(t) for t in TEMPORADAS[1:]]:
+        arq = pasta / f"{titulo}.wiki"
+        if arq.exists():
+            continue
+        txt = wikitexto("es", titulo, espera=3.0)
+        if txt is None:
+            print(f"wiki es: não achei '{titulo}'", flush=True)
+            continue
+        arq.write_text(txt, encoding="utf-8")
+        print(f"wiki es {titulo}: {len(txt)}", flush=True)
+
+
+def ogol_artilheiros() -> None:
+    """Ajuste de 25/12/2026: a lista de artilheiros de cada edição do ogol (a tabela "Artilheiro" das estatísticas), em
+    data/coleta/and-1/ogol/artilheiros/ (artilheiros_fontes.py)."""
+    from artilheiros_fontes import baixar_ogol
+    baixar_ogol(pegar, {t: OGOL_ID[t] for t in TEMPORADAS if t in OGOL_ID}, DADOS / "ogol" / "artilheiros")
+
+
+def tm_artilheiros() -> None:
+    """Ajuste de 25/12/2026: a lista de artilheiros de cada temporada no transfermarkt (AND1), em
+    data/coleta/and-1/transfermarkt/ (artilheiros_fontes.py)."""
+    from artilheiros_fontes import baixar_tm
+    baixar_tm(pegar, "AND1", {t: int(t[:4]) for t in TEMPORADAS[1:]}, DADOS / "transfermarkt")
 
 
 def ogol() -> None:

@@ -17,6 +17,8 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 - football-data: placar e hora desde 2012/13;
 - ESPN (liga `den.1`): estádio, público, gols e cartões desde 2006/07 (25 clubes casados por votação).
 
+**Datas (D-228):** 120 jogos estão sob um intervalo de datas na página da RSSSF ("Round 2 [Aug 1,3]", só em 1997/98). Ficam com a data do ogol 60, nos intervalos em que ele dá dias diferentes aos jogos (o de sexta separado dos de domingo; 4 adiados, fora do intervalo, com aviso). Ficam sem data, com "data entre ..." na observação, 60: nos intervalos em que o ogol põe todos os jogos num dia só, o da rodada, e não há outra fonte com o dia de cada jogo.
+
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; antes de 1945, a final e o mata-mata, depois a tabela; com grupos finais, o grupo do título, depois os outros). Pontos 2-1-0 até 1994/95 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 15 tabelas, saldo em 92, confronto direto em 2).
@@ -493,7 +495,8 @@ Gerado por `python coleta/den-1/importar.py`. Pacote em `data/coleta/den-1/pacot
 
 ### 1997/98
 
-- sem ocorrências
+- 60 jogos sob intervalo de datas na RSSSF ("Round 2 [Aug 1,3]") ficam sem data, com "data entre ..." (D-228): o ogol põe todos os jogos do intervalo num dia só, o da rodada
+- 60 jogos sob intervalo de datas na RSSSF ficam com a data do ogol, que dá dias diferentes aos jogos do mesmo intervalo (D-228); 4 fora do intervalo (adiados), com aviso
 
 ### 1998/99
 

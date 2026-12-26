@@ -99,6 +99,38 @@ def _data(s: str, ano0: int) -> str | None:
     return f"{ano}-{mes:02d}-{int(m.group(2)):02d}"
 
 
+def intervalo(s: str, ano0: int) -> tuple[str, str] | None:
+    """D-228 (Guilherme, 25/12/2026): (1º dia, último dia) do intervalo de datas que a RSSSF dá no lugar da data ("Oct 6-9",
+    "Dec 3-17", "Feb 21,22", "Nov 29-Dec 1"); None se não for intervalo."""
+    m = re.match(r"^\s*([A-Z][a-z]{2})\s+(\d{1,2})((?:\s*[-,]\s*(?:[A-Z][a-z]{2}\s+)?\d{1,2})+)\s*$", s or "")
+    if not m or m.group(1) not in MESES:
+        return None
+    m1 = m2 = MESES[m.group(1)]
+    dias = re.findall(r"(?:([A-Z][a-z]{2})\s+)?(\d{1,2})", m.group(3))
+    for palavra, _ in dias:
+        if palavra:
+            if palavra not in MESES:
+                return None
+            m2 = MESES[palavra]
+    d1 = f"{ano0 if m1 >= 7 else ano0 + 1}-{m1:02d}-{int(m.group(2)):02d}"
+    d2 = f"{ano0 if m2 >= 7 else ano0 + 1}-{m2:02d}-{int(dias[-1][1]):02d}"
+    return (d1, d2) if d1 < d2 else None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"6 e 9/10"; se atravessa o mês, "30/11 e 01/12"."""
+    a1, m1, d1 = iv[0].split("-")
+    a2, m2, d2 = iv[1].split("-")
+    if (a1, m1) == (a2, m2):
+        return f"{int(d1)} e {int(d2)}/{m2}"
+    return f"{d1}/{m1} e {d2}/{m2}"
+
+
+def texto_intervalo(iv: tuple[str, str]) -> str:
+    """Observação do jogo sem data (D-228): "data entre 6 e 9/10 (a página dá só o intervalo)"."""
+    return f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 def _lado(s: str) -> str:
     """O nome do clube: até dois espaços seguidos (à direita pode vir o resto de uma nota da linha de cima)."""
     return re.split(r"\s{2,}", s.strip())[0].strip()
@@ -107,6 +139,7 @@ def _lado(s: str) -> str:
 def rodadas(linhas: list[str], ano0: int) -> list[dict]:
     res = []
     secao, rodada, data, ordem = "", None, None, 0
+    iv = None   # (D-228: o intervalo de datas dos jogos de baixo, "Round 1 [Oct 6-9]", "[Nov 3-6]")
     nota_aberta = None   # o jogo cuja nota "[...", sem fechar, continua nas linhas de baixo
 
     def continua(txt: str) -> None:
@@ -130,11 +163,12 @@ def rodadas(linhas: list[str], ano0: int) -> list[dict]:
         if m:
             ordem += 1
             rodada, data = int(m.group(1)), _data(m.group(2) or "", ano0)
+            iv = intervalo(m.group(2) or "", ano0)
             nota_aberta = None
             continue
         m = DATA_LINHA.match(st)
         if m and l[:1] == "[":   # "[Aug 7]": a data dos jogos de baixo; à direita, o resto da nota do jogo de cima
-            data = _data(m.group(1), ano0)
+            data, iv = _data(m.group(1), ano0), intervalo(m.group(1), ano0)
             continua(m.group(2).strip())
             continue
         if l[:1] == " ":   # linha recuada: o resto da nota do jogo de cima, ou uma nota a mais ("[att: 772]")
@@ -180,7 +214,8 @@ def rodadas(linhas: list[str], ano0: int) -> list[dict]:
         fechou = "]" in nota
         nota = nota.split("]")[0].strip()
         d_jogo = _data(nota, ano0) if nota else None   # ("[Mar 28]" depois do placar: a data do jogo, 1999/00)
-        j = {"secao": secao, "rodada": rodada, "ordem_rodada": ordem, "data": d_jogo or data, "a": _lado(a), "b": b,
+        j = {"secao": secao, "rodada": rodada, "ordem_rodada": ordem, "data": d_jogo or data,
+             "intervalo": None if d_jogo or data else iv, "a": _lado(a), "b": b,
              "gm": gm, "gv": gv, "especial": esp, "nota": None if d_jogo else (nota or None), "campo": None,
              "autores": None}
         res.append(j)

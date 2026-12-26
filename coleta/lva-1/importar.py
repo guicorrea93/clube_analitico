@@ -1,17 +1,19 @@
 """Monta o pacote do campeonato letão (lva-1), 1922 a 2026, e o relatório docs/coleta/lva-1.md.
 
 Escopo (Guilherme, 22/12/2026, opção A e identidade 1): ver coleta/lva-1/edicoes.py. Quatro partes:
-  1922-1939/40   antes da guerra: só as tabelas finais (a da Wikipédia, cópia da RSSSF lethist.html), sem os jogos
-                 (montar_antigas, no fim deste arquivo); de 1923 a 1925, o jogo final entre o campeão de Riga e o da
-                 província, e em 1926 a tabela do torneio final; em 1932, o jogo extra pelo título;
+  1922-1939/40   antes da guerra: as tabelas finais (a da Wikipédia, cópia da RSSSF lethist.html) e, nas temporadas em
+                 que a matriz do kazhe.lv fecha com elas (1924 a 1926, 1928, 1934, 1936 e 1939/40), os jogos da liga, sem
+                 datas (montar_antigas, no fim deste arquivo; kazhe.py); de 1923 a 1925, o jogo final entre o campeão de
+                 Riga e o da província, e em 1926 a tabela do torneio final; em 1932, o jogo extra pelo título;
   1991           as matrizes das duas fases na RSSSF (let91.html), sem datas (montar_1991, no fim deste arquivo);
   1992-2004      a matriz de resultados da Wikipédia (en), sem datas, com a rodada e a data da RSSSF (de 1996 a 2004);
   2005-2026      o calendário do ogol (data, hora e rodada), conferido com a matriz da Wikipédia; 2008 pela matriz (o
                  ogol só tem a 1ª fase), com as datas do ogol e da RSSSF.
 As trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1).
 Tabelas publicadas: Wikipédia (ordem oficial, punições) e RSSSF (lethist.html até 1996 e a página de cada temporada),
-casadas pelo nome e pelos números. Campeões: RSSSF (letchamp.html); artilheiros: RSSSF (lettops.html). Sem a ESPN e sem
-o football-data (não têm a liga letã).
+casadas pelo nome e pelos números. Campeões: RSSSF (letchamp.html); artilheiros: RSSSF (lettops.html). Autores dos gols:
+RSSSF, nas rodadas da página da temporada (1997, 1999 a 2006, o começo de 2007, 2022 e 2026; rsssf_autores.py, nesta
+pasta). Sem a ESPN e sem o football-data (não têm a liga letã).
 
 Pontos: 2-1-0 até 1994; 3-1-0 desde 1995.
 
@@ -39,6 +41,8 @@ import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
+import rsssf_autores  # noqa: E402  (o leitor dos autores dos gols da RSSSF, nesta pasta; o ltu-1 também o usa)
+import kazhe  # noqa: E402  (as matrizes do kazhe.lv, antes da guerra; ajustes de 25/12/2026)
 from edicoes import (ANTIGAS, DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, OUTONO, RAIZ, TEMPORADAS,  # noqa: E402
                      VIRSLIGA_ANTIGA, ano_fim, ano_inicio, nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
 from pacote import gravar  # noqa: E402
@@ -443,6 +447,7 @@ def hora_ogol(t: str, o: dict, m: str, v: str) -> str | None:
     inst = datetime.fromisoformat(f"{d}T{h[:5]}").replace(tzinfo=ZoneInfo(fuso.FUSO_FONTE["ogol"]))
     if fuso.mudou_dia(d, h, "ogol", SLUG) or any(inst.astimezone(z).strftime("%H:%M") == "00:00" for z in MEIA_NOITE_EUROPA):
         MEIA_NOITE_OGOL[t].append(f"{m} x {v} ({d}, {h} no ogol)")
+        o["hora_desc"] = True   # (a data pode estar 1 dia antes: data_hora_desconhecida)
         return None
     return fuso.hora_local(d, h, "ogol", SLUG)
 
@@ -494,7 +499,8 @@ def carregar_ogol(t: str) -> list[dict]:
         rod = CORRIGE_RODADA.get(str(o["id"]))
         if corr:   # (o placar só muda quando o motivo diz)
             ob = f"{o_q} corrigid{'a' if o_q == 'data' else 'o'}: {corr[3]}"
-        res.append({"data": o["data"], "hora": hora_ogol(t, o, m, v), "m": m, "v": v, "nm": o["mandante"], "nv": o["visitante"],
+        res.append({"data": o["data"], "hora": hora_ogol(t, o, m, v), "hora_desc": bool(o.get("hora_desc")), "m": m, "v": v,
+                    "nm": o["mandante"], "nv": o["visitante"],
                     "gm": o["gols_mandante"], "gv": o["gols_visitante"],
                     "rodada": rod[0] if rod else int(r.group(1)) if r else None,
                     "fonte": "ogol", "fonte_id": f"ogol:{o['id']}", "ogol": o, "fase": "Liga", "grupo": None,
@@ -728,17 +734,61 @@ def _data_rs(txt: str | None, t: str) -> str | None:
     return f"{ano_inicio(t)}-{MESES[m.group(1)]:02d}-{int(m.group(2)):02d}"
 
 
+# D-228 (Guilherme, 25/12/2026): o jogo cuja página dá só um intervalo de dias ("[May 13, 14]", "[Jul 1-5]", "[May 29 -
+# Jun 3]", "[Apr-18,19]") fica sem data, com "data entre ... (a página dá só o intervalo)" na observação. O intervalo de
+# mais de 7 dias não é o de uma rodada (são as duas datas de um jogo de ida e volta, "[Sep 11, 24]"): não vale.
+_MES_IV = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
+_INTERVALOS = (re.compile(rf"^\s*{_MES_IV}[\s-]*(\d{{1,2}})\s*[-,/&]\s*(\d{{1,2}})\s*$"),       # May 13, 14; Apr-18,19
+               re.compile(rf"^\s*{_MES_IV}[\s-]*(\d{{1,2}})\s*[-,/]\s*{_MES_IV}[\s-]*(\d{{1,2}})\s*$"))   # May 29 - Jun 3
+
+
+def _intervalo_rs(txt: str | None, t: str) -> tuple[str, str] | None:
+    """D-228: "May 13, 14" -> ("2000-05-13", "2000-05-14"); None quando não é um intervalo de até 7 dias."""
+    s = (txt or "").strip()
+    m = _INTERVALOS[0].match(s)
+    if m:
+        m1, d1, m2, d2 = m.group(1), m.group(2), m.group(1), m.group(3)
+    else:
+        m = _INTERVALOS[1].match(s)
+        if not m:
+            return None
+        m1, d1, m2, d2 = m.groups()
+    try:
+        a, b = date(ano_inicio(t), MESES[m1], int(d1)), date(ano_inicio(t), MESES[m2], int(d2))
+    except (KeyError, ValueError):
+        return None
+    return (a.isoformat(), b.isoformat()) if 1 <= (b - a).days <= 7 else None
+
+
+def dias_intervalo(iv: tuple[str, str]) -> str:
+    """"13 e 14/05"; se atravessa o mês, "29/05 e 03/06" (como o cze-1)."""
+    a, b = date.fromisoformat(iv[0]), date.fromisoformat(iv[1])
+    if a.month == b.month:
+        return f"{a.day} e {b.day}/{b.month:02d}"
+    return f"{a:%d/%m} e {b:%d/%m}"
+
+
+def texto_intervalo(iv: tuple[str, str], data: str | None = None, fonte: str = "") -> str:
+    """D-228: "data entre 13 e 14/05 (a página dá só o intervalo)"; com a data exata de outra fonte que cai fora do
+    intervalo, "a RSSSF dá só o intervalo (entre ...); a data do <fonte>, que fica, cai fora dele" (como o cze-1)."""
+    if data and not iv[0] <= data <= iv[1]:
+        return f"a RSSSF dá só o intervalo (entre {dias_intervalo(iv)}); a data do {fonte}, que fica, cai fora dele"
+    return "" if data else f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+
+
 def rodadas_rsssf(t: str) -> list[dict]:
     """Os jogos da liga, rodada a rodada, na página da temporada da RSSSF (1996 a 2008): "Round 3 [Apr 22]" ou "Round 1"
-    seguido de "[Apr 7]", e "Skonto       2-0 Policija     [Miholaps 11]" (os autores dos gols, nas linhas recuadas ou
-    entre parênteses, ficam de fora). 1996 tem outro formato: "------ ROUND 1 ------", "20-Apr-96" e "1. Skonto/Metals -
+    seguido de "[Apr 7]", e "Skonto       2-0 Policija     [Miholaps 11]" (os autores dos gols, na mesma linha, nas
+    linhas recuadas ou, em 1997, entre parênteses, vão em "autores_txt"; o intervalo de dias do cabeçalho, em "intervalo"). 1996 tem outro formato: "------ ROUND 1 ------", "20-Apr-96" e "1. Skonto/Metals -
     Skonto  0 : 5 (0:1)". A seção (2008: "First Stage", "Championship Playoff") separa as fases."""
     pg = pagina_rsssf(t)
     if not pg:
         return []
     res, secao, rodada, data, comecou, acabou = [], "", None, None, False, False
     adiados = atrasado = False
-    for l in pg[0].split("\n"):
+    iv = None   # (o intervalo de dias do cabeçalho, D-228)
+    linhas_pg = pg[0].split("\n")
+    for i_l, l in enumerate(linhas_pg):
         st = l.strip()
         if not st:
             continue
@@ -746,7 +796,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
             secao, rodada, acabou = st, None, False
             continue
         if re.match(r"^Group [A-Z]$", st):   # (1996: o grupo B da 2ª fase vem sem rodadas e sem datas)
-            rodada, data = None, None
+            rodada, data, iv = None, None, None
             continue
         if comecou and SECAO_FIM.match(l) and not l[0].isspace():
             # a tabela final, a copa, a 2ª divisão: a liga acabou (as rodadas de depois são de outra competição)
@@ -757,10 +807,11 @@ def rodadas_rsssf(t: str) -> list[dict]:
         m = re.match(r"^(?:-+\s*)?Round (\d+)\s*(?:-+)?\s*(?:\[(.*?)\])?", st, flags=re.I)
         if m and not l[0].isspace():
             comecou, rodada, data, adiados = True, int(m.group(1)), _data_rs(m.group(2), t), False
+            iv = _intervalo_rs(m.group(2), t)
             continue
         if re.match(r"(?i)^-+\s*postponed games\s*-+$", st):
             # (1996: os adiados vêm juntos sob uma data, com o FK Liepaja duas vezes em 22/07: ficam sem data)
-            rodada, data, adiados = None, None, True
+            rodada, data, adiados, iv = None, None, True, None
             comecou = True
             continue
         if re.match(r"(?i)^delayed match:?$", st):   # (1996: o jogo atrasado listado na 18ª rodada: sem data)
@@ -769,10 +820,11 @@ def rodadas_rsssf(t: str) -> list[dict]:
         m = re.match(r"^(\d{1,2})-([A-Z][a-z]{2})-(\d{2})\s*$", st)   # 1996: "20-Apr-96"
         if m and comecou and m.group(2) in MESES:
             data = None if adiados else f"{ano_inicio(t)}-{MESES[m.group(2)]:02d}-{int(m.group(1)):02d}"
+            iv = None
             continue
         m = re.match(r"^\[([^\]]*)\]\s*$", st)
         if m and not l[0].isspace() and comecou:   # "[Aug 7]": a data dos jogos de baixo
-            data = _data_rs(m.group(1), t)
+            data, iv = _data_rs(m.group(1), t), _intervalo_rs(m.group(1), t)
             continue
         if not comecou or l[0].isspace() or st.startswith("("):
             continue
@@ -780,7 +832,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
         if m96:
             res.append({"secao": secao, "rodada": None if atrasado else rodada, "data": None if atrasado else data,
                         "a": m96.group(1).strip(), "b": m96.group(2).strip(), "gm": int(m96.group(3)),
-                        "gv": int(m96.group(4)), "nota": None})
+                        "gv": int(m96.group(4)), "nota": None, "intervalo": None})
             atrasado = False
             continue
         if re.match(r"^\d+\.", st):   # (linha de tabela: " 1.Skonto   28 21 ...")
@@ -795,10 +847,17 @@ def rodadas_rsssf(t: str) -> list[dict]:
         notas = re.findall(r"\[([^\]]*)\]?", m.group(5) or "")
         d_jogo = next((_data_rs(n, t) for n in notas if _data_rs(n, t)), None)
         incerta = any("?" in n or "later" in n for n in notas)
-        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data), "a": m.group(1).strip(),
+        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data),
+                    "intervalo": None if d_jogo or incerta else iv, "a": m.group(1).strip(),
                     "b": m.group(4).strip(), "gm": int(m.group(2)), "gv": int(m.group(3)),
+                    # (o começo dos autores dos gols, quando o colchete continua na linha de baixo, não é nota: "Voronkov 8,
+                    # Poljakovs" ia para a observação)
                     "nota": "; ".join(n.strip() for n in notas if not _data_rs(n, t) and not re.search(r"\d+\s*$", n)
-                                      and "Att" not in n) or None})
+                                      and "Att" not in n and not rsssf_autores.parece_autores(f"[{n}]")) or None,
+                    # (os autores dos gols: os colchetes da linha do jogo ou o bloco recuado logo abaixo; ajustes de 25/12/2026,
+                    # rsssf_autores)
+                    "autores_txt": rsssf_autores.bloco(linhas_pg, i_l, mesma_linha=True)
+                    or rsssf_autores.bloco_parenteses(linhas_pg, i_l)})   # (1997: entre parênteses, na linha de baixo)
     return res
 
 
@@ -866,6 +925,10 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         r["_j"] = j
         j["rodada"] = r["rodada"]
         j["data"] = j["data"] or r["data"]
+        if r.get("intervalo"):   # (D-228: sem data, com o intervalo na observação; com a data de outra fonte, ela fica)
+            nota_iv = texto_intervalo(r["intervalo"], j["data"], "ogol")
+            j["obs"] = "; ".join(x for x in (j["obs"], nota_iv) if x)
+            j["intervalo"] = r["intervalo"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award", r["nota"]):
             j["especial"] = "awd"
@@ -917,6 +980,10 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
     total = sum(len(e["jogos"]) for e in etapas)
     casados = sum(1 for e in etapas for j in e["jogos"] if j.get("_rs"))
     sem = [r for r in rs if not r.get("_j")]
+    iv_ = [j for e in etapas for j in e["jogos"] if j.get("intervalo")]
+    if iv_:   # (D-228)
+        ocorr.append(f"D-228: {len(iv_)} jogos com só o intervalo de dias na RSSSF ficam sem data, com \"data entre ... (a "
+                     f"página dá só o intervalo)\" ({sum(1 for j in iv_ if j['data'])} com a data de outra fonte)")
     ocorr.append(f"RSSSF rodada a rodada: {casados} de {total} jogos da matriz com a rodada"
                  f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)"
                  + (f"; {len(sem)} jogos da RSSSF sem par na matriz (ex.: {sem[0]['a']} {sem[0]['gm']}-{sem[0]['gv']} "
@@ -1627,6 +1694,47 @@ def rodadas_pela_rsssf(t: str, jogos: list[dict], cs: set, ocorr: list[str]) -> 
             j["rodada"] = None
     ocorr.append(f"rodada do ogol errada (vai de 1 a 12): fica a da RSSSF em {casados} de {len(jogos)} jogos (o mesmo par e "
                  f"o mesmo placar)" + (f"; {len(jogos) - casados} ficam sem rodada" if casados < len(jogos) else ""))
+
+
+# Data dos jogos do ogol com a hora desconhecida (ajustes de 25/12/2026; seção 3a das pendências da Europa, "Data dos jogos
+# com a hora desconhecida"): o ogol guarda o jogo sem horário na meia-noite da Europa do dia do jogo, e a mostra em
+# Brasília, às 19:00 ou 20:00 do dia anterior; a data que ele dá fica 1 dia antes. Conferido com as datas exatas da
+# RSSSF (o mesmo par e o mesmo placar): na grande maioria desses jogos a RSSSF dá o dia seguinte ao do ogol.
+def data_hora_desconhecida(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """Nos jogos do ogol com a hora desconhecida ("hora_desc", de hora_ogol), fica a data exata da RSSSF quando ela é o
+    dia seguinte ao do ogol (o mesmo par e o mesmo placar; com dois jogos do par, o mais perto). Sem a RSSSF, com a mesma
+    data ou com outra diferença, fica a do ogol. A conta vai às ocorrências da temporada."""
+    alvo = [j for j in jogos if j.get("hora_desc") and j.get("data") and j.get("gm") is not None]
+    if not alvo:
+        return
+    cs = {j["m"] for j in jogos} | {j["v"] for j in jogos}
+    rs = [r for r in rodadas_rsssf(t) if r.get("data")]
+    for r in rs:
+        r["A"], r["B"] = nome_rs_curto(r["a"], cs, t), nome_rs_curto(r["b"], cs, t)
+    mudou, iguais, outra, sem, ex = 0, 0, 0, 0, []
+    for j in alvo:
+        cand = [r for r in rs if j["m"] in r["A"] and j["v"] in r["B"] and (r["gm"], r["gv"]) == (j["gm"], j["gv"])]
+        if not cand:
+            sem += 1
+            continue
+        r = min(cand, key=lambda r: abs((date.fromisoformat(r["data"]) - date.fromisoformat(j["data"])).days))
+        dif = (date.fromisoformat(r["data"]) - date.fromisoformat(j["data"])).days
+        if dif == 1:
+            j["obs"] = "; ".join(x for x in (j.get("obs"), f"data da RSSSF ({r['data']}); o ogol dá {j['data']}, o dia "
+                                             f"anterior, com a hora que ele põe quando não a tem (a meia-noite da Europa "
+                                             f"vista de Brasília)") if x)
+            if len(ex) < 3:
+                ex.append(f"{j['m']} x {j['v']} (ogol {j['data']}, RSSSF {r['data']})")
+            j["data_ogol"], j["data"] = j["data"], r["data"]
+            mudou += 1
+        elif dif == 0:
+            iguais += 1
+        else:
+            outra += 1
+    ocorr.append(f"data dos {len(alvo)} jogos do ogol com a hora desconhecida, pela RSSSF: {mudou} ficam com o dia seguinte, "
+                 f"o da RSSSF" + (f" (ex.: {'; '.join(ex)})" if ex else "") + f"; {iguais} com a mesma data nas duas"
+                 + (f"; {outra} com outra diferença (fica a do ogol)" if outra else "")
+                 + (f"; {sem} sem o jogo com a data exata na RSSSF (fica a do ogol, que pode estar 1 dia antes)" if sem else ""))
 
 
 # ------------------------------------------------------------------ artilheiros
@@ -2654,6 +2762,18 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        # ---- autores dos gols pelas rodadas da RSSSF (1997, 1999 a 2006, o começo de 2007, 2022 e 2026, onde a página traz;
+        # ajustes de 25/12/2026): o mesmo par, a rodada ou a data, o mesmo placar e a conta que fecha
+        if ano_inicio(t) >= 1991:
+            cs_au = {j["m"] for j in jogos} | {j["v"] for j in jogos}
+            n_au, av_au, conf_au = rsssf_autores.ligar(jogos, rodadas_rsssf(t), lambda s_: nome_rs_curto(s_, cs_au, t),
+                                                       ja_tem=lambda j_: bool(j_.get("autores_rs")))
+            ocorr[t].extend(rsssf_autores.resumo(jogos, n_au, av_au, conf_au))
+
+        # ---- data dos jogos do ogol com a hora desconhecida, pela RSSSF (ajustes de 25/12/2026)
+        if era_ogol:
+            data_hora_desconhecida(t, jogos, ocorr[t])
+
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))
@@ -2813,7 +2933,7 @@ def main() -> None:
         print(f"{t}: {len(jogos)} jogos, {len(ordem)} clubes, tabelas {conferidas} ok / {divergentes} div, autores {autor_ano}, "
               f"campeão {campeao or '—'}", flush=True)
 
-    linhas_rel += montar_antigas(tab, nomes, ocorr, camp_rs)   # 1922 a 1939/40: só as tabelas finais
+    linhas_rel += montar_antigas(tab, nomes, ocorr, camp_rs)   # 1922 a 1939/40: as tabelas finais e os jogos do kazhe.lv
     linhas_rel += montar_1991(tab, nomes, ocorr, camp_rs)      # 1991: as matrizes da RSSSF
     for x in tab["classificacao_final"]:   # quem só está nas tabelas (a seleção de 1953, sem jogos): o nome da Wikipédia
         if x["clube"] not in nomes:
@@ -2856,9 +2976,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "desde 1991 (1991 ainda com o nome da RSS; Virslīga desde 1992). Ficam de fora 1921 (abandonado), 1940/41 e 1941 "
         "(interrompidos), 1942 a 1945 (guerra), a liga da RSS da Letônia (1946-1990), as barragens com a 2ª divisão e "
         "2027.", "",
-        f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols, {len(tab['clubes'])} clubes. "
-        "Sem a ESPN e sem o football-data (não têm a liga letã): sem autores dos gols nem cartões. De 1922 a 1939/40, só "
-        "as tabelas finais (sem os jogos da liga).", "",
+        f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols ({len(tab['gols'])} com o "
+        f"autor, pela RSSSF, em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026), {len(tab['clubes'])} clubes. Sem a ESPN "
+        "e sem o football-data (não têm a liga letã): sem cartões, e sem autores dos gols nas outras temporadas. De 1922 a "
+        f"1939/40, as tabelas finais e, em 1924, 1925, 1926, 1928, 1934, 1936 e 1939/40, os jogos da liga pelo kazhe.lv "
+        f"({sum(1 for x in tab['partidas'] if x['fonte'] == 'kazhe.lv')}, sem datas).", "",
         "**Fontes:**",
         "- ogol (zerozero, \"liga-leta\"): base dos jogos desde 2005, com data, hora (convertida do horário de "
         "Brasília para a hora local) e rodada (as edições de 1992 a 2004 "
@@ -2870,7 +2992,14 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- RSSSF: as tabelas finais de 1921 a 1996 (tablesl/lethist.html), a página de cada temporada (let91.html a "
         "let09.html, let2010.html a let2026.html: as tabelas; as matrizes de 1991, base dos jogos dele; os jogos rodada a "
         "rodada de 1996 a 2026, menos 2011, 2012 e 2025, com a rodada e a data dos jogos da matriz de 1996 a 2004 e de "
-        "2008 e o voto na conferência do ogol), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html).", "",
+        "2008 e o voto na conferência do ogol; os autores dos gols, na linha do jogo ou debaixo dela (em 1997, entre "
+        "parênteses), em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026, só no jogo do mesmo par e do mesmo placar, quando a conta fecha: "
+        "`coleta/lva-1/rsssf_autores.py`), a lista de campeões (letchamp.html) e a de artilheiros (lettops.html);",
+        "- kazhe.lv (\"Latvijas futbola vēsture 1907-1940\", a página de cada ano, `data/coleta/lva-1/kazhe/`): a matriz "
+        "de resultados da liga antes da guerra (sem datas; a linha é o mandante; no turno único de 1924 a 1926 a matriz não "
+        "diz o mando). Os jogos só entram na temporada em que a matriz está inteira e a tabela calculada dela é igual, clube "
+        "a clube, à tabela publicada (`kazhe.py` e `jogos_kazhe`); nas outras, os gols de alguns clubes diferem da RSSSF e "
+        "fica só a tabela.", "",
         "**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela "
         "calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando "
         "melhoram a conferência da temporada inteira (trava do isr-1); com a RSSSF como 3ª fonte, as correções ficam "
@@ -2908,12 +3037,19 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "(`nome_rs_curto`, RSSSF_NOMES por temporada).",
         "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
         "## O que não deu para coletar", "",
-        "- **Jogos de 1922 a 1939/40:** só as tabelas finais (a RSSSF e a Wikipédia); os placares estão no kazhe.lv "
-        "(\"Futbols Latvijā 1907-1940\"), fonte para depois.",
+        "- **Jogos de 1922 a 1939/40:** o kazhe.lv tem a matriz de quase todas as temporadas, mas em 1922, 1923, 1927, 1929 "
+        "a 1933, 1937/38 e 1938/39 a tabela calculada dela não fecha com a tabela publicada (RSSSF e Wikipédia) nos gols de "
+        "alguns clubes, e em 1935 falta um resultado (a célula vem \":12\"): sem uma 3ª fonte (os jornais da época), essas "
+        "temporadas ficam só com a tabela. Não há datas.",
         "- **Datas de 1991 a 1995:** não há fonte com a data de cada jogo (1991 e 1995 em matrizes; de 1992 a 1994, a "
-        "matriz da Wikipédia sem datas); de 1996 a 2004, as datas são as da rodada na RSSSF (algumas rodadas só com o "
-        "intervalo de dias ficam sem data).",
-        "- **Autores dos gols:** a RSSSF tem parte deles (quase todos de 2002 a 2006, 2022 e 2026); não foram lidos.",
+        "matriz da Wikipédia sem datas); de 1996 a 2004, as datas são as da rodada na RSSSF (as rodadas com só o "
+        "intervalo de dias, em 1997, 1998 e 2001, ficam sem data, com \"data entre ... (a página dá só o intervalo)\" na "
+        "observação: D-228).",
+        "- **Data dos jogos do ogol sem hora (2005 a 2007):** o ogol dá o dia anterior (a meia-noite da Europa vista de "
+        "Brasília); fica a data da RSSSF quando ela tem o jogo com o dia seguinte; sem ela, a do ogol, que pode estar 1 dia "
+        "antes.",
+        "- **Autores dos gols:** só onde a RSSSF os traz, em 1997, de 1999 a 2006, no começo de 2007, em 2022 e em 2026 "
+        "(lidos nos ajustes de 25/12/2026); nas outras temporadas nenhuma fonte em lote os tem.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")
@@ -2977,9 +3113,63 @@ def clube_hist(x: dict, t: str) -> str | None:
     return RSSSF_CIDADE.get((x["nome"], x["cidade"])) or nome_rs_1(x["nome"], t)
 
 
+# kazhe.lv (ajustes de 25/12/2026): os jogos da liga antes da guerra, pela matriz da página do ano (coleta/lva-1/kazhe.py).
+# Clube cujos jogos saem antes de conferir (o que desistiu e a tabela publicada não conta): temporada -> nomes do kazhe.lv
+KAZHE_FORA: dict[str, set] = {"1924": {"Kaiserwald"}, "1937/38": {"V. Ķuze"}}
+# nome do kazhe.lv que não lembra a chave do cadastro: nome -> chave (os outros conferem pela 1ª palavra)
+KAZHE_NOMES: dict[str, str] = {"Ķeizarmežs": "Kaiserwald", "Olimpija": "Olimpia Liepaja", "Liepājas Olimpija": "Olimpia Liepaja",
+                               "Vanderers": "Riga Vanderer", "US": "Universitātes Sports", "V. Ķuze": "V Kuze",
+                               "Liepājas LNJS": "LNJS", "16. JAPSK": "16 JAPSK", "Makkabi": "Maccabi", "YMCA": "JKS Riga"}
+
+
+def jogos_kazhe(t: str, ativos: list[dict], pts) -> tuple[list[dict], str]:
+    """Os jogos da liga da temporada pelo kazhe.lv, só quando a matriz está inteira e a tabela calculada dela é igual, clube
+    a clube, à tabela publicada (a da RSSSF lethist.html, que a Wikipédia copia): cada linha da matriz casa com a linha da
+    tabela de números iguais (jogos, V-E-D, gols e pontos), e o nome do kazhe.lv tem de conferir com o clube (KAZHE_NOMES ou
+    a 1ª palavra). Devolve ([{"m", "v", "nm", "nv", "gm", "gv", "wo", "turno_unico"}], aviso)."""
+    arq = DADOS / "kazhe" / f"gadi_{kazhe.PAGINA[t]}.html"
+    if not arq.exists():
+        return [], ""
+    m = kazhe.matriz(arq)
+    if not m:
+        return [], "kazhe.lv: a página não tem a matriz da liga; fica sem os jogos"
+    fora = KAZHE_FORA.get(t, set())
+    if fora:
+        m = dict(m, clubes=[c for c in m["clubes"] if c not in fora],
+                 jogos=[j for j in m["jogos"] if j["m"] not in fora and j["v"] not in fora])
+    n = len(m["clubes"])
+    pub = {x["clube"]: pub_wiki(x, pts) for x in ativos}
+    j_pub = max((v[0] for v in pub.values()), default=0)
+    esperados = j_pub * len(pub) // 2   # (turno e returno, ou turno único quando cada clube jogou n - 1 vezes)
+    turno_unico = j_pub == len(pub) - 1
+    if len(m["jogos"]) != esperados or n != len(pub):
+        return [], (f"kazhe.lv: a matriz da liga tem {len(m['jogos'])} jogos e {n} clubes, e a tabela publicada pede "
+                    f"{esperados} jogos e {len(pub)} clubes (faltam resultados); fica sem os jogos, só com a tabela publicada")
+    calc = kazhe.tabela(m, pts[0])
+    mapa, ruins = {}, []
+    for c, v in calc.items():
+        hit = [k for k, w in pub.items() if w == v]
+        nome_ok = lambda k: KAZHE_NOMES.get(c) == k or clubes._normal(k).split()[0].startswith(  # noqa: E731
+            clubes._normal(c).split()[0].rstrip("."))
+        if len(hit) == 1 and nome_ok(hit[0]):
+            mapa[c] = hit[0]
+        else:
+            k_ = next((k for k in pub if nome_ok(k)), None)
+            ruins.append(f"{c}: {v[4]}-{v[5]} gols e {v[6]} pontos nos jogos do kazhe.lv"
+                         + (f", {pub[k_][4]}-{pub[k_][5]} e {pub[k_][6]} na tabela publicada" if k_ else ""))
+    if ruins or len(mapa) != len(pub):
+        return [], (f"kazhe.lv: a tabela calculada da matriz da liga não fecha com a tabela publicada em {len(ruins)} de {n} "
+                    f"clubes (ex.: {ruins[0] if ruins else '—'}); fica sem os jogos, só com a tabela publicada (PE-T2: uma "
+                    f"fonte contra a outra, sem a terceira)")
+    aviso = (f"kazhe.lv: os jogos de {', '.join(sorted(fora))} saem (desistiu, e a tabela publicada não os conta)"
+             if fora else "")
+    return [dict(j, m=mapa[j["m"]], v=mapa[j["v"]], nm=j["m"], nv=j["v"], turno_unico=turno_unico)
+            for j in m["jogos"]], aviso
+
+
 def montar_antigas(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[tuple]:
-    """As temporadas de 1922 a 1939/40: só as tabelas finais (a da Wikipédia, cópia da RSSSF lethist.html, conferida com
-    ela linha a linha), sem os jogos. De 1922 a 1926 a classificação é a do grupo de Riga (a 1ª classe, "1. grupas A
+    """As temporadas de 1922 a 1939/40: as tabelas finais (a da Wikipédia, cópia da RSSSF lethist.html, conferida com
+    ela linha a linha) e, onde a matriz do kazhe.lv fecha com elas, os jogos da liga (jogos_kazhe). De 1922 a 1926 a classificação é a do grupo de Riga (a 1ª classe, "1. grupas A
     apakšgrupa"), cujo 1º foi sempre o campeão; o jogo final com o campeão da província (1923 a 1925) e o torneio final de
     1926 ficam numa fase à parte, fora dos números (como a fase nacional do hun-1, D-72). Em 1932, o jogo extra pelo título
     (ASK 3-1 Riga Wanderer), também fora dos números."""
@@ -3052,6 +3242,32 @@ def montar_antigas(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[t
                                                               "the champions\"); sem data e sem o local"))
         ordem = [x["clube"] for x in tb["ativos"]]
         campeao = ordem[0]
+        # os jogos da liga pelo kazhe.lv (ajustes de 25/12/2026): só quando a matriz está inteira e fecha, clube a clube, com a tabela
+        # publicada (jogos_kazhe); sem data, sem rodada; no turno único, a matriz não diz o mando
+        jogos_kz, aviso_kz = jogos_kazhe(t, tb["ativos"], pts)
+        if aviso_kz:
+            ocorr[t].append(aviso_kz)
+        if jogos_kz:
+            ocorr[t].append(f"jogos da liga pelo kazhe.lv ({len(jogos_kz)}, a matriz da página de {kazhe.PAGINA[t]}): a tabela "
+                            f"calculada deles é igual, clube a clube, à tabela publicada (RSSSF e Wikipédia); sem data e sem "
+                            f"rodada" + ("; turno único, e a matriz não diz o mando (o clube da linha fica como mandante)"
+                                         if jogos_kz[0]["turno_unico"] else ""))
+        for k, j in enumerate(jogos_kz, len(jogos) + 1):   # (depois dos jogos da RSSSF, que ficam com o id de antes)
+            nomes[j["m"]][f"kazhe:{j['nm']}"].add(t)
+            nomes[j["v"]][f"kazhe:{j['nv']}"].add(t)
+            obs = []
+            if j["turno_unico"]:
+                obs.append("turno único; o kazhe.lv dá o placar na matriz, sem o mando (o clube da linha fica como mandante)")
+            if j["wo"]:
+                obs.append(f"W.O.: vitória do {clubes.exibicao(j['m'] if j['wo'] == 'm' else j['v'])} (kazhe.lv \"w:o\"; a "
+                           f"tabela conta a vitória sem gols)")
+            tab["partidas"].append({
+                "id": f"{t.replace('/', '-')}-{k:04d}", "temporada": t, "fase": "Liga", "grupo": None, "rodada": None,
+                "data": None, "hora": None, "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
+                "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": None, "penaltis_visitante": None,
+                "resultado_especial": "wo" if j["wo"] else None, "estadio": None, "cidade": None, "publico": None,
+                "fonte": "kazhe.lv", "fonte_id": f"https://kazhe.lv/futbols/gadi/{kazhe.PAGINA[t]}", "gols_texto": None,
+                "observacao": "; ".join(obs) or None, "arbitro": None, "_derrota_dois": False})
         for k, (fase, a, b, gm, gv, obs) in enumerate(jogos, 1):
             ca, cb = nome_rs_1(a, t), nome_rs_1(b, t)
             if ca is None or cb is None:
@@ -3086,7 +3302,7 @@ def montar_antigas(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[t
         rs_por = {x["clube"]: y for x, y in zip(tb["ativos"], etapas[0][2])}
         for x in tb["ativos"]:
             j_, v_, e_, d_, gp, gc, p = pub_wiki(x, pts)
-            obs = ["números da tabela publicada (sem os jogos)"]
+            obs = ["números da tabela publicada" + (", iguais aos dos jogos do kazhe.lv" if jogos_kz else " (sem os jogos)")]
             if (t, x["clube"]) in NUMEROS_RSSSF:
                 y = rs_por[x["clube"]]
                 obs.append(f"números da RSSSF: {NUMEROS_RSSSF[(t, x['clube'])]}")
@@ -3103,15 +3319,19 @@ def montar_antigas(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[t
                 "gols_pro": gp, "gols_contra": gc, "pontos": p, "ajuste_pontos": x["ajuste"] or 0,
                 "situacao": "campeao" if x["clube"] == campeao else "rebaixado" if x["clube"] in rebaixados else None,
                 "fonte": "Wikipédia (tabela final, cópia da RSSSF)", "observacao": "; ".join(obs)})
+        # (turno único quando cada clube jogou uma vez contra cada um: 1924 a 1926, pela tabela publicada e pelo kazhe.lv)
+        unico = max(pub_wiki(x, pts)[0] for x in tb["ativos"]) == len(tb["ativos"]) - 1
         if ano_inicio(t) <= 1926:
-            fase0 = "o grupo de Riga (1ª classe) em turno e returno; o 1º é o campeão letão"
+            fase0 = ("o grupo de Riga (1ª classe) em " + ("turno único" if unico else "turno e returno") +
+                     "; o 1º é o campeão letão")
             formato = (fase0 + (" (o campeão de Riga não teve adversário da província)" if t == "1922" else
                                 "; depois, um jogo final com o campeão da província" if t != "1926" else
                                 "; depois, um torneio final de 5 clubes (Riga e os quatro distritos), em turno único"))
-            formato += "; só as tabelas finais (sem os jogos do grupo)"
+            formato += ("; os jogos do grupo pelo kazhe.lv (sem datas)" if jogos_kz else
+                        "; só as tabelas finais (sem os jogos do grupo)")
         else:
             formato = ("Virslīga em pontos corridos (turno e returno" + (", outono-primavera" if "/" in t else "") +
-                       "); só a tabela final (sem os jogos)")
+                       ")" + ("; os jogos pelo kazhe.lv (sem datas)" if jogos_kz else "; só a tabela final (sem os jogos)"))
             if jogos:
                 formato += "; desempate pelo título em jogo extra"
         if t in ANTIGAS_TEXTO:
@@ -3135,14 +3355,18 @@ def montar_antigas(tab: dict, nomes: dict, ocorr: dict, camp_rs: dict) -> list[t
             "num_clubes": len(ordem), "pontos_vitoria": 2, "pontos_empate": None, "pontos_derrota": None,
             "formato": formato, "campeao": clubes.exibicao(campeao), "vice": clubes.exibicao(ordem[1]), "co_campeao": None,
             "fontes": "Wikipédia + RSSSF", "observacao": "; ".join(EXPLICACOES.get(t, [])) or None, "oficial": None})
-        gols = sum(gm + gv for _, _, _, gm, gv, _ in jogos)
-        tab["conferencia"].append({"temporada": t, "jogos": len(jogos), "jogos_esperados": None,
+        gols = sum(gm + gv for _, _, _, gm, gv, _ in jogos) + sum((j["gm"] or 0) + (j["gv"] or 0) for j in jogos_kz)
+        n_jogos = len(jogos) + len(jogos_kz)
+        tab["conferencia"].append({"temporada": t, "jogos": n_jogos,
+                                   "jogos_esperados": (len(jogos_kz) + len(jogos)) if jogos_kz else None,
                                    "tabelas_conferidas": conferidas, "tabelas_divergentes": divergentes, "gols": gols,
                                    "gols_com_autor": 0,
-                                   "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}; só "
-                                                 f"a tabela final, sem os jogos da liga"})
-        linhas.append((t, len(ordem), len(jogos), gols, 0, conferidas, divergentes, clubes.exibicao(campeao), ""))
-        print(f"{t}: tabela final, {len(ordem)} clubes, {len(jogos)} jogos, campeão {campeao}", flush=True)
+                                   "observacao": f"campeão {clubes.exibicao(campeao)}; lista da RSSSF: {nome_rs or '—'}; " +
+                                                 (f"os {len(jogos_kz)} jogos da liga pelo kazhe.lv, que fecham com a tabela "
+                                                  f"publicada" if jogos_kz else "só a tabela final, sem os jogos da liga")})
+        linhas.append((t, len(ordem), n_jogos, gols, 0, conferidas, divergentes, clubes.exibicao(campeao), ""))
+        print(f"{t}: tabela final, {len(ordem)} clubes, {n_jogos} jogos ({len(jogos_kz)} do kazhe.lv), campeão {campeao}",
+              flush=True)
     return linhas
 
 

@@ -140,6 +140,9 @@
 "hora": "16:15",
 "publico": 1000,
 "resto": "3 września, 16:15 (1000)",
+"linhas": [
+"na boisku 4-1"
+],
 "pagina": "Liga 1933, grupa: mistrzowska",
 "url": "http://www.90minut.pl/liga/1/liga11141.html"
 },
@@ -596,6 +599,9 @@
 "hora": null,
 "publico": 3000,
 "resto": "1 października (3000)",
+"linhas": [
+"na boisku 2-1"
+],
 "pagina": "Liga 1933, grupa: spadkowa",
 "url": "http://www.90minut.pl/liga/1/liga11142.html"
 },
@@ -1292,6 +1298,9 @@
 "hora": "17:30",
 "publico": 5000,
 "resto": "11 czerwca, 17:30 (5000)",
+"linhas": [
+"mecz przerwany w 85. minucie przy stanie 4-1"
+],
 "pagina": "Liga 1933, grupa: zachodnia",
 "url": "http://www.90minut.pl/liga/1/liga11139.html"
 },
@@ -1400,6 +1409,9 @@
 "hora": "11:00",
 "publico": 1500,
 "resto": "9 lipca, 11:00 (1500)",
+"linhas": [
+"mecz przerwany w 48. minucie przy stanie 1-0"
+],
 "pagina": "Liga 1933, grupa: zachodnia",
 "url": "http://www.90minut.pl/liga/1/liga11139.html"
 },

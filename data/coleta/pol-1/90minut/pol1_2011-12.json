@@ -8,6 +8,10 @@
 "hora": "13:30",
 "publico": 9564,
 "resto": "30 lipca, 13:30 (9564)",
+"id_mecz": "783287",
+"linhas": [
+"Alexandru Suvorov 11 (k) - Aleksandar Vuković 62 (k), Michał Zieliński 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -20,6 +24,11 @@
 "hora": "18:30",
 "publico": 14654,
 "resto": "23 listopada, 18:30 ( 14 654 )",
+"id_mecz": "783403",
+"linhas": [
+"Maciej Rybus 19, Miroslav Radović 60, Danijel Ljuboja 75",
+"w pierwotnym terminie (31 lipca, 17:00) odwołany z powodu złego stanu boiska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -32,6 +41,11 @@
 "hora": "18:00",
 "publico": 600,
 "resto": "29 lipca, 18:00 (600)",
+"id_mecz": "783409",
+"linhas": [
+"Artjoms Rudņevs 21, 75, 79, Cezary Stefańczyk 24 (s), Semir Štilić 30",
+"w Bełchatowie"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -44,6 +58,10 @@
 "hora": "18:30",
 "publico": 3969,
 "resto": "1 sierpnia, 18:30 (3969)",
+"id_mecz": "783422",
+"linhas": [
+"Róbert Demjan 82, Adam Cieśliński 89 (k) - Tomasz Frankowski 6 (k), 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -56,6 +74,10 @@
 "hora": "20:30",
 "publico": 3500,
 "resto": "29 lipca, 20:30 (3500)",
+"id_mecz": "783440",
+"linhas": [
+"Bruno 79"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -68,6 +90,10 @@
 "hora": "15:45",
 "publico": 4500,
 "resto": "30 lipca, 15:45 (4500)",
+"id_mecz": "783450",
+"linhas": [
+"Arkadiusz Piech 61, Paweł Abbott 90 (k) - Marcin Żewłakow 79"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -80,6 +106,11 @@
 "hora": "14:30",
 "publico": 7890,
 "resto": "31 lipca, 14:30 (7890)",
+"id_mecz": "783466",
+"linhas": [
+"Johan Voskamp 78 - Paweł Olkowski 32",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -92,6 +123,10 @@
 "hora": "18:00",
 "publico": 5900,
 "resto": "30 lipca, 18:00 (5900)",
+"id_mecz": "783492",
+"linhas": [
+"Przemysław Oziębała 75 - Dudu Biton 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -104,6 +139,10 @@
 "hora": "17:00",
 "publico": 12546,
 "resto": "7 sierpnia, 17:00 ( 12 546 )",
+"id_mecz": "783290",
+"linhas": [
+"Saïdi Ntibazonkiza 90 - Manú 12, 24, Miroslav Radović 68"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -116,6 +155,10 @@
 "hora": "13:30",
 "publico": 1600,
 "resto": "6 sierpnia, 13:30 (1600)",
+"id_mecz": "783307",
+"linhas": [
+"Jacek Popek 6, 9, 71, Miroslav Božok 33, Marcin Żewłakow 48, Maciej Szmatiuk 52"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -128,6 +171,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "5 sierpnia, 18:00 (3500)",
+"id_mecz": "783326",
+"linhas": [
+"Aleksander Kwiek 46 - Łukasz Broź 70 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -140,6 +187,10 @@
 "hora": "15:45",
 "publico": 3691,
 "resto": "6 sierpnia, 15:45 (3691)",
+"id_mecz": "783334",
+"linhas": [
+"Andrius Skerla 39, Tomasz Frankowski 89 - Ivans Lukjanovs 7"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -152,6 +203,11 @@
 "hora": "18:30",
 "publico": 7128,
 "resto": "8 sierpnia, 18:30 (7128)",
+"id_mecz": "783354",
+"linhas": [
+"Michał Zieliński 6, Aleksandar Vuković 37 - Gábor Straka 8, Paweł Abbott 33 (k)",
+"W 37. minucie Aleksandar Vuković (Korona Kielce) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -164,6 +220,10 @@
 "hora": "18:00",
 "publico": 4000,
 "resto": "6 sierpnia, 18:00 (4000)",
+"id_mecz": "783447",
+"linhas": [
+"Bruno 24 - Dudu Biton 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -176,6 +236,11 @@
 "hora": "14:30",
 "publico": 7500,
 "resto": "7 sierpnia, 14:30 (7500)",
+"id_mecz": "783472",
+"linhas": [
+"Dariusz Sztylka 5 (k), 37, Johan Voskamp 44, Łukasz Madej 48",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -188,6 +253,10 @@
 "hora": "20:30",
 "publico": 11115,
 "resto": "5 sierpnia, 20:30 ( 11 115 )",
+"id_mecz": "783514",
+"linhas": [
+"Szymon Pawłowski 85 - Luis Henríquez 49"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -200,6 +269,10 @@
 "hora": "18:30",
 "publico": 3300,
 "resto": "15 sierpnia, 18:30 (3300)",
+"id_mecz": "783303",
+"linhas": [
+"Artjoms Rudņevs 52, 57, 63"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -212,6 +285,10 @@
 "hora": "13:30",
 "publico": 4067,
 "resto": "13 sierpnia, 13:30 (4067)",
+"id_mecz": "783332",
+"linhas": [
+"Tomasz Frankowski 90 - Michał Zieliński 3"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -224,6 +301,10 @@
 "hora": "17:00",
 "publico": 34444,
 "resto": "14 sierpnia, 17:00 ( 34 444 )",
+"id_mecz": "783374",
+"linhas": [
+"Fred Benson 25 - Aleksejs Višņakovs 69"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -236,6 +317,10 @@
 "hora": "20:30",
 "publico": 17558,
 "resto": "12 sierpnia, 20:30 ( 17 558 )",
+"id_mecz": "783391",
+"linhas": [
+"Danijel Ljuboja 7, 90, Miroslav Radović 75 - Tomasz Zahorski 52"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -248,6 +333,7 @@
 "hora": "14:30",
 "publico": 3500,
 "resto": "14 sierpnia, 14:30 (3500)",
+"id_mecz": "783431",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -260,6 +346,10 @@
 "hora": "15:45",
 "publico": 3200,
 "resto": "13 sierpnia, 15:45 (3200)",
+"id_mecz": "783442",
+"linhas": [
+"Bruno 34, Marcin Adamski 84 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -272,6 +362,10 @@
 "hora": "18:00",
 "publico": 5500,
 "resto": "12 sierpnia, 18:00 (5500)",
+"id_mecz": "783460",
+"linhas": [
+"Cristián Díaz 88"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -284,6 +378,11 @@
 "hora": "18:00",
 "publico": 12825,
 "resto": "13 sierpnia, 18:00 ( 12 825 )",
+"id_mecz": "783508",
+"linhas": [
+"Dudu Biton 50 (k)",
+"W 76. minucie Andraž Kirm (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -296,6 +395,10 @@
 "hora": "13:30",
 "publico": 3500,
 "resto": "20 sierpnia, 13:30 (3500)",
+"id_mecz": "783315",
+"linhas": [
+"Adam Marciniak 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -308,6 +411,10 @@
 "hora": "14:30",
 "publico": 4168,
 "resto": "21 sierpnia, 14:30 (4168)",
+"id_mecz": "783329",
+"linhas": [
+"Tomasz Kupisz 30, Tomasz Frankowski 72 (k) - Alexandru Suvorov 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -320,6 +427,7 @@
 "hora": "18:00",
 "publico": 9246,
 "resto": "20 sierpnia, 18:00 (9246)",
+"id_mecz": "783357",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -332,6 +440,11 @@
 "hora": "20:30",
 "publico": 2832,
 "resto": "19 sierpnia, 20:30 (2832)",
+"id_mecz": "783369",
+"linhas": [
+"Artjoms Rudņevs 20, 48, Mateusz Możdżeń 30",
+"we Wronkach"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -344,6 +457,7 @@
 "hora": "18:30",
 "publico": 22624,
 "resto": "22 sierpnia, 18:30 ( 22 624 )",
+"id_mecz": "783381",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -356,6 +470,10 @@
 "hora": "17:00",
 "publico": 18520,
 "resto": "21 sierpnia, 17:00 ( 18 520 )",
+"id_mecz": "783400",
+"linhas": [
+"Danijel Ljuboja 77 - Łukasz Madej 6, Johan Voskamp 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -368,6 +486,11 @@
 "hora": "15:45",
 "publico": 6600,
 "resto": "20 sierpnia, 15:45 (6600)",
+"id_mecz": "783489",
+"linhas": [
+"Princewill Okachi 47",
+"W 13. minucie Łukasz Broź (Widzew Łódź) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -380,6 +503,7 @@
 "hora": "18:00",
 "publico": 6128,
 "resto": "19 sierpnia, 18:00 (6128)",
+"id_mecz": "783518",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -392,6 +516,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "26 sierpnia, 18:00 (3500)",
+"id_mecz": "783318",
+"linhas": [
+"Aleksander Kwiek 45, Adam Banaś 49 (k) - Siergiej Kriwiec 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -404,6 +532,11 @@
 "hora": "18:30",
 "publico": 900,
 "resto": "29 sierpnia, 18:30 (900)",
+"id_mecz": "783411",
+"linhas": [
+"Sebastian Szałachowski 15 - Ivica Vrdoljak 13 (k), Janusz Gol 19, Danijel Ljuboja 81",
+"w Bełchatowie"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -416,6 +549,10 @@
 "hora": "13:30",
 "publico": 3284,
 "resto": "27 sierpnia, 13:30 (3284)",
+"id_mecz": "783423",
+"linhas": [
+"Bartłomiej Konieczny 53, Róbert Demjan 80 - Krzysztof Kiercz 32, Aleksandar Vuković 45 (k), Maciej Korzym 68"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -428,6 +565,10 @@
 "hora": "15:45",
 "publico": 2600,
 "resto": "27 sierpnia, 15:45 (2600)",
+"id_mecz": "783435",
+"linhas": [
+"Bruno 18, Łukasz Teodorczyk 52 - Dawid Nowak 14"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -440,6 +581,11 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "28 sierpnia, 17:00 (4500)",
+"id_mecz": "783452",
+"linhas": [
+"Paweł Abbott 68",
+"W 7. minucie Tomasz Frankowski (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -452,6 +598,11 @@
 "hora": "14:30",
 "publico": 7980,
 "resto": "28 sierpnia, 14:30 (7980)",
+"id_mecz": "783476",
+"linhas": [
+"Sebastian Mila 66 - Nika Dzalamidze 33, Jarosław Bieniuk 38",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -464,6 +615,10 @@
 "hora": "18:00",
 "publico": 13550,
 "resto": "27 sierpnia, 18:00 ( 13 550 )",
+"id_mecz": "783500",
+"linhas": [
+"Piotr Wiśniewski 54"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -476,6 +631,10 @@
 "hora": "18:00",
 "publico": 6534,
 "resto": "26 sierpnia, 18:00 (6534)",
+"id_mecz": "783509",
+"linhas": [
+"Dominykas Galkevičius 19 - Saïdi Ntibazonkiza 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -488,6 +647,10 @@
 "hora": "14:30",
 "publico": 10084,
 "resto": "11 września, 14:30 ( 10 084 )",
+"id_mecz": "783291",
+"linhas": [
+"Antoni Łukasiewicz 30"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -500,6 +663,7 @@
 "hora": "13:30",
 "publico": 2500,
 "resto": "10 września, 13:30 (2500)",
+"id_mecz": "783311",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -512,6 +676,10 @@
 "hora": "17:00",
 "publico": 4016,
 "resto": "11 września, 17:00 (4016)",
+"id_mecz": "783338",
+"linhas": [
+"Andrius Skerla 25, Tomasz Frankowski 53, Rafał Grzyb 72 - Thiago Cionek 66 (s), Róbert Jež 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -524,6 +692,10 @@
 "hora": "15:45",
 "publico": 7327,
 "resto": "10 września, 15:45 (7327)",
+"id_mecz": "783355",
+"linhas": [
+"Pavol Staňo 25, Kamil Kuzera 37 - Johan Voskamp 21"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -536,6 +708,10 @@
 "hora": "20:30",
 "publico": 18200,
 "resto": "9 września, 20:30 ( 18 200 )",
+"id_mecz": "783372",
+"linhas": [
+"Dudu Biton 25"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -548,6 +724,10 @@
 "hora": "18:30",
 "publico": 18566,
 "resto": "12 września, 18:30 ( 18 566 )",
+"id_mecz": "783376",
+"linhas": [
+"Mateusz Machaj 59, Piotr Wiśniewski 82 (k) - Daniel Gołębiewski 31"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -560,6 +740,10 @@
 "hora": "18:00",
 "publico": 18500,
 "resto": "10 września, 18:00 ( 18 500 )",
+"id_mecz": "783397",
+"linhas": [
+"Ivica Vrdoljak 47 - Tomasz Górkiewicz 24, Sylwester Patejuk 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -572,6 +756,10 @@
 "hora": "18:00",
 "publico": 5200,
 "resto": "9 września, 18:00 (5200)",
+"id_mecz": "783463",
+"linhas": [
+"Maciej Jankowski 19, Arkadiusz Piech 77 - Arkadiusz Woźniak 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -584,6 +772,10 @@
 "hora": "14:30",
 "publico": 7614,
 "resto": "18 września, 14:30 (7614)",
+"id_mecz": "783295",
+"linhas": [
+"Waldemar Sobota 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -596,6 +788,10 @@
 "hora": "18:00",
 "publico": 9183,
 "resto": "17 września, 18:00 (9183)",
+"id_mecz": "783349",
+"linhas": [
+"Jacek Kiełb 9"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -608,6 +804,10 @@
 "hora": "20:30",
 "publico": 10389,
 "resto": "16 września, 20:30 ( 10 389 )",
+"id_mecz": "783362",
+"linhas": [
+"Artjoms Rudņevs 24, 57, 62, Thiago Cionek 64 (s) - Dawid Plizga 32"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -620,6 +820,11 @@
 "hora": "15:45",
 "publico": 900,
 "resto": "17 września, 15:45 (900)",
+"id_mecz": "783406",
+"linhas": [
+"Sebastian Szałachowski 70 - Préjuce Nakoulma 18",
+"w Bełchatowie"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -632,6 +837,10 @@
 "hora": "13:30",
 "publico": 3350,
 "resto": "17 września, 13:30 (3350)",
+"id_mecz": "783429",
+"linhas": [
+"Maciej Jankowski 34"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -644,6 +853,10 @@
 "hora": "17:00",
 "publico": 6500,
 "resto": "18 września, 17:00 (6500)",
+"id_mecz": "783441",
+"linhas": [
+"Tomasz Jodłowiec 60, Edgar Çani 75 - Miroslav Radović 23"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -656,6 +869,7 @@
 "hora": "18:00",
 "publico": 7200,
 "resto": "16 września, 18:00 (7200)",
+"id_mecz": "783493",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -668,6 +882,10 @@
 "hora": "18:30",
 "publico": 11280,
 "resto": "19 września, 18:30 ( 11 280 )",
+"id_mecz": "783495",
+"linhas": [
+"Dudu Biton 49, 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -680,6 +898,10 @@
 "hora": "18:00",
 "publico": 2500,
 "resto": "24 września, 18:00 (2500)",
+"id_mecz": "783305",
+"linhas": [
+"Jakub Wawrzyniak 79, Miroslav Radović 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -692,6 +914,10 @@
 "hora": "13:30",
 "publico": 3500,
 "resto": "24 września, 13:30 (3500)",
+"id_mecz": "783314",
+"linhas": [
+"Andrzej Niedzielan 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -704,6 +930,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "23 września, 18:00 (3000)",
+"id_mecz": "783425",
+"linhas": [
+"Piotr Malinowski 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -716,6 +946,7 @@
 "hora": "18:30",
 "publico": 3500,
 "resto": "26 września, 18:30 (3500)",
+"id_mecz": "783438",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -728,6 +959,11 @@
 "hora": "20:30",
 "publico": 8300,
 "resto": "23 września, 20:30 (8300)",
+"id_mecz": "783469",
+"linhas": [
+"Piotr Celeban 11, Łukasz Madej 38, Cristián Díaz 72 - Artjoms Rudņevs 81",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -740,6 +976,10 @@
 "hora": "14:30",
 "publico": 7500,
 "resto": "25 września, 14:30 (7500)",
+"id_mecz": "783482",
+"linhas": [
+"Piotr Grzelczak 16, Sebastian Madera 49, Jarosław Bieniuk 54, Adrian Budka 65 - Tomasz Kupisz 14, 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -752,6 +992,10 @@
 "hora": "17:00",
 "publico": 16280,
 "resto": "25 września, 17:00 ( 16 280 )",
+"id_mecz": "783505",
+"linhas": [
+"Dudu Biton 42, Andraž Kirm 71, Júnior Díaz 82 - Igor Lewczuk 56, Maciej Jankowski 75"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -764,6 +1008,10 @@
 "hora": "15:45",
 "publico": 4519,
 "resto": "24 września, 15:45 (4519)",
+"id_mecz": "783517",
+"linhas": [
+"Arkadiusz Woźniak 9, 77 - Marek Saganowski 44"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -776,6 +1024,10 @@
 "hora": "18:00",
 "publico": 10198,
 "resto": "1 października, 18:00 ( 10 198 )",
+"id_mecz": "783288",
+"linhas": [
+"Rafał Murawski 4, Artjoms Rudņevs 48, 83"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -788,6 +1040,10 @@
 "hora": "15:45",
 "publico": 3960,
 "resto": "1 października, 15:45 (3960)",
+"id_mecz": "783343",
+"linhas": [
+"Tomasz Frankowski 26, 87, Ermin Seratlić 43 - Darvydas Šernas 29"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -800,6 +1056,10 @@
 "hora": "18:30",
 "publico": 8315,
 "resto": "3 października, 18:30 (8315)",
+"id_mecz": "783346",
+"linhas": [
+"Michał Zieliński 20, Jacek Kiełb 26"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -812,6 +1072,7 @@
 "hora": "20:30",
 "publico": 17313,
 "resto": "30 września, 20:30 ( 17 313 )",
+"id_mecz": "783375",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -824,6 +1085,10 @@
 "hora": "17:00",
 "publico": 25165,
 "resto": "2 października, 17:00 ( 25 165 )",
+"id_mecz": "783402",
+"linhas": [
+"Danijel Ljuboja 25, Janusz Gol 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -836,6 +1101,10 @@
 "hora": "18:00",
 "publico": 3550,
 "resto": "30 września, 18:00 (3550)",
+"id_mecz": "783412",
+"linhas": [
+"Sebastian Szałachowski 55, Marek Saganowski 65 - Róbert Demjan 48"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -848,6 +1117,11 @@
 "hora": "13:30",
 "publico": 6400,
 "resto": "1 października, 13:30 (6400)",
+"id_mecz": "783461",
+"linhas": [
+"Maciej Jankowski 28, 51, Arkadiusz Piech 67 - Piotr Grzelczak 71",
+"W 67. minucie Wojciech Grzyb (Ruch Chorzów) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -860,6 +1134,11 @@
 "hora": "14:30",
 "publico": 8100,
 "resto": "2 października, 14:30 (8100)",
+"id_mecz": "783474",
+"linhas": [
+"Piotr Celeban 25, Sebastian Mila 45, Łukasz Gikiewicz 77, Dariusz Pietrasiak 90",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -872,6 +1151,10 @@
 "hora": "13:30",
 "publico": 1300,
 "resto": "15 października, 13:30 (1300)",
+"id_mecz": "783310",
+"linhas": [
+"Paweł Buzała 6, 22, Miroslav Božok 65"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -884,6 +1167,10 @@
 "hora": "20:30",
 "publico": 13156,
 "resto": "14 października, 20:30 ( 13 156 )",
+"id_mecz": "783363",
+"linhas": [
+"Grzegorz Wojtkowiak 64"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -896,6 +1183,10 @@
 "hora": "18:00",
 "publico": 3450,
 "resto": "14 października, 18:00 (3450)",
+"id_mecz": "783419",
+"linhas": [
+"Sylwester Patejuk 66 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -908,6 +1199,11 @@
 "hora": "15:45",
 "publico": 2500,
 "resto": "15 października, 15:45 (2500)",
+"id_mecz": "783436",
+"linhas": [
+"Edgar Çani 32 - Préjuce Nakoulma 90",
+"W 32. minucie Edgar Çani (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -920,6 +1216,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "16 października, 17:00 (7000)",
+"id_mecz": "783456",
+"linhas": [
+"Danijel Ljuboja 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -932,6 +1232,11 @@
 "hora": "18:30",
 "publico": 9770,
 "resto": "17 października, 18:30 (9770)",
+"id_mecz": "783487",
+"linhas": [
+"Marcin Mięciel 84",
+"żółtą kartką został ukarany także rezerwowy zawodnik gości - Bogusław Wyparło"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -944,6 +1249,10 @@
 "hora": "18:00",
 "publico": 15323,
 "resto": "15 października, 18:00 ( 15 323 )",
+"id_mecz": "783497",
+"linhas": [
+"Dudu Biton 79, Cwetan Genkow 87, Andraž Kirm 89 - Jan Pawłowski 57"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -956,6 +1265,10 @@
 "hora": "14:30",
 "publico": 5946,
 "resto": "16 października, 14:30 (5946)",
+"id_mecz": "783515",
+"linhas": [
+"Marcin Pietrowski 45"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -968,6 +1281,10 @@
 "hora": "18:30",
 "publico": 7522,
 "resto": "24 października, 18:30 (7522)",
+"id_mecz": "783293",
+"linhas": [
+"żółtą kartką został ukarany także rezerwowy zawodnik gospodarzy - Szymon Gąsiński"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -980,6 +1297,10 @@
 "hora": "20:30",
 "publico": 3031,
 "resto": "21 października, 20:30 (3031)",
+"id_mecz": "783324",
+"linhas": [
+"Préjuce Nakoulma 14 (k) - Marek Szyndrowski 60, Arkadiusz Piech 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -992,6 +1313,10 @@
 "hora": "13:30",
 "publico": 3989,
 "resto": "22 października, 13:30 (3989)",
+"id_mecz": "783330",
+"linhas": [
+"Tomasz Frankowski 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1004,6 +1329,7 @@
 "hora": "18:00",
 "publico": 24997,
 "resto": "22 października, 18:00 ( 24 997 )",
+"id_mecz": "783379",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1016,6 +1342,10 @@
 "hora": "17:00",
 "publico": 21478,
 "resto": "23 października, 17:00 ( 21 478 )",
+"id_mecz": "783401",
+"linhas": [
+"Michał Żyro 65, Rafał Wolski 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1028,6 +1358,10 @@
 "hora": "14:30",
 "publico": 3887,
 "resto": "23 października, 14:30 (3887)",
+"id_mecz": "783417",
+"linhas": [
+"Sebastian Szałachowski 8 - Michael Lamey 30, Dudu Biton 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1040,6 +1374,11 @@
 "hora": "15:45",
 "publico": 7100,
 "resto": "22 października, 15:45 (7100)",
+"id_mecz": "783473",
+"linhas": [
+"Piotr Celeban 22",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1052,6 +1391,10 @@
 "hora": "18:00",
 "publico": 4615,
 "resto": "21 października, 18:00 (4615)",
+"id_mecz": "783513",
+"linhas": [
+"Costa Nhamoinesu 37, Darvydas Šernas 54, Arkadiusz Woźniak 60 - Paweł Kaczmarek 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1064,6 +1407,10 @@
 "hora": "13:30",
 "publico": 1389,
 "resto": "29 października, 13:30 (1389)",
+"id_mecz": "783313",
+"linhas": [
+"Grzegorz Baran 16, Paweł Buzała 59 - Patryk Rachwał 27"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1076,6 +1423,10 @@
 "hora": "18:00",
 "publico": 2568,
 "resto": "28 października, 18:00 (2568)",
+"id_mecz": "783316",
+"linhas": [
+"Préjuce Nakoulma 81, Daniel Gołębiewski 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1088,6 +1439,10 @@
 "hora": "14:30",
 "publico": 8180,
 "resto": "30 października, 14:30 (8180)",
+"id_mecz": "783351",
+"linhas": [
+"Marek Saganowski 74, Dariusz Kłus 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1100,6 +1455,7 @@
 "hora": "17:00",
 "publico": 33125,
 "resto": "30 października, 17:00 ( 33 125 )",
+"id_mecz": "783365",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1112,6 +1468,10 @@
 "hora": "18:30",
 "publico": 6000,
 "resto": "31 października, 18:30 (6000)",
+"id_mecz": "783459",
+"linhas": [
+"Pavel Šultes 65"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1124,6 +1484,11 @@
 "hora": "20:30",
 "publico": 40000,
 "resto": "28 października, 20:30 ( 40 000 )",
+"id_mecz": "783470",
+"linhas": [
+"Johan Voskamp 51",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1136,6 +1501,11 @@
 "hora": "15:45",
 "publico": 5500,
 "resto": "29 października, 15:45 (5500)",
+"id_mecz": "783479",
+"linhas": [
+"Przemysław Oziębała 9",
+"druga żółta kartka Mateusza Bartczaka nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1148,6 +1518,10 @@
 "hora": "18:00",
 "publico": 13620,
 "resto": "29 października, 18:00 ( 13 620 )",
+"id_mecz": "783503",
+"linhas": [
+"Juraj Dančík 26"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1160,6 +1534,10 @@
 "hora": "17:00",
 "publico": 14055,
 "resto": "6 listopada, 17:00 ( 14 055 )",
+"id_mecz": "783297",
+"linhas": [
+"Koen van der Biezen 37"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1172,6 +1550,7 @@
 "hora": "18:30",
 "publico": 4907,
 "resto": "7 listopada, 18:30 (4907)",
+"id_mecz": "783335",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1184,6 +1563,10 @@
 "hora": "13:30",
 "publico": 6500,
 "resto": "5 listopada, 13:30 (6500)",
+"id_mecz": "783345",
+"linhas": [
+"Pavol Staňo 15, Tomasz Lisowski 45 - Tomasz Wróbel 74, Maciej Mysiak 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1196,6 +1579,7 @@
 "hora": "18:00",
 "publico": 14261,
 "resto": "5 listopada, 18:00 ( 14 261 )",
+"id_mecz": "783386",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1208,6 +1592,10 @@
 "hora": "15:45",
 "publico": 3442,
 "resto": "5 listopada, 15:45 (3442)",
+"id_mecz": "783414",
+"linhas": [
+"Piotr Stawarczyk 7, Rafał Grodzicki 50, Arkadiusz Piech 64, Paweł Abbott 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1220,6 +1608,10 @@
 "hora": "18:00",
 "publico": 3800,
 "resto": "4 listopada, 18:00 (3800)",
+"id_mecz": "783421",
+"linhas": [
+"Adam Cieśliński 80 - Tomasz Zahorski 63"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1232,6 +1624,10 @@
 "hora": "20:30",
 "publico": 5000,
 "resto": "4 listopada, 20:30 (5000)",
+"id_mecz": "783439",
+"linhas": [
+"Edgar Çani 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1244,6 +1640,10 @@
 "hora": "14:30",
 "publico": 10329,
 "resto": "6 listopada, 14:30 ( 10 329 )",
+"id_mecz": "783521",
+"linhas": [
+"Krzysztof Wołczek 77 (s) - Cristián Díaz 2, Piotr Ćwielong 20, Piotr Celeban 64, Johan Voskamp 84, Bojan Isailović 90 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1256,6 +1656,10 @@
 "hora": "13:30",
 "publico": 2155,
 "resto": "19 listopada, 13:30 (2155)",
+"id_mecz": "783306",
+"linhas": [
+"Paweł Buzała 40, Miroslav Božok 66, Grzegorz Baran 86 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1268,6 +1672,10 @@
 "hora": "20:30",
 "publico": 4198,
 "resto": "18 listopada, 20:30 (4198)",
+"id_mecz": "783340",
+"linhas": [
+"Jarosław Fojut 72, Thiago Cionek 90 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1280,6 +1688,11 @@
 "hora": "18:00",
 "publico": 19846,
 "resto": "19 listopada, 18:00 ( 19 846 )",
+"id_mecz": "783395",
+"linhas": [
+"Ivica Vrdoljak 45, Rafał Wolski 55, Miroslav Radović 84",
+"od 89. minuty w bramce gości stał Vytautas Andriuškevičius"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1292,6 +1705,7 @@
 "hora": "18:30",
 "publico": 4200,
 "resto": "21 listopada, 18:30 (4200)",
+"id_mecz": "783424",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1304,6 +1718,10 @@
 "hora": "15:45",
 "publico": 3800,
 "resto": "19 listopada, 15:45 (3800)",
+"id_mecz": "783449",
+"linhas": [
+"Łukasz Nawotczyński 62 (s), Paweł Abbott 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1316,6 +1734,7 @@
 "hora": "14:30",
 "publico": 5900,
 "resto": "20 listopada, 14:30 (5900)",
+"id_mecz": "783483",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1328,6 +1747,10 @@
 "hora": "17:00",
 "publico": 15830,
 "resto": "20 listopada, 17:00 ( 15 830 )",
+"id_mecz": "783496",
+"linhas": [
+"Michał Jonczyk 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1340,6 +1763,10 @@
 "hora": "18:00",
 "publico": 3103,
 "resto": "18 listopada, 18:00 (3103)",
+"id_mecz": "783519",
+"linhas": [
+"Mouhamadou Traoré 80"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1352,6 +1779,10 @@
 "hora": "14:30",
 "publico": 5296,
 "resto": "27 listopada, 14:30 (5296)",
+"id_mecz": "783284",
+"linhas": [
+"Mateusz Żytko 5, Vladimir Boljević 90 - Miloš Kosanović 60 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1364,6 +1795,11 @@
 "hora": "15:45",
 "publico": 2298,
 "resto": "26 listopada, 15:45 (2298)",
+"id_mecz": "783328",
+"linhas": [
+"Préjuce Nakoulma 15, 74, Sergio Reina 40 (s), Tomasz Zahorski 56 - Łukasz Hanzel 57",
+"po meczu drugą żółtą, a w konsekwencji czerwoną kartką został ukarany zawodnik gości - Bartosz Rymaniak"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1376,6 +1812,10 @@
 "hora": "18:00",
 "publico": 9168,
 "resto": "26 listopada, 18:00 (9168)",
+"id_mecz": "783350",
+"linhas": [
+"Maciej Korzym 24"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1388,6 +1828,10 @@
 "hora": "17:00",
 "publico": 11248,
 "resto": "27 listopada, 17:00 ( 11 248 )",
+"id_mecz": "783371",
+"linhas": [
+"Bruno Pinheiro 57"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1400,6 +1844,10 @@
 "hora": "18:30",
 "publico": 12351,
 "resto": "28 listopada, 18:30 ( 12 351 )",
+"id_mecz": "783384",
+"linhas": [
+"Piotr Stawarczyk 12 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1412,6 +1860,10 @@
 "hora": "13:30",
 "publico": 2513,
 "resto": "26 listopada, 13:30 (2513)",
+"id_mecz": "783407",
+"linhas": [
+"Antoni Łukasiewicz 16 - Alexis Norambuena 63 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1424,6 +1876,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "25 listopada, 18:00 (3000)",
+"id_mecz": "783443",
+"linhas": [
+"Edgar Çani 72, 84 - Mariusz Sacha 3"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1436,6 +1892,11 @@
 "hora": "20:30",
 "publico": 40917,
 "resto": "25 listopada, 20:30 ( 40 917 )",
+"id_mecz": "783477",
+"linhas": [
+"Rafał Boguski 50 (k)",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1448,6 +1909,11 @@
 "hora": "18:00",
 "publico": 1877,
 "resto": "2 grudnia, 18:00 (1877)",
+"id_mecz": "783309",
+"linhas": [
+"Tomasz Wróbel 13 - Maciej Jankowski 58",
+"W 33. minucie Dawid Nowak (GKS Bełchatów) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1460,6 +1926,10 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "4 grudnia, 14:30 (3000)",
+"id_mecz": "783325",
+"linhas": [
+"Piotr Celeban 37, Waldemar Sobota 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1472,6 +1942,10 @@
 "hora": "15:45",
 "publico": 3724,
 "resto": "3 grudnia, 15:45 (3724)",
+"id_mecz": "783337",
+"linhas": [
+"Sebastian Ziajka 34, Mariusz Sacha 56"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1484,6 +1958,7 @@
 "hora": "13:30",
 "publico": 6504,
 "resto": "3 grudnia, 13:30 (6504)",
+"id_mecz": "783344",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1496,6 +1971,10 @@
 "hora": "18:00",
 "publico": 8000,
 "resto": "3 grudnia, 18:00 (8000)",
+"id_mecz": "783366",
+"linhas": [
+"Siergiej Kriwiec 13, Aleksandyr Tonew 31, Artjoms Rudņevs 33, Mateusz Możdżeń 42"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1508,6 +1987,10 @@
 "hora": "20:30",
 "publico": 11342,
 "resto": "2 grudnia, 20:30 ( 11 342 )",
+"id_mecz": "783383",
+"linhas": [
+"Abdou Razack Traoré 37 - Edgar Çani 9, 14, 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1520,6 +2003,10 @@
 "hora": "17:00",
 "publico": 14830,
 "resto": "4 grudnia, 17:00 ( 14 830 )",
+"id_mecz": "783507",
+"linhas": [
+"Cwetan Genkow 33"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1532,6 +2019,10 @@
 "hora": "18:30",
 "publico": 3827,
 "resto": "5 grudnia, 18:30 (3827)",
+"id_mecz": "783516",
+"linhas": [
+"Maciej Rybus 23, Ivica Vrdoljak 38, Danijel Ljuboja 86, Ariel Borysiuk 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1544,6 +2035,10 @@
 "hora": "18:30",
 "publico": 9150,
 "resto": "12 grudnia, 18:30 (9150)",
+"id_mecz": "783373",
+"linhas": [
+"Artjoms Rudņevs 21, 53, 80 - Darvydas Šernas 55 (k), Ariel Famulski 82"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1556,6 +2051,10 @@
 "hora": "17:00",
 "publico": 12754,
 "resto": "11 grudnia, 17:00 ( 12 754 )",
+"id_mecz": "783377",
+"linhas": [
+"Grzegorz Rasiak 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1568,6 +2067,10 @@
 "hora": "18:00",
 "publico": 19341,
 "resto": "10 grudnia, 18:00 ( 19 341 )",
+"id_mecz": "783389",
+"linhas": [
+"żółtą kartką został ukarany także rezerwowy zawodnik gości - Szymon Gąsiński"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1580,6 +2083,10 @@
 "hora": "14:30",
 "publico": 2575,
 "resto": "11 grudnia, 14:30 (2575)",
+"id_mecz": "783415",
+"linhas": [
+"Antoni Łukasiewicz 10 - Przemysław Kaźmierczak 78, Marek Wasiluk 88"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1592,6 +2099,10 @@
 "hora": "18:00",
 "publico": 3100,
 "resto": "9 grudnia, 18:00 (3100)",
+"id_mecz": "783420",
+"linhas": [
+"Sebastian Ziajka 57"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1604,6 +2115,10 @@
 "hora": "13:30",
 "publico": 4867,
 "resto": "10 grudnia, 13:30 (4867)",
+"id_mecz": "783453",
+"linhas": [
+"Marek Zieńczuk 22, 25, 35 (k), Paweł Abbott 90 - Aleksandar Vuković 45 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1616,6 +2131,10 @@
 "hora": "15:45",
 "publico": 5500,
 "resto": "10 grudnia, 15:45 (5500)",
+"id_mecz": "783481",
+"linhas": [
+"Adrian Budka 9, Przemysław Oziębała 28"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1628,6 +2147,11 @@
 "hora": "20:30",
 "publico": 13020,
 "resto": "9 grudnia, 20:30 ( 13 020 )",
+"id_mecz": "783504",
+"linhas": [
+"Pavel Šultes 82",
+"żółta kartka Cezarego Wilka nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1640,6 +2164,10 @@
 "hora": "15:45",
 "publico": 7542,
 "resto": "18 lutego, 15:45 (7542)",
+"id_mecz": "783289",
+"linhas": [
+"Koen van der Biezen 88 - Piotr Wiśniewski 48"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1652,6 +2180,10 @@
 "hora": "17:00",
 "publico": 3000,
 "resto": "19 lutego, 17:00 (3000)",
+"id_mecz": "783320",
+"linhas": [
+"Préjuce Nakoulma 24, Mariusz Magiera 76"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1664,6 +2196,10 @@
 "hora": "18:30",
 "publico": 4607,
 "resto": "20 lutego, 18:30 (4607)",
+"id_mecz": "783347",
+"linhas": [
+"Łukasz Jamróz 30, 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1676,6 +2212,10 @@
 "hora": "20:30",
 "publico": 10798,
 "resto": "17 lutego, 20:30 ( 10 798 )",
+"id_mecz": "783360",
+"linhas": [
+"Dawid Nowak 89"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1688,6 +2228,10 @@
 "hora": "18:00",
 "publico": 2568,
 "resto": "17 lutego, 18:00 (2568)",
+"id_mecz": "783413",
+"linhas": [
+"Róbert Jež 15, Edgar Çani 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1700,6 +2244,11 @@
 "hora": "18:00",
 "publico": 18000,
 "resto": "18 lutego, 18:00 ( 18 000 )",
+"id_mecz": "783475",
+"linhas": [
+"Mateusz Cetnarski 29 - Arkadiusz Piech 77",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1712,6 +2261,11 @@
 "hora": "13:30",
 "publico": 4500,
 "resto": "18 lutego, 13:30 (4500)",
+"id_mecz": "783488",
+"linhas": [
+"Sylwester Patejuk 67",
+"W 4. minucie Sylwester Patejuk (Podbeskidzie Bielsko-Biała) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1724,6 +2278,10 @@
 "hora": "14:30",
 "publico": 7019,
 "resto": "19 lutego, 14:30 (7019)",
+"id_mecz": "783523",
+"linhas": [
+"Adam Banaś 17, David Abwo 80 - Ivica Iliev 30, Andraž Kirm 55"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1736,6 +2294,7 @@
 "hora": "15:45",
 "publico": 7512,
 "resto": "25 lutego, 15:45 (7512)",
+"id_mecz": "783286",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1748,6 +2307,11 @@
 "hora": "18:30",
 "publico": 2250,
 "resto": "27 lutego, 18:30 (2250)",
+"id_mecz": "783300",
+"linhas": [
+"Dawid Nowak 59 - Michał Pazdan 74",
+"W 45. minucie Préjuce Nakoulma (Górnik Zabrze) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1760,6 +2324,7 @@
 "hora": "18:00",
 "publico": 2720,
 "resto": "24 lutego, 18:00 (2720)",
+"id_mecz": "783410",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1772,6 +2337,10 @@
 "hora": "13:30",
 "publico": 3000,
 "resto": "25 lutego, 13:30 (3000)",
+"id_mecz": "783433",
+"linhas": [
+"Sebastian Ziajka 32"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1784,6 +2353,10 @@
 "hora": "18:00",
 "publico": 3500,
 "resto": "25 lutego, 18:00 (3500)",
+"id_mecz": "783446",
+"linhas": [
+"Wladimer Dwaliszwili 90 - Mehdi Ben Dhifallah 15, Tomasz Brzyski 32 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1796,6 +2369,11 @@
 "hora": "20:30",
 "publico": 7000,
 "resto": "24 lutego, 20:30 (7000)",
+"id_mecz": "783454",
+"linhas": [
+"Hubert Wołąkiewicz 14 (s), Marek Zieńczuk 40, Maciej Jankowski 51",
+"po meczu czerwoną kartką został ukarany zawodnik gospodarzy - Gábor Straka"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1808,6 +2386,11 @@
 "hora": "14:30",
 "publico": 32196,
 "resto": "26 lutego, 14:30 ( 32 196 )",
+"id_mecz": "783471",
+"linhas": [
+"Janusz Gol 1, 13, Danijel Ljuboja 35, Iñaki Astiz 69",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1820,6 +2403,10 @@
 "hora": "17:00",
 "publico": 13550,
 "resto": "26 lutego, 17:00 ( 13 550 )",
+"id_mecz": "783498",
+"linhas": [
+"Paweł Sobolewski 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1832,6 +2419,10 @@
 "hora": "20:30",
 "publico": 8234,
 "resto": "2 marca, 20:30 (8234)",
+"id_mecz": "783298",
+"linhas": [
+"Élton Lira 50, Roman Sloboda 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1844,6 +2435,10 @@
 "hora": "13:30",
 "publico": 2050,
 "resto": "3 marca, 13:30 (2050)",
+"id_mecz": "783308",
+"linhas": [
+"Kamil Kosowski 47, Mateusz Mak 59 - Bruno 66"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1856,6 +2451,10 @@
 "hora": "17:00",
 "publico": 4026,
 "resto": "4 marca, 17:00 (4026)",
+"id_mecz": "783339",
+"linhas": [
+"Arkadiusz Piech 62"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1868,6 +2467,10 @@
 "hora": "18:00",
 "publico": 6372,
 "resto": "2 marca, 18:00 (6372)",
+"id_mecz": "783352",
+"linhas": [
+"Maciej Korzym 14, Jacek Kiełb 20"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1880,6 +2483,11 @@
 "hora": "18:45",
 "publico": 14000,
 "resto": "28 marca, 18:45 ( 14 000 )",
+"id_mecz": "783361",
+"linhas": [
+"Rafał Murawski 71",
+"w pierwotnym terminie (5 marca, 18:30) odwołany z powodu żałoby narodowej"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1892,6 +2500,11 @@
 "hora": "18:00",
 "publico": 19704,
 "resto": "3 marca, 18:00 ( 19 704 )",
+"id_mecz": "783387",
+"linhas": [
+"Kew Jaliens 8, Dudu Biton 40 (k)",
+"w przerwie czerwoną kartką został ukarany rezerwowy zawodnik gospodarzy - Sebastian Małkowski"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1904,6 +2517,10 @@
 "hora": "15:45",
 "publico": 20424,
 "resto": "3 marca, 15:45 ( 20 424 )",
+"id_mecz": "783396",
+"linhas": [
+"Rafał Wolski 24, Michał Kucharczyk 73"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1916,6 +2533,10 @@
 "hora": "14:30",
 "publico": 7050,
 "resto": "4 marca, 14:30 (7050)",
+"id_mecz": "783491",
+"linhas": [
+"Princewill Okachi 42, Przemysław Oziębała 90 - Marek Wasiluk 20, Łukasz Madej 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1928,6 +2549,10 @@
 "hora": "13:30",
 "publico": 3000,
 "resto": "10 marca, 13:30 (3000)",
+"id_mecz": "783319",
+"linhas": [
+"Ołeksandr Szeweluchin 46, Préjuce Nakoulma 77 - Łukasz Surma 8, Abdou Razack Traoré 44"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1940,6 +2565,10 @@
 "hora": "18:00",
 "publico": 3250,
 "resto": "9 marca, 18:00 (3250)",
+"id_mecz": "783404",
+"linhas": [
+"Marek Saganowski 28 (k), Artur Gieraga 33 - Vladimir Boljević 60, Hesdey Suart 84"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1952,6 +2581,11 @@
 "hora": "15:45",
 "publico": 4279,
 "resto": "10 marca, 15:45 (4279)",
+"id_mecz": "783426",
+"linhas": [
+"Rafał Wolski 45",
+"W 84. minucie Danijel Ljuboja (Legia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1964,6 +2598,10 @@
 "hora": "18:30",
 "publico": 4000,
 "resto": "12 marca, 18:30 (4000)",
+"id_mecz": "783437",
+"linhas": [
+"Edgar Çani 36, Paweł Wszołek 74, Tomasz Brzyski 83, Łukasz Teodorczyk 90 - Maciej Makuszewski 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1976,6 +2614,11 @@
 "hora": "17:00",
 "publico": 17000,
 "resto": "11 marca, 17:00 ( 17 000 )",
+"id_mecz": "783468",
+"linhas": [
+"Łukasz Madej 6 - Tadas Kijanskas 20, Piotr Malarczyk 76",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -1988,6 +2631,10 @@
 "hora": "14:30",
 "publico": 7000,
 "resto": "11 marca, 14:30 (7000)",
+"id_mecz": "783480",
+"linhas": [
+"Hachem Abbès 41"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2000,6 +2647,7 @@
 "hora": "20:30",
 "publico": 21046,
 "resto": "9 marca, 20:30 ( 21 046 )",
+"id_mecz": "783499",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2012,6 +2660,10 @@
 "hora": "18:00",
 "publico": 7262,
 "resto": "10 marca, 18:00 (7262)",
+"id_mecz": "783520",
+"linhas": [
+"Łukasz Hanzel 55 - Marek Zieńczuk 36"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2024,6 +2676,10 @@
 "hora": "15:45",
 "publico": 2400,
 "resto": "17 marca, 15:45 (2400)",
+"id_mecz": "783312",
+"linhas": [
+"Paweł Buzała 30, Tomasz Wróbel 48 - Cwetan Genkow 62, Dudu Biton 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2036,6 +2692,7 @@
 "hora": "13:30",
 "publico": 3000,
 "resto": "17 marca, 13:30 (3000)",
+"id_mecz": "783321",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2048,6 +2705,11 @@
 "hora": "18:00",
 "publico": 3675,
 "resto": "17 marca, 18:00 (3675)",
+"id_mecz": "783333",
+"linhas": [
+"Tomasz Frankowski 30, Grzegorz Rasiak 90",
+"żółta kartka Tomasza Kupisza nie jest wliczana do rejestru kartek jako pokazana niesłusznie"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2060,6 +2722,7 @@
 "hora": "18:30",
 "publico": 10565,
 "resto": "19 marca, 18:30 ( 10 565 )",
+"id_mecz": "783378",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2072,6 +2735,7 @@
 "hora": "20:30",
 "publico": 29017,
 "resto": "16 marca, 20:30 ( 29 017 )",
+"id_mecz": "783398",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2084,6 +2748,10 @@
 "hora": "17:00",
 "publico": 7000,
 "resto": "18 marca, 17:00 (7000)",
+"id_mecz": "783458",
+"linhas": [
+"Arkadiusz Piech 19, Łukasz Janoszka 25 - Rafał Grodzicki 69 (s), Ondřej Šourek 81"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2096,6 +2764,11 @@
 "hora": "14:30",
 "publico": 14758,
 "resto": "18 marca, 14:30 ( 14 758 )",
+"id_mecz": "783464",
+"linhas": [
+"Cristián Díaz 4 (k), Sebastian Mila 21, 45",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2108,6 +2781,10 @@
 "hora": "18:00",
 "publico": 6729,
 "resto": "16 marca, 18:00 (6729)",
+"id_mecz": "783522",
+"linhas": [
+"Costa Nhamoinesu 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2120,6 +2797,10 @@
 "hora": "20:30",
 "publico": 7839,
 "resto": "23 marca, 20:30 (7839)",
+"id_mecz": "783285",
+"linhas": [
+"Koen van der Biezen 74 - Aleksander Kwiek 33, Michał Zieliński 43, 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2132,6 +2813,10 @@
 "hora": "18:00",
 "publico": 4217,
 "resto": "23 marca, 18:00 (4217)",
+"id_mecz": "783341",
+"linhas": [
+"Tomasz Frankowski 22 (k), 65 (k), Thiago Cionek 41, Maciej Makuszewski 72 - Mehdi Ben Dhifallah 28"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2144,6 +2829,10 @@
 "hora": "18:30",
 "publico": 8012,
 "resto": "26 marca, 18:30 (8012)",
+"id_mecz": "783353",
+"linhas": [
+"Paweł Golański 48, Maciej Korzym 54, Artur Lenartowski 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2156,6 +2845,10 @@
 "hora": "14:30",
 "publico": 16880,
 "resto": "25 marca, 14:30 ( 16 880 )",
+"id_mecz": "783370",
+"linhas": [
+"Piotr Celeban 51 (s), Artjoms Rudņevs 90 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2168,6 +2861,10 @@
 "hora": "15:45",
 "publico": 10525,
 "resto": "24 marca, 15:45 ( 10 525 )",
+"id_mecz": "783382",
+"linhas": [
+"Jakub Kosecki 18, 38 - Róbert Demjan 8, 67, Sylwester Patejuk 40 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2180,6 +2877,10 @@
 "hora": "18:00",
 "publico": 16237,
 "resto": "24 marca, 18:00 ( 16 237 )",
+"id_mecz": "783390",
+"linhas": [
+"Rafał Wolski 36 - Marcin Żewłakow 57"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2192,6 +2893,11 @@
 "hora": "13:30",
 "publico": 3202,
 "resto": "24 marca, 13:30 (3202)",
+"id_mecz": "783418",
+"linhas": [
+"Ronald Gërçaliu 82 (k) - Jiří Bílek 79, Szymon Pawłowski 90 (k)",
+"żółtą kartką został ukarany także rezerwowy zawodnik gości - Arkadiusz Woźniak"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2204,6 +2910,10 @@
 "hora": "17:00",
 "publico": 9500,
 "resto": "25 marca, 17:00 (9500)",
+"id_mecz": "783462",
+"linhas": [
+"Rafał Grodzicki 54 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2216,6 +2926,10 @@
 "hora": "18:00",
 "publico": 1800,
 "resto": "30 marca, 18:00 (1800)",
+"id_mecz": "783304",
+"linhas": [
+"Marcin Żewłakow 61 - Abdou Razack Traoré 41, Sebastian Madera 48, Piotr Grzelczak 75"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2228,6 +2942,11 @@
 "hora": "14:30",
 "publico": 3000,
 "resto": "1 kwietnia, 14:30 (3000)",
+"id_mecz": "783317",
+"linhas": [
+"Arkadiusz Milik 34 (k), 38",
+"żółtą kartką został ukarany także rezerwowy zawodnik gospodarzy - Szymon Sobczak"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2240,6 +2959,10 @@
 "hora": "18:00",
 "publico": 15000,
 "resto": "31 marca, 18:00 ( 15 000 )",
+"id_mecz": "783359",
+"linhas": [
+"Mateusz Możdżeń 14, Vojo Ubiparip 37, Artjoms Rudņevs 62 - Bartłomiej Grzelak 28 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2252,6 +2975,10 @@
 "hora": "15:45",
 "publico": 3200,
 "resto": "31 marca, 15:45 (3200)",
+"id_mecz": "783427",
+"linhas": [
+"Wojciech Łobodziński 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2264,6 +2991,10 @@
 "hora": "17:00",
 "publico": 4500,
 "resto": "1 kwietnia, 17:00 (4500)",
+"id_mecz": "783445",
+"linhas": [
+"Wladimer Dwaliszwili 38, Łukasz Trałka 54, Łukasz Teodorczyk 69"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2276,6 +3007,10 @@
 "hora": "13:30",
 "publico": 5000,
 "resto": "31 marca, 13:30 (5000)",
+"id_mecz": "783490",
+"linhas": [
+"Mariusz Rybicki 88 - Maciej Jankowski 6, Arkadiusz Piech 55"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2288,6 +3023,7 @@
 "hora": "20:30",
 "publico": 24010,
 "resto": "30 marca, 20:30 ( 24 010 )",
+"id_mecz": "783501",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2300,6 +3036,10 @@
 "hora": "18:30",
 "publico": 6127,
 "resto": "2 kwietnia, 18:30 (6127)",
+"id_mecz": "783512",
+"linhas": [
+"Szymon Pawłowski 9, 54 - Tomasz Porębski 72"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2312,6 +3052,10 @@
 "hora": "18:45",
 "publico": 6720,
 "resto": "4 kwietnia, 18:45 (6720)",
+"id_mecz": "783292",
+"linhas": [
+"Marcin Budziński 8, Miloš Kosanović 54, Saïdi Ntibazonkiza 76 (k) - Marek Sokołowski 17"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2324,6 +3068,10 @@
 "hora": "18:45",
 "publico": 3000,
 "resto": "5 kwietnia, 18:45 (3000)",
+"id_mecz": "783323",
+"linhas": [
+"Adam Danch 73"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2336,6 +3084,11 @@
 "hora": "18:00",
 "publico": 4520,
 "resto": "7 kwietnia, 18:00 (4520)",
+"id_mecz": "783342",
+"linhas": [
+"Maciej Makuszewski 19",
+"W 24. minucie Alexis Norambuena (Jagiellonia Białystok) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2348,6 +3101,10 @@
 "hora": "18:30",
 "publico": 8863,
 "resto": "9 kwietnia, 18:30 (8863)",
+"id_mecz": "783348",
+"linhas": [
+"Daniel Gołębiewski 3, Kamil Kuzera 45 - Aleksandyr Tonew 55, Luis Henríquez 90"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2360,6 +3117,10 @@
 "hora": "16:00",
 "publico": 14985,
 "resto": "9 kwietnia, 16:00 ( 14 985 )",
+"id_mecz": "783388",
+"linhas": [
+"Maciej Małkowski 11"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2372,6 +3133,10 @@
 "hora": "13:30",
 "publico": 19552,
 "resto": "7 kwietnia, 13:30 ( 19 552 )",
+"id_mecz": "783399",
+"linhas": [
+"Michał Kucharczyk 57, Danijel Ljuboja 83"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2384,6 +3149,10 @@
 "hora": "13:45",
 "publico": 3900,
 "resto": "9 kwietnia, 13:45 (3900)",
+"id_mecz": "783416",
+"linhas": [
+"Marek Saganowski 52 - Marcin Kaczmarek 50"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2396,6 +3165,12 @@
 "hora": "15:45",
 "publico": 7500,
 "resto": "7 kwietnia, 15:45 (7500)",
+"id_mecz": "783465",
+"linhas": [
+"Cristián Díaz 84 (k)",
+"W 4. minucie Grzegorz Baran (GKS Bełchatów) nie wykorzystał rzutu karnego.",
+"na Stadionie Piłkarskim Oporowska"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2408,6 +3183,10 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "13 kwietnia, 18:00 (2000)",
+"id_mecz": "783301",
+"linhas": [
+"Marcin Żewłakow 2, Damian Zbozień 7"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2420,6 +3199,10 @@
 "hora": "20:30",
 "publico": 7986,
 "resto": "13 kwietnia, 20:30 (7986)",
+"id_mecz": "783358",
+"linhas": [
+"Darvydas Šernas 33 (k), Maciej Małkowski 78"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2432,6 +3215,10 @@
 "hora": "14:30",
 "publico": 19737,
 "resto": "15 kwietnia, 14:30 ( 19 737 )",
+"id_mecz": "783364",
+"linhas": [
+"Vojo Ubiparip 43, Mateusz Możdżeń 86 - Dimitrije Injac 64 (s)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2444,6 +3231,10 @@
 "hora": "13:30",
 "publico": 3055,
 "resto": "14 kwietnia, 13:30 (3055)",
+"id_mecz": "783430",
+"linhas": [
+"Róbert Demjan 90 - Piotr Celeban 63"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2456,6 +3247,10 @@
 "hora": "18:30",
 "publico": 2700,
 "resto": "16 kwietnia, 18:30 (2700)",
+"id_mecz": "783434",
+"linhas": [
+"Wladimer Dwaliszwili 4 (k), Edgar Çani 70 - Koen van der Biezen 87 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2468,6 +3263,7 @@
 "hora": "17:00",
 "publico": 9300,
 "resto": "15 kwietnia, 17:00 (9300)",
+"id_mecz": "783451",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2480,6 +3276,10 @@
 "hora": "18:00",
 "publico": 7500,
 "resto": "14 kwietnia, 18:00 (7500)",
+"id_mecz": "783486",
+"linhas": [
+"Radosław Matusiak 39 (k) - Michał Kucharczyk 22"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2492,6 +3292,10 @@
 "hora": "15:45",
 "publico": 15019,
 "resto": "14 kwietnia, 15:45 ( 15 019 )",
+"id_mecz": "783502",
+"linhas": [
+"Cwetan Genkow 8, 27, 55 - Marek Gancarczyk 57, Rafał Kujawa 67"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2504,6 +3308,7 @@
 "hora": "18:00",
 "publico": 7271,
 "resto": "20 kwietnia, 18:00 (7271)",
+"id_mecz": "783296",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2516,6 +3321,10 @@
 "hora": "15:45",
 "publico": 3950,
 "resto": "21 kwietnia, 15:45 (3950)",
+"id_mecz": "783331",
+"linhas": [
+"Tomasz Frankowski 28, 57 - Arkadiusz Milik 80"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2528,6 +3337,10 @@
 "hora": "17:00",
 "publico": 14792,
 "resto": "22 kwietnia, 17:00 ( 14 792 )",
+"id_mecz": "783385",
+"linhas": [
+"Jakub Wilk 83 - Łukasz Gikiewicz 63"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2540,6 +3353,10 @@
 "hora": "13:30",
 "publico": 26744,
 "resto": "21 kwietnia, 13:30 ( 26 744 )",
+"id_mecz": "783394",
+"linhas": [
+"Artjoms Rudņevs 25"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2552,6 +3369,10 @@
 "hora": "18:30",
 "publico": 3045,
 "resto": "23 kwietnia, 18:30 (3045)",
+"id_mecz": "783408",
+"linhas": [
+"Paweł Sobolewski 8, Artur Lenartowski 17"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2564,6 +3385,10 @@
 "hora": "18:00",
 "publico": 4279,
 "resto": "21 kwietnia, 18:00 (4279)",
+"id_mecz": "783432",
+"linhas": [
+"Liran Cohen 84 - Tomáš Jirsák 76, Andraž Kirm 81, Cwetan Genkow 87"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2576,6 +3401,10 @@
 "hora": "20:30",
 "publico": 4786,
 "resto": "20 kwietnia, 20:30 (4786)",
+"id_mecz": "783444",
+"linhas": [
+"Željko Đokić 55"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2588,6 +3417,10 @@
 "hora": "14:30",
 "publico": 7210,
 "resto": "22 kwietnia, 14:30 (7210)",
+"id_mecz": "783510",
+"linhas": [
+"Adam Banaś 90 - Grzegorz Baran 55"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2600,6 +3433,10 @@
 "hora": "15:45",
 "publico": 2200,
 "resto": "28 kwietnia, 15:45 (2200)",
+"id_mecz": "783302",
+"linhas": [
+"Pavol Staňo 5, 28"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2612,6 +3449,10 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "27 kwietnia, 18:00 (3000)",
+"id_mecz": "783322",
+"linhas": [
+"Préjuce Nakoulma 36 (k), Marcin Wodecki 82, 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2624,6 +3465,10 @@
 "hora": "20:30",
 "publico": 26150,
 "resto": "27 kwietnia, 20:30 ( 26 150 )",
+"id_mecz": "783368",
+"linhas": [
+"Vojo Ubiparip 59"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2636,6 +3481,10 @@
 "hora": "17:00",
 "publico": 22528,
 "resto": "29 kwietnia, 17:00 ( 22 528 )",
+"id_mecz": "783392",
+"linhas": [
+"Danijel Ljuboja 63 - Tomasz Frankowski 61"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2648,6 +3497,10 @@
 "hora": "18:00",
 "publico": 199,
 "resto": "28 kwietnia, 18:00 (199)",
+"id_mecz": "783457",
+"linhas": [
+"Arkadiusz Piech 1, Piotr Stawarczyk 66 - Artur Gieraga 15, Rafał Kujawa 32"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2660,6 +3513,11 @@
 "hora": "14:30",
 "publico": 18136,
 "resto": "29 kwietnia, 14:30 ( 18 136 )",
+"id_mecz": "783478",
+"linhas": [
+"Paweł Widanow 4 (s), Mateusz Cetnarski 45 - Arkadiusz Woźniak 76",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2672,6 +3530,11 @@
 "hora": "13:30",
 "publico": 5100,
 "resto": "28 kwietnia, 13:30 (5100)",
+"id_mecz": "783485",
+"linhas": [
+"Abdou Razack Traoré 14",
+"W 87. minucie Abdou Razack Traoré (Lechia Gdańsk) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2684,6 +3547,10 @@
 "hora": "18:30",
 "publico": 23215,
 "resto": "30 kwietnia, 18:30 ( 23 215 )",
+"id_mecz": "783494",
+"linhas": [
+"Maor Melikson 29"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2696,6 +3563,10 @@
 "hora": "18:00",
 "publico": 6703,
 "resto": "3 maja, 18:00 (6703)",
+"id_mecz": "783294",
+"linhas": [
+"Arkadiusz Piech 63, Marek Zieńczuk 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2708,6 +3579,11 @@
 "hora": "18:00",
 "publico": 3000,
 "resto": "3 maja, 18:00 (3000)",
+"id_mecz": "783327",
+"linhas": [
+"Mariusz Przybylski 18, Arkadiusz Milik 66",
+"W 49. minucie Cwetan Genkow (Wisła Kraków) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2720,6 +3596,10 @@
 "hora": "18:00",
 "publico": 10661,
 "resto": "3 maja, 18:00 ( 10 661 )",
+"id_mecz": "783356",
+"linhas": [
+"Mehdi Ben Dhifallah 10, 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2732,6 +3612,10 @@
 "hora": "18:00",
 "publico": 27184,
 "resto": "3 maja, 18:00 ( 27 184 )",
+"id_mecz": "783367",
+"linhas": [
+"Artjoms Rudņevs 86 (k)"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2744,6 +3628,10 @@
 "hora": "18:00",
 "publico": 21359,
 "resto": "3 maja, 18:00 ( 21 359 )",
+"id_mecz": "783380",
+"linhas": [
+"Jakub Wilk 43"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2756,6 +3644,10 @@
 "hora": "18:00",
 "publico": 2746,
 "resto": "3 maja, 18:00 (2746)",
+"id_mecz": "783405",
+"linhas": [
+"Marek Saganowski 29 - Dawid Nowak 10"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2768,6 +3660,11 @@
 "hora": "18:00",
 "publico": 2000,
 "resto": "3 maja, 18:00 (2000)",
+"id_mecz": "783448",
+"linhas": [
+"Szymon Pawłowski 10, 52, 65, 79",
+"od 64. minuty w bramce gospodarzy stał Łukasz Teodorczyk"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2780,6 +3677,11 @@
 "hora": "18:00",
 "publico": 19976,
 "resto": "3 maja, 18:00 ( 19 976 )",
+"id_mecz": "783467",
+"linhas": [
+"Przemysław Kaźmierczak 22, 86, Rok Elsner 38 - Tomasz Kupisz 71 (k)",
+"na Stadionie Miejskim"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2792,6 +3694,10 @@
 "hora": "17:00",
 "publico": 1500,
 "resto": "6 maja, 17:00 (1500)",
+"id_mecz": "783299",
+"linhas": [
+"Dawid Nowak 40, 90 - Bartłomiej Dudzic 15, Sebastian Steblecki 36"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2804,6 +3710,10 @@
 "hora": "17:00",
 "publico": 4157,
 "resto": "6 maja, 17:00 (4157)",
+"id_mecz": "783336",
+"linhas": [
+"Dawid Plizga 59, Tomasz Kupisz 78 (k) - Grzegorz Bonin 71"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2816,6 +3726,10 @@
 "hora": "17:00",
 "publico": 24351,
 "resto": "6 maja, 17:00 ( 24 351 )",
+"id_mecz": "783393",
+"linhas": [
+"Rafał Wolski 64"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2828,6 +3742,11 @@
 "hora": "17:00",
 "publico": 2461,
 "resto": "6 maja, 17:00 (2461)",
+"id_mecz": "783428",
+"linhas": [
+"Sylwester Patejuk 90 (k) - Paweł Wszołek 12",
+"W 55. minucie Radek Mynář (Polonia Warszawa) nie wykorzystał rzutu karnego."
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2840,6 +3759,10 @@
 "hora": "17:00",
 "publico": 7600,
 "resto": "6 maja, 17:00 (7600)",
+"id_mecz": "783455",
+"linhas": [
+"Arkadiusz Piech 18, Gábor Straka 21 - Sebastian Madera 85"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2852,6 +3775,7 @@
 "hora": "17:00",
 "publico": 5000,
 "resto": "6 maja, 17:00 (5000)",
+"id_mecz": "783484",
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2864,6 +3788,10 @@
 "hora": "17:00",
 "publico": 22627,
 "resto": "6 maja, 17:00 ( 22 627 )",
+"id_mecz": "783506",
+"linhas": [
+"Rok Elsner 51"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 },
@@ -2876,6 +3804,10 @@
 "hora": "17:00",
 "publico": 6916,
 "resto": "6 maja, 17:00 (6916)",
+"id_mecz": "783511",
+"linhas": [
+"Maciej Małkowski 19, Darvydas Šernas 86 - Błażej Telichowski 70"
+],
 "pagina": "T-Mobile Ekstraklasa 2011/2012",
 "url": "http://www.90minut.pl/liga/0/liga5617.html"
 }

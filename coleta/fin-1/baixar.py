@@ -11,9 +11,13 @@ Fontes (cada uma numa pasta de data/coleta/fin-1/):
   redir  Wikipédia: o destino dos links de clube (en: redirecionamentos; fi: o artigo em inglês pelo interlink), para a
          identidade 1, em wikipedia/_redirecionamentos.json e wikifi/_interlinks.json.
   fd     football-data (FIN.csv, desde 2012): a 3ª fonte das datas e dos placares.
+  artilheiros  (ajustes de 25/12/2026) a lista de artilheiros da RSSSF vem com o rsssf (fintops.html); aqui, as listas
+         "Top scorers" dos artigos "Mestaruussarja" (en, em wikipedia/) e a "Maalikuninkaat" do "Veikkausliiga" (fi, em
+         wikifi/), as estatísticas de cada edição do ogol (ogol/artilheiros/) e a lista do transfermarkt (FI1, em
+         transfermarkt/), lidas por coleta/and-1/artilheiros_fontes.py.
 A ESPN tem a liga ("fin.1"), mas sem nenhum jogo (pesquisa de escopo): fica fora.
 
-Uso: python coleta/fin-1/baixar.py rsssf wiki wikifi ogol fd redir interlinks
+Uso: python coleta/fin-1/baixar.py rsssf wiki wikifi ogol fd redir interlinks artilheiros
 """
 from __future__ import annotations
 
@@ -37,7 +41,7 @@ UA = {"User-Agent": "clube-analitico/1.0 (projeto pessoal; estatisticas de futeb
 
 
 def rsssf() -> None:
-    for n in ("finchamp", "finhist"):
+    for n in ("finchamp", "finhist", "fintops"):   # (fintops: a lista de artilheiros, ajustes de 25/12/2026)
         d = pegar(f"https://www.rsssf.org/tablesf/{n}.html", DADOS / "rsssf" / f"{n}.html", espera=2.5)
         print(f"rsssf {n}: {len(d or b'')} bytes", flush=True)
     for t in TEMPORADAS:
@@ -124,6 +128,19 @@ def ogol(faixa: str | None = None) -> None:
         js = calendario(eds[r], int(r[:4]), cache)
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"ogol {t}: {len(js)} jogos, {sum(1 for j in js if j['rodada'])} com rodada", flush=True)
+
+
+def artilheiros() -> None:
+    """Etapa 4 (25/12/2026): as fontes dos artilheiros além da RSSSF (ver o cabeçalho)."""
+    sys.path.append(str(AQUI.parent / "and-1"))
+    from artilheiros_fontes import baixar_ogol, baixar_tm
+    _lote("en", DADOS / "wikipedia", ["Mestaruussarja"])
+    _lote("fi", DADOS / "wikifi", ["Veikkausliiga"])
+    eds = json.loads((DADOS / "ogol" / "edicoes.json").read_text(encoding="utf-8"))
+    baixar_ogol(pegar, {t: eds[ogol_rotulo(t)] for t in TEMPORADAS if t in OGOL_COM_JOGOS and ogol_rotulo(t) in eds},
+                DADOS / "ogol" / "artilheiros")
+    # (o transfermarkt guarda a temporada de ano civil pelo ano anterior: a de 2025 é a saison_id 2024)
+    baixar_tm(pegar, "FI1", {t: int(t) - 1 for t in TEMPORADAS if t.isdigit() and int(t) >= 1990}, DADOS / "transfermarkt")
 
 
 def fd() -> None:

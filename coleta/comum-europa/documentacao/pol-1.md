@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 98, de 1921 a 2025/26.
-- **Jogos:** 19667; **gols:** 53029; **gols com autor:** 0 (0%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
+- **Jogos:** 19667; **gols:** 53029; **gols com autor:** 22802 (43%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
 - **Clubes:** 103; **artilheiros:** 98 temporadas com artilheiro (110 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 62 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2521 linhas, de 166 tabelas.
@@ -18,8 +18,8 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;
 - Wikipédia (en): tabela de cada fase (ordem oficial, punições, bônus), matriz de resultados (base dos jogos de 1927 a 1962, conferência depois), fichas das finais de 1923, do desempate de 1925 e do mata-mata de 1946;
 - ogol (zerozero): base dos jogos desde 1962/63, com data, hora (no horário de Brasília, convertida) e rodada; calendários em `data/cache/ogol-pol-1/`;
-- 90minut.pl: data (até 2005/06), hora local e público de cada jogo;
-- football-data: conferência dos placares desde 2012/13.
+- 90minut.pl: data (até 2005/06), hora local, público e, desde 1988/89 (menos 1990/91 a 1993/94), autores dos gols de cada jogo;
+- football-data: conferência dos placares e da hora desde 2012/13.
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; nos torneios, o grupo final ou a final e depois a posição no grupo; em 1962, os play-offs de classificação). Pontos 2-1-0 até 1994/95 e 3-1-0 depois; bônus de 1986/87 a 1989/90 e pontos da fase regular divididos por dois de 2013/14 a 2019/20, em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (em 1938, a marca da tabela).
 
@@ -44,11 +44,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 1228 | 100% | 83% | 0% | 0% | 100% | 0% | 0% | 0% | 0.0 |
 | 1960s | 1868 | 99% | 99% | 78% | 0% | 99% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2226 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 0% | 0.0 |
-| 1980s | 2400 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2860 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2268 | 100% | 100% | 95% | 0% | 99% | 0% | 0% | 0% | 0.0 |
-| 2010s | 2792 | 100% | 100% | 86% | 0% | 98% | 0% | 0% | 0% | 0.0 |
-| 2020s | 1770 | 100% | 100% | 100% | 0% | 89% | 0% | 0% | 0% | 0.0 |
+| 1980s | 2400 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 20% | 0.0 |
+| 1990s | 2860 | 100% | 100% | 100% | 0% | 100% | 0% | 0% | 60% | 0.0 |
+| 2000s | 2268 | 100% | 100% | 95% | 0% | 99% | 0% | 0% | 100% | 0.0 |
+| 2010s | 2792 | 100% | 100% | 86% | 0% | 98% | 0% | 0% | 100% | 0.0 |
+| 2020s | 1770 | 100% | 100% | 100% | 0% | 89% | 0% | 0% | 100% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
 
@@ -208,7 +208,8 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 
 - **Datas de 1921 a 1926, 1946 e 1947 e rodadas até 1962** (só a matriz de resultados, fora as fichas da Wikipédia e a final de 1952); de 1927 a 1962 as datas vêm do 90minut, menos os jogos que ele não tem ou com outro placar.
 - **Os jogos do grupo final de 1926:** nenhuma fonte traz (a Wikipédia polonesa só cita a vitória decisiva do Pogoń sobre a Polonia, 2-0, sem o mando); fica a tabela publicada.
-- **Autores dos gols, cartões, estádio e árbitro:** nenhuma fonte em lote cobre a Polônia (sem ESPN; o football-data não traz cartões da Polônia); só a ficha de cada jogo no ogol. Público só onde o 90minut tem.
+- **Autores dos gols antes de 1988/89 e de 1990/91 a 1993/94:** o 90minut não tem as fichas desses jogos (de 1927 a 1962 ele não tem os autores, POL1-004) e nenhuma fonte em lote cobre a Polônia (sem ESPN).
+- **Cartões, estádio e árbitro:** nenhuma fonte em lote (o football-data não traz cartões da Polônia). A ficha de cada jogo no 90minut (mecz.php, desde 1988/89, menos 1990/91 a 1993/94) traz o árbitro e as escalações: fonte possível para depois (cerca de 9 mil fichas). Público só onde o 90minut tem.
 - **Jogos de acesso e rebaixamento contra clubes da 2ª divisão:** ficam de fora.
 
 ## 9. Pendências
@@ -217,17 +218,25 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, data, hora local e público do 90minut (até 2005/06 a data dele vale sobre a do ogol: POL1-003, POL1-004); sem o 90minut, a hora do ogol entra convertida do horário de Brasília, só desde 2004/05, porque antes ela dá 1 hora a mais (PE-T1). Sem autores dos gols e cartões em toda a liga (sem ESPN; o football-data não traz cartões da Polônia).
+- Sem datas de 1921 a 1926, 1946 e 1947 e sem rodadas até 1962 (só há as matrizes de resultados da Wikipédia e da RSSSF, fora as fichas das finais e do mata-mata de 1946); de 1927 em diante, a data, a hora local e o público vêm do 90minut (até 2005/06, a data dele vale sobre a do ogol: POL1-003, POL1-004); onde falta a hora do 90minut, a do ogol entra convertida do horário de Brasília só nas temporadas em que bate com a do 90minut em 95% ou mais dos jogos (PE-55: de 2005/06 em diante; antes ela dá 1 hora a mais ou só traz 00:00); não há cartões em nenhuma temporada (sem ESPN, e o football-data não traz os cartões da Polônia).
 - Artilheiros de 1934, 1950 e 1981/82 pelo bloco da temporada na RSSSF (polhist) e pela Wikipédia polonesa, que concordam (a lista poltops erra por 1 gol; POL1-006); 1932 segue pela RSSSF, sem 3ª fonte.
 - Grupo final de 1926 sem os jogos em nenhuma fonte (RSSSF, Wikipédia em inglês e em polonês): fica a tabela publicada.
 - 9 temporadas antigas em que a matriz não fecha com as tabelas (que concordam entre si): a classificação fica com os números publicados.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): 1920 (abandonado), 1924 (não disputado), 1939 (interrompido) e as ligas municipais da guerra; os jogos de acesso contra a 2ª divisão.
+- Os autores dos gols só existem desde 1988/89, pelo 90minut, e faltam de 1990/91 a 1993/94: antes de 1988/89 e nessas quatro temporadas o site não tem as fichas dos jogos, e nenhuma outra fonte em lote cobre a Polônia.
+- O 90minut põe no minuto 90 os gols marcados nos acréscimos, sem dizer o acréscimo, e escreve em transliteração polonesa os nomes de jogadores de alfabeto cirílico (Dimityr Makrijew, que o transfermarkt chama de Dimitar Makriev).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade pelos links da Wikipédia: o PKS Szczecin de 1946-47 como o Pogoń Szczecin, o Motor Białystok (1947) como o Jagiellonia, o Grochów (1947) como o Gwardia Varsóvia, o RKU Sosnowiec como o Zagłębie; o Olimpia/Lechia Gdańsk de 1995/96 à parte do Lechia (o ogol junta) e o Sokół Tychy como o GKS Tychy; o 22 pp Siedlce e o Strzelec Siedlce como um clube só (a RSSSF diz que mudou de nome).
 - 1922: a RSSSF trocou as matrizes dos dois grupos; os jogos vêm da matriz certa, e os números fecham com a Wikipédia polonesa. 1951: campeão o Ruch (6º na liga, pela Copa); 1992/93: os dois jogos anulados ficam fora.
 - Placares do ogol trocados pela matriz da Wikipédia só quando ela fecha melhor com as tabelas, ou empatada com o football-data ou a RSSSF a favor (2004/05, 2006/07, 2007/08, 2022/23, 2025/26); o ogol rotula o Zagłębie Sosnowiec de 1985/86 como Zagłębie Wałbrzych (os 30 placares são os do Sosnowiec).
+- Os autores dos gols do 90minut (22.802 gols em 8.174 jogos de 1988/89, 1989/90 e 1994/95 a 2025/26) foram conferidos com o transfermarkt numa amostra de 47 jogos: os 133 gols têm o mesmo lado e o mesmo tipo, o minuto é igual ou difere em 1, e o sobrenome bate em 132 (o outro é a transliteração polonesa de um nome búlgaro).
+- O 90minut distingue jogadores com o mesmo nome por I e II (Tomasz Sokołowski I e Tomasz Sokołowski II, os dois do Legia), e o pacote mantém essa marca para não juntar dois jogadores.
+- Os artilheiros da RSSSF batem com a contagem dos autores do 90minut em 35 de 38 temporadas; nas outras três (2000/01 Frankowski, 18 contra 19; 2013/14 Robak, 22 contra 21; 2022/23 Gual, 16 contra 15) fica o número da RSSSF, à espera de uma terceira fonte.
+- Em três jogos o 90minut dá o mando ao contrário do ogol (2003/04 Widzew x Polonia, 2008/09 Górnik Zabrze x Piast, 2011/12 Polonia x Lechia): os autores vêm do 90minut, cada gol com o seu clube, e o mando fica o do ogol até aparecer uma terceira fonte.
+- Pela PE-57, em 9 jogos desde 2012/13 a hora passou a ser a do football-data e do ogol, que concordam contra a do 90minut (o 90minut costuma dar a hora real do início, com o atraso); quando não há duas fontes que concordem (2 jogos), fica a hora do 90minut, a fonte de hora local da liga.
+- D-228 (25/12/2026): conferida, sem caso. As datas vêm do 90minut (19.282 jogos, todos com dia simples), do ogol e de dias simples da RSSSF e das fichas. Nas páginas de temporada da RSSSF, os intervalos são da 2ª e da 3ª divisões.
 
 ## 10. Arquivos
 

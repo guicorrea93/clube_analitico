@@ -31,6 +31,7 @@ from fuso import hora_local, mudou_dia  # noqa: E402  (PE-T1: hora local)
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_alb as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_alb  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -65,6 +66,17 @@ CORRIGE_OGOL: dict[str, tuple] = {
                                     "RSSSF fecham"),
     "1235437": ("2010-04-17", 0, 2, "W.O. dado ao Skënderbeu (RSSSF, alba2010.html, 28ª rodada: \"awarded 0-2; originally "
                                     "3-2\"; matriz da Wikipédia: 0-2); o ogol dá o 3-2 de campo"),
+    # 2023/24 (25/12/2026, achado da PE-T1): os 4 jogos com a hora desconhecida do ogol (19:00 ou 21:00 de Brasília, a
+    # meia-noite local do dia seguinte) ficam no dia seguinte, o da RSSSF (alba2024.html) e o do transfermarkt
+    # (data/coleta/alb-1/transfermarkt/gesamtspielplan_2023.html): duas fontes contra a data do ogol
+    "9490693": ("2023-09-17", 2, 1, "a RSSSF (alba2024.html, 4ª rodada) e o transfermarkt dão 17/09/2023; o ogol dá 16/09 "
+                                    "com a hora desconhecida (19:00 de Brasília, a meia-noite do dia 17 na Albânia)"),
+    "9490715": ("2023-10-22", 2, 3, "a RSSSF (alba2024.html, 9ª rodada) e o transfermarkt dão 22/10/2023; o ogol dá 21/10 "
+                                    "com a hora desconhecida (21:00 de Brasília, a meia-noite do dia 22 na Albânia)"),
+    "9490843": ("2024-05-04", 1, 0, "a RSSSF (alba2024.html, 34ª rodada) e o transfermarkt dão 04/05/2024; o ogol dá 03/05 "
+                                    "com a hora desconhecida (19:00 de Brasília, a meia-noite do dia 4 na Albânia)"),
+    "9490841": ("2024-05-04", 1, 0, "a RSSSF (alba2024.html, 34ª rodada) e o transfermarkt dão 04/05/2024; o ogol dá 03/05 "
+                                    "com a hora desconhecida (19:00 de Brasília, a meia-noite do dia 4 na Albânia)"),
 }
 # jogo do ogol que é outro jogo (os dois clubes trocados): id -> (mandante, visitante, gols, gols, data, motivo)
 TROCA_JOGO_OGOL: dict[str, tuple] = {
@@ -399,15 +411,16 @@ def ler_wiki(t: str) -> dict:
 def hora_ogol(t: str, lista: list) -> list:
     """A hora do ogol, que vem no horário de Brasília, na hora local (PE-T1, 24/12/2026; fuso.hora_local). A que
     cai depois da meia-noite, no dia seguinte, fica sem hora (como no rus-1): é a que o ogol dá ao jogo sem horário (da
-    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda; em parte desses jogos, a
-    certa é a do dia seguinte (alb-1 2023/24, pelo transfermarkt), e o relatório avisa."""
+    meia-noite às 4 da manhã na hora local; nenhum jogo começa nessa hora). A data não muda aqui; nos 4 de 2023/24 a
+    certa é a do dia seguinte (a RSSSF e o transfermarkt), e ela entra por CORRIGE_OGOL (25/12/2026). Nos 2 de 2008/09
+    a RSSSF dá a data do ogol, que fica."""
     res, n, cedo = [], 0, 0
     for o in lista:
         if isinstance(o, dict) and o.get("hora"):
             # (só os jogos com placar entram na conta do aviso; os sem placar não vão para o pacote)
             jogado = o.get("gols_mandante") is not None and o.get("resultado") not in ("ADI", "ANU", "DA")
             if mudou_dia(o.get("data"), o["hora"], "ogol", "alb-1"):
-                n += jogado
+                n += jogado and str(o["id"]) not in CORRIGE_OGOL   # (a data dos de CORRIGE_OGOL já está conferida)
                 o = dict(o, hora=None)
             else:
                 h = hora_local(o.get("data"), o["hora"], "ogol", "alb-1")
@@ -682,6 +695,37 @@ def desempates_rsssf(t: str) -> list[dict]:
     Playoff", "Top-4 Playoff"); a barragem com a 2ª divisão ("Promotion/Relegation Playoff") já fica fora da leitura."""
     pg = pagina_rsssf(t)
     return [j for j in (rsssf_alb.jogos(pg[0], t) if pg else []) if j["secao"] != "liga"]
+
+
+N_D228: Counter = Counter()   # D-228, a conta das 87 temporadas (vai para o relatório)
+
+
+def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """D-228 (regra comum do Guilherme, 25/12/2026; intervalos.py): o jogo sob intervalo de datas nas rodadas da RSSSF
+    ("Round 18 [Aug 2,3]", "Round 6 [Oct 17,18,20]") fica sem data, com "data entre 2 e 3/08 (a página dá só o
+    intervalo)". Em 1996/97 o leitor (rsssf_alb.data_colchete) já o deixava sem data; faltava a observação. Em 1997/98 e
+    1998/99 a data é a do ogol: quando ele põe todos os jogos do intervalo num dia só (o da rodada, não o de cada jogo),
+    o jogo fica sem data, como no cze-1; quando dá dias diferentes, fica a data dele, com o aviso se ela cair fora do
+    intervalo (em 1998/99 o ogol dá muitas vezes o dia anterior ao da RSSSF)."""
+    pg = pagina_rsssf(t)
+    if not pg:
+        return
+    bls = intervalos.blocos("\n".join(rsssf_alb._corpo(pg[0])), ano_inicio(t))
+    if not bls:
+        return
+    cs = {c for j in jogos for c in (j["m"], j["v"])}
+    n, sem_par = intervalos.aplicar(jogos, bls, lambda nome: nome_rs_curto(nome, cs, t), "ogol")
+    N_D228.update(n)
+    if n["sob intervalo"]:
+        um_dia = n["sem data (o ogol põe a rodada num dia só)"]
+        ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 2 [Sep 20,21]\", D-228): "
+                     + (f"{n['sem data']} ficam sem data, com \"data entre ...\"" if n["sem data"] else "nenhum fica sem data")
+                     + (f" ({um_dia} porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)" if um_dia else "")
+                     + (f"; {n['data exata de outra fonte']} ficam com a data do ogol, que dá dias diferentes no intervalo"
+                        + (f" ({n['fora do intervalo']} fora dele)" if n["fora do intervalo"] else "")
+                        if n["data exata de outra fonte"] else ""))
+    for x in sem_par:
+        ocorr.append(f"D-228: jogo da RSSSF sob intervalo sem par no pacote — {x}")
 
 
 def nome_rs_curto(nome: str, cs: set, t: str) -> set:
@@ -2802,9 +2846,12 @@ def main() -> None:
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
                 "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
 
+        d228(t, jogos, ocorr[t])
+
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
-            jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))
+            jogos.sort(key=lambda j: (j.get("_data_ord") or j["data"] or "9999", j["rodada"] or 0,
+                                      ORDEM_FASES.get(j["fase"], 50), j["m"]))
         else:
             jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99, j["data"] or "",
                                       j["m"], j["v"]))
@@ -3028,6 +3075,12 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "2026/27.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols ({autores} com autor), "
         f"{len(tab['clubes'])} clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.", "",
+        f"**Intervalo de datas (D-228, 25/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas nas rodadas "
+        "da RSSSF (1996/97 a 1998/99: \"Round 18 [Aug 2,3]\", \"Round 6 [Oct 17,18,20]\"). Ficam sem data, com \"data "
+        f"entre ... (a página dá só o intervalo)\" na observação, {N_D228['sem data']}: os de 1996/97 (sem outra fonte) e "
+        "os das rodadas em que o ogol põe todos os jogos do intervalo num dia só, o da rodada. Ficam com a data do ogol, "
+        f"que dá dias diferentes no intervalo, {N_D228['data exata de outra fonte']} (em 1998/99; "
+        f"{N_D228['fora do intervalo']} caem fora do intervalo, quase sempre 1 dia antes, e a observação diz).", "",
         "**Fontes:**",
         "- ogol (zerozero: \"liga-albanesa\"): base dos jogos desde 1997/98, com data, hora (a do ogol, que vem no "
         "horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições "

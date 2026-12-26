@@ -13,7 +13,8 @@ que fica de fora. Dentro da 1ª divisão:
 Uso como biblioteca:
   texto(arq) -> texto sem HTML
   primeira_divisao(texto) -> trecho da 1ª divisão
-  jogos(trecho, ano_inicio) -> [{"secao", "data", "m", "v", "gm", "gv", "tipo", "nota", "linha"}]
+  jogos(trecho, ano_inicio) -> [{"secao", "data", "m", "v", "gm", "gv", "tipo", "nota", "linha", "intervalo"}]
+  ("intervalo": (1º dia, último dia) quando a página dá só o intervalo, D-228; aí "data" é None)
 """
 from __future__ import annotations
 
@@ -66,6 +67,21 @@ def data(d: str, ano_ini: int) -> str | None:
     return f"{ano}-{mes:02d}-{int(m.group(2)):02d}"
 
 
+# D-228: só o intervalo de datas ("[May 17-18]", "[Nov 20,21]", "[July 30-Aug 1]"); "[May 8 and 22]" (ida e volta) não é
+INTERVALO = re.compile(r"^\s*([A-Za-zé]+)\.?\s+(\d{1,2})\s*(?:-|,)\s*(?:([A-Za-zé]+)\.?\s+)?(\d{1,2})\s*$")
+
+
+def intervalo(d: str, ano_ini: int) -> tuple[str, str] | None:
+    """'May 17-18' -> ('1969-05-17', '1969-05-18'), com o ano como em data(); None se não for um intervalo."""
+    m = INTERVALO.match(d.strip())
+    if not m:
+        return None
+    d1, d2 = data(f"{m.group(1)} {m.group(2)}", ano_ini), data(f"{m.group(3) or m.group(1)} {m.group(4)}", ano_ini)
+    if d1 and d2 and d1 > d2:   # "July 30-Aug 1": julho é do ano seguinte em data(), aqui é o mesmo do agosto
+        d1 = f"{int(d1[:4]) - 1}{d1[4:]}"
+    return (d1, d2) if d1 and d2 and d1 < d2 else None
+
+
 def limpa_titulo(s: str) -> str:
     """Sem a marca da nota ("(2) Final Round") e sem o complemento entre colchetes ("Final round [winners of ...]")."""
     return re.sub(r"^\(\d+\)\s*", "", re.sub(r"\s*\[[^\]]*\]\s*$", "", s.strip())).rstrip(" :").strip()
@@ -80,16 +96,22 @@ def eh_titulo(s: str) -> bool:
 
 
 def jogos(trecho: str, ano_ini: int) -> list[dict]:
-    res, secao, dt = [], "", None
+    res, secao, dt, iv = [], "", None, None
     for l in trecho.split("\n"):
         s = l.strip().rstrip(":").strip()
         if not s or set(s) <= set("-= "):
             continue
         m = DATA.match(l)
         if m:
+            # D-228: com só o intervalo, os jogos ficam sem data e com o "intervalo" (até 1932/33 não há nenhum)
+            if intervalo(m.group("d"), ano_ini):
+                dt, iv = None, intervalo(m.group("d"), ano_ini)
+                continue
             novo = data(m.group("d"), ano_ini)
             # "[X]": jogos sem data (SUI1-002: os W.O. do Centro em 1918/19); os outros colchetes são autores dos gols
             dt = novo or (None if m.group("d").strip() in ("X", "?") else dt)
+            if novo or m.group("d").strip() in ("X", "?"):
+                iv = None
             continue
         if re.match(r"^\d+\.\s*\S", s) or re.search(r"\bxxx\b", l):
             continue
@@ -103,12 +125,12 @@ def jogos(trecho: str, ano_ini: int) -> list[dict]:
                 gm, gv = map(int, p.split("-"))
             tipo = "jogo" if gm is not None else {"FF": "ff", "w/o": "wo", "wo": "wo", "n/p": "np"}[p]
             res.append({"secao": secao, "data": dt, "m": m.group("m").strip(), "v": m.group("v").strip(),
-                        "gm": gm, "gv": gv, "tipo": tipo, "nota": "; ".join(notas), "linha": l})
+                        "gm": gm, "gv": gv, "tipo": tipo, "nota": "; ".join(notas), "linha": l, "intervalo": iv})
             continue
         if eh_titulo(s):
             secao = limpa_titulo(s)
             # data no título ("Replay [April 14]", "2nd Replay [April 21]": SUI1-002, 1906/07)
             md = re.search(r"\[([A-Za-zé]+\.?\s+\d{1,2})(?:st|nd|rd|th)?\b", s)
             if md and data(md.group(1), ano_ini):
-                dt = data(md.group(1), ano_ini)
+                dt, iv = data(md.group(1), ano_ini), None
     return res

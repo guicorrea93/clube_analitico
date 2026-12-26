@@ -357,7 +357,7 @@ def carregar_ogol(t: str) -> list[dict]:
         if not j["data"] or j["gm"] is None or str(j["ogol"]["id"]) in CORRIGE_OGOL:
             continue
         cand = [x for x in rs if j["m"] in x[0] and j["v"] in x[1] and (x[2], x[3]) == (j["gm"], j["gv"])]
-        if len(cand) != 1:
+        if len(cand) != 1 or cand[0][4] is None:   # D-228: a RSSSF dá só o intervalo da rodada (ver intervalos_rsssf)
             continue
         # data do ogol fora da temporada, com o mesmo dia e mês da RSSSF: o ano do ogol está errado
         fora = not (f"{ano_inicio(t)}-06-15" <= j["data"] <= f"{ano_inicio(t) + 1}-07-31")
@@ -466,27 +466,77 @@ FIM_1A_DIVISAO = re.compile(r"^\s*(2\.\s*Division|2\.\s*Liga|Second|Erste Liga|R
 MESES = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 
 
-def datas_rsssf(t: str) -> list[tuple[set, set, int, int, str]]:
-    """Jogos da 1ª divisão com data na página da temporada da RSSSF: "[Aug 22]" (às vezes a data da rodada) e
-    "Mandante  2-5 Visitante". O ano sai da temporada (de julho em diante, o ano de início)."""
+# D-228: cabeçalho de rodada com só o intervalo de datas ("Round 9 [Sep 14,15]", "[Aug 10-11]", "[Jul 30-Aug 1]"; na 1ª
+# divisão, só 1996/97 e 1997/98)
+INTERVALO_RS = re.compile(r"^\s*(?:Round\s+\d+\s*)?\[\s*([A-Z][a-z]{2})\.?\s+(\d{1,2})\s*(?:-|,)\s*(?:([A-Z][a-z]{2})\.?\s+)?"
+                          r"(\d{1,2})\s*\]\s*$")
+
+
+def _rsssf_1a(t: str) -> tuple[list, list]:
+    """Jogos da 1ª divisão na página da temporada da RSSSF: (os com data, os de rodada com só o intervalo de datas).
+    Com data: (mandantes, visitantes, gols, gols, data). Sob intervalo (D-228): (mandantes, visitantes, gols, gols, 1º dia,
+    último dia); o W.O. ("X awd Y") vem com os gols None."""
     pg = pagina_rsssf(t)
     if not pg:
-        return []
-    res, data, vistos = [], None, 0
+        return [], []
+
+    def dia(mes: int, d: str) -> str:
+        return f"{ano_inicio(t) if mes >= 7 else ano_inicio(t) + 1}-{mes:02d}-{int(d):02d}"
+    res, sob_iv, data, iv, vistos = [], [], None, None, 0
     for l in pg[0].split("\n"):
         if FIM_1A_DIVISAO.match(l) and vistos:
             break
         if re.match(r"^\s*\d+\.\s*\S", l):
             vistos += 1
+        m = INTERVALO_RS.match(l)
+        if m and m.group(1) in MESES and (m.group(3) or m.group(1)) in MESES:
+            data, iv = None, (dia(MESES[m.group(1)], m.group(2)), dia(MESES[m.group(3) or m.group(1)], m.group(4)))
+            continue
         m = re.search(r"\[([A-Z][a-z]{2}) (\d+)", l) if re.match(r"^\s*(\[|Round)", l) else None
         if m and m.group(1) in MESES:
-            mes = MESES[m.group(1)]
-            data = f"{ano_inicio(t) if mes >= 7 else ano_inicio(t) + 1}-{mes:02d}-{int(m.group(2)):02d}"
+            data, iv = dia(MESES[m.group(1)], m.group(2)), None
+            continue
+        m = re.match(r"^\s*(\S.*?)\s+awd\s+(\S.*?)(?:\s{2,}|\t|\[|$)", l) if iv else None
+        if m:   # W.O. sob o intervalo ("Admira/Wacker  awd Linz  [awarded 0-3 ...]")
+            sob_iv.append((nome_rs(m.group(1)), nome_rs(m.group(2)), None, None) + iv)
             continue
         m = re.match(r"^\s*(\S.*?)\s+(\d+)\s*[-:]\s*(\d+)\s+(\S.*?)(?:\s{2,}|\t|\[|$)", l)
+        if m and iv:
+            # sob o intervalo, o jogo com a própria data na linha ("Linz  0-0 LASK  [Oct 5]", adiado) fica com ela
+            p = re.search(r"\[([A-Z][a-z]{2}) (\d{1,2})\]\s*$", l)
+            if p and p.group(1) in MESES:
+                res.append((nome_rs(m.group(1)), nome_rs(m.group(4)), int(m.group(2)), int(m.group(3)),
+                            dia(MESES[p.group(1)], p.group(2))))
+            else:
+                sob_iv.append((nome_rs(m.group(1)), nome_rs(m.group(4)), int(m.group(2)), int(m.group(3))) + iv)
+            continue
         if m and data:
             res.append((nome_rs(m.group(1)), nome_rs(m.group(4)), int(m.group(2)), int(m.group(3)), data))
-    return res
+    return res, sob_iv
+
+
+def datas_rsssf(t: str) -> list[tuple[set, set, int, int, str]]:
+    """Jogos da 1ª divisão com data na página da temporada da RSSSF: "[Aug 22]" (às vezes a data da rodada) e
+    "Mandante  2-5 Visitante". O ano sai da temporada (de julho em diante, o ano de início). Os de rodada com só o
+    intervalo de datas vêm com a data None (D-228; ver intervalos_rsssf): contam no casamento pelo par e placar, mas não
+    dão data."""
+    com_data, sob_iv = _rsssf_1a(t)
+    return com_data + [x[:4] + (None,) for x in sob_iv if x[2] is not None]
+
+
+def intervalos_rsssf(t: str) -> list[tuple]:
+    """Jogos da 1ª divisão de rodada com só o intervalo de datas na RSSSF (D-228): (mandantes, visitantes, gols, gols,
+    1º dia, último dia)."""
+    return _rsssf_1a(t)[1]
+
+
+def texto_intervalo(d1: str, d2: str) -> str:
+    """'1996-09-14', '1996-09-15' -> '14 e 15/09'; atravessando o mês, '30/07 e 01/08' (o formato das outras coletas)."""
+    if d1[:7] == d2[:7]:
+        return f"{d1[8:]} e {d2[8:]}/{d2[5:7]}"
+    if d1[:4] == d2[:4]:
+        return f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+    return f"{d1[8:]}/{d1[5:7]}/{d1[:4]} e {d2[8:]}/{d2[5:7]}/{d2[:4]}"
 
 
 def nome_rs_1(s: str) -> str | None:
@@ -1089,6 +1139,33 @@ def main() -> None:
                 if not j["especial"]:
                     j["especial"] = "awd"
                     j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"resultado decidido fora de campo (RSSSF: \"{nota}\")"
+            # D-228: rodada com só o intervalo de datas na RSSSF ("Round 9 [Sep 14,15]"; 1996/97 e 1997/98): o jogo fica com
+            # o dia exato do ogol, a outra fonte; se ele cair fora do intervalo, a observação diz
+            sob_iv, fora_iv, usados_iv = 0, [], set()
+            for a, b, gm_, gv_, d1, d2 in intervalos_rsssf(t):
+                cand = [j for j in jogos if j["m"] in a and j["v"] in b and j["fonte"] == "ogol" and j["data"]
+                        and id(j) not in usados_iv
+                        and ((j["gm"], j["gv"]) == (gm_, gv_) if gm_ is not None else j["especial"] == "awd")]
+                if not cand:
+                    ocorr[t].append(f"jogo de rodada com só o intervalo de datas na RSSSF ({texto_intervalo(d1, d2)}) sem "
+                                    f"o jogo do ogol: {sorted(a)} x {sorted(b)}")
+                    continue
+
+                def longe(j, d1=d1, d2=d2):
+                    d = date.fromisoformat(j["data"])
+                    return 0 if d1 <= j["data"] <= d2 else min(abs((d - date.fromisoformat(x)).days) for x in (d1, d2))
+                j = min(cand, key=longe)
+                usados_iv.add(id(j))
+                sob_iv += 1
+                if not d1 <= j["data"] <= d2:
+                    fora_iv.append(j)
+                    j["obs"] = ((j["obs"] + "; " if j["obs"] else "") + f"a RSSSF dá só o intervalo da rodada (data entre "
+                                f"{texto_intervalo(d1, d2)}); fica a data do ogol, fora dele")
+            if sob_iv:
+                lista_fora = ", ".join(f"{j['m']} x {j['v']}, {j['data']}" for j in fora_iv)
+                ocorr[t].append(f"{sob_iv} jogos de rodadas com só o intervalo de datas na RSSSF (\"[Sep 14,15]\"): fica o "
+                                f"dia exato do ogol (D-228); {len(fora_iv)} fora do intervalo"
+                                + (f" ({lista_fora})" if fora_iv else ""))
             ano_rs = [j for j in jogos if j.get("data_ogol")]
             if ano_rs:
                 ocorr[t].append(f"{len(ano_rs)} datas do ogol com o ano errado, corrigidas pela RSSSF (mesmo dia e mês; ex.: "
@@ -1605,8 +1682,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "## O que não deu para coletar", "",
         "- **Autores dos gols e cartões** antes da cobertura da ESPN.",
         "- **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).",
-        "- **Datas conferidas:** cerca de 280 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da "
+        "- **Datas conferidas:** cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da "
         "rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).",
+        "- **Rodadas com só o intervalo de datas na RSSSF** (\"Round 9 [Sep 14,15]\", 159 jogos de 1996/97 e 1997/98; "
+        "D-228): todos ficam com o dia exato do ogol; o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de "
+        "1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")
