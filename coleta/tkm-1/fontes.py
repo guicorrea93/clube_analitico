@@ -90,7 +90,8 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
                            perna=j.get("perna"), fase="Desempate do título" if desempate else "Liga",
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
-                           prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
+                           prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"])),
+                           entre=j.get("entre")))
     for j in saida:   # a rodada com a data repetida de outra (explicacoes.SEM_DATA_RODADA): sem a data
         motivo = SEM_DATA_RODADA.get(tp, {}).get(j["rodada"])
         if motivo and j["data"]:

@@ -9,6 +9,10 @@ coleta/vie-1/importar.py.
 - Jogos: da RSSSF (as rodadas, com a data, de 2002 em diante; a tabela de confrontos, sem a data, de 1992 a 1994; os jogos
   soltos de 1996 a 1998/99); o ogol confere (de 2012 em diante) e é a base quando a RSSSF não tem todos os jogos (2012,
   2015), com a RSSSF completando; 2011, sem jogos na RSSSF e no ogol, pelas duas matrizes de resultados da Wikipédia.
+- Datas (D-228, 25/12/2026): o jogo de rodada com intervalo de datas na RSSSF ("Round 4 [May 17,18]"; 2008, 2009 e 2010)
+  fica sem data, com "data entre ... (a página dá só o intervalo)" na observação; em 2010, o dia do Soccerway
+  (soccerway.py) quando ele tem o mesmo mando e placar e o dia cai no intervalo (d228()). O 1º dia fica por dentro, para
+  a ordem dos jogos: os ids não mudam.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
@@ -29,6 +33,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import parte2  # noqa: E402
+import soccerway as SW  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tkm import CLUBES, clube  # noqa: E402
 from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
@@ -459,6 +464,7 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    d228(tp, liga, r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -484,6 +490,39 @@ def edicao(of: dict) -> dict:
     r["fases"] = fases(liga, bool(tab or liga))
     r["formato"] = formato(tp, r)
     return r
+
+
+def _dm(d: str) -> str:
+    return f"{d[8:]}/{d[5:7]}"
+
+
+def d228(tp: str, jogos: list[dict], r: dict) -> None:
+    """D-228 (25/12/2026): o jogo da RSSSF de rodada com intervalo de datas ("Round 4 [May 17,18]", 2008 a 2010) fica sem
+    data no pacote, com "data entre ... (a página dá só o intervalo)" na observação; o 1º dia fica só por dentro (ordem e
+    ids). Em 2010, o dia do Soccerway (soccerway.py) quando ele tem o mesmo mando e o mesmo placar e o dia cai dentro do
+    intervalo."""
+    sw = [dict(x, m=clube(x["mandante"], tp), v=clube(x["visitante"], tp)) for x in SW.jogos(tp)]
+    sem = exato = 0
+    for j in jogos:
+        e = j.get("entre")
+        if not e or j["fonte"] != "RSSSF":
+            continue
+        nota = F.ler_rsssf.entre(*e)
+        dentro = [x for x in sw if x["data"] and e[0] <= x["data"] <= e[1]]
+        cand = [x for x in dentro if (x["m"], x["v"], x["gm"], x["gv"]) == (j["mandante"], j["visitante"], j["gm"], j["gv"])]
+        if len(cand) == 1:
+            j["data_pacote"] = cand[0]["data"]
+            j["obs"].append(nota[:-1] + "; dia do Soccerway)")   # D-245 (26/12/2026): o dia do Soccerway (mesmo par, mando e placar) fica
+            exato += 1
+            continue
+        virado = [x for x in dentro if (x["v"], x["m"], x["gv"], x["gm"]) == (j["mandante"], j["visitante"], j["gm"], j["gv"])]
+        j["data_pacote"] = None
+        j["obs"].append(nota + (f" (o Soccerway dá {virado[0]['m']} {virado[0]['gm']}-{virado[0]['gv']} {virado[0]['v']} em "
+                                f"{_dm(virado[0]['data'])}, com o mando trocado: fica sem o dia)" if len(virado) == 1 else ""))
+        sem += 1
+    if sem or exato:
+        r["obs"].append(f"{sem + exato} jogo(s) de rodada com intervalo de datas na RSSSF (D-228): {sem} sem data, com o "
+                        "intervalo na observação" + (f", e {exato} com o dia do Soccerway, dentro do intervalo" if exato else ""))
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -636,7 +675,8 @@ def main() -> None:
                 if not j.get("vencedor") and not j.get("derrota_dupla"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": j["data_pacote"] if "data_pacote" in j else j["data"],   # D-228: a data do pacote
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

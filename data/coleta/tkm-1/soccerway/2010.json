@@ -1,0 +1,902 @@
+[
+{
+"id": "bibpyhCT",
+"data": "2010-04-02",
+"hora": "18:00",
+"rodada": "Round 1",
+"mandante": "Yedigen",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "fNqGVVZj",
+"data": "2010-04-02",
+"hora": "18:00",
+"rodada": "Round 1",
+"mandante": "Nebitci",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "rav1yMN9",
+"data": "2010-04-03",
+"hora": "18:00",
+"rodada": "Round 1",
+"mandante": "FC Asgabat",
+"visitante": "Sagadam",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "zZzgwrgc",
+"data": "2010-04-03",
+"hora": "18:00",
+"rodada": "Round 1",
+"mandante": "Merw",
+"visitante": "Turan",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "4ES9ZahM",
+"data": "2010-04-04",
+"hora": "18:00",
+"rodada": "Round 1",
+"mandante": "Altyn Asyr",
+"visitante": "Talyp Sporty",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "G6RmSHpd",
+"data": "2010-04-09",
+"hora": "18:00",
+"rodada": "Round 2",
+"mandante": "Sagadam",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 4
+},
+{
+"id": "zcJuUwGq",
+"data": "2010-04-09",
+"hora": "18:00",
+"rodada": "Round 2",
+"mandante": "Ahal",
+"visitante": "Talyp Sporty",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "4S7rla7F",
+"data": "2010-04-10",
+"hora": "18:00",
+"rodada": "Round 2",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Merw",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "80EZkLx3",
+"data": "2010-04-10",
+"hora": "18:00",
+"rodada": "Round 2",
+"mandante": "Yedigen",
+"visitante": "Nebitci",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "ChBjnwxS",
+"data": "2010-04-10",
+"hora": "18:00",
+"rodada": "Round 2",
+"mandante": "Turan",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "dQnNtHak",
+"data": "2010-04-16",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Merw",
+"visitante": "Yedigen",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "rsoVveU1",
+"data": "2010-04-16",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Nebitci",
+"visitante": "Ahal",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "W2RP0xiL",
+"data": "2010-04-17",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "FC Asgabat",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "bkTH2bM8",
+"data": "2010-04-17",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Talyp Sporty",
+"visitante": "Sagadam",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "jm8deGEr",
+"data": "2010-04-17",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Altyn Asyr",
+"visitante": "Turan",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "IaaDiYD7",
+"data": "2010-04-23",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Ahal",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "dpB4gfqe",
+"data": "2010-04-23",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Turan",
+"visitante": "Talyp Sporty",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "CK7ue7Ka",
+"data": "2010-04-24",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "p6iaFy6E",
+"data": "2010-04-24",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Nebitci",
+"visitante": "Merw",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "v79XdTkm",
+"data": "2010-04-24",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Yedigen",
+"visitante": "FC Asgabat",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "IXxtgokC",
+"data": "2010-04-30",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "Merw",
+"visitante": "Ahal",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "QctliPJO",
+"data": "2010-04-30",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "FC Asgabat",
+"visitante": "Nebitci",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "UB6bBS4t",
+"data": "2010-05-01",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "Altyn Asyr",
+"visitante": "Yedigen",
+"gm": 2,
+"gv": 2
+},
+{
+"id": "Wz3F7p45",
+"data": "2010-05-01",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "Sagadam",
+"visitante": "Turan",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "xxA696Zh",
+"data": "2010-05-01",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "Talyp Sporty",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "bBMdKNmB",
+"data": "2010-05-04",
+"hora": "18:00",
+"rodada": "Round 6",
+"mandante": "Yedigen",
+"visitante": "Talyp Sporty",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "0GfW323U",
+"data": "2010-05-07",
+"hora": "18:00",
+"rodada": "Round 6",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "CfOlMqJb",
+"data": "2010-05-07",
+"hora": "18:00",
+"rodada": "Round 6",
+"mandante": "Ahal",
+"visitante": "Turan",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "4l1N5OYH",
+"data": "2010-05-08",
+"hora": "18:00",
+"rodada": "Round 6",
+"mandante": "Merw",
+"visitante": "FC Asgabat",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "juztO5ln",
+"data": "2010-05-08",
+"hora": "18:00",
+"rodada": "Round 6",
+"mandante": "Nebitci",
+"visitante": "Altyn Asyr",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "fwG5I1IN",
+"data": "2010-05-14",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "FC Asgabat",
+"visitante": "Ahal",
+"gm": 4,
+"gv": 0
+},
+{
+"id": "j91yDuto",
+"data": "2010-05-14",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Altyn Asyr",
+"visitante": "Merw",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "6HqOzqYi",
+"data": "2010-05-15",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Talyp Sporty",
+"visitante": "Nebitci",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "bP1VYM24",
+"data": "2010-05-15",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Turan",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "S4gnVv2T",
+"data": "2010-05-21",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Ahal",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "nkzJPIPj",
+"data": "2010-05-21",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Yedigen",
+"visitante": "Turan",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "4p5wTiWr",
+"data": "2010-05-22",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "FC Asgabat",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "bow6o0nA",
+"data": "2010-05-22",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Merw",
+"visitante": "Talyp Sporty",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "vqN4mMHc",
+"data": "2010-05-22",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Nebitci",
+"visitante": "Sagadam",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "QagnRV0e",
+"data": "2010-05-28",
+"hora": "18:00",
+"rodada": "Round 9",
+"mandante": "Altyn Asyr",
+"visitante": "Ahal",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "YPdfP9V7",
+"data": "2010-05-28",
+"hora": "18:00",
+"rodada": "Round 9",
+"mandante": "Talyp Sporty",
+"visitante": "FC Asgabat",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "KIxkoihR",
+"data": "2010-05-29",
+"hora": "18:00",
+"rodada": "Round 9",
+"mandante": "Turan",
+"visitante": "Nebitci",
+"gm": 0,
+"gv": 7
+},
+{
+"id": "n5vsmDNE",
+"data": "2010-05-29",
+"hora": "18:00",
+"rodada": "Round 9",
+"mandante": "Sagadam",
+"visitante": "Merw",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "v3JLuVFl",
+"data": "2010-05-29",
+"hora": "18:00",
+"rodada": "Round 9",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Yedigen",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "KvjvX0XG",
+"data": "2010-06-06",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Sagadam",
+"visitante": "Yedigen",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "8rBxxmFD",
+"data": "2010-09-03",
+"hora": "18:00",
+"rodada": "Round 10",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Nebitci",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "nTMTw9p1",
+"data": "2010-09-03",
+"hora": "18:00",
+"rodada": "Round 10",
+"mandante": "Ahal",
+"visitante": "Yedigen",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "0jDNaj7K",
+"data": "2010-09-04",
+"hora": "18:00",
+"rodada": "Round 10",
+"mandante": "Turan",
+"visitante": "Merw",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "KzfffUUs",
+"data": "2010-09-04",
+"hora": "18:00",
+"rodada": "Round 10",
+"mandante": "Sagadam",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "hlh2h8af",
+"data": "2010-09-04",
+"hora": "18:00",
+"rodada": "Round 10",
+"mandante": "Talyp Sporty",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "4nbrkfAa",
+"data": "2010-09-10",
+"hora": "18:00",
+"rodada": "Round 11",
+"mandante": "Altyn Asyr",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "lGoBjnU6",
+"data": "2010-09-10",
+"hora": "18:00",
+"rodada": "Round 11",
+"mandante": "Talyp Sporty",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "8K4ZjGum",
+"data": "2010-09-11",
+"hora": "18:00",
+"rodada": "Round 11",
+"mandante": "Merw",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "fDlJlQbJ",
+"data": "2010-09-11",
+"hora": "18:00",
+"rodada": "Round 11",
+"mandante": "Nebitci",
+"visitante": "Yedigen",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "xxE3dxIP",
+"data": "2010-09-11",
+"hora": "18:00",
+"rodada": "Round 11",
+"mandante": "FC Asgabat",
+"visitante": "Turan",
+"gm": 5,
+"gv": 1
+},
+{
+"id": "8ttA3gPh",
+"data": "2010-09-18",
+"hora": "18:00",
+"rodada": "Round 12",
+"mandante": "Turan",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 4
+},
+{
+"id": "G6qI1Xg5",
+"data": "2010-09-18",
+"hora": "18:00",
+"rodada": "Round 12",
+"mandante": "Sagadam",
+"visitante": "Talyp Sporty",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "d2CioC9O",
+"data": "2010-09-18",
+"hora": "18:00",
+"rodada": "Round 12",
+"mandante": "Yedigen",
+"visitante": "Merw",
+"gm": 2,
+"gv": 2
+},
+{
+"id": "nRi15Fft",
+"data": "2010-09-18",
+"hora": "18:00",
+"rodada": "Round 12",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "FC Asgabat",
+"gm": 2,
+"gv": 2
+},
+{
+"id": "x0djmYvC",
+"data": "2010-09-18",
+"hora": "18:00",
+"rodada": "Round 12",
+"mandante": "Ahal",
+"visitante": "Nebitci",
+"gm": 1,
+"gv": 3
+},
+{
+"id": "Cjl11OaM",
+"data": "2010-09-25",
+"hora": "18:00",
+"rodada": "Round 13",
+"mandante": "Merw",
+"visitante": "Nebitci",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "S2Ecs38j",
+"data": "2010-09-25",
+"hora": "18:00",
+"rodada": "Round 13",
+"mandante": "Talyp Sporty",
+"visitante": "Turan",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "dGiQaBOH",
+"data": "2010-09-25",
+"hora": "18:00",
+"rodada": "Round 13",
+"mandante": "Sagadam",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "rBdp560c",
+"data": "2010-09-25",
+"hora": "18:00",
+"rodada": "Round 13",
+"mandante": "Altyn Asyr",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "IiTufthd",
+"data": "2010-10-15",
+"hora": "18:00",
+"rodada": "Round 14",
+"mandante": "Turan",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "6D9zGNEF",
+"data": "2010-10-16",
+"hora": "18:00",
+"rodada": "Round 14",
+"mandante": "Altyn Asyr",
+"visitante": "Nebitci",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "AoGRHqp3",
+"data": "2010-10-16",
+"hora": "18:00",
+"rodada": "Round 14",
+"mandante": "FC Asgabat",
+"visitante": "Merw",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "MPZWe2Nq",
+"data": "2010-10-16",
+"hora": "18:00",
+"rodada": "Round 14",
+"mandante": "Talyp Sporty",
+"visitante": "Yedigen",
+"gm": 1,
+"gv": 6
+},
+{
+"id": "48iN6Jy2",
+"data": "2010-10-22",
+"hora": "18:00",
+"rodada": "Round 15",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Turan",
+"gm": 4,
+"gv": 0
+},
+{
+"id": "CACrE1qS",
+"data": "2010-10-22",
+"hora": "18:00",
+"rodada": "Round 14",
+"mandante": "Yedigen",
+"visitante": "Sagadam",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "KGZ9UMT8",
+"data": "2010-10-22",
+"hora": "18:00",
+"rodada": "Round 15",
+"mandante": "Merw",
+"visitante": "Altyn Asyr",
+"gm": 6,
+"gv": 0
+},
+{
+"id": "drlF8u7k",
+"data": "2010-10-22",
+"hora": "18:00",
+"rodada": "Round 15",
+"mandante": "Ahal",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "hUXHS0bL",
+"data": "2010-10-22",
+"hora": "18:00",
+"rodada": "Round 15",
+"mandante": "Nebitci",
+"visitante": "Talyp Sporty",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "jy0h3pV9",
+"data": "2010-10-26",
+"hora": "18:00",
+"rodada": "Round 13",
+"mandante": "FC Asgabat",
+"visitante": "Yedigen",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "Iozqs0DE",
+"data": "2010-11-06",
+"hora": "19:00",
+"rodada": "Round 16",
+"mandante": "Nebitci",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "MajtNvMr",
+"data": "2010-11-06",
+"hora": "19:00",
+"rodada": "Round 15",
+"mandante": "Turan",
+"visitante": "Sagadam",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "UPglLIje",
+"data": "2010-11-06",
+"hora": "19:00",
+"rodada": "Round 16",
+"mandante": "Yedigen",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "jurcJdL7",
+"data": "2010-11-06",
+"hora": "19:00",
+"rodada": "Round 16",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Talyp Sporty",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "8GENZH5l",
+"data": "2010-11-30",
+"hora": "19:00",
+"rodada": "Round 16",
+"mandante": "Sagadam",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "CpTiuvrR",
+"data": "2010-11-30",
+"hora": "19:00",
+"rodada": "Round 16",
+"mandante": "Ahal",
+"visitante": "Merw",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "4r8WXez1",
+"data": "2010-12-04",
+"hora": "19:00",
+"rodada": "Round 17",
+"mandante": "Turan",
+"visitante": "Yedigen",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "C8BvWZ4D",
+"data": "2010-12-04",
+"hora": "19:00",
+"rodada": "Round 17",
+"mandante": "Bagtyyarlyk-Lebap",
+"visitante": "Ahal",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "YL47Z8B5",
+"data": "2010-12-05",
+"hora": "19:00",
+"rodada": "Round 17",
+"mandante": "Sagadam",
+"visitante": "Nebitci",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "jwDjwiCt",
+"data": "2010-12-05",
+"hora": "19:00",
+"rodada": "Round 17",
+"mandante": "FC Asgabat",
+"visitante": "Altyn Asyr",
+"gm": 2,
+"gv": 5
+},
+{
+"id": "xfBbyVtg",
+"data": "2010-12-05",
+"hora": "19:00",
+"rodada": "Round 17",
+"mandante": "Talyp Sporty",
+"visitante": "Merw",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "21dOVQAU",
+"data": "2010-12-12",
+"hora": "19:00",
+"rodada": "Round 18",
+"mandante": "FC Asgabat",
+"visitante": "Talyp Sporty",
+"gm": 6,
+"gv": 0
+},
+{
+"id": "6Z2FXntI",
+"data": "2010-12-12",
+"hora": "19:00",
+"rodada": "Round 18",
+"mandante": "Ahal",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 4
+},
+{
+"id": "6mrlnneB",
+"data": "2010-12-13",
+"hora": "19:00",
+"rodada": "Round 18",
+"mandante": "Yedigen",
+"visitante": "Bagtyyarlyk-Lebap",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "bNvtl8Qb",
+"data": "2010-12-13",
+"hora": "19:00",
+"rodada": "Round 18",
+"mandante": "Nebitci",
+"visitante": "Turan",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "x8jXkUen",
+"data": "2010-12-13",
+"hora": "19:00",
+"rodada": "Round 18",
+"mandante": "Merw",
+"visitante": "Sagadam",
+"gm": 5,
+"gv": 2
+}
+]

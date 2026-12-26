@@ -1353,44 +1353,44 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0011,2008,Liga,,3,2008-04-27,,Talyp Sporty,Lebap,7,0,,,,,,,RSSSF,turkm08,,
 2008-0012,2008,Liga,,3,2008-04-27,,HTTU,Ahal,9,1,,,,,,,RSSSF,turkm08,,
 2008-0013,2008,Liga,,3,2008-04-27,,Merw,Gara Altyn,3,1,,,,,,,RSSSF,turkm08,,
-2008-0014,2008,Liga,,4,2008-05-17,,HTTU,Nebitçi,1,0,,,,,,,RSSSF,turkm08,,
-2008-0015,2008,Liga,,4,2008-05-17,,Lebap,Şagadam,0,2,,,,,,,RSSSF,turkm08,,
-2008-0016,2008,Liga,,4,2008-05-17,,FK Aşgabat,Talyp Sporty,0,0,,,,,,,RSSSF,turkm08,,
-2008-0017,2008,Liga,,4,2008-05-17,,Gara Altyn,Turan Daşoguz,1,2,,,,,,,RSSSF,turkm08,,
-2008-0018,2008,Liga,,4,2008-05-17,,Altyn Asyr,Merw,1,0,,,,,,,RSSSF,turkm08,,
-2008-0019,2008,Liga,,5,2008-05-24,,Nebitçi,Ahal,1,0,,,,,,,RSSSF,turkm08,,
-2008-0020,2008,Liga,,5,2008-05-24,,Talyp Sporty,HTTU,0,0,,,,,,,RSSSF,turkm08,,
-2008-0021,2008,Liga,,5,2008-05-24,,Şagadam,FK Aşgabat,0,3,,,,,,,RSSSF,turkm08,,
-2008-0022,2008,Liga,,5,2008-05-24,,Merw,Lebap,5,3,,,,,,,RSSSF,turkm08,,
-2008-0023,2008,Liga,,5,2008-05-24,,Turan Daşoguz,Altyn Asyr,1,0,,,,,,,RSSSF,turkm08,,
+2008-0014,2008,Liga,,4,,,HTTU,Nebitçi,1,0,,,,,,,RSSSF,turkm08,,data entre 17 e 18/05 (a página dá só o intervalo)
+2008-0015,2008,Liga,,4,,,Lebap,Şagadam,0,2,,,,,,,RSSSF,turkm08,,data entre 17 e 18/05 (a página dá só o intervalo)
+2008-0016,2008,Liga,,4,,,FK Aşgabat,Talyp Sporty,0,0,,,,,,,RSSSF,turkm08,,data entre 17 e 18/05 (a página dá só o intervalo)
+2008-0017,2008,Liga,,4,,,Gara Altyn,Turan Daşoguz,1,2,,,,,,,RSSSF,turkm08,,data entre 17 e 18/05 (a página dá só o intervalo)
+2008-0018,2008,Liga,,4,,,Altyn Asyr,Merw,1,0,,,,,,,RSSSF,turkm08,,data entre 17 e 18/05 (a página dá só o intervalo)
+2008-0019,2008,Liga,,5,,,Nebitçi,Ahal,1,0,,,,,,,RSSSF,turkm08,,data entre 24 e 25/05 (a página dá só o intervalo)
+2008-0020,2008,Liga,,5,,,Talyp Sporty,HTTU,0,0,,,,,,,RSSSF,turkm08,,data entre 24 e 25/05 (a página dá só o intervalo)
+2008-0021,2008,Liga,,5,,,Şagadam,FK Aşgabat,0,3,,,,,,,RSSSF,turkm08,,data entre 24 e 25/05 (a página dá só o intervalo)
+2008-0022,2008,Liga,,5,,,Merw,Lebap,5,3,,,,,,,RSSSF,turkm08,,data entre 24 e 25/05 (a página dá só o intervalo)
+2008-0023,2008,Liga,,5,,,Turan Daşoguz,Altyn Asyr,1,0,,,,,,,RSSSF,turkm08,,data entre 24 e 25/05 (a página dá só o intervalo)
 2008-0024,2008,Liga,,3,2008-05-28,,Nebitçi,FK Aşgabat,0,0,,,,,,,RSSSF,turkm08,,
-2008-0025,2008,Liga,,11,2008-08-29,,Merw,Ahal,2,0,,,,,,,RSSSF,turkm08,,
-2008-0026,2008,Liga,,11,2008-08-29,,Turan Daşoguz,Şagadam,1,0,,,,,,,RSSSF,turkm08,,
-2008-0027,2008,Liga,,11,2008-08-29,,Gara Altyn,Nebitçi,2,1,,,,,,,RSSSF,turkm08,,
-2008-0028,2008,Liga,,11,2008-08-29,,Lebap,FK Aşgabat,0,3,,,,,,,RSSSF,turkm08,,
-2008-0029,2008,Liga,,11,2008-08-29,,Altyn Asyr,HTTU,0,2,,,,,,,RSSSF,turkm08,,
+2008-0025,2008,Liga,,11,,,Merw,Ahal,2,0,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
+2008-0026,2008,Liga,,11,,,Turan Daşoguz,Şagadam,1,0,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
+2008-0027,2008,Liga,,11,,,Gara Altyn,Nebitçi,2,1,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
+2008-0028,2008,Liga,,11,,,Lebap,FK Aşgabat,0,3,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
+2008-0029,2008,Liga,,11,,,Altyn Asyr,HTTU,0,2,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
 2008-0030,2008,Liga,,,2008-09-02,,HTTU,Turan Daşoguz,10,0,,,,,,,RSSSF,turkm08,,
-2008-0031,2008,Liga,,12,2008-09-05,,Lebap,HTTU,0,3,,,awd,,,,RSSSF,turkm08,,decidido fora de campo: placar dado (RSSSF: awarded 0-3)
-2008-0032,2008,Liga,,12,2008-09-05,,Nebitçi,Altyn Asyr,2,1,,,,,,,RSSSF,turkm08,,
-2008-0033,2008,Liga,,12,2008-09-05,,Ahal,FK Aşgabat,0,6,,,,,,,RSSSF,turkm08,,
-2008-0034,2008,Liga,,12,2008-09-05,,Gara Altyn,Talyp Sporty,0,0,,,,,,,RSSSF,turkm08,,
-2008-0035,2008,Liga,,12,2008-09-05,,Turan Daşoguz,Merw,0,5,,,,,,,RSSSF,turkm08,,
-2008-0036,2008,Liga,,13,2008-09-12,,Talyp Sporty,Altyn Asyr,1,0,,,,,,,RSSSF,turkm08,,
-2008-0037,2008,Liga,,13,2008-09-12,,Nebitçi,Lebap,3,0,,,awd,,,,RSSSF,turkm08,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
-2008-0038,2008,Liga,,13,2008-09-12,,Şagadam,Gara Altyn,3,1,,,,,,,RSSSF,turkm08,,
-2008-0039,2008,Liga,,13,2008-09-12,,Turan Daşoguz,Ahal,1,1,,,,,,,RSSSF,turkm08,,
-2008-0040,2008,Liga,,14,2008-09-19,,Şagadam,Altyn Asyr,1,0,,,,,,,RSSSF,turkm08,,
-2008-0041,2008,Liga,,14,2008-09-19,,Lebap,Talyp Sporty,0,3,,,awd,,,,RSSSF,turkm08,,decidido fora de campo: placar dado (RSSSF: awarded 0-3)
-2008-0042,2008,Liga,,14,2008-09-19,,Ahal,HTTU,1,4,,,,,,,RSSSF,turkm08,,
-2008-0043,2008,Liga,,14,2008-09-19,,Gara Altyn,Merw,0,1,,,,,,,RSSSF,turkm08,,
-2008-0044,2008,Liga,,15,2008-09-26,,Şagadam,Lebap,3,0,,,awd,,,,RSSSF,turkm08,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
-2008-0045,2008,Liga,,15,2008-09-26,,Nebitçi,HTTU,1,2,,,,,,,RSSSF,turkm08,,
-2008-0046,2008,Liga,,15,2008-09-26,,Turan Daşoguz,Gara Altyn,1,0,,,,,,,RSSSF,turkm08,,
-2008-0047,2008,Liga,,15,2008-09-26,,Merw,Altyn Asyr,2,0,,,,,,,RSSSF,turkm08,,
-2008-0048,2008,Liga,,15,2008-09-26,,Talyp Sporty,FK Aşgabat,0,1,,,,,,,RSSSF,turkm08,,
-2008-0049,2008,Liga,,16,2008-10-03,,Ahal,Nebitçi,0,2,,,,,,,RSSSF,turkm08,,
-2008-0050,2008,Liga,,16,2008-10-03,,Lebap,Merw,0,3,,,awd,,,,RSSSF,turkm08,,decidido fora de campo: placar dado (RSSSF: awarded 0-3)
-2008-0051,2008,Liga,,16,2008-10-03,,Altyn Asyr,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm08,,
+2008-0031,2008,Liga,,12,,,Lebap,HTTU,0,3,,,awd,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 0-3)
+2008-0032,2008,Liga,,12,,,Nebitçi,Altyn Asyr,2,1,,,,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo)
+2008-0033,2008,Liga,,12,,,Ahal,FK Aşgabat,0,6,,,,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo)
+2008-0034,2008,Liga,,12,,,Gara Altyn,Talyp Sporty,0,0,,,,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo)
+2008-0035,2008,Liga,,12,,,Turan Daşoguz,Merw,0,5,,,,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo)
+2008-0036,2008,Liga,,13,,,Talyp Sporty,Altyn Asyr,1,0,,,,,,,RSSSF,turkm08,,data entre 12 e 13/09 (a página dá só o intervalo)
+2008-0037,2008,Liga,,13,,,Nebitçi,Lebap,3,0,,,awd,,,,RSSSF,turkm08,,data entre 12 e 13/09 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 3-0)
+2008-0038,2008,Liga,,13,,,Şagadam,Gara Altyn,3,1,,,,,,,RSSSF,turkm08,,data entre 12 e 13/09 (a página dá só o intervalo)
+2008-0039,2008,Liga,,13,,,Turan Daşoguz,Ahal,1,1,,,,,,,RSSSF,turkm08,,data entre 12 e 13/09 (a página dá só o intervalo)
+2008-0040,2008,Liga,,14,,,Şagadam,Altyn Asyr,1,0,,,,,,,RSSSF,turkm08,,data entre 19 e 20/09 (a página dá só o intervalo)
+2008-0041,2008,Liga,,14,,,Lebap,Talyp Sporty,0,3,,,awd,,,,RSSSF,turkm08,,data entre 19 e 20/09 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 0-3)
+2008-0042,2008,Liga,,14,,,Ahal,HTTU,1,4,,,,,,,RSSSF,turkm08,,data entre 19 e 20/09 (a página dá só o intervalo)
+2008-0043,2008,Liga,,14,,,Gara Altyn,Merw,0,1,,,,,,,RSSSF,turkm08,,data entre 19 e 20/09 (a página dá só o intervalo)
+2008-0044,2008,Liga,,15,,,Şagadam,Lebap,3,0,,,awd,,,,RSSSF,turkm08,,data entre 26 e 27/09 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 3-0)
+2008-0045,2008,Liga,,15,,,Nebitçi,HTTU,1,2,,,,,,,RSSSF,turkm08,,data entre 26 e 27/09 (a página dá só o intervalo)
+2008-0046,2008,Liga,,15,,,Turan Daşoguz,Gara Altyn,1,0,,,,,,,RSSSF,turkm08,,data entre 26 e 27/09 (a página dá só o intervalo)
+2008-0047,2008,Liga,,15,,,Merw,Altyn Asyr,2,0,,,,,,,RSSSF,turkm08,,data entre 26 e 27/09 (a página dá só o intervalo)
+2008-0048,2008,Liga,,15,,,Talyp Sporty,FK Aşgabat,0,1,,,,,,,RSSSF,turkm08,,data entre 26 e 27/09 (a página dá só o intervalo)
+2008-0049,2008,Liga,,16,,,Ahal,Nebitçi,0,2,,,,,,,RSSSF,turkm08,,data entre 3 e 4/10 (a página dá só o intervalo)
+2008-0050,2008,Liga,,16,,,Lebap,Merw,0,3,,,awd,,,,RSSSF,turkm08,,data entre 3 e 4/10 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 0-3)
+2008-0051,2008,Liga,,16,,,Altyn Asyr,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm08,,data entre 3 e 4/10 (a página dá só o intervalo)
 2008-0052,2008,Liga,,17,2008-10-11,,Turan Daşoguz,Lebap,3,0,,,awd,,,,RSSSF,turkm08,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
 2008-0053,2008,Liga,,17,2008-10-11,,Şagadam,HTTU,1,1,,,,,,,RSSSF,turkm08,,
 2008-0054,2008,Liga,,17,2008-10-11,,Gara Altyn,Ahal,5,0,,,,,,,RSSSF,turkm08,,
@@ -1439,51 +1439,51 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0012,2009,Liga,,4,2009-05-16,,Altyn Asyr,Şagadam,3,2,,,,,,,RSSSF,turkm09,,
 2009-0013,2009,Liga,,4,2009-05-16,,Lebap,Talyp Sporty,0,1,,,,,,,RSSSF,turkm09,,
 2009-0014,2009,Liga,,4,2009-05-16,,HTTU,Nebitçi,3,0,,,,,,,RSSSF,turkm09,,
-2009-0015,2009,Liga,,5,2009-05-22,,Merw,HTTU,0,2,,,,,,,RSSSF,turkm09,,
-2009-0016,2009,Liga,,5,2009-05-22,,Şagadam,Lebap,1,0,,,,,,,RSSSF,turkm09,,
-2009-0017,2009,Liga,,5,2009-05-22,,Talyp Sporty,FK Aşgabat,0,1,,,,,,,RSSSF,turkm09,,
-2009-0018,2009,Liga,,5,2009-05-22,,Turan Daşoguz,Altyn Asyr,0,1,,,,,,,RSSSF,turkm09,,
-2009-0019,2009,Liga,,6,2009-05-29,,Lebap,Turan Daşoguz,1,1,,,,,,,RSSSF,turkm09,,
-2009-0020,2009,Liga,,6,2009-05-29,,HTTU,Talyp Sporty,2,0,,,,,,,RSSSF,turkm09,,
-2009-0021,2009,Liga,,6,2009-05-29,,FK Aşgabat,Şagadam,3,0,,,,,,,RSSSF,turkm09,,
-2009-0022,2009,Liga,,6,2009-05-29,,Nebitçi,Merw,0,1,,,,,,,RSSSF,turkm09,,
-2009-0023,2009,Liga,,7,2009-06-05,,Altyn Asyr,Lebap,0,1,,,,,,,RSSSF,turkm09,,
-2009-0024,2009,Liga,,7,2009-06-05,,Şagadam,HTTU,0,1,,,,,,,RSSSF,turkm09,,
-2009-0025,2009,Liga,,7,2009-06-05,,Talyp Sporty,Nebitçi,0,2,,,,,,,RSSSF,turkm09,,
-2009-0026,2009,Liga,,7,2009-06-05,,Turan Daşoguz,FK Aşgabat,1,4,,,,,,,RSSSF,turkm09,,
+2009-0015,2009,Liga,,5,,,Merw,HTTU,0,2,,,,,,,RSSSF,turkm09,,data entre 22 e 23/05 (a página dá só o intervalo)
+2009-0016,2009,Liga,,5,,,Şagadam,Lebap,1,0,,,,,,,RSSSF,turkm09,,data entre 22 e 23/05 (a página dá só o intervalo)
+2009-0017,2009,Liga,,5,,,Talyp Sporty,FK Aşgabat,0,1,,,,,,,RSSSF,turkm09,,data entre 22 e 23/05 (a página dá só o intervalo)
+2009-0018,2009,Liga,,5,,,Turan Daşoguz,Altyn Asyr,0,1,,,,,,,RSSSF,turkm09,,data entre 22 e 23/05 (a página dá só o intervalo)
+2009-0019,2009,Liga,,6,,,Lebap,Turan Daşoguz,1,1,,,,,,,RSSSF,turkm09,,data entre 29 e 30/05 (a página dá só o intervalo)
+2009-0020,2009,Liga,,6,,,HTTU,Talyp Sporty,2,0,,,,,,,RSSSF,turkm09,,data entre 29 e 30/05 (a página dá só o intervalo)
+2009-0021,2009,Liga,,6,,,FK Aşgabat,Şagadam,3,0,,,,,,,RSSSF,turkm09,,data entre 29 e 30/05 (a página dá só o intervalo)
+2009-0022,2009,Liga,,6,,,Nebitçi,Merw,0,1,,,,,,,RSSSF,turkm09,,data entre 29 e 30/05 (a página dá só o intervalo)
+2009-0023,2009,Liga,,7,,,Altyn Asyr,Lebap,0,1,,,,,,,RSSSF,turkm09,,data entre 5 e 6/06 (a página dá só o intervalo)
+2009-0024,2009,Liga,,7,,,Şagadam,HTTU,0,1,,,,,,,RSSSF,turkm09,,data entre 5 e 6/06 (a página dá só o intervalo)
+2009-0025,2009,Liga,,7,,,Talyp Sporty,Nebitçi,0,2,,,,,,,RSSSF,turkm09,,data entre 5 e 6/06 (a página dá só o intervalo)
+2009-0026,2009,Liga,,7,,,Turan Daşoguz,FK Aşgabat,1,4,,,,,,,RSSSF,turkm09,,data entre 5 e 6/06 (a página dá só o intervalo)
 2009-0027,2009,Liga,,3,2009-06-10,,Nebitçi,FK Aşgabat,2,1,,,,,,,RSSSF,turkm09,,
-2009-0028,2009,Liga,,8,2009-06-12,,HTTU,Turan Daşoguz,9,3,,,,,,,RSSSF,turkm09,,
-2009-0029,2009,Liga,,8,2009-06-12,,Merw,Talyp Sporty,1,1,,,,,,,RSSSF,turkm09,,
-2009-0030,2009,Liga,,8,2009-06-12,,Nebitçi,Şagadam,4,1,,,,,,,RSSSF,turkm09,,
-2009-0031,2009,Liga,,8,2009-06-12,,FK Aşgabat,Altyn Asyr,2,1,,,,,,,RSSSF,turkm09,,
-2009-0032,2009,Liga,,9,2009-06-19,,Altyn Asyr,HTTU,1,5,,,,,,,RSSSF,turkm09,,
-2009-0033,2009,Liga,,9,2009-06-19,,Lebap,FK Aşgabat,1,3,,,,,,,RSSSF,turkm09,,
-2009-0034,2009,Liga,,9,2009-06-19,,Şagadam,Merw,2,4,,,,,,,RSSSF,turkm09,,
-2009-0035,2009,Liga,,9,2009-06-19,,Turan Daşoguz,Nebitçi,0,2,,,,,,,RSSSF,turkm09,,
+2009-0028,2009,Liga,,8,,,HTTU,Turan Daşoguz,9,3,,,,,,,RSSSF,turkm09,,data entre 12 e 13/06 (a página dá só o intervalo)
+2009-0029,2009,Liga,,8,,,Merw,Talyp Sporty,1,1,,,,,,,RSSSF,turkm09,,data entre 12 e 13/06 (a página dá só o intervalo)
+2009-0030,2009,Liga,,8,,,Nebitçi,Şagadam,4,1,,,,,,,RSSSF,turkm09,,data entre 12 e 13/06 (a página dá só o intervalo)
+2009-0031,2009,Liga,,8,,,FK Aşgabat,Altyn Asyr,2,1,,,,,,,RSSSF,turkm09,,data entre 12 e 13/06 (a página dá só o intervalo)
+2009-0032,2009,Liga,,9,,,Altyn Asyr,HTTU,1,5,,,,,,,RSSSF,turkm09,,data entre 19 e 20/06 (a página dá só o intervalo)
+2009-0033,2009,Liga,,9,,,Lebap,FK Aşgabat,1,3,,,,,,,RSSSF,turkm09,,data entre 19 e 20/06 (a página dá só o intervalo)
+2009-0034,2009,Liga,,9,,,Şagadam,Merw,2,4,,,,,,,RSSSF,turkm09,,data entre 19 e 20/06 (a página dá só o intervalo)
+2009-0035,2009,Liga,,9,,,Turan Daşoguz,Nebitçi,0,2,,,,,,,RSSSF,turkm09,,data entre 19 e 20/06 (a página dá só o intervalo)
 2009-0036,2009,Liga,,4,2009-06-27,,FK Aşgabat,Merw,2,2,,,,,,,RSSSF,turkm09,,
-2009-0037,2009,Liga,,10,2009-09-04,,Lebap,HTTU,0,1,,,,,,,RSSSF,turkm09,,
-2009-0038,2009,Liga,,10,2009-09-04,,Altyn Asyr,Nebitçi,1,3,,,,,,,RSSSF,turkm09,,
-2009-0039,2009,Liga,,10,2009-09-04,,Turan Daşoguz,Merw,2,1,,,,,,,RSSSF,turkm09,,
-2009-0040,2009,Liga,,10,2009-09-04,,Şagadam,Talyp Sporty,1,1,,,,,,,RSSSF,turkm09,,
-2009-0041,2009,Liga,,11,2009-09-11,,Merw,Altyn Asyr,3,1,,,,,,,RSSSF,turkm09,,
-2009-0042,2009,Liga,,11,2009-09-11,,HTTU,FK Aşgabat,3,0,,,,,,,RSSSF,turkm09,,
-2009-0043,2009,Liga,,11,2009-09-11,,Talyp Sporty,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm09,,
-2009-0044,2009,Liga,,11,2009-09-11,,Nebitçi,Lebap,4,1,,,,,,,RSSSF,turkm09,,
+2009-0037,2009,Liga,,10,,,Lebap,HTTU,0,1,,,,,,,RSSSF,turkm09,,data entre 4 e 5/09 (a página dá só o intervalo)
+2009-0038,2009,Liga,,10,,,Altyn Asyr,Nebitçi,1,3,,,,,,,RSSSF,turkm09,,data entre 4 e 5/09 (a página dá só o intervalo)
+2009-0039,2009,Liga,,10,,,Turan Daşoguz,Merw,2,1,,,,,,,RSSSF,turkm09,,data entre 4 e 5/09 (a página dá só o intervalo)
+2009-0040,2009,Liga,,10,,,Şagadam,Talyp Sporty,1,1,,,,,,,RSSSF,turkm09,,data entre 4 e 5/09 (a página dá só o intervalo)
+2009-0041,2009,Liga,,11,,,Merw,Altyn Asyr,3,1,,,,,,,RSSSF,turkm09,,data entre 11 e 12/09 (a página dá só o intervalo)
+2009-0042,2009,Liga,,11,,,HTTU,FK Aşgabat,3,0,,,,,,,RSSSF,turkm09,,data entre 11 e 12/09 (a página dá só o intervalo)
+2009-0043,2009,Liga,,11,,,Talyp Sporty,Turan Daşoguz,2,1,,,,,,,RSSSF,turkm09,,data entre 11 e 12/09 (a página dá só o intervalo)
+2009-0044,2009,Liga,,11,,,Nebitçi,Lebap,4,1,,,,,,,RSSSF,turkm09,,data entre 11 e 12/09 (a página dá só o intervalo)
 2009-0045,2009,Liga,,12,2009-09-18,,Altyn Asyr,Talyp Sporty,0,0,,,,,,,RSSSF,turkm09,,
 2009-0046,2009,Liga,,12,2009-09-19,,FK Aşgabat,Nebitçi,1,8,,,,,,,RSSSF,turkm09,,
 2009-0047,2009,Liga,,12,2009-09-19,,Lebap,Merw,0,2,,,,,,,RSSSF,turkm09,,
 2009-0048,2009,Liga,,12,2009-09-19,,Turan Daşoguz,Şagadam,1,0,,,,,,,RSSSF,turkm09,,
-2009-0049,2009,Liga,,13,2009-09-25,,Nebitçi,HTTU,1,1,,,,,,,RSSSF,turkm09,,
-2009-0050,2009,Liga,,13,2009-09-25,,Şagadam,Altyn Asyr,1,0,,,,,,,RSSSF,turkm09,,
-2009-0051,2009,Liga,,13,2009-09-25,,Talyp Sporty,Lebap,1,1,,,,,,,RSSSF,turkm09,,
+2009-0049,2009,Liga,,13,,,Nebitçi,HTTU,1,1,,,,,,,RSSSF,turkm09,,data entre 25 e 26/09 (a página dá só o intervalo)
+2009-0050,2009,Liga,,13,,,Şagadam,Altyn Asyr,1,0,,,,,,,RSSSF,turkm09,,data entre 25 e 26/09 (a página dá só o intervalo)
+2009-0051,2009,Liga,,13,,,Talyp Sporty,Lebap,1,1,,,,,,,RSSSF,turkm09,,data entre 25 e 26/09 (a página dá só o intervalo)
 2009-0052,2009,Liga,,14,2009-10-02,,HTTU,Merw,1,1,,,,,,,RSSSF,turkm09,,
-2009-0053,2009,Liga,,14,2009-10-02,,Altyn Asyr,Turan Daşoguz,6,2,,,,,,,RSSSF,turkm09,,
-2009-0054,2009,Liga,,14,2009-10-02,,FK Aşgabat,Talyp Sporty,2,1,,,,,,,RSSSF,turkm09,,
-2009-0055,2009,Liga,,14,2009-10-02,,Lebap,Şagadam,0,2,,,,,,,RSSSF,turkm09,,
-2009-0056,2009,Liga,,15,2009-10-09,,Turan Daşoguz,Lebap,3,0,,,,,,,RSSSF,turkm09,,
-2009-0057,2009,Liga,,15,2009-10-09,,Talyp Sporty,HTTU,1,4,,,,,,,RSSSF,turkm09,,
-2009-0058,2009,Liga,,15,2009-10-09,,Şagadam,FK Aşgabat,0,1,,,,,,,RSSSF,turkm09,,
-2009-0059,2009,Liga,,15,2009-10-09,,Merw,Nebitçi,0,1,,,,,,,RSSSF,turkm09,,
+2009-0053,2009,Liga,,14,,,Altyn Asyr,Turan Daşoguz,6,2,,,,,,,RSSSF,turkm09,,data entre 2 e 3/10 (a página dá só o intervalo)
+2009-0054,2009,Liga,,14,,,FK Aşgabat,Talyp Sporty,2,1,,,,,,,RSSSF,turkm09,,data entre 2 e 3/10 (a página dá só o intervalo)
+2009-0055,2009,Liga,,14,,,Lebap,Şagadam,0,2,,,,,,,RSSSF,turkm09,,data entre 2 e 3/10 (a página dá só o intervalo)
+2009-0056,2009,Liga,,15,,,Turan Daşoguz,Lebap,3,0,,,,,,,RSSSF,turkm09,,data entre 9 e 10/10 (a página dá só o intervalo)
+2009-0057,2009,Liga,,15,,,Talyp Sporty,HTTU,1,4,,,,,,,RSSSF,turkm09,,data entre 9 e 10/10 (a página dá só o intervalo)
+2009-0058,2009,Liga,,15,,,Şagadam,FK Aşgabat,0,1,,,,,,,RSSSF,turkm09,,data entre 9 e 10/10 (a página dá só o intervalo)
+2009-0059,2009,Liga,,15,,,Merw,Nebitçi,0,1,,,,,,,RSSSF,turkm09,,data entre 9 e 10/10 (a página dá só o intervalo)
 2009-0060,2009,Liga,,16,2009-10-15,,HTTU,Şagadam,3,2,,,,,,,RSSSF,turkm09,,
 2009-0061,2009,Liga,,16,2009-10-16,,Nebitçi,Talyp Sporty,3,0,,,,,,,RSSSF,turkm09,,
 2009-0062,2009,Liga,,16,2009-10-16,,FK Aşgabat,Turan Daşoguz,1,0,,,,,,,RSSSF,turkm09,,
@@ -1571,17 +1571,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0072,2010,Liga,,16,2010-10-22,,HTTU,Şagadam,3,2,,,,,,,RSSSF,turkm2010,,
 2010-0073,2010,Liga,,16,2010-10-22,,Lebap,Turan Daşoguz,4,0,,,,,,,RSSSF,turkm2010,,
 2010-0074,2010,Liga,,13,2010-10-26,,FK Aşgabat,HTTU,3,0,,,,,,,RSSSF,turkm2010,,
-2010-0075,2010,Liga,,14,2010-11-06,,Nebitçi,FK Aşgabat,1,2,,,,,,,RSSSF,turkm2010,,
-2010-0076,2010,Liga,,14,2010-11-06,,Turan Daşoguz,Şagadam,0,1,,,,,,,RSSSF,turkm2010,,
-2010-0077,2010,Liga,,14,2010-11-06,,HTTU,Altyn Asyr,1,1,,,,,,,RSSSF,turkm2010,,
-2010-0078,2010,Liga,,14,2010-11-06,,Lebap,Talyp Sporty,3,0,,,awd,,,,RSSSF,turkm2010,,decidido fora de campo: placar dado (RSSSF: awarded 3-0; abandoned at 2-2 in 88')
+2010-0075,2010,Liga,,14,2010-11-06,,Nebitçi,FK Aşgabat,1,2,,,,,,,RSSSF,turkm2010,,data entre 6 e 7/11 (a página dá só o intervalo; dia do Soccerway)
+2010-0076,2010,Liga,,14,2010-11-06,,Turan Daşoguz,Şagadam,0,1,,,,,,,RSSSF,turkm2010,,data entre 6 e 7/11 (a página dá só o intervalo; dia do Soccerway)
+2010-0077,2010,Liga,,14,2010-11-06,,HTTU,Altyn Asyr,1,1,,,,,,,RSSSF,turkm2010,,data entre 6 e 7/11 (a página dá só o intervalo; dia do Soccerway)
+2010-0078,2010,Liga,,14,2010-11-06,,Lebap,Talyp Sporty,3,0,,,awd,,,,RSSSF,turkm2010,,data entre 6 e 7/11 (a página dá só o intervalo; dia do Soccerway); decidido fora de campo: placar dado (RSSSF: awarded 3-0; abandoned at 2-2 in 88')
 2010-0079,2010,Liga,,14,2010-11-30,,Ahal,Merw,0,1,,,,,,,RSSSF,turkm2010,,
 2010-0080,2010,Liga,,15,2010-11-30,,Şagadam,Lebap,0,0,,,,,,,RSSSF,turkm2010,,
-2010-0081,2010,Liga,,17,2010-12-04,,Turan Daşoguz,HTTU,0,3,,,,,,,RSSSF,turkm2010,,
-2010-0082,2010,Liga,,17,2010-12-04,,Lebap,Ahal,3,0,,,,,,,RSSSF,turkm2010,,
-2010-0083,2010,Liga,,17,2010-12-04,,Altyn Asyr,FK Aşgabat,5,2,,,,,,,RSSSF,turkm2010,,
-2010-0084,2010,Liga,,17,2010-12-04,,Şagadam,Nebitçi,0,0,,,,,,,RSSSF,turkm2010,,
-2010-0085,2010,Liga,,17,2010-12-04,,Talyp Sporty,Merw,0,3,,,,,,,RSSSF,turkm2010,,
+2010-0081,2010,Liga,,17,2010-12-04,,Turan Daşoguz,HTTU,0,3,,,,,,,RSSSF,turkm2010,,data entre 4 e 5/12 (a página dá só o intervalo; dia do Soccerway)
+2010-0082,2010,Liga,,17,2010-12-04,,Lebap,Ahal,3,0,,,,,,,RSSSF,turkm2010,,data entre 4 e 5/12 (a página dá só o intervalo; dia do Soccerway)
+2010-0083,2010,Liga,,17,,,Altyn Asyr,FK Aşgabat,5,2,,,,,,,RSSSF,turkm2010,,"data entre 4 e 5/12 (a página dá só o intervalo) (o Soccerway dá FK Aşgabat 2-5 Altyn Asyr em 05/12, com o mando trocado: fica sem o dia)"
+2010-0084,2010,Liga,,17,2010-12-05,,Şagadam,Nebitçi,0,0,,,,,,,RSSSF,turkm2010,,data entre 4 e 5/12 (a página dá só o intervalo; dia do Soccerway)
+2010-0085,2010,Liga,,17,2010-12-05,,Talyp Sporty,Merw,0,3,,,,,,,RSSSF,turkm2010,,data entre 4 e 5/12 (a página dá só o intervalo; dia do Soccerway)
 2010-0086,2010,Liga,,18,2010-12-11,,Ahal,Altyn Asyr,0,4,,,,,,,RSSSF,turkm2010,,
 2010-0087,2010,Liga,,18,2010-12-11,,FK Aşgabat,Talyp Sporty,6,0,,,,,,,RSSSF,turkm2010,,
 2010-0088,2010,Liga,,18,2010-12-11,,Nebitçi,Turan Daşoguz,4,1,,,,,,,RSSSF,turkm2010,,
