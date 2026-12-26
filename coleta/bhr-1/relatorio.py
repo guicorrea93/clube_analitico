@@ -26,9 +26,9 @@ classificação de fevereiro a maio de 2002 é a 2001/02). Campeão: a lista da 
 
 O que há em cada período: só o campeão em 36 edições (1956/57 a 1982/83, 1985/86 a 1987/88, 1989/90 a 1993/94 e
 1996/97); só a tabela em 1983/84 (só os jogos e os pontos), 1984/85, 1988/89 (só a tabela do meio do turno e o
-campeão), 1994/95 (com 6 resultados soltos), 1995/96 (só o quadrangular final), 1997/98 e 2010/11; tabela e jogos de
-1998/99 a 2025/26 (menos 2010/11), com 1999/00 em fases (dois grupos, segunda fase em dois grupos, semifinais, 3º lugar,
-final e grupo do rebaixamento), 2000/01 só com o 1º turno e 2011/12 com 86 dos 90 jogos.
+campeão), 1994/95 (com 6 resultados soltos), 1995/96 (só o quadrangular final) e 1997/98; tabela e jogos de 1998/99 a
+2025/26, com 1999/00 em fases (dois grupos, segunda fase em dois grupos, semifinais, 3º lugar, final e grupo do
+rebaixamento) e 2000/01 só com o 1º turno.
 
 **Fora do pacote:** a Amir Cup / King's Cup, a FA Cup, a Crown Prince Cup, a Super Cup, a Federation Cup, a Elite Cup,
 a 2ª divisão, a repescagem ("Promotion/Relegation Playoff", "Playoff Against Ninth Place") e a liga de empresas; o
@@ -39,7 +39,11 @@ com a tabela e as rodadas com as datas; autores só em 2003/04 e 2005/06); ogol 
 jogos em 2009/10, 2012/13, 2013/14 e de 2015/16 em diante, `data/coleta/bhr-1/ogol/` e `data/cache/ogol-bhr-1/`);
 Wikipédia em inglês (artigos das temporadas: tabela de 1983/84 em diante e a matriz de resultados em 2009/10, 2011/12,
 2019/20 e de 2022/23 em diante; os artigos dos clubes, em `data/coleta/bhr-1/wikipedia/clubes/`) e em árabe (os artigos
-do Al-Najma, do Al-Shabab e do Al-Ittihad, em `wikipedia/clubes_ar/`).
+do Al-Najma, do Al-Shabab e do Al-Ittihad, em `wikipedia/clubes_ar/`). Pendências de fonte de 26/12/2026: Soccerway
+(`coleta/bhr-1/soccerway.py`, cache `data/cache/sw-bhr-1/`): os 55 jogos de 2010/11 (fecham a tabela da RSSSF nos 8
+clubes), a data de 85 jogos de 2011/12 e 2 jogos que a matriz não tem, e a data do jogo de 2025/26 que o ogol copiou;
+kooora (notícia de 11/02/2012, `data/cache/kooora-bhr-1/`): os outros 2 jogos de 2011/12, que passa a ter os 90 e fecha
+a tabela da RSSSF nos 10 clubes.
 
 **Clubes:** {n_cl}, todos do Bahrein. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club" (menos Bahrain Club e
 Manama Club), com a cidade quando o nome já é de um clube de outro país (Al-Ahli de Manama, Al-Najma de Manama,
@@ -56,13 +60,15 @@ Jidhafs (no Al-Shabab de 2001), Al-Ittifaq de Maqaba e Al-Tadamun de Buri (fusõ
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
 jogos anulados (2010/11: o Al-Shabab e o Malkiya, que desistiram) ficam de fora. Jogos: a RSSSF; o ogol em 2025/26 (a
 RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF fecha com ele; a
-matriz da Wikipédia em 2011/12 (sem a data). O mando: o da lista da RSSSF (quase todos os jogos no Estádio Nacional; a
+matriz da Wikipédia em 2011/12 (com o Soccerway e o kooora); o Soccerway em 2010/11. O mando: o da lista da RSSSF (quase todos os jogos no Estádio Nacional; a
 lista às vezes põe o mesmo clube na frente nos dois jogos do par); onde a matriz da Wikipédia tem os dois jogos do par,
 o mando sai dela. Correções com prova em `coleta/bhr-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o
 campeão em cima; em 1999/00, o mata-mata e depois cada fase. Pontos por vitória tirados da tabela (2 até 1994/95, 3 de
 1995/96 em diante). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols
 têm autor (nenhuma temporada). Hora (só em 2025/26): a do Bahrein (o ogol dá a de Brasília; conferida com o Soccerway,
-96 de 96 iguais em UTC).
+96 de 96 iguais em UTC). Data (D-228, 25/12/2026): o jogo de um cabeçalho com vários dias ("Round 2 [Dec 2-4]") fica
+sem data, com "data entre 2 e 4/12 (a página dá só o intervalo)" na observação: {n_d228} jogos, todos de 1998/99 (os
+outros cabeçalhos de vários dias das páginas são de copas).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
@@ -85,7 +91,8 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    n_d228 = sum(1 for p in part if "(a página dá só o intervalo)" in p["observacao"])
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_d228=n_d228,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

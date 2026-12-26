@@ -350,7 +350,7 @@
 "temporada": "1998/99",
 "difs": [],
 "obs": [
-"a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada (\"Round 2 [Dec 2-4]\"), que fica na observação do jogo"
+"a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada (\"Round 2 [Dec 2-4]\"): pela D-228, o jogo fica sem a data, com \"data entre ...\" na observação"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -485,27 +485,33 @@
 "tabela RSSSF x Wikipédia, Al-Hala: 13 0-7-6 13-28 x 14 1-7-6 14-28"
 ],
 "obs": [
-"o Al-Shabab e o Malkiya desistiram e os jogos deles foram anulados (RSSSF: \"withdrew, results annulled\"): ficam fora da tabela; sem os jogos (nenhuma fonte tem)"
+"o Al-Shabab e o Malkiya desistiram e os jogos deles foram anulados (RSSSF: \"withdrew, results annulled\"): ficam fora da tabela e dos jogos; os jogos são os do Soccerway (a RSSSF só tem a tabela), com a data e a rodada dele",
+"o Soccerway (e a tabela da Wikipédia, copiada dele) tem Al-Hala 1-0 Al-Najma de Manama em 24/05/2011 (14ª rodada), que a tabela da RSSSF não conta (13 jogos para os dois; sem ele os 8 clubes fecham, com ele o Al-Hala e o Al-Najma não fecham): fica de fora",
+"jogos do Soccerway (55; a RSSSF só tem a tabela); 11 jogo(s) do Al-Shabab e do Malkiya (anulados) ficam de fora"
 ],
 "conf": {},
-"fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 8 clubes (sem jogos: só a tabela final)"
+"fonte_jogos": "Soccerway",
+"formato": "pontos corridos, 8 clubes"
 },
 {
 "temporada": "2011/12",
 "difs": [
+"o Soccerway tem Al-Najma de Manama 0-0 Bahrain Club em 2012-02-13 (o 2º jogo do par, com o mando trocado); a matriz dá Bahrain Club 2-0 Al-Najma de Manama, que fecha a tabela da RSSSF: fica o da matriz, sem a data",
 "tabela RSSSF x Wikipédia, Busaiteen: 18 10-4-4 34-28 x 18 10-4-4 34-25",
 "tabela RSSSF x Wikipédia, Bahrain Club: 18 6-3-9 25-29 x 18 5-4-9 23-29",
 "tabela RSSSF x Wikipédia, Al-Najma de Manama: 18 6-2-10 24-26 x 18 6-3-9 24-24",
 "tabela RSSSF x Wikipédia, Al-Ahli de Manama: 18 5-3-10 15-28 x 18 5-3-10 16-28"
 ],
 "obs": [
-"a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos (faltam Al-Hidd x Manama Club, Al-Hidd x Al-Ahli de Manama, Al-Hala x Al-Ahli de Manama e Al-Hala x East Riffa). Pela tabela da RSSSF os quatro seriam 1-0, 0-0, 3-1 e 0-1, mas o Al-Hala não fecha (faltariam 1 gol pró e 1 contra) e o Busaiteen tem nos 86 jogos 1 gol pró e 1 contra a mais que na tabela: há ao menos um placar da matriz diferente do da RSSSF, e os quatro jogos ficam de fora (a tabela da Wikipédia também difere da da RSSSF em 3 clubes)",
-"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+"a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos. Os 4 que faltam: Al-Hidd 0-0 Al-Ahli de Manama e Al-Hala 1-2 East Riffa (Soccerway, 17/03/2012), Al-Hala 3-1 Al-Ahli de Manama e Al-Hidd 1-0 Manama Club (kooora, 11/02/2012, abertura da 10ª rodada). East Riffa x Busaiteen fica 0-0 (Soccerway; a matriz dá 1-1). Com os 90 jogos, a tabela da RSSSF fecha nos 10 clubes. A data vem do Soccerway (o mesmo par e placar)",
+"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos)",
+"East Riffa x Busaiteen: placar do Soccerway (0-0, 13/02/2012, com o Busaiteen na frente; a matriz da Wikipédia dá East Riffa 1-1 Busaiteen): com o 0-0 a tabela da RSSSF fecha no East Riffa e no Busaiteen (com o 1-1, os dois têm 1 gol pró e 1 contra a mais); o mando é o da matriz, que tem os dois jogos do par (o outro, Busaiteen 2-2 East Riffa, 02/12/2011, também no Soccerway)",
+"4 jogo(s) que a matriz da Wikipédia não tem: Al-Hidd 0-0 Al-Ahli de Manama (Soccerway); Al-Hala 1-2 East Riffa (Soccerway); Al-Hala 3-1 Al-Ahli de Manama (kooora); Al-Hidd 1-0 Manama Club (kooora)",
+"85 data(s) do Soccerway nos jogos da matriz (o mesmo par e placar)"
 ],
 "conf": {},
 "fonte_jogos": "Wikipédia",
-"formato": "pontos corridos, 10 clubes (jogos incompletos)"
+"formato": "pontos corridos, 10 clubes"
 },
 {
 "temporada": "2012/13",
@@ -747,7 +753,8 @@
 "temporada": "2025/26",
 "difs": [],
 "obs": [
-"Al-Khaldiya x Al-Najma de Manama (2025-10-05): corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data não é conhecida"
+"Al-Khaldiya x Al-Najma de Manama (2025-10-05): corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data do ogol não serve",
+"Al-Khaldiya x Al-Najma de Manama: data e hora do Soccerway (2026-01-09, 16:25)"
 ],
 "conf": {
 "Wikipédia": [

@@ -44,6 +44,9 @@ pelas tabelas dos artigos das temporadas:
   2020) ≠ os outros; Al-Nasr (Bahrein), o campeão de 1958/59, fica como o clube de hoje que a RSSSF e a Wikipédia ligam
   ("Al-Nasr Cultural and Sports Club"), separado do Al-Najma (o artigo em árabe diz que um Al-Nasr de 1958 se fundiu ao
   Al-Wehda daquele tempo no Al-Fajr, mas não liga o título a ele).
+- pendências de fonte de 26/12/2026 (cidade e identidade do Al-Nasr e do Al-Khaleej): a busca da Wikipédia em árabe
+  (API de busca: "نادي النصر البحرين", "نادي الخليج البحرين") não acha artigo dos dois; a busca na web (kooora, notícias
+  em árabe e inglês) não achou a cidade nem o destino dos dois. Nada muda. As grafias do Soccerway ("Malkia", "Al Shabbab") entraram nas regras.
 """
 from __future__ import annotations
 
@@ -90,10 +93,10 @@ REGRAS: list[tuple[str, str]] = [
     (r"^hall?a( muharraq)?$", "Al-Hala"),
     (r"^(hadd|hidd|sahel)$", "Al-Hidd"),
     (r"^b[eu]s[ae]i?t[ie]e?n$", "Busaiteen"),
-    (r"^mall?[ie]?k[ie]?y[ae]h?$", "Malkiya"),
+    (r"^mall?[ie]?k[ie]?(y[ae]h?|a)$", "Malkiya"),   # "Malkia" (Soccerway)
     (r"^khal?i?d[iy]+a?h?$", "Al-Khaldiya"),
     (r"^(najma|hilal|wehda|wahda|arabi)$", "Al-Najma de Manama"),
-    (r"^shabab( manama)?$", "Al-Shabab de Manama"),
+    (r"^shabb?ab( manama)?$", "Al-Shabab de Manama"),   # "Al Shabbab" (Soccerway)
     (r"^(ittihad|ettihad)( bahrain)?$", "Al-Ittihad de Manama"),
     (r"^(ittifaq|ettifaq)( maqaba)?$", "Al-Ittifaq de Maqaba"),
     (r"^(tadamun|tadamon)( buri| boori)?$", "Al-Tadamun de Buri"),

@@ -12,7 +12,9 @@ de empresas), que vão para `fora`. As páginas de 2009/10 em diante começam po
 - tabela só com os jogos e os pontos (1983/84) ou só a do meio do turno (1988/89);
 - rodadas com os jogos ("Round 1", "[Sep 17]", "Hadd        3-0 Shabab"; a data do jogo fora da data da rodada no fim da
   linha, "[Jan 11]"). Em 1998/99 a rodada só tem o intervalo dos dias ("Round 2 [Dec 2-4]", "[Nov 26,27]"): o jogo fica
-  sem a data e com o intervalo em "intervalo".
+  sem a data e com o intervalo em "intervalo" (D-228; a nota sai de entre(): "data entre 2 e 4/12 (a página dá só o
+  intervalo)"). Conferido pela página em 26/12/2026: os outros cabeçalhos de vários dias são de copas (1997/98, a
+  Federation Cup de 2013/14).
 O ano da data sem ano sai da janela da temporada (agosto a dezembro no primeiro ano; a 2001/02, de fevereiro a maio de
 2002, fica toda no ano final).
 
@@ -115,6 +117,23 @@ def _data(s: str, tp: str) -> str | None:
         return None
     mes, dia, ano_escrito = md
     return datetime.date(ano_escrito or ano_da_data(mes, tp), mes, dia).isoformat()
+
+
+_MESES = {m: i for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"), 1)}
+
+
+def entre(intervalo: str, tp: str) -> str:
+    """Nota da D-228 (25/12/2026: o jogo de um cabeçalho com vários dias fica sem data): "Nov 26,27" -> "data entre 26 e
+    27/11 (a página dá só o intervalo)"; "Dec 31-Jan 4" -> "data entre 31/12 e 04/01 (...)"."""
+    m = re.match(r"([A-Za-z]{3})[A-Za-z]*\.?\s+(\d{1,2})", intervalo)
+    ult = list(re.finditer(r"(?:([A-Za-z]{3})[A-Za-z]*\.?\s+)?(\d{1,2})", intervalo[m.end():]))[-1]
+    mes1, dia1 = _MESES[m.group(1).lower()], int(m.group(2))
+    mes2, dia2 = (_MESES[ult.group(1).lower()] if ult.group(1) else mes1), int(ult.group(2))
+    d1 = datetime.date(ano_da_data(mes1, tp), mes1, dia1)
+    d2 = datetime.date(ano_da_data(mes2, tp), mes2, dia2)
+    assert d2 > d1, (tp, intervalo)
+    dias = f"{dia1} e {dia2}/{mes2:02d}" if mes1 == mes2 else f"{dia1:02d}/{mes1:02d} e {dia2:02d}/{mes2:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
 
 
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
@@ -306,7 +325,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         if d:
             data = d
             # 1998/99: a rodada só com o intervalo dos dias ("[Nov 26,27]", "[Dec 2-4]", "[Dec 31-Jan 4]"): sem a data
-            faixa = re.search(r"\[([A-Za-z]{3,9}\.?\s+\d{1,2}\s*(?:,\s*\d{1,2}|-\s*(?:[A-Za-z]{3,9}\.?\s+)?\d{1,2})+)\]", s)
+            faixa = re.search(r"\[([A-Za-z]{3,9}\.?\s+\d{1,2}\s*(?:[,-]\s*(?:[A-Za-z]{3,9}\.?\s+)?\d{1,2})+)\]", s)
             intervalo = faixa.group(1) if faixa else ""
             if faixa:
                 data = None

@@ -9,9 +9,9 @@ classificação de fevereiro a maio de 2002 é a 2001/02). Campeão: a lista da 
 
 O que há em cada período: só o campeão em 36 edições (1956/57 a 1982/83, 1985/86 a 1987/88, 1989/90 a 1993/94 e
 1996/97); só a tabela em 1983/84 (só os jogos e os pontos), 1984/85, 1988/89 (só a tabela do meio do turno e o
-campeão), 1994/95 (com 6 resultados soltos), 1995/96 (só o quadrangular final), 1997/98 e 2010/11; tabela e jogos de
-1998/99 a 2025/26 (menos 2010/11), com 1999/00 em fases (dois grupos, segunda fase em dois grupos, semifinais, 3º lugar,
-final e grupo do rebaixamento), 2000/01 só com o 1º turno e 2011/12 com 86 dos 90 jogos.
+campeão), 1994/95 (com 6 resultados soltos), 1995/96 (só o quadrangular final) e 1997/98; tabela e jogos de 1998/99 a
+2025/26, com 1999/00 em fases (dois grupos, segunda fase em dois grupos, semifinais, 3º lugar, final e grupo do
+rebaixamento) e 2000/01 só com o 1º turno.
 
 **Fora do pacote:** a Amir Cup / King's Cup, a FA Cup, a Crown Prince Cup, a Super Cup, a Federation Cup, a Elite Cup,
 a 2ª divisão, a repescagem ("Promotion/Relegation Playoff", "Playoff Against Ninth Place") e a liga de empresas; o
@@ -22,7 +22,11 @@ com a tabela e as rodadas com as datas; autores só em 2003/04 e 2005/06); ogol 
 jogos em 2009/10, 2012/13, 2013/14 e de 2015/16 em diante, `data/coleta/bhr-1/ogol/` e `data/cache/ogol-bhr-1/`);
 Wikipédia em inglês (artigos das temporadas: tabela de 1983/84 em diante e a matriz de resultados em 2009/10, 2011/12,
 2019/20 e de 2022/23 em diante; os artigos dos clubes, em `data/coleta/bhr-1/wikipedia/clubes/`) e em árabe (os artigos
-do Al-Najma, do Al-Shabab e do Al-Ittihad, em `wikipedia/clubes_ar/`).
+do Al-Najma, do Al-Shabab e do Al-Ittihad, em `wikipedia/clubes_ar/`). Pendências de fonte de 26/12/2026: Soccerway
+(`coleta/bhr-1/soccerway.py`, cache `data/cache/sw-bhr-1/`): os 55 jogos de 2010/11 (fecham a tabela da RSSSF nos 8
+clubes), a data de 85 jogos de 2011/12 e 2 jogos que a matriz não tem, e a data do jogo de 2025/26 que o ogol copiou;
+kooora (notícia de 11/02/2012, `data/cache/kooora-bhr-1/`): os outros 2 jogos de 2011/12, que passa a ter os 90 e fecha
+a tabela da RSSSF nos 10 clubes.
 
 **Clubes:** 25, todos do Bahrein. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club" (menos Bahrain Club e
 Manama Club), com a cidade quando o nome já é de um clube de outro país (Al-Ahli de Manama, Al-Najma de Manama,
@@ -39,20 +43,22 @@ Jidhafs (no Al-Shabab de 2001), Al-Ittifaq de Maqaba e Al-Tadamun de Buri (fusõ
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
 jogos anulados (2010/11: o Al-Shabab e o Malkiya, que desistiram) ficam de fora. Jogos: a RSSSF; o ogol em 2025/26 (a
 RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF fecha com ele; a
-matriz da Wikipédia em 2011/12 (sem a data). O mando: o da lista da RSSSF (quase todos os jogos no Estádio Nacional; a
+matriz da Wikipédia em 2011/12 (com o Soccerway e o kooora); o Soccerway em 2010/11. O mando: o da lista da RSSSF (quase todos os jogos no Estádio Nacional; a
 lista às vezes põe o mesmo clube na frente nos dois jogos do par); onde a matriz da Wikipédia tem os dois jogos do par,
 o mando sai dela. Correções com prova em `coleta/bhr-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o
 campeão em cima; em 1999/00, o mata-mata e depois cada fase. Pontos por vitória tirados da tabela (2 até 1994/95, 3 de
 1995/96 em diante). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols
 têm autor (nenhuma temporada). Hora (só em 2025/26): a do Bahrein (o ogol dá a de Brasília; conferida com o Soccerway,
-96 de 96 iguais em UTC).
+96 de 96 iguais em UTC). Data (D-228, 25/12/2026): o jogo de um cabeçalho com vários dias ("Round 2 [Dec 2-4]") fica
+sem data, com "data entre 2 e 4/12 (a página dá só o intervalo)" na observação: 82 jogos, todos de 1998/99 (os
+outros cabeçalhos de vários dias das páginas são de copas).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
-**Edições sem jogos:** 42 (1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1996/97, 1997/98, 2010/11).
+**Edições sem jogos:** 41 (1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1996/97, 1997/98).
 
-**Resumo:** 2816 jogos, 306 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 2875 jogos, 306 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -110,8 +116,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2007/08 | 12 | 132 | 398 | 0 | RSSSF | Al-Muharraq | Busaiteen |
 | 2008/09 | 19 | 171 | 534 | 0 | RSSSF | Al-Muharraq | Al-Riffa |
 | 2009/10 | 10 | 90 | 263 | 0 | RSSSF | Al-Ahli de Manama | Al-Muharraq |
-| 2010/11 | 8 | 0 | 0 | 0 | nenhuma | Al-Muharraq | Al-Riffa |
-| 2011/12 | 10 | 86 | 258 | 0 | Wikipédia | Al-Riffa | Al-Muharraq |
+| 2010/11 | 8 | 55 | 179 | 0 | Soccerway | Al-Muharraq | Al-Riffa |
+| 2011/12 | 10 | 90 | 264 | 0 | Wikipédia | Al-Riffa | Al-Muharraq |
 | 2012/13 | 10 | 90 | 299 | 0 | RSSSF | Busaiteen | Al-Muharraq |
 | 2013/14 | 10 | 90 | 228 | 0 | RSSSF | Al-Riffa | Manama Club |
 | 2014/15 | 10 | 90 | 247 | 0 | RSSSF | Al-Muharraq | Al-Hidd |
@@ -349,7 +355,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada ("Round 2 [Dec 2-4]"), que fica na observação do jogo.
+- a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada ("Round 2 [Dec 2-4]"): pela D-228, o jogo fica sem a data, com "data entre ..." na observação.
 
 ### 1999/00
 
@@ -423,18 +429,23 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 ### 2010/11
 
-- Formato: pontos corridos, 8 clubes (sem jogos: só a tabela final).
-- Jogos: nenhuma.
-- o Al-Shabab e o Malkiya desistiram e os jogos deles foram anulados (RSSSF: "withdrew, results annulled"): ficam fora da tabela; sem os jogos (nenhuma fonte tem).
+- Formato: pontos corridos, 8 clubes.
+- Jogos: Soccerway.
+- o Al-Shabab e o Malkiya desistiram e os jogos deles foram anulados (RSSSF: "withdrew, results annulled"): ficam fora da tabela e dos jogos; os jogos são os do Soccerway (a RSSSF só tem a tabela), com a data e a rodada dele.
+- o Soccerway (e a tabela da Wikipédia, copiada dele) tem Al-Hala 1-0 Al-Najma de Manama em 24/05/2011 (14ª rodada), que a tabela da RSSSF não conta (13 jogos para os dois; sem ele os 8 clubes fecham, com ele o Al-Hala e o Al-Najma não fecham): fica de fora.
+- jogos do Soccerway (55; a RSSSF só tem a tabela); 11 jogo(s) do Al-Shabab e do Malkiya (anulados) ficam de fora.
 - Diferenças: tabela RSSSF x Wikipédia, Al-Najma de Manama: 13 1-5-7 15-24 x 14 1-5-8 15-25; tabela RSSSF x Wikipédia, Al-Hala: 13 0-7-6 13-28 x 14 1-7-6 14-28.
 
 ### 2011/12
 
-- Formato: pontos corridos, 10 clubes (jogos incompletos).
+- Formato: pontos corridos, 10 clubes.
 - Jogos: Wikipédia.
-- a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos (faltam Al-Hidd x Manama Club, Al-Hidd x Al-Ahli de Manama, Al-Hala x Al-Ahli de Manama e Al-Hala x East Riffa). Pela tabela da RSSSF os quatro seriam 1-0, 0-0, 3-1 e 0-1, mas o Al-Hala não fecha (faltariam 1 gol pró e 1 contra) e o Busaiteen tem nos 86 jogos 1 gol pró e 1 contra a mais que na tabela: há ao menos um placar da matriz diferente do da RSSSF, e os quatro jogos ficam de fora (a tabela da Wikipédia também difere da da RSSSF em 3 clubes).
-- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
-- Diferenças: tabela RSSSF x Wikipédia, Busaiteen: 18 10-4-4 34-28 x 18 10-4-4 34-25; tabela RSSSF x Wikipédia, Bahrain Club: 18 6-3-9 25-29 x 18 5-4-9 23-29; tabela RSSSF x Wikipédia, Al-Najma de Manama: 18 6-2-10 24-26 x 18 6-3-9 24-24; tabela RSSSF x Wikipédia, Al-Ahli de Manama: 18 5-3-10 15-28 x 18 5-3-10 16-28.
+- a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos. Os 4 que faltam: Al-Hidd 0-0 Al-Ahli de Manama e Al-Hala 1-2 East Riffa (Soccerway, 17/03/2012), Al-Hala 3-1 Al-Ahli de Manama e Al-Hidd 1-0 Manama Club (kooora, 11/02/2012, abertura da 10ª rodada). East Riffa x Busaiteen fica 0-0 (Soccerway; a matriz dá 1-1). Com os 90 jogos, a tabela da RSSSF fecha nos 10 clubes. A data vem do Soccerway (o mesmo par e placar).
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos).
+- East Riffa x Busaiteen: placar do Soccerway (0-0, 13/02/2012, com o Busaiteen na frente; a matriz da Wikipédia dá East Riffa 1-1 Busaiteen): com o 0-0 a tabela da RSSSF fecha no East Riffa e no Busaiteen (com o 1-1, os dois têm 1 gol pró e 1 contra a mais); o mando é o da matriz, que tem os dois jogos do par (o outro, Busaiteen 2-2 East Riffa, 02/12/2011, também no Soccerway).
+- 4 jogo(s) que a matriz da Wikipédia não tem: Al-Hidd 0-0 Al-Ahli de Manama (Soccerway); Al-Hala 1-2 East Riffa (Soccerway); Al-Hala 3-1 Al-Ahli de Manama (kooora); Al-Hidd 1-0 Manama Club (kooora).
+- 85 data(s) do Soccerway nos jogos da matriz (o mesmo par e placar).
+- Diferenças: o Soccerway tem Al-Najma de Manama 0-0 Bahrain Club em 2012-02-13 (o 2º jogo do par, com o mando trocado); a matriz dá Bahrain Club 2-0 Al-Najma de Manama, que fecha a tabela da RSSSF: fica o da matriz, sem a data; tabela RSSSF x Wikipédia, Busaiteen: 18 10-4-4 34-28 x 18 10-4-4 34-25; tabela RSSSF x Wikipédia, Bahrain Club: 18 6-3-9 25-29 x 18 5-4-9 23-29; tabela RSSSF x Wikipédia, Al-Najma de Manama: 18 6-2-10 24-26 x 18 6-3-9 24-24; tabela RSSSF x Wikipédia, Al-Ahli de Manama: 18 5-3-10 15-28 x 18 5-3-10 16-28.
 
 ### 2012/13
 
@@ -546,5 +557,6 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
-- Al-Khaldiya x Al-Najma de Manama (2025-10-05): corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data não é conhecida.
+- Al-Khaldiya x Al-Najma de Manama (2025-10-05): corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data do ogol não serve.
+- Al-Khaldiya x Al-Najma de Manama: data e hora do Soccerway (2026-01-09, 16:25).
 - Wikipédia: 132 placares iguais, 0 diferentes.

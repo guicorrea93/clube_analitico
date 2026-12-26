@@ -5,88 +5,88 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199495-0004,1994/95,Liga,,,,,East Riffa,Budaiya,3,0,,,,,,,RSSSF,bah95,,
 199495-0005,1994/95,Liga,,,,,Al-Riffa,East Riffa,1,3,,,,,,,RSSSF,bah95,,
 199495-0006,1994/95,Liga,,,,,Al-Najma de Manama,East Riffa,0,1,,,,,,,RSSSF,bah95,,
-199899-0001,1998/99,Liga,,1,,,Bahrain Club,Budaiya,1,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 26,27])"
-199899-0002,1998/99,Liga,,1,,,Al-Ahli de Manama,Busaiteen,2,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 26,27])"
-199899-0003,1998/99,Liga,,1,,,Al-Najma de Manama,East Riffa,1,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 26,27])"
-199899-0004,1998/99,Liga,,1,,,Al-Muharraq,Isa Town,2,1,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 26,27])"
-199899-0005,1998/99,Liga,,1,,,Al-Hala,Al-Riffa,0,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 26,27])"
-199899-0006,1998/99,Liga,,2,,,Al-Muharraq,Al-Hala,0,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2-4])
-199899-0007,1998/99,Liga,,2,,,East Riffa,Isa Town,0,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2-4])
-199899-0008,1998/99,Liga,,2,,,Al-Riffa,Bahrain Club,0,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2-4])
-199899-0009,1998/99,Liga,,2,,,Budaiya,Busaiteen,0,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2-4])
-199899-0010,1998/99,Liga,,2,,,Al-Ahli de Manama,Al-Najma de Manama,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2-4])
-199899-0011,1998/99,Liga,,3,,,Al-Najma de Manama,Budaiya,0,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 9-11])
-199899-0012,1998/99,Liga,,3,,,Al-Riffa,Busaiteen,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 9-11])
-199899-0013,1998/99,Liga,,3,,,Al-Ahli de Manama,Isa Town,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 9-11])
-199899-0014,1998/99,Liga,,3,,,Bahrain Club,Al-Hala,0,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 9-11])
-199899-0015,1998/99,Liga,,3,,,Al-Muharraq,East Riffa,0,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 9-11])
-199899-0016,1998/99,Liga,,4,,,Al-Muharraq,Bahrain Club,3,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 16-18])
-199899-0017,1998/99,Liga,,4,,,Busaiteen,Al-Hala,0,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 16-18])
-199899-0018,1998/99,Liga,,4,,,Budaiya,Isa Town,2,5,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 16-18])
-199899-0019,1998/99,Liga,,4,,,Al-Najma de Manama,Al-Riffa,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 16-18])
-199899-0020,1998/99,Liga,,5,,,Busaiteen,Bahrain Club,3,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 23-27])
-199899-0021,1998/99,Liga,,5,,,Al-Riffa,Isa Town,3,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 23-27])
-199899-0022,1998/99,Liga,,5,,,Budaiya,East Riffa,1,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 23-27])
-199899-0023,1998/99,Liga,,5,,,Al-Hala,Al-Najma de Manama,1,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 23-27])
-199899-0024,1998/99,Liga,,5,,,Al-Ahli de Manama,Al-Muharraq,1,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 23-27])
-199899-0025,1998/99,Liga,,6,,,Al-Riffa,East Riffa,4,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 31-Jan 4])
-199899-0026,1998/99,Liga,,6,,,Isa Town,Al-Hala,3,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 31-Jan 4])
-199899-0027,1998/99,Liga,,6,,,Al-Ahli de Manama,Budaiya,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 31-Jan 4])
-199899-0028,1998/99,Liga,,6,,,Al-Muharraq,Busaiteen,1,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 31-Jan 4])
-199899-0029,1998/99,Liga,,6,,,Al-Najma de Manama,Bahrain Club,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 31-Jan 4])
-199899-0030,1998/99,Liga,,7,,,Al-Najma de Manama,Busaiteen,1,3,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 21,22])"
-199899-0031,1998/99,Liga,,7,,,Al-Ahli de Manama,Al-Riffa,0,1,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 21,22])"
-199899-0032,1998/99,Liga,,7,,,Isa Town,Bahrain Club,1,1,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 21,22])"
-199899-0033,1998/99,Liga,,7,,,Al-Muharraq,Budaiya,4,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 21,22])"
-199899-0034,1998/99,Liga,,7,,,Al-Hala,East Riffa,0,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 21,22])"
-199899-0035,1998/99,Liga,,8,,,Isa Town,Busaiteen,1,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 27-29])
-199899-0036,1998/99,Liga,,8,,,East Riffa,Bahrain Club,3,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 27-29])
-199899-0037,1998/99,Liga,,8,,,Al-Ahli de Manama,Al-Hala,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 27-29])
-199899-0038,1998/99,Liga,,8,,,Al-Najma de Manama,Al-Muharraq,0,4,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 27-29])
-199899-0039,1998/99,Liga,,9,,,Isa Town,Al-Najma de Manama,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 3-5])
-199899-0040,1998/99,Liga,,9,,,Al-Ahli de Manama,Bahrain Club,1,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 3-5])
-199899-0041,1998/99,Liga,,9,,,Budaiya,Al-Hala,0,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 3-5])
-199899-0042,1998/99,Liga,,9,,,East Riffa,Busaiteen,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 3-5])
-199899-0043,1998/99,Liga,,10,,,East Riffa,Al-Najma de Manama,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10-15])
-199899-0044,1998/99,Liga,,10,,,Al-Ahli de Manama,Busaiteen,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10-15])
-199899-0045,1998/99,Liga,,10,,,Al-Hala,Al-Riffa,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10-15])
-199899-0046,1998/99,Liga,,10,,,Al-Muharraq,Isa Town,4,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10-15])
-199899-0047,1998/99,Liga,,10,,,Bahrain Club,Budaiya,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10-15])
-199899-0048,1998/99,Liga,,11,,,Al-Ahli de Manama,Al-Najma de Manama,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 17-19])
-199899-0049,1998/99,Liga,,11,,,Busaiteen,Budaiya,1,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 17-19])
-199899-0050,1998/99,Liga,,11,,,East Riffa,Isa Town,1,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 17-19])
-199899-0051,1998/99,Liga,,11,,,Al-Riffa,Bahrain Club,1,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 17-19])
-199899-0052,1998/99,Liga,,11,,,Al-Muharraq,Al-Hala,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 17-19])
-199899-0053,1998/99,Liga,,12,,,Bahrain Club,Al-Hala,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24-26])
-199899-0054,1998/99,Liga,,12,,,Al-Ahli de Manama,Isa Town,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24-26])
-199899-0055,1998/99,Liga,,12,,,Al-Muharraq,East Riffa,1,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24-26])
-199899-0056,1998/99,Liga,,12,,,Budaiya,Al-Najma de Manama,1,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24-26])
-199899-0057,1998/99,Liga,,12,,,Busaiteen,Al-Riffa,0,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24-26])
-199899-0058,1998/99,Liga,,14,,,Al-Najma de Manama,Al-Hala,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 3-5])
-199899-0059,1998/99,Liga,,14,,,Al-Riffa,Isa Town,1,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 3-5])
-199899-0060,1998/99,Liga,,14,,,Bahrain Club,Busaiteen,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 3-5])
-199899-0061,1998/99,Liga,,14,,,Al-Muharraq,Al-Ahli de Manama,2,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 3-5])
-199899-0062,1998/99,Liga,,14,,,East Riffa,Budaiya,5,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 3-5])
-199899-0063,1998/99,Liga,,15,,,Al-Hala,Isa Town,1,1,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 8,9])"
-199899-0064,1998/99,Liga,,15,,,Bahrain Club,Al-Najma de Manama,2,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 8,9])"
-199899-0065,1998/99,Liga,,15,,,Al-Riffa,East Riffa,2,2,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 8,9])"
-199899-0066,1998/99,Liga,,15,,,Budaiya,Al-Ahli de Manama,0,0,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 8,9])"
-199899-0067,1998/99,Liga,,15,,,Busaiteen,Al-Muharraq,0,1,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 8,9])"
-199899-0068,1998/99,Liga,,16,,,Bahrain Club,Isa Town,3,3,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 12-14])
-199899-0069,1998/99,Liga,,16,,,Busaiteen,Al-Najma de Manama,5,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 12-14])
-199899-0070,1998/99,Liga,,16,,,Al-Muharraq,Budaiya,6,0,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 12-14])
-199899-0071,1998/99,Liga,,16,,,Al-Hala,East Riffa,1,4,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 12-14])
-199899-0072,1998/99,Liga,,16,,,Al-Riffa,Al-Ahli de Manama,5,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 12-14])
-199899-0073,1998/99,Liga,,17,,,Busaiteen,Isa Town,1,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 17-19])
-199899-0074,1998/99,Liga,,17,,,Al-Muharraq,Al-Najma de Manama,2,1,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 17-19])
-199899-0075,1998/99,Liga,,17,,,Bahrain Club,East Riffa,1,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 17-19])
-199899-0076,1998/99,Liga,,17,,,Al-Hala,Al-Ahli de Manama,2,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 17-19])
-199899-0077,1998/99,Liga,,17,,,Al-Riffa,Budaiya,1,2,,,,,,,RSSSF,bah99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 17-19])
-199899-0078,1998/99,Liga,,18,,,Bahrain Club,Al-Ahli de Manama,2,2,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 22,23])"
-199899-0079,1998/99,Liga,,18,,,Al-Najma de Manama,Isa Town,2,2,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 22,23])"
-199899-0080,1998/99,Liga,,18,,,East Riffa,Busaiteen,1,4,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 22,23])"
-199899-0081,1998/99,Liga,,18,,,Al-Riffa,Al-Muharraq,0,5,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 22,23])"
-199899-0082,1998/99,Liga,,18,,,Al-Hala,Budaiya,2,2,,,,,,,RSSSF,bah99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 22,23])"
+199899-0001,1998/99,Liga,,1,,,Bahrain Club,Budaiya,1,0,,,,,,,RSSSF,bah99,,data entre 26 e 27/11 (a página dá só o intervalo)
+199899-0002,1998/99,Liga,,1,,,Al-Ahli de Manama,Busaiteen,2,0,,,,,,,RSSSF,bah99,,data entre 26 e 27/11 (a página dá só o intervalo)
+199899-0003,1998/99,Liga,,1,,,Al-Najma de Manama,East Riffa,1,0,,,,,,,RSSSF,bah99,,data entre 26 e 27/11 (a página dá só o intervalo)
+199899-0004,1998/99,Liga,,1,,,Al-Muharraq,Isa Town,2,1,,,,,,,RSSSF,bah99,,data entre 26 e 27/11 (a página dá só o intervalo)
+199899-0005,1998/99,Liga,,1,,,Al-Hala,Al-Riffa,0,0,,,,,,,RSSSF,bah99,,data entre 26 e 27/11 (a página dá só o intervalo)
+199899-0006,1998/99,Liga,,2,,,Al-Muharraq,Al-Hala,0,0,,,,,,,RSSSF,bah99,,data entre 2 e 4/12 (a página dá só o intervalo)
+199899-0007,1998/99,Liga,,2,,,East Riffa,Isa Town,0,1,,,,,,,RSSSF,bah99,,data entre 2 e 4/12 (a página dá só o intervalo)
+199899-0008,1998/99,Liga,,2,,,Al-Riffa,Bahrain Club,0,0,,,,,,,RSSSF,bah99,,data entre 2 e 4/12 (a página dá só o intervalo)
+199899-0009,1998/99,Liga,,2,,,Budaiya,Busaiteen,0,0,,,,,,,RSSSF,bah99,,data entre 2 e 4/12 (a página dá só o intervalo)
+199899-0010,1998/99,Liga,,2,,,Al-Ahli de Manama,Al-Najma de Manama,2,0,,,,,,,RSSSF,bah99,,data entre 2 e 4/12 (a página dá só o intervalo)
+199899-0011,1998/99,Liga,,3,,,Al-Najma de Manama,Budaiya,0,1,,,,,,,RSSSF,bah99,,data entre 9 e 11/12 (a página dá só o intervalo)
+199899-0012,1998/99,Liga,,3,,,Al-Riffa,Busaiteen,2,1,,,,,,,RSSSF,bah99,,data entre 9 e 11/12 (a página dá só o intervalo)
+199899-0013,1998/99,Liga,,3,,,Al-Ahli de Manama,Isa Town,2,2,,,,,,,RSSSF,bah99,,data entre 9 e 11/12 (a página dá só o intervalo)
+199899-0014,1998/99,Liga,,3,,,Bahrain Club,Al-Hala,0,1,,,,,,,RSSSF,bah99,,data entre 9 e 11/12 (a página dá só o intervalo)
+199899-0015,1998/99,Liga,,3,,,Al-Muharraq,East Riffa,0,0,,,,,,,RSSSF,bah99,,data entre 9 e 11/12 (a página dá só o intervalo)
+199899-0016,1998/99,Liga,,4,,,Al-Muharraq,Bahrain Club,3,0,,,,,,,RSSSF,bah99,,data entre 16 e 18/12 (a página dá só o intervalo)
+199899-0017,1998/99,Liga,,4,,,Busaiteen,Al-Hala,0,2,,,,,,,RSSSF,bah99,,data entre 16 e 18/12 (a página dá só o intervalo)
+199899-0018,1998/99,Liga,,4,,,Budaiya,Isa Town,2,5,,,,,,,RSSSF,bah99,,data entre 16 e 18/12 (a página dá só o intervalo)
+199899-0019,1998/99,Liga,,4,,,Al-Najma de Manama,Al-Riffa,2,2,,,,,,,RSSSF,bah99,,data entre 16 e 18/12 (a página dá só o intervalo)
+199899-0020,1998/99,Liga,,5,,,Busaiteen,Bahrain Club,3,3,,,,,,,RSSSF,bah99,,data entre 23 e 27/12 (a página dá só o intervalo)
+199899-0021,1998/99,Liga,,5,,,Al-Riffa,Isa Town,3,3,,,,,,,RSSSF,bah99,,data entre 23 e 27/12 (a página dá só o intervalo)
+199899-0022,1998/99,Liga,,5,,,Budaiya,East Riffa,1,1,,,,,,,RSSSF,bah99,,data entre 23 e 27/12 (a página dá só o intervalo)
+199899-0023,1998/99,Liga,,5,,,Al-Hala,Al-Najma de Manama,1,0,,,,,,,RSSSF,bah99,,data entre 23 e 27/12 (a página dá só o intervalo)
+199899-0024,1998/99,Liga,,5,,,Al-Ahli de Manama,Al-Muharraq,1,0,,,,,,,RSSSF,bah99,,data entre 23 e 27/12 (a página dá só o intervalo)
+199899-0025,1998/99,Liga,,6,,,Al-Riffa,East Riffa,4,0,,,,,,,RSSSF,bah99,,data entre 31/12 e 04/01 (a página dá só o intervalo)
+199899-0026,1998/99,Liga,,6,,,Isa Town,Al-Hala,3,2,,,,,,,RSSSF,bah99,,data entre 31/12 e 04/01 (a página dá só o intervalo)
+199899-0027,1998/99,Liga,,6,,,Al-Ahli de Manama,Budaiya,2,0,,,,,,,RSSSF,bah99,,data entre 31/12 e 04/01 (a página dá só o intervalo)
+199899-0028,1998/99,Liga,,6,,,Al-Muharraq,Busaiteen,1,2,,,,,,,RSSSF,bah99,,data entre 31/12 e 04/01 (a página dá só o intervalo)
+199899-0029,1998/99,Liga,,6,,,Al-Najma de Manama,Bahrain Club,2,1,,,,,,,RSSSF,bah99,,data entre 31/12 e 04/01 (a página dá só o intervalo)
+199899-0030,1998/99,Liga,,7,,,Al-Najma de Manama,Busaiteen,1,3,,,,,,,RSSSF,bah99,,data entre 21 e 22/01 (a página dá só o intervalo)
+199899-0031,1998/99,Liga,,7,,,Al-Ahli de Manama,Al-Riffa,0,1,,,,,,,RSSSF,bah99,,data entre 21 e 22/01 (a página dá só o intervalo)
+199899-0032,1998/99,Liga,,7,,,Isa Town,Bahrain Club,1,1,,,,,,,RSSSF,bah99,,data entre 21 e 22/01 (a página dá só o intervalo)
+199899-0033,1998/99,Liga,,7,,,Al-Muharraq,Budaiya,4,0,,,,,,,RSSSF,bah99,,data entre 21 e 22/01 (a página dá só o intervalo)
+199899-0034,1998/99,Liga,,7,,,Al-Hala,East Riffa,0,0,,,,,,,RSSSF,bah99,,data entre 21 e 22/01 (a página dá só o intervalo)
+199899-0035,1998/99,Liga,,8,,,Isa Town,Busaiteen,1,1,,,,,,,RSSSF,bah99,,data entre 27 e 29/01 (a página dá só o intervalo)
+199899-0036,1998/99,Liga,,8,,,East Riffa,Bahrain Club,3,3,,,,,,,RSSSF,bah99,,data entre 27 e 29/01 (a página dá só o intervalo)
+199899-0037,1998/99,Liga,,8,,,Al-Ahli de Manama,Al-Hala,2,0,,,,,,,RSSSF,bah99,,data entre 27 e 29/01 (a página dá só o intervalo)
+199899-0038,1998/99,Liga,,8,,,Al-Najma de Manama,Al-Muharraq,0,4,,,,,,,RSSSF,bah99,,data entre 27 e 29/01 (a página dá só o intervalo)
+199899-0039,1998/99,Liga,,9,,,Isa Town,Al-Najma de Manama,2,1,,,,,,,RSSSF,bah99,,data entre 3 e 5/02 (a página dá só o intervalo)
+199899-0040,1998/99,Liga,,9,,,Al-Ahli de Manama,Bahrain Club,1,3,,,,,,,RSSSF,bah99,,data entre 3 e 5/02 (a página dá só o intervalo)
+199899-0041,1998/99,Liga,,9,,,Budaiya,Al-Hala,0,0,,,,,,,RSSSF,bah99,,data entre 3 e 5/02 (a página dá só o intervalo)
+199899-0042,1998/99,Liga,,9,,,East Riffa,Busaiteen,2,2,,,,,,,RSSSF,bah99,,data entre 3 e 5/02 (a página dá só o intervalo)
+199899-0043,1998/99,Liga,,10,,,East Riffa,Al-Najma de Manama,2,1,,,,,,,RSSSF,bah99,,data entre 10 e 15/02 (a página dá só o intervalo)
+199899-0044,1998/99,Liga,,10,,,Al-Ahli de Manama,Busaiteen,2,1,,,,,,,RSSSF,bah99,,data entre 10 e 15/02 (a página dá só o intervalo)
+199899-0045,1998/99,Liga,,10,,,Al-Hala,Al-Riffa,2,2,,,,,,,RSSSF,bah99,,data entre 10 e 15/02 (a página dá só o intervalo)
+199899-0046,1998/99,Liga,,10,,,Al-Muharraq,Isa Town,4,1,,,,,,,RSSSF,bah99,,data entre 10 e 15/02 (a página dá só o intervalo)
+199899-0047,1998/99,Liga,,10,,,Bahrain Club,Budaiya,2,0,,,,,,,RSSSF,bah99,,data entre 10 e 15/02 (a página dá só o intervalo)
+199899-0048,1998/99,Liga,,11,,,Al-Ahli de Manama,Al-Najma de Manama,2,0,,,,,,,RSSSF,bah99,,data entre 17 e 19/02 (a página dá só o intervalo)
+199899-0049,1998/99,Liga,,11,,,Busaiteen,Budaiya,1,2,,,,,,,RSSSF,bah99,,data entre 17 e 19/02 (a página dá só o intervalo)
+199899-0050,1998/99,Liga,,11,,,East Riffa,Isa Town,1,1,,,,,,,RSSSF,bah99,,data entre 17 e 19/02 (a página dá só o intervalo)
+199899-0051,1998/99,Liga,,11,,,Al-Riffa,Bahrain Club,1,3,,,,,,,RSSSF,bah99,,data entre 17 e 19/02 (a página dá só o intervalo)
+199899-0052,1998/99,Liga,,11,,,Al-Muharraq,Al-Hala,2,2,,,,,,,RSSSF,bah99,,data entre 17 e 19/02 (a página dá só o intervalo)
+199899-0053,1998/99,Liga,,12,,,Bahrain Club,Al-Hala,2,2,,,,,,,RSSSF,bah99,,data entre 24 e 26/02 (a página dá só o intervalo)
+199899-0054,1998/99,Liga,,12,,,Al-Ahli de Manama,Isa Town,2,0,,,,,,,RSSSF,bah99,,data entre 24 e 26/02 (a página dá só o intervalo)
+199899-0055,1998/99,Liga,,12,,,Al-Muharraq,East Riffa,1,0,,,,,,,RSSSF,bah99,,data entre 24 e 26/02 (a página dá só o intervalo)
+199899-0056,1998/99,Liga,,12,,,Budaiya,Al-Najma de Manama,1,1,,,,,,,RSSSF,bah99,,data entre 24 e 26/02 (a página dá só o intervalo)
+199899-0057,1998/99,Liga,,12,,,Busaiteen,Al-Riffa,0,3,,,,,,,RSSSF,bah99,,data entre 24 e 26/02 (a página dá só o intervalo)
+199899-0058,1998/99,Liga,,14,,,Al-Najma de Manama,Al-Hala,2,1,,,,,,,RSSSF,bah99,,data entre 3 e 5/04 (a página dá só o intervalo)
+199899-0059,1998/99,Liga,,14,,,Al-Riffa,Isa Town,1,0,,,,,,,RSSSF,bah99,,data entre 3 e 5/04 (a página dá só o intervalo)
+199899-0060,1998/99,Liga,,14,,,Bahrain Club,Busaiteen,2,2,,,,,,,RSSSF,bah99,,data entre 3 e 5/04 (a página dá só o intervalo)
+199899-0061,1998/99,Liga,,14,,,Al-Muharraq,Al-Ahli de Manama,2,0,,,,,,,RSSSF,bah99,,data entre 3 e 5/04 (a página dá só o intervalo)
+199899-0062,1998/99,Liga,,14,,,East Riffa,Budaiya,5,1,,,,,,,RSSSF,bah99,,data entre 3 e 5/04 (a página dá só o intervalo)
+199899-0063,1998/99,Liga,,15,,,Al-Hala,Isa Town,1,1,,,,,,,RSSSF,bah99,,data entre 8 e 9/04 (a página dá só o intervalo)
+199899-0064,1998/99,Liga,,15,,,Bahrain Club,Al-Najma de Manama,2,0,,,,,,,RSSSF,bah99,,data entre 8 e 9/04 (a página dá só o intervalo)
+199899-0065,1998/99,Liga,,15,,,Al-Riffa,East Riffa,2,2,,,,,,,RSSSF,bah99,,data entre 8 e 9/04 (a página dá só o intervalo)
+199899-0066,1998/99,Liga,,15,,,Budaiya,Al-Ahli de Manama,0,0,,,,,,,RSSSF,bah99,,data entre 8 e 9/04 (a página dá só o intervalo)
+199899-0067,1998/99,Liga,,15,,,Busaiteen,Al-Muharraq,0,1,,,,,,,RSSSF,bah99,,data entre 8 e 9/04 (a página dá só o intervalo)
+199899-0068,1998/99,Liga,,16,,,Bahrain Club,Isa Town,3,3,,,,,,,RSSSF,bah99,,data entre 12 e 14/04 (a página dá só o intervalo)
+199899-0069,1998/99,Liga,,16,,,Busaiteen,Al-Najma de Manama,5,2,,,,,,,RSSSF,bah99,,data entre 12 e 14/04 (a página dá só o intervalo)
+199899-0070,1998/99,Liga,,16,,,Al-Muharraq,Budaiya,6,0,,,,,,,RSSSF,bah99,,data entre 12 e 14/04 (a página dá só o intervalo)
+199899-0071,1998/99,Liga,,16,,,Al-Hala,East Riffa,1,4,,,,,,,RSSSF,bah99,,data entre 12 e 14/04 (a página dá só o intervalo)
+199899-0072,1998/99,Liga,,16,,,Al-Riffa,Al-Ahli de Manama,5,1,,,,,,,RSSSF,bah99,,data entre 12 e 14/04 (a página dá só o intervalo)
+199899-0073,1998/99,Liga,,17,,,Busaiteen,Isa Town,1,1,,,,,,,RSSSF,bah99,,data entre 17 e 19/04 (a página dá só o intervalo)
+199899-0074,1998/99,Liga,,17,,,Al-Muharraq,Al-Najma de Manama,2,1,,,,,,,RSSSF,bah99,,data entre 17 e 19/04 (a página dá só o intervalo)
+199899-0075,1998/99,Liga,,17,,,Bahrain Club,East Riffa,1,2,,,,,,,RSSSF,bah99,,data entre 17 e 19/04 (a página dá só o intervalo)
+199899-0076,1998/99,Liga,,17,,,Al-Hala,Al-Ahli de Manama,2,2,,,,,,,RSSSF,bah99,,data entre 17 e 19/04 (a página dá só o intervalo)
+199899-0077,1998/99,Liga,,17,,,Al-Riffa,Budaiya,1,2,,,,,,,RSSSF,bah99,,data entre 17 e 19/04 (a página dá só o intervalo)
+199899-0078,1998/99,Liga,,18,,,Bahrain Club,Al-Ahli de Manama,2,2,,,,,,,RSSSF,bah99,,data entre 22 e 23/04 (a página dá só o intervalo)
+199899-0079,1998/99,Liga,,18,,,Al-Najma de Manama,Isa Town,2,2,,,,,,,RSSSF,bah99,,data entre 22 e 23/04 (a página dá só o intervalo)
+199899-0080,1998/99,Liga,,18,,,East Riffa,Busaiteen,1,4,,,,,,,RSSSF,bah99,,data entre 22 e 23/04 (a página dá só o intervalo)
+199899-0081,1998/99,Liga,,18,,,Al-Riffa,Al-Muharraq,0,5,,,,,,,RSSSF,bah99,,data entre 22 e 23/04 (a página dá só o intervalo)
+199899-0082,1998/99,Liga,,18,,,Al-Hala,Budaiya,2,2,,,,,,,RSSSF,bah99,,data entre 22 e 23/04 (a página dá só o intervalo)
 199899-0083,1998/99,Liga,,4,1999-01-11,,Al-Ahli de Manama,East Riffa,1,1,,,,,,,RSSSF,bah99,,
 199899-0084,1998/99,Liga,,8,1999-01-14,,Budaiya,Al-Riffa,2,1,,,,,,,RSSSF,bah99,,
 199899-0085,1998/99,Liga,,9,1999-02-11,,Al-Muharraq,Al-Riffa,0,2,,,,,,,RSSSF,bah99,,
@@ -1301,92 +1301,151 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0088,2009/10,Liga,,18,2010-05-14,,Al-Hala,East Riffa,3,3,,,,,,,RSSSF,bah2010,,
 200910-0089,2009/10,Liga,,18,2010-05-15,,Al-Ahli de Manama,Manama Club,3,1,,,,,,,RSSSF,bah2010,,
 200910-0090,2009/10,Liga,,18,2010-05-17,,Al-Riffa,Al-Muharraq,2,0,,,,,,,RSSSF,bah2010,,
-201112-0001,2011/12,Liga,,,,,Al-Ahli de Manama,Al-Hidd,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0002,2011/12,Liga,,,,,Al-Ahli de Manama,Al-Hala,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0003,2011/12,Liga,,,,,Al-Ahli de Manama,Al-Muharraq,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0004,2011/12,Liga,,,,,Al-Ahli de Manama,Al-Najma de Manama,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0005,2011/12,Liga,,,,,Al-Ahli de Manama,Bahrain Club,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0006,2011/12,Liga,,,,,Al-Ahli de Manama,Al-Riffa,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0007,2011/12,Liga,,,,,Al-Ahli de Manama,Busaiteen,1,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0008,2011/12,Liga,,,,,Al-Ahli de Manama,East Riffa,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0009,2011/12,Liga,,,,,Al-Ahli de Manama,Manama Club,4,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0010,2011/12,Liga,,,,,Al-Hidd,Al-Hala,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0011,2011/12,Liga,,,,,Al-Hidd,Al-Muharraq,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0012,2011/12,Liga,,,,,Al-Hidd,Al-Najma de Manama,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0013,2011/12,Liga,,,,,Al-Hidd,Bahrain Club,0,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0014,2011/12,Liga,,,,,Al-Hidd,Al-Riffa,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0015,2011/12,Liga,,,,,Al-Hidd,Busaiteen,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0016,2011/12,Liga,,,,,Al-Hidd,East Riffa,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0017,2011/12,Liga,,,,,Al-Hala,Al-Hidd,2,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0018,2011/12,Liga,,,,,Al-Hala,Al-Muharraq,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0019,2011/12,Liga,,,,,Al-Hala,Al-Najma de Manama,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0020,2011/12,Liga,,,,,Al-Hala,Bahrain Club,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0021,2011/12,Liga,,,,,Al-Hala,Al-Riffa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0022,2011/12,Liga,,,,,Al-Hala,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0023,2011/12,Liga,,,,,Al-Hala,Manama Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0024,2011/12,Liga,,,,,Al-Muharraq,Al-Ahli de Manama,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0025,2011/12,Liga,,,,,Al-Muharraq,Al-Hidd,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0026,2011/12,Liga,,,,,Al-Muharraq,Al-Hala,6,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0027,2011/12,Liga,,,,,Al-Muharraq,Al-Najma de Manama,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0028,2011/12,Liga,,,,,Al-Muharraq,Bahrain Club,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0029,2011/12,Liga,,,,,Al-Muharraq,Al-Riffa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0030,2011/12,Liga,,,,,Al-Muharraq,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0031,2011/12,Liga,,,,,Al-Muharraq,East Riffa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0032,2011/12,Liga,,,,,Al-Muharraq,Manama Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0033,2011/12,Liga,,,,,Al-Najma de Manama,Al-Ahli de Manama,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0034,2011/12,Liga,,,,,Al-Najma de Manama,Al-Hidd,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0035,2011/12,Liga,,,,,Al-Najma de Manama,Al-Hala,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0036,2011/12,Liga,,,,,Al-Najma de Manama,Al-Muharraq,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0037,2011/12,Liga,,,,,Al-Najma de Manama,Bahrain Club,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0038,2011/12,Liga,,,,,Al-Najma de Manama,Al-Riffa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0039,2011/12,Liga,,,,,Al-Najma de Manama,Busaiteen,4,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0040,2011/12,Liga,,,,,Al-Najma de Manama,East Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0041,2011/12,Liga,,,,,Al-Najma de Manama,Manama Club,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0042,2011/12,Liga,,,,,Bahrain Club,Al-Ahli de Manama,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0043,2011/12,Liga,,,,,Bahrain Club,Al-Hidd,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0044,2011/12,Liga,,,,,Bahrain Club,Al-Hala,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0045,2011/12,Liga,,,,,Bahrain Club,Al-Muharraq,1,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0046,2011/12,Liga,,,,,Bahrain Club,Al-Najma de Manama,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0047,2011/12,Liga,,,,,Bahrain Club,Al-Riffa,2,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0048,2011/12,Liga,,,,,Bahrain Club,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0049,2011/12,Liga,,,,,Bahrain Club,East Riffa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0050,2011/12,Liga,,,,,Bahrain Club,Manama Club,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0051,2011/12,Liga,,,,,Al-Riffa,Al-Ahli de Manama,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0052,2011/12,Liga,,,,,Al-Riffa,Al-Hidd,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0053,2011/12,Liga,,,,,Al-Riffa,Al-Hala,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0054,2011/12,Liga,,,,,Al-Riffa,Al-Muharraq,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0055,2011/12,Liga,,,,,Al-Riffa,Al-Najma de Manama,4,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0056,2011/12,Liga,,,,,Al-Riffa,Bahrain Club,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0057,2011/12,Liga,,,,,Al-Riffa,Busaiteen,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0058,2011/12,Liga,,,,,Al-Riffa,East Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0059,2011/12,Liga,,,,,Al-Riffa,Manama Club,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0060,2011/12,Liga,,,,,Busaiteen,Al-Ahli de Manama,5,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0061,2011/12,Liga,,,,,Busaiteen,Al-Hidd,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0062,2011/12,Liga,,,,,Busaiteen,Al-Hala,1,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0063,2011/12,Liga,,,,,Busaiteen,Al-Muharraq,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0064,2011/12,Liga,,,,,Busaiteen,Al-Najma de Manama,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0065,2011/12,Liga,,,,,Busaiteen,Bahrain Club,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0066,2011/12,Liga,,,,,Busaiteen,Al-Riffa,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0067,2011/12,Liga,,,,,Busaiteen,East Riffa,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0068,2011/12,Liga,,,,,Busaiteen,Manama Club,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0069,2011/12,Liga,,,,,East Riffa,Al-Ahli de Manama,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0070,2011/12,Liga,,,,,East Riffa,Al-Hidd,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0071,2011/12,Liga,,,,,East Riffa,Al-Hala,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0072,2011/12,Liga,,,,,East Riffa,Al-Muharraq,0,7,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0073,2011/12,Liga,,,,,East Riffa,Al-Najma de Manama,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0074,2011/12,Liga,,,,,East Riffa,Bahrain Club,1,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0075,2011/12,Liga,,,,,East Riffa,Al-Riffa,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0076,2011/12,Liga,,,,,East Riffa,Busaiteen,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0077,2011/12,Liga,,,,,East Riffa,Manama Club,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0078,2011/12,Liga,,,,,Manama Club,Al-Ahli de Manama,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0079,2011/12,Liga,,,,,Manama Club,Al-Hidd,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0080,2011/12,Liga,,,,,Manama Club,Al-Hala,1,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0081,2011/12,Liga,,,,,Manama Club,Al-Muharraq,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0082,2011/12,Liga,,,,,Manama Club,Al-Najma de Manama,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0083,2011/12,Liga,,,,,Manama Club,Bahrain Club,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0084,2011/12,Liga,,,,,Manama Club,Al-Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0085,2011/12,Liga,,,,,Manama Club,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0086,2011/12,Liga,,,,,Manama Club,East Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
+201011-0001,2010/11,Liga,,1,2010-10-14,,Al-Ahli de Manama,Al-Hidd,2,1,,,,,,,Soccerway,soccerway:Awm3udgI,,
+201011-0002,2010/11,Liga,,1,2010-10-16,,Manama Club,Al-Najma de Manama,3,0,,,,,,,Soccerway,soccerway:rBkPbJgt,,
+201011-0003,2010/11,Liga,,2,2010-10-19,,Al-Hala,Al-Muharraq,1,1,,,,,,,Soccerway,soccerway:CjwxdHwa,,
+201011-0004,2010/11,Liga,,2,2010-10-20,,Busaiteen,Al-Najma de Manama,1,1,,,,,,,Soccerway,soccerway:xOkgfe8B,,
+201011-0005,2010/11,Liga,,2,2010-10-21,,Manama Club,Al-Hidd,2,2,,,,,,,Soccerway,soccerway:jRgcgFNH,,
+201011-0006,2010/11,Liga,,3,2010-10-24,,Al-Ahli de Manama,Al-Hala,1,1,,,,,,,Soccerway,soccerway:Oh5oXLyo,,
+201011-0007,2010/11,Liga,,3,2010-10-25,,Al-Riffa,Manama Club,2,3,,,,,,,Soccerway,soccerway:xtBpfqqb,,
+201011-0008,2010/11,Liga,,3,2010-10-26,,Al-Hidd,Busaiteen,3,3,,,,,,,Soccerway,soccerway:jqFlg3b4,,
+201011-0009,2010/11,Liga,,4,2010-10-29,,Manama Club,Al-Muharraq,1,1,,,,,,,Soccerway,soccerway:SEy5isTG,,
+201011-0010,2010/11,Liga,,1,2011-01-28,,Al-Riffa,Al-Hala,2,0,,,,,,,Soccerway,soccerway:6kbc3aoP,,
+201011-0011,2010/11,Liga,,4,2011-01-28,,Al-Hidd,Al-Najma de Manama,1,1,,,,,,,Soccerway,soccerway:8Qh2j1rN,,
+201011-0012,2010/11,Liga,,5,2011-02-02,,Al-Riffa,Al-Hidd,2,1,,,,,,,Soccerway,soccerway:l29NfoTM,,
+201011-0013,2010/11,Liga,,5,2011-02-02,,Al-Najma de Manama,Al-Hala,1,1,,,,,,,Soccerway,soccerway:fuAJeRDG,,
+201011-0014,2010/11,Liga,,5,2011-02-03,,Al-Muharraq,Busaiteen,2,0,,,,,,,Soccerway,soccerway:8njfkPjp,,
+201011-0015,2010/11,Liga,,5,2011-02-03,,Al-Ahli de Manama,Manama Club,3,0,,,,,,,Soccerway,soccerway:25DRg5rT,,
+201011-0016,2010/11,Liga,,6,2011-02-11,,Al-Ahli de Manama,Busaiteen,1,2,,,,,,,Soccerway,soccerway:MFTvBnbc,,
+201011-0017,2010/11,Liga,,6,2011-02-11,,Al-Muharraq,Al-Najma de Manama,2,1,,,,,,,Soccerway,soccerway:rPUzCSri,,
+201011-0018,2010/11,Liga,,6,2011-02-13,,Al-Hala,Al-Hidd,1,1,,,,,,,Soccerway,soccerway:IsNm9QS9,,
+201011-0019,2010/11,Liga,,4,2011-02-16,,Busaiteen,Al-Riffa,2,2,,,,,,,Soccerway,soccerway:nHi6kLcT,,
+201011-0020,2010/11,Liga,,7,2011-02-16,,Al-Najma de Manama,Al-Ahli de Manama,2,2,,,,,,,Soccerway,soccerway:C4Mi8prG,,
+201011-0021,2010/11,Liga,,7,2011-02-18,,Al-Hala,Manama Club,0,3,,,,,,,Soccerway,soccerway:fDq474cM,,
+201011-0022,2010/11,Liga,,7,2011-02-20,,Al-Riffa,Al-Muharraq,0,1,,,,,,,Soccerway,soccerway:EcQz2rLq,,
+201011-0023,2010/11,Liga,,15,2011-04-08,,Busaiteen,Manama Club,1,1,,,,,,,Soccerway,soccerway:WSy88qUE,,
+201011-0024,2010/11,Liga,,8,2011-04-09,,Al-Hidd,Al-Muharraq,3,1,,,,,,,Soccerway,soccerway:4Mq4PfJ4,,
+201011-0025,2010/11,Liga,,8,2011-04-10,,Al-Ahli de Manama,Al-Riffa,0,1,,,,,,,Soccerway,soccerway:Aap0Qz4b,,
+201011-0026,2010/11,Liga,,8,2011-04-13,,Busaiteen,Al-Hala,4,1,,,,,,,Soccerway,soccerway:461LNYmH,,
+201011-0027,2010/11,Liga,,8,2011-04-14,,Al-Muharraq,Al-Ahli de Manama,3,4,,,,,,,Soccerway,soccerway:CW4TLCIT,,
+201011-0028,2010/11,Liga,,8,2011-04-14,,Al-Riffa,Al-Najma de Manama,3,0,,,,,,,Soccerway,soccerway:rc0PMh3N,,
+201011-0029,2010/11,Liga,,,2011-04-19,,Al-Najma de Manama,Manama Club,1,2,,,,,,,Soccerway,soccerway:OYIu8JVT,,
+201011-0030,2010/11,Liga,,10,2011-04-20,,Al-Hidd,Al-Ahli de Manama,2,1,,,,,,,Soccerway,soccerway:O8q7FqXu,,
+201011-0031,2010/11,Liga,,,2011-04-21,,Busaiteen,Al-Muharraq,0,0,,,,,,,Soccerway,soccerway:xCmBE3nn,,
+201011-0032,2010/11,Liga,,10,2011-04-22,,Al-Hala,Al-Riffa,1,3,,,,,,,Soccerway,soccerway:jua9VqYI,,
+201011-0033,2010/11,Liga,,,2011-04-24,,Al-Hidd,Manama Club,3,2,,,,,,,Soccerway,soccerway:S6PW9u1H,,
+201011-0034,2010/11,Liga,,9,2011-04-26,,Busaiteen,Al-Ahli de Manama,2,3,,,,,,,Soccerway,soccerway:M9OtY272,,
+201011-0035,2010/11,Liga,,11,2011-04-26,,Al-Muharraq,Al-Hala,3,1,,,,,,,Soccerway,soccerway:YqSpXMM8,,
+201011-0036,2010/11,Liga,,9,2011-04-27,,Al-Najma de Manama,Al-Riffa,2,2,,,,,,,Soccerway,soccerway:S6RlWtxF,,
+201011-0037,2010/11,Liga,,12,2011-04-30,,Al-Hala,Al-Ahli de Manama,1,4,,,,,,,Soccerway,soccerway:4WlIEE6s,,
+201011-0038,2010/11,Liga,,10,2011-05-01,,Manama Club,Busaiteen,1,0,,,,,,,Soccerway,soccerway:M7qNDYLm,,
+201011-0039,2010/11,Liga,,10,2011-05-02,,Al-Hidd,Al-Riffa,1,5,,,,,,,Soccerway,soccerway:4G6ZChyf,,
+201011-0040,2010/11,Liga,,10,2011-05-03,,Al-Najma de Manama,Al-Muharraq,0,2,,,,,,,Soccerway,soccerway:bw6wCCj0,,
+201011-0041,2010/11,Liga,,11,2011-05-06,,Al-Riffa,Busaiteen,1,1,,,,,,,Soccerway,soccerway:f5anAjLC,,
+201011-0042,2010/11,Liga,,15,2011-05-06,,Al-Hidd,Al-Hala,2,2,,,,,,,Soccerway,soccerway:CtAsBW56,,
+201011-0043,2010/11,Liga,,11,2011-05-07,,Al-Ahli de Manama,Al-Najma de Manama,3,1,,,,,,,Soccerway,soccerway:UsvTWgDJ,,
+201011-0044,2010/11,Liga,,11,2011-05-07,,Al-Muharraq,Manama Club,2,1,,,,,,,Soccerway,soccerway:Yebj9AzJ,,
+201011-0045,2010/11,Liga,,12,2011-05-13,,Manama Club,Al-Ahli de Manama,0,2,,,,,,,Soccerway,soccerway:8YxXVDSP,,
+201011-0046,2010/11,Liga,,18,2011-05-13,,Al-Hala,Busaiteen,2,2,,,,,,,Soccerway,soccerway:EFFaRXzs,,
+201011-0047,2010/11,Liga,,12,2011-05-14,,Al-Najma de Manama,Al-Hidd,1,2,,,,,,,Soccerway,soccerway:MuJ7PB5g,,
+201011-0048,2010/11,Liga,,12,2011-05-14,,Al-Muharraq,Al-Riffa,1,1,,,,,,,Soccerway,soccerway:SIJ3Qijm,,
+201011-0049,2010/11,Liga,,13,2011-05-18,,Manama Club,Al-Hala,1,1,,,,,,,Soccerway,soccerway:MPzPNkz6,,
+201011-0050,2010/11,Liga,,13,2011-05-19,,Al-Najma de Manama,Busaiteen,4,0,,,,,,,Soccerway,soccerway:4ltKOVKa,,
+201011-0051,2010/11,Liga,,13,2011-05-20,,Al-Muharraq,Al-Hidd,5,0,,,,,,,Soccerway,soccerway:fwZWLT4I,,
+201011-0052,2010/11,Liga,,13,2011-05-20,,Al-Riffa,Al-Ahli de Manama,3,3,,,,,,,Soccerway,soccerway:0GZSM9kC,,
+201011-0053,2010/11,Liga,,12,2011-05-27,,Busaiteen,Al-Hidd,0,2,,,,,,,Soccerway,soccerway:hQWDKcGS,,
+201011-0054,2010/11,Liga,,14,2011-05-29,,Al-Ahli de Manama,Al-Muharraq,1,2,,,,,,,Soccerway,soccerway:UoOuGHOq,,
+201011-0055,2010/11,Liga,,14,2011-05-29,,Manama Club,Al-Riffa,2,4,,,,,,,Soccerway,soccerway:CADpFyvj,,
+201112-0001,2011/12,Liga,,,2011-12-25,,Al-Ahli de Manama,Al-Hidd,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0002,2011/12,Liga,,,2011-12-01,,Al-Ahli de Manama,Al-Hala,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0003,2011/12,Liga,,,2011-12-31,,Al-Ahli de Manama,Al-Muharraq,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0004,2011/12,Liga,,,2012-05-10,,Al-Ahli de Manama,Al-Najma de Manama,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0005,2011/12,Liga,,,2012-04-26,,Al-Ahli de Manama,Bahrain Club,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0006,2011/12,Liga,,,2012-01-26,,Al-Ahli de Manama,Al-Riffa,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0007,2011/12,Liga,,,2012-05-05,,Al-Ahli de Manama,Busaiteen,1,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0008,2011/12,Liga,,,2012-04-17,,Al-Ahli de Manama,East Riffa,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0009,2011/12,Liga,,,2012-05-25,,Al-Ahli de Manama,Manama Club,4,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0010,2011/12,Liga,,,2012-02-08,,Al-Hidd,Al-Hala,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0011,2011/12,Liga,,,2012-01-22,,Al-Hidd,Al-Muharraq,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0012,2011/12,Liga,,,2012-01-13,,Al-Hidd,Al-Najma de Manama,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0013,2011/12,Liga,,,2012-04-17,,Al-Hidd,Bahrain Club,0,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0014,2011/12,Liga,,,2012-04-27,,Al-Hidd,Al-Riffa,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0015,2011/12,Liga,,,2012-01-26,,Al-Hidd,Busaiteen,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0016,2011/12,Liga,,,2011-12-29,,Al-Hidd,East Riffa,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0017,2011/12,Liga,,,2012-05-26,,Al-Hala,Al-Hidd,2,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0018,2011/12,Liga,,,2012-01-13,,Al-Hala,Al-Muharraq,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0019,2011/12,Liga,,,2012-01-09,,Al-Hala,Al-Najma de Manama,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0020,2011/12,Liga,,,2011-12-29,,Al-Hala,Bahrain Club,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0021,2011/12,Liga,,,2012-01-04,,Al-Hala,Al-Riffa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0022,2011/12,Liga,,,2012-01-22,,Al-Hala,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0023,2011/12,Liga,,,2012-05-18,,Al-Hala,Manama Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0024,2011/12,Liga,,,2012-04-12,,Al-Muharraq,Al-Ahli de Manama,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0025,2011/12,Liga,,,2012-05-11,,Al-Muharraq,Al-Hidd,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0026,2011/12,Liga,,,2012-05-06,,Al-Muharraq,Al-Hala,6,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0027,2011/12,Liga,,,2011-12-26,,Al-Muharraq,Al-Najma de Manama,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0028,2011/12,Liga,,,2012-01-26,,Al-Muharraq,Bahrain Club,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0029,2011/12,Liga,,,2012-02-13,,Al-Muharraq,Al-Riffa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,"da matriz de resultados da Wikipédia; data do Soccerway (2012-02-13; ele põe o Al-Riffa na frente, mas o jogo com o Al-Riffa em casa é o outro do par, na matriz da Wikipédia)"
+201112-0030,2011/12,Liga,,,2012-05-26,,Al-Muharraq,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0031,2011/12,Liga,,,2012-01-09,,Al-Muharraq,East Riffa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0032,2011/12,Liga,,,2012-01-05,,Al-Muharraq,Manama Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0033,2011/12,Liga,,,2012-01-21,,Al-Najma de Manama,Al-Ahli de Manama,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0034,2011/12,Liga,,,2012-05-04,,Al-Najma de Manama,Al-Hidd,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0035,2011/12,Liga,,,2012-04-27,,Al-Najma de Manama,Al-Hala,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0036,2011/12,Liga,,,2012-03-27,,Al-Najma de Manama,Al-Muharraq,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0037,2011/12,Liga,,,2011-12-03,,Al-Najma de Manama,Bahrain Club,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0038,2011/12,Liga,,,2012-02-09,,Al-Najma de Manama,Al-Riffa,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0039,2011/12,Liga,,,2012-04-23,,Al-Najma de Manama,Busaiteen,4,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0040,2011/12,Liga,,,2012-01-27,,Al-Najma de Manama,East Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0041,2011/12,Liga,,,2011-12-31,,Al-Najma de Manama,Manama Club,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0042,2011/12,Liga,,,2012-01-08,,Bahrain Club,Al-Ahli de Manama,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0043,2011/12,Liga,,,2012-01-03,,Bahrain Club,Al-Hidd,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0044,2011/12,Liga,,,2012-04-13,,Bahrain Club,Al-Hala,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0045,2011/12,Liga,,,2012-05-19,,Bahrain Club,Al-Muharraq,1,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0046,2011/12,Liga,,,,,Bahrain Club,Al-Najma de Manama,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,"da matriz de resultados da Wikipédia; o Soccerway tem Al-Najma de Manama 0-0 Bahrain Club em 2012-02-13 (o 2º jogo do par, com o mando trocado); a matriz dá Bahrain Club 2-0 Al-Najma de Manama, que fecha a tabela da RSSSF: fica o da matriz, sem a data"
+201112-0047,2011/12,Liga,,,2012-05-04,,Bahrain Club,Al-Riffa,2,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0048,2011/12,Liga,,,2011-12-25,,Bahrain Club,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0049,2011/12,Liga,,,2012-05-25,,Bahrain Club,East Riffa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0050,2011/12,Liga,,,2012-01-21,,Bahrain Club,Manama Club,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0051,2011/12,Liga,,,2012-05-19,,Al-Riffa,Al-Ahli de Manama,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0052,2011/12,Liga,,,2012-01-08,,Al-Riffa,Al-Hidd,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0053,2011/12,Liga,,,2012-04-23,,Al-Riffa,Al-Hala,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0054,2011/12,Liga,,,2011-12-02,,Al-Riffa,Al-Muharraq,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0055,2011/12,Liga,,,2012-05-27,,Al-Riffa,Al-Najma de Manama,4,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0056,2011/12,Liga,,,2012-01-14,,Al-Riffa,Bahrain Club,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0057,2011/12,Liga,,,2012-04-12,,Al-Riffa,Busaiteen,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0058,2011/12,Liga,,,2012-01-22,,Al-Riffa,East Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0059,2011/12,Liga,,,2011-12-26,,Al-Riffa,Manama Club,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0060,2011/12,Liga,,,2012-01-13,,Busaiteen,Al-Ahli de Manama,5,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0061,2011/12,Liga,,,2012-05-19,,Busaiteen,Al-Hidd,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0062,2011/12,Liga,,,2012-05-11,,Busaiteen,Al-Hala,1,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0063,2011/12,Liga,,,2012-02-09,,Busaiteen,Al-Muharraq,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0064,2011/12,Liga,,,2012-01-05,,Busaiteen,Al-Najma de Manama,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0065,2011/12,Liga,,,2012-03-27,,Busaiteen,Bahrain Club,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0066,2011/12,Liga,,,2011-12-31,,Busaiteen,Al-Riffa,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0067,2011/12,Liga,,,2011-12-02,,Busaiteen,East Riffa,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0068,2011/12,Liga,,,2012-04-27,,Busaiteen,Manama Club,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0069,2011/12,Liga,,,2012-01-04,,East Riffa,Al-Ahli de Manama,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0070,2011/12,Liga,,,2012-04-13,,East Riffa,Al-Hidd,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0071,2011/12,Liga,,,2011-12-25,,East Riffa,Al-Hala,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0072,2011/12,Liga,,,2012-04-27,,East Riffa,Al-Muharraq,0,7,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0073,2011/12,Liga,,,2012-05-18,,East Riffa,Al-Najma de Manama,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0074,2011/12,Liga,,,2012-02-08,,East Riffa,Bahrain Club,1,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0075,2011/12,Liga,,,2012-05-11,,East Riffa,Al-Riffa,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0076,2011/12,Liga,,,2012-02-13,,East Riffa,Busaiteen,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,"da matriz de resultados da Wikipédia; placar do Soccerway (0-0, 13/02/2012, com o Busaiteen na frente; a matriz da Wikipédia dá East Riffa 1-1 Busaiteen): com o 0-0 a tabela da RSSSF fecha no East Riffa e no Busaiteen (com o 1-1, os dois têm 1 gol pró e 1 contra a mais); o mando é o da matriz, que tem os dois jogos do par (o outro, Busaiteen 2-2 East Riffa, 02/12/2011, também no Soccerway)"
+201112-0077,2011/12,Liga,,,2012-01-14,,East Riffa,Manama Club,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0078,2011/12,Liga,,,2012-02-08,,Manama Club,Al-Ahli de Manama,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0079,2011/12,Liga,,,2011-12-01,,Manama Club,Al-Hidd,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0080,2011/12,Liga,,,2012-01-27,,Manama Club,Al-Hala,1,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0081,2011/12,Liga,,,2012-04-23,,Manama Club,Al-Muharraq,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0082,2011/12,Liga,,,2012-04-13,,Manama Club,Al-Najma de Manama,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0083,2011/12,Liga,,,2012-05-10,,Manama Club,Bahrain Club,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0084,2011/12,Liga,,,2012-03-27,,Manama Club,Al-Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0085,2011/12,Liga,,,2012-01-09,,Manama Club,Busaiteen,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0086,2011/12,Liga,,,2012-05-05,,Manama Club,East Riffa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data do Soccerway (o mesmo mando e placar)
+201112-0087,2011/12,Liga,,,2012-03-17,,Al-Hidd,Al-Ahli de Manama,0,0,,,,,,,Soccerway,soccerway:l0ZNRjWc,,a matriz da Wikipédia não tem o jogo: do Soccerway (com a tabela da RSSSF fecha)
+201112-0088,2011/12,Liga,,,2012-03-17,,Al-Hala,East Riffa,1,2,,,,,,,Soccerway,soccerway:6ypJSWGi,,a matriz da Wikipédia não tem o jogo: do Soccerway (com a tabela da RSSSF fecha)
+201112-0089,2011/12,Liga,,10,2012-02-11,,Al-Hala,Al-Ahli de Manama,3,1,,,,,,,kooora,kooora:155892,,"kooora, notícia 155892 de 11/02/2012 (""الحالة يعمق جراح الاهلي بثلاثية""): 3-1 no estádio da Cidade Esportiva Khalifa, na abertura da 10ª rodada (o 1º jogo do par, Al-Ahli 1-0 Al-Hala, foi na 1ª)"
+201112-0090,2011/12,Liga,,10,2012-02-11,,Al-Hidd,Manama Club,1,0,,,,,,,kooora,kooora:155892,,"kooora, notícia 155892 de 11/02/2012 (""والحد يتخطى عقبة المنامة""): 1-0, no mesmo dia e estádio, 10ª rodada (o 1º jogo do par, Manama Club 1-1 Al-Hidd, foi na 1ª)"
 201213-0001,2012/13,Liga,,1,2012-09-21,,Malkiya,Al-Riffa,3,0,,,,,,,RSSSF,bah2013,,
 201213-0002,2012/13,Liga,,1,2012-09-21,,Manama Club,Al-Hala,2,3,,,,,,,RSSSF,bah2013,,
 201213-0003,2012/13,Liga,,1,2012-09-22,,Al-Hidd,Bahrain Club,4,1,,,,,,,RSSSF,bah2013,,
@@ -2683,7 +2742,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0130,2024/25,Liga,,22,2025-05-26,,Al-Riffa,Bahrain Club,4,3,,,,,,,RSSSF,bah2025,,
 202425-0131,2024/25,Liga,,22,2025-05-27,,Al-Ahli de Manama,Malkiya,4,3,,,,,,,RSSSF,bah2025,,
 202425-0132,2024/25,Liga,,22,2025-05-27,,Sitra,Al-Khaldiya,2,0,,,,,,,RSSSF,bah2025,,
-202526-0001,2025/26,Liga,,11,,,Al-Khaldiya,Al-Najma de Manama,3,0,,,,,,,ogol,ogol:11332286,,"corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data não é conhecida"
+202526-0001,2025/26,Liga,,11,2026-01-09,16:25,Al-Khaldiya,Al-Najma de Manama,3,0,,,,,,,ogol,ogol:11332286,,"corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data do ogol não serve; data e hora do Soccerway (2026-01-09, 16:25 no Bahrein; o mesmo mando e placar)"
 202526-0002,2025/26,Liga,,1,2025-09-11,19:00,Sitra,Bahrain Club,4,1,,,,,,,ogol,ogol:11332227,,
 202526-0003,2025/26,Liga,,1,2025-09-11,19:00,Al-Hidd,Malkiya,2,2,,,,,,,ogol,ogol:11332229,,
 202526-0004,2025/26,Liga,,1,2025-09-12,17:00,Al-Khaldiya,A'Ali,1,0,,,,,,,ogol,ogol:11332224,,

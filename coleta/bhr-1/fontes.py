@@ -4,7 +4,7 @@ a da lista de campeões, sempre com dois anos ("1956/57", "1999/00", "2001/02" p
 - rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (as copas, a 2ª divisão, a repescagem e a
   liga de empresas ficam fora; ler_rsssf.py). Os anulados ("results annulled", 2010/11: os do Al-Shabab e do Malkiya,
   que desistiram) e os abandonados sem o resultado mantido ficam de fora; em 1998/99 o jogo sem data leva o intervalo
-  dos dias da rodada na observação;
+  dos dias da rodada na observação (D-228: "data entre 26 e 27/11 (a página dá só o intervalo)");
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos), com as notas entre
   colchetes (a cidade, "[Manama]") tiradas da observação;
 - ogol(tp): jogos do calendário do ogol (2009/10, 2012/13, 2013/14 e de 2015/16 em diante; só a liga; sem os sem
@@ -106,8 +106,8 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
         if re.search(r"(?i)abandoned", j["obs"]) and re.search(r"(?i)result (apparently )?stood", j["obs"]):
             saida[-1]["obs"].append(f"abandonado, com o resultado mantido (RSSSF: \"{j['obs'].strip('[] ')}\")")
-        if j.get("intervalo") and not j["data"]:   # 1998/99: só o intervalo dos dias da rodada
-            saida[-1]["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+        if j.get("intervalo") and not j["data"]:   # 1998/99: só o intervalo dos dias da rodada (D-228)
+            saida[-1]["obs"].append(ler_rsssf.entre(j["intervalo"], tp))
     if tp in RETOMADA:   # a retomada no ano seguinte (2019/20, covid-19): de julho a dezembro, o ano final
         rod0 = RETOMADA[tp][0]
         for j in saida:

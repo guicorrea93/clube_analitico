@@ -11,6 +11,8 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- SW_FORA, SW_PLACAR, KOOORA_JOGOS: o Soccerway e o kooora nas pendências de fonte de 26/12/2026 (soccerway.py; o
+  kooora em data/cache/kooora-bhr-1/noticia_<id>.html).
 """
 from __future__ import annotations
 
@@ -28,7 +30,7 @@ JOGO_CORRIGE: dict = {
         "gm": 3, "gv": 0, "data": None,
         "motivo": "o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e "
                   "com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de "
-                  "resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data não é conhecida"},
+                  "resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data do ogol não serve"},
 }
 # temporadas retomadas no ano seguinte (2019/20: parada em março de 2020 pela covid-19; as rodadas 12 a 18 foram de
 # agosto a outubro de 2020, e a página da RSSSF não diz o ano): temporada -> (primeira rodada da retomada, motivo)
@@ -46,13 +48,42 @@ TABELA_RSSSF: dict = {
     "1999/00": "a tabela da 1ª fase da RSSSF dá 11 pontos ao Qalali com 2 vitórias, 4 empates e 4 derrotas (seriam 10; os "
                "jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com \"1 bonus point?\"; fica o "
                "número da RSSSF, sem explicação",
-    "2011/12": "a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos (faltam Al-Hidd x Manama "
-               "Club, Al-Hidd x Al-Ahli de Manama, Al-Hala x Al-Ahli de Manama e Al-Hala x East Riffa). Pela tabela da "
-               "RSSSF os quatro seriam 1-0, 0-0, 3-1 e 0-1, mas o Al-Hala não fecha (faltariam 1 gol pró e 1 contra) e o "
-               "Busaiteen tem nos 86 jogos 1 gol pró e 1 contra a mais que na tabela: há ao menos um placar da matriz "
-               "diferente do da RSSSF, e os quatro jogos ficam de fora (a tabela da Wikipédia também difere da da RSSSF "
-               "em 3 clubes)",
+    "2011/12": "a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos. Os 4 que faltam: Al-Hidd "
+               "0-0 Al-Ahli de Manama e Al-Hala 1-2 East Riffa (Soccerway, 17/03/2012), Al-Hala 3-1 Al-Ahli de Manama e "
+               "Al-Hidd 1-0 Manama Club (kooora, 11/02/2012, abertura da 10ª rodada). East Riffa x Busaiteen fica 0-0 "
+               "(Soccerway; a matriz dá 1-1). Com os 90 jogos, a tabela da RSSSF fecha nos 10 clubes. A data vem do "
+               "Soccerway (o mesmo par e placar)",
     "2007/08": "a RSSSF dá 56 pontos ao Al-Muharraq com 16 vitórias, 4 empates e 2 derrotas (seriam 52; os jogos fecham "
                "com as vitórias, os empates e os gols); a Wikipédia copia com \"+4?\"; fica o número da RSSSF, sem "
                "explicação (o título não muda: o 2º tem 42)",
+}
+# jogos do Soccerway que ficam fora: (temporada, mandante, visitante) -> motivo
+SW_FORA: dict = {
+    ("2010/11", "Al-Hala", "Al-Najma de Manama"): (
+        "o Soccerway (e a tabela da Wikipédia, copiada dele) tem Al-Hala 1-0 Al-Najma de Manama em 24/05/2011 (14ª "
+        "rodada), que a tabela da RSSSF não conta (13 jogos para os dois; sem ele os 8 clubes fecham, com ele o Al-Hala e "
+        "o Al-Najma não fecham): fica de fora"),
+}
+# placares do Soccerway no lugar da matriz da Wikipédia (fecham a tabela da RSSSF): (temporada, mandante, visitante) ->
+# {"gm", "gv", "data", "motivo"}
+SW_PLACAR: dict = {
+    ("2011/12", "East Riffa", "Busaiteen"): {
+        "gm": 0, "gv": 0, "data": "2012-02-13",
+        "motivo": "placar do Soccerway (0-0, 13/02/2012, com o Busaiteen na frente; a matriz da Wikipédia dá East Riffa "
+                  "1-1 Busaiteen): com o 0-0 a tabela da RSSSF fecha no East Riffa e no Busaiteen (com o 1-1, os dois têm "
+                  "1 gol pró e 1 contra a mais); o mando é o da matriz, que tem os dois jogos do par (o outro, Busaiteen "
+                  "2-2 East Riffa, 02/12/2011, também no Soccerway)"},
+}
+# jogos das notícias do kooora (data/cache/kooora-bhr-1/noticia_<id>.html): temporada -> [jogo]
+KOOORA_JOGOS: dict = {
+    "2011/12": [
+        {"mandante": "Al-Hala", "visitante": "Al-Ahli de Manama", "gm": 3, "gv": 1, "data": "2012-02-11", "rodada": 10,
+         "id": "155892",
+         "motivo": "kooora, notícia 155892 de 11/02/2012 (\"الحالة يعمق جراح الاهلي بثلاثية\"): 3-1 no estádio da "
+                   "Cidade Esportiva Khalifa, na abertura da 10ª rodada (o 1º jogo do par, Al-Ahli 1-0 Al-Hala, foi na 1ª)"},
+        {"mandante": "Al-Hidd", "visitante": "Manama Club", "gm": 1, "gv": 0, "data": "2012-02-11", "rodada": 10,
+         "id": "155892",
+         "motivo": "kooora, notícia 155892 de 11/02/2012 (\"والحد يتخطى عقبة المنامة\"): 1-0, no mesmo dia e "
+                   "estádio, 10ª rodada (o 1º jogo do par, Manama Club 1-1 Al-Hidd, foi na 1ª)"},
+    ],
 }
