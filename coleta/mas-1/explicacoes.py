@@ -93,6 +93,17 @@ JOGO_CORRIGE: dict = {
         "data": "2017-05-09", "motivo": _DATA_3.format(a="2017", d="09/05/2017", r="10/05/2017")},
     ("2019", "2019-04-20", "Johor Darul Ta'zim", "PKNS"): {
         "data": "2019-04-20", "motivo": _DATA_3.format(a="2019", d="20/04/2019", r="19/04/2019")},
+    # parecer da revisão de 26/12/2026 (MAS1-018): a RSSSF dá o mesmo mandante nos dois jogos destes 4 pares; o arquivo
+    # dimos (malaysiafootball-dimos.blogspot.com, Liga Perdana 1997 e 1998, com o estádio) dá o outro mando, com a mesma
+    # data e o mesmo placar; com ele cada par fica com um jogo em cada casa
+    **{(t, d, m, v): {"mandante": v, "visitante": m, "gm": gv, "gv": gm,
+                      "motivo": f"a RSSSF (malay{t[2:]}) dá o {m} em casa nos dois jogos do par; o arquivo dimos dá "
+                                f"{v} {gv}-{gm} {m} ({est}), com a mesma data e o mesmo placar"}
+       for t, d, m, v, gm, gv, est in (
+           ("1997", "1997-08-09", "Brunei FA", "Kelantan", 1, 0, "Stadium Sultan Muhammad IV, Kota Bharu"),
+           ("1997", "1997-09-02", "Selangor", "Perak", 1, 2, "Stadium Perak, Ipoh"),
+           ("1998", "1998-04-04", "Brunei FA", "Olympic 2000", 0, 0, "Stadium Merdeka, Kuala Lumpur"),
+           ("1998", "1998-05-09", "Brunei FA", "Negeri Sembilan", 1, 1, "Stadium Tuanku Abdul Rahman, Paroi"))},
     # revisão de 16/12/2026 (MAS1-006): jogo da RSSSF (a lista de jogos dá 1-1). O Soccerway
     # (https://int.soccerway.com/malaysia/super-league-2001/results/) dá Melaka United 2-1 Kelantan, e com 2-1 o Kelantan
     # (11-5-6, 33-21) e o Melaka (6-4-12, 25-38) fecham com a tabela da própria RSSSF e com a da Wikipédia en

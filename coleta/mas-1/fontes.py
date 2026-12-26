@@ -146,9 +146,12 @@ def ogol(tp: str) -> list[dict]:
         if not re.match(r"^R\d+$", o.get("fase") or "") or o.get("gols_mandante") is None:
             continue
         m, v = (OGOL_CORRIGE.get((tp, n), {}).get("clube") or _c(n, tp) for n in (o["mandante"], o["visitante"]))
+        h = hora_local(o["data"], o.get("hora"))
+        # parecer da revisão de 26/12/2026 (RC5-218): a hora do ogol que cai no dia seguinte na Malásia sai, com a nota
+        obs = [f"sem hora: a do ogol ({o['hora']} de Brasília) cai no dia seguinte na Malásia (MAS1-016)"] if o.get("hora") and not h else []
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"],
-                           o["data"], "ogol", f"ogol:{o['id']}", hora=hora_local(o["data"], o.get("hora")),
-                           rodada=o.get("rodada"), secao=o.get("fase")))
+                           o["data"], "ogol", f"ogol:{o['id']}", hora=h,
+                           rodada=o.get("rodada"), secao=o.get("fase"), obs=obs))
     return saida
 
 

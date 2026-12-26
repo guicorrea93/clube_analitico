@@ -217,6 +217,8 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 
 - Formato: pontos corridos, 15 clubes.
 - Jogos: RSSSF.
+- Brunei FA x Kelantan (1997-08-09): corrigido: a RSSSF (malay97) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Kelantan 0-1 Brunei FA (Stadium Sultan Muhammad IV, Kota Bharu), com a mesma data e o mesmo placar.
+- Selangor x Perak (1997-09-02): corrigido: a RSSSF (malay97) dá o Selangor em casa nos dois jogos do par; o arquivo dimos dá Perak 2-1 Selangor (Stadium Perak, Ipoh), com a mesma data e o mesmo placar.
 - 40 jogos de rodada com vários dias na RSSSF ("[Apr 5,6]", "[23/24.03]") ficam sem data, com "data entre ..." na observação (D-228); nenhuma outra fonte dá o dia.
 - Artilheiro: Laszlo Repasi (Perak), 19.
 
@@ -224,6 +226,8 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
+- Brunei FA x Olympic 2000 (1998-04-04): corrigido: a RSSSF (malay98) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Olympic 2000 0-0 Brunei FA (Stadium Merdeka, Kuala Lumpur), com a mesma data e o mesmo placar.
+- Brunei FA x Negeri Sembilan (1998-05-09): corrigido: a RSSSF (malay98) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Negeri Sembilan 1-1 Brunei FA (Stadium Tuanku Abdul Rahman, Paroi), com a mesma data e o mesmo placar.
 - 35 jogos de rodada com vários dias na RSSSF ("[Apr 5,6]", "[23/24.03]") ficam sem data, com "data entre ..." na observação (D-228); nenhuma outra fonte dá o dia.
 
 ### 1999

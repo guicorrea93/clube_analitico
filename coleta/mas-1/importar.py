@@ -246,6 +246,9 @@ def edicao(of: dict) -> dict:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
+            if muda.get("mandante") == j["visitante"] and j.get("autores", "").count(";") == 1:   # o mando invertido (MAS1-018):
+                a, b = j["autores"].strip().strip("[]").split(";")                               # os autores trocam de lado
+                j["autores"] = f"{b.strip()}; {a.strip()}"
             j.update(muda, corrigido=bool(muda), data_fixa="data" in muda)
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
     if tab and all(x["jogos"] for x in tab):

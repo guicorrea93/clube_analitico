@@ -502,7 +502,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0148,1997,Liga,,22,1997-08-09,,Perak,Sri Pahang,3,0,,,,,,,RSSSF,malay97,,
 1997-0149,1997,Liga,,22,1997-08-09,,Sarawak,Terengganu,2,0,,,,,,,RSSSF,malay97,,
 1997-0150,1997,Liga,,22,1997-08-09,,Kedah Darul Aman,Melaka United,2,1,,,,,,,RSSSF,malay97,,
-1997-0151,1997,Liga,,22,1997-08-09,,Brunei FA,Kelantan,1,0,,,,,,,RSSSF,malay97,,
+1997-0151,1997,Liga,,22,1997-08-09,,Kelantan,Brunei FA,0,1,,,,,,,RSSSF,malay97,,"corrigido: a RSSSF (malay97) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Kelantan 0-1 Brunei FA (Stadium Sultan Muhammad IV, Kota Bharu), com a mesma data e o mesmo placar"
 1997-0152,1997,Liga,,23,1997-08-12,,Negeri Sembilan,Perlis,1,0,,,,,,,RSSSF,malay97,,
 1997-0153,1997,Liga,,23,1997-08-12,,Melaka United,Kuala Lumpur City,2,2,,,,,,,RSSSF,malay97,,
 1997-0154,1997,Liga,,23,1997-08-12,,Johor FA,Kedah Darul Aman,2,2,,,,,,,RSSSF,malay97,,
@@ -539,7 +539,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0185,1997,Liga,,27,1997-08-30,,Johor FA,Melaka United,3,0,,,awd,,,,RSSSF,malay97,,decidido fora de campo: placar dado (RSSSF: awarded 3-0; original score 2-4)
 1997-0186,1997,Liga,,27,1997-08-30,,Kelantan,Sarawak,3,1,,,,,,,RSSSF,malay97,,
 1997-0187,1997,Liga,,18,1997-09-02,,Penang,Terengganu,1,0,,,,,,,RSSSF,malay97,,
-1997-0188,1997,Liga,,24,1997-09-02,,Selangor,Perak,1,2,,,,,,,RSSSF,malay97,,
+1997-0188,1997,Liga,,24,1997-09-02,,Perak,Selangor,2,1,,,,,,,RSSSF,malay97,,"corrigido: a RSSSF (malay97) dá o Selangor em casa nos dois jogos do par; o arquivo dimos dá Perak 2-1 Selangor (Stadium Perak, Ipoh), com a mesma data e o mesmo placar"
 1997-0189,1997,Liga,,28,1997-09-06,,Selangor,Kelantan,3,0,,,,,,,RSSSF,malay97,,
 1997-0190,1997,Liga,,28,1997-09-06,,Kedah Darul Aman,Sabah,4,1,,,,,,,RSSSF,malay97,,
 1997-0191,1997,Liga,,28,1997-09-06,,Kuala Lumpur City,Penang,2,1,,,,,,,RSSSF,malay97,,
@@ -567,7 +567,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0003,1998,Liga,,1,1998-04-04,,Kedah Darul Aman,Kuala Lumpur City,5,1,,,,,,,RSSSF,malay98,,
 1998-0004,1998,Liga,,1,1998-04-04,,Negeri Sembilan,Penang,0,3,,,,,,,RSSSF,malay98,,
 1998-0005,1998,Liga,,1,1998-04-04,,Sabah,Sri Pahang,0,3,,,,,,,RSSSF,malay98,,
-1998-0006,1998,Liga,,1,1998-04-04,,Brunei FA,Olympic 2000,0,0,,,,,,,RSSSF,malay98,,
+1998-0006,1998,Liga,,1,1998-04-04,,Olympic 2000,Brunei FA,0,0,,,,,,,RSSSF,malay98,,"corrigido: a RSSSF (malay98) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Olympic 2000 0-0 Brunei FA (Stadium Merdeka, Kuala Lumpur), com a mesma data e o mesmo placar"
 1998-0007,1998,Liga,,2,,,Olympic 2000,Perak,0,1,,,,,,,RSSSF,malay98,,data entre 10 e 11/04 (a página dá só o intervalo)
 1998-0008,1998,Liga,,2,,,Perlis,Kedah Darul Aman,4,1,,,,,,,RSSSF,malay98,,data entre 10 e 11/04 (a página dá só o intervalo)
 1998-0009,1998,Liga,,2,,,Kuala Lumpur City,Negeri Sembilan,1,1,,,,,,,RSSSF,malay98,,data entre 10 e 11/04 (a página dá só o intervalo)
@@ -599,7 +599,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0035,1998,Liga,,6,,,Perak,Sabah,0,0,,,,,,,RSSSF,malay98,,data entre 1 e 2/05 (a página dá só o intervalo)
 1998-0036,1998,Liga,,6,,,Kedah Darul Aman,Negeri Sembilan,1,0,,,,,,,RSSSF,malay98,,data entre 1 e 2/05 (a página dá só o intervalo)
 1998-0037,1998,Liga,,7,1998-05-09,,Sarawak,Perak,0,0,,,,,,,RSSSF,malay98,,
-1998-0038,1998,Liga,,7,1998-05-09,,Brunei FA,Negeri Sembilan,1,1,,,,,,,RSSSF,malay98,,
+1998-0038,1998,Liga,,7,1998-05-09,,Negeri Sembilan,Brunei FA,1,1,,,,,,,RSSSF,malay98,,"corrigido: a RSSSF (malay98) dá o Brunei FA em casa nos dois jogos do par; o arquivo dimos dá Negeri Sembilan 1-1 Brunei FA (Stadium Tuanku Abdul Rahman, Paroi), com a mesma data e o mesmo placar"
 1998-0039,1998,Liga,,7,1998-05-09,,Sabah,Kedah Darul Aman,2,1,,,,,,,RSSSF,malay98,,
 1998-0040,1998,Liga,,7,1998-05-09,,Penang,Kuala Lumpur City,2,1,,,,,,,RSSSF,malay98,,
 1998-0041,1998,Liga,,7,1998-05-09,,Selangor,Olympic 2000,3,3,,,,,,,RSSSF,malay98,,
@@ -3121,7 +3121,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0045,2016,Liga,,8,2016-04-20,21:00,T-Team,Kedah Darul Aman,4,1,,,,,,4120,ogol,ogol:4890149,,
 2016-0046,2016,Liga,,8,2016-04-20,21:00,Sri Pahang,Kelantan,4,3,,,,,,5634,ogol,ogol:4890151,,
 2016-0047,2016,Liga,,8,2016-04-20,21:00,Felda United,PDRM,4,0,,,,,,3567,ogol,ogol:4890152,,
-2016-0048,2016,Liga,,15,2016-04-20,,Johor Darul Ta'zim,Sarawak,5,2,,,,,,13860,ogol,ogol:4890191,,data da RSSSF (o ogol dá 2016-04-21)
+2016-0048,2016,Liga,,15,2016-04-20,,Johor Darul Ta'zim,Sarawak,5,2,,,,,,13860,ogol,ogol:4890191,,sem hora: a do ogol (20:00 de Brasília) cai no dia seguinte na Malásia (MAS1-016); data da RSSSF (o ogol dá 2016-04-21)
 2016-0049,2016,Liga,,9,2016-04-23,20:15,Sarawak,Sri Pahang,1,1,,,,,,,ogol,ogol:4890155,,
 2016-0050,2016,Liga,,9,2016-04-23,21:00,PDRM,Selangor,0,0,,,,,,2000,ogol,ogol:4890153,,
 2016-0051,2016,Liga,,9,2016-04-23,21:00,Kelantan,Terengganu,3,0,,,,,,3315,ogol,ogol:4890154,,
