@@ -162,7 +162,7 @@ transfermarkt só mostra os vermelhos nas páginas de rodada; os amarelos ficam 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - Air Force United x Bangkok United (2004-02-27): corrigido: o Soccerway (thai-league-1-2003-2004) dá Bangkok United 3-0 Air Force United na mesma data; a RSSSF repete o mandante do outro jogo do par (THA1-006).
-- Thailand Tobacco Monopoly x Air Force United (data entre 7 e 11/03): corrigido: data do Soccerway (thai-league-1-2003-2004: TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00); a RSSSF dá só o intervalo "[Mar 7-11?]" ("date replay unknown") para o replay do jogo abandonado em 06/03 (D-228).
+- Thailand Tobacco Monopoly x Air Force United (data entre 7 e 11/03): corrigido: data entre 7 e 11/03 (a página dá só o intervalo; dia do Soccerway): a RSSSF dá "[Mar 7-11?]" ("date replay unknown") para o replay do jogo abandonado em 06/03; o Soccerway (thai-league-1-2003-2004) dá TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00 (D-228 e D-245).
 - Artilheiro: Vimol Jankam (Super Power Samut Prakan), 14.
 
 ### 2004/05

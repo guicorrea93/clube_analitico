@@ -190,12 +190,12 @@ for _k, _c in ((("1996/97", "1997-01-08", "TOT", "Bangkok Bank"), None), (("1996
 
 # D-228 (25/12/2026): a RSSSF (thai04) dá o replay do jogo abandonado em 06/03/2004 (0-0 aos 24', falta de luz) só com o
 # intervalo "[Mar 7-11?]" ("date replay unknown"); o Soccerway (cache da revisão, data/cache/revisao/THA1/
-# sw_2003-2004.html) dá o dia exato, com o mesmo par e o mesmo placar: fica o dia (não é caso de data vazia)
+# sw_2003-2004.html) dá o dia exato, com o mesmo par e o mesmo placar: fica o dia, com a nota (D-245, 26/12/2026)
 JOGO_CORRIGE[("2003/04", "2004-03-07", "Thailand Tobacco Monopoly", "Air Force United")] = {
     "fonte": "RSSSF", "data": "2004-03-11",
-    "motivo": "data do Soccerway (thai-league-1-2003-2004: TTM Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00); a "
-              "RSSSF dá só o intervalo \"[Mar 7-11?]\" (\"date replay unknown\") para o replay do jogo abandonado em 06/03 "
-              "(D-228)"}
+    "motivo": "data entre 7 e 11/03 (a página dá só o intervalo; dia do Soccerway): a RSSSF dá \"[Mar 7-11?]\" (\"date "
+              "replay unknown\") para o replay do jogo abandonado em 06/03; o Soccerway (thai-league-1-2003-2004) dá TTM "
+              "Chiangmai 0-0 Air Force Central em 11/03/2004, 20:00 (D-228 e D-245)"}
 
 TABELA_RSSSF = {
     "1996/97": "A tabela da RSSSF não fecha (848 gols marcados e 857 sofridos; a própria RSSSF avisa: \"total GD -5 "
