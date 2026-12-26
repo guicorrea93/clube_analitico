@@ -170,7 +170,8 @@
 "a RSSSF tem só o topo da tabela depois da 17ª rodada (sem os gols; do 3º ao 5º, só os pontos) e parte dos jogos; os 4 primeiros no playoff; Siem Reap Province e Kandal Province rebaixados",
 "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 5 pares (a página tem parte dos jogos e não diz o mando): fica como na RSSSF",
 "primeira fase: 26 jogos na RSSSF (a página não tem os outros)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)",
+"7 jogo(s) com só o intervalo de datas na página (\"[Jul 16,17]\"): sem data, com a nota \"data entre ...\" na observação do jogo (D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -181,7 +182,8 @@
 "difs": [],
 "obs": [
 "a liga parou em abril e voltou em 2 de setembro (\"a power struggle within the CFA which led to a temporary suspension by the AFC\") e foi encurtada para 9 rodadas, em vez de 18; a RSSSF tem os jogos e a tabela das 4 primeiras rodadas e a ordem dos 4 primeiros no fim (\"Top Final Table\"); semifinais e final",
-"classificação: campeão e vice pela final, os eliminados do playoff pela posição na primeira fase, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff); sem os números (a tabela da RSSSF é a da 4ª rodada; a ordem do topo pela \"Top Final Table\" e a do resto pela tabela da 4ª rodada)"
+"classificação: campeão e vice pela final, os eliminados do playoff pela posição na primeira fase, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff); sem os números (a tabela da RSSSF é a da 4ª rodada; a ordem do topo pela \"Top Final Table\" e a do resto pela tabela da 4ª rodada)",
+"14 jogo(s) com só o intervalo de datas na página (\"[Jul 16,17]\"): sem data, com a nota \"data entre ...\" na observação do jogo (D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -203,7 +205,8 @@
 "difs": [],
 "obs": [
 "a RSSSF tem 75 dos 90 jogos (os outros sem placar: \"bt\", \"lt\", \"drw\"; alguns placares sem o hífen, \"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel",
-"a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável"
+"a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável",
+"12 jogo(s) com só o intervalo de datas na página (\"[Jul 16,17]\"): sem data, com a nota \"data entre ...\" na observação do jogo (D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -213,7 +216,7 @@
 "temporada": "2009",
 "difs": [],
 "obs": [
-"a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável",
+"a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável; o globalsportsarchive (conferido em 26/12/2026) dá os mesmos 90 jogos, com o mesmo mando e a mesma data (cópia da RSSSF: não decide)",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff)"
 ],
 "conf": {},
@@ -239,7 +242,8 @@
 "temporada": "2011",
 "difs": [],
 "obs": [
-"o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável"
+"o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável; o Soccerway e o globalsportsarchive (conferidos em 26/12/2026) dão os mesmos 90 jogos com o mesmo mando (os mesmos 20 pares repetidos): não decidem",
+"Phnom Penh Crown x Nagaworld (2011-08-04): corrigido: data 04/09/2011 (o ogol dá 04/08): é a 18ª rodada, a última, de 31/08 a 04/09, no próprio ogol; o Soccerway (rodada 17, 04/09 às 15h) e o globalsportsarchive (rodada 18, 04/09) dão 04/09, com o mesmo placar (3-3); em 04/08 o Phnom Penh Crown jogaria 2 dias antes do jogo de 06/08 (pendências de fonte, 26/12/2026)"
 ],
 "conf": {},
 "fonte_jogos": "ogol",
@@ -320,7 +324,7 @@
 "2014-07-27 Boeung Ket 1-2 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 2-1 Boeung Ket)"
 ],
 "obs": [
-"o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a matriz de resultados: fica o mando da RSSSF",
+"o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a matriz de resultados: fica o mando da RSSSF. O Soccerway (105 jogos, só o fim da temporada) e o globalsportsarchive (os 132) dão o mando do ogol (22 e 32 jogos trocados; conferidos em 26/12/2026); o Soccerway copia a base do ogol (em 2010 os dois chamam o Wat Phnom de \"Chhlam Sakmut\"), e os dois repetem o mandante em 7 e 9 pares; na RSSSF (com os 6 jogos do ogol) só 1 par repete: fica a RSSSF",
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
 "6 jogo(s) com o mando do ogol (a RSSSF dá o mesmo mandante nos dois jogos do par)"
 ],

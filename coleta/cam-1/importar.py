@@ -11,7 +11,13 @@
 - Classificação: a tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas
   e a primeira fase; nas acumuladas, os grupos e o resto da fase regular.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
-  placares; os placares que ficam contra a matriz de resultados da Wikipédia (2016 em diante).
+  placares; os placares que ficam contra a matriz de resultados da Wikipédia (2016 em diante). O Soccerway e o
+  globalsportsarchive (conferir_sw_gsa.py, 26/12/2026) não decidem o mando de 2009, 2011 e 2014 (copiam a RSSSF ou o
+  ogol); dão a data de um jogo de 2011 (explicacoes.JOGO_CORRIGE; o jogo fica na ordem e no id da data antiga).
+- D-228 (25/12/2026): jogo sob cabeçalho de vários dias da RSSSF ("Round 6 [Jul 16,17]", "[Jul 25-Aug 1]") fica sem data,
+  com "data entre 16 e 17/07 (a página dá só o intervalo)" na observação; com o dia pelo ogol (o mesmo par e placar,
+  dentro do intervalo) quando houver. O 1º dia fica só por dentro (a ordem e os ids dos jogos não mudam). 33 jogos: 2005
+  (7), 2006 (14) e 2008 (12); de 2009 em diante as páginas não têm intervalo.
 
 Uso: python coleta/cam-1/importar.py [temporada ...]   (ex.: 2009 2011)
 """
@@ -32,7 +38,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_cam import CLUBES, clube  # noqa: E402
 from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE, TABELA_RSSSF, TEXTO_TEMPORADA  # noqa: E402
-from ler_rsssf import anos  # noqa: E402
+from ler_rsssf import anos, entre  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "cam-1"
@@ -201,6 +207,8 @@ def edicao(of: dict) -> dict:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
+            if "data" in muda:   # a ordem (e o id) do jogo fica a da data antiga
+                j["data_ordem"] = j["data"]
             j.update(muda, corrigido=bool(muda))
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
     # a tabela que confere os jogos da fase "Liga"
@@ -596,6 +604,19 @@ def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
             w.writerow({k: ("" if l.get(k) is None else l.get(k)) for k in campos})
 
 
+_OGOL_TODOS: dict = {}
+
+
+def dia_no_intervalo(tp: str, j: dict) -> str | None:
+    """D-228: o dia do jogo pelo ogol (o mesmo par e placar, dentro do intervalo do cabeçalho da RSSSF), ou None."""
+    if tp not in _OGOL_TODOS:
+        _OGOL_TODOS[tp] = F.ogol(tp, so_liga=False)
+    d1, d2 = j["entre"]
+    dias = {o["data"] for o in _OGOL_TODOS[tp] if (o["mandante"], o["visitante"], o["gm"], o["gv"]) ==
+            (j["mandante"], j["visitante"], j["gm"], j["gv"]) and o["data"] and d1 <= o["data"] <= d2}
+    return dias.pop() if len(dias) == 1 else None
+
+
 def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     # os nomes da RSSSF e da Wikipédia, sem o patrocinador ("CELL Card", "Metfone"): o campeonato nacional (1982 a 2002),
     # a C-League (Cambodian League, de 2005 a 2021) e a Cambodian Premier League (de 2022 em diante)
@@ -623,6 +644,10 @@ def main() -> None:
         ini, fim = anos(tp)
         # os clubes da lista de campeões (os de 1982 a 1999 só estão nela)
         usados |= {c for c in (of["campeao"], of.get("vice"), of.get("co_campeao")) if c}
+        n228 = sum(1 for j in r["jogos"] if j.get("entre"))
+        if n228:
+            r["obs"].append(f"{n228} jogo(s) com só o intervalo de datas na página (\"[Jul 16,17]\"): sem data, com a nota "
+                            "\"data entre ...\" na observação do jogo (D-228)")
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "",
@@ -637,10 +662,18 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
+            data = j["data"]
+            if j.get("entre"):   # D-228: o 1º dia fica só por dentro (a ordem); o pacote grava a data vazia
+                dia = dia_no_intervalo(tp, j)
+                data = dia
+                obs.append(entre(*j["entre"]) if not dia else
+                           entre(*j["entre"]).replace(" (a página dá só o intervalo)", "") + " na página; o dia é o do ogol (o mesmo "
+                           "jogo, com o mesmo placar)")
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:
@@ -656,7 +689,7 @@ def main() -> None:
                 if not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

@@ -39,7 +39,11 @@ acesso.
 **Fontes:** RSSSF (`data/coleta/cam-1/rsssf/`, pasta `tablesc/`: uma página por temporada de 2000 em diante, menos
 2001; tabela e jogos com a data; autores em 2005 e de 2007 a 2010); ogol (competição "liga-camboja", jogos de 2010 em
 diante, `data/coleta/cam-1/ogol/` e `data/cache/ogol-cam-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela
-e, de 2016 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/cam-1/wikipedia/`).
+e, de 2016 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/cam-1/wikipedia/`). Conferidos em
+26/12/2026 (`coleta/cam-1/conferir_sw_gsa.py`): o Soccerway (desde 2010, os ~105 últimos jogos de cada temporada) e o
+globalsportsarchive (os jogos de 2009 em diante; 2006 a 2008 sem jogos): não decidem o mando de 2009, 2011 e 2014 (o de
+2009 copia a RSSSF; os de 2011 e 2014 dão o mando do ogol) e corrigem a data de Phnom Penh Crown 3-3 Nagaworld de 2011
+(04/09, não 04/08).
 
 **Clubes:** {n_cl}, todos do Camboja. Nome atual, sem o patrocinador ("Tiffy Army", "Metfone") e sem o "FC";
 "Military Police de Phnom Penh" (o nome já é de um clube de Uganda). Identidade pela regra D-29 a, pelos artigos dos
@@ -52,12 +56,14 @@ campeão de 2000) = National Police Commissary = Ministry of Interior FA; Angkor
 Tiger (mudou para Siem Reap em 2017); Khemara Keila = Khemara/Khemera; Wat Phnom = Spark; Post Tel = Intry Kraham Post;
 Western Phnom Penh = Western University; Asia Euro United = Asia Euro University; Kampong Cham (2019) = Kampong Cham
 Province (campeão de 1988; a confirmar). Separados: Prey Veng Province (2000) ≠ Prey Veng (2020); Khmer Empire ≠ Phnom
-Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa. Os campeões de
+Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa; Wat Phnom ≠
+Chhlam Samuth (confirmado em 26/12/2026). Os campeões de
 1982 a 1999 com nome de ministério ou de órgão (Ministry of Commerce, Ministry of Health, Ministry of Transports,
 Department of Municipal Constructions, Civil Aviation, Body Guards Club, Royal Dolphins) ficam com um cadastro cada.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora
-(o jogo de novo entra); data em faixa ("[Jul 9-12]") fica vazia. Jogos: a RSSSF; o ogol em 2011 e na primeira fase de
+(o jogo de novo entra); data em intervalo ("[Jul 9-12]", "Round 6 [Jul 16,17]") fica vazia, com "data entre ..." na
+observação (D-228: {n228}). Jogos: a RSSSF; o ogol em 2011 e na primeira fase de
 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na
 primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos
@@ -85,7 +91,9 @@ def main() -> None:
     por = Counter(p["temporada"] for p in part)
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
-    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+    d228 = Counter(p["temporada"] for p in part if "data entre" in p["observacao"])
+    n228 = f"{sum(d228.values())} jogos, " + ", ".join(f"{t} {n}" for t, n in sorted(d228.items())) if d228 else "nenhum jogo"
+    out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n228=n228,
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

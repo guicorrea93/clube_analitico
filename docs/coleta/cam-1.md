@@ -22,7 +22,11 @@ acesso.
 **Fontes:** RSSSF (`data/coleta/cam-1/rsssf/`, pasta `tablesc/`: uma página por temporada de 2000 em diante, menos
 2001; tabela e jogos com a data; autores em 2005 e de 2007 a 2010); ogol (competição "liga-camboja", jogos de 2010 em
 diante, `data/coleta/cam-1/ogol/` e `data/cache/ogol-cam-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela
-e, de 2016 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/cam-1/wikipedia/`).
+e, de 2016 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/cam-1/wikipedia/`). Conferidos em
+26/12/2026 (`coleta/cam-1/conferir_sw_gsa.py`): o Soccerway (desde 2010, os ~105 últimos jogos de cada temporada) e o
+globalsportsarchive (os jogos de 2009 em diante; 2006 a 2008 sem jogos): não decidem o mando de 2009, 2011 e 2014 (o de
+2009 copia a RSSSF; os de 2011 e 2014 dão o mando do ogol) e corrigem a data de Phnom Penh Crown 3-3 Nagaworld de 2011
+(04/09, não 04/08).
 
 **Clubes:** 53, todos do Camboja. Nome atual, sem o patrocinador ("Tiffy Army", "Metfone") e sem o "FC";
 "Military Police de Phnom Penh" (o nome já é de um clube de Uganda). Identidade pela regra D-29 a, pelos artigos dos
@@ -35,12 +39,14 @@ campeão de 2000) = National Police Commissary = Ministry of Interior FA; Angkor
 Tiger (mudou para Siem Reap em 2017); Khemara Keila = Khemara/Khemera; Wat Phnom = Spark; Post Tel = Intry Kraham Post;
 Western Phnom Penh = Western University; Asia Euro United = Asia Euro University; Kampong Cham (2019) = Kampong Cham
 Province (campeão de 1988; a confirmar). Separados: Prey Veng Province (2000) ≠ Prey Veng (2020); Khmer Empire ≠ Phnom
-Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa. Os campeões de
+Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa; Wat Phnom ≠
+Chhlam Samuth (confirmado em 26/12/2026). Os campeões de
 1982 a 1999 com nome de ministério ou de órgão (Ministry of Commerce, Ministry of Health, Ministry of Transports,
 Department of Municipal Constructions, Civil Aviation, Body Guards Club, Royal Dolphins) ficam com um cadastro cada.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora
-(o jogo de novo entra); data em faixa ("[Jul 9-12]") fica vazia. Jogos: a RSSSF; o ogol em 2011 e na primeira fase de
+(o jogo de novo entra); data em intervalo ("[Jul 9-12]", "Round 6 [Jul 16,17]") fica vazia, com "data entre ..." na
+observação (D-228: 33 jogos, 2005 7, 2006 14, 2008 12). Jogos: a RSSSF; o ogol em 2011 e na primeira fase de
 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na
 primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos
@@ -211,6 +217,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 5 pares (a página tem parte dos jogos e não diz o mando): fica como na RSSSF.
 - primeira fase: 26 jogos na RSSSF (a página não tem os outros).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff).
+- 7 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
 
 ### 2006
 
@@ -218,6 +225,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - Jogos: RSSSF.
 - a liga parou em abril e voltou em 2 de setembro ("a power struggle within the CFA which led to a temporary suspension by the AFC") e foi encurtada para 9 rodadas, em vez de 18; a RSSSF tem os jogos e a tabela das 4 primeiras rodadas e a ordem dos 4 primeiros no fim ("Top Final Table"); semifinais e final.
 - classificação: campeão e vice pela final, os eliminados do playoff pela posição na primeira fase, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff); sem os números (a tabela da RSSSF é a da 4ª rodada; a ordem do topo pela "Top Final Table" e a do resto pela tabela da 4ª rodada).
+- 14 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
 
 ### 2007
 
@@ -232,12 +240,13 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - Jogos: RSSSF.
 - a RSSSF tem 75 dos 90 jogos (os outros sem placar: "bt", "lt", "drw"; alguns placares sem o hífen, "12" é 1-2) e a tabela final com os gols dos jogos conhecidos ("[*i] missing goals i matches"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel.
 - a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável.
+- 12 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
 
 ### 2009
 
 - Formato: primeira fase em pontos corridos (10 clubes) e playoff dos 4 primeiros.
 - Jogos: RSSSF.
-- a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável.
+- a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável; o globalsportsarchive (conferido em 26/12/2026) dá os mesmos 90 jogos, com o mesmo mando e a mesma data (cópia da RSSSF: não decide).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff).
 
 ### 2010
@@ -251,7 +260,8 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: ogol.
-- o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável.
+- o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável; o Soccerway e o globalsportsarchive (conferidos em 26/12/2026) dão os mesmos 90 jogos com o mesmo mando (os mesmos 20 pares repetidos): não decidem.
+- Phnom Penh Crown x Nagaworld (2011-08-04): corrigido: data 04/09/2011 (o ogol dá 04/08): é a 18ª rodada, a última, de 31/08 a 04/09, no próprio ogol; o Soccerway (rodada 17, 04/09 às 15h) e o globalsportsarchive (rodada 18, 04/09) dão 04/09, com o mesmo placar (3-3); em 04/08 o Phnom Penh Crown jogaria 2 dias antes do jogo de 06/08 (pendências de fonte, 26/12/2026).
 
 ### 2012
 
@@ -275,7 +285,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
-- o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a matriz de resultados: fica o mando da RSSSF.
+- o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a matriz de resultados: fica o mando da RSSSF. O Soccerway (105 jogos, só o fim da temporada) e o globalsportsarchive (os 132) dão o mando do ogol (22 e 32 jogos trocados; conferidos em 26/12/2026); o Soccerway copia a base do ogol (em 2010 os dois chamam o Wat Phnom de "Chhlam Sakmut"), e os dois repetem o mandante em 7 e 9 pares; na RSSSF (com os 6 jogos do ogol) só 1 par repete: fica a RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - 6 jogo(s) com o mando do ogol (a RSSSF dá o mesmo mandante nos dois jogos do par).
 - ogol: 101 placares iguais, 0 diferentes.

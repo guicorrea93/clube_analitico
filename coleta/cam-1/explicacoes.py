@@ -31,7 +31,13 @@ OGOL_CORRIGE: dict = {
                                 "RSSSF"},
 }
 AWD: dict = {}
-JOGO_CORRIGE: dict = {}
+JOGO_CORRIGE: dict = {
+    ("2011", "2011-08-04", "Phnom Penh Crown", "Nagaworld"): {
+        "data": "2011-09-04",
+        "motivo": "data 04/09/2011 (o ogol dá 04/08): é a 18ª rodada, a última, de 31/08 a 04/09, no próprio ogol; o "
+                  "Soccerway (rodada 17, 04/09 às 15h) e o globalsportsarchive (rodada 18, 04/09) dão 04/09, com o mesmo placar "
+                  "(3-3); em 04/08 o Phnom Penh Crown jogaria 2 dias antes do jogo de 06/08 (pendências de fonte, 26/12/2026)"},
+}
 AWD_SEM_GOLS: set = set()
 TABELA_RSSSF: dict = {
     "2005/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 5 pares (a página tem parte dos jogos e não "
@@ -39,13 +45,20 @@ TABELA_RSSSF: dict = {
     "2008/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o "
                   "ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável",
     "2009/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os "
-                  "jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável",
+                  "jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável; o "
+                  "globalsportsarchive (conferido em 26/12/2026) dá os mesmos 90 jogos, com o mesmo mando e a mesma data (cópia "
+                  "da RSSSF: não decide)",
     "2011/mando": "o ogol (a única fonte com os jogos) dá o mesmo clube como mandante nos dois turnos em 20 dos 45 pares; a "
-                  "Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável",
+                  "Wikipédia de 2011 não tem a matriz de resultados: fica como no ogol, e o mando não é confiável; o Soccerway "
+                  "e o globalsportsarchive (conferidos em 26/12/2026) dão os mesmos 90 jogos com o mesmo mando (os mesmos 20 "
+                  "pares repetidos): não decidem",
     "2012": "o ogol dá Preah Khan Reach 4-3 Police Commissary na disputa do 3º lugar e a RSSSF e a Wikipédia, 4-2: fica o da "
             "RSSSF; a final no ogol vem com o mando trocado (Nagaworld 1-3 Boeung Ket, como na Wikipédia)",
     "2014": "o ogol dá 37 jogos com o mando trocado (o mesmo placar, invertido, no mesmo dia); a Wikipédia de 2014 não tem a "
-            "matriz de resultados: fica o mando da RSSSF",
+            "matriz de resultados: fica o mando da RSSSF. O Soccerway (105 jogos, só o fim da temporada) e o "
+            "globalsportsarchive (os 132) dão o mando do ogol (22 e 32 jogos trocados; conferidos em 26/12/2026); o Soccerway "
+            "copia a base do ogol (em 2010 os dois chamam o Wat Phnom de \"Chhlam Sakmut\"), e os dois repetem o mandante em 7 "
+            "e 9 pares; na RSSSF (com os 6 jogos do ogol) só 1 par repete: fica a RSSSF",
     "2015": "a tabela da Wikipédia tem 1 ou 2 gols de diferença em 4 clubes; a da RSSSF fecha com os jogos dela, e o ogol dá "
             "os mesmos 140 placares: fica a RSSSF",
     "2016": "a tabela da Wikipédia dá 15 gols pró ao Asia Euro United, e a matriz de resultados dela, 16, como a RSSSF",

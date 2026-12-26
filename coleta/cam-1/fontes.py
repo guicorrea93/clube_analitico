@@ -80,7 +80,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         rod = re.match(r"(?i)round\s+(\d+)", j["secao"])
         saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico,
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
-                           secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
+                           secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"), entre=j.get("entre"),
                            prorrogacao=bool(re.search(r"(?i)\baet\b", j["obs"]))))
         if nota:
             saida[-1]["obs"].append("RSSSF: " + nota)

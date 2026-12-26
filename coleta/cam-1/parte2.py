@@ -155,6 +155,7 @@ def _mata_mata(tp: str, f: dict, p: dict, fid: str) -> list[dict]:
             publico = F._publico(x["linha"])[0]
         j = F._novo(m, v, x["gm"], x["gv"], x["data"], "RSSSF", fid, fase=f["fase"], perna=perna, publico=publico,
                     autores=autores, obs_fonte=x["obs"], secao=x["secao"], awd=x.get("awd", False), campo=x.get("campo"),
+                    entre=x.get("entre"),
                     prorrogacao=bool(re.search(r"(?i)\baet\b|extra time", txt)))   # "[5-3 pen]" sem "aet": direto aos pênaltis
         if pen:
             j["pm"], j["pv"] = int(pen.group(1)), int(pen.group(2))

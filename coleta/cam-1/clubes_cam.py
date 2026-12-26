@@ -40,7 +40,11 @@ campeões da RSSSF (rsssf/cambodchamp.html, que conta os títulos juntos onde di
   Tiger (2018); mudou para Siem Reap em 2017 (regra 1). O ogol chama de "Cambodia Tiger" na 2023/24;
 - Build Bright United = Build Bright University (até 2007; RSSSF: "were renamed"); extinto em 2016;
 - Post Tel = Intry Kraham Post (RSSSF: "renamed Post-Tel FC early August 2008") = Post Tel Club (2009);
-- Wat Phnom = Spark FC (RSSSF: "Wat Phnom formerly known as Spark");
+- Wat Phnom = Spark FC (RSSSF: "Wat Phnom formerly known as Spark"). Wat Phnom ≠ Chhlam Samuth (confirmado em
+  26/12/2026, sem mudança): a RSSSF de 2010 dá o Wat Phnom "Relegated" (9º) e o Chhlam Samuth entra em 2011; o
+  globalsportsarchive tem os dois com códigos diferentes (Wat Phnom 14223 em 2009 e 2010, Chhlam Samuth 14220 em 2011);
+  a Wikipédia (Say Piseth) dá o jogador no Chhlam Samuth de 2008 a 2010, emprestado ao Wat Phnom em 2010. O nome
+  "Chhlam Sakmut" que o ogol e o Soccerway dão ao Wat Phnom de 2010 é erro deles (explicacoes.OGOL_CORRIGE);
 - Chhma Khmao = Intry Bopear (RSSSF: "promoted side Intry Bopear were renamed Chhma Khmao");
 - Asia Euro United = Asia Euro University (2013-2014; o clube da universidade; "Asia Europe University" no ogol);
 - Western Phnom Penh = Western University (até 2014) = "Sparta" (ogol 2015; o artigo: "formerly known as Western Uni.
@@ -50,7 +54,11 @@ campeões da RSSSF (rsssf/cambodchamp.html, que conta os títulos juntos onde di
 - Royal Navy = Kangtorp Choeung Tek (2000; RSSSF: "= Navy");
 - Siem Reap Province: o "Siem Reap" de 2000 e o de 2005 (o time da província);
 - Kampong Cham (2019) = Kampong Cham Province (campeão de 1988): a lista de campeões da Wikipédia liga o título de 1988
-  ao Kampong Cham FC (a confirmar: os dois são o time da província);
+  ao Kampong Cham FC (a confirmar: os dois são o time da província; "Klœ̆b Băltoăt Khétt Kâmpóng Cham", o clube da
+  província, convidado pela FFC em 2019). Sem fonte depois das pesquisas de 24/12 e 26/12/2026: o artigo do clube (sem
+  fundação nem história), a Wikipédia khmer (só a lista de campeões, que cita o globalsportsarchive), o
+  globalsportsarchive (campeões só de 2007 em diante), o cncc-football.com e o cambodianfootball.com no Web Archive
+  (data/cache/ident-cam-1/) e a RSSSF (só "Kampong Cham Province" na lista e o "Kompong Cham" da Division A1 de 2009);
 - separados: Prey Veng Province (2000, o time da província) ≠ Prey Veng (fundado em 2020, extinto em 2024); Khmer
   Empire ≠ Phnom Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa
   (a Gendarmaria; o redirecionamento da Wikipédia para o artigo do MOI não tem texto que ligue os dois).

@@ -24,13 +24,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0019,2005,Primeira fase,,5,2005-07-13,,Royal Cambodian Armed Forces,Nagaworld,1,1,,,,,,,RSSSF,cambod05,,
 2005-0020,2005,Primeira fase,,5,2005-07-13,,Phnom Penh Crown,Kandal Province,11,3,,,,,,,RSSSF,cambod05,,
 2005-0021,2005,Primeira fase,,5,2005-07-13,,Military Police de Phnom Penh,Siem Reap Province,6,0,,,,,,,RSSSF,cambod05,,
-2005-0022,2005,Primeira fase,,6,2005-07-16,,Phnom Penh Crown,General Logistics,5,2,,,,,,,RSSSF,cambod05,,
-2005-0023,2005,Primeira fase,,6,2005-07-16,,Khemara Keila,Nagaworld,1,1,,,,,,,RSSSF,cambod05,,
-2005-0024,2005,Primeira fase,,6,2005-07-16,,Military Police de Phnom Penh,Koh Kong Province,3,1,,,,,,,RSSSF,cambod05,,
-2005-0025,2005,Primeira fase,,6,2005-07-16,,Kandal Province,Siem Reap Province,5,2,,,,,,,RSSSF,cambod05,,
-2005-0026,2005,Primeira fase,,6,2005-07-16,,Royal Navy,Royal Cambodian Armed Forces,2,2,,,,,,,RSSSF,cambod05,,
-2005-0027,2005,Semifinais,,,2005-10-05,,Phnom Penh Crown,Nagaworld,4,2,,,,,,,RSSSF,cambod05,,
-2005-0028,2005,Semifinais,,,2005-10-05,,Khemara Keila,Military Police de Phnom Penh,2,1,,,,,,,RSSSF,cambod05,,
+2005-0022,2005,Primeira fase,,6,,,Phnom Penh Crown,General Logistics,5,2,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
+2005-0023,2005,Primeira fase,,6,,,Khemara Keila,Nagaworld,1,1,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
+2005-0024,2005,Primeira fase,,6,,,Military Police de Phnom Penh,Koh Kong Province,3,1,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
+2005-0025,2005,Primeira fase,,6,,,Kandal Province,Siem Reap Province,5,2,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
+2005-0026,2005,Primeira fase,,6,,,Royal Navy,Royal Cambodian Armed Forces,2,2,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
+2005-0027,2005,Semifinais,,,,,Phnom Penh Crown,Nagaworld,4,2,,,,,,,RSSSF,cambod05,,data entre 5 e 6/10 (a página dá só o intervalo)
+2005-0028,2005,Semifinais,,,,,Khemara Keila,Military Police de Phnom Penh,2,1,,,,,,,RSSSF,cambod05,,data entre 5 e 6/10 (a página dá só o intervalo)
 2005-0029,2005,Disputa do 3º lugar,,,,,Military Police de Phnom Penh,Nagaworld,3,0,,,,,,,RSSSF,cambod05,,
 2005-0030,2005,Final,,,2005-10-09,,Khemara Keila,Phnom Penh Crown,3,0,,,,,,,RSSSF,cambod05,,
 2006-0001,2006,Primeira fase,,1,2006-03-04,,Khemara Keila,Phnom Penh Crown,1,1,,,,,,,RSSSF,cambod06,,
@@ -38,20 +38,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0003,2006,Primeira fase,,1,2006-03-04,,Koh Kong Province,General Logistics,2,0,,,,,,,RSSSF,cambod06,,
 2006-0004,2006,Primeira fase,,1,2006-03-04,,Keila Rith,Khmer Empire,5,1,,,,,,,RSSSF,cambod06,,
 2006-0005,2006,Primeira fase,,1,2006-03-04,,Nagaworld,Military Police de Phnom Penh,4,4,,,,,,,RSSSF,cambod06,,
-2006-0006,2006,Primeira fase,,2,2006-03-11,,Keila Rith,Koh Kong Province,3,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0007,2006,Primeira fase,,2,2006-03-11,,General Logistics,Nagaworld,1,4,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0008,2006,Primeira fase,,2,2006-03-11,,Phnom Penh Crown,Military Police de Phnom Penh,2,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0009,2006,Primeira fase,,2,2006-03-11,,Khemara Keila,Royal Cambodian Armed Forces,4,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0010,2006,Primeira fase,,3,2006-03-18,,Khemara Keila,Khmer Empire,9,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0011,2006,Primeira fase,,3,2006-03-18,,Nagaworld,Keila Rith,2,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0012,2006,Primeira fase,,3,2006-03-18,,Phnom Penh Crown,Royal Cambodian Armed Forces,3,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0013,2006,Primeira fase,,3,2006-03-18,,Koh Kong Province,Royal Navy,3,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0014,2006,Primeira fase,,3,2006-03-18,,Military Police de Phnom Penh,General Logistics,5,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0015,2006,Primeira fase,,4,2006-03-25,,Khemara Keila,Koh Kong Province,4,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0016,2006,Primeira fase,,4,2006-03-25,,Nagaworld,Royal Navy,7,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0017,2006,Primeira fase,,4,2006-03-25,,Phnom Penh Crown,General Logistics,8,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0018,2006,Primeira fase,,4,2006-03-25,,Keila Rith,Military Police de Phnom Penh,5,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
-2006-0019,2006,Primeira fase,,4,2006-03-25,,Khmer Empire,Royal Cambodian Armed Forces,5,3,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear"")"
+2006-0006,2006,Primeira fase,,2,,,Keila Rith,Koh Kong Province,3,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 11 e 12/03 (a página dá só o intervalo)"
+2006-0007,2006,Primeira fase,,2,,,General Logistics,Nagaworld,1,4,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 11 e 12/03 (a página dá só o intervalo)"
+2006-0008,2006,Primeira fase,,2,,,Phnom Penh Crown,Military Police de Phnom Penh,2,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 11 e 12/03 (a página dá só o intervalo)"
+2006-0009,2006,Primeira fase,,2,,,Khemara Keila,Royal Cambodian Armed Forces,4,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 11 e 12/03 (a página dá só o intervalo)"
+2006-0010,2006,Primeira fase,,3,,,Khemara Keila,Khmer Empire,9,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
+2006-0011,2006,Primeira fase,,3,,,Nagaworld,Keila Rith,2,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
+2006-0012,2006,Primeira fase,,3,,,Phnom Penh Crown,Royal Cambodian Armed Forces,3,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
+2006-0013,2006,Primeira fase,,3,,,Koh Kong Province,Royal Navy,3,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
+2006-0014,2006,Primeira fase,,3,,,Military Police de Phnom Penh,General Logistics,5,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
+2006-0015,2006,Primeira fase,,4,,,Khemara Keila,Koh Kong Province,4,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
+2006-0016,2006,Primeira fase,,4,,,Nagaworld,Royal Navy,7,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
+2006-0017,2006,Primeira fase,,4,,,Phnom Penh Crown,General Logistics,8,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
+2006-0018,2006,Primeira fase,,4,,,Keila Rith,Military Police de Phnom Penh,5,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
+2006-0019,2006,Primeira fase,,4,,,Khmer Empire,Royal Cambodian Armed Forces,5,3,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
 2006-0020,2006,Semifinais,,,2006-10-07,,Phnom Penh Crown,Keila Rith,5,1,,,,,,,RSSSF,cambod06,,
 2006-0021,2006,Semifinais,,,2006-10-07,,Khemara Keila,Nagaworld,2,1,,,,,,,RSSSF,cambod06,,
 2006-0022,2006,Final,,,2006-10-14,,Phnom Penh Crown,Khemara Keila,4,5,,,,,,,RSSSF,cambod06,,
@@ -79,14 +79,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0022,2007,Liga,,,2007-10-19,,Nagaworld,Red Eagle,11,1,,,,,,,RSSSF,cambod07,,
 2007-0023,2007,Liga,,,2007-10-19,,Phnom Penh Crown,Lion Squad,4,1,,,,,,,RSSSF,cambod07,,
 2007-0024,2007,Liga,,,2007-10-22,,Build Bright United,Red Eagle,4,2,,,,,,,RSSSF,cambod07,,
-2008-0001,2008,Liga,,,,,Phnom Penh Crown,Build Bright United,2,1,,,,,,,RSSSF,cambod08,,
-2008-0002,2008,Liga,,,,,Post Tel,Khemara Keila,2,2,,,,,,,RSSSF,cambod08,,
-2008-0003,2008,Liga,,,,,Phnom Penh Crown,Kirivong Sok Sen Chey,2,0,,,,,,,RSSSF,cambod08,,
-2008-0004,2008,Liga,,,,,Preah Khan Reach Svay Rieng,Post Tel,3,2,,,,,,,RSSSF,cambod08,,
-2008-0005,2008,Liga,,,,,Khemara Keila,Phuchung Neak,6,1,,,,,,,RSSSF,cambod08,,
-2008-0006,2008,Liga,,,,,Royal Cambodian Armed Forces,Kirivong Sok Sen Chey,5,0,,,,,,,RSSSF,cambod08,,
-2008-0007,2008,Liga,,,,,Phnom Penh Crown,Moha Garuda,5,0,,,,,,,RSSSF,cambod08,,
-2008-0008,2008,Liga,,,,,Nagaworld,Build Bright United,3,1,,,,,,,RSSSF,cambod08,,
+2008-0001,2008,Liga,,,,,Phnom Penh Crown,Build Bright United,2,1,,,,,,,RSSSF,cambod08,,data entre 25/07 e 01/08 (a página dá só o intervalo)
+2008-0002,2008,Liga,,,,,Post Tel,Khemara Keila,2,2,,,,,,,RSSSF,cambod08,,data entre 25/07 e 01/08 (a página dá só o intervalo)
+2008-0003,2008,Liga,,,,,Phnom Penh Crown,Kirivong Sok Sen Chey,2,0,,,,,,,RSSSF,cambod08,,data entre 25/07 e 01/08 (a página dá só o intervalo)
+2008-0004,2008,Liga,,,,,Preah Khan Reach Svay Rieng,Post Tel,3,2,,,,,,,RSSSF,cambod08,,data entre 3 e 6/08 (a página dá só o intervalo)
+2008-0005,2008,Liga,,,,,Khemara Keila,Phuchung Neak,6,1,,,,,,,RSSSF,cambod08,,data entre 3 e 6/08 (a página dá só o intervalo)
+2008-0006,2008,Liga,,,,,Royal Cambodian Armed Forces,Kirivong Sok Sen Chey,5,0,,,,,,,RSSSF,cambod08,,data entre 3 e 6/08 (a página dá só o intervalo)
+2008-0007,2008,Liga,,,,,Phnom Penh Crown,Moha Garuda,5,0,,,,,,,RSSSF,cambod08,,data entre 7 e 10/08 (a página dá só o intervalo)
+2008-0008,2008,Liga,,,,,Nagaworld,Build Bright United,3,1,,,,,,,RSSSF,cambod08,,data entre 7 e 10/08 (a página dá só o intervalo)
 2008-0009,2008,Liga,,,2008-05-03,,Phuchung Neak,Build Bright United,3,2,,,,,,,RSSSF,cambod08,,
 2008-0010,2008,Liga,,,2008-05-04,,Post Tel,Moha Garuda,3,2,,,,,,,RSSSF,cambod08,"San Sovannak 22, 50, Em Sovannarith 70; Joshep 26, Junior",
 2008-0011,2008,Liga,,,2008-05-04,,Khemara Keila,Kirivong Sok Sen Chey,3,1,,,,,,,RSSSF,cambod08,,
@@ -128,14 +128,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0047,2008,Liga,,,2008-07-06,,Phnom Penh Crown,Khemara Keila,2,1,,,,,,,RSSSF,cambod08,"Chan Rithy 1-1, Chan Chhaya 2-1; A.Tunjiayoyinka 28",
 2008-0048,2008,Liga,,,2008-07-13,,Kirivong Sok Sen Chey,Nagaworld,2,1,,,,,,,RSSSF,cambod08,,
 2008-0049,2008,Liga,,,2008-07-13,,Khemara Keila,Preah Khan Reach Svay Rieng,2,0,,,,,,,RSSSF,cambod08,,
-2008-0050,2008,Liga,,,2008-07-19,,Nagaworld,Khemara Keila,2,0,,,,,,,RSSSF,cambod08,,
-2008-0051,2008,Liga,,,2008-07-19,,Preah Khan Reach Svay Rieng,Royal Cambodian Armed Forces,3,2,,,,,,,RSSSF,cambod08,,
+2008-0050,2008,Liga,,,,,Nagaworld,Khemara Keila,2,0,,,,,,,RSSSF,cambod08,,data entre 19 e 20/07 (a página dá só o intervalo)
+2008-0051,2008,Liga,,,,,Preah Khan Reach Svay Rieng,Royal Cambodian Armed Forces,3,2,,,,,,,RSSSF,cambod08,,data entre 19 e 20/07 (a página dá só o intervalo)
 2008-0052,2008,Liga,,,2008-07-22,,Phnom Penh Crown,Nagaworld,3,1,,,,,,,RSSSF,cambod08,,
 2008-0053,2008,Liga,,,2008-07-22,,Phuchung Neak,Moha Garuda,3,3,,,,,,,RSSSF,cambod08,,
 2008-0054,2008,Liga,,,2008-07-24,,Royal Cambodian Armed Forces,Nagaworld,2,2,,,,,,,RSSSF,cambod08,,
 2008-0055,2008,Liga,,,2008-07-24,,Kirivong Sok Sen Chey,Moha Garuda,2,1,,,,,,,RSSSF,cambod08,,
-2008-0056,2008,Liga,,,2008-08-23,,Post Tel,Phuchung Neak,4,2,,,,,,,RSSSF,cambod08,"D.Adefollarin 21, 28, Hok Sotitya 24, Ho Sambo 26; ?, ?",
-2008-0057,2008,Liga,,,2008-08-30,,Post Tel,Kirivong Sok Sen Chey,1,0,,,,,,,RSSSF,cambod08,,
+2008-0056,2008,Liga,,,,,Post Tel,Phuchung Neak,4,2,,,,,,,RSSSF,cambod08,"D.Adefollarin 21, 28, Hok Sotitya 24, Ho Sambo 26; ?, ?",data entre 23 e 24/08 (a página dá só o intervalo)
+2008-0057,2008,Liga,,,,,Post Tel,Kirivong Sok Sen Chey,1,0,,,,,,,RSSSF,cambod08,,data entre 30 e 31/08 (a página dá só o intervalo)
 2008-0058,2008,Liga,,,2008-11-01,,Phnom Penh Crown,Khemara Keila,4,0,,,,,,,RSSSF,cambod08,,
 2008-0059,2008,Liga,,,2008-11-01,,Phuchung Neak,Build Bright United,0,2,,,,,,,RSSSF,cambod08,,
 2008-0060,2008,Liga,,,2008-11-02,,Kirivong Sok Sen Chey,Preah Khan Reach Svay Rieng,1,3,,,,,,,RSSSF,cambod08,,
@@ -408,7 +408,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0064,2011,Liga,,13,2011-07-31,,MOI Kompong Dewa,Chhlam Samuth,4,1,,,,,,,ogol,ogol:2107404,,
 2011-0065,2011,Liga,,13,2011-07-31,,Rithy Sen,Royal Cambodian Armed Forces,1,3,,,,,,,ogol,ogol:2107405,,
 2011-0066,2011,Liga,,14,2011-08-03,,Chhlam Samuth,Royal Cambodian Armed Forces,1,5,,,,,,,ogol,ogol:2107406,,
-2011-0067,2011,Liga,,18,2011-08-04,,Phnom Penh Crown,Nagaworld,3,3,,,,,,,ogol,ogol:2107430,,
+2011-0067,2011,Liga,,18,2011-09-04,,Phnom Penh Crown,Nagaworld,3,3,,,,,,,ogol,ogol:2107430,,"corrigido: data 04/09/2011 (o ogol dá 04/08): é a 18ª rodada, a última, de 31/08 a 04/09, no próprio ogol; o Soccerway (rodada 17, 04/09 às 15h) e o globalsportsarchive (rodada 18, 04/09) dão 04/09, com o mesmo placar (3-3); em 04/08 o Phnom Penh Crown jogaria 2 dias antes do jogo de 06/08 (pendências de fonte, 26/12/2026)"
 2011-0068,2011,Liga,,14,2011-08-06,,Phnom Penh Crown,MOI Kompong Dewa,5,0,,,,,,,ogol,ogol:2107407,,
 2011-0069,2011,Liga,,14,2011-08-06,,Prek Pra Keila,Preah Khan Reach Svay Rieng,0,1,,,,,,,ogol,ogol:2107408,,
 2011-0070,2011,Liga,,14,2011-08-07,,Build Bright United,Kirivong Sok Sen Chey,1,2,,,,,,,ogol,ogol:2107409,,
