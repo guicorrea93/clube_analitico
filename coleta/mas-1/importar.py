@@ -419,6 +419,7 @@ def edicao(of: dict) -> dict:
     # pendências de fonte de 25/12/2026: autores e público do transfermarkt e da Wikipédia ms (extras.py); 2005 com o
     # calendário do transfermarkt
     E.autores(tp, liga, r)
+    E.grafias(tp, liga, r)   # parecer da revisão de 26/12/2026 (RC5-325): um nome só por jogador no clube e temporada
     E.conferir_tm(tp, [j for j in liga if j["fase"] == "Liga"], r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")

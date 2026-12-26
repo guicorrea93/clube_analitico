@@ -19,7 +19,8 @@
 - EDICAO_OBS: observação de uma edição (temporada -> texto).
 
 Pendências de fonte de 25/12/2026: as fontes novas (transfermarkt por rodada, Wikipédia ms, Soccerway) entram pelo
-extras.py, com as conferências; aqui ficam só o artilheiro de 2025/26 (duas fontes) e a nota do de 2023. D-228: os jogos
+extras.py, com as conferências; aqui ficam só o artilheiro de 2025/26 (duas fontes) e a nota do de 2023 (o de 2023, pela
+Wikipédia en e ms, desde o parecer de 26/12/2026: RC5-324). D-228: os jogos
 de rodada com vários dias (1997, 1998 e 1999) ficam sem data (ler_rsssf.intervalo e importar.py).
 """
 from __future__ import annotations
@@ -247,7 +248,7 @@ ARTILHEIROS = [
      "fonte": _ART.format(p="2025")},
     # o transfermarkt (torschuetzenliste MYS1, saison_id = ano anterior; data/cache/tmart-mas-1/) e a mesma lista da ms. O
     # transfermarkt só tem os autores de 2017 em diante (2016 com 21 jogadores e 2 gols no 1º); em 2023 as duas
-    # discordam (Ayron del Valle 22 no transfermarkt e 23 na ms) e fica de fora
+    # discordam (Ayron del Valle 22 no transfermarkt e 23 na ms): fica o das duas fontes independentes (abaixo, RC5-324)
     {"temporada": "2017", "jogador": "Mohammed Ghaddar", "clube": "Kelantan", "gols": 23,
      "fonte": _TM.format(s="2016") + "; jogou por 2 clubes: Kelantan 18 e Johor Darul Ta'zim 5 (Wikipédia en)"},
     {"temporada": "2018", "jogador": "Rufino Segovia", "clube": "Selangor", "gols": 19, "fonte": _TM.format(s="2017")},
@@ -259,6 +260,13 @@ ARTILHEIROS = [
     # pendências de fonte de 25/12/2026: a soma dos autores do transfermarkt (páginas de rodada, saison_id 2025; os 514
     # gols com autor, todos os jogos somando o placar) dá "Bérgson" 27, e a Wikipédia ms (Liga Super Malaysia 2025–26,
     # Penjaring Teratas) dá Bergson 27; o nome é o dos outros anos
+    # parecer da revisão de 26/12/2026 (RC5-324): a soma dos autores do transfermarkt e a lista do transfermarkt são a
+    # mesma fonte (22); a Wikipédia en (2023 Malaysia Super League: "top_goalscorer = [[Ayron del Valle]] (23 goals)" e a
+    # tabela "Top goalscorers", que cita a lista da MFL, a liga) e a ms (Liga Super Malaysia 2023, "league topscorer"; e
+    # Liga Super Malaysia, Penjaring Terbanyak) dão 23 (D-75)
+    {"temporada": "2023", "jogador": "Ayron del Valle", "clube": "Selangor", "gols": 23,
+     "fonte": "Wikipédia en (2023 Malaysia Super League, Top goalscorers, pela lista da MFL) e Wikipédia ms (Liga Super "
+              "Malaysia 2023 e Liga Super Malaysia, Penjaring Terbanyak)"},
     {"temporada": "2025/26", "jogador": "Bergson da Silva", "clube": "Johor Darul Ta'zim", "gols": 27,
      "fonte": "soma dos autores do transfermarkt (514 de 514 gols; páginas de rodada, saison_id 2025) e Wikipédia ms (Liga "
               "Super Malaysia 2025–26, Penjaring Teratas)"},
@@ -266,10 +274,10 @@ ARTILHEIROS = [
 
 EDICAO_OBS = {
     # pendências de fonte de 25/12/2026: com os autores do transfermarkt (páginas de rodada, saison_id 2022) todos os 625
-    # gols de 2023 têm autor, e a soma (a regra da liga) dá Ayron del Valle 22, como a lista do transfermarkt; a
-    # Wikipédia ms dá 23 (antes o artilheiro ficava de fora, MAS1-021)
-    "2023": "artilheiro pela soma dos autores do transfermarkt (625 de 625 gols, todos os jogos somando o placar): Ayron "
-            "del Valle 22, como a lista do transfermarkt; a Wikipédia ms dá 23",
+    # gols de 2023 têm autor, e a soma dá Ayron del Valle 22, como a lista do transfermarkt (a mesma fonte); parecer da
+    # revisão de 26/12/2026 (RC5-324): fica o 23 das duas fontes independentes (ARTILHEIROS, D-75)
+    "2023": "artilheiro pela Wikipédia en (lista da MFL) e pela Wikipédia ms: Ayron del Valle 23 (D-75); a soma dos autores "
+            "do transfermarkt (625 de 625 gols) e a lista do transfermarkt dão 22",
     # revisão de 16/12/2026 (MAS1-013): a tabela da RSSSF (malay85) termina com "-.Malacca  suspended during season;
     # results annulled"
     "1985": "o Melaka foi suspenso no meio da temporada e os resultados dele foram anulados (RSSSF malay85); a tabela tem "

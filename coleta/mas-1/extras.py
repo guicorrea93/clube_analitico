@@ -10,6 +10,7 @@ malaio, Soccerway), sempre conferido com a tabela da RSSSF ou com o placar do pa
   onde falta, pelas caixas de jogo da Wikipédia ms (2009, 2012, 2016, 2017, 2024/25 e 2025/26; wiki_ms.py); só no jogo
   com o mesmo placar e com os gols somando o placar, lado a lado, todos com o nome do jogador. O público vem junto
   (só onde o pacote não tem).
+- grafias(tp, liga, r): um nome só por jogador no mesmo clube e temporada (parecer da revisão de 26/12/2026, RC5-325).
 - conferir_tm(tp, liga, r): o calendário do transfermarkt (gesamtspielplan, saison 2004) contra os jogos de 2005: data,
   mando e placar (a matriz da Wikipédia en não cabe nos 3 turnos de 2005).
 
@@ -173,10 +174,56 @@ def jogos_matriz(tp: str, tab: list[dict], pv: int | None, r: dict) -> list[dict
 
 
 def _gols(j: dict, gs: list[list], fonte: str) -> list[dict] | None:
+    # o minuto 0 do transfermarkt é o "sem minuto" da página (5 gols: 2017 Perak x Selangor, 11/07; 2022 Terengganu x
+    # JDT, 10/08, e Kedah x Petaling Jaya City, 01/10): fica vazio (parecer da revisão de 26/12/2026, RC5-325)
     if (len(gs) == j["gm"] + j["gv"] and sum(1 for g in gs if g[0] == "m") == j["gm"] and all(g[1] for g in gs)):
-        return [{"clube": j["mandante"] if g[0] == "m" else j["visitante"], "jogador": g[1], "minuto": g[2],
+        return [{"clube": j["mandante"] if g[0] == "m" else j["visitante"], "jogador": g[1],
+                 "minuto": None if fonte == "transfermarkt" and g[2] == 0 else g[2],
                  "acrescimo": g[3], "tipo": g[4], "fonte": fonte} for g in gs]
     return None
+
+
+# parecer da revisão de 26/12/2026 (RC5-325): o mesmo jogador com outro nome no mesmo clube e temporada, que a chave de
+# grafias() não junta; a Wikipédia en (2016 Malaysia Super League, Top scorers) dá "Patrick Cruz" (T-Team) com 10, a
+# soma dos 3 nomes do pacote
+MESMO_JOGADOR = {
+    ("2016", "T-Team", "Patrick Cruz"): "Patrick dos Santos Cruz",
+}
+
+
+def _chave(nome: str) -> str:
+    """Sem acento, sem pontuação, sem maiúscula e sem ordem: "Jorge Pereyra Díaz" = "Jorge Pereyra Diaz", "K.Rajan" =
+    "K Rajan", "Md Azamuddin Akil" = "Azamuddin Md Akil"."""
+    import re
+    import unicodedata
+    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return " ".join(sorted(re.sub(r"[^a-z]+", " ", n).split()))
+
+
+def grafias(tp: str, liga: list[dict], r: dict) -> None:
+    """Parecer da revisão de 26/12/2026 (RC5-325): na mistura das fontes (RSSSF, transfermarkt e caixas da Wikipédia ms)
+    o mesmo jogador vem escrito de 2 ou 3 jeitos no mesmo clube e temporada ("Jorge Pereyra Díaz" e "Jorge Pereyra
+    Diaz", "Juan Martín Lucero" e "Juan Martin Lucero", 2016): fica um nome só, o mais usado na temporada (no empate, o
+    com acento, depois o mais longo). Os gols não mudam."""
+    grupos, juntos = defaultdict(Counter), set()
+    for j in liga:
+        for g in j["gols"]:
+            if (tp, g["clube"], g["jogador"]) in MESMO_JOGADOR:
+                g["jogador"] = MESMO_JOGADOR[(tp, g["clube"], g["jogador"])]
+                juntos.add((g["clube"], g["jogador"]))
+            grupos[(g["clube"], _chave(g["jogador"]))][g["jogador"]] += 1
+    troca = {}
+    for (c, _), cont in grupos.items():
+        if len(cont) > 1:
+            fica = max(cont, key=lambda n: (cont[n], sum(1 for ch in n if ord(ch) > 127), len(n), n))
+            troca.update({(c, n): fica for n in cont if n != fica})
+    for j in liga:
+        for g in j["gols"]:
+            g["jogador"] = troca.get((g["clube"], g["jogador"]), g["jogador"])
+    juntos |= {(c, f) for (c, _), f in troca.items()}
+    if juntos:
+        r["obs"].append(f"autores: {len(juntos)} jogador(es) com 2 ou 3 grafias no mesmo clube ficam com "
+                        "uma só, a mais usada na temporada (os gols não mudam)")
 
 
 def autores(tp: str, liga: list[dict], r: dict) -> None:

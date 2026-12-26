@@ -158,7 +158,9 @@ def caixas(tp: str) -> list[dict]:
         if not pl or not c.get("team1") or not c.get("team2"):
             continue
         hora = re.match(r"\s*(\d{1,2}):(\d{2})\s*\(?\[\[UTC\+0?8", c.get("time", ""))
-        pub = re.sub(r"\D", "", _limpo(c.get("attendance", "")).split(" ")[0]) if c.get("attendance") else ""
+        # o espaço entre os grupos de dígitos sai antes do corte no 1º espaço: "30, 000" (2009) dava 30 (RC5-323)
+        pub = re.sub(r"\D", "", re.sub(r"(?<=[\d,.])\s+(?=\d)", "", _limpo(c.get("attendance", ""))).split(" ")[0]) \
+            if c.get("attendance") else ""
         g1, g2 = _gols(c.get("goals1", ""), "m"), _gols(c.get("goals2", ""), "v")
         saida.append({"data": _data(c.get("date", ""), tp), "hora": f"{int(hora.group(1)):02d}:{hora.group(2)}" if hora else None,
                       "m": _nome_clube(c["team1"]), "v": _nome_clube(c["team2"]), "gm": int(pl.group(1)),

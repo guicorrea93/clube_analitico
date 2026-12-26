@@ -116,7 +116,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0005,Penang,Moey Kok Hong,68,,normal,RSSSF
 2002-0006,Johor Darul Ta'zim,Eddy Helmi Manan,35,,normal,RSSSF
 2002-0007,Melaka United,Halim Jantan,49,,normal,RSSSF
-2002-0007,Melaka United,K. Nanthakumar,60,,penalti,RSSSF
+2002-0007,Melaka United,K.Nanthakumar,60,,penalti,RSSSF
 2002-0007,Melaka United,Tarmini Saiban,69,,normal,RSSSF
 2002-0008,Selangor,Amri Yahyah,69,,normal,RSSSF
 2002-0009,Perak,Khalid Jamlus,82,,normal,RSSSF
@@ -772,7 +772,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0066,Kelantan,Hardi Ahmad,66,,normal,RSSSF
 2003-0067,Perlis,Kelvin Musungu,30,,normal,RSSSF
 2003-0067,Perlis,Kelvin Musungu,77,,normal,RSSSF
-2003-0067,Sarawak,Sapian wahid,47,,normal,RSSSF
+2003-0067,Sarawak,Sapian Wahid,47,,normal,RSSSF
 2003-0067,Sarawak,Robert Eshun,70,,normal,RSSSF
 2003-0068,Melaka Telekom,Issac Kuffour,12,,normal,RSSSF
 2003-0068,Melaka Telekom,Thomas Duah,24,,normal,RSSSF
@@ -838,7 +838,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0089,Kedah Darul Aman,Zainuddin Ariffin,52,,normal,RSSSF
 2003-0089,Kedah Darul Aman,James William,69,,normal,RSSSF
 2003-0090,Melaka United,Fauzzi Kassim,10,,normal,RSSSF
-2003-0090,Selangor,D. Surendran,78,,normal,RSSSF
+2003-0090,Selangor,D.Surendran,78,,normal,RSSSF
 2003-0091,Kedah Darul Aman,James William,90,,normal,RSSSF
 2003-0092,Johor Darul Ta'zim,Nazrul Erwan Makmor,7,,contra,RSSSF
 2003-0092,Johor Darul Ta'zim,Jonathan Angelucci,50,,normal,RSSSF
@@ -846,7 +846,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0092,Johor Darul Ta'zim,Hairy Azly Mohamad,68,,normal,RSSSF
 2003-0092,Melaka Telekom,Issac Kuffour,31,,penalti,RSSSF
 2003-0093,Sarawak,Robert Eshun,88,,normal,RSSSF
-2003-0093,Perak,V. Saravanan,7,,normal,RSSSF
+2003-0093,Perak,V.Saravanan,7,,normal,RSSSF
 2003-0094,Kelantan,Fatrurazi Rozi,64,,normal,RSSSF
 2003-0095,Perlis,Khairun Haled Masrom,82,,normal,RSSSF
 2003-0095,Sri Pahang,Azizul Kamaluddin,25,,normal,RSSSF
@@ -941,7 +941,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0124,Kelantan,Worrawoot Srimaka,89,,normal,RSSSF
 2003-0127,Johor Darul Ta'zim,Henry Saimpon,31,,normal,RSSSF
 2003-0127,Johor Darul Ta'zim,Cristiano da Silva,62,,contra,RSSSF
-2003-0127,Sri Pahang,Cristiano da Silva,65,,normal,RSSSF
+2003-0127,Sri Pahang,Cristiano Da Silva,65,,normal,RSSSF
 2003-0128,Melaka Telekom,Issac Kuffour,17,,normal,RSSSF
 2003-0128,Melaka Telekom,Nazzab Hidzan,89,,normal,RSSSF
 2003-0128,Sarawak,Wong Sai Kong,2,,normal,RSSSF
@@ -1669,7 +1669,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0029,Selangor,Fazilidin Khalid,52,,normal,Wikipédia ms
 2009-0029,Perlis,Danial Fadzly Abdullah,56,,normal,Wikipédia ms
 2009-0030,Negeri Sembilan,Shahurain Abu Samah,4,,normal,Wikipédia ms
-2009-0030,Negeri Sembilan,S Kunalan,46,,normal,Wikipédia ms
+2009-0030,Negeri Sembilan,S. Kunalan,46,,normal,Wikipédia ms
 2009-0030,Negeri Sembilan,Shahurain Abu Samah,66,,normal,Wikipédia ms
 2009-0031,Terengganu,Mohd Ashaari Shamsuddin,77,,normal,Wikipédia ms
 2009-0032,Sri Pahang,Mohd Shahrizan Salleh,54,,normal,Wikipédia ms
@@ -1699,7 +1699,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0040,Sri Pahang,Mohd Shahrizan Salleh,20,,penalti,Wikipédia ms
 2009-0040,Sri Pahang,Razlan Oto,58,,normal,Wikipédia ms
 2009-0040,Sri Pahang,R Kartigesu,73,,normal,Wikipédia ms
-2009-0040,Sri Pahang,R Surendran,80,,penalti,Wikipédia ms
+2009-0040,Sri Pahang,R. Surendran,80,,penalti,Wikipédia ms
 2009-0041,Kelantan,Indra Putra Mahayuddin,45,,normal,Wikipédia ms
 2009-0041,Kelantan,Che Ku Ahmad Rusydi,52,,normal,Wikipédia ms
 2009-0041,Kelantan,Badri Radzi,59,,normal,Wikipédia ms
@@ -1727,7 +1727,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0049,Perak,Razali Umar Kandasamy,78,,normal,Wikipédia ms
 2009-0050,Perlis,Amar Rohidan,45,,normal,Wikipédia ms
 2009-0050,Perlis,Nizaruddin Yusof,84,,normal,Wikipédia ms
-2009-0051,Kuala Muda Naza,K Rajan,17,,normal,Wikipédia ms
+2009-0051,Kuala Muda Naza,K. Rajan,17,,normal,Wikipédia ms
 2009-0052,Negeri Sembilan,Rezal Zambery Yahya,5,,normal,Wikipédia ms
 2009-0052,Negeri Sembilan,Mohd Asyraf Al Jappri,48,,normal,Wikipédia ms
 2009-0052,Negeri Sembilan,Mohd Zaquan Adha,48,,normal,Wikipédia ms
@@ -1889,7 +1889,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0114,Johor Darul Ta'zim,Eddy Helmi Manan,29,,normal,Wikipédia ms
 2009-0114,Johor Darul Ta'zim,Wan Rohaimi Wan Ismail,39,,normal,Wikipédia ms
 2009-0114,Johor Darul Ta'zim,Md Nurul Azwan Roya,54,,normal,Wikipédia ms
-2009-0115,Negeri Sembilan,S Kunalan,36,,normal,Wikipédia ms
+2009-0115,Negeri Sembilan,S. Kunalan,36,,normal,Wikipédia ms
 2009-0115,Negeri Sembilan,Shukor Adan,37,,normal,Wikipédia ms
 2009-0115,Negeri Sembilan,Idris Karim,50,,normal,Wikipédia ms
 2009-0115,Negeri Sembilan,Mohd Aidil Zafuan,55,,normal,Wikipédia ms
@@ -1993,7 +1993,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0151,Penang,Mohd Irme Mat,31,,normal,Wikipédia ms
 2009-0151,Penang,S. Thinagaran,72,,normal,Wikipédia ms
 2009-0151,Penang,Mohd Rafiuddin Nordin,84,,normal,Wikipédia ms
-2009-0152,Sri Pahang,R. Kartigesu,18,,normal,Wikipédia ms
+2009-0152,Sri Pahang,R Kartigesu,18,,normal,Wikipédia ms
 2009-0152,Sri Pahang,R. Surendran,34,,normal,Wikipédia ms
 2009-0152,Sri Pahang,Mohd Badrul Hisani,50,,normal,Wikipédia ms
 2009-0152,PDRM,Khairul Izwan Abdullah,66,,normal,Wikipédia ms
@@ -2019,8 +2019,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0158,Kelantan,Ahmad Azlan Zainal,21,,normal,Wikipédia ms
 2009-0158,Kelantan,Badri Radzi,48,,normal,Wikipédia ms
 2009-0158,Kelantan,Zairol Fitri Ishak,65,,normal,Wikipédia ms
-2009-0158,Sri Pahang,Md Azamuddin Akil,18,,normal,Wikipédia ms
-2009-0158,Sri Pahang,Md Azamuddin Akil,42,,normal,Wikipédia ms
+2009-0158,Sri Pahang,Azamuddin Md Akil,18,,normal,Wikipédia ms
+2009-0158,Sri Pahang,Azamuddin Md Akil,42,,normal,Wikipédia ms
 2009-0159,Penang,Mohd Irme Mat,12,,normal,Wikipédia ms
 2009-0159,Penang,Mohd Rafiuddin Nordin,40,,normal,Wikipédia ms
 2009-0160,Terengganu,Abdul Manaf Mamat,48,,normal,Wikipédia ms
@@ -2441,7 +2441,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0128,Johor Darul Ta'zim,Arthuro Henrique Bernhardt,69,,normal,Wikipédia ms
 2012-0129,PKNS,Rudie Ramli,66,,normal,Wikipédia ms
 2012-0129,Kuala Lumpur City,Stanley Bernard Stephen Samuel,23,,normal,Wikipédia ms
-2012-0130,Selangor,Bosko Balaban,8,,normal,Wikipédia ms
+2012-0130,Selangor,Boško Balaban,8,,normal,Wikipédia ms
 2012-0131,Lions XII,Agu Casmir,19,,normal,Wikipédia ms
 2012-0131,Lions XII,Hariss Harun,22,,normal,Wikipédia ms
 2012-0131,Lions XII,Hariss Harun,41,,normal,Wikipédia ms
@@ -2487,11 +2487,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0144,Sarawak,Azizan Saperi,45,,normal,Wikipédia ms
 2012-0144,Perak,Albert Ebossé Bodjongo,10,,normal,Wikipédia ms
 2012-0144,Perak,Michal Kubala,24,,penalti,Wikipédia ms
-2012-0145,Sarawak,Joel Epalle,38,,normal,Wikipédia ms
+2012-0145,Sarawak,Joël Epalle,38,,normal,Wikipédia ms
 2012-0146,Johor Darul Ta'zim,Mohd Khairul Ismail,58,,normal,Wikipédia ms
 2012-0147,Perak,Mohd Nazri Mohd Kamal,39,,normal,Wikipédia ms
 2012-0147,Perak,Mohd Failee Mohamad Ghazli,64,,normal,Wikipédia ms
-2012-0147,Perak,Albert Ebosse Bodjongo,67,,normal,Wikipédia ms
+2012-0147,Perak,Albert Ebossé Bodjongo,67,,normal,Wikipédia ms
 2012-0147,T-Team,Mohd Faiz Subri,19,,normal,Wikipédia ms
 2012-0147,T-Team,Mohd Faiz Subri,70,,normal,Wikipédia ms
 2012-0148,Sabah,Juffrey Omopor,52,,normal,Wikipédia ms
@@ -2597,7 +2597,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0182,Terengganu,Ahmad Nordin Alias,48,,normal,Wikipédia ms
 2016-0001,Johor Darul Ta'zim,Hariss Harun,45,,normal,transfermarkt
 2016-0001,Selangor,Mohd Hafiz Kamal,60,,normal,transfermarkt
-2016-0002,Sri Pahang,Dalibor Volas,20,,normal,transfermarkt
+2016-0002,Sri Pahang,Dalibor Volaš,20,,normal,transfermarkt
 2016-0002,T-Team,Safawi Rasid,71,,normal,transfermarkt
 2016-0002,T-Team,Izzaq Faris Ramlan,89,,normal,transfermarkt
 2016-0002,Sri Pahang,Germán Pacheco,90,1,normal,transfermarkt
@@ -2612,7 +2612,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0009,Kelantan,Dramane Traoré,65,,normal,transfermarkt
 2016-0010,Kedah Darul Aman,Kahê,43,,normal,transfermarkt
 2016-0011,Penang,Mohd Faiz Subri,3,,normal,transfermarkt
-2016-0011,Penang,Matías Córdoba,9,,normal,transfermarkt
+2016-0011,Penang,Matias Cordoba,9,,normal,transfermarkt
 2016-0011,Penang,Mohd Faiz Subri,62,,normal,transfermarkt
 2016-0011,Penang,Osas Saha,87,,normal,transfermarkt
 2016-0011,Sri Pahang,Mohd Rizua Shafiqi,90,4,normal,transfermarkt
@@ -2627,7 +2627,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0014,Selangor,Patrick Wleh,45,2,normal,Wikipédia ms
 2016-0014,Selangor,Gopinathan Ramachandra,67,,normal,Wikipédia ms
 2016-0015,Johor Darul Ta'zim,S. Chanturu,28,,normal,Wikipédia ms
-2016-0015,Johor Darul Ta'zim,Jorge Pereyra Diaz,33,,normal,Wikipédia ms
+2016-0015,Johor Darul Ta'zim,Jorge Pereyra Díaz,33,,normal,Wikipédia ms
 2016-0016,Felda United,Hadin Azman,31,,normal,Wikipédia ms
 2016-0016,Felda United,Hadin Azman,77,,normal,Wikipédia ms
 2016-0017,PDRM,Ali Ashfaq,65,,penalti,Wikipédia ms
@@ -2666,7 +2666,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0028,Kelantan,Mohd Badhri Mohd Radzi,71,,normal,Wikipédia ms
 2016-0028,Penang,Osas Saha,81,,normal,Wikipédia ms
 2016-0030,Johor Darul Ta'zim,Mohd Safiq Rahim,49,,penalti,Wikipédia ms
-2016-0030,Johor Darul Ta'zim,Jorge Pereyra Diaz,77,,normal,Wikipédia ms
+2016-0030,Johor Darul Ta'zim,Jorge Pereyra Díaz,77,,normal,Wikipédia ms
 2016-0031,Terengganu,Joseph Kalang Tie,25,,normal,Wikipédia ms
 2016-0031,Felda United,D. Christie Jayaseelan,27,,normal,Wikipédia ms
 2016-0031,Felda United,Yong Kuong Yong,67,,contra,Wikipédia ms
@@ -2750,7 +2750,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0051,Kelantan,Wan Zaharulnizam Zakaria,62,,normal,Wikipédia ms
 2016-0051,Kelantan,Fakhrul Zaman Wan Abdullah Zawawi,89,,normal,Wikipédia ms
 2016-0052,Kedah Darul Aman,Baddrol Bakhtiar,1,,normal,Wikipédia ms
-2016-0052,Johor Darul Ta'zim,Juan Martin Lucero,45,3,penalti,Wikipédia ms
+2016-0052,Johor Darul Ta'zim,Juan Martín Lucero,45,3,penalti,Wikipédia ms
 2016-0053,Perak,Firdaus Saiyadi,12,,normal,Wikipédia ms
 2016-0053,Perak,Elias Fernandes de Oliveira,7,,normal,Wikipédia ms
 2016-0053,Perak,Elias Fernandes de Oliveira,81,,normal,Wikipédia ms
@@ -2759,8 +2759,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0054,Penang,Reinaldo Lobo,67,,normal,Wikipédia ms
 2016-0054,Penang,Osas Saha,75,,normal,Wikipédia ms
 2016-0054,T-Team,Mohd Asrol Ibrahim,32,,normal,Wikipédia ms
-2016-0054,T-Team,Patrick Cruz,41,,normal,Wikipédia ms
-2016-0054,T-Team,Patrick Cruz,88,,normal,Wikipédia ms
+2016-0054,T-Team,Patrick dos Santos Cruz,41,,normal,Wikipédia ms
+2016-0054,T-Team,Patrick dos Santos Cruz,88,,normal,Wikipédia ms
 2016-0055,PDRM,Muhammad Shafiq Jamal,60,,normal,Wikipédia ms
 2016-0055,PDRM,Lot Abu Hassan,87,,normal,Wikipédia ms
 2016-0055,Perak,Mohd Fazrul Hazli Mohd Kadri,4,,normal,Wikipédia ms
@@ -2789,16 +2789,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0064,Felda United,Francis Forkey Doe,31,,normal,Wikipédia ms
 2016-0064,Felda United,Muhammad Hadin Azman,59,,normal,Wikipédia ms
 2016-0066,Johor Darul Ta'zim,Amirul Hadi Zainal,55,,normal,Wikipédia ms
-2016-0066,Johor Darul Ta'zim,Juan Martin Lucero,63,,penalti,Wikipédia ms
-2016-0066,Johor Darul Ta'zim,Juan Martin Lucero,66,,normal,Wikipédia ms
+2016-0066,Johor Darul Ta'zim,Juan Martín Lucero,63,,penalti,Wikipédia ms
+2016-0066,Johor Darul Ta'zim,Juan Martín Lucero,66,,normal,Wikipédia ms
 2016-0067,Kelantan,Baže Ilijoski,10,,normal,Wikipédia ms
-2016-0067,Kelantan,Dramane Traore,60,,normal,Wikipédia ms
+2016-0067,Kelantan,Dramane Traoré,60,,normal,Wikipédia ms
 2016-0067,Selangor,Mohd Hafiz Kamal,15,,normal,Wikipédia ms
 2016-0067,Selangor,R. Gopinathan,22,,normal,Wikipédia ms
 2016-0067,Selangor,Nazmi Faiz,36,,normal,Wikipédia ms
 2016-0067,Selangor,Mohd Razman Roslan,50,,normal,Wikipédia ms
 2016-0067,Selangor,Ahmad Hazwan Bakri,88,,normal,Wikipédia ms
-2016-0068,Sarawak,Junior Aparecido Guimaro de Souza,32,,penalti,Wikipédia ms
+2016-0068,Sarawak,Júnior Aparecido Guimaro de Souza,32,,penalti,Wikipédia ms
 2016-0068,Sarawak,Ndumba Makeche,65,,normal,Wikipédia ms
 2016-0068,Sarawak,Gilmar Jose da Silva Filho,70,,normal,Wikipédia ms
 2016-0069,PDRM,Muhd Syauki Abdul Wahab,43,,normal,Wikipédia ms
@@ -2815,7 +2815,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0072,Johor Darul Ta'zim,Jorge Pereyra Díaz,29,,normal,Wikipédia ms
 2016-0072,Johor Darul Ta'zim,Jorge Pereyra Díaz,54,,normal,Wikipédia ms
 2016-0072,Johor Darul Ta'zim,Jorge Pereyra Díaz,76,,normal,Wikipédia ms
-2016-0072,Johor Darul Ta'zim,Marcos Antonio Elias Santos,33,,normal,Wikipédia ms
+2016-0072,Johor Darul Ta'zim,Marcos António Elias Santos,33,,normal,Wikipédia ms
 2016-0073,Terengganu,Issey Nakajima-Farran,7,,normal,Wikipédia ms
 2016-0073,Kelantan,Baže Ilijoski,4,,penalti,Wikipédia ms
 2016-0073,Kelantan,Baže Ilijoski,64,,normal,Wikipédia ms
@@ -2825,7 +2825,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0073,Kelantan,Wan Zack Haikal Wan Noor,59,,normal,Wikipédia ms
 2016-0074,Selangor,Ahmad Hazwan Bakri,52,,normal,Wikipédia ms
 2016-0074,Selangor,Ugo Ukah,90,,normal,Wikipédia ms
-2016-0074,PDRM,Guilherme de Paula Lucrécio,28,,normal,Wikipédia ms
+2016-0074,PDRM,Guilherme de Paula Lucrecio,28,,normal,Wikipédia ms
 2016-0075,Felda United,Lutfulla Turaev,24,,normal,Wikipédia ms
 2016-0075,Felda United,Zah Rahan Krangar,28,,normal,Wikipédia ms
 2016-0075,Perak,Fazrul Hazli Kadri,86,,normal,Wikipédia ms
@@ -2836,9 +2836,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0077,Johor Darul Ta'zim,Marcos António Elias Santos,67,,normal,Wikipédia ms
 2016-0077,Johor Darul Ta'zim,Jorge Pereyra Díaz,80,,normal,Wikipédia ms
 2016-0077,Johor Darul Ta'zim,Jorge Pereyra Díaz,85,,normal,Wikipédia ms
-2016-0078,T-Team,Patrick Dos Santos Cruz,20,,normal,Wikipédia ms
-2016-0078,T-Team,Patrick Dos Santos Cruz,64,,normal,Wikipédia ms
-2016-0078,T-Team,Patrick Dos Santos Cruz,83,,penalti,Wikipédia ms
+2016-0078,T-Team,Patrick dos Santos Cruz,20,,normal,Wikipédia ms
+2016-0078,T-Team,Patrick dos Santos Cruz,64,,normal,Wikipédia ms
+2016-0078,T-Team,Patrick dos Santos Cruz,83,,penalti,Wikipédia ms
 2016-0078,Penang,Ranti Martins,37,,normal,Wikipédia ms
 2016-0078,Penang,Ranti Martins,86,,normal,Wikipédia ms
 2016-0078,Penang,Jeong Seok-Min,60,,normal,Wikipédia ms
@@ -2846,7 +2846,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0080,Kedah Darul Aman,Shane Smeltz,50,,normal,Wikipédia ms
 2016-0082,Perak,D. Kenny Pallraj,27,,normal,Wikipédia ms
 2016-0082,Perak,Elias Fernandes de Oliveira,78,,normal,Wikipédia ms
-2016-0083,PDRM,Souleymane Konate,75,,normal,Wikipédia ms
+2016-0083,PDRM,Souleymane Konaté,75,,normal,Wikipédia ms
 2016-0083,Felda United,Lutfulla Turaev,34,,normal,Wikipédia ms
 2016-0083,Felda United,Francis Forkey Doe,61,,normal,Wikipédia ms
 2016-0084,Penang,Jeong Seok-Min,26,,normal,Wikipédia ms
@@ -2857,7 +2857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0086,Sri Pahang,Jailton de Campos Dos Santos,31,,normal,Wikipédia ms
 2016-0086,Perak,Xhevahir Sukaj,29,,normal,Wikipédia ms
 2016-0086,Perak,Xhevahir Sukaj,76,,normal,Wikipédia ms
-2016-0087,Johor Darul Ta'zim,Jorge Pereyra Diaz,47,,normal,Wikipédia ms
+2016-0087,Johor Darul Ta'zim,Jorge Pereyra Díaz,47,,normal,Wikipédia ms
 2016-0088,T-Team,Patrick dos Santos Cruz,16,,normal,Wikipédia ms
 2016-0088,Sarawak,Ndumba Makeche,43,,normal,Wikipédia ms
 2016-0088,Sarawak,Gilmar Jose da Silva Filho,68,,penalti,Wikipédia ms
@@ -2873,7 +2873,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0091,Terengganu,Vincent Bikana,22,,normal,Wikipédia ms
 2016-0092,T-Team,Makan Konaté,37,,normal,Wikipédia ms
 2016-0093,Penang,Mohd Fitri Omar,68,,normal,Wikipédia ms
-2016-0093,Johor Darul Ta'zim,Jorge Pereyra Diaz,12,,normal,Wikipédia ms
+2016-0093,Johor Darul Ta'zim,Jorge Pereyra Díaz,12,,normal,Wikipédia ms
 2016-0095,Kelantan,Wander Luiz Bitencourt Junior,77,,normal,Wikipédia ms
 2016-0095,Felda United,Francis Forkey Doe,9,,normal,Wikipédia ms
 2016-0096,Perak,Fazrul Hazli Kadri,48,,normal,Wikipédia ms
@@ -2882,7 +2882,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0098,Kedah Darul Aman,Bang Seung-Hwan,48,,normal,Wikipédia ms
 2016-0099,Kelantan,Badhri Radzi,65,,normal,Wikipédia ms
 2016-0099,Kelantan,Wander Luiz Bitencourt Junior,89,,normal,Wikipédia ms
-2016-0100,Johor Darul Ta'zim,Jorge Pereyra Diaz,16,,normal,Wikipédia ms
+2016-0100,Johor Darul Ta'zim,Jorge Pereyra Díaz,16,,normal,Wikipédia ms
 2016-0101,PDRM,Guilherme de Paula Lucrecio,70,,normal,Wikipédia ms
 2016-0102,Felda United,Muhammad Shukor Adan,71,,normal,Wikipédia ms
 2016-0102,Felda United,Zah Rahan Krangar,88,,normal,Wikipédia ms
@@ -2893,11 +2893,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0104,Felda United,Zah Rahan Krangar,40,,normal,Wikipédia ms
 2016-0104,Felda United,Muhammad Shukor Adan,45,,normal,Wikipédia ms
 2016-0104,Felda United,Francis Forkey Doe,48,,normal,Wikipédia ms
-2016-0105,Johor Darul Ta'zim,Juan Martin Lucero,7,,normal,Wikipédia ms
-2016-0105,Johor Darul Ta'zim,Juan Martin Lucero,85,,normal,Wikipédia ms
+2016-0105,Johor Darul Ta'zim,Juan Martín Lucero,7,,normal,Wikipédia ms
+2016-0105,Johor Darul Ta'zim,Juan Martín Lucero,85,,normal,Wikipédia ms
 2016-0105,Johor Darul Ta'zim,Jorge Pereyra Díaz,11,,normal,Wikipédia ms
 2016-0105,Johor Darul Ta'zim,Jorge Pereyra Díaz,45,1,normal,Wikipédia ms
-2016-0107,Penang,Matías Córdoba,21,,normal,Wikipédia ms
+2016-0107,Penang,Matias Cordoba,21,,normal,Wikipédia ms
 2016-0107,Penang,Ranti Martins,45,1,normal,Wikipédia ms
 2016-0107,Kelantan,Wan Zack Haikal,7,,normal,Wikipédia ms
 2016-0107,Kelantan,Wan Zack Haikal,77,,normal,Wikipédia ms
@@ -2925,8 +2925,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0113,Johor Darul Ta'zim,Mohd Aidil Zafuan Abdul Radzak,60,,normal,Wikipédia ms
 2016-0114,Terengganu,Issey Nakajima-Farran,88,,penalti,Wikipédia ms
 2016-0114,Sri Pahang,Pablo Vranjicán,81,,normal,Wikipédia ms
-2016-0115,Johor Darul Ta'zim,Jorge Pereyra Diaz,29,,penalti,Wikipédia ms
-2016-0115,Johor Darul Ta'zim,Jorge Pereyra Diaz,85,,normal,Wikipédia ms
+2016-0115,Johor Darul Ta'zim,Jorge Pereyra Díaz,29,,penalti,Wikipédia ms
+2016-0115,Johor Darul Ta'zim,Jorge Pereyra Díaz,85,,normal,Wikipédia ms
 2016-0115,Johor Darul Ta'zim,Mohd Safiq Rahim,83,,penalti,Wikipédia ms
 2016-0116,Sarawak,Júnior Aparecido Guimaro de Souza,1,,normal,Wikipédia ms
 2016-0116,Kelantan,Wan Zaharulnizam Zakaria,41,,normal,Wikipédia ms
@@ -2964,7 +2964,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0126,T-Team,Patrick dos Santos Cruz,43,,normal,Wikipédia ms
 2016-0127,Kedah Darul Aman,Shane Smeltz,83,,normal,Wikipédia ms
 2016-0128,Selangor,Ahmad Hazwan Bakri,71,,normal,Wikipédia ms
-2016-0128,Johor Darul Ta'zim,Jorge Pereyra Diaz,65,,normal,Wikipédia ms
+2016-0128,Johor Darul Ta'zim,Jorge Pereyra Díaz,65,,normal,Wikipédia ms
 2016-0128,Johor Darul Ta'zim,Mohd Amri Yahyah,78,,normal,Wikipédia ms
 2016-0129,T-Team,Patrick dos Santos Cruz,85,,normal,Wikipédia ms
 2016-0129,Sri Pahang,Faysal Shayesteh,26,,normal,Wikipédia ms
@@ -3254,7 +3254,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0089,T-Team,Dilshod Sharofutdinov,79,,normal,transfermarkt
 2017-0089,T-Team,Fauzi Kadar,84,,normal,transfermarkt
 2017-0089,T-Team,Yannick N'Djeng,88,,normal,transfermarkt
-2017-0090,Selangor,Forkey Doe,0,,normal,transfermarkt
+2017-0090,Selangor,Forkey Doe,,,normal,transfermarkt
 2017-0091,Selangor,S. Veenod,16,,normal,transfermarkt
 2017-0091,Kedah Darul Aman,Ken Ilsø,30,,normal,transfermarkt
 2017-0092,Perak,Nazrin Nawi,28,,normal,transfermarkt
@@ -4987,9 +4987,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0083,Sri Pahang,Malik Ariff,27,,normal,transfermarkt
 2022-0083,Sri Pahang,Steven Rodríguez,45,1,normal,transfermarkt
 2022-0083,Sri Pahang,Manuel Hidalgo,90,,normal,transfermarkt
-2022-0084,Johor Darul Ta'zim,Fernando Forestieri,0,,normal,transfermarkt
-2022-0084,Johor Darul Ta'zim,Bérgson,0,,normal,transfermarkt
-2022-0084,Terengganu,Hakimi Abdullah,0,,normal,transfermarkt
+2022-0084,Johor Darul Ta'zim,Fernando Forestieri,,,normal,transfermarkt
+2022-0084,Johor Darul Ta'zim,Bérgson,,,normal,transfermarkt
+2022-0084,Terengganu,Hakimi Abdullah,,,normal,transfermarkt
 2022-0085,Negeri Sembilan,Gustavo Almeida,11,,normal,transfermarkt
 2022-0085,Negeri Sembilan,Gustavo Almeida,62,,normal,transfermarkt
 2022-0086,Terengganu,Kpah Sherman,72,,normal,transfermarkt
@@ -5074,7 +5074,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0112,Selangor,Brendan Gan,66,,normal,transfermarkt
 2022-0112,Selangor,Brendan Gan,78,,normal,transfermarkt
 2022-0112,Selangor,Caion,90,,penalti,transfermarkt
-2022-0113,Petaling Jaya City,S. Kumaahran,0,,normal,transfermarkt
+2022-0113,Petaling Jaya City,S. Kumaahran,,,normal,transfermarkt
 2022-0114,Terengganu,Papé Diakité,7,,normal,transfermarkt
 2022-0114,Terengganu,Nik Sharif Haseefy,30,,normal,transfermarkt
 2022-0115,Kedah Darul Aman,Ronald Ngah,11,,normal,transfermarkt

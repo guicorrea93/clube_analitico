@@ -254,12 +254,14 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
+- autores: 1 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
 - Artilheiro: Khalid Jamlus (Perak), 17.
 
 ### 2003
 
 - Formato: pontos corridos, 13 clubes.
 - Jogos: RSSSF.
+- autores: 4 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
 - Artilheiro: Phillimon Chipeta (Perlis), 23.
 
 ### 2004
@@ -302,6 +304,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - UPB-MyTeam x Kuala Muda Naza: placar da RSSSF (o ogol dá 1-2).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 162 jogos e público de 6 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2009; 172 placares iguais, 4 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
+- autores: 5 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - Wikipédia ms: 172 placares iguais, 4 diferentes.
@@ -336,6 +339,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: Wikipédia.
 - jogos de 2012 pelas fontes novas (as matrizes de resultados da Wikipédia en e ms, as caixas de jogo da ms (data, hora e placar) e o calendário do transfermarkt (saison 2011)): os 182 refazem a tabela da RSSSF dos 14 clubes (critério da D-98; pendência de fonte de 25/12/2026); 7 placar(es) com uma fonte contra; 179 datas com duas fontes iguais, 3 com uma, 0 sem data; 18 data(s) com uma fonte contra.
 - autores dos gols de 171 jogos e público de 69 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2012; 182 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
+- autores: 3 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - Wikipédia ms: 182 placares iguais, 0 diferentes.
 
@@ -368,6 +372,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 11 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2015; 132 placares iguais, 0 diferentes); em 112 os gols da página não somam o placar; autores dos gols de 111 jogos e público de 122 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2016; 131 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
+- autores: 10 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
 - RSSSF: 131 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 0 diferentes.
 - transfermarkt: 132 placares iguais, 0 diferentes.
@@ -465,13 +470,13 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- artilheiro pela soma dos autores do transfermarkt (625 de 625 gols, todos os jogos somando o placar): Ayron del Valle 22, como a lista do transfermarkt; a Wikipédia ms dá 23.
+- artilheiro pela Wikipédia en (lista da MFL) e pela Wikipédia ms: Ayron del Valle 23 (D-75); a soma dos autores do transfermarkt (625 de 625 gols) e a lista do transfermarkt dão 22.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
 - autores dos gols de 175 jogos e público de 182 pelo transfermarkt (páginas de rodada, saison_id 2022; 182 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
 - RSSSF: 181 placares iguais, 0 diferentes.
 - Wikipédia: 177 placares iguais, 0 diferentes.
 - transfermarkt: 182 placares iguais, 0 diferentes.
-- Artilheiro: Ayron del Valle (Selangor), 22.
+- Artilheiro: Ayron del Valle (Selangor), 23.
 
 ### 2024/25
 
