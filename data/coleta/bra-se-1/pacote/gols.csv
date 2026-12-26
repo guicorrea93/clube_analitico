@@ -28,6 +28,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0009,Confiança,Zominho,67,,normal,RSSSF
 1954-0009,Confiança,Paulo,71,,normal,RSSSF
 1954-0009,Confiança,Bidu,75,,normal,RSSSF
+1955-0001,Sergipe,Mamede,,,normal,RSSSF
+1955-0001,Santa Cruz-SE,Noca,26,,normal,RSSSF
+1955-0001,Santa Cruz-SE,J. Cego,37,,normal,RSSSF
+1955-0002,Sergipe,Nilson,36,,normal,RSSSF
+1955-0002,Sergipe,Nilson,40,,normal,RSSSF
+1955-0002,Santa Cruz-SE,Valdomiro,,,normal,RSSSF
+1955-0003,Sergipe,Nilson,,,normal,RSSSF
+1955-0003,Sergipe,Nilson,,,normal,RSSSF
+1955-0003,Santa Cruz-SE,Zezé,,,normal,RSSSF
 1968-0091,Confiança,Vevé,19,,normal,RSSSF
 1968-0091,Confiança,Vevé,22,,normal,RSSSF
 1968-0091,Sergipe,Valmir,50,,normal,RSSSF
@@ -927,15 +936,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0005,Guarany-SE,Naldinho,,,normal,RSSSF
 2010-0006,Confiança,Róbson Saci,,,normal,RSSSF
 2010-0006,Confiança,Michel,,,normal,RSSSF
-2010-0008,Olímpico-SE,Fio,,,normal,RSSSF
-2010-0008,Olímpico-SE,Fio,,,normal,RSSSF
-2010-0008,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
-2010-0008,Sergipe,Élton,,,normal,RSSSF
-2010-0009,Sete de Junho,Vágner,,,normal,RSSSF
-2010-0009,Sete de Junho,Ramon,,,normal,RSSSF
-2010-0009,River Plate-SE,Almir Sergipe,,,normal,RSSSF
-2010-0009,River Plate-SE,Fábio Júnior,,,normal,RSSSF
-2010-0010,Riachuelo-SE,André Veiga,,,normal,RSSSF
+2010-0008,Sete de Junho,Vágner,,,normal,RSSSF
+2010-0008,Sete de Junho,Ramon,,,normal,RSSSF
+2010-0008,River Plate-SE,Almir Sergipe,,,normal,RSSSF
+2010-0008,River Plate-SE,Fábio Júnior,,,normal,RSSSF
+2010-0009,Riachuelo-SE,André Veiga,,,normal,RSSSF
+2010-0010,Olímpico-SE,Fio,,,normal,RSSSF
+2010-0010,Olímpico-SE,Fio,,,normal,RSSSF
+2010-0010,Sergipe,Fabinho Cambalhota,,,normal,RSSSF
+2010-0010,Sergipe,Élton,,,normal,RSSSF
 2010-0011,Itabaiana,Tião,,,normal,RSSSF
 2010-0011,Itabaiana,Pedrinho,,,normal,RSSSF
 2010-0011,Guarany-SE,Naldinho,,,normal,RSSSF
@@ -1849,15 +1858,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0023,Boquinhense,Mateus,,,normal,RSSSF
 2015-0023,Sergipe,Bruno Santos,,,normal,RSSSF
 2015-0024,Boquinhense,Nilson Júnior,,,normal,RSSSF
-2015-0025,Estanciano,Da Silva,,,normal,RSSSF
-2015-0025,Estanciano,Da Silva,,,normal,RSSSF
-2015-0025,Estanciano,Damião,,,normal,RSSSF
-2015-0025,Estanciano,Marcelo,,,normal,RSSSF
-2015-0025,Boca Júnior-SE,Erasmo,,,normal,RSSSF
-2015-0025,Boca Júnior-SE,Arouca,,,normal,RSSSF
-2015-0026,Lagarto,Leno,,,normal,RSSSF
-2015-0027,Itabaiana,Kako,,,normal,RSSSF
-2015-0027,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
+2015-0025,Itabaiana,Kako,,,normal,RSSSF
+2015-0025,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
+2015-0026,Estanciano,Da Silva,,,normal,RSSSF
+2015-0026,Estanciano,Da Silva,,,normal,RSSSF
+2015-0026,Estanciano,Damião,,,normal,RSSSF
+2015-0026,Estanciano,Marcelo,,,normal,RSSSF
+2015-0026,Boca Júnior-SE,Erasmo,,,normal,RSSSF
+2015-0026,Boca Júnior-SE,Arouca,,,normal,RSSSF
+2015-0027,Lagarto,Leno,,,normal,RSSSF
 2015-0028,Boca Júnior-SE,Warlei,,,normal,RSSSF
 2015-0028,Boca Júnior-SE,João Willian,,,normal,RSSSF
 2015-0028,Boquinhense,Nilson Júnior,,,normal,RSSSF
@@ -1872,17 +1881,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0032,Coritiba-SE,Agnaldo,,,normal,RSSSF
 2015-0032,Confiança,Leandro Kível,,,normal,RSSSF
 2015-0032,Confiança,Leandro Kível,,,normal,RSSSF
-2015-0033,Estanciano,Da Silva,,,normal,RSSSF
-2015-0033,Lagarto,Xande,,,normal,RSSSF
-2015-0034,Boquinhense,Adriano,,,normal,RSSSF
-2015-0035,Itabaiana,Carlos Henrique,,,normal,RSSSF
-2015-0035,Itabaiana,Kako,,,normal,RSSSF
-2015-0035,Itabaiana,Renan,,,normal,RSSSF
-2015-0035,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
-2015-0036,Confiança,Wallace Pernambucano,,,normal,RSSSF
-2015-0036,Confiança,Everton,,,normal,RSSSF
-2015-0036,Sergipe,Rafinha,,,normal,RSSSF
-2015-0036,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0033,Boquinhense,Adriano,,,normal,RSSSF
+2015-0034,Confiança,Wallace Pernambucano,,,normal,RSSSF
+2015-0034,Confiança,Everton,,,normal,RSSSF
+2015-0034,Sergipe,Rafinha,,,normal,RSSSF
+2015-0034,Sergipe,Diego Neves,,,normal,RSSSF
+2015-0035,Estanciano,Da Silva,,,normal,RSSSF
+2015-0035,Lagarto,Xande,,,normal,RSSSF
+2015-0036,Itabaiana,Carlos Henrique,,,normal,RSSSF
+2015-0036,Itabaiana,Kako,,,normal,RSSSF
+2015-0036,Itabaiana,Renan,,,normal,RSSSF
+2015-0036,Itabaiana,"Patrick ""Branco""",,,normal,RSSSF
 2015-0037,Amadense,Marabá,,,normal,RSSSF
 2015-0037,Lagarto,Alex,,,normal,RSSSF
 2015-0037,Lagarto,Carlinhos,,,normal,RSSSF

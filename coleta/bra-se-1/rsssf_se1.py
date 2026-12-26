@@ -321,10 +321,28 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # 1956: "[at Aracaju Stadium, Aracaju}" (chave no lugar do colchete): a nota engolia o título "STATE FINALS", e a final do
     # campeonato (Paulistano x Santa Cruz) saía como "Fase regional" (achado ao ligar a parada nas linhas não lidas, 23/12/2026)
     ("se1956.htm", [(r"\[at Aracaju Stadium, Aracaju\}", "[at Aracaju Stadium, Aracaju]", "chave no lugar do colchete")]),
+    # 1954 e 1957: o mesmo; a final estadual (Passagem x Confiança; Santa Cruz x Cotinguiba) saía como final do interior
+    # (achado ao conferir as datas de 1954, RC5-283, 26/12/2026)
+    *((f"se{_a}.htm", [(r"\[at Aracaju Stadium, Aracaju\}", "[at Aracaju Stadium, Aracaju]", "chave no lugar do colchete")])
+      for _a in (1954, 1957)),
+    # 1954: a nota debaixo de "STATE FINALS" virava o título da fase ("Fase final"); a regra dela vai na observação da edição
+    ("se1954.htm", [(r"^Notes: First team to reach 4 points wins the finals\.[ \t]*$", "", "nota da final estadual"),
+                    (r"^Final(?=\n\[Sep 05\])", "Tiebreak Final", "final do desempate do 1º turno da capital")]),
     # 1987: jogos encerrado e suspenso, com a explicação entre parênteses: não eram lidos (revisão de 23/12, item 1); o placar
     # fica o da página, com a explicação na nota
     ("se1987.htm", [(r"^([ \t]*(?:Vasco[ \t]+0-1[ \t]+Itabaiana|Lagarto[ \t]+1-0[ \t]+Estanciano))[ \t]+\(([^\n]*?)\)\.?[ \t]*$",
                      r"\1  [\2]", "explicação do jogo entre parênteses")]),
+    # 2009: a tabela da 2ª fase dá ao Itabaiana 0 pontos com 0V 1E (erro da página: a classificação final dá 28 pontos com
+    # 7V 7E, sem punição); o -1 entrava como punição (RC5-288)
+    # 1950: a final do interior ("Leg 1 [Feb 11]") vem depois das zonas (ago-set/1950) e antes da final estadual de
+    # "[Mar 04 and 11, 1951]": é de fev/1951 (RC5-283; o Futebol Nacional não tem esses jogos)
+    ("se1950.htm", [(r"^(Leg 1 \[Feb 11)\]", r"\1, 1951]", "ano da final do interior (depois das zonas de 1950)")]),
+    ("se2009.htm", [(r"^(4\.Itabaiana[ \t]+6[ \t]+0[ \t]+1[ \t]+5[ \t]+2-[ \t]*8[ \t]+)0\b", r"\g<1>1",
+                     "pontos da 2ª fase do Itabaiana: 0V 1E = 1 ponto (a classificação final não tem punição)")]),
+    # 2015: "5.Coritiba 10 0 0 10 5-35 -3" ("Coritiba lost 3 points"): o leitor de tabela perde o sinal dos pontos; a
+    # punição vai na coluna entre J e V, como nas outras páginas com pontos perdidos (RC5-288)
+    ("se2015.htm", [(r"^(5\.Coritiba[ \t]+10)([ \t]+0[ \t]+0[ \t]+10[ \t]+5-35[ \t]+-3)\b", r"\1  -3\2",
+                     "punição de 3 pontos do Coritiba na coluna entre J e V")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
@@ -445,6 +463,14 @@ FASE_ANO: dict[str, dict[str, str]] = {
     "1984": {"First Round": "1º Turno", "First Round Playoff": "1º Turno - Final", "Second Round": "2º Turno",
              "Second Round Playoff": "2º Turno - Final", "Third Round": "3º Turno", "Fourth Round": "4º Turno",
              "Second Place Playoff": "Desempate do vice", "Final Phase": "Fase final"},
+    # 2022: "Second Stage - Semifinals" virava "2º Turno - Semifinal" e "Third Stage - Final", "Terceira fase" (BRSE1-009;
+    # o Futebol Nacional: "2ª Fase - Semifinal" e "3ª Fase - Final")
+    "2022": {"Second Stage - Semifinals": "Semifinal", "Third Stage - Final": "Final"},
+    # 1954: o desempate do 1º turno da capital ("Semifinals" e "Final", sorteado pela federação) e o 2º turno, que herdava o
+    # título "Final" (a tabela vem antes dos jogos): com a final estadual, eram 4 clubes na "Final", e tudo virava "Fase
+    # final" (achado ao conferir as datas de 1954, RC5-283)
+    "1954": {"Semifinals": "Fase regional|Divisão Principal - Desempate",
+             "Tiebreak Final": "Fase regional|Divisão Principal - Desempate", "Final": "Fase regional|Divisão Principal"},
     "2024": {"FIRST STAGE": "Primeira fase", "Relegated Playoff": "Torneio de rebaixamento"},
 }
 # 1943-1958: a divisão da capital ("Divisão Principal") e a do interior (por zonas) à parte, e o campeão estadual nas

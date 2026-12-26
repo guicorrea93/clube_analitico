@@ -1330,6 +1330,8 @@ SEM_VICE: dict[str, str] = {
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
+    "1934": ["liga interrompida em 28/08 (página da RSSSF); o Sol Levante x Cabo Branco de 12/08, interrompido a 8 minutos do fim com o Cabo Branco vencendo, conta como vitória do Cabo Branco, como na tabela da página; o Sol Levante x Botafogo de data desconhecida (\"Sol Levante probably won the points\") fica de fora, como na tabela"],
+    "1956": ["a final (Botafogo x Auto Esporte) foi em março de 1958 (página da RSSSF e Futebol Nacional)"],
     "1920": ["vice indefinido: só a Wikipédia dá (São Paulo Football Club)"],
     "1921": ["vice indefinido: só a Wikipédia dá (Cabo Branco)"],
     "1925": ["vice indefinido: só a Wikipédia dá (Cabo Branco)"],

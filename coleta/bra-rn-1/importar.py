@@ -221,7 +221,13 @@ _CODIGO_NORMA = {clubes_rn1.norm(k) for k in NOME_CODIGO}
 def _nome_ano(ano, n: str) -> str | None:
     return (_NOME_ANO_NORMA.get((str(ano), clubes_rn1.norm(n))) or (None,))[0]
 # jogos do calendário do ogol que estão errados (a RSSSF e a tabela publicada mostram outro jogo): código do jogo -> motivo
-OGOL_IGNORAR: dict[str, str] = {}
+OGOL_IGNORAR: dict[str, str] = {
+    # RC5-285: jogos só do ogol que repetem jogos da página com o mando trocado (a Bola n@ Área tem um jogo só em cada
+    # confronto, como a página)
+    "6859638": "2006: Baraúnas 2-1 Potiguar (19/02) = Potiguar 1-2 Baraúnas da página (12/02)",
+    "6859634": "2006: América 2-1 Alecrim (25/02) = Alecrim 1-2 América da página (12/02)",
+    "6859653": "2006: Macau 1-2 ASSU (08/03) = ASSU 2-1 Macau da página (22/02; a Bola: Macau 1x2 ASSU em 22/02)",
+}
 # jogos da RSSSF que ficam de fora: (ano, nome do clube) -> motivo
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo
@@ -1319,6 +1325,12 @@ NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+# punição ou bônus da página que punicoes.das_tabelas não pega (a edição com o ogol de base não casa as tabelas da página
+# com os jogos): temporada -> {(fase, clube): pontos}
+AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {
+    # RC5-289: "8.Palmeira 7 3 1 3 9-11 -2 [2]" e "[2] Had 12 points deducted for fielding an underage player" (1º turno)
+    "2021": {("Primeira fase", "Palmeira do Potengi"): -12},
+}
 OBS_EDICAO: dict[str, list[str]] = {
     "1920": ["título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista "
              "da RSSSF e o Futebol Nacional dão só o América"],
@@ -1551,6 +1563,11 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for (fase, clube), v in AJUSTE_MANUAL.get(str(ano), {}).items():   # punição da página que o leitor não pega
+        c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
+        if c:
+            ajustes_fase[(fase, c)] = ajustes_fase.get((fase, c), 0) + v
+            log.append(f"{ano}: {fase}: {clube} {v:+d} ponto(s) (AJUSTE_MANUAL)")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

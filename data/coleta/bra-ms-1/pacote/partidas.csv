@@ -1554,7 +1554,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0040,2005,Fase única,,10,2005-04-03,,Operário-MS,SERC,1,0,,,,,,,RSSSF Brasil,,,
 2005-0041,2005,Fase única,,11,2005-04-10,,CENE,Pantanal,6,1,,,,,,,RSSSF Brasil,,,
 2005-0042,2005,Fase única,,11,2005-04-10,,URSO Mundo Novo,Águia Negra,4,1,,,,,,,RSSSF Brasil,,,
-2005-0043,2005,Fase única,,11,2005-04-10,,Maracaju,Operário-MS,1,3,,,,,,,RSSSF Brasil,,,
+2005-0043,2005,Fase única,,11,2005-04-10,,Maracaju,Operário-MS,1,2,,,,,,,RSSSF Brasil,,,"placar corrigido: 1-3 na página da RSSSF; Futebol Nacional e Bola n@ Área (BRMS1-004); a tabela da própria página dá ao Operário 33-12, que fecha com o 1-2"
 2005-0044,2005,Fase única,,11,2005-04-10,,SERC,Rio Verde-MS,4,3,,,,,,,RSSSF Brasil,,,
 2005-0045,2005,Fase única,,12,2005-04-16,,Operário-MS,Rio Verde-MS,2,1,,,,,,,RSSSF Brasil,,,
 2005-0046,2005,Fase única,,12,2005-04-17,,SERC,CENE,2,8,,,,,,,RSSSF Brasil,,,
@@ -1910,7 +1910,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0128,2008,Segunda fase,,3,2008-05-10,,União-MS,Comercial-MS,0,3,,,,,,,RSSSF Brasil,ogol:555413,,
 2008-0129,2008,Segunda fase,,3,2008-05-10,,Operário-MS,Águia Negra,1,0,,,,,,,RSSSF Brasil,ogol:555414,,
 2008-0130,2008,Segunda fase,,4,2008-05-17,,Comercial-MS,União-MS,2,0,,,,,,,RSSSF Brasil,ogol:555415,,
-2008-0131,2008,Segunda fase,,4,2008-05-18,,Corumbaense,Misto,1,2,,,,,,,RSSSF Brasil,ogol:555416,,
+2008-0131,2008,Segunda fase,,4,2008-05-18,,Corumbaense,Misto,0,2,,,,,,,RSSSF Brasil,ogol:555416,,placar corrigido: 1-2 na página da RSSSF; ogol e Bola n@ Área (as duas dão 0-2; a página não dá os autores
 2008-0132,2008,Segunda fase,,4,2008-05-18,,Costa Rica EC,Naviraiense,4,1,,,,,,,RSSSF Brasil,ogol:555418,,
 2008-0133,2008,Segunda fase,,4,2008-05-18,,CENE,Ivinhema,1,1,,,,,,,RSSSF Brasil,ogol:555417,,
 2008-0134,2008,Segunda fase,,4,2008-05-18,,Águia Negra,Operário-MS,0,0,,,,,,,RSSSF Brasil,ogol:555419,,
@@ -2323,7 +2323,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0155,2010,Semifinal,,,2010-05-23,16:00,SERC,Naviraiense,1,0,,,,,,,RSSSF Brasil,ogol:1242029,,
 2010-0156,2010,Semifinal,,,2010-05-23,16:00,Itaporã,Comercial-MS,0,0,,,,,,,RSSSF Brasil,ogol:1242028,,
 2010-0157,2010,Final,,,2010-05-30,,Naviraiense,Comercial-MS,1,2,,,,,,,RSSSF Brasil,ogol:1245317,,
-2010-0158,2010,Final,,,2010-06-06,18:00,Comercial-MS,Naviraiense,1,0,,,,,,,RSSSF Brasil,ogol:1245318,,
+2010-0158,2010,Final,,,2010-06-05,18:00,Comercial-MS,Naviraiense,1,0,,,,,,,RSSSF Brasil,ogol:1245318,,
 2011-0001,2011,Fase classificatória,Grupo A,1,2011-03-12,18:30,Corumbaense,Águia Negra,2,1,,,,,,,RSSSF Brasil,ogol:1667315,,
 2011-0002,2011,Fase classificatória,Grupo A,1,2011-03-12,20:00,7 de Setembro-MS,Itaporã,3,3,,,,,,,RSSSF Brasil,ogol:1667316,,
 2011-0003,2011,Fase classificatória,Grupo A,1,2011-03-13,11:00,Ponta Porã,Naviraiense,2,4,,,,,,,RSSSF Brasil,ogol:1667317,,

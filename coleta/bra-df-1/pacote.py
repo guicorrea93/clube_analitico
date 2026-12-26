@@ -23,6 +23,8 @@ from rsssf_df1 import rsssf
 ARTILHEIRO_FORA: dict[str, str] = {
     "1964": "a lista dá Lula (Guanabara) e Zezito (Nacional), 8 gols, sem dizer se é do campeonato amador ou do profissional; "
             "os dois clubes são do amador, e nenhuma das edições de 1964 tem jogos",
+    # D-75 (BRDF1-011): duas versões e nenhuma 3ª fonte (a Bola n@ Área não dá artilheiro de 1967)
+    "1967": "a lista da RSSSF dá Luizinho (Rabello), 9 gols; o Futebol Nacional dá Cid (Rabello), 10",
 }
 
 
@@ -181,7 +183,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
         if str(ano) in ARTILHEIRO_FORA:
-            pass
+            nota = f"sem artilheiro: {ARTILHEIRO_FORA[str(ano)]} (D-75)"
+            if nota not in OBS_EDICAO.get(str(ano), []):
+                OBS_EDICAO.setdefault(str(ano), []).append(nota)
         elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (dftops.htm)"])

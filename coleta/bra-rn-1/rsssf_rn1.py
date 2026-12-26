@@ -332,6 +332,13 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("rn2012.htm", [(r"(?m)^América([ \t]+)1-2([ \t]+)ABC[ \t]*$",
                      r"ABC\g<1>1-2\g<2>América  [mando e placar do ogol e da Bola n@ Área; a página dá América 1-2 ABC]",
                      "semifinal do 2º turno com os clubes trocados")]),
+    # 2021: "8.Palmeira 7 3 1 3 9-11 -2 [2]" ("Had 12 points deducted"): o leitor de tabela perde o sinal dos pontos; a
+    # punição vai na coluna entre J e V, como nas outras páginas com pontos perdidos (RC5-289)
+    ("rn2021.htm", [(r"^(8\.Palmeira[ \t]+7)([ \t]+3[ \t]+1[ \t]+3[ \t]+9-11[ \t]+-2)\b", r"\1  -12\2",
+                     "punição de 12 pontos do Palmeira na coluna entre J e V")]),
+    # 2026: "Potyguar(CN) e Globo foram rebaixados.": o nome com a sigla não casava com o clube (RC5-289)
+    ("rn2026.htm", [(r"Potyguar\(CN\) e Globo foram rebaixados", "Potyguar Seridoense e Globo foram rebaixados",
+                     "nome do Potyguar Seridoense no texto do rebaixamento")]),
     # 1929: dois jogos sem data ("  /   - ABC 1-0 Santa Cruz"); o "/" virava nome de clube
     ("rn1929.htm", [(r"(?m)^[ \t]*/[ \t]*-[ \t]*", "", "jogo sem data (\"/ -\"): fica sem data"),
                     (r"(?m)^(\[[^\]\n]+\])[ \t]*Sport[ \t]+wo[ \t]+Alecrim[ \t]*\(3\)", r"\1\nSport  WO-0  Alecrim",

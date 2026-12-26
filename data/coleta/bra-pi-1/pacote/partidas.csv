@@ -461,7 +461,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-0024,1973,2º Turno,,,1973-07-08,,River-PI,Flamengo-PI,2,0,,,,,,,RSSSF Brasil,,,
 1973-0025,1973,2º Turno,,,1973-07-08,,Auto Esporte-PI,Parnaíba,0,1,,,,,,,RSSSF Brasil,,,
 1973-0026,1973,2º Turno,,,1973-07-12,,Tiradentes-PI,Piauí,0,0,,,,,,,RSSSF Brasil,,,
-1973-0027,1973,2º Turno,,,1973-07-15,,Flamengo-PI,Tiradentes-PI,1,0,,,,,,,RSSSF Brasil,,,Flamengo lost the points due to abandon the field
+1973-0027,1973,2º Turno,,,1973-07-15,,Flamengo-PI,Tiradentes-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Tiradentes-PI; pontos dados fora de campo; placar de campo 1-0; Flamengo lost the points due to abandon the field
 1973-0028,1973,2º Turno,,,1973-07-18,,Auto Esporte-PI,Piauí,2,1,,,,,,,RSSSF Brasil,,,
 1973-0029,1973,2º Turno,,,1973-07-18,,River-PI,Parnaíba,2,0,,,,,,,RSSSF Brasil,,,
 1973-0030,1973,2º Turno,,,1973-07-22,,River-PI,Tiradentes-PI,2,1,,,,,,,RSSSF Brasil,,,

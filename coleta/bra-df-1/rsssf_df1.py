@@ -498,7 +498,9 @@ def _ficha_pt(t: str) -> str:
                 if md[2].lower() in _MES_POR_EXTENSO:
                     data = f"[{_MES_POR_EXTENSO[md[2].lower()]} {int(md[1])}, {md[3]}]"
             elif mg := re.match(r"Gols?\s*:\s*(.*?)[ .]*$", b):
-                autores = mg[1].strip()
+                # "Dinarte (3) e Paulinho - " (o visitante não marcou): o traço sozinho no fim ou no começo não é autor
+                # (o "Paulinho -" de 1971, "Aderbal -" de 1976 e "Wander -" de 1981 entravam com o traço; BRDF1-012)
+                autores = re.sub(r"^-\s*|\s*-$", "", mg[1].strip()).strip()
         if data:
             saida.append(data)
         saida.append(l)
@@ -564,7 +566,20 @@ TURNO_NO_FIM = re.compile(r"(?i)^(.*?)[\s\-–]*\bdo\s+(primeiro|segundo|terceir
 # títulos do campeonato sem a palavra "campeonato", por temporada
 # (a decisão do campeonato depois do último turno: final, fase final ou triangular dos vencedores dos turnos)
 FIM_DOS_TURNOS: dict[str, str] = {"1975": "FINAL", "1976": "FASE FINAL", "1977": "FASE FINAL", "1978": "Final Phase",
-                                  "1979": "Final", "1981": "FASE FINAL", "2004": "FINAL:"}
+                                  "1979": "Final", "1981": "FASE FINAL", "2004": "FINAL:",
+                                  # BRDF1-008: a final do campeonato de 1982, a fase final de 1984 (com os pontos de bônus)
+                                  # e as semifinais e a final de 1988, depois do último turno
+                                  "1982": "Final", "1984": "Final Phase", "1988": "Semifinals"}
+# BRDF1-008: os turnos com outro nome na página: 1982 "1st Stage - 1st Phase" e "3th Stage"; 1984 "First Round Playoff" e
+# "Second/Third/Fourth Stage Playoff" (o desempate de cada turno, que entrava na fase de liga dele) e "Third Round"
+_TURNOS_DA_PAGINA = {
+    "df1982.htm": [(r"^(1st|2nd|3th) Stage - 1st Phase[ \t]*$", lambda m: f"{_ORD_EN[m[1]]} Stage"),
+                   (r"^(1st|2nd|3th) Stage - Quadrangular[ \t]*$", lambda m: f"{_ORD_EN[m[1]]} Stage - Quadrangular")],
+    "df1984.htm": [(r"^First Round Playoff[ \t]*$", "First Stage - Final"),
+                   (r"^(Second|Third|Fourth) Stage Playoff[ \t]*$", r"\1 Stage - Final"),
+                   (r"^Third Round[ \t]*$", "Third Stage")],
+}
+_ORD_EN = {"1st": "First", "2nd": "Second", "3th": "Third"}
 
 
 def _titulo(s: str) -> bool:
@@ -596,6 +611,8 @@ def _turno_nos_titulos(t: str, temporada: str) -> str:
     return "\n".join(saida)
 
 
+for _arq, _lista in _TURNOS_DA_PAGINA.items():
+    rsssf.CORRECOES.setdefault(_arq, []).extend((p, r, "nome do turno na página (BRDF1-008)") for p, r in _lista)
 for _t in COM_PAGINA:
     if ano_de(_t) in ANOS_TURNOS:
         rsssf.CORRECOES[pagina_rsssf(_t)].append((lambda t, _a=_t: _turno_nos_titulos(t, _a), None,

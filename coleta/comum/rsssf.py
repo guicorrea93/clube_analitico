@@ -202,6 +202,13 @@ PONTOS_DADOS = re.compile(r"(?i)(?:match awarded as (?:a )?win of|points? (?:wer
 MEXE_NO_RESULTADO = re.compile(r"(?i)pontos|points|anul|annul|cancel|\bW\.?O\.?\b|desist|abandon|perdeu|ganhou|venceu|\bwon\b|"
                                r"\blost\b|award|confirma|originally|suspens|interromp|encerrad|\bpk\b|p\.k\.|pen\b|pen\.|p[eê]naltis|aet|"
                                r"prorroga")
+# "X won the points", "X lost the points (to Y)", "X purposedly fielded irregular players and lost the points" na nota de um
+# jogo com placar (RN 1943, SE 1949, PB 1965; RC5-286 e RC5-287): os pontos fora de campo, ligados em todos os estados
+# (D-15). X abre a frase da nota; "apparently", "probably", "Both teams" e o jogo anulado ficam como estão (a decidir)
+_NOME_NOTA = r"[A-ZÀ-Ý][\wÀ-ú/'.-]*(?:\s+(?:(?:e|de|da|do|dos|das)\s+)?[A-ZÀ-Ý][\wÀ-ú/'.-]*){0,3}"
+PONTOS_GANHOS = re.compile(r"(?:^|[.;]\s+)(?P<x>" + _NOME_NOTA + r")\s+(?:purposedly\s+fielded\s+[^.;]*?\s+and\s+)?"
+                           r"(?P<r>won|lost)\s+(?:all\s+(?:the\s+)?|the\s+)points\b")
+PONTOS_EM_DUVIDA = re.compile(r"(?i)apparently|probably|believed|might|\bif\b|annul|anulad|^both\b|[.;]\s*both\b")
 WO_NA_NOTA = re.compile(r"(?i)\bW\.?O\.?\b|won the points|ganhou os pontos|gave away|points awarded|cedeu os pontos")
 
 
@@ -553,6 +560,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
     # começa depois da lista de participantes (o primeiro título de fase/grupo/rodada com jogo logo depois)
     fase, grupo, rodada, data, data2 = "Fase única", "", None, None, None
     ano_data, mes_ant, virou = ano_inicial(linhas, ano), 0, False
+    voltou = False   # o ano voltou ao da temporada depois de uma data com o seguinte escrito (RC5-283)
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
     tab: Tabela | None = None
@@ -566,7 +574,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
 
     def ler_data(txt: str) -> bool:
         """Aplica a data de "[Sep 12]", "[Nov 04, 12]" (ida e volta), "[09 Outubro]", "[16 Oct]" ou "[xx Oct]"."""
-        nonlocal data, data2, ano_data, mes_ant, iniciou, virou, intervalo
+        nonlocal data, data2, ano_data, mes_ant, iniciou, virou, intervalo, voltou
         # intervalo de datas ("[Feb 5-7]", "[Mar 31-Apr 2]"): o jogo fica sem data, com "data entre ..." (D-228, 25/12: a
         # regra de todas as coletas; antes, "[Mar 31-Apr 2]" e "[Feb 3-Mar 10]" davam o 1º dia)
         if (mi := INTERVALO.match(txt)) and MESES.get(mi["m1"].lower()):
@@ -613,13 +621,23 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         # página (antes só quando o ano corrente era o da temporada: a página do Paraense de 2010, que abre em
         # "[Nov 21 2009]", ficava com 2009 até o fim; BRPA1-002)
         if explicito:
-            virou = False
+            virou = voltou = False
+        elif voltou and mes <= 6 and mes_ant >= 7:
+            # ... e a página volta aos primeiros meses: o ano seguinte de novo (o "[sep 14]" no meio do 3º turno do
+            # Paranaense de 1954, jogado em jan-mar/1955: sem isto, fevereiro e março ficavam em 1954)
+            ano_data, virou, voltou = ano_data + 1, True, False
         elif mes_ant >= 10 and mes <= 3 and not virou:
             ano_data, virou = ano_data + 1, True
         elif virou and mes >= 10 and 1 <= mes_ant <= 6:
             # a página volta ao fim do ano anterior (o grupo seguinte recomeça em "[Nov 27]" depois de fevereiro: Paraense
             # 2006, cuja 1ª fase foi em nov-dez de 2005; BRPA1-002): o ano volta também
             ano_data, virou = ano_data - 1, False
+        elif not virou and ano_data == ano + 1 and mes >= 7 and 1 <= mes_ant <= 6:
+            # o mesmo depois de uma data com o ano seguinte escrito ("Leg 1 [Jan 24, 1954]" na final da capital): a seção
+            # seguinte (as zonas do interior, set-nov) é do ano da temporada; antes ficava no seguinte, conferir_data a
+            # trazia de volta e a final do interior (jan-fev) pulava dois anos e voltava ao da temporada (SE 1953 e 1954,
+            # RC5-283)
+            ano_data, voltou = ano_data - 1, True
         mes_ant, iniciou, intervalo = mes, True, None
         data = f"{ano_data:04d}-{mes:02d}-{int(dia):02d}" if dia.isdigit() and 1 <= int(dia) <= 31 else None   # "[Mar 77]": não é dia
         data2 = None
@@ -683,7 +701,9 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if re.match(r"^(moved|postponed|rescheduled) match", s, re.I) or re.match(r"^jogos? adiados?", s, re.I):
             rodada, ultimo = None, None   # jogos adiados: são de rodadas anteriores (o importador descobre qual)
             # a data no título ("Postponed Match Round 2 [Jul 1]", "Moved Matches [May 30]") vale para os jogos de baixo; antes
-            # eles ficavam com a data da rodada de cima (Potiguar 1997, BRRN1-008)
+            # eles ficavam com a data da rodada de cima (Potiguar 1997, BRRN1-008). Sem data no título, ficam sem data (o
+            # "Vasco n/p Itabaiana" do Sergipano de 1997 ficava com o dia do jogo de cima; BRSE1-007)
+            data, data2, intervalo = None, None, None
             if (dr := re.search(r"\[[^\]]+\]", s)) and (INTERVALO.match(dr[0]) or not re.search(r"\d-\d", dr[0])):
                 ler_data(dr[0])
             continue
@@ -789,6 +809,12 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                         (venc := _lado(mp["x"].strip(), a, b)) and not re.search(r"(?i)\bnot\b|não foi confirmado", nota):
                     # pontos dados fora de campo ("match awarded as win of América due to ...", "points awarded to Carioca"):
                     # vitória sem gols de quem ganhou os pontos, com o placar de campo na nota (D-15; revisão de 23/12)
+                    ultimo.nota = f"W.O.: victory awarded to {venc}; pontos dados fora de campo; placar de campo {ultimo.gm}-{ultimo.gv}; {nota}"
+                    ultimo.gm = ultimo.gv = None
+                    ultimo.especial = "awd"
+                elif (mg := PONTOS_GANHOS.search(nota)) and not PONTOS_EM_DUVIDA.search(nota) and \
+                        (lado := _lado(mg["x"].strip(), a, b)):
+                    venc = lado if mg["r"] == "won" else (b if lado == a else a)
                     ultimo.nota = f"W.O.: victory awarded to {venc}; pontos dados fora de campo; placar de campo {ultimo.gm}-{ultimo.gv}; {nota}"
                     ultimo.gm = ultimo.gv = None
                     ultimo.especial = "awd"

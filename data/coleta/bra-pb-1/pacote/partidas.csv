@@ -169,9 +169,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934-0009,1934,Fase única,,,1934-07-01,,Pitaguares,Sport-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
 1934-0010,1934,Fase única,,,1934-07-15,,Cabo Branco,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1934-0011,1934,Fase única,,,1934-07-29,,Botafogo-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1934-0012,1934,Fase única,,,1934-08-19,,Botafogo-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares won the points as Botafogo fielded an irregular player
-1934-0013,1934,Fase única,,,1934-08-26,,Cabo Branco,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points as Botafogo withdrew the league early in the week
-1934-0014,1934,Fase única,,,1934-08-28,,Sol Levante,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante; Sol Levante probably won the points
+1934-0012,1934,Fase única,,,1934-08-12,,Sol Levante,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.; Cabo Branco won; interrupted with 8' left, Cabo Branco was winning (the table counts it"
+1934-0013,1934,Fase única,,,1934-08-19,,Botafogo-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares won the points as Botafogo fielded an irregular player
+1934-0014,1934,Fase única,,,1934-08-26,,Cabo Branco,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points as Botafogo withdrew the league early in the week
 1935-0001,1935,Fase única,,,1935-04-28,,Pitaguares,Internacional (João Pessoa),1,3,,,,,,,RSSSF Brasil,,,
 1935-0002,1935,Fase única,,,1935-05-12,,Palmeiras-PB,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1935-0003,1935,Fase única,,,1935-05-26,,Felipeia,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
@@ -681,10 +681,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1956-0024,1956,2º Turno,,,1956-09-16,,Auto Esporte,Botafogo-PB,1,3,,,,,,,RSSSF Brasil,,,
 1956-0025,1956,2º Turno,,,1957-01-06,,Vasco da Gama-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Vasco once again did not show
 1956-0026,1956,Desempate do 2º turno,,,1957-03-10,,Auto Esporte,Santos-PB,0,0,,,,,,,RSSSF Brasil,,,
-1956-0027,1956,Desempate do 2º turno,,,1957-03-10,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo.",W.O.: vitória do Auto Esporte
+1956-0027,1956,Desempate do 2º turno,,,1957-03-17,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo.",W.O.: vitória do Auto Esporte
 1956-0028,1956,Desempate do 2º turno,,,1957-03-24,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte
-1956-0029,1956,Final,,,1957-03-02,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
-1956-0030,1956,Final,,,1957-03-09,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
+1956-0029,1956,Final,,,1958-03-02,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
+1956-0030,1956,Final,,,1958-03-09,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
 1957-0001,1957,Fase única,,1,1957-08-10,,Botafogo-PB,Oitizeiro,8,0,,,,,,,RSSSF Brasil,,,
 1957-0002,1957,Fase única,,1,1957-08-18,,Auto Esporte,Santos-PB,3,0,,,,,,,RSSSF Brasil,,,
 1957-0003,1957,Fase única,,2,1957-08-25,,Oitizeiro,Estrela do Mar-PB,1,4,,,,,,,RSSSF Brasil,,,
@@ -964,30 +964,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1963-0019,1963,1º Turno,,,1963-10-30,,União-PB,Botafogo-PB,1,1,,,,,,,RSSSF Brasil,,,
 1963-0020,1963,1º Turno,,,1963-11-03,,Campinense,Santos-PB,7,1,,,,,,,RSSSF Brasil,,,
 1963-0021,1963,1º Turno,,,1963-11-06,,Red Cross,Santos-PB,1,4,,,,,,,RSSSF Brasil,,,
-1963-0022,1963,2º Turno,,,1963-01-04,,Treze,Santos-PB,6,0,,,,,,,RSSSF Brasil,,,
-1963-0023,1963,2º Turno,,,1963-01-05,,Campinense,Grêmio-PB,2,0,,,,,,,RSSSF Brasil,,,
-1963-0024,1963,2º Turno,,,1963-01-08,,Santos-PB,Red Cross,4,2,,,,,,,RSSSF Brasil,,,
-1963-0025,1963,2º Turno,,,1963-01-12,,Campinense,União-PB,5,0,,,,,,,RSSSF Brasil,,,
-1963-0026,1963,2º Turno,,,1963-01-12,,Grêmio-PB,Treze,1,2,,,,,,,RSSSF Brasil,,,
-1963-0027,1963,2º Turno,,,1963-01-15,,Botafogo-PB,Grêmio-PB,4,2,,,,,,,RSSSF Brasil,,,
-1963-0028,1963,2º Turno,,,1963-01-15,,Treze,União-PB,1,1,,,,,,,RSSSF Brasil,,,
-1963-0029,1963,2º Turno,,,1963-01-18,,Treze,Red Cross,7,1,,,,,,,RSSSF Brasil,,,
-1963-0030,1963,2º Turno,,,1963-01-19,,Campinense,Botafogo-PB,2,0,,,,,,,RSSSF Brasil,,,
-1963-0031,1963,2º Turno,,,1963-01-22,,União-PB,Grêmio-PB,1,2,,,,,,,RSSSF Brasil,,,
-1963-0032,1963,2º Turno,,,1963-01-26,,Botafogo-PB,União-PB,1,1,,,,,,,RSSSF Brasil,,,
-1963-0033,1963,2º Turno,,,1963-01-26,,Treze,Campinense,1,0,,,,,,,RSSSF Brasil,,,
-1963-0034,1963,2º Turno,,,1963-01-29,,Grêmio-PB,Red Cross,1,0,,,,,,,RSSSF Brasil,,,
-1963-0035,1963,2º Turno,,,1963-11-24,,Santos-PB,Botafogo-PB,1,0,,,,,,,RSSSF Brasil,,,
-1963-0036,1963,2º Turno,,,1963-11-27,,Botafogo-PB,Red Cross,2,0,,,,,,,RSSSF Brasil,,,
-1963-0037,1963,2º Turno,,,1963-12-01,,Grêmio-PB,Santos-PB,1,0,,,,,,,RSSSF Brasil,,,
-1963-0038,1963,2º Turno,,,1963-12-04,,União-PB,Santos-PB,2,1,,,,,,,RSSSF Brasil,,,
-1963-0039,1963,2º Turno,,,1963-12-08,,União-PB,Red Cross,6,3,,,,,,,RSSSF Brasil,,,
-1963-0040,1963,2º Turno,,,1963-12-11,,Santos-PB,Campinense,0,2,,,,,,,RSSSF Brasil,,,
-1963-0041,1963,2º Turno,,,1963-12-11,,Treze,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
-1963-0042,1963,2º Turno,,,1963-12-15,,Red Cross,Campinense,1,5,,,,,,,RSSSF Brasil,,,
-1963-0043,1963,Final,,,1963-01-30,,Treze,Campinense,1,1,,,,,,,RSSSF Brasil,,,
-1963-0044,1963,Final,,,1963-02-02,,Campinense,Treze,2,0,,,,,,,RSSSF Brasil,,,
-1963-0045,1963,Final,,,1963-02-06,,Campinense,Treze,2,2,,,,,,,RSSSF Brasil,,,
+1963-0022,1963,2º Turno,,,1963-11-24,,Santos-PB,Botafogo-PB,1,0,,,,,,,RSSSF Brasil,,,
+1963-0023,1963,2º Turno,,,1963-11-27,,Botafogo-PB,Red Cross,2,0,,,,,,,RSSSF Brasil,,,
+1963-0024,1963,2º Turno,,,1963-12-01,,Grêmio-PB,Santos-PB,1,0,,,,,,,RSSSF Brasil,,,
+1963-0025,1963,2º Turno,,,1963-12-04,,União-PB,Santos-PB,2,1,,,,,,,RSSSF Brasil,,,
+1963-0026,1963,2º Turno,,,1963-12-08,,União-PB,Red Cross,6,3,,,,,,,RSSSF Brasil,,,
+1963-0027,1963,2º Turno,,,1963-12-11,,Santos-PB,Campinense,0,2,,,,,,,RSSSF Brasil,,,
+1963-0028,1963,2º Turno,,,1963-12-11,,Treze,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
+1963-0029,1963,2º Turno,,,1963-12-15,,Red Cross,Campinense,1,5,,,,,,,RSSSF Brasil,,,
+1963-0030,1963,2º Turno,,,1964-01-04,,Treze,Santos-PB,6,0,,,,,,,RSSSF Brasil,,,
+1963-0031,1963,2º Turno,,,1964-01-05,,Campinense,Grêmio-PB,2,0,,,,,,,RSSSF Brasil,,,
+1963-0032,1963,2º Turno,,,1964-01-08,,Santos-PB,Red Cross,4,2,,,,,,,RSSSF Brasil,,,
+1963-0033,1963,2º Turno,,,1964-01-12,,Campinense,União-PB,5,0,,,,,,,RSSSF Brasil,,,
+1963-0034,1963,2º Turno,,,1964-01-12,,Grêmio-PB,Treze,1,2,,,,,,,RSSSF Brasil,,,
+1963-0035,1963,2º Turno,,,1964-01-15,,Botafogo-PB,Grêmio-PB,4,2,,,,,,,RSSSF Brasil,,,
+1963-0036,1963,2º Turno,,,1964-01-15,,Treze,União-PB,1,1,,,,,,,RSSSF Brasil,,,
+1963-0037,1963,2º Turno,,,1964-01-18,,Treze,Red Cross,7,1,,,,,,,RSSSF Brasil,,,
+1963-0038,1963,2º Turno,,,1964-01-19,,Campinense,Botafogo-PB,2,0,,,,,,,RSSSF Brasil,,,
+1963-0039,1963,2º Turno,,,1964-01-22,,União-PB,Grêmio-PB,1,2,,,,,,,RSSSF Brasil,,,
+1963-0040,1963,2º Turno,,,1964-01-26,,Botafogo-PB,União-PB,1,1,,,,,,,RSSSF Brasil,,,
+1963-0041,1963,2º Turno,,,1964-01-26,,Treze,Campinense,1,0,,,,,,,RSSSF Brasil,,,
+1963-0042,1963,2º Turno,,,1964-01-29,,Grêmio-PB,Red Cross,1,0,,,,,,,RSSSF Brasil,,,
+1963-0043,1963,Final,,,1964-01-30,,Treze,Campinense,1,1,,,,,,,RSSSF Brasil,,,
+1963-0044,1963,Final,,,1964-02-02,,Campinense,Treze,2,0,,,,,,,RSSSF Brasil,,,
+1963-0045,1963,Final,,,1964-02-06,,Campinense,Treze,2,2,,,,,,,RSSSF Brasil,,,
 1964-0001,1964,Fase única,,,1964-07-05,,Campinense,União-PB,3,0,,,,,,,RSSSF Brasil,,,
 1964-0002,1964,Fase única,,,1964-07-05,,Botafogo-PB,5 de Agosto,1,0,,,,,,,RSSSF Brasil,,,
 1964-0003,1964,Fase única,,,1964-07-08,,Santos-PB,Auto Esporte,1,3,,,,,,,RSSSF Brasil,,,
@@ -1152,7 +1152,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1965-0085,1965,2º Turno,,4,1966-01-09,,Guarabira EC,Treze,2,3,,,,,,,RSSSF Brasil,,,
 1965-0086,1965,2º Turno,,4,1966-01-09,,Nacional-PB,União-PB,1,2,,,,,,,RSSSF Brasil,,,
 1965-0087,1965,2º Turno,,5,1966-01-12,,Treze,Botafogo-PB,5,0,,,,,,,RSSSF Brasil,,,
-1965-0088,1965,2º Turno,,5,1966-01-12,,União-PB,Guarabira EC,0,1,,,,,,,RSSSF Brasil,,,Guarabira lost the points to União for fielding an irregular player
+1965-0088,1965,2º Turno,,5,1966-01-12,,União-PB,Guarabira EC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do União-PB; pontos dados fora de campo; placar de campo 0-1; Guarabira lost the points to União for fielding an irregular player
 1965-0089,1965,2º Turno,,5,1966-01-12,,Nacional-PB,Campinense,0,0,,,,,,,RSSSF Brasil,,,
 1965-0090,1965,2º Turno,,6,1966-01-15,,Campinense,Guarabira EC,2,1,,,,,,,RSSSF Brasil,,,Campinense bought the home field rights to the match
 1965-0091,1965,2º Turno,,6,1966-01-16,,Treze,União-PB,2,2,,,,,,,RSSSF Brasil,,,

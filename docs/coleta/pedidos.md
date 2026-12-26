@@ -3854,3 +3854,75 @@ adiados de AL 1997 (3) e MT 1997 (1). Séries C e D, Copa do Brasil e A2 rodadas
 OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois).
 
 **Agente 1:** recarregar os 27 estaduais (depois da reconferência); conferir o BRMA1-016 na tela.
+
+## Parecer da revisão de 23/12 (13 estaduais): médios e baixos, lote 2 (SE, DF e MS) e os novos da reconferência — 26/12/2026
+
+Ordem do Guilherme de 25/12, 2º item, lote 2: Sergipano, Brasiliense e Sul-Mato-Grossense, com as decisões D-186 a
+D-188, e os 10 achados novos da reconferência de 26/12 (RC5-283 a RC5-292: SE, PB e RN). Nenhuma mudança de campeão ou
+vice sem decisão D-.
+
+**Sergipano (`bra-se-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRSE1-001, 003, 005, 015 | feitos antes (reconferência) | |
+| BRSE1-002 | feito | 1998: Itabaiana 2-0 Lagartense em 15/02; o Lagarto EC sai de 1998 (8 clubes) |
+| BRSE1-004 / RC5-288 | feito | 2015 Coritiba -3 (-3 pontos; a correção da página põe a punição na coluna entre J e V); 2009 Itabaiana sem ajuste (28 pontos; a tabela da 2ª fase dava 0 ponto com 1 empate) |
+| BRSE1-006 / RC5-283 | feito | 1950 final do interior em 11, 18 e 25/02/1951; 1953 em 31/01 e 14/02/1954 e a final estadual em 14, 21 e 28/03/1954; 1954 em 20 e 27/02 e 06/03/1955 e a final estadual em 13 e 27/03/1955 (leitor comum: o ano volta ao da temporada depois de "Leg 1 [Jan 24, 1954]"). Também: em 1954 e 1957 a final estadual sai como "Final" (a chave "Aracaju}" no lugar do colchete engolia o título "STATE FINALS", como em 1956); campeões e vices iguais |
+| BRSE1-007 | feito | 1997: o "Vasco n/p Itabaiana" (adiado) sem data (leitor comum: adiado sem data no título não herda a data de cima) |
+| BRSE1-008 | em parte | duas fontes contra a página: 2005 Itabaiana x Riachuelo em 30/04; 2009 São Domingos 3-0 Guarany (a página dá três autores), a 2ª fase em 25 e 29/04 e a final em 03/05; 2015 doze jogos um dia antes; 2018 o 1º jogo da final em 07/04 (Futebol Nacional e Wikipédia; o ogol dá 06/05). Ficam: 2005 Riachuelo 2-2 Olímpico (a página traz os quatro autores); 2015 Estanciano x Confiança (o Futebol Nacional dá 23/04, a Bola 22/04) |
+| BRSE1-009 | em parte | 2010: Olímpico x Sergipe em 28/01, Sergipe 5-4 América em 25/02 e Itabaiana x Olímpico em 06/05; 2022: "Semifinal" e "Final". Fica: Itabaiana x São Domingos em 06/03 (a Bola dá 06/03, como a página; fontes empatadas) |
+| BRSE1-010 | D-186 A | vices 1962 Vasco-SE, 1963 Sergipe, 1964 Santa Cruz-SE, 1965 América-SE, 1966 e 1967 Confiança, 1983 Estanciano (com a nota de que a tabela da RSSSF põe o Itabaiana em 2º; o Estanciano vai a 2º na classificação) |
+| BRSE1-011 | feito | 1955: os três jogos da final pelo Futebol Nacional (D-60; `futebolnacional/1955.json`); campeão Sergipe e vice Santa Cruz, iguais |
+| BRSE1-012 | em parte | as cidades de cada época do Olímpico/Pirambu no relatório (`docs/coleta/bra-se-1.md`, "Identidade dos clubes"). O nome de época "Olímpico" até 2000 fica para o agente 1: o pacote tem um nome por clube |
+| BRSE1-013 | não feito | falta a 2ª fonte dos artilheiros do Futebol Nacional (D-75) |
+| BRSE1-014 | feito (lote 1) | `ano_fim` pelo último jogo |
+| RC5-287 | em parte | vitória sem gols de quem ganhou os pontos, com o placar de campo na nota: 1945 Sergipe x Palestra, 1947 Sergipe x Olímpico, 1948 Vasco x Sergipe, 1949 os oito do Confiança, 1974 Lagarto x Olímpico; PB 1965 União x Guarabira. Ficam com o placar de campo: 1954 Cotinguiba 1-1 Confiança ("Confiança apparently won the points") e 1998 Sergipe 0-0 Estanciano ("apparently awarded to Sergipe"): a decidir |
+| RC5-292 | feito | 1987: o Lagarto 1-0 Estanciano suspenso de 07/06 sai (o 0-0 de 10/06 fica; a tabela do 2º turno conta 14 jogos) |
+
+**Brasiliense (`bra-df-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRDF1-003 | feito | 1976: cada jogo do CEUB com a nota "partida anulada pela federação, com os pontos para o adversário; o placar é o de campo". A classificação final da página lista os jogos como foram jogados (CEUB 7º com 13 J e 23 pontos); o pacote a segue, com o Canarinho, que a tabela da página não traz |
+| BRDF1-005 | feito | 2012 Luziânia 3-1 Brasiliense (Futebol Nacional, ogol e Bola) |
+| BRDF1-007 | em parte | 1989: +1 de bônus na fase final para os três campeões de turno (Guará, Taguatinga e Ceilândia) e a regra de pontos dos turnos na observação. As tabelas dos turnos (3, 2, 1 e 0 pontos, com pênaltis) seguem divergentes na conferência: o pacote não tem pontos por fase nem ponto de pênaltis |
+| BRDF1-008 | feito | 1982: 1º, 2º e 3º Turno (cada um com a "Fase final", o quadrangular) e a "Final"; 1984: "Nº Turno - Final" (o desempate de cada turno) e a "Fase final" à parte; 1988: "Semifinal" e "Final" |
+| BRDF1-009 | D-187 A: para o lote 5 | junto com a D-192: as duas mexem no cadastro comum e nas Séries C e D e na Copa do Brasil, que estão no site |
+| BRDF1-011 | feito | 1967 sem artilheiro (D-75), com as duas versões na observação |
+| BRDF1-012 | feito | "Paulinho" (1971), "Aderbal" (1976) e "Wander" (1981) sem o traço |
+| BRDF1-013 | não feito | o rótulo de fase e grupo de cada tabela pela posição na página é mudança no leitor comum; fica para depois (4 temporadas) |
+| BRDF1-014 | feito (lote 1) | |
+
+Também, por duas fontes contra a página: 2011 Formosa 2-1 Gama (ogol e Bola), 2005 três jogos e 2010 um jogo um dia antes
+(Futebol Nacional e Bola).
+
+**Sul-Mato-Grossense (`bra-ms-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRMS1-001 | D-188 A | 1986 vice Comercial, com a nota de que a Bola e o Campeões do Futebol dão o Corumbaense e parecem deslocadas de um ano em 1985-1987 |
+| BRMS1-003 | não feito | 1999: só o Futebol Nacional contra a página (a Bola começa em 2002) |
+| BRMS1-004 | feito | 2005 Maracaju 1-2 Operário (Futebol Nacional e Bola; a tabela da própria página dá ao Operário 33-12, que fecha com o 1-2) |
+| BRMS1-007 | não feito | como o BRDF1-013 |
+
+Também: 2008 Corumbaense 0-2 Misto (ogol e Bola) e a 1ª final de 2010 em 05/06 (Futebol Nacional e Bola).
+
+**Novos da reconferência no Potiguar e no Paraibano**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-284 (PB) | feito | 1956: o replay em 17/03/1957 e a final em 02 e 09/03/1958 (página e Futebol Nacional; `ano_fim` 1958); 1963: o 2º turno e as finais em jan-fev/1964 (a página escreve 1963; o Futebol Nacional dá 1964) |
+| RC5-285 (RN) | feito | 2006: saem os três jogos só do ogol com o mando trocado (Baraúnas x Potiguar, América x Alecrim, Macau x ASSU); a 9ª rodada fica sem data (o ogol dá 10 e 12/03, a Bola 05/03, a página nada) |
+| RC5-286 (RN) | em parte | vitória sem gols de quem ganhou os pontos em 1943 (10 jogos, com o "Baependi lost all points"), 1944, 1947, 1951, 1963 e 1973 (2). 1943 fica Santa Cruz 15, América 15, ABC 10, Atlético 8, Alecrim 6, Baependi 0 (a página: ABC 12; o pacote tem 9 jogos do ABC). Os dois "Both teams lost the points" ficam com o placar de campo: o -4 do Atlético, da tabela, já tira os pontos dele |
+| RC5-289 (RN) | feito | 2021 Palmeira do Potengi -12 (1 ponto, 8º; `AJUSTE_MANUAL`); 2026 Potyguar Seridoense também rebaixado |
+| RC5-290 (PB) | feito | 1934: o Sol Levante x Cabo Branco de 12/08 (interrompido) como vitória do Cabo Branco; o "Sol Levante probably won the points" sai, como na tabela da página |
+| RC5-291 (RN) | feito | `competicao.json`: títulos divididos em 1920, 1921, 1925 e 1926 |
+
+Pela regra nova dos pontos fora de campo mudam também CE 1923 (dois jogos: "Flamengo won the points" e "Humaytá won the
+points") e PI 1973 (o Flamengo 1-0 Tiradentes, "Flamengo lost the points"; a data do Futebol Nacional fica).
+
+**Mudam:** SE, DF, MS, RN, PB, CE e PI (acima). Os outros 20 estaduais, a A2, as Séries C e D e a Copa do Brasil rodados de
+novo: iguais. Teste de carga: OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois); o Carioca rodado de novo depois da última mudança no `futebol_nacional.py`: igual.
+
+**Agente 1:** recarregar SE, DF, MS, RN, PB, CE e PI (depois da reconferência).

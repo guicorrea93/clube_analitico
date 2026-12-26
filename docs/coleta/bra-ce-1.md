@@ -29,7 +29,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1920 | RSSSF + ogol | 4 | 13 (12) | 29 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF | 5 | 6 (0) | 17 | 0 | 1 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 5 | 17 (0) | 82 | 0 | 1 / 0 | Ceará | RSSSF (classificação geral publicada) |
-| 1923 | RSSSF | 8 | 29 (0) | 115 | 1 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 8 | 29 (0) | 109 | 1 | 1 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -195,9 +195,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1923
 
-- tabela publicada x jogos — Segunda fase / -: Flamengo-CE tabela [6, 1, 1, 4, 5, 18] jogos [6, 0, 1, 5, 5, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Humaytá tabela [6, 1, 0, 5, 4, 20] jogos [6, 0, 1, 5, 4, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Botafogo-CE tabela [6, 0, 0, 6, 7, 14] jogos [6, 1, 1, 4, 7, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Flamengo-CE tabela [6, 1, 1, 4, 5, 18] jogos [6, 1, 1, 4, 4, 13] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Botafogo-CE tabela [6, 0, 0, 6, 7, 14] jogos [6, 0, 0, 6, 2, 13] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Botafogo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ceará
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cutuba

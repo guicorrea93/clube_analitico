@@ -315,6 +315,17 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # juntava os dois
     *[(_arq, [(r"\bNacional \(([PC])\)", r"Nacional/\1", "\"Nacional (P)\" e \"Nacional (C)\": os dois Nacionais")])
       for _arq in ("pb1984.htm", "pb1991.htm")],
+    # 1934 (RC5-290): o jogo interrompido de 12/08 ("Cabo Branco was winning") conta na tabela da página como vitória do
+    # Cabo Branco; o "Sol Levante probably won the points" do bloco "[unknown dates]" não conta (e herdava o 28/08, a data
+    # da nota da interrupção da liga)
+    ("pb1934.htm", [(r"^(Sol Levante[ \t]+-[ \t]+Cabo Branco[ \t]+)\[Interrupted with 8' left\. Cabo Branco was winning\.\]",
+                     r"\1[Cabo Branco won; interrupted with 8' left, Cabo Branco was winning (the table counts it)]",
+                     "jogo interrompido que a tabela conta como vitória do Cabo Branco"),
+                    (r"^Sol Levante[ \t]+-[ \t]+Botafogo[ \t]+\[Sol Levante probably won the points\][ \t]*\n", "",
+                     "jogo de data e resultado incertos, fora da tabela da página")]),
+    # 1963: o 2º turno e as finais com "[Jan 04, 1963]" ... "Leg 3 [Feb 06, 1963]", depois do 1º turno (set-dez/1963): é
+    # jan-fev de 1964, como o Futebol Nacional dá o 2º turno e as finais (RC5-284)
+    ("pb1963.htm", [(r"\[(Jan|Feb) (\d\d), 1963\]", r"[\1 \2, 1964]", "ano do 2º turno e das finais (Futebol Nacional: jan-fev/1964)")]),
     # 1973: o 2º jogo do desempate (Nacional 0-1 Treze) sem data na página; ficava com a do 1º (30/09) e o teste de carga
     # o tomava por jogo em dobro. 07/10/1973 pelo Futebol Nacional
     ("pb1973.htm", [(r"(Treze 1-0 Nacional[ \t]*\n(?:[ \t]*\n)*)(Nacional 0-1 Treze)", r"\1[Oct 7]\n\2",

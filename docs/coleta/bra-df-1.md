@@ -45,9 +45,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1979 | RSSSF | 6 | 47 (0) | 113 | 112 | 3 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 9 | 109 (0) | 275 | 275 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 6 | 59 (0) | 105 | 104 | 0 / 1 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 7 | 83 (0) | 147 | 0 | 2 / 5 | Brasília | RSSSF (classificação geral publicada) |
+| 1982 | RSSSF | 7 | 83 (0) | 147 | 0 | 7 / 0 | Brasília | RSSSF (classificação geral publicada) |
 | 1983 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1984 | RSSSF | 8 | 123 (0) | 258 | 0 | 3 / 6 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 8 | 123 (0) | 258 | 0 | 9 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -74,8 +74,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2008 | RSSSF + ogol | 8 | 56 (56) | 165 | 0 | 1 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 191 | 0 | 3 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 4 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 70 (70) | 189 | 0 | 3 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 12 | 80 (74) | 266 | 2 | 2 / 3 | Ceilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 1 / 2 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 80 (74) | 267 | 2 | 2 / 3 | Ceilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 12 | 76 (76) | 194 | 107 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 80 (80) | 174 | 174 | 1 / 0 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 11 | 69 (69) | 143 | 143 | 4 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -389,35 +389,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1982
 
-- tabela publicada x jogos — Fase única / -: Guará tabela [6, 3, 3, 0, 7, 0] jogos [29, 11, 14, 4, 29, 15] — a tabela conta 6 jogos e as fontes trazem 29
-- tabela publicada x jogos — Fase única / -: Gama tabela [6, 3, 2, 1, 8, 5] jogos [24, 6, 10, 8, 23, 26] — a tabela conta 6 jogos e as fontes trazem 24
-- tabela publicada x jogos — Fase única / -: Tiradentes-DF tabela [6, 2, 4, 0, 8, 1] jogos [27, 12, 9, 6, 34, 15] — a tabela conta 6 jogos e as fontes trazem 27
-- tabela publicada x jogos — Fase única / -: Taguatinga tabela [6, 2, 3, 1, 4, 2] jogos [21, 8, 10, 3, 19, 10] — a tabela conta 6 jogos e as fontes trazem 21
-- tabela publicada x jogos — Fase única / -: Brasília tabela [6, 2, 2, 2, 5, 6] jogos [29, 12, 12, 5, 28, 19] — a tabela conta 6 jogos e as fontes trazem 29
-- tabela publicada x jogos — Fase única / -: Ceilândia tabela [6, 1, 1, 4, 3, 11] jogos [18, 3, 4, 11, 8, 32] — a tabela conta 6 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase única / -: Sobradinho tabela [6, 0, 1, 5, 2, 12] jogos [18, 0, 3, 15, 6, 30] — a tabela conta 6 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno / -: Guará tabela [3, 3, 0, 0, 7, 3] jogos [29, 11, 14, 4, 29, 15] — a tabela conta 3 jogos e as fontes trazem 29
-- tabela publicada x jogos — 1º Turno / -: Brasília tabela [3, 1, 1, 1, 4, 4] jogos [29, 12, 12, 5, 28, 19] — a tabela conta 3 jogos e as fontes trazem 29
-- tabela publicada x jogos — 1º Turno / -: Gama tabela [3, 0, 2, 1, 3, 4] jogos [24, 6, 10, 8, 23, 26] — a tabela conta 3 jogos e as fontes trazem 24
-- tabela publicada x jogos — 1º Turno / -: Tiradentes-DF tabela [3, 0, 1, 2, 1, 4] jogos [27, 12, 9, 6, 34, 15] — a tabela conta 3 jogos e as fontes trazem 27
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Tiradentes-DF tabela [6, 4, 0, 2, 10, 5] jogos [27, 12, 9, 6, 34, 15] — a tabela conta 6 jogos e as fontes trazem 27
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Guará tabela [6, 3, 2, 1, 8, 3] jogos [29, 11, 14, 4, 29, 15] — a tabela conta 6 jogos e as fontes trazem 29
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Brasília tabela [6, 3, 2, 1, 8, 5] jogos [29, 12, 12, 5, 28, 19] — a tabela conta 6 jogos e as fontes trazem 29
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Taguatinga tabela [6, 3, 2, 1, 5, 4] jogos [21, 8, 10, 3, 19, 10] — a tabela conta 6 jogos e as fontes trazem 21
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Gama tabela [6, 1, 2, 3, 5, 8] jogos [24, 6, 10, 8, 23, 26] — a tabela conta 6 jogos e as fontes trazem 24
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Ceilândia tabela [6, 1, 2, 3, 2, 9] jogos [18, 3, 4, 11, 8, 32] — a tabela conta 6 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Sobradinho tabela [6, 0, 2, 4, 3, 7] jogos [18, 0, 3, 15, 6, 30] — a tabela conta 6 jogos e as fontes trazem 18
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Brasília tabela [3, 2, 1, 0, 4, 1] jogos [29, 12, 12, 5, 28, 19] — a tabela conta 3 jogos e as fontes trazem 29
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Gama tabela [3, 1, 1, 1, 3, 3] jogos [24, 6, 10, 8, 23, 26] — a tabela conta 3 jogos e as fontes trazem 24
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Tiradentes-DF tabela [3, 0, 2, 1, 1, 2] jogos [27, 12, 9, 6, 34, 15] — a tabela conta 3 jogos e as fontes trazem 27
-- tabela publicada x jogos — 1º Turno - Segunda fase / -: Guará tabela [3, 0, 2, 1, 2, 4] jogos [29, 11, 14, 4, 29, 15] — a tabela conta 3 jogos e as fontes trazem 29
-- tabela publicada x jogos — 1º Turno / -: Tiradentes-DF tabela [6, 4, 2, 0, 8, 1] jogos [9, 4, 4, 1, 9, 3] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Guará tabela [6, 2, 4, 0, 4, 1] jogos [9, 2, 6, 1, 6, 5] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Brasília tabela [6, 2, 3, 1, 4, 2] jogos [9, 4, 4, 1, 8, 3] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Gama tabela [6, 1, 3, 2, 4, 6] jogos [9, 2, 4, 3, 7, 9] — a tabela conta 6 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guará
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
-- campeão pela lista oficial, Brasília; o 1º pela soma dos jogos da última fase é Guará (desempate, jogo extra ou pontos tirados fora de campo)
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Brasília
 
 ### 1983
 
@@ -425,17 +399,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1984
 
-- tabela publicada x jogos — 2º Turno / Grupo A: Sobradinho tabela [7, 4, 2, 1, 9, 6] jogos [9, 4, 2, 3, 9, 9] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / Grupo B: Brasília tabela [7, 5, 2, 0, 14, 2] jogos [9, 7, 2, 0, 17, 2] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 3º Turno / Grupo A: Taguatinga tabela [7, 4, 1, 2, 10, 5] jogos [9, 6, 1, 2, 18, 6] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 3º Turno / Grupo B: Tiradentes-DF tabela [7, 5, 1, 1, 8, 3] jogos [9, 5, 1, 3, 9, 11] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 4º Turno / Grupo A: Sobradinho tabela [7, 2, 3, 2, 8, 9] jogos [9, 2, 3, 4, 10, 15] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 4º Turno / Grupo B: Taguatinga tabela [7, 5, 1, 1, 13, 6] jogos [9, 7, 1, 1, 19, 8] — a tabela conta 7 jogos e as fontes trazem 9
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guará
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco da Gama
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
 - Vasco da Gama — clube que o ogol não tem; entra só pela RSSSF
-- vice pela Wikipédia: Sobradinho (Wikipédia e Futebol Nacional (Sobradinho); o 2º da tabela é o Taguatinga)
 
 ### 1985
 
@@ -477,8 +444,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Ceilândia tabela [14, 1, 5, 8, 9, 19] jogos [14, 1, 5, 8, 9, 20] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guará
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
-- campeão pela lista oficial, Tiradentes-DF; o 1º pela soma dos jogos da última fase é Guará (desempate, jogo extra ou pontos tirados fora de campo)
-- vice pela Wikipédia: Guará (Wikipédia e Futebol Nacional (Guará); o 2º da tabela é o Taguatinga)
+- final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Tiradentes-DF
 
 ### 1989
 
@@ -493,6 +459,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guará
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
 - vencedor da final pelos jogos (Sobradinho) diferente do campeão oficial (Taguatinga); fica o oficial
+- Fase final: Taguatinga +1 ponto(s) de bônus (BONUS_MANUAL)
+- Fase final: Ceilândia +1 ponto(s) de bônus (BONUS_MANUAL)
+- Fase final: Guará +1 ponto(s) de bônus (BONUS_MANUAL)
 
 ### 1990
 
@@ -617,6 +586,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2005
 
 - tabela publicada x jogos — Primeira fase / Grupo B: Luziânia tabela [10, 4, 3, 3, 11, 7] jogos [10, 4, 3, 3, 13, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Santa Maria-DF x Brasiliense 2005-01-23 -> 2005-01-22, Futebol Nacional e Bola n@ Área: as duas dão a mesma data; a página, outra)
 
 ### 2006
 
@@ -647,25 +617,32 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2010
 
-- sem ocorrências
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceilândia x Botafogo-DF 2010-04-04 -> 2010-04-03, Futebol Nacional e Bola n@ Área: as duas dão a mesma data; a página, outra)
 
 ### 2011
 
+- tabela publicada x jogos — Primeira fase / -: Formosa tabela [14, 5, 7, 2, 19, 12] jogos [14, 5, 7, 2, 18, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Gama tabela [14, 5, 6, 3, 22, 15] jogos [14, 5, 6, 3, 22, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Gama tabela [22, 9, 8, 5, 32, 24] jogos [22, 9, 8, 5, 32, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Formosa tabela [20, 8, 8, 4, 30, 24] jogos [20, 8, 8, 4, 29, 24] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar diferente no ogol — Formosa x Gama (2011-01-30): RSSSF 3-1, ogol 2-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Brasília 0-4 Brasiliense: RSSSF 2011-02-05, ogol 2011-02-09; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Candango EC 1-1 Botafogo-DF: RSSSF 2011-02-05, ogol 2011-02-09; fica a da RSSSF
+- 1 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (as duas dão 2-1; a página não dá os autores))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Brasiliense
 
 ### 2012
 
 - tabela publicada x jogos — 2º Turno / Grupo A: Sobradinho tabela [5, 4, 1, 0, 16, 10] jogos [5, 4, 1, 0, 14, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo A: Legião tabela [5, 3, 0, 2, 9, 6] jogos [5, 3, 0, 2, 9, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 2º Turno / Grupo A: Brasiliense tabela [5, 2, 1, 2, 14, 7] jogos [5, 2, 1, 2, 10, 6] — placar diverge entre RSSSF e ogol em Luziânia x Brasiliense (3-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — 2º Turno / Grupo A: Brasiliense tabela [5, 2, 1, 2, 14, 7] jogos [5, 2, 1, 2, 11, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / Grupo A: Luziânia tabela [5, 2, 1, 2, 9, 8] jogos [5, 2, 1, 2, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: Ceilândia tabela [5, 4, 1, 0, 18, 6] jogos [5, 4, 1, 0, 12, 5] — placar diverge entre RSSSF e ogol em Ceilandense x Ceilândia (2-2 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / Grupo B: Capital CF tabela [5, 3, 1, 1, 9, 7] jogos [5, 3, 1, 1, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / Grupo B: Gama tabela [5, 2, 0, 3, 7, 11] jogos [5, 2, 0, 3, 6, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Ceilândia tabela [17, 11, 3, 3, 37, 15] jogos [17, 11, 3, 3, 31, 14] — placar diverge entre RSSSF e ogol em Ceilandense x Ceilândia (2-2 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Fase final / -: Brasiliense tabela [14, 8, 3, 3, 39, 13] jogos [14, 8, 3, 3, 35, 12] — placar diverge entre RSSSF e ogol em Luziânia x Brasiliense (3-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Luziânia tabela [17, 11, 2, 4, 27, 22] jogos [17, 11, 2, 4, 27, 23] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Brasiliense tabela [14, 8, 3, 3, 39, 13] jogos [14, 8, 3, 3, 36, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Sobradinho tabela [14, 7, 2, 5, 32, 28] jogos [14, 7, 2, 5, 30, 23] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Gama tabela [14, 6, 1, 7, 30, 25] jogos [14, 6, 1, 7, 29, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Capital CF tabela [12, 4, 2, 6, 17, 22] jogos [12, 4, 2, 6, 16, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -678,6 +655,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Brasiliense 4-1 Gama (2012-05-02)
 - só na RSSSF (não achado no ogol): Ceilandense 1-3 Luziânia (2012-05-03)
 - só na RSSSF (não achado no ogol): Brasiliense 6-0 Luziânia (2012-05-05)
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional (Nathan 3, Luiz Carlos), ogol e Bola n@ Área (BRDF1-005; a página não dá os autores))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ceilândia
 
 ### 2013

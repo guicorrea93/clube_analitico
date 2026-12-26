@@ -366,10 +366,18 @@ def datas_que_faltam(pasta_dados: Path, temporada: str, partidas: list, nome, lo
                         (par(f), (f[3], f[4])) in (((p.mandante, p.visitante), (p.gm, p.gv)), ((p.visitante, p.mandante), (p.gv, p.gm)))):
                     usados.add(i)
                     break
-    sem = [p for p in partidas if not p.data and p.gm is not None]
+    # o jogo dos pontos dados fora de campo (D-15) não tem placar; casa pelo placar de campo da nota (PI 1973, Flamengo 1-0
+    # Tiradentes: "placar de campo 1-0"; sem isto perdia a data do Futebol Nacional)
+    def _pl(p):
+        if p.gm is not None:
+            return p.gm, p.gv
+        m = re.search(r"placar de campo (\d+)-(\d+)", getattr(p, "obs", "") or getattr(p, "nota", "") or "")
+        return (int(m[1]), int(m[2])) if m else (None, None)
+    sem = [p for p in partidas if not p.data and _pl(p)[0] is not None]
     grupos: dict[tuple, list] = {}
     for p in sem:
-        grupos.setdefault((frozenset((p.mandante, p.visitante)), frozenset(((p.mandante, p.gm), (p.visitante, p.gv)))), []).append(p)
+        gm, gv = _pl(p)
+        grupos.setdefault((frozenset((p.mandante, p.visitante)), frozenset(((p.mandante, gm), (p.visitante, gv)))), []).append(p)
     n = 0
     for (clubes, placar), ps in grupos.items():
         livres = sorted((i for i, f in enumerate(fn) if i not in usados and None not in par(f) and {*par(f)} == clubes

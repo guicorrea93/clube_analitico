@@ -1,0 +1,35 @@
+{
+ "jogos_registrados": "3",
+ "jogos_com_resultado": "3",
+ "observacoes": "copiado de revisao/BRSE1/fn_jogos.json (BRSE1-011, 26/12/2026): só a final",
+ "url": "https://futebolnacional.com.br/siteapp/controller.jsp?module=championship&code=B3AB4A5AA430AAE54733344862A64CA1&lang=pt-br",
+ "jogos": [
+  {
+   "fase": "Final",
+   "data": "1955-12-16",
+   "mandante": "Sergipe",
+   "placar": "1-2",
+   "visitante": "Santa Cruz",
+   "code": "",
+   "nota": "[Mamede 2T | Noca 26, J. Cego 37]"
+  },
+  {
+   "fase": "Final",
+   "data": "1955-12-25",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "",
+   "nota": "[Nilson (2) 36, 40 | Valdomiro 60b]"
+  },
+  {
+   "fase": "Final",
+   "data": "1956-01-14",
+   "mandante": "Sergipe",
+   "placar": "2-1",
+   "visitante": "Santa Cruz",
+   "code": "",
+   "nota": "[Nilson (2) | Zezé]"
+  }
+ ]
+}

@@ -1329,8 +1329,10 @@ OBS_EDICAO: dict[str, list[str]] = {
              "sem mando nem data) e as duas finais jogadas de novo em julho de 1985 (Douradense 0-1 Corumbaense em 28/07 e "
              "Corumbaense 1-0 Douradense em 31/07): o CND aceitou o recurso do Douradense e anulou as finais entre Operário e "
              "Corumbaense"],
-    "1986": ["vice: Comercial, só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página "
-             "da RSSSF e sem vice no Futebol Nacional"],
+    "1986": ["vice: Comercial, pela Wikipédia (D-188 A, 23/12/2026); o Bola n@ Área e o Campeões do Futebol dão o "
+             "Corumbaense, mas as duas listas parecem deslocadas de um ano em 1985-1987 (dão Corumbaense em 1985 e Operário "
+             "em 1987, contra as finais das páginas: Operário x Comercial e Comercial x Corumbaense); sem página da RSSSF e "
+             "sem vice no Futebol Nacional"],
     "1987": ["vice: Corumbaense, finalista na página da RSSSF (decisão do Guilherme, 22/12/2026); a Wikipédia dá o Operário"],
     "1989": ["vice: Douradense, só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem "
              "página da RSSSF e sem vice no Futebol Nacional"],

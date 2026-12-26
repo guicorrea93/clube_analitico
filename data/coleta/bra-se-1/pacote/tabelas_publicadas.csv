@@ -1474,7 +1474,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2009,Segunda fase,,1,Sergipe,Sergipe,6,4,1,1,11,6,13,https://rsssfbrasil.com/tablessz/se2009.htm
 2009,Segunda fase,,2,Confiança,Confiança,6,3,1,2,11,10,10,https://rsssfbrasil.com/tablessz/se2009.htm
 2009,Segunda fase,,3,Sete de Junho,Sete de Junho,6,3,1,2,8,8,10,https://rsssfbrasil.com/tablessz/se2009.htm
-2009,Segunda fase,,4,Itabaiana,Itabaiana,6,0,1,5,2,8,0,https://rsssfbrasil.com/tablessz/se2009.htm
+2009,Segunda fase,,4,Itabaiana,Itabaiana,6,0,1,5,2,8,1,https://rsssfbrasil.com/tablessz/se2009.htm
 2009,Fase final,,1,Confiança,Confiança,26,13,9,4,39,22,48,https://rsssfbrasil.com/tablessz/se2009.htm
 2009,Fase final,,2,Sergipe,Sergipe,26,12,8,6,43,29,44,https://rsssfbrasil.com/tablessz/se2009.htm
 2009,Fase final,,3,Sete de Junho,Sete de Junho,24,10,8,6,29,25,38,https://rsssfbrasil.com/tablessz/se2009.htm
@@ -1603,7 +1603,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2015,Primeira fase,,2,Socorrense,Socorrense-SE,10,4,3,3,8,10,15,https://rsssfbrasil.com/tablessz/se2015.htm
 2015,Primeira fase,,3,Sergipe,Sergipe,10,3,5,2,14,13,14,https://rsssfbrasil.com/tablessz/se2015.htm
 2015,Primeira fase,,4,Boca Júnior,Boca Júnior-SE,10,2,2,6,11,16,8,https://rsssfbrasil.com/tablessz/se2015.htm
-2015,Primeira fase,,5,Coritiba,Coritiba-SE,10,0,0,10,5,35,3,https://rsssfbrasil.com/tablessz/se2015.htm
+2015,Primeira fase,,5,Coritiba,Coritiba-SE,10,0,0,10,5,35,-3,https://rsssfbrasil.com/tablessz/se2015.htm
 2016,Primeira fase,,1,Confiança,Confiança,8,6,1,1,18,6,19,https://rsssfbrasil.com/tablessz/se2016.htm
 2016,Primeira fase,,2,Itabaiana,Itabaiana,8,5,1,2,12,5,16,https://rsssfbrasil.com/tablessz/se2016.htm
 2016,Primeira fase,,3,Boca Júnior,Boca Júnior-SE,8,5,1,2,10,7,16,https://rsssfbrasil.com/tablessz/se2016.htm
@@ -1695,12 +1695,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022,Primeira fase,,3,Lagarto,Lagarto,10,5,2,3,15,10,17,https://rsssfbrasil.com/tablessz/se2022.htm
 2022,Primeira fase,,4,Boca Júnior,Boca Júnior-SE,10,1,1,8,6,23,4,https://rsssfbrasil.com/tablessz/se2022.htm
 2022,Primeira fase,,5,Maruinense,Maruinense,10,0,1,9,3,33,1,https://rsssfbrasil.com/tablessz/se2022.htm
-2022,2º Turno - Semifinal,,1,Sergipe,Sergipe,2,1,0,1,2,1,3,https://rsssfbrasil.com/tablessz/se2022.htm
-2022,2º Turno - Semifinal,,2,Itabaiana,Itabaiana,2,1,0,1,1,2,3,https://rsssfbrasil.com/tablessz/se2022.htm
-2022,2º Turno - Semifinal,,1,Falcon,Falcon FC,2,0,2,0,2,2,2,https://rsssfbrasil.com/tablessz/se2022.htm
-2022,2º Turno - Semifinal,,2,Confiança,Confiança,2,0,2,0,2,2,2,https://rsssfbrasil.com/tablessz/se2022.htm
-2022,Terceira fase,,1,Sergipe,Sergipe,2,1,1,0,3,2,4,https://rsssfbrasil.com/tablessz/se2022.htm
-2022,Terceira fase,,2,Falcon,Falcon FC,2,0,1,1,2,3,1,https://rsssfbrasil.com/tablessz/se2022.htm
+2022,Semifinal,,1,Sergipe,Sergipe,2,1,0,1,2,1,3,https://rsssfbrasil.com/tablessz/se2022.htm
+2022,Semifinal,,2,Itabaiana,Itabaiana,2,1,0,1,1,2,3,https://rsssfbrasil.com/tablessz/se2022.htm
+2022,Semifinal,,1,Falcon,Falcon FC,2,0,2,0,2,2,2,https://rsssfbrasil.com/tablessz/se2022.htm
+2022,Semifinal,,2,Confiança,Confiança,2,0,2,0,2,2,2,https://rsssfbrasil.com/tablessz/se2022.htm
+2022,Final,,1,Sergipe,Sergipe,2,1,1,0,3,2,4,https://rsssfbrasil.com/tablessz/se2022.htm
+2022,Final,,2,Falcon,Falcon FC,2,0,1,1,2,3,1,https://rsssfbrasil.com/tablessz/se2022.htm
 2023,Primeira fase,,1,Confiança,Confiança,9,8,0,1,16,5,24,https://rsssfbrasil.com/tablessz/se2023.htm
 2023,Primeira fase,,2,Sergipe,Sergipe,9,6,2,1,13,5,20,https://rsssfbrasil.com/tablessz/se2023.htm
 2023,Primeira fase,,3,Lagarto,Lagarto,9,5,2,2,17,7,17,https://rsssfbrasil.com/tablessz/se2023.htm

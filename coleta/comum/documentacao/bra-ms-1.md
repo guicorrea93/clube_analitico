@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 48, de 1979 a 2026; sem nenhum jogo: 1984, 1986, 1989, 1990, 1991, 1992, 1993.
-- **Jogos:** 3520; **gols:** 9862; **gols com autor:** 2435 (25%); **cartões:** 0.
+- **Jogos:** 3520; **gols:** 9860; **gols com autor:** 2435 (25%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 45 temporadas com artilheiro (49 linhas, com empates).
 - **Classificação final:** 41 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 770 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 152 tabelas fecham com os jogos e 24 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1980, 1981, 1983, 1985, 1988, 1994, 1995, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2010, 2012.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 151 tabelas fecham com os jogos e 25 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1980, 1981, 1983, 1985, 1988, 1994, 1995, 2000, 2001, 2002, 2004, 2006, 2007, 2008, 2010, 2012.
 - Temporadas sem tabela para conferir: 1984, 1986, 1989, 1990, 1991, 1992, 1993, 1998, 1999, 2020, 2023, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -124,7 +124,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Observações das edições:**
 
 - 1984: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; só o pódio (decisão do Guilherme, 22/12/2026): a página da RSSSF traz só a campanha do campeão (24 placares, sem mando nem data) e as duas finais jogadas de novo em julho de 1985 (Douradense 0-1 Corumbaense em 28/07 e Corumbaense 1-0 Douradense em 31/07): o CND aceitou o recurso do Douradense e anulou as finais entre Operário e Corumbaense
-- 1986: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice: Comercial, só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página da RSSSF e sem vice no Futebol Nacional
+- 1986: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice: Comercial, pela Wikipédia (D-188 A, 23/12/2026); o Bola n@ Área e o Campeões do Futebol dão o Corumbaense, mas as duas listas parecem deslocadas de um ano em 1985-1987 (dão Corumbaense em 1985 e Operário em 1987, contra as finais das páginas: Operário x Comercial e Comercial x Corumbaense); sem página da RSSSF e sem vice no Futebol Nacional
 - 1987: vice: Corumbaense, finalista na página da RSSSF (decisão do Guilherme, 22/12/2026); a Wikipédia dá o Operário
 - 1989: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice: Douradense, só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página da RSSSF e sem vice no Futebol Nacional
 - 1990: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice: a Sociedade Esportiva Naviraiense ("Esportiva Naviraiense"), só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página da RSSSF e sem vice no Futebol Nacional; não é o Clube Esportivo Naviraiense (a Wikipédia liga os dois a artigos diferentes)
@@ -183,7 +183,7 @@ Registradas nos módulos de `coleta/bra-ms-1/`; cada uma também aparece no rela
 ### Observações das edições (`importar.OBS_EDICAO`)
 
 - **1984:** só o pódio (decisão do Guilherme, 22/12/2026): a página da RSSSF traz só a campanha do campeão (24 placares, sem mando nem data) e as duas finais jogadas de novo em julho de 1985 (Douradense 0-1 Corumbaense em 28/07 e Corumbaense 1-0 Douradense em 31/07): o CND aceitou o recurso do Douradense e anulou as finais entre Operário e Corumbaense
-- **1986:** vice: Comercial, só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página da RSSSF e sem vice no Futebol Nacional
+- **1986:** vice: Comercial, pela Wikipédia (D-188 A, 23/12/2026); o Bola n@ Área e o Campeões do Futebol dão o Corumbaense, mas as duas listas parecem deslocadas de um ano em 1985-1987 (dão Corumbaense em 1985 e Operário em 1987, contra as finais das páginas: Operário x Comercial e Comercial x Corumbaense); sem página da RSSSF e sem vice no Futebol Nacional
 - **1987:** vice: Corumbaense, finalista na página da RSSSF (decisão do Guilherme, 22/12/2026); a Wikipédia dá o Operário
 - **1989:** vice: Douradense, só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página da RSSSF e sem vice no Futebol Nacional
 - **1990:** vice: a Sociedade Esportiva Naviraiense ("Esportiva Naviraiense"), só pela Wikipédia (decisão do Guilherme, 22/12/2026: fonte única, nada a contradiz); sem página da RSSSF e sem vice no Futebol Nacional; não é o Clube Esportivo Naviraiense (a Wikipédia liga os dois a artigos diferentes)

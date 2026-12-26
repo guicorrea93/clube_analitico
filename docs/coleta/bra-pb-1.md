@@ -64,7 +64,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1962 | RSSSF | 8 | 58 (0) | 204 | 3 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 7 | 45 (0) | 152 | 0 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1964 | RSSSF | 9 | 77 (0) | 299 | 0 | 3 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 10 | 106 (0) | 342 | 0 | 0 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF | 10 | 106 (0) | 341 | 0 | 0 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF | 8 | 56 (0) | 168 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1967 | RSSSF | 8 | 68 (0) | 204 | 0 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF | 8 | 91 (0) | 297 | 0 | 2 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -226,7 +226,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sol Levante
 - Cabo Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabo Branco)
 - Sol Levante — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Sol Levante)
-- campeão pela lista oficial, Cabo Branco; o 1º pela soma dos jogos da última fase é Sol Levante (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1935
 
@@ -524,6 +523,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Arsenal — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Arsenal-PB)
 - Oitizeiro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Oitizeiro)
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Santos-PB x Auto Esporte 1957-03-10 -> 1957-03-17, Futebol Nacional (RC5-284): a página dá "Match 1 replay [Mar 17]" e "Leg 1 [Mar 2, 1958]", "Leg 2 [Mar 9, 1958]")
 
 ### 1957
 
@@ -635,11 +635,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1965
 
 - tabela publicada x jogos — 1º Turno / -: Nacional-PB tabela [16, 6, 4, 6, 26, 21] jogos [17, 7, 4, 6, 30, 24] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — 2º Turno / -: União-PB tabela [9, 4, 2, 3, 10, 11] jogos [9, 3, 2, 4, 9, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Guarabira EC tabela [10, 1, 1, 8, 12, 22] jogos [10, 2, 1, 7, 13, 21] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: União-PB tabela [25, 9, 8, 8, 40, 32] jogos [25, 8, 8, 9, 39, 33] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: União-PB tabela [9, 4, 2, 3, 10, 11] jogos [9, 4, 2, 3, 9, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Guarabira EC tabela [10, 1, 1, 8, 12, 22] jogos [10, 1, 1, 8, 12, 21] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: União-PB tabela [25, 9, 8, 8, 40, 32] jogos [25, 9, 8, 8, 39, 32] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Nacional-PB tabela [25, 9, 5, 11, 36, 36] jogos [26, 10, 5, 11, 40, 39] — a tabela conta 25 jogos e as fontes trazem 26
-- tabela publicada x jogos — Fase final / -: Guarabira EC tabela [26, 7, 5, 14, 36, 44] jogos [26, 8, 5, 13, 37, 43] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Guarabira EC tabela [26, 7, 5, 14, 36, 44] jogos [26, 7, 5, 14, 36, 43] — há jogo do clube sem conferência no ogol
 - jogo anulado ou cancelado fica de fora: Esporte 7-2 Auto Esporte (1965-05-30) [annulled]
 - jogo anulado ou cancelado fica de fora: Auto Esporte 3-0 5 de Agosto (1965-06-09) [annulled]
 - jogo anulado ou cancelado fica de fora: Treze 5-0 Auto Esporte (1965-06-27) [annulled]

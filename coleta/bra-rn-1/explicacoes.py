@@ -6,7 +6,7 @@ INTRO = [
     "(`docs/coleta/bra-ba-1.md`), com as fontes do Rio Grande do Norte.",
     "",
     "**Temporadas:** 1919 a 2026, 107 edições (escopo aprovado pelo Guilherme em 16/12/2026). Ficam de fora 1918 (não",
-    "terminou), 1942 (cancelado pela Segunda Guerra) e 2027 (ainda não jogado). Título dividido em 1925 (Alecrim e ABC). Edições",
+    "terminou), 1942 (cancelado pela Segunda Guerra) e 2027 (ainda não jogado). Títulos divididos em 1920, 1921, 1925 e 1926 (D-180). Edições",
     "sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.",
     "",
     "**Fontes:** RSSSF Brasil (`tablesr/rn{ano}.htm`, 91 páginas de 1919 a 2024: jogos, fases, datas, autores e tabelas); ogol",

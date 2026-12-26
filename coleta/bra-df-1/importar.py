@@ -1353,7 +1353,17 @@ SEM_VICE: dict[str, str] = {
     "1960": "vice dividido entre Guará e Planalto, os dois com 10 pontos (tabela da página, Futebol Nacional e Wikipédia)",
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+# bônus de pontos dados à mão (a tabela da página tem a maioria das linhas com bônus, e punicoes.das_tabelas a toma por outra
+# regra de pontos): temporada -> {(fase, clube): pontos}
+BONUS_MANUAL: dict[str, dict[tuple[str, str], int]] = {
+    # 1989 (BRDF1-007): "Taguatinga ... 9 (+1 bp)", "Ceilândia ... 8 (+1 bp)", "Guará ... 2 (+1 bp)": os campeões dos turnos
+    "1989": {("Fase final", "Taguatinga"): 1, ("Fase final", "Ceilândia"): 1, ("Fase final", "Guará"): 1},
+}
 OBS_EDICAO: dict[str, list[str]] = {
+    "1989": ["nos três turnos, vitória no tempo normal vale 3 pontos; empate vai para os pênaltis, e o vencedor ganha 2 "
+             "pontos e o perdedor 1 (página da RSSSF; a classificação e as tabelas do pacote contam 2 por vitória e 1 por "
+             "empate); na fase final, 2 pontos por vitória e 1 ponto de bônus para cada campeão de turno (Guará, "
+             "Taguatinga e Ceilândia)"],
     "1974": ["classificação pela \"CLASSIFICAÇÃO FINAL\" da página: a federação reverteu os pontos do CEUB (débito) e "
              "dos jogos do Unidos de Sobradinho (desistiu) e deu aos adversários os do Luziânia (abandonou); os jogos ficam "
              "com o placar de campo (BRDF1-002)"],
@@ -1576,6 +1586,13 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         futebol_nacional.datas_que_faltam(PASTA_DADOS, str(ano), partidas, nome, log)
     # placares por jogo com a fonte (data/coleta/<slug>/placares_corrigidos.csv): 1929, os pontos dados fora de campo
     placares_corrigidos.aplicar(PASTA_DADOS, ano, partidas, nome, log)
+    # o clube que vai para o fim (NO_FIM, CEUB 1976): a anulação também na nota de cada jogo dele, com o placar de campo
+    # (BRDF1-003; a classificação final da página lista os jogos como foram jogados)
+    for c in NO_FIM.get(str(ano), {}):
+        for p in partidas:
+            if c in (nome(p.mandante), nome(p.visitante)):
+                p.obs = "; ".join(x for x in ("partida anulada pela federação, com os pontos para o adversário (notas da "
+                                              "página); o placar é o de campo", p.obs) if x)
     # o mesmo jogo duas vezes depois de juntar RSSSF e ogol (a final de 1993 do Carioca; revisão de 03/12): fica o 1º
     antes = len(partidas)
     partidas[:] = rsssf.sem_repetidos(partidas, int(str(ano)[:4]), entre_fases=True)
@@ -1606,6 +1623,11 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for (fase, clube), v in BONUS_MANUAL.get(str(ano), {}).items():   # bônus que a tabela da página dá e o leitor não pega
+        c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
+        if c:
+            ajustes_fase[(fase, c)] = ajustes_fase.get((fase, c), 0) + v
+            log.append(f"{ano}: {fase}: {clube} {v:+d} ponto(s) de bônus (BONUS_MANUAL)")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

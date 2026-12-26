@@ -46,10 +46,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF | 20 | 117 (0) | 376 | 0 | 6 / 2 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF | 14 | 79 (0) | 228 | 0 | 6 / 0 | SERC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 10 | 90 (0) | 323 | 233 | 2 / 1 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF | 8 | 56 (0) | 220 | 99 | 0 / 1 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 8 | 56 (0) | 219 | 99 | 1 / 0 | CENE | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF | 10 | 96 (0) | 313 | 0 | 3 / 1 | Coxim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF | 11 | 116 (0) | 416 | 0 | 4 / 2 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 178 (178) | 512 | 0 | 6 / 0 | Ivinhema | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 16 | 178 (178) | 511 | 0 | 4 / 2 | Ivinhema | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 18 | 208 (208) | 627 | 227 | 9 / 0 | Naviraiense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 18 | 158 (158) | 484 | 4 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 16 | 126 (126) | 373 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -229,8 +229,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2005
 
-- tabela publicada x jogos — Fase única / -: Operário-MS tabela [14, 11, 0, 3, 33, 12] jogos [14, 11, 0, 3, 34, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Maracaju tabela [14, 4, 1, 9, 14, 29] jogos [14, 4, 1, 9, 14, 30] — há jogo do clube sem conferência no ogol
+- 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e Bola n@ Área (BRMS1-004); a tabela da própria página dá ao Operário 33-12, que fecha com o 1-2)
 
 ### 2006
 
@@ -247,8 +246,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
+- tabela publicada x jogos — Segunda fase / -: Corumbaense tabela [10, 4, 3, 3, 16, 11] jogos [10, 4, 3, 3, 15, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Misto tabela [10, 5, 1, 4, 10, 13] jogos [10, 5, 1, 4, 10, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Ivinhema 3-1 Aquidauanense, ogol Aquidauanense 1-3 Ivinhema (2008-02-10); fica a RSSSF
 - placar diferente no ogol — Corumbaense x Misto (2008-05-18): RSSSF 1-2, ogol 0-2; fica o da RSSSF
+- 1 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (as duas dão 0-2; a página não dá os autores))
 - Primeira fase: Misto +2 ponto(s) (tabela da página: 19 pontos com 5 V e 2 E; punição ou bônus)
 
 ### 2009
@@ -263,6 +265,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Águia Negra tabela [18, 11, 4, 3, 40, 14] jogos [18, 11, 4, 3, 41, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: CENE tabela [18, 10, 3, 5, 33, 19] jogos [18, 10, 3, 5, 36, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo só no ogol, incluído em FIRST STAGE: / Group B: União-MS 1-0 SERC (2010-03-17)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Comercial-MS x Naviraiense 2010-06-06 -> 2010-06-05, Futebol Nacional e Bola n@ Área: as duas dão a mesma data; a página, outra)
 
 ### 2011
 

@@ -211,6 +211,10 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     # o Lagarto Esporte Clube (241324, da Série C) até 2008; o Lagarto FC do ogol (39060) é de 2009
     **_anos("241324", "LAGARTO Esporte Clube (cabeçalhos dos anos 1970-1990); o Lagarto-SE do ogol é o Lagarto FC, de 2009",
             range(1918, 2009), "Lagarto", "Lagarto EC"),
+    # BRSE1-002: em 1998 o "Lagarto" da 1ª rodada (Itabaiana 2-0 Lagarto) é o Lagartense das outras 13 rodadas (8 clubes;
+    # a tabela: "1.Olimpico Lagartense 14 ...")
+    **_anos("3323", "1998: \"Lagarto\" só na 1ª rodada; nas outras é o Olímpico Lagartense (8 clubes na tabela)", (1998,),
+            "Lagarto"),
     # o São Cristóvão do ogol (15725) é de 2006; o de antes é a "Sociedade Esportiva SÃO CRISTÓVÃO (Carmópolis)"
     # (cabeçalhos de 1995 e 2001), à parte
     **_anos("rs:São Cristóvão (Carmópolis)", "SE São Cristóvão, de Carmópolis (cabeçalhos de 1995 e 2001); a ficha 15725 do "
@@ -228,7 +232,11 @@ OGOL_IGNORAR: dict[str, str] = {}
 # jogos da RSSSF que ficam de fora: (ano, nome do clube) -> motivo
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo
-JOGOS_ANULADOS: dict[tuple, str] = {}
+JOGOS_ANULADOS: dict[tuple, str] = {
+    # RC5-292: o jogo suspenso de 07/06 ("Jogo suspenso por falta de energia elétrica") foi refeito em 10/06 (0-0); a
+    # classificação do 2º turno da página conta só o de 10/06 (Lagarto e Estanciano com 14 jogos)
+    (1987, "Lagarto", "Estanciano", 1, 0): "jogo suspenso em 07/06/1987 por falta de energia elétrica, refeito em 10/06 (0-0)",
+}
 
 
 def mapear_nomes(ano: int, rs: list, og: list[dict], log: list[str]) -> dict:
@@ -1282,8 +1290,10 @@ PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
     "1929": ("3473", ""), "1932": ("3473", ""), "1933": ("3473", ""), "1934": ("rs:Palestra", ""), "1935": ("rs:Palestra", ""),
     "1936": ("rs:Cotinguiba", ""), "1937": ("3473", ""), "1939": ("rs:Ipiranga (Maruim)", "3473"),
     "1940": ("3473", "rs:Laranjeiras AC"), "1941": ("39066", ""), "1942": ("rs:Cotinguiba", ""),
-    "1955": ("3473", "rs:Santa Cruz (Estância)"), "1962": ("3204", ""), "1963": ("3204", ""), "1964": ("3473", ""),
-    "1965": ("3204", ""), "1966": ("9782", ""), "1967": ("3473", ""),
+    "1955": ("3473", "rs:Santa Cruz (Estância)"),
+    # D-186 A (23/12): vice pela Wikipédia e pelo campeoesdofutebol.com.br (lista da Federação Sergipana), que concordam
+    "1962": ("3204", "rs:Vasco"), "1963": ("3204", "3473"), "1964": ("3473", "rs:Santa Cruz (Estância)"),
+    "1965": ("3204", "9782"), "1966": ("9782", "3204"), "1967": ("3473", "3204"),
 }
 
 def codigo_podio(c: str) -> str:
@@ -1297,8 +1307,6 @@ VICE_PELA_WIKI: dict[str, str] = {
     "1945": "Wikipédia e Futebol Nacional (Sergipe); o 2º da tabela é o Riachuelo",
     "1950": "Wikipédia e Futebol Nacional (Paulistano); o 2º da tabela é o Riachuelo",
     "1951": "Wikipédia e Futebol Nacional (Passagem, campeão do interior); o 2º da tabela é o Olímpico",
-    "1954": "Wikipédia e Futebol Nacional (Passagem, campeão do interior; a página junta a final estadual à do interior); "
-            "o 2º da tabela é o Olímpico",
     "1959": "Wikipédia e Futebol Nacional (Olímpico); o 2º da tabela é o Confiança",
     "1976": "Wikipédia e Futebol Nacional (Cotinguiba); o 2º da tabela é o Itabaiana",
     "1977": "Wikipédia e Futebol Nacional (Sergipe); o 2º da tabela é o Cotinguiba",
@@ -1314,14 +1322,15 @@ VICE_PELA_TABELA: dict[str, str] = {
     "1999": "tabela e Futebol Nacional (Itabaiana Coritiba); a Wikipédia dá o Atlético Lagartense",
     "2001": "tabela e a final da página (Sergipe x Confiança: o Sergipe é o vice); a Wikipédia dá o Atlético Lagartense",
 }
-VICES_MANUAIS: dict[str, tuple[str, str]] = {}
+VICES_MANUAIS: dict[str, tuple[str, str]] = {
+    "1983": ("Estanciano", "D-186 A: Wikipédia e campeoesdofutebol.com.br; a tabela da fase final da página põe o Itabaiana "
+             "em 2º"),
+}
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
 NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {
-    "1983": "vice indefinido: a página só traz a tabela da fase final (Itabaiana 2º) e a Wikipédia dá o Estanciano; o "
-            "Futebol Nacional não dá vice",
     "2000": "sem vice: o título está sub judice (a Wikipédia não dá vice; o Futebol Nacional não dá campeão nem vice)",
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
@@ -1331,13 +1340,16 @@ OBS_EDICAO: dict[str, list[str]] = {
     "1933": ["vice indefinido: só a Wikipédia dá (Vasco)"],
     "1934": ["vice indefinido: só a Wikipédia dá (Vitória)"],
     "1935": ["vice indefinido: só a Wikipédia dá (Sergipe)"],
-    "1962": ["vice indefinido: só a Wikipédia dá (Vasco)"],
-    "1963": ["vice indefinido: só a Wikipédia dá (Sergipe)"],
-    "1964": ["vice indefinido: só a Wikipédia dá (Santa Cruz)"],
-    "1965": ["vice indefinido: só a Wikipédia dá (América de Propriá)"],
-    "1966": ["vice indefinido: só a Wikipédia dá (Confiança)"],
-    "1967": ["vice indefinido: só a Wikipédia dá (Confiança)"],
+    "1962": ["vice pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A; o Futebol Nacional não dá vice)"],
+    "1963": ["vice pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A; o Futebol Nacional não dá vice)"],
+    "1964": ["vice pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A; o Futebol Nacional não dá vice)"],
+    "1965": ["vice pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A; o Futebol Nacional não dá vice)"],
+    "1966": ["vice pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A; o Futebol Nacional não dá vice)"],
+    "1967": ["vice pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A; o Futebol Nacional não dá vice)"],
+    "1954": ["final estadual: o primeiro a chegar a 4 pontos (página da RSSSF); o Confiança venceu os dois jogos"],
+    "1955": ["só a final, pelo Futebol Nacional (D-60): a RSSSF Brasil não tem a página"],
     **{a: ["jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página"] for a in ("1968", "1969", "1970", "1971")},
+    "1983": ["vice: Estanciano pela Wikipédia e pelo campeoesdofutebol.com.br (D-186 A); a tabela da fase final da RSSSF põe o Itabaiana em 2º e o Futebol Nacional não dá vice"],
     "1982": ["título dividido entre Itabaiana e Sergipe (RSSSF, Futebol Nacional e Wikipédia)"],
     "2000": ["campeão: Sergipe (RSSSF; decisão do Guilherme); a Wikipédia dá o título \"sub judice\" e conta também o "
              "Confiança, que pede o título na Justiça (Globo Esporte, 11/06/2013); o Futebol Nacional não dá campeão"],
@@ -1427,13 +1439,13 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         rs, tabelas = rsssf_se1.ler(ano) if rsssf_se1.tem_pagina(ano) else ([], [])
     fora_total = []   # tirados aqui também saem do ogol (mesmo_jogo_tirado)
     for (a, n), motivo in RSSSF_FORA.items():
-        if a == ano:
+        if str(a) == str(ano):
             fora = [j for j in rs if n in (j.mandante, j.visitante)]
             rs = [j for j in rs if j not in fora]
             fora_total += fora
             log.append(f"{ano}: {len(fora)} jogos do {n} ficam de fora: {motivo}")
     for (a, m, v, gm, gv), motivo in JOGOS_ANULADOS.items():
-        if a == ano:
+        if str(a) == str(ano):
             fora = [j for j in rs if (j.mandante, j.visitante, j.gm, j.gv) == (m, v, gm, gv)]
             rs = [j for j in rs if j not in fora]
             fora_total += fora

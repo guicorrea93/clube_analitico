@@ -98,7 +98,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         "slug": SLUG, "nome": "Campeonato Potiguar", "nome_curto": "Potiguar", "tipo": "estadual", "nivel": 1, "pais": "BRA",
         "regiao": "RN", "confederacao": "CONMEBOL",
         "observacao": "1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela "
-                      "guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram "
+                      "guerra). Títulos divididos em 1920 (América e ABC), 1921 (Atlético Potiguar e ABC), 1925 (Alecrim e ABC) e 1926 (América e ABC). Edições sem página da RSSSF e sem jogos no ogol entram "
                       "só com campeão e vice.",
         "rotulo_painel": "Potiguar", "menu_painel": "Potiguar", "do_painel": "do Potiguar", "o_painel": "o Potiguar"},
         ensure_ascii=False, indent=1), encoding="utf-8")

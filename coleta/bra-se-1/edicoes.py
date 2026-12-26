@@ -4,7 +4,7 @@
 Wikipédia, que concordam). Ficam de fora 1919, 1925, 1926, 1930, 1931 e 1938 (não disputados) e 2027 (ainda não jogado).
 Título dividido em 1982 (Itabaiana e Sergipe). 2000: Sergipe, com nota (a Wikipédia dá o título "sub judice" e conta também
 o Confiança). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice
-(SEM_JOGOS, 25); 1968-1971 vêm do Futebol Nacional (FUTEBOL_NACIONAL, D-60). Fontes da lista: RSSSF Brasil
+(SEM_JOGOS, 24); a final de 1955 e 1968-1971 vêm do Futebol Nacional (FUTEBOL_NACIONAL, D-60). Fontes da lista: RSSSF Brasil
 (tablessz/secamp.htm), Futebol Nacional (resumo do Campeonato Sergipano) e Wikipédia ("Campeonato Sergipano de Futebol").
 """
 from __future__ import annotations
@@ -22,12 +22,14 @@ NAO_OFICIAIS: dict[str, str] = {}
 
 _SEM_PAGINA = "a RSSSF Brasil não tem a página, o ogol não tem os jogos e o Futebol Nacional não os tem (ou só 1 ou 2)"
 # edições sem página da RSSSF e sem jogos no ogol: só campeão e vice (escopo de 16/12/2026)
-SEM_JOGOS = {str(a) for a in (*range(1920, 1925), 1927, 1928, 1929, *range(1932, 1938), *range(1939, 1943), 1955,
+SEM_JOGOS = {str(a) for a in (*range(1920, 1925), 1927, 1928, 1929, *range(1932, 1938), *range(1939, 1943),
                               *range(1962, 1968))}
 # (1990, 1991 e 1997: as páginas da RSSSF, que não vieram em 22/12/2026 com o site fora do ar, foram baixadas do site
 # em 23/12/2026 e entram com os jogos)
 FUTEBOL_NACIONAL: dict[str, str] = {
     "1918": "a página da RSSSF tem 6 dos 8 jogos do Futebol Nacional (D-60)",
+    # 1955: só a final (BRSE1-011, 26/12/2026); o Futebol Nacional dá a edição como "Finalizado e sem pendências"
+    "1955": "a RSSSF Brasil não tem a página; o Futebol Nacional tem os 3 jogos da final",
     "1968": "a RSSSF Brasil não tem a página; o Futebol Nacional tem 92 jogos com placar",
     "1969": "a RSSSF Brasil não tem a página; o Futebol Nacional tem 87 jogos com placar",
     "1970": "a RSSSF Brasil não tem a página; o Futebol Nacional tem 63 jogos com placar",

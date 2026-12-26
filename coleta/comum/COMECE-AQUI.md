@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 1: RN, PB e MA; seção 6, "Médios e baixos,
-lote 1"). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
+Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 2: SE, DF e MS, e os novos da reconferência,
+RC5-283 a 292; seção 6, "Médios e baixos, lote 2"). Antes: 26/12/2026 (lote 1: RN, PB e MA). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
 pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; os 17 altos; seção 6, "Rebaixados pelo texto da página",
 "Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação", "Vice e linhas que o
 leitor engolia" e "Outros"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
@@ -1235,6 +1235,35 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Decisões aplicadas:** D-182 A (RN: Santa Cruz e Força e Luz antigos separados, como estava); D-183 C (PB vices 1976
   Desportiva Borborema, 1989 Nacional de Patos e 2001 Atlético de Cajazeiras; 1936-1958 mantidos, com nota); D-184 A (MA
   vices 1941, 1944, 1946 e 1955 pelo Campeões do Futebol como 2ª fonte); D-185 A (MA: Sírio e Syrio Brasileiro, um clube).
+
+**Médios e baixos, lote 2: SE, DF e MS, e os novos da reconferência de 26/12 (RC5-283 a 292) (26/12)**
+- **Pontos ganhos ou perdidos na nota de um jogo com placar (leitor comum, D-15):** "X won the points", "X lost (all)
+  (the) points (to Y)", "X purposedly fielded ... and lost the points" (`rsssf.PONTOS_GANHOS`): vitória sem gols de quem
+  ficou com os pontos, com o placar de campo na nota. Ficam como estão (a decidir): "apparently", "probably", "Both teams
+  lost the points" e o jogo anulado (`PONTOS_EM_DUVIDA`). Mudam RN 1943-1973, SE 1945-1974, PB 1965, CE 1923 e PI 1973.
+  O `futebol_nacional.datas_que_faltam` casa esse jogo pelo placar de campo da nota (o PI 1973 perdia a data).
+- **Ano depois de uma data com o ano seguinte escrito (leitor comum):** "Leg 1 [Jan 24, 1954]" (final da capital) e,
+  depois, as zonas do interior em set-nov: o ano volta ao da temporada (antes a final do interior pulava dois anos e
+  voltava ao da temporada: SE 1953 e 1954, RC5-283); e volta ao seguinte quando a página retorna aos primeiros meses
+  (o "[sep 14]" no meio do 3º turno de 1955 do Paranaense de 1954).
+- **Jogo adiado sem data no título (leitor comum):** fica sem data (antes herdava a do jogo de cima: SE 1997, BRSE1-007).
+- **Sinal dos pontos negativos na tabela:** o leitor de tabela perde o "-" ("5.Coritiba 10 0 0 10 5-35 -3"); a correção
+  por página põe a punição na coluna entre J e V (`LINHA_TABELA_PUNICAO`): SE 2015. No RN 2021 (ogol de base, a tabela não
+  casa com os jogos), `AJUSTE_MANUAL` no `importar.py` (Palmeira -12); no DF 1989, `BONUS_MANUAL` (os três campeões de
+  turno +1 na fase final).
+- **Datas e placares de duas fontes:** como no lote 1, também nas datas (`datas_corrigidas.csv`): SE 21 jogos (2005,
+  2009, 2010, 2015, 2018), DF 4, MS 1; placares SE 2009, DF 2011 e 2012, MS 2005 e 2008. Um `data_certa` vazio deixa o
+  jogo sem data (RN 2006, a 9ª rodada: ogol e Bola discordam e a página não dá).
+- **Final de 1955 do Sergipano pelo Futebol Nacional:** saiu de `SEM_JOGOS` (24 edições só com o pódio) e entrou em
+  `FUTEBOL_NACIONAL` (`futebolnacional/1955.json`, copiado da revisão).
+- **Turnos do Brasiliense com outro nome na página:** `_TURNOS_DA_PAGINA` em `rsssf_df1.py` (1982 "1st Stage - 1st
+  Phase", "3th Stage"; 1984 "Second Stage Playoff") e `FIM_DOS_TURNOS` de 1982, 1984 e 1988.
+- **Clube que vai para o fim (`NO_FIM`, DF):** a anulação vai também na nota de cada jogo dele (CEUB 1976).
+- **Artilheiro fora (DF):** `ARTILHEIRO_FORA` agora põe o motivo na observação da edição (1964 e 1967).
+- **Ano de fim no Paraibano:** até dois anos depois (a final de 1956 foi em março de 1958).
+- **Decisões aplicadas:** D-186 A (SE vices 1962-1967 e 1983 pelo campeoesdofutebol.com.br como 2ª fonte); D-188 A (MS
+  1986 Comercial, com a nota das duas listas). D-187 (DF: Dom Pedro = Real Brasília) fica para o lote 5, com a D-192: as
+  duas mexem no cadastro comum e nas Séries C e D e na Copa do Brasil, que estão no site.
 
 ## 7. Decisões do Guilherme já tomadas
 

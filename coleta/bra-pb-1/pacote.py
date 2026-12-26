@@ -35,7 +35,8 @@ def _ano_fim(ano, ps) -> int:
     jogos até maio de 1979; BRMA1-012); sem jogos com data, o ano da temporada."""
     a0 = int(str(ano)[:4])
     anos = [int(p.data[:4]) for p in ps if (p.data or "")[:4].isdigit()]
-    return max([a for a in anos if a0 <= a <= a0 + 1] or [a0])
+    # (até dois anos depois no Paraibano: a final de 1956 foi em março de 1958, pela página e pelo Futebol Nacional; RC5-284)
+    return max([a for a in anos if a0 <= a <= a0 + 2] or [a0])
 
 
 def _csv(arquivo: str, cabecalho: list[str], linhas: list[list]) -> None:

@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 | RSSSF | 8 | 41 (0) | 151 | 0 | 3 / 0 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1971 | RSSSF | 6 | 39 (0) | 131 | 0 | 4 / 1 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1973 | RSSSF | 6 | 48 (0) | 118 | 0 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 6 | 48 (0) | 117 | 0 | 2 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 6 | 59 (0) | 160 | 0 | 3 / 2 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 9 | 78 (0) | 270 | 0 | 5 / 0 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 8 | 64 (0) | 205 | 205 | 15 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -472,10 +472,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1973
 
+- tabela publicada x jogos — 2º Turno / -: Flamengo-PI tabela [5, 4, 0, 1, 8, 2] jogos [5, 3, 0, 2, 7, 2] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Tiradentes-PI tabela [5, 1, 2, 2, 5, 3] jogos [5, 2, 2, 1, 5, 2] — há jogo do clube sem conferência no ogol
 - 46 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Piauí 0-0 Parnaíba
 - vencedor da final pelos jogos (Tiradentes-PI) diferente do campeão oficial (River-PI); fica o oficial
-- 2º Turno: Flamengo-PI -2 ponto(s) (tabela da página: 6 pontos com 4 V e 0 E; punição ou bônus)
+- 2º Turno: Flamengo-PI com 6 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1974
 
