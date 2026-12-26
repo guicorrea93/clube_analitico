@@ -78,10 +78,12 @@ LIMITES: dict[str, list[str]] = {
         "no grupo e campanha); não existe classificação oficial além do campeão e do vice.",
         "Hora local de Berlim (PE-T1): de 2001/02 em diante, a da ESPN e a do football-data, na ordem da PE-57. "
         "De 1980/81 a 2000/01 entra a hora do ogol (PE-55), conferida com o calendário do transfermarkt (de "
-        "95,7% a 99,3% de jogos iguais em cada temporada). Ficam sem hora 1986/87, 1989/90 e 1991/92, porque "
-        "nelas o ogol bate com o transfermarkt em 92,2%, 93,2% e 94,8%, abaixo dos 95%. Também ficam sem hora os "
-        "117 jogos em que o transfermarkt dá outra hora. Antes de 1980/81 não há hora, porque o ogol só tem a "
-        "hora desconhecida.",
+        "95,7% a 99,3% de jogos iguais em cada temporada). Em 1986/87, 1989/90 e 1991/92 o ogol bate com o "
+        "transfermarkt em 92,2%, 93,2% e 94,8%, abaixo dos 95%, e por isso a hora do ogol entra jogo a jogo, só "
+        "nos 867 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Ficam "
+        "sem hora 101 jogos dessas três temporadas (60 com outra hora no transfermarkt e 41 sem a hora dele) e "
+        "os 117 jogos das outras temporadas em que o transfermarkt dá outra hora. Antes de 1980/81 não há hora, "
+        "porque o ogol só tem a hora desconhecida.",
     ],
     "fra-1": [
         "Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).",
@@ -167,10 +169,13 @@ LIMITES: dict[str, list[str]] = {
         "Hora local de Bruxelas (PE-T1): a da ESPN e a do football-data, na ordem da PE-57. Onde as duas faltam, "
         "entra a hora do ogol (PE-55), só nas temporadas em que ela bate com outra fonte em 95% ou mais: "
         "1988/89, 1989/90, 1997/98, 1998/99 e 2005/06, conferidas com o calendário do transfermarkt, e os jogos "
-        "de play-off de 2009/10 em diante, conferidos com a ESPN e o football-data da mesma temporada. Não há "
-        "hora antes de 1988/89, de 1990/91 a 1996/97 e de 1999/00 a 2004/05. Em 1994/95 o ogol dá 1 hora a menos "
-        "que o transfermarkt, e em 2004/05 bate só em 94,3%. Os play-offs de 2012/13 e 2015/16 e os jogos que "
-        "faltam de 2007/08 também ficam sem hora, porque o ogol erra 1 hora em parte dessas temporadas.",
+        "de play-off de 2009/10 em diante, conferidos com a ESPN e o football-data da mesma temporada. Em "
+        "2004/05 o ogol bate com o transfermarkt só em 94,3%, e por isso a hora do ogol entra jogo a jogo, só "
+        "nos 263 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Os "
+        "outros 41 ficam sem hora (16 com outra hora no transfermarkt e 25 sem a hora dele). Não há hora antes "
+        "de 1988/89, de 1990/91 a 1996/97 e de 1999/00 a 2003/04. Em 1994/95 o ogol dá 1 hora a menos que o "
+        "transfermarkt. Os play-offs de 2012/13 e 2015/16 e os jogos que faltam de 2007/08 também ficam sem "
+        "hora, porque o ogol erra 1 hora em parte dessas temporadas.",
     ],
     "gdr-1": [
         "Autores dos gols, público e estádio dos jogos da Oberliga: a RSSSF traz só o placar; fonte possível: as "
@@ -200,10 +205,12 @@ LIMITES: dict[str, list[str]] = {
         "Placares do ogol que só a matriz da Wikipédia contesta nas temporadas antigas (sem football-data nem "
         "engsoccerdata antes de 1994/95): ficam os do ogol, que fecham com as tabelas.",
         "Hora local de Istambul (PE-T1): de 2006/07 em diante, a da ESPN e a do football-data; quando as duas "
-        "diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). Antes de 2006/07 não há hora: de "
-        "2001/02 a 2005/06 o ogol bate com o calendário do transfermarkt em no máximo 88,5% dos jogos (quase "
-        "sempre dá 1 hora a mais), abaixo dos 95% da PE-55. Só 6 jogos ganharam a hora do ogol, em 2006/07, "
-        "2010/11 e 2014/15.",
+        "diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). De 2001/02 a 2005/06 o ogol bate "
+        "com o calendário do transfermarkt em no máximo 88,5% dos jogos (quase sempre dá 1 hora a mais), abaixo "
+        "dos 95% da PE-55. Em 2005/06 a hora do ogol entra jogo a jogo, só nos 261 jogos em que o transfermarkt "
+        "dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026), e 45 ficam sem hora (34 com outra hora no "
+        "transfermarkt e 11 sem a hora dele). De 2001/02 a 2004/05 e antes não há hora. Pela PE-55, só 6 jogos "
+        "ganharam a hora do ogol, em 2006/07, 2010/11 e 2014/15.",
     ],
     "gre-1": [
         "1959/60 a 1992/93: jogos sem data nem rodada (só a matriz da RSSSF e a da Wikipédia; o ogol não tem "
@@ -227,8 +234,10 @@ LIMITES: dict[str, list[str]] = {
         "nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais, com 20 jogos conferidos no "
         "mínimo (PE-55, decisão do Guilherme de 25/12/2026). Nas temporadas sem ESPN e sem football-data, a "
         "conferência é feita com o calendário do transfermarkt (2004/05, 2005/06 e 2013/14). Foram 312 jogos com "
-        "a hora do ogol e 298 seguem sem hora, porque o ogol não passa na conferência ou o transfermarkt dá "
-        "outra hora (tabela no relatório).",
+        "a hora do ogol pela PE-55. Em 2004/05 (74,5%, abaixo dos 95%), a hora do ogol entra jogo a jogo, só nos "
+        "158 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Seguem "
+        "sem hora 140 jogos, porque o ogol não passa na conferência ou o transfermarkt dá outra hora (tabela no "
+        "relatório).",
     ],
     "cze-1": [
         "Autores dos gols só de 1998/99 a 2011/12 (página da RSSSF, quando a conta fecha com o placar: 7.121 "
@@ -763,13 +772,14 @@ LIMITES: dict[str, list[str]] = {
     "and-1": [
         "Ficam sem data 49 jogos de 1996/97, das rodadas a que a RSSSF não dá a data, e 56 de 1997/98, porque a "
         "RSSSF só tem as rodadas 12 a 22. Pela D-228, 6 jogos de 1996/97 (\"Round 5 [Dec 17-20]\") levam \"data "
-        "entre 17 e 20/12 (a página dá só o intervalo)\". A hora só existe nos jogos do ogol, desde 2008/09 (em "
-        "2008/09 e 2009/10, só na 1ª fase), convertida do horário de Brasília para o de Andorra; 6 jogos de "
-        "2012/13 e 2013/14 ficam sem hora, porque a do ogol cai depois da meia-noite local. Não há autores dos "
-        "gols nem cartões: a RSSSF não os traz na liga, a ESPN e o football-data não têm a liga, e as fichas do "
-        "ogol são parciais. Os artilheiros (ajuste de 25/12/2026) existem em 22 temporadas, pelo voto das "
-        "fontes. Ficam sem artilheiro as 10 que nenhuma fonte traz: 1994/95, 1995/96, 1998/99 a 2002/03, "
-        "2004/05, 2005/06 e 2007/08.",
+        "entre 17 e 20/12 (a página dá só o intervalo)\". Pela PE-61 (Guilherme, 26/12/2026), os 6 jogos da "
+        "rodada 12 de 1996/97 (\"Round 12 [Mar 9 or 16]\", uma das duas datas) levam \"data 09/03 ou 16/03 (a "
+        "página dá as duas)\". A hora só existe nos jogos do ogol, desde 2008/09 (em 2008/09 e 2009/10, só na 1ª "
+        "fase), convertida do horário de Brasília para o de Andorra; 6 jogos de 2012/13 e 2013/14 ficam sem "
+        "hora, porque a do ogol cai depois da meia-noite local. Não há autores dos gols nem cartões: a RSSSF não "
+        "os traz na liga, a ESPN e o football-data não têm a liga, e as fichas do ogol são parciais. Os "
+        "artilheiros (ajuste de 25/12/2026) existem em 22 temporadas, pelo voto das fontes. Ficam sem artilheiro "
+        "as 10 que nenhuma fonte traz: 1994/95, 1995/96, 1998/99 a 2002/03, 2004/05, 2005/06 e 2007/08.",
         "1994/95 tem só o campeão e 1995/96 só a tabela final: nenhuma fonte tem os jogos dessas duas edições. "
         "Em 1995/96, a RSSSF dá 25 pontos ao Aldosa (Montanbaldosa), 3 a menos que as 9 vitórias e o empate, sem "
         "dar o motivo; fica o número da RSSSF.",
@@ -1157,8 +1167,11 @@ REVISAO: dict[str, list[str]] = {
         "Zabrze x Piast, 2011/12 Polonia x Lechia): os autores vêm do 90minut, cada gol com o seu clube, e o "
         "mando fica o do ogol até aparecer uma terceira fonte.",
         "Pela PE-57, em 9 jogos desde 2012/13 a hora passou a ser a do football-data e do ogol, que concordam "
-        "contra a do 90minut (o 90minut costuma dar a hora real do início, com o atraso); quando não há duas "
-        "fontes que concordem (2 jogos), fica a hora do 90minut, a fonte de hora local da liga.",
+        "contra a do 90minut (o 90minut costuma dar a hora real do início, com o atraso). Nos 2 jogos em que as "
+        "três fontes dão três horas diferentes (GKS Bełchatów x Jagiellonia Białystok, 30/05/2013: 90minut "
+        "18:50, football-data 18:45, ogol 18:00; Korona Kielce x Warta Poznań, 06/10/2023: 90minut 18:50, "
+        "football-data 18:00, ogol 18:45), fica a do football-data, pela PE-57 ao pé da letra: não há duas que "
+        "concordem e a ESPN não tem a liga polonesa (PE-64, decisão do Guilherme de 26/12/2026).",
         "D-228 (25/12/2026): conferida, sem caso. As datas vêm do 90minut (19.282 jogos, todos com dia simples), "
         "do ogol e de dias simples da RSSSF e das fichas. Nas páginas de temporada da RSSSF, os intervalos são "
         "da 2ª e da 3ª divisões.",

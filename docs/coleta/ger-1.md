@@ -11,11 +11,11 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 - football-data.co.uk: de 1993/94 em diante confere o placar; hora (2019/20+), árbitro e estatísticas por time;
 - ogol: rodada oficial de cada jogo e conferência de placar; completa as temporadas em que a base falha; calendários guardados em `data/cache/ogol-ger-1/` para os escudos; hora onde faltam a da ESPN e a do football-data (PE-55);
 - ESPN (liga `ger.1`, 2001/02+): hora, estádio, público, gols e cartões com minuto e jogador;
-- transfermarkt: autores dos gols que faltam (DE-010) e, em 1963/64 e de 1980/81 a 2000/01, a hora do calendário, só para conferir a do ogol (PE-55; em `data/coleta/ger-1/transfermarkt/`);
+- transfermarkt: autores dos gols que faltam (DE-010) e, em 1963/64 e de 1980/81 a 2000/01, a hora do calendário, só para conferir a do ogol (PE-55) e confirmá-la jogo a jogo em 1986/87, 1989/90 e 1991/92 (PE-63); em `data/coleta/ger-1/transfermarkt/`;
 - RSSSF: tabela final de cada temporada e lista de artilheiros de cada temporada (com o clube); até 1962/63, os jogos da fase final (tablesd/duit1903.html ... duit1944.html e duithist4763.html) e a lista de campeões (duitchamp.html);
 - Wikipédia (en): tabela final de cada temporada (ordem oficial e punições) e lista de campeões (com os gols do artilheiro); até 1962/63, a ficha das partidas com "football box" (estádio, público, árbitro, gols com minuto).
 
-**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Berlim): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
+**Regras:** o placar é o da base; cada tabela publicada é comparada com a tabela calculada dos jogos (jogos, V, E, D, gols pró e contra, pontos com a punição). A ordem da classificação final é a oficial (Wikipédia). Gols da ESPN só entram quando a soma bate com o placar. Hora local (Berlim): duas fontes que concordam valem contra uma; sem isso, a da ESPN, depois a do football-data (PE-57); a do ogol só onde as duas faltam, nas temporadas em que ela bate com outra fonte (PE-55, seção abaixo) e, em 1986/87, 1989/90 e 1991/92 (abaixo dos 95%), jogo a jogo onde o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Rebaixado = clube que não está na 1ª divisão na temporada seguinte. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Placar diferente no ogol, no football-data ou na ESPN numa temporada em que as tabelas publicadas fecham com a base é erro da outra fonte e fica só anotado; quando a outra fonte e a tabela publicada concordam contra a base, o placar é corrigido (CORRECOES, TRIBUNAL e INVERTIDOS em `importar.py`, com o motivo).
 
 **Desempate:** para cada temporada, o critério calculado que reproduz a ordem oficial (confronto direto em 0, saldo de gols em 57, média de gols em 6); é ele que ordena a classificação rodada a rodada.
 
@@ -150,35 +150,37 @@ Gerado por `python coleta/ger-1/importar.py`. Pacote em `data/coleta/ger-1/pacot
 
 Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
 
-| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
-|---|---|---|---|---|---|---|---|
-| 1963/64 | 8 | 7 | 0 | 0,0% | transfermarkt | 0 | — |
-| 1972/73 | 1 | 0 | 0 | — | — | 0 | — |
-| 1977/78 | 1 | 0 | 0 | — | — | 0 | — |
-| 1980/81 | 148 | 144 | 142 | 98,6% | transfermarkt | 146 | 2 |
-| 1981/82 | 294 | 285 | 279 | 97,9% | transfermarkt | 288 | 6 |
-| 1982/83 | 300 | 290 | 285 | 98,3% | transfermarkt | 295 | 5 |
-| 1983/84 | 293 | 286 | 283 | 99,0% | transfermarkt | 290 | 3 |
-| 1984/85 | 303 | 303 | 290 | 95,7% | transfermarkt | 290 | 13 |
-| 1985/86 | 295 | 289 | 280 | 96,9% | transfermarkt | 286 | 9 |
-| 1986/87 | 296 | 282 | 260 | 92,2% | transfermarkt | 0 | — |
-| 1987/88 | 291 | 281 | 271 | 96,4% | transfermarkt | 281 | 10 |
-| 1988/89 | 302 | 292 | 287 | 98,3% | transfermarkt | 297 | 5 |
-| 1989/90 | 297 | 281 | 262 | 93,2% | transfermarkt | 0 | — |
-| 1990/91 | 303 | 298 | 293 | 98,3% | transfermarkt | 298 | 5 |
-| 1991/92 | 375 | 364 | 345 | 94,8% | transfermarkt | 0 | — |
-| 1992/93 | 298 | 289 | 282 | 97,6% | transfermarkt | 291 | 7 |
-| 1993/94 | 306 | 297 | 293 | 98,7% | transfermarkt | 302 | 4 |
-| 1994/95 | 306 | 306 | 297 | 97,1% | transfermarkt | 297 | 9 |
-| 1995/96 | 303 | 303 | 290 | 95,7% | transfermarkt | 290 | 13 |
-| 1996/97 | 302 | 301 | 293 | 97,3% | transfermarkt | 294 | 8 |
-| 1997/98 | 304 | 304 | 299 | 98,4% | transfermarkt | 299 | 5 |
-| 1998/99 | 303 | 289 | 281 | 97,2% | transfermarkt | 295 | 8 |
-| 1999/00 | 303 | 303 | 301 | 99,3% | transfermarkt | 301 | 2 |
-| 2000/01 | 304 | 304 | 301 | 99,0% | transfermarkt | 301 | 3 |
-| 2001/02 | 1 | 301 | 300 | 99,7% | ESPN/football-data | 1 | 0 |
+PE-63 (decisão do Guilherme de 26/12/2026): nas temporadas abaixo dos 95% em que o ogol e o transfermarkt concordam na maior parte dos jogos (1986/87, 1989/90, 1991/92), o jogo sem hora ganha a do ogol, jogo a jogo, só quando o transfermarkt dá exatamente a mesma hora local (duas fontes que concordam, PE-T2); nunca a hora desconhecida do ogol nem hora local antes das 08:00. Coluna "Ganharam pela PE-63".
 
-Total: 5142 jogos ganharam a hora do ogol; 1095 ficaram sem hora.
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) | Ganharam pela PE-63 |
+|---|---|---|---|---|---|---|---|---|
+| 1963/64 | 8 | 7 | 0 | 0,0% | transfermarkt | 0 | — | — |
+| 1972/73 | 1 | 0 | 0 | — | — | 0 | — | — |
+| 1977/78 | 1 | 0 | 0 | — | — | 0 | — | — |
+| 1980/81 | 148 | 144 | 142 | 98,6% | transfermarkt | 146 | 2 | — |
+| 1981/82 | 294 | 285 | 279 | 97,9% | transfermarkt | 288 | 6 | — |
+| 1982/83 | 300 | 290 | 285 | 98,3% | transfermarkt | 295 | 5 | — |
+| 1983/84 | 293 | 286 | 283 | 99,0% | transfermarkt | 290 | 3 | — |
+| 1984/85 | 303 | 303 | 290 | 95,7% | transfermarkt | 290 | 13 | — |
+| 1985/86 | 295 | 289 | 280 | 96,9% | transfermarkt | 286 | 9 | — |
+| 1986/87 | 296 | 282 | 260 | 92,2% | transfermarkt | 0 | — | 260 |
+| 1987/88 | 291 | 281 | 271 | 96,4% | transfermarkt | 281 | 10 | — |
+| 1988/89 | 302 | 292 | 287 | 98,3% | transfermarkt | 297 | 5 | — |
+| 1989/90 | 297 | 281 | 262 | 93,2% | transfermarkt | 0 | — | 262 |
+| 1990/91 | 303 | 298 | 293 | 98,3% | transfermarkt | 298 | 5 | — |
+| 1991/92 | 375 | 364 | 345 | 94,8% | transfermarkt | 0 | — | 345 |
+| 1992/93 | 298 | 289 | 282 | 97,6% | transfermarkt | 291 | 7 | — |
+| 1993/94 | 306 | 297 | 293 | 98,7% | transfermarkt | 302 | 4 | — |
+| 1994/95 | 306 | 306 | 297 | 97,1% | transfermarkt | 297 | 9 | — |
+| 1995/96 | 303 | 303 | 290 | 95,7% | transfermarkt | 290 | 13 | — |
+| 1996/97 | 302 | 301 | 293 | 97,3% | transfermarkt | 294 | 8 | — |
+| 1997/98 | 304 | 304 | 299 | 98,4% | transfermarkt | 299 | 5 | — |
+| 1998/99 | 303 | 289 | 281 | 97,2% | transfermarkt | 295 | 8 | — |
+| 1999/00 | 303 | 303 | 301 | 99,3% | transfermarkt | 301 | 2 | — |
+| 2000/01 | 304 | 304 | 301 | 99,0% | transfermarkt | 301 | 3 | — |
+| 2001/02 | 1 | 301 | 300 | 99,7% | ESPN/football-data | 1 | 0 | — |
+
+Total: 6009 jogos ganharam a hora do ogol (5142 pela PE-55 e 867 pela PE-63); 228 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -591,7 +593,7 @@ Total: 5142 jogos ganharam a hora do ogol; 1095 ficaram sem hora.
 - 1 datas corrigidas: o transfermarkt e a RSSSF concordam contra a base (lista em data/coleta/ger-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: FC 08 Homburg x Hamburger SV: base 1987-04-15, ogol 1987-04-14); fica a da base
 - ordem diferente entre RSSSF e Wikipédia em 4 posições (ex.: RSSSF Werder Bremen, Wikipédia Borussia Dortmund); fica a da Wikipédia
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 296 jogos; o ogol bate com a outra fonte (transfermarkt) em 260 de 282 jogos conferidos (92,2%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 296 jogos; o ogol bate com a outra fonte (transfermarkt) em 260 de 282 jogos conferidos (92,2%): abaixo dos 95%; pela PE-63 entra a hora do ogol só nos jogos em que o transfermarkt dá a mesma: 260; ficam sem hora 36 (22 com outra hora no transfermarkt, 14 sem a hora do transfermarkt)
 
 ### 1987/88
 
@@ -605,7 +607,7 @@ Total: 5142 jogos ganharam a hora do ogol; 1095 ficaram sem hora.
 ### 1989/90
 
 - ordem diferente entre RSSSF e Wikipédia em 2 posições (ex.: RSSSF FC St. Pauli, Wikipédia 1. FC Kaiserslautern); fica a da Wikipédia
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 297 jogos; o ogol bate com a outra fonte (transfermarkt) em 262 de 281 jogos conferidos (93,2%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 297 jogos; o ogol bate com a outra fonte (transfermarkt) em 262 de 281 jogos conferidos (93,2%): abaixo dos 95%; pela PE-63 entra a hora do ogol só nos jogos em que o transfermarkt dá a mesma: 262; ficam sem hora 35 (19 com outra hora no transfermarkt, 16 sem a hora do transfermarkt)
 
 ### 1990/91
 
@@ -619,7 +621,7 @@ Total: 5142 jogos ganharam a hora do ogol; 1095 ficaram sem hora.
 - a base para em 25/04/1992 (faltam as 4 últimas rodadas da temporada de 20 clubes, depois da reunificação): os 40 jogos entram pelo ogol, e as tabelas da RSSSF e da Wikipédia fecham com o conjunto
 - a base não fecha nesta temporada (340 jogos): montada pelo calendário do ogol (380 jogos), com 340 jogos da base
 - 40 jogos só no ogol, que entram com o placar do ogol: Werder Bremen 1-1 Hamburger SV (1992-04-28); 1. FC Kaiserslautern 2-2 Werder Bremen (1992-05-01); 1. FC Nurnberg 1-0 Bayer Leverkusen (1992-05-01); Bayern Munchen 5-2 SG Wattenscheid 09 (1992-05-01); 1. FC Koln 3-1 Hansa Rostock (1992-05-02); Borussia Dortmund 2-2 Bor. Monchengladbach (1992-05-02) ...
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 375 jogos; o ogol bate com a outra fonte (transfermarkt) em 345 de 364 jogos conferidos (94,8%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 375 jogos; o ogol bate com a outra fonte (transfermarkt) em 345 de 364 jogos conferidos (94,8%): abaixo dos 95%; pela PE-63 entra a hora do ogol só nos jogos em que o transfermarkt dá a mesma: 345; ficam sem hora 30 (19 com outra hora no transfermarkt, 11 sem a hora do transfermarkt)
 
 ### 1992/93
 

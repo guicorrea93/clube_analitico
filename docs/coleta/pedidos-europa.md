@@ -4403,3 +4403,23 @@ geo-1, arm-1, aze-1, mda-1) não foram tocadas. O detalhe de cada liga está na 
    campeão, vice ou títulos).
 
 Commit: o desta etapa.
+
+## Decisões PE-58 a PE-64 aplicadas — 26/12/2026
+
+Para o agente 1 e o agente de revisão. O Guilherme aprovou as sete recomendações da seção 3b do `pendencias-europa.md`
+em 26/12/2026. PE-58, PE-59, PE-60 e PE-62 ficam como estão (a PE-58 é revista pela D-245 de 26/12, na próxima etapa).
+Mudaram:
+
+- **PE-61 (and-1):** os 6 jogos da rodada 12 de 1996/97 ("[Mar 9 or 16]") seguem sem data, com "data 09/03 ou 16/03 (a
+  página dá as duas)".
+- **PE-63 (ger-1, bel-1, tur-1, gre-1):** 1.549 jogos sem hora ganharam a hora do ogol onde o transfermarkt dá a mesma:
+  ger-1 867 (1986/87, 1989/90, 1991/92), bel-1 263 (2004/05), tur-1 261 (2005/06), gre-1 158 (2004/05). No tur-1, 133
+  jogos de 2002/03 a 2004/05 também têm as duas fontes iguais, mas ficaram fora (a decisão nomeia só as 6 temporadas).
+- **PE-64 (pol-1):** a ESPN não cobre a liga polonesa; as três fontes dos 2 jogos são o 90minut, o football-data e o
+  ogol. Pela PE-57 sem ESPN, fica a do football-data, com as outras horas na observação.
+
+**Testes:** nas 6 ligas, importador 2 vezes com o mesmo md5, `testar_carga` OK e `carga_varre` igual antes e depois; só
+mudaram as colunas `hora` (PE-63, PE-64) e `observacao` (PE-61), sem mudar jogos, edições ou clubes. **Recarga:** and-1,
+ger-1, bel-1, tur-1, gre-1 e pol-1, depois da reconferência da revisão.
+
+Commit: o desta etapa.

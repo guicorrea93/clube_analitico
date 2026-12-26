@@ -20,7 +20,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - ogol (zerozero): base dos jogos de 1993/94 em diante, com data e rodada; o clube pelo código do ogol; calendários em `data/cache/ogol-gre-1/` para os escudos;
 - engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do football-data;
 - ESPN (liga `gre.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
-- transfermarkt (calendário de 2004/05, 2005/06 e 2013/14): só para conferir a hora do ogol (PE-55); em `data/coleta/gre-1/transfermarkt/`.
+- transfermarkt (calendário de 2004/05, 2005/06 e 2013/14): só para conferir a hora do ogol (PE-55), e para confirmá-la jogo a jogo em 2004/05 (PE-63); em `data/coleta/gre-1/transfermarkt/`.
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Pontos: 3 por vitória, 2 por empate e 1 por derrota até 1972/73; 2-1-0 de 1973/74 a 1991/92; 3-1-0 desde 1992/93 (`pontos_vitoria` traz o da vitória; o sistema 3-2-1 vai na observação da edição). Jogos-desempate (título, 3º lugar) entram na fase "Desempate", fora da tabela. Play-off europeu de 2007/08 a 2016/17: fora da classificação. Desde 2019/20, a classificação final é a ordem dos grupos do play-off, com os números de todos os jogos e o ajuste (metade dos pontos no play-off europeu, punições) em `ajuste_pontos`. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (os cipriotas voltaram à liga deles).
 
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2999 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2669 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 3060 | 70% | 0% | 40% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2378 | 100% | 50% | 99% | 40% | 0% | 0% | 0% | 35% | 1.9 |
+| 2000s | 2378 | 100% | 56% | 99% | 40% | 0% | 0% | 0% | 35% | 1.9 |
 | 2010s | 2617 | 100% | 98% | 95% | 95% | 19% | 0% | 27% | 54% | 3.1 |
 | 2020s | 1432 | 100% | 100% | 80% | 100% | 75% | 0% | 100% | 99% | 5.2 |
 
@@ -360,7 +360,7 @@ Registradas em `coleta/gre-1/importar.py`; cada uma também aparece no relatóri
 - Jogos de acesso e rebaixamento contra clubes da 2ª divisão ficam de fora (1959/60, 1967/68, 1968/69, 2000/01 a 2003/04, 2013/14, 2018/19 a 2021/22).
 - Play-off europeu de 2015/16: a tabela da Wikipédia dá 1 gol a menos a AEK (pró) e Panionios (contra) que os jogos do ogol; sem terceira fonte (a ESPN e o football-data não têm os play-offs), fica o ogol.
 - 1997/98 e 1999/00: fora dos intervalos da RSSSF, 125 jogos (49 e 76) ficam com o dia do ogol, que põe a rodada num dia só, embora o football-data e o engsoccerdata deem outro dia. É pendência, fora da D-228.
-- A hora é a local de Atenas (PE-T1). Vem da ESPN (UTC) e do football-data (horário de Londres), convertidas. Quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57, 8 jogos). A hora do ogol (horário de Brasília, convertida) só entra nos jogos sem as outras duas, e só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais, com 20 jogos conferidos no mínimo (PE-55, decisão do Guilherme de 25/12/2026). Nas temporadas sem ESPN e sem football-data, a conferência é feita com o calendário do transfermarkt (2004/05, 2005/06 e 2013/14). Foram 312 jogos com a hora do ogol e 298 seguem sem hora, porque o ogol não passa na conferência ou o transfermarkt dá outra hora (tabela no relatório).
+- A hora é a local de Atenas (PE-T1). Vem da ESPN (UTC) e do football-data (horário de Londres), convertidas. Quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57, 8 jogos). A hora do ogol (horário de Brasília, convertida) só entra nos jogos sem as outras duas, e só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais, com 20 jogos conferidos no mínimo (PE-55, decisão do Guilherme de 25/12/2026). Nas temporadas sem ESPN e sem football-data, a conferência é feita com o calendário do transfermarkt (2004/05, 2005/06 e 2013/14). Foram 312 jogos com a hora do ogol pela PE-55. Em 2004/05 (74,5%, abaixo dos 95%), a hora do ogol entra jogo a jogo, só nos 158 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Seguem sem hora 140 jogos, porque o ogol não passa na conferência ou o transfermarkt dá outra hora (tabela no relatório).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

@@ -20,7 +20,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - Wikipédia (en): tabelas e matriz de resultados de cada temporada (conferência jogo a jogo);
 - engsoccerdata e football-data: conferência de placar de 1994/95 em diante; hora, árbitro e estatísticas do football-data;
 - ESPN (liga `tur.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
-- transfermarkt (calendário de 2001/02 a 2005/06): só para conferir a hora do ogol (PE-55); em `data/coleta/tur-1/transfermarkt/`.
+- transfermarkt (calendário de 2001/02 a 2005/06): só para conferir a hora do ogol (PE-55), e para confirmá-la jogo a jogo em 2005/06 (PE-63); em `data/coleta/tur-1/transfermarkt/`.
 
 **Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). 2 pontos por vitória até 1986/87, 3 a partir de 1987/88. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2400 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 3142 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2796 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 3060 | 100% | 38% | 100% | 39% | 0% | 0% | 0% | 32% | 1.6 |
+| 2000s | 3060 | 100% | 47% | 100% | 39% | 0% | 0% | 0% | 32% | 1.6 |
 | 2010s | 3084 | 100% | 99% | 99% | 96% | 16% | 0% | 30% | 61% | 2.8 |
 | 2020s | 2170 | 100% | 100% | 100% | 100% | 73% | 0% | 99% | 98% | 4.6 |
 
@@ -291,7 +291,7 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 - 1962/63: os jogos do grupo de classificação (7º a 9º de cada grupo) não estão no ogol nem na Wikipédia (en e tr); entra a tabela.
 - Autores dos gols e cartões: só com a ESPN (2006/07+), que quase não tem lances de 2011/12 a 2014/15 nem dos play-offs de 2011/12; antes e nesses anos, jogo a jogo (ficha do ogol).
 - Placares do ogol que só a matriz da Wikipédia contesta nas temporadas antigas (sem football-data nem engsoccerdata antes de 1994/95): ficam os do ogol, que fecham com as tabelas.
-- Hora local de Istambul (PE-T1): de 2006/07 em diante, a da ESPN e a do football-data; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). Antes de 2006/07 não há hora: de 2001/02 a 2005/06 o ogol bate com o calendário do transfermarkt em no máximo 88,5% dos jogos (quase sempre dá 1 hora a mais), abaixo dos 95% da PE-55. Só 6 jogos ganharam a hora do ogol, em 2006/07, 2010/11 e 2014/15.
+- Hora local de Istambul (PE-T1): de 2006/07 em diante, a da ESPN e a do football-data; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). De 2001/02 a 2005/06 o ogol bate com o calendário do transfermarkt em no máximo 88,5% dos jogos (quase sempre dá 1 hora a mais), abaixo dos 95% da PE-55. Em 2005/06 a hora do ogol entra jogo a jogo, só nos 261 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026), e 45 ficam sem hora (34 com outra hora no transfermarkt e 11 sem a hora dele). De 2001/02 a 2004/05 e antes não há hora. Pela PE-55, só 6 jogos ganharam a hora do ogol, em 2006/07, 2010/11 e 2014/15.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

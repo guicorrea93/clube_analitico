@@ -12,9 +12,9 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 - RSSSF: tabelas finais de 1895/96 a 2007/08 (belghist.html; de 1898/99 a 1903/04, grupos e torneio final), lista de campeões e de artilheiros (desde 1945/46);
 - engsoccerdata e football-data: conferência de placar de 1995/96 em diante; hora e estatísticas do football-data;
 - ESPN (liga `bel.1`): hora, estádio, público, gols e cartões com minuto, nas temporadas que ela cobre.
-- transfermarkt (calendário de 1988/89 a 2005/06, 2010/11 e 2015/16): só para conferir a hora do ogol (PE-55); em `data/coleta/bel-1/transfermarkt/`.
+- transfermarkt (calendário de 1988/89 a 2005/06, 2010/11 e 2015/16): só para conferir a hora do ogol (PE-55), e para confirmá-la jogo a jogo em 2004/05 (PE-63); em `data/coleta/bel-1/transfermarkt/`.
 
-**Hora:** a hora local de Bruxelas (PE-T1): a da ESPN (em UTC) e a do football-data (no horário de Londres), convertidas; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). A hora do ogol (no horário de Brasília, convertida) só entra onde faltam as duas, nas temporadas em que ela bate com outra fonte em 95% ou mais dos jogos conferidos (PE-55, seção abaixo): onde dá para conferir, ela erra 1 hora em parte das temporadas. Para conferir as temporadas sem a ESPN e o football-data, o calendário do transfermarkt (1988/89 a 2005/06, 2010/11 e 2015/16).
+**Hora:** a hora local de Bruxelas (PE-T1): a da ESPN (em UTC) e a do football-data (no horário de Londres), convertidas; quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57). A hora do ogol (no horário de Brasília, convertida) só entra onde faltam as duas, nas temporadas em que ela bate com outra fonte em 95% ou mais dos jogos conferidos (PE-55, seção abaixo): onde dá para conferir, ela erra 1 hora em parte das temporadas. Em 2004/05, abaixo dos 95%, ela entra jogo a jogo, só onde o transfermarkt dá exatamente a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Para conferir as temporadas sem a ESPN e o football-data, o calendário do transfermarkt (1988/89 a 2005/06, 2010/11 e 2015/16).
 
 **Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (Wikipédia; sem ela, RSSSF). Nos play-offs (2009/10+), a classificação final é a do play-off do título, depois os outros clubes pela fase regular e o play-off de rebaixamento; os pontos são os oficiais (a metade da fase regular, arredondada para cima, mais os do play-off) e a diferença para a soma de todos os jogos fica em `ajuste_pontos`. 2 pontos por vitória até 1994/95, 3 a partir de 1995/96. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
 
@@ -150,36 +150,38 @@ Gerado por `python coleta/bel-1/importar.py`. Pacote em `data/coleta/bel-1/pacot
 
 Decisão do Guilherme (25/12/2026): a hora do ogol (no horário de Brasília, convertida para a hora local) entra nos jogos sem a hora da ESPN e do football-data só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais dos jogos conferidos, com 20 jogos conferidos no mínimo. A outra fonte é a hora da ESPN ou do football-data dos outros jogos da temporada e, sem elas, a do calendário do transfermarkt (no horário da Europa Central, convertida). A hora desconhecida (00:00, ou a que cai noutro dia ou fora das 08:00-22:59) não conta e não entra. Num jogo em que o transfermarkt dá outra hora, o jogo fica sem hora.
 
-| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) |
-|---|---|---|---|---|---|---|---|
-| 1988/89 | 306 | 305 | 303 | 99,3% | transfermarkt | 304 | 2 |
-| 1989/90 | 306 | 306 | 306 | 100,0% | transfermarkt | 306 | 0 |
-| 1994/95 | 306 | 306 | 0 | 0,0% | transfermarkt | 0 | — |
-| 1997/98 | 306 | 296 | 290 | 98,0% | transfermarkt | 300 | 6 |
-| 1998/99 | 306 | 302 | 299 | 99,0% | transfermarkt | 303 | 3 |
-| 2004/05 | 304 | 279 | 263 | 94,3% | transfermarkt | 0 | — |
-| 2005/06 | 306 | 301 | 289 | 96,0% | transfermarkt | 294 | 12 |
-| 2006/07 | 1 | 305 | 296 | 97,0% | ESPN/football-data | 1 | 0 |
-| 2007/08 | 1 | 289 | 258 | 89,3% | ESPN/football-data | 0 | — |
-| 2008/09 | 1 | 303 | 303 | 100,0% | ESPN/football-data | 1 | 0 |
-| 2009/10 | 66 | 202 | 201 | 99,5% | ESPN/football-data | 66 | 0 |
-| 2010/11 | 33 | 237 | 231 | 97,5% | ESPN/football-data | 33 | 0 |
-| 2011/12 | 61 | 239 | 234 | 97,9% | ESPN/football-data | 61 | 0 |
-| 2012/13 | 57 | 208 | 179 | 86,1% | ESPN/football-data | 0 | — |
-| 2013/14 | 75 | 224 | 217 | 96,9% | ESPN/football-data | 75 | 0 |
-| 2014/15 | 69 | 233 | 231 | 99,1% | ESPN/football-data | 69 | 0 |
-| 2015/16 | 59 | 239 | 188 | 78,7% | ESPN/football-data | 0 | — |
-| 2016/17 | 88 | 237 | 233 | 98,3% | ESPN/football-data | 88 | 0 |
-| 2017/18 | 91 | 240 | 239 | 99,6% | ESPN/football-data | 91 | 0 |
-| 2018/19 | 92 | 240 | 238 | 99,2% | ESPN/football-data | 92 | 0 |
-| 2020/21 | 24 | 306 | 306 | 100,0% | ESPN/football-data | 24 | 0 |
-| 2021/22 | 24 | 306 | 304 | 99,3% | ESPN/football-data | 24 | 0 |
-| 2022/23 | 24 | 306 | 306 | 100,0% | ESPN/football-data | 24 | 0 |
-| 2023/24 | 1 | 312 | 310 | 99,4% | ESPN/football-data | 1 | 0 |
-| 2024/25 | 1 | 312 | 310 | 99,4% | ESPN/football-data | 1 | 0 |
-| 2025/26 | 1 | 312 | 308 | 98,7% | ESPN/football-data | 1 | 0 |
+PE-63 (decisão do Guilherme de 26/12/2026): nas temporadas abaixo dos 95% em que o ogol e o transfermarkt concordam na maior parte dos jogos (2004/05), o jogo sem hora ganha a do ogol, jogo a jogo, só quando o transfermarkt dá exatamente a mesma hora local (duas fontes que concordam, PE-T2); nunca a hora desconhecida do ogol nem hora local antes das 08:00. Coluna "Ganharam pela PE-63".
 
-Total: 2159 jogos ganharam a hora do ogol; 750 ficaram sem hora.
+| Temporada | Jogos sem hora com a do ogol | Conferidos | Iguais | Acordo | Conferido com | Ganharam a hora | Sem hora (o transfermarkt dá outra) | Ganharam pela PE-63 |
+|---|---|---|---|---|---|---|---|---|
+| 1988/89 | 306 | 305 | 303 | 99,3% | transfermarkt | 304 | 2 | — |
+| 1989/90 | 306 | 306 | 306 | 100,0% | transfermarkt | 306 | 0 | — |
+| 1994/95 | 306 | 306 | 0 | 0,0% | transfermarkt | 0 | — | — |
+| 1997/98 | 306 | 296 | 290 | 98,0% | transfermarkt | 300 | 6 | — |
+| 1998/99 | 306 | 302 | 299 | 99,0% | transfermarkt | 303 | 3 | — |
+| 2004/05 | 304 | 279 | 263 | 94,3% | transfermarkt | 0 | — | 263 |
+| 2005/06 | 306 | 301 | 289 | 96,0% | transfermarkt | 294 | 12 | — |
+| 2006/07 | 1 | 305 | 296 | 97,0% | ESPN/football-data | 1 | 0 | — |
+| 2007/08 | 1 | 289 | 258 | 89,3% | ESPN/football-data | 0 | — | — |
+| 2008/09 | 1 | 303 | 303 | 100,0% | ESPN/football-data | 1 | 0 | — |
+| 2009/10 | 66 | 202 | 201 | 99,5% | ESPN/football-data | 66 | 0 | — |
+| 2010/11 | 33 | 237 | 231 | 97,5% | ESPN/football-data | 33 | 0 | — |
+| 2011/12 | 61 | 239 | 234 | 97,9% | ESPN/football-data | 61 | 0 | — |
+| 2012/13 | 57 | 208 | 179 | 86,1% | ESPN/football-data | 0 | — | — |
+| 2013/14 | 75 | 224 | 217 | 96,9% | ESPN/football-data | 75 | 0 | — |
+| 2014/15 | 69 | 233 | 231 | 99,1% | ESPN/football-data | 69 | 0 | — |
+| 2015/16 | 59 | 239 | 188 | 78,7% | ESPN/football-data | 0 | — | — |
+| 2016/17 | 88 | 237 | 233 | 98,3% | ESPN/football-data | 88 | 0 | — |
+| 2017/18 | 91 | 240 | 239 | 99,6% | ESPN/football-data | 91 | 0 | — |
+| 2018/19 | 92 | 240 | 238 | 99,2% | ESPN/football-data | 92 | 0 | — |
+| 2020/21 | 24 | 306 | 306 | 100,0% | ESPN/football-data | 24 | 0 | — |
+| 2021/22 | 24 | 306 | 304 | 99,3% | ESPN/football-data | 24 | 0 | — |
+| 2022/23 | 24 | 306 | 306 | 100,0% | ESPN/football-data | 24 | 0 | — |
+| 2023/24 | 1 | 312 | 310 | 99,4% | ESPN/football-data | 1 | 0 | — |
+| 2024/25 | 1 | 312 | 310 | 99,4% | ESPN/football-data | 1 | 0 | — |
+| 2025/26 | 1 | 312 | 308 | 98,7% | ESPN/football-data | 1 | 0 | — |
+
+Total: 2422 jogos ganharam a hora do ogol (2159 pela PE-55 e 263 pela PE-63); 487 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -957,7 +959,7 @@ Total: 2159 jogos ganharam a hora do ogol; 750 ficaram sem hora.
 
 - Gent x Germinal Beerschot (2004-08-07): DA no ogol; fica 5-0 pela matriz da Wikipédia
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Genk', 'Standard Liège'])
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 304 jogos; o ogol bate com a outra fonte (transfermarkt) em 263 de 279 jogos conferidos (94,3%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 304 jogos; o ogol bate com a outra fonte (transfermarkt) em 263 de 279 jogos conferidos (94,3%): abaixo dos 95%; pela PE-63 entra a hora do ogol só nos jogos em que o transfermarkt dá a mesma: 263; ficam sem hora 41 (16 com outra hora no transfermarkt, 25 sem a hora do transfermarkt)
 
 ### 2005/06
 

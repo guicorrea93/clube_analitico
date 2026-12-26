@@ -339,7 +339,9 @@ parada; as partes prontas e testadas das ligas liberadas foram reaplicadas, e o 
 - **Não deu:** FR-017, o que falta (o letempsarchives.ch segue em 429; as edições estão anotadas em `fra-1/baixar.py`,
    seção 5); kazhe.lv no lva-1 (a cobertura não fecha); PT-010 de 1939/40.
 
-**Decisões novas** (para o Guilherme; nenhuma muda campeão, vice ou títulos):
+**Decisões novas** (nenhuma muda campeão, vice ou títulos). **O Guilherme aprovou as sete recomendações em
+26/12/2026:** PE-58, PE-59, PE-60 e PE-62 ficam como estão; PE-61, PE-63 e PE-64 foram aplicadas (ver o recado de
+26/12 no fim do `pedidos-europa.md`).
 
 - **PE-58, D-228 quando o ogol põe a rodada num dia só:** a página da RSSSF dá o intervalo ("Round 3 [Oct 2-4]") e o
    ogol põe todos os jogos da rodada no mesmo dia (o da rodada, não o do jogo). Os agentes não contaram o ogol como dia

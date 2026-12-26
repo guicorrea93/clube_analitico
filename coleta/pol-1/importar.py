@@ -11,7 +11,7 @@ Três eras, três bases de jogos:
 Tabelas publicadas: Wikipédia (ordem oficial, punições, bônus) e RSSSF (polhist.html, até 2000/01). Campeões: RSSSF
 (polchamp.html); artilheiros: RSSSF (poltops.html, com a grafia de polhist.html quando ela traz o nome). Data (até
 2005/06), hora local, público e autores dos gols (desde 1988/89, menos 1990/91 a 1993/94): 90minut.pl (`aplicar_90minut`,
-`autores_90`). Hora: PE-55 e PE-57 (ver HORA_OGOL_MINIMO e a escolha da hora no laço das partidas).
+`autores_90`). Hora: PE-55, PE-57 e PE-64 (ver HORA_OGOL_MINIMO e a escolha da hora no laço das partidas).
 
 Pontos: 2-1-0 até 1994/95, 3-1-0 depois. De 1986/87 a 1989/90, +1 ponto pela vitória por 3 gols ou mais e -1 pela derrota
 por 3 ou mais (em `ajuste_pontos`). De 2013/14 a 2019/20, os pontos da fase regular divididos por dois antes dos grupos
@@ -1314,7 +1314,8 @@ def main() -> None:
         # do football-data no do Reino Unido, convertidas (sem o 00:00 do ogol, hora desconhecida, e sem a hora que,
         # convertida, cai em outro dia). PE-55: a do ogol só vale nas temporadas em que bate com a do 90minut em 95% ou
         # mais. PE-57: duas fontes que concordam valem contra uma; sem isso, fica a do 90minut (a hora local da liga),
-        # depois a do football-data, depois a do ogol
+        # depois a do football-data, depois a do ogol. PE-64: quando as três dão três horas diferentes, fica a do
+        # football-data (a PE-57 ao pé da letra: a ESPN, que não tem a liga, depois o football-data)
         fd_hora = defaultdict(list)
         for x in fd.get(t, []):
             if x["hora"]:
@@ -1342,6 +1343,17 @@ def main() -> None:
                                     f"concordam; o 90minut dá {j['hora']} (PE-57)")
                     j["hora"] = h_fd
                     N_HORA["football-data e ogol"] += 1
+                elif h_fd and h_og and len({j["hora"], h_fd, h_og}) == 3:
+                    # PE-64 (Guilherme, 26/12/2026): as três fontes dão três horas (2 jogos). A PE-57 ao pé da letra: sem
+                    # duas que concordem, a ESPN (que não tem a liga polonesa), depois o football-data
+                    j["obs"] = ((j["obs"] + "; ") if j["obs"] else "") + (
+                        f"hora do football-data ({h_fd}); o 90minut dá {j['hora']} e o ogol {h_og}, três horas diferentes "
+                        f"(PE-57: sem duas fontes que concordem e sem a ESPN, que não tem a liga, fica a do football-data) "
+                        f"(PE-64)")
+                    ocorr[t].append(f"{j['m']} x {j['v']} ({j['data']}): hora {h_fd} pelo football-data; o 90minut dá "
+                                    f"{j['hora']} e o ogol {h_og}, três horas diferentes (PE-57 e PE-64)")
+                    j["hora"] = h_fd
+                    N_HORA["football-data, três horas"] += 1
                 else:
                     N_HORA["90minut"] += 1
             elif h_fd:
@@ -1509,10 +1521,12 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         f"pelo dia, e a soma de cada lado fecha com o placar; os {N_GOLS['jogos sem autor']} jogos que não fecham ficam sem "
         f"autores, com o motivo nas ocorrências da temporada. Sem autores antes de 1988/89 e de 1990/91 a 1993/94: o 90minut não tem as fichas e "
         f"nenhuma outra fonte em lote cobre a Polônia (sem ESPN).", "",
-        f"**Hora:** a hora local de Varsóvia (PE-T1), em {sum(N_HORA[k] for k in ('90minut', 'football-data e ogol', 'football-data', 'ogol'))} "
+        f"**Hora:** a hora local de Varsóvia (PE-T1), em {sum(N_HORA[k] for k in ('90minut', 'football-data e ogol', 'football-data, três horas', 'football-data', 'ogol'))} "
         f"jogos: {N_HORA['90minut']} pelo 90minut, que dá a hora local; {N_HORA['football-data e ogol']} pelo football-data "
         f"e pelo ogol, que concordam entre si contra o 90minut (PE-57: duas fontes valem contra uma; o 90minut costuma dar "
-        f"a hora em que o jogo começou de fato, com o atraso); {N_HORA['football-data']} pelo football-data (horário do Reino "
+        f"a hora em que o jogo começou de fato, com o atraso); {N_HORA['football-data, três horas']} pelo football-data "
+        f"onde o 90minut, o football-data e o ogol dão três horas diferentes (PE-64: a PE-57 ao pé da letra, sem duas que "
+        f"concordem e sem a ESPN, que não tem a liga; lista nas ocorrências da temporada); {N_HORA['football-data']} pelo football-data (horário do Reino "
         f"Unido, convertido) e {N_HORA['ogol']} pelo ogol (horário de Brasília, convertido) onde falta a do 90minut. A do "
         f"ogol só vale nas temporadas em que bate com a do 90minut em 95% ou mais dos jogos (PE-55): "
         f"{', '.join(t for t, (a, b) in TAXA_OGOL.items() if b >= HORA_OGOL_CONFERIDOS and a >= HORA_OGOL_MINIMO * b)}. "

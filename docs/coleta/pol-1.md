@@ -8,7 +8,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 **Autores dos gols:** 22802 gols com autor, pelo 90minut.pl, nas 34 temporadas em que o site tem as fichas dos jogos (1988/89, 1989/90 e de 1994/95 a 2025/26): 8174 dos 8183 jogos com gols dessas temporadas (fora os 19 decididos fora de campo, sem gols de campo no placar). Os autores ficam na linha de baixo de cada jogo, na página da liga (os do mandante, um traço e os do visitante; "(k)" pênalti, "(s)" gol contra). Só entram quando o jogo casa com o do pacote pelo par, pelo placar e (no mando ao contrário) pelo dia, e a soma de cada lado fecha com o placar; os 9 jogos que não fecham ficam sem autores, com o motivo nas ocorrências da temporada. Sem autores antes de 1988/89 e de 1990/91 a 1993/94: o 90minut não tem as fichas e nenhuma outra fonte em lote cobre a Polônia (sem ESPN).
 
-**Hora:** a hora local de Varsóvia (PE-T1), em 18870 jogos: 18859 pelo 90minut, que dá a hora local; 9 pelo football-data e pelo ogol, que concordam entre si contra o 90minut (PE-57: duas fontes valem contra uma; o 90minut costuma dar a hora em que o jogo começou de fato, com o atraso); 0 pelo football-data (horário do Reino Unido, convertido) e 2 pelo ogol (horário de Brasília, convertido) onde falta a do 90minut. A do ogol só vale nas temporadas em que bate com a do 90minut em 95% ou mais dos jogos (PE-55): 2005/06, 2006/07, 2007/08, 2008/09, 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26. Sem hora: o 00:00 do ogol (hora desconhecida, de 1962/63 a 1998/99), a hora do ogol que, convertida, cai em outro dia (0 jogos) e a do ogol nas temporadas em que ela não bate com o 90minut (2 jogos, nas ocorrências da temporada; de 1999/00 a 2003/04 ela dá 1 hora a mais que a do 90minut e a do transfermarkt em quase todos os jogos).
+**Hora:** a hora local de Varsóvia (PE-T1), em 18870 jogos: 18857 pelo 90minut, que dá a hora local; 9 pelo football-data e pelo ogol, que concordam entre si contra o 90minut (PE-57: duas fontes valem contra uma; o 90minut costuma dar a hora em que o jogo começou de fato, com o atraso); 2 pelo football-data onde o 90minut, o football-data e o ogol dão três horas diferentes (PE-64: a PE-57 ao pé da letra, sem duas que concordem e sem a ESPN, que não tem a liga; lista nas ocorrências da temporada); 0 pelo football-data (horário do Reino Unido, convertido) e 2 pelo ogol (horário de Brasília, convertido) onde falta a do 90minut. A do ogol só vale nas temporadas em que bate com a do 90minut em 95% ou mais dos jogos (PE-55): 2005/06, 2006/07, 2007/08, 2008/09, 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15, 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26. Sem hora: o 00:00 do ogol (hora desconhecida, de 1962/63 a 1998/99), a hora do ogol que, convertida, cai em outro dia (0 jogos) e a do ogol nas temporadas em que ela não bate com o 90minut (2 jogos, nas ocorrências da temporada; de 1999/00 a 2003/04 ela dá 1 hora a mais que a do 90minut e a do transfermarkt em quase todos os jogos).
 
 **Fontes:**
 - RSSSF (polhist.html): matriz dos torneios (base dos jogos de 1921-1926, 1946 e 1947), tabela e matriz de cada temporada até 2000/01 (conferência), final de 1922 e play-offs de 1962; lista de campeões e de artilheiros;
@@ -827,6 +827,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 
 - rebaixados pela temporada seguinte ['GKS Bełchatów', 'Polonia Varsóvia']; marcados na tabela da Wikipédia ['GKS Bełchatów']
 - 90minut: 240 de 240 jogos casados (data, hora e público); 0 datas do 90minut
+- GKS Bełchatów x Jagiellonia Białystok (2013-05-30): hora 18:45 pelo football-data; o 90minut dá 18:50 e o ogol 18:00, três horas diferentes (PE-57 e PE-64)
 - Legia Varsóvia x Śląsk Wrocław (2013-06-02): hora 16:00 pelo football-data e pelo ogol, que concordam; o 90minut dá 16:15 (PE-57)
 - 90minut: autores dos gols em 223 de 223 jogos com gols (598 de 598 gols)
 
@@ -913,6 +914,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 ### 2023/24
 
 - 90minut: 306 de 306 jogos casados (data, hora e público); 0 datas do 90minut
+- Korona Kielce x Warta Poznań (2023-10-06): hora 18:00 pelo football-data; o 90minut dá 18:50 e o ogol 18:45, três horas diferentes (PE-57 e PE-64)
 - 90minut: autores dos gols em 281 de 281 jogos com gols (823 de 823 gols)
 
 ### 2024/25

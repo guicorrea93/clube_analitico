@@ -745,6 +745,42 @@ def texto_intervalo(iv: tuple[str, str]) -> str:
     return f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
 
 
+# duas datas possíveis entre colchetes (PE-61, Guilherme, 26/12/2026): "Mar 9 or 16", "Mar 30 or Apr 6"
+OPCOES_RS = re.compile(r"^\s*([A-Za-z]{3})\.?\s*(\d{1,2})\s+or\s+(?:([A-Za-z]{3})\.?\s*)?(\d{1,2})\s*$", flags=re.I)
+
+
+def _opcoes_rs(txt: str | None, t: str) -> tuple[str, str] | None:
+    """PE-61 (Guilherme, 26/12/2026): as duas datas possíveis que a RSSSF dá no lugar da data da rodada ("Round 12
+    [Mar 9 or 16]", 1996/97: uma das duas, não um intervalo). O ano como em `_data_rs`. O jogo fica sem data, com as
+    duas na observação, como a D-228, quando não há outra fonte com o dia exato."""
+    m = OPCOES_RS.match(txt or "")
+    if not m or m.group(1).title() not in MESES or (m.group(3) and m.group(3).title() not in MESES):
+        return None
+    m1 = MESES[m.group(1).title()]
+    m2 = MESES[m.group(3).title()] if m.group(3) else m1
+    try:
+        d1 = date(ano_inicio(t) + (0 if m1 >= 8 else 1), m1, int(m.group(2)))
+        d2 = date(ano_inicio(t) + (0 if m2 >= 8 else 1), m2, int(m.group(4)))
+    except ValueError:
+        return None
+    return (d1.isoformat(), d2.isoformat()) if d1 < d2 else None
+
+
+def dias_opcoes(op: tuple[str, str]) -> str:
+    """"09/03 ou 16/03"."""
+    return " ou ".join(f"{date.fromisoformat(d).day:02d}/{date.fromisoformat(d).month:02d}" for d in op)
+
+
+def texto_opcoes(op: tuple[str, str]) -> str:
+    """"data 09/03 ou 16/03 (a página dá as duas)" (PE-61)."""
+    return f"data {dias_opcoes(op)} (a página dá as duas)"
+
+
+# PE-61: as contas da regra e as rodadas com duas datas, para o relatório
+N_PE61: Counter = Counter()
+RODADAS_OU: dict[tuple[str, int], str] = {}
+
+
 # D-228: as contas da regra, para o relatório
 N_D228: Counter = Counter()
 
@@ -766,6 +802,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
         return []
     res, secao, na_liga, rodada, data = [], "", True, None, None
     intervalo = None   # (D-228: o intervalo de datas da rodada, "Round 5 [Dec 17-20]")
+    opcoes = None   # (PE-61: as duas datas possíveis da rodada, "Round 12 [Mar 9 or 16]")
     tabela_vista = False   # (o índice do topo vem antes da tabela; a copa, depois: só ela encerra a liga)
     linhas = pg[0].split("\n")
     i = 0
@@ -797,11 +834,14 @@ def rodadas_rsssf(t: str) -> list[dict]:
             notas_r = re.findall(r"\[([^\]]*)\]", m.group(3))
             data = None if any("?" in n for n in notas_r) else next((_data_rs(n, t) for n in notas_r if _data_rs(n, t)), None)
             intervalo = None if data else next((_intervalo_rs(n, t) for n in notas_r if _intervalo_rs(n, t)), None)
+            opcoes = None if data or intervalo else next((_opcoes_rs(n, t) for n in notas_r if _opcoes_rs(n, t)), None)
+            if opcoes:
+                RODADAS_OU[(t, rodada)] = next(n for n in notas_r if _opcoes_rs(n, t))
             na_liga = True
             continue
         m = re.match(r"^\[([A-Za-z]{3}\s+\d{1,2})\]", st)
         if m and not l[0].isspace():   # "[Oct 4]": a data dos jogos de baixo
-            data, intervalo = _data_rs(m.group(1), t), None
+            data, intervalo, opcoes = _data_rs(m.group(1), t), None, None
             continue
         if l[0].isspace() or not na_liga or rodada is None or re.match(r"(?i)^(nb|note|free)\b", st):
             continue
@@ -845,9 +885,11 @@ def rodadas_rsssf(t: str) -> list[dict]:
             notas = re.findall(r"\[([^\]]*)\]?", cauda)
         d_jogo = next((_data_rs(n, t) for n in notas if _data_rs(n, t)), None)
         sem_dia = any(re.search(r"(?i)\?|unknown|later", n) for n in notas)
+        op_jogo = next((_opcoes_rs(n, t) for n in notas if _opcoes_rs(n, t)), None)   # (PE-61, na linha do jogo)
         texto_n = [n.strip() for n in notas if not _data_rs(n, t) and NOTA_RS.search(n)]
         res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if sem_dia else data),
-                    "intervalo": None if d_jogo or sem_dia else intervalo, "a": a_.strip(),
+                    "intervalo": None if d_jogo or sem_dia else intervalo,
+                    "opcoes": None if d_jogo or sem_dia else (op_jogo or (None if intervalo else opcoes)), "a": a_.strip(),
                     "b": b_.strip(), "gm": gm_, "gv": gv_, "nota": "; ".join(texto_n) or None, "awd": awd, "dois": dois,
                     "anulado": any(re.search(r"(?i)annul", n) for n in notas), "gols_txt": None})
     # (os jogos anulados, "[annulled]", ficam fora: os clubes deles estão em FORA_ANULADOS)
@@ -958,6 +1000,17 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
                     N_D228["fora do intervalo"] += 1
                     j["obs"] = "; ".join(x for x in (j["obs"], f"a RSSSF dá só o intervalo (entre {dias_intervalo(r['intervalo'])}); "
                                                      f"a data do ogol, que fica, cai fora dele") if x)
+        if r.get("opcoes"):   # PE-61: a RSSSF dá duas datas possíveis da rodada
+            N_PE61["sob duas datas"] += 1
+            if not j["data"]:
+                j["obs"] = "; ".join(x for x in (j["obs"], texto_opcoes(r["opcoes"])) if x)
+                N_PE61["sem data"] += 1
+            else:
+                N_PE61["data exata de outra fonte"] += 1
+                if j["data"] not in r["opcoes"]:
+                    N_PE61["fora das duas"] += 1
+                    j["obs"] = "; ".join(x for x in (j["obs"], f"a RSSSF dá duas datas possíveis ({dias_opcoes(r['opcoes'])}); "
+                                                     f"a data do ogol, que fica, não é nenhuma delas") if x)
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award|technical", r["nota"]):
             j["especial"] = "awd"
@@ -3741,10 +3794,17 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"- **Intervalo de datas (D-228, Guilherme, 25/12/2026):** {N_D228['sob intervalo']} jogos com só o intervalo de "
         f"datas na RSSSF (a rodada 5 de 1996/97, \"Round 5 [Dec 17-20]\"): {N_D228['sem data']} sem data, com \"data entre "
         f"17 e 20/12 (a página dá só o intervalo)\" na observação, {N_D228['data exata de outra fonte']} com a data exata "
-        f"de outra fonte ({N_D228['fora do intervalo']} fora do intervalo); não há outra fonte de datas em 1996/97. A "
-        "rodada 12 de 1996/97 (\"[Mar 9 or 16]\", uma das duas datas) também fica sem data. Os outros intervalos das "
-        "páginas da RSSSF (\"[Nov 21-22]\" em ando00.html, \"[Mar 30 and Apr 6]\" em ando2011.html) são da copa e da "
-        "2ª divisão.",
+        f"de outra fonte ({N_D228['fora do intervalo']} fora do intervalo); não há outra fonte de datas em 1996/97. Os "
+        "outros intervalos das páginas da RSSSF (\"[Nov 21-22]\" em ando00.html, \"[Mar 30 and Apr 6]\" em ando2011.html) "
+        "são da copa e da 2ª divisão.",
+        f"- **Duas datas possíveis (PE-61, Guilherme, 26/12/2026):** {N_PE61['sob duas datas']} jogos com duas datas "
+        "possíveis da rodada na RSSSF (uma das duas, não um intervalo: " + "; ".join(
+            f"a rodada {r} de {t}, \"[{txt}]\"" for (t, r), txt in sorted(RODADAS_OU.items())) + f"): "
+        f"{N_PE61['sem data']} sem data, com \"" + "\", \"".join(sorted({texto_opcoes(_opcoes_rs(txt, t)) for (t, _), txt
+                                                                        in RODADAS_OU.items()})) + "\" na observação, "
+        f"{N_PE61['data exata de outra fonte']} com a data exata de outra fonte ({N_PE61['fora das duas']} em outro dia); "
+        "não há outra fonte de datas em 1996/97. O outro \"or\" das páginas da RSSSF (\"First Legs [Mar 9 or 12]\" em "
+        "ando00.html) é das quartas de final da copa.",
         "- **Hora de manhã (conferida em 25/12/2026):** os 3 jogos antes das 11:00 são UE Santa Coloma x FC Santa Coloma "
         "(25/10/2009, 10:30), Inter Club d'Escaldes x Penya Encarnada (16/05/2025, 10:30) e Rànger's x Carroi (12/10/2025, "
         "10:00); nenhum é de 2023/24. O calendário do transfermarkt (gesamtspielplan AND1, na hora da Europa Central) dá "
