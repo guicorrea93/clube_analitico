@@ -9,6 +9,9 @@ Fontes, na ordem em que entram:
   (outras_fontes).
 - Wikipédia: a lista de campeões do artigo "Premier League of Eswatini" (en; 2ª fonte do campeão), a de artilheiros do
   mesmo artigo e as tabelas dos artigos de temporada em inglês e em francês (3ª fonte da tabela).
+- Soccerway (soccerway.py): os 132 jogos da 2011/12 (a RSSSF só traz a tabela final, que continua a classificação), com a
+  nota de mando incerto nos 12 jogos dos 6 confrontos em que ele põe o mesmo mandante nos dois jogos; de 2004/05 a
+  2025/26, 2ª fonte da pesquisa de pendências de fonte de 25/12/2026, só no relatório (explicacoes.py).
 
 Uso: python coleta/swz-1/importar.py
 """
@@ -329,7 +332,7 @@ def gravar(eds: list[dict]) -> None:
                       "MTN Premier League), de 1971 a 2025/26, como a lista de campeões da RSSSF: 51 campeões. Ficam "
                       "de fora 1969/70 (sem informação), 1973 e 1978-79 (campeão desconhecido) e 1998 (não houve "
                       "campeonato: a troca de calendário). De 1971 a 1996 só o campeão ou a tabela final; jogos em "
-                      "1997 e de 1999/00 em diante (menos 2011/12)."},
+                      "1997 e de 1999/00 em diante (os da 2011/12 pelo Soccerway)."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     L = defaultdict(list)
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
@@ -353,6 +356,8 @@ def gravar(eds: list[dict]) -> None:
         og = outras_fontes.ogol(e, p["jogos"])
         d["ogol"] = og
         idx = {id(j): k for k, j in enumerate(p["jogos"])}
+        # confrontos em que o Soccerway (2011/12) põe o mesmo mandante nos dois jogos: mando incerto, na observação
+        mando_sw = Counter((j["m"], j["v"]) for j in p["jogos"] if j["j"] and j["j"].texto.startswith("soccerway:"))
         for k, g in og["ligado"].items():
             j = p["jogos"][k]
             if j["j"] and j["j"].texto.startswith("ogol:"):
@@ -374,7 +379,7 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                pref = "ogol" if x.texto.startswith("ogol:") else "rsssf"
+                pref = "ogol" if x.texto.startswith("ogol:") else "soccerway" if x.texto.startswith("soccerway:") else "rsssf"
                 nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
                 nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
@@ -409,6 +414,9 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
+            if x and x.texto.startswith("soccerway:") and mando_sw[(j["m"], j["v"])] > 1:
+                obs.append("mando incerto: o Soccerway põe o mesmo mandante nos dois jogos do confronto (um dos dois mandos "
+                           "está errado, sem outra fonte para dizer qual)")
             texto_autores = x.gols_texto if x else ""
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
@@ -427,8 +435,9 @@ def gravar(eds: list[dict]) -> None:
             cidade = local if local and not loc_clube and not re.search(r"stad|estádio|ground|field|park", local, re.I) else None
             estadio = None if cidade else estadio
             rodada, data = (x.rodada, None if x.data_iv and x.data == x.data_iv else x.data) if x else (ex.get("rodada"), ex.get("data"))   # (D-228: intervalo da página, sem data)
-            base = ("ogol" if x.texto.startswith("ogol:") else "rsssf") if x else ex.get("base", "rsssf")
-            fonte_id = (x.texto if base == "ogol" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
+            base = ("ogol" if x.texto.startswith("ogol:") else "soccerway" if x.texto.startswith("soccerway:") else "rsssf") \
+                if x else ex.get("base", "rsssf")
+            fonte_id = (x.texto if base in ("ogol", "soccerway") else f"rsssf:{x.texto}") if x else ex["fonte_id"]
             go = og["ligado"].get(idx[id(j)])
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
@@ -437,7 +446,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,
-                                  "ogol" if base == "ogol" else "RSSSF", fonte_id,
+                                  {"ogol": "ogol", "soccerway": "Soccerway"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else autores.sem_nota(texto_autores),
                                   "; ".join(o for o in obs if o)])
         # classificação final (o vice é o primeiro depois do campeão que não é convidado fora da disputa do título)
@@ -489,6 +498,7 @@ def gravar(eds: list[dict]) -> None:
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
                              "; ".join(["RSSSF"] + (["ogol"] if e.ogol is not None or og["ligado"] else [])
+                                       + (["Soccerway"] if e.soccerway else [])
                                        + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
         n_tab = 0 if (e.sem_jogos or e.incompleta) else len(vistas)
         n_div = len({x[0] for x in d["difs"]})
@@ -632,11 +642,13 @@ def relatorio(eds: list[dict]) -> None:
               "a rodada de 1999/00 em diante); ogol (Campeonato de Essuatini: os jogos de 2014/15 e de 2017/18 em diante, "
               "para conferir data, placar e mando); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, "
               "conferida também com as listas fr e pt; a de artilheiros do artigo en; as tabelas dos artigos de "
-              "temporada en e fr, 3ª fonte).", "",
+              "temporada en e fr, 3ª fonte); Soccerway (os 132 jogos da 2011/12, que a RSSSF não traz, conferidos com a "
+              "tabela final da RSSSF; de 2004/05 a 2025/26, 2ª fonte da pesquisa de pendências de fonte de 25/12/2026, "
+              "com as diferenças no relatório de cada edição: fica a RSSSF).", "",
               "**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas "
               "notas das páginas (\"renamed\", \"formerly\", \"reverted\"); fusão vira clube novo; vaga vendida não é "
               "o mesmo clube. Regras em `coleta/swz-1/clubes_swz.py`.", "",
-              "**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos "
+              "**Regras:** o placar é o da RSSSF (na 2011/12, o do Soccerway). A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos "
               "por vitória até 1993). Jogo com só o vencedor conhecido (\"bt\", \"lt\") entra sem placar. Artilheiros "
               "só onde duas fontes se conferem (COD1-009).", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |",
@@ -660,6 +672,11 @@ def relatorio(eds: list[dict]) -> None:
                 especiais.append(f"{rot} — {j['m']}{placar} {j['v']} ({x.data or 's/d'}){': ' + x.nota if x.nota else ''}")
         og = d.get("ogol") or {}
         fontes = []
+        if e.soccerway:
+            sw_ = [j for j in d["p"]["jogos"] if j["j"] and j["j"].texto.startswith("soccerway:")]
+            datas = sorted(j["j"].data for j in sw_ if j["j"].data)
+            fontes.append(f"Soccerway: base dos jogos ({len(sw_)} jogos, de {datas[0] if datas else '-'} a "
+                          f"{datas[-1] if datas else '-'}), conferidos com a tabela final da RSSSF")
         if e.ogol is not None:
             fontes.append(f"ogol: base dos jogos ({sum(1 for j in d['p']['jogos'] if j['j'] and j['j'].texto.startswith('ogol:'))} jogos)")
         elif og.get("ligado"):

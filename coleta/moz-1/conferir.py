@@ -166,10 +166,12 @@ def preparar(e: Edicao) -> dict:
                 gv_ = next((g for g, cs in zonas.items() if jg["v"] in cs), None)
                 if gm_ and gv_:
                     jg["grupo"] = gm_ if gm_ == gv_ else "Interzonal"
-    # edição sem jogos ou com só parte deles: as tabelas da página são a classificação, sem conferência com a soma
+    # edição sem jogos ou com só parte deles: as tabelas da página são a classificação, sem conferência com a soma; com
+    # só parte dos jogos, a tabela cujos jogos estão todos na página e fecham com ela conta como conferida (1980: a Zona
+    # Sul e a fase final completas, a Zona Norte sem jogos); a que não fecha fica sem conferência, sem divergência
     if e.sem_jogos or e.incompleta:
         for tb in tabelas:
-            tb["sem_conferencia"] = True
+            tb["so_se_fechar" if e.incompleta and not e.sem_jogos else "sem_conferencia"] = True
     p = {"jogos": jogos, "tabelas": tabelas, "sem_nome": sem_nome, "log": log}
     if e.soma_de:   # edição sem jogos próprios (tabela anual): confere com os jogos das fases de grupos das edições somadas
         from edicoes import EDICOES
@@ -232,7 +234,7 @@ def conferir_tabelas(p: dict) -> list[tuple]:
             continue
         # liga de turno único: tabela com no máximo 60% dos jogos é parcial (meio do campeonato, minitabela de desempate)
         so_liga = all(f == "" or eh_mata(f) for f in {j["fase"] for j in p["jogos"]})
-        if so_liga and teto >= 10 and all(r["j"] <= 0.6 * teto for r in tb["linhas"]) and                 not any(j["fase"] for j in p["jogos"] if {j["m"], j["v"]} <= {r["clube"] for r in tb["linhas"]}):
+        if so_liga and teto >= 10 and not tb.get("so_se_fechar") and all(r["j"] <= 0.6 * teto for r in tb["linhas"]) and                 not any(j["fase"] for j in p["jogos"] if {j["m"], j["v"]} <= {r["clube"] for r in tb["linhas"]}):
             tb["parcial"] = True
             continue
         chave_t = tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"])
@@ -240,6 +242,9 @@ def conferir_tabelas(p: dict) -> list[tuple]:
             continue
         vistas.add(chave_t)
         dif, variante = _melhor(tb, p.get("jogos_conf") or p["jogos"])
+        if dif and tb.get("so_se_fechar"):   # (edição com só parte dos jogos: faltam jogos, não é divergência)
+            tb["sem_conferencia"] = True
+            continue
         tb["ok"] = not dif
         tb["variante"] = variante
         difs += [(f"{tb['fonte']}:{tb['t'].linha}", *d) for d in dif]

@@ -26,7 +26,8 @@ togo2026); de 1961 a 1978, 1982, 1986 e 1987 não há página (só o campeão da
 linha final)]; linha inicial 0: logo depois do título da 1ª divisão ("Première Division", "Championnat National de 1ère
 Division"); linha final None: a copa ou outra competição (FIM_PADRAO). Os jogos só começam em 2001; antes, tabelas
 (tabelas), classificações incompletas (parcial) ou só o campeão. O ogol ("Campeonato do Togo") tem os jogos de 2017/18
-em diante: 2ª fonte (data e placar), casado em outras_fontes.
+em diante: 2ª fonte (data e placar), casado em outras_fontes. A 2011/12, que a RSSSF só tem com a tabela final, tem os
+jogos do Flashscore (flashscore.py; decisão do Guilherme, 26/12/2026): a classificação continua a da tabela da RSSSF.
 """
 from __future__ import annotations
 
@@ -69,6 +70,7 @@ class Edicao:
     sistema: tuple[int, int, int] = (3, 1, 0)
     ogol_id: int | None = None                                    # edição do ogol (2ª fonte: data e placar)
     ogol_fases: dict[str, tuple[str, str]] = field(default_factory=dict)
+    flashscore: bool = False                                      # jogos do Flashscore (flashscore.py): só a 2011/12
 
     @property
     def pontos(self) -> tuple[int, int, int]:
@@ -80,7 +82,7 @@ class Edicao:
 
     @property
     def sem_jogos(self) -> bool:
-        return not self.trechos and self.ogol is None and self.matriz is None
+        return not self.trechos and self.ogol is None and self.matriz is None and not self.flashscore
 
 
 _LISTA = ([str(a) for a in range(1961, 1977) if a != 1963] + ["1978", "1979", "1980", "1980/81"]
@@ -189,9 +191,15 @@ _POR["2005/06"].obs = ("a temporada acabou com jogos não disputados (a tabela t
 _POR["2019/20"].obs = ("parado pela Covid-19 depois da 20ª rodada (de 26) e encerrado em 26 de maio de 2020: \"standings "
                        "after round 20 considered final\"; a federação declarou o ASKO campeão; ninguém caiu (\"no clubs "
                        "relegated; top level extended to 16 clubs\")")
-# 2011/12: só a tabela final
+# 2011/12: a página da RSSSF só traz a tabela final; os 240 jogos vêm do Flashscore (decisão do Guilherme, 26/12/2026:
+# importar com a divergência registrada; a classificação é a da tabela da RSSSF)
 _POR["2011/12"].tabelas = [("togo2012", 20, 50)]
-_POR["2011/12"].obs = "a página só traz a tabela final, sem jogos"
+_POR["2011/12"].flashscore = True
+_POR["2011/12"].obs = ("a página da RSSSF só traz a tabela final (a classificação); os 240 jogos são do Flashscore "
+                       "(decisão do Guilherme, 26/12/2026). 11 das 16 linhas da tabela fecham com os jogos; não fecham, nos "
+                       "resultados e nos gols, AS OTR (então AS Douane), Gomido, AC Barracuda (então AS Togo-Port) e "
+                       "Foadan, e, só nos gols, Okiti: quatro placares diferentes explicariam as cinco (nota nos jogos), "
+                       "sem 3ª fonte para dizer qual está certo")
 
 # 2 pontos por vitória até 1993 (as tabelas de 1980/81, 1989 e 1990 fecham com 2; a de 1994 já tem 49 pontos em 18
 # jogos, e as de 1995 em diante fecham com 3; 1992 e 1993 não têm números)

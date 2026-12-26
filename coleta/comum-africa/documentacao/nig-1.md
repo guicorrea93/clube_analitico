@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3808 (3719 com placar); **gols:** 8152; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 362 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
+- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional do Níger (Championnat National, Ligue 1, Superligue) de 1966 a 2025/26, como a lista de campeões da RSSSF: 55 campeões e 2019/20 sem campeão (abandonada e anulada pela Covid-19). A era colonial (1952/53 a 1955/56) e os anos sem campeonato (1972, 1979, 1995 e 2002) ficam de fora. De 1966 a 1987 e em 1990, só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -47,9 +47,9 @@ de 2016/17 a 2022/23 (menos 2019/20): 2ª fonte (data e placar), casado em outra
 
 **Edições:** 56, de 1966 a 2025/26, como a lista de campeões da RSSSF (`nigerchamp.html`, "Championships (55; since independence)"): 55 com campeão e 2019/20 sem campeão ("abandoned and annulled on May 5; no champions declared"). Temporadas como a lista: ano civil de 1966 a 1996, 1997/98, ano civil de 1999 a 2004, 2004/05 a 2006/07 em duas metades, ano civil em 2008, 2009 e 2010, duas metades de 2010/11 em diante (as sobreposições "2004" e "2004/05", "2010" e "2010/11" são reais). Pesquisa de 22/12/2026, aprovada pelo Guilherme em 23/12.
 
-**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: de 1988 a 1999 só a tabela, a ordem dos primeiros ou a final; jogos de 2001 em diante, incompletos até 2012/13); ogol (Campeonato do Níger: os jogos de 2016/17 a 2022/23, menos 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, e o palmarès do fr; as tabelas dos artigos de temporada de 2015/16 a 2018/19, 3ª fonte).
+**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: de 1988 a 1999 só a tabela, a ordem dos primeiros ou a final; jogos de 2001 em diante, incompletos até 2012/13); ogol (Campeonato do Níger: os jogos de 2016/17 a 2022/23, menos 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, e o palmarès do fr; as tabelas dos artigos de temporada de 2015/16 a 2018/19, 3ª fonte); a FENIFOOT (2ª fonte de 2025/26, a tabela e os jogos) e a RFI (2ª fonte do topo de 2010/11 e o intervalo da 30ª rodada), da pesquisa de pendências de fonte de 25/12/2026.
 
-**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas da lista de títulos (o nome da época vai no `nomes_fonte` como `epoca:`). Regras em `coleta/nig-1/clubes_nig.py`.
+**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas da lista de títulos (o nome da época vai no `nomes_fonte` como `epoca:`); Olympic FC = Secteur 6, Sahel SC = Secteur 7 e AS GNN = AS FNIS confirmados na pesquisa de 25/12/2026 (a RFI também dá AS GNN = AS FNIS). Regras em `coleta/nig-1/clubes_nig.py`.
 
 **Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 3-2-1 (vitória, empate, derrota) em 1991, 1992, 2001 e na 1ª fase de 2003, como as páginas dizem). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
@@ -336,10 +336,20 @@ Registradas em `coleta/nig-1/explicacoes.py`; cada uma também aparece no relat�
 - **2012/13 · niger2013:231:** "Reported Table" depois da 24ª rodada (de 26): não é a final (fica na classificação)
 - **2012/13 · niger2013:270:** a tabela final só traz o campeão (fica na classificação)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 9)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 19)
 
+- **1993:** 2 pontos por vitória no playoff: confirmado (pesquisa de 25/12/2026; a tabela do playoff só fecha assim: Zumunta 9 vitórias e 18 pontos, Olympic 8 e 16, Sahel 7 e 14).
+- **2006/07:** Classificação com as posições da página (a tabela depois da 28ª rodada pula posições: "..." no lugar do Espoir, do AS Police, do Zumunta, do Jangorzo e do Akokana): AS GNN 8º, AS Douanes 10º, Olympic 11º, Entente 13º, US Gendarmerie 14º, Dan Baskoré 15º e ASAF 16º; Sahel 1º, Espoir 2º (a nota da página) e Urana, AS FAN e Malbaza do 3º ao 5º.
+- **2006/07:** ASAF: "16. ASAF Zinder 27 ?? Relegated": os 27 são os jogos; os pontos a página não sabe ("??").
 - **1996:** A página traz um autor só do jogo ("3-2 89' Douramane Yacouba"): o gol da vitória; os outros não.
 - **2003:** Os gols de três jogos dados fora de campo (USGN x JST, "originally 1-1"; Jangorzo x Olympic, "originally 2-2"; Jangorzo x Nassara, "originally 3-1") ficam de fora, como nas tabelas ("w/o goals of various matches"): a vitória entra sem placar.
+- **2010/11:** 2ª fonte do topo da tabela: a RFI de 25/07/2011 ("ASGNN est sacré champion du Niger", arquivada no web.archive.org): AS GNN 62 pontos, Dan Kassawa 53, AS FAN 48, como a RSSSF.
+- **2010/11:** A rodada 30 (sem data na página) fica sem data, com a nota "data entre 23/07/2011 e 24/07/2011" (a RFI: "disputée les 23 et 24 juillet"; D-228). Jangorzo x Alkali Nassara: o Soccerway arquivado dá 5-1; fica o 1-1 da RSSSF.
+- **2013/14:** Artilheiro: nenhum. O Moctar Yacouba da RSSSF não tem 2ª fonte independente (a Wikipédia fr parece copiar a RSSSF; COD1-009).
+- **2023/24:** Artilheiro: nenhum. Adebayor (AS GNN) é o artilheiro nas fontes, mas elas divergem nos gols (22 e 29).
+- **2024/25:** Artilheiro: nenhum. Addae (AS FAN) é o artilheiro nas fontes, mas elas divergem nos gols (15 e 18).
+- **2025/26:** 2ª fonte: a FENIFOOT (fenifoot.football, Super Ligue): a tabela final igual nas 16 linhas e 196 dos 199 jogos com placar iguais. Sahel SC x US Gendarmerie (4ª rodada): FENIFOOT 0-1; fica o 0-2 da RSSSF, que fecha a tabela.
+- **2025/26:** Artilheiro: nenhum. Osman Ibrahim (17 gols) só na Wikipédia.
 - **2016/17:** O ogol dá outra data em 17 jogos (9 com até 9 dias de diferença; 1 com 26 dias; 7 com o ano errado, dezembro de 2017 no lugar de 2016); fica a da RSSSF (os jogos casam pelo par de clubes, pelo mando e pelo placar).
 - **2017/18:** O ogol dá outra data em 35 jogos (22 com até 9 dias de diferença; 13 com 17 a 37 dias, a do ogol mais cedo); fica a da RSSSF (os jogos casam pelo par de clubes, pelo mando e pelo placar).
 - **2018/19:** O ogol dá outra data em 22 jogos (21 com até 9 dias de diferença); fica a da RSSSF (os jogos casam pelo par de clubes, pelo mando e pelo placar).
@@ -362,7 +372,8 @@ Identidade dos clubes do Níger: cada grafia de cada fonte (RSSSF, ogol, Wikipé
   Sahel SC = Secteur 7 ("Sahel SC was formed in 1974 from Secteur 7"; o título de 1973); AS GNN = AS-FNIS ("AS-FNIS
   (Forces Nationales d'Intervention et Sécurité) renamed ASGNN (Garde Nationale Nigérienne) in 2010"; a lista: "AS Garde
   Nationale (Niamey) [includes 2 titles as AS FNIS]"). O nome da época (Secteur 6, Secteur 7, AS-FNIS) vai no
-  nomes_fonte como "epoca:" (importar.EPOCAS).
+  nomes_fonte como "epoca:" (importar.EPOCAS). As três identidades estão confirmadas (pesquisa de pendências de fonte,
+  25/12/2026; a RFI também dá AS GNN = AS FNIS): não estão mais "a conferir".
 - Mesmas siglas com grafias diferentes: AS FAN = ASFAN = AS-FAN (Forces Armées Nigériennes); US Gendarmerie Nationale =
   USGN = USG = US GN = "Gendarmerie"; ASN Nigelec = AS NIGELEC = NIGELEC; JS Ténéré = JST = Jeunesse Sportive du
   Ténéré = "Ténéré"; Alkali Nassara = Nassara AC = Nassara Alkali Club = "Nassara" (Zinder); Tagour Provincial Club =
@@ -394,7 +405,7 @@ ano_inicio da temporada.
 - Decisões do Guilherme (23/12, opção A em todas): a era colonial (1952/53 a 1955/56) fora; 1972, 1979, 1995, 2002 e 2026/27 fora; 2019/20 (abandonada e anulada) sem campeão, com os jogos e a tabela da interrupção; Secteur 6 e Secteur 7 = Olympic FC e Sahel SC, e AS-FNIS = AS GNN (nome da época no nomes_fonte); o rótulo de 1988 é "1988". Fora também as repescagens com a 2ª divisão.
 - 2006/07 com o Espoir vice pela nota da página (fora do topo da tabela da 28ª rodada); 2010 e 2012/13 com classificações de antes do fim; 1991 com três pontuações em dúvida na própria página; o sistema de pontos de 1966 a 1990 (2 por vitória, só 1988 e 1989 confirmam) e de 1994 a 2000 (3-1-0, a página não diz) sem confirmação.
 - Artilheiros: nenhum (COD1-009: a RSSSF só dá o artilheiro em 2013/14 e 2016/17, e a Wikipédia en só de 2023/24 a 2025/26; nenhum ano tem as duas); autores dos gols, nenhum; cartões, nenhum.
-- Identidade a conferir: Olympic FC = Secteur 6; Sahel SC = Secteur 7; AS GNN = AS-FNIS; AS FAN = ASFAN; US Gendarmerie Nationale = USGN; ASN Nigelec = AS NIGELEC; Alkali Nassara = Nassara AC (Zinder); Tagour Provincial Club = Tagour PC; Soniantcha FC = AS Sonintcha; Niima FC = Niima du Manga; o "AS Douanes (Tillabéry)" de 2004 e 2004/05 = AS Douanes de Niamey; separados o Ader FC (Tahoua) e a JS Ader. Nomes com a cidade: AS Douanes de Niamey (mtn-1, gab-1) e AS Police de Niamey (mli-1, ben-1). O ogol erra o ano em 2016/17 e 2022/23.
+- Pesquisa de pendências de fonte (25/12): FENIFOOT como 2ª fonte de 2025/26 (tabela igual; Sahel x USGN da 4ª rodada 0-1 na FENIFOOT, fica o 0-2 da RSSSF) e RFI como 2ª fonte do topo de 2010/11 (a 30ª rodada fica sem data, com o intervalo 23-24/07/2011; Jangorzo x Alkali 5-1 no Soccerway, fica o 1-1). 1993: 2 pontos por vitória confirmado. 2006/07: as posições da página (a tabela pula posições) e o ASAF com 27 jogos, sem pontos. Identidades confirmadas: Olympic FC = Secteur 6, Sahel SC = Secteur 7, AS GNN = AS-FNIS; seguem: AS FAN = ASFAN; US Gendarmerie Nationale = USGN; ASN Nigelec = AS NIGELEC; Alkali Nassara = Nassara AC (Zinder); Tagour Provincial Club = Tagour PC; Soniantcha FC = AS Sonintcha; Niima FC = Niima du Manga; o "AS Douanes (Tillabéry)" de 2004 e 2004/05 = AS Douanes de Niamey; separados o Ader FC (Tahoua) e a JS Ader. Nomes com a cidade: AS Douanes de Niamey (mtn-1, gab-1) e AS Police de Niamey (mli-1, ben-1). O ogol erra o ano em 2016/17 e 2022/23. Artilheiros: nenhum (2023/24 a 2025/26: as fontes divergem nos gols ou só a Wikipédia; 2013/14 sem 2ª fonte independente). Sem fonte ainda: jogos de 2001, 2005/06, 2006/07, 2009, 2010, 2010/11 (rodadas 21 a 26), 2012/13 e a fase final de 2004/05; vice de 2012/13.
 
 ## 10. Arquivos e comandos
 

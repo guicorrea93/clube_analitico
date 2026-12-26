@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 49, de 1976 a 2026; 2 sem jogos.
 - **Jogos:** 5164 (5127 com placar); **gols:** 10403; **gols com autor:** 91 (1%); **cartões:** 0.
-- **Clubes:** 89; **artilheiros:** 14 edições com artilheiro (14 linhas, com empates).
+- **Clubes:** 89; **artilheiros:** 17 edições com artilheiro (17 linhas, com empates).
 - **Classificação final:** 49 edições; **tabelas publicadas guardadas para conferência:** 533 linhas.
 - **No banco:** ainda não; **último commit do pacote:** ccb16f587.
 - **Observação da competição:** Campeonato nacional de Moçambique (Campeonato Nacional, Liga Moçambicana, Moçambola) de 1976 a 2026, como a lista de campeões da RSSSF: 49 campeões. A era colonial (1955 a 1974), a mini-liga não oficial de 1998 e 2020 (cancelado antes da 1ª rodada) ficam de fora. Até 1999, a fase de zonas e a fase final (sem os campeonatos provinciais).
@@ -52,9 +52,9 @@ final antes das zonas); linha inicial 0: logo depois do título da 1ª divisão 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 32.
+- **Edições em que todas as tabelas fecham com os jogos:** 37.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 1992.
-- **Edições sem tabela para conferir** (16): 1976, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1989, 1990, 1993, 1994, 1995, 1996, 1997.
+- **Edições sem tabela para conferir** (11): 1976, 1982, 1983, 1984, 1986, 1988, 1989, 1990, 1993, 1996, 1997.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -170,7 +170,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006: o play-off de acesso (o Estrela Vermelha de Maputo, 11º, e os vices das zonas da 2ª divisão: Atlético Muçulmano, Textáfrica e Desportivo de Nacala) fica de fora; o Estrela Vermelha ganhou e ficou na 1ª divisão
 - 2021: o play-off do rebaixamento (o 12º, o 13º e o 14º) não foi jogado: o Textáfrica e o Desportivo de Maputo desistiram e caíram, e a federação manteve o Matchedje de Mocuba
 - 2024: ninguém caiu: o Textáfrica, último, ficou na 1ª divisão com a saída do Brera Tchumene ("Textáfrica were initially relegated but later reprieved due to the withdrawal of Brera Tchumene")
-- 2025: temporada parada em 18 de dezembro por falta de dinheiro ("championship stopped on Dec 18 for financial reasons; remaining matches not played"), com 158 dos 182 jogos; a tabela da página é a final, com o UD Songo campeão
+- 2025: temporada encerrada pela LMF em 18 de dezembro, depois da 24ª rodada de 26, por falta de dinheiro ("championship stopped on Dec 18 for financial reasons; remaining matches not played"; A Bola, 19/12/2025), com 158 dos 182 jogos; a tabela da página é a final, com o UD Songo campeão e o Textáfrica, o Desportivo de Nacala e o Desportivo da Matola rebaixados
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -265,10 +265,11 @@ Registradas em `coleta/moz-1/explicacoes.py`; cada uma também aparece no relat�
 - **moz81 · 79:** «Palmeiras» → «Palmeiras Quelimane»: na Zona Norte o "Palmeiras" é o de Quelimane (a tabela da zona; o da Beira joga a Zona Centro)
 - **moz81 · 82:** «Palmeiras» → «Palmeiras Quelimane»: na Zona Norte o "Palmeiras" é o de Quelimane (a tabela da zona; o da Beira joga a Zona Centro)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 4)
 
 - **1991 · moz91:31:** [anulado] jogo mandado repetir por erro do árbitro ("to replay"); a repetição de 3/11 é a que vale (a tabela conta 6 jogos)
 - **1992 · moz92:61:** [abandonado] abandonado pela chuva ("abd due to rain") e repetido em 5/7 (a tabela conta 14 jogos de cada clube)
+- **1992 · moz92:58:** [gm = 0, gv = 1] a versão de 2003 da página da RSSSF dá a vitória do Maxaquene ("Ferr. Maputo lt Maxaquene"; a de hoje, "1-0" numa rodada "[inferred]"); 0-1, o placar mínimo, faz as linhas dos dois clubes fecharem com a tabela (o placar exato não é conhecido)
 - **2013 · moz2013:96:** [vale o placar de campo] a nota diz "to be annulled and replayed", mas o jogo valeu: a tabela conta o 1-0 nas linhas dos dois clubes, e o ogol tem o mesmo 1-0
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 3)
@@ -277,19 +278,26 @@ Registradas em `coleta/moz-1/explicacoes.py`; cada uma também aparece no relat�
 - **1995 · moz95:251:** tabela da Zona Sul depois da 2ª rodada: não é a final
 - **1996 · moz96:34:** tabela da fase final depois da 2ª rodada (de 5): não é a final
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 12)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 19)
 
 - **1976:** Semifinal Académica de Maputo x Desportivo de Maputo: a volta (0-2) foi na prorrogação ("[* aet]"); a marca saiu da linha para que ela fosse lida (ver CONSERTA_TEXTO).
-- **1992:** Divergências que ficam (sem terceira fonte): Ferroviário de Maputo x Maxaquene, nos dois turnos, fecha com a tabela se um dos dois placares estiver invertido (1-0 e 1-2 na página); faltam 2 gols contra do Conseng e sobram 2 do Desportivo de Maputo.
-- **2004:** A lista da Wikipédia pt dá o Ferroviário de Maputo campeão (vice: Desportivo de Maputo); a RSSSF e a Wikipédia en dão o Ferroviário de Nampula, o primeiro título de um clube de fora de Maputo: fica a RSSSF.
+- **1992:** Ferroviário de Maputo x Maxaquene da 5ª rodada ("[inferred]" na página): a página de hoje dá 1-0, a versão de 2003 dá a vitória do Maxaquene ("lt"); entra 0-1, o placar mínimo, que faz as linhas dos dois clubes fecharem com a tabela (ver CORRIGE; pesquisa de 25/12). Divergência que fica (sem terceira fonte): faltam 2 gols contra do Conseng e sobram 2 do Desportivo de Maputo.
+- **1992:** Rebaixados: a versão de 2003 da página marcava o Chingale de Tete e o Conseng como "Relegated"; a de hoje tirou a marca. Sem outra fonte, ficam sem rebaixamento.
+- **2004:** A lista da Wikipédia pt dá o Ferroviário de Maputo campeão (vice: Desportivo de Maputo); a RSSSF e a Wikipédia en dão o Ferroviário de Nampula: fica a RSSSF. A Wikipédia pt erra: o ogol (os 132 jogos) também dá o Ferroviário de Nampula em 1º (44 pontos), o Desportivo de Maputo em 2º (42) e o Ferroviário de Maputo em 3º (35), e o Ferroviário de Nampula jogou a Liga dos Campeões da CAF de 2005 como campeão (pesquisa de 25/12). É o único título do Ferroviário de Nampula (não o primeiro de um clube de fora de Maputo: o Textáfrica, de Chimoio, ganhou em 1976 e o Têxtil do Púnguè, da Beira, em 1981).
+- **2009:** Artilheiro: Jerry Sitoe (Ferroviário de Maputo), 16 gols, pela lista de artilheiros da RSSSF (moztops.html) e pela Wikipédia en (a página da temporada da RSSSF não dá artilheiro).
 - **2010:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 4 jogos (os dois turnos do Ferroviário de Pemba com o Ferroviário da Beira e com o Desportivo de Maputo); fica o mando da RSSSF.
+- **2010:** Artilheiro fora do pacote: a lista da RSSSF (moztops.html) e a Wikipédia en dão Jerry Sitoe (Ferroviário de Maputo) com 16 gols, os mesmos números de 2009, e a pesquisa de 25/12 não achou outra fonte (confiança baixa).
 - **2012:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 14 jogos (os dois turnos de seis confrontos do Ferroviário de Pemba e de Liga Desportiva x Incomáti); fica o mando da RSSSF.
 - **2013:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 2 jogos (Liga Desportiva de Maputo x Matchedje de Maputo, nos dois turnos); fica o mando da RSSSF.
+- **2013:** Artilheiro: Sonito (Liga Desportiva de Maputo, "ex Liga Muçulmana" na lista), 18 gols, pela lista de artilheiros da RSSSF (moztops.html) e pelo Jornal Domingo ("revalidou o título de melhor marcador do Moçambola, desta vez abanando as redes adversárias por 18 vezes em 25 encontros", "o dianteiro da Liga Muçulmana"; jornaldomingo.co.mz, "Treinadores escolheram Rúben como melhor de 2013").
 - **2015:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 1 jogo (Maxaquene x AD Vilankulo); fica o mando da RSSSF.
 - **2016:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 2 jogos (UD Songo x Maxaquene, nos dois turnos); fica o mando da RSSSF.
 - **2017:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 2 jogos (Maxaquene x UP Lichinga, nos dois turnos); fica o mando da RSSSF.
 - **2021:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 1 jogo (Liga Desportiva de Maputo x Costa do Sol); fica o mando da RSSSF.
+- **2021:** Artilheiro: Ejaita Ifoni (Black Bulls), 17 gols, pela RSSSF (a página da temporada, "17 Ejaita (Black Bulls)", e a lista moztops.html) e pelo artigo do jogador na Wikipédia en ("top scorer in the 2020–21 Moçambola, with seventeen goals in fourteen games"; a pesquisa de 25/12 achou o mesmo na imprensa portuguesa, invictadeazulebranco.pt); a lista de artilheiros do artigo da liga na Wikipédia en dá 15.
+- **2022:** Artilheiro fora do pacote: as fontes não fecham no número de gols do Isac de Carvalho (Ferroviário de Nampula): RSSSF 12, O País 11, Record 10 (a Wikipédia en: Lau King e Isac, 9; pesquisa de 25/12).
 - **2023:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 1 jogo (Ferroviário de Lichinga x Baía de Pemba); fica o mando da RSSSF.
+- **2025:** Temporada encerrada pela Liga Moçambicana de Futebol (LMF) depois da 24ª rodada de 26 ("Realizaram-se apenas 24 das 26 jornadas previstas"; A Bola, 19/12/2025, "Moçambola 2025 termina mais cedo devido a dificuldades financeiras"): a LMF confirmou o UD Songo campeão e a descida do Textáfrica, do Desportivo de Nacala e do Desportivo da Matola, os três "Relegated" da tabela da RSSSF. Os 24 jogos que faltam não foram jogados (o ogol: 24 jogos "ANU", e os 4 "DA" são os 4 decididos fora de campo, que a RSSSF dá como "awarded").
 - **2026:** O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 1 jogo (Ferroviário de Lichinga x AD Vilankulo); fica o mando da RSSSF.
 
 ### Identidade dos clubes
@@ -312,8 +320,10 @@ Identidade dos clubes de Moçambique: cada grafia de cada fonte (RSSSF, ogol, Wi
   Wikipédia pt: "Em 1978, transformou-se no Palmeiras da Beira" e "re-fundado em 2009 como Sporting Clube da Beira");
   Sporting de Nampula = Namutequeliua ("ex-Sporting Clube de Nampula (now called Namutequeliua de Nampula)", 1979;
   "Namatuqueliua (ex-Sporting) Nampula", 1993); Muhaivire de Nampula = Sport Nampula e Benfica ("ex-Sport Nampula e
-  Benfica (now called Muhaivire)", 1979); AD Vilankulo = ENH de Vilankulo (a Wikipédia pt: "Em 2020 o ENH Vilankulos
-  passa a chamar-se Associação Desportiva de Vilankulo"); Matchedje de Lichinga = Matchedje Niassa; Têxtil do Púnguè =
+  Benfica (now called Muhaivire)", 1979); AD Vilankulo = ENH de Vilankulo, com a troca de nome em 2021 (a RSSSF de 2021:
+  "ENH changed name to Associação Desportiva Vilanculo during the season"; o ogol: "ENH de Vilankulos" até 2019 e "AD
+  Vilankulo" de 2021 em diante; a Wikipédia pt diz 2020, ano sem campeonato; pesquisa de 25/12); Matchedje de
+  Lichinga = Matchedje Niassa; Têxtil do Púnguè =
   GDC Têxtil Púnguè; Cecil de Luabo = CESSEL de Luabo.
 - Separados (sem nota que os ligue): o Benfica de Nampula promovido em 2000 e o Muhaivire (ex-Benfica de Nampula, até
   1995); o Vilankulo FC (2010 a 2013) e o ENH (2015 em diante; em 2014 os dois aparecem no campeonato de Inhambane); o
@@ -347,6 +357,7 @@ ano_inicio da temporada.
 - 1992 com divergências pequenas (sem terceira fonte); 2025 parado em 18/12 com 158 dos 182 jogos (UD Songo campeão pela tabela da página). A lista da Wikipédia pt dá outro campeão em 2004 (Ferroviário de Maputo; a RSSSF e a Wikipédia en: Ferroviário de Nampula).
 - Artilheiros com duas fontes em 14 anos (COD1-009; 2012, 2021 e 2022 divergem); autores dos gols só em uns poucos jogos (1999/00 e alguns outros); cartões, nenhum.
 - Identidade a conferir: Costa do Sol = Sport Maputo e Benfica; Maxaquene = Sporting de Maputo; Sporting da Beira = Palmeiras da Beira; Sporting de Nampula = Namutequeliua; Muhaivire = Sport Nampula e Benfica (o Benfica de Nampula de 2000 separado); Liga Desportiva de Maputo = Liga Muçulmana; UD Songo = HCB Songo; AD Vilankulo = ENH (o Vilankulo FC de 2010 a 2013 separado); Migração da Beira x Migração da Namaacha; Matchedje de Maputo x Matchedje de Mocuba. O ogol chama o FC Lichinga de 2002 a 2005 de "UP de Niassa" e troca o mando em 28 jogos de 2010 a 2026.
+- Pesquisa de pendências de fonte (25/12) aplicada em 26/12: 2025 fechada como temporada encerrada pela LMF (A Bola); 2004 com o texto corrigido (a Wikipédia pt erra o campeão); 1992 Ferroviário de Maputo x Maxaquene corrigido para 0-1 pela versão de 2003 da RSSSF; artilheiros de 2009, 2013 e 2021 com 2 fontes; troca de nome do AD Vilankulo em 2021. Edições incompletas passam a contar as tabelas que fecham com os jogos (1980: 2 conferidas). Continuam abertos, sem fonte que feche: artilheiro de 2010 e de 2022, rebaixados de 1992 (Chingale e Conseng), os 2 gols do Desportivo de Maputo e do Conseng em 1992, o clube do artilheiro de 2012 e o Migração.
 
 ## 10. Arquivos e comandos
 

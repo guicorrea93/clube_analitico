@@ -6,13 +6,18 @@
   Guilherme, 23/12/2026); AC Barracuda = AS Togo-Port ("[*] AS Togo-Port were renamed AC Barracuda", 2023/24); Dynamic
   Togolais = Dyto ("[aka Dyto]"); ASKO Kara = Association Sportive de la Kozah ("ASKO =
   Association Sportive de la Kozah"); OC Agaza = Agaza OS = Omnisports Club Agaza; Gbohloé-Su = Gbohloé-Su des Lacs.
+  2ª fonte (pesquisa de pendências de fonte de 25/12/2026): AC Barracuda = AS Togo-Port também no republicoftogo.com
+  (02/07/2023); AS OTR = AS Douane também no site do OTR (18/09/2015). O Kakadlé ("Kakadlé FC (Défalé)", 2005/06) e o
+  "Kakadl" das páginas recentes ("Kakadi" no ogol) são o mesmo clube, de Défalé (prefeitura de Doufelgou): identidade de
+  confiança média.
 - O Lomé 1 (o superclube da reforma de 1974, fusão de Etoile Filante, Modèle e Dynamic Togolais; depois Déma Club;
   desfeito em 1978) é um clube próprio, com os 3 títulos de 1974 a 1976 (decisão do Guilherme, 23/12/2026).
 - Separados (sem nota que os ligue): o ASKO Kara (Association Sportive de la Kozah, 1976) e o ASC Kara (Association
   Sportive des Conducteurs de la Kozah, promovido em 2017/18); o Entente II (Lomé) e o Entente de Lomé.
 - Nome repetido em outro país: o Etoile Filante leva a cidade ("Etoile Filante de Lomé"; há o de Koutiala no mli-1 e o
   de Ouagadougou em Burkina Faso).
-- Nomes do ogol: "ASKO", "AS OTR", "Dyto", "Semassi", "Gbohloé-Su", "Unisport", "Koroki" e outros curtos.
+- Nomes do ogol: "ASKO", "AS OTR", "Dyto", "Semassi", "Gbohloé-Su", "Unisport", "Koroki" e outros curtos. Os do
+  Flashscore (2011/12) vão para o nome de exibição em flashscore.NOMES.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.

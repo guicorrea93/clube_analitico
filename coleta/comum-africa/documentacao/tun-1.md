@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 8322 (8309 com placar); **gols:** 17617; **gols com autor:** 780 (4%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 71 edições com artilheiro (82 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 1118 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** 1ª divisão tunisiana (hoje Ligue Professionnelle 1) de 1907 a 2025/26, com a era colonial (campeonato da USFSA até 1920/21 e da Liga da Tunísia de 1921/22 a 1954/55), que a contagem oficial inclui. Sem as temporadas sem competição; 1951/52 (abandonado) entra sem campeão. Pontos 3-2-1 até 1985/86, 4-2-1 de 1986/87 a 1991/92, 2-1-0 de 1992/93 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -544,10 +544,6 @@ ano_inicio da temporada.
 - Identidade a conferir: Railway Sports de Sfax (colonial) = Sfax Railways Sports; US Ferryville = USM Bourguiba; Olympique Tunis = US Musulmane Olympique; "ES" de 1949/50 lido como Espérance de Tunis.
 - 1909/10: a Wikipédia dá um título ao Racing Club de Tunis; a RSSSF diz que não houve campeonato (ficou de fora).
 - Revisão de 24/12: RC5-080 e RC5-122 feitos.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tun-1.md`):
-
-- RC5-122 (baixa) C observação (nota em duas colunas leva o autor para a observação; regressão) — tun-1 2010/11; rsa-1 2006/07; cod-1 2006/07; tan-1 2007/08: a regra nova de nota em duas colunas (b92c5b59) junta a linha de autores da coluna da esquerda com a nota da direita; ex. tun2011 linhas 447-449: 'AS Marsa awd Stade Tunisien [awarded 0-2; actual score 1-1' / '[Bilel Ben
 
 ## 10. Arquivos e comandos
 

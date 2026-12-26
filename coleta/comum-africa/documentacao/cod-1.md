@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4451 (4286 com placar); **gols:** 9964; **gols com autor:** 643 (6%); **cartões:** 0.
 - **Clubes:** 126; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 620 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional da RD Congo (ex-Zaire) de 1964 a 2025/26, como a lista de campeões da RSSSF: a Coupe du Congo/Zaïre entre os campeões regionais (1964 a 1989 e 1992 a 1997) e a liga nacional (LINAFOOT: 1990, 1991 e 1998 em diante). 1969, 1970 e 2022/23 sem campeão. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -400,11 +400,6 @@ ano_inicio da temporada.
 - Autores dos gols em poucos jogos; cartões, nenhum. O ogol só tem jogos de 2017/18 em diante. Artilheiros só de 2003, 2006/07, 2007/08, 2013 e 2015/16 (a lista da Wikipédia fr onde ela se confirma: a RSSSF dá o mesmo ou a linha cita fonte); nas outras temporadas a fr não cita fonte ou a RSSSF dá outro (2004, 2005), e o 2000 da fr é o da liga de Kinshasa.
 - Identidade a conferir: TP Mazembe = TP Englebert; DC Motema Pembe = CS Imana; AS Dragons = AS Bilima; US Tshinkunku = Union Saint-Gilloise; Tshipepele = FC Renaissance de Kananga; FC Tshisekedi Kasalu = FC Tshikas; o FC e o OC Renaissance du Congo separados.
 - Revisão de 24/12: RC5-080, RC5-122, RC5-124 e COD1-009 feitos (saiu o artilheiro de 1988, sem 2ª fonte).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cod-1.md`):
-
-- COD1-009 (baixa) D artilheiros — 2000-2014/15: A RSSSF tem 'Topscorer' em 9 páginas (zaire00 a zaire09); a Wikipédia fr tem a lista de artilheiros de 2000 a 2014/15 (ex.: 2005 Tresor Mputu 22; 2012 Mbwana Samatta 23) | SUGESTÃO: preencher artilheiros.csv; fonte: http
-- RC5-124 (baixa) C jogo repetido (mesmo dia, mesmos clubes) — 2006/07: RSSSF zaire07: 'Kabasha n/p DCMP [DCMP were late for the match in Aug 12 due' / '[Oct 3, in Lukala, closed doors]  to a delay with their flight; Kabasha' / 'Kabasha n/p DCMP  refused to play on Aug 13]': é o mesmo jogo m
 
 ## 10. Arquivos e comandos
 

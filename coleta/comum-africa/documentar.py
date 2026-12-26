@@ -450,11 +450,19 @@ PENDENCIAS: dict[str, list[str]] = {
         "rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).",
         "A lista de campeões da Wikipédia en copia a da RSSSF (diverge em 1969 e 2021/22). Artilheiros só em 2008 (duas "
         "fontes, COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.",
-        "Identidade a conferir: AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Re-Union = Luo United (o Luo Union "
-        "separado); Kisumu Telkom = Kisumu Posta; Eldoret FC = Rivatex; Nairobi City Stars = World Hope = Kawangware; "
-        "Karuturi Sports = Sher Agencies (Vegpro FC no ogol); Ushuru = KRA; Wazito FC = o Muhoroni Youth de 2023/24 (o de "
-        "2012 a 2022 separado); o Eldorado da tabela de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: "
-        "Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).",
+        "Identidades confirmadas pela Wikipédia en (25/12): AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; "
+        "Ushuru = KRA; Karuturi Sports = Sher Agencies = Vegpro; Wazito FC = o Muhoroni Youth de 2023/24 (o de 2012 a "
+        "2022 separado); Mount Kenya United = Nakumatt; Nairobi City Stars = World Hope = Kawangware; Eldoret FC = "
+        "Rivatex. Re-Union = Luo United, e o Luo Union fica separado, com 1964 e 1975 (decisão do Guilherme, 26/12). "
+        "Ainda a conferir: Kisumu Telkom = Kisumu Posta; o Eldorado de agosto de 1987 = Eldoret KCC. Nomes com a cidade"
+        " ou o ano: Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).",
+        "Pesquisa de 25/12 aplicada (A1, A3, B1, B2, B5, B8, B9, D1; A2, A4, B3, B4, B6, B7 como nota). Seguem abertos:"
+        " 2005/06, onde Sony e Tusker não fecham e não há fonte; jogos que faltam de 1998 a 2000 e em 2002; 2001 com 8 "
+        "linhas que não fecham (a tabela \"based on known results\" conta os 2 abandonados, que seguem sem valer). "
+        "Dúvidas sem 3ª fonte: Coast Stars x Rivatex de 1999 (abandonado ou 2-1), Re-Union x Coast Stars de 2002 (1-2 "
+        "ou 0-2), Mumias x Kangemi três vezes em 2004/05. 2006/07: os jogos de set. a nov. de 2007 saem com o ano de "
+        "2006 (falta ajuste por linha). 1999: Red Berets e Kisumu All Stars rebaixados pela página, ainda sem a "
+        "situação.",
     ],
     "uga-1": [
         "1968/69 a 1991 pela página \"Various Data 1925-1991\" da RSSSF: quase só a tabela final (1972 e 1973 só com o "
@@ -477,6 +485,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "Gaddafi; Uganda Police FC = Police (Jinja); Kiira Young = Kira Young. Erros de nome do ogol: \"Black Angels\" "
         "(2022/23, o Blacks Power), \"Police Jinja\" (2023/24, o Busoga United), \"Entebbe Young\" (2025/26, o "
         "Entebbe UPPC). Nomes com a cidade: Pamba de Lira (tan-1) e Uganda Police FC (o Police FC da tri-1).",
+        "Pendências de fonte (pesquisa de 25/12/2026) aplicadas em 26/12: os 3 últimos jogos de 2006 entram (leitor "
+        "consertado), placares dados em 2006/07 e 2009/10, W.O. anulado em 2004 (Moyo), artilheiros de 2001, 2004 e "
+        "2007/08 com a 2ª fonte do Kawowo, Kiira Young em Kampala. 2006 e 2006/07 agora fecham com a tabela. Ficam "
+        "abertos: 2004, com as linhas de Mityana UTODA, Mbale Heroes, Ruhinda e Old Timers sem fechar (faltam 2 jogos "
+        "na página); 2002, com 7 jogos sem placar conhecido; e os jogos que faltam em 2000, 2001, 2002 e 2002/03, sem "
+        "outra fonte.",
     ],
     "moz-1": [
         "1976 a 1998/99 pela página de cada temporada da RSSSF: as zonas e a fase final com parte dos jogos; em vários anos "
@@ -497,6 +511,13 @@ PENDENCIAS: dict[str, list[str]] = {
         "ENH (o Vilankulo FC de 2010 a 2013 separado); Migração da Beira x Migração da Namaacha; Matchedje de Maputo x "
         "Matchedje de Mocuba. O ogol chama o FC Lichinga de 2002 a 2005 de \"UP de Niassa\" e troca o mando em 28 "
         "jogos de 2010 a 2026.",
+        "Pesquisa de pendências de fonte (25/12) aplicada em 26/12: 2025 fechada como temporada encerrada pela LMF (A "
+        "Bola); 2004 com o texto corrigido (a Wikipédia pt erra o campeão); 1992 Ferroviário de Maputo x Maxaquene "
+        "corrigido para 0-1 pela versão de 2003 da RSSSF; artilheiros de 2009, 2013 e 2021 com 2 fontes; troca de nome "
+        "do AD Vilankulo em 2021. Edições incompletas passam a contar as tabelas que fecham com os jogos (1980: 2 "
+        "conferidas). Continuam abertos, sem fonte que feche: artilheiro de 2010 e de 2022, rebaixados de 1992 "
+        "(Chingale e Conseng), os 2 gols do Desportivo de Maputo e do Conseng em 1992, o clube do artilheiro de 2012 e "
+        "o Migração.",
     ],
     "tog-1": [
         "1961 a 2000 sem jogos (só 2 jogos do play-off do rebaixamento de 2000). As tabelas finais estão completas só"
@@ -524,6 +545,13 @@ PENDENCIAS: dict[str, list[str]] = {
         " = \"Kakadl FC (Doufelgou)\" e \"Kakadi\" no ogol. Nome com a cidade: Etoile Filante de Lomé (há o de Koutiala "
         "no mli-1). O ogol dá datas erradas: um ano depois em 15 jogos de 2017/18 e semanas antes em 39 de 2023/24. "
         "Ele também dá 0-0 em 13 jogos de 2024/25 que a RSSSF tem com outro placar.",
+        "2011/12: jogos do Flashscore (240; decisão do Guilherme, 26/12/2026), classificação pela tabela da RSSSF. 11 "
+        "das 16 linhas fecham; AS OTR, Gomido, AC Barracuda, Foadan e Okiti não fecham. Quatro placares (GGGOOKHp, "
+        "vDrGH99O, 8juxB4iG, E1idcft0) explicariam as cinco, mas ficam como no Flashscore, com nota no jogo, até "
+        "aparecer uma 3ª fonte (súmula ou jornal da época). Sem fonte: artilheiro 2011/12 (Placca Fessou, só nas "
+        "Wikipédias), 2001 rodadas 4/6/7, 2002 rodadas 16/20, gols do OC Agaza em 2004/05; tentar o Internet Archive "
+        "(estava fora do ar em 25/12). Artilheiros de uma fonte só (2016/17, 2018/19 a 2021, 2024/25, 2025/26, 2004/05,"
+        " 2006/07) esperam a 2ª fonte.",
     ],
     "nig-1": [
         "1966 a 1987 e 1990 só com o campeão (não há página da RSSSF); de 1988 a 2000 só a tabela (1991; 1993, só o "
@@ -540,12 +568,18 @@ PENDENCIAS: dict[str, list[str]] = {
         "confirmação.",
         "Artilheiros: nenhum (COD1-009: a RSSSF só dá o artilheiro em 2013/14 e 2016/17, e a Wikipédia en só de "
         "2023/24 a 2025/26; nenhum ano tem as duas); autores dos gols, nenhum; cartões, nenhum.",
-        "Identidade a conferir: Olympic FC = Secteur 6; Sahel SC = Secteur 7; AS GNN = AS-FNIS; AS FAN = ASFAN; US "
-        "Gendarmerie Nationale = USGN; ASN Nigelec = AS NIGELEC; Alkali Nassara = Nassara AC (Zinder); Tagour "
-        "Provincial Club = Tagour PC; Soniantcha FC = AS Sonintcha; Niima FC = Niima du Manga; o \"AS Douanes "
-        "(Tillabéry)\" de 2004 e 2004/05 = AS Douanes de Niamey; separados o Ader FC (Tahoua) e a JS Ader. Nomes com a"
-        " cidade: AS Douanes de Niamey (mtn-1, gab-1) e AS Police de Niamey (mli-1, ben-1). O ogol erra o ano em "
-        "2016/17 e 2022/23.",
+        "Pesquisa de pendências de fonte (25/12): FENIFOOT como 2ª fonte de 2025/26 (tabela igual; Sahel x USGN da 4ª "
+        "rodada 0-1 na FENIFOOT, fica o 0-2 da RSSSF) e RFI como 2ª fonte do topo de 2010/11 (a 30ª rodada fica sem "
+        "data, com o intervalo 23-24/07/2011; Jangorzo x Alkali 5-1 no Soccerway, fica o 1-1). 1993: 2 pontos por "
+        "vitória confirmado. 2006/07: as posições da página (a tabela pula posições) e o ASAF com 27 jogos, sem pontos."
+        " Identidades confirmadas: Olympic FC = Secteur 6, Sahel SC = Secteur 7, AS GNN = AS-FNIS; seguem: AS FAN = "
+        "ASFAN; US Gendarmerie Nationale = USGN; ASN Nigelec = AS NIGELEC; Alkali Nassara = Nassara AC (Zinder); Tagour"
+        " Provincial Club = Tagour PC; Soniantcha FC = AS Sonintcha; Niima FC = Niima du Manga; o \"AS Douanes "
+        "(Tillabéry)\" de 2004 e 2004/05 = AS Douanes de Niamey; separados o Ader FC (Tahoua) e a JS Ader. Nomes com a "
+        "cidade: AS Douanes de Niamey (mtn-1, gab-1) e AS Police de Niamey (mli-1, ben-1). O ogol erra o ano em 2016/17"
+        " e 2022/23. Artilheiros: nenhum (2023/24 a 2025/26: as fontes divergem nos gols ou só a Wikipédia; 2013/14 sem"
+        " 2ª fonte independente). Sem fonte ainda: jogos de 2001, 2005/06, 2006/07, 2009, 2010, 2010/11 (rodadas 21 a "
+        "26), 2012/13 e a fase final de 2004/05; vice de 2012/13.",
     ],
     "swz-1": [
         "1971 a 1996 pela lista de campeões e pelas poucas páginas de temporada da RSSSF: a tabela final em 1971, "
@@ -575,6 +609,12 @@ PENDENCIAS: dict[str, list[str]] = {
         "2019/20 a 2021/22. O ogol chama o Mhlume Peacemakers de \"Mhlume United\", troca o mando em 8 jogos, põe uma "
         "rodada de 2017/18 no ano seguinte e dá 0-0 em 35 jogos de 2024/25. Nomes com a região: Hellenic (Mangwaneni)"
         " (o Hellenic da rsa-1), Rangers (Shiselweni), Manchester United (Essuatíni).",
+        "Pendências de fonte (pesquisa de 25/12/2026) aplicadas em 26/12: a 2011/12 com os 132 jogos do Soccerway "
+        "(soccerway.py), que fecham com a tabela da RSSSF; 12 jogos de 6 confrontos ficam com mando incerto. "
+        "Artilheiros de 2021/22, 2023/24 e 2025/26 com duas fontes (imprensa e Wikipédia). Continuam abertos: os "
+        "artilheiros de 2011/12, 2012/13, 2020/21, 2022/23 e 2024/25 (uma fonte só ou duvidosos); 1999/00, 2000/01 e "
+        "1971-1996 sem 2ª fonte (o Internet Archive estava fora do ar); e a 2021/22, em que a lista da liga na "
+        "Wikipédia dá 23 gols e o artigo da temporada dá 26.",
     ],
     "bfa-1": [
         "1960/61 a 1997 pela lista de campeões e pelas poucas páginas da RSSSF: só o campeão em 28 edições; a tabela "
@@ -600,6 +640,14 @@ PENDENCIAS: dict[str, list[str]] = {
         "Kouritenga; Commune FC = CF Ouagadougou; Majestic SC de Pô = Majestic SC de Saponé; Sanmatenga FC = SFC Kaya"
         " (o Espoirs de Sanmatenga separado); Stade Yatenga x US Yatenga (fusão, separados). Nomes com a cidade: AS "
         "Douanes de Ouagadougou e AS Police de Ouagadougou.",
+        "Pesquisa de fontes de 25/12/2026 aplicada em 26/12: 2025/26 com o gioscore como 2ª fonte (tabela idêntica, 232"
+        " de 235 jogos; o ogol da temporada não é confiável) e a data de US Forces Armées x AS Sonabel (rodada 10) "
+        "corrigida para 24/11/2025; artilheiros de 2003/04 (Ouédraogo e Kanté, 13) pela decisão do Guilherme. Pista: o "
+        "gioscore tem de 2016/17 a 2024/25 (conferir em outra rodada); os artilheiros da burkftops.html só têm a RSSSF "
+        "e não entram (COD1-009). Para a revisão: o \"JC Boulkiende\" de 1997/98 pode ser o Jeunesse Club de "
+        "Bobo-Dioulasso; vice de 1997/98 deduzido pela vaga na Copa da CAF. Sem fonte (fica como está): jogos que "
+        "faltam de 1997/98 a 2000 (páginas que não fecham), a linha do ASEC Koudougou em 2004/05 e as colunas da tabela"
+        " de 2007/08.",
     ],
     "cpv-1": [
         "1976 a 1997 pela fase nacional da página de cada temporada da RSSSF, com parte dos jogos: em vários anos só "
@@ -616,10 +664,16 @@ PENDENCIAS: dict[str, list[str]] = {
         " en (a página só diz \"lt\"); 1994 com a classificação calculada (as tabelas da página são as da 2ª rodada).",
         "Artilheiros com duas fontes em 10 anos (COD1-009; 2001, 2012, 2015 e 2018 só numa fonte); autores dos gols "
         "só em uns 250 gols (2001, 2005 e finais); cartões, nenhum.",
-        "Identidade a conferir: a \"Académica [Santo Antão]\" de 1997 = Académica do Porto Novo; Desportivo da Praia = "
-        "GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = \"Sanjoanense\" de 2002; "
-        "Juventude do Sal (1976, 1999, 2012). O ogol troca o mando em 13 jogos de 2010 a 2018 e em 2010 põe a "
-        "\"Académica Boa Vista\" nos 7 jogos do Académico do Aeroporto.",
+        "1977 sem página da RSSSF: a final (2-0 e 0-2, 4-3 nos pênaltis para o Mindelense) entrou pela lista de "
+        "campeões da RSSSF e pela federação (fcf.cv/1977/: mando e cidade), sem data; a ida da final de 1991 (0-0) "
+        "também, e a volta da final de 1976 (0-3) tem a fonte \"lista RSSSF + FCF\". Artilheiros com duas fontes em 14 "
+        "anos (2012 e 2015 pela kaapvtops e pela Wikipédia en; 2010 pela kaapvtops e pelo Record; 2018 pela kaapv2018 e"
+        " pela kaapvtops); o de 2001 da Wikipédia (Di) é erro e fica fora. Identidades confirmadas (pesquisa de 25/12):"
+        " Académica [Santo Antão] 1997 = Académica do Porto Novo; Desportivo da Praia = GDC Praia; Desportivo Ribeira "
+        "Brava = CD e GD; Os Sanjoanenses; Juventude do Sal; a \"Académica Boa Vista\" do ogol em 2010 = Académico do "
+        "Aeroporto. O ogol troca o mando em 13 jogos (2010 a 2018): em 10 a Wikipédia en confirma a RSSSF; fica a "
+        "RSSSF. Ainda sem fonte: 2003 Batuque 1-1 Cutelinho (as tabelas fecham com 0-0), 2018 Sporting x Vulcânico "
+        "(28/4, mando), finais de 1981, 1990, 1991, 1993 e 1994 com a FCF divergente, 1994 calculada, 1995 sem vice.",
     ],
     "ben-1": [
         "1969 a 1997 só o campeão, pela lista da RSSSF (beninchamp.html). 1982, 1996 e 1997 têm só a ordem dos "

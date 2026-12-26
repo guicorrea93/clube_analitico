@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 15226 (15214 com placar); **gols:** 33905; **gols com autor:** 3833 (11%); **cartões:** 0.
 - **Clubes:** 81; **artilheiros:** 58 edições com artilheiro (65 linhas, com empates).
 - **Classificação final:** 64 edições; **tabelas publicadas guardadas para conferência:** 1033 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** 1ª divisão argelina (hoje Ligue Professionnelle 1) desde a independência, de 1962/63 a 2025/26. 1962/63 e 1963/64: ligas regionais e fase final. 2019/20 parado pela Covid-19, com o campeão declarado pela federação. Pontos 3-2-1 (vitória, empate, derrota) até 1985/86, 2-1-0 de 1986/87 a 1994/95 e 3-1-0 desde 1995/96.
 
 ## 2. Edições, fontes e regras
@@ -466,6 +466,10 @@ ano_inicio da temporada.
 - 1962/63 e 1963/64: ligas regionais incompletas (1962/63 sem a 1ª fase; 1963/64 só os resultados conhecidos, grupo Leste de Constantine sem números).
 - 2009/10: CA Bordj Bou Arréridj x MC Alger com "derrota para os dois" (o formato do pacote não representa; jogo sem placar).
 - Identidade a conferir: DNC Alger = OC Alger = CS DNC Alger = JH Djazaïr (nome de exibição "DNC Alger"); WKF Collo = Entente Collo; o USM Annaba até 1979 é o Hamra Annaba; "US Constantine" de 1996/97 = US Chaouia; MB Rouissat = Olympique Rouissat (2025/26).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/alg-1.md`):
+
+- RC5-236 (baixa) C data (intervalo errado, D-228) — 1997/98: alg98 l.334: 'Relegation Playoff Group B [Jun 18] !!' (o cabeçalho com o '!!' não foi lido como data e o jogo herdou o intervalo da rodada de cima); o ogol guardado (10688579) dá 1998-06-18, 0-2 | SUGESTÃO: 1998-06-18, s
 
 ## 10. Arquivos e comandos
 

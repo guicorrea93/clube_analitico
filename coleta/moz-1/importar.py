@@ -498,7 +498,10 @@ def gravar(eds: list[dict]) -> None:
                              formato_, d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
                                        + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
-        n_tab = 0 if (e.sem_jogos or e.incompleta) else len(vistas)
+        # (edição com só parte dos jogos: só as tabelas que fecham com os jogos da página, como a Zona Sul e a fase final
+        # de 1980; conferir.preparar)
+        n_tab = 0 if e.sem_jogos else len(vistas) if not e.incompleta else \
+            len({tuple((r["clube"], r["j"], r["pts"]) for r in tb["linhas"]) for tb in p["tabelas"] if tb.get("ok")})
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
                                  (f"campeão {d['campeao']} (RSSSF: {d['camp_txt']}; Wikipédia: {WIKI.get(e.temporada, ('-', ''))[0]})"

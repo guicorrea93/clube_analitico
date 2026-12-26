@@ -51,16 +51,16 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 | 1998 | 8 | 4 (4) | 8 | 0 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
 | 1999 | 20 | 5 (5) | 16 | 0 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
 | 2000 | 17 | 127 (127) | 285 | 0 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
-| 2001 | 15 | 188 (188) | 480 | 2 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
+| 2001 | 15 | 188 (188) | 480 | 0 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
 | 2002 | 15 | 203 (203) | 467 | 0 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
 | 2002/03 | 15 | 196 (196) | 448 | 0 | 0 / 0 | SC Villa | jogos incompletos (só os resultados que a página traz) |
-| 2004 | 16 | 235 (236) | 517 | 256 | 0 / 1 | SC Villa | pontos corridos |
+| 2004 | 16 | 235 (237) | 515 | 256 | 0 / 1 | SC Villa | pontos corridos |
 | 2005 | 15 | 83 (83) | 202 | 0 | 3 / 0 | Uganda Police FC | 3 grupos + grupo do rebaixamento + mata-mata |
-| 2006 | 15 | 209 (212) | 412 | 0 | 0 / 1 | URA FC | pontos corridos |
-| 2006/07 | 17 | 273 (274) | 567 | 0 | 0 / 1 | URA FC | pontos corridos |
+| 2006 | 15 | 212 (212) | 417 | 0 | 1 / 0 | URA FC | pontos corridos |
+| 2006/07 | 17 | 273 (273) | 567 | 0 | 1 / 0 | URA FC | pontos corridos |
 | 2007/08 | 18 | 306 (306) | 638 | 456 | 1 / 0 | KCCA FC | pontos corridos |
 | 2008/09 | 18 | 308 (308) | 645 | 260 | 1 / 0 | URA FC | pontos corridos |
-| 2009/10 | 18 | 306 (307) | 625 | 280 | 0 / 1 | Vipers SC | pontos corridos |
+| 2009/10 | 18 | 306 (306) | 628 | 280 | 0 / 1 | Vipers SC | pontos corridos |
 | 2010/11 | 14 | 182 (182) | 319 | 118 | 1 / 0 | URA FC | pontos corridos |
 | 2011/12 | 15 | 0 (0) | 0 | 0 | 0 / 0 | Express FC | sem jogos (só a tabela final) |
 | 2012/13 | 16 | 240 (240) | 469 | 0 | 1 / 0 | KCCA FC | pontos corridos |
@@ -222,6 +222,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2000
 
+- As marcas de data sem dia na linha de baixo do jogo ("Feb/Mar", "Mar", "Apr") saem da coluna dos autores (não são autores). Os jogos que faltam na página não têm outra fonte (pesquisa de 25/12/2026).
 - jogos incompletos (só os resultados que a página traz)
 - jogos do State House anulados: desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
 - anulado — Iganga Town Council 1-1 State House (2000-02-26): data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo); desistiu com todos os resultados cancelados ("State House FC (Kampala) withdrew and all their results were cancelled"; a campanha até ali: 25 jogos, 19 pontos)
@@ -244,6 +245,9 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2001
 
+- Duas linhas de data sem dia na linha de baixo do jogo ("[Mar/Apr ?]", depois de Iganga x Police, e "[tba]", depois de Military Police x SC Villa) eram lidas como autores de gol e saíram (e o "Apr" de SCOUL x Mbale Heroes, da coluna dos autores).
+- O artilheiro (Hassan Mubiru, Express, 27) tem a 2ª fonte no Kawowo ("The legends: Uganda Super League top scorers since league inception", 16/04/2012, cópia do Internet Archive); a Wikipédia dá 24.
+- Os jogos que faltam na página não têm outra fonte (pesquisa de 25/12/2026).
 - jogos incompletos (só os resultados que a página traz)
 - linha lida como jogo e descartada (clube não reconhecido): oeg01:70 «[reported as x but KCC won or not played]»
 - linha lida como jogo e descartada (clube não reconhecido): oeg01:72 «[reported as x but KCC won or not played]»
@@ -259,6 +263,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2002
 
+- A pesquisa de 25/12/2026 não achou fonte segura para os jogos que faltam na página (entre eles 7 jogos sem placar conhecido): nada entra.
 - jogos incompletos (só os resultados que a página traz)
 - decidido fora de campo — Mbale Heroes KCCA FC (2002-03-17): awarded 0-2; abandoned at 1-2 in 70'
 - decidido fora de campo — Kasese Town Council Mbarara United (2002-04-01): awarded 0-2, originally 1-1, ineligible player Kasese
@@ -278,6 +283,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 ### 2002/03
 
 - Os jogos do Akol FC no returno foram anulados ("all matches Akol in 2nd half of season annulled"): ficam no pacote como anulados, com o placar original na observação; a tabela não os conta.
+- Os jogos que faltam na página não têm outra fonte (pesquisa de 25/12/2026).
 - jogos incompletos (só os resultados que a página traz)
 - linha lida como jogo e descartada (clube não reconhecido): oeg03:427 «Villa to a x win) induced the bus driver and some players not»
 - decidido fora de campo — Express FC Mbale Heroes (2002-12-28): awarded 2-0; Heroes dns
@@ -308,11 +314,14 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2004
 
-- tabela publicada x jogos — oeg04:16: Mityana UTODA tabela [29, 10, 8, 11, 40, 39] jogos [29, 10, 8, 11, 39, 37] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- Moyo Town Council x Mityana UTODA (11/08) foi anulado ("annulled; was awarded 2-0 as Mityana dns"; ver CORRIGE): com isso a linha do Moyo fecha com a tabela (15 jogos, 0-0-15, 9-41).
+- As linhas do Mityana UTODA, Mbale Heroes, Ruhinda FC e Old Timers FC ainda não fecham com a tabela (faltam 2 jogos na página e algum placar difere); a pesquisa de 25/12/2026 não achou fonte que feche: fica a tabela.
+- Os artilheiros (David Kiwanuka, URA, e Robert Ssentongo, Simba, 10; a lista da RSSSF é de 11 de outubro) têm a 2ª fonte no Kawowo (16/04/2012, cópia do Internet Archive); a Wikipédia dá Osborn Mundia (Kinyara), 13.
+- tabela publicada x jogos — oeg04:16: Mityana UTODA tabela [29, 10, 8, 11, 40, 39] jogos [28, 10, 8, 10, 39, 35] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg04:16: Mbale Heroes tabela [29, 6, 11, 12, 20, 34] jogos [28, 5, 11, 12, 18, 34] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg04:16: Ruhinda FC tabela [29, 7, 6, 16, 23, 54] jogos [29, 6, 6, 17, 21, 57] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg04:16: Old Timers FC tabela [29, 3, 9, 17, 24, 53] jogos [27, 3, 9, 15, 24, 49] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg04:16: Moyo Town Council tabela [15, 0, 0, 15, 9, 41] jogos [16, 1, 0, 15, 11, 41] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- corrigido — Moyo Town Council x Mityana UTODA (2004-08-11): a vitória dada ao Moyo (2-0, "Mityana dns") foi anulada ("annulled; was awarded 2-0"); a tabela não conta o jogo (Moyo: 15 jogos, 0-0-15, 9-41)
 - linha lida como jogo e descartada (clube não reconhecido): oeg04:561 «[lost 2 goals from x vs Moyo]»
 - decidido fora de campo — Kinyara Sugar Works Mbale Heroes (2004-04-03): awarded 2-0, Heroes dns
 - decidido fora de campo — Moyo Town Council Ggaba United (2004-04-11): awarded 0-2; originally 1-1; Moyo fielded
@@ -322,7 +331,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 - anulado — Moyo Town Council 2-3 KCCA FC (2004-07-28): annulled
 - anulado — SC Villa 7-0 Moyo Town Council (2004-08-04): annulled
 - anulado — Kinyara Sugar Works 3-0 Moyo Town Council (2004-08-06): annulled
-- decidido fora de campo — Moyo Town Council Mityana UTODA (2004-08-11): annulled; was awarded 2-0 as Mityana dns
+- anulado — Moyo Town Council Mityana UTODA (2004-08-11): annulled; was awarded 2-0 as Mityana dns
 - anulado — Moyo Town Council 2-2 Masaka Local Council (2004-08-15): annulled
 - anulado — TOP TV 3-0 Moyo Town Council (2004-08-20): annulled
 - anulado — Ggaba United 5-1 Moyo Town Council (2004-08-22): annulled
@@ -344,23 +353,19 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2006
 
-- Faltam 3 jogos na página (as linhas do URA, Express, Victors, Kinyara e KB Lions contam um ou dois jogos a mais); a classificação é a tabela.
-- tabela publicada x jogos — oeg06:16: URA FC tabela [28, 19, 8, 1, 47, 13] jogos [27, 18, 8, 1, 46, 13] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg06:16: Express FC tabela [28, 15, 9, 4, 32, 16] jogos [27, 15, 9, 3, 32, 15] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg06:16: Victors FC tabela [28, 14, 7, 7, 28, 20] jogos [27, 13, 7, 7, 26, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg06:16: Kinyara Sugar Works tabela [28, 7, 13, 8, 26, 26] jogos [27, 6, 13, 8, 24, 26] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg06:16: KB Lions tabela [28, 2, 5, 21, 14, 68] jogos [26, 2, 5, 19, 14, 64] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- Os 3 últimos jogos da página (Express 0-1 URA, 12/08; Victors 2-0 KB Lions, dado, 13/08; KB Lions 0-2 Kinyara, dado, sem data) ficavam de fora: a linha do Express x URA traz na coluna da direita o fim da nota do jogo de cima ("Tusker Cup]") e o leitor tomava o "Cup" pelo título da copa. O leitor foi consertado (ler_rsssf.fim_padrao) e a soma dos jogos fecha com a tabela.
 - abandonado/suspenso, sem valer — KCCA FC SC Villa (2006-04-07): abandoned at 2-2 in 85'
 - decidido fora de campo — Super Cubs Masaka Local Council (2006-05-02): awarded 0-2, Super Cubs had no boots
 - abandonado/suspenso, sem valer — Victors FC Express FC (2006-07-07): abandoned at 1-1 just before half-time, referee attacked by spectator
 - decidido fora de campo — Uganda Police FC Simba FC (2006-08-07): awarded 0-2, Police forfeit due to Tusker Cup
-- decidido fora de campo — Uganda Police FC KCCA FC (2006-08-12): awarded 0-2, Police forfeit due to
+- decidido fora de campo — Uganda Police FC KCCA FC (2006-08-12): awarded 0-2, Police forfeit due to Tusker Cup
+- decidido fora de campo — Victors FC KB Lions (2006-08-13): awarded 2-0, KB Lions dns
+- decidido fora de campo — KB Lions Kinyara Sugar Works (s/d): awarded 0-2
 
 ### 2006/07
 
-- Falta 1 jogo na página (Kanoni Mukono United x Mbale Heroes; as duas linhas contam 32 jogos); a classificação é a tabela.
-- tabela publicada x jogos — oeg07:16: Kanoni Mukono United tabela [32, 9, 6, 17, 32, 45] jogos [31, 8, 6, 17, 30, 45] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg07:16: Mbale Heroes tabela [32, 8, 7, 17, 30, 40] jogos [31, 8, 7, 16, 30, 38] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- Mbale Heroes x Kanoni Mukono United (12/07) não foi disputado (o Heroes conseguiu na justiça o bloqueio do estádio) e foi dado ao Kanoni Mukono United por 0-2 (ver CORRIGE): a soma dos jogos fecha com a tabela.
+- corrigido — Mbale Heroes x Kanoni Mukono United (2007-07-12): jogo não disputado (o Mbale Heroes conseguiu na justiça o bloqueio do estádio) e dado ao Kanoni Mukono United por 0-2 ("awarded 0-2, Heroes obtained a court order"); a tabela conta o 0-2 nas linhas dos dois
 - decidido fora de campo — URA FC Simba FC (2006-12-26): awarded 0-2; originally 2-0
 - decidido fora de campo — SC Villa Masaka Local Council (2007-02-28): awarded 2-0, Masaka dns
 - decidido fora de campo — Boroboro Tigers Masaka Local Council (2007-04-21): awarded 2-0, Masaka dns
@@ -368,10 +373,11 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 - decidido fora de campo — Boroboro Tigers Simba FC (2007-06-04): awarded 2-0; abandoned at 1-1 in 71', Simba walked off
 - decidido fora de campo — URA FC Mbale Heroes (2007-06-26): awarded 2-0, Heroes dns
 - decidido fora de campo — URA FC KCCA FC (2007-06-29): awarded 2-0, KCC dns
-- não jogado — Mbale Heroes Kanoni Mukono United (2007-07-12): awarded 0-2, Heroes obtained a court order blocking the stadium
+- decidido fora de campo — Mbale Heroes Kanoni Mukono United (2007-07-12): awarded 0-2, Heroes obtained a court order blocking the stadium
 
 ### 2007/08
 
+- Os artilheiros (Bruno Olobo, Simba, e Brian Omwony, KCC, 15) têm a 2ª fonte no Kawowo (16/04/2012, cópia do Internet Archive); a Wikipédia dá os mesmos 15 gols, mas o Olobo no Police.
 - decidido fora de campo — Victors FC SC Villa (2007-12-05): awarded 2-0; abandoned at 2-1 in injury time due to crowd trouble after a goal by Villa was disallowed
 - decidido fora de campo — Iganga Town Council Ediofe Hills (2008-02-07): awarded 2-0; abandoned at 0-0 in 80'; Ediofe walked off after Iganga were awarded a penalty
 - decidido fora de campo — Ediofe Hills Maroons FC (2008-04-09): awarded 0-2; originally 1-1
@@ -391,14 +397,14 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2009/10
 
-- A tabela tira 3 gols por jogo em que o clube não foi ("3 points and 3 goals deducted for no show"): o SC Villa (6), o Arua Central (6) e o Boroboro Tigers (3); por isso os gols pró da tabela são menores que os dos jogos. Falta 1 jogo na página (Victors x Iganga).
+- A tabela tira 3 gols por jogo em que o clube não foi ("3 points and 3 goals deducted for no show"): o SC Villa (6), o Arua Central (6) e o Boroboro Tigers (3); por isso os gols pró da tabela são menores que os dos jogos.
+- Iganga Town Council x Victors (26/02) foi abandonado no 1-0 (o Victors saiu de campo) e dado ao Iganga por 3-0 (ver CORRIGE): as linhas dos dois fecham com a tabela.
 - tabela publicada x jogos — oeg2010:26: SC Villa tabela [34, 12, 15, 7, 32, 27] jogos [34, 12, 15, 7, 38, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg2010:26: Victors FC tabela [34, 9, 14, 11, 25, 30] jogos [33, 9, 14, 10, 25, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg2010:26: Boroboro Tigers tabela [34, 9, 13, 12, 29, 40] jogos [34, 9, 13, 12, 32, 40] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — oeg2010:26: Iganga Town Council tabela [34, 7, 10, 17, 25, 40] jogos [33, 6, 10, 17, 22, 40] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg2010:26: Arua Municipal Council tabela [34, 5, 6, 23, 20, 72] jogos [34, 5, 6, 23, 26, 72] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
+- corrigido — Iganga Town Council x Victors FC (2010-02-26): jogo abandonado no 1-0 (o Victors saiu de campo) e dado ao Iganga Town Council por 3-0 ("awarded 3-0; abandoned at 1-0, Victors walked off"); a tabela conta o 3-0 nas linhas dos dois
 - decidido fora de campo — URA FC Arua Municipal Council (2009-12-29): awarded 3-0, Arua dns
-- abandonado/suspenso, sem valer — Iganga Town Council Victors FC (2010-02-26): awarded 3-0; abandoned at 1-0, Victors walked off
+- decidido fora de campo — Iganga Town Council Victors FC (2010-02-26): awarded 3-0; abandoned at 1-0, Victors walked off
 - decidido fora de campo — Masaka Local Council Arua Municipal Council (2010-04-10): awarded 3-0, Arua dns
 - decidido fora de campo — URA FC Boroboro Tigers (2010-05-10): awarded 3-0, Boroboro dns
 - decidido fora de campo — SC Villa CRO FC (2010-06-12): awarded 0-3, Villa dns
@@ -426,6 +432,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2014/15
 
+- A tabela soma 3 gols contra ao URA FC e ao Kiira Young pelo jogo da rodada 18 a que não foram ("3 points deducted and 3 goals against added for failure to honour fixtures in round 18"): por isso os gols contra da tabela são maiores que os dos jogos.
 - tabela publicada x jogos — oeg2015:26: URA FC tabela [30, 15, 11, 4, 48, 30] jogos [30, 15, 11, 4, 48, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg2015:26: Kiira Young tabela [30, 9, 7, 14, 33, 39] jogos [30, 9, 7, 14, 33, 36] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - decidido fora de campo — SC Villa Express FC (2014-10-17): awarded 3-0; abandoned at 2-1 in 80' due to crowd trouble
@@ -449,6 +456,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2017/18
 
+- A tabela tira 2 gols pró do SC Villa (violência da torcida na rodada 3) e 1 do Kirinya-Jinja, hoje Busoga United (ofensas da comissão técnica ao árbitro na rodada 8) ("2 points and 2 goals deducted", "1 point and 1 goal deducted"): por isso os gols pró da tabela são menores que os dos jogos.
 - ogol: 230 jogos casados (edição 125163 do ogol, 240 jogos)
 - tabela publicada x jogos — oeg2018:38: SC Villa tabela [30, 16, 9, 5, 28, 12] jogos [30, 16, 9, 5, 30, 12] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg2018:38: Busoga United tabela [30, 12, 8, 10, 30, 27] jogos [30, 12, 8, 10, 31, 27] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
@@ -535,6 +543,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2019/20
 
+- A tabela tira 3 gols pró do Uganda Police FC (33 para 30; não foi ao jogo da rodada 1) e 6 do Proline FC (24 para 18; não foi ao da rodada 3) ("3 points and 3 goals scored deducted for no show"): por isso os gols pró da tabela são menores que os dos jogos.
 - temporada não terminada (pandemia): com mais de 75% dos jogos, o líder, o Vipers, foi declarado campeão
 - ogol: 200 jogos casados (edição 160593 do ogol, 200 jogos)
 - tabela publicada x jogos — oeg2020:26: Uganda Police FC tabela [25, 8, 4, 13, 30, 37] jogos [25, 8, 4, 13, 33, 37] — a Wikipédia traz [24, 7, 4, 13, 28, 36]
@@ -554,6 +563,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2021/22
 
+- A tabela tira 2 gols pró do Onduparaka FC pelo jogo abandonado da rodada 13 ("2 points and 2 goals scored deducted"): por isso os gols pró da tabela são menores que os dos jogos.
 - ogol: 240 jogos casados (edição 166150 do ogol, 240 jogos)
 - tabela publicada x jogos — oeg2022:32: Onduparaka FC tabela [30, 10, 9, 11, 32, 37] jogos [30, 10, 9, 11, 34, 37] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - abandonado/suspenso, sem valer — Onduparaka FC KCCA FC (2021-12-27): abandoned at 2-2 in injury time due to crowd trouble following penalty award to KCCA
@@ -561,6 +571,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2022/23
 
+- A tabela tira gols pró por confusão da torcida ("points and goals deducted"): 2 do Onduparaka FC (antes da temporada, pelo jogo de 06/05/2022 contra o Arua Hill), 2 do SC Villa (rodada 7) e 3 do Busoga United (rodada 8): por isso os gols pró da tabela são menores que os dos jogos.
 - ogol: 210 jogos casados (edição 184043 do ogol, 210 jogos)
 - tabela publicada x jogos — oeg2023:42: SC Villa tabela [28, 17, 3, 8, 27, 20] jogos [28, 17, 3, 8, 29, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — oeg2023:42: Busoga United tabela [28, 9, 4, 15, 18, 40] jogos [28, 9, 4, 15, 21, 40] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -581,6 +592,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 
 ### 2025/26
 
+- A tabela tira 3 gols pró do Buhimba United Saints (16 para 13; não foi ao jogo da rodada 28: "3 points and 3 goals deducted because of their no show"): por isso os gols pró da tabela são menores que os dos jogos.
 - ogol: 240 jogos casados (edição 205944 do ogol, 240 jogos)
 - tabela publicada x jogos — oeg2026:32: Buhimba United Saints tabela [30, 4, 3, 23, 13, 66] jogos [30, 4, 3, 23, 16, 66] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - decidido fora de campo — Kitara FC Vipers SC (2025-10-04): awarded 3-0; Vipers dns because of dispute over new league format

@@ -181,9 +181,10 @@ _POR["2021"].obs = ("o play-off do rebaixamento (o 12º, o 13º e o 14º) não f
                     "Maputo desistiram e caíram, e a federação manteve o Matchedje de Mocuba")
 _POR["2024"].obs = ("ninguém caiu: o Textáfrica, último, ficou na 1ª divisão com a saída do Brera Tchumene (\"Textáfrica were "
                     "initially relegated but later reprieved due to the withdrawal of Brera Tchumene\")")
-_POR["2025"].obs = ("temporada parada em 18 de dezembro por falta de dinheiro (\"championship stopped on Dec 18 for "
-                    "financial reasons; remaining matches not played\"), com 158 dos 182 jogos; a tabela da página é a "
-                    "final, com o UD Songo campeão")
+_POR["2025"].obs = ("temporada encerrada pela LMF em 18 de dezembro, depois da 24ª rodada de 26, por falta de dinheiro "
+                    "(\"championship stopped on Dec 18 for financial reasons; remaining matches not played\"; A Bola, "
+                    "19/12/2025), com 158 dos 182 jogos; a tabela da página é a final, com o UD Songo campeão e o "
+                    "Textáfrica, o Desportivo de Nacala e o Desportivo da Matola rebaixados")
 
 # 2 pontos por vitória até 1994 (as tabelas de 1976 a 1994 fecham com 2; as de 1995 em diante, com 3)
 for _x in EDICOES:

@@ -1,7 +1,8 @@
 """Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/tog-1/wikipedia/en_<temporada>.txt: só
 2016/17, 2017/18, 2018/19 e 2022/23 têm artigo). A lista de campeões vem do artigo da liga em inglês ("Togolese
 Championnat National", seção "Previous winners", que cita a RSSSF): 2ª fonte do campeão. Os artilheiros com duas fontes
-vêm da lista "Top goalscorers" do mesmo artigo e da página da RSSSF da temporada.
+vêm da lista "Top goalscorers" do mesmo artigo e da página da RSSSF da temporada, ou de uma delas e do togofoot ou do
+Flashscore (pesquisa de pendências de fonte de 25/12/2026: ARTILHEIROS_OUTRAS).
 """
 from __future__ import annotations
 
@@ -102,19 +103,31 @@ def campeoes() -> dict[str, tuple[str, str]]:
 
 
 # artilheiros com duas fontes (COD1-009: só os de duas fontes): a lista "Top goalscorers" do artigo da liga na Wikipédia
-# en e o "Topscorer" da página da RSSSF da temporada, com o mesmo jogador, clube e gols. Ficam de fora 2004/05 e 2006/07
-# (sem os gols nas duas), 2001 (só a RSSSF, até 8 de agosto), 2017/18 (só a RSSSF: Koudagba Kossi, ASC Kara, 18) e
-# 2011/12, 2016/17, 2021/22, 2022/23 e 2023/24 (só a Wikipédia)
+# en e o "Topscorer" da página da RSSSF da temporada, com o mesmo jogador, clube e gols (ARTILHEIROS_2), ou uma delas e
+# outra fonte (ARTILHEIROS_OUTRAS, pesquisa de pendências de fonte de 25/12/2026). Ficam de fora 2004/05 e 2006/07 (sem
+# os gols nas duas), 2001 (só a RSSSF, até 8 de agosto) e 2011/12 e 2016/17 (só a Wikipédia)
 ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     # rótulo da Wikipédia: (temporada, [(jogador, clube)], gols, página da RSSSF)
     "2000": ("2000", [("Mohamed Dini", "OC Agaza")], 8, "togo00"),
     "2012–13": ("2013", [("Saibou Badarou", "AS OTR")], 14, "togo2013"),
 }
+# artilheiros com duas fontes, uma delas fora da RSSSF e da Wikipédia (togofoot, Flashscore): temporada -> (jogador,
+# clube, gols, fonte, rótulo da Wikipédia en para conferir, gols que a Wikipédia en dá). 2023/24: a Wikipédia en dá 15
+# (Bruno Avotor, OTR); o togofoot (J30) e o Flashscore dão 18, que fica, com a nota na fonte. 2017/18: a Wikipédia en não
+# tem a temporada; a 2ª fonte do "Topscorer" da RSSSF é o togofoot (outro artigo dele dá 13)
+ARTILHEIROS_OUTRAS: dict[str, tuple[str, str, int, str, str | None, int | None]] = {
+    "2017/18": ("Koudagba Kossi", "ASC Kara", 18,
+                "RSSSF (togo2018) e togofoot (d1-asck-un-parcours-de-champion; outro artigo do togofoot dá 13)", None, None),
+    "2021/22": ("Abdoul Razak Coulibaly", "ASC Kara", 14, "Wikipédia (en) e togofoot (08/11/2022)", "2021–22", 14),
+    "2022/23": ("Justin Yéré Barowheou", "ASKO Kara", 17, "Wikipédia (en) e togofoot (05/06/2023)", "2022–23", 17),
+    "2023/24": ("Bruno Kokou Avotor", "AS OTR", 18,
+                "togofoot (J30, 08/07/2024) e Flashscore; a Wikipédia (en) dá 15", "2023–24", 15),
+}
 
 
 def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
-    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo rótulo e mesmos gols):
-    temporada -> [(jogador, clube, gols, fonte)]."""
+    """Artilheiros de ARTILHEIROS_2 e de ARTILHEIROS_OUTRAS (duas fontes), conferidos com a lista da Wikipédia en (mesmo
+    rótulo e os gols anotados): temporada -> [(jogador, clube, gols, fonte)]."""
     arq = arquivo("liga")
     if not arq.exists() or not ARTILHEIROS_2:
         return {}
@@ -131,6 +144,10 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     for rot, (temp, jogs, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)") for jog, clu in jogs]
+    for temp, (jog, clu, gols, fonte, rot, gols_w) in ARTILHEIROS_OUTRAS.items():
+        if rot:
+            assert wiki.get(rot) == gols_w, (rot, wiki.get(rot), gols_w)
+        saida[temp] = [(jog, clu, gols, fonte)]
     return saida
 
 

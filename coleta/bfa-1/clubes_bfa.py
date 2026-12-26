@@ -12,8 +12,10 @@
   Comoé = USM Banfora ("USCO  Union Sportive des Miniers de Banfora", 2002); AS Koupèla = AS Kouritenga ("AS Koupèla
   aka AS Kourittenga", 2009/10); Commune FC = CF Ouagadougou ("CFO"); Majestic SC de Pô = Majestic SC (Saponé) (o mesmo
   nome, em temporadas seguidas; a página não diz da mudança).
+- Identidades conferidas na pesquisa de fontes de 25/12/2026: confirmadas o Majestic SC de Pô = o de Saponé (Burkina24,
+  11/12/2017) e o AS Kouritenga = AS Koupèla; com confiança média, ASFA-Yennenga = Jeanne d'Arc e USFA = ASFAN.
 - Siglas que dependem do ano: "JCB" é o JC Boulkiende (Koudougou) em 1997/98 (a tabela da poule B) e o Jeunesse Club de
-  Bobo-Dioulasso nos outros anos; o "USC Ouagadougou" de 1998/99 (sigla USCO nos jogos) é o US Comoé (os 12 de 2000 são
+  Bobo-Dioulasso nos outros anos (o de 1997/98 pode ser o Jeunesse Club: fica para a revisão, ver explicacoes.py); o "USC Ouagadougou" de 1998/99 (sigla USCO nos jogos) é o US Comoé (os 12 de 2000 são
   os de 1998/99 sem o Boulgou, rebaixado, e com o USO, promovido; em 2000 a tabela dá "US de la Comoé (Banfora)
   [USCO]"); o "Bongo Sports (Bobo-Dioulasso)" de 1997/98 é o Bobo Sport (não há outro clube com o nome; a copa da mesma
   página: "Bobo Sports (Dioulasso)"); "UFSA" (1997/98) é o USFA digitado errado; "ASFA" sozinho, entre parênteses

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 8108 (8057 com placar); **gols:** 18432; **gols com autor:** 4924 (27%); **cartões:** 0.
 - **Clubes:** 90; **artilheiros:** 5 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 878 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** 1ª divisão sul-africana na linha que a RSSSF e a imprensa contam: NPSL (1971 a 1984), NSL (1985 a 1995) e Premier Soccer League (desde 1996/97). Sem as ligas separadas por raça do apartheid (NFL dos brancos, SASL/FPL), a NPSL paralela depois de 1985 e o torneio de transição de 1996. Pontos 2-1-0 (vitória, empate, derrota) até 1994 e 3-1-0 desde 1995.
 
 ## 2. Edições, fontes e regras
@@ -336,6 +336,10 @@ ano_inicio da temporada.
 - Rebaixamento pelos desempates de acesso (2004/05 a 2025/26) marcado à mão (o 15º que não está na 1ª divisão do ano seguinte); clubes que saíram por venda da vaga, fusão ou redução da liga ficam sem marca.
 - Autores dos gols só onde a RSSSF traz; artilheiros de poucas temporadas (contagem dos gols com autor). Fonte que resolveria: o ogol jogo a jogo (2005/06 em diante).
 - Identidade a conferir: Cape Town Spurs = Ajax Cape Town (fusão de 1999 e volta ao nome em 2020); SuperSport United = Pretoria City = Albany City; Free State Stars = Qwa Qwa Stars = Score Stars = Fairway Stars (D-66 b); Durban Bush Bucks (até 1987) x Bush Bucks de Umtata (desde 1988); Mpumalanga Black Aces = Witbank Aces = Total Aces.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/rsa-1.md`):
+
+- RC5-235 (media) C data (regressão do ccb16f58) — 1998/99: zaf99 l.135-140: 'Round 10 [Oct 24,25]' / 'Swallows 2-2 Cosmos [abandoned at 0-2 in 78' due to lightning;' / 'Amazulu 4-2 Santos  replayed Nov 4]': o 'replayed Nov 4' fecha a nota do jogo de cima, que foi rejogado (2-2) 
 
 ## 10. Arquivos e comandos
 

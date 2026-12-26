@@ -6,6 +6,10 @@
 - ANULA_CLUBE: clube que saiu com os resultados anulados: temporada -> (clube, motivo).
 - TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
 - EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
+- OBS_JOGO: observação de um jogo, pela fonte: (temporada, fonte_id) -> texto (2011/12: os placares do Flashscore que não
+  fecham com a tabela da RSSSF).
+- NOTAS_PESQUISA: as notas da pesquisa de pendências de fonte de 25/12/2026 (Flashscore, artilheiros, o que ficou sem
+  fonte), somadas às EXPLICACOES.
 """
 from __future__ import annotations
 
@@ -75,3 +79,62 @@ EXPLICACOES: dict[str, list[str]] = {
              "Gomido e com o Etoile Filante), com \"awarded revoked by CAS in Feb 2010\": valem os placares de campo, como "
              "na tabela final (ver CORRIGE)."],
 }
+
+# ---------------------------------------------------------------- pesquisa de pendências de fonte (25/12/2026)
+# 2011/12: os jogos do Flashscore (flashscore.py; decisão do Guilherme, 26/12/2026: importar com a divergência
+# registrada, a classificação pela tabela da RSSSF). Os quatro jogos cujo placar, trocado, faz as cinco linhas que não
+# fecham (AS OTR, Gomido, AC Barracuda, Foadan e Okiti) fecharem com a tabela (hipótese da pesquisa, sem prova: não
+# aplicada; fica o placar do Flashscore, com a nota no jogo). OBS_JOGO: (temporada, fonte_id) -> observação do jogo
+_FS_HIP = ("a tabela da RSSSF não fecha com este placar (a hipótese é {p}): com 1-1 em Gomido x AS Douane, 0-1 em AS "
+           "Togo-Port x AS Douane, 0-2 em Foadan x AS Douane e 3-0 em Okiti x Foadan, as linhas do AS OTR (então AS "
+           "Douane), do Gomido, do AC Barracuda (então AS Togo-Port), do Foadan e do Okiti fechariam (hipótese da pesquisa "
+           "de 25/12/2026, sem 3ª fonte: não aplicada); fica o placar do Flashscore{x}")
+_FS_GOMIDO = "; o Flashscore põe o Gomido mandante nos dois jogos com o AS Douane"
+OBS_JOGO: dict[tuple[str, str], str] = {
+    ("2011/12", "flashscore:GGGOOKHp"): _FS_HIP.format(p="1-1", x=_FS_GOMIDO),
+    ("2011/12", "flashscore:vDrGH99O"): _FS_HIP.format(p="0-1", x=""),
+    ("2011/12", "flashscore:8juxB4iG"): _FS_HIP.format(p="0-2", x=""),
+    ("2011/12", "flashscore:E1idcft0"): _FS_HIP.format(p="3-0", x=""),
+}
+_UMA_FONTE = "Artilheiro de uma fonte só (não entra no pacote): {t}."
+_SEM_FONTE = "Sem fonte achada na pesquisa de 25/12/2026 (o Internet Archive estava fora do ar): {t}."
+NOTAS_PESQUISA: dict[str, list[str]] = {
+    "2011/12": ["Jogos do Flashscore (decisão do Guilherme, 26/12/2026): a página da RSSSF (togo2012) só traz a tabela "
+                "final, que continua a classificação (Dynamic Togolais campeão, AS Douane, hoje AS OTR, vice). Os 240 jogos "
+                "(34 rodadas no Flashscore, de 22/10/2011 a 21/10/2012) são do feed da página de resultados do Flashscore "
+                "(132 no HTML e o resto nas duas páginas seguintes do feed, com o cabeçalho x-fsign), guardado em "
+                "data/coleta/tog-1/flashscore/ (flashscore.py). O Etoile Filante e o US Masséda, que desistiram "
+                "(\"WITHDREW\"), não têm jogos no Flashscore nem números na tabela.",
+                "Divergência que fica: 11 das 16 linhas da tabela da RSSSF fecham com os jogos do Flashscore; não fecham AS "
+                "OTR (então AS Douane), Gomido, AC Barracuda (então AS Togo-Port), Foadan e Okiti. Quatro placares, "
+                "trocados, fazem as cinco fecharem (hipótese da pesquisa de 25/12, sem prova; não aplicada): Gomido 3-0 AS "
+                "Douane (flashscore:GGGOOKHp) com 1-1, AS Togo-Port 1-0 AS Douane (vDrGH99O) com 0-1, Foadan 2-0 AS Douane "
+                "(8juxB4iG) com 0-2 e Okiti 1-0 Foadan (E1idcft0, 20ª rodada) com 3-0. O Flashscore põe o Gomido mandante "
+                "nos dois jogos com o AS Douane. Fica o placar do Flashscore, com a nota no jogo; a classificação é a da "
+                "tabela.",
+                _SEM_FONTE.format(t="o artilheiro (Euloge Placca Fessou, OC Agaza, 19 gols, só nas Wikipédias)")],
+    "2016/17": ["Flashscore (2ª fonte, pesquisa de 25/12/2026): os 182 jogos com o mesmo placar da RSSSF; 22 com outra "
+                "data, fica a da RSSSF. Nas outras temporadas conferidas no Flashscore (2009, 2013 e 2014) nada muda.",
+                _UMA_FONTE.format(t="Ashraf Agoro (Unisport de Sokodé), 13 gols, só a Wikipédia en dá os gols")],
+    "2017/18": ["Artilheiro com duas fontes: Koudagba Kossi (ASC Kara), 18 gols (RSSSF e togofoot, "
+                "https://togofoot.tg/d1-asck-un-parcours-de-champion/; outro artigo do togofoot dá 13)."],
+    "2018/19": [_UMA_FONTE.format(t="Koudagba Kossi, 11 gols")],
+    "2019/20": [_UMA_FONTE.format(t="Yéré e Akakpo, 7 gols cada")],
+    "2021": [_UMA_FONTE.format(t="Nane Richard, 14 gols")],
+    "2021/22": ["Artilheiro com duas fontes: Abdoul Razak Coulibaly (ASC Kara), 14 gols (Wikipédia en e togofoot de "
+                "08/11/2022)."],
+    "2022/23": ["Artilheiro com duas fontes: Justin Yéré Barowheou (ASKO Kara), 17 gols (Wikipédia en e togofoot de "
+                "05/06/2023)."],
+    "2023/24": ["Artilheiro com duas fontes: Bruno Kokou Avotor (AS OTR), 18 gols (togofoot, resumo da 30ª rodada de "
+                "08/07/2024, https://togofoot.tg/d1-lonato-j30-recapitulatif-resultats-buteurs-et-classement-2/, e "
+                "Flashscore); a Wikipédia en dá 15."],
+    "2024/25": [_UMA_FONTE.format(t="Akoro Bilali, 12 gols")],
+    "2025/26": [_UMA_FONTE.format(t="Souleymane Coulibaly, 13 gols")],
+    "2004/05": [_UMA_FONTE.format(t="Koumaï Madjabaou (AS Douane), sem os gols"),
+                _SEM_FONTE.format(t="os gols do OC Agaza na poule A")],
+    "2006/07": [_UMA_FONTE.format(t="Mawuli Houedakor (Togo Telecom), sem os gols")],
+    "2001": [_SEM_FONTE.format(t="as rodadas 4, 6 e 7 da 1ª fase")],
+    "2002": [_SEM_FONTE.format(t="os resultados que faltam nas rodadas 16 e 20")],
+}
+for _t, _ns in NOTAS_PESQUISA.items():
+    EXPLICACOES.setdefault(_t, []).extend(_ns)

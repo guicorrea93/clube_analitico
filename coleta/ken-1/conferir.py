@@ -84,7 +84,12 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "data", "nota", "oficial", "obs", "inverte")})
+            if c.get("inverte"):   # mando invertido na página: mandante, visitante e placar trocados (no jogo lido também)
+                x = jg["j"]
+                jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
+                x.mandante, x.visitante, x.gm, x.gv = x.visitante, x.mandante, x.gv, x.gm
+                x.gm_of, x.gv_of, x.pen_m, x.pen_v = x.gv_of, x.gm_of, x.pen_v, x.pen_m
             if c.get("oficial", 0) is None:   # resultado dado que não valeu: fica o placar de campo
                 jg["j"].gm_of = jg["j"].gv_of = None
                 jg["j"].especial = jg["esp"] = ""
@@ -152,9 +157,10 @@ def preparar(e: Edicao) -> dict:
         tabelas.append({"t": t, "linhas": linhas, "fonte": t.secao[1:] if t.secao.startswith("@") else pag0,
                         "desempate": desempate, "parcial": parcial})
     # zonas sem marca nos jogos (a página lista as rodadas juntas): o grupo sai da tabela de cada zona
+    # (só as tabelas da 1ª fase: os grupos da fase final de 2003/04, o torneio de 8 clubes, davam grupo a jogos da liga)
     zonas: dict[str, set] = {}
     for tb in tabelas:
-        if tb["t"].grupo and tb["t"].grupo != "Interzonal" and len(tb["linhas"]) >= 3:
+        if tb["t"].grupo and tb["t"].grupo != "Interzonal" and len(tb["linhas"]) >= 3 and tb["t"].fase == "":
             zonas.setdefault(tb["t"].grupo, set()).update(r["clube"] for r in tb["linhas"] if r["clube"])
     if len(zonas) >= 2 and not any(set(a) & set(b) for k1, a in zonas.items() for k2, b in zonas.items() if k1 < k2):
         for jg in jogos:

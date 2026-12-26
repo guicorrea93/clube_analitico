@@ -9,6 +9,8 @@ Fontes, na ordem em que entram:
 - Wikipédia: a lista de campeões do artigo en "Ligue 1 (Burkina Faso)" (2ª fonte do campeão) e o palmarès do artigo fr
   "Championnat du Burkina Faso de football" (3ª), e as tabelas dos artigos de temporada em inglês e em francês (3ª
   fonte da tabela).
+- gioscore: 2ª fonte da 2025/26 (o ogol dessa temporada não é confiável), conferido à mão na pesquisa de fontes de
+  25/12/2026; entra pelas explicações e pelo CORRIGE (explicacoes.py), não é lido aqui.
 
 Uso: python coleta/bfa-1/importar.py
 """
@@ -684,9 +686,17 @@ def relatorio(eds: list[dict]) -> None:
               "ou a lista de participantes; 1997/98 com parte dos jogos; a temporada inteira de 1998/99 em diante, com "
               "resultados sem placar em 1998/99 e 2000); ogol (Liga da Burkina Faso: os jogos de 2014/15 a 2025/26, menos "
               "a 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do "
-              "campeão, o palmarès do fr, e as tabelas dos artigos de temporada en e fr, 3ª fonte).", "",
+              "campeão, o palmarès do fr, e as tabelas dos artigos de temporada en e fr, 3ª fonte); gioscore (2ª fonte "
+              "da 2025/26, conferido à mão na pesquisa de fontes de 25/12/2026: o ogol dessa temporada não é "
+              "confiável).", "",
+              "**Pistas da pesquisa de fontes de 25/12/2026 (não aplicadas):** o gioscore tem também de 2016/17 a "
+              "2024/25 (para outra rodada de conferência); a lista `burkftops.html` da RSSSF traz os artilheiros de 13 "
+              "anos que o pacote não tem, mas só ela (uma fonte): não entram (COD1-009).", "",
               "**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista "
-              "de títulos e pelas notas das páginas. Regras em `coleta/bfa-1/clubes_bfa.py`.", "",
+              "de títulos e pelas notas das páginas. Regras em `coleta/bfa-1/clubes_bfa.py`. Identidades conferidas na "
+              "pesquisa de fontes de 25/12/2026: confirmadas o Majestic SC de Pô = o de Saponé (Burkina24, 11/12/2017) "
+              "e o AS Kouritenga = AS Koupèla; com confiança média, ASFA-Yennenga = Jeanne d'Arc e USFA = ASFAN; a "
+              "dúvida JC Boulkiende x Jeunesse Club (1997/98) fica para a revisão.", "",
               "**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 3 pontos "
               "por vitória, 2 por empate e 1 por derrota de 1988/89 a 1992/93). Jogo com só o vencedor conhecido "
               "(\"bt\", \"lt\") entra sem placar; empate sem placar (\"drw\") entra sem placar, com o resultado especial "

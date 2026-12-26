@@ -964,14 +964,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0182,2010/11,Fase única,,29,2011-07-16,,Olympic FC,AS Police de Niamey,0,1,,,,,,,RSSSF,rsssf:niger2011:359,,
 2010-11-0183,2010/11,Fase única,,29,2011-07-16,,Racing FC de Boukoki,Jangorzo FC,0,1,,,,,,,RSSSF,rsssf:niger2011:360,,
 2010-11-0184,2010/11,Fase única,,29,2011-07-16,,Malbaza FC,AS Douanes de Niamey,0,3,,,awd,,,,RSSSF,rsssf:niger2011:361,,decidido fora de campo; awarded 0-3
-2010-11-0185,2010/11,Fase única,,30,,,US Gendarmerie Nationale,Olympic FC,0,0,,,,,,,RSSSF,rsssf:niger2011:364,,
-2010-11-0186,2010/11,Fase única,,30,,,AS Police de Niamey,Malbaza FC,3,0,,,awd,,,,RSSSF,rsssf:niger2011:365,,decidido fora de campo; awarded 3-0
-2010-11-0187,2010/11,Fase única,,30,,,Jangorzo FC,Alkali Nassara,1,1,,,,,,,RSSSF,rsssf:niger2011:366,,
-2010-11-0188,2010/11,Fase única,,30,,,AS Douanes de Niamey,Racing FC de Boukoki,2,3,,,,,,,RSSSF,rsssf:niger2011:367,,
-2010-11-0189,2010/11,Fase única,,30,,,Akokana FC,Urana FC,1,2,,,,,,,RSSSF,rsssf:niger2011:368,,
-2010-11-0190,2010/11,Fase única,,30,,,Ader FC,Dan Kassawa FC,0,0,,,,,,,RSSSF,rsssf:niger2011:369,,
-2010-11-0191,2010/11,Fase única,,30,,,Sahel SC,AS FAN,0,1,,,,,,,RSSSF,rsssf:niger2011:370,,
-2010-11-0192,2010/11,Fase única,,30,,,AS GNN,ASN Nigelec,0,1,,,,,,,RSSSF,rsssf:niger2011:371,,
+2010-11-0185,2010/11,Fase única,,30,,,US Gendarmerie Nationale,Olympic FC,0,0,,,,,,,RSSSF,rsssf:niger2011:364,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
+2010-11-0186,2010/11,Fase única,,30,,,AS Police de Niamey,Malbaza FC,3,0,,,awd,,,,RSSSF,rsssf:niger2011:365,,decidido fora de campo; awarded 3-0; data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
+2010-11-0187,2010/11,Fase única,,30,,,Jangorzo FC,Alkali Nassara,1,1,,,,,,,RSSSF,rsssf:niger2011:366,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet); Soccerway 5-1; fica o 1-1
+2010-11-0188,2010/11,Fase única,,30,,,AS Douanes de Niamey,Racing FC de Boukoki,2,3,,,,,,,RSSSF,rsssf:niger2011:367,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
+2010-11-0189,2010/11,Fase única,,30,,,Akokana FC,Urana FC,1,2,,,,,,,RSSSF,rsssf:niger2011:368,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
+2010-11-0190,2010/11,Fase única,,30,,,Ader FC,Dan Kassawa FC,0,0,,,,,,,RSSSF,rsssf:niger2011:369,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
+2010-11-0191,2010/11,Fase única,,30,,,Sahel SC,AS FAN,0,1,,,,,,,RSSSF,rsssf:niger2011:370,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
+2010-11-0192,2010/11,Fase única,,30,,,AS GNN,ASN Nigelec,0,1,,,,,,,RSSSF,rsssf:niger2011:371,,data entre 23/07/2011 e 24/07/2011 (RFI: a 30ª rodada foi disputée les 23 et 24 juillet)
 2011-12-0001,2011/12,Fase única,,1,2011-12-17,,Akokana FC,Urana FC,2,0,,,,,,,RSSSF,rsssf:niger2012:45,,
 2011-12-0002,2011/12,Fase única,,1,2011-12-17,,AS Police de Niamey,Zumunta AC,0,1,,,,,,,RSSSF,rsssf:niger2012:46,,
 2011-12-0003,2011/12,Fase única,,1,2011-12-17,,Olympic FC,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger2012:47,,
@@ -3597,7 +3597,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-26-0028,2025/26,Fase única,,4,2025-11-08,,Tagour Provincial Club,Liberté FC,2,2,,,,,,,RSSSF,rsssf:niger2026:91,,
 2025-26-0029,2025/26,Fase única,,4,2025-11-08,,AS FAN,ASN Nigelec,0,0,,,,,,,RSSSF,rsssf:niger2026:92,,
 2025-26-0030,2025/26,Fase única,,4,2025-11-08,,Espoir FC,AS Police de Niamey,0,2,,,,,,,RSSSF,rsssf:niger2026:93,,
-2025-26-0031,2025/26,Fase única,,4,2025-11-09,,Sahel SC,US Gendarmerie Nationale,0,2,,,,,,,RSSSF,rsssf:niger2026:95,,
+2025-26-0031,2025/26,Fase única,,4,2025-11-09,,Sahel SC,US Gendarmerie Nationale,0,2,,,,,,,RSSSF,rsssf:niger2026:95,,"FENIFOOT 0-1; fica o 0-2 da RSSSF, que fecha a tabela"
 2025-26-0032,2025/26,Fase única,,4,2025-11-09,,Olympic FC,AS UAM,0,1,,,,,,,RSSSF,rsssf:niger2026:96,,
 2025-26-0033,2025/26,Fase única,,5,2025-11-14,,US Gendarmerie Nationale,AS Renaissance,4,1,,,,,,,RSSSF,rsssf:niger2026:100,,
 2025-26-0034,2025/26,Fase única,,5,2025-11-15,,ASN Nigelec,AS Douanes de Niamey,2,0,,,,,,,RSSSF,rsssf:niger2026:102,,

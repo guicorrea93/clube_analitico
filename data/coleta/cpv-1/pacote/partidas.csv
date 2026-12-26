@@ -4,7 +4,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0003,1976,Semifinal,,,1976-06-19,,Juventude do Sal,CS Mindelense,0,2,,,,,,,RSSSF,rsssf:kaapv76:28,,
 1976-0004,1976,Semifinal,,,1976-06-19,,Boavista da Praia,Botafogo de São Filipe,0,0,,,,,,,RSSSF,rsssf:kaapv76:29,,
 1976-0005,1976,Final,,,1976-06-27,,CS Mindelense,Botafogo de São Filipe,0,0,,,,,,,RSSSF,rsssf:kaapv76:34,,
-1976-0006,1976,Final,,,1976-07-04,,Botafogo de São Filipe,CS Mindelense,0,3,,,,,,,RSSSF,rsssf:kaapv76:37,,
+1976-0006,1976,Final,,,1976-07-04,,Botafogo de São Filipe,CS Mindelense,0,3,,,,,,,RSSSF,rsssf:kaapv76:37,,"placar da lista de campeões da RSSSF e da federação (a página só diz ""lt"")"
+1977-0001,1977,Final,,,,,CS Mindelense,Sporting da Praia,2,0,,,,,Mindelo,,RSSSF,rsssf:kaapvchamp:51 fcf:1977 (https://fcf.cv/1977/),,"1ª mão da final, sem data: lista de campeões da RSSSF (""2-0 0-2"") e federação (mando e cidade)"
+1977-0002,1977,Final,,,,,Sporting da Praia,CS Mindelense,2,0,3,4,,,Praia,,RSSSF,rsssf:kaapvchamp:51 fcf:1977 (https://fcf.cv/1977/),,"2ª mão da final, sem data: lista de campeões da RSSSF (""2-0 0-2 [4-3 pen]"") e federação (mando, cidade e os pênaltis, 4-3 para o Mindelense); a Wikipédia pt também"
 1980-0001,1980,Final,,,1980-09-14,,Botafogo de São Filipe,CS Mindelense,2,1,,,,,,,RSSSF,rsssf:kaapv80:19,,aet (1-1 after 90')
 1981-0001,1981,Final,,,,,CS Mindelense,Botafogo de São Filipe,0,0,,,,,,,RSSSF,rsssf:kaapv81:21,,
 1981-0002,1981,Final,,,1981-07-12,,Botafogo de São Filipe,CS Mindelense,0,2,,,,,,,RSSSF,rsssf:kaapv81:25,,
@@ -39,7 +41,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-0002,1989,Semifinal,,,,,CS Mindelense,Académica do Mindelo,1,1,,,,,,,RSSSF,rsssf:kaapv89:24,,
 1990-0001,1990,Final,,,,,Desportivo da Praia,CS Mindelense,1,2,,,,,,,RSSSF,rsssf:kaapv90:21,,
 1990-0002,1990,Final,,,,,CS Mindelense,Desportivo da Praia,1,0,,,,,,,RSSSF,rsssf:kaapv90:24,,
-1991-0001,1991,Final,,,1991-08-04,,Sporting da Praia,Desportivo Ribeira Brava,1,0,,,,,,,RSSSF,rsssf:kaapv91:19,,
+1991-0001,1991,Final,,,,,Sporting da Praia,Desportivo Ribeira Brava,0,0,,,,,Praia,,RSSSF,rsssf:kaapvchamp:65 fcf:1991 (https://fcf.cv/1991/),,"1ª mão da final, sem data: lista de campeões da RSSSF (""0-0 1-0"") e federação (mando e cidade)"
+1991-0002,1991,Final,,,1991-08-04,,Sporting da Praia,Desportivo Ribeira Brava,1,0,,,,,,,RSSSF,rsssf:kaapv91:19,,
 1992-0001,1992,Final,,,,,CS Mindelense,CD Travadores,0,0,,,,,,,RSSSF,rsssf:kaapv92:20,,
 1992-0002,1992,Final,,,,,CD Travadores,CS Mindelense,1,1,,,,,,,RSSSF,rsssf:kaapv92:23,,
 1993-0001,1993,Semifinal,,,,,CS Mindelense,Académica do Sal,0,2,,,,,,,RSSSF,rsssf:kaapv93:19,,

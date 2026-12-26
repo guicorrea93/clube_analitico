@@ -2,7 +2,8 @@
 o fr_<temporada>.txt, em francês, com o modelo "Foot classement"). A lista de campeões vem do artigo da liga em inglês
 ("Ligue 1 (Burkina Faso)", seção "Previous winners": 2ª fonte do campeão) e o palmarès do artigo em francês
 ("Championnat du Burkina Faso de football", tabela "Année | Champion": 3ª fonte). Os artilheiros com duas fontes vêm do
-"Topscorer(s)" da página da RSSSF da temporada e do "meilleur buteur" da caixa do artigo fr da temporada.
+"Topscorer(s)" da página da RSSSF da temporada e do "meilleur buteur" da caixa do artigo fr da temporada (e, na 2003/04,
+da decisão do Guilherme de 26/12/2026, com o national-football-teams).
 """
 from __future__ import annotations
 
@@ -142,9 +143,10 @@ def campeoes_fr() -> dict[str, str]:
 
 # artilheiros com duas fontes (COD1-009: só os de duas fontes): o "Topscorer(s)" da página da RSSSF da temporada e o
 # "meilleur buteur" da caixa do artigo fr da temporada, com o mesmo jogador e os mesmos gols (o clube é o da RSSSF; a
-# grafia do nome, a da RSSSF). Ficam de fora 2002 (sem os gols nas duas), 2003/04 (RSSSF: Hyacinthe Hermann P. Ouédraogo e
-# Mamadou Kanté, 13; a Wikipédia fr: Jonathan Pitroipa e Mamadou Kanté, 13) e os anos com uma fonte só (1991/92, 1998/99,
-# 2013/14, 2014/15, 2020/21 e 2021/22; os artigos en da temporada citam a própria RSSSF)
+# grafia do nome, a da RSSSF). Ficam de fora 2002 (sem os gols nas duas) e os anos com uma fonte só (1991/92, 1998/99,
+# 2013/14, 2014/15, 2020/21 e 2021/22; os artigos en da temporada citam a própria RSSSF). A 2003/04 vem de
+# ARTILHEIROS_DECIDIDOS. Pista (pesquisa de fontes de 25/12/2026): a lista burkftops.html da RSSSF traz os artilheiros
+# de 13 anos que o pacote não tem, mas só ela (uma fonte): não entram (COD1-009)
 ARTILHEIROS_2: dict[str, tuple[list[tuple[str, str]], int, str, str]] = {
     # temporada: ([(jogador, clube)], gols, página da RSSSF, nome na Wikipédia fr)
     "2002/03": ([("Dominique Nayaga", "US Ouagadougou")], 19, "burkf03", "Dominique Nayaga"),
@@ -156,11 +158,21 @@ ARTILHEIROS_2: dict[str, tuple[list[tuple[str, str]], int, str, str]] = {
     "2016/17": ([("Salam Kagambeha", "US Forces Armées")], 12, "burkf2017", "Salam Kagambeha"),
     "2017/18": ([("Cheick Djibril Ouattara", "ASF Bobo-Dioulasso")], 15, "burkf2018", "Cheikh Djibril Ouattara"),
 }
+# 2003/04 (decisão do Guilherme, 26/12/2026): os dois artilheiros da RSSSF (burkf04 e burkftops:"Hyacinthe
+# Hermann P. Ouédraogo (USO) and Mamadou Kanté (ASFA-Y) 13 goals"). A 2ª fonte (national-football-teams, pesquisa de
+# fontes de 25/12/2026) confirma o Ouédraogo, do US Ouagadougou, e os 13 gols; o Kanté, com 13, está também na caixa do
+# artigo fr da temporada (que dá o Jonathan Pitroipa no lugar do Ouédraogo)
+ARTILHEIROS_DECIDIDOS: dict[str, list[tuple[str, str, int, str]]] = {
+    # temporada: [(jogador, clube, gols, fonte)]
+    "2003/04": [("Hyacinthe Hermann P. Ouédraogo", "US Ouagadougou", 13, "RSSSF (burkf04) e national-football-teams"),
+                ("Mamadou Kanté", "ASFA-Yennenga", 13, "RSSSF (burkf04) e Wikipédia (fr)")],
+}
 
 
 def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a caixa do artigo fr da temporada (mesmo nome e mesmos
-    gols): temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, nenhum (os gols com autor são poucos)."""
+    gols), e os de ARTILHEIROS_DECIDIDOS: temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, nenhum (os gols
+    com autor são poucos)."""
     saida: dict[str, list] = {}
     for temp, (jogs, gols, pag, nome_fr) in ARTILHEIROS_2.items():
         arq = arquivo(temp, "fr")
@@ -168,6 +180,9 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
         txt = _limpa(caixa.group(1)) if caixa else ""
         assert nome_fr in txt and f"({gols})" in txt, (temp, txt)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (fr)") for jog, clu in jogs]
+    for temp, jogs in ARTILHEIROS_DECIDIDOS.items():
+        assert temp not in saida, temp
+        saida[temp] = list(jogs)
     return saida
 
 

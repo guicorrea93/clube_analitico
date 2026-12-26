@@ -382,7 +382,9 @@ def _parcial(pagina: str, ini: int, fim: int) -> list[dict]:
         # (a observação entre parênteses, "9 pts (GD +12)", não é número da tabela)
         nums = re.findall(r"(?<![\d+-])[+-]?\s?\d+", re.sub(r"\[[^\]]*\]|\([^)]*\)", "", resto))
         nums = [int(x.replace(" ", "")) for x in nums]
-        if len(nums) == 1:   # "1.Djoliba   54   Champions", "1.Stade Malien 10 pts": só os pontos
+        if len(nums) == 1 and re.search(r"\d\s+\?\?", resto):   # "16. ASAF Zinder 27 ?? Relegated" (2006/07): os
+            nums = [nums[0], None]                              # jogos, e os pontos que a página não sabe
+        elif len(nums) == 1:   # "1.Djoliba   54   Champions", "1.Stade Malien 10 pts": só os pontos
             nums = [None, nums[0]]
         j = nums[0] if nums and nums[0] is not None and nums[0] >= 0 else None
         pts = nums[-1] if len(nums) >= 2 else None

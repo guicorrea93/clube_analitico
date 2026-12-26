@@ -7,6 +7,8 @@ Fontes, na ordem em que entram:
 - ogol (Liga Cabo Verde): data e placar de cada jogo de 2009 a 2026, para conferir (outras_fontes).
 - Wikipédia: a lista de campeões do artigo "Cape Verdean Football Championship" (en; 2ª fonte do campeão), as tabelas
   dos artigos de temporada em inglês (3ª fonte da tabela) e a lista de artilheiros (en).
+- Federação Cabo-Verdiana de Futebol (fcf.cv/<ano>/, no Wayback de 07/2026; só a final, placar e cidade): a final de
+  1977, a ida da final de 1991 e o placar da volta da final de 1976 (explicacoes.EXTRAS e CORRIGE).
 
 Uso: python coleta/cpv-1/importar.py
 """
@@ -57,7 +59,10 @@ SITUACAO_FIXA: dict[str, dict[str, str]] = {}
 # é o vice)
 SEM_VICE: dict[str, str] = {"1995": "o triangular final só tem um resultado conhecido"}
 # edição com tão poucos jogos que a classificação calculada não diz nada: só o campeão e o vice da lista
-SO_CAMPEAO: dict[str, str] = {"1977": "a RSSSF não tem a página da temporada"}
+# (1977 saiu daqui em 26/12: a final entrou pela lista e pela federação, em explicacoes.EXTRAS)
+SO_CAMPEAO: dict[str, str] = {}
+# fontes da edição além das da página (jogos de explicacoes.EXTRAS e placar do CORRIGE vindos da federação)
+FONTES_ED: dict[str, list[str]] = {"1976": ["FCF"], "1977": ["RSSSF (lista de campeões)", "FCF"], "1991": ["FCF"]}
 # convidados fora da disputa do título ("hors concours"): ficam na posição da tabela, sem situação
 FORA_DO_TITULO: dict[str, dict[str, str]] = {}
 
@@ -218,7 +223,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                        "ajuste": 0, "obs": "", "anulado": anul.get(c, ""),
                        "fonte": ("fora da tabela publicada: resultados anulados" if c in anul else
                                  "calculada (fora das tabelas publicadas)") if p["tabelas"] else
-                       "calculada com os jogos que a página traz (fase alcançada, pontos)"})
+                       ("calculada com os jogos que a página traz (fase alcançada, pontos)" if e.trechos else
+                        "calculada com os jogos da lista de campeões da RSSSF e da federação (fase alcançada, pontos)")})
     # mata-mata decidido depois da liga (final, desempate do título): campeão e finalista em cima
     # (só quando a final decide o título: a "final" do grupo do rebaixamento não sobe ninguém)
     finalistas = [c for c in clubes if nivel[c] >= 6]
@@ -332,7 +338,8 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
-        linha_de = lambda j: j["j"].linha if j["j"] else 10 ** 6
+        # (jogo de explicacoes.EXTRAS: a "linha" dele o põe entre os da página, a ida antes da volta; sem ela, no fim)
+        linha_de = lambda j: j["j"].linha if j["j"] else j["extra"].get("linha", 10 ** 6)
         ordem_f = sorted(fases, key=lambda f: (NIVEL_FASE.get(f, 0), min((linha_de(j) for j in p["jogos"] if j["fase"] == f), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
@@ -361,7 +368,7 @@ def gravar(eds: list[dict]) -> None:
             dd, dr = outras_fontes._dia(g["data"]), outras_fontes._dia(x.data)
             if dr and dd and abs(dr - dd) > 3:
                 d["log"].append(f"data diferente no ogol — {j['m']} x {j['v']}: RSSSF {x.data}, ogol {g['data']}; fica a da RSSSF")
-        for j in sorted(p["jogos"], key=lambda j: (ordem_f.index(j["fase"]), j["j"].linha if j["j"] else 10 ** 6)):
+        for j in sorted(p["jogos"], key=lambda j: (ordem_f.index(j["fase"]), linha_de(j))):
             n += 1
             pid = f"{eid}-{n:04d}"
             x = j["j"]
@@ -403,6 +410,8 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
+            if j.get("obs"):   # (explicacoes.CORRIGE com "obs": de onde vem o placar corrigido)
+                obs.append(j["obs"])
             texto_autores = x.gols_texto if x else ""
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
@@ -414,7 +423,7 @@ def gravar(eds: list[dict]) -> None:
                     for g in gs:
                         L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], "RSSSF"])
                         autor_ed += 1
-            local = x.local if x else None
+            local = x.local if x else ex.get("cidade")
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = f"Estádio do {loc_clube}" if loc_clube else local
             # (só o nome da cidade, como a coluna do local de 1991/92: vai para a cidade, não para o estádio)
@@ -430,7 +439,7 @@ def gravar(eds: list[dict]) -> None:
                 data = data or (go["data"] if go["data"][:4] != "0000" and (not x or x.aceita_data(go["data"])) else None)  # (D-228)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
-                                  x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,
+                                  x.pen_m if x else ex.get("pen_m"), x.pen_v if x else ex.get("pen_v"), esp, estadio, cidade, None,
                                   "ogol" if base == "ogol" else "RSSSF", fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else autores.sem_nota(texto_autores),
                                   "; ".join(o for o in obs if o)])
@@ -477,7 +486,7 @@ def gravar(eds: list[dict]) -> None:
         # edição
         if e.cancelada:
             formato_ = "temporada não terminada" + (f" ({e.incompleta})" if e.incompleta else "")
-        elif e.sem_jogos:
+        elif e.sem_jogos and not p["jogos"]:   # (1977: sem página, com a final de explicacoes.EXTRAS)
             formato_ = ("sem jogos (só a tabela final)" if e.tabelas or e.hist else "sem jogos (só a classificação incompleta)"
                         if e.parcial else "sem jogos (só o campeão)" if not vice else "sem jogos (só o campeão e o vice)")
         else:
@@ -491,7 +500,7 @@ def gravar(eds: list[dict]) -> None:
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
-                                       + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
+                                       + (["Wikipédia"] if d["wiki"] else []) + FONTES_ED.get(e.temporada, [])), obs_ed])
         n_tab = 0 if (e.sem_jogos or e.incompleta) else len(vistas)
         n_div = len({x[0] for x in d["difs"]})
         L["conferencia"].append([e.temporada, n, esperados(d), n_tab - n_div, n_div, gols_ed, autor_ed,
@@ -628,11 +637,19 @@ def relatorio(eds: list[dict]) -> None:
               "(sem disputa), 1978, 2020 e 2021 (canceladas sem jogos), 2026/27 (em andamento), os campeonatos das "
               "ilhas, a Taça Nacional, a Supertaça e os torneios.", "",
               "**Fontes:** RSSSF (lista de campeões, com o vice; a fase nacional das páginas de temporada: de 1976 a 1998 "
-              "só parte dos jogos, às vezes só a final; 1977 sem página); ogol (Liga Cabo Verde: os jogos de 2009 a "
-              "2026, para conferir data e placar); Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; as "
-              "tabelas dos artigos de temporada, 3ª fonte; a lista de artilheiros).", "",
+              "só parte dos jogos, às vezes só a final; 1977 sem página; a lista de artilheiros, kaapvtops); ogol (Liga "
+              "Cabo Verde: os jogos de 2009 a 2026, para conferir data e placar); Wikipédia em inglês (a lista de "
+              "campeões, 2ª fonte do campeão; as tabelas dos artigos de temporada, 3ª fonte; a lista de artilheiros); "
+              "a federação (fcf.cv/<ano>/, no Wayback de 07/2026: só a final, placar e cidade; pesquisa de 25/12): a "
+              "final de 1977, a ida da final de 1991 e o placar da volta da final de 1976.", "",
+              "**Mando:** o ogol troca o mandante e o visitante em 13 jogos de 2010 a 2018; em 10 deles a Wikipédia en "
+              "confirma o mando da RSSSF (pesquisa de 25/12). Em todos fica o mando da RSSSF.", "",
               "**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; a ilha entre colchetes da RSSSF separa as "
-              "Académicas e os outros nomes repetidos. Regras em `coleta/cpv-1/clubes_cpv.py`.", "",
+              "Académicas e os outros nomes repetidos. Regras em `coleta/cpv-1/clubes_cpv.py`. Identidades confirmadas "
+              "na pesquisa de 25/12: a \"Académica [Santo Antão]\" de 1997 = Académica do Porto Novo; Desportivo da "
+              "Praia = GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = \"Sanjoanense\" "
+              "de 2002; Juventude do Sal (1976, 1999, 2012); a \"Académica Boa Vista\" do ogol em 2010 = Académico do "
+              "Aeroporto.", "",
               "**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos "
               "por vitória nos anos antigos). Jogo com só o vencedor conhecido (\"bt\", \"lt\") entra sem placar; empate "
               "sem placar (\"drw\") entra sem placar, com o resultado especial \"emp\" (a conferência conta o empate, sem "

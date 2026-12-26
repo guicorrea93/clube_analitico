@@ -9,6 +9,8 @@ Fontes, na ordem em que entram:
   (outras_fontes).
 - Wikipédia: a lista de campeões do artigo "Super Ligue (Niger)" (en; 2ª fonte do campeão; o "Palmarès" do artigo fr é
   conferido junto) e as tabelas dos artigos de temporada em inglês de 2015/16 a 2018/19 (3ª fonte da tabela).
+- Pesquisa de pendências de fonte (25/12/2026), só no relatório e nas notas dos jogos (explicacoes.NOTA_JOGO): a
+  FENIFOOT (2ª fonte de 2025/26: a tabela e os jogos) e a RFI (2ª fonte do topo de 2010/11 e o intervalo da 30ª rodada).
 
 Uso: python coleta/nig-1/importar.py
 """
@@ -30,7 +32,7 @@ import wiki_tabelas  # noqa: E402
 from clubes_nig import CLUBES, PAIS, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import EXPLICACOES, NOTA_JOGO  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
@@ -58,6 +60,10 @@ ORDEM_FINAL: dict[str, list[str]] = {
 }
 # vice que a página da temporada dá (a lista de campeões da RSSSF não tem vice)
 VICE_PAGINA: dict[str, str] = {"2006/07": "Espoir FC"}   # "NB: Espoir FC (Zinder) finished second behind Sahel SC"
+# classificação incompleta que pula posições ("..." no lugar dos clubes que faltam) com o vice da nota da página fora
+# dela: fica a posição da página de quem vem depois (o vice empurra só os de cima, sem pulo). 2006/07: a tabela depois
+# da 28ª rodada (pesquisa de 25/12/2026: AS-FNIS 8º, AS Douane 10º, Olympic 11º, Entente 13º, ... ASAF 16º)
+POS_DA_PAGINA: set[str] = {"2006/07"}
 # rebaixamento que a tabela não diz (ou diz errado)
 SITUACAO_FIXA: dict[str, dict[str, str]] = {
     # os dois que perderam a repescagem dos quintos ("Relegated" na tabela dela)
@@ -338,6 +344,10 @@ def parcial_class(e: Edicao, campeao: str | None, vice: str | None, log: list[st
     if all(pags) and pags[0] == 1 and pags == sorted(pags) and pags != list(range(1, len(pags) + 1)):
         for r in linhas:
             r["pos"] = r["pos_pag"]
+    elif e.temporada in POS_DA_PAGINA:   # (o vice da nota entra sem posição da página: POS_DA_PAGINA)
+        ant = 0
+        for r in linhas:
+            r["pos"] = ant = max(ant + 1, r.get("pos_pag") or 0)
     return linhas
 
 
@@ -454,6 +464,8 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
+            if x and (nj := NOTA_JOGO.get((e.temporada, x.texto))):   # outra fonte (explicacoes.NOTA_JOGO)
+                obs.append(nj)
             texto_autores = x.gols_texto if x else ""
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
@@ -697,9 +709,12 @@ def relatorio(eds: list[dict]) -> None:
               "ordem dos primeiros ou a final; jogos de 2001 em diante, incompletos até 2012/13); ogol (Campeonato do "
               "Níger: os jogos de 2016/17 a 2022/23, menos 2019/20, para conferir data e placar); Wikipédia (a lista de "
               "campeões do artigo en, 2ª fonte do campeão, e o palmarès do fr; as tabelas dos artigos de temporada de "
-              "2015/16 a 2018/19, 3ª fonte).", "",
+              "2015/16 a 2018/19, 3ª fonte); a FENIFOOT (2ª fonte de 2025/26, a tabela e os jogos) e a RFI (2ª fonte do "
+              "topo de 2010/11 e o intervalo da 30ª rodada), da pesquisa de pendências de fonte de 25/12/2026.", "",
               "**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas "
-              "da lista de títulos (o nome da época vai no `nomes_fonte` como `epoca:`). Regras em "
+              "da lista de títulos (o nome da época vai no `nomes_fonte` como `epoca:`); Olympic FC = Secteur 6, Sahel SC "
+              "= Secteur 7 e AS GNN = AS FNIS confirmados na pesquisa de 25/12/2026 (a RFI também dá AS GNN = AS FNIS). "
+              "Regras em "
               "`coleta/nig-1/clubes_nig.py`.", "",
               "**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 3-2-1 "
               "(vitória, empate, derrota) em 1991, 1992, 2001 e na 1ª fase de 2003, como as páginas dizem). Jogo com só o "

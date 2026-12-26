@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3274 (3185 com placar); **gols:** 6549; **gols com autor:** 18 (0%); **cartões:** 0.
 - **Clubes:** 42; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 297 linhas.
-- **No banco:** sim; **último commit do pacote:** e7c6e0946.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional da Guiné de 1965 a 2025/26, como a lista de campeões da RSSSF (Championnat National, Ligue 1): 54 campeões e 1997 cancelado. Sem o campeonato de antes da independência (1937 a 1957); 1973 a 1977 e 1999 não tiveram campeonato; 2004 não teve, e o Fello Star, vencedor da copa, é o campeão pela federação.
 
 ## 2. Edições, fontes e regras
@@ -336,27 +336,6 @@ ano_inicio da temporada.
 - Campeões em que a Wikipédia en diverge (1965, 1970, 1982; e os títulos de 1969 e 1973 a 1977, anos sem campeonato na RSSSF): vale a RSSSF (decisão do Guilherme, 16/12, como a D-44). Artilheiros só nas 5 temporadas com duas fontes (COD1-009); autores dos gols quase nenhum; cartões, nenhum. O ogol não tem a liga.
 - Identidade a conferir: Conakry II = Hafia FC, Conakry I = AS Kaloum Star (o Conakry 2e arrondissement de 1970 separado); CO Coyah = Académie SOAR; Renaissance FC = FC Renaissance de Conakry; Baraka SSG e AS Baraka Djoma separados (fusão de 2008); Atlético Coléah e Eléphant Coléah separados. 2008: o AS Kaloum Star excluído, com os jogos anulados (os 4 "(?!)" também).
 - Revisão de 24/12 (GUI1-001 a 017 e 020): feita (o GUI1-018 é do agente 1; 019, 021 e 022 estavam certos). Ficam: 2004/05, os eliminados sem pontos pela posição no grupo da rodada 16 (a ordem entre os grupos não tem fonte); 2008, o CO Kakandé em 13º por inferência e o Kaloum (excluído) em 14º, "posição desconhecida"; as diferenças com o Soccerway (4 placares, 35 mandos, cerca de 100 datas) esperam uma 3ª fonte.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/gui-1.md`):
-
-- GUI1-001 (alta) B rebaixados — 2004/05; 2008; 2015/16: guinea05 l.241-244: "Relegated: Association Sportive des Mineurs [Sangarédi] / Gangan Football Club [Kindia] / Club Industriel de Kamsar / Etoile de Guinée [Conakry]"; guinea08 l.210: "Relegated: Club Olympique de Kankan
-- GUI1-002 (alta) B classificação — 2007: guinea07 l.198-205: "Final Table: 1.AS Kaloum Star 62 Champions / 2.Fello Star 57 / . / 15.Soumba FC Relegated / 16.Sifo FC Relegated" (16 clubes, l.33). A posição da página é 15 e 16; o código renumera (mesmo defeito do
-- GUI1-003 (media) A vice — 2001; 2002; 1980; 1982; 1983; 1965: guinea01 l.60-61: "Final [Sep 23 ...] Horoya 3-1 Satellite FC"; guinea05 l.341-342: "Satellite (founded only in 2000) champions for the second time (first title in 2002; runners-up in 2001)"; guinea02 l.66-74: "Final [No
-- GUI1-004 (media) C jogos — 2004/05: guinea05 l.314-317: "Round 9 [Nov 10] Horoya AC 1t Fello Star / AS Kaloum 1t Hafia FC / ASFAG drw Satellite FC": "1t" é erro de digitação de "lt" (vitória do visitante): nas "Top table" antes e depois da rodada (l.310-31
-- GUI1-005 (media) C grupo — 2002; 2004/05: guinea02 l.18-23: "Round 1 / Group A / ... / Satellite Football Club bye"; os adversários dos "Results Satellite: First Stage" (l.43-57: Horoya, ASM Sangarédi, Hafia, Gangan, Niandan, Fello Star) são todos do grupo A; o 
-- GUI1-006 (media) C datas — 1999/00; 2002; 2008; 2010/11: guinea00 l.26-38 e l.62-80 ("Round 1 [Nov 28]" e depois "Other known results:", sem data; l.12: "started Nov 28"); guinea02 l.32-64 ("[Apr 21]" da rodada 2 e depois "Results Satellite:", sem data); guinea08 l.118-125 e l
-- GUI1-007 (media) D autores — 2006; 2008/09; 2009/10; 2010/11; 2019/20: ex.: guinea06 l.272-275: "[Jul 10] / Sifo 1-0 Hafia / Satellite 0-1 Soumba / [tba]": o "[tba]" é a data do jogo de baixo, não autor do de cima; guinea2011 l.144-146: "[Apr 10] Espoir de Labé 1-1 Sankaran / [Apr ??]" | SU
-- GUI1-008 (media) C placar — 2017/18: guinea2018 l.134: "Hafia FC 3-2 Fello Star [possibly later awarded 2-0]" (a decisão não é certa); a tabela da RSSSF (l.50 e 55) e a da Wikipédia en 2017-18 (Hafia 44-23, Fello 27-32) contam o 3-2; o Soccerway confirma o 
-- GUI1-009 (media) C datas — 2022/23: guinea2023 l.331-339: "Round 22 / [Apr 26] / [Apr 27] / [Apr 28]" depois de "Round 21 [May 18] [May 19] [May 20]" e antes de "Round 23 [May 31]": "Apr" é erro de digitação; o Soccerway dá os 7 jogos em 26, 27 e 28/05/202
-- GUI1-010 (baixa) B classificação — 2006: D-02 A: os eliminados na mesma fase "pelos pontos da campanha toda" (é o CIV1-019); tabelas guinea06 l.18-43 | SUGESTÃO: 7 UC Kankan 24, 8 CO Kakandé 22, 9 ASM Sangarédi 19, 10 Milo FC 19, 11 Sifo FC 18, 12 CI Kamsar 17,
-- GUI1-011 (baixa) C W.O. — 2003; 2004/05; 2006; 2007; 2008; 2009/10; 2011/12: a RSSSF usa "bt"/"lt" para vitória com placar desconhecido (ex.: guinea2012 l.184 "AS Kaloum w-l Santoba [bt; also reported 1-1]"), não W.O. É o CIV1-014/CGO1-021 | SUGESTÃO: o resultado especial de "vitória sem placar" 
-- GUI1-012 (baixa) C rodada e fase — 1999/00; 2002; 2003; 2008: guinea02 l.59-70 ("Super-Division", "Final [Nov 10]", sem rodada); guinea03 l.57-60 ("Round 8 [May 24,25]" vazio e depois "Other results Satellite:"); guinea08 l.121-125, l.159 e l.168 ("Round 18 [before May 11]"); guine
-- GUI1-013 (baixa) C jogos — 2013/14 a 2025/26: revisao/GUI1/sw_x_pacote.txt (1.321 jogos casados): as tabelas da RSSSF fecham com os placares da página (a conferência da coleta) | SUGESTÃO: nada sem 3ª fonte; nas 2 datas vazias de 2018/19, 02/05/2019 do Soccerway (a 
-- GUI1-014 (baixa) A edições — 1965 a 2008: guinea05 l.122-145 (18 clubes), guinea07 l.15-33 (16), guinea08 l.15-29 (14), guinea98 (12), guinea00 (14), guinea02 l.15 (14), guinea03 l.37-55 (16); é o ZAM1-023 | SUGESTÃO: num_clubes pela lista de participantes ou ta
-- GUI1-015 (baixa) D artilheiros — 2014/15; 2016/17; 2020/21: duas fontes que se conferem (D-75): a "Top goalscorers" da en (https://en.wikipedia.org/wiki/Guin%C3%A9e_Championnat_National) e a infobox da fr de cada temporada: 2014/15 Aboubacar Kilé Bangoura (Soumba FC) 13; 2016/17 
-- GUI1-016 (baixa) E clube — 2016/17 a 2024/25: en: "formerly known as CO Coyah ... located in Ratoma" e "changed its name ... in 2019"; fr: "anciennement Club olympique de Coyah", siège Ratoma (Conakry). D-29 a (1): mesmo clube, com a cidade de cada época na observaç
-- GUI1-017 (baixa) E clube — 1965 a 2025/26: guineachamp.html: "Hafia FC and Horoya AC were dissolved in 1980 and refounded in 1983"; pela D-29 a (2) refundação = outro clube. Mas a própria RSSSF conta os 11 títulos do Hafia juntos ("[includes Conakry II]"), a fr e
-- GUI1-020 (baixa) A títulos — 2004; 2019/20: guineachamp.html [*1] "no league was held in 2004, but Fello Star won the 2004 cup ... considered champions by the federation" e [*2] "league abandoned just after halfway stage; leaders Horoya AC ... considered champions
 
 ## 10. Arquivos e comandos
 

@@ -8,9 +8,11 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 
 **Fora do pacote:** a 1956/57, 1981 e 1982 (sem campeonato), a 2026/27 (em andamento), a Coupe du Faso, a Supercoupe, a Coupe des Leaders, a 2ª e a 3ª divisões e os play-offs de acesso e de rebaixamento com os clubes da 2ª divisão (inclusive os de cota de Ouagadougou e de Bobo-Dioulasso, de 2004/05 a 2009/10).
 
-**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: até 1997 só o campeão, a tabela ou a lista de participantes; 1997/98 com parte dos jogos; a temporada inteira de 1998/99 em diante, com resultados sem placar em 1998/99 e 2000); ogol (Liga da Burkina Faso: os jogos de 2014/15 a 2025/26, menos a 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, o palmarès do fr, e as tabelas dos artigos de temporada en e fr, 3ª fonte).
+**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: até 1997 só o campeão, a tabela ou a lista de participantes; 1997/98 com parte dos jogos; a temporada inteira de 1998/99 em diante, com resultados sem placar em 1998/99 e 2000); ogol (Liga da Burkina Faso: os jogos de 2014/15 a 2025/26, menos a 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, o palmarès do fr, e as tabelas dos artigos de temporada en e fr, 3ª fonte); gioscore (2ª fonte da 2025/26, conferido à mão na pesquisa de fontes de 25/12/2026: o ogol dessa temporada não é confiável).
 
-**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista de títulos e pelas notas das páginas. Regras em `coleta/bfa-1/clubes_bfa.py`.
+**Pistas da pesquisa de fontes de 25/12/2026 (não aplicadas):** o gioscore tem também de 2016/17 a 2024/25 (para outra rodada de conferência); a lista `burkftops.html` da RSSSF traz os artilheiros de 13 anos que o pacote não tem, mas só ela (uma fonte): não entram (COD1-009).
+
+**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista de títulos e pelas notas das páginas. Regras em `coleta/bfa-1/clubes_bfa.py`. Identidades conferidas na pesquisa de fontes de 25/12/2026: confirmadas o Majestic SC de Pô = o de Saponé (Burkina24, 11/12/2017) e o AS Kouritenga = AS Koupèla; com confiança média, ASFA-Yennenga = Jeanne d'Arc e USFA = ASFAN; a dúvida JC Boulkiende x Jeunesse Club (1997/98) fica para a revisão.
 
 **Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 3 pontos por vitória, 2 por empate e 1 por derrota de 1988/89 a 1992/93). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols); jogo sem resultado na página ("---", "-", "ppd") fica de fora.
 
@@ -230,12 +232,16 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 ### 1997/98
 
 - O campeão é o USFA (o "Top Final Table": 1. USFA, 2. Etoile Filante); a lista e a Wikipédia en dizem USFAN, o mesmo clube ("USFA [includes ASFAN and USFAN]"). Na poule B, o "Bongo Sports (Bobo-Dioulasso)" da tabela ("Bongo" nos jogos) é o Bobo Sport e o "JC Boulkiende (Koudougou)" é o "JCB" dos jogos; na poule A, "UFSA" é o USFA (ver clubes_bfa.py). Dois jogos do torneio final empatados foram decididos nos pênaltis ("ASFB won on pen", "USFA 6-5 on pen"): ficam como empate.
+- O vice (Etoile Filante) é deduzido pela vaga na Copa da CAF: a versão de 2003 da página dizia "Apparently USFA won the title and Etoile Filante qualified for the CAF Cup (so finished second)", e a página da Copa da CAF de 1999 da RSSSF (afcup99) tem o Etoile Filante; não há tabela final completa que o confirme.
+- Para a revisão: o "JC Boulkiende (Koudougou)" da poule B ("JCB" nos jogos) pode ser o Jeunesse Club de Bobo-Dioulasso, o "JCB" dos outros anos; nenhuma fonte achada na pesquisa de 25/12/2026 decide (fica o JC Boulkiende, como a tabela da página).
+- Pesquisa de fontes de 25/12/2026: nenhuma fonte com os jogos que faltam (só a 9ª rodada das poules e quatro rodadas do torneio final); fica como está.
 - jogos incompletos (só os resultados que a página traz)
 - a RSSSF só traz a 9ª rodada das duas poules (de 14) e as rodadas 3, 6, 7 e 8 do torneio final de 6 (de 10), as tabelas depois delas, só com os pontos, e o topo da tabela final (1. USFA, 2. Etoile Filante); a lista e a Wikipédia en chamam o campeão de USFAN
 
 ### 1998/99
 
 - O "USC Ouagadougou" da tabela ("USCO" nos jogos) é o US Comoé: os 12 de 2000 são os de 1998/99 sem o Boulgou (rebaixado) e com o US Ouagadougou (promovido), e a tabela de 2000 dá "US de la Comoé (Banfora) [USCO]". O play-off de rebaixamento do Jeunesse Club com o Olympic de Pô ("JCB bt Pô"; o JCB ficou) fica de fora (com clubes da 2ª divisão, como o acesso).
+- Pesquisa de fontes de 25/12/2026: a página não fecha (jogos sem resultado ou só com o vencedor) e nenhuma fonte traz os jogos que faltam; a classificação continua a tabela final da página; fica como está.
 - jogos incompletos (só os resultados que a página traz)
 - a página tem as 22 rodadas, mas uns 20 jogos sem resultado ("---", adiados) e uns poucos só com o vencedor; a classificação é a tabela final da página
 - W.O./pontos para o visitante — Boulgou FC US Forces Armées (1999-02-14): lt; by 4 or 5 goals
@@ -248,6 +254,7 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 ### 2000
 
 - A Wikipédia fr chama o campeão de USFAN (o mesmo USFA). O play-off de acesso do US Comoé (11º) com o Olympic de Pô ("Olympic won 2nd leg and promotion") fica de fora (com clubes da 2ª divisão, como o acesso). O US Comoé e o Jeunesse Club (12º) caíram (nenhum dos dois está na 2001).
+- Pesquisa de fontes de 25/12/2026: a página não fecha (jogos sem resultado ou só com o vencedor, tabela final incompleta) e nenhuma fonte traz os jogos que faltam; a classificação continua a tabela final da página; fica como está.
 - jogos incompletos (só os resultados que a página traz)
 - a página tem as 22 rodadas, mas uns 25 jogos sem resultado ("-") ou só com o vencedor; a tabela final da página está incompleta (sem os números do 5º ao 7º e do 12º), e a classificação é ela; a tabela depois da 19ª rodada é completa
 - tabela burkf00:168 fora da conferência: tabela depois da 19ª rodada (de 22): não é a final
@@ -299,10 +306,12 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 ### 2003/04
 
 - O play-off de acesso do US Comoé (11º) com o ASEC Koudougou (três jogos; o USCO ficou) fica de fora (com clubes da 2ª divisão, como o acesso).
+- Artilheiros (decisão do Guilherme, 26/12/2026): os dois da RSSSF (burkf04 e burkftops: "Hyacinthe Hermann P. Ouédraogo (USO) and Mamadou Kanté (ASFA-Y) 13 goals"). A 2ª fonte (national-football-teams) confirma o Ouédraogo, do US Ouagadougou, e os 13 gols; o Kanté, com 13, está também na caixa do artigo fr da temporada, que dá o Jonathan Pitroipa no lugar do Ouédraogo.
 
 ### 2004/05
 
 - Divergência que fica: a linha do ASEC Koudougou na tabela tem 41 gols contra e a soma dos jogos dá 39; todas as outras linhas fecham com os jogos, e a tabela não fecha nos gols (406 pró, 408 contra): erro na linha da tabela da RSSSF (a Wikipédia fr a copia). O play-off da cota de Bobo-Dioulasso (Jeunesse Club x AS Maya, três jogos; o JCB ficou) fica de fora (com clubes da 2ª divisão, como o acesso).
+- Pesquisa de fontes de 25/12/2026: nenhuma fonte dos jogos além da RSSSF para achar o jogo dos 2 gols contra do ASEC Koudougou; fica como está.
 - tabela publicada x jogos — burkf05:18: ASEC Koudougou tabela [26, 3, 10, 13, 12, 41] jogos [26, 3, 10, 13, 12, 39] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - decidido fora de campo — ASEC Koudougou RC Bobo-Dioulasso (2005-02-27): awarded 0-3; originally 1-1; ASEC-K fielded ineligible player
 - decidido fora de campo — Rail Club du Kadiogo USFRAN (2005-06-04): awarded 3-0; originally 0-0
@@ -327,6 +336,7 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 ### 2007/08
 
 - As linhas do US Forces Armées (9-9-8, 35 pontos) e do Rail Club du Kadiogo (7-10-9, 32) não fecham com os próprios pontos; os jogos dão 9-8-9 e 7-11-8, que fecham com os 35 e os 32: erro nas colunas da tabela (a classificação usa os números dos jogos). O AS Sonabel, pior dos clubes de Ouagadougou, caiu pela cota da cidade. O play-off da cota de Bobo-Dioulasso (Jeunesse Club x Bobo Sport; o Bobo Sport ficou) fica de fora (com clubes da 2ª divisão, como o acesso).
+- Pesquisa de fontes de 25/12/2026: nenhuma outra tabela da temporada para conferir as colunas do US Forces Armées e do Rail Club du Kadiogo; fica como está.
 - tabela publicada x jogos — burkf08:51: US Forces Armées tabela [26, 9, 9, 8, 24, 20] jogos [26, 9, 8, 9, 24, 20] — os pontos da linha fecham com as vitórias e os empates dos jogos, não com os da linha: erro de digitação nas colunas da tabela da RSSSF (a classificação usa os números dos jogos)
 - tabela publicada x jogos — burkf08:51: Rail Club du Kadiogo tabela [26, 7, 10, 9, 20, 20] jogos [26, 7, 11, 8, 20, 20] — os pontos da linha fecham com as vitórias e os empates dos jogos, não com os da linha: erro de digitação nas colunas da tabela da RSSSF (a classificação usa os números dos jogos)
 - tabela burkf08:72 fora da conferência: tabela só com os clubes de Ouagadougou, tirada da tabela geral, para a cota de rebaixamento por cidade ("the worst club from Ouagadougou is also relegated"): fica a tabela geral
@@ -499,8 +509,10 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 ### 2025/26
 
 - O Etoile Filante (14º) perdeu o play-off de rebaixamento para o US Comoé, da 2ª divisão, e caiu; o AS Sonabel (13º) ganhou o dele. O play-off (Etoile Filante x US Comoé e AS Sonabel x KOZAF) fica de fora (com clubes da 2ª divisão, como o acesso).
-- O ogol desta temporada não serve de 2ª fonte para boa parte do returno: só 189 dos 240 jogos casam; o ogol troca o mando em 6 jogos, troca os dois clubes deixando o placar na mesma ordem em 16 (o resultado fica o oposto) e tem outros jogos ou outros placares nos demais; a tabela da RSSSF fecha com os jogos da RSSSF: fica a RSSSF.
+- O ogol desta temporada não serve de 2ª fonte para boa parte do returno: só 189 dos 240 jogos casam; o ogol troca o mando em 6 jogos, troca os dois clubes deixando o placar na mesma ordem em 16 (o resultado fica o oposto) e tem outros jogos ou outros placares nos demais; a tabela da RSSSF fecha com os jogos da RSSSF: fica a RSSSF. O ogol de 2025/26 não é confiável.
+- 2ª fonte desta temporada: o gioscore (gioscore.com, Burkina Faso Premier League, season=26540; pesquisa de fontes de 25/12/2026), conferido à mão: a tabela final é idêntica à da RSSSF nas 16 linhas e 232 dos 235 jogos são iguais. Das diferenças, US Forces Armées x AS Sonabel (rodada 10) passa a 24/11/2025, a data do ogol e do gioscore (ver CORRIGE); ASFA-Yennenga x ASF Bobo-Dioulasso fica em 25/10 (RSSSF e ogol; o gioscore dá 24/10).
 - ogol: 189 jogos casados (edição 205888 do ogol, 241 jogos)
+- corrigido — US Forces Armées x AS Sonabel (2025-11-24): data de 23/11/2025 (a do "[Nov 23]" da página) trocada por 24/11/2025, a do ogol e a do gioscore (pesquisa de fontes de 25/12/2026)
 - data diferente no ogol — Étoile Filante de Ouagadougou x ASF Bobo-Dioulasso: RSSSF 2026-04-18, ogol 2026-04-10; fica a da RSSSF
 - placar diferente no ogol — Rail Club du Kadiogo x Salitas FC (2026-04-19): RSSSF 4-1, ogol 2-1; fica o da RSSSF
 - data diferente no ogol — Rail Club du Kadiogo x Salitas FC: RSSSF 2026-04-19, ogol 2026-04-10; fica a da RSSSF

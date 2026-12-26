@@ -5,7 +5,9 @@
 - CORRIGE: jogo lido -> correção, com o motivo. Chave: (temporada, "página:linha").
 - ANULA_CLUBE: clube que saiu com os resultados anulados: temporada -> (clube, motivo).
 - TABELAS_FORA: tabelas da página que não são da edição: (temporada, "página:linha") -> motivo.
-- EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões).
+- EXPLICACOES: o que o relatório diz de cada edição (divergências que ficam, decisões). De 2004/05 a 2025/26 (menos a
+  2011/12, em que os jogos vêm dele) cada edição traz a conferência com o Soccerway, 2ª fonte da pesquisa de pendências
+  de fonte de 25/12/2026 (_SW, SW_DIFERENTE): o placar e o mando ficam os da RSSSF.
 """
 from __future__ import annotations
 
@@ -65,7 +67,17 @@ EXPLICACOES: dict[str, list[str]] = {
                 "classificação é a tabela final."],
     "2002/03": ["O Manzini Wanderers e o Mhlambanyatsi Rovers empataram em 45 pontos na tabela informada e decidiram o "
                 "título num play-off (Wanderers 1-0); a tabela da RSSSF com os jogos conhecidos e deduzidos dá 45 e "
-                "42. Três jogos são \"inferred\" (deduzidos da tabela pela RSSSF) e entram como a página põe."],
+                "42. Cinco jogos são \"inferred\" (deduzidos da tabela pela RSSSF: Mhlume United x Mbabane Highlanders, "
+                "Mhlambanyatsi Rovers x Mbabane Swallows, Mhlume United x Green Mamba, Mhlume United x Umbelebele e "
+                "Manzini Wanderers x Green Mamba) e entram como a página põe."],
+    "2008/09": ["O \"Manchester United\" da RSSSF (12º e rebaixado) é o \"Mshingishingini\" do Soccerway (os mesmos "
+                "jogos): fica o nome da RSSSF, \"Manchester United (Essuatíni)\", sem localidade (pesquisa de 25/12/2026)."],
+    "2011/12": ["Os jogos do Soccerway vêm sem rodada (o feed não a dá); a classificação é a tabela final da RSSSF, que "
+                "fecha com eles. Em 6 confrontos o Soccerway põe o mesmo mandante nos dois "
+                "jogos (Mbabane Swallows x Malanti Chiefs, x Mbabane Highlanders, x Moneni Pirates e x Masibini Red Lions; "
+                "Manzini Sundowns x Manzini Wanderers; Manzini Wanderers x Moneni Pirates): o mando desses 12 jogos é "
+                "incerto (um dos dois está errado, sem outra fonte para dizer qual) e vai na observação de cada um; a "
+                "tabela não depende do mando."],
     "2006/07": ["Mbabane Swallows x Mbabane Highlanders de 6/5/2007: abandonado aos 70' com 1-0 (\"result allowed to "
                 "stand\"); a linha de 12/5 (\"remaining 20'; Highlanders dns\") é o resto do mesmo jogo, que não foi "
                 "jogado: fica como não jogado, sem valer na tabela."],
@@ -98,3 +110,26 @@ EXPLICACOES: dict[str, list[str]] = {
                 "Ezulwini United x Royal Leopards (RSSSF 19/11/2025, ogol 29/10) fica sem casar; o ogol não tem o "
                 "Rangers 0-1 Tabankulu Celtics de 11/2/2026."],
 }
+
+# Soccerway, 2ª fonte da pesquisa de pendências de fonte de 25/12/2026 (o arquivo
+# soccerway.com/eswatini/swazi-mtn-premier-league/archive/, de 2004/05 a 2025/26): quase tudo igual à RSSSF; nada muda
+# no pacote (o placar e o mando ficam os da RSSSF: as tabelas fecham com eles, e o mando do Soccerway não é confiável)
+_SW = ("Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): {o} Fica a "
+       "RSSSF (placar e mando; o mando do Soccerway não é confiável).")
+SW_DIFERENTE: dict[str, str] = {
+    "2004/05": ("um placar diferente: Mbabane Highlanders x Manzini Sundowns de 30/10/2004, 1-1 na RSSSF e 1-0 no "
+                "Soccerway (a tabela da RSSSF fecha com o 1-1)."),
+    "2005/06": ("Malanti Chiefs x RSSC United de 15/01/2006: o Soccerway troca o mando e o vencedor (RSSSF: Malanti "
+                "Chiefs 0-1 RSSC United)."),
+    "2012/13": ("um placar diferente: Young Buffaloes x Masibini Red Lions de 20/04/2013, 4-3 na RSSSF e 3-1 no "
+                "Soccerway (a tabela da RSSSF fecha com o 4-3)."),
+    "2016/17": ("o Young Buffaloes x Green Mamba (RSSSF 0-1 em 20/05/2017, \"possibly later awarded 0-3\") está 0-3 no "
+                "Soccerway, em 25/05: apoia a nota de que o jogo foi dado 0-3 depois; a tabela da RSSSF conta o 0-1 de "
+                "campo, que fica."),
+    "2019/20": ("um placar diferente: Manzini Sea Birds x Young Buffaloes de 25/01/2020, 0-1 na RSSSF (e no ogol) e 1-3 "
+                "no Soccerway."),
+}
+for _a in range(2004, 2026):
+    _t = f"{_a}/{(_a + 1) % 100:02d}"
+    if _t != "2011/12":   # (2011/12: os jogos vêm do Soccerway)
+        EXPLICACOES.setdefault(_t, []).append(_SW.format(o=SW_DIFERENTE.get(_t, "nenhum placar diferente.")))

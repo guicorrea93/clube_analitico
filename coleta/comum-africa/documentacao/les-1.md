@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3667 (3635 com placar); **gols:** 8236; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 385 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
+- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional do Lesoto (National Premier League, Castle, Buddie e Lesotho Premier League) de 1970 a 2025/26, como a lista de campeões da RSSSF: 56 campeões. O título de 1969 (não oficial) e a era colonial (só copas) ficam de fora. Até 1999 e em 2000 o ano civil; 1997/98 e, de 2000/01 em diante, as duas metades (a 2021/22 foi de dez/2020 a mai/2022).
 
 ## 2. Edições, fontes e regras

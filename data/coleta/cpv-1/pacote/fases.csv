@@ -1,6 +1,7 @@
 temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1976,1,Semifinal,mata_mata,,ida_volta,
 1976,2,Final,mata_mata,,ida_volta,
+1977,1,Final,mata_mata,,ida_volta,
 1980,1,Final,mata_mata,,jogo_unico,
 1981,1,Final,mata_mata,,ida_volta,
 1983,1,Quartas de final,mata_mata,,ida_volta,
@@ -19,7 +20,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1988,2,Final,mata_mata,,ida_volta,
 1989,1,Semifinal,mata_mata,,ida_volta,
 1990,1,Final,mata_mata,,ida_volta,
-1991,1,Final,mata_mata,,jogo_unico,
+1991,1,Final,mata_mata,,ida_volta,
 1992,1,Final,mata_mata,,ida_volta,
 1993,1,Semifinal,mata_mata,,jogo_unico,
 1993,2,Final,mata_mata,,ida_volta,

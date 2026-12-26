@@ -261,6 +261,11 @@ def fim_padrao(ls: tuple[str, ...], ini: int) -> int:
             return i
         if ls[i][:1].isspace():   # linha recuada é continuação de nota ("    Cup, together with ..."), não título
             continue
+        # jogo com o fim da nota de cima na coluna da direita ("Police  awd KCC  [awarded 0-2, Police forfeit due to" /
+        # "Express  0-1 URA   Tusker Cup]", 2006): o "Cup" é da nota, não título (o trecho acabava ali e os 3 últimos
+        # jogos de 2006 ficavam de fora)
+        if "[" not in s and s.endswith("]") and rsssf_africa._jogo(ls[i]):
+            continue
         if not viu:
             viu = bool(rsssf_africa._jogo(ls[i]) or rsssf_africa.linha_tabela(ls[i]))
             continue

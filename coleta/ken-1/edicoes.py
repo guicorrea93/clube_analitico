@@ -136,7 +136,10 @@ _POR["1964"].obs = "a RSSSF só traz uma tabela \"reportada\" (faltam quatro jog
 # só o topo da tabela, ou a tabela com linhas sem os números: classificação incompleta
 _PARCIAL = {"1965": ("kenya65", 16, 28), "1970/71": ("kenya70", 18, 21), "1975": ("kenya75", 24, 38),
             "1976": ("kenya76", 14, 26), "1978": ("kenya78", 16, 19), "1979": ("kenya79", 18, 21),
-            "1981": ("kenya81", 16, 34), "1987": ("kenya87", 38, 58)}
+            "1981": ("kenya81", 16, 34), "1987": ("kenya87", 38, 58),
+            # 1999: a tabela final "reportada" (os 21 clubes, 40 jogos e os pontos), e não a do African Soccer do meio da
+            # temporada (pesquisa de 25/12, D1)
+            "1999": ("kenya99", 676, 699)}
 for _t, _pc in _PARCIAL.items():
     _POR[_t].parcial = _pc
 for _t in ("1965", "1976", "1981"):
@@ -168,6 +171,7 @@ _POR["2003/04"].obs = ("duas ligas: a oficial (KFF/STC; \"apparently won by Coas
                        "(decisão do Guilherme, 16/12/2026)")
 _POR["1987"].obs = ("a classificação é a tabela final, só com os pontos; a página traz uma tabela de agosto e parte dos "
                     "jogos")
+_POR["1999"].obs = "a classificação é a tabela final \"reportada\" (\"Reported Standings\"), só com os jogos e os pontos"
 
 
 # ----------------------------------------------------------------------------------------------------- edições do ogol

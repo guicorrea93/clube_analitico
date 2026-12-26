@@ -13,17 +13,20 @@ até 1996/97 um ano antes ("1996/97" é o 1997) e é igual de 1998/99 em diante.
 Dados por período (escopo):
 - só o campeão: 1974, 1977 e 1980 a 1991; e, pela decisão do Guilherme (opção A), 1975/76 e 1993 (as tabelas da página
   são do meio da temporada) e 1994 e 1995 (a página só tem os 3 primeiros);
-- tabela final, sem jogos: 1971, 1972, 1992, 1996 e 2011/12;
+- tabela final, sem jogos: 1971, 1972, 1992 e 1996;
 - 1997: a tabela de confrontos (240 jogos, com os 3 resultados dados) e a tabela final;
 - 1998/99: a tabela final e um jogo só (o da última rodada que a página traz);
-- os jogos rodada a rodada de 1999/00 a 2025/26 (menos 2011/12); 2019/20 abandonada (Covid-19) depois de 18 das 26
-  rodadas, com o Young Buffaloes campeão declarado (decisão do Guilherme, opção A).
+- os jogos rodada a rodada de 1999/00 a 2025/26; os da 2011/12 vêm do Soccerway (a página da RSSSF só tem a tabela
+  final, que continua a classificação; soccerway.py, pesquisa de pendências de fonte de 25/12/2026); 2019/20
+  abandonada (Covid-19) depois de 18 das 26 rodadas, com o Young Buffaloes campeão declarado (decisão do Guilherme,
+  opção A).
 
 Fontes dos jogos por edição: a página de cada temporada da RSSSF (swaz71, swaz72, swaz92, swaz96, swaz97, swaz99, swaz00
 a swaz09, swaz2010 a swaz2026; a swaz2010 é a 2009/10). trechos: [(página, linha inicial, linha final)]; linha inicial
 0: logo depois do título da 1ª divisão ("Premier League", "MTN Premier League"; ler_rsssf.secao); linha final None: a
 copa ou outra competição (FIM_PADRAO / FIM_SEMPRE). O ogol ("Campeonato de Essuatini") tem os jogos de 2014/15 e de
-2017/18 em diante: 2ª fonte (data e placar), casado em outras_fontes.
+2017/18 em diante: 2ª fonte (data e placar), casado em outras_fontes. O Soccerway (soccerway.py) é a base dos jogos da
+2011/12 e a 2ª fonte da pesquisa de 25/12 de 2004/05 a 2025/26 (só no relatório, explicacoes.py).
 """
 from __future__ import annotations
 
@@ -66,6 +69,7 @@ class Edicao:
     sistema: tuple[int, int, int] = (3, 1, 0)
     ogol_id: int | None = None                                    # edição do ogol (2ª fonte: data e placar)
     ogol_fases: dict[str, tuple[str, str]] = field(default_factory=dict)
+    soccerway: bool = False                                       # os jogos vêm do Soccerway (soccerway.py; a 2011/12)
 
     @property
     def pontos(self) -> tuple[int, int, int]:
@@ -77,7 +81,7 @@ class Edicao:
 
     @property
     def sem_jogos(self) -> bool:
-        return not self.trechos and self.ogol is None and self.matriz is None
+        return not self.trechos and self.ogol is None and self.matriz is None and not self.soccerway
 
 
 _LISTA = (["1971", "1972", "1974", "1975/76", "1977"] + [str(a) for a in range(1980, 1998)]
@@ -153,8 +157,25 @@ _POR["1998/99"].tabelas = [("swaz99", 16, 36)]
 _POR["1998/99"].incompleta = "jogos incompletos (só um jogo da última rodada, o que a página traz)"
 _POR["1998/99"].obs = ("a temporada começou tarde (troca de calendário: não houve campeonato em 1998); a tabela é a "
                        "final (\"According to Thembi's Sportscheduler\")")
+# 2011/12: a página da RSSSF só traz a tabela final (a classificação); os 132 jogos vêm do Soccerway (soccerway.py), com
+# data (sem rodada: o feed não a dá), e fecham com ela (pesquisa de pendências de fonte de 25/12/2026); as grafias do Soccerway vão pelo
+# soccerway.NOMES ("Tambankulu" é o Tambankulu Callies)
 _POR["2011/12"].tabelas = [("swaz2012", 0, None)]
-_POR["2011/12"].obs = "a página só traz a tabela final, sem os jogos"
+_POR["2011/12"].soccerway = True
+_POR["2011/12"].obs = ("a página da RSSSF só traz a tabela final, sem os jogos: os 132 jogos vêm do Soccerway e fecham "
+                       "com ela")
+
+
+def _nomes_soccerway() -> None:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from soccerway import NOMES
+    for e in EDICOES:
+        if e.soccerway:
+            e.nomes.update(NOMES)
+
+
+_nomes_soccerway()
 
 # 2019/20: abandonada pela Covid-19 depois de 18 das 26 rodadas; a federação declarou o Young Buffaloes campeão (a RSSSF,
 # as três Wikipédias e o ogol contam o título; decisão do Guilherme, 23/12, opção A)

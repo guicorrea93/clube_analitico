@@ -17,7 +17,11 @@
   FC were renamed UPDF FC", 2017/18); Tooro United = Soana ("Soana FC were renamed Tooro United FC", 2018/19); Busoga
   United = Kirinya-Jinja SS (2019/20); Blacks Power = Bukedea Town Council; Entebbe UPPC = Gaddafi Modern FC
   (2025/26; o ogol o chama de "Entebbe Young"); Mbale Heroes = Kiboga Young ("Kiboga Young aka Mbale Heroes", 2019/20;
-  o ogol, 2024/25); Kiira Young = "Kira Young" (2013/14 e 2014/15; a Wikipédia: Kiira Young); Uganda Police FC =
+  o ogol, 2024/25; confirmado pelo Daily Monitor de outubro de 2020, "Mbale Heroes look to better times after Kiboga
+  takeover", cópia do Internet Archive: https://web.archive.org/web/20201002164428/https://www.monitor.co.ug/uganda/
+  sports/soccer/mbale-heroes-look-to-better-times-after-kiboga-takeover-2452980); Kiira Young = "Kira Young" (2013/14
+  e 2014/15; a Wikipédia: Kiira Young; de Kampala, região Central, pelo artigo do clube na Wikipédia en; confiança
+  média: até 25/12/2026 o cadastro o punha em Jinja, Eastern); Uganda Police FC =
   Police FC = Police (Jinja) (os nomes não se cruzam em nenhuma edição); Victors FC = Victor FC; Coffee SC = Coffee
   United (Kakira) = Coffee-Kakira SC (até 1996).
 - Erros de nome do ogol: em 2022/23 o Blacks Power é "Black Angels"; em 2023/24 o Busoga United é "Police Jinja" (a
@@ -200,7 +204,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Hoima FC", r"hoima$", HOI, 1900, 2100),
     ("Fire Masters", r"fire masters$", KLA, 1900, 2100),
     ("Aurum Roses", r"aurum roses$", KLA, 1900, 2100),
-    ("Kiira Young", r"kii?ra young$", JIN, 1900, 2100),
+    ("Kiira Young", r"kii?ra young$", KLA, 1900, 2100),   # (Kampala, pela Wikipédia en; antes Jinja)
     ("SC Victoria University", r"(?:sc )?victoria university$|scvu$", KLA, 1900, 2100),
     ("Entebbe UPPC", r"entebbe young$", ENT, 2020, 2100),   # (o ogol chama o Entebbe UPPC de 2025/26 de "Entebbe Young")
     ("Entebbe FC", r"entebbe(?: young)?$", ENT, 1900, 2100),

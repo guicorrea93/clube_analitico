@@ -2,7 +2,8 @@
 Verdean Football Championships" ... "2023 ..."; não há artigo de 2022, 2024, 2025 e 2026). A lista de campeões (e
 finalistas) vem do artigo da liga em inglês ("Cape Verdean Football Championship", seção "Since independence"): 2ª fonte
 do campeão. Os artilheiros com duas fontes vêm da "List of Cape Verdean league top scorers" (en) e da linha "Top scorer"
-da página da RSSSF da temporada.
+da página da RSSSF da temporada ou da lista de artilheiros da RSSSF (kaapvtops); 2010 e 2018 (sem a Wikipédia) por duas outras
+fontes (ARTILHEIROS_SEM_WIKI).
 """
 from __future__ import annotations
 
@@ -115,10 +116,12 @@ def campeoes() -> dict[str, tuple[str, str]]:
 
 
 # artilheiros com duas fontes (só os de duas fontes, como no moz-1): a lista "By season" da "List of Cape Verdean league
-# top scorers" (en) e o "Top scorer" / "Topscorers" da página da RSSSF da temporada (dentro da fase nacional), com o
-# mesmo jogador, clube e gols. Ficam de fora 2001 (a Wikipédia dá Di, 9 gols, os mesmos de 2002; a RSSSF de 2001 não tem
-# artilheiro da fase nacional), 2012 (a Wikipédia: Gerson, 13; a RSSSF não tem), 2015 (a Wikipédia: Matxona, 6; a
-# RSSSF não tem) e 2018 (a RSSSF: Cholote, 7; a Wikipédia não tem)
+# top scorers" (en) e o "Top scorer" / "Topscorers" da página da RSSSF da temporada (dentro da fase nacional) ou a lista
+# de artilheiros da RSSSF (kaapvtops.html, Carlos Santos, 17/09/2020), com o mesmo jogador, clube e gols. 2012 (Gerson,
+# 13) e 2015 (Matxona, "Matchona" na kaapvtops, 6) entram pela Wikipédia e pela kaapvtops (pesquisa de 25/12/2026).
+# Fica de fora 2001: a Wikipédia dá Di (Sporting da Praia), 9 gols, os mesmos de 2002, mas o Sporting da Praia não
+# jogou a fase nacional de 2001 e a kaapvtops diz "not known": erro da Wikipédia. Os anos só na kaapvtops também ficam
+# de fora (uma fonte só)
 ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     # rótulo da Wikipédia: (temporada, [(jogador, clube)], gols, página da RSSSF)
     "2002": ("2002", [("Di", "Sporting da Praia")], 9, "kaapv02"),
@@ -131,12 +134,23 @@ ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     "2011": ("2011", [("Fufura", "CS Mindelense")], 5, "kaapv2011"),
     "2013": ("2013", [("Dukinha", "CS Mindelense")], 6, "kaapv2013"),
     "2014": ("2014", [("Sy", "Académica do Fogo")], 5, "kaapv2014"),
+    "2012": ("2012", [("Gerson", "SC Atlético")], 13, "kaapvtops"),
+    "2015": ("2015", [("Matxona", "Boavista da Praia")], 6, "kaapvtops"),
+}
+# artilheiros com duas fontes sem a Wikipédia (que não tem o ano): temporada -> ([(jogador, clube)], gols, fonte).
+# 2018: a página da temporada (kaapv2018, "7 Cholote (Académica do Porto Novo)") e a kaapvtops (grafia também "Xolote"), duas páginas
+# da RSSSF de autores diferentes. 2010: a kaapvtops e o Record de 10/07/2010 (https://www.record.pt/internacional/
+# detalhe/boavista-da-praia-campeao-em-cabo-verde-451223)
+ARTILHEIROS_SEM_WIKI: dict[str, tuple[list[tuple[str, str]], int, str]] = {
+    "2010": ([("Fufuco", "Boavista da Praia")], 12, "RSSSF (kaapvtops) e Record (10/07/2010)"),
+    "2018": ([("Cholote", "Académica do Porto Novo")], 7, "RSSSF (kaapv2018 e kaapvtops)"),
 }
 
 
 def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
-    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo ano e mesmos gols):
-    temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, o artilheiro sai da contagem dos gols com autor."""
+    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo ano e mesmos gols), e os
+    de ARTILHEIROS_SEM_WIKI (o ano não está na Wikipédia, que é conferida): temporada -> [(jogador, clube, gols,
+    fonte)]. Nos outros anos, o artilheiro sai da contagem dos gols com autor."""
     arq = arquivo("artilheiros")
     if not arq.exists() or not ARTILHEIROS_2:
         return {}
@@ -153,6 +167,9 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     for rot, (temp, jogs, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)") for jog, clu in jogs]
+    for temp, (jogs, gols, fonte) in ARTILHEIROS_SEM_WIKI.items():
+        assert temp not in wiki and temp not in saida, temp
+        saida[temp] = [(jog, clu, gols, fonte) for jog, clu in jogs]
     return saida
 
 

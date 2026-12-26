@@ -38,6 +38,11 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                    "motivo": "vitória dada ao Santos FC com o placar do campo (1-0 para o RC "
                                              "Bobo-Dioulasso) mantido (\"awarded as win to Santos but original score of "
                                              "1-0 apparently stood\"); a tabela conta assim"},
+    # 2025/26, rodada 10: "[Nov 23]" / "USFA  2-0 Sonabel": o ogol e o gioscore dão o jogo em 24/11/2025; pesquisa de
+    # fontes de 25/12/2026 (confiança média-alta)
+    ("2025/26", "burkf2026:179"): {"data": "2025-11-24",
+                                   "motivo": "data de 23/11/2025 (a do \"[Nov 23]\" da página) trocada por 24/11/2025, "
+                                             "a do ogol e a do gioscore (pesquisa de fontes de 25/12/2026)"},
 }
 ANULA_CLUBE: dict[str, tuple[str, str] | list[tuple[str, str]]] = {}
 # as tabelas por cidade (2007 a 2008/09): o mesmo campeonato, só com os clubes de Ouagadougou (ou os outros), para a cota
@@ -59,6 +64,8 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
 }
 _INV = "O ogol troca o mandante e o visitante (mesma data e mesmo placar) em {n}{q}; fica o mando da RSSSF."
 _PLAYOFF = "O play-off {q} fica de fora (com clubes da 2ª divisão, como o acesso)."
+# pesquisa de fontes de 25/12/2026 (as "pendências de fonte"): o que ela não achou fica registrado na edição
+_SEM_FONTE = "Pesquisa de fontes de 25/12/2026: {q}; fica como está."
 EXPLICACOES: dict[str, list[str]] = {
     "1988/89": ["O \"ASRAN (Ouagadougou)\" é o Rail Club du Kadiogo (\"Founded in 1967 as ASFRAN. In 1989 was renamed to RC "
                 "Kadiogo\", páginas de 2007/08 e 2008/09); a página diz que o ASRAN e o USFRAN não entraram em 1989/90 e "
@@ -71,23 +78,43 @@ EXPLICACOES: dict[str, list[str]] = {
                 "USFAN, o mesmo clube (\"USFA [includes ASFAN and USFAN]\"). Na poule B, o \"Bongo Sports "
                 "(Bobo-Dioulasso)\" da tabela (\"Bongo\" nos jogos) é o Bobo Sport e o \"JC Boulkiende (Koudougou)\" é o "
                 "\"JCB\" dos jogos; na poule A, \"UFSA\" é o USFA (ver clubes_bfa.py). Dois jogos do torneio final "
-                "empatados foram decididos nos pênaltis (\"ASFB won on pen\", \"USFA 6-5 on pen\"): ficam como empate."],
+                "empatados foram decididos nos pênaltis (\"ASFB won on pen\", \"USFA 6-5 on pen\"): ficam como empate.",
+                "O vice (Etoile Filante) é deduzido pela vaga na Copa da CAF: a versão de 2003 da página dizia "
+                "\"Apparently USFA won the title and Etoile Filante qualified for the CAF Cup (so finished second)\", e a "
+                "página da Copa da CAF de 1999 da RSSSF (afcup99) tem o Etoile Filante; não há tabela final completa que "
+                "o confirme.",
+                "Para a revisão: o \"JC Boulkiende (Koudougou)\" da poule B (\"JCB\" nos jogos) pode ser o Jeunesse Club "
+                "de Bobo-Dioulasso, o \"JCB\" dos outros anos; nenhuma fonte achada na pesquisa de 25/12/2026 decide "
+                "(fica o JC Boulkiende, como a tabela da página).",
+                _SEM_FONTE.format(q="nenhuma fonte com os jogos que faltam (só a 9ª rodada das poules e quatro "
+                                    "rodadas do torneio final)")],
     "1998/99": ["O \"USC Ouagadougou\" da tabela (\"USCO\" nos jogos) é o US Comoé: os 12 de 2000 são os de 1998/99 sem o "
                 "Boulgou (rebaixado) e com o US Ouagadougou (promovido), e a tabela de 2000 dá \"US de la Comoé (Banfora) "
                 "[USCO]\". " + _PLAYOFF.format(q="de rebaixamento do Jeunesse Club com o Olympic de Pô (\"JCB bt Pô\"; o "
-                                                 "JCB ficou)")],
+                                                 "JCB ficou)"),
+                _SEM_FONTE.format(q="a página não fecha (jogos sem resultado ou só com o vencedor) e nenhuma fonte "
+                                    "traz os jogos que faltam; a classificação continua a tabela final da página")],
     "2000": ["A Wikipédia fr chama o campeão de USFAN (o mesmo USFA). " +
              _PLAYOFF.format(q="de acesso do US Comoé (11º) com o Olympic de Pô (\"Olympic won 2nd leg and promotion\")") +
-             " O US Comoé e o Jeunesse Club (12º) caíram (nenhum dos dois está na 2001)."],
+             " O US Comoé e o Jeunesse Club (12º) caíram (nenhum dos dois está na 2001).",
+             _SEM_FONTE.format(q="a página não fecha (jogos sem resultado ou só com o vencedor, tabela final "
+                                 "incompleta) e nenhuma fonte traz os jogos que faltam; a classificação continua a "
+                                 "tabela final da página")],
     "2001": [_PLAYOFF.format(q="de rebaixamento do ASEC Koudougou (11º; o ASECK ficou: está na 2002)")],
     "2002": [_PLAYOFF.format(q="de acesso do US Comoé (11º) com o AS Sonabel (\"USCO remained in 1st division\")")],
     "2002/03": [_PLAYOFF.format(q="de acesso do US Comoé (11º) com o Olympic Nahouri (o acesso do Olympic foi anulado "
                                   "num protesto do USCO, que ficou)")],
-    "2003/04": [_PLAYOFF.format(q="de acesso do US Comoé (11º) com o ASEC Koudougou (três jogos; o USCO ficou)")],
+    "2003/04": [_PLAYOFF.format(q="de acesso do US Comoé (11º) com o ASEC Koudougou (três jogos; o USCO ficou)"),
+                "Artilheiros (decisão do Guilherme, 26/12/2026): os dois da RSSSF (burkf04 e burkftops: \"Hyacinthe "
+                "Hermann P. Ouédraogo (USO) and Mamadou Kanté (ASFA-Y) 13 goals\"). A 2ª fonte (national-football-"
+                "teams) confirma o Ouédraogo, do US Ouagadougou, e os 13 gols; o Kanté, com 13, está também na caixa do "
+                "artigo fr da temporada, que dá o Jonathan Pitroipa no lugar do Ouédraogo."],
     "2004/05": ["Divergência que fica: a linha do ASEC Koudougou na tabela tem 41 gols contra e a soma dos jogos dá 39; "
                 "todas as outras linhas fecham com os jogos, e a tabela não fecha nos gols (406 pró, 408 contra): erro "
                 "na linha da tabela da RSSSF (a Wikipédia fr a copia). " +
-                _PLAYOFF.format(q="da cota de Bobo-Dioulasso (Jeunesse Club x AS Maya, três jogos; o JCB ficou)")],
+                _PLAYOFF.format(q="da cota de Bobo-Dioulasso (Jeunesse Club x AS Maya, três jogos; o JCB ficou)"),
+                _SEM_FONTE.format(q="nenhuma fonte dos jogos além da RSSSF para achar o jogo dos 2 gols contra do "
+                                    "ASEC Koudougou")],
     "2005/06": ["O USFRAN (13º) foi ao play-off da cota de Bobo-Dioulasso, que não está na página, e jogou a 2ª divisão em "
                 "2007 (\"USFRAN won the second level promotion playoff\"): rebaixado."],
     "2007": ["A página diz que outras fontes dão 32 pontos ao Santos e 23 ao US Comoé; a tabela da página (33 e 22) fecha "
@@ -98,7 +125,9 @@ EXPLICACOES: dict[str, list[str]] = {
                 "próprios pontos; os jogos dão 9-8-9 e 7-11-8, que fecham com os 35 e os 32: erro nas colunas da tabela "
                 "(a classificação usa os números dos jogos). O AS Sonabel, pior dos clubes de Ouagadougou, caiu pela cota "
                 "da cidade. " + _PLAYOFF.format(q="da cota de Bobo-Dioulasso (Jeunesse Club x Bobo Sport; o Bobo Sport "
-                                                  "ficou)")],
+                                                  "ficou)"),
+                _SEM_FONTE.format(q="nenhuma outra tabela da temporada para conferir as colunas do US Forces Armées e "
+                                    "do Rail Club du Kadiogo")],
     "2008/09": ["O US Ouagadougou, pior dos clubes de Ouagadougou, caiu pela cota da cidade, e o Commune FC perdeu o "
                 "play-off de Ouagadougou (\"AS Sonabel promoted, CF Ouagadougou relegated\"). " +
                 _PLAYOFF.format(q="de Ouagadougou (Commune FC x AS Sonabel)")],
@@ -142,5 +171,10 @@ EXPLICACOES: dict[str, list[str]] = {
                 "O ogol desta temporada não serve de 2ª fonte para boa parte do returno: só 189 dos 240 jogos casam; o "
                 "ogol troca o mando em 6 jogos, troca os dois clubes deixando o placar na mesma ordem em 16 (o "
                 "resultado fica o oposto) e tem outros jogos ou outros placares nos demais; a tabela da RSSSF fecha com "
-                "os jogos da RSSSF: fica a RSSSF."],
+                "os jogos da RSSSF: fica a RSSSF. O ogol de 2025/26 não é confiável.",
+                "2ª fonte desta temporada: o gioscore (gioscore.com, Burkina Faso Premier League, season=26540; "
+                "pesquisa de fontes de 25/12/2026), conferido à mão: a tabela final é idêntica à da RSSSF nas 16 "
+                "linhas e 232 dos 235 jogos são iguais. Das diferenças, US Forces Armées x AS Sonabel (rodada 10) "
+                "passa a 24/11/2025, a data do ogol e do gioscore (ver CORRIGE); ASFA-Yennenga x ASF Bobo-Dioulasso "
+                "fica em 25/10 (RSSSF e ogol; o gioscore dá 24/10)."],
 }

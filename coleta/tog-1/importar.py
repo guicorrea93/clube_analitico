@@ -6,6 +6,8 @@ Fontes, na ordem em que entram:
   togo2026): jogos, rodadas, datas e autores dos gols onde há (de 2001 em diante), e as tabelas, que são a conferência;
   antes de 2001, tabelas finais sem jogos, classificações incompletas ou só o campeão.
 - ogol (Campeonato do Togo): data e placar de cada jogo de 2017/18 a 2025/26, para conferir (outras_fontes).
+- Flashscore (flashscore.py): os jogos da 2011/12, que a RSSSF só tem com a tabela final (decisão do Guilherme,
+  26/12/2026; a classificação continua a da tabela; fonte "Flashscore", fonte_id "flashscore:<id>").
 - Wikipédia: a lista de campeões do artigo "Togolese Championnat National" (en; 2ª fonte do campeão), a lista de
   artilheiros do mesmo artigo e as tabelas dos artigos de temporada em inglês (3ª fonte da tabela).
 
@@ -24,15 +26,18 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-africa"))
 sys.path.insert(0, str(AQUI))
 import autores  # noqa: E402
+import flashscore  # noqa: E402
 import outras_fontes  # noqa: E402
 import wiki_tabelas  # noqa: E402
 from clubes_tog import CLUBES, PAIS, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import EXPLICACOES, OBS_JOGO  # noqa: E402
 from ler_rsssf import campeoes, parcial, tabela_saldo  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
+# grafia do Flashscore de cada clube (os jogos do Flashscore vêm com o nome de exibição: flashscore.NOMES)
+FS_CRU = {v: k for k, v in flashscore.NOMES.items()}
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Eliminatórias": 1, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Desempate do 2º lugar": 1,
               "Desempate do 6º lugar": 0, "Desempate do 9º lugar": 0, "Fase final": 2, "Segunda fase": 2, "Terceira fase": 3, "Hexagonal final": 3, "Mata-mata final": 3,
@@ -418,9 +423,10 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                pref = "ogol" if x.texto.startswith("ogol:") else "rsssf"
-                nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
-                nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)
+                pref = "ogol" if x.texto.startswith("ogol:") else "flashscore" if x.texto.startswith("flashscore:") else "rsssf"
+                cru = (lambda n: FS_CRU.get(n, n)) if pref == "flashscore" else (lambda n: n)
+                nomes_fonte[j["m"]][f"{pref}:{cru(x.mandante)}"].append(e.ano_inicio)
+                nomes_fonte[j["v"]][f"{pref}:{cru(x.visitante)}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
             esp = especial(j["esp"])
             obs = []
@@ -471,8 +477,11 @@ def gravar(eds: list[dict]) -> None:
             cidade = local if local and not loc_clube and not re.search(r"stad|estádio|ground|field|park", local, re.I) else None
             estadio = None if cidade else estadio
             rodada, data = (x.rodada, None if x.data_iv and x.data == x.data_iv else x.data) if x else (ex.get("rodada"), ex.get("data"))   # (D-228: intervalo da página, sem data)
-            base = ("ogol" if x.texto.startswith("ogol:") else "rsssf") if x else ex.get("base", "rsssf")
-            fonte_id = (x.texto if base == "ogol" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
+            base = ("ogol" if x.texto.startswith("ogol:") else "flashscore" if x.texto.startswith("flashscore:")
+                    else "rsssf") if x else ex.get("base", "rsssf")
+            fonte_id = (x.texto if base in ("ogol", "flashscore") else f"rsssf:{x.texto}") if x else ex["fonte_id"]
+            if (oj := OBS_JOGO.get((e.temporada, fonte_id))):   # (2011/12: placar do Flashscore que a tabela não fecha)
+                obs.append(oj)
             go = og["ligado"].get(idx[id(j)])
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
@@ -481,7 +490,7 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,
-                                  "ogol" if base == "ogol" else "RSSSF", fonte_id,
+                                  {"ogol": "ogol", "flashscore": "Flashscore"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else autores.sem_nota(texto_autores),
                                   "; ".join(o for o in obs if o)])
         # classificação final (o vice é o primeiro depois do campeão que não é convidado fora da disputa do título)
@@ -545,6 +554,7 @@ def gravar(eds: list[dict]) -> None:
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,
                              "; ".join((["RSSSF"] if e.trechos or e.tabelas else []) + (["ogol"] if e.ogol is not None or og["ligado"] else [])
+                                       + (["Flashscore"] if e.flashscore else [])
                                        + (["Wikipédia"] if d["wiki"] else [])), obs_ed])
         # tabelas conferidas com a soma dos jogos (as das edições sem jogos ou incompletas não são, a não ser as das
         # fases completas: conferir.FASES_COMPLETAS)
@@ -689,11 +699,19 @@ def relatorio(eds: list[dict]) -> None:
               "**Fontes:** RSSSF (lista de campeões, com o vice só em 1982; as páginas de temporada: de 1979 a 2000 só "
               "tabelas, classificações incompletas ou o campeão, e os jogos de 2001 em diante, alguns anos com rodadas "
               "sem resultado); ogol (Campeonato do Togo: os jogos de 2017/18 a 2025/26, para conferir data e placar); "
-              "Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; a lista de artilheiros; as tabelas dos "
-              "artigos de temporada, 3ª fonte).", "",
+              "Flashscore (os 240 jogos da 2011/12, que a RSSSF só tem com a tabela final: decisão do Guilherme, "
+              "26/12/2026, com a classificação pela tabela da RSSSF; e a 2ª fonte dos jogos da 2016/17, todos com o "
+              "mesmo placar); Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; a lista de artilheiros; as "
+              "tabelas dos artigos de temporada, 3ª fonte); togofoot (2ª fonte de artilheiros de 2017/18, 2021/22, "
+              "2022/23 e 2023/24).", "",
+              "**Artilheiros:** só os de duas fontes (RSSSF, Wikipédia en, togofoot, Flashscore); os de uma fonte só ficam "
+              "na nota da edição (pesquisa de pendências de fonte de 25/12/2026).", "",
               "**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista "
-              "de títulos e pelas notas das páginas. Regras em `coleta/tog-1/clubes_tog.py`.", "",
-              "**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos "
+              "de títulos e pelas notas das páginas: AC Barracuda = AS Togo-Port (RSSSF, nota de 2023/24; republicoftogo.com, "
+              "02/07/2023); AS OTR = AS Douane (RSSSF, nota de 2016/17; OTR, 18/09/2015; decisão do Guilherme, 23/12); "
+              "Kakadlé (Défalé, prefeitura de Doufelgou) = a grafia \"Kakadl\" das páginas (identidade de confiança "
+              "média). Regras em `coleta/tog-1/clubes_tog.py`.", "",
+              "**Regras:** o placar é o da RSSSF (na 2011/12, o do Flashscore). A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos "
               "por vitória até 1993); sem ela, a classificação incompleta da página (os participantes sem posição vêm "
               "depois, na ordem da página). Jogo com só o vencedor conhecido (\"bt\", \"lt\") entra sem placar.", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |",
@@ -717,6 +735,9 @@ def relatorio(eds: list[dict]) -> None:
                 especiais.append(f"{rot} — {j['m']}{placar} {j['v']} ({x.data or 's/d'}){': ' + x.nota if x.nota else ''}")
         og = d.get("ogol") or {}
         fontes = []
+        if e.flashscore:
+            fontes.append(f"Flashscore: base dos jogos ({sum(1 for j in d['p']['jogos'] if j['j'] and j['j'].texto.startswith('flashscore:'))} "
+                          "jogos); a tabela da RSSSF é a classificação")
         if e.ogol is not None:
             fontes.append(f"ogol: base dos jogos ({sum(1 for j in d['p']['jogos'] if j['j'] and j['j'].texto.startswith('ogol:'))} jogos)")
         elif og.get("ligado"):

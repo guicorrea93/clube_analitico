@@ -1,5 +1,6 @@
 """Lê os jogos de cada edição do campeonato do Togo: trechos das páginas da RSSSF (data/coleta/tog-1/rsssf/) com o leitor
-comum (rsssf_africa), as tabelas e as classificações incompletas das páginas antigas.
+comum (rsssf_africa), as tabelas e as classificações incompletas das páginas antigas. A 2011/12 (só a tabela final na
+RSSSF) tem os jogos do Flashscore (flashscore.py, texto "flashscore:<id>").
 
 Uso como biblioteca: ler(edicao) -> (jogos, tabelas); parcial(edicao) -> classificação incompleta; campeoes() ->
 {temporada: (campeão, vice) como na lista}.
@@ -221,8 +222,18 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
     for pagina, ini, fim in e.tabelas:
         trecho, ini, fim = _trecho(pagina, ini, fim)
         tabelas += rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)[1]
+    # 2011/12: a página só tem a tabela final; os jogos vêm do Flashscore (flashscore.py), com data e rodada, e a tabela
+    # da RSSSF continua a classificação (decisão do Guilherme, 26/12/2026)
+    if e.flashscore:
+        import flashscore
+        fs = sorted((g for g in flashscore.jogos(e.temporada) if g["gm"] is not None),
+                    key=lambda g: (g["rodada"] or 0, g["data"] or "", g["id"]))
+        for k, g in enumerate(fs):
+            jogos.append(rsssf_africa.Jogo(linha=10 ** 5 + k, mandante=g["m"], visitante=g["v"], gm=g["gm"], gv=g["gv"],
+                                           rodada=g["rodada"], data=g["data"], fase=g["fase"], ano_fixo=True,
+                                           texto=f"flashscore:{g['id']}"))
     # ano das datas pela janela da temporada, com a edição inteira (a fase final não define o começo)
-    _acerta_anos([x for x in jogos if not x.texto.startswith("ogol")], e)
+    _acerta_anos([x for x in jogos if not x.texto.startswith(("ogol", "flashscore"))], e)
     return jogos, tabelas
 
 

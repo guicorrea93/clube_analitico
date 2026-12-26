@@ -438,6 +438,21 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     no mesmo commit e 4 no 0f66d140 (CIV1-013 e MTN1-011 em parte, CMR1-004 sem erro, SEN1-017 sem 2ª fonte). Conferidos
     de novo no pacote de 25/12: os 26 altos batem com a fonte. Não são erro (decisão respondida): CGO1-017 (D-104 b),
     BOT1-017 (D-141), MTN1-019 (D-148), MTN1-022 (D-147). A D-228 está na seção 4.
+13ar. **Pendências de fonte das 33 ligas sem a 1ª revisão (ordem do Guilherme de 25/12: os ajustes antes da revisão;
+    cada liga terminada vai à lista "pronta para a 1ª revisão").** No GitHub 541ed9fe (a D-228 do 13aq). Em 4 lotes: A
+    ken, uga, moz, tog, nig, swz, bfa, cpv; B ben, gab, com, gam, eqg, mad, gnb, rwa; C zim, nam, mwi, sle, bdi, lbr,
+    eth, les; D cta, ssd, mri, cha, eri, stp, dji, som, sey. Em cada lote, um agente de pesquisa por liga (só leitura:
+    jogos que faltam em temporadas recentes, 3ª fonte de divergências, identidades, artilheiros com 2 fontes) e depois
+    um agente por liga que aplica só nos arquivos da liga (nada no comum); eu confiro (reprodução, carga, documentar) e
+    faço o commit do lote. **Lote A feito (26/12):** decisões do Guilherme: tog-1 2011/12 com os 240 jogos do Flashscore
+    (coleta/tog-1/flashscore.py; 11 das 16 linhas da tabela fecham, a classificação é a da RSSSF); ken-1 Re-Union = só o
+    Luo United (o Luo Union separado, com 1964 e 1975); ken-1 2001, os 2 abandonados sem valer; bfa-1 2003/04 com os
+    dois artilheiros. swz-1 2011/12 com os 132 jogos do Soccerway (coleta/swz-1/soccerway.py; fecham 100%). O resto e o
+    que fica aberto estão nas PENDENCIAS de cada liga e no recado do pedidos-africa.md. Fontes que funcionaram: o
+    Internet Archive (Soccerway, Betexplorer e ogol antigos, Daily Nation), o Flashscore/Soccerway novo (feed com o
+    x-fsign), a federação (FCF, FFRIM, FENIFOOT), a imprensa local (togofoot, Kawowo, Africa Press, Times of Eswatini, A
+    Bola, Jornal Domingo, RFI) e o gioscore. Depois do lote A: o parecer da revisão de 26/12 (consertos do comum e das
+    ligas revisadas) e os lotes B, C e D.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)

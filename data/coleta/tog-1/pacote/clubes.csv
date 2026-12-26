@@ -1,42 +1,42 @@
 clube,regiao,cidade,pais,nomes_fonte
-AC Barracuda,Grand Lomé,Lomé,TOG,ogol:AS Togo-Port:2017-2025|rsssf:AC Barracuda (Lomé):2023-2025|rsssf:AS Togo Port:2003|rsssf:AS Togo-Port:2003-2009|rsssf:AS Togo-Port (Lomé):2003-2022|rsssf:Association Sportive Togo-Port (Lomé):2011-2014|rsssf:Barracuda:2023-2025|rsssf:Togo Port:2013-2016|rsssf:Togo-Port:2004-2022
+AC Barracuda,Grand Lomé,Lomé,TOG,flashscore:Barracuda:2011|ogol:AS Togo-Port:2017-2025|rsssf:AC Barracuda (Lomé):2023-2025|rsssf:AS Togo Port:2003|rsssf:AS Togo-Port:2003-2009|rsssf:AS Togo-Port (Lomé):2003-2022|rsssf:Association Sportive Togo-Port (Lomé):2011-2014|rsssf:Barracuda:2023-2025|rsssf:Togo Port:2013-2016|rsssf:Togo-Port:2004-2022
 AC Merlan,Grand Lomé,Lomé,TOG,rsssf:AC Merlan:2002-2009|rsssf:AC Merlan (Lomé):2002-2006|rsssf:Merlan:2006-2009
-AC Semassi,Centrale,Sokodé,TOG,ogol:AC Semassi:2017-2025|rsssf:AC Semassi FC (Sokodé):2002|rsssf:AC Sèmassi FC:2009|rsssf:AC Sèmassi FC (Sokodé):2003-2006|rsssf:AC Sèmassi de Sokodé:2011-2025|rsssf:Semassi:1995-2003|rsssf:Semassi (Sokodé):1997-1999|rsssf:Sèmassi:2001-2025|rsssf:Sèmassi (Sokodé):1980|rsssf:Sémassi:2001-2014
+AC Semassi,Centrale,Sokodé,TOG,flashscore:Semassi:2011|ogol:AC Semassi:2017-2025|rsssf:AC Semassi FC (Sokodé):2002|rsssf:AC Sèmassi FC:2009|rsssf:AC Sèmassi FC (Sokodé):2003-2006|rsssf:AC Sèmassi de Sokodé:2011-2025|rsssf:Semassi:1995-2003|rsssf:Semassi (Sokodé):1997-1999|rsssf:Sèmassi:2001-2025|rsssf:Sèmassi (Sokodé):1980|rsssf:Sémassi:2001-2014
 AS Binah,Kara,Pagouda,TOG,ogol:Binah:2021-2025|rsssf:AS Binah (Pagouda):2021-2025|rsssf:Binah:2021-2025
-AS OTR,Grand Lomé,Lomé,TOG,ogol:AS OTR:2017-2025|rsssf:AS Douanes:1999-2009|rsssf:AS Douanes (Lomé):2001-2006|rsssf:AS Douanes Lome:2001|rsssf:AS OTR (Lomé):2016-2025|rsssf:As Douanes:2001|rsssf:Association Sportive Douanes (Lomé):2011-2014|rsssf:Douanes:2006-2014|rsssf:OTR:2016-2025
+AS OTR,Grand Lomé,Lomé,TOG,flashscore:Douanes Lome:2011|ogol:AS OTR:2017-2025|rsssf:AS Douanes:1999-2009|rsssf:AS Douanes (Lomé):2001-2006|rsssf:AS Douanes Lome:2001|rsssf:AS OTR (Lomé):2016-2025|rsssf:As Douanes:2001|rsssf:Association Sportive Douanes (Lomé):2011-2014|rsssf:Douanes:2006-2014|rsssf:OTR:2016-2025
 ASC Kara,Kara,Kara,TOG,ogol:ASC Kara:2017-2025|rsssf:ASC Kara:2017-2025|rsssf:ASC Kara de Kara:2017-2025
 ASFOSA,Grand Lomé,Lomé,TOG,rsssf:ASFOSA (Lomé):1980
-ASKO Kara,Kara,Kara,TOG,ogol:ASKO Kara:2017-2025|rsssf:ASKO:2001-2025|rsssf:ASKO FC:2001|rsssf:ASKO FC (Kara):2001-2004|rsssf:ASKO Kara:1997-2009|rsssf:ASKO de Kara:2011-2025|rsssf:Asko:1995-2002|rsssf:Asko Kara:2002|rsssf:Association Sportive de la Kozah FC (Kara):2005-2006
-Abou Ossé,Plateaux,Anié,TOG,rsssf:Abou 0ssé:2002|rsssf:Abou Osse:2001-2002|rsssf:Abou Ossé:2001-2009|rsssf:Abou Ossé FC:2009|rsssf:Abou Ossé FC (Anié):2002-2006|rsssf:Abou Ossé FC de Anié:2011|rsssf:Abou-Osse:1999|rsssf:Abou-Ossé:2001-2002
+ASKO Kara,Kara,Kara,TOG,flashscore:Kara:2011|ogol:ASKO Kara:2017-2025|rsssf:ASKO:2001-2025|rsssf:ASKO FC:2001|rsssf:ASKO FC (Kara):2001-2004|rsssf:ASKO Kara:1997-2009|rsssf:ASKO de Kara:2011-2025|rsssf:Asko:1995-2002|rsssf:Asko Kara:2002|rsssf:Association Sportive de la Kozah FC (Kara):2005-2006
+Abou Ossé,Plateaux,Anié,TOG,flashscore:Abou-Osse:2011|rsssf:Abou 0ssé:2002|rsssf:Abou Osse:2001-2002|rsssf:Abou Ossé:2001-2009|rsssf:Abou Ossé FC:2009|rsssf:Abou Ossé FC (Anié):2002-2006|rsssf:Abou Ossé FC de Anié:2011|rsssf:Abou-Osse:1999|rsssf:Abou-Ossé:2001-2002
 Aiglons de Lomé,Grand Lomé,Lomé,TOG,rsssf:Aiglons (Lomé):1980
 Anges de Notsè,Plateaux,Notsè,TOG,ogol:Anges Notsè:2017-2022|rsssf:Anges:2013-2022|rsssf:Anges FC de Notsè:2013-2022
 CDF Haknour,Kara,Bafilo,TOG,ogol:Haknour:2024|rsssf:CDF Haknour:2024|rsssf:CDF Haknour (Bafilo):2024
 Doumbé,Savanes,Sansanné-Mango,TOG,ogol:Doumbé De Mango:2024|ogol:Doumbé FC:2023|rsssf:Doumbe:2001|rsssf:Doumbé:1995-2024|rsssf:Doumbé (Sansanné Mango):1997-1999|rsssf:Doumbé FC:2001|rsssf:Doumbé FC (Mango):2023-2024|rsssf:Doumbé FC (Sansanné Mango):2002-2006
 Dumas,,,TOG,rsssf:Dumas:1997-2000
-Dynamic Togolais,Grand Lomé,Lomé,TOG,ogol:DYTO:2017-2025|rsssf:Dynamic Togolais:2009|rsssf:Dynamic Togolais (Lomé):1997-2006|rsssf:Dynamic Togolais FC (Lomé):2013-2025|rsssf:Dynamic Togolais de Lomé:2011|rsssf:Dyto:2001-2025|rsssf:Dyto FC:2001
+Dynamic Togolais,Grand Lomé,Lomé,TOG,flashscore:Dynamic Togolais:2011|ogol:DYTO:2017-2025|rsssf:Dynamic Togolais:2009|rsssf:Dynamic Togolais (Lomé):1997-2006|rsssf:Dynamic Togolais FC (Lomé):2013-2025|rsssf:Dynamic Togolais de Lomé:2011|rsssf:Dyto:2001-2025|rsssf:Dyto FC:2001
 Dzahini,Plateaux,Amou-Oblo,TOG,rsssf:Dzahini:2001|rsssf:Dzahini FC:2001
 Entente II,Grand Lomé,Lomé,TOG,ogol:Entente II:2021-2025|rsssf:Entente II:1995-2025|rsssf:Entente II (Lomé):1980-2025
 Espoir de Tsévié,Maritime,Tsévié,TOG,ogol:Espoir de Tsevié:2017-2025|rsssf:Espoir:2017-2025|rsssf:Espoir FC (Zio):2022-2025|rsssf:Espoir FC de Tsévié:2017
 Etoile Filante de Lomé,Grand Lomé,Lomé,TOG,ogol:Etoile Filante:2024-2025|rsssf:Etoile:2002|rsssf:Etoile Filante:1995-2025|rsssf:Etoile Filante (Lomé):1997-2025|rsssf:Etoile Filante de Lomé:2013|rsssf:Étoile Filante:2009
 FC La Semeuse,Grand Lomé,Lomé,TOG,rsssf:FC La Semeuse:2001-2002|rsssf:FC La Semeuse (Lomé):2002|rsssf:FC Semeuse:2001|rsssf:La Semeuse:2002|rsssf:Semeuse:2001-2002
-Foadan,Savanes,Dapaong,TOG,ogol:Foadan:2017-2018|rsssf:Foadan:2009-2018|rsssf:Foadan FC de Dapaong:2011-2018
+Foadan,Savanes,Dapaong,TOG,flashscore:Foadan:2011|ogol:Foadan:2017-2018|rsssf:Foadan:2009-2018|rsssf:Foadan FC de Dapaong:2011-2018
 Gbikinti de Bassar,Kara,Bassar,TOG,ogol:Gbikinti:2017-2023|rsssf:Gbikinti:2013-2023|rsssf:Gbikinti (Bassar):1980-2023|rsssf:Gbikinti de Bassar:2013-2018|rsssf:Gbitinki:2016
 Gbohloé-Su,Maritime,Aného,TOG,ogol:Gbohloé:2018-2025|rsssf:Gbohloe:2000|rsssf:Gbohloe Su:2001|rsssf:Gbohloe-Su (Aného):1980|rsssf:Gbohloe-su (Aného):1997-1999|rsssf:Gbohloessou:2001|rsssf:Gbohloé Su:2001|rsssf:Gbohloé-su:2018-2025|rsssf:Gbohloé-su des Lacs (Aného):2018-2025|rsssf:Gbohloéssou:2001|rsssf:Ghohloe Sue:1995
-Gomido,Plateaux,Kpalimé,TOG,ogol:Gomido FC:2017-2025|rsssf:Gomido:1995-2025|rsssf:Gomido (Kpalimé):1980-2004|rsssf:Gomido (Palimé):1997-1999|rsssf:Gomido FC:2001-2009|rsssf:Gomido FC (Kpalimé):2005|rsssf:Gomido FC de Kpalimé:2011-2025
+Gomido,Plateaux,Kpalimé,TOG,flashscore:Gomido:2011|ogol:Gomido FC:2017-2025|rsssf:Gomido:1995-2025|rsssf:Gomido (Kpalimé):1980-2004|rsssf:Gomido (Palimé):1997-1999|rsssf:Gomido FC:2001-2009|rsssf:Gomido FC (Kpalimé):2005|rsssf:Gomido FC de Kpalimé:2011-2025
 Ifodjè,Plateaux,Atakpamé,TOG,ogol:Ifodje Atakpamé:2019-2021|rsssf:Ifodje:1995|rsssf:Ifodje (Atakpamé):1997-1999|rsssf:Ifodjè:2003-2021|rsssf:Ifodjè (Atakpamé):1980|rsssf:Ifodjè d Atakpamé:2003-2021
 Kakadlé,Kara,Défalé,TOG,ogol:Kakadi:2021-2023|rsssf:Kakadl:2021-2023|rsssf:Kakadl FC (Doufelgou):2021-2023|rsssf:Kakadle:2002|rsssf:Kakadlé:2002-2005|rsssf:Kakadlé FC (Défalé):2002-2004
-Kotoko de Lavié,Plateaux,Lavié,TOG,ogol:Kotoko FC:2017-2021|rsssf:Kotoko:2005-2021|rsssf:Kotoko FC:2009|rsssf:Kotoko FC (Lavié):2005-2021|rsssf:Kotoko FC de Lavié:2011-2017|rsssf:Kotoko de Laviè:2016
+Kotoko de Lavié,Plateaux,Lavié,TOG,flashscore:Kotoko:2011|ogol:Kotoko FC:2017-2021|rsssf:Kotoko:2005-2021|rsssf:Kotoko FC:2009|rsssf:Kotoko FC (Lavié):2005-2021|rsssf:Kotoko FC de Lavié:2011-2017|rsssf:Kotoko de Laviè:2016
 Kpetsu,Maritime,Tsévié,TOG,rsssf:Kpetsu (Tsevié):1980
 Lomé 1,Grand Lomé,Lomé,TOG,
 Léopards,,,TOG,rsssf:Léopards:1980
-Maranatha,Plateaux,Fiokpo,TOG,ogol:Maranatha FC:2017-2021|rsssf:Maranatha:1999-2021|rsssf:Maranatha FC:2001-2009|rsssf:Maranatha FC (Fiokpo):2001-2004|rsssf:Maranatha FC de Fiokpo (Womé):2011-2021|rsssf:Maranatha Football Club (Fiokpo):2005-2006
+Maranatha,Plateaux,Fiokpo,TOG,flashscore:Maranatha:2011|ogol:Maranatha FC:2017-2021|rsssf:Maranatha:1999-2021|rsssf:Maranatha FC:2001-2009|rsssf:Maranatha FC (Fiokpo):2001-2004|rsssf:Maranatha FC de Fiokpo (Womé):2011-2021|rsssf:Maranatha Football Club (Fiokpo):2005-2006
 Modèle de Lomé,Grand Lomé,Lomé,TOG,rsssf:AC Modèle (Lomé):2002|rsssf:Modele:2001|rsssf:Modèle:1995-2002|rsssf:Modèle (Lomé):1997-1999
-OC Agaza,Grand Lomé,Lomé,TOG,ogol:Agaza:2017|rsssf:AGAZA (Lomé):1997-1999|rsssf:Agaza:1995-2017|rsssf:Agaza OS (Lomé):1980|rsssf:OC Agaza de Lomé:2011-2017|rsssf:OC Omnisports Agaza (Lomé):2002-2006|rsssf:Omnisports Club Agaza (Lomé):2001
-Okiti,Plateaux,Badou,TOG,rsssf:Okiti FC de Badou:2011
-Sara Sport,Kara,Bafilo,TOG,ogol:Sara Sport:2018-2022|rsssf:Sara:2002-2022|rsssf:Sara FC:2001-2002|rsssf:Sara Sport:2001-2003|rsssf:Sara Sport FC (Bafilo):2002-2022|rsssf:Sara Sport FC de Bafilo:2011|rsssf:Sara Sports:2002|rsssf:Sarasport (Bafilo):1999
+OC Agaza,Grand Lomé,Lomé,TOG,flashscore:Agaza:2011|ogol:Agaza:2017|rsssf:AGAZA (Lomé):1997-1999|rsssf:Agaza:1995-2017|rsssf:Agaza OS (Lomé):1980|rsssf:OC Agaza de Lomé:2011-2017|rsssf:OC Omnisports Agaza (Lomé):2002-2006|rsssf:Omnisports Club Agaza (Lomé):2001
+Okiti,Plateaux,Badou,TOG,flashscore:Okiti:2011|rsssf:Okiti FC de Badou:2011
+Sara Sport,Kara,Bafilo,TOG,flashscore:Sara Sport:2011|ogol:Sara Sport:2018-2022|rsssf:Sara:2002-2022|rsssf:Sara FC:2001-2002|rsssf:Sara Sport:2001-2003|rsssf:Sara Sport FC (Bafilo):2002-2022|rsssf:Sara Sport FC de Bafilo:2011|rsssf:Sara Sports:2002|rsssf:Sarasport (Bafilo):1999
 Tambo,Plateaux,Datcha,TOG,ogol:Tambo:2022-2025|rsssf:Tambo:2022-2025|rsssf:Tambo FC (Datcha):2022-2025
-Tchaoudjo AC,Centrale,Sokodé,TOG,rsssf:Tchaoudjo:2005-2013|rsssf:Tchaoudjo AC:2009|rsssf:Tchaoudjo Athlétic Club (Sokodé):2005-2006|rsssf:Tchaoudjo Athlétic Club de Sokodé:2011-2013
+Tchaoudjo AC,Centrale,Sokodé,TOG,flashscore:Tchaoudjo Athletic:2011|rsssf:Tchaoudjo:2005-2013|rsssf:Tchaoudjo AC:2009|rsssf:Tchaoudjo Athlétic Club (Sokodé):2005-2006|rsssf:Tchaoudjo Athlétic Club de Sokodé:2011-2013
 Togo Telecom,Grand Lomé,Lomé,TOG,rsssf:Telecom:2001|rsssf:Togo Telecom:2001-2002|rsssf:Togo Telecom FC (Lomé):2002-2003|rsssf:Togo Télécom:2002-2009|rsssf:Togo Télécom FC:2009|rsssf:Togo Télécom FC (Lomé):2004-2006|rsssf:Togotelecom:2000
-US Koroki,Centrale,Tchamba,TOG,ogol:Koroki:2017-2021|rsssf:Koroki:2006-2021|rsssf:US Koroki:2009|rsssf:US Koroki Métété de Tchamba:2017-2021|rsssf:US Koroki de Tchamba:2016|rsssf:Union Sportive Koroki (Tchamba):2006-2013
+US Koroki,Centrale,Tchamba,TOG,flashscore:Koroki Metete:2011|ogol:Koroki:2017-2021|rsssf:Koroki:2006-2021|rsssf:US Koroki:2009|rsssf:US Koroki Métété de Tchamba:2017-2021|rsssf:US Koroki de Tchamba:2016|rsssf:Union Sportive Koroki (Tchamba):2006-2013
 US Masséda,,,TOG,rsssf:Masséda:2006-2009|rsssf:US Masséda:2009|rsssf:Union Sportive de Masséda:2006
-Unisport de Sokodé,Centrale,Sokodé,TOG,ogol:Unisport de Sokodé:2017-2025|rsssf:Unisport:2013-2025|rsssf:Unisport de Sokodé:2011-2025
+Unisport de Sokodé,Centrale,Sokodé,TOG,flashscore:Unisport:2011|ogol:Unisport de Sokodé:2017-2025|rsssf:Unisport:2013-2025|rsssf:Unisport de Sokodé:2011-2025

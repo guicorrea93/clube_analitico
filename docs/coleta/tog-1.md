@@ -8,11 +8,13 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 **Fora do pacote:** a era colonial, 1963, os anos sem competição, a 2026/27, as copas (Coupe du Togo, Coupe de l'Indépendance, Royals Cup e outras), as supercopas, os torneios de pré-temporada, a 2ª e a 3ª divisões.
 
-**Fontes:** RSSSF (lista de campeões, com o vice só em 1982; as páginas de temporada: de 1979 a 2000 só tabelas, classificações incompletas ou o campeão, e os jogos de 2001 em diante, alguns anos com rodadas sem resultado); ogol (Campeonato do Togo: os jogos de 2017/18 a 2025/26, para conferir data e placar); Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; a lista de artilheiros; as tabelas dos artigos de temporada, 3ª fonte).
+**Fontes:** RSSSF (lista de campeões, com o vice só em 1982; as páginas de temporada: de 1979 a 2000 só tabelas, classificações incompletas ou o campeão, e os jogos de 2001 em diante, alguns anos com rodadas sem resultado); ogol (Campeonato do Togo: os jogos de 2017/18 a 2025/26, para conferir data e placar); Flashscore (os 240 jogos da 2011/12, que a RSSSF só tem com a tabela final: decisão do Guilherme, 26/12/2026, com a classificação pela tabela da RSSSF; e a 2ª fonte dos jogos da 2016/17, todos com o mesmo placar); Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; a lista de artilheiros; as tabelas dos artigos de temporada, 3ª fonte); togofoot (2ª fonte de artilheiros de 2017/18, 2021/22, 2022/23 e 2023/24).
 
-**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista de títulos e pelas notas das páginas. Regras em `coleta/tog-1/clubes_tog.py`.
+**Artilheiros:** só os de duas fontes (RSSSF, Wikipédia en, togofoot, Flashscore); os de uma fonte só ficam na nota da edição (pesquisa de pendências de fonte de 25/12/2026).
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos por vitória até 1993); sem ela, a classificação incompleta da página (os participantes sem posição vêm depois, na ordem da página). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar.
+**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pela lista de títulos e pelas notas das páginas: AC Barracuda = AS Togo-Port (RSSSF, nota de 2023/24; republicoftogo.com, 02/07/2023); AS OTR = AS Douane (RSSSF, nota de 2016/17; OTR, 18/09/2015; decisão do Guilherme, 23/12); Kakadlé (Défalé, prefeitura de Doufelgou) = a grafia "Kakadl" das páginas (identidade de confiança média). Regras em `coleta/tog-1/clubes_tog.py`.
+
+**Regras:** o placar é o da RSSSF (na 2011/12, o do Flashscore). A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos por vitória até 1993); sem ela, a classificação incompleta da página (os participantes sem posição vêm depois, na ordem da página). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar.
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
@@ -59,7 +61,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 | 2005/06 | 16 | 209 (209) | 423 | 0 | 1 / 0 | Maranatha | pontos corridos |
 | 2006/07 | 16 | 242 (242) | 407 | 0 | 1 / 0 | ASKO Kara | pontos corridos |
 | 2009 | 16 | 240 (240) | 402 | 5 | 1 / 0 | Maranatha | pontos corridos |
-| 2011/12 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Dynamic Togolais | sem jogos (só a tabela final) |
+| 2011/12 | 16 | 240 (240) | 447 | 0 | 0 / 1 | Dynamic Togolais | pontos corridos |
 | 2013 | 16 | 242 (242) | 450 | 0 | 1 / 0 | Anges de Notsè | pontos corridos |
 | 2014 | 12 | 134 (134) | 239 | 0 | 1 / 0 | AC Semassi | pontos corridos |
 | 2016/17 | 14 | 182 (182) | 353 | 0 | 1 / 0 | AC Barracuda | pontos corridos |
@@ -224,6 +226,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2001
 
+- Sem fonte achada na pesquisa de 25/12/2026 (o Internet Archive estava fora do ar): as rodadas 4, 6 e 7 da 1ª fase.
 - jogos incompletos (a 1ª fase sem as rodadas 4, 6 e 7; a Super Division inteira)
 - as tabelas dos grupos da 1ª fase trazem o saldo no lugar dos gols (a classificação dos clubes que não foram à Super Division sai delas)
 - corrigido — AS OTR x Maranatha (2001-07-22): vitória de 3-0 dada ao Maranatha ("awarded 0-3 to Maranatha"; abandonado com 1-1 aos 89' por invasão de campo), como na tabela
@@ -234,6 +237,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2002
 
+- Sem fonte achada na pesquisa de 25/12/2026 (o Internet Archive estava fora do ar): os resultados que faltam nas rodadas 16 e 20.
 - jogos incompletos (a 16ª rodada e alguns jogos de outras sem resultado)
 - a tabela final da página só traz a ordem e os pontos (e o saldo do AS Douane e do Maranatha, empatados com 63); a tabela depois da 15ª rodada fica de fora
 - abandonado/suspenso, sem valer — Abou Ossé Doumbé (2002-03-17): abandoned at 1-1 in 72' due to rain
@@ -264,6 +268,8 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 ### 2004/05
 
 - Divergência que fica (erro da tabela da RSSSF): na poule A da 1ª fase a tabela dá 4-8 nos gols do OC Agaza, e a soma da poule não fecha (24 gols marcados e 23 sofridos); os seis jogos do Agaza dão 4-9.
+- Artilheiro de uma fonte só (não entra no pacote): Koumaï Madjabaou (AS Douane), sem os gols.
+- Sem fonte achada na pesquisa de 25/12/2026 (o Internet Archive estava fora do ar): os gols do OC Agaza na poule A.
 - tabela publicada x jogos — togo05:21: OC Agaza tabela [6, 1, 2, 3, 4, 8] jogos [6, 1, 2, 3, 4, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - decidido fora de campo — AC Barracuda Doumbé (2005-04-30): awarded 3-0; Doumbé dns
 - abandonado/suspenso, sem valer — AC Semassi Maranatha (2005-06-15): 0-0, abd at 20' due to the rain
@@ -292,6 +298,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2006/07
 
+- Artilheiro de uma fonte só (não entra no pacote): Mawuli Houedakor (Togo Telecom), sem os gols.
 - decidido fora de campo — Maranatha US Masséda (2006-09-23): awarded 3-0; Masséda dns
 - abandonado/suspenso, sem valer — AS OTR Tchaoudjo AC (2006-09-23): abandoned at 1-0 in 82' due to no light
 - decidido fora de campo — AC Semassi OC Agaza (2006-09-24): awarded 3-0; Agaza dns
@@ -319,7 +326,16 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2011/12
 
-- a página só traz a tabela final, sem jogos
+- Jogos do Flashscore (decisão do Guilherme, 26/12/2026): a página da RSSSF (togo2012) só traz a tabela final, que continua a classificação (Dynamic Togolais campeão, AS Douane, hoje AS OTR, vice). Os 240 jogos (34 rodadas no Flashscore, de 22/10/2011 a 21/10/2012) são do feed da página de resultados do Flashscore (132 no HTML e o resto nas duas páginas seguintes do feed, com o cabeçalho x-fsign), guardado em data/coleta/tog-1/flashscore/ (flashscore.py). O Etoile Filante e o US Masséda, que desistiram ("WITHDREW"), não têm jogos no Flashscore nem números na tabela.
+- Divergência que fica: 11 das 16 linhas da tabela da RSSSF fecham com os jogos do Flashscore; não fecham AS OTR (então AS Douane), Gomido, AC Barracuda (então AS Togo-Port), Foadan e Okiti. Quatro placares, trocados, fazem as cinco fecharem (hipótese da pesquisa de 25/12, sem prova; não aplicada): Gomido 3-0 AS Douane (flashscore:GGGOOKHp) com 1-1, AS Togo-Port 1-0 AS Douane (vDrGH99O) com 0-1, Foadan 2-0 AS Douane (8juxB4iG) com 0-2 e Okiti 1-0 Foadan (E1idcft0, 20ª rodada) com 3-0. O Flashscore põe o Gomido mandante nos dois jogos com o AS Douane. Fica o placar do Flashscore, com a nota no jogo; a classificação é a da tabela.
+- Sem fonte achada na pesquisa de 25/12/2026 (o Internet Archive estava fora do ar): o artilheiro (Euloge Placca Fessou, OC Agaza, 19 gols, só nas Wikipédias).
+- a página da RSSSF só traz a tabela final (a classificação); os 240 jogos são do Flashscore (decisão do Guilherme, 26/12/2026). 11 das 16 linhas da tabela fecham com os jogos; não fecham, nos resultados e nos gols, AS OTR (então AS Douane), Gomido, AC Barracuda (então AS Togo-Port) e Foadan, e, só nos gols, Okiti: quatro placares diferentes explicariam as cinco (nota nos jogos), sem 3ª fonte para dizer qual está certo
+- Flashscore: base dos jogos (240 jogos); a tabela da RSSSF é a classificação
+- tabela publicada x jogos — togo2012:22: AS OTR tabela [30, 14, 6, 10, 31, 19] jogos [30, 12, 5, 13, 27, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — togo2012:22: Gomido tabela [30, 9, 13, 8, 30, 25] jogos [30, 10, 12, 8, 32, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — togo2012:22: AC Barracuda tabela [30, 9, 10, 11, 29, 26] jogos [30, 10, 10, 10, 30, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — togo2012:22: Foadan tabela [30, 10, 7, 13, 24, 24] jogos [30, 11, 7, 12, 26, 20] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- tabela publicada x jogos — togo2012:22: Okiti tabela [30, 10, 7, 13, 25, 29] jogos [30, 10, 7, 13, 23, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 
 ### 2013
 
@@ -354,6 +370,8 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2016/17
 
+- Flashscore (2ª fonte, pesquisa de 25/12/2026): os 182 jogos com o mesmo placar da RSSSF; 22 com outra data, fica a da RSSSF. Nas outras temporadas conferidas no Flashscore (2009, 2013 e 2014) nada muda.
+- Artilheiro de uma fonte só (não entra no pacote): Ashraf Agoro (Unisport de Sokodé), 13 gols, só a Wikipédia en dá os gols.
 - decidido fora de campo — AC Barracuda Kotoko de Lavié (2016-11-19): awarded 3-0, Kotoko dns
 - decidido fora de campo — Gomido Kotoko de Lavié (2017-03-19): awarded 3-0; originally 3-2
 - decidido fora de campo — Foadan Anges de Notsè (2017-05-28): awarded 3-0, Anges dns
@@ -362,6 +380,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 - O ogol (2ª fonte) põe 15 jogos um ano depois (as rodadas de 23 a 30 de dezembro de 2017 em dezembro de 2018) e dá outra data, de dias ou semanas, a outros 4; fica a data da RSSSF (os jogos casam pelo par de clubes e pelo placar).
 - O jogo do ogol que não casa é Kotoko de Lavié x Maranatha (0-3): é o placar dado pelo tribunal; a RSSSF tem o 0-0 de campo, com o 0-3 dado ("awarded 0-3; originally 0-0").
+- Artilheiro com duas fontes: Koudagba Kossi (ASC Kara), 18 gols (RSSSF e togofoot, https://togofoot.tg/d1-asck-un-parcours-de-champion/; outro artigo do togofoot dá 13).
 - ogol: 239 jogos casados (edição 125231 do ogol, 240 jogos)
 - data diferente no ogol — AC Barracuda x Kotoko de Lavié: RSSSF 2018-01-24, ogol 2018-01-17; fica a da RSSSF
 - data diferente no ogol — Foadan x Espoir de Tsévié: RSSSF 2018-01-24, ogol 2018-01-28; fica a da RSSSF
@@ -391,6 +410,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 ### 2018/19
 
 - O ogol dá outra data (de 4 a 22 dias antes da RSSSF) a 20 jogos; fica a data da RSSSF.
+- Artilheiro de uma fonte só (não entra no pacote): Koudagba Kossi, 11 gols.
 - ogol: 182 jogos casados (edição 134132 do ogol, 182 jogos)
 - data diferente no ogol — ASC Kara x US Koroki: RSSSF 2018-11-21, ogol 2018-11-17; fica a da RSSSF
 - data diferente no ogol — Foadan x AC Barracuda: RSSSF 2018-11-21, ogol 2018-11-17; fica a da RSSSF
@@ -419,6 +439,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2019/20
 
+- Artilheiro de uma fonte só (não entra no pacote): Yéré e Akakpo, 7 gols cada.
 - parado pela Covid-19 depois da 20ª rodada (de 26) e encerrado em 26 de maio de 2020: "standings after round 20 considered final"; a federação declarou o ASKO campeão; ninguém caiu ("no clubs relegated; top level extended to 16 clubs")
 - ogol: 140 jogos casados (edição 160592 do ogol, 140 jogos)
 - decidido fora de campo — US Koroki AC Semassi (2019-11-17): awarded 0-3; abandoned at 2-1 in 77' due to violence; Koroki fielded ineligible players
@@ -427,20 +448,24 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 
 ### 2021
 
+- Artilheiro de uma fonte só (não entra no pacote): Nane Richard, 14 gols.
 - ogol: 118 jogos casados (edição 165040 do ogol, 118 jogos)
 
 ### 2021/22
 
+- Artilheiro com duas fontes: Abdoul Razak Coulibaly (ASC Kara), 14 gols (Wikipédia en e togofoot de 08/11/2022).
 - ogol: 142 jogos casados (edição 166149 do ogol, 142 jogos)
 - decidido fora de campo — ASKO Kara AS Binah (2021-12-12): awarded 3-0; originally 1-1, Binah fielded ineligible player
 
 ### 2022/23
 
+- Artilheiro com duas fontes: Justin Yéré Barowheou (ASKO Kara), 17 gols (Wikipédia en e togofoot de 05/06/2023).
 - ogol: 240 jogos casados (edição 184055 do ogol, 240 jogos)
 
 ### 2023/24
 
 - O ogol dá outra data, de 35 a 48 dias antes da RSSSF, a 39 jogos (31 deles em maio de 2024); fica a data da RSSSF. Dois jogos do ogol não casam: Gomido x Unisport de Sokodé (0-1, abandonado pela chuva na RSSSF) e Gbohloé-Su x Gbikinti de Bassar (0-0; 3-0 dado ao Gbohloé-Su na RSSSF, "Gbikinti forfeited").
+- Artilheiro com duas fontes: Bruno Kokou Avotor (AS OTR), 18 gols (togofoot, resumo da 30ª rodada de 08/07/2024, https://togofoot.tg/d1-lonato-j30-recapitulatif-resultats-buteurs-et-classement-2/, e Flashscore); a Wikipédia en dá 15.
 - ogol: 238 jogos casados (edição 187176 do ogol, 240 jogos)
 - data diferente no ogol — Gbikinti de Bassar x Espoir de Tsévié: RSSSF 2024-06-10, ogol 2024-04-23; fica a da RSSSF
 - data diferente no ogol — Espoir de Tsévié x ASKO Kara: RSSSF 2024-06-16, ogol 2024-05-04; fica a da RSSSF
@@ -492,6 +517,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 ### 2024/25
 
 - O ogol dá 0-0 em 13 jogos que a RSSSF tem com outro placar (10 deles de janeiro de 2025: parece placar não lançado) e outro placar em 2 (ASKO Kara x Unisport de Sokodé, 1-0 no ogol e 1-1 na RSSSF; Espoir x Tambo, 0-1 e 1-1); fica o da RSSSF, que fecha com a tabela final. O ogol dá outra data (7 dias antes) a 6 jogos de maio de 2025; fica a da RSSSF.
+- Artilheiro de uma fonte só (não entra no pacote): Akoro Bilali, 12 gols.
 - ogol: 182 jogos casados (edição 193562 do ogol, 182 jogos)
 - placar diferente no ogol — ASKO Kara x Unisport de Sokodé (2025-01-12): RSSSF 1-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — AS Binah x AC Barracuda (2025-01-18): RSSSF 1-0, ogol 0-0; fica o da RSSSF
@@ -524,6 +550,7 @@ Gerado por `python coleta/tog-1/importar.py`. Pacote em `data/coleta/tog-1/pacot
 ### 2025/26
 
 - O ogol dá outro placar em 3 jogos (Gomido x Entente II, 0-0 no ogol e 0-1 na RSSSF; AS OTR x AC Barracuda, 1-1 e 0-1; ASKO Kara x ASC Kara, 0-1 e 1-1); fica o da RSSSF, que fecha com a tabela final.
+- Artilheiro de uma fonte só (não entra no pacote): Souleymane Coulibaly, 13 gols.
 - ogol: 182 jogos casados (edição 209721 do ogol, 182 jogos)
 - placar diferente no ogol — AS OTR x AC Barracuda (2025-11-23): RSSSF 0-1, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — ASKO Kara x ASC Kara (2025-11-23): RSSSF 1-1, ogol 0-1; fica o da RSSSF

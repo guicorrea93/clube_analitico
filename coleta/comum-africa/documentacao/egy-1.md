@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 11574 (11573 com placar); **gols:** 24477; **gols com autor:** 3068 (13%); **cartões:** 0.
 - **Clubes:** 74; **artilheiros:** 58 edições com artilheiro (64 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 1083 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** 1ª divisão egípcia (Egyptian Premier League) de 1948/49, a primeira liga nacional, a 2025/26. Sem as temporadas não disputadas (1951/52 e 1967/68 a 1970/71); as não terminadas (1954/55, 1971/72, 1973/74, 1989/90, 2011/12 e 2012/13) entram sem campeão. Sem a Copa do Egito, a Liga do Cairo e o campeonato da U.I.S.S.E. (1913-1914), que a federação não reconhece.
 
 ## 2. Edições, fontes e regras
@@ -418,12 +418,6 @@ ano_inicio da temporada.
 - Divergências entre a tabela da RSSSF e os jogos do ogol sem terceira fonte (1979/80, 1980/81) e as que a Wikipédia confirma a tabela (1977/78 Zamalek, 1991/92 Damanhour 0-0 Zamalek = 1-2?, 2010/11): o jogo provável está no relatório; nenhum placar foi mudado.
 - Identidade a conferir: o "Sohag Railways" de 2000/01 e o "Sohag" de 2001/02 entraram como um clube só; o Al-Shourta de 1975/76 entrou como Ittihad El-Shorta; o "Suez Club" do ogol é o Ittihad Suez só em 1965/66.
 - Revisão de 24/12: EGY1-001, EGY1-008 e RC5-123 feitos.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/egy-1.md`):
-
-- EGY1-001 (media) C datas (ano errado) — 1999/00, 2001/02, 2002/03, 2005/06, 2007/08, 2008/09, 2013/14 a 2020/21, 2023/24, 2024/25: RSSSF egy2016: rodadas de out/2015 em diante, com '[Jan 5]', '[Feb 3]' (adiados) antes de '[Dec 6]' (o leitor passa o ano de novo); transfermarkt (calendário completo): 2015/16 258 de 306 jogos só com o ano diferente, 20
-- EGY1-008 (baixa) C placares (amostra transfermarkt) — 2000/01, 2010/11, 2015/16, 2020/21: transfermarkt gesamtspielplan EGY1 | SUGESTÃO: conferir as 13 linhas com uma 3ª fonte (ogol, página do jogo) antes de mudar; parte pode ser mando trocado; mexer em: coleta/egy-1/explicacoes.py CORRIGE | RECONF 10/12: 201
-- RC5-123 (baixa) D autores (nota da página gravada como jogador) — 1999/00: RSSSF egy00 linha 211: '[Walid Abdullatif 52, 57, one scorer missing; Majdi Mohamed 87]' | SUGESTÃO: gol sem autor (não gravar 'one scorer missing' como jogador), como o RC5-080 pede para 'result stood'; fonte: https://w
 
 ## 10. Arquivos e comandos
 

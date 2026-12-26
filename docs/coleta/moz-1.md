@@ -20,12 +20,12 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 | 1977 | 10 | 20 (20) | 92 | 0 | 1 / 0 | Desportivo de Maputo | 3 grupos + fase final |
 | 1978 | 10 | 21 (21) | 74 | 0 | 1 / 0 | Desportivo de Maputo | 3 grupos + fase final |
 | 1979 | 16 | 71 (71) | 250 | 0 | 3 / 0 | Costa do Sol | 2 grupos + fase final |
-| 1980 | 11 | 71 (71) | 181 | 0 | 0 / 0 | Costa do Sol | jogos incompletos (só os resultados que a página traz) |
-| 1981 | 19 | 56 (56) | 151 | 0 | 0 / 0 | Têxtil do Púnguè | jogos incompletos (só os resultados que a página traz) |
+| 1980 | 11 | 71 (71) | 181 | 0 | 2 / 0 | Costa do Sol | jogos incompletos (só os resultados que a página traz) |
+| 1981 | 19 | 56 (56) | 151 | 0 | 3 / 0 | Têxtil do Púnguè | jogos incompletos (só os resultados que a página traz) |
 | 1982 | 8 | 35 (35) | 74 | 0 | 0 / 0 | Ferroviário de Maputo | jogos incompletos (só os resultados que a página traz) |
 | 1983 | 4 | 17 (17) | 60 | 0 | 0 / 0 | Desportivo de Maputo | jogos incompletos (só os resultados que a página traz) |
 | 1984 | 6 | 24 (24) | 59 | 0 | 0 / 0 | Maxaquene | jogos incompletos (só os resultados que a página traz) |
-| 1985 | 15 | 12 (12) | 52 | 0 | 0 / 0 | Maxaquene | jogos incompletos (só os resultados que a página traz) |
+| 1985 | 15 | 12 (12) | 52 | 0 | 1 / 0 | Maxaquene | jogos incompletos (só os resultados que a página traz) |
 | 1986 | 1 | 0 (0) | 0 | 0 | 0 / 0 | Maxaquene |  |
 | 1987 | 16 | 36 (36) | 128 | 0 | 5 / 0 | Matchedje de Maputo | 4 grupos + fase final |
 | 1988 | 12 | 11 (11) | 24 | 0 | 0 / 0 | Desportivo de Maputo | jogos incompletos (só os resultados que a página traz) |
@@ -34,8 +34,8 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 | 1991 | 16 | 37 (37) | 91 | 0 | 5 / 0 | Costa do Sol | 4 grupos + fase final |
 | 1992 | 8 | 57 (57) | 110 | 0 | 0 / 1 | Costa do Sol | pontos corridos |
 | 1993 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Costa do Sol | sem jogos (só a tabela final) |
-| 1994 | 25 | 96 (96) | 205 | 0 | 0 / 0 | Costa do Sol | jogos incompletos (só os resultados que a página traz) |
-| 1995 | 27 | 47 (47) | 97 | 0 | 0 / 0 | Desportivo de Maputo | jogos incompletos (só os resultados que a página traz) |
+| 1994 | 25 | 96 (96) | 205 | 0 | 1 / 0 | Costa do Sol | jogos incompletos (só os resultados que a página traz) |
+| 1995 | 27 | 47 (47) | 97 | 0 | 1 / 0 | Desportivo de Maputo | jogos incompletos (só os resultados que a página traz) |
 | 1996 | 6 | 7 (7) | 16 | 0 | 0 / 0 | Ferroviário de Maputo | jogos incompletos (só os resultados que a página traz) |
 | 1997 | 4 | 6 (6) | 3 | 0 | 0 / 0 | Ferroviário de Maputo | jogos incompletos (só os resultados que a página traz) |
 | 1998/99 | 6 | 30 (30) | 88 | 0 | 1 / 0 | Ferroviário de Maputo | fase final |
@@ -167,13 +167,11 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 
 ### 1992
 
-- Divergências que ficam (sem terceira fonte): Ferroviário de Maputo x Maxaquene, nos dois turnos, fecha com a tabela se um dos dois placares estiver invertido (1-0 e 1-2 na página); faltam 2 gols contra do Conseng e sobram 2 do Desportivo de Maputo.
-- tabela publicada x jogos — moz92:18: Ferroviário de Maputo tabela [14, 7, 4, 3, 18, 14] jogos [14, 8, 4, 2, 19, 13] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
+- Ferroviário de Maputo x Maxaquene da 5ª rodada ("[inferred]" na página): a página de hoje dá 1-0, a versão de 2003 dá a vitória do Maxaquene ("lt"); entra 0-1, o placar mínimo, que faz as linhas dos dois clubes fecharem com a tabela (ver CORRIGE; pesquisa de 25/12). Divergência que fica (sem terceira fonte): faltam 2 gols contra do Conseng e sobram 2 do Desportivo de Maputo.
+- Rebaixados: a versão de 2003 da página marcava o Chingale de Tete e o Conseng como "Relegated"; a de hoje tirou a marca. Sem outra fonte, ficam sem rebaixamento.
 - tabela publicada x jogos — moz92:18: Desportivo de Maputo tabela [14, 7, 1, 6, 14, 6] jogos [14, 7, 1, 6, 14, 8] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — moz92:18: Maxaquene tabela [14, 4, 6, 4, 11, 11] jogos [14, 3, 6, 5, 10, 12] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — moz92:18: Conseng tabela [14, 1, 1, 12, 5, 28] jogos [14, 1, 1, 12, 5, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- provável jogo da diferença: Ferroviário de Maputo 1-0 Maxaquene (None, moz92:58); com 0-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
-- provável jogo da diferença: Maxaquene 1-2 Ferroviário de Maputo (None, moz92:106); com 2-1 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Ferroviário de Maputo x Maxaquene (None): a versão de 2003 da página da RSSSF dá a vitória do Maxaquene ("Ferr. Maputo lt Maxaquene"; a de hoje, "1-0" numa rodada "[inferred]"); 0-1, o placar mínimo, faz as linhas dos dois clubes fecharem com a tabela (o placar exato não é conhecido)
 - corrigido — Clube de Gaza x Desportivo de Maputo (1992-06-14): abandonado pela chuva ("abd due to rain") e repetido em 5/7 (a tabela conta 14 jogos de cada clube)
 - abandonado/suspenso, sem valer — Clube de Gaza 0-1 Desportivo de Maputo (1992-06-14): 0-1; abd due to rain
 
@@ -233,7 +231,7 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 
 ### 2004
 
-- A lista da Wikipédia pt dá o Ferroviário de Maputo campeão (vice: Desportivo de Maputo); a RSSSF e a Wikipédia en dão o Ferroviário de Nampula, o primeiro título de um clube de fora de Maputo: fica a RSSSF.
+- A lista da Wikipédia pt dá o Ferroviário de Maputo campeão (vice: Desportivo de Maputo); a RSSSF e a Wikipédia en dão o Ferroviário de Nampula: fica a RSSSF. A Wikipédia pt erra: o ogol (os 132 jogos) também dá o Ferroviário de Nampula em 1º (44 pontos), o Desportivo de Maputo em 2º (42) e o Ferroviário de Maputo em 3º (35), e o Ferroviário de Nampula jogou a Liga dos Campeões da CAF de 2005 como campeão (pesquisa de 25/12). É o único título do Ferroviário de Nampula (não o primeiro de um clube de fora de Maputo: o Textáfrica, de Chimoio, ganhou em 1976 e o Têxtil do Púnguè, da Beira, em 1981).
 - ogol: 132 jogos casados (edição 121732 do ogol, 132 jogos)
 - campeão diferente na Wikipédia: Ferroviário de Maputo (RSSSF: Ferroviário de Nampula)
 
@@ -271,6 +269,7 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 
 ### 2009
 
+- Artilheiro: Jerry Sitoe (Ferroviário de Maputo), 16 gols, pela lista de artilheiros da RSSSF (moztops.html) e pela Wikipédia en (a página da temporada da RSSSF não dá artilheiro).
 - ogol: 182 jogos casados (edição 5976 do ogol, 182 jogos)
 - data diferente no ogol — Chingale de Tete x Ferroviário de Maputo: RSSSF 2009-06-24, ogol 2009-06-28; fica a da RSSSF
 - placar diferente no ogol — Ferroviário de Nacala x UD Songo (2009-11-08): RSSSF 1-0, ogol 2-1; fica o da RSSSF
@@ -279,6 +278,7 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 ### 2010
 
 - O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 4 jogos (os dois turnos do Ferroviário de Pemba com o Ferroviário da Beira e com o Desportivo de Maputo); fica o mando da RSSSF.
+- Artilheiro fora do pacote: a lista da RSSSF (moztops.html) e a Wikipédia en dão Jerry Sitoe (Ferroviário de Maputo) com 16 gols, os mesmos números de 2009, e a pesquisa de 25/12 não achou outra fonte (confiança baixa).
 - ogol: 178 jogos casados (edição 15124 do ogol, 182 jogos)
 - placar diferente no ogol — Desportivo de Maputo x Sporting da Beira (2010-05-26): RSSSF 2-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Ferroviário de Pemba x UD Songo (2010-06-20): RSSSF 1-2, ogol 1-1; fica o da RSSSF
@@ -306,6 +306,7 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 ### 2013
 
 - O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 2 jogos (Liga Desportiva de Maputo x Matchedje de Maputo, nos dois turnos); fica o mando da RSSSF.
+- Artilheiro: Sonito (Liga Desportiva de Maputo, "ex Liga Muçulmana" na lista), 18 gols, pela lista de artilheiros da RSSSF (moztops.html) e pelo Jornal Domingo ("revalidou o título de melhor marcador do Moçambola, desta vez abanando as redes adversárias por 18 vezes em 25 encontros", "o dianteiro da Liga Muçulmana"; jornaldomingo.co.mz, "Treinadores escolheram Rúben como melhor de 2013").
 - ogol: 180 jogos casados (edição 57403 do ogol, 182 jogos)
 - corrigido — Desportivo de Nacala x Ferroviário de Maputo (2013-04-21): a nota diz "to be annulled and replayed", mas o jogo valeu: a tabela conta o 1-0 nas linhas dos dois clubes, e o ogol tem o mesmo 1-0
 - decidido fora de campo — Costa do Sol Vilankulo FC (2013-04-20): awarded 3-0; Vilankulo FC dns
@@ -361,12 +362,14 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 ### 2021
 
 - O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 1 jogo (Liga Desportiva de Maputo x Costa do Sol); fica o mando da RSSSF.
+- Artilheiro: Ejaita Ifoni (Black Bulls), 17 gols, pela RSSSF (a página da temporada, "17 Ejaita (Black Bulls)", e a lista moztops.html) e pelo artigo do jogador na Wikipédia en ("top scorer in the 2020–21 Moçambola, with seventeen goals in fourteen games"; a pesquisa de 25/12 achou o mesmo na imprensa portuguesa, invictadeazulebranco.pt); a lista de artilheiros do artigo da liga na Wikipédia en dá 15.
 - o play-off do rebaixamento (o 12º, o 13º e o 14º) não foi jogado: o Textáfrica e o Desportivo de Maputo desistiram e caíram, e a federação manteve o Matchedje de Mocuba
 - ogol: 181 jogos casados (edição 149866 do ogol, 182 jogos)
 - decidido fora de campo — Incomáti de Xinavane AD Vilankulo (2021-09-17): awarded 3-0; originally 1-1, Vilanculo fielded ineligible player
 
 ### 2022
 
+- Artilheiro fora do pacote: as fontes não fecham no número de gols do Isac de Carvalho (Ferroviário de Nampula): RSSSF 12, O País 11, Record 10 (a Wikipédia en: Lau King e Isac, 9; pesquisa de 25/12).
 - ogol: 132 jogos casados (edição 164242 do ogol, 132 jogos)
 - placar diferente no ogol — AD Vilankulo x Matchedje de Mocuba (2022-12-04): RSSSF 3-2, ogol 3-1; fica o da RSSSF
 - decidido fora de campo — UD Songo Liga Desportiva de Maputo (2022-10-09): awarded 3-0, Liga dns
@@ -385,7 +388,8 @@ Gerado por `python coleta/moz-1/importar.py`. Pacote em `data/coleta/moz-1/pacot
 
 ### 2025
 
-- temporada parada em 18 de dezembro por falta de dinheiro ("championship stopped on Dec 18 for financial reasons; remaining matches not played"), com 158 dos 182 jogos; a tabela da página é a final, com o UD Songo campeão
+- Temporada encerrada pela Liga Moçambicana de Futebol (LMF) depois da 24ª rodada de 26 ("Realizaram-se apenas 24 das 26 jornadas previstas"; A Bola, 19/12/2025, "Moçambola 2025 termina mais cedo devido a dificuldades financeiras"): a LMF confirmou o UD Songo campeão e a descida do Textáfrica, do Desportivo de Nacala e do Desportivo da Matola, os três "Relegated" da tabela da RSSSF. Os 24 jogos que faltam não foram jogados (o ogol: 24 jogos "ANU", e os 4 "DA" são os 4 decididos fora de campo, que a RSSSF dá como "awarded").
+- temporada encerrada pela LMF em 18 de dezembro, depois da 24ª rodada de 26, por falta de dinheiro ("championship stopped on Dec 18 for financial reasons; remaining matches not played"; A Bola, 19/12/2025), com 158 dos 182 jogos; a tabela da página é a final, com o UD Songo campeão e o Textáfrica, o Desportivo de Nacala e o Desportivo da Matola rebaixados
 - ogol: 158 jogos casados (edição 197853 do ogol, 182 jogos)
 - decidido fora de campo — Desportivo de Nacala Chingale de Tete (2025-09-13): awarded 3-0 (on Dec 18); Chingale had no alternative equipment
 - decidido fora de campo — Desportivo da Matola Ferroviário de Lichinga (2025-10-02): awarded 0-3; Matola dns

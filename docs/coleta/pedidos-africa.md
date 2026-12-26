@@ -3655,3 +3655,45 @@ Para o agente de revisão e o agente 1 (banco e painel). Ordem do Guilherme de 2
 7. **Onde a revisão deve olhar primeiro:** reconferir os 26 altos e fechar no `achados.csv` os 186 (os ids acima); a D-228
    nas ligas com mais jogos mudados (ken 948, sen 457, gnb 430, civ 358, nga 341, rsa 268, tog 188).
 8. **Próxima competição:** nenhuma; a fase 2 (copas) espera a ordem do Guilherme.
+
+## Ajuste — pendências de fonte, lote A (ken, uga, moz, tog, nig, swz, bfa, cpv) — 26/12/2026
+
+Para o agente de revisão e o agente 1 (banco e painel). Ordem do Guilherme (25/12): os ajustes de fonte das 33 ligas sem a
+1ª revisão antes dela.
+
+1. **O que foi feito** (pesquisa de 25/12 por liga, aplicada em 26/12; detalhes nas PENDENCIAS de cada liga e nos relatórios
+   `docs/coleta/<slug>.md`):
+   - **ken-1:** 2014 Tusker x Muhoroni 2-0 para o Tusker (a decisão da FKF anulada pela KPL); 2006/07 o jogo repetido sai e
+     os dois "later awarded?" ficam com o placar de campo (a FIFA anulou o tribunal da KFF); "Eldoret FC" de 1999-2000 = o
+     Rivatex (antes ia para o Eldoret KCC); 1999 com 2 jogos do Daily Nation e a classificação pelas "Reported Standings"
+     (Shabana 3º; campeão e vice iguais); 2002 Kisima Bombers 1-2 Nzoia (mando, Nation); 2003/04 o torneio de 8 clubes em
+     setembro de 2004, fase própria; grupos de 2000 e 2002 pela tabela; notas em 2001, 2002, 2004/05 e 2020/21. 2000:
+     Eldoret FC passa a rebaixado (a linha dele na página).
+   - **uga-1:** 2006 com os 3 jogos que o leitor perdia; 2006/07 e 2009/10 com o placar dado; 2004 Moyo x Mityana anulado;
+     artilheiros de 2001, 2004 e 2007/08 (Kawowo, 2012); Kiira Young em Kampala; 2 autores falsos de 2001 saem; notas dos
+     gols descontados (NB das tabelas).
+   - **moz-1:** 2025 encerrada pela LMF na 24ª rodada (A Bola); 1992 Ferroviário de Maputo 0-1 Maxaquene (versão de 2003
+     da página); artilheiros de 2009, 2013 e 2021; 2004: a Wikipédia pt erra o campeão (o pacote certo); conferência das
+     edições incompletas (1980, 1981, 1985, 1994, 1995).
+   - **tog-1:** 2011/12 com os 240 jogos do Flashscore (decisão do Guilherme; 11 das 16 linhas da tabela fecham; a
+     classificação é a tabela da RSSSF; 4 jogos com nota); 2016/17 confirmada pelo Flashscore; artilheiros de 2017/18,
+     2021/22, 2022/23 e 2023/24 (togofoot).
+   - **nig-1:** 2025/26 com a FENIFOOT como 2ª fonte; 2010/11 com a RFI (o topo; a 30ª rodada sem data, "data entre
+     23/07/2011 e 24/07/2011"); 2006/07 com as posições da página e o ASAF Zinder com 27 jogos, sem pontos; identidades.
+   - **swz-1:** 2011/12 com os 132 jogos do Soccerway (fecham 100%; 12 com mando incerto); artilheiros de 2021/22, 2023/24
+     e 2025/26; o Soccerway como 2ª fonte de 2004/05 a 2025/26 (3 placares diferentes, fica a RSSSF).
+   - **bfa-1:** 2025/26 com o gioscore como 2ª fonte (tabela idêntica; o ogol da temporada não é confiável); data de US
+     Forces Armées x AS Sonabel 24/11/2025; artilheiros de 2003/04 (Ouédraogo e Kanté, 13; decisão do Guilherme).
+   - **cpv-1:** a final de 1977 e a ida da final de 1991 (federação, fcf.cv); artilheiros de 2010, 2012, 2015 e 2018; o de
+     2001 da Wikipédia é erro; a nota do vice de 2025 voltava a sumir (chave repetida): consertado.
+   - **Campeão, vice e títulos:** nenhum muda.
+2. **Commit:** o deste recado (`África: pendências de fonte, lote A (8 ligas)`).
+3. **Teste de carga:** as 8 ligas (com sdn-1 e eth-1) numa cópia do banco: OK.
+4. **Pedidos ao banco e ao painel:** nenhum agora (as 8 ainda esperam a 1ª revisão).
+5. **Decisões tomadas:** as quatro do Guilherme de 26/12 (tog-1 2011/12; ken-1 Re-Union; ken-1 2001; bfa-1 2003/04).
+6. **O que não deu para coletar:** nas PENDENCIAS de cada liga (temporadas antigas sem fonte; artilheiros de uma fonte só;
+   ken-1 2006/07 com os jogos de set. a nov. de 2007 no ano de 2006, falta ajuste por linha).
+7. **Onde a revisão deve olhar primeiro:** tog-1 2011/12 e swz-1 2011/12 (jogos novos); ken-1 1999 e 2003/04; nig-1
+   2006/07.
+8. **Prontas para a 1ª revisão:** uga-1, moz-1, tog-1, nig-1, swz-1, bfa-1, cpv-1. A ken-1 ainda não: falta o ano dos
+   jogos de set. a nov. de 2007 (2006/07), que vai com os consertos do parecer de 26/12. Seguem os lotes B, C e D.

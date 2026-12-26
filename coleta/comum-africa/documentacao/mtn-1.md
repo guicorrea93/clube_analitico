@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3793 (3743 com placar); **gols:** 8549; **gols com autor:** 58 (1%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 391 linhas.
-- **No banco:** sim; **último commit do pacote:** 0f66d140b.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional da Mauritânia de 1976 a 2025/26, como a lista de campeões da RSSSF (Championnat National de Première Division, Ligue 1, Super D1): 47 campeões. Sem a fase por regiões de 1973/74 a 1975 (campeão desconhecido); 1980, 1989, 1996 e 1997 não tiveram campeonato. Em 2024/25 o Al-Hilal de Omdurman e o Al-Merreikh, do Sudão, jogaram como convidados, fora da disputa do título: o Al-Hilal terminou em 1º e o FC Nouadhibou, 2º, é o campeão.
 
 ## 2. Edições, fontes e regras
@@ -344,26 +344,9 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/mtn-1.md`):
 
-- MTN1-001 (alta) B classificação — 2005: maur05 l.24 e l.394: " 7. ASC Mauritel Mobile FC (Nouakchott)19  7 10  2 21-13 31" (o nome colado no número de jogos, como na de 2005/06, que a coleta consertou só em maur06 l.161). Única linha assim nas páginas da 1ª di
-- MTN1-002 (alta) B rebaixados (LBY1-001) — 2004; 2020/21; 2001; 2005/06: maur04 l.31-32 e l.372-373: "-. ASC Gendrim (Nouakchott) [forfeit] Relegated / -. Terrouzi FC (Rosso) [forfeit] Relegated" e l.34 "Terrouzi (and Gendrim also) withdrew from the league"; a tabela "based on known results" 
-- MTN1-003 (alta) B rebaixados (LBY1-002) — 2003: maur03 l.283-285: "Relegated: A: ASC Gendrim (Nouakchott); B: ASC Armée (Nouakchott)" (a tabela do grupo A é de antes do fim da 1ª fase: o lanterna é o Delta FC, l.32); maur04 l.31 e l.354: o Gendrim está na tabela da 1ª
-- MTN1-004 (media) E clubes (D-29 a) — 2002: maur04 l.38: "ASC Gendrim is Gendarmerie team"; maur02 l.97-98: "The league, which groups 10 sides"; maur02 l.27 "10. ASC Gendrim (Nouakchott)" (tabela da rodada 3) e l.48, 65, 80 "10. AS Gendarmerie" (rodadas 21, 25 e 2
-- MTN1-005 (media) E clubes (D-29 a) — 2011/12; 2012/13; 2013/14: Wikipédia fr 2013-2014, lista de participantes (o wikitexto está no próprio cache da coleta, data/coleta/mtn-1/wikipedia/fr_2013-14.txt l.43): "Nadi Sporting Trarza<ref>Le FC Legwareb-Trarza change de nom durant l'inters
-- MTN1-006 (media) C jogos — 2004: maur04 l.240-242: "Moved Matches [Jul 2] ... SNIM 0-0 Mauritel" e l.255-257: "Round 18 [Jul 2] SNIM 0-0 Mauritel": o mesmo jogo listado duas vezes (varredura: "jogo repetido (mesma data)") | SUGESTÃO: um jogo só (o da ro
-- MTN1-007 (media) C datas (ano) — 2019/20: maur2020 l.115-125 e l.127-137: "Round 7 [Oct 23] ... [Sep 15] JAHE El Mina 1-2 FC Nouadhibou" e "Round 8 [Nov 2] ... [Sep 20] FC Sahel 0-2 FC Nouadhibou" (jogos adiados do FC Nouadhibou, jogados depois da parada da COVI
-- MTN1-008 (media) C placar — 2024/25: ogol 2-2 (a coleta anotou: "placar diferente no ogol"), Soccerway 2-2 (2024-2025, Round 27) e a tabela da Wikipédia fr 2024-2025 (AS Pompiers 31-30, FC Nzidane 31-42: um gol a mais para cada um que a RSSSF, 30-29 e 30-41
-- MTN1-009 (media) C placar — 2025/26: RSSSF e ogol 1-0; Soccerway 0-0 (2025-2026, Round 13) e a tabela da Wikipédia fr 2025-2026 (Kaédi 6-7-13 24-37 25 pts em 12º; King's 8-10-8 37-34 34), que só fecha com 0-0. Duas fontes contra duas | SUGESTÃO: como está (
-- MTN1-010 (baixa) C mando — 2009; 2017/18; 2018/19; 2019/20: Soccerway (2º turno): 2009-05-09 Chemal 1-0 Tevragh-Zeïne; 2018-04-14 Chemal 1-0 Concorde; 2019-01-27 Armée 1-2 Police, Tevragh-Zeïne 2-2 Chemal e Garde 1-1 King's (o mando do 2º jogo é o contrário do 1º). Em 2019/20 o S
 - MTN1-011 (baixa) C jogos (Soccerway) — 2007/08 a 2025/26: Soccerway: 1.959 jogos do fim de cada temporada (2007/08, 2009, 2010, 2010/11 a 2025/26), 1.956 casados, 1.947 placares iguais, 1.869 datas iguais (revisao/MTN1/sw_x_pacote.txt). Soccerway 4-0, 3-0, 1-4, 2-0 e 2-1; as ta
-- MTN1-012 (baixa) B ordem dos eliminados (CIV1-019) — 2003; 2005/06: D-02 A: "depois os eliminados por fase alcançada e, dentro da mesma fase, pelos pontos da campanha toda"; tabelas maur03 l.23-43 e maur06 l.147-167. Herdado (CIV1-019) | SUGESTÃO: 2003: 7 Entente 15, 8 Garde 15, 9 Kédia 
-- MTN1-013 (baixa) D autores (GUI1-007) — 2005/06: maur06 l.117-119: "El Ahmedi 1-0 Ksar" e, na linha seguinte, "[tba]" (cabeçalho de data do jogo de baixo, "Armée --- Entente"), lido como autor. Herdado: é o GUI1-007 | SUGESTÃO: sem autor; fonte: https://www.rsssf.org/t
-- MTN1-014 (baixa) C resultado especial (CIV1-014) — 2003 a 2006/07: as páginas dizem só quem ganhou ("w-l [bt]", "l-w [lt]"), não W.O. Herdado: é o CIV1-014 (GUI1-011) | SUGESTÃO: o resultado especial "vencedor sem placar" que sair do conserto do CIV1-014; fonte: https://www.rsssf.org/ta
-- MTN1-015 (baixa) A edições (números) — 1976-1999; 2000; 2001; 2002; 2004: maur99 l.13-26 (campeão e 10 "other top level clubs"); maur02 l.97 "groups 10 sides"; maur04 l.31-32. Mesmo caso do ZAM1-023 / GUI1-014 | SUGESTÃO: num_clubes pela página (1990, 1998, 1999, 2000 4, 2001 9, 2002 10, 2004 
-- MTN1-016 (baixa) D artilheiros — 2003: maur03 l.277: "Top scorer (first stage): Bayla Diallo (ASC Ksar) 18 goals" (só a 1ª fase; a fase final teve mais 10 jogos); a Wikipédia en dá 18 sem dizer. Os outros 8 artilheiros conferem nas duas fontes (D-75) | SUGEST
-- MTN1-017 (baixa) A notas das edições — 2005/06; 2010/11; 2015/16: maur06 l.16: "NB: ASC Air Mauritanie (Nouakchott) and FC Nouadhibou withdrew."; maur2011 l.37-38: "NB: ASC Nasr, ASC Mauritel and ACAS de Teyarett excluded for failing to comply with regulations"; maur2016 l.65: "NB: FC 
-- MTN1-018 (baixa) E clubes (cidade) — : maur2019 l.567: "1.FC Sahel (Nouadhibou) ... Promoted"; maur07 l.26: "AMSME d El Mina (Sebkha) [promoted last season]" (El Mina, Nouakchott) | SUGESTÃO: FC Sahel: Nouadhibou (Dakhlet Nouadhibou); AMSME: Nouakchott; fonte
-- MTN1-019 (baixa) E clubes (identidade) — 2006/07-2009; 2011/12; 2013/14-2014/15; 2017/18-2025/26; 2019/20-2022/23; 1988; 2021/22-2025/26: pistas, sem fonte que diga "mudou de nome": o Soccerway usa o mesmo clube para FC Trarza 2009 e 2011-2012 (id QaV9tzgs) e para ADK Moderne e Kaédi FC (id ETK1WIMp, "Kaedi", 2013-2014 a 2025-2026); a Wikipédia en 2022-23 
-- MTN1-022 (baixa) A edições (convidados) — 2024/25: não há registro em docs/revisao/decisoes-guilherme.md nem em docs/coleta/pedidos-africa.md (só no COMECE-AQUI da coleta e na ficha) | SUGESTÃO: pergunta MTN1-D1 (recomendação A: confirmar como está); fonte: https://www.r
+- RC5-220 (baixa) C mando — 2019/20: o calendário da federação (ffrim.org, página do AS Police) dá 'J8 Sat 02/11/2019 J.A.H.E. 0 - 0 Police' e 'J21 11/09/2020 Police 2-1 J.A.H.E.': no 1º turno o mandante é o JAHE. É a 3ª fonte que faltava no MTN1-010 (o Soc
+- RC5-221 (baixa) C mando — 2015/16; 2017/18: a varredura de mando repetido (revisao/RC6/AF7/mando_rep.py) acha esses 5 pares, que antes não existiam. O Soccerway (cache data/cache/revisao/MTN1/sw_2015-2016.html e sw_2017-2018.html) também põe o Garde em casa nos do
 
 ## 10. Arquivos e comandos
 

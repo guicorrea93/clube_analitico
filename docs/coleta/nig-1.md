@@ -8,9 +8,9 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 **Fora do pacote:** a era colonial, 1960 a 1965 (nada conhecido), 1972, 1979 e 1995 ("no competition"), 2002 (cancelado por falta de dinheiro), 2026/27 (em andamento), a Coupe Nationale, a Super Coupe, as copas da liga de Niamey de 2001, a 2ª divisão, as ligas regionais e a repescagem com a 2ª divisão.
 
-**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: de 1988 a 1999 só a tabela, a ordem dos primeiros ou a final; jogos de 2001 em diante, incompletos até 2012/13); ogol (Campeonato do Níger: os jogos de 2016/17 a 2022/23, menos 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, e o palmarès do fr; as tabelas dos artigos de temporada de 2015/16 a 2018/19, 3ª fonte).
+**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: de 1988 a 1999 só a tabela, a ordem dos primeiros ou a final; jogos de 2001 em diante, incompletos até 2012/13); ogol (Campeonato do Níger: os jogos de 2016/17 a 2022/23, menos 2019/20, para conferir data e placar); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, e o palmarès do fr; as tabelas dos artigos de temporada de 2015/16 a 2018/19, 3ª fonte); a FENIFOOT (2ª fonte de 2025/26, a tabela e os jogos) e a RFI (2ª fonte do topo de 2010/11 e o intervalo da 30ª rodada), da pesquisa de pendências de fonte de 25/12/2026.
 
-**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas da lista de títulos (o nome da época vai no `nomes_fonte` como `epoca:`). Regras em `coleta/nig-1/clubes_nig.py`.
+**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas da lista de títulos (o nome da época vai no `nomes_fonte` como `epoca:`); Olympic FC = Secteur 6, Sahel SC = Secteur 7 e AS GNN = AS FNIS confirmados na pesquisa de 25/12/2026 (a RFI também dá AS GNN = AS FNIS). Regras em `coleta/nig-1/clubes_nig.py`.
 
 **Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 3-2-1 (vitória, empate, derrota) em 1991, 1992, 2001 e na 1ª fase de 2003, como as páginas dizem). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
@@ -178,6 +178,7 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 ### 1993
 
+- 2 pontos por vitória no playoff: confirmado (pesquisa de 25/12/2026; a tabela do playoff só fecha assim: Zumunta 9 vitórias e 18 pontos, Olympic 8 e 16, Sahel 7 e 14).
 - a página só traz a tabela do playoff final (6 clubes) e os participantes da 1ª fase, sem jogos nem números (Jangorzo, Liberté, Dan Baskoré, Espoir, Akokana e Baguezam ficaram nos grupos); no playoff, o Ader perdeu um jogo e o Aigle dois por W.O. ("counted as (goalless) wins for their opponents")
 
 ### 1994
@@ -299,6 +300,8 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 ### 2006/07
 
+- Classificação com as posições da página (a tabela depois da 28ª rodada pula posições: "..." no lugar do Espoir, do AS Police, do Zumunta, do Jangorzo e do Akokana): AS GNN 8º, AS Douanes 10º, Olympic 11º, Entente 13º, US Gendarmerie 14º, Dan Baskoré 15º e ASAF 16º; Sahel 1º, Espoir 2º (a nota da página) e Urana, AS FAN e Malbaza do 3º ao 5º.
+- ASAF: "16. ASAF Zinder 27 ?? Relegated": os 27 são os jogos; os pontos a página não sabe ("??").
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz parte das rodadas (2, 3, 4, 7, 8 e de 10 a 14 sem informação; de 16 a 30, um ou dois jogos) e tabelas do meio da temporada; a classificação é a da tabela depois da 28ª rodada (de 30; só 11 dos 16 clubes), com o Espoir em 2º pela nota da página ("Espoir FC (Zinder) finished second behind Sahel SC"; ele não aparece no topo dessa tabela)
 - tabela niger07:89 fora da conferência: tabela com só os jogos que a página conhece, depois da 9ª rodada: não é a final
@@ -345,6 +348,8 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 ### 2010/11
 
+- 2ª fonte do topo da tabela: a RFI de 25/07/2011 ("ASGNN est sacré champion du Niger", arquivada no web.archive.org): AS GNN 62 pontos, Dan Kassawa 53, AS FAN 48, como a RSSSF.
+- A rodada 30 (sem data na página) fica sem data, com a nota "data entre 23/07/2011 e 24/07/2011" (a RFI: "disputée les 23 et 24 juillet"; D-228). Jangorzo x Alkali Nassara: o Soccerway arquivado dá 5-1; fica o 1-1 da RSSSF.
 - jogos incompletos (faltam as rodadas 21 a 26)
 - a página não traz as rodadas 21 a 26 (só a tabela depois da 20ª rodada, que fica de fora); o Malbaza saiu depois de 14 jogos ("all remaining matches awarded 0-3 losses"); a tabela final põe em dúvida os gols de cinco clubes ("[35-22?]")
 - tabela niger2011:307 fora da conferência: tabela depois da 20ª rodada (de 30): não é a final
@@ -380,6 +385,7 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 ### 2013/14
 
+- Artilheiro: nenhum. O Moctar Yacouba da RSSSF não tem 2ª fonte independente (a Wikipédia fr parece copiar a RSSSF; COD1-009).
 - decidido fora de campo — Zumunta AC Sahel SC (2014-06-01): awarded 0-3; originally 0-0; Zumunta fielded ineligible player
 - decidido fora de campo — Alkali Nassara Kandadji Sport (2014-06-22): awarded 0-3, Nassara dns
 - decidido fora de campo — Alkali Nassara Sahel SC (2014-06-26): awarded 0-3, Nassara dns
@@ -552,12 +558,14 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 ### 2023/24
 
+- Artilheiro: nenhum. Adebayor (AS GNN) é o artilheiro nas fontes, mas elas divergem nos gols (22 e 29).
 - decidido fora de campo — Tagour Provincial Club Zumunta AC (2023-11-19): awarded 0-3, Tagour forfeited
 - W.O./pontos para o visitante — ASN Nigelec Zumunta AC (2024-05-15): awarded 0-0 to Zumunta, match not played
 - abandonado/suspenso, sem valer — Espoir FC AS Renaissance (2024-05-29): abandoned at 0-0 in 58' due to heavy rain
 
 ### 2024/25
 
+- Artilheiro: nenhum. Addae (AS FAN) é o artilheiro nas fontes, mas elas divergem nos gols (15 e 18).
 - corrigido — Jangorzo FC x Olympic FC (2024-11-09): vitória dada ao Olympic; o 1-0 do Jangorzo em campo fica nos gols ("original scoreline of 1-0 to Jangorzo not changed in goal records")
 - W.O./pontos para o visitante — Jangorzo FC Olympic FC (2024-11-09): awarded win to Olympic; original scoreline of 1-0 to Jangorzo not changed in goal records
 - decidido fora de campo — AS Police de Niamey Jangorzo FC (2025-01-03): awarded 3-0; abandoned at 1-0 due to attack on referee by coach Jangorzo
@@ -565,6 +573,8 @@ Gerado por `python coleta/nig-1/importar.py`. Pacote em `data/coleta/nig-1/pacot
 
 ### 2025/26
 
+- 2ª fonte: a FENIFOOT (fenifoot.football, Super Ligue): a tabela final igual nas 16 linhas e 196 dos 199 jogos com placar iguais. Sahel SC x US Gendarmerie (4ª rodada): FENIFOOT 0-1; fica o 0-2 da RSSSF, que fecha a tabela.
+- Artilheiro: nenhum. Osman Ibrahim (17 gols) só na Wikipédia.
 - W.O./pontos para o visitante — Urana FC 0-0 Sahel SC (2025-11-15): awarded win to Sahel; originally 0-0, goal records unchanged
 - W.O./pontos para o mandante — Sahel SC 0-0 AS UAM (2025-11-23): awarded win to Sahel; originally 0-0, goal records unchanged
 

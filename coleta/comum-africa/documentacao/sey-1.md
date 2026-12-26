@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 2708 (2672 com placar); **gols:** 8677; **gols com autor:** 580 (7%); **cartões:** 0.
 - **Clubes:** 44; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 46 edições; **tabelas publicadas guardadas para conferência:** 356 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
+- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** 1ª divisão de Seicheles (First Division, Barclays League Division One, Seypearl Premier League, Premier League) de 1979 a 2025/26, como a lista de campeões da RSSSF: 46 edições, 45 com campeão (2002 com título dividido) e a 2020/21 abandonada pela Covid-19. De 1982 a 1992, a era da regionalização (times de distrito). Ficam de fora o 1976, os anos de campeão desconhecido, a temporada de transição de 2019 e o play-off de acesso.
 
 ## 2. Edições, fontes e regras

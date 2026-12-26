@@ -7,7 +7,8 @@
   Sahel SC = Secteur 7 ("Sahel SC was formed in 1974 from Secteur 7"; o título de 1973); AS GNN = AS-FNIS ("AS-FNIS
   (Forces Nationales d'Intervention et Sécurité) renamed ASGNN (Garde Nationale Nigérienne) in 2010"; a lista: "AS Garde
   Nationale (Niamey) [includes 2 titles as AS FNIS]"). O nome da época (Secteur 6, Secteur 7, AS-FNIS) vai no
-  nomes_fonte como "epoca:" (importar.EPOCAS).
+  nomes_fonte como "epoca:" (importar.EPOCAS). As três identidades estão confirmadas (pesquisa de pendências de fonte,
+  25/12/2026; a RFI também dá AS GNN = AS FNIS): não estão mais "a conferir".
 - Mesmas siglas com grafias diferentes: AS FAN = ASFAN = AS-FAN (Forces Armées Nigériennes); US Gendarmerie Nationale =
   USGN = USG = US GN = "Gendarmerie"; ASN Nigelec = AS NIGELEC = NIGELEC; JS Ténéré = JST = Jeunesse Sportive du
   Ténéré = "Ténéré"; Alkali Nassara = Nassara AC = Nassara Alkali Club = "Nassara" (Zinder); Tagour Provincial Club =

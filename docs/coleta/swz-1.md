@@ -8,11 +8,11 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 **Fora do pacote:** 1969/70 ("no information available"), 1973 e 1978-79 (campeão "not known"), 1998 (não houve campeonato), 2026/27 (em andamento), as copas, a 2ª divisão (First Division), as ligas regionais e os play-offs de acesso ("Promotion/Relegation Playoff" de 2016/17, 2024/25 e 2025/26).
 
-**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: a tabela final em 1971, 1972, 1992, 1996 e 2011/12, a tabela de confrontos em 1997, a tabela final e um jogo em 1998/99, os jogos rodada a rodada de 1999/00 em diante); ogol (Campeonato de Essuatini: os jogos de 2014/15 e de 2017/18 em diante, para conferir data, placar e mando); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, conferida também com as listas fr e pt; a de artilheiros do artigo en; as tabelas dos artigos de temporada en e fr, 3ª fonte).
+**Fontes:** RSSSF (lista de campeões, sem vice; as páginas de temporada: a tabela final em 1971, 1972, 1992, 1996 e 2011/12, a tabela de confrontos em 1997, a tabela final e um jogo em 1998/99, os jogos rodada a rodada de 1999/00 em diante); ogol (Campeonato de Essuatini: os jogos de 2014/15 e de 2017/18 em diante, para conferir data, placar e mando); Wikipédia (a lista de campeões do artigo en, 2ª fonte do campeão, conferida também com as listas fr e pt; a de artilheiros do artigo en; as tabelas dos artigos de temporada en e fr, 3ª fonte); Soccerway (os 132 jogos da 2011/12, que a RSSSF não traz, conferidos com a tabela final da RSSSF; de 2004/05 a 2025/26, 2ª fonte da pesquisa de pendências de fonte de 25/12/2026, com as diferenças no relatório de cada edição: fica a RSSSF).
 
 **Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; os que mudaram de nome são um só, pelas notas das páginas ("renamed", "formerly", "reverted"); fusão vira clube novo; vaga vendida não é o mesmo clube. Regras em `coleta/swz-1/clubes_swz.py`.
 
-**Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos por vitória até 1993). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar. Artilheiros só onde duas fontes se conferem (COD1-009).
+**Regras:** o placar é o da RSSSF (na 2011/12, o do Soccerway). A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos por vitória até 1993). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar. Artilheiros só onde duas fontes se conferem (COD1-009).
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 | 2008/09 | 12 | 133 (133) | 332 | 243 | 1 / 0 | Mbabane Swallows | pontos corridos |
 | 2009/10 | 12 | 133 (133) | 295 | 232 | 1 / 0 | Young Buffaloes | pontos corridos |
 | 2010/11 | 14 | 185 (185) | 501 | 437 | 1 / 0 | Green Mamba | pontos corridos |
-| 2011/12 | 12 | 0 (0) | 0 | 0 | 0 / 0 | Mbabane Swallows | sem jogos (só a tabela final) |
+| 2011/12 | 12 | 132 (132) | 363 | 0 | 1 / 0 | Mbabane Swallows | pontos corridos |
 | 2012/13 | 12 | 136 (136) | 355 | 0 | 1 / 0 | Mbabane Swallows | pontos corridos |
 | 2013/14 | 12 | 134 (134) | 331 | 0 | 1 / 0 | Royal Leopards | pontos corridos |
 | 2014/15 | 12 | 135 (135) | 366 | 0 | 1 / 0 | Royal Leopards | pontos corridos |
@@ -216,7 +216,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2002/03
 
-- O Manzini Wanderers e o Mhlambanyatsi Rovers empataram em 45 pontos na tabela informada e decidiram o título num play-off (Wanderers 1-0); a tabela da RSSSF com os jogos conhecidos e deduzidos dá 45 e 42. Três jogos são "inferred" (deduzidos da tabela pela RSSSF) e entram como a página põe.
+- O Manzini Wanderers e o Mhlambanyatsi Rovers empataram em 45 pontos na tabela informada e decidiram o título num play-off (Wanderers 1-0); a tabela da RSSSF com os jogos conhecidos e deduzidos dá 45 e 42. Cinco jogos são "inferred" (deduzidos da tabela pela RSSSF: Mhlume United x Mbabane Highlanders, Mhlambanyatsi Rovers x Mbabane Swallows, Mhlume United x Green Mamba, Mhlume United x Umbelebele e Manzini Wanderers x Green Mamba) e entram como a página põe.
 - ogol: 1 jogos casados (edição 92663 do ogol, 1 jogos)
 - corrigido — Manzini Wanderers x Mhlambanyatsi Rovers (None): o play-off do título vem sem data na página (herdava a data e a rodada da última rodada da liga); a data é a do ogol
 - tabela swaz03:32 fora da conferência: a "Reported Final Table" tem erros que a própria página marca ("[??]": o Eleven Men in Flight soma 23 jogos em 22, o Royal Leopards tem 18 pontos com 4-7-11) e não fecha com os jogos; a classificação é a tabela da página "based on known and inferred results", que fecha
@@ -230,6 +230,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2004/05
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): um placar diferente: Mbabane Highlanders x Manzini Sundowns de 30/10/2004, 1-1 na RSSSF e 1-0 no Soccerway (a tabela da RSSSF fecha com o 1-1). Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Mbabane Swallows Royal Leopards (2004-11-07): abandoned at 1-0 due to thunderstorm
 - abandonado/suspenso, sem valer — Hub Sundowns Mbabane Highlanders (2004-11-19): abandoned at 1-1 in 2nd half due to riots involving Swallows and Highlanders fans
 - abandonado/suspenso, sem valer — Mhlambanyatsi Rovers Manzini Wanderers (2005-01-22): abandoned at 1-1 in 60'
@@ -238,6 +239,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2005/06
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): Malanti Chiefs x RSSC United de 15/01/2006: o Soccerway troca o mando e o vencedor (RSSSF: Malanti Chiefs 0-1 RSSC United). Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - decidido fora de campo — RSSC United Mbabane Highlanders (2005-12-03): awarded 2-0; abandoned at 1-0 in 85' after Highlanders fans attacked referees
 - abandonado/suspenso, sem valer — RSSC United Manzini Sundowns (2006-03-25): abandoned at 0-0 due to failing floodlight
 - abandonado/suspenso, sem valer — Young Buffaloes Royal Leopards (2006-04-22): abandoned at 0-0 in 20' due to failing floodlight
@@ -246,6 +248,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 ### 2006/07
 
 - Mbabane Swallows x Mbabane Highlanders de 6/5/2007: abandonado aos 70' com 1-0 ("result allowed to stand"); a linha de 12/5 ("remaining 20'; Highlanders dns") é o resto do mesmo jogo, que não foi jogado: fica como não jogado, sem valer na tabela.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - corrigido — Mbabane Swallows x Manzini Sundowns (2007-01-27): o "awarded 2-0" é a favor do Manzini Sundowns (o Swallows escalou um jogador irregular); a tabela conta 0-2 (placar em campo 1-1)
 - abandonado/suspenso, sem valer — Mbabane Highlanders Midas Mbabane City (2006-10-21): abandoned at 0-1 in 60' due to rain
 - decidido fora de campo — Mbabane Swallows Manzini Sundowns (2007-01-27): awarded 2-0; originally 1-1; Swallows fielded Zimbabwean signing Stanford Ncube, whose work permit states he is at Highlanders
@@ -254,6 +257,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2007/08
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Mbabane Swallows Midas Mbabane City (2007-11-24): abandoned at 0-0 in 54' due to fog
 - anulado — Mbabane Swallows 2-1 Young Buffaloes (2008-01-16): annulled
 - abandonado/suspenso, sem valer — Mbabane Highlanders Ubombo Sugar (2008-02-15): abandoned at 1-0 in 40' due to floodlight failure
@@ -261,16 +265,20 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2008/09
 
+- O "Manchester United" da RSSSF (12º e rebaixado) é o "Mshingishingini" do Soccerway (os mesmos jogos): fica o nome da RSSSF, "Manchester United (Essuatíni)", sem localidade (pesquisa de 25/12/2026).
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Mbabane Swallows Manzini Sundowns (2009-01-24): abandoned at 1-0 in 41' due to faulty lights
 - decidido fora de campo — Umbelebele Manzini Wanderers (2009-04-22): awarded 0-2; Umbelebele dns
 
 ### 2009/10
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Eleven Men in Flight Hub Sundowns (2009-12-04)
 - decidido fora de campo — Malanti Chiefs 2-0 Eleven Men in Flight (2009-12-12): match abandoned; either awarded 2-0 or replayed later with that score
 
 ### 2010/11
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Hub Sundowns Umbelebele (2010-11-16): abandoned at 0-0 in 20' due to waterlogged pitch
 - decidido fora de campo — Moneni Pirates Hellenic (Mangwaneni) (2011-04-15): awarded 0-2 on May 19; originally 0-0; Pirates used ineligible player (Clenboy Dube)
 - abandonado/suspenso, sem valer — Hellenic (Mangwaneni) Mhlambanyatsi Rovers (2011-05-07): abandoned at 0-0 in 20' due to heavy rain
@@ -278,10 +286,13 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2011/12
 
-- a página só traz a tabela final, sem os jogos
+- Os jogos do Soccerway vêm sem rodada (o feed não a dá); a classificação é a tabela final da RSSSF, que fecha com eles. Em 6 confrontos o Soccerway põe o mesmo mandante nos dois jogos (Mbabane Swallows x Malanti Chiefs, x Mbabane Highlanders, x Moneni Pirates e x Masibini Red Lions; Manzini Sundowns x Manzini Wanderers; Manzini Wanderers x Moneni Pirates): o mando desses 12 jogos é incerto (um dos dois está errado, sem outra fonte para dizer qual) e vai na observação de cada um; a tabela não depende do mando.
+- a página da RSSSF só traz a tabela final, sem os jogos: os 132 jogos vêm do Soccerway e fecham com ela
+- Soccerway: base dos jogos (132 jogos, de 2011-09-10 a 2012-05-06), conferidos com a tabela final da RSSSF
 
 ### 2012/13
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): um placar diferente: Young Buffaloes x Masibini Red Lions de 20/04/2013, 4-3 na RSSSF e 3-1 no Soccerway (a tabela da RSSSF fecha com o 4-3). Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Young Buffaloes Green Mamba (2012-09-15): abandoned at 0-0
 - abandonado/suspenso, sem valer — Royal Leopards Manzini Wanderers (2013-01-12): abandoned at 1-0 in 62' due to light failure
 - abandonado/suspenso, sem valer — Moneni Pirates Green Mamba (2013-03-27): abandoned at 0-0 in 23' due to poor light
@@ -290,6 +301,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2013/14
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - abandonado/suspenso, sem valer — Malanti Chiefs Umbelebele (2013-10-26): abandoned at 1-0 in 58'
 - abandonado/suspenso, sem valer — Royal Leopards Mbabane Swallows (2014-02-26): abandoned at 0-0 in 3' due to malfunctioning floodlights
 - decidido fora de campo — Umbelebele Malanti Chiefs (2014-03-29): awarded 0-2, field insufficiently prepared by home team; likely to be awarded 0-2
@@ -299,6 +311,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 - O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 5 jogos (Young Buffaloes x Manzini Sundowns, nos dois turnos; Moneni Pirates x Mbabane Highlanders; Manzini Sea Birds x Manzini Wanderers; Malanti Chiefs x Young Buffaloes); fica o mando da RSSSF.
 - Mbabane Swallows x Mbabane Highlanders (7/12/2014): a RSSSF dá 4-1 ("abandoned at 4-1 in 83' due to crowd trouble; match originally awarded to Swallows", depois um replay mandado e revogado) e o ogol 3-0 (o placar dado); a tabela da RSSSF conta o 4-1: fica a RSSSF.
 - Green Mamba x RSSC United (RSSSF 12/12/2014, ogol 3/10) e Moneni Pirates x Manzini Sundowns (RSSSF 25/10/2014, ogol 24/1/2015) ficam sem casar: as datas diferem em mais de 10 dias.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 125 jogos casados (edição 93171 do ogol, 132 jogos)
 - placar diferente no ogol — Mbabane Swallows x Mbabane Highlanders (2014-12-07): RSSSF 4-1, ogol 3-0; fica o da RSSSF
 - abandonado/suspenso, sem valer — Mbabane Swallows Manzini Sea Birds (2014-09-13): abandoned at 1-1 in 81' due to faulty lights
@@ -309,10 +322,11 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2015/16
 
-- sem ocorrências
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 
 ### 2016/17
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): o Young Buffaloes x Green Mamba (RSSSF 0-1 em 20/05/2017, "possibly later awarded 0-3") está 0-3 no Soccerway, em 25/05: apoia a nota de que o jogo foi dado 0-3 depois; a tabela da RSSSF conta o 0-1 de campo, que fica. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - corrigido — Young Buffaloes x Green Mamba (2017-05-20): a nota diz "possibly later awarded 0-3", mas a tabela conta o 0-1 de campo
 - abandonado/suspenso, sem valer — Masibini Red Lions Mbabane Swallows (2016-11-01): abandoned at 1-2 in 21' due to power failure
 - abandonado/suspenso, sem valer — Royal Leopards Manzini Sea Birds (2016-11-05): abandoned at 1-1 in 63' due to power failure
@@ -322,12 +336,14 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 ### 2017/18
 
 - O ogol põe os 7 jogos da rodada de 23/12/2017 em 23/12/2018 (o ano errado), e o Mbabane Highlanders x Tambuti em 27/9 (a RSSSF: 25/10): ficam sem casar; os placares são os mesmos.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 174 jogos casados (edição 125229 do ogol, 182 jogos)
 - data diferente no ogol — Manzini Sundowns x Matsapha United: RSSSF 2018-02-08, ogol 2018-01-30; fica a da RSSSF
 
 ### 2018/19
 
 - Quatro jogos do ogol têm outra data, a mais de 10 dias da RSSSF, e ficam sem casar (Matsapha United x Young Buffaloes, Matsapha United x Royal Leopards, Young Buffaloes x Tambuti e Mbabane Swallows x Manzini Sundowns, os mesmos placares); o ogol põe o 0-1 do Malanti Chiefs x Green Mamba no dia do jogo abandonado (25/4; o replay da RSSSF é de 5/5) e não tem o Tambuti x Vovovo de 24/3/2019.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 177 jogos casados (edição 133900 do ogol, 182 jogos)
 - data diferente no ogol — Malanti Chiefs x Young Buffaloes: RSSSF 2019-05-08, ogol 2019-04-28; fica a da RSSSF
 - decidido fora de campo — Moneni Pirates Mbabane Citizens (2018-09-15): awarded 3-0; abandoned at 2-0 in 54'; Citizens had only six players left
@@ -338,6 +354,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2019/20
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): um placar diferente: Manzini Sea Birds x Young Buffaloes de 25/01/2020, 0-1 na RSSSF (e no ogol) e 1-3 no Soccerway. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - temporada abandonada pela Covid-19 depois de 18 das 26 rodadas ("Table at abandonment"); a federação declarou o Young Buffaloes campeão e ninguém caiu ("no clubs relegated, top level extended to 16 clubs")
 - ogol: 125 jogos casados (edição 160470 do ogol, 125 jogos)
 - decidido fora de campo — Malanti Chiefs Manzini Wanderers (2019-11-02): awarded 3-0; originally 0-1, Wanderers fielded ineligible player
@@ -345,6 +362,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2020/21
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 240 jogos casados (edição 163921 do ogol, 240 jogos)
 - decidido fora de campo — Mhlume Peacemakers Moneni Pirates (2020-12-12): not played; awarded 3-0
 - decidido fora de campo — Manzini Sea Birds Black Swallows (2020-12-13): awarded 3-0, Black Swallows forfeited
@@ -352,6 +370,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 ### 2021/22
 
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 240 jogos casados (edição 166133 do ogol, 240 jogos)
 - decidido fora de campo — Tinyosi Tambuti (2022-01-22): awarded 3-0; not played due to colour clash shirts
 - abandonado/suspenso, sem valer — Mbabane Highlanders Malanti Chiefs (2022-05-08): abandoned at 1-1 in 81' due to bad weather
@@ -361,6 +380,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 ### 2022/23
 
 - O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 2 jogos (Young Buffaloes x Royal Leopards, nos dois turnos); fica o mando da RSSSF.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 180 jogos casados (edição 180008 do ogol, 182 jogos)
 - abandonado/suspenso, sem valer — Nsingizini Hotspurs Tambuti (2022-10-25): abandoned at 0-0 in 13' due to light failure
 - decidido fora de campo — Nsingizini Hotspurs Tambuti (2022-11-30): replay; awarded 3-0, Tambuti dns; jogo repetido (o primeiro foi suspenso)
@@ -373,6 +393,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 ### 2023/24
 
 - Nove placares diferentes no ogol, sete deles na última rodada (4 e 5/5/2024); a tabela da RSSSF fecha com os placares dela: fica a RSSSF.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 182 jogos casados (edição 180009 do ogol, 182 jogos)
 - placar diferente no ogol — Mbabane Highlanders x Manzini Wanderers (2023-12-16): RSSSF 1-1, ogol 1-0; fica o da RSSSF
 - placar diferente no ogol — Manzini Sundowns x Moneni Pirates (2024-02-04): RSSSF 1-1, ogol 0-1; fica o da RSSSF
@@ -388,6 +409,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 
 - O ogol dá 0-0 em 35 jogos de setembro de 2024 a fevereiro de 2025 que a RSSSF tem com outro placar (o placar não preenchido do ogol, que tem 54 jogos 0-0 na edição); a tabela da RSSSF fecha com os placares dela: fica a RSSSF.
 - O ogol tem um Young Buffaloes 0-0 Mbabane Swallows em 6/11/2024, onde a RSSSF tem Young Buffaloes 1-2 Mbabane Highlanders, e não tem o Young Buffaloes 2-1 Ezulwini United de 5/2/2025: fica a RSSSF.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 181 jogos casados (edição 190378 do ogol, 182 jogos)
 - placar diferente no ogol — Manzini Sea Birds x Sidvwashini United (2024-09-15): RSSSF 2-0, ogol 0-0; fica o da RSSSF
 - placar diferente no ogol — Young Buffaloes x Manzini Sea Birds (2024-09-21): RSSSF 1-0, ogol 0-0; fica o da RSSSF
@@ -432,6 +454,7 @@ Gerado por `python coleta/swz-1/importar.py`. Pacote em `data/coleta/swz-1/pacot
 - O ogol troca o mandante e o visitante (mesma data e mesmo placar) em 1 jogo (Royal Leopards x Amawele); fica o mando da RSSSF.
 - Ezulwini United x Mbabane Swallows (12/4/2026): a RSSSF dá 0-1 (vitória do Swallows) e o ogol "Mbabane Swallows 0-1 Ezulwini United" (o mando e o vencedor trocados); a tabela da RSSSF fecha: fica a RSSSF.
 - Ezulwini United x Royal Leopards (RSSSF 19/11/2025, ogol 29/10) fica sem casar; o ogol não tem o Rangers 0-1 Tabankulu Celtics de 11/2/2026.
+- Soccerway (2ª fonte, pesquisa de pendências de fonte de 25/12/2026; não baixado: só a conferência): nenhum placar diferente. Fica a RSSSF (placar e mando; o mando do Soccerway não é confiável).
 - ogol: 237 jogos casados (edição 207436 do ogol, 240 jogos)
 - placar diferente no ogol — Rangers (Shiselweni) x Manzini Sea Birds (2025-10-04): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - data diferente no ogol — Ubombo Sugar x Manzini Sea Birds: RSSSF 2026-05-19, ogol 2026-05-23; fica a da RSSSF

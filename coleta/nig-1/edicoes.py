@@ -246,7 +246,8 @@ _POR["2019/20"].cancelada = ("temporada abandonada e anulada pela Covid-19 (para
                              "annulled on May 5; no champions declared, no promotion or relegation\")")
 
 # pontos: 3-2-1 (vitória, empate, derrota) em 1991, 1992, 2001 e na 1ª fase de 2003 ("NB: 3-2-1 points system"); 2 por
-# vitória até 1990 (as tabelas de 1988 e 1989 só fecham assim; antes, sem tabela) e no playoff de 1993; 3-1-0 no resto
+# vitória até 1990 (as tabelas de 1988 e 1989 só fecham assim; antes, sem tabela) e no playoff de 1993 (confirmado na
+# pesquisa de 25/12/2026: a tabela do playoff só fecha assim); 3-1-0 no resto
 for _t in ("1991", "1992", "2001", "2003"):
     _POR[_t].sistema = (3, 2, 1)
 for _x in EDICOES:

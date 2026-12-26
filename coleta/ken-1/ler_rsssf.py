@@ -39,7 +39,8 @@ FASES = [
     (r"^(Championship (Group|Round|Stage|Pool|Play-?off)|Final (Group|Round|Stage|Tournament)|Poule finale)\b", "Fase final"),
     (r"^(Carr[ée] d.As|Second Stage \(Carr[ée] d.As\)|Playoff Stage)", "Fase final"),
     (r"^(First Stage|First Phase|Regular (Season|Stage)|Group Stage)\b", ""),
-    (r"^(Final Placing Matches|\w+ Place Match)", "Jogos de classificação"),
+    # ("Third Place Playoff", 2002, ida e volta: ia para a 1ª fase, no grupo B)
+    (r"^(Final Placing Matches|\w+ Place Match|Third Place Play-?off)", "Jogos de classificação"),
     (r"^(Second Place (Match|Play-?off)|Play-?off for (second|2nd) place)", "Desempate do 2º lugar"),
     (r"^(Championship Final|Final(?!\s*(Table|Tournament|Group|Standing|phase|stage|Round|Placing|Ranking))\b)",
      "Final"),   # ("Final Ranking", 1987, é a tabela final)
@@ -75,8 +76,11 @@ def linhas(pagina: str) -> tuple[str, ...]:
         # grupos da 2ª fase ("Final Stage" / "Super Division" / "Championship Playoff" com "Group 1", "Group 2"): o leitor
         # comum volta à 1ª fase num "Group 1" depois da fase final (nas outras ligas ela é mata-mata); com o parêntese o
         # título fica na fase em vigor
+        # (e o torneio de 8 clubes de 2003/04, "African Competitions Qualifying Playoff", com dois grupos de 3: os grupos
+        # iam para a 1ª fase da liga oficial; pesquisa de 25/12, B8)
         if re.match(r"^\s*(Final Stage|Second Stage|Super Division|Championship (Round|Stage|Group|Playoff)|"
-                    r"Relegation (Playoff|Round|Group|Stage)|Promotion/Relegation)\b", l):
+                    r"Relegation (Playoff|Round|Group|Stage)|Promotion/Relegation|"
+                    r"African Competitions Qualifying Playoff)\b", l):
             fase2 = True
         elif re.match(r"^\s*(First Stage|Group Stage|Cup|Super Cup|Premier League|League Division)\s*$", l):
             fase2 = False
@@ -324,8 +328,10 @@ def _trecho(pagina: str, ini: int, fim: int | None) -> tuple[list[str], int, int
 
 
 # edições em que as rodadas da 1ª fase misturam os dois grupos sem dizer qual é qual (o título "Group B" da tabela
-# contaminava os jogos seguintes)
-GRUPO_PELA_TABELA: set[str] = set()
+# contaminava os jogos seguintes): o grupo sai, e a conferência o tira das tabelas dos grupos (cada clube está num grupo
+# só). 2000: todos os jogos iam para o grupo B (o "Group B" da tabela do topo); 2002: 201 no B e 10 no A (o "Group B"
+# da 1ª rodada); pesquisa de 25/12, B9
+GRUPO_PELA_TABELA: set[str] = {"2000", "2002"}
 
 
 # página em que, de um título em diante, os autores vêm sem colchetes, numa coluna à direita do placar, e continuam na
@@ -358,10 +364,10 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         j, t = rsssf_africa.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES, ignorar=IGNORAR)
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
-        if pagina in AUTORES_EM_COLUNA:
-            _autores_em_coluna(j, pagina)
             if e.temporada in GRUPO_PELA_TABELA and x.fase == "":
                 x.grupo = ""   # a conferência tira o grupo das tabelas (cada clube está num grupo só)
+        if pagina in AUTORES_EM_COLUNA:
+            _autores_em_coluna(j, pagina)
         for i, m, v, gm, gv in voltas:   # o jogo de volta, com a fase e o grupo do de ida
             ida = next((x for x in j if x.linha == i), None)
             j.append(rsssf_africa.Jogo(linha=i, mandante=m, visitante=v, gm=gm, gv=gv, fase=ida.fase if ida else "",

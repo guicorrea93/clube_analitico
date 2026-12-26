@@ -492,7 +492,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0015,1992,Fase única,,4,,,Chingale de Tete,Clube de Gaza,0,0,,,,,,,RSSSF,rsssf:moz92:50,,inferred
 1992-0016,1992,Fase única,,4,1992-07-05,,Matchedje de Maputo,Ferroviário de Maputo,0,0,,,,,,,RSSSF,rsssf:moz92:52,,
 1992-0017,1992,Fase única,,5,,,Costa do Sol,Matchedje de Maputo,0,0,,,,,,,RSSSF,rsssf:moz92:57,,inferred
-1992-0018,1992,Fase única,,5,,,Ferroviário de Maputo,Maxaquene,1,0,,,,,,,RSSSF,rsssf:moz92:58,,inferred
+1992-0018,1992,Fase única,,5,,,Ferroviário de Maputo,Maxaquene,0,1,,,,,,,RSSSF,rsssf:moz92:58,,inferred
 1992-0019,1992,Fase única,,5,,,Conseng,Chingale de Tete,1,0,,,,,,,RSSSF,rsssf:moz92:59,,inferred
 1992-0020,1992,Fase única,,5,1992-06-14,,Clube de Gaza,Desportivo de Maputo,,,,,abd,,,,RSSSF,rsssf:moz92:61,,abandonado ou suspenso com 0-1; não vale na tabela; 0-1; abd due to rain
 1992-0021,1992,Fase única,,5,1992-07-05,,Clube de Gaza,Desportivo de Maputo,0,1,,,,,,,RSSSF,rsssf:moz92:63,,

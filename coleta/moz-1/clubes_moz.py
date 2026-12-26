@@ -13,8 +13,10 @@
   Wikipédia pt: "Em 1978, transformou-se no Palmeiras da Beira" e "re-fundado em 2009 como Sporting Clube da Beira");
   Sporting de Nampula = Namutequeliua ("ex-Sporting Clube de Nampula (now called Namutequeliua de Nampula)", 1979;
   "Namatuqueliua (ex-Sporting) Nampula", 1993); Muhaivire de Nampula = Sport Nampula e Benfica ("ex-Sport Nampula e
-  Benfica (now called Muhaivire)", 1979); AD Vilankulo = ENH de Vilankulo (a Wikipédia pt: "Em 2020 o ENH Vilankulos
-  passa a chamar-se Associação Desportiva de Vilankulo"); Matchedje de Lichinga = Matchedje Niassa; Têxtil do Púnguè =
+  Benfica (now called Muhaivire)", 1979); AD Vilankulo = ENH de Vilankulo, com a troca de nome em 2021 (a RSSSF de 2021:
+  "ENH changed name to Associação Desportiva Vilanculo during the season"; o ogol: "ENH de Vilankulos" até 2019 e "AD
+  Vilankulo" de 2021 em diante; a Wikipédia pt diz 2020, ano sem campeonato; pesquisa de 25/12); Matchedje de
+  Lichinga = Matchedje Niassa; Têxtil do Púnguè =
   GDC Têxtil Púnguè; Cecil de Luabo = CESSEL de Luabo.
 - Separados (sem nota que os ligue): o Benfica de Nampula promovido em 2000 e o Muhaivire (ex-Benfica de Nampula, até
   1995); o Vilankulo FC (2010 a 2013) e o ENH (2015 em diante; em 2014 os dois aparecem no campeonato de Inhambane); o

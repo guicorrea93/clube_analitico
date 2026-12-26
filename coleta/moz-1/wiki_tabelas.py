@@ -1,7 +1,8 @@
 """Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/moz-1/wikipedia/en_<temporada>.txt; sem ele, o
 pt_<temporada>.txt, em português). A lista de campeões (e vices) vem do artigo da liga em português ("Campeonato
 Moçambicano de Futebol", tabela "Edição | Campeão | Vice-campeão"): 2ª fonte do campeão. Os artilheiros com duas
-fontes vêm da lista "Top goalscorers" do artigo em inglês ("Moçambola") e da página da RSSSF da temporada.
+fontes vêm da lista "Top goalscorers" do artigo em inglês ("Moçambola") e da página da RSSSF da temporada (ou da lista
+de artilheiros da RSSSF, moztops.html); em 2013 e 2021, com outra 2ª fonte (ARTILHEIROS_OUTRAS).
 """
 from __future__ import annotations
 
@@ -130,11 +131,12 @@ def campeoes() -> dict[str, tuple[str, str]]:
 
 
 # artilheiros com duas fontes (COD1-009: só os de duas fontes): a lista "Top goalscorers" do artigo da liga na Wikipédia
-# en e o "Topscorer(s)" / "Top scorer" da página da RSSSF da temporada, com o mesmo jogador, clube e gols. Ficam de fora
-# 2004 (sem os gols nas duas), 2009 e 2010 (a Wikipédia: Jerry Sitoe, 16; a RSSSF de 2009 e 2010 não dá artilheiro), 2012
-# (os mesmos 9 gols, mas o Sonito no Ferroviário de Maputo pela RSSSF e na Liga Desportiva pela Wikipédia), 2021 (RSSSF:
-# Ejaita, 17; a Wikipédia: 15) e 2022 (RSSSF: Isac de Carvalho, 12; a Wikipédia: Lau King e Isac, 9); os artilheiros de
-# 1982 a 1990 e de 2026 só estão na RSSSF
+# en e o "Topscorer(s)" / "Top scorer" da página da RSSSF da temporada (ou a lista de artilheiros da RSSSF, moztops.html),
+# com o mesmo jogador, clube e gols. Ficam de fora 2004 (sem os gols nas duas), 2010 (a Wikipédia e a moztops: Jerry
+# Sitoe, 16, os números de 2009; confiança baixa na pesquisa de 25/12), 2012 (os mesmos 9 gols, mas o Sonito no
+# Ferroviário de Maputo pela RSSSF e na Liga Desportiva pela Wikipédia) e 2022 (RSSSF: Isac de Carvalho, 12; a
+# Wikipédia: Lau King e Isac, 9; O País 11, Record 10); os artilheiros de 1982 a 1990 e de 2026 só estão na RSSSF. 2013 e
+# 2021 entram com outra 2ª fonte (ARTILHEIROS_OUTRAS)
 ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     # rótulo da Wikipédia: (temporada, [(jogador, clube)], gols, página da RSSSF)
     "2002": ("2002", [("Genito", "Maxaquene")], 11, "moz02"),
@@ -142,6 +144,9 @@ ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     "2006": ("2006", [("Maurício Pequenino", "Desportivo de Maputo")], 11, "moz06"),
     "2007": ("2007", [("Tó", "Costa do Sol")], 16, "moz07"),
     "2008": ("2008", [("Luís", "Ferroviário de Maputo")], 15, "moz08"),
+    # (a página da temporada não dá artilheiro: a lista de artilheiros da RSSSF, "2009 - Jerry Sitoe  Ferroviário de
+    # Maputo  16"; pesquisa de 25/12)
+    "2009": ("2009", [("Jerry Sitoe", "Ferroviário de Maputo")], 16, "moztops"),
     "2011": ("2011", [("Betinho", "Maxaquene")], 15, "moz2011"),
     "2014": ("2014", [("Isac de Carvalho", "Maxaquene")], 13, "moz2014"),
     "2016": ("2016", [("Luís Miquissone", "UD Songo")], 15, "moz2016"),
@@ -151,6 +156,18 @@ ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     "2023": ("2023", [("Dayo António", "UD Songo")], 12, "moz2023"),
     "2024": ("2024", [("Kadre", "Black Bulls")], 14, "moz2024"),
     "2025": ("2025", [("Luís Miquissone", "UD Songo")], 15, "moz2025"),
+}
+# artilheiros com duas fontes em que a 2ª não é a lista da Wikipédia en da liga (pesquisa de 25/12): temporada ->
+# [(jogador, clube, gols, fonte)]
+ARTILHEIROS_OUTRAS: dict[str, list[tuple[str, str, int, str]]] = {
+    # moztops: "2013 - Sonito  ex Liga Muçulmana  18"; Jornal Domingo ("Treinadores escolheram Rúben como melhor de 2013"):
+    # "Sonito revalidou o título de melhor marcador do Moçambola, desta vez abanando as redes adversárias por 18 vezes
+    # em 25 encontros. O dianteiro da Liga Muçulmana..." (a Wikipédia en não tem 2013)
+    "2013": [("Sonito", "Liga Desportiva de Maputo", 18, "RSSSF (moztops) e Jornal Domingo")],
+    # moz2021: "Topscorer: 17 Ejaita (Black Bulls)"; moztops: "2021 - Ejaita Ifoni  Black Bulls  17"; o artigo do
+    # jogador na Wikipédia en: "top scorer in the 2020–21 Moçambola, with seventeen goals in fourteen games" (a lista do
+    # artigo da liga dá 15)
+    "2021": [("Ejaita Ifoni", "Black Bulls", 17, "RSSSF (moz2021) e Wikipédia (en, artigo do jogador)")],
 }
 
 
@@ -174,6 +191,9 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     for rot, (temp, jogs, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)") for jog, clu in jogs]
+    for temp, lista in ARTILHEIROS_OUTRAS.items():
+        assert temp not in saida, temp
+        saida[temp] = list(lista)
     return saida
 
 

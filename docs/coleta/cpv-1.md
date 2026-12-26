@@ -8,16 +8,18 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 **Fora do pacote:** a era colonial e os títulos não oficiais de 1938/39 a 1950, 1975, 1979, 1982 e 1986 (sem disputa), 1978, 2020 e 2021 (canceladas sem jogos), 2026/27 (em andamento), os campeonatos das ilhas, a Taça Nacional, a Supertaça e os torneios.
 
-**Fontes:** RSSSF (lista de campeões, com o vice; a fase nacional das páginas de temporada: de 1976 a 1998 só parte dos jogos, às vezes só a final; 1977 sem página); ogol (Liga Cabo Verde: os jogos de 2009 a 2026, para conferir data e placar); Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; as tabelas dos artigos de temporada, 3ª fonte; a lista de artilheiros).
+**Fontes:** RSSSF (lista de campeões, com o vice; a fase nacional das páginas de temporada: de 1976 a 1998 só parte dos jogos, às vezes só a final; 1977 sem página; a lista de artilheiros, kaapvtops); ogol (Liga Cabo Verde: os jogos de 2009 a 2026, para conferir data e placar); Wikipédia em inglês (a lista de campeões, 2ª fonte do campeão; as tabelas dos artigos de temporada, 3ª fonte; a lista de artilheiros); a federação (fcf.cv/<ano>/, no Wayback de 07/2026: só a final, placar e cidade; pesquisa de 25/12): a final de 1977, a ida da final de 1991 e o placar da volta da final de 1976.
 
-**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; a ilha entre colchetes da RSSSF separa as Académicas e os outros nomes repetidos. Regras em `coleta/cpv-1/clubes_cpv.py`.
+**Mando:** o ogol troca o mandante e o visitante em 13 jogos de 2010 a 2018; em 10 deles a Wikipédia en confirma o mando da RSSSF (pesquisa de 25/12). Em todos fica o mando da RSSSF.
+
+**Clubes:** o nome de hoje ou o mais usado pela RSSSF recente; a ilha entre colchetes da RSSSF separa as Académicas e os outros nomes repetidos. Regras em `coleta/cpv-1/clubes_cpv.py`. Identidades confirmadas na pesquisa de 25/12: a "Académica [Santo Antão]" de 1997 = Académica do Porto Novo; Desportivo da Praia = GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses = "Sanjoanense" de 2002; Juventude do Sal (1976, 1999, 2012); a "Académica Boa Vista" do ogol em 2010 = Académico do Aeroporto.
 
 **Regras:** o placar é o da RSSSF. A classificação é a tabela publicada (ordem oficial e pontos; 2 pontos por vitória nos anos antigos). Jogo com só o vencedor conhecido ("bt", "lt") entra sem placar; empate sem placar ("drw") entra sem placar, com o resultado especial "emp" (a conferência conta o empate, sem gols).
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Formato |
 |---|---|---|---|---|---|---|---|
 | 1976 | 4 | 6 (6) | 9 | 0 | 0 / 0 | CS Mindelense | jogos incompletos (só os resultados que a página traz) |
-| 1977 | 2 | 0 (0) | 0 | 0 | 0 / 0 | CS Mindelense | sem jogos (só o campeão e o vice) |
+| 1977 | 2 | 2 (2) | 4 | 0 | 0 / 0 | CS Mindelense | jogos incompletos (só a final) |
 | 1980 | 2 | 1 (1) | 3 | 3 | 0 / 0 | Botafogo de São Filipe | jogos incompletos (só os resultados que a página traz) |
 | 1981 | 2 | 2 (2) | 2 | 2 | 0 / 0 | CS Mindelense | jogos incompletos (só os resultados que a página traz) |
 | 1983 | 4 | 4 (4) | 3 | 2 | 0 / 0 | Académica Operária | jogos incompletos (só os resultados que a página traz) |
@@ -27,7 +29,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 | 1988 | 4 | 4 (4) | 5 | 1 | 0 / 0 | CS Mindelense | jogos incompletos (só os resultados que a página traz) |
 | 1989 | 3 | 2 (2) | 2 | 0 | 0 / 0 | Académica do Mindelo | jogos incompletos (só os resultados que a página traz) |
 | 1990 | 2 | 2 (2) | 4 | 1 | 0 / 0 | CS Mindelense | jogos incompletos (só os resultados que a página traz) |
-| 1991 | 2 | 1 (1) | 1 | 1 | 0 / 0 | Sporting da Praia | jogos incompletos (só os resultados que a página traz) |
+| 1991 | 2 | 2 (2) | 1 | 1 | 0 / 0 | Sporting da Praia | jogos incompletos (só os resultados que a página traz) |
 | 1992 | 2 | 2 (2) | 2 | 2 | 0 / 0 | CS Mindelense | jogos incompletos (só os resultados que a página traz) |
 | 1993 | 3 | 3 (3) | 3 | 3 | 0 / 0 | Académica do Sal | jogos incompletos (só os resultados que a página traz) |
 | 1994 | 9 | 14 (14) | 40 | 5 | 0 / 0 | CD Travadores | jogos incompletos (só os resultados que a página traz) |
@@ -66,12 +68,17 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 1976
 
+- Final: a federação (fcf.cv/1976/) dá a 2ª mão, Mindelense 3-0 Botafogo, em São Filipe; a página da RSSSF, na Cidade da Praia. O placar (0-3, Botafogo em casa) é o da lista de campeões da RSSSF e o da federação.
 - jogos incompletos (só os resultados que a página traz)
-- corrigido — Botafogo de São Filipe x CS Mindelense (1976-07-04): a página só diz que o Botafogo perdeu ("lt"); o placar (0-3) vem da lista de campeões da RSSSF ("0-0 3-0") e da Wikipédia en ("0–0, 3–0")
+- corrigido — Botafogo de São Filipe x CS Mindelense (1976-07-04): a página só diz que o Botafogo perdeu ("lt"); o placar (0-3) vem da lista de campeões da RSSSF ("0-0 3-0") e da federação (fcf.cv/1976/: "Mindelense 3-0 Botafogo", em São Filipe); a Wikipédia en também ("0–0, 3–0"). A página põe o jogo na Cidade da Praia e a federação em São Filipe: sem cidade no pacote
 
 ### 1977
 
-- a RSSSF não tem a página da temporada (kaapv77 dá 404): só o campeão (CS Mindelense) e o vice (Sporting da Praia) da lista; a final ("2-0 0-2", 4-3 nos pênaltis) fica de fora, sem o mando dos jogos
+- Final pela lista de campeões da RSSSF ("2-0 0-2 [4-3 pen]") e pela federação (fcf.cv/1977/: o mando, a cidade e os pênaltis), sem data; a Wikipédia pt também. Classificação: o campeão e o vice da final.
+- jogos incompletos (só a final)
+- a RSSSF não tem a página da temporada (kaapv77 dá 404): a final (CS Mindelense 2-0 Sporting da Praia no Mindelo, Sporting 2-0 Mindelense na Praia, 4-3 nos pênaltis para o Mindelense) vem da lista de campeões da RSSSF ("2-0 0-2 [4-3 pen]") e da federação (fcf.cv/1977/: o mando e a cidade), sem data
+- jogo acrescentado à mão — CS Mindelense 2-0 Sporting da Praia: 1ª mão da final, sem data: lista de campeões da RSSSF ("2-0 0-2") e federação (mando e cidade)
+- jogo acrescentado à mão — Sporting da Praia 2-0 CS Mindelense: 2ª mão da final, sem data: lista de campeões da RSSSF ("2-0 0-2 [4-3 pen]") e federação (mando, cidade e os pênaltis, 4-3 para o Mindelense); a Wikipédia pt também
 
 ### 1980
 
@@ -80,6 +87,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 1981
 
+- A federação (fcf.cv/1981/) dá a final diferente da página da RSSSF; ficam os jogos da RSSSF (a federação só tem o placar e a cidade da final, sem data).
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz a final (ida e volta)
 
@@ -122,13 +130,16 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 1990
 
+- A federação (fcf.cv/1990/) dá a final diferente da página da RSSSF; ficam os jogos da RSSSF (a federação só tem o placar e a cidade da final, sem data).
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz a final (ida e volta)
 
 ### 1991
 
+- Final: a ida (Sporting da Praia 0-0 Desportivo Ribeira Brava, na Praia, sem data) pela lista de campeões da RSSSF ("0-0 1-0") e pela federação (fcf.cv/1991/); a volta (1-0, 4/8) é a da página. Onde a federação diverge da página na final, fica a RSSSF.
 - jogos incompletos (só os resultados que a página traz)
-- a página só traz um jogo da final (1-0); a lista da RSSSF dá "0-0 1-0" (a ida, 0-0, fica de fora, sem o mando)
+- a página só traz a volta da final (1-0); a ida (Sporting da Praia 0-0 Desportivo Ribeira Brava, na Praia, sem data) vem da lista da RSSSF ("0-0 1-0") e da federação (fcf.cv/1991/, o mando)
+- jogo acrescentado à mão — Sporting da Praia 0-0 Desportivo Ribeira Brava: 1ª mão da final, sem data: lista de campeões da RSSSF ("0-0 1-0") e federação (mando e cidade)
 
 ### 1992
 
@@ -137,12 +148,15 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 1993
 
+- A federação (fcf.cv/1993/) dá a final diferente da página da RSSSF; ficam os jogos da RSSSF (a federação só tem o placar e a cidade da final, sem data).
 - jogos incompletos (só os resultados que a página traz)
 - a página só traz uma semifinal e a final; a 2ª mão da final foi abandonada a 2-2 por invasão de campo ("match abandoned due to protests and pitch invasion after Zé di Letcha scored for 2-2"): entra como abandonada; o título é da Académica do Sal (RSSSF, federação, Wikipédia en, pt e fr)
 - abandonado/suspenso, sem valer — Boavista da Praia 2-2 Académica do Sal (1993-07-19): 2-2 abd
 
 ### 1994
 
+- A federação (fcf.cv/1994/) dá a final diferente da página da RSSSF; ficam os jogos da RSSSF (a federação só tem o placar e a cidade da final, sem data).
+- Classificação calculada (sem fonte: as tabelas da página são as da 2ª rodada).
 - jogos incompletos (só os resultados que a página traz)
 - a 3ª rodada da 1ª fase só tem dois resultados ("Other known results") e a tabela da página é a depois da 2ª rodada
 - tabela kaapv94:50 fora da conferência: tabela do grupo A depois da 2ª rodada (de 3): não é a final
@@ -167,7 +181,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 1998
 
-- sem ocorrências
+- A fase final é um quadrangular na RSSSF (a tabela da página, com 4 clubes); há fonte que a dá como triangular (pesquisa de 25/12). Fica a RSSSF.
 
 ### 1999
 
@@ -181,7 +195,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 2001
 
-- sem ocorrências
+- Artilheiro: nenhum. A Wikipédia en dá Di (Sporting da Praia), 9 gols, mas o Sporting da Praia não jogou a fase nacional de 2001 e a lista de artilheiros da RSSSF (kaapvtops) diz "not known": é erro da Wikipédia (os mesmos 9 gols do Di em 2002).
 
 ### 2002
 
@@ -189,7 +203,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 2003
 
-- Divergência que fica (sem terceira fonte): Batuque FC 1-1 Cutelinho FC (18/5) na página, e as linhas da tabela dos dois fecham com 0-0 (7-3 e 7-4 de gols, um a menos para cada); a Wikipédia en tem o mesmo 1-1 e a mesma tabela. Fica o placar da página.
+- Divergência que fica (sem fonte do jogo que a resolva): Batuque FC 1-1 Cutelinho FC (18/5) na página, e as linhas da tabela dos dois fecham com 0-0 (7-3 e 7-4 de gols, um a menos para cada); a Wikipédia en tem o mesmo 1-1 e a mesma tabela, e a tabela depois da 3ª rodada (a kaapv03 no Wayback de 05/06/2003, pesquisa de 25/12) também fecha com 0-0. Fica o placar da página: as três são tabelas, nenhuma é o resultado do jogo.
 - Semifinal Cutelinho FC x FC Ultramarina: abandonada a 0-2 aos 90' por agressão ao árbitro, 0-3 dado ao Ultramarina e o Cutelinho desclassificado; a volta não foi jogada ("n/p").
 - tabela publicada x jogos — kaapv03:48: Cutelinho FC tabela [5, 3, 2, 0, 7, 3] jogos [5, 3, 2, 0, 8, 4] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — kaapv03:48: Batuque FC tabela [5, 3, 1, 1, 7, 4] jogos [5, 3, 1, 1, 8, 5] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
@@ -229,7 +243,8 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 - Scorpion Vermelho 2-0 Barreirense: a página diz "also reported 4-0" e o ogol dá 4-0; fica o 2-0, que fecha com a tabela da RSSSF (7-8 de gols do Scorpion Vermelho) e com a da Wikipédia en.
 - SC Morabeza x Boavista da Praia: RSSSF 0-0, ogol 1-1; fica o da RSSSF, que fecha com a tabela (a da Wikipédia en também).
-- O ogol põe a Académica da Boa Vista ("Académica Boa Vista") nos 7 jogos do Académico do Aeroporto (o campeão do Sal; mesmas datas e mesmos placares, os 5 do grupo B e as duas semifinais com o Boavista): ficam sem par no ogol; fica a RSSSF, cujas tabelas e participantes dão o Académico do Aeroporto ("Académico do Aeroporto (Espargos) (champions Sal)").
+- O ogol põe a Académica da Boa Vista ("Académica Boa Vista") nos 7 jogos do Académico do Aeroporto (o campeão do Sal; mesmas datas e mesmos placares, os 5 do grupo B e as duas semifinais com o Boavista): ficam sem par no ogol; fica a RSSSF, cujas tabelas e participantes dão o Académico do Aeroporto ("Académico do Aeroporto (Espargos) (champions Sal)"); a pesquisa de 25/12 confirmou que é ele.
+- Artilheiro: Fufuco (Boavista da Praia), 12 gols, pela lista de artilheiros da RSSSF (kaapvtops) e pelo Record de 10/07/2010 (https://www.record.pt/internacional/detalhe/boavista-da-praia-campeao-em-cabo-verde-451223); a Wikipédia en não tem o ano.
 - O ogol troca o mandante e o visitante (mesma data, placar espelhado) em 1 jogo (Sporting da Boa Vista x Desportivo Ribeira Brava (2010-05-08)); fica o mando da RSSSF.
 - ogol: 28 jogos casados (edição 15084 do ogol, 36 jogos)
 - placar diferente no ogol — SC Morabeza x Boavista da Praia (2010-05-09): RSSSF 0-0, ogol 1-1; fica o da RSSSF
@@ -243,6 +258,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 2012
 
+- Artilheiro: Gerson (SC Atlético), 13 gols, pela Wikipédia en e pela lista de artilheiros da RSSSF (kaapvtops); a página da temporada só tem os artilheiros das ilhas.
 - O ogol troca o mandante e o visitante (mesma data, placar espelhado) em 1 jogo (Académica do Fogo x Sporting da Praia (2012-05-19)); fica o mando da RSSSF.
 - ogol: 35 jogos casados (edição 46717 do ogol, 36 jogos)
 - decidido fora de campo — Paulense Académico 83 (2012-05-26): awarded 3-0; Académico 83 dns
@@ -262,6 +278,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 ### 2015
 
 - O ogol dá Académico do Aeroporto 2-1 Sporting da Brava em 06/03 (dia e mês trocados); a RSSSF, 03/06: o jogo fica sem par no ogol.
+- Artilheiro: Matxona (Boavista da Praia; "Matchona" na RSSSF), 6 gols, pela Wikipédia en e pela lista de artilheiros da RSSSF (kaapvtops); a página da temporada não tem o artilheiro da fase nacional.
 - O ogol troca o mandante e o visitante (mesma data, placar espelhado) em 3 jogos (CS Mindelense x Boavista da Praia (2015-06-06); CS Mindelense x FC Derby (2015-07-04); FC Derby x CS Mindelense (2015-07-11)); fica o mando da RSSSF.
 - ogol: 32 jogos casados (edição 82722 do ogol, 36 jogos)
 
@@ -284,6 +301,8 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 2018
 
+- Artilheiro: Cholote (Académica do Porto Novo; "Xolote" na pesquisa), 7 gols, pela página da temporada (kaapv2018) e pela lista de artilheiros da RSSSF (kaapvtops; outro autor); a Wikipédia en não tem o ano.
+- Sporting da Praia x Vulcânico do Fogo, 4ª rodada do grupo C (28/4): a RSSSF põe o Sporting da Praia em casa (1-0); o Soccerway e o ogol, o Vulcânico do Fogo. Fica o mando da RSSSF (sem terceira fonte).
 - O ogol troca o mandante e o visitante (mesma data, placar espelhado) em 6 jogos (Académica do Porto Novo x Académica da Praia (2018-04-14); Vulcânico do Fogo x Sporting da Praia (2018-04-22); Sporting da Praia x Vulcânico do Fogo (2018-04-28); Os Foguetões x Académica da Praia (2018-05-20); Académica da Praia x Os Foguetões (2018-05-27); CS Mindelense x Académica da Praia (2018-06-02)); fica o mando da RSSSF.
 - ogol: 35 jogos casados (edição 123197 do ogol, 41 jogos)
 

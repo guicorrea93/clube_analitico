@@ -125,7 +125,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0005,2000,Fase única,,1,,,Arua Municipal Council,Uganda Police FC,0,2,,,,,,,RSSSF,rsssf:oeg00:44,,data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo)
 2000-0006,2000,Fase única,,1,,,Kakira Sugar Works,Military Police,2,3,,,,,,,RSSSF,rsssf:oeg00:45,,data entre 26/02/2000 e 27/02/2000 (a página dá só o intervalo)
 2000-0007,2000,Fase única,,2,,,SCOUL,Arua Municipal Council,3,1,,,,,,,RSSSF,rsssf:oeg00:48,,
-2000-0008,2000,Fase única,,2,,,UPDF Bombo,Health FC,2,0,,,,,,,RSSSF,rsssf:oeg00:49,Feb/Mar,
+2000-0008,2000,Fase única,,2,,,UPDF Bombo,Health FC,2,0,,,,,,,RSSSF,rsssf:oeg00:49,,
 2000-0009,2000,Fase única,,2,,,Nile Breweries,Uganda Police FC,1,0,,,,,,,RSSSF,rsssf:oeg00:52,,
 2000-0010,2000,Fase única,,,,,Nile Breweries,Arua Municipal Council,3,0,,,,,,,RSSSF,rsssf:oeg00:53,,
 2000-0011,2000,Fase única,,,,,Mbale Heroes,Mbarara United,0,0,,,,,,,RSSSF,rsssf:oeg00:55,,
@@ -135,7 +135,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0015,2000,Fase única,,,2000-03-28,,Simba FC,UTODA,2,2,,,,,,,RSSSF,rsssf:oeg00:65,,
 2000-0016,2000,Fase única,,,2000-03-30,,SCOUL,State House,,,,,n/p,,,,RSSSF,rsssf:oeg00:68,,"jogo anulado (2-0); desistiu com todos os resultados cancelados (""State House FC (Kampala) withdrew and all their results were cancelled""; a campanha até ali: 25 jogos, 19 pontos)"
 2000-0017,2000,Fase única,,,2000-03-30,,Nile Breweries,Kakira Sugar Works,2,0,,,,,,,RSSSF,rsssf:oeg00:69,,
-2000-0018,2000,Fase única,,,2000-03-30,,Uganda Police FC,Simba FC,0,0,,,,,,,RSSSF,rsssf:oeg00:70,Mar,
+2000-0018,2000,Fase única,,,2000-03-30,,Uganda Police FC,Simba FC,0,0,,,,,,,RSSSF,rsssf:oeg00:70,,
 2000-0019,2000,Fase única,,,2000-03-30,,Nile Breweries,Health FC,1,1,,,,,,,RSSSF,rsssf:oeg00:73,,
 2000-0020,2000,Fase única,,,2000-04-01,,Health FC,Simba FC,2,1,,,,,,,RSSSF,rsssf:oeg00:75,,
 2000-0021,2000,Fase única,,,2000-04-02,,SC Villa,Iganga Town Council,1,0,,,,,,,RSSSF,rsssf:oeg00:77,,
@@ -144,7 +144,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0024,2000,Fase única,,,2000-04-11,,Nile Breweries,UTODA,1,1,,,,,,,RSSSF,rsssf:oeg00:84,,
 2000-0025,2000,Fase única,,,2000-04-12,,KCCA FC,State House,,,,,n/p,,,,RSSSF,rsssf:oeg00:87,,"jogo anulado (3-0); desistiu com todos os resultados cancelados (""State House FC (Kampala) withdrew and all their results were cancelled""; a campanha até ali: 25 jogos, 19 pontos)"
 2000-0026,2000,Fase única,,,2000-04-14,,KCCA FC,Kakira Sugar Works,5,1,,,,,,,RSSSF,rsssf:oeg00:89,,
-2000-0027,2000,Fase única,,,2000-04-14,,State House,UPDF Bombo,,,,,n/p,,,,RSSSF,rsssf:oeg00:90,Apr,"jogo anulado (5-2); desistiu com todos os resultados cancelados (""State House FC (Kampala) withdrew and all their results were cancelled""; a campanha até ali: 25 jogos, 19 pontos)"
+2000-0027,2000,Fase única,,,2000-04-14,,State House,UPDF Bombo,,,,,n/p,,,,RSSSF,rsssf:oeg00:90,,"jogo anulado (5-2); desistiu com todos os resultados cancelados (""State House FC (Kampala) withdrew and all their results were cancelled""; a campanha até ali: 25 jogos, 19 pontos)"
 2000-0028,2000,Fase única,,,2000-04-14,,Iganga Town Council,Nile Breweries,2,0,,,,,,,RSSSF,rsssf:oeg00:93,,
 2000-0029,2000,Fase única,,,2000-04-14,,Mbale Heroes,Uganda Police FC,1,0,,,,,,,RSSSF,rsssf:oeg00:94,,
 2000-0030,2000,Fase única,,,2000-04-19,,Express FC,KCCA FC,2,1,,,,,,,RSSSF,rsssf:oeg00:97,,
@@ -263,7 +263,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0016,2001,Fase única,,,2001-04-12,,Chicago FC,Uganda Police FC,0,0,,,,,,,RSSSF,rsssf:oeg01:64,,
 2001-0017,2001,Fase única,,,2001-04-15,,Horizon FC,Black Rhino,1,1,,,,,,,RSSSF,rsssf:oeg01:66,,
 2001-0018,2001,Fase única,,,2001-04-15,,Mbarara United,Express FC,1,3,,,,,,,RSSSF,rsssf:oeg01:67,,
-2001-0019,2001,Fase única,,,2001-04-15,,SCOUL,Mbale Heroes,3,2,,,,,,,RSSSF,rsssf:oeg01:68,Apr,
+2001-0019,2001,Fase única,,,2001-04-15,,SCOUL,Mbale Heroes,3,2,,,,,,,RSSSF,rsssf:oeg01:68,,
 2001-0020,2001,Fase única,,,2001-04-15,,KCCA FC,Uganda Police FC,1,0,,,,,,,RSSSF,rsssf:oeg01:71,,
 2001-0021,2001,Fase única,,,2001-04-17,,Military Police,Rock Stars,2,1,,,,,,,RSSSF,rsssf:oeg01:74,,
 2001-0022,2001,Fase única,,,2001-04-17,,Masaka Local Council,Black Rhino,4,0,,,,,,,RSSSF,rsssf:oeg01:75,,
@@ -987,7 +987,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0153,2004,Fase única,,,2004-08-10,,Iganga Town Council,TOP TV,1,0,,,,,,,RSSSF,rsssf:oeg04:352,,
 2004-0154,2004,Fase única,,,2004-08-10,,Old Timers FC,Kinyara Sugar Works,1,0,,,,,,,RSSSF,rsssf:oeg04:354,,
 2004-0155,2004,Fase única,,,2004-08-11,,URA FC,Mbale Heroes,4,1,,,,,,,RSSSF,rsssf:oeg04:357,,
-2004-0156,2004,Fase única,,,2004-08-11,,Moyo Town Council,Mityana UTODA,2,0,,,awd,,,,RSSSF,rsssf:oeg04:358,,decidido fora de campo; annulled; was awarded 2-0 as Mityana dns
+2004-0156,2004,Fase única,,,2004-08-11,,Moyo Town Council,Mityana UTODA,,,,,n/p,,,,RSSSF,rsssf:oeg04:358,,decidido fora de campo; jogo anulado; annulled; was awarded 2-0 as Mityana dns
 2004-0157,2004,Fase única,,,2004-08-12,,Express FC,Kinyara Sugar Works,2,0,,,,,,,RSSSF,rsssf:oeg04:360,,
 2004-0158,2004,Fase única,,,2004-08-12,,Uganda Police FC,SC Villa,1,2,,,,,,,RSSSF,rsssf:oeg04:362,,
 2004-0159,2004,Fase única,,,2004-08-12,,TOP TV,KCCA FC,1,2,,,,,,,RSSSF,rsssf:oeg04:364,,
@@ -1358,7 +1358,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0206,2006,Fase única,,,2006-08-07,,Uganda Police FC,Simba FC,0,2,,,awd,,,,RSSSF,rsssf:oeg06:354,,"decidido fora de campo; awarded 0-2, Police forfeit due to Tusker Cup"
 2006-0207,2006,Fase única,,,2006-08-08,,KCCA FC,Victors FC,0,1,,,,,,,RSSSF,rsssf:oeg06:356,,
 2006-0208,2006,Fase única,,,2006-08-11,,SC Villa,Victors FC,1,1,,,,,,,RSSSF,rsssf:oeg06:358,,
-2006-0209,2006,Fase única,,,2006-08-12,,Uganda Police FC,KCCA FC,0,2,,,awd,,,,RSSSF,rsssf:oeg06:360,,"decidido fora de campo; awarded 0-2, Police forfeit due to"
+2006-0209,2006,Fase única,,,2006-08-12,,Uganda Police FC,KCCA FC,0,2,,,awd,,,,RSSSF,rsssf:oeg06:360,,"decidido fora de campo; awarded 0-2, Police forfeit due to Tusker Cup"
+2006-0210,2006,Fase única,,,2006-08-12,,Express FC,URA FC,0,1,,,,,,,RSSSF,rsssf:oeg06:361,,
+2006-0211,2006,Fase única,,,2006-08-13,,Victors FC,KB Lions,2,0,,,awd,,,,RSSSF,rsssf:oeg06:363,,"decidido fora de campo; awarded 2-0, KB Lions dns"
+2006-0212,2006,Fase única,,,,,KB Lions,Kinyara Sugar Works,0,2,,,awd,,,,RSSSF,rsssf:oeg06:365,,decidido fora de campo; awarded 0-2
 2006-07-0001,2006/07,Fase única,,,2006-11-25,,KCCA FC,SC Villa,2,3,,,,,,,RSSSF,rsssf:oeg07:40,,
 2006-07-0002,2006/07,Fase única,,,2006-11-26,,City Lads,Express FC,2,1,,,,,,,RSSSF,rsssf:oeg07:42,,
 2006-07-0003,2006/07,Fase única,,,2006-11-26,,Kinyara Sugar Works,Victors FC,4,0,,,,,,,RSSSF,rsssf:oeg07:43,,also reported 3-0
@@ -1628,7 +1631,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0267,2006/07,Fase única,,,2007-07-07,,Kinyara Sugar Works,Simba FC,1,0,,,,,,,RSSSF,rsssf:oeg07:468,,
 2006-07-0268,2006/07,Fase única,,,2007-07-11,,Express FC,URA FC,0,0,,,,,,,RSSSF,rsssf:oeg07:470,,
 2006-07-0269,2006/07,Fase única,,,2007-07-11,,KCCA FC,Uganda Police FC,2,5,,,,,,,RSSSF,rsssf:oeg07:471,,
-2006-07-0270,2006/07,Fase única,,,2007-07-12,,Mbale Heroes,Kanoni Mukono United,0,2,,,n/p,,,,RSSSF,rsssf:oeg07:473,,"decidido fora de campo; awarded 0-2, Heroes obtained a court order blocking the stadium"
+2006-07-0270,2006/07,Fase única,,,2007-07-12,,Mbale Heroes,Kanoni Mukono United,0,2,,,awd,,,,RSSSF,rsssf:oeg07:473,,"decidido fora de campo; awarded 0-2, Heroes obtained a court order blocking the stadium"
 2006-07-0271,2006/07,Fase única,,,2007-07-12,,City Lads,Boroboro Tigers,0,3,,,,,,,RSSSF,rsssf:oeg07:474,,
 2006-07-0272,2006/07,Fase única,,,2007-07-18,,Iganga Town Council,Uganda Police FC,0,1,,,,,,,RSSSF,rsssf:oeg07:476,,
 2006-07-0273,2006/07,Fase única,,,2007-07-18,,Express FC,Masaka Local Council,1,0,,,,,,,RSSSF,rsssf:oeg07:477,,
@@ -2430,7 +2433,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0182,2009/10,Fase única,,21,2010-02-24,,Maji FC,Uganda Police FC,1,1,,,,,,,RSSSF,rsssf:oeg2010:433,,
 2009-10-0183,2009/10,Fase única,,21,2010-02-25,,Vipers SC,Masaka Local Council,1,1,,,,,,,RSSSF,rsssf:oeg2010:436,,
 2009-10-0184,2009/10,Fase única,,21,2010-02-26,,Express FC,Proline FC,0,0,,,,,,,RSSSF,rsssf:oeg2010:439,,
-2009-10-0185,2009/10,Fase única,,21,2010-02-26,,Iganga Town Council,Victors FC,,,,,abd,,,,RSSSF,rsssf:oeg2010:440,,"decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0; abandoned at 1-0, Victors walked off"
+2009-10-0185,2009/10,Fase única,,21,2010-02-26,,Iganga Town Council,Victors FC,3,0,,,awd,,,,RSSSF,rsssf:oeg2010:440,,"decidido fora de campo; awarded 3-0; abandoned at 1-0, Victors walked off"
 2009-10-0186,2009/10,Fase única,,21,2010-02-26,,Simba FC,CRO FC,3,0,,,,,,,RSSSF,rsssf:oeg2010:441,,
 2009-10-0187,2009/10,Fase única,,21,2010-02-28,,SC Villa,Boroboro Tigers,5,1,,,,,,,RSSSF,rsssf:oeg2010:443,,
 2009-10-0188,2009/10,Fase única,,21,2010-03-02,,Kinyara Sugar Works,Fire Masters,1,0,,,,,,,RSSSF,rsssf:oeg2010:445,,

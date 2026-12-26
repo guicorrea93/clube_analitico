@@ -1,5 +1,6 @@
 """Lê os jogos de cada edição do campeonato de Essuatíni: trechos das páginas da RSSSF (data/coleta/swz-1/rsssf/) com o
-leitor comum (rsssf_africa) e a tabela de confrontos de 1997 (matriz_1997).
+leitor comum (rsssf_africa), a tabela de confrontos de 1997 (matriz_1997) e os jogos da 2011/12 do Soccerway
+(soccerway.py: a página da RSSSF só traz a tabela final).
 
 Uso como biblioteca: ler(edicao) -> (jogos, tabelas); parcial(edicao) -> classificação incompleta; campeoes() ->
 {temporada: (campeão, vice) como na página}.
@@ -177,6 +178,17 @@ def ler(e: Edicao) -> tuple[list[rsssf_africa.Jogo], list[rsssf_africa.Tabela]]:
         jogos += matriz_1997(e.matriz)
     # ano das datas pela janela da temporada, com a edição inteira
     _acerta_anos(jogos, e)
+    # 2011/12: os jogos vêm do Soccerway (a página da RSSSF só traz a tabela final), com data (o ano escrito; sem rodada: o
+    # feed não a dá); a
+    # grafia do Soccerway vai no jogo (o nomes_fonte "soccerway:") e o Edicao.nomes a leva ao nome do pacote
+    if e.soccerway:
+        import soccerway
+        sw = sorted((g for g in soccerway.jogos(e.temporada) if g["fase"] == "" and g["gm"] is not None),
+                    key=lambda g: (g["data"] or "", g["id"]))
+        for k, g in enumerate(sw):
+            jogos.append(rsssf_africa.Jogo(linha=10 ** 5 + k, mandante=g["m_fonte"], visitante=g["v_fonte"], gm=g["gm"],
+                                           gv=g["gv"], rodada=g["rodada"], data=g["data"], ano_fixo=True,
+                                           texto=f"soccerway:{g['id']}"))
     return jogos, tabelas
 
 

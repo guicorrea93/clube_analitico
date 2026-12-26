@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 6611 (6595 com placar); **gols:** 14560; **gols com autor:** 2890 (20%); **cartões:** 0.
 - **Clubes:** 114; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 574 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e7c6e0946.
+- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional do Zimbábue (Premier Soccer League) e, antes da independência, da Rodésia (Rhodesia National Football League), de 1962 a 2026, como a lista de campeões da RSSSF: 62 campeões, 18 da era da Rodésia (1962 a 1979). 2020 (não disputado, pela Covid-19) fica de fora. Em 1962, 1966, 1973 e 1979, a final entre os campeões das zonas ou das ligas.
 
 ## 2. Edições, fontes e regras

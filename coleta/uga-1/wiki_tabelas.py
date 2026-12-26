@@ -136,10 +136,10 @@ def campeoes() -> dict[str, tuple[str, str]]:
 
 
 # artilheiros com duas fontes (COD1-009: só os de duas fontes): a lista "Top scorers" do artigo da liga na Wikipédia en
-# e o "Topscorer(s)" / "Leading scorer" da página da RSSSF da temporada, com os mesmos gols. Ficam de fora 2001 (RSSSF:
-# Hassan Mubiru 27; a Wikipédia: 24), 2004 (RSSSF, de 11 de outubro: David Kiwanuka e Robert Ssentongo, 10; a Wikipédia:
-# Osborn Mundia, 13) e 2007/08 (os mesmos 15 gols, mas o Bruno Olobo no Simba pela RSSSF e no Police pela Wikipédia); os
-# outros anos da Wikipédia não têm artilheiro na página da RSSSF (e os de 1968/69 a 1997 não têm página de temporada)
+# e o "Topscorer(s)" / "Leading scorer" da página da RSSSF da temporada, com os mesmos gols. A Wikipédia não confirma
+# 2001 (RSSSF: Hassan Mubiru 27; a Wikipédia: 24), 2004 (RSSSF, de 11 de outubro: David Kiwanuka e Robert Ssentongo, 10;
+# a Wikipédia: Osborn Mundia, 13) e 2007/08 (os mesmos 15 gols, mas o Bruno Olobo no Simba pela RSSSF e no Police pela
+# Wikipédia): esses três entram com a 2ª fonte do Kawowo (ARTILHEIROS_KAWOWO, abaixo); os outros anos da Wikipédia não têm artilheiro na página da RSSSF (e os de 1968/69 a 1997 não têm página de temporada)
 ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     # rótulo da Wikipédia: (temporada, [(jogador, clube)], gols, página da RSSSF)
     "1998": ("1998", [("Charles Kayemba", "SC Villa")], 18, "oeg98"),
@@ -149,11 +149,23 @@ ARTILHEIROS_2: dict[str, tuple[str, list[tuple[str, str]], int, str]] = {
     "2005": ("2005", [("Martin Muwanga", "Police"), ("Geoffrey Sserunkuma", "KCC")], 8, "oeg05"),
     "2006": ("2006", [("Dan Walusimbi", "Police")], 15, "oeg06"),
 }
+# os três anos que a Wikipédia não confirma (acima), com a 2ª fonte na lista de artilheiros da liga do Kawowo ("The legends:
+# Uganda Super League top scorers since league inception", 16/04/2012; cópia do Internet Archive:
+# https://web.archive.org/web/20131202235558/http://www.kawowo.com/index.php/football/item/13388-the-legends-uganda-super-
+# league-top-scorers-since-league-inception.html), com os mesmos jogadores, clubes e gols da página da RSSSF
+ARTILHEIROS_KAWOWO: dict[str, tuple[list[tuple[str, str]], int, str]] = {
+    # temporada: ([(jogador, clube)], gols, página da RSSSF)
+    "2001": ([("Hassan Mubiru", "Express")], 27, "oeg01"),
+    "2004": ([("David Kiwanuka", "URA"), ("Robert Ssentongo", "Simba")], 10, "oeg04"),
+    "2007/08": ([("Bruno Olobo", "Simba"), ("Brian Omwony", "KCC")], 15, "oeg08"),
+}
+FONTE_KAWOWO = "Kawowo, 16/04/2012, cópia do Internet Archive"
 
 
 def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
-    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo rótulo e mesmos gols):
-    temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, o artilheiro sai da contagem dos gols com autor."""
+    """Artilheiros de ARTILHEIROS_2 (duas fontes), conferidos com a lista da Wikipédia en (mesmo rótulo e mesmos gols), e
+    os de ARTILHEIROS_KAWOWO (RSSSF e Kawowo): temporada -> [(jogador, clube, gols, fonte)]. Nos outros anos, o
+    artilheiro sai da contagem dos gols com autor."""
     arq = arquivo("liga")
     if not arq.exists() or not ARTILHEIROS_2:
         return {}
@@ -171,6 +183,8 @@ def artilheiros() -> dict[str, list[tuple[str, str, int, str]]]:
     for rot, (temp, jogs, gols, pag) in ARTILHEIROS_2.items():
         assert wiki.get(rot) == gols, (rot, wiki.get(rot), gols)
         saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e Wikipédia (en)") for jog, clu in jogs]
+    for temp, (jogs, gols, pag) in ARTILHEIROS_KAWOWO.items():
+        saida[temp] = [(jog, clu, gols, f"RSSSF ({pag}) e {FONTE_KAWOWO}") for jog, clu in jogs]
     return saida
 
 

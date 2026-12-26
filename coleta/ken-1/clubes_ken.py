@@ -21,7 +21,13 @@
 - ficaram separados (sem fonte que os junte): Luo Union (que "merged into current club Re-Union": fusão = clube novo) e
   Re-Union; Gor Mahia e Luo Sports Club / Luo United de 1967 (fusão); Kahawa Cannons e Kahawa United (os dois em 1984);
   Nakuru All Stars (anos 1960) e Top Fry AllStars (2014, renomeado Nakuru AllStars); Mathare United e Mathare Youth;
-  Kenya Police e Nakuru Police; Eldoret KCC e Eldoret FC; Muhoroni Youth e Wazito FC; Mafuko Bombers e Meru Bombers;
+  Kenya Police e Nakuru Police; Eldoret KCC e Eldoret FC (em 1999 e 2000 o "Eldoret FC" com o "FC" é o Rivatex: COM_FC);
+  Muhoroni Youth e Wazito FC; Mafuko Bombers e Meru Bombers;
+- confirmados pela Wikipédia en (pesquisa de 25/12/2026): Tusker FC = Kenya Breweries; AFC Leopards = Abaluhya; Ushuru
+  = KRA; Karuturi Sports = Sher Agencies = Vegpro; Wazito FC = Muhoroni Youth de 2023/24; Mount Kenya United =
+  Nakumatt; Nairobi City Stars = World Hope = Kawangware; Re-Union = Luo United (a Wikipédia junta também o Luo Union;
+  decisão do Guilherme, 26/12: o Re-Union é só o Luo United, e o Luo Union fica separado, com os títulos de 1964 e
+  1975). Kisumu Telkom = Kisumu Posta segue sem confirmação (a pesquisa achou pouco);
 - nomes que já existiam no banco levam a cidade, ou o ano sem a cidade: "Bandari de Mombasa" (o da Tanzânia está na
   tan-1), "Caledonians de Nairobi" (arg-1), "Black Stars (1964)" e "Brazil (1965)" (jam-1).
 
@@ -71,7 +77,8 @@ PAIS: dict[str, str] = {}
 _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Gor Mahia", r"gor(?: mahia)?" + _C + r"$", NBO, 1900, 2100),
     ("AFC Leopards", r"(?:afc |abaluhya )?leopards" + _C + r"$|abaluhya(?: fc| united)?" + _C + r"$", NBO, 1900, 2100),
-    ("Tusker FC", r"tusker(?: fc)?" + _C + r"$|(?:kenya )?br(?:ewer(?:y|ies))?(?: hv)?" + _C + r"$|kenya brew$", NBO, 1900, 2100),
+    ("Tusker FC", r"tusker(?: fc)?" + _C + r"$|(?:kenya )?br(?:ewer(?:y|ies))?(?: hv)?" + _C + r"$|kenya brew$|"
+                  r"tusker kenya breweries$", NBO, 1900, 2100),
     ("Luo Union", r"luo union" + _C + r"$", NBO, 1900, 2100),
     ("Re-Union", r"re ?union" + _C + r"$|luo united$", NBO, 1900, 2100),
     ("Luo Sports Club", r"luo sports club$", NBO, 1900, 2100),
@@ -89,17 +96,18 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Mumias Sugar", r"mumias(?: sugar| s)?" + _C + r"$", MUM, 1900, 2100),
     ("Chemelil Sugar", r"chemelil(?: sugar)?" + _C + r"$", NYA, 1900, 2100),
     ("Shabana", r"shabana(?: fc| kisii)?" + _C + r"$", KIS, 1900, 2100),
-    ("Oserian", r"oserian(?: fastac| fc)?" + _C + r"$", NAI, 1900, 2100),
+    ("Oserian", r"oserian(?: fast[ae]c| fc)?" + _C + r"$", NAI, 1900, 2100),
     ("Oserian", r"(?:ac )?nakuru(?: ac)?$", NAI, 1900, 2007),
     ("Mathare Youth", r"mathare youth" + _C + r"$|mysa youth$", NBO, 1900, 2100),
     ("Mathare United", r"mathare(?: u(?:nited|td)?)?" + _C + r"$", NBO, 1900, 2100),
-    ("Kisumu Telkom", r"kisumu (?:posta|telkom|telecoms?|telekomms?)" + _C + r"$|telkom" + _C + r"$|telecoms?$|"
+    ("Kisumu Telkom", r"kisumu (?:posta|telkom|telcom|telecoms?|telekomms?)" + _C + r"$|telkom" + _C + r"$|telecoms?$|"
                       r"telekoms?$|post office(?: kisumu)?$", KSM, 1900, 2100),
     ("Kisumu Telkom", r"kisumu$", KSM, 1990, 2100),
     ("Kisumu (1964)", r"kisumu$", KSM, 1900, 1989),
     ("Kisumu All Stars", r"kisumu (?:all ?st(?:ars)?|as|hot ?stars)" + _C + r"(?: fc)?$|all stars$", KSM, 1900, 2100),
     ("Kisumu Black Mamba", r"kisumu black mamba$", KSM, 1900, 2100),
-    ("Eldoret FC", r"eldoret fc$|rivatex" + _C + r"$", ELD, 1900, 2100),
+    # ("Eldoret FC" sozinho vai pelo COM_FC: sem o "FC" é o Eldoret KCC; "Eldoret/Rivatex": a tabela reportada de 1999)
+    ("Eldoret FC", r"eldoret fc$|(?:eldoret )?rivatex" + _C + r"$", ELD, 1900, 2100),
     ("Eldoret KCC", r"(?:eldoret |eldorect )?kcc(?: eldoret)?$", ELD, 1900, 2100),
     # 1987: a tabela de agosto tem o "Eldorado" no lugar do KCC Eldoret da tabela final (os outros 18 são os mesmos)
     ("Eldoret KCC", r"eldorado$", ELD, 1987, 1987),
@@ -130,7 +138,7 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
     ("Mafuko Bombers", r"mafuko(?: b(?:ombers)?)?" + _C + r"$", MER, 1900, 2100),
     ("Meru 4 Stars", r"meru 4 stars$", MER, 1900, 2100),
     ("Pan Paper", r"pan ?paper(?: webuye)?" + _C + r"$", WEB, 1900, 2100),
-    ("Brooke Bond", r"brooke b(?:ond)?(?: fc)?(?: kericho)?" + _C + r"$", KER, 1900, 2100),
+    ("Brooke Bond", r"(?:kericho )?brooke b(?:ond)?(?: fc)?(?: kericho)?" + _C + r"$", KER, 1900, 2100),
     ("Kimbo FC", r"kimbo(?: fc)?" + _C + r"$", NBO, 1900, 2100),
     ("Reli FC", r"reli(?: fc)?" + _C + r"$", NBO, 1900, 2100),
     ("Sofapaka", r"sofapaka" + _C + r"$", NBO, 1900, 2100),
@@ -218,6 +226,13 @@ _DADOS: list[tuple[str, str, tuple[str, str], int, int]] = [
 
 CLUBES: dict[str, tuple[str, str]] = {nome: lugar for nome, _, lugar, _, _ in _DADOS}
 REGRAS: list[tuple[str, str, int, int]] = [(rx, nome, a0, a1) for nome, rx, _, a0, a1 in _DADOS]
+# nomes em que o "FC" separa um clube de outro (sem o "FC" a grafia é a de outro clube): a regra vale sobre a chave com o
+# "FC", antes de ele sair. (regex, nome de exibição, primeiro ano, último ano)
+COM_FC: list[tuple[str, str, int, int]] = [
+    # 1999 e 2000: "Eldoret FC" é o Rivatex renomeado ("Rivatex changed name to Eldoret FC during the season", kenya99;
+    # Daily Nation de 17/05 e 19/07/1999); "Eldoret" sozinho é o Eldoret KCC (pesquisa de 25/12, B1)
+    (r"eldoret fc$", "Eldoret FC", 1999, 2000),
+]
 
 
 def _regra(k: str, ano: int) -> str | None:
@@ -244,5 +259,8 @@ def clube(nome: str, ano: int, cidade: str | None = None) -> str | None:
         return r
     nome = re.sub(r"\s*\([^)]*\)\s*$", "", nome)
     nome = re.sub(r"\s*\([^)]*\)\s*$", "", nome)
+    for rx, nome_fc, a0, a1 in COM_FC:   # ("Eldoret FC" de 1999 e 2000: o "FC" faz parte do nome)
+        if a0 <= ano <= a1 and re.match(rf"^(?:{rx})", chave(nome)):
+            return nome_fc
     nome = re.sub(r"\s+(FC|SC|C)$", "", nome)
     return _regra(chave(nome), ano)

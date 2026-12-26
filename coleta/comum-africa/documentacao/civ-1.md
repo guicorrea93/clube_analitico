@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5218 (5116 com placar); **gols:** 10809; **gols com autor:** 235 (2%); **cartões:** 0.
 - **Clubes:** 59; **artilheiros:** 21 edições com artilheiro (21 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 504 linhas.
-- **No banco:** sim; **último commit do pacote:** 0f66d140b.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional da Costa do Marfim de 1960 a 2025/26, como a lista de campeões da RSSSF (Championnat National; Ligue 1 desde 2008): ano civil até 2012, duas metades de 2012/13 em diante. Sem a era colonial (1956 e 1958).
 
 ## 2. Edições, fontes e regras
@@ -423,29 +423,8 @@ ano_inicio da temporada.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/civ-1.md`):
 
-- CIV1-001 (alta) B pódio (vice) — 2000: RSSSF ivo00 linhas 329-332: "NB: Sabé and Africa are to play off for second place (and CAF Cup qualification)" / "Second Place Playoff [Nov 28] Africa Sport 2-2 Sabé [3-0 on pen]"; Wikipédia fr 2000, "Qualifications cont
-- CIV1-002 (alta) B rebaixados — 2001: RSSSF ivo01 marca "Relegated", mas a liga passou de 12 para 16 clubes: Wikipédia fr 2001, "Promotions et relégations": "Relégués en 2e division: Aucun (passage de 12 à 16 clubs)"; os dois estão na tabela da RSSSF ivo02 |
-- CIV1-003 (media) E clube (identidade) / B rebaixado — 1997: Wikipédia fr 1997: o rebaixado é o "JS Bassam" ("Relégués: Réveil Club de Daloa, Lazer, JS Bassam, AS Oumé"; "Promus: USC Bassam, Alliance Bouaké, CO Korhogo, RFC Daoukro"); Wikipédia fr do USC Bassam: "retrouve la premi
-- CIV1-004 (media) B classificação (1ª fase) — 1999; 1997: RSSSF ivo99 linhas 14-45 (ordem oficial dos grupos, com pontos no grupo A): A 4 Séwé 27, 5 Daoukro 26, 6 Alliance 20, 7 Man 16, 8 ASI 16, 9 Gagnoa 15, 10 Daloa 13; B 4 SOA, 5 Stella, 6 Satellite, 7 ASC Bouaké, 8 Issia, 9
-- CIV1-005 (baixa) C jogos (cobertura) / A formato — 1999: a 1ª fase tem 2 grupos de 10 (ida e volta = 180 jogos) e o pacote tem 171: faltam 9 (Gagnoa, Man, Stella e Sabé com 16 jogos; a RSSSF marca as rodadas sem resultado: "[*15,18]"...) | SUGESTÃO: esperados 210 e formato "jo
-- CIV1-006 (media) C jogos (mando) — 1998; 1999; 2000; 2001: matrizes de resultados da Wikipédia fr 1998, 1999, 2000 e 2001 dão o jogo com o mando invertido (ex.: 2000 "Africa Sports x Man 3-0", "Stella x SOA 3-2"; 2001 "ASEC x Stade 3-1", "Stade x Africa 1-3"; 1999 "Bassam x ASEC
-- CIV1-007 (media) C placar — 1999: matriz da Wikipédia fr 1999 (Poule nationale): "CO Korhogo x USC Bassam 1-4"; a tabela da RSSSF (Bassam 8-21, Korhogo 8-26) só fecha com 1-4 | SUGESTÃO: CO Korhogo 1-4 USC Bassam, com a observação "RSSSF 4-1; tabela e Wi
-- CIV1-008 (media) C placar / B classificação — 2023/24: Soccerway (resultados 2023-2024): "SOL 3-0 ASI d'Abengourou" em 01/06/2024; tabela da Wikipédia fr 2023-2024: SOL 9º 40 pts 32-31, Korhogo 10º 31-31, ASI 27-47 (fecha com 3-0) | SUGESTÃO: SOL FC 3-0 AS Indenié e SOL 9º, 
-- CIV1-009 (media) C jogo abandonado — 1999: RSSSF ivo99 linha 194: "Korhogo 1-0 Stella [abandoned]" (sem "result stood" nem placar dado) | SUGESTÃO: resultado_especial "abd" (não vale), como os outros abandonados; ou manter com a nota "abandonado; resultado mantid
-- CIV1-010 (media) C grupos / A formato — 2020/21: RSSSF ivo2021 linhas 22-45: "decided to play in a group format" (Group A e Group B, 7 clubes cada; a coleta guardou as duas tabelas com grupo A e B) | SUGESTÃO: grupo A nos 42 jogos do grupo A; fase "Primeira fase" tipo 
-- CIV1-011 (baixa) C grupos — 2003; 2002: RSSSF ivo03 linhas 180-187: "Poule B" vem na mesma linha da continuação da nota ("Poule B for Stade stood]") e não troca o grupo | SUGESTÃO: grupo B nesses 4 jogos; 2002 com o mesmo rótulo nos jogos e nas tabelas (A/B); 
-- CIV1-012 (media) C datas (data na nota) — 1997; 1999; 2000; 2001: RSSSF ivo97 linhas 84, 90, 101, 102, 126, 172, 191; ivo99 154, 164-167, 196, 245; ivo00 145; ivo01 64-84 ("Round 6 [Mar 7-9]", erro de digitação provável de Apr 7-9) | SUGESTÃO: a data da nota (18/03, 10/04, 21/05, 04/06
 - CIV1-013 (baixa) C datas (2ª fonte) — 2007 a 2024/25: Soccerway (feed da página de resultados, 2º turno de 2007 a 2025/26): 11/03, 12/03, 12/04, 17/01/2018; 07/02/2020; 16/02/2025 (0-0); 2008: Stella 1-2 Issia em 14/06 e Issia 1-1 Stella em 23/11; lista em revisao/CIV1/sw_x
-- CIV1-014 (baixa) C W.O. (texto) — 1997; 2001; 2002: RSSSF ivo97 linha 52 "Stade w-l Abengourou [+3 GD]": jogo disputado, a tabela da RSSSF conta o saldo (+3); ivo02 linha 133 "Rio w-l Daoukro [bt; by 2 goals]" | SUGESTÃO: o mesmo texto dos de 1999 ("vitória do X sem placa
-- CIV1-015 (baixa) D autores — 1999; 2008: RSSSF ivo99 linhas 381, 421, 428, 439 e 281-285; ivo08 linha 357 | SUGESTÃO: ler "(2/1 pen.)" (2 gols, 1 de pênalti) e cortar "att: ..." (público); a nota do asterisco no Gagnoa x Séwé (decidido fora: 0-0 em campo, derro
-- CIV1-016 (baixa) D artilheiros — 2001; 2016/17; 2017/18; 2018/19; 2022/23: a Wikipédia fr (infobox "meilleur buteur" da temporada) dá o mesmo que a en: 2001 Jean-Marc Bénie (Stella) 20; 2016/17 Aristide Bancé (ASEC); 2017/18 William Togui (SC Gagnoa) 23; 2018/19 Mohamed Sylla (SC Gagnoa) 13; 20
-- CIV1-017 (baixa) B punição (motivo) — 2004: RSSSF ivo04 linha 33: "NB: Africa Sports deducted 6 points by demand of FIFA for non-payment"; Wikipédia fr 2004: "pénalité de 6 points à la demande de la FIFA pour ne pas avoir réglé le salaire de leur entraîneur suisse
-- CIV1-018 (baixa) A edição (nota) — 2019/20: Wikipédia fr (palmarès, nota de 2020): "Coronavirus : Le Racing Club Abidjan sacré champion" (L'Équipe, 26/06/2020); RSSSF ivo2020 (tabela com 20 jogos) | SUGESTÃO: observação "interrompido em março de 2020 (Covid-19) de
-- CIV1-019 (baixa) B ordem dos eliminados (D-02) — 1998; 2002; 2003; 2020/21: D-02 A: "depois os eliminados por fase alcançada e, dentro da mesma fase, pelos pontos da campanha toda" (a D-74 só troca os números: tabela da última fase) | SUGESTÃO: dentro da mesma fase, pontos, saldo e gols pró; fon
-- CIV1-020 (baixa) A edição (participantes) — 1993; 1987/88: RSSSF ivo93 linhas 12-50: os 16 participantes (grupos A e B) e os 8 da fase final ("Championship Playoff: 1. ASEC; Other participants: Africa, AS Bouaké, Sabé, Sacraboutou, SC Gagnoa, SOA, Stella"); ivo88: os 16 clubes d
-- CIV1-021 (baixa) E clube (identidade) — 1976; 1981: RSSSF ivochamp: "1976 SC Gagnoa [runners-up: Gonfreville Alliance de Bouaké]"; Wikipédia fr do Alliance Bouaké: finalista da Copa de 1977 (o clube já existia com esse nome); Wikipédia fr 1981 dá "Alliance Bouaké" na tabe
-- CIV1-022 (baixa) C observação (local) — 1998: RSSSF ivo98 (Super Division em campo neutro: "played in San Pedro", "played at Stade Champroux, Abidjan") | SUGESTÃO: o local na coluna cidade/estadio (San-Pédro, Bouaké, Daloa; Abidjan, Stade Champroux / Félix Houphouët
-- CIV1-023 (baixa) C jogos (cobertura: fonte nova) — 2011; 2012: Soccerway tem 105 jogos de 2011 (05/06 a 23/11, rodadas 1-14: quase toda a 1ª fase e o grupo do título) e 106 de 2012 (18/03 a 01/09), com data e rodada; nos outros anos o mesmo feed bateu 1.872 de 1.883 placares com o p
+- RC5-229 (baixa) C observação (D-228) — 1998: a nota de local vazia (CIV1-022) + o "data entre" da D-228 deixam "; " no começo ou "; ;" no meio (só na civ-1 1998; a lby-1 tem 0) | SUGESTÃO: juntar as partes sem a vazia ("data entre ..."; "campo neutro; data entre ..
 
 ## 10. Arquivos e comandos
 

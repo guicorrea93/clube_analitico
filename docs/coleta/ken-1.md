@@ -55,22 +55,22 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 | 1996 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Tusker FC | sem jogos (só a tabela final) |
 | 1997 | 17 | 20 (20) | 47 | 0 | 0 / 0 | Utalii FC | jogos incompletos (só os resultados que a página traz) |
 | 1998 | 19 | 268 (268) | 510 | 0 | 0 / 0 | AFC Leopards | jogos incompletos (só os resultados que a página traz) |
-| 1999 | 21 | 299 (299) | 595 | 0 | 0 / 0 | Tusker FC | jogos incompletos (só os resultados que a página traz) |
-| 2000 | 23 | 167 (167) | 345 | 0 | 0 / 0 | Tusker FC | jogos incompletos (só os resultados que a página traz) |
+| 1999 | 21 | 301 (301) | 598 | 0 | 0 / 0 | Tusker FC | jogos incompletos (só os resultados que a página traz) |
+| 2000 | 24 | 167 (167) | 345 | 0 | 0 / 0 | Tusker FC | jogos incompletos (só os resultados que a página traz) |
 | 2001 | 20 | 356 (356) | 734 | 0 | 0 / 1 | Oserian | pontos corridos |
 | 2002 | 22 | 213 (213) | 453 | 4 | 0 / 0 | Oserian | jogos incompletos (só os resultados que a página traz) |
 | 2002/03 | 24 | 254 (254) | 487 | 23 | 2 / 0 | Ulinzi Stars | 2 grupos + jogos de classificação + mata-mata |
 | 2003/04 | 17 | 141 (141) | 230 | 127 | 0 / 0 | Ulinzi Stars | jogos incompletos (só os resultados que a página traz) |
 | 2004/05 | 24 | 264 (264) | 483 | 138 | 0 / 0 | Ulinzi Stars | jogos incompletos (só os resultados que a página traz) |
 | 2005/06 | 20 | 359 (359) | 707 | 105 | 0 / 0 | Sony Sugar | jogos incompletos (só os resultados que a página traz) |
-| 2006/07 | 20 | 294 (294) | 490 | 4 | 0 / 1 | Tusker FC | pontos corridos |
+| 2006/07 | 20 | 293 (293) | 485 | 4 | 1 / 0 | Tusker FC | pontos corridos |
 | 2008 | 16 | 242 (242) | 451 | 0 | 1 / 0 | Mathare United | pontos corridos |
 | 2009 | 16 | 241 (241) | 487 | 10 | 1 / 0 | Sofapaka | pontos corridos |
 | 2010 | 16 | 242 (242) | 455 | 77 | 1 / 0 | Ulinzi Stars | pontos corridos |
 | 2011 | 16 | 241 (241) | 488 | 217 | 1 / 0 | Tusker FC | pontos corridos |
 | 2012 | 16 | 240 (240) | 458 | 0 | 1 / 0 | Tusker FC | pontos corridos |
 | 2013 | 16 | 240 (240) | 432 | 0 | 1 / 0 | Gor Mahia | pontos corridos |
-| 2014 | 16 | 241 (241) | 453 | 0 | 0 / 1 | Gor Mahia | pontos corridos |
+| 2014 | 16 | 241 (241) | 453 | 0 | 1 / 0 | Gor Mahia | pontos corridos |
 | 2015 | 16 | 240 (240) | 534 | 0 | 1 / 0 | Gor Mahia | pontos corridos |
 | 2016 | 16 | 240 (240) | 456 | 0 | 1 / 0 | Tusker FC | pontos corridos |
 | 2017 | 18 | 306 (306) | 620 | 0 | 1 / 0 | Gor Mahia | pontos corridos |
@@ -270,7 +270,13 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 1999
 
+- a tabela final "reportada" (os 21 clubes com 40 jogos) entra no lugar da tabela do African Soccer do meio da temporada, que vinha partida em duas, sem o KCB e o Kisumu All Stars (pesquisa de 25/12, D1); o título é do Tusker FC, como na lista da RSSSF (o Mumias, com os mesmos 73 pontos e na frente pelo saldo, foi punido pelo 10-0 armado contra o Kisumu All Stars: "the title is awarded to Tusker"), e o Mumias segue em 2º
+- "Eldoret FC" é o Rivatex renomeado ("Rivatex changed name to Eldoret FC during the season"; Daily Nation de 17/05 e 19/07/1999), não o Eldoret KCC: o Eldoret KCC 1-2 Eldoret FC de 30/10 era lido como KCC x KCC (pesquisa de 25/12, B1)
+- dois jogos da rodada 34 que a página traz sem placar entram com o resultado do Daily Nation de 18/10/1999 (pesquisa de 25/12, B2)
 - jogos incompletos (só os resultados que a página traz)
+- a classificação é a tabela final "reportada" ("Reported Standings"), só com os jogos e os pontos
+- jogo acrescentado à mão — Gor Mahia 1-0 Brooke Bond: resultado do Daily Nation de 18/10/1999 (nationaudio.com, 181099/Sports/Sports10.html): City Stadium, Nairóbi, gol de Odidi (12'); a página da RSSSF traz o jogo sem placar
+- jogo acrescentado à mão — Eldoret KCC 1-1 Ulinzi Stars: resultado do Daily Nation de 18/10/1999 (nationaudio.com, 181099/Sports/Sports10.html): estádio Kipchoge Keino, Eldoret, gols de Nyangweso (46') e Kilibwa (68'); rodada de 16 a 18/10/1999; a página da RSSSF traz o jogo sem placar
 - anulado — Shabana 0-1 Red Berets (1999-02-06): temporarily annulled
 - anulado — Red Berets 1-2 Sony Sugar (1999-02-14): temporarily annulled
 - anulado — Red Berets 0-2 Re-Union (1999-02-15): temporarily annulled
@@ -287,19 +293,21 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - decidido fora de campo — Red Berets Mumias Sugar (s/d): Red Berets didn t show; awd 0-2
 - decidido fora de campo — Mumias Sugar Kisumu All Stars (1999-10-16): Kisumu dns; data entre 16/10/1999 e 18/10/1999 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Coast Stars Sony Sugar (1999-10-23): abd at 3-0 in 86'; data entre 23/10/1999 e 24/10/1999 (a página dá só o intervalo)
-- decidido fora de campo — Re-Union Eldoret KCC (1999-11-13): awd 2-0; data entre 13/11/1999 e 14/11/1999 (a página dá só o intervalo)
+- decidido fora de campo — Re-Union Eldoret FC (1999-11-13): awd 2-0; data entre 13/11/1999 e 14/11/1999 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — Gor Mahia Chemelil Sugar (1999-11-13): abd at 1-2 in 80', awd 0-2; data entre 13/11/1999 e 14/11/1999 (a página dá só o intervalo)
 - W.O./pontos para o visitante — Oserian Tusker FC (1999-11-27): lt; data entre 27/11/1999 e 28/11/1999 (a página dá só o intervalo)
 
 ### 2000
 
+- "Eldoret FC" (o Rivatex renomeado em 1999) é um clube, e o Eldoret KCC é outro: os 9 jogos e a linha do grupo B do Eldoret FC iam para o Eldoret KCC (pesquisa de 25/12, B1)
+- grupo de cada jogo pelas tabelas dos dois grupos (as rodadas da página misturam os grupos sem dizer qual é qual; o título "Group B" da tabela do topo marcava todos os jogos como do grupo B; pesquisa de 25/12, B9)
 - jogos incompletos (só os resultados que a página traz)
 - abandonado/suspenso, sem valer — Chemelil Sugar Pan Paper (2000-03-11): awd 3-0 to Chemelil; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Oserian Brooke Bond (2000-03-11): bt; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
-- W.O./pontos para o visitante — Eldoret KCC Nzoia Sugar (2000-03-11): lt; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
+- W.O./pontos para o visitante — Eldoret FC Nzoia Sugar (2000-03-11): lt; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
 - decidido fora de campo — Nakuru Police Shabana (2000-03-11): awd 3-0, Shabana dns; data entre 11/03/2000 e 12/03/2000 (a página dá só o intervalo)
 - decidido fora de campo — AFC Leopards Nzoia Sugar (2000-04-15): awd 0-3
-- decidido fora de campo — KCB Eldoret KCC (2000-04-29): awd 3-0
+- decidido fora de campo — KCB Eldoret FC (2000-04-29): awd 3-0
 - abandonado/suspenso, sem valer — Mumias Sugar Utalii FC (2000-05-06): abd at 0-0 in 21' due to rain; data entre 06/05/2000 e 07/05/2000 (a página dá só o intervalo)
 - decidido fora de campo — KCB AFC Leopards (2000-07-08): abd at 1-0 in 78'; awarded 3-0 to KCB; data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
 - decidido fora de campo — Sony Sugar Pan Paper (2000-07-08): awarded 3-0 to Sony in Sep; data entre 08/07/2000 e 09/07/2000 (a página dá só o intervalo)
@@ -314,6 +322,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 2001
 
+- a tabela da página é a da RSSSF "based on known results" (os números entre colchetes são os da fonte da página, que não fecham): ela conta os dois jogos abandonados do Coast Stars (3-0 contra o Shabana, "result apparently stood"; 0-2 contra o Mathare United, "apparently awarded 0-2") e não conta o Coast Stars 3-2 Sony Sugar e o AFC Leopards 1-0 Ulinzi Stars de 13-14/10 (linhas 445 e 446); por isso o Coast Stars, o Shabana, o Mathare, o Sony, o AFC Leopards e o Ulinzi não fecham, e os gols somam 731 na tabela e 733 nos jogos. Os dois abandonados seguem sem valer (decisão do Guilherme, 26/12; pesquisa de 25/12, A4)
 - tabela publicada x jogos — kenya01:17: Oserian tabela [37, 28, 4, 5, 73, 19] jogos [37, 28, 4, 5, 74, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — kenya01:17: Mathare United tabela [37, 25, 6, 6, 55, 22] jogos [36, 24, 6, 6, 53, 22] — faltam 1 jogo(s) do clube na fonte dos jogos
 - tabela publicada x jogos — kenya01:17: AFC Leopards tabela [37, 17, 14, 6, 50, 25] jogos [38, 18, 14, 6, 51, 25] — sobram 1 jogo(s) do clube na fonte dos jogos
@@ -345,7 +354,10 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 2002
 
+- o Brooke Bond x Utalii (16/06) e o Shabana x Utalii (15/06), adiados na página ("ppd"), não foram jogados (Daily Nation de 17/06/2002): são dois dos jogos que faltam na tabela ("missing Brooke Bond vs Utalii, Shabana vs Utalii"; pesquisa de 25/12, B6)
+- grupo de cada jogo pelas tabelas dos dois grupos (as rodadas da página misturam os grupos: o título "Group B" da 1ª rodada marcava 201 jogos como do grupo B; pesquisa de 25/12, B9)
 - jogos incompletos (só os resultados que a página traz)
+- corrigido — Kisima Bombers x Nzoia Sugar (2002-06-22): mando invertido na página: o Kisima Bombers era o dono da casa, em Meru (Daily Nation de 24/06/2002, "defeat hosts Kisima Bombers 2-1 in Meru"; pesquisa de 25/12, B5)
 - decidido fora de campo — Shabana AFC Leopards (2002-02-09): Leopards dns (player strike); awarded 2-0; data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
 - decidido fora de campo — Brooke Bond AFC Leopards (2002-02-09): Leopards dns (player strike); awarded 2-0; data entre 09/02/2002 e 10/02/2002 (a página dá só o intervalo)
 - decidido fora de campo — AFC Leopards Kisima Bombers (2002-03-16): abd at 1-1 in 80', awarded 0-2; data entre 16/03/2002 e 17/03/2002 (a página dá só o intervalo)
@@ -407,8 +419,15 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 2003/04
 
+- o torneio de 8 clubes ("African Competitions Qualifying Playoff", setembro de 2004) é a fase final, com os dois grupos de 3, o 3º lugar e a final; os jogos dos grupos iam para a 1ª fase da liga oficial, com o ano de 2003, e davam grupo a jogos da liga (Sony x Chemelil, Coast Stars x Ulinzi; pesquisa de 25/12, B8)
 - jogos incompletos (só os resultados que a página traz)
 - duas ligas: a oficial (KFF/STC; "apparently won by Coast Stars", sem proclamação) e a dos clubes rebeldes (KNFL, ganha pelo Utalii, fora do pacote); o título foi para o Ulinzi Stars, vencedor do torneio de 8 clubes (4 de cada liga; final Ulinzi 2-2 Tusker, 4-3 nos pênaltis), que a RSSSF conta (decisão do Guilherme, 16/12/2026)
+- corrigido — Tusker FC x Sony Sugar (2004-09-11): o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- corrigido — Chemelil Sugar x Sony Sugar (2004-09-13): o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- corrigido — Chemelil Sugar x Tusker FC (2004-09-15): o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- corrigido — Kenya Pipeline x Ulinzi Stars (2004-09-12): o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- corrigido — Ulinzi Stars x Coast Stars (2004-09-14): o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- corrigido — Coast Stars x Kenya Pipeline (2004-09-16): o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
 - jogos do Nairobi City Stars anulados: Kawangware excluído em 11 de novembro, sem jogar ("Kawangware were excluded on Nov 11 after failing to play a match")
 - jogos do Mombasa Heroes anulados: Cook 'N Lite excluído em meados de janeiro por não ir aos jogos fora ("Cook 'N Lite were excluded mid-January"); a tabela da página não conta os jogos dele
 - linha lida como jogo e descartada (clube não reconhecido): kenya04:49 «Adm. Police x Kisumu Telkom or Re-Union»
@@ -450,6 +469,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 2004/05
 
+- o Mumias Sugar x Kangemi United aparece três vezes no grupo A (11/10/2004 3-1 para o Mumias fora, 16/01/2005 3-1 em casa, 05/03/2005 1-0 em casa); dois são iguais com o mando trocado, sem fonte para dizer qual sobra: ficam os três, com nota (pesquisa de 25/12, B7)
 - jogos incompletos (só os resultados que a página traz)
 - decidido fora de campo — Karuturi Sports 0-1 Thika United (2004-10-16): awarded 2-0 to Sher but Sher have announced an appeal, stating that they used outdated player cards like Thika as endorsed by the Normalization
 - decidido fora de campo — Mumias Sugar Shabana (2004-10-24): awarded 2-0; abandoned at 0-0 in 67'; Shabana walked off as a penalty was awarded to Mumias
@@ -507,10 +527,9 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 2006/07
 
-- tabela publicada x jogos — kenya07:14: Sony Sugar tabela [30, 14, 13, 3, 35, 15] jogos [30, 13, 13, 4, 33, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — kenya07:14: Red Berets tabela [30, 13, 7, 10, 35, 35] jogos [31, 14, 7, 10, 38, 37] — sobram 1 jogo(s) do clube na fonte dos jogos
-- tabela publicada x jogos — kenya07:14: Nairobi City Stars tabela [30, 11, 9, 10, 32, 29] jogos [30, 11, 8, 11, 31, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
-- tabela publicada x jogos — kenya07:14: Coast Stars tabela [30, 7, 7, 16, 31, 49] jogos [31, 9, 6, 16, 36, 49] — sobram 1 jogo(s) do clube na fonte dos jogos
+- corrigido — Coast Stars x Red Berets (2007-04-15): linha repetida: o Coast Stars 2-3 Red Berets de 15/04/2007 já está na linha 400; a tabela conta um jogo só (pesquisa de 25/12, A3)
+- corrigido — Sony Sugar x Coast Stars (2007-05-19): fica o 2-0 de campo do Sony: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
+- corrigido — Coast Stars x Nairobi City Stars (2006-10-07): fica o 1-1 de campo: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
 - jogos do Kangemi United anulados: desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - jogos do Mumias Sugar anulados: dissolvido em junho de 2007, com todos os resultados anulados ("disbanded; all results annulled")
 - jogos do AFC Leopards anulados: os jogos da liga paralela (KFF PL) não entram na liga unificada ("all matches from previous leagues are included in the standings, apart from those involving AFC Leopards and Shabana")
@@ -558,7 +577,6 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - decidido fora de campo — Mathare United Agro-Chemical (2007-05-12): abandoned at 1-0, Agro walked off, awarded 2-0
 - anulado — Kangemi United 0-1 Karuturi Sports (2007-05-13): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Mumias Sugar 4-3 Nairobi City Stars (2007-05-19): annulled; dissolvido em junho de 2007, com todos os resultados anulados ("disbanded; all results annulled")
-- decidido fora de campo — Sony Sugar 2-0 Coast Stars (2007-05-19): later awarded 0-2?
 - anulado — Mumias Sugar 0-0 Homegrown (2007-05-26): annulled; dissolvido em junho de 2007, com todos os resultados anulados ("disbanded; all results annulled")
 - anulado — Mathare Youth 1-3 Mumias Sugar (2007-06-09): annulled; dissolvido em junho de 2007, com todos os resultados anulados ("disbanded; all results annulled")
 - anulado — Kangemi United 0-2 Ulinzi Stars (2007-07-07): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
@@ -574,7 +592,6 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - decidido fora de campo — Ulinzi Stars Coast Stars (2006-09-15): awarded 2-0; Coast Stars dns
 - anulado — Karuturi Sports 2-0 Kangemi United (2006-09-16): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Kangemi United 1-2 Tusker FC (2006-09-30): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- decidido fora de campo — Coast Stars 1-1 Nairobi City Stars (2006-10-07): later awarded 2-0?
 - anulado — Kangemi United KCB (2006-10-14): Kangemi dns; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - decidido fora de campo — Ulinzi Stars Mahakama (2006-11-03): awarded 0-2, stadium unavailable
 - decidido fora de campo — Thika United Coast Stars (2006-11-04): awarded 0-2, stadium unavailable
@@ -624,9 +641,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 ### 2014
 
 - ogol: 239 jogos casados (edição 66702 do ogol, 240 jogos)
-- tabela publicada x jogos — kenya2014:30: Tusker FC tabela [30, 14, 11, 5, 42, 25] jogos [30, 13, 11, 6, 40, 27] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- tabela publicada x jogos — kenya2014:30: Muhoroni Youth tabela [30, 10, 10, 10, 23, 28] jogos [30, 11, 10, 9, 25, 26] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- provável jogo da diferença: Tusker FC 0-2 Muhoroni Youth (2014-10-19, kenya2014:400); com 2-0 as linhas dos dois clubes fechariam com a tabela. Não corrigido: só a tabela indica o placar
+- corrigido — Tusker FC x Muhoroni Youth (2014-10-19): vale o 2-0 dado pela KPL ao Tusker ("awarded 2-0 by KPL"); o 2-0 ao Muhoroni dado pela FKF foi anulado pela KPL ("declared void by the KPL"); com isso o Tusker e o Muhoroni fecham com a tabela da RSSSF e a da Wikipédia (pesquisa de 25/12, A1)
 - placar diferente no ogol — Thika United x Chemelil Sugar (2014-11-08): RSSSF 0-0, ogol 2-0; fica o da RSSSF
 - decidido fora de campo — Thika United AFC Leopards (2014-05-11): awarded 2-0, abandoned at 1-0
 - não jogado — Sony Sugar AFC Leopards (2014-08-06): SoNy Sugar dns after late change venue from Awendo to Nakuru
@@ -685,6 +700,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 ### 2020/21
 
+- o AFC Leopards e o Gor Mahia perderam 3 pontos e 2 gols marcados cada um pelo jogo entre eles a que nenhum dos dois foi ("both deducted 3 points and 2 goals scored"): por isso os dois têm 2 gols a menos na tabela que nos jogos (pesquisa de 25/12, A2)
 - ogol: 286 jogos casados (edição 148729 do ogol, 306 jogos)
 - tabela publicada x jogos — kenya2021:26: AFC Leopards tabela [32, 15, 6, 11, 37, 31] jogos [32, 15, 6, 11, 39, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)
 - tabela publicada x jogos — kenya2021:26: Gor Mahia tabela [32, 14, 6, 12, 32, 29] jogos [32, 14, 6, 12, 34, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (sem terceira fonte para dizer qual)

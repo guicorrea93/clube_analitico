@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 65, de 1961 a 2025/26; 19 sem jogos.
-- **Jogos:** 8789 (8550 com placar); **gols:** 18412; **gols com autor:** 2293 (12%); **cartões:** 0.
+- **Jogos:** 8790 (8551 com placar); **gols:** 18410; **gols com autor:** 2293 (12%); **cartões:** 0.
 - **Clubes:** 131; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 832 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
+- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional do Quênia de 1961 a 2025/26, como a lista de campeões da RSSSF (Kenyan National Football League, Super League, Premier League): 62 campeões, e 1961 e 1971 (abandonados) e 2021/22 (anulada) sem campeão. 1962 não teve campeonato. De 2002/03 a 2006/07 houve ligas paralelas; em 2003/04, a liga oficial e o torneio de 8 clubes que deu o título ao Ulinzi Stars.
 
 ## 2. Edições, fontes e regras
@@ -52,8 +52,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 19.
-- **Edições com alguma tabela divergente** (4; motivo no relatório, na edição): 2001, 2006/07, 2014, 2020/21.
+- **Edições em que todas as tabelas fecham com os jogos:** 21.
+- **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 2001, 2020/21.
 - **Edições sem tabela para conferir** (42): 1961, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970/71, 1971, 1972, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2002, 2003/04, 2004/05, 2005/06.
 - **Edições com menos jogos que o esperado:** nenhuma.
 
@@ -66,8 +66,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 8 | 2 | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 149 | 93% | 0% | 5% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 657 | 75% | 0% | 0% | 0% | 0% | 0% | 65% | 0.0 |
-| 1990s | 10 | 824 | 55% | 0% | 51% | 0% | 0% | 0% | 24% | 0.0 |
-| 2000s | 10 | 2531 | 74% | 0% | 39% | 0% | 0% | 0% | 8% | 0.0 |
+| 1990s | 10 | 826 | 55% | 0% | 51% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 10 | 2530 | 74% | 0% | 39% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 11 | 2805 | 100% | 0% | 100% | 0% | 0% | 0% | 5% | 0.0 |
 | 2020s | 6 | 1821 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -105,7 +105,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: 17 clubes
 - 1998: 19 clubes
 - 1999: 21 clubes
-- 2000: 23 clubes
+- 2000: 24 clubes
 - 2001: 20 clubes
 - 2002: 22 clubes
 - 2002/03: 24 clubes
@@ -164,10 +164,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 2000: Primeira fase (liga); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
-- 2002: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 2000: Primeira fase (grupos, 2 grupos); Eliminatórias (mata_mata, ida_volta); Fase final (liga)
+- 2002: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Fase final (liga)
 - 2002/03: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico)
-- 2003/04: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Final (mata_mata, jogo_unico)
+- 2003/04: Primeira fase (liga); Jogos de classificação (liga); Fase final (grupos, 2 grupos); Final (mata_mata, jogo_unico)
 - 2004/05: Primeira fase (grupos, 2 grupos); Jogos de classificação (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
@@ -201,6 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1991: a RSSSF só traz o campeão
 - 1994: a RSSSF só traz a tabela final
 - 1996: a RSSSF só traz a tabela final
+- 1999: a classificação é a tabela final "reportada" ("Reported Standings"), só com os jogos e os pontos
 - 2003/04: duas ligas: a oficial (KFF/STC; "apparently won by Coast Stars", sem proclamação) e a dos clubes rebeldes (KNFL, ganha pelo Utalii, fora do pacote); o título foi para o Ulinzi Stars, vencedor do torneio de 8 clubes (4 de cada liga; final Ulinzi 2-2 Tusker, 4-3 nos pênaltis), que a RSSSF conta (decisão do Guilherme, 16/12/2026)
 - 2021/22: temporada anulada pela federação ("declared null and void" em 09/11/2023), sem campeão; o Tusker FC terminou em 1º (a Wikipédia o dá como campeão; decisão do Guilherme, 16/12/2026: vale a RSSSF)
 
@@ -293,7 +294,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Kenya Police | Gor Mahia |
 | 2025/26 | Gor Mahia | AFC Leopards |
 
-**Rebaixados marcados na classificação:** 91 em 31 edições (só onde a tabela publicada marca a queda); quem mais caiu: Pan Paper (5), Kisumu Telkom (3), Bandari de Mombasa (3), Re-Union (3), Nairobi City Stars (3).
+**Rebaixados marcados na classificação:** 92 em 31 edições (só onde a tabela publicada marca a queda); quem mais caiu: Pan Paper (5), Kisumu Telkom (3), Bandari de Mombasa (3), Re-Union (3), Nairobi City Stars (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -551,6 +552,39 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ken-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
+
+- **2014 · kenya2014:400:** [oficial = (2, 0)] vale o 2-0 dado pela KPL ao Tusker ("awarded 2-0 by KPL"); o 2-0 ao Muhoroni dado pela FKF foi anulado pela KPL ("declared void by the KPL"); com isso o Tusker e o Muhoroni fecham com a tabela da RSSSF e a da Wikipédia (pesquisa de 25/12, A1)
+- **2006/07 · kenya07:403:** [descartado] linha repetida: o Coast Stars 2-3 Red Berets de 15/04/2007 já está na linha 400; a tabela conta um jogo só (pesquisa de 25/12, A3)
+- **2006/07 · kenya07:455:** [oficial = None, obs = o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página] fica o 2-0 de campo do Sony: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
+- **2006/07 · kenya07:617:** [oficial = None, obs = o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página] fica o 1-1 de campo: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
+- **2002 · kenya02:328:** [inverte = True, obs = mando pelo Daily Nation de 24/06/2002 ("defeat hosts Kisima Bombers 2-1 in Meru"); a página da RSSSF põe o Nzoia como mandante] mando invertido na página: o Kisima Bombers era o dono da casa, em Meru (Daily Nation de 24/06/2002, "defeat hosts Kisima Bombers 2-1 in Meru"; pesquisa de 25/12, B5)
+- **2003/04 · kenya04:679:** [data = 2004-09-11] o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- **2003/04 · kenya04:681:** [data = 2004-09-13] o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- **2003/04 · kenya04:684:** [data = 2004-09-15] o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- **2003/04 · kenya04:694:** [data = 2004-09-12] o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- **2003/04 · kenya04:697:** [data = 2004-09-14] o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+- **2003/04 · kenya04:700:** [data = 2004-09-16] o torneio de 8 clubes foi de 11 a 19/09/2004 ("Sep 11 to 19", depois da liga oficial, que acabou em agosto de 2004; final em 18/09/2004): o ano é 2004, não 2003 (pesquisa de 25/12, B8)
+
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
+
+- **1999:** Gor Mahia 1-0 Brooke Bond (, rsssf:kenya99:512 nation:181099/Sports/Sports10.html) resultado do Daily Nation de 18/10/1999 (nationaudio.com, 181099/Sports/Sports10.html): City Stadium, Nairóbi, gol de Odidi (12'); a página da RSSSF traz o jogo sem placar
+- **1999:** Eldoret KCC 1-1 Ulinzi Stars (, rsssf:kenya99:510 nation:181099/Sports/Sports10.html) resultado do Daily Nation de 18/10/1999 (nationaudio.com, 181099/Sports/Sports10.html): estádio Kipchoge Keino, Eldoret, gols de Nyangweso (46') e Kilibwa (68'); rodada de 16 a 18/10/1999; a página da RSSSF traz o jogo sem placar
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 11)
+
+- **1999:** a tabela final "reportada" (os 21 clubes com 40 jogos) entra no lugar da tabela do African Soccer do meio da temporada, que vinha partida em duas, sem o KCB e o Kisumu All Stars (pesquisa de 25/12, D1); o título é do Tusker FC, como na lista da RSSSF (o Mumias, com os mesmos 73 pontos e na frente pelo saldo, foi punido pelo 10-0 armado contra o Kisumu All Stars: "the title is awarded to Tusker"), e o Mumias segue em 2º
+- **1999:** "Eldoret FC" é o Rivatex renomeado ("Rivatex changed name to Eldoret FC during the season"; Daily Nation de 17/05 e 19/07/1999), não o Eldoret KCC: o Eldoret KCC 1-2 Eldoret FC de 30/10 era lido como KCC x KCC (pesquisa de 25/12, B1)
+- **1999:** dois jogos da rodada 34 que a página traz sem placar entram com o resultado do Daily Nation de 18/10/1999 (pesquisa de 25/12, B2)
+- **2000:** "Eldoret FC" (o Rivatex renomeado em 1999) é um clube, e o Eldoret KCC é outro: os 9 jogos e a linha do grupo B do Eldoret FC iam para o Eldoret KCC (pesquisa de 25/12, B1)
+- **2000:** grupo de cada jogo pelas tabelas dos dois grupos (as rodadas da página misturam os grupos sem dizer qual é qual; o título "Group B" da tabela do topo marcava todos os jogos como do grupo B; pesquisa de 25/12, B9)
+- **2001:** a tabela da página é a da RSSSF "based on known results" (os números entre colchetes são os da fonte da página, que não fecham): ela conta os dois jogos abandonados do Coast Stars (3-0 contra o Shabana, "result apparently stood"; 0-2 contra o Mathare United, "apparently awarded 0-2") e não conta o Coast Stars 3-2 Sony Sugar e o AFC Leopards 1-0 Ulinzi Stars de 13-14/10 (linhas 445 e 446); por isso o Coast Stars, o Shabana, o Mathare, o Sony, o AFC Leopards e o Ulinzi não fecham, e os gols somam 731 na tabela e 733 nos jogos. Os dois abandonados seguem sem valer (decisão do Guilherme, 26/12; pesquisa de 25/12, A4)
+- **2002:** o Brooke Bond x Utalii (16/06) e o Shabana x Utalii (15/06), adiados na página ("ppd"), não foram jogados (Daily Nation de 17/06/2002): são dois dos jogos que faltam na tabela ("missing Brooke Bond vs Utalii, Shabana vs Utalii"; pesquisa de 25/12, B6)
+- **2002:** grupo de cada jogo pelas tabelas dos dois grupos (as rodadas da página misturam os grupos: o título "Group B" da 1ª rodada marcava 201 jogos como do grupo B; pesquisa de 25/12, B9)
+- **2003/04:** o torneio de 8 clubes ("African Competitions Qualifying Playoff", setembro de 2004) é a fase final, com os dois grupos de 3, o 3º lugar e a final; os jogos dos grupos iam para a 1ª fase da liga oficial, com o ano de 2003, e davam grupo a jogos da liga (Sony x Chemelil, Coast Stars x Ulinzi; pesquisa de 25/12, B8)
+- **2004/05:** o Mumias Sugar x Kangemi United aparece três vezes no grupo A (11/10/2004 3-1 para o Mumias fora, 16/01/2005 3-1 em casa, 05/03/2005 1-0 em casa); dois são iguais com o mando trocado, sem fonte para dizer qual sobra: ficam os três, com nota (pesquisa de 25/12, B7)
+- **2020/21:** o AFC Leopards e o Gor Mahia perderam 3 pontos e 2 gols marcados cada um pelo jogo entre eles a que nenhum dos dois foi ("both deducted 3 points and 2 goals scored"): por isso os dois têm 2 gols a menos na tabela que nos jogos (pesquisa de 25/12, A2)
+
 ### Identidade dos clubes
 
 Regras em `coleta/ken-1/clubes_ken.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
@@ -579,7 +613,13 @@ Identidade dos clubes do Quênia: cada grafia de cada fonte (RSSSF, ogol, Wikip�
 - ficaram separados (sem fonte que os junte): Luo Union (que "merged into current club Re-Union": fusão = clube novo) e
   Re-Union; Gor Mahia e Luo Sports Club / Luo United de 1967 (fusão); Kahawa Cannons e Kahawa United (os dois em 1984);
   Nakuru All Stars (anos 1960) e Top Fry AllStars (2014, renomeado Nakuru AllStars); Mathare United e Mathare Youth;
-  Kenya Police e Nakuru Police; Eldoret KCC e Eldoret FC; Muhoroni Youth e Wazito FC; Mafuko Bombers e Meru Bombers;
+  Kenya Police e Nakuru Police; Eldoret KCC e Eldoret FC (em 1999 e 2000 o "Eldoret FC" com o "FC" é o Rivatex: COM_FC);
+  Muhoroni Youth e Wazito FC; Mafuko Bombers e Meru Bombers;
+- confirmados pela Wikipédia en (pesquisa de 25/12/2026): Tusker FC = Kenya Breweries; AFC Leopards = Abaluhya; Ushuru
+  = KRA; Karuturi Sports = Sher Agencies = Vegpro; Wazito FC = Muhoroni Youth de 2023/24; Mount Kenya United =
+  Nakumatt; Nairobi City Stars = World Hope = Kawangware; Re-Union = Luo United (a Wikipédia junta também o Luo Union;
+  decisão do Guilherme, 26/12: o Re-Union é só o Luo United, e o Luo Union fica separado, com os títulos de 1964 e
+  1975). Kisumu Telkom = Kisumu Posta segue sem confirmação (a pesquisa achou pouco);
 - nomes que já existiam no banco levam a cidade, ou o ano sem a cidade: "Bandari de Mombasa" (o da Tanzânia está na
   tan-1), "Caledonians de Nairobi" (arg-1), "Black Stars (1964)" e "Brazil (1965)" (jam-1).
 
@@ -601,7 +641,8 @@ ano_inicio da temporada.
 - Jogos que faltam na página de 1998 a 2005/06 (as tabelas contam mais jogos); 1977 com a tabela que a RSSSF chama de patently absurd. Divergências pequenas (sem terceira fonte) em 2001, 2006/07, 2014 e 2020/21.
 - Decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 (abandonados) e 2021/22 (anulada; o Tusker em 1º) sem campeão; 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes (Ulinzi Stars campeão), sem a liga rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).
 - A lista de campeões da Wikipédia en copia a da RSSSF (diverge em 1969 e 2021/22). Artilheiros só em 2008 (duas fontes, COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
-- Identidade a conferir: AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Re-Union = Luo United (o Luo Union separado); Kisumu Telkom = Kisumu Posta; Eldoret FC = Rivatex; Nairobi City Stars = World Hope = Kawangware; Karuturi Sports = Sher Agencies (Vegpro FC no ogol); Ushuru = KRA; Wazito FC = o Muhoroni Youth de 2023/24 (o de 2012 a 2022 separado); o Eldorado da tabela de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).
+- Identidades confirmadas pela Wikipédia en (25/12): AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Ushuru = KRA; Karuturi Sports = Sher Agencies = Vegpro; Wazito FC = o Muhoroni Youth de 2023/24 (o de 2012 a 2022 separado); Mount Kenya United = Nakumatt; Nairobi City Stars = World Hope = Kawangware; Eldoret FC = Rivatex. Re-Union = Luo United, e o Luo Union fica separado, com 1964 e 1975 (decisão do Guilherme, 26/12). Ainda a conferir: Kisumu Telkom = Kisumu Posta; o Eldorado de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).
+- Pesquisa de 25/12 aplicada (A1, A3, B1, B2, B5, B8, B9, D1; A2, A4, B3, B4, B6, B7 como nota). Seguem abertos: 2005/06, onde Sony e Tusker não fecham e não há fonte; jogos que faltam de 1998 a 2000 e em 2002; 2001 com 8 linhas que não fecham (a tabela "based on known results" conta os 2 abandonados, que seguem sem valer). Dúvidas sem 3ª fonte: Coast Stars x Rivatex de 1999 (abandonado ou 2-1), Re-Union x Coast Stars de 2002 (1-2 ou 0-2), Mumias x Kangemi três vezes em 2004/05. 2006/07: os jogos de set. a nov. de 2007 saem com o ano de 2006 (falta ajuste por linha). 1999: Red Berets e Kisumu All Stars rebaixados pela página, ainda sem a situação.
 
 ## 10. Arquivos e comandos
 

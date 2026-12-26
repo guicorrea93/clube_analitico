@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 59, de 1968/69 a 2025/26; 21 sem jogos.
-- **Jogos:** 5990 (5923 com placar); **gols:** 12982; **gols com autor:** 1456 (11%); **cartões:** 0.
-- **Clubes:** 137; **artilheiros:** 6 edições com artilheiro (7 linhas, com empates).
+- **Jogos:** 5993 (5926 com placar); **gols:** 12988; **gols com autor:** 1454 (11%); **cartões:** 0.
+- **Clubes:** 137; **artilheiros:** 9 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 59 edições; **tabelas publicadas guardadas para conferência:** 836 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
+- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional de Uganda de 1968/69 a 2025/26, como a lista de campeões oficiais da RSSSF (National League, Super League, Premier League): 57 campeões, e 1972 e 1973 (anulados) sem campeão. Antes de 1968, a liga de Kampala e os títulos não oficiais de 1966 e 1967 ficam de fora. Em 2012/13 houve duas ligas: vale a oficial, da federação (FUFA Super League).
 
 ## 2. Edições, fontes e regras
@@ -56,10 +56,10 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 12.
-- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 2004, 2006, 2006/07, 2009/10, 2014/15, 2017/18, 2019/20, 2021/22, 2022/23, 2025/26.
+- **Edições em que todas as tabelas fecham com os jogos:** 14.
+- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 2004, 2009/10, 2014/15, 2017/18, 2019/20, 2021/22, 2022/23, 2025/26.
 - **Edições sem tabela para conferir** (37): 1968/69, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2002/03, 2011/12.
-- **Edições com menos jogos que o esperado:** 2004 (235 de 236), 2006 (209 de 212), 2006/07 (273 de 274), 2009/10 (306 de 307).
+- **Edições com menos jogos que o esperado:** 2004 (235 de 237).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -71,7 +71,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 6 | 50% | 0% | 17% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 106 | 59% | 0% | 27% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 2434 | 98% | 0% | 29% | 0% | 0% | 0% | 24% | 0.0 |
+| 2000s | 11 | 2437 | 98% | 0% | 29% | 0% | 0% | 0% | 24% | 0.0 |
 | 2010s | 10 | 2065 | 100% | 0% | 71% | 0% | 0% | 0% | 3% | 0.0 |
 | 2020s | 6 | 1372 | 100% | 0% | 100% | 0% | 0% | 0% | 3% | 0.0 |
 
@@ -318,16 +318,39 @@ Registradas em `coleta/uga-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **oeghist · 941:** «28   8 15 15» → «28   8  5 15»: a linha do Buikwe traz 15 empates (8+15+15 = 38 jogos); os 21 pontos (2 por vitória) e os 28 jogos dão 5 empates
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+
+- **2004 · oeg04:358:** [anulado, gm = None, gv = None] a vitória dada ao Moyo (2-0, "Mityana dns") foi anulada ("annulled; was awarded 2-0"); a tabela não conta o jogo (Moyo: 15 jogos, 0-0-15, 9-41)
+- **2006/07 · oeg07:473:** [oficial = (0, 2)] jogo não disputado (o Mbale Heroes conseguiu na justiça o bloqueio do estádio) e dado ao Kanoni Mukono United por 0-2 ("awarded 0-2, Heroes obtained a court order"); a tabela conta o 0-2 nas linhas dos dois
+- **2009/10 · oeg2010:440:** [oficial = (3, 0)] jogo abandonado no 1-0 (o Victors saiu de campo) e dado ao Iganga Town Council por 3-0 ("awarded 3-0; abandoned at 1-0, Victors walked off"); a tabela conta o 3-0 nas linhas dos dois
+
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 25)
 
 - **1972:** A página só traz o topo da classificação na interrupção ("Standings at abandonment": 1. Army, 2. Lint Marketing Board); o Army é o Simba FC ("Army renamed Simba FC", 1975). Sem campeão (decisão do Guilherme, 22/12/2026).
 - **1973:** A página só traz o líder na interrupção (Army, o Simba FC). O artilheiro da Wikipédia (Joy Ssebuliba, Lint, 17) não entra: a temporada não terminou. Sem campeão (decisão do Guilherme, 22/12/2026).
 - **1986:** A linha do Buikwe foi consertada (15 empates para 5; ver CONSERTA_TEXTO): sem isso ela não era lida.
 - **1988:** O site da FUFA dá a mesma tabela para 1988 e 1989 (a RSSSF a põe em 1989); para 1988 só o campeão (SC Villa) e o 2º (Express).
+- **2000:** As marcas de data sem dia na linha de baixo do jogo ("Feb/Mar", "Mar", "Apr") saem da coluna dos autores (não são autores). Os jogos que faltam na página não têm outra fonte (pesquisa de 25/12/2026).
+- **2001:** Duas linhas de data sem dia na linha de baixo do jogo ("[Mar/Apr ?]", depois de Iganga x Police, e "[tba]", depois de Military Police x SC Villa) eram lidas como autores de gol e saíram (e o "Apr" de SCOUL x Mbale Heroes, da coluna dos autores).
+- **2001:** O artilheiro (Hassan Mubiru, Express, 27) tem a 2ª fonte no Kawowo ("The legends: Uganda Super League top scorers since league inception", 16/04/2012, cópia do Internet Archive); a Wikipédia dá 24.
+- **2001:** Os jogos que faltam na página não têm outra fonte (pesquisa de 25/12/2026).
+- **2002:** A pesquisa de 25/12/2026 não achou fonte segura para os jogos que faltam na página (entre eles 7 jogos sem placar conhecido): nada entra.
 - **2002/03:** Os jogos do Akol FC no returno foram anulados ("all matches Akol in 2nd half of season annulled"): ficam no pacote como anulados, com o placar original na observação; a tabela não os conta.
-- **2006:** Faltam 3 jogos na página (as linhas do URA, Express, Victors, Kinyara e KB Lions contam um ou dois jogos a mais); a classificação é a tabela.
-- **2006/07:** Falta 1 jogo na página (Kanoni Mukono United x Mbale Heroes; as duas linhas contam 32 jogos); a classificação é a tabela.
-- **2009/10:** A tabela tira 3 gols por jogo em que o clube não foi ("3 points and 3 goals deducted for no show"): o SC Villa (6), o Arua Central (6) e o Boroboro Tigers (3); por isso os gols pró da tabela são menores que os dos jogos. Falta 1 jogo na página (Victors x Iganga).
+- **2002/03:** Os jogos que faltam na página não têm outra fonte (pesquisa de 25/12/2026).
+- **2004:** Moyo Town Council x Mityana UTODA (11/08) foi anulado ("annulled; was awarded 2-0 as Mityana dns"; ver CORRIGE): com isso a linha do Moyo fecha com a tabela (15 jogos, 0-0-15, 9-41).
+- **2004:** As linhas do Mityana UTODA, Mbale Heroes, Ruhinda FC e Old Timers FC ainda não fecham com a tabela (faltam 2 jogos na página e algum placar difere); a pesquisa de 25/12/2026 não achou fonte que feche: fica a tabela.
+- **2004:** Os artilheiros (David Kiwanuka, URA, e Robert Ssentongo, Simba, 10; a lista da RSSSF é de 11 de outubro) têm a 2ª fonte no Kawowo (16/04/2012, cópia do Internet Archive); a Wikipédia dá Osborn Mundia (Kinyara), 13.
+- **2006:** Os 3 últimos jogos da página (Express 0-1 URA, 12/08; Victors 2-0 KB Lions, dado, 13/08; KB Lions 0-2 Kinyara, dado, sem data) ficavam de fora: a linha do Express x URA traz na coluna da direita o fim da nota do jogo de cima ("Tusker Cup]") e o leitor tomava o "Cup" pelo título da copa. O leitor foi consertado (ler_rsssf.fim_padrao) e a soma dos jogos fecha com a tabela.
+- **2006/07:** Mbale Heroes x Kanoni Mukono United (12/07) não foi disputado (o Heroes conseguiu na justiça o bloqueio do estádio) e foi dado ao Kanoni Mukono United por 0-2 (ver CORRIGE): a soma dos jogos fecha com a tabela.
+- **2007/08:** Os artilheiros (Bruno Olobo, Simba, e Brian Omwony, KCC, 15) têm a 2ª fonte no Kawowo (16/04/2012, cópia do Internet Archive); a Wikipédia dá os mesmos 15 gols, mas o Olobo no Police.
+- **2009/10:** A tabela tira 3 gols por jogo em que o clube não foi ("3 points and 3 goals deducted for no show"): o SC Villa (6), o Arua Central (6) e o Boroboro Tigers (3); por isso os gols pró da tabela são menores que os dos jogos.
+- **2009/10:** Iganga Town Council x Victors (26/02) foi abandonado no 1-0 (o Victors saiu de campo) e dado ao Iganga por 3-0 (ver CORRIGE): as linhas dos dois fecham com a tabela.
+- **2014/15:** A tabela soma 3 gols contra ao URA FC e ao Kiira Young pelo jogo da rodada 18 a que não foram ("3 points deducted and 3 goals against added for failure to honour fixtures in round 18"): por isso os gols contra da tabela são maiores que os dos jogos.
+- **2017/18:** A tabela tira 2 gols pró do SC Villa (violência da torcida na rodada 3) e 1 do Kirinya-Jinja, hoje Busoga United (ofensas da comissão técnica ao árbitro na rodada 8) ("2 points and 2 goals deducted", "1 point and 1 goal deducted"): por isso os gols pró da tabela são menores que os dos jogos.
+- **2019/20:** A tabela tira 3 gols pró do Uganda Police FC (33 para 30; não foi ao jogo da rodada 1) e 6 do Proline FC (24 para 18; não foi ao da rodada 3) ("3 points and 3 goals scored deducted for no show"): por isso os gols pró da tabela são menores que os dos jogos.
+- **2021/22:** A tabela tira 2 gols pró do Onduparaka FC pelo jogo abandonado da rodada 13 ("2 points and 2 goals scored deducted"): por isso os gols pró da tabela são menores que os dos jogos.
+- **2022/23:** A tabela tira gols pró por confusão da torcida ("points and goals deducted"): 2 do Onduparaka FC (antes da temporada, pelo jogo de 06/05/2022 contra o Arua Hill), 2 do SC Villa (rodada 7) e 3 do Busoga United (rodada 8): por isso os gols pró da tabela são menores que os dos jogos.
+- **2025/26:** A tabela tira 3 gols pró do Buhimba United Saints (16 para 13; não foi ao jogo da rodada 28: "3 points and 3 goals deducted because of their no show"): por isso os gols pró da tabela são menores que os dos jogos.
 
 ### Identidade dos clubes
 
@@ -353,7 +376,11 @@ Identidade dos clubes de Uganda: cada grafia de cada fonte (RSSSF, ogol, Wikipé
   FC were renamed UPDF FC", 2017/18); Tooro United = Soana ("Soana FC were renamed Tooro United FC", 2018/19); Busoga
   United = Kirinya-Jinja SS (2019/20); Blacks Power = Bukedea Town Council; Entebbe UPPC = Gaddafi Modern FC
   (2025/26; o ogol o chama de "Entebbe Young"); Mbale Heroes = Kiboga Young ("Kiboga Young aka Mbale Heroes", 2019/20;
-  o ogol, 2024/25); Kiira Young = "Kira Young" (2013/14 e 2014/15; a Wikipédia: Kiira Young); Uganda Police FC =
+  o ogol, 2024/25; confirmado pelo Daily Monitor de outubro de 2020, "Mbale Heroes look to better times after Kiboga
+  takeover", cópia do Internet Archive: https://web.archive.org/web/20201002164428/https://www.monitor.co.ug/uganda/
+  sports/soccer/mbale-heroes-look-to-better-times-after-kiboga-takeover-2452980); Kiira Young = "Kira Young" (2013/14
+  e 2014/15; a Wikipédia: Kiira Young; de Kampala, região Central, pelo artigo do clube na Wikipédia en; confiança
+  média: até 25/12/2026 o cadastro o punha em Jinja, Eastern); Uganda Police FC =
   Police FC = Police (Jinja) (os nomes não se cruzam em nenhuma edição); Victors FC = Victor FC; Coffee SC = Coffee
   United (Kakira) = Coffee-Kakira SC (até 1996).
 - Erros de nome do ogol: em 2022/23 o Blacks Power é "Black Angels"; em 2023/24 o Busoga United é "Police Jinja" (a
@@ -388,6 +415,7 @@ ano_inicio da temporada.
 - Decisões do Guilherme (22/12, opção A nas três): antes de 1968 fora (a liga de Kampala e os títulos não oficiais de 1966 e 1967); 1972 e 1973 (anulados) sem campeão, com o topo na interrupção; 2012/13 só com a FUFA Super League (KCCA campeão), sem a liga da Bell. Pela RSSSF: 1991 (KCC) e 2019/20 (Vipers), parados com mais de 75%.
 - O palmarès da Wikipédia fr bate com a lista da RSSSF nos 57 anos. Artilheiros com duas fontes em 1998, 1999, 2002, 2002/03, 2005 e 2006 (COD1-009; 2001, 2004 e 2007/08 divergem); autores dos gols em parte dos jogos de 2004 em diante; cartões, nenhum.
 - Identidade a conferir: SC Villa = Nakivubo Villa; KCCA FC = KCC; Vipers SC = Bunamwaya; Simba FC = Army; Maroons FC = Prisons; Uganda Electricity Board = UCI = Umeme; Mbale Heroes = Dairy Heroes = Kiboga Young; AT Millers = UT Mills = Uganda Grain Milling; Maji FC = Water; SCOUL = Lugazi United; Proline FC = Nalubaale; UPDF FC = The Saints (o UPDF de Bombo de 2000 separado); Tooro United = Soana; Busoga United = Kirinya-Jinja SS; Entebbe UPPC = Gaddafi; Uganda Police FC = Police (Jinja); Kiira Young = Kira Young. Erros de nome do ogol: "Black Angels" (2022/23, o Blacks Power), "Police Jinja" (2023/24, o Busoga United), "Entebbe Young" (2025/26, o Entebbe UPPC). Nomes com a cidade: Pamba de Lira (tan-1) e Uganda Police FC (o Police FC da tri-1).
+- Pendências de fonte (pesquisa de 25/12/2026) aplicadas em 26/12: os 3 últimos jogos de 2006 entram (leitor consertado), placares dados em 2006/07 e 2009/10, W.O. anulado em 2004 (Moyo), artilheiros de 2001, 2004 e 2007/08 com a 2ª fonte do Kawowo, Kiira Young em Kampala. 2006 e 2006/07 agora fecham com a tabela. Ficam abertos: 2004, com as linhas de Mityana UTODA, Mbale Heroes, Ruhinda e Old Timers sem fechar (faltam 2 jogos na página); 2002, com 7 jogos sem placar conhecido; e os jogos que faltam em 2000, 2001, 2002 e 2002/03, sem outra fonte.
 
 ## 10. Arquivos e comandos
 

@@ -25,6 +25,10 @@ def publico(texto: str) -> int | None:
 
 
 def eh_autores(texto: str) -> bool:
+    # (data sem dia na linha de baixo do jogo, lida como autor: "[Mar/Apr ?]" e "[tba]", 2001)
+    if re.fullmatch(r"\s*(tba|tbd|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(/(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|"
+                    r"Nov|Dec))?\s*\??)\s*", texto, re.I):
+        return False
     return not re.match(r"^\s*(ref\.?|referee|árbitro)\b", texto, re.I) and not re.search(r"tickets|attendance", texto, re.I)
 
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5565 (5500 com placar); **gols:** 14512; **gols com autor:** 359 (2%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** ccb16f587.
+- **No banco:** sim; **último commit do pacote:** 541ed9fe4.
 - **Observação da competição:** Campeonato nacional de Botsuana de 1967 a 2025/26, como a lista de campeões da RSSSF (Castle Super League, Premier League, FNB Premiership): 51 campeões. 1966, 1968 e 1971 a 1977 sem campeão conhecido; 2020/21 não teve campeonato. 1999 é a mini liga de transição (o título talvez não seja oficial) e 2003 a mini liga depois da briga entre as duas federações.
 
 ## 2. Edições, fontes e regras
@@ -320,25 +320,6 @@ ano_inicio da temporada.
 - A lista de campeões da Wikipédia en copia a da RSSSF (não é fonte independente). Artilheiros só nas 4 temporadas com duas fontes (COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - Identidade a conferir: Extension Gunners = LCS Gunners = Lobtrans Gunners; Gilport Lions = BMC; Police XI = Wonder Sporting; Molepolole City Stars = Sharps Shooting Stars; MR Highlanders = BR Highlanders; Security Systems = Tsholofelo Rolling Boys; Union Flamengo Santos = Gabane Santos; separados: Orapa Wanderers e Orapa United (fusão de 2012), Boteti e Mokgosi Young Fighters. Nome com a cidade: Black Lions de Gaborone (o da Jamaica está na jam-1).
 - Revisão de 24/12 (BOT1-001 a 017): feita. Ficam: 1990, o Nico United rebaixado só na observação da edição (sem posição conhecida); os 2 confrontos triplos de 1999/00 (Fighters x Gunners, Satmos x Chiefs), com a nota, e os jogos que faltam na página de 1999/00.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bot-1.md`):
-
-- BOT1-001 (alta) B rebaixados (faltam) — 1990; 1992; 1993; 1996; 2000/01; 2004/05; 2005/06; 2008/09; 2009/10; 2010/11; 2011/12: Wikipédia fr, "Tableau d'honneur" (relégué1..3): 2004/05 Union Flamengo Santos; 2005/06 e 2008/09 Mogoditshane Fighters; 2009/10 Killer Giants; 2010/11 Motlakase; 2011/12 Police XI (6 temporadas; as outras 15 batem: revi
-- BOT1-002 (alta) B rebaixados (a mais) — 2011/12: RSSSF bots2012: "14.Notwane FC ... Relegated" e "NB: Notwane were later reinstated as both Police XI and promoted side Security Systems ... were refused admission"; Wikipédia fr 2011-2012, Tableau d'honneur: relégués FC 
-- BOT1-003 (alta) B classificação (tabela reportada) — 2003/04: RSSSF bots04: "Reported Table (progressed with known results since May 10)"; "Champions: Botswane Defence Force / Runners-Up: Police XI / Relegation Playoff: Comets, Centre Chiefs"; "NB: obviously there must be a mistake
-- BOT1-004 (media) C jogos (repetidos) — 1999/00; 2001/02; 2004/05: RSSSF bots00: blocos "Other Matches" sem data (Chiefs 2-0 Fighters, Fighters 3-2 Gunners, Satmos drw GU, Fighters bt BDF, Comets 0-0 Rollers, Comets 2-1 Gunners) que repetem jogos das rodadas (Round 7 "Comets 0-0 Rollers
-- BOT1-005 (media) C datas (mês errado na página) — 2013/14: Soccerway: os 8 jogos da "Round 28" em 11 e 12/04/2014, com os mesmos placares; RSSSF bots2014 "Round 28 [Mar 11] ... [Mar 12]" (erro de digitação da página; o ogol não casou esses jogos: 232 de 240) | SUGESTÃO: 2014-04-
-- BOT1-006 (media) C datas (cabeçalho com texto) — 1999; 2000/01; 2004/05: RSSSF bots99 "[May 16-29; inferred scores (home/away unclear)]"; bots01 "[between Feb 26 and Mar 9]"; bots05 "[inferred, before Jun 28]". O leitor toma o 1º dia do intervalo ou herda a data de cima (é o RC5-083/LBY1-017)
-- BOT1-007 (baixa) C jogos (placares inferidos) — 1999; 1999/00; 2000/01; 2003/04; 2004/05; 2005/06: RSSSF bots99 "[inferred scores (home/away unclear)]"; bots04 "Table (based on known and inferred results)"; bots05 "[inferred]" | SUGESTÃO: manter, mas pôr na observação da edição "parte dos placares é inferida pela RSSS
-- BOT1-008 (baixa) C datas e mandos x Soccerway — 2010/11 a 2025/26: Soccerway (feed da página de resultados) x pacote: revisao/BOT1/sw_x_pacote.txt; RSSSF bots2016 "[Aug 11, Lobatse Sports Complex]" | SUGESTÃO: 2011/12 Mogoditshane x Gaborone United e Rollers x Gilport em 2012-07-03 (Soc
-- BOT1-009 (baixa) C rodada (desempate) — 2003; 2015/16: RSSSF bots03 "Championship Playoff [Aug 6]"; bots2016 "Championship Playoff" (sem rodada). É o CGO1-023/GUI1-012 | SUGESTÃO: rodada vazia nos jogos da fase "Desempate do título"; fonte: https://www.rsssf.org/tablesb/bots
-- BOT1-010 (baixa) A pontos por vitória — 1993; 1994; 1995: RSSSF bots93 "Top Final Table: 1.Lobatse Extension Gunners 22 29 / 2.Gaberone United 22 29": 29 pontos em 22 jogos é número de 2 por vitória (1988: 31; 1992: 30); com 3 seria um campeão com 8 ou 9 vitórias. A 1ª tabela c
-- BOT1-011 (baixa) A num_clubes — 1967 a 1996 (parciais); 2003: RSSSF bots03 (12 clubes na Mini-League: BMC, Gunners, Fighters, Notwane, Satmos, TASC, Comets, BDF, Prisons, Police, Tafic, Chiefs); bots93 e bots94 (liga de 12: "11.Centre Chiefs / 12.Comets"). É o ZAM1-023/GUI1-014 | S
-- BOT1-012 (baixa) C resultado (bt/lt como W.O.) — 1999/00; 2003; 2003/04; 2004/05: RSSSF bots00 "Comets lt Police", bots04 "Comets lt Police": é só o vencedor, não W.O. É o CIV1-014/GUI1-011 | SUGESTÃO: o código que a coleta adotar no CIV1-014 (vitória sem placar, não W.O.); fonte: https://www.rsssf.or
-- BOT1-013 (baixa) E país novo (nome) — todas: os outros países da CAF estão em português ("Zâmbia", "Guiné", "Líbia", "Costa do Marfim"); em português do Brasil o país é "Botsuana" (a própria competição se chama "Campeonato Botsuanês") | SUGESTÃO: pais_nome "Botsuan
-- BOT1-015 (baixa) E clubes (cidade) — 1988; 2023/24; 2024/25: Wikipédia en 2023-24 Botswana Premier League, tabela "Club / City / Town": "VTM FC | Gaborone | Promoted"; W/Chiefs (1988) sem fonte | SUGESTÃO: VTM FC: South-East, Gaborone; W/Chiefs fica sem cidade, com a nota "nome co
-- BOT1-016 (baixa) E clubes (nome de época) — 2013/14: RSSSF bots2014 "[*] Wonder Sporting were renamed Police XI on Jan 29"; Wikipédia en Wonder Sporting Club: "merged on 28 January 2014 with Botswana Police XI SC to Police XI FC"; o Soccerway chama o clube de Wonder Sporti
-- BOT1-017 (alta) A título 1999 (mini liga) — 1999: RSSSF botschamp "[*1] includes 1999 transitional mini league without promotion/relegation; this title may not be official"; as Wikipédias en, fr, es, pt e de contam o título (copiam a RSSSF); prova nova: na Liga dos Camp
 
 ## 10. Arquivos e comandos
 

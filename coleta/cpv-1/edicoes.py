@@ -19,8 +19,8 @@ com campeão.
 
 Fontes dos jogos por edição: a página de cada temporada da RSSSF (kaapv76 ... kaapv99, kaapv00 ... kaapv09, kaapv2010 ...
 kaapv2026), recortada na seção "Campeonato Nacional" / "National Championship" (ler_rsssf.secao e FIM_SEMPRE: o fim é
-o começo dos campeonatos das ilhas, da Taça ou de outro torneio). 1977 não tem página (404): só o campeão e o vice da
-lista. O ogol ("Liga Cabo Verde") tem os jogos de 2009 a 2026: 2ª fonte (data e placar), casado em outras_fontes.
+o começo dos campeonatos das ilhas, da Taça ou de outro torneio). 1977 não tem página (404): a final vem da lista e da
+federação (fcf.cv/1977/), como a ida da final de 1991 (explicacoes.EXTRAS). O ogol ("Liga Cabo Verde") tem os jogos de 2009 a 2026: 2ª fonte (data e placar), casado em outras_fontes.
 """
 from __future__ import annotations
 
@@ -105,9 +105,12 @@ _POR = {e.temporada: e for e in EDICOES}
 for _t in ("1976", "1980", "1981", "1983", "1984", "1985", "1987", "1988", "1989", "1990", "1991", "1992", "1993",
            "1994", "1995", "1996", "1997"):
     _POR[_t].incompleta = "jogos incompletos (só os resultados que a página traz)"
-_POR["1977"].obs = ("a RSSSF não tem a página da temporada (kaapv77 dá 404): só o campeão (CS Mindelense) e o vice "
-                    "(Sporting da Praia) da lista; a final (\"2-0 0-2\", 4-3 nos pênaltis) fica de fora, sem o mando dos "
-                    "jogos")
+# 1977: a final entra à mão (explicacoes.EXTRAS), pela lista e pela federação (pesquisa de 25/12/2026)
+_POR["1977"].incompleta = "jogos incompletos (só a final)"
+_POR["1977"].obs = ("a RSSSF não tem a página da temporada (kaapv77 dá 404): a final (CS Mindelense 2-0 Sporting da "
+                    "Praia no Mindelo, Sporting 2-0 Mindelense na Praia, 4-3 nos pênaltis para o Mindelense) vem da lista "
+                    "de campeões da RSSSF (\"2-0 0-2 [4-3 pen]\") e da federação (fcf.cv/1977/: o mando e a cidade), "
+                    "sem data")
 _POR["1980"].obs = "a página só traz a final (jogo único)"
 _POR["1981"].obs = "a página só traz a final (ida e volta)"
 _POR["1983"].obs = ("a página só traz as quartas de final da Académica Operária (o jogo abandonado e o replay), a "
@@ -121,8 +124,8 @@ _POR["1988"].obs = ("as semifinais vêm sem resultado (\"--- ---\") e ficam de f
 _POR["1989"].obs = ("a página só traz a semifinal (Académica do Mindelo x CS Mindelense); a final (Académica do Mindelo "
                     "x SC Santa Maria, \"bt\" na lista) fica de fora, sem o mando nem o placar")
 _POR["1990"].obs = "a página só traz a final (ida e volta)"
-_POR["1991"].obs = ("a página só traz um jogo da final (1-0); a lista da RSSSF dá \"0-0 1-0\" (a ida, 0-0, fica de fora, "
-                    "sem o mando)")
+_POR["1991"].obs = ("a página só traz a volta da final (1-0); a ida (Sporting da Praia 0-0 Desportivo Ribeira Brava, na "
+                    "Praia, sem data) vem da lista da RSSSF (\"0-0 1-0\") e da federação (fcf.cv/1991/, o mando)")
 _POR["1992"].obs = "a página só traz a final (ida e volta)"
 _POR["1993"].obs = ("a página só traz uma semifinal e a final; a 2ª mão da final foi abandonada a 2-2 por invasão de "
                     "campo (\"match abandoned due to protests and pitch invasion after Zé di Letcha scored for 2-2\"): "

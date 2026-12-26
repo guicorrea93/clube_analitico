@@ -30,6 +30,11 @@
   Hhohho Red Lions (1971, 1972) não é o Masibini Red Lions; o Mbabane Citizens (2018/19) não é o Midas Mbabane City.
 - Nomes que se repetem em outros países ficam com o país, a região ou o bairro: "Manchester United (Essuatíni)",
   "Rangers (Shiselweni)", "Hellenic (Mangwaneni)" (o Hellenic da rsa-1 é o da Cidade do Cabo).
+- Conferidos com o Soccerway (pesquisa de pendências de fonte de 25/12/2026): Umbelebele = Umbelebele Jomo Cosmos;
+  Eleven Men in Flight = XI Men in Flight; Ubombo Sugar = Illovo; Manzini Sundowns = Denver Sundowns (coerente com as
+  notas da RSSSF). O Soccerway separa o Seven Dreams do Sidvwashini United: fica a RSSSF ("renamed"). O "Manchester
+  United (Essuatíni)" de 2008/09 é o "Mshingishingini" do Soccerway: só nota (o nome continua o da RSSSF, sem
+  localidade). As grafias do Soccerway na 2011/12 ("Tambankulu", "Red Lions", "Hellenic") vão pelo soccerway.NOMES.
 
 REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano), a primeira que casa vale. O ano é o
 ano_inicio da temporada.

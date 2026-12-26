@@ -18,6 +18,10 @@
   "Sanjoanense [Santo Antão]" (2002); Vulcânico do Fogo = Vulcânicos (São Filipe); Juventude do Sal = "Juventude" (1976,
   campeão do Sal) = "FC Juventude" (2012, "champions Sal"); Juventude do Norte = Juventude Clube do Norte (João Galego,
   Boa Vista).
+- Confirmadas na pesquisa de pendências de fonte (25/12/2026): a "Académica [Santo Antão]" de 1997 = Académica do Porto
+  Novo; Desportivo da Praia = GDC Praia; Desportivo Ribeira Brava = CD e GD Ribeira Brava; Os Sanjoanenses =
+  "Sanjoanense" de 2002; a Juventude do Sal (1976, 1999, 2012); a "Académica Boa Vista" do ogol em 2010 = Académico do
+  Aeroporto.
 - Separados (sem nota que os ligue): o Beira-Mar da Ribeira Grande (Santo Antão Norte, 2006) e o Beira-Mar do Tarrafal
   (Chão Bom, Santiago Norte, 2015); a Juventude do Sal e a Juventude da Furna (Brava, 2013); o Benfica de Santa Cruz
   (Santiago Norte, 2011) e o CD Benfica da Brava (Nossa Senhora do Monte, 2026).

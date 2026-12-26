@@ -7,6 +7,9 @@ Fontes, na ordem em que entram:
 - ogol (Kenya Premier League): data e placar de cada jogo de 2009 a 2025/26, para conferir (outras_fontes).
 - Wikipédia: a lista de campeões do artigo "Kenyan Premier League" (2ª fonte), os artilheiros e as tabelas dos artigos de temporada
   (3ª fonte da tabela).
+- Pesquisa de pendências de fonte (25/12/2026; decisões do Guilherme de 26/12): correções com a prova em
+  explicacoes.CORRIGE (com "obs", que vai para a observação da partida), jogos do Daily Nation em explicacoes.EXTRAS
+  (coluna fonte "Daily Nation") e notas de jogo sem mudar o placar em explicacoes.NOTA_JOGO.
 
 Uso: python coleta/ken-1/importar.py
 """
@@ -28,7 +31,7 @@ import wiki_tabelas  # noqa: E402
 from clubes_ken import CLUBES, PAIS, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, NOTA_JOGO  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
@@ -406,6 +409,11 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(sem_marca(x.nota))
             if ex and ex.get("obs"):
                 obs.append(ex["obs"])
+            # (outra fonte: a observação da correção e a nota do jogo, explicacoes.CORRIGE e NOTA_JOGO; pesquisa de 25/12)
+            if x and (c_ := CORRIGE.get((e.temporada, x.texto))) and c_.get("obs"):
+                obs.append(c_["obs"])
+            if x and NOTA_JOGO.get((e.temporada, x.texto)):
+                obs.append(NOTA_JOGO[(e.temporada, x.texto)])
             texto_autores = x.gols_texto if x else ""
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
@@ -434,7 +442,8 @@ def gravar(eds: list[dict]) -> None:
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, None, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, None,
-                                  "ogol" if base == "ogol" else "RSSSF", fonte_id,
+                                  "ogol" if base == "ogol" else (ex.get("fonte") if ex and ex.get("fonte") else "RSSSF"),
+                                  fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else autores.sem_nota(texto_autores),
                                   "; ".join(o for o in obs if o)])
         # classificação final (o vice é o primeiro depois do campeão que não é convidado fora da disputa do título)
