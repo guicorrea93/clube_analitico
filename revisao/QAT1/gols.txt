@@ -1,0 +1,61 @@
+gols: 8732 jogos com autor: 2632 | fontes: [('transfermarkt', 6782), ('RSSSF', 1950)]
+tipos: [('normal', 7673), ('penalti', 875), ('contra', 184)]
+jogos com soma != placar (sem awd): 0
+gols de clube que não jogou: []
+jogos awd com autores: []
+nomes suspeitos: 7
+   ('2005-0081', 'Jose Carlos Pedro "Kalou"', 'RSSSF')
+   ('2005-0085', 'Jose Carlos Pedro "Kalou"', 'RSSSF')
+   ('2005-0094', 'Jose Carlos Pedro \x93Kalou\x94', 'RSSSF')
+   ('2005-0102', 'Jose Carlos Pedro \x93Kalou\x94', 'RSSSF')
+   ('2005-0121', 'Jose Carlos Pedro \x93Kalou\x94', 'RSSSF')
+   ('2005-0121', 'Jose Carlos Pedro \x93Kalou\x94', 'RSSSF')
+   ('2005-0127', 'Jose Carlos Pedro \x93Kalou\x94', 'RSSSF')
+minuto fora de 1..130: []
+  1996/97: jogos 17, com autor 6; gols 42, com autor 16
+  1999/00: jogos 72, com autor 54; gols 209, com autor 174
+  2000/01: jogos 72, com autor 61; gols 228, com autor 205
+  2001/02: jogos 72, com autor 66; gols 244, com autor 228
+  2002/03: jogos 90, com autor 85; gols 226, com autor 222
+  2003/04: jogos 90, com autor 81; gols 318, com autor 310
+  2004/05: jogos 135, com autor 126; gols 429, com autor 416
+  2005/06: jogos 135, com autor 126; gols 384, com autor 379
+  2011/12: jogos 132, com autor 114; gols 373, com autor 373
+  2012/13: jogos 132, com autor 125; gols 378, com autor 376
+  2013/14: jogos 182, com autor 164; gols 553, com autor 544
+  2014/15: jogos 182, com autor 174; gols 613, com autor 612
+  2015/16: jogos 182, com autor 175; gols 561, com autor 561
+  2016/17: jogos 182, com autor 172; gols 570, com autor 566
+  2017/18: jogos 132, com autor 126; gols 475, com autor 469
+  2018/19: jogos 132, com autor 122; gols 429, com autor 420
+  2019/20: jogos 132, com autor 120; gols 350, com autor 350
+  2020/21: jogos 132, com autor 119; gols 376, com autor 360
+  2021/22: jogos 132, com autor 118; gols 424, com autor 414
+  2022/23: jogos 132, com autor 125; gols 402, com autor 393
+  2023/24: jogos 132, com autor 124; gols 482, com autor 481
+  2024/25: jogos 132, com autor 126; gols 442, com autor 442
+  2025/26: jogos 132, com autor 123; gols 438, com autor 421
+artilheiro do pacote x soma dos gols com autor (top 3 da soma):
+  1996/97: pacote [('Mubarak Mustafa', '11'), ('Albouri La', '11')] | soma [(('Ali Daei', 'Al-Sadd'), 5), (('Albouki Lah', 'Al-Ahli de Doha'), 2), (('MS Al Anazi', 'Al-Rayyan'), 1)]
+  1999/00: pacote [('Mohammed Salem Al-Enazi', '14')] | soma [(('Mohamed Salem Al-Enazi', 'Al-Rayyan'), 14), (('Fabrice Akwa', 'Al-Gharafa'), 8), (('Paulo Sergio', 'Al-Ahli de Doha'), 7)]
+  2000/01: pacote [('Mamoun Diop', '14')] | soma [(('Franck Sitora', 'Al-Rayyan'), 12), (("Ma'amoun Diop", 'Al-Wakrah'), 11), (('Marcelo Santos', 'Al-Ahli de Doha'), 8)]
+  2001/02: pacote [('Rashid Amran', '16')] | soma [(('Omran Rachid', 'Al-Gharafa'), 9), (('Fabrice Akwa', 'Qatar SC'), 9), (('Ahmed Khalifa', 'Al-Sadd'), 6)]
+  2002/03: pacote [('Fabrice Akwa', '12')] | soma [(('Fabrice Akwa', 'Qatar SC'), 12), (('Rachid Rouki', 'Al-Khor'), 10), (('Abdelhafiz Tisfaout', 'Al-Rayyan'), 7)]
+  2003/04: pacote [('Gabriel Batistuta', '25')] | soma [(('Gabriel Batistuta', 'Al-Arabi de Doha'), 25), (('Carlos Tenorio', 'Al-Sadd'), 17), (('Razzaq Farhan', 'Al-Shamal'), 15)]
+  2004/05: pacote [('Sonny Anderson', '24')] | soma [(('Sonny Anderson', 'Al-Rayyan'), 24), (('Younes Mahmoud', 'Al-Khor'), 18), (('Rodrigo Mendes', 'Al-Gharafa'), 15)]
+  2005/06: pacote [('Sebastián Súria', '19'), ('Younes Mahmoud', '19')] | soma [(('Sebastián Súria', 'Qatar SC'), 19), (('Younes Mahmoud', 'Al-Khor'), 19), (("Simba N'Diaye", 'Al-Shamal'), 18)]
+  2011/12: pacote [('Adriano', '19')] | soma [(('Adriano', 'El Jaish'), 18), (('Rodrigo Tabata', 'Al-Rayyan'), 17), (('Afonso Alves', 'Al-Rayyan'), 15)]
+  2012/13: pacote [('Sebastián Soria', '20')] | soma [(('Sebastián Soria', 'Al-Duhail'), 19), (('Nilmar', 'Al-Rayyan'), 14), (('Moumouni Dagano', 'Al-Sailiya'), 12)]
+  2013/14: pacote [('Dioko Kaluyituka', '22')] | soma [(('Dioko Kaluyituka', 'Al-Ahli de Doha'), 21), (('Sebastián Sáez', 'Al-Wakrah'), 18), (('Moumouni Dagano', 'Al-Sailiya'), 15)]
+  2014/15: pacote [('Dioko Kaluyituka', '25')] | soma [(('Dioko Kaluyituka', 'Al-Ahli de Doha'), 25), (('Hamdi Harbaoui', 'Qatar SC'), 21), (('Júlio César', 'Al-Khor'), 16)]
+  2015/16: pacote [('Abderrazak Hamdallah', '21'), ('Rodrigo Tabata', '21')] | soma [(('Rodrigo Tabata', 'Al-Rayyan'), 21), (('Abderrazak Hamdallah', 'El Jaish'), 21), (('Yahia Kébé', 'Al-Kharaitiyat'), 18)]
+  2016/17: pacote [('Youssef El Arabi', '24')] | soma [(('Baghdad Bounedjah', 'Al-Sadd'), 24), (('Youssef El Arabi', 'Al-Duhail'), 24), (('Rodrigo Tabata', 'Al-Rayyan'), 20)]
+  2017/18: pacote [('Youssef El Arabi', '26')] | soma [(('Youssef El Arabi', 'Al-Duhail'), 26), (('Youssef Msakni', 'Al-Duhail'), 25), (('Abderrazak Hamdallah', 'Al-Rayyan'), 18)]
+  2018/19: pacote [('Baghdad Bounedjah', '39')] | soma [(('Baghdad Bounedjah', 'Al-Sadd'), 39), (('Akram Afif', 'Al-Sadd'), 26), (('Youssef El Arabi', 'Al-Duhail'), 26)]
+  2019/20: pacote [('Yacine Brahimi', '15'), ('Akram Afif', '15')] | soma [(('Akram Afif', 'Al-Sadd'), 15), (('Yacine Brahimi', 'Al-Rayyan'), 15), (('Baghdad Bounedjah', 'Al-Sadd'), 14)]
+  2020/21: pacote [('Baghdad Bounedjah', '21')] | soma [(('Baghdad Bounedjah', 'Al-Sadd'), 21), (('Santi Cazorla', 'Al-Sadd'), 13), (('Dudu', 'Al-Duhail'), 13)]
+  2021/22: pacote [('Michael Olunga', '24')] | soma [(('Michael Olunga', 'Al-Duhail'), 22), (('André Ayew', 'Al-Sadd'), 15), (('Baghdad Bounedjah', 'Al-Sadd'), 13)]
+  2022/23: pacote [('Michael Olunga', '22')] | soma [(('Michael Olunga', 'Al-Duhail'), 22), (('Omar Al-Somah', 'Al-Arabi de Doha'), 19), (('Gelson Dala', 'Al-Wakrah'), 15)]
+  2023/24: pacote [('Akram Afif', '26')] | soma [(('Akram Afif', 'Al-Sadd'), 26), (('Yacine Brahimi', 'Al-Gharafa'), 21), (('Róger Guedes', 'Al-Rayyan'), 19)]
+  2024/25: pacote [('Róger Guedes', '21')] | soma [(('Róger Guedes', 'Al-Rayyan'), 21), (('Baghdad Bounedjah', 'Al-Shamal'), 18), (('Rafa Mujica', 'Al-Sadd'), 18)]
+  2025/26: pacote [('Róger Guedes', '21')] | soma [(('Róger Guedes', 'Al-Rayyan'), 21), (('João Pedro', 'Qatar SC'), 15), (('Akram Afif', 'Al-Sadd'), 14)]

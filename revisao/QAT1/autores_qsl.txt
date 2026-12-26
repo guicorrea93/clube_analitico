@@ -1,0 +1,53 @@
+2011/12 {'sem par': 2, 'igual': 16, '+1': 1, '-1': 1}
+     ('Adriano Ferreiramartins', 'El Jaish', 19, 'sem par no transfermarkt')
+     ('Dejano Moumuli Peili', 'Al-Duhail', 12, 'sem par no transfermarkt')
+2012/13 {'-1': 4, 'igual': 9, 'sem par': 6, 'dif>1': 1}
+     ('Dejano Moumuli Peili', 'Al-Sailiya', 13, 'sem par no transfermarkt')
+     ('Tabata', 'Al-Rayyan', 13, 'Rodrigo Tabata', 11)
+     ('Raul Gonzalez Blanco', 'Al-Sadd', 9, 'sem par no transfermarkt')
+     ('Alain Dioko', 'Al-Kharaitiyat', 9, 'sem par no transfermarkt')
+     ('Adriano Ferreiramartins', 'El Jaish', 7, 'sem par no transfermarkt')
+     ('Evraldo De Pereira (Cabore)', 'Umm Salal', 7, 'sem par no transfermarkt')
+     ('Alex Raphael Meschini', 'Al-Gharafa', 6, 'sem par no transfermarkt')
+2013/14 {'sem par': 4, 'igual': 8, '-1': 6, 'dif>1': 1, '+1': 1}
+     ('Alain Dioko', 'Al-Ahli de Doha', 22, 'sem par no transfermarkt')
+     ('Dejano Moumuli Peili', 'Al-Sailiya', 15, 'sem par no transfermarkt')
+     ('Mashael Abdulla', 'Al-Ahli de Doha', 12, 'Meshaal Abdullah', 9)
+     ('Anderson Luis Carvalho', 'Al-Gharafa', 10, 'sem par no transfermarkt')
+     ('Lunga Yves Diba', 'Al-Sailiya', 8, 'sem par no transfermarkt')
+2014/15 {'igual': 14, '-1': 3, '+1': 2, 'dif>1': 1}
+     ('Abdulrahman AlHarazi', 'Al-Sailiya', 9, 'Abdulrahman Al-Harazi', 7)
+2015/16 {'igual': 14, 'dif>1': 2, '+1': 2, 'sem par': 2}
+     ('Jorge Sebastian Saez', 'Al-Wakrah', 17, 'Sebastián Sáez', 15)
+     ('Luiz Guilherme Silva', 'Al-Sadd', 11, 'sem par no transfermarkt')
+     ('Hassan Al Haydous', 'Al-Sadd', 11, 'Hassan Al-Haydos', 9)
+     ('Alain Dioko', 'Al-Duhail', 10, 'sem par no transfermarkt')
+2016/17 {'igual': 14, '+1': 1, 'dif>1': 1, '-1': 4}
+     ('Yannick Latte', 'Umm Salal', 15, 'Yannick Sagbo', 13)
+2017/18 {'igual': 18, 'dif>1': 2}
+     ('Wesley Sneijder', 'Al-Gharafa', 9, 'Wesley Sneijder', 7)
+     ('Mohamed Salah Elneel', 'Al-Markhiya', 8, 'Mohamed Salah Al-Neel', 6)
+2018/19 {'igual': 15, '+1': 1, '-1': 3, 'sem par': 1}
+     ('Vazquez Vlaudio', 'Al-Shahania', 8, 'sem par no transfermarkt')
+2019/20 {'igual': 15, '+1': 1, '-1': 1, 'sem par': 3}
+     ('Abel mathias Platero', 'Al-Ahli de Doha', 7, 'sem par no transfermarkt')
+     ('Lasogga Pierre Michelle', 'Al-Arabi de Doha', 7, 'sem par no transfermarkt')
+     ('Edmilson Junior', 'Al-Arabi de Doha', 6, 'sem par no transfermarkt')
+2020/21 {'igual': 14, 'sem par': 1, 'dif>1': 3, '-1': 2}
+     ('Eduardo Pereira Rodrigues', 'Al-Duhail', 14, 'sem par no transfermarkt')
+     ('Jonathan Kodjia', 'Al-Gharafa', 11, 'Jonathan Kodjia', 9)
+     ('Nam Tae-Hee', 'Al-Sadd', 7, 'Tae-hee Nam', 5)
+     ('AlMoez Ali', 'Al-Duhail', 6, 'Almoez Ali', 4)
+2021/22 {'dif>1': 1, 'igual': 15, '-1': 3, 'sem par': 1}
+     ('Michael Olunga', 'Al-Duhail', 24, 'Michael Olunga', 22)
+     ('Sofiane Hanni', 'Al-Arabi de Doha', 6, 'sem par no transfermarkt')
+2022/23 {'igual': 17, 'dif>1': 1, '-1': 2}
+     ('Sergio Carlos', 'Al-Sailiya', 11, 'Sergio Vittor', 1)
+2023/24 {'igual': 17, '-1': 3}
+2024/25 {'igual': 17, 'dif>1': 3}
+     ('Julian Draxler', 'Al-Ahli de Doha', 10, 'Julian Draxler', 12)
+     ('Erik Expósito', 'Al-Ahli de Doha', 9, 'Erik Expósito', 7)
+     ('Mohamad Omar', 'Al-Shamal', 8, 'Mohamed Manai', 1)
+2025/26 {'igual': 16, '-1': 3, 'dif>1': 1}
+     ('Roberto Firmino', 'Al-Sadd', 13, 'Roberto Firmino', 10)
+total {'sem par': 20, 'igual': 219, '+1': 9, '-1': 35, 'dif>1': 17}

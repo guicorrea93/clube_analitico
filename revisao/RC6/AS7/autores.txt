@@ -1,0 +1,41 @@
+===== aus-1 (ad8f8620b) gols 19001 cartões 11503
+fontes dos gols: [('ozfootball', 10313), ('transfermarkt', 7829), ('ESPN', 593), ('RSSSF', 266)]
+tipos: [('normal', 17207), ('penalti', 1317), ('contra', 477)]
+fontes dos cartões: [('ESPN', 11503)]; cores [('amarelo', 10919), ('vermelho', 584)]
+gols com partida inexistente: 0; cartões com partida inexistente: 0
+gols com clube fora do jogo: 0 []
+cartões com clube fora do jogo: 0 []
+jogos com autores: 6261; soma bate 6261; difere 0
+  difere por temporada (prefixo do id): []
+autores em jogos com resultado_especial: 0 []
+nomes de autor suspeitos: 0 []
+nomes de cartão suspeitos: 4 [('Adam D&apos;Apuzzo', 19), ('- Fabio', 12), ('David D&apos;Apuzzo', 2), ('- Andrezinho', 1)]
+gols com minuto estranho: 1 [('199394-0036', '0')]; sem minuto 1
+cartões com minuto estranho: 0 []; sem minuto 0
+gol repetido (jogo, jogador, minuto): 4 [('1984-0034', 'Egan', '78', ''), ('1984-0034', 'Yzendoorn', '89', ''), ('199293-0065', 'McMullen', '81', ''), ('199394-0178', 'Vanis', '75', '')]
+cartão repetido: 87 [('200607-0065', 'Mark Rudan', '27', 'vermelho'), ('200607-0065', 'Simon Colosimo', '30', 'amarelo'), ('200607-0082', 'Ufuk Talay', '82', 'amarelo'), ('200708-0006', 'Bobby Petta', '45', 'amarelo'), ('200708-0026', 'Steve Corica', '24', 'vermelho'), ('200708-0026', 'Grant Brebner', '36', 'amarelo'), ('200708-0026', 'Juninho', '63', 'amarelo'), ('200708-0026', 'Alex Brosque', '76', 'amarelo'), ('200708-0026', 'Mark Rudan', '90', 'amarelo'), ('200708-0026', 'Archie Thompson', '90', 'amarelo')]
+jogador de cartão nos 2 clubes no mesmo jogo: []
+autor (não contra) nos 2 clubes no mesmo jogo: [('1984-0034', 'Egan'), ('1984-0034', 'Yzendoorn'), ('199293-0065', 'McMullen'), ('199394-0178', 'Vanis')]
+autor com gols por 3+ clubes na mesma temporada: 4 [(('1984', 'Brown'), ['Brunswick Zebras', 'Marconi Stallions', 'South Melbourne', 'West Adelaide']), (('1985', 'Campbell'), ['Green Gully', 'Melbourne Knights', 'Penrith City']), (('1988', 'Stewart'), ['APIA Leichhardt', 'Brisbane Lions', 'Preston Lions']), (('1992/93', 'Brown'), ['Brisbane Strikers', 'Newcastle Breakers', 'West Adelaide'])]
+autor com gols por 2 clubes na mesma temporada: 99 (ex.: [(('1984', 'Jones'), ['Canberra City', 'Newcastle Rosebud United']), (('1984', 'Yzendoorn'), ['Footscray JUST', 'South Melbourne']), (('1984', 'Boden'), ['Hakoah Sydney City East', 'Sydney United']), (('1984', 'Egan'), ['Footscray JUST', 'South Melbourne']), (('1984', 'Campbell'), ['Melbourne Knights', 'Preston Lions']), (('1984', 'Lewis'), ['Green Gully', 'South Melbourne']), (('1984', 'Hunter'), ['Brisbane Lions', 'Penrith City']), (('1984', "O'Connor"), ['Blacktown City', 'Hakoah Sydney City East'])])
+
+===== uzb-1 (75e72a94e) gols 16264 cartões 6108
+fontes dos gols: [('RSSSF', 10030), ('transfermarkt', 4746), ('site da liga (pfl.uz)', 1488)]
+tipos: [('normal', 14648), ('penalti', 1327), ('contra', 289)]
+fontes dos cartões: [('site da liga (pfl.uz)', 6108)]; cores [('amarelo', 5779), ('vermelho', 329)]
+gols com partida inexistente: 0; cartões com partida inexistente: 0
+gols com clube fora do jogo: 0 []
+cartões com clube fora do jogo: 0 []
+jogos com autores: 5517; soma bate 5517; difere 0
+  difere por temporada (prefixo do id): []
+autores em jogos com resultado_especial: 0 []
+nomes de autor suspeitos: 2 [('Ni', 25), ('Jasur Hasanov jr.', 1)]
+nomes de cartão suspeitos: 1 [('Jasur Hasanov jr.', 7)]
+gols com minuto estranho: 0 []; sem minuto 11
+cartões com minuto estranho: 0 []; sem minuto 1
+gol repetido (jogo, jogador, minuto): 1 [('2017-0003', 'Jamshid Iskanderov', '74', '')]
+cartão repetido: 13 [('2020-0109', 'Bobirjon Akbarov', '49', 'vermelho'), ('2020-0126', 'Farxod Miraxmatov', '86', 'vermelho'), ('2020-0129', 'Shohnazar Norbekov', '33', 'vermelho'), ('2021-0009', 'Muzaffarjon Muzaffarov', '31', 'amarelo'), ('2021-0013', 'Jahongir Ahmadov', '89', 'amarelo'), ('2021-0025', 'Zohid Abdullaev', '30', 'amarelo'), ('2021-0133', 'Pavel Zabelin', '90', 'amarelo'), ('2021-0149', 'Oleg Tolmasov', '65', 'amarelo'), ('2022-0011', 'Oybek Qilichev', '56', 'amarelo'), ('2022-0048', 'Sunnatulloh Hamidjonov', '59', 'amarelo')]
+jogador de cartão nos 2 clubes no mesmo jogo: []
+autor (não contra) nos 2 clubes no mesmo jogo: []
+autor com gols por 3+ clubes na mesma temporada: 9 [(('1999', 'Qurbonov'), ['Dustlik', 'Kokand', 'Yangiyer']), (('1999', 'Durmanov'), ['Navbahor Namangan', 'Neftchi Fergana', 'Surkhon Termez']), (('2000', 'Bazarov'), ['Dinamo Samarqand', 'Dustlik', 'Surkhon Termez']), (('2000', 'Kurbanov'), ['Angren', 'Dustlik', 'Kokand', 'Pakhtakor']), (('2000', 'Abdullayev'), ['Andijon', 'Guliston', 'Nasaf', 'Orol Nukus']), (('2000', 'Sultanov'), ['Angren', 'Khorazm', 'Nasaf']), (('2000', 'Nazarov'), ['Navbahor Namangan', 'Pakhtakor', 'Surkhon Termez']), (('2000', 'Jurayev'), ['Navbahor Namangan', 'Qizilqum', 'Sogdiana Jizzakh']), (('2000', 'Akbarov'), ['Andijon', 'Sogdiana Jizzakh', 'Surkhon Termez'])]
+autor com gols por 2 clubes na mesma temporada: 219 (ex.: [(('1992', 'Oleg Sinelobov'), ['Bukhara', 'Pakhtakor']), (('1992', 'Sobir Xodiyev'), ['Pakhtakor', 'Traktor Tashkent']), (('1992', "Yorpo'lat Yoraliyev"), ['Sogdiana Jizzakh', 'Surkhon Termez']), (('1992', 'Shuhrat Xolmirzayev'), ['MHSK', 'Traktor Tashkent']), (('1992', 'Furqat Esonboyev'), ['Andijon', 'Kimyogar Olmaliq']), (('1992', 'Igor Putskov'), ['Sogdiana Jizzakh', 'Surkhon Termez']), (('1992', 'Pyotr Ageyev'), ['Kokand', 'Neftchi Fergana']), (('1992', 'Igor Ivanov'), ['Bukhara', 'Kimyogar Olmaliq'])])

@@ -1,0 +1,10 @@
+jogos 1984: 350; Liga 336; outras fases Counter({'Eliminatória': 4, 'Semifinal maior': 2, 'Semifinal menor': 2, 'Preliminar da Grand Final': 2, 'Decisão da conferência': 2, 'Final': 2})
+tabela calculada = RSSSF em 24 de 24 clubes
+pares mandante-visitante repetidos: [('APIA Leichhardt', 'Marconi Stallions'), ('Blacktown City', 'Hakoah Sydney City East'), ('Canberra City', 'Wollongong Wolves'), ('Parramatta FC', 'Sydney United'), ('St George', 'Sydney Olympic'), ('Brisbane City', 'Brisbane Lions'), ('Brunswick Zebras', 'Melbourne Knights'), ('Preston Lions', 'Footscray JUST'), ('South Melbourne', 'Heidelberg United'), ('Sunshine George Cross', 'Green Gully')]
+jogos entre conferências: 64
+sem data: 0; clube 2 jogos no dia: []
+datas min/max: 1984-03-04 1984-10-07
+por rodada: [(1, 12), (2, 12), (3, 12), (4, 12), (5, 12), (6, 12), (7, 12), (8, 12), (9, 12), (10, 12), (11, 12), (12, 12), (13, 12), (14, 12), (15, 12), (16, 12), (17, 12), (18, 12), (19, 12), (20, 12), (21, 12), (22, 12), (23, 12), (24, 12), (25, 12), (26, 12), (27, 12), (28, 12)]
+jogos de 1984 com autores: 302; soma bate 302; difere 0 []
+fase final: base 14 (1984-0001..1984-0014), commit 14 (1984-0337..1984-0350); iguais (fase, data, clubes, placar, pênaltis, obs): True
+ids: 1984-0001->1984-0337, 1984-0002->1984-0338, 1984-0003->1984-0339, 1984-0004->1984-0340, 1984-0005->1984-0341, 1984-0006->1984-0342, 1984-0007->1984-0343, 1984-0008->1984-0344, 1984-0009->1984-0345, 1984-0010->1984-0346, 1984-0011->1984-0347, 1984-0012->1984-0348, 1984-0013->1984-0349, 1984-0014->1984-0350

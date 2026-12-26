@@ -1,0 +1,35 @@
+1984: jogos 114, na ko 0; {'ko sem casar': 114}
+1985: jogos 84, na ko 84; {'igual': 75, 'ko muda': 3, 'sem rodada hoje, ko dá': 6}
+1986: jogos 62, na ko 0; {'ko sem casar': 62}
+1987: jogos 80, na ko 80; {'igual': 6, 'sem rodada hoje, ko dá': 44, 'ko muda': 27, 'ko sem casar': 1, 'sem placar': 2}
+1988: jogos 60, na ko 60; {'igual': 3, 'sem rodada hoje, ko dá': 31, 'ko muda': 26}
+1989: jogos 120, na ko 120; {'igual': 108, 'ko muda': 2, 'sem rodada hoje, ko dá': 10}
+1990: jogos 90, na ko 90; {'igual': 70, 'ko sem casar': 1, 'sem rodada hoje, ko dá': 12, 'ko muda': 7}
+1991: jogos 120, na ko 120; {'igual': 42, 'sem rodada hoje, ko dá': 49, 'ko muda': 29}
+1992: jogos 90, na ko 90; {'igual': 60, 'ko muda': 14, 'sem rodada hoje, ko dá': 16}
+1993: jogos 90, na ko 90; {'igual': 75, 'sem rodada hoje, ko dá': 10, 'ko muda': 5}
+1994: jogos 105, na ko 105; {'igual': 6, 'sem rodada hoje, ko dá': 54, 'ko muda': 45}
+1995: jogos 115, na ko 0; {'ko sem casar': 115}
+1996: jogos 146, na ko 0; {'ko sem casar': 146}
+1997: jogos 90, na ko 90; {'igual': 72, 'ko muda': 3, 'sem rodada hoje, ko dá': 15}
+1998: jogos 95, na ko 90; {'igual': 84, 'sem rodada hoje, ko dá': 6, 'ko sem casar': 5}
+1999: jogos 140, na ko 135; {'igual': 105, 'sem rodada hoje, ko dá': 18, 'ko muda': 12, 'ko sem casar': 5}
+2000: jogos 140, na ko 135; {'igual': 102, 'sem rodada hoje, ko dá': 22, 'ko muda': 11, 'ko sem casar': 5}
+      transfermarkt (135 jogos): {'ko = transfermarkt': 96, 'sem casar': 39}; rodada de hoje: {'pacote = transfermarkt': 70, 'pacote ≠ transfermarkt': 10}
+2001: jogos 135, na ko 135; {'igual': 127, 'sem rodada hoje, ko dá': 4, 'ko muda': 4}
+2002: jogos 135, na ko 135; {'igual': 84, 'sem rodada hoje, ko dá': 47, 'ko muda': 4}
+2003: jogos 264, na ko 264; {'igual': 166, 'sem rodada hoje, ko dá': 83, 'ko muda': 15}
+      transfermarkt (264 jogos): {'ko = transfermarkt': 264}; rodada de hoje: {'pacote = transfermarkt': 166, 'pacote ≠ transfermarkt': 15}
+2004: jogos 160, na ko 0; {'ko sem casar': 160}
+2005: jogos 160, na ko 0; {'ko sem casar': 160}
+2006: jogos 186, na ko 0; {'ko sem casar': 186}
+      transfermarkt (6 jogos): {}; rodada de hoje: {}
+2007: jogos 188, na ko 0; {'ko sem casar': 188}
+2008: jogos 188, na ko 182; {'igual': 182, 'ko sem casar': 6}
+2009: jogos 216, na ko 210; {'igual': 29, 'sem rodada hoje, ko dá': 104, 'ko muda': 77, 'ko sem casar': 6}
+      transfermarkt (210 jogos): {'ko = transfermarkt': 210}; rodada de hoje: {'pacote = transfermarkt': 29, 'pacote ≠ transfermarkt': 77}
+2010: jogos 216, na ko 210; {'igual': 36, 'sem rodada hoje, ko dá': 76, 'ko muda': 98, 'ko sem casar': 6}
+2011: jogos 246, na ko 242; {'igual': 224, 'sem rodada hoje, ko dá': 14, 'ko muda': 2, 'ko sem casar': 6}
+2012: jogos 352, na ko 0; {'ko sem casar': 352}
+      transfermarkt (240 jogos): {}; rodada de hoje: {'pacote = transfermarkt': 221, 'pacote ≠ transfermarkt': 2}
+TOTAL 1984-2012: {'ko sem casar': 1524, 'igual': 1656, 'ko muda': 384, 'sem rodada hoje, ko dá': 621, 'sem placar': 2}

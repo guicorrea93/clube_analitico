@@ -1,0 +1,13 @@
+{'jogos': 56, 'minutos iguais': 49, 'gols': 166, 'sobrenome igual': 156}
+200506-0018 Brisbane Roar 1-3 Sydney FC (Counter({'transfermarkt': 4})): pacote [(5, 'coric'), (51, 'timpa'), (67, 'coric'), (72, 'mcfly')] | wiki [(5, 'coric'), (50, 'timpa'), (67, 'coric'), (68, 'mcfly')]
+200506-0040 Sydney FC 1-1 Newcastle Jets (Counter({'transfermarkt': 2})): pacote [(71, 'carne'), (79, 'milic')] | wiki [(73, 'carne'), (77, 'milic')]
+200506-0047 Central Coast Mariners 1-2 Adelaide United (Counter({'transfermarkt': 3})): pacote [(12, 'hutch'), (85, 'dodd'), (90, 'ferna')] | wiki [(12, 'hutch'), (85, 'dodd'), (90, 'rech')]
+200506-0056 Adelaide United 3-2 Sydney FC (Counter({'transfermarkt': 5})): pacote [(4, 'ferna'), (14, 'veart'), (33, 'miura'), (76, 'miura'), (84, 'ferna')] | wiki [(4, 'rech'), (14, 'veart'), (33, 'miura'), (76, 'miura'), (84, 'rech')]
+200506-0062 New Zealand Knights 2-2 Sydney FC (Counter({'transfermarkt': 4})): pacote [(3, 'devin'), (6, 'carne'), (45, 'yorke'), (86, 'brock')] | wiki [(3, 'devin'), (6, 'veart'), (45, 'yorke'), (86, 'brock')]
+200506-0064 Adelaide United 4-2 Brisbane Roar (Counter({'ESPN': 6})): pacote [(11, 'brosq'), (29, 'veart'), (30, 'qu'), (40, 'ferna'), (63, 'ferna'), (83, 'baird')] | wiki [(11, 'brosq'), (29, 'veart'), (30, 'qu'), (40, 'rech'), (63, 'rech'), (83, 'baird')]
+200506-0075 Brisbane Roar 2-1 Sydney FC (Counter({'ESPN': 3})): pacote [(61, 'brosq'), (70, 'brosq'), (87, 'petro')] | wiki [(60, 'brosq'), (70, 'brosq'), (85, 'petro')]
+200506-0080 Perth Glory 1-2 Sydney FC (Counter({'transfermarkt': 3})): pacote [(14, 'rudan'), (23, 'zadko'), (55, 'despo')] | wiki [(14, 'rudan'), (23, 'zadko'), (53, 'despo')]
+200506-0081 Sydney FC 2-1 Adelaide United (Counter({'ESPN': 3})): pacote [(48, 'yorke'), (50, 'qu'), (71, 'cecco')] | wiki [(48, 'yorke'), (71, 'cecco'), (90, 'qu')]
+200506-0088 Sydney FC 2-1 Adelaide United (Counter({'RSSSF': 3})): pacote [(29, 'petro'), (60, 'sheng'), (76, 'rudan')] | wiki [(29, 'petro'), (60, 'qu'), (76, 'rudan')]
+200708-0031 Newcastle Jets 2-1 Wellington Phoenix (Counter({'ESPN': 3})): pacote [(17, 'holla'), (40, 'griff'), (45, 'old')] | wiki [(17, 'holla'), (40, 'griff'), (90, 'old')]
+200708-0033 Newcastle Jets 1-1 Brisbane Roar (Counter({'ESPN': 2})): pacote [(1, 'kruse'), (47, 'griff')] | wiki [(1, 'kruse'), (49, 'griff')]

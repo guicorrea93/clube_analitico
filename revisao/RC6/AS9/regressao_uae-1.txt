@@ -1,0 +1,384 @@
+######## uae-1  base e0afcd3af -> commit c7c6d4385
+  edicoes: 53 -> 53
+  partidas: 4581 -> 4581
+  gols: 3158 -> 11693
+  cartoes: 0 -> 5209
+  artilheiros: 5 -> 22
+  classificacao_final: 528 -> 528
+  clubes: 23 -> 23
+
+  == edições (campos mudados)
+  2008/09: observacao: 'Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2)' -> 'Al-Wahda de Abu Dhabi x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 1-1 Al-Wahda de Abu Dhabi em 2008-09-19); Al-Shabab de Dubai x Al-Wasl: placar da RSSSF (o ogol dá 3-2); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 92, a 1 dia em 11 e a 2 ou 3 dias em 3 (o pacote fica com as suas); 26 data(s) do ogol trocadas pela do site, igual à da RSSSF'
+  2009/10: observacao: 'Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0)' -> 'Ajman x Al-Dhafra: mando corrigido (o ogol dá Al-Dhafra 1-4 Ajman); Al-Shabab de Dubai x Al-Jazira: mando corrigido (o ogol dá Al-Jazira 2-1 Al-Shabab de Dubai); Sharjah x Emirates Club: mando corrigido (o ogol dá Emirates Club 1-1 Sharjah); Al-Nasr de Dubai x Al-Ain: mando corrigido (o ogol dá Al-Ain 2-0 Al-Nasr de Dubai); Baniyas x Al-Wasl: mando corrigido (o ogol dá Al-Wasl 1-2 Baniyas); Emirates Club x Al-Wasl: placar da RSSSF (o ogol dá 4-0); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 120, a 1 dia em 8 e a 2 ou 3 dias em 0 (o pacote fica com as suas)'
+  2010/11: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 132 jogos; artilheiro: a soma dos gols com autor dá 18 a André Senghor; a ficha da Wikipédia en dá André Senghor, 16'
+  2011/12: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 131, a 1 dia em 0 e a 2 ou 3 dias em 1 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 127 jogos; 2 sem o jogo ou com outro placar; 3 em que os gols não somam o placar; artilheiro: a soma dos gols com autor dá 19 a Asamoah Gyan; a ficha da Wikipédia en dá Asamoah Gyan, 22'
+  2012/13: observacao: '1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 180 jogos; 1 em que os gols não somam o placar'
+  2013/14: observacao: '1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 179 jogos; 1 sem o jogo ou com outro placar; 1 em que os gols não somam o placar'
+  2014/15: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 182 jogos'
+  2015/16: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 181 jogos; 1 em que os gols não somam o placar'
+  2016/17: observacao: '3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 180, a 1 dia em 2 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 182 jogos; artilheiro: a soma dos gols com autor dá 31 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 33'
+  2017/18: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 132, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); transfermarkt (rodadas): autores dos gols em 132 jogos'
+  2018/19: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 138 (onde todos têm o clube)'
+  2020/21: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube); artilheiro: a soma dos gols com autor dá 24 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 25'
+  2021/22: observacao: '1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '1 jogo(s) que faltam no ogol entraram pela RSSSF; 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube)'
+  2022/23: observacao: '1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 172 (onde todos têm o clube); artilheiro: a soma dos gols com autor dá 27 a Ali Mabkhout e Laba Kodjo; a ficha da Wikipédia en dá Kodjo Laba, 28'
+  2023/24: observacao: '28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '28 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 154, a 1 dia em 19 e a 2 ou 3 dias em 9 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube); artilheiro: a soma dos gols com autor dá 18 a Omar Khribin; a ficha da Wikipédia en dá Omar Khribin, 19'
+  2024/25: observacao: '4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte)' -> '4 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte); site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 178, a 1 dia em 4 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 175 (onde todos têm o clube)'
+  2025/26: observacao: '' -> 'site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas); site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 171 (onde todos têm o clube)'
+
+  == classificação final (linhas mudadas)
+  ('1998/99', 'Sharjah'): gols_contra: '58' -> '60' | observacao: '' -> 'a tabela da RSSSF (e a da Wikipédia en, cópia dela) dá 58 gols contra, mas soma 657 gols pró e 655 contra; os 198 jogos da RSSSF dão 60, e os outros 11 clubes fecham com a tabela: erro de digitação na tabela (pendências de fonte, 25/12/2026)'
+
+  == clubes (linhas mudadas)
+
+  == artilheiros (novos / sumidos / mudados)
+  ('2010/11', 'André Senghor'): None -> ('Baniyas', '18', 'soma dos gols com autor (445 de 445)')
+  ('2011/12', 'Asamoah Gyan'): None -> ('Al-Ain', '19', 'soma dos gols com autor (431 de 449)')
+  ('2012/13', 'Asamoah Gyan'): None -> ('Al-Ain', '31', 'soma dos gols com autor (628 de 634)')
+  ('2013/14', 'Asamoah Gyan'): None -> ('Al-Ain', '29', 'soma dos gols com autor (564 de 571)')
+  ('2014/15', 'Mirko Vučinić'): None -> ('Al-Jazira', '25', 'soma dos gols com autor (562 de 562)')
+  ('2015/16', 'Sebastián Tagliabúe'): None -> ('Al-Wahda de Abu Dhabi', '25', 'soma dos gols com autor (568 de 573)')
+  ('2016/17', 'Ali Mabkhout'): None -> ('Al-Jazira', '31', 'soma dos gols com autor (571 de 571)')
+  ('2017/18', 'Marcus Berg'): None -> ('Al-Ain', '25', 'soma dos gols com autor (394 de 394)')
+  ('2018/19', 'S. Tagliabúe'): None -> ('Al-Wahda de Abu Dhabi', '27', 'soma dos gols com autor (644 de 644)')
+  ('2019/20', 'Laba Kodjo'): None -> ('Al-Ain', '19', 'soma dos gols com autor (385 de 385)')
+  ('2020/21', 'Ali Mabkhout'): None -> ('Al-Jazira', '24', 'soma dos gols com autor (564 de 567)')
+  ('2021/22', 'Laba Kodjo'): None -> ('Al-Ain', '26', 'soma dos gols com autor (516 de 519)')
+  ('2022/23', 'Ali Mabkhout'): None -> ('Al-Jazira', '27', 'soma dos gols com autor (548 de 551)')
+  ('2022/23', 'Laba Kodjo'): None -> ('Al-Ain', '27', 'soma dos gols com autor (548 de 551)')
+  ('2023/24', 'Omar Khribin'): None -> ('Al-Wahda de Abu Dhabi', '18', 'soma dos gols com autor (620 de 623)')
+  ('2024/25', 'Laba Kodjo'): None -> ('Al-Ain', '20', 'soma dos gols com autor (582 de 582)')
+  ('2025/26', 'Laba Kodjo'): None -> ('Al-Ain', '25', 'soma dos gols com autor (513 de 513)')
+
+  == partidas por id
+  ids sumidos 0: []
+  ids novos 0: []
+  ids que mudaram de jogo (temporada/clubes): 13 ['2009-0075', '2009-0076', '2009-0077', '2009-0078', '2009-0080', '2009-0081', '2009-0082', '2009-0083', '2009-0097', '2009-0098', '2009-0099', '2009-0100', '2009-0101']
+  campo estadio: 1092 jogos; por temporada: 2020/21:182, 2021/22:182, 2022/23:182, 2023/24:182, 2024/25:182, 2025/26:182
+      2021-0001 Al-Wahda de Abu Dhabi x Hatta: '' -> 'Al Nahyan Stadium'
+      2021-0002 Al-Dhafra x Ajman: '' -> 'Hamdan Bin Zayed Stadium'
+      2021-0003 Al-Wasl x Baniyas: '' -> 'Zabeel Stadium'
+      2021-0004 Al-Fujairah x Sharjah: '' -> 'Fujairah Stadium'
+      2021-0005 Ittihad Kalba x Shabab Al-Ahli: '' -> 'Kalba Stadium'
+      2021-0006 Al-Ain x Khor Fakkan: '' -> 'Hazza bin Zayed Stadium'
+      2021-0007 Al-Nasr de Dubai x Al-Jazira: '' -> 'Al Maktoum Stadium'
+      2021-0008 Hatta x Al-Wasl: '' -> 'Hamdan Bin Rashid Al Maktoum Stadium'
+  campo observacao: 209 jogos; por temporada: 1997/98:125, 1999/00:52, 2008/09:27, 2009/10:5
+      1998-0001 Al-Wasl x Sharjah: '' -> 'data entre 11 e 15/09 (a página dá só o intervalo)'
+      1998-0002 Baniyas x Al-Wahda de Abu Dhabi: '' -> 'data entre 11 e 15/09 (a página dá só o intervalo)'
+      1998-0003 Shabab Al-Ahli x Ittihad Kalba: '' -> 'data entre 11 e 15/09 (a página dá só o intervalo)'
+      1998-0004 Al-Jazira x Al-Nasr de Dubai: '' -> 'data entre 11 e 15/09 (a página dá só o intervalo)'
+      1998-0005 Al-Shabab de Dubai x Al-Ain: '' -> 'data entre 11 e 15/09 (a página dá só o intervalo)'
+      1998-0006 Al-Nasr de Dubai x Al-Wasl: '' -> 'data entre 18 e 20/09 (a página dá só o intervalo)'
+      1998-0007 Sharjah x Ittihad Kalba: '' -> 'data entre 18 e 20/09 (a página dá só o intervalo)'
+      1998-0008 Al-Wahda de Abu Dhabi x Al-Ain: '' -> 'data entre 18 e 20/09 (a página dá só o intervalo)'
+  campo data: 204 jogos; por temporada: 1997/98:125, 1999/00:52, 2008/09:27
+      1998-0001 Al-Wasl x Sharjah: '1997-09-11' -> ''
+      1998-0002 Baniyas x Al-Wahda de Abu Dhabi: '1997-09-11' -> ''
+      1998-0003 Shabab Al-Ahli x Ittihad Kalba: '1997-09-11' -> ''
+      1998-0004 Al-Jazira x Al-Nasr de Dubai: '1997-09-11' -> ''
+      1998-0005 Al-Shabab de Dubai x Al-Ain: '1997-09-11' -> ''
+      1998-0006 Al-Nasr de Dubai x Al-Wasl: '1997-09-18' -> ''
+      1998-0007 Sharjah x Ittihad Kalba: '1997-09-18' -> ''
+      1998-0008 Al-Wahda de Abu Dhabi x Al-Ain: '1997-09-18' -> ''
+  campo mandante: 19 jogos; por temporada: 2008/09:14, 2009/10:5
+      2009-0006 Al-Wahda de Abu Dhabi x Al-Jazira: 'Al-Jazira' -> 'Al-Wahda de Abu Dhabi'
+      2009-0075 Al-Wahda de Abu Dhabi x Al-Wasl: 'Al-Nasr de Dubai' -> 'Al-Wahda de Abu Dhabi'
+      2009-0076 Al-Ain x Al-Dhafra: 'Ajman' -> 'Al-Ain'
+      2009-0077 Al-Nasr de Dubai x Al-Shaab: 'Al-Wahda de Abu Dhabi' -> 'Al-Nasr de Dubai'
+      2009-0078 Ajman x Shabab Al-Ahli: 'Al-Ain' -> 'Ajman'
+      2009-0080 Al-Wasl x Al-Jazira: 'Shabab Al-Ahli' -> 'Al-Wasl'
+      2009-0081 Al-Ain x Khor Fakkan: 'Al-Wasl' -> 'Al-Ain'
+      2009-0082 Al-Shaab x Ajman: 'Al-Ain' -> 'Al-Shaab'
+  campo visitante: 19 jogos; por temporada: 2008/09:14, 2009/10:5
+      2009-0006 Al-Wahda de Abu Dhabi x Al-Jazira: 'Al-Wahda de Abu Dhabi' -> 'Al-Jazira'
+      2009-0075 Al-Wahda de Abu Dhabi x Al-Wasl: 'Al-Shaab' -> 'Al-Wasl'
+      2009-0076 Al-Ain x Al-Dhafra: 'Shabab Al-Ahli' -> 'Al-Dhafra'
+      2009-0077 Al-Nasr de Dubai x Al-Shaab: 'Al-Wasl' -> 'Al-Shaab'
+      2009-0078 Ajman x Shabab Al-Ahli: 'Al-Dhafra' -> 'Shabab Al-Ahli'
+      2009-0080 Al-Wasl x Al-Jazira: 'Al-Wahda de Abu Dhabi' -> 'Al-Jazira'
+      2009-0081 Al-Ain x Khor Fakkan: 'Al-Jazira' -> 'Khor Fakkan'
+      2009-0082 Al-Shaab x Ajman: 'Khor Fakkan' -> 'Ajman'
+  campo gols_mandante: 14 jogos; por temporada: 2008/09:10, 2009/10:4
+      2009-0076 Al-Ain x Al-Dhafra: '1' -> '2'
+      2009-0078 Ajman x Shabab Al-Ahli: '2' -> '1'
+      2009-0080 Al-Wasl x Al-Jazira: '3' -> '0'
+      2009-0081 Al-Ain x Khor Fakkan: '0' -> '2'
+      2009-0083 Shabab Al-Ahli x Al-Wahda de Abu Dhabi: '2' -> '3'
+      2009-0097 Al-Nasr de Dubai x Al-Shabab de Dubai: '4' -> '2'
+      2009-0098 Al-Wahda de Abu Dhabi x Al-Dhafra: '2' -> '3'
+      2009-0099 Khor Fakkan x Shabab Al-Ahli: '0' -> '2'
+  campo fonte_id: 13 jogos; por temporada: 2008/09:13
+      2009-0075 Al-Wahda de Abu Dhabi x Al-Wasl: 'ogol:669828' -> 'ogol:669830'
+      2009-0076 Al-Ain x Al-Dhafra: 'ogol:669829' -> 'ogol:669831'
+      2009-0077 Al-Nasr de Dubai x Al-Shaab: 'ogol:669830' -> 'ogol:669828'
+      2009-0078 Ajman x Shabab Al-Ahli: 'ogol:669831' -> 'ogol:669829'
+      2009-0080 Al-Wasl x Al-Jazira: 'ogol:669833' -> 'ogol:669834'
+      2009-0081 Al-Ain x Khor Fakkan: 'ogol:669834' -> 'ogol:669835'
+      2009-0082 Al-Shaab x Ajman: 'ogol:669835' -> 'ogol:669836'
+      2009-0083 Shabab Al-Ahli x Al-Wahda de Abu Dhabi: 'ogol:669836' -> 'ogol:669833'
+  campo gols_visitante: 13 jogos; por temporada: 2008/09:9, 2009/10:4
+      2009-0076 Al-Ain x Al-Dhafra: '3' -> '2'
+      2009-0078 Ajman x Shabab Al-Ahli: '2' -> '3'
+      2009-0080 Al-Wasl x Al-Jazira: '0' -> '3'
+      2009-0081 Al-Ain x Khor Fakkan: '3' -> '1'
+      2009-0082 Al-Shaab x Ajman: '1' -> '0'
+      2009-0097 Al-Nasr de Dubai x Al-Shabab de Dubai: '1' -> '2'
+      2009-0099 Khor Fakkan x Shabab Al-Ahli: '5' -> '3'
+      2009-0100 Al-Jazira x Sharjah: '2' -> '1'
+
+  == placares, mandos e datas mudados (todos)
+  1998-0001 1997/98 Al-Wasl 1-1 Sharjah (1997-09-11, pen -) -> Al-Wasl 1-1 Sharjah (, pen -) | obs: data entre 11 e 15/09 (a página dá só o intervalo)
+  1998-0002 1997/98 Baniyas 1-3 Al-Wahda de Abu Dhabi (1997-09-11, pen -) -> Baniyas 1-3 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 11 e 15/09 (a página dá só o intervalo)
+  1998-0003 1997/98 Shabab Al-Ahli 0-0 Ittihad Kalba (1997-09-11, pen -) -> Shabab Al-Ahli 0-0 Ittihad Kalba (, pen -) | obs: data entre 11 e 15/09 (a página dá só o intervalo)
+  1998-0004 1997/98 Al-Jazira 1-1 Al-Nasr de Dubai (1997-09-11, pen -) -> Al-Jazira 1-1 Al-Nasr de Dubai (, pen -) | obs: data entre 11 e 15/09 (a página dá só o intervalo)
+  1998-0005 1997/98 Al-Shabab de Dubai 1-1 Al-Ain (1997-09-11, pen -) -> Al-Shabab de Dubai 1-1 Al-Ain (, pen -) | obs: data entre 11 e 15/09 (a página dá só o intervalo)
+  1998-0006 1997/98 Al-Nasr de Dubai 1-1 Al-Wasl (1997-09-18, pen -) -> Al-Nasr de Dubai 1-1 Al-Wasl (, pen -) | obs: data entre 18 e 20/09 (a página dá só o intervalo)
+  1998-0007 1997/98 Sharjah 5-1 Ittihad Kalba (1997-09-18, pen -) -> Sharjah 5-1 Ittihad Kalba (, pen -) | obs: data entre 18 e 20/09 (a página dá só o intervalo)
+  1998-0008 1997/98 Al-Wahda de Abu Dhabi 1-0 Al-Ain (1997-09-18, pen -) -> Al-Wahda de Abu Dhabi 1-0 Al-Ain (, pen -) | obs: data entre 18 e 20/09 (a página dá só o intervalo)
+  1998-0009 1997/98 Baniyas 2-1 Shabab Al-Ahli (1997-09-18, pen -) -> Baniyas 2-1 Shabab Al-Ahli (, pen -) | obs: data entre 18 e 20/09 (a página dá só o intervalo)
+  1998-0010 1997/98 Al-Shabab de Dubai 2-0 Al-Jazira (1997-09-18, pen -) -> Al-Shabab de Dubai 2-0 Al-Jazira (, pen -) | obs: data entre 18 e 20/09 (a página dá só o intervalo)
+  1998-0011 1997/98 Al-Wasl 1-1 Al-Shabab de Dubai (1997-09-25, pen -) -> Al-Wasl 1-1 Al-Shabab de Dubai (, pen -) | obs: data entre 25 e 26/09 (a página dá só o intervalo)
+  1998-0012 1997/98 Al-Jazira 2-0 Al-Wahda de Abu Dhabi (1997-09-25, pen -) -> Al-Jazira 2-0 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 25 e 26/09 (a página dá só o intervalo)
+  1998-0013 1997/98 Ittihad Kalba 1-4 Al-Nasr de Dubai (1997-09-25, pen -) -> Ittihad Kalba 1-4 Al-Nasr de Dubai (, pen -) | obs: data entre 25 e 26/09 (a página dá só o intervalo)
+  1998-0014 1997/98 Shabab Al-Ahli 1-4 Sharjah (1997-09-25, pen -) -> Shabab Al-Ahli 1-4 Sharjah (, pen -) | obs: data entre 25 e 26/09 (a página dá só o intervalo)
+  1998-0015 1997/98 Al-Ain 3-0 Baniyas (1997-09-25, pen -) -> Al-Ain 3-0 Baniyas (, pen -) | obs: data entre 25 e 26/09 (a página dá só o intervalo)
+  1998-0016 1997/98 Baniyas 1-2 Al-Jazira (1997-10-02, pen -) -> Baniyas 1-2 Al-Jazira (, pen -) | obs: data entre 2 e 3/10 (a página dá só o intervalo)
+  1998-0017 1997/98 Al-Nasr de Dubai 2-2 Sharjah (1997-10-02, pen -) -> Al-Nasr de Dubai 2-2 Sharjah (, pen -) | obs: data entre 2 e 3/10 (a página dá só o intervalo)
+  1998-0018 1997/98 Al-Ain 2-0 Shabab Al-Ahli (1997-10-02, pen -) -> Al-Ain 2-0 Shabab Al-Ahli (, pen -) | obs: data entre 2 e 3/10 (a página dá só o intervalo)
+  1998-0019 1997/98 Al-Shabab de Dubai 0-0 Ittihad Kalba (1997-10-02, pen -) -> Al-Shabab de Dubai 0-0 Ittihad Kalba (, pen -) | obs: data entre 2 e 3/10 (a página dá só o intervalo)
+  1998-0020 1997/98 Al-Wahda de Abu Dhabi 2-2 Al-Wasl (1997-10-02, pen -) -> Al-Wahda de Abu Dhabi 2-2 Al-Wasl (, pen -) | obs: data entre 2 e 3/10 (a página dá só o intervalo)
+  1998-0021 1997/98 Shabab Al-Ahli 2-1 Al-Nasr de Dubai (1997-10-09, pen -) -> Shabab Al-Ahli 2-1 Al-Nasr de Dubai (, pen -) | obs: data entre 9 e 10/10 (a página dá só o intervalo)
+  1998-0022 1997/98 Sharjah 4-1 Al-Shabab de Dubai (1997-10-09, pen -) -> Sharjah 4-1 Al-Shabab de Dubai (, pen -) | obs: data entre 9 e 10/10 (a página dá só o intervalo)
+  1998-0023 1997/98 Ittihad Kalba 0-3 Al-Wahda de Abu Dhabi (1997-10-09, pen -) -> Ittihad Kalba 0-3 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 9 e 10/10 (a página dá só o intervalo)
+  1998-0024 1997/98 Al-Wasl 2-1 Baniyas (1997-10-09, pen -) -> Al-Wasl 2-1 Baniyas (, pen -) | obs: data entre 9 e 10/10 (a página dá só o intervalo)
+  1998-0025 1997/98 Al-Jazira 2-1 Al-Ain (1997-10-09, pen -) -> Al-Jazira 2-1 Al-Ain (, pen -) | obs: data entre 9 e 10/10 (a página dá só o intervalo)
+  1998-0026 1997/98 Al-Shabab de Dubai 1-0 Al-Nasr de Dubai (1997-10-16, pen -) -> Al-Shabab de Dubai 1-0 Al-Nasr de Dubai (, pen -) | obs: data entre 16 e 17/10 (a página dá só o intervalo)
+  1998-0027 1997/98 Al-Ain 0-0 Al-Wasl (1997-10-16, pen -) -> Al-Ain 0-0 Al-Wasl (, pen -) | obs: data entre 16 e 17/10 (a página dá só o intervalo)
+  1998-0028 1997/98 Al-Jazira 2-1 Shabab Al-Ahli (1997-10-16, pen -) -> Al-Jazira 2-1 Shabab Al-Ahli (, pen -) | obs: data entre 16 e 17/10 (a página dá só o intervalo)
+  1998-0029 1997/98 Baniyas 0-1 Ittihad Kalba (1997-10-16, pen -) -> Baniyas 0-1 Ittihad Kalba (, pen -) | obs: data entre 16 e 17/10 (a página dá só o intervalo)
+  1998-0030 1997/98 Al-Wahda de Abu Dhabi 2-2 Sharjah (1997-10-16, pen -) -> Al-Wahda de Abu Dhabi 2-2 Sharjah (, pen -) | obs: data entre 16 e 17/10 (a página dá só o intervalo)
+  1998-0031 1997/98 Shabab Al-Ahli 3-4 Al-Shabab de Dubai (1997-10-20, pen -) -> Shabab Al-Ahli 3-4 Al-Shabab de Dubai (, pen -) | obs: data entre 20 e 21/10 (a página dá só o intervalo)
+  1998-0032 1997/98 Al-Nasr de Dubai 0-1 Al-Wahda de Abu Dhabi (1997-10-20, pen -) -> Al-Nasr de Dubai 0-1 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 20 e 21/10 (a página dá só o intervalo)
+  1998-0033 1997/98 Sharjah 3-0 Baniyas (1997-10-20, pen -) -> Sharjah 3-0 Baniyas (, pen -) | obs: data entre 20 e 21/10 (a página dá só o intervalo)
+  1998-0034 1997/98 Ittihad Kalba 0-0 Al-Ain (1997-10-20, pen -) -> Ittihad Kalba 0-0 Al-Ain (, pen -) | obs: data entre 20 e 21/10 (a página dá só o intervalo)
+  1998-0035 1997/98 Al-Wasl 0-1 Al-Jazira (1997-10-20, pen -) -> Al-Wasl 0-1 Al-Jazira (, pen -) | obs: data entre 20 e 21/10 (a página dá só o intervalo)
+  1998-0036 1997/98 Al-Wahda de Abu Dhabi 2-1 Al-Shabab de Dubai (1997-10-23, pen -) -> Al-Wahda de Abu Dhabi 2-1 Al-Shabab de Dubai (, pen -) | obs: data entre 23 e 24/10 (a página dá só o intervalo)
+  1998-0037 1997/98 Baniyas 0-1 Al-Nasr de Dubai (1997-10-23, pen -) -> Baniyas 0-1 Al-Nasr de Dubai (, pen -) | obs: data entre 23 e 24/10 (a página dá só o intervalo)
+  1998-0038 1997/98 Al-Wasl 1-0 Shabab Al-Ahli (1997-10-23, pen -) -> Al-Wasl 1-0 Shabab Al-Ahli (, pen -) | obs: data entre 23 e 24/10 (a página dá só o intervalo)
+  1998-0039 1997/98 Al-Jazira 0-1 Ittihad Kalba (1997-10-23, pen -) -> Al-Jazira 0-1 Ittihad Kalba (, pen -) | obs: data entre 23 e 24/10 (a página dá só o intervalo)
+  1998-0040 1997/98 Al-Ain 3-4 Sharjah (1997-10-23, pen -) -> Al-Ain 3-4 Sharjah (, pen -) | obs: data entre 23 e 24/10 (a página dá só o intervalo)
+  1998-0041 1997/98 Al-Nasr de Dubai 2-1 Al-Ain (1997-10-30, pen -) -> Al-Nasr de Dubai 2-1 Al-Ain (, pen -) | obs: data entre 30 e 31/10 (a página dá só o intervalo)
+  1998-0042 1997/98 Al-Shabab de Dubai 0-1 Baniyas (1997-10-30, pen -) -> Al-Shabab de Dubai 0-1 Baniyas (, pen -) | obs: data entre 30 e 31/10 (a página dá só o intervalo)
+  1998-0043 1997/98 Ittihad Kalba 1-1 Al-Wasl (1997-10-30, pen -) -> Ittihad Kalba 1-1 Al-Wasl (, pen -) | obs: data entre 30 e 31/10 (a página dá só o intervalo)
+  1998-0044 1997/98 Shabab Al-Ahli 1-2 Al-Wahda de Abu Dhabi (1997-10-30, pen -) -> Shabab Al-Ahli 1-2 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 30 e 31/10 (a página dá só o intervalo)
+  1998-0045 1997/98 Sharjah 0-0 Al-Jazira (1997-10-30, pen -) -> Sharjah 0-0 Al-Jazira (, pen -) | obs: data entre 30 e 31/10 (a página dá só o intervalo)
+  1998-0046 1997/98 Ittihad Kalba 1-0 Shabab Al-Ahli (1997-11-06, pen -) -> Ittihad Kalba 1-0 Shabab Al-Ahli (, pen -) | obs: data entre 6 e 7/11 (a página dá só o intervalo)
+  1998-0047 1997/98 Sharjah 1-1 Al-Wasl (1997-11-06, pen -) -> Sharjah 1-1 Al-Wasl (, pen -) | obs: data entre 6 e 7/11 (a página dá só o intervalo)
+  1998-0048 1997/98 Al-Nasr de Dubai 2-0 Al-Jazira (1997-11-06, pen -) -> Al-Nasr de Dubai 2-0 Al-Jazira (, pen -) | obs: data entre 6 e 7/11 (a página dá só o intervalo)
+  1998-0049 1997/98 Al-Shabab de Dubai 0-1 Al-Ain (1997-11-06, pen -) -> Al-Shabab de Dubai 0-1 Al-Ain (, pen -) | obs: data entre 6 e 7/11 (a página dá só o intervalo)
+  1998-0050 1997/98 Al-Wahda de Abu Dhabi 4-1 Baniyas (1997-11-06, pen -) -> Al-Wahda de Abu Dhabi 4-1 Baniyas (, pen -) | obs: data entre 6 e 7/11 (a página dá só o intervalo)
+  1998-0051 1997/98 Shabab Al-Ahli 4-1 Baniyas (1997-11-10, pen -) -> Shabab Al-Ahli 4-1 Baniyas (, pen -) | obs: data entre 10 e 11/11 (a página dá só o intervalo)
+  1998-0052 1997/98 Ittihad Kalba 1-1 Sharjah (1997-11-10, pen -) -> Ittihad Kalba 1-1 Sharjah (, pen -) | obs: data entre 10 e 11/11 (a página dá só o intervalo)
+  1998-0053 1997/98 Al-Ain 2-1 Al-Wahda de Abu Dhabi (1997-11-10, pen -) -> Al-Ain 2-1 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 10 e 11/11 (a página dá só o intervalo)
+  1998-0054 1997/98 Al-Wasl 2-2 Al-Nasr de Dubai (1997-11-10, pen -) -> Al-Wasl 2-2 Al-Nasr de Dubai (, pen -) | obs: data entre 10 e 11/11 (a página dá só o intervalo)
+  1998-0055 1997/98 Al-Jazira 3-2 Al-Shabab de Dubai (1997-11-10, pen -) -> Al-Jazira 3-2 Al-Shabab de Dubai (, pen -) | obs: data entre 10 e 11/11 (a página dá só o intervalo)
+  1998-0056 1997/98 Sharjah 0-1 Shabab Al-Ahli (1997-11-13, pen -) -> Sharjah 0-1 Shabab Al-Ahli (, pen -) | obs: data entre 13 e 17/11 (a página dá só o intervalo)
+  1998-0057 1997/98 Baniyas 1-2 Al-Ain (1997-11-13, pen -) -> Baniyas 1-2 Al-Ain (, pen -) | obs: data entre 13 e 17/11 (a página dá só o intervalo)
+  1998-0058 1997/98 Al-Nasr de Dubai 4-1 Ittihad Kalba (1997-11-13, pen -) -> Al-Nasr de Dubai 4-1 Ittihad Kalba (, pen -) | obs: data entre 13 e 17/11 (a página dá só o intervalo)
+  1998-0059 1997/98 Al-Wahda de Abu Dhabi 3-1 Al-Jazira (1997-11-13, pen -) -> Al-Wahda de Abu Dhabi 3-1 Al-Jazira (, pen -) | obs: data entre 13 e 17/11 (a página dá só o intervalo)
+  1998-0060 1997/98 Al-Shabab de Dubai 1-1 Al-Wasl (1997-11-13, pen -) -> Al-Shabab de Dubai 1-1 Al-Wasl (, pen -) | obs: data entre 13 e 17/11 (a página dá só o intervalo)
+  1998-0061 1997/98 Shabab Al-Ahli 1-0 Al-Ain (1997-11-20, pen -) -> Shabab Al-Ahli 1-0 Al-Ain (, pen -) | obs: data entre 20 e 21/11 (a página dá só o intervalo)
+  1998-0062 1997/98 Al-Jazira 3-2 Baniyas (1997-11-20, pen -) -> Al-Jazira 3-2 Baniyas (, pen -) | obs: data entre 20 e 21/11 (a página dá só o intervalo)
+  1998-0063 1997/98 Sharjah 0-0 Al-Nasr de Dubai (1997-11-20, pen -) -> Sharjah 0-0 Al-Nasr de Dubai (, pen -) | obs: data entre 20 e 21/11 (a página dá só o intervalo)
+  1998-0064 1997/98 Al-Wasl 0-0 Al-Wahda de Abu Dhabi (1997-11-20, pen -) -> Al-Wasl 0-0 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 20 e 21/11 (a página dá só o intervalo)
+  1998-0065 1997/98 Ittihad Kalba 0-1 Al-Shabab de Dubai (1997-11-20, pen -) -> Ittihad Kalba 0-1 Al-Shabab de Dubai (, pen -) | obs: data entre 20 e 21/11 (a página dá só o intervalo)
+  1998-0066 1997/98 Al-Nasr de Dubai 1-2 Shabab Al-Ahli (1997-11-27, pen -) -> Al-Nasr de Dubai 1-2 Shabab Al-Ahli (, pen -) | obs: data entre 27 e 28/11 (a página dá só o intervalo)
+  1998-0067 1997/98 Baniyas 0-3 Al-Wasl (1997-11-27, pen -) -> Baniyas 0-3 Al-Wasl (, pen -) | obs: data entre 27 e 28/11 (a página dá só o intervalo)
+  1998-0068 1997/98 Al-Wahda de Abu Dhabi 4-0 Ittihad Kalba (1997-11-27, pen -) -> Al-Wahda de Abu Dhabi 4-0 Ittihad Kalba (, pen -) | obs: data entre 27 e 28/11 (a página dá só o intervalo)
+  1998-0069 1997/98 Al-Shabab de Dubai 3-6 Sharjah (1997-11-27, pen -) -> Al-Shabab de Dubai 3-6 Sharjah (, pen -) | obs: data entre 27 e 28/11 (a página dá só o intervalo)
+  1998-0070 1997/98 Al-Ain 1-0 Al-Jazira (1997-11-27, pen -) -> Al-Ain 1-0 Al-Jazira (, pen -) | obs: data entre 27 e 28/11 (a página dá só o intervalo)
+  1998-0071 1997/98 Shabab Al-Ahli 1-1 Al-Jazira (1997-12-01, pen -) -> Shabab Al-Ahli 1-1 Al-Jazira (, pen -) | obs: data entre 1 e 2/12 (a página dá só o intervalo)
+  1998-0072 1997/98 Al-Wasl 1-1 Al-Ain (1997-12-01, pen -) -> Al-Wasl 1-1 Al-Ain (, pen -) | obs: data entre 1 e 2/12 (a página dá só o intervalo)
+  1998-0073 1997/98 Ittihad Kalba 1-1 Baniyas (1997-12-01, pen -) -> Ittihad Kalba 1-1 Baniyas (, pen -) | obs: data entre 1 e 2/12 (a página dá só o intervalo)
+  1998-0074 1997/98 Sharjah 1-2 Al-Wahda de Abu Dhabi (1997-12-01, pen -) -> Sharjah 1-2 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 1 e 2/12 (a página dá só o intervalo)
+  1998-0075 1997/98 Al-Nasr de Dubai 1-1 Al-Shabab de Dubai (1997-12-01, pen -) -> Al-Nasr de Dubai 1-1 Al-Shabab de Dubai (, pen -) | obs: data entre 1 e 2/12 (a página dá só o intervalo)
+  1998-0076 1997/98 Al-Ain 4-2 Ittihad Kalba (1997-12-04, pen -) -> Al-Ain 4-2 Ittihad Kalba (, pen -) | obs: data entre 4 e 5/12 (a página dá só o intervalo)
+  1998-0077 1997/98 Al-Jazira 1-2 Al-Wasl (1997-12-04, pen -) -> Al-Jazira 1-2 Al-Wasl (, pen -) | obs: data entre 4 e 5/12 (a página dá só o intervalo)
+  1998-0078 1997/98 Al-Shabab de Dubai 2-3 Shabab Al-Ahli (1997-12-04, pen -) -> Al-Shabab de Dubai 2-3 Shabab Al-Ahli (, pen -) | obs: data entre 4 e 5/12 (a página dá só o intervalo)
+  1998-0079 1997/98 Al-Wahda de Abu Dhabi 0-0 Al-Nasr de Dubai (1997-12-04, pen -) -> Al-Wahda de Abu Dhabi 0-0 Al-Nasr de Dubai (, pen -) | obs: data entre 4 e 5/12 (a página dá só o intervalo)
+  1998-0080 1997/98 Baniyas 1-3 Sharjah (1997-12-04, pen -) -> Baniyas 1-3 Sharjah (, pen -) | obs: data entre 4 e 5/12 (a página dá só o intervalo)
+  1998-0091 1997/98 Al-Shabab de Dubai 2-3 Al-Ain (1997-12-25, pen -) -> Al-Shabab de Dubai 2-3 Al-Ain (, pen -) | obs: data entre 25 e 26/12 (a página dá só o intervalo)
+  1998-0092 1997/98 Al-Jazira 0-1 Shabab Al-Ahli (1997-12-25, pen -) -> Al-Jazira 0-1 Shabab Al-Ahli (, pen -) | obs: data entre 25 e 26/12 (a página dá só o intervalo)
+  1998-0093 1997/98 Al-Wasl 1-3 Sharjah (1997-12-25, pen -) -> Al-Wasl 1-3 Sharjah (, pen -) | obs: data entre 25 e 26/12 (a página dá só o intervalo)
+  1998-0094 1997/98 Al-Wahda de Abu Dhabi 1-1 Al-Nasr de Dubai (1997-12-25, pen -) -> Al-Wahda de Abu Dhabi 1-1 Al-Nasr de Dubai (, pen -) | obs: data entre 25 e 26/12 (a página dá só o intervalo)
+  1998-0095 1997/98 Al-Nasr de Dubai 0-1 Al-Wasl (1998-01-04, pen -) -> Al-Nasr de Dubai 0-1 Al-Wasl (, pen -) | obs: data entre 4 e 5/01 (a página dá só o intervalo)
+  1998-0096 1997/98 Al-Wahda de Abu Dhabi 2-1 Al-Shabab de Dubai (1998-01-04, pen -) -> Al-Wahda de Abu Dhabi 2-1 Al-Shabab de Dubai (, pen -) | obs: data entre 4 e 5/01 (a página dá só o intervalo)
+  1998-0097 1997/98 Sharjah 5-1 Al-Jazira (1998-01-04, pen -) -> Sharjah 5-1 Al-Jazira (, pen -) | obs: data entre 4 e 5/01 (a página dá só o intervalo)
+  1998-0098 1997/98 Shabab Al-Ahli 0-1 Al-Ain (1998-01-04, pen -) -> Shabab Al-Ahli 0-1 Al-Ain (, pen -) | obs: data entre 4 e 5/01 (a página dá só o intervalo)
+  1998-0099 1997/98 Al-Shabab de Dubai 2-0 Shabab Al-Ahli (1998-01-08, pen -) -> Al-Shabab de Dubai 2-0 Shabab Al-Ahli (, pen -) | obs: data entre 8 e 9/01 (a página dá só o intervalo)
+  1998-0100 1997/98 Al-Ain 1-1 Sharjah (1998-01-08, pen -) -> Al-Ain 1-1 Sharjah (, pen -) | obs: data entre 8 e 9/01 (a página dá só o intervalo)
+  1998-0101 1997/98 Al-Jazira 0-0 Al-Nasr de Dubai (1998-01-08, pen -) -> Al-Jazira 0-0 Al-Nasr de Dubai (, pen -) | obs: data entre 8 e 9/01 (a página dá só o intervalo)
+  1998-0102 1997/98 Al-Wasl 2-0 Al-Wahda de Abu Dhabi (1998-01-08, pen -) -> Al-Wasl 2-0 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 8 e 9/01 (a página dá só o intervalo)
+  1998-0103 1997/98 Al-Wahda de Abu Dhabi 3-1 Al-Jazira (1998-01-15, pen -) -> Al-Wahda de Abu Dhabi 3-1 Al-Jazira (, pen -) | obs: data entre 15 e 16/01 (a página dá só o intervalo)
+  1998-0104 1997/98 Al-Wasl 1-1 Al-Shabab de Dubai (1998-01-15, pen -) -> Al-Wasl 1-1 Al-Shabab de Dubai (, pen -) | obs: data entre 15 e 16/01 (a página dá só o intervalo)
+  1998-0105 1997/98 Al-Nasr de Dubai 0-2 Al-Ain (1998-01-15, pen -) -> Al-Nasr de Dubai 0-2 Al-Ain (, pen -) | obs: data entre 15 e 16/01 (a página dá só o intervalo)
+  1998-0106 1997/98 Sharjah 2-1 Shabab Al-Ahli (1998-01-15, pen -) -> Sharjah 2-1 Shabab Al-Ahli (, pen -) | obs: data entre 15 e 16/01 (a página dá só o intervalo)
+  1998-0107 1997/98 Al-Shabab de Dubai 1-0 Sharjah (1998-01-19, pen -) -> Al-Shabab de Dubai 1-0 Sharjah (, pen -) | obs: data entre 19 e 20/01 (a página dá só o intervalo)
+  1998-0108 1997/98 Al-Ain 4-1 Al-Wahda de Abu Dhabi (1998-01-19, pen -) -> Al-Ain 4-1 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 19 e 20/01 (a página dá só o intervalo)
+  1998-0109 1997/98 Shabab Al-Ahli 0-2 Al-Nasr de Dubai (1998-01-19, pen -) -> Shabab Al-Ahli 0-2 Al-Nasr de Dubai (, pen -) | obs: data entre 19 e 20/01 (a página dá só o intervalo)
+  1998-0110 1997/98 Al-Jazira 4-1 Al-Wasl (1998-01-19, pen -) -> Al-Jazira 4-1 Al-Wasl (, pen -) | obs: data entre 19 e 20/01 (a página dá só o intervalo)
+  1998-0111 1997/98 Al-Jazira 3-0 Al-Shabab de Dubai (1998-02-05, pen -) -> Al-Jazira 3-0 Al-Shabab de Dubai (, pen -) | obs: data entre 5 e 6/02 (a página dá só o intervalo)
+  1998-0112 1997/98 Al-Wahda de Abu Dhabi 2-2 Shabab Al-Ahli (1998-02-05, pen -) -> Al-Wahda de Abu Dhabi 2-2 Shabab Al-Ahli (, pen -) | obs: data entre 5 e 6/02 (a página dá só o intervalo)
+  1998-0113 1997/98 Al-Nasr de Dubai 1-1 Sharjah (1998-02-05, pen -) -> Al-Nasr de Dubai 1-1 Sharjah (, pen -) | obs: data entre 5 e 6/02 (a página dá só o intervalo)
+  1998-0114 1997/98 Al-Shabab de Dubai 1-1 Al-Nasr de Dubai (1998-02-12, pen -) -> Al-Shabab de Dubai 1-1 Al-Nasr de Dubai (, pen -) | obs: data entre 12 e 13/02 (a página dá só o intervalo)
+  1998-0115 1997/98 Sharjah 1-0 Al-Wahda de Abu Dhabi (1998-02-12, pen -) -> Sharjah 1-0 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 12 e 13/02 (a página dá só o intervalo)
+  1998-0116 1997/98 Al-Ain 3-1 Al-Jazira (1998-02-12, pen -) -> Al-Ain 3-1 Al-Jazira (, pen -) | obs: data entre 12 e 13/02 (a página dá só o intervalo)
+  1998-0117 1997/98 Al-Ain 0-0 Al-Shabab de Dubai (1998-02-19, pen -) -> Al-Ain 0-0 Al-Shabab de Dubai (, pen -) | obs: data entre 19 e 20/02 (a página dá só o intervalo)
+  1998-0118 1997/98 Shabab Al-Ahli 3-0 Al-Jazira (1998-02-19, pen -) -> Shabab Al-Ahli 3-0 Al-Jazira (, pen -) | obs: data entre 19 e 20/02 (a página dá só o intervalo)
+  1998-0119 1997/98 Al-Nasr de Dubai 2-0 Al-Wahda de Abu Dhabi (1998-02-19, pen -) -> Al-Nasr de Dubai 2-0 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 19 e 20/02 (a página dá só o intervalo)
+  1998-0121 1997/98 Al-Shabab de Dubai 0-2 Al-Wahda de Abu Dhabi (1998-02-26, pen -) -> Al-Shabab de Dubai 0-2 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 26 e 27/02 (a página dá só o intervalo)
+  1998-0122 1997/98 Al-Wasl 1-0 Al-Nasr de Dubai (1998-02-26, pen -) -> Al-Wasl 1-0 Al-Nasr de Dubai (, pen -) | obs: data entre 26 e 27/02 (a página dá só o intervalo)
+  1998-0123 1997/98 Al-Ain 2-3 Shabab Al-Ahli (1998-02-26, pen -) -> Al-Ain 2-3 Shabab Al-Ahli (, pen -) | obs: data entre 26 e 27/02 (a página dá só o intervalo)
+  1998-0124 1997/98 Al-Jazira 1-5 Sharjah (1998-02-26, pen -) -> Al-Jazira 1-5 Sharjah (, pen -) | obs: data entre 26 e 27/02 (a página dá só o intervalo)
+  1998-0125 1997/98 Shabab Al-Ahli 4-1 Al-Shabab de Dubai (1998-03-05, pen -) -> Shabab Al-Ahli 4-1 Al-Shabab de Dubai (, pen -) | obs: data entre 5 e 6/03 (a página dá só o intervalo)
+  1998-0126 1997/98 Sharjah 0-1 Al-Ain (1998-03-05, pen -) -> Sharjah 0-1 Al-Ain (, pen -) | obs: data entre 5 e 6/03 (a página dá só o intervalo)
+  1998-0127 1997/98 Al-Nasr de Dubai 1-0 Al-Jazira (1998-03-05, pen -) -> Al-Nasr de Dubai 1-0 Al-Jazira (, pen -) | obs: data entre 5 e 6/03 (a página dá só o intervalo)
+  1998-0128 1997/98 Al-Wahda de Abu Dhabi 0-0 Al-Wasl (1998-03-05, pen -) -> Al-Wahda de Abu Dhabi 0-0 Al-Wasl (, pen -) | obs: data entre 5 e 6/03 (a página dá só o intervalo)
+  1998-0130 1997/98 Al-Shabab de Dubai 0-2 Al-Wasl (1998-03-12, pen -) -> Al-Shabab de Dubai 0-2 Al-Wasl (, pen -) | obs: data entre 12 e 13/03 (a página dá só o intervalo)
+  1998-0131 1997/98 Al-Jazira 1-1 Al-Wahda de Abu Dhabi (1998-03-12, pen -) -> Al-Jazira 1-1 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 12 e 13/03 (a página dá só o intervalo)
+  1998-0132 1997/98 Shabab Al-Ahli 2-4 Sharjah (1998-03-12, pen -) -> Shabab Al-Ahli 2-4 Sharjah (, pen -) | obs: data entre 12 e 13/03 (a página dá só o intervalo)
+  1998-0133 1997/98 Al-Ain 1-0 Al-Nasr de Dubai (1998-03-12, pen -) -> Al-Ain 1-0 Al-Nasr de Dubai (, pen -) | obs: data entre 12 e 13/03 (a página dá só o intervalo)
+  1998-0134 1997/98 Sharjah 3-2 Al-Shabab de Dubai (1998-03-19, pen -) -> Sharjah 3-2 Al-Shabab de Dubai (, pen -) | obs: data entre 19 e 20/03 (a página dá só o intervalo)
+  1998-0135 1997/98 Al-Nasr de Dubai 2-3 Shabab Al-Ahli (1998-03-19, pen -) -> Al-Nasr de Dubai 2-3 Shabab Al-Ahli (, pen -) | obs: data entre 19 e 20/03 (a página dá só o intervalo)
+  1998-0136 1997/98 Al-Wahda de Abu Dhabi 0-0 Al-Ain (1998-03-19, pen -) -> Al-Wahda de Abu Dhabi 0-0 Al-Ain (, pen -) | obs: data entre 19 e 20/03 (a página dá só o intervalo)
+  1998-0137 1997/98 Al-Wasl 2-0 Al-Jazira (1998-03-19, pen -) -> Al-Wasl 2-0 Al-Jazira (, pen -) | obs: data entre 19 e 20/03 (a página dá só o intervalo)
+  2000-0001 1999/00 Ittihad Kalba 0-4 Al-Wahda de Abu Dhabi (1999-12-05, pen -) -> Ittihad Kalba 0-4 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 5 e 6/12 (a página dá só o intervalo)
+  2000-0002 1999/00 Al-Ain 1-0 Al-Nasr de Dubai (1999-12-05, pen -) -> Al-Ain 1-0 Al-Nasr de Dubai (, pen -) | obs: data entre 5 e 6/12 (a página dá só o intervalo)
+  2000-0003 1999/00 Shabab Al-Ahli 3-2 Khor Fakkan (1999-12-05, pen -) -> Shabab Al-Ahli 3-2 Khor Fakkan (, pen -) | obs: data entre 5 e 6/12 (a página dá só o intervalo)
+  2000-0004 1999/00 Al-Shaab 1-1 Al-Shabab de Dubai (1999-12-05, pen -) -> Al-Shaab 1-1 Al-Shabab de Dubai (, pen -) | obs: data entre 5 e 6/12 (a página dá só o intervalo)
+  2000-0005 1999/00 Baniyas 0-1 Emirates Club (1999-12-05, pen -) -> Baniyas 0-1 Emirates Club (, pen -) | obs: data entre 5 e 6/12 (a página dá só o intervalo)
+  2000-0006 1999/00 Al-Wasl 4-2 Al-Jazira (1999-12-05, pen -) -> Al-Wasl 4-2 Al-Jazira (, pen -) | obs: data entre 5 e 6/12 (a página dá só o intervalo)
+  2000-0007 1999/00 Al-Jazira 1-0 Baniyas (1999-12-12, pen -) -> Al-Jazira 1-0 Baniyas (, pen -) | obs: data entre 12 e 13/12 (a página dá só o intervalo)
+  2000-0008 1999/00 Emirates Club 0-2 Al-Shaab (1999-12-12, pen -) -> Emirates Club 0-2 Al-Shaab (, pen -) | obs: data entre 12 e 13/12 (a página dá só o intervalo)
+  2000-0009 1999/00 Al-Shabab de Dubai 1-1 Shabab Al-Ahli (1999-12-12, pen -) -> Al-Shabab de Dubai 1-1 Shabab Al-Ahli (, pen -) | obs: data entre 12 e 13/12 (a página dá só o intervalo)
+  2000-0010 1999/00 Al-Wasl 4-3 Al-Ain (1999-12-12, pen -) -> Al-Wasl 4-3 Al-Ain (, pen -) | obs: data entre 12 e 13/12 (a página dá só o intervalo)
+  2000-0011 1999/00 Al-Wahda de Abu Dhabi 1-1 Al-Nasr de Dubai (1999-12-12, pen -) -> Al-Wahda de Abu Dhabi 1-1 Al-Nasr de Dubai (, pen -) | obs: data entre 12 e 13/12 (a página dá só o intervalo)
+  2000-0012 1999/00 Khor Fakkan 0-1 Ittihad Kalba (1999-12-12, pen -) -> Khor Fakkan 0-1 Ittihad Kalba (, pen -) | obs: data entre 12 e 13/12 (a página dá só o intervalo)
+  2000-0013 1999/00 Baniyas 1-1 Al-Wasl (1999-12-16, pen -) -> Baniyas 1-1 Al-Wasl (, pen -) | obs: data entre 16 e 17/12 (a página dá só o intervalo)
+  2000-0014 1999/00 Al-Nasr de Dubai 4-0 Khor Fakkan (1999-12-16, pen -) -> Al-Nasr de Dubai 4-0 Khor Fakkan (, pen -) | obs: data entre 16 e 17/12 (a página dá só o intervalo)
+  2000-0015 1999/00 Ittihad Kalba 0-3 Al-Shabab de Dubai (1999-12-16, pen -) -> Ittihad Kalba 0-3 Al-Shabab de Dubai (, pen -) | obs: data entre 16 e 17/12 (a página dá só o intervalo)
+  2000-0016 1999/00 Al-Ain 2-1 Al-Wahda de Abu Dhabi (1999-12-16, pen -) -> Al-Ain 2-1 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 16 e 17/12 (a página dá só o intervalo)
+  2000-0017 1999/00 Shabab Al-Ahli 4-1 Emirates Club (1999-12-16, pen -) -> Shabab Al-Ahli 4-1 Emirates Club (, pen -) | obs: data entre 16 e 17/12 (a página dá só o intervalo)
+  2000-0018 1999/00 Al-Shaab 2-0 Al-Jazira (1999-12-16, pen -) -> Al-Shaab 2-0 Al-Jazira (, pen -) | obs: data entre 16 e 17/12 (a página dá só o intervalo)
+  2000-0049 1999/00 Al-Wahda de Abu Dhabi 5-2 Baniyas (2000-01-20, pen -) -> Al-Wahda de Abu Dhabi 5-2 Baniyas (, pen -) | obs: data entre 20 e 21/01 (a página dá só o intervalo)
+  2000-0050 1999/00 Al-Nasr de Dubai 0-1 Al-Shaab (2000-01-20, pen -) -> Al-Nasr de Dubai 0-1 Al-Shaab (, pen -) | obs: data entre 20 e 21/01 (a página dá só o intervalo)
+  2000-0051 1999/00 Al-Shabab de Dubai 1-1 Al-Jazira (2000-01-20, pen -) -> Al-Shabab de Dubai 1-1 Al-Jazira (, pen -) | obs: data entre 20 e 21/01 (a página dá só o intervalo)
+  2000-0052 1999/00 Khor Fakkan 1-0 Al-Wasl (2000-01-20, pen -) -> Khor Fakkan 1-0 Al-Wasl (, pen -) | obs: data entre 20 e 21/01 (a página dá só o intervalo)
+  2000-0053 1999/00 Al-Ain 2-1 Emirates Club (2000-01-20, pen -) -> Al-Ain 2-1 Emirates Club (, pen -) | obs: data entre 20 e 21/01 (a página dá só o intervalo)
+  2000-0054 1999/00 Al-Wasl 1-1 Al-Shabab de Dubai (2000-01-26, pen -) -> Al-Wasl 1-1 Al-Shabab de Dubai (, pen -) | obs: data entre 26 e 27/01 (a página dá só o intervalo)
+  2000-0055 1999/00 Ittihad Kalba 2-2 Al-Ain (2000-01-26, pen -) -> Ittihad Kalba 2-2 Al-Ain (, pen -) | obs: data entre 26 e 27/01 (a página dá só o intervalo)
+  2000-0056 1999/00 Baniyas 1-2 Khor Fakkan (2000-01-26, pen -) -> Baniyas 1-2 Khor Fakkan (, pen -) | obs: data entre 26 e 27/01 (a página dá só o intervalo)
+  2000-0057 1999/00 Al-Shaab 0-0 Al-Wahda de Abu Dhabi (2000-01-26, pen -) -> Al-Shaab 0-0 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 26 e 27/01 (a página dá só o intervalo)
+  2000-0058 1999/00 Al-Jazira 2-0 Emirates Club (2000-01-26, pen -) -> Al-Jazira 2-0 Emirates Club (, pen -) | obs: data entre 26 e 27/01 (a página dá só o intervalo)
+  2000-0059 1999/00 Al-Ain 2-2 Al-Jazira (2000-02-03, pen -) -> Al-Ain 2-2 Al-Jazira (, pen -) | obs: data entre 3 e 4/02 (a página dá só o intervalo)
+  2000-0060 1999/00 Emirates Club 2-0 Al-Wasl (2000-02-03, pen -) -> Emirates Club 2-0 Al-Wasl (, pen -) | obs: data entre 3 e 4/02 (a página dá só o intervalo)
+  2000-0061 1999/00 Al-Nasr de Dubai 0-0 Ittihad Kalba (2000-02-03, pen -) -> Al-Nasr de Dubai 0-0 Ittihad Kalba (, pen -) | obs: data entre 3 e 4/02 (a página dá só o intervalo)
+  2000-0062 1999/00 Khor Fakkan 0-1 Al-Shaab (2000-02-03, pen -) -> Khor Fakkan 0-1 Al-Shaab (, pen -) | obs: data entre 3 e 4/02 (a página dá só o intervalo)
+  2000-0063 1999/00 Al-Shabab de Dubai 0-1 Baniyas (2000-02-03, pen -) -> Al-Shabab de Dubai 0-1 Baniyas (, pen -) | obs: data entre 3 e 4/02 (a página dá só o intervalo)
+  2000-0064 1999/00 Al-Wahda de Abu Dhabi 1-4 Shabab Al-Ahli (2000-02-03, pen -) -> Al-Wahda de Abu Dhabi 1-4 Shabab Al-Ahli (, pen -) | obs: data entre 3 e 4/02 (a página dá só o intervalo)
+  2000-0065 1999/00 Al-Nasr de Dubai 4-3 Al-Ain (2000-02-10, pen -) -> Al-Nasr de Dubai 4-3 Al-Ain (, pen -) | obs: data entre 10 e 11/02 (a página dá só o intervalo)
+  2000-0066 1999/00 Emirates Club 3-2 Baniyas (2000-02-10, pen -) -> Emirates Club 3-2 Baniyas (, pen -) | obs: data entre 10 e 11/02 (a página dá só o intervalo)
+  2000-0067 1999/00 Al-Jazira 1-1 Al-Wasl (2000-02-10, pen -) -> Al-Jazira 1-1 Al-Wasl (, pen -) | obs: data entre 10 e 11/02 (a página dá só o intervalo)
+  2000-0068 1999/00 Al-Wahda de Abu Dhabi 1-1 Ittihad Kalba (2000-02-10, pen -) -> Al-Wahda de Abu Dhabi 1-1 Ittihad Kalba (, pen -) | obs: data entre 10 e 11/02 (a página dá só o intervalo)
+  2000-0069 1999/00 Khor Fakkan 1-3 Shabab Al-Ahli (2000-02-10, pen -) -> Khor Fakkan 1-3 Shabab Al-Ahli (, pen -) | obs: data entre 10 e 11/02 (a página dá só o intervalo)
+  2000-0070 1999/00 Al-Shabab de Dubai 3-4 Al-Shaab (2000-02-10, pen -) -> Al-Shabab de Dubai 3-4 Al-Shaab (, pen -) | obs: data entre 10 e 11/02 (a página dá só o intervalo)
+  2000-0073 1999/00 Al-Ain 2-0 Al-Wasl (2000-03-06, pen -) -> Al-Ain 2-0 Al-Wasl (, pen -) | obs: data entre 6 e 7/03 (a página dá só o intervalo)
+  2000-0074 1999/00 Shabab Al-Ahli 2-0 Al-Shabab de Dubai (2000-03-06, pen -) -> Shabab Al-Ahli 2-0 Al-Shabab de Dubai (, pen -) | obs: data entre 6 e 7/03 (a página dá só o intervalo)
+  2000-0075 1999/00 Al-Shaab 0-1 Emirates Club (2000-03-06, pen -) -> Al-Shaab 0-1 Emirates Club (, pen -) | obs: data entre 6 e 7/03 (a página dá só o intervalo)
+  2000-0076 1999/00 Ittihad Kalba 0-2 Khor Fakkan (2000-03-06, pen -) -> Ittihad Kalba 0-2 Khor Fakkan (, pen -) | obs: data entre 6 e 7/03 (a página dá só o intervalo)
+  2000-0077 1999/00 Al-Nasr de Dubai 3-3 Al-Wahda de Abu Dhabi (2000-03-06, pen -) -> Al-Nasr de Dubai 3-3 Al-Wahda de Abu Dhabi (, pen -) | obs: data entre 6 e 7/03 (a página dá só o intervalo)
+  2000-0078 1999/00 Baniyas 1-1 Al-Jazira (2000-03-06, pen -) -> Baniyas 1-1 Al-Jazira (, pen -) | obs: data entre 6 e 7/03 (a página dá só o intervalo)
+  2000-0079 1999/00 Al-Jazira 3-2 Al-Shaab (2000-03-09, pen -) -> Al-Jazira 3-2 Al-Shaab (, pen -) | obs: data entre 9 e 10/03 (a página dá só o intervalo)
+  2000-0080 1999/00 Shabab Al-Ahli 1-1 Emirates Club (2000-03-09, pen -) -> Shabab Al-Ahli 1-1 Emirates Club (, pen -) | obs: data entre 9 e 10/03 (a página dá só o intervalo)
+  2000-0081 1999/00 Al-Shabab de Dubai 2-0 Ittihad Kalba (2000-03-09, pen -) -> Al-Shabab de Dubai 2-0 Ittihad Kalba (, pen -) | obs: data entre 9 e 10/03 (a página dá só o intervalo)
+  2000-0082 1999/00 Al-Wasl 4-1 Baniyas (2000-03-09, pen -) -> Al-Wasl 4-1 Baniyas (, pen -) | obs: data entre 9 e 10/03 (a página dá só o intervalo)
+  2000-0083 1999/00 Khor Fakkan 0-4 Al-Nasr de Dubai (2000-03-09, pen -) -> Khor Fakkan 0-4 Al-Nasr de Dubai (, pen -) | obs: data entre 9 e 10/03 (a página dá só o intervalo)
+  2000-0084 1999/00 Al-Wahda de Abu Dhabi 0-0 Al-Ain (2000-03-09, pen -) -> Al-Wahda de Abu Dhabi 0-0 Al-Ain (, pen -) | obs: data entre 9 e 10/03 (a página dá só o intervalo)
+  2009-0005 2008/09 Al-Shabab de Dubai 2-0 Al-Shaab (2008-09-19, pen -) -> Al-Shabab de Dubai 2-0 Al-Shaab (2008-09-20, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-09-19)
+  2009-0006 2008/09 Al-Jazira 1-1 Al-Wahda de Abu Dhabi (2008-09-19, pen -) -> Al-Wahda de Abu Dhabi 1-1 Al-Jazira (2008-09-20, pen -) | obs: mando corrigido (o ogol dá Al-Jazira 1-1 Al-Wahda de Abu Dhabi em 2008-09-19): o ogol e a RSSSF põem o Al-Jazira em casa nos dois turnos; o site oficial da liga (uaeproleague.ae) dá Al-Wahda 1-1 Al-Ja
+  2009-0023 2008/09 Sharjah 1-2 Ajman (2008-10-24, pen -) -> Sharjah 1-2 Ajman (2008-10-25, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-10-24)
+  2009-0024 2008/09 Shabab Al-Ahli 1-0 Al-Jazira (2008-10-24, pen -) -> Shabab Al-Ahli 1-0 Al-Jazira (2008-10-25, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-10-24)
+  2009-0029 2008/09 Al-Jazira 1-0 Al-Shaab (2008-11-06, pen -) -> Al-Jazira 1-0 Al-Shaab (2008-11-07, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-11-06)
+  2009-0030 2008/09 Al-Wasl 0-2 Shabab Al-Ahli (2008-11-06, pen -) -> Al-Wasl 0-2 Shabab Al-Ahli (2008-11-07, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-11-06)
+  2009-0041 2008/09 Shabab Al-Ahli 2-0 Al-Shaab (2008-11-23, pen -) -> Shabab Al-Ahli 2-0 Al-Shaab (2008-11-24, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-11-23)
+  2009-0042 2008/09 Al-Wahda de Abu Dhabi 0-1 Al-Ain (2008-11-23, pen -) -> Al-Wahda de Abu Dhabi 0-1 Al-Ain (2008-11-24, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-11-23)
+  2009-0047 2008/09 Al-Shaab 0-2 Khor Fakkan (2008-12-05, pen -) -> Al-Shaab 0-2 Khor Fakkan (2008-12-06, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-12-05)
+  2009-0048 2008/09 Al-Ain 0-2 Al-Jazira (2008-12-05, pen -) -> Al-Ain 0-2 Al-Jazira (2008-12-06, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-12-05)
+  2009-0053 2008/09 Al-Wahda de Abu Dhabi 1-2 Ajman (2008-12-12, pen -) -> Al-Wahda de Abu Dhabi 1-2 Ajman (2008-12-13, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-12-12)
+  2009-0054 2008/09 Shabab Al-Ahli 2-2 Al-Ain (2008-12-12, pen -) -> Shabab Al-Ahli 2-2 Al-Ain (2008-12-13, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2008-12-12)
+  2009-0073 2008/09 Al-Shabab de Dubai 1-1 Sharjah (2009-02-22, pen -) -> Al-Shabab de Dubai 1-1 Sharjah (2009-02-20, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-02-22)
+  2009-0074 2008/09 Khor Fakkan 1-4 Al-Jazira (2009-02-22, pen -) -> Khor Fakkan 1-4 Al-Jazira (2009-02-20, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-02-22)
+  2009-0075 2008/09 Al-Nasr de Dubai 1-3 Al-Shaab (2009-02-22, pen -) -> Al-Wahda de Abu Dhabi 1-3 Al-Wasl (2009-02-20, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-02-22)
+  2009-0076 2008/09 Ajman 1-3 Shabab Al-Ahli (2009-02-22, pen -) -> Al-Ain 2-2 Al-Dhafra (2009-02-20, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-02-22)
+  2009-0077 2008/09 Al-Wahda de Abu Dhabi 1-3 Al-Wasl (2009-02-22, pen -) -> Al-Nasr de Dubai 1-3 Al-Shaab (2009-02-21, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-02-22)
+  2009-0078 2008/09 Al-Ain 2-2 Al-Dhafra (2009-02-22, pen -) -> Ajman 1-3 Shabab Al-Ahli (2009-02-21, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-02-22)
+  2009-0079 2008/09 Al-Dhafra 1-2 Al-Shabab de Dubai (2009-03-03, pen -) -> Al-Dhafra 1-2 Al-Shabab de Dubai (2009-02-28, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-03-03)
+  2009-0080 2008/09 Shabab Al-Ahli 3-0 Al-Wahda de Abu Dhabi (2009-03-03, pen -) -> Al-Wasl 0-3 Al-Jazira (2009-02-28, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-03-03)
+  2009-0081 2008/09 Al-Wasl 0-3 Al-Jazira (2009-03-03, pen -) -> Al-Ain 2-1 Khor Fakkan (2009-02-28, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-03-03)
+  2009-0082 2008/09 Al-Ain 2-1 Khor Fakkan (2009-03-03, pen -) -> Al-Shaab 2-0 Ajman (2009-02-28, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-03-03)
+  2009-0083 2008/09 Al-Shaab 2-0 Ajman (2009-03-03, pen -) -> Shabab Al-Ahli 3-0 Al-Wahda de Abu Dhabi (2009-03-01, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-03-03)
+  2009-0084 2008/09 Sharjah 2-3 Al-Nasr de Dubai (2009-03-03, pen -) -> Sharjah 2-3 Al-Nasr de Dubai (2009-03-01, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-03-03)
+  2009-0097 2008/09 Al-Jazira 4-1 Sharjah (2009-04-18, pen -) -> Al-Nasr de Dubai 2-2 Al-Shabab de Dubai (2009-04-17, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-04-18)
+  2009-0098 2008/09 Al-Nasr de Dubai 2-2 Al-Shabab de Dubai (2009-04-18, pen -) -> Al-Wahda de Abu Dhabi 3-2 Al-Dhafra (2009-04-17, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-04-18)
+  2009-0099 2008/09 Ajman 0-5 Al-Ain (2009-04-18, pen -) -> Khor Fakkan 2-3 Shabab Al-Ahli (2009-04-17, pen -) | obs: data do site oficial e da RSSSF (o ogol dá 2009-04-18)
+  2009-0100 2008/09 Al-Wahda de Abu Dhabi 3-2 Al-Dhafra (2009-04-18, pen -) -> Al-Jazira 4-1 Sharjah (2009-04-18, pen -) | obs: 
+  2009-0101 2008/09 Khor Fakkan 2-3 Shabab Al-Ahli (2009-04-18, pen -) -> Ajman 0-5 Al-Ain (2009-04-18, pen -) | obs: 
+  2010-0067 2009/10 Al-Dhafra 1-4 Ajman (2010-01-28, pen -) -> Ajman 4-1 Al-Dhafra (2010-01-28, pen -) | obs: mando corrigido (o ogol dá Al-Dhafra 1-4 Ajman): o ogol repete o mando do 1º turno (Al-Dhafra 1-4 Ajman); o site oficial da liga (uaeproleague.ae), a RSSSF e a matriz da Wikipédia en dão Ajman 4-1 Al-
+  2010-0068 2009/10 Al-Jazira 2-1 Al-Shabab de Dubai (2010-01-28, pen -) -> Al-Shabab de Dubai 1-2 Al-Jazira (2010-01-28, pen -) | obs: mando corrigido (o ogol dá Al-Jazira 2-1 Al-Shabab de Dubai): o ogol põe o Al-Jazira em casa (2-1) nos dois turnos; a RSSSF dá Al-Shabab 1-2 Al-Jazira no 2º turno (28/01/2010) e o 1º turno com o Al-Ja
+  2010-0069 2009/10 Emirates Club 1-1 Sharjah (2010-01-29, pen -) -> Sharjah 1-1 Emirates Club (2010-01-29, pen -) | obs: mando corrigido (o ogol dá Emirates Club 1-1 Sharjah): o ogol repete o mando do 1º turno (Emirates 1-1 Sharjah); o site oficial da liga (uaeproleague.ae), a RSSSF e a matriz da Wikipédia en dão Sharja
+  2010-0070 2009/10 Al-Ain 2-0 Al-Nasr de Dubai (2010-01-29, pen -) -> Al-Nasr de Dubai 0-2 Al-Ain (2010-01-29, pen -) | obs: mando corrigido (o ogol dá Al-Ain 2-0 Al-Nasr de Dubai): o ogol repete o mando do 1º turno (Al-Ain 2-0 Al-Nasr); o site oficial da liga (uaeproleague.ae), a RSSSF e a matriz da Wikipédia en dão Al-Nas
+  2010-0071 2009/10 Al-Wasl 1-2 Baniyas (2010-01-30, pen -) -> Baniyas 2-1 Al-Wasl (2010-01-30, pen -) | obs: mando corrigido (o ogol dá Al-Wasl 1-2 Baniyas): o ogol repete o mando do 1º turno (Al-Wasl 1-2 Baniyas); o site oficial da liga (uaeproleague.ae), a RSSSF e a matriz da Wikipédia en dão Baniyas 2-1 A
+
+  == por temporada (só mudanças)
+  1997/98: com_data 146->21, com_observacao 0->125
+  1999/00: com_data 132->80, com_observacao 0->52
+  2008/09: com_observacao 1->28
+  2009/10: com_observacao 1->6
+  2010/11: autores 0->445, tipo_contra 0->2, tipo_normal 0->407, tipo_penalti 0->36
+  2011/12: autores 0->431, tipo_contra 0->4, tipo_normal 0->387, tipo_penalti 0->40
+  2012/13: autores 0->628, tipo_contra 0->7, tipo_normal 0->571, tipo_penalti 0->50
+  2013/14: autores 0->564, tipo_contra 0->6, tipo_normal 0->503, tipo_penalti 0->55
+  2014/15: autores 0->562, tipo_contra 0->7, tipo_normal 0->493, tipo_penalti 0->62
+  2015/16: autores 0->568, tipo_contra 0->17, tipo_normal 0->502, tipo_penalti 0->49
+  2016/17: autores 0->571, tipo_contra 0->20, tipo_normal 0->483, tipo_penalti 0->68
+  2017/18: autores 0->394, tipo_contra 0->5, tipo_normal 0->347, tipo_penalti 0->42
+  2018/19: autores 0->644, cartoes 0->490, tipo_contra 0->19, tipo_normal 0->625
+  2019/20: autores 0->385, cartoes 0->471, tipo_contra 0->10, tipo_normal 0->375
+  2020/21: autores 0->564, cartoes 0->715, com_estadio 0->182, tipo_contra 0->16, tipo_normal 0->548
+  2021/22: autores 0->516, cartoes 0->696, com_estadio 0->182, tipo_contra 0->10, tipo_normal 0->506
+  2022/23: autores 0->548, cartoes 0->693, com_estadio 0->182, tipo_contra 0->18, tipo_normal 0->530
+  2023/24: autores 0->620, cartoes 0->713, com_estadio 0->182, tipo_contra 0->20, tipo_normal 0->600
+  2024/25: autores 0->582, cartoes 0->713, com_estadio 0->182, tipo_contra 0->15, tipo_normal 0->567
+  2025/26: autores 0->513, cartoes 0->718, com_estadio 0->182, tipo_contra 0->18, tipo_normal 0->495
+
+  == soma dos autores por jogo x placar (commit)
+  base: Counter(); commit: Counter()
+
+  == autores novos: nomes suspeitos
+  gols (linha inteira) novos: 8535; sumidos: 0
+  suspeitos (23): [('Jô', 8), ('Magrão', 4), ('Marcão', 4), ('João Marcelo', 2), ('Rodrigo Pimpão', 1), ('Lucas Galvão', 1), ('João Victor', 1), ('João Marcos', 1), ('João Pedro', 1)]
+  tipos dos novos: Counter({'normal': 7939, 'penalti': 402, 'contra': 194})
+  fontes dos novos: Counter({'site oficial': 4372, 'transfermarkt': 4163})
+  minutos fora de 1..130 nos novos: [('2011-0012', 'Lamine Diarra', ''), ('2011-0012', 'Júlio César', ''), ('2015-0057', 'Khaled Ali Ali', ''), ('2016-0036', 'Fellipe Bastos', ''), ('2016-0042', 'Jô', ''), ('2016-0122', 'Sebastián Tagliabúe', ''), ('2016-0148', 'Omar Khribin', ''), ('2016-0148', 'Omar Khribin', ''), ('2017-0008', 'Danilo Asprilla', '')]
+  gols que existiam e mudaram (tipo antigo, novo, nome): [(('normal', 'normal', 'nome'), 10)]
+      1999-0060 55' Al-Ain: 'Salam Jawhar'/normal -> 'Sido Traoré'/normal
+      1999-0159 62' Al-Wasl: 'Nasser Eissa'/normal -> 'Mohamed Omar'/normal
+      2000-0126 90' Al-Jazira: 'Joel Tiehi'/normal -> 'Mohamed Abdullah'/normal
+      2001-0032 90' Al-Wahda de Abu Dhabi: 'Adel Matar'/normal -> 'Khamis Saeed'/normal
+      2001-0105 90' Shabab Al-Ahli: 'Mohamed Qassem'/normal -> 'Shehab Abdullah'/normal
+      2002-0053 90' Al-Wahda de Abu Dhabi: 'Mohammed Al-Anazi'/normal -> 'Yaser Salem'/normal
+      2004-0001 90' Al-Ain: 'Mohamed Omar'/normal -> 'Ali Al-Wahibi'/normal
+      2004-0022 90' Shabab Al-Ahli: 'Mohammed Juma'/normal -> 'Darko Metrovic'/normal
+      2005-0002 90' Shabab Al-Ahli: 'Ahmed Shah'/normal -> 'Mohammed A. Karimi'/normal
+      2005-0076 90' Sharjah: 'Faysal Darwishe'/normal -> 'Saeed Al-Kas'/normal

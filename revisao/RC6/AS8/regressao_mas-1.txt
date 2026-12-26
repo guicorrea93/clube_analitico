@@ -1,0 +1,92 @@
+### mas-1: 8cf6ba8ce -> 68f1a4f59
+  edicoes: 44 -> 44
+  partidas: 4063 -> 4427
+  classificacao_final: 550 -> 550
+  gols: 1596 -> 6741
+  artilheiros: 16 -> 18
+  clubes: 42 -> 42
+  cartoes: 0 -> 0
+  fases: 44 -> 44
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  2011 formato: 'pontos corridos, 14 clubes (sem jogos: só a tabela final)' -> 'pontos corridos, 14 clubes'
+  2011 fontes: 'lista de campeões (RSSSF); tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: Wikipédia; tabela: RSSSF'
+  2012 formato: 'pontos corridos, 14 clubes (sem jogos: só a tabela final)' -> 'pontos corridos, 14 clubes'
+  2012 fontes: 'lista de campeões (RSSSF); tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: Wikipédia; tabela: RSSSF'
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 364
+   novo  2011-0001  Felda United 2 x 1 Sri Pahang | Wikipédia
+   novo  2011-0002  Felda United 2 x 0 T-Team | Wikipédia
+   novo  2011-0003  Felda United 2 x 0 Perlis | Wikipédia
+   novo  2011-0004  Felda United 1 x 1 Sabah | Wikipédia
+   novo  2011-0005  Johor Darul Ta'zim 0 x 0 Felda United | Wikipédia
+   novo  2011-0006  Johor Darul Ta'zim 0 x 0 Kuala Lumpur City | Wikipédia
+   novo  2011-0007  Johor Darul Ta'zim 0 x 0 Negeri Sembilan | Wikipédia
+   novo  2011-0008  Johor Darul Ta'zim 0 x 0 Selangor | Wikipédia
+   novo  2011-0009  Kedah Darul Aman 1 x 0 Felda United | Wikipédia
+   novo  2011-0010  Kedah Darul Aman 1 x 2 Johor Darul Ta'zim | Wikipédia
+   novo  2011-0011  Kedah Darul Aman 1 x 1 Kelantan | Wikipédia
+   novo  2011-0012  Kedah Darul Aman 0 x 0 T-Team | Wikipédia
+   novo  2011-0013  Kedah Darul Aman 0 x 0 Perak | Wikipédia
+   novo  2011-0014  Kedah Darul Aman 2 x 1 Terengganu | Wikipédia
+   novo  2011-0015  Kelantan 6 x 0 Felda United | Wikipédia
+   novo  2011-0016  Kelantan 4 x 1 Johor Darul Ta'zim | Wikipédia
+   novo  2011-0017  Kelantan 3 x 0 Negeri Sembilan | Wikipédia
+   novo  2011-0018  Kelantan 1 x 1 Terengganu | Wikipédia
+   novo  2011-0019  Kelantan 2 x 1 Harimau Muda A | Wikipédia
+   novo  2011-0020  Kuala Lumpur City 0 x 1 Kedah Darul Aman | Wikipédia
+   novo  2011-0021  Kuala Lumpur City 0 x 2 Kelantan | Wikipédia
+   novo  2011-0022  Kuala Lumpur City 0 x 0 Sri Pahang | Wikipédia
+   novo  2011-0023  Kuala Lumpur City 1 x 1 Perak | Wikipédia
+   novo  2011-0024  Kuala Lumpur City 1 x 0 Sabah | Wikipédia
+   novo  2011-0025  Kuala Lumpur City 1 x 2 Terengganu | Wikipédia
+   novo  2011-0026  Negeri Sembilan 0 x 1 Felda United | Wikipédia
+   novo  2011-0027  Negeri Sembilan 0 x 1 Kuala Lumpur City | Wikipédia
+   novo  2011-0028  Negeri Sembilan 1 x 0 Sabah | Wikipédia
+   novo  2011-0029  Negeri Sembilan 1 x 2 Selangor | Wikipédia
+   novo  2011-0030  Negeri Sembilan 1 x 1 Terengganu | Wikipédia
+  campos mudados nos ids comuns:
+   publico: 915   ex: 2009-0006: '' -> '30000'; 2009-0007: '' -> '10000'; 2009-0009: '' -> '5000'
+   observacao: 85   ex: 1997-0001: '' -> 'data entre 5 e 6/04 (a página dá só o intervalo)'; 1997-0002: '' -> 'data entre 5 e 6/04 (a página dá só o intervalo)'; 1997-0003: '' -> 'data entre 5 e 6/04 (a página dá só o intervalo)'
+   data: 80   ex: 1997-0001: '1997-04-05' -> ''; 1997-0002: '1997-04-05' -> ''; 1997-0003: '1997-04-05' -> ''
+   mandante: 4   ex: 1997-0151: 'Brunei FA' -> 'Kelantan'; 1997-0188: 'Selangor' -> 'Perak'; 1998-0006: 'Brunei FA' -> 'Olympic 2000'
+   visitante: 4   ex: 1997-0151: 'Kelantan' -> 'Brunei FA'; 1997-0188: 'Perak' -> 'Selangor'; 1998-0006: 'Olympic 2000' -> 'Brunei FA'
+   gols_mandante: 2   ex: 1997-0151: '1' -> '0'; 1997-0188: '1' -> '2'
+   gols_visitante: 2   ex: 1997-0151: '0' -> '1'; 1997-0188: '2' -> '1'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 4
+    1997-0151 1997-08-09 Brunei FA 1 x 0 Kelantan -> 1997-08-09 Kelantan 0 x 1 Brunei FA
+    1997-0188 1997-09-02 Selangor 1 x 2 Perak -> 1997-09-02 Perak 2 x 1 Selangor
+    1998-0006 1998-04-04 Brunei FA 0 x 0 Olympic 2000 -> 1998-04-04 Olympic 2000 0 x 0 Brunei FA
+    1998-0038 1998-05-09 Brunei FA 1 x 1 Negeri Sembilan -> 1998-05-09 Negeri Sembilan 1 x 1 Brunei FA
+  placares mudados (sem inversão): 0
+  datas: perderam 80, mudaram 0, ganharam 0
+    perderam por temporada: {'1998': 35, '1997': 40, '1999': 5}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  1997: semdata 0->40
+  1998: semdata 0->35
+  1999: semdata 0->5
+  2009: autor 0->514 | publico 0->6
+  2011: jogos 0->182 | gols 0->440 | semdata 0->69
+  2012: jogos 0->182 | gols 0->489 | autor 0->486 | hora 0->181 | publico 0->69
+  2016: autor 0->381 | publico 0->122
+  2017: autor 0->408 | publico 0->130
+  2018: autor 0->402 | publico 0->10
+  2019: autor 0->387 | publico 0->127
+  2020: autor 0->211 | publico 0->1
+  2021: autor 0->357
+  2022: autor 0->388 | publico 0->132
+  2023: autor 0->625 | publico 0->182
+  2024/25: autor 0->472 | publico 0->155
+  2025/26: autor 0->514 | publico 0->50
+
+## artilheiros
+  + ('2023', 'Ayron del Valle') Selangor 22 | soma dos gols com autor (625 de 625)
+  + ('2025/26', 'Bergson da Silva') Johor Darul Ta'zim 27 | soma dos autores do transfermarkt (514 de 514 gols; páginas de rodada, saison_id 2025) e Wikipédia ms (Liga Super Malaysia 2025–26, Penjaring Teratas)
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

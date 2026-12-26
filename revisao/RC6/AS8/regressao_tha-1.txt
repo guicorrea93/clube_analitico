@@ -1,0 +1,220 @@
+### tha-1: d008a76e0 -> 442788e34
+  edicoes: 29 -> 29
+  partidas: 5866 -> 5867
+  classificacao_final: 441 -> 441
+  gols: 167 -> 10334
+  artilheiros: 31 -> 32
+  clubes: 54 -> 54
+  cartoes: 0 -> 0
+  fases: 31 -> 31
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  2001/02 formato: 'pontos corridos, 12 clubes (jogos incompletos)' -> 'pontos corridos, 12 clubes'
+
+## classificação mudada
+  2008: só observação mudou
+
+## partidas: ids sumidos 0, ids novos 1
+   novo  200102-0132 2002-01-22 Police United 1 x 1 Port | RSSSF
+  campos mudados nos ids comuns:
+   publico: 3431   ex: 2013-0001: '' -> '3586'; 2013-0002: '' -> '6856'; 2013-0003: '' -> '2530'
+   estadio: 1679   ex: 2019-0001: '' -> 'Ratchaburi Stadium'; 2019-0002: '' -> 'Khao Plong Stadium'; 2019-0003: '' -> 'PTT Stadium'
+   mandante: 128   ex: 200102-0002: 'Port' -> 'Police Tero'; 200102-0003: 'BBCU' -> 'Port'; 200102-0004: 'TOT' -> 'BBCU'
+   visitante: 128   ex: 200102-0002: 'Thailand Tobacco Monopoly' -> 'Bangkok Bank'; 200102-0003: 'Police United' -> 'Thailand Tobacco Monopoly'; 200102-0004: 'Navy' -> 'Police United'
+   gols_mandante: 96   ex: 200102-0003: '0' -> '1'; 200102-0004: '2' -> '0'; 200102-0005: '1' -> '2'
+   gols_visitante: 88   ex: 200102-0002: '2' -> '0'; 200102-0003: '0' -> '2'; 200102-0005: '1' -> '0'
+   data: 67   ex: 199697-0032: '1997-01-23' -> ''; 199697-0033: '1997-01-23' -> ''; 199697-0034: '1997-01-23' -> ''
+   observacao: 17   ex: 199697-0032: 'divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloc' -> 'data entre 23 e 25/01 (a página dá só o intervalo); divergên'; 199697-0033: 'divergência: a RSSSF dá os jogos de 23 e 25/01/1997 num bloc' -> 'data entre 23 e 25/01 (a página dá só o intervalo); divergên'; 199697-0034: '' -> 'data entre 23 e 25/01 (a página dá só o intervalo)'
+   fonte: 1   ex: 200102-0002: 'RSSSF' -> 'Soccerway'
+   fonte_id: 1   ex: 200102-0002: 'thai01' -> 'sw:CGlKZGld'
+  ids que mudaram de jogo (clubes diferentes): 130 ['200102-0002', '200102-0003', '200102-0004', '200102-0005', '200102-0006', '200102-0007', '200102-0008', '200102-0009', '200102-0010', '200102-0011']
+  mandos invertidos: 0
+  placares mudados (sem inversão): 121
+    200102-0002 Port 1 x 2 Thailand Tobacco Monopoly -> 1 x 0
+    200102-0003 BBCU 0 x 0 Police United -> 1 x 2
+    200102-0004 TOT 2 x 0 Navy -> 0 x 0
+    200102-0005 Krung Thai Bank 1 x 1 Super Power Samut Prakan -> 2 x 0
+    200102-0006 Navy 3 x 1 BBCU -> 1 x 1
+    200102-0007 Thailand Tobacco Monopoly 2 x 3 Police Tero -> 3 x 1
+    200102-0008 Super Power Samut Prakan 0 x 0 Air Force United -> 2 x 3
+    200102-0010 Police Tero 4 x 1 Navy -> 0 x 0
+    200102-0011 BBCU 1 x 1 Thailand Tobacco Monopoly -> 4 x 1
+    200102-0013 RBAC 0 x 2 Police Tero -> 1 x 1
+    200102-0014 TOT 2 x 3 Krung Thai Bank -> 0 x 2
+    200102-0015 Police United 0 x 1 Thailand Tobacco Monopoly -> 2 x 3
+    200102-0016 Port 2 x 2 Air Force United -> 0 x 1
+    200102-0017 Bangkok Bank 0 x 1 Navy -> 2 x 2
+    200102-0018 Police Tero 4 x 0 Super Power Samut Prakan -> 0 x 1
+    200102-0019 BBCU 0 x 0 RBAC -> 4 x 0
+    200102-0020 Thailand Tobacco Monopoly 0 x 2 Krung Thai Bank -> 0 x 0
+    200102-0021 Police United 0 x 0 TOT -> 0 x 2
+    200102-0022 Air Force United 5 x 1 BBCU -> 0 x 0
+    200102-0023 Krung Thai Bank 0 x 0 Police Tero -> 5 x 1
+    200102-0024 TOT 0 x 1 RBAC -> 0 x 0
+    200102-0025 Port 1 x 2 Super Power Samut Prakan -> 0 x 1
+    200102-0026 Navy 1 x 0 Police United -> 1 x 2
+    200102-0027 Thailand Tobacco Monopoly 2 x 3 Bangkok Bank -> 1 x 0
+    200102-0028 Police Tero 4 x 0 Air Force United -> 2 x 3
+    200102-0029 BBCU 1 x 2 Krung Thai Bank -> 4 x 0
+    200102-0030 RBAC 0 x 0 Port -> 1 x 2
+    200102-0031 TOT 0 x 1 Super Power Samut Prakan -> 0 x 0
+    200102-0032 TOT 0 x 4 BBCU -> 0 x 1
+    200102-0033 Port 0 x 2 Police Tero -> 0 x 4
+    200102-0034 Super Power Samut Prakan 3 x 1 Navy -> 0 x 2
+    200102-0035 Bangkok Bank 0 x 0 Air Force United -> 3 x 1
+    200102-0036 Police United 1 x 0 Krung Thai Bank -> 0 x 0
+    200102-0037 RBAC 2 x 3 Thailand Tobacco Monopoly -> 1 x 0
+    200102-0038 Police Tero 2 x 2 TOT -> 2 x 3
+    200102-0039 BBCU 1 x 0 Port -> 2 x 2
+    200102-0040 Bangkok Bank 2 x 2 BBCU -> 1 x 0
+    200102-0041 Police United 1 x 2 Police Tero -> 2 x 2
+    200102-0042 Navy 0 x 2 RBAC -> 1 x 2
+    200102-0043 Thailand Tobacco Monopoly 2 x 1 Super Power Samut Prakan -> 0 x 2
+    200102-0045 Air Force United 1 x 1 Krung Thai Bank -> 2 x 1
+    200102-0046 Bangkok Bank 2 x 1 TOT -> 1 x 1
+    200102-0047 Port 3 x 2 Police United -> 2 x 1
+    200102-0048 Navy 1 x 0 Thailand Tobacco Monopoly -> 3 x 2
+    200102-0049 TOT 0 x 2 Air Force United -> 1 x 0
+    200102-0050 RBAC 1 x 1 Police United -> 0 x 2
+    200102-0051 Super Power Samut Prakan 3 x 1 Bangkok Bank -> 1 x 1
+    200102-0052 Air Force United 2 x 0 Navy -> 3 x 1
+    200102-0053 Krung Thai Bank 1 x 2 Port -> 2 x 0
+    200102-0054 Police United 0 x 1 Super Power Samut Prakan -> 1 x 2
+    200102-0056 Krung Thai Bank 3 x 1 Navy -> 0 x 1
+    200102-0057 Air Force United 2 x 1 Thailand Tobacco Monopoly -> 3 x 1
+    200102-0058 Super Power Samut Prakan 1 x 1 RBAC -> 2 x 1
+    200102-0060 Port 3 x 0 TOT -> 1 x 1
+    200102-0061 Krung Thai Bank 2 x 0 RBAC -> 3 x 0
+    200102-0062 Police United 1 x 2 Air Force United -> 2 x 0
+    200102-0063 Port 2 x 0 Navy -> 1 x 2
+    200102-0064 Thailand Tobacco Monopoly 1 x 4 TOT -> 2 x 0
+    200102-0065 Bangkok Bank 1 x 1 Krung Thai Bank -> 1 x 4
+    200102-0066 Navy 1 x 2 Krung Thai Bank -> 1 x 1
+    200102-0067 Port 1 x 1 BBCU -> 1 x 2
+    200102-0068 Super Power Samut Prakan 5 x 1 Thailand Tobacco Monopoly -> 1 x 1
+    200102-0069 Police United 0 x 1 Bangkok Bank -> 5 x 1
+    200102-0070 Police Tero 1 x 1 Police United -> 0 x 1
+    200102-0071 Krung Thai Bank 0 x 1 Thailand Tobacco Monopoly -> 1 x 1
+    200102-0072 Port 1 x 1 RBAC -> 0 x 1
+    200102-0073 BBCU 0 x 0 Bangkok Bank -> 1 x 1
+    200102-0074 Navy 1 x 1 Air Force United -> 0 x 0
+    200102-0075 Super Power Samut Prakan 0 x 1 TOT -> 1 x 1
+    200102-0077 Air Force United 0 x 2 Super Power Samut Prakan -> 0 x 1
+    200102-0078 Police Tero 2 x 1 Port -> 0 x 2
+    200102-0079 Navy 1 x 0 TOT -> 2 x 1
+    200102-0080 Super Power Samut Prakan 4 x 1 Krung Thai Bank -> 1 x 0
+    200102-0081 RBAC 1 x 0 Air Force United -> 4 x 1
+    200102-0083 Police United 0 x 3 BBCU -> 1 x 0
+    200102-0084 Police United 2 x 0 RBAC -> 0 x 3
+    200102-0085 Thailand Tobacco Monopoly 0 x 1 BBCU -> 2 x 0
+    200102-0086 Bangkok Bank 0 x 0 Police Tero -> 0 x 1
+    200102-0087 Navy 1 x 2 Port -> 0 x 0
+    200102-0088 Krung Thai Bank 1 x 1 BBCU -> 1 x 2
+    200102-0089 Air Force United 0 x 2 Police United -> 1 x 1
+    200102-0090 Super Power Samut Prakan 1 x 0 Police Tero -> 0 x 2
+    200102-0091 RBAC 0 x 0 Navy -> 1 x 0
+    200102-0092 Thailand Tobacco Monopoly 1 x 3 Port -> 0 x 0
+    200102-0093 TOT 2 x 0 Bangkok Bank -> 1 x 3
+    200102-0094 RBAC 0 x 0 TOT -> 2 x 0
+    200102-0095 Air Force United 1 x 0 Police Tero -> 0 x 0
+    200102-0096 Super Power Samut Prakan 1 x 1 Police United -> 1 x 0
+    200102-0097 Port 0 x 0 Krung Thai Bank -> 1 x 1
+    200102-0098 RBAC 0 x 1 BBCU -> 0 x 0
+    200102-0099 Air Force United 0 x 0 TOT -> 0 x 1
+    200102-0100 Police Tero 3 x 0 Thailand Tobacco Monopoly -> 0 x 0
+    200102-0101 Navy 0 x 2 Bangkok Bank -> 3 x 0
+    200102-0102 Police United 0 x 1 Navy -> 0 x 2
+    200102-0103 BBCU 0 x 0 Police Tero -> 0 x 1
+    200102-0104 Bangkok Bank 1 x 0 RBAC -> 0 x 0
+    200102-0105 Krung Thai Bank 0 x 1 Air Force United -> 1 x 0
+    200102-0106 Super Power Samut Prakan 2 x 1 Port -> 0 x 1
+    200102-0107 TOT 1 x 0 Thailand Tobacco Monopoly -> 2 x 1
+    200102-0108 RBAC 0 x 1 Super Power Samut Prakan -> 1 x 0
+    200102-0110 BBCU 2 x 2 TOT -> 0 x 1
+    200102-0111 Thailand Tobacco Monopoly 1 x 0 Navy -> 2 x 2
+    200102-0112 Navy 0 x 1 Super Power Samut Prakan -> 1 x 0
+    200102-0113 RBAC 0 x 0 Krung Thai Bank -> 0 x 1
+    200102-0115 Thailand Tobacco Monopoly 1 x 0 Police United -> 0 x 0
+    200102-0116 Port 1 x 1 Bangkok Bank -> 1 x 0
+    200102-0117 TOT 0 x 1 Police Tero -> 1 x 1
+    200102-0118 Bangkok Bank 1 x 2 Super Power Samut Prakan -> 0 x 1
+    200102-0119 Police Tero 4 x 0 RBAC -> 1 x 2
+    200102-0120 Krung Thai Bank 3 x 1 Police United -> 4 x 0
+    200102-0121 BBCU 0 x 0 Navy -> 3 x 1
+    200102-0122 Thailand Tobacco Monopoly 3 x 0 Air Force United -> 0 x 0
+    200102-0123 TOT 0 x 0 Port -> 3 x 0
+    200102-0124 Krung Thai Bank 0 x 2 Bangkok Bank -> 0 x 0
+    200102-0125 Navy 0 x 3 Police Tero -> 0 x 2
+    200102-0126 Air Force United 1 x 1 Port -> 0 x 3
+    200102-0127 BBCU 3 x 1 Super Power Samut Prakan -> 1 x 1
+    200102-0128 Thailand Tobacco Monopoly 1 x 1 RBAC -> 3 x 1
+    200102-0129 TOT 0 x 1 Police United -> 1 x 1
+    200102-0130 Police Tero 1 x 0 Krung Thai Bank -> 0 x 1
+    200102-0131 Police United 1 x 1 Port -> 1 x 0
+  datas: perderam 5, mudaram 62, ganharam 0
+    mudou 200102-0002 2001-06-24 -> 2001-06-23 Police Tero x Bangkok Bank
+    mudou 200102-0004 2001-06-25 -> 2001-06-24 BBCU x Police United
+    mudou 200102-0006 2001-06-29 -> 2001-06-25 Krung Thai Bank x Super Power Samut Prakan
+    mudou 200102-0008 2001-06-30 -> 2001-06-29 Thailand Tobacco Monopoly x Police Tero
+    mudou 200102-0010 2001-07-02 -> 2001-06-30 Bangkok Bank x Port
+    mudou 200102-0012 2001-07-05 -> 2001-07-02 BBCU x Thailand Tobacco Monopoly
+    mudou 200102-0014 2001-07-06 -> 2001-07-05 RBAC x Police Tero
+    mudou 200102-0016 2001-07-07 -> 2001-07-06 Police United x Thailand Tobacco Monopoly
+    mudou 200102-0018 2001-07-08 -> 2001-07-07 Bangkok Bank x Navy
+    mudou 200102-0020 2001-07-09 -> 2001-07-08 BBCU x RBAC
+    mudou 200102-0022 2001-07-12 -> 2001-07-09 Police United x TOT
+    mudou 200102-0024 2001-07-13 -> 2001-07-12 Krung Thai Bank x Police Tero
+    mudou 200102-0026 2001-07-14 -> 2001-07-13 Port x Super Power Samut Prakan
+    mudou 200102-0028 2001-07-15 -> 2001-07-14 Thailand Tobacco Monopoly x Bangkok Bank
+    mudou 200102-0030 2001-07-16 -> 2001-07-15 BBCU x Krung Thai Bank
+    mudou 200102-0032 2001-07-20 -> 2001-07-16 TOT x Super Power Samut Prakan
+    mudou 200102-0034 2001-07-21 -> 2001-07-20 Port x Police Tero
+    mudou 200102-0036 2001-07-22 -> 2001-07-21 Bangkok Bank x Air Force United
+    mudou 200102-0038 2001-07-23 -> 2001-07-22 RBAC x Thailand Tobacco Monopoly
+    mudou 200102-0040 2001-07-26 -> 2001-07-23 BBCU x Port
+    mudou 200102-0042 2001-07-27 -> 2001-07-26 Police United x Police Tero
+    mudou 200102-0044 2001-07-28 -> 2001-07-27 Thailand Tobacco Monopoly x Super Power Samut Prakan
+    mudou 200102-0046 2001-07-30 -> 2001-07-28 Air Force United x Krung Thai Bank
+    mudou 200102-0048 2001-08-02 -> 2001-07-30 Port x Police United
+    mudou 200102-0050 2001-08-03 -> 2001-08-02 TOT x Air Force United
+    mudou 200102-0052 2001-08-05 -> 2001-08-03 Super Power Samut Prakan x Bangkok Bank
+    mudou 200102-0054 2001-08-06 -> 2001-08-05 Krung Thai Bank x Port
+    mudou 200102-0056 2001-08-10 -> 2001-08-06 RBAC x Bangkok Bank
+    mudou 200102-0058 2001-08-11 -> 2001-08-10 Air Force United x Thailand Tobacco Monopoly
+    mudou 200102-0060 2001-08-16 -> 2001-08-11 Bangkok Bank x Police United
+    mudou 200102-0062 2001-08-18 -> 2001-08-16 Krung Thai Bank x RBAC
+    mudou 200102-0064 2001-08-19 -> 2001-08-18 Port x Navy
+    mudou 200102-0066 2001-10-26 -> 2001-08-19 Bangkok Bank x Krung Thai Bank
+    mudou 200102-0068 2001-10-27 -> 2001-10-26 Port x BBCU
+    mudou 200102-0070 2001-11-09 -> 2001-10-27 Police United x Bangkok Bank
+    mudou 200102-0072 2001-11-10 -> 2001-11-09 Krung Thai Bank x Thailand Tobacco Monopoly
+    mudou 200102-0074 2001-11-11 -> 2001-11-10 BBCU x Bangkok Bank
+    mudou 200102-0076 2001-11-16 -> 2001-11-11 Super Power Samut Prakan x TOT
+    mudou 200102-0078 2001-11-23 -> 2001-11-16 Air Force United x Super Power Samut Prakan
+    mudou 200102-0080 2001-11-24 -> 2001-11-23 Navy x TOT
+    perderam por temporada: {'1996/97': 5}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  1996/97: semdata 0->5
+  2001/02: jogos 131->132 | gols 274->275
+  2013: autor 0->718 | publico 0->272
+  2014: autor 0->1049 | publico 0->378
+  2015: autor 0->870 | publico 0->306
+  2016: autor 0->820 | publico 0->277
+  2017: autor 0->1037 | publico 0->304
+  2018: autor 0->936 | publico 0->306
+  2019: autor 0->686 | estadio 0->240 | publico 0->240
+  2020/21: autor 0->698 | estadio 0->240 | publico 0->176
+  2021/22: autor 0->596 | estadio 0->240 | publico 0->212
+  2022/23: autor 0->647 | estadio 0->240 | publico 0->240
+  2023/24: autor 0->736 | estadio 0->239 | publico 0->240
+  2024/25: autor 0->732 | estadio 0->240 | publico 0->240
+  2025/26: autor 0->642 | estadio 0->240 | publico 0->240
+
+## artilheiros
+  + ('2025/26', 'Guilherme Bissoli') Buriram United 23 | transfermarkt (soma dos gols) e Wikipédia th
+  ~ ('1997', 'Worrawoot Srimaka') {'temporada': '1997', 'jogador': 'Worrawoot Srimaka', 'clube': 'Police Tero', 'gols': '17', 'fonte': 'Wikipédia en (lista de campeões), conferido com: federação (FAT) e Wikipédia th'} -> {'temporada': '1997', 'jogador': 'Worrawoot Srimaka', 'clube': 'Police Tero', 'gols': '17', 'fonte': 'Wikipédia en (lista de campeões), conferido com: federação (FAT)'}
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

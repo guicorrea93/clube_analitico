@@ -1,0 +1,121 @@
+### irn-1: a8e11a97f -> 2792ee37b
+  edicoes: 44 -> 44
+  partidas: 6754 -> 6756
+  classificacao_final: 722 -> 722
+  gols: 2287 -> 13465
+  artilheiros: 3 -> 23
+  clubes: 108 -> 108
+  cartoes: 0 -> 0
+  fases: 61 -> 61
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+  1992/93 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: RSSSF; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: RSSSF e Wikipédia (en e fa); tabela: RSSSF'
+  2006/07 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do transfermarkt'
+  2007/08 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do transfermarkt'
+  2008/09 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do transfermarkt'
+  2009/10 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do transfermarkt'
+  2010/11 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do transfermarkt'
+  2011/12 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do transfermarkt'
+  2012/13 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2013/14 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2014/15 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2015/16 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2016/17 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2017/18 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2018/19 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2019/20 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2020/21 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2021/22 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2022/23 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2023/24 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2024/25 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+  2025/26 fontes: 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (Wikipédia e RSSSF); jogos: ogol; tabela: RSSSF; autores dos gols: fichas do ogol'
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 2
+   novo  1993-0003  Tractor 1 x 1 Pas Tehran | Wikipédia
+   novo  1993-0004  Pas Tehran 1 x 1 Persepolis | RSSSF
+  campos mudados nos ids comuns:
+   observacao: 15   ex: 1990-0001: 'jogo de ida' -> 'autores dos gols: Wikipédia en (1989–90 Qods League) e fa (ج'; 1990-0003: 'jogo de volta' -> 'autores dos gols: Wikipédia en (1989–90 Qods League); a fa d'; 1990-0004: 'jogo de volta' -> 'autores dos gols: Wikipédia en (1989–90 Qods League) e fa (ج'
+   visitante: 10   ex: 1993-0002: 'Persepolis' -> 'Tractor'; 1999-0010: 'Sanat Naft' -> 'Esteghlal'; 1999-0165: 'Pas Tehran' -> 'Shahrdari Tabriz'
+   mandante: 9   ex: 1999-0010: 'Esteghlal' -> 'Sanat Naft'; 1999-0165: 'Shahrdari Tabriz' -> 'Pas Tehran'; 2000-0069: 'Saipa' -> 'Bahman'
+   gols_visitante: 6   ex: 1993-0002: '1' -> '0'; 2000-0069: '1' -> '0'; 2000-0122: '0' -> '1'
+   gols_mandante: 5   ex: 2000-0069: '0' -> '1'; 2000-0122: '1' -> '0'; 2004-0145: '3' -> '4'
+   data: 2   ex: 1990-0005: '' -> '1990-05-25'; 2005-0219: '2005-05-15' -> '2005-03-05'
+   fase: 1   ex: 1993-0002: 'Final' -> 'Semifinais'
+   fonte: 1   ex: 1993-0002: 'RSSSF' -> 'Wikipédia'
+   fonte_id: 1   ex: 1993-0002: 'iran1993' -> 'wikipedia:en:1992–93_Azadegan_League'
+  ids que mudaram de jogo (clubes diferentes): 1 ['1993-0002']
+  mandos invertidos: 9
+    1999-0010 1998-09-18 Esteghlal 1 x 1 Sanat Naft -> 1998-09-18 Sanat Naft 1 x 1 Esteghlal
+    1999-0165 1999-03-08 Shahrdari Tabriz 0 x 0 Pas Tehran -> 1999-03-08 Pas Tehran 0 x 0 Shahrdari Tabriz
+    2000-0069 1999-10-29 Saipa 0 x 1 Bahman -> 1999-10-29 Bahman 1 x 0 Saipa
+    2000-0122 2000-02-13 Esteghlal 1 x 0 Saipa -> 2000-02-13 Saipa 0 x 1 Esteghlal
+    2004-0133 2004-01-22 Fajr Sepasi 0 x 0 Paykan -> 2004-01-22 Paykan 0 x 0 Fajr Sepasi
+    2004-0145 2004-02-26 Persepolis 3 x 4 Pas Tehran -> 2004-02-26 Pas Tehran 4 x 3 Persepolis
+    2004-0156 2004-04-04 Aboomoslem 0 x 0 Bargh Shiraz -> 2004-04-04 Bargh Shiraz 0 x 0 Aboomoslem
+    2011-0092 2010-10-14 Rah Ahan 3 x 1 Shahrdari Tabriz -> 2010-10-14 Shahrdari Tabriz 1 x 3 Rah Ahan
+    2011-0250 2011-03-31 Shahrdari Tabriz 1 x 0 Rah Ahan -> 2011-03-31 Rah Ahan 0 x 1 Shahrdari Tabriz
+  placares mudados (sem inversão): 1
+    1993-0002 Pas Tehran 1 x 1 Persepolis -> 1 x 0
+  datas: perderam 0, mudaram 1, ganharam 1
+    mudou 2005-0219 2005-05-15 -> 2005-03-05 Damash Gilan x Saba Battery
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  1989/90: autor 0->16 | semdata 5->4
+  1992/93: jogos 2->4 | gols 4->7 | autor 0->2 | semdata 2->4
+  2006/07: autor 0->558
+  2007/08: autor 0->721
+  2008/09: autor 0->775
+  2009/10: autor 0->772
+  2010/11: autor 0->736
+  2011/12: autor 0->717
+  2012/13: autor 0->686
+  2013/14: autor 0->491
+  2014/15: autor 0->536
+  2015/16: autor 0->502
+  2016/17: autor 0->504
+  2017/18: autor 0->512
+  2018/19: autor 0->472
+  2019/20: autor 0->500
+  2020/21: autor 0->476
+  2021/22: autor 0->413
+  2022/23: autor 0->480
+  2023/24: autor 0->523
+  2024/25: autor 0->475
+  2025/26: autor 0->311
+
+## artilheiros
+  + ('2006/07', 'Erfan Olerum') Aboomoslem 17 | soma dos gols com autor (558 de 561); confere com a Wikipédia en
+  + ('2006/07', 'Mehdi Rajabzadeh') Zob Ahan 17 | soma dos gols com autor (558 de 561); confere com a Wikipédia en
+  + ('2007/08', 'Hadi Asghari') Rah Ahan 18 | soma dos gols com autor (721 de 721); confere com a Wikipédia en
+  + ('2007/08', 'Mohsen Khalili') Persepolis 18 | soma dos gols com autor (721 de 721); confere com a Wikipédia en
+  + ('2008/09', 'Arash Borhani') Esteghlal 20 | soma dos gols com autor (775 de 781); confere com a Wikipédia en
+  + ('2009/10', 'Emad Mohammed') Sepahan 19 | soma dos gols com autor (772 de 782); confere com a Wikipédia en
+  + ('2010/11', 'Reza Norouzi') Foolad 24 | soma dos gols com autor (736 de 742); confere com a Wikipédia en
+  + ('2011/12', 'Karim Ansarifard') Saipa 21 | soma dos gols com autor (717 de 720); confere com a Wikipédia en
+  + ('2012/13', 'Jalal Rafkhaei') Malavan 19 | soma dos gols com autor (686 de 686); confere com a Wikipédia en
+  + ('2013/14', 'Karim Ansarifard') Tractor 14 | soma dos gols com autor (491 de 493); confere com a Wikipédia en
+  + ('2014/15', 'Edinho') Tractor 20 | soma dos gols com autor (536 de 536); confere com a Wikipédia en
+  + ('2015/16', 'Mehdi Taremi') Persepolis 16 | soma dos gols com autor (502 de 502); confere com a Wikipédia en
+  + ('2016/17', 'Mehdi Taremi') Persepolis 18 | soma dos gols com autor (504 de 504); confere com a Wikipédia en
+  + ('2017/18', 'Ali Alipour') Persepolis 19 | soma dos gols com autor (512 de 512); confere com a Wikipédia en
+  + ('2019/20', 'Cheick Diabaté') Esteghlal 15 | soma dos gols com autor (500 de 503); confere com a Wikipédia en
+  + ('2020/21', 'Sajjad Shahbazzadeh') Sepahan 20 | soma dos gols com autor (476 de 476); confere com a Wikipédia en
+  + ('2021/22', 'Godwin Mensah') Mes Rafsanjan 14 | soma dos gols com autor (413 de 434); confere com a Wikipédia en
+  + ('2022/23', 'Shahriar Moghanlou') Sepahan 13 | soma dos gols com autor (480 de 480); confere com a Wikipédia en
+  + ('2023/24', 'Shahriar Moghanlou') Sepahan 16 | soma dos gols com autor (523 de 523); confere com a Wikipédia en
+  + ('2024/25', 'Amirhossein Hosseinzadeh') Tractor 14 | soma dos gols com autor (475 de 475); confere com a Wikipédia en
+
+## clubes: sumidos [] novos []
+  ~ Oghab nomes_fonte rsssf:Oghab Tehran:1972-1974|rsssf:Oghab:1972-1975 -> rsssf:Oghab:1972-1975|rsssf:Oghab Tehran:1972-1974
+  ~ Persepolis nomes_fonte ogol:Persepolis FC:2006-2026|rsssf:Perspolis Tehran:1971-2003|rsssf:Perspolis:1972-1995|rsssf:Persepolis Tehran:1972|rss -> ogol:Persepolis FC:2006-2026|rsssf:Perspolis Tehran:1971-2003|rsssf:Persepolis Tehran:1972|rsssf:Perspolis:1972-1995|rss
+  ~ Sepahan nomes_fonte ogol:Sepahan:2006-2026|rsssf:Sepahan Isfahan:1972-2003|rsssf:Sepahan:1972-1995|rsssf:Sepahan (Esfahan):1996-1998|rsssf:S -> ogol:Sepahan:2006-2026|rsssf:Sepahan:1972-1995|rsssf:Sepahan Isfahan:1972-2003|rsssf:Sepahan (Esfahan):1996-1998|rsssf:S
+
+## fases mudadas
+  - ('1992/93', '2', 'Semifinais', 'mata_mata', '', 'jogo_unico', 'prorrogação e pênaltis')
+  + ('1992/93', '2', 'Semifinais', 'mata_mata', '', 'ida_volta', 'gols no agregado, pênaltis')
+
+## cartões 0 -> 0

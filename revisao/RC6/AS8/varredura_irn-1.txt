@@ -1,0 +1,16 @@
+### irn-1 @ 2792ee37b: 6756 jogos, 13465 gols, 0 cartões
+gols de jogo inexistente: 0 []
+autores incoerentes: 0
+jogos com gols: completos / parciais por temporada (só onde há autor):
+    {'1970/71': (1, 0, 11), '1989/90': (4, 0, 4), '1992/93': (1, 0, 4), '1994/95': (1, 0, 3), '1999/00': (46, 0, 156), '2000/01': (91, 0, 115), '2001/02': (152, 0, 153), '2002/03': (20, 0, 155), '2003/04': (142, 0, 157), '2004/05': (200, 0, 206), '2005/06': (207, 0, 208), '2006/07': (210, 0, 211), '2007/08': (271, 0, 271), '2008/09': (285, 0, 286), '2009/10': (274, 0, 277), '2010/11': (268, 0, 270), '2011/12': (263, 0, 264), '2012/13': (260, 0, 260), '2013/14': (196, 0, 197), '2014/15': (210, 0, 210), '2015/16': (209, 0, 209), '2016/17': (209, 0, 209), '2017/18': (210, 0, 210), '2018/19': (198, 0, 199), '2019/20': (197, 0, 198), '2020/21': (210, 0, 210), '2021/22': (187, 0, 194), '2022/23': (197, 0, 197), '2023/24': (215, 0, 215), '2024/25': (206, 0, 206), '2025/26': (141, 0, 144)}
+tipos: {'normal': 11949, 'penalti': 1256, 'contra': 260}
+nomes suspeitos: 4 [('Reza Sahebi [pen]', 1), ('Alimirza Ostovari [pen]', 1), ('Vahid Mazaheri [pen.]', 1), ('Jahan S.n.', 1)]
+minutos estranhos: []
+fontes dos gols: [('ogol', 6002), ('transfermarkt', 5158), ('RSSSF', 2287), ('Wikipédia', 18)]
+jogos repetidos (mesmo dia e clubes): []
+clube com 2 jogos no dia: []
+clube x ele mesmo: []
+horas (hh): []
+público: n 136 min 50 max 110000 zeros 0 não numérico []
+estádios distintos: 0 []
+datas fora da temporada: 0 []

@@ -1,0 +1,50 @@
+jogos 6945 -> 8093; autores 4950 -> 15957; classif 985 -> 987
+
+== edições: campeão / vice / 3º e contagens que mudaram ==
+1951 | formato: 'pontos corridos, 8 clubes (só a tabela)' -> 'pontos corridos, 8 clubes (jogos em parte)'; entre 0->28; gols 0->136; jogos 0->28; semdata 0->28
+1953 | entre 0->15; gols 5->61; jogos 3->15; semdata 3->15
+1954 | formato: 'pontos corridos, 5 clubes (só a tabela)' -> 'pontos corridos, 5 clubes (jogos em parte)'; entre 0->10; gols 0->39; jogos 0->10; semdata 0->10
+1955 | entre 0->4
+1956 | entre 0->27; gols 19->71; jogos 7->27; semdata 7->27
+1960 | formato: 'torneio em fases, 25 clubes (só a tabela)' -> 'torneio em fases, 25 clubes (jogos em parte)'; entre 0->161; gols 0->422; jogos 0->161; semdata 0->161
+1961 | formato: 'torneio em fases, 32 clubes (só a tabela)' -> 'torneio em fases, 32 clubes (jogos em parte)'; entre 0->45; gols 0->116; jogos 0->45; semdata 0->45
+1962 | formato: 'torneio em fases, 29 clubes (só a tabela)' -> 'torneio em fases, 29 clubes (jogos em parte)'; entre 0->177; gols 0->436; jogos 0->177; semdata 0->177
+1963 | formato: 'torneio em fases, 42 clubes (só a tabela)' -> 'torneio em fases, 42 clubes (jogos em parte)'; classif 23->25; entre 0->246; gols 0->537; jogos 0->246; semdata 0->246
+1973 | formato: 'torneio em fases, 41 clubes (só a tabela)' -> 'torneio em fases, 41 clubes (jogos em parte)'; entre 0->21; gols 0->60; jogos 0->21; semdata 0->21
+1974 | formato: 'torneio em fases, 45 clubes (só a tabela)' -> 'torneio em fases, 45 clubes (jogos em parte)'; entre 0->78; gols 0->243; jogos 0->78; semdata 0->78
+1976 | formato: 'torneio em fases, 36 clubes (só a tabela)' -> 'torneio em fases, 36 clubes (jogos em parte)'; entre 0->109; gols 0->277; jogos 0->109; semdata 0->109
+1977 | formato: 'torneio em fases, 40 clubes (só a tabela)' -> 'torneio em fases, 40 clubes (jogos em parte)'; entre 0->211; gols 0->524; jogos 0->211; semdata 0->211
+1988 | formato: 'torneio em fases, 21 clubes (só a tabela)' -> 'torneio em fases, 21 clubes (jogos em parte)'; entre 0->30; gols 0->69; jogos 0->30; semdata 0->30
+1994 | autores 0->87
+1995 | autores 0->51
+1996 | autores 0->52
+1997 | autores 0->58
+1998 | autores 0->66
+1999 | autores 0->51
+2000 | autores 0->61
+2006 | autores 494->496
+2007 | autores 466->468
+2009 | autores 534->536
+2011 | autores 0->558; artilheiros [] -> ['Muriqui 16']
+2012 | autores 0->626; artilheiros [] -> ['Cristian Dănălache 23']
+2013 | autores 0->626; artilheiros [] -> ['Elkeson 24']
+2014 | autores 0->656; artilheiros [] -> ['Elkeson 28']
+2015 | autores 0->672; artilheiros [] -> ['Aloísio 22']
+2016 | autores 0->640; artilheiros [] -> ['Ricardo Goulart 19']
+2017 | autores 0->732; artilheiros [] -> ['Eran Zahavi 27']
+2018 | autores 0->768; artilheiros [] -> ['Wu Lei 27']
+2019 | autores 0->741; artilheiros [] -> ['Eran Zahavi 29']
+2020 | autores 0->321
+2021 | autores 0->447; artilheiros [] -> ['Júnior Negrão 14']
+2022 | autores 0->848; artilheiros [] -> ['Marcão 27']
+2023 | autores 0->657; artilheiros [] -> ['Léo Souza 19']
+2024 | autores 0->750; artilheiros [] -> ['Wu Lei 34']
+2025 | autores 0->771; artilheiros [] -> ['Fabio Abreu 28']
+2026 | autores 0->762; artilheiros [] -> ['Oscar Taty Maritu 23']
+
+== jogos da base: sumiram ou mudaram (por id e por par) ==
+mudou observacao: 15; ex.: ["1953-0001 '' -> 'data entre 25/02 e 05/03 (a página dá só o intervalo)'", "1953-0002 '' -> 'data entre 25/02 e 05/03 (a página dá só o intervalo)'", "1953-0003 '' -> 'data entre 25/02 e 05/03 (a página dá só o intervalo)'", "1955-0001 '' -> 'data entre 20/05 e 08/06 (a página dá só o intervalo)'"]
+
+== classificação: linhas que mudaram ==
+linha nova ('1963', 'Bayi') {'temporada': '1963', 'posicao': '12', 'clube': 'Bayi', 'jogos': '', 'vitorias': '', 'empates': '', 'derrotas': '', 'gols_pro': '', 'gols_contra': '', 'pontos': '', 'ajuste_pontos': '', 'situacao': '', 'fonte': 'RSSSF (chinahist) e zuqiuziliao (Web Archive)', 'observacao': '11º ou 12º, sem ordem entre os dois (RSSSF chinahist: "Shanghai and August 1st considered to have finished 11th and 12th"; zuqiuziliao 1963a: "上海队、八一队名次均保留在前12名以内"); jogou a fase final sem concorrer à colocação'}
+linha nova ('1963', 'Shanghai Shenhua') {'temporada': '1963', 'posicao': '11', 'clube': 'Shanghai Shenhua', 'jogos': '', 'vitorias': '', 'empates': '', 'derrotas': '', 'gols_pro': '', 'gols_contra': '', 'pontos': '', 'ajuste_pontos': '', 'situacao': '', 'fonte': 'RSSSF (chinahist) e zuqiuziliao (Web Archive)', 'observacao': '11º ou 12º, sem ordem entre os dois (RSSSF chinahist: "Shanghai and August 1st considered to have finished 11th and 12th"; zuqiuziliao 1963a: "上海队、八一队名次均保留在前12名以内"); não jogou a segunda fase (compromisso internacional)'}

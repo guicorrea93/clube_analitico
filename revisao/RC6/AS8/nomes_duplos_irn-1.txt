@@ -1,0 +1,78 @@
+fontes por temporada:
+  2006/07 {'transfermarkt': 558}
+  2007/08 {'transfermarkt': 721}
+  2008/09 {'transfermarkt': 775}
+  2009/10 {'transfermarkt': 772}
+  2010/11 {'transfermarkt': 736}
+  2011/12 {'transfermarkt': 717}
+  2012/13 {'ogol': 679, 'transfermarkt': 7}
+  2013/14 {'ogol': 488, 'transfermarkt': 3}
+  2014/15 {'ogol': 491, 'transfermarkt': 45}
+  2015/16 {'ogol': 452, 'transfermarkt': 50}
+  2016/17 {'ogol': 211, 'transfermarkt': 293}
+  2017/18 {'ogol': 484, 'transfermarkt': 28}
+  2018/19 {'ogol': 272, 'transfermarkt': 200}
+  2019/20 {'ogol': 441, 'transfermarkt': 59}
+  2020/21 {'ogol': 446, 'transfermarkt': 30}
+  2021/22 {'ogol': 380, 'transfermarkt': 33}
+  2022/23 {'ogol': 449, 'transfermarkt': 31}
+  2023/24 {'ogol': 474, 'transfermarkt': 49}
+  2024/25 {'ogol': 442, 'transfermarkt': 33}
+  2025/26 {'ogol': 293, 'transfermarkt': 18}
+pares de nomes de fontes diferentes com sobrenome comum no mesmo clube e temporada: 109
+{'2012/13': 1, '2014/15': 5, '2015/16': 1, '2016/17': 22, '2017/18': 5, '2018/19': 17, '2019/20': 7, '2020/21': 10, '2021/22': 6, '2022/23': 9, '2023/24': 10, '2024/25': 7, '2025/26': 9}
+  ('2012/13', 'Zob Ahan', 'Mohsen Mosalman', {'ogol': 3, 'transfermarkt': 1}, 'Mohsen Bayatiniya', {'ogol': 1})
+  ('2014/15', 'Tractor', 'Mohsen Delir', {'ogol': 6, 'transfermarkt': 1}, 'Mohsen Irannejad', {'ogol': 1})
+  ('2014/15', 'Persepolis', 'Mohammad Abbaszadeh', {'transfermarkt': 1, 'ogol': 4}, 'Mohammad Nouri', {'ogol': 5})
+  ('2014/15', 'Naft Tehran', 'Vahid Amiri', {'ogol': 4}, 'Vahid Hamdinejad', {'transfermarkt': 1, 'ogol': 1})
+  ('2014/15', 'Gostaresh Foolad', 'Magno', {'ogol': 4}, 'Magno Batista', {'transfermarkt': 1})
+  ('2014/15', 'Esteghlal Khuzestan', 'Mehdi Momeni', {'ogol': 6, 'transfermarkt': 1}, 'Mehdi Seyed Salehi', {'ogol': 6})
+  ('2015/16', 'Gostaresh Foolad', 'Hamidi Mohsen', {'ogol': 1}, 'Mohsen Hosseini', {'ogol': 1, 'transfermarkt': 1})
+  ('2016/17', 'Tractor', 'Edinho', {'ogol': 2, 'transfermarkt': 2}, 'Edinho Luciano', {'ogol': 2})
+  ('2016/17', 'Tractor', 'Mohammad Ebrahimi', {'ogol': 2, 'transfermarkt': 4}, 'Mohammad Nouri', {'ogol': 1})
+  ('2016/17', 'Esteghlal Khuzestan', 'Rahim Mehdi Zahivi', {'ogol': 6}, 'Mehdi Momeni', {'transfermarkt': 2})
+  ('2016/17', 'Esteghlal Khuzestan', 'Rahim Mehdi Zahivi', {'ogol': 6}, 'Mehdi Zobeidi', {'transfermarkt': 1})
+  ('2016/17', 'Siah Jamegan', 'Abbas Asgari', {'ogol': 2, 'transfermarkt': 2}, 'Vahid Asgari', {'transfermarkt': 1})
+  ('2016/17', 'Zob Ahan', 'Mohammadreza Abbasi', {'ogol': 1}, 'Seyed Mohammadreza Hosseini', {'transfermarkt': 3})
+  ('2016/17', 'Zob Ahan', 'Reza Hosseini', {'ogol': 1}, 'Seyed Mohammadreza Hosseini', {'transfermarkt': 3})
+  ('2016/17', 'Esteghlal', 'Omid Ebrahimi', {'ogol': 1, 'transfermarkt': 6}, 'Omid Noorafkan', {'transfermarkt': 3})
+  ('2016/17', 'Esteghlal', 'Mohsen Karimi', {'ogol': 2, 'transfermarkt': 1}, 'Mohsen Hosseini', {'ogol': 1})
+  ('2016/17', 'Esteghlal', 'Mohsen Hosseini', {'ogol': 1}, 'Majid Hosseini', {'transfermarkt': 1})
+  ('2016/17', 'Naft Tehran', 'Amir Motahari', {'ogol': 2}, 'Arsalan Motahari', {'transfermarkt': 2})
+  ('2016/17', 'Naft Tehran', 'Ghazi Najafabadi', {'ogol': 5}, 'Mohammad Ghazi', {'ogol': 1, 'transfermarkt': 6})
+  ('2016/17', 'Persepolis', 'Kamaleddin Kamyabinia', {'ogol': 3}, 'Kamal Kamyabinia', {'transfermarkt': 1})
+  ('2016/17', 'Foolad', 'Mahan Rahmani', {'ogol': 1}, 'Bakhtiar Rahmani', {'transfermarkt': 2})
+  ('2016/17', 'Saba Qom', 'Gholamreza Enayati', {'ogol': 1, 'transfermarkt': 1}, 'Enayati Reza', {'ogol': 1})
+  ('2016/17', 'Saba Qom', 'Ahmad Hasanzadeh', {'ogol': 1, 'transfermarkt': 1}, 'Hassanzadeh Ahmad', {'ogol': 1})
+  ('2016/17', 'Sepahan', 'Hajsafi Ehsan', {'ogol': 1}, 'Ehsan Haji Safi', {'ogol': 2, 'transfermarkt': 2})
+  ('2016/17', 'Sanat Naft', 'Reza Norouzi', {'ogol': 2}, 'Reza Jabireh', {'transfermarkt': 1})
+  ('2016/17', 'Sanat Naft', 'Mohammad Shadkam', {'ogol': 3, 'transfermarkt': 2}, 'Mohammad Pourmohammad', {'transfermarkt': 1})
+  ('2016/17', 'Sanat Naft', 'Mohammad Shadkam', {'ogol': 3, 'transfermarkt': 2}, 'Mohammad Nosrati', {'transfermarkt': 1})
+  ('2016/17', 'Sanat Naft', 'Nassari Hakim', {'ogol': 1}, 'Hakim Nasari', {'transfermarkt': 4})
+  ('2016/17', 'Sanat Naft', 'Jabirah Reza', {'ogol': 1}, 'Reza Jabireh', {'transfermarkt': 1})
+  ('2017/18', 'Saipa', 'Hossein Kanaani', {'ogol': 1}, 'Hossein Kamyab', {'transfermarkt': 1})
+  ('2017/18', 'Shahr Khodro', 'Mohammad Moradmand', {'ogol': 1}, 'Mohammad Ghazi', {'ogol': 10, 'transfermarkt': 1})
+  ('2017/18', 'Shahr Khodro', 'Mohammad Ghazi', {'ogol': 10, 'transfermarkt': 1}, 'Mohammad Mehdikhani', {'ogol': 1})
+  ('2017/18', 'Shahr Khodro', 'Hossein Mehraban', {'ogol': 4}, 'Hossein Fazeli', {'transfermarkt': 1})
+  ('2017/18', 'Tractor', 'Reza Azadi', {'ogol': 1}, 'Amir Reza Nasr Azadani', {'ogol': 1, 'transfermarkt': 1})
+  ('2018/19', 'Saipa', 'Reza Asadi', {'transfermarkt': 2, 'ogol': 3}, 'Reza Aliyari', {'transfermarkt': 1})
+  ('2018/19', 'Saipa', 'Reza Asadi', {'transfermarkt': 2, 'ogol': 3}, 'Reza Jafari', {'ogol': 1})
+  ('2018/19', 'Saipa', 'Reza Aliyari', {'transfermarkt': 1}, 'Reza Jafari', {'ogol': 1})
+  ('2018/19', 'Persepolis', 'Kamal Kamyabinia', {'transfermarkt': 2}, 'Kamaleddin Kamyabinia', {'ogol': 2})
+  ('2018/19', 'Pars Jonoubi Jam', 'Mohammad Nouri', {'transfermarkt': 4, 'ogol': 1}, 'Mohammad Shadkam', {'transfermarkt': 1})
+  ('2018/19', 'Esteghlal Khuzestan', 'Vahid Kheshtan', {'transfermarkt': 5}, 'Vahid Namdari', {'ogol': 1})
+nomes invertidos (mesmo clube e temporada): 0 Counter()
+um nome contido no outro: 13 Counter({'2004': 6, '2014': 2, '1999': 1, '2000': 1, '2006': 1, '2016': 1, '2024': 1})
+   ('1999/00', 'Zob Ahan', 'Reza Sahebi', 3, 'Reza Sahebi [pen]', 1)
+   ('2000/01', 'Sepahan', 'Amin Musavi', 1, 'Seyyed-Amin Musavi', 2)
+   ('2004/05', 'Esteghlal', 'A.Akbarpor', 1, 'Akbarpor', 2)
+   ('2004/05', 'Esteghlal', 'Akbarpor', 2, 'S.Akbarpor', 4)
+   ('2004/05', 'Foolad', 'Hamidi', 7, 'M.Hamidi', 1)
+   ('2004/05', 'Fajr Sepasi', 'Gh.Rezaei', 1, 'Rezaei', 3)
+   ('2004/05', 'Zob Ahan', 'Heidari', 2, 'Iman Heidari', 1)
+   ('2004/05', 'Zob Ahan', 'Heidari', 2, 'S.Heidari', 3)
+   ('2006/07', 'Foolad', 'Fábio', 3, 'Fábio Januário', 2)
+   ('2014/15', 'Gostaresh Foolad', 'Magno', 4, 'Magno Batista', 1)
+   ('2014/15', 'Gostaresh Foolad', 'Léo', 2, 'Léo Pimenta', 1)
+   ('2016/17', 'Tractor', 'Edinho', 4, 'Edinho Luciano', 2)
+   ('2024/25', 'Esteghlal Khuzestan', 'Kainã', 1, 'Kainã Nunes', 1)

@@ -1,0 +1,66 @@
+2018: tm 134 jogos lidos; pfl 139; {'igual': 26, 'sem par': 107, 'pfl fora de 12-23 (lançamento)': 1}; diferenças (min): []
+2019: tm 184 jogos lidos; pfl 182; {'igual': 152, 'diferente': 27, 'sem par': 5}; diferenças (min): [(120, 5), (180, 5), (105, 3), (-60, 2), (1020, 2), (-210, 2)]
+   2019-03-09 Dinamo 1-1 Nasaf: pfl 18:00 UZT, tm 12:00 CET -> 16:00 UZT
+   2019-03-10 Surkhon 1-1 Metallurg: pfl 17:00 UZT, tm 10:00 CET -> 14:00 UZT
+   2019-03-10 Navbahor 1-1 Kokand-1912: pfl 15:00 UZT, tm 12:00 CET -> 16:00 UZT
+   2019-03-31 Kokand-1912 0-0 Andijon: pfl 19:15 UZT, tm 15:15 CET -> 18:15 UZT
+   2019-04-04 Lokomotiv 4-0 Andijon: pfl 18:00 UZT, tm 12:00 CET -> 15:00 UZT
+   2019-04-07 Sogdiyona 0-3 Surkhon: pfl 19:15 UZT, tm 13:15 CET -> 16:15 UZT
+   2019-04-14 Surkhon 0-0 Pakhtakor: pfl 15:00 UZT, tm 13:15 CET -> 16:15 UZT
+   2019-04-27 Metallurg 3-1 Kokand-1912: pfl 17:30 UZT, tm 15:30 CET -> 18:30 UZT
+2020: tm 183 jogos lidos; pfl 190; {'igual': 118, 'sem par': 40, 'diferente': 11, 'pfl fora de 12-23 (lançamento)': 14}; diferenças (min): [(30, 2), (-60, 2), (90, 2), (-210, 1), (-240, 1), (60, 1)]
+   2020-03-07 Qizilqum 1-2 Surkhon: pfl 18:45 UZT, tm 14:15 CET -> 18:15 UZT
+   2020-06-19 Kokand-1912 4-0 Qizilqum: pfl 15:30 UZT, tm 16:00 CET -> 19:00 UZT
+   2020-06-19 Pakhtakor 5-0 Bunyodkor: pfl 16:00 UZT, tm 17:00 CET -> 20:00 UZT
+   2020-06-21 Andijon 0-2 Metallurg: pfl 20:00 UZT, tm 16:00 CET -> 19:00 UZT
+   2020-06-25 Kokand-1912 3-0 Surkhon: pfl 18:30 UZT, tm 15:15 CET -> 18:15 UZT
+   2020-07-06 Qizilqum 1-1 Andijon: pfl 19:00 UZT, tm 17:00 CET -> 20:00 UZT
+   2020-08-22 Navbahor 0-1 Mashal: pfl 18:30 UZT, tm 14:00 CET -> 17:00 UZT
+   2020-08-27 Lokomotiv 0-4 Nasaf: pfl 18:30 UZT, tm 14:00 CET -> 17:00 UZT
+2021: tm 183 jogos lidos; pfl 177; {'igual': 151, 'diferente': 24, 'sem par': 8}; diferenças (min): [(-120, 8), (60, 3), (30, 2), (120, 2), (135, 1), (25, 1)]
+   2021-03-10 Turon 1-2 Kokand-1912: pfl 18:30 UZT, tm 12:15 CET -> 16:15 UZT
+   2021-03-18 Turon 2-2 Lokomotiv: pfl 16:15 UZT, tm 14:15 CET -> 18:15 UZT
+   2021-03-18 OKMK 0-3 Pakhtakor: pfl 18:30 UZT, tm 16:30 CET -> 20:30 UZT
+   2021-03-19 Navbahor 0-0 Nasaf: pfl 18:30 UZT, tm 16:30 CET -> 20:30 UZT
+   2021-03-19 Qizilqum 1-1 Sogdiyona: pfl 18:30 UZT, tm 16:30 CET -> 20:30 UZT
+   2021-03-20 Surkhon 1-1 Kokand-1912: pfl 16:15 UZT, tm 14:15 CET -> 18:15 UZT
+   2021-03-20 Mashal 2-1 Metallurg: pfl 17:00 UZT, tm 15:00 CET -> 19:00 UZT
+   2021-03-20 Bunyodkor 3-1 Andijon: pfl 18:30 UZT, tm 16:30 CET -> 20:30 UZT
+2022: tm 182 jogos lidos; pfl 183; {'igual': 117, 'diferente': 58, 'sem par': 7}; diferenças (min): [(60, 21), (90, 17), (120, 9), (150, 5), (30, 3), (-90, 1)]
+   2022-03-31 Kokand-1912 1-0 Metallurg: pfl 18:30 UZT, tm 14:30 CET -> 17:30 UZT
+   2022-03-31 Bunyodkor 2-1 Dinamo: pfl 19:00 UZT, tm 15:00 CET -> 18:00 UZT
+   2022-04-01 Surkhon 1-2 OKMK: pfl 18:30 UZT, tm 14:30 CET -> 17:30 UZT
+   2022-04-01 Qizilqum 3-0 Neftchi: pfl 18:30 UZT, tm 14:30 CET -> 17:30 UZT
+   2022-04-01 Pakhtakor 1-0 Navbahor: pfl 19:00 UZT, tm 15:00 CET -> 18:00 UZT
+   2022-04-02 Lokomotiv 0-1 Nasaf: pfl 18:30 UZT, tm 14:30 CET -> 17:30 UZT
+   2022-04-02 Sogdiyona 1-1 Olympic: pfl 18:30 UZT, tm 14:30 CET -> 17:30 UZT
+   2022-04-26 Olympic 0-1 Qizilqum: pfl 18:30 UZT, tm 14:00 CET -> 17:00 UZT
+2023: tm 183 jogos lidos; pfl 182; {'diferente': 63, 'igual': 119, 'sem par': 1}; diferenças (min): [(60, 35), (150, 5), (180, 4), (75, 4), (120, 3), (-60, 3)]
+   2023-03-03 Metallurg 0-3 Neftchi: pfl 18:30 UZT, tm 13:00 CET -> 17:00 UZT
+   2023-03-05 Surkhon 1-3 OKMK: pfl 14:00 UZT, tm 13:00 CET -> 17:00 UZT
+   2023-04-02 Bunyodkor 0-0 Turon: pfl 17:00 UZT, tm 13:00 CET -> 16:00 UZT
+   2023-04-02 Metallurg 1-3 Pakhtakor: pfl 17:00 UZT, tm 13:00 CET -> 16:00 UZT
+   2023-04-07 Turon 0-1 Olympic: pfl 17:55 UZT, tm 14:00 CET -> 17:00 UZT
+   2023-04-09 OKMK 2-1 Navbahor: pfl 18:15 UZT, tm 15:05 CET -> 18:05 UZT
+   2023-04-14 Qizilqum 0-0 Surkhon: pfl 18:25 UZT, tm 14:30 CET -> 17:30 UZT
+   2023-04-17 Neftchi 1-1 Turon: pfl 17:00 UZT, tm 14:10 CET -> 17:10 UZT
+2024: tm 183 jogos lidos; pfl 182; {'igual': 169, 'sem par': 1, 'diferente': 13}; diferenças (min): [(120, 5), (60, 3), (-30, 2), (90, 1), (135, 1), (30, 1)]
+   2024-03-11 Qizilqum 2-1 Surkhon: pfl 18:30 UZT, tm 13:00 CET -> 17:00 UZT
+   2024-03-31 Navbahor 2-2 Surkhon: pfl 19:00 UZT, tm 14:00 CET -> 17:00 UZT
+   2024-04-06 Surkhon 2-1 OKMK: pfl 19:15 UZT, tm 14:00 CET -> 17:00 UZT
+   2024-05-07 OKMK 3-4 Nasaf: pfl 19:00 UZT, tm 15:30 CET -> 18:30 UZT
+   2024-05-26 Sogdiyona 4-0 Bunyodkor: pfl 19:00 UZT, tm 16:30 CET -> 19:30 UZT
+   2024-05-27 Lokomotiv 1-1 Surkhon: pfl 19:00 UZT, tm 15:00 CET -> 18:00 UZT
+   2024-05-30 Dinamo 2-0 Qizilqum: pfl 19:00 UZT, tm 15:00 CET -> 18:00 UZT
+   2024-05-31 Surkhon 1-0 Sogdiyona: pfl 19:00 UZT, tm 15:00 CET -> 18:00 UZT
+2025: tm 241 jogos lidos; pfl 240; {'igual': 221, 'sem par': 1, 'diferente': 19}; diferenças (min): [(-180, 4), (-240, 3), (-105, 3), (60, 1), (135, 1), (-90, 1)]
+   2025-04-02 Pakhtakor 5-0 Mashal: pfl 19:30 UZT, tm 15:30 CET -> 18:30 UZT
+   2025-03-29 Mashal 1-0 Sogdiyona: pfl 20:00 UZT, tm 13:45 CET -> 17:45 UZT
+   2025-03-29 Nasaf 0-0 Neftchi: pfl 18:30 UZT, tm 16:00 CET -> 20:00 UZT
+   2025-08-05 Pakhtakor 1-2 OKMK: pfl 17:00 UZT, tm 17:00 CET -> 20:00 UZT
+   2025-09-18 Surkhon 0-0 Mashal: pfl 18:30 UZT, tm 18:30 CET -> 21:30 UZT
+   2025-09-21 Andijon 2-2 Sogdiyona: pfl 17:00 UZT, tm 17:00 CET -> 20:00 UZT
+   2025-10-04 Bunyodkor 2-2 Nasaf: pfl 19:00 UZT, tm 16:15 CET -> 19:15 UZT
+   2025-10-05 Qizilqum 1-0 Mashal: pfl 19:00 UZT, tm 18:00 CET -> 21:00 UZT
+2026: tm 240 jogos lidos; pfl 240; {'igual': 239, 'sem par': 1}; diferenças (min): []
+TOTAL: {'igual': 1312, 'sem par': 171, 'pfl fora de 12-23 (lançamento)': 15, 'diferente': 215}; igual 85.9% dos casados com hora válida

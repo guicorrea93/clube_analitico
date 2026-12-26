@@ -1,0 +1,182 @@
+fecha ('1951', 'Liga', '') 8 clubes
+SEM TABELA PUBLICADA para ('1953', 'Campeonato', 'Final') jogos: 1
+fecha ('1953', 'Campeonato', 'Group 1') 4 clubes
+fecha ('1953', 'Campeonato', 'Group 2') 4 clubes
+SEM TABELA PUBLICADA para ('1953', 'Campeonato', 'Match Against Fourth Place') jogos: 1
+SEM TABELA PUBLICADA para ('1953', 'Campeonato', 'Second Place Match') jogos: 1
+fecha ('1954', 'Liga', '') 5 clubes
+DIVERGE ('1955', 'Liga', '') | North East Sports Institute: jogos [2, 1, 1, 0, 2, 1] x tabela [10, 5, 1, 4, 22, 19]; East China Sports Institute: jogos [2, 0, 1, 1, 1, 2] x tabela [10, 4, 3, 3, 19, 17]; Central Sports Institute: jogos [2, 1, 1, 0, 3, 1] x tabela [10, 8, 1, 1, 33, 8]; Dalian Shipyards: jogos [2, 0, 1, 1, 1, 3] x tabela [10, 8, 1, 1, 40, 7]; na tabela sem jogos: ['Locomotive', 'South Central Sports Institute', 'Yanbian Funde', 'Guangzhou FC', 'South West Sports Institute', 'Wuhan', 'Chongqing']
+SEM TABELA PUBLICADA para ('1956', 'Campeonato', 'Eight Place Match') jogos: 1
+SEM TABELA PUBLICADA para ('1956', 'Campeonato', 'First Round') jogos: 2
+SEM TABELA PUBLICADA para ('1956', 'Campeonato', 'Fourth Place Match') jogos: 1
+fecha ('1956', 'Campeonato', 'Group 1') 5 clubes
+fecha ('1956', 'Campeonato', 'Group 2') 5 clubes
+SEM TABELA PUBLICADA para ('1956', 'Campeonato', 'Second Place Match') jogos: 1
+SEM TABELA PUBLICADA para ('1956', 'Campeonato', 'Shenyang Sports Institute play for second place, Jilin for f') jogos: 2
+fecha ('1960', 'Campeonato', 'Chengdu Group') 8 clubes
+DIVERGE ('1960', 'Campeonato', 'Final Group') | Beijing Sports Institute fora da tabela [6, 6, 0, 0, 23, 3]
+fecha ('1960', 'Campeonato', 'Guangzhou Group') 7 clubes
+DIVERGE ('1960', 'Campeonato', 'Positions 16-23') | Guangdong Youth: jogos [6, 4, 1, 1, 11, 1] x tabela [7, 5, 1, 1, 12, 1]; Jiangsu FC: jogos [6, 3, 2, 1, 7, 4] x tabela [7, 3, 2, 2, 7, 5]
+fecha ('1960', 'Campeonato', 'Positions 7-15') 9 clubes
+fecha ('1960', 'Campeonato', 'Shanghai Group') 8 clubes
+DIVERGE ('1961', 'Campeonato', 'Final Group') | Yanbian Funde: jogos [7, 2, 0, 5, 8, 17] x tabela [8, 2, 1, 5, 8, 17]; Sichuan First City: jogos [7, 0, 2, 5, 4, 13] x tabela [8, 0, 3, 5, 4, 13]
+DIVERGE ('1961', 'Campeonato', 'Group 2') | na tabela sem jogos: ['Liaoning Whowin', 'Nanjing Army Unit', 'Shanghai Yangpu', 'Tianjin B', 'Bayi Youth', 'Shenyang Army Unit', 'Shanghai Shenhua', 'Liaoning Youth', 'Guangdong Youth', 'Beijing Workers']
+DIVERGE ('1962', 'Campeonato', 'Positions 12-20') | Beijing Youth: jogos [6, 3, 1, 2, 7, 6] x tabela [8, 5, 1, 2, 10, 6]; Hebei Youth: jogos [7, 3, 3, 1, 9, 2] x tabela [8, 4, 3, 1, 14, 3]; Liaoning Youth: jogos [6, 3, 1, 2, 6, 5] x tabela [8, 5, 1, 2, 13, 7]; Shanghai Youth: jogos [6, 3, 1, 2, 8, 7] x tabela [8, 3, 2, 3, 9, 9]; Jiangsu FC: jogos [7, 2, 0, 5, 5, 13] x tabela [8, 2, 0, 6, 6, 18]; Heilongjiang: jogos [6, 1, 1, 4, 4, 8] x tabela [8, 1, 2, 5, 5, 13]; Sichuan First City: jogos [6, 3, 2, 1, 10, 6] x tabela [8, 4, 2, 2, 11, 8]; Guangdong Youth: jogos [6, 1, 2, 3, 4, 9] x tabela [8, 1, 2, 5, 4, 11]
+DIVERGE ('1962', 'Campeonato', 'Positions 21-28') | Beijing Sports Team: jogos [5, 3, 0, 2, 6, 3] x tabela [7, 4, 1, 2, 10, 5]; Sichuan Youth: jogos [5, 1, 2, 2, 2, 5] x tabela [7, 2, 3, 2, 5, 6]; Beijing Workers: jogos [5, 2, 1, 2, 3, 2] x tabela [7, 2, 3, 2, 4, 3]; Guangzhou Qianwei: jogos [5, 0, 3, 2, 1, 3] x tabela [7, 1, 4, 2, 4, 5]; Shanghai Yangpu: jogos [5, 2, 1, 2, 3, 5] x tabela [7, 2, 2, 3, 3, 7]; Shenyang Army Unit: jogos [5, 2, 1, 2, 7, 7] x tabela [7, 2, 1, 4, 7, 10]
+fecha ('1962', 'Campeonato', 'Shanghai Group') 10 clubes
+fecha ('1962', 'Campeonato', 'Tianjin Group') 10 clubes
+fecha ('1962', 'Campeonato', 'Wuhan Group') 9 clubes
+DIVERGE ('1963', 'Campeonato', 'Group 1') | Bayi fora da tabela [5, 5, 0, 0, 16, 5]
+DIVERGE ('1963', 'Campeonato', 'Group 2') | Beijing Sports Institute fora da tabela [5, 4, 1, 0, 12, 3]
+fecha ('1963', 'Campeonato', 'Guangzhou Group') 6 clubes
+fecha ('1963', 'Campeonato', 'Hangzhou Group') 7 clubes
+fecha ('1963', 'Campeonato', 'Hefei Group') 6 clubes
+fecha ('1963', 'Campeonato', 'Nanjing Group') 9 clubes
+DIVERGE ('1963', 'Campeonato', 'Positions 13-21') | Yanbian Funde: jogos [7, 4, 1, 2, 8, 2] x tabela [8, 4, 2, 2, 8, 2]; Wuhan Optics Valley: jogos [7, 2, 2, 3, 8, 9] x tabela [8, 2, 3, 3, 8, 9]
+DIVERGE ('1963', 'Campeonato', 'Positions 5-10') | Guangdong Hongyuan: jogos [3, 1, 1, 1, 4, 5] x tabela [5, 3, 1, 1, 9, 6]; Liaoning Workers: jogos [3, 1, 1, 1, 4, 5] x tabela [5, 2, 1, 2, 8, 7]; Shanghai Youth: jogos [3, 1, 1, 1, 3, 1] x tabela [5, 1, 2, 2, 4, 5]; Beijing Sports Team: jogos [3, 0, 0, 3, 2, 9] x tabela [5, 1, 1, 3, 5, 11]; Shanghai Workers: jogos [3, 2, 1, 0, 5, 2] x tabela [5, 2, 2, 1, 7, 5]; Liaoning Youth: jogos [3, 2, 0, 1, 6, 2] x tabela [5, 2, 1, 2, 9, 8]
+fecha ('1963', 'Campeonato', 'Shanghai Group') 9 clubes
+fecha ('1963', 'Campeonato', 'Tianjin Group') 8 clubes
+fecha ('1963', 'Campeonato', 'Zhengzhou Group') 7 clubes
+fecha ('1973', 'Campeonato', 'Positions 33-39') 7 clubes
+fecha ('1974', 'Campeonato', 'Shanghai Youth and Gaungdong Youth qualified as third and fo') 13 clubes
+fecha ('1976', 'Campeonato', 'Chengdu Group') 9 clubes
+fecha ('1976', 'Campeonato', 'Luda Group') 8 clubes
+fecha ('1976', 'Campeonato', 'Shijiazhuang Group') 10 clubes
+DIVERGE ('1977', 'Campeonato', 'Group 1') | Tianjin Jinmen Tiger: jogos [4, 3, 0, 1, 6, 3] x tabela [5, 4, 0, 1, 7, 3]; Hebei: jogos [4, 0, 2, 2, 0, 4] x tabela [5, 0, 2, 3, 0, 5]; na tabela sem jogos: ['Jiangsu FC', 'Yunnan', 'Shaanxi', 'Liaoning Youth', 'Jiangxi', 'Air Force de Beijing', 'Sichuan First City', 'Heilongjiang', 'Hunan', 'Beijing Youth']
+DIVERGE ('1977', 'Campeonato', 'Group 2') | na tabela sem jogos: ['Beijing Army Unit', 'Yanbian Funde', 'Xinjiang', 'Kunming Army Unit', 'Guangdong Youth A', 'Anhui', 'Guangxi', 'Shanxi', 'Gansu', 'Guangdong Youth B']
+fecha ('1977', 'Campeonato', 'Jiujiang Group') 9 clubes
+fecha ('1977', 'Campeonato', 'Liuzhou Group') 9 clubes
+fecha ('1977', 'Campeonato', 'Nantong Group') 8 clubes
+fecha ('1977', 'Campeonato', 'Positions 13-18') 6 clubes
+fecha ('1977', 'Campeonato', 'Positions 19-22') 4 clubes
+DIVERGE ('1977', 'Campeonato', 'Positions 23-28') | Anhui: jogos [4, 3, 0, 1, 7, 8] x tabela [5, 3, 1, 1, 8, 9]; Air Force de Beijing: jogos [4, 1, 2, 1, 3, 2] x tabela [5, 1, 3, 1, 4, 3]
+fecha ('1977', 'Campeonato', 'Positions 29-32') 4 clubes
+DIVERGE ('1977', 'Campeonato', 'Positions 33-40') | Tibet: jogos [6, 1, 3, 2, 7, 6] x tabela [7, 1, 4, 2, 8, 7]; Guizhou: jogos [6, 1, 3, 2, 5, 7] x tabela [7, 1, 4, 2, 6, 8]
+DIVERGE ('1977', 'Campeonato', 'Positions 7-12') | Shandong Taishan: jogos [4, 0, 2, 2, 4, 7] x tabela [5, 0, 3, 2, 5, 8]; Shanghai Shenhua: jogos [4, 0, 2, 2, 2, 4] x tabela [5, 0, 3, 2, 3, 5]
+fecha ('1988', 'Campeonato', 'Group A') 6 clubes
+fecha ('1988', 'Campeonato', 'Group B') 6 clubes
+SEM TABELA PUBLICADA para ('1993', 'Campeonato', 'Championship Group') jogos: 7
+SEM TABELA PUBLICADA para ('1993', 'Campeonato', 'Consolation Group') jogos: 8
+fecha ('1993', 'Campeonato', 'Group A') 4 clubes
+fecha ('1993', 'Campeonato', 'Group B') 4 clubes
+
+== pares repetidos na mesma edição ==
+1955 ['East China Sports Institute', 'North East Sports Institute'] [('1955-0001', '', 1, 1, 'North East Sports Institute', 'RSSSF'), ('1955-0002', '', 1, 0, 'North East Sports Institute', 'RSSSF')]
+1955 ['Central Sports Institute', 'Dalian Shipyards'] [('1955-0003', '', 1, 1, 'Central Sports Institute', 'RSSSF'), ('1955-0004', '', 2, 0, 'Central Sports Institute', 'RSSSF')]
+1956 ['Locomotive', 'Nanjing Army Unit'] [('1956-0007', 'Eight Place Match', 0, 0, 'Nanjing Army Unit', 'RSSSF'), ('1956-0017', 'Group 1', 3, 2, 'Locomotive', 'zuqiuziliao')]
+1960 ['Shenyang Army Unit', 'Yanbian Funde'] [('1960-0001', 'Chengdu Group', 1, 0, 'Yanbian Funde', 'zuqiuziliao'), ('1960-0094', 'Final Group', 1, 1, 'Yanbian Funde', 'zuqiuziliao')]
+1960 ['Hebei Youth', 'Sichuan First City'] [('1960-0014', 'Chengdu Group', 2, 0, 'Sichuan First City', 'zuqiuziliao'), ('1960-0129', 'Positions 7-15', 1, 1, 'Hebei Youth', 'zuqiuziliao')]
+1960 ['Beijing Guoan', 'Sichuan First City'] [('1960-0015', 'Chengdu Group', 1, 0, 'Sichuan First City', 'zuqiuziliao'), ('1960-0132', 'Positions 7-15', 0, 0, 'Sichuan First City', 'zuqiuziliao')]
+1960 ['Beijing Guoan', 'Hebei Youth'] [('1960-0019', 'Chengdu Group', 3, 1, 'Hebei Youth', 'zuqiuziliao'), ('1960-0130', 'Positions 7-15', 3, 0, 'Hebei Youth', 'zuqiuziliao')]
+1960 ['Shaanxi', 'Shanghai D'] [('1960-0026', 'Chengdu Group', 2, 0, 'Shanghai D', 'zuqiuziliao'), ('1960-0141', 'Positions 16-23', 2, 2, 'Shanghai D', 'zuqiuziliao')]
+1960 ['Bayi Youth', 'Shanghai D'] [('1960-0027', 'Chengdu Group', 0, 1, 'Shanghai D', 'zuqiuziliao'), ('1960-0138', 'Positions 16-23', 2, 2, 'Shanghai D', 'zuqiuziliao')]
+1960 ['Bayi Youth', 'Shaanxi'] [('1960-0028', 'Chengdu Group', 3, 1, 'Shaanxi', 'zuqiuziliao'), ('1960-0158', 'Positions 16-23', 4, 0, 'Bayi Youth', 'zuqiuziliao')]
+1960 ['Bayi', 'Chemicals'] [('1960-0040', 'Guangzhou Group', 4, 0, 'Bayi', 'zuqiuziliao'), ('1960-0100', 'Positions 7-15', 6, 1, 'Bayi', 'zuqiuziliao')]
+1960 ['Bayi', 'Heilongjiang'] [('1960-0041', 'Guangzhou Group', 0, 0, 'Bayi', 'zuqiuziliao'), ('1960-0106', 'Positions 7-15', 1, 0, 'Bayi', 'zuqiuziliao')]
+1960 ['Chemicals', 'Heilongjiang'] [('1960-0044', 'Guangzhou Group', 1, 0, 'Chemicals', 'zuqiuziliao'), ('1960-0119', 'Positions 7-15', 1, 1, 'Chemicals', 'zuqiuziliao')]
+1960 ['Liaoning Youth', 'Shanghai Youth'] [('1960-0049', 'Guangzhou Group', 3, 0, 'Shanghai Youth', 'zuqiuziliao'), ('1960-0159', 'Positions 16-23', 4, 1, 'Shanghai Youth', 'zuqiuziliao')]
+1960 ['Liaoning Whowin', 'Tianjin Jinmen Tiger'] [('1960-0050', 'Shanghai Group', 3, 2, 'Tianjin Jinmen Tiger', 'zuqiuziliao'), ('1960-0078', 'Final Group', 1, 0, 'Tianjin Jinmen Tiger', 'zuqiuziliao')]
+1960 ['Beijing Youth', 'Nanjing Army Unit'] [('1960-0063', 'Shanghai Group', 1, 0, 'Beijing Youth', 'zuqiuziliao'), ('1960-0108', 'Positions 7-15', 0, 1, 'Beijing Youth', 'zuqiuziliao')]
+1960 ['Beijing Youth', 'Shanghai C'] [('1960-0064', 'Shanghai Group', 1, 0, 'Beijing Youth', 'zuqiuziliao'), ('1960-0109', 'Positions 7-15', 2, 0, 'Beijing Youth', 'zuqiuziliao')]
+1960 ['Nanjing Army Unit', 'Shanghai C'] [('1960-0068', 'Shanghai Group', 2, 2, 'Nanjing Army Unit', 'zuqiuziliao'), ('1960-0120', 'Positions 7-15', 0, 0, 'Nanjing Army Unit', 'zuqiuziliao')]
+1960 ['Guangdong Youth', 'Wuhan Optics Valley'] [('1960-0075', 'Shanghai Group', 1, 0, 'Guangdong Youth', 'zuqiuziliao'), ('1960-0142', 'Positions 16-23', 4, 0, 'Guangdong Youth', 'zuqiuziliao')]
+1960 ['Jiangsu FC', 'Wuhan Optics Valley'] [('1960-0077', 'Shanghai Group', 1, 1, 'Wuhan Optics Valley', 'zuqiuziliao'), ('1960-0147', 'Positions 16-23', 0, 0, 'Wuhan Optics Valley', 'zuqiuziliao')]
+1962 ['Chemicals', 'Hebei Youth'] [('1962-0032', 'Shanghai Group', 3, 0, 'Hebei Youth', 'zuqiuziliao'), ('1962-0135', 'Positions 12-20', 3, 0, 'Hebei Youth', 'zuqiuziliao')]
+1962 ['Chemicals', 'Jiangsu FC'] [('1962-0036', 'Shanghai Group', 1, 4, 'Jiangsu FC', 'zuqiuziliao'), ('1962-0149', 'Positions 12-20', 4, 1, 'Chemicals', 'zuqiuziliao')]
+1962 ['1st Ministry Machine Building', 'Bayi Youth'] [('1962-0081', 'Wuhan Group', 3, 0, 'Bayi Youth', 'zuqiuziliao'), ('1962-0162', 'Positions 21-28', 3, 0, 'Bayi Youth', 'zuqiuziliao')]
+1963 ['Guangdong Hongyuan', 'Liaoning Youth'] [('1963-0009', 'Shanghai Group', 1, 0, 'Guangdong Hongyuan', 'zuqiuziliao'), ('1963-0149', 'Group 1', 4, 1, 'Guangdong Hongyuan', 'zuqiuziliao')]
+1963 ['Beijing Sports Team', 'Guangdong Hongyuan'] [('1963-0010', 'Shanghai Group', 0, 1, 'Guangdong Hongyuan', 'zuqiuziliao'), ('1963-0169', 'Positions 5-10', 3, 1, 'Guangdong Hongyuan', 'zuqiuziliao')]
+1963 ['Beijing Sports Team', 'Liaoning Youth'] [('1963-0016', 'Shanghai Group', 1, 0, 'Liaoning Youth', 'zuqiuziliao'), ('1963-0175', 'Positions 5-10', 4, 0, 'Liaoning Youth', 'zuqiuziliao')]
+1963 ['Bayi Youth', 'Liaoning B'] [('1963-0027', 'Shanghai Group', 1, 0, 'Liaoning B', 'zuqiuziliao'), ('1963-0190', 'Positions 13-21', 2, 1, 'Bayi Youth', 'zuqiuziliao')]
+1963 ['Liaoning B', 'Shaanxi'] [('1963-0028', 'Shanghai Group', 2, 0, 'Liaoning B', 'zuqiuziliao'), ('1963-0204', 'Positions 13-21', 4, 3, 'Shaanxi', 'zuqiuziliao')]
+1963 ['Bayi Youth', 'Shaanxi'] [('1963-0031', 'Shanghai Group', 0, 1, 'Bayi Youth', 'zuqiuziliao'), ('1963-0186', 'Positions 13-21', 3, 0, 'Bayi Youth', 'zuqiuziliao')]
+1963 ['Hebei Youth', 'Liaoning Workers'] [('1963-0037', 'Nanjing Group', 2, 1, 'Hebei Youth', 'zuqiuziliao'), ('1963-0162', 'Group 2', 1, 0, 'Hebei Youth', 'zuqiuziliao')]
+1963 ['Liaoning Workers', 'Shanghai Workers'] [('1963-0045', 'Nanjing Group', 2, 0, 'Liaoning Workers', 'zuqiuziliao'), ('1963-0170', 'Positions 5-10', 3, 1, 'Shanghai Workers', 'zuqiuziliao')]
+1963 ['Sichuan Youth', 'Yanbian Funde'] [('1963-0058', 'Nanjing Group', 0, 0, 'Yanbian Funde', 'zuqiuziliao'), ('1963-0191', 'Positions 13-21', 3, 0, 'Yanbian Funde', 'zuqiuziliao')]
+1963 ['Sichuan Youth', 'Wuhan Optics Valley'] [('1963-0063', 'Nanjing Group', 3, 0, 'Sichuan Youth', 'zuqiuziliao'), ('1963-0197', 'Positions 13-21', 3, 1, 'Sichuan Youth', 'zuqiuziliao')]
+1963 ['Guangdong Meixian', 'Jiangsu FC'] [('1963-0071', 'Nanjing Group', 1, 0, 'Jiangsu FC', 'zuqiuziliao'), ('1963-0228', 'Hangzhou Group', 1, 0, 'Guangdong Meixian', 'zuqiuziliao')]
+1963 ['Beijing Youth', 'Tianjin Jinmen Tiger'] [('1963-0074', 'Tianjin Group', 1, 1, 'Tianjin Jinmen Tiger', 'zuqiuziliao'), ('1963-0142', 'Group 1', 3, 2, 'Beijing Youth', 'zuqiuziliao')]
+1963 ['Guangzhou FC', 'Heilongjiang'] [('1963-0091', 'Tianjin Group', 0, 0, 'Heilongjiang', 'zuqiuziliao'), ('1963-0208', 'Positions 13-21', 1, 1, 'Heilongjiang', 'zuqiuziliao')]
+1963 ['Heilongjiang', 'Nanjing Army Unit'] [('1963-0092', 'Tianjin Group', 0, 2, 'Heilongjiang', 'zuqiuziliao'), ('1963-0181', 'Positions 13-21', 3, 0, 'Nanjing Army Unit', 'zuqiuziliao')]
+1963 ['Guangzhou FC', 'Nanjing Army Unit'] [('1963-0095', 'Tianjin Group', 1, 0, 'Guangzhou FC', 'zuqiuziliao'), ('1963-0182', 'Positions 13-21', 1, 0, 'Nanjing Army Unit', 'zuqiuziliao')]
+1963 ['Guangxi', 'Jiangxi'] [('1963-0102', 'Hefei Group', 2, 0, 'Guangxi', 'zuqiuziliao'), ('1963-0240', 'Hangzhou Group', 1, 1, 'Guangxi', 'zuqiuziliao')]
+1963 ['Henan FC', 'Shandong Taishan'] [('1963-0117', 'Zhengzhou Group', 0, 1, 'Henan FC', 'zuqiuziliao'), ('1963-0225', 'Guangzhou Group', 2, 0, 'Henan FC', 'zuqiuziliao')]
+1977 ['Guangdong Hongyuan', 'Wuhan Optics Valley'] [('1977-0038', 'Jiujiang Group', 4, 1, 'Guangdong Hongyuan', 'zuqiuziliao'), ('1977-0103', 'Group 1', 2, 0, 'Guangdong Hongyuan', 'zuqiuziliao')]
+1977 ['Ningxia', 'Qinghai'] [('1977-0072', 'Jiujiang Group', 0, 0, 'Ningxia', 'zuqiuziliao'), ('1977-0191', 'Positions 33-40', 1, 0, 'Qinghai', 'zuqiuziliao')]
+1977 ['Fujian', 'Shanghai Shenhua'] [('1977-0074', 'Nantong Group', 0, 0, 'Shanghai Shenhua', 'zuqiuziliao'), ('1977-0127', 'Group 2', 4, 1, 'Shanghai Shenhua', 'zuqiuziliao'), ('1977-0141', 'Positions 7-12', 1, 0, 'Fujian', 'zuqiuziliao')]
+1977 ['Fujian', 'Shandong Taishan'] [('1977-0080', 'Nantong Group', 0, 1, 'Shandong Taishan', 'zuqiuziliao'), ('1977-0140', 'Positions 7-12', 3, 1, 'Fujian', 'zuqiuziliao')]
+1977 ['Beijing Army Unit', 'Jiangsu FC'] [('1977-0091', 'Nantong Group', 0, 0, 'Beijing Army Unit', 'zuqiuziliao'), ('1977-0145', 'Positions 13-18', 2, 1, 'Beijing Army Unit', 'zuqiuziliao')]
+1977 ['Shandong Taishan', 'Wuhan Optics Valley'] [('1977-0112', 'Group 1', 2, 1, 'Wuhan Optics Valley', 'zuqiuziliao'), ('1977-0137', 'Positions 7-12', 1, 1, 'Wuhan Optics Valley', 'zuqiuziliao')]
+1977 ['Hebei', 'Wuhan Optics Valley'] [('1977-0113', 'Group 1', 3, 0, 'Wuhan Optics Valley', 'zuqiuziliao'), ('1977-0136', 'Positions 7-12', 1, 1, 'Wuhan Optics Valley', 'zuqiuziliao')]
+1977 ['Hebei', 'Shandong Taishan'] [('1977-0114', 'Group 1', 0, 0, 'Shandong Taishan', 'zuqiuziliao'), ('1977-0142', 'Positions 7-12', 2, 1, 'Hebei', 'zuqiuziliao')]
+1977 ['Liaoning Whowin', 'Shanghai Shenhua'] [('1977-0128', 'Group 2', 3, 4, 'Shanghai Shenhua', 'zuqiuziliao'), ('1977-0134', 'Positions 7-12', 1, 0, 'Liaoning Whowin', 'zuqiuziliao')]
+1977 ['Fujian', 'Liaoning Whowin'] [('1977-0129', 'Group 2', 1, 0, 'Fujian', 'zuqiuziliao'), ('1977-0131', 'Positions 7-12', 4, 0, 'Liaoning Whowin', 'zuqiuziliao')]
+1993 ['Bayi', 'Shanghai Shenhua'] [('1993-0001', 'Group A', 1, 4, 'Shanghai Shenhua', 'RSSSF'), ('1993-0023', 'Group A', 0, 2, 'Bayi', 'RSSSF')]
+1993 ['Foshan', 'Guangzhou FC'] [('1993-0002', 'Group B', 2, 1, 'Guangzhou FC', 'RSSSF'), ('1993-0014', 'Group B', 4, 1, 'Foshan', 'RSSSF')]
+1993 ['Beijing Guoan', 'Dalian Shide'] [('1993-0003', 'Group B', 0, 0, 'Beijing Guoan', 'RSSSF'), ('1993-0013', 'Group B', 1, 0, 'Dalian Shide', 'RSSSF')]
+1993 ['Dalian Shide', 'Foshan'] [('1993-0004', 'Group B', 0, 1, 'Dalian Shide', 'RSSSF'), ('1993-0018', 'Group B', 1, 1, 'Foshan', 'RSSSF')]
+1993 ['Liaoning Whowin', 'Shanghai Shenhua'] [('1993-0005', 'Group A', 1, 1, 'Liaoning Whowin', 'RSSSF'), ('1993-0016', 'Group A', 0, 2, 'Shanghai Shenhua', 'RSSSF')]
+1993 ['Bayi', 'Guangdong Hongyuan'] [('1993-0006', 'Group A', 2, 1, 'Guangdong Hongyuan', 'RSSSF'), ('1993-0015', 'Group A', 2, 1, 'Guangdong Hongyuan', 'RSSSF')]
+1993 ['Beijing Guoan', 'Guangzhou FC'] [('1993-0007', 'Group B', 2, 1, 'Guangzhou FC', 'RSSSF'), ('1993-0017', 'Group B', 0, 1, 'Beijing Guoan', 'RSSSF')]
+1993 ['Guangdong Hongyuan', 'Shanghai Shenhua'] [('1993-0008', 'Group A', 3, 1, 'Guangdong Hongyuan', 'RSSSF'), ('1993-0020', 'Group A', 1, 1, 'Shanghai Shenhua', 'RSSSF')]
+1993 ['Bayi', 'Liaoning Whowin'] [('1993-0009', 'Group A', 0, 2, 'Bayi', 'RSSSF'), ('1993-0019', 'Group A', 2, 1, 'Liaoning Whowin', 'RSSSF')]
+1993 ['Beijing Guoan', 'Foshan'] [('1993-0010', 'Group B', 1, 5, 'Foshan', 'RSSSF'), ('1993-0022', 'Group B', 4, 1, 'Beijing Guoan', 'RSSSF')]
+1993 ['Dalian Shide', 'Guangzhou FC'] [('1993-0011', 'Group B', 2, 0, 'Dalian Shide', 'RSSSF'), ('1993-0021', 'Group B', 1, 1, 'Guangzhou FC', 'RSSSF')]
+1993 ['Guangdong Hongyuan', 'Liaoning Whowin'] [('1993-0012', 'Group A', 2, 3, 'Liaoning Whowin', 'RSSSF'), ('1993-0024', 'Group A', 0, 2, 'Guangdong Hongyuan', 'RSSSF')]
+1993 ['Dalian Shide', 'Liaoning Whowin'] [('1993-0025', 'Championship Group', 1, 1, 'Dalian Shide', 'RSSSF'), ('1993-0033', 'Championship Group', 1, 1, 'Liaoning Whowin', 'RSSSF')]
+1993 ['Beijing Guoan', 'Guangdong Hongyuan'] [('1993-0026', 'Championship Group', 1, 2, 'Guangdong Hongyuan', 'RSSSF'), ('1993-0034', 'Championship Group', 2, 2, 'Beijing Guoan', 'RSSSF')]
+1993 ['Foshan', 'Shanghai Shenhua'] [('1993-0027', 'Consolation Group', 0, 0, 'Foshan', 'RSSSF'), ('1993-0035', 'Consolation Group', 1, 3, 'Shanghai Shenhua', 'RSSSF')]
+1993 ['Bayi', 'Guangzhou FC'] [('1993-0028', 'Consolation Group', 0, 0, 'Bayi', 'RSSSF'), ('1993-0036', 'Consolation Group', 1, 1, 'Guangzhou FC', 'RSSSF')]
+1993 ['Beijing Guoan', 'Liaoning Whowin'] [('1993-0030', 'Championship Group', 2, 1, 'Beijing Guoan', 'RSSSF'), ('1993-0037', 'Championship Group', 2, 1, 'Liaoning Whowin', 'RSSSF')]
+1993 ['Bayi', 'Foshan'] [('1993-0031', 'Consolation Group', 4, 0, 'Foshan', 'RSSSF'), ('1993-0038', 'Consolation Group', 2, 0, 'Bayi', 'RSSSF')]
+1993 ['Guangzhou FC', 'Shanghai Shenhua'] [('1993-0032', 'Consolation Group', 3, 0, 'Guangzhou FC', 'RSSSF'), ('1993-0039', 'Consolation Group', 1, 1, 'Shanghai Shenhua', 'RSSSF')]
+
+== tabelas publicadas sem jogos (grupo) ==
+('1957', 'Liga', '') 12 linhas
+('1958', 'Liga', '') 11 linhas
+('1961', 'Campeonato', 'Championship Group') 18 linhas
+('1961', 'Campeonato', 'Consolation Group') 10 linhas
+('1961', 'Campeonato', 'Group 1') 13 linhas
+('1962', 'Campeonato', 'Final Group') 11 linhas
+('1963', 'Campeonato', 'Positions 1-4') 4 linhas
+('1963', 'Campeonato', 'Positions 22-25') 4 linhas
+('1964', 'Liga', '') 12 linhas
+('1965', 'Liga', '') 10 linhas
+('1966', 'Liga', '') 10 linhas
+('1973', 'Campeonato', 'Chengdu Group') 7 linhas
+('1973', 'Campeonato', 'Final Round') 7 linhas
+('1973', 'Campeonato', 'Hefei Group') 9 linhas
+('1973', 'Campeonato', 'Luda Group') 9 linhas
+('1973', 'Campeonato', 'Positions 21-32') 12 linhas
+('1973', 'Campeonato', 'Positions 9-20') 12 linhas
+('1973', 'Campeonato', 'Wuhan Group') 9 linhas
+('1974', 'Campeonato', 'Chongqing Group') 10 linhas
+('1974', 'Campeonato', 'Guangzhou Group') 9 linhas
+('1974', 'Campeonato', 'Liaoning Youth and Tianjin Youth qualified as winners and ru') 10 linhas
+('1974', 'Campeonato', 'Nanchang Group') 11 linhas
+('1974', 'Campeonato', 'Nanning Group') 11 linhas
+('1974', 'Campeonato', 'Positions 25-28') 4 linhas
+('1974', 'Campeonato', 'Positions 29-32') 4 linhas
+('1974', 'Campeonato', 'Positions 33-36') 4 linhas
+('1974', 'Campeonato', 'Positions 37-40') 4 linhas
+('1974', 'Campeonato', 'Positions 41-42') 2 linhas
+('1976', 'Campeonato', 'Xiamen Group') 9 linhas
+('1977', 'Campeonato', 'Championship Group') 5 linhas
+('1977', 'Campeonato', 'Luda Group') 9 linhas
+('1978', 'Liga', '') 16 linhas
+('1979', 'Liga', '') 16 linhas
+('1980', 'Liga', '') 16 linhas
+('1981', 'Liga', '') 16 linhas
+('1982', 'Liga', '') 16 linhas
+('1984', 'Liga', '') 16 linhas
+('1985', 'Liga', '') 16 linhas
+('1986', 'Liga', '') 15 linhas
+('1987', 'Liga', '') 8 linhas
+('1988', 'Campeonato', 'Final') 12 linhas
+('1988', 'Campeonato', 'First Round') 21 linhas
+('1989', 'Liga', '') 8 linhas
+('1990', 'Liga', '') 8 linhas
+('1991', 'Liga', '') 8 linhas
+('1992', 'Liga', '') 8 linhas
+('1993', 'Campeonato', 'Final Table') 8 linhas
+Counter({'grupos': 51, 'fecha': 35, 'diverge': 16})

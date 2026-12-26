@@ -480,3 +480,22 @@ Abertos por dono: América do Sul 270, Brasil 173, Europa 140, banco e painel 11
 `achados.csv` em 26/12 (3): 3215 achados, 728 abertos (61 altos, 295 médios, 372 baixos), 2013 corrigidos, 474
 `nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 89, África 20, Oceania 18,
 Ásia 16, CONCACAF 6.
+
+## 23. Ásia: ajustes de fonte de 25-26/12 e 1ª revisão da qat-1 e da chn-1 de 1951 a 1993 (26/12/2026)
+
+- **AS6 (chn-1):** +1.148 jogos de 1951 a 1988 (35 dos 51 grupos fecham direto com a RSSSF; os outros com motivo), +11.007
+  autores; nenhum campeão mudado. 1ª revisão de 1951-1993: altos RC5-301 (nenhum rebaixado marcado) e RC5-305 (vice de
+  1953, D-249); médios RC5-302 a 304, 306. Não sobe.
+- **AS7 (aus-1, uzb-1):** aus-1 1984 com os 336 jogos que fecham a RSSSF nos 24 clubes; uzb-1 só autores e 10 datas. 6 de
+  10 ids corrigidos; novos RC5-312 a 319 (3 médios). Sobem.
+- **AS8 (tha-1, mas-1, irn-1):** 5 corrigidos e 1 `nao-e-erro` dos 6; novos RC5-320 a 326 (2 médios). tha e mas sobem; irn
+  recarrega.
+- **AS9 (jpn-1, kor-1, ksa-1, uae-1):** nenhum jogo nem campeão mudou; novos RC5-327 a 334 (3 médios). Recarregam.
+- **QAT1 (1ª revisão):** 16 achados (1 alto: QAT1-001 rebaixado de 2023/24 que falta; 7 médios; 6 baixos; 2 `nao-e-erro`);
+  campeões 62/62 e vices 36/36. Relatório `docs/revisao/qat-1.md`. Recarrega.
+- **Decisões:** D-249 a D-253 (26/12, todas pela recomendação).
+- Recados: 26/12 (2) à Ásia e 26/12 (4) ao agente 1. Roteiro: `revisao/RC6/brutos/brief-as-26-12.md`.
+
+`achados.csv` em 26/12 (4): 3265 achados, 764 abertos (64 altos, 308 médios, 392 baixos), 2024 corrigidos, 477
+`nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 89, Ásia 52, África 20,
+Oceania 18, CONCACAF 6.

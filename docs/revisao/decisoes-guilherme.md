@@ -181,6 +181,11 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-230 a D-247 (Europa lote 1 e regras comuns, respondidas em 26/12):** recomendação em todas (D-230: refundação = outro clube
   na Europa; D-245: o dia do ogol/Soccerway dentro do intervalo fica, com nota; D-246: dia com "?" fica, com nota; D-247: D-02 por pontos por jogo).
 - **D-248 (Brasil, 26/12):** os 7 vices mudados pela coleta (SE 1982, CE 1992, PR 1980, MA 1980, MA 1927, MA 1928, RN 2002) confirmados.
+- **D-249 (Ásia, chn-1, 26/12):** vice de 1953 = East China (B); North East China 3º; 1953-0003 East China 1-0 North East China e 1953-0002 East China 2-1 Railways.
+- **D-250 (Ásia, chn-1, 26/12):** o "Shanghai A" de 1960 = Shanghai Shenhua (A); o Shanghai Sports Institute de 1956 e 1957 fica à parte.
+- **D-251 (Ásia, uzb-1, 26/12):** hora de 2018 a 2026 do pfl.uz só onde o transfermarkt dá a mesma hora (D); sem hora nos outros, com nota; fora de 12:00-23:00, sempre sem hora.
+- **D-252 (Ásia, kor-1, 26/12):** rodada de 1984 a 2012 pelo calendário da Wikipédia ko (A); jogo adiado fica na rodada original; onde a ko não tem, fica como hoje.
+- **D-253 (Ásia, qat-1, 26/12):** artilheiro com o nome confirmado e o número de uma fonte só: fica o número da lista oficial (qsl.qa), ou o da soma quando ela cobre 95% ou mais dos gols (A); as outras fontes na observação.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3939,6 +3944,22 @@ A coleta Brasil (b1516f86, dfd9b513) pediu ao Guilherme para confirmar os vices 
 - **MA 1927 Sampaio Corrêa e 1928 Luso Brasileiro** (BRMA1-007): as linhas "(AMEA)" do resumo do FN, com a Wikipédia, dão as duas fontes.
 - **RN 2002:** Coríntians (BRRN1-001): a página traz a final Coríntians x América.
 - **Fora desta decisão:** o vice de SC 1931 mudado na parte 7 (b1516f86) está ERRADO (RC5-269): a página diz que o Atlético foi suspenso e o 2º lugar ficou com o Caxias.
+
+## Decisões novas (26/12/2026, Ásia: reconferência dos ajustes e 1ª revisão da qat-1)
+
+Perguntas da coleta Ásia (recados de 25/12) e da revisão de 26/12 (AS6, AS7, AS9, QAT1), com a prova conferida pela revisão.
+**Respondidas em 26/12: todas pela recomendação.**
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-249 | chn-1 | Vice de 1953: North East China (RSSSF, lista en) ou East China (zuqiuziliao 1953a; zh 上海足球队, citando o livro 上海足球运动半世纪, 2014) | B: East China (**respondida 26/12**) |
+| D-250 | chn-1 | "Shanghai A" de 1960 e "Shanghai Sports Institute" de 1956 = Shanghai Shenhua? | A: só o de 1960 (**respondida 26/12**) |
+| D-251 | uzb-1 | Hora de 2018 a 2026 pelo pfl.uz (bate com o transfermarkt em 1.312 de 1.527) | D: só onde as duas batem (**respondida 26/12**) |
+| D-252 | kor-1 | Rodada de 1984 a 2012 pela Wikipédia ko (570 de 570 iguais ao transfermarkt na amostra) | A: usar a da ko (**respondida 26/12**) |
+| D-253 | qat-1 | Artilheiro com o número de gols de uma fonte só (2004/05, 2011/12, 2012/13, 2021/22) | A: o da lista oficial (**respondida 26/12**) |
+
+Provas completas: revisao/RC6/brutos/decisoes_AS6.md, decisoes_AS7.md, decisoes_AS9.md e decisoes_QAT1.md. Ids: RC5-305
+(D-249), RC5-306 (D-250), UZB1-020 (D-251), QAT1-010 (D-253).
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

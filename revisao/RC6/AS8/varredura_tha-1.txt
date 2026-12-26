@@ -1,0 +1,17 @@
+### tha-1 @ 442788e34: 5867 jogos, 10334 gols, 0 cartões
+gols de jogo inexistente: 0 []
+autores incoerentes: 0
+jogos com gols: completos / parciais por temporada (só onde há autor):
+    {'2002/03': (35, 0, 81), '2003/04': (10, 0, 82), '2006': (27, 0, 121), '2013': (241, 0, 241), '2014': (350, 0, 351), '2015': (286, 0, 286), '2016': (258, 0, 260), '2017': (291, 0, 291), '2018': (288, 0, 288), '2019': (222, 0, 223), '2020/21': (226, 0, 227), '2021/22': (216, 0, 221), '2022/23': (225, 0, 225), '2023/24': (223, 0, 223), '2024/25': (224, 0, 224), '2025/26': (223, 0, 223)}
+tipos: {'normal': 9260, 'contra': 192, 'penalti': 882}
+nomes suspeitos: 0 []
+minutos estranhos: [('0', 4)]
+fontes dos gols: [('transfermarkt', 10167), ('RSSSF', 167)]
+jogos repetidos (mesmo dia e clubes): []
+clube com 2 jogos no dia: []
+clube x ele mesmo: []
+horas (hh): [('15', 3), ('16', 111), ('17', 285), ('18', 1533), ('19', 976), ('20', 284), ('21', 3)]
+público: n 3431 min 262 max 35573 zeros 0 não numérico []
+estádios distintos: 32 [('Singha Chiangrai Stadium', 110), ('Ratchaburi Stadium', 107), ('True BG Stadium', 106), ('Thunder Dome Stadium', 105), ('Sam Ao Stadium', 104)]
+datas fora da temporada: 14 [('2011-0293', '2011', '2012-01-04'), ('2011-0294', '2011', '2012-01-07'), ('2011-0295', '2011', '2012-01-07'), ('2011-0296', '2011', '2012-01-07'), ('2011-0297', '2011', '2012-01-07'), ('2011-0298', '2011', '2012-01-12'), ('2011-0299', '2011', '2012-01-14'), ('2011-0300', '2011', '2012-01-14'), ('2011-0301', '2011', '2012-01-24'), ('2011-0302', '2011', '2012-01-28')]
+tabela refeita 2001/02: 12 clubes, diferenças com a classificação: 0

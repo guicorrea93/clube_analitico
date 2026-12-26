@@ -1,0 +1,17 @@
+OK  2023-0002 2023-02-18 FC Tokyo 2-0 Urawa Reds (tm 4007092): pacote {'contra': 1, 'normal': 1} pên [] contra ['Koizumi'] | tm {'contra': 1, 'normal': 1} pên [] contra ['Koizumi']
+OK  2023-0023 2023-03-04 Urawa Reds 2-1 Cerezo Osaka (tm 4007079): pacote {'contra': 1, 'penalti': 1, 'normal': 1} pên ['Scholz'] contra ['Iwao'] | tm {'contra': 1, 'penalti': 1, 'normal': 1} pên ['Scholz'] contra ['Iwao']
+2023-0050 Kashima Antlers x Sanfrecce Hiroshima: sem casamento único no transfermarkt (2)
+OK  2023-0065 2023-04-15 Urawa Reds 4-1 Consadole Sapporo (tm 4007110): pacote {'normal': 3, 'penalti': 1, 'contra': 1} pên ['Koroki'] contra ['Tanaka'] | tm {'normal': 3, 'penalti': 1, 'contra': 1} pên ['Koroki'] contra ['Tanaka']
+OK  2023-0077 2023-04-23 Kyoto Sanga 2-3 Sagan Tosu (tm 4007121): pacote {'normal': 3, 'contra': 1, 'penalti': 1} pên ['Kinoshita'] contra ['Ichimi'] | tm {'normal': 3, 'contra': 1, 'penalti': 1} pên ['Kinoshita'] contra ['Ichimi']
+OK  2023-0098 2023-05-06 Consadole Sapporo 5-1 FC Tokyo (tm 4007135): pacote {'normal': 5, 'penalti': 1} pên ['Kaneko'] contra [] | tm {'normal': 5, 'penalti': 1} pên ['Kaneko'] contra []
+OK  2023-0108 2023-05-13 Vissel Kobe 2-0 Sanfrecce Hiroshima (tm 4007172): pacote {'contra': 1, 'normal': 1} pên [] contra ['Araki'] | tm {'contra': 1, 'normal': 1} pên [] contra ['Araki']
+2023-0118 Kashima Antlers x FC Tokyo: sem casamento único no transfermarkt (2)
+2023-0121 Kashiwa Reysol x Vissel Kobe: sem casamento único no transfermarkt (2)
+2023-0143 Yokohama F. Marinos x Kashiwa Reysol: sem casamento único no transfermarkt (4)
+OK  2023-0159 2023-06-24 Urawa Reds 1-1 Kawasaki Frontale (tm 4007214): pacote {'normal': 1, 'contra': 1} pên [] contra ['Nishikawa'] | tm {'normal': 1, 'contra': 1} pên [] contra ['Nishikawa']
+2023-0210 Kashima Antlers x Sagan Tosu: sem casamento único no transfermarkt (2)
+2023-0227 Kashiwa Reysol x Yokohama F. Marinos: sem casamento único no transfermarkt (4)
+OK  2023-0266 2023-10-21 Kyoto Sanga 0-1 Shonan Bellmare (tm 4007357): pacote {'penalti': 1} pên ['Ohashi'] contra [] | tm {'penalti': 1} pên ['Ohashi'] contra []
+OK  2023-0274 2023-10-28 FC Tokyo 1-2 Sanfrecce Hiroshima (tm 4007300): pacote {'normal': 2, 'contra': 1} pên [] contra ['Araki'] | tm {'normal': 2, 'contra': 1} pên [] contra ['Araki']
+OK  2023-0287 2023-11-12 Kawasaki Frontale 3-3 Kyoto Sanga (tm 4007328): pacote {'normal': 5, 'penalti': 1} pên ['Wakizaka'] contra [] | tm {'normal': 5, 'penalti': 1} pên ['Wakizaka'] contra []
+resumo: 10 OK de 16

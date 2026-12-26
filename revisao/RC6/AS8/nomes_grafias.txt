@@ -1,0 +1,15 @@
+mas-1 8cf6ba8ce grupos com 2+ grafias (mesmo jogador, clube e temporada): 5 gols envolvidos 34 [('2003', 4), ('2002', 1)]
+mas-1 68f1a4f59 grupos com 2+ grafias (mesmo jogador, clube e temporada): 23 gols envolvidos 154 [('2016', 10), ('2009', 5), ('2003', 4), ('2012', 3), ('2002', 1)]
+     (('2002', 'Melaka United', 'k nanthakumar'), {('K. Nanthakumar', 'RSSSF'): 1, ('K.Nanthakumar', 'RSSSF'): 2})
+     (('2003', 'Selangor', 'd surendran'), {('D.Surendran', 'RSSSF'): 4, ('D. Surendran', 'RSSSF'): 1})
+     (('2003', 'Perak', 'saravanan v'), {('V.Saravanan', 'RSSSF'): 7, ('V. Saravanan', 'RSSSF'): 1})
+     (('2003', 'Sarawak', 'sapian wahid'), {('Sapian Wahid', 'RSSSF'): 11, ('Sapian wahid', 'RSSSF'): 1})
+     (('2003', 'Sri Pahang', 'cristiano da silva'), {('Cristiano Da Silva', 'RSSSF'): 5, ('Cristiano da Silva', 'RSSSF'): 1})
+     (('2009', 'Sri Pahang', 'akil azamuddin md'), {('Azamuddin Md Akil', 'Wikipédia ms'): 6, ('Md Azamuddin Akil', 'Wikipédia ms'): 2})
+tha-1 d008a76e0 grupos com 2+ grafias (mesmo jogador, clube e temporada): 0 gols envolvidos 0 []
+tha-1 442788e34 grupos com 2+ grafias (mesmo jogador, clube e temporada): 0 gols envolvidos 0 []
+irn-1 a8e11a97f grupos com 2+ grafias (mesmo jogador, clube e temporada): 3 gols envolvidos 15 [('2003/04', 2), ('2000/01', 1)]
+irn-1 2792ee37b grupos com 2+ grafias (mesmo jogador, clube e temporada): 3 gols envolvidos 15 [('2003/04', 2), ('2000/01', 1)]
+     (('2000/01', 'Saipa', 'abolghasempoor behnam'), {('Behnam Abolghasempoor', 'RSSSF'): 1, ('Behnam ABolghasempoor', 'RSSSF'): 1})
+     (('2003/04', 'Pas Tehran', 'bayatinia'), {('Bayatinia', 'RSSSF'): 5, ('bayatinia', 'RSSSF'): 2})
+     (('2003/04', 'Bargh Shiraz', 'mansouri'), {('Mansouri', 'RSSSF'): 5, ('mansouri', 'RSSSF'): 1})

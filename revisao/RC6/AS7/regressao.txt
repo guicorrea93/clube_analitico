@@ -1,0 +1,195 @@
+===== aus-1 (e6a333ca9 -> ad8f8620b) =====
+partidas: 8048 -> 8384
+gols: 5256 -> 19001
+cartoes: 0 -> 11503
+artilheiros: 22 -> 44
+edicoes: 49 -> 49
+classificacao_final: 643 -> 643
+clubes: 55 -> 55
+fases: 221 -> 221
+tabelas_publicadas: 648 -> 648
+conferencia: 49 -> 49
+edicao 1977 observacao mudou
+edicao 1979 observacao mudou
+edicao 1980 observacao mudou
+edicao 1983 observacao mudou
+edicao 1984 fontes: 'lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ozfootball; tabela: RSSSF'
+edicao 1984 formato: 'duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (sem os jogos da fase regular)' -> 'duas conferências (norte e sul), 24 clubes, e fase final (Grand Final) (jogos do ozfootball, conferidos com a tabela da RSSSF)'
+edicao 1984 observacao mudou
+edicao 1994/95 observacao mudou
+edicao 1996/97 observacao mudou
+edicao 1997/98 observacao mudou
+edicao 1998/99 observacao mudou
+edicao 1999/00 observacao mudou
+edicao 2000/01 observacao mudou
+edicao 2001/02 observacao mudou
+edicao 2002/03 observacao mudou
+edicao 2003/04 observacao mudou
+edicao 2005/06 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2005/06 observacao mudou
+edicao 2006/07 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2006/07 observacao mudou
+edicao 2007/08 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2007/08 observacao mudou
+edicao 2008/09 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2008/09 observacao mudou
+edicao 2009/10 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2009/10 observacao mudou
+edicao 2010/11 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2010/11 observacao mudou
+edicao 2011/12 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2011/12 observacao mudou
+edicao 2012/13 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2012/13 observacao mudou
+edicao 2013/14 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2013/14 observacao mudou
+edicao 2014/15 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2014/15 observacao mudou
+edicao 2015/16 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2015/16 observacao mudou
+edicao 2016/17 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2016/17 observacao mudou
+edicao 2017/18 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2017/18 observacao mudou
+edicao 2018/19 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2018/19 observacao mudou
+edicao 2019/20 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2019/20 observacao mudou
+edicao 2020/21 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2020/21 observacao mudou
+edicao 2021/22 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2021/22 observacao mudou
+edicao 2022/23 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2022/23 observacao mudou
+edicao 2023/24 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2023/24 observacao mudou
+edicao 2024/25 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2024/25 observacao mudou
+edicao 2025/26 fontes: 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF' -> 'lista de campeões (RSSSF); jogos: ogol; tabela: RSSSF; autores e público: transfermarkt'
+edicao 2025/26 observacao mudou
+ids sumidos: [] (0)
+ids novos: 336; por temporada: {'1984': 336}
+ids que mudaram de jogo (clubes diferentes): ['1984-0007', '1984-0013', '1984-0001', '1984-0002', '1984-0009', '1984-0012', '1984-0004', '1984-0005', '1984-0006', '1984-0008', '1984-0003', '1984-0014', '1984-0010', '1984-0011'] (14)
+campos mudados em ids comuns: publico 4322, estadio 2920, hora 305, observacao 255, data 52, visitante 20, mandante 19, gols_mandante 17, gols_visitante 17, fase 14, rodada 14, fonte 14, fonte_id 14, mando_invertido 6, penaltis_mandante 3, penaltis_visitante 3
+  ex publico: 199900-0191: '' -> '4384' | 201718-0088: '' -> '5264' | 202526-0151: '' -> '6013' | 201415-0026: '' -> '21242' | 199798-0136: '' -> '2823' | 199900-0174: '' -> '7014'
+  ex estadio: 201718-0088: '' -> 'polytec Stadium' | 202526-0151: '' -> 'Campbelltown Sports Stadium' | 201415-0026: '' -> 'Allianz Stadium' | 202324-0026: '' -> 'Go Media Stadium' | 201213-0119: '' -> 'Suncorp Stadium' | 201819-0089: '' -> 'AAMI Park'
+  ex observacao: 200001-0112: '' -> 'data entre 19 e 21/01 (a página dá só o intervalo; dia do oz' | 200001-0140: 'dia do ozfootball (a RSSSF dá a rodada de 09/02 a 11/02)' -> 'data entre 9 e 11/02 (a página dá só o intervalo; dia do ozf' | 200001-0237: 'dia do ozfootball (a RSSSF dá a rodada de 27/04 a 29/04)' -> 'data entre 27 e 29/04 (a página dá só o intervalo; dia do oz'
+  ex hora: 200809-0006: '' -> '19:00' | 200506-0060: '' -> '17:00' | 200708-0030: '' -> '20:00' | 200506-0008: '' -> '17:00' | 200607-0067: '' -> '19:00' | 200708-0045: '' -> '20:00'
+  ex mando_invertido: 199900-0269 Football Kingz 2-1 Parramatta Power -> Parramatta Power 1-2 Football Kingz | 199900-0260 Canberra Cosmos 2-0 Eastern Pride -> Eastern Pride 0-2 Canberra Cosmos | 199900-0187 Perth Glory 3-1 Brisbane Strikers -> Brisbane Strikers 1-3 Perth Glory | 199900-0183 Wollongong Wolves 3-0 Northern Spirit -> Northern Spirit 0-3 Wollongong Wolves | 199900-0188 South Melbourne 4-0 Melbourne Knights -> Melbourne Knights 0-4 South Melbourne | 199900-0238 South Melbourne 5-3 Carlton de Melbourne -> Carlton de Melbourne 3-5 South Melbourne
+  ex mandante: 199900-0269: 'Football Kingz' -> 'Parramatta Power' | 1984-0007: 'Marconi Stallions' -> 'Brisbane City' | 1984-0013: 'South Melbourne' -> 'Newcastle Rosebud United' | 1984-0002: 'Sydney Olympic' -> 'Blacktown City' | 1984-0009: 'Sydney Olympic' -> 'Preston Lions' | 199900-0260: 'Canberra Cosmos' -> 'Eastern Pride'
+  ex visitante: 199900-0269: 'Parramatta Power' -> 'Football Kingz' | 1984-0007: 'APIA Leichhardt' -> 'Brisbane Lions' | 1984-0013: 'Sydney Olympic' -> 'Preston Lions' | 1984-0001: 'Blacktown City' -> 'Marconi Stallions' | 1984-0002: 'Marconi Stallions' -> 'Hakoah Sydney City East' | 1984-0009: 'APIA Leichhardt' -> 'Footscray JUST'
+  ex gols_mandante: 199900-0269: '2' -> '1' | 1984-0007: '3' -> '0' | 1984-0013: '2' -> '1' | 1984-0001: '3' -> '1' | 1984-0002: '2' -> '1' | 1984-0009: '3' -> '1'
+  ex gols_visitante: 199900-0269: '1' -> '2' | 1984-0007: '3' -> '1' | 1984-0013: '1' -> '0' | 1984-0001: '1' -> '0' | 1984-0009: '0' -> '1' | 199900-0260: '0' -> '2'
+  ex fase: 1984-0007: 'Semifinal menor' -> 'Liga' | 1984-0013: 'Final' -> 'Liga' | 1984-0001: 'Eliminatória' -> 'Liga' | 1984-0002: 'Eliminatória' -> 'Liga' | 1984-0009: 'Preliminar da Grand Final' -> 'Liga' | 1984-0012: 'Decisão da conferência' -> 'Liga'
+  ex rodada: 1984-0007: '' -> '1' | 1984-0013: '' -> '2' | 1984-0001: '' -> '1' | 1984-0002: '' -> '1' | 1984-0009: '' -> '1' | 1984-0012: '' -> '1'
+  ex data: 1984-0007: '1984-10-14' -> '1984-03-04' | 1984-0013: '1984-10-24' -> '1984-03-10' | 1984-0001: '1984-10-10' -> '1984-03-04' | 200001-0115: '2001-01-19' -> '' | 200001-0161: '2001-03-02' -> '' | 1984-0002: '1984-10-10' -> '1984-03-04'
+  ex penaltis_mandante: 1984-0007: '3' -> '' | 1984-0005: '4' -> '' | 1984-0008: '3' -> ''
+  ex penaltis_visitante: 1984-0007: '4' -> '' | 1984-0005: '2' -> '' | 1984-0008: '2' -> ''
+  ex fonte: 1984-0007: 'RSSSF' -> 'ozfootball' | 1984-0013: 'RSSSF' -> 'ozfootball' | 1984-0001: 'RSSSF' -> 'ozfootball' | 1984-0002: 'RSSSF' -> 'ozfootball' | 1984-0009: 'RSSSF' -> 'ozfootball' | 1984-0012: 'RSSSF' -> 'ozfootball'
+  ex fonte_id: 1984-0007: 'aus1984' -> 'ozfootball:1984' | 1984-0013: 'aus1984' -> 'ozfootball:1984' | 1984-0001: 'aus1984' -> 'ozfootball:1984' | 1984-0002: 'aus1984' -> 'ozfootball:1984' | 1984-0009: 'aus1984' -> 'ozfootball:1984' | 1984-0012: 'aus1984' -> 'ozfootball:1984'
+por temporada (base -> commit), só o que mudou:
+  1984: jogos 14->350; gols 51->969; publico 0->336; autores 0->869
+  1994/95: sem_data 129->127
+  1996/97: publico 0->183; autores 0->572
+  1997/98: publico 0->178; autores 0->447
+  1998/99: publico 0->213; autores 0->607
+  1999/00: sem_data 4->3; publico 0->273; autores 7->787
+  2000/01: sem_data 29->51; publico 0->208; autores 3->688
+  2001/02: publico 0->158; autores 1->448
+  2002/03: publico 1->185; autores 64->569
+  2003/04: publico 0->157; autores 27->438
+  2005/06: hora 0->73; estadio 0->87; publico 0->90; autores 12->244; cartoes 0->313
+  2006/07: hora 0->68; estadio 0->88; publico 0->47; autores 0->213; cartoes 0->317
+  2007/08: hora 0->46; estadio 0->88; publico 0->18; autores 0->226; cartoes 0->449
+  2008/09: hora 0->25; estadio 0->90; publico 0->69; autores 13->248; cartoes 0->324
+  2009/10: hora 130->132; estadio 0->138; publico 0->136; autores 21->363; cartoes 0->428
+  2010/11: hora 154->162; estadio 0->171; publico 0->171; autores 0->448; cartoes 0->581
+  2011/12: hora 132->134; estadio 0->139; publico 0->136; autores 3->384; cartoes 0->438
+  2012/13: hora 134->135; estadio 0->140; publico 0->137; autores 0->381; cartoes 0->660
+  2013/14: hora 135->137; estadio 0->139; publico 0->138; autores 0->381; cartoes 0->241
+  2014/15: hora 131->136; estadio 0->139; publico 0->140; autores 0->417; cartoes 0->587
+  2015/16: hora 135->137; estadio 0->140; publico 0->140; autores 0->444; cartoes 0->719
+  2016/17: hora 135->136; estadio 0->140; publico 0->140; autores 0->415; cartoes 0->662
+  2017/18: hora 135->137; estadio 0->140; publico 0->140; autores 0->422; cartoes 0->604
+  2018/19: hora 135->136; estadio 0->140; publico 0->140; autores 0->434; cartoes 0->607
+  2019/20: hora 142->148; estadio 0->146; publico 0->126; autores 1->431; cartoes 0->568
+  2020/21: hora 129->135; estadio 0->161; publico 0->156; autores 0->471; cartoes 0->667
+  2021/22: hora 129->137; estadio 0->163; publico 0->159; autores 0->467; cartoes 0->690
+  2022/23: hora 145->163; estadio 0->163; publico 0->163; autores 0->500; cartoes 0->753
+  2023/24: hora 161->167; estadio 0->169; publico 0->169; autores 0->554; cartoes 0->682
+  2024/25: hora 168->176; estadio 0->176; publico 0->176; autores 0->573; cartoes 0->600
+  2025/26: hora 146->161; estadio 0->163; publico 0->163; autores 0->456; cartoes 0->613
+jogos (temp+mand+vis+placar) sumidos: 6 [('1999/00', 'Wollongong Wolves', 'Northern Spirit', '3', '0'), ('1999/00', 'Perth Glory', 'Brisbane Strikers', '3', '1'), ('1999/00', 'South Melbourne', 'Melbourne Knights', '4', '0'), ('1999/00', 'South Melbourne', 'Carlton de Melbourne', '5', '3'), ('1999/00', 'Canberra Cosmos', 'Eastern Pride', '2', '0'), ('1999/00', 'Football Kingz', 'Parramatta Power', '2', '1')]
+datas que sumiram: 22 ['200001-0049', '200001-0069', '200001-0079', '200001-0084', '200001-0092', '200001-0099', '200001-0107', '200001-0115', '200001-0122', '200001-0129', '200001-0139', '200001-0144', '200001-0156', '200001-0161', '200001-0168', '200001-0179', '200001-0188', '200001-0200', '200001-0203', '200001-0221', '200001-0233', '200001-0234']
+datas mudadas: 27 ['1984-0001 1984-10-10->1984-03-04', '1984-0002 1984-10-10->1984-03-04', '1984-0003 1984-10-10->1984-03-04', '1984-0004 1984-10-10->1984-03-04', '1984-0005 1984-10-14->1984-03-04', '1984-0006 1984-10-14->1984-03-04', '1984-0007 1984-10-14->1984-03-04', '1984-0008 1984-10-14->1984-03-04', '1984-0009 1984-10-17->1984-03-04', '1984-0010 1984-10-17->1984-03-04', '1984-0011 1984-10-21->1984-03-04', '1984-0012 1984-10-21->1984-03-04', '1984-0013 1984-10-24->1984-03-10', '1984-0014 1984-10-28->1984-03-11', '200001-0015 2000-10-21->2000-10-22', '200001-0017 2000-10-28->2000-10-29', '200001-0031 2000-11-04->2000-11-05', '200001-0037 2000-11-11->2000-11-12', '200001-0045 2000-11-18->2000-11-19', '200001-0063 2000-12-02->2000-12-03', '200001-0166 2001-03-07->2001-02-27', '200001-0175 2001-03-14->2001-03-04', '200001-0184 2001-03-21->2001-03-25', '200001-0194 2001-03-30->2001-04-01', '200001-0196 2001-03-30->2001-04-01', '200001-0197 2001-03-30->2001-03-31', '200001-0198 2001-03-30->2001-04-01']
+artilheiros novos: [(('2005/06', 'Alex Brosque'), 'Brisbane Roar', '8', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2005/06', 'Archie Thompson'), 'Melbourne Victory', '8', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2005/06', 'Bobby Despotovski'), 'Perth Glory', '8', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2005/06', 'Stewart Petrie'), 'Central Coast Mariners', '8', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2007/08', 'Joel Griffiths'), 'Newcastle Jets', '12', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2008/09', 'Shane Smeltz'), 'Wellington Phoenix', '12', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2009/10', 'Shane Smeltz'), 'Gold Coast United', '19', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2010/11', 'Sergio van Dijk'), 'Adelaide United', '16', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2011/12', 'Besart Berisha'), 'Brisbane Roar', '19', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2013/14', 'Adam Taggart'), 'Newcastle Jets', '16', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2014/15', 'Marc Janko'), 'Sydney FC', '16', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2016/17', 'Besart Berisha'), 'Melbourne Victory', '19', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2016/17', 'Jamie Maclaren'), 'Brisbane Roar', '19', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2017/18', 'Bobô'), 'Sydney FC', '27', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2018/19', 'Roy Krishna'), 'Wellington Phoenix', '18', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2020/21', 'Jamie Maclaren'), 'Melbourne City', '25', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2022/23', 'Jamie Maclaren'), 'Melbourne City', '24', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2023/24', 'Adam Taggart'), 'Perth Glory', '20', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2024/25', 'Adrian Segečić'), 'Sydney FC', '13', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2024/25', 'Archie Goodwin'), 'Adelaide United', '13', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2025/26', 'Luka Jovanović'), 'Adelaide United', '11', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)'), (('2025/26', 'Sam Cosgrove'), 'Auckland FC', '11', 'gols com autor do pacote (transfermarkt e ESPN) e Wikipédia en (infobox) (fase regular; D-75)')]
+artilheiros sumidos: []
+artilheiros mudados: []
+clubes novos []; sumidos []
+
+===== uzb-1 (03959f53d -> 75e72a94e) =====
+partidas: 7902 -> 7902
+gols: 10030 -> 16264
+cartoes: 0 -> 6108
+artilheiros: 15 -> 27
+edicoes: 35 -> 35
+classificacao_final: 539 -> 539
+clubes: 42 -> 42
+fases: 36 -> 36
+tabelas_publicadas: 551 -> 551
+conferencia: 35 -> 35
+edicao 2008 observacao mudou
+edicao 2009 observacao mudou
+edicao 2010 observacao mudou
+edicao 2011 observacao mudou
+edicao 2012 observacao mudou
+edicao 2013 observacao mudou
+edicao 2014 observacao mudou
+edicao 2015 observacao mudou
+edicao 2016 observacao mudou
+edicao 2017 observacao mudou
+edicao 2018 observacao mudou
+edicao 2019 observacao mudou
+edicao 2020 observacao mudou
+edicao 2021 observacao mudou
+edicao 2022 observacao mudou
+edicao 2023 observacao mudou
+edicao 2024 observacao mudou
+edicao 2025 observacao mudou
+edicao 2026 observacao mudou
+ids sumidos: [] (0)
+ids novos: 0; por temporada: {}
+ids que mudaram de jogo (clubes diferentes): [] (0)
+campos mudados em ids comuns: estadio 1531, publico 466, data 10, observacao 10
+  ex estadio: 2021-0034: '' -> 'Yoshlar SC' | 2026-0099: '' -> 'Yoshlar SC' | 2023-0005: '' -> 'Markaziy. Qarshi' | 2019-0130: '' -> 'Yoshlar SC' | 2025-0204: '' -> 'Markaziy Kokand' | 2026-0229: '' -> 'Lokomotiv'
+  ex publico: 2021-0034: '' -> '6165' | 2019-0130: '' -> '1500' | 2019-0104: '' -> '5820' | 2021-0030: '' -> '5100' | 2024-0129: '' -> '421' | 2019-0050: '' -> '2770'
+  ex data: 1997-0237: '1997-09-30' -> '' | 2017-0240: '2017-12-04' -> '2017-11-25' | 1997-0241: '1997-09-30' -> '' | 1997-0238: '1997-09-30' -> '' | 1997-0236: '1997-09-30' -> '' | 1997-0239: '1997-09-30' -> ''
+  ex observacao: 1997-0237: '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)' | 2017-0240: 'placar da RSSSF (3-2; o ogol dá 1-0): a tabela da RSSSF fech' -> 'corrigido: o ogol põe na rodada 30 o Lokomotiv 1-0 Bunyodkor' | 1997-0241: '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+por temporada (base -> commit), só o que mudou:
+  1997: sem_data 206->215
+  2008: autores 568->571
+  2009: autores 484->672
+  2010: autores 0->424
+  2011: autores 0->445
+  2012: autores 0->455
+  2013: autores 0->544
+  2014: autores 0->479
+  2015: autores 0->660
+  2016: autores 0->573
+  2017: autores 0->599
+  2018: estadio 0->16; publico 0->5; autores 0->299; cartoes 0->61
+  2019: estadio 0->182; publico 0->182; autores 1->457; cartoes 0->711
+  2020: estadio 0->143; publico 0->55; autores 0->450; cartoes 0->575
+  2021: estadio 0->173; publico 0->133; autores 0->419; cartoes 0->837
+  2022: estadio 0->177; autores 425->428; cartoes 0->795
+  2023: estadio 0->180; autores 406->408; cartoes 0->773
+  2024: estadio 0->182; publico 91->182; autores 226->457; cartoes 0->714
+  2025: estadio 0->240; autores 601->605; cartoes 0->804
+  2026: estadio 0->238; cartoes 0->838
+jogos (temp+mand+vis+placar) sumidos: 0 []
+datas que sumiram: 9 ['1997-0235', '1997-0236', '1997-0237', '1997-0238', '1997-0239', '1997-0240', '1997-0241', '1997-0242', '1997-0243']
+datas mudadas: 1 ['2017-0240 2017-12-04->2017-11-25']
+artilheiros novos: [(('2003', 'Marsel Idiatullin'), 'Qizilqum', '26', 'RSSSF oeztops ("2003 Marsel Idiatullin Qizilqum 26 / Shuhrat Mirxoldirshayev Navbahor 26"), Wikipédia ru 2003 e Wikipédia en (26 gols; D-75); a página oez03 dá 25'), (('2003', 'Shuhrat Mirxoldirshoyev'), 'Navbahor Namangan', '26', 'RSSSF oeztops e Wikipédia ru 2003 (26 gols; D-75); a página oez03 dá 21'), (('2009', 'Rivaldo'), 'Bunyodkor', '20', 'soma dos gols com autor (672 de 672)'), (('2010', 'Alisher Kholikov'), 'Neftchi Fergana', '13', 'soma dos gols com autor (424 de 424)'), (('2010', 'Nosir Otakuziev'), 'OKMK', '13', 'soma dos gols com autor (424 de 424)'), (('2013', 'Oleksandr Pyshchur'), 'Bunyodkor', '19', 'soma dos gols com autor (544 de 544)'), (('2014', 'Artur Gevorkyan'), 'Nasaf', '18', 'soma dos gols com autor (479 de 493)'), (('2015', 'Igor Sergeev'), 'Pakhtakor', '24', 'soma dos gols com autor (660 de 665)'), (('2017', 'Marat Bikmaev'), 'Lokomotiv Tashkent', '26', 'soma dos gols com autor (599 de 599)'), (('2019', 'Dragan Cheran'), 'Pakhtakor', '23', 'soma dos gols com autor (457 de 457)'), (('2020', 'Dragan Cheran'), 'Pakhtakor', '21', 'soma dos gols com autor (450 de 450)'), (('2021', 'Dragan Cheran'), 'Pakhtakor', '16', 'soma dos gols com autor (419 de 419)')]
+artilheiros sumidos: []
+artilheiros mudados: []
+clubes novos []; sumidos []

@@ -1,0 +1,95 @@
+######## kor-1  base fd24e3485 -> commit 92a877e96
+  edicoes: 44 -> 44
+  partidas: 7391 -> 7391
+  gols: 18559 -> 18659
+  cartoes: 25492 -> 25492
+  artilheiros: 44 -> 44
+  classificacao_final: 463 -> 463
+  clubes: 26 -> 26
+
+  == edições (campos mudados)
+
+  == classificação final (linhas mudadas)
+
+  == clubes (linhas mudadas)
+
+  == artilheiros (novos / sumidos / mudados)
+  ('1997', 'Kim Hyeon-seok'): None -> ('Ulsan Hyundai', '9', 'Wikipédia (K League Top Scorer Award); lá: Kim Hyun-seok')
+  ('1997', 'Kim Hyun-seok'): ('Ulsan Hyundai', '9', 'Wikipédia (K League Top Scorer Award)') -> None
+
+  == partidas por id
+  ids sumidos 0: []
+  ids novos 0: []
+  ids que mudaram de jogo (temporada/clubes): 0 []
+  campo gols_texto: 24 jogos; por temporada: 1984:1, 1985:1, 1986:1, 1989:2, 1990:1, 1991:1, 1993:3, 1995:2, 1996:1, 1997:7, 1999:1, 2001:1, 2002:1, 2026:1
+      1984-0016 Jeju United x Ulsan Hyundai: "Kim Yong-se (Jeju United) 28' (pênalti); Baek Jong-cheol (Ulsan Hyundai) 36' — o boletim do portal tem 2 autor(es) para 3 gol(s)" -> ''
+      1985-0004 Hallelujah FC x Jeju United: "Kim Yong-se (Jeju United) 43' (pênalti); Kim Yong-se (Jeju United) 54'; Park Yun-gi (Jeju United) 69'; Park Sang-in (Hallelujah FC) 83' (pênalti) — o boletim do portal tem 4 autor(es) para 5 gol(s)" -> ''
+      1986-0030 Jeju United x Ulsan Hyundai: "Ham Hyeon-gi (Ulsan Hyundai) 47'; Kim Heung-gwon (Ulsan Hyundai) 81'; Kim Gyeong-beom (Jeju United) 85' — o boletim do portal tem 3 autor(es) para 4 gol(s)" -> ''
+      1989-0065 Seongnam FC x FC Seoul: "Yoo Seung-gwan (Seongnam FC) 20'; Kim Gi-wan (Seongnam FC) 37'; Cha Sang-hae (FC Seoul) 75' — o boletim do portal tem 3 autor(es) para 4 gol(s)" -> ''
+      1989-0109 Pohang Steelers x Ulsan Hyundai: "Heo Gi-su (Ulsan Hyundai) 42'; Baek Chi-su (Pohang Steelers) 61' — o boletim do portal tem 2 autor(es) para 3 gol(s)" -> ''
+      1990-0042 Jeju United x Seongnam FC: "Choi Cheong-il (Seongnam FC) 2'; Kim Yong-se (Seongnam FC) 54'; Kim Gyeong-beom (Seongnam FC) 74'; Kim Bong-gil (Jeju United) 77' — o boletim do portal tem 4 autor(es) para 5 gol(s)" -> ''
+      1991-0022 Ulsan Hyundai x FC Seoul: "Choi Gang-hui (Ulsan Hyundai) 12'; Choi Gang-hui (Ulsan Hyundai) 50'; Kim Hyeon-seok (Ulsan Hyundai) 67'; Lee Yeong-jin (FC Seoul) 79' (pênalti) — o boletim do portal tem 4 autor(es) para 5 gol(s)" -> ''
+      1993-0047 Busan IPark x Pohang Steelers: "Shim Bong-seop (Busan IPark) 74' — o boletim do portal tem 1 autor(es) para 2 gol(s)" -> ''
+  campo observacao: 24 jogos; por temporada: 1984:1, 1985:1, 1986:1, 1989:2, 1990:1, 1991:1, 1993:3, 1995:2, 1996:1, 1997:7, 1999:1, 2001:1, 2002:1, 2026:1
+      1984-0016 Jeju United x Ulsan Hyundai: 'árbitro: Shim Geon-taek' -> 'um gol que o boletim do portal não tem (Kim Yong-se, 90+1) entra pela Wikipédia em coreano, 1984년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Shim Geon-taek'
+      1985-0004 Hallelujah FC x Jeju United: 'árbitro: Lee U-bong' -> 'um gol que o boletim do portal não tem (Oh Pil-hwan, 90+3) entra pela Wikipédia em coreano, 1985년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Lee U-bong'
+      1986-0030 Jeju United x Ulsan Hyundai: 'árbitro: Han Un-jip' -> 'um gol que o boletim do portal não tem (Ham Hyeon-gi, 83) entra pela Wikipédia em coreano, 1986년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Han Un-jip'
+      1989-0065 Seongnam FC x FC Seoul: 'árbitro: Park Gyeong-in' -> 'um gol que o boletim do portal não tem (Lee In-jae, 90+1) entra pela Wikipédia em coreano, 1989년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Park Gyeong-in'
+      1989-0109 Pohang Steelers x Ulsan Hyundai: 'árbitro: Nam Chung-hui' -> 'um gol que o boletim do portal não tem (Choi Mun-sik, 87) entra pela Wikipédia em coreano, 1989년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Nam Chung-hui'
+      1990-0042 Jeju United x Seongnam FC: 'árbitro: Han Nam-sik' -> 'um gol que o boletim do portal não tem (Kim Jun-hyeon, 90+2) entra pela Wikipédia em coreano, 1990년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Han Nam-sik'
+      1991-0022 Ulsan Hyundai x FC Seoul: 'árbitro: Lee Sang-gwon' -> 'um gol que o boletim do portal não tem (Hwang Yeong-u, 90+1; RSSSF: "Hwang Yeong-U 90+") entra pela Wikipédia em coreano, 1991년 K리그의 경기 결과: o placar e os outros autores são os mesmos do boletim; árbitro: Lee Sang-gwon'
+      1993-0047 Busan IPark x Pohang Steelers: 'Busan IPark venceu nos pênaltis por 4-1; árbitro: Jeong Jong-jin' -> 'um gol que o boletim do portal não tem (Cha Sang-hae, 45+3; RSSSF: "Cha Sang-Hae 45 PK") entra pela Wikipédia em coreano, 1993년 K리그의 경기 결과: o placar e os outros autores são os mesmos do bo
+
+  == placares, mandos e datas mudados (todos)
+
+  == por temporada (só mudanças)
+  1984: autores 301->304, tipo_normal 281->283, tipo_penalti 14->15
+  1985: autores 184->189, tipo_normal 166->169, tipo_penalti 17->19
+  1986: autores 139->143, tipo_normal 133->137
+  1989: autores 268->275, tipo_normal 252->259
+  1990: autores 181->186, tipo_normal 165->170
+  1991: autores 264->269, tipo_normal 238->242, tipo_penalti 22->23
+  1993: autores 157->166, tipo_normal 146->152, tipo_penalti 8->11
+  1995: autores 264->272, tipo_normal 242->250
+  1996: autores 444->450, tipo_normal 394->400
+  1997: autores 202->232, com_observacao 77->78, tipo_normal 183->212, tipo_penalti 16->17
+  1999: autores 422->426, tipo_normal 376->379, tipo_penalti 37->38
+  2001: autores 305->310, tipo_contra 2->3, tipo_normal 289->292, tipo_penalti 14->15
+  2002: autores 329->331, tipo_normal 305->307
+  2026: autores 575->582, tipo_normal 510->517
+
+  == soma dos autores por jogo x placar (commit)
+  base: Counter(); commit: Counter()
+
+  == autores novos: nomes suspeitos
+  gols (linha inteira) novos: 430; sumidos: 330
+  suspeitos (4): [('Leandrão', 4)]
+  tipos dos novos: Counter({'normal': 376, 'penalti': 53, 'contra': 1})
+  fontes dos novos: Counter({'K League (portal oficial)': 430})
+  minutos fora de 1..130 nos novos: [('2006-0121', 'Dragan', '0')]
+  gols que existiam e mudaram (tipo antigo, novo, nome): [(('normal', 'normal', 'nome'), 328), (('penalti', 'penalti', 'nome'), 43), (('penalti', 'normal', 'nome'), 4), (('normal', 'penalti', ''), 2), (('contra', 'normal', 'nome'), 1), (('normal', 'penalti', 'nome'), 1)]
+      1984-0009 41' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0022 89' Busan IPark: 'Lim Go-seok'/normal -> 'Byun Byeong-ju'/normal
+      1984-0025 28' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0037 28' Ulsan Hyundai: 'Alhatsan'/normal -> 'Alhassan'/normal
+      1984-0054 42' Ulsan Hyundai: 'Alhatsan'/normal -> 'Alhassan'/normal
+      1984-0054 84' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0060 78' Ulsan Hyundai: 'Alhatsan'/normal -> 'Alhassan'/normal
+      1984-0063 19' Ulsan Hyundai: 'Alhatsan'/normal -> 'Alhassan'/normal
+      1984-0083 76' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0083 88' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0085 15' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0085 77' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0095 35' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1984-0107 8' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1985-0010 85' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1985-0021 76' Ulsan Hyundai: 'Renseubereugen'/normal -> 'Landsbergen'/normal
+      1985-0067 30' Pohang Steelers: 'Syaheuteu'/normal -> 'Schacht'/normal
+      1985-0080 65' Pohang Steelers: 'Syaheuteu'/normal -> 'Schacht'/normal
+      1989-0032 49' Ulsan Hyundai: 'Lee Su-cheol'/normal -> 'Lee Hyo-yong'/normal
+      1990-0049 14' FC Seoul: 'Iseuteuban'/normal -> 'István'/normal
+      1990-0049 69' FC Seoul: 'Iseuteuban'/normal -> 'István'/normal
+      1990-0057 41' Pohang Steelers: 'Mejoi'/normal -> 'Géza Mészöly'/normal
+      1990-0065 67' Pohang Steelers: 'Mejoi'/normal -> 'Géza Mészöly'/normal
+      1997-0003 46' Pohang Steelers: 'Konol'/normal -> 'Konovalov'/normal
+      1997-0014 77' Pohang Steelers: 'Konol'/normal -> 'Konovalov'/normal

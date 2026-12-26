@@ -1,0 +1,116 @@
+######## jpn-1  base 69852980b -> commit 5e73b3118
+  edicoes: 61 -> 61
+  partidas: 12390 -> 12390
+  gols: 28086 -> 28086
+  cartoes: 31790 -> 31790
+  artilheiros: 72 -> 72
+  classificacao_final: 855 -> 855
+  clubes: 41 -> 41
+
+  == edições (campos mudados)
+  1977: observacao: 'empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate' -> 'empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate; em 2 dos 23 empates o vencedor sai das vitórias e derrotas nos pênaltis de cada clube na tabela final (só há um jeito de distribuí-las), e vai na observação do jogo, sem o placar da disputa'
+  1978: observacao: 'empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate' -> 'empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate; em 14 dos 14 empates o vencedor sai das vitórias e derrotas nos pênaltis de cada clube na tabela final (só há um jeito de distribuí-las), e vai na observação do jogo, sem o placar da disputa'
+  1979: observacao: 'empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate' -> 'empates decididos nos pênaltis (4 pontos a vitória, 2 a vitória nos pênaltis, 1 a derrota nos pênaltis); a tabela de confrontos não diz quem ganhou cada disputa: os jogos ficam como empate; em 9 dos 26 empates o vencedor sai das vitórias e derrotas nos pênaltis de cada clube na tabela final (só há um jeito de distribuí-las), e vai na observação do jogo, sem o placar da disputa'
+
+  == classificação final (linhas mudadas)
+
+  == clubes (linhas mudadas)
+  Avispa Fukuoka: nomes_fonte: 'J.League Data Site:Avispa Fukuoka:1996-2026|J.League Data Site (tabela):Avispa Fukuoka:1996-2026|espn:Avispa Fukuoka:2006-2025|jleague-sigla:Fukuoka:1996-2026|ogol:Avispa Fukuoka:1996-2025' -> 'J.League Data Site:Avispa Fukuoka:1996-2026|J.League Data Site (tabela):Avispa Fukuoka:1996-2026|espn:Avispa Fukuoka:2006-2026|jleague-sigla:Fukuoka:1996-2026|ogol:Avispa Fukuoka:1996-2025'
+  Cerezo Osaka: nomes_fonte: 'J.League Data Site:Cerezo Osaka:1995-2026|J.League Data Site (tabela):Cerezo Osaka:1995-2026|espn:Cerezo Osaka:2006-2025|jleague-sigla:C-Osaka:1995-2026|ogol:Cerezo Osaka:1995-2025|rsssf:Yanmar Diesel:1965-1990|rsssf-artilheiros:Yanmar Diesel:1968-1978' -> 'J.League Data Site:Cerezo Osaka:1995-2026|J.League Data Site (tabela):Cerezo Osaka:1995-2026|espn:Cerezo Osaka:2006-2026|jleague-sigla:C-Osaka:1995-2026|ogol:Cerezo Osaka:1995-2025|rsssf:Yanmar Diesel:1965-1990|rsssf-artilheiros:Yanmar Diesel:1968-1978'
+  FC Tokyo: nomes_fonte: 'J.League Data Site:FC Tokyo:2000-2002|J.League Data Site:F.C.Tokyo:2003-2023|J.League Data Site:FC TOKYO:2024-2026|J.League Data Site (tabela):FC Tokyo:2000-2002|J.League Data Site (tabela):F.C.Tokyo:2003-2023|J.League Data Site (tabela):FC TOKYO:2024-2026|espn:FC Tokyo:2006-2025|jleague-sigla:F-Tokyo:2000-2014|jleague-sigla:F.C.Tokyo:2015|jleague-sigla:FC-Tokyo:2016-2023|jleague-sigla:FC TOKYO:2024-2026|ogol:FC Tokyo:2004-2025' -> 'J.League Data Site:FC Tokyo:2000-2002|J.League Data Site:F.C.Tokyo:2003-2023|J.League Data Site:FC TOKYO:2024-2026|J.League Data Site (tabela):FC Tok
+  Fagiano Okayama: nomes_fonte: 'J.League Data Site:Fagiano Okayama:2025-2026|J.League Data Site (tabela):Fagiano Okayama:2025-2026|espn:Fagiano Okayama:2025|jleague-sigla:Okayama:2025-2026|ogol:Fagiano Okayama:2025' -> 'J.League Data Site:Fagiano Okayama:2025-2026|J.League Data Site (tabela):Fagiano Okayama:2025-2026|espn:Fagiano Okayama:2025-2026|jleague-sigla:Okayama:2025-2026|ogol:Fagiano Okayama:2025'
+  Gamba Osaka: nomes_fonte: 'J.League Data Site:Gamba Osaka:1993-2026|J.League Data Site (tabela):Gamba Osaka:1993-2026|espn:Gamba Osaka:2006-2025|jleague-sigla:G-Osaka:1993-2026|ogol:Gamba Osaka:1993-2025|rsssf:Matsushita:1986-1991|rsssf:Matshushita:1988' -> 'J.League Data Site:Gamba Osaka:1993-2026|J.League Data Site (tabela):Gamba Osaka:1993-2026|espn:Gamba Osaka:2006-2026|jleague-sigla:G-Osaka:1993-2026|ogol:Gamba Osaka:1993-2025|rsssf:Matsushita:1986-1991|rsssf:Matshushita:1988'
+  JEF United Chiba: nomes_fonte: 'J.League Data Site:JEF United Ichihara:1993-2004|J.League Data Site:JEF United Chiba:2005-2026|J.League Data Site (tabela):JEF United Ichihara:1993-2004|J.League Data Site (tabela):JEF United Chiba:2005-2026|espn:JEF United Ichihara-Chiba:2006-2009|jleague-sigla:Ichihara:1993-2004|jleague-sigla:Chiba:2005-2026|ogol:JEF United:1993-2009|rsssf:Furukawa:1965-1988|rsssf:JR East Furukawa FC:1983-1991|rsssf:JR East Furukawa:1988|rsssf-artilheiros:Furukawa:1967-1985' -> 'J.League Data Site:JEF United Ichihara:1993-2004|J.League Data Site:JEF United Chiba:2005-2026|J.League Data Site (ta
+  Kashima Antlers: nomes_fonte: 'J.League Data Site:Kashima Antlers:1993-2026|J.League Data Site (tabela):Kashima Antlers:1993-2026|espn:Kashima Antlers:2006-2025|jleague-sigla:Kashima:1993-2026|ogol:Kashima Antlers:1993-2025|rsssf:Sumitomo Metal:1985|rsssf:Sumitomo:1987-1988' -> 'J.League Data Site:Kashima Antlers:1993-2026|J.League Data Site (tabela):Kashima Antlers:1993-2026|espn:Kashima Antlers:2006-2026|jleague-sigla:Kashima:1993-2026|ogol:Kashima Antlers:1993-2025|rsssf:Sumitomo Metal:1985|rsssf:Sumitomo:1987-1988'
+  Kashiwa Reysol: nomes_fonte: 'J.League Data Site:Kashiwa Reysol:1995-2026|J.League Data Site (tabela):Kashiwa Reysol:1995-2026|espn:Kashiwa Reysol:2007-2025|jleague-sigla:Kashiwa:1995-2026|ogol:Kashiwa Reysol:1995-2025|rsssf:Hitachi:1965-1991|rsssf-artilheiros:Hitachi:1965-1982' -> 'J.League Data Site:Kashiwa Reysol:1995-2026|J.League Data Site (tabela):Kashiwa Reysol:1995-2026|espn:Kashiwa Reysol:2007-2026|jleague-sigla:Kashiwa:1995-2026|ogol:Kashiwa Reysol:1995-2025|rsssf:Hitachi:1965-1991|rsssf-artilheiros:Hitachi:1965-1982'
+  Kawasaki Frontale: nomes_fonte: 'J.League Data Site:Kawasaki Frontale:2000-2026|J.League Data Site (tabela):Kawasaki Frontale:2000-2026|espn:Kawasaki Frontale:2006-2025|jleague-sigla:Kawasaki-F:2000-2026|ogol:Kawasaki Frontale:2005-2025|rsssf:Fujitsu:1977-1978' -> 'J.League Data Site:Kawasaki Frontale:2000-2026|J.League Data Site (tabela):Kawasaki Frontale:2000-2026|espn:Kawasaki Frontale:2006-2026|jleague-sigla:Kawasaki-F:2000-2026|ogol:Kawasaki Frontale:2005-2025|rsssf:Fujitsu:1977-1978'
+  Kyoto Sanga: nomes_fonte: 'J.League Data Site:Kyoto Purple Sanga:1996-2006|J.League Data Site:Kyoto Sanga F.C.:2008-2026|J.League Data Site (tabela):Kyoto Purple Sanga:1996-2006|J.League Data Site (tabela):Kyoto Sanga F.C.:2008-2026|espn:Kyoto Purple Sanga:2006-2010|espn:Kyoto Sanga:2022-2025|jleague-sigla:Kyoto:1996-2026|ogol:Kyoto Purple Sanga:1996-2006|ogol:Kyoto Sanga:2008-2025' -> 'J.League Data Site:Kyoto Purple Sanga:1996-2006|J.League Data Site:Kyoto Sanga F.C.:2008-2026|J.League Data Site (tabela):Kyoto Purple Sanga:1996-2006|J.League Data Site (tabela):Kyoto Sanga F.C.:2008-2026|espn:Kyoto Purple
+  Machida Zelvia: nomes_fonte: 'J.League Data Site:FC Machida Zelvia:2024-2026|J.League Data Site (tabela):FC Machida Zelvia:2024-2026|espn:Machida Zelvia:2024-2025|jleague-sigla:FC Machida:2024-2026|ogol:Machida Zelvia:2024-2025' -> 'J.League Data Site:FC Machida Zelvia:2024-2026|J.League Data Site (tabela):FC Machida Zelvia:2024-2026|espn:Machida Zelvia:2024-2026|jleague-sigla:FC Machida:2024-2026|ogol:Machida Zelvia:2024-2025'
+  Mito Hollyhock: nomes_fonte: 'J.League Data Site:Mito Hollyhock:2026|J.League Data Site (tabela):Mito Hollyhock:2026|jleague-sigla:Mito:2026' -> 'J.League Data Site:Mito Hollyhock:2026|J.League Data Site (tabela):Mito Hollyhock:2026|espn:Mito Hollyhock:2026|jleague-sigla:Mito:2026'
+  Nagoya Grampus: nomes_fonte: 'J.League Data Site:Nagoya Grampus Eight:1993-2007|J.League Data Site:Nagoya Grampus:2008-2026|J.League Data Site (tabela):Nagoya Grampus Eight:1993-2007|J.League Data Site (tabela):Nagoya Grampus:2008-2026|espn:Nagoya Grampus:2006-2025|jleague-sigla:Nagoya:1993-2026|ogol:Nagoya Grampus:1993-2025|rsssf:Toyota:1973-1987|rsssf:Toyota FC:1990-1991' -> 'J.League Data Site:Nagoya Grampus Eight:1993-2007|J.League Data Site:Nagoya Grampus:2008-2026|J.League Data Site (tabela):Nagoya Grampus Eight:1993-2007|J.League Data Site (tabela):Nagoya Grampus:2008-2026|espn:Nagoya Grampus:2006-2026
+  Sanfrecce Hiroshima: nomes_fonte: 'J.League Data Site:Sanfrecce Hiroshima:1993-2026|J.League Data Site (tabela):Sanfrecce Hiroshima:1993-2026|espn:Sanfrecce Hiroshima:2006-2025|jleague-sigla:Hiroshima:1993-2026|ogol:Sanfrecce Hiroshima:1993-2025|rsssf:Toyo Industries:1965-1980|rsssf:Mazda:1981-1983|rsssf:Mazda FC:1986-1991|rsssf-artilheiros:Toyo:1966' -> 'J.League Data Site:Sanfrecce Hiroshima:1993-2026|J.League Data Site (tabela):Sanfrecce Hiroshima:1993-2026|espn:Sanfrecce Hiroshima:2006-2026|jleague-sigla:Hiroshima:1993-2026|ogol:Sanfrecce Hiroshima:1993-2025|rsssf:Toyo Industries:1965-1980|rsssf:Mazda:1981-198
+  Shimizu S-Pulse: nomes_fonte: 'J.League Data Site:Shimizu S-Pulse:1993-2026|J.League Data Site (tabela):Shimizu S-Pulse:1993-2026|espn:Shimizu S-Pulse:2006-2025|jleague-sigla:Shimizu:1993-2026|ogol:Shimizu S-Pulse:1993-2025' -> 'J.League Data Site:Shimizu S-Pulse:1993-2026|J.League Data Site (tabela):Shimizu S-Pulse:1993-2026|espn:Shimizu S-Pulse:2006-2026|jleague-sigla:Shimizu:1993-2026|ogol:Shimizu S-Pulse:1993-2025'
+  Tokyo Verdy: nomes_fonte: 'J.League Data Site:Verdy Kawasaki:1993-2000|J.League Data Site:Tokyo Verdy 1969:2001-2005|J.League Data Site:Tokyo Verdy:2008-2026|J.League Data Site (tabela):Verdy Kawasaki:1993-2000|J.League Data Site (tabela):Tokyo Verdy 1969:2001-2005|J.League Data Site (tabela):Tokyo Verdy:2008-2026|espn:Tokyo Verdy 1969:2008-2025|jleague-sigla:V-Kawasaki:1993-2000|jleague-sigla:Tokyo-V:2001-2026|ogol:Tokyo Verdy:1993-2025|ogol:Verdy Kawasaki:1996|rsssf:Yomiuri Club:1978-1982|rsssf:Yomiuri Nippon FC:1983-1991|rsssf:Yomiuri Nippon:1988|rsssf-artilheiros:Yomiuri:1979-1991' -> 'J.League Data Si
+  Urawa Reds: nomes_fonte: 'J.League Data Site:Urawa Reds:1993-2026|J.League Data Site (tabela):Urawa Reds:1993-2026|espn:Urawa Red Diamonds:2006-2025|jleague-sigla:Urawa:1993-2026|ogol:Urawa Reds:1993-2025|rsssf:Mitsubishi:1965-1988|rsssf:Mitsubishi Motors FC:1983-1991|rsssf:Mitsubishi Motors:1988|rsssf-artilheiros:Mitsubishi:1969' -> 'J.League Data Site:Urawa Reds:1993-2026|J.League Data Site (tabela):Urawa Reds:1993-2026|espn:Urawa Red Diamonds:2006-2026|jleague-sigla:Urawa:1993-2026|ogol:Urawa Reds:1993-2025|rsssf:Mitsubishi:1965-1988|rsssf:Mitsubishi Motors FC:1983-1991|rsssf:Mitsubishi Motors:1988|rss
+  V-Varen Nagasaki: nomes_fonte: 'J.League Data Site:V･Varen Nagasaki:2018|J.League Data Site:V-Varen Nagasaki:2026|J.League Data Site (tabela):V･Varen Nagasaki:2018|J.League Data Site (tabela):V-Varen Nagasaki:2026|espn:V-Varen Nagasaki:2018|jleague-sigla:Nagasaki:2018-2026|ogol:V-Varen Nagasaki:2018' -> 'J.League Data Site:V･Varen Nagasaki:2018|J.League Data Site:V-Varen Nagasaki:2026|J.League Data Site (tabela):V･Varen Nagasaki:2018|J.League Data Site (tabela):V-Varen Nagasaki:2026|espn:V-Varen Nagasaki:2018-2026|jleague-sigla:Nagasaki:2018-2026|ogol:V-Varen Nagasaki:2018'
+  Vissel Kobe: nomes_fonte: 'J.League Data Site:Vissel Kobe:1997-2026|J.League Data Site (tabela):Vissel Kobe:1997-2026|espn:Vissel Kobe:2007-2025|jleague-sigla:Kobe:1997-2026|ogol:Vissel Kobe:2004-2025' -> 'J.League Data Site:Vissel Kobe:1997-2026|J.League Data Site (tabela):Vissel Kobe:1997-2026|espn:Vissel Kobe:2007-2026|jleague-sigla:Kobe:1997-2026|ogol:Vissel Kobe:2004-2025'
+  Yokohama F. Marinos: nomes_fonte: 'J.League Data Site:Yokohama Marinos:1993-1998|J.League Data Site:Yokohama F･Marinos:1999-2026|J.League Data Site (tabela):Yokohama Marinos:1993-1998|J.League Data Site (tabela):Yokohama F･Marinos:1999-2026|espn:Yokohama F. Marinos:2006-2025|jleague-sigla:Yokahama M:1993-1998|jleague-sigla:Yokohama F･M:1999-2026|ogol:Yokohama Marinos:1993-2025|rsssf:Nissan Motors:1979-1982|rsssf:Nissan Motors FC:1983-1987|rsssf:Nissan FC:1986-1991|rsssf-artilheiros:Nissan:1989-1990' -> 'J.League Data Site:Yokohama Marinos:1993-1998|J.League Data Site:Yokohama F･Marinos:1999-2026|J.League Data Site
+
+  == artilheiros (novos / sumidos / mudados)
+
+  == partidas por id
+  ids sumidos 0: []
+  ids novos 0: []
+  ids que mudaram de jogo (temporada/clubes): 0 []
+  campo observacao: 25 jogos; por temporada: 1977:2, 1978:14, 1979:9
+      1977-0047 JEF United Chiba x Urawa Reds: '' -> 'JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1977-0053 JEF United Chiba x Kawasaki Frontale: '' -> 'JEF United Chiba venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1978-0019 Shonan Bellmare x Urawa Reds: '' -> 'Urawa Reds venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1978-0020 Shonan Bellmare x Cerezo Osaka: '' -> 'Cerezo Osaka venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1978-0023 Shonan Bellmare x Sanfrecce Hiroshima: '' -> 'Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1978-0026 Shonan Bellmare x Kawasaki Frontale: '' -> 'Shonan Bellmare venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1978-0032 Tokyo Verdy x Sanfrecce Hiroshima: '' -> 'Sanfrecce Hiroshima venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+      1978-0034 Tokyo Verdy x Nippon Steel Yawata: '' -> 'Tokyo Verdy venceu nos pênaltis (placar da disputa desconhecido; o vencedor sai das vitórias e derrotas nos pênaltis da tabela final, que só têm uma distribuição possível neste jogo)'
+
+  == placares, mandos e datas mudados (todos)
+
+  == por temporada (só mudanças)
+  1977: com_observacao 0->2
+  1978: com_observacao 0->14
+  1979: com_observacao 0->9
+  2006: autor_vazio 19->4
+  2007: autor_vazio 16->6, tipo_normal 851->848, tipo_penalti 0->3
+  2008: autor_vazio 16->1, tipo_normal 767->765, tipo_penalti 0->2
+  2009: autor_vazio 15->1, tipo_normal 776->775, tipo_penalti 0->1
+  2010: autor_vazio 14->3, tipo_normal 799->798, tipo_penalti 0->1
+  2011: autor_vazio 14->13
+  2012: autor_vazio 19->16, tipo_normal 836->830, tipo_penalti 0->6
+  2014: autor_vazio 20->19, tipo_normal 754->753, tipo_penalti 0->1
+  2015: autor_vazio 17->12, tipo_normal 814->811, tipo_penalti 0->3
+  2016: autor_vazio 22->3, tipo_normal 788->747, tipo_penalti 0->41
+  2017: autor_vazio 20->1, tipo_normal 773->727, tipo_penalti 0->46
+  2018: autor_vazio 23->1, tipo_normal 790->735, tipo_penalti 0->55
+  2019: autor_vazio 20->0, tipo_normal 777->727, tipo_penalti 0->50
+  2020: autor_vazio 23->0, tipo_normal 843->801, tipo_penalti 0->42
+  2021: autor_vazio 24->0, tipo_normal 893->837, tipo_penalti 0->56
+  2022: autor_vazio 20->0, tipo_normal 751->710, tipo_penalti 0->41
+  2023: autor_vazio 25->0, tipo_normal 752->684, tipo_penalti 0->68
+  2024: autor_vazio 26->0, tipo_normal 987->910, tipo_penalti 0->77
+  2025: autor_vazio 21->0, tipo_normal 890->828, tipo_penalti 0->62
+  2026: autor_vazio 13->0, tipo_normal 519->487, tipo_penalti 0->32
+
+  == soma dos autores por jogo x placar (commit)
+  base: Counter(); commit: Counter()
+
+  == autores novos: nomes suspeitos
+  gols (linha inteira) novos: 307; sumidos: 307
+  suspeitos (1): [('Leandro Damião', 1)]
+  tipos dos novos: Counter({'contra': 307})
+  fontes dos novos: Counter({'J.League Data Site; ESPN (autor do gol contra)': 307})
+  minutos fora de 1..130 nos novos: [('2007-0215', 'Yuji Nakazawa', '0')]
+  gols que existiam e mudaram (tipo antigo, novo, nome): [(('normal', 'penalti', ''), 585), (('contra', 'contra', 'nome'), 305), (('normal', 'normal', 'nome'), 60), (('normal', 'contra', 'nome'), 2), (('normal', 'penalti', 'nome'), 2), (('contra', 'normal', 'nome'), 1)]
+      1996-0006 89' Júbilo Iwata: 'Toshiya Fujita'/normal -> 'Masashi Nakayama'/normal
+      1996-0127 89' Tokyo Verdy: 'Magrao'/normal -> 'Bismarck'/normal
+      1997-0153 89' Shimizu S-Pulse: 'Masaaki Sawanobori'/normal -> 'Oliva'/normal
+      1998-0283 89' Yokohama F. Marinos: 'Akihiro Endo'/normal -> 'Shoji Jo'/normal
+      1999-0176 89' Gamba Osaka: 'Junichi Inamoto'/normal -> 'Luizinho'/normal
+      2000-0159 89' Gamba Osaka: 'Nino Bule'/normal -> 'Hiromi Kojima'/normal
+      2002-0177 89' Gamba Osaka: 'Masashi Oguro'/normal -> 'Yasuhito Endo'/normal
+      2004-0024 89' Albirex Niigata: 'Edmilson'/normal -> 'Shingo Suzuki'/normal
+      2004-0068 89' Yokohama F. Marinos: 'Ahn Jung Hwan'/normal -> 'Yukihiko Sato'/normal
+      2004-0084 89' Gamba Osaka: 'Masashi Oguro'/normal -> 'Yasuhito Endo'/normal
+      2004-0138 89' Vissel Kobe: 'Mboma'/normal -> 'Ryuji Bando'/normal
+      2004-0149 89' Shimizu S-Pulse: 'Hideaki Kitajima'/normal -> 'Araujo'/normal
+      2005-0300 89' JEF United Chiba: 'Masataka Sakamoto'/normal -> 'Yuki Abe'/normal
+      2006-0006 60' Omiya Ardija: ''/contra -> 'Tomonori Tateishi'/contra
+      2006-0007 89' Kawasaki Frontale: 'Marcus'/normal -> 'Juninho'/normal
+      2006-0015 89' Kyoto Sanga: ''/contra -> 'Takashi Aizawa'/contra
+      2006-0028 72' Ventforet Kofu: ''/contra -> 'Yasutu Honda'/contra
+      2006-0048 44' Shimizu S-Pulse: 'Takuro Yajima'/normal -> 'Akihiro Hyodo'/normal
+      2006-0075 89' Oita Trinita: ''/contra -> 'Hiroki Aratani'/contra
+      2006-0112 49' Ventforet Kofu: ''/contra -> 'Naohito Hirai'/contra
+      2006-0164 52' Avispa Fukuoka: ''/contra -> 'Yuhei Tokunaga'/contra
+      2006-0165 35' Kawasaki Frontale: ''/contra -> 'Ito'/contra
+      2006-0173 84' Sanfrecce Hiroshima: ''/contra -> 'Go Oiwa'/contra
+      2006-0185 12' Yokohama F. Marinos: ''/contra -> 'Kensaku Abe'/contra
+      2006-0197 66' Kashima Antlers: ''/contra -> 'Koji Nishimura'/contra
