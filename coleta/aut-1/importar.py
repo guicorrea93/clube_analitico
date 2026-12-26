@@ -36,6 +36,7 @@ sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada
 import clubes_aut as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -164,6 +165,30 @@ DECIDIDOS: dict[tuple, tuple] = {
 }
 NAO_REBAIXADOS: dict[tuple, str] = {
     ("2006/07", "Pasching"): "vendeu a licença, e o Austria Kärnten jogou 2007/08 no lugar dele (RSSSF, oost07)",
+    # parecer da revisão de 26/12/2026 (item 1, D-18): fusão, troca de nome, desistência e falência fora da zona de
+    # queda não são queda
+    ("1931/32", "Nicholson Viena"): "o SC Nicholson jogou 1932/33 e passou a se chamar FC Wien em fevereiro de 1933 (RSSSF, "
+                                    "oost33: \"SC Nicholson changed name to FC Wien in February 1933\"); no cadastro são dois "
+                                    "clubes (pergunta ao Guilherme)",
+    ("1943/44", "Markersdorf"): "desistiu no fim da temporada, e o Wiener Sport-Club ficou com a vaga (RSSSF, oost44: "
+                                "\"At the end of the season, LSV Markersdorf/Pielach withdrew\")",
+    ("1965/66", "SV Schwechat"): "fundiu-se (por um tempo) com o Austria Viena depois da temporada e perdeu a vaga, que ficou "
+                                 "com o 1. Wiener Neustädter SC (RSSSF, oost66)",
+    ("1970/71", "WSG Tirol"): "formou em 1971 com o Wacker Innsbruck a Spielgemeinschaft Wattens-Wacker Innsbruck (SSW "
+                              "Innsbruck), que jogou 1971/72 (Wikipédia de, \"WSG Tirol\": \"1971 gelang es, mit dem "
+                              "zweiten Tiroler Erstligisten, dem FC Wacker Innsbruck, eine Spielgemeinschaft einzugehen\")",
+    ("1996/97", "VÖEST Linz"): "o FC Linz fundiu-se com o LASK no fim da temporada, e o Admira/Wacker (10º) jogou o play-off "
+                               "de rebaixamento no lugar dele (RSSSF, oost97: \"LASK and FC Linz are to merge into LASK Linz "
+                               "at the end of the season\")",
+    ("2019/20", "Mattersburg"): "a falência veio depois da temporada; era o 10º, fora da zona de queda (o 12º)",
+}
+# na zona de queda e na temporada seguinte (D-18 d): sem a marca, com "rebaixado em campo, readmitido: <motivo>"
+READMITIDOS: dict[tuple, str] = {
+    ("1943/44", "Wiener Sport-Club"): "ficou com a vaga do Markersdorf, que desistiu (RSSSF, oost44: \"which enabled Wiener "
+                                      "Sport-Club to keep their place\")",
+    ("1965/66", "1. Wiener Neustädter SC"): "ficou com a vaga do Schwechat, que se fundiu com o Austria (RSSSF, oost66: "
+                                            "\"thereby saving 1. Wiener Neustädter SC from relegation\")",
+    ("2019/20", "WSG Tirol"): "ficou com a vaga do Mattersburg, que pediu falência em 05/08/2020",
 }
 EXPLICACOES: dict[str, list[str]] = {
     "1980/81": ["a tabela da Wikipédia e a da RSSSF dão 46-49 ao Wiener Sport-Club, mas a soma da tabela da Wikipédia não "
@@ -531,12 +556,9 @@ def intervalos_rsssf(t: str) -> list[tuple]:
 
 
 def texto_intervalo(d1: str, d2: str) -> str:
-    """'1996-09-14', '1996-09-15' -> '14 e 15/09'; atravessando o mês, '30/07 e 01/08' (o formato das outras coletas)."""
-    if d1[:7] == d2[:7]:
-        return f"{d1[8:]} e {d2[8:]}/{d2[5:7]}"
-    if d1[:4] == d2[:4]:
-        return f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
-    return f"{d1[8:]}/{d1[5:7]}/{d1[:4]} e {d2[8:]}/{d2[5:7]}/{d2[:4]}"
+    """'1996-09-14', '1996-09-15' -> '14 e 15/09'; atravessando o mês, '30/07 e 01/08'; o do módulo comum (intervalos.py:
+    o dia do mesmo mês sem o zero, '8 e 9/03')."""
+    return intervalos.dias_intervalo(d1, d2)
 
 
 def nome_rs_1(s: str) -> str | None:
@@ -1157,14 +1179,19 @@ def main() -> None:
                 j = min(cand, key=longe)
                 usados_iv.add(id(j))
                 sob_iv += 1
-                if not d1 <= j["data"] <= d2:
+                if d1 <= j["data"] <= d2:   # D-245 (26/12/2026): o dia do ogol, com a nota do intervalo
+                    ivd = {"tipo": "intervalo", "ini": d1, "fim": d2, "dias": [d1, d2], "incerto": False}
+                    j["obs"] = "; ".join(x for x in (j["obs"], intervalos.decidir(ivd, dia_fonte=j["data"], fonte="ogol")[1])
+                                         if x)
+                else:
                     fora_iv.append(j)
                     j["obs"] = ((j["obs"] + "; " if j["obs"] else "") + f"a RSSSF dá só o intervalo da rodada (data entre "
                                 f"{texto_intervalo(d1, d2)}); fica a data do ogol, fora dele")
             if sob_iv:
                 lista_fora = ", ".join(f"{j['m']} x {j['v']}, {j['data']}" for j in fora_iv)
                 ocorr[t].append(f"{sob_iv} jogos de rodadas com só o intervalo de datas na RSSSF (\"[Sep 14,15]\"): fica o "
-                                f"dia exato do ogol (D-228); {len(fora_iv)} fora do intervalo"
+                                f"dia do ogol, com \"data entre ... (a página dá só o intervalo; dia do ogol)\" (D-245); {len(fora_iv)} fora do "
+                                f"intervalo"
                                 + (f" ({lista_fora})" if fora_iv else ""))
             ano_rs = [j for j in jogos if j.get("data_ogol")]
             if ano_rs:
@@ -1406,6 +1433,7 @@ def main() -> None:
         if prox != "2026/27" and ano_inicio(prox) - ano_inicio(t) > 1:   # a temporada seguinte não teve campeão
             rebaixados = {x["clube"] for e in etapas for x in e["tb"]["ativos"]
                           if x["status"] in ("R", "REL") or x["resultado"] in ("R", "REL")}
+            rebaixados -= {c for (t_, c) in NAO_REBAIXADOS if t_ == t}   # (1943/44: o Markersdorf desistiu; D-18)
         else:
             rebaixados = set()
             for c in ordem:
@@ -1449,6 +1477,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             aj = (oficial[c] - p) if c in oficial else ajuste.get(c, 0) + b
             tab["classificacao_final"].append({
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
@@ -1685,8 +1715,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Datas conferidas:** cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da "
         "rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).",
         "- **Rodadas com só o intervalo de datas na RSSSF** (\"Round 9 [Sep 14,15]\", 159 jogos de 1996/97 e 1997/98; "
-        "D-228): todos ficam com o dia exato do ogol; o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de "
-        "1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.",
+        "D-228 e D-245): todos ficam com o dia do ogol; os que caem dentro do intervalo levam \"data entre ... (a página dá "
+        "só o intervalo; dia do ogol)\" (D-245, 26/12/2026), e o único fora do intervalo (Admira Wacker x VÖEST Linz, "
+        "W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

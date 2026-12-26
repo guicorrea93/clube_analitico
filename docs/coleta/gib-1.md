@@ -4,7 +4,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 
 **Edições:** 112, de 1907/08 a 2025/26: os títulos da lista de campeões da RSSSF (gibchamp.html; escopo A, Guilherme, 23/12/2026): 119 temporadas menos as 7 sem campeão (1915/16, 1941/42 a 1944/45 e 1977/78, "no competition", e 2019/20, "season abandoned"). São 113 títulos: o de 1984/85 foi dividido entre o Glacis United e o Lincoln (`co_campeao`). 81 edições, de 1907/08 a 1997/98, têm só o campeão (como as antigas do kvx-1); 1950/51, 1951/52, 1993/94, 1994/95 e 1998/99 (parcial) têm só a tabela da RSSSF; desde 1999/00, os jogos. Ficam de fora os 11 "campeões" de 1895/96 a 1905/06 do artigo "Gibraltar Premier Division" da Wikipédia (Gibraltar, Jubilee, Albion, Exiles, Prince of Wales e Athletic: para a RSSSF, a 1ª liga é de outubro de 1907, e antes havia só a Merchants Cup, uma copa), 2019/20 (anulada pela covid, "null and void"), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 2153 jogos (2044 com data, 1972 com rodada), 7842 gols, 32 clubes. Gols com autor: 3061, das fichas do ogol desde 2017/18 (só nos jogos em que os gols da ficha batem com o placar; de 2013/14 a 2016/17 as fichas vêm sem os autores, e a RSSSF não os tem na liga). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
+**Total:** 2153 jogos (2046 com data, 1972 com rodada), 7842 gols, 32 clubes. Gols com autor: 3061, das fichas do ogol desde 2017/18 (só nos jogos em que os gols da ficha batem com o placar; de 2013/14 a 2016/17 as fichas vêm sem os autores, e a RSSSF não os tem na liga). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
 
 **Fontes:**
 - ogol (zerozero: "liga-gibraltina/2631"; o endereço sem o id cai em "Competições"): base dos jogos desde 2013/14, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada, pelo id de cada edição (`OGOL_ID` em edicoes.py; as edições de antes vêm vazias, e a de 2012/13 com 30 dos 45 jogos); calendários em `data/cache/ogol-gib-1/`; as fichas dos jogos desde 2017/18, com os autores dos gols, em `data/cache/ogol-gib-1/fichas/`;
@@ -503,7 +503,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 
 ### 2000/01
 
-- RSSSF rodada a rodada: 84 jogos (82 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
+- RSSSF rodada a rodada: 84 jogos (83 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
 
 ### 2001/02
 
@@ -541,7 +541,7 @@ Gerado por `python coleta/gib-1/importar.py`. Pacote em `data/coleta/gib-1/pacot
 
 ### 2009/10
 
-- RSSSF rodada a rodada: 63 jogos (61 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
+- RSSSF rodada a rodada: 63 jogos (62 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
 
 ### 2010/11
 

@@ -327,6 +327,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — Wacker Viena x Hakoah Viena: ogol 2-0; Wikipédia 0-0
 - tabela da Wikipédia x jogos — Wiener AC tabela [22, 9, 6, 7, 45, 40, 24] jogos [22, 9, 6, 7, 44, 40, 24] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Slovan HAC tabela [22, 3, 5, 14, 20, 48, 11] jogos [22, 3, 5, 14, 20, 47, 11] (a tabela da RSSSF fecha com os jogos)
+- Nicholson Viena não está na temporada seguinte, mas não caiu: o SC Nicholson jogou 1932/33 e passou a se chamar FC Wien em fevereiro de 1933 (RSSSF, oost33: "SC Nicholson changed name to FC Wien in February 1933"); no cadastro são dois clubes (pergunta ao Guilherme)
 
 ### 1932/33
 
@@ -710,6 +711,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Grazer AK: ogol 3-0; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Kapfenberger SV: ogol 4-1; Wikipédia 0-1
 - ... e mais 71 pares com placar diferente na matriz da Wikipédia
+- SV Schwechat não está na temporada seguinte, mas não caiu: fundiu-se (por um tempo) com o Austria Viena depois da temporada e perdeu a vaga, que ficou com o 1. Wiener Neustädter SC (RSSSF, oost66)
 
 ### 1966/67
 
@@ -830,6 +832,7 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x Wacker Viena: ogol 4-3; Wikipédia 6-2
 - placar diferente na matriz da Wikipédia — Red Bull Salzburg x WSG Tirol: ogol 2-2; Wikipédia 1-0
 - ... e mais 112 pares com placar diferente na matriz da Wikipédia
+- WSG Tirol não está na temporada seguinte, mas não caiu: formou em 1971 com o Wacker Innsbruck a Spielgemeinschaft Wattens-Wacker Innsbruck (SSW Innsbruck), que jogou 1971/72 (Wikipédia de, "WSG Tirol": "1971 gelang es, mit dem zweiten Tiroler Erstligisten, dem FC Wacker Innsbruck, eine Spielgemeinschaft einzugehen")
 
 ### 1971/72
 
@@ -1115,12 +1118,14 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 
 ### 1996/97
 
-- 64 jogos de rodadas com só o intervalo de datas na RSSSF ("[Sep 14,15]"): fica o dia exato do ogol (D-228); 1 fora do intervalo (Admira Wacker x VÖEST Linz, 1997-03-11)
+- 64 jogos de rodadas com só o intervalo de datas na RSSSF ("[Sep 14,15]"): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245); 1 fora do intervalo (Admira Wacker x VÖEST Linz, 1997-03-11)
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: SV Ried x Red Bull Salzburg, ogol 1996-08-25, RSSSF 1996-08-24)
+- VÖEST Linz não está na temporada seguinte, mas não caiu: o FC Linz fundiu-se com o LASK no fim da temporada, e o Admira/Wacker (10º) jogou o play-off de rebaixamento no lugar dele (RSSSF, oost97: "LASK and FC Linz are to merge into LASK Linz at the end of the season")
+- rebaixados (—) diferentes da marca da Wikipédia (VÖEST Linz)
 
 ### 1997/98
 
-- 95 jogos de rodadas com só o intervalo de datas na RSSSF ("[Sep 14,15]"): fica o dia exato do ogol (D-228); 0 fora do intervalo
+- 95 jogos de rodadas com só o intervalo de datas na RSSSF ("[Sep 14,15]"): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245); 0 fora do intervalo
 - 6 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Sturm Graz x Rapid Viena, ogol 1997-08-31, RSSSF 1997-08-30)
 
 ### 1998/99
@@ -1251,6 +1256,8 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Mattersburg x Admira Wacker, ogol 2020-06-27, RSSSF 2020-12-08)
 - placar diferente na matriz da Wikipédia — WSG Tirol x Mattersburg: ogol 1-1, 1-3; Wikipédia 0-1, 1-3
 - tabela da RSSSF x jogos — LASK tabela [22, 17, 3, 2, 50, 20, 54] jogos [22, 17, 3, 2, 50, 20, 42] (a tabela da Wikipédia fecha com os jogos)
+- Mattersburg não está na temporada seguinte, mas não caiu: a falência veio depois da temporada; era o 10º, fora da zona de queda (o 12º)
+- rebaixados (—) diferentes da marca da Wikipédia (Mattersburg)
 
 ### 2020/21
 
@@ -1288,4 +1295,4 @@ Gerado por `python coleta/aut-1/importar.py`. Pacote em `data/coleta/aut-1/pacot
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).
 - **Datas conferidas:** cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
-- **Rodadas com só o intervalo de datas na RSSSF** ("Round 9 [Sep 14,15]", 159 jogos de 1996/97 e 1997/98; D-228): todos ficam com o dia exato do ogol; o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.
+- **Rodadas com só o intervalo de datas na RSSSF** ("Round 9 [Sep 14,15]", 159 jogos de 1996/97 e 1997/98; D-228 e D-245): todos ficam com o dia do ogol; os que caem dentro do intervalo levam "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026), e o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.

@@ -50,7 +50,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,10,Izola,30,9,8,13,45,51,26,0,,Wikipédia (ordem oficial),
 1993/94,11,Ljubljana,30,8,9,13,29,44,25,0,,Wikipédia (ordem oficial),
 1993/94,12,NK Primorje,30,8,8,14,46,55,24,0,,Wikipédia (ordem oficial),
-1993/94,13,Svoboda Ljubljana,30,9,5,16,31,59,23,0,rebaixado,Wikipédia (ordem oficial),
+1993/94,13,Svoboda Ljubljana,30,9,5,16,31,59,23,0,,Wikipédia (ordem oficial),"não caiu: saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: ""relegated: Krka, Slovan""; RSSSF, slov94.html)"
 1993/94,14,Dekani,30,7,7,16,25,50,21,0,,Wikipédia (ordem oficial),
 1993/94,15,Slovan,30,5,8,17,35,70,18,0,rebaixado,Wikipédia (ordem oficial),
 1993/94,16,Krka,30,2,8,20,14,58,12,0,rebaixado,Wikipédia (ordem oficial),
@@ -168,7 +168,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003/04,6,NK Primorje,32,12,12,8,59,36,48,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,7,Ljubljana,32,12,6,14,38,53,42,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,8,Domžale,32,11,8,13,47,53,41,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2003/04,9,Šmartno ob Paki,32,10,10,12,43,48,40,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2003/04,9,Šmartno ob Paki,32,10,10,12,43,48,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)","não caiu: rebaixado administrativamente à 2ª divisão por razões financeiras, fora da zona (Wikipédia, grupo de rebaixamento: ""Šmartno were administratively relegated to the Second League due to financial reasons"")"
 2003/04,10,Celje,32,11,6,15,61,52,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,11,Drava Ptuj,32,7,7,18,34,60,28,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2003/04,12,Dravograd,32,7,4,21,35,73,25,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
@@ -299,7 +299,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,3,Olimpija Ljubljana,36,17,9,10,49,35,60,0,,Wikipédia (ordem oficial),"Gorica à frente de Olimpija pelo confronto direto: Olimpija-Gorica 1-0, Gorica-Olimpija 1-1, Olimpija-Gorica 1-2, Gorica-Olimpija 1-0"
 2016/17,4,Domžale,36,16,8,12,63,45,56,0,,Wikipédia (ordem oficial),
 2016/17,5,Celje,36,15,10,11,48,39,55,0,,Wikipédia (ordem oficial),
-2016/17,6,Koper,36,12,14,10,43,40,50,0,rebaixado,Wikipédia (ordem oficial),
+2016/17,6,Koper,36,12,14,10,43,40,50,0,,Wikipédia (ordem oficial),"não caiu: licença negada para 2017/18, 6º colocado (RSSSF, slov2017.html: ""Denied License"")"
 2016/17,7,Rudar Velenje,36,10,11,15,49,53,41,0,,Wikipédia (ordem oficial),
 2016/17,8,Krško,36,8,15,13,39,50,39,0,,Wikipédia (ordem oficial),
 2016/17,9,Aluminij,36,9,11,16,38,52,38,0,,Wikipédia (ordem oficial),
@@ -371,7 +371,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,5,Koper,36,12,12,12,51,49,48,0,,Wikipédia (ordem oficial),
 2023/24,6,NŠ Mura,36,11,10,15,42,55,43,0,,Wikipédia (ordem oficial),"à frente pelos pontos no confronto direto: Mura 9, Domžale 3"
 2023/24,7,Domžale,36,13,4,19,52,60,43,0,,Wikipédia (ordem oficial),"à frente pelos pontos no confronto direto: Mura 9, Domžale 3"
-2023/24,8,Rogaška,36,10,6,20,37,64,36,0,rebaixado,Wikipédia (ordem oficial),
+2023/24,8,Rogaška,36,10,6,20,37,64,36,0,,Wikipédia (ordem oficial),"não caiu: licença negada para 2024/25, 8º colocado (RSSSF, slov2024.html: ""Denied License"")"
 2023/24,9,Radomlje,36,7,12,17,33,51,33,0,,Wikipédia (ordem oficial),
 2023/24,10,Aluminij,36,8,7,21,37,71,31,0,rebaixado,Wikipédia (ordem oficial),
 2024/25,1,Olimpija Ljubljana,36,21,11,4,63,20,74,0,campeao,Wikipédia (ordem oficial),

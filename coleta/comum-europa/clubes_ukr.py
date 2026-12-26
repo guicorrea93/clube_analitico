@@ -6,9 +6,19 @@ Odesa"). Os nomes da época (CSKA Kyiv, Metalurh Mariupol, Illichivets, Polihraf
 entradas "epoca:" do importador.
 
 Identidade (Guilherme, 16/12/2026, identidade 1): um clube por artigo da Wikipédia (em inglês), depois de seguir os
-redirecionamentos (consulta de 16/12/2026):
-  - Metalist Kharkiv (o de 1925 a 2016 e o refundado em 2019, que jogou 2022/23: o mesmo artigo) separado do Metalist 1925
-    Kharkiv (fundado em 2016; o artigo hoje se chama "FC Kharkiv", com o nome novo do clube);
+redirecionamentos (consulta de 16/12/2026), com a regra da Europa por cima (D-230, 26/12/2026: clube refundado é OUTRO
+clube, D-29 a, mesmo com um artigo só na Wikipédia en):
+  - D-232 (26/12/2026, UKR1-011): os refundados à parte, com chave própria, sem os títulos e as temporadas do antigo (a
+    Wikipédia uk, a língua do país, tem um artigo para cada um e os usa nas tabelas das temporadas; o ogol dá outro código
+    ao Metalist e ao Obolon novos):
+      "Karpaty Lviv (2020)" (Карпати (Львів, 2020); na 1ª divisão em 2024/25 e 2025/26; o ogol usa o código do antigo,
+      2161: a troca é pela temporada, desde 2020/21) x "Karpaty Lviv" (1963-2021; 1992 a 2019/20);
+      "Metalist Kharkiv (2019)" (Металіст (футбольний клуб, 2019); 2022/23; ogol 255012) x "Metalist Kharkiv" (1925-2016,
+      ogol 4218; até 2015/16, e a urs-1);
+      "Obolon Kyiv (2013)" (Оболонь (футбольний клуб, 2013), o antigo Obolon-Brovar; 2024/25 e 2025/26; ogol 84680) x
+      "Obolon Kyiv" (Оболонь (футбольний клуб, 1992); 2002/03 a 2011/12; ogol 2158);
+  - Metalist Kharkiv separado do Metalist 1925 Kharkiv (fundado em 2016; o artigo hoje se chama "FC Kharkiv", com o nome
+    novo do clube);
   - o FC Kharkiv de 2005/06 a 2008/09 (outro clube, dissolvido em 2010) separado do Metalist 1925, embora o link antigo
     "FC Kharkiv" hoje caia no artigo deste;
   - Kryvbas Kryvyi Rih: o de 1959 a 2013 e o de 2020 num clube só (os links "(1959–2013)" e "(2020)" das temporadas hoje
@@ -16,7 +26,7 @@ redirecionamentos (consulta de 16/12/2026):
   - Dnipro (dissolvido em 2019) separado do Dnipro-1; Arsenal Kyiv com o CSKA Kyiv e o CSKA-Borysfen; Mariupol com o
     Metalurh e o Illichivets Mariupol; Hoverla Uzhhorod com o Zakarpattia; Stal Kamianske com o Stal Dniprodzerzhynsk;
     Zirka Kropyvnytskyi com o Zirka Kirovohrad; Oleksandriya com o Polihraftekhnika; Spartak Ivano-Frankivsk com o
-    Prykarpattia; Mykolaiv com o Evis; o Karpaty Lviv é um só (o mesmo artigo para o antigo e o atual).
+    Prykarpattia; Mykolaiv com o Evis (o Karpaty, o Metalist e o Obolon refundados ficam à parte: D-232, acima).
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF usa transliterações
 russas e alemãs nos primeiros anos: "Dinamo Kiev", "Shahter Donezk", "Chernomorez Odessa").
@@ -41,6 +51,7 @@ CLUBES: dict[str, list] = {
     "Hoverla Uzhhorod": ["Uzhhorod", "UKR"],
     "Inhulets Petrove": ["Petrove", "UKR"],
     "Karpaty Lviv": ["Lviv", "UKR"],
+    "Karpaty Lviv (2020)": ["Lviv", "UKR"],   # D-232: o refundado em 2020, à parte do de 1963
     "Kolos Kovalivka": ["Kovalivka", "UKR"],
     "Kremin Kremenchuk": ["Kremenchuk", "UKR"],
     "Kryvbas Kryvyi Rih": ["Kryvyi Rih", "UKR"],
@@ -50,6 +61,7 @@ CLUBES: dict[str, list] = {
     "Mariupol": ["Mariupol", "UKR"],
     "Metalist 1925 Kharkiv": ["Kharkiv", "UKR"],
     "Metalist Kharkiv": ["Kharkiv", "UKR"],
+    "Metalist Kharkiv (2019)": ["Kharkiv", "UKR"],   # D-232: o refundado em 2019, à parte do de 1925
     "Metalurh Donetsk": ["Donetsk", "UKR"],
     "Metalurh Zaporizhzhia": ["Zaporizhzhia", "UKR"],
     "Mykolaiv": ["Mykolaiv", "UKR"],
@@ -58,6 +70,7 @@ CLUBES: dict[str, list] = {
     "Nyva Ternopil": ["Ternopil", "UKR"],
     "Nyva Vinnytsia": ["Vinnytsia", "UKR"],
     "Obolon Kyiv": ["Kyiv", "UKR"],
+    "Obolon Kyiv (2013)": ["Kyiv", "UKR"],   # D-232: o ex-Obolon-Brovar, de 2013, à parte do Obolon de 1992
     "Oleksandriya": ["Oleksandriya", "UKR"],
     "Olimpik Donetsk": ["Donetsk", "UKR"],
     "Polissya Zhytomyr": ["Zhytomyr", "UKR"],
@@ -143,9 +156,9 @@ OGOL: dict[str, str] = {
     "213307": "Metalist 1925 Kharkiv", "2165": "Kryvbas Kryvyi Rih", "85604": "Kryvbas Kryvyi Rih", "13621": "FC Lviv",
     "25662": "Stal Kamianske", "46702": "Stal Kamianske", "41915": "Veres Rivne", "263502": "Kudrivka",
     "2163": "Mariupol", "101828": "Inhulets Petrove", "2161": "Karpaty Lviv", "101825": "Kolos Kovalivka",
-    "262926": "LNZ Cherkasy", "262925": "Livyi Bereh Kyiv", "4218": "Metalist Kharkiv", "255012": "Metalist Kharkiv",
+    "262926": "LNZ Cherkasy", "262925": "Livyi Bereh Kyiv", "4218": "Metalist Kharkiv", "255012": "Metalist Kharkiv (2019)",
     "1126": "Metalurh Donetsk", "2162": "Metalurh Zaporizhzhia", "231083": "Mynai", "9325": "Naftovyk Okhtyrka",
-    "2158": "Obolon Kyiv", "84680": "Obolon Kyiv", "43633": "Olimpik Donetsk", "13965": "Oleksandriya",
+    "2158": "Obolon Kyiv", "84680": "Obolon Kyiv (2013)", "43633": "Olimpik Donetsk", "13965": "Oleksandriya",
     "38513": "Polissya Zhytomyr", "104818": "Rukh Lviv", "2167": "Tavriya Simferopol", "262928": "Poltava",
     "13963": "Sevastopol", "shakhtar-donetsk": "Shakhtar Donetsk", "5891": "Stal Alchevsk", "2166": "Volyn Lutsk",
     "2160": "Vorskla Poltava", "2168": "Zirka Kropyvnytskyi", "7872": "Zorya Luhansk",
@@ -207,6 +220,21 @@ PADROES: list[tuple[str, str]] = [
     (r"^(sc )?tavri[jy]?a", "Tavriya Simferopol"),
 ]
 
+# a cidade de cada época dos clubes que jogaram longe de casa (D-29 a 1: mudança de cidade é o mesmo clube, com a cidade de
+# cada época na observação; UKR1-010). Pelas notas das páginas da RSSSF de 2014/15 a 2025/26 (oekr2015 a oekr2026: "Due to
+# on going conflict in the Donbass region teams from that area are based in different cites"; "Due to the war...")
+CIDADES_DA_EPOCA: dict[str, str] = {
+    "Shakhtar Donetsk": ("cidade de cada época: Donetsk até 2013/14; com a guerra no Donbass, Lviv de 2014/15 ao 1º turno "
+                         "de 2016/17, Kharkiv do 2º turno de 2016/17 a 2020/21, Kyiv em 2021/22 e Lviv de 2023/24 a 2025/26 "
+                         "(RSSSF; a página de 2022/23 não diz)"),
+    "Zorya Luhansk": ("cidade de cada época: Luhansk até 2013/14; com a guerra no Donbass, Zaporizhzhia de 2014/15 a "
+                      "2021/22, Kyiv ou Zhytomyr em 2023/24 e Kyiv em 2024/25 e 2025/26 (RSSSF; a página de 2022/23 não "
+                      "diz)"),
+    "Olimpik Donetsk": ("cidade de cada época: Kyiv (estádio Bannikov) de 2014/15 ao 1º turno de 2016/17, Lviv no 2º turno "
+                        "de 2016/17 e Kyiv (estádio Lobanovsky) de 2017/18 a 2020/21, com a guerra no Donbass (RSSSF)"),
+    "Stal Kamianske": ("cidade de cada época: jogou no estádio Meteor, em Dnipro, de 2015/16 a 2017/18 (RSSSF)"),
+}
+
 # (sem famílias: o Metalist e o Metalist 1925 jogaram juntos em 2022/23, o Dnipro e o Dnipro-1 não se cruzam por nome)
 FAMILIAS: list[list[str]] = []
 
@@ -215,13 +243,22 @@ def _ano(t: str) -> int:
     return int(str(t)[:4])
 
 
+# refundados (D-232): o nome e o link da Wikipédia en são os mesmos do antigo; a chave vem da temporada (o 1º ano do clube
+# novo). O antigo não joga a 1ª divisão depois disso (Karpaty até 2019/20, Metalist até 2015/16, Obolon até 2011/12)
+REFUNDADOS = {"Karpaty Lviv": (2020, "Karpaty Lviv (2020)"), "Metalist Kharkiv": (2019, "Metalist Kharkiv (2019)"),
+              "Obolon Kyiv": (2013, "Obolon Kyiv (2013)")}
+
+
 def por_temporada(c: str | None, t: str | None) -> str | None:
     """A chave certa na temporada t: o link "FC Kharkiv" e o nome "Kharkiv" são do FC Kharkiv até 2008/09 e do Metalist
-    1925 (que hoje se chama FC Kharkiv) depois."""
+    1925 (que hoje se chama FC Kharkiv) depois; o Karpaty, o Metalist e o Obolon refundados (D-232) desde o ano da
+    refundação."""
     if c is None or t is None:
         return c
     if c == "FC Kharkiv" and _ano(t) >= 2016:
         return "Metalist 1925 Kharkiv"
+    if c in REFUNDADOS and _ano(t) >= REFUNDADOS[c][0]:
+        return REFUNDADOS[c][1]
     return c
 
 

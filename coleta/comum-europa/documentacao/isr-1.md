@@ -260,6 +260,7 @@ Registradas em `coleta/isr-1/importar.py`; cada uma também aparece no relatóri
 - Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Hakoah Amidar Ramat Gan, Hapoel Ramat Gan Givatayim, F.C. Ashdod (desde 1999) separado do Maccabi Ironi Ashdod (fundiu-se nele).
 - Pontos 2-1-0 até 1981/82, 3-1-0 desde 1982/83; artilheiros pela RSSSF (isratops.html).
 - Hora na ordem da PE-57 (25/12/2026): duas fontes que concordam valem contra uma; sem isso, vale a ESPN, depois o ogol. A ESPN e o ogol divergem em 29 jogos de 2016/17 a 2024/25 (14 com 1 hora de diferença, vários no domingo da troca de horário, com o ogol 1 hora depois). Fica a hora da ESPN, com a lista nas ocorrências da temporada.
+- Parecer de 26/12/2026. Item 4: 3 W.O. de 1954/55 com "awd" e o placar de campo. Item 2: em 1955/56, o Beitar Tel Aviv fica com os números publicados (10-0-12, 20 pontos; Wikipédia e RSSSF). Em 2000/01 a tabela se divide depois da 33ª rodada (EXCECOES_ORDEM). Pendente com o Guilherme: 1985/86, cujo "Grupo do título" é a tabela depois da 29ª rodada.
 
 ## 10. Arquivos
 

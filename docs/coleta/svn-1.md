@@ -4,9 +4,9 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 
 **Edições:** 35: a PrvaLiga da Eslovênia independente, de 1991/92 a 2025/26. Ficam de fora a liga da república da Eslovênia na Iugoslávia (1920 a 1991, regional, abaixo da 1ª divisão iugoslava), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 6860 jogos (6199 com data, 3643 com a hora local), 18835 gols, 47 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovena): sem autores dos gols nem cartões.
+**Total:** 6860 jogos (6527 com data, 3643 com a hora local), 18835 gols, 47 clubes. Sem a ESPN e sem o football-data (não têm a liga eslovena): sem autores dos gols nem cartões.
 
-**Intervalo de datas (D-228, 25/12/2026):** 328 jogos sob intervalo de datas nas rodadas da RSSSF (1997/98 a 2001/02: "Round 7 [Sep 18,19]", "Round 9 [Oct 2-4]"). O ogol põe os jogos de cada intervalo num dia só, o da rodada, e não o de cada jogo: 328 ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação, que diz também o dia que o ogol dá.
+**Intervalo de datas (D-228 e D-245, 25 e 26/12/2026):** 328 jogos sob intervalo de datas nas rodadas da RSSSF (1997/98 a 2001/02: "Round 7 [Sep 18,19]", "Round 9 [Oct 2-4]"). O ogol põe os jogos de cada intervalo num dia só, o da rodada; pela D-245 (26/12/2026, no lugar da PE-58 de 25/12) fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" na observação: 328 jogos.
 
 **Fontes:**
 - ogol (zerozero, "liga-eslovena"): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Eslovênia) e rodada; calendários em `data/cache/ogol-svn-1/`;
@@ -74,7 +74,7 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 - o Svoboda Ljubljana (Optimizem Svoboda na RSSSF) não está em 1994/95, sem o motivo nas fontes (a tabela da Wikipédia marca só o Krka e o Slovan como rebaixados): fica como rebaixado
 - Naklo x Koper (1994-05-29): fica 0-0 pela matriz da Wikipédia; o ogol dá 2-0, que fecha pior com as tabelas
 - placar diferente na matriz da Wikipédia — Beltinci x Olimpija Ljubljana (1945): ogol 0-3; Wikipédia 0-4
-- rebaixados (Krka, Slovan, Svoboda Ljubljana) diferentes da marca da Wikipédia (Krka, Slovan)
+- Svoboda Ljubljana não está na temporada seguinte, mas não caiu: saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Krka, Slovan"; RSSSF, slov94.html)
 
 ### 1994/95
 
@@ -94,7 +94,7 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 
 ### 1997/98
 
-- 20 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 20 ficam sem data, com "data entre ..." (20 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
+- 20 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 20 ficam com o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 1998/99
 
@@ -103,17 +103,17 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 ### 1999/00
 
 - placar diferente na matriz da Wikipédia — Dravograd x Beltinci: ogol 2-0, 3-1; Wikipédia 2-0, 2-0
-- 75 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 75 ficam sem data, com "data entre ..." (75 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
+- 75 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 75 ficam com o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 2000/01
 
 - NK Primorje x Dravograd: o ogol não tem o jogo; entra 2-1 pela matriz da Wikipédia, sem data
-- 160 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 160 ficam sem data, com "data entre ..." (160 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
+- 160 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 160 ficam com o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 2001/02
 
 - placar diferente na matriz da Wikipédia — Triglav Kranj x Domžale: ogol 1-1; Wikipédia 1-1, 1-1
-- 73 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 73 ficam sem data, com "data entre ..." (73 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
+- 73 jogos sob intervalo de datas na RSSSF ("Round 7 [Sep 18,19]", D-228): 73 ficam com o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 2002/03
 
@@ -126,6 +126,8 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 - tabela da Wikipédia x jogos — Koper tabela [32, 13, 11, 8, 41, 32, 50] jogos [32, 13, 11, 8, 41, 31, 50] (a tabela da RSSSF fecha com os jogos)
 - tabela da RSSSF x jogos — Ljubljana tabela [32, 12, 6, 14, 38, 53, 39] jogos [32, 12, 6, 14, 38, 53, 42] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Dravograd tabela [32, 7, 4, 21, 35, 73, 24] jogos [32, 7, 4, 21, 35, 73, 25] (a tabela da Wikipédia fecha com os jogos)
+- Šmartno ob Paki não está na temporada seguinte, mas não caiu: rebaixado administrativamente à 2ª divisão por razões financeiras, fora da zona (Wikipédia, grupo de rebaixamento: "Šmartno were administratively relegated to the Second League due to financial reasons")
+- rebaixados (Dravograd) diferentes da marca da Wikipédia (Dravograd, Šmartno ob Paki)
 - artilheiro por dois clubes na temporada (Ljubljana, Primorje): fica o primeiro, Ljubljana
 
 ### 2004/05
@@ -244,7 +246,8 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 
 ### 2016/17
 
-- sem ocorrências
+- Koper não está na temporada seguinte, mas não caiu: licença negada para 2017/18, 6º colocado (RSSSF, slov2017.html: "Denied License")
+- rebaixados (Radomlje) diferentes da marca da Wikipédia (Koper, Radomlje)
 
 ### 2017/18
 
@@ -274,6 +277,8 @@ Gerado por `python coleta/svn-1/importar.py`. Pacote em `data/coleta/svn-1/pacot
 ### 2023/24
 
 - NŠ Mura x Maribor (2024-02-18): DA no ogol; fica 3-0 pela matriz da Wikipédia
+- Rogaška não está na temporada seguinte, mas não caiu: licença negada para 2024/25, 8º colocado (RSSSF, slov2024.html: "Denied License")
+- rebaixados (Aluminij) diferentes da marca da Wikipédia (Aluminij, Rogaška)
 
 ### 2024/25
 

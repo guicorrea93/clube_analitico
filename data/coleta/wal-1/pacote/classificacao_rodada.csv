@@ -14,7 +14,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,1,Ebbw Vale,13,0,1,0,0,1,1,2,meio
 1993/94,1,Mold Alexandra,14,0,1,0,0,1,1,2,meio
 1993/94,1,Connah's Quay Nomads,15,0,1,0,0,1,0,1,meio
-1993/94,1,Briton Ferry Athletic,16,0,1,0,0,1,1,3,rebaixamento
+1993/94,1,Briton Ferry Athletic,16,0,1,0,0,1,1,3,meio
 1993/94,1,Llanelli Town,17,0,1,0,0,1,1,3,meio
 1993/94,1,Haverfordwest County,18,0,1,0,0,1,0,2,meio
 1993/94,1,Porthmadog,19,0,1,0,0,1,0,2,meio
@@ -34,7 +34,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,2,Holywell Town,13,3,2,1,0,1,4,4,meio
 1993/94,2,Maesteg Park,14,3,2,1,0,1,3,6,meio
 1993/94,2,Caersws,15,1,2,0,1,1,2,3,meio
-1993/94,2,Mold Alexandra,16,0,2,0,0,2,2,5,rebaixamento
+1993/94,2,Mold Alexandra,16,0,2,0,0,2,2,5,meio
 1993/94,2,Haverfordwest County,17,0,2,0,0,2,1,4,meio
 1993/94,2,Porthmadog,18,0,2,0,0,2,1,4,meio
 1993/94,2,Llanelli Town,19,0,2,0,0,2,2,8,meio
@@ -54,7 +54,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,3,Haverfordwest County,13,3,3,1,0,2,3,4,meio
 1993/94,3,Holywell Town,14,3,3,1,0,2,4,6,meio
 1993/94,3,Newtown,15,3,3,1,0,2,5,8,meio
-1993/94,3,Maesteg Park,16,3,3,1,0,2,3,9,rebaixamento
+1993/94,3,Maesteg Park,16,3,3,1,0,2,3,9,meio
 1993/94,3,Caersws,17,2,3,0,2,1,2,3,meio
 1993/94,3,Mold Alexandra,18,0,3,0,0,3,4,9,meio
 1993/94,3,Porthmadog,19,0,3,0,0,3,3,9,meio
@@ -74,7 +74,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,4,Afan Lido,13,4,4,1,1,2,6,7,meio
 1993/94,4,Haverfordwest County,14,4,4,1,1,2,3,4,meio
 1993/94,4,Newtown,15,4,4,1,1,2,5,8,meio
-1993/94,4,Maesteg Park,16,4,4,1,1,2,4,10,rebaixamento
+1993/94,4,Maesteg Park,16,4,4,1,1,2,4,10,meio
 1993/94,4,Caersws,17,3,4,0,3,1,4,5,meio
 1993/94,4,Porthmadog,18,3,4,1,0,3,4,9,meio
 1993/94,4,Llanelli Town,19,1,4,0,1,3,4,12,meio
@@ -94,7 +94,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,5,Haverfordwest County,13,7,5,2,1,2,5,5,meio
 1993/94,5,Maesteg Park,14,7,5,2,1,2,7,10,meio
 1993/94,5,Briton Ferry Athletic,15,6,5,1,3,1,9,9,meio
-1993/94,5,Caersws,16,4,5,0,4,1,5,6,rebaixamento
+1993/94,5,Caersws,16,4,5,0,4,1,5,6,meio
 1993/94,5,Newtown,17,4,5,1,1,3,6,11,meio
 1993/94,5,Llanelli Town,18,4,5,1,1,3,10,17,meio
 1993/94,5,Porthmadog,19,3,5,1,0,4,9,15,meio
@@ -114,7 +114,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,6,Maesteg Park,13,8,6,2,2,2,7,10,meio
 1993/94,6,The New Saints,14,7,6,2,1,3,6,6,meio
 1993/94,6,Porthmadog,15,6,6,2,0,4,15,18,meio
-1993/94,6,Briton Ferry Athletic,16,6,6,1,3,2,12,15,rebaixamento
+1993/94,6,Briton Ferry Athletic,16,6,6,1,3,2,12,15,meio
 1993/94,6,Newtown,17,5,6,1,2,3,6,11,meio
 1993/94,6,Caersws,18,4,6,0,4,2,5,9,meio
 1993/94,6,Llanelli Town,19,4,6,1,1,4,10,20,meio
@@ -134,7 +134,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,7,Conwy Borough,13,8,7,2,2,3,10,14,meio
 1993/94,7,Porthmadog,14,7,7,2,1,4,17,20,meio
 1993/94,7,The New Saints,15,7,7,2,1,4,6,9,meio
-1993/94,7,Llanelli Town,16,7,7,2,1,4,16,21,rebaixamento
+1993/94,7,Llanelli Town,16,7,7,2,1,4,16,21,meio
 1993/94,7,Briton Ferry Athletic,17,6,7,1,3,3,12,17,meio
 1993/94,7,Newtown,18,5,7,1,2,4,6,14,meio
 1993/94,7,Caersws,19,4,7,0,4,3,5,10,meio
@@ -154,7 +154,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,8,Porthmadog,13,10,8,3,1,4,19,21,meio
 1993/94,8,The New Saints,14,10,8,3,1,4,8,10,meio
 1993/94,8,Connah's Quay Nomads,15,8,8,2,2,4,15,14,meio
-1993/94,8,Llanelli Town,16,7,8,2,1,5,17,23,rebaixamento
+1993/94,8,Llanelli Town,16,7,8,2,1,5,17,23,meio
 1993/94,8,Briton Ferry Athletic,17,6,8,1,3,4,14,21,meio
 1993/94,8,Newtown,18,5,8,1,2,5,6,15,meio
 1993/94,8,Caersws,19,4,8,0,4,4,7,13,meio
@@ -174,7 +174,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,9,Maesteg Park,13,11,9,3,2,4,15,20,meio
 1993/94,9,Porthmadog,14,10,9,3,1,5,20,23,meio
 1993/94,9,The New Saints,15,10,9,3,1,5,8,11,meio
-1993/94,9,Briton Ferry Athletic,16,9,9,2,3,4,15,21,rebaixamento
+1993/94,9,Briton Ferry Athletic,16,9,9,2,3,4,15,21,meio
 1993/94,9,Newtown,17,8,9,2,2,5,9,16,meio
 1993/94,9,Caersws,18,7,9,1,4,4,8,13,meio
 1993/94,9,Llanelli Town,19,7,9,2,1,6,18,26,meio
@@ -194,7 +194,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,10,Newtown,13,11,10,3,2,5,12,17,meio
 1993/94,10,Flint Town United,14,11,10,3,2,5,10,16,meio
 1993/94,10,Maesteg Park,15,11,10,3,2,5,16,23,meio
-1993/94,10,Caersws,16,10,10,2,4,4,10,13,rebaixamento
+1993/94,10,Caersws,16,10,10,2,4,4,10,13,meio
 1993/94,10,The New Saints,17,10,10,3,1,6,9,13,meio
 1993/94,10,Llanelli Town,18,10,10,3,1,6,22,27,meio
 1993/94,10,Briton Ferry Athletic,19,9,10,2,3,5,16,24,meio
@@ -214,7 +214,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,11,Caersws,13,13,11,3,4,4,11,13,meio
 1993/94,11,Afan Lido,14,12,11,3,3,5,16,19,meio
 1993/94,11,Maesteg Park,15,11,11,3,2,6,16,24,meio
-1993/94,11,Flint Town United,16,11,11,3,2,6,10,19,rebaixamento
+1993/94,11,Flint Town United,16,11,11,3,2,6,10,19,meio
 1993/94,11,Newtown,17,11,11,3,2,6,12,22,meio
 1993/94,11,Llanelli Town,18,10,11,3,1,7,22,31,meio
 1993/94,11,Briton Ferry Athletic,19,9,11,2,3,6,17,27,meio
@@ -234,7 +234,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,12,Caersws,13,14,12,3,5,4,12,14,meio
 1993/94,12,Newtown,14,14,12,4,2,6,13,22,meio
 1993/94,12,Afan Lido,15,13,12,3,4,5,17,20,meio
-1993/94,12,Llanelli Town,16,13,12,4,1,7,25,31,rebaixamento
+1993/94,12,Llanelli Town,16,13,12,4,1,7,25,31,meio
 1993/94,12,Flint Town United,17,11,11,3,2,6,10,19,meio
 1993/94,12,Maesteg Park,18,11,12,3,2,7,16,28,meio
 1993/94,12,Briton Ferry Athletic,19,9,11,2,3,6,17,27,meio
@@ -254,7 +254,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,13,Caersws,13,14,12,3,5,4,12,14,meio
 1993/94,13,Newtown,14,14,13,4,2,7,13,23,meio
 1993/94,13,Afan Lido,15,13,13,3,4,6,18,22,meio
-1993/94,13,Llanelli Town,16,13,13,4,1,8,26,37,rebaixamento
+1993/94,13,Llanelli Town,16,13,13,4,1,8,26,37,meio
 1993/94,13,Maesteg Park,17,12,13,3,3,7,17,29,meio
 1993/94,13,Flint Town United,18,11,11,3,2,6,10,19,meio
 1993/94,13,Briton Ferry Athletic,19,9,12,2,3,7,19,30,meio
@@ -274,7 +274,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,14,Caersws,13,15,13,3,6,4,15,17,meio
 1993/94,14,Haverfordwest County,14,15,14,4,3,7,16,28,meio
 1993/94,14,Flint Town United,15,14,12,4,2,6,15,19,meio
-1993/94,14,Llanelli Town,16,14,14,4,2,8,29,40,rebaixamento
+1993/94,14,Llanelli Town,16,14,14,4,2,8,29,40,meio
 1993/94,14,Afan Lido,17,13,14,3,4,7,18,27,meio
 1993/94,14,Maesteg Park,18,12,14,3,3,8,18,31,meio
 1993/94,14,Briton Ferry Athletic,19,10,13,2,4,7,21,32,meio
@@ -294,7 +294,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,15,The New Saints,13,17,15,5,2,8,19,21,meio
 1993/94,15,Newtown,14,17,15,5,2,8,19,27,meio
 1993/94,15,Caersws,15,15,14,3,6,5,15,20,meio
-1993/94,15,Maesteg Park,16,15,15,4,3,8,21,33,rebaixamento
+1993/94,15,Maesteg Park,16,15,15,4,3,8,21,33,meio
 1993/94,15,Llanelli Town,17,14,15,4,2,9,30,45,meio
 1993/94,15,Afan Lido,18,13,15,3,4,8,19,29,meio
 1993/94,15,Briton Ferry Athletic,19,11,14,2,5,7,22,33,meio
@@ -314,7 +314,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,16,Haverfordwest County,13,18,16,5,3,8,19,33,meio
 1993/94,16,The New Saints,14,17,16,5,2,9,20,25,meio
 1993/94,16,Caersws,15,15,15,3,6,6,16,24,meio
-1993/94,16,Maesteg Park,16,15,16,4,3,9,21,36,rebaixamento
+1993/94,16,Maesteg Park,16,15,16,4,3,9,21,36,meio
 1993/94,16,Afan Lido,17,14,16,3,5,8,21,31,meio
 1993/94,16,Llanelli Town,18,14,15,4,2,9,30,45,meio
 1993/94,16,Briton Ferry Athletic,19,11,15,2,5,8,24,37,meio
@@ -334,7 +334,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,17,Haverfordwest County,13,19,17,5,4,8,22,36,meio
 1993/94,17,Caersws,14,18,16,4,6,6,19,24,meio
 1993/94,17,The New Saints,15,18,18,5,3,10,20,26,meio
-1993/94,17,Maesteg Park,16,18,18,5,3,10,23,38,rebaixamento
+1993/94,17,Maesteg Park,16,18,18,5,3,10,23,38,meio
 1993/94,17,Afan Lido,17,15,17,3,6,8,24,34,meio
 1993/94,17,Llanelli Town,18,14,16,4,2,10,31,48,meio
 1993/94,17,Briton Ferry Athletic,19,11,16,2,5,9,25,40,meio
@@ -354,7 +354,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,18,Haverfordwest County,13,19,17,5,4,8,22,36,meio
 1993/94,18,Caersws,14,18,17,4,6,7,19,25,meio
 1993/94,18,The New Saints,15,18,20,5,3,12,22,30,meio
-1993/94,18,Maesteg Park,16,18,18,5,3,10,23,38,rebaixamento
+1993/94,18,Maesteg Park,16,18,18,5,3,10,23,38,meio
 1993/94,18,Llanelli Town,17,17,17,5,2,10,34,50,meio
 1993/94,18,Afan Lido,18,15,18,3,6,9,25,37,meio
 1993/94,18,Mold Alexandra,19,12,18,3,3,12,27,46,meio
@@ -374,7 +374,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,19,The New Saints,13,19,21,5,4,12,23,31,meio
 1993/94,19,Haverfordwest County,14,19,18,5,4,9,23,41,meio
 1993/94,19,Caersws,15,18,18,4,6,8,19,27,meio
-1993/94,19,Maesteg Park,16,18,19,5,3,11,24,40,rebaixamento
+1993/94,19,Maesteg Park,16,18,19,5,3,11,24,40,meio
 1993/94,19,Llanelli Town,17,17,18,5,2,11,34,51,meio
 1993/94,19,Afan Lido,18,15,19,3,6,10,26,40,meio
 1993/94,19,Mold Alexandra,19,15,19,4,3,12,30,48,meio
@@ -394,7 +394,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,20,Caersws,13,21,19,5,6,8,22,29,meio
 1993/94,20,The New Saints,14,19,22,5,4,13,24,34,meio
 1993/94,20,Maesteg Park,15,19,20,5,4,11,25,41,meio
-1993/94,20,Haverfordwest County,16,19,19,5,4,10,24,44,rebaixamento
+1993/94,20,Haverfordwest County,16,19,19,5,4,10,24,44,meio
 1993/94,20,Llanelli Town,17,17,18,5,2,11,34,51,meio
 1993/94,20,Afan Lido,18,16,20,3,7,10,27,41,meio
 1993/94,20,Mold Alexandra,19,15,20,4,3,13,31,52,meio
@@ -414,7 +414,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,21,Caersws,13,22,20,5,7,8,23,30,meio
 1993/94,21,Llanelli Town,14,20,19,6,2,11,36,52,meio
 1993/94,21,Maesteg Park,15,19,21,5,4,12,26,43,meio
-1993/94,21,The New Saints,16,19,23,5,4,14,24,42,rebaixamento
+1993/94,21,The New Saints,16,19,23,5,4,14,24,42,meio
 1993/94,21,Haverfordwest County,17,19,20,5,4,11,24,46,meio
 1993/94,21,Mold Alexandra,18,18,21,5,3,13,34,54,meio
 1993/94,21,Briton Ferry Athletic,19,17,20,4,5,11,33,46,meio
@@ -434,7 +434,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,22,Caersws,13,25,21,6,7,8,25,31,meio
 1993/94,22,Haverfordwest County,14,22,21,6,4,11,27,46,meio
 1993/94,22,Briton Ferry Athletic,15,20,21,5,5,11,36,46,meio
-1993/94,22,Llanelli Town,16,20,20,6,2,12,37,62,rebaixamento
+1993/94,22,Llanelli Town,16,20,20,6,2,12,37,62,meio
 1993/94,22,Maesteg Park,17,19,22,5,4,13,26,46,meio
 1993/94,22,The New Saints,18,19,24,5,4,15,25,47,meio
 1993/94,22,Mold Alexandra,19,18,22,5,3,14,34,55,meio
@@ -454,7 +454,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,23,Caersws,13,25,22,6,7,9,25,33,meio
 1993/94,23,Haverfordwest County,14,23,22,6,5,11,28,47,meio
 1993/94,23,Briton Ferry Athletic,15,20,22,5,5,12,38,55,meio
-1993/94,23,Llanelli Town,16,20,20,6,2,12,37,62,rebaixamento
+1993/94,23,Llanelli Town,16,20,20,6,2,12,37,62,meio
 1993/94,23,Maesteg Park,17,19,23,5,4,14,26,47,meio
 1993/94,23,The New Saints,18,19,24,5,4,15,25,47,meio
 1993/94,23,Mold Alexandra,19,18,22,5,3,14,34,55,meio
@@ -474,7 +474,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,24,Caersws,13,28,23,7,7,9,27,34,meio
 1993/94,24,Haverfordwest County,14,24,23,6,6,11,28,47,meio
 1993/94,24,Briton Ferry Athletic,15,23,23,6,5,12,41,56,meio
-1993/94,24,Maesteg Park,16,20,24,5,5,14,26,47,rebaixamento
+1993/94,24,Maesteg Park,16,20,24,5,5,14,26,47,meio
 1993/94,24,Llanelli Town,17,20,21,6,2,13,38,65,meio
 1993/94,24,Mold Alexandra,18,19,24,5,4,15,36,58,meio
 1993/94,24,The New Saints,19,19,25,5,4,16,27,50,meio
@@ -494,7 +494,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,25,Caersws,13,28,24,7,7,10,27,38,meio
 1993/94,25,Haverfordwest County,14,27,24,7,6,11,31,47,meio
 1993/94,25,Llanelli Town,15,26,23,8,2,13,45,69,meio
-1993/94,25,Briton Ferry Athletic,16,23,24,6,5,13,41,57,rebaixamento
+1993/94,25,Briton Ferry Athletic,16,23,24,6,5,13,41,57,meio
 1993/94,25,Mold Alexandra,17,22,25,6,4,15,41,58,meio
 1993/94,25,Maesteg Park,18,21,25,5,6,14,29,50,meio
 1993/94,25,Afan Lido,19,20,25,4,8,13,34,51,meio
@@ -514,7 +514,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,26,Caersws,13,31,25,8,7,10,28,38,meio
 1993/94,26,Haverfordwest County,14,28,25,7,7,11,31,47,meio
 1993/94,26,Llanelli Town,15,27,24,8,3,13,47,71,meio
-1993/94,26,Briton Ferry Athletic,16,24,25,6,6,13,41,57,rebaixamento
+1993/94,26,Briton Ferry Athletic,16,24,25,6,6,13,41,57,meio
 1993/94,26,Mold Alexandra,17,22,26,6,4,16,41,60,meio
 1993/94,26,Afan Lido,18,21,26,4,9,13,36,53,meio
 1993/94,26,Maesteg Park,19,21,26,5,6,15,29,51,meio
@@ -534,7 +534,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,27,Caersws,13,32,26,8,8,10,28,38,meio
 1993/94,27,Haverfordwest County,14,32,27,8,8,11,34,49,meio
 1993/94,27,Llanelli Town,15,27,25,8,3,14,48,74,meio
-1993/94,27,Briton Ferry Athletic,16,24,25,6,6,13,41,57,rebaixamento
+1993/94,27,Briton Ferry Athletic,16,24,25,6,6,13,41,57,meio
 1993/94,27,Maesteg Park,17,24,27,6,6,15,31,52,meio
 1993/94,27,Mold Alexandra,18,23,27,6,5,16,41,60,meio
 1993/94,27,Afan Lido,19,22,27,4,10,13,38,55,meio
@@ -554,7 +554,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,28,Caersws,13,33,27,8,9,10,29,39,meio
 1993/94,28,Haverfordwest County,14,32,28,8,8,12,36,52,meio
 1993/94,28,Llanelli Town,15,27,26,8,3,15,49,79,meio
-1993/94,28,Afan Lido,16,25,28,5,10,13,41,56,rebaixamento
+1993/94,28,Afan Lido,16,25,28,5,10,13,41,56,meio
 1993/94,28,Briton Ferry Athletic,17,24,25,6,6,13,41,57,meio
 1993/94,28,Maesteg Park,18,24,27,6,6,15,31,52,meio
 1993/94,28,Mold Alexandra,19,23,27,6,5,16,41,60,meio
@@ -574,7 +574,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,29,Caersws,13,33,28,8,9,11,31,42,meio
 1993/94,29,Haverfordwest County,14,33,29,8,9,12,36,52,meio
 1993/94,29,Llanelli Town,15,30,27,9,3,15,52,80,meio
-1993/94,29,Mold Alexandra,16,26,28,7,5,16,45,60,rebaixamento
+1993/94,29,Mold Alexandra,16,26,28,7,5,16,45,60,meio
 1993/94,29,Afan Lido,17,26,29,5,11,13,41,56,meio
 1993/94,29,Briton Ferry Athletic,18,25,26,6,7,13,42,58,meio
 1993/94,29,Maesteg Park,19,25,28,6,7,15,32,53,meio
@@ -594,7 +594,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,30,Llanelli Town,13,36,29,11,3,15,57,82,meio
 1993/94,30,Haverfordwest County,14,34,31,8,10,13,37,55,meio
 1993/94,30,Caersws,15,33,30,8,9,13,31,45,meio
-1993/94,30,Afan Lido,16,29,30,6,11,13,44,56,rebaixamento
+1993/94,30,Afan Lido,16,29,30,6,11,13,44,56,meio
 1993/94,30,Mold Alexandra,17,29,29,8,5,16,47,60,meio
 1993/94,30,Briton Ferry Athletic,18,25,27,6,7,14,42,61,meio
 1993/94,30,Maesteg Park,19,25,29,6,7,16,33,55,meio
@@ -614,7 +614,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,31,Llanelli Town,13,36,29,11,3,15,57,82,meio
 1993/94,31,Haverfordwest County,14,34,32,8,10,14,37,64,meio
 1993/94,31,Caersws,15,33,30,8,9,13,31,45,meio
-1993/94,31,Mold Alexandra,16,32,30,9,5,16,49,61,rebaixamento
+1993/94,31,Mold Alexandra,16,32,30,9,5,16,49,61,meio
 1993/94,31,Afan Lido,17,30,31,6,12,13,46,58,meio
 1993/94,31,The New Saints,18,26,31,7,5,19,38,64,meio
 1993/94,31,Briton Ferry Athletic,19,25,28,6,7,15,43,63,meio
@@ -634,7 +634,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,32,Haverfordwest County,13,37,33,9,10,14,38,64,meio
 1993/94,32,Llanelli Town,14,36,30,11,3,16,58,85,meio
 1993/94,32,Caersws,15,34,31,8,10,13,32,46,meio
-1993/94,32,Mold Alexandra,16,32,31,9,5,17,49,64,rebaixamento
+1993/94,32,Mold Alexandra,16,32,31,9,5,17,49,64,meio
 1993/94,32,Afan Lido,17,31,32,6,13,13,47,59,meio
 1993/94,32,The New Saints,18,27,32,7,6,19,39,65,meio
 1993/94,32,Maesteg Park,19,26,30,6,8,16,34,56,meio
@@ -654,7 +654,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,33,Llanelli Town,13,37,31,11,4,16,59,86,meio
 1993/94,33,Haverfordwest County,14,37,34,9,10,15,38,73,meio
 1993/94,33,Caersws,15,35,32,8,11,13,32,46,meio
-1993/94,33,Mold Alexandra,16,33,32,9,6,17,50,65,rebaixamento
+1993/94,33,Mold Alexandra,16,33,32,9,6,17,50,65,meio
 1993/94,33,Afan Lido,17,32,33,6,14,13,47,59,meio
 1993/94,33,The New Saints,18,31,34,8,7,19,42,67,meio
 1993/94,33,Maesteg Park,19,26,31,6,8,17,34,58,meio
@@ -674,7 +674,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,34,Haverfordwest County,13,40,35,10,10,15,39,73,meio
 1993/94,34,Llanelli Town,14,37,32,11,4,17,60,88,meio
 1993/94,34,Caersws,15,35,33,8,11,14,32,47,meio
-1993/94,34,Afan Lido,16,33,34,6,15,13,48,60,rebaixamento
+1993/94,34,Afan Lido,16,33,34,6,15,13,48,60,meio
 1993/94,34,Mold Alexandra,17,33,33,9,6,18,50,69,meio
 1993/94,34,The New Saints,18,31,35,8,7,20,43,69,meio
 1993/94,34,Maesteg Park,19,26,32,6,8,18,35,60,meio
@@ -694,7 +694,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,35,Haverfordwest County,13,40,36,10,10,16,40,76,meio
 1993/94,35,Mold Alexandra,14,37,35,10,7,18,54,72,meio
 1993/94,35,Llanelli Town,15,37,33,11,4,18,62,91,meio
-1993/94,35,Afan Lido,16,36,35,7,15,13,51,62,rebaixamento
+1993/94,35,Afan Lido,16,36,35,7,15,13,51,62,meio
 1993/94,35,Caersws,17,35,34,8,11,15,32,48,meio
 1993/94,35,The New Saints,18,31,36,8,7,21,43,73,meio
 1993/94,35,Maesteg Park,19,29,33,7,8,18,38,61,meio
@@ -714,7 +714,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,36,Mold Alexandra,13,40,36,11,7,18,58,74,meio
 1993/94,36,Llanelli Town,14,40,34,12,4,18,63,91,meio
 1993/94,36,Haverfordwest County,15,40,37,10,10,17,40,80,meio
-1993/94,36,Caersws,16,38,35,9,11,15,36,49,rebaixamento
+1993/94,36,Caersws,16,38,35,9,11,15,36,49,meio
 1993/94,36,Afan Lido,17,36,35,7,15,13,51,62,meio
 1993/94,36,The New Saints,18,31,36,8,7,21,43,73,meio
 1993/94,36,Maesteg Park,19,29,34,7,8,19,40,65,meio
@@ -734,7 +734,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,37,Conwy Borough,13,45,37,13,6,18,57,68,meio
 1993/94,37,Mold Alexandra,14,40,37,11,7,19,58,75,meio
 1993/94,37,Haverfordwest County,15,40,37,10,10,17,40,80,meio
-1993/94,37,Afan Lido,16,39,37,8,15,14,52,64,rebaixamento
+1993/94,37,Afan Lido,16,39,37,8,15,14,52,64,meio
 1993/94,37,Caersws,17,38,36,9,11,16,37,53,meio
 1993/94,37,Maesteg Park,18,32,36,8,8,20,41,66,meio
 1993/94,37,The New Saints,19,31,37,8,7,22,45,77,meio
@@ -754,7 +754,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,38,Conwy Borough,13,45,38,13,6,19,58,70,meio
 1993/94,38,Mold Alexandra,14,43,38,12,7,19,59,75,meio
 1993/94,38,Afan Lido,15,40,38,8,16,14,52,64,meio
-1993/94,38,Haverfordwest County,16,40,38,10,10,18,40,81,rebaixamento
+1993/94,38,Haverfordwest County,16,40,38,10,10,18,40,81,meio
 1993/94,38,Caersws,17,38,37,9,11,17,37,54,meio
 1993/94,38,Briton Ferry Athletic,18,33,38,8,9,21,53,84,meio
 1993/94,38,Maesteg Park,19,32,37,8,8,21,41,69,meio
@@ -774,7 +774,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,39,Conwy Borough,13,45,38,13,6,19,58,70,meio
 1993/94,39,Mold Alexandra,14,43,38,12,7,19,59,75,meio
 1993/94,39,Afan Lido,15,40,38,8,16,14,52,64,meio
-1993/94,39,Haverfordwest County,16,40,38,10,10,18,40,81,rebaixamento
+1993/94,39,Haverfordwest County,16,40,38,10,10,18,40,81,meio
 1993/94,39,Caersws,17,39,38,9,12,17,39,56,meio
 1993/94,39,The New Saints,18,34,38,9,7,22,46,77,meio
 1993/94,39,Maesteg Park,19,33,38,8,9,21,43,71,meio

@@ -16,6 +16,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2003/04,1,Liga,liga,,pontos_corridos,"pontos, número de vitórias, saldo de gols"
 2004/05,1,Liga,liga,,pontos_corridos,"pontos, número de vitórias, saldo de gols"
 2005/06,1,Liga,liga,,pontos_corridos,"pontos, número de vitórias, saldo de gols"
+2005/06,2,Desempate,mata_mata,,jogo_unico,"jogo único; empate, jogo extra"
 2006/07,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
 2007/08,1,Liga,liga,,pontos_corridos,"pontos, número de vitórias, saldo de gols"
 2008/09,1,Liga,liga,,pontos_corridos,"pontos, número de vitórias, saldo de gols"

@@ -33,8 +33,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992/93,12,Bukovyna Chernivtsi,30,9,8,13,27,32,26,0,,Wikipédia (ordem oficial),
 1992/93,13,Torpedo Zaporizhzhia,30,9,7,14,32,40,25,0,,Wikipédia (ordem oficial),
 1992/93,14,Nyva Ternopil,30,8,9,13,22,25,25,0,,Wikipédia (ordem oficial),
-1992/93,15,Zorya Luhansk,30,10,4,16,26,46,24,0,,Wikipédia (ordem oficial),
-1992/93,16,Veres Rivne,30,9,6,15,29,42,24,0,,Wikipédia (ordem oficial),
+1992/93,15,Zorya Luhansk,30,10,4,16,26,46,24,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o rebaixamento foi cancelado depois da temporada (Wikipédia: ""Relegation was canceled after the season was over"")"
+1992/93,16,Veres Rivne,30,9,6,15,29,42,24,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o rebaixamento foi cancelado depois da temporada (Wikipédia: ""Relegation was canceled after the season was over"")"
 1993/94,1,Dynamo Kyiv,34,23,10,1,61,21,56,0,campeao,Wikipédia (ordem oficial),
 1993/94,2,Shakhtar Donetsk,34,20,9,5,64,32,49,0,,Wikipédia (ordem oficial),
 1993/94,3,Chornomorets Odesa,34,20,8,6,52,23,48,0,,Wikipédia (ordem oficial),finalista da Copa da Ucrânia de 1994
@@ -193,9 +193,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,10,Mariupol,30,8,10,12,34,38,34,0,,Wikipédia (ordem oficial),
 2002/03,11,Vorskla Poltava,30,8,8,14,26,41,32,0,,Wikipédia (ordem oficial),
 2002/03,12,Kryvbas Kryvyi Rih,30,8,7,15,25,37,31,0,,Wikipédia (ordem oficial),
-2002/03,13,Oleksandriya,30,7,9,14,26,43,30,0,rebaixado,Wikipédia (ordem oficial),
+2002/03,13,Oleksandriya,30,7,9,14,26,43,30,0,,Wikipédia (ordem oficial),"não caiu: faliu depois da temporada e não disputou 2003/04 (RSSSF: ""after the season FC Olexandria went bankrupt and will not enter the 2003/04 season"")"
 2002/03,14,Obolon Kyiv,30,7,7,16,32,45,28,0,,Wikipédia (ordem oficial),
-2002/03,15,Metalurh Zaporizhzhia,30,6,8,16,22,41,26,0,,Wikipédia (ordem oficial),
+2002/03,15,Metalurh Zaporizhzhia,30,6,8,16,22,41,26,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou com a vaga do Oleksandriya, que faliu (RSSSF 2003/04: ""Metalurh Zaporizhzhja finished 15th and were relegated in 2003, but because FC Oleksandrija became defunct the Ukrainian Football Federation reinstalled them in the Premier League (July 4, 2003)"")"
 2002/03,16,Metalist Kharkiv,30,6,5,19,19,43,23,0,rebaixado,Wikipédia (ordem oficial),
 2003/04,1,Dynamo Kyiv,30,23,4,3,68,20,73,0,campeao,Wikipédia (ordem oficial),
 2003/04,2,Shakhtar Donetsk,30,22,4,4,62,19,70,0,,Wikipédia (ordem oficial),
@@ -263,14 +263,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,16,Stal Alchevsk,30,5,6,19,22,38,21,0,rebaixado,Wikipédia (ordem oficial),
 2007/08,1,Shakhtar Donetsk,30,24,2,4,75,24,74,0,campeao,Wikipédia (ordem oficial),
 2007/08,2,Dynamo Kyiv,30,22,5,3,65,26,71,0,,Wikipédia (ordem oficial),
-2007/08,3,Metalist Kharkiv,30,19,6,5,51,27,63,0,,Wikipédia (ordem oficial),"perdeu a medalha de bronze por decisão do CAS (agosto de 2013), pela manipulação do jogo Karpaty Lviv x Metalist de 19/04/2008"
+2007/08,3,Metalist Kharkiv,30,18,6,6,47,27,60,0,,Wikipédia (ordem oficial),"perdeu a medalha de bronze por decisão do CAS (agosto de 2013), pela manipulação do jogo Karpaty Lviv x Metalist de 19/04/2008"
 2007/08,4,Dnipro,30,18,5,7,40,27,59,0,,Wikipédia (ordem oficial),
 2007/08,5,Tavriya Simferopol,30,13,8,9,38,40,47,0,,Wikipédia (ordem oficial),
 2007/08,6,Arsenal Kyiv,30,11,9,10,42,36,42,0,,Wikipédia (ordem oficial),
 2007/08,7,Chornomorets Odesa,30,11,5,14,27,33,38,0,,Wikipédia (ordem oficial),
 2007/08,8,Vorskla Poltava,30,9,9,12,28,30,36,0,,Wikipédia (ordem oficial),
 2007/08,9,Metalurh Zaporizhzhia,30,9,9,12,24,32,36,0,,Wikipédia (ordem oficial),
-2007/08,10,Karpaty Lviv,30,9,6,15,29,41,33,0,,Wikipédia (ordem oficial),
+2007/08,10,Karpaty Lviv,30,9,6,15,29,37,33,0,,Wikipédia (ordem oficial),
 2007/08,11,Zorya Luhansk,30,9,4,17,24,43,31,0,,Wikipédia (ordem oficial),
 2007/08,12,Metalurh Donetsk,30,6,13,11,34,39,31,0,,Wikipédia (ordem oficial),
 2007/08,13,Kryvbas Kryvyi Rih,30,7,9,14,29,39,30,0,,Wikipédia (ordem oficial),
@@ -347,7 +347,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,4,Dnipro,30,16,8,6,54,27,56,0,,Wikipédia (ordem oficial),
 2012/13,5,Metalurh Donetsk,30,14,7,9,45,35,49,0,,Wikipédia (ordem oficial),
 2012/13,6,Chornomorets Odesa,30,12,7,11,32,36,43,0,,Wikipédia (ordem oficial),
-2012/13,7,Kryvbas Kryvyi Rih,30,12,7,11,36,41,43,0,rebaixado,Wikipédia (ordem oficial),
+2012/13,7,Kryvbas Kryvyi Rih,30,12,7,11,36,41,43,0,,Wikipédia (ordem oficial),"não caiu: expulso da liga depois da temporada, sem o atestado (RSSSF: ""After the season the PL expelled Kryvbas Kryvyj Rih after the team failed attestation""; Wikipédia uk: ""Кривбас (не отримав атестата)"")"
 2012/13,8,Arsenal Kyiv,30,10,9,11,34,41,39,0,,Wikipédia (ordem oficial),
 2012/13,9,Mariupol,30,10,8,12,30,32,38,0,,Wikipédia (ordem oficial),
 2012/13,10,Zorya Luhansk,30,10,7,13,32,43,37,0,,Wikipédia (ordem oficial),
@@ -355,8 +355,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,12,Vorskla Poltava,30,8,7,15,31,36,31,0,,Wikipédia (ordem oficial),
 2012/13,13,Volyn Lutsk,30,7,8,15,26,45,29,0,,Wikipédia (ordem oficial),
 2012/13,14,Karpaty Lviv,30,7,6,17,37,52,27,0,,Wikipédia (ordem oficial),
-2012/13,15,Hoverla Uzhhorod,30,5,7,18,29,57,22,0,,Wikipédia (ordem oficial),
-2012/13,16,Metalurh Zaporizhzhia,30,1,8,21,12,64,11,0,,Wikipédia (ordem oficial),
+2012/13,15,Hoverla Uzhhorod,30,5,7,18,29,57,22,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou com a vaga do Kryvbas, expulso (RSSSF: ""Hoverla Uzhhorod were to be relegated but due to the expulsion of Kryvbas the team was allowed to remain in the PL"")"
+2012/13,16,Metalurh Zaporizhzhia,30,1,8,21,12,64,11,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou porque o Stal Alchevsk, 2º da First League, recusou o acesso (RSSSF: ""Metalurh Zaporizhzhja were to be relegated, but as Stal' Alchevs'k, who finished in second place in the 2012-13 First League, refused promotion, Metalurh was allowed to remain"")"
 2013/14,1,Shakhtar Donetsk,28,21,2,5,62,23,65,0,campeao,Wikipédia (ordem oficial),
 2013/14,2,Dnipro,28,18,5,5,56,28,59,0,,Wikipédia (ordem oficial),
 2013/14,3,Metalist Kharkiv,28,16,9,3,54,29,57,0,,Wikipédia (ordem oficial),
@@ -365,7 +365,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,6,Metalurh Donetsk,28,12,7,9,45,42,43,0,,Wikipédia (ordem oficial),
 2013/14,7,Zorya Luhansk,28,11,9,8,35,30,42,0,,Wikipédia (ordem oficial),
 2013/14,8,Vorskla Poltava,28,10,10,8,36,38,40,0,,Wikipédia (ordem oficial),
-2013/14,9,Sevastopol,28,10,5,13,32,43,35,0,rebaixado,Wikipédia (ordem oficial),
+2013/14,9,Sevastopol,28,10,5,13,32,43,35,0,,Wikipédia (ordem oficial),"não caiu: excluído com os clubes da Crimeia, depois da anexação pela Rússia em 2014 (RSSSF 2014/15: ""expulsion of teams based in Crimea (FC Sevastopol, Tavria Simferopol) following annexation by Russia"")"
 2013/14,10,Mariupol,28,10,4,14,27,33,34,0,,Wikipédia (ordem oficial),
 2013/14,11,Karpaty Lviv,28,7,11,10,33,39,32,0,,Wikipédia (ordem oficial),
 2013/14,12,Hoverla Uzhhorod,28,7,5,16,26,39,26,0,,Wikipédia (ordem oficial),
@@ -396,10 +396,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,7,Karpaty Lviv,26,8,6,12,26,37,30,0,,Wikipédia (ordem oficial),
 2015/16,8,Stal Kamianske,26,7,8,11,22,31,29,0,,Wikipédia (ordem oficial),
 2015/16,9,Olimpik Donetsk,26,6,7,13,22,35,25,0,,Wikipédia (ordem oficial),
-2015/16,10,Metalist Kharkiv,26,5,9,12,19,46,24,0,rebaixado,Wikipédia (ordem oficial),
+2015/16,10,Metalist Kharkiv,26,5,9,12,19,46,24,0,,Wikipédia (ordem oficial),"não caiu: ficou sem licença para 2016/17 (RSSSF: ""Metalist Kharkiv and Hoverla Uzhhorod have not obtained a license for 2016-17 and will sit out the season"")"
 2015/16,11,Chornomorets Odesa,26,4,10,12,20,39,22,0,,Wikipédia (ordem oficial),
 2015/16,12,Volyn Lutsk,26,10,8,8,36,36,20,-18,,Wikipédia (ordem oficial),18 pontos a menos: 12 da FIFA por salários não pagos a ex-jogadores (Issa Ndoye e Dušan Savić) e 6 da FFU por não cumprir a FIFA
-2015/16,13,Hoverla Uzhhorod,26,3,7,16,13,45,7,-9,rebaixado,Wikipédia (ordem oficial),9 pontos a menos por não cumprir decisões do comitê disciplinar da FFU
+2015/16,13,Hoverla Uzhhorod,26,3,7,16,13,45,7,-9,,Wikipédia (ordem oficial),"9 pontos a menos por não cumprir decisões do comitê disciplinar da FFU; não caiu: ficou sem licença para 2016/17 (RSSSF: ""Metalist Kharkiv and Hoverla Uzhhorod have not obtained a license for 2016-17 and will sit out the season"")"
 2015/16,14,Metalurh Zaporizhzhia,26,0,3,23,7,50,3,0,,Wikipédia (ordem oficial),não caiu: desistiu no meio da temporada (falência); os jogos que faltavam viraram W.O. (Wikipédia)
 2016/17,1,Shakhtar Donetsk,32,25,5,2,66,24,80,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2016/17,2,Dynamo Kyiv,32,21,4,7,69,33,67,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
@@ -461,8 +461,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,10,Rukh Lviv,26,6,10,10,27,39,28,0,,Wikipédia (ordem oficial),
 2020/21,11,Mariupol,26,6,8,12,27,41,26,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Mariupol 4, Inhulets 1"
 2020/21,12,Inhulets Petrove,26,5,11,10,24,39,26,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Mariupol 4, Inhulets 1"
-2020/21,13,Olimpik Donetsk,26,6,4,16,28,48,22,0,rebaixado,Wikipédia (ordem oficial),
-2020/21,14,Mynai,26,4,6,16,16,47,18,0,,Wikipédia (ordem oficial),
+2020/21,13,Olimpik Donetsk,26,6,4,16,28,48,22,0,,Wikipédia (ordem oficial),"não caiu: desistiu depois da temporada (RSSSF: ""after the season, Olimpik Donets'k withdrew"")"
+2020/21,14,Mynai,26,4,6,16,16,47,18,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou com a vaga do Olimpik Donetsk, que desistiu (RSSSF: ""after the season, Olimpik Donets'k withdrew; because of that, FC Mynaj were reinstated in the Premier League"")"
 2021/22,1,Shakhtar Donetsk,18,15,2,1,49,10,47,0,,Wikipédia (ordem oficial),
 2021/22,2,Dynamo Kyiv,18,14,3,1,47,9,45,0,,Wikipédia (ordem oficial),
 2021/22,3,Dnipro-1,18,13,1,4,35,17,40,0,,Wikipédia (ordem oficial),
@@ -493,7 +493,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,12,Metalist 1925 Kharkiv,30,6,14,10,23,42,32,0,,Wikipédia (ordem oficial),"empate nos pontos, no saldo e nos gols do confronto direto"
 2022/23,13,Veres Rivne,30,8,7,15,35,45,31,0,,Wikipédia (ordem oficial),"empate nos pontos, no saldo e nos gols do confronto direto"
 2022/23,14,Inhulets Petrove,30,8,7,15,22,34,31,0,rebaixado,Wikipédia (ordem oficial),"empate nos pontos, no saldo e nos gols do confronto direto"
-2022/23,15,Metalist Kharkiv,30,5,7,18,27,58,22,0,rebaixado,Wikipédia (ordem oficial),
+2022/23,15,Metalist Kharkiv (2019),30,5,7,18,27,58,22,0,rebaixado,Wikipédia (ordem oficial),
 2022/23,16,FC Lviv,30,3,4,23,18,52,13,0,rebaixado,Wikipédia (ordem oficial),
 2023/24,1,Shakhtar Donetsk,30,22,5,3,63,24,71,0,campeao,Wikipédia (ordem oficial),
 2023/24,2,Dynamo Kyiv,30,22,3,5,72,28,69,0,,Wikipédia (ordem oficial),
@@ -508,7 +508,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,11,Kolos Kovalivka,30,7,11,12,22,31,32,0,,Wikipédia (ordem oficial),"Zorya Luhansk à frente de Kolos Kovalivka e Chornomorets Odesa pelo confronto direto: Zorya Luhansk 7, Kolos Kovalivka 6, Chornomorets Odesa 4"
 2023/24,12,Chornomorets Odesa,30,10,2,18,38,47,32,0,,Wikipédia (ordem oficial),"Zorya Luhansk à frente de Kolos Kovalivka e Chornomorets Odesa pelo confronto direto: Zorya Luhansk 7, Kolos Kovalivka 6, Chornomorets Odesa 4"
 2023/24,13,Veres Rivne,30,6,10,14,31,46,28,0,,Wikipédia (ordem oficial),
-2023/24,14,Obolon Kyiv,30,5,11,14,18,41,26,0,,Wikipédia (ordem oficial),
+2023/24,14,Obolon Kyiv (2013),30,5,11,14,18,41,26,0,,Wikipédia (ordem oficial),
 2023/24,15,Mynai,30,5,10,15,27,50,25,0,rebaixado,Wikipédia (ordem oficial),
 2023/24,16,Metalist 1925 Kharkiv,30,5,8,17,32,57,23,0,rebaixado,Wikipédia (ordem oficial),
 2024/25,1,Dynamo Kyiv,30,20,10,0,61,19,70,0,campeao,Wikipédia (ordem oficial),
@@ -516,12 +516,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024/25,3,Shakhtar Donetsk,30,18,8,4,69,26,62,0,,Wikipédia (ordem oficial),
 2024/25,4,Polissya Zhytomyr,30,12,12,6,38,28,48,0,,Wikipédia (ordem oficial),
 2024/25,5,Kryvbas Kryvyi Rih,30,13,8,9,34,26,47,0,,Wikipédia (ordem oficial),
-2024/25,6,Karpaty Lviv,30,13,7,10,42,36,46,0,,Wikipédia (ordem oficial),
+2024/25,6,Karpaty Lviv (2020),30,13,7,10,42,36,46,0,,Wikipédia (ordem oficial),
 2024/25,7,Zorya Luhansk,30,12,4,14,34,39,40,0,,Wikipédia (ordem oficial),
 2024/25,8,Rukh Lviv,30,9,11,10,30,27,38,0,,Wikipédia (ordem oficial),
 2024/25,9,Veres Rivne,30,9,9,12,33,44,36,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Veres Rivne 6, Kolos Kovalivka 0"
 2024/25,10,Kolos Kovalivka,30,8,12,10,27,25,36,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Veres Rivne 6, Kolos Kovalivka 0"
-2024/25,11,Obolon Kyiv,30,8,8,14,19,43,32,0,,Wikipédia (ordem oficial),
+2024/25,11,Obolon Kyiv (2013),30,8,8,14,19,43,32,0,,Wikipédia (ordem oficial),
 2024/25,12,LNZ Cherkasy,30,7,10,13,25,37,31,0,,Wikipédia (ordem oficial),
 2024/25,13,Vorskla Poltava,30,6,9,15,24,38,27,0,rebaixado,Wikipédia (ordem oficial),
 2024/25,14,Livyi Bereh Kyiv,30,7,5,18,18,39,26,0,rebaixado,Wikipédia (ordem oficial),
@@ -535,10 +535,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,6,Kolos Kovalivka,30,13,10,7,30,25,49,0,,Wikipédia (ordem oficial),
 2025/26,7,Kryvbas Kryvyi Rih,30,13,9,8,53,46,48,0,,Wikipédia (ordem oficial),
 2025/26,8,Zorya Luhansk,30,12,10,8,42,36,46,0,,Wikipédia (ordem oficial),
-2025/26,9,Karpaty Lviv,30,10,11,9,40,31,41,0,,Wikipédia (ordem oficial),
+2025/26,9,Karpaty Lviv (2020),30,10,11,9,40,31,41,0,,Wikipédia (ordem oficial),
 2025/26,10,Epitsentr Kamianets-Podilskyi,30,8,8,14,36,45,32,0,,Wikipédia (ordem oficial),
 2025/26,11,Veres Rivne,30,7,10,13,26,40,31,0,,Wikipédia (ordem oficial),"à frente pelos pontos no confronto direto: Veres Rivne 4, Obolon Kyiv 1"
-2025/26,12,Obolon Kyiv,30,7,10,13,28,49,31,0,,Wikipédia (ordem oficial),"à frente pelos pontos no confronto direto: Veres Rivne 4, Obolon Kyiv 1"
+2025/26,12,Obolon Kyiv (2013),30,7,10,13,28,49,31,0,,Wikipédia (ordem oficial),"à frente pelos pontos no confronto direto: Veres Rivne 4, Obolon Kyiv 1"
 2025/26,13,Kudrivka,30,7,7,16,32,48,28,0,,Wikipédia (ordem oficial),
 2025/26,14,Rukh Lviv,30,6,3,21,20,51,21,0,,Wikipédia (ordem oficial),"foi para a barragem de rebaixamento no lugar do Rukh Lviv, que desistiu (oficialmente, para se dedicar à base; depois foi aceito na 3ª divisão); não caiu: desistiu da Premier League depois da temporada (Wikipédia: ""Rukh Lviv (withdrew)""; a barragem de rebaixamento ficou com o Oleksandriya no lugar dele)"
 2025/26,15,Oleksandriya,30,3,8,19,24,58,17,0,rebaixado,Wikipédia (ordem oficial),

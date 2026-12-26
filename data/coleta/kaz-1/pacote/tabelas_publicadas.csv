@@ -305,7 +305,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,Liga,,8,Kaisar-Hurricane,Kaisar,26,13,5,8,39,23,44,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
 1997,Liga,,9,Astana,Zhenis,26,11,4,11,32,21,37,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
 1997,Liga,,10,Zhiger,Zhiger (Shymkent),26,8,5,13,27,40,29,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
-1997,Liga,,11,Avtomobilist,Okzhetpes,26,5,0,21,23,68,15,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
+1997,Liga,,11,Avtomobilist,Akmola (Stepnogorsk),26,5,0,21,23,68,15,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
 1997,Liga,,12,Aktobe,Aktobe,26,4,3,19,16,56,15,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
 1997,Liga,,13,Bolat,Shakhter-Bulat,26,3,5,18,13,47,14,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
 1997,Liga,,14,Ulytau,Ulytau,26,1,1,24,4,74,4,https://en.wikipedia.org/wiki/1997_Kazakhstan_Premier_League
@@ -319,7 +319,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,Liga,,8,Kaysar Kzyl-Orda,Kaisar,26,13,5,8,39,23,44,https://www.rsssf.org/tablesk/kaz97.html
 1997,Liga,,9,Astana Akmola,Zhenis,26,11,4,11,32,21,37,https://www.rsssf.org/tablesk/kaz97.html
 1997,Liga,,10,Zhiger Chimkent,Zhiger (Shymkent),26,8,5,13,27,40,29,https://www.rsssf.org/tablesk/kaz97.html
-1997,Liga,,11,Avtomobilist Shortandy,Okzhetpes,26,5,0,21,23,68,15,https://www.rsssf.org/tablesk/kaz97.html
+1997,Liga,,11,Avtomobilist Shortandy,Akmola (Stepnogorsk),26,5,0,21,23,68,15,https://www.rsssf.org/tablesk/kaz97.html
 1997,Liga,,12,Aktobemunay Aktyubinsk,Aktobe,26,4,3,19,16,56,15,https://www.rsssf.org/tablesk/kaz97.html
 1997,Liga,,13,Bulat Temirtau,Shakhter-Bulat,26,3,5,18,13,47,14,https://www.rsssf.org/tablesk/kaz97.html
 1997,Liga,,14,Ulytau Jezkazgan,Ulytau,26,1,1,24,4,74,4,https://www.rsssf.org/tablesk/kaz97.html
@@ -330,7 +330,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1998,Liga,,5,Vostok,Vostok,26,17,1,8,49,25,52,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
 1998,Liga,,6,Astana,Zhenis,26,15,6,5,45,22,51,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
 1998,Liga,,7,CSKA Kairat,CSKA Almaty,26,13,4,9,45,32,43,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
-1998,Liga,,8,Khimik,Okzhetpes,26,7,8,11,22,33,29,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
+1998,Liga,,8,Khimik,Akmola (Stepnogorsk),26,7,8,11,22,33,29,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
 1998,Liga,,9,Shakhter-Ispat-Karmet,Shakhter Karagandy,26,8,4,14,29,32,28,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
 1998,Liga,,10,Taraz,Taraz,26,7,6,13,33,35,27,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
 1998,Liga,,11,Zhiger,Zhiger (Shymkent),26,6,4,16,31,49,22,https://en.wikipedia.org/wiki/1998_Kazakhstan_Premier_League
@@ -344,7 +344,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1998,Liga,,5,Vostok Ust'-Kamenogorsk,Vostok,26,17,1,8,49,25,52,https://www.rsssf.org/tablesk/kaz98.html
 1998,Liga,,6,Astana Akmola,Zhenis,26,15,6,5,45,22,51,https://www.rsssf.org/tablesk/kaz98.html
 1998,Liga,,7,Kayrat CSKA Almaty,CSKA Almaty,26,13,4,9,45,32,43,https://www.rsssf.org/tablesk/kaz98.html
-1998,Liga,,8,Khimik Stepnogorsk,Okzhetpes,26,7,8,11,22,33,29,https://www.rsssf.org/tablesk/kaz98.html
+1998,Liga,,8,Khimik Stepnogorsk,Akmola (Stepnogorsk),26,7,8,11,22,33,29,https://www.rsssf.org/tablesk/kaz98.html
 1998,Liga,,9,Shakhtyor-Ispat-Karmet Karaganda,Shakhter Karagandy,26,8,4,14,29,32,28,https://www.rsssf.org/tablesk/kaz98.html
 1998,Liga,,10,Taraz,Taraz,26,7,6,13,33,35,27,https://www.rsssf.org/tablesk/kaz98.html
 1998,Liga,,11,Zhiger Chimkent,Zhiger (Shymkent),26,6,4,16,31,49,22,https://www.rsssf.org/tablesk/kaz98.html
@@ -366,7 +366,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1999,Liga,,13,Zhiger,Zhiger (Shymkent),30,8,4,18,33,60,28,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
 1999,Liga,,14,Taraz,Taraz,30,6,5,19,25,64,23,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
 1999,Liga,,15,Zhetysu,Zhetysu,30,3,4,23,18,68,13,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
-1999,Liga,,16,Akmola,Okzhetpes,30,2,4,24,19,68,10,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
+1999,Liga,,16,Akmola,Akmola (Stepnogorsk),30,2,4,24,19,68,10,https://en.wikipedia.org/wiki/1999_Kazakhstan_Premier_League
 1999,Liga,,1,Irtysh Bastau Pavlodar,Irtysh Pavlodar,30,24,4,2,69,19,76,https://www.rsssf.org/tablesk/kaz99.html
 1999,Liga,,2,Access Yesil Petropavlovsk,Kyzylzhar,30,23,3,4,56,19,72,https://www.rsssf.org/tablesk/kaz99.html
 1999,Liga,,3,SOPFK Kayrat Almaty,Kairat,30,21,1,8,62,19,64,https://www.rsssf.org/tablesk/kaz99.html
@@ -382,7 +382,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1999,Liga,,13,Zhiger Shymkent,Zhiger (Shymkent),30,8,4,18,33,60,28,https://www.rsssf.org/tablesk/kaz99.html
 1999,Liga,,14,Taraz,Taraz,30,6,5,19,25,64,23,https://www.rsssf.org/tablesk/kaz99.html
 1999,Liga,,15,Zhetysu Taldykorgan,Zhetysu,30,3,4,23,18,68,13,https://www.rsssf.org/tablesk/kaz99.html
-1999,Liga,,16,Akmola Stepnogorsk,Okzhetpes,30,2,4,24,19,68,10,https://www.rsssf.org/tablesk/kaz99.html
+1999,Liga,,16,Akmola Stepnogorsk,Akmola (Stepnogorsk),30,2,4,24,19,68,10,https://www.rsssf.org/tablesk/kaz99.html
 2000,Liga,,1,Zhenis Astana,Zhenis,28,24,2,2,69,20,74,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
 2000,Liga,,2,Access-Golden Grain,Kyzylzhar,28,24,2,2,59,10,74,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
 2000,Liga,,3,Irtysh Pavlodar,Irtysh Pavlodar,28,19,3,6,50,26,60,https://en.wikipedia.org/wiki/2000_Kazakhstan_Premier_League
@@ -1207,7 +1207,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024,Liga,,3,Aktobe,Aktobe,24,12,7,5,39,26,43,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
 2024,Liga,,4,Ordabasy,Ordabasy,24,12,6,6,36,24,42,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
 2024,Liga,,5,Tobol,Tobol,24,11,6,7,33,23,39,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
-2024,Liga,,6,Elimai,Yelimay,24,10,7,7,35,32,37,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
+2024,Liga,,6,Elimai,Elimai,24,10,7,7,35,32,37,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
 2024,Liga,,7,Atyrau,Atyrau,24,9,8,7,28,20,35,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
 2024,Liga,,8,Kaisar,Kaisar,24,9,7,8,28,29,34,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
 2024,Liga,,9,Kyzylzhar,Kyzylzhar,24,8,5,11,29,26,29,https://en.wikipedia.org/wiki/2024_Kazakhstan_Premier_League
@@ -1220,7 +1220,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024,Liga,,3,FK Aqtöbe,Aktobe,24,12,7,5,39,26,43,https://www.rsssf.org/tablesk/kaz2024.html
 2024,Liga,,4,Ordabasy (Şymkent),Ordabasy,24,12,6,6,36,24,42,https://www.rsssf.org/tablesk/kaz2024.html
 2024,Liga,,5,Tobyl (Qostanaí),Tobol,24,11,6,7,33,23,39,https://www.rsssf.org/tablesk/kaz2024.html
-2024,Liga,,6,Ëlımaí (Semeí),Yelimay,24,10,7,7,35,32,37,https://www.rsssf.org/tablesk/kaz2024.html
+2024,Liga,,6,Ëlımaí (Semeí),Elimai,24,10,7,7,35,32,37,https://www.rsssf.org/tablesk/kaz2024.html
 2024,Liga,,7,FK Atyrau,Atyrau,24,9,8,7,28,20,35,https://www.rsssf.org/tablesk/kaz2024.html
 2024,Liga,,8,Qaísar (Qyzylorda),Kaisar,24,9,7,8,28,29,34,https://www.rsssf.org/tablesk/kaz2024.html
 2024,Liga,,9,Qyzyljar (Petropavl),Kyzylzhar,24,8,5,11,29,26,29,https://www.rsssf.org/tablesk/kaz2024.html
@@ -1231,7 +1231,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025,Liga,,1,Kairat,Kairat,26,18,5,3,53,19,59,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
 2025,Liga,,2,Astana,Astana,26,17,6,3,66,30,57,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
 2025,Liga,,3,Tobol,Tobol,26,16,6,4,45,25,54,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
-2025,Liga,,4,Elimai,Yelimay,26,14,6,6,47,31,48,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
+2025,Liga,,4,Elimai,Elimai,26,14,6,6,47,31,48,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
 2025,Liga,,5,Aktobe,Aktobe,26,13,4,9,39,29,43,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
 2025,Liga,,6,Jenis,Zhenis,26,8,12,6,37,30,36,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
 2025,Liga,,7,Ordabasy,Ordabasy,26,9,8,9,37,28,35,https://en.wikipedia.org/wiki/2025_Kazakhstan_Premier_League
@@ -1245,7 +1245,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025,Liga,,1,Qairat (Almaty),Kairat,26,18,5,3,53,19,59,https://www.rsssf.org/tablesk/kaz2025.html
 2025,Liga,,2,FK Astana,Astana,26,17,6,3,66,30,57,https://www.rsssf.org/tablesk/kaz2025.html
 2025,Liga,,3,Tobyl (Qostanai),Tobol,26,16,6,4,45,25,54,https://www.rsssf.org/tablesk/kaz2025.html
-2025,Liga,,4,Elımai (Semei),Yelimay,26,14,6,6,47,31,48,https://www.rsssf.org/tablesk/kaz2025.html
+2025,Liga,,4,Elımai (Semei),Elimai,26,14,6,6,47,31,48,https://www.rsssf.org/tablesk/kaz2025.html
 2025,Liga,,5,FK Aqtöbe,Aktobe,26,13,4,9,39,29,43,https://www.rsssf.org/tablesk/kaz2025.html
 2025,Liga,,6,Jeñıs (Astana),Zhenis,26,8,12,6,37,30,36,https://www.rsssf.org/tablesk/kaz2025.html
 2025,Liga,,7,Ordabasy (Şymkent),Ordabasy,26,9,8,9,37,28,35,https://www.rsssf.org/tablesk/kaz2025.html
@@ -1261,7 +1261,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2026,Liga,,3,Astana,Astana,30,15,9,6,48,31,54,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,4,Okzhetpes,Okzhetpes,30,16,6,8,49,38,54,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,5,Aktobe,Aktobe,30,14,7,9,47,39,49,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
-2026,Liga,,6,Elimai,Yelimay,30,12,9,9,43,44,45,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,6,Elimai,Elimai,30,12,9,9,43,44,45,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,7,Tobol,Tobol,30,12,5,13,42,42,41,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,8,Jenis,Zhenis,30,9,9,12,32,40,36,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,9,Ulytau,Ulytau,30,9,8,13,27,38,35,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
@@ -1269,7 +1269,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2026,Liga,,11,Kaspiy,Caspiy,30,9,6,15,32,44,33,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,12,Irtysh,Irtysh Pavlodar,30,8,8,14,31,44,32,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,13,Atyrau,Atyrau,30,6,12,12,27,35,30,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
-2026,Liga,,14,Altai,Altai,30,6,10,14,31,42,28,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
+2026,Liga,,14,Altai,Altai (Oskemen),30,6,10,14,31,42,28,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,15,Zhetysu,Zhetysu,30,6,9,15,31,49,27,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,16,Kaisar,Kaisar,30,4,13,13,25,41,25,https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League
 2026,Liga,,1,Ordabası (Şımkent),Ordabasy,30,21,5,4,59,23,68,https://www.rsssf.org/tablesk/kaz2026.html
@@ -1277,7 +1277,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2026,Liga,,3,FK Astana,Astana,30,15,9,6,48,31,54,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,4,Oqjetpes (Kökşetaw),Okzhetpes,30,16,6,8,49,38,54,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,5,FK Aqtöbe,Aktobe,30,14,7,9,47,39,49,https://www.rsssf.org/tablesk/kaz2026.html
-2026,Liga,,6,Elimay (Semey),Yelimay,30,12,9,9,43,44,45,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,6,Elimay (Semey),Elimai,30,12,9,9,43,44,45,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,7,Tobıl (Qostanay),Tobol,30,12,5,13,42,42,41,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,8,Jeñis (Astana),Zhenis,30,9,9,12,32,40,36,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,9,Ulıtaw (Jezqazğan),Ulytau,30,9,8,13,27,38,35,https://www.rsssf.org/tablesk/kaz2026.html
@@ -1285,6 +1285,6 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2026,Liga,,11,Kaspiy (Aqtaw),Caspiy,30,9,6,15,32,44,33,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,12,Ertis (Pavlodar),Irtysh Pavlodar,30,8,8,14,31,44,32,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,13,FK Atıraw,Atyrau,30,6,12,12,27,35,30,https://www.rsssf.org/tablesk/kaz2026.html
-2026,Liga,,14,Altay (Öskemen),Altai,30,6,10,14,31,42,28,https://www.rsssf.org/tablesk/kaz2026.html
+2026,Liga,,14,Altay (Öskemen),Altai (Oskemen),30,6,10,14,31,42,28,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,15,Jetisuw (Taldıqorğan),Zhetysu,30,6,9,15,31,49,27,https://www.rsssf.org/tablesk/kaz2026.html
 2026,Liga,,16,Qaysar (Qızılorda),Kaisar,30,4,13,13,25,41,25,https://www.rsssf.org/tablesk/kaz2026.html

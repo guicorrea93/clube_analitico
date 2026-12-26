@@ -11,6 +11,13 @@ rustops.html). Autores dos gols e cartões: ESPN ("rus.1"), desde 2007.
 
 Pontos: 2-1-0 até 1994; 3-1-0 desde 1995 (a Wikipédia e a RSSSF).
 
+Revisão de 26/12/2026 (1ª revisão, docs/revisao/rus-1.md; parecer do Guilherme e as decisões D-230 a D-247): a ordem oficial
+pela dupla que concorda entre a Wikipédia en, a RSSSF e a Wikipédia ru (RUS1-001, RUS1-002); 1992 com as tabelas
+publicadas dos grupos finais (D-74, RUS1-003); as datas até 2006 com o transfermarkt como 3ª fonte (RUS1-004); o ano da
+data da RSSSF nas temporadas de ano civil (RUS1-005); os artilheiros pelo leitor comum e com a 2ª fonte (RUS1-006, D-75);
+o Rotor de 2020/21 à parte (D-231, RUS1-007) e o Torpedo-ZIL no FC Moscow (D-237, RUS1-008); o Anzhi de 2017/18
+"rebaixado em campo, readmitido" (D-18 d).
+
 Uso: python coleta/rus-1/importar.py
 """
 from __future__ import annotations
@@ -31,10 +38,16 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_rus as clubes  # noqa: E402
+import artilheiros_rsssf  # noqa: E402
 import casar_tabela  # noqa: E402
+import datas as datas_fontes  # noqa: E402
+import epocas as epocas_mod  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
+import ordem as ordem_mod  # noqa: E402
+import transfermarkt  # noqa: E402
 import wiki_gre  # noqa: E402
+import wiki_ru  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, RAIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
                      nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
 from pacote import gravar  # noqa: E402
@@ -77,7 +90,10 @@ CORRIGE_MANDO: dict[str, tuple] = {
                                                       "da Wikipédia e a ESPN dão CSKA 1-0 Terek (gol de Necid)"),
     "1205831": ("Lokomotiv Moscow", "Anzhi Makhachkala", 2, 1, "o ogol (e a ESPN) dão Anzhi 1-2 Lokomotiv em 10/07/2010 (12ª "
                                                                "rodada), e o Anzhi já é o mandante do jogo da 26ª; a RSSSF "
-                                                               "e a matriz da Wikipédia dão Lokomotiv 2-1 Anzhi"),
+                                                               "e a matriz da Wikipédia dão Lokomotiv 2-1 Anzhi. Na revisão "
+                                                               "(RUS1-009), o transfermarkt fica com o ogol e a ESPN e a "
+                                                               "matriz da Wikipédia ru com a RSSSF e a en: 3 fontes contra 3, "
+                                                               "sem uma 4ª consultável; fica como estava"),
     "1624050": ("Lokomotiv Moscow", "Spartak Moscow", 0, 2, "o ogol dá Spartak 2-0 Lokomotiv em 18/06/2011 (14ª rodada), e o "
                                                             "Spartak já é o mandante do jogo da 29ª; a RSSSF, a matriz da "
                                                             "Wikipédia e a ESPN dão Lokomotiv 0-2 Spartak"),
@@ -123,10 +139,8 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("2010", "Saturn Ramenskoye"): ("desistiu da liga por dívidas em 31/12/2010 e foi excluído e dissolvido em 25/01/2011; o "
                                     "Krasnodar entrou no lugar (RSSSF, rus2012.html: \"Saturn were excluded and dissolved, "
                                     "and FK Krasnodar were admitted instead\")"),
-    ("2003", "Torpedo-ZIL Moscow"): ("14º, fora da zona de rebaixamento: em 2004 o clube, então Torpedo-Metallurg, virou a "
-                                     "base do FC Moscow, que ficou com a vaga (RSSSF, rus04.html: \"the creation of FK Moskva "
-                                     "on the basis of Torpedo-Metallurg ... The name change became official on May 28\"; a "
-                                     "Wikipédia tem um artigo para cada um)"),
+    # (2003, Torpedo-Metallurg: desde a D-237 é o mesmo clube do FC Moscow de 2004, que continua na liga; a nota "não caiu:
+    # virou o FC Moscow" deixou de valer)
     ("2009", "FC Moscow"): ("6º: desistiu em 17/02/2010, quando o Norilsk Nickel cortou o dinheiro, e o Alania ficou com a vaga "
                             "(RSSSF, rus2010.html: \"FK Moskva have withdrawn ... Their place was given to the First Division "
                             "2009 third runners-up Alania Vladikavkaz\")"),
@@ -135,6 +149,15 @@ NAO_REBAIXADOS: dict[tuple, str] = {
                                 "are saved from relegation\")"),
     ("2024/25", "Khimki"): ("ficou sem a licença da Premier Liga e foi para a 2ª divisão (RSSSF, rus2026.html: \"FC Hímki "
                             "were denied the RPL license and relegated to First League\")"),
+}
+# na zona de queda (ou derrotado no play-off de rebaixamento) e na liga na temporada seguinte: sem a marca, com a nota
+# "rebaixado em campo, readmitido" (D-18 d; parecer da revisão de 26/12/2026, item 1). Os outros clubes fora da temporada
+# seguinte e fora da zona estão em NAO_REBAIXADOS; nas outras temporadas, quem saiu é o da zona (conferido com as marcas
+# da Wikipédia ru e a linha da zona da RSSSF)
+READMITIDOS: dict[tuple, str] = {
+    ("2017/18", "Anzhi Makhachkala"): ("perdeu o play-off de rebaixamento para o Yenisey (0-3 e 4-3) e ficou na liga com a "
+                                       "vaga do Amkar, que ficou sem a licença (RSSSF, rus2018.html: \"Anji Makhachkala are "
+                                       "relegated\"; rus2019.html: \"Thus, Anji Makhachkala are saved from relegation\")"),
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
@@ -190,12 +213,16 @@ IGNORA_OGOL: dict[str, str] = {}
 # de campo, gols de campo, motivo)
 MESA: dict[tuple, tuple] = {}
 EXCLUIDO: dict[str, tuple[str, str]] = {}
+# o nome de cada clube na 1ª tabela da temporada (Wikipédia en), para conferir o EPOCAS: chave -> {temporada: nome}
+NOME_TABELA: dict[str, dict[str, str]] = defaultdict(dict)
 
 # nome da época (D-03): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome com que o clube
 # aparece nas tabelas da Wikipédia das temporadas, quando é outro que o de hoje
 EPOCAS: dict[str, list[tuple[str, str, str]]] = {
     "Akhmat Grozny": [("Terek Grozny", "2005", "2016/17")],
     "Elista": [("Uralan Elista", "1998", "2003")],
+    # (D-237: o Torpedo-ZIL e o Torpedo-Metallurg são o FC Moscow com os nomes de época)
+    "FC Moscow": [("Torpedo-ZIL Moscow", "2001", "2002"), ("Torpedo-Metallurg Moscow", "2003", "2003")],
     "KAMAZ Naberezhnye Chelny": [("KAMAZ-Chally Naberezhnye Chelny", "1996", "1996")],
     "Luch Vladivostok": [("Luch-Energiya Vladivostok", "2006", "2008")],
     "Nizhny Novgorod": [("Pari Nizhny Novgorod", "2022/23", "2025/26")],
@@ -205,7 +232,6 @@ EPOCAS: dict[str, list[tuple[str, str, str]]] = {
                             ("Spartak-Alania Vladikavkaz", "2003", "2003"), ("Alania Vladikavkaz", "2004", "2012/13")],
     "Tekstilshchik Kamyshin": [("Energiya-Tekstilshchik Kamyshin", "1996", "1996")],
     "Torpedo Moscow": [("Torpedo-Luzhniki Moscow", "1996", "1996")],
-    "Torpedo-ZIL Moscow": [("Torpedo-Metallurg Moscow", "2003", "2003")],
     "Tyumen": [("Dynamo-Gazovik Tyumen", "1992", "1995")],
     "Ural Yekaterinburg": [("Uralmash Yekaterinburg", "1992", "1996"), ("Ural Sverdlovsk Oblast", "2013/14", "2015/16")],
 }
@@ -499,9 +525,11 @@ def carregar_ogol(t: str) -> list[dict]:
             j["obs"] = (j["obs"] + "; " if j["obs"] else "") + f"data da RSSSF; o ogol dá {j['data']} (ano errado)"
             j["data_ogol"], j["data"] = j["data"], cand[0][4]
             continue
-        # senão, o ano da data da RSSSF é o mais perto da data do ogol (2019/20 foi até julho de 2020)
+        # senão, o ano da data da RSSSF é o mais perto da data do ogol (2019/20 foi até julho de 2020); nas temporadas de
+        # ano civil, só o próprio ano (RUS1-005: o jogo da 29ª rodada de 1999 antecipado para 7 de abril, que o ogol deixa em
+        # 30/10/1999, ficava em 07/04/2000, mais perto de outubro)
         validas = []
-        for a in (ano_inicio(t), ano_inicio(t) + 1):
+        for a in ((ano_inicio(t),) if "/" not in t else (ano_inicio(t), ano_inicio(t) + 1)):
             try:
                 validas.append((abs((date.fromisoformat(f"{a}{cand[0][4][4:]}") - date.fromisoformat(j["data"])).days),
                                 f"{a}{cand[0][4][4:]}"))
@@ -796,17 +824,13 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         c_ = calcular(e["base"] + e["jogos"] if e.get("acumula") else e["jogos"], pts)
         return sum(abs(c_[c][q] - p_[c][q]) for p_ in pubs for c in par if c in p_ for q in range(6))
 
-    remarcados = []
-
     def marca(j, r):
         j["_rs"] = r
         r["_j"] = j
         j["rodada"] = r["rodada"]
-        if j["data"] and r["data"] and abs((date.fromisoformat(r["data"]) - date.fromisoformat(j["data"])).days) >= 2:
-            # (a data do ogol, a 2 dias ou mais da da RSSSF: o jogo remarcado, que o ogol deixa no dia da rodada)
-            j["obs"] = "; ".join(x for x in (j["obs"], f"data da RSSSF (o jogo remarcado); o ogol dá {j['data']}") if x)
-            remarcados.append((j, j["data"]))
-            j["data"] = r["data"]
+        # (a data do ogol diferente da da RSSSF: decidir_datas, com o transfermarkt como 3ª fonte; RUS1-004)
+        if j["data"] and r["data"] and r["data"] != j["data"]:
+            j["data_rs"] = r["data"]
         j["data"] = j["data"] or r["data"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and AWD_RS.search(r["nota"]):
@@ -847,10 +871,6 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
                          f"RSSSF {r['gm']}-{r['gv']} (fica a matriz, que fecha melhor com as tabelas)")
         marca(j, r)
     ocorr.extend(trocas)
-    if remarcados:
-        ocorr.append(f"{len(remarcados)} datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que "
-                     f"o ogol deixa no dia da rodada; ex.: {remarcados[0][0]['m']} x {remarcados[0][0]['v']}, ogol "
-                     f"{remarcados[0][1]}, RSSSF {remarcados[0][0]['data']})")
     for e in etapas:
         n_esp = sum(pub_wiki(x, pts)[0] for x in e["tb"]["ativos"]) // 2
         sobra = [j for j in e["jogos"] if not j.get("_rs")]
@@ -1087,7 +1107,10 @@ MATRIZ_COM_DATAS_OGOL: set = set(GRUPOS)
 # (1992: os grupos finais levam só os jogos da 1ª fase entre os clubes do mesmo grupo, como diz a Wikipédia: "The results
 # of games played in the first stage were counted in the final stage")
 LEVA_SO_DO_GRUPO: set = {"1992"}
-ULTIMA_FASE: dict[str, tuple] = {}
+# a classificação final com os números das tabelas publicadas da última fase (D-74; RUS1-003): 1992, o grupo do título (14
+# jogos) e o de rebaixamento (22), como a RSSSF (rus92.html) e a Wikipédia ru ("Турнир за 1—8 места" e "за 9—20 места");
+# antes, a soma de todos os jogos (26 e 30) com os pontos da tabela final num "ajuste" de -2 a -20
+ULTIMA_FASE: dict[str, tuple] = {"1992": ("Grupo do título", "Grupo de rebaixamento")}
 # ajuste positivo da tabela que é bônus, não punição: temporada -> o que é
 BONUS: dict[str, str] = {}
 
@@ -1496,35 +1519,211 @@ def liga_ogol(t: str, W: dict, jogos: list[dict], ocorr: list[str]) -> dict:
             "ogol": True}
 
 
+# ------------------------------------------------------------------ fontes novas da revisão de 26/12/2026
+# RUS1-004: o calendário do transfermarkt (gesamtspielplan RU1, saison_id = ano - 1) como 3ª fonte das datas até 2006 (desde
+# 2007 a ESPN desempata). Páginas em data/coleta/rus-1/transfermarkt/cal/<saison_id>.html: 1991, 1994, 1997, 1998 e 2002
+# copiadas da revisão (data/cache/revisao/RUS1/tm_RU1_<ano>.html), as outras baixadas em 26/12/2026 (coleta/rus-1/baixar.py)
+TM_ATE = 2006
+TM_USADOS: Counter = Counter()
+
+
+def calendario_tm(t: str) -> list[dict]:
+    if "/" in t or int(t) > TM_ATE:
+        return []
+    arq = DADOS / "transfermarkt" / "cal" / f"{int(t) - 1}.html"
+    return transfermarkt.calendario(arq.read_text(encoding="utf-8", errors="replace")) if arq.exists() else []
+
+
+def datas_tm(t: str, jogos: list[dict], ocorr: list[str]) -> dict[int, str]:
+    """id(jogo) -> data do transfermarkt, pelo par (nomes do tm votados pelos jogos: transfermarkt.votar_nomes) e pelo
+    placar (transfermarkt.casar: "par e placar"; o mando invertido e o placar diferente não dão a data)."""
+    cal = calendario_tm(t)
+    if not cal:
+        return {}
+    js = [j for j in jogos if j["gm"] is not None and not j["fase"].startswith("Desempate")]
+    nomes = transfermarkt.votar_nomes(cal, js)
+    mapa = {n: k for n, (k, _) in nomes.items()}
+    sem = sorted(({x["m"] for x in cal} | {x["v"] for x in cal}) - set(mapa))
+    if sem:
+        ocorr.append(f"transfermarkt: nomes sem clube da temporada (jogos fora da conferência de datas): {', '.join(sem)}")
+    res, como = {}, Counter()
+    for j, x, c in transfermarkt.casar(cal, js, mapa.get):
+        como[c] += 1
+        if x and x["data"]:
+            res[id(j)] = x["data"]
+    ocorr.append(f"transfermarkt (calendário, 3ª fonte das datas): {len(cal)} jogos; casados {como['par e placar']} de {len(js)}"
+                 + "".join(f", {n} {k}" for k, n in sorted(como.items()) if k != "par e placar"))
+    return res
+
+
+def decidir_datas(t: str, jogos: list[dict], ocorr: list[str]) -> None:
+    """A data de cada jogo até 2006 (RUS1-004; parecer de 26/12/2026, item 5): o ogol dá muitas vezes o dia da rodada. Com o
+    transfermarkt e a RSSSF de acordo num outro dia, fica o delas (datas.data_por_fontes); com o transfermarkt de acordo com
+    o ogol, fica o do ogol, mesmo a 2 dias ou mais da RSSSF; sem o transfermarkt (ou com uma 3ª data), a regra de antes: a
+    da RSSSF quando fica a 2 dias ou mais (o jogo remarcado) e a do ogol a um dia."""
+    tm = datas_tm(t, jogos, ocorr)
+    por_tm, com_ogol, remarcados, um_dia = [], [], [], []
+    for j in jogos:
+        d_og, d_rs, d_tm = j["data"], j.get("data_rs"), tm.get(id(j))
+        if not d_og:
+            continue
+        d, _, nota = datas_fontes.data_por_fontes({"ogol": d_og, "tm": d_tm, "rsssf": d_rs})
+        if d != d_og:
+            j["obs"] = "; ".join(x for x in (j["obs"], nota) if x)
+            j["data_og"], j["data"] = d_og, d
+            j.pop("data_rs", None)
+            j["fonte_data"] = "transfermarkt"
+            por_tm.append(j)
+            continue
+        if not d_rs:
+            continue
+        longe = abs((date.fromisoformat(d_rs) - date.fromisoformat(d_og)).days) >= 2
+        if d_tm == d_og:
+            if longe:
+                j["obs"] = "; ".join(x for x in (j["obs"], f"data do ogol e do transfermarkt; a RSSSF dá "
+                                                 f"{date.fromisoformat(d_rs):%d/%m/%Y}") if x)
+                j["fonte_data"] = "transfermarkt"
+                com_ogol.append(j)
+            j.pop("data_rs")
+        elif longe:
+            j["obs"] = "; ".join(x for x in (j["obs"], f"data da RSSSF (o jogo remarcado); o ogol dá {d_og}, o dia da rodada"
+                                             + ("" if d_tm is None else f"; o transfermarkt dá {d_tm}")) if x)
+            j["data_og"], j["data"] = d_og, j.pop("data_rs")
+            remarcados.append(j)
+        else:
+            um_dia.append(j)
+    TM_USADOS["datas"] += len(por_tm)
+    if por_tm:
+        ocorr.append(f"{len(por_tm)} datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: "
+                     f"{por_tm[0]['m']} x {por_tm[0]['v']}, ogol {por_tm[0]['data_og']}, transfermarkt e RSSSF "
+                     f"{por_tm[0]['data']})")
+    if com_ogol:
+        ocorr.append(f"{len(com_ogol)} datas do ogol a 2 dias ou mais das da RSSSF que o transfermarkt confirma: ficam as do "
+                     f"ogol (ex.: {com_ogol[0]['m']} x {com_ogol[0]['v']}, {com_ogol[0]['data']})")
+    if remarcados:
+        ocorr.append(f"{len(remarcados)} datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que "
+                     f"o ogol deixa no dia da rodada; o transfermarkt não tem o jogo ou dá outra data; ex.: "
+                     f"{remarcados[0]['m']} x {remarcados[0]['v']}, ogol {remarcados[0]['data_og']}, RSSSF "
+                     f"{remarcados[0]['data']})")
+    if um_dia:
+        ocorr.append(f"{len(um_dia)} datas do ogol a um dia das da RSSSF, sem o transfermarkt de acordo com a RSSSF (ficam as do "
+                     f"ogol; ex.: {um_dia[0]['m']} x {um_dia[0]['v']}, ogol {um_dia[0]['data']}, RSSSF {um_dia[0]['data_rs']})")
+
+
+# RUS1-001, RUS1-002 (parecer de 26/12/2026, item 2): a ordem oficial pela dupla de fontes que concorda (ordem.ordem_oficial),
+# com a tabela da Wikipédia ru como 3ª fonte. Páginas em data/coleta/rus-1/wikipedia_ru/<temporada>.txt e, desde 2015/16, o
+# modelo da tabela em <temporada>_tabela.txt (copiadas da revisão, data/cache/revisao/RUS1/wikiru_*.json; o que faltar é
+# baixado por wiki_ru.wikitexto_cache)
+BASE_RU = "Чемпионат России по футболу "
+
+
+def texto_ru(t: str) -> str | None:
+    rot = t.replace("/", "-")
+    w = wiki_ru.wikitexto_cache(wiki_ru.titulo_temporada(BASE_RU, t), DADOS / "wikipedia_ru" / f"{rot}.txt")
+    m = re.search(r"\{\{\s*(Таблица чемпионата России по футболу [^}|]*)[}|]", w or "")
+    if m:
+        return wiki_ru.wikitexto_cache("Шаблон:" + m.group(1).strip(), DADOS / "wikipedia_ru" / f"{rot}_tabela.txt")
+    return w
+
+
+def ordem_ru(t: str, ativos: list[dict], pts, rs: list[dict] | None = None) -> list[str] | None:
+    """A ordem da tabela da Wikipédia ru, casada com as linhas da tabela da Wikipédia en (ou da RSSSF, já casada) pelos
+    números (V, E, D, GP, GC): só quando todas as linhas casam, uma a uma (2006: a tabela en dá ao Rubin e ao Spartak
+    Nalchik números trocados num jogo; a ru e a RSSSF fecham com os jogos)."""
+    w = texto_ru(t)
+    if not w:
+        return None
+    nums = {}
+    for x in ativos:
+        nums.setdefault(tuple(pub_wiki(x, pts)[1:6]), []).append(x["clube"])
+    for x in rs or []:
+        k_ = tuple(pub_rs(x)[1:6])
+        if x["clube"] not in nums.get(k_, []):
+            nums.setdefault(k_, []).append(x["clube"])
+    for tb in wiki_ru.tabelas(w):
+        if len(tb) != len(ativos):
+            continue
+        cs = [nums.get((r["v"], r["e"], r["d"], r["gp"], r["gc"]), []) for r in sorted(tb, key=lambda r: r["pos"] or 0)]
+        if all(len(c) == 1 for c in cs) and len({c[0] for c in cs}) == len(ativos):
+            return [c[0] for c in cs]
+    return None
+
+
+def artilheiros_wiki(t: str) -> list[tuple[str, str | None, int]]:
+    """A tabela "Top goalscorers" do artigo da temporada (Wikipédia en): [(jogador, clube, gols)]; o grupo de empatados com
+    os gols numa célula só ("rowspan") vale para todos. Mais o campo "top_goalscorer" da ficha do artigo, sem o clube
+    ("[[Seydou Doumbia]] (28)": 2011/12 só tem a tabela da 1ª fase)."""
+    txt = re.sub(r"<ref[^>/]*/>|<ref[^>]*>.*?</ref>", "", texto_wiki(t), flags=re.S)
+    res = []
+    fi = re.search(r"(?im)^\s*\|\s*top_?goal_?scorers?\s*=(.*)$", txt)
+    if fi:
+        for nome, g in re.findall(r"\[\[(?:[^\]|]*\|)?([^\]]+)\]\][^\[]*?\(\s*(\d{1,2})", fi.group(1)):
+            res.append((nome.strip(), None, int(g)))
+    m = re.search(r"(?im)^=+\s*Top\s+(?:goal\s*)?scorers?\s*=+", txt)
+    i = txt.find("{|", m.end()) if m else -1
+    if i < 0:
+        return res
+    tb = txt[i:txt.find("\n|}", i)]
+    gols = None
+    attr = re.compile(r'^\s*(?:(?:style|rowspan|colspan|align)\s*=\s*(?:"[^"]*"|[^|\s"]+)\s*)+\|(?!\|)')
+    for lin in re.split(r"\n\|-[^\n]*", tb)[1:]:
+        cel = [c.strip() for l in lin.split("\n") if l.startswith("|") for c in l[1:].split("||")]
+        cel = [attr.sub("", c).strip() for c in cel]
+        links = [(k, re.search(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", c)) for k, c in enumerate(cel)]
+        links = [(k, l_) for k, l_ in links if l_]
+        clube = next(((k, clubes.link(l_.group(1).strip(), l_.group(2), t)) for k, l_ in links
+                      if clubes.link(l_.group(1).strip(), None, t)), None)
+        jog = next((l_ for k, l_ in links if clube is None or k < clube[0]), None)
+        if not jog or not clube:
+            continue
+        g = next((int(c) for c in cel[clube[0] + 1:] if re.fullmatch(r"\d{1,2}", c)), None)
+        gols = g if g is not None else gols
+        res.append(((jog.group(2) or jog.group(1)).strip(), clube[1], gols))
+    return res
+
+
+def _mesmo_jogador(a: str, b: str) -> bool:
+    """Uma palavra do nome igual numa transliteração: o sobrenome ("Kasumov" e "Gasimov") ou o nome de jogo ("Welliton" e
+    "Welliton Soares", "Hulk" e "Hulk")."""
+    pa, pb = epocas_mod._palavras(a), epocas_mod._palavras(b)
+    return any(len(x) >= 4 and len(y) >= 4 and epocas_mod._mesma(x, y, 0.75) for x in pa for y in pb)
+
+
 # ------------------------------------------------------------------ artilheiros
 def artilheiros(ocorr) -> list[dict]:
     """rustops.html (RSSSF), em colunas: "1996    Aleksandr Maslov    Rostsel'mash Rostov-na-Donu  23     34" e
     "2011-12 Seydou Doumbia      CSKA Moskva                  28     44"; os empates nas linhas seguintes, sem a temporada;
-    por dois clubes ("Krasnodar/Spartak"), o primeiro."""
+    por dois clubes ("Krasnodar/Spartak"), o primeiro. Pelo leitor comum (artilheiros_rsssf; RUS1-006: o leitor antigo
+    exigia 2 espaços entre o jogador e o clube e perdia "2004    Aleksandr Kerzhakov Zenit"). D-75: só entra o artilheiro
+    que a 2ª fonte confere, a tabela "Top goalscorers" do artigo da temporada na Wikipédia en (o mesmo clube, os mesmos
+    gols e o mesmo sobrenome numa transliteração)."""
     txt = texto_rsssf(DADOS / "rsssf" / "rustops.html")
-    txt = txt[txt.find("Season"):]
-    txt = txt[:txt.find("Palmares")]
-    res, t = [], None
-    for l in txt.split("\n"):
-        m = re.match(r"^(\d{4}(?:-\d{2})?)?\s+(\S.*?)\s{2,}(\S.*?)\s+(\d+)\s+\d+\s*$", l)
-        if not m:
+    res = []
+    for x in artilheiros_rsssf.ler(txt, inicio="Season", fim="Palmares",
+                                   e_clube=lambda s_: nome_rs_1(re.split(r"\s*/\s*", s_)[0])):
+        t = x["rotulo"].replace("-", "/")
+        if t not in TEMPORADAS_ORDEM or t == PROXIMA or x["gols"] is None:
             continue
-        if m.group(1):
-            t = m.group(1).replace("-", "/")
-            t = t if t in TEMPORADAS_ORDEM else None
-        if t is None:
-            continue
-        jogador = re.sub(r"\s*\([A-Z]{3}\)$", "", m.group(2).strip())   # "Veli Kasumov (AZE)": sem o país
-        clube_txt = m.group(3).strip()
+        jogador, clube_txt = x["jogador"], (x["clube"] or "").strip()
         um = re.split(r"\s*/\s*", clube_txt)[0]
         if um != clube_txt:
             ocorr[t].append(f"artilheiro por dois clubes na temporada ({clube_txt}): fica o primeiro, {um}")
-        c = nome_rs_1(um, t)
+        c = nome_rs_1(um, t) if um else None
         if c is None:
             ocorr[t].append(f"artilheiro com o clube sem cadastro na lista da RSSSF: {jogador} ({clube_txt})")
+            continue
+        en = [y for y in artilheiros_wiki(t) if (y[1] is None or y[1] in clubes.familia(c)) and y[2] == x["gols"]]
+        conf = [y for y in en if _mesmo_jogador(jogador, y[0])] or (en if len(en) == 1 else [])
+        if not conf:
+            ocorr[t].append(f"artilheiro da RSSSF sem a 2ª fonte (D-75): {jogador} ({um}) {x['gols']} gols; a tabela da "
+                            f"Wikipédia en não o confere: fica de fora")
+            continue
+        if x["como"] not in ("espacos", "parenteses"):
+            ocorr[t].append(f"artilheiro lido pela {'coluna do clube' if x['como'] == 'coluna' else x['como']} da lista da "
+                            f"RSSSF (um espaço só entre o jogador e o clube): {jogador} ({um}) {x['gols']}")
         res.append({"temporada": t, "jogador": ARTILHEIROS_NOME.get(jogador, jogador),
-                    "clube": clubes.exibicao(c) if c else None, "gols": int(m.group(4)),
-                    "fonte": "RSSSF (tablesr/rustops.html)"})
+                    "clube": clubes.exibicao(c), "gols": x["gols"],
+                    "fonte": "RSSSF (tablesr/rustops.html) + Wikipédia en (Top goalscorers)"})
     return res
 
 
@@ -2051,21 +2250,8 @@ def main() -> None:
             # datas do ogol x RSSSF: antes da ESPN (até 2006), a RSSSF dá o dia de cada jogo e o ogol, muitas vezes, o da
             # rodada (o jogo remarcado fica no dia da rodada): com 2 dias ou mais de diferença, fica a da RSSSF. Desde 2007,
             # decide a ESPN (no casamento com ela, abaixo); a diferença de um dia fica a do ogol
-            remarcados = []
-            for j in jogos:
-                if j.get("data_rs") and ano_inicio(t) < 2007 and                         abs((date.fromisoformat(j["data_rs"]) - date.fromisoformat(j["data"])).days) >= 2:
-                    j["obs"] = "; ".join(x for x in (j["obs"], f"data da RSSSF (o jogo remarcado); o ogol dá {j['data']}, "
-                                                     f"o dia da rodada") if x)
-                    j["data_og"], j["data"] = j["data"], j.pop("data_rs")
-                    remarcados.append(j)
-            if remarcados:
-                ocorr[t].append(f"{len(remarcados)} datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo "
-                                f"remarcado, que o ogol deixa no dia da rodada; ex.: {remarcados[0]['m']} x "
-                                f"{remarcados[0]['v']}, ogol {remarcados[0]['data_og']}, RSSSF {remarcados[0]['data']})")
-            outra = [j for j in jogos if j.get("data_rs")]
-            if outra and ano_inicio(t) < 2007:
-                ocorr[t].append(f"{len(outra)} datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: "
-                                f"{outra[0]['m']} x {outra[0]['v']}, ogol {outra[0]['data']}, RSSSF {outra[0]['data_rs']})")
+            if ano_inicio(t) < 2007:   # (desde 2007, a ESPN desempata, abaixo)
+                decidir_datas(t, jogos, ocorr[t])
             for x in fd.get(t, []):
                 cand = [j for j in jogos if (j["m"], j["v"]) == (x["m"], x["v"]) and j["data"] == x["data"]
                         and j["fonte"] == "ogol" and not j["especial"] and (j["gm"], j["gv"]) != (x["gm"], x["gv"])]
@@ -2256,6 +2442,7 @@ def main() -> None:
 
         if not era_ogol:
             casar_rsssf(t, etapas, jogos, pts, ocorr[t])   # rodada, data e o 3º placar (1995/96 a 2002/03)
+            decidir_datas(t, jogos, ocorr[t])   # (1992: as datas do ogol x RSSSF, com o transfermarkt)
             for e in etapas:
                 resolver_wo(e, pts, ocorr[t])
         # ---- matriz da Wikipédia (antes do ogol) com o placar invertido num jogo: inverte só quando, com isso, os dois
@@ -2335,6 +2522,7 @@ def main() -> None:
             tb = e["tb"]
             for x in tb["ativos"]:
                 nomes[x["clube"]][f"wikipedia:{x['nome']}"].add(t)
+                NOME_TABELA[x["clube"]].setdefault(t, x["nome"])
                 if x["ajuste"] and EXCLUIDO.get(t, ("",))[0] != x["clube"]:   # (o excluído com os jogos anulados: sem ajuste)
                     ajuste[x["clube"]] = x["ajuste"]
                     if t in BONUS and x["ajuste"] > 0:
@@ -2428,6 +2616,28 @@ def main() -> None:
 
         # ---- classificação final
         ordem = list(est["ordem"] or [x["clube"] for x in etapas[0]["tb"]["ativos"]])
+        # a ordem oficial (RUS1-001, RUS1-002): a tabela da Wikipédia en contra a da RSSSF e a da Wikipédia ru; vale a dupla
+        # que concorda (ordem.ordem_oficial). Só nas temporadas de uma tabela (1992 e 2011/12 têm os grupos finais; a ru
+        # de 1992 é a RSSSF)
+        nota_ordem: dict[str, str] = {}
+        fonte_ordem = est["fonte_ordem"]
+        o_ru = None
+        if unica and est["ordem"] is None:
+            e0_ = etapas[0]
+            o_rs = [x["clube"] for x in e0_["rs"]] if e0_.get("rs") else None
+            o_ru = ordem_ru(t, e0_["tb"]["ativos"], pts, e0_.get("rs"))
+            oo = ordem_mod.ordem_oficial(ordem, o_rs, o_ru)
+            if oo["conflito"]:
+                ocorr[t].append(f"ordem oficial: {oo['nota']} (fica a da Wikipédia en)")
+            elif oo["ordem"] != ordem:
+                pos_en = {c: k for k, c in enumerate(ordem, 1)}
+                for k, c in enumerate(oo["ordem"], 1):
+                    if pos_en[c] != k:
+                        nota_ordem[c] = (f"{k}º pela RSSSF e pela Wikipédia ru (o desempate entre os clubes com os mesmos "
+                                         f"pontos); a Wikipédia en dá {pos_en[c]}º")
+                ocorr[t].append(f"ordem oficial: {oo['nota']}")
+                ordem = oo["ordem"]
+                fonte_ordem = f"{oo['fonte']} (ordem oficial; a Wikipédia en difere)"
         # o vencedor do jogo extra pelo título fica à frente (a tabela da Wikipédia de 1970/71 põe o Basel em 1º)
         fin_ = sorted((j for j in jogos if j["fase"] == "Desempate da final" and j["gm"] is not None and j["gm"] != j["gv"]),
                       key=lambda j: j["data"] or "")
@@ -2458,6 +2668,8 @@ def main() -> None:
                     for x in e["tb"]["ativos"]:
                         q = pub_wiki(x, pts)
                         numeros[x["clube"]] = q[:6] + [pts[0] * q[1] + pts[1] * q[2] + pts[2] * q[3], 0]
+            ocorr[t].append(f"a classificação final traz os números das tabelas publicadas ({', '.join(ULTIMA_FASE[t]).lower()}), "
+                            f"não a soma dos jogos (D-74)")
         elif est["numeros"] == "publicados":   # tabelas sem os jogos: o grupo pela tabela, mais o mata-mata
             numeros = defaultdict(lambda: [0] * 8)
             ko = calcular(todos, pts)
@@ -2553,6 +2765,12 @@ def main() -> None:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
                 obs.append(POSICAO_OFICIAL[t][c][1])
+            if c in nota_ordem:
+                obs.append(nota_ordem[c])
+            if (t, c) in READMITIDOS:   # (D-18 d)
+                if c in rebaixados:
+                    raise SystemExit(f"{t}: {c} em READMITIDOS, mas fora da temporada seguinte")
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if t in VAGA_VENDIDA and c == VAGA_VENDIDA[t][0]:
                 obs.append(f"linha oficial: soma os 17 jogos do {VAGA_VENDIDA[t][1]} (rodadas 1 a 17), que lhe vendeu a vaga; "
                            f"nos jogos, cada um com o seu clube (D-70)")
@@ -2573,7 +2791,7 @@ def main() -> None:
                 "temporada": t, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + aj, "ajuste_pontos": aj,
                 "situacao": "campeao" if c == campeao else "rebaixado" if c in rebaixados else None,
-                "fonte": est["fonte_ordem"], "observacao": "; ".join(obs) or None})
+                "fonte": fonte_ordem, "observacao": "; ".join(obs) or None})
 
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
@@ -2605,7 +2823,8 @@ def main() -> None:
                 else:
                     hora = fuso.hora_local(j["data"], j["hora"], "ogol", "rus-1")
                     n_hora["ogol"] += 1
-            fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
+            fontes = ([j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
+                      + (["transfermarkt (data)"] if j.get("fonte_data") else []))
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
             if j.get("pen"):
@@ -2698,7 +2917,8 @@ def main() -> None:
                         "RSSSF + Wikipédia" if etapas else "RSSSF")
                        if not era_ogol else
                        "ogol + Wikipédia" + (" + RSSSF" if pagina_rsssf(t) else "") + (" + football-data" if t in fd else "")
-                       + (" + ESPN" if t in espn else "")),
+                       + (" + ESPN" if t in espn else ""))
+                      + (" + Wikipédia ru" if o_ru else "") + (" + transfermarkt" if calendario_tm(t) else ""),
             "observacao": "; ".join(obs_ed) or None, "oficial": None})
         crit_txt = {"saldo": "pontos, saldo de gols, gols marcados", "media": "pontos, média de gols (goal average)",
                     "confronto": "pontos, confronto direto, saldo de gols",
@@ -2755,6 +2975,13 @@ def main() -> None:
                                   "nomes_fonte": "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
                                                           + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}"
                                                              for n, a, b in EPOCAS.get(clubes.exibicao(c), [])])})
+    # nomes de época (D-03; parecer de 26/12/2026, item 6): o EPOCAS escrito à mão conferido com o epocas.epocas() comum
+    auto = epocas_mod.epocas(NOME_TABELA, exibicao=clubes.exibicao, cidades=lambda c: [clubes.CLUBES[c][0]],
+                             ordem=TEMPORADAS_ORDEM.get)
+    dif_ep = sorted(k for k in set(auto) | set(EPOCAS) if auto.get(k) != EPOCAS.get(k))
+    if dif_ep:
+        raise SystemExit("EPOCAS diferente do epocas.epocas(): " + "; ".join(f"{k}: à mão {EPOCAS.get(k)}, comum {auto.get(k)}"
+                                                                             for k in dif_ep))
     tab["paises"] = [{"codigo": "RUS", "nome": "Rússia", "confederacao": "UEFA"}]
     tab["artilheiros"] = artilheiros(ocorr)
     da_liga = defaultdict(set)
@@ -2803,14 +3030,26 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "rus2026.html, em UTF-16): as tabelas, os jogos rodada a rodada (voto na conferência do ogol; a rodada certa dos "
         "grupos finais de 2011/12; a data dos jogos remarcados até 2006, que o ogol deixa no dia da rodada; as notas dos "
         "resultados dados fora de campo), a lista de campeões (ruschamp.html) e a de artilheiros (rustops.html);",
-        "- ESPN (\"rus.1\", um dia por consulta): autores dos gols, cartões, estádio e público, desde 2007.", "",
+        "- ESPN (\"rus.1\", um dia por consulta): autores dos gols, cartões, estádio e público, desde 2007;",
+        "- transfermarkt (revisão de 26/12/2026, RUS1-004): o calendário de 1992 a 2006 (gesamtspielplan RU1, em "
+        "`data/coleta/rus-1/transfermarkt/cal/`), a 3ª fonte das datas;",
+        "- Wikipédia (ru) (revisão de 26/12/2026, RUS1-001/002): a tabela de cada temporada (em `data/coleta/rus-1/wikipedia_ru/`), "
+        "a 3ª fonte da ordem oficial.", "",
         "**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela "
         "calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando "
         "melhoram a conferência da temporada inteira (trava do isr-1). Resultado dado fora de campo (nota da RSSSF): fica o "
         "placar técnico, com o de campo na observação. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, "
-        "depois de buscar o motivo. Pontos: 2 por vitória até 1994, 3 desde 1995. Datas: até 2006, a da RSSSF quando fica a "
-        "2 dias ou mais da do ogol (o jogo remarcado); desde 2007, a ESPN desempata. Hora: a de Moscou (a da ESPN ou a do "
-        "ogol convertida do horário de Brasília).", "",
+        "depois de buscar o motivo: só a zona de queda e o play-off perdido são rebaixamento (D-18); quem saiu fora da zona "
+        "tem o motivo em `NAO_REBAIXADOS`, e o da zona que ficou, em `READMITIDOS` (\"rebaixado em campo, readmitido\"). "
+        "Ordem: a da tabela da Wikipédia en, menos quando a RSSSF e a Wikipédia ru concordam noutra (`ordem.ordem_oficial`; "
+        "1993, 2001 e 2006), com a trava \"pontos fora de ordem\" do teste de carga. 1992: os números das tabelas publicadas "
+        "dos grupos finais (D-74, `ULTIMA_FASE`). Pontos: 2 por vitória até 1994, 3 desde 1995. Datas: até 2006, o dia do "
+        "transfermarkt e da RSSSF quando os dois concordam noutro dia que o do ogol (o ogol dá o dia da rodada; "
+        "`datas.data_por_fontes`); sem o transfermarkt, a da RSSSF quando fica a 2 dias ou mais da do ogol (o jogo "
+        "remarcado); desde 2007, a ESPN desempata. As regras de intervalo de datas (D-228, D-245, D-246) não entram: a data "
+        "vem sempre do ogol, que dá o dia; o intervalo e o \"?\" da RSSSF ficam fora da comparação. Artilheiros: a lista da "
+        "RSSSF (leitor comum `artilheiros_rsssf`), só com a 2ª fonte, a tabela da Wikipédia en (D-75). Hora: a de Moscou (a "
+        "da ESPN ou a do ogol convertida do horário de Brasília).", "",
         "**Formatos:** 1992, dois grupos de 10 (turno e returno) e depois o grupo do título (8) e o do rebaixamento (12), "
         "cada clube contra os do outro grupo, levando os jogos da 1ª fase com os do mesmo grupo. De 1993 a 2010 e desde "
         "2012/13, pontos corridos em turno e returno (18 clubes em 1993, 1996 e 1997; 16 nos outros anos). 2011/12: 30 "
@@ -2850,9 +3089,13 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
 IDENTIDADE_TEXTO = ("O \"FC Alania Vladikavkaz\" das tabelas leva ao artigo do Spartak Vladikavkaz (o clube de 1921, campeão "
                     "de 1995, com os nomes de época em `EPOCAS`); o Terek com o Akhmat Grozny; o Uralmash com o Ural; o "
                     "Rostselmash com o Rostov; o Asmaral com o Presnya Moscow; o Uralan com o Elista; o Pari NN com o Nizhny "
-                    "Novgorod. Ficam separados, cada um com o seu artigo: o Torpedo-ZIL (2001 a 2003) e o FC Moscow (2004 a "
-                    "2009, que nasceu dele), os dois fora do Torpedo Moscow; o Zhemchuzhina-Sochi e o PFC Sochi; o Volga "
-                    "Nizhny Novgorod e o Nizhny Novgorod; o Kuban Krasnodar e o Krasnodar.")
+                    "Novgorod. D-237 (26/12/2026): o Torpedo-ZIL (2001 e 2002), o Torpedo-Metallurg (2003) e o FC Moscow "
+                    "(2004 a 2009) são um clube só, o FC Moscow, com os nomes de época (troca de nome na mesma cidade; a "
+                    "Wikipédia ru tem um artigo só), fora do Torpedo Moscow. D-231 (26/12/2026, pela D-230): o Rotor de "
+                    "2020/21 é o Rotor-Volgograd criado em 2016, depois da liquidação do Rotor em 2015: chave própria, \"Rotor "
+                    "Volgograd (2016)\"; o \"Rotor Volgograd\" fica com o clube de 1992 a 2004 (e o soviético, na urs-1). Ficam "
+                    "separados, cada um com o seu artigo: o Zhemchuzhina-Sochi e o PFC Sochi; o Volga Nizhny Novgorod e o "
+                    "Nizhny Novgorod; o Kuban Krasnodar e o Krasnodar.")
 
 
 if __name__ == "__main__":

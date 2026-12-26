@@ -14486,7 +14486,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0006,Dynamo Moscow,Sergey Slepov,90,1,amarelo,ESPN
 2020-21-0006,Ural Yekaterinburg,Marco Aratore,90,4,amarelo,ESPN
 2020-21-0007,Zenit Saint Petersburg,Vyacheslav Karavaev,41,,amarelo,ESPN
-2020-21-0007,Rotor Volgograd,Danil Stepanov,49,,amarelo,ESPN
+2020-21-0007,Rotor Volgograd (2016),Danil Stepanov,49,,amarelo,ESPN
 2020-21-0008,Lokomotiv Moscow,Dmitri Rybchinsky,48,,amarelo,ESPN
 2020-21-0008,Rubin Kazan,Ivan Ignatyev,50,,amarelo,ESPN
 2020-21-0008,Lokomotiv Moscow,Dmitri Zhivoglyadov,59,,amarelo,ESPN
@@ -14524,13 +14524,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0011,Akhmat Grozny,Odise Roshi,90,5,amarelo,ESPN
 2020-21-0012,Tambov,Alexander Karapetyan,76,,amarelo,ESPN
 2020-21-0012,CSKA Moscow,Igor Akinfeev,90,3,amarelo,ESPN
-2020-21-0013,Rotor Volgograd,Sergei Makarov,23,,amarelo,ESPN
+2020-21-0013,Rotor Volgograd (2016),Sergei Makarov,23,,amarelo,ESPN
 2020-21-0013,Dynamo Moscow,Sylvester Igboun,45,,amarelo,ESPN
-2020-21-0013,Rotor Volgograd,Cedric Gogoua,45,1,amarelo,ESPN
-2020-21-0013,Rotor Volgograd,Oleg Kozhemyakin,51,,amarelo,ESPN
+2020-21-0013,Rotor Volgograd (2016),Cedric Gogoua,45,1,amarelo,ESPN
+2020-21-0013,Rotor Volgograd (2016),Oleg Kozhemyakin,51,,amarelo,ESPN
 2020-21-0013,Dynamo Moscow,Clinton N'Jie,70,,amarelo,ESPN
-2020-21-0013,Rotor Volgograd,Ilya Zhigulev,71,,amarelo,ESPN
-2020-21-0013,Rotor Volgograd,Mukhammad Sultanov,74,,amarelo,ESPN
+2020-21-0013,Rotor Volgograd (2016),Ilya Zhigulev,71,,amarelo,ESPN
+2020-21-0013,Rotor Volgograd (2016),Mukhammad Sultanov,74,,amarelo,ESPN
 2020-21-0013,Dynamo Moscow,Charles Kaboré,88,,amarelo,ESPN
 2020-21-0014,Krasnodar,Cristian Ramírez,9,,amarelo,ESPN
 2020-21-0014,Lokomotiv Moscow,Guilherme,84,,amarelo,ESPN
@@ -14572,13 +14572,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0019,Khimki,Dmitri Tikhiy,86,,amarelo,ESPN
 2020-21-0019,Khimki,Artem Polyarus,90,,amarelo,ESPN
 2020-21-0019,Khimki,Arshak Koryan,90,2,amarelo,ESPN
-2020-21-0020,Rotor Volgograd,Kamil Mullin,43,,amarelo,ESPN
-2020-21-0020,Rotor Volgograd,Cedric Gogoua,45,,amarelo,ESPN
+2020-21-0020,Rotor Volgograd (2016),Kamil Mullin,43,,amarelo,ESPN
+2020-21-0020,Rotor Volgograd (2016),Cedric Gogoua,45,,amarelo,ESPN
 2020-21-0020,Akhmat Grozny,Artem Timofeev,45,3,amarelo,ESPN
 2020-21-0020,Akhmat Grozny,Odise Roshi,53,,amarelo,ESPN
-2020-21-0020,Rotor Volgograd,Anton Piskunov,62,,amarelo,ESPN
+2020-21-0020,Rotor Volgograd (2016),Anton Piskunov,62,,amarelo,ESPN
 2020-21-0020,Akhmat Grozny,Ismael Silva Lime,69,,amarelo,ESPN
-2020-21-0020,Rotor Volgograd,Cedric Gogoua,71,,vermelho,ESPN
+2020-21-0020,Rotor Volgograd (2016),Cedric Gogoua,71,,vermelho,ESPN
 2020-21-0021,Rostov,Baktiyor Zainutdinov,16,,amarelo,ESPN
 2020-21-0021,Dynamo Moscow,Clinton N'Jie,34,,amarelo,ESPN
 2020-21-0021,Rostov,Mathias Normann,34,,amarelo,ESPN
@@ -14623,11 +14623,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0027,Khimki,Alexander Troshechkin,88,,amarelo,ESPN
 2020-21-0027,Akhmat Grozny,Abubakar Kadyrov,90,,amarelo,ESPN
 2020-21-0027,Khimki,Kirill Bozhenov,90,3,vermelho,ESPN
-2020-21-0028,Rotor Volgograd,Sergey Serchenkov,55,,amarelo,ESPN
+2020-21-0028,Rotor Volgograd (2016),Sergey Serchenkov,55,,amarelo,ESPN
 2020-21-0028,Sochi,Christian Noboa,65,,amarelo,ESPN
-2020-21-0028,Rotor Volgograd,Beka Mikeltadze,83,,amarelo,ESPN
-2020-21-0028,Rotor Volgograd,Oleg Kozhemyakin,90,1,amarelo,ESPN
-2020-21-0028,Rotor Volgograd,Danil Stepanov,90,3,amarelo,ESPN
+2020-21-0028,Rotor Volgograd (2016),Beka Mikeltadze,83,,amarelo,ESPN
+2020-21-0028,Rotor Volgograd (2016),Oleg Kozhemyakin,90,1,amarelo,ESPN
+2020-21-0028,Rotor Volgograd (2016),Danil Stepanov,90,3,amarelo,ESPN
 2020-21-0029,Krasnodar,Kaio,23,,amarelo,ESPN
 2020-21-0029,Krasnodar,Kaio,54,,vermelho,ESPN
 2020-21-0029,Krasnodar,Kristoffer Olsson,57,,amarelo,ESPN
@@ -14695,14 +14695,14 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0038,Ural Yekaterinburg,Denys Kulakov,52,,amarelo,ESPN
 2020-21-0038,Ural Yekaterinburg,Vladimir Rykov,90,2,amarelo,ESPN
 2020-21-0039,Spartak Moscow,Zelimkhan Bakaev,5,,amarelo,ESPN
-2020-21-0039,Rotor Volgograd,Sergei Makarov,28,,amarelo,ESPN
-2020-21-0039,Rotor Volgograd,Solomon Kvirkvelia,53,,amarelo,ESPN
+2020-21-0039,Rotor Volgograd (2016),Sergei Makarov,28,,amarelo,ESPN
+2020-21-0039,Rotor Volgograd (2016),Solomon Kvirkvelia,53,,amarelo,ESPN
 2020-21-0039,Spartak Moscow,Roman Zobnin,65,,amarelo,ESPN
-2020-21-0039,Rotor Volgograd,Azat Bayryev,66,,amarelo,ESPN
-2020-21-0039,Rotor Volgograd,Cedric Gogoua,72,,amarelo,ESPN
+2020-21-0039,Rotor Volgograd (2016),Azat Bayryev,66,,amarelo,ESPN
+2020-21-0039,Rotor Volgograd (2016),Cedric Gogoua,72,,amarelo,ESPN
 2020-21-0039,Spartak Moscow,Andrey Eshchenko,90,1,amarelo,ESPN
 2020-21-0039,Spartak Moscow,Aleksandr Sobolev,90,3,amarelo,ESPN
-2020-21-0039,Rotor Volgograd,Oleg Kozhemyakin,90,3,amarelo,ESPN
+2020-21-0039,Rotor Volgograd (2016),Oleg Kozhemyakin,90,3,amarelo,ESPN
 2020-21-0039,Spartak Moscow,Aleksandr Maksimenko,90,4,amarelo,ESPN
 2020-21-0039,Spartak Moscow,Pavel Maslov,90,7,amarelo,ESPN
 2020-21-0040,Ufa,Aleksandr Sukhov,36,,amarelo,ESPN
@@ -14712,10 +14712,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0040,Ufa,Pavel Alikin,72,,amarelo,ESPN
 2020-21-0040,Ufa,Igor Bezdenezhnykh,86,,amarelo,ESPN
 2020-21-0041,Khimki,Andrej Murnin,24,,amarelo,ESPN
-2020-21-0041,Rotor Volgograd,Solomon Kvirkvelia,29,,amarelo,ESPN
+2020-21-0041,Rotor Volgograd (2016),Solomon Kvirkvelia,29,,amarelo,ESPN
 2020-21-0041,Khimki,Kirill Bozhenov,39,,amarelo,ESPN
-2020-21-0041,Rotor Volgograd,Azat Bayryev,53,,amarelo,ESPN
-2020-21-0041,Rotor Volgograd,Oleg Aleinik,79,,amarelo,ESPN
+2020-21-0041,Rotor Volgograd (2016),Azat Bayryev,53,,amarelo,ESPN
+2020-21-0041,Rotor Volgograd (2016),Oleg Aleinik,79,,amarelo,ESPN
 2020-21-0041,Khimki,Brian Idowu,82,,amarelo,ESPN
 2020-21-0041,Khimki,Alexander Troshechkin,90,3,amarelo,ESPN
 2020-21-0042,Arsenal Tula,Daniil Lesovoy,13,,amarelo,ESPN
@@ -14870,10 +14870,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0070,Lokomotiv Moscow,Éder,70,,amarelo,ESPN
 2020-21-0070,Lokomotiv Moscow,Guilherme,85,,amarelo,ESPN
 2020-21-0071,Rubin Kazan,Carl Starfelt,20,,amarelo,ESPN
-2020-21-0071,Rotor Volgograd,Armen Manucharyan,23,,amarelo,ESPN
-2020-21-0071,Rotor Volgograd,Solomon Kvirkvelia,30,,amarelo,ESPN
-2020-21-0071,Rotor Volgograd,Oleg Nikolaev,40,,amarelo,ESPN
-2020-21-0071,Rotor Volgograd,Armen Manucharyan,48,,vermelho,ESPN
+2020-21-0071,Rotor Volgograd (2016),Armen Manucharyan,23,,amarelo,ESPN
+2020-21-0071,Rotor Volgograd (2016),Solomon Kvirkvelia,30,,amarelo,ESPN
+2020-21-0071,Rotor Volgograd (2016),Oleg Nikolaev,40,,amarelo,ESPN
+2020-21-0071,Rotor Volgograd (2016),Armen Manucharyan,48,,vermelho,ESPN
 2020-21-0071,Rubin Kazan,Aleksandr Zuev,52,,amarelo,ESPN
 2020-21-0071,Rubin Kazan,Oliver Abildgaard,89,,amarelo,ESPN
 2020-21-0072,Khimki,Islambek Kuat,9,,amarelo,ESPN
@@ -14895,17 +14895,17 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0074,Arsenal Tula,Igor Gorbatenko,86,,amarelo,ESPN
 2020-21-0074,Arsenal Tula,Nikolay Zlobin,88,,amarelo,ESPN
 2020-21-0075,Ufa,Jemal Tabidze,13,,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Flamarion Jovino Filho,16,,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Cedric Gogoua,30,,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Flamarion Jovino Filho,16,,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Cedric Gogoua,30,,amarelo,ESPN
 2020-21-0075,Ufa,Konstantin Pliev,44,,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Ilya Zhigulev,45,1,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Ilya Zhigulev,45,1,amarelo,ESPN
 2020-21-0075,Ufa,Dmitri Sysuev,49,,amarelo,ESPN
 2020-21-0075,Ufa,Oleg Danchenko,52,,amarelo,ESPN
 2020-21-0075,Ufa,Azer Aliev,82,,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Oleg Aleinik,84,,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Patricio Matricardi,84,,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Kirill Kolesnichenko,90,5,amarelo,ESPN
-2020-21-0075,Rotor Volgograd,Yevgeni Pesegov,90,5,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Oleg Aleinik,84,,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Patricio Matricardi,84,,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Kirill Kolesnichenko,90,5,amarelo,ESPN
+2020-21-0075,Rotor Volgograd (2016),Yevgeni Pesegov,90,5,amarelo,ESPN
 2020-21-0076,Ural Yekaterinburg,Roman Emelyanov,40,,amarelo,ESPN
 2020-21-0076,CSKA Moscow,Hördur Magnússon,49,,vermelho,ESPN
 2020-21-0076,CSKA Moscow,Ivan Oblyakov,72,,amarelo,ESPN
@@ -14977,12 +14977,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0087,Rostov,Denis Terentjev,35,,amarelo,ESPN
 2020-21-0087,Akhmat Grozny,Anton Shvets,77,,vermelho,ESPN
 2020-21-0087,Rostov,Kento Hashimoto,82,,amarelo,ESPN
-2020-21-0088,Rotor Volgograd,Ilya Zhigulev,22,,amarelo,ESPN
+2020-21-0088,Rotor Volgograd (2016),Ilya Zhigulev,22,,amarelo,ESPN
 2020-21-0088,Tambov,Varazdat Haroyan,26,,amarelo,ESPN
-2020-21-0088,Rotor Volgograd,Sergei Makarov,34,,amarelo,ESPN
+2020-21-0088,Rotor Volgograd (2016),Sergei Makarov,34,,amarelo,ESPN
 2020-21-0088,Tambov,Valeriu Ciuperca,62,,amarelo,ESPN
 2020-21-0088,Tambov,German Onugkha,71,,amarelo,ESPN
-2020-21-0088,Rotor Volgograd,Danil Stepanov,90,,amarelo,ESPN
+2020-21-0088,Rotor Volgograd (2016),Danil Stepanov,90,,amarelo,ESPN
 2020-21-0088,Tambov,Vladimir Kabakhidze,90,1,amarelo,ESPN
 2020-21-0089,Dynamo Moscow,Ivan Ordets,28,,amarelo,ESPN
 2020-21-0089,Sochi,Ivan Miladinovic,35,,amarelo,ESPN
@@ -15002,9 +15002,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0091,Lokomotiv Moscow,Grzegorz Krychowiak,15,,amarelo,ESPN
 2020-21-0091,Lokomotiv Moscow,Vedran Corluka,71,,amarelo,ESPN
 2020-21-0091,Lokomotiv Moscow,Grzegorz Krychowiak,90,5,vermelho,ESPN
-2020-21-0091,Rotor Volgograd,Josip Condric,90,7,amarelo,ESPN
-2020-21-0091,Rotor Volgograd,Danil Stepanov,90,8,amarelo,ESPN
-2020-21-0091,Rotor Volgograd,Beka Mikeltadze,90,8,amarelo,ESPN
+2020-21-0091,Rotor Volgograd (2016),Josip Condric,90,7,amarelo,ESPN
+2020-21-0091,Rotor Volgograd (2016),Danil Stepanov,90,8,amarelo,ESPN
+2020-21-0091,Rotor Volgograd (2016),Beka Mikeltadze,90,8,amarelo,ESPN
 2020-21-0092,Rubin Kazan,Filip Uremovic,25,,amarelo,ESPN
 2020-21-0092,Zenit Saint Petersburg,Daler Kuzyaev,86,,amarelo,ESPN
 2020-21-0092,Zenit Saint Petersburg,Yaroslav Rakitskiy,90,4,amarelo,ESPN
@@ -15067,9 +15067,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0101,Zenit Saint Petersburg,Aleksandr Erokhin,37,,amarelo,ESPN
 2020-21-0101,Zenit Saint Petersburg,Yuri Zhirkov,60,,amarelo,ESPN
 2020-21-0101,Khimki,Brian Idowu,82,,amarelo,ESPN
-2020-21-0102,Rotor Volgograd,Andrés Ponce,21,,amarelo,ESPN
+2020-21-0102,Rotor Volgograd (2016),Andrés Ponce,21,,amarelo,ESPN
 2020-21-0102,CSKA Moscow,Arnór Sigurdsson,32,,amarelo,ESPN
-2020-21-0102,Rotor Volgograd,Flamarion Jovino Filho,44,,amarelo,ESPN
+2020-21-0102,Rotor Volgograd (2016),Flamarion Jovino Filho,44,,amarelo,ESPN
 2020-21-0102,CSKA Moscow,Nayair Tiknizyan,90,3,amarelo,ESPN
 2020-21-0103,Tambov,Oleksandr Kaplienko,2,,amarelo,ESPN
 2020-21-0103,Dynamo Moscow,Sebastian Szymanski,6,,amarelo,ESPN
@@ -15090,12 +15090,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0104,Ural Yekaterinburg,Vyacheslav Podberezkin,90,1,amarelo,ESPN
 2020-21-0105,Ufa,Grigori Morozov,13,,amarelo,ESPN
 2020-21-0105,Sochi,Ivan Miladinovic,79,,amarelo,ESPN
-2020-21-0106,Rotor Volgograd,Azat Bayryev,12,,amarelo,ESPN
-2020-21-0106,Rotor Volgograd,Sergei Makarov,27,,amarelo,ESPN
+2020-21-0106,Rotor Volgograd (2016),Azat Bayryev,12,,amarelo,ESPN
+2020-21-0106,Rotor Volgograd (2016),Sergei Makarov,27,,amarelo,ESPN
 2020-21-0106,Arsenal Tula,Nikolai Rasskazov,36,,amarelo,ESPN
-2020-21-0106,Rotor Volgograd,Azat Bayryev,37,,vermelho,ESPN
+2020-21-0106,Rotor Volgograd (2016),Azat Bayryev,37,,vermelho,ESPN
 2020-21-0106,Arsenal Tula,Aleksandr Dovbnya,59,,amarelo,ESPN
-2020-21-0106,Rotor Volgograd,Zuriko Davitashvili,67,,amarelo,ESPN
+2020-21-0106,Rotor Volgograd (2016),Zuriko Davitashvili,67,,amarelo,ESPN
 2020-21-0107,Akhmat Grozny,Maksim Nenakhov,33,,amarelo,ESPN
 2020-21-0107,Tambov,German Onugkha,44,,amarelo,ESPN
 2020-21-0107,Akhmat Grozny,Vladimir Iljin,82,,amarelo,ESPN
@@ -15161,12 +15161,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0117,Sochi,Artur Yusupov,80,,amarelo,ESPN
 2020-21-0117,CSKA Moscow,Adolfo Gaich,90,2,amarelo,ESPN
 2020-21-0118,Ural Yekaterinburg,Eric Bicfalvi,28,,amarelo,ESPN
-2020-21-0118,Rotor Volgograd,Danil Stepanov,32,,amarelo,ESPN
-2020-21-0118,Rotor Volgograd,Oleg Kozhemyakin,36,,amarelo,ESPN
+2020-21-0118,Rotor Volgograd (2016),Danil Stepanov,32,,amarelo,ESPN
+2020-21-0118,Rotor Volgograd (2016),Oleg Kozhemyakin,36,,amarelo,ESPN
 2020-21-0118,Ural Yekaterinburg,Ihor Kalinin,44,,amarelo,ESPN
 2020-21-0118,Ural Yekaterinburg,Branko Jovicic,54,,amarelo,ESPN
-2020-21-0118,Rotor Volgograd,Zuriko Davitashvili,62,,amarelo,ESPN
-2020-21-0118,Rotor Volgograd,Ilya Zhigulev,78,,amarelo,ESPN
+2020-21-0118,Rotor Volgograd (2016),Zuriko Davitashvili,62,,amarelo,ESPN
+2020-21-0118,Rotor Volgograd (2016),Ilya Zhigulev,78,,amarelo,ESPN
 2020-21-0118,Ural Yekaterinburg,Rafal Augustyniak,90,1,amarelo,ESPN
 2020-21-0119,Rostov,Haitam Aleesami,15,,amarelo,ESPN
 2020-21-0119,Rostov,Mathias Normann,31,,amarelo,ESPN
@@ -15209,7 +15209,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0125,Rubin Kazan,Oleg Shatov,90,1,amarelo,ESPN
 2020-21-0125,Rubin Kazan,Kirill Klimov,90,1,amarelo,ESPN
 2020-21-0125,Rubin Kazan,Silvije Begic,90,4,amarelo,ESPN
-2020-21-0126,Rotor Volgograd,Zuriko Davitashvili,12,,amarelo,ESPN
+2020-21-0126,Rotor Volgograd (2016),Zuriko Davitashvili,12,,amarelo,ESPN
 2020-21-0126,Spartak Moscow,Jordan Larsson,60,,amarelo,ESPN
 2020-21-0126,Spartak Moscow,Andrey Eshchenko,86,,amarelo,ESPN
 2020-21-0126,Spartak Moscow,Roman Zobnin,90,2,amarelo,ESPN
@@ -15229,12 +15229,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0128,Sochi,Sergei Terekhov,45,2,vermelho,ESPN
 2020-21-0128,Ural Yekaterinburg,Ilya Pomazun,90,3,amarelo,ESPN
 2020-21-0128,Sochi,Anton Zabolotny,90,4,amarelo,ESPN
-2020-21-0129,Rotor Volgograd,Andrés Ponce,16,,amarelo,ESPN
+2020-21-0129,Rotor Volgograd (2016),Andrés Ponce,16,,amarelo,ESPN
 2020-21-0129,Krasnodar,Tonny Vilhena,16,,amarelo,ESPN
 2020-21-0129,Krasnodar,Ruslan Kambolov,27,,amarelo,ESPN
-2020-21-0129,Rotor Volgograd,Andrés Ponce,30,,vermelho,ESPN
-2020-21-0129,Rotor Volgograd,Solomon Kvirkvelia,40,,amarelo,ESPN
-2020-21-0129,Rotor Volgograd,Oleg Aleinik,45,2,amarelo,ESPN
+2020-21-0129,Rotor Volgograd (2016),Andrés Ponce,30,,vermelho,ESPN
+2020-21-0129,Rotor Volgograd (2016),Solomon Kvirkvelia,40,,amarelo,ESPN
+2020-21-0129,Rotor Volgograd (2016),Oleg Aleinik,45,2,amarelo,ESPN
 2020-21-0129,Krasnodar,Aleksandr Chernikov,60,,amarelo,ESPN
 2020-21-0130,Lokomotiv Moscow,Maksim Mukhin,5,,amarelo,ESPN
 2020-21-0130,Rubin Kazan,Ivan Ignatyev,23,,amarelo,ESPN
@@ -15271,19 +15271,19 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0137,Arsenal Tula,Valeri Gromyko,90,,amarelo,ESPN
 2020-21-0137,Khimki,Brian Idowu,90,2,amarelo,ESPN
 2020-21-0138,Ufa,Vladislav Kamilov,42,,amarelo,ESPN
-2020-21-0138,Rotor Volgograd,Oleg Aleinik,43,,amarelo,ESPN
-2020-21-0138,Rotor Volgograd,Nikolay Kipiani,45,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Oleg Aleinik,43,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Nikolay Kipiani,45,,amarelo,ESPN
 2020-21-0138,Ufa,Filip Mrzljak,45,2,amarelo,ESPN
 2020-21-0138,Ufa,Dmitri Sysuev,46,,amarelo,ESPN
 2020-21-0138,Ufa,Konstantin Pliev,50,,amarelo,ESPN
-2020-21-0138,Rotor Volgograd,Beka Mikeltadze,52,,amarelo,ESPN
-2020-21-0138,Rotor Volgograd,Danil Stepanov,59,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Beka Mikeltadze,52,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Danil Stepanov,59,,amarelo,ESPN
 2020-21-0138,Ufa,Jemal Tabidze,65,,amarelo,ESPN
-2020-21-0138,Rotor Volgograd,Sergei Makarov,66,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Sergei Makarov,66,,amarelo,ESPN
 2020-21-0138,Ufa,Grigori Morozov,72,,amarelo,ESPN
 2020-21-0138,Ufa,Grigori Morozov,73,,vermelho,ESPN
-2020-21-0138,Rotor Volgograd,Zuriko Davitashvili,81,,amarelo,ESPN
-2020-21-0138,Rotor Volgograd,Flamarion Jovino Filho,84,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Zuriko Davitashvili,81,,amarelo,ESPN
+2020-21-0138,Rotor Volgograd (2016),Flamarion Jovino Filho,84,,amarelo,ESPN
 2020-21-0138,Ufa,Bojan Jokic,90,1,amarelo,ESPN
 2020-21-0139,Sochi,Emanuel Mammana,9,,amarelo,ESPN
 2020-21-0139,Sochi,Sergei Terekhov,26,,amarelo,ESPN
@@ -15320,9 +15320,9 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0144,Tambov,Maksim Valadzko,45,,amarelo,ESPN
 2020-21-0144,Tambov,Varazdat Haroyan,56,,amarelo,ESPN
 2020-21-0144,Rubin Kazan,Djordje Despotovic,56,,amarelo,ESPN
-2020-21-0145,Rotor Volgograd,Danil Stepanov,15,,amarelo,ESPN
+2020-21-0145,Rotor Volgograd (2016),Danil Stepanov,15,,amarelo,ESPN
 2020-21-0145,Arsenal Tula,Sergey Tkachev,16,,amarelo,ESPN
-2020-21-0145,Rotor Volgograd,Oleg Kozhemyakin,37,,amarelo,ESPN
+2020-21-0145,Rotor Volgograd (2016),Oleg Kozhemyakin,37,,amarelo,ESPN
 2020-21-0145,Arsenal Tula,Nikolai Rasskazov,58,,amarelo,ESPN
 2020-21-0145,Arsenal Tula,Georgi Kostadinov,73,,amarelo,ESPN
 2020-21-0145,Arsenal Tula,Abdul Mohammed,82,,amarelo,ESPN
@@ -15363,8 +15363,8 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0152,Tambov,Vladimir Kabakhidze,46,,amarelo,ESPN
 2020-21-0152,Ural Yekaterinburg,AAlexey Gerasimov,47,,amarelo,ESPN
 2020-21-0152,Tambov,Varazdat Haroyan,59,,amarelo,ESPN
-2020-21-0153,Rotor Volgograd,Azat Bayryev,9,,amarelo,ESPN
-2020-21-0153,Rotor Volgograd,Ilya Zhigulev,56,,amarelo,ESPN
+2020-21-0153,Rotor Volgograd (2016),Azat Bayryev,9,,amarelo,ESPN
+2020-21-0153,Rotor Volgograd (2016),Ilya Zhigulev,56,,amarelo,ESPN
 2020-21-0153,Tambov,Tigran Avanesyan,90,2,amarelo,ESPN
 2020-21-0154,Ufa,Vladislav Kamilov,7,,amarelo,ESPN
 2020-21-0154,Khimki,Ilya Kukharchuk,21,,amarelo,ESPN
@@ -15423,10 +15423,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0162,Sochi,Ivan Novoseltsev,84,,amarelo,ESPN
 2020-21-0162,Sochi,Nikita Burmistrov,90,4,vermelho,ESPN
 2020-21-0162,Sochi,Ibrahim Tsallagov,90,6,amarelo,ESPN
-2020-21-0163,Rotor Volgograd,Yevgeni Pesegov,31,,amarelo,ESPN
-2020-21-0163,Rotor Volgograd,Andrés Ponce,51,,amarelo,ESPN
-2020-21-0163,Rotor Volgograd,Cedric Gogoua,88,,amarelo,ESPN
-2020-21-0163,Rotor Volgograd,Ivan Maevski,90,3,amarelo,ESPN
+2020-21-0163,Rotor Volgograd (2016),Yevgeni Pesegov,31,,amarelo,ESPN
+2020-21-0163,Rotor Volgograd (2016),Andrés Ponce,51,,amarelo,ESPN
+2020-21-0163,Rotor Volgograd (2016),Cedric Gogoua,88,,amarelo,ESPN
+2020-21-0163,Rotor Volgograd (2016),Ivan Maevski,90,3,amarelo,ESPN
 2020-21-0164,Tambov,Vladislav Karapuzov,9,,amarelo,ESPN
 2020-21-0164,Dynamo Moscow,Daniil Fomin,55,,amarelo,ESPN
 2020-21-0164,Tambov,Anton Terekhov,57,,amarelo,ESPN
@@ -15492,10 +15492,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0177,Arsenal Tula,Evans Kangwa,90,1,amarelo,ESPN
 2020-21-0178,CSKA Moscow,Igor Akinfeev,45,,amarelo,ESPN
 2020-21-0178,CSKA Moscow,Ilzat Akhmetov,53,,vermelho,ESPN
-2020-21-0179,Rotor Volgograd,Ilya Zhigulev,48,,amarelo,ESPN
+2020-21-0179,Rotor Volgograd (2016),Ilya Zhigulev,48,,amarelo,ESPN
 2020-21-0179,Rostov,Danil Glebov,49,,amarelo,ESPN
 2020-21-0179,Rostov,Aleksei Kozlov,64,,amarelo,ESPN
-2020-21-0179,Rotor Volgograd,Cedric Gogoua,85,,amarelo,ESPN
+2020-21-0179,Rotor Volgograd (2016),Cedric Gogoua,85,,amarelo,ESPN
 2020-21-0180,Krasnodar,Kaio,8,,amarelo,ESPN
 2020-21-0180,Dynamo Moscow,Vyacheslav Grulev,12,,amarelo,ESPN
 2020-21-0180,Krasnodar,Kaio,18,,vermelho,ESPN
@@ -15538,13 +15538,13 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0186,Krasnodar,Ari,83,,amarelo,ESPN
 2020-21-0186,Krasnodar,Shapi Suleymanov,90,4,amarelo,ESPN
 2020-21-0187,Lokomotiv Moscow,Grzegorz Krychowiak,15,,amarelo,ESPN
-2020-21-0187,Rotor Volgograd,Cedric Gogoua,35,,amarelo,ESPN
+2020-21-0187,Rotor Volgograd (2016),Cedric Gogoua,35,,amarelo,ESPN
 2020-21-0187,Lokomotiv Moscow,Dmitri Barinov,49,,amarelo,ESPN
 2020-21-0187,Lokomotiv Moscow,Maksim Mukhin,52,,amarelo,ESPN
 2020-21-0187,Lokomotiv Moscow,Dmitri Rybchinsky,61,,amarelo,ESPN
-2020-21-0187,Rotor Volgograd,Yevgeni Pesegov,67,,amarelo,ESPN
+2020-21-0187,Rotor Volgograd (2016),Yevgeni Pesegov,67,,amarelo,ESPN
 2020-21-0187,Lokomotiv Moscow,Maciej Rybus,69,,amarelo,ESPN
-2020-21-0187,Rotor Volgograd,Sergei Makarov,71,,amarelo,ESPN
+2020-21-0187,Rotor Volgograd (2016),Sergei Makarov,71,,amarelo,ESPN
 2020-21-0188,Sochi,Christian Noboa,3,,amarelo,ESPN
 2020-21-0188,Sochi,Ibrahim Tsallagov,33,,amarelo,ESPN
 2020-21-0188,Rubin Kazan,Georgi Zotov,38,,amarelo,ESPN
@@ -15634,11 +15634,11 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0203,Lokomotiv Moscow,Stanislav Magkeev,12,,amarelo,ESPN
 2020-21-0203,Rostov,Armin Gigovic,17,,amarelo,ESPN
 2020-21-0203,Rostov,Armin Gigovic,52,,vermelho,ESPN
-2020-21-0204,Rotor Volgograd,Danil Stepanov,25,,amarelo,ESPN
-2020-21-0204,Rotor Volgograd,Nikolay Kipiani,41,,amarelo,ESPN
+2020-21-0204,Rotor Volgograd (2016),Danil Stepanov,25,,amarelo,ESPN
+2020-21-0204,Rotor Volgograd (2016),Nikolay Kipiani,41,,amarelo,ESPN
 2020-21-0204,Dynamo Moscow,Roman Evgeniev,42,,amarelo,ESPN
 2020-21-0204,Dynamo Moscow,Arsen Zakharyan,54,,amarelo,ESPN
-2020-21-0204,Rotor Volgograd,Solomon Kvirkvelia,56,,amarelo,ESPN
+2020-21-0204,Rotor Volgograd (2016),Solomon Kvirkvelia,56,,amarelo,ESPN
 2020-21-0204,Dynamo Moscow,Sergey Parshivlyuk,58,,amarelo,ESPN
 2020-21-0204,Dynamo Moscow,Clinton N'Jie,82,,amarelo,ESPN
 2020-21-0205,Tambov,Yuri Bavin,27,,amarelo,ESPN
@@ -15715,12 +15715,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0218,Krasnodar,Rémy Cabella,79,,vermelho,ESPN
 2020-21-0218,Sochi,Artur Yusupov,80,,amarelo,ESPN
 2020-21-0219,Akhmat Grozny,Lechii Sadulaev,42,,amarelo,ESPN
-2020-21-0219,Rotor Volgograd,Cedric Gogoua,50,,amarelo,ESPN
+2020-21-0219,Rotor Volgograd (2016),Cedric Gogoua,50,,amarelo,ESPN
 2020-21-0219,Akhmat Grozny,Miroslav Bogosavac,52,,amarelo,ESPN
-2020-21-0219,Rotor Volgograd,Aleksey Shchetkin,56,,amarelo,ESPN
+2020-21-0219,Rotor Volgograd (2016),Aleksey Shchetkin,56,,amarelo,ESPN
 2020-21-0219,Akhmat Grozny,Andrei Semenov,65,,amarelo,ESPN
 2020-21-0219,Akhmat Grozny,Ismael Silva Lime,67,,amarelo,ESPN
-2020-21-0219,Rotor Volgograd,Josip Condric,81,,amarelo,ESPN
+2020-21-0219,Rotor Volgograd (2016),Josip Condric,81,,amarelo,ESPN
 2020-21-0219,Akhmat Grozny,Gabriel Iancu,90,,amarelo,ESPN
 2020-21-0220,Dynamo Moscow,Sebastian Szymanski,9,,amarelo,ESPN
 2020-21-0220,Dynamo Moscow,Dmitri Skopintsev,35,,amarelo,ESPN
@@ -15755,10 +15755,10 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0225,Akhmat Grozny,Islam Alsultanov,72,,amarelo,ESPN
 2020-21-0225,Akhmat Grozny,Vladimir Iljin,77,,amarelo,ESPN
 2020-21-0225,Tambov,Aleksandr Denisov,86,,amarelo,ESPN
-2020-21-0226,Rotor Volgograd,Ilya Zhigulev,41,,amarelo,ESPN
-2020-21-0226,Rotor Volgograd,Sergei Makarov,65,,amarelo,ESPN
+2020-21-0226,Rotor Volgograd (2016),Ilya Zhigulev,41,,amarelo,ESPN
+2020-21-0226,Rotor Volgograd (2016),Sergei Makarov,65,,amarelo,ESPN
 2020-21-0226,Sochi,Miha Mevlja,66,,amarelo,ESPN
-2020-21-0226,Rotor Volgograd,Zuriko Davitashvili,84,,amarelo,ESPN
+2020-21-0226,Rotor Volgograd (2016),Zuriko Davitashvili,84,,amarelo,ESPN
 2020-21-0227,Arsenal Tula,Sergey Tkachev,28,,amarelo,ESPN
 2020-21-0227,Arsenal Tula,Sergey Tkachev,52,,vermelho,ESPN
 2020-21-0227,Rubin Kazan,Soltmurad Bakaev,54,,amarelo,ESPN
@@ -15826,12 +15826,12 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 2020-21-0237,Rostov,Kento Hashimoto,35,,amarelo,ESPN
 2020-21-0238,Rubin Kazan,Denis Makarov,20,,amarelo,ESPN
 2020-21-0238,Rubin Kazan,Oliver Abildgaard,27,,amarelo,ESPN
-2020-21-0238,Rotor Volgograd,Oleg Aleinik,28,,amarelo,ESPN
+2020-21-0238,Rotor Volgograd (2016),Oleg Aleinik,28,,amarelo,ESPN
 2020-21-0238,Rubin Kazan,Georgi Zotov,31,,amarelo,ESPN
-2020-21-0238,Rotor Volgograd,Danil Stepanov,51,,amarelo,ESPN
-2020-21-0238,Rotor Volgograd,Cedric Gogoua,66,,amarelo,ESPN
-2020-21-0238,Rotor Volgograd,Ilya Zhigulev,88,,amarelo,ESPN
-2020-21-0238,Rotor Volgograd,Sergei Makarov,90,2,amarelo,ESPN
+2020-21-0238,Rotor Volgograd (2016),Danil Stepanov,51,,amarelo,ESPN
+2020-21-0238,Rotor Volgograd (2016),Cedric Gogoua,66,,amarelo,ESPN
+2020-21-0238,Rotor Volgograd (2016),Ilya Zhigulev,88,,amarelo,ESPN
+2020-21-0238,Rotor Volgograd (2016),Sergei Makarov,90,2,amarelo,ESPN
 2020-21-0238,Rubin Kazan,Soltmurad Bakaev,90,5,amarelo,ESPN
 2020-21-0239,Zenit Saint Petersburg,Magomed Ozdoev,45,2,amarelo,ESPN
 2020-21-0240,Arsenal Tula,Gia Grigalava,52,,vermelho,ESPN

@@ -10,8 +10,10 @@ Identidade (Guilherme, 23/12/2026, identidade 1): um clube por artigo da Wikipé
 redirecionamentos (consulta de 23/12/2026): o FC Dinamo Brest (1992 a 2018) com o FC Dynamo Brest (o FK Brest de 2012
 também); o FC SKB-Lokomotiv Vitebsk e o FC Lokomotiv Vitebsk (defunct) com o FC Lokomotiv Vitebsk (1986); o FC
 Energetik-BGU Minsk com o FC SKA-1938 Minsk; o FC Rukh Brest com o Football Center Brest; o FC Granit Mikashevichi com o FC
-Mikashevichi; o FC SKVICH Minsk (o Lokomotiv Minsk de 2003 a 2008) com o FC SKVICh Minsk. Separados, por serem artigos
-diferentes: o FC Dnepr Mogilev e o FC Dnyapro Mogilev (só em 2019, depois da fusão com o Luch Minsk); o FC Vitebsk (KIM,
+Mikashevichi; o FC SKVICH Minsk (o Lokomotiv Minsk de 2003 a 2008) com o FC SKVICh Minsk. O clube de Mogilev (D-238,
+Guilherme, 26/12/2026, opção A) é um cadastro só, "Dnepr Mogilev": o FC Dnepr Mogilev (até 2018 e desde 2022) e o FC
+Dnyapro Mogilev (2019, depois da fusão com o Luch Minsk, que manteve o clube de Mogilev na 1ª divisão: RSSSF,
+witr2018.html), com "Dnyapro Mogilev" como nome da época em 2019. Separados, por serem artigos diferentes: o FC Vitebsk (KIM,
 Dvina, Lokomotiv-96, Lokomotiv) e o FC Lokomotiv Vitebsk (1986); o FC Vitebsk e o FC Maxline Vitebsk (o ML Vitebsk,
 campeão de 2025 e 2026); o FC Bobruisk (Traktor, Fandok) e o FC Belshina Bobruisk (Shinnik); o FC Dinamo-93 Minsk (o
 Belarus Minsk de 1992/93) e o FC Dinamo Minsk; o FC Torpedo Minsk e o FC Torpedo Mogilev. O MTZ-RIPA e o Partizan são o
@@ -20,8 +22,7 @@ mesmo artigo (FC Partizan Minsk), como o MPKC e o Slavia Mozyr.
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF escreve em russo
 transliterado até 1999, "Dinamo Mi", "Lok 96", "Torpedo Mo", e depois em bielorrusso: "Dynama Mensk", "Tarpeda Zhodzina",
 "Lakamatyu-96", "Nyoman Hrodna" e, desde 2018, no alfabeto latino bielorrusso, "Šachcior", "BielŠyna", "Pramień" (o
-Luch), "Islač", "Viciebsk"). "Lokomotiv Vitebsk", "Lakamatyu", "Dniapro" e "Tarpeda" mudam de clube com a temporada
-(esd).
+Luch), "Islač", "Viciebsk"). "Lokomotiv Vitebsk", "Lakamatyu" e "Tarpeda" mudam de clube com a temporada (esd).
 """
 from __future__ import annotations
 
@@ -32,7 +33,7 @@ CLUBES: dict[str, list] = {
     "Arsenal Dzerzhinsk": ["Dzerzhinsk", "BLR"], "Ataka Minsk": ["Minsk", "BLR"], "BATE Borisov": ["Borisov", "BLR"],
     "Baranovichi": ["Baranovichi", "BLR"], "Belshina Bobruisk": ["Bobruisk", "BLR"], "Bobruisk": ["Bobruisk", "BLR"],
     "Darida Minsk Raion": ["Minsk Raion", "BLR"], "Dinamo Minsk": ["Minsk", "BLR"], "Dinamo-93 Minsk": ["Minsk", "BLR"],
-    "Dnepr Mogilev": ["Mogilev", "BLR"], "Dnyapro Mogilev": ["Mogilev", "BLR"], "Dynamo Brest": ["Brest", "BLR"],
+    "Dnepr Mogilev": ["Mogilev", "BLR"], "Dynamo Brest": ["Brest", "BLR"],
     "Football Center Brest": ["Brest", "BLR"], "Gomel": ["Gomel", "BLR"], "Gorodeya": ["Gorodeya", "BLR"],
     "Isloch Minsk Raion": ["Minsk Raion", "BLR"], "Kommunalnik Slonim": ["Slonim", "BLR"],
     "Krumkachy Minsk": ["Minsk", "BLR"], "Lida": ["Lida", "BLR"], "Lokomotiv Vitebsk": ["Vitebsk", "BLR"],
@@ -53,7 +54,7 @@ LINKS = {
     "FC Baranovichi": "Baranovichi", "FC Belshina Bobruisk": "Belshina Bobruisk", "FC Bobruisk": "Bobruisk",
     "FC Darida Minsk Raion": "Darida Minsk Raion", "FC Dinamo Brest": "Dynamo Brest", "FC Dynamo Brest": "Dynamo Brest",
     "FC Dinamo Minsk": "Dinamo Minsk", "FC Dinamo-93 Minsk": "Dinamo-93 Minsk", "FC Dnepr Mogilev": "Dnepr Mogilev",
-    "FC Dnyapro Mogilev": "Dnyapro Mogilev", "FC Energetik-BGU Minsk": "SKA-1938 Minsk", "FC SKA-1938 Minsk": "SKA-1938 Minsk",
+    "FC Dnyapro Mogilev": "Dnepr Mogilev", "FC Energetik-BGU Minsk": "SKA-1938 Minsk", "FC SKA-1938 Minsk": "SKA-1938 Minsk",
     "FC Gomel": "Gomel", "FC Gorodeya": "Gorodeya", "FC Granit Mikashevichi": "Mikashevichi", "FC Mikashevichi": "Mikashevichi",
     "FC Isloch Minsk Raion": "Isloch Minsk Raion", "FC Kommunalnik Slonim": "Kommunalnik Slonim",
     "FC Krumkachy Minsk": "Krumkachy Minsk", "FC Lida": "Lida", "FC Lokomotiv Vitebsk (1986)": "Lokomotiv Vitebsk",
@@ -162,8 +163,7 @@ def link(alvo: str | None, nome: str | None = None, temporada: str | None = None
 def esd(nome: str, temporada: str | None = None) -> str | None:
     """O nome das fontes sem link. Os que mudam de clube com a temporada: "Lokomotiv Vitebsk" é o Lokomotiv (1986) até
     1994/95 e o FC Vitebsk depois; "Lakamatyu" sozinho é o FC Vitebsk (Lokomotiv-96) em 1999 a 2002 e 2004 e o SKVICh
-    (Lokomotiv Minsk) em 2003, 2005, 2006 e 2008; "Dniapro"/"Dnyapro" é o FC Dnyapro Mogilev em 2019 e o FC Dnepr Mogilev
-    nos outros anos."""
+    (Lokomotiv Minsk) em 2003, 2005, 2006 e 2008. ("Dniapro"/"Dnyapro" é sempre o Dnepr Mogilev: D-238, 26/12/2026.)"""
     n = _normal(nome)
     a = int(temporada[:4]) if temporada else None
     c = None
@@ -175,16 +175,11 @@ def esd(nome: str, temporada: str | None = None) -> str | None:
         c = "Lokomotiv Vitebsk" if a and a < 1996 else "Vitebsk"
     if re.fullmatch(r"(lakamatyu|lyakamatyu)", n) and a:
         c = "Vitebsk" if a in (1999, 2000, 2001, 2002, 2004) else "SKVICh Minsk"
-    if c == "Dnepr Mogilev" and a == 2019:
-        c = "Dnyapro Mogilev"
     return c if c in CLUBES else None
 
 
 def ogol(codigo: str, temporada: str | None = None) -> str | None:
-    c = OGOL.get(str(codigo))
-    if c == "Dnepr Mogilev" and temporada and temporada[:4] == "2019":
-        return "Dnyapro Mogilev"
-    return c
+    return OGOL.get(str(codigo))
 
 
 def familia(chave: str) -> list[str]:

@@ -140,7 +140,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Valmiera: 1
 - ASK: 1
 
-**Rebaixamentos:** 52 no total; quem mais caiu: Starts (2), Augšdaugavas NSS (2), Jūrnieks (2), Auda (2), Olimps (2).
+**Rebaixamentos:** 48 no total; quem mais caiu: Augšdaugavas NSS (2), Jūrnieks (2), Auda (2), Olimps (2), Starts (1).
 
 **Punições em pontos:**
 
@@ -173,7 +173,16 @@ Registradas em `coleta/lva-1/importar.py`; cada uma também aparece no relatóri
 - **2020 · Jelgava:** sem licença para 2021 (RSSSF, let2021.html: "FK Jelgava were denied a license")
 - **2021 · Noah Jurmala:** desistiu depois de 14 jogos, com os outros dados por W.O. de 0-3 (RSSSF, let2021.html: "they withdrew after playing 14 matches and had all others awarded 0-3 losses against them"); a desistência não é queda em campo (D-18)
 - **2024 · Valmiera:** 9 pontos a menos por quebra das regras de licença e sem licença para 2025: rebaixado à força para a 3ª divisão, o que salvou o FS Jelgava (RSSSF, let2024.html: "denied a license of the 2025 season and forcibly relegated to the third level; because of that, FS Jelgava were reprieved from relegation"); o rebaixamento à força não é queda em campo (D-18)
+- **1994 · Pārdaugava:** 6º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da temporada (Wikipédia: "Dissolved after the season")
+- **1994 · Gemma:** 10º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da temporada (Wikipédia: "Dissolved after the season")
+- **1996 · Starts:** 6º, no grupo do título (a zona de queda era o grupo B: o 9º na barragem e o 10º rebaixado): não cumpriu as exigências da federação para a Virslīga e jogou a Pirmā līga de 1997 (RSSSF, let97.html: "like Starts, Jurnieks could not fulfill all requirements that the LFF imposes on Virsliga clubs, and therefore both will play in the Pirma liga in 1997")
+- **1997 · Lokomotīve Daugavpils:** 8º de 9, fora da zona de queda (a RSSSF, let97.html, risca a linha depois do 8º): desistiu da Virslīga de 1998 e o FK Rēzekne ficou na liga (RSSSF, let97.html: "after the season, Universitate and Lokomotive withdrew from the Virsliga 1998, and FK Rezekne retained its first division status"; let98.html: "Lokomotive do not exist anymore due to financial problems")
 - **1936 · V Kuze:** jogou a temporada seguinte (1937/38) e desistiu depois de 7 rodadas (RSSSF, lethist.html: "V. Kuze withdrew after 7 rounds"): não caiu em 1936
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **1997 · Blāzma:** o Universitāte e o Lokomotīve desistiram de 1998 (RSSSF, let97.html: "FK Rezekne retained its first division status")
+- **2024 · FS Jelgava:** o Valmiera ficou sem licença para 2025 (RSSSF, let2024.html: "because of that, FS Jelgava were reprieved from relegation")
 
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
@@ -213,8 +222,9 @@ Registradas em `coleta/lva-1/importar.py`; cada uma também aparece no relatóri
 
 - Base: o ogol desde 2005, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF como voto. De 1992 a 2004 e nos grupos finais de 2008 (o ogol só tem a 1ª fase), a base é a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (casar_rsssf). De 2005 a 2007, a rodada vem da RSSSF, porque a do ogol vai só de 1 a 12. 1991 sai das matrizes da RSSSF (montar_1991). De 1922 a 1939/40 saem as tabelas e, em 7 temporadas, os jogos do kazhe.lv (montar_antigas, jogos_kazhe, coleta/lva-1/kazhe.py). 2 pontos até 1994, 3 desde 1995.
 - Correções com fonte. ogol: 2 placares de Tukums x Liepāja em 2022; 6 datas (2009 e a 12ª rodada de 2013); 5 mandos (2009 e 2013); 2 placares do ogol mantidos contra a matriz em 2014 (PLACAR_OGOL_CERTO); o W.O. de 0-3 do Riga FC x RFS na última rodada de 2026; os W.O. do Dinaburg excluído em 2009. Matriz: o 3º turno do Skonto em 1997 estava em colunas trocadas (CORRIGE_PAR_MATRIZ); os links do Daugava e do Universitāte de 1997 foram corrigidos. Anulados (n/p, o clube no fim e sem números): Gulbene 2015, Babīte 2017, Ventspils 2021.
-- Não caíram (D-18): VEF 1994 (fusão no DAG Liepāja), Interskonto 1994 (sem motivo nas fontes), Universitāte 1997, LU/Daugava 1998, PFK/Daugava 2002, Gauja 2003, Daugava Daugavpils, FK Rīga e Vindava em 2008, Dinaburg 2009 (excluído), Blāzma 2010, Metalurgs 2013, os dois Daugava de 2014 (excluídos), Skonto 2015, Jelgava 2020, Noah 2021, Spartaks 2022 e Valmiera 2024 (rebaixado à força). Antes da guerra: V Kuze 1936. Identidade: o Olimpija Liepāja de 1990 a 1993 é o Liepājas Metalurgs; o Interskonto, o Skonto/Metāls e o Ķīmiķis ficam à parte (NOME_TEMPORADA); o ogol usa um só código para dois clubes em 5 casos (OGOL_TEMPORADA).
+- Não caíram (D-18): VEF 1994 (fusão no DAG Liepāja), Interskonto 1994 (sem motivo nas fontes), Pārdaugava e Gemma 1994 (dissolvidos depois da temporada, 6º e 10º, fora da zona: Wikipédia 'Dissolved after the season'), Starts 1996 (6º, no grupo do título: não cumpriu as exigências da LFF, let97.html), Universitāte 1997, Lokomotīve 1997 (8º, fora da zona: desistiu da Virslīga de 1998, let97.html), LU/Daugava 1998, PFK/Daugava 2002, Gauja 2003, Daugava Daugavpils, FK Rīga e Vindava em 2008, Dinaburg 2009 (excluído), Blāzma 2010, Metalurgs 2013, os dois Daugava de 2014 (excluídos), Skonto 2015, Jelgava 2020, Noah 2021, Spartaks 2022 e Valmiera 2024 (rebaixado à força). Readmitidos (D-18 d, 26/12/2026): o FK Rēzekne (Blāzma) em 1997 e o FS Jelgava em 2024. Antes da guerra: V Kuze 1936. Identidade: o Olimpija Liepāja de 1990 a 1993 é o Liepājas Metalurgs; o Interskonto, o Skonto/Metāls e o Ķīmiķis ficam à parte (NOME_TEMPORADA); o ogol usa um só código para dois clubes em 5 casos (OGOL_TEMPORADA).
 - Ajustes de 25/12/2026, antes da 1ª revisão. Os jogos do kazhe.lv entram só onde a matriz fecha, clube a clube, com a tabela publicada. Os autores dos gols das rodadas da RSSSF saem por coleta/lva-1/rsssf_autores.py, que o ltu-1 também usa; em 1997 o formato é entre parênteses. Também entram a D-228 e a data dos jogos do ogol com a hora desconhecida pela RSSSF (data_hora_desconhecida). Os pedaços de autores que iam para a observação como nota da RSSSF (76 jogos de 1999 a 2001) saíram. Os 3 jogos com autores da RSSSF que não fecham ficam sem autores, com aviso no relatório.
+- Nomes de época (D-03; parecer de 26/12/2026, item 6): o EPOCAS, antes vazio, sai da função comum (epocas_d03, com epocas.faixas), pelos nomes das tabelas da Wikipédia de cada temporada, sem a cidade do começo do nome de exibição. São 16 clubes, por exemplo Vairogs e FK Rēzekne (Blāzma), Auseklis e Vilan-D (Dinaburg), DAG-Liepāja e Baltika (Liepājas Metalurgs), Vidus, Amstrig e LU-Daugava (Torpedo Rīga) e Valmiera Glass ViA. 5 formas curtas ou siglas ficam em EPOCAS_IGNORAR (Daugavpils, Tukums, Rīgas FK, Rīgas FS, US).
 
 ## 10. Arquivos
 

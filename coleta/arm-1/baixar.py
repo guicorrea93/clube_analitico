@@ -5,11 +5,13 @@ Fontes (cada uma numa pasta de data/coleta/arm-1/):
          está no seletor). Páginas em data/cache/ogol-arm-1/. Inclui 2026/27 (para saber quem caiu em 2025/26).
   rsssf  RSSSF: campeões (tablesa/armechamp.html), artilheiros (armetops.html) e a página de cada temporada
          (tablesa/arme92.html ... arme09.html, arme95/arme96/arme97/arme97b para 1995 a 1997, arme2010.html ...).
+  tm     transfermarkt: o calendário de cada temporada desde 2007 (data/coleta/arm-1/transfermarkt/calendario.csv; páginas
+         em data/cache/tm-arm-1/), para as datas por duas fontes (revisão de 26/12/2026).
   wiki   Wikipédia em inglês: artigo de cada temporada ("1992 Armenian Premier League", "2012–13 Armenian Premier
          League"), com os modelos de tabela, e o artigo da liga ("Armenian Premier League", com os campeões).
 A ESPN ("arm.1" não responde) e o football-data não têm a liga armênia.
 
-Uso: python coleta/arm-1/baixar.py ogol rsssf wiki
+Uso: python coleta/arm-1/baixar.py ogol rsssf wiki tm
 """
 from __future__ import annotations
 
@@ -96,6 +98,44 @@ def ogol(faixa: str | None = None) -> None:
         js = calendario(ed_comp[r], int(r[:4]), cache)
         arq.write_text(json.dumps(js, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"ogol {t}: {len(js)} jogos, {sum(1 for j in js if j['rodada'])} com rodada", flush=True)
+
+
+def tm() -> None:
+    """transfermarkt (revisão de 26/12/2026, item 8 do parecer; ARM1-009, ARM1-010): o calendário de cada temporada desde
+    2007 (gesamtspielplan, wettbewerb ARM1, saison_id = o ano de início) em data/cache/tm-arm-1/<ano>.html (as páginas de
+    2007 a 2025 são as que a revisão baixou em 25/12/2026, data/cache/revisao/ARM1/tm_<ano>.html) e o resumo que o
+    importador lê, data/coleta/arm-1/transfermarkt/calendario.csv (temporada, id, data, mandante e visitante como o tm
+    escreve, gols). Para as datas por duas fontes (datas.py: o transfermarkt e a RSSSF contra o ogol)."""
+    import csv
+    import transfermarkt
+    cache = CACHE / "tm-arm-1"
+    linhas = []
+    for t in TEMPORADAS:
+        if int(t[:4]) < OGOL_DESDE_ANO:
+            continue
+        ano = TM_SAISON.get(t, int(t[:4]))
+        b = pegar(f"https://www.transfermarkt.com/premier-league/gesamtspielplan/wettbewerb/ARM1/saison_id/{ano}",
+                  cache / f"{ano}.html", espera=4.0)
+        if not b:
+            print(f"transfermarkt {t}: sem página", flush=True)
+            continue
+        cal = transfermarkt.calendario(b.decode("utf-8", "replace"))
+        linhas += [{"temporada": t, "id": x["id"], "data": x["data"] or "", "mandante": x["m"], "visitante": x["v"],
+                    "gols_mandante": x["gm"], "gols_visitante": x["gv"]} for x in cal]
+        print(f"transfermarkt {t}: {len(cal)} jogos", flush=True)
+    arq = DADOS / "transfermarkt" / "calendario.csv"
+    arq.parent.mkdir(parents=True, exist_ok=True)
+    with open(arq, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["temporada", "id", "data", "mandante", "visitante", "gols_mandante",
+                                          "gols_visitante"])
+        w.writeheader()
+        w.writerows(linhas)
+
+
+OGOL_DESDE_ANO = 2007   # (o transfermarkt tem a liga armênia jogo a jogo desde 2007; antes, as páginas vêm vazias)
+# o saison_id do transfermarkt nos anos civis de 2007 e 2008 é o ano anterior (a página 2006 traz os 24 jogos que ele tem
+# de 2007; a 2007, os de 2008; as páginas 2008 e 2009 trazem as duas os de 2009); depois, o ano de início
+TM_SAISON = {"2007": 2006, "2008": 2007}
 
 
 if __name__ == "__main__":

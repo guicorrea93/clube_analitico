@@ -315,6 +315,7 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - Dinamo București x Politehnica Timișoara (1953-05-17): fica Politehnica Timișoara 2-4 Dinamo București (mando da matriz da Wikipédia); o ogol dá Dinamo București 4-2 Politehnica Timișoara
 - CS Târgu Mureș x CA Câmpulung Moldovenesc (1953-05-17): fica CA Câmpulung Moldovenesc 0-1 CS Târgu Mureș (mando da matriz da Wikipédia); o ogol dá CS Târgu Mureș 1-0 CA Câmpulung Moldovenesc
 - placar diferente na matriz da Wikipédia — FCSB x Dinamo Brașov: ogol 0-0, 1-0; Wikipédia 0-0
+- CA Câmpulung Moldovenesc não está na temporada seguinte, mas não caiu: dissolvido no verão de 1953, depois do 1º turno (Wikipédia: "CA Câmpulung Moldovenesc was disbanded in the summer of 1953, after the first part of the season")
 
 ### 1954
 
@@ -569,6 +570,8 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 - CFR Cluj x Farul Constanța (2006-06-07): fica 3-0 pela matriz da Wikipédia; o ogol dá 2-1, que fecha pior com as tabelas
 - tabela da RSSSF x jogos — Sportul Studențesc tabela [30, 17, 5, 8, 54, 35, 56] jogos [30, 17, 5, 8, 54, 35, 55] (a tabela da Wikipédia fecha com os jogos)
+- Sportul Studențesc não está na temporada seguinte, mas não caiu: impedido de jogar 2006/07 por não cumprir os requisitos da licença, 4º colocado; o Pandurii, 15º, ficou na Liga I (Wikipédia: "was denied the right to participate ... because it failed to meet the licensing requirements")
+- rebaixados (FCM Bacău) diferentes da marca da Wikipédia (FCM Bacău, Sportul Studențesc)
 - hora do ogol que passa da meia-noite no horário de Bucareste (a marca de hora desconhecida do ogol), fica sem hora: 11 jogos
 
 ### 2006/07
@@ -594,11 +597,16 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 ### 2009/10
 
 - Rapid București x Politehnica Timișoara (2010-03-05): WO no ogol; fica 0-3 pela matriz da Wikipédia
+- Internațional Curtea de Argeș não está na temporada seguinte, mas não caiu: licença negada para 2010/11, 12º colocado; o Pandurii, o melhor dos rebaixados, ficou (Wikipédia: "Internațional were denied a licence for the 2010–11 season")
+- rebaixados (Ceahlăul Piatra Neamț, Politehnica Iași, Unirea Alba Iulia) diferentes da marca da Wikipédia (Ceahlăul Piatra Neamț, Internațional Curtea de Argeș, Politehnica Iași, Unirea Alba Iulia)
 
 ### 2010/11
 
 - placar diferente na matriz da Wikipédia — FC U Craiova 1948 x Gaz Metan Mediaș: ogol 1-2; Wikipédia 2-1
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['ASA 2013 Târgu Mureș', 'Astra Giurgiu'])
+- Politehnica Timișoara não está na temporada seguinte, mas não caiu: licença negada para 2011/12 pelas dívidas, 2º colocado (Wikipédia: "Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt")
+- Gloria Bistrița não está na temporada seguinte, mas não caiu: licença negada para 2011/12 pelas dívidas, 14º colocado, fora da zona (Wikipédia: "Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt")
+- rebaixados (FC U Craiova 1948, Unirea Urziceni, Victoria Brănești) diferentes da marca da Wikipédia (FC U Craiova 1948, Gloria Bistrița, Politehnica Timișoara, Unirea Urziceni, Victoria Brănești)
 - hora do ogol que cai antes das 08:00 ou depois das 22:59 no horário local (a marca de hora desconhecida do ogol), fica sem hora: Gloria Bistrița x Pandurii Târgu Jiu (2010-08-13, 17:00 no ogol)
 
 ### 2011/12
@@ -609,6 +617,8 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 
 - jogo do ogol fora do pacote: Rapid București 2-1 Concordia Chiajna de 13/07/2013, que o ogol põe na liga de 2012/13 (fase "POff", com prorrogação): não está na Wikipédia nem na RSSSF, e as tabelas contam 34 jogos de cada clube
 - football-data — Rapid București x Concordia Chiajna (2013-07-13): ogol 0-0, football-data 1-1
+- Rapid București não está na temporada seguinte, mas não caiu: licença negada para 2013/14, 8º colocado; o Concordia Chiajna, 15º, ficou (Wikipédia: "Rapid did not obtain a licence for the 2013–14 season, therefore Concordia Chiajna were spared from relegation")
+- rebaixados (Gloria Bistrița, Politehnica Iași (2010), Turnu Severin) diferentes da marca da Wikipédia (Gloria Bistrița, Politehnica Iași (2010), Rapid București, Turnu Severin)
 - 5 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Astra Giurgiu x Dinamo București (2012-09-02: football-data 17:00, ogol 18:00; fica 17:00); CFR Cluj x Petrolul Ploiești (2012-09-02: football-data 20:50, ogol 22:00; fica 20:50); FCSB x Oțelul Galați (2012-09-02: football-data 18:55, ogol 20:00; fica 18:55); FCSB x Astra Giurgiu (2012-12-10: football-data 20:30, ogol 19:00; fica 20:30); Politehnica Iași (2010) x FC Vaslui (2013-05-30: football-data 18:00, ogol 20:30; fica 18:00)
 
 ### 2013/14
@@ -616,6 +626,8 @@ Gerado por `python coleta/rou-1/importar.py`. Pacote em `data/coleta/rou-1/pacot
 - placar diferente na matriz da Wikipédia — Petrolul Ploiești x Concordia Chiajna: ogol 2-0; Wikipédia 3-0
 - placar diferente na matriz da Wikipédia — Petrolul Ploiești x Corona Brașov: ogol 3-0; Wikipédia 2-0
 - placar diferente na matriz da Wikipédia — FC Vaslui x Concordia Chiajna: ogol 0-0; Wikipédia 1-0
+- FC Vaslui não está na temporada seguinte, mas não caiu: licença negada para 2014/15 por razões financeiras, 6º colocado (Wikipédia: "Vaslui did not receive a license for financial reasons")
+- rebaixados (ACS Poli Timișoara, Corona Brașov, Săgeata Năvodari) diferentes da marca da Wikipédia (ACS Poli Timișoara, Corona Brașov, FC Vaslui, Săgeata Năvodari)
 - 19 jogos com a hora do football-data diferente da do ogol (fica a do football-data, PE-57): Ceahlăul Piatra Neamț x Pandurii Târgu Jiu (2013-08-11: football-data 19:00, ogol 17:00; fica 19:00); CFR Cluj x Pandurii Târgu Jiu (2013-09-22: football-data 19:30, ogol 20:30; fica 19:30); Concordia Chiajna x Astra Giurgiu (2013-10-05: football-data 17:00, ogol 19:00; fica 17:00); Corona Brașov x FC Vaslui (2013-10-18: football-data 19:45, ogol 20:30; fica 19:45); Concordia Chiajna x FC Vaslui (2013-12-13: football-data 17:30, ogol 18:30; fica 17:30); e mais 14
 
 ### 2014/15

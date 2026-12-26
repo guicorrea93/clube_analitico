@@ -1,0 +1,1442 @@
+[
+{
+"id": "3163805",
+"data": "2019-03-01",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3163806",
+"data": "2019-03-02",
+"gm": 4,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3163807",
+"data": "2019-03-02",
+"gm": 3,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3163808",
+"data": "2019-03-03",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3163809",
+"data": "2019-03-03",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3164005",
+"data": "2019-03-05",
+"gm": 1,
+"gv": 3,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3164006",
+"data": "2019-03-05",
+"gm": 0,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3164007",
+"data": "2019-03-06",
+"gm": 2,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3164008",
+"data": "2019-03-06",
+"gm": 0,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3164009",
+"data": "2019-03-06",
+"gm": 1,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "FC Dila Gori"
+},
+{
+"id": "3167672",
+"data": "2019-03-09",
+"gm": 0,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3167674",
+"data": "2019-03-10",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Rustavi"
+},
+{
+"id": "3167673",
+"data": "2019-03-10",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3167675",
+"data": "2019-03-11",
+"gm": 1,
+"gv": 1,
+"m": "WIT Georgia Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3168492",
+"data": "2019-03-11",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3168336",
+"data": "2019-03-15",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3168337",
+"data": "2019-03-16",
+"gm": 1,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3168338",
+"data": "2019-03-16",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3168339",
+"data": "2019-03-17",
+"gm": 1,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3168340",
+"data": "2019-03-17",
+"gm": 0,
+"gv": 4,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3168341",
+"data": "2019-03-30",
+"gm": 5,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3168342",
+"data": "2019-03-30",
+"gm": 3,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3168343",
+"data": "2019-03-30",
+"gm": 0,
+"gv": 1,
+"m": "WIT Georgia Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3168344",
+"data": "2019-03-31",
+"gm": 2,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3168345",
+"data": "2019-03-31",
+"gm": 4,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3174296",
+"data": "2019-04-02",
+"gm": 0,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3174295",
+"data": "2019-04-02",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3174294",
+"data": "2019-04-03",
+"gm": 0,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3174293",
+"data": "2019-04-03",
+"gm": 1,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3174292",
+"data": "2019-04-03",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3174297",
+"data": "2019-04-06",
+"gm": 1,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3174298",
+"data": "2019-04-07",
+"gm": 2,
+"gv": 4,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3174299",
+"data": "2019-04-07",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3174300",
+"data": "2019-04-07",
+"gm": 0,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3174301",
+"data": "2019-04-08",
+"gm": 0,
+"gv": 3,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3176502",
+"data": "2019-04-12",
+"gm": 1,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3176503",
+"data": "2019-04-12",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3176504",
+"data": "2019-04-13",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3176505",
+"data": "2019-04-13",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3176506",
+"data": "2019-04-13",
+"gm": 2,
+"gv": 3,
+"m": "FC Saburtalo",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3176507",
+"data": "2019-04-20",
+"gm": 2,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3176508",
+"data": "2019-04-20",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Rustavi"
+},
+{
+"id": "3176509",
+"data": "2019-04-20",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3176510",
+"data": "2019-04-21",
+"gm": 0,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3176511",
+"data": "2019-04-21",
+"gm": 1,
+"gv": 0,
+"m": "WIT Georgia Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3179719",
+"data": "2019-04-24",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3179720",
+"data": "2019-04-24",
+"gm": 4,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3179721",
+"data": "2019-04-25",
+"gm": 2,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3179722",
+"data": "2019-04-25",
+"gm": 2,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3179723",
+"data": "2019-04-25",
+"gm": 0,
+"gv": 1,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3181529",
+"data": "2019-05-04",
+"gm": 2,
+"gv": 3,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3181528",
+"data": "2019-05-04",
+"gm": 3,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3181527",
+"data": "2019-05-04",
+"gm": 5,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3181530",
+"data": "2019-05-05",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3181531",
+"data": "2019-05-05",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3184692",
+"data": "2019-05-10",
+"gm": 1,
+"gv": 3,
+"m": "FC Locomotive Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3184693",
+"data": "2019-05-10",
+"gm": 3,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3184695",
+"data": "2019-05-11",
+"gm": 2,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3184696",
+"data": "2019-05-11",
+"gm": 1,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3184694",
+"data": "2019-05-11",
+"gm": 3,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3187423",
+"data": "2019-05-14",
+"gm": 2,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3187424",
+"data": "2019-05-14",
+"gm": 0,
+"gv": 1,
+"m": "WIT Georgia Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3187425",
+"data": "2019-05-15",
+"gm": 0,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Rustavi"
+},
+{
+"id": "3187427",
+"data": "2019-05-15",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3187426",
+"data": "2019-05-15",
+"gm": 1,
+"gv": 3,
+"m": "Dinamo Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3188290",
+"data": "2019-05-19",
+"gm": 0,
+"gv": 5,
+"m": "Sioni Bolnisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3188291",
+"data": "2019-05-19",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3188292",
+"data": "2019-05-19",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3188293",
+"data": "2019-05-20",
+"gm": 2,
+"gv": 4,
+"m": "FC Rustavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3188294",
+"data": "2019-05-20",
+"gm": 2,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3189597",
+"data": "2019-05-23",
+"gm": 1,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3189598",
+"data": "2019-05-23",
+"gm": 0,
+"gv": 3,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3189601",
+"data": "2019-05-24",
+"gm": 3,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3189599",
+"data": "2019-05-24",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3189600",
+"data": "2019-05-24",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "3190288",
+"data": "2019-05-28",
+"gm": 3,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3190289",
+"data": "2019-05-28",
+"gm": 0,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3190290",
+"data": "2019-05-28",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3190291",
+"data": "2019-05-29",
+"gm": 2,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3190292",
+"data": "2019-05-29",
+"gm": 5,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3192291",
+"data": "2019-06-01",
+"gm": 2,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3192292",
+"data": "2019-06-01",
+"gm": 3,
+"gv": 0,
+"m": "WIT Georgia Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3192293",
+"data": "2019-06-02",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3192294",
+"data": "2019-06-02",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Rustavi"
+},
+{
+"id": "3192295",
+"data": "2019-06-02",
+"gm": 0,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Saburtalo"
+},
+{
+"id": "3195679",
+"data": "2019-06-14",
+"gm": 2,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3195680",
+"data": "2019-06-14",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3195681",
+"data": "2019-06-15",
+"gm": 5,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3195682",
+"data": "2019-06-15",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3195683",
+"data": "2019-06-16",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3199239",
+"data": "2019-06-22",
+"gm": 7,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3199240",
+"data": "2019-06-22",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3199241",
+"data": "2019-06-22",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3199242",
+"data": "2019-06-23",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3199243",
+"data": "2019-06-23",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3199347",
+"data": "2019-06-25",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3199348",
+"data": "2019-06-25",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3199349",
+"data": "2019-06-26",
+"gm": 4,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "FC Dila Gori"
+},
+{
+"id": "3199350",
+"data": "2019-06-27",
+"gm": 0,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3199351",
+"data": "2019-06-27",
+"gm": 1,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3199244",
+"data": "2019-07-02",
+"gm": 0,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3199245",
+"data": "2019-07-02",
+"gm": 0,
+"gv": 0,
+"m": "WIT Georgia Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3199246",
+"data": "2019-07-02",
+"gm": 2,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "FC Rustavi"
+},
+{
+"id": "3199247",
+"data": "2019-07-03",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3199248",
+"data": "2019-07-03",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3224002",
+"data": "2019-08-03",
+"gm": 1,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3224003",
+"data": "2019-08-04",
+"gm": 0,
+"gv": 6,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3224004",
+"data": "2019-08-04",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3224005",
+"data": "2019-08-06",
+"gm": 1,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3224006",
+"data": "2019-09-16",
+"gm": 1,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3240362",
+"data": "2019-08-10",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3240363",
+"data": "2019-08-10",
+"gm": 0,
+"gv": 3,
+"m": "WIT Georgia Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3240360",
+"data": "2019-08-11",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3240361",
+"data": "2019-08-11",
+"gm": 2,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3240364",
+"data": "2019-10-02",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3244555",
+"data": "2019-08-16",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3244556",
+"data": "2019-08-17",
+"gm": 2,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3244557",
+"data": "2019-08-17",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3244558",
+"data": "2019-08-20",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3244559",
+"data": "2019-08-20",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3249221",
+"data": "2019-08-23",
+"gm": 0,
+"gv": 4,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3249222",
+"data": "2019-08-24",
+"gm": 3,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3249223",
+"data": "2019-08-24",
+"gm": 2,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3249224",
+"data": "2019-08-25",
+"gm": 0,
+"gv": 0,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3249225",
+"data": "2019-08-25",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3249226",
+"data": "2019-08-29",
+"gm": 5,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3249227",
+"data": "2019-08-30",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3249228",
+"data": "2019-08-31",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3249229",
+"data": "2019-08-31",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3249230",
+"data": "2019-09-01",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3259539",
+"data": "2019-09-12",
+"gm": 1,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3259540",
+"data": "2019-09-12",
+"gm": 1,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3259542",
+"data": "2019-09-14",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3259541",
+"data": "2019-09-14",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Rustavi"
+},
+{
+"id": "3259543",
+"data": "2019-09-15",
+"gm": 0,
+"gv": 3,
+"m": "WIT Georgia Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3262045",
+"data": "2019-09-20",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3262047",
+"data": "2019-09-20",
+"gm": 2,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3262046",
+"data": "2019-09-20",
+"gm": 2,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3262048",
+"data": "2019-09-21",
+"gm": 0,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3262049",
+"data": "2019-09-21",
+"gm": 0,
+"gv": 2,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3264840",
+"data": "2019-09-28",
+"gm": 4,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3264841",
+"data": "2019-09-28",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3264842",
+"data": "2019-09-29",
+"gm": 1,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3264843",
+"data": "2019-09-29",
+"gm": 0,
+"gv": 0,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3264844",
+"data": "2019-09-29",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3266089",
+"data": "2019-10-05",
+"gm": 0,
+"gv": 4,
+"m": "Sioni Bolnisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3266090",
+"data": "2019-10-05",
+"gm": 2,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3266092",
+"data": "2019-10-06",
+"gm": 0,
+"gv": 3,
+"m": "FC Rustavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3266091",
+"data": "2019-10-06",
+"gm": 2,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3266093",
+"data": "2019-10-06",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3266094",
+"data": "2019-10-19",
+"gm": 0,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3266095",
+"data": "2019-10-19",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3266096",
+"data": "2019-10-20",
+"gm": 3,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "FC Rustavi"
+},
+{
+"id": "3266097",
+"data": "2019-10-20",
+"gm": 0,
+"gv": 0,
+"m": "WIT Georgia Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3266098",
+"data": "2019-10-20",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3266100",
+"data": "2019-10-25",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3266099",
+"data": "2019-10-26",
+"gm": 2,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3266101",
+"data": "2019-10-27",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3266102",
+"data": "2019-10-27",
+"gm": 2,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3266103",
+"data": "2019-10-27",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3266104",
+"data": "2019-11-01",
+"gm": 2,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3266106",
+"data": "2019-11-02",
+"gm": 2,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3266105",
+"data": "2019-11-02",
+"gm": 0,
+"gv": 2,
+"m": "WIT Georgia Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3266107",
+"data": "2019-11-03",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "3266108",
+"data": "2019-11-03",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3266113",
+"data": "2019-11-08",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3266109",
+"data": "2019-11-09",
+"gm": 3,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "WIT Georgia Tbilisi"
+},
+{
+"id": "3266110",
+"data": "2019-11-09",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3266111",
+"data": "2019-11-09",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3266112",
+"data": "2019-11-10",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3266115",
+"data": "2019-11-24",
+"gm": 1,
+"gv": 3,
+"m": "Chikhura Sachkhere",
+"v": "FC Saburtalo"
+},
+{
+"id": "3266118",
+"data": "2019-11-24",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Rustavi"
+},
+{
+"id": "3266114",
+"data": "2019-11-24",
+"gm": 1,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3266116",
+"data": "2019-11-24",
+"gm": 0,
+"gv": 2,
+"m": "WIT Georgia Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3266117",
+"data": "2019-11-24",
+"gm": 1,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3266119",
+"data": "2019-11-30",
+"gm": 2,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3266123",
+"data": "2019-11-30",
+"gm": 5,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3266122",
+"data": "2019-12-01",
+"gm": 1,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3266120",
+"data": "2019-12-01",
+"gm": 2,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3266121",
+"data": "2019-12-01",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "WIT Georgia Tbilisi"
+}
+]

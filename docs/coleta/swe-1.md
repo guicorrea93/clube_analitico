@@ -616,7 +616,7 @@ Gerado por `python coleta/swe-1/importar.py`. Pacote em `data/coleta/swe-1/pacot
 
 - Örgryte IS 0-1 AIK (1ª rodada) fica sem data (PE-54, decisão do Guilherme de 24/12/2026): o ogol dá 05/04/1998, a data da rodada, que está errada; o transfermarkt dá 11/06/1998 e a RSSSF, 12/06/1998, e não há uma 3ª fonte; as datas ficam na observação do jogo
 - 7 datas do ogol corrigidas pelo transfermarkt, iguais às da RSSSF ou do football-data (SWE1-008): AIK x Trelleborgs FF, 1998-04-12 -> 1998-04-13; BK Häcken x Örgryte IS, 1998-04-12 -> 1998-04-13; IF Elfsborg x Helsingborgs IF, 1998-04-12 -> 1998-04-13; Örebro SK x IFK Norrköping, 1998-04-12 -> 1998-04-13; Malmö FF x Hammarby IF, 1998-04-12 -> 1998-04-13; IFK Norrköping x IF Elfsborg, 1998-04-05 -> 1998-05-07; Halmstads BK x Malmö FF, 1998-08-09 -> 1998-08-06
-- 109 jogos de rodadas de vários dias na RSSSF ("[Apr 25-26]"), sem o dia de cada jogo: fica o dia do ogol (D-228); 0 fora do intervalo
+- 109 jogos de rodadas de vários dias na RSSSF ("[Apr 25-26]"), sem o dia de cada jogo: fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245); 0 fora do intervalo
 
 ### 1999
 

@@ -31,6 +31,8 @@ from fuso import hora_local, mudou_dia  # noqa: E402  (PE-T1: hora local)
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_alb as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import ordem as ordem_comum  # noqa: E402
+import fora_de_campo  # noqa: E402
 import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_alb  # noqa: E402
@@ -704,9 +706,10 @@ def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
     """D-228 (regra comum do Guilherme, 25/12/2026; intervalos.py): o jogo sob intervalo de datas nas rodadas da RSSSF
     ("Round 18 [Aug 2,3]", "Round 6 [Oct 17,18,20]") fica sem data, com "data entre 2 e 3/08 (a página dá só o
     intervalo)". Em 1996/97 o leitor (rsssf_alb.data_colchete) já o deixava sem data; faltava a observação. Em 1997/98 e
-    1998/99 a data é a do ogol: quando ele põe todos os jogos do intervalo num dia só (o da rodada, não o de cada jogo),
-    o jogo fica sem data, como no cze-1; quando dá dias diferentes, fica a data dele, com o aviso se ela cair fora do
-    intervalo (em 1998/99 o ogol dá muitas vezes o dia anterior ao da RSSSF)."""
+    1998/99 a data é a do ogol: até 25/12 (PE-58), quando ele punha todos os jogos do intervalo num dia só (o da rodada),
+    o jogo ficava sem data; pela D-245 (26/12/2026) fica o dia do ogol dentro do intervalo, com "(...; dia do ogol)"; o dia
+    do ogol fora do intervalo fica, com o aviso (em 1998/99 o ogol dá muitas vezes o dia anterior ao da RSSSF). D-246: o
+    dia com "?" da página vale para o jogo sem data, com "data incerta"."""
     pg = pagina_rsssf(t)
     if not pg:
         return
@@ -717,13 +720,17 @@ def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
     n, sem_par = intervalos.aplicar(jogos, bls, lambda nome: nome_rs_curto(nome, cs, t), "ogol")
     N_D228.update(n)
     if n["sob intervalo"]:
-        um_dia = n["sem data (o ogol põe a rodada num dia só)"]
         ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 2 [Sep 20,21]\", D-228): "
                      + (f"{n['sem data']} ficam sem data, com \"data entre ...\"" if n["sem data"] else "nenhum fica sem data")
-                     + (f" ({um_dia} porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)" if um_dia else "")
-                     + (f"; {n['data exata de outra fonte']} ficam com a data do ogol, que dá dias diferentes no intervalo"
-                        + (f" ({n['fora do intervalo']} fora dele)" if n["fora do intervalo"] else "")
-                        if n["data exata de outra fonte"] else ""))
+                     + (f"; {n['D-245']} ficam com o dia do ogol dentro do intervalo, com \"(...; dia do ogol)\" (D-245)"
+                        if n["D-245"] else "")
+                     + (f" ({n['sem data (a rodada num dia só, fora do intervalo)']} porque o ogol põe a rodada toda num "
+                        f"dia fora do intervalo)" if n["sem data (a rodada num dia só, fora do intervalo)"] else "")
+                     + (f"; {n['fora do intervalo']} com a data do ogol fora do intervalo, que fica, com o aviso"
+                        if n["fora do intervalo"] else ""))
+    if n["sob dia incerto"]:
+        ocorr.append(f"{n['sob dia incerto']} jogo(s) sob dia incerto na RSSSF: {n['D-246']} com o dia, com \"data incerta\" "
+                     f"(D-246); {n['dia incerto, com a data de outra fonte']} com a data do ogol")
     for x in sem_par:
         ocorr.append(f"D-228: jogo da RSSSF sob intervalo sem par no pacote — {x}")
 
@@ -1317,6 +1324,58 @@ FORA_DE_CAMPO = re.compile(r"(?i)rated with|awarded|walk ?over|forfeit|technical
                            r"fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive|show)|would not travel|refused|give up|gave up|went off the field|determined to be the winner|"
                            r"left the pitch|withdr|lost by both|to both teams")
 
+
+# Item 4 do parecer da revisão de 26/12/2026 (fora_de_campo.py): o jogo cuja nota (da matriz da Wikipédia ou da RSSSF) diz
+# que o resultado foi dado fora de campo ("Match awarded.", "walkover", "rated 0–3 for the opponents", "awarded to X") e
+# que ficava sem a marca "awd" (o caminho em que a matriz é a base dos jogos, ou em que o ogol leva a nota da matriz, não
+# passava pelo FORA_DE_CAMPO). Fica "awd", com o placar que já está (o da matriz, que as tabelas contam), e o texto padrão
+# "W.O.: vitória dada ao X (nota da matriz da Wikipédia); em campo 1-1" antes da nota. id da partida -> por que a nota
+# do jogo não é W.O. dele (fica como está)
+WO_NAO_E: dict[str, str] = {}
+_NOTA_WO = re.compile(r"(nota da matriz da Wikipédia|nota da RSSSF|RSSSF): (.*?)(?=; (?:nota da |RSSSF: |data |W\.O\.|jogo )|$)")
+
+
+def wo_pela_nota(obs: str | None, j: dict) -> str | None:
+    """A observação nova (com o "W.O.: vitória dada ao ..." na frente) do jogo sem marca cuja nota é de W.O.; None se a
+    nota não é de W.O. (fora_de_campo.ler) ou se o placar não tem vencedor."""
+    if j["gm"] is None or j["gm"] == j["gv"]:
+        return None
+    for m_ in _NOTA_WO.finditer(obs or ""):
+        r = fora_de_campo.ler(m_.group(2))
+        if not r or r["tipo"] != "awd":
+            continue
+        campo = r["placar_campo"]
+        if not campo and r["placar_oficial"] and r["placar_oficial"] != (j["gm"], j["gv"]) and                 re.search(r"(?i)score of|by the result|abandon", m_.group(2)):
+            campo = r["placar_oficial"]   # ("abandoned ... with a score of 0–1": o placar de campo)
+        fonte = "nota da matriz da Wikipédia" if m_.group(1).endswith("Wikipédia") else "nota da RSSSF"
+        venc = j["m"] if j["gm"] > j["gv"] else j["v"]
+        return "; ".join([fora_de_campo.observacao({**r, "placar_campo": campo}, fonte, clubes.exibicao(venc)), obs])
+    return None
+
+WO_NOTA: Counter = Counter()   # (a conta por temporada, para o relatório)
+
+
+# D-247 (Guilherme, 26/12/2026): a D-02 (ordem pela fase alcançada) com grupos de tamanhos diferentes: entre os que pararam
+# na mesma fase de grupos, a ordem é pontos por jogo, depois saldo por jogo e gols pró por jogo (ordem.ordenar_d247); até
+# 26/12 era a posição no grupo e os pontos crus. temporada -> a fase de grupos
+D247: dict[str, str] = {"1931": "Primeira fase", "1948": "Primeira fase", "1952": "Primeira fase"}
+
+
+def ordem_d247(t: str, ordem_: list[str], numeros: dict, jogos: list[dict], oc: list[str]) -> list[str]:
+    """Reordena, nos lugares que eles já ocupam, os clubes que só jogaram a fase D247[t] (os eliminados nela)."""
+    fases_de = defaultdict(set)
+    for j in jogos:
+        for c in (j["m"], j["v"]):
+            fases_de[c].add(j["fase"])
+    bloco = [c for c in ordem_ if fases_de.get(c) == {D247[t]} and c in numeros]
+    linhas = [{"clube": c, "jogos": numeros[c][0], "pontos": numeros[c][6], "gols_pro": numeros[c][4],
+               "gols_contra": numeros[c][5]} for c in bloco]
+    novo = iter(x["clube"] for x in ordem_comum.ordenar_d247(linhas))
+    res = [next(novo) if c in set(bloco) else c for c in ordem_]
+    if res != ordem_:
+        oc.append(f"D-247: os {len(bloco)} eliminados na {D247[t].lower()} (grupos de tamanhos diferentes) na ordem dos pontos "
+                  f"por jogo, do saldo por jogo e dos gols pró por jogo")
+    return res
 
 def wo_pendente(v: dict, fase: str, grupo) -> dict:
     """Jogo da matriz com a célula "–" e a nota de resultado dado fora de campo: sem placar até resolver_wo."""
@@ -2798,6 +2857,8 @@ def main() -> None:
                     except KeyError as k:
                         notas_tb.setdefault(x["clube"], None)
                         ocorr[t].append(f"nota da tabela sem tradução: {k}")
+        if t in D247:   # (D-247)
+            ordem = ordem_d247(t, ordem, numeros, jogos, ocorr[t])
         for pos, c in enumerate(ordem, 1):
             j_, v_, e_, d_, gp, gc, p, b = numeros[c] if c in numeros else [0] * 8
             obs = []
@@ -2849,11 +2910,13 @@ def main() -> None:
         d228(t, jogos, ocorr[t])
 
         # ---- partidas, gols e cartões
-        if era_ogol or all(j["data"] for j in jogos):
+        # (o dia incerto da D-246, "_dia_incerto", não muda a ordem nem os ids: o jogo ordena como sem data)
+        if era_ogol or all(j["data"] and not j.get("_dia_incerto") for j in jogos):
             jogos.sort(key=lambda j: (j.get("_data_ord") or j["data"] or "9999", j["rodada"] or 0,
                                       ORDEM_FASES.get(j["fase"], 50), j["m"]))
         else:
-            jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99, j["data"] or "",
+            jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99,
+                                      "" if j.get("_dia_incerto") else j["data"] or "",
                                       j["m"], j["v"]))
         gols_ano = autor_ano = 0
         rot_id = t.replace("/", "-")
@@ -2873,6 +2936,11 @@ def main() -> None:
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            if not j["especial"] and pid not in WO_NAO_E:   # item 4 do parecer de 26/12/2026: W.O. pela nota (fora_de_campo)
+                obs_wo = wo_pela_nota(obs, j)
+                if obs_wo:
+                    j["especial"], obs = "awd", obs_wo
+                    WO_NOTA[t] += 1
             if j.get("pen"):   # (só nas decisões depois da tabela: a liga albanesa não teve pênaltis valendo ponto)
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis") if x_)
             tab["partidas"].append({
@@ -3075,12 +3143,18 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "2026/27.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols ({autores} com autor), "
         f"{len(tab['clubes'])} clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.", "",
-        f"**Intervalo de datas (D-228, 25/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas nas rodadas "
-        "da RSSSF (1996/97 a 1998/99: \"Round 18 [Aug 2,3]\", \"Round 6 [Oct 17,18,20]\"). Ficam sem data, com \"data "
-        f"entre ... (a página dá só o intervalo)\" na observação, {N_D228['sem data']}: os de 1996/97 (sem outra fonte) e "
-        "os das rodadas em que o ogol põe todos os jogos do intervalo num dia só, o da rodada. Ficam com a data do ogol, "
-        f"que dá dias diferentes no intervalo, {N_D228['data exata de outra fonte']} (em 1998/99; "
-        f"{N_D228['fora do intervalo']} caem fora do intervalo, quase sempre 1 dia antes, e a observação diz).", "",
+        f"**Intervalo de datas (D-228 e D-245, 25 e 26/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas "
+        "nas rodadas da RSSSF (1996/97 a 1998/99: \"Round 18 [Aug 2,3]\", \"Round 6 [Oct 17,18,20]\"). Ficam sem data, com "
+        f"\"data entre ... (a página dá só o intervalo)\" na observação, {N_D228['sem data']}: os de 1996/97 (sem outra "
+        "fonte) e os das rodadas em que o ogol põe todos os jogos num dia só FORA do intervalo (\"...; o ogol dá 06/11/1998, "
+        f"fora dele\"). Ficam com o dia do ogol dentro do intervalo, com \"(...; dia do ogol)\" (D-245), {N_D228['D-245']}: "
+        "também os das rodadas em que o ogol põe todos os jogos do intervalo num dia só (até 25/12, pela PE-58, eles ficavam "
+        f"sem data). {N_D228['fora do intervalo']} ficam com o dia do ogol fora do intervalo, onde ele dá dias diferentes "
+        "(em 1998/99, quase sempre 1 dia antes), e a observação diz.", "",
+        *([f"**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** {sum(WO_NOTA.values())} jogos cuja "
+            "nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca \"awd\", "
+            "com \"W.O.: vitória dada ao ...\" na observação (o placar fica o da matriz, que as tabelas contam): "
+            + ", ".join(f"{t_} {n_}" for t_, n_ in sorted(WO_NOTA.items())) + ".", ""] if WO_NOTA else []),
         "**Fontes:**",
         "- ogol (zerozero: \"liga-albanesa\"): base dos jogos desde 1997/98, com data, hora (a do ogol, que vem no "
         "horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições "

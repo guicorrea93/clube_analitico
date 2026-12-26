@@ -20,7 +20,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - ogol (zerozero): base dos jogos desde 1933/34, com data, hora e rodada; calendários em `data/cache/ogol-sui-1/`;
 - football-data (hora, conferência) e ESPN (autores dos gols e cartões), nas temporadas que cobrem.
 
-**Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (até 1932/33: o grupo final ou a final, depois a posição no grupo regional; com grupos finais, o grupo do título, depois o de rebaixamento, depois a fase regular). Pontos 2-1-0 até 1994/95 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (antes de 1923/24, a marca da tabela). O grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03) fica de fora.
+**Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (até 1932/33: o grupo final ou a final, depois os eliminados nos grupos regionais pelos pontos por jogo, o saldo por jogo e os gols pró por jogo da tabela do grupo, D-247 de 26/12/2026; com grupos finais, o grupo do título, depois o de rebaixamento, depois a fase regular). Pontos 2-1-0 até 1994/95 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (antes de 1923/24, a marca da tabela). O grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03) fica de fora.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 146 tabelas, saldo em 86, confronto direto em 8).
 
@@ -232,7 +232,7 @@ Registradas em `coleta/sui-1/importar.py`; cada uma também aparece no relatóri
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **Rodadas até 1932/33** (só a data).
 - **O grupo de acesso e rebaixamento de 1987/88 a 2002/03** (com clubes da 2ª divisão; fora do escopo).
-- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 ("[May 17-18]", 7 jogos), que vem do ogol: os 7 ficam com o dia exato dele (17 ou 18/05), todos dentro do intervalo. Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com "data entre ...".
+- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 ("[May 17-18]", 7 jogos), que vem do ogol: os 7 ficam com o dia dele (17 ou 18/05), todos dentro do intervalo, com "data entre 17 e 18/05 (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026). Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com "data entre ...".
 
 ## 9. Pendências
 
@@ -244,7 +244,7 @@ Registradas em `coleta/sui-1/importar.py`; cada uma também aparece no relatóri
 - Sem rodadas até 1932/33 (só a data); autores dos gols e cartões só onde a ESPN cobre.
 - Fora do escopo (decisão do Guilherme, 27/11/2026): 1897/98 (não oficial), 1922/23 (título não dado) e o grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03).
 - A hora é a local de Zurique (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde 1970/71; até 1969/70 o ogol já dá a hora local e ela fica como vem. De 1933/34 a 1967/68 só um terço dos jogos tem hora, porque o ogol põe 00:00, 23:00 ou 01:00 (a marca de hora desconhecida) nos outros.
-- Intervalo de datas (D-228): na 1ª divisão, a RSSSF dá só o intervalo numa rodada, a 24ª de 1968/69 ("[May 17-18]"); os 7 jogos vêm do ogol, com o dia exato, todos dentro do intervalo. Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum.
+- Intervalo de datas (D-228, D-245): na 1ª divisão, a RSSSF dá só o intervalo numa rodada, a 24ª de 1968/69 ("[May 17-18]"). Os 7 jogos vêm do ogol, com o dia dele, todos dentro do intervalo, e levam "data entre 17 e 18/05 (a página dá só o intervalo; dia do ogol)" (D-245). Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
@@ -252,6 +252,8 @@ Registradas em `coleta/sui-1/importar.py`; cada uma também aparece no relatóri
 - Jogos extras pelo título e contra o rebaixamento que o ogol não tem (1941/42, 1956/57, 1957/58, 1966/67, 1970/71) pela RSSSF e pela Wikipédia; 1967/68: triangular do título.
 - 2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os adversários (como a tabela da Wikipédia).
 - W.O. da RSSSF ("awd 3-0") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).
+- D-247 (26/12/2026): até 1932/33, os eliminados nos grupos regionais (de tamanhos e números de jogos diferentes) ficam pelos pontos por jogo da tabela publicada do grupo, depois o saldo por jogo e os gols pró por jogo. Dentro de cada grupo vale a ordem da tabela publicada. Antes valia a posição no grupo primeiro (todos os 2ºs, depois os 3ºs...). Mudam 293 posições em 33 temporadas, do 3º lugar para baixo; campeão, vice e rebaixados não mudam.
+- Trava "pontos fora de ordem" (parecer de 26/12/2026): o EXCECOES_ORDEM do importar.py declara os casos legítimos. São eles o grupo final de 8 temporadas de 1909/10 a 1929/30 (a ordem é a do grupo final e os pontos somam os do grupo regional, D-02); 6 pares de 1918/19, 1921/22 e 1925/26 em que a tabela publicada do grupo (Wikipédia) dá a ordem e os jogos da RSSSF, base dos números, somam outros pontos; e o split da Super League depois do 6º em 2024/25 (o pacote não separa as fases). O testar_carga passa com --estrito.
 
 ## 10. Arquivos
 

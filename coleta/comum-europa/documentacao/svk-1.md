@@ -88,6 +88,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições** (formato, punições, casos especiais):
 
+- 1999/00: pontos oficiais (punição que a tabela da Wikipédia não traz): Futura Humenné, 34 (3 pontos a menos (RSSSF, slow00.html: "HFC Humenné 3 points deducted"; a ordem da tabela da Wikipédia, sem a punição, já o põe abaixo do Dubnica))
 - 2012/13: punições: Nitra -3 pontos
 - 2013/14: punições: DAC Dunajská Streda -6 pontos
 
@@ -104,7 +105,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Ružomberok: 1
 - Spartak Trnava: 1
 
-**Rebaixamentos:** 42 no total; quem mais caiu: Nitra (5), Tatran Prešov (4), Spartak Dubnica (3), DAC Dunajská Streda (3), Dukla Banská Bystrica (3).
+**Rebaixamentos:** 39 no total; quem mais caiu: Nitra (5), Tatran Prešov (4), Spartak Dubnica (3), DAC Dunajská Streda (3), Dukla Banská Bystrica (3).
 
 **Punições em pontos:**
 
@@ -118,6 +119,13 @@ Registradas em `coleta/svk-1/importar.py`; cada uma também aparece no relatóri
 ### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
 
 - **2007/08 · Senec:** fundiu-se com o DAC Dunajská Streda, que ficou com a vaga dele na Superliga de 2008/09 (Wikipédia: "merged with FC Senec and took their place in Superliga")
+- **2014/15 · VSS Košice:** licença negada para 2015/16, 6º colocado (RSSSF, slow2015.html: "Denied License"; "as MFK Košice did not obtain a first level license for 2015/16, ŽP Šport Podbrezová remain at the top level")
+- **2021/22 · Sereď:** licença negada para 2022/23, 5º colocado (RSSSF, slow2022.html: "Sereď were denied a license for the 2022/23 season")
+- **2021/22 · Senica:** licença negada para 2022/23, 10º colocado, fora da zona (RSSSF, slow2022.html: "Senica were denied a license for the 2022/23 season, thus Zlaté Moravce did not need to play off against relegation")
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **2014/15 · Železiarne Podbrezová:** ficou na liga porque o Košice não teve a licença (RSSSF, slow2015.html: "ŽP Šport Podbrezová remain at the top level")
 
 ## 8. O que não deu para coletar
 
@@ -138,8 +146,9 @@ Registradas em `coleta/svk-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Base: o ogol desde 2002/03 e a matriz da Wikipédia antes (com a trava do isr-1); 1993/94 com 2 pontos por vitória.
-- 2006/07: o grupo do título leva só o confronto direto da 1ª fase (14 + 14 jogos). Mando invertido no ogol corrigido pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.
+- 2006/07: o grupo do título leva só o confronto direto da 1ª fase (14 + 14 jogos). A classificação traz os números da tabela publicada do grupo (28 jogos, ajuste 0; D-74, ULTIMA_FASE, 26/12/2026), e os 4 eliminados, os da fase regular (22). Mando invertido no ogol corrigido pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.
 - Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os mesmos do tch-1 (nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).
+- Parecer de 26/12/2026. Item 2: o Humenné 1999/00 com 3 pontos a menos (RSSSF: "HFC Humenné 3 points deducted"; a ordem da Wikipédia já o punha abaixo do Dubnica). Item 1 (D-18): não caíram o VSS Košice 2014/15 e o Sereď e o Senica 2021/22, com a licença negada (RSSSF); o Podbrezová 2014/15 fica "rebaixado em campo, readmitido".
 
 ## 10. Arquivos
 

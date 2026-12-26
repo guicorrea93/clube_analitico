@@ -1,0 +1,103 @@
+{{обновить|дата=2023-03-27}}
+{{Сезон спортивного соревнования
+|название                = Эровнули лига 2022
+|оригинальное название   = ეროვნული ლიგა 2022
+|логотип                 = 
+|время проведения        = 25 февраля - 3 декабря 2022
+|кол-во команд           = 10
+|города                  = 8
+|стадионы                = 9
+|победитель              = 
+|второе место            = 
+|третье место            = 
+|кол-во игр              = 
+|кол-во голов            = 
+|предыдущий розыгрыш     = [[Чемпионат Грузии по футболу 2021|2021]]
+|следующий розыгрыш      = [[Чемпионат Грузии по футболу 2023|2023]]
+}}
+'''34-й национальный чемпионат Грузии по футболу 2022 года''' — турнир среди 10 клубов [[Чемпионат Грузии по футболу|высшего футбольного дивизиона Грузии]] — '''Эровнули лиги''' ({{lang-ka|ეროვნული ლიგა 2022}}). Титул чемпиона защищало [[Динамо (футбольный клуб, Тбилиси)|«Динамо» (Тбилиси)]].
+
+Чемпион Грузии стартует в [[Лига чемпионов УЕФА|Лиге чемпионов УЕФА]] с 1-го квалификационного раунда. Команды, занявшие 2-е и 3-е места в чемпионате стартуют в [[Лига конференций УЕФА|Лиге конференций УЕФА]]<ref>{{cite web |url=https://www.uefa.com/MultimediaFiles/Download/uefaorg/General/02/58/61/42/2586142_DOWNLOAD.pdf |title=UEL2 Access List 2021–24 |lang=en |publisher=UEFA |access-date=2021-02-04 |archive-date=2018-12-04 |archive-url=https://web.archive.org/web/20181204074949/https://www.uefa.com/MultimediaFiles/Download/uefaorg/General/02/58/61/42/2586142_DOWNLOAD.pdf |url-status=live }}</ref>.
+
+== Регламент ==
+
+=== Общие сведения ===
+В чемпионате участвуют 10 клубов, которые играют между собой четырёхкруговой турнир (36 туров).
+
+== Турнирная таблица ==
+{{обновить раздел|дата=2023-03-27}}
+{{#invoke:Sports table|main|style=WDL
+|source=[http://erovnuliliga.ge/en/tables Erovnuli Liga], [https://int.soccerway.com/national/georgia/umaglesi-liga/2021/regular-season/r61332/ Soccerway]
+
+<!--Update team positions here-->
+|team1=DTB |team2=DBT |team3=DIL |team4=SMG |team5=TKU |team6=SAB |team7=TEL |team8=GAG |team9=SIO |team10=LOC
+
+<!--Update team qualifications here (defined below)-->
+|result1=CL1Q |result2=ECL1Q |result3=ECL1Q |result5=ECL1Q|result8=RPO |result9=RPO |result10=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|win_GAG=9|draw_GAG=9|loss_GAG=18|gf_GAG=36|ga_GAG=57<!-- Gagra -->
+|win_DIL=17|draw_DIL=8|loss_DIL=11|gf_DIL=48|ga_DIL=35<!-- Dila Gori -->
+|win_DBT=23|draw_DBT=8|loss_DBT=5|gf_DBT=85|ga_DBT=32<!-- Dinamo Batumi -->
+|win_DTB=24|draw_DTB=8|loss_DTB=4|gf_DTB=75|ga_DTB=31<!-- Dinamo Tbilisi -->
+|win_LOC=1|draw_LOC=5|loss_LOC=30|gf_LOC=28|ga_LOC=101<!-- Locomotiv Tbilisi -->
+|win_SAB=13|draw_SAB=8|loss_SAB=15|gf_SAB=51|ga_SAB=49<!-- Saburtalo Tbilisi -->
+|win_SMG=15|draw_SMG=12|loss_SMG=9|gf_SMG=55|ga_SMG=44<!-- Samgurali -->
+|win_SIO=8|draw_SIO=12|loss_SIO=16|gf_SIO=38|ga_SIO=60<!-- Sioni -->
+|win_TEL=8|draw_TEL=15|loss_TEL=13|gf_TEL=29|ga_TEL=36<!-- Telavi -->
+|win_TKU=15|draw_TKU=9|loss_TKU=12|gf_TKU=48|ga_TKU=48<!-- Torpedo Kutaisi -->
+
+<!--Status-->
+|status_DTB=C
+|status_DBT=Q
+|status_DIL=Q
+|status_TKU=Q
+|status_GAG=O
+|status_SIO=R
+|status_LOC=R
+|status_text_R=Вылет
+
+<!--Head-to-head-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_GAG=[[Гагра (футбольный клуб, Тбилиси)|Гагра]]
+|name_DIL=[[Дила (футбольный клуб)|Дила]]
+|name_DBT=[[Динамо (футбольный клуб, Батуми)|Динамо Бт]]
+|name_DTB=[[Динамо (футбольный клуб, Тбилиси)|Динамо Тб]]
+|name_LOC=[[Локомотив (футбольный клуб, Тбилиси)|Локомотив]]
+|name_SAB=[[Иберия 1999|Сабуртало]]
+|name_SMG=[[Самгурали]]
+|name_SIO=[[Сиони (футбольный клуб)|Сиони]]
+|name_TEL=[[Телави (футбольный клуб)|Телави]]
+|name_TKU=[[Торпедо (футбольный клуб, Кутаиси)|Торпедо]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Очки; 2) Очки в личных встречах; 3) Разница мячей в личных встречах; 4) Забитые мячи в личных встречах; 5) Разница мячей; 6) Забитые мячи; 7) Плей-офф.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CL1Q=green1 |text_CL1Q=1-й кв. раунд [[Лига чемпионов УЕФА 2022/2023|Лиги чемпионов 2022/23]]
+|col_ECL1Q=yellow1  |text_ECL1Q=1-й кв. раунд [[Лига конференций УЕФА 2022/2023|Лиги конференций 2022/23]]
+|col_RPO=red2    |text_RPO=Переходные матчи
+|col_REL=red1    |text_REL=Вылет в [[Первая лига Грузии по футболу|Первую лигу]]
+}}
+
+== Переходные матчи ==
+{{пустой раздел|дата=2023-03-27}}
+
+== Примечания ==
+{{примечания}}
+
+== Ссылки ==
+* {{Official website|http://erovnuliliga.ge}} {{in lang|ka}}
+* [http://www.gff.ge/en/ Georgian Football Federation]
+* [https://int.soccerway.com/national/georgia/umaglesi-liga/2022/regular-season/r67078/ Эровнули лига на soccerway]{{ref|en}}
+
+{{Сезоны чемпионата Грузии по футболу}}
+{{Европейский футбол 2021/2022}}
+{{Европейский футбол 2022/2023}}
+
+[[Категория:Чемпионат Грузии по футболу|2022]]
+[[Категория:Европейские национальные футбольные чемпионаты в сезоне 2022|Грузия]]
+[[Категория:Спорт в Грузии в 2022 году]]

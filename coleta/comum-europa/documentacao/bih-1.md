@@ -37,7 +37,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1293 | 63% | 0% | 95% | 1% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 2762 | 99% | 14% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 2762 | 100% | 14% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 2154 | 100% | 88% | 94% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1170 | 100% | 99% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -115,7 +115,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Leotar: 1
 - Modriča: 1
 
-**Rebaixamentos:** 84 no total; quem mais caiu: Olimpik (5), Travnik (4), Budućnost Banovići (4), Borac Banja Luka (4), Rudar Prijedor (4).
+**Rebaixamentos:** 82 no total; quem mais caiu: Olimpik (5), Travnik (4), Budućnost Banovići (4), Borac Banja Luka (4), Rudar Prijedor (4).
 
 **Punições em pontos:**
 
@@ -140,6 +140,12 @@ Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatóri
 - **1994/95 · Budućnost Banovići:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
 - **1994/95 · Vrbanjuša Sarajevo:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
 - **1994/95 · Usora Žabljak:** torneio de guerra; nenhuma fonte dá queda em campo; decisão do Guilherme de 24/12/2026 (a liga de 1995/96 foi formada com 16 clubes, e a Wikipédia e a RSSSF não falam em rebaixamento no torneio de 1994/95)
+- **2020/21 · Mladost Doboj Kakanj:** licença negada para 2021/22, 9º colocado (RSSSF, bih2021.html: "Mladost and Krupa failed to obtain a license for the 2021/22 season; because of that, Radnik were reprieved from relegation")
+- **2020/21 · Krupa:** licença negada para 2021/22, 10º colocado (RSSSF, bih2021.html: "Mladost and Krupa failed to obtain a license for the 2021/22 season")
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **2020/21 · Radnik Bijeljina:** ficou na liga porque o Mladost e o Krupa não tiveram a licença (RSSSF, bih2021.html: "Radnik were reprieved from relegation")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -163,7 +169,7 @@ Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas na liga de 1997/98 e 1998/99: o ogol não tem os jogos antes de 2002/03, e a RSSSF dá as rodadas sem data. Também ficam sem data 13 jogos de 2000/01 e a rodada preliminar de 1994/95. Pela D-228 (25/12/2026), mais 20 jogos ficam sem data, os das rodadas 24 e 29 de 2002/03: a RSSSF dá só "[Mar 15,16]" e "[Apr 19,20]", e o ogol e o transfermarkt põem os 10 jogos de cada intervalo no 1º dia, o da rodada. Esses 20 e os 11 da 41ª rodada de 2000/01 ("[Jun 9,10]") levam "data entre ... (a página dá só o intervalo)" na observação. Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga, e só as fichas do play-off de 1997/98 e 1999/00 trazem autores.
+- Sem datas na liga de 1997/98 e 1998/99: o ogol não tem os jogos antes de 2002/03, e a RSSSF dá as rodadas sem data. Também ficam sem data 12 jogos de 2000/01 e a rodada preliminar de 1994/95. Os 11 jogos da 41ª rodada de 2000/01 ("[Jun 9,10]") levam "data entre ... (a página dá só o intervalo)" (D-228). Nas rodadas 24 e 29 de 2002/03 ("[Mar 15,16]" e "[Apr 19,20]"), os 20 jogos ficam com o dia do ogol (1º dia do intervalo), com "(...; dia do ogol)" (D-245, 26/12/2026). O Jedinstvo x Đerzelez de 2000/01 fica em 20/09/2000, com "data incerta (a página: 20/09?)" (D-246). Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga, e só as fichas do play-off de 1997/98 e 1999/00 trazem autores.
 - 1995/96: a matriz da Wikipédia e as rodadas da RSSSF dão os mesmos placares, mas não fecham com as tabelas publicadas (iguais entre si) nos gols de 7 clubes; ficam os números publicados. 1994/95: a RSSSF inverte o mando de 17 jogos e dá outro placar a Natron x Sloboda (3-1 para o Sloboda, contra 3-4 na Wikipédia); fica a Wikipédia, que dá as datas.
 - Artilheiros: faltam os de 1994/95, 1998/99 e 1999/00, que os artigos não têm (a lista "Topscorers" da RSSSF bih00.html é a da liga da Republika Srpska). Falta também o clube do de 2001/02, Ivica Huljev, que só aparece na ficha do artigo. O clube do de 2000/01, Dželaludin Muharemović (Željezničar Sarajevo), vem do texto do artigo e da RSSSF bih01.html (ARTILHEIRO_CLUBE, 25/12/2026).
 - Fora do escopo (decisão do Guilherme, 22/12/2026): as ligas da Herceg-Bosna e da Republika Srpska (1993/94 a 2001/02, sem os jogos nas fontes), o play-off da Intertoto de 1999/00, as barragens com a 2ª divisão e 2026/27.
@@ -174,6 +180,7 @@ Registradas em `coleta/bih-1/importar.py`; cada uma também aparece no relatóri
 - Base: o ogol desde 2002/03, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF (voto e datas). De 1995/96 a 2001/02, a base é a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (casar_rsssf: 8 placares trocados). 1994/95 vem dos quadros de resultados da Wikipédia (montar_1995). Em 1997/98 e 1999/00, a liga e depois o play-off do título com os croatas (montar_playoff): o campeão e o vice saem da final, e a classificação soma a liga e o play-off. 3 pontos por vitória em todas as temporadas.
 - Correções no ogol. Clube trocado (OGOL_CLUBE_ERRADO): o "Novi Travnik" de 2003/04 a 2007/08 é o NK Travnik, e o "Rudar Ugljevik" de 2009/10 é o Rudar Prijedor. 3 datas de jogos marcados no dia de outra rodada (2003/04 e 2007/08). 2 placares, pela matriz e pela RSSSF: Žepče 4-0 Jedinstvo (2002/03) e Čelik 0-1 Modriča (2006/07). 9 datas de 2021/22 com o ano errado. 2019/20 foi interrompida (22 de 33 rodadas): o Sarajevo foi declarado campeão e o Čelik e o Zvijezda 09 caíram (QUEDA_NA_INTERROMPIDA).
 - Identidade 1 (22/12/2026): o NK Zenica (ZSK) junto com o NK Đerzelez, o FK Olimpic com o FK Olimpik e o Alfa Modriča com o FK Modriča. Exceção: o Drina Zvornik (Živinice) dos anos 1990 fica separado do FK Drina Zvornik. 7 clubes sem artigo em inglês têm chave própria. 1994/95: os 7 clubes que não estão na liga de 1995/96 ficam como não rebaixados (D-18): foi um torneio de guerra, e nenhuma fonte dá queda em campo (decisão do Guilherme, 24/12/2026).
+- Parecer de 26/12/2026. Item 1: não caíram o Mladost Doboj Kakanj e o Krupa em 2020/21 (licença negada, RSSSF bih2021.html); o Radnik, 11º, fica "rebaixado em campo, readmitido". Item 2: exceções da trava "pontos fora de ordem" em EXCECOES_ORDEM (o grupo final de 1994/95 e os play-offs do título de 1997/98 e 1999/00). D-247: os 14 eliminados na 1ª fase de 1994/95 (grupos de 6 e de 4) pelos pontos por jogo. Nomes de época pela função comum (epocas.py).
 
 ## 10. Arquivos
 

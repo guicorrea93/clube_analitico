@@ -41,6 +41,8 @@ sys.path.append(str(AQUI.parent / "cze-1"))   # leitor dos jogos da página da R
 import clubes_gre as clubes  # noqa: E402
 import fuso  # noqa: E402
 from fuso import hora_local, mudou_dia  # noqa: E402
+import intervalos  # noqa: E402
+import datas  # noqa: E402
 import transfermarkt  # noqa: E402
 import antigo  # noqa: E402
 import notas_wiki  # noqa: E402
@@ -93,6 +95,25 @@ DERROTA_DOIS_OGOL = {
 # data do ogol corrigida pelo transfermarkt onde o ogol põe um clube com 2 jogos no mesmo dia: id -> data
 # (GRE1-006: 2023/24, Aris x Panserraikos da 8ª rodada em 03/02/2024, dia do jogo da 21ª)
 DATAS_OGOL = {"9461099": "2023-10-21"}
+# trava "pontos fora de ordem" do testar_carga (ordem.py, parecer de 26/12/2026): casos legítimos. Lido com ast, sem
+# executar o importador; tem de ficar um dicionário literal.
+EXCECOES_ORDEM = {
+    ("*", "fase:Play-off europeu"): "do 2º ao 5º, a posição é a do play-off europeu (D-32 b), com a metade dos pontos de "
+                                    "partida; a coluna pontos é a da fase regular",
+    # (2010/11, o Iraklis 16º com 35 pontos: a observação "posto em último" já tira o caso da trava)
+}
+# rebaixado fora da zona de queda, por decisão fora de campo: (ano, clube) -> motivo, na observação (D-18: marcar o que a
+# fonte oficial chama de queda e explicar; parecer de 26/12/2026, item 1). Fonte: a nota da tabela da Wikipédia.
+ADMINISTRATIVOS: dict[tuple, str] = {
+    (1979, "Iraklis"): "rebaixado fora de campo: culpado de tentar subornar o Filotas Pellios antes da semifinal da Copa da "
+                       "Grécia (nota da tabela da Wikipédia)",
+    (2010, "Iraklis"): "posto em último pela comissão disciplinar (documentos falsos na janela de inverno) e sem a licença "
+                       "para 2011/12 por dívidas: rebaixado para a Football League (Wikipédia)",
+    (2010, "Kavala"): "rebaixado fora de campo pelo escândalo de manipulação de resultados (Koriopolis): a licença "
+                      "profissional foi cassada em 23/08/2011 (Wikipédia)",
+    (2010, "Olympiacos Volos"): "rebaixado fora de campo pelo escândalo de manipulação de resultados (Koriopolis): a "
+                                "licença profissional foi cassada em 23/08/2011 (Wikipédia)",
+}
 # saiu da liga sem cair (D-18; GRE1-003)
 NAO_REBAIXADOS: dict[tuple, str] = {
     (2004, "Chalkidona"): "fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, "
@@ -425,32 +446,45 @@ def datas_d228(a: int, jogos: list[dict], ocorr: list[str]) -> None:
         for iv, j in lst:
             d_fd = data_fd(j["fd"]["Date"]) if j.get("fd") else None
             obs = None
-            entre = rsssf_cze.dias_intervalo(iv)
+            # notas no texto padrão do módulo comum (intervalos.py; D-228, D-245, parecer de 26/12/2026)
+            ivc = {"tipo": "intervalo", "ini": iv[0], "fim": iv[1], "dias": [iv[0], iv[1]], "incerto": False}
             if d_fd:
                 dentro_iv = iv[0] <= d_fd <= iv[1]
-                fontes = "do football-data" + (" e do engsoccerdata" if j.get("esd_data") == d_fd else "")
+                com_esd = j.get("esd_data") == d_fd
+                fonte = "football-data" + (" e do engsoccerdata" if com_esd else "")
+                quem = "o football-data" + (" e o engsoccerdata" if com_esd else "")
+                d = date.fromisoformat(j["data"])
+                if dentro_iv:   # D-245: fica o dia da fonte independente, com a nota
+                    obs = intervalos.nota_d245(ivc, fonte)
+                    if d_fd != j["data"]:
+                        obs += f"; o ogol dá {d:%d/%m/%Y}" + (", o dia da rodada" if rodada_toda else "")
+                elif d_fd == j["data"]:   # duas fontes (o football-data e o ogol) dão o mesmo dia, fora do intervalo
+                    obs = (f"{intervalos.nota_d228(ivc)}; {quem} e o ogol dão {d:%d/%m/%Y}, fora dele (fica: jogo "
+                           f"adiado ou antecipado)")
+                else:   # fica o dia do football-data, como antes (o ogol dá o dia da rodada)
+                    obs = (f"{intervalos.nota_d228(ivc)}; {quem} {'dão' if com_esd else 'dá'} "
+                           f"{date.fromisoformat(d_fd):%d/%m/%Y}, fora dele "
+                           f"(fica: jogo adiado ou antecipado); o ogol dá {d:%d/%m/%Y}" +
+                           (", o dia da rodada" if rodada_toda else ""))
                 if d_fd != j["data"]:
-                    d = date.fromisoformat(j["data"])
-                    obs = ((f"data {fontes} (a RSSSF dá só o intervalo, entre {entre})" if dentro_iv else
-                            f"data {fontes}, fora do intervalo que a RSSSF dá (entre {entre})") +
-                           f"; o ogol dá {d.day:02d}/{d.month:02d}/{d.year}" + (", o dia da rodada" if rodada_toda else ""))
                     j["data_ord"], j["data"] = j["data"], d_fd
                     troca += 1
-                elif not dentro_iv:
-                    obs = f"a RSSSF dá só o intervalo (entre {entre}); a data do ogol, a mesma {fontes}, cai fora dele"
                 exatos += 1
                 fora += not dentro_iv
             elif rodada_toda:
                 d = date.fromisoformat(j["data"])
-                obs = (f"{rsssf_cze.texto_intervalo(iv)}; o ogol põe os {len(lst)} jogos do intervalo em "
-                       f"{d.day:02d}/{d.month:02d}/{d.year}, o dia da rodada")
+                obs = (f"{intervalos.nota_d228(ivc)}; o ogol põe os {len(lst)} jogos do intervalo em "
+                       f"{d:%d/%m/%Y}, o dia da rodada")
                 j["data_ord"], j["data"] = j["data"], None
                 sem_d += 1
             else:
                 exatos += 1
                 if not iv[0] <= j["data"] <= iv[1]:
-                    obs = f"a RSSSF dá só o intervalo (entre {entre}); a data do ogol, que fica, cai fora dele"
+                    obs = (f"{intervalos.nota_d228(ivc)}; o ogol dá {date.fromisoformat(j['data']):%d/%m/%Y}, fora dele "
+                           f"(fica)")
                     fora += 1
+                else:   # D-245: o dia do ogol dentro do intervalo, com a nota
+                    obs = intervalos.nota_d245(ivc, "ogol")
             if obs:
                 j["obs"] = "; ".join(x_ for x_ in (j.get("obs"), obs) if x_)
     N_D228["sob intervalo"] += sem_d + exatos
@@ -462,6 +496,56 @@ def datas_d228(a: int, jogos: list[dict], ocorr: list[str]) -> None:
         ocorr.append(f"D-228: {sem_d + exatos} jogos sob intervalo de datas na RSSSF (\"Round 3 [Oct 2-4]\"): {exatos} com o "
                      f"dia exato de outra fonte (o football-data, igual ao engsoccerdata; {troca} trocam o dia do ogol, que "
                      f"põe a rodada num dia só), {sem_d} sem data, {fora} com a data fora do intervalo (aviso na observação)")
+
+
+N_DIA_RSSSF: Counter = Counter()   # parecer de 26/12/2026, item 5: datas por 2 fontes contra o ogol, para o relatório
+
+
+def datas_dia_rsssf(a: int, jogos: list[dict], ocorr: list[str]) -> None:
+    """Parecer de 26/12/2026, item 5 (datas do ogol): o ogol põe muitas rodadas de 1999/00 num dia só (o da rodada). Onde
+    a página da temporada na RSSSF dá a data própria do jogo (um dia só, fora dos intervalos da D-228) e o football-data
+    dá o mesmo dia, fica o dia das duas (datas.data_por_fontes), com a nota; senão fica o do ogol (também quando a ESPN
+    dá o dia do ogol: duas contra duas). O jogo da RSSSF casa
+    com o do pacote pelo par e pelo placar. O id do jogo segue a data de antes (data_ord)."""
+    pg = pagina_rsssf(a)
+    if not pg:
+        return
+    linhas, dentro = [], False
+    for l in pg[0].split("\n"):
+        if re.match(r"(?i)^\s*round\s+\d+", l):
+            dentro = True
+        elif dentro and FIM_RODADAS.match(l):
+            break
+        if dentro:
+            linhas.append(l)
+    rj = [x for x in rsssf_cze.jogos("\n".join(linhas), a, dois_dias=True) if x.get("data") and not x.get("intervalo")]
+    liga = {c for j in jogos for c in (j["m"], j["v"])}
+    usados, troca = set(), 0
+    for x in rj:
+        nm, nv = (re.split(r"\s{2,}", x[k])[0].strip() for k in ("m", "v"))
+        m, v = (clubes.esd(RSSSF_CURTOS.get(n, n), a) for n in (nm, nv))
+        if m not in liga or v not in liga:
+            continue
+        cand = [j for j in jogos if (j["m"], j["v"]) == (m, v) and (j["gm"], j["gv"]) == (x["gm"], x["gv"])
+                and id(j) not in usados and j["data"] and j["fase"] != "Desempate"]
+        if len(cand) != 1:
+            continue
+        j = cand[0]
+        usados.add(id(j))
+        if j.get("data_ord"):   # a data já veio da D-228 (football-data no intervalo)
+            continue
+        if (j.get("espn") or {}).get("data") == j["data"]:   # a ESPN dá o dia do ogol: duas contra duas, fica o ogol
+            continue
+        d_fd = data_fd(j["fd"]["Date"]) if j.get("fd") else None
+        d, fonte, nota = datas.data_por_fontes({"ogol": j["data"], "football-data": d_fd, "rsssf": x["data"]}, base="ogol")
+        if d != j["data"]:
+            j["data_ord"], j["data"] = j["data"], d
+            j["obs"] = "; ".join(x_ for x_ in (j.get("obs"), nota) if x_)
+            troca += 1
+    N_DIA_RSSSF["trocadas"] += troca
+    if troca:
+        ocorr.append(f"datas por duas fontes (parecer de 26/12/2026, item 5): {troca} jogos com o dia da RSSSF e do "
+                     f"football-data, que concordam; o ogol dá o dia da rodada")
 
 
 def campeoes_rsssf() -> dict[int, str | None]:
@@ -987,6 +1071,7 @@ def main() -> None:
             if (e["gm"], e["gv"]) != (b["gm"], b["gv"]) and not b.get("especial"):
                 ocorr[a].append(f"placar diferente na ESPN — {m} x {v} ({b['data']}): ogol {b['gm']}-{b['gv']}, ESPN {e['gm']}-{e['gv']}")
         datas_d228(a, jogos, ocorr[a])
+        datas_dia_rsssf(a, jogos, ocorr[a])
 
         # ---- fase regular: tabelas publicadas, ajuste de pontos e ordem
         ref = calcular(regular, pts)
@@ -1231,7 +1316,11 @@ def main() -> None:
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": pts_c, "ajuste_pontos": pts_c - p,
                 "situacao": "campeao" if pos == 1 else "rebaixado" if c in rebaixados else None, "fonte": fonte_final,
                 "observacao": "; ".join(x for x in (obs, nota, f"não caiu: {NAO_REBAIXADOS[(a, c)]}"
-                                                    if (a, c) in NAO_REBAIXADOS else None) if x) or None})
+                                                    if (a, c) in NAO_REBAIXADOS else None,
+                                                    ADMINISTRATIVOS.get((a, c)) if c in rebaixados else None) if x) or None})
+        for (b_, c) in ADMINISTRATIVOS:
+            if b_ == a and c not in rebaixados:
+                raise SystemExit(f"{T}: ADMINISTRATIVOS para {c}, que não está marcado rebaixado")
 
         # ---- partidas, gols, cartões, estatísticas
         # a ordem (e o id) segue a data de antes da D-228, para o id de cada jogo não mudar

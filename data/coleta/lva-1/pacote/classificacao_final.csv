@@ -26,11 +26,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,3,VEF Rīga,22,11,7,4,34,16,29,0,,Wikipédia (ordem oficial),"não caiu: o DAG Rīga (o VEF) fundiu-se em 1995 com o FK Liepāja (o Liepājas Metalurgs), formando o DAG Liepāja (Wikipédia, artigo do FK Liepājas Metalurgs: ""In 1995 FK Liepāja was merged with FC Dag Rīga to form DAG Liepāja"")"
 1994,4,Olimpija Rīga,22,10,8,4,32,19,28,0,,Wikipédia (ordem oficial),
 1994,5,Blāzma,22,9,6,7,28,27,24,0,,Wikipédia (ordem oficial),
-1994,6,Pārdaugava,22,6,10,6,24,24,22,0,rebaixado,Wikipédia (ordem oficial),
+1994,6,Pārdaugava,22,6,10,6,24,24,22,0,,Wikipédia (ordem oficial),"não caiu: 6º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da temporada (Wikipédia: ""Dissolved after the season"")"
 1994,7,Torpedo Rīga,22,8,5,9,21,34,21,0,,Wikipédia (ordem oficial),
 1994,8,Interskonto,22,5,7,10,17,27,17,0,,Wikipédia (ordem oficial),"não caiu: 8º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º); não está em 1995 e as fontes não dizem por quê (o time B do Skonto em 1995 é o Skonto/Metāls; suposição: foi a mesma vaga)"
 1994,9,Dinaburg,22,5,7,10,26,29,17,0,,Wikipédia (ordem oficial),
-1994,10,Gemma,22,4,6,12,18,45,14,0,rebaixado,Wikipédia (ordem oficial),
+1994,10,Gemma,22,4,6,12,18,45,14,0,,Wikipédia (ordem oficial),"não caiu: 10º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da temporada (Wikipédia: ""Dissolved after the season"")"
 1994,11,Liepājas Metalurgs,22,2,5,15,16,46,9,0,,Wikipédia (ordem oficial),
 1994,12,Ķīmiķis,22,1,6,15,10,53,8,0,rebaixado,Wikipédia (ordem oficial),
 1995,1,Skonto,28,25,3,0,99,15,78,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
@@ -48,7 +48,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,3,Dinaburg,28,13,8,7,53,31,47,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1996,4,RAF Jelgava,28,11,6,11,37,45,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1996,5,Liepājas Metalurgs,28,11,5,12,32,44,38,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1996,6,Starts,28,6,5,17,26,69,23,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1996,6,Starts,28,6,5,17,26,69,23,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: 6º, no grupo do título (a zona de queda era o grupo B: o 9º na barragem e o 10º rebaixado): não cumpriu as exigências da federação para a Virslīga e jogou a Pirmā līga de 1997 (RSSSF, let97.html: ""like Starts, Jurnieks could not fulfill all requirements that the LFF imposes on Virsliga clubs, and therefore both will play in the Pirma liga in 1997"")"
 1996,7,Lokomotīve Daugavpils,30,10,9,11,38,45,39,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1996,8,Blāzma,30,9,6,15,37,54,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1996,9,Skonto/Metāls,30,7,6,17,25,53,27,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
@@ -60,8 +60,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,5,Liepājas Metalurgs,24,9,4,11,27,32,31,0,,Wikipédia (ordem oficial),
 1997,6,RAF Jelgava,24,8,5,11,25,42,29,0,,Wikipédia (ordem oficial),"não caiu: o Universitāte (RAF Jelgava) recusou-se a jogar a Virslīga de 1998 por problemas financeiros (RSSSF, let98.html: ""Universitate refused to play in Virsliga due to financial problems"")"
 1997,7,Valmiera,24,8,4,12,29,43,28,0,,Wikipédia (ordem oficial),
-1997,8,Lokomotīve Daugavpils,24,5,2,17,29,52,17,0,rebaixado,Wikipédia (ordem oficial),
-1997,9,Blāzma,24,1,5,18,10,69,8,0,,Wikipédia (ordem oficial),
+1997,8,Lokomotīve Daugavpils,24,5,2,17,29,52,17,0,,Wikipédia (ordem oficial),"não caiu: 8º de 9, fora da zona de queda (a RSSSF, let97.html, risca a linha depois do 8º): desistiu da Virslīga de 1998 e o FK Rēzekne ficou na liga (RSSSF, let97.html: ""after the season, Universitate and Lokomotive withdrew from the Virsliga 1998, and FK Rezekne retained its first division status""; let98.html: ""Lokomotive do not exist anymore due to financial problems"")"
+1997,9,Blāzma,24,1,5,18,10,69,8,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o Universitāte e o Lokomotīve desistiram de 1998 (RSSSF, let97.html: ""FK Rezekne retained its first division status"")"
 1998,1,Skonto,28,21,4,3,98,27,67,0,campeao,Wikipédia (ordem oficial),
 1998,2,Liepājas Metalurgs,28,17,6,5,62,25,57,0,,Wikipédia (ordem oficial),
 1998,3,Ventspils,28,16,6,6,56,23,54,0,,Wikipédia (ordem oficial),
@@ -299,7 +299,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024,7,Metta,36,10,6,20,34,76,36,0,,Wikipédia (ordem oficial),
 2024,8,Tukums 2000,36,9,8,19,38,81,35,0,,Wikipédia (ordem oficial),
 2024,9,Grobiņa,36,8,5,23,34,78,29,0,,Wikipédia (ordem oficial),
-2024,10,FS Jelgava,36,6,7,23,28,82,25,0,,Wikipédia (ordem oficial),
+2024,10,FS Jelgava,36,6,7,23,28,82,25,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o Valmiera ficou sem licença para 2025 (RSSSF, let2024.html: ""because of that, FS Jelgava were reprieved from relegation"")"
 2025,1,Riga FC,36,27,7,2,85,26,88,0,campeao,Wikipédia (ordem oficial),
 2025,2,RFS,36,28,3,5,100,39,87,0,,Wikipédia (ordem oficial),
 2025,3,Liepāja,36,18,7,11,59,55,61,0,,Wikipédia (ordem oficial),

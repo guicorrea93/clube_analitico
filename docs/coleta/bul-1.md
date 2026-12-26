@@ -6,6 +6,8 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 
 **Total:** 17773 jogos (6215 com data, 5159 com a hora local), 47723 gols, 137 clubes. Sem a ESPN e sem o football-data (não têm a liga búlgara): sem autores dos gols nem cartões (só os das fichas das finais do mata-mata, na Wikipédia).
 
+**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** 38 jogos cuja nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca "awd", com "W.O.: vitória dada ao ..." na observação (o placar fica o da matriz, que as tabelas contam): 1953 8, 1968/69 15, 1969/70 12, 1997/98 3.
+
 **Fontes:**
 - RSSSF: a página única bulghist.html (o mata-mata, com os jogos, e as tabelas até 1992), a página de cada temporada (tablesb/bulgYY.html: as datas do mata-mata até 1936/37 e as tabelas desde 1992/93), a lista de campeões (bulgchamp.html) e a de artilheiros (bulgtops.html, desde 1948/49);
 - ogol (zerozero, "liga-bulgara"): base dos jogos desde 1999/00, com data, hora (no horário de Brasília; no pacote, a hora local da Bulgária) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-bul-1/`;
@@ -476,7 +478,7 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 
 - o Marek Dupnitsa caiu no play-off com o 2º da 2ª divisão (RSSSF: Marek 0-0 e 1-2 Rozova Dolina); a Wikipédia marca só os dois últimos
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Lokomotiv Sofia', 'Chernomorets Burgas'])
-- rebaixados (Akademik Sofia, Beroe Stara Zagora, Marek Dupnitsa) diferentes da marca da Wikipédia (Akademik Sofia, Beroe Stara Zagora)
+- Marek Dupnitsa não está na temporada seguinte, mas não caiu: saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Beroe, Akademik Sofia")
 
 ### 1982/83
 
@@ -491,7 +493,8 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - tabela da RSSSF x jogos — Botev Vratsa tabela [30, 10, 10, 10, 31, 32, 30] jogos [30, 9, 10, 11, 29, 34, 28]
 - os jogos da matriz não fecham com as tabelas publicadas em 2 clubes: a classificação final fica com os números publicados (observação na linha)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 6 posições (ex.: ['Spartak Varna', 'Chernomorets Burgas'])
-- rebaixados (Belasitsa Petrich, Haskovo, Lokomotiv Plovdiv, Volov Shumen) diferentes da marca da Wikipédia (Haskovo, Lokomotiv Plovdiv)
+- Volov Shumen não está na temporada seguinte, mas não caiu: saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Lokomotiv Plovdiv, Haskovo")
+- Belasitsa Petrich não está na temporada seguinte, mas não caiu: saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Lokomotiv Plovdiv, Haskovo")
 
 ### 1984/85
 
@@ -732,6 +735,8 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 ### 2010/11
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Montana', 'Slavia Sofia'])
+- Pirin 1922 Blagoevgrad não está na temporada seguinte, mas não caiu: licença profissional negada para 2011/12, 13º colocado (Wikipédia: "The team did not receive a license for professional football for the next season"; RSSSF, bulg2011.html: "the forced relegation of Pirin Blagoevgrad")
+- rebaixados (Akademik Sofia, Sliven) diferentes da marca da Wikipédia (Akademik Sofia, Pirin 1922 Blagoevgrad, Sliven)
 
 ### 2011/12
 
@@ -774,7 +779,9 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 ### 2014/15
 
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Lokomotiv Sofia', 'Litex Lovech'])
-- rebaixados (CSKA Sofia, Haskovo, Lokomotiv Sofia, Marek Dupnitsa) diferentes da marca da Wikipédia (Haskovo, Lokomotiv Sofia, Marek Dupnitsa)
+- Lokomotiv Sofia não está na temporada seguinte, mas não caiu: licença negada para 2015/16, 3º colocado (RSSSF, bulg2015.html: "Lokomotiv (Sofija) and CSKA were denied a top level license for 2015/16")
+- CSKA Sofia não está na temporada seguinte, mas não caiu: licença negada para 2015/16, 5º colocado (RSSSF, bulg2015.html: "Lokomotiv (Sofija) and CSKA were denied a top level license for 2015/16")
+- rebaixados (Haskovo, Marek Dupnitsa) diferentes da marca da Wikipédia (Haskovo, Lokomotiv Sofia, Marek Dupnitsa)
 
 ### 2015/16
 
@@ -826,7 +833,8 @@ Gerado por `python coleta/bul-1/importar.py`. Pacote em `data/coleta/bul-1/pacot
 - placar diferente na matriz da Wikipédia — Septemvri Sofia x Dunav Ruse: ogol 2-1; Wikipédia 1-1
 - placar diferente na matriz da Wikipédia — Septemvri Sofia x Lokomotiv Plovdiv: ogol 1-3; Wikipédia 1-0
 - placar diferente na matriz da Wikipédia — Septemvri Sofia x Slavia Sofia: ogol 1-2; Wikipédia 3-2
-- rebaixados (Septemvri Sofia, Vereya) diferentes da marca da Wikipédia (Vereya)
+- Vereya não está na temporada seguinte, mas não caiu: expulso da liga pela federação em 07/05/2019, depois de um aviso da UEFA (Wikipédia: "BFU expels a club from the First League"); expulsão não é queda (D-18)
+- rebaixados (Septemvri Sofia) diferentes da marca da Wikipédia (Vereya)
 
 ### 2019/20
 

@@ -6,7 +6,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - **Edições:** 35, de 1992 a 2025/26.
 - **Jogos:** 5365; **gols:** 14174; **gols com autor:** 4260 (30%); **cartões:** 0; **jogos com estatísticas** (chutes, faltas, escanteios): 0.
-- **Clubes:** 52; **artilheiros:** 35 temporadas com artilheiro (39 linhas, com empates).
+- **Clubes:** 51; **artilheiros:** 35 temporadas com artilheiro (39 linhas, com empates).
 - **Classificação final:** 35 temporadas; **rodada a rodada:** 23 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 810 linhas, de 70 tabelas.
 - **Observação da competição:** A liga da Moldávia independente, desde 1992 (Divizia Națională até 2021/22, Super Liga de 2022/23 a 2024/25, Liga em 2025/26): a primavera de 1992, outono-primavera de 1992/93 a 2016/17, o outono de transição de 2017, ano civil em 2018 e 2019 e outono-primavera desde 2020/21.
@@ -17,9 +17,10 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 
 - ogol (zerozero, "liga-moldava"): base dos jogos desde 2007/08, com data, hora (convertida do horário de Brasília para a hora local) e rodada; as edições de 1992 a 2006/07 vêm vazias. Os rótulos são o ano do fim até 2014/15 e há dois "2017" (2016/17 e o outono de 2017): o baixador usa o id de cada edição (`OGOL_ID` em edicoes.py). Em 2008/09, 2010/11 e 2014/15 o calendário do ogol para em março: o resto vem da matriz da Wikipédia, com a data e a rodada das rodadas da RSSSF. Calendários em `data/cache/ogol-mda-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992 a 2006/07 e, desde 2022/23, das duas fases, com a data e a hora do ogol pelo par e pelo placar; nas outras, conferência jogo a jogo) e as tabelas (ordem oficial, punições, notas); os jogos de ouro de 2015/16 e 2016/17, das fichas;
-- RSSSF: a página de cada temporada (tablesm/mold92.html a mold2026.html; 2017 = mold2017a, 2020/21 = mold2020): as tabelas e, desde 1995/96, os jogos rodada a rodada (a rodada, a data desde 1996/97, o 3º placar quando a matriz não fecha com as tabelas, `casar_rsssf`, e os autores dos gols quando a conta fecha com o placar: de 1997/98 a 2008/09 e desde 2022/23); desde 2007/08, voto na conferência do ogol; a lista de campeões (moldchamp.html) e a de artilheiros (moldtops.html). As páginas misturam UTF-8, entidades e bytes ISO-8859-2: `texto_rsssf` lê os três.
+- RSSSF: a página de cada temporada (tablesm/mold92.html a mold2026.html; 2017 = mold2017a, 2020/21 = mold2020): as tabelas e, desde 1995/96, os jogos rodada a rodada (a rodada, a data desde 1996/97, o 3º placar quando a matriz não fecha com as tabelas, `casar_rsssf`, e os autores dos gols quando a conta fecha com o placar: de 1997/98 a 2008/09 e desde 2022/23); desde 2007/08, voto na conferência do ogol; a lista de campeões (moldchamp.html) e a de artilheiros (moldtops.html). As páginas misturam UTF-8, entidades e bytes ISO-8859-2: `texto_rsssf` lê os três;
+- transfermarkt (o calendário da "super-liga", MO1N, de 2017 a 2025/26; antes ele não tem a liga): as páginas que a revisão baixou em 25/12/2026, em `data/coleta/mda-1/transfermarkt/` (`TM_SAISON`): 2ª fonte das datas do ogol (`datas_por_fontes`).
 
-**Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1). Placar da matriz diferente da RSSSF (anos sem ogol): fica a RSSSF só quando fecha melhor com as tabelas. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18: fusão, desistência, dissolução e exclusão não são queda; `NAO_REBAIXADOS`, com a fonte). Os resultados anulados (2002/03 FC Hîncești, 2007/08 Rapid Ghidighici, 2014/15 Costuleni e Veris) ficam fora do pacote, como na tabela oficial (`FORA_ANULADOS`), com a nota na edição. Pontos: 2 por vitória em 1992, 1992/93 e 1993/94; 3 desde 1994/95.
+**Regras da importação:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1). Placar da matriz diferente da RSSSF (anos sem ogol): fica a RSSSF só quando fecha melhor com as tabelas. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo (D-18: fusão, desistência, dissolução, exclusão e licença negada não são queda; `NAO_REBAIXADOS`, com a fonte: 2011/12, o Sfîntul Gheorghe sem a licença); o clube da zona de queda que ficou na liga não leva a marca e tem a nota "rebaixado em campo, readmitido" (D-18 d, `READMITIDOS`: 1993/94, 2011/12, 2012/13, 2013/14 e 2017), conferido com a linha de queda da RSSSF e a marca da Wikipédia (revisão de 26/12/2026). Datas da RSSSF pelas regras comuns (`intervalos.py`): intervalo sem outra fonte, sem data e a nota "data entre ... (a página dá só o intervalo)" (D-228); dia com "?", o dia e a nota "data incerta" (D-246). Desde 2017, a data do ogol contra o transfermarkt e a RSSSF (`datas_por_fontes`): os dois de acordo num dia diferente, fica o dia deles (6 jogos). Os resultados anulados (2002/03 FC Hîncești, 2007/08 Rapid Ghidighici, 2014/15 Costuleni e Veris) ficam fora do pacote, como na tabela oficial (`FORA_ANULADOS`), com a nota na edição. Pontos: 2 por vitória em 1992, 1992/93 e 1993/94; 3 desde 1994/95.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (saldo em 30 tabelas, confronto direto em 8, número de vitórias em 3).
 
@@ -38,7 +39,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1758 | 24% | 0% | 55% | 0% | 0% | 0% | 0% | 21% | 0.0 |
 | 2000s | 1352 | 98% | 22% | 99% | 0% | 0% | 0% | 0% | 69% | 0.0 |
-| 2010s | 1591 | 94% | 75% | 94% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 1591 | 94% | 74% | 94% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 664 | 100% | 96% | 100% | 0% | 0% | 0% | 0% | 53% | 0.0 |
 
 ## 5. Formato do campeonato ao longo do tempo
@@ -122,7 +123,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - FC Tiraspol: 1
 - Dacia Chișinău: 1
 
-**Rebaixamentos:** 41 no total; quem mais caiu: Speranța Nisporeni (2), FC Tighina (2), FC Bălți (2), Prut Leova (1), Cahul-2005 (1).
+**Rebaixamentos:** 40 no total; quem mais caiu: Speranța Nisporeni (2), Rapid Ghidighici (2), FC Tighina (2), FC Bălți (2), Prut Leova (1).
 
 **Punições em pontos:**
 
@@ -154,6 +155,16 @@ Registradas em `coleta/mda-1/importar.py`; cada uma também aparece no relatóri
 - **2021/22 · FC Florești:** excluído nas férias de inverno, com 6 pontos a menos por manipulação de resultados, e os jogos restantes dados por 0-3 contra ele (RSSSF, mold2022.html: "Florești were excluded and relegated to Divizia A during the winter break; all remaining matches are awarded 0-3 against them")
 - **2022/23 · Sfîntul Gheorghe:** o clube acabou depois da temporada (RSSSF, mold2024.html: "Sfîntul Gheorghe (Suruceni) has ceased to be")
 - **2022/23 · Dinamo-Auto Tiraspol:** ficou na Super Liga pelo grupo de acesso (3º, "[SL]"), mas não obteve a licença (RSSSF, mold2024.html: "Dinamo-Auto (Tiraspol) has failed to obtain the Super Liga license")
+- **2011/12 · Sfîntul Gheorghe:** 10º, fora da zona de queda: não obteve a licença da Divizia Națională para 2012/13, e o CSCA-Rapid e o Costuleni, os dois da zona, ficaram na liga (Wikipédia en, 2011–12 Moldovan National Division: "CSCA–Rapid Chișinău and FC Costuleni were originally relegated on competitive grounds, but were both spared later after Sfintul Gheorghe Suruceni did not obtain a National Division licence for 2012–13")
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **1993/94 · Progresul Briceni:** 13º (Vilia Briceni), abaixo da linha de queda da RSSSF e com a marca da Wikipédia en, mas na liga de 1994/95 como Progresul Briceni; a RSSSF (mold94.html) só dá três rebaixados ("Relegated: Sinteza, Moldova, Speranta"); as fontes não dão o motivo
+- **2011/12 · Rapid Ghidighici:** 11º; ficou na liga porque o Sfîntul Gheorghe não obteve a licença e só um clube da Divizia A subiu (Wikipédia en: "originally relegated on competitive grounds, but were both spared later")
+- **2011/12 · FC Costuleni:** 12º; ficou na liga porque o Sfîntul Gheorghe não obteve a licença e só um clube da Divizia A subiu (Wikipédia en: "originally relegated on competitive grounds, but were both spared later")
+- **2012/13 · Speranța Crihana Veche:** 11º, abaixo da linha de queda da RSSSF (mold2013.html, que só marca o Nistru "Relegated"); ficou na liga de 2013/14, depois da desistência do Iskra-Stal (9º, "do not enter 2013/14")
+- **2013/14 · FC Bălți:** 11º; ficou na liga com a exclusão do Rapid Ghidighici (Wikipédia en, 2013–14 Moldovan National Division: "Spared from relegation")
+- **2017 · Dinamo-Auto Tiraspol:** 9º, abaixo da linha de queda da RSSSF; ficou na liga porque o Dacia desistiu antes de 2018 (RSSSF, mold2017a.html: "as FC Dacia withdrew before the start of the 2018 season, FC Dinamo-Auto remained at the top level")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -163,7 +174,7 @@ Registradas em `coleta/mda-1/importar.py`; cada uma também aparece no relatóri
 
 ## 8. O que não deu para coletar
 
-- **Datas de 1992 a 1995/96:** o ogol não tem os jogos e a RSSSF só tem tabelas (1992 a 1994/95) ou rodadas sem a data (1995/96); de 1992 a 1994/95, nem as rodadas. Em 1996/97 e 1997/98, só parte das rodadas tem a data.
+- **Datas de 1992 a 1995/96:** o ogol não tem os jogos e a RSSSF só tem tabelas (1992 a 1994/95) ou rodadas sem a data (1995/96); de 1992 a 1994/95, nem as rodadas. Em 1996/97 e 1997/98, só parte das rodadas tem a data (as outras dão os dois dias da rodada, "[Aug 3,4]": sem data, com a nota da D-228).
 - **Datas de 2010/11 depois de março de 2011:** o ogol para em 06/03/2011 e a página da RSSSF dessa temporada não tem as rodadas: 91 jogos sem data.
 - **Autores dos gols:** a RSSSF não tem os autores de 1992 a 1996/97 nem de 2009/10 a 2021/22; nos outros anos, ficam só os jogos em que a conta fecha com o placar. Sem a ESPN, sem cartões.
 
@@ -173,7 +184,7 @@ Registradas em `coleta/mda-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1992 a 1995/96. O ogol não tem esses jogos. A RSSSF só traz as tabelas até 1994/95 e as rodadas sem o dia em 1995/96. De 1992 a 1994/95 não há nem as rodadas. Em 1996/97 e 1997/98, só parte das rodadas tem a data. Em 2010/11, 91 jogos ficam sem data: o ogol para em 06/03/2011 e a página da RSSSF não tem as rodadas.
+- Sem datas de 1992 a 1995/96. O ogol não tem esses jogos. A RSSSF só traz as tabelas até 1994/95 e as rodadas sem o dia em 1995/96. De 1992 a 1994/95 não há nem as rodadas. Em 1996/97, 1997/98, 1998/99, 2002/03 e 2003/04, as rodadas que a RSSSF dá com dois dias ("[Aug 3,4]") ficam sem data, com a nota "data entre 3 e 4/08 (a página dá só o intervalo)" (D-228): são 295 jogos. Em 1999/00, 3 jogos com o dia marcado "?" ("[Oct 6?]") ficam com esse dia e a nota "data incerta" (D-246). Em 2010/11, 91 jogos ficam sem data: o ogol para em 06/03/2011 e a página da RSSSF não tem as rodadas.
 - Autores dos gols só pelas rodadas da RSSSF, de 1997/98 a 2008/09 e desde 2022/23, e só quando a conta fecha com o placar. De 2005/06 a 2021/22 os autores vêm sem o minuto ou faltam. Não há cartões: a ESPN e o football-data não têm a liga.
 - 1994/95: a matriz da Wikipédia não fecha com as tabelas em 2 clubes, e a RSSSF só tem a tabela. A classificação fica com os números publicados.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): o campeonato da RSS da Moldávia (1940, 1945 a 1991/92), as barragens e os grupos de acesso com a Liga 1, e 2026/27. Os resultados anulados ficam fora do pacote, como na tabela oficial: o FC Hîncești em 2002/03, o Rapid Ghidighici (2005–2008) em 2007/08, o Costuleni e o Veris em 2014/15.
@@ -181,8 +192,8 @@ Registradas em `coleta/mda-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Base: o ogol desde 2007/08, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF, que votam e dão os autores. Em 2008/09, 2010/11 e 2014/15 o ogol para em março; o resto vem da matriz, com a data e a rodada da RSSSF. Antes de 2007/08, a base é a matriz, com a rodada, a data, os autores e o 3º placar das rodadas da RSSSF (casar_rsssf, desde 1995/96). Desde 2022/23, a matriz das duas fases, com a data do ogol (MATRIZ_COM_DATAS_OGOL), e o 2º quadro "match2_" da Faza 2. Pontos: 2 até 1993/94, 3 desde 1994/95.
-- Fases: 1998/99 tem o grupo do título e o de rebaixamento, com os pontos levados. Na Faza 2, 2022/23 a 2024/25 começam do zero e 2025/26 começa com a metade dos pontos entre os 6 (BONUS). Os jogos de ouro de 2015/16 (Dacia 0-1 Sheriff) e de 2016/17 (1-1, 0-3 nos pênaltis) estão na fase "Desempate". FORA_ANULADOS tira os jogos anulados do ogol, da matriz e da RSSSF. Não caíram (D-18): Spumante 1996/97, Unisport 1998/99, Haiduc/Politehnica 2000/01, Tiligul-Tiras 2008/09, Iskra-Stal 2012/13, Rapid 2013/14, FC Tiraspol 2014/15, Academia e Saksan 2016/17, Dacia 2017, Dacia Buiucani e Speranța 2020/21, Florești 2021/22, Sfîntul Gheorghe e Dinamo-Auto 2022/23.
-- Correções com fonte: no ogol, Iskra-Stal 1-0 Nistru (2011/12), Zimbru 3-1 FC Tiraspol (2014/15) e duas datas e duas rodadas trocadas (Saksan 2016/17, Petrocub x Codru 2020/21). Na matriz, FC Tiraspol 4-0 Dinamo-Auto (2014/15). Fica sem data o Moldova-Gaz x Unisport de 1998/99 (a data da RSSSF é impossível). Identidade 1 (23/12/2026): o Constructorul fica com o FC Tiraspol, o Victoria Cahul de 1996 a 1998 e o CSCA-Steaua de 2007/08 com o Rapid Ghidighici, o Steaua de 2004/05 com o Rapid Ghidighici (2005–2008), o Haiduc-Sporting com o Politehnica UTM e o FC Hîncești com o Petrocub, todos pelos links. A RSSSF mistura UTF-8, entidades e bytes ISO-8859-2 (texto_rsssf).
+- Fases: 1998/99 tem o grupo do título e o de rebaixamento, com os pontos levados. Na Faza 2, 2022/23 a 2024/25 começam do zero, e 2025/26 começa com a metade dos pontos que os 6 fizeram entre si (BONUS). De 2022/23 a 2025/26, a classificação final é a tabela publicada da Faza 2 para os 6 (10 jogos; D-74, ULTIMA_FASE, como na arm-1; MDA1-001). Em 2025/26 os pontos levados ficam em ajuste_pontos. Os 2 últimos ficam com os jogos da Faza 1. Os jogos de ouro de 2015/16 (Dacia 0-1 Sheriff) e de 2016/17 (1-1, 0-3 nos pênaltis) estão na fase "Desempate". FORA_ANULADOS tira os jogos anulados do ogol, da matriz e da RSSSF. Não caíram (D-18): Spumante 1996/97, Unisport 1998/99, Haiduc/Politehnica 2000/01, Tiligul-Tiras 2008/09, Sfîntul Gheorghe 2011/12 (sem a licença), Iskra-Stal 2012/13, Rapid 2013/14, FC Tiraspol 2014/15, Academia e Saksan 2016/17, Dacia 2017, Dacia Buiucani e Speranța 2020/21, Florești 2021/22, Sfîntul Gheorghe e Dinamo-Auto 2022/23. Rebaixados em campo e readmitidos (D-18 d, READMITIDOS, sem a marca e com a nota): Progresul/Vilia Briceni 1993/94, CSCA-Rapid e Costuleni 2011/12, Speranța Crihana Veche 2012/13, FC Bălți 2013/14 e Dinamo-Auto 2017. A zona de queda foi conferida com a linha da RSSSF e a marca da Wikipédia (parecer de 26/12/2026).
+- Correções com fonte: no ogol, Iskra-Stal 1-0 Nistru (2011/12), Zimbru 3-1 FC Tiraspol (2014/15) e duas datas e duas rodadas trocadas (Saksan 2016/17, Petrocub x Codru 2020/21). Na matriz, FC Tiraspol 4-0 Dinamo-Auto (2014/15). Desde 2017, a data do ogol é conferida com o calendário do transfermarkt (data/coleta/mda-1/transfermarkt/, as páginas que a revisão baixou) e com a RSSSF (datas.data_por_fontes). Em 6 jogos os dois concordam contra o ogol e fica a data deles, sem a hora do ogol. O Moldova-Gaz x Unisport de 1998/99 fica sem data (a data da RSSSF é impossível). Os 4 jogos da 27ª rodada de 2005/06 ficam em 27/03/2006 ("moved forward from May 14"). Identidade 1 (23/12/2026), seguindo os links: o Constructorul fica com o FC Tiraspol; o Victoria Cahul de 1996 a 1998 e o CSCA-Steaua de 2007/08 com o Rapid Ghidighici; o Haiduc-Sporting com o Politehnica UTM; o FC Hîncești com o Petrocub. Revisão de 26/12/2026: o Steaua de 2004/05 vai para o Rapid Ghidighici, o clube de 1950, com as cidades de cada época na observação (D-242). O Codru Călărași de 1992/93 a 1996/97 fica com o nome e a cidade da época no cadastro, e não como ULIM Chișinău (MDA1-003). Os nomes de época vêm do epocas.py comum (MDA1-004). A RSSSF mistura UTF-8, entidades e bytes ISO-8859-2 (texto_rsssf).
 
 ## 10. Arquivos
 

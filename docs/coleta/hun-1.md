@@ -8,7 +8,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 **Hora:** a hora local do jogo, no horário de Budapeste (`Europe/Budapest`; PE-T1): 4609 pelo ogol (no horário de Brasília), convertidas por `coleta/comum-europa/fuso.py`. A ESPN vem na frente; depois, o ogol; depois, o football-data. 575 horas do ogol ficam de fora (574 passam da meia-noite no horário local e 1 cai antes das 08:00 ou depois das 22:59): é a marca de hora desconhecida do ogol.
 
-**Datas (D-228):** 16 jogos sem data (da matriz da Wikipédia) estão sob um intervalo de datas na página da temporada na RSSSF ("[Sep 26,27]") e levam "data entre ... (a página dá só o intervalo)" na observação; 0 não casam. Nos jogos com data (do ogol), fica o dia do ogol, com aviso se cair fora do intervalo.
+**Datas (D-228):** 16 jogos sem data (da matriz da Wikipédia) estão sob um intervalo de datas na página da temporada na RSSSF ("[Sep 26,27]") e levam "data entre ... (a página dá só o intervalo)" na observação; 0 não casam. Nos jogos com data (do ogol), fica o dia do ogol (D-245, 26/12/2026): 0 dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" na observação, e os de fora do intervalo com aviso.
 
 **Fontes:**
 - Wikipédia (en): matriz de resultados de cada temporada (base dos jogos até 1999/00 e em 2000/01 e 2001/02, cujas fases o ogol não separa), tabelas (ordem oficial, punições) e confrontos de colocação de 1970;
@@ -678,6 +678,8 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Diósgyőr x Videoton, ogol 2005-08-07, RSSSF 2005-08-06)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Tatabánya', 'Ferencváros'])
+- Ferencváros não está na temporada seguinte, mas não caiu: expulso da 1ª divisão: a licença de 2006/07 foi retirada em 25/07/2006, três dias antes do início da temporada, por não cumprir as exigências financeiras (RSSSF hong06: "Expelled"; o Vasas, 15º, ficou com a vaga)
+- rebaixados (Pápa) diferentes da marca da Wikipédia (Ferencváros, Pápa)
 - hora do ogol que passa da meia-noite no horário de Budapeste (a marca de hora desconhecida do ogol), fica sem hora: 15 jogos
 
 ### 2006/07
@@ -733,6 +735,11 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - Puskás Akadémia x Videoton (2014-08-30): fica Videoton 3-0 Puskás Akadémia (mando da matriz da Wikipédia); o ogol dá Puskás Akadémia 0-3 Videoton
 - Dunaújváros PASE x Nyíregyháza (2014-09-13): fica Nyíregyháza 0-0 Dunaújváros PASE (mando da matriz da Wikipédia); o ogol dá Dunaújváros PASE 0-0 Nyíregyháza
 - 4 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Videoton x Pápa, ogol 2014-07-26, RSSSF 2014-07-25)
+- Győri ETO não está na temporada seguinte, mas não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- Kecskemét não está na temporada seguinte, mas não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- Pécsi MFC não está na temporada seguinte, mas não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- Nyíregyháza não está na temporada seguinte, mas não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- rebaixados (Dunaújváros PASE, Pápa) diferentes da marca da Wikipédia (Dunaújváros PASE, Győri ETO, Kecskemét, Nyíregyháza, Pápa, Pécsi MFC)
 
 ### 2015/16
 
@@ -798,6 +805,7 @@ Gerado por `python coleta/hun-1/importar.py`. Pacote em `data/coleta/hun-1/pacot
 - Os clubes das regiões anexadas na guerra (1938-1944) têm o país de hoje: Nagyváradi AC (Oradea) e Kolozsvári AC (Cluj-Napoca), Romênia; Újvidéki AC (Novi Sad), Sérvia; VSS Košice (o Kassai AC, também na fase nacional de 1908/09), Eslováquia, o mesmo clube do tch-1.
 - Nas fontes sem link (ogol, RSSSF), o nome pelos padrões do cadastro (`PADROES`), com os nomes de época da RSSSF ("Bp.Kinizsi" = Ferencváros, "Bp.Dózsa" = Újpest, "KAC" = Kispest = Honvéd, "Bástya" = Szegedi AK até 1931 e "Bp.Bástya" = MTK em 1951-1952).
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
+- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira `epoca:<nome>:<faixa>` no `nomes_fonte` quando traz palavra nova ou não tem a palavra principal do nome de hoje (regra comum, `coleta/comum-europa/epocas.py`); a sigla por extenso ("Budapesti AK" do BAK, "FTC") e o nome de hoje mais longo que o de exibição ficam de fora (EPOCAS_IGNORAR).
 
 ## O que não deu para coletar
 

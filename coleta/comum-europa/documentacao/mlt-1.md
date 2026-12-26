@@ -201,7 +201,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - King's Own Malta Regiment: 1
 - Marsaxlokk: 1
 
-**Rebaixamentos:** 136 no total; quem mais caiu: Birkirkara (11), St. George's (10), Rabat Ajax (8), Żabbar St. Patrick (7), Marsa (7).
+**Rebaixamentos:** 135 no total; quem mais caiu: Birkirkara (11), St. George's (10), Rabat Ajax (8), Żabbar St. Patrick (7), Marsa (7).
 
 **Punições em pontos:**
 
@@ -223,6 +223,7 @@ Registradas em `coleta/mlt-1/importar.py`; cada uma também aparece no relatóri
 ### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
 
 - **2008/09 · Marsaxlokk:** começou a temporada de 2009/10 na 1ª divisão e foi rebaixado em 11/09/2009, com os resultados anulados, por suborno num jogo de 23/11/2008 contra o Msida St. Joseph (RSSSF, malt2010.html): exclusão, não queda em campo (D-18)
+- **1993/94 · St. Andrews:** 7º de 10, fora da zona de queda (RSSSF, malt94.html: "Rabat and Mqabba relegated"): o Luxol St Andrews fundiu-se com o Birkirkara no Birkirkara Luxol de 1994/95 (RSSSF: "Birkirkara and Luxol merged to form Birkirkara Luxol for the 1994/95 season"; a Wikipédia, 1993–94 Maltese Premier League, diz que ele foi para a 3ª divisão "due to the refresh the team"): não queda em campo (D-18)
 
 ### Rebaixados em campo e readmitidos (`READMITIDOS`)
 
@@ -256,6 +257,7 @@ Registradas em `coleta/mlt-1/importar.py`; cada uma também aparece no relatóri
 - De 1999/2000 a 2015/16, a fase final começa com a metade dos pontos da 1ª fase, arredondada para cima. É regulamento, e a diferença fica em ajuste_pontos; a classificação traz os pontos oficiais da última fase. Onde a Wikipédia arredonda para baixo (2000/01, 2007/08) ou troca os ajustes (2003/04, 2011/12), ficam os pontos da RSSSF, que seguem a regra (15 clubes). Punições aplicadas: 1951/52, 1966/67, 1977/78, 1983/84 (o -1 do Valletta, que a RSSSF diz incerto), 1989/90, 2004/05, 2009/10 (Msida -10, só na Wikipédia), 2011/12 (Marsaxlokk -4), 2013/14 e 2016/17. Os -2 de 1999/2000 e o -5 do Qormi em 2020/21 foram na 2ª divisão e não entram.
 - As decisões somam 25 desempates (pelo título, de colocação e barragens internas) e as Final Four de 2024/25 e 2025/26. Vêm da malthist e das páginas da RSSSF, com a data das fichas da Wikipédia e o código do ogol. Os dois turnos de 2024/25 e 2025/26 viram as fases "1º Turno - ..." e "2º Turno - ...". A classificação dessas duas temporadas sai da Final Four e da tabela agregada, que fecha com os jogos. Os resultados anulados ficam fora das tabelas e do pacote: o Valletta United em 1912/13, o Vittoriosa Stars e o Marsaxlokk em 2009/10. 2019/20 e 2020/21 ficam como interrompidas, com campeão declarado; em 2020/21 caem 4.
 - Identidade 1 (23/12/2026), 54 clubes. Seguem as junções da Wikipédia (Valletta United, Ħamrun United, Sliema Athletics, Vittoriosa Rovers). Os links que não são de clube têm chave própria: King's Own Malta Regiment, Malta University, Cottonera e Malta Police. O Sliema Rangers de 1920/21 fica separado do Sliema Wanderers (LINK_NOME), e os rótulos do Ħamrun e do Valletta, trocados na matriz de 1992/93, foram corrigidos (TROCA_MATRIZ). O Marsaxlokk de 2008/09 não caiu em campo (D-18). O Msida e o Ħamrun caíram em 2008/09, mas foram readmitidos. Até 1944/45, as fontes não dão rebaixamento.
+- Ajuste de 26/12/2026 (parecer da revisão do lote 1, item 1; D-18): o St. Andrews (Luxol) de 1993/94, 7º, fora da zona ('Rabat and Mqabba relegated', malt94.html), fundiu-se com o Birkirkara no Birkirkara Luxol, então não caiu. O Floriana x Hamrun de 1977/78 ('rated as a win for Ħamrun with the same result') fica com o 0-0 de campo e os pontos passados (-1 e +1), como as tabelas.
 
 ## 10. Arquivos
 

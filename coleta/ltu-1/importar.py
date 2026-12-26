@@ -45,6 +45,7 @@ import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 sys.path.append(str(AQUI.parent / "lva-1"))   # o leitor dos autores dos gols da RSSSF (coleta/lva-1/rsssf_autores.py), no fim da busca
 import rsssf_autores  # noqa: E402
+import intervalos  # noqa: E402  (D-246: a nota padrão do dia incerto, 26/12/2026)
 from edicoes import (DADOS, ENTREGUERRAS, GRUPOS, INTERROMPIDA, MODERNAS, OGOL_DESDE, RAIZ, TEMPORADAS,  # noqa: E402
                      ano_fim, ano_inicio, nome_oficial, outono_primavera, rsssf_nome, rsssf_url, wiki_titulo)
 from pacote import gravar  # noqa: E402
@@ -191,6 +192,10 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("2000", "Kareda Kaunas"): ("foi excluído por ser time-satélite do FBK Kaunas (RSSSF, lito01.html: \"Kareda Kaunas and "
                                 "Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and "
                                 "Zalgiris Vilnius\"); a exclusão não é queda em campo (D-18)"),
+    # (item 1 do parecer de 26/12/2026, D-18: fora da zona e na liga do ano seguinte com outro nome não é queda)
+    ("1931", "Freya Klaipėda"): ("3º de 7, fora da zona (o 7º, o Tauras, jogou a barragem e caiu: RSSSF, litohist.html, "
+                                 "\"Promotion: Makabi Kaunas - Tauras Kaunas +:-\"): jogou a liga de 1932 como Freya VfR "
+                                 "Klaipėda (RSSSF, litohist.html, tabela de 1932), que tem cadastro próprio"),
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
@@ -944,12 +949,18 @@ def rodadas_rsssf(t: str) -> list[dict]:
         return []
     res, secao, rodada, data, comecou, pausa, liga_vista = [], "", None, None, False, False, False
     iv = None   # (o intervalo de dias da linha de data, D-228)
+    dia_inc, apos_data = None, False   # (D-246: o dia com "?" da linha de data; a linha anterior foi a de data)
     linhas_pg = pg[0].split("\n")
     for i_l, l in enumerate(linhas_pg):
         st = l.strip()
         if not st:
             continue
         recuo = l[:1].isspace()
+        # (2000: nas rodadas com a hora na frente, o jogo sem hora vem recuado logo abaixo da data: "[Oct 24?]" e
+        # "       Kaunas      5-1  Atlantas"; ele é jogo, não autor de gol)
+        if recuo and apos_data and comecou and not pausa and _jogo_rs(st):
+            recuo = False
+        apos_data = False
         if not recuo and SECAO_LIGA.match(st):
             secao, rodada, data, pausa, iv = st.rstrip(":"), None, None, False, None
             continue
@@ -962,7 +973,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
         m = RODADA_RS.match(st)
         if m and not recuo:
             comecou, pausa = True, False
-            rodada = _romano(m.group(2))
+            rodada, dia_inc = _romano(m.group(2)), None
             data = _data_rs(m.group(3), t) if m.group(3) else None
             iv = _intervalo_rs(m.group(3), t) if m.group(3) and "postponed" not in m.group(3) else None
             continue
@@ -971,6 +982,12 @@ def rodadas_rsssf(t: str) -> list[dict]:
         eh_data, d_ = _linha_data(st, t)
         if eh_data:
             data, iv = d_, (None if d_ else _intervalo_rs(st, t))
+            # D-246 (26/12/2026): "[Oct 24?]" fica com o dia, com "data incerta (a página: 24/10?)"
+            m_inc = re.match(r"^\[\s*([A-Za-z]{3}[a-z]*\.?\s+\d{1,2})\s*\?\s*\]$", st)
+            dia_inc = _data_rs(m_inc.group(1), t) if m_inc and not d_ else None
+            if dia_inc:
+                data = dia_inc
+            apos_data = True
             continue
         # (linha de tabela, separador, nota e o fim de uma nota da linha de cima; a hora na frente é linha de jogo)
         if (re.match(r"^\d+[.\s]|^[-=_]+$|^(NB|Note)\b", st) and not re.match(r"^\d{1,2}[.:]\d{2}\s+\S", st)) or \
@@ -984,6 +1001,8 @@ def rodadas_rsssf(t: str) -> list[dict]:
         incerta = any("?" in n or "later" in n for n in notas)
         res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data),
                     "intervalo": None if d_jogo or incerta else iv, "a": j["a"].strip(),
+                    "nota_data": intervalos.nota_d246(dia_inc) if dia_inc and not d_jogo and not incerta
+                    and data == dia_inc else None,
                     "b": j["b"].strip(), "gm": j["gm"], "gv": j["gv"],
                     "nota": "; ".join(n.strip() for n in notas if not _data_rs(n, t) and not re.search(r"\d+\s*$", n)
                                       and "Att" not in n) or None,
@@ -1056,6 +1075,8 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         j["_rs"] = r
         r["_j"] = j
         j["rodada"] = r["rodada"]
+        if not j["data"] and r["data"] and r.get("nota_data"):   # (D-246: o dia com "?" da RSSSF, com a nota)
+            j["obs"] = "; ".join(x for x in (j["obs"], r["nota_data"]) if x)
         j["data"] = j["data"] or r["data"]
         if r.get("intervalo"):   # (D-228: sem data, com o intervalo na observação; com a data de outra fonte, ela fica)
             j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"], j["data"], "ogol")) if x)

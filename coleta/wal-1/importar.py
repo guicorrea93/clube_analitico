@@ -33,6 +33,7 @@ import clubes_wal as clubes  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_wal  # noqa: E402
+import intervalos  # noqa: E402  (D-228, D-245, D-246: as notas padrão da Europa, 26/12/2026)
 import wiki_gre  # noqa: E402
 from edicoes import (CACHE, DADOS, INTERROMPIDA, OGOL_USAR, PROXIMA, RAIZ, SPLIT_DESDE, TEMPORADAS, ano_fim,  # noqa: E402
                      ano_inicio, nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
@@ -132,9 +133,18 @@ NAO_REBAIXADOS: dict[tuple, str] = {
                                       "this, Rhyl remain at the top level\"): exclusão pela licença, não queda em campo (D-18)"),
     ("2017/18", "Bangor City"): ("2º, não recebeu a licença para 2018/19 (RSSSF, wal2018.html: \"Bangor City were denied a "
                                  "first level license for 2018/19\"): exclusão pela licença, não queda em campo (D-18)"),
+    # (item 1 do parecer de 26/12/2026, D-18)
+    ("1993/94", "Haverfordwest County"): ("16º, saiu para a Welsh Division One por conta própria (Wikipédia, 1993–94 League "
+                                          "of Wales: \"Resigned for Welsh Division One\", a marca do 16º; a RSSSF, wal94.html, "
+                                          "não dá a zona): desistência, não queda em campo (D-18)"),
+    ("2012/13", "Llanelli Town"): ("11º, liquidado depois de jogar todos os jogos, o que salvou o Afan Lido (RSSSF, "
+                                   "wal2013.html: \"on Apr 22, Llanelli were liquidated, after having played all their "
+                                   "fixtures; due to this, Afan Lido escaped relegation\"): não queda em campo (D-18)"),
 }
 # observação de uma linha da classificação: (temporada, clube) -> texto
 OBS_CLUBE: dict[tuple, str] = {
+    ("2012/13", "Afan Lido"): ("rebaixado em campo, readmitido: o Llanelli foi liquidado (RSSSF, wal2013.html: \"due to "
+                               "this, Afan Lido escaped relegation\"); D-18 d"),
     ("2004/05", "Cefn Druids"): ("17º, escapou do rebaixamento porque só um clube da 2ª divisão cumpriu as exigências para "
                                  "subir (RSSSF, wal05.html: \"Cefn Druids later escaped relegation as only one club (Grange "
                                  "Quins) fulfilled promotion requirements\"); D-18"),
@@ -585,14 +595,18 @@ def iv_rsssf(t: str, j: dict) -> str | None:
         return None
     d1, d2, duvida = iv
     N_D228[t]["sob intervalo"] += 1
+    # (o texto e a regra do módulo comum: D-228 sem o dia; D-245 com o dia do ogol dentro do intervalo, que fica, com a
+    # nota; o dia do ogol fora do intervalo não vale: sem data, com a nota)
+    data_, nota = intervalos.decidir({"tipo": "intervalo", "ini": d1, "fim": d2, "dias": [d1, d2], "incerto": duvida},
+                                     j["data"], "ogol")
     if not j["data"]:
         N_D228[t]["sem data"] += 1
-        return f"{data_entre(d1, d2)} (a página dá só o intervalo{', com \"?\"' if duvida else ''})"
-    N_D228[t]["com data"] += 1
-    if not d1 <= j["data"] <= d2:
+    elif data_:
+        N_D228[t]["com data"] += 1
+    else:
         N_D228[t]["fora"] += 1
-        return f"o ogol dá um dia fora do intervalo da RSSSF ({data_entre(d1, d2)}); fica a do ogol"
-    return None
+        j["data"] = None
+    return nota
 
 
 def esperados_fase(e: dict) -> int | None:
@@ -638,6 +652,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, ocor
             else:
                 if x.get("data") and not j["data"]:
                     j["data"] = x["data"]
+                    if x.get("data_incerta"):   # (D-246: o dia com "?" da RSSSF)
+                        j["nota_d246"] = intervalos.nota_d246(x["data"])
                 elif x.get("data") and j["data"] != x["data"]:
                     j["data_rs"] = x["data"]
                 if x.get("intervalo"):   # (D-228: a rodada de vários dias, no jogo que o casar juntou; ver iv_rsssf)
@@ -1129,6 +1145,7 @@ def main() -> None:
             if j.get("data_rs"):
                 obs = junta(obs, f"a RSSSF dá a data {j['data_rs']}")
             obs = junta(obs, iv_rsssf(t, j))
+            obs = junta(obs, j.get("nota_d246"))
             x_es = espn_do_jogo(t, j, espn_dia)   # (a hora pela ordem das fontes: hora_jogo, PE-57)
             hora = hora_jogo(t, j, x_es)
             tab["partidas"].append({

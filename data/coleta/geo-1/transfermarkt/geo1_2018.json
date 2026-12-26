@@ -1,0 +1,1442 @@
+[
+{
+"id": "3007128",
+"data": "2018-03-02",
+"gm": 2,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3007129",
+"data": "2018-03-03",
+"gm": 6,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3007130",
+"data": "2018-03-05",
+"gm": 1,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3007131",
+"data": "2018-03-05",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3007132",
+"data": "2018-03-05",
+"gm": 3,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3007133",
+"data": "2018-03-09",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3007134",
+"data": "2018-03-10",
+"gm": 0,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3007135",
+"data": "2018-03-10",
+"gm": 1,
+"gv": 4,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Saburtalo"
+},
+{
+"id": "3007136",
+"data": "2018-03-11",
+"gm": 1,
+"gv": 4,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3007137",
+"data": "2018-03-11",
+"gm": 0,
+"gv": 1,
+"m": "FC Samtredia",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3007140",
+"data": "2018-03-16",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3007138",
+"data": "2018-03-16",
+"gm": 4,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3007139",
+"data": "2018-03-17",
+"gm": 1,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Rustavi"
+},
+{
+"id": "3007141",
+"data": "2018-03-18",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3007142",
+"data": "2018-03-18",
+"gm": 2,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3018381",
+"data": "2018-03-31",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3018380",
+"data": "2018-03-31",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3018382",
+"data": "2018-03-31",
+"gm": 3,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3018383",
+"data": "2018-04-01",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3018384",
+"data": "2018-04-01",
+"gm": 0,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3018385",
+"data": "2018-04-04",
+"gm": 0,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3018386",
+"data": "2018-04-04",
+"gm": 1,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3018387",
+"data": "2018-04-05",
+"gm": 1,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3018388",
+"data": "2018-04-05",
+"gm": 0,
+"gv": 3,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Dila Gori"
+},
+{
+"id": "3018389",
+"data": "2018-04-05",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3018392",
+"data": "2018-04-14",
+"gm": 1,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3018391",
+"data": "2018-04-14",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3018390",
+"data": "2018-04-15",
+"gm": 2,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3018393",
+"data": "2018-04-15",
+"gm": 0,
+"gv": 0,
+"m": "FC Samtredia",
+"v": "FC Dila Gori"
+},
+{
+"id": "3018394",
+"data": "2018-04-15",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3018399",
+"data": "2018-04-20",
+"gm": 3,
+"gv": 1,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3018396",
+"data": "2018-04-21",
+"gm": 2,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "FC Rustavi"
+},
+{
+"id": "3018397",
+"data": "2018-04-21",
+"gm": 1,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3018398",
+"data": "2018-04-22",
+"gm": 0,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Samtredia"
+},
+{
+"id": "3018395",
+"data": "2018-04-22",
+"gm": 2,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3018402",
+"data": "2018-04-26",
+"gm": 1,
+"gv": 3,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3018400",
+"data": "2018-04-26",
+"gm": 0,
+"gv": 0,
+"m": "FC Samtredia",
+"v": "FC Rustavi"
+},
+{
+"id": "3018403",
+"data": "2018-04-27",
+"gm": 2,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "FC Saburtalo"
+},
+{
+"id": "3018404",
+"data": "2018-04-27",
+"gm": 4,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3018401",
+"data": "2018-04-27",
+"gm": 3,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3018408",
+"data": "2018-05-01",
+"gm": 0,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3018406",
+"data": "2018-05-01",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Samtredia"
+},
+{
+"id": "3018409",
+"data": "2018-05-01",
+"gm": 1,
+"gv": 1,
+"m": "Kolkheti-1913 Poti",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3018407",
+"data": "2018-05-02",
+"gm": 1,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3018405",
+"data": "2018-05-02",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3018410",
+"data": "2018-05-05",
+"gm": 0,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3018413",
+"data": "2018-05-05",
+"gm": 2,
+"gv": 2,
+"m": "Kolkheti-1913 Poti",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3018411",
+"data": "2018-05-06",
+"gm": 1,
+"gv": 1,
+"m": "FC Samtredia",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3018412",
+"data": "2018-05-06",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3018414",
+"data": "2018-05-06",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3040327",
+"data": "2018-05-11",
+"gm": 5,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3040330",
+"data": "2018-05-12",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3040328",
+"data": "2018-05-12",
+"gm": 1,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3040329",
+"data": "2018-05-12",
+"gm": 0,
+"gv": 3,
+"m": "Chikhura Sachkhere",
+"v": "FC Dila Gori"
+},
+{
+"id": "3040331",
+"data": "2018-05-13",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3040332",
+"data": "2018-05-19",
+"gm": 1,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3040333",
+"data": "2018-05-19",
+"gm": 2,
+"gv": 0,
+"m": "Kolkheti-1913 Poti",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3040335",
+"data": "2018-05-20",
+"gm": 0,
+"gv": 4,
+"m": "FC Rustavi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3040334",
+"data": "2018-05-20",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3040336",
+"data": "2018-05-20",
+"gm": 4,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "3040337",
+"data": "2018-05-24",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Rustavi"
+},
+{
+"id": "3040338",
+"data": "2018-05-25",
+"gm": 2,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3040339",
+"data": "2018-05-25",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3040340",
+"data": "2018-05-26",
+"gm": 1,
+"gv": 3,
+"m": "Chikhura Sachkhere",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3040341",
+"data": "2018-05-26",
+"gm": 2,
+"gv": 2,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Samtredia"
+},
+{
+"id": "3049612",
+"data": "2018-06-09",
+"gm": 1,
+"gv": 4,
+"m": "FC Samtredia",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3049613",
+"data": "2018-06-09",
+"gm": 2,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3049614",
+"data": "2018-06-09",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3049615",
+"data": "2018-06-10",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3049616",
+"data": "2018-06-10",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3049617",
+"data": "2018-06-16",
+"gm": 0,
+"gv": 0,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Rustavi"
+},
+{
+"id": "3049618",
+"data": "2018-06-16",
+"gm": 3,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Samtredia"
+},
+{
+"id": "3049619",
+"data": "2018-06-17",
+"gm": 1,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3049620",
+"data": "2018-06-17",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3049621",
+"data": "2018-06-18",
+"gm": 1,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3049622",
+"data": "2018-06-22",
+"gm": 2,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3049624",
+"data": "2018-06-22",
+"gm": 2,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3049623",
+"data": "2018-06-23",
+"gm": 0,
+"gv": 1,
+"m": "FC Samtredia",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3049625",
+"data": "2018-06-23",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3049626",
+"data": "2018-06-23",
+"gm": 1,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3057980",
+"data": "2018-06-27",
+"gm": 3,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3057981",
+"data": "2018-06-28",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3057984",
+"data": "2018-06-29",
+"gm": 2,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "FC Samtredia"
+},
+{
+"id": "3057982",
+"data": "2018-06-29",
+"gm": 1,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3057983",
+"data": "2018-06-29",
+"gm": 3,
+"gv": 6,
+"m": "Kolkheti-1913 Poti",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3066030",
+"data": "2018-07-04",
+"gm": 1,
+"gv": 3,
+"m": "FC Samtredia",
+"v": "FC Saburtalo"
+},
+{
+"id": "3066031",
+"data": "2018-07-04",
+"gm": 3,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3066032",
+"data": "2018-07-05",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3066033",
+"data": "2018-07-05",
+"gm": 4,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3066034",
+"data": "2018-07-05",
+"gm": 5,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3092291",
+"data": "2018-08-03",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3092292",
+"data": "2018-08-04",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3092293",
+"data": "2018-08-04",
+"gm": 3,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3092294",
+"data": "2018-08-06",
+"gm": 3,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3092295",
+"data": "2018-10-03",
+"gm": 2,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3092300",
+"data": "2018-08-10",
+"gm": 0,
+"gv": 4,
+"m": "FC Samtredia",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3092299",
+"data": "2018-08-11",
+"gm": 1,
+"gv": 3,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Saburtalo"
+},
+{
+"id": "3092297",
+"data": "2018-08-12",
+"gm": 1,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3092298",
+"data": "2018-08-12",
+"gm": 2,
+"gv": 4,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3092296",
+"data": "2018-09-12",
+"gm": 0,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3098925",
+"data": "2018-08-17",
+"gm": 2,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3098924",
+"data": "2018-08-18",
+"gm": 0,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Rustavi"
+},
+{
+"id": "3098923",
+"data": "2018-08-18",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3098922",
+"data": "2018-08-19",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3098926",
+"data": "2018-10-17",
+"gm": 3,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3098927",
+"data": "2018-08-25",
+"gm": 3,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3098928",
+"data": "2018-08-25",
+"gm": 0,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3098929",
+"data": "2018-08-26",
+"gm": 1,
+"gv": 0,
+"m": "FC Samtredia",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3098930",
+"data": "2018-08-26",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3098931",
+"data": "2018-10-31",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3098932",
+"data": "2018-08-31",
+"gm": 1,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3098933",
+"data": "2018-08-31",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3098934",
+"data": "2018-09-01",
+"gm": 0,
+"gv": 2,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Dila Gori"
+},
+{
+"id": "3098935",
+"data": "2018-09-02",
+"gm": 0,
+"gv": 4,
+"m": "Sioni Bolnisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3098936",
+"data": "2018-09-02",
+"gm": 5,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3106707",
+"data": "2018-09-14",
+"gm": 3,
+"gv": 5,
+"m": "FC Samtredia",
+"v": "FC Dila Gori"
+},
+{
+"id": "3106708",
+"data": "2018-09-15",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3106710",
+"data": "2018-09-16",
+"gm": 0,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3106709",
+"data": "2018-09-16",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3106711",
+"data": "2018-09-16",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3110335",
+"data": "2018-09-21",
+"gm": 1,
+"gv": 0,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3110336",
+"data": "2018-09-23",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Rustavi"
+},
+{
+"id": "3110338",
+"data": "2018-09-23",
+"gm": 0,
+"gv": 3,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3110337",
+"data": "2018-09-23",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3110339",
+"data": "2018-09-24",
+"gm": 2,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Samtredia"
+},
+{
+"id": "3111174",
+"data": "2018-09-27",
+"gm": 2,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3111175",
+"data": "2018-09-27",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3111176",
+"data": "2018-09-27",
+"gm": 3,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3111177",
+"data": "2018-09-28",
+"gm": 0,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "FC Saburtalo"
+},
+{
+"id": "3111178",
+"data": "2018-09-28",
+"gm": 1,
+"gv": 1,
+"m": "FC Samtredia",
+"v": "FC Rustavi"
+},
+{
+"id": "3112759",
+"data": "2018-09-30",
+"gm": 0,
+"gv": 0,
+"m": "Kolkheti-1913 Poti",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3112760",
+"data": "2018-09-30",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3112761",
+"data": "2018-10-01",
+"gm": 1,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3112762",
+"data": "2018-10-01",
+"gm": 1,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Samtredia"
+},
+{
+"id": "3112763",
+"data": "2018-10-02",
+"gm": 1,
+"gv": 1,
+"m": "FC Rustavi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3112959",
+"data": "2018-10-05",
+"gm": 0,
+"gv": 1,
+"m": "Kolkheti-1913 Poti",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3112960",
+"data": "2018-10-06",
+"gm": 2,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3112961",
+"data": "2018-10-06",
+"gm": 1,
+"gv": 0,
+"m": "FC Samtredia",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3112962",
+"data": "2018-10-07",
+"gm": 0,
+"gv": 3,
+"m": "FC Rustavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3112963",
+"data": "2018-10-07",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3112964",
+"data": "2018-10-19",
+"gm": 2,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "FC Dila Gori"
+},
+{
+"id": "3112965",
+"data": "2018-10-20",
+"gm": 4,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Samtredia"
+},
+{
+"id": "3112968",
+"data": "2018-10-21",
+"gm": 2,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3112967",
+"data": "2018-10-21",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3112966",
+"data": "2018-10-21",
+"gm": 4,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3112969",
+"data": "2018-10-26",
+"gm": 1,
+"gv": 2,
+"m": "FC Rustavi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3112970",
+"data": "2018-10-27",
+"gm": 1,
+"gv": 1,
+"m": "Kolkheti-1913 Poti",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3112971",
+"data": "2018-10-27",
+"gm": 1,
+"gv": 8,
+"m": "FC Samtredia",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3112973",
+"data": "2018-10-27",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "3112972",
+"data": "2018-10-28",
+"gm": 0,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3123347",
+"data": "2018-11-02",
+"gm": 0,
+"gv": 0,
+"m": "Chikhura Sachkhere",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3123348",
+"data": "2018-11-03",
+"gm": 3,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3123349",
+"data": "2018-11-03",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Rustavi"
+},
+{
+"id": "3123350",
+"data": "2018-11-04",
+"gm": 0,
+"gv": 1,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Samtredia"
+},
+{
+"id": "3123351",
+"data": "2018-11-04",
+"gm": 2,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3123352",
+"data": "2018-11-09",
+"gm": 0,
+"gv": 3,
+"m": "FC Rustavi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3123353",
+"data": "2018-11-10",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3123354",
+"data": "2018-11-10",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3123355",
+"data": "2018-11-11",
+"gm": 0,
+"gv": 8,
+"m": "FC Samtredia",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3123356",
+"data": "2018-11-11",
+"gm": 1,
+"gv": 4,
+"m": "Dinamo Tbilisi",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3123360",
+"data": "2018-11-21",
+"gm": 0,
+"gv": 2,
+"m": "Chikhura Sachkhere",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3123358",
+"data": "2018-11-24",
+"gm": 0,
+"gv": 1,
+"m": "Kolkheti-1913 Poti",
+"v": "FC Rustavi"
+},
+{
+"id": "3123359",
+"data": "2018-11-24",
+"gm": 3,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Samtredia"
+},
+{
+"id": "3123357",
+"data": "2018-11-25",
+"gm": 1,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3123361",
+"data": "2018-11-26",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3123362",
+"data": "2018-11-29",
+"gm": 1,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3123363",
+"data": "2018-11-29",
+"gm": 0,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3123365",
+"data": "2018-11-30",
+"gm": 5,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Kolkheti-1913 Poti"
+},
+{
+"id": "3123366",
+"data": "2018-11-30",
+"gm": 5,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3123364",
+"data": "2018-11-30",
+"gm": 0,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3123367",
+"data": "2018-12-03",
+"gm": 3,
+"gv": 0,
+"m": "FC Rustavi",
+"v": "FC Samtredia"
+},
+{
+"id": "3123370",
+"data": "2018-12-04",
+"gm": 0,
+"gv": 2,
+"m": "Kolkheti-1913 Poti",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3123369",
+"data": "2018-12-04",
+"gm": 0,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3123371",
+"data": "2018-12-04",
+"gm": 4,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3123368",
+"data": "2018-12-04",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Chikhura Sachkhere"
+},
+{
+"id": "3123373",
+"data": "2018-12-08",
+"gm": 2,
+"gv": 1,
+"m": "Chikhura Sachkhere",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3123375",
+"data": "2018-12-08",
+"gm": 1,
+"gv": 4,
+"m": "FC Samtredia",
+"v": "FC Saburtalo"
+},
+{
+"id": "3123376",
+"data": "2018-12-08",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3123372",
+"data": "2018-12-08",
+"gm": 1,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Rustavi"
+},
+{
+"id": "3123374",
+"data": "2018-12-08",
+"gm": 4,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Kolkheti-1913 Poti"
+}
+]

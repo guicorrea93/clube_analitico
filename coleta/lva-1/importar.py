@@ -40,6 +40,7 @@ import clubes_lva as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
+import epocas as epocas_comum  # noqa: E402  (D-03: nomes de época, parecer de 26/12/2026)
 import wiki_gre  # noqa: E402
 import rsssf_autores  # noqa: E402  (o leitor dos autores dos gols da RSSSF, nesta pasta; o ltu-1 também o usa)
 import kazhe  # noqa: E402  (as matrizes do kazhe.lv, antes da guerra; ajustes de 25/12/2026)
@@ -187,6 +188,29 @@ NAO_REBAIXADOS: dict[tuple, str] = {
                            "a 3ª divisão, o que salvou o FS Jelgava (RSSSF, let2024.html: \"denied a license of the 2025 "
                            "season and forcibly relegated to the third level; because of that, FS Jelgava were reprieved "
                            "from relegation\"); o rebaixamento à força não é queda em campo (D-18)"),
+    # (item 1 do parecer de 26/12/2026, D-18: dissolvido, sem licença ou desistente fora da zona não é queda)
+    ("1994", "Pārdaugava"): ("6º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a "
+                             "Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): "
+                             "dissolvido depois da temporada (Wikipédia: \"Dissolved after the season\")"),
+    ("1994", "Gemma"): ("10º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, "
+                        "1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da "
+                        "temporada (Wikipédia: \"Dissolved after the season\")"),
+    ("1996", "Starts"): ("6º, no grupo do título (a zona de queda era o grupo B: o 9º na barragem e o 10º rebaixado): não "
+                         "cumpriu as exigências da federação para a Virslīga e jogou a Pirmā līga de 1997 (RSSSF, let97.html: "
+                         "\"like Starts, Jurnieks could not fulfill all requirements that the LFF imposes on Virsliga clubs, "
+                         "and therefore both will play in the Pirma liga in 1997\")"),
+    ("1997", "Lokomotīve Daugavpils"): ("8º de 9, fora da zona de queda (a RSSSF, let97.html, risca a linha depois do 8º): "
+                                        "desistiu da Virslīga de 1998 e o FK Rēzekne ficou na liga (RSSSF, let97.html: "
+                                        "\"after the season, Universitate and Lokomotive withdrew from the Virsliga 1998, "
+                                        "and FK Rezekne retained its first division status\"; let98.html: \"Lokomotive do "
+                                        "not exist anymore due to financial problems\")"),
+}
+# na zona de queda e na temporada seguinte (D-18 d; parecer de 26/12/2026): a nota "rebaixado em campo, readmitido"
+READMITIDOS: dict[tuple, str] = {
+    ("1997", "Blāzma"): ("o Universitāte e o Lokomotīve desistiram de 1998 (RSSSF, let97.html: \"FK Rezekne retained its "
+                         "first division status\")"),
+    ("2024", "FS Jelgava"): ("o Valmiera ficou sem licença para 2025 (RSSSF, let2024.html: \"because of that, FS Jelgava were "
+                             "reprieved from relegation\")"),
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
@@ -237,6 +261,11 @@ EXCLUIDO: dict[str, tuple[str, str]] = {}
 # nome da época (D-03): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome com que o clube
 # aparece nas tabelas da Wikipédia das temporadas, quando é outro que o de hoje
 EPOCAS: dict[str, list[tuple[str, str, str]]] = {}
+# (preenchido por epocas_d03, a função comum; aqui os nomes conferidos à mão que são só outra forma do nome de hoje)
+EPOCAS_IGNORAR: dict[str, set] = {
+    "BFC Daugavpils": {"Daugavpils"}, "Tukums 2000": {"Tukums"},   # (a forma curta)
+    "RFK Riga": {"Rīgas FK"}, "RFS": {"Rīgas FS"}, "Universitātes Sports": {"US"},   # (a sigla por extenso, ou o contrário)
+}
 
 COMPETICAO = {
     "slug": "lva-1", "nome": "Campeonato Letão", "nome_curto": "Letão", "tipo": "liga", "nivel": 1,
@@ -988,6 +1017,37 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
                  f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)"
                  + (f"; {len(sem)} jogos da RSSSF sem par na matriz (ex.: {sem[0]['a']} {sem[0]['gm']}-{sem[0]['gv']} "
                     f"{sem[0]['b']}, rodada {sem[0]['rodada']})" if sem else ""))
+
+
+def epocas_d03(nomes: dict, ignorar: dict[str, set] | None = None) -> dict[str, list[tuple[str, str, str]]]:
+    """D-03 (item 6 do parecer de 26/12/2026): os nomes de época pela função comum (coleta/comum-europa/epocas.py), a partir
+    dos nomes das tabelas da Wikipédia em cada temporada ("wikipedia:<nome>" no nomes_fonte). A cidade de hoje no começo
+    do nome de exibição ("Pärnu Vaprus", "Tallinna Dünamo") não é a palavra principal: compara-se com o nome sem ela
+    ("Vaprus"), e a cidade, a chave e a exibição contam como nome de hoje. Numa temporada com dois nomes na Wikipédia,
+    vale o que não é de época. `ignorar`: {exibição: nomes conferidos à mão que não são de época (a forma curta)}."""
+    res = {}
+    for c, fontes in nomes.items():
+        if c not in clubes.CLUBES:
+            continue
+        ex, cid = clubes.exibicao(c), clubes.CLUBES[c][0] or ""
+        palavras = ex.split()
+        while len(palavras) > 1 and epocas_comum._palavras(palavras[0]) and epocas_comum._palavras(cid) and all(
+                any(epocas_comum._mesma(p, q, 0.75) for q in epocas_comum._palavras(cid))
+                for p in epocas_comum._palavras(palavras[0])):
+            palavras = palavras[1:]
+        base, cidades = " ".join(palavras), [cid, ex, c]
+        por_t = defaultdict(set)
+        for k, ts in fontes.items():
+            fonte, _, nome = k.partition(":")
+            if fonte == "wikipedia":
+                for t in ts:
+                    por_t[t].add(nome)
+        um = {t: sorted(ns, key=lambda n: (epocas_comum.e_nome_de_epoca(n, base, cidades), n))[0]
+              for t, ns in por_t.items()}
+        fx = epocas_comum.faixas(um, base, cidades, TEMPORADAS_ORDEM.get, ignorar=(ignorar or {}).get(ex, ()))
+        if fx:
+            res[ex] = fx
+    return res
 
 
 # ------------------------------------------------------------------ tabela
@@ -2736,6 +2796,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS and t not in INTERROMPIDA:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
@@ -2940,6 +3002,7 @@ def main() -> None:
             nomes[x["clube"]][f"wikipedia:{x['clube']}"].add(x["temporada"])
     if (set(CORRIGE_MATRIZ) | set(CORRIGE_PAR_MATRIZ)) - USADOS_MATRIZ:
         raise SystemExit(f"correção da matriz sem o jogo: {sorted((set(CORRIGE_MATRIZ) | set(CORRIGE_PAR_MATRIZ)) - USADOS_MATRIZ)}")
+    EPOCAS.update(epocas_d03(nomes, EPOCAS_IGNORAR))   # (D-03, item 6 do parecer de 26/12/2026)
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,

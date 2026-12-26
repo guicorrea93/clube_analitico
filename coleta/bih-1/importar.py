@@ -30,6 +30,8 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_bih as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import ordem as ordem_comum  # noqa: E402
+import epocas  # noqa: E402
 import fuso  # noqa: E402
 import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
@@ -131,6 +133,17 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     for c in ("Bosna Visoko", "Slaven Živinice", "Rudar Zenica", "Natron Maglaj", "Budućnost Banovići",
               "Vrbanjuša Sarajevo", "Usora Žabljak")
 }
+NAO_REBAIXADOS.update({
+    # item 1 do parecer da revisão de 26/12/2026 (D-18: só a zona de queda e o play-off perdido são rebaixamento): saídas
+    # da liga fora da zona, por licença negada, desistência, dissolução ou fusão, e as sem motivo nas fontes
+    ("2020/21", "Mladost Doboj Kakanj"): "licença negada para 2021/22, 9º colocado (RSSSF, bih2021.html: \"Mladost and Krupa failed to obtain a license for the 2021/22 season; because of that, Radnik were reprieved from relegation\")",
+    ("2020/21", "Krupa"): "licença negada para 2021/22, 10º colocado (RSSSF, bih2021.html: \"Mladost and Krupa failed to obtain a license for the 2021/22 season\")",
+})
+# D-18 d (item 1 do parecer da revisão de 26/12/2026): o clube da zona de queda que ficou na liga, sem a marca, com
+# "rebaixado em campo, readmitido: <motivo>" na observação: (temporada, clube) -> motivo
+READMITIDOS: dict[tuple, str] = {
+    ("2020/21", "Radnik Bijeljina"): "ficou na liga porque o Mladost e o Krupa não tiveram a licença (RSSSF, bih2021.html: \"Radnik were reprieved from relegation\")",
+}
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
 REBAIXADOS_PELA_MARCA: set = set()
@@ -143,6 +156,18 @@ DIVERGENCIAS: dict[str, str] = {}
 ARTILHEIRO_CERTO: dict[str, list[tuple[str, str, int]]] = {}
 ARTILHEIRO_DIVERGE: dict[str, str] = {}
 POSICAO_OFICIAL: dict[str, dict[str, tuple[int, str]]] = {}
+# exceções da trava "pontos fora de ordem" (ordem.py, testar_carga.py; item 2 do parecer da revisão de 26/12/2026): a
+# classificação soma as fases (D-02) e a ordem dos clubes da fase final sai da tabela dela
+EXCECOES_ORDEM = {
+    ("1994/95", "fase:Grupo final"): "ordem pela tabela do grupo final (Wikipédia e RSSSF, bih95.html: Bosna Visoko 3 "
+                                     "pontos, Željezničar 1); a classificação soma as 3 fases",
+    ("1997/98", "fase:Play-off do título"): "ordem pela posição no grupo do play-off (os clubes da liga da Herceg-Bosna, "
+                                            "Široki Brijeg e Zrinjski, só têm os jogos do play-off; os da liga bosníaca, "
+                                            "a soma da liga e do play-off)",
+    ("1999/00", "fase:Play-off do título"): "ordem pela posição no grupo do play-off (os clubes da liga da Herceg-Bosna, "
+                                            "Široki Brijeg e Posušje, só têm os jogos do play-off; os da liga bosníaca, "
+                                            "a soma da liga e do play-off)",
+}
 EXPLICACOES: dict[str, list[str]] = {
     "1994/95": ["a liga de 1995/96 foi formada com 16 clubes; os 7 de 1994/95 que não estão nela (Bosna Visoko, Slaven "
                 "Živinice, Rudar Zenica, Natron Maglaj, Budućnost Banovići, Vrbanjuša Sarajevo e Usora Žabljak) ficam como "
@@ -215,6 +240,9 @@ EDICAO_NOTA = {
 # nome da época (D-03): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome com que o clube
 # aparece nas tabelas da Wikipédia das temporadas, quando é outro que o de hoje
 EPOCAS: dict[str, list[tuple[str, str, str]]] = {}
+# nomes da fonte que a regra comum (epocas.py) tomaria por nome de época e não são (a conferência à mão, 26/12/2026):
+# nome de exibição -> [nomes]
+EPOCAS_IGNORAR: dict[str, list[str]] = {}
 
 COMPETICAO = {
     "slug": "bih-1", "nome": "Campeonato Bósnio", "nome_curto": "Bósnio", "tipo": "liga", "nivel": 1,
@@ -753,11 +781,12 @@ N_D228: Counter = Counter()   # D-228, a conta das 32 temporadas (vai para o rel
 
 
 def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
-    """D-228 (regra comum do Guilherme, 25/12/2026; intervalos.py): o jogo sob intervalo de datas nas rodadas da RSSSF
-    ("Round 41 [Jun 9,10]") fica sem data, com "data entre 9 e 10/06 (a página dá só o intervalo)". Em 2000/01 o leitor
-    (_data_rs) já o deixava sem data; faltava a observação. Em 2002/03 (rodadas 24 e 29, "[Mar 15,16]" e "[Apr 19,20]") o
-    ogol põe os 10 jogos de cada intervalo no 1º dia (o transfermarkt também): é o dia da rodada, não o de cada jogo, e o
-    jogo fica sem data, como no cze-1."""
+    """D-228, D-245 e D-246 (regras comuns do Guilherme, 25 e 26/12/2026; intervalos.py): o jogo sob intervalo de datas
+    nas rodadas da RSSSF ("Round 41 [Jun 9,10]") fica sem data, com "data entre 9 e 10/06 (a página dá só o intervalo)".
+    Em 2000/01 o leitor (_data_rs) já o deixava sem data; faltava a observação. Em 2002/03 (rodadas 24 e 29, "[Mar 15,16]"
+    e "[Apr 19,20]") o ogol põe os 10 jogos de cada intervalo no 1º dia (o transfermarkt também): até 25/12 (PE-58) o jogo
+    ficava sem data; pela D-245 (26/12/2026) fica o dia do ogol, com "(...; dia do ogol)". D-246: o dia com "?" da página
+    ("[Sep 20?]", 2000/01) vale para o jogo sem data, com "data incerta (a página: 20/09?)"."""
     pg = pagina_rsssf(t)
     if not pg:
         return
@@ -769,10 +798,16 @@ def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
     n, sem_par = intervalos.aplicar(jogos, bls, lambda nome: nome_rs_curto(nome, cs, t), "ogol")
     N_D228.update(n)
     if n["sob intervalo"]:
-        ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 24 [Mar 15,16]\"): ficam sem data, "
-                     f"com \"data entre ...\" (D-228)"
-                     + (f"; em {n['sem data (o ogol põe a rodada num dia só)']} o ogol põe todos os jogos do intervalo num "
-                        f"dia só, o da rodada" if n["sem data (o ogol põe a rodada num dia só)"] else ""))
+        ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 24 [Mar 15,16]\"): "
+                     + (f"{n['sem data']} ficam sem data, com \"data entre ...\" (D-228)" if n["sem data"] else "")
+                     + ("; " if n["sem data"] and n["D-245"] else "")
+                     + (f"{n['D-245']} ficam com o dia do ogol, que põe todos os jogos do intervalo no 1º dia, com \"data "
+                        f"entre ... (a página dá só o intervalo; dia do ogol)\" (D-245)" if n["D-245"] else ""))
+    if n["sob dia incerto"]:
+        ocorr.append(f"{n['sob dia incerto']} jogo(s) sob dia incerto na RSSSF (\"[Sep 20?]\"): {n['D-246']} com o dia, com "
+                     f"\"data incerta (a página: ...?)\" (D-246)"
+                     + (f"; {n['dia incerto, sem data (clube com 2 jogos no dia)']} sem data (clube com 2 jogos no dia)"
+                        if n["dia incerto, sem data (clube com 2 jogos no dia)"] else ""))
     for x in sem_par:
         ocorr.append(f"D-228: jogo da RSSSF sob intervalo sem par no pacote — {x}")
 
@@ -1261,6 +1296,29 @@ RETIRADO_WO: dict[str, str] = {}
 FORA_DE_CAMPO = re.compile(r"(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|"
                            r"fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused")
 
+
+
+# D-247 (Guilherme, 26/12/2026): a D-02 (ordem pela fase alcançada) com grupos de tamanhos diferentes: entre os que pararam
+# na mesma fase de grupos, a ordem é pontos por jogo, depois saldo por jogo e gols pró por jogo (ordem.ordenar_d247); até
+# 26/12 era a posição no grupo e os pontos crus. temporada -> a fase de grupos
+D247: dict[str, str] = {"1994/95": "Primeira fase"}
+
+
+def ordem_d247(t: str, ordem_: list[str], numeros: dict, jogos: list[dict], oc: list[str]) -> list[str]:
+    """Reordena, nos lugares que eles já ocupam, os clubes que só jogaram a fase D247[t] (os eliminados nela)."""
+    fases_de = defaultdict(set)
+    for j in jogos:
+        for c in (j["m"], j["v"]):
+            fases_de[c].add(j["fase"])
+    bloco = [c for c in ordem_ if fases_de.get(c) == {D247[t]} and c in numeros]
+    linhas = [{"clube": c, "jogos": numeros[c][0], "pontos": numeros[c][6], "gols_pro": numeros[c][4],
+               "gols_contra": numeros[c][5]} for c in bloco]
+    novo = iter(x["clube"] for x in ordem_comum.ordenar_d247(linhas))
+    res = [next(novo) if c in set(bloco) else c for c in ordem_]
+    if res != ordem_:
+        oc.append(f"D-247: os {len(bloco)} eliminados na {D247[t].lower()} (grupos de tamanhos diferentes) na ordem dos pontos "
+                  f"por jogo, do saldo por jogo e dos gols pró por jogo")
+    return res
 
 def wo_pendente(v: dict, fase: str, grupo) -> dict:
     """Jogo da matriz com a célula "–" e a nota de resultado dado fora de campo: sem placar até resolver_wo."""
@@ -2770,6 +2828,8 @@ def main() -> None:
                     except KeyError as k:
                         notas_tb.setdefault(x["clube"], None)
                         ocorr[t].append(f"nota da tabela sem tradução: {k}")
+        if t in D247:   # (D-247)
+            ordem = ordem_d247(t, ordem, numeros, jogos, ocorr[t])
         for pos, c in enumerate(ordem, 1):
             j_, v_, e_, d_, gp, gc, p, b = numeros[c] if c in numeros else [0] * 8
             obs = []
@@ -2792,6 +2852,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS and t not in INTERROMPIDA:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS and c not in rebaixados:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
@@ -2826,11 +2888,13 @@ def main() -> None:
         d228(t, jogos, ocorr[t])
 
         # ---- partidas, gols e cartões
-        if era_ogol or all(j["data"] for j in jogos):
+        # (o dia incerto da D-246, "_dia_incerto", não muda a ordem nem os ids: o jogo ordena como sem data)
+        if era_ogol or all(j["data"] and not j.get("_dia_incerto") for j in jogos):
             jogos.sort(key=lambda j: (j.get("_data_ord") or j["data"] or "9999", j["rodada"] or 0,
                                       ORDEM_FASES.get(j["fase"], 50), j["m"]))
         else:
-            jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99, j["data"] or "",
+            jogos.sort(key=lambda j: (ORDEM_FASES.get(j["fase"], 50), j["grupo"] or "", j["rodada"] or 99,
+                                      "" if j.get("_dia_incerto") else j["data"] or "",
                                       j["m"], j["v"]))
         gols_ano = autor_ano = 0
         rot_id = t.replace("/", "-")
@@ -2999,6 +3063,20 @@ def main() -> None:
             nomes[x["clube"]][f"wikipedia:{x['clube']}"].add(x["temporada"])
     if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
         raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
+    # D-03 (item 6 do parecer da revisão de 26/12/2026; epocas.py): os nomes de época pelos nomes que a Wikipédia (as
+    # tabelas e a matriz) e, sem ela, a RSSSF dão ao clube em cada temporada; o EPOCAS estava vazio. Na temporada com mais
+    # de um nome na mesma fonte, vale o 1º na ordem alfabética (a escolha é fixa entre uma rodada e outra)
+    nome_tabela = defaultdict(dict)
+    for c_, por_nome in nomes.items():
+        for fonte_ in ("wikipedia", "rsssf"):
+            for k_, ts_ in sorted(por_nome.items()):
+                if k_.startswith(fonte_ + ":"):
+                    for t_ in ts_:
+                        nome_tabela[c_].setdefault(t_, k_.split(":", 1)[1])
+    _ordem_t = {t_: i_ for i_, t_ in enumerate(TEMPORADAS)}
+    EPOCAS.update(epocas.epocas(dict(nome_tabela), exibicao=clubes.exibicao,
+                                cidades=lambda c_: [clubes.CLUBES[c_][0]] if c_ in clubes.CLUBES else [],
+                                ordem=lambda t_: _ordem_t.get(t_, len(_ordem_t)), ignorar=EPOCAS_IGNORAR))
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
@@ -3040,10 +3118,12 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Total:** {jogos} jogos ({com_data} com data, {com_rodada} com rodada), {gols} gols, {len(tab['clubes'])} clubes. "
         f"Gols com autor: {len(tab['gols'])}, só os das fichas da Wikipédia do play-off de 1997/98 e 1999/00. Sem a ESPN e "
         "sem o football-data (não têm a liga bósnia): sem cartões.", "",
-        f"**Intervalo de datas (D-228, 25/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas nas rodadas "
-        "da RSSSF (2000/01, \"Round 41 [Jun 9,10]\"; 2002/03, \"Round 24 [Mar 15,16]\" e \"Round 29 [Apr 19,20]\"): "
-        "ficam sem data, com \"data entre ... (a página dá só o intervalo)\" na observação. Nos de 2002/03, o ogol (e o "
-        "transfermarkt) põe os 10 jogos de cada intervalo no 1º dia, o da rodada, e não o dia de cada jogo.", "",
+        f"**Intervalo de datas (D-228, D-245 e D-246, 25 e 26/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de "
+        "datas nas rodadas da RSSSF (2000/01, \"Round 41 [Jun 9,10]\"; 2002/03, \"Round 24 [Mar 15,16]\" e \"Round 29 "
+        f"[Apr 19,20]\"): {N_D228['sem data']} (2000/01, sem outra fonte) ficam sem data, com \"data entre ... (a página "
+        f"dá só o intervalo)\" na observação; {N_D228['D-245']} (2002/03) ficam com o dia do ogol, que põe os 10 jogos de "
+        "cada intervalo no 1º dia (o transfermarkt também), com \"(...; dia do ogol)\" (D-245, no lugar da PE-58 de 25/12). "
+        f"Dia marcado \"?\" na página (D-246): {N_D228['D-246']} jogo com o dia, com \"data incerta\".", "",
         "**Fontes:**",
         "- ogol (zerozero: \"liga-bosnia\"): base dos jogos desde 2002/03, com data, hora (convertida do horário de "
         "Brasília para a hora local) e rodada (2000/01 e 2001/02 vêm "

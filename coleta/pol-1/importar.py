@@ -146,6 +146,39 @@ NAO_REBAIXADOS = {
     ("2005/06", "Amica Wronki"): "fundiu-se com o Lech Poznań depois da temporada (nota da tabela da Wikipédia)",
     ("2007/08", "Dyskobolia"): "fundiu-se com a Polonia Varsóvia, que ficou com a vaga em 2008/09",
 }
+# trava "pontos fora de ordem" do testar_carga (ordem.py, parecer de 26/12/2026): casos legítimos. Lido com ast, sem
+# executar o importador; tem de ficar um dicionário literal.
+EXCECOES_ORDEM = {
+    ("2005/06", 15): "o Lech Poznań não pediu a licença para 2006/07 e foi posto em último (90minut.pl e Wikipédia en); o "
+                     "Amica Wronki jogou 2006/07 com o nome do Lech",
+    # (2008/09, o ŁKS Łódź 16º com 35 pontos: a observação "posto em último" já tira o caso da trava)
+}
+# parecer de 26/12/2026, item 2 (ordem oficial): onde a tabela da Wikipédia en não fecha com os jogos e a tabela do
+# 90minut.pl (a fonte dela) fecha, vale a do 90minut: temporada -> (1ª posição do trecho, clubes na ordem, nota)
+ORDEM_90MINUT = {
+    "1988/89": (7, ["Widzew Łódź", "Jagiellonia Białystok", "Śląsk Wrocław"],
+                "do 7º ao 9º pela tabela do 90minut.pl (liga585), que fecha com os jogos (ogol e 90minut): o Śląsk tem "
+                "7-14-9 e 28 pontos (Pogoń 2-1 Śląsk em 24/06/1989); a Wikipédia en dá 7-15-8, 29 pontos, e o põe em 7º"),
+}
+# bônus da 1ª fase levado para os grupos finais que a tabela da Wikipédia en não traz (D-74; parecer de 26/12/2026,
+# item 3): temporada -> {clube: bônus}. 2001/02: a metade dos pontos da 1ª fase, arredondada; as tabelas do 90minut.pl
+# (liga41 e liga42) e da RSSSF (pol02, entre colchetes) concordam
+BONUS_GRUPO = {
+    "2001/02": {"Legia Varsóvia": 14, "Wisła Cracóvia": 14, "Amica Wronki": 12, "Polonia Varsóvia": 13,
+                "Odra Wodzisław": 16, "GKS Katowice": 9, "Ruch Chorzów": 10, "Pogoń Szczecin": 12,
+                "Górnik Zabrze": 6, "Widzew Łódź": 6, "Zagłębie Lubin": 9, "Dyskobolia": 8, "KSZO Ostrowiec": 8,
+                "RKS Radomsko": 8, "Śląsk Wrocław": 9, "Stomil Olsztyn": 5},
+}
+# observação da linha da classificação, pelo motivo da queda ou da permanência (D-18; parecer de 26/12/2026, item 1):
+# (temporada, clube) -> texto. Fonte: o texto da temporada na Wikipédia en.
+OBS_CLASSIF = {
+    ("2008/09", "ŁKS Łódź"): "posto em último e rebaixado: ficou sem a licença para 2009/10 por problemas financeiros "
+                             "(em campo, 35 pontos)",
+    ("2008/09", "Cracovia"): "ficaria na zona de queda em campo; ficou porque o ŁKS Łódź, sem licença, foi posto em último",
+    ("2012/13", "Polonia Varsóvia"): "rebaixado fora de campo: ficou sem a licença da Ekstraklasa para 2013/14 por "
+                                     "problemas financeiros (terminou em 6º)",
+    ("2012/13", "Ruch Chorzów"): "rebaixado em campo (15º) e readmitido: ficou com a vaga da Polonia Varsóvia, sem licença",
+}
 # derrota para os dois (jogo não disputado, W.O. contra os dois): temporada -> [(mandante, visitante, motivo)]
 DERROTA_DOIS = {"1934": [("Garbarnia Cracóvia", "ŁKS Łódź", "jogo não disputado; W.O. contra os dois (RSSSF)")]}
 
@@ -1208,6 +1241,11 @@ def main() -> None:
 
         # ---- classificação final (o vencedor de um desempate fica à frente do perdedor)
         ordem = est["ordem"] or [x["clube"] for x in etapas[0]["tb"]["ativos"]]
+        if t in ORDEM_90MINUT:
+            p0, trecho, nota_o = ORDEM_90MINUT[t]
+            assert set(ordem[p0 - 1:p0 - 1 + len(trecho)]) == set(trecho), (t, ordem[p0 - 1:p0 - 1 + len(trecho)])
+            ordem[p0 - 1:p0 - 1 + len(trecho)] = trecho
+            ocorr[t].append(f"ordem oficial: {nota_o} (ORDEM_90MINUT)")
         for j in jogos:
             if j["fase"] == "Desempate" and t not in TORNEIOS:
                 venc, perd = (j["m"], j["v"]) if j["gm"] > j["gv"] else (j["v"], j["m"])
@@ -1231,7 +1269,7 @@ def main() -> None:
         for e in etapas:
             if e["fase"] in ("Grupo do título", "Grupo de rebaixamento"):
                 for x in e["tb"]["ativos"]:
-                    ajuste_final[x["clube"]] = x["ajuste"] or 0
+                    ajuste_final[x["clube"]] = x["ajuste"] or BONUS_GRUPO.get(t, {}).get(x["clube"], 0)
         prox = TEMPORADAS[TEMPORADAS.index(t) + 1] if t != TEMPORADAS[-1] else "2026/27"
         if t in TORNEIOS:
             rebaixados = set()
@@ -1279,8 +1317,15 @@ def main() -> None:
                 j_, v_, e_, d_, gp, gc = j_ + q[0], v_ + q[1], e_ + q[2], d_ + q[3], gp + q[4], gc + q[5]
                 p += pts[0] * q[1] + pts[1] * q[2]
                 obs.append("inclui os números do grupo final, só da tabela publicada (sem os jogos)")
-            if c in so_grupo:
+            if c in so_grupo and c in BONUS_GRUPO.get(t, {}):
+                obs.append(f"números só do {so_grupo[c]}; os pontos levam {BONUS_GRUPO[t][c]} de bônus da 1ª fase (a "
+                           f"metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)")
+            elif c in so_grupo:
                 obs.append(f"números só do {so_grupo[c]} (os pontos da 1ª fase não contam)")
+            if t in ORDEM_90MINUT and c in ORDEM_90MINUT[t][1]:
+                obs.append(ORDEM_90MINUT[t][2])
+            if (t, c) in OBS_CLASSIF:
+                obs.append(OBS_CLASSIF[(t, c)])
             if c == campeao and obs_camp:
                 obs.append(obs_camp)
             if notas_tb.get(c):

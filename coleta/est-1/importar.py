@@ -43,6 +43,8 @@ import clubes_est as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_et  # noqa: E402
+import intervalos  # noqa: E402  (D-228, D-245, D-246: as notas padrão da Europa, 26/12/2026)
+import epocas as epocas_comum  # noqa: E402  (D-03: nomes de época, parecer de 26/12/2026)
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, LIGA_ANTIGA, MATA_MATA, MODERNAS, OGOL_DESDE, OUTONO, RAIZ,  # noqa: E402
                      TEMPORADAS, ano_fim, ano_inicio, janela, nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
@@ -213,6 +215,29 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("1999", "Lelle"): ("ganhou a barragem, mas o Flora o trocou pelo FC Valga no seu sistema de clubes (RSSSF, est99.html: "
                         "\"As FC Flora decided to replace Lelle SK by FC Valga in their system, FC Valga will replace Lelle SK "
                         "in Meistriiliga 2000\")"),
+    # (item 1 do parecer de 26/12/2026, D-18: a desistência depois da temporada não é queda)
+    ("2022", "Tallinna Legion"): ("9º, ganhou a barragem (Elva 0-3 Legion), mas desistiu antes de 2023, o que manteve o Vaprus "
+                                  "na liga (RSSSF, est2022.html: \"as Legion withdrew before the 2023 season, Vaprus were "
+                                  "reprieved from relegation\")"),
+}
+# na zona de queda e na temporada seguinte (D-18 d; parecer de 26/12/2026): a nota "rebaixado em campo, readmitido"
+READMITIDOS: dict[tuple, str] = {
+    ("2012", "Tartu Tammeka"): ("o Viljandi desistiu de 2013 (RSSSF, est2012.html: \"because of this, Tartu JK Tammeka "
+                                "remained in Meistriliiga\")"),
+    ("2021", "Pärnu Vaprus"): ("o Viljandi Tulevik desistiu depois da temporada (RSSSF, est2021.html: \"because of this Pärnu "
+                               "Vaprus remained at the top level\")"),
+    ("2022", "Pärnu Vaprus"): ("o Legion desistiu antes de 2023 (RSSSF, est2022.html: \"as Legion withdrew before the 2023 "
+                               "season, Vaprus were reprieved from relegation\")"),
+}
+# a trava "pontos fora de ordem" (testar_carga.py; parecer de 26/12/2026): os casos legítimos
+EXCECOES_ORDEM = {
+    ("2008", "Narva Trans", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
+    ("2008", "Nõmme Kalju", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
+    ("2008", "Sillamäe Kalev", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
+    ("2008", "Viljandi Tulevik", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
+    ("2008", "Tartu Tammeka", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
+    ("2008", "Tallinna Kalev", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
+    ("2008", "Pärnu Vaprus", "TVMK"): "o TVMK, 3º em campo, foi posto em 10º pela federação (sem licença para 2009)",
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia
@@ -291,6 +316,11 @@ DESCLASSIFICADO: dict[str, tuple[str, str]] = {
 # nome da época (D-03): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome com que o clube
 # aparece nas tabelas da Wikipédia das temporadas, quando é outro que o de hoje
 EPOCAS: dict[str, list[tuple[str, str, str]]] = {}
+# (preenchido por epocas_d03, a função comum; aqui os nomes conferidos à mão que são só a forma curta do nome de hoje)
+EPOCAS_IGNORAR: dict[str, set] = {
+    "Nõmme Kalju": {"Kalju"}, "Paide Linnameeskond": {"Paide"},   # (a forma curta: JK Nõmme Kalju, Paide Linnameeskond)
+    "Tallinna JK": {"Tallinna Jalgpalliklubi"}, "Tartu JK": {"Tartu Jalgpalliklubi"},   # (o "JK" por extenso)
+}
 
 COMPETICAO = {
     "slug": "est-1", "nome": "Campeonato Estoniano", "nome_curto": "Estoniano", "tipo": "liga", "nivel": 1,
@@ -797,13 +827,15 @@ NOTA_RS = re.compile(r"(?i)award|annul|correct|abandon|dns|ineligib|forfeit|not 
 
 
 def _data_rs(txt: str | None, t: str) -> str | None:
-    """"Aug 22" -> "1997-08-22": no ano civil, o ano da temporada; no outono-primavera, de junho em diante o ano de
+    """"Aug 22" -> "1997-08-22": no ano civil, o ano da temporada; no outono-primavera, de julho em diante o ano de
     início. "Aug 9,10", "Aug 16-18" e as datas com "?" ficam sem data (a RSSSF dá os dias da rodada, não o do jogo)."""
     m = re.match(r"^\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*$", txt or "")
     if not m or m.group(1).title() not in MESES:
         return None
     mes = MESES[m.group(1).title()]
-    ano = (ano_inicio(t) if mes >= 6 else ano_inicio(t) + 1) if "/" in t else ano_inicio(t)
+    # (de julho em diante o ano de início: a primavera de 1997/98 vai até junho de 1998; com "mes >= 6", os jogos de
+    # 10 e 14/06/1998 ficavam em 1997, antes do começo da temporada)
+    ano = (ano_inicio(t) if mes >= 7 else ano_inicio(t) + 1) if "/" in t else ano_inicio(t)
     try:
         return date(ano, mes, int(m.group(2))).isoformat()
     except ValueError:
@@ -849,12 +881,15 @@ def dias_intervalo(iv: tuple[str, str]) -> str:
     return f"{a:%d/%m} e {b:%d/%m}"
 
 
-def texto_intervalo(iv: tuple[str, str], data: str | None = None, fonte: str = "") -> str:
+def texto_intervalo(iv: tuple[str, str], data: str | None = None, fonte: str = "", incerto: bool = False) -> str:
     """D-228: "data entre 2 e 3/08 (a página dá só o intervalo)"; com a data exata de outra fonte que cai fora do
     intervalo, "a RSSSF dá só o intervalo (entre ...); a data do <fonte>, que fica, cai fora dele" (como o cze-1)."""
     if data and not iv[0] <= data <= iv[1]:
         return f"a RSSSF dá só o intervalo (entre {dias_intervalo(iv)}); a data do {fonte}, que fica, cai fora dele"
-    return "" if data else f"data entre {dias_intervalo(iv)} (a página dá só o intervalo)"
+    if data:
+        return ""
+    # (o texto padrão do intervalos.py; com "?", "(a página dá só o intervalo, com "?")")
+    return intervalos.nota_d228({"tipo": "intervalo", "ini": iv[0], "fim": iv[1], "incerto": incerto})
 
 
 def _fecha_txt(s: str) -> bool:
@@ -878,6 +913,7 @@ def rodadas_rsssf(t: str) -> list[dict]:
         return []
     res, secao, na_liga, rodada, data = [], "", True, None, None
     iv = None   # (o intervalo de dias do cabeçalho, D-228)
+    iv_inc, dia_inc = False, None   # (o intervalo com "?" e o dia com "?" da linha de data: D-228 e D-246)
     tabela_vista = False   # (o índice do topo vem antes da tabela; a copa, depois: só ela encerra a liga)
     linhas = pg[0].split("\n")
     i = 0
@@ -905,14 +941,22 @@ def rodadas_rsssf(t: str) -> list[dict]:
         if m and not l[0].isspace():
             rodada, data = int(m.group(1)), _data_rs((m.group(2) or "").split(".")[0], t)
             iv = _intervalo_rs((m.group(2) or "").split(".")[0], t)
+            # (D-228 com "?": "[Jun 7,8?]" é o intervalo, sem data, com "(a página dá só o intervalo, com "?")")
+            iv_inc = iv is None and "?" in (m.group(2) or "") and _intervalo_rs(m.group(2).replace("?", ""), t) is not None
+            if iv_inc:
+                iv = _intervalo_rs(m.group(2).replace("?", ""), t)
+            dia_inc = None
             na_liga = True
             continue
         m = re.match(r"^\[([A-Za-z]{3}[a-z]*\.?\s+\d{1,2})\]", st)
         if m and not l[0].isspace():   # "[Aug 7]": a data dos jogos de baixo
-            data, iv = _data_rs(m.group(1), t), None
+            data, iv, iv_inc, dia_inc = _data_rs(m.group(1), t), None, False, None
             continue
         if re.match(r"^\[[^\]]*\]\s*$", st) and not l[0].isspace():   # "[?]", "[Jun 6?]", "[Aug 9,10]": sem data
-            data, iv = None, _intervalo_rs(st, t)
+            data, iv, iv_inc = None, _intervalo_rs(st, t), False
+            # D-246 (26/12/2026): "[Jun 6?]" fica com o dia, com "data incerta (a página: 06/06?)"
+            dia_inc = _data_rs(st.strip("[] ").rstrip("?").strip(), t) if st.strip("[] ").endswith("?") else None
+            data = dia_inc
             continue
         if l[0].isspace() or not na_liga or rodada is None or re.match(r"(?i)^(nb|note|g:)\b", st):
             continue
@@ -956,6 +1000,9 @@ def rodadas_rsssf(t: str) -> list[dict]:
             notas = re.findall(r"\[([^\]]*)\]?", cauda)
         d_jogo = next((_data_rs(n, t) for n in notas if _data_rs(n, t)), None)
         incerta = any("?" in n and _data_rs(n.replace("?", ""), t) for n in notas)
+        # D-246 (26/12/2026): o dia com "?" na linha do jogo ("[Jun 10?]") fica, com "data incerta (a página: 10/06?)"
+        d_inc = next((_data_rs(n.replace("?", ""), t) for n in notas if "?" in n and _data_rs(n.replace("?", ""), t)),
+                     None) if not d_jogo else None
         texto_n = [n.strip() for n in notas if not _data_rs(n, t) and NOTA_RS.search(n)]
         # os autores: a linha de baixo, recuada, entre colchetes ou começando com "G:" (às vezes em várias linhas)
         gols_txt = None
@@ -975,8 +1022,11 @@ def rodadas_rsssf(t: str) -> list[dict]:
                     g += " " + linhas[i].strip()
                     i += 1
             gols_txt = g
-        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (None if incerta else data),
-                    "intervalo": None if d_jogo or incerta else iv, "a": a_.strip(),
+        res.append({"secao": secao, "rodada": rodada, "data": d_jogo or (d_inc if incerta else data),
+                    "intervalo": None if d_jogo or incerta else iv, "iv_incerto": iv_inc and not (d_jogo or incerta),
+                    "nota_data": intervalos.nota_d246(d_inc) if d_inc else
+                    intervalos.nota_d246(dia_inc) if dia_inc and not d_jogo and data == dia_inc else None,
+                    "a": a_.strip(),
                     "b": b_.strip(), "gm": gm_, "gv": gv_, "nota": "; ".join(texto_n) or None, "awd": awd,
                     "anulado": any(re.search(r"(?i)annul", n) for n in notas), "gols_txt": gols_txt})
     res = [r for r in res if not r["anulado"]]
@@ -1204,9 +1254,12 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         j["_rs"] = r
         r["_j"] = j
         j["rodada"] = r["rodada"]
+        if not j["data"] and r["data"] and r.get("nota_data"):   # (D-246: o dia com "?" da RSSSF, com a nota)
+            j["obs"] = "; ".join(x for x in (j["obs"], r["nota_data"]) if x)
         j["data"] = j["data"] or r["data"]
         if r.get("intervalo"):   # (D-228: sem data, com o intervalo na observação; com a data de outra fonte, ela fica)
-            j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"], j["data"], "ogol")) if x)
+            j["obs"] = "; ".join(x for x in (j["obs"], texto_intervalo(r["intervalo"], j["data"], "ogol",
+                                                                       r.get("iv_incerto"))) if x)
             j["intervalo"] = r["intervalo"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r.get("awd") or r["nota"] and re.search(r"(?i)award|technical", r["nota"]):
@@ -1268,6 +1321,37 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
                   f" ({sum(1 for e in etapas for j in e['jogos'] if j.get('_rs') and j['data'])} com a data)")
                  + (f"; {len(sem)} jogos da RSSSF sem par na matriz (ex.: {sem[0]['a']} {sem[0]['gm']}-{sem[0]['gv']} "
                     f"{sem[0]['b']}, rodada {sem[0]['rodada']})" if sem else ""))
+
+
+def epocas_d03(nomes: dict, ignorar: dict[str, set] | None = None) -> dict[str, list[tuple[str, str, str]]]:
+    """D-03 (item 6 do parecer de 26/12/2026): os nomes de época pela função comum (coleta/comum-europa/epocas.py), a partir
+    dos nomes das tabelas da Wikipédia em cada temporada ("wikipedia:<nome>" no nomes_fonte). A cidade de hoje no começo
+    do nome de exibição ("Pärnu Vaprus", "Tallinna Dünamo") não é a palavra principal: compara-se com o nome sem ela
+    ("Vaprus"), e a cidade, a chave e a exibição contam como nome de hoje. Numa temporada com dois nomes na Wikipédia,
+    vale o que não é de época. `ignorar`: {exibição: nomes conferidos à mão que não são de época (a forma curta)}."""
+    res = {}
+    for c, fontes in nomes.items():
+        if c not in clubes.CLUBES:
+            continue
+        ex, cid = clubes.exibicao(c), clubes.CLUBES[c][0] or ""
+        palavras = ex.split()
+        while len(palavras) > 1 and epocas_comum._palavras(palavras[0]) and epocas_comum._palavras(cid) and all(
+                any(epocas_comum._mesma(p, q, 0.75) for q in epocas_comum._palavras(cid))
+                for p in epocas_comum._palavras(palavras[0])):
+            palavras = palavras[1:]
+        base, cidades = " ".join(palavras), [cid, ex, c]
+        por_t = defaultdict(set)
+        for k, ts in fontes.items():
+            fonte, _, nome = k.partition(":")
+            if fonte == "wikipedia":
+                for t in ts:
+                    por_t[t].add(nome)
+        um = {t: sorted(ns, key=lambda n: (epocas_comum.e_nome_de_epoca(n, base, cidades), n))[0]
+              for t, ns in por_t.items()}
+        fx = epocas_comum.faixas(um, base, cidades, TEMPORADAS_ORDEM.get, ignorar=(ignorar or {}).get(ex, ()))
+        if fx:
+            res[ex] = fx
+    return res
 
 
 # ------------------------------------------------------------------ tabela
@@ -3568,6 +3652,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS and t not in INTERROMPIDA:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
@@ -3775,6 +3861,7 @@ def main() -> None:
             nomes[x["clube"]][f"wikipedia:{x['clube']}"].add(x["temporada"])
     if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
         raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
+    EPOCAS.update(epocas_d03(nomes, EPOCAS_IGNORAR))   # (D-03, item 6 do parecer de 26/12/2026)
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,

@@ -2,7 +2,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1925,1,Slavia Praga,9,7,1,1,38,10,15,0,campeao,Wikipédia (ordem oficial),
 1925,2,Sparta Praga,9,7,1,1,28,8,15,0,,Wikipédia (ordem oficial),
 1925,3,Viktoria Žižkov,9,4,3,2,21,16,11,0,,Wikipédia (ordem oficial),
-1925,4,DFC Praga,9,4,2,3,20,12,10,0,rebaixado,Wikipédia (ordem oficial),
+1925,4,DFC Praga,9,4,2,3,20,12,10,0,,Wikipédia (ordem oficial),"não caiu: desistiu da liga depois da temporada (RSSSF tsjslhist: ""DFC Praha withdrew from league"")"
 1925,5,ČAFC Vinohrady,9,4,1,4,7,17,9,0,,Wikipédia (ordem oficial),
 1925,6,Čechie Karlín,9,2,4,3,13,19,8,0,,Wikipédia (ordem oficial),
 1925,7,SK Libeň,9,3,1,5,20,32,7,0,,Wikipédia (ordem oficial),
@@ -130,7 +130,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1937/38,2,Slavia Praga,22,14,1,7,72,33,29,0,,Wikipédia (ordem oficial),
 1937/38,3,Zbrojovka Brno,22,11,4,7,46,27,26,0,,Wikipédia (ordem oficial),
 1937/38,4,Kladno,22,11,2,9,38,37,24,0,,Wikipédia (ordem oficial),
-1937/38,5,Slovan Bratislava,22,10,1,11,46,53,21,0,rebaixado,Wikipédia (ordem oficial),"o 1. ČsŠK Bratislava passou para a liga eslovaca em março de 1939, depois da ocupação da Tchecoslováquia pela Alemanha"
+1937/38,5,Slovan Bratislava,22,10,1,11,46,53,21,0,,Wikipédia (ordem oficial),"não caiu: a liga de 1938/39 é a do Protetorado da Boêmia e Morávia, sem os clubes eslovacos (o 1. ČsŠK Bratislava foi para a liga eslovaca); não caiu em campo: o 5º de 12; o 1. ČsŠK Bratislava passou para a liga eslovaca em março de 1939, depois da ocupação da Tchecoslováquia pela Alemanha"
 1937/38,6,SK Náchod,22,9,3,10,37,53,21,0,,Wikipédia (ordem oficial),
 1937/38,7,SK Plzeň,22,8,4,10,47,51,20,0,,Wikipédia (ordem oficial),
 1937/38,8,Viktoria Žižkov,22,9,2,11,36,42,20,0,,Wikipédia (ordem oficial),
@@ -233,15 +233,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1945/46,20,SK Pardubice,18,3,3,12,35,75,9,0,rebaixado,RSSSF (final entre os primeiros dos grupos; depois a posição no grupo),
 1946/47,1,Slavia Praga,26,19,2,5,110,54,40,0,campeao,Wikipédia (ordem oficial),
 1946/47,2,Sparta Praga,26,18,3,5,101,35,39,0,,Wikipédia (ordem oficial),
-1946/47,3,Kladno,26,15,2,9,68,56,32,0,rebaixado,Wikipédia (ordem oficial),
+1946/47,3,Kladno,26,15,2,9,68,56,32,0,,Wikipédia (ordem oficial),"não caiu: expulso da liga depois da temporada (RSSSF tsjslhist: ""Bata Zlin, SK Zidenice & SK Kladno were expelled from league""); caíram o 12º, o 13º e o 14º"
 1946/47,4,Žilina,26,13,5,8,62,50,31,0,,Wikipédia (ordem oficial),
 1946/47,5,Bohemians 1905,26,13,3,10,77,61,29,0,,Wikipédia (ordem oficial),
 1946/47,6,Slovan Bratislava,26,13,2,11,78,48,28,0,,Wikipédia (ordem oficial),
 1946/47,7,Baník Ostrava,26,12,3,11,62,57,27,0,,Wikipédia (ordem oficial),
 1946/47,8,Lokomotíva Košice,26,12,3,11,63,60,27,0,,Wikipédia (ordem oficial),
 1946/47,9,Viktoria Plzeň,26,11,5,10,67,83,27,0,,Wikipédia (ordem oficial),
-1946/47,10,Zlín,26,9,4,13,63,66,22,0,rebaixado,Wikipédia (ordem oficial),
-1946/47,11,Zbrojovka Brno,26,10,2,14,64,78,22,0,rebaixado,Wikipédia (ordem oficial),
+1946/47,10,Zlín,26,9,4,13,63,66,22,0,,Wikipédia (ordem oficial),"não caiu: expulso da liga depois da temporada (RSSSF tsjslhist: ""Bata Zlin, SK Zidenice & SK Kladno were expelled from league""); caíram o 12º, o 13º e o 14º"
+1946/47,11,Zbrojovka Brno,26,10,2,14,64,78,22,0,,Wikipédia (ordem oficial),"não caiu: expulso da liga depois da temporada (RSSSF tsjslhist: ""Bata Zlin, SK Zidenice & SK Kladno were expelled from league""); caíram o 12º, o 13º e o 14º"
 1946/47,12,SK Olomouc ASO,26,10,2,14,44,57,22,0,rebaixado,Wikipédia (ordem oficial),
 1946/47,13,Viktoria Žižkov,26,5,2,19,45,108,12,0,rebaixado,Wikipédia (ordem oficial),
 1946/47,14,SK Libeň,26,3,0,23,25,116,6,0,rebaixado,Wikipédia (ordem oficial),

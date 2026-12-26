@@ -639,12 +639,12 @@ Gerado por `python coleta/isl-1/importar.py`. Pacote em `data/coleta/isl-1/pacot
 ### 1997
 
 - 13 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: KF x Fram, ogol 1997-05-29, RSSSF 1997-05-30)
-- 29 jogos de rodadas de vários dias na RSSSF ("Round 9 [Jul 6,7]", sem o dia de cada jogo; D-228): fica o dia do ogol, todos dentro do intervalo
+- 29 jogos de rodadas de vários dias na RSSSF ("Round 9 [Jul 6,7]", sem o dia de cada jogo; D-228 e D-245): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)", todos dentro do intervalo
 
 ### 1998
 
 - 18 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Keflavík x KF, ogol 1998-06-24, RSSSF 1998-06-23)
-- 30 jogos de rodadas de vários dias na RSSSF ("Round 9 [Jul 6,7]", sem o dia de cada jogo; D-228): fica o dia do ogol, todos dentro do intervalo
+- 30 jogos de rodadas de vários dias na RSSSF ("Round 9 [Jul 6,7]", sem o dia de cada jogo; D-228 e D-245): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)", todos dentro do intervalo
 
 ### 1999
 

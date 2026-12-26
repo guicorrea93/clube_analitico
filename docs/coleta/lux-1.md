@@ -4,7 +4,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 
 **Edições:** 111, de 1909/10 a 2025/26: os títulos da lista da RSSSF (luxchamp.html, "111"). Ficam de fora 1912/13 e 1940/41 a 1943/44 (não disputados; a Gauliga Moselland, liga alemã da ocupação, também), 2019/20 (abandonada pela covid, sem campeão, como no gib-1), as barragens com a 2ª divisão (e, de 1987/88 a 1993/94, os grupos de rebaixamento com a 2ª divisão: decisão do Guilherme, 24/12/2026) e 2026/27.
 
-**Total:** 13525 jogos (5120 com data, 5554 com rodada), 47588 gols (2720 com autor), 62 clubes. Sem a ESPN e sem o football-data: sem cartões.
+**Total:** 13525 jogos (5132 com data, 5554 com rodada), 47588 gols (2720 com autor), 62 clubes. Sem a ESPN e sem o football-data: sem cartões.
 
 **Hora:** a hora local de Luxemburgo (PE-T1), em 3179 jogos: a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 186 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 21:00 em Brasília) ficam sem hora. Nenhum jogo muda de dia com a conversão.
 
@@ -713,7 +713,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - Union Luxembourg x Wiltz 71 (sem data): fica 3-2 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da RSSSF dá 3-1
 - Sporting Mertzig x Red Boys Differdange (sem data): fica 5-0 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da RSSSF dá 5-1
 - Pétange x Union Luxembourg (1998-05-17): fica 2-6 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da RSSSF dá 1-6
-- 72 jogos sem par datado no ogol ou na RSSSF: ficam sem data (ex.: Avenir Beggen x Grevenmacher 2-5, Liga)
+- 66 jogos sem par datado no ogol ou na RSSSF: ficam sem data (ex.: Avenir Beggen x Grevenmacher 2-5, Liga)
 
 ### 1998/99
 
@@ -721,7 +721,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - RSSSF rodada a rodada (lux99.html): 132 de 132 jogos da base com par nela (a data e a rodada, quando ela dá)
 - Aris Bonnevoie x Avenir Beggen (1999-04-25): fica 0-2 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da RSSSF dá 0-1
 - Aris Bonnevoie x F91 Dudelange (1998-10-20): fica 0-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da RSSSF dá 0-2
-- 41 jogos sem par datado no ogol ou na RSSSF: ficam sem data (ex.: Aris Bonnevoie x Jeunesse Esch 0-5, Liga)
+- 36 jogos sem par datado no ogol ou na RSSSF: ficam sem data (ex.: Aris Bonnevoie x Jeunesse Esch 0-5, Liga)
 
 ### 1999/00
 
@@ -736,7 +736,7 @@ Gerado por `python coleta/lux-1/importar.py`. Pacote em `data/coleta/lux-1/pacot
 - RSSSF rodada a rodada (lux01.html): 168 de 168 jogos da base com par nela (a data e a rodada, quando ela dá)
 - Mondercange x Sporting Mertzig (2001-05-20): fica 1-2 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 2-1
 - Rodange 91 x Sporting Mertzig (2001-05-06): fica 2-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-2
-- 16 jogos sem par datado no ogol ou na RSSSF: ficam sem data (ex.: F91 Dudelange x Grevenmacher 1-0, Primeira fase)
+- 15 jogos sem par datado no ogol ou na RSSSF: ficam sem data (ex.: F91 Dudelange x Grevenmacher 1-0, Primeira fase)
 
 ### 2001/02
 

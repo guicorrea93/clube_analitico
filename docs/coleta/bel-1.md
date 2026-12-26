@@ -1010,6 +1010,7 @@ Total: 2422 jogos ganharam a hora do ogol (2159 pela PE-55 e 263 pela PE-63); 48
 ### 2010/11
 
 - placar diferente na ESPN — Charleroi x Cercle Brugge (2010-12-04): ogol 0-3, ESPN 0-5
+- Standard Liège: 25 pontos de partida no play-off do título (a Wikipédia escreve meio ponto; PONTO_PARTIDA)
 - hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 33 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 231 de 237 jogos conferidos (97,5%): entra a hora do ogol em 33
 
 ### 2011/12

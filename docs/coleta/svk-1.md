@@ -148,6 +148,7 @@ Gerado por `python coleta/svk-1/importar.py`. Pacote em `data/coleta/svk-1/pacot
 - tabela da Wikipédia x jogos — Dukla Banská Bystrica tabela [22, 8, 7, 7, 23, 25, 31] jogos [22, 8, 7, 7, 24, 26, 31] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — AS Trenčín tabela [22, 3, 5, 14, 17, 32, 14] jogos [22, 3, 5, 14, 18, 33, 14] (a tabela da RSSSF fecha com os jogos)
 - tabela da RSSSF x jogos — Dukla Banská Bystrica tabela [28, 7, 6, 15, 24, 46, 25] jogos [28, 7, 6, 15, 24, 46, 27] (a tabela da Wikipédia fecha com os jogos)
+- a classificação final traz os números das tabelas publicadas (grupo do título), não a soma dos jogos (D-74); os eliminados antes, os da fase regular
 
 ### 2007/08
 
@@ -186,6 +187,8 @@ Gerado por `python coleta/svk-1/importar.py`. Pacote em `data/coleta/svk-1/pacot
 - as trocas pela matriz da Wikipédia (mando e placar) não melhoram a conferência com a tabela dela: ficam os placares do ogol
 - placar diferente na matriz da Wikipédia — Ružomberok x Spartak Myjava: ogol 1-1, 2-1, 2-2; Wikipédia 2-2, 2-1
 - placar diferente na matriz da Wikipédia — Spartak Trnava x Železiarne Podbrezová: ogol 0-1, 3-1; Wikipédia 0-1
+- VSS Košice não está na temporada seguinte, mas não caiu: licença negada para 2015/16, 6º colocado (RSSSF, slow2015.html: "Denied License"; "as MFK Košice did not obtain a first level license for 2015/16, ŽP Šport Podbrezová remain at the top level")
+- rebaixados (Dukla Banská Bystrica) diferentes da marca da Wikipédia (Dukla Banská Bystrica, VSS Košice)
 
 ### 2015/16
 
@@ -224,6 +227,9 @@ Gerado por `python coleta/svk-1/importar.py`. Pacote em `data/coleta/svk-1/pacot
 - Spartak Trnava x Slovan Bratislava (2021-10-17): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Senica x Žilina (2021-11-30): SUSP no ogol; fica 2-2 pela matriz da Wikipédia
 - placar diferente na matriz da Wikipédia — Tatran Liptovský Mikuláš x ViOn Zlaté Moravce: ogol 0-0, 0-2; Wikipédia 0-0, 2-2
+- Sereď não está na temporada seguinte, mas não caiu: licença negada para 2022/23, 5º colocado (RSSSF, slow2022.html: "Sereď were denied a license for the 2022/23 season")
+- Senica não está na temporada seguinte, mas não caiu: licença negada para 2022/23, 10º colocado, fora da zona (RSSSF, slow2022.html: "Senica were denied a license for the 2022/23 season, thus Zlaté Moravce did not need to play off against relegation")
+- rebaixados (Pohronie) diferentes da marca da Wikipédia (Pohronie, Senica, Sereď)
 
 ### 2022/23
 

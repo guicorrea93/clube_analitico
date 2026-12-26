@@ -43,6 +43,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_den as clubes  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
@@ -741,11 +742,11 @@ N_D228: Counter = Counter()   # jogos sob intervalo de datas na RSSSF (D-228), p
 
 
 def datas_d228(t: str, jogos: list[dict], rs_jogos: list[dict], ocorr: list[str]) -> None:
-    """D-228: o jogo que a página da RSSSF põe sob um intervalo de datas ("Round 2 [Aug 1,3]", "[Nov 20,21]") fica sem
-    data, com "data entre ..." na observação, a não ser que outra fonte dê o dia exato. Fonte exata: o football-data ou a
-    ESPN no mesmo dia; o ogol, quando dá dias diferentes aos jogos do mesmo intervalo (separa o jogo de sexta dos de
-    domingo, ou põe o adiado no dia em que foi jogado). Quando o ogol põe todos os jogos do intervalo num dia só, esse é o
-    dia da rodada, não o de cada jogo: ficam sem data. Fica a data exata que cai fora do intervalo (jogo adiado), com aviso.
+    """D-228 / D-245 (26/12/2026, revê a PE-58): o jogo que a página da RSSSF põe sob um intervalo de datas ("Round 2
+    [Aug 1,3]", "[Nov 20,21]") fica com o dia de uma fonte independente que caia dentro do intervalo (o football-data, a
+    ESPN no mesmo dia ou o ogol, mesmo quando o ogol põe todos os jogos do intervalo num dia só, o da rodada: antes da D-245
+    esses ficavam sem data), com "data entre ... (a página dá só o intervalo; dia do <fonte>)" na observação (módulo comum
+    intervalos.py). Fica a data do ogol que cai fora do intervalo (jogo adiado, jogado depois da rodada), com aviso.
     O jogo da RSSSF casa com o do pacote pelo par e pelo placar e, havendo mais de um (três turnos), pela rodada."""
     blocos = defaultdict(list)
     usados = set()
@@ -765,31 +766,27 @@ def datas_d228(t: str, jogos: list[dict], rs_jogos: list[dict], ocorr: list[str]
         dias = {j["data"] for _, j in lst}
         rodada_toda = len(lst) > 1 and len(dias) == 1
         for iv, j in lst:
-            outra = j.get("fd") or (j.get("espn") and j["espn"]["data"] == j["data"])
+            fonte = "football-data" if j.get("fd") else "ESPN" if (j.get("espn") and j["espn"]["data"] == j["data"]) else \
+                "ogol"
             obs = None
-            if rodada_toda and not outra:
-                d = date.fromisoformat(j["data"])
-                obs = (f"{rsssf.texto_intervalo(iv)}; o ogol põe os {len(lst)} jogos do intervalo em "
-                       f"{d.day:02d}/{d.month:02d}/{d.year}, o dia da rodada")
-                j["data_ord"], j["data"], j["hora"] = j["data"], None, None
-                sem_d += 1
-            elif not iv[0] <= j["data"] <= iv[1]:
+            if not iv[0] <= j["data"] <= iv[1]:
                 obs = f"a RSSSF dá só o intervalo (entre {rsssf.dias_intervalo(iv)}); a data do ogol, que fica, cai fora dele"
                 fora += 1
             else:
+                ivd = {"tipo": "intervalo", "ini": iv[0], "fim": iv[1], "dias": [iv[0], iv[1]], "incerto": False}
+                _, obs = intervalos.decidir(ivd, dia_fonte=j["data"], fonte=fonte)
                 exatos += 1
+                N_D228["um dia só no bloco"] += rodada_toda and fonte == "ogol"
             if obs:
                 j["obs"] = (j["obs"] + "; " if j.get("obs") else "") + obs
     N_D228["sob intervalo"] += sem_d + fora + exatos
     N_D228["sem data"] += sem_d
     N_D228["data exata de outra fonte"] += exatos + fora
     N_D228["fora do intervalo"] += fora
-    if sem_d:
-        ocorr.append(f"{sem_d} jogos sob intervalo de datas na RSSSF (\"Round 2 [Aug 1,3]\") ficam sem data, com \"data entre "
-                     f"...\" (D-228): o ogol põe todos os jogos do intervalo num dia só, o da rodada")
     if exatos or fora:
-        ocorr.append(f"{exatos + fora} jogos sob intervalo de datas na RSSSF ficam com a data do ogol, que dá dias diferentes "
-                     f"aos jogos do mesmo intervalo (D-228)" + (f"; {fora} fora do intervalo (adiados), com aviso" if fora else ""))
+        ocorr.append(f"{exatos + fora} jogos sob intervalo de datas na RSSSF (\"Round 2 [Aug 1,3]\") ficam com o dia de uma "
+                     f"fonte independente, com \"data entre ... (a página dá só o intervalo; dia do ...)\" (D-245)"
+                     + (f"; {fora} fora do intervalo (adiados), com aviso" if fora else ""))
 
 
 def separar(jogos: list[dict], so: set) -> tuple[list[dict], list[dict]]:
@@ -1602,11 +1599,12 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- football-data: placar e hora desde 2012/13;",
         f"- ESPN (liga `den.1`): estádio, público, gols e cartões desde 2006/07 ({len(mapa_espn)} clubes casados por votação).",
         "",
-        f"**Datas (D-228):** {N_D228['sob intervalo']} jogos estão sob um intervalo de datas na página da RSSSF (\"Round 2 "
-        f"[Aug 1,3]\", só em 1997/98). Ficam com a data do ogol {N_D228['data exata de outra fonte']}, nos intervalos em que "
-        f"ele dá dias diferentes aos jogos (o de sexta separado dos de domingo; {N_D228['fora do intervalo']} adiados, fora "
-        f"do intervalo, com aviso). Ficam sem data, com \"data entre ...\" na observação, {N_D228['sem data']}: nos "
-        f"intervalos em que o ogol põe todos os jogos num dia só, o da rodada, e não há outra fonte com o dia de cada jogo.",
+        f"**Datas (D-228, D-245):** {N_D228['sob intervalo']} jogos estão sob um intervalo de datas na página da RSSSF "
+        f"(\"Round 2 [Aug 1,3]\", só em 1997/98). Pela D-245 (26/12/2026, que revê a PE-58), ficam com o dia de uma fonte "
+        f"independente {N_D228['data exata de outra fonte']}, com \"data entre ... (a página dá só o intervalo; dia do "
+        f"...)\" na observação ({N_D228['um dia só no bloco']} em intervalos em que o ogol põe todos os jogos num dia só, o "
+        f"da rodada, que antes ficavam sem data; {N_D228['fora do intervalo']} adiados, fora do intervalo, com o dia do ogol "
+        f"e aviso).",
         "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
         "oficial (Wikipédia; antes de 1945, a final e o mata-mata, depois a tabela; com grupos finais, o grupo do título, "

@@ -1,0 +1,2352 @@
+temporada,id,data,mandante,visitante,gols_mandante,gols_visitante
+2007,4787489,2007-04-14,Shirak Gyumri,FC Banants Yerevan,0,0
+2007,4787490,2007-04-14,FC Kilikia Yerevan,MIKA Ashtarak,1,2
+2007,4787491,2007-04-14,Gandzasar Kapan,Ararat Erewan,1,0
+2007,4787487,2007-04-14,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),5,0
+2007,4787496,2007-04-21,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,2
+2007,4787497,2007-04-22,FC Banants Yerevan,FC Pyunik Yerevan,1,2
+2007,4787498,2007-04-22,MIKA Ashtarak,Shirak Gyumri,3,1
+2007,4787499,2007-04-22,Ararat Erewan,FC Kilikia Yerevan,5,0
+2007,4787500,2007-04-26,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,0
+2007,4787501,2007-04-27,FC Pyunik Yerevan,MIKA Ashtarak,1,0
+2007,4787502,2007-04-27,Shirak Gyumri,Ararat Erewan,0,1
+2007,4787503,2007-04-27,FC Kilikia Yerevan,Gandzasar Kapan,0,0
+2007,4787504,2007-05-05,Gandzasar Kapan,Shirak Gyumri,0,0
+2007,4787507,2007-05-05,Ararat Erewan,FC Pyunik Yerevan,0,0
+2007,4787506,2007-05-05,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,2,0
+2007,4787505,2007-05-05,MIKA Ashtarak,FC Banants Yerevan,1,1
+2007,4787508,2007-05-13,FC Pyunik Yerevan,Gandzasar Kapan,1,0
+2007,4787509,2007-05-13,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),7,0
+2007,4787510,2007-05-13,Shirak Gyumri,FC Kilikia Yerevan,0,1
+2007,4787511,2007-05-14,FC Banants Yerevan,Ararat Erewan,1,0
+2007,4789847,2007-05-18,FC Kilikia Yerevan,FC Pyunik Yerevan,0,5
+2007,4789848,2007-05-19,Gandzasar Kapan,FC Banants Yerevan,0,1
+2007,4789849,2007-05-19,Ararat Erewan,MIKA Ashtarak,2,0
+2007,4789850,2007-05-19,FC Ulisses Yerevan (- 2016),Shirak Gyumri,0,2
+2008,2757857,2008-04-06,Ararat Erewan,FC Kilikia Yerevan,5,0
+2008,2757858,2008-04-06,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),1,0
+2008,2757859,2008-04-06,Gandzasar Kapan,FC Banants Yerevan,0,0
+2008,2757860,2008-04-06,MIKA Ashtarak,Shirak Gyumri,3,1
+2008,2757861,2008-04-19,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,2
+2008,2757862,2008-04-19,FC Banants Yerevan,FC Pyunik Yerevan,0,1
+2008,2757863,2008-04-19,Shirak Gyumri,Gandzasar Kapan,2,1
+2008,2757864,2008-04-19,FC Kilikia Yerevan,MIKA Ashtarak,0,3
+2008,2757865,2008-04-27,Ararat Erewan,FC Banants Yerevan,1,0
+2008,2757866,2008-04-27,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,3,0
+2008,2757867,2008-04-27,FC Pyunik Yerevan,Shirak Gyumri,0,2
+2008,2757868,2008-04-27,Gandzasar Kapan,MIKA Ashtarak,1,3
+2008,2757870,2008-05-04,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),1,0
+2008,2757871,2008-05-04,Shirak Gyumri,Ararat Erewan,0,2
+2008,2757872,2008-05-04,FC Kilikia Yerevan,Gandzasar Kapan,1,2
+2008,2757869,2008-07-28,MIKA Ashtarak,FC Pyunik Yerevan,1,1
+2008,2757873,2008-05-13,Ararat Erewan,MIKA Ashtarak,2,1
+2008,2757874,2008-05-13,FC Ulisses Yerevan (- 2016),Shirak Gyumri,0,1
+2008,2757875,2008-05-13,FC Banants Yerevan,FC Kilikia Yerevan,4,2
+2008,2757876,2008-05-13,FC Pyunik Yerevan,Gandzasar Kapan,1,1
+2008,2757879,2008-05-17,Gandzasar Kapan,Ararat Erewan,2,3
+2008,2757880,2008-05-17,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),1,0
+2008,2757881,2008-05-17,FC Kilikia Yerevan,FC Pyunik Yerevan,0,3
+2008,2757878,2008-06-21,Shirak Gyumri,FC Banants Yerevan,0,2
+2008,2757884,2008-05-30,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,1,0
+2008,2757885,2008-05-30,Shirak Gyumri,FC Kilikia Yerevan,0,2
+2008,2757883,2008-06-21,Ararat Erewan,FC Pyunik Yerevan,0,0
+2008,2757882,2008-07-23,FC Banants Yerevan,MIKA Ashtarak,0,1
+2008,2757889,2008-06-04,Shirak Gyumri,MIKA Ashtarak,0,0
+2008,2757886,2008-06-29,FC Kilikia Yerevan,Ararat Erewan,0,1
+2008,2757887,2008-06-29,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,0
+2008,2757888,2008-06-29,FC Banants Yerevan,Gandzasar Kapan,1,1
+2008,2757890,2008-06-08,Ararat Erewan,FC Ulisses Yerevan (- 2016),3,1
+2008,2757891,2008-06-08,FC Pyunik Yerevan,FC Banants Yerevan,2,0
+2008,2757892,2008-06-08,Gandzasar Kapan,Shirak Gyumri,2,0
+2008,2757893,2008-06-08,MIKA Ashtarak,FC Kilikia Yerevan,1,0
+2008,2757894,2008-06-12,FC Banants Yerevan,Ararat Erewan,3,0
+2008,2757895,2008-06-12,FC Kilikia Yerevan,FC Ulisses Yerevan (- 2016),0,3
+2008,2757896,2008-06-12,Shirak Gyumri,FC Pyunik Yerevan,0,1
+2008,2757897,2008-06-12,MIKA Ashtarak,Gandzasar Kapan,2,1
+2008,2757898,2008-06-17,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,0,1
+2008,2757899,2008-06-17,Ararat Erewan,Shirak Gyumri,2,1
+2008,2757900,2008-06-17,FC Pyunik Yerevan,MIKA Ashtarak,1,1
+2008,2757901,2008-06-17,Gandzasar Kapan,FC Kilikia Yerevan,3,1
+2008,2757902,2008-06-25,MIKA Ashtarak,Ararat Erewan,1,1
+2008,2757903,2008-06-25,Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,0
+2008,2757904,2008-06-25,FC Kilikia Yerevan,FC Banants Yerevan,1,1
+2008,2757905,2008-06-25,Gandzasar Kapan,FC Pyunik Yerevan,1,0
+2008,2757906,2008-07-02,Ararat Erewan,Gandzasar Kapan,0,1
+2008,2757907,2008-07-02,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,2
+2008,2757908,2008-07-02,FC Banants Yerevan,Shirak Gyumri,2,0
+2008,2757909,2008-07-02,FC Pyunik Yerevan,FC Kilikia Yerevan,2,0
+2008,2757910,2008-07-10,FC Pyunik Yerevan,Ararat Erewan,1,0
+2008,2757911,2008-07-10,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),4,1
+2008,2757912,2008-07-10,MIKA Ashtarak,FC Banants Yerevan,1,3
+2008,2757913,2008-07-10,FC Kilikia Yerevan,Shirak Gyumri,2,1
+2008,2757916,2008-08-02,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,1
+2008,2757917,2008-08-02,MIKA Ashtarak,Shirak Gyumri,1,0
+2008,2757915,2008-08-04,Gandzasar Kapan,FC Banants Yerevan,1,0
+2008,2757914,2008-08-05,Ararat Erewan,FC Kilikia Yerevan,2,2
+2008,2757919,2008-08-09,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,2
+2008,2757920,2008-08-09,FC Banants Yerevan,FC Pyunik Yerevan,1,4
+2008,2757921,2008-08-09,FC Kilikia Yerevan,MIKA Ashtarak,1,5
+2008,2757918,2008-08-10,Shirak Gyumri,Gandzasar Kapan,0,3
+2008,2757923,2008-08-23,Ararat Erewan,FC Banants Yerevan,1,0
+2008,2757924,2008-08-23,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,1,1
+2008,2757925,2008-08-23,Gandzasar Kapan,MIKA Ashtarak,1,0
+2008,2757922,2008-08-25,FC Pyunik Yerevan,Shirak Gyumri,2,1
+2008,2757927,2008-08-30,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),1,1
+2008,2757928,2008-08-30,MIKA Ashtarak,FC Pyunik Yerevan,0,1
+2008,2757929,2008-08-30,FC Kilikia Yerevan,Gandzasar Kapan,1,2
+2008,2757926,2008-08-31,Shirak Gyumri,Ararat Erewan,1,2
+2008,2757930,2008-09-17,Ararat Erewan,MIKA Ashtarak,4,1
+2008,2757931,2008-09-17,FC Ulisses Yerevan (- 2016),Shirak Gyumri,1,0
+2008,2757932,2008-09-17,FC Banants Yerevan,FC Kilikia Yerevan,4,1
+2008,2757933,2008-09-17,FC Pyunik Yerevan,Gandzasar Kapan,4,1
+2008,2757934,2008-09-21,Gandzasar Kapan,Ararat Erewan,0,0
+2008,2757935,2008-09-21,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),0,0
+2008,2757936,2008-09-21,Shirak Gyumri,FC Banants Yerevan,1,1
+2008,2757937,2008-09-21,FC Kilikia Yerevan,FC Pyunik Yerevan,0,1
+2008,2757945,2008-09-28,Shirak Gyumri,FC Kilikia Yerevan,1,0
+2008,2757942,2008-09-28,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,1,2
+2008,2757946,2008-09-28,FC Banants Yerevan,MIKA Ashtarak,2,1
+2008,2757947,2008-09-28,Ararat Erewan,FC Pyunik Yerevan,0,1
+2008,2757949,2008-10-04,FC Kilikia Yerevan,Ararat Erewan,1,5
+2008,2757950,2008-10-04,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,1
+2008,2757951,2008-10-04,Shirak Gyumri,MIKA Ashtarak,0,1
+2008,2757948,2008-10-05,FC Banants Yerevan,Gandzasar Kapan,0,0
+2008,2757952,2008-10-20,Ararat Erewan,FC Ulisses Yerevan (- 2016),2,0
+2008,2757953,2008-10-20,FC Pyunik Yerevan,FC Banants Yerevan,1,0
+2008,2757954,2008-10-20,Gandzasar Kapan,Shirak Gyumri,2,0
+2008,2757955,2008-10-20,MIKA Ashtarak,FC Kilikia Yerevan,3,1
+2008,2757957,2008-10-25,FC Kilikia Yerevan,FC Ulisses Yerevan (- 2016),1,1
+2008,2757958,2008-10-25,Shirak Gyumri,FC Pyunik Yerevan,1,2
+2008,2757959,2008-10-25,MIKA Ashtarak,Gandzasar Kapan,1,1
+2008,2757956,2008-10-26,FC Banants Yerevan,Ararat Erewan,2,2
+2008,2757960,2008-10-30,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2008,2757961,2008-10-30,Ararat Erewan,Shirak Gyumri,2,1
+2008,2757962,2008-10-30,FC Pyunik Yerevan,MIKA Ashtarak,3,0
+2008,2757967,2008-10-30,Gandzasar Kapan,FC Kilikia Yerevan,2,2
+2008,2757963,2008-11-04,MIKA Ashtarak,Ararat Erewan,3,1
+2008,2757964,2008-11-04,Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,0
+2008,2757965,2008-11-04,FC Kilikia Yerevan,FC Banants Yerevan,0,1
+2008,2757966,2008-11-04,Gandzasar Kapan,FC Pyunik Yerevan,3,0
+2008,2757968,2008-11-09,Ararat Erewan,Gandzasar Kapan,2,0
+2008,2757969,2008-11-09,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,0
+2008,2757970,2008-11-09,FC Banants Yerevan,Shirak Gyumri,3,0
+2008,2757971,2008-11-09,FC Pyunik Yerevan,FC Kilikia Yerevan,3,1
+2008,2757973,2008-11-15,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,0
+2008,2757974,2008-11-15,MIKA Ashtarak,FC Banants Yerevan,1,1
+2008,2757975,2008-11-15,FC Kilikia Yerevan,Shirak Gyumri,0,1
+2008,2757972,2008-11-15,FC Pyunik Yerevan,Ararat Erewan,0,1
+2008,2757976,2008-11-19,FC Pyunik Yerevan,Ararat Erewan,2,1
+2009,2604794,2009-03-21,FC Kilikia Yerevan,FC Ulisses Yerevan (- 2016),0,1
+2009,2604791,2009-03-22,FC Shirak Gyumri,Ararat Erewan,1,0
+2009,2604792,2009-03-22,Gandzasar Kapan,MIKA Ashtarak,0,2
+2009,2604793,2009-03-22,FC Pyunik Yerevan,FC Banants Yerevan,1,0
+2009,2604796,2009-04-04,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,0,3
+2009,2604797,2009-04-04,FC Banants Yerevan,Gandzasar Kapan,1,0
+2009,2604798,2009-04-04,Ararat Erewan,FC Kilikia Yerevan,0,2
+2009,2604795,2009-04-05,MIKA Ashtarak,FC Shirak Gyumri,3,2
+2009,2604799,2009-04-11,FC Shirak Gyumri,FC Banants Yerevan,1,2
+2009,2604800,2009-04-11,MIKA Ashtarak,Ararat Erewan,2,0
+2009,2604801,2009-04-11,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),1,2
+2009,2604802,2009-04-11,FC Pyunik Yerevan,FC Kilikia Yerevan,1,0
+2009,2604804,2009-04-18,FC Kilikia Yerevan,Gandzasar Kapan,2,1
+2009,2604805,2009-04-18,Ararat Erewan,FC Pyunik Yerevan,0,2
+2009,2604806,2009-04-18,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,3,0
+2009,2604803,2009-04-19,MIKA Ashtarak,FC Banants Yerevan,2,3
+2009,2604810,2009-04-25,FC Shirak Gyumri,FC Kilikia Yerevan,3,1
+2009,2604807,2009-04-26,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),0,0
+2009,2604808,2009-04-26,FC Banants Yerevan,Ararat Erewan,1,0
+2009,2604809,2009-04-26,Gandzasar Kapan,FC Pyunik Yerevan,0,4
+2009,2604813,2009-05-02,FC Pyunik Yerevan,FC Shirak Gyumri,4,0
+2009,2604814,2009-05-02,FC Kilikia Yerevan,MIKA Ashtarak,1,2
+2009,2604811,2009-05-03,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,0,1
+2009,2605037,2009-05-03,Ararat Erewan,Gandzasar Kapan,0,2
+2009,2604817,2009-05-10,FC Shirak Gyumri,Gandzasar Kapan,0,0
+2009,2604818,2009-05-10,Ararat Erewan,FC Ulisses Yerevan (- 2016),0,1
+2009,2604815,2009-05-13,MIKA Ashtarak,FC Pyunik Yerevan,2,2
+2009,2604816,2009-05-13,FC Banants Yerevan,FC Kilikia Yerevan,3,0
+2009,2604822,2009-05-16,MIKA Ashtarak,Gandzasar Kapan,2,0
+2009,2604819,2009-05-17,Ararat Erewan,FC Shirak Gyumri,1,3
+2009,2604820,2009-05-17,FC Banants Yerevan,FC Pyunik Yerevan,1,4
+2009,2604821,2009-05-17,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,1,0
+2009,2604825,2009-05-23,FC Shirak Gyumri,MIKA Ashtarak,0,4
+2009,2604826,2009-05-23,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,2
+2009,2604823,2009-05-24,Gandzasar Kapan,FC Banants Yerevan,2,1
+2009,2604824,2009-05-24,FC Kilikia Yerevan,Ararat Erewan,3,2
+2009,2604829,2009-05-30,FC Banants Yerevan,FC Shirak Gyumri,5,1
+2009,2604830,2009-05-30,FC Kilikia Yerevan,FC Pyunik Yerevan,1,3
+2009,2604827,2009-05-31,Ararat Erewan,MIKA Ashtarak,0,1
+2009,2604828,2009-05-31,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,5,0
+2009,2604833,2009-06-07,Gandzasar Kapan,FC Kilikia Yerevan,1,0
+2009,2604834,2009-06-07,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,0
+2009,2604832,2009-06-19,FC Banants Yerevan,MIKA Ashtarak,1,2
+2009,2604831,2009-07-07,FC Pyunik Yerevan,Ararat Erewan,0,0
+2009,2604837,2009-06-13,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,2
+2009,2604838,2009-06-13,FC Pyunik Yerevan,Gandzasar Kapan,0,0
+2009,2604835,2009-06-14,Ararat Erewan,FC Banants Yerevan,0,3
+2009,2604836,2009-06-14,FC Kilikia Yerevan,FC Shirak Gyumri,1,1
+2009,2604841,2009-06-20,MIKA Ashtarak,FC Kilikia Yerevan,2,1
+2009,2604842,2009-06-20,Gandzasar Kapan,Ararat Erewan,1,0
+2009,2604839,2009-06-21,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),1,3
+2009,2604840,2009-06-21,FC Shirak Gyumri,FC Pyunik Yerevan,0,0
+2009,2604844,2009-06-27,Gandzasar Kapan,FC Shirak Gyumri,2,1
+2009,2604845,2009-06-27,FC Ulisses Yerevan (- 2016),Ararat Erewan,3,0
+2009,2604846,2009-06-27,FC Kilikia Yerevan,FC Banants Yerevan,0,2
+2009,2604843,2009-06-28,FC Pyunik Yerevan,MIKA Ashtarak,3,0
+2009,2604850,2009-07-25,FC Shirak Gyumri,Ararat Erewan,2,2
+2009,2604849,2009-07-26,FC Kilikia Yerevan,FC Ulisses Yerevan (- 2016),0,3
+2009,2604848,2009-07-27,Gandzasar Kapan,MIKA Ashtarak,3,1
+2009,2604847,2009-08-19,FC Pyunik Yerevan,FC Banants Yerevan,1,0
+2009,2604853,2009-08-01,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,1
+2009,2604854,2009-08-01,Ararat Erewan,FC Kilikia Yerevan,1,1
+2009,2604851,2009-08-02,FC Banants Yerevan,Gandzasar Kapan,0,1
+2009,2604852,2009-08-02,MIKA Ashtarak,FC Shirak Gyumri,7,0
+2009,2604855,2009-08-07,FC Shirak Gyumri,FC Banants Yerevan,0,0
+2009,2604856,2009-08-07,FC Pyunik Yerevan,FC Kilikia Yerevan,1,0
+2009,2604857,2009-08-07,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,3
+2009,2604858,2009-08-07,MIKA Ashtarak,Ararat Erewan,5,1
+2009,2604861,2009-08-15,FC Kilikia Yerevan,Gandzasar Kapan,0,1
+2009,2604862,2009-08-15,FC Banants Yerevan,MIKA Ashtarak,2,1
+2009,2604859,2009-08-16,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,1,0
+2009,2604860,2009-08-16,Ararat Erewan,FC Pyunik Yerevan,1,0
+2009,2604865,2009-08-22,FC Shirak Gyumri,FC Kilikia Yerevan,1,1
+2009,2604866,2009-08-22,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),2,0
+2009,2604863,2009-08-23,FC Banants Yerevan,Ararat Erewan,0,0
+2009,2604864,2009-08-23,Gandzasar Kapan,FC Pyunik Yerevan,0,2
+2009,2604870,2009-08-29,FC Pyunik Yerevan,FC Shirak Gyumri,4,0
+2009,2604868,2009-08-30,FC Kilikia Yerevan,MIKA Ashtarak,3,2
+2009,2604869,2009-08-30,Ararat Erewan,Gandzasar Kapan,1,2
+2009,2605038,2009-08-30,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2009,2604872,2009-09-12,Ararat Erewan,FC Ulisses Yerevan (- 2016),1,1
+2009,2604873,2009-09-12,FC Banants Yerevan,FC Kilikia Yerevan,5,0
+2009,2604874,2009-09-12,FC Shirak Gyumri,Gandzasar Kapan,2,1
+2009,2604871,2009-09-14,MIKA Ashtarak,FC Pyunik Yerevan,2,0
+2009,2604877,2009-09-19,Ararat Erewan,FC Shirak Gyumri,2,4
+2009,2604878,2009-09-19,MIKA Ashtarak,Gandzasar Kapan,3,1
+2009,2604875,2009-09-20,FC Banants Yerevan,FC Pyunik Yerevan,1,0
+2009,2604876,2009-09-20,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,4,0
+2009,2604881,2009-09-26,FC Shirak Gyumri,MIKA Ashtarak,0,1
+2009,2604882,2009-09-26,Gandzasar Kapan,FC Banants Yerevan,1,2
+2009,2604880,2009-09-27,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),2,1
+2009,2604879,2009-09-28,FC Kilikia Yerevan,Ararat Erewan,0,0
+2009,2604885,2009-10-03,FC Banants Yerevan,FC Shirak Gyumri,0,0
+2009,2604886,2009-10-03,FC Kilikia Yerevan,FC Pyunik Yerevan,0,3
+2009,2604883,2009-10-04,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,1,2
+2009,2604884,2009-10-04,Ararat Erewan,MIKA Ashtarak,2,2
+2009,2604887,2009-10-20,MIKA Ashtarak,FC Banants Yerevan,3,1
+2009,2604888,2009-10-20,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,1
+2009,2604889,2009-10-20,Gandzasar Kapan,FC Kilikia Yerevan,4,1
+2009,2604890,2009-10-20,FC Pyunik Yerevan,Ararat Erewan,6,0
+2009,2604891,2009-10-25,FC Kilikia Yerevan,FC Shirak Gyumri,2,0
+2009,2604893,2009-10-25,Ararat Erewan,FC Banants Yerevan,1,1
+2009,2604894,2009-10-25,FC Pyunik Yerevan,Gandzasar Kapan,7,0
+2009,2605027,2009-10-25,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,2,2
+2009,2604895,2009-11-01,FC Shirak Gyumri,FC Pyunik Yerevan,1,3
+2009,2604896,2009-11-01,MIKA Ashtarak,FC Kilikia Yerevan,2,1
+2009,2604897,2009-11-01,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,3
+2009,2604898,2009-11-01,Gandzasar Kapan,Ararat Erewan,2,3
+2009,2604899,2009-11-07,Gandzasar Kapan,FC Shirak Gyumri,4,1
+2009,2604900,2009-11-07,FC Pyunik Yerevan,MIKA Ashtarak,4,0
+2009,2604901,2009-11-07,FC Kilikia Yerevan,FC Banants Yerevan,1,1
+2009,2604902,2009-11-07,FC Ulisses Yerevan (- 2016),Ararat Erewan,3,2
+2010,2604452,2010-03-28,FC Kilikia Yerevan,Gandzasar Kapan,3,1
+2010,2604453,2010-03-28,MIKA Ashtarak,FC Banants Yerevan,4,0
+2010,2604454,2010-03-28,FC Shirak Gyumri,FC Pyunik Yerevan,0,3
+2010,2604455,2010-03-28,Impuls Dilijan,FC Ulisses Yerevan (- 2016),0,3
+2010,2604456,2010-04-03,FC Banants Yerevan,Impuls Dilijan,5,2
+2010,2604457,2010-04-03,FC Kilikia Yerevan,FC Shirak Gyumri,3,1
+2010,2604458,2010-04-03,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,1
+2010,2604459,2010-04-03,FC Pyunik Yerevan,MIKA Ashtarak,4,2
+2010,2604460,2010-04-11,FC Shirak Gyumri,Gandzasar Kapan,0,1
+2010,2604461,2010-04-11,MIKA Ashtarak,FC Kilikia Yerevan,2,0
+2010,2604462,2010-04-11,Impuls Dilijan,FC Pyunik Yerevan,0,0
+2010,2604463,2010-04-11,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,2,2
+2010,2604464,2010-04-17,Gandzasar Kapan,FC Banants Yerevan,1,2
+2010,2604465,2010-04-17,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),1,0
+2010,2604466,2010-04-17,FC Kilikia Yerevan,Impuls Dilijan,0,1
+2010,2604467,2010-04-17,FC Shirak Gyumri,MIKA Ashtarak,0,1
+2010,2604468,2010-04-25,MIKA Ashtarak,Gandzasar Kapan,2,0
+2010,2604469,2010-04-25,Impuls Dilijan,FC Shirak Gyumri,2,1
+2010,2604470,2010-04-25,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,2,0
+2010,2604471,2010-04-25,FC Banants Yerevan,FC Pyunik Yerevan,1,1
+2010,2604474,2010-05-01,Gandzasar Kapan,FC Pyunik Yerevan,1,6
+2010,2604475,2010-05-01,FC Kilikia Yerevan,FC Banants Yerevan,0,3
+2010,2604472,2010-05-02,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,2
+2010,2604473,2010-05-02,MIKA Ashtarak,Impuls Dilijan,1,0
+2010,2604479,2010-05-05,FC Banants Yerevan,FC Shirak Gyumri,5,1
+2010,2604478,2010-05-07,Impuls Dilijan,Gandzasar Kapan,1,0
+2010,2604477,2010-05-08,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,0
+2010,2604476,2010-07-03,FC Pyunik Yerevan,FC Kilikia Yerevan,4,2
+2010,2604483,2010-05-14,FC Pyunik Yerevan,FC Shirak Gyumri,4,1
+2010,2604482,2010-05-15,FC Ulisses Yerevan (- 2016),Impuls Dilijan,2,0
+2010,2604481,2010-05-15,FC Banants Yerevan,MIKA Ashtarak,2,0
+2010,2604480,2010-05-16,Gandzasar Kapan,FC Kilikia Yerevan,3,0
+2010,2604487,2010-05-29,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,1,0
+2010,2604484,2010-05-30,Impuls Dilijan,FC Banants Yerevan,0,1
+2010,2604485,2010-05-30,MIKA Ashtarak,FC Pyunik Yerevan,0,2
+2010,2604486,2010-05-30,FC Shirak Gyumri,FC Kilikia Yerevan,4,1
+2010,2604491,2010-06-05,Gandzasar Kapan,FC Shirak Gyumri,1,0
+2010,2604490,2010-06-05,FC Pyunik Yerevan,Impuls Dilijan,3,0
+2010,2604784,2010-06-06,FC Kilikia Yerevan,MIKA Ashtarak,1,1
+2010,2604783,2010-06-06,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,0
+2010,2604499,2010-06-12,MIKA Ashtarak,FC Shirak Gyumri,6,1
+2010,2604498,2010-06-12,FC Banants Yerevan,Gandzasar Kapan,3,0
+2010,2604496,2010-06-13,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,3,1
+2010,2604497,2010-06-13,Impuls Dilijan,FC Kilikia Yerevan,0,3
+2010,2604502,2010-06-19,Gandzasar Kapan,MIKA Ashtarak,1,1
+2010,2604503,2010-06-19,FC Kilikia Yerevan,FC Ulisses Yerevan (- 2016),1,3
+2010,2604501,2010-06-20,FC Shirak Gyumri,Impuls Dilijan,0,1
+2010,2604500,2010-06-20,FC Pyunik Yerevan,FC Banants Yerevan,2,3
+2010,2604507,2010-06-26,Impuls Dilijan,MIKA Ashtarak,2,2
+2010,2604506,2010-06-26,FC Pyunik Yerevan,Gandzasar Kapan,0,1
+2010,2604505,2010-06-27,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,4,0
+2010,2604504,2010-06-27,FC Banants Yerevan,FC Kilikia Yerevan,2,0
+2010,2604511,2010-05-05,FC Kilikia Yerevan,FC Pyunik Yerevan,0,3
+2010,2604510,2010-07-03,Gandzasar Kapan,Impuls Dilijan,1,2
+2010,2604509,2010-07-25,FC Shirak Gyumri,FC Banants Yerevan,0,3
+2010,2604508,2010-07-27,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),0,1
+2010,2604514,2010-07-31,FC Kilikia Yerevan,Gandzasar Kapan,0,2
+2010,2604515,2010-07-31,FC Shirak Gyumri,FC Pyunik Yerevan,0,4
+2010,2604512,2010-08-01,MIKA Ashtarak,FC Banants Yerevan,0,1
+2010,2604513,2010-08-01,Impuls Dilijan,FC Ulisses Yerevan (- 2016),2,1
+2010,2604519,2010-08-05,FC Pyunik Yerevan,MIKA Ashtarak,2,0
+2010,2604518,2010-08-06,FC Banants Yerevan,Impuls Dilijan,6,1
+2010,2604517,2010-08-07,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,3
+2010,2604785,2010-08-08,FC Kilikia Yerevan,FC Shirak Gyumri,2,1
+2010,2604522,2010-08-14,FC Shirak Gyumri,Gandzasar Kapan,0,2
+2010,2604523,2010-08-14,MIKA Ashtarak,FC Kilikia Yerevan,4,1
+2010,2604520,2010-08-15,Impuls Dilijan,FC Pyunik Yerevan,1,1
+2010,2604521,2010-08-15,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2010,2604526,2010-08-21,FC Kilikia Yerevan,Impuls Dilijan,0,0
+2010,2604527,2010-08-21,FC Shirak Gyumri,MIKA Ashtarak,0,1
+2010,2604525,2010-08-22,Gandzasar Kapan,FC Banants Yerevan,0,1
+2010,2604524,2010-08-22,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),5,1
+2010,2604529,2010-08-28,MIKA Ashtarak,Gandzasar Kapan,1,0
+2010,2604530,2010-08-28,Impuls Dilijan,FC Shirak Gyumri,2,2
+2010,2604531,2010-08-28,FC Ulisses Yerevan (- 2016),FC Kilikia Yerevan,0,0
+2010,2604528,2010-08-28,FC Banants Yerevan,FC Pyunik Yerevan,2,2
+2010,2604533,2010-09-11,FC Kilikia Yerevan,FC Banants Yerevan,1,2
+2010,2604534,2010-09-11,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,1
+2010,2604535,2010-09-11,MIKA Ashtarak,Impuls Dilijan,2,0
+2010,2604532,2010-09-14,Gandzasar Kapan,FC Pyunik Yerevan,0,3
+2010,2604717,2010-09-18,Impuls Dilijan,Gandzasar Kapan,1,1
+2010,2604718,2010-09-18,FC Pyunik Yerevan,FC Kilikia Yerevan,5,0
+2010,2604715,2010-09-19,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,2
+2010,2604716,2010-09-19,FC Banants Yerevan,FC Shirak Gyumri,1,1
+2010,2604721,2010-09-26,Gandzasar Kapan,FC Kilikia Yerevan,3,0
+2010,2604722,2010-09-26,FC Ulisses Yerevan (- 2016),Impuls Dilijan,1,2
+2010,2604720,2010-09-27,FC Pyunik Yerevan,FC Shirak Gyumri,5,0
+2010,2604719,2010-09-28,FC Banants Yerevan,MIKA Ashtarak,2,1
+2010,2604725,2010-10-02,Impuls Dilijan,FC Banants Yerevan,0,1
+2010,2604726,2010-10-02,MIKA Ashtarak,FC Pyunik Yerevan,1,3
+2010,2604723,2010-10-03,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,2,1
+2010,2604724,2010-10-03,FC Shirak Gyumri,FC Kilikia Yerevan,2,0
+2010,2604729,2010-10-16,FC Kilikia Yerevan,MIKA Ashtarak,1,4
+2010,2604730,2010-10-16,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),0,2
+2010,2604727,2010-10-17,Gandzasar Kapan,FC Shirak Gyumri,3,3
+2010,2604728,2010-10-17,FC Pyunik Yerevan,Impuls Dilijan,3,3
+2010,2604731,2010-10-23,FC Banants Yerevan,Gandzasar Kapan,5,0
+2010,2604732,2010-10-23,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,0,1
+2010,2604733,2010-10-23,Impuls Dilijan,FC Kilikia Yerevan,2,0
+2010,2604734,2010-10-23,MIKA Ashtarak,FC Shirak Gyumri,5,1
+2010,2604736,2010-10-31,Gandzasar Kapan,MIKA Ashtarak,0,1
+2010,2604737,2010-10-31,FC Shirak Gyumri,Impuls Dilijan,1,2
+2010,2604738,2010-10-31,FC Kilikia Yerevan,FC Ulisses Yerevan (- 2016),0,3
+2010,2604735,2010-10-31,FC Pyunik Yerevan,FC Banants Yerevan,1,0
+2010,2604740,2010-11-06,FC Banants Yerevan,FC Kilikia Yerevan,1,0
+2010,2604741,2010-11-06,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,1,1
+2010,2604742,2010-11-06,Impuls Dilijan,MIKA Ashtarak,2,1
+2010,2604739,2010-11-07,FC Pyunik Yerevan,Gandzasar Kapan,3,0
+2010,2604743,2010-11-14,Gandzasar Kapan,Impuls Dilijan,1,0
+2010,2604744,2010-11-14,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),2,3
+2010,2604745,2010-11-14,FC Shirak Gyumri,FC Banants Yerevan,1,2
+2010,2604746,2010-11-14,FC Kilikia Yerevan,FC Pyunik Yerevan,0,1
+2011,2256834,2011-03-05,MIKA Ashtarak,FC Shirak Gyumri,0,0
+2011,2256835,2011-03-05,Ararat Erewan,FC Banants Yerevan,1,1
+2011,2256836,2011-03-06,Impuls Dilijan,FC Pyunik Yerevan,0,1
+2011,2256837,2011-03-24,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,0
+2011,2256838,2011-03-19,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),1,3
+2011,2256839,2011-03-19,Ararat Erewan,MIKA Ashtarak,0,3
+2011,2256840,2011-03-20,FC Shirak Gyumri,Impuls Dilijan,2,1
+2011,2256841,2011-03-20,FC Pyunik Yerevan,Gandzasar Kapan,1,1
+2011,2284934,2011-04-02,Gandzasar Kapan,FC Shirak Gyumri,1,0
+2011,2284935,2011-04-02,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,0
+2011,2284936,2011-04-03,MIKA Ashtarak,FC Banants Yerevan,0,0
+2011,2284937,2011-04-03,Impuls Dilijan,Ararat Erewan,2,0
+2011,2284938,2011-04-09,MIKA Ashtarak,Impuls Dilijan,3,2
+2011,2284939,2011-04-09,Ararat Erewan,Gandzasar Kapan,0,1
+2011,2284940,2011-04-10,FC Banants Yerevan,FC Pyunik Yerevan,3,4
+2011,2284941,2011-04-10,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),1,3
+2011,2284942,2011-04-16,Impuls Dilijan,FC Banants Yerevan,1,0
+2011,2284943,2011-04-16,Gandzasar Kapan,MIKA Ashtarak,1,0
+2011,2284944,2011-04-17,FC Pyunik Yerevan,FC Shirak Gyumri,1,0
+2011,2284945,2011-04-17,FC Ulisses Yerevan (- 2016),Ararat Erewan,3,0
+2011,2292619,2011-04-23,Impuls Dilijan,Gandzasar Kapan,2,2
+2011,2292620,2011-04-23,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),2,3
+2011,2292621,2011-04-23,Ararat Erewan,FC Pyunik Yerevan,1,4
+2011,2292622,2011-04-23,FC Banants Yerevan,FC Shirak Gyumri,2,2
+2011,2292625,2011-04-30,FC Shirak Gyumri,Ararat Erewan,1,1
+2011,2292626,2011-04-30,FC Ulisses Yerevan (- 2016),Impuls Dilijan,0,1
+2011,2292623,2011-05-01,FC Pyunik Yerevan,MIKA Ashtarak,0,1
+2011,2292624,2011-05-01,Gandzasar Kapan,FC Banants Yerevan,2,0
+2011,2292628,2011-05-07,FC Pyunik Yerevan,Impuls Dilijan,2,2
+2011,2292627,2011-05-07,FC Shirak Gyumri,MIKA Ashtarak,1,0
+2011,2292630,2011-05-08,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2011,2292629,2011-05-08,FC Banants Yerevan,Ararat Erewan,2,1
+2011,2292631,2011-05-14,MIKA Ashtarak,Ararat Erewan,2,1
+2011,2292633,2011-05-15,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2011,2292634,2011-05-15,Gandzasar Kapan,FC Pyunik Yerevan,1,3
+2011,2292632,2011-05-15,Impuls Dilijan,FC Shirak Gyumri,2,1
+2011,2292635,2011-05-21,Ararat Erewan,Impuls Dilijan,2,1
+2011,2292636,2011-05-21,FC Banants Yerevan,MIKA Ashtarak,2,2
+2011,2292637,2011-05-22,FC Shirak Gyumri,Gandzasar Kapan,0,2
+2011,2292638,2011-05-22,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,1
+2011,2292639,2011-05-29,FC Pyunik Yerevan,FC Banants Yerevan,1,1
+2011,2292640,2011-05-29,Gandzasar Kapan,Ararat Erewan,5,0
+2011,2292642,2011-05-29,Impuls Dilijan,MIKA Ashtarak,1,0
+2011,2292641,2011-05-29,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,1,0
+2011,2292643,2011-06-11,FC Shirak Gyumri,FC Pyunik Yerevan,2,0
+2011,2292644,2011-06-11,FC Banants Yerevan,Impuls Dilijan,2,1
+2011,2292645,2011-06-12,MIKA Ashtarak,Gandzasar Kapan,0,1
+2011,2292646,2011-06-12,Ararat Erewan,FC Ulisses Yerevan (- 2016),1,1
+2011,2292647,2011-06-18,FC Shirak Gyumri,FC Banants Yerevan,1,1
+2011,2292648,2011-06-18,FC Pyunik Yerevan,Ararat Erewan,1,0
+2011,2292649,2011-06-19,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,2
+2011,2292650,2011-06-19,Gandzasar Kapan,Impuls Dilijan,0,0
+2011,2292651,2011-06-25,Impuls Dilijan,FC Ulisses Yerevan (- 2016),0,1
+2011,2292652,2011-06-25,FC Banants Yerevan,Gandzasar Kapan,0,1
+2011,2292653,2011-06-26,MIKA Ashtarak,FC Pyunik Yerevan,0,1
+2011,2292654,2011-06-26,Ararat Erewan,FC Shirak Gyumri,2,1
+2011,2320483,2011-07-23,Impuls Dilijan,FC Pyunik Yerevan,1,1
+2011,2320484,2011-07-23,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,1
+2011,2320482,2011-07-24,MIKA Ashtarak,FC Shirak Gyumri,4,1
+2011,2320481,2011-07-24,Ararat Erewan,FC Banants Yerevan,0,5
+2011,2320485,2011-07-30,FC Shirak Gyumri,Impuls Dilijan,2,3
+2011,2320486,2011-07-30,FC Pyunik Yerevan,Gandzasar Kapan,1,1
+2011,2320487,2011-07-31,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,1
+2011,2320488,2011-07-31,Ararat Erewan,MIKA Ashtarak,1,1
+2011,2320489,2011-08-06,Gandzasar Kapan,FC Shirak Gyumri,4,0
+2011,2320490,2011-08-06,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,1
+2011,2320491,2011-08-06,MIKA Ashtarak,FC Banants Yerevan,0,0
+2011,2320492,2011-08-07,Impuls Dilijan,Ararat Erewan,2,1
+2011,2320493,2011-08-13,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),0,2
+2011,2320494,2011-08-14,MIKA Ashtarak,Impuls Dilijan,2,1
+2011,2320495,2011-08-14,Ararat Erewan,Gandzasar Kapan,0,1
+2011,2320496,2011-08-14,FC Banants Yerevan,FC Pyunik Yerevan,3,0
+2011,2320497,2011-08-20,FC Ulisses Yerevan (- 2016),Ararat Erewan,5,0
+2011,2320498,2011-08-20,Impuls Dilijan,FC Banants Yerevan,3,1
+2011,2320499,2011-08-21,Gandzasar Kapan,MIKA Ashtarak,2,2
+2011,2320500,2011-08-21,FC Pyunik Yerevan,FC Shirak Gyumri,1,0
+2011,2456738,2011-08-27,FC Banants Yerevan,FC Shirak Gyumri,3,1
+2011,2456739,2011-08-27,Ararat Erewan,FC Pyunik Yerevan,0,1
+2011,2456740,2011-08-28,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),0,1
+2011,2456741,2011-08-28,Impuls Dilijan,Gandzasar Kapan,1,1
+2011,2513048,2011-09-10,FC Shirak Gyumri,Ararat Erewan,1,0
+2011,2513049,2011-09-10,FC Ulisses Yerevan (- 2016),Impuls Dilijan,2,1
+2011,2513050,2011-09-10,Gandzasar Kapan,FC Banants Yerevan,0,1
+2011,2513051,2011-09-10,FC Pyunik Yerevan,MIKA Ashtarak,1,2
+2011,2513052,2011-09-17,FC Shirak Gyumri,MIKA Ashtarak,1,1
+2011,2513053,2011-09-18,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2011,2513054,2011-09-18,FC Banants Yerevan,Ararat Erewan,1,0
+2011,2513055,2011-10-14,FC Pyunik Yerevan,Impuls Dilijan,2,2
+2011,2513056,2011-09-14,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2011,2513057,2011-09-14,Gandzasar Kapan,FC Pyunik Yerevan,1,2
+2011,2513058,2011-09-25,MIKA Ashtarak,Ararat Erewan,2,0
+2011,2513059,2011-09-25,Impuls Dilijan,FC Shirak Gyumri,2,1
+2011,2513060,2011-10-01,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),0,0
+2011,2513061,2011-10-01,Ararat Erewan,Impuls Dilijan,0,2
+2011,2513062,2011-10-02,FC Shirak Gyumri,Gandzasar Kapan,3,0
+2011,2513063,2011-10-02,FC Banants Yerevan,MIKA Ashtarak,3,1
+2011,2513064,2011-10-16,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,2,2
+2011,2513065,2011-10-16,Gandzasar Kapan,Ararat Erewan,2,0
+2011,2513066,2011-10-17,FC Pyunik Yerevan,FC Banants Yerevan,0,3
+2011,2513067,2011-10-17,Impuls Dilijan,MIKA Ashtarak,0,2
+2011,2513068,2011-10-22,FC Shirak Gyumri,FC Pyunik Yerevan,0,0
+2011,2513069,2011-10-22,Ararat Erewan,FC Ulisses Yerevan (- 2016),1,2
+2011,2513070,2011-10-22,MIKA Ashtarak,Gandzasar Kapan,1,0
+2011,2513071,2011-10-22,FC Banants Yerevan,Impuls Dilijan,3,2
+2011,2513072,2011-10-29,FC Shirak Gyumri,FC Banants Yerevan,0,2
+2011,2513073,2011-10-29,FC Pyunik Yerevan,Ararat Erewan,1,0
+2011,2513074,2011-10-29,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,3
+2011,2513075,2011-10-29,Gandzasar Kapan,Impuls Dilijan,1,0
+2011,2513076,2011-11-05,FC Banants Yerevan,Gandzasar Kapan,0,0
+2011,2513077,2011-11-05,MIKA Ashtarak,FC Pyunik Yerevan,0,0
+2011,2513078,2011-11-05,Impuls Dilijan,FC Ulisses Yerevan (- 2016),1,1
+2011,2513079,2011-11-05,Ararat Erewan,FC Shirak Gyumri,1,3
+2012/13,2255642,2012-05-16,FC Shirak Gyumri,MIKA Ashtarak,1,1
+2012/13,2255643,2012-05-16,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),4,2
+2012/13,2255644,2012-05-16,Gandzasar Kapan,Ararat Erewan,1,0
+2012/13,2255645,2012-05-16,FC Banants Yerevan,Impuls Dilijan,1,2
+2012/13,2255664,2012-03-31,FC Banants Yerevan,FC Pyunik Yerevan,1,1
+2012/13,2255665,2012-03-31,Impuls Dilijan,MIKA Ashtarak,1,2
+2012/13,2255666,2012-04-01,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2012/13,2255667,2012-04-01,Ararat Erewan,FC Shirak Gyumri,1,2
+2012/13,2255668,2012-04-07,FC Pyunik Yerevan,Impuls Dilijan,1,3
+2012/13,2255669,2012-04-07,Gandzasar Kapan,FC Banants Yerevan,3,0
+2012/13,2255670,2012-04-07,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),1,0
+2012/13,2255671,2012-04-07,MIKA Ashtarak,Ararat Erewan,3,0
+2012/13,2255679,2012-04-14,FC Pyunik Yerevan,Gandzasar Kapan,0,1
+2012/13,2255680,2012-04-14,Impuls Dilijan,Ararat Erewan,4,1
+2012/13,2255681,2012-04-15,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,2
+2012/13,2255682,2012-04-16,FC Banants Yerevan,FC Shirak Gyumri,3,0
+2012/13,2255683,2012-04-21,Gandzasar Kapan,Impuls Dilijan,0,1
+2012/13,2255684,2012-04-21,FC Shirak Gyumri,FC Pyunik Yerevan,0,1
+2012/13,2255685,2012-04-22,MIKA Ashtarak,FC Banants Yerevan,2,1
+2012/13,2255686,2012-04-22,Ararat Erewan,FC Ulisses Yerevan (- 2016),2,1
+2012/13,2255715,2012-04-28,FC Pyunik Yerevan,MIKA Ashtarak,0,0
+2012/13,2255716,2012-04-28,FC Banants Yerevan,Ararat Erewan,2,0
+2012/13,2255717,2012-05-08,Impuls Dilijan,FC Ulisses Yerevan (- 2016),1,0
+2012/13,2255718,2012-05-09,Gandzasar Kapan,FC Shirak Gyumri,1,2
+2012/13,2255724,2012-05-05,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,0,0
+2012/13,2255725,2012-05-05,Ararat Erewan,FC Pyunik Yerevan,2,3
+2012/13,2255726,2012-05-05,MIKA Ashtarak,Gandzasar Kapan,0,2
+2012/13,2255727,2012-05-05,FC Shirak Gyumri,Impuls Dilijan,3,1
+2012/13,2255728,2012-05-12,Impuls Dilijan,FC Banants Yerevan,1,1
+2012/13,2255729,2012-05-12,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,1
+2012/13,2255730,2012-05-13,MIKA Ashtarak,FC Shirak Gyumri,2,1
+2012/13,2255731,2012-05-13,Ararat Erewan,Gandzasar Kapan,0,1
+2012/13,2255732,2012-05-20,FC Pyunik Yerevan,FC Banants Yerevan,4,0
+2012/13,2255733,2012-05-20,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,1
+2012/13,2255734,2012-05-20,FC Shirak Gyumri,Ararat Erewan,4,0
+2012/13,2255735,2012-05-20,MIKA Ashtarak,Impuls Dilijan,4,2
+2012/13,2255736,2012-05-24,Impuls Dilijan,FC Pyunik Yerevan,3,0
+2012/13,2255737,2012-05-26,FC Banants Yerevan,Gandzasar Kapan,0,1
+2012/13,2255738,2012-05-27,Ararat Erewan,MIKA Ashtarak,0,3
+2012/13,2255739,2012-05-27,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,1,1
+2012/13,2255740,2012-06-02,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),3,1
+2012/13,2255741,2012-06-02,Ararat Erewan,Impuls Dilijan,0,2
+2012/13,2255742,2012-06-03,FC Shirak Gyumri,FC Banants Yerevan,2,1
+2012/13,2270744,2012-11-07,Gandzasar Kapan,FC Pyunik Yerevan,1,0
+2012/13,2255744,2012-06-09,Impuls Dilijan,Gandzasar Kapan,1,1
+2012/13,2255745,2012-06-10,FC Ulisses Yerevan (- 2016),Ararat Erewan,3,1
+2012/13,2255746,2012-06-20,FC Pyunik Yerevan,FC Shirak Gyumri,1,3
+2012/13,2255747,2012-06-20,FC Banants Yerevan,MIKA Ashtarak,0,1
+2012/13,2255796,2012-06-16,Ararat Erewan,FC Banants Yerevan,1,3
+2012/13,2255797,2012-06-16,FC Ulisses Yerevan (- 2016),Impuls Dilijan,4,0
+2012/13,2255798,2012-06-17,MIKA Ashtarak,FC Pyunik Yerevan,3,2
+2012/13,2255799,2012-06-17,FC Shirak Gyumri,Gandzasar Kapan,2,1
+2012/13,2255807,2012-06-23,Impuls Dilijan,FC Shirak Gyumri,0,2
+2012/13,2255808,2012-06-23,Gandzasar Kapan,MIKA Ashtarak,2,3
+2012/13,2255809,2012-06-24,FC Pyunik Yerevan,Ararat Erewan,6,0
+2012/13,2255810,2012-06-24,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,3
+2012/13,2255811,2012-06-30,FC Banants Yerevan,Impuls Dilijan,2,5
+2012/13,2255812,2012-06-30,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,1
+2012/13,2255813,2012-06-30,FC Shirak Gyumri,MIKA Ashtarak,2,0
+2012/13,2255814,2012-07-01,Gandzasar Kapan,Ararat Erewan,0,0
+2012/13,2255873,2012-07-28,Impuls Dilijan,MIKA Ashtarak,2,1
+2012/13,2255874,2012-07-29,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,2
+2012/13,2255875,2012-07-29,FC Banants Yerevan,FC Pyunik Yerevan,0,3
+2012/13,2255876,2012-07-29,Ararat Erewan,FC Shirak Gyumri,0,2
+2012/13,2255878,2012-08-04,Gandzasar Kapan,FC Banants Yerevan,1,1
+2012/13,2255879,2012-08-04,FC Pyunik Yerevan,Impuls Dilijan,1,2
+2012/13,2255880,2012-08-05,MIKA Ashtarak,Ararat Erewan,1,0
+2012/13,2255881,2012-08-05,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),2,1
+2012/13,2255882,2012-08-09,FC Pyunik Yerevan,Gandzasar Kapan,4,2
+2012/13,2255883,2012-08-10,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,2
+2012/13,2255884,2012-08-12,Impuls Dilijan,Ararat Erewan,1,2
+2012/13,2270745,2012-11-07,FC Banants Yerevan,FC Shirak Gyumri,1,1
+2012/13,2255886,2012-08-18,Gandzasar Kapan,Impuls Dilijan,3,0
+2012/13,2255887,2012-08-18,Ararat Erewan,FC Ulisses Yerevan (- 2016),1,2
+2012/13,2255888,2012-08-19,MIKA Ashtarak,FC Banants Yerevan,1,0
+2012/13,2255889,2012-08-19,FC Shirak Gyumri,FC Pyunik Yerevan,2,1
+2012/13,2255891,2012-08-25,Impuls Dilijan,FC Ulisses Yerevan (- 2016),2,0
+2012/13,2255892,2012-08-25,FC Banants Yerevan,Ararat Erewan,1,1
+2012/13,2255893,2012-08-26,Gandzasar Kapan,FC Shirak Gyumri,1,1
+2012/13,2255894,2012-08-26,FC Pyunik Yerevan,MIKA Ashtarak,0,1
+2012/13,2256202,2012-09-01,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,2,2
+2012/13,2256203,2012-09-01,Ararat Erewan,FC Pyunik Yerevan,0,2
+2012/13,2256204,2012-09-02,FC Shirak Gyumri,Impuls Dilijan,1,1
+2012/13,2256205,2012-09-02,MIKA Ashtarak,Gandzasar Kapan,0,0
+2012/13,2256206,2012-09-15,MIKA Ashtarak,FC Shirak Gyumri,3,1
+2012/13,2256207,2012-09-15,Ararat Erewan,Gandzasar Kapan,3,1
+2012/13,2256208,2012-09-15,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,3,0
+2012/13,2256209,2012-09-15,Impuls Dilijan,FC Banants Yerevan,2,2
+2012/13,2256210,2012-09-19,MIKA Ashtarak,Impuls Dilijan,2,2
+2012/13,2256211,2012-09-19,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,1
+2012/13,2256212,2012-09-22,FC Shirak Gyumri,Ararat Erewan,3,2
+2012/13,2256213,2012-09-22,FC Pyunik Yerevan,FC Banants Yerevan,1,0
+2012/13,2256214,2012-09-29,FC Banants Yerevan,Gandzasar Kapan,0,0
+2012/13,2256215,2012-09-29,Impuls Dilijan,FC Pyunik Yerevan,2,4
+2012/13,2256217,2012-09-30,Ararat Erewan,MIKA Ashtarak,1,0
+2012/13,2256216,2012-09-30,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,2
+2012/13,2256218,2012-10-06,Gandzasar Kapan,FC Pyunik Yerevan,2,0
+2012/13,2256219,2012-10-06,FC Shirak Gyumri,FC Banants Yerevan,2,1
+2012/13,2256220,2012-10-07,Ararat Erewan,Impuls Dilijan,1,0
+2012/13,2256221,2012-10-07,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),1,0
+2012/13,2270746,2012-11-07,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,0
+2012/13,2270747,2012-11-21,FC Banants Yerevan,MIKA Ashtarak,1,1
+2012/13,2270748,2012-11-21,Impuls Dilijan,Gandzasar Kapan,3,0
+2012/13,2270749,2012-11-21,FC Pyunik Yerevan,FC Shirak Gyumri,1,2
+2012/13,2256659,2012-10-27,Ararat Erewan,FC Banants Yerevan,1,0
+2012/13,2256660,2012-10-27,FC Ulisses Yerevan (- 2016),Impuls Dilijan,2,1
+2012/13,2256661,2012-10-28,MIKA Ashtarak,FC Pyunik Yerevan,2,1
+2012/13,2256662,2012-10-28,FC Shirak Gyumri,Gandzasar Kapan,2,0
+2012/13,2256663,2012-11-03,Impuls Dilijan,FC Shirak Gyumri,3,1
+2012/13,2256664,2012-11-03,FC Pyunik Yerevan,Ararat Erewan,1,0
+2012/13,2256665,2012-11-04,Gandzasar Kapan,MIKA Ashtarak,3,2
+2012/13,2256666,2012-11-04,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),1,1
+2012/13,2257310,2012-11-10,FC Banants Yerevan,Impuls Dilijan,2,3
+2012/13,2257312,2012-11-11,FC Shirak Gyumri,MIKA Ashtarak,3,0
+2012/13,2257311,2012-11-11,Gandzasar Kapan,Ararat Erewan,2,0
+2012/13,2257313,2012-11-11,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,1
+2012/13,2257314,2012-11-17,Ararat Erewan,FC Shirak Gyumri,0,1
+2012/13,2257315,2012-11-17,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2012/13,2257316,2012-11-18,Impuls Dilijan,MIKA Ashtarak,1,1
+2012/13,2257317,2012-11-18,FC Banants Yerevan,FC Pyunik Yerevan,2,0
+2012/13,2257318,2012-11-24,Gandzasar Kapan,FC Banants Yerevan,2,0
+2012/13,2257319,2012-11-25,FC Pyunik Yerevan,Impuls Dilijan,3,2
+2012/13,2257320,2012-11-25,MIKA Ashtarak,Ararat Erewan,1,0
+2012/13,2257321,2012-11-25,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),2,0
+2012/13,2257322,2012-12-01,Impuls Dilijan,Ararat Erewan,0,1
+2012/13,2257323,2012-12-01,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,1
+2012/13,2257325,2012-12-02,FC Pyunik Yerevan,Gandzasar Kapan,1,1
+2012/13,2257324,2012-12-03,FC Banants Yerevan,FC Shirak Gyumri,2,2
+2012/13,2258601,2013-03-09,FC Shirak Gyumri,FC Pyunik Yerevan,0,1
+2012/13,2258602,2013-03-09,Gandzasar Kapan,Impuls Dilijan,2,1
+2012/13,2258603,2013-03-10,MIKA Ashtarak,FC Banants Yerevan,2,0
+2012/13,2258604,2013-03-10,FC Ulisses Yerevan (- 2016),Ararat Erewan,1,0
+2012/13,2258607,2013-03-16,Impuls Dilijan,FC Ulisses Yerevan (- 2016),2,0
+2012/13,2258608,2013-03-16,FC Banants Yerevan,Ararat Erewan,0,0
+2012/13,2258609,2013-03-17,FC Pyunik Yerevan,MIKA Ashtarak,2,0
+2012/13,2258610,2013-03-17,Gandzasar Kapan,FC Shirak Gyumri,0,0
+2012/13,2258613,2013-03-30,MIKA Ashtarak,Gandzasar Kapan,1,2
+2012/13,2258614,2013-03-30,FC Shirak Gyumri,Impuls Dilijan,4,3
+2012/13,2258615,2013-03-30,Ararat Erewan,FC Pyunik Yerevan,1,3
+2012/13,2258616,2013-03-30,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,0,0
+2012/13,2270750,2013-04-06,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,1
+2012/13,2270751,2013-04-06,Impuls Dilijan,FC Banants Yerevan,1,0
+2012/13,2270752,2013-04-07,MIKA Ashtarak,FC Shirak Gyumri,0,0
+2012/13,2270753,2013-04-07,Ararat Erewan,Gandzasar Kapan,2,1
+2012/13,2270754,2013-04-13,FC Shirak Gyumri,Ararat Erewan,3,1
+2012/13,2270755,2013-04-13,MIKA Ashtarak,Impuls Dilijan,1,0
+2012/13,2270757,2013-04-13,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),1,0
+2012/13,2270756,2013-04-13,FC Pyunik Yerevan,FC Banants Yerevan,4,0
+2012/13,2270758,2013-04-20,Impuls Dilijan,FC Pyunik Yerevan,1,0
+2012/13,2270759,2013-04-20,FC Banants Yerevan,Gandzasar Kapan,1,1
+2012/13,2270760,2013-04-21,Ararat Erewan,MIKA Ashtarak,1,0
+2012/13,2270761,2013-04-21,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,0
+2012/13,2270762,2013-04-27,FC Shirak Gyumri,FC Banants Yerevan,2,0
+2012/13,2270763,2013-04-27,Ararat Erewan,Impuls Dilijan,1,2
+2012/13,2270764,2013-04-27,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),2,0
+2012/13,2270765,2013-04-27,Gandzasar Kapan,FC Pyunik Yerevan,1,1
+2012/13,2270767,2013-05-03,Ararat Erewan,FC Ulisses Yerevan (- 2016),0,0
+2012/13,2270768,2013-05-03,FC Banants Yerevan,MIKA Ashtarak,2,1
+2012/13,2270769,2013-05-03,Impuls Dilijan,Gandzasar Kapan,1,2
+2012/13,2270766,2013-05-03,FC Pyunik Yerevan,FC Shirak Gyumri,0,1
+2012/13,2270773,2013-05-12,FC Shirak Gyumri,Gandzasar Kapan,2,2
+2012/13,2270770,2013-05-12,FC Ulisses Yerevan (- 2016),Impuls Dilijan,4,1
+2012/13,2270771,2013-05-12,MIKA Ashtarak,FC Pyunik Yerevan,1,0
+2012/13,2270772,2013-05-12,Ararat Erewan,FC Banants Yerevan,1,1
+2012/13,2270774,2013-05-18,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),0,2
+2012/13,2270776,2013-05-18,Gandzasar Kapan,MIKA Ashtarak,1,0
+2012/13,2270777,2013-05-18,Impuls Dilijan,FC Shirak Gyumri,0,2
+2012/13,2270775,2013-05-18,FC Pyunik Yerevan,Ararat Erewan,2,0
+2013/14,2327564,2013-08-03,FC Banants Yerevan,Ararat Erewan,0,0
+2013/14,2327565,2013-08-03,FC Ulisses Yerevan (- 2016),Alashkert Yerevan FC,1,1
+2013/14,2327566,2013-08-04,FC Shirak Gyumri,Gandzasar Kapan,2,3
+2013/14,2327567,2013-08-04,FC Pyunik Yerevan,MIKA Ashtarak,1,1
+2013/14,2345766,2013-08-17,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,1
+2013/14,2345767,2013-08-17,Ararat Erewan,MIKA Ashtarak,0,1
+2013/14,2345768,2013-08-18,Gandzasar Kapan,FC Pyunik Yerevan,2,3
+2013/14,2345769,2013-08-18,Alashkert Yerevan FC,FC Shirak Gyumri,1,1
+2013/14,2345770,2013-08-24,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,1
+2013/14,2345771,2013-08-24,FC Pyunik Yerevan,Alashkert Yerevan FC,3,1
+2013/14,2345772,2013-08-25,MIKA Ashtarak,Gandzasar Kapan,1,1
+2013/14,2345773,2013-08-25,FC Shirak Gyumri,FC Banants Yerevan,2,1
+2013/14,2345774,2013-08-31,FC Banants Yerevan,FC Pyunik Yerevan,2,2
+2013/14,2345775,2013-08-31,Ararat Erewan,Gandzasar Kapan,3,2
+2013/14,2345776,2013-08-31,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,3
+2013/14,2345777,2013-09-01,Alashkert Yerevan FC,MIKA Ashtarak,1,2
+2013/14,2345778,2013-09-14,Gandzasar Kapan,Alashkert Yerevan FC,9,2
+2013/14,2345780,2013-09-14,MIKA Ashtarak,FC Banants Yerevan,0,0
+2013/14,2368773,2013-09-14,FC Shirak Gyumri,Ararat Erewan,1,1
+2013/14,2345781,2013-09-14,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,3
+2013/14,2345783,2013-09-21,FC Shirak Gyumri,FC Pyunik Yerevan,0,2
+2013/14,2345785,2013-09-21,Ararat Erewan,Alashkert Yerevan FC,5,2
+2013/14,2345782,2013-09-22,FC Banants Yerevan,Gandzasar Kapan,0,0
+2013/14,2345784,2013-09-22,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,1,1
+2013/14,2345788,2013-09-27,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),1,0
+2013/14,2345786,2013-09-28,MIKA Ashtarak,FC Shirak Gyumri,2,2
+2013/14,2345787,2013-09-28,FC Pyunik Yerevan,Ararat Erewan,0,1
+2013/14,2345789,2013-09-29,Alashkert Yerevan FC,FC Banants Yerevan,2,2
+2013/14,2345790,2013-10-30,MIKA Ashtarak,FC Pyunik Yerevan,3,0
+2013/14,2345792,2013-10-30,Gandzasar Kapan,FC Shirak Gyumri,2,0
+2013/14,2345791,2013-10-30,Ararat Erewan,FC Banants Yerevan,0,0
+2013/14,2345793,2013-10-30,Alashkert Yerevan FC,FC Ulisses Yerevan (- 2016),1,2
+2013/14,2366463,2013-10-19,MIKA Ashtarak,Ararat Erewan,0,1
+2013/14,2366465,2013-10-19,FC Shirak Gyumri,Alashkert Yerevan FC,5,2
+2013/14,2354136,2013-10-20,FC Pyunik Yerevan,Gandzasar Kapan,2,2
+2013/14,2366464,2013-10-20,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2013/14,2354134,2013-10-27,Gandzasar Kapan,MIKA Ashtarak,1,1
+2013/14,2367904,2013-10-27,FC Banants Yerevan,FC Shirak Gyumri,1,0
+2013/14,2367905,2013-10-27,Alashkert Yerevan FC,FC Pyunik Yerevan,0,5
+2013/14,2367906,2013-10-27,Ararat Erewan,FC Ulisses Yerevan (- 2016),2,0
+2013/14,2354135,2013-11-02,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),2,1
+2013/14,2367907,2013-11-02,Gandzasar Kapan,Ararat Erewan,0,1
+2013/14,2367908,2013-11-03,MIKA Ashtarak,Alashkert Yerevan FC,0,2
+2013/14,2367909,2013-11-03,FC Pyunik Yerevan,FC Banants Yerevan,0,0
+2013/14,2354141,2013-11-09,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,0
+2013/14,2367916,2013-11-09,Ararat Erewan,FC Shirak Gyumri,0,3
+2013/14,2367917,2013-11-10,FC Banants Yerevan,MIKA Ashtarak,2,1
+2013/14,2367918,2013-11-10,Alashkert Yerevan FC,Gandzasar Kapan,2,1
+2013/14,2367925,2013-11-23,Gandzasar Kapan,FC Banants Yerevan,2,1
+2013/14,2367926,2013-11-23,Alashkert Yerevan FC,Ararat Erewan,0,3
+2013/14,2354140,2013-11-24,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),2,1
+2013/14,2354139,2013-11-24,FC Pyunik Yerevan,FC Shirak Gyumri,1,2
+2013/14,2354138,2013-11-30,FC Shirak Gyumri,MIKA Ashtarak,1,1
+2013/14,2367936,2013-11-30,Ararat Erewan,FC Pyunik Yerevan,2,0
+2013/14,2367937,2013-12-01,FC Banants Yerevan,Alashkert Yerevan FC,7,0
+2013/14,2354137,2013-12-01,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2013/14,2382722,2014-03-01,FC Banants Yerevan,Ararat Erewan,2,1
+2013/14,2354145,2014-03-01,FC Pyunik Yerevan,MIKA Ashtarak,4,0
+2013/14,2354142,2014-03-02,FC Shirak Gyumri,Gandzasar Kapan,1,1
+2013/14,2382721,2014-03-02,FC Ulisses Yerevan (- 2016),Alashkert Yerevan FC,0,3
+2013/14,2384639,2014-03-08,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),2,0
+2013/14,2384638,2014-03-08,Ararat Erewan,MIKA Ashtarak,1,1
+2013/14,2354146,2014-03-09,Gandzasar Kapan,FC Pyunik Yerevan,0,0
+2013/14,2384640,2014-03-09,Alashkert Yerevan FC,FC Shirak Gyumri,1,2
+2013/14,2354143,2014-03-15,MIKA Ashtarak,Gandzasar Kapan,0,0
+2013/14,2384642,2014-03-15,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,1
+2013/14,2384643,2014-03-15,FC Shirak Gyumri,FC Banants Yerevan,0,1
+2013/14,2384641,2014-03-15,FC Pyunik Yerevan,Alashkert Yerevan FC,5,1
+2013/14,2384646,2014-03-22,Ararat Erewan,Gandzasar Kapan,0,0
+2013/14,2354144,2014-03-23,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,2
+2013/14,2384645,2014-03-23,FC Banants Yerevan,FC Pyunik Yerevan,1,0
+2013/14,2384644,2014-03-23,Alashkert Yerevan FC,MIKA Ashtarak,0,1
+2013/14,2384647,2014-03-29,FC Shirak Gyumri,Ararat Erewan,0,0
+2013/14,2354152,2014-03-29,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),2,0
+2013/14,2384648,2014-04-09,Gandzasar Kapan,Alashkert Yerevan FC,0,2
+2013/14,2384649,2014-04-09,MIKA Ashtarak,FC Banants Yerevan,2,0
+2013/14,2354151,2014-04-05,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,1
+2013/14,2384651,2014-04-05,FC Banants Yerevan,Gandzasar Kapan,1,0
+2013/14,2384650,2014-04-05,Ararat Erewan,Alashkert Yerevan FC,1,0
+2013/14,2354149,2014-04-06,FC Shirak Gyumri,FC Pyunik Yerevan,3,1
+2013/14,2354147,2014-04-12,MIKA Ashtarak,FC Shirak Gyumri,1,1
+2013/14,2424166,2014-04-12,FC Pyunik Yerevan,Ararat Erewan,0,1
+2013/14,2354155,2014-04-13,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,2
+2013/14,2424165,2014-04-13,Alashkert Yerevan FC,FC Banants Yerevan,2,2
+2013/14,2354153,2014-04-19,Gandzasar Kapan,FC Shirak Gyumri,0,0
+2013/14,2453117,2014-04-19,Ararat Erewan,FC Banants Yerevan,1,2
+2013/14,2354148,2014-04-20,MIKA Ashtarak,FC Pyunik Yerevan,2,1
+2013/14,2453118,2014-04-20,Alashkert Yerevan FC,FC Ulisses Yerevan (- 2016),5,1
+2013/14,2453119,2014-04-26,MIKA Ashtarak,Ararat Erewan,2,0
+2013/14,2453120,2014-04-26,FC Shirak Gyumri,Alashkert Yerevan FC,4,1
+2013/14,2453121,2014-04-27,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,0,1
+2013/14,2354150,2014-04-27,FC Pyunik Yerevan,Gandzasar Kapan,1,1
+2013/14,2354156,2014-05-03,Gandzasar Kapan,MIKA Ashtarak,1,2
+2013/14,2453123,2014-05-03,FC Banants Yerevan,FC Shirak Gyumri,3,1
+2013/14,2453122,2014-05-03,Ararat Erewan,FC Ulisses Yerevan (- 2016),1,2
+2013/14,2453124,2014-05-03,Alashkert Yerevan FC,FC Pyunik Yerevan,5,1
+2013/14,2456478,2014-05-10,MIKA Ashtarak,Alashkert Yerevan FC,1,1
+2013/14,2354158,2014-05-11,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),3,1
+2013/14,2456477,2014-05-11,Gandzasar Kapan,Ararat Erewan,2,1
+2013/14,2456476,2014-05-11,FC Pyunik Yerevan,FC Banants Yerevan,0,1
+2013/14,2354157,2014-05-18,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,2,1
+2013/14,2456479,2014-05-18,Ararat Erewan,FC Shirak Gyumri,1,4
+2013/14,2456480,2014-05-18,FC Banants Yerevan,MIKA Ashtarak,2,3
+2013/14,2456481,2014-05-18,Alashkert Yerevan FC,Gandzasar Kapan,2,3
+2013/14,2354161,2014-04-23,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),4,0
+2013/14,2455074,2014-04-23,Gandzasar Kapan,FC Banants Yerevan,2,0
+2013/14,2354154,2014-04-23,FC Pyunik Yerevan,FC Shirak Gyumri,2,1
+2013/14,2455073,2014-04-23,Alashkert Yerevan FC,Ararat Erewan,0,0
+2013/14,2354159,2014-04-30,FC Shirak Gyumri,MIKA Ashtarak,2,0
+2013/14,2354160,2014-04-30,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,1,0
+2013/14,2456353,2014-04-30,FC Banants Yerevan,Alashkert Yerevan FC,2,0
+2013/14,2456354,2014-04-30,Ararat Erewan,FC Pyunik Yerevan,1,1
+2014/15,2467063,2014-08-02,Gandzasar Kapan,MIKA Ashtarak,2,1
+2014/15,2478489,2014-08-03,Alashkert Yerevan FC,Ararat Erewan,3,2
+2014/15,2467064,2014-08-27,FC Shirak Gyumri,FC Banants Yerevan,2,0
+2014/15,2467062,2014-08-27,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),0,2
+2014/15,2478490,2014-08-09,MIKA Ashtarak,Alashkert Yerevan FC,0,0
+2014/15,2478491,2014-08-09,Ararat Erewan,FC Shirak Gyumri,0,2
+2014/15,2478493,2014-08-10,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,1,0
+2014/15,2478492,2014-08-10,FC Pyunik Yerevan,Gandzasar Kapan,2,0
+2014/15,2478494,2014-08-16,Alashkert Yerevan FC,FC Pyunik Yerevan,0,2
+2014/15,2478495,2014-08-16,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,0
+2014/15,2478496,2014-08-17,FC Banants Yerevan,Ararat Erewan,3,0
+2014/15,2478497,2014-08-17,FC Shirak Gyumri,MIKA Ashtarak,1,0
+2014/15,2487904,2014-08-23,FC Ulisses Yerevan (- 2016),Ararat Erewan,2,0
+2014/15,2487905,2014-08-23,MIKA Ashtarak,FC Banants Yerevan,1,1
+2014/15,2487906,2014-08-24,Gandzasar Kapan,Alashkert Yerevan FC,1,0
+2014/15,2487907,2014-08-24,FC Pyunik Yerevan,FC Shirak Gyumri,1,0
+2014/15,2492791,2014-08-30,Ararat Erewan,MIKA Ashtarak,2,0
+2014/15,2492792,2014-08-31,Alashkert Yerevan FC,FC Ulisses Yerevan (- 2016),0,2
+2014/15,2512272,2014-11-18,FC Banants Yerevan,FC Pyunik Yerevan,2,3
+2014/15,2512273,2014-11-18,FC Shirak Gyumri,Gandzasar Kapan,1,0
+2014/15,2496950,2014-09-13,Alashkert Yerevan FC,FC Shirak Gyumri,2,0
+2014/15,2496951,2014-09-13,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,3,1
+2014/15,2496952,2014-09-13,FC Pyunik Yerevan,Ararat Erewan,4,0
+2014/15,2497986,2014-09-14,Gandzasar Kapan,FC Banants Yerevan,3,1
+2014/15,2498861,2014-09-20,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),1,2
+2014/15,2498862,2014-09-20,FC Banants Yerevan,Alashkert Yerevan FC,1,0
+2014/15,2498863,2014-09-21,MIKA Ashtarak,FC Pyunik Yerevan,1,1
+2014/15,2498864,2014-09-21,Ararat Erewan,Gandzasar Kapan,1,5
+2014/15,2500793,2014-09-27,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,2,1
+2014/15,2500794,2014-09-27,MIKA Ashtarak,Gandzasar Kapan,1,1
+2014/15,2500795,2014-09-28,FC Banants Yerevan,FC Shirak Gyumri,1,1
+2014/15,2500796,2014-09-28,Ararat Erewan,Alashkert Yerevan FC,2,1
+2014/15,2502506,2014-10-04,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),0,2
+2014/15,2502507,2014-10-04,FC Shirak Gyumri,Ararat Erewan,3,2
+2014/15,2502508,2014-10-05,Gandzasar Kapan,FC Pyunik Yerevan,3,4
+2014/15,2502509,2014-10-05,Alashkert Yerevan FC,MIKA Ashtarak,2,0
+2014/15,2505663,2014-10-18,FC Pyunik Yerevan,Alashkert Yerevan FC,3,3
+2014/15,2505664,2014-10-18,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,7,1
+2014/15,2505665,2014-10-19,MIKA Ashtarak,FC Shirak Gyumri,3,1
+2014/15,2505666,2014-10-19,Ararat Erewan,FC Banants Yerevan,4,6
+2014/15,2506923,2014-10-25,FC Banants Yerevan,MIKA Ashtarak,0,2
+2014/15,2506924,2014-10-25,Ararat Erewan,FC Ulisses Yerevan (- 2016),2,3
+2014/15,2506925,2014-10-26,Alashkert Yerevan FC,Gandzasar Kapan,1,0
+2014/15,2506926,2014-10-26,FC Shirak Gyumri,FC Pyunik Yerevan,0,0
+2014/15,2508539,2014-11-01,Gandzasar Kapan,FC Shirak Gyumri,0,3
+2014/15,2508540,2014-11-01,FC Ulisses Yerevan (- 2016),Alashkert Yerevan FC,5,1
+2014/15,2508541,2014-11-02,MIKA Ashtarak,Ararat Erewan,3,1
+2014/15,2508542,2014-11-02,FC Pyunik Yerevan,FC Banants Yerevan,1,0
+2014/15,2510721,2014-11-08,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),3,0
+2014/15,2510722,2014-11-08,Ararat Erewan,FC Pyunik Yerevan,0,3
+2014/15,2510723,2014-11-09,FC Shirak Gyumri,Alashkert Yerevan FC,1,1
+2014/15,2510724,2014-11-09,FC Banants Yerevan,Gandzasar Kapan,3,3
+2014/15,2513024,2014-11-22,Alashkert Yerevan FC,FC Banants Yerevan,0,0
+2014/15,2513025,2014-11-22,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,1,2
+2014/15,2513026,2014-11-23,Gandzasar Kapan,Ararat Erewan,1,0
+2014/15,2513027,2014-11-23,FC Pyunik Yerevan,MIKA Ashtarak,5,0
+2014/15,2514617,2014-11-29,Gandzasar Kapan,MIKA Ashtarak,0,0
+2014/15,2514618,2014-11-29,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,0
+2014/15,2514619,2014-11-30,FC Shirak Gyumri,FC Banants Yerevan,2,2
+2014/15,2514620,2014-11-30,Alashkert Yerevan FC,Ararat Erewan,1,1
+2014/15,2536308,2015-03-01,MIKA Ashtarak,Alashkert Yerevan FC,1,1
+2014/15,2536310,2015-03-01,Ararat Erewan,FC Shirak Gyumri,2,4
+2014/15,2536311,2015-03-01,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,2,1
+2014/15,2536309,2015-05-20,FC Pyunik Yerevan,Gandzasar Kapan,3,1
+2014/15,2543784,2015-03-07,Alashkert Yerevan FC,FC Pyunik Yerevan,0,1
+2014/15,2543785,2015-03-08,FC Shirak Gyumri,MIKA Ashtarak,2,0
+2014/15,2543786,2015-03-08,FC Banants Yerevan,Ararat Erewan,3,1
+2014/15,2543787,2015-04-29,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),0,0
+2014/15,2546710,2015-03-14,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,0
+2014/15,2546711,2015-03-14,MIKA Ashtarak,FC Banants Yerevan,2,2
+2014/15,2546712,2015-03-15,Gandzasar Kapan,Alashkert Yerevan FC,2,3
+2014/15,2546713,2015-03-15,FC Pyunik Yerevan,FC Shirak Gyumri,2,1
+2014/15,2547554,2015-03-21,FC Shirak Gyumri,Gandzasar Kapan,2,0
+2014/15,2547555,2015-03-22,Alashkert Yerevan FC,FC Ulisses Yerevan (- 2016),1,0
+2014/15,2547556,2015-03-22,FC Banants Yerevan,FC Pyunik Yerevan,1,2
+2014/15,2547557,2015-03-22,Ararat Erewan,MIKA Ashtarak,0,1
+2014/15,2548737,2015-04-04,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,1
+2014/15,2548738,2015-04-04,FC Pyunik Yerevan,Ararat Erewan,4,0
+2014/15,2548739,2015-04-05,Alashkert Yerevan FC,FC Shirak Gyumri,1,1
+2014/15,2548740,2015-04-05,Gandzasar Kapan,FC Banants Yerevan,2,0
+2014/15,2548741,2015-04-11,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),2,0
+2014/15,2548742,2015-04-11,FC Banants Yerevan,Alashkert Yerevan FC,2,0
+2014/15,2548743,2015-04-12,MIKA Ashtarak,FC Pyunik Yerevan,1,0
+2014/15,2548744,2015-04-12,Ararat Erewan,Gandzasar Kapan,0,2
+2014/15,2548745,2015-04-18,MIKA Ashtarak,Gandzasar Kapan,1,1
+2014/15,2548746,2015-04-19,Ararat Erewan,Alashkert Yerevan FC,0,1
+2014/15,2548748,2015-04-19,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,2,1
+2014/15,2548747,2015-04-19,FC Banants Yerevan,FC Shirak Gyumri,3,6
+2014/15,2548749,2015-04-25,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),3,0
+2014/15,2548750,2015-04-25,FC Shirak Gyumri,Ararat Erewan,4,0
+2014/15,2548751,2015-04-26,Alashkert Yerevan FC,MIKA Ashtarak,1,2
+2014/15,2548752,2015-04-26,Gandzasar Kapan,FC Pyunik Yerevan,0,1
+2014/15,2548754,2015-05-02,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2014/15,2548755,2015-05-02,FC Pyunik Yerevan,Alashkert Yerevan FC,3,1
+2014/15,2548756,2015-05-03,MIKA Ashtarak,FC Shirak Gyumri,2,2
+2014/15,2548757,2015-05-03,Ararat Erewan,FC Banants Yerevan,2,2
+2014/15,2548759,2015-05-09,Ararat Erewan,FC Ulisses Yerevan (- 2016),1,3
+2014/15,2548758,2015-05-09,FC Banants Yerevan,MIKA Ashtarak,0,0
+2014/15,2548760,2015-05-10,FC Shirak Gyumri,FC Pyunik Yerevan,0,2
+2014/15,2548761,2015-05-10,Alashkert Yerevan FC,Gandzasar Kapan,1,0
+2014/15,2548762,2015-05-16,Gandzasar Kapan,FC Shirak Gyumri,3,3
+2014/15,2548763,2015-05-16,FC Ulisses Yerevan (- 2016),Alashkert Yerevan FC,2,2
+2014/15,2548764,2015-05-17,MIKA Ashtarak,Ararat Erewan,3,0
+2014/15,2548765,2015-05-17,FC Pyunik Yerevan,FC Banants Yerevan,1,2
+2014/15,2548767,2015-05-23,Ararat Erewan,FC Pyunik Yerevan,2,2
+2014/15,2548766,2015-05-23,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),1,2
+2014/15,2548768,2015-05-24,FC Banants Yerevan,Gandzasar Kapan,2,0
+2014/15,2548769,2015-05-24,FC Shirak Gyumri,Alashkert Yerevan FC,0,2
+2014/15,2548771,2015-05-30,Alashkert Yerevan FC,FC Banants Yerevan,3,1
+2014/15,2548772,2015-05-30,Gandzasar Kapan,Ararat Erewan,0,3
+2014/15,2548773,2015-05-30,FC Pyunik Yerevan,MIKA Ashtarak,3,2
+2014/15,2548770,2015-05-30,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,4
+2015/16,2605983,2015-08-01,FC Banants Yerevan,MIKA Ashtarak,1,1
+2015/16,2605984,2015-08-01,FC Pyunik Yerevan,Alashkert Yerevan FC,1,2
+2015/16,2605985,2015-08-02,FC Shirak Gyumri,Gandzasar Kapan,2,1
+2015/16,2605986,2015-08-02,Ararat Erewan,FC Ulisses Yerevan (- 2016),2,0
+2015/16,2610514,2015-08-08,Alashkert Yerevan FC,Gandzasar Kapan,0,0
+2015/16,2610515,2015-08-08,FC Pyunik Yerevan,FC Banants Yerevan,5,1
+2015/16,2610516,2015-08-09,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),3,2
+2015/16,2610517,2015-08-09,MIKA Ashtarak,Ararat Erewan,0,1
+2015/16,2613268,2015-08-15,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),3,0
+2015/16,2613269,2015-08-15,FC Shirak Gyumri,MIKA Ashtarak,2,0
+2015/16,2613270,2015-08-16,FC Banants Yerevan,Alashkert Yerevan FC,2,2
+2015/16,2613271,2015-08-16,Ararat Erewan,FC Pyunik Yerevan,1,1
+2015/16,2615987,2015-08-22,Alashkert Yerevan FC,FC Ulisses Yerevan (- 2016),4,0
+2015/16,2615988,2015-08-22,MIKA Ashtarak,Gandzasar Kapan,2,3
+2015/16,2615989,2015-08-23,FC Banants Yerevan,Ararat Erewan,3,0
+2015/16,2615990,2015-08-23,FC Pyunik Yerevan,FC Shirak Gyumri,3,0
+2015/16,2618880,2015-08-29,Ararat Erewan,Alashkert Yerevan FC,1,2
+2015/16,2618881,2015-08-29,FC Shirak Gyumri,FC Banants Yerevan,1,1
+2015/16,2618882,2015-08-30,Gandzasar Kapan,FC Pyunik Yerevan,1,1
+2015/16,2618883,2015-08-30,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,2
+2015/16,2624567,2015-09-12,Alashkert Yerevan FC,MIKA Ashtarak,2,0
+2015/16,2624568,2015-09-12,Ararat Erewan,FC Shirak Gyumri,0,2
+2015/16,2624569,2015-09-13,FC Banants Yerevan,Gandzasar Kapan,0,1
+2015/16,2624570,2015-09-13,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),2,0
+2015/16,2627188,2015-09-19,FC Shirak Gyumri,Alashkert Yerevan FC,1,2
+2015/16,2627189,2015-09-19,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,2,2
+2015/16,2627190,2015-09-20,MIKA Ashtarak,FC Pyunik Yerevan,1,0
+2015/16,2627191,2015-09-20,Gandzasar Kapan,Ararat Erewan,1,0
+2015/16,2629313,2015-09-26,Gandzasar Kapan,FC Shirak Gyumri,1,1
+2015/16,2629314,2015-09-26,FC Ulisses Yerevan (- 2016),Ararat Erewan,1,2
+2015/16,2629316,2015-09-27,Alashkert Yerevan FC,FC Pyunik Yerevan,1,4
+2015/16,2629315,2015-09-27,MIKA Ashtarak,FC Banants Yerevan,1,0
+2015/16,2630831,2015-10-03,FC Banants Yerevan,FC Pyunik Yerevan,0,1
+2015/16,2630832,2015-10-03,Gandzasar Kapan,Alashkert Yerevan FC,2,2
+2015/16,2630833,2015-10-04,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,1
+2015/16,2630834,2015-10-05,Ararat Erewan,MIKA Ashtarak,2,1
+2015/16,2633998,2015-10-17,MIKA Ashtarak,FC Shirak Gyumri,0,1
+2015/16,2633999,2015-10-17,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,0
+2015/16,2634000,2015-10-18,Alashkert Yerevan FC,FC Banants Yerevan,3,0
+2015/16,2634001,2015-10-18,FC Pyunik Yerevan,Ararat Erewan,0,1
+2015/16,2635331,2015-10-24,Ararat Erewan,FC Banants Yerevan,0,0
+2015/16,2635332,2015-10-24,FC Shirak Gyumri,FC Pyunik Yerevan,0,2
+2015/16,2635333,2015-10-25,FC Ulisses Yerevan (- 2016),Alashkert Yerevan FC,0,3
+2015/16,2635334,2015-10-25,Gandzasar Kapan,MIKA Ashtarak,2,1
+2015/16,2636793,2015-10-31,Alashkert Yerevan FC,Ararat Erewan,1,1
+2015/16,2636794,2015-10-31,FC Banants Yerevan,FC Shirak Gyumri,1,1
+2015/16,2636795,2015-11-01,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),1,0
+2015/16,2636796,2015-11-01,FC Pyunik Yerevan,Gandzasar Kapan,4,0
+2015/16,2638255,2015-11-07,MIKA Ashtarak,Alashkert Yerevan FC,0,1
+2015/16,2638256,2015-11-07,FC Banants Yerevan,Gandzasar Kapan,1,1
+2015/16,2638257,2015-11-08,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,1,4
+2015/16,2638258,2015-11-08,FC Shirak Gyumri,Ararat Erewan,0,1
+2015/16,2640479,2015-11-21,Alashkert Yerevan FC,FC Shirak Gyumri,2,0
+2015/16,2640480,2015-11-21,Ararat Erewan,Gandzasar Kapan,2,2
+2015/16,2640481,2015-11-21,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),5,1
+2015/16,2640482,2015-11-22,FC Pyunik Yerevan,MIKA Ashtarak,2,1
+2015/16,2641885,2015-11-28,Ararat Erewan,FC Ulisses Yerevan (- 2016),3,1
+2015/16,2641886,2015-11-28,FC Pyunik Yerevan,Alashkert Yerevan FC,0,0
+2015/16,2641887,2015-11-29,FC Banants Yerevan,MIKA Ashtarak,1,1
+2015/16,2641888,2015-11-29,FC Shirak Gyumri,Gandzasar Kapan,2,1
+2015/16,2669439,2016-03-02,Alashkert Yerevan FC,Gandzasar Kapan,3,0
+2015/16,2669440,2016-03-02,FC Pyunik Yerevan,FC Banants Yerevan,1,2
+2015/16,2669441,2016-03-03,MIKA Ashtarak,Ararat Erewan,1,1
+2015/16,2669442,2016-03-03,FC Ulisses Yerevan (- 2016),FC Shirak Gyumri,0,3
+2015/16,2673450,2016-03-12,FC Banants Yerevan,Alashkert Yerevan FC,2,0
+2015/16,2673451,2016-03-12,FC Shirak Gyumri,MIKA Ashtarak,0,1
+2015/16,2673448,2016-03-13,Gandzasar Kapan,FC Ulisses Yerevan (- 2016),3,0
+2015/16,2673449,2016-03-13,Ararat Erewan,FC Pyunik Yerevan,1,2
+2015/16,2675467,2016-03-19,MIKA Ashtarak,Gandzasar Kapan,2,0
+2015/16,2675468,2016-03-19,Alashkert Yerevan FC,FC Ulisses Yerevan (- 2016),3,0
+2015/16,2675469,2016-03-20,FC Banants Yerevan,Ararat Erewan,2,2
+2015/16,2675470,2016-03-20,FC Pyunik Yerevan,FC Shirak Gyumri,1,1
+2015/16,2679324,2016-04-06,FC Shirak Gyumri,FC Banants Yerevan,3,1
+2015/16,2679325,2016-04-06,Gandzasar Kapan,FC Pyunik Yerevan,1,0
+2015/16,2679326,2016-04-06,Ararat Erewan,Alashkert Yerevan FC,0,0
+2015/16,2679327,2016-04-06,FC Ulisses Yerevan (- 2016),MIKA Ashtarak,0,3
+2015/16,2678145,2016-04-02,Ararat Erewan,FC Shirak Gyumri,1,1
+2015/16,2678146,2016-04-02,Alashkert Yerevan FC,MIKA Ashtarak,2,1
+2015/16,2678147,2016-04-03,Gandzasar Kapan,FC Banants Yerevan,2,1
+2015/16,2678148,2016-04-03,FC Pyunik Yerevan,FC Ulisses Yerevan (- 2016),3,0
+2015/16,2680075,2016-04-09,FC Ulisses Yerevan (- 2016),FC Banants Yerevan,0,3
+2015/16,2680076,2016-04-09,FC Shirak Gyumri,Alashkert Yerevan FC,2,1
+2015/16,2680077,2016-04-10,Gandzasar Kapan,Ararat Erewan,0,0
+2015/16,2680078,2016-04-10,MIKA Ashtarak,FC Pyunik Yerevan,0,0
+2015/16,2682976,2016-04-16,Alashkert Yerevan FC,FC Pyunik Yerevan,3,0
+2015/16,2682977,2016-04-16,Gandzasar Kapan,FC Shirak Gyumri,0,0
+2015/16,2682978,2016-04-17,MIKA Ashtarak,FC Banants Yerevan,0,0
+2015/16,2682979,2016-04-17,FC Ulisses Yerevan (- 2016),Ararat Erewan,0,3
+2015/16,2684824,2016-04-23,Gandzasar Kapan,Alashkert Yerevan FC,2,2
+2015/16,2684825,2016-04-23,FC Banants Yerevan,FC Pyunik Yerevan,1,1
+2015/16,2684827,2016-04-23,FC Shirak Gyumri,FC Ulisses Yerevan (- 2016),3,0
+2015/16,2684826,2016-04-23,Ararat Erewan,MIKA Ashtarak,0,4
+2015/16,2688556,2016-04-30,Alashkert Yerevan FC,FC Banants Yerevan,2,1
+2015/16,2688557,2016-04-30,MIKA Ashtarak,FC Shirak Gyumri,1,4
+2015/16,2688558,2016-04-30,FC Pyunik Yerevan,Ararat Erewan,0,0
+2015/16,2688559,2016-04-30,FC Ulisses Yerevan (- 2016),Gandzasar Kapan,0,3
+2015/16,2690158,2016-05-08,Gandzasar Kapan,MIKA Ashtarak,3,1
+2015/16,2690159,2016-05-08,FC Shirak Gyumri,FC Pyunik Yerevan,1,1
+2015/16,2690160,2016-05-08,Ararat Erewan,FC Banants Yerevan,1,2
+2015/16,2690161,2016-05-08,FC Ulisses Yerevan (- 2016),Alashkert Yerevan FC,0,3
+2015/16,2691599,2016-05-14,Alashkert Yerevan FC,Ararat Erewan,0,1
+2015/16,2691600,2016-05-14,FC Banants Yerevan,FC Shirak Gyumri,0,1
+2015/16,2691601,2016-05-15,FC Pyunik Yerevan,Gandzasar Kapan,0,0
+2015/16,2691602,2016-05-15,MIKA Ashtarak,FC Ulisses Yerevan (- 2016),3,0
+2015/16,2693692,2016-05-22,MIKA Ashtarak,Alashkert Yerevan FC,0,2
+2015/16,2693693,2016-05-22,Gandzasar Kapan,FC Banants Yerevan,0,0
+2015/16,2693694,2016-05-22,FC Shirak Gyumri,Ararat Erewan,2,1
+2015/16,2693695,2016-05-22,FC Ulisses Yerevan (- 2016),FC Pyunik Yerevan,0,3
+2015/16,2692413,2016-05-18,Alashkert Yerevan FC,FC Shirak Gyumri,2,3
+2015/16,2692414,2016-05-18,FC Pyunik Yerevan,MIKA Ashtarak,2,1
+2015/16,2692415,2016-05-18,Ararat Erewan,Gandzasar Kapan,0,2
+2015/16,2692416,2016-05-18,FC Banants Yerevan,FC Ulisses Yerevan (- 2016),3,0
+2016/17,2726103,2016-08-06,FC Shirak Gyumri,FC Pyunik Yerevan,3,1
+2016/17,2726104,2016-08-06,FC Banants Yerevan,Ararat Erewan,1,0
+2016/17,2726105,2016-08-07,Alashkert Yerevan FC,Gandzasar Kapan,0,0
+2016/17,2726106,2016-08-13,Gandzasar Kapan,Ararat Erewan,2,0
+2016/17,2726107,2016-08-13,FC Pyunik Yerevan,Alashkert Yerevan FC,1,2
+2016/17,2726108,2016-08-14,FC Banants Yerevan,FC Shirak Gyumri,0,1
+2016/17,2733830,2016-08-20,FC Shirak Gyumri,Ararat Erewan,1,0
+2016/17,2733831,2016-08-21,Alashkert Yerevan FC,FC Banants Yerevan,3,0
+2016/17,2733828,2016-08-21,FC Pyunik Yerevan,Gandzasar Kapan,3,0
+2016/17,2733827,2016-08-27,FC Shirak Gyumri,Alashkert Yerevan FC,2,2
+2016/17,2733829,2016-08-27,Ararat Erewan,FC Pyunik Yerevan,0,0
+2016/17,2733825,2016-08-28,FC Banants Yerevan,Gandzasar Kapan,4,1
+2016/17,2733833,2016-09-10,Alashkert Yerevan FC,Ararat Erewan,1,3
+2016/17,2733832,2016-09-11,Gandzasar Kapan,FC Shirak Gyumri,0,1
+2016/17,2733837,2016-09-11,FC Pyunik Yerevan,FC Banants Yerevan,2,1
+2016/17,2733826,2016-09-17,Ararat Erewan,FC Banants Yerevan,0,2
+2016/17,2733836,2016-09-18,Gandzasar Kapan,Alashkert Yerevan FC,0,2
+2016/17,2733823,2016-09-18,FC Pyunik Yerevan,FC Shirak Gyumri,0,0
+2016/17,2733846,2016-09-25,Ararat Erewan,Gandzasar Kapan,0,2
+2016/17,2733824,2016-09-27,Alashkert Yerevan FC,FC Pyunik Yerevan,0,0
+2016/17,2733834,2016-09-27,FC Shirak Gyumri,FC Banants Yerevan,0,1
+2016/17,2733841,2016-10-01,Gandzasar Kapan,FC Pyunik Yerevan,1,0
+2016/17,2733835,2016-10-01,Ararat Erewan,FC Shirak Gyumri,0,1
+2016/17,2733845,2016-10-02,FC Banants Yerevan,Alashkert Yerevan FC,0,3
+2016/17,2733842,2016-10-15,Gandzasar Kapan,FC Banants Yerevan,4,0
+2016/17,2733843,2016-10-15,FC Pyunik Yerevan,Ararat Erewan,4,0
+2016/17,2733838,2016-10-16,Alashkert Yerevan FC,FC Shirak Gyumri,1,1
+2016/17,2733840,2016-10-22,FC Shirak Gyumri,Gandzasar Kapan,1,0
+2016/17,2733839,2016-10-22,Ararat Erewan,Alashkert Yerevan FC,1,2
+2016/17,2733844,2016-10-23,FC Banants Yerevan,FC Pyunik Yerevan,0,1
+2016/17,2733853,2016-10-26,FC Shirak Gyumri,FC Pyunik Yerevan,0,1
+2016/17,2733854,2016-10-26,FC Banants Yerevan,Ararat Erewan,0,0
+2016/17,2733856,2016-10-27,Alashkert Yerevan FC,Gandzasar Kapan,0,4
+2016/17,2733851,2016-10-29,FC Banants Yerevan,FC Shirak Gyumri,1,2
+2016/17,2733848,2016-10-30,Gandzasar Kapan,Ararat Erewan,1,0
+2016/17,2733847,2016-10-30,FC Pyunik Yerevan,Alashkert Yerevan FC,2,1
+2016/17,2733855,2016-11-04,FC Shirak Gyumri,Ararat Erewan,2,0
+2016/17,2733850,2016-11-05,Alashkert Yerevan FC,FC Banants Yerevan,4,1
+2016/17,2733852,2016-11-06,FC Pyunik Yerevan,Gandzasar Kapan,0,0
+2016/17,2733863,2016-11-19,FC Banants Yerevan,Gandzasar Kapan,1,1
+2016/17,2733866,2016-11-19,Ararat Erewan,FC Pyunik Yerevan,1,2
+2016/17,2733849,2016-11-20,FC Shirak Gyumri,Alashkert Yerevan FC,0,0
+2016/17,2733859,2016-11-22,FC Pyunik Yerevan,FC Banants Yerevan,1,1
+2016/17,2733857,2016-11-23,Gandzasar Kapan,FC Shirak Gyumri,1,0
+2016/17,2733864,2016-11-23,Alashkert Yerevan FC,Ararat Erewan,4,1
+2016/17,2733865,2016-11-26,FC Pyunik Yerevan,FC Shirak Gyumri,0,2
+2016/17,2733862,2016-11-27,Gandzasar Kapan,Alashkert Yerevan FC,1,2
+2016/17,2733861,2016-11-27,Ararat Erewan,FC Banants Yerevan,1,1
+2016/17,2733858,2016-12-03,FC Banants Yerevan,FC Shirak Gyumri,0,1
+2016/17,2733867,2016-12-03,Ararat Erewan,Gandzasar Kapan,0,1
+2016/17,2733860,2016-12-04,Alashkert Yerevan FC,FC Pyunik Yerevan,0,0
+2016/17,2733868,2017-03-04,FC Banants Yerevan,Alashkert Yerevan FC,1,2
+2016/17,2733869,2017-03-05,Gandzasar Kapan,FC Pyunik Yerevan,2,0
+2016/17,2733870,2017-03-05,Ararat Erewan,FC Shirak Gyumri,0,1
+2016/17,2733876,2017-03-10,FC Pyunik Yerevan,Ararat Erewan,3,0
+2016/17,2733874,2017-03-11,Gandzasar Kapan,FC Banants Yerevan,1,0
+2016/17,2733871,2017-03-12,Alashkert Yerevan FC,FC Shirak Gyumri,3,0
+2016/17,2733878,2017-03-17,Ararat Erewan,Alashkert Yerevan FC,0,3
+2016/17,2733881,2017-03-18,FC Shirak Gyumri,Gandzasar Kapan,1,2
+2016/17,2733875,2017-03-19,FC Banants Yerevan,FC Pyunik Yerevan,0,3
+2016/17,2733884,2017-03-30,Alashkert Yerevan FC,Gandzasar Kapan,1,2
+2016/17,2733873,2017-04-01,FC Shirak Gyumri,FC Pyunik Yerevan,0,2
+2016/17,2733872,2017-04-01,FC Banants Yerevan,Ararat Erewan,2,1
+2016/17,2733879,2017-04-07,FC Shirak Gyumri,FC Banants Yerevan,1,0
+2016/17,2733877,2017-04-07,FC Pyunik Yerevan,Alashkert Yerevan FC,0,3
+2016/17,2733885,2017-04-08,Gandzasar Kapan,Ararat Erewan,2,1
+2016/17,2733887,2017-04-14,Alashkert Yerevan FC,FC Banants Yerevan,2,0
+2016/17,2733886,2017-04-15,FC Shirak Gyumri,Ararat Erewan,1,0
+2016/17,2733883,2017-04-16,FC Pyunik Yerevan,Gandzasar Kapan,1,2
+2016/17,2733890,2017-04-21,Ararat Erewan,FC Pyunik Yerevan,1,0
+2016/17,2733880,2017-04-22,FC Banants Yerevan,Gandzasar Kapan,0,0
+2016/17,2733891,2017-04-23,FC Shirak Gyumri,Alashkert Yerevan FC,0,1
+2016/17,2733888,2017-04-29,Gandzasar Kapan,FC Shirak Gyumri,3,2
+2016/17,2733889,2017-04-29,Alashkert Yerevan FC,Ararat Erewan,3,1
+2016/17,2733882,2017-04-30,FC Pyunik Yerevan,FC Banants Yerevan,0,0
+2016/17,2733893,2017-05-06,FC Pyunik Yerevan,FC Shirak Gyumri,0,2
+2016/17,2733892,2017-05-06,Ararat Erewan,FC Banants Yerevan,1,0
+2016/17,2733894,2017-05-06,Gandzasar Kapan,Alashkert Yerevan FC,0,1
+2016/17,2733897,2017-05-13,Alashkert Yerevan FC,FC Pyunik Yerevan,3,3
+2016/17,2733896,2017-05-13,Ararat Erewan,Gandzasar Kapan,1,2
+2016/17,2733895,2017-05-14,FC Shirak Gyumri,FC Banants Yerevan,1,0
+2016/17,2733898,2017-05-19,FC Banants Yerevan,Alashkert Yerevan FC,0,3
+2016/17,2733899,2017-05-20,Ararat Erewan,FC Shirak Gyumri,2,3
+2016/17,2733902,2017-05-21,Gandzasar Kapan,FC Pyunik Yerevan,1,1
+2016/17,2733906,2017-05-27,FC Pyunik Yerevan,Ararat Erewan,2,1
+2016/17,2733904,2017-05-27,Gandzasar Kapan,FC Banants Yerevan,2,1
+2016/17,2733905,2017-05-28,Alashkert Yerevan FC,FC Shirak Gyumri,3,1
+2016/17,2733900,2017-05-31,FC Banants Yerevan,FC Pyunik Yerevan,0,2
+2016/17,2733901,2017-05-31,FC Shirak Gyumri,Gandzasar Kapan,0,0
+2016/17,2733903,2017-05-31,Ararat Erewan,Alashkert Yerevan FC,1,4
+2017/18,2904794,2017-08-04,FC Shirak Gyumri,Alashkert Yerevan FC,2,1
+2017/18,2905371,2017-08-06,FC Banants Yerevan,FC Pyunik Yerevan,2,2
+2017/18,2905372,2017-08-06,Gandzasar Kapan,Ararat Erewan,1,3
+2017/18,2906652,2017-08-11,FC Pyunik Yerevan,Gandzasar Kapan,2,1
+2017/18,2906653,2017-08-12,Alashkert Yerevan FC,Ararat Erewan,3,0
+2017/18,2906654,2017-08-13,FC Shirak Gyumri,FC Banants Yerevan,1,0
+2017/18,2913359,2017-08-18,FC Banants Yerevan,Alashkert Yerevan FC,2,2
+2017/18,2913360,2017-08-19,Gandzasar Kapan,FC Shirak Gyumri,0,1
+2017/18,2913361,2017-08-20,Ararat Erewan,FC Pyunik Yerevan,0,0
+2017/18,2918049,2017-08-25,Alashkert Yerevan FC,FC Pyunik Yerevan,5,1
+2017/18,2918050,2017-08-26,FC Shirak Gyumri,Ararat Erewan,2,1
+2017/18,2918051,2017-08-27,FC Banants Yerevan,Gandzasar Kapan,1,1
+2017/18,2923803,2017-09-08,Gandzasar Kapan,Alashkert Yerevan FC,1,1
+2017/18,2923804,2017-09-09,Ararat Erewan,FC Banants Yerevan,1,2
+2017/18,2923805,2017-09-10,FC Pyunik Yerevan,FC Shirak Gyumri,0,2
+2017/18,2925478,2017-09-15,FC Pyunik Yerevan,FC Banants Yerevan,1,2
+2017/18,2925479,2017-09-16,Alashkert Yerevan FC,FC Shirak Gyumri,1,0
+2017/18,2925480,2017-09-17,Ararat Erewan,Gandzasar Kapan,0,3
+2017/18,2928486,2017-09-23,Gandzasar Kapan,FC Pyunik Yerevan,3,1
+2017/18,2928487,2017-09-27,FC Banants Yerevan,FC Shirak Gyumri,3,0
+2017/18,2928488,2017-09-27,Ararat Erewan,Alashkert Yerevan FC,1,3
+2017/18,2930238,2017-09-30,Alashkert Yerevan FC,FC Banants Yerevan,2,0
+2017/18,2930239,2017-10-01,FC Shirak Gyumri,Gandzasar Kapan,1,1
+2017/18,2930240,2017-11-29,FC Pyunik Yerevan,Ararat Erewan,4,0
+2017/18,2933592,2017-10-13,Ararat Erewan,FC Shirak Gyumri,2,2
+2017/18,2933593,2017-10-14,Gandzasar Kapan,FC Banants Yerevan,2,0
+2017/18,2933594,2017-10-15,FC Pyunik Yerevan,Alashkert Yerevan FC,0,1
+2017/18,2943327,2017-10-20,FC Banants Yerevan,Ararat Erewan,0,0
+2017/18,2943328,2017-10-21,FC Shirak Gyumri,FC Pyunik Yerevan,0,0
+2017/18,2943329,2017-10-22,Alashkert Yerevan FC,Gandzasar Kapan,0,3
+2017/18,2950636,2017-10-28,FC Banants Yerevan,FC Pyunik Yerevan,1,1
+2017/18,2950637,2017-10-29,FC Shirak Gyumri,Alashkert Yerevan FC,0,1
+2017/18,2950638,2017-10-29,Gandzasar Kapan,Ararat Erewan,2,0
+2017/18,2957637,2017-11-03,Alashkert Yerevan FC,Ararat Erewan,2,0
+2017/18,2957638,2017-11-04,FC Pyunik Yerevan,Gandzasar Kapan,0,0
+2017/18,2957639,2017-11-05,FC Shirak Gyumri,FC Banants Yerevan,0,1
+2017/18,2973499,2017-11-17,FC Banants Yerevan,Alashkert Yerevan FC,2,2
+2017/18,2973500,2017-11-18,Gandzasar Kapan,FC Shirak Gyumri,2,2
+2017/18,2973501,2017-11-19,Ararat Erewan,FC Pyunik Yerevan,0,1
+2017/18,2975863,2017-11-24,Alashkert Yerevan FC,FC Pyunik Yerevan,1,0
+2017/18,2975864,2017-11-25,FC Shirak Gyumri,Ararat Erewan,0,1
+2017/18,2975865,2017-11-26,FC Banants Yerevan,Gandzasar Kapan,1,1
+2017/18,2977624,2017-12-01,Gandzasar Kapan,Alashkert Yerevan FC,1,0
+2017/18,2977625,2017-12-02,FC Pyunik Yerevan,FC Shirak Gyumri,3,2
+2017/18,2977626,2017-12-03,Ararat Erewan,FC Banants Yerevan,2,3
+2017/18,2978386,2018-02-28,Alashkert Yerevan FC,FC Shirak Gyumri,0,1
+2017/18,2978387,2018-02-28,FC Pyunik Yerevan,FC Banants Yerevan,2,0
+2017/18,2978388,2018-03-01,Ararat Erewan,Gandzasar Kapan,1,0
+2017/18,3014201,2018-03-04,Gandzasar Kapan,FC Pyunik Yerevan,1,0
+2017/18,3014202,2018-03-04,FC Banants Yerevan,FC Shirak Gyumri,3,0
+2017/18,3014200,2018-03-04,Ararat Erewan,Alashkert Yerevan FC,2,3
+2017/18,3017227,2018-03-10,FC Shirak Gyumri,Gandzasar Kapan,2,1
+2017/18,3017228,2018-03-11,FC Pyunik Yerevan,Ararat Erewan,3,3
+2017/18,3017229,2018-03-11,Alashkert Yerevan FC,FC Banants Yerevan,2,2
+2017/18,3023089,2018-03-17,FC Pyunik Yerevan,Alashkert Yerevan FC,3,1
+2017/18,3023090,2018-03-18,Gandzasar Kapan,FC Banants Yerevan,2,2
+2017/18,3023091,2018-03-18,Ararat Erewan,FC Shirak Gyumri,0,2
+2017/18,3027465,2018-03-31,FC Shirak Gyumri,FC Pyunik Yerevan,2,0
+2017/18,3027466,2018-04-01,Alashkert Yerevan FC,Gandzasar Kapan,0,1
+2017/18,3027467,2018-04-01,FC Banants Yerevan,Ararat Erewan,2,0
+2017/18,3028619,2018-04-04,FC Shirak Gyumri,Alashkert Yerevan FC,1,0
+2017/18,3028620,2018-04-04,Gandzasar Kapan,Ararat Erewan,3,1
+2017/18,3028621,2018-04-04,FC Banants Yerevan,FC Pyunik Yerevan,2,0
+2017/18,3029659,2018-04-07,FC Pyunik Yerevan,Gandzasar Kapan,2,1
+2017/18,3029660,2018-04-07,Alashkert Yerevan FC,Ararat Erewan,2,1
+2017/18,3029661,2018-04-08,FC Shirak Gyumri,FC Banants Yerevan,1,0
+2017/18,3031247,2018-04-14,Gandzasar Kapan,FC Shirak Gyumri,1,1
+2017/18,3031248,2018-04-14,FC Banants Yerevan,Alashkert Yerevan FC,3,0
+2017/18,3031249,2018-04-15,Ararat Erewan,FC Pyunik Yerevan,1,1
+2017/18,3035235,2018-04-21,FC Shirak Gyumri,Ararat Erewan,4,1
+2017/18,3035236,2018-04-22,Alashkert Yerevan FC,FC Pyunik Yerevan,0,0
+2017/18,3035237,2018-04-22,FC Banants Yerevan,Gandzasar Kapan,1,0
+2017/18,3037836,2018-04-28,Gandzasar Kapan,Alashkert Yerevan FC,0,4
+2017/18,3037837,2018-04-28,Ararat Erewan,FC Banants Yerevan,2,1
+2017/18,3037838,2018-04-29,FC Pyunik Yerevan,FC Shirak Gyumri,1,2
+2017/18,3038520,2018-05-01,Ararat Erewan,Gandzasar Kapan,1,6
+2017/18,3038521,2018-05-02,FC Pyunik Yerevan,FC Banants Yerevan,2,1
+2017/18,3038522,2018-05-02,Alashkert Yerevan FC,FC Shirak Gyumri,0,0
+2017/18,3039074,2018-05-05,Ararat Erewan,Alashkert Yerevan FC,2,3
+2017/18,3039075,2018-05-05,Gandzasar Kapan,FC Pyunik Yerevan,4,3
+2017/18,3039073,2018-05-05,FC Banants Yerevan,FC Shirak Gyumri,0,2
+2017/18,3039747,2018-05-08,FC Pyunik Yerevan,Ararat Erewan,1,3
+2017/18,3039748,2018-05-08,Alashkert Yerevan FC,FC Banants Yerevan,2,2
+2017/18,3039749,2018-05-09,FC Shirak Gyumri,Gandzasar Kapan,0,0
+2017/18,3040616,2018-05-12,Ararat Erewan,FC Shirak Gyumri,4,4
+2017/18,3040617,2018-05-12,Gandzasar Kapan,FC Banants Yerevan,1,1
+2017/18,3040618,2018-05-12,FC Pyunik Yerevan,Alashkert Yerevan FC,0,0
+2017/18,3043353,2018-05-20,FC Banants Yerevan,Ararat Erewan,2,0
+2017/18,3043354,2018-05-20,Alashkert Yerevan FC,Gandzasar Kapan,2,0
+2017/18,3043355,2018-05-20,FC Shirak Gyumri,FC Pyunik Yerevan,0,3
+2018/19,3080737,2018-08-04,FC Lori Vanadzor,FC Ararat-Armenia ,0,2
+2018/19,3080738,2018-08-04,FC Banants Yerevan,FC Shirak Gyumri,0,0
+2018/19,3080739,2018-08-05,Ararat Erewan,Alashkert Yerevan FC,0,1
+2018/19,3080740,2018-10-03,FC Pyunik Yerevan,Gandzasar Kapan,0,1
+2018/19,3089747,2018-08-11,FC Artsakh Erewan,FC Banants Yerevan,1,0
+2018/19,3089748,2018-08-11,FC Ararat-Armenia ,Ararat Erewan,1,2
+2018/19,3089749,2018-08-12,FC Shirak Gyumri,FC Lori Vanadzor,1,1
+2018/19,3089750,2018-09-19,Alashkert Yerevan FC,FC Pyunik Yerevan,1,2
+2018/19,3094275,2018-08-18,FC Lori Vanadzor,FC Artsakh Erewan,3,2
+2018/19,3094276,2018-08-19,Ararat Erewan,FC Shirak Gyumri,0,0
+2018/19,3094277,2018-08-19,Gandzasar Kapan,Alashkert Yerevan FC,0,1
+2018/19,3094278,2018-08-19,FC Pyunik Yerevan,FC Ararat-Armenia ,3,1
+2018/19,3095411,2018-08-22,FC Artsakh Erewan,Ararat Erewan,1,1
+2018/19,3095412,2018-08-22,FC Banants Yerevan,FC Lori Vanadzor,1,3
+2018/19,3095413,2018-08-22,FC Shirak Gyumri,FC Pyunik Yerevan,1,2
+2018/19,3095414,2018-08-22,FC Ararat-Armenia ,Gandzasar Kapan,0,0
+2018/19,3096286,2018-08-25,Ararat Erewan,FC Banants Yerevan,2,4
+2018/19,3096287,2018-08-25,Gandzasar Kapan,FC Shirak Gyumri,1,1
+2018/19,3096288,2018-08-26,Alashkert Yerevan FC,FC Ararat-Armenia ,1,3
+2018/19,3096289,2018-08-26,FC Pyunik Yerevan,FC Artsakh Erewan,2,0
+2018/19,3098059,2018-08-29,FC Artsakh Erewan,Gandzasar Kapan,2,2
+2018/19,3098060,2018-08-29,FC Shirak Gyumri,Alashkert Yerevan FC,0,0
+2018/19,3098061,2018-08-29,FC Lori Vanadzor,Ararat Erewan,1,0
+2018/19,3098062,2018-08-29,FC Banants Yerevan,FC Pyunik Yerevan,4,2
+2018/19,3098063,2018-09-01,Alashkert Yerevan FC,FC Artsakh Erewan,6,0
+2018/19,3098064,2018-09-01,FC Banants Yerevan,Gandzasar Kapan,1,0
+2018/19,3098065,2018-09-01,FC Pyunik Yerevan,FC Lori Vanadzor,0,3
+2018/19,3098066,2018-09-01,FC Ararat-Armenia ,FC Shirak Gyumri,3,1
+2018/19,3107147,2018-09-15,FC Artsakh Erewan,FC Ararat-Armenia ,1,1
+2018/19,3107148,2018-09-15,FC Lori Vanadzor,Gandzasar Kapan,3,0
+2018/19,3107149,2018-09-16,Ararat Erewan,FC Pyunik Yerevan,1,3
+2018/19,3107150,2018-09-16,FC Banants Yerevan,Alashkert Yerevan FC,1,0
+2018/19,3109910,2018-09-22,Alashkert Yerevan FC,FC Lori Vanadzor,2,1
+2018/19,3109911,2018-09-22,Gandzasar Kapan,Ararat Erewan,4,0
+2018/19,3109912,2018-09-23,FC Shirak Gyumri,FC Artsakh Erewan,3,0
+2018/19,3109913,2018-09-23,FC Ararat-Armenia ,FC Banants Yerevan,1,3
+2018/19,3109914,2018-09-29,FC Shirak Gyumri,FC Banants Yerevan,0,0
+2018/19,3109915,2018-09-29,FC Ararat-Armenia ,FC Lori Vanadzor,0,0
+2018/19,3109916,2018-09-30,Alashkert Yerevan FC,Ararat Erewan,2,1
+2018/19,3109917,2018-09-30,Gandzasar Kapan,FC Pyunik Yerevan,1,2
+2018/19,3109920,2018-10-07,FC Lori Vanadzor,FC Shirak Gyumri,3,1
+2018/19,3109921,2018-10-07,FC Banants Yerevan,FC Artsakh Erewan,2,1
+2018/19,3109918,2018-10-07,Ararat Erewan,FC Ararat-Armenia ,0,1
+2018/19,3109919,2018-10-07,FC Pyunik Yerevan,Alashkert Yerevan FC,0,1
+2018/19,3109922,2018-10-20,FC Artsakh Erewan,FC Lori Vanadzor,2,3
+2018/19,3109923,2018-10-20,FC Shirak Gyumri,Ararat Erewan,1,0
+2018/19,3109924,2018-10-21,Alashkert Yerevan FC,Gandzasar Kapan,1,0
+2018/19,3109925,2018-10-21,FC Ararat-Armenia ,FC Pyunik Yerevan,0,0
+2018/19,3109928,2018-10-27,Ararat Erewan,FC Artsakh Erewan,0,0
+2018/19,3109929,2018-10-27,Gandzasar Kapan,FC Ararat-Armenia ,0,0
+2018/19,3109930,2018-10-28,FC Lori Vanadzor,FC Banants Yerevan,1,3
+2018/19,3109931,2018-10-28,FC Pyunik Yerevan,FC Shirak Gyumri,1,1
+2018/19,3109932,2018-10-31,FC Artsakh Erewan,FC Pyunik Yerevan,0,0
+2018/19,3109933,2018-10-31,Ararat Erewan,FC Banants Yerevan,0,1
+2018/19,3109934,2018-10-31,FC Shirak Gyumri,Gandzasar Kapan,2,0
+2018/19,3109935,2018-10-31,FC Ararat-Armenia ,Alashkert Yerevan FC,0,1
+2018/19,3122415,2018-11-03,Alashkert Yerevan FC,FC Shirak Gyumri,1,0
+2018/19,3122416,2018-11-03,Gandzasar Kapan,FC Artsakh Erewan,0,2
+2018/19,3122417,2018-11-04,FC Pyunik Yerevan,FC Banants Yerevan,2,0
+2018/19,3122418,2018-11-04,Ararat Erewan,FC Lori Vanadzor,2,2
+2018/19,3124895,2018-11-11,FC Lori Vanadzor,FC Pyunik Yerevan,0,1
+2018/19,3124896,2018-11-11,FC Artsakh Erewan,Alashkert Yerevan FC,0,0
+2018/19,3124897,2018-11-11,FC Shirak Gyumri,FC Ararat-Armenia ,1,0
+2018/19,3124898,2018-11-11,Gandzasar Kapan,FC Banants Yerevan,3,0
+2018/19,3127580,2018-11-24,Alashkert Yerevan FC,FC Banants Yerevan,1,0
+2018/19,3127581,2018-11-24,FC Ararat-Armenia ,FC Artsakh Erewan,3,1
+2018/19,3127582,2018-11-25,Gandzasar Kapan,FC Lori Vanadzor,2,0
+2018/19,3127583,2018-11-25,FC Pyunik Yerevan,Ararat Erewan,0,1
+2018/19,3128278,2018-11-28,FC Lori Vanadzor,Alashkert Yerevan FC,1,1
+2018/19,3128279,2018-11-28,Ararat Erewan,Gandzasar Kapan,0,2
+2018/19,3128280,2018-11-28,FC Banants Yerevan,FC Ararat-Armenia ,0,3
+2018/19,3128281,2018-11-28,FC Artsakh Erewan,FC Shirak Gyumri,0,1
+2018/19,3130854,2018-12-01,FC Banants Yerevan,FC Shirak Gyumri,4,0
+2018/19,3130855,2018-12-01,FC Lori Vanadzor,FC Ararat-Armenia ,0,1
+2018/19,3130856,2018-12-02,Ararat Erewan,Alashkert Yerevan FC,1,0
+2018/19,3130857,2018-12-02,FC Pyunik Yerevan,Gandzasar Kapan,1,3
+2018/19,3161251,2019-03-02,FC Ararat-Armenia ,Ararat Erewan,4,1
+2018/19,3161252,2019-03-02,Alashkert Yerevan FC,FC Pyunik Yerevan,1,2
+2018/19,3161253,2019-03-03,FC Artsakh Erewan,FC Banants Yerevan,1,1
+2018/19,3161254,2019-03-03,FC Shirak Gyumri,FC Lori Vanadzor,0,0
+2018/19,3165431,2019-03-06,Gandzasar Kapan,Alashkert Yerevan FC,2,4
+2018/19,3165432,2019-03-06,FC Pyunik Yerevan,FC Ararat-Armenia ,0,3
+2018/19,3165433,2019-03-06,Ararat Erewan,FC Shirak Gyumri,0,2
+2018/19,3165434,2019-03-06,FC Lori Vanadzor,FC Artsakh Erewan,2,0
+2018/19,3166045,2019-03-09,FC Ararat-Armenia ,Gandzasar Kapan,2,0
+2018/19,3166046,2019-03-10,FC Artsakh Erewan,Ararat Erewan,0,0
+2018/19,3166047,2019-03-10,FC Shirak Gyumri,FC Pyunik Yerevan,0,2
+2018/19,3166048,2019-03-11,FC Banants Yerevan,FC Lori Vanadzor,0,0
+2018/19,3167755,2019-03-15,Gandzasar Kapan,FC Shirak Gyumri,0,0
+2018/19,3167756,2019-03-16,FC Pyunik Yerevan,FC Artsakh Erewan,1,0
+2018/19,3167757,2019-03-17,FC Banants Yerevan,Ararat Erewan,3,1
+2018/19,3167758,2019-03-17,Alashkert Yerevan FC,FC Ararat-Armenia ,0,1
+2018/19,3171711,2019-03-30,FC Shirak Gyumri,Alashkert Yerevan FC,1,1
+2018/19,3171712,2019-03-31,FC Lori Vanadzor,Ararat Erewan,2,2
+2018/19,3171713,2019-03-31,FC Banants Yerevan,FC Pyunik Yerevan,1,1
+2018/19,3171714,2019-04-01,FC Artsakh Erewan,Gandzasar Kapan,2,0
+2018/19,3174465,2019-04-06,Gandzasar Kapan,FC Banants Yerevan,1,2
+2018/19,3174466,2019-04-07,Alashkert Yerevan FC,FC Artsakh Erewan,1,0
+2018/19,3174467,2019-04-07,FC Pyunik Yerevan,FC Lori Vanadzor,1,2
+2018/19,3174468,2019-04-08,FC Ararat-Armenia ,FC Shirak Gyumri,2,2
+2018/19,3175203,2019-04-10,FC Banants Yerevan,Alashkert Yerevan FC,2,0
+2018/19,3175204,2019-04-10,FC Lori Vanadzor,Gandzasar Kapan,0,0
+2018/19,3175205,2019-04-11,Ararat Erewan,FC Pyunik Yerevan,1,2
+2018/19,3175206,2019-04-11,FC Artsakh Erewan,FC Ararat-Armenia ,1,3
+2018/19,3176082,2019-04-14,Alashkert Yerevan FC,FC Lori Vanadzor,0,1
+2018/19,3176083,2019-04-14,Gandzasar Kapan,Ararat Erewan,1,0
+2018/19,3176084,2019-04-15,FC Ararat-Armenia ,FC Banants Yerevan,1,1
+2018/19,3176085,2019-04-15,FC Shirak Gyumri,FC Artsakh Erewan,0,0
+2018/19,3177194,2019-04-19,Alashkert Yerevan FC,Ararat Erewan,2,0
+2018/19,3177195,2019-04-19,FC Ararat-Armenia ,FC Lori Vanadzor,3,0
+2018/19,3177196,2019-04-19,FC Shirak Gyumri,FC Banants Yerevan,0,0
+2018/19,3177197,2019-04-20,Gandzasar Kapan,FC Pyunik Yerevan,0,1
+2018/19,3180033,2019-04-26,Ararat Erewan,FC Ararat-Armenia ,2,6
+2018/19,3180034,2019-04-27,FC Pyunik Yerevan,Alashkert Yerevan FC,1,0
+2018/19,3180035,2019-04-27,FC Banants Yerevan,FC Artsakh Erewan,3,0
+2018/19,3180036,2019-04-28,FC Lori Vanadzor,FC Shirak Gyumri,2,2
+2018/19,3181029,2019-05-01,FC Ararat-Armenia ,FC Pyunik Yerevan,1,4
+2018/19,3181030,2019-05-01,Alashkert Yerevan FC,Gandzasar Kapan,2,0
+2018/19,3181031,2019-05-01,FC Artsakh Erewan,FC Lori Vanadzor,2,1
+2018/19,3181032,2019-05-02,FC Shirak Gyumri,Ararat Erewan,3,0
+2018/19,3182452,2019-05-04,Gandzasar Kapan,FC Ararat-Armenia ,2,1
+2018/19,3182453,2019-05-04,FC Lori Vanadzor,FC Banants Yerevan,1,3
+2018/19,3182454,2019-05-05,FC Pyunik Yerevan,FC Shirak Gyumri,2,0
+2018/19,3182455,2019-05-06,Ararat Erewan,FC Artsakh Erewan,2,1
+2018/19,3184394,2019-05-10,FC Artsakh Erewan,FC Pyunik Yerevan,0,3
+2018/19,3184395,2019-05-10,FC Banants Yerevan,Ararat Erewan,1,1
+2018/19,3184396,2019-05-11,FC Shirak Gyumri,Gandzasar Kapan,0,0
+2018/19,3184397,2019-05-12,FC Ararat-Armenia ,Alashkert Yerevan FC,2,1
+2018/19,3187070,2019-05-14,Ararat Erewan,FC Lori Vanadzor,1,0
+2018/19,3187071,2019-05-14,Gandzasar Kapan,FC Artsakh Erewan,0,1
+2018/19,3187072,2019-05-15,FC Pyunik Yerevan,FC Banants Yerevan,1,1
+2018/19,3187073,2019-05-15,Alashkert Yerevan FC,FC Shirak Gyumri,1,0
+2018/19,3188270,2019-05-18,FC Banants Yerevan,Gandzasar Kapan,0,5
+2018/19,3188271,2019-05-19,FC Shirak Gyumri,FC Ararat-Armenia ,0,1
+2018/19,3188272,2019-05-19,FC Artsakh Erewan,Alashkert Yerevan FC,1,1
+2018/19,3188273,2019-05-20,FC Lori Vanadzor,FC Pyunik Yerevan,2,2
+2018/19,3189602,2019-05-24,Alashkert Yerevan FC,FC Banants Yerevan,1,1
+2018/19,3189603,2019-05-24,FC Ararat-Armenia ,FC Artsakh Erewan,2,0
+2018/19,3189604,2019-05-25,Gandzasar Kapan,FC Lori Vanadzor,1,1
+2018/19,3189605,2019-05-26,FC Pyunik Yerevan,Ararat Erewan,2,1
+2018/19,3190090,2019-05-30,Ararat Erewan,Gandzasar Kapan,1,7
+2018/19,3190091,2019-05-30,FC Artsakh Erewan,FC Shirak Gyumri,3,2
+2018/19,3190092,2019-05-30,FC Banants Yerevan,FC Ararat-Armenia ,0,1
+2018/19,3190093,2019-05-30,FC Lori Vanadzor,Alashkert Yerevan FC,3,2
+2019/20,3221076,2019-08-02,FC Shirak Gyumri,FC Urartu Yerevan,3,1
+2019/20,3221075,2019-08-02,Ararat Erewan,FC Yerevan (-2020),1,0
+2019/20,3221079,2019-08-03,Gandzasar Kapan,FC Noah Yerevan,1,1
+2019/20,3221077,2019-09-26,FC Pyunik Yerevan,FC Lori Vanadzor,3,1
+2019/20,3221078,2019-10-29,Alashkert Yerevan FC,FC Ararat-Armenia ,2,1
+2019/20,3221080,2019-08-09,FC Yerevan (-2020),FC Noah Yerevan,0,2
+2019/20,3221084,2019-08-09,Ararat Erewan,FC Shirak Gyumri,2,1
+2019/20,3221081,2019-08-10,FC Ararat-Armenia ,Gandzasar Kapan,3,1
+2019/20,3221082,2019-08-11,FC Lori Vanadzor,Alashkert Yerevan FC,2,1
+2019/20,3221083,2019-08-11,FC Urartu Yerevan,FC Pyunik Yerevan,0,3
+2019/20,3245066,2019-08-16,FC Shirak Gyumri,FC Yerevan (-2020),2,1
+2019/20,3245067,2019-08-17,Alashkert Yerevan FC,FC Urartu Yerevan,2,1
+2019/20,3245068,2019-08-17,Gandzasar Kapan,FC Lori Vanadzor,1,1
+2019/20,3245069,2019-08-18,FC Noah Yerevan,FC Ararat-Armenia ,1,2
+2019/20,3245070,2019-08-19,FC Pyunik Yerevan,Ararat Erewan,1,4
+2019/20,3248619,2019-08-24,FC Lori Vanadzor,FC Noah Yerevan,1,0
+2019/20,3248620,2019-08-24,FC Urartu Yerevan,Gandzasar Kapan,1,1
+2019/20,3248621,2019-08-25,FC Shirak Gyumri,FC Pyunik Yerevan,3,1
+2019/20,3248622,2019-08-25,FC Yerevan (-2020),FC Ararat-Armenia ,1,2
+2019/20,3248623,2019-08-26,Ararat Erewan,Alashkert Yerevan FC,1,1
+2019/20,3252123,2019-08-29,FC Noah Yerevan,FC Urartu Yerevan,2,0
+2019/20,3252124,2019-08-30,FC Pyunik Yerevan,FC Yerevan (-2020),4,1
+2019/20,3252125,2019-08-31,Alashkert Yerevan FC,FC Shirak Gyumri,1,2
+2019/20,3252126,2019-08-31,Gandzasar Kapan,Ararat Erewan,0,1
+2019/20,3252127,2019-11-06,FC Ararat-Armenia ,FC Lori Vanadzor,0,0
+2019/20,3259469,2019-09-13,FC Yerevan (-2020),FC Lori Vanadzor,0,1
+2019/20,3259470,2019-09-13,FC Pyunik Yerevan,Alashkert Yerevan FC,0,3
+2019/20,3259471,2019-09-13,FC Urartu Yerevan,FC Ararat-Armenia ,1,1
+2019/20,3259472,2019-09-14,FC Shirak Gyumri,Gandzasar Kapan,0,0
+2019/20,3259473,2019-09-15,Ararat Erewan,FC Noah Yerevan,1,0
+2019/20,3260432,2019-09-17,FC Lori Vanadzor,FC Urartu Yerevan,2,1
+2019/20,3260433,2019-09-17,Alashkert Yerevan FC,FC Yerevan (-2020),5,1
+2019/20,3260434,2019-09-17,FC Pyunik Yerevan,Gandzasar Kapan,2,1
+2019/20,3260435,2019-09-18,FC Noah Yerevan,FC Shirak Gyumri,0,0
+2019/20,3260436,2019-09-18,FC Ararat-Armenia ,Ararat Erewan,1,0
+2019/20,3262037,2019-09-21,FC Yerevan (-2020),FC Urartu Yerevan,0,1
+2019/20,3262038,2019-09-21,Alashkert Yerevan FC,Gandzasar Kapan,2,0
+2019/20,3262039,2019-09-21,FC Shirak Gyumri,FC Ararat-Armenia ,1,0
+2019/20,3262040,2019-09-22,FC Lori Vanadzor,Ararat Erewan,1,4
+2019/20,3262041,2019-09-22,FC Pyunik Yerevan,FC Noah Yerevan,1,2
+2019/20,3265372,2019-09-27,Gandzasar Kapan,FC Yerevan (-2020),2,0
+2019/20,3265373,2019-09-29,FC Noah Yerevan,Alashkert Yerevan FC,1,2
+2019/20,3265374,2019-09-29,FC Urartu Yerevan,Ararat Erewan,1,0
+2019/20,3265375,2019-09-30,FC Lori Vanadzor,FC Shirak Gyumri,0,0
+2019/20,3265376,2019-09-30,FC Ararat-Armenia ,FC Pyunik Yerevan,3,1
+2019/20,3265884,2019-10-04,FC Yerevan (-2020),Ararat Erewan,1,3
+2019/20,3265885,2019-10-05,FC Ararat-Armenia ,Alashkert Yerevan FC,2,0
+2019/20,3265886,2019-10-05,FC Lori Vanadzor,FC Pyunik Yerevan,2,2
+2019/20,3265887,2019-10-05,FC Urartu Yerevan,FC Shirak Gyumri,2,2
+2019/20,3265888,2019-10-06,FC Noah Yerevan,Gandzasar Kapan,2,1
+2019/20,3271158,2019-10-18,FC Noah Yerevan,FC Yerevan (-2020),3,1
+2019/20,3271159,2019-10-19,FC Shirak Gyumri,Ararat Erewan,2,1
+2019/20,3271160,2019-10-20,Alashkert Yerevan FC,FC Lori Vanadzor,0,1
+2019/20,3271161,2019-10-20,FC Pyunik Yerevan,FC Urartu Yerevan,1,2
+2019/20,3271162,2019-10-21,Gandzasar Kapan,FC Ararat-Armenia ,2,1
+2019/20,3275109,2019-10-25,FC Yerevan (-2020),FC Shirak Gyumri,1,4
+2019/20,3275110,2019-10-25,FC Ararat-Armenia ,FC Noah Yerevan,3,1
+2019/20,3275111,2019-10-25,Alashkert Yerevan FC,FC Urartu Yerevan,4,2
+2019/20,3275112,2019-10-26,FC Lori Vanadzor,Gandzasar Kapan,2,1
+2019/20,3275113,2019-10-27,Ararat Erewan,FC Pyunik Yerevan,4,2
+2019/20,3275119,2019-11-08,Gandzasar Kapan,FC Urartu Yerevan,2,4
+2019/20,3275120,2019-11-08,FC Pyunik Yerevan,FC Shirak Gyumri,1,0
+2019/20,3275121,2019-11-09,Alashkert Yerevan FC,Ararat Erewan,1,1
+2019/20,3275122,2019-11-10,FC Noah Yerevan,FC Lori Vanadzor,3,1
+2019/20,3275123,2019-11-10,FC Ararat-Armenia ,FC Yerevan (-2020),7,2
+2019/20,3284766,2019-11-22,Ararat Erewan,Gandzasar Kapan,1,1
+2019/20,3284767,2019-11-23,FC Lori Vanadzor,FC Ararat-Armenia ,2,0
+2019/20,3284768,2019-11-23,FC Shirak Gyumri,Alashkert Yerevan FC,1,3
+2019/20,3284769,2019-11-23,FC Urartu Yerevan,FC Noah Yerevan,0,0
+2019/20,3284770,2019-11-25,FC Yerevan (-2020),FC Pyunik Yerevan,2,8
+2019/20,3287232,2019-12-01,Alashkert Yerevan FC,FC Pyunik Yerevan,1,1
+2019/20,3287233,2019-12-01,FC Lori Vanadzor,FC Yerevan (-2020),8,0
+2019/20,3287234,2019-12-01,FC Ararat-Armenia ,FC Urartu Yerevan,0,0
+2019/20,3287235,2019-12-02,FC Noah Yerevan,Ararat Erewan,2,0
+2019/20,3287236,2019-12-02,Gandzasar Kapan,FC Shirak Gyumri,1,0
+2019/20,3324142,2020-02-28,FC Yerevan (-2020),Alashkert Yerevan FC,0,3
+2019/20,3324143,2020-02-29,FC Shirak Gyumri,FC Noah Yerevan,3,0
+2019/20,3324144,2020-02-29,FC Pyunik Yerevan,Gandzasar Kapan,2,0
+2019/20,3324145,2020-03-02,Ararat Erewan,FC Ararat-Armenia ,0,3
+2019/20,3324146,2020-03-02,FC Urartu Yerevan,FC Lori Vanadzor,2,0
+2019/20,3331828,2020-03-06,Gandzasar Kapan,Alashkert Yerevan FC,2,2
+2019/20,3331830,2020-03-07,FC Noah Yerevan,FC Pyunik Yerevan,4,2
+2019/20,3331831,2020-03-07,FC Ararat-Armenia ,FC Shirak Gyumri,1,0
+2019/20,3331829,2020-03-07,FC Urartu Yerevan,FC Yerevan (-2020),3,0
+2019/20,3331832,2020-03-08,Ararat Erewan,FC Lori Vanadzor,0,0
+2019/20,3334577,2020-05-23,Gandzasar Kapan,FC Yerevan (-2020),3,0
+2019/20,3334576,2020-05-23,FC Shirak Gyumri,FC Lori Vanadzor,1,2
+2019/20,3334580,2020-05-23,FC Pyunik Yerevan,FC Ararat-Armenia ,0,3
+2019/20,3334578,2020-05-24,Alashkert Yerevan FC,FC Noah Yerevan,0,1
+2019/20,3334579,2020-05-25,Ararat Erewan,FC Urartu Yerevan,1,0
+2019/20,3380623,2020-05-30,FC Lori Vanadzor,FC Noah Yerevan,2,2
+2019/20,3380624,2020-05-30,FC Ararat-Armenia ,FC Shirak Gyumri,1,1
+2019/20,3380625,2020-05-31,Alashkert Yerevan FC,Ararat Erewan,2,1
+2019/20,3380626,2020-06-01,FC Urartu Yerevan,Gandzasar Kapan,1,0
+2019/20,3381252,2020-06-03,FC Ararat-Armenia ,FC Lori Vanadzor,0,0
+2019/20,3381253,2020-06-04,FC Shirak Gyumri,Ararat Erewan,2,0
+2019/20,3381254,2020-06-04,FC Noah Yerevan,Alashkert Yerevan FC,1,0
+2019/20,3382618,2020-06-07,Ararat Erewan,FC Noah Yerevan,0,0
+2019/20,3382619,2020-06-08,FC Lori Vanadzor,FC Shirak Gyumri,1,1
+2019/20,3382620,2020-06-08,Alashkert Yerevan FC,FC Ararat-Armenia ,1,2
+2019/20,3382621,2020-06-09,FC Pyunik Yerevan,FC Urartu Yerevan,1,2
+2019/20,3383775,2020-06-11,FC Shirak Gyumri,FC Noah Yerevan,2,0
+2019/20,3383776,2020-06-11,FC Ararat-Armenia ,Ararat Erewan,4,2
+2019/20,3383777,2020-06-12,FC Lori Vanadzor,Alashkert Yerevan FC,0,2
+2019/20,3383778,2020-06-13,Gandzasar Kapan,FC Pyunik Yerevan,1,0
+2019/20,3385520,2020-06-15,FC Noah Yerevan,FC Ararat-Armenia ,1,1
+2019/20,3385521,2020-06-16,Alashkert Yerevan FC,FC Shirak Gyumri,1,2
+2019/20,3385522,2020-06-16,Ararat Erewan,FC Lori Vanadzor,1,1
+2019/20,3385523,2020-06-17,Gandzasar Kapan,FC Urartu Yerevan,1,1
+2019/20,3386472,2020-06-20,FC Noah Yerevan,FC Lori Vanadzor,2,1
+2019/20,3386473,2020-06-20,FC Shirak Gyumri,FC Ararat-Armenia ,1,0
+2019/20,3386474,2020-06-21,Ararat Erewan,Alashkert Yerevan FC,1,3
+2019/20,3388056,2020-06-27,Ararat Erewan,FC Shirak Gyumri,1,4
+2019/20,3388057,2020-06-28,FC Lori Vanadzor,FC Ararat-Armenia ,2,1
+2019/20,3388058,2020-06-28,Alashkert Yerevan FC,FC Noah Yerevan,0,1
+2019/20,3388059,2020-06-28,FC Urartu Yerevan,FC Pyunik Yerevan,0,1
+2019/20,3390410,2020-07-01,FC Pyunik Yerevan,Gandzasar Kapan,2,3
+2019/20,3390411,2020-07-02,FC Shirak Gyumri,FC Lori Vanadzor,0,0
+2019/20,3390412,2020-07-02,FC Noah Yerevan,Ararat Erewan,1,0
+2019/20,3390413,2020-07-02,FC Ararat-Armenia ,Alashkert Yerevan FC,0,0
+2019/20,3392034,2020-07-06,FC Noah Yerevan,FC Shirak Gyumri,4,0
+2019/20,3392035,2020-07-06,Ararat Erewan,FC Ararat-Armenia ,0,1
+2019/20,3392036,2020-07-07,Alashkert Yerevan FC,FC Lori Vanadzor,5,1
+2019/20,3397373,2020-07-14,FC Shirak Gyumri,Alashkert Yerevan FC,2,4
+2019/20,3397374,2020-07-14,FC Ararat-Armenia ,FC Noah Yerevan,2,0
+2020/21,3416353,2020-08-14,Alashkert Yerevan FC,FC Ararat-Armenia ,0,0
+2020/21,3416354,2020-08-15,FC Van,Gandzasar Kapan,2,1
+2020/21,3416355,2020-08-16,FC Noah Yerevan,FC Shirak Gyumri,2,2
+2020/21,3416356,2020-08-16,Ararat Erewan,FC Pyunik Yerevan,1,0
+2020/21,3416357,2020-08-17,FC Urartu Yerevan,FC Lori Vanadzor,3,0
+2020/21,3422847,2020-08-21,Alashkert Yerevan FC,FC Noah Yerevan,1,0
+2020/21,3422848,2020-08-23,FC Ararat-Armenia ,Gandzasar Kapan,1,1
+2020/21,3422849,2020-08-23,FC Pyunik Yerevan,FC Urartu Yerevan,0,0
+2020/21,3422850,2020-09-15,FC Lori Vanadzor,FC Van,0,1
+2020/21,3422851,2020-09-26,FC Shirak Gyumri,Ararat Erewan,0,3
+2020/21,3430965,2020-08-29,FC Van,FC Pyunik Yerevan,1,0
+2020/21,3430966,2020-10-22,Gandzasar Kapan,FC Lori Vanadzor,1,0
+2020/21,3430969,2020-11-08,FC Noah Yerevan,FC Ararat-Armenia ,0,0
+2020/21,3430967,2021-05-01,FC Urartu Yerevan,FC Shirak Gyumri,1,0
+2020/21,3430968,2021-05-25,Ararat Erewan,Alashkert Yerevan FC,0,1
+2020/21,3446053,2020-09-11,FC Noah Yerevan,Ararat Erewan,2,1
+2020/21,3446054,2020-09-11,FC Ararat-Armenia ,FC Lori Vanadzor,1,2
+2020/21,3446962,2020-09-12,Gandzasar Kapan,FC Pyunik Yerevan,0,2
+2020/21,3446057,2020-09-13,Alashkert Yerevan FC,FC Urartu Yerevan,1,2
+2020/21,3446055,2021-02-24,FC Shirak Gyumri,FC Van,0,0
+2020/21,3447453,2020-09-22,FC Urartu Yerevan,FC Noah Yerevan,0,3
+2020/21,3447454,2020-09-23,FC Lori Vanadzor,FC Pyunik Yerevan,1,0
+2020/21,3447455,2020-09-23,Gandzasar Kapan,FC Shirak Gyumri,5,0
+2020/21,3447456,2020-09-24,FC Van,Alashkert Yerevan FC,0,1
+2020/21,3447452,2021-02-25,Ararat Erewan,FC Ararat-Armenia ,1,0
+2020/21,3497523,2021-02-19,FC Noah Yerevan,FC Van,4,0
+2020/21,3460392,2021-02-20,FC Shirak Gyumri,FC Lori Vanadzor,0,1
+2020/21,3460394,2021-02-21,Ararat Erewan,FC Urartu Yerevan,2,0
+2020/21,3460393,2021-02-21,FC Ararat-Armenia ,FC Pyunik Yerevan,2,1
+2020/21,3460397,2020-12-10,FC Van,Ararat Erewan,0,1
+2020/21,3460398,2020-12-12,FC Pyunik Yerevan,FC Shirak Gyumri,0,2
+2020/21,3460396,2021-02-24,FC Lori Vanadzor,Alashkert Yerevan FC,0,1
+2020/21,3460399,2021-05-15,FC Urartu Yerevan,FC Ararat-Armenia ,1,2
+2020/21,3467851,2020-10-17,FC Ararat-Armenia ,FC Shirak Gyumri,7,0
+2020/21,3467853,2020-10-18,Alashkert Yerevan FC,FC Pyunik Yerevan,0,0
+2020/21,3467854,2020-10-18,Ararat Erewan,Gandzasar Kapan,2,1
+2020/21,3467855,2020-10-19,FC Urartu Yerevan,FC Van,2,0
+2020/21,3467852,2021-03-08,FC Noah Yerevan,FC Lori Vanadzor,3,1
+2020/21,3475262,2020-10-25,FC Van,FC Ararat-Armenia ,0,1
+2020/21,3475263,2020-10-26,Gandzasar Kapan,FC Urartu Yerevan,0,2
+2020/21,3475264,2020-10-26,FC Shirak Gyumri,Alashkert Yerevan FC,1,1
+2020/21,3475265,2020-10-26,FC Lori Vanadzor,Ararat Erewan,1,0
+2020/21,3475266,2021-05-15,FC Pyunik Yerevan,FC Noah Yerevan,0,1
+2020/21,3476998,2020-10-29,FC Lori Vanadzor,FC Urartu Yerevan,1,1
+2020/21,3476999,2020-10-30,FC Shirak Gyumri,FC Noah Yerevan,0,3
+2020/21,3477001,2020-10-31,Gandzasar Kapan,FC Van,1,3
+2020/21,3477002,2020-10-31,FC Pyunik Yerevan,Ararat Erewan,1,1
+2020/21,3477000,2021-05-22,FC Ararat-Armenia ,Alashkert Yerevan FC,1,2
+2020/21,3483619,2020-11-02,FC Noah Yerevan,Alashkert Yerevan FC,1,2
+2020/21,3483620,2020-11-03,Ararat Erewan,FC Shirak Gyumri,4,0
+2020/21,3483621,2020-11-04,FC Van,FC Lori Vanadzor,1,2
+2020/21,3483623,2021-04-19,FC Urartu Yerevan,FC Pyunik Yerevan,0,1
+2020/21,3488566,2020-11-21,Alashkert Yerevan FC,Ararat Erewan,1,2
+2020/21,3488567,2020-11-21,FC Pyunik Yerevan,FC Van,0,0
+2020/21,3488568,2020-11-22,FC Shirak Gyumri,FC Urartu Yerevan,0,3
+2020/21,3488569,2020-11-23,FC Ararat-Armenia ,FC Noah Yerevan,3,1
+2020/21,3489804,2020-11-26,FC Van,FC Shirak Gyumri,3,1
+2020/21,3489805,2020-11-26,FC Urartu Yerevan,Alashkert Yerevan FC,1,2
+2020/21,3489806,2020-11-27,Ararat Erewan,FC Noah Yerevan,1,1
+2020/21,3489807,2020-11-28,FC Lori Vanadzor,FC Ararat-Armenia ,0,1
+2020/21,3491196,2020-11-30,Alashkert Yerevan FC,FC Van,2,1
+2020/21,3491197,2020-12-01,FC Noah Yerevan,FC Urartu Yerevan,1,1
+2020/21,3491198,2020-12-02,FC Ararat-Armenia ,Ararat Erewan,0,0
+2020/21,3491199,2020-12-02,FC Pyunik Yerevan,FC Lori Vanadzor,1,1
+2020/21,3494710,2020-12-05,FC Van,FC Noah Yerevan,0,1
+2020/21,3494711,2020-12-06,FC Pyunik Yerevan,FC Ararat-Armenia ,0,1
+2020/21,3494712,2020-12-08,FC Lori Vanadzor,FC Shirak Gyumri,3,2
+2020/21,3572829,2021-05-22,FC Urartu Yerevan,Ararat Erewan,2,0
+2020/21,3497526,2021-02-28,Alashkert Yerevan FC,FC Lori Vanadzor,2,1
+2020/21,3497527,2021-03-01,FC Shirak Gyumri,FC Pyunik Yerevan,0,2
+2020/21,3497525,2021-03-01,Ararat Erewan,FC Van,0,0
+2020/21,3497524,2021-03-02,FC Ararat-Armenia ,FC Urartu Yerevan,0,1
+2020/21,3497530,2021-03-04,FC Lori Vanadzor,FC Noah Yerevan,2,0
+2020/21,3497529,2021-03-05,FC Pyunik Yerevan,Alashkert Yerevan FC,1,1
+2020/21,3497531,2021-03-06,FC Van,FC Urartu Yerevan,3,1
+2020/21,3497528,2021-03-07,FC Shirak Gyumri,FC Ararat-Armenia ,2,2
+2020/21,3536127,2021-03-16,FC Noah Yerevan,FC Pyunik Yerevan,0,1
+2020/21,3536130,2021-03-16,Ararat Erewan,FC Lori Vanadzor,3,0
+2020/21,3536128,2021-03-17,Alashkert Yerevan FC,FC Shirak Gyumri,0,0
+2020/21,3536129,2021-03-18,FC Ararat-Armenia ,FC Van,3,0
+2020/21,3543821,2021-04-07,FC Urartu Yerevan,Ararat Erewan,1,0
+2020/21,3543822,2021-04-08,FC Ararat-Armenia ,FC Van,2,3
+2020/21,3543823,2021-04-09,FC Noah Yerevan,FC Pyunik Yerevan,1,0
+2020/21,3543824,2021-04-11,FC Shirak Gyumri,Alashkert Yerevan FC,0,0
+2020/21,3551291,2021-04-14,FC Van,FC Pyunik Yerevan,0,3
+2020/21,3551292,2021-04-14,Alashkert Yerevan FC,FC Urartu Yerevan,1,0
+2020/21,3551293,2021-04-15,FC Ararat-Armenia ,FC Shirak Gyumri,2,1
+2020/21,3551294,2021-04-15,Ararat Erewan,FC Noah Yerevan,2,3
+2020/21,3556474,2021-04-23,FC Shirak Gyumri,FC Van,1,2
+2020/21,3556475,2021-04-25,FC Pyunik Yerevan,Ararat Erewan,1,2
+2020/21,3556476,2021-04-25,FC Urartu Yerevan,FC Ararat-Armenia ,0,0
+2020/21,3556477,2021-04-26,FC Noah Yerevan,Alashkert Yerevan FC,1,0
+2020/21,3562264,2021-05-05,FC Van,Ararat Erewan,1,1
+2020/21,3562265,2021-05-06,Alashkert Yerevan FC,FC Pyunik Yerevan,1,0
+2020/21,3562266,2021-05-06,FC Ararat-Armenia ,FC Noah Yerevan,0,0
+2020/21,3562267,2021-05-07,FC Shirak Gyumri,FC Urartu Yerevan,1,1
+2020/21,3562268,2021-05-10,Ararat Erewan,Alashkert Yerevan FC,0,0
+2020/21,3562269,2021-05-11,FC Noah Yerevan,FC Shirak Gyumri,3,0
+2020/21,3562270,2021-05-11,FC Pyunik Yerevan,FC Ararat-Armenia ,0,0
+2020/21,3562271,2021-05-11,FC Urartu Yerevan,FC Van,2,1
+2020/21,3562272,2021-05-19,FC Ararat-Armenia ,Ararat Erewan,1,1
+2020/21,3562273,2021-05-19,FC Van,Alashkert Yerevan FC,3,1
+2020/21,3562274,2021-05-19,FC Urartu Yerevan,FC Noah Yerevan,1,0
+2020/21,3562275,2021-05-20,FC Shirak Gyumri,FC Pyunik Yerevan,1,5
+2020/21,3562276,2021-05-28,FC Noah Yerevan,FC Van,1,2
+2020/21,3562277,2021-05-28,FC Pyunik Yerevan,FC Urartu Yerevan,0,1
+2020/21,3562278,2021-05-28,Ararat Erewan,FC Shirak Gyumri,5,2
+2020/21,3562279,2021-05-28,Alashkert Yerevan FC,FC Ararat-Armenia ,1,0
+2021/22,3618996,2021-07-30,BKMA Yerevan,FC Pyunik Yerevan,0,4
+2021/22,3618997,2021-08-01,Alashkert Yerevan FC,FC Ararat-Armenia ,0,3
+2021/22,3618998,2021-08-01,FC Urartu Yerevan,SC Noravank,3,0
+2021/22,3618999,2021-08-02,FC Sevan,FC Van,5,2
+2021/22,3619000,2021-08-02,Ararat Erewan,FC Noah Yerevan,7,1
+2021/22,3619001,2021-08-06,SC Noravank,FC Pyunik Yerevan,2,1
+2021/22,3619002,2021-08-06,FC Ararat-Armenia ,BKMA Yerevan,3,2
+2021/22,3619003,2021-08-07,FC Urartu Yerevan,FC Sevan,4,1
+2021/22,3619004,2021-08-08,FC Van,Ararat Erewan,0,1
+2021/22,3619005,2022-04-02,FC Noah Yerevan,Alashkert Yerevan FC,1,0
+2021/22,3641787,2021-08-13,FC Sevan,SC Noravank,1,0
+2021/22,3641786,2021-08-13,BKMA Yerevan,FC Noah Yerevan,1,2
+2021/22,3641785,2021-08-15,Alashkert Yerevan FC,FC Van,0,2
+2021/22,3641784,2021-08-15,FC Pyunik Yerevan,FC Ararat-Armenia ,0,3
+2021/22,3641783,2021-08-15,Ararat Erewan,FC Urartu Yerevan,2,0
+2021/22,3641791,2021-08-19,FC Van,BKMA Yerevan,1,0
+2021/22,3641792,2021-08-19,FC Sevan,Ararat Erewan,2,0
+2021/22,3641790,2021-08-20,SC Noravank,FC Ararat-Armenia ,0,2
+2021/22,3641789,2021-08-20,FC Noah Yerevan,FC Pyunik Yerevan,1,2
+2021/22,3641788,2022-05-18,FC Urartu Yerevan,Alashkert Yerevan FC,0,0
+2021/22,3649110,2021-08-23,Alashkert Yerevan FC,FC Sevan,0,0
+2021/22,3649111,2021-08-23,BKMA Yerevan,FC Urartu Yerevan,1,2
+2021/22,3649112,2021-08-24,Ararat Erewan,SC Noravank,3,2
+2021/22,3649113,2021-08-24,FC Pyunik Yerevan,FC Van,1,1
+2021/22,3649114,2021-08-25,FC Ararat-Armenia ,FC Noah Yerevan,5,2
+2021/22,3650487,2021-09-11,SC Noravank,FC Noah Yerevan,1,1
+2021/22,3650491,2021-09-11,Ararat Erewan,Alashkert Yerevan FC,3,2
+2021/22,3650488,2021-09-12,FC Van,FC Ararat-Armenia ,1,2
+2021/22,3650490,2021-09-13,FC Sevan,BKMA Yerevan,2,0
+2021/22,3650489,2021-09-13,FC Urartu Yerevan,FC Pyunik Yerevan,0,2
+2021/22,3650492,2021-09-20,Alashkert Yerevan FC,SC Noravank,0,0
+2021/22,3650493,2021-09-21,BKMA Yerevan,Ararat Erewan,0,2
+2021/22,3650496,2021-09-22,FC Van,FC Noah Yerevan,1,2
+2021/22,3650495,2021-09-22,FC Ararat-Armenia ,FC Urartu Yerevan,3,0
+2021/22,3650494,2021-09-23,FC Pyunik Yerevan,FC Sevan,0,0
+2021/22,3650501,2021-09-27,Alashkert Yerevan FC,BKMA Yerevan,2,1
+2021/22,3650500,2021-09-27,Ararat Erewan,FC Pyunik Yerevan,0,1
+2021/22,3650497,2021-09-28,SC Noravank,FC Van,1,0
+2021/22,3650499,2021-09-29,FC Sevan,FC Ararat-Armenia ,0,0
+2021/22,3650498,2021-09-29,FC Urartu Yerevan,FC Noah Yerevan,0,1
+2021/22,3680760,2021-10-15,FC Noah Yerevan,FC Sevan,2,1
+2021/22,3680761,2021-10-15,FC Pyunik Yerevan,Alashkert Yerevan FC,1,1
+2021/22,3680762,2021-10-16,FC Van,FC Urartu Yerevan,1,1
+2021/22,3680763,2021-10-17,FC Ararat-Armenia ,Ararat Erewan,3,0
+2021/22,3680764,2021-10-17,BKMA Yerevan,SC Noravank,2,0
+2021/22,3681703,2021-10-21,SC Noravank,FC Urartu Yerevan,0,1
+2021/22,3681704,2021-10-21,BKMA Yerevan,FC Pyunik Yerevan,0,1
+2021/22,3681705,2021-10-22,FC Van,FC Sevan,0,0
+2021/22,3681706,2021-10-22,FC Noah Yerevan,Ararat Erewan,2,2
+2021/22,3681707,2021-10-24,FC Ararat-Armenia ,Alashkert Yerevan FC,2,1
+2021/22,3684791,2021-10-26,Ararat Erewan,FC Van,1,0
+2021/22,3684792,2021-10-26,FC Sevan,FC Urartu Yerevan,0,0
+2021/22,3684793,2021-10-27,Alashkert Yerevan FC,FC Noah Yerevan,0,0
+2021/22,3684794,2021-10-27,BKMA Yerevan,FC Ararat-Armenia ,2,3
+2021/22,3684795,2021-10-27,FC Pyunik Yerevan,SC Noravank,2,0
+2021/22,3687966,2021-10-30,FC Urartu Yerevan,Ararat Erewan,1,1
+2021/22,3687967,2021-10-31,FC Van,Alashkert Yerevan FC,0,4
+2021/22,3687968,2021-10-31,FC Noah Yerevan,BKMA Yerevan,5,0
+2021/22,3687969,2021-11-01,SC Noravank,FC Sevan,0,1
+2021/22,3687970,2021-11-01,FC Ararat-Armenia ,FC Pyunik Yerevan,1,2
+2021/22,3693257,2021-11-04,BKMA Yerevan,FC Van,1,0
+2021/22,3693258,2021-11-05,FC Pyunik Yerevan,FC Noah Yerevan,1,0
+2021/22,3693259,2021-11-06,FC Ararat-Armenia ,SC Noravank,2,1
+2021/22,3693260,2021-11-07,Ararat Erewan,FC Sevan,3,1
+2021/22,3693261,2021-11-08,Alashkert Yerevan FC,FC Urartu Yerevan,2,1
+2021/22,3700011,2021-11-17,FC Urartu Yerevan,BKMA Yerevan,5,0
+2021/22,3700012,2021-11-18,SC Noravank,Ararat Erewan,1,1
+2021/22,3700013,2021-11-19,FC Van,FC Pyunik Yerevan,0,2
+2021/22,3700014,2021-11-19,FC Noah Yerevan,FC Ararat-Armenia ,0,1
+2021/22,3704204,2021-11-28,FC Ararat-Armenia ,FC Van,2,0
+2021/22,3704205,2021-11-28,FC Pyunik Yerevan,FC Urartu Yerevan,2,0
+2021/22,3704206,2021-11-30,Alashkert Yerevan FC,Ararat Erewan,1,0
+2021/22,3704207,2021-12-01,FC Noah Yerevan,SC Noravank,2,1
+2021/22,3706340,2021-12-03,FC Urartu Yerevan,FC Ararat-Armenia ,0,0
+2021/22,3706341,2021-12-04,SC Noravank,Alashkert Yerevan FC,0,2
+2021/22,3706342,2021-12-04,Ararat Erewan,BKMA Yerevan,2,1
+2021/22,3706343,2021-12-05,FC Noah Yerevan,FC Van,3,0
+2021/22,3710246,2021-12-10,FC Van,SC Noravank,2,0
+2021/22,3710247,2021-12-10,FC Noah Yerevan,FC Urartu Yerevan,1,1
+2021/22,3710248,2021-12-11,FC Pyunik Yerevan,Ararat Erewan,2,6
+2021/22,3710249,2021-12-12,BKMA Yerevan,Alashkert Yerevan FC,0,2
+2021/22,3710253,2022-02-19,Ararat Erewan,FC Ararat-Armenia ,0,1
+2021/22,3710252,2022-02-20,SC Noravank,BKMA Yerevan,1,1
+2021/22,3710251,2022-02-20,FC Urartu Yerevan,FC Van,1,0
+2021/22,3710250,2022-02-21,Alashkert Yerevan FC,FC Pyunik Yerevan,1,4
+2021/22,3757830,2022-02-24,Ararat Erewan,FC Noah Yerevan,1,1
+2021/22,3757831,2022-02-24,FC Urartu Yerevan,SC Noravank,1,1
+2021/22,3757832,2022-02-25,Alashkert Yerevan FC,FC Ararat-Armenia ,0,1
+2021/22,3757833,2022-02-26,FC Pyunik Yerevan,BKMA Yerevan,1,0
+2021/22,3759538,2022-03-01,FC Noah Yerevan,Alashkert Yerevan FC,0,1
+2021/22,3759539,2022-03-01,FC Van,Ararat Erewan,0,1
+2021/22,3759540,2022-03-02,SC Noravank,FC Pyunik Yerevan,1,2
+2021/22,3759541,2022-03-02,FC Ararat-Armenia ,BKMA Yerevan,0,0
+2021/22,3759542,2022-03-05,Alashkert Yerevan FC,FC Van,2,0
+2021/22,3759543,2022-03-05,Ararat Erewan,FC Urartu Yerevan,0,0
+2021/22,3759544,2022-03-06,BKMA Yerevan,FC Noah Yerevan,1,1
+2021/22,3759545,2022-03-06,FC Pyunik Yerevan,FC Ararat-Armenia ,1,0
+2021/22,3765147,2022-03-09,FC Urartu Yerevan,Alashkert Yerevan FC,0,0
+2021/22,3765148,2022-03-10,SC Noravank,FC Ararat-Armenia ,0,2
+2021/22,3765149,2022-03-10,FC Noah Yerevan,FC Pyunik Yerevan,0,1
+2021/22,3765150,2022-03-11,FC Van,BKMA Yerevan,1,1
+2021/22,3767527,2022-03-14,FC Noah Yerevan,FC Ararat-Armenia ,0,3
+2021/22,3767528,2022-03-15,SC Noravank,Ararat Erewan,0,1
+2021/22,3767529,2022-03-16,FC Van,FC Pyunik Yerevan,1,1
+2021/22,3767530,2022-03-16,BKMA Yerevan,FC Urartu Yerevan,1,4
+2021/22,3775003,2022-03-19,SC Noravank,FC Noah Yerevan,3,1
+2021/22,3775004,2022-03-19,Ararat Erewan,Alashkert Yerevan FC,0,1
+2021/22,3775005,2022-03-20,FC Van,FC Ararat-Armenia ,2,1
+2021/22,3775006,2022-03-20,FC Urartu Yerevan,FC Pyunik Yerevan,0,1
+2021/22,3789899,2022-04-06,Alashkert Yerevan FC,SC Noravank,3,0
+2021/22,3789900,2022-04-06,BKMA Yerevan,Ararat Erewan,3,2
+2021/22,3789901,2022-04-07,FC Noah Yerevan,FC Van,0,0
+2021/22,3789902,2022-04-08,FC Ararat-Armenia ,FC Urartu Yerevan,1,1
+2021/22,3794981,2022-04-11,Alashkert Yerevan FC,BKMA Yerevan,3,1
+2021/22,3794982,2022-04-11,Ararat Erewan,FC Pyunik Yerevan,1,2
+2021/22,3794983,2022-04-12,SC Noravank,FC Van,7,1
+2021/22,3794984,2022-04-12,FC Urartu Yerevan,FC Noah Yerevan,2,2
+2021/22,3796428,2022-04-15,FC Ararat-Armenia ,Ararat Erewan,3,1
+2021/22,3796429,2022-04-15,FC Pyunik Yerevan,Alashkert Yerevan FC,3,0
+2021/22,3796430,2022-04-16,FC Van,FC Urartu Yerevan,0,3
+2021/22,3796431,2022-04-16,BKMA Yerevan,SC Noravank,0,1
+2021/22,3797990,2022-04-19,FC Noah Yerevan,Ararat Erewan,0,0
+2021/22,3797991,2022-04-19,FC Ararat-Armenia ,Alashkert Yerevan FC,1,1
+2021/22,3797992,2022-04-20,SC Noravank,FC Urartu Yerevan,3,2
+2021/22,3797993,2022-04-20,FC Pyunik Yerevan,BKMA Yerevan,1,0
+2021/22,3802586,2022-04-23,Alashkert Yerevan FC,FC Noah Yerevan,0,2
+2021/22,3802587,2022-04-23,Ararat Erewan,FC Van,1,1
+2021/22,3802588,2022-04-25,BKMA Yerevan,FC Ararat-Armenia ,0,1
+2021/22,3802589,2022-04-25,FC Pyunik Yerevan,SC Noravank,3,2
+2021/22,3803538,2022-04-28,FC Van,Alashkert Yerevan FC,0,1
+2021/22,3803539,2022-04-28,FC Urartu Yerevan,Ararat Erewan,1,2
+2021/22,3803540,2022-04-29,FC Ararat-Armenia ,FC Pyunik Yerevan,1,1
+2021/22,3803541,2022-04-30,FC Noah Yerevan,BKMA Yerevan,1,1
+2021/22,3813026,2022-05-03,Alashkert Yerevan FC,FC Urartu Yerevan,1,1
+2021/22,3813027,2022-05-03,FC Ararat-Armenia ,SC Noravank,2,0
+2021/22,3813028,2022-05-05,BKMA Yerevan,FC Van,1,1
+2021/22,3813029,2022-05-05,FC Pyunik Yerevan,FC Noah Yerevan,2,1
+2021/22,3813030,2022-05-09,FC Pyunik Yerevan,FC Van,2,0
+2021/22,3813031,2022-05-09,FC Ararat-Armenia ,FC Noah Yerevan,0,1
+2021/22,3813032,2022-05-11,Ararat Erewan,SC Noravank,4,0
+2021/22,3813033,2022-05-11,FC Urartu Yerevan,BKMA Yerevan,1,0
+2021/22,3813034,2022-05-14,FC Ararat-Armenia ,FC Van,1,0
+2021/22,3813035,2022-05-15,Alashkert Yerevan FC,Ararat Erewan,2,1
+2021/22,3813036,2022-05-15,FC Pyunik Yerevan,FC Urartu Yerevan,1,1
+2021/22,3813037,2022-05-16,FC Noah Yerevan,SC Noravank,3,3
+2021/22,3817977,2022-05-20,Ararat Erewan,BKMA Yerevan,1,2
+2021/22,3817978,2022-05-21,FC Van,FC Noah Yerevan,1,0
+2021/22,3817979,2022-05-22,FC Urartu Yerevan,FC Ararat-Armenia ,1,2
+2021/22,3817980,2022-05-22,SC Noravank,Alashkert Yerevan FC,1,1
+2021/22,3817981,2022-05-24,FC Pyunik Yerevan,Ararat Erewan,1,0
+2021/22,3817982,2022-05-25,FC Van,SC Noravank,2,1
+2021/22,3817983,2022-05-25,FC Noah Yerevan,FC Urartu Yerevan,1,1
+2021/22,3817984,2022-05-25,BKMA Yerevan,Alashkert Yerevan FC,0,3
+2021/22,3817985,2022-05-28,SC Noravank,BKMA Yerevan,3,2
+2021/22,3817988,2022-05-28,Alashkert Yerevan FC,FC Pyunik Yerevan,1,1
+2021/22,3817986,2022-05-28,FC Urartu Yerevan,FC Van,2,0
+2021/22,3817987,2022-05-28,Ararat Erewan,FC Ararat-Armenia ,0,1
+2022/23,3872793,2022-07-29,Lernayin Artsakh Goris,FC Van,0,1
+2022/23,3872792,2022-07-30,FC Noah Yerevan,Alashkert Yerevan FC,3,4
+2022/23,3872796,2022-07-30,FC Pyunik Yerevan,Ararat Erewan,0,1
+2022/23,3872794,2022-07-31,BKMA Yerevan,FC Shirak Gyumri,0,1
+2022/23,3872795,2022-07-31,FC Urartu Yerevan,FC Ararat-Armenia ,1,0
+2022/23,3872801,2022-08-06,FC Noah Yerevan,Lernayin Artsakh Goris,0,1
+2022/23,3872797,2022-08-06,Alashkert Yerevan FC,Ararat Erewan,2,0
+2022/23,3872800,2022-08-07,FC Van,BKMA Yerevan,2,2
+2022/23,3872799,2022-08-08,FC Shirak Gyumri,FC Urartu Yerevan,0,2
+2022/23,3872798,2022-11-10,FC Ararat-Armenia ,FC Pyunik Yerevan,0,0
+2022/23,3901519,2022-08-11,Ararat Erewan,FC Ararat-Armenia ,0,2
+2022/23,3901520,2022-08-12,Lernayin Artsakh Goris,Alashkert Yerevan FC,0,1
+2022/23,3901521,2022-08-12,BKMA Yerevan,FC Noah Yerevan,2,2
+2022/23,3901522,2022-08-13,FC Pyunik Yerevan,FC Shirak Gyumri,1,0
+2022/23,3901523,2022-08-13,FC Urartu Yerevan,FC Van,0,1
+2022/23,3903990,2022-08-19,Alashkert Yerevan FC,FC Ararat-Armenia ,1,1
+2022/23,3903991,2022-08-19,Lernayin Artsakh Goris,BKMA Yerevan,1,1
+2022/23,3903992,2022-08-20,FC Shirak Gyumri,Ararat Erewan,0,0
+2022/23,3903993,2022-08-20,FC Noah Yerevan,FC Urartu Yerevan,0,6
+2022/23,3903994,2022-08-21,FC Pyunik Yerevan,FC Van,0,1
+2022/23,3914402,2022-08-26,BKMA Yerevan,Alashkert Yerevan FC,2,4
+2022/23,3914403,2022-08-27,Ararat Erewan,FC Van,1,0
+2022/23,3914404,2022-08-28,FC Ararat-Armenia ,FC Shirak Gyumri,3,0
+2022/23,3914405,2022-08-28,FC Urartu Yerevan,Lernayin Artsakh Goris,2,3
+2022/23,3914406,2022-08-29,FC Pyunik Yerevan,FC Noah Yerevan,3,0
+2022/23,3914407,2022-09-02,Alashkert Yerevan FC,FC Shirak Gyumri,3,0
+2022/23,3914408,2022-09-02,FC Van,FC Ararat-Armenia ,0,4
+2022/23,3914410,2022-09-03,FC Pyunik Yerevan,Lernayin Artsakh Goris,1,0
+2022/23,3914409,2022-09-03,FC Noah Yerevan,Ararat Erewan,0,0
+2022/23,3914411,2022-09-04,BKMA Yerevan,FC Urartu Yerevan,1,4
+2022/23,3919342,2022-09-08,FC Shirak Gyumri,FC Van,1,1
+2022/23,3919343,2022-09-09,Lernayin Artsakh Goris,Ararat Erewan,2,1
+2022/23,3919344,2022-09-09,FC Ararat-Armenia ,FC Noah Yerevan,3,0
+2022/23,3919345,2022-09-10,FC Urartu Yerevan,Alashkert Yerevan FC,1,1
+2022/23,3919346,2022-09-12,FC Pyunik Yerevan,BKMA Yerevan,3,1
+2022/23,3925608,2022-09-16,Alashkert Yerevan FC,FC Van,0,0
+2022/23,3925609,2022-09-16,FC Noah Yerevan,FC Shirak Gyumri,1,3
+2022/23,3925610,2022-09-17,BKMA Yerevan,Ararat Erewan,2,1
+2022/23,3925611,2022-09-17,Lernayin Artsakh Goris,FC Ararat-Armenia ,0,1
+2022/23,3925612,2022-09-19,FC Urartu Yerevan,FC Pyunik Yerevan,2,1
+2022/23,3932820,2022-09-30,FC Ararat-Armenia ,BKMA Yerevan,1,0
+2022/23,3932821,2022-09-30,Ararat Erewan,FC Urartu Yerevan,0,2
+2022/23,3932822,2022-10-01,FC Shirak Gyumri,Lernayin Artsakh Goris,1,2
+2022/23,3932823,2022-10-01,FC Pyunik Yerevan,Alashkert Yerevan FC,5,1
+2022/23,3932824,2022-10-02,FC Van,FC Noah Yerevan,2,2
+2022/23,3932835,2022-10-09,FC Ararat-Armenia ,FC Urartu Yerevan,0,1
+2022/23,3932836,2022-10-09,Ararat Erewan,FC Pyunik Yerevan,1,0
+2022/23,3932837,2022-10-10,Alashkert Yerevan FC,FC Noah Yerevan,5,0
+2022/23,3932838,2022-10-11,FC Van,Lernayin Artsakh Goris,1,1
+2022/23,3932839,2022-10-11,FC Shirak Gyumri,BKMA Yerevan,1,0
+2022/23,3935845,2022-10-14,Ararat Erewan,Alashkert Yerevan FC,0,1
+2022/23,3935846,2022-10-15,Lernayin Artsakh Goris,FC Noah Yerevan,0,0
+2022/23,3935847,2022-10-15,BKMA Yerevan,FC Van,0,3
+2022/23,3935848,2022-10-15,FC Urartu Yerevan,FC Shirak Gyumri,1,0
+2022/23,3935849,2022-10-17,FC Pyunik Yerevan,FC Ararat-Armenia ,2,1
+2022/23,3935850,2022-10-19,FC Noah Yerevan,BKMA Yerevan,0,0
+2022/23,3935851,2022-10-19,FC Van,FC Urartu Yerevan,0,1
+2022/23,3935852,2022-10-20,Alashkert Yerevan FC,Lernayin Artsakh Goris,2,1
+2022/23,3935854,2022-10-21,FC Ararat-Armenia ,Ararat Erewan,2,1
+2022/23,3935853,2022-10-21,FC Shirak Gyumri,FC Pyunik Yerevan,0,1
+2022/23,3943394,2022-10-23,FC Urartu Yerevan,FC Noah Yerevan,3,1
+2022/23,3943395,2022-10-24,BKMA Yerevan,Lernayin Artsakh Goris,0,1
+2022/23,3943393,2022-10-25,Ararat Erewan,FC Shirak Gyumri,0,1
+2022/23,3943392,2022-10-26,FC Ararat-Armenia ,Alashkert Yerevan FC,4,1
+2022/23,3943391,2023-02-24,FC Van,FC Pyunik Yerevan,0,3
+2022/23,3953006,2022-10-29,Lernayin Artsakh Goris,FC Urartu Yerevan,1,2
+2022/23,3953007,2022-10-29,FC Van,Ararat Erewan,0,2
+2022/23,3953008,2022-10-30,Alashkert Yerevan FC,BKMA Yerevan,1,0
+2022/23,3953009,2022-10-30,FC Shirak Gyumri,FC Ararat-Armenia ,0,5
+2022/23,3953010,2022-10-31,FC Noah Yerevan,FC Pyunik Yerevan,0,1
+2022/23,3953905,2022-11-03,FC Ararat-Armenia ,FC Van,4,0
+2022/23,3953918,2022-11-03,FC Shirak Gyumri,Alashkert Yerevan FC,0,2
+2022/23,3953907,2022-11-04,FC Urartu Yerevan,BKMA Yerevan,1,0
+2022/23,3953908,2022-11-05,Ararat Erewan,FC Noah Yerevan,2,1
+2022/23,3953909,2022-11-06,Lernayin Artsakh Goris,FC Pyunik Yerevan,1,1
+2022/23,3958365,2022-11-09,FC Van,FC Shirak Gyumri,2,1
+2022/23,3958366,2022-11-10,Alashkert Yerevan FC,FC Urartu Yerevan,0,0
+2022/23,3958367,2022-11-12,Ararat Erewan,Lernayin Artsakh Goris,0,0
+2022/23,3958368,2022-11-13,FC Noah Yerevan,FC Ararat-Armenia ,1,2
+2022/23,3958369,2022-11-13,BKMA Yerevan,FC Pyunik Yerevan,1,1
+2022/23,3964488,2022-11-13,FC Van,Alashkert Yerevan FC,1,0
+2022/23,3964489,2022-12-08,FC Shirak Gyumri,FC Noah Yerevan,2,0
+2022/23,3964490,2022-12-08,Ararat Erewan,BKMA Yerevan,0,0
+2022/23,3964491,2022-12-09,FC Ararat-Armenia ,Lernayin Artsakh Goris,1,0
+2022/23,3964492,2022-12-09,FC Pyunik Yerevan,FC Urartu Yerevan,0,3
+2022/23,3964493,2022-11-20,Lernayin Artsakh Goris,FC Shirak Gyumri,0,0
+2022/23,3964494,2022-11-20,FC Noah Yerevan,FC Van,2,2
+2022/23,3964495,2022-11-22,Alashkert Yerevan FC,FC Pyunik Yerevan,1,2
+2022/23,3964496,2022-11-22,BKMA Yerevan,FC Ararat-Armenia ,2,2
+2022/23,3964497,2022-11-22,FC Urartu Yerevan,Ararat Erewan,2,1
+2022/23,3970585,2022-11-28,Lernayin Artsakh Goris,FC Van,0,2
+2022/23,3970586,2022-11-29,FC Noah Yerevan,Alashkert Yerevan FC,3,2
+2022/23,3970587,2022-11-29,BKMA Yerevan,FC Shirak Gyumri,0,1
+2022/23,3970588,2022-11-30,FC Pyunik Yerevan,Ararat Erewan,2,0
+2022/23,3970589,2022-11-30,FC Urartu Yerevan,FC Ararat-Armenia ,0,3
+2022/23,3973370,2022-12-03,FC Van,BKMA Yerevan,0,1
+2022/23,3973371,2022-12-03,FC Noah Yerevan,Lernayin Artsakh Goris,2,0
+2022/23,3973372,2022-12-04,Alashkert Yerevan FC,Ararat Erewan,0,1
+2022/23,3973373,2022-12-04,FC Shirak Gyumri,FC Urartu Yerevan,2,3
+2022/23,3973374,2022-12-05,FC Ararat-Armenia ,FC Pyunik Yerevan,1,1
+2022/23,3976720,2023-02-27,BKMA Yerevan,FC Noah Yerevan,0,1
+2022/23,3976721,2023-02-27,Ararat Erewan,FC Ararat-Armenia ,1,3
+2022/23,3976722,2023-02-28,Lernayin Artsakh Goris,Alashkert Yerevan FC,1,3
+2022/23,3976723,2023-03-01,FC Urartu Yerevan,FC Van,2,0
+2022/23,3976724,2023-03-01,FC Pyunik Yerevan,FC Shirak Gyumri,4,1
+2022/23,4036352,2023-03-04,Lernayin Artsakh Goris,BKMA Yerevan,0,3
+2022/23,4036353,2023-03-05,FC Van,FC Pyunik Yerevan,1,3
+2022/23,4036354,2023-03-05,Alashkert Yerevan FC,FC Ararat-Armenia ,0,0
+2022/23,4036359,2023-03-06,Ararat Erewan,FC Shirak Gyumri,1,2
+2022/23,4036360,2023-03-06,FC Noah Yerevan,FC Urartu Yerevan,0,2
+2022/23,4036361,2023-03-10,BKMA Yerevan,Alashkert Yerevan FC,1,1
+2022/23,4036362,2023-03-10,Ararat Erewan,FC Van,1,3
+2022/23,4036363,2023-03-11,FC Pyunik Yerevan,FC Noah Yerevan,2,0
+2022/23,4036364,2023-03-11,FC Urartu Yerevan,Lernayin Artsakh Goris,3,0
+2022/23,4036365,2023-03-12,FC Ararat-Armenia ,FC Shirak Gyumri,1,0
+2022/23,4039759,2023-03-16,Lernayin Artsakh Goris,FC Pyunik Yerevan,0,6
+2022/23,4039760,2023-03-16,BKMA Yerevan,FC Urartu Yerevan,0,2
+2022/23,4039761,2023-03-17,Alashkert Yerevan FC,FC Shirak Gyumri,3,0
+2022/23,4039762,2023-03-17,FC Van,FC Ararat-Armenia ,1,2
+2022/23,4039763,2023-03-18,FC Noah Yerevan,Ararat Erewan,2,1
+2022/23,4052127,2023-03-31,Ararat Erewan,Lernayin Artsakh Goris,2,0
+2022/23,4052128,2023-04-01,FC Pyunik Yerevan,BKMA Yerevan,3,0
+2022/23,4052129,2023-04-01,FC Shirak Gyumri,FC Van,1,0
+2022/23,4052130,2023-04-02,FC Ararat-Armenia ,FC Noah Yerevan,3,0
+2022/23,4052131,2023-04-02,FC Urartu Yerevan,Alashkert Yerevan FC,1,0
+2022/23,4055244,2023-04-09,Alashkert Yerevan FC,FC Van,3,1
+2022/23,4055245,2023-04-09,BKMA Yerevan,Ararat Erewan,0,1
+2022/23,4055246,2023-04-10,Lernayin Artsakh Goris,FC Ararat-Armenia ,0,2
+2022/23,4055247,2023-04-11,FC Noah Yerevan,FC Shirak Gyumri,3,3
+2022/23,4055248,2023-04-11,FC Urartu Yerevan,FC Pyunik Yerevan,1,3
+2022/23,4055249,2023-04-15,FC Ararat-Armenia ,BKMA Yerevan,2,1
+2022/23,4055250,2023-04-16,Ararat Erewan,FC Urartu Yerevan,0,0
+2022/23,4055251,2023-04-16,FC Shirak Gyumri,Lernayin Artsakh Goris,1,0
+2022/23,4055252,2023-04-17,FC Van,FC Noah Yerevan,1,1
+2022/23,4055253,2023-04-17,FC Pyunik Yerevan,Alashkert Yerevan FC,1,0
+2022/23,4063560,2023-04-20,FC Shirak Gyumri,BKMA Yerevan,1,1
+2022/23,4063561,2023-04-21,FC Van,Lernayin Artsakh Goris,4,0
+2022/23,4063562,2023-04-21,Alashkert Yerevan FC,FC Noah Yerevan,3,0
+2022/23,4063563,2023-04-22,Ararat Erewan,FC Pyunik Yerevan,0,2
+2022/23,4063564,2023-04-22,FC Ararat-Armenia ,FC Urartu Yerevan,2,2
+2022/23,4063565,2023-04-25,Lernayin Artsakh Goris,FC Noah Yerevan,0,2
+2022/23,4063566,2023-04-26,BKMA Yerevan,FC Van,5,1
+2022/23,4063567,2023-04-26,Ararat Erewan,Alashkert Yerevan FC,2,4
+2022/23,4063568,2023-04-27,FC Urartu Yerevan,FC Shirak Gyumri,3,1
+2022/23,4063569,2023-04-27,FC Pyunik Yerevan,FC Ararat-Armenia ,4,1
+2022/23,4069209,2023-05-01,Alashkert Yerevan FC,Lernayin Artsakh Goris,1,0
+2022/23,4069210,2023-05-01,FC Noah Yerevan,BKMA Yerevan,1,2
+2022/23,4069211,2023-05-02,FC Van,FC Urartu Yerevan,0,5
+2022/23,4069212,2023-05-02,FC Shirak Gyumri,FC Pyunik Yerevan,0,4
+2022/23,4069213,2023-05-03,FC Ararat-Armenia ,Ararat Erewan,2,1
+2022/23,4072097,2023-05-07,FC Pyunik Yerevan,FC Van,4,0
+2022/23,4072098,2023-05-08,FC Urartu Yerevan,FC Noah Yerevan,1,0
+2022/23,4072099,2023-05-08,FC Shirak Gyumri,Ararat Erewan,0,0
+2022/23,4072100,2023-05-09,BKMA Yerevan,Lernayin Artsakh Goris,2,1
+2022/23,4072101,2023-05-10,FC Ararat-Armenia ,Alashkert Yerevan FC,0,1
+2022/23,4074484,2023-05-15,FC Van,Ararat Erewan,3,1
+2022/23,4074485,2023-05-15,FC Noah Yerevan,FC Pyunik Yerevan,1,3
+2022/23,4074486,2023-05-16,Alashkert Yerevan FC,BKMA Yerevan,1,2
+2022/23,4074487,2023-05-17,Lernayin Artsakh Goris,FC Urartu Yerevan,0,4
+2022/23,4074488,2023-05-17,FC Shirak Gyumri,FC Ararat-Armenia ,0,2
+2022/23,4074489,2023-05-20,Ararat Erewan,FC Noah Yerevan,1,0
+2022/23,4074490,2023-05-21,FC Pyunik Yerevan,Lernayin Artsakh Goris,2,0
+2022/23,4074491,2023-05-21,FC Shirak Gyumri,Alashkert Yerevan FC,0,1
+2022/23,4074492,2023-05-22,FC Ararat-Armenia ,FC Van,4,1
+2022/23,4074493,2023-05-22,FC Urartu Yerevan,BKMA Yerevan,1,0
+2022/23,4080011,2023-05-25,Lernayin Artsakh Goris,Ararat Erewan,0,3
+2022/23,4080012,2023-05-26,FC Van,FC Shirak Gyumri,3,0
+2022/23,4080013,2023-05-26,BKMA Yerevan,FC Pyunik Yerevan,1,1
+2022/23,4080014,2023-05-27,Alashkert Yerevan FC,FC Urartu Yerevan,3,2
+2022/23,4080015,2023-05-27,FC Noah Yerevan,FC Ararat-Armenia ,2,1
+2022/23,4080016,2023-05-30,Ararat Erewan,BKMA Yerevan,1,1
+2022/23,4080017,2023-05-31,FC Van,Alashkert Yerevan FC,0,1
+2022/23,4080018,2023-05-31,FC Shirak Gyumri,FC Noah Yerevan,0,2
+2022/23,4080019,2023-06-01,FC Ararat-Armenia ,Lernayin Artsakh Goris,0,0
+2022/23,4080020,2023-06-02,FC Pyunik Yerevan,FC Urartu Yerevan,0,1
+2022/23,4080021,2023-06-04,FC Noah Yerevan,FC Van,1,0
+2022/23,4080022,2023-06-05,Lernayin Artsakh Goris,FC Shirak Gyumri,0,1
+2022/23,4080023,2023-06-05,BKMA Yerevan,FC Ararat-Armenia ,2,5
+2022/23,4080024,2023-06-06,Alashkert Yerevan FC,FC Pyunik Yerevan,1,2
+2022/23,4080025,2023-06-06,FC Urartu Yerevan,Ararat Erewan,1,1
+2023/24,4107982,2023-07-29,FC West Armenia,FC Shirak Gyumri,2,4
+2023/24,4107981,2023-07-29,FC Noah Yerevan,FC Van,1,0
+2023/24,4107984,2023-07-30,BKMA Yerevan,FC Urartu Yerevan,1,2
+2023/24,4107983,2023-07-30,Ararat Erewan,FC Ararat-Armenia ,1,3
+2023/24,4107985,2023-07-31,Alashkert Yerevan FC,FC Pyunik Yerevan,0,2
+2023/24,4107997,2023-08-04,BKMA Yerevan,FC Noah Yerevan,1,0
+2023/24,4107996,2023-08-05,FC Van,FC Shirak Gyumri,1,0
+2023/24,4107994,2023-08-06,FC Pyunik Yerevan,Ararat Erewan,1,1
+2023/24,4107995,2023-08-07,FC West Armenia,Alashkert Yerevan FC,1,4
+2023/24,4107993,2023-08-07,FC Urartu Yerevan,FC Ararat-Armenia ,2,1
+2023/24,4121777,2023-08-11,FC Shirak Gyumri,BKMA Yerevan,0,1
+2023/24,4121779,2023-08-12,Ararat Erewan,FC West Armenia,1,0
+2023/24,4121776,2023-08-13,FC Noah Yerevan,FC Urartu Yerevan,2,0
+2023/24,4121778,2023-08-14,Alashkert Yerevan FC,FC Van,0,0
+2023/24,4121780,2023-08-23,FC Ararat-Armenia ,FC Pyunik Yerevan,1,2
+2023/24,4121785,2023-08-18,FC Noah Yerevan,FC Shirak Gyumri,4,0
+2023/24,4121783,2023-08-19,FC Van,Ararat Erewan,1,2
+2023/24,4121784,2023-08-19,BKMA Yerevan,Alashkert Yerevan FC,0,4
+2023/24,4121782,2023-08-20,FC West Armenia,FC Ararat-Armenia ,1,4
+2023/24,4121781,2023-08-20,FC Urartu Yerevan,FC Pyunik Yerevan,1,1
+2023/24,4121787,2023-08-25,Alashkert Yerevan FC,FC Noah Yerevan,3,1
+2023/24,4121788,2023-08-25,Ararat Erewan,BKMA Yerevan,0,2
+2023/24,4121786,2023-08-26,FC Shirak Gyumri,FC Urartu Yerevan,0,2
+2023/24,4121789,2023-08-27,FC Ararat-Armenia ,FC Van,3,0
+2023/24,4121790,2023-08-28,FC Pyunik Yerevan,FC West Armenia,3,0
+2023/24,4121795,2023-08-31,FC Shirak Gyumri,Alashkert Yerevan FC,2,3
+2023/24,4121794,2023-08-31,FC Noah Yerevan,Ararat Erewan,3,0
+2023/24,4121836,2023-09-01,FC West Armenia,FC Urartu Yerevan,2,5
+2023/24,4121793,2023-09-01,BKMA Yerevan,FC Ararat-Armenia ,1,1
+2023/24,4121792,2023-09-02,FC Van,FC Pyunik Yerevan,0,5
+2023/24,4121800,2023-09-14,FC West Armenia,FC Van,2,0
+2023/24,4121797,2023-09-14,Ararat Erewan,FC Shirak Gyumri,2,1
+2023/24,4121796,2023-09-15,Alashkert Yerevan FC,FC Urartu Yerevan,4,2
+2023/24,4121798,2023-09-15,FC Ararat-Armenia ,FC Noah Yerevan,4,3
+2023/24,4121799,2023-09-16,FC Pyunik Yerevan,BKMA Yerevan,3,0
+2023/24,4121801,2023-09-19,FC Urartu Yerevan,FC Van,3,1
+2023/24,4121804,2023-09-19,FC Shirak Gyumri,FC Ararat-Armenia ,1,3
+2023/24,4121805,2023-09-20,Alashkert Yerevan FC,Ararat Erewan,2,1
+2023/24,4121802,2023-09-20,BKMA Yerevan,FC West Armenia,0,4
+2023/24,4121803,2023-09-21,FC Noah Yerevan,FC Pyunik Yerevan,0,1
+2023/24,4121810,2023-09-24,FC Van,BKMA Yerevan,1,2
+2023/24,4121806,2023-09-24,Ararat Erewan,FC Urartu Yerevan,1,1
+2023/24,4121808,2023-09-25,FC Pyunik Yerevan,FC Shirak Gyumri,1,0
+2023/24,4121807,2023-09-25,FC Ararat-Armenia ,Alashkert Yerevan FC,3,1
+2023/24,4121809,2023-09-26,FC West Armenia,FC Noah Yerevan,2,4
+2023/24,4121811,2023-09-28,FC Urartu Yerevan,BKMA Yerevan,2,1
+2023/24,4121815,2023-09-29,FC Ararat-Armenia ,Ararat Erewan,2,1
+2023/24,4121814,2023-09-29,FC Pyunik Yerevan,Alashkert Yerevan FC,3,1
+2023/24,4121812,2023-09-30,FC Van,FC Noah Yerevan,0,2
+2023/24,4192381,2023-09-30,FC Shirak Gyumri,FC West Armenia,0,0
+2023/24,4121816,2023-10-03,FC Ararat-Armenia ,FC Urartu Yerevan,1,2
+2023/24,4121819,2023-10-03,FC Shirak Gyumri,FC Van,2,0
+2023/24,4121818,2023-10-04,Alashkert Yerevan FC,FC West Armenia,2,0
+2023/24,4121817,2023-10-04,Ararat Erewan,FC Pyunik Yerevan,0,5
+2023/24,4121820,2023-10-05,FC Noah Yerevan,BKMA Yerevan,3,0
+2023/24,4121824,2023-10-19,FC West Armenia,Ararat Erewan,0,2
+2023/24,4121823,2023-10-20,FC Van,Alashkert Yerevan FC,2,1
+2023/24,4121825,2023-10-20,FC Pyunik Yerevan,FC Ararat-Armenia ,1,1
+2023/24,4121822,2023-10-21,BKMA Yerevan,FC Shirak Gyumri,1,3
+2023/24,4121821,2023-10-21,FC Urartu Yerevan,FC Noah Yerevan,1,0
+2023/24,4121827,2023-10-24,FC Ararat-Armenia ,FC West Armenia,4,0
+2023/24,4121828,2023-10-24,Ararat Erewan,FC Van,2,1
+2023/24,4121829,2023-10-25,Alashkert Yerevan FC,BKMA Yerevan,1,0
+2023/24,4121826,2023-10-25,FC Pyunik Yerevan,FC Urartu Yerevan,3,1
+2023/24,4121830,2023-10-26,FC Shirak Gyumri,FC Noah Yerevan,0,2
+2023/24,4121834,2023-10-28,FC Van,FC Ararat-Armenia ,0,2
+2023/24,4121835,2023-10-29,FC West Armenia,FC Pyunik Yerevan,2,3
+2023/24,4121833,2023-10-29,BKMA Yerevan,Ararat Erewan,2,0
+2023/24,4121832,2023-10-30,FC Noah Yerevan,Alashkert Yerevan FC,4,2
+2023/24,4121831,2023-10-30,FC Urartu Yerevan,FC Shirak Gyumri,2,2
+2023/24,4121837,2023-11-02,FC Pyunik Yerevan,FC Van,6,0
+2023/24,4121838,2023-11-02,FC Ararat-Armenia ,BKMA Yerevan,4,1
+2023/24,4121791,2023-11-03,FC Urartu Yerevan,FC West Armenia,1,2
+2023/24,4121839,2023-11-03,Ararat Erewan,FC Noah Yerevan,0,2
+2023/24,4121840,2023-11-04,Alashkert Yerevan FC,FC Shirak Gyumri,0,0
+2023/24,4121844,2023-11-06,BKMA Yerevan,FC Pyunik Yerevan,1,4
+2023/24,4121845,2023-11-07,FC Van,FC West Armenia,4,1
+2023/24,4121843,2023-11-07,FC Noah Yerevan,FC Ararat-Armenia ,1,0
+2023/24,4121842,2023-11-08,FC Shirak Gyumri,Ararat Erewan,1,2
+2023/24,4121841,2023-11-08,FC Urartu Yerevan,Alashkert Yerevan FC,1,0
+2023/24,4121847,2023-11-10,FC West Armenia,BKMA Yerevan,1,0
+2023/24,4121848,2023-11-11,FC Pyunik Yerevan,FC Noah Yerevan,3,1
+2023/24,4121849,2023-11-11,FC Ararat-Armenia ,FC Shirak Gyumri,2,0
+2023/24,4121846,2023-11-12,FC Van,FC Urartu Yerevan,2,2
+2023/24,4121850,2023-11-12,Ararat Erewan,Alashkert Yerevan FC,0,1
+2023/24,4121853,2023-11-28,FC Shirak Gyumri,FC Pyunik Yerevan,1,1
+2023/24,4121854,2023-11-29,FC Noah Yerevan,FC West Armenia,5,1
+2023/24,4121851,2023-11-29,FC Urartu Yerevan,Ararat Erewan,2,1
+2023/24,4121852,2023-11-30,Alashkert Yerevan FC,FC Ararat-Armenia ,1,1
+2023/24,4121855,2023-11-30,BKMA Yerevan,FC Van,7,1
+2023/24,4121857,2023-12-04,FC Noah Yerevan,FC Van,3,1
+2023/24,4121856,2023-12-04,BKMA Yerevan,FC Urartu Yerevan,2,0
+2023/24,4121860,2023-12-05,Ararat Erewan,FC Ararat-Armenia ,0,1
+2023/24,4121858,2023-12-05,FC Shirak Gyumri,FC West Armenia,1,2
+2023/24,4121859,2023-12-06,Alashkert Yerevan FC,FC Pyunik Yerevan,1,1
+2023/24,4121865,2023-12-08,BKMA Yerevan,FC Noah Yerevan,0,2
+2023/24,4121864,2023-12-09,FC Van,FC Shirak Gyumri,4,0
+2023/24,4121861,2023-12-09,FC Urartu Yerevan,FC Ararat-Armenia ,1,3
+2023/24,4121863,2023-12-10,FC West Armenia,Alashkert Yerevan FC,1,1
+2023/24,4121862,2023-12-11,FC Pyunik Yerevan,Ararat Erewan,2,2
+2023/24,4121867,2024-02-22,FC Shirak Gyumri,BKMA Yerevan,1,0
+2023/24,4121866,2024-02-22,FC Noah Yerevan,FC Urartu Yerevan,1,1
+2023/24,4121868,2024-02-23,Alashkert Yerevan FC,FC Van,0,1
+2023/24,4121870,2024-02-23,FC Ararat-Armenia ,FC Pyunik Yerevan,3,1
+2023/24,4121869,2024-02-24,Ararat Erewan,FC West Armenia,1,0
+2023/24,4121875,2024-02-26,FC Noah Yerevan,FC Shirak Gyumri,1,0
+2023/24,4121874,2024-02-27,BKMA Yerevan,Alashkert Yerevan FC,0,6
+2023/24,4121871,2024-02-27,FC Urartu Yerevan,FC Pyunik Yerevan,1,1
+2023/24,4121873,2024-02-28,FC Van,Ararat Erewan,0,2
+2023/24,4121872,2024-02-28,FC West Armenia,FC Ararat-Armenia ,1,1
+2023/24,4121876,2024-03-02,FC Shirak Gyumri,FC Urartu Yerevan,1,0
+2023/24,4121877,2024-03-02,Alashkert Yerevan FC,FC Noah Yerevan,0,2
+2023/24,4121879,2024-03-03,FC Ararat-Armenia ,FC Van,0,2
+2023/24,4121878,2024-03-03,Ararat Erewan,BKMA Yerevan,1,0
+2023/24,4121880,2024-03-04,FC Pyunik Yerevan,FC West Armenia,2,1
+2023/24,4121885,2024-03-06,FC Shirak Gyumri,Alashkert Yerevan FC,2,0
+2023/24,4121883,2024-03-07,BKMA Yerevan,FC Ararat-Armenia ,0,1
+2023/24,4121884,2024-03-07,FC Noah Yerevan,Ararat Erewan,4,3
+2023/24,4121882,2024-03-08,FC Van,FC Pyunik Yerevan,1,0
+2023/24,4121881,2024-03-08,FC Urartu Yerevan,FC West Armenia,1,2
+2023/24,4121887,2024-03-15,Ararat Erewan,FC Shirak Gyumri,2,0
+2023/24,4121888,2024-03-15,FC Ararat-Armenia ,FC Noah Yerevan,0,1
+2023/24,4121886,2024-03-16,Alashkert Yerevan FC,FC Urartu Yerevan,0,2
+2023/24,4121889,2024-03-16,FC Pyunik Yerevan,BKMA Yerevan,3,1
+2023/24,4121890,2024-03-17,FC West Armenia,FC Van,2,0
+2023/24,4121895,2024-03-30,Alashkert Yerevan FC,Ararat Erewan,2,1
+2023/24,4121891,2024-03-30,FC Urartu Yerevan,FC Van,1,1
+2023/24,4121894,2024-03-31,FC Shirak Gyumri,FC Ararat-Armenia ,0,1
+2023/24,4121893,2024-03-31,FC Noah Yerevan,FC Pyunik Yerevan,1,1
+2023/24,4121892,2024-04-01,BKMA Yerevan,FC West Armenia,1,1
+2023/24,4121896,2024-04-03,Ararat Erewan,FC Urartu Yerevan,0,0
+2023/24,4121897,2024-04-04,FC Ararat-Armenia ,Alashkert Yerevan FC,2,1
+2023/24,4121898,2024-04-04,FC Pyunik Yerevan,FC Shirak Gyumri,1,1
+2023/24,4121899,2024-04-05,FC West Armenia,FC Noah Yerevan,2,5
+2023/24,4121900,2024-04-06,FC Van,BKMA Yerevan,2,2
+2023/24,4121902,2024-04-11,FC Van,FC Noah Yerevan,0,1
+2023/24,4121904,2024-04-12,FC Pyunik Yerevan,Alashkert Yerevan FC,2,1
+2023/24,4121905,2024-04-12,FC Ararat-Armenia ,Ararat Erewan,2,1
+2023/24,4121901,2024-04-13,FC Urartu Yerevan,BKMA Yerevan,2,1
+2023/24,4121903,2024-04-14,FC West Armenia,FC Shirak Gyumri,1,0
+2023/24,4121909,2024-04-17,Ararat Erewan,FC Pyunik Yerevan,0,1
+2023/24,4121908,2024-04-17,FC Ararat-Armenia ,FC Urartu Yerevan,2,0
+2023/24,4121910,2024-04-18,Alashkert Yerevan FC,FC West Armenia,1,2
+2023/24,4121906,2024-04-18,FC Shirak Gyumri,FC Van,0,0
+2023/24,4121907,2024-04-19,FC Noah Yerevan,BKMA Yerevan,1,0
+2023/24,4121913,2024-04-21,FC Pyunik Yerevan,FC Ararat-Armenia ,2,2
+2023/24,4121911,2024-04-22,FC Van,Alashkert Yerevan FC,2,3
+2023/24,4121912,2024-04-22,FC West Armenia,Ararat Erewan,1,2
+2023/24,4121915,2024-04-23,BKMA Yerevan,FC Shirak Gyumri,0,0
+2023/24,4121914,2024-04-23,FC Urartu Yerevan,FC Noah Yerevan,0,1
+2023/24,4121918,2024-04-26,Ararat Erewan,FC Van,1,1
+2023/24,4336778,2024-04-27,FC West Armenia,FC Ararat-Armenia ,0,1
+2023/24,4121920,2024-04-27,FC Shirak Gyumri,FC Noah Yerevan,1,0
+2023/24,4121919,2024-04-28,Alashkert Yerevan FC,BKMA Yerevan,0,0
+2023/24,4121916,2024-04-28,FC Pyunik Yerevan,FC Urartu Yerevan,5,0
+2023/24,4121924,2024-05-02,FC Van,FC Ararat-Armenia ,0,5
+2023/24,4121925,2024-05-02,FC West Armenia,FC Pyunik Yerevan,1,4
+2023/24,4121923,2024-05-03,BKMA Yerevan,Ararat Erewan,1,3
+2023/24,4121921,2024-05-03,FC Urartu Yerevan,FC Shirak Gyumri,0,0
+2023/24,4121922,2024-05-04,FC Noah Yerevan,Alashkert Yerevan FC,2,1
+2023/24,4121926,2024-05-07,FC West Armenia,FC Urartu Yerevan,1,0
+2023/24,4121928,2024-05-07,FC Ararat-Armenia ,BKMA Yerevan,4,1
+2023/24,4121927,2024-05-09,FC Pyunik Yerevan,FC Van,3,1
+2023/24,4121929,2024-05-09,Ararat Erewan,FC Noah Yerevan,0,1
+2023/24,4121930,2024-05-10,Alashkert Yerevan FC,FC Shirak Gyumri,2,3
+2023/24,4121935,2024-05-14,FC Van,FC West Armenia,1,0
+2023/24,4121934,2024-05-14,BKMA Yerevan,FC Pyunik Yerevan,0,3
+2023/24,4121932,2024-05-15,FC Shirak Gyumri,Ararat Erewan,0,1
+2023/24,4121931,2024-05-16,FC Urartu Yerevan,Alashkert Yerevan FC,6,1
+2023/24,4121933,2024-05-16,FC Noah Yerevan,FC Ararat-Armenia ,2,1
+2023/24,4121937,2024-05-19,FC West Armenia,BKMA Yerevan,3,2
+2023/24,4121936,2024-05-20,FC Van,FC Urartu Yerevan,1,1
+2023/24,4121940,2024-05-20,Ararat Erewan,Alashkert Yerevan FC,1,3
+2023/24,4121938,2024-05-21,FC Pyunik Yerevan,FC Noah Yerevan,3,0
+2023/24,4121939,2024-05-21,FC Ararat-Armenia ,FC Shirak Gyumri,1,1
+2023/24,4121945,2024-05-24,BKMA Yerevan,FC Van,0,0
+2023/24,4121941,2024-05-24,FC Urartu Yerevan,Ararat Erewan,1,1
+2023/24,4121943,2024-05-25,FC Shirak Gyumri,FC Pyunik Yerevan,0,1
+2023/24,4121944,2024-05-25,FC Noah Yerevan,FC West Armenia,3,1
+2023/24,4121942,2024-05-26,Alashkert Yerevan FC,FC Ararat-Armenia ,1,3
+2024/25,4387935,2024-08-02,BKMA Yerevan,FC Shirak Gyumri,0,2
+2024/25,4387937,2024-08-03,Ararat Erewan,Alashkert Yerevan FC,2,0
+2024/25,4387938,2024-08-04,FC Van,FC Ararat-Armenia ,0,2
+2024/25,4387939,2024-08-05,FC Urartu Yerevan,FC Pyunik Yerevan,0,0
+2024/25,4387936,2024-12-08,FC Noah Yerevan,Gandzasar Kapan,7,0
+2024/25,4423387,2024-08-09,Alashkert Yerevan FC,FC Van,1,1
+2024/25,4423388,2024-08-09,FC West Armenia,BKMA Yerevan,2,5
+2024/25,4423389,2024-08-10,Gandzasar Kapan,Ararat Erewan,0,2
+2024/25,4423391,2024-08-11,FC Shirak Gyumri,FC Noah Yerevan,0,5
+2024/25,4423390,2024-10-03,FC Ararat-Armenia ,FC Pyunik Yerevan,1,3
+2024/25,4431653,2024-08-16,FC Van,Gandzasar Kapan,6,1
+2024/25,4431654,2024-08-17,Ararat Erewan,FC Shirak Gyumri,1,2
+2024/25,4431655,2024-08-18,FC Pyunik Yerevan,Alashkert Yerevan FC,0,2
+2024/25,4431657,2024-08-19,FC Urartu Yerevan,FC Ararat-Armenia ,3,1
+2024/25,4431656,2024-12-15,FC Noah Yerevan,FC West Armenia,7,1
+2024/25,4431658,2024-08-24,FC West Armenia,Ararat Erewan,1,2
+2024/25,4431659,2024-08-24,Alashkert Yerevan FC,FC Urartu Yerevan,0,3
+2024/25,4431662,2024-08-25,BKMA Yerevan,FC Noah Yerevan,1,2
+2024/25,4431661,2024-08-26,FC Shirak Gyumri,FC Van,0,2
+2024/25,4431660,2024-11-07,Gandzasar Kapan,FC Pyunik Yerevan,0,5
+2024/25,4443760,2024-08-30,Ararat Erewan,BKMA Yerevan,2,2
+2024/25,4443761,2024-08-30,FC Ararat-Armenia ,Alashkert Yerevan FC,3,1
+2024/25,4443762,2024-08-31,FC Van,FC West Armenia,6,0
+2024/25,4443763,2024-08-31,FC Urartu Yerevan,Gandzasar Kapan,2,0
+2024/25,4443764,2024-09-01,FC Pyunik Yerevan,FC Shirak Gyumri,2,0
+2024/25,4455277,2024-09-13,BKMA Yerevan,FC Van,0,1
+2024/25,4455278,2024-09-13,FC West Armenia,FC Pyunik Yerevan,1,3
+2024/25,4455279,2024-09-14,Gandzasar Kapan,FC Ararat-Armenia ,0,3
+2024/25,4455280,2024-09-14,FC Shirak Gyumri,FC Urartu Yerevan,0,2
+2024/25,4455281,2024-09-15,Ararat Erewan,FC Noah Yerevan,2,1
+2024/25,4455282,2024-09-18,Alashkert Yerevan FC,Gandzasar Kapan,2,2
+2024/25,4455283,2024-09-18,FC Urartu Yerevan,FC West Armenia,3,0
+2024/25,4455284,2024-09-19,FC Van,FC Noah Yerevan,1,1
+2024/25,4455285,2024-09-19,FC Ararat-Armenia ,FC Shirak Gyumri,4,0
+2024/25,4455286,2024-09-20,FC Pyunik Yerevan,BKMA Yerevan,4,1
+2024/25,4455287,2024-09-23,Ararat Erewan,FC Van,0,3
+2024/25,4455288,2024-09-23,FC Shirak Gyumri,Alashkert Yerevan FC,0,0
+2024/25,4455289,2024-09-24,FC West Armenia,FC Ararat-Armenia ,1,2
+2024/25,4455290,2024-09-24,FC Noah Yerevan,FC Pyunik Yerevan,2,0
+2024/25,4455291,2024-09-25,BKMA Yerevan,FC Urartu Yerevan,2,1
+2024/25,4455292,2024-09-27,Gandzasar Kapan,FC Shirak Gyumri,1,2
+2024/25,4455293,2024-09-28,Alashkert Yerevan FC,FC West Armenia,0,2
+2024/25,4455294,2024-09-28,FC Pyunik Yerevan,Ararat Erewan,3,0
+2024/25,4455295,2024-09-29,FC Ararat-Armenia ,BKMA Yerevan,2,0
+2024/25,4455296,2024-09-29,FC Urartu Yerevan,FC Noah Yerevan,2,1
+2024/25,4472134,2024-10-06,FC Van,FC Pyunik Yerevan,1,3
+2024/25,4472135,2024-10-06,Ararat Erewan,FC Urartu Yerevan,0,1
+2024/25,4472136,2024-10-07,BKMA Yerevan,Alashkert Yerevan FC,1,0
+2024/25,4472137,2024-10-07,FC West Armenia,Gandzasar Kapan,2,0
+2024/25,4472133,2024-12-04,FC Noah Yerevan,FC Ararat-Armenia ,2,1
+2024/25,4472138,2024-10-16,Alashkert Yerevan FC,FC Noah Yerevan,0,6
+2024/25,4472139,2024-10-16,FC Urartu Yerevan,FC Van,3,1
+2024/25,4472140,2024-10-17,FC Shirak Gyumri,FC West Armenia,2,0
+2024/25,4472141,2024-10-18,FC Ararat-Armenia ,Ararat Erewan,3,2
+2024/25,4472142,2024-10-19,Gandzasar Kapan,BKMA Yerevan,1,6
+2024/25,4472143,2024-10-20,FC Noah Yerevan,FC Van,5,0
+2024/25,4472144,2024-10-21,FC West Armenia,FC Urartu Yerevan,2,2
+2024/25,4472145,2024-10-22,FC Shirak Gyumri,FC Ararat-Armenia ,0,3
+2024/25,4472146,2024-10-23,Gandzasar Kapan,Alashkert Yerevan FC,0,1
+2024/25,4472147,2024-10-23,BKMA Yerevan,FC Pyunik Yerevan,1,2
+2024/25,4472148,2024-10-26,FC Urartu Yerevan,Ararat Erewan,1,0
+2024/25,4472149,2024-10-27,Gandzasar Kapan,FC West Armenia,0,1
+2024/25,4472150,2024-10-27,Alashkert Yerevan FC,BKMA Yerevan,2,0
+2024/25,4472151,2024-10-28,FC Pyunik Yerevan,FC Van,1,0
+2024/25,4472152,2024-10-28,FC Ararat-Armenia ,FC Noah Yerevan,0,1
+2024/25,4484887,2024-10-31,FC West Armenia,Alashkert Yerevan FC,2,0
+2024/25,4484888,2024-10-31,FC Shirak Gyumri,Gandzasar Kapan,0,0
+2024/25,4484889,2024-11-01,FC Noah Yerevan,FC Urartu Yerevan,2,1
+2024/25,4484890,2024-11-02,Ararat Erewan,FC Pyunik Yerevan,0,2
+2024/25,4484891,2024-11-02,BKMA Yerevan,FC Ararat-Armenia ,2,4
+2024/25,4484892,2024-11-04,Alashkert Yerevan FC,FC Shirak Gyumri,1,3
+2024/25,4484893,2024-11-05,FC Van,Ararat Erewan,4,0
+2024/25,4484894,2024-11-06,FC Ararat-Armenia ,FC West Armenia,3,0
+2024/25,4484895,2024-11-06,FC Urartu Yerevan,BKMA Yerevan,4,2
+2024/25,4484896,2024-11-24,FC Pyunik Yerevan,FC Noah Yerevan,1,3
+2024/25,4484898,2024-11-09,FC West Armenia,FC Shirak Gyumri,0,0
+2024/25,4484899,2024-11-10,Ararat Erewan,FC Ararat-Armenia ,0,0
+2024/25,4484900,2024-11-10,FC Noah Yerevan,Alashkert Yerevan FC,4,0
+2024/25,4484897,2024-11-11,FC Van,FC Urartu Yerevan,3,1
+2024/25,4484901,2024-12-05,BKMA Yerevan,Gandzasar Kapan,2,1
+2024/25,4484903,2024-11-20,FC Urartu Yerevan,FC Shirak Gyumri,1,2
+2024/25,4484906,2024-11-20,FC Noah Yerevan,Ararat Erewan,4,0
+2024/25,4484902,2024-11-21,FC Ararat-Armenia ,Gandzasar Kapan,3,0
+2024/25,4484904,2024-11-21,FC Pyunik Yerevan,FC West Armenia,3,0
+2024/25,4484905,2024-11-22,FC Van,BKMA Yerevan,2,3
+2024/25,4484908,2024-11-26,FC West Armenia,FC Van,0,2
+2024/25,4484911,2024-11-27,Alashkert Yerevan FC,FC Ararat-Armenia ,2,2
+2024/25,4484907,2024-11-27,BKMA Yerevan,Ararat Erewan,1,1
+2024/25,4484910,2024-11-28,Gandzasar Kapan,FC Urartu Yerevan,0,4
+2024/25,4484909,2024-11-28,FC Shirak Gyumri,FC Pyunik Yerevan,1,0
+2024/25,4484914,2024-12-02,FC Van,FC Shirak Gyumri,1,0
+2024/25,4484913,2024-12-02,FC Pyunik Yerevan,Gandzasar Kapan,1,0
+2024/25,4484915,2024-12-03,Ararat Erewan,FC West Armenia,2,3
+2024/25,4484912,2024-12-03,FC Urartu Yerevan,Alashkert Yerevan FC,1,0
+2024/25,4484916,2025-04-09,FC Noah Yerevan,BKMA Yerevan,3,0
+2024/25,4562112,2025-02-24,FC West Armenia,FC Noah Yerevan,0,4
+2024/25,4562114,2025-02-25,Alashkert Yerevan FC,FC Pyunik Yerevan,0,2
+2024/25,4562116,2025-02-25,FC Ararat-Armenia ,FC Urartu Yerevan,1,2
+2024/25,4562108,2025-04-08,FC Shirak Gyumri,Ararat Erewan,1,3
+2024/25,4562110,2025-05-12,Gandzasar Kapan,FC Van,1,2
+2024/25,4562113,2025-03-01,FC Van,Alashkert Yerevan FC,1,1
+2024/25,4562111,2025-03-01,FC Pyunik Yerevan,FC Ararat-Armenia ,1,2
+2024/25,4562117,2025-03-02,BKMA Yerevan,FC West Armenia,0,1
+2024/25,4562115,2025-03-02,FC Noah Yerevan,FC Shirak Gyumri,4,0
+2024/25,4562109,2025-04-28,Ararat Erewan,Gandzasar Kapan,3,0
+2024/25,4574678,2025-03-08,Alashkert Yerevan FC,Ararat Erewan,0,1
+2024/25,4574679,2025-03-08,FC Shirak Gyumri,BKMA Yerevan,0,0
+2024/25,4574680,2025-03-09,FC Pyunik Yerevan,FC Urartu Yerevan,0,3
+2024/25,4574681,2025-03-10,Gandzasar Kapan,FC Noah Yerevan,0,3
+2024/25,4574682,2025-03-10,FC Ararat-Armenia ,FC Van,1,1
+2024/25,4576347,2025-03-13,Ararat Erewan,BKMA Yerevan,1,1
+2024/25,4576348,2025-03-14,FC Pyunik Yerevan,FC Shirak Gyumri,6,1
+2024/25,4576349,2025-03-15,FC Urartu Yerevan,Gandzasar Kapan,2,1
+2024/25,4576350,2025-03-15,FC Ararat-Armenia ,Alashkert Yerevan FC,3,0
+2024/25,4576351,2025-03-16,FC Van,FC West Armenia,2,0
+2024/25,4576352,2025-03-27,BKMA Yerevan,FC West Armenia,3,0
+2024/25,4576353,2025-03-27,Ararat Erewan,Gandzasar Kapan,1,1
+2024/25,4576354,2025-03-28,FC Ararat-Armenia ,FC Pyunik Yerevan,3,2
+2024/25,4576355,2025-03-29,Alashkert Yerevan FC,FC Van,2,2
+2024/25,4576356,2025-03-29,FC Shirak Gyumri,FC Noah Yerevan,1,2
+2024/25,4576357,2025-04-04,Ararat Erewan,FC Shirak Gyumri,1,2
+2024/25,4576358,2025-04-05,FC Pyunik Yerevan,Alashkert Yerevan FC,1,1
+2024/25,4576359,2025-04-05,FC Urartu Yerevan,FC Ararat-Armenia ,0,3
+2024/25,4576360,2025-04-06,FC Van,Gandzasar Kapan,2,0
+2024/25,4576361,2025-04-06,FC Noah Yerevan,FC West Armenia,5,1
+2024/25,4592937,2025-04-11,Alashkert Yerevan FC,FC Urartu Yerevan,1,1
+2024/25,4592939,2025-04-12,Gandzasar Kapan,FC Pyunik Yerevan,1,3
+2024/25,4592940,2025-04-12,FC Shirak Gyumri,FC Van,0,1
+2024/25,4592938,2025-04-13,BKMA Yerevan,FC Noah Yerevan,1,5
+2024/25,4592941,2025-04-14,FC West Armenia,Ararat Erewan,2,1
+2024/25,4592942,2025-04-18,Ararat Erewan,Alashkert Yerevan FC,3,2
+2024/25,4592943,2025-04-18,BKMA Yerevan,FC Shirak Gyumri,3,2
+2024/25,4592944,2025-04-19,FC Pyunik Yerevan,FC Urartu Yerevan,1,4
+2024/25,4592945,2025-04-20,FC Van,FC Ararat-Armenia ,2,3
+2024/25,4592946,2025-04-20,FC Noah Yerevan,Gandzasar Kapan,1,0
+2024/25,4592947,2025-04-23,FC West Armenia,FC Pyunik Yerevan,0,1
+2024/25,4592948,2025-04-25,Gandzasar Kapan,FC Ararat-Armenia ,0,4
+2024/25,4592949,2025-04-26,BKMA Yerevan,FC Van,1,1
+2024/25,4592950,2025-04-26,FC Noah Yerevan,Ararat Erewan,3,0
+2024/25,4592951,2025-04-27,FC Shirak Gyumri,FC Urartu Yerevan,1,1
+2024/25,4592952,2025-05-02,Alashkert Yerevan FC,Gandzasar Kapan,1,0
+2024/25,4592953,2025-05-03,FC Ararat-Armenia ,FC Shirak Gyumri,5,1
+2024/25,4592954,2025-05-03,FC Urartu Yerevan,FC West Armenia,8,0
+2024/25,4592955,2025-05-04,FC Van,FC Noah Yerevan,2,2
+2024/25,4592956,2025-05-04,FC Pyunik Yerevan,BKMA Yerevan,1,2
+2024/25,4607558,2025-05-08,Ararat Erewan,FC Van,2,1
+2024/25,4607559,2025-05-09,FC West Armenia,FC Ararat-Armenia ,0,3
+2024/25,4607560,2025-05-09,FC Noah Yerevan,FC Pyunik Yerevan,2,1
+2024/25,4607561,2025-05-10,FC Shirak Gyumri,Alashkert Yerevan FC,4,0
+2024/25,4607562,2025-05-11,BKMA Yerevan,FC Urartu Yerevan,0,1
+2024/25,4607563,2025-05-16,Alashkert Yerevan FC,FC West Armenia,3,0
+2024/25,4607564,2025-05-17,Gandzasar Kapan,FC Shirak Gyumri,1,0
+2024/25,4607565,2025-05-17,FC Pyunik Yerevan,Ararat Erewan,5,2
+2024/25,4607566,2025-05-18,FC Ararat-Armenia ,BKMA Yerevan,4,0
+2024/25,4607567,2025-05-18,FC Urartu Yerevan,FC Noah Yerevan,3,3
+2024/25,4607568,2025-05-22,FC West Armenia,Gandzasar Kapan,0,3
+2024/25,4607569,2025-05-22,BKMA Yerevan,Alashkert Yerevan FC,2,0
+2024/25,4607570,2025-05-23,FC Van,FC Pyunik Yerevan,3,2
+2024/25,4607571,2025-05-24,Ararat Erewan,FC Urartu Yerevan,2,4
+2024/25,4607572,2025-05-24,FC Noah Yerevan,FC Ararat-Armenia ,2,0
+2024/25,4607573,2025-05-26,Gandzasar Kapan,BKMA Yerevan,2,2
+2024/25,4607574,2025-05-27,Alashkert Yerevan FC,FC Noah Yerevan,1,0
+2024/25,4607575,2025-05-27,FC Shirak Gyumri,FC West Armenia,3,0
+2024/25,4607576,2025-05-28,FC Urartu Yerevan,FC Van,0,2
+2024/25,4607577,2025-05-28,FC Ararat-Armenia ,Ararat Erewan,6,0
+2025/26,4669274,2025-08-01,Gandzasar Kapan,Ararat Erewan,1,1
+2025/26,4669273,2025-08-02,BKMA Yerevan,FC Urartu Yerevan,1,1
+2025/26,4669272,2025-08-03,FC Noah Yerevan,FC Shirak Gyumri,4,0
+2025/26,4669275,2025-08-04,FC Van,FC Ararat-Armenia ,0,0
+2025/26,4669276,2025-08-04,Alashkert Yerevan FC,FC Pyunik Yerevan,1,2
+2025/26,4678549,2025-08-09,Ararat Erewan,FC Van,0,1
+2025/26,4678548,2025-08-09,FC Urartu Yerevan,Gandzasar Kapan,1,0
+2025/26,4678552,2025-08-11,FC Shirak Gyumri,FC Pyunik Yerevan,0,0
+2025/26,4678551,2025-09-25,FC Ararat-Armenia ,Alashkert Yerevan FC,2,1
+2025/26,4678550,2025-12-06,FC Noah Yerevan,BKMA Yerevan,2,3
+2025/26,4698958,2025-08-15,FC Van,FC Urartu Yerevan,0,2
+2025/26,4698959,2025-08-16,Alashkert Yerevan FC,Ararat Erewan,3,0
+2025/26,4698960,2025-08-16,BKMA Yerevan,FC Shirak Gyumri,2,1
+2025/26,4709640,2025-08-17,FC Noah Yerevan,Gandzasar Kapan,4,1
+2025/26,4698962,2025-11-25,FC Pyunik Yerevan,FC Ararat-Armenia ,1,0
+2025/26,4705711,2025-08-22,Ararat Erewan,FC Pyunik Yerevan,0,2
+2025/26,4705712,2025-08-22,FC Urartu Yerevan,Alashkert Yerevan FC,0,1
+2025/26,4705713,2025-08-23,BKMA Yerevan,Gandzasar Kapan,0,0
+2025/26,4705714,2025-08-24,FC Shirak Gyumri,FC Ararat-Armenia ,0,1
+2025/26,4705715,2025-09-24,FC Noah Yerevan,FC Van,2,1
+2025/26,4705716,2025-08-29,FC Van,BKMA Yerevan,0,0
+2025/26,4705717,2025-08-29,FC Pyunik Yerevan,FC Urartu Yerevan,1,2
+2025/26,4705718,2025-08-30,Gandzasar Kapan,FC Shirak Gyumri,1,1
+2025/26,4705719,2025-08-30,FC Ararat-Armenia ,Ararat Erewan,4,2
+2025/26,4705720,2025-08-31,Alashkert Yerevan FC,FC Noah Yerevan,2,0
+2025/26,4732069,2025-09-12,Gandzasar Kapan,FC Van,1,0
+2025/26,4732070,2025-09-12,FC Shirak Gyumri,Ararat Erewan,4,2
+2025/26,4732071,2025-09-13,BKMA Yerevan,Alashkert Yerevan FC,1,3
+2025/26,4732072,2025-09-14,FC Urartu Yerevan,FC Ararat-Armenia ,2,3
+2025/26,4732073,2025-09-14,FC Noah Yerevan,FC Pyunik Yerevan,3,1
+2025/26,4732074,2025-09-19,FC Van,FC Shirak Gyumri,3,2
+2025/26,4732075,2025-09-19,FC Urartu Yerevan,Ararat Erewan,6,0
+2025/26,4732076,2025-09-20,FC Pyunik Yerevan,BKMA Yerevan,2,1
+2025/26,4732077,2025-09-20,FC Ararat-Armenia ,FC Noah Yerevan,2,2
+2025/26,4732078,2025-09-21,Alashkert Yerevan FC,Gandzasar Kapan,2,0
+2025/26,4732079,2025-09-26,FC Shirak Gyumri,FC Urartu Yerevan,0,1
+2025/26,4732080,2025-09-27,Gandzasar Kapan,FC Pyunik Yerevan,0,1
+2025/26,4732081,2025-09-28,FC Noah Yerevan,Ararat Erewan,2,0
+2025/26,4732082,2025-09-29,FC Van,Alashkert Yerevan FC,1,2
+2025/26,4732083,2025-09-29,BKMA Yerevan,FC Ararat-Armenia ,2,2
+2025/26,4741692,2025-10-03,Alashkert Yerevan FC,FC Shirak Gyumri,1,1
+2025/26,4741693,2025-10-04,FC Pyunik Yerevan,FC Van,5,1
+2025/26,4741694,2025-10-04,Ararat Erewan,BKMA Yerevan,2,2
+2025/26,4741695,2025-10-05,FC Ararat-Armenia ,Gandzasar Kapan,1,0
+2025/26,4741696,2025-10-05,FC Urartu Yerevan,FC Noah Yerevan,0,0
+2025/26,4741699,2025-10-17,FC Shirak Gyumri,Alashkert Yerevan FC,1,2
+2025/26,4741698,2025-10-18,FC Van,FC Pyunik Yerevan,2,1
+2025/26,4741700,2025-10-18,FC Noah Yerevan,FC Urartu Yerevan,0,0
+2025/26,4741701,2025-10-19,Gandzasar Kapan,FC Ararat-Armenia ,0,1
+2025/26,4741697,2025-10-19,BKMA Yerevan,Ararat Erewan,4,0
+2025/26,4741702,2025-10-24,Alashkert Yerevan FC,FC Van,1,0
+2025/26,4741703,2025-10-24,FC Urartu Yerevan,FC Shirak Gyumri,5,0
+2025/26,4741704,2025-10-25,FC Pyunik Yerevan,Gandzasar Kapan,2,0
+2025/26,4741705,2025-10-25,FC Ararat-Armenia ,BKMA Yerevan,2,1
+2025/26,4741706,2025-10-27,Ararat Erewan,FC Noah Yerevan,0,3
+2025/26,4761107,2025-11-01,FC Noah Yerevan,FC Ararat-Armenia ,1,2
+2025/26,4761108,2025-11-02,BKMA Yerevan,FC Pyunik Yerevan,1,2
+2025/26,4761109,2025-11-02,FC Shirak Gyumri,FC Van,2,3
+2025/26,4761110,2025-11-03,Gandzasar Kapan,Alashkert Yerevan FC,1,0
+2025/26,4761111,2025-11-03,Ararat Erewan,FC Urartu Yerevan,0,1
+2025/26,4761113,2025-11-08,Alashkert Yerevan FC,BKMA Yerevan,2,0
+2025/26,4761114,2025-11-08,FC Ararat-Armenia ,FC Urartu Yerevan,1,1
+2025/26,4761115,2025-11-09,FC Van,Gandzasar Kapan,2,1
+2025/26,4761116,2025-11-09,Ararat Erewan,FC Shirak Gyumri,0,0
+2025/26,4761112,2026-05-23,FC Pyunik Yerevan,FC Noah Yerevan,0,0
+2025/26,4761117,2025-11-21,Ararat Erewan,FC Ararat-Armenia ,1,2
+2025/26,4761118,2025-11-21,FC Urartu Yerevan,FC Pyunik Yerevan,1,1
+2025/26,4761119,2025-11-22,FC Shirak Gyumri,Gandzasar Kapan,1,0
+2025/26,4761120,2025-11-22,FC Noah Yerevan,Alashkert Yerevan FC,2,2
+2025/26,4761121,2025-11-23,FC Van,BKMA Yerevan,3,2
+2025/26,4761122,2025-11-28,Gandzasar Kapan,BKMA Yerevan,0,0
+2025/26,4761123,2025-11-29,Alashkert Yerevan FC,FC Urartu Yerevan,0,2
+2025/26,4761125,2025-11-30,FC Pyunik Yerevan,Ararat Erewan,2,0
+2025/26,4761124,2025-12-01,FC Ararat-Armenia ,FC Shirak Gyumri,4,1
+2025/26,4761126,2025-12-02,FC Van,FC Noah Yerevan,0,0
+2025/26,4828970,2026-04-11,Ararat Erewan,Alashkert Yerevan FC,2,3
+2025/26,4828972,2026-04-16,FC Shirak Gyumri,BKMA Yerevan,1,1
+2025/26,4828971,2026-04-26,FC Urartu Yerevan,FC Van,2,0
+2025/26,4828973,2026-05-06,FC Ararat-Armenia ,FC Pyunik Yerevan,1,0
+2025/26,4828974,2026-05-06,Gandzasar Kapan,FC Noah Yerevan,1,4
+2025/26,4828975,2026-03-06,Gandzasar Kapan,FC Urartu Yerevan,2,2
+2025/26,4828976,2026-03-07,FC Van,Ararat Erewan,1,2
+2025/26,4828977,2026-03-07,Alashkert Yerevan FC,FC Ararat-Armenia ,1,0
+2025/26,4828979,2026-03-08,BKMA Yerevan,FC Noah Yerevan,0,2
+2025/26,4828978,2026-03-09,FC Pyunik Yerevan,FC Shirak Gyumri,3,0
+2025/26,4840869,2026-03-14,Ararat Erewan,Gandzasar Kapan,0,2
+2025/26,4840870,2026-03-15,FC Pyunik Yerevan,Alashkert Yerevan FC,1,0
+2025/26,4840871,2026-03-15,FC Urartu Yerevan,BKMA Yerevan,4,1
+2025/26,4840872,2026-03-16,FC Ararat-Armenia ,FC Van,3,0
+2025/26,4840873,2026-03-16,FC Shirak Gyumri,FC Noah Yerevan,0,2
+2025/26,4840874,2026-03-20,FC Van,FC Ararat-Armenia ,2,2
+2025/26,4840875,2026-03-20,BKMA Yerevan,FC Urartu Yerevan,0,1
+2025/26,4840876,2026-03-21,Alashkert Yerevan FC,FC Pyunik Yerevan,0,1
+2025/26,4840877,2026-03-21,Gandzasar Kapan,Ararat Erewan,2,1
+2025/26,4840878,2026-03-22,FC Noah Yerevan,FC Shirak Gyumri,3,0
+2025/26,4858875,2026-04-04,Ararat Erewan,FC Van,1,2
+2025/26,4858876,2026-04-05,FC Noah Yerevan,BKMA Yerevan,2,0
+2025/26,4858877,2026-04-05,FC Urartu Yerevan,Gandzasar Kapan,4,2
+2025/26,4858878,2026-04-06,FC Shirak Gyumri,FC Pyunik Yerevan,0,1
+2025/26,4858879,2026-04-06,FC Ararat-Armenia ,Alashkert Yerevan FC,1,1
+2025/26,4858880,2026-04-10,FC Van,FC Urartu Yerevan,1,2
+2025/26,4858881,2026-04-10,Gandzasar Kapan,FC Noah Yerevan,0,3
+2025/26,4858883,2026-04-11,FC Pyunik Yerevan,FC Ararat-Armenia ,0,2
+2025/26,4858884,2026-04-12,BKMA Yerevan,FC Shirak Gyumri,0,0
+2025/26,4858882,2026-04-14,Alashkert Yerevan FC,Ararat Erewan,2,0
+2025/26,4858885,2026-04-18,Ararat Erewan,FC Pyunik Yerevan,1,0
+2025/26,4858886,2026-04-19,BKMA Yerevan,Gandzasar Kapan,1,1
+2025/26,4858887,2026-04-19,FC Urartu Yerevan,Alashkert Yerevan FC,1,3
+2025/26,4858888,2026-04-20,FC Noah Yerevan,FC Van,2,0
+2025/26,4858889,2026-04-20,FC Shirak Gyumri,FC Ararat-Armenia ,0,4
+2025/26,4858890,2026-04-23,FC Van,BKMA Yerevan,1,2
+2025/26,4858891,2026-04-23,FC Pyunik Yerevan,FC Urartu Yerevan,2,1
+2025/26,4858892,2026-04-25,Alashkert Yerevan FC,FC Noah Yerevan,1,1
+2025/26,4858893,2026-04-25,FC Ararat-Armenia ,Ararat Erewan,4,0
+2025/26,4858894,2026-04-26,Gandzasar Kapan,FC Shirak Gyumri,3,2
+2025/26,4872131,2026-05-01,FC Shirak Gyumri,Ararat Erewan,0,2
+2025/26,4872132,2026-05-02,BKMA Yerevan,Alashkert Yerevan FC,2,2
+2025/26,4872133,2026-05-02,Gandzasar Kapan,FC Van,0,1
+2025/26,4872134,2026-05-03,FC Noah Yerevan,FC Pyunik Yerevan,0,0
+2025/26,4872135,2026-05-03,FC Urartu Yerevan,FC Ararat-Armenia ,0,2
+2025/26,4872136,2026-05-08,FC Van,FC Shirak Gyumri,1,0
+2025/26,4872137,2026-05-09,Alashkert Yerevan FC,Gandzasar Kapan,3,1
+2025/26,4872138,2026-05-09,FC Pyunik Yerevan,BKMA Yerevan,2,0
+2025/26,4872139,2026-05-10,Ararat Erewan,FC Urartu Yerevan,0,1
+2025/26,4872140,2026-05-10,FC Ararat-Armenia ,FC Noah Yerevan,0,4
+2025/26,4884211,2026-05-16,FC Van,Alashkert Yerevan FC,0,1
+2025/26,4884212,2026-05-17,BKMA Yerevan,FC Ararat-Armenia ,2,3
+2025/26,4884213,2026-05-18,FC Shirak Gyumri,FC Urartu Yerevan,0,0
+2025/26,4884214,2026-05-18,Gandzasar Kapan,FC Pyunik Yerevan,0,2
+2025/26,4884215,2026-05-19,FC Noah Yerevan,Ararat Erewan,8,3
+2025/26,4887089,2026-05-26,Alashkert Yerevan FC,FC Shirak Gyumri,2,0
+2025/26,4887090,2026-05-26,Ararat Erewan,BKMA Yerevan,1,1
+2025/26,4887091,2026-05-27,FC Ararat-Armenia ,Gandzasar Kapan,1,0
+2025/26,4887092,2026-05-27,FC Pyunik Yerevan,FC Van,2,1
+2025/26,4887093,2026-05-27,FC Urartu Yerevan,FC Noah Yerevan,0,5

@@ -623,7 +623,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,1,Slovan,10,1,1,0,1,0,0,0,meio
 1993/94,1,Beltinci,11,0,1,0,0,1,1,2,meio
 1993/94,1,Izola,12,0,1,0,0,1,1,2,meio
-1993/94,1,Maribor,13,0,1,0,0,1,0,1,rebaixamento
+1993/94,1,Maribor,13,0,1,0,0,1,0,1,meio
 1993/94,1,Rudar Velenje,14,0,1,0,0,1,0,1,meio
 1993/94,1,NK Primorje,15,0,1,0,0,1,0,3,rebaixamento
 1993/94,1,Krka,16,0,1,0,0,1,0,5,rebaixamento
@@ -639,7 +639,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,2,Izola,10,1,2,0,1,1,2,3,meio
 1993/94,2,Beltinci,11,1,2,0,1,1,1,2,meio
 1993/94,2,Maribor,12,1,2,0,1,1,0,1,meio
-1993/94,2,Slovan,13,1,2,0,1,1,0,1,rebaixamento
+1993/94,2,Slovan,13,1,2,0,1,1,0,1,meio
 1993/94,2,Dekani,14,1,2,0,1,1,0,2,meio
 1993/94,2,Rudar Velenje,15,0,2,0,0,2,1,3,rebaixamento
 1993/94,2,Krka,16,0,2,0,0,2,1,7,rebaixamento
@@ -655,7 +655,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,3,Svoboda Ljubljana,10,3,3,1,1,1,2,6,meio
 1993/94,3,Izola,11,2,3,0,2,1,3,4,meio
 1993/94,3,Slovan,12,2,3,0,2,1,1,2,meio
-1993/94,3,Dekani,13,2,3,0,2,1,1,3,rebaixamento
+1993/94,3,Dekani,13,2,3,0,2,1,1,3,meio
 1993/94,3,Beltinci,14,1,3,0,1,2,1,7,meio
 1993/94,3,Rudar Velenje,15,0,3,0,0,3,1,5,rebaixamento
 1993/94,3,Krka,16,0,3,0,0,3,2,10,rebaixamento
@@ -671,7 +671,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,4,NK Primorje,10,3,4,1,1,2,6,8,meio
 1993/94,4,Dekani,11,3,4,0,3,1,1,3,meio
 1993/94,4,Svoboda Ljubljana,12,3,4,1,1,2,3,8,meio
-1993/94,4,Slovan,13,2,4,0,2,2,3,7,rebaixamento
+1993/94,4,Slovan,13,2,4,0,2,2,3,7,meio
 1993/94,4,Rudar Velenje,14,1,4,0,1,3,3,7,meio
 1993/94,4,Beltinci,15,1,4,0,1,3,1,10,rebaixamento
 1993/94,4,Krka,16,0,4,0,0,4,2,12,rebaixamento
@@ -687,7 +687,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,5,NK Primorje,10,3,5,1,1,3,7,11,meio
 1993/94,5,Dekani,11,3,5,0,3,2,3,8,meio
 1993/94,5,Svoboda Ljubljana,12,3,5,1,1,3,4,10,meio
-1993/94,5,Beltinci,13,3,5,1,1,3,3,11,rebaixamento
+1993/94,5,Beltinci,13,3,5,1,1,3,3,11,meio
 1993/94,5,Slovan,14,2,5,0,2,3,6,11,meio
 1993/94,5,Krka,15,1,5,0,1,4,3,13,rebaixamento
 1993/94,5,Rudar Velenje,16,1,5,0,1,4,4,16,rebaixamento
@@ -703,7 +703,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,6,Svoboda Ljubljana,10,4,6,1,2,3,5,11,meio
 1993/94,6,NK Primorje,11,3,6,1,1,4,8,13,meio
 1993/94,6,Dekani,12,3,6,0,3,3,3,10,meio
-1993/94,6,Beltinci,13,3,6,1,1,4,4,15,rebaixamento
+1993/94,6,Beltinci,13,3,6,1,1,4,4,15,meio
 1993/94,6,Slovan,14,2,6,0,2,4,6,14,meio
 1993/94,6,Rudar Velenje,15,2,6,0,2,4,5,17,rebaixamento
 1993/94,6,Krka,16,1,6,0,1,5,3,14,rebaixamento
@@ -719,7 +719,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,7,Svoboda Ljubljana,10,5,7,1,3,3,5,11,meio
 1993/94,7,Beltinci,11,5,7,2,1,4,6,15,meio
 1993/94,7,NK Primorje,12,4,7,1,2,4,8,13,meio
-1993/94,7,Dekani,13,3,7,0,3,4,3,11,rebaixamento
+1993/94,7,Dekani,13,3,7,0,3,4,3,11,meio
 1993/94,7,Slovan,14,2,7,0,2,5,7,16,meio
 1993/94,7,Rudar Velenje,15,2,7,0,2,5,5,19,rebaixamento
 1993/94,7,Krka,16,1,7,0,1,6,3,15,rebaixamento
@@ -735,7 +735,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,8,Beltinci,10,7,8,3,1,4,9,16,meio
 1993/94,8,Ljubljana,11,5,8,2,1,5,6,13,meio
 1993/94,8,NK Primorje,12,4,8,1,2,5,9,16,meio
-1993/94,8,Slovan,13,4,8,1,2,5,9,17,rebaixamento
+1993/94,8,Slovan,13,4,8,1,2,5,9,17,meio
 1993/94,8,Dekani,14,3,8,0,3,5,4,13,meio
 1993/94,8,Rudar Velenje,15,2,8,0,2,6,6,22,rebaixamento
 1993/94,8,Krka,16,1,8,0,1,7,3,16,rebaixamento
@@ -751,7 +751,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,9,Svoboda Ljubljana,10,9,9,3,3,3,8,12,meio
 1993/94,9,Ljubljana,11,5,9,2,1,6,6,18,meio
 1993/94,9,NK Primorje,12,4,9,1,2,6,10,19,meio
-1993/94,9,Slovan,13,4,9,1,2,6,10,19,rebaixamento
+1993/94,9,Slovan,13,4,9,1,2,6,10,19,meio
 1993/94,9,Rudar Velenje,14,4,9,1,2,6,9,23,meio
 1993/94,9,Dekani,15,3,9,0,3,6,5,15,rebaixamento
 1993/94,9,Krka,16,1,9,0,1,8,3,19,rebaixamento
@@ -767,7 +767,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,10,Svoboda Ljubljana,10,9,10,3,3,4,8,15,meio
 1993/94,10,Ljubljana,11,7,10,3,1,6,9,18,meio
 1993/94,10,Rudar Velenje,12,6,10,2,2,6,10,23,meio
-1993/94,10,NK Primorje,13,4,10,1,2,7,12,22,rebaixamento
+1993/94,10,NK Primorje,13,4,10,1,2,7,12,22,meio
 1993/94,10,Dekani,14,4,10,0,4,6,6,16,meio
 1993/94,10,Slovan,15,4,10,1,2,7,10,22,rebaixamento
 1993/94,10,Krka,16,1,10,0,1,9,3,20,rebaixamento
@@ -783,7 +783,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,11,Svoboda Ljubljana,10,11,11,4,3,4,10,15,meio
 1993/94,11,Rudar Velenje,11,7,11,2,3,6,11,24,meio
 1993/94,11,Ljubljana,12,7,11,3,1,7,9,22,meio
-1993/94,11,NK Primorje,13,6,11,2,2,7,14,22,rebaixamento
+1993/94,11,NK Primorje,13,6,11,2,2,7,14,22,meio
 1993/94,11,Dekani,14,5,11,0,5,6,7,17,meio
 1993/94,11,Slovan,15,4,11,1,2,8,10,24,rebaixamento
 1993/94,11,Krka,16,1,11,0,1,10,3,22,rebaixamento
@@ -799,7 +799,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,12,Svoboda Ljubljana,10,11,12,4,3,5,11,17,meio
 1993/94,12,Ljubljana,11,9,12,4,1,7,13,23,meio
 1993/94,12,Dekani,12,7,12,1,5,6,8,17,meio
-1993/94,12,Rudar Velenje,13,7,12,2,3,7,12,28,rebaixamento
+1993/94,12,Rudar Velenje,13,7,12,2,3,7,12,28,meio
 1993/94,12,NK Primorje,14,6,12,2,2,8,14,23,meio
 1993/94,12,Slovan,15,4,12,1,2,9,10,26,rebaixamento
 1993/94,12,Krka,16,1,12,0,1,11,4,24,rebaixamento
@@ -815,7 +815,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,13,Svoboda Ljubljana,10,12,13,4,4,5,11,17,meio
 1993/94,13,Ljubljana,11,9,13,4,1,8,14,25,meio
 1993/94,13,Rudar Velenje,12,9,13,3,3,7,15,28,meio
-1993/94,13,NK Primorje,13,8,13,3,2,8,16,24,rebaixamento
+1993/94,13,NK Primorje,13,8,13,3,2,8,16,24,meio
 1993/94,13,Dekani,14,7,13,1,5,7,8,18,meio
 1993/94,13,Slovan,15,4,13,1,2,10,10,29,rebaixamento
 1993/94,13,Krka,16,3,13,1,1,11,5,24,rebaixamento
@@ -831,7 +831,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,14,Svoboda Ljubljana,10,12,14,4,4,6,11,19,meio
 1993/94,14,Ljubljana,11,10,14,4,2,8,14,25,meio
 1993/94,14,Rudar Velenje,12,9,14,3,3,8,15,30,meio
-1993/94,14,NK Primorje,13,8,14,3,2,9,17,28,rebaixamento
+1993/94,14,NK Primorje,13,8,14,3,2,9,17,28,meio
 1993/94,14,Dekani,14,7,14,1,5,8,8,25,meio
 1993/94,14,Slovan,15,6,14,2,2,10,14,30,rebaixamento
 1993/94,14,Krka,16,4,14,1,2,11,5,24,rebaixamento
@@ -847,7 +847,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,15,Svoboda Ljubljana,10,14,15,5,4,6,14,19,meio
 1993/94,15,Ljubljana,11,11,15,4,3,8,15,26,meio
 1993/94,15,Rudar Velenje,12,10,15,3,4,8,16,31,meio
-1993/94,15,NK Primorje,13,8,15,3,2,10,17,29,rebaixamento
+1993/94,15,NK Primorje,13,8,15,3,2,10,17,29,meio
 1993/94,15,Dekani,14,8,15,1,6,8,9,26,meio
 1993/94,15,Slovan,15,7,15,2,3,10,15,31,rebaixamento
 1993/94,15,Krka,16,5,15,1,3,11,6,25,rebaixamento
@@ -863,7 +863,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,16,Svoboda Ljubljana,10,14,16,5,4,7,14,21,meio
 1993/94,16,Ljubljana,11,11,16,4,3,9,16,29,meio
 1993/94,16,Rudar Velenje,12,11,16,3,5,8,16,31,meio
-1993/94,16,NK Primorje,13,9,16,3,3,10,17,29,rebaixamento
+1993/94,16,NK Primorje,13,9,16,3,3,10,17,29,meio
 1993/94,16,Slovan,14,9,16,3,3,10,17,31,meio
 1993/94,16,Dekani,15,8,16,1,6,9,9,28,rebaixamento
 1993/94,16,Krka,16,5,16,1,3,12,6,27,rebaixamento
@@ -879,7 +879,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,17,Svoboda Ljubljana,10,14,17,5,4,8,14,24,meio
 1993/94,17,Rudar Velenje,11,13,17,4,5,8,18,31,meio
 1993/94,17,Ljubljana,12,12,17,4,4,9,17,30,meio
-1993/94,17,NK Primorje,13,10,17,3,4,10,17,29,rebaixamento
+1993/94,17,NK Primorje,13,10,17,3,4,10,17,29,meio
 1993/94,17,Slovan,14,10,17,3,4,10,18,32,meio
 1993/94,17,Dekani,15,8,17,1,6,10,9,30,rebaixamento
 1993/94,17,Krka,16,5,17,1,3,13,6,30,rebaixamento
@@ -895,7 +895,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,18,Rudar Velenje,10,14,18,4,6,8,19,32,meio
 1993/94,18,Svoboda Ljubljana,11,14,18,5,4,9,16,29,meio
 1993/94,18,Ljubljana,12,13,18,4,5,9,17,30,meio
-1993/94,18,NK Primorje,13,11,18,3,5,10,19,31,rebaixamento
+1993/94,18,NK Primorje,13,11,18,3,5,10,19,31,meio
 1993/94,18,Slovan,14,11,18,3,5,10,18,32,meio
 1993/94,18,Dekani,15,8,18,1,6,11,9,32,rebaixamento
 1993/94,18,Krka,16,6,18,1,4,13,6,30,rebaixamento
@@ -911,7 +911,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,19,Rudar Velenje,10,15,19,4,7,8,21,34,meio
 1993/94,19,Svoboda Ljubljana,11,15,19,5,5,9,18,31,meio
 1993/94,19,Ljubljana,12,13,19,4,5,10,17,33,meio
-1993/94,19,NK Primorje,13,11,19,3,5,11,19,35,rebaixamento
+1993/94,19,NK Primorje,13,11,19,3,5,11,19,35,meio
 1993/94,19,Slovan,14,11,19,3,5,11,18,36,meio
 1993/94,19,Dekani,15,8,19,1,6,12,9,34,rebaixamento
 1993/94,19,Krka,16,7,19,1,5,13,7,31,rebaixamento
@@ -927,7 +927,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,20,Rudar Velenje,10,15,20,4,7,9,21,36,meio
 1993/94,20,Svoboda Ljubljana,11,15,20,5,5,10,18,37,meio
 1993/94,20,Ljubljana,12,14,20,4,6,10,17,33,meio
-1993/94,20,NK Primorje,13,13,20,4,5,11,21,35,rebaixamento
+1993/94,20,NK Primorje,13,13,20,4,5,11,21,35,meio
 1993/94,20,Slovan,14,12,20,3,6,11,19,37,meio
 1993/94,20,Dekani,15,10,20,2,6,12,10,34,rebaixamento
 1993/94,20,Krka,16,8,20,1,6,13,8,32,rebaixamento
@@ -943,7 +943,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,21,Svoboda Ljubljana,10,17,21,6,5,10,19,37,meio
 1993/94,21,Rudar Velenje,11,15,21,4,7,10,21,37,meio
 1993/94,21,Ljubljana,12,14,21,4,6,11,17,35,meio
-1993/94,21,NK Primorje,13,13,21,4,5,12,22,37,rebaixamento
+1993/94,21,NK Primorje,13,13,21,4,5,12,22,37,meio
 1993/94,21,Slovan,14,13,21,3,7,11,22,40,meio
 1993/94,21,Dekani,15,10,21,2,6,13,10,37,rebaixamento
 1993/94,21,Krka,16,8,21,1,6,14,8,37,rebaixamento
@@ -959,7 +959,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,22,Rudar Velenje,10,17,22,5,7,10,24,38,meio
 1993/94,22,Svoboda Ljubljana,11,17,22,6,5,11,20,43,meio
 1993/94,22,Ljubljana,12,16,22,5,6,11,18,35,meio
-1993/94,22,NK Primorje,13,15,22,5,5,12,28,38,rebaixamento
+1993/94,22,NK Primorje,13,15,22,5,5,12,28,38,meio
 1993/94,22,Slovan,14,13,22,3,7,12,23,42,meio
 1993/94,22,Dekani,15,12,22,3,6,13,13,38,rebaixamento
 1993/94,22,Krka,16,8,22,1,6,15,8,43,rebaixamento
@@ -975,7 +975,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,23,Rudar Velenje,10,19,23,6,7,10,25,38,meio
 1993/94,23,Svoboda Ljubljana,11,19,23,7,5,11,22,43,meio
 1993/94,23,Ljubljana,12,16,23,5,6,12,20,38,meio
-1993/94,23,NK Primorje,13,15,23,5,5,13,29,45,rebaixamento
+1993/94,23,NK Primorje,13,15,23,5,5,13,29,45,meio
 1993/94,23,Slovan,14,13,23,3,7,13,23,46,meio
 1993/94,23,Dekani,15,12,23,3,6,14,13,42,rebaixamento
 1993/94,23,Krka,16,8,23,1,6,16,8,45,rebaixamento
@@ -991,7 +991,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,24,Rudar Velenje,10,19,24,6,7,11,25,41,meio
 1993/94,24,Svoboda Ljubljana,11,19,24,7,5,12,22,46,meio
 1993/94,24,NK Primorje,12,17,24,6,5,13,32,45,meio
-1993/94,24,Ljubljana,13,17,24,5,7,12,21,39,rebaixamento
+1993/94,24,Ljubljana,13,17,24,5,7,12,21,39,meio
 1993/94,24,Slovan,14,15,24,4,7,13,25,47,meio
 1993/94,24,Dekani,15,14,24,4,6,14,16,42,rebaixamento
 1993/94,24,Krka,16,8,24,1,6,17,8,48,rebaixamento
@@ -1007,7 +1007,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,25,Rudar Velenje,10,21,25,7,7,11,28,41,meio
 1993/94,25,NK Primorje,11,19,25,7,5,13,37,46,meio
 1993/94,25,Ljubljana,12,19,25,6,7,12,24,40,meio
-1993/94,25,Svoboda Ljubljana,13,19,25,7,5,13,23,49,rebaixamento
+1993/94,25,Svoboda Ljubljana,13,19,25,7,5,13,23,49,meio
 1993/94,25,Dekani,14,15,25,4,7,14,16,42,meio
 1993/94,25,Slovan,15,15,25,4,7,14,25,58,rebaixamento
 1993/94,25,Krka,16,8,25,1,6,18,8,51,rebaixamento
@@ -1023,7 +1023,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,26,Rudar Velenje,10,21,26,7,7,12,28,43,meio
 1993/94,26,Ljubljana,11,21,26,7,7,12,25,40,meio
 1993/94,26,Svoboda Ljubljana,12,21,26,8,5,13,26,51,meio
-1993/94,26,NK Primorje,13,20,26,7,6,13,38,47,rebaixamento
+1993/94,26,NK Primorje,13,20,26,7,6,13,38,47,meio
 1993/94,26,Dekani,14,17,26,5,7,14,18,42,meio
 1993/94,26,Slovan,15,15,26,4,7,15,27,61,rebaixamento
 1993/94,26,Krka,16,9,26,1,7,18,9,52,rebaixamento
@@ -1039,7 +1039,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,27,Rudar Velenje,10,23,27,8,7,12,30,44,meio
 1993/94,27,NK Primorje,11,22,27,8,6,13,42,49,meio
 1993/94,27,Ljubljana,12,21,27,7,7,13,26,42,meio
-1993/94,27,Svoboda Ljubljana,13,21,27,8,5,14,26,53,rebaixamento
+1993/94,27,Svoboda Ljubljana,13,21,27,8,5,14,26,53,meio
 1993/94,27,Dekani,14,17,27,5,7,15,20,46,meio
 1993/94,27,Slovan,15,15,27,4,7,16,28,64,rebaixamento
 1993/94,27,Krka,16,11,27,2,7,18,13,53,rebaixamento
@@ -1055,7 +1055,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,28,Rudar Velenje,10,25,28,9,7,12,32,44,meio
 1993/94,28,NK Primorje,11,23,28,8,7,13,42,49,meio
 1993/94,28,Ljubljana,12,22,28,7,8,13,26,42,meio
-1993/94,28,Svoboda Ljubljana,13,21,28,8,5,15,28,56,rebaixamento
+1993/94,28,Svoboda Ljubljana,13,21,28,8,5,15,28,56,meio
 1993/94,28,Dekani,14,19,28,6,7,15,22,47,meio
 1993/94,28,Slovan,15,15,28,4,7,17,28,66,rebaixamento
 1993/94,28,Krka,16,11,28,2,7,19,14,55,rebaixamento
@@ -1071,7 +1071,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,29,Izola,10,25,29,9,7,13,45,51,meio
 1993/94,29,NK Primorje,11,24,29,8,8,13,46,53,meio
 1993/94,29,Ljubljana,12,23,29,7,9,13,26,42,meio
-1993/94,29,Dekani,13,21,29,7,7,15,23,47,rebaixamento
+1993/94,29,Dekani,13,21,29,7,7,15,23,47,meio
 1993/94,29,Svoboda Ljubljana,14,21,29,8,5,16,29,58,meio
 1993/94,29,Slovan,15,16,29,4,8,17,32,70,rebaixamento
 1993/94,29,Krka,16,12,29,2,8,19,14,55,rebaixamento
@@ -1087,7 +1087,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1993/94,30,Izola,10,26,30,9,8,13,45,51,meio
 1993/94,30,Ljubljana,11,25,30,8,9,13,29,44,meio
 1993/94,30,NK Primorje,12,24,30,8,8,14,46,55,meio
-1993/94,30,Svoboda Ljubljana,13,23,30,9,5,16,31,59,rebaixamento
+1993/94,30,Svoboda Ljubljana,13,23,30,9,5,16,31,59,meio
 1993/94,30,Dekani,14,21,30,7,7,16,25,50,meio
 1993/94,30,Slovan,15,18,30,5,8,17,35,70,rebaixamento
 1993/94,30,Krka,16,12,30,2,8,20,14,58,rebaixamento
@@ -4243,7 +4243,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,1,Koper,6,3,1,1,0,0,1,0,meio
 2003/04,1,Šmartno ob Paki,7,0,1,0,0,1,2,3,meio
 2003/04,1,ND Gorica,8,0,1,0,0,1,1,2,meio
-2003/04,1,Ljubljana,9,0,1,0,0,1,0,1,rebaixamento
+2003/04,1,Ljubljana,9,0,1,0,0,1,0,1,meio
 2003/04,1,Dravograd,10,0,1,0,0,1,1,3,meio
 2003/04,1,Drava Ptuj,11,0,1,0,0,1,0,2,meio
 2003/04,1,Maribor,12,0,1,0,0,1,1,6,rebaixamento
@@ -4255,7 +4255,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,2,ND Gorica,6,3,2,1,0,1,4,3,meio
 2003/04,2,Domžale,7,3,2,1,0,1,2,3,meio
 2003/04,2,Dravograd,8,3,2,1,0,1,2,3,meio
-2003/04,2,Maribor,9,3,2,1,0,1,5,7,rebaixamento
+2003/04,2,Maribor,9,3,2,1,0,1,5,7,meio
 2003/04,2,Šmartno ob Paki,10,0,2,0,0,2,3,6,meio
 2003/04,2,Drava Ptuj,11,0,2,0,0,2,1,6,meio
 2003/04,2,Ljubljana,12,0,2,0,0,2,0,5,rebaixamento
@@ -4267,7 +4267,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,3,NK Mura,6,4,3,1,1,1,7,6,meio
 2003/04,3,ND Gorica,7,4,3,1,1,1,6,5,meio
 2003/04,3,Šmartno ob Paki,8,3,3,1,0,2,6,7,meio
-2003/04,3,Drava Ptuj,9,3,3,1,0,2,4,7,rebaixamento
+2003/04,3,Drava Ptuj,9,3,3,1,0,2,4,7,meio
 2003/04,3,Dravograd,10,3,3,1,0,2,3,6,meio
 2003/04,3,Domžale,11,3,3,1,0,2,2,9,meio
 2003/04,3,Ljubljana,12,0,3,0,0,3,1,8,rebaixamento
@@ -4279,7 +4279,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,4,ND Gorica,6,7,4,2,1,1,11,5,meio
 2003/04,4,Domžale,7,6,4,2,0,2,4,10,meio
 2003/04,4,NK Mura,8,4,4,1,1,2,7,10,meio
-2003/04,4,Šmartno ob Paki,9,3,4,1,0,3,7,9,rebaixamento
+2003/04,4,Šmartno ob Paki,9,3,4,1,0,3,7,9,meio
 2003/04,4,Dravograd,10,3,4,1,0,3,3,7,meio
 2003/04,4,Drava Ptuj,11,3,4,1,0,3,5,10,meio
 2003/04,4,Ljubljana,12,0,4,0,0,4,1,13,rebaixamento
@@ -4291,7 +4291,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,5,Olimpija Ljubljana (1945),6,7,5,2,1,2,12,7,meio
 2003/04,5,NK Mura,7,7,5,2,1,2,10,12,meio
 2003/04,5,Domžale,8,6,5,2,0,3,4,13,meio
-2003/04,5,Šmartno ob Paki,9,4,5,1,1,3,7,9,rebaixamento
+2003/04,5,Šmartno ob Paki,9,4,5,1,1,3,7,9,meio
 2003/04,5,Dravograd,10,4,5,1,1,3,5,9,meio
 2003/04,5,Drava Ptuj,11,3,5,1,0,4,7,13,meio
 2003/04,5,Ljubljana,12,3,5,1,0,4,4,13,rebaixamento
@@ -4303,7 +4303,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,6,Olimpija Ljubljana (1945),6,10,6,3,1,2,13,7,meio
 2003/04,6,Šmartno ob Paki,7,7,6,2,1,3,11,10,meio
 2003/04,6,NK Mura,8,7,6,2,1,3,10,13,meio
-2003/04,6,Domžale,9,6,6,2,0,4,4,16,rebaixamento
+2003/04,6,Domžale,9,6,6,2,0,4,4,16,meio
 2003/04,6,Dravograd,10,4,6,1,1,4,6,13,meio
 2003/04,6,Drava Ptuj,11,3,6,1,0,5,7,14,meio
 2003/04,6,Ljubljana,12,3,6,1,0,5,5,15,rebaixamento
@@ -4315,7 +4315,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,7,Celje,6,11,7,3,2,2,12,12,meio
 2003/04,7,Šmartno ob Paki,7,10,7,3,1,3,13,10,meio
 2003/04,7,Dravograd,8,7,7,2,1,4,9,14,meio
-2003/04,7,NK Mura,9,7,7,2,1,4,10,17,rebaixamento
+2003/04,7,NK Mura,9,7,7,2,1,4,10,17,meio
 2003/04,7,Domžale,10,6,7,2,0,5,4,17,meio
 2003/04,7,Drava Ptuj,11,3,7,1,0,6,9,18,meio
 2003/04,7,Ljubljana,12,3,7,1,0,6,6,18,rebaixamento
@@ -4327,7 +4327,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,8,Celje,6,14,8,4,2,2,15,13,meio
 2003/04,8,Šmartno ob Paki,7,10,8,3,1,4,14,13,meio
 2003/04,8,NK Mura,8,10,8,3,1,4,13,18,meio
-2003/04,8,Domžale,9,9,8,3,0,5,9,18,rebaixamento
+2003/04,8,Domžale,9,9,8,3,0,5,9,18,meio
 2003/04,8,Dravograd,10,7,8,2,1,5,10,19,meio
 2003/04,8,Drava Ptuj,11,4,8,1,1,6,10,19,meio
 2003/04,8,Ljubljana,12,3,8,1,0,7,7,21,rebaixamento
@@ -4339,7 +4339,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,9,Olimpija Ljubljana (1945),6,15,9,4,3,2,16,9,meio
 2003/04,9,NK Mura,7,13,9,4,1,4,17,18,meio
 2003/04,9,Šmartno ob Paki,8,11,9,3,2,4,15,14,meio
-2003/04,9,Domžale,9,9,9,3,0,6,10,23,rebaixamento
+2003/04,9,Domžale,9,9,9,3,0,6,10,23,meio
 2003/04,9,Dravograd,10,7,9,2,1,6,10,20,meio
 2003/04,9,Drava Ptuj,11,5,9,1,2,6,10,19,meio
 2003/04,9,Ljubljana,12,3,9,1,0,8,7,25,rebaixamento
@@ -4351,7 +4351,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,10,Olimpija Ljubljana (1945),6,16,10,4,4,2,16,9,meio
 2003/04,10,NK Mura,7,16,10,5,1,4,20,19,meio
 2003/04,10,Šmartno ob Paki,8,12,10,3,3,4,15,14,meio
-2003/04,10,Domžale,9,9,10,3,0,7,11,26,rebaixamento
+2003/04,10,Domžale,9,9,10,3,0,7,11,26,meio
 2003/04,10,Dravograd,10,8,10,2,2,6,11,21,meio
 2003/04,10,Drava Ptuj,11,6,10,1,3,6,10,19,meio
 2003/04,10,Ljubljana,12,4,10,1,1,8,7,25,rebaixamento
@@ -4363,7 +4363,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,11,NK Mura,6,17,11,5,2,4,23,22,meio
 2003/04,11,Olimpija Ljubljana (1945),7,16,11,4,4,3,17,11,meio
 2003/04,11,Šmartno ob Paki,8,13,11,3,4,4,15,14,meio
-2003/04,11,Domžale,9,12,11,4,0,7,13,27,rebaixamento
+2003/04,11,Domžale,9,12,11,4,0,7,13,27,meio
 2003/04,11,Dravograd,10,11,11,3,2,6,13,22,meio
 2003/04,11,Drava Ptuj,11,7,11,1,4,6,10,19,meio
 2003/04,11,Ljubljana,12,5,11,1,2,8,7,25,rebaixamento
@@ -4375,7 +4375,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,12,NK Mura,6,18,12,5,3,4,25,24,meio
 2003/04,12,Olimpija Ljubljana (1945),7,17,12,4,5,3,17,11,meio
 2003/04,12,Domžale,8,15,12,5,0,7,16,29,meio
-2003/04,12,Šmartno ob Paki,9,14,12,3,5,4,16,15,rebaixamento
+2003/04,12,Šmartno ob Paki,9,14,12,3,5,4,16,15,meio
 2003/04,12,Dravograd,10,12,12,3,3,6,15,24,meio
 2003/04,12,Drava Ptuj,11,7,12,1,4,7,12,22,meio
 2003/04,12,Ljubljana,12,5,12,1,2,9,8,29,rebaixamento
@@ -4387,7 +4387,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,13,Olimpija Ljubljana (1945),6,20,13,5,5,3,21,11,meio
 2003/04,13,Celje,7,20,13,6,2,5,28,22,meio
 2003/04,13,Šmartno ob Paki,8,15,13,3,6,4,16,15,meio
-2003/04,13,Domžale,9,15,13,5,0,8,17,31,rebaixamento
+2003/04,13,Domžale,9,15,13,5,0,8,17,31,meio
 2003/04,13,Dravograd,10,12,13,3,3,7,15,28,meio
 2003/04,13,Drava Ptuj,11,8,13,1,5,7,13,23,meio
 2003/04,13,Ljubljana,12,5,13,1,2,10,8,32,rebaixamento
@@ -4399,7 +4399,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,14,NK Mura,6,21,14,6,3,5,29,32,meio
 2003/04,14,Celje,7,20,14,6,2,6,29,24,meio
 2003/04,14,Šmartno ob Paki,8,18,14,4,6,4,19,17,meio
-2003/04,14,Domžale,9,16,14,5,1,8,17,31,rebaixamento
+2003/04,14,Domžale,9,16,14,5,1,8,17,31,meio
 2003/04,14,Dravograd,10,12,14,3,3,8,16,31,meio
 2003/04,14,Drava Ptuj,11,11,14,2,5,7,16,24,meio
 2003/04,14,Ljubljana,12,5,14,1,2,11,10,35,rebaixamento
@@ -4411,7 +4411,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,15,Celje,6,23,15,7,2,6,32,24,meio
 2003/04,15,NK Mura,7,21,15,6,3,6,30,34,meio
 2003/04,15,Domžale,8,19,15,6,1,8,20,33,meio
-2003/04,15,Šmartno ob Paki,9,18,15,4,6,5,21,20,rebaixamento
+2003/04,15,Šmartno ob Paki,9,18,15,4,6,5,21,20,meio
 2003/04,15,Dravograd,10,12,15,3,3,9,16,34,meio
 2003/04,15,Drava Ptuj,11,11,15,2,5,8,16,27,meio
 2003/04,15,Ljubljana,12,6,15,1,3,11,11,36,rebaixamento
@@ -4423,7 +4423,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,16,NK Mura,6,24,16,7,3,6,31,34,meio
 2003/04,16,Celje,7,23,16,7,2,7,32,25,meio
 2003/04,16,Šmartno ob Paki,8,21,16,5,6,5,23,21,meio
-2003/04,16,Domžale,9,20,16,6,2,8,21,34,rebaixamento
+2003/04,16,Domžale,9,20,16,6,2,8,21,34,meio
 2003/04,16,Dravograd,10,13,16,3,4,9,17,35,meio
 2003/04,16,Drava Ptuj,11,11,16,2,5,9,16,28,meio
 2003/04,16,Ljubljana,12,7,16,1,4,11,12,37,rebaixamento
@@ -4435,7 +4435,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,17,NK Mura,6,25,17,7,4,6,32,35,meio
 2003/04,17,Celje,7,24,17,7,3,7,34,27,meio
 2003/04,17,Šmartno ob Paki,8,24,17,6,6,5,25,22,meio
-2003/04,17,Domžale,9,20,17,6,2,9,21,35,rebaixamento
+2003/04,17,Domžale,9,20,17,6,2,9,21,35,meio
 2003/04,17,Dravograd,10,13,17,3,4,10,18,37,meio
 2003/04,17,Drava Ptuj,11,11,17,2,5,10,19,32,meio
 2003/04,17,Ljubljana,12,10,17,2,4,11,14,38,rebaixamento
@@ -4447,7 +4447,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,18,NK Mura,6,28,18,8,4,6,36,38,meio
 2003/04,18,Celje,7,27,18,8,3,7,39,27,meio
 2003/04,18,Šmartno ob Paki,8,24,18,6,6,6,25,27,meio
-2003/04,18,Domžale,9,20,18,6,2,10,21,36,rebaixamento
+2003/04,18,Domžale,9,20,18,6,2,10,21,36,meio
 2003/04,18,Dravograd,10,13,18,3,4,11,19,40,meio
 2003/04,18,Ljubljana,11,13,18,3,4,11,17,39,meio
 2003/04,18,Drava Ptuj,12,11,18,2,5,11,19,35,rebaixamento
@@ -4459,7 +4459,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,19,NK Mura,6,31,19,9,4,6,39,38,meio
 2003/04,19,Celje,7,27,19,8,3,8,40,29,meio
 2003/04,19,Šmartno ob Paki,8,24,19,6,6,7,25,30,meio
-2003/04,19,Domžale,9,23,19,7,2,10,24,36,rebaixamento
+2003/04,19,Domžale,9,23,19,7,2,10,24,36,meio
 2003/04,19,Ljubljana,10,16,19,4,4,11,19,40,meio
 2003/04,19,Dravograd,11,13,19,3,4,12,19,43,meio
 2003/04,19,Drava Ptuj,12,11,19,2,5,12,19,38,rebaixamento
@@ -4471,7 +4471,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,20,NK Mura,6,31,20,9,4,7,39,39,meio
 2003/04,20,Celje,7,28,20,8,4,8,41,30,meio
 2003/04,20,Šmartno ob Paki,8,24,20,6,6,8,25,33,meio
-2003/04,20,Domžale,9,24,20,7,3,10,25,37,rebaixamento
+2003/04,20,Domžale,9,24,20,7,3,10,25,37,meio
 2003/04,20,Ljubljana,10,19,20,5,4,11,20,40,meio
 2003/04,20,Dravograd,11,16,20,4,4,12,21,44,meio
 2003/04,20,Drava Ptuj,12,11,20,2,5,13,19,39,rebaixamento
@@ -4483,7 +4483,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,21,NK Mura,6,34,21,10,4,7,40,39,meio
 2003/04,21,Celje,7,28,21,8,4,9,41,33,meio
 2003/04,21,Šmartno ob Paki,8,25,21,6,7,8,26,34,meio
-2003/04,21,Domžale,9,24,21,7,3,11,25,38,rebaixamento
+2003/04,21,Domžale,9,24,21,7,3,11,25,38,meio
 2003/04,21,Ljubljana,10,19,21,5,4,12,20,41,meio
 2003/04,21,Dravograd,11,16,21,4,4,13,21,45,meio
 2003/04,21,Drava Ptuj,12,12,21,2,6,13,20,40,rebaixamento
@@ -4495,7 +4495,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2003/04,22,NK Mura,6,34,22,10,4,8,41,41,meio
 2003/04,22,Celje,7,28,22,8,4,10,43,36,meio
 2003/04,22,Šmartno ob Paki,8,26,22,6,8,8,27,35,meio
-2003/04,22,Domžale,9,24,22,7,3,12,26,42,rebaixamento
+2003/04,22,Domžale,9,24,22,7,3,12,26,42,meio
 2003/04,22,Ljubljana,10,19,22,5,4,13,22,44,meio
 2003/04,22,Dravograd,11,19,22,5,4,13,24,47,meio
 2003/04,22,Drava Ptuj,12,15,22,3,6,13,23,42,rebaixamento
@@ -8368,7 +8368,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,1,Maribor,3,3,1,1,0,0,1,0,meio
 2016/17,1,Olimpija Ljubljana,4,3,1,1,0,0,1,0,meio
 2016/17,1,Krško,5,1,1,0,1,0,1,1,meio
-2016/17,1,Rudar Velenje,6,1,1,0,1,0,1,1,rebaixamento
+2016/17,1,Rudar Velenje,6,1,1,0,1,0,1,1,meio
 2016/17,1,Celje,7,0,1,0,0,1,0,1,meio
 2016/17,1,Koper,8,0,1,0,0,1,0,1,meio
 2016/17,1,Aluminij,9,0,1,0,0,1,0,2,meio
@@ -8378,7 +8378,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,2,Domžale,3,4,2,1,1,0,3,1,meio
 2016/17,2,Celje,4,3,2,1,0,1,1,1,meio
 2016/17,2,Koper,5,3,2,1,0,1,1,1,meio
-2016/17,2,ND Gorica,6,3,2,1,0,1,2,1,rebaixamento
+2016/17,2,ND Gorica,6,3,2,1,0,1,2,1,meio
 2016/17,2,Krško,7,2,2,0,2,0,2,2,meio
 2016/17,2,Rudar Velenje,8,1,2,0,1,1,1,3,meio
 2016/17,2,Aluminij,9,0,2,0,0,2,0,3,meio
@@ -8388,7 +8388,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,3,Celje,3,6,3,2,0,1,5,3,meio
 2016/17,3,ND Gorica,4,6,3,2,0,1,4,2,meio
 2016/17,3,Domžale,5,5,3,1,2,0,5,3,meio
-2016/17,3,Rudar Velenje,6,4,3,1,1,1,3,3,rebaixamento
+2016/17,3,Rudar Velenje,6,4,3,1,1,1,3,3,meio
 2016/17,3,Koper,7,3,3,1,0,2,1,3,meio
 2016/17,3,Krško,8,2,3,0,2,1,3,5,meio
 2016/17,3,Aluminij,9,0,3,0,0,3,2,7,meio
@@ -8398,7 +8398,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,4,Maribor,3,8,4,2,2,0,6,3,meio
 2016/17,4,Koper,4,6,4,2,0,2,3,4,meio
 2016/17,4,Celje,5,6,4,2,0,2,6,5,meio
-2016/17,4,ND Gorica,6,6,4,2,0,2,4,3,rebaixamento
+2016/17,4,ND Gorica,6,6,4,2,0,2,4,3,meio
 2016/17,4,Krško,7,5,4,1,2,1,4,5,meio
 2016/17,4,Rudar Velenje,8,4,4,1,1,2,3,5,meio
 2016/17,4,Aluminij,9,1,4,0,1,3,4,9,meio
@@ -8408,7 +8408,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,5,ND Gorica,3,9,5,3,0,2,6,4,meio
 2016/17,5,Maribor,4,8,5,2,2,1,7,5,meio
 2016/17,5,Celje,5,7,5,2,1,2,6,5,meio
-2016/17,5,Rudar Velenje,6,7,5,2,1,2,5,5,rebaixamento
+2016/17,5,Rudar Velenje,6,7,5,2,1,2,5,5,meio
 2016/17,5,Koper,7,6,5,2,0,3,3,6,meio
 2016/17,5,Krško,8,5,5,1,2,2,4,8,meio
 2016/17,5,Aluminij,9,4,5,1,1,3,7,9,meio
@@ -8418,7 +8418,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,6,Domžale,3,11,6,3,2,1,10,6,meio
 2016/17,6,Koper,4,9,6,3,0,3,6,6,meio
 2016/17,6,Maribor,5,8,6,2,2,2,7,7,meio
-2016/17,6,Krško,6,8,6,2,2,2,5,8,rebaixamento
+2016/17,6,Krško,6,8,6,2,2,2,5,8,meio
 2016/17,6,Celje,7,7,6,2,1,3,6,6,meio
 2016/17,6,Rudar Velenje,8,7,6,2,1,3,6,7,meio
 2016/17,6,Aluminij,9,7,6,2,1,3,9,9,meio
@@ -8428,7 +8428,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,7,Koper,3,12,7,4,0,3,7,6,meio
 2016/17,7,Maribor,4,11,7,3,2,2,10,7,meio
 2016/17,7,Domžale,5,11,7,3,2,2,11,9,meio
-2016/17,7,Rudar Velenje,6,10,7,3,1,3,9,7,rebaixamento
+2016/17,7,Rudar Velenje,6,10,7,3,1,3,9,7,meio
 2016/17,7,Krško,7,9,7,2,3,2,7,10,meio
 2016/17,7,Celje,8,7,7,2,1,4,6,9,meio
 2016/17,7,Aluminij,9,7,7,2,1,4,9,12,meio
@@ -8438,7 +8438,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,8,Koper,3,15,8,5,0,3,8,6,meio
 2016/17,8,Maribor,4,14,8,4,2,2,14,7,meio
 2016/17,8,Domžale,5,14,8,4,2,2,13,9,meio
-2016/17,8,Celje,6,10,8,3,1,4,9,10,rebaixamento
+2016/17,8,Celje,6,10,8,3,1,4,9,10,meio
 2016/17,8,Rudar Velenje,7,10,8,3,1,4,10,10,meio
 2016/17,8,Krško,8,9,8,2,3,3,7,11,meio
 2016/17,8,Aluminij,9,7,8,2,1,5,9,14,meio
@@ -8448,7 +8448,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,9,ND Gorica,3,16,9,5,1,3,12,8,meio
 2016/17,9,Koper,4,16,9,5,1,3,9,7,meio
 2016/17,9,Domžale,5,14,9,4,2,3,14,11,meio
-2016/17,9,Celje,6,13,9,4,1,4,11,11,rebaixamento
+2016/17,9,Celje,6,13,9,4,1,4,11,11,meio
 2016/17,9,Rudar Velenje,7,11,9,3,2,4,12,12,meio
 2016/17,9,Krško,8,9,9,2,3,4,8,13,meio
 2016/17,9,Aluminij,9,7,9,2,1,6,9,17,meio
@@ -8458,7 +8458,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,10,ND Gorica,3,17,10,5,2,3,12,8,meio
 2016/17,10,Domžale,4,17,10,5,2,3,19,11,meio
 2016/17,10,Koper,5,16,10,5,1,4,10,9,meio
-2016/17,10,Celje,6,13,10,4,1,5,11,12,rebaixamento
+2016/17,10,Celje,6,13,10,4,1,5,11,12,meio
 2016/17,10,Krško,7,12,10,3,3,4,9,13,meio
 2016/17,10,Rudar Velenje,8,11,10,3,2,5,12,13,meio
 2016/17,10,Aluminij,9,8,10,2,2,6,9,17,meio
@@ -8468,7 +8468,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,11,Domžale,3,20,11,6,2,3,24,11,meio
 2016/17,11,ND Gorica,4,17,11,5,2,4,12,9,meio
 2016/17,11,Koper,5,17,11,5,2,4,10,9,meio
-2016/17,11,Celje,6,16,11,5,1,5,12,12,rebaixamento
+2016/17,11,Celje,6,16,11,5,1,5,12,12,meio
 2016/17,11,Krško,7,12,11,3,3,5,9,18,meio
 2016/17,11,Rudar Velenje,8,12,11,3,3,5,13,14,meio
 2016/17,11,Aluminij,9,9,11,2,3,6,9,17,meio
@@ -8478,7 +8478,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,12,ND Gorica,3,20,12,6,2,4,16,11,meio
 2016/17,12,Domžale,4,20,12,6,2,4,25,14,meio
 2016/17,12,Celje,5,19,12,6,1,5,13,12,meio
-2016/17,12,Koper,6,17,12,5,2,5,11,13,rebaixamento
+2016/17,12,Koper,6,17,12,5,2,5,11,13,meio
 2016/17,12,Rudar Velenje,7,15,12,4,3,5,17,15,meio
 2016/17,12,Krško,8,12,12,3,3,6,10,20,meio
 2016/17,12,Aluminij,9,9,12,2,3,7,9,18,meio
@@ -8488,7 +8488,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,13,Domžale,3,23,13,7,2,4,28,15,meio
 2016/17,13,ND Gorica,4,21,13,6,3,4,17,12,meio
 2016/17,13,Celje,5,20,13,6,2,5,14,13,meio
-2016/17,13,Koper,6,18,13,5,3,5,12,14,rebaixamento
+2016/17,13,Koper,6,18,13,5,3,5,12,14,meio
 2016/17,13,Rudar Velenje,7,15,13,4,3,6,18,18,meio
 2016/17,13,Krško,8,13,13,3,4,6,11,21,meio
 2016/17,13,Aluminij,9,12,13,3,3,7,11,19,meio
@@ -8498,7 +8498,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,14,Domžale,3,26,14,8,2,4,31,16,meio
 2016/17,14,Celje,4,23,14,7,2,5,17,13,meio
 2016/17,14,ND Gorica,5,21,14,6,3,5,17,13,meio
-2016/17,14,Koper,6,18,14,5,3,6,13,17,rebaixamento
+2016/17,14,Koper,6,18,14,5,3,6,13,17,meio
 2016/17,14,Rudar Velenje,7,16,14,4,4,6,18,18,meio
 2016/17,14,Krško,8,14,14,3,5,6,13,23,meio
 2016/17,14,Aluminij,9,13,14,3,4,7,13,21,meio
@@ -8508,7 +8508,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,15,Domžale,3,26,15,8,2,5,31,17,meio
 2016/17,15,Celje,4,23,15,7,2,6,17,16,meio
 2016/17,15,ND Gorica,5,21,15,6,3,6,18,16,meio
-2016/17,15,Koper,6,21,15,6,3,6,16,18,rebaixamento
+2016/17,15,Koper,6,21,15,6,3,6,16,18,meio
 2016/17,15,Rudar Velenje,7,19,15,5,4,6,21,19,meio
 2016/17,15,Krško,8,17,15,4,5,6,16,23,meio
 2016/17,15,Aluminij,9,14,15,3,5,7,13,21,meio
@@ -8518,7 +8518,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,16,Domžale,3,29,16,9,2,5,36,17,meio
 2016/17,16,Celje,4,23,16,7,2,7,17,18,meio
 2016/17,16,ND Gorica,5,21,16,6,3,7,18,21,meio
-2016/17,16,Koper,6,21,16,6,3,7,17,20,rebaixamento
+2016/17,16,Koper,6,21,16,6,3,7,17,20,meio
 2016/17,16,Rudar Velenje,7,20,16,5,5,6,21,19,meio
 2016/17,16,Krško,8,18,16,4,6,6,17,24,meio
 2016/17,16,Aluminij,9,15,16,3,6,7,13,21,meio
@@ -8528,7 +8528,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,17,Domžale,3,32,17,10,2,5,40,17,meio
 2016/17,17,Celje,4,26,17,8,2,7,21,18,meio
 2016/17,17,ND Gorica,5,22,17,6,4,7,19,22,meio
-2016/17,17,Koper,6,22,17,6,4,7,17,20,rebaixamento
+2016/17,17,Koper,6,22,17,6,4,7,17,20,meio
 2016/17,17,Rudar Velenje,7,20,17,5,5,7,21,23,meio
 2016/17,17,Krško,8,19,17,4,7,6,17,24,meio
 2016/17,17,Aluminij,9,15,17,3,6,8,13,25,meio
@@ -8538,7 +8538,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,18,Domžale,3,35,18,11,2,5,42,18,meio
 2016/17,18,Celje,4,26,18,8,2,8,22,20,meio
 2016/17,18,Rudar Velenje,5,23,18,6,5,7,23,23,meio
-2016/17,18,ND Gorica,6,23,18,6,5,7,19,22,rebaixamento
+2016/17,18,ND Gorica,6,23,18,6,5,7,19,22,meio
 2016/17,18,Koper,7,23,18,6,5,7,17,20,meio
 2016/17,18,Krško,8,19,18,4,7,7,17,28,meio
 2016/17,18,Aluminij,9,15,18,3,6,9,13,28,meio
@@ -8548,7 +8548,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,19,Domžale,3,35,19,11,2,6,42,20,meio
 2016/17,19,Celje,4,26,19,8,2,9,23,22,meio
 2016/17,19,ND Gorica,5,26,19,7,5,7,22,22,meio
-2016/17,19,Rudar Velenje,6,24,19,6,6,7,25,25,rebaixamento
+2016/17,19,Rudar Velenje,6,24,19,6,6,7,25,25,meio
 2016/17,19,Koper,7,23,19,6,5,8,17,24,meio
 2016/17,19,Krško,8,20,19,4,8,7,19,30,meio
 2016/17,19,Aluminij,9,15,19,3,6,10,13,31,meio
@@ -8558,7 +8558,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,20,Domžale,3,36,20,11,3,6,42,20,meio
 2016/17,20,Celje,4,27,20,8,3,9,24,23,meio
 2016/17,20,ND Gorica,5,27,20,7,6,7,23,23,meio
-2016/17,20,Koper,6,26,20,7,5,8,18,24,rebaixamento
+2016/17,20,Koper,6,26,20,7,5,8,18,24,meio
 2016/17,20,Rudar Velenje,7,24,20,6,6,8,25,26,meio
 2016/17,20,Krško,8,21,20,4,9,7,19,30,meio
 2016/17,20,Aluminij,9,15,20,3,6,11,13,32,meio
@@ -8568,7 +8568,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,21,Domžale,3,39,21,12,3,6,45,22,meio
 2016/17,21,ND Gorica,4,28,21,7,7,7,24,24,meio
 2016/17,21,Koper,5,27,21,7,6,8,20,26,meio
-2016/17,21,Celje,6,27,21,8,3,10,25,25,rebaixamento
+2016/17,21,Celje,6,27,21,8,3,10,25,25,meio
 2016/17,21,Rudar Velenje,7,25,21,6,7,8,27,28,meio
 2016/17,21,Krško,8,22,21,4,10,7,20,31,meio
 2016/17,21,Aluminij,9,18,21,4,6,11,15,33,meio
@@ -8578,7 +8578,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,22,Domžale,3,40,22,12,4,6,46,23,meio
 2016/17,22,ND Gorica,4,31,22,8,7,7,26,25,meio
 2016/17,22,Koper,5,28,22,7,7,8,21,27,meio
-2016/17,22,Celje,6,28,22,8,4,10,26,26,rebaixamento
+2016/17,22,Celje,6,28,22,8,4,10,26,26,meio
 2016/17,22,Rudar Velenje,7,26,22,6,8,8,28,29,meio
 2016/17,22,Krško,8,22,22,4,10,8,21,33,meio
 2016/17,22,Aluminij,9,21,22,5,6,11,18,33,meio
@@ -8588,7 +8588,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,23,Domžale,3,40,23,12,4,7,46,24,meio
 2016/17,23,Celje,4,31,23,9,4,10,27,26,meio
 2016/17,23,Koper,5,31,23,8,7,8,22,27,meio
-2016/17,23,ND Gorica,6,31,23,8,7,8,28,29,rebaixamento
+2016/17,23,ND Gorica,6,31,23,8,7,8,28,29,meio
 2016/17,23,Rudar Velenje,7,29,23,7,8,8,32,31,meio
 2016/17,23,Krško,8,23,23,4,11,8,22,34,meio
 2016/17,23,Aluminij,9,22,23,5,7,11,19,34,meio
@@ -8598,7 +8598,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,24,Domžale,3,43,24,13,4,7,47,24,meio
 2016/17,24,Celje,4,34,24,10,4,10,30,28,meio
 2016/17,24,Koper,5,34,24,9,7,8,26,28,meio
-2016/17,24,ND Gorica,6,34,24,9,7,8,31,30,rebaixamento
+2016/17,24,ND Gorica,6,34,24,9,7,8,31,30,meio
 2016/17,24,Rudar Velenje,7,29,24,7,8,9,33,34,meio
 2016/17,24,Krško,8,23,24,4,11,9,24,37,meio
 2016/17,24,Aluminij,9,22,24,5,7,12,20,38,meio
@@ -8608,7 +8608,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,25,Domžale,3,43,25,13,4,8,48,27,meio
 2016/17,25,ND Gorica,4,37,25,10,7,8,34,31,meio
 2016/17,25,Koper,5,35,25,9,8,8,27,29,meio
-2016/17,25,Celje,6,35,25,10,5,10,31,29,rebaixamento
+2016/17,25,Celje,6,35,25,10,5,10,31,29,meio
 2016/17,25,Rudar Velenje,7,29,25,7,8,10,33,37,meio
 2016/17,25,Krško,8,26,25,5,11,9,26,37,meio
 2016/17,25,Aluminij,9,25,25,6,7,12,23,38,meio
@@ -8618,7 +8618,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,26,Domžale,3,46,26,14,4,8,50,28,meio
 2016/17,26,ND Gorica,4,40,26,11,7,8,36,32,meio
 2016/17,26,Celje,5,38,26,11,5,10,33,30,meio
-2016/17,26,Koper,6,35,26,9,8,9,27,31,rebaixamento
+2016/17,26,Koper,6,35,26,9,8,9,27,31,meio
 2016/17,26,Krško,7,29,26,6,11,9,28,37,meio
 2016/17,26,Rudar Velenje,8,29,26,7,8,11,34,39,meio
 2016/17,26,Aluminij,9,25,26,6,7,13,24,40,meio
@@ -8628,7 +8628,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,27,Domžale,3,47,27,14,5,8,51,29,meio
 2016/17,27,ND Gorica,4,41,27,11,8,8,36,32,meio
 2016/17,27,Celje,5,39,27,11,6,10,34,31,meio
-2016/17,27,Koper,6,36,27,9,9,9,27,31,rebaixamento
+2016/17,27,Koper,6,36,27,9,9,9,27,31,meio
 2016/17,27,Rudar Velenje,7,32,27,8,8,11,39,40,meio
 2016/17,27,Krško,8,30,27,6,12,9,29,38,meio
 2016/17,27,Aluminij,9,28,27,7,7,13,26,41,meio
@@ -8638,7 +8638,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,28,Domžale,3,48,28,14,6,8,52,30,meio
 2016/17,28,ND Gorica,4,44,28,12,8,8,38,33,meio
 2016/17,28,Celje,5,40,28,11,7,10,35,32,meio
-2016/17,28,Koper,6,37,28,9,10,9,29,33,rebaixamento
+2016/17,28,Koper,6,37,28,9,10,9,29,33,meio
 2016/17,28,Rudar Velenje,7,35,28,9,8,11,41,41,meio
 2016/17,28,Krško,8,30,28,6,12,10,30,40,meio
 2016/17,28,Aluminij,9,28,28,7,7,14,27,43,meio
@@ -8648,7 +8648,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,29,Olimpija Ljubljana,3,49,29,14,7,8,41,28,meio
 2016/17,29,ND Gorica,4,45,29,12,9,8,39,34,meio
 2016/17,29,Celje,5,41,29,11,8,10,36,33,meio
-2016/17,29,Koper,6,38,29,9,11,9,31,35,rebaixamento
+2016/17,29,Koper,6,38,29,9,11,9,31,35,meio
 2016/17,29,Rudar Velenje,7,35,29,9,8,12,41,42,meio
 2016/17,29,Krško,8,30,29,6,12,11,33,45,meio
 2016/17,29,Aluminij,9,29,29,7,8,14,29,45,meio
@@ -8658,7 +8658,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,30,Domžale,3,51,30,15,6,9,57,34,meio
 2016/17,30,ND Gorica,4,48,30,13,9,8,41,35,meio
 2016/17,30,Celje,5,44,30,12,8,10,37,33,meio
-2016/17,30,Koper,6,41,30,10,11,9,32,35,rebaixamento
+2016/17,30,Koper,6,41,30,10,11,9,32,35,meio
 2016/17,30,Rudar Velenje,7,35,30,9,8,13,41,43,meio
 2016/17,30,Krško,8,30,30,6,12,12,33,46,meio
 2016/17,30,Aluminij,9,29,30,7,8,15,29,46,meio
@@ -8668,7 +8668,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,31,Olimpija Ljubljana,3,53,31,15,8,8,42,28,meio
 2016/17,31,ND Gorica,4,49,31,13,10,8,41,35,meio
 2016/17,31,Celje,5,45,31,12,9,10,39,35,meio
-2016/17,31,Koper,6,42,31,10,12,9,34,37,rebaixamento
+2016/17,31,Koper,6,42,31,10,12,9,34,37,meio
 2016/17,31,Rudar Velenje,7,35,31,9,8,14,41,46,meio
 2016/17,31,Aluminij,8,32,31,8,8,15,32,47,meio
 2016/17,31,Krško,9,31,31,6,13,12,33,46,meio
@@ -8678,7 +8678,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,32,Olimpija Ljubljana,3,53,32,15,8,9,44,32,meio
 2016/17,32,ND Gorica,4,50,32,13,11,8,43,37,meio
 2016/17,32,Celje,5,48,32,13,9,10,40,35,meio
-2016/17,32,Koper,6,45,32,11,12,9,37,37,rebaixamento
+2016/17,32,Koper,6,45,32,11,12,9,37,37,meio
 2016/17,32,Rudar Velenje,7,38,32,10,8,14,45,48,meio
 2016/17,32,Aluminij,8,33,32,8,9,15,33,48,meio
 2016/17,32,Krško,9,32,32,6,14,12,34,47,meio
@@ -8688,7 +8688,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,33,Domžale,3,54,33,16,6,11,61,40,meio
 2016/17,33,ND Gorica,4,53,33,14,11,8,45,38,meio
 2016/17,33,Koper,5,48,33,12,12,9,41,37,meio
-2016/17,33,Celje,6,48,33,13,9,11,41,37,rebaixamento
+2016/17,33,Celje,6,48,33,13,9,11,41,37,meio
 2016/17,33,Rudar Velenje,7,38,33,10,8,15,46,50,meio
 2016/17,33,Aluminij,8,36,33,9,9,15,36,49,meio
 2016/17,33,Krško,9,35,33,7,14,12,36,48,meio
@@ -8698,7 +8698,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,34,Domžale,3,55,34,16,7,11,62,41,meio
 2016/17,34,ND Gorica,4,54,34,14,12,8,46,39,meio
 2016/17,34,Celje,5,51,34,14,9,11,43,37,meio
-2016/17,34,Koper,6,49,34,12,13,9,42,38,rebaixamento
+2016/17,34,Koper,6,49,34,12,13,9,42,38,meio
 2016/17,34,Rudar Velenje,7,39,34,10,9,15,48,52,meio
 2016/17,34,Krško,8,38,34,8,14,12,38,48,meio
 2016/17,34,Aluminij,9,37,34,9,10,15,38,51,meio
@@ -8708,7 +8708,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,35,Olimpija Ljubljana,3,57,35,16,9,10,48,35,meio
 2016/17,35,Domžale,4,56,35,16,8,11,62,41,meio
 2016/17,35,Celje,5,52,35,14,10,11,44,38,meio
-2016/17,35,Koper,6,50,35,12,14,9,43,39,rebaixamento
+2016/17,35,Koper,6,50,35,12,14,9,43,39,meio
 2016/17,35,Rudar Velenje,7,40,35,10,10,15,49,53,meio
 2016/17,35,Krško,8,39,35,8,15,12,39,49,meio
 2016/17,35,Aluminij,9,38,35,9,11,15,38,51,meio
@@ -8718,7 +8718,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2016/17,36,Olimpija Ljubljana,3,60,36,17,9,10,49,35,meio
 2016/17,36,Domžale,4,56,36,16,8,12,63,45,meio
 2016/17,36,Celje,5,55,36,15,10,11,48,39,meio
-2016/17,36,Koper,6,50,36,12,14,10,43,40,rebaixamento
+2016/17,36,Koper,6,50,36,12,14,10,43,40,meio
 2016/17,36,Rudar Velenje,7,41,36,10,11,15,49,53,meio
 2016/17,36,Krško,8,39,36,8,15,13,39,50,meio
 2016/17,36,Aluminij,9,38,36,9,11,16,38,52,meio
@@ -10890,7 +10890,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,1,Aluminij,5,1,1,0,1,0,2,2,meio
 2023/24,1,Celje,6,1,1,0,1,0,2,2,meio
 2023/24,1,NŠ Mura,7,0,1,0,0,1,2,3,meio
-2023/24,1,Olimpija Ljubljana,8,0,1,0,0,1,1,2,rebaixamento
+2023/24,1,Olimpija Ljubljana,8,0,1,0,0,1,1,2,meio
 2023/24,1,Rogaška,9,0,1,0,0,1,0,2,meio
 2023/24,1,Radomlje,10,0,1,0,0,1,0,4,rebaixamento
 2023/24,2,Maribor,1,6,2,2,0,0,5,0,titulo
@@ -10900,7 +10900,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,2,Celje,5,4,2,1,1,0,7,2,meio
 2023/24,2,Olimpija Ljubljana,6,3,2,1,0,1,6,2,meio
 2023/24,2,Aluminij,7,1,2,0,1,1,2,3,meio
-2023/24,2,Radomlje,8,0,2,0,0,2,0,5,rebaixamento
+2023/24,2,Radomlje,8,0,2,0,0,2,0,5,meio
 2023/24,2,NŠ Mura,9,0,2,0,0,2,2,8,meio
 2023/24,2,Rogaška,10,0,2,0,0,2,0,7,rebaixamento
 2023/24,3,Celje,1,7,3,2,1,0,9,2,titulo
@@ -10910,7 +10910,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,3,Olimpija Ljubljana,5,6,3,2,0,1,8,2,meio
 2023/24,3,Aluminij,6,4,3,1,1,1,5,5,meio
 2023/24,3,Bravo,7,4,3,1,1,1,3,3,meio
-2023/24,3,NŠ Mura,8,1,3,0,1,2,2,8,rebaixamento
+2023/24,3,NŠ Mura,8,1,3,0,1,2,2,8,meio
 2023/24,3,Radomlje,9,0,3,0,0,3,0,7,meio
 2023/24,3,Rogaška,10,0,3,0,0,3,1,9,rebaixamento
 2023/24,4,Celje,1,10,4,3,1,0,11,2,titulo
@@ -10920,7 +10920,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,4,Domžale,5,7,4,2,1,1,7,6,meio
 2023/24,4,Koper,6,6,4,2,0,2,6,7,meio
 2023/24,4,Bravo,7,4,4,1,1,2,4,5,meio
-2023/24,4,NŠ Mura,8,4,4,1,1,2,5,9,rebaixamento
+2023/24,4,NŠ Mura,8,4,4,1,1,2,5,9,meio
 2023/24,4,Radomlje,9,0,4,0,0,4,0,9,meio
 2023/24,4,Rogaška,10,0,4,0,0,4,1,11,rebaixamento
 2023/24,5,Celje,1,13,5,4,1,0,13,3,titulo
@@ -10930,7 +10930,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,5,Aluminij,5,7,5,2,1,2,11,10,meio
 2023/24,5,Domžale,6,7,5,2,1,2,8,8,meio
 2023/24,5,Bravo,7,4,5,1,1,3,4,8,meio
-2023/24,5,NŠ Mura,8,4,5,1,1,3,5,11,rebaixamento
+2023/24,5,NŠ Mura,8,4,5,1,1,3,5,11,meio
 2023/24,5,Radomlje,9,3,5,1,0,4,2,9,meio
 2023/24,5,Rogaška,10,1,5,0,1,4,3,13,rebaixamento
 2023/24,6,Celje,1,16,6,5,1,0,17,5,titulo
@@ -10940,7 +10940,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,6,Domžale,5,8,6,2,2,2,9,9,meio
 2023/24,6,NŠ Mura,6,7,6,2,1,3,6,11,meio
 2023/24,6,Bravo,7,7,6,2,1,3,6,9,meio
-2023/24,6,Aluminij,8,7,6,2,1,3,11,11,rebaixamento
+2023/24,6,Aluminij,8,7,6,2,1,3,11,11,meio
 2023/24,6,Radomlje,9,3,6,1,0,5,3,11,meio
 2023/24,6,Rogaška,10,1,6,0,1,5,3,16,rebaixamento
 2023/24,7,Celje,1,19,7,6,1,0,19,5,titulo
@@ -10950,7 +10950,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,7,Bravo,5,10,7,3,1,3,8,9,meio
 2023/24,7,Domžale,6,8,7,2,2,3,10,11,meio
 2023/24,7,NŠ Mura,7,7,7,2,1,4,7,14,meio
-2023/24,7,Aluminij,8,7,7,2,1,4,11,13,rebaixamento
+2023/24,7,Aluminij,8,7,7,2,1,4,11,13,meio
 2023/24,7,Radomlje,9,4,7,1,1,5,4,12,meio
 2023/24,7,Rogaška,10,2,7,0,2,5,4,17,rebaixamento
 2023/24,8,Celje,1,20,8,6,2,0,20,6,titulo
@@ -10960,7 +10960,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,8,Bravo,5,11,8,3,2,3,9,10,meio
 2023/24,8,Domžale,6,8,8,2,2,4,11,14,meio
 2023/24,8,NŠ Mura,7,8,8,2,2,4,8,15,meio
-2023/24,8,Aluminij,8,7,8,2,1,5,12,15,rebaixamento
+2023/24,8,Aluminij,8,7,8,2,1,5,12,15,meio
 2023/24,8,Radomlje,9,7,8,2,1,5,7,13,meio
 2023/24,8,Rogaška,10,5,8,1,2,5,6,18,rebaixamento
 2023/24,9,Celje,1,23,9,7,2,0,21,6,titulo
@@ -10970,7 +10970,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,9,Maribor,5,12,9,3,3,3,11,9,meio
 2023/24,9,Domžale,6,11,9,3,2,4,13,15,meio
 2023/24,9,NŠ Mura,7,11,9,3,2,4,10,15,meio
-2023/24,9,Aluminij,8,7,9,2,1,6,13,17,rebaixamento
+2023/24,9,Aluminij,8,7,9,2,1,6,13,17,meio
 2023/24,9,Radomlje,9,7,9,2,1,6,7,14,meio
 2023/24,9,Rogaška,10,5,9,1,2,6,6,20,rebaixamento
 2023/24,10,Celje,1,23,10,7,2,1,22,9,titulo
@@ -10980,7 +10980,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,10,Bravo,5,14,10,4,2,4,13,14,meio
 2023/24,10,NŠ Mura,6,14,10,4,2,4,12,15,meio
 2023/24,10,Domžale,7,11,10,3,2,5,13,17,meio
-2023/24,10,Aluminij,8,10,10,3,1,6,16,18,rebaixamento
+2023/24,10,Aluminij,8,10,10,3,1,6,16,18,meio
 2023/24,10,Rogaška,9,8,10,2,2,6,8,20,meio
 2023/24,10,Radomlje,10,7,10,2,1,7,8,17,rebaixamento
 2023/24,11,Celje,1,26,11,8,2,1,24,9,titulo
@@ -10990,7 +10990,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,11,Maribor,5,15,11,4,3,4,14,11,meio
 2023/24,11,NŠ Mura,6,14,11,4,2,5,12,17,meio
 2023/24,11,Aluminij,7,13,11,4,1,6,17,18,meio
-2023/24,11,Domžale,8,11,11,3,2,6,15,20,rebaixamento
+2023/24,11,Domžale,8,11,11,3,2,6,15,20,meio
 2023/24,11,Radomlje,9,8,11,2,2,7,9,18,meio
 2023/24,11,Rogaška,10,8,11,2,2,7,8,22,rebaixamento
 2023/24,12,Celje,1,29,12,9,2,1,26,10,titulo
@@ -11000,7 +11000,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,12,Bravo,5,17,12,5,2,5,17,18,meio
 2023/24,12,NŠ Mura,6,14,12,4,2,6,13,20,meio
 2023/24,12,Domžale,7,14,12,4,2,6,18,20,meio
-2023/24,12,Aluminij,8,13,12,4,1,7,18,22,rebaixamento
+2023/24,12,Aluminij,8,13,12,4,1,7,18,22,meio
 2023/24,12,Radomlje,9,9,12,2,3,7,10,19,meio
 2023/24,12,Rogaška,10,8,12,2,2,8,8,25,rebaixamento
 2023/24,13,Celje,1,32,13,10,2,1,30,10,titulo
@@ -11010,7 +11010,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,13,Maribor,5,18,13,5,3,5,18,14,meio
 2023/24,13,NŠ Mura,6,15,13,4,3,6,15,22,meio
 2023/24,13,Domžale,7,14,13,4,2,7,18,22,meio
-2023/24,13,Aluminij,8,13,13,4,1,8,18,24,rebaixamento
+2023/24,13,Aluminij,8,13,13,4,1,8,18,24,meio
 2023/24,13,Radomlje,9,12,13,3,3,7,12,19,meio
 2023/24,13,Rogaška,10,8,13,2,2,9,8,29,rebaixamento
 2023/24,14,Celje,1,35,14,11,2,1,33,11,titulo
@@ -11020,7 +11020,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,14,Bravo,5,21,14,6,3,5,20,20,meio
 2023/24,14,NŠ Mura,6,16,14,4,4,6,16,23,meio
 2023/24,14,Domžale,7,14,14,4,2,8,19,25,meio
-2023/24,14,Aluminij,8,14,14,4,2,8,18,24,rebaixamento
+2023/24,14,Aluminij,8,14,14,4,2,8,18,24,meio
 2023/24,14,Radomlje,9,13,14,3,4,7,13,20,meio
 2023/24,14,Rogaška,10,8,14,2,2,10,9,31,rebaixamento
 2023/24,15,Celje,1,35,15,11,2,2,33,12,titulo
@@ -11030,7 +11030,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,15,Bravo,5,21,15,6,3,6,20,22,meio
 2023/24,15,NŠ Mura,6,19,15,5,4,6,17,23,meio
 2023/24,15,Radomlje,7,16,15,4,4,7,15,20,meio
-2023/24,15,Domžale,8,14,15,4,2,9,20,27,rebaixamento
+2023/24,15,Domžale,8,14,15,4,2,9,20,27,meio
 2023/24,15,Aluminij,9,14,15,4,2,9,18,25,meio
 2023/24,15,Rogaška,10,8,15,2,2,11,9,32,rebaixamento
 2023/24,16,Celje,1,38,16,12,2,2,34,12,titulo
@@ -11040,7 +11040,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,16,Bravo,5,22,16,6,4,6,21,23,meio
 2023/24,16,NŠ Mura,6,19,16,5,4,7,17,24,meio
 2023/24,16,Domžale,7,17,16,5,2,9,21,27,meio
-2023/24,16,Radomlje,8,16,16,4,4,8,16,23,rebaixamento
+2023/24,16,Radomlje,8,16,16,4,4,8,16,23,meio
 2023/24,16,Aluminij,9,15,16,4,3,9,19,26,meio
 2023/24,16,Rogaška,10,11,16,3,2,11,12,33,rebaixamento
 2023/24,17,Celje,1,41,17,13,2,2,36,12,titulo
@@ -11050,7 +11050,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,17,Bravo,5,25,17,7,4,6,23,23,meio
 2023/24,17,Domžale,6,20,17,6,2,9,24,27,meio
 2023/24,17,NŠ Mura,7,19,17,5,4,8,17,26,meio
-2023/24,17,Aluminij,8,18,17,5,3,9,20,26,rebaixamento
+2023/24,17,Aluminij,8,18,17,5,3,9,20,26,meio
 2023/24,17,Radomlje,9,16,17,4,4,9,16,26,meio
 2023/24,17,Rogaška,10,11,17,3,2,12,12,34,rebaixamento
 2023/24,18,Celje,1,44,18,14,2,2,40,12,titulo
@@ -11060,7 +11060,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,18,Bravo,5,26,18,7,5,6,24,24,meio
 2023/24,18,Domžale,6,23,18,7,2,9,29,27,meio
 2023/24,18,NŠ Mura,7,22,18,6,4,8,20,27,meio
-2023/24,18,Aluminij,8,18,18,5,3,10,20,31,rebaixamento
+2023/24,18,Aluminij,8,18,18,5,3,10,20,31,meio
 2023/24,18,Radomlje,9,16,18,4,4,10,16,30,meio
 2023/24,18,Rogaška,10,11,18,3,2,13,13,37,rebaixamento
 2023/24,19,Celje,1,47,19,15,2,2,43,13,titulo
@@ -11070,7 +11070,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,19,Bravo,5,29,19,8,5,6,27,26,meio
 2023/24,19,NŠ Mura,6,25,19,7,4,8,21,27,meio
 2023/24,19,Domžale,7,23,19,7,2,10,29,28,meio
-2023/24,19,Aluminij,8,18,19,5,3,11,21,34,rebaixamento
+2023/24,19,Aluminij,8,18,19,5,3,11,21,34,meio
 2023/24,19,Radomlje,9,17,19,4,5,10,18,32,meio
 2023/24,19,Rogaška,10,11,19,3,2,14,15,40,rebaixamento
 2023/24,20,Celje,1,50,20,16,2,2,47,14,titulo
@@ -11080,7 +11080,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,20,Koper,5,30,20,8,6,6,31,26,meio
 2023/24,20,NŠ Mura,6,25,20,7,4,9,22,31,meio
 2023/24,20,Domžale,7,23,20,7,2,11,30,31,meio
-2023/24,20,Radomlje,8,20,20,5,5,10,19,32,rebaixamento
+2023/24,20,Radomlje,8,20,20,5,5,10,19,32,meio
 2023/24,20,Aluminij,9,18,20,5,3,12,21,41,meio
 2023/24,20,Rogaška,10,12,20,3,3,14,17,42,rebaixamento
 2023/24,21,Celje,1,51,21,16,3,2,47,14,titulo
@@ -11090,7 +11090,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,21,Maribor,5,32,21,9,5,7,37,26,meio
 2023/24,21,NŠ Mura,6,28,21,8,4,9,25,31,meio
 2023/24,21,Domžale,7,23,21,7,2,12,31,35,meio
-2023/24,21,Radomlje,8,20,21,5,5,11,20,35,rebaixamento
+2023/24,21,Radomlje,8,20,21,5,5,11,20,35,meio
 2023/24,21,Aluminij,9,18,21,5,3,13,22,43,meio
 2023/24,21,Rogaška,10,15,21,4,3,14,21,43,rebaixamento
 2023/24,22,Celje,1,54,22,17,3,2,51,15,titulo
@@ -11100,7 +11100,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,22,Bravo,5,33,22,9,6,7,31,29,meio
 2023/24,22,NŠ Mura,6,28,22,8,4,10,26,33,meio
 2023/24,22,Domžale,7,23,22,7,2,13,31,36,meio
-2023/24,22,Aluminij,8,21,22,6,3,13,24,44,rebaixamento
+2023/24,22,Aluminij,8,21,22,6,3,13,24,44,meio
 2023/24,22,Radomlje,9,20,22,5,5,12,21,37,meio
 2023/24,22,Rogaška,10,15,22,4,3,15,22,47,rebaixamento
 2023/24,23,Celje,1,54,23,17,3,3,52,17,titulo
@@ -11110,7 +11110,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,23,Bravo,5,34,23,9,7,7,31,29,meio
 2023/24,23,NŠ Mura,6,29,23,8,5,10,26,33,meio
 2023/24,23,Domžale,7,26,23,8,2,13,33,37,meio
-2023/24,23,Aluminij,8,21,23,6,3,14,24,48,rebaixamento
+2023/24,23,Aluminij,8,21,23,6,3,14,24,48,meio
 2023/24,23,Radomlje,9,21,23,5,6,12,21,37,meio
 2023/24,23,Rogaška,10,16,23,4,4,15,22,47,rebaixamento
 2023/24,24,Celje,1,55,24,17,4,3,53,18,titulo
@@ -11120,7 +11120,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,24,Bravo,5,37,24,10,7,7,32,29,meio
 2023/24,24,NŠ Mura,6,29,24,8,5,11,26,35,meio
 2023/24,24,Domžale,7,26,24,8,2,14,33,40,meio
-2023/24,24,Aluminij,8,24,24,7,3,14,26,48,rebaixamento
+2023/24,24,Aluminij,8,24,24,7,3,14,26,48,meio
 2023/24,24,Radomlje,9,21,24,5,6,13,21,38,meio
 2023/24,24,Rogaška,10,19,24,5,4,15,24,48,rebaixamento
 2023/24,25,Celje,1,56,25,17,5,3,54,19,titulo
@@ -11130,7 +11130,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,25,Koper,5,37,25,10,7,8,36,31,meio
 2023/24,25,NŠ Mura,6,30,25,8,6,11,27,36,meio
 2023/24,25,Domžale,7,29,25,9,2,14,34,40,meio
-2023/24,25,Aluminij,8,25,25,7,4,14,26,48,rebaixamento
+2023/24,25,Aluminij,8,25,25,7,4,14,26,48,meio
 2023/24,25,Rogaška,9,22,25,6,4,15,25,48,meio
 2023/24,25,Radomlje,10,21,25,5,6,14,21,39,rebaixamento
 2023/24,26,Celje,1,59,26,18,5,3,57,20,titulo
@@ -11140,7 +11140,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,26,Koper,5,37,26,10,7,9,37,34,meio
 2023/24,26,NŠ Mura,6,30,26,8,6,12,28,38,meio
 2023/24,26,Domžale,7,29,26,9,2,15,34,42,meio
-2023/24,26,Rogaška,8,25,26,7,4,15,26,48,rebaixamento
+2023/24,26,Rogaška,8,25,26,7,4,15,26,48,meio
 2023/24,26,Aluminij,9,25,26,7,4,15,26,49,meio
 2023/24,26,Radomlje,10,24,26,6,6,14,23,39,rebaixamento
 2023/24,27,Celje,1,62,27,19,5,3,59,21,titulo
@@ -11150,7 +11150,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,27,Koper,5,37,27,10,7,10,38,37,meio
 2023/24,27,Domžale,6,32,27,10,2,15,36,42,meio
 2023/24,27,NŠ Mura,7,31,27,8,7,12,28,38,meio
-2023/24,27,Rogaška,8,26,27,7,5,15,26,48,rebaixamento
+2023/24,27,Rogaška,8,26,27,7,5,15,26,48,meio
 2023/24,27,Aluminij,9,25,27,7,4,16,26,51,meio
 2023/24,27,Radomlje,10,24,27,6,6,15,24,41,rebaixamento
 2023/24,28,Celje,1,63,28,19,6,3,61,23,titulo
@@ -11160,7 +11160,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,28,Koper,5,37,28,10,7,11,40,40,meio
 2023/24,28,NŠ Mura,6,34,28,9,7,12,33,41,meio
 2023/24,28,Domžale,7,32,28,10,2,16,39,47,meio
-2023/24,28,Rogaška,8,29,28,8,5,15,28,48,rebaixamento
+2023/24,28,Rogaška,8,29,28,8,5,15,28,48,meio
 2023/24,28,Aluminij,9,26,28,7,5,16,28,53,meio
 2023/24,28,Radomlje,10,24,28,6,6,16,24,42,rebaixamento
 2023/24,29,Celje,1,66,29,20,6,3,64,24,titulo
@@ -11170,7 +11170,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,29,Koper,5,38,29,10,8,11,41,41,meio
 2023/24,29,Domžale,6,35,29,11,2,16,42,48,meio
 2023/24,29,NŠ Mura,7,34,29,9,7,13,34,44,meio
-2023/24,29,Rogaška,8,29,29,8,5,16,30,51,rebaixamento
+2023/24,29,Rogaška,8,29,29,8,5,16,30,51,meio
 2023/24,29,Aluminij,9,26,29,7,5,17,28,55,meio
 2023/24,29,Radomlje,10,25,29,6,7,16,25,43,rebaixamento
 2023/24,30,Celje,1,69,30,21,6,3,66,25,titulo
@@ -11180,7 +11180,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,30,Koper,5,41,30,11,8,11,43,42,meio
 2023/24,30,Domžale,6,35,30,11,2,17,42,49,meio
 2023/24,30,NŠ Mura,7,34,30,9,7,14,34,49,meio
-2023/24,30,Rogaška,8,32,30,9,5,16,31,51,rebaixamento
+2023/24,30,Rogaška,8,32,30,9,5,16,31,51,meio
 2023/24,30,Aluminij,9,26,30,7,5,18,29,57,meio
 2023/24,30,Radomlje,10,26,30,6,8,16,27,45,rebaixamento
 2023/24,31,Celje,1,72,31,22,6,3,68,26,titulo
@@ -11190,7 +11190,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,31,Koper,5,42,31,11,9,11,44,43,meio
 2023/24,31,NŠ Mura,6,35,31,9,8,14,35,50,meio
 2023/24,31,Domžale,7,35,31,11,2,18,43,52,meio
-2023/24,31,Rogaška,8,32,31,9,5,17,32,53,rebaixamento
+2023/24,31,Rogaška,8,32,31,9,5,17,32,53,meio
 2023/24,31,Aluminij,9,27,31,7,6,18,30,58,meio
 2023/24,31,Radomlje,10,27,31,6,9,16,28,46,rebaixamento
 2023/24,32,Celje,1,72,32,22,6,4,70,29,titulo
@@ -11200,7 +11200,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,32,Koper,5,43,32,11,10,11,44,43,meio
 2023/24,32,NŠ Mura,6,38,32,10,8,14,37,51,meio
 2023/24,32,Domžale,7,38,32,12,2,18,46,54,meio
-2023/24,32,Rogaška,8,32,32,9,5,18,32,56,rebaixamento
+2023/24,32,Rogaška,8,32,32,9,5,18,32,56,meio
 2023/24,32,Aluminij,9,27,32,7,6,19,30,63,meio
 2023/24,32,Radomlje,10,27,32,6,9,17,29,48,rebaixamento
 2023/24,33,Celje,1,75,33,23,6,4,71,29,titulo
@@ -11210,7 +11210,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,33,Koper,5,44,33,11,11,11,46,45,meio
 2023/24,33,NŠ Mura,6,41,33,11,8,14,40,52,meio
 2023/24,33,Domžale,7,39,33,12,3,18,47,55,meio
-2023/24,33,Rogaška,8,33,33,9,6,18,34,58,rebaixamento
+2023/24,33,Rogaška,8,33,33,9,6,18,34,58,meio
 2023/24,33,Radomlje,9,28,33,6,10,17,30,49,meio
 2023/24,33,Aluminij,10,27,33,7,6,20,31,66,rebaixamento
 2023/24,34,Celje,1,75,34,23,6,5,72,32,titulo
@@ -11220,7 +11220,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,34,Bravo,5,46,34,11,13,10,40,41,meio
 2023/24,34,NŠ Mura,6,42,34,11,9,14,40,52,meio
 2023/24,34,Domžale,7,39,34,12,3,19,48,58,meio
-2023/24,34,Rogaška,8,33,34,9,6,19,34,59,rebaixamento
+2023/24,34,Rogaška,8,33,34,9,6,19,34,59,meio
 2023/24,34,Radomlje,9,31,34,7,10,17,31,49,meio
 2023/24,34,Aluminij,10,28,34,7,7,20,32,67,rebaixamento
 2023/24,35,Celje,1,78,35,24,6,5,74,33,titulo
@@ -11230,7 +11230,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,35,Bravo,5,47,35,11,14,10,41,42,meio
 2023/24,35,NŠ Mura,6,43,35,11,10,14,41,53,meio
 2023/24,35,Domžale,7,40,35,12,4,19,49,59,meio
-2023/24,35,Rogaška,8,33,35,9,6,20,35,63,rebaixamento
+2023/24,35,Rogaška,8,33,35,9,6,20,35,63,meio
 2023/24,35,Radomlje,9,32,35,7,11,17,32,50,meio
 2023/24,35,Aluminij,10,31,35,8,7,20,36,68,rebaixamento
 2023/24,36,Celje,1,79,36,24,7,5,75,34,titulo
@@ -11240,7 +11240,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023/24,36,Koper,5,48,36,12,12,12,51,49,meio
 2023/24,36,NŠ Mura,6,43,36,11,10,15,42,55,meio
 2023/24,36,Domžale,7,43,36,13,4,19,52,60,meio
-2023/24,36,Rogaška,8,36,36,10,6,20,37,64,rebaixamento
+2023/24,36,Rogaška,8,36,36,10,6,20,37,64,meio
 2023/24,36,Radomlje,9,33,36,7,12,17,33,51,meio
 2023/24,36,Aluminij,10,31,36,8,7,21,37,71,rebaixamento
 2024/25,1,Maribor,1,3,1,1,0,0,4,1,titulo

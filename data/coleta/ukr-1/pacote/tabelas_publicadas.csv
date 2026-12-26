@@ -1067,7 +1067,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022/23,Liga,,12,Metalist 1925 Kharkiv,Metalist 1925 Kharkiv,30,6,14,10,23,42,32,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
 2022/23,Liga,,13,Veres Rivne,Veres Rivne,30,8,7,15,35,45,31,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
 2022/23,Liga,,14,Inhulets Petrove,Inhulets Petrove,30,8,7,15,22,34,31,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
-2022/23,Liga,,15,Metalist Kharkiv,Metalist Kharkiv,30,5,7,18,27,58,22,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
+2022/23,Liga,,15,Metalist Kharkiv,Metalist Kharkiv (2019),30,5,7,18,27,58,22,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
 2022/23,Liga,,16,Lviv,FC Lviv,30,3,4,23,18,52,13,https://en.wikipedia.org/wiki/2022–23_Ukrainian_Premier_League
 2022/23,Liga,,1,Shakhtar (Donetsk),Shakhtar Donetsk,30,22,6,2,69,21,72,https://www.rsssf.org/tableso/oekr2023.html
 2022/23,Liga,,2,SC Dnipro-1,Dnipro-1,30,21,4,5,61,27,67,https://www.rsssf.org/tableso/oekr2023.html
@@ -1083,7 +1083,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2022/23,Liga,,12,Metalist 1925 (Kharkiv),Metalist 1925 Kharkiv,30,6,14,10,23,42,32,https://www.rsssf.org/tableso/oekr2023.html
 2022/23,Liga,,13,Veres (Rivne),Veres Rivne,30,8,7,15,35,45,31,https://www.rsssf.org/tableso/oekr2023.html
 2022/23,Liga,,14,Inhulets (Petrove),Inhulets Petrove,30,8,7,15,22,34,31,https://www.rsssf.org/tableso/oekr2023.html
-2022/23,Liga,,15,Metalist (Kharkiv),Metalist Kharkiv,30,5,7,18,27,58,22,https://www.rsssf.org/tableso/oekr2023.html
+2022/23,Liga,,15,Metalist (Kharkiv),Metalist Kharkiv (2019),30,5,7,18,27,58,22,https://www.rsssf.org/tableso/oekr2023.html
 2022/23,Liga,,16,FC Lviv,FC Lviv,30,3,4,23,18,52,13,https://www.rsssf.org/tableso/oekr2023.html
 2023/24,Liga,,1,Shakhtar Donetsk,Shakhtar Donetsk,30,22,5,3,63,24,71,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
 2023/24,Liga,,2,Dynamo Kyiv,Dynamo Kyiv,30,22,3,5,72,28,69,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
@@ -1098,7 +1098,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2023/24,Liga,,11,Kolos Kovalivka,Kolos Kovalivka,30,7,11,12,22,31,32,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
 2023/24,Liga,,12,Chornomorets Odesa,Chornomorets Odesa,30,10,2,18,38,47,32,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
 2023/24,Liga,,13,Veres Rivne,Veres Rivne,30,6,10,14,31,46,28,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
-2023/24,Liga,,14,Obolon Kyiv,Obolon Kyiv,30,5,11,14,18,41,26,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
+2023/24,Liga,,14,Obolon Kyiv,Obolon Kyiv (2013),30,5,11,14,18,41,26,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
 2023/24,Liga,,15,Mynai,Mynai,30,5,10,15,27,50,25,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
 2023/24,Liga,,16,Metalist 1925 Kharkiv,Metalist 1925 Kharkiv,30,5,8,17,32,57,23,https://en.wikipedia.org/wiki/2023–24_Ukrainian_Premier_League
 2023/24,Liga,,1,Shakhtar (Donetsk),Shakhtar Donetsk,30,22,5,3,63,24,71,https://www.rsssf.org/tableso/oekr2024.html
@@ -1114,7 +1114,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2023/24,Liga,,11,Kolos (Kovalivka),Kolos Kovalivka,30,7,11,12,22,31,32,https://www.rsssf.org/tableso/oekr2024.html
 2023/24,Liga,,12,Chornomorets (Odesa),Chornomorets Odesa,30,10,2,18,38,47,32,https://www.rsssf.org/tableso/oekr2024.html
 2023/24,Liga,,13,Veres (Rivne),Veres Rivne,30,6,10,14,31,46,28,https://www.rsssf.org/tableso/oekr2024.html
-2023/24,Liga,,14,Obolon (Kyiv),Obolon Kyiv,30,5,11,14,18,41,26,https://www.rsssf.org/tableso/oekr2024.html
+2023/24,Liga,,14,Obolon (Kyiv),Obolon Kyiv (2013),30,5,11,14,18,41,26,https://www.rsssf.org/tableso/oekr2024.html
 2023/24,Liga,,15,FC Mynai,Mynai,30,5,10,15,27,50,25,https://www.rsssf.org/tableso/oekr2024.html
 2023/24,Liga,,16,Metalist 1925 (Kharkiv),Metalist 1925 Kharkiv,30,5,8,17,32,57,23,https://www.rsssf.org/tableso/oekr2024.html
 2024/25,Liga,,1,Dynamo Kyiv,Dynamo Kyiv,30,20,10,0,61,19,70,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
@@ -1122,12 +1122,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024/25,Liga,,3,Shakhtar Donetsk,Shakhtar Donetsk,30,18,8,4,69,26,62,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,4,Polissya Zhytomyr,Polissya Zhytomyr,30,12,12,6,38,28,48,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,5,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,13,8,9,34,26,47,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
-2024/25,Liga,,6,Karpaty Lviv,Karpaty Lviv,30,13,7,10,42,36,46,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,6,Karpaty Lviv,Karpaty Lviv (2020),30,13,7,10,42,36,46,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,7,Zorya Luhansk,Zorya Luhansk,30,12,4,14,34,39,40,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,8,Rukh Lviv,Rukh Lviv,30,9,11,10,30,27,38,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,9,Veres Rivne,Veres Rivne,30,9,9,12,33,44,36,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,10,Kolos Kovalivka,Kolos Kovalivka,30,8,12,10,27,25,36,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
-2024/25,Liga,,11,Obolon Kyiv,Obolon Kyiv,30,8,8,14,19,43,32,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
+2024/25,Liga,,11,Obolon Kyiv,Obolon Kyiv (2013),30,8,8,14,19,43,32,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,12,LNZ Cherkasy,LNZ Cherkasy,30,7,10,13,25,37,31,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,13,Vorskla Poltava,Vorskla Poltava,30,6,9,15,24,38,27,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
 2024/25,Liga,,14,Livyi Bereh Kyiv,Livyi Bereh Kyiv,30,7,5,18,18,39,26,https://en.wikipedia.org/wiki/2024–25_Ukrainian_Premier_League
@@ -1138,12 +1138,12 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2024/25,Liga,,3,Šachtár (Donéćk),Shakhtar Donetsk,30,18,8,4,69,26,62,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,4,Políssja (Žytómyr),Polissya Zhytomyr,30,12,12,6,38,28,48,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,5,Kryvbás (Krývyj Ríh),Kryvbas Kryvyi Rih,30,13,8,9,34,26,47,https://www.rsssf.org/tableso/oekr2025.html
-2024/25,Liga,,6,Karpáty (Ľviv),Karpaty Lviv,30,13,7,10,42,36,46,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,6,Karpáty (Ľviv),Karpaty Lviv (2020),30,13,7,10,42,36,46,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,7,Zórja (Luhánśk),Zorya Luhansk,30,12,4,14,34,39,40,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,8,Ruch (Ľviv),Rukh Lviv,30,9,11,10,30,27,38,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,9,Véres (Rívne),Veres Rivne,30,9,9,12,33,44,36,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,10,Kólos (Kovalívka),Kolos Kovalivka,30,8,12,10,27,25,36,https://www.rsssf.org/tableso/oekr2025.html
-2024/25,Liga,,11,Obolóń (Kýjiv),Obolon Kyiv,30,8,8,14,19,43,32,https://www.rsssf.org/tableso/oekr2025.html
+2024/25,Liga,,11,Obolóń (Kýjiv),Obolon Kyiv (2013),30,8,8,14,19,43,32,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,12,LNZ (Čerkásy),LNZ Cherkasy,30,7,10,13,25,37,31,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,13,Vorsklá (Poltáva),Vorskla Poltava,30,6,9,15,24,38,27,https://www.rsssf.org/tableso/oekr2025.html
 2024/25,Liga,,14,Lívyj Béreh (Kýjiv),Livyi Bereh Kyiv,30,7,5,18,18,39,26,https://www.rsssf.org/tableso/oekr2025.html
@@ -1157,10 +1157,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025/26,Liga,,6,Kolos Kovalivka,Kolos Kovalivka,30,13,10,7,30,25,49,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,7,Kryvbas Kryvyi Rih,Kryvbas Kryvyi Rih,30,13,9,8,53,46,48,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,8,Zorya Luhansk,Zorya Luhansk,30,12,10,8,42,36,46,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
-2025/26,Liga,,9,Karpaty Lviv,Karpaty Lviv,30,10,11,9,40,31,41,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,9,Karpaty Lviv,Karpaty Lviv (2020),30,10,11,9,40,31,41,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,10,Epitsentr Kamianets-Podilskyi,Epitsentr Kamianets-Podilskyi,30,8,8,14,36,45,32,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,11,Veres Rivne,Veres Rivne,30,7,10,13,26,40,31,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
-2025/26,Liga,,12,Obolon Kyiv,Obolon Kyiv,30,7,10,13,28,49,31,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
+2025/26,Liga,,12,Obolon Kyiv,Obolon Kyiv (2013),30,7,10,13,28,49,31,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,13,Kudrivka,Kudrivka,30,7,7,16,32,48,28,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,14,Rukh Lviv,Rukh Lviv,30,6,3,21,20,51,21,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
 2025/26,Liga,,15,Oleksandriya,Oleksandriya,30,3,8,19,24,58,17,https://en.wikipedia.org/wiki/2025–26_Ukrainian_Premier_League
@@ -1173,10 +1173,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2025/26,Liga,,6,Kólos (Kovalívka),Kolos Kovalivka,30,13,10,7,30,25,49,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,7,Kryvbás (Krývyj Ríh),Kryvbas Kryvyi Rih,30,13,9,8,53,46,48,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,8,Zórja (Luhánśk),Zorya Luhansk,30,12,10,8,42,36,46,https://www.rsssf.org/tableso/oekr2026.html
-2025/26,Liga,,9,Karpáty (Ĺviv),Karpaty Lviv,30,10,11,9,40,31,41,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,9,Karpáty (Ĺviv),Karpaty Lviv (2020),30,10,11,9,40,31,41,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,10,Epicenter (Kam'janéć-Pod.),Epitsentr Kamianets-Podilskyi,30,8,8,14,36,45,32,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,11,Véres (Rívne),Veres Rivne,30,7,10,13,26,40,31,https://www.rsssf.org/tableso/oekr2026.html
-2025/26,Liga,,12,Obolóń (Kýjiv),Obolon Kyiv,30,7,10,13,28,49,31,https://www.rsssf.org/tableso/oekr2026.html
+2025/26,Liga,,12,Obolóń (Kýjiv),Obolon Kyiv (2013),30,7,10,13,28,49,31,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,13,FC Kúdrivka,Kudrivka,30,7,7,16,32,48,28,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,14,Ruch (Ĺviv),Rukh Lviv,30,6,3,21,20,51,21,https://www.rsssf.org/tableso/oekr2026.html
 2025/26,Liga,,15,FC Olexandríja,Oleksandriya,30,3,8,19,24,58,17,https://www.rsssf.org/tableso/oekr2026.html

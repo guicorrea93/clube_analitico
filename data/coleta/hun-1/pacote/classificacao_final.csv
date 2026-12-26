@@ -1451,7 +1451,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,3,Videoton,30,19,7,4,52,24,64,0,,Wikipédia (ordem oficial),
 2005/06,4,MTK,30,18,6,6,65,33,60,0,,Wikipédia (ordem oficial),
 2005/06,5,Tatabánya,30,11,8,11,46,45,41,0,,Wikipédia (ordem oficial),
-2005/06,6,Ferencváros,30,10,11,9,43,38,41,0,rebaixado,Wikipédia (ordem oficial),
+2005/06,6,Ferencváros,30,10,11,9,43,38,41,0,,Wikipédia (ordem oficial),"não caiu: expulso da 1ª divisão: a licença de 2006/07 foi retirada em 25/07/2006, três dias antes do início da temporada, por não cumprir as exigências financeiras (RSSSF hong06: ""Expelled""; o Vasas, 15º, ficou com a vaga)"
 2005/06,7,Kaposvár,30,10,7,13,35,41,37,0,,Wikipédia (ordem oficial),
 2005/06,8,Diósgyőr,30,10,7,13,33,44,37,0,,Wikipédia (ordem oficial),
 2005/06,9,Győri ETO,30,9,9,12,47,50,36,0,,Wikipédia (ordem oficial),
@@ -1460,7 +1460,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,12,Pécsi MFC,30,8,9,13,37,41,33,0,,Wikipédia (ordem oficial),
 2005/06,13,Honvéd,30,8,9,13,33,52,33,0,,Wikipédia (ordem oficial),
 2005/06,14,REAC,30,7,5,18,30,59,26,0,,Wikipédia (ordem oficial),
-2005/06,15,Vasas,30,5,10,15,32,47,25,0,,Wikipédia (ordem oficial),
+2005/06,15,Vasas,30,5,10,15,32,47,25,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou com a vaga do Ferencváros, expulso sem a licença (RSSSF hong06: ""Reprieved"")"
 2005/06,16,Pápa,30,5,7,18,30,76,22,0,rebaixado,Wikipédia (ordem oficial),
 2006/07,1,Debrecen,30,22,3,5,63,21,69,0,campeao,Wikipédia (ordem oficial),
 2006/07,2,MTK,30,19,4,7,61,33,61,0,,Wikipédia (ordem oficial),
@@ -1597,11 +1597,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2014/15,5,Paks,30,14,9,7,44,27,51,0,,Wikipédia (ordem oficial),
 2014/15,6,Újpest,30,14,9,7,40,28,51,0,,Wikipédia (ordem oficial),
 2014/15,7,Diósgyőr,30,13,9,8,43,36,48,0,,Wikipédia (ordem oficial),
-2014/15,8,Győri ETO,30,10,8,12,41,44,38,0,rebaixado,Wikipédia (ordem oficial),
-2014/15,9,Kecskemét,30,10,8,12,30,39,38,0,rebaixado,Wikipédia (ordem oficial),
+2014/15,8,Győri ETO,30,10,8,12,41,44,38,0,,Wikipédia (ordem oficial),"não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: ""Denied Licence""; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)"
+2014/15,9,Kecskemét,30,10,8,12,30,39,38,0,,Wikipédia (ordem oficial),"não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: ""Denied Licence""; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)"
 2014/15,10,Puskás Akadémia,30,10,5,15,35,40,35,0,,Wikipédia (ordem oficial),
-2014/15,11,Pécsi MFC,30,8,7,15,32,51,31,0,rebaixado,Wikipédia (ordem oficial),
-2014/15,12,Nyíregyháza,30,8,6,16,33,49,30,0,rebaixado,Wikipédia (ordem oficial),
+2014/15,11,Pécsi MFC,30,8,7,15,32,51,31,0,,Wikipédia (ordem oficial),"não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: ""Denied Licence""; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)"
+2014/15,12,Nyíregyháza,30,8,6,16,33,49,30,0,,Wikipédia (ordem oficial),"não caiu: não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: ""Denied Licence""; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)"
 2014/15,13,Honvéd,30,6,10,14,26,36,28,0,,Wikipédia (ordem oficial),
 2014/15,14,Haladás,30,7,4,19,26,53,25,0,,Wikipédia (ordem oficial),
 2014/15,15,Dunaújváros PASE,30,5,8,17,26,49,22,-1,rebaixado,Wikipédia (ordem oficial),Dunaújváros: 1 ponto a menos

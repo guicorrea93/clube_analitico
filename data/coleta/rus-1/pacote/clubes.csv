@@ -11,7 +11,7 @@ Dynamo Makhachkala,,Makhachkala,RUS,espn:Dynamo Makhachkala:2024/25-2025/26|ogol
 Dynamo Moscow,,Moscou,RUS,espn:Dinamo Moscow:2007-2025/26|ogol:Dynamo Moskva:1993-2025/26|rsssf:Dinamo (Moskva):2022/23-2023/24|rsssf:Dinamo Moskva:1992-2021/22|rsssf:Dinámo (Moskvá):2024/25-2025/26|wikipedia:Dynamo Moscow:1992-2025/26
 Dynamo Stavropol,,Stavropol,RUS,ogol:Dynamo Stavropol:1993-1994|rsssf:Dinamo Stavropol:1992-1994|wikipedia:Dynamo Stavropol:1992-1994
 Elista,,Elista,RUS,ogol:Uralan:1998-2003|rsssf:Uralan Elista:1998-2003|wikipedia:Uralan Elista:1998-2003|epoca:Uralan Elista:1998-2003
-FC Moscow,,Moscou,RUS,espn:FC Moscow:2007-2009|ogol:FK Moskva:2004-2009|rsssf:FK Moskva:2004-2009|wikipedia:FC Moscow:2004-2009
+FC Moscow,,Moscou,RUS,espn:FC Moscow:2007-2009|ogol:FK Moskva:2004-2009|ogol:Torpedo ZIL:2001-2003|rsssf:FK Moskva:2004-2009|rsssf:Torpedo-Metallurg Moskva:2003|rsssf:Torpedo-ZIL Moskva:2001-2002|wikipedia:FC Moscow:2004-2009|wikipedia:Torpedo-Metallurg Moscow:2003|wikipedia:Torpedo-ZIL Moscow:2001-2002|epoca:Torpedo-ZIL Moscow:2001-2002|epoca:Torpedo-Metallurg Moscow:2003
 Fakel Voronezh,,Voronezh,RUS,espn:Fakel Voronezh:2022/23-2024/25|ogol:Fakel Voronezh:1997-2024/25|rsssf:Fakel (Voronezh):2022/23-2023/24|rsssf:Fakel Voronezh:1992-2001|rsssf:Fákel (Vorónež):2024/25|wikipedia:Fakel Voronezh:1992-2024/25
 KAMAZ Naberezhnye Chelny,,Naberezhnye Chelny,RUS,ogol:Kamaz:1993-1997|rsssf:KamAZ Naberezhnyye Chelny:1993-1994|rsssf:KamAZ-Chally Naberezhnyye Chelny:1995-1997|wikipedia:KAMAZ Naberezhnye Chelny:1993-1997|wikipedia:KAMAZ-Chally Naberezhnye Chelny:1996|epoca:KAMAZ-Chally Naberezhnye Chelny:1996
 Khimki,,Khimki,RUS,espn:FC Khimki:2007-2024/25|ogol:Khimki:2007-2024/25|rsssf:FC Hímki:2024/25|rsssf:FC Khimki:2020/21-2022/23|rsssf:FK Khimki:2007-2009|wikipedia:Khimki:2007-2024/25
@@ -28,7 +28,8 @@ Okean Nakhodka,,Nakhodka,RUS,ogol:Okean Nakhodka:1993|rsssf:Okean Nakhodka:1992-
 Orenburg,,Orenburg,RUS,espn:Gazovik Orenburg:2016/17-2025/26|ogol:FK Orenburg:2016/17-2025/26|rsssf:FC Orenburg:2016/17-2023/24|rsssf:FC Orenbúrg:2024/25-2025/26|wikipedia:Orenburg:2016/17-2025/26
 Presnya Moscow,,Moscou,RUS,ogol:Asmaral Moskva:1993|rsssf:Asmaral Moskva:1992-1993|wikipedia:Asmaral Moscow:1992-1993|epoca:Asmaral Moscow:1992-1993
 Rostov,,Rostov-on-Don,RUS,espn:Rostov:2007-2025/26|ogol:FK Rostov:1993-2025/26|rsssf:FC Rostov:2015/16-2023/24|rsssf:FC Rostóv:2024/25-2025/26|rsssf:FK Rostov:2003-2014/15|rsssf:RostSelMash Rostov-na-Donu:1992-1998|rsssf:Rostselmash Rostov-na-Donu:1999-2002|wikipedia:Rostov:2003-2025/26|wikipedia:Rostselmash:1992-2002|epoca:Rostselmash:1992-2002
-Rotor Volgograd,,Volgograd,RUS,espn:FC Rotor Volgograd:2020/21|ogol:Rotor Volgograd:1993-2020/21|rsssf:Rotor Volgograd:1992-2020/21|wikipedia:Rotor Volgograd:1992-2020/21
+Rotor Volgograd,,Volgograd,RUS,ogol:Rotor Volgograd:1993-2004|rsssf:Rotor Volgograd:1992-2004|wikipedia:Rotor Volgograd:1992-2004
+Rotor Volgograd (2016),,Volgograd,RUS,espn:FC Rotor Volgograd:2020/21|ogol:Rotor Volgograd:2020/21|rsssf:Rotor Volgograd:2020/21|wikipedia:Rotor Volgograd:2020/21
 Rubin Kazan,,Kazan,RUS,espn:Rubin Kazan:2007-2025/26|ogol:Rubin Kazan:2003-2025/26|rsssf:Rubin (Kazan):2023/24|rsssf:Rubin Kazan:2003-2021/22|rsssf:Rubín (Kazáń):2024/25-2025/26|wikipedia:Rubin Kazan:2003-2025/26
 SKA-Khabarovsk,,Khabarovsk,RUS,espn:SKA-Khabarovsk:2017/18|ogol:SKA-Energia:2017/18|rsssf:SKA Khabarovsk:2017/18|wikipedia:SKA-Khabarovsk:2017/18
 Saturn Ramenskoye,,Ramenskoye,RUS,espn:Saturn Moscow:2007-2010|ogol:Saturn:1999-2010|rsssf:Saturn Moskovskaya Oblast:2004-2010|rsssf:Saturn Moskovskaya oblast:2000-2001|rsssf:Saturn REN TV Moskovsk. obl:2002|rsssf:Saturn Ramenskoye:1999|rsssf:Saturn Ren TV Moskovsk. obl:2003|wikipedia:Saturn:1999-2010
@@ -43,7 +44,6 @@ Tambov,,Tambov,RUS,espn:FC Tambov:2019/20-2020/21|ogol:Tambov:2019/20-2020/21|rs
 Tekstilshchik Kamyshin,,Kamyshin,RUS,ogol:Tekstilshchik Kamyshin:1993-1996|rsssf:Energy-Textilshchik Kamyshin:1996|rsssf:Textilshchik Kamyshin:1992-1995|wikipedia:Energiya-Tekstilshchik Kamyshin:1996|wikipedia:Tekstilshchik Kamyshin:1992-1995|epoca:Energiya-Tekstilshchik Kamyshin:1996
 Tom Tomsk,,Tomsk,RUS,espn:FK Tom Tomsk:2007-2016/17|ogol:Tom Tomsk:2005-2016/17|rsssf:Tom Tomsk:2005-2016/17|wikipedia:Tom Tomsk:2005-2016/17
 Torpedo Moscow,,Moscou,RUS,espn:FK Torpedo Moscow:2014/15-2022/23|ogol:Torpedo:1993-2022/23|rsssf:Torpedo (Moskva):2022/23|rsssf:Torpedo Moskva:1992-2014/15|rsssf:Torpedo-Luzhniki Moskva:1996-1997|wikipedia:Torpedo Moscow:1992-2022/23|wikipedia:Torpedo-Luzhniki Moscow:1996|epoca:Torpedo-Luzhniki Moscow:1996
-Torpedo-ZIL Moscow,,Moscou,RUS,ogol:Torpedo ZIL:2001-2003|rsssf:Torpedo-Metallurg Moskva:2003|rsssf:Torpedo-ZIL Moskva:2001-2002|wikipedia:Torpedo-Metallurg Moscow:2003|wikipedia:Torpedo-ZIL Moscow:2001-2002|epoca:Torpedo-Metallurg Moscow:2003
 Tosno,,Tosno,RUS,espn:FC Tosno:2017/18|ogol:Tosno:2017/18|rsssf:FC Tosno:2017/18|wikipedia:Tosno:2017/18
 Tyumen,,Tyumen,RUS,ogol:Tyumen:1994-1998|rsssf:Dinamo-Gazovik Tyumen:1992-1995|rsssf:FK Tyumen:1997-1998|wikipedia:Dynamo-Gazovik Tyumen:1992-1995|wikipedia:Tyumen:1997-1998|epoca:Dynamo-Gazovik Tyumen:1992-1995
 Ufa,,Ufa,RUS,espn:FC Ufa:2014/15-2021/22|ogol:Ufa:2014/15-2021/22|rsssf:FC Ufa:2015/16-2021/22|rsssf:FK Ufa:2014/15|wikipedia:Ufa:2014/15-2021/22

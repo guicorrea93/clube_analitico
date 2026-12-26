@@ -212,7 +212,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1953,8,Universitatea Cluj,21,7,4,10,24,31,18,0,,Wikipédia (ordem oficial),
 1953,9,Jiul Petroșani,21,6,6,9,23,32,18,0,,Wikipédia (ordem oficial),
 1953,10,CFR Timișoara,21,4,9,8,14,23,17,0,,Wikipédia (ordem oficial),
-1953,11,CA Câmpulung Moldovenesc,11,5,5,1,14,6,15,0,rebaixado,Wikipédia (ordem oficial),
+1953,11,CA Câmpulung Moldovenesc,11,5,5,1,14,6,15,0,,Wikipédia (ordem oficial),"não caiu: dissolvido no verão de 1953, depois do 1º turno (Wikipédia: ""CA Câmpulung Moldovenesc was disbanded in the summer of 1953, after the first part of the season"")"
 1953,12,CA Oradea,21,5,5,11,19,29,15,0,,Wikipédia (ordem oficial),
 1954,1,UTA Arad,26,15,5,6,37,29,35,0,campeao,Wikipédia (ordem oficial),
 1954,2,FCSB,26,13,8,5,35,25,34,0,,Wikipédia (ordem oficial),
@@ -1052,7 +1052,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,1,FCSB,30,19,7,4,49,16,64,0,campeao,Wikipédia (ordem oficial),
 2005/06,2,Rapid București,30,17,8,5,47,23,59,0,,Wikipédia (ordem oficial),
 2005/06,3,Dinamo București,30,17,5,8,56,32,56,0,,Wikipédia (ordem oficial),confronto direto: DIN 4-5 SPO; SPO 0-2 DIN
-2005/06,4,Sportul Studențesc,30,17,5,8,54,35,55,-1,rebaixado,Wikipédia (ordem oficial),confronto direto: DIN 4-5 SPO; SPO 0-2 DIN
+2005/06,4,Sportul Studențesc,30,17,5,8,54,35,55,-1,,Wikipédia (ordem oficial),"confronto direto: DIN 4-5 SPO; SPO 0-2 DIN; não caiu: impedido de jogar 2006/07 por não cumprir os requisitos da licença, 4º colocado; o Pandurii, 15º, ficou na Liga I (Wikipédia: ""was denied the right to participate ... because it failed to meet the licensing requirements"")"
 2005/06,5,CFR Cluj,30,14,8,8,36,27,50,0,,Wikipédia (ordem oficial),
 2005/06,6,Progresul București,30,13,7,10,32,37,46,0,,Wikipédia (ordem oficial),
 2005/06,7,Farul Constanța,30,14,3,13,39,38,45,0,,Wikipédia (ordem oficial),
@@ -1063,7 +1063,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,12,Argeș Pitești,30,8,8,14,27,37,32,0,,Wikipédia (ordem oficial),
 2005/06,13,Jiul Petroșani,30,7,9,14,28,39,30,0,,Wikipédia (ordem oficial),
 2005/06,14,FC Vaslui,30,6,11,13,23,37,29,0,,Wikipédia (ordem oficial),
-2005/06,15,Pandurii Târgu Jiu,30,6,7,17,22,44,25,0,,Wikipédia (ordem oficial),
+2005/06,15,Pandurii Târgu Jiu,30,6,7,17,22,44,25,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou na Liga I porque o Sportul Studențesc não teve a licença (Wikipédia: ""Pandurii Lignitul Târgu Jiu (15th place) was spared from relegation"")"
 2005/06,16,FCM Bacău,30,3,5,22,16,55,14,0,rebaixado,Wikipédia (ordem oficial),
 2006/07,1,Dinamo București,34,23,8,3,63,24,77,0,campeao,Wikipédia (ordem oficial),
 2006/07,2,FCSB,34,21,8,5,61,22,71,0,,Wikipédia (ordem oficial),
@@ -1115,7 +1115,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,12,Oțelul Galați,34,11,7,16,37,48,40,0,,Wikipédia (ordem oficial),
 2008/09,13,Gloria Bistrița,34,11,5,18,32,44,38,0,,Wikipédia (ordem oficial),
 2008/09,14,Politehnica Iași,34,10,7,17,32,47,37,0,,Wikipédia (ordem oficial),
-2008/09,15,Gaz Metan Mediaș,34,10,6,18,36,51,36,0,,Wikipédia (ordem oficial),
+2008/09,15,Gaz Metan Mediaș,34,10,6,18,36,51,36,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou na Liga I como o melhor dos rebaixados, porque o Argeș Pitești foi rebaixado por suborno de árbitros (Wikipédia: ""Gaz Metan as best-placed relegated team were therefore spared from relegation"")"
 2008/09,16,Farul Constanța,34,8,6,20,27,56,30,0,rebaixado,Wikipédia (ordem oficial),
 2008/09,17,CS Otopeni,34,5,7,22,32,54,22,0,rebaixado,Wikipédia (ordem oficial),
 2008/09,18,Gloria Buzău,34,4,5,25,23,62,17,0,rebaixado,Wikipédia (ordem oficial),
@@ -1130,15 +1130,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,9,FC Brașov,34,12,10,12,40,30,46,0,,Wikipédia (ordem oficial),
 2009/10,10,Gaz Metan Mediaș,34,9,15,10,33,37,42,0,,Wikipédia (ordem oficial),
 2009/10,11,Gloria Bistrița,34,10,11,13,35,46,41,0,,Wikipédia (ordem oficial),
-2009/10,12,Internațional Curtea de Argeș,34,10,6,18,32,49,36,0,rebaixado,Wikipédia (ordem oficial),"confronto direto: INT: 7, 6-4; CRA: 6, 4-6; AST: 4, 5-5"
+2009/10,12,Internațional Curtea de Argeș,34,10,6,18,32,49,36,0,,Wikipédia (ordem oficial),"confronto direto: INT: 7, 6-4; CRA: 6, 4-6; AST: 4, 5-5; não caiu: licença negada para 2010/11, 12º colocado; o Pandurii, o melhor dos rebaixados, ficou (Wikipédia: ""Internațional were denied a licence for the 2010–11 season"")"
 2009/10,13,FC U Craiova 1948,34,11,3,20,44,52,36,0,,Wikipédia (ordem oficial),"confronto direto: INT: 7, 6-4; CRA: 6, 4-6; AST: 4, 5-5"
 2009/10,14,Astra Giurgiu,34,8,12,14,33,45,36,0,,Wikipédia (ordem oficial),"confronto direto: INT: 7, 6-4; CRA: 6, 4-6; AST: 4, 5-5"
-2009/10,15,Pandurii Târgu Jiu,34,7,13,14,19,30,34,0,,Wikipédia (ordem oficial),
+2009/10,15,Pandurii Târgu Jiu,34,7,13,14,19,30,34,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou na Liga I como o melhor dos rebaixados, porque o Internațional não teve a licença (Wikipédia: ""Pandurii Târgu Jiu as the best-placed relegated team were therefore spared from relegation"")"
 2009/10,16,Politehnica Iași,34,7,10,17,28,50,31,0,rebaixado,Wikipédia (ordem oficial),
 2009/10,17,Ceahlăul Piatra Neamț,34,6,10,18,28,57,28,0,rebaixado,Wikipédia (ordem oficial),
 2009/10,18,Unirea Alba Iulia,34,7,5,22,33,62,26,0,rebaixado,Wikipédia (ordem oficial),
 2010/11,1,Oțelul Galați,34,21,7,6,46,25,70,0,campeao,Wikipédia (ordem oficial),
-2010/11,2,Politehnica Timișoara,34,17,15,2,63,38,66,0,rebaixado,Wikipédia (ordem oficial),
+2010/11,2,Politehnica Timișoara,34,17,15,2,63,38,66,0,,Wikipédia (ordem oficial),"não caiu: licença negada para 2011/12 pelas dívidas, 2º colocado (Wikipédia: ""Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt"")"
 2010/11,3,FC Vaslui,34,18,11,5,51,28,65,0,,Wikipédia (ordem oficial),
 2010/11,4,Rapid București,34,16,11,7,43,22,59,0,,Wikipédia (ordem oficial),
 2010/11,5,FCSB,34,16,9,9,44,27,57,0,,Wikipédia (ordem oficial),
@@ -1150,11 +1150,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,11,Astra Giurgiu,34,10,15,9,36,30,45,0,,Wikipédia (ordem oficial),"confronto direto: TMU: 8, 3-1; CFR: 3, 4-5; AST: 3, 3-4"
 2010/11,12,FC Brașov,34,10,13,11,34,40,43,0,,Wikipédia (ordem oficial),
 2010/11,13,Pandurii Târgu Jiu,34,9,10,15,36,46,37,0,,Wikipédia (ordem oficial),
-2010/11,14,Gloria Bistrița,34,8,11,15,34,49,35,0,rebaixado,Wikipédia (ordem oficial),
+2010/11,14,Gloria Bistrița,34,8,11,15,34,49,35,0,,Wikipédia (ordem oficial),"não caiu: licença negada para 2011/12 pelas dívidas, 14º colocado, fora da zona (Wikipédia: ""Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt"")"
 2010/11,15,FC U Craiova 1948,34,7,9,18,35,48,30,0,rebaixado,Wikipédia (ordem oficial),
 2010/11,16,Victoria Brănești,34,5,10,19,35,61,25,0,rebaixado,Wikipédia (ordem oficial),confronto direto: VIC 4-1 UUR; UUR 2-1 VIC
 2010/11,17,Unirea Urziceni,34,6,7,21,23,63,25,0,rebaixado,Wikipédia (ordem oficial),confronto direto: VIC 4-1 UUR; UUR 2-1 VIC
-2010/11,18,Sportul Studențesc,34,7,2,25,38,58,23,0,,Wikipédia (ordem oficial),
+2010/11,18,Sportul Studențesc,34,7,2,25,38,58,23,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou na Liga I, o único dos rebaixados com a licença (Wikipédia: ""Sportul Studențesc as the only team from the relegated sides holding a Liga I licence were hence spared from relegation"")"
 2011/12,1,CFR Cluj,34,21,8,5,63,31,71,0,campeao,Wikipédia (ordem oficial),
 2011/12,2,FC Vaslui,34,22,4,8,58,29,70,0,,Wikipédia (ordem oficial),
 2011/12,3,FCSB,34,19,9,6,47,26,66,0,,Wikipédia (ordem oficial),
@@ -1180,14 +1180,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,5,FC Vaslui,34,16,10,8,50,34,58,0,,Wikipédia (ordem oficial),
 2012/13,6,Dinamo București,34,16,8,10,48,40,56,0,,Wikipédia (ordem oficial),
 2012/13,7,FC Brașov,34,14,9,11,50,51,51,0,,Wikipédia (ordem oficial),
-2012/13,8,Rapid București,34,13,10,11,35,35,49,0,rebaixado,Wikipédia (ordem oficial),confronto direto: CFR 0-0 RAP; RAP 3-2 CFR
+2012/13,8,Rapid București,34,13,10,11,35,35,49,0,,Wikipédia (ordem oficial),"confronto direto: CFR 0-0 RAP; RAP 3-2 CFR; não caiu: licença negada para 2013/14, 8º colocado; o Concordia Chiajna, 15º, ficou (Wikipédia: ""Rapid did not obtain a licence for the 2013–14 season, therefore Concordia Chiajna were spared from relegation"")"
 2012/13,9,CFR Cluj,34,12,13,9,56,39,49,0,,Wikipédia (ordem oficial),confronto direto: CFR 0-0 RAP; RAP 3-2 CFR
 2012/13,10,Gaz Metan Mediaș,34,12,10,12,42,46,46,0,,Wikipédia (ordem oficial),
 2012/13,11,Oțelul Galați,34,11,10,13,38,42,41,-2,,Wikipédia (ordem oficial),2 pontos a menos por dívidas com o empresário Codoban Tătar Ionel
 2012/13,12,Universitatea Cluj,34,10,8,16,39,55,38,0,,Wikipédia (ordem oficial),
 2012/13,13,FCV Farul Constanța,34,8,12,14,45,57,36,0,,Wikipédia (ordem oficial),
 2012/13,14,Ceahlăul Piatra Neamț,34,9,7,18,41,59,34,0,,Wikipédia (ordem oficial),
-2012/13,15,Concordia Chiajna,34,7,12,15,29,49,33,0,,Wikipédia (ordem oficial),
+2012/13,15,Concordia Chiajna,34,7,12,15,29,49,33,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: ficou na Liga I porque o Rapid não teve a licença (Wikipédia: ""therefore Concordia Chiajna were spared from relegation"")"
 2012/13,16,Turnu Severin,34,7,11,16,36,47,32,0,rebaixado,Wikipédia (ordem oficial),
 2012/13,17,Politehnica Iași (2010),34,7,5,22,31,50,26,0,rebaixado,Wikipédia (ordem oficial),
 2012/13,18,Gloria Bistrița,34,3,9,22,21,69,18,0,rebaixado,Wikipédia (ordem oficial),
@@ -1196,7 +1196,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,3,Petrolul Ploiești,34,18,14,2,53,20,68,0,,Wikipédia (ordem oficial),
 2013/14,4,Dinamo București,34,17,8,9,52,34,59,0,,Wikipédia (ordem oficial),
 2013/14,5,CFR Cluj,34,13,12,9,44,33,51,0,,Wikipédia (ordem oficial),
-2013/14,6,FC Vaslui,34,15,6,13,38,32,51,0,rebaixado,Wikipédia (ordem oficial),
+2013/14,6,FC Vaslui,34,15,6,13,38,32,51,0,,Wikipédia (ordem oficial),"não caiu: licença negada para 2014/15 por razões financeiras, 6º colocado (Wikipédia: ""Vaslui did not receive a license for financial reasons"")"
 2013/14,7,Pandurii Târgu Jiu,34,14,8,12,59,39,50,0,,Wikipédia (ordem oficial),
 2013/14,8,FC Botoșani,34,12,7,15,36,52,43,0,,Wikipédia (ordem oficial),
 2013/14,9,Ceahlăul Piatra Neamț,34,10,11,13,27,31,41,0,,Wikipédia (ordem oficial),confronto direto: Oțelul 0-1 Ceahlăul; Ceahlăul 2-0 Oțelul

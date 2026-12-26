@@ -4,7 +4,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 
 **Edições:** 34, de 1992/93 a 2025/26: a liga do país depois da dissolução da Iugoslávia. A Primeira Liga da RF Iugoslávia (1992/93 a 2001/02), a da Sérvia e Montenegro (2002/03 a 2004/05), a SuperLiga da Sérvia e Montenegro (2005/06) e a SuperLiga da Sérvia (desde 2006/07). Os clubes de Montenegro jogaram até 2005/06 (país MNE). Ficam de fora a liga iugoslava de 1923 a 1991/92 (a competição seguinte, yug-1), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 9800 jogos (7783 com data, 5258 com a hora local, 7826 com rodada), 24879 gols, 65 clubes. Sem a ESPN e sem o football-data (não têm a liga sérvia): sem autores dos gols nem cartões.
+**Total:** 9800 jogos (7785 com data, 5258 com a hora local, 7826 com rodada), 24879 gols, 65 clubes. Sem a ESPN e sem o football-data (não têm a liga sérvia): sem autores dos gols nem cartões.
 
 **Fontes:**
 - ogol (zerozero: "liga-jugoslava", "liga-servia-e-montenegro" e "liga-servia"): base dos jogos em 1999/00 e desde 2003/04, com data, hora (no horário de Brasília; no pacote, a hora local da Sérvia) e rodada (as outras edições vêm vazias); calendários em `data/cache/ogol-srb-1/`;
@@ -80,7 +80,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 ### 1996/97
 
 - Rad 1-2 Mladost Lučani: jogo a mais na matriz da Wikipédia (a RSSSF tem os 198 jogos da Liga IA, sem este; sem ele, as tabelas fecham): fora do pacote
-- RSSSF rodada a rodada: 396 de 396 jogos da matriz com a rodada (155 com a data; 47 sem data, com o intervalo da rodada na observação, D-228); 2 jogos da RSSSF sem par na matriz (ex.: Loznica 0-0 Buducnost, rodada 33)
+- RSSSF rodada a rodada: 396 de 396 jogos da matriz com a rodada (156 com a data; 48 sem data, com o intervalo da rodada na observação, D-228); 2 jogos da RSSSF sem par na matriz (ex.: Loznica 0-0 Buducnost, rodada 33)
 - tabela (Liga IA) da Wikipédia x jogos — Proleter Zrenjanin tabela [33, 12, 6, 15, 48, 46, 42] jogos [33, 12, 6, 15, 48, 49, 42] (a tabela da RSSSF fecha com os jogos)
 
 ### 1997/98
@@ -89,7 +89,7 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - Rad x Čukarički (rodada 23): fica 2-1 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 1-1
 - Budućnost Podgorica x Čukarički (rodada 24): fica 2-1 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 2-0
 - Budućnost Podgorica x Hajduk Kula (rodada 26): fica 1-0 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 0-0
-- RSSSF rodada a rodada: 198 de 396 jogos da matriz com a rodada (51 com a data; 104 sem data, com o intervalo da rodada na observação, D-228)
+- RSSSF rodada a rodada: 198 de 396 jogos da matriz com a rodada (52 com a data; 104 sem data, com o intervalo da rodada na observação, D-228)
 - tabela (Liga IB) da Wikipédia x jogos — OFK Beograd tabela [33, 19, 8, 6, 61, 34, 65] jogos [33, 19, 8, 6, 61, 35, 65]
 - tabela (Liga IB) da Wikipédia x jogos — Smederevo tabela [33, 19, 6, 8, 46, 23, 63] jogos [33, 19, 6, 8, 45, 23, 63]
 - tabela (Liga IB) da Wikipédia x jogos — Sutjeska Nikšić tabela [33, 8, 8, 17, 34, 43, 32] jogos [33, 8, 8, 17, 34, 44, 32]
@@ -161,6 +161,8 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - placar diferente na matriz da Wikipédia — Železnik x Smederevo: ogol 0-1; Wikipédia 0-0
 - placar diferente na matriz da Wikipédia — Železnik x Sutjeska Nikšić: ogol 1-0; Wikipédia 5-0
 - Železnik não está na temporada seguinte, mas não caiu: fundiu-se com o Voždovac em 28/06/2005, e o Voždovac ficou com a vaga dele na 1ª divisão (Wikipédia, artigo do FK Voždovac: "merged with Voždovac... Voždovac gained access to the 2005–06 First League")
+- Radnički Beograd não está na temporada seguinte, mas não caiu: desistiu da liga depois da temporada, 12º colocado, fora da zona (RSSSF, joeg05.html: "Withdraw")
+- rebaixados (Hajduk Beograd, Sutjeska Nikšić, Čukarički) diferentes da marca da Wikipédia (Hajduk Beograd, Radnički Beograd, Sutjeska Nikšić, Čukarički)
 - 122 jogos com a hora da fonte depois da meia-noite na hora local (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: Hajduk Beograd x Smederevo (2004-08-07, 20:00 no ogol); Red Star Belgrade x Borac Čačak (2004-08-07, 20:00 no ogol); Zemun x Budućnost Podgorica (2004-08-07, 20:00 no ogol); Zeta x Radnički Beograd (2004-08-07, 20:00 no ogol); Čukarički x Hajduk Kula (2004-08-07, 20:00 no ogol); e mais 117
 
 ### 2005/06
@@ -184,7 +186,8 @@ Gerado por `python coleta/srb-1/importar.py`. Pacote em `data/coleta/srb-1/pacot
 - placar diferente na matriz da Wikipédia — Vojvodina x Partizan: ogol 0-1, 1-1; Wikipédia 0-1, 3-2
 - placar diferente na matriz da Wikipédia — Vojvodina x Smederevo: ogol 2-1; Wikipédia 2-1, 1-1
 - tabela da RSSSF x jogos — Bežanija tabela [33, 5, 4, 24, 31, 58, 17] jogos [33, 5, 4, 24, 31, 58, 19] (a tabela da Wikipédia fecha com os jogos)
-- rebaixados (Bežanija, Mladost Lučani, Smederevo) diferentes da marca da Wikipédia (Banat Zrenjanin, Bežanija)
+- Mladost Lučani não está na temporada seguinte, mas não caiu: desistiu da SuperLiga de 2008/09 por problemas financeiros em 02/07/2008, 7º colocado; a vaga foi para o Banat (Wikipédia, 2008/09: "Mladost Lučani declined their participation for the 2008–09 season due to financial problems")
+- rebaixados (Bežanija, Smederevo) diferentes da marca da Wikipédia (Banat Zrenjanin, Bežanija)
 
 ### 2008/09
 

@@ -4,9 +4,11 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 
 **Edições:** 87, de 1930 a 2025/26: os títulos oficiais da lista da RSSSF (albachamp.html, "Number of Wins (87; does not include tournaments 1939-1942)"): 1930 a 1934, 1936 e 1937; 1945 a 1961; 1962/63 a 1966/67; 1968; 1969/70 a 2025/26. Ficam de fora os torneios da ocupação italiana (1939, 1940 e 1942, que a federação não reconhece), a 1948/49 anulada (alba49.html; a de 1949 é a alba49a.html), as barragens com a 2ª divisão e 2026/27.
 
-**Total:** 13820 jogos (5741 com data, 6263 com rodada), 33206 gols (3909 com autor), 47 clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.
+**Total:** 13820 jogos (5813 com data, 6263 com rodada), 33206 gols (3909 com autor), 47 clubes. Sem a ESPN e sem o football-data (não têm a liga albanesa): sem cartões.
 
-**Intervalo de datas (D-228, 25/12/2026):** 143 jogos sob intervalo de datas nas rodadas da RSSSF (1996/97 a 1998/99: "Round 18 [Aug 2,3]", "Round 6 [Oct 17,18,20]"). Ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação, 95: os de 1996/97 (sem outra fonte) e os das rodadas em que o ogol põe todos os jogos do intervalo num dia só, o da rodada. Ficam com a data do ogol, que dá dias diferentes no intervalo, 48 (em 1998/99; 24 caem fora do intervalo, quase sempre 1 dia antes, e a observação diz).
+**Intervalo de datas (D-228 e D-245, 25 e 26/12/2026):** 143 jogos sob intervalo de datas nas rodadas da RSSSF (1996/97 a 1998/99: "Round 18 [Aug 2,3]", "Round 6 [Oct 17,18,20]"). Ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação, 23: os de 1996/97 (sem outra fonte) e os das rodadas em que o ogol põe todos os jogos num dia só FORA do intervalo ("...; o ogol dá 06/11/1998, fora dele"). Ficam com o dia do ogol dentro do intervalo, com "(...; dia do ogol)" (D-245), 96: também os das rodadas em que o ogol põe todos os jogos do intervalo num dia só (até 25/12, pela PE-58, eles ficavam sem data). 24 ficam com o dia do ogol fora do intervalo, onde ele dá dias diferentes (em 1998/99, quase sempre 1 dia antes), e a observação diz.
+
+**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** 7 jogos cuja nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca "awd", com "W.O.: vitória dada ao ..." na observação (o placar fica o da matriz, que as tabelas contam): 1966/67 6, 1996/97 1.
 
 **Fontes:**
 - ogol (zerozero: "liga-albanesa"): base dos jogos desde 1997/98, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-alb-1/`; a 2026/27, para saber quem caiu em 2025/26;
@@ -125,6 +127,7 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 - tabela (B) da Wikipédia x jogos — Elbasani tabela [6, 3, 0, 3, 10, 6, 6] jogos [6, 3, 0, 3, 9, 10, 6] (a tabela da RSSSF fecha com os jogos)
 - Flamurtari não está na temporada seguinte, mas não caiu: não houve 2ª divisão em 1931 (RSSSF, alba31.html: "Second Level: Not contested"); ficou fora da liga de 1932 sem queda em campo (o motivo não está nas fontes)
 - Tomori não está na temporada seguinte, mas não caiu: não houve 2ª divisão em 1931 (RSSSF, alba31.html: "Second Level: Not contested"); ficou fora da liga de 1932 sem queda em campo (o motivo não está nas fontes)
+- D-247: os 5 eliminados na primeira fase (grupos de tamanhos diferentes) na ordem dos pontos por jogo, do saldo por jogo e dos gols pró por jogo
 
 ### 1932
 
@@ -222,6 +225,7 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 - matriz da RSSSF (3ª fonte dos placares): 83 de 83 jogos da matriz da Wikipédia com par nela
 - nenhum critério calculado reproduz a ordem oficial (A); o mais próximo (saldo) difere em 2 posições (ex.: ['Besa Kavajë', 'Skënderbeu'])
 - Flamurtari não está na temporada seguinte, mas não caiu: a Vlora jogou a liga de 1949 e foi excluída depois de duas rodadas (Wikipédia, 1949: "Vlora were withdraw from the league after two rounds"; RSSSF, alba49a.html: "Vlora excluded")
+- D-247: os 12 eliminados na primeira fase (grupos de tamanhos diferentes) na ordem dos pontos por jogo, do saldo por jogo e dos gols pró por jogo
 
 ### 1949
 
@@ -267,6 +271,7 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 - tabela da RSSSF x jogos — Vllaznia tabela [10, 5, 2, 3, 21, 20, 12] jogos [10, 5, 2, 3, 20, 19, 12]
 - Dinamo Vlora não está na temporada seguinte, mas não caiu: substituída pela Dinamo Durrës na temporada seguinte (RSSSF, alba52.html: "Dinamo Vlorë were replaced by Dinamo Durrës for next season"): troca administrativa, não queda em campo
 - rebaixados (Apolonia, Besa Kavajë, Besëlidhja Lezhë, Elbasani, Erzeni, Luftëtari, Lushnja, Spartaku Korçë, Spartaku Shkodër, Tomori) diferentes da marca da Wikipédia (Dinamo Vlora)
+- D-247: os 14 eliminados na primeira fase (grupos de tamanhos diferentes) na ordem dos pontos por jogo, do saldo por jogo e dos gols pró por jogo
 
 ### 1953
 
@@ -619,14 +624,14 @@ Gerado por `python coleta/alb-1/importar.py`. Pacote em `data/coleta/alb-1/pacot
 ### 1997/98
 
 - 3 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Partizani Tirana x Apolonia, ogol 1997-10-23, RSSSF 1997-10-15)
-- 72 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): 72 ficam sem data, com "data entre ..." (72 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada)
+- 72 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): nenhum fica sem data; 72 ficam com o dia do ogol dentro do intervalo, com "(...; dia do ogol)" (D-245)
 
 ### 1998/99
 
 - Vllaznia x Elbasani (1999-05-11): fica 3-1 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 2-0, que fecha pior com as tabelas
 - 133 datas do ogol diferentes da RSSSF (ficam as do ogol: a RSSSF às vezes dá a data da rodada; ex.: Laçi x Vllaznia, ogol 1998-09-18, RSSSF 1998-09-19)
 - 239 jogos do ogol sem a rodada: a rodada da RSSSF (o mesmo par e o mesmo placar)
-- 63 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): 15 ficam sem data, com "data entre ..." (15 porque o ogol põe todos os jogos do intervalo num dia só, o da rodada); 48 ficam com a data do ogol, que dá dias diferentes no intervalo (24 fora dele)
+- 63 jogos sob intervalo de datas na RSSSF ("Round 2 [Sep 20,21]", D-228): 15 ficam sem data, com "data entre ..."; 24 ficam com o dia do ogol dentro do intervalo, com "(...; dia do ogol)" (D-245) (15 porque o ogol põe a rodada toda num dia fora do intervalo); 24 com a data do ogol fora do intervalo, que fica, com o aviso
 
 ### 1999/00
 

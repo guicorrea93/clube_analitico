@@ -296,6 +296,7 @@ Registradas em `coleta/tur-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o ogol e boa parte da imprensa contam a história no Kayserispor de hoje.
+- Parecer de 26/12/2026, item 1 (D-18 d): o Samsunspor 1988/89 (19º) não foi rebaixado. A federação o poupou depois do acidente com o ônibus do clube em 20/01/1989, e os 18 jogos restantes valeram 3-0 para os adversários. O motivo está na observação.
 
 ## 10. Arquivos
 

@@ -30,6 +30,7 @@ from fuso import hora_local, mudou_dia  # noqa: E402  (PE-T1: hora local)
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_mkd as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import fora_de_campo  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, RAIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
@@ -1252,7 +1253,10 @@ MATRIZ_COM_DATAS_OGOL: set = set(GRUPOS) | {"2014/15", "2015/16"}
 # (2001/02: os grupos finais levam só os jogos da fase regular entre os clubes do mesmo grupo; RSSSF: "Initial
 # (Head-to-Head First Stage) Records")
 LEVA_SO_DO_GRUPO: set = {"2001/02"}
-ULTIMA_FASE: dict[str, tuple] = {}
+# a classificação final com os números das tabelas publicadas da última fase (D-74; item 3 do parecer da revisão de
+# 26/12/2026, o modelo do arm-1): 2001/02, em que os grupos do título e de rebaixamento levam só os jogos da fase regular
+# entre os 6 de cada grupo (LEVA_SO_DO_GRUPO); a soma das fases dava 32 jogos e ajustes de -4 a -31 pontos
+ULTIMA_FASE: dict[str, tuple] = {"2001/02": ("Grupo do título", "Grupo de rebaixamento")}
 # ajuste positivo da tabela que é bônus, não punição: temporada -> o que é
 BONUS: dict[str, str] = {}
 
@@ -1406,6 +1410,35 @@ RETIRADO_WO: dict[str, str] = {}
 FORA_DE_CAMPO = re.compile(r"(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|"
                            r"fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused")
 
+
+# Item 4 do parecer da revisão de 26/12/2026 (fora_de_campo.py): o jogo cuja nota (da matriz da Wikipédia ou da RSSSF) diz
+# que o resultado foi dado fora de campo ("Match awarded.", "walkover", "rated 0–3 for the opponents", "awarded to X") e
+# que ficava sem a marca "awd" (o caminho em que a matriz é a base dos jogos, ou em que o ogol leva a nota da matriz, não
+# passava pelo FORA_DE_CAMPO). Fica "awd", com o placar que já está (o da matriz, que as tabelas contam), e o texto padrão
+# "W.O.: vitória dada ao X (nota da matriz da Wikipédia); em campo 1-1" antes da nota. id da partida -> por que a nota
+# do jogo não é W.O. dele (fica como está)
+WO_NAO_E: dict[str, str] = {}
+_NOTA_WO = re.compile(r"(nota da matriz da Wikipédia|nota da RSSSF|RSSSF): (.*?)(?=; (?:nota da |RSSSF: |data |W\.O\.|jogo )|$)")
+
+
+def wo_pela_nota(obs: str | None, j: dict) -> str | None:
+    """A observação nova (com o "W.O.: vitória dada ao ..." na frente) do jogo sem marca cuja nota é de W.O.; None se a
+    nota não é de W.O. (fora_de_campo.ler) ou se o placar não tem vencedor."""
+    if j["gm"] is None or j["gm"] == j["gv"]:
+        return None
+    for m_ in _NOTA_WO.finditer(obs or ""):
+        r = fora_de_campo.ler(m_.group(2))
+        if not r or r["tipo"] != "awd":
+            continue
+        campo = r["placar_campo"]
+        if not campo and r["placar_oficial"] and r["placar_oficial"] != (j["gm"], j["gv"]) and                 re.search(r"(?i)score of|by the result|abandon", m_.group(2)):
+            campo = r["placar_oficial"]   # ("abandoned ... with a score of 0–1": o placar de campo)
+        fonte = "nota da matriz da Wikipédia" if m_.group(1).endswith("Wikipédia") else "nota da RSSSF"
+        venc = j["m"] if j["gm"] > j["gv"] else j["v"]
+        return "; ".join([fora_de_campo.observacao({**r, "placar_campo": campo}, fonte, clubes.exibicao(venc)), obs])
+    return None
+
+WO_NOTA: Counter = Counter()   # (a conta por temporada, para o relatório)
 
 def wo_pendente(v: dict, fase: str, grupo) -> dict:
     """Jogo da matriz com a célula "–" e a nota de resultado dado fora de campo: sem placar até resolver_wo."""
@@ -2847,12 +2880,14 @@ def main() -> None:
         # (os jogos do play-off ficam fora dos números da classificação: são os da liga)
         todos = [j for j in jogos if not j["fase"].startswith(("Desempate", "Play-off", "Final", "Disputa", "Semifinal"))]
         if t in ULTIMA_FASE:   # a tabela publicada da última fase (D-74); os eliminados antes, com os jogos da 1ª fase
-            numeros = calcular([j for j in todos if j["fase"] == "Primeira fase"], pts)
+            numeros = calcular([j for j in todos if j["fase"] in ("Primeira fase", "Fase regular")], pts)
             for e in etapas:
                 if e["fase"] in ULTIMA_FASE[t]:
                     for x in e["tb"]["ativos"]:
                         q = pub_wiki(x, pts)
                         numeros[x["clube"]] = q[:6] + [pts[0] * q[1] + pts[1] * q[2] + pts[2] * q[3], 0]
+            ocorr[t].append(f"a classificação final traz os números das tabelas publicadas ({', '.join(ULTIMA_FASE[t]).lower()}), "
+                            f"não a soma dos jogos (D-74); os eliminados antes, os da fase regular")
         elif est["numeros"] == "todos":   # 1994/95 e os anos do play-off do título: todas as fases somadas
             numeros = calcular(jogos, pts)
         elif est["numeros"] == "publicados":   # tabelas sem os jogos: o grupo pela tabela, mais o mata-mata
@@ -3003,6 +3038,11 @@ def main() -> None:
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            if not j["especial"] and pid not in WO_NAO_E:   # item 4 do parecer de 26/12/2026: W.O. pela nota (fora_de_campo)
+                obs_wo = wo_pela_nota(obs, j)
+                if obs_wo:
+                    j["especial"], obs = "awd", obs_wo
+                    WO_NOTA[t] += 1
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)
@@ -3196,6 +3236,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"Gols com autor: {len(tab['gols'])}, os das rodadas da RSSSF de 2000/01 a 2014/15 (quando a conta fecha com o "
         "placar) e os da ficha da barragem de 1993/94. Sem a ESPN e sem o football-data (não têm a liga macedônia): sem "
         "cartões.", "",
+        *([f"**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** {sum(WO_NOTA.values())} jogos cuja "
+            "nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca \"awd\", "
+            "com \"W.O.: vitória dada ao ...\" na observação (o placar fica o da matriz, que as tabelas contam): "
+            + ", ".join(f"{t_} {n_}" for t_, n_ in sorted(WO_NOTA.items())) + ".", ""] if WO_NOTA else []),
         "**Fontes:**",
         "- ogol (zerozero: \"liga-macedonia\"): base dos jogos desde 2005/06, com data, hora (a do ogol, que vem no "
         "horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (de 1992/93 "

@@ -336,15 +336,16 @@ Total: 6009 jogos ganharam a hora do ogol (5142 pela PE-55 e 867 pela PE-63); 22
 
 ### 1938/39
 
-- sem ocorrências
+- D-247: a fase de grupos tem grupos de tamanhos diferentes (Grupo 1 4, Grupo 2A 3, Grupo 2B 3, Grupo 3 4, Grupo 4 4); os que pararam nela seguem pelos pontos por jogo
 
 ### 1939/40
 
-- sem ocorrências
+- D-247: a fase de grupos tem grupos de tamanhos diferentes (Grupo 1A 3, Grupo 1B 3, Grupo 2 4, Grupo 3 4, Grupo 4 4); os que pararam nela seguem pelos pontos por jogo
 
 ### 1940/41
 
 - data diferente — Rapid Viena x Schalke 04: RSSSF 1941-07-22, Wikipédia 1941-06-22; fica a da Wikipédia, que traz a ficha da partida (a RSSSF erra em casos conferidos: final de 1941 em 22/06, Kaiserslautern com dois jogos em 03/07/1949)
+- D-247: a fase de grupos tem grupos de tamanhos diferentes (Grupo 1A 3, Grupo 1B 3, Grupo 2A 3, Grupo 2B 3, Grupo 3 4, Grupo 4 4); os que pararam nela seguem pelos pontos por jogo
 
 ### 1941/42
 

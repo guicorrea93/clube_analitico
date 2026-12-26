@@ -2009,7 +2009,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,1,Rapid București,8,1,1,0,1,0,1,1,meio
 1953,1,CS Târgu Mureș,9,0,1,0,0,1,1,2,meio
 1953,1,Dinamo București,10,0,1,0,0,1,1,2,meio
-1953,1,CA Oradea,11,0,1,0,0,1,0,1,rebaixamento
+1953,1,CA Oradea,11,0,1,0,0,1,0,1,meio
 1953,1,Dinamo Brașov,12,0,1,0,0,1,0,1,meio
 1953,2,Jiul Petroșani,1,4,2,2,0,0,3,0,titulo
 1953,2,Politehnica Timișoara,2,3,2,1,1,0,2,1,meio
@@ -2021,7 +2021,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,2,CFR Timișoara,8,2,2,0,2,0,1,1,meio
 1953,2,Rapid București,9,2,2,0,2,0,1,1,meio
 1953,2,Universitatea Cluj,10,2,2,1,0,1,1,1,meio
-1953,2,Dinamo Brașov,11,0,2,0,0,2,2,4,rebaixamento
+1953,2,Dinamo Brașov,11,0,2,0,0,2,2,4,meio
 1953,2,CS Târgu Mureș,12,0,2,0,0,2,1,4,meio
 1953,3,Jiul Petroșani,1,5,3,2,1,0,4,1,titulo
 1953,3,Politehnica Timișoara,2,4,3,1,2,0,2,1,meio
@@ -2033,7 +2033,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,3,Dinamo Brașov,8,2,3,1,0,2,5,4,meio
 1953,3,Universitatea Cluj,9,2,3,1,0,2,3,6,meio
 1953,3,CA Oradea,10,2,3,1,0,2,2,5,meio
-1953,3,CFR Timișoara,11,2,3,0,2,1,1,4,rebaixamento
+1953,3,CFR Timișoara,11,2,3,0,2,1,1,4,meio
 1953,3,CS Târgu Mureș,12,1,3,0,1,2,3,6,meio
 1953,4,Jiul Petroșani,1,6,4,2,2,0,5,2,titulo
 1953,4,Rapid București,2,5,4,1,3,0,5,3,meio
@@ -2045,7 +2045,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,4,Politehnica Timișoara,8,4,4,1,2,1,2,4,meio
 1953,4,Dinamo Brașov,9,3,4,1,1,2,7,6,meio
 1953,4,CS Târgu Mureș,10,3,4,1,1,2,4,6,meio
-1953,4,Universitatea Cluj,11,2,4,1,0,3,3,8,rebaixamento
+1953,4,Universitatea Cluj,11,2,4,1,0,3,3,8,meio
 1953,4,CFR Timișoara,12,2,4,0,2,2,1,5,meio
 1953,5,CA Câmpulung Moldovenesc,1,7,5,2,3,0,6,4,titulo
 1953,5,Jiul Petroșani,2,6,5,2,2,1,5,3,meio
@@ -2057,7 +2057,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,5,Dinamo Brașov,8,4,5,1,2,2,9,8,meio
 1953,5,Dinamo București,9,4,5,2,0,3,9,9,meio
 1953,5,CA Oradea,10,4,5,2,0,3,7,10,meio
-1953,5,CFR Timișoara,11,4,5,1,2,2,3,5,rebaixamento
+1953,5,CFR Timișoara,11,4,5,1,2,2,3,5,meio
 1953,5,Universitatea Cluj,12,2,5,1,0,4,3,10,meio
 1953,6,Jiul Petroșani,1,8,6,3,2,1,6,3,titulo
 1953,6,CA Câmpulung Moldovenesc,2,8,6,2,4,0,6,4,meio
@@ -2069,7 +2069,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,6,CS Târgu Mureș,8,5,6,2,1,3,9,9,meio
 1953,6,CA Oradea,9,5,6,2,1,3,8,11,meio
 1953,6,CFR Timișoara,10,5,6,1,3,2,3,5,meio
-1953,6,Dinamo Brașov,11,4,6,1,2,3,9,9,rebaixamento
+1953,6,Dinamo Brașov,11,4,6,1,2,3,9,9,meio
 1953,6,Universitatea Cluj,12,4,6,2,0,4,4,10,meio
 1953,7,CA Câmpulung Moldovenesc,1,10,7,3,4,0,7,4,titulo
 1953,7,Jiul Petroșani,2,9,7,3,3,1,9,6,meio
@@ -2081,7 +2081,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,7,Dinamo București,8,7,7,3,1,3,11,10,meio
 1953,7,CFR Timișoara,9,6,7,1,4,2,3,5,meio
 1953,7,CA Oradea,10,5,7,2,1,4,8,12,meio
-1953,7,Universitatea Cluj,11,5,7,2,1,4,7,13,rebaixamento
+1953,7,Universitatea Cluj,11,5,7,2,1,4,7,13,meio
 1953,7,Dinamo Brașov,12,4,7,1,2,4,9,10,meio
 1953,8,CA Câmpulung Moldovenesc,1,11,8,3,5,0,8,5,titulo
 1953,8,FCSB,2,10,8,4,2,2,9,6,meio
@@ -2093,7 +2093,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,8,CS Târgu Mureș,8,7,8,3,1,4,12,12,meio
 1953,8,Universitatea Cluj,9,7,8,3,1,4,8,13,meio
 1953,8,CFR Timișoara,10,6,8,1,4,3,4,7,meio
-1953,8,Dinamo Brașov,11,5,8,1,3,4,10,11,rebaixamento
+1953,8,Dinamo Brașov,11,5,8,1,3,4,10,11,meio
 1953,8,CA Oradea,12,5,8,2,1,5,8,13,meio
 1953,9,CA Câmpulung Moldovenesc,1,13,9,4,5,0,11,5,titulo
 1953,9,FCSB,2,12,9,5,2,2,10,6,meio
@@ -2105,7 +2105,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,9,Dinamo Brașov,8,7,9,2,3,4,15,14,meio
 1953,9,CS Târgu Mureș,9,7,9,3,1,5,15,17,meio
 1953,9,CA Oradea,10,7,9,3,1,5,10,13,meio
-1953,9,Universitatea Cluj,11,7,9,3,1,5,8,15,rebaixamento
+1953,9,Universitatea Cluj,11,7,9,3,1,5,8,15,meio
 1953,9,CFR Timișoara,12,6,9,1,4,4,4,9,meio
 1953,10,CA Câmpulung Moldovenesc,1,15,10,5,5,0,14,5,titulo
 1953,10,FCSB,2,14,10,6,2,2,12,7,meio
@@ -2117,7 +2117,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,10,Dinamo Brașov,8,7,10,2,3,5,16,17,meio
 1953,10,CS Târgu Mureș,9,7,10,3,1,6,15,18,meio
 1953,10,CA Oradea,10,7,10,3,1,6,11,15,meio
-1953,10,Universitatea Cluj,11,7,10,3,1,6,8,18,rebaixamento
+1953,10,Universitatea Cluj,11,7,10,3,1,6,8,18,meio
 1953,10,CFR Timișoara,12,7,10,1,5,4,4,9,meio
 1953,11,FCSB,1,16,11,7,2,2,16,7,titulo
 1953,11,CA Câmpulung Moldovenesc,2,15,11,5,5,1,14,6,meio
@@ -2129,7 +2129,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,11,CS Târgu Mureș,8,9,11,4,1,6,16,18,meio
 1953,11,Dinamo Brașov,9,8,11,2,4,5,18,19,meio
 1953,11,CA Oradea,10,8,11,3,2,6,13,17,meio
-1953,11,Universitatea Cluj,11,8,11,3,2,6,8,18,rebaixamento
+1953,11,Universitatea Cluj,11,8,11,3,2,6,8,18,meio
 1953,11,CFR Timișoara,12,7,11,1,5,5,4,13,meio
 1953,12,FCSB,1,18,12,8,2,2,19,7,titulo
 1953,12,Dinamo București,2,16,12,7,2,3,21,13,meio
@@ -2141,7 +2141,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,12,Jiul Petroșani,8,10,12,3,4,5,12,19,meio
 1953,12,Dinamo Brașov,9,9,12,2,5,5,20,21,meio
 1953,12,CS Târgu Mureș,10,9,12,4,1,7,16,21,meio
-1953,12,Universitatea Cluj,11,9,12,3,3,6,10,20,rebaixamento
+1953,12,Universitatea Cluj,11,9,12,3,3,6,10,20,meio
 1953,12,CFR Timișoara,12,7,12,1,5,6,5,15,meio
 1953,13,FCSB,1,18,12,8,2,2,19,7,titulo
 1953,13,Dinamo București,2,16,13,7,2,4,22,16,meio
@@ -2153,7 +2153,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,13,CS Târgu Mureș,8,11,13,5,1,7,19,21,meio
 1953,13,CA Oradea,9,11,13,4,3,6,15,17,meio
 1953,13,Universitatea Cluj,10,11,13,4,3,6,12,20,meio
-1953,13,Jiul Petroșani,11,10,13,3,4,6,12,22,rebaixamento
+1953,13,Jiul Petroșani,11,10,13,3,4,6,12,22,meio
 1953,13,CFR Timișoara,12,9,13,2,5,6,7,16,meio
 1953,14,FCSB,1,18,13,8,2,3,19,8,titulo
 1953,14,Dinamo București,2,18,14,8,2,4,24,16,meio
@@ -2165,7 +2165,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,14,CS Târgu Mureș,8,12,14,5,2,7,20,22,meio
 1953,14,Jiul Petroșani,9,12,14,4,4,6,13,22,meio
 1953,14,CA Oradea,10,11,14,4,3,7,15,19,meio
-1953,14,Universitatea Cluj,11,11,14,4,3,7,12,22,rebaixamento
+1953,14,Universitatea Cluj,11,11,14,4,3,7,12,22,meio
 1953,14,CFR Timișoara,12,10,14,2,6,6,7,16,meio
 1953,15,FCSB,1,20,14,9,2,3,20,8,titulo
 1953,15,Dinamo București,2,20,15,9,2,4,26,17,meio
@@ -2177,7 +2177,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,15,CS Târgu Mureș,8,13,15,5,3,7,21,23,meio
 1953,15,Jiul Petroșani,9,12,14,4,4,6,13,22,meio
 1953,15,CA Oradea,10,11,15,4,3,8,15,23,meio
-1953,15,Universitatea Cluj,11,11,15,4,3,8,12,23,rebaixamento
+1953,15,Universitatea Cluj,11,11,15,4,3,8,12,23,meio
 1953,15,CFR Timișoara,12,11,15,2,7,6,8,17,meio
 1953,16,FCSB,1,21,15,9,3,3,21,9,titulo
 1953,16,Dinamo București,2,20,15,9,2,4,26,17,meio
@@ -2189,7 +2189,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,16,Jiul Petroșani,8,14,15,5,4,6,15,22,meio
 1953,16,CS Târgu Mureș,9,13,16,5,3,8,21,25,meio
 1953,16,CA Oradea,10,13,16,5,3,8,17,23,meio
-1953,16,CFR Timișoara,11,13,16,3,7,6,10,17,rebaixamento
+1953,16,CFR Timișoara,11,13,16,3,7,6,10,17,meio
 1953,16,Universitatea Cluj,12,11,16,4,3,9,12,25,meio
 1953,17,Dinamo București,1,22,16,10,2,4,29,18,titulo
 1953,17,FCSB,2,21,16,9,3,4,22,12,meio
@@ -2201,7 +2201,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,17,Jiul Petroșani,8,14,16,5,4,7,16,26,meio
 1953,17,CA Oradea,9,13,17,5,3,9,17,24,meio
 1953,17,CS Târgu Mureș,10,13,17,5,3,9,21,30,meio
-1953,17,Universitatea Cluj,11,13,17,5,3,9,17,25,rebaixamento
+1953,17,Universitatea Cluj,11,13,17,5,3,9,17,25,meio
 1953,17,CFR Timișoara,12,13,16,3,7,6,10,17,meio
 1953,18,Dinamo București,1,23,17,10,3,4,30,19,titulo
 1953,18,FCSB,2,22,17,9,4,4,22,12,meio
@@ -2213,7 +2213,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,18,CA Câmpulung Moldovenesc,8,15,11,5,5,1,14,6,meio
 1953,18,CS Târgu Mureș,9,15,18,6,3,9,24,30,meio
 1953,18,CFR Timișoara,10,14,17,3,8,6,11,18,meio
-1953,18,CA Oradea,11,13,17,5,3,9,17,24,rebaixamento
+1953,18,CA Oradea,11,13,17,5,3,9,17,24,meio
 1953,18,Universitatea Cluj,12,13,18,5,3,10,17,28,meio
 1953,19,Dinamo București,1,24,18,10,4,4,33,22,titulo
 1953,19,FCSB,2,23,18,9,5,4,23,13,meio
@@ -2225,7 +2225,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,19,CS Târgu Mureș,8,16,19,6,4,9,25,31,meio
 1953,19,CA Câmpulung Moldovenesc,9,15,11,5,5,1,14,6,meio
 1953,19,CA Oradea,10,14,18,5,4,9,17,24,meio
-1953,19,Universitatea Cluj,11,14,19,5,4,10,17,28,rebaixamento
+1953,19,Universitatea Cluj,11,14,19,5,4,10,17,28,meio
 1953,19,CFR Timișoara,12,14,18,3,8,7,12,21,meio
 1953,20,FCSB,1,24,19,9,6,4,23,13,titulo
 1953,20,Dinamo București,2,24,19,10,4,5,35,26,meio
@@ -2237,7 +2237,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,20,CS Târgu Mureș,8,16,20,6,4,10,25,33,meio
 1953,20,Universitatea Cluj,9,16,20,6,4,10,21,30,meio
 1953,20,CFR Timișoara,10,16,19,4,8,7,13,21,meio
-1953,20,CA Câmpulung Moldovenesc,11,15,11,5,5,1,14,6,rebaixamento
+1953,20,CA Câmpulung Moldovenesc,11,15,11,5,5,1,14,6,meio
 1953,20,CA Oradea,12,14,19,5,4,10,17,25,meio
 1953,21,FCSB,1,26,20,10,6,4,26,14,titulo
 1953,21,Dinamo București,2,24,20,10,4,6,37,29,meio
@@ -2249,7 +2249,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,21,Jiul Petroșani,8,18,20,6,6,8,23,31,meio
 1953,21,CFR Timișoara,9,17,20,4,9,7,14,22,meio
 1953,21,Universitatea Cluj,10,16,20,6,4,10,21,30,meio
-1953,21,CA Câmpulung Moldovenesc,11,15,11,5,5,1,14,6,rebaixamento
+1953,21,CA Câmpulung Moldovenesc,11,15,11,5,5,1,14,6,meio
 1953,21,CA Oradea,12,14,20,5,4,11,18,28,meio
 1953,22,FCSB,1,28,21,11,6,4,27,14,titulo
 1953,22,Dinamo București,2,25,21,10,5,6,37,29,meio
@@ -2261,7 +2261,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1953,22,Universitatea Cluj,8,18,21,7,4,10,24,31,meio
 1953,22,Jiul Petroșani,9,18,21,6,6,9,23,32,meio
 1953,22,CFR Timișoara,10,17,21,4,9,8,14,23,meio
-1953,22,CA Câmpulung Moldovenesc,11,15,11,5,5,1,14,6,rebaixamento
+1953,22,CA Câmpulung Moldovenesc,11,15,11,5,5,1,14,6,meio
 1953,22,CA Oradea,12,15,21,5,5,11,19,29,meio
 1954,1,CFR Timișoara,1,2,1,1,0,0,2,0,titulo
 1954,1,Rapid București,2,2,1,1,0,0,2,0,meio
@@ -27775,7 +27775,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,1,Dinamo București,1,3,1,1,0,0,4,1,titulo
 2005/06,1,Politehnica Timișoara,2,3,1,1,0,0,3,0,meio
 2005/06,1,Gloria Bistrița,3,3,1,1,0,0,2,0,meio
-2005/06,1,Farul Constanța,4,3,1,1,0,0,2,1,rebaixamento
+2005/06,1,Farul Constanța,4,3,1,1,0,0,2,1,meio
 2005/06,1,FCSB,5,3,1,1,0,0,1,0,meio
 2005/06,1,Progresul București,6,3,1,1,0,0,1,0,meio
 2005/06,1,Rapid București,7,3,1,1,0,0,1,0,meio
@@ -27791,7 +27791,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,2,Dinamo București,1,6,2,2,0,0,7,1,titulo
 2005/06,2,FCSB,2,6,2,2,0,0,5,0,meio
 2005/06,2,Gloria Bistrița,3,4,2,1,1,0,3,1,meio
-2005/06,2,Farul Constanța,4,4,2,1,1,0,4,3,rebaixamento
+2005/06,2,Farul Constanța,4,4,2,1,1,0,4,3,meio
 2005/06,2,Rapid București,5,4,2,1,1,0,2,1,meio
 2005/06,2,Progresul București,6,3,2,1,0,1,1,4,meio
 2005/06,2,FCM Bacău,7,3,2,1,0,1,1,1,meio
@@ -27807,7 +27807,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,3,FCSB,1,7,3,2,1,0,5,0,titulo
 2005/06,3,Farul Constanța,2,7,3,2,1,0,5,3,meio
 2005/06,3,Dinamo București,3,6,3,2,0,1,7,2,meio
-2005/06,3,Progresul București,4,6,3,2,0,1,2,4,rebaixamento
+2005/06,3,Progresul București,4,6,3,2,0,1,2,4,meio
 2005/06,3,CFR Cluj,5,5,3,1,2,0,4,1,meio
 2005/06,3,Argeș Pitești,6,4,3,1,1,1,3,2,meio
 2005/06,3,FCM Bacău,7,4,3,1,1,1,1,1,meio
@@ -27823,7 +27823,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,4,FCSB,1,10,4,3,1,0,9,0,titulo
 2005/06,4,Farul Constanța,2,10,4,3,1,0,6,3,meio
 2005/06,4,Dinamo București,3,9,4,3,0,1,9,2,meio
-2005/06,4,Progresul București,4,9,4,3,0,1,4,4,rebaixamento
+2005/06,4,Progresul București,4,9,4,3,0,1,4,4,meio
 2005/06,4,Sportul Studențesc,5,7,4,2,2,0,9,4,meio
 2005/06,4,FCM Bacău,6,7,4,2,1,1,2,1,meio
 2005/06,4,CFR Cluj,7,6,4,1,3,0,6,3,meio
@@ -27839,7 +27839,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,5,FCSB,1,13,5,4,1,0,11,1,titulo
 2005/06,5,Dinamo București,2,12,5,4,0,1,15,2,meio
 2005/06,5,Farul Constanța,3,10,5,3,1,1,7,6,meio
-2005/06,5,CFR Cluj,4,9,5,2,3,0,10,3,rebaixamento
+2005/06,5,CFR Cluj,4,9,5,2,3,0,10,3,meio
 2005/06,5,Progresul București,5,9,5,3,0,2,4,8,meio
 2005/06,5,Politehnica Timișoara,6,8,5,2,2,1,7,1,meio
 2005/06,5,Sportul Studențesc,7,8,5,2,3,0,11,6,meio
@@ -27855,7 +27855,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,6,FCSB,1,14,6,4,2,0,13,3,titulo
 2005/06,6,Farul Constanța,2,13,6,4,1,1,9,7,meio
 2005/06,6,Dinamo București,3,13,6,4,1,1,17,4,meio
-2005/06,6,CFR Cluj,4,12,6,3,3,0,12,3,rebaixamento
+2005/06,6,CFR Cluj,4,12,6,3,3,0,12,3,meio
 2005/06,6,Progresul București,5,12,6,4,0,2,5,8,meio
 2005/06,6,Rapid București,6,9,6,2,3,1,8,5,meio
 2005/06,6,Argeș Pitești,7,9,6,2,3,1,8,6,meio
@@ -27871,7 +27871,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,7,FCSB,1,17,7,5,2,0,14,3,titulo
 2005/06,7,Dinamo București,2,16,7,5,1,1,22,6,meio
 2005/06,7,CFR Cluj,3,15,7,4,3,0,13,3,meio
-2005/06,7,Farul Constanța,4,14,7,4,2,1,10,8,rebaixamento
+2005/06,7,Farul Constanța,4,14,7,4,2,1,10,8,meio
 2005/06,7,Progresul București,5,13,7,4,1,2,6,9,meio
 2005/06,7,Argeș Pitești,6,12,7,3,3,1,9,6,meio
 2005/06,7,Politehnica Timișoara,7,9,7,2,3,2,7,3,meio
@@ -27887,7 +27887,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,8,FCSB,1,20,8,6,2,0,15,3,titulo
 2005/06,8,Dinamo București,2,19,8,6,1,1,24,7,meio
 2005/06,8,Farul Constanța,3,17,8,5,2,1,12,8,meio
-2005/06,8,CFR Cluj,4,15,8,4,3,1,14,5,rebaixamento
+2005/06,8,CFR Cluj,4,15,8,4,3,1,14,5,meio
 2005/06,8,Progresul București,5,14,8,4,2,2,6,9,meio
 2005/06,8,Argeș Pitești,6,12,8,3,3,2,9,8,meio
 2005/06,8,Sportul Studențesc,7,12,8,3,4,1,15,7,meio
@@ -27903,7 +27903,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,9,FCSB,1,23,9,7,2,0,19,4,titulo
 2005/06,9,Dinamo București,2,22,9,7,1,1,29,7,meio
 2005/06,9,Farul Constanța,3,17,9,5,2,2,13,12,meio
-2005/06,9,Argeș Pitești,4,15,9,4,3,2,10,8,rebaixamento
+2005/06,9,Argeș Pitești,4,15,9,4,3,2,10,8,meio
 2005/06,9,Sportul Studențesc,5,15,9,4,4,1,16,7,meio
 2005/06,9,CFR Cluj,6,15,9,4,3,2,14,10,meio
 2005/06,9,Rapid București,7,15,9,4,3,2,12,10,meio
@@ -27919,7 +27919,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,10,Dinamo București,1,25,10,8,1,1,31,7,titulo
 2005/06,10,FCSB,2,24,10,7,3,0,19,4,meio
 2005/06,10,Progresul București,3,17,10,5,2,3,7,10,meio
-2005/06,10,Farul Constanța,4,17,10,5,2,3,13,13,rebaixamento
+2005/06,10,Farul Constanța,4,17,10,5,2,3,13,13,meio
 2005/06,10,Argeș Pitești,5,16,10,4,4,2,11,9,meio
 2005/06,10,CFR Cluj,6,16,10,4,4,2,14,10,meio
 2005/06,10,Rapid București,7,16,10,4,4,2,12,10,meio
@@ -27935,7 +27935,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,11,Dinamo București,1,26,11,8,2,1,32,8,titulo
 2005/06,11,FCSB,2,24,11,7,3,1,19,5,meio
 2005/06,11,Argeș Pitești,3,19,11,5,4,2,12,9,meio
-2005/06,11,CFR Cluj,4,19,11,5,4,2,16,10,rebaixamento
+2005/06,11,CFR Cluj,4,19,11,5,4,2,16,10,meio
 2005/06,11,Rapid București,5,19,11,5,4,2,14,11,meio
 2005/06,11,Politehnica Timișoara,6,17,11,4,5,2,13,6,meio
 2005/06,11,Progresul București,7,17,11,5,2,4,8,12,meio
@@ -27951,7 +27951,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,12,Dinamo București,1,29,12,9,2,1,34,9,titulo
 2005/06,12,FCSB,2,24,12,7,3,2,19,6,meio
 2005/06,12,CFR Cluj,3,22,12,6,4,2,17,10,meio
-2005/06,12,Politehnica Timișoara,4,20,12,5,5,2,16,8,rebaixamento
+2005/06,12,Politehnica Timișoara,4,20,12,5,5,2,16,8,meio
 2005/06,12,Progresul București,5,20,12,6,2,4,11,14,meio
 2005/06,12,Rapid București,6,19,12,5,4,3,15,13,meio
 2005/06,12,Argeș Pitești,7,19,12,5,4,3,12,10,meio
@@ -27967,7 +27967,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,13,Dinamo București,1,29,13,9,2,2,35,11,titulo
 2005/06,13,FCSB,2,27,13,8,3,2,23,7,meio
 2005/06,13,Politehnica Timișoara,3,23,13,6,5,2,18,8,meio
-2005/06,13,Rapid București,4,22,13,6,4,3,16,13,rebaixamento
+2005/06,13,Rapid București,4,22,13,6,4,3,16,13,meio
 2005/06,13,Argeș Pitești,5,22,13,6,4,3,14,11,meio
 2005/06,13,CFR Cluj,6,22,13,6,4,3,17,11,meio
 2005/06,13,Progresul București,7,21,13,6,3,4,12,15,meio
@@ -27983,7 +27983,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,14,FCSB,1,30,14,9,3,2,25,8,titulo
 2005/06,14,Dinamo București,2,29,14,9,2,3,35,13,meio
 2005/06,14,Politehnica Timișoara,3,26,14,7,5,2,19,8,meio
-2005/06,14,Argeș Pitești,4,25,14,7,4,3,17,11,rebaixamento
+2005/06,14,Argeș Pitești,4,25,14,7,4,3,17,11,meio
 2005/06,14,Progresul București,5,24,14,7,3,4,14,15,meio
 2005/06,14,CFR Cluj,6,23,14,6,5,3,17,11,meio
 2005/06,14,Farul Constanța,7,23,14,7,2,5,20,18,meio
@@ -27999,7 +27999,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,15,Dinamo București,1,32,15,10,2,3,36,13,titulo
 2005/06,15,FCSB,2,31,15,9,4,2,27,10,meio
 2005/06,15,Progresul București,3,27,15,8,3,4,17,17,meio
-2005/06,15,CFR Cluj,4,26,15,7,5,3,19,12,rebaixamento
+2005/06,15,CFR Cluj,4,26,15,7,5,3,19,12,meio
 2005/06,15,Politehnica Timișoara,5,26,15,7,5,3,19,9,meio
 2005/06,15,Argeș Pitești,6,25,15,7,4,4,19,14,meio
 2005/06,15,Rapid București,7,25,15,7,4,4,19,14,meio
@@ -28015,7 +28015,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,16,Dinamo București,1,32,16,10,2,4,36,16,titulo
 2005/06,16,FCSB,2,32,16,9,5,2,27,10,meio
 2005/06,16,Politehnica Timișoara,3,29,16,8,5,3,20,9,meio
-2005/06,16,Progresul București,4,28,16,8,4,4,19,19,rebaixamento
+2005/06,16,Progresul București,4,28,16,8,4,4,19,19,meio
 2005/06,16,CFR Cluj,5,27,16,7,6,3,19,12,meio
 2005/06,16,Rapid București,6,26,16,7,5,4,20,15,meio
 2005/06,16,Farul Constanța,7,26,16,8,2,6,22,20,meio
@@ -28031,7 +28031,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,17,Dinamo București,1,35,17,11,2,4,38,16,titulo
 2005/06,17,FCSB,2,33,17,9,6,2,27,10,meio
 2005/06,17,Politehnica Timișoara,3,32,17,9,5,3,22,9,meio
-2005/06,17,Progresul București,4,29,17,8,5,4,19,19,rebaixamento
+2005/06,17,Progresul București,4,29,17,8,5,4,19,19,meio
 2005/06,17,Rapid București,5,27,17,7,6,4,21,16,meio
 2005/06,17,Argeș Pitești,6,27,17,7,6,4,20,15,meio
 2005/06,17,CFR Cluj,7,27,17,7,6,4,20,17,meio
@@ -28047,7 +28047,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,18,Dinamo București,1,38,18,12,2,4,39,16,titulo
 2005/06,18,FCSB,2,36,18,10,6,2,29,11,meio
 2005/06,18,Politehnica Timișoara,3,32,18,9,5,4,23,11,meio
-2005/06,18,Rapid București,4,30,18,8,6,4,22,16,rebaixamento
+2005/06,18,Rapid București,4,30,18,8,6,4,22,16,meio
 2005/06,18,CFR Cluj,5,30,18,8,6,4,21,17,meio
 2005/06,18,Progresul București,6,29,18,8,5,5,19,20,meio
 2005/06,18,Sportul Studențesc,7,28,18,8,5,5,27,18,meio
@@ -28063,7 +28063,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,19,Dinamo București,1,39,19,12,3,4,40,17,titulo
 2005/06,19,FCSB,2,39,19,11,6,2,32,11,meio
 2005/06,19,Rapid București,3,33,19,9,6,4,25,17,meio
-2005/06,19,CFR Cluj,4,33,19,9,6,4,22,17,rebaixamento
+2005/06,19,CFR Cluj,4,33,19,9,6,4,22,17,meio
 2005/06,19,Politehnica Timișoara,5,32,19,9,5,5,24,14,meio
 2005/06,19,Progresul București,6,32,19,9,5,5,21,20,meio
 2005/06,19,Sportul Studențesc,7,31,19,9,5,5,30,18,meio
@@ -28079,7 +28079,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,20,Dinamo București,1,42,20,13,3,4,41,17,titulo
 2005/06,20,FCSB,2,42,20,12,6,2,33,11,meio
 2005/06,20,Rapid București,3,36,20,10,6,4,29,17,meio
-2005/06,20,Sportul Studențesc,4,34,20,10,5,5,31,18,rebaixamento
+2005/06,20,Sportul Studențesc,4,34,20,10,5,5,31,18,meio
 2005/06,20,CFR Cluj,5,34,20,9,7,4,22,17,meio
 2005/06,20,Politehnica Timișoara,6,33,20,9,6,5,25,15,meio
 2005/06,20,Progresul București,7,33,20,9,6,5,21,20,meio
@@ -28095,7 +28095,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,21,Dinamo București,1,43,21,13,4,4,42,18,titulo
 2005/06,21,FCSB,2,43,21,12,7,2,34,12,meio
 2005/06,21,Rapid București,3,37,21,10,7,4,29,17,meio
-2005/06,21,Progresul București,4,36,21,10,6,5,23,21,rebaixamento
+2005/06,21,Progresul București,4,36,21,10,6,5,23,21,meio
 2005/06,21,CFR Cluj,5,35,21,9,8,4,24,19,meio
 2005/06,21,Sportul Studențesc,6,34,21,10,5,6,32,20,meio
 2005/06,21,Politehnica Timișoara,7,34,21,9,7,5,27,17,meio
@@ -28111,7 +28111,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,22,FCSB,1,46,22,13,7,2,35,12,titulo
 2005/06,22,Dinamo București,2,43,22,13,4,5,42,21,meio
 2005/06,22,Rapid București,3,40,22,11,7,4,32,17,meio
-2005/06,22,Sportul Studențesc,4,37,22,11,5,6,35,21,rebaixamento
+2005/06,22,Sportul Studențesc,4,37,22,11,5,6,35,21,meio
 2005/06,22,Progresul București,5,36,22,10,6,6,23,23,meio
 2005/06,22,CFR Cluj,6,35,22,9,8,5,24,20,meio
 2005/06,22,Farul Constanța,7,35,22,11,2,9,29,27,meio
@@ -28127,7 +28127,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,23,FCSB,1,49,23,14,7,2,37,12,titulo
 2005/06,23,Dinamo București,2,46,23,14,4,5,45,22,meio
 2005/06,23,Rapid București,3,43,23,12,7,4,36,18,meio
-2005/06,23,Sportul Studențesc,4,40,23,12,5,6,38,23,rebaixamento
+2005/06,23,Sportul Studențesc,4,40,23,12,5,6,38,23,meio
 2005/06,23,CFR Cluj,5,38,23,10,8,5,25,20,meio
 2005/06,23,Farul Constanța,6,38,23,12,2,9,31,28,meio
 2005/06,23,Politehnica Timișoara,7,37,23,10,7,6,29,20,meio
@@ -28143,7 +28143,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,24,FCSB,1,52,24,15,7,2,40,12,titulo
 2005/06,24,Dinamo București,2,46,24,14,4,6,45,23,meio
 2005/06,24,Rapid București,3,46,24,13,7,4,38,19,meio
-2005/06,24,Sportul Studențesc,4,43,24,13,5,6,42,23,rebaixamento
+2005/06,24,Sportul Studențesc,4,43,24,13,5,6,42,23,meio
 2005/06,24,CFR Cluj,5,41,24,11,8,5,26,20,meio
 2005/06,24,Progresul București,6,39,24,11,6,7,26,26,meio
 2005/06,24,Politehnica Timișoara,7,38,24,10,8,6,30,21,meio
@@ -28159,7 +28159,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,25,FCSB,1,52,25,15,7,3,40,14,titulo
 2005/06,25,Rapid București,2,49,25,14,7,4,40,19,meio
 2005/06,25,Dinamo București,3,46,25,14,4,7,49,28,meio
-2005/06,25,Sportul Studențesc,4,46,25,14,5,6,47,27,rebaixamento
+2005/06,25,Sportul Studențesc,4,46,25,14,5,6,47,27,meio
 2005/06,25,CFR Cluj,5,41,25,11,8,6,26,21,meio
 2005/06,25,Farul Constanța,6,41,25,13,2,10,35,31,meio
 2005/06,25,Politehnica Timișoara,7,39,25,10,9,6,30,21,meio
@@ -28175,7 +28175,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,26,FCSB,1,52,26,15,7,4,40,15,titulo
 2005/06,26,Rapid București,2,50,26,14,8,4,40,19,meio
 2005/06,26,Dinamo București,3,49,26,15,4,7,52,29,meio
-2005/06,26,Sportul Studențesc,4,49,26,15,5,6,49,28,rebaixamento
+2005/06,26,Sportul Studențesc,4,49,26,15,5,6,49,28,meio
 2005/06,26,CFR Cluj,5,44,26,12,8,6,30,21,meio
 2005/06,26,Farul Constanța,6,42,26,13,3,10,35,31,meio
 2005/06,26,Progresul București,7,42,26,12,6,8,27,30,meio
@@ -28191,7 +28191,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,27,FCSB,1,55,27,16,7,4,42,15,titulo
 2005/06,27,Rapid București,2,53,27,15,8,4,41,19,meio
 2005/06,27,Sportul Studențesc,3,52,27,16,5,6,51,29,meio
-2005/06,27,Dinamo București,4,49,27,15,4,8,53,31,rebaixamento
+2005/06,27,Dinamo București,4,49,27,15,4,8,53,31,meio
 2005/06,27,Farul Constanța,5,45,27,14,3,10,39,33,meio
 2005/06,27,CFR Cluj,6,44,27,12,8,7,30,23,meio
 2005/06,27,Progresul București,7,42,27,12,6,9,27,32,meio
@@ -28207,7 +28207,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,28,FCSB,1,58,28,17,7,4,44,16,titulo
 2005/06,28,Rapid București,2,56,28,16,8,4,44,20,meio
 2005/06,28,Dinamo București,3,52,28,16,4,8,54,31,meio
-2005/06,28,Sportul Studențesc,4,52,28,16,5,7,52,31,rebaixamento
+2005/06,28,Sportul Studențesc,4,52,28,16,5,7,52,31,meio
 2005/06,28,Farul Constanța,5,45,28,14,3,11,39,34,meio
 2005/06,28,Progresul București,6,45,28,13,6,9,30,34,meio
 2005/06,28,CFR Cluj,7,44,28,12,8,8,31,26,meio
@@ -28223,7 +28223,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,29,FCSB,1,61,29,18,7,4,45,16,titulo
 2005/06,29,Rapid București,2,59,29,17,8,4,47,20,meio
 2005/06,29,Dinamo București,3,55,29,17,4,8,56,32,meio
-2005/06,29,Sportul Studențesc,4,52,29,16,5,8,52,34,rebaixamento
+2005/06,29,Sportul Studențesc,4,52,29,16,5,8,52,34,meio
 2005/06,29,CFR Cluj,5,47,29,13,8,8,33,27,meio
 2005/06,29,Farul Constanța,6,45,29,14,3,12,39,35,meio
 2005/06,29,Progresul București,7,45,29,13,6,10,31,36,meio
@@ -28239,7 +28239,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2005/06,30,FCSB,1,64,30,19,7,4,49,16,titulo
 2005/06,30,Rapid București,2,59,30,17,8,5,47,23,meio
 2005/06,30,Dinamo București,3,56,30,17,5,8,56,32,meio
-2005/06,30,Sportul Studențesc,4,55,30,17,5,8,54,35,rebaixamento
+2005/06,30,Sportul Studențesc,4,55,30,17,5,8,54,35,meio
 2005/06,30,CFR Cluj,5,50,30,14,8,8,36,27,meio
 2005/06,30,Progresul București,6,46,30,13,7,10,32,37,meio
 2005/06,30,Farul Constanța,7,45,30,14,3,13,39,38,meio
@@ -30099,7 +30099,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,1,Dinamo București,9,1,1,0,1,0,0,0,meio
 2009/10,1,FC U Craiova 1948,10,1,1,0,1,0,0,0,meio
 2009/10,1,Gaz Metan Mediaș,11,0,1,0,0,1,1,2,meio
-2009/10,1,Astra Giurgiu,12,0,1,0,0,1,0,1,rebaixamento
+2009/10,1,Astra Giurgiu,12,0,1,0,0,1,0,1,meio
 2009/10,1,Gloria Bistrița,13,0,1,0,0,1,0,1,meio
 2009/10,1,Internațional Curtea de Argeș,14,0,1,0,0,1,0,1,meio
 2009/10,1,Unirea Alba Iulia,15,0,1,0,0,1,0,1,meio
@@ -30117,7 +30117,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,2,Internațional Curtea de Argeș,9,3,2,1,0,1,1,1,meio
 2009/10,2,Rapid București,10,3,2,1,0,1,4,2,meio
 2009/10,2,Gaz Metan Mediaș,11,3,2,1,0,1,3,3,meio
-2009/10,2,FC U Craiova 1948,12,1,2,0,1,1,1,2,rebaixamento
+2009/10,2,FC U Craiova 1948,12,1,2,0,1,1,1,2,meio
 2009/10,2,Gloria Bistrița,13,1,2,0,1,1,1,2,meio
 2009/10,2,Unirea Alba Iulia,14,1,2,0,1,1,1,2,meio
 2009/10,2,Dinamo București,15,1,2,0,1,1,0,1,meio
@@ -30135,7 +30135,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,3,FCSB,9,4,3,1,1,1,4,3,meio
 2009/10,3,FC Vaslui,10,4,3,1,1,1,4,4,meio
 2009/10,3,Unirea Alba Iulia,11,4,3,1,1,1,3,3,meio
-2009/10,3,Oțelul Galați,12,4,3,1,1,1,1,1,rebaixamento
+2009/10,3,Oțelul Galați,12,4,3,1,1,1,1,1,meio
 2009/10,3,Rapid București,13,3,3,1,0,2,4,3,meio
 2009/10,3,Internațional Curtea de Argeș,14,3,3,1,0,2,3,5,meio
 2009/10,3,Gloria Bistrița,15,2,3,0,2,1,1,2,meio
@@ -30153,7 +30153,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,4,Internațional Curtea de Argeș,9,6,4,2,0,2,6,7,meio
 2009/10,4,Rapid București,10,6,4,2,0,2,6,3,meio
 2009/10,4,Pandurii Târgu Jiu,11,6,4,2,0,2,4,5,meio
-2009/10,4,Unirea Alba Iulia,12,4,4,1,1,2,3,5,rebaixamento
+2009/10,4,Unirea Alba Iulia,12,4,4,1,1,2,3,5,meio
 2009/10,4,Oțelul Galați,13,4,4,1,1,2,1,2,meio
 2009/10,4,Ceahlăul Piatra Neamț,14,4,4,1,1,2,2,6,meio
 2009/10,4,FC U Craiova 1948,15,4,4,1,1,2,3,4,meio
@@ -30171,7 +30171,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,5,FCSB,9,7,5,2,1,2,5,4,meio
 2009/10,5,Gaz Metan Mediaș,10,6,5,2,0,3,7,9,meio
 2009/10,5,Rapid București,11,6,5,2,0,3,7,6,meio
-2009/10,5,Internațional Curtea de Argeș,12,6,5,2,0,3,6,10,rebaixamento
+2009/10,5,Internațional Curtea de Argeș,12,6,5,2,0,3,6,10,meio
 2009/10,5,Astra Giurgiu,13,5,5,1,2,2,3,4,meio
 2009/10,5,Unirea Alba Iulia,14,5,5,1,2,2,6,8,meio
 2009/10,5,Oțelul Galați,15,4,5,1,1,3,2,6,meio
@@ -30189,7 +30189,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,6,Rapid București,9,9,6,3,0,3,10,8,meio
 2009/10,6,Internațional Curtea de Argeș,10,9,6,3,0,3,7,10,meio
 2009/10,6,Politehnica Iași,11,7,6,2,1,3,7,9,meio
-2009/10,6,Oțelul Galați,12,7,6,2,1,3,3,6,rebaixamento
+2009/10,6,Oțelul Galați,12,7,6,2,1,3,3,6,meio
 2009/10,6,FC U Craiova 1948,13,7,6,2,1,3,8,6,meio
 2009/10,6,Astra Giurgiu,14,6,6,1,3,2,3,4,meio
 2009/10,6,Gaz Metan Mediaș,15,6,6,2,0,4,9,13,meio
@@ -30207,7 +30207,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,7,FC Vaslui,9,10,7,3,1,3,11,10,meio
 2009/10,7,Politehnica Iași,10,10,7,3,1,3,9,9,meio
 2009/10,7,Gaz Metan Mediaș,11,9,7,3,0,4,10,13,meio
-2009/10,7,Astra Giurgiu,12,9,7,2,3,2,7,6,rebaixamento
+2009/10,7,Astra Giurgiu,12,9,7,2,3,2,7,6,meio
 2009/10,7,Internațional Curtea de Argeș,13,9,7,3,0,4,7,12,meio
 2009/10,7,Oțelul Galați,14,7,7,2,1,4,3,7,meio
 2009/10,7,Ceahlăul Piatra Neamț,15,7,7,2,1,4,5,10,meio
@@ -30225,7 +30225,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,8,Pandurii Târgu Jiu,9,12,8,4,0,4,9,10,meio
 2009/10,8,Gaz Metan Mediaș,10,12,8,4,0,4,11,13,meio
 2009/10,8,FC Vaslui,11,10,8,3,1,4,11,12,meio
-2009/10,8,Oțelul Galați,12,10,8,3,1,4,6,9,rebaixamento
+2009/10,8,Oțelul Galați,12,10,8,3,1,4,6,9,meio
 2009/10,8,Astra Giurgiu,13,9,8,2,3,3,8,10,meio
 2009/10,8,Internațional Curtea de Argeș,14,9,8,3,0,5,7,16,meio
 2009/10,8,FC U Craiova 1948,15,8,8,2,2,4,12,11,meio
@@ -30243,7 +30243,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,9,Pandurii Târgu Jiu,9,13,9,4,1,4,10,11,meio
 2009/10,9,FC Vaslui,10,13,9,4,1,4,14,13,meio
 2009/10,9,Gaz Metan Mediaș,11,13,9,4,1,4,11,13,meio
-2009/10,9,FC U Craiova 1948,12,11,9,3,2,4,15,12,rebaixamento
+2009/10,9,FC U Craiova 1948,12,11,9,3,2,4,15,12,meio
 2009/10,9,Oțelul Galați,13,11,9,3,2,4,7,10,meio
 2009/10,9,Astra Giurgiu,14,9,9,2,3,4,9,13,meio
 2009/10,9,Internațional Curtea de Argeș,15,9,9,3,0,6,7,19,meio
@@ -30261,7 +30261,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,10,Pandurii Târgu Jiu,9,14,10,4,2,4,10,11,meio
 2009/10,10,Gaz Metan Mediaș,10,14,10,4,2,4,11,13,meio
 2009/10,10,Politehnica Iași,11,14,10,4,2,4,12,12,meio
-2009/10,10,Astra Giurgiu,12,12,10,3,3,4,12,14,rebaixamento
+2009/10,10,Astra Giurgiu,12,12,10,3,3,4,12,14,meio
 2009/10,10,Internațional Curtea de Argeș,13,12,10,4,0,6,9,20,meio
 2009/10,10,FC U Craiova 1948,14,11,10,3,2,5,16,15,meio
 2009/10,10,Oțelul Galați,15,11,10,3,2,5,8,12,meio
@@ -30279,7 +30279,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,11,Gaz Metan Mediaș,9,15,11,4,3,4,12,14,meio
 2009/10,11,Internațional Curtea de Argeș,10,15,11,5,0,6,11,21,meio
 2009/10,11,Pandurii Târgu Jiu,11,15,11,4,3,4,10,11,meio
-2009/10,11,Oțelul Galați,12,14,11,4,2,5,12,12,rebaixamento
+2009/10,11,Oțelul Galați,12,14,11,4,2,5,12,12,meio
 2009/10,11,Politehnica Iași,13,14,11,4,2,5,12,16,meio
 2009/10,11,Astra Giurgiu,14,12,11,3,3,5,13,16,meio
 2009/10,11,FC U Craiova 1948,15,11,11,3,2,6,17,17,meio
@@ -30297,7 +30297,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,12,Gaz Metan Mediaș,9,16,12,4,4,4,13,15,meio
 2009/10,12,Internațional Curtea de Argeș,10,15,12,5,0,7,11,22,meio
 2009/10,12,Pandurii Târgu Jiu,11,15,12,4,3,5,10,13,meio
-2009/10,12,Oțelul Galați,12,14,12,4,2,6,12,15,rebaixamento
+2009/10,12,Oțelul Galați,12,14,12,4,2,6,12,15,meio
 2009/10,12,Politehnica Iași,13,14,12,4,2,6,13,19,meio
 2009/10,12,Astra Giurgiu,14,13,12,3,4,5,14,17,meio
 2009/10,12,FC U Craiova 1948,15,11,12,3,2,7,19,20,meio
@@ -30315,7 +30315,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,13,Gaz Metan Mediaș,9,19,13,5,4,4,15,16,meio
 2009/10,13,Pandurii Târgu Jiu,10,16,13,4,4,5,11,14,meio
 2009/10,13,Oțelul Galați,11,15,13,4,3,6,15,18,meio
-2009/10,13,Internațional Curtea de Argeș,12,15,13,5,0,8,11,23,rebaixamento
+2009/10,13,Internațional Curtea de Argeș,12,15,13,5,0,8,11,23,meio
 2009/10,13,Politehnica Iași,13,14,13,4,2,7,14,21,meio
 2009/10,13,FC U Craiova 1948,14,14,13,4,2,7,20,20,meio
 2009/10,13,Astra Giurgiu,15,13,13,3,4,6,14,18,meio
@@ -30333,7 +30333,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,14,Gaz Metan Mediaș,9,19,14,5,4,5,16,20,meio
 2009/10,14,Politehnica Iași,10,17,14,5,2,7,15,21,meio
 2009/10,14,FC U Craiova 1948,11,17,14,5,2,7,23,22,meio
-2009/10,14,Pandurii Târgu Jiu,12,16,14,4,4,6,11,15,rebaixamento
+2009/10,14,Pandurii Târgu Jiu,12,16,14,4,4,6,11,15,meio
 2009/10,14,Astra Giurgiu,13,16,14,4,4,6,16,19,meio
 2009/10,14,Oțelul Galați,14,15,14,4,3,7,16,21,meio
 2009/10,14,Internațional Curtea de Argeș,15,15,14,5,0,9,12,25,meio
@@ -30351,7 +30351,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,15,Gaz Metan Mediaș,9,19,15,5,4,6,18,26,meio
 2009/10,15,Oțelul Galați,10,18,15,5,3,7,19,23,meio
 2009/10,15,Politehnica Iași,11,17,15,5,2,8,15,23,meio
-2009/10,15,FC U Craiova 1948,12,17,15,5,2,8,23,24,rebaixamento
+2009/10,15,FC U Craiova 1948,12,17,15,5,2,8,23,24,meio
 2009/10,15,Pandurii Târgu Jiu,13,17,15,4,5,6,12,16,meio
 2009/10,15,Internațional Curtea de Argeș,14,16,15,5,1,9,14,27,meio
 2009/10,15,Astra Giurgiu,15,16,15,4,4,7,18,22,meio
@@ -30369,7 +30369,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,16,Gaz Metan Mediaș,9,20,16,5,5,6,18,26,meio
 2009/10,16,Oțelul Galați,10,19,16,5,4,7,20,24,meio
 2009/10,16,Politehnica Iași,11,18,16,5,3,8,15,23,meio
-2009/10,16,Astra Giurgiu,12,17,16,4,5,7,19,23,rebaixamento
+2009/10,16,Astra Giurgiu,12,17,16,4,5,7,19,23,meio
 2009/10,16,FC U Craiova 1948,13,17,16,5,2,9,24,26,meio
 2009/10,16,Pandurii Târgu Jiu,14,17,16,4,5,7,12,17,meio
 2009/10,16,Internațional Curtea de Argeș,15,16,16,5,1,10,14,28,meio
@@ -30387,7 +30387,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,17,Oțelul Galați,9,22,17,6,4,7,21,24,meio
 2009/10,17,Gaz Metan Mediaș,10,21,17,5,6,6,18,26,meio
 2009/10,17,Pandurii Târgu Jiu,11,20,17,5,5,7,14,17,meio
-2009/10,17,Politehnica Iași,12,18,17,5,3,9,15,25,rebaixamento
+2009/10,17,Politehnica Iași,12,18,17,5,3,9,15,25,meio
 2009/10,17,Astra Giurgiu,13,18,17,4,6,7,19,23,meio
 2009/10,17,FC U Craiova 1948,14,17,17,5,2,10,24,27,meio
 2009/10,17,Internațional Curtea de Argeș,15,16,17,5,1,11,16,31,meio
@@ -30405,7 +30405,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,18,Oțelul Galați,9,25,18,7,4,7,22,24,meio
 2009/10,18,Gaz Metan Mediaș,10,22,18,5,7,6,18,26,meio
 2009/10,18,Politehnica Iași,11,21,18,6,3,9,17,26,meio
-2009/10,18,Astra Giurgiu,12,21,18,5,6,7,21,23,rebaixamento
+2009/10,18,Astra Giurgiu,12,21,18,5,6,7,21,23,meio
 2009/10,18,Pandurii Târgu Jiu,13,20,18,5,5,8,14,19,meio
 2009/10,18,FC U Craiova 1948,14,17,18,5,2,11,25,29,meio
 2009/10,18,Internațional Curtea de Argeș,15,16,18,5,1,12,16,32,meio
@@ -30423,7 +30423,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,19,Oțelul Galați,9,28,19,8,4,7,23,24,meio
 2009/10,19,Gaz Metan Mediaș,10,25,19,6,7,6,20,27,meio
 2009/10,19,Astra Giurgiu,11,24,19,6,6,7,23,24,meio
-2009/10,19,Politehnica Iași,12,21,19,6,3,10,18,28,rebaixamento
+2009/10,19,Politehnica Iași,12,21,19,6,3,10,18,28,meio
 2009/10,19,Pandurii Târgu Jiu,13,20,19,5,5,9,15,21,meio
 2009/10,19,Gloria Bistrița,14,18,19,3,9,7,15,25,meio
 2009/10,19,FC U Craiova 1948,15,17,19,5,2,12,26,31,meio
@@ -30441,7 +30441,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,20,Oțelul Galați,9,31,20,9,4,7,24,24,meio
 2009/10,20,Gaz Metan Mediaș,10,26,20,6,8,6,20,27,meio
 2009/10,20,Politehnica Iași,11,24,20,7,3,10,19,28,meio
-2009/10,20,Astra Giurgiu,12,24,20,6,6,8,24,27,rebaixamento
+2009/10,20,Astra Giurgiu,12,24,20,6,6,8,24,27,meio
 2009/10,20,Pandurii Târgu Jiu,13,21,20,5,6,9,15,21,meio
 2009/10,20,Gloria Bistrița,14,21,20,4,9,7,18,26,meio
 2009/10,20,FC U Craiova 1948,15,18,20,5,3,12,26,31,meio
@@ -30459,7 +30459,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,21,Oțelul Galați,9,31,21,9,4,8,24,25,meio
 2009/10,21,Gaz Metan Mediaș,10,27,21,6,9,6,20,27,meio
 2009/10,21,Politehnica Iași,11,25,21,7,4,10,20,29,meio
-2009/10,21,Astra Giurgiu,12,25,21,6,7,8,25,28,rebaixamento
+2009/10,21,Astra Giurgiu,12,25,21,6,7,8,25,28,meio
 2009/10,21,Gloria Bistrița,13,24,21,5,9,7,19,26,meio
 2009/10,21,Pandurii Târgu Jiu,14,22,21,5,7,9,15,21,meio
 2009/10,21,FC U Craiova 1948,15,21,21,6,3,12,29,31,meio
@@ -30477,7 +30477,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,22,FC Brașov,9,31,22,8,7,7,24,20,meio
 2009/10,22,Astra Giurgiu,10,28,22,7,7,8,26,28,meio
 2009/10,22,Gaz Metan Mediaș,11,28,22,6,10,6,20,27,meio
-2009/10,22,Gloria Bistrița,12,27,22,6,9,7,21,27,rebaixamento
+2009/10,22,Gloria Bistrița,12,27,22,6,9,7,21,27,meio
 2009/10,22,Politehnica Iași,13,25,22,7,4,11,21,32,meio
 2009/10,22,Pandurii Târgu Jiu,14,23,22,5,8,9,15,21,meio
 2009/10,22,FC U Craiova 1948,15,21,22,6,3,13,30,33,meio
@@ -30495,7 +30495,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,23,FC Brașov,9,31,23,8,7,8,25,22,meio
 2009/10,23,Astra Giurgiu,10,28,23,7,7,9,27,31,meio
 2009/10,23,Gaz Metan Mediaș,11,28,23,6,10,7,20,29,meio
-2009/10,23,Gloria Bistrița,12,27,23,6,9,8,22,29,rebaixamento
+2009/10,23,Gloria Bistrița,12,27,23,6,9,8,22,29,meio
 2009/10,23,Politehnica Iași,13,25,23,7,4,12,22,34,meio
 2009/10,23,FC U Craiova 1948,14,24,23,7,3,13,32,34,meio
 2009/10,23,Internațional Curtea de Argeș,15,24,23,7,3,13,21,37,meio
@@ -30513,7 +30513,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,24,FC Brașov,9,31,24,8,7,9,25,23,meio
 2009/10,24,Gloria Bistrița,10,30,24,7,9,8,23,29,meio
 2009/10,24,Astra Giurgiu,11,28,24,7,7,10,28,33,meio
-2009/10,24,Gaz Metan Mediaș,12,28,24,6,10,8,20,30,rebaixamento
+2009/10,24,Gaz Metan Mediaș,12,28,24,6,10,8,20,30,meio
 2009/10,24,FC U Craiova 1948,13,27,24,8,3,13,33,34,meio
 2009/10,24,Politehnica Iași,14,26,24,7,5,12,22,34,meio
 2009/10,24,Internațional Curtea de Argeș,15,25,24,7,4,13,21,37,meio
@@ -30531,7 +30531,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,25,FC Brașov,9,31,25,8,7,10,25,24,meio
 2009/10,25,Gloria Bistrița,10,30,25,7,9,9,23,30,meio
 2009/10,25,Astra Giurgiu,11,28,25,7,7,11,28,35,meio
-2009/10,25,Gaz Metan Mediaș,12,28,25,6,10,9,20,31,rebaixamento
+2009/10,25,Gaz Metan Mediaș,12,28,25,6,10,9,20,31,meio
 2009/10,25,FC U Craiova 1948,13,27,25,8,3,14,34,36,meio
 2009/10,25,Politehnica Iași,14,26,25,7,5,13,22,35,meio
 2009/10,25,Internațional Curtea de Argeș,15,25,25,7,4,14,22,39,meio
@@ -30549,7 +30549,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,26,FC Brașov,9,34,26,9,7,10,28,24,meio
 2009/10,26,Gloria Bistrița,10,30,26,7,9,10,24,32,meio
 2009/10,26,Astra Giurgiu,11,29,26,7,8,11,28,35,meio
-2009/10,26,Gaz Metan Mediaș,12,29,26,6,11,9,21,32,rebaixamento
+2009/10,26,Gaz Metan Mediaș,12,29,26,6,11,9,21,32,meio
 2009/10,26,FC U Craiova 1948,13,27,26,8,3,15,34,38,meio
 2009/10,26,Politehnica Iași,14,26,26,7,5,14,22,37,meio
 2009/10,26,Internațional Curtea de Argeș,15,26,26,7,5,14,22,39,meio
@@ -30567,7 +30567,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,27,FC Brașov,9,35,27,9,8,10,28,24,meio
 2009/10,27,Gaz Metan Mediaș,10,32,27,7,11,9,22,32,meio
 2009/10,27,FC U Craiova 1948,11,30,27,9,3,15,35,38,meio
-2009/10,27,Gloria Bistrița,12,30,27,7,9,11,24,35,rebaixamento
+2009/10,27,Gloria Bistrița,12,30,27,7,9,11,24,35,meio
 2009/10,27,Internațional Curtea de Argeș,13,29,27,8,5,14,24,40,meio
 2009/10,27,Astra Giurgiu,14,29,27,7,8,12,28,36,meio
 2009/10,27,Politehnica Iași,15,26,27,7,5,15,23,39,meio
@@ -30585,7 +30585,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,28,FC Brașov,9,38,28,10,8,10,31,26,meio
 2009/10,28,FC U Craiova 1948,10,33,28,10,3,15,36,38,meio
 2009/10,28,Gloria Bistrița,11,33,28,8,9,11,27,37,meio
-2009/10,28,Gaz Metan Mediaș,12,32,28,7,11,10,24,35,rebaixamento
+2009/10,28,Gaz Metan Mediaș,12,32,28,7,11,10,24,35,meio
 2009/10,28,Internațional Curtea de Argeș,13,30,28,8,6,14,25,41,meio
 2009/10,28,Astra Giurgiu,14,30,28,7,9,12,29,37,meio
 2009/10,28,Politehnica Iași,15,27,28,7,6,15,24,40,meio
@@ -30603,7 +30603,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,29,FC Brașov,9,38,29,10,8,11,31,27,meio
 2009/10,29,Gloria Bistrița,10,34,29,8,10,11,28,38,meio
 2009/10,29,Gaz Metan Mediaș,11,33,29,7,12,10,25,36,meio
-2009/10,29,FC U Craiova 1948,12,33,29,10,3,16,37,42,rebaixamento
+2009/10,29,FC U Craiova 1948,12,33,29,10,3,16,37,42,meio
 2009/10,29,Astra Giurgiu,13,31,29,7,10,12,29,37,meio
 2009/10,29,Internațional Curtea de Argeș,14,30,29,8,6,15,26,43,meio
 2009/10,29,Pandurii Târgu Jiu,15,29,29,6,11,12,17,27,meio
@@ -30621,7 +30621,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,30,FC Brașov,9,38,30,10,8,12,31,28,meio
 2009/10,30,Gloria Bistrița,10,37,30,9,10,11,29,38,meio
 2009/10,30,Astra Giurgiu,11,34,30,8,10,12,30,37,meio
-2009/10,30,Gaz Metan Mediaș,12,34,30,7,13,10,26,37,rebaixamento
+2009/10,30,Gaz Metan Mediaș,12,34,30,7,13,10,26,37,meio
 2009/10,30,Internațional Curtea de Argeș,13,33,30,9,6,15,29,44,meio
 2009/10,30,FC U Craiova 1948,14,33,30,10,3,17,38,45,meio
 2009/10,30,Politehnica Iași,15,29,30,7,8,15,26,42,meio
@@ -30639,7 +30639,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,31,FC Brașov,9,41,31,11,8,12,37,28,meio
 2009/10,31,Gloria Bistrița,10,37,31,9,10,12,29,44,meio
 2009/10,31,Gaz Metan Mediaș,11,35,31,7,14,10,26,37,meio
-2009/10,31,Astra Giurgiu,12,34,31,8,10,13,30,39,rebaixamento
+2009/10,31,Astra Giurgiu,12,34,31,8,10,13,30,39,meio
 2009/10,31,Internațional Curtea de Argeș,13,33,31,9,6,16,29,45,meio
 2009/10,31,FC U Craiova 1948,14,33,31,10,3,18,39,47,meio
 2009/10,31,Politehnica Iași,15,30,31,7,9,15,27,43,meio
@@ -30657,7 +30657,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,32,FC Brașov,9,42,32,11,9,12,37,28,meio
 2009/10,32,Gaz Metan Mediaș,10,38,32,8,14,10,28,37,meio
 2009/10,32,Gloria Bistrița,11,38,32,9,11,12,29,44,meio
-2009/10,32,Internațional Curtea de Argeș,12,36,32,10,6,16,31,45,rebaixamento
+2009/10,32,Internațional Curtea de Argeș,12,36,32,10,6,16,31,45,meio
 2009/10,32,Astra Giurgiu,13,34,32,8,10,14,30,42,meio
 2009/10,32,FC U Craiova 1948,14,33,32,10,3,19,41,50,meio
 2009/10,32,Politehnica Iași,15,31,32,7,10,15,27,43,meio
@@ -30675,7 +30675,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,33,FC Brașov,9,43,33,11,10,12,38,29,meio
 2009/10,33,Gaz Metan Mediaș,10,41,33,9,14,10,33,37,meio
 2009/10,33,Gloria Bistrița,11,41,33,10,11,12,34,44,meio
-2009/10,33,Internațional Curtea de Argeș,12,36,33,10,6,17,32,47,rebaixamento
+2009/10,33,Internațional Curtea de Argeș,12,36,33,10,6,17,32,47,meio
 2009/10,33,Astra Giurgiu,13,35,33,8,11,14,33,45,meio
 2009/10,33,FC U Craiova 1948,14,33,33,10,3,20,41,52,meio
 2009/10,33,Politehnica Iași,15,31,33,7,10,16,27,48,meio
@@ -30693,7 +30693,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,34,FC Brașov,9,46,34,12,10,12,40,30,meio
 2009/10,34,Gaz Metan Mediaș,10,42,34,9,15,10,33,37,meio
 2009/10,34,Gloria Bistrița,11,41,34,10,11,13,35,46,meio
-2009/10,34,Internațional Curtea de Argeș,12,36,34,10,6,18,32,49,rebaixamento
+2009/10,34,Internațional Curtea de Argeș,12,36,34,10,6,18,32,49,meio
 2009/10,34,FC U Craiova 1948,13,36,34,11,3,20,44,52,meio
 2009/10,34,Astra Giurgiu,14,36,34,8,12,14,33,45,meio
 2009/10,34,Pandurii Târgu Jiu,15,34,34,7,13,14,19,30,meio
@@ -30701,7 +30701,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2009/10,34,Ceahlăul Piatra Neamț,17,28,34,6,10,18,28,57,rebaixamento
 2009/10,34,Unirea Alba Iulia,18,26,34,7,5,22,33,62,rebaixamento
 2010/11,1,Rapid București,1,3,1,1,0,0,2,0,titulo
-2010/11,1,Gaz Metan Mediaș,2,3,1,1,0,0,3,2,rebaixamento
+2010/11,1,Gaz Metan Mediaș,2,3,1,1,0,0,3,2,meio
 2010/11,1,Dinamo București,3,3,1,1,0,0,2,1,meio
 2010/11,1,FCSB,4,3,1,1,0,0,2,1,meio
 2010/11,1,FC Brașov,5,3,1,1,0,0,1,0,meio
@@ -30713,13 +30713,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,1,Pandurii Târgu Jiu,11,1,1,0,1,0,0,0,meio
 2010/11,1,Unirea Urziceni,12,1,1,0,1,0,0,0,meio
 2010/11,1,Victoria Brănești,13,0,1,0,0,1,2,3,meio
-2010/11,1,Astra Giurgiu,14,0,1,0,0,1,1,2,rebaixamento
+2010/11,1,Astra Giurgiu,14,0,1,0,0,1,1,2,meio
 2010/11,1,Universitatea Cluj,15,0,1,0,0,1,1,2,rebaixamento
 2010/11,1,ASA 2013 Târgu Mureș,16,0,1,0,0,1,0,1,rebaixamento
 2010/11,1,Sportul Studențesc,17,0,1,0,0,1,0,1,rebaixamento
 2010/11,1,FC Vaslui,18,0,1,0,0,1,0,2,meio
 2010/11,2,Dinamo București,1,6,2,2,0,0,7,4,titulo
-2010/11,2,FC Brașov,2,6,2,2,0,0,4,1,rebaixamento
+2010/11,2,FC Brașov,2,6,2,2,0,0,4,1,meio
 2010/11,2,Oțelul Galați,3,6,2,2,0,0,3,0,meio
 2010/11,2,FCSB,4,6,2,2,0,0,4,2,meio
 2010/11,2,CFR Cluj,5,4,2,1,1,0,2,0,meio
@@ -30731,13 +30731,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,2,Astra Giurgiu,11,1,2,0,1,1,2,3,meio
 2010/11,2,ASA 2013 Târgu Mureș,12,1,2,0,1,1,1,2,meio
 2010/11,2,FC U Craiova 1948,13,1,2,0,1,1,1,2,meio
-2010/11,2,FC Vaslui,14,1,2,0,1,1,1,3,rebaixamento
+2010/11,2,FC Vaslui,14,1,2,0,1,1,1,3,meio
 2010/11,2,Pandurii Târgu Jiu,15,1,2,0,1,1,0,2,rebaixamento
 2010/11,2,Sportul Studențesc,16,0,2,0,0,2,3,6,rebaixamento
 2010/11,2,Universitatea Cluj,17,0,2,0,0,2,2,5,rebaixamento
 2010/11,2,Victoria Brănești,18,0,2,0,0,2,2,5,meio
 2010/11,3,Dinamo București,1,7,3,2,1,0,9,6,titulo
-2010/11,3,Gaz Metan Mediaș,2,7,3,2,1,0,7,4,rebaixamento
+2010/11,3,Gaz Metan Mediaș,2,7,3,2,1,0,7,4,meio
 2010/11,3,FC Brașov,3,7,3,2,1,0,5,2,meio
 2010/11,3,Oțelul Galați,4,7,3,2,1,0,3,0,meio
 2010/11,3,FCSB,5,7,3,2,1,0,5,3,meio
@@ -30749,13 +30749,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,3,Victoria Brănești,11,3,3,1,0,2,3,5,meio
 2010/11,3,Unirea Urziceni,12,2,3,0,2,1,0,1,meio
 2010/11,3,Gloria Bistrița,13,2,3,0,2,1,5,7,meio
-2010/11,3,FC Vaslui,14,2,3,0,2,1,2,4,rebaixamento
+2010/11,3,FC Vaslui,14,2,3,0,2,1,2,4,meio
 2010/11,3,Pandurii Târgu Jiu,15,2,3,0,2,1,2,4,rebaixamento
 2010/11,3,FC U Craiova 1948,16,1,3,0,1,2,1,3,rebaixamento
 2010/11,3,Universitatea Cluj,17,1,3,0,1,2,3,6,rebaixamento
 2010/11,3,Astra Giurgiu,18,1,3,0,1,2,2,5,meio
 2010/11,4,Gaz Metan Mediaș,1,10,4,3,1,0,10,4,titulo
-2010/11,4,Dinamo București,2,10,4,3,1,0,12,8,rebaixamento
+2010/11,4,Dinamo București,2,10,4,3,1,0,12,8,meio
 2010/11,4,Oțelul Galați,3,10,4,3,1,0,4,0,meio
 2010/11,4,FCSB,4,10,4,3,1,0,7,4,meio
 2010/11,4,FC Brașov,5,7,4,2,1,1,6,4,meio
@@ -30767,13 +30767,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,4,ASA 2013 Târgu Mureș,11,4,4,1,1,2,2,3,meio
 2010/11,4,Universitatea Cluj,12,4,4,1,1,2,4,6,meio
 2010/11,4,Victoria Brănești,13,3,4,1,0,3,4,7,meio
-2010/11,4,Sportul Studențesc,14,3,4,1,0,3,7,11,rebaixamento
+2010/11,4,Sportul Studențesc,14,3,4,1,0,3,7,11,meio
 2010/11,4,FC U Craiova 1948,15,2,4,0,2,2,2,4,rebaixamento
 2010/11,4,Unirea Urziceni,16,2,4,0,2,2,0,2,rebaixamento
 2010/11,4,Astra Giurgiu,17,2,4,0,2,2,4,7,rebaixamento
 2010/11,4,Pandurii Târgu Jiu,18,2,4,0,2,2,2,7,meio
 2010/11,5,Dinamo București,1,13,5,4,1,0,18,10,titulo
-2010/11,5,FCSB,2,13,5,4,1,0,10,4,rebaixamento
+2010/11,5,FCSB,2,13,5,4,1,0,10,4,meio
 2010/11,5,Gaz Metan Mediaș,3,11,5,3,2,0,10,4,meio
 2010/11,5,Oțelul Galați,4,10,5,3,1,1,5,2,meio
 2010/11,5,Politehnica Timișoara,5,9,5,2,3,0,10,8,meio
@@ -30785,13 +30785,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,5,CFR Cluj,11,5,5,1,2,2,6,8,meio
 2010/11,5,FC Vaslui,12,5,5,1,2,2,4,8,meio
 2010/11,5,ASA 2013 Târgu Mureș,13,4,5,1,1,3,4,9,meio
-2010/11,5,FC U Craiova 1948,14,3,5,0,3,2,4,6,rebaixamento
+2010/11,5,FC U Craiova 1948,14,3,5,0,3,2,4,6,meio
 2010/11,5,Unirea Urziceni,15,3,5,0,3,2,1,3,rebaixamento
 2010/11,5,Astra Giurgiu,16,3,5,0,3,2,6,9,rebaixamento
 2010/11,5,Victoria Brănești,17,3,5,1,0,4,5,9,rebaixamento
 2010/11,5,Pandurii Târgu Jiu,18,3,5,0,3,2,2,7,meio
 2010/11,6,FCSB,1,14,6,4,2,0,11,5,titulo
-2010/11,6,Dinamo București,2,13,6,4,1,1,21,14,rebaixamento
+2010/11,6,Dinamo București,2,13,6,4,1,1,21,14,meio
 2010/11,6,Oțelul Galați,3,13,6,4,1,1,6,2,meio
 2010/11,6,Gaz Metan Mediaș,4,11,6,3,2,1,10,5,meio
 2010/11,6,Rapid București,5,11,6,3,2,1,7,3,meio
@@ -30803,13 +30803,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,6,FC U Craiova 1948,11,6,6,1,3,2,5,6,meio
 2010/11,6,Unirea Urziceni,12,6,6,1,3,2,3,4,meio
 2010/11,6,Sportul Studențesc,13,6,6,2,0,4,10,12,meio
-2010/11,6,FC Vaslui,14,5,6,1,2,3,5,10,rebaixamento
+2010/11,6,FC Vaslui,14,5,6,1,2,3,5,10,meio
 2010/11,6,Astra Giurgiu,15,4,6,0,4,2,7,10,rebaixamento
 2010/11,6,Victoria Brănești,16,4,6,1,1,4,6,10,rebaixamento
 2010/11,6,ASA 2013 Târgu Mureș,17,4,6,1,1,4,5,12,rebaixamento
 2010/11,6,Pandurii Târgu Jiu,18,3,6,0,3,3,3,9,meio
 2010/11,7,Dinamo București,1,14,7,4,2,1,23,16,titulo
-2010/11,7,Rapid București,2,14,7,4,2,1,9,3,rebaixamento
+2010/11,7,Rapid București,2,14,7,4,2,1,9,3,meio
 2010/11,7,FCSB,3,14,7,4,2,1,11,6,meio
 2010/11,7,Universitatea Cluj,4,13,7,4,1,2,12,11,meio
 2010/11,7,Oțelul Galați,5,13,7,4,1,2,6,6,meio
@@ -30821,13 +30821,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,7,FC Vaslui,11,8,7,2,2,3,9,10,meio
 2010/11,7,CFR Cluj,12,8,7,2,2,3,8,11,meio
 2010/11,7,Sportul Studențesc,13,7,7,2,1,4,12,14,meio
-2010/11,7,ASA 2013 Târgu Mureș,14,7,7,2,1,4,6,12,rebaixamento
+2010/11,7,ASA 2013 Târgu Mureș,14,7,7,2,1,4,6,12,meio
 2010/11,7,FC U Craiova 1948,15,6,7,1,3,3,6,9,rebaixamento
 2010/11,7,Pandurii Târgu Jiu,16,6,7,1,3,3,6,10,rebaixamento
 2010/11,7,Astra Giurgiu,17,5,7,0,5,2,8,11,rebaixamento
 2010/11,7,Victoria Brănești,18,5,7,1,2,4,8,12,meio
 2010/11,8,Oțelul Galați,1,16,8,5,1,2,10,7,titulo
-2010/11,8,Rapid București,2,15,8,4,3,1,10,4,rebaixamento
+2010/11,8,Rapid București,2,15,8,4,3,1,10,4,meio
 2010/11,8,FCSB,3,15,8,4,3,1,12,7,meio
 2010/11,8,Dinamo București,4,14,8,4,2,2,24,18,meio
 2010/11,8,Gaz Metan Mediaș,5,14,8,4,2,2,13,7,meio
@@ -30839,13 +30839,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,8,Gloria Bistrița,11,9,8,2,3,3,12,12,meio
 2010/11,8,Unirea Urziceni,12,9,8,2,3,3,5,8,meio
 2010/11,8,Victoria Brănești,13,8,8,2,2,4,10,12,meio
-2010/11,8,CFR Cluj,14,8,8,2,2,4,9,13,rebaixamento
+2010/11,8,CFR Cluj,14,8,8,2,2,4,9,13,meio
 2010/11,8,Sportul Studențesc,15,7,8,2,1,5,13,16,rebaixamento
 2010/11,8,FC U Craiova 1948,16,7,8,1,4,3,7,10,rebaixamento
 2010/11,8,Astra Giurgiu,17,6,8,0,6,2,9,12,rebaixamento
 2010/11,8,Pandurii Târgu Jiu,18,6,8,1,3,4,6,12,meio
 2010/11,9,Oțelul Galați,1,19,9,6,1,2,11,7,titulo
-2010/11,9,Rapid București,2,18,9,5,3,1,17,5,rebaixamento
+2010/11,9,Rapid București,2,18,9,5,3,1,17,5,meio
 2010/11,9,Politehnica Timișoara,3,17,9,4,5,0,15,11,meio
 2010/11,9,Gaz Metan Mediaș,4,15,9,4,3,2,13,7,meio
 2010/11,9,FCSB,5,15,9,4,3,2,12,8,meio
@@ -30857,13 +30857,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,9,FC U Craiova 1948,11,10,9,2,4,3,11,11,meio
 2010/11,9,ASA 2013 Târgu Mureș,12,10,9,3,1,5,9,17,meio
 2010/11,9,Gloria Bistrița,13,9,9,2,3,4,12,13,meio
-2010/11,9,Astra Giurgiu,14,9,9,1,6,2,10,12,rebaixamento
+2010/11,9,Astra Giurgiu,14,9,9,1,6,2,10,12,meio
 2010/11,9,CFR Cluj,15,9,9,2,3,4,10,14,rebaixamento
 2010/11,9,Victoria Brănești,16,8,9,2,2,5,11,19,rebaixamento
 2010/11,9,Sportul Studențesc,17,7,9,2,1,6,13,17,rebaixamento
 2010/11,9,Pandurii Târgu Jiu,18,6,9,1,3,5,6,13,meio
 2010/11,10,Oțelul Galați,1,22,10,7,1,2,13,8,titulo
-2010/11,10,Politehnica Timișoara,2,20,10,5,5,0,17,12,rebaixamento
+2010/11,10,Politehnica Timișoara,2,20,10,5,5,0,17,12,meio
 2010/11,10,Rapid București,3,18,10,5,3,2,18,7,meio
 2010/11,10,FCSB,4,18,10,5,3,2,16,10,meio
 2010/11,10,Gaz Metan Mediaș,5,16,10,4,4,2,13,7,meio
@@ -30875,13 +30875,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,10,CFR Cluj,11,12,10,3,3,4,14,14,meio
 2010/11,10,Astra Giurgiu,12,12,10,2,6,2,12,12,meio
 2010/11,10,FC Brașov,13,11,10,2,5,3,9,12,meio
-2010/11,10,ASA 2013 Târgu Mureș,14,11,10,3,2,5,9,17,rebaixamento
+2010/11,10,ASA 2013 Târgu Mureș,14,11,10,3,2,5,9,17,meio
 2010/11,10,Gloria Bistrița,15,10,10,2,4,4,12,13,rebaixamento
 2010/11,10,Victoria Brănești,16,9,10,2,3,5,11,19,rebaixamento
 2010/11,10,Sportul Studențesc,17,7,10,2,1,7,15,21,rebaixamento
 2010/11,10,Pandurii Târgu Jiu,18,6,10,1,3,6,6,15,meio
 2010/11,11,Oțelul Galați,1,25,11,8,1,2,15,9,titulo
-2010/11,11,Politehnica Timișoara,2,23,11,6,5,0,20,14,rebaixamento
+2010/11,11,Politehnica Timișoara,2,23,11,6,5,0,20,14,meio
 2010/11,11,Rapid București,3,21,11,6,3,2,21,7,meio
 2010/11,11,Gaz Metan Mediaș,4,19,11,5,4,2,14,7,meio
 2010/11,11,FCSB,5,18,11,5,3,3,17,12,meio
@@ -30893,13 +30893,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,11,CFR Cluj,11,12,11,3,3,5,17,19,meio
 2010/11,11,Astra Giurgiu,12,12,11,2,6,3,12,15,meio
 2010/11,11,Victoria Brănești,13,12,11,3,3,5,14,21,meio
-2010/11,11,FC Brașov,14,11,11,2,5,4,9,15,rebaixamento
+2010/11,11,FC Brașov,14,11,11,2,5,4,9,15,meio
 2010/11,11,ASA 2013 Târgu Mureș,15,11,11,3,2,6,11,20,rebaixamento
 2010/11,11,Gloria Bistrița,16,10,11,2,4,5,13,15,rebaixamento
 2010/11,11,Pandurii Târgu Jiu,17,9,11,2,3,6,7,15,rebaixamento
 2010/11,11,Sportul Studențesc,18,7,11,2,1,8,15,22,meio
 2010/11,12,Oțelul Galați,1,28,12,9,1,2,17,9,titulo
-2010/11,12,Rapid București,2,24,12,7,3,2,23,7,rebaixamento
+2010/11,12,Rapid București,2,24,12,7,3,2,23,7,meio
 2010/11,12,Politehnica Timișoara,3,24,12,6,6,0,22,16,meio
 2010/11,12,FCSB,4,21,12,6,3,3,19,12,meio
 2010/11,12,FC Vaslui,5,21,12,6,3,3,18,14,meio
@@ -30911,13 +30911,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,12,Astra Giurgiu,11,13,12,2,7,3,12,15,meio
 2010/11,12,Unirea Urziceni,12,13,12,3,4,5,6,12,meio
 2010/11,12,Victoria Brănești,13,13,12,3,4,5,15,22,meio
-2010/11,12,FC Brașov,14,12,12,2,6,4,10,16,rebaixamento
+2010/11,12,FC Brașov,14,12,12,2,6,4,10,16,meio
 2010/11,12,ASA 2013 Târgu Mureș,15,12,12,3,3,6,11,20,rebaixamento
 2010/11,12,Gloria Bistrița,16,10,12,2,4,6,13,17,rebaixamento
 2010/11,12,Pandurii Târgu Jiu,17,9,12,2,3,7,7,17,rebaixamento
 2010/11,12,Sportul Studențesc,18,7,12,2,1,9,15,24,meio
 2010/11,13,Oțelul Galați,1,29,13,9,2,2,18,10,titulo
-2010/11,13,Rapid București,2,25,13,7,4,2,24,8,rebaixamento
+2010/11,13,Rapid București,2,25,13,7,4,2,24,8,meio
 2010/11,13,Politehnica Timișoara,3,25,13,6,7,0,22,16,meio
 2010/11,13,FC Vaslui,4,24,13,7,3,3,19,14,meio
 2010/11,13,Dinamo București,5,23,13,7,2,4,32,24,meio
@@ -30929,13 +30929,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,13,ASA 2013 Târgu Mureș,11,15,13,4,3,6,15,21,meio
 2010/11,13,Gloria Bistrița,12,13,13,3,4,6,14,17,meio
 2010/11,13,Astra Giurgiu,13,13,13,2,7,4,12,16,meio
-2010/11,13,FC Brașov,14,13,13,2,7,4,10,16,rebaixamento
+2010/11,13,FC Brașov,14,13,13,2,7,4,10,16,meio
 2010/11,13,Unirea Urziceni,15,13,13,3,4,6,7,14,rebaixamento
 2010/11,13,Victoria Brănești,16,13,13,3,4,6,15,23,rebaixamento
 2010/11,13,Pandurii Târgu Jiu,17,10,13,2,4,7,8,18,rebaixamento
 2010/11,13,Sportul Studențesc,18,7,13,2,1,10,16,28,meio
 2010/11,14,Oțelul Galați,1,32,14,10,2,2,19,10,titulo
-2010/11,14,Politehnica Timișoara,2,28,14,7,7,0,24,17,rebaixamento
+2010/11,14,Politehnica Timișoara,2,28,14,7,7,0,24,17,meio
 2010/11,14,Rapid București,3,26,14,7,5,2,24,8,meio
 2010/11,14,FC Vaslui,4,24,14,7,3,4,20,16,meio
 2010/11,14,Dinamo București,5,23,14,7,2,5,32,25,meio
@@ -30947,13 +30947,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,14,Astra Giurgiu,11,16,14,3,7,4,15,16,meio
 2010/11,14,Victoria Brănești,12,16,14,4,4,6,19,24,meio
 2010/11,14,ASA 2013 Târgu Mureș,13,15,14,4,3,7,16,25,meio
-2010/11,14,Gloria Bistrița,14,13,14,3,4,7,15,19,rebaixamento
+2010/11,14,Gloria Bistrița,14,13,14,3,4,7,15,19,meio
 2010/11,14,Pandurii Târgu Jiu,15,13,14,3,4,7,12,19,rebaixamento
 2010/11,14,FC Brașov,16,13,14,2,7,5,10,19,rebaixamento
 2010/11,14,Unirea Urziceni,17,13,14,3,4,7,8,18,rebaixamento
 2010/11,14,Sportul Studențesc,18,10,14,3,1,10,18,28,meio
 2010/11,15,Oțelul Galați,1,33,15,10,3,2,20,11,titulo
-2010/11,15,Politehnica Timișoara,2,29,15,7,8,0,25,18,rebaixamento
+2010/11,15,Politehnica Timișoara,2,29,15,7,8,0,25,18,meio
 2010/11,15,Rapid București,3,26,15,7,5,3,24,9,meio
 2010/11,15,Gaz Metan Mediaș,4,25,15,7,4,4,19,13,meio
 2010/11,15,FC Vaslui,5,25,15,7,4,4,20,16,meio
@@ -30965,13 +30965,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,15,ASA 2013 Târgu Mureș,11,18,15,5,3,7,17,25,meio
 2010/11,15,Astra Giurgiu,12,17,15,3,8,4,15,16,meio
 2010/11,15,Victoria Brănești,13,17,15,4,5,6,20,25,meio
-2010/11,15,FC Brașov,14,16,15,3,7,5,12,19,rebaixamento
+2010/11,15,FC Brașov,14,16,15,3,7,5,12,19,meio
 2010/11,15,Pandurii Târgu Jiu,15,14,15,3,5,7,13,20,rebaixamento
 2010/11,15,Unirea Urziceni,16,14,15,3,5,7,9,19,rebaixamento
 2010/11,15,Gloria Bistrița,17,13,15,3,4,8,15,22,rebaixamento
 2010/11,15,Sportul Studențesc,18,10,15,3,1,11,18,30,meio
 2010/11,16,Oțelul Galați,1,33,16,10,3,3,20,13,titulo
-2010/11,16,Politehnica Timișoara,2,32,16,8,8,0,27,18,rebaixamento
+2010/11,16,Politehnica Timișoara,2,32,16,8,8,0,27,18,meio
 2010/11,16,Rapid București,3,29,16,8,5,3,27,9,meio
 2010/11,16,FC Vaslui,4,28,16,8,4,4,21,16,meio
 2010/11,16,Dinamo București,5,27,16,8,3,5,38,29,meio
@@ -30983,13 +30983,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,16,Universitatea Cluj,11,19,16,5,4,7,20,29,meio
 2010/11,16,ASA 2013 Târgu Mureș,12,18,16,5,3,8,17,26,meio
 2010/11,16,Pandurii Târgu Jiu,13,17,16,4,5,7,15,21,meio
-2010/11,16,Victoria Brănești,14,17,16,4,5,7,22,29,rebaixamento
+2010/11,16,Victoria Brănești,14,17,16,4,5,7,22,29,meio
 2010/11,16,Gloria Bistrița,15,16,16,4,4,8,17,23,rebaixamento
 2010/11,16,FC Brașov,16,16,16,3,7,6,13,21,rebaixamento
 2010/11,16,Unirea Urziceni,17,14,16,3,5,8,9,20,rebaixamento
 2010/11,16,Sportul Studențesc,18,10,16,3,1,12,18,31,meio
 2010/11,17,Oțelul Galați,1,36,17,11,3,3,22,14,titulo
-2010/11,17,Politehnica Timișoara,2,33,17,8,9,0,27,18,rebaixamento
+2010/11,17,Politehnica Timișoara,2,33,17,8,9,0,27,18,meio
 2010/11,17,FC Vaslui,3,31,17,9,4,4,24,17,meio
 2010/11,17,Rapid București,4,29,17,8,5,4,27,11,meio
 2010/11,17,Gaz Metan Mediaș,5,29,17,8,5,4,21,14,meio
@@ -31001,13 +31001,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,17,Universitatea Cluj,11,20,17,5,5,7,21,30,meio
 2010/11,17,Gloria Bistrița,12,19,17,5,4,8,18,23,meio
 2010/11,17,FC Brașov,13,19,17,4,7,6,15,21,meio
-2010/11,17,ASA 2013 Târgu Mureș,14,19,17,5,4,8,18,27,rebaixamento
+2010/11,17,ASA 2013 Târgu Mureș,14,19,17,5,4,8,18,27,meio
 2010/11,17,Victoria Brănești,15,17,17,4,5,8,22,30,rebaixamento
 2010/11,17,Pandurii Târgu Jiu,16,17,17,4,5,8,16,24,rebaixamento
 2010/11,17,Unirea Urziceni,17,17,17,4,5,8,11,21,rebaixamento
 2010/11,17,Sportul Studențesc,18,10,17,3,1,13,19,33,meio
 2010/11,18,Oțelul Galați,1,39,18,12,3,3,23,14,titulo
-2010/11,18,Politehnica Timișoara,2,34,18,8,10,0,30,21,rebaixamento
+2010/11,18,Politehnica Timișoara,2,34,18,8,10,0,30,21,meio
 2010/11,18,FC Vaslui,3,32,18,9,5,4,25,18,meio
 2010/11,18,Rapid București,4,30,18,8,6,4,28,12,meio
 2010/11,18,Gaz Metan Mediaș,5,30,18,8,6,4,23,16,meio
@@ -31019,13 +31019,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,18,Gloria Bistrița,11,20,18,5,5,8,21,26,meio
 2010/11,18,FC Brașov,12,20,18,4,8,6,16,22,meio
 2010/11,18,ASA 2013 Târgu Mureș,13,20,18,5,5,8,19,28,meio
-2010/11,18,Universitatea Cluj,14,20,18,5,5,8,21,33,rebaixamento
+2010/11,18,Universitatea Cluj,14,20,18,5,5,8,21,33,meio
 2010/11,18,Victoria Brănești,15,18,18,4,6,8,24,32,rebaixamento
 2010/11,18,Pandurii Târgu Jiu,16,18,18,4,6,8,17,25,rebaixamento
 2010/11,18,Unirea Urziceni,17,18,18,4,6,8,12,22,rebaixamento
 2010/11,18,Sportul Studențesc,18,10,18,3,1,14,19,34,meio
 2010/11,19,Oțelul Galați,1,42,19,13,3,3,26,14,titulo
-2010/11,19,Politehnica Timișoara,2,37,19,9,10,0,33,22,rebaixamento
+2010/11,19,Politehnica Timișoara,2,37,19,9,10,0,33,22,meio
 2010/11,19,FC Vaslui,3,35,19,10,5,4,27,18,meio
 2010/11,19,Rapid București,4,33,19,9,6,4,29,12,meio
 2010/11,19,Dinamo București,5,32,19,9,5,5,41,31,meio
@@ -31037,13 +31037,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,19,Universitatea Cluj,11,21,19,5,6,8,22,34,meio
 2010/11,19,FC U Craiova 1948,12,20,19,5,5,9,23,22,meio
 2010/11,19,Gloria Bistrița,13,20,19,5,5,9,21,27,meio
-2010/11,19,ASA 2013 Târgu Mureș,14,20,19,5,5,9,19,30,rebaixamento
+2010/11,19,ASA 2013 Târgu Mureș,14,20,19,5,5,9,19,30,meio
 2010/11,19,Victoria Brănești,15,19,19,4,7,8,25,33,rebaixamento
 2010/11,19,Pandurii Târgu Jiu,16,18,19,4,6,9,17,28,rebaixamento
 2010/11,19,Unirea Urziceni,17,18,19,4,6,9,12,23,rebaixamento
 2010/11,19,Sportul Studențesc,18,10,19,3,1,15,19,35,meio
 2010/11,20,Oțelul Galați,1,45,20,14,3,3,27,14,titulo
-2010/11,20,Politehnica Timișoara,2,40,20,10,10,0,35,23,rebaixamento
+2010/11,20,Politehnica Timișoara,2,40,20,10,10,0,35,23,meio
 2010/11,20,FC Vaslui,3,38,20,11,5,4,29,18,meio
 2010/11,20,Rapid București,4,33,20,9,6,5,29,13,meio
 2010/11,20,Dinamo București,5,33,20,9,6,5,43,33,meio
@@ -31055,13 +31055,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,20,Gloria Bistrița,11,23,20,6,5,9,22,27,meio
 2010/11,20,ASA 2013 Târgu Mureș,12,23,20,6,5,9,20,30,meio
 2010/11,20,FC U Craiova 1948,13,21,20,5,6,9,24,23,meio
-2010/11,20,Universitatea Cluj,14,21,20,5,6,9,22,36,rebaixamento
+2010/11,20,Universitatea Cluj,14,21,20,5,6,9,22,36,meio
 2010/11,20,Victoria Brănești,15,20,20,4,8,8,26,34,rebaixamento
 2010/11,20,Pandurii Târgu Jiu,16,19,20,4,7,9,19,30,rebaixamento
 2010/11,20,Unirea Urziceni,17,18,20,4,6,10,12,24,rebaixamento
 2010/11,20,Sportul Studențesc,18,10,20,3,1,16,19,36,meio
 2010/11,21,Oțelul Galați,1,45,21,14,3,4,27,15,titulo
-2010/11,21,Politehnica Timișoara,2,43,21,11,10,0,39,23,rebaixamento
+2010/11,21,Politehnica Timișoara,2,43,21,11,10,0,39,23,meio
 2010/11,21,FC Vaslui,3,39,21,11,6,4,30,19,meio
 2010/11,21,FCSB,4,35,21,10,5,6,27,19,meio
 2010/11,21,Rapid București,5,34,21,9,7,5,29,13,meio
@@ -31073,13 +31073,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,21,FC Brașov,11,25,21,5,10,6,21,24,meio
 2010/11,21,Gloria Bistrița,12,24,21,6,6,9,22,27,meio
 2010/11,21,Universitatea Cluj,13,24,21,6,6,9,26,38,meio
-2010/11,21,FC U Craiova 1948,14,21,21,5,6,10,24,27,rebaixamento
+2010/11,21,FC U Craiova 1948,14,21,21,5,6,10,24,27,meio
 2010/11,21,Victoria Brănești,15,20,21,4,8,9,26,35,rebaixamento
 2010/11,21,Pandurii Târgu Jiu,16,20,21,4,8,9,19,30,rebaixamento
 2010/11,21,Unirea Urziceni,17,18,21,4,6,11,14,28,rebaixamento
 2010/11,21,Sportul Studențesc,18,10,21,3,1,17,19,37,meio
 2010/11,22,Oțelul Galați,1,48,22,15,3,4,30,15,titulo
-2010/11,22,Politehnica Timișoara,2,46,22,12,10,0,41,23,rebaixamento
+2010/11,22,Politehnica Timișoara,2,46,22,12,10,0,41,23,meio
 2010/11,22,FC Vaslui,3,40,22,11,7,4,31,20,meio
 2010/11,22,Dinamo București,4,37,22,10,7,5,47,34,meio
 2010/11,22,Gaz Metan Mediaș,5,37,22,10,7,5,27,19,meio
@@ -31091,13 +31091,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,22,FC Brașov,11,26,22,5,11,6,22,25,meio
 2010/11,22,ASA 2013 Târgu Mureș,12,26,22,7,5,10,22,34,meio
 2010/11,22,Universitatea Cluj,13,24,22,6,6,10,26,41,meio
-2010/11,22,FC U Craiova 1948,14,22,22,5,7,10,25,28,rebaixamento
+2010/11,22,FC U Craiova 1948,14,22,22,5,7,10,25,28,meio
 2010/11,22,Victoria Brănești,15,20,22,4,8,10,26,37,rebaixamento
 2010/11,22,Pandurii Târgu Jiu,16,20,22,4,8,10,19,32,rebaixamento
 2010/11,22,Unirea Urziceni,17,19,22,4,7,11,15,29,rebaixamento
 2010/11,22,Sportul Studențesc,18,10,22,3,1,18,19,39,meio
 2010/11,23,Oțelul Galați,1,48,23,15,3,5,30,16,titulo
-2010/11,23,Politehnica Timișoara,2,47,23,12,11,0,41,23,rebaixamento
+2010/11,23,Politehnica Timișoara,2,47,23,12,11,0,41,23,meio
 2010/11,23,FC Vaslui,3,43,23,12,7,4,33,20,meio
 2010/11,23,Rapid București,4,37,23,10,7,6,33,17,meio
 2010/11,23,Dinamo București,5,37,23,10,7,6,48,36,meio
@@ -31109,13 +31109,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,23,ASA 2013 Târgu Mureș,11,29,23,8,5,10,24,34,meio
 2010/11,23,Gloria Bistrița,12,27,23,7,6,10,25,31,meio
 2010/11,23,Universitatea Cluj,13,27,23,7,6,10,28,42,meio
-2010/11,23,Pandurii Târgu Jiu,14,23,23,5,8,10,21,33,rebaixamento
+2010/11,23,Pandurii Târgu Jiu,14,23,23,5,8,10,21,33,meio
 2010/11,23,FC U Craiova 1948,15,22,23,5,7,11,25,31,rebaixamento
 2010/11,23,Victoria Brănești,16,20,23,4,8,11,26,39,rebaixamento
 2010/11,23,Unirea Urziceni,17,19,23,4,7,12,15,31,rebaixamento
 2010/11,23,Sportul Studențesc,18,13,23,4,1,18,22,39,meio
 2010/11,24,Oțelul Galați,1,49,24,15,4,5,30,16,titulo
-2010/11,24,Politehnica Timișoara,2,48,24,12,12,0,43,25,rebaixamento
+2010/11,24,Politehnica Timișoara,2,48,24,12,12,0,43,25,meio
 2010/11,24,FC Vaslui,3,44,24,12,8,4,33,20,meio
 2010/11,24,Rapid București,4,40,24,11,7,6,34,17,meio
 2010/11,24,Dinamo București,5,40,24,11,7,6,50,37,meio
@@ -31127,13 +31127,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,24,Universitatea Cluj,11,30,24,8,6,10,32,44,meio
 2010/11,24,FC Brașov,12,29,24,6,11,7,24,27,meio
 2010/11,24,Gloria Bistrița,13,27,24,7,6,11,27,35,meio
-2010/11,24,Pandurii Târgu Jiu,14,26,24,6,8,10,23,33,rebaixamento
+2010/11,24,Pandurii Târgu Jiu,14,26,24,6,8,10,23,33,meio
 2010/11,24,FC U Craiova 1948,15,22,24,5,7,12,25,33,rebaixamento
 2010/11,24,Victoria Brănești,16,21,24,4,9,11,27,40,rebaixamento
 2010/11,24,Unirea Urziceni,17,19,24,4,7,13,15,36,rebaixamento
 2010/11,24,Sportul Studențesc,18,14,24,4,2,18,23,40,meio
 2010/11,25,Oțelul Galați,1,52,25,16,4,5,33,16,titulo
-2010/11,25,Politehnica Timișoara,2,51,25,13,12,0,46,27,rebaixamento
+2010/11,25,Politehnica Timișoara,2,51,25,13,12,0,46,27,meio
 2010/11,25,FC Vaslui,3,47,25,13,8,4,35,20,meio
 2010/11,25,Rapid București,4,41,25,11,8,6,34,17,meio
 2010/11,25,FCSB,5,40,25,11,7,7,33,21,meio
@@ -31145,13 +31145,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,25,Universitatea Cluj,11,31,25,8,7,10,34,46,meio
 2010/11,25,Gloria Bistrița,12,30,25,8,6,11,28,35,meio
 2010/11,25,FC Brașov,13,29,25,6,11,8,24,28,meio
-2010/11,25,Pandurii Târgu Jiu,14,29,25,7,8,10,27,35,rebaixamento
+2010/11,25,Pandurii Târgu Jiu,14,29,25,7,8,10,27,35,meio
 2010/11,25,FC U Craiova 1948,15,23,25,5,8,12,25,33,rebaixamento
 2010/11,25,Victoria Brănești,16,21,25,4,9,12,29,44,rebaixamento
 2010/11,25,Unirea Urziceni,17,19,25,4,7,14,15,39,rebaixamento
 2010/11,25,Sportul Studențesc,18,14,25,4,2,19,25,43,meio
 2010/11,26,Politehnica Timișoara,1,52,26,13,13,0,48,29,titulo
-2010/11,26,Oțelul Galați,2,52,26,16,4,6,33,17,rebaixamento
+2010/11,26,Oțelul Galați,2,52,26,16,4,6,33,17,meio
 2010/11,26,FC Vaslui,3,48,26,13,9,4,36,21,meio
 2010/11,26,Dinamo București,4,43,26,12,7,7,53,40,meio
 2010/11,26,FCSB,5,43,26,12,7,7,34,21,meio
@@ -31163,13 +31163,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,26,Gloria Bistrița,11,31,26,8,7,11,29,36,meio
 2010/11,26,ASA 2013 Târgu Mureș,12,31,26,8,7,11,25,36,meio
 2010/11,26,FC Brașov,13,30,26,6,12,8,24,28,meio
-2010/11,26,Pandurii Târgu Jiu,14,30,26,7,9,10,29,37,rebaixamento
+2010/11,26,Pandurii Târgu Jiu,14,30,26,7,9,10,29,37,meio
 2010/11,26,FC U Craiova 1948,15,26,26,6,8,12,27,34,rebaixamento
 2010/11,26,Victoria Brănești,16,22,26,4,10,12,29,44,rebaixamento
 2010/11,26,Unirea Urziceni,17,19,26,4,7,15,16,42,rebaixamento
 2010/11,26,Sportul Studențesc,18,14,26,4,2,20,25,44,meio
 2010/11,27,Oțelul Galați,1,53,27,16,5,6,36,20,titulo
-2010/11,27,Politehnica Timișoara,2,52,27,13,13,1,50,32,rebaixamento
+2010/11,27,Politehnica Timișoara,2,52,27,13,13,1,50,32,meio
 2010/11,27,FC Vaslui,3,51,27,14,9,4,39,21,meio
 2010/11,27,FCSB,4,46,27,13,7,7,36,22,meio
 2010/11,27,Rapid București,5,45,27,12,9,6,37,19,meio
@@ -31181,13 +31181,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,27,ASA 2013 Târgu Mureș,11,34,27,9,7,11,29,36,meio
 2010/11,27,Pandurii Târgu Jiu,12,33,27,8,9,10,30,37,meio
 2010/11,27,FC Brașov,13,31,27,6,13,8,26,30,meio
-2010/11,27,Gloria Bistrița,14,31,27,8,7,12,30,38,rebaixamento
+2010/11,27,Gloria Bistrița,14,31,27,8,7,12,30,38,meio
 2010/11,27,FC U Craiova 1948,15,26,27,6,8,13,27,37,rebaixamento
 2010/11,27,Victoria Brănești,16,22,27,4,10,13,29,48,rebaixamento
 2010/11,27,Unirea Urziceni,17,22,27,5,7,15,18,43,rebaixamento
 2010/11,27,Sportul Studențesc,18,14,27,4,2,21,26,46,meio
 2010/11,28,Oțelul Galați,1,54,28,16,6,6,36,20,titulo
-2010/11,28,Politehnica Timișoara,2,53,28,13,14,1,50,32,rebaixamento
+2010/11,28,Politehnica Timișoara,2,53,28,13,14,1,50,32,meio
 2010/11,28,FC Vaslui,3,51,28,14,9,5,39,22,meio
 2010/11,28,Dinamo București,4,47,28,13,8,7,57,43,meio
 2010/11,28,Rapid București,5,46,28,12,10,6,37,19,meio
@@ -31199,13 +31199,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,28,ASA 2013 Târgu Mureș,11,35,28,9,8,11,29,36,meio
 2010/11,28,FC Brașov,12,34,28,7,13,8,28,31,meio
 2010/11,28,Pandurii Târgu Jiu,13,33,28,8,9,11,31,39,meio
-2010/11,28,Gloria Bistrița,14,32,28,8,8,12,30,38,rebaixamento
+2010/11,28,Gloria Bistrița,14,32,28,8,8,12,30,38,meio
 2010/11,28,FC U Craiova 1948,15,26,28,6,8,14,28,39,rebaixamento
 2010/11,28,Victoria Brănești,16,22,28,4,10,14,29,50,rebaixamento
 2010/11,28,Unirea Urziceni,17,22,28,5,7,16,18,45,rebaixamento
 2010/11,28,Sportul Studențesc,18,17,28,5,2,21,28,47,meio
 2010/11,29,Politehnica Timișoara,1,56,29,14,14,1,52,33,titulo
-2010/11,29,Oțelul Galați,2,55,29,16,7,6,38,22,rebaixamento
+2010/11,29,Oțelul Galați,2,55,29,16,7,6,38,22,meio
 2010/11,29,FC Vaslui,3,54,29,15,9,5,41,23,meio
 2010/11,29,Dinamo București,4,50,29,14,8,7,60,43,meio
 2010/11,29,FCSB,5,47,29,13,8,8,37,24,meio
@@ -31217,13 +31217,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,29,Universitatea Cluj,11,38,29,10,8,11,41,49,meio
 2010/11,29,FC Brașov,12,37,29,8,13,8,29,31,meio
 2010/11,29,Pandurii Târgu Jiu,13,34,29,8,10,11,32,40,meio
-2010/11,29,Gloria Bistrița,14,32,29,8,8,13,30,41,rebaixamento
+2010/11,29,Gloria Bistrița,14,32,29,8,8,13,30,41,meio
 2010/11,29,FC U Craiova 1948,15,26,29,6,8,15,29,41,rebaixamento
 2010/11,29,Victoria Brănești,16,22,29,4,10,15,29,51,rebaixamento
 2010/11,29,Unirea Urziceni,17,22,29,5,7,17,19,48,rebaixamento
 2010/11,29,Sportul Studențesc,18,20,29,6,2,21,29,47,meio
 2010/11,30,Politehnica Timișoara,1,59,30,15,14,1,54,33,titulo
-2010/11,30,Oțelul Galați,2,58,30,17,7,6,39,22,rebaixamento
+2010/11,30,Oțelul Galați,2,58,30,17,7,6,39,22,meio
 2010/11,30,FC Vaslui,3,57,30,16,9,5,44,24,meio
 2010/11,30,Dinamo București,4,50,30,14,8,8,61,45,meio
 2010/11,30,FCSB,5,50,30,14,8,8,40,25,meio
@@ -31235,13 +31235,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,30,Astra Giurgiu,11,38,30,8,14,8,29,28,meio
 2010/11,30,FC Brașov,12,37,30,8,13,9,29,33,meio
 2010/11,30,Pandurii Târgu Jiu,13,34,30,8,10,12,32,41,meio
-2010/11,30,Gloria Bistrița,14,32,30,8,8,14,31,44,rebaixamento
+2010/11,30,Gloria Bistrița,14,32,30,8,8,14,31,44,meio
 2010/11,30,FC U Craiova 1948,15,29,30,7,8,15,32,41,rebaixamento
 2010/11,30,Victoria Brănești,16,22,30,4,10,16,30,54,rebaixamento
 2010/11,30,Unirea Urziceni,17,22,30,5,7,18,19,51,rebaixamento
 2010/11,30,Sportul Studențesc,18,20,30,6,2,22,30,49,meio
 2010/11,31,Oțelul Galați,1,61,31,18,7,6,41,23,titulo
-2010/11,31,Politehnica Timișoara,2,60,31,15,15,1,55,34,rebaixamento
+2010/11,31,Politehnica Timișoara,2,60,31,15,15,1,55,34,meio
 2010/11,31,FC Vaslui,3,58,31,16,10,5,45,25,meio
 2010/11,31,Rapid București,4,52,31,14,10,7,39,20,meio
 2010/11,31,Dinamo București,5,50,31,14,8,9,62,47,meio
@@ -31253,13 +31253,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,31,Astra Giurgiu,11,41,31,9,14,8,32,28,meio
 2010/11,31,FC Brașov,12,37,31,8,13,10,29,36,meio
 2010/11,31,Pandurii Târgu Jiu,13,34,31,8,10,13,32,42,meio
-2010/11,31,Gloria Bistrița,14,33,31,8,9,14,31,44,rebaixamento
+2010/11,31,Gloria Bistrița,14,33,31,8,9,14,31,44,meio
 2010/11,31,FC U Craiova 1948,15,29,31,7,8,16,33,43,rebaixamento
 2010/11,31,Unirea Urziceni,16,25,31,6,7,18,21,52,rebaixamento
 2010/11,31,Victoria Brănești,17,22,31,4,10,17,31,56,rebaixamento
 2010/11,31,Sportul Studențesc,18,20,31,6,2,23,30,51,meio
 2010/11,32,Oțelul Galați,1,64,32,19,7,6,43,24,titulo
-2010/11,32,Politehnica Timișoara,2,63,32,16,15,1,58,35,rebaixamento
+2010/11,32,Politehnica Timișoara,2,63,32,16,15,1,58,35,meio
 2010/11,32,FC Vaslui,3,59,32,16,11,5,46,26,meio
 2010/11,32,Rapid București,4,53,32,14,11,7,40,21,meio
 2010/11,32,Dinamo București,5,53,32,15,8,9,64,47,meio
@@ -31271,13 +31271,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,32,Astra Giurgiu,11,42,32,9,15,8,33,29,meio
 2010/11,32,FC Brașov,12,40,32,9,13,10,31,37,meio
 2010/11,32,Pandurii Târgu Jiu,13,37,32,9,10,13,34,42,meio
-2010/11,32,Gloria Bistrița,14,34,32,8,10,14,33,46,rebaixamento
+2010/11,32,Gloria Bistrița,14,34,32,8,10,14,33,46,meio
 2010/11,32,FC U Craiova 1948,15,29,32,7,8,17,33,45,rebaixamento
 2010/11,32,Unirea Urziceni,16,25,32,6,7,19,22,55,rebaixamento
 2010/11,32,Victoria Brănești,17,22,32,4,10,18,32,58,rebaixamento
 2010/11,32,Sportul Studențesc,18,20,32,6,2,24,31,53,meio
 2010/11,33,Oțelul Galați,1,67,33,20,7,6,45,25,titulo
-2010/11,33,Politehnica Timișoara,2,63,33,16,15,2,59,37,rebaixamento
+2010/11,33,Politehnica Timișoara,2,63,33,16,15,2,59,37,meio
 2010/11,33,FC Vaslui,3,62,33,17,11,5,50,28,meio
 2010/11,33,Rapid București,4,56,33,15,11,7,42,22,meio
 2010/11,33,Dinamo București,5,56,33,16,8,9,67,48,meio
@@ -31289,13 +31289,13 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,33,Universitatea Cluj,11,44,33,12,8,13,46,54,meio
 2010/11,33,FC Brașov,12,43,33,10,13,10,34,39,meio
 2010/11,33,Pandurii Târgu Jiu,13,37,33,9,10,14,36,45,meio
-2010/11,33,Gloria Bistrița,14,35,33,8,11,14,34,47,rebaixamento
+2010/11,33,Gloria Bistrița,14,35,33,8,11,14,34,47,meio
 2010/11,33,FC U Craiova 1948,15,30,33,7,9,17,34,46,rebaixamento
 2010/11,33,Unirea Urziceni,16,25,33,6,7,20,22,58,rebaixamento
 2010/11,33,Victoria Brănești,17,22,33,4,10,19,33,61,rebaixamento
 2010/11,33,Sportul Studențesc,18,20,33,6,2,25,33,57,meio
 2010/11,34,Oțelul Galați,1,70,34,21,7,6,46,25,titulo
-2010/11,34,Politehnica Timișoara,2,66,34,17,15,2,63,38,rebaixamento
+2010/11,34,Politehnica Timișoara,2,66,34,17,15,2,63,38,meio
 2010/11,34,FC Vaslui,3,65,34,18,11,5,51,28,meio
 2010/11,34,Rapid București,4,59,34,16,11,7,43,22,meio
 2010/11,34,FCSB,5,57,34,16,9,9,44,27,meio
@@ -31307,7 +31307,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,34,ASA 2013 Târgu Mureș,11,45,34,12,9,13,34,41,meio
 2010/11,34,FC Brașov,12,43,34,10,13,11,34,40,meio
 2010/11,34,Pandurii Târgu Jiu,13,37,34,9,10,15,36,46,meio
-2010/11,34,Gloria Bistrița,14,35,34,8,11,15,34,49,rebaixamento
+2010/11,34,Gloria Bistrița,14,35,34,8,11,15,34,49,meio
 2010/11,34,FC U Craiova 1948,15,30,34,7,9,18,35,48,rebaixamento
 2010/11,34,Victoria Brănești,16,25,34,5,10,19,35,61,rebaixamento
 2010/11,34,Unirea Urziceni,17,25,34,6,7,21,23,63,rebaixamento
@@ -31931,7 +31931,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,1,FCSB,5,3,1,1,0,0,1,0,meio
 2012/13,1,FC Brașov,6,1,1,0,1,0,2,2,meio
 2012/13,1,FC Vaslui,7,1,1,0,1,0,2,2,meio
-2012/13,1,FCV Farul Constanța,8,1,1,0,1,0,2,2,rebaixamento
+2012/13,1,FCV Farul Constanța,8,1,1,0,1,0,2,2,meio
 2012/13,1,Rapid București,9,1,1,0,1,0,2,2,meio
 2012/13,1,CFR Cluj,10,1,1,0,1,0,1,1,meio
 2012/13,1,Gaz Metan Mediaș,11,1,1,0,1,0,1,1,meio
@@ -31949,7 +31949,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,2,FC Brașov,5,4,2,1,1,0,4,3,meio
 2012/13,2,Petrolul Ploiești,6,3,2,1,0,1,5,3,meio
 2012/13,2,Astra Giurgiu,7,3,2,1,0,1,5,5,meio
-2012/13,2,Universitatea Cluj,8,3,2,1,0,1,3,6,rebaixamento
+2012/13,2,Universitatea Cluj,8,3,2,1,0,1,3,6,meio
 2012/13,2,Oțelul Galați,9,2,2,1,1,0,3,2,meio
 2012/13,2,Rapid București,10,2,2,0,2,0,3,3,meio
 2012/13,2,CFR Cluj,11,2,2,0,2,0,3,3,meio
@@ -31967,7 +31967,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,3,CFR Cluj,5,5,3,1,2,0,6,3,meio
 2012/13,3,FC Brașov,6,5,3,1,2,0,6,5,meio
 2012/13,3,Rapid București,7,5,3,1,2,0,4,3,meio
-2012/13,3,Astra Giurgiu,8,4,3,1,1,1,5,5,rebaixamento
+2012/13,3,Astra Giurgiu,8,4,3,1,1,1,5,5,meio
 2012/13,3,FC Vaslui,9,4,3,1,1,1,5,5,meio
 2012/13,3,Concordia Chiajna,10,4,3,1,1,1,2,2,meio
 2012/13,3,FCV Farul Constanța,11,3,3,0,3,0,3,3,meio
@@ -31985,7 +31985,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,4,Petrolul Ploiești,5,7,4,2,1,1,9,6,meio
 2012/13,4,Concordia Chiajna,6,7,4,2,1,1,4,3,meio
 2012/13,4,Universitatea Cluj,7,6,4,2,0,2,6,12,meio
-2012/13,4,FC Vaslui,8,5,4,1,2,1,5,5,rebaixamento
+2012/13,4,FC Vaslui,8,5,4,1,2,1,5,5,meio
 2012/13,4,Rapid București,9,5,4,1,2,1,5,5,meio
 2012/13,4,FC Brașov,10,5,4,1,2,1,7,7,meio
 2012/13,4,Astra Giurgiu,11,5,4,1,2,1,6,6,meio
@@ -32003,7 +32003,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,5,FC Vaslui,5,8,5,2,2,1,8,5,meio
 2012/13,5,Astra Giurgiu,6,8,5,2,2,1,8,7,meio
 2012/13,5,Concordia Chiajna,7,8,5,2,2,1,4,3,meio
-2012/13,5,Petrolul Ploiești,8,8,5,2,2,1,9,6,rebaixamento
+2012/13,5,Petrolul Ploiești,8,8,5,2,2,1,9,6,meio
 2012/13,5,Universitatea Cluj,9,7,5,2,1,2,7,13,meio
 2012/13,5,Rapid București,10,6,5,1,3,1,5,5,meio
 2012/13,5,Gaz Metan Mediaș,11,6,5,1,3,1,4,5,meio
@@ -32021,7 +32021,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,6,Astra Giurgiu,5,11,6,3,2,1,14,10,meio
 2012/13,6,Rapid București,6,9,6,2,3,1,8,7,meio
 2012/13,6,Gaz Metan Mediaș,7,9,6,2,3,1,6,5,meio
-2012/13,6,CFR Cluj,8,9,6,2,3,1,12,9,rebaixamento
+2012/13,6,CFR Cluj,8,9,6,2,3,1,12,9,meio
 2012/13,6,Petrolul Ploiești,9,8,6,2,2,2,10,8,meio
 2012/13,6,Concordia Chiajna,10,8,6,2,2,2,7,9,meio
 2012/13,6,Universitatea Cluj,11,8,6,2,2,2,8,14,meio
@@ -32039,7 +32039,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,7,FC Vaslui,5,12,7,3,3,1,13,8,meio
 2012/13,7,Universitatea Cluj,6,11,7,3,2,2,10,14,meio
 2012/13,7,CFR Cluj,7,10,7,2,4,1,14,11,meio
-2012/13,7,FC Brașov,8,9,7,2,3,2,12,11,rebaixamento
+2012/13,7,FC Brașov,8,9,7,2,3,2,12,11,meio
 2012/13,7,Petrolul Ploiești,9,9,7,2,3,2,12,10,meio
 2012/13,7,Rapid București,10,9,7,2,3,2,8,9,meio
 2012/13,7,Gaz Metan Mediaș,11,9,7,2,3,2,7,8,meio
@@ -32057,7 +32057,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,8,Dinamo București,5,14,8,4,2,2,13,9,meio
 2012/13,8,CFR Cluj,6,13,8,3,4,1,15,11,meio
 2012/13,8,Petrolul Ploiești,7,12,8,3,3,2,16,10,meio
-2012/13,8,Rapid București,8,12,8,3,3,2,11,10,rebaixamento
+2012/13,8,Rapid București,8,12,8,3,3,2,11,10,meio
 2012/13,8,Universitatea Cluj,9,11,8,3,2,3,11,17,meio
 2012/13,8,Concordia Chiajna,10,11,8,3,2,3,10,12,meio
 2012/13,8,FC Brașov,11,9,8,2,3,3,13,13,meio
@@ -32075,7 +32075,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,9,FC Vaslui,5,15,9,4,3,2,16,11,meio
 2012/13,9,Concordia Chiajna,6,14,9,4,2,3,12,13,meio
 2012/13,9,Petrolul Ploiești,7,13,9,3,4,2,17,11,meio
-2012/13,9,CFR Cluj,8,13,9,3,4,2,16,13,rebaixamento
+2012/13,9,CFR Cluj,8,13,9,3,4,2,16,13,meio
 2012/13,9,FC Brașov,9,12,9,3,3,3,15,14,meio
 2012/13,9,Rapid București,10,12,9,3,3,3,11,11,meio
 2012/13,9,Universitatea Cluj,11,11,9,3,2,4,12,19,meio
@@ -32093,7 +32093,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,10,FC Vaslui,5,18,10,5,3,2,19,11,meio
 2012/13,10,CFR Cluj,6,16,10,4,4,2,21,14,meio
 2012/13,10,Rapid București,7,15,10,4,3,3,13,12,meio
-2012/13,10,Concordia Chiajna,8,14,10,4,2,4,12,16,rebaixamento
+2012/13,10,Concordia Chiajna,8,14,10,4,2,4,12,16,meio
 2012/13,10,Petrolul Ploiești,9,13,10,3,4,3,18,13,meio
 2012/13,10,FC Brașov,10,13,10,3,4,3,15,14,meio
 2012/13,10,Gaz Metan Mediaș,11,12,10,3,3,4,10,16,meio
@@ -32111,7 +32111,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,11,FC Vaslui,5,19,11,5,4,2,20,12,meio
 2012/13,11,Rapid București,6,18,11,5,3,3,14,12,meio
 2012/13,11,CFR Cluj,7,16,11,4,4,3,21,15,meio
-2012/13,11,Petrolul Ploiești,8,16,11,4,4,3,20,14,rebaixamento
+2012/13,11,Petrolul Ploiești,8,16,11,4,4,3,20,14,meio
 2012/13,11,FC Brașov,9,16,11,4,4,3,16,14,meio
 2012/13,11,Concordia Chiajna,10,15,11,4,3,4,12,16,meio
 2012/13,11,Universitatea Cluj,11,14,11,4,2,5,14,21,meio
@@ -32129,7 +32129,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,12,Dinamo București,5,21,12,6,3,3,21,14,meio
 2012/13,12,Petrolul Ploiești,6,19,12,5,4,3,21,14,meio
 2012/13,12,FC Brașov,7,19,12,5,4,3,18,15,meio
-2012/13,12,Rapid București,8,18,12,5,3,4,15,14,rebaixamento
+2012/13,12,Rapid București,8,18,12,5,3,4,15,14,meio
 2012/13,12,Concordia Chiajna,9,18,12,5,3,4,13,16,meio
 2012/13,12,CFR Cluj,10,16,12,4,4,4,21,16,meio
 2012/13,12,Universitatea Cluj,11,14,12,4,2,6,14,22,meio
@@ -32147,7 +32147,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,13,Dinamo București,5,22,13,6,4,3,21,14,meio
 2012/13,13,Petrolul Ploiești,6,22,13,6,4,3,22,14,meio
 2012/13,13,Concordia Chiajna,7,19,13,5,4,4,13,16,meio
-2012/13,13,Rapid București,8,19,13,5,4,4,15,14,rebaixamento
+2012/13,13,Rapid București,8,19,13,5,4,4,15,14,meio
 2012/13,13,FC Brașov,9,19,13,5,4,4,18,16,meio
 2012/13,13,CFR Cluj,10,19,13,5,4,4,24,17,meio
 2012/13,13,FCV Farul Constanța,11,17,13,4,5,4,16,13,meio
@@ -32165,7 +32165,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,14,Petrolul Ploiești,5,23,14,6,5,3,22,14,meio
 2012/13,14,CFR Cluj,6,22,14,6,4,4,29,17,meio
 2012/13,14,Dinamo București,7,22,14,6,4,4,22,17,meio
-2012/13,14,Concordia Chiajna,8,20,14,5,5,4,13,16,rebaixamento
+2012/13,14,Concordia Chiajna,8,20,14,5,5,4,13,16,meio
 2012/13,14,FC Brașov,9,19,14,5,4,5,18,21,meio
 2012/13,14,Rapid București,10,19,14,5,4,5,15,16,meio
 2012/13,14,FCV Farul Constanța,11,18,14,4,6,4,17,14,meio
@@ -32183,7 +32183,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,15,CFR Cluj,5,25,15,7,4,4,31,18,meio
 2012/13,15,Petrolul Ploiești,6,24,15,6,6,3,23,15,meio
 2012/13,15,Dinamo București,7,22,15,6,4,5,22,18,meio
-2012/13,15,Rapid București,8,22,15,6,4,5,17,17,rebaixamento
+2012/13,15,Rapid București,8,22,15,6,4,5,17,17,meio
 2012/13,15,Concordia Chiajna,9,20,15,5,5,5,14,18,meio
 2012/13,15,FC Brașov,10,19,15,5,4,6,18,22,meio
 2012/13,15,FCV Farul Constanța,11,18,15,4,6,5,17,18,meio
@@ -32201,7 +32201,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,16,Petrolul Ploiești,5,27,16,7,6,3,25,15,meio
 2012/13,16,Rapid București,6,25,16,7,4,5,19,18,meio
 2012/13,16,CFR Cluj,7,25,16,7,4,5,31,20,meio
-2012/13,16,Dinamo București,8,23,16,6,5,5,23,19,rebaixamento
+2012/13,16,Dinamo București,8,23,16,6,5,5,23,19,meio
 2012/13,16,Concordia Chiajna,9,20,16,5,5,6,15,20,meio
 2012/13,16,FC Brașov,10,20,16,5,5,6,19,23,meio
 2012/13,16,FCV Farul Constanța,11,19,16,4,7,5,18,19,meio
@@ -32219,7 +32219,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,17,CFR Cluj,5,28,17,8,4,5,33,21,meio
 2012/13,17,Petrolul Ploiești,6,27,17,7,6,4,25,17,meio
 2012/13,17,Dinamo București,7,26,17,7,5,5,25,20,meio
-2012/13,17,Rapid București,8,26,17,7,5,5,19,18,rebaixamento
+2012/13,17,Rapid București,8,26,17,7,5,5,19,18,meio
 2012/13,17,Concordia Chiajna,9,23,17,6,5,6,17,21,meio
 2012/13,17,FC Brașov,10,23,17,6,5,6,22,24,meio
 2012/13,17,FCV Farul Constanța,11,20,17,4,8,5,20,21,meio
@@ -32237,7 +32237,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,18,Petrolul Ploiești,5,30,18,8,6,4,27,17,meio
 2012/13,18,CFR Cluj,6,29,18,8,5,5,34,22,meio
 2012/13,18,Dinamo București,7,29,18,8,5,5,29,22,meio
-2012/13,18,FC Brașov,8,26,18,7,5,6,25,25,rebaixamento
+2012/13,18,FC Brașov,8,26,18,7,5,6,25,25,meio
 2012/13,18,Rapid București,9,26,18,7,5,6,19,19,meio
 2012/13,18,Concordia Chiajna,10,23,18,6,5,7,17,27,meio
 2012/13,18,Gaz Metan Mediaș,11,20,18,5,5,8,18,26,meio
@@ -32255,7 +32255,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,19,CFR Cluj,5,32,19,9,5,5,37,24,meio
 2012/13,19,Petrolul Ploiești,6,31,19,8,7,4,27,17,meio
 2012/13,19,Dinamo București,7,30,19,8,6,5,30,23,meio
-2012/13,19,FC Brașov,8,26,19,7,5,7,26,27,rebaixamento
+2012/13,19,FC Brașov,8,26,19,7,5,7,26,27,meio
 2012/13,19,Rapid București,9,26,19,7,5,7,21,22,meio
 2012/13,19,Concordia Chiajna,10,24,19,6,6,7,18,28,meio
 2012/13,19,Gaz Metan Mediaș,11,21,19,5,6,8,19,27,meio
@@ -32273,7 +32273,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,20,Petrolul Ploiești,5,34,20,9,7,4,28,17,meio
 2012/13,20,CFR Cluj,6,33,20,9,6,5,37,24,meio
 2012/13,20,Dinamo București,7,33,20,9,6,5,32,24,meio
-2012/13,20,Rapid București,8,29,20,8,5,7,22,22,rebaixamento
+2012/13,20,Rapid București,8,29,20,8,5,7,22,22,meio
 2012/13,20,FC Brașov,9,26,20,7,5,8,27,29,meio
 2012/13,20,Concordia Chiajna,10,25,20,6,7,7,19,29,meio
 2012/13,20,Gaz Metan Mediaș,11,24,20,6,6,8,22,28,meio
@@ -32291,7 +32291,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,21,FC Vaslui,5,36,21,10,6,5,31,20,meio
 2012/13,21,Dinamo București,6,36,21,10,6,5,33,24,meio
 2012/13,21,CFR Cluj,7,33,21,9,6,6,37,25,meio
-2012/13,21,FC Brașov,8,29,21,8,5,8,30,31,rebaixamento
+2012/13,21,FC Brașov,8,29,21,8,5,8,30,31,meio
 2012/13,21,Rapid București,9,29,21,8,5,8,22,23,meio
 2012/13,21,Concordia Chiajna,10,25,21,6,7,8,21,32,meio
 2012/13,21,Gaz Metan Mediaș,11,24,21,6,6,9,22,31,meio
@@ -32309,7 +32309,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,22,Petrolul Ploiești,5,38,22,10,8,4,30,18,meio
 2012/13,22,FC Vaslui,6,37,22,10,7,5,32,21,meio
 2012/13,22,CFR Cluj,7,34,22,9,7,6,38,26,meio
-2012/13,22,Rapid București,8,30,22,8,6,8,22,23,rebaixamento
+2012/13,22,Rapid București,8,30,22,8,6,8,22,23,meio
 2012/13,22,FC Brașov,9,29,22,8,5,9,30,34,meio
 2012/13,22,Gaz Metan Mediaș,10,27,22,7,6,9,26,32,meio
 2012/13,22,Oțelul Galați,11,26,22,7,7,8,25,28,meio
@@ -32327,7 +32327,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,23,Dinamo București,5,39,23,11,6,6,36,26,meio
 2012/13,23,FC Vaslui,6,37,23,10,7,6,32,22,meio
 2012/13,23,CFR Cluj,7,35,23,9,8,6,38,26,meio
-2012/13,23,Rapid București,8,31,23,8,7,8,22,23,rebaixamento
+2012/13,23,Rapid București,8,31,23,8,7,8,22,23,meio
 2012/13,23,FC Brașov,9,30,23,8,6,9,30,34,meio
 2012/13,23,Gaz Metan Mediaș,10,27,23,7,6,10,26,34,meio
 2012/13,23,Oțelul Galați,11,26,23,7,7,9,26,30,meio
@@ -32345,7 +32345,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,24,Dinamo București,5,42,24,12,6,6,37,26,meio
 2012/13,24,FC Vaslui,6,40,24,11,7,6,35,24,meio
 2012/13,24,CFR Cluj,7,36,24,9,9,6,39,27,meio
-2012/13,24,Rapid București,8,34,24,9,7,8,24,23,rebaixamento
+2012/13,24,Rapid București,8,34,24,9,7,8,24,23,meio
 2012/13,24,FC Brașov,9,31,24,8,7,9,30,34,meio
 2012/13,24,Gaz Metan Mediaș,10,28,24,7,7,10,26,34,meio
 2012/13,24,Oțelul Galați,11,27,24,7,8,9,27,31,meio
@@ -32363,7 +32363,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,25,Pandurii Târgu Jiu,5,44,25,13,5,7,37,33,meio
 2012/13,25,FC Vaslui,6,40,25,11,7,7,35,26,meio
 2012/13,25,Rapid București,7,37,25,10,7,8,25,23,meio
-2012/13,25,CFR Cluj,8,36,25,9,9,7,39,28,rebaixamento
+2012/13,25,CFR Cluj,8,36,25,9,9,7,39,28,meio
 2012/13,25,FC Brașov,9,34,25,9,7,9,31,34,meio
 2012/13,25,Gaz Metan Mediaș,10,31,25,8,7,10,27,34,meio
 2012/13,25,Oțelul Galați,11,28,25,7,9,9,27,31,meio
@@ -32381,7 +32381,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,26,Dinamo București,5,46,26,13,7,6,39,27,meio
 2012/13,26,FC Vaslui,6,41,26,11,8,7,36,27,meio
 2012/13,26,Rapid București,7,38,26,10,8,8,26,24,meio
-2012/13,26,CFR Cluj,8,36,26,9,9,8,41,31,rebaixamento
+2012/13,26,CFR Cluj,8,36,26,9,9,8,41,31,meio
 2012/13,26,FC Brașov,9,35,26,9,8,9,32,35,meio
 2012/13,26,Gaz Metan Mediaș,10,34,26,9,7,10,29,35,meio
 2012/13,26,Oțelul Galați,11,31,26,8,9,9,29,31,meio
@@ -32399,7 +32399,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,27,Dinamo București,5,46,27,13,7,7,39,29,meio
 2012/13,27,FC Vaslui,6,42,27,11,9,7,37,28,meio
 2012/13,27,Rapid București,7,41,27,11,8,8,28,25,meio
-2012/13,27,CFR Cluj,8,39,27,10,9,8,46,31,rebaixamento
+2012/13,27,CFR Cluj,8,39,27,10,9,8,46,31,meio
 2012/13,27,FC Brașov,9,38,27,10,8,9,35,37,meio
 2012/13,27,Gaz Metan Mediaș,10,37,27,10,7,10,33,38,meio
 2012/13,27,Oțelul Galați,11,31,27,8,9,10,31,34,meio
@@ -32417,7 +32417,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,28,Dinamo București,5,49,28,14,7,7,41,29,meio
 2012/13,28,FC Vaslui,6,45,28,12,9,7,39,29,meio
 2012/13,28,Rapid București,7,44,28,12,8,8,29,25,meio
-2012/13,28,FC Brașov,8,41,28,11,8,9,37,38,rebaixamento
+2012/13,28,FC Brașov,8,41,28,11,8,9,37,38,meio
 2012/13,28,CFR Cluj,9,40,28,10,10,8,46,31,meio
 2012/13,28,Gaz Metan Mediaș,10,37,28,10,7,11,33,40,meio
 2012/13,28,Oțelul Galați,11,34,28,9,9,10,33,35,meio
@@ -32435,7 +32435,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,29,Astra Giurgiu,5,51,29,15,6,8,54,30,meio
 2012/13,29,FC Vaslui,6,45,29,12,9,8,40,31,meio
 2012/13,29,FC Brașov,7,44,29,12,8,9,39,38,meio
-2012/13,29,Rapid București,8,44,29,12,8,9,29,27,rebaixamento
+2012/13,29,Rapid București,8,44,29,12,8,9,29,27,meio
 2012/13,29,CFR Cluj,9,43,29,11,10,8,48,31,meio
 2012/13,29,Gaz Metan Mediaș,10,40,29,11,7,11,36,41,meio
 2012/13,29,Oțelul Galați,11,35,29,9,10,10,33,35,meio
@@ -32453,7 +32453,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,30,Dinamo București,5,53,30,15,8,7,44,31,meio
 2012/13,30,FC Vaslui,6,46,30,12,10,8,41,32,meio
 2012/13,30,Rapid București,7,45,30,12,9,9,29,27,meio
-2012/13,30,FC Brașov,8,44,30,12,8,10,43,44,rebaixamento
+2012/13,30,FC Brașov,8,44,30,12,8,10,43,44,meio
 2012/13,30,CFR Cluj,9,43,30,11,10,9,49,34,meio
 2012/13,30,Gaz Metan Mediaș,10,41,30,11,8,11,37,42,meio
 2012/13,30,Universitatea Cluj,11,35,30,9,8,13,32,45,meio
@@ -32471,7 +32471,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,31,Dinamo București,5,53,31,15,8,8,44,33,meio
 2012/13,31,FC Vaslui,6,49,31,13,10,8,43,32,meio
 2012/13,31,FC Brașov,7,45,31,12,9,10,43,44,meio
-2012/13,31,Rapid București,8,45,31,12,9,10,31,30,rebaixamento
+2012/13,31,Rapid București,8,45,31,12,9,10,31,30,meio
 2012/13,31,CFR Cluj,9,44,31,11,11,9,49,34,meio
 2012/13,31,Gaz Metan Mediaș,10,41,31,11,8,12,38,44,meio
 2012/13,31,Oțelul Galați,11,38,31,10,10,11,35,38,meio
@@ -32489,7 +32489,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,32,Dinamo București,5,53,32,15,8,9,45,37,meio
 2012/13,32,FC Vaslui,6,52,32,14,10,8,47,33,meio
 2012/13,32,FC Brașov,7,48,32,13,9,10,46,46,meio
-2012/13,32,Rapid București,8,45,32,12,9,11,32,34,rebaixamento
+2012/13,32,Rapid București,8,45,32,12,9,11,32,34,meio
 2012/13,32,CFR Cluj,9,45,32,11,12,9,50,35,meio
 2012/13,32,Gaz Metan Mediaș,10,44,32,12,8,12,40,44,meio
 2012/13,32,Oțelul Galați,11,41,32,11,10,11,38,40,meio
@@ -32507,7 +32507,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,33,FC Vaslui,5,55,33,15,10,8,48,33,meio
 2012/13,33,Dinamo București,6,53,33,15,8,10,47,40,meio
 2012/13,33,FC Brașov,7,51,33,14,9,10,50,47,meio
-2012/13,33,Rapid București,8,46,33,12,10,11,33,35,rebaixamento
+2012/13,33,Rapid București,8,46,33,12,10,11,33,35,meio
 2012/13,33,CFR Cluj,9,46,33,11,13,9,53,38,meio
 2012/13,33,Gaz Metan Mediaș,10,45,33,12,9,12,41,45,meio
 2012/13,33,Oțelul Galați,11,41,33,11,10,12,38,41,meio
@@ -32525,7 +32525,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2012/13,34,FC Vaslui,5,58,34,16,10,8,50,34,meio
 2012/13,34,Dinamo București,6,56,34,16,8,10,48,40,meio
 2012/13,34,FC Brașov,7,51,34,14,9,11,50,51,meio
-2012/13,34,Rapid București,8,49,34,13,10,11,35,35,rebaixamento
+2012/13,34,Rapid București,8,49,34,13,10,11,35,35,meio
 2012/13,34,CFR Cluj,9,49,34,12,13,9,56,39,meio
 2012/13,34,Gaz Metan Mediaș,10,46,34,12,10,12,42,46,meio
 2012/13,34,Oțelul Galați,11,41,34,11,10,13,38,42,meio
@@ -32541,7 +32541,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,1,ACS Poli Timișoara,3,3,1,1,0,0,2,0,meio
 2013/14,1,FCSB,4,3,1,1,0,0,2,1,meio
 2013/14,1,Oțelul Galați,5,3,1,1,0,0,1,0,meio
-2013/14,1,Petrolul Ploiești,6,3,1,1,0,0,1,0,rebaixamento
+2013/14,1,Petrolul Ploiești,6,3,1,1,0,0,1,0,meio
 2013/14,1,Săgeata Năvodari,7,3,1,1,0,0,1,0,meio
 2013/14,1,CFR Cluj,8,1,1,0,1,0,0,0,meio
 2013/14,1,Concordia Chiajna,9,1,1,0,1,0,0,0,meio
@@ -32559,7 +32559,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,2,ACS Poli Timișoara,3,4,2,1,1,0,4,2,meio
 2013/14,2,Pandurii Târgu Jiu,4,4,2,1,1,0,4,2,meio
 2013/14,2,FCSB,5,4,2,1,1,0,3,2,meio
-2013/14,2,FC Botoșani,6,4,2,1,1,0,2,1,rebaixamento
+2013/14,2,FC Botoșani,6,4,2,1,1,0,2,1,meio
 2013/14,2,Petrolul Ploiești,7,4,2,1,1,0,2,1,meio
 2013/14,2,Săgeata Năvodari,8,4,2,1,1,0,2,1,meio
 2013/14,2,Ceahlăul Piatra Neamț,9,3,2,1,0,1,4,2,meio
@@ -32577,7 +32577,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,3,ACS Poli Timișoara,3,7,3,2,1,0,6,3,meio
 2013/14,3,Pandurii Târgu Jiu,4,7,3,2,1,0,6,3,meio
 2013/14,3,Oțelul Galați,5,6,3,2,0,1,4,3,meio
-2013/14,3,FC Botoșani,6,5,3,1,2,0,3,2,rebaixamento
+2013/14,3,FC Botoșani,6,5,3,1,2,0,3,2,meio
 2013/14,3,Săgeata Năvodari,7,5,3,1,2,0,3,2,meio
 2013/14,3,Petrolul Ploiești,8,5,3,1,2,0,2,1,meio
 2013/14,3,Ceahlăul Piatra Neamț,9,4,3,1,1,1,5,3,meio
@@ -32595,7 +32595,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,4,ACS Poli Timișoara,3,10,4,3,1,0,8,4,meio
 2013/14,4,FC Botoșani,4,8,4,2,2,0,5,3,meio
 2013/14,4,Petrolul Ploiești,5,8,4,2,2,0,4,2,meio
-2013/14,4,Ceahlăul Piatra Neamț,6,7,4,2,1,1,6,3,rebaixamento
+2013/14,4,Ceahlăul Piatra Neamț,6,7,4,2,1,1,6,3,meio
 2013/14,4,Pandurii Târgu Jiu,7,7,4,2,1,1,6,4,meio
 2013/14,4,Oțelul Galați,8,6,4,2,0,2,5,5,meio
 2013/14,4,FC Vaslui,9,5,4,1,2,1,5,3,meio
@@ -32613,7 +32613,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,5,FC Botoșani,3,11,5,3,2,0,6,3,meio
 2013/14,5,ACS Poli Timișoara,4,10,5,3,1,1,8,5,meio
 2013/14,5,Petrolul Ploiești,5,9,5,2,3,0,5,3,meio
-2013/14,5,Oțelul Galați,6,9,5,3,0,2,6,5,rebaixamento
+2013/14,5,Oțelul Galați,6,9,5,3,0,2,6,5,meio
 2013/14,5,Ceahlăul Piatra Neamț,7,8,5,2,2,1,7,4,meio
 2013/14,5,FC Vaslui,8,8,5,2,2,1,6,3,meio
 2013/14,5,Pandurii Târgu Jiu,9,7,5,2,1,2,7,7,meio
@@ -32631,7 +32631,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,6,Astra Giurgiu,3,13,6,4,1,1,17,7,meio
 2013/14,6,Petrolul Ploiești,4,12,6,3,3,0,7,4,meio
 2013/14,6,Ceahlăul Piatra Neamț,5,11,6,3,2,1,9,4,meio
-2013/14,6,Pandurii Târgu Jiu,6,10,6,3,1,2,12,8,rebaixamento
+2013/14,6,Pandurii Târgu Jiu,6,10,6,3,1,2,12,8,meio
 2013/14,6,ACS Poli Timișoara,7,10,6,3,1,2,9,7,meio
 2013/14,6,Oțelul Galați,8,9,6,3,0,3,6,7,meio
 2013/14,6,Dinamo București,9,8,6,2,2,2,10,5,meio
@@ -32649,7 +32649,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,7,Petrolul Ploiești,3,15,7,4,3,0,9,4,meio
 2013/14,7,FC Botoșani,4,15,7,4,3,0,7,3,meio
 2013/14,7,Pandurii Târgu Jiu,5,13,7,4,1,2,14,9,meio
-2013/14,7,Ceahlăul Piatra Neamț,6,12,7,3,3,1,10,5,rebaixamento
+2013/14,7,Ceahlăul Piatra Neamț,6,12,7,3,3,1,10,5,meio
 2013/14,7,FC Vaslui,7,11,7,3,2,2,7,4,meio
 2013/14,7,ACS Poli Timișoara,8,10,7,3,1,3,9,8,meio
 2013/14,7,Oțelul Galați,9,9,7,3,0,4,6,11,meio
@@ -32667,7 +32667,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,8,Petrolul Ploiești,3,16,8,4,4,0,10,5,meio
 2013/14,8,FC Botoșani,4,15,8,4,3,1,8,5,meio
 2013/14,8,Pandurii Târgu Jiu,5,14,8,4,2,2,15,10,meio
-2013/14,8,Ceahlăul Piatra Neamț,6,13,8,3,4,1,10,5,rebaixamento
+2013/14,8,Ceahlăul Piatra Neamț,6,13,8,3,4,1,10,5,meio
 2013/14,8,FC Vaslui,7,12,8,3,3,2,8,5,meio
 2013/14,8,ACS Poli Timișoara,8,11,8,3,2,3,9,8,meio
 2013/14,8,Săgeata Năvodari,9,11,8,3,2,3,8,11,meio
@@ -32685,7 +32685,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,9,Petrolul Ploiești,3,19,9,5,4,0,13,7,meio
 2013/14,9,FC Botoșani,4,18,9,5,3,1,10,6,meio
 2013/14,9,Ceahlăul Piatra Neamț,5,16,9,4,4,1,13,6,meio
-2013/14,9,Pandurii Târgu Jiu,6,14,9,4,2,3,16,12,rebaixamento
+2013/14,9,Pandurii Târgu Jiu,6,14,9,4,2,3,16,12,meio
 2013/14,9,Dinamo București,7,12,9,3,3,3,14,9,meio
 2013/14,9,FC Vaslui,8,12,9,3,3,3,8,7,meio
 2013/14,9,Gaz Metan Mediaș,9,12,9,3,3,3,11,11,meio
@@ -32703,7 +32703,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,10,Petrolul Ploiești,3,19,10,5,4,1,13,8,meio
 2013/14,10,FC Botoșani,4,19,10,5,4,1,11,7,meio
 2013/14,10,Pandurii Târgu Jiu,5,17,10,5,2,3,20,12,meio
-2013/14,10,Ceahlăul Piatra Neamț,6,17,10,4,5,1,14,7,rebaixamento
+2013/14,10,Ceahlăul Piatra Neamț,6,17,10,4,5,1,14,7,meio
 2013/14,10,Gaz Metan Mediaș,7,15,10,4,3,3,12,11,meio
 2013/14,10,Dinamo București,8,13,10,3,4,3,15,10,meio
 2013/14,10,CFR Cluj,9,13,10,3,4,3,15,16,meio
@@ -32721,7 +32721,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,11,Petrolul Ploiești,3,22,11,6,4,1,16,8,meio
 2013/14,11,Pandurii Târgu Jiu,4,20,11,6,2,3,26,13,meio
 2013/14,11,FC Botoșani,5,19,11,5,4,2,12,13,meio
-2013/14,11,Ceahlăul Piatra Neamț,6,17,11,4,5,2,14,8,rebaixamento
+2013/14,11,Ceahlăul Piatra Neamț,6,17,11,4,5,2,14,8,meio
 2013/14,11,Gaz Metan Mediaș,7,16,11,4,4,3,13,12,meio
 2013/14,11,CFR Cluj,8,16,11,4,4,3,16,16,meio
 2013/14,11,ACS Poli Timișoara,9,15,11,4,3,4,11,12,meio
@@ -32739,7 +32739,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,12,Astra Giurgiu,3,24,12,7,3,2,27,11,meio
 2013/14,12,Pandurii Târgu Jiu,4,23,12,7,2,3,29,15,meio
 2013/14,12,Gaz Metan Mediaș,5,19,12,5,4,3,16,13,meio
-2013/14,12,FC Botoșani,6,19,12,5,4,3,13,15,rebaixamento
+2013/14,12,FC Botoșani,6,19,12,5,4,3,13,15,meio
 2013/14,12,Ceahlăul Piatra Neamț,7,17,12,4,5,3,15,11,meio
 2013/14,12,CFR Cluj,8,17,12,4,5,3,16,16,meio
 2013/14,12,Dinamo București,9,16,12,4,4,4,18,13,meio
@@ -32757,7 +32757,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,13,Petrolul Ploiești,3,26,13,7,5,1,18,9,meio
 2013/14,13,Pandurii Târgu Jiu,4,23,13,7,2,4,30,17,meio
 2013/14,13,Ceahlăul Piatra Neamț,5,20,13,5,5,3,17,12,meio
-2013/14,13,Dinamo București,6,19,13,5,4,4,20,14,rebaixamento
+2013/14,13,Dinamo București,6,19,13,5,4,4,20,14,meio
 2013/14,13,Gaz Metan Mediaș,7,19,13,5,4,4,17,16,meio
 2013/14,13,FC Botoșani,8,19,13,5,4,4,14,17,meio
 2013/14,13,FC Vaslui,9,18,13,5,3,5,13,11,meio
@@ -32775,7 +32775,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,14,Petrolul Ploiești,3,27,14,7,6,1,19,10,meio
 2013/14,14,Pandurii Târgu Jiu,4,26,14,8,2,4,31,17,meio
 2013/14,14,Ceahlăul Piatra Neamț,5,23,14,6,5,3,18,12,meio
-2013/14,14,Gaz Metan Mediaș,6,22,14,6,4,4,18,16,rebaixamento
+2013/14,14,Gaz Metan Mediaș,6,22,14,6,4,4,18,16,meio
 2013/14,14,CFR Cluj,7,21,14,5,6,3,17,16,meio
 2013/14,14,Dinamo București,8,19,14,5,4,5,20,15,meio
 2013/14,14,FC Vaslui,9,19,14,5,4,5,14,12,meio
@@ -32793,7 +32793,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,15,Petrolul Ploiești,3,30,15,8,6,1,22,10,meio
 2013/14,15,Pandurii Târgu Jiu,4,27,15,8,3,4,32,18,meio
 2013/14,15,Ceahlăul Piatra Neamț,5,26,15,7,5,3,19,12,meio
-2013/14,15,Dinamo București,6,22,15,6,4,5,21,15,rebaixamento
+2013/14,15,Dinamo București,6,22,15,6,4,5,21,15,meio
 2013/14,15,FC Vaslui,7,22,15,6,4,5,16,13,meio
 2013/14,15,Gaz Metan Mediaș,8,22,15,6,4,5,18,17,meio
 2013/14,15,CFR Cluj,9,22,15,5,7,3,17,16,meio
@@ -32811,7 +32811,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,16,Petrolul Ploiești,3,31,16,8,7,1,23,11,meio
 2013/14,16,Pandurii Târgu Jiu,4,28,16,8,4,4,33,19,meio
 2013/14,16,Ceahlăul Piatra Neamț,5,26,16,7,5,4,19,15,meio
-2013/14,16,Dinamo București,6,25,16,7,4,5,22,15,rebaixamento
+2013/14,16,Dinamo București,6,25,16,7,4,5,22,15,meio
 2013/14,16,FC Vaslui,7,25,16,7,4,5,19,13,meio
 2013/14,16,Gaz Metan Mediaș,8,25,16,7,4,5,20,17,meio
 2013/14,16,CFR Cluj,9,22,16,5,7,4,17,18,meio
@@ -32829,7 +32829,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,17,Petrolul Ploiești,3,34,17,9,7,1,26,11,meio
 2013/14,17,Pandurii Târgu Jiu,4,31,17,9,4,4,36,19,meio
 2013/14,17,Dinamo București,5,28,17,8,4,5,23,15,meio
-2013/14,17,Ceahlăul Piatra Neamț,6,27,17,7,6,4,19,15,rebaixamento
+2013/14,17,Ceahlăul Piatra Neamț,6,27,17,7,6,4,19,15,meio
 2013/14,17,Gaz Metan Mediaș,7,26,17,7,5,5,20,17,meio
 2013/14,17,FC Vaslui,8,25,17,7,4,6,19,14,meio
 2013/14,17,CFR Cluj,9,25,17,6,7,4,23,19,meio
@@ -32847,7 +32847,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,18,Petrolul Ploiești,3,37,18,10,7,1,28,11,meio
 2013/14,18,Pandurii Târgu Jiu,4,34,18,10,4,4,41,22,meio
 2013/14,18,Dinamo București,5,31,18,9,4,5,27,15,meio
-2013/14,18,CFR Cluj,6,28,18,7,7,4,26,20,rebaixamento
+2013/14,18,CFR Cluj,6,28,18,7,7,4,26,20,meio
 2013/14,18,FC Vaslui,7,28,18,8,4,6,20,14,meio
 2013/14,18,Ceahlăul Piatra Neamț,8,27,18,7,6,5,19,17,meio
 2013/14,18,Gaz Metan Mediaș,9,26,18,7,5,6,21,19,meio
@@ -32865,7 +32865,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,19,Petrolul Ploiești,3,40,19,11,7,1,29,11,meio
 2013/14,19,Pandurii Târgu Jiu,4,34,19,10,4,5,41,23,meio
 2013/14,19,Dinamo București,5,32,19,9,5,5,28,16,meio
-2013/14,19,FC Vaslui,6,29,19,8,5,6,21,15,rebaixamento
+2013/14,19,FC Vaslui,6,29,19,8,5,6,21,15,meio
 2013/14,19,CFR Cluj,7,28,19,7,7,5,26,21,meio
 2013/14,19,Gaz Metan Mediaș,8,27,19,7,6,6,23,21,meio
 2013/14,19,Ceahlăul Piatra Neamț,9,27,19,7,6,6,19,18,meio
@@ -32883,7 +32883,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,20,Petrolul Ploiești,3,41,20,11,8,1,30,12,meio
 2013/14,20,Pandurii Târgu Jiu,4,34,20,10,4,6,41,24,meio
 2013/14,20,Dinamo București,5,32,20,9,5,6,29,18,meio
-2013/14,20,FC Vaslui,6,30,20,8,6,6,21,15,rebaixamento
+2013/14,20,FC Vaslui,6,30,20,8,6,6,21,15,meio
 2013/14,20,CFR Cluj,7,29,20,7,8,5,26,21,meio
 2013/14,20,Ceahlăul Piatra Neamț,8,28,20,7,7,6,20,19,meio
 2013/14,20,Gaz Metan Mediaș,9,27,20,7,6,7,23,22,meio
@@ -32901,7 +32901,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,21,Petrolul Ploiești,3,44,21,12,8,1,32,12,meio
 2013/14,21,Pandurii Târgu Jiu,4,35,21,10,5,6,42,25,meio
 2013/14,21,Dinamo București,5,33,21,9,6,6,30,19,meio
-2013/14,21,FC Vaslui,6,33,21,9,6,6,22,15,rebaixamento
+2013/14,21,FC Vaslui,6,33,21,9,6,6,22,15,meio
 2013/14,21,CFR Cluj,7,30,21,7,9,5,27,22,meio
 2013/14,21,Ceahlăul Piatra Neamț,8,29,21,7,8,6,21,20,meio
 2013/14,21,Gaz Metan Mediaș,9,27,21,7,6,8,23,23,meio
@@ -32919,7 +32919,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,22,Petrolul Ploiești,3,45,22,12,9,1,32,12,meio
 2013/14,22,Dinamo București,4,36,22,10,6,6,31,19,meio
 2013/14,22,FC Vaslui,5,36,22,10,6,6,23,15,meio
-2013/14,22,Pandurii Târgu Jiu,6,35,22,10,5,7,42,27,rebaixamento
+2013/14,22,Pandurii Târgu Jiu,6,35,22,10,5,7,42,27,meio
 2013/14,22,CFR Cluj,7,30,22,7,9,6,27,23,meio
 2013/14,22,Gaz Metan Mediaș,8,30,22,8,6,8,27,23,meio
 2013/14,22,Ceahlăul Piatra Neamț,9,30,22,7,9,6,21,20,meio
@@ -32937,7 +32937,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,23,Petrolul Ploiești,3,46,23,12,10,1,33,13,meio
 2013/14,23,Dinamo București,4,39,23,11,6,6,32,19,meio
 2013/14,23,FC Vaslui,5,36,23,10,6,7,23,16,meio
-2013/14,23,Pandurii Târgu Jiu,6,35,23,10,5,8,42,28,rebaixamento
+2013/14,23,Pandurii Târgu Jiu,6,35,23,10,5,8,42,28,meio
 2013/14,23,Ceahlăul Piatra Neamț,7,33,23,8,9,6,22,20,meio
 2013/14,23,CFR Cluj,8,31,23,7,10,6,29,25,meio
 2013/14,23,Gaz Metan Mediaș,9,30,23,8,6,9,27,26,meio
@@ -32955,7 +32955,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,24,Petrolul Ploiești,3,47,24,12,11,1,33,13,meio
 2013/14,24,Dinamo București,4,39,24,11,6,7,34,22,meio
 2013/14,24,FC Vaslui,5,39,24,11,6,7,25,16,meio
-2013/14,24,Pandurii Târgu Jiu,6,38,24,11,5,8,45,30,rebaixamento
+2013/14,24,Pandurii Târgu Jiu,6,38,24,11,5,8,45,30,meio
 2013/14,24,Gaz Metan Mediaș,7,33,24,9,6,9,28,26,meio
 2013/14,24,Ceahlăul Piatra Neamț,8,33,24,8,9,7,22,21,meio
 2013/14,24,FC Botoșani,9,32,24,9,5,10,24,34,meio
@@ -32973,7 +32973,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,25,Petrolul Ploiești,3,48,25,12,12,1,35,15,meio
 2013/14,25,FC Vaslui,4,42,25,12,6,7,26,16,meio
 2013/14,25,Dinamo București,5,40,25,11,7,7,36,24,meio
-2013/14,25,Pandurii Târgu Jiu,6,38,25,11,5,9,45,31,rebaixamento
+2013/14,25,Pandurii Târgu Jiu,6,38,25,11,5,9,45,31,meio
 2013/14,25,CFR Cluj,7,34,25,8,10,7,31,27,meio
 2013/14,25,Gaz Metan Mediaș,8,33,25,9,6,10,28,27,meio
 2013/14,25,Ceahlăul Piatra Neamț,9,33,25,8,9,8,22,23,meio
@@ -32991,7 +32991,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,26,Petrolul Ploiești,3,49,26,12,13,1,36,16,meio
 2013/14,26,Dinamo București,4,43,26,12,7,7,39,25,meio
 2013/14,26,FC Vaslui,5,42,26,12,6,8,26,17,meio
-2013/14,26,Pandurii Târgu Jiu,6,41,26,12,5,9,46,31,rebaixamento
+2013/14,26,Pandurii Târgu Jiu,6,41,26,12,5,9,46,31,meio
 2013/14,26,CFR Cluj,7,35,26,8,11,7,32,28,meio
 2013/14,26,FC Botoșani,8,35,26,10,5,11,27,39,meio
 2013/14,26,Concordia Chiajna,9,34,26,9,7,10,29,33,meio
@@ -33009,7 +33009,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,27,Petrolul Ploiești,3,52,27,13,13,1,38,16,meio
 2013/14,27,Dinamo București,4,46,27,13,7,7,40,25,meio
 2013/14,27,FC Vaslui,5,45,27,13,6,8,27,17,meio
-2013/14,27,Pandurii Târgu Jiu,6,42,27,12,6,9,46,31,rebaixamento
+2013/14,27,Pandurii Târgu Jiu,6,42,27,12,6,9,46,31,meio
 2013/14,27,CFR Cluj,7,38,27,9,11,7,33,28,meio
 2013/14,27,FC Botoșani,8,35,27,10,5,12,28,41,meio
 2013/14,27,Concordia Chiajna,9,34,27,9,7,11,29,34,meio
@@ -33027,7 +33027,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,28,Petrolul Ploiești,3,55,28,14,13,1,41,18,meio
 2013/14,28,Dinamo București,4,49,28,14,7,7,42,25,meio
 2013/14,28,FC Vaslui,5,48,28,14,6,8,35,18,meio
-2013/14,28,Pandurii Târgu Jiu,6,42,28,12,6,10,48,34,rebaixamento
+2013/14,28,Pandurii Târgu Jiu,6,42,28,12,6,10,48,34,meio
 2013/14,28,CFR Cluj,7,41,28,10,11,7,35,28,meio
 2013/14,28,FC Botoșani,8,38,28,11,5,12,31,43,meio
 2013/14,28,Concordia Chiajna,9,34,28,9,7,12,30,37,meio
@@ -33045,7 +33045,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,29,Petrolul Ploiești,3,58,29,15,13,1,44,18,meio
 2013/14,29,Dinamo București,4,52,29,15,7,7,45,26,meio
 2013/14,29,FC Vaslui,5,48,29,14,6,9,35,19,meio
-2013/14,29,Pandurii Târgu Jiu,6,42,29,12,6,11,48,35,rebaixamento
+2013/14,29,Pandurii Târgu Jiu,6,42,29,12,6,11,48,35,meio
 2013/14,29,CFR Cluj,7,41,29,10,11,8,35,29,meio
 2013/14,29,FC Botoșani,8,38,29,11,5,13,31,46,meio
 2013/14,29,Gaz Metan Mediaș,9,36,29,10,6,13,29,32,meio
@@ -33063,7 +33063,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,30,Astra Giurgiu,3,60,30,18,6,6,57,26,meio
 2013/14,30,Dinamo București,4,52,30,15,7,8,45,28,meio
 2013/14,30,FC Vaslui,5,51,30,15,6,9,36,19,meio
-2013/14,30,Pandurii Târgu Jiu,6,42,30,12,6,12,48,36,rebaixamento
+2013/14,30,Pandurii Târgu Jiu,6,42,30,12,6,12,48,36,meio
 2013/14,30,CFR Cluj,7,42,30,10,12,8,36,30,meio
 2013/14,30,FC Botoșani,8,41,30,12,5,13,34,47,meio
 2013/14,30,Gaz Metan Mediaș,9,37,30,10,7,13,29,32,meio
@@ -33081,7 +33081,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,31,Astra Giurgiu,3,63,31,19,6,6,59,26,meio
 2013/14,31,Dinamo București,4,52,31,15,7,9,45,31,meio
 2013/14,31,FC Vaslui,5,51,31,15,6,10,36,22,meio
-2013/14,31,CFR Cluj,6,45,31,11,12,8,39,30,rebaixamento
+2013/14,31,CFR Cluj,6,45,31,11,12,8,39,30,meio
 2013/14,31,Pandurii Târgu Jiu,7,43,31,12,7,12,49,37,meio
 2013/14,31,FC Botoșani,8,42,31,12,6,13,34,47,meio
 2013/14,31,Concordia Chiajna,9,38,31,10,8,13,33,41,meio
@@ -33099,7 +33099,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,32,Petrolul Ploiești,3,64,32,17,13,2,50,20,meio
 2013/14,32,Dinamo București,4,53,32,15,8,9,46,32,meio
 2013/14,32,FC Vaslui,5,51,32,15,6,11,37,26,meio
-2013/14,32,CFR Cluj,6,48,32,12,12,8,40,30,rebaixamento
+2013/14,32,CFR Cluj,6,48,32,12,12,8,40,30,meio
 2013/14,32,Pandurii Târgu Jiu,7,44,32,12,8,12,51,39,meio
 2013/14,32,FC Botoșani,8,42,32,12,6,14,34,49,meio
 2013/14,32,Universitatea Cluj,9,39,32,11,6,15,29,43,meio
@@ -33117,7 +33117,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,33,Petrolul Ploiești,3,65,33,17,14,2,50,20,meio
 2013/14,33,Dinamo București,4,56,33,16,8,9,50,33,meio
 2013/14,33,CFR Cluj,5,51,33,13,12,8,43,31,meio
-2013/14,33,FC Vaslui,6,51,33,15,6,12,37,28,rebaixamento
+2013/14,33,FC Vaslui,6,51,33,15,6,12,37,28,meio
 2013/14,33,Pandurii Târgu Jiu,7,47,33,13,8,12,56,39,meio
 2013/14,33,FC Botoșani,8,43,33,12,7,14,35,50,meio
 2013/14,33,Ceahlăul Piatra Neamț,9,41,33,10,11,12,27,30,meio
@@ -33135,7 +33135,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,34,Petrolul Ploiești,3,68,34,18,14,2,53,20,meio
 2013/14,34,Dinamo București,4,59,34,17,8,9,52,34,meio
 2013/14,34,CFR Cluj,5,51,34,13,12,9,44,33,meio
-2013/14,34,FC Vaslui,6,51,34,15,6,13,38,32,rebaixamento
+2013/14,34,FC Vaslui,6,51,34,15,6,13,38,32,meio
 2013/14,34,Pandurii Târgu Jiu,7,50,34,14,8,12,59,39,meio
 2013/14,34,FC Botoșani,8,43,34,12,7,15,36,52,meio
 2013/14,34,Ceahlăul Piatra Neamț,9,41,34,10,11,13,27,31,meio

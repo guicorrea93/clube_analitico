@@ -377,6 +377,251 @@ parada; as partes prontas e testadas das ligas liberadas foram reaplicadas, e o 
    `documentar.py` já limpa os módulos de mesmo nome entre uma liga e outra);
 - no `clubes_gre`, o padrão "Ethnikos A/Astir"; no nor-1, o `FIM_LIGA`.
 
+## 3c. Parecer da revisão de 26/12/2026: as 9 da ex-URSS e os itens comuns
+
+Parecer da revisão de 26/12/2026: 1ª revisão das 9 da ex-URSS, 118 achados (15 altos), decisões D-230 a D-247. Feito
+primeiro o código comum (`COMECE-AQUI.md`, seção 4a), depois os altos e as decisões das 9 e os itens comuns em todas as 58
+ligas. O detalhe de cada liga está no relatório `docs/coleta/<slug>.md` e na ficha `documentacao/<slug>.md`.
+
+**As 9 da ex-URSS (os 15 altos feitos):**
+
+- **urs-1:** URS1-001 a 012 feitos.
+  - URS1-003: 1980 pela RSSSF + ru.
+  - D-230: "Volga Gorky" e "Spartak Tbilisi (1946)" com chave própria; D-236: o Dinamo Odessa segue à parte.
+  - Artilheiros pelo leitor comum e pela D-75: 1938 Goncharenko 20; 1962 só Mustygin 17 (a RSSSF dá 4 com 16).
+  - 41 nomes de época, entre eles Zenit Leningrad 1940-1989.
+  - 9 anulados de 1952/53 como n/p.
+  - URS1-013 a 015 não são erro.
+- **rus-1:** RUS1-001 a 008 feitos.
+  - Ordem de 2006, 1993 e 2001 pela RSSSF + ru.
+  - 1992 pela D-74.
+  - 501 datas pelo transfermarkt e pela RSSSF (334 mudaram).
+  - D-231: "Rotor Volgograd (2016)"; D-237: Torpedo-ZIL e Torpedo-Metallurg no FC Moscow.
+  - RUS1-009 não feito: o mando do Lokomotiv x Anzhi 2010 tem 3 fontes contra 3 (PE-80).
+  - RUS1-010 e 011 não são erro.
+- **ukr-1:** UKR1-001 a 006, 008, 009 e 011 feitos.
+  - 6 clubes "não caiu".
+  - Golden Match de 2006 na fase "Desempate".
+  - Metalist x Karpaty 2007/08: derrota para os dois.
+  - Zorya x Dnipro 2012/13 com "awd".
+  - 211 datas pelo transfermarkt e pela RSSSF.
+  - D-232: Karpaty (2020), Metalist (2019) e Obolon (2013) com chave própria.
+  - Não feitos:
+    - UKR1-007: mando de 8 jogos com 2 fontes contra 3; fica o do ogol, com nota (PE-80);
+    - UKR1-010: falta a coluna `observacao` no `clubes.csv` comum (proposta abaixo);
+    - UKR1-012: a recarga é do agente 1.
+- **blr-1:** BLR1-001 a 005 feitos.
+  - 74 datas por 2 fontes.
+  - 1.315 datas novas do transfermarkt.
+  - Artilheiros com 3 fontes.
+  - 35 nomes de época.
+  - D-238: um cadastro só em Mogilev.
+  - BLR1-006 não feito: Partizan x Neman 2006 tem 2 fontes contra 2 (PE-80).
+- **kaz-1:** KAZ1-001 a 021 feitos.
+  - Ordem de 2021 e 2004 pela RSSSF + ru.
+  - Taraz 2022 e Kyzylzhar 1992 "não caiu".
+  - D-239: "Akmola (Stepnogorsk)" para 1997-1999; D-243 em 1996; D-233: "Elimai".
+  - 11 placares do transfermarkt.
+  - Cerca de 2.100 datas novas do transfermarkt (de 4.955 para 7.163 jogos com data).
+  - KAZ1-022 a 024 não são erro.
+- **geo-1:** GEO1-001 a 007 feitos.
+  - Datas por 2 fontes.
+  - 2016 pela D-02 + D-247.
+  - Mando de 412 jogos de 1990 a 1993/94 pela RSSSF + ru (PE-81).
+  - Nomes de época.
+  - D-240 e D-241.
+  - GEO1-008 a 011 não são erro.
+- **arm-1:** ARM1-001 a 007 e 009 a 012 feitos.
+  - D-235: o Pyunik um clube só, com nota; D-234: Kilikia (1992), Lori (2017), Impuls (2009), BKMA (2019) e Araks
+    (2002) com chave própria; D-244.
+  - 26 "Match awarded." e Shirak x Gandzasar 2011 com "awd".
+  - Ara Hakobyan artilheiro de 1998, 2000 e 2003.
+  - ARM1-008 espera o Guilherme (PE-79).
+  - ARM1-013 a 015 não são erro.
+- **aze-1:** AZE1-001 a 009 e 014 feitos.
+  - "Não caiu" pela zona.
+  - Ordem de 1996/97 e 2012/13 pela RSSSF + ru.
+  - D-74 em 1992, 1995/96, 1998/99 e 2009/10.
+  - 147 W.O. com "awd".
+  - Desempate de 2001.
+  - Datas e rodadas do par.
+  - AZE1-010 (a recarga) é do agente 1.
+  - AZE1-011 a 013 não são erro.
+- **mda-1:** MDA1-001 a 004 feitos.
+  - D-74 de 2022/23 a 2025/26.
+  - D-242: o Steaua de 2004/05 no Rapid Ghidighici.
+  - "ULIM" vira "Codru Călărași".
+  - Nomes de época.
+  - MDA1-005 e 006 não são erro.
+
+As 9 fecham com `testar_carga.py --estrito` (a trava de ordem sem casos). Em cada uma, o importador rodou 2 vezes com o
+mesmo md5 e a `carga_varre` deu a mesma saída antes e depois.
+
+Depois, a nota de `datas.data_por_fontes` perdeu o "(a data da rodada)", que não era certo em muitos casos (1 dia de
+diferença, par trocado, jogo remarcado). Isso mudou só essa nota em 969 jogos de arm, aze, blr, geo, gre, kaz, mda, rus
+e ukr: md5 igual em 2 rodadas e `testar_carga` OK.
+
+**Itens comuns nas outras 49 ligas:**
+
+- **Item 1, rebaixado fora da zona:**
+  - "não caiu: <motivo>" em ita, ger, fra, bel, tur, gre, pol, cze, tch, aut, hun, gdr, rou, bul, srb, yug, svn, svk,
+    bih, fin, est, lva, ltu, wal e mlt;
+  - os readmitidos com "rebaixado em campo, readmitido".
+- **Item 2, trava de ordem:**
+  - exceções legítimas declaradas: sco, gre, ita, ger, pol, sui, isr, bih, est, irl e smr;
+  - erros corrigidos: o Standard 2010/11 (bel-1, o "24.5" lido como 0), Humenné 1999/00 (svk-1), Beitar 1955/56 (isr-1)
+    e pol-1 1988/89 e 2001/02;
+  - a alb-1 segue com AVISO (PE-73).
+- **Item 3, D-74:** svk-1 2006/07, mkd-1 2001/02 e geo-1 (1999/00 a 2003/04 e 2011/12). As outras somas com a metade dos
+  pontos esperam a PE-70.
+- **Item 4, W.O. sem "awd":** bul-1 38, mkd-1 13, alb-1 7, isr-1 3, kvx-1 1, gdr-1 1, swe-1 1 e smr-1 1. Os "points
+  awarded" do irl-1 e do mlt-1 esperam a PE-71.
+- **D-245 (revê a PE-58):**
+  - o dia de outra fonte dentro do intervalo, com a nota: cze-1 428, svn-1 328, alb-1 72, den-1 60, bih-1 20 (o dia
+    volta), mais a nota em aut-1 158, irl-1 176, swe-1 109, isl-1 59, gre-1 335, rou-1 17, wal-1 9 e sui-1 7;
+  - D-246 em srb, bih, kvx, est, ltu, wal, gib e lux.
+- **D-247:** ita-1 1945/46, ger-1 1938/39 a 1940/41, sui-1 até 1932/33 (293 posições do 3º para baixo), smr-1, bih-1
+  1994/95, alb-1 e yug-1 1934/35. Campeão, vice e rebaixados não mudam.
+- **Item 6, nomes de época:** bul, yug, srb, bih, est, lva, gdr, tch e hun.
+
+**Não feito (próxima etapa):**
+
+- Nota D-245 que falta:
+  - isr-1: 26 cabeçalhos;
+  - svk-1: 102 intervalos e 5 "?";
+  - bul-1: 65 intervalos;
+  - mne-1: 25 intervalos e 4 "?";
+  - mkd-1: 1 "?".
+- Nomes de época no svk, alb, kvx e mkd.
+- Itens 5 e 7 nos Bálcãs: datas do ogol contra 2 fontes, que pedem o calendário do transfermarkt, e o leitor de
+  artilheiros.
+- Item 5 em bel, tur, nor, pol, sco e por.
+- gre-1 2010/11: AEL e Panserraikos ficaram? Conferir na RSSSF grk2011.
+
+**Para o Guilherme (PE-65 a PE-81):**
+
+- **PE-65 (isr-1, muda o campeão de 1985/86):**
+  - O pacote dá o Maccabi Haifa campeão. A tabela "Grupo do título" é a de depois da 29ª rodada, copiada do artigo do
+    jogo decisivo.
+  - A Wikipédia en ("champions = Hapoel Tel Aviv") e a RSSSF (israchamp: "1985/86 Hapoel Tel-Aviv 30 17 8 5 52-26 59")
+    dão o Hapoel Tel Aviv.
+  - A) Tirar a fase falsa: liga única de 30 rodadas, Hapoel TA campeão com 59, Maccabi Haifa vice com 57.
+  - B) Deixar como está.
+  - **Recomendação: A.**
+- **PE-66 (licença negada ou punição, fora da zona, quando a fonte oficial chama de rebaixamento):**
+  - Casos de licença ou punição: sui-1 2001/02 Lugano, Sion e Lausanne; swe-1 2004 Örebro (SWE1-018); cze-1 2025/26
+    Karviná; Hertha 1964/65; RWD Molenbeek 2001/02; Polonia 2012/13; ŁKS 2008/09; Iraklis, Kavala e Olympiacos Volos
+    2010/11; Udinese e Catania 1954/55; PSG 1971/72; Turnhout 1963/64.
+  - Casos de punição: rou-1 Argeș 2008/09, bul-1 Dunav e Chernomorets 1972/73, Spartak Pleven 1982/83, Metalurg 1998/99
+    e srb-1 Kolubara 2022/23.
+  - A) Rebaixado, com o motivo na observação (como hoje).
+  - B) "Não caiu", como quem foi expulso ou desistiu.
+  - **Recomendação: A.** O clube jogou a temporada seguinte na divisão de baixo, e a fonte oficial dá rebaixamento. O B
+    fica para quem saiu da pirâmide (falência, expulsão, desistência), como já está.
+- **PE-67 (D-245 com a fonte que põe a rodada toda num dia):**
+  - O ogol põe todos os jogos do intervalo no mesmo dia, o da rodada. A CZE1-002 mostrou que ele fica de 1 a 3 dias fora.
+  - Hoje há duas regras:
+    - cze-1 428 e den-1 60 estão com o dia do ogol;
+    - blr-1 15 (o transfermarkt) e cyp-1 522 estão sem data.
+  - A) O dia da fonte, com a nota "...; o ogol põe os N jogos do intervalo nesse dia".
+  - B) Sem data (a PE-58 e a RC5-129).
+  - C) O dia de cada jogo pelo transfermarkt, onde ele tiver.
+  - **Recomendação: C onde o transfermarkt tiver; no resto, B.**
+- **PE-68 (o dia da fonte fora do intervalo da página):**
+  - O módulo comum deixa sem data, com "...; o ogol dá DD/MM/AAAA, fora dele", como a CONCACAF.
+  - Os 24 do alb-1 e 1 do rou-1 ficaram com o dia.
+  - **Recomendação: sem data em todos.** A página contradiz a fonte.
+- **PE-69 (textos novos para confirmar):**
+  - "data 9 ou 16/03 (a página dá as duas)";
+  - com o dia de uma fonte: "(a página dá as duas; dia do ogol)";
+  - o intervalo com "?": "(a página dá só o intervalo, com "?")".
+  - **Recomendação: aprovar.**
+- **PE-70 (D-74 nas fases que levam a metade ou os pontos da 1ª fase):**
+  - Ligas: mlt-1 1999/00 a 2007/08, est-1 1994/95 a 1997/98, lux-1 1987/88 a 1993/94, ltu-1 1995/96, and-1 2000/01 e
+    srb-1 1993/94 a 1995/96. Hoje elas somam as duas fases, com os pontos oficiais (o bônus em `ajuste_pontos`), como o
+    bel-1, o rou-1 e o sui-1, que a revisão aceitou.
+  - O geo-1 (1999/00 a 2003/04 e 2011/12) passou à tabela da última fase.
+  - A) A tabela da última fase em todas, com o bônus em `ajuste_pontos`.
+  - B) A soma em todas, com o geo-1 voltando a ela.
+  - Campeão e vice não mudam.
+  - **Recomendação: B**, o padrão aceito, com menos mudança.
+- **PE-71 ("points awarded" sem placar oficial):**
+  - Casos: irl-1, 6 jogos; mlt-1 Floriana x Hamrun 1977/78.
+  - A) O placar de campo, com os pontos passados em ajuste, como as tabelas (hoje).
+  - B) "awd" com o placar de campo.
+  - C) "awd" 3-0, que não fecha com nenhuma tabela.
+  - **Recomendação: A.**
+- **PE-72 (rebaixado sem prova da zona):**
+  - Casos: gib-1 2001/02 Rock Wolves, ltu-1 1933 SpVgg Klaipėda e Makabi Kaunas, lux-1 1919/20 US Hollerich.
+  - **Recomendação: deixar como está.** Sem a linha da zona, não há prova de que estavam fora dela.
+- **PE-73 (alb-1 de 1936 a 1952, 13 casos de ordem):**
+  - A) A Wikipédia en (hoje, com AVISO).
+  - B) A RSSSF quando ela fecha com os jogos.
+  - **Recomendação: B**, porque fecha com os jogos.
+- **PE-74 (pontos que divergem, sem 3ª fonte):**
+  - srb-1 2022/23 Kolubara: a Wikipédia dá -6 e a RSSSF -9. Com -9, a ordem dos 13º a 15º muda.
+  - svk-1 2006/07 Dukla: 27 contra 25.
+  - Ficou a Wikipédia. **Recomendação: deixar e buscar uma 3ª fonte.**
+- **PE-75 (ita-1, D-247 nas eras antigas, 1898 a 1928/29):**
+  - Sem classificação oficial além do campeão.
+  - **Recomendação: não aplicar.**
+- **PE-76 (troca de nome em dois cadastros):**
+  - gdr-1: "Franz Mehring Marga" (1949/50) é o Aktivist Brieske-Senftenberg (Wikipédia de).
+  - aut-1: "Nicholson Viena" (1931/32) é o FC Wien (RSSSF oost33).
+  - **Recomendação: juntar cada par num cadastro**, com o nome antigo como nome de época (D-29 a, item 3). Nenhum tem
+    título.
+- **PE-77 (aze-1, D-230):**
+  - O İmişli de 2025/26 é o "phoenix club" do MKT-Araz.
+  - O Karvan de 2025/26 foi "founded 2022".
+  - **Recomendação: chave nova** "İmişli (2022)" e "Karvan Yevlax (2022)". Pesquisar antes Xəzər Lənkəran, Araz-Naxçıvan,
+    Göyəzən e Şahdağ.
+- **PE-78 (aze-1 1997/98, Kür-Nur):**
+  - A RSSSF dá rebaixado; a en diz que desistiu.
+  - **Recomendação: como está**, pela RSSSF (a revisão aceitou).
+- **PE-79 (artilheiros, D-75):**
+  - arm-1 2025/26: Bruno Michel é o artilheiro nas três fontes, mas com 17 (RSSSF), 18 (transfermarkt) e 19 (ru).
+    **Recomendação: 17, com nota das outras duas.**
+  - aze-1 2000/01: Pasha Aliyev tem 12 na en e 13 na ru. **Recomendação: fica fora até uma 3ª fonte.**
+- **PE-80 (mando com as fontes divididas):**
+  - RUS1-009 Lokomotiv x Anzhi 2010 (3 contra 3), UKR1-007 (8 jogos) e BLR1-006 Partizan x Neman 2006.
+  - Nenhum muda a tabela.
+  - **Recomendação: como está, com nota**, até uma 4ª fonte (upl.ua, football.by).
+- **PE-81 (só para registro):**
+  - UKR1-005: os 113 jogos de 1 dia também foram por 2 fontes contra 1.
+  - GEO1-003: a ru pode copiar a RSSSF (a revisão recomendou manter).
+  - D-239: o Okzhetpes de 2004 em diante pode ser a linha de Stepnogorsk.
+  - Os nomes de chave "Akmola (Stepnogorsk)" e "Kilikia (1992)".
+  - mda-1: Vilia e Progresul um clube só.
+  - tur-1: 133 horas de 2002/03 a 2004/05 com ogol = transfermarkt, fora da PE-63.
+  - **Recomendação: como está.** No tur-1, incluir as 133.
+
+**Mudanças comuns propostas** (pelos agentes; não aplicadas):
+
+- `pacote.py`: a coluna opcional `observacao` em `clubes` (UKR1-010, D-29 a 1).
+- `transfermarkt.calendario()`: devolver a rodada.
+- `casar()`: desempatar pela data ou pela rodada.
+- `votar_nomes`: aceitar dois nomes na mesma temporada.
+- `fora_de_campo.ler`:
+  - "Originally ended with..." perde o placar de campo;
+  - "awarded; abandoned..." sai como interrompido;
+  - ler "was awarded to X 3-0" e "played with the result 4–1";
+  - "with a score of" sai como placar oficial.
+- `rebaixados.notas_rsssf`: a nota "[*]" sem número; "deducted" e "UEFA" não são saída.
+- `intervalos`: o parâmetro `mes_inicio`; alinhar o `rodada_num_dia` com a PE-67.
+- `wiki_ru`: matriz só com o triângulo; as colunas "ЗГ"/"ПГ"; `{{нп5}}`; "Детали чемпионата".
+- `epocas`:
+  - siglas de até 4 letras com esqueleto igual;
+  - os prefixos BSG, RNK, ASK, PSFC, SFC, HŠK;
+  - tirar a cidade do começo do nome.
+- `ordem`:
+  - `POSTO_NO_FIM` com "posto em Nº";
+  - uma chave para "conflito sem 3ª fonte";
+  - a posição absoluta na nota.
+- `testar_carga`: no ano civil, a data só no próprio ano.
+- `wiki_tabela._num`: aceitar decimal.
+- `documentar.py`: nomes dos dicionários novos (EXCECOES_ORDEM, PONTO_PARTIDA, BONUS_GRUPO, ORDEM_90MINUT).
+- `datas.NOME_FONTE`: football-data e engsoccerdata.
+
 ## 4. Achados da revisão abertos para a coleta Europa
 
 Eram 48 abertos em 24/12/2026. **Etapa 2 (24/12/2026, 4 agentes):** 41 corrigidos, 2 não são erro, 2 precisam de decisão

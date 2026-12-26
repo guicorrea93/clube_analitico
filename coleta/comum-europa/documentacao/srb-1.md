@@ -114,7 +114,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Partizan: 16
 - Obilić: 1
 
-**Rebaixamentos:** 98 no total; quem mais caiu: Javor Ivanjica (7), Napredak Kruševac (6), Čukarički (4), Borac Čačak (4), Mogren (3).
+**Rebaixamentos:** 96 no total; quem mais caiu: Javor Ivanjica (7), Napredak Kruševac (6), Čukarički (4), Borac Čačak (4), Mogren (3).
 
 **Punições em pontos:**
 
@@ -139,6 +139,12 @@ Registradas em `coleta/srb-1/importar.py`; cada uma também aparece no relatóri
 - **2005/06 · Budućnost Banatski Dvor:** fundiu-se com o Banat Zrenjanin em junho de 2006, e o Banat ficou com a vaga na SuperLiga (Wikipédia, artigo do FK Banat Zrenjanin: "founded in June 2006 by the merger of Budućnost Banatski Dvor and Proleter Zrenjanin"; RSSSF)
 - **2006/07 · Mladost Apatin:** desistiu no fim de julho de 2007, por problemas financeiros, e foi substituído pelo Napredak (RSSSF, serv08.html: "withdrew at the end of July for financial problems and were replaced by Napredak")
 - **2012/13 · Hajduk Kula:** dissolvido em 30/07/2013 por problemas financeiros (RSSSF, serv2013.html: "Hajduk Kula were dissolved because of financial problems")
+- **2004/05 · Radnički Beograd:** desistiu da liga depois da temporada, 12º colocado, fora da zona (RSSSF, joeg05.html: "Withdraw")
+- **2007/08 · Mladost Lučani:** desistiu da SuperLiga de 2008/09 por problemas financeiros em 02/07/2008, 7º colocado; a vaga foi para o Banat (Wikipédia, 2008/09: "Mladost Lučani declined their participation for the 2008–09 season due to financial problems")
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **2007/08 · Banat Zrenjanin:** ficou com a vaga do Mladost Lučani, que desistiu, por decisão da federação (Wikipédia, 2008/09: "The spot left behind by Mladost was given to 11th placed FK Banat Zrenjanin by the Serbian Football Association")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -155,7 +161,7 @@ Registradas em `coleta/srb-1/importar.py`; cada uma também aparece no relatóri
 
 **Limites de fonte (fechados):** nenhuma fonte em lote tem o dado; só volta com uma fonte nova.
 
-- Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98 (o ogol não tem os jogos; a RSSSF só tem as rodadas da IA, quase sempre sem o dia do jogo). Os 151 jogos das rodadas que a RSSSF dá em dois dias ("Round 1 [Aug 9,10]"; 47 em 1996/97 e 104 em 1997/98) ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação (D-228). Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para depois).
+- Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98: o ogol não tem os jogos, e a RSSSF só tem as rodadas da IA, quase sempre sem o dia do jogo. Os 152 jogos das rodadas que a RSSSF dá em dois dias ("Round 1 [Aug 9,10]"; 48 em 1996/97 e 104 em 1997/98) ficam sem data, com "data entre 9 e 10/08 (a página dá só o intervalo)" (D-228, o texto do módulo comum). O Mladost Lučani x Obilić de 1997/98 fica em 11/10/1997, com "data incerta (a página: 11/10?)" (D-246). Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para depois.
 - 1993/94 (a IB: Rudar Pljevlja, Hajduk Kula e Jastrebac) e 1997/98 (a IB): a matriz não fecha com as tabelas e a RSSSF não tem as rodadas da IB para conferir.
 - Fora do escopo (decisão do Guilherme, 22/12/2026): a liga iugoslava de 1923 a 1991/92 (a competição seguinte, yug-1), as barragens com a 2ª divisão e 2026/27.
 
@@ -164,6 +170,7 @@ Registradas em `coleta/srb-1/importar.py`; cada uma também aparece no relatóri
 - Base: o ogol em 1999/00 e desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF (voto); nos outros anos, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (1995/96 a 2002/03: casar_rsssf). 2 pontos até 1994/95, 3 desde 1995/96.
 - Formato IA/IB de 1993/94 a 1997/98 (liga_ia_ib): as duas ligas são a 1ª divisão; até 1995/96, outono e primavera, com o bônus (em 1993/94, o da "Final table"). 1998/99 parado pela OTAN, com o Partizan declarado campeão. Metade dos pontos nos grupos finais de 2015/16 a 2018/19.
 - ogol corrigido: 3 datas da 30ª rodada (2015/16 e 2018/19) e 2 placares do play-off de 2015/16; o clube de 2 jogos (Železnik 2004/05, Budućnost Banatski Dvor 2005/06, Vojvodina num jogo de 2004/05); o 2-2 "adiado" de 2024/25. Não caíram: Priština 1998/99, Železnik 2004/05, os montenegrinos e o Budućnost Banatski Dvor em 2005/06, Mladost Apatin 2006/07 e Hajduk Kula 2012/13.
+- Parecer de 26/12/2026 (D-18). Não caíram o Radnički Beograd em 2004/05 (desistiu, RSSSF) e o Mladost Lučani em 2007/08 (desistiu por problemas financeiros; o Banat, 11º, ficou com a vaga e está como "rebaixado em campo, readmitido"). O "?" do placar na nota da RSSSF ("[4-1?]") não tira mais a data da rodada. O Kolubara de 2022/23 continua rebaixado (punição da federação).
 
 ## 10. Arquivos
 

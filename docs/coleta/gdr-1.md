@@ -11,7 +11,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 - Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949;
 - ogol ("Liga da Rep. Democrática Alemã"): jogos só de 1984/85 a 1990/91, com rodada e placar e sem data; servem só para os nomes dos clubes no ogol (`nomes_fonte` do `clubes.csv`, de onde saem os escudos; CL4-036) e conferem os jogos da RSSSF. Antes de 1984/85 o ogol só traz o campeão de cada edição.
 
-**Regras:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), marcado `awd`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da tabela da RSSSF (sem ela, a da Wikipédia).
+**Regras:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), marcado `awd`; o W.O. que só a nota da RSSSF diz ("awarded; abandoned ...", 1990/91 Chemie Leipzig 0:2 Carl Zeiss Jena) também (fora_de_campo.py, parecer de 26/12/2026). Nomes de época (D-03): o nome da tabela da Wikipédia em cada temporada, pela regra comum (epocas.py), sem contar a sigla da RDA (BSG, SC, ZSG...), vai no `nomes_fonte` como `epoca:`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da tabela da RSSSF (sem ela, a da Wikipédia).
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (saldo de gols em 40, média de gols em 1, confronto direto em 1).
 
@@ -81,6 +81,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 - tabela publicada (Wikipédia) x jogos — Rot-Weiß Erfurt tabela [26, 15, 5, 6, 58, 30, 35] jogos [26, 15, 5, 6, 57, 30, 35]
 - tabela publicada (Wikipédia) x jogos — Franz Mehring Marga tabela [26, 13, 5, 8, 49, 48, 31] jogos [26, 13, 5, 8, 49, 47, 31]
 - placar diferente na matriz da Wikipédia — Rot-Weiß Erfurt x Franz Mehring Marga: RSSSF 0-0; Wikipédia 1-0
+- Franz Mehring Marga: não caiu: a BSG "Franz Mehring" Marga passou a se chamar BSG Aktivist Brieske-Ost em 1950 e jogou a Oberliga de 1950/51 (Wikipédia de, "FSV Glückauf Brieske-Senftenberg": "1949 ... in Betriebssportgemeinschaft (BSG) 'Franz Mehring' Marga und ab 1950 BSG Aktivist Brieske-Ost umbenannt"); no cadastro são dois clubes (pergunta ao Guilherme)
 - SG Friedrichstadt: não caiu: o clube foi dissolvido depois da temporada (GDR1-007)
 - Desempate do rebaixamento: Stahl Altenburg 3-2 Motor Wismar (jogo extra pelo 12º lugar (empatados em pontos); o Motor Wismar caiu); fora da tabela
 
@@ -303,6 +304,7 @@ Gerado por `python coleta/gdr-1/importar.py`. Pacote em `data/coleta/gdr-1/pacot
 - tabela publicada (RSSSF) x jogos — BFC Dynamo tabela [26, 7, 8, 11, 25, 39, 26] jogos [26, 7, 8, 11, 25, 39, 22]
 - ogol (nomes para os escudos, CL4-036): 182 de 182 jogos com a mesma rodada e o mesmo placar da RSSSF; o ogol não traz as datas
 - pontos da tabela da RSSSF diferentes dos jogos sem a outra fonte confirmar: BFC Dynamo 26 (jogos 22); fica 22, sem punição
+- Chemie Leipzig x Carl Zeiss Jena: W.O. pela nota da RSSSF ("awarded; abandoned due riots at 83' (0:1)"), 0-2
 
 ## Identidade dos clubes
 

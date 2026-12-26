@@ -57,14 +57,19 @@ LIMITES: dict[str, list[str]] = {
     ],
     "ita-1": [
         "Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).",
-        "Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 138 jogos sem data: "
-        "124 vêm só do Tabellone (matriz, sem data) e 14 têm a data em branco, \"???\" ou \"a tav.\" no calendário; em "
-        "1927/28 a Wikipédia dá \"11 dic.\" a duas rodadas seguidas do Grupo B (9 clubes com 2 jogos no dia); 36 classificações "
-        "de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que o "
-        "calendário não traz), listadas no relatório. A RSSSF (italhist98-25.html e ital24-29.html, em "
-        "data/coleta/ita-1/rsssf-antigo/) só tem tabelas a partir de 1909/10; o próximo passo seria o Almanacco Illustrato.",
-        "Era antiga: a classificação final de cada edição é montada (campeão do albo d'oro, depois a fase alcançada e a "
-        "posição no grupo); não há classificação oficial além do campeão.",
+        "Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 138 jogos sem "
+        "data: 124 vêm só do Tabellone (matriz, sem data) e 14 têm a data em branco, \"???\" ou \"a tav.\" no "
+        "calendário; em 1927/28 a Wikipédia dá \"11 dic.\" a duas rodadas seguidas do Grupo B (9 clubes com 2 "
+        "jogos no dia); 36 classificações de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que "
+        "o calendário não traz), listadas no relatório. A RSSSF (italhist98-25.html e ital24-29.html, em "
+        "data/coleta/ita-1/rsssf-antigo/) só tem tabelas a partir de 1909/10; o próximo passo seria o Almanacco "
+        "Illustrato.",
+        "Era antiga: a classificação final de cada edição é montada (campeão do albo d'oro, depois a fase "
+        "alcançada e a posição no grupo); não há classificação oficial além do campeão.",
+        "D-247 nas eras antigas (1898 a 1928/29, 'sem classificação oficial além do campeão'): a ordem segue a "
+        "fase alcançada, depois a seção e a posição no grupo, mesmo com seções de tamanhos diferentes (12 "
+        "temporadas). Não foi trocada pelos pontos por jogo: a estrutura em árvore (Norte e Sul, seções, grupos "
+        "nacionais) não define uma mesma fase. Fica para o Guilherme.",
     ],
     "ger-1": [
         "Autores dos gols: RSSSF (1963/64-1998/99, só os jogos em que a soma fecha, cerca de 97%), ficha do ogol "
@@ -226,8 +231,10 @@ LIMITES: dict[str, list[str]] = {
         "2000/01 a 2003/04, 2013/14, 2018/19 a 2021/22).",
         "Play-off europeu de 2015/16: a tabela da Wikipédia dá 1 gol a menos a AEK (pró) e Panionios (contra) "
         "que os jogos do ogol; sem terceira fonte (a ESPN e o football-data não têm os play-offs), fica o ogol.",
-        "1997/98 e 1999/00: fora dos intervalos da RSSSF, 125 jogos (49 e 76) ficam com o dia do ogol, que põe a "
-        "rodada num dia só, embora o football-data e o engsoccerdata deem outro dia. É pendência, fora da D-228.",
+        "1997/98 e 1999/00: fora dos intervalos da RSSSF, o ogol põe a rodada num dia só e o football-data dá "
+        "outro dia. Em 1999/00, 58 jogos ficam com o dia da RSSSF e do football-data, que concordam (parecer de "
+        "26/12/2026, item 5). Os de 1997/98 (a página não dá datas) e os de 1999/00 sem a RSSSF a favor ficam "
+        "com o dia do ogol.",
         "A hora é a local de Atenas (PE-T1). Vem da ESPN (UTC) e do football-data (horário de Londres), "
         "convertidas. Quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57, 8 "
         "jogos). A hora do ogol (horário de Brasília, convertida) só entra nos jogos sem as outras duas, e só "
@@ -246,10 +253,12 @@ LIMITES: dict[str, list[str]] = {
         "Jogos de acesso e rebaixamento contra clubes da 2ª divisão ficam de fora.",
         "A liga tchecoslovaca (1925-1993) e a do Protetorado (1938/39-1943/44) ficam na competição da "
         "Tchecoslováquia (decisão do Guilherme, 25/11/2026).",
-        "De 1996/97 a 2000/01, 428 jogos ficam sem data (D-228): a página da RSSSF dá só o intervalo da rodada "
-        "(\"Round 21 [Mar 25,26,28]\", \"[Nov 20,21]\"), e o ogol, a única outra fonte com data, põe todos os "
-        "jogos de cada intervalo num dia só, o da rodada (como na CZE1-002). A observação traz \"data entre ... "
-        "(a página dá só o intervalo)\" e o dia que o ogol dá.",
+        "De 1996/97 a 2000/01, 428 jogos estão sob um intervalo de datas na página da RSSSF (\"Round 21 [Mar "
+        "25,26,28]\", \"[Nov 20,21]\"). Pela D-245 (26/12/2026, que revê a PE-58), eles ficam com o dia do ogol, "
+        "que cai dentro do intervalo, com \"data entre ... (a página dá só o intervalo; dia do ogol)\" na "
+        "observação. O ogol põe os jogos de cada intervalo num dia só, o da rodada (como na CZE1-002), então o "
+        "dia de cada jogo pode ser outro dentro do intervalo. O transfermarkt, que dá o dia de cada jogo, não "
+        "foi baixado para essas temporadas.",
     ],
     "tch-1": [
         "Sem datas, rodadas, autores dos gols, cartões e público: a base é a matriz da Wikipédia (en); o ogol, a ESPN e o "
@@ -307,9 +316,11 @@ LIMITES: dict[str, list[str]] = {
         "A hora é a local de Copenhague (PE-T1): pela ESPN desde 2006/07 e pelo ogol (no horário de Brasília, "
         "convertida) desde 1991; não há hora antes de 1991, e 2004/05 fica com 127 de 198, porque o ogol dá a "
         "marca de hora desconhecida.",
-        "1997/98: 60 jogos sem data (D-228). A RSSSF dá só o intervalo da rodada (\"Round 5 [Aug 22,24]\"), e o "
-        "ogol, a única fonte com data nessa temporada, põe os jogos desses 10 intervalos num dia só, o da "
-        "rodada. A observação traz \"data entre ... (a página dá só o intervalo)\".",
+        "1997/98: 120 jogos estão sob o intervalo da rodada na RSSSF (\"Round 5 [Aug 22-24]\"). Pela D-245 "
+        "(26/12/2026, que revê a PE-58), 116 ficam com o dia do ogol dentro do intervalo, com \"data entre ... "
+        "(a página dá só o intervalo; dia do ogol)\". Em 10 intervalos o ogol põe os jogos num dia só, o da "
+        "rodada: são 60 jogos que antes ficavam sem data, e o dia de cada um pode ser outro dentro do intervalo. "
+        "Os 4 adiados ficam com o dia do ogol, fora do intervalo, com aviso.",
     ],
     "cyp-1": [
         "Sem autores dos gols e cartões: nenhuma fonte em lote cobre Chipre (sem ESPN e sem football-data). Sem "
@@ -334,20 +345,22 @@ LIMITES: dict[str, list[str]] = {
         "A hora é a local de Zurique (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde "
         "1970/71; até 1969/70 o ogol já dá a hora local e ela fica como vem. De 1933/34 a 1967/68 só um terço "
         "dos jogos tem hora, porque o ogol põe 00:00, 23:00 ou 01:00 (a marca de hora desconhecida) nos outros.",
-        "Intervalo de datas (D-228): na 1ª divisão, a RSSSF dá só o intervalo numa rodada, a 24ª de 1968/69 "
-        "(\"[May 17-18]\"); os 7 jogos vêm do ogol, com o dia exato, todos dentro do intervalo. Nas páginas "
-        "lidas jogo a jogo (até 1932/33) não há nenhum.",
+        "Intervalo de datas (D-228, D-245): na 1ª divisão, a RSSSF dá só o intervalo numa rodada, a 24ª de "
+        "1968/69 (\"[May 17-18]\"). Os 7 jogos vêm do ogol, com o dia dele, todos dentro do intervalo, e levam "
+        "\"data entre 17 e 18/05 (a página dá só o intervalo; dia do ogol)\" (D-245). Nas páginas lidas jogo a "
+        "jogo (até 1932/33) não há nenhum.",
     ],
     "aut-1": [
         "Autores dos gols e cartões só onde a ESPN cobre.",
         "De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de "
         "campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o "
         "placar de campo na observação.",
-        "Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 235 datas do ogol "
+        "Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF). Cerca de 235 datas do ogol "
         "diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª "
         "fonte. Nas rodadas em que a RSSSF dá só o intervalo de datas (\"Round 9 [Sep 14,15]\"; 159 jogos de "
-        "1996/97 e 1997/98), fica o dia exato do ogol (D-228); o único fora do intervalo (Admira Wacker x VÖEST "
-        "Linz, W.O. de 1996/97, em 11/03/1997 pelo ogol, 8 e 9/03 pela RSSSF) leva a observação.",
+        "1996/97 e 1997/98), fica o dia do ogol. Os 158 que caem dentro do intervalo levam \"data entre ... (a "
+        "página dá só o intervalo; dia do ogol)\" (D-245, 26/12/2026). O único fora do intervalo (Admira Wacker "
+        "x VÖEST Linz, W.O. de 1996/97: 11/03/1997 pelo ogol, 8 e 9/03 pela RSSSF) leva a observação.",
         "Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a "
         "1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).",
         "A hora é a local de Viena (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde "
@@ -433,16 +446,23 @@ LIMITES: dict[str, list[str]] = {
         "as barragens com a 2ª divisão.",
     ],
     "rus-1": [
-        "Sem hora antes de 2005: o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201 ele dá "
-        "a meia-noite do dia vista de Brasília, a hora que põe quando não tem a hora, e o jogo fica sem hora); a "
-        "RSSSF só dá a data. Sem autores dos gols e sem cartões antes de 2007: a ESPN não tem a liga. A RSSSF traz "
-        "os autores com o minuto em todas as rodadas desde 1992, fonte possível para depois, com um leitor "
-        "próprio.",
-        "Datas até 2006: 314 jogos têm a data do ogol a um dia da data da RSSSF e ficam com a do ogol, porque não há "
-        "3ª fonte. Com 2 dias ou mais de diferença, fica a da RSSSF (179 jogos remarcados). Tabelas: 5 têm erro de "
-        "digitação (RSSSF em 1995; Wikipédia em 2005, 2006, 2011/12 e 2018/19), e a outra tabela fecha com os jogos.",
-        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga soviética (1936 a 1991, competição à parte), as "
-        "barragens com a 2ª divisão, o torneio por 3 vagas de 1993 e 2026/27.",
+        "Sem hora antes de 2005: o ogol não a tem antes de 2004 e, em 2004, só em 39 jogos (nos outros 201 ele "
+        "dá a meia-noite do dia vista de Brasília, a hora que põe quando não tem a hora, e o jogo fica sem "
+        "hora); a RSSSF só dá a data. Sem autores dos gols e sem cartões antes de 2007: a ESPN não tem a liga. A "
+        "RSSSF traz os autores com o minuto em todas as rodadas desde 1992, fonte possível para depois, com um "
+        "leitor próprio.",
+        "Datas até 2006: o ogol dá muitas vezes o dia da rodada; o calendário do transfermarkt (1992 a 2006; "
+        "3.735 de 3.842 jogos casados pelo par e pelo placar) é a 3ª fonte: 501 jogos ficam com o dia em que o "
+        "transfermarkt e a RSSSF concordam (334 datas mudaram em 26/12/2026; os outros 167 já tinham a data da "
+        "RSSSF, de jogo remarcado). Em 1992 o transfermarkt só tem 180 dos 284 jogos: 11 ficam com a data da "
+        "RSSSF sozinha (a 2 dias ou mais da do ogol) e 10, mais 1 de 2002, com a do ogol a um dia da da RSSSF, "
+        "sem 3ª fonte. Tabelas: 5 têm erro de digitação (RSSSF em 1995; Wikipédia em 2005, 2006, 2011/12 e "
+        "2018/19), e a outra tabela fecha com os jogos.",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga soviética (1936 a 1991, competição à parte), "
+        "as barragens com a 2ª divisão, o torneio por 3 vagas de 1993 e 2026/27.",
+        "2010, Lokomotiv x Anzhi (10/07 e 31/10): o mando fica o da RSSSF e das matrizes da Wikipédia en e ru "
+        "(`CORRIGE_MANDO`); o ogol, a ESPN e o transfermarkt dão o contrário (3 fontes contra 3), sem uma 4ª "
+        "fonte consultável (RUS1-009).",
     ],
     "isl-1": [
         "Sem datas de 1912 a 1954 (a RSSSF só tem as tabelas e a Wikipédia, a matriz), fora os desempates com ficha e"
@@ -489,20 +509,32 @@ LIMITES: dict[str, list[str]] = {
         "depois a do ogol. 110 jogos ficaram com a hora da ESPN ou do football-data no lugar da do ogol.",
     ],
     "arm-1": [
-        "Sem datas de 1992 a 1998: o ogol só tem os jogos desde 2007, e a RSSSF tem só matrizes até 1995/96 e rodadas"
-        " sem o dia de 1996/97 a 1998 (apenas 4 datas em 1996/97). De 1992 a 1995/96 também não há rodadas. Sem "
-        "autores dos gols nem cartões: a ESPN e o football-data não têm a liga. A RSSSF traz os autores em 2000, de "
-        "2002 a 2010 e desde 2022/23, fonte possível para depois.",
-        "1998: os jogos da matriz da Wikipédia (e os das rodadas da RSSSF) não fecham com as tabelas publicadas da 1ª"
-        " fase. A Wikipédia e a RSSSF concordam entre si, e há três jogos que a RSSSF dá só como \"home win\"/\"away "
-        "win\". A classificação final usa os números publicados dos grupos finais. O mesmo vale para 1995 (um gol de "
-        "diferença em 2 clubes). Em 1992, a diferença é pequena nas tabelas dos grupos, e a classificação usa as "
-        "tabelas publicadas dos grupos finais. 2011: as duas tabelas dão 2 gols a mais num jogo Gandzasar x Shirak "
-        "que o ogol e a matriz não têm. Fica o placar dos jogos.",
-        "W.O. do clube que saiu no meio da temporada (Ulisses em 2015/16, FC Yerevan em 2019/20, Lori em 2020/21): o "
-        "jogo não houve. Fica sem data, e a data marcada no ogol vai para a observação.",
-        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga da RSS da Armênia (1936 a 1991), as barragens com "
-        "a 2ª divisão e 2026/27.",
+        "Sem datas de 1992 a 1998: o ogol só tem os jogos desde 2007, e o transfermarkt também (em 2007, só 24 "
+        "jogos). A RSSSF tem só matrizes até 1995/96 e rodadas quase sem o dia de 1996/97 a 1998 (13 datas em "
+        "1996/97, nenhuma em 1997 e 1998). De 1992 a 1995/96 também não há rodadas. Nenhuma página da RSSSF da "
+        "Armênia dá intervalo de dias ou dia com '?' (D-228 e D-246 sem caso). Sem autores dos gols nem cartões: "
+        "a ESPN e o football-data não têm a liga. A RSSSF traz os autores em 2000, de 2002 a 2010 e desde "
+        "2022/23, fonte possível para depois.",
+        "1998: os jogos da matriz da Wikipédia (e os das rodadas da RSSSF) não fecham com as tabelas publicadas "
+        "da 1ª fase, e a RSSSF dá rodadas 'without goals'. A matriz en, a ru e as rodadas da RSSSF trocam o "
+        "mando de pares inteiros (Ararat x Pyunik, Araks x Dvin), sem que duas fontes concordem nos dois jogos "
+        "do par: fica a matriz en. O Ararat 5-0 Aragats (RSSSF e ru; a en dá 3-0) fecha as tabelas dos grupos "
+        "finais (ARM1-011). A classificação final usa os números publicados dos grupos finais. O mesmo vale para "
+        "1995 (um gol de diferença em 2 clubes; nos 5 jogos em que a ru difere, a matriz da RSSSF dá o placar da "
+        "en) e para 1992 (diferença pequena nas tabelas dos grupos).",
+        "W.O. do clube que saiu no meio da temporada (Ulisses em 2015/16, FC Yerevan em 2019/20, Lori em "
+        "2020/21): o jogo não houve. Fica sem data, e a data marcada no ogol vai para a observação.",
+        "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga da RSS da Armênia (1936 a 1991), as barragens "
+        "com a 2ª divisão e 2026/27.",
+        "Fontes que divergem e ficam como estão. 2020/21: a RSSSF põe o Lori (excluído) em último; a Wikipédia "
+        "en e a ru o põem em 8º pelos pontos, acima do Shirak, e fica a en. 2023/24: a RSSSF e o transfermarkt "
+        "dão West Armenia 1-1 Ararat-Armenia (28/02/2024) em casa do West Armenia, o que daria a ele 3 mandos "
+        "contra 1 no par; o ogol e a matriz da Wikipédia põem o jogo no Ararat-Armenia, e fica o ogol. 2025/26: "
+        "a RSSSF dá BKMA 0-3 Urartu (20/03/2026) como 'Technical result. Originally 0-1'; o ogol, a matriz e a "
+        "tabela da Wikipédia en dão o 0-1, que fica (o vencedor é o mesmo).",
+        "Artilheiro de 2025/26 (ARM1-008): Bruno Michel (Urartu) nas três fontes, mas com 17 gols na RSSSF, 18 "
+        "no transfermarkt e 19 na Wikipédia ru. Nenhuma dupla confere o número (D-75). Fica o 17 da RSSSF até a "
+        "decisão do Guilherme. O 23 de 2023/24 (Miranyan) tem duas fontes, a RSSSF e o transfermarkt.",
     ],
     "lva-1": [
         "De 1922 a 1939/40 entram as tabelas finais da Wikipédia, que copiam a lethist.html da RSSSF e foram "
@@ -532,12 +564,13 @@ LIMITES: dict[str, list[str]] = {
     ],
     "bih-1": [
         "Sem datas na liga de 1997/98 e 1998/99: o ogol não tem os jogos antes de 2002/03, e a RSSSF dá as "
-        "rodadas sem data. Também ficam sem data 13 jogos de 2000/01 e a rodada preliminar de 1994/95. Pela "
-        "D-228 (25/12/2026), mais 20 jogos ficam sem data, os das rodadas 24 e 29 de 2002/03: a RSSSF dá só "
-        "\"[Mar 15,16]\" e \"[Apr 19,20]\", e o ogol e o transfermarkt põem os 10 jogos de cada intervalo no 1º "
-        "dia, o da rodada. Esses 20 e os 11 da 41ª rodada de 2000/01 (\"[Jun 9,10]\") levam \"data entre ... (a "
-        "página dá só o intervalo)\" na observação. Sem autores dos gols e cartões: a ESPN e o football-data não "
-        "têm a liga, e só as fichas do play-off de 1997/98 e 1999/00 trazem autores.",
+        "rodadas sem data. Também ficam sem data 12 jogos de 2000/01 e a rodada preliminar de 1994/95. Os 11 "
+        "jogos da 41ª rodada de 2000/01 (\"[Jun 9,10]\") levam \"data entre ... (a página dá só o intervalo)\" "
+        "(D-228). Nas rodadas 24 e 29 de 2002/03 (\"[Mar 15,16]\" e \"[Apr 19,20]\"), os 20 jogos ficam com o "
+        "dia do ogol (1º dia do intervalo), com \"(...; dia do ogol)\" (D-245, 26/12/2026). O Jedinstvo x "
+        "Đerzelez de 2000/01 fica em 20/09/2000, com \"data incerta (a página: 20/09?)\" (D-246). Sem autores "
+        "dos gols e cartões: a ESPN e o football-data não têm a liga, e só as fichas do play-off de 1997/98 e "
+        "1999/00 trazem autores.",
         "1995/96: a matriz da Wikipédia e as rodadas da RSSSF dão os mesmos placares, mas não fecham com as "
         "tabelas publicadas (iguais entre si) nos gols de 7 clubes; ficam os números publicados. 1994/95: a "
         "RSSSF inverte o mando de 17 jogos e dá outro placar a Natron x Sloboda (3-1 para o Sloboda, contra 3-4 "
@@ -557,11 +590,12 @@ LIMITES: dict[str, list[str]] = {
         "tem artigo). 1996/97, 1999/00 e 2000/01: só a tabela final da RSSSF, sem outra fonte para conferir (e a "
         "14ª rodada de 1999/00); os números de 1996/97 não fecham, como a própria RSSSF anota.",
         "Sem data nas rodadas de mais de um dia de 2001/02 a 2015/16: a RSSSF dá só o intervalo (\"Round 4 [Sep "
-        "13,14]\"), e a Wikipédia não tem datas. Os 383 jogos sob intervalo (2002/03 a 2005/06, 2011/12 e "
-        "2012/13) levam \"data entre ... (a página dá só o intervalo)\" na observação (D-228, 25/12/2026). A "
-        "hora só existe desde 2016/17: é a do ogol, convertida do horário de Brasília para a hora local. Os "
-        "autores dos gols só vêm das rodadas da RSSSF de 2003/04 a 2006/07, e só em parte. Sem cartões: a ESPN e "
-        "o football-data não têm a liga.",
+        "13,14]\"), e a Wikipédia não tem datas. Os 397 jogos sob intervalo (2002/03 a 2005/06, 2011/12 e "
+        "2012/13; 14 deles com \"?\", \"[Nov 8,9?]\") levam \"data entre ... (a página dá só o intervalo)\" "
+        "(D-228). O jogo sob \"[Nov 3?]\" de 2004/05 fica em 03/11/2004, com \"data incerta\" (D-246, "
+        "26/12/2026). A hora só existe desde 2016/17: é a do ogol, convertida do horário de Brasília para a hora "
+        "local. Os autores dos gols só vêm das rodadas da RSSSF de 2003/04 a 2006/07, e só em parte. Sem "
+        "cartões: a ESPN e o football-data não têm a liga.",
         "2010/11: a RSSSF (tabela e rodadas) e a Wikipédia (tabela e matriz) discordam em 3 jogos (Ballkani x "
         "Ferizaj, Liria x Drenica, Ballkani x Trepça), sem 3ª fonte; fica a Wikipédia.",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): 1997/98 (abandonada; a tabela \"Most titles\" do "
@@ -598,26 +632,36 @@ LIMITES: dict[str, list[str]] = {
         "2013 ganha a hora dele.",
     ],
     "kaz-1": [
-        "Sem datas de 1992 a 1999: o ogol não tem os jogos, a matriz da Wikipédia não tem datas e a RSSSF não dá "
-        "o dia. De 1992 a 1996 não há nem as rodadas. 1997 não tem as rodadas 13, 14 e 20, e 1999 só tem as "
-        "rodadas 1 a 11, 31 e 32. Em 2000, 2001, 2004 e 2006 a RSSSF tem só parte das rodadas. Sem hora antes de "
-        "2007; a de depois é a do ogol, convertida do horário de Brasília para a hora local (a de Almaty); 4 jogos "
-        "com a hora que o ogol põe quando não a tem ficam sem hora.",
+        "Datas: de 1992 a 2006 o ogol não tem os jogos e a matriz da Wikipédia não tem datas. A RSSSF dá o dia "
+        "de parte das rodadas desde 1997; de 1992 a 1996 não há nem as rodadas. O transfermarkt (fonte nova, "
+        "parecer de 26/12/2026) dá a data de cerca de 2.100 jogos, casados pelo par e pelo placar. Ficam sem "
+        "data 795 jogos: os da 2ª fase de 1992 e 1993 (o transfermarkt os mistura com a 1ª), os que ele tem com "
+        "o mando invertido (1992 a 1996), os 15 W.O. do Kokshe em 1996 (não houve jogo; a data marcada fica na "
+        "observação) e os que dariam a um clube dois jogos no mesmo dia. Sem hora antes de 2007; a de depois é a "
+        "do ogol, convertida do horário de Brasília para a hora local (a de Almaty). Ficam sem hora 4 jogos com "
+        "a hora que o ogol põe quando não a tem e os jogos com a data do ogol trocada pela do transfermarkt e da "
+        "RSSSF.",
         "Autores dos gols só de 2000 a 2007 e de 2022 a 2026 (rodadas da RSSSF) e nos 3 jogos de ouro (fichas da "
         "Wikipédia). Não há cartões: a ESPN e o football-data não têm a liga. As rodadas de 1997 a 1999 têm os "
         "autores em outro formato (\"Antonov'54\"), que ficou sem leitor. A RSSSF não tem a lista de artilheiros "
-        "da liga.",
-        "Matrizes que não fecham com as tabelas, sem 3ª fonte jogo a jogo: 1996, 1999, 2006 e a 2ª fase de 2002, "
-        "além de um gol em 1992, 1994 e 1998. Nesses clubes, a classificação fica com os números publicados. Em "
-        "2011, Aktobe x Astana (10/09) tem 1-0 no ogol e na matriz, mas as duas tabelas contam um empate.",
+        "da liga. Os artilheiros (D-75) vêm da Wikipédia ru (\"Призёры по годам\") e da en de acordo: 37 em 32 "
+        "temporadas. Ficam sem artilheiro 1998 (a ru dá 23 gols ao Litvinenko, a en 14), 2013 (a ru dá o "
+        "artilheiro por dois clubes) e 2026 (a ru ainda não tem).",
+        "Matrizes que não fecham com as tabelas, sem 3ª fonte jogo a jogo: a 2ª fase de 2002 e um gol em 1992, "
+        "1994 e 1998. Nesses clubes, a classificação fica com os números publicados. 1996, 1999 e 2006 fecham "
+        "com 11 placares do transfermarkt (KAZ1-007). Em 2006 sobra o Ekibastuz na tabela da RSSSF (\"6-10-16\", "
+        "erro de digitação). Em 2011, Aktobe x Astana (10/09) fica 1-1 pela matriz da Wikipédia ru, como contam "
+        "as tabelas (KAZ1-009).",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): o campeonato da RSS Cazaque (1936 a 1991), as "
         "barragens com a 1ª Liga e 2027.",
     ],
     "mda-1": [
         "Sem datas de 1992 a 1995/96. O ogol não tem esses jogos. A RSSSF só traz as tabelas até 1994/95 e as "
-        "rodadas sem o dia em 1995/96. De 1992 a 1994/95 não há nem as rodadas. Em 1996/97 e 1997/98, só parte "
-        "das rodadas tem a data. Em 2010/11, 91 jogos ficam sem data: o ogol para em 06/03/2011 e a página da "
-        "RSSSF não tem as rodadas.",
+        "rodadas sem o dia em 1995/96. De 1992 a 1994/95 não há nem as rodadas. Em 1996/97, 1997/98, 1998/99, "
+        "2002/03 e 2003/04, as rodadas que a RSSSF dá com dois dias (\"[Aug 3,4]\") ficam sem data, com a nota "
+        "\"data entre 3 e 4/08 (a página dá só o intervalo)\" (D-228): são 295 jogos. Em 1999/00, 3 jogos com o "
+        "dia marcado \"?\" (\"[Oct 6?]\") ficam com esse dia e a nota \"data incerta\" (D-246). Em 2010/11, 91 "
+        "jogos ficam sem data: o ogol para em 06/03/2011 e a página da RSSSF não tem as rodadas.",
         "Autores dos gols só pelas rodadas da RSSSF, de 1997/98 a 2008/09 e desde 2022/23, e só quando a conta "
         "fecha com o placar. De 2005/06 a 2021/22 os autores vêm sem o minuto ou faltam. Não há cartões: a ESPN "
         "e o football-data não têm a liga.",
@@ -666,12 +710,12 @@ LIMITES: dict[str, list[str]] = {
         "que cai depois da meia-noite local é a hora desconhecida, e o jogo fica sem hora, com aviso na "
         "temporada. Os 4 jogos de 2023/24 com essa hora ficam no dia seguinte, o da RSSSF e do transfermarkt "
         "(CORRIGE_OGOL, 25/12/2026). Os 2 de 2008/09 ficam com a data do ogol, que é também a da RSSSF.",
-        "Intervalo de datas (D-228, 25/12/2026): 143 jogos de 1996/97 a 1998/99 estão sob intervalo nas rodadas "
-        "da RSSSF (\"Round 2 [Sep 20,21]\"). Ficam sem data, com \"data entre ... (a página dá só o "
-        "intervalo)\", 95 deles: os 8 de 1996/97, sem outra fonte, e 87 de 1997/98 e 1998/99, em rodadas em que "
-        "o ogol põe todos os jogos do intervalo num dia só, o da rodada. Os outros 48, de 1998/99, ficam com a "
-        "data do ogol, que dá dias diferentes no intervalo; 24 deles caem fora do intervalo, quase sempre 1 dia "
-        "antes, e a observação diz.",
+        "Intervalo de datas (D-228 e D-245, 26/12/2026): 143 jogos de 1996/97 a 1998/99 estão sob intervalo nas "
+        "rodadas da RSSSF (\"Round 2 [Sep 20,21]\"). 96 ficam com o dia do ogol dentro do intervalo, com \"(...; "
+        "dia do ogol)\": os 72 de 1997/98, que até 25/12 (PE-58) ficavam sem data, e 24 de 1998/99. 23 ficam sem "
+        "data: os 8 de 1996/97, sem outra fonte, e 15 de 1998/99 em que o ogol põe a rodada toda num dia fora do "
+        "intervalo. Os outros 24 de 1998/99 ficam com o dia do ogol fora do intervalo, quase sempre 1 dia antes, "
+        "porque ele dá dias diferentes na rodada; a observação diz.",
     ],
     "mkd-1": [
         "Sem datas nem rodadas de 1992/93 a 1996/97: o ogol vem vazio até 2004/05, a RSSSF só tem a tabela final "
@@ -694,10 +738,15 @@ LIMITES: dict[str, list[str]] = {
         "G.P. e do Sloga Jugomagnat) ficam fora, como na tabela oficial.",
     ],
     "blr-1": [
-        "Sem datas de 1992 a 1998: o ogol não tem esses jogos (as edições vêm vazias), a matriz da Wikipédia não "
-        "tem datas e a RSSSF não dá o dia de 1992 a 1996 (de 1992 a 1994/95, nem as rodadas); em 1997 só vem a "
-        "faixa de dias de cada rodada, e a data fica só nas rodadas de um dia, e em 1998 só parte das rodadas "
-        "tem a data.",
+        "Datas de 1992 a 1998 pelo transfermarkt (revisão de 26/12/2026, BLR1-002): o ogol não tem esses jogos, "
+        "a matriz da Wikipédia não tem datas e a RSSSF não dá o dia de 1992 a 1996. De 1992 a 1996 e nas rodadas "
+        "de 1998 sem data, a data é de uma fonte só (o transfermarkt, com a nota). Nas rodadas de 1997 e 1998 em "
+        "que a RSSSF dá só o intervalo de dias, fica o dia do transfermarkt dentro do intervalo (D-245). Sem "
+        "data: os 240 jogos de 1994/95 (o transfermarkt não tem a temporada); 19 jogos de intervalo em que o "
+        "transfermarkt dá o dia fora dele ou a rodada toda num dia só (D-228, com a nota 'data entre ...'); o "
+        "1992 Starye Dorogi 2-0 Rechitsa (0-0 no transfermarkt, placar que não fecha com as tabelas); o 1998 "
+        "Dynamo Brest x Torpedo Mogilev (a data do transfermarkt daria dois jogos no mesmo dia); e os W.O. sem "
+        "jogo (o outono de 1995, 2019 e 2021), com a data marcada na observação.",
         "Autores dos gols só pelas rodadas da RSSSF (1997, 1999 a 2006, as 7 primeiras rodadas de 2007 e desde "
         "2018) e pelas fichas dos dois desempates, e só quando a conta fecha com o placar; de 1992 a 1996, em "
         "1998, no resto de 2007 e de 2008 a 2017 a RSSSF não os traz. Não há cartões: a ESPN e o football-data "
@@ -711,8 +760,20 @@ LIMITES: dict[str, list[str]] = {
         "barragens com a 1ª Liga e 2027. Os jogos anulados do Dinamo-93 Minsk em 1998 ficam fora, como na tabela "
         "oficial.",
         "Sem hora de 1999 a 2004 e em metade de 2005: a hora que o ogol dá (19:00 de Brasília) cai depois da "
-        "meia-noite em Minsk, é a do jogo sem horário, e fica sem hora. Desde 2005, a hora é a do ogol convertida "
-        "para a de Minsk.",
+        "meia-noite em Minsk, é a do jogo sem horário, e fica sem hora. Desde 2005, a hora é a do ogol "
+        "convertida para a de Minsk, menos nos 74 jogos em que a data passou a ser a do transfermarkt e da RSSSF "
+        "(revisão de 26/12/2026): a hora do ogol é a do dia errado (em 2025, 18:00 de sexta para a rodada toda) "
+        "e sai.",
+        "Artilheiros só com duas fontes que se conferem (D-75): a lista da RSSSF (witrtops), o quadro da "
+        "Wikipédia ru e, em 1992/93, 1999 e 2026, a lista do transfermarkt. Em 1999 ficam os 22 gols de "
+        "Stripeikis (ru e transfermarkt; a RSSSF dá 21). Em 1992/93 entra também Romashchenko (19, ru e "
+        "transfermarkt; a RSSSF dá só Baranovsky), com o primeiro dos dois clubes da temporada (o Vedrich, chave "
+        "Rechitsa). 2026 vem da página da temporada da RSSSF (witr2026) e do transfermarkt (Timofey Simanenka, "
+        "15).",
+        "2006, Partizan x Neman (BLR1-006): o ogol e a matriz da Wikipédia (en) dão Partizan 3-0 Neman (28/05) e "
+        "Neman 2-0 Partizan (16/09); o transfermarkt e a RSSSF dão Partizan 0-2 Neman (28/05) e Neman 0-3 "
+        "Partizan (17/09). São duas fontes contra duas, e a Wikipédia ru não tem a matriz: fica o ogol. A tabela "
+        "não muda com nenhum dos dois lados.",
     ],
     "ltu-1": [
         "De 1922 a 1938/39 só há as tabelas finais da litohist.html da RSSSF, conferidas com as da Wikipédia, "
@@ -768,18 +829,24 @@ LIMITES: dict[str, list[str]] = {
         "Wikipédia (para a RSSSF, a 1ª liga é de 1907, e antes havia só a Merchants Cup, uma copa); 1915/16, "
         "1941/42 a 1944/45 e 1977/78, sem competição; 2019/20, anulada pela covid; as barragens com a 2ª "
         "divisão; e 2026/27.",
+        "D-246 (26/12/2026): os 2 jogos com o dia marcado '?' na RSSSF (Glacis United x Manchester 62, '[Apr "
+        "19?]' de 2000/01; Manchester 62 x St Joseph's, '[Dec 22?]' de 2009/10) ficam com o dia, com 'data "
+        "incerta (a página: 19/04?)'. Os '[May ?]' de 2000/01 e de 2013/14 não dão o dia e continuam sem data. O "
+        "Rock Wolves de 2001/02 (6º de 8, sem a zona na página nem o motivo da saída) fica como rebaixado, pela "
+        "ausência na temporada seguinte.",
     ],
     "and-1": [
         "Ficam sem data 49 jogos de 1996/97, das rodadas a que a RSSSF não dá a data, e 56 de 1997/98, porque a "
-        "RSSSF só tem as rodadas 12 a 22. Pela D-228, 6 jogos de 1996/97 (\"Round 5 [Dec 17-20]\") levam \"data "
-        "entre 17 e 20/12 (a página dá só o intervalo)\". Pela PE-61 (Guilherme, 26/12/2026), os 6 jogos da "
-        "rodada 12 de 1996/97 (\"Round 12 [Mar 9 or 16]\", uma das duas datas) levam \"data 09/03 ou 16/03 (a "
-        "página dá as duas)\". A hora só existe nos jogos do ogol, desde 2008/09 (em 2008/09 e 2009/10, só na 1ª "
-        "fase), convertida do horário de Brasília para o de Andorra; 6 jogos de 2012/13 e 2013/14 ficam sem "
-        "hora, porque a do ogol cai depois da meia-noite local. Não há autores dos gols nem cartões: a RSSSF não "
-        "os traz na liga, a ESPN e o football-data não têm a liga, e as fichas do ogol são parciais. Os "
-        "artilheiros (ajuste de 25/12/2026) existem em 22 temporadas, pelo voto das fontes. Ficam sem artilheiro "
-        "as 10 que nenhuma fonte traz: 1994/95, 1995/96, 1998/99 a 2002/03, 2004/05, 2005/06 e 2007/08.",
+        "RSSSF só tem as rodadas 12 a 22. Pela D-228, 6 jogos de 1996/97 ('Round 5 [Dec 17-20]') levam 'data "
+        "entre 17 e 20/12 (a página dá só o intervalo)'. Pela PE-61 (Guilherme, 26/12/2026), os 6 jogos da "
+        "rodada 12 de 1996/97 ('Round 12 [Mar 9 or 16]', uma das duas datas) levam 'data 9 ou 16/03 (a página dá "
+        "as duas)', no texto do módulo comum (intervalos.py). A hora só existe nos jogos do ogol, desde 2008/09 "
+        "(em 2008/09 e 2009/10, só na 1ª fase), convertida do horário de Brasília para o de Andorra; 6 jogos de "
+        "2012/13 e 2013/14 ficam sem hora, porque a do ogol cai depois da meia-noite local. Não há autores dos "
+        "gols nem cartões: a RSSSF não os traz na liga, a ESPN e o football-data não têm a liga, e as fichas do "
+        "ogol são parciais. Os artilheiros (ajuste de 25/12/2026) existem em 22 temporadas, pelo voto das "
+        "fontes. Ficam sem artilheiro as 10 que nenhuma fonte traz: 1994/95, 1995/96, 1998/99 a 2002/03, "
+        "2004/05, 2005/06 e 2007/08.",
         "1994/95 tem só o campeão e 1995/96 só a tabela final: nenhuma fonte tem os jogos dessas duas edições. "
         "Em 1995/96, a RSSSF dá 25 pontos ao Aldosa (Montanbaldosa), 3 a menos que as 9 vitórias e o empate, sem "
         "dar o motivo; fica o número da RSSSF.",
@@ -816,12 +883,13 @@ LIMITES: dict[str, list[str]] = {
         "desempate de 1993/94 e em parte das rodadas de 1997/98 (RSSSF): a matriz da Wikipédia e as tabelas de "
         "resultados da RSSSF não as têm, e o ogol vem vazio antes de 1999. Os 22 jogos das 6 rodadas de 1997/98 "
         "que a RSSSF dá só como intervalo de dias ficam sem data, com 'data entre ... (a página dá só o "
-        "intervalo)' (D-228). A 9ª rodada da primavera de 1998 ('[Jun 7,8?]') fica sem data e sem a nota, porque "
-        "nem o intervalo é certo. Em 1992, a RSSSF só dá a tabela de resultados, com cada jogo dos dois lados: o "
-        "mandante do pacote é o clube da linha de cima, e o mando real não está nas fontes. Sem cartões (a ESPN "
-        "e o football-data não têm a liga). Autores dos gols: só no mata-mata (Wikipédia em estoniano), no "
-        "desempate de 1993/94 e nas rodadas da RSSSF de 1997/98 a 2007, 2022 e 2026; a RSSSF não os tem de 1992 "
-        "a 1996/97, de 2008 a 2021 e de 2023 a 2025.",
+        "intervalo)' (D-228). Os 3 jogos da 9ª rodada da primavera de 1998 ('[Jun 7,8?]') também ficam sem data, "
+        "com 'data entre 7 e 8/06 (a página dá só o intervalo, com \"?\")'. O Narva Trans x TVMK de '[Jun 10?]' "
+        "fica com o dia, com 'data incerta (a página: 10/06?)' (D-246, 26/12/2026). Em 1992, a RSSSF só dá a "
+        "tabela de resultados, com cada jogo dos dois lados: o mandante do pacote é o clube da linha de cima, e "
+        "o mando real não está nas fontes. Sem cartões (a ESPN e o football-data não têm a liga). Autores dos "
+        "gols: só no mata-mata (Wikipédia em estoniano), no desempate de 1993/94 e nas rodadas da RSSSF de "
+        "1997/98 a 2007, 2022 e 2026; a RSSSF não os tem de 1992 a 1996/97, de 2008 a 2021 e de 2023 a 2025.",
         "Em 1932, a matriz da Wikipédia dá um gol a menos ao Narva THK e um gol sofrido a menos ao Puhkekodu que "
         "as duas tabelas: a classificação fica com os números publicados. Em 2025, o ogol dá dois jogos do Flora "
         "e do Paide em 21/06, e a RSSSF desse ano não tem as rodadas para dizer qual data está errada. A ordem "
@@ -840,19 +908,27 @@ LIMITES: dict[str, list[str]] = {
         "Sem datas de 1990 a 1994/95 nem em 1997/98. Antes de 2005/06 o ogol não tem os jogos: as edições de "
         "1991 a 2004/05 vêm vazias, e não há 1990 nem 2016. A matriz da Wikipédia não tem datas, e a RSSSF só "
         "tem as matrizes até 1994/95 e as rodadas sem os dias em 1997/98. De 1995/96 a 2004/05 e em 2016, a data "
-        "é a da rodada ou a do jogo na RSSSF, só em parte dos jogos de 1996/97 e de 1998/99 a 2000/01. A hora é a "
-        "do ogol, convertida do horário de Brasília para o de Tbilisi, e a das fichas da Wikipédia nos play-offs "
-        "de 2016. Em 2005/06, a hora do ogol cai depois da meia-noite local, é a do jogo sem horário, e fica sem "
-        "hora (só 2 jogos a têm). Na prática, a hora existe desde 2006/07.",
+        "é a da rodada ou a do jogo na RSSSF, só em parte dos jogos de 1996/97 e de 1998/99 a 2000/01. Quando a "
+        "rodada dá só o intervalo (\"[Aug 14-16]\"), o jogo fica sem data, com \"data entre ... (a página dá só "
+        "o intervalo)\" (D-228: 159 jogos, 16 em 1996/97, 78 em 1998/99, 62 em 1999/2000 e 3 em 2000/01). O dia "
+        "marcado com \"?\" fica, com \"data incerta\" (D-246: 1 jogo em 1999/2000). Desde 2017, quando o "
+        "transfermarkt e a RSSSF concordam num dia diferente do do ogol (o ogol dá a data da rodada), fica o "
+        "deles, sem a hora (13 jogos de 2017, 2018, 2019 e 2025: GEO1-001). A hora é a do ogol, convertida do "
+        "horário de Brasília para o de Tbilisi, e a das fichas da Wikipédia nos play-offs de 2016. Em 2005/06, a "
+        "hora do ogol cai depois da meia-noite local, é a do jogo sem horário, e fica sem hora (só 2 jogos a "
+        "têm). Na prática, a hora existe desde 2006/07.",
         "Autores dos gols só onde a RSSSF os traz e a conta fecha com o placar: de 1999/2000 a 2005/06 (em parte "
         "em 2000/01 e 2003/04) e de 2022 a 2026 (metade em 2024). Também há os do desempate de 2003/04 e dos "
         "play-offs de 2016, pelas fichas da Wikipédia. De 2006/07 a 2021 quase não há autores. Não há cartões, "
         "porque a ESPN e o football-data não têm a liga, e a RSSSF não tem a lista de artilheiros da liga.",
-        "De 1990 a 1993/94, a matriz da RSSSF põe 433 jogos no campo do outro clube em relação à da Wikipédia (o "
-        "mesmo placar visto do outro lado). As tabelas não decidem e não há outra fonte jogo a jogo, então fica "
-        "o mando da Wikipédia, que nessas temporadas cita o globalsportsarchive. Em 1990 (o Iveria Khashuri, por "
-        "um gol) e em 1992/93 (6 clubes, nos gols), a matriz não fecha com as tabelas, que concordam entre si, e "
-        "a classificação fica com os números publicados nesses clubes. Nas outras divergências (1994/95, "
+        "De 1990 a 1993/94, a matriz da Wikipédia en (que cita o globalsportsarchive) e a da RSSSF divergem no "
+        "mando de centenas de jogos (o mesmo placar no campo do outro clube). A matriz da Wikipédia ru dá sempre "
+        "o mesmo que a RSSSF. Nos 206 pares em que as duas põem os dois jogos no campo do outro clube, fica o "
+        "mando delas, e as tabelas não mudam (2 contra 1, GEO1-003). São 412 jogos: 82 em 1990, 180 em 1991/92, "
+        "124 em 1992/93 e 26 em 1993/94. Em 1991 (turno único) a ru só dá o triângulo da matriz, sem o mando, e "
+        "fica o da en. A RSSSF e a ru podem ter a mesma origem. Em 1990 (o Iveria Khashuri, por um gol) e em "
+        "1992/93 (6 clubes, nos gols), a matriz não fecha com as tabelas, que concordam entre si, e a "
+        "classificação fica com os números publicados nesses clubes. Nas outras divergências (1994/95, "
         "1999/2000, 2011/12 e 2014/15), uma das tabelas tem erro de digitação e a outra fecha com os jogos.",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): a liga da RSS da Geórgia (1927 a 1989), as barragens "
         "com a 2ª divisão, o grupo misto de acesso e rebaixamento de 2011/12 e 2027.",
@@ -906,6 +982,10 @@ LIMITES: dict[str, list[str]] = {
         "A de 1990/91, entre o Red Boys e o Jeunesse Wasserbillig, que é da 2ª divisão.",
         "A hora (desde 2006/07, pelo ogol) é a local de Luxemburgo, passada do horário de Brasília (PE-T1); "
         "2006/07 fica sem hora, porque o ogol só tem a meia-noite que marca os jogos sem hora.",
+        "D-246 (26/12/2026): 12 jogos com o dia marcado '?' na RSSSF ficam com o dia, com 'data incerta (a "
+        "página: DD/MM?)': os 6 da rodada 7 de 1997/98 ('Round 7 [Oct 26?]'), 5 de 1998/99 ('[Jan 27?]', '[May "
+        "4?]', '[Apr 6?]' duas vezes, '[Mar 30?]') e o Grevenmacher x Union de 2000/01 ('[Nov 29?]'). Nenhum "
+        "clube fica com dois jogos no mesmo dia.",
     ],
     "mne-1": [
         "Os autores dos gols só existem em 2006/07 (403 dos 414 gols; 2 jogos em que a RSSSF escreve os autores "
@@ -928,13 +1008,14 @@ LIMITES: dict[str, list[str]] = {
         "datas e com as rodadas R1 a R40 numa liga de 38 rodadas, e as edições de 1994/95 a 1998/99 vêm vazias; "
         "a RSSSF só tem as tabelas e, em 1997/98, a matriz. Esses jogos ficam só com o placar da matriz da "
         "Wikipédia. Antes de 1998/99, só 1993/94 tem rodada (pelo ogol). 1995/96 tem a data e o público da "
-        "RSSSF, mas não a rodada. Em 1998/99, só 200 dos 272 jogos têm data, porque a RSSSF dá vários dias em 9 "
-        "rodadas: 70 desses jogos levam \"data entre ... (a página dá só o intervalo)\" na observação (D-228), e "
-        "2 têm na RSSSF uma data com \"?\", que não entra. A hora é a local do País de Gales, pela ordem única "
-        "das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas que concordam valem contra uma; sem isso, "
-        "a da ESPN (desde 2010/11), depois a do ogol, passada do horário de Brasília (PE-T1). 101 jogos ficaram "
-        "com a hora da ESPN no lugar da do ogol, e 235 sem hora no ogol ganharam a da ESPN. De 1999/2000 a "
-        "2001/02, o ogol só tem a meia-noite que marca os jogos sem hora, e esses 935 jogos ficam sem hora.",
+        "RSSSF, mas não a rodada. Em 1998/99, só 202 dos 272 jogos têm data, porque a RSSSF dá vários dias em 9 "
+        "rodadas: 70 desses jogos levam 'data entre ... (a página dá só o intervalo)' na observação (D-228). Os "
+        "2 com a data com '?' na RSSSF ficam com o dia e 'data incerta (a página: 24/03?)' (D-246, 26/12/2026). "
+        "A hora é a local do País de Gales, pela ordem única das fontes (PE-57, decisão do Guilherme de "
+        "25/12/2026): duas que concordam valem contra uma; sem isso, a da ESPN (desde 2010/11), depois a do "
+        "ogol, passada do horário de Brasília (PE-T1). 101 jogos ficaram com a hora da ESPN no lugar da do ogol, "
+        "e 235 sem hora no ogol ganharam a da ESPN. De 1999/2000 a 2001/02, o ogol só tem a meia-noite que marca "
+        "os jogos sem hora, e esses 935 jogos ficam sem hora.",
         "Os autores dos gols só aparecem onde a RSSSF os dá (sobretudo de 1999/2000 a 2004/05) e nos jogos que a "
         "ESPN tem, de 2010/11 a 2024/25, quando os gols dela fecham com o placar. 2025/26 fica sem autores. Não "
         "há fonte em lote para cartões, artilheiros, estádio e árbitro.",
@@ -964,30 +1045,37 @@ LIMITES: dict[str, list[str]] = {
     ],
     "urs-1": [
         "Hora só de 1970 a 1990 (menos 1980), pelo ogol, na hora local de cada cidade (PE-T1): o ogol guarda a "
-        "hora local no relógio de Madri (Lisboa em 1989 e 1990) e a mostra em Brasília, e o importador a passa de "
-        "volta; os 3554 jogos que o ogol marca com a meia-noite ou com 00:00 ficam sem hora, e o ogol não tem a "
-        "hora de 1991 nem os jogos do outono de 1976, e as edições de 1936 a 1969 vêm vazias. O público é o da "
-        "RSSSF, que falta em 1940, de 1949 a 1953 e de 1955 a 1962, e em parte de 1954. Os autores dos gols são os "
-        "da RSSSF (31.249 dos 31.307 gols), só quando a soma fecha com o placar; não há cartões, árbitros nem "
-        "estádios.",
-        "Os jogos dos desistentes de 1952 (o CDSA, 3 jogos) e de 1953 (o MVO, 6 jogos) não estão em nenhuma "
-        "fonte: só a linha deles na tabela da RSSSF. Ficam de fora, como ficaram fora das tabelas oficiais. Os "
-        "20 jogos do Lokomotiv Tbilisi em 1940 e o do Žalgiris em 1990 entram como n/p, com o placar de campo na "
-        "observação.",
+        "hora local no relógio de Madri (Lisboa em 1989 e 1990) e a mostra em Brasília, e o importador a passa "
+        "de volta; os 3554 jogos que o ogol marca com a meia-noite ou com 00:00 ficam sem hora, e o ogol não tem "
+        "a hora de 1991 nem os jogos do outono de 1976, e as edições de 1936 a 1969 vêm vazias. O público é o da "
+        "RSSSF, que falta em 1940, de 1949 a 1953 e de 1955 a 1962, e em parte de 1954. Os autores dos gols são "
+        "os da RSSSF (31.248 dos 31.307 gols), só quando a soma fecha com o placar; o gol de 1962 que a RSSSF dá "
+        "sem autor (\"? 48\") fica fora do gols.csv. Não há cartões, árbitros nem estádios.",
+        "Os jogos dos desistentes de 1952 (o CDSA, 3 jogos) e de 1953 (o MVO, 6 jogos) só estão na Wikipédia ru "
+        "(seção \"Аннулированные матчи\", com a data, o mandante e o placar de campo): entram como n/p, sem "
+        "rodada, fora das tabelas. Os 3 do CDSA somam a linha da RSSSF; os 6 do MVO somam 6-6 nos gols, como a "
+        "tabela da ru, e a RSSSF dá 6-5. Os 20 jogos do Lokomotiv Tbilisi em 1940 e o do Žalgiris em 1990 também "
+        "entram como n/p, com o placar de campo na observação.",
         "A matriz da Wikipédia de 1980 não serve de conferência: 91 placares diferentes da RSSSF, e o ogol fica "
         "do lado da RSSSF em todos. Em 1938, 1960, 1983 e 1985 uma das duas tabelas publicadas tem erro de "
         "digitação; a outra fecha com os jogos.",
         "Fora do escopo (decisão do Guilherme, 23/12/2026): o 1941 (abandonado pela guerra), 1942 a 1944 (não "
         "jogados), os torneios de seleções de cidades e repúblicas de 1922 a 1935, as barragens com a 1ª Liga "
         "(1960, 1961, 1985 e 1990), as divisões de baixo e a Copa.",
+        "Datas e mandos: fica a RSSSF. De 1970 a 1991, quando o ogol e a lista de jogos da Wikipédia ru dão o "
+        "mesmo dia, diferente do da RSSSF, fica o dia delas (21 jogos, 2 fontes contra 1). As outras 37 datas e "
+        "os 19 mandos em que só a ru discorda ficam com a RSSSF, com a nota \"a Wikipédia ru dá ...\". Os mandos "
+        "são 2 contra 2 (RSSSF e matriz en contra ogol e ru) ou 1 contra 1, e não houve 3ª fonte independente "
+        "(os protocolos do fc-dynamo.ru e do cska-games.ru não foram consultados).",
     ],
     "srb-1": [
-        "Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98 (o ogol não tem os jogos; a RSSSF "
-        "só tem as rodadas da IA, quase sempre sem o dia do jogo). Os 151 jogos das rodadas que a RSSSF dá em "
-        "dois dias (\"Round 1 [Aug 9,10]\"; 47 em 1996/97 e 104 em 1997/98) ficam sem data, com \"data entre ... "
-        "(a página dá só o intervalo)\" na observação (D-228). Sem autores dos gols e cartões (a ESPN e o "
-        "football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, fonte possível para "
-        "depois).",
+        "Sem datas de 1992/93 a 1995/96 e na maior parte de 1996/97 e 1997/98: o ogol não tem os jogos, e a "
+        "RSSSF só tem as rodadas da IA, quase sempre sem o dia do jogo. Os 152 jogos das rodadas que a RSSSF dá "
+        "em dois dias (\"Round 1 [Aug 9,10]\"; 48 em 1996/97 e 104 em 1997/98) ficam sem data, com \"data entre "
+        "9 e 10/08 (a página dá só o intervalo)\" (D-228, o texto do módulo comum). O Mladost Lučani x Obilić de "
+        "1997/98 fica em 11/10/1997, com \"data incerta (a página: 11/10?)\" (D-246). Sem autores dos gols e "
+        "cartões: a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas rodadas desde 1998/99, "
+        "fonte possível para depois.",
         "1993/94 (a IB: Rudar Pljevlja, Hajduk Kula e Jastrebac) e 1997/98 (a IB): a matriz não fecha com as "
         "tabelas e a RSSSF não tem as rodadas da IB para conferir.",
         "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga iugoslava de 1923 a 1991/92 (a competição "
@@ -1009,12 +1097,13 @@ LIMITES: dict[str, list[str]] = {
     "svn-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas "
         "páginas das temporadas, fonte possível para depois). Sem datas nos jogos de 1995/96 e de metade de "
-        "1996/97 (o ogol não as tem), nos grupos finais de 2004/05 (só a matriz) e nos 328 jogos de 1997/98 a "
-        "2001/02 sob intervalo de datas nas rodadas da RSSSF (\"Round 7 [Sep 18,19]\"). Nesses o ogol, e o "
-        "transfermarkt de 1999/00 a 2001/02, põe todos os jogos de cada intervalo num dia só, o da rodada. Eles "
-        "ficam com \"data entre ... (a página dá só o intervalo)\" na observação (D-228, 25/12/2026, como no "
-        "cze-1).",
-        "1993/94: o Svoboda Ljubljana não está em 1994/95, sem o motivo nas fontes (fica como rebaixado).",
+        "1996/97 (o ogol não as tem) e nos grupos finais de 2004/05 (só a matriz). Os 328 jogos de 1997/98 a "
+        "2001/02 sob intervalo de datas nas rodadas da RSSSF (\"Round 7 [Sep 18,19]\") ficam com o dia do ogol, "
+        "que põe todos os jogos de cada intervalo num dia só, o da rodada. A observação diz \"data entre ... (a "
+        "página dá só o intervalo; dia do ogol)\" (D-245, 26/12/2026, no lugar da PE-58 de 25/12).",
+        "1993/94: o Svoboda Ljubljana, 13º, não está em 1994/95 e as fontes não dão o motivo. A zona eram os 2 "
+        "últimos, então ele fica sem a marca de rebaixado, com \"não caiu: saiu da liga fora da zona de queda "
+        "(as fontes não dão o motivo)\" (D-18, item 1 do parecer de 26/12/2026).",
         "Fora do escopo (decisão do Guilherme, 22/12/2026): a liga da república da Eslovênia na Iugoslávia (1920 "
         "a 1991), as barragens com a 2ª divisão e 2026/27.",
     ],
@@ -1031,24 +1120,45 @@ LIMITES: dict[str, list[str]] = {
         "madrugada, e o jogo fica sem hora.",
     ],
     "aze-1": [
-        "Sem datas de 1992 a 2000/01 (o ogol não tem os jogos; só as da fase final de 1993, pelas fichas da Wikipédia) e sem "
-        "autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os autores nas páginas recentes).",
-        "1992 a 2000/01: a matriz da Wikipédia não fecha com as tabelas em vários clubes (gols e W.O.): ficam os números "
-        "publicados na classificação. W.O. sem placar (\"–\") com o vencedor pelas tabelas; em 1993/94, 2 sem decidir (n/p).",
-        "Rebaixados sem o motivo nas fontes: Fərid Bakı (1996/97) e Xəzər Sumqayıt (1999/00), que não estão na temporada "
-        "seguinte.",
-        "Fora do escopo (decisão do Guilherme, 16/12/2026): 2001/02 (abandonado, resultados anulados), 2002/03 (não houve), os "
-        "campeonatos da república soviética do Azerbaijão (1928 a 1991), as barragens e 2026/27.",
+        "Sem datas de 1992 a 2000/01 (o ogol não tem os jogos; só as da fase final de 1993, pelas fichas da "
+        "Wikipédia) e sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; a RSSSF traz os "
+        "autores nas páginas recentes).",
+        "1992 a 2000/01: a matriz da Wikipédia não fecha com as tabelas em vários clubes (gols e W.O.), e a "
+        "classificação fica com os números publicados. W.O. sem placar (\"–\") com o vencedor pelas tabelas; os "
+        "2 de 1993/94 (İnşaatçı Bakı x Viləş Masallı) pela matriz da RSSSF (\"+:-\"). Os gols do İnşaatçı em "
+        "1993/94 não fecham com nenhuma das tabelas, que divergem entre si.",
+        "Saída sem motivo nas fontes: o Fərid Bakı (7º em 1996/97) não está em 1997/98. Fica 'não caiu' (D-18), "
+        "sem o motivo. 1997/98: o Kür-Nur (Energetik Mingəçevir) fica rebaixado pela RSSSF ('Relegated: Kur Nur, "
+        "U18 and Garabagh'); a Wikipédia en diz que ele desistiu no fim da temporada.",
+        "Fora do escopo (decisão do Guilherme, 16/12/2026): 2001/02 (abandonado, resultados anulados), 2002/03 "
+        "(não houve), os campeonatos da república soviética do Azerbaijão (1928 a 1991), as barragens e 2026/27.",
+        "Artilheiros só com 2 fontes (D-75): a lista da Wikipédia en conferida com a Wikipédia ru e com a RSSSF. "
+        "Ficam fora 2000/01 (Pasha Aliyev: en 12, ru 13, sem 3ª fonte) e dois dos quatro de 2019/20 (Babaei e "
+        "Dabo, só na en).",
+        "Datas: o transfermarkt só tem a liga desde 2008/09. As datas do ogol só mudam quando o transfermarkt e "
+        "a RSSSF concordam noutro dia (43 jogos); as outras diferenças com a RSSSF ficam as do ogol e estão "
+        "contadas na ficha.",
     ],
     "ukr-1": [
-        "Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga ucraniana (fonte possível: a ficha de cada "
-        "jogo no ogol ou no site da UPL).",
-        "Sem data os 14 jogos anulados do Arsenal Kyiv em 2013/14 (o ogol não os tem; a Wikipédia só tem a matriz).",
-        "1999/00 e 2001/02: empates no confronto direto desfeitos pelos gols fora de casa nele (nota da Wikipédia), critério "
-        "que o cálculo não tem. Tabelas da RSSSF que não fecham (a da Wikipédia fecha): 1993/94 (Zorya), 2008/09 (FC Kharkiv, "
-        "sem a punição) e 2016/17 (Dnipro x Volyn, interrompido e dado 0-3).",
-        "Fora do escopo (decisão do Guilherme, 16/12/2026): os campeonatos da república soviética da Ucrânia (1921 a 1991), as "
-        "barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.",
+        "Sem autores dos gols e cartões: a ESPN e o football-data não têm a liga ucraniana (fonte possível: a "
+        "ficha de cada jogo no ogol ou no site da UPL).",
+        "Mando com as fontes divididas em 4 pares (UKR1-007): 2009/10 Shakhtar x Zorya e 2014/15 Mariupol x "
+        "Volyn, Chornomorets e Dynamo (em 2014 houve troca de mando por causa da guerra). O ogol e as matrizes "
+        "da Wikipédia en e uk dão um mando, o transfermarkt e a RSSSF o outro. Fica o do ogol, com a nota no "
+        "jogo, até uma 4ª fonte (o site da UPL ou dos clubes).",
+        "1999/00 e 2001/02: empates no confronto direto desfeitos pelos gols fora de casa nele (nota da "
+        "Wikipédia), critério que o cálculo não tem. Tabelas da RSSSF que não fecham (a da Wikipédia fecha): "
+        "1993/94 (Zorya), 2008/09 (FC Kharkiv, sem a punição) e 2016/17 (Dnipro x Volyn, interrompido e dado "
+        "0-3).",
+        "Fora do escopo (decisão do Guilherme, 16/12/2026): os campeonatos da república soviética da Ucrânia "
+        "(1921 a 1991), as barragens com a 2ª divisão, o play-off pela vaga europeia de 2019/20 e 2026/27.",
+        "Cidade de cada época (D-29 a 1; UKR1-010): o Shakhtar, o Zorya, o Olimpik e o Stal jogaram longe de "
+        "casa desde 2014 (guerra no Donbass). O texto, feito com as notas da RSSSF, está em CIDADES_DA_EPOCA do "
+        "clubes_ukr.py e entra no pacote quando o clubes.csv da Europa tiver a coluna observacao.",
+        "Datas: ficam as do ogol, menos as 211 em que o transfermarkt e a RSSSF dão o mesmo outro dia "
+        "(UKR1-005). Em 4 jogos (1995/96 1, 1996/97 2, 1998/99 1) o ogol dá a data da rodada, mas o "
+        "transfermarkt e a RSSSF diferem em 1 dia entre si: fica o ogol, com a nota das duas datas. O "
+        "transfermarkt não tem 1992/93, e as páginas da RSSSF de 1993/94 e 1994/95 não trazem as rodadas.",
     ],
     "cro-1": [
         "Sem autores dos gols e cartões (a ESPN e o football-data não têm a liga; as páginas da RSSSF não trazem "
@@ -1085,10 +1195,19 @@ REVISAO: dict[str, list[str]] = {
         "de 1947/48 na RSSSF (ital48.html, '15-22 apr 1948'). Os 10 jogos têm o dia exato do engsoccerdata e do "
         "ogol (Inter x Livorno em 15/04 e os outros em 21/04), todos dentro do intervalo, e ficam como estão. A "
         "Wikipédia it não dá intervalo em nenhuma célula de data de jogo.",
+        "Parecer de 26/12/2026: D-247 em 1945/46 (grupos Norte de 14 e Centro-Sul de 11): os 17 que não foram ao "
+        "grupo final seguem pelos pontos por jogo, depois o saldo e os gols pró por jogo (do 10º ao 24º mudam; o "
+        "Brescia segue 9º). Item 1 (D-18): a Triestina 1946/47, 20ª, foi readmitida por razões políticas "
+        "('rebaixado em campo e readmitido'). A Udinese (2ª) e o Catania (12º) de 1954/55 seguem rebaixados pela "
+        "FIGC por corrupção, com o motivo. Item 2: 1979/80, Pescara acima de Milan e Lazio (rebaixados pelo "
+        "Totonero), exceção declarada da trava de ordem.",
     ],
     "sco-1": [
-        "Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em cada clube; "
-        "conferir com uma terceira fonte (jornais da época, fitbastats.com, statto.com).",
+        "Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em "
+        "cada clube; conferir com uma terceira fonte (jornais da época, fitbastats.com, statto.com).",
+        "Parecer de 26/12/2026, item 2: o split da Premiership (desde 2000/01: depois da 33ª rodada, dois grupos "
+        "de 6) é exceção declarada da trava de ordem (EXCECOES_ORDEM ('*', 6)). São os 35 casos de clubes do "
+        "grupo de baixo com mais pontos que os de cima.",
     ],
     "ned-1": [
         "Identidade de clubes em fusões (GVAV x FC Groningen, SC Enschede x FC Twente, Rapid JC x Roda JC, Alkmaar '54 x AZ, "
@@ -1106,6 +1225,14 @@ REVISAO: dict[str, list[str]] = {
         "a alemã liga ao Chemie).",
         "D-228 (intervalo de datas): nenhum caso. Todas as linhas de data das páginas da RSSSF são de um dia só, "
         "e cada \"ROUND\" zera a data (GDR1-001), sem herdar a da rodada anterior.",
+        "Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada "
+        "vira \"epoca:\" pela regra comum (epocas.py), sem contar a sigla da RDA (BSG, SC, ZSG, ASK...). São 52 "
+        "faixas em 24 clubes (SC Aufbau Magdeburg, ZSG Horch Zwickau, FC Karl-Marx-Stadt...); \"Berliner FC "
+        "Dynamo\" fica de fora (é o BFC por extenso).",
+        "Parecer de 26/12/2026: o W.O. que só a nota da RSSSF diz (1990/91 Chemie Leipzig 0:2 Carl Zeiss Jena, "
+        "\"awarded; abandoned due riots at 83' (0:1)\") fica awd, com \"em campo 0-1\". Rebaixados (D-18): o "
+        "Franz Mehring Marga de 1949/50 (6º) não caiu, porque passou a se chamar Aktivist Brieske-Ost em 1950 "
+        "(Wikipédia de). O cadastro ainda tem os dois nomes à parte.",
     ],
     "gre-1": [
         "1959/60 a 1992/93: onde a matriz da RSSSF e a da Wikipédia discordam, ficou o placar que fecha com as "
@@ -1121,27 +1248,49 @@ REVISAO: dict[str, list[str]] = {
         "europeu, com os números da fase regular. 1932/33: AEK 1-2 Aris e Aris x AEK não disputado (as "
         "Wikipédias e as listas de campeões contra a RSSSF; GRE1-002). 2019/20: a punição de Xanthi e Panionios "
         "contada uma vez (GRE1-004).",
-        "D-228: os 335 jogos de 1998/99 e 1999/00 que a RSSSF põe sob um intervalo de datas ('Round 3 [Oct "
-        "2-4]') ficam com o dia exato do football-data, igual ao do engsoccerdata. Em 60 deles esse dia troca o "
-        "do ogol, que põe a rodada num dia só; a observação guarda o dia do ogol. 4 caem fora do intervalo "
-        "(adiados ou antecipados), com aviso. Nenhum ficou sem data.",
+        "D-228 e D-245 (26/12/2026): os 335 jogos de 1998/99 e 1999/00 que a RSSSF põe sob um intervalo de datas "
+        "('Round 3 [Oct 2-4]') ficam com o dia exato do football-data (igual ao do engsoccerdata), com a nota do "
+        "módulo comum: 'data entre X e Y (a página dá só o intervalo; dia do football-data e do engsoccerdata)'. "
+        "Em 58 deles esse dia troca o do ogol, que põe a rodada num dia só, e a nota guarda o dia do ogol. 4 "
+        "caem fora do intervalo (adiados ou antecipados): o dia fica, com 'fora dele (fica: jogo adiado ou "
+        "antecipado)'. Nenhum ficou sem data.",
+        "Parecer de 26/12/2026, item 5 (datas por duas fontes): onde a RSSSF dá a data própria do jogo e o "
+        "football-data dá o mesmo dia, contra o ogol, fica o dia das duas, com 'data do football-data e da "
+        "RSSSF; o ogol dá ... (a data da rodada)'. Fica o ogol quando a ESPN dá o dia dele. São 78 jogos: 58 de "
+        "1999/00 (10 deles o ogol punha em dez/2000), 3 de 2006/07, 6 de 2007/08, 7 de 2008/09, 2 de 2014/15 e 2 "
+        "de 2023/24. O id do jogo segue a data de antes. Item 2: o play-off europeu (2007/08 a 2016/17) é "
+        "exceção declarada da trava de ordem. Item 1: Iraklis 1979/80 (suborno) e 2010/11 (posto em último), "
+        "Kavala e Olympiacos Volos 2010/11 (Koriopolis), rebaixados fora de campo com o motivo na observação.",
     ],
     "cze-1": [
         "Identidade: o Dukla Praha histórico (1993/94) separado do 1. FK Příbram (o ogol usa o mesmo código) e "
         "do FK Dukla Praha de hoje; Bohemians 1905 x Bohemians de Střížkov (2008/09 e 2009/10).",
         "Classificação com grupos (2018/19, 2019/20, desde 2021/22): do 7º ao 10º pela fase regular (o play-off "
         "europeu não muda a posição).",
-        "D-228 (25/12/2026): o leitor rsssf_cze.jogos(dois_dias=True) passa a ler todo intervalo de datas, "
-        "também na linha da rodada e quando atravessa o mês. Os 428 jogos sob intervalo (1996/97 a 2000/01) "
-        "ficam sem data, com \"data entre ...\". Isso substitui o RC5-129, que deixava a data do ogol: nos 55 "
-        "intervalos, o ogol põe os jogos num dia só. O id dos jogos não muda.",
+        "D-228 e D-245: o leitor rsssf_cze.jogos(dois_dias=True) lê todo intervalo de datas, também na linha da "
+        "rodada e quando atravessa o mês. Os 428 jogos sob intervalo (1996/97 a 2000/01) ficam com o dia do ogol "
+        "e a nota \"data entre ... (a página dá só o intervalo; dia do ogol)\" (D-245, 26/12/2026, módulo comum "
+        "intervalos.py). Antes, pela D-228 e pela PE-58, ficavam sem data. O id dos jogos não muda.",
+        "Rebaixados (D-18, parecer de 26/12/2026): quem saiu por desistência fora da zona de queda não caiu "
+        "(NAO_REBAIXADOS, com \"não caiu: ...\" na observação): 1995/96 Union Cheb (\"Resigned\", RSSSF tsje96) "
+        "e 2004/05 Drnovice (desistiu para a 2ª divisão por motivo financeiro, tsje05). A Karviná de 2025/26 "
+        "fica rebaixada (FORA_DE_CAMPO), com a observação: a FAČR a rebaixou administrativamente em 15/06/2026 "
+        "por manipulação de resultados.",
     ],
     "tch-1": [
-        "Identidade pelos links da Wikipédia através das trocas de nome da era comunista; o Dukla Praha histórico é o "
-        "mesmo do `cze-1` em 1993/94, mas a RSSSF diz que ele é hoje o Marila Příbram (no `cze-1`, Příbram ficou à parte, "
-        "pela Wikipédia).",
-        "Classificação de 1945/46: a final (Sparta x Slavia) e depois a posição nos grupos; títulos do Protetorado contados "
-        "(Sparta 21, Slavia 13 no total).",
+        "Identidade pelos links da Wikipédia através das trocas de nome da era comunista; o Dukla Praha "
+        "histórico é o mesmo do `cze-1` em 1993/94, mas a RSSSF diz que ele é hoje o Marila Příbram (no `cze-1`, "
+        "Příbram ficou à parte, pela Wikipédia).",
+        "Classificação de 1945/46: a final (Sparta x Slavia) e depois a posição nos grupos; títulos do "
+        "Protetorado contados (Sparta 21, Slavia 13 no total).",
+        "Rebaixados (D-18, parecer de 26/12/2026): não caíram, com \"não caiu: ...\" (NAO_REBAIXADOS), 1925 DFC "
+        "Praga (desistiu, RSSSF tsjslhist), 1937/38 Slovan Bratislava (a liga de 1938/39 é a do Protetorado, sem "
+        "os eslovacos) e 1946/47 Kladno, Zlín e Zbrojovka Brno (expulsos, RSSSF). 1952 segue com 7 rebaixados "
+        "fora de um bloco de queda: a liga de 1953 foi reorganizada e as fontes baixadas não dão o motivo.",
+        "Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada "
+        "vira \"epoca:<nome>:<faixa>\" pela regra comum (epocas.py). São 86 faixas em 34 clubes (Železničáři "
+        "Prague, ATK Prague, Spartak Prague Sokolovo, Baťa Zlín...). \"Prague\" e \"Praha\" contam como a cidade "
+        "de hoje, então \"Sparta Prague\" não é nome de época.",
     ],
     "pol-1": [
         "Identidade pelos links da Wikipédia: o PKS Szczecin de 1946-47 como o Pogoń Szczecin, o Motor Białystok "
@@ -1175,6 +1324,13 @@ REVISAO: dict[str, list[str]] = {
         "D-228 (25/12/2026): conferida, sem caso. As datas vêm do 90minut (19.282 jogos, todos com dia simples), "
         "do ogol e de dias simples da RSSSF e das fichas. Nas páginas de temporada da RSSSF, os intervalos são "
         "da 2ª e da 3ª divisões.",
+        "Parecer de 26/12/2026. Item 2, 1988/89: do 7º ao 9º vale a tabela do 90minut.pl (liga585), que fecha "
+        "com os jogos (ogol e 90minut). Ficam Widzew 7º, Jagiellonia 8º e Śląsk 9º, com 28 pontos (a Wikipédia "
+        "en dá 7-15-8, 29 pontos, e o põe em 7º). Item 3/D-74, 2001/02: os grupos finais levam o bônus da 1ª "
+        "fase (a metade dos pontos, arredondada), pelas tabelas do 90minut.pl e da RSSSF (ex.: Legia 42, Odra "
+        "27). Item 2: 2005/06, o Lech posto em último (sem licença; 90minut.pl), exceção declarada da trava. "
+        "Item 1, observações: ŁKS 2008/09 (posto em último sem licença), Cracovia 2008/09, Polonia 2012/13 "
+        "(rebaixado fora de campo sem licença, 6º) e Ruch 2012/13 (readmitido).",
     ],
     "nor-1": [
         "Identidade: clube e departamento de futebol com artigos separados na Wikipédia como um clube só "
@@ -1199,9 +1355,10 @@ REVISAO: dict[str, list[str]] = {
         "Superliga com grupos (1991/92-1994/95 e desde 2016/17): fase regular pelo primeiro encontro de cada par "
         "(o ogol não numera as rodadas); 2016/17 completado pelo football-data nos grupos de classificação; do "
         "7º ao 14º de 2016/17 a 2019/20 pela fase regular.",
-        "D-228 (25/12/2026): 120 jogos de 1997/98 estão sob intervalo de datas na RSSSF. Ficam 60 com a data do "
-        "ogol, nos 10 intervalos em que ele dá dias diferentes aos jogos (4 adiados, fora do intervalo, com "
-        "aviso). Ficam 60 sem data, com \"data entre ...\". O id dos jogos não muda.",
+        "D-228 e D-245: 120 jogos de 1997/98 estão sob intervalo de datas na RSSSF. 116 ficam com o dia de uma "
+        "fonte independente dentro do intervalo, com \"data entre ... (a página dá só o intervalo; dia do "
+        "ogol)\" (D-245, 26/12/2026; entram os 60 que a PE-58 deixava sem data). 4 adiados ficam com o dia do "
+        "ogol, fora do intervalo, com aviso. O id dos jogos não muda.",
     ],
     "cyp-1": [
         "Pontos 3-2-1 de 1960/61 a 1969/70, como a RSSSF anota (a Wikipédia calcula com 2-1-0).",
@@ -1214,51 +1371,83 @@ REVISAO: dict[str, list[str]] = {
         "dois jogos. Fica a matriz, com aviso na observação. As tabelas não decidem.",
     ],
     "aut-1": [
-        "Identidade pelos links da Wikipédia, com duas exceções: o artigo do Admira Wacker cobre também o SC Wacker Wien (até "
-        "a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí vale o nome visível; e o link "
-        "\"SV Austria Salzburg\" (o clube refundado em 2005) nas temporadas antigas é o Austria Salzburg de antes de 2005, "
-        "que fica com o Red Bull Salzburg. Rapid Viena, First Vienna e Admira Wacker com o mesmo nome do ger-1.",
-        "Decisão D-29 h (04/12/2026): Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck num clube; o de 2002 à parte. "
-        "1. Wiener Neustädter SC (1908) e SC Wiener Neustadt (2008) separados (AUT1-003).",
-        "Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, "
-        "Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).",
-        "W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o cálculo das "
-        "tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas \"awd\" da RSSSF, com a "
-        "nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a "
-        "matriz troca o mando nesses jogos).",
-        "1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, "
-        "anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).",
+        "Identidade pelos links da Wikipédia, com duas exceções: o artigo do Admira Wacker cobre também o SC "
+        "Wacker Wien (até a fusão de 1971) e o VfB Mödling (até a de 1997), que jogaram contra o Admira, e aí "
+        "vale o nome visível; e o link \"SV Austria Salzburg\" (o clube refundado em 2005) nas temporadas "
+        "antigas é o Austria Salzburg de antes de 2005, que fica com o Red Bull Salzburg. Rapid Viena, First "
+        "Vienna e Admira Wacker com o mesmo nome do ger-1.",
+        "Decisão D-29 h (04/12/2026): Wacker Innsbruck, Swarovski Tirol e Tirol Innsbruck num clube; o de 2002 à "
+        "parte. 1. Wiener Neustädter SC (1908) e SC Wiener Neustadt (2008) separados (AUT1-003).",
+        "Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC "
+        "Wien, Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).",
+        "W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o "
+        "cálculo das tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas "
+        "\"awd\" da RSSSF, com a nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz "
+        "da Wikipédia é placar de campo (a matriz troca o mando nesses jogos).",
+        "1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, "
+        "que desistiu, anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a "
+        "soma não fecha).",
+        "Rebaixados (D-18, parecer de 26/12/2026): fusão, troca de nome, desistência e falência fora da zona de "
+        "queda não são queda (NAO_REBAIXADOS, com \"não caiu: ...\"). Os casos: 1931/32 Nicholson (passou a FC "
+        "Wien em 1933, RSSSF), 1943/44 Markersdorf (desistiu), 1965/66 Schwechat (fusão com o Austria), 1970/71 "
+        "WSG Wattens (Spielgemeinschaft com o Wacker Innsbruck, Wikipédia de), 1996/97 FC Linz (fusão com o "
+        "LASK) e 2019/20 Mattersburg (falência). Quem ficou com a vaga na zona de queda leva \"rebaixado em "
+        "campo, readmitido\" (D-18 d; READMITIDOS): 1943/44 Wiener Sport-Club, 1965/66 1. Wiener Neustädter SC e "
+        "2019/20 WSG Tirol.",
     ],
     "sui-1": [
-        "Identidade pelos links da Wikipédia: Cantonal Neuchâtel = Neuchâtel Xamax, Montriond = Lausanne-Sport, FC Genf = "
-        "Urania Genève, SC Zug = Zug 94; Montreux Narcisse (até 1916/17) separado do Montreux-Sports (desde 1917/18), como "
-        "os links (a RSSSF trata como o mesmo clube); American Wanderers = Anglo-American; Chiasso com o mesmo nome do ita-1.",
-        "Jogos extras pelo título e contra o rebaixamento que o ogol não tem (1941/42, 1956/57, 1957/58, 1966/67, 1970/71) "
-        "pela RSSSF e pela Wikipédia; 1967/68: triangular do título.",
-        "2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele contam para os "
-        "adversários (como a tabela da Wikipédia).",
-        "W.O. da RSSSF (\"awd 3-0\") com a direção que fecha com a tabela do grupo quando a nota é ambígua (1905/06).",
+        "Identidade pelos links da Wikipédia: Cantonal Neuchâtel = Neuchâtel Xamax, Montriond = Lausanne-Sport, "
+        "FC Genf = Urania Genève, SC Zug = Zug 94; Montreux Narcisse (até 1916/17) separado do Montreux-Sports "
+        "(desde 1917/18), como os links (a RSSSF trata como o mesmo clube); American Wanderers = Anglo-American; "
+        "Chiasso com o mesmo nome do ita-1.",
+        "Jogos extras pelo título e contra o rebaixamento que o ogol não tem (1941/42, 1956/57, 1957/58, "
+        "1966/67, 1970/71) pela RSSSF e pela Wikipédia; 1967/68: triangular do título.",
+        "2011/12: o Xamax, excluído depois de 18 rodadas, fica sem números na classificação, mas os jogos dele "
+        "contam para os adversários (como a tabela da Wikipédia).",
+        "W.O. da RSSSF (\"awd 3-0\") com a direção que fecha com a tabela do grupo quando a nota é ambígua "
+        "(1905/06).",
+        "D-247 (26/12/2026): até 1932/33, os eliminados nos grupos regionais (de tamanhos e números de jogos "
+        "diferentes) ficam pelos pontos por jogo da tabela publicada do grupo, depois o saldo por jogo e os gols "
+        "pró por jogo. Dentro de cada grupo vale a ordem da tabela publicada. Antes valia a posição no grupo "
+        "primeiro (todos os 2ºs, depois os 3ºs...). Mudam 293 posições em 33 temporadas, do 3º lugar para baixo; "
+        "campeão, vice e rebaixados não mudam.",
+        "Trava \"pontos fora de ordem\" (parecer de 26/12/2026): o EXCECOES_ORDEM do importar.py declara os "
+        "casos legítimos. São eles o grupo final de 8 temporadas de 1909/10 a 1929/30 (a ordem é a do grupo "
+        "final e os pontos somam os do grupo regional, D-02); 6 pares de 1918/19, 1921/22 e 1925/26 em que a "
+        "tabela publicada do grupo (Wikipédia) dá a ordem e os jogos da RSSSF, base dos números, somam outros "
+        "pontos; e o split da Super League depois do 6º em 2024/25 (o pacote não separa as fases). O "
+        "testar_carga passa com --estrito.",
     ],
     "hun-1": [
-        "Identidade pelos links da Wikipédia, com três exceções: o artigo do Dunaújváros PASE (1998) usado para o clube de "
-        "1952 (Dunaferr) em 1969, 1977/78 e de 1998/99 a 2002/03; o \"MOGÜRT\" de 1947/48 ligado à fábrica Ikarus na matriz "
-        "(fica o FőTAXI da tabela); \"FC Nagykanizsa\" e \"Nagykanizsai Olajbányász\" num cadastro (o mesmo time em 1994/95). "
-        "Clubes das regiões anexadas (1938-1944) com o país de hoje; o Kassai AC é o VSS Košice do tch-1.",
-        "Zugló (D-71): VII. Kerületi SC (1920/21-1921/22) e Zuglói AC em dois cadastros; o Zuglói MADISZ de 1945 e 1945/46 é "
-        "o Zuglói SE. O SZEOL é o Szegedi EAC. 1999/00 (D-70): os 17 jogos do Gázszer com ele; a classificação com a linha "
-        "oficial do Pécsi MFC; os jogos do Szeged LC, que desistiu, anulados (n/p).",
-        "W.O. (\"+:-\" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na matriz só "
-        "quando os dois clubes passam a fechar com as duas tabelas. Clubes com os jogos trocados na matriz (1910/11, "
-        "1916/17, 2001/02) e mando invertido no ogol (8 jogos pela matriz; 2023/24 pelo transfermarkt e pela RSSSF): "
-        "corrigidos, com a observação no jogo.",
-        "2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo par e o "
-        "placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de rebaixamento, confrontos de "
-        "colocação de 1970). Classificação de 1945/46 e 2000/01: a tabela publicada da última fase (D-74); de 2001/02 a "
-        "2003/04, os grupos do título e de rebaixamento (este só com clubes da NB I) somando os pontos da fase regular.",
-        "Rebaixados: quem não está na seguinte, depois de buscar o motivo; fusão, extinção, desistência ou vaga vendida viram "
-        "\"não caiu\" com o motivo (14 casos, pelas notas do magyarfutball, da RSSSF e da Wikipédia). Punições que a "
-        "Wikipédia não tem: só com a RSSSF e o magyarfutball (1983/84, 1994/95, 1998/99, 1999/00; 1971/72 sem o desconto do "
-        "Ferencváros).",
+        "Identidade pelos links da Wikipédia, com três exceções: o artigo do Dunaújváros PASE (1998) usado para "
+        "o clube de 1952 (Dunaferr) em 1969, 1977/78 e de 1998/99 a 2002/03; o \"MOGÜRT\" de 1947/48 ligado à "
+        "fábrica Ikarus na matriz (fica o FőTAXI da tabela); \"FC Nagykanizsa\" e \"Nagykanizsai Olajbányász\" "
+        "num cadastro (o mesmo time em 1994/95). Clubes das regiões anexadas (1938-1944) com o país de hoje; o "
+        "Kassai AC é o VSS Košice do tch-1.",
+        "Zugló (D-71): VII. Kerületi SC (1920/21-1921/22) e Zuglói AC em dois cadastros; o Zuglói MADISZ de 1945 "
+        "e 1945/46 é o Zuglói SE. O SZEOL é o Szegedi EAC. 1999/00 (D-70): os 17 jogos do Gázszer com ele; a "
+        "classificação com a linha oficial do Pécsi MFC; os jogos do Szeged LC, que desistiu, anulados (n/p).",
+        "W.O. (\"+:-\" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na "
+        "matriz só quando os dois clubes passam a fechar com as duas tabelas. Clubes com os jogos trocados na "
+        "matriz (1910/11, 1916/17, 2001/02) e mando invertido no ogol (8 jogos pela matriz; 2023/24 pelo "
+        "transfermarkt e pela RSSSF): corrigidos, com a observação no jogo.",
+        "2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo "
+        "par e o placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de "
+        "rebaixamento, confrontos de colocação de 1970). Classificação de 1945/46 e 2000/01: a tabela publicada "
+        "da última fase (D-74); de 2001/02 a 2003/04, os grupos do título e de rebaixamento (este só com clubes "
+        "da NB I) somando os pontos da fase regular.",
+        "Rebaixados: quem não está na seguinte, depois de buscar o motivo. Fusão, extinção, desistência, vaga "
+        "vendida, expulsão ou falta de licença viram \"não caiu\" com o motivo: 19 casos, pelas notas do "
+        "magyarfutball, da RSSSF e da Wikipédia. Os 5 de expulsão e licença vêm do parecer de 26/12/2026: "
+        "2005/06 Ferencváros (\"Expelled\") e 2014/15 Győri ETO, Kecskemét, Pécsi MFC e Nyíregyháza (\"Denied "
+        "Licence\"). Quem ficou com a vaga na zona de queda leva \"rebaixado em campo, readmitido\" (2005/06 "
+        "Vasas, D-18 d). Punições que a Wikipédia não tem entram só com a RSSSF e o magyarfutball (1983/84, "
+        "1994/95, 1998/99, 1999/00; 1971/72 sem o desconto do Ferencváros).",
+        "Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada "
+        "vira \"epoca:<nome>:<faixa>\" no nomes_fonte pela regra comum (epocas.py). São 109 faixas em 44 clubes "
+        "(BSZKRT, Kispest AC, Vörös Lobogó, Bp. Dózsa...). Ficam de fora (EPOCAS_IGNORAR) a sigla por extenso "
+        "(\"Budapesti AK\" do BAK, \"FTC\", \"ZTE\") e o nome de hoje mais longo que o de exibição (\"Debreceni "
+        "VSC\", \"Diósgyőri VTK\").",
     ],
     "swe-1": [
         "A copa Svenska Mästerskapet (1896 a 1925) pela Wikipédia em sueco (modelos {{Resultat}}): o vencedor do "
@@ -1273,14 +1462,17 @@ REVISAO: dict[str, list[str]] = {
         "PE-52: o IK Sleipner 1-3 IFK Stockholm da 1ª eliminatória de 1915 sai (a ficha copia a do jogo de "
         "06/09/1914); PE-54: o Örgryte IS 0-1 AIK de 1998 fica sem data (ogol 05/04, transfermarkt 11/06, RSSSF "
         "12/06).",
-        "D-228 (intervalo de datas, regra do Guilherme de 25/12/2026): nenhum jogo do pacote tem a data tirada "
-        "de um intervalo. A data da Allsvenskan é a do ogol (o dia exato); ela só é trocada pela do "
-        "transfermarkt quando esta é igual ao dia da RSSSF ou à do football-data. O intervalo da RSSSF serve só "
-        "para conferir. Só 1998 tem rodadas de vários dias na página (zwed98, \"[Apr 25-26]\"): são 146 jogos, "
-        "todos com o dia do ogol dentro do intervalo. O importador casa 109 deles; os outros 37 aparecem na "
-        "página com nomes que o cadastro não lê (\"Oster\", \"V Frolunda\"). Se o dia do ogol cair fora do "
-        "intervalo, a observação do jogo diz. Na copa (1896 a 1925, Wikipédia em sueco), os 703 campos de data "
-        "dão o dia exato, sem intervalo.",
+        "D-228 e D-245 (intervalo de datas): nenhum jogo do pacote perde a data por um intervalo. A data da "
+        "Allsvenskan é a do ogol (o dia exato); ela só é trocada pela do transfermarkt quando esta é igual ao "
+        "dia da RSSSF ou à do football-data. Só 1998 tem rodadas de vários dias na página (zwed98, \"[Apr "
+        "25-26]\"): são 146 jogos, todos com o dia do ogol dentro do intervalo. Os 109 que o importador casa "
+        "levam \"data entre ... (a página dá só o intervalo; dia do ogol)\" (D-245, 26/12/2026). Os outros 37 "
+        "aparecem na página com nomes que o cadastro não lê (\"Oster\", \"V Frolunda\"). Se o dia do ogol cair "
+        "fora do intervalo, a observação do jogo diz. Na copa (1896 a 1925, Wikipédia em sueco), os 703 campos "
+        "de data dão o dia exato, sem intervalo.",
+        "W.O. pela nota da matriz da Wikipédia (parecer de 26/12/2026, item 4; WO_NOTA): 1930/31 IFK Göteborg x "
+        "Sandvikens IF foi W.O. para o Sandvikens, contado 0-0 nas tabelas com os 2 pontos (em campo 4-1), e "
+        "fica marcado awd.",
     ],
     "rou-1": [
         "1909/10 a 1920/21: só a tabela final da Wikipédia (sem jogos). 1921/22 a 1931/32: o mata-mata nacional "
@@ -1297,17 +1489,31 @@ REVISAO: dict[str, list[str]] = {
         "seguinte.",
         "W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas "
         "notas da matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).",
-        "D-228 (25/12/2026): só a página de 1998/99 da RSSSF tem rodadas da liga com intervalo de datas (a 6ª, "
-        "\"[Sep 12,13]\", e a 22ª, \"[Apr 2-4]\"; 18 jogos), todos com a data exata do ogol. 17 caem dentro do "
-        "intervalo; o Ceahlăul x Argeș (11/09/1998) cai fora e fica com a data do ogol, com a observação "
-        "(FORA_DO_INTERVALO).",
+        "D-228 e D-245 (25 e 26/12/2026): só a página de 1998/99 da RSSSF tem rodadas da liga com intervalo de "
+        "datas (a 6ª, \"[Sep 12,13]\", e a 22ª, \"[Apr 2-4]\"; 18 jogos), todos com a data do ogol. Os 17 que "
+        "caem dentro do intervalo levam \"data entre ... (a página dá só o intervalo; dia do ogol)\" "
+        "(INTERVALOS_RSSSF). O Ceahlăul x Argeș (11/09/1998) cai fora e fica com a data do ogol, com a "
+        "observação (FORA_DO_INTERVALO).",
+        "Item 1 do parecer de 26/12/2026 (D-18). Não caíram, por licença negada (notas da Wikipédia): Sportul "
+        "Studențesc 2005/06, Internațional 2009/10, Politehnica Timișoara e Gloria Bistrița 2010/11, Rapid "
+        "2012/13 e FC Vaslui 2013/14. Também não caiu o CA Câmpulung Moldovenesc em 1953 (dissolvido). Ficaram, "
+        "com \"rebaixado em campo, readmitido\" (READMITIDOS): Pandurii 2005/06 e 2009/10, Gaz Metan 2008/09, "
+        "Sportul 2010/11 e Concordia 2012/13. O Argeș 2008/09, rebaixado por suborno de árbitros, continua "
+        "rebaixado.",
     ],
     "svk-1": [
-        "Base: o ogol desde 2002/03 e a matriz da Wikipédia antes (com a trava do isr-1); 1993/94 com 2 pontos por vitória.",
-        "2006/07: o grupo do título leva só o confronto direto da 1ª fase (14 + 14 jogos). Mando invertido no ogol corrigido "
-        "pela matriz (2006/07, 2017/18); duas datas de 2016/17 pela RSSSF.",
-        "Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os mesmos do tch-1 "
-        "(nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).",
+        "Base: o ogol desde 2002/03 e a matriz da Wikipédia antes (com a trava do isr-1); 1993/94 com 2 pontos "
+        "por vitória.",
+        "2006/07: o grupo do título leva só o confronto direto da 1ª fase (14 + 14 jogos). A classificação traz "
+        "os números da tabela publicada do grupo (28 jogos, ajuste 0; D-74, ULTIMA_FASE, 26/12/2026), e os 4 "
+        "eliminados, os da fase regular (22). Mando invertido no ogol corrigido pela matriz (2006/07, 2017/18); "
+        "duas datas de 2016/17 pela RSSSF.",
+        "Identidade 1 (22/12/2026): VSS Košice (o antigo) e FC Košice (de 2018) separados; 11 clubes são os "
+        "mesmos do tch-1 (nomes iguais nos dois cadastros). Não caiu: o Senec em 2007/08 (fusão com o DAC).",
+        "Parecer de 26/12/2026. Item 2: o Humenné 1999/00 com 3 pontos a menos (RSSSF: \"HFC Humenné 3 points "
+        "deducted\"; a ordem da Wikipédia já o punha abaixo do Dubnica). Item 1 (D-18): não caíram o VSS Košice "
+        "2014/15 e o Sereď e o Senica 2021/22, com a licença negada (RSSSF); o Podbrezová 2014/15 fica "
+        "\"rebaixado em campo, readmitido\".",
     ],
     "yug-1": [
         "Base: a RSSSF jogo a jogo de 1923 a 1986/87, pelo leitor rsssf_yug.py: o formato de Terzić até 1979/80 "
@@ -1338,22 +1544,40 @@ REVISAO: dict[str, list[str]] = {
         "(agregado 2-5) e pelos autores da própria RSSSF (Tričković 2; Atanacković); a linha da RSSSF dá 1-2 "
         "(PLACAR_RSSSF, 25/12/2026). A troca muda a ordem do 5º ao 12º lugar da classificação de 1936 (campeão e "
         "vice iguais). Ver também o 1925 Jugoslavija x Hajduk: um jogo ou dois.",
+        "Parecer de 26/12/2026. Não caiu o Sparta Zemun em 1938/39: fundiu-se com o ZAŠK no SK Zemun (RSSSF, "
+        "joeg39.html). D-247: em 1934/35, os eliminados nos grupos (de 4 e de 5 clubes) pelos pontos por jogo. "
+        "Nomes de época pela função comum (epocas.py): 23 entradas em 15 clubes, sem as traduções em inglês das "
+        "seleções de 1945.",
     ],
     "rus-1": [
-        "Base: o ogol (\"liga-russa\") em todas as edições, conferido com a matriz da Wikipédia (trava do isr-1) e "
-        "com as rodadas da RSSSF como voto. O leitor `rodadas_rsssf` lê a página UTF-16, para no detalhe dos jogos e "
-        "nas divisões de baixo e aceita os diacríticos desde 2024/25. Em 1992 a base é a matriz, com as datas do ogol"
-        " e as rodadas da RSSSF (`casar_rsssf`). Pontos: 2 por vitória até 1994 e 3 desde 1995.",
+        "Base: o ogol (\"liga-russa\") em todas as edições, conferido com a matriz da Wikipédia (trava do isr-1) "
+        "e com as rodadas da RSSSF como voto. O leitor `rodadas_rsssf` lê a página UTF-16, para no detalhe dos "
+        "jogos e nas divisões de baixo e aceita os diacríticos desde 2024/25. Em 1992 a base é a matriz, com as "
+        "datas do ogol e as rodadas da RSSSF (`casar_rsssf`). Pontos: 2 por vitória até 1994 e 3 desde 1995.",
         "Formatos: em 1992, dois grupos e depois os grupos finais, que levam só os jogos com os do mesmo grupo "
         "(`LEVA_SO_DO_GRUPO`). Em 2011/12, os grupos finais ficam nas rodadas 31 a 44, pela rodada da RSSSF "
         "(`RODADA_RSSSF`). Os desempates pelo título de 1996 e 2002 ficam na fase \"Desempate da final\". Os 17 "
         "resultados dados fora de campo ficam com o placar técnico e o de campo na observação (`awd_rsssf`).",
-        "Correções do ogol: 6 jogos com o mando trocado (2009, 2010, 2011/12, 2014/15 e 2018/19, em `CORRIGE_MANDO`),"
-        " o \"WO\" de 2005, que foi jogado (3-1), 179 datas de jogos remarcados até 2006, pela RSSSF, e 9 desde 2007,"
-        " pela RSSSF com a ESPN. A hora fica a de Moscou: a da ESPN (UTC) ou a do ogol, que vem no horário de "
-        "Brasília, convertida pelo fuso.py; a meia-noite que o ogol põe quando não tem a hora (19:00 a 22:00 de "
-        "Brasília) fica sem hora. Não caíram: Torpedo-ZIL em 2003, FC Moscow em 2009, Saturn em 2010, Amkar em "
-        "2017/18 e Khimki em 2024/25.",
+        "Correções do ogol: 6 jogos com o mando trocado (2009, 2010, 2011/12, 2014/15 e 2018/19, em "
+        "`CORRIGE_MANDO`), o \"WO\" de 2005, que foi jogado (3-1), as datas até 2006 pelo transfermarkt e pela "
+        "RSSSF quando os dois concordam (501 jogos, `decidir_datas`) mais 11 de 1992 só pela RSSSF (remarcados), "
+        "e 9 desde 2007, pela RSSSF com a ESPN. A hora fica a de Moscou: a da ESPN (UTC) ou a do ogol, que vem "
+        "no horário de Brasília, convertida pelo fuso.py; a meia-noite que o ogol põe quando não tem a hora "
+        "(19:00 a 22:00 de Brasília) fica sem hora. Não caíram: FC Moscow em 2009, Saturn em 2010, Amkar em "
+        "2017/18 e Khimki em 2024/25; o Anzhi de 2017/18 perdeu o play-off e ficou com a vaga do Amkar "
+        "(\"rebaixado em campo, readmitido\", `READMITIDOS`, D-18 d).",
+        "Revisão de 26/12/2026 (1ª revisão, docs/revisao/rus-1.md, 11 achados). Ordem oficial: a dupla de fontes "
+        "que concorda entre a Wikipédia en, a RSSSF e a Wikipédia ru (`ordem.ordem_oficial`; 1993 CSKA 9º, 2001 "
+        "Alania 11º e 2006 Spartak Nalchik 9º, pela RSSSF e pela ru); a trava \"pontos fora de ordem\" passa com "
+        "--estrito, sem exceções declaradas. 1992: os números das tabelas publicadas dos grupos finais (14 e 22 "
+        "jogos, `ULTIMA_FASE`, D-74), sem o \"ajuste\" de -2 a -20. O ano da data da RSSSF nas temporadas de ano "
+        "civil é o da temporada (Spartak x Krylia Sovetov de 1999 em 07/04/1999). Artilheiros: o leitor comum "
+        "`artilheiros_rsssf` (entra 2004, Kerzhakov, 18), só com a 2ª fonte, a tabela da Wikipédia en (D-75; os "
+        "37 conferem). Identidade: o Torpedo-ZIL e o Torpedo-Metallurg (2001 a 2003) no FC Moscow, com os nomes "
+        "de época (D-237), e o Rotor de 2020/21 com chave própria, \"Rotor Volgograd (2016)\" (D-231, pela "
+        "D-230). Conferidos sem mudança: os W.O. (17, todos com \"awd\") e os nomes de época (`EPOCAS` igual ao "
+        "`epocas.epocas()` comum). As regras de intervalo de datas (D-228, D-245, D-246) não se aplicam: a data "
+        "vem sempre do ogol, que dá o dia.",
     ],
     "isl-1": [
         "Base: o ogol em 1955, 1956 e desde 1970, conferido com a matriz da Wikipédia (trava do isr-1) e com as "
@@ -1374,11 +1598,12 @@ REVISAO: dict[str, list[str]] = {
         "ao clube poliesportivo e ao futebol masculino juntos; ÍB Akureyri, ÍBH e ÍBÍ à parte; o Leiftur no KF, "
         "com o nome da época; os links ao KA com o nome \"ÍBA\" (1965 a 1968 e 1970) são o ÍB Akureyri; em 1930, "
         "a linha do ÍBV com o link do KA (LINK_TEMPORADA).",
-        "D-228 (25/12/2026): os 59 jogos das rodadas de vários dias da RSSSF em 1997 (29) e 1998 (30) (\"Round 9 "
-        "[Jul 6,7]\", \"Round 8 [Jul 1,2,3]\") ficam com o dia do ogol, todos dentro do intervalo. 1993: os 9 "
-        "jogos em casa do Þór Akureyri com 19:00 no ogol (a meia-noite da Europa Central vista de Brasília; "
-        "22:00 na Islândia) ficam sem hora. É a hora desconhecida do ogol, os outros 81 jogos do ano não têm "
-        "hora e não há outra fonte para conferir; a PE-55 não se aplica.",
+        "D-228 e D-245 (25 e 26/12/2026): os 59 jogos das rodadas de vários dias da RSSSF em 1997 (29) e 1998 "
+        "(30) ('Round 9 [Jul 6,7]', 'Round 8 [Jul 1,2,3]') ficam com o dia do ogol, todos dentro do intervalo, "
+        "com 'data entre ... (a página dá só o intervalo; dia do ogol)'. 1993: os 9 jogos em casa do Þór "
+        "Akureyri com 19:00 no ogol (a meia-noite da Europa Central vista de Brasília; 22:00 na Islândia) ficam "
+        "sem hora. É a hora desconhecida do ogol, os outros 81 jogos do ano não têm hora e não há outra fonte "
+        "para conferir; a PE-55 não se aplica.",
     ],
     "irl-1": [
         "Base: o ogol desde 1996/97, com as edições pelo id (OGOL_ID: o rótulo é o ano do fim, e \"2003\" se "
@@ -1405,36 +1630,59 @@ REVISAO: dict[str, list[str]] = {
         "estão como n/p (JOGOS_ANULADOS). 2006 vem das rodadas da RSSSF. 2012 vem do football-data, com a rodada "
         "do ogol em que o adversário folga. O Sligo 1-3 Monaghan da matriz da RSSSF é o jogo da copa e fica de "
         "fora (ANULADOS_FORA).",
-        "D-228 (25/12/2026): de 1996/97 a 1998/99, 196 jogos estão em rodadas de vários dias da RSSSF (\"Round "
-        "13 [Nov 21-23]\"), e todos ficam com o dia do ogol. 187 foram casados um a um (mesmo par e placar; a "
-        "mesma rodada ou a data mais perto). Desses, 11 caem fora do intervalo, quase todos na sexta antes do "
-        "fim de semana da rodada, com o aviso na observação. A data no começo da nota do jogo (\"[Jan 28; "
-        "originally abandoned ...]\") vale como a do jogo e anula o intervalo.",
+        "D-228 e D-245 (25 e 26/12/2026): de 1996/97 a 1998/99, 196 jogos estão em rodadas de vários dias da "
+        "RSSSF ('Round 13 [Nov 21-23]'). 187 foram casados um a um com o ogol (mesmo par e placar; a mesma "
+        "rodada ou a data mais perto). 176 ficam com o dia do ogol e 'data entre ... (a página dá só o "
+        "intervalo; dia do ogol)'. Os 11 em que o ogol dá um dia fora do intervalo (sempre o dia anterior, quase "
+        "sempre a sexta, o dia que o ogol dá quando não tem a hora) ficam sem data e sem hora, com '...; o ogol "
+        "dá DD/MM/AAAA, fora dele' (intervalos.decidir). A data no começo da nota do jogo ('[Jan 28; originally "
+        "abandoned ...]') vale como a do jogo e anula o intervalo. A trava 'pontos fora de ordem' tem declarado "
+        "o split depois do 6º em 1992/93 e 1993/94 (EXCECOES_ORDEM).",
     ],
     "arm-1": [
         "Base: o ogol desde 2007, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF "
-        "(voto). De 1992 a 2006, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF de 1996/97 a 2006 "
-        "(casar_rsssf). O rodadas_rsssf foi adaptado: lê \"A - B 1-0\" em 1996/97 e 1997, \"(annulled)\" no fim da "
-        "linha e o índice no topo das páginas desde 2019/20. A página da competição no ogol não tem o seletor de "
-        "edições, e o baixador usa a de uma edição. 2 pontos por vitória de 1992 a 1994.",
-        "Formatos: em 1992, grupos e grupos finais com o confronto direto da 1ª fase (LEVA_SO_DO_GRUPO; classificação"
-        " pelas tabelas finais, ULTIMA_FASE), e o título dividido (CO_CAMPEAO, coluna co_campeao = Pyunik, D-07). "
-        "1995 sem campeão (SEM_CAMPEAO). Em 2005, a tabela de partida do grupo do título fica fora (TABELAS_FORA) e o"
-        " grupo de rebaixamento vem do \"OneLegResult\". O desempate de 2008 entra por EXTRAS_OGOL. 1994: um 14-1 da "
-        "matriz vira 4-1 pela matriz da RSSSF.",
-        "Correções do ogol: nos jogos adiados de 2007 e 2022/23, o ogol repete o resultado e o mando do outro jogo do"
-        " par e troca as rodadas (4 jogos, CORRIGE_MANDO e CORRIGE_RODADA). Também foram corrigidos 2 placares de "
-        "2012/13, o W.O. de 2017/18 (0-2 em campo, 0-3 valendo) e o Lori x Ararat de 2019/20 (cancelado, fica fora). "
-        "Anulados (n/p, com o placar de campo da RSSSF): Karabakh Stepanakert em 1999, Kilikia em 2001, Gandzasar em "
-        "2020/21 e Sevan em 2021/22. Não caíram: Kilikia e Shengavit (1992), BKMA (1996/97), Pyunik (1998), Araks "
-        "Ararat (2000), Spartak Yerevan (2002), Lernagorts Kapan e Lernayin Artsakh (2005), Kilikia (2010), Impuls "
-        "(2012/13), Ulisses e Mika (2015/16), FC Yerevan (2019/20), Lori (2020/21), Noravank (2021/22) e West Armenia"
-        " (2024/25).",
-        "Identidade 1 (22/12/2026): 44 clubes. Banants = Urartu, Tsement = Araks Ararat, Artsakh = Noah, Zvartnots "
-        "Echmiadzin = BMA-Arai, Lori Vanadzor = Lori, e os dois Impuls num clube só. O Pyunik junta o [I] e o [II]; o"
-        " Kilikia fica à parte, e o Kilikia de 1992 entra nele pelo link. O Karabakh Stepanakert de 1999 é o Lernayin"
-        " Artsakh. Lernayin Artsakh e Yerazank (Nagorno-Karabakh) têm país ARM, com a observação na coluna observacao"
-        " do clubes.csv.",
+        "(voto). De 1992 a 2006, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF de 1996/97 a "
+        "2006 (casar_rsssf). O rodadas_rsssf foi adaptado: lê \"A - B 1-0\" em 1996/97 e 1997, \"(annulled)\" no "
+        "fim da linha e o índice no topo das páginas desde 2019/20. A página da competição no ogol não tem o "
+        "seletor de edições, e o baixador usa a de uma edição. 2 pontos por vitória de 1992 a 1994.",
+        "Formatos: em 1992, grupos e grupos finais com o confronto direto da 1ª fase (LEVA_SO_DO_GRUPO; "
+        "classificação pelas tabelas finais, ULTIMA_FASE), e o título dividido (CO_CAMPEAO, coluna co_campeao = "
+        "Pyunik, D-07). 1995 sem campeão (SEM_CAMPEAO). Em 2005, a tabela de partida do grupo do título fica "
+        "fora (TABELAS_FORA) e o grupo de rebaixamento vem do \"OneLegResult\". O desempate de 2008 entra por "
+        "EXTRAS_OGOL. 1994: um 14-1 da matriz vira 4-1 pela matriz da RSSSF.",
+        "Correções do ogol: nos jogos adiados de 2007 e 2022/23, o ogol repete o resultado e o mando do outro "
+        "jogo do par e troca as rodadas (4 jogos, CORRIGE_MANDO e CORRIGE_RODADA). Também foram corrigidos 2 "
+        "placares de 2012/13, o W.O. de 2017/18 (0-2 em campo, 0-3 valendo), o W.O. de 2011 Shirak 3-0 Gandzasar "
+        "(1-0 em campo; ARM1-005), o jogo adiado de 2011 Pyunik 2-2 Impuls em 14/10 (o ogol dá 1-0 em 18/09; "
+        "ARM1-009), o mando de 2015/16 Gandzasar 0-0 Urartu (RSSSF e transfermarkt) e o Lori x Ararat de 2019/20 "
+        "(cancelado, fica fora). Anulados (n/p, com o placar de campo da RSSSF): Karabakh Stepanakert em 1999, "
+        "Kilikia em 2001, Gandzasar em 2020/21 e Sevan em 2021/22. Rebaixado só na zona (D-18, "
+        "rebaixados.situacao_queda): a marca R da en, mais a linha da RSSSF onde a en não marca (ZONA_EXTRA). "
+        "Não caíram (NAO_REBAIXADOS): Kilikia (1992), Lernagorts Kapan e Shengavit (1992), Impuls (1993), Van "
+        "Yerevan e BKMA (1996/97), Kotayk (1997 e 2005), Pyunik (1998), FC Yerevan e Erebuni (1999), Araks "
+        "Ararat (2000), Spartak Yerevan, Ararat Yerevan, Lernayin Artsakh e Zvartnots-AAL (2002), Lernagorts "
+        "Kapan e Lernayin Artsakh (2005), Kilikia (2010), Impuls (2009) (2012/13), Ulisses e Mika (2015/16), FC "
+        "Yerevan (2019/20), Lori (2017) (2020/21), Noravank (2021/22) e West Armenia (2024/25). Rebaixados em "
+        "campo e readmitidos (READMITIDOS, com o motivo): Malatia (1992), Kilikia (1999), Lori (2001), Shirak "
+        "(2004, 2010 e 2025/26), BKMA Yerevan (2019) (2023/24) e Gandzasar (2024/25). 1995: os rebaixados da "
+        "RSSSF, com a nota da divergência (D-244).",
+        "Identidade 1 (22/12/2026) com as decisões de 26/12: 49 clubes. Banants = Urartu, Tsement = Araks "
+        "Ararat, Artsakh = Noah, Zvartnots Echmiadzin = BMA-Arai, Lori Vanadzor = Lori. D-235: o Pyunik junta o "
+        "[I] e o [II] (o de 2001 assumiu a história, como a federação), com nota no Pyunik e no Kilikia. D-234 "
+        "(refundação = outro clube): Kilikia (1992), Lori (2017), Impuls (2009), BKMA Yerevan (2019) e Araks "
+        "Ararat (2002) à parte, por temporada (clubes_arm.por_temporada), com a nota 'o clube atual se diz o "
+        "mesmo'. O Karabakh Stepanakert de 1999 é o Lernayin Artsakh. Lernayin Artsakh e Yerazank "
+        "(Nagorno-Karabakh) têm país ARM, com a observação na coluna observacao do clubes.csv.",
+        "Revisão de 26/12/2026 (1ª revisão, docs/revisao/arm-1.md). W.O. pela nota, com o leitor comum "
+        "fora_de_campo.ler: os 26 'Match awarded.' da matriz e 7 notas das rodadas da RSSSF (2009, 2010, 2015/16 "
+        "e os 'Technical result' de 2024/25) agora têm 'awd'. Datas por duas fontes (datas.data_por_fontes): o "
+        "transfermarkt (data/coleta/arm-1/transfermarkt/calendario.csv, baixar.py tm; o saison_id de 2007 e 2008 "
+        "é o ano anterior) e a data de um dia só da RSSSF contra o ogol mudam 16 datas, com a nota. As datas da "
+        "RSSSF passam pelo intervalos.py (D-228, D-246). Os nomes de época saem pelo epocas.py (21 entradas). A "
+        "ordem da en é conferida com a da RSSSF pelo ordem.ordem_oficial (só diverge em 2008, pelo desempate, e "
+        "em 2020/21, onde a ru dá a ordem da en); a trava 'pontos fora de ordem' passa com --estrito. "
+        "Artilheiros: Ara Hakobyan em 1998, 2000 e 2003 (CORRIGE_ARTILHEIRO, pela ru e pelo artigo en). A "
+        "Wikipédia ru entra como 3ª fonte nos casos do parecer, pelas páginas baixadas pela revisão.",
     ],
     "lva-1": [
         "Base: o ogol desde 2005, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da RSSSF "
@@ -1450,18 +1698,27 @@ REVISAO: dict[str, list[str]] = {
         "Universitāte de 1997 foram corrigidos. Anulados (n/p, o clube no fim e sem números): Gulbene 2015, "
         "Babīte 2017, Ventspils 2021.",
         "Não caíram (D-18): VEF 1994 (fusão no DAG Liepāja), Interskonto 1994 (sem motivo nas fontes), "
-        "Universitāte 1997, LU/Daugava 1998, PFK/Daugava 2002, Gauja 2003, Daugava Daugavpils, FK Rīga e Vindava "
-        "em 2008, Dinaburg 2009 (excluído), Blāzma 2010, Metalurgs 2013, os dois Daugava de 2014 (excluídos), "
-        "Skonto 2015, Jelgava 2020, Noah 2021, Spartaks 2022 e Valmiera 2024 (rebaixado à força). Antes da "
-        "guerra: V Kuze 1936. Identidade: o Olimpija Liepāja de 1990 a 1993 é o Liepājas Metalurgs; o "
-        "Interskonto, o Skonto/Metāls e o Ķīmiķis ficam à parte (NOME_TEMPORADA); o ogol usa um só código para "
-        "dois clubes em 5 casos (OGOL_TEMPORADA).",
+        "Pārdaugava e Gemma 1994 (dissolvidos depois da temporada, 6º e 10º, fora da zona: Wikipédia 'Dissolved "
+        "after the season'), Starts 1996 (6º, no grupo do título: não cumpriu as exigências da LFF, let97.html), "
+        "Universitāte 1997, Lokomotīve 1997 (8º, fora da zona: desistiu da Virslīga de 1998, let97.html), "
+        "LU/Daugava 1998, PFK/Daugava 2002, Gauja 2003, Daugava Daugavpils, FK Rīga e Vindava em 2008, Dinaburg "
+        "2009 (excluído), Blāzma 2010, Metalurgs 2013, os dois Daugava de 2014 (excluídos), Skonto 2015, Jelgava "
+        "2020, Noah 2021, Spartaks 2022 e Valmiera 2024 (rebaixado à força). Readmitidos (D-18 d, 26/12/2026): o "
+        "FK Rēzekne (Blāzma) em 1997 e o FS Jelgava em 2024. Antes da guerra: V Kuze 1936. Identidade: o "
+        "Olimpija Liepāja de 1990 a 1993 é o Liepājas Metalurgs; o Interskonto, o Skonto/Metāls e o Ķīmiķis "
+        "ficam à parte (NOME_TEMPORADA); o ogol usa um só código para dois clubes em 5 casos (OGOL_TEMPORADA).",
         "Ajustes de 25/12/2026, antes da 1ª revisão. Os jogos do kazhe.lv entram só onde a matriz fecha, clube a "
         "clube, com a tabela publicada. Os autores dos gols das rodadas da RSSSF saem por "
         "coleta/lva-1/rsssf_autores.py, que o ltu-1 também usa; em 1997 o formato é entre parênteses. Também "
         "entram a D-228 e a data dos jogos do ogol com a hora desconhecida pela RSSSF (data_hora_desconhecida). "
         "Os pedaços de autores que iam para a observação como nota da RSSSF (76 jogos de 1999 a 2001) saíram. Os "
         "3 jogos com autores da RSSSF que não fecham ficam sem autores, com aviso no relatório.",
+        "Nomes de época (D-03; parecer de 26/12/2026, item 6): o EPOCAS, antes vazio, sai da função comum "
+        "(epocas_d03, com epocas.faixas), pelos nomes das tabelas da Wikipédia de cada temporada, sem a cidade "
+        "do começo do nome de exibição. São 16 clubes, por exemplo Vairogs e FK Rēzekne (Blāzma), Auseklis e "
+        "Vilan-D (Dinaburg), DAG-Liepāja e Baltika (Liepājas Metalurgs), Vidus, Amstrig e LU-Daugava (Torpedo "
+        "Rīga) e Valmiera Glass ViA. 5 formas curtas ou siglas ficam em EPOCAS_IGNORAR (Daugavpils, Tukums, "
+        "Rīgas FK, Rīgas FS, US).",
     ],
     "bih-1": [
         "Base: o ogol desde 2002/03, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1480,6 +1737,11 @@ REVISAO: dict[str, list[str]] = {
         "Drina Zvornik. 7 clubes sem artigo em inglês têm chave própria. 1994/95: os 7 clubes que não estão na "
         "liga de 1995/96 ficam como não rebaixados (D-18): foi um torneio de guerra, e nenhuma fonte dá queda em "
         "campo (decisão do Guilherme, 24/12/2026).",
+        "Parecer de 26/12/2026. Item 1: não caíram o Mladost Doboj Kakanj e o Krupa em 2020/21 (licença negada, "
+        "RSSSF bih2021.html); o Radnik, 11º, fica \"rebaixado em campo, readmitido\". Item 2: exceções da trava "
+        "\"pontos fora de ordem\" em EXCECOES_ORDEM (o grupo final de 1994/95 e os play-offs do título de "
+        "1997/98 e 1999/00). D-247: os 14 eliminados na 1ª fase de 1994/95 (grupos de 6 e de 4) pelos pontos por "
+        "jogo. Nomes de época pela função comum (epocas.py).",
     ],
     "kvx-1": [
         "Base: o ogol desde 2016/17, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1500,6 +1762,9 @@ REVISAO: dict[str, list[str]] = {
         "Identidade 1 (23/12/2026): Kosova Vushtrri, Llamkos Kosova e Vushtrria juntos (FC Vushtrria); Minatori "
         "'89 com o Trepça '89; Gjilani '95 com o Gjilani; \"Kitka\" (1996/97) no Kika; \"Flamurtari "
         "(Prishtinë)\" na exibição.",
+        "W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py): o Drita x Besa Peja de 2002/03 "
+        "(RSSSF: \"probably not played and awarded 3-0\") fica \"awd\". O Besa Peja x Kosova (\"awarded 3-0?\") "
+        "fica com o 4-1 de campo, que as tabelas contam (WO_NAO_E).",
     ],
     "fin-1": [
         "Base: a Wikipédia em finlandês na era de copa (1908 a 1929, 1940 e 1942: montar_copa, com as tabelas "
@@ -1532,29 +1797,53 @@ REVISAO: dict[str, list[str]] = {
         "Wikipédia em inglês e o clube o que mais fontes dão (coleta/fin-1/artilheiros_fontes.py). O que ficou "
         "de fora de cada temporada está nas ocorrências; por exemplo, o Kimmo Tarkkio de 1990 e o Leo Turunen de "
         "1944, cujo clube é o Sudet pela RSSSF e o HJK nas outras fontes.",
+        "Ajustes de 26/12/2026 (parecer da revisão do lote 1, item 1; D-18): o MyPa (8º) e o Honka (11º) de 2014 "
+        "ficaram sem licença para 2015 por problemas financeiros, e o Honka de 2023 (5º, grupo do título) ficou "
+        "sem a licença da 1ª divisão para 2024 (RSSSF, fin2014.html e fin2023.html). Os três deixam de ser "
+        "rebaixados ('não caiu', NAO_REBAIXADOS). Conferi com a linha tracejada e os grupos de rebaixamento da "
+        "RSSSF os outros rebaixados que ficam fora do fim da tabela (1955, 1958, 1971, 1975, 1980, 1982, 1989, "
+        "2002, 2005, 2015, 2017, 2018, 2020): todos estão na zona ou perderam a barragem.",
     ],
     "kaz-1": [
         "Base: o ogol desde 2007 (as edições de 1992 a 2006 vêm vazias), conferido com a matriz da Wikipédia "
-        "(trava do isr-1) e com as rodadas da RSSSF. Vale a regra \"2 fontes contra 1\": a matriz e a RSSSF de "
-        "acordo contra o ogol, como nos 6 jogos de 2009. Antes de 2007 a base é a matriz, com a rodada, a data e "
-        "o 3º placar das rodadas da RSSSF (1997 a 2006: casar_rsssf). De 1992 a 1994 entram as matrizes da RSSSF "
-        "(casar_cruzada, novo). 2016 fica na matriz, com as datas do ogol, porque o calendário dele troca jogos "
-        "entre as fases. Pontos: 2 por vitória até 1994 e 3 desde 1995.",
+        "(trava do isr-1) e com as rodadas da RSSSF. Desde 26/12/2026, o \"2 fontes contra 1\" (a matriz e a "
+        "RSSSF de acordo contra o ogol) passa pelo datas.corrigir_par: primeiro a troca de mando, só depois a de "
+        "placar. Em 2009, os pares Tobol x Vostok e Atyrau x Shakhter ficam com o mando trocado, não o placar "
+        "(KAZ1-013). A data do ogol sai quando o transfermarkt e a RSSSF dão o mesmo dia, diferente "
+        "(datas.data_por_fontes: 27 jogos de 2007 a 2025, KAZ1-014). Antes de 2007 a base é a matriz, com a "
+        "rodada, a data e o 3º placar das rodadas da RSSSF (1997 a 2006: casar_rsssf); o jogo sem data recebe a "
+        "data do transfermarkt (KAZ1-017). De 1992 a 1994 entram as matrizes da RSSSF (casar_cruzada). 2016 fica "
+        "na matriz, com as datas do ogol, porque o calendário dele troca jogos entre as fases. A Wikipédia ru é "
+        "a 3ª fonte (tabelas, matriz, \"Изменения\" e artilheiros). Pontos: 2 por vitória até 1994 e 3 desde "
+        "1995.",
         "Formatos: 1992 e 1993 em grupos A e B, e depois o grupo do título e o de rebaixamento (ULTIMA_FASE). Em "
-        "1992 os grupos levam o confronto do grupo da 1ª fase; em 1993 recomeçam do zero. Em 2002, 2010, 2011 e "
-        "2013 a 2016 há 1ª fase e grupos finais. Em 2010 e 2011 a tabela da 2ª fase com \"split6\" é dividida em "
-        "dois grupos. A metade dos pontos vale em 2011 e de 2013 a 2016. Os jogos de ouro (1997, 2000, 2008) "
-        "estão na fase \"Desempate\". 2020 foi interrompida, tem o Kairat como campeão e teve rebaixamento. Os "
-        "\"ANU\" do ogol ficam fora em 2020 e em 2024 (o FK Aksu, que não jogou).",
+        "1992 os grupos levam o confronto do grupo da 1ª fase; em 1993 recomeçam do zero. 1993 tem 26 clubes: o "
+        "Kokshetau (Okzhetpes) desistiu depois da 8ª rodada, com os resultados anulados, e fica no fim, sem "
+        "números (KAZ1-020). Em 2002, 2010, 2011 e 2013 a 2016 há 1ª fase e grupos finais. Em 2010 e 2011 a "
+        "tabela da 2ª fase com \"split6\" é dividida em dois grupos. A metade dos pontos vale em 2011 e de 2013 "
+        "a 2016. Os jogos de ouro (1997, 2000, 2008) estão na fase \"Desempate\". 2020 foi interrompida, tem o "
+        "Kairat como campeão e teve rebaixamento. Os \"ANU\" do ogol ficam fora em 2020 e em 2024 (o FK Aksu, "
+        "que não jogou).",
         "Corrigido com fonte: 2008 (o Vostok expulso, com 0-3 nos jogos restantes; o Shakhter 2-1 Vostok "
-        "anulado; dois W.O. do MegaSport revogados), 2012 (dois placares), 2014 (MESA: Aktobe x Kairat), 2015, "
-        "2019 (duas datas), 2023 e 2026 (W.O. e um jogo repetido pelo ogol). Pontos da RSSSF: 2002 (a Wikipédia "
-        "troca as linhas do Aktobe e do Shakhter), 2012 (Akzhayik com -3) e 2013 (a punição do Irtysh). Não "
-        "caíram (D-18): 14 clubes, listados em NAO_REBAIXADOS.",
-        "Identidade 1 (23/12/2026): 41 clubes. Os dois FK Astana ficam separados: o de 1964 é o Zhenis, o de "
+        "anulado; dois W.O. do MegaSport revogados), 2012 (dois placares), 2015, 2019 (duas datas), 2023 e 2026 "
+        "(W.O. e um jogo repetido pelo ogol). Pontos da RSSSF: 2002 (a Wikipédia troca as linhas do Aktobe e do "
+        "Shakhter), 2012 (Akzhayik com -3) e 2013 (a punição do Irtysh). Parecer de 26/12/2026: 11 placares do "
+        "transfermarkt em 1996, 1999 e 2006 (KAZ1-007); 2011 Aktobe 1-1 Astana pela matriz da ru (KAZ1-009); o "
+        "W.O. de 2014 Aktobe x Kairat com os gols do 3-0, como a RSSSF e a ru (DECIDIDOS, KAZ1-016); Kyzylzhar e "
+        "Okzhetpes de 2002 com os números publicados (KAZ1-010); Zhenis 2007 com 41 pontos e Vostok 2011 com 14 "
+        "(KAZ1-011, KAZ1-012). W.O. pela nota da matriz em 11 jogos de 1996, 1999 e 2001, e os 8 do Kokshe "
+        "depois da desistência em 1996 (fora_de_campo e WO_DESISTENTE). Nos empates em pontos vale a ordem da "
+        "RSSSF e da ru: 2004 (Ordabasy 13º) e 2021 (Aktobe 6º) (KAZ1-001, KAZ1-002). Rebaixado = só a zona "
+        "(ZONA; D-18): não caíram o Kyzylzhar de 1992, o Caspiy, o Zhetysu e o Tobol de 1996 (D-243) e o Taraz "
+        "de 2022. NAO_REBAIXADOS tem 27 saídas com o motivo, e READMITIDOS os 11 que ficaram na zona (D-18 d).",
+        "Identidade 1 (23/12/2026): 43 clubes. Os dois FK Astana ficam separados: o de 1964 é o Zhenis, o de "
         "2009 é o Astana. O CSKA Kairat liga ao CSKA Almaty. Pela exceção aprovada, o Zhiger fica à parte do "
-        "Ordabasy como \"Zhiger (Shymkent)\". \"Dostyk (Almaty)\" é o de 1993. O Okzhetpes de 1992 e o Azhar "
-        "seguem os links da Wikipédia, embora a RSSSF diga que o Kokshetau virou o Azhar em 1993.",
+        "Ordabasy como \"Zhiger (Shymkent)\". \"Dostyk (Almaty)\" é o de 1993. Pela D-230 (26/12/2026, "
+        "refundação = outro clube): o time de Shortandy/Stepnogorsk de 1997 a 1999 (Avtomobilist, Khimik, "
+        "Akmola) é o \"Akmola (Stepnogorsk)\", rebaixado em 1999 (D-239, KAZ1-005); o Elimai de 2024 a 2026 é o "
+        "\"Elimai\" (D-233, KAZ1-021). O Altai de Oskemen aparece como \"Altai (Oskemen)\" (D-35, KAZ1-015). O "
+        "Okzhetpes (Kokshetau) jogou 1993 e desistiu depois da 8ª rodada (KAZ1-020); o Azhar de 1993 é o Zenit "
+        "de 1992, rebaixado em campo e readmitido.",
     ],
     "mda-1": [
         "Base: o ogol desde 2007/08, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1564,19 +1853,31 @@ REVISAO: dict[str, list[str]] = {
         "duas fases, com a data do ogol (MATRIZ_COM_DATAS_OGOL), e o 2º quadro \"match2_\" da Faza 2. Pontos: 2 "
         "até 1993/94, 3 desde 1994/95.",
         "Fases: 1998/99 tem o grupo do título e o de rebaixamento, com os pontos levados. Na Faza 2, 2022/23 a "
-        "2024/25 começam do zero e 2025/26 começa com a metade dos pontos entre os 6 (BONUS). Os jogos de ouro "
-        "de 2015/16 (Dacia 0-1 Sheriff) e de 2016/17 (1-1, 0-3 nos pênaltis) estão na fase \"Desempate\". "
-        "FORA_ANULADOS tira os jogos anulados do ogol, da matriz e da RSSSF. Não caíram (D-18): Spumante "
-        "1996/97, Unisport 1998/99, Haiduc/Politehnica 2000/01, Tiligul-Tiras 2008/09, Iskra-Stal 2012/13, Rapid "
-        "2013/14, FC Tiraspol 2014/15, Academia e Saksan 2016/17, Dacia 2017, Dacia Buiucani e Speranța 2020/21, "
-        "Florești 2021/22, Sfîntul Gheorghe e Dinamo-Auto 2022/23.",
+        "2024/25 começam do zero, e 2025/26 começa com a metade dos pontos que os 6 fizeram entre si (BONUS). De "
+        "2022/23 a 2025/26, a classificação final é a tabela publicada da Faza 2 para os 6 (10 jogos; D-74, "
+        "ULTIMA_FASE, como na arm-1; MDA1-001). Em 2025/26 os pontos levados ficam em ajuste_pontos. Os 2 "
+        "últimos ficam com os jogos da Faza 1. Os jogos de ouro de 2015/16 (Dacia 0-1 Sheriff) e de 2016/17 "
+        "(1-1, 0-3 nos pênaltis) estão na fase \"Desempate\". FORA_ANULADOS tira os jogos anulados do ogol, da "
+        "matriz e da RSSSF. Não caíram (D-18): Spumante 1996/97, Unisport 1998/99, Haiduc/Politehnica 2000/01, "
+        "Tiligul-Tiras 2008/09, Sfîntul Gheorghe 2011/12 (sem a licença), Iskra-Stal 2012/13, Rapid 2013/14, FC "
+        "Tiraspol 2014/15, Academia e Saksan 2016/17, Dacia 2017, Dacia Buiucani e Speranța 2020/21, Florești "
+        "2021/22, Sfîntul Gheorghe e Dinamo-Auto 2022/23. Rebaixados em campo e readmitidos (D-18 d, "
+        "READMITIDOS, sem a marca e com a nota): Progresul/Vilia Briceni 1993/94, CSCA-Rapid e Costuleni "
+        "2011/12, Speranța Crihana Veche 2012/13, FC Bălți 2013/14 e Dinamo-Auto 2017. A zona de queda foi "
+        "conferida com a linha da RSSSF e a marca da Wikipédia (parecer de 26/12/2026).",
         "Correções com fonte: no ogol, Iskra-Stal 1-0 Nistru (2011/12), Zimbru 3-1 FC Tiraspol (2014/15) e duas "
         "datas e duas rodadas trocadas (Saksan 2016/17, Petrocub x Codru 2020/21). Na matriz, FC Tiraspol 4-0 "
-        "Dinamo-Auto (2014/15). Fica sem data o Moldova-Gaz x Unisport de 1998/99 (a data da RSSSF é "
-        "impossível). Identidade 1 (23/12/2026): o Constructorul fica com o FC Tiraspol, o Victoria Cahul de "
-        "1996 a 1998 e o CSCA-Steaua de 2007/08 com o Rapid Ghidighici, o Steaua de 2004/05 com o Rapid "
-        "Ghidighici (2005–2008), o Haiduc-Sporting com o Politehnica UTM e o FC Hîncești com o Petrocub, todos "
-        "pelos links. A RSSSF mistura UTF-8, entidades e bytes ISO-8859-2 (texto_rsssf).",
+        "Dinamo-Auto (2014/15). Desde 2017, a data do ogol é conferida com o calendário do transfermarkt "
+        "(data/coleta/mda-1/transfermarkt/, as páginas que a revisão baixou) e com a RSSSF "
+        "(datas.data_por_fontes). Em 6 jogos os dois concordam contra o ogol e fica a data deles, sem a hora do "
+        "ogol. O Moldova-Gaz x Unisport de 1998/99 fica sem data (a data da RSSSF é impossível). Os 4 jogos da "
+        "27ª rodada de 2005/06 ficam em 27/03/2006 (\"moved forward from May 14\"). Identidade 1 (23/12/2026), "
+        "seguindo os links: o Constructorul fica com o FC Tiraspol; o Victoria Cahul de 1996 a 1998 e o "
+        "CSCA-Steaua de 2007/08 com o Rapid Ghidighici; o Haiduc-Sporting com o Politehnica UTM; o FC Hîncești "
+        "com o Petrocub. Revisão de 26/12/2026: o Steaua de 2004/05 vai para o Rapid Ghidighici, o clube de "
+        "1950, com as cidades de cada época na observação (D-242). O Codru Călărași de 1992/93 a 1996/97 fica "
+        "com o nome e a cidade da época no cadastro, e não como ULIM Chișinău (MDA1-003). Os nomes de época vêm "
+        "do epocas.py comum (MDA1-004). A RSSSF mistura UTF-8, entidades e bytes ISO-8859-2 (texto_rsssf).",
     ],
     "fro-1": [
         "Base: de 1942 a 1946, o torneio da farhist da RSSSF (rsssf_fro.torneio), com o vencedor dos W.O. pela "
@@ -1625,6 +1926,11 @@ REVISAO: dict[str, list[str]] = {
         "(epoca:). Uma exceção aprovada: a Dinamo Durrës fica separada do Teuta. Ficam à parte os links "
         "vermelhos (Dinamo Shkodra, Dinamo Vlora, Spartaku Korçë, Spartaku Shkodër), os nomes sem link de 1945 "
         "(Liria Korçë, Ylli Shkodër) e o AF Elbasani, que tem artigo próprio.",
+        "Parecer de 26/12/2026. Item 4: 7 W.O. da matriz (\"Match awarded.\": 6 de 1966/67 e o Albpetrol x "
+        "Tirana de 1996/97) com \"awd\". D-247: os eliminados na 1ª fase de 1931, 1948 e 1952 (grupos de "
+        "tamanhos diferentes) pelos pontos por jogo. A trava \"pontos fora de ordem\" acusa 13 casos de 1936 a "
+        "1952: a Wikipédia e a RSSSF divergem na ordem, ou a matriz não fecha. Sem 3ª fonte, fica a ordem da "
+        "Wikipédia (AVISO, decisão pendente).",
     ],
     "mkd-1": [
         "Base: o ogol desde 2005/06, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1648,6 +1954,10 @@ REVISAO: dict[str, list[str]] = {
         "Brasília, fora do padrão das outras rodadas. O transfermarkt dá Struga x Makedonija G.P. em 14/03 às "
         "12:00, Vardar x AP Brera Strumica em 14/03 às 14:30, Tikvesh x Shkupi às 12:00 e Shkëndija x Arsimi às "
         "14:30. Fica o ogol, com a observação em cada jogo (OBS_OGOL), porque falta uma 3ª fonte.",
+        "Parecer de 26/12/2026. Item 3 (D-74): em 2001/02 os grupos do título e de rebaixamento levam só o "
+        "confronto direto da fase regular. A classificação traz os números publicados dos grupos (20 jogos, "
+        "ajuste 0; ULTIMA_FASE). Item 4: 13 W.O. da matriz de 1992/93 a 1998/99 com \"awd\" e o placar de campo "
+        "na observação.",
     ],
     "blr-1": [
         "Base: o ogol desde 1999, pelos ids das edições (OGOL_ID em edicoes.py; numa das vezes o ogol devolveu a "
@@ -1667,15 +1977,30 @@ REVISAO: dict[str, list[str]] = {
         "Correções com fonte, com a RSSSF e a matriz de acordo contra o ogol: o mando trocado pelo ogol em 2006, "
         "2007, 2009, 2015, 2016, 2021, 2023, 2025 e 2026 (MANDO_RSSSF e CORRIGE_MANDO; em 2012, pela tabela "
         "cruzada da RSSSF); as datas que davam dois jogos no mesmo dia a um clube em 2006, 2016, 2023, 2024 e "
-        "2025; as rodadas trocadas em 2021, 2023 e 2026; placares de 2005, 2008 e 2012 (regra \"2 fontes contra "
-        "1\"). Não caíram (D-18): Ataka e Transmash em 1997, Torpedo Minsk em 2004 e em 2019, Krumkachy em 2017, "
-        "Luch e Dnepr em 2018 (a fusão no Dnyapro), Gorodeya em 2020, Rukh e Sputnik em 2021.",
-        "Identidade 1 (23/12/2026), com 45 clubes. Juntos, pelos links: o FC Dinamo Brest com o FC Dynamo Brest; "
+        "2025; as rodadas trocadas em 2021, 2023 e 2026; e placares de 2005, 2008 e 2012 (regra '2 fontes contra "
+        "1'). Não caíram (D-18): Ataka e Transmash em 1997, Torpedo Minsk em 2004 e em 2019, Krumkachy em 2017, "
+        "Luch em 2018 (a fusão com o Dnepr), Gorodeya em 2020, Rukh e Sputnik em 2021. O Dnepr de 2018 (16º, "
+        "abaixo da linha da RSSSF) fica 'rebaixado em campo, readmitido' (D-18 d, READMITIDOS). Rebaixados "
+        "conferidos em 26/12/2026 com a zona e as notas das tabelas da RSSSF (rebaixados.notas_rsssf): sem outra "
+        "mudança.",
+        "Identidade 1 (23/12/2026), com 44 clubes. Juntos pelos links: o FC Dinamo Brest com o FC Dynamo Brest; "
         "o SKB-Lokomotiv com o Lokomotiv Vitebsk (1986); o Energetik-BGU com o SKA-1938; o Rukh com o Football "
-        "Center Brest; o Granit com o Mikashevichi; o Vedrich com o Rechitsa (FC Rechitsa-2014). Separados: o "
-        "Dnepr e o Dnyapro Mogilev (o Dnyapro só em 2019); o FC Vitebsk, o Lokomotiv Vitebsk e o Maxline "
-        "Vitebsk; o FC Bobruisk e o Belshina. As páginas da RSSSF vêm em ASCII, cp1252, UTF-16 e UTF-8 "
-        "(texto_rsssf), e os nomes em três grafias: russa, bielorrussa e latina bielorrussa (PADROES e esd).",
+        "Center Brest; o Granit com o Mikashevichi; o Vedrich com o Rechitsa (FC Rechitsa-2014). Pela D-238 "
+        "(26/12/2026), o Dnepr e o Dnyapro Mogilev de 2019 num cadastro só, com 'Dnyapro Mogilev' como nome da "
+        "época. Separados: o FC Vitebsk, o Lokomotiv Vitebsk e o Maxline Vitebsk; o FC Bobruisk e o Belshina. Os "
+        "nomes da época (D-03) saem da 1ª tabela da Wikipédia de cada temporada (epocas.epocas): 35 entradas. As "
+        "páginas da RSSSF vêm em ASCII, cp1252, UTF-16 e UTF-8 (texto_rsssf), e os nomes em três grafias: russa, "
+        "bielorrussa e latina bielorrussa (PADROES e esd).",
+        "Revisão de 26/12/2026 (BLR1-001 a 006, D-238, itens comuns 1 a 8). O transfermarkt entra como fonte "
+        "(datas_tm): casado pelo par e pelo placar, com os nomes votados por transfermarkt.votar_nomes. 74 datas "
+        "do ogol passam a ser as do transfermarkt e da RSSSF (datas.data_por_fontes), e 3 jogos ganham a rodada "
+        "dos dois. Entram 1.315 datas novas de 1992 a 1998: 1.095 só do transfermarkt e 220 pela D-245; 19 ficam "
+        "pela D-228. Os 3 W.O. só com a nota da matriz (1993/94 e o outono de 1995) ganham 'awd' "
+        "(fora_de_campo.ler). Artilheiros pela D-75 (RSSSF, Wikipédia ru, transfermarkt). Ordem oficial "
+        "conferida com a Wikipédia ru (ordem_ru, ordem.ordem_oficial): nas 6 tabelas em que en e RSSSF divergem, "
+        "a ru fica com a en em 5; a fase regular de 2014 fica com a RSSSF e a ru, fora da classificação final. A "
+        "trava de pontos fora de ordem não acusa nada (--estrito OK). As partidas de 1992 a 1996 e parte das "
+        "outras temporadas foram renumeradas pela ordem de data.",
     ],
     "ltu-1": [
         "A base é o ogol desde 2005, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1721,6 +2046,11 @@ REVISAO: dict[str, list[str]] = {
         "14 jogos anulados do Riteriai em 2026. Também entram a D-228 (_intervalo_rs no leitor das rodadas) e a "
         "data da RSSSF nos jogos do ogol com a hora desconhecida (data_hora_desconhecida), em 2005 a 2007. Com a "
         "ordem por data, 5 ids de 2005 trocaram de jogo.",
+        "Ajustes de 26/12/2026 (parecer da revisão do lote 1): o Freya Klaipėda de 1931 (3º; só o 7º caiu, na "
+        "barragem) jogou 1932 como Freya VfR Klaipėda, então não caiu. D-246: em 2000, o FBK Kaunas 5-1 "
+        "Atlantas, que a página dá recuado e sem hora logo abaixo de '[Oct 24?]', agora é lido (rodada 18) e "
+        "fica em 24/10/2000, com 'data incerta (a página: 24/10?)'. Em 1933, o Spielvereinigung e o Makabi "
+        "Kaunas (com '*', sem nota) continuam rebaixados: não há prova da zona.",
     ],
     "gib-1": [
         "Base: o ogol desde 2013/14 (\"liga-gibraltina/2631\", pelo id de cada edição, porque o endereço sem o "
@@ -1826,6 +2156,10 @@ REVISAO: dict[str, list[str]] = {
         "Sliema Wanderers (LINK_NOME), e os rótulos do Ħamrun e do Valletta, trocados na matriz de 1992/93, "
         "foram corrigidos (TROCA_MATRIZ). O Marsaxlokk de 2008/09 não caiu em campo (D-18). O Msida e o Ħamrun "
         "caíram em 2008/09, mas foram readmitidos. Até 1944/45, as fontes não dão rebaixamento.",
+        "Ajuste de 26/12/2026 (parecer da revisão do lote 1, item 1; D-18): o St. Andrews (Luxol) de 1993/94, "
+        "7º, fora da zona ('Rabat and Mqabba relegated', malt94.html), fundiu-se com o Birkirkara no Birkirkara "
+        "Luxol, então não caiu. O Floriana x Hamrun de 1977/78 ('rated as a win for Ħamrun with the same "
+        "result') fica com o 0-0 de campo e os pontos passados (-1 e +1), como as tabelas.",
     ],
     "est-1": [
         "Base: de 1921 a 1928, o mata-mata pela Wikipédia em estoniano (coleta/est-1/wiki_et.py: data, hora, "
@@ -1854,6 +2188,14 @@ REVISAO: dict[str, list[str]] = {
         "(Tartu FC DAG). Os clubes do entreguerras com o nome de um clube de hoje ficam separados (ESS Kalev "
         "Tallinn, SS Tervis Pärnu, SS Kalju Nõmme, SS Kalev Pärnu). 'Flora (Tallinn)' leva a cidade por causa do "
         "Flora do Suriname.",
+        "Ajustes de 26/12/2026 (parecer da revisão do lote 1). Rebaixamento (D-18): o Legion de 2022 ganhou a "
+        "barragem e desistiu antes de 2023, então não caiu. O Vaprus de 2021 e de 2022 e o Tammeka de 2012 levam "
+        "'rebaixado em campo, readmitido' (READMITIDOS), pelo texto da RSSSF. Trava 'pontos fora de ordem': os 7 "
+        "casos do TVMK de 2008, posto em 10º pela federação, estão declarados em EXCECOES_ORDEM. Datas: os jogos "
+        "de junho da primavera de 1997/98 ficavam em 1997 (o ano de início valia desde junho); agora ficam em "
+        "1998. Nomes de época (D-03): saem da função comum (epocas_d03, com epocas.faixas), sem a cidade do "
+        "começo do nome de exibição; 4 formas curtas ficam em EPOCAS_IGNORAR (Kalju, Paide e o 'Jalgpalliklubi' "
+        "por extenso).",
     ],
     "geo-1": [
         "Base: desde 2005/06, o ogol, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
@@ -1865,26 +2207,48 @@ REVISAO: dict[str, list[str]] = {
         "(casar_cruzada), lidas pela coluna do cabeçalho, com \"3-0*\" como jogo não disputado e o turno único "
         "de 1991 tratado à parte. Pontos: 3 por vitória desde 1990.",
         "Formatos: 1991 em turno único. 1993/94 em grupos Leste e Oeste e depois o grupo do título e o de "
-        "rebaixamento, que recomeçam do zero (ULTIMA_FASE). 1999/2000 em grupos A e B e depois os grupos finais. "
-        "De 2000/01 a 2003/04 e de 2011/12 a 2013/14, 1ª fase e grupos finais. De 1999/2000 a 2003/04, cada "
-        "clube leva para o grupo final a metade dos pontos da 1ª fase, arredondada para cima (METADE); em "
-        "2000/01, as punições do Merani e do Sioni saem desse bônus (PUNICAO_NO_BONUS). Em 2011/12, o grupo do "
-        "título leva os jogos da 1ª fase entre os 8 clubes dele (LEVA_SO_DO_GRUPO), e o grupo misto com a "
-        "Pirveli Liga fica fora. O desempate de 2003/04 e os play-offs de 2016 vêm das fichas da Wikipédia "
-        "(fichas_wiki, novo), com os autores dos gols, o estádio, o público e o árbitro, e a classificação de "
-        "2016 segue os play-offs (ordem_playoffs). No W.O. duplo, a derrota para os dois conta 0-3 para cada um, "
-        "com os 3 gols nas tabelas, menos em 1994/95 (DOIS_SEM_GOLS); no ogol, o de 2009/10 (DOIS_OGOL).",
+        "rebaixamento, que recomeçam do zero. 1999/2000 em grupos A e B e depois os grupos finais. De 2000/01 a "
+        "2003/04 e de 2011/12 a 2013/14, 1ª fase e grupos finais. De 1999/2000 a 2003/04, cada clube leva para o "
+        "grupo final a metade dos pontos da 1ª fase, arredondada para cima (METADE). Em 2000/01, as punições do "
+        "Merani (o FC Tbilisi) e do Sioni saem desse bônus (PUNICAO_NO_BONUS). Em 2011/12, o grupo do título "
+        "leva os jogos da 1ª fase entre os 8 clubes dele (LEVA_SO_DO_GRUPO), e o grupo misto com a Pirveli Liga "
+        "fica fora. A classificação final traz a tabela publicada da última fase (D-74, ULTIMA_FASE) em 1993/94, "
+        "de 1999/2000 a 2003/04 (o bônus fica em ajuste_pontos) e em 2011/12. Nessa última, a tabela é a de 28 "
+        "jogos, com o Kolkheti pela linha da RSSSF, e os 4 que foram para o grupo de acesso ficam com os 22 "
+        "jogos da 1ª fase. O desempate de 2003/04 e os play-offs de 2016 vêm das fichas da Wikipédia "
+        "(fichas_wiki), com os autores dos gols, o estádio, o público e o árbitro. Em 2016, depois dos "
+        "play-offs, os eliminados na fase de grupos vão pelos pontos por jogo (D-02 e D-247, GEO1-002), e os "
+        "números somam os grupos, a final e o playoff de 3º, sem as barragens. No W.O. duplo, a derrota para os "
+        "dois conta 0-3 para cada um, com os 3 gols nas tabelas, menos em 1994/95 (DOIS_SEM_GOLS); no ogol, o de "
+        "2009/10 (DOIS_OGOL).",
         "Corrigido com fonte: o clube trocado no ogol, que dá o FC Rustavi de 2018, 2019 e 2026 com o código do "
-        "Metalurgi e o Merani Martvili de 2011/12 a 2013/14 com o do Merani Tbilisi; 4 mandos (2011/12, 2012/13, "
-        "2013/14 e 2025); 3 placares e 2 datas do ogol (2005/06, 2008/09, 2009/10, 2013/14 e 2025); os 7 W.O. do "
-        "Zestaponi em 2014/15; e os pontos do Kolkheti em 2011/12, pela RSSSF. Não caíram: o Liakhvi em 1990; o "
-        "Mziuri, o Amirani e o Kolkheti Khobi em 1991/92; o Tskhumi em 1992/93; o Shevardeni em 1995/96; o "
-        "Merani em 2002/03; o FC Tbilisi, o Kolkheti Poti e o Tskhinvali em 2005/06; o Torpedo e o Chikhura em "
-        "2006/07; o Meskheti em 2008/09; e o Zestaponi em 2014/15.",
+        "Metalurgi e o Merani Martvili de 2011/12 a 2013/14 com o do Merani Tbilisi. Também: 4 mandos (2011/12, "
+        "2012/13, 2013/14 e 2025); 3 placares e 2 datas do ogol (2005/06, 2008/09, 2009/10, 2013/14 e 2025); os "
+        "7 W.O. do Zestaponi em 2014/15; e os pontos do Kolkheti em 2011/12, pela RSSSF. Na revisão de "
+        "26/12/2026 entraram: os 412 mandos de 1990 a 1993/94 pela RSSSF e pela Wikipédia ru; as 13 datas do "
+        "transfermarkt e da RSSSF no lugar das do ogol; os 21 W.O. com a nota \"Match awarded\" da matriz, que "
+        "ficaram com \"awd\"; e o autor \"Imedadze (\" de 2000/01. Não caíram: o Liakhvi em 1990; o Mziuri, o "
+        "Amirani e o Kolkheti Khobi em 1991/92; o Tskhumi em 1992/93; o Shevardeni em 1995/96; o FC Tbilisi, o "
+        "Kolkheti Poti e o Tskhinvali em 2005/06; o Torpedo e o Chikhura em 2006/07; o Meskheti em 2008/09; e o "
+        "Zestaponi em 2014/15. Uma trava (D-18) para o importador se alguém sair fora da zona de queda sem "
+        "motivo. Em 2011/12, a zona é o grupo de acesso e rebaixamento (ZONA_QUEDA).",
         "Identidade 1 (23/12/2026): 55 clubes. O FC Rustavi fica separado do Metalurgi Rustavi, que inclui o "
-        "Gorda e o Olimpi; o Merani Tbilisi (2015) leva o ano na chave; o TSU Tbilisi, link vermelho, tem a "
-        "chave do nome. Os redirecionamentos e as exceções estão explicados em clubes_geo.py, e os apelidos de "
-        "temporada da RSSSF em RSSSF_APELIDOS_T.",
+        "Gorda e o Olimpi. O Merani Tbilisi (2015) leva o ano na chave. O TSU Tbilisi, link vermelho, tem a "
+        "chave do nome e fica à parte do Shevardeni-1906 (D-240, 26/12/2026). O Merani-91 / Merani-Olimpi "
+        "(1996/97 a 2002/03) é o FC Tbilisi, com troca de nome (D-241, 26/12/2026, pela RSSSF e pela Wikipédia "
+        "ru), e o Merani Tbilisi é só o de 2006/07 e 2007/08. Os nomes de época saem do epocas.py comum "
+        "(GEO1-004): Batumi, Kutaisi, Iberia, Sanavardo, Lokomotivi, Liakhvi, Spartaki Tskhinvali, Magharoeli, "
+        "Merani-91 e outros. Os redirecionamentos e as exceções estão explicados em clubes_geo.py, e os apelidos "
+        "de temporada da RSSSF em RSSSF_APELIDOS_T.",
+        "Revisão de 26/12/2026 (parecer do lote 1 da ex-URSS: 11 achados GEO1, nenhum alto; D-240 e D-241). "
+        "Fontes novas: o transfermarkt (só tem a liga desde 2017; calendários em "
+        "data/coleta/geo-1/transfermarkt/) e a Wikipédia ru (páginas de temporada em "
+        "data/coleta/geo-1/wikipedia_ru/). As duas vieram do cache da revisão. A ru é o 3º voto no mando de 1990 "
+        "a 1993/94, e os clubes dela são casados pelos números das tabelas. O '2 contra 1' do ogol agora tenta a "
+        "troca de mando antes da de placar (datas.corrigir_par); nada mudou na geo-1. O W.O. pela nota da matriz "
+        "passa pelo fora_de_campo.ler. As datas da RSSSF seguem a D-228 e a D-246 (intervalos.py). A trava de "
+        "ordem (testar_carga --estrito) não acusa nada. Artilheiros: a RSSSF não tem a lista da liga, e o pacote "
+        "segue sem eles (D-75).",
     ],
     "nir-1": [
         "Base: o ogol desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1), com as rodadas da "
@@ -1991,6 +2355,12 @@ REVISAO: dict[str, list[str]] = {
         "grandes (ex.: em 2010/11, um jogo às 14:00 no ogol e às 19:30 na ESPN); vale conferir por amostra. Os "
         "jogos casados com a ESPN (mesmo dia, par e placar) têm \"+ ESPN\" na fonte. D-228: os 9 jogos da rodada "
         "29 de 1999/00 (\"[Mar 24,25]\" na RSSSF) ficam com o dia do ogol, todos dentro do intervalo.",
+        "Ajustes de 26/12/2026 (parecer da revisão do lote 1). Rebaixamento (D-18): o Haverfordwest de 1993/94 "
+        "saiu por conta própria para a Welsh Division One (Wikipédia: 'Resigned'), e o Llanelli de 2012/13 (11º) "
+        "foi liquidado depois de jogar todos os jogos (wal2013.html); os dois não caíram. O Afan Lido de 2012/13 "
+        "leva 'rebaixado em campo, readmitido'. D-245: os 9 jogos da rodada 29 de 1999/00 ('[Mar 24,25]') ficam "
+        "com o dia do ogol e 'data entre 24 e 25/03 (a página dá só o intervalo; dia do ogol)', pelo "
+        "intervalos.decidir.",
     ],
     "smr-1": [
         "A base de cada fase de liga é a fonte completa (com o número de jogos das tabelas publicadas) que fecha "
@@ -2027,6 +2397,13 @@ REVISAO: dict[str, list[str]] = {
         "Augusto Garcia Rufer e Matthias Bonetti estão empatados a 24 no ogol e no transfermarkt; as Wikipédias "
         "dão de 25 a 28, contados antes do fim. Em 1997/98, o \"Davide Vanucci\" da RSSSF é o Damiano Vannucci "
         "da lista da liga.",
+        "Ajustes de 26/12/2026 (parecer da revisão do lote 1). D-247: nas temporadas com a Fase de grupos de "
+        "dois grupos (de tamanhos diferentes), os que não foram ao play-off eram ordenados pela posição no "
+        "grupo; agora vão por pontos por jogo, saldo por jogo e gols pró por jogo (ordem.chave_d247). Mudam "
+        "posições do 5º ao 15º em 21 temporadas, sem mudar campeão nem vice. A trava 'pontos fora de ordem' tem "
+        "declarada a Segunda fase de 2018/19 e 2019/20 (EXCECOES_ORDEM): a ordem é a da tabela do grupo, que "
+        "começa do zero, e a coluna pontos soma a temporada. W.O. da nota da matriz (item 4): o Tre Fiori 3-0 La "
+        "Fiorita de 2011/12 é 'awd', com 'em campo 0-0'.",
     ],
     "urs-1": [
         "Base: a RSSSF jogo a jogo, lida por rsssf_urs.py, só na seção da 1ª divisão. As páginas vêm em cp1252 "
@@ -2051,38 +2428,67 @@ REVISAO: dict[str, list[str]] = {
         "1961 (dissolvido). O CDKA de 1936 outono voltou ao Grupo A em 1937. Em 1940, os rebaixados saem pela "
         "marca da RSSSF. Em 1991 ninguém caiu, porque as tabelas não marcam rebaixados. Identidade: em 1938, o "
         "Zenit Leningrad fica separado do Stalinets, que é o Zenit de hoje.",
+        "Parecer da revisão de 26/12/2026 (URS1-001 a 012). A ordem oficial sai de ordem.ordem_oficial: quando a "
+        "Wikipédia en e a RSSSF divergem, vale a dupla que concorda com a Wikipédia ru. Isso só acontece em "
+        "1980: 8º Ararat, 9º SKA, 10º Dinamo Minsk, pela RSSSF e pela ru (URS1-003). A trava \"pontos fora de "
+        "ordem\" fecha com --estrito. Identidade (D-230): o Volga de 1964 é \"Volga Gorky\" e o Spartak Tbilisi "
+        "de 1950-1951 é \"Spartak Tbilisi (1946)\", à parte dos clubes refundados do rus-1 e do geo-1. O Dinamo "
+        "Odessa de 1938-1939 continua à parte do Chornomorets (D-236 A), e o Torpedo de Gorky é \"Torpedo Nizhny "
+        "Novgorod\". Nomes de época (D-03) pela epocas.py comum, com o CDKA, o CDSA e o CSK MO forçados à mão. "
+        "Artilheiros só com 2 fontes (D-75): a lista da RSSSF pelo leitor comum, a tabela de medalhistas da ru e "
+        "a página da en. Por isso 1938 fica com Goncharenko 20 (ru e en; a RSSSF dá Ponomarev 19) e 1962 com "
+        "Mustygin 17 (ru e en; a RSSSF dá 4 empatados com 16). As páginas da ru usadas ficam em "
+        "data/coleta/urs-1/wikipedia_ru/. Os rebaixados foram conferidos com a linha tracejada e a marca da "
+        "RSSSF (rebaixados.notas_rsssf): nenhum caiu fora da zona. Nenhuma nota da RSSSF lida por "
+        "fora_de_campo.ler ficou sem o resultado especial. As notas \"Played in\" e a do jogo anulado de 1976 "
+        "estão em português.",
     ],
     "srb-1": [
-        "Base: o ogol em 1999/00 e desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1) e com as rodadas da "
-        "RSSSF (voto); nos outros anos, a matriz, com a rodada, a data e o 3º placar das rodadas da RSSSF (1995/96 a "
-        "2002/03: casar_rsssf). 2 pontos até 1994/95, 3 desde 1995/96.",
-        "Formato IA/IB de 1993/94 a 1997/98 (liga_ia_ib): as duas ligas são a 1ª divisão; até 1995/96, outono e primavera, "
-        "com o bônus (em 1993/94, o da \"Final table\"). 1998/99 parado pela OTAN, com o Partizan declarado campeão. "
-        "Metade dos pontos nos grupos finais de 2015/16 a 2018/19.",
-        "ogol corrigido: 3 datas da 30ª rodada (2015/16 e 2018/19) e 2 placares do play-off de 2015/16; o clube de 2 jogos "
-        "(Železnik 2004/05, Budućnost Banatski Dvor 2005/06, Vojvodina num jogo de 2004/05); o 2-2 \"adiado\" de 2024/25. "
-        "Não caíram: Priština 1998/99, Železnik 2004/05, os montenegrinos e o Budućnost Banatski Dvor em 2005/06, Mladost "
-        "Apatin 2006/07 e Hajduk Kula 2012/13.",
+        "Base: o ogol em 1999/00 e desde 2003/04, conferido com a matriz da Wikipédia (trava do isr-1) e com as "
+        "rodadas da RSSSF (voto); nos outros anos, a matriz, com a rodada, a data e o 3º placar das rodadas da "
+        "RSSSF (1995/96 a 2002/03: casar_rsssf). 2 pontos até 1994/95, 3 desde 1995/96.",
+        "Formato IA/IB de 1993/94 a 1997/98 (liga_ia_ib): as duas ligas são a 1ª divisão; até 1995/96, outono e "
+        "primavera, com o bônus (em 1993/94, o da \"Final table\"). 1998/99 parado pela OTAN, com o Partizan "
+        "declarado campeão. Metade dos pontos nos grupos finais de 2015/16 a 2018/19.",
+        "ogol corrigido: 3 datas da 30ª rodada (2015/16 e 2018/19) e 2 placares do play-off de 2015/16; o clube "
+        "de 2 jogos (Železnik 2004/05, Budućnost Banatski Dvor 2005/06, Vojvodina num jogo de 2004/05); o 2-2 "
+        "\"adiado\" de 2024/25. Não caíram: Priština 1998/99, Železnik 2004/05, os montenegrinos e o Budućnost "
+        "Banatski Dvor em 2005/06, Mladost Apatin 2006/07 e Hajduk Kula 2012/13.",
+        "Parecer de 26/12/2026 (D-18). Não caíram o Radnički Beograd em 2004/05 (desistiu, RSSSF) e o Mladost "
+        "Lučani em 2007/08 (desistiu por problemas financeiros; o Banat, 11º, ficou com a vaga e está como "
+        "\"rebaixado em campo, readmitido\"). O \"?\" do placar na nota da RSSSF (\"[4-1?]\") não tira mais a "
+        "data da rodada. O Kolubara de 2022/23 continua rebaixado (punição da federação).",
     ],
     "bul-1": [
-        "Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol desde 1999/00 "
-        "e pela matriz da Wikipédia antes (com a trava do isr-1). 2 pontos até 1992/93, 3 desde 1993/94; 0-0 sem ponto de "
-        "1984/85 a 1986/87.",
-        "Anulados: a seleção (VSO) em 1953, o Yantra em 1993/94 e o Pirin em 2005/06 (no fim, sem números). Rebaixados pela "
-        "marca da Wikipédia em 1939/40, 1948/49 e 1951; não caíram: Slavia 1950, VVS 1955, Spartak Plovdiv 1966/67, "
-        "Spartak Sofia 1967/68, Yantra 1993/94, Hebar e Velbazhd 2000/01, Pirin 2005/06.",
-        "Identidade 1 (22/12/2026): 137 clubes; deriva de link (Vladislav, Ticha, Chernomorets, Vidima-Rakovski, Pirin) e "
-        "links vermelhos explicados em clubes_bul.py. A final de 1931/32 é um jogo só (bulg32.html e Wikipédia).",
+        "Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol "
+        "desde 1999/00 e pela matriz da Wikipédia antes (com a trava do isr-1). 2 pontos até 1992/93, 3 desde "
+        "1993/94; 0-0 sem ponto de 1984/85 a 1986/87.",
+        "Anulados: a seleção (VSO) em 1953, o Yantra em 1993/94 e o Pirin em 2005/06 (no fim, sem números). "
+        "Rebaixados pela marca da Wikipédia em 1939/40, 1948/49 e 1951; não caíram: Slavia 1950, VVS 1955, "
+        "Spartak Plovdiv 1966/67, Spartak Sofia 1967/68, Yantra 1993/94, Hebar e Velbazhd 2000/01, Pirin 2005/06.",
+        "Identidade 1 (22/12/2026): 137 clubes; deriva de link (Vladislav, Ticha, Chernomorets, Vidima-Rakovski, "
+        "Pirin) e links vermelhos explicados em clubes_bul.py. A final de 1931/32 é um jogo só (bulg32.html e "
+        "Wikipédia).",
+        "Parecer de 26/12/2026. Item 4: 38 W.O. da matriz da Wikipédia com \"awd\" (1953: os 8 do Marek; "
+        "1968/69: os 15 do Lokomotiv Sofia; 1969/70: os 12 do Beroe; 1997/98: 3). Item 1 (D-18): não caíram "
+        "Lokomotiv Sofia e CSKA 2014/15 e Pirin 1922 2010/11 (licença negada); o Vereya 2018/19 foi expulso pela "
+        "federação; o Marek 1981/82 e o Volov e o Belasitsa 1983/84 saíram fora da zona sem motivo nas fontes. "
+        "Os rebaixados por punição continuam: Dunav e Chernomorets 1972/73, Spartak Pleven 1982/83, Metalurg "
+        "1998/99. Nomes de época pela função comum (epocas.py): 79 entradas em 38 clubes.",
     ],
     "svn-1": [
-        "Base: o ogol, conferido com a matriz da Wikipédia (com a trava do isr-1). A matriz de 2025/26 usa \"match1_\" e "
-        "\"match2_\" no mesmo quadro (dois quadros na leitura); a de 1998/99 a 2003/04 lia \"1962–2004\" (nome de artigo) como "
-        "placar (filtro de placar impossível).",
-        "2002/03: o Korotan Prevalje excluído, só os jogos até a 11ª rodada valem (os outros n/p). 2004/05: o ogol chama o NK "
-        "Ljubljana de \"IB 1975 Ljubljana\" e o Olimpija antigo de \"NK Bežigrad\"; Olimpija, Mura e Ljubljana dissolvidos "
-        "no meio da temporada (não caiu).",
-        "Identidade 1 (22/12/2026): Olimpija antigo (1945) e novo separados; NK Mura, ND Mura 05 e NŠ Mura separados; Maribor "
-        "com o Branik; \"ND Gorica\" (já há um Gorica croata no banco).",
+        "Base: o ogol, conferido com a matriz da Wikipédia (com a trava do isr-1). A matriz de 2025/26 usa "
+        "\"match1_\" e \"match2_\" no mesmo quadro (dois quadros na leitura); a de 1998/99 a 2003/04 lia "
+        "\"1962–2004\" (nome de artigo) como placar (filtro de placar impossível).",
+        "2002/03: o Korotan Prevalje excluído, só os jogos até a 11ª rodada valem (os outros n/p). 2004/05: o "
+        "ogol chama o NK Ljubljana de \"IB 1975 Ljubljana\" e o Olimpija antigo de \"NK Bežigrad\"; Olimpija, "
+        "Mura e Ljubljana dissolvidos no meio da temporada (não caiu).",
+        "Identidade 1 (22/12/2026): Olimpija antigo (1945) e novo separados; NK Mura, ND Mura 05 e NŠ Mura "
+        "separados; Maribor com o Branik; \"ND Gorica\" (já há um Gorica croata no banco).",
+        "Item 1 do parecer de 26/12/2026 (D-18: só a zona e a barragem perdida são queda). Não caíram o Šmartno "
+        "ob Paki em 2003/04, rebaixado administrativamente por razões financeiras (Wikipédia), e o Koper em "
+        "2016/17 e o Rogaška em 2023/24, com a licença negada (RSSSF: \"Denied License\"). Intervalos (D-228, "
+        "D-245, D-246) pela cópia local coleta/svn-1/intervalos.py, que usa o módulo comum.",
     ],
     "isr-1": [
         "Base: o ogol desde 1985/86 (os jogos \"0000-00-00\" ficam sem data) e a matriz da Wikipédia antes. As "
@@ -2098,30 +2504,72 @@ REVISAO: dict[str, list[str]] = {
         "depois o ogol. A ESPN e o ogol divergem em 29 jogos de 2016/17 a 2024/25 (14 com 1 hora de diferença, "
         "vários no domingo da troca de horário, com o ogol 1 hora depois). Fica a hora da ESPN, com a lista nas "
         "ocorrências da temporada.",
+        "Parecer de 26/12/2026. Item 4: 3 W.O. de 1954/55 com \"awd\" e o placar de campo. Item 2: em 1955/56, o "
+        "Beitar Tel Aviv fica com os números publicados (10-0-12, 20 pontos; Wikipédia e RSSSF). Em 2000/01 a "
+        "tabela se divide depois da 33ª rodada (EXCECOES_ORDEM). Pendente com o Guilherme: 1985/86, cujo \"Grupo "
+        "do título\" é a tabela depois da 29ª rodada.",
     ],
     "aze-1": [
-        "1992: dois grupos e os grupos finais (com os números da 1ª fase); o Nicat Maştağa, retirado do grupo A, perde por "
-        "W.O. os jogos que faltavam e fica no fim, sem números. 1993: dois grupos, semifinais e final (fichas da Wikipédia).",
-        "W.O. e jogos decididos fora de campo: \"–\" na matriz com a nota (vencedor pelas tabelas), \"ANU\"/\"DA\"/\"SUSP\" "
-        "no ogol (placar da matriz) e o resultado técnico de 2025/26 (İmişli 0-3 Sumqayıt, RSSSF). 2014/15: o Araz-Naxçıvan "
-        "desistiu, resultados anulados, no fim sem números.",
-        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Şamaxı = İnter Bakı = Keşla; "
-        "FK Bakı = Dinamo Bakı; Kəpəz com o FK Gəncə; o código \"Araz FK\" do ogol é o MKT-Araz (İmişli) até 2006/07.",
-        "Não caiu (D-18): 11 desistências e dissoluções, com o motivo; 1995/96 e 2011/12 sem rebaixamento; 2000/01 pela marca "
-        "da Wikipédia (a seguinte é 2003/04).",
+        "1992: dois grupos e depois os grupos finais. A classificação traz os números das tabelas publicadas dos "
+        "grupos finais (D-74, AZE1-004), que contam as vitórias por W.O. contra o Nicat Maştağa, retirado do "
+        "grupo A (nota em cada linha); o Nicat fica no fim, sem números. 1995/96, 1998/99 e 2009/10 também usam "
+        "a tabela publicada da última fase (ULTIMA_FASE, AZE1-003). 1993: dois grupos, semifinais e final; os "
+        "outros pelos pontos por jogo (D-02, D-247).",
+        "W.O. e jogos decididos fora de campo: \"–\" na matriz com a nota (vencedor pelas tabelas; os 2 de "
+        "1993/94 pela matriz da RSSSF). Os 147 W.O. que a matriz marca só na nota (\"Walkover.\", \"Match rated "
+        "as walkover\") ganham a marca awd (AZE1-006), e a célula [[Walkover|3–0]] de 2014/15 também (Sumqayıt "
+        "3-0 Qarabağ, em campo 0-3). \"ANU\"/\"DA\"/\"SUSP\" no ogol levam o placar da matriz; o resultado "
+        "técnico de 2025/26 (İmişli 0-3 Sumqayıt) vem da RSSSF. 2014/15: o Araz-Naxçıvan desistiu, os resultados "
+        "foram anulados e ele fica no fim, sem números. 2000/01: o jogo extra pelo título, Şəmkir 1-0 Neftçi "
+        "Bakı em 15/05/2001 (AZE1-007), fica fora da tabela.",
+        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: Şamaxı = "
+        "İnter Bakı = Keşla; FK Bakı = Dinamo Bakı; Kəpəz com o FK Gəncə; o código \"Araz FK\" do ogol é o "
+        "MKT-Araz (İmişli) até 2006/07.",
+        "Rebaixado só na zona de queda (D-18, AZE1-001; rebaixados.situacao_queda): a zona é a marca da "
+        "Wikipédia, ou a linha da RSSSF ou o regulamento (ZONA_QUEDA). Quem saiu da liga fora da zona não caiu, "
+        "com o motivo: desistências e dissoluções; 1993 Daşqın (rebaixado por finanças); 2003/04 Lokomotiv "
+        "(excluído) e Xəzər Sumqayıt (dissolvido); 2004/05 Karat e Şəmkir. Quem estava na zona e jogou a "
+        "seguinte foi readmitido, com o motivo: 1993 Şahdağ, 1995/96, 1996/97 U-18, 1999/00 Xəzər Universiteti, "
+        "2000/01 Araz, 2004/05 MOİK, 2010/11 Simurq e 2011/12.",
+        "Ordem oficial (AZE1-002; ordem.ordem_oficial): a da RSSSF e da Wikipédia ru quando as duas concordam "
+        "contra a en. Valeu em 1996/97 (do 9º ao 12º) e em 2012/13 (Rəvan Bakı 8º, Xəzər Lənkəran 9º). A trava "
+        "'pontos fora de ordem' não acusa nada com --estrito.",
+        "Datas e rodadas do ogol (AZE1-008, AZE1-014): 43 datas trocadas onde o transfermarkt e a RSSSF "
+        "concordam (datas.data_por_fontes), sem a hora do ogol, entre elas os 10 de 2023/24 e os 5 de 2017/18. "
+        "Os pares de 2023/24 (Kəpəz x Qarabağ) e 2024/25 (Şamaxı x Qarabağ) estão incluídos. 2024/25 Zirə x "
+        "Şamaxı: as rodadas são as da RSSSF. A troca de mando por duas fontes (corrigir_par) está ligada e não "
+        "mudou nenhum jogo.",
     ],
     "ukr-1": [
-        "1992: dois grupos de 10 (matriz da Wikipédia, datas do ogol), final e disputa do 3º lugar em jogo único (RSSSF, "
-        "datas do ogol); do 1º ao 4º pelos dois jogos, os outros pela posição no grupo. 2021/22: interrompida na 18ª rodada "
-        "(invasão russa), sem campeão e sem rebaixamento.",
-        "W.O. e jogos decididos fora de campo: \"ANU\", \"DA\" e \"WO\" no ogol levam o placar da matriz (marca awd); "
-        "até 2004/05, em 2015/16 (Metalurh Zaporizhzhia desistiu) e em 2019/20 (Karpaty excluído), o 3-0 sem os gols nas "
-        "tabelas. 2013/14: o Arsenal Kyiv desistiu e os 14 jogos dele ficam anulados (n/p), ele no fim sem números.",
-        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos: os dois Kryvbas juntos "
-        "(o artigo hoje é um só), Metalist e Metalist 1925 separados (este hoje se chama FC Kharkiv), o FC Kharkiv de 2005 a "
-        "2009 à parte; Dnipro e Dnipro-1 separados.",
-        "Não caiu (D-18): fusões (Metalurh Donetsk 2015, Veres 2018), desistências e exclusões (Metalurh Zaporizhzhia 2016, "
-        "Karpaty 2020, Dnipro-1 2024, Rukh 2026) e a guerra (Desna e Mariupol, 2022). 1992/93: o rebaixamento foi cancelado.",
+        "1992: dois grupos de 10 (matriz da Wikipédia, datas do ogol), final e disputa do 3º lugar em jogo único "
+        "(RSSSF, datas do ogol); do 1º ao 4º pelos dois jogos, os outros pela posição no grupo. 2021/22: "
+        "interrompida na 18ª rodada (invasão russa), sem campeão e sem rebaixamento.",
+        "W.O. e jogos decididos fora de campo: \"ANU\", \"DA\" e \"WO\" no ogol levam o placar da matriz (marca "
+        "awd); até 2004/05, em 2015/16 (Metalurh Zaporizhzhia desistiu) e em 2019/20 (Karpaty excluído), o 3-0 "
+        "sem os gols nas tabelas. 2013/14: o Arsenal Kyiv desistiu e os 14 jogos dele ficam anulados (n/p), ele "
+        "no fim sem números.",
+        "Identidade 1 (16/12/2026), um clube por artigo da Wikipédia depois dos redirecionamentos, com a D-230 e "
+        "a D-232 por cima (26/12/2026: refundado é outro clube): Karpaty Lviv (2020), Metalist Kharkiv (2019) e "
+        "Obolon Kyiv (2013, o ex-Obolon-Brovar, desde 2023/24) têm chave própria. Os dois Kryvbas ficam juntos "
+        "(as duas Wikipédias têm um artigo só). Metalist e Metalist 1925 ficam separados (este hoje se chama FC "
+        "Kharkiv), e o FC Kharkiv de 2005 a 2009 fica à parte; Dnipro e Dnipro-1, separados.",
+        "Rebaixado só na zona de queda (D-18; UKR1-001/002), pela linha da RSSSF e pela marca da Wikipédia. Não "
+        "caiu: falência (Oleksandriya 2003), expulsão (Kryvbas 2013), a anexação da Crimeia (Sevastopol 2014), "
+        "falta de licença (Metalist e Hoverla 2016), desistência (Olimpik 2021), fusões (Metalurh Donetsk 2015, "
+        "Veres 2018), desistências e exclusões (Metalurh Zaporizhzhia 2016, Karpaty 2020, Dnipro-1 2024, Rukh "
+        "2026) e a guerra (Desna e Mariupol, 2022). Rebaixados em campo e readmitidos, com o motivo: Veres e "
+        "Zorya (1992/93, rebaixamento cancelado), Metalurh Zaporizhzhia (2002/03 e 2012/13), Hoverla (2012/13) e "
+        "Mynai (2020/21).",
+        "Decisões fora de campo depois do jogo (TRIBUNAL): o Metalist 4-0 Karpaty de 2007/08 foi anulado (FFU "
+        "09/08/2010, CAS 02/08/2013) e vira derrota para os dois, como na tabela da Wikipédia uk (as tabelas en "
+        "e RSSSF contam o 4-0); o Zorya x Dnipro de 2012/13, 3-2 em campo, fica W.O. 3-0 (o Dnipro escalou 8 "
+        "estrangeiros). Em 2005/06, o jogo extra pelo título (14/05/2006, Kryvyi Rih, Shakhtar 2-1 Dynamo na "
+        "prorrogação) entra numa fase Desempate, fora da classificação.",
+        "Datas (UKR1-005 e UKR1-008; datas_fontes.py): quando o transfermarkt e a RSSSF (a data própria do jogo "
+        "nas rodadas) concordam contra o ogol, fica a data delas, sem a hora do ogol: 211 jogos, 98 com 2 dias "
+        "ou mais e 113 com 1 dia. Os 14 anulados do Arsenal (2013/14) ficam com a data do transfermarkt. O "
+        "casamento é pelo par e pelo placar (sem o mando quando uma fonte o troca) e só vale para o jogo único; "
+        "o calendário do tm é a cópia, reduzida, das páginas da revisão UKR1.",
     ],
     "cro-1": [
         "Identidade pelos links da Wikipédia: HAŠK Građanski, Croatia Zagreb e Dinamo Zagreb são um clube; "
@@ -2152,13 +2600,22 @@ REVISAO: dict[str, list[str]] = {
         "intervalo; se o dia do ogol cair fora dele, a observação do jogo diz.",
     ],
     "tur-1": [
-        "Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na Wikipédia); o "
-        "ogol e boa parte da imprensa contam a história no Kayserispor de hoje.",
+        "Kayseri: o Kayserispor de 1966 a 2004 está como Kayseri Erciyesspor (troca de nomes de 2004, como na "
+        "Wikipédia); o ogol e boa parte da imprensa contam a história no Kayserispor de hoje.",
+        "Parecer de 26/12/2026, item 1 (D-18 d): o Samsunspor 1988/89 (19º) não foi rebaixado. A federação o "
+        "poupou depois do acidente com o ônibus do clube em 20/01/1989, e os 18 jogos restantes valeram 3-0 para "
+        "os adversários. O motivo está na observação.",
     ],
     "ger-1": [
         "Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos da RSSSF estão "
         "na 2. Bundesliga 1999/2000 (duit00) e no DFB-Pokal (duit97); nas eras antigas (duit1903 a duit1944 e "
         "duithist4763) toda data de jogo é de um dia só.",
+        "Parecer de 26/12/2026: D-247 em 1938/39, 1939/40 e 1940/41 (fase de grupos com grupos de 3 e de 4): "
+        "quem parou nos grupos segue pelos pontos por jogo, não pela posição no grupo. Nas outras temporadas com "
+        "grupos do mesmo tamanho segue a posição no grupo. Item 2: 1954/55, 1957/58, 1958/59 e 1961/62 são "
+        "exceções declaradas da trava de ordem: a ordem é a do grupo da fase final, e os pontos da linha somam a "
+        "eliminatória. Item 1: o Hertha 1964/65 segue rebaixado (licença cassada por pagamentos irregulares); "
+        "Karlsruhe e Schalke ficam 'rebaixado em campo e readmitido', porque a liga passou a 18 clubes.",
     ],
     "esp-1": [
         "Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos estão nos "
@@ -2169,6 +2626,10 @@ REVISAO: dict[str, list[str]] = {
         "Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos das páginas da "
         "RSSSF (fran01, fran02, fran98) são da Division 2 e das copas, e o importador não lê data de jogo da "
         "RSSSF; as datas são do engsoccerdata, ogol, football-data e ESPN, com o dia exato.",
+        "Parecer de 26/12/2026, item 1 (D-18; desistência não é queda): Colmar 1948/49 (11º) e Rouen 1969/70 "
+        "(12º) renunciaram ao status profissional e ficam sem 'rebaixado', com 'não caiu: ...' (nota da tabela "
+        "da Wikipédia). O PSG 1971/72 segue rebaixado, para a Division 3 depois da separação do Paris FC. "
+        "Ajaccio e Valenciennes 1969/70 ficam 'rebaixado em campo e readmitido' (a D1 passou a 20 clubes).",
     ],
     "por-1": [
         "D-228 (intervalo de datas): nenhum caso. As datas são as do ogol, todas de dia exato, ou as das "
@@ -2178,6 +2639,14 @@ REVISAO: dict[str, list[str]] = {
         "transfermarkt de 1989/90 a 2025/26 (10.864 fichas, casadas pelo par mandante x visitante com o placar "
         "conferido). 111 fichas com a data a mais de 1 dia da do pacote ficam anotadas no relatório (65 em "
         "1990/91), e vale a data do pacote.",
+    ],
+    "bel-1": [
+        "Parecer de 26/12/2026: no play-off do título de 2010/11, o Standard sai com 25 pontos de partida e 51 "
+        "no fim, empatado com o Genk (RSSSF belg2011: 51 [25]). A Wikipédia escreve 24,5 e o leitor lia 0; antes "
+        "ele tinha 26 pontos. O Standard segue em 2º: o meio ponto do arredondamento sai no desempate "
+        "(PONTO_PARTIDA). Item 1, observações: Turnhout 1963/64 (excluído por corrupção), RWD Molenbeek 2001/02 "
+        "(10º, rebaixado sem a licença profissional), Eendracht Aalst 2001/02 (também sem licença) e KSK Beveren "
+        "2001/02 (rebaixado em campo e readmitido).",
     ],
 }
 

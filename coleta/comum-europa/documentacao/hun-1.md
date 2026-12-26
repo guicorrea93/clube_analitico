@@ -171,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Dunaújváros FC: 1
 - Zalaegerszeg: 1
 
-**Rebaixamentos:** 268 no total; quem mais caiu: Haladás (13), Diósgyőr (12), Szegedi EAC (10), Debrecen (8), Vasas (7).
+**Rebaixamentos:** 263 no total; quem mais caiu: Haladás (13), Diósgyőr (12), Szegedi EAC (10), Debrecen (8), Vasas (7).
 
 **Punições em pontos:**
 
@@ -210,6 +210,15 @@ Registradas em `coleta/hun-1/importar.py`; cada uma também aparece no relatóri
 - **1973/74 · Vörös Meteor:** começou 1974/75 e fundiu-se com o MTK no meio da temporada (magyarfutball)
 - **1998/99 · Gázszer:** jogou 1999/00 até a 17ª rodada e vendeu a vaga ao Pécsi MFC (magyarfutball; D-70)
 - **2003/04 · Siófok:** fusão: o Balaton FC (Siófok) fundiu-se com o Diósgyőri VTK, que seguiu em Miskolc como DVTK (RSSSF; D-73)
+- **2005/06 · Ferencváros:** expulso da 1ª divisão: a licença de 2006/07 foi retirada em 25/07/2006, três dias antes do início da temporada, por não cumprir as exigências financeiras (RSSSF hong06: "Expelled"; o Vasas, 15º, ficou com a vaga)
+- **2014/15 · Győri ETO:** não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- **2014/15 · Kecskemét:** não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- **2014/15 · Pécsi MFC:** não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+- **2014/15 · Nyíregyháza:** não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: "Denied Licence"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **2005/06 · Vasas:** ficou com a vaga do Ferencváros, expulso sem a licença (RSSSF hong06: "Reprieved")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -243,7 +252,8 @@ Registradas em `coleta/hun-1/importar.py`; cada uma também aparece no relatóri
 - Zugló (D-71): VII. Kerületi SC (1920/21-1921/22) e Zuglói AC em dois cadastros; o Zuglói MADISZ de 1945 e 1945/46 é o Zuglói SE. O SZEOL é o Szegedi EAC. 1999/00 (D-70): os 17 jogos do Gázszer com ele; a classificação com a linha oficial do Pécsi MFC; os jogos do Szeged LC, que desistiu, anulados (n/p).
 - W.O. ("+:-" na matriz da Wikipédia): 3-0 para o vencedor, sem gols nas tabelas. Placar invertido na matriz só quando os dois clubes passam a fechar com as duas tabelas. Clubes com os jogos trocados na matriz (1910/11, 1916/17, 2001/02) e mando invertido no ogol (8 jogos pela matriz; 2023/24 pelo transfermarkt e pela RSSSF): corrigidos, com a observação no jogo.
 - 2000/01 e 2001/02: base na matriz da Wikipédia (o ogol não separa as fases), com as datas do ogol pelo par e o placar; 1945/46 e 1970: fases pelas tabelas da Wikipédia (grupos, grupo do título e de rebaixamento, confrontos de colocação de 1970). Classificação de 1945/46 e 2000/01: a tabela publicada da última fase (D-74); de 2001/02 a 2003/04, os grupos do título e de rebaixamento (este só com clubes da NB I) somando os pontos da fase regular.
-- Rebaixados: quem não está na seguinte, depois de buscar o motivo; fusão, extinção, desistência ou vaga vendida viram "não caiu" com o motivo (14 casos, pelas notas do magyarfutball, da RSSSF e da Wikipédia). Punições que a Wikipédia não tem: só com a RSSSF e o magyarfutball (1983/84, 1994/95, 1998/99, 1999/00; 1971/72 sem o desconto do Ferencváros).
+- Rebaixados: quem não está na seguinte, depois de buscar o motivo. Fusão, extinção, desistência, vaga vendida, expulsão ou falta de licença viram "não caiu" com o motivo: 19 casos, pelas notas do magyarfutball, da RSSSF e da Wikipédia. Os 5 de expulsão e licença vêm do parecer de 26/12/2026: 2005/06 Ferencváros ("Expelled") e 2014/15 Győri ETO, Kecskemét, Pécsi MFC e Nyíregyháza ("Denied Licence"). Quem ficou com a vaga na zona de queda leva "rebaixado em campo, readmitido" (2005/06 Vasas, D-18 d). Punições que a Wikipédia não tem entram só com a RSSSF e o magyarfutball (1983/84, 1994/95, 1998/99, 1999/00; 1971/72 sem o desconto do Ferencváros).
+- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira "epoca:<nome>:<faixa>" no nomes_fonte pela regra comum (epocas.py). São 109 faixas em 44 clubes (BSZKRT, Kispest AC, Vörös Lobogó, Bp. Dózsa...). Ficam de fora (EPOCAS_IGNORAR) a sigla por extenso ("Budapesti AK" do BAK, "FTC", "ZTE") e o nome de hoje mais longo que o de exibição ("Debreceni VSC", "Diósgyőri VTK").
 
 ## 10. Arquivos
 

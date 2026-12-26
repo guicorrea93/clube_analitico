@@ -23,6 +23,8 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_gdr as clubes  # noqa: E402
+import epocas  # noqa: E402
+import fora_de_campo  # noqa: E402
 from edicoes import ANO_CIVIL, DADOS, RAIZ, TEMPORADAS, rsssf_pagina, temporada, wiki_titulo  # noqa: E402
 from pacote import gravar  # noqa: E402
 from rsssf_gdr import ler as ler_rsssf, texto as texto_rsssf  # noqa: E402
@@ -66,7 +68,31 @@ DECIDIDOS = {
                                                    "alemã conta 4 vitórias do Thale e 8 derrotas do Chemie)"),
 }
 # não está na temporada seguinte sem ter caído: (ano, clube) -> motivo
-NAO_REBAIXADOS = {(1949, "SG Friedrichstadt"): "não caiu: o clube foi dissolvido depois da temporada (GDR1-007)"}
+NAO_REBAIXADOS = {(1949, "SG Friedrichstadt"): "não caiu: o clube foi dissolvido depois da temporada (GDR1-007)",
+                  # D-18 (parecer de 26/12/2026): 6º de 14, não está em 1950/51 com o mesmo nome; não caiu, trocou de nome
+                  (1949, "Franz Mehring Marga"): "não caiu: a BSG \"Franz Mehring\" Marga passou a se chamar BSG Aktivist "
+                                                 "Brieske-Ost em 1950 e jogou a Oberliga de 1950/51 (Wikipédia de, \"FSV "
+                                                 "Glückauf Brieske-Senftenberg\": \"1949 ... in Betriebssportgemeinschaft "
+                                                 "(BSG) 'Franz Mehring' Marga und ab 1950 BSG Aktivist Brieske-Ost "
+                                                 "umbenannt\"); no cadastro são dois clubes (pergunta ao Guilherme)"}
+# nomes de época (D-03): {chave: {temporada: nome na tabela da Wikipédia}}, para epocas.epocas() (módulo comum, 26/12/2026)
+NOME_TABELA: dict[str, dict[str, str]] = defaultdict(dict)
+# nomes da tabela que a regra comum toma por época e não são (a conferência à mão): {exibição: [nomes]}
+EPOCAS_IGNORAR: dict[str, list[str]] = {"BFC Dynamo": ["Berliner FC Dynamo"]}   # (BFC = Berliner FC)
+# a sigla da forma do clube na RDA (BSG, SC, ZSG, ASK...) não faz o nome de época: "BSG Chemie Leipzig" é o "Chemie
+# Leipzig" (a regra comum decide sem a sigla; o nome guardado fica o da tabela)
+SIGLA_RDA = re.compile(r"^(?:\d\.\s*)?(?:BSG|ZSG|HSG|SG|SC|ASK|ASG|ZASK|ZSK|SV|BSV|FC)\s+")
+
+
+def ignorar_epocas() -> dict[str, list[str]]:
+    res = {k: list(v) for k, v in EPOCAS_IGNORAR.items()}
+    for c, por_t in NOME_TABELA.items():
+        ex = clubes.exibicao(c)
+        cid = [clubes.cidade_pais(c)[0]] + ([c] if c != ex else [])
+        for n in set(por_t.values()):
+            if SIGLA_RDA.match(n) and not epocas.e_nome_de_epoca(SIGLA_RDA.sub("", n), ex, cid):
+                res.setdefault(ex, []).append(n)
+    return res
 EXPLICACOES: dict[int, list[str]] = {
     1951: ["a tabela final da RSSSF de 1951/52 não traz o 3º, o 4º e o 5º colocados: a ordem e a conferência ficam com a "
            "tabela da Wikipédia"],
@@ -340,6 +366,8 @@ def main() -> None:
             erro = []
             for x in linhas:
                 nomes[x["clube"]][f"{fonte.lower().replace('é', 'e')}:{x['nome']}"].add(a)
+                if fonte == "Wikipédia":
+                    NOME_TABELA[x["clube"]].setdefault(T, x["nome"])
                 pub = [x["jogos"], x["vitorias"], x["empates"], x["derrotas"], x["gols_pro"], x["gols_contra"], x["pontos"]]
                 meu = calc.get(x["clube"])
                 if meu is None or pub != meu:
@@ -431,16 +459,29 @@ def main() -> None:
                                NAO_REBAIXADOS.get((a, clubes.exibicao(c))))})
         # ---- partidas e Corrida
         jogos.sort(key=lambda j: (j["rodada"], j["data"] or "9999", j["m"]))
+        for j in jogos:   # W.O. pela nota da RSSSF (item 4 do parecer de 26/12/2026; fora_de_campo.py)
+            if j["vencedor"] or not j["nota"]:
+                continue
+            r = fora_de_campo.ler(j["nota"])
+            r1 = fora_de_campo.ler(j["nota"].split(";")[0])
+            if r1 and r1["tipo"] == "awd" and (not r or r["tipo"] in ("awd", "interrompido")) and j["gm"] != j["gv"]:
+                r1 = dict(r1, placar_campo=(r or {}).get("placar_campo") or r1["placar_campo"])
+                venc = clubes.exibicao(j["m"] if j["gm"] > j["gv"] else j["v"])
+                j["wo_obs"] = f"{fora_de_campo.observacao(r1, 'nota da RSSSF', venc)}; {j['nota']}"
+                ocorr[a].append(f"{clubes.exibicao(j['m'])} x {clubes.exibicao(j['v'])}: W.O. pela nota da RSSSF "
+                                f"(\"{j['nota']}\"), {j['gm']}-{j['gv']}")
         for i, j in enumerate(jogos, 1):
             tab["partidas"].append({
                 "id": f"{a}-{i:04d}", "temporada": T, "fase": "Liga", "grupo": None, "rodada": j["rodada"], "data": j["data"],
                 "hora": None, "mandante": clubes.exibicao(j["m"]), "visitante": clubes.exibicao(j["v"]),
                 "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": None, "penaltis_visitante": None,
-                "resultado_especial": "awd" if j["vencedor"] else None, "estadio": None, "cidade": None, "publico": None,
+                "resultado_especial": "awd" if j["vencedor"] or j.get("wo_obs") else None, "estadio": None, "cidade": None,
+                "publico": None,
                 "fonte": "RSSSF", "fonte_id": None, "gols_texto": None,
                 "observacao": (f"resultado dado fora de campo: vitória do "
                                f"{clubes.exibicao(j['m'] if j['vencedor'] == 'm' else j['v'])} (gols 0:0)"
-                               + (f"; {j['nota']}" if j["nota"] else "")) if j["vencedor"] else (j["nota"] or None),
+                               + (f"; {j['nota']}" if j["nota"] else "")) if j["vencedor"] else
+                              (j.get("wo_obs") or j["nota"] or None),
                 "arbitro": None})
         for k, (fase, dt, m, v, gm, gv, cid, pub, obs) in enumerate(EXTRAS.get(a, []), len(jogos) + 1):
             m, v = chave(m, a, "RSSSF"), chave(v, a, "RSSSF")
@@ -487,9 +528,15 @@ def main() -> None:
         print(f"{T}: {len(jogos)} jogos, tabelas {conferidas} ok / {divergentes} div, critério {criterio}"
               f"{'' if ok else ' (aprox.)'}, campeão {clubes.exibicao(campeao) if campeao else '—'}", flush=True)
     # ---- clubes, artilheiros, pacote
+    # nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada, pela regra
+    # comum (coleta/comum-europa/epocas.py); vão no nomes_fonte como "epoca:<nome>:<faixa>"
+    ordem_t = {temporada(b): i for i, b in enumerate(TEMPORADAS)}
+    EPOCAS = epocas.epocas(NOME_TABELA, exibicao=clubes.exibicao, cidades=lambda c: [clubes.cidade_pais(c)[0]],
+                           ordem=ordem_t.get, ignorar=ignorar_epocas())
     for c in sorted(nomes):
         cidade, pais = clubes.cidade_pais(c)
-        nf = "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))
+        nf = "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
+                      + epocas.nomes_fonte(EPOCAS.get(clubes.exibicao(c), [])))
         tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais, "nomes_fonte": nf})
     tab["paises"] = [{"codigo": "GDR", "nome": "Alemanha Oriental", "confederacao": "UEFA"}]
     tab["artilheiros"] = artilheiros(ocorr)
@@ -550,7 +597,10 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "para os nomes dos clubes no ogol (`nomes_fonte` do `clubes.csv`, de onde saem os escudos; CL4-036) e conferem os "
         "jogos da RSSSF. Antes de 1984/85 o ogol só traz o campeão de cada edição.", "",
         "**Regras:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), "
-        "marcado `awd`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da "
+        "marcado `awd`; o W.O. que só a nota da RSSSF diz (\"awarded; abandoned ...\", 1990/91 Chemie Leipzig 0:2 Carl "
+        "Zeiss Jena) também (fora_de_campo.py, parecer de 26/12/2026). Nomes de época (D-03): o nome da tabela da Wikipédia "
+        "em cada temporada, pela regra comum (epocas.py), sem contar a sigla da RDA (BSG, SC, ZSG...), vai no `nomes_fonte` "
+        "como `epoca:`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da "
         "tabela da RSSSF (sem ela, a da Wikipédia).", "",
         f"**Desempate:** o critério calculado que reproduz a ordem oficial (saldo de gols em {cr['saldo']}, média de gols em "
         f"{cr['media']}, confronto direto em {cr['confronto']}).", "",

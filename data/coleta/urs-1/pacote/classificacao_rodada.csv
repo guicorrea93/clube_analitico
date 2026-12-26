@@ -3446,7 +3446,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,1,Zenit Saint Petersburg,2,2,1,1,0,0,4,1,meio
 1950,1,Dynamo Moscow,3,2,1,1,0,0,3,1,meio
 1950,1,Rotor Volgograd,4,2,1,1,0,0,2,0,meio
-1950,1,Spartaki Tbilisi,5,2,1,1,0,0,2,1,meio
+1950,1,Spartak Tbilisi (1946),5,2,1,1,0,0,2,1,meio
 1950,1,Krylia Sovetov Samara,6,2,1,1,0,0,1,0,meio
 1950,1,Shakhtar Donetsk,7,2,1,1,0,0,1,0,meio
 1950,1,Torpedo Moscow,8,2,1,1,0,0,1,0,meio
@@ -3461,7 +3461,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,1,Neftçi Bakı,17,0,1,0,0,1,1,4,rebaixamento
 1950,1,Ararat Yerevan,18,0,1,0,0,1,0,4,rebaixamento
 1950,2,Zenit Saint Petersburg,1,4,2,2,0,0,7,2,titulo
-1950,2,Spartaki Tbilisi,2,4,2,2,0,0,4,2,meio
+1950,2,Spartak Tbilisi (1946),2,4,2,2,0,0,4,2,meio
 1950,2,CSKA Moscow,3,3,2,1,1,0,5,1,meio
 1950,2,Dynamo Moscow,4,3,2,1,1,0,4,2,meio
 1950,2,Rotor Volgograd,5,3,2,1,1,0,3,1,meio
@@ -3484,7 +3484,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,3,CSKA Moscow,3,4,3,1,2,0,5,1,meio
 1950,3,Dynamo Moscow,4,4,3,1,2,0,4,2,meio
 1950,3,Krylia Sovetov Samara,5,4,3,1,2,0,1,0,meio
-1950,3,Spartaki Tbilisi,6,4,3,2,0,1,5,6,meio
+1950,3,Spartak Tbilisi (1946),6,4,3,2,0,1,5,6,meio
 1950,3,Lokomotiv Moscow,7,3,2,1,1,0,2,1,meio
 1950,3,Dynamo Kyiv,8,3,3,1,1,1,3,3,meio
 1950,3,Shakhtar Donetsk,9,3,3,1,1,1,2,2,meio
@@ -3507,7 +3507,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,4,Dynamo Kyiv,7,4,4,1,2,1,3,3,meio
 1950,4,Rotor Volgograd,8,4,4,1,2,1,7,9,meio
 1950,4,Ararat Yerevan,9,4,4,1,2,1,4,6,meio
-1950,4,Spartaki Tbilisi,10,4,4,2,0,2,5,8,meio
+1950,4,Spartak Tbilisi (1946),10,4,4,2,0,2,5,8,meio
 1950,4,Krylia Sovetov Samara,11,4,4,1,2,1,1,4,meio
 1950,4,Torpedo Moscow,12,3,4,1,1,2,4,5,meio
 1950,4,Shakhtar Donetsk,13,3,4,1,1,2,2,3,meio
@@ -3529,7 +3529,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,5,Krylia Sovetov Samara,10,5,5,1,3,1,1,4,meio
 1950,5,VVS Moscow,11,4,4,2,0,2,9,6,meio
 1950,5,Dinamo Tbilisi,12,4,4,2,0,2,7,8,meio
-1950,5,Spartaki Tbilisi,13,4,4,2,0,2,5,8,meio
+1950,5,Spartak Tbilisi (1946),13,4,4,2,0,2,5,8,meio
 1950,5,Ararat Yerevan,14,4,5,1,2,2,6,10,rebaixamento
 1950,5,Shakhtar Donetsk,15,3,5,1,1,3,3,5,rebaixamento
 1950,5,Lokomotyv Kharkiv,16,3,5,1,1,3,5,8,rebaixamento
@@ -3553,7 +3553,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,6,Ararat Yerevan,15,5,6,1,3,2,6,10,rebaixamento
 1950,6,VVS Moscow,16,4,5,2,0,3,10,8,rebaixamento
 1950,6,Spartak Moscow,17,4,5,1,2,2,4,5,rebaixamento
-1950,6,Spartaki Tbilisi,18,4,5,2,0,3,6,12,rebaixamento
+1950,6,Spartak Tbilisi (1946),18,4,5,2,0,3,6,12,rebaixamento
 1950,6,Neftçi Bakı,19,3,5,1,1,3,4,12,rebaixamento
 1950,7,CSKA Moscow,1,11,7,4,3,0,17,2,titulo
 1950,7,Zenit Saint Petersburg,2,11,7,5,1,1,19,9,meio
@@ -3572,7 +3572,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,7,Rotor Volgograd,15,5,7,1,3,3,9,16,rebaixamento
 1950,7,Shakhtar Donetsk,16,5,7,2,1,4,6,13,rebaixamento
 1950,7,VVS Moscow,17,4,6,2,0,4,11,11,rebaixamento
-1950,7,Spartaki Tbilisi,18,4,6,2,0,4,6,13,rebaixamento
+1950,7,Spartak Tbilisi (1946),18,4,6,2,0,4,6,13,rebaixamento
 1950,7,Neftçi Bakı,19,3,6,1,1,4,4,13,rebaixamento
 1950,8,CSKA Moscow,1,13,8,5,3,0,22,5,titulo
 1950,8,Zenit Saint Petersburg,2,13,8,6,1,1,21,9,meio
@@ -3591,7 +3591,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,8,Torpedo Moscow,15,6,8,2,2,4,5,11,rebaixamento
 1950,8,Lokomotyv Kharkiv,16,5,7,2,1,4,7,11,rebaixamento
 1950,8,VVS Moscow,17,4,7,2,0,5,11,15,rebaixamento
-1950,8,Spartaki Tbilisi,18,4,7,2,0,5,6,14,rebaixamento
+1950,8,Spartak Tbilisi (1946),18,4,7,2,0,5,6,14,rebaixamento
 1950,8,Neftçi Bakı,19,3,7,1,1,5,4,14,rebaixamento
 1950,9,CSKA Moscow,1,15,9,6,3,0,24,5,titulo
 1950,9,Zenit Saint Petersburg,2,15,9,7,1,1,26,10,meio
@@ -3611,7 +3611,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,9,VVS Moscow,16,6,8,3,0,5,12,15,rebaixamento
 1950,9,Lokomotyv Kharkiv,17,5,8,2,1,5,7,12,rebaixamento
 1950,9,Neftçi Bakı,18,5,8,2,1,5,7,14,rebaixamento
-1950,9,Spartaki Tbilisi,19,4,8,2,0,6,6,15,rebaixamento
+1950,9,Spartak Tbilisi (1946),19,4,8,2,0,6,6,15,rebaixamento
 1950,10,Zenit Saint Petersburg,1,17,10,8,1,1,30,13,titulo
 1950,10,CSKA Moscow,2,16,10,6,4,0,25,6,meio
 1950,10,Krylia Sovetov Samara,3,14,10,5,4,1,7,6,meio
@@ -3628,7 +3628,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,10,Dinamo Minsk,14,7,10,3,1,6,14,20,rebaixamento
 1950,10,Shakhtar Donetsk,15,7,9,3,1,5,9,16,rebaixamento
 1950,10,Rotor Volgograd,16,7,10,2,3,5,10,21,rebaixamento
-1950,10,Spartaki Tbilisi,17,6,9,3,0,6,7,15,rebaixamento
+1950,10,Spartak Tbilisi (1946),17,6,9,3,0,6,7,15,rebaixamento
 1950,10,Lokomotyv Kharkiv,18,5,9,2,1,6,7,13,rebaixamento
 1950,10,Neftçi Bakı,19,5,9,2,1,6,8,16,rebaixamento
 1950,11,Zenit Saint Petersburg,1,18,11,8,2,1,30,13,titulo
@@ -3648,7 +3648,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,11,Shakhtar Donetsk,15,7,10,3,1,6,10,20,rebaixamento
 1950,11,Rotor Volgograd,16,7,11,2,3,6,11,24,rebaixamento
 1950,11,Neftçi Bakı,17,6,10,2,2,6,8,16,rebaixamento
-1950,11,Spartaki Tbilisi,18,6,10,3,0,7,8,17,rebaixamento
+1950,11,Spartak Tbilisi (1946),18,6,10,3,0,7,8,17,rebaixamento
 1950,11,Lokomotyv Kharkiv,19,5,10,2,1,7,7,15,rebaixamento
 1950,12,Zenit Saint Petersburg,1,20,12,9,2,1,34,13,titulo
 1950,12,CSKA Moscow,2,17,11,6,5,0,25,6,meio
@@ -3664,7 +3664,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,12,Dinamo Minsk,12,10,12,4,2,6,19,23,meio
 1950,12,Torpedo Moscow,13,9,12,3,3,6,10,21,meio
 1950,12,Dynamo Kyiv,14,8,11,2,4,5,10,14,rebaixamento
-1950,12,Spartaki Tbilisi,15,8,11,4,0,7,10,18,rebaixamento
+1950,12,Spartak Tbilisi (1946),15,8,11,4,0,7,10,18,rebaixamento
 1950,12,Rotor Volgograd,16,8,12,2,4,6,12,25,rebaixamento
 1950,12,Lokomotyv Kharkiv,17,7,11,3,1,7,9,16,rebaixamento
 1950,12,Neftçi Bakı,18,7,11,2,3,6,11,19,rebaixamento
@@ -3683,7 +3683,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,13,Dinamo Minsk,12,10,13,4,2,7,21,27,meio
 1950,13,Rotor Volgograd,13,10,13,3,4,6,13,25,meio
 1950,13,Lokomotyv Kharkiv,14,9,12,4,1,7,11,16,rebaixamento
-1950,13,Spartaki Tbilisi,15,9,12,4,1,7,10,18,rebaixamento
+1950,13,Spartak Tbilisi (1946),15,9,12,4,1,7,10,18,rebaixamento
 1950,13,Torpedo Moscow,16,9,13,3,3,7,12,24,rebaixamento
 1950,13,Dynamo Kyiv,17,8,12,2,4,6,10,16,rebaixamento
 1950,13,Shakhtar Donetsk,18,8,12,3,2,7,11,23,rebaixamento
@@ -3700,7 +3700,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,14,Dynamo Saint Petersburg,10,12,13,4,4,5,20,21,meio
 1950,14,Ararat Yerevan,11,12,13,4,4,5,17,20,meio
 1950,14,Rotor Volgograd,12,12,14,4,4,6,14,25,meio
-1950,14,Spartaki Tbilisi,13,11,13,5,1,7,11,18,meio
+1950,14,Spartak Tbilisi (1946),13,11,13,5,1,7,11,18,meio
 1950,14,Dinamo Minsk,14,10,14,4,2,8,21,29,rebaixamento
 1950,14,Torpedo Moscow,15,10,14,3,4,7,13,25,rebaixamento
 1950,14,Lokomotyv Kharkiv,16,9,13,4,1,8,11,17,rebaixamento
@@ -3720,7 +3720,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,15,VVS Moscow,11,12,14,5,2,7,23,22,meio
 1950,15,Ararat Yerevan,12,12,14,4,4,6,17,23,meio
 1950,15,Dynamo Kyiv,13,11,14,3,5,6,11,16,meio
-1950,15,Spartaki Tbilisi,14,11,14,5,1,8,12,21,rebaixamento
+1950,15,Spartak Tbilisi (1946),14,11,14,5,1,8,12,21,rebaixamento
 1950,15,Dinamo Minsk,15,10,15,4,2,9,21,32,rebaixamento
 1950,15,Shakhtar Donetsk,16,10,14,3,4,7,13,25,rebaixamento
 1950,15,Torpedo Moscow,17,10,15,3,4,8,13,27,rebaixamento
@@ -3738,7 +3738,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,16,VVS Moscow,10,14,15,6,2,7,24,22,meio
 1950,16,Rotor Volgograd,11,14,15,5,4,6,16,25,meio
 1950,16,Dynamo Kyiv,12,13,15,4,5,6,15,17,meio
-1950,16,Spartaki Tbilisi,13,13,15,6,1,8,15,22,meio
+1950,16,Spartak Tbilisi (1946),13,13,15,6,1,8,15,22,meio
 1950,16,Ararat Yerevan,14,12,15,4,4,7,18,26,rebaixamento
 1950,16,Torpedo Moscow,15,12,16,4,4,8,15,28,rebaixamento
 1950,16,Dinamo Minsk,16,10,16,4,2,10,21,34,rebaixamento
@@ -3756,7 +3756,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,17,VVS Moscow,9,16,16,7,2,7,30,25,meio
 1950,17,Daugava Riga,10,16,16,6,4,6,21,17,meio
 1950,17,Ararat Yerevan,11,14,16,5,4,7,20,27,meio
-1950,17,Spartaki Tbilisi,12,14,16,6,2,8,15,22,meio
+1950,17,Spartak Tbilisi (1946),12,14,16,6,2,8,15,22,meio
 1950,17,Rotor Volgograd,13,14,16,5,4,7,16,30,meio
 1950,17,Dynamo Kyiv,14,13,16,4,5,7,15,20,rebaixamento
 1950,17,Torpedo Moscow,15,12,16,4,4,8,15,28,rebaixamento
@@ -3776,7 +3776,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,18,Daugava Riga,10,16,17,6,4,7,21,18,meio
 1950,18,Dynamo Kyiv,11,15,17,5,5,7,16,20,meio
 1950,18,Ararat Yerevan,12,15,17,5,5,7,22,29,meio
-1950,18,Spartaki Tbilisi,13,14,17,6,2,9,16,26,meio
+1950,18,Spartak Tbilisi (1946),13,14,17,6,2,9,16,26,meio
 1950,18,Rotor Volgograd,14,14,17,5,4,8,16,32,rebaixamento
 1950,18,Shakhtar Donetsk,15,12,17,4,4,9,19,30,rebaixamento
 1950,18,Torpedo Moscow,16,12,17,4,4,9,16,30,rebaixamento
@@ -3795,7 +3795,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,19,Daugava Riga,10,17,18,6,5,7,22,19,meio
 1950,19,Dynamo Kyiv,11,17,18,6,5,7,20,20,meio
 1950,19,Ararat Yerevan,12,17,18,6,5,7,25,30,meio
-1950,19,Spartaki Tbilisi,13,15,18,6,3,9,17,27,meio
+1950,19,Spartak Tbilisi (1946),13,15,18,6,3,9,17,27,meio
 1950,19,Torpedo Moscow,14,14,18,5,4,9,18,30,rebaixamento
 1950,19,Rotor Volgograd,15,14,18,5,4,9,16,36,rebaixamento
 1950,19,Shakhtar Donetsk,16,12,18,4,4,10,19,31,rebaixamento
@@ -3815,7 +3815,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,20,Ararat Yerevan,11,18,19,6,6,7,26,31,meio
 1950,20,Dynamo Kyiv,12,17,19,6,5,8,20,25,meio
 1950,20,Torpedo Moscow,13,15,19,5,5,9,20,32,meio
-1950,20,Spartaki Tbilisi,14,15,19,6,3,10,17,30,rebaixamento
+1950,20,Spartak Tbilisi (1946),14,15,19,6,3,10,17,30,rebaixamento
 1950,20,Rotor Volgograd,15,14,19,5,4,10,16,38,rebaixamento
 1950,20,Dinamo Minsk,16,13,19,5,3,11,28,39,rebaixamento
 1950,20,Shakhtar Donetsk,17,12,19,4,4,11,19,32,rebaixamento
@@ -3835,7 +3835,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,21,Ararat Yerevan,12,18,20,6,6,8,26,36,meio
 1950,21,Torpedo Moscow,13,17,20,6,5,9,24,35,meio
 1950,21,Dinamo Minsk,14,15,20,6,3,11,30,40,rebaixamento
-1950,21,Spartaki Tbilisi,15,15,20,6,3,11,20,34,rebaixamento
+1950,21,Spartak Tbilisi (1946),15,15,20,6,3,11,20,34,rebaixamento
 1950,21,Shakhtar Donetsk,16,14,20,5,4,11,21,33,rebaixamento
 1950,21,Rotor Volgograd,17,14,20,5,4,11,17,42,rebaixamento
 1950,21,Lokomotyv Kharkiv,18,12,20,5,2,13,16,30,rebaixamento
@@ -3853,7 +3853,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,22,Dynamo Kyiv,11,20,21,7,6,8,22,25,meio
 1950,22,Ararat Yerevan,12,20,21,7,6,8,27,36,meio
 1950,22,Torpedo Moscow,13,19,21,7,5,9,28,36,meio
-1950,22,Spartaki Tbilisi,14,17,21,7,3,11,24,35,rebaixamento
+1950,22,Spartak Tbilisi (1946),14,17,21,7,3,11,24,35,rebaixamento
 1950,22,Shakhtar Donetsk,15,16,21,6,4,11,24,34,rebaixamento
 1950,22,Dinamo Minsk,16,15,21,6,3,12,30,41,rebaixamento
 1950,22,Rotor Volgograd,17,14,21,5,4,12,17,45,rebaixamento
@@ -3873,7 +3873,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,23,Daugava Riga,12,20,22,7,6,9,23,21,meio
 1950,23,Ararat Yerevan,13,20,22,7,6,9,28,39,meio
 1950,23,Shakhtar Donetsk,14,18,22,7,4,11,26,35,rebaixamento
-1950,23,Spartaki Tbilisi,15,18,22,7,4,11,27,38,rebaixamento
+1950,23,Spartak Tbilisi (1946),15,18,22,7,4,11,27,38,rebaixamento
 1950,23,Dinamo Minsk,16,15,22,6,3,13,30,42,rebaixamento
 1950,23,Rotor Volgograd,17,14,22,5,4,13,18,47,rebaixamento
 1950,23,Neftçi Bakı,18,13,22,4,5,13,20,47,rebaixamento
@@ -3891,7 +3891,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,24,Torpedo Moscow,11,21,23,8,5,10,33,43,meio
 1950,24,Ararat Yerevan,12,21,23,7,7,9,29,40,meio
 1950,24,Daugava Riga,13,20,23,7,6,10,23,26,meio
-1950,24,Spartaki Tbilisi,14,18,22,7,4,11,27,38,rebaixamento
+1950,24,Spartak Tbilisi (1946),14,18,22,7,4,11,27,38,rebaixamento
 1950,24,Shakhtar Donetsk,15,18,23,7,4,12,26,38,rebaixamento
 1950,24,Dinamo Minsk,16,16,23,6,4,13,31,43,rebaixamento
 1950,24,Rotor Volgograd,17,14,23,5,4,14,18,51,rebaixamento
@@ -3911,7 +3911,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,25,Ararat Yerevan,12,21,24,7,7,10,29,41,meio
 1950,25,Daugava Riga,13,20,24,7,6,11,23,29,meio
 1950,25,Shakhtar Donetsk,14,20,24,8,4,12,29,39,rebaixamento
-1950,25,Spartaki Tbilisi,15,20,23,8,4,11,29,39,rebaixamento
+1950,25,Spartak Tbilisi (1946),15,20,23,8,4,11,29,39,rebaixamento
 1950,25,Dinamo Minsk,16,16,24,6,4,14,31,45,rebaixamento
 1950,25,Lokomotyv Kharkiv,17,14,24,6,2,16,20,41,rebaixamento
 1950,25,Rotor Volgograd,18,14,24,5,4,15,19,54,rebaixamento
@@ -3927,7 +3927,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,26,Lokomotiv Moscow,9,25,24,10,5,9,33,46,meio
 1950,26,Dynamo Kyiv,10,24,25,8,8,9,28,33,meio
 1950,26,Torpedo Moscow,11,24,25,9,6,10,36,44,meio
-1950,26,Spartaki Tbilisi,12,22,24,9,4,11,33,40,meio
+1950,26,Spartak Tbilisi (1946),12,22,24,9,4,11,33,40,meio
 1950,26,Ararat Yerevan,13,21,25,7,7,11,30,43,meio
 1950,26,Daugava Riga,14,20,25,7,6,12,23,30,rebaixamento
 1950,26,Shakhtar Donetsk,15,20,25,8,4,13,29,46,rebaixamento
@@ -3947,7 +3947,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,27,Lokomotiv Moscow,10,25,25,10,5,10,33,50,meio
 1950,27,Dynamo Kyiv,11,24,26,8,8,10,28,35,meio
 1950,27,Ararat Yerevan,12,23,26,8,7,11,32,44,meio
-1950,27,Spartaki Tbilisi,13,22,25,9,4,12,33,41,meio
+1950,27,Spartak Tbilisi (1946),13,22,25,9,4,12,33,41,meio
 1950,27,Shakhtar Donetsk,14,22,26,9,4,13,32,46,rebaixamento
 1950,27,Daugava Riga,15,21,26,7,7,12,24,31,rebaixamento
 1950,27,Dinamo Minsk,16,18,26,7,4,15,34,50,rebaixamento
@@ -3968,7 +3968,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,28,Ararat Yerevan,12,24,27,8,8,11,33,45,meio
 1950,28,Shakhtar Donetsk,13,24,27,10,4,13,33,46,meio
 1950,28,Daugava Riga,14,23,27,8,7,12,25,31,rebaixamento
-1950,28,Spartaki Tbilisi,15,23,26,9,5,12,34,42,rebaixamento
+1950,28,Spartak Tbilisi (1946),15,23,26,9,5,12,34,42,rebaixamento
 1950,28,Dinamo Minsk,16,18,27,7,4,16,35,53,rebaixamento
 1950,28,Lokomotyv Kharkiv,17,18,26,8,2,16,22,41,rebaixamento
 1950,28,Rotor Volgograd,18,18,27,7,4,16,21,61,rebaixamento
@@ -3984,7 +3984,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,29,Torpedo Moscow,9,28,28,10,8,10,41,48,meio
 1950,29,Ararat Yerevan,10,26,28,9,8,11,35,45,meio
 1950,29,Lokomotiv Moscow,11,26,27,10,6,11,33,51,meio
-1950,29,Spartaki Tbilisi,12,25,27,10,5,12,35,42,meio
+1950,29,Spartak Tbilisi (1946),12,25,27,10,5,12,35,42,meio
 1950,29,Dynamo Kyiv,13,24,27,8,8,11,28,37,meio
 1950,29,Shakhtar Donetsk,14,24,27,10,4,13,33,46,rebaixamento
 1950,29,Daugava Riga,15,23,28,8,7,13,27,36,rebaixamento
@@ -4001,7 +4001,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,30,Krylia Sovetov Samara,7,33,29,14,5,10,35,37,meio
 1950,30,Dynamo Saint Petersburg,8,32,28,12,8,8,52,35,meio
 1950,30,Torpedo Moscow,9,29,29,10,9,10,43,50,meio
-1950,30,Spartaki Tbilisi,10,27,28,11,5,12,36,42,meio
+1950,30,Spartak Tbilisi (1946),10,27,28,11,5,12,36,42,meio
 1950,30,Shakhtar Donetsk,11,26,28,11,4,13,35,46,meio
 1950,30,Ararat Yerevan,12,26,29,9,8,12,35,47,meio
 1950,30,Lokomotiv Moscow,13,26,28,10,6,12,33,52,meio
@@ -4020,7 +4020,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,31,Krylia Sovetov Samara,7,34,30,14,6,10,37,39,meio
 1950,31,Dynamo Saint Petersburg,8,32,29,12,8,9,52,38,meio
 1950,31,Torpedo Moscow,9,29,30,10,9,11,43,51,meio
-1950,31,Spartaki Tbilisi,10,28,29,11,6,12,37,43,meio
+1950,31,Spartak Tbilisi (1946),10,28,29,11,6,12,37,43,meio
 1950,31,Shakhtar Donetsk,11,27,29,11,5,13,37,48,meio
 1950,31,Dynamo Kyiv,12,26,29,8,10,11,31,40,meio
 1950,31,Ararat Yerevan,13,26,30,9,8,13,35,49,meio
@@ -4038,7 +4038,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,32,VVS Moscow,6,37,30,17,3,10,62,44,meio
 1950,32,Krylia Sovetov Samara,7,35,31,14,7,10,39,41,meio
 1950,32,Dynamo Saint Petersburg,8,33,30,12,9,9,54,40,meio
-1950,32,Spartaki Tbilisi,9,30,30,12,6,12,39,43,meio
+1950,32,Spartak Tbilisi (1946),9,30,30,12,6,12,39,43,meio
 1950,32,Torpedo Moscow,10,29,31,10,9,12,44,53,meio
 1950,32,Lokomotiv Moscow,11,28,30,11,6,13,36,59,meio
 1950,32,Shakhtar Donetsk,12,27,30,11,5,14,37,50,meio
@@ -4058,7 +4058,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,33,Krylia Sovetov Samara,7,37,32,15,7,10,42,41,meio
 1950,33,Dynamo Saint Petersburg,8,33,31,12,9,10,55,43,meio
 1950,33,Torpedo Moscow,9,31,32,11,9,12,48,53,meio
-1950,33,Spartaki Tbilisi,10,30,31,12,6,13,40,48,meio
+1950,33,Spartak Tbilisi (1946),10,30,31,12,6,13,40,48,meio
 1950,33,Dynamo Kyiv,11,28,31,9,10,12,35,42,meio
 1950,33,Lokomotiv Moscow,12,28,31,11,6,14,37,62,meio
 1950,33,Shakhtar Donetsk,13,27,31,11,5,15,37,54,meio
@@ -4076,7 +4076,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,34,VVS Moscow,6,39,32,18,3,11,64,45,meio
 1950,34,Krylia Sovetov Samara,7,37,32,15,7,10,42,41,meio
 1950,34,Dynamo Saint Petersburg,8,35,32,13,9,10,57,43,meio
-1950,34,Spartaki Tbilisi,9,32,32,13,6,13,41,48,meio
+1950,34,Spartak Tbilisi (1946),9,32,32,13,6,13,41,48,meio
 1950,34,Torpedo Moscow,10,31,33,11,9,13,49,55,meio
 1950,34,Dynamo Kyiv,11,28,32,9,10,13,35,43,meio
 1950,34,Lokomotiv Moscow,12,28,32,11,6,15,37,65,meio
@@ -4096,7 +4096,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,35,Dynamo Saint Petersburg,7,37,33,14,9,10,62,43,meio
 1950,35,Krylia Sovetov Samara,8,37,33,15,7,11,43,43,meio
 1950,35,Torpedo Moscow,9,33,34,12,9,13,51,56,meio
-1950,35,Spartaki Tbilisi,10,33,33,13,7,13,42,49,meio
+1950,35,Spartak Tbilisi (1946),10,33,33,13,7,13,42,49,meio
 1950,35,Daugava Riga,11,29,33,11,7,15,32,42,meio
 1950,35,Shakhtar Donetsk,12,29,33,12,5,16,43,59,meio
 1950,35,Lokomotiv Moscow,13,29,33,11,7,15,38,66,meio
@@ -4114,7 +4114,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,36,Zenit Saint Petersburg,6,42,34,19,4,11,68,53,meio
 1950,36,Krylia Sovetov Samara,7,38,34,15,8,11,44,44,meio
 1950,36,Dynamo Saint Petersburg,8,37,34,14,9,11,62,47,meio
-1950,36,Spartaki Tbilisi,9,35,34,14,7,13,46,49,meio
+1950,36,Spartak Tbilisi (1946),9,35,34,14,7,13,46,49,meio
 1950,36,Torpedo Moscow,10,33,34,12,9,13,51,56,meio
 1950,36,Shakhtar Donetsk,11,31,34,13,5,16,47,61,meio
 1950,36,Daugava Riga,12,29,34,11,7,16,32,43,meio
@@ -4133,7 +4133,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,37,Spartak Moscow,6,42,35,16,10,9,74,39,meio
 1950,37,Krylia Sovetov Samara,7,39,35,15,9,11,44,44,meio
 1950,37,Dynamo Saint Petersburg,8,38,35,14,10,11,63,48,meio
-1950,37,Spartaki Tbilisi,9,36,35,14,8,13,48,51,meio
+1950,37,Spartak Tbilisi (1946),9,36,35,14,8,13,48,51,meio
 1950,37,Torpedo Moscow,10,34,35,12,10,13,55,60,meio
 1950,37,Shakhtar Donetsk,11,32,35,13,6,16,49,63,meio
 1950,37,Daugava Riga,12,31,35,12,7,16,35,43,meio
@@ -4152,7 +4152,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1950,38,Zenit Saint Petersburg,6,43,36,19,5,12,70,59,meio
 1950,38,Krylia Sovetov Samara,7,40,36,15,10,11,44,44,meio
 1950,38,Dynamo Saint Petersburg,8,38,36,14,10,12,63,50,meio
-1950,38,Spartaki Tbilisi,9,37,36,14,9,13,50,53,meio
+1950,38,Spartak Tbilisi (1946),9,37,36,14,9,13,50,53,meio
 1950,38,Torpedo Moscow,10,36,36,13,10,13,57,60,meio
 1950,38,Shakhtar Donetsk,11,33,36,13,7,16,49,63,meio
 1950,38,Daugava Riga,12,32,36,12,8,16,37,45,meio
@@ -4167,7 +4167,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,1,Daugava Riga,2,2,1,1,0,0,4,2,meio
 1951,1,Dynamo Moscow,3,2,1,1,0,0,2,0,meio
 1951,1,CSKA Moscow,4,2,1,1,0,0,1,0,meio
-1951,1,Spartaki Tbilisi,5,1,1,0,1,0,1,1,meio
+1951,1,Spartak Tbilisi (1946),5,1,1,0,1,0,1,1,meio
 1951,1,Torpedo Moscow,6,1,1,0,1,0,1,1,meio
 1951,1,Krylia Sovetov Samara,7,1,1,0,1,0,0,0,meio
 1951,1,Spartak Moscow,8,1,1,0,1,0,0,0,meio
@@ -4176,8 +4176,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,1,Shakhtar Donetsk,11,0,1,0,0,1,0,1,meio
 1951,1,Dynamo Kyiv,12,0,1,0,0,1,2,4,meio
 1951,1,Dinamo Tbilisi,13,0,1,0,0,1,0,2,rebaixamento
-1951,1,Torpedo NN Nizhny Novgorod,14,0,1,0,0,1,1,6,rebaixamento
-1951,2,Spartaki Tbilisi,1,3,2,1,1,0,4,3,titulo
+1951,1,Torpedo Nizhny Novgorod,14,0,1,0,0,1,1,6,rebaixamento
+1951,2,Spartak Tbilisi (1946),1,3,2,1,1,0,4,3,titulo
 1951,2,CSKA Moscow,2,3,2,1,1,0,2,1,meio
 1951,2,Spartak Moscow,3,3,2,1,1,0,1,0,meio
 1951,2,Dinamo Tbilisi,4,2,2,1,0,1,7,3,meio
@@ -4189,7 +4189,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,2,Zenit Saint Petersburg,10,2,2,0,2,0,1,1,meio
 1951,2,VMS Moscow,11,2,2,0,2,0,0,0,meio
 1951,2,Dynamo Kyiv,12,1,2,0,1,1,3,5,meio
-1951,2,Torpedo NN Nizhny Novgorod,13,1,2,0,1,1,1,6,rebaixamento
+1951,2,Torpedo Nizhny Novgorod,13,1,2,0,1,1,1,6,rebaixamento
 1951,2,Torpedo Moscow,14,1,2,0,1,1,2,8,rebaixamento
 1951,2,Shakhtar Donetsk,15,0,2,0,0,2,0,2,rebaixamento
 1951,3,Dinamo Tbilisi,1,4,3,2,0,1,12,3,titulo
@@ -4201,11 +4201,11 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,3,Spartak Moscow,7,3,2,1,1,0,1,0,meio
 1951,3,Dynamo Kyiv,8,3,3,1,1,1,8,8,meio
 1951,3,CSKA Moscow,9,3,3,1,1,1,3,3,meio
-1951,3,Spartaki Tbilisi,10,3,3,1,1,1,5,6,meio
+1951,3,Spartak Tbilisi (1946),10,3,3,1,1,1,5,6,meio
 1951,3,VMS Moscow,11,2,3,0,2,1,0,1,meio
 1951,3,Zenit Saint Petersburg,12,2,3,0,2,1,2,5,meio
 1951,3,Torpedo Moscow,13,1,3,0,1,2,5,13,rebaixamento
-1951,3,Torpedo NN Nizhny Novgorod,14,1,3,0,1,2,1,11,rebaixamento
+1951,3,Torpedo Nizhny Novgorod,14,1,3,0,1,2,1,11,rebaixamento
 1951,3,Shakhtar Donetsk,15,0,3,0,0,3,1,6,rebaixamento
 1951,4,Krylia Sovetov Samara,1,6,4,2,2,0,5,3,titulo
 1951,4,Dinamo Tbilisi,2,5,4,2,1,1,15,6,meio
@@ -4216,9 +4216,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,4,CSKA Moscow,7,5,4,2,1,1,7,3,meio
 1951,4,Dynamo Kyiv,8,5,4,2,1,1,9,8,meio
 1951,4,Spartak Moscow,9,3,3,1,1,1,1,1,meio
-1951,4,Spartaki Tbilisi,10,3,4,1,1,2,5,8,meio
+1951,4,Spartak Tbilisi (1946),10,3,4,1,1,2,5,8,meio
 1951,4,Zenit Saint Petersburg,11,3,4,0,3,1,3,6,meio
-1951,4,Torpedo NN Nizhny Novgorod,12,3,4,1,1,2,3,11,meio
+1951,4,Torpedo Nizhny Novgorod,12,3,4,1,1,2,3,11,meio
 1951,4,VMS Moscow,13,2,4,0,2,2,0,5,rebaixamento
 1951,4,Torpedo Moscow,14,1,4,0,1,3,6,15,rebaixamento
 1951,4,Shakhtar Donetsk,15,0,3,0,0,3,1,6,rebaixamento
@@ -4232,9 +4232,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,5,VVS Moscow,8,5,4,2,1,1,10,8,meio
 1951,5,Zenit Saint Petersburg,9,5,5,1,3,1,7,8,meio
 1951,5,VMS Moscow,10,4,5,1,2,2,2,6,meio
-1951,5,Torpedo NN Nizhny Novgorod,11,4,5,1,2,2,4,12,meio
+1951,5,Torpedo Nizhny Novgorod,11,4,5,1,2,2,4,12,meio
 1951,5,Spartak Moscow,12,3,4,1,1,2,1,2,meio
-1951,5,Spartaki Tbilisi,13,3,5,1,1,3,6,10,rebaixamento
+1951,5,Spartak Tbilisi (1946),13,3,5,1,1,3,6,10,rebaixamento
 1951,5,Shakhtar Donetsk,14,2,4,1,0,3,3,6,rebaixamento
 1951,5,Torpedo Moscow,15,2,5,0,2,3,7,16,rebaixamento
 1951,6,Dinamo Tbilisi,1,9,6,4,1,1,18,7,titulo
@@ -4246,12 +4246,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,6,Dynamo Kyiv,7,6,5,2,2,1,11,10,meio
 1951,6,VVS Moscow,8,5,5,2,1,2,11,13,meio
 1951,6,Zenit Saint Petersburg,9,5,6,1,3,2,8,10,meio
-1951,6,Torpedo NN Nizhny Novgorod,10,5,6,1,3,2,4,12,meio
+1951,6,Torpedo Nizhny Novgorod,10,5,6,1,3,2,4,12,meio
 1951,6,VMS Moscow,11,4,6,1,2,3,3,8,meio
 1951,6,Torpedo Moscow,12,4,6,1,2,3,8,16,meio
 1951,6,Spartak Moscow,13,3,5,1,1,3,1,3,rebaixamento
 1951,6,Shakhtar Donetsk,14,3,5,1,1,3,3,6,rebaixamento
-1951,6,Spartaki Tbilisi,15,3,6,1,1,4,6,13,rebaixamento
+1951,6,Spartak Tbilisi (1946),15,3,6,1,1,4,6,13,rebaixamento
 1951,7,Dinamo Tbilisi,1,11,7,5,1,1,21,8,titulo
 1951,7,Krylia Sovetov Samara,2,10,7,3,4,0,10,7,meio
 1951,7,CSKA Moscow,3,9,7,3,3,1,10,5,meio
@@ -4261,12 +4261,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,7,Zenit Saint Petersburg,7,7,7,2,3,2,9,10,meio
 1951,7,Daugava Riga,8,6,6,2,2,2,11,8,meio
 1951,7,VVS Moscow,9,6,6,2,2,2,12,14,meio
-1951,7,Torpedo NN Nizhny Novgorod,10,6,7,1,4,2,5,13,meio
+1951,7,Torpedo Nizhny Novgorod,10,6,7,1,4,2,5,13,meio
 1951,7,Spartak Moscow,11,5,6,2,1,3,3,4,meio
 1951,7,Torpedo Moscow,12,5,7,1,3,3,8,16,meio
 1951,7,Shakhtar Donetsk,13,4,6,1,2,3,3,6,rebaixamento
 1951,7,VMS Moscow,14,4,6,1,2,3,3,8,rebaixamento
-1951,7,Spartaki Tbilisi,15,3,7,1,1,5,6,14,rebaixamento
+1951,7,Spartak Tbilisi (1946),15,3,7,1,1,5,6,14,rebaixamento
 1951,8,Dinamo Tbilisi,1,13,8,6,1,1,27,8,titulo
 1951,8,Krylia Sovetov Samara,2,12,8,4,4,0,13,7,meio
 1951,8,Dynamo Moscow,3,9,7,3,3,1,17,9,meio
@@ -4279,9 +4279,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,8,Daugava Riga,10,6,7,2,2,3,13,11,meio
 1951,8,VVS Moscow,11,6,7,2,2,3,12,16,meio
 1951,8,VMS Moscow,12,6,7,2,2,3,6,10,meio
-1951,8,Torpedo NN Nizhny Novgorod,13,6,8,1,4,3,6,16,rebaixamento
+1951,8,Torpedo Nizhny Novgorod,13,6,8,1,4,3,6,16,rebaixamento
 1951,8,Shakhtar Donetsk,14,5,7,1,3,3,6,9,rebaixamento
-1951,8,Spartaki Tbilisi,15,3,8,1,1,6,6,20,rebaixamento
+1951,8,Spartak Tbilisi (1946),15,3,8,1,1,6,6,20,rebaixamento
 1951,9,Dinamo Tbilisi,1,14,9,6,2,1,27,8,titulo
 1951,9,Krylia Sovetov Samara,2,12,9,4,4,1,13,8,meio
 1951,9,Dynamo Moscow,3,11,8,4,3,1,20,10,meio
@@ -4295,8 +4295,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,9,VMS Moscow,11,7,8,2,3,3,6,10,meio
 1951,9,Torpedo Moscow,12,7,9,2,3,4,11,19,meio
 1951,9,VVS Moscow,13,6,8,2,2,4,14,20,rebaixamento
-1951,9,Torpedo NN Nizhny Novgorod,14,6,8,1,4,3,6,16,rebaixamento
-1951,9,Spartaki Tbilisi,15,3,9,1,1,7,7,23,rebaixamento
+1951,9,Torpedo Nizhny Novgorod,14,6,8,1,4,3,6,16,rebaixamento
+1951,9,Spartak Tbilisi (1946),15,3,9,1,1,7,7,23,rebaixamento
 1951,10,Dinamo Tbilisi,1,16,10,7,2,1,30,9,titulo
 1951,10,Krylia Sovetov Samara,2,14,10,5,4,1,16,9,meio
 1951,10,CSKA Moscow,3,13,9,5,3,1,15,7,meio
@@ -4306,12 +4306,12 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,10,Shakhtar Donetsk,7,9,9,3,3,3,8,9,meio
 1951,10,Torpedo Moscow,8,9,10,3,3,4,12,19,meio
 1951,10,Daugava Riga,9,8,9,3,2,4,17,14,meio
-1951,10,Torpedo NN Nizhny Novgorod,10,8,9,2,4,3,8,17,meio
+1951,10,Torpedo Nizhny Novgorod,10,8,9,2,4,3,8,17,meio
 1951,10,Dynamo Saint Petersburg,11,7,9,3,1,5,16,19,meio
 1951,10,Spartak Moscow,12,7,9,3,1,5,8,11,meio
 1951,10,VMS Moscow,13,7,9,2,3,4,6,11,rebaixamento
 1951,10,VVS Moscow,14,6,9,2,2,5,15,23,rebaixamento
-1951,10,Spartaki Tbilisi,15,3,10,1,1,8,8,25,rebaixamento
+1951,10,Spartak Tbilisi (1946),15,3,10,1,1,8,8,25,rebaixamento
 1951,11,Dinamo Tbilisi,1,18,11,8,2,1,32,9,titulo
 1951,11,Krylia Sovetov Samara,2,16,11,6,4,1,18,9,meio
 1951,11,Dynamo Moscow,3,13,10,5,3,2,25,13,meio
@@ -4324,9 +4324,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,11,Torpedo Moscow,10,9,11,3,3,5,12,21,meio
 1951,11,Daugava Riga,11,8,10,3,2,5,19,19,meio
 1951,11,VVS Moscow,12,8,10,3,2,5,18,24,meio
-1951,11,Torpedo NN Nizhny Novgorod,13,8,10,2,4,4,8,19,rebaixamento
+1951,11,Torpedo Nizhny Novgorod,13,8,10,2,4,4,8,19,rebaixamento
 1951,11,Dynamo Saint Petersburg,14,7,10,3,1,6,16,21,rebaixamento
-1951,11,Spartaki Tbilisi,15,3,11,1,1,9,8,29,rebaixamento
+1951,11,Spartak Tbilisi (1946),15,3,11,1,1,9,8,29,rebaixamento
 1951,12,Dinamo Tbilisi,1,19,12,8,3,1,33,10,titulo
 1951,12,Krylia Sovetov Samara,2,17,12,6,5,1,19,10,meio
 1951,12,Dynamo Moscow,3,15,11,6,3,2,27,14,meio
@@ -4339,9 +4339,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,12,VMS Moscow,10,10,11,3,4,4,10,13,meio
 1951,12,Torpedo Moscow,11,9,12,3,3,6,13,23,meio
 1951,12,VVS Moscow,12,8,11,3,2,6,19,27,meio
-1951,12,Torpedo NN Nizhny Novgorod,13,8,11,2,4,5,8,21,rebaixamento
+1951,12,Torpedo Nizhny Novgorod,13,8,11,2,4,5,8,21,rebaixamento
 1951,12,Dynamo Saint Petersburg,14,7,11,3,1,7,17,23,rebaixamento
-1951,12,Spartaki Tbilisi,15,3,11,1,1,9,8,29,rebaixamento
+1951,12,Spartak Tbilisi (1946),15,3,11,1,1,9,8,29,rebaixamento
 1951,13,Dinamo Tbilisi,1,19,12,8,3,1,33,10,titulo
 1951,13,CSKA Moscow,2,17,12,7,3,2,19,9,meio
 1951,13,Krylia Sovetov Samara,3,17,13,6,5,2,19,11,meio
@@ -4354,9 +4354,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,13,VMS Moscow,10,10,12,3,4,5,13,18,meio
 1951,13,VVS Moscow,11,10,12,4,2,6,22,28,meio
 1951,13,Torpedo Moscow,12,10,13,3,4,6,13,23,meio
-1951,13,Torpedo NN Nizhny Novgorod,13,9,12,2,5,5,9,22,rebaixamento
+1951,13,Torpedo Nizhny Novgorod,13,9,12,2,5,5,9,22,rebaixamento
 1951,13,Dynamo Saint Petersburg,14,8,12,3,2,7,17,23,rebaixamento
-1951,13,Spartaki Tbilisi,15,5,12,2,1,9,9,29,rebaixamento
+1951,13,Spartak Tbilisi (1946),15,5,12,2,1,9,9,29,rebaixamento
 1951,14,Dinamo Tbilisi,1,19,13,8,3,2,33,14,titulo
 1951,14,CSKA Moscow,2,19,13,8,3,2,21,9,meio
 1951,14,Krylia Sovetov Samara,3,17,13,6,5,2,19,11,meio
@@ -4369,9 +4369,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,14,VMS Moscow,10,12,13,4,4,5,15,19,meio
 1951,14,VVS Moscow,11,10,13,4,2,7,23,30,meio
 1951,14,Torpedo Moscow,12,10,14,3,4,7,14,27,meio
-1951,14,Torpedo NN Nizhny Novgorod,13,9,13,2,5,6,9,24,rebaixamento
+1951,14,Torpedo Nizhny Novgorod,13,9,13,2,5,6,9,24,rebaixamento
 1951,14,Dynamo Saint Petersburg,14,8,13,3,2,8,17,25,rebaixamento
-1951,14,Spartaki Tbilisi,15,5,13,2,1,10,11,32,rebaixamento
+1951,14,Spartak Tbilisi (1946),15,5,13,2,1,10,11,32,rebaixamento
 1951,15,CSKA Moscow,1,21,14,9,3,2,26,11,titulo
 1951,15,Dinamo Tbilisi,2,20,14,8,4,2,34,15,meio
 1951,15,Dynamo Moscow,3,18,14,7,4,3,33,18,meio
@@ -4384,9 +4384,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,15,VVS Moscow,10,12,14,5,2,7,26,31,meio
 1951,15,VMS Moscow,11,12,14,4,4,6,16,24,meio
 1951,15,Torpedo Moscow,12,10,14,3,4,7,14,27,meio
-1951,15,Torpedo NN Nizhny Novgorod,13,9,14,2,5,7,10,27,rebaixamento
+1951,15,Torpedo Nizhny Novgorod,13,9,14,2,5,7,10,27,rebaixamento
 1951,15,Dynamo Saint Petersburg,14,8,14,3,2,9,19,30,rebaixamento
-1951,15,Spartaki Tbilisi,15,5,14,2,1,11,11,33,rebaixamento
+1951,15,Spartak Tbilisi (1946),15,5,14,2,1,11,11,33,rebaixamento
 1951,16,Dinamo Tbilisi,1,22,15,9,4,2,35,15,titulo
 1951,16,CSKA Moscow,2,22,15,9,4,2,27,12,meio
 1951,16,Krylia Sovetov Samara,3,19,15,6,7,2,20,12,meio
@@ -4399,9 +4399,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,16,VVS Moscow,10,14,15,6,2,7,29,31,meio
 1951,16,VMS Moscow,11,12,15,4,4,7,16,25,meio
 1951,16,Torpedo Moscow,12,10,15,3,4,8,14,29,meio
-1951,16,Torpedo NN Nizhny Novgorod,13,9,14,2,5,7,10,27,rebaixamento
+1951,16,Torpedo Nizhny Novgorod,13,9,14,2,5,7,10,27,rebaixamento
 1951,16,Dynamo Saint Petersburg,14,8,15,3,2,10,20,33,rebaixamento
-1951,16,Spartaki Tbilisi,15,7,15,3,1,11,13,33,rebaixamento
+1951,16,Spartak Tbilisi (1946),15,7,15,3,1,11,13,33,rebaixamento
 1951,17,Dinamo Tbilisi,1,24,16,10,4,2,38,15,titulo
 1951,17,CSKA Moscow,2,24,16,10,4,2,28,12,meio
 1951,17,Shakhtar Donetsk,3,21,16,9,3,4,23,18,meio
@@ -4415,8 +4415,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,17,VMS Moscow,11,13,16,4,5,7,16,25,meio
 1951,17,Torpedo Moscow,12,11,16,3,5,8,18,33,meio
 1951,17,Dynamo Saint Petersburg,13,10,16,4,2,10,21,33,rebaixamento
-1951,17,Spartaki Tbilisi,14,9,16,4,1,11,19,33,rebaixamento
-1951,17,Torpedo NN Nizhny Novgorod,15,9,15,2,5,8,10,28,rebaixamento
+1951,17,Spartak Tbilisi (1946),14,9,16,4,1,11,19,33,rebaixamento
+1951,17,Torpedo Nizhny Novgorod,15,9,15,2,5,8,10,28,rebaixamento
 1951,18,CSKA Moscow,1,26,17,11,4,2,31,13,titulo
 1951,18,Dinamo Tbilisi,2,24,17,10,4,3,38,17,meio
 1951,18,Shakhtar Donetsk,3,23,17,10,3,4,26,19,meio
@@ -4430,8 +4430,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,18,VMS Moscow,11,13,17,4,5,8,16,29,meio
 1951,18,Dynamo Saint Petersburg,12,12,17,5,2,10,24,35,meio
 1951,18,Torpedo Moscow,13,11,16,3,5,8,18,33,rebaixamento
-1951,18,Spartaki Tbilisi,14,9,17,4,1,12,21,36,rebaixamento
-1951,18,Torpedo NN Nizhny Novgorod,15,9,16,2,5,9,10,30,rebaixamento
+1951,18,Spartak Tbilisi (1946),14,9,17,4,1,12,21,36,rebaixamento
+1951,18,Torpedo Nizhny Novgorod,15,9,16,2,5,9,10,30,rebaixamento
 1951,19,CSKA Moscow,1,28,18,12,4,2,33,13,titulo
 1951,19,Dinamo Tbilisi,2,24,17,10,4,3,38,17,meio
 1951,19,Shakhtar Donetsk,3,24,18,10,4,4,26,19,meio
@@ -4445,8 +4445,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,19,VMS Moscow,11,15,18,5,5,8,18,30,meio
 1951,19,Dynamo Saint Petersburg,12,12,18,5,2,11,24,37,meio
 1951,19,Torpedo Moscow,13,12,17,3,6,8,18,33,rebaixamento
-1951,19,Spartaki Tbilisi,14,9,18,4,1,13,22,39,rebaixamento
-1951,19,Torpedo NN Nizhny Novgorod,15,9,17,2,5,10,11,32,rebaixamento
+1951,19,Spartak Tbilisi (1946),14,9,18,4,1,13,22,39,rebaixamento
+1951,19,Torpedo Nizhny Novgorod,15,9,17,2,5,10,11,32,rebaixamento
 1951,20,CSKA Moscow,1,29,19,12,5,2,34,14,titulo
 1951,20,Dinamo Tbilisi,2,26,18,11,4,3,41,18,meio
 1951,20,Shakhtar Donetsk,3,25,19,10,5,4,27,20,meio
@@ -4460,8 +4460,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,20,Daugava Riga,11,15,19,6,3,10,35,35,meio
 1951,20,Dynamo Saint Petersburg,12,12,19,5,2,12,25,40,meio
 1951,20,Torpedo Moscow,13,12,18,3,6,9,19,36,rebaixamento
-1951,20,Spartaki Tbilisi,14,10,19,4,2,13,22,39,rebaixamento
-1951,20,Torpedo NN Nizhny Novgorod,15,9,18,2,5,11,12,38,rebaixamento
+1951,20,Spartak Tbilisi (1946),14,10,19,4,2,13,22,39,rebaixamento
+1951,20,Torpedo Nizhny Novgorod,15,9,18,2,5,11,12,38,rebaixamento
 1951,21,CSKA Moscow,1,29,20,12,5,3,34,15,titulo
 1951,21,Dinamo Tbilisi,2,26,19,11,4,4,41,19,meio
 1951,21,Krylia Sovetov Samara,3,25,19,9,7,3,24,13,meio
@@ -4475,8 +4475,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,21,Daugava Riga,11,16,20,6,4,10,36,36,meio
 1951,21,Dynamo Saint Petersburg,12,14,20,6,2,12,30,44,meio
 1951,21,Torpedo Moscow,13,13,19,3,7,9,20,37,rebaixamento
-1951,21,Spartaki Tbilisi,14,12,20,5,2,13,24,40,rebaixamento
-1951,21,Torpedo NN Nizhny Novgorod,15,9,19,2,5,12,13,40,rebaixamento
+1951,21,Spartak Tbilisi (1946),14,12,20,5,2,13,24,40,rebaixamento
+1951,21,Torpedo Nizhny Novgorod,15,9,19,2,5,12,13,40,rebaixamento
 1951,22,CSKA Moscow,1,31,21,13,5,3,39,15,titulo
 1951,22,Dinamo Tbilisi,2,27,20,11,5,4,43,21,meio
 1951,22,Spartak Moscow,3,26,21,12,2,7,39,23,meio
@@ -4490,8 +4490,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,22,Daugava Riga,11,16,21,6,4,11,36,38,meio
 1951,22,Dynamo Saint Petersburg,12,15,21,6,3,12,32,46,meio
 1951,22,Torpedo Moscow,13,15,20,4,7,9,24,38,rebaixamento
-1951,22,Spartaki Tbilisi,14,12,21,5,2,14,25,42,rebaixamento
-1951,22,Torpedo NN Nizhny Novgorod,15,9,20,2,5,13,13,45,rebaixamento
+1951,22,Spartak Tbilisi (1946),14,12,21,5,2,14,25,42,rebaixamento
+1951,22,Torpedo Nizhny Novgorod,15,9,20,2,5,13,13,45,rebaixamento
 1951,23,CSKA Moscow,1,32,22,13,6,3,40,16,titulo
 1951,23,Dinamo Tbilisi,2,29,21,12,5,4,47,23,meio
 1951,23,Shakhtar Donetsk,3,28,22,11,6,5,39,25,meio
@@ -4505,8 +4505,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,23,Daugava Riga,11,16,22,6,4,12,37,41,meio
 1951,23,Torpedo Moscow,12,16,21,4,8,9,25,39,meio
 1951,23,Dynamo Saint Petersburg,13,15,21,6,3,12,32,46,rebaixamento
-1951,23,Spartaki Tbilisi,14,14,22,6,2,14,28,43,rebaixamento
-1951,23,Torpedo NN Nizhny Novgorod,15,9,21,2,5,14,13,53,rebaixamento
+1951,23,Spartak Tbilisi (1946),14,14,22,6,2,14,28,43,rebaixamento
+1951,23,Torpedo Nizhny Novgorod,15,9,21,2,5,14,13,53,rebaixamento
 1951,24,CSKA Moscow,1,34,23,14,6,3,43,17,titulo
 1951,24,Dinamo Tbilisi,2,29,22,12,5,5,48,26,meio
 1951,24,Shakhtar Donetsk,3,29,23,11,7,5,40,26,meio
@@ -4520,8 +4520,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,24,VMS Moscow,11,18,22,6,6,10,22,39,meio
 1951,24,Dynamo Saint Petersburg,12,17,22,7,3,12,34,47,meio
 1951,24,Torpedo Moscow,13,16,22,4,8,10,26,41,rebaixamento
-1951,24,Spartaki Tbilisi,14,14,23,6,2,15,28,44,rebaixamento
-1951,24,Torpedo NN Nizhny Novgorod,15,9,22,2,5,15,13,55,rebaixamento
+1951,24,Spartak Tbilisi (1946),14,14,23,6,2,15,28,44,rebaixamento
+1951,24,Torpedo Nizhny Novgorod,15,9,22,2,5,15,13,55,rebaixamento
 1951,25,CSKA Moscow,1,36,24,15,6,3,46,17,titulo
 1951,25,Spartak Moscow,2,30,24,13,4,7,44,26,meio
 1951,25,Dinamo Tbilisi,3,29,23,12,5,6,50,30,meio
@@ -4535,8 +4535,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,25,VMS Moscow,11,19,23,6,7,10,24,41,meio
 1951,25,Daugava Riga,12,18,23,7,4,12,39,41,meio
 1951,25,Torpedo Moscow,13,16,23,4,8,11,27,43,rebaixamento
-1951,25,Spartaki Tbilisi,14,14,24,6,2,16,28,47,rebaixamento
-1951,25,Torpedo NN Nizhny Novgorod,15,10,23,2,6,15,14,56,rebaixamento
+1951,25,Spartak Tbilisi (1946),14,14,24,6,2,16,28,47,rebaixamento
+1951,25,Torpedo Nizhny Novgorod,15,10,23,2,6,15,14,56,rebaixamento
 1951,26,CSKA Moscow,1,38,25,16,6,3,49,18,titulo
 1951,26,Dinamo Tbilisi,2,31,24,13,5,6,53,32,meio
 1951,26,Dynamo Moscow,3,30,24,13,4,7,58,34,meio
@@ -4550,8 +4550,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,26,Daugava Riga,11,20,24,8,4,12,40,41,meio
 1951,26,VMS Moscow,12,19,24,6,7,11,26,45,meio
 1951,26,Torpedo Moscow,13,18,24,5,8,11,30,44,rebaixamento
-1951,26,Spartaki Tbilisi,14,16,25,7,2,16,31,49,rebaixamento
-1951,26,Torpedo NN Nizhny Novgorod,15,10,24,2,6,16,14,57,rebaixamento
+1951,26,Spartak Tbilisi (1946),14,16,25,7,2,16,31,49,rebaixamento
+1951,26,Torpedo Nizhny Novgorod,15,10,24,2,6,16,14,57,rebaixamento
 1951,27,CSKA Moscow,1,39,26,16,7,3,49,18,titulo
 1951,27,Dinamo Tbilisi,2,33,25,14,5,6,55,32,meio
 1951,27,Dynamo Moscow,3,30,25,13,4,8,58,36,meio
@@ -4565,8 +4565,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,27,Daugava Riga,11,21,25,8,5,12,40,41,meio
 1951,27,Torpedo Moscow,12,20,25,6,8,11,32,44,meio
 1951,27,VMS Moscow,13,19,25,6,7,12,26,47,rebaixamento
-1951,27,Spartaki Tbilisi,14,16,26,7,2,17,31,51,rebaixamento
-1951,27,Torpedo NN Nizhny Novgorod,15,12,25,3,6,16,17,58,rebaixamento
+1951,27,Spartak Tbilisi (1946),14,16,26,7,2,17,31,51,rebaixamento
+1951,27,Torpedo Nizhny Novgorod,15,12,25,3,6,16,17,58,rebaixamento
 1951,28,CSKA Moscow,1,39,26,16,7,3,49,18,titulo
 1951,28,Dinamo Tbilisi,2,35,26,15,5,6,57,33,meio
 1951,28,Shakhtar Donetsk,3,32,26,12,8,6,42,28,meio
@@ -4580,8 +4580,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,28,Daugava Riga,11,22,26,8,6,12,42,43,meio
 1951,28,VMS Moscow,12,21,26,7,7,12,28,48,meio
 1951,28,Torpedo Moscow,13,20,26,6,8,12,33,46,rebaixamento
-1951,28,Spartaki Tbilisi,14,16,27,7,2,18,32,53,rebaixamento
-1951,28,Torpedo NN Nizhny Novgorod,15,12,26,3,6,17,17,59,rebaixamento
+1951,28,Spartak Tbilisi (1946),14,16,27,7,2,18,32,53,rebaixamento
+1951,28,Torpedo Nizhny Novgorod,15,12,26,3,6,17,17,59,rebaixamento
 1951,29,CSKA Moscow,1,41,27,17,7,3,51,19,titulo
 1951,29,Dinamo Tbilisi,2,35,27,15,5,7,58,35,meio
 1951,29,Shakhtar Donetsk,3,33,27,12,9,6,43,29,meio
@@ -4595,8 +4595,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,29,Daugava Riga,11,24,27,9,6,12,43,43,meio
 1951,29,Torpedo Moscow,12,22,27,7,8,12,35,47,meio
 1951,29,VMS Moscow,13,22,27,7,8,12,29,49,rebaixamento
-1951,29,Spartaki Tbilisi,14,16,28,7,2,19,32,56,rebaixamento
-1951,29,Torpedo NN Nizhny Novgorod,15,14,27,4,6,17,19,60,rebaixamento
+1951,29,Spartak Tbilisi (1946),14,16,28,7,2,19,32,56,rebaixamento
+1951,29,Torpedo Nizhny Novgorod,15,14,27,4,6,17,19,60,rebaixamento
 1951,30,CSKA Moscow,1,43,28,18,7,3,53,19,titulo
 1951,30,Dinamo Tbilisi,2,36,28,15,6,7,59,36,meio
 1951,30,Shakhtar Donetsk,3,34,28,12,10,6,44,30,meio
@@ -4610,8 +4610,8 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1951,30,Daugava Riga,11,25,28,9,7,12,44,44,meio
 1951,30,Torpedo Moscow,12,24,28,8,8,12,37,48,meio
 1951,30,VMS Moscow,13,23,28,7,9,12,30,50,rebaixamento
-1951,30,Spartaki Tbilisi,14,16,28,7,2,19,32,56,rebaixamento
-1951,30,Torpedo NN Nizhny Novgorod,15,14,28,4,6,18,20,62,rebaixamento
+1951,30,Spartak Tbilisi (1946),14,16,28,7,2,19,32,56,rebaixamento
+1951,30,Torpedo Nizhny Novgorod,15,14,28,4,6,18,20,62,rebaixamento
 1952,1,Dynamo Kyiv,1,2,1,1,0,0,3,0,titulo
 1952,1,Lokomotiv Moscow,2,2,1,1,0,0,3,0,meio
 1952,1,Dynamo Moscow,3,2,1,1,0,0,2,1,meio
@@ -5040,7 +5040,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,1,CSKA Moscow,3,1,1,0,1,0,1,1,meio
 1954,1,Dynamo Kyiv,4,1,1,0,1,0,1,1,meio
 1954,1,Dynamo Moscow,5,1,1,0,1,0,1,1,meio
-1954,1,Torpedo NN Nizhny Novgorod,6,1,1,0,1,0,1,1,meio
+1954,1,Torpedo Nizhny Novgorod,6,1,1,0,1,0,1,1,meio
 1954,1,Dinamo Minsk,7,1,1,0,1,0,0,0,meio
 1954,1,Krylia Sovetov Samara,8,1,1,0,1,0,0,0,meio
 1954,1,Lokomotiv Moscow,9,1,1,0,1,0,0,0,meio
@@ -5057,7 +5057,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,2,Dinamo Minsk,8,1,1,0,1,0,0,0,meio
 1954,2,CSKA Moscow,9,1,2,0,1,1,1,2,meio
 1954,2,Lokomotiv Moscow,10,1,2,0,1,1,2,4,meio
-1954,2,Torpedo NN Nizhny Novgorod,11,1,2,0,1,1,2,5,meio
+1954,2,Torpedo Nizhny Novgorod,11,1,2,0,1,1,2,5,meio
 1954,2,Lokomotyv Kharkiv,12,1,2,0,1,1,1,4,rebaixamento
 1954,2,Zenit Saint Petersburg,13,0,1,0,0,1,0,3,rebaixamento
 1954,3,Dinamo Tbilisi,1,6,3,3,0,0,8,4,titulo
@@ -5072,7 +5072,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,3,CSKA Moscow,10,1,2,0,1,1,1,2,meio
 1954,3,Dinamo Minsk,11,1,2,0,1,1,0,1,meio
 1954,3,Lokomotyv Kharkiv,12,1,3,0,1,2,2,6,rebaixamento
-1954,3,Torpedo NN Nizhny Novgorod,13,1,3,0,1,2,2,6,rebaixamento
+1954,3,Torpedo Nizhny Novgorod,13,1,3,0,1,2,2,6,rebaixamento
 1954,4,Dinamo Tbilisi,1,6,4,3,0,1,9,6,titulo
 1954,4,Dynamo Moscow,2,6,4,2,2,0,4,2,meio
 1954,4,Torpedo Moscow,3,5,4,2,1,1,10,6,meio
@@ -5085,7 +5085,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,4,Lokomotyv Kharkiv,10,2,4,0,2,2,2,6,meio
 1954,4,Zenit Saint Petersburg,11,2,3,1,0,2,4,9,meio
 1954,4,CSKA Moscow,12,1,3,0,1,2,1,4,rebaixamento
-1954,4,Torpedo NN Nizhny Novgorod,13,1,4,0,1,3,3,9,rebaixamento
+1954,4,Torpedo Nizhny Novgorod,13,1,4,0,1,3,3,9,rebaixamento
 1954,5,Dynamo Moscow,1,8,5,3,2,0,6,2,titulo
 1954,5,Torpedo Moscow,2,7,5,3,1,1,13,7,meio
 1954,5,Dinamo Tbilisi,3,7,5,3,1,1,10,7,meio
@@ -5098,7 +5098,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,5,CSKA Moscow,10,2,4,0,2,2,2,5,meio
 1954,5,Zenit Saint Petersburg,11,2,4,1,0,3,4,10,meio
 1954,5,Lokomotyv Kharkiv,12,2,5,0,2,3,2,9,rebaixamento
-1954,5,Torpedo NN Nizhny Novgorod,13,1,5,0,1,4,3,11,rebaixamento
+1954,5,Torpedo Nizhny Novgorod,13,1,5,0,1,4,3,11,rebaixamento
 1954,6,Dynamo Moscow,1,10,6,4,2,0,8,2,titulo
 1954,6,Torpedo Moscow,2,9,6,4,1,1,14,7,meio
 1954,6,Dinamo Tbilisi,3,9,6,4,1,1,12,7,meio
@@ -5111,7 +5111,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,6,Lokomotyv Kharkiv,10,4,6,1,2,3,4,9,meio
 1954,6,Zenit Saint Petersburg,11,3,5,1,1,3,4,10,meio
 1954,6,CSKA Moscow,12,2,5,0,2,3,2,6,rebaixamento
-1954,6,Torpedo NN Nizhny Novgorod,13,1,6,0,1,5,3,13,rebaixamento
+1954,6,Torpedo Nizhny Novgorod,13,1,6,0,1,5,3,13,rebaixamento
 1954,7,Dynamo Moscow,1,12,7,5,2,0,9,2,titulo
 1954,7,Torpedo Moscow,2,11,7,5,1,1,16,8,meio
 1954,7,Dinamo Tbilisi,3,11,7,5,1,1,14,8,meio
@@ -5124,7 +5124,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,7,Lokomotyv Kharkiv,10,5,7,1,3,3,5,10,meio
 1954,7,Zenit Saint Petersburg,11,4,6,1,2,3,5,11,meio
 1954,7,CSKA Moscow,12,3,6,0,3,3,2,6,rebaixamento
-1954,7,Torpedo NN Nizhny Novgorod,13,2,7,0,2,5,4,14,rebaixamento
+1954,7,Torpedo Nizhny Novgorod,13,2,7,0,2,5,4,14,rebaixamento
 1954,8,Dynamo Moscow,1,13,8,5,3,0,9,2,titulo
 1954,8,Torpedo Moscow,2,11,8,5,1,2,17,11,meio
 1954,8,Dinamo Tbilisi,3,11,8,5,1,2,14,11,meio
@@ -5137,7 +5137,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,8,Zenit Saint Petersburg,10,6,7,2,2,3,8,11,meio
 1954,8,Lokomotyv Kharkiv,11,5,7,1,3,3,5,10,meio
 1954,8,CSKA Moscow,12,4,7,0,4,3,3,7,rebaixamento
-1954,8,Torpedo NN Nizhny Novgorod,13,3,8,0,3,5,4,14,rebaixamento
+1954,8,Torpedo Nizhny Novgorod,13,3,8,0,3,5,4,14,rebaixamento
 1954,9,Dynamo Moscow,1,14,9,5,4,0,9,2,titulo
 1954,9,Dinamo Tbilisi,2,13,9,6,1,2,15,11,meio
 1954,9,Torpedo Moscow,3,11,8,5,1,2,17,11,meio
@@ -5150,7 +5150,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,9,Zenit Saint Petersburg,10,6,8,2,2,4,9,13,meio
 1954,9,CSKA Moscow,11,5,8,0,5,3,3,7,meio
 1954,9,Lokomotyv Kharkiv,12,5,8,1,3,4,5,11,rebaixamento
-1954,9,Torpedo NN Nizhny Novgorod,13,3,9,0,3,6,4,15,rebaixamento
+1954,9,Torpedo Nizhny Novgorod,13,3,9,0,3,6,4,15,rebaixamento
 1954,10,Dynamo Moscow,1,14,9,5,4,0,9,2,titulo
 1954,10,Dinamo Tbilisi,2,14,10,6,2,2,16,12,meio
 1954,10,Spartak Moscow,3,12,9,6,0,3,21,12,meio
@@ -5163,7 +5163,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,10,Zenit Saint Petersburg,10,7,9,2,3,4,11,15,meio
 1954,10,Lokomotiv Moscow,11,7,10,1,5,4,3,7,meio
 1954,10,Lokomotyv Kharkiv,12,5,9,1,3,5,5,13,rebaixamento
-1954,10,Torpedo NN Nizhny Novgorod,13,4,10,0,4,6,4,15,rebaixamento
+1954,10,Torpedo Nizhny Novgorod,13,4,10,0,4,6,4,15,rebaixamento
 1954,11,Dynamo Moscow,1,16,10,6,4,0,11,2,titulo
 1954,11,Dinamo Tbilisi,2,15,11,6,3,2,18,14,meio
 1954,11,Dynamo Kyiv,3,13,10,4,5,1,16,11,meio
@@ -5176,7 +5176,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,11,Lokomotiv Moscow,10,7,10,1,5,4,3,7,meio
 1954,11,Zenit Saint Petersburg,11,7,10,2,3,5,11,17,meio
 1954,11,Lokomotyv Kharkiv,12,5,10,1,3,6,5,17,rebaixamento
-1954,11,Torpedo NN Nizhny Novgorod,13,4,11,0,4,7,4,16,rebaixamento
+1954,11,Torpedo Nizhny Novgorod,13,4,11,0,4,7,4,16,rebaixamento
 1954,12,Dynamo Moscow,1,16,11,6,4,1,11,3,titulo
 1954,12,Dinamo Tbilisi,2,15,12,6,3,3,18,15,meio
 1954,12,Dinamo Minsk,3,14,11,5,4,2,10,7,meio
@@ -5189,7 +5189,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,12,Lokomotiv Moscow,10,8,11,1,6,4,3,7,meio
 1954,12,Zenit Saint Petersburg,11,8,11,2,4,5,11,17,meio
 1954,12,Lokomotyv Kharkiv,12,7,11,2,3,6,6,17,rebaixamento
-1954,12,Torpedo NN Nizhny Novgorod,13,4,11,0,4,7,4,16,rebaixamento
+1954,12,Torpedo Nizhny Novgorod,13,4,11,0,4,7,4,16,rebaixamento
 1954,13,Dynamo Moscow,1,18,12,7,4,1,13,3,titulo
 1954,13,Spartak Moscow,2,15,12,7,1,4,24,14,meio
 1954,13,Dynamo Kyiv,3,15,12,5,5,2,17,12,meio
@@ -5202,7 +5202,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,13,Zenit Saint Petersburg,10,9,12,2,5,5,12,18,meio
 1954,13,Lokomotyv Kharkiv,11,9,12,3,3,6,7,17,meio
 1954,13,Lokomotiv Moscow,12,8,12,1,6,5,3,9,rebaixamento
-1954,13,Torpedo NN Nizhny Novgorod,13,5,12,0,5,7,5,17,rebaixamento
+1954,13,Torpedo Nizhny Novgorod,13,5,12,0,5,7,5,17,rebaixamento
 1954,14,Dynamo Moscow,1,20,13,8,4,1,15,4,titulo
 1954,14,Spartak Moscow,2,17,13,8,1,4,29,14,meio
 1954,14,Dynamo Kyiv,3,17,13,6,5,2,18,12,meio
@@ -5215,7 +5215,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,14,Lokomotyv Kharkiv,10,11,13,4,3,6,10,18,meio
 1954,14,Zenit Saint Petersburg,11,9,13,2,5,6,12,19,meio
 1954,14,Lokomotiv Moscow,12,8,13,1,6,6,3,10,rebaixamento
-1954,14,Torpedo NN Nizhny Novgorod,13,5,12,0,5,7,5,17,rebaixamento
+1954,14,Torpedo Nizhny Novgorod,13,5,12,0,5,7,5,17,rebaixamento
 1954,15,Dynamo Moscow,1,20,14,8,4,2,17,7,titulo
 1954,15,Spartak Moscow,2,19,14,9,1,4,34,16,meio
 1954,15,Dinamo Tbilisi,3,17,14,7,3,4,25,21,meio
@@ -5228,7 +5228,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,15,Zenit Saint Petersburg,10,11,14,3,5,6,15,19,meio
 1954,15,Lokomotyv Kharkiv,11,11,14,4,3,7,11,25,meio
 1954,15,Lokomotiv Moscow,12,8,14,1,6,7,5,15,rebaixamento
-1954,15,Torpedo NN Nizhny Novgorod,13,7,13,1,5,7,7,18,rebaixamento
+1954,15,Torpedo Nizhny Novgorod,13,7,13,1,5,7,7,18,rebaixamento
 1954,16,Dynamo Moscow,1,22,15,9,4,2,19,7,titulo
 1954,16,Spartak Moscow,2,20,15,9,2,4,35,17,meio
 1954,16,Dynamo Kyiv,3,18,15,6,6,3,19,16,meio
@@ -5241,7 +5241,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,16,Lokomotyv Kharkiv,10,13,15,5,3,7,14,25,meio
 1954,16,Zenit Saint Petersburg,11,11,15,3,5,7,15,22,meio
 1954,16,Lokomotiv Moscow,12,8,14,1,6,7,5,15,rebaixamento
-1954,16,Torpedo NN Nizhny Novgorod,13,8,14,1,6,7,8,19,rebaixamento
+1954,16,Torpedo Nizhny Novgorod,13,8,14,1,6,7,8,19,rebaixamento
 1954,17,Spartak Moscow,1,22,16,10,2,4,38,18,titulo
 1954,17,Dynamo Moscow,2,22,15,9,4,2,19,7,meio
 1954,17,Dinamo Minsk,3,19,16,7,5,4,15,10,meio
@@ -5254,7 +5254,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,17,Lokomotyv Kharkiv,10,13,16,5,3,8,15,28,meio
 1954,17,Zenit Saint Petersburg,11,11,16,3,5,8,15,24,meio
 1954,17,Lokomotiv Moscow,12,8,15,1,6,8,5,17,rebaixamento
-1954,17,Torpedo NN Nizhny Novgorod,13,8,15,1,6,8,8,24,rebaixamento
+1954,17,Torpedo Nizhny Novgorod,13,8,15,1,6,8,8,24,rebaixamento
 1954,18,Spartak Moscow,1,24,17,11,2,4,40,18,titulo
 1954,18,Dynamo Moscow,2,24,16,10,4,2,24,8,meio
 1954,18,Dinamo Minsk,3,21,17,8,5,4,17,11,meio
@@ -5267,7 +5267,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,18,Zenit Saint Petersburg,10,13,17,4,5,8,17,24,meio
 1954,18,Lokomotyv Kharkiv,11,13,17,5,3,9,15,29,meio
 1954,18,Lokomotiv Moscow,12,10,16,2,6,8,6,17,rebaixamento
-1954,18,Torpedo NN Nizhny Novgorod,13,10,16,2,6,8,9,24,rebaixamento
+1954,18,Torpedo Nizhny Novgorod,13,10,16,2,6,8,9,24,rebaixamento
 1954,19,Dynamo Moscow,1,26,17,11,4,2,27,9,titulo
 1954,19,Spartak Moscow,2,25,18,11,3,4,41,19,meio
 1954,19,Dinamo Minsk,3,21,18,8,5,5,17,14,meio
@@ -5280,7 +5280,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,19,Zenit Saint Petersburg,10,13,17,4,5,8,17,24,meio
 1954,19,Lokomotyv Kharkiv,11,13,18,5,3,10,16,32,meio
 1954,19,Lokomotiv Moscow,12,10,17,2,6,9,6,18,rebaixamento
-1954,19,Torpedo NN Nizhny Novgorod,13,10,17,2,6,9,10,26,rebaixamento
+1954,19,Torpedo Nizhny Novgorod,13,10,17,2,6,9,10,26,rebaixamento
 1954,20,Spartak Moscow,1,27,19,12,3,4,44,20,titulo
 1954,20,Dynamo Moscow,2,27,18,11,5,2,28,10,meio
 1954,20,Dinamo Minsk,3,23,19,9,5,5,20,16,meio
@@ -5293,7 +5293,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,20,Zenit Saint Petersburg,10,14,18,4,6,8,18,25,meio
 1954,20,Lokomotyv Kharkiv,11,13,18,5,3,10,16,32,meio
 1954,20,Lokomotiv Moscow,12,12,18,3,6,9,8,18,rebaixamento
-1954,20,Torpedo NN Nizhny Novgorod,13,12,18,3,6,9,13,27,rebaixamento
+1954,20,Torpedo Nizhny Novgorod,13,12,18,3,6,9,13,27,rebaixamento
 1954,21,Spartak Moscow,1,29,20,13,3,4,47,22,titulo
 1954,21,Dynamo Moscow,2,27,19,11,5,3,31,14,meio
 1954,21,Dinamo Minsk,3,23,20,9,5,6,22,19,meio
@@ -5305,7 +5305,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,21,Krylia Sovetov Samara,9,17,20,6,5,9,15,22,meio
 1954,21,Zenit Saint Petersburg,10,16,19,5,6,8,19,25,meio
 1954,21,Lokomotiv Moscow,11,14,19,4,6,9,10,18,meio
-1954,21,Torpedo NN Nizhny Novgorod,12,13,19,3,7,9,13,27,rebaixamento
+1954,21,Torpedo Nizhny Novgorod,12,13,19,3,7,9,13,27,rebaixamento
 1954,21,Lokomotyv Kharkiv,13,13,19,5,3,11,16,34,rebaixamento
 1954,22,Spartak Moscow,1,29,21,13,3,5,47,23,titulo
 1954,22,Dynamo Moscow,2,29,20,12,5,3,32,14,meio
@@ -5319,7 +5319,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,22,Krylia Sovetov Samara,10,18,21,6,6,9,16,23,meio
 1954,22,Lokomotiv Moscow,11,16,20,5,6,9,12,19,meio
 1954,22,Lokomotyv Kharkiv,12,14,20,5,4,11,17,35,rebaixamento
-1954,22,Torpedo NN Nizhny Novgorod,13,13,20,3,7,10,14,29,rebaixamento
+1954,22,Torpedo Nizhny Novgorod,13,13,20,3,7,10,14,29,rebaixamento
 1954,23,Dynamo Moscow,1,31,21,13,5,3,38,16,titulo
 1954,23,Spartak Moscow,2,29,22,13,3,6,48,25,meio
 1954,23,Dinamo Minsk,3,25,21,10,5,6,25,21,meio
@@ -5332,7 +5332,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,23,Torpedo Moscow,10,19,21,7,5,9,30,30,meio
 1954,23,Lokomotiv Moscow,11,18,21,6,6,9,18,20,meio
 1954,23,Lokomotyv Kharkiv,12,14,21,5,4,12,18,38,rebaixamento
-1954,23,Torpedo NN Nizhny Novgorod,13,13,21,3,7,11,16,35,rebaixamento
+1954,23,Torpedo Nizhny Novgorod,13,13,21,3,7,11,16,35,rebaixamento
 1954,24,Spartak Moscow,1,31,23,14,3,6,49,25,titulo
 1954,24,Dynamo Moscow,2,31,22,13,5,4,38,17,meio
 1954,24,Dinamo Minsk,3,26,22,10,6,6,25,21,meio
@@ -5345,7 +5345,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,24,Krylia Sovetov Samara,10,20,23,7,6,10,19,25,meio
 1954,24,Dinamo Tbilisi,11,20,22,8,4,10,36,46,meio
 1954,24,Lokomotyv Kharkiv,12,16,22,6,4,12,19,38,rebaixamento
-1954,24,Torpedo NN Nizhny Novgorod,13,14,22,3,8,11,16,35,rebaixamento
+1954,24,Torpedo Nizhny Novgorod,13,14,22,3,8,11,16,35,rebaixamento
 1954,25,Dynamo Moscow,1,33,23,14,5,4,41,18,titulo
 1954,25,Spartak Moscow,2,31,23,14,3,6,49,25,meio
 1954,25,Dinamo Minsk,3,28,23,11,6,6,28,23,meio
@@ -5358,7 +5358,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,25,Lokomotiv Moscow,10,20,23,7,6,10,21,23,meio
 1954,25,Krylia Sovetov Samara,11,20,24,7,6,11,20,28,meio
 1954,25,Lokomotyv Kharkiv,12,17,23,6,5,12,19,38,rebaixamento
-1954,25,Torpedo NN Nizhny Novgorod,13,14,23,3,8,12,16,37,rebaixamento
+1954,25,Torpedo Nizhny Novgorod,13,14,23,3,8,12,16,37,rebaixamento
 1954,26,Dynamo Moscow,1,35,24,15,5,4,44,20,titulo
 1954,26,Spartak Moscow,2,31,24,14,3,7,49,26,meio
 1954,26,Dinamo Minsk,3,30,24,12,6,6,29,23,meio
@@ -5371,7 +5371,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1954,26,Lokomotiv Moscow,10,21,24,7,7,10,21,23,meio
 1954,26,Krylia Sovetov Samara,11,20,24,7,6,11,20,28,meio
 1954,26,Lokomotyv Kharkiv,12,17,24,6,5,13,19,39,rebaixamento
-1954,26,Torpedo NN Nizhny Novgorod,13,14,24,3,8,13,17,39,rebaixamento
+1954,26,Torpedo Nizhny Novgorod,13,14,24,3,8,13,17,39,rebaixamento
 1955,1,Dynamo Moscow,1,2,1,1,0,0,4,1,titulo
 1955,1,Zenit Saint Petersburg,2,2,1,1,0,0,2,1,meio
 1955,1,Shakhtar Donetsk,3,1,1,0,1,0,2,2,meio
@@ -7462,7 +7462,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,1,Krylia Sovetov Samara,8,1,1,0,1,0,0,0,meio
 1964,1,Shakhtar Donetsk,9,1,1,0,1,0,0,0,meio
 1964,1,Torpedo Moscow,10,1,1,0,1,0,0,0,meio
-1964,1,Volga Nizhny Novgorod,11,1,1,0,1,0,0,0,meio
+1964,1,Volga Gorky,11,1,1,0,1,0,0,0,meio
 1964,1,Zimbru Chișinău,12,1,1,0,1,0,0,0,meio
 1964,1,Dynamo Moscow,13,0,1,0,0,1,1,2,meio
 1964,1,Zenit Saint Petersburg,14,0,1,0,0,1,1,2,rebaixamento
@@ -7475,7 +7475,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,2,Spartak Moscow,5,2,2,1,0,1,3,1,meio
 1964,2,Dynamo Moscow,6,2,2,1,0,1,3,3,meio
 1964,2,Dynamo Kyiv,7,2,2,0,2,0,1,1,meio
-1964,2,Volga Nizhny Novgorod,8,2,2,0,2,0,1,1,meio
+1964,2,Volga Gorky,8,2,2,0,2,0,1,1,meio
 1964,2,Neftçi Bakı,9,2,2,1,0,1,2,3,meio
 1964,2,SKA Rostov-on-Don,10,2,2,1,0,1,2,3,meio
 1964,2,CSKA Moscow,11,2,2,1,0,1,1,3,meio
@@ -7496,7 +7496,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,3,CSKA Moscow,9,3,3,1,1,1,2,4,meio
 1964,3,Kairat,10,2,2,0,2,0,3,3,meio
 1964,3,Dynamo Moscow,11,2,3,1,0,2,4,5,meio
-1964,3,Volga Nizhny Novgorod,12,2,3,0,2,1,1,3,meio
+1964,3,Volga Gorky,12,2,3,0,2,1,1,3,meio
 1964,3,Neftçi Bakı,13,2,3,1,0,2,2,7,meio
 1964,3,Krylia Sovetov Samara,14,1,2,0,1,1,0,1,rebaixamento
 1964,3,Shinnik Yaroslavl,15,1,2,0,1,1,1,3,rebaixamento
@@ -7515,7 +7515,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,4,Zimbru Chișinău,11,3,4,1,1,2,1,5,meio
 1964,4,Neftçi Bakı,12,3,4,1,1,2,3,8,meio
 1964,4,Kairat,13,2,3,0,2,1,3,4,meio
-1964,4,Volga Nizhny Novgorod,14,2,4,0,2,2,1,5,rebaixamento
+1964,4,Volga Gorky,14,2,4,0,2,2,1,5,rebaixamento
 1964,4,Krylia Sovetov Samara,15,1,3,0,1,2,0,3,rebaixamento
 1964,4,Shinnik Yaroslavl,16,1,3,0,1,2,1,5,rebaixamento
 1964,4,Torpedo Kutaisi,17,0,4,0,0,4,0,7,rebaixamento
@@ -7535,7 +7535,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,5,Krylia Sovetov Samara,14,2,4,0,2,2,1,4,rebaixamento
 1964,5,Torpedo Kutaisi,15,2,5,1,0,4,3,7,rebaixamento
 1964,5,Shinnik Yaroslavl,16,2,4,0,2,2,1,5,rebaixamento
-1964,5,Volga Nizhny Novgorod,17,2,5,0,2,3,1,8,rebaixamento
+1964,5,Volga Gorky,17,2,5,0,2,3,1,8,rebaixamento
 1964,6,Dinamo Tbilisi,1,11,6,5,1,0,10,1,titulo
 1964,6,Spartak Moscow,2,9,6,4,1,1,9,1,meio
 1964,6,Torpedo Moscow,3,9,6,4,1,1,9,5,meio
@@ -7551,7 +7551,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,6,Zenit Saint Petersburg,13,3,6,1,1,4,6,9,meio
 1964,6,Krylia Sovetov Samara,14,3,5,0,3,2,1,4,rebaixamento
 1964,6,Torpedo Kutaisi,15,3,6,1,1,4,3,7,rebaixamento
-1964,6,Volga Nizhny Novgorod,16,3,6,0,3,3,1,8,rebaixamento
+1964,6,Volga Gorky,16,3,6,0,3,3,1,8,rebaixamento
 1964,6,Shinnik Yaroslavl,17,2,5,0,2,3,1,6,rebaixamento
 1964,7,Dinamo Tbilisi,1,11,7,5,1,1,11,4,titulo
 1964,7,Spartak Moscow,2,10,7,4,2,1,10,2,meio
@@ -7568,7 +7568,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,7,Kairat,13,5,6,1,3,2,5,6,meio
 1964,7,Krylia Sovetov Samara,14,4,6,0,4,2,1,4,rebaixamento
 1964,7,Shinnik Yaroslavl,15,4,6,1,2,3,2,6,rebaixamento
-1964,7,Volga Nizhny Novgorod,16,4,7,0,4,3,2,9,rebaixamento
+1964,7,Volga Gorky,16,4,7,0,4,3,2,9,rebaixamento
 1964,7,Torpedo Kutaisi,17,3,7,1,1,5,3,8,rebaixamento
 1964,8,Dinamo Tbilisi,1,11,8,5,1,2,11,5,titulo
 1964,8,Spartak Moscow,2,10,8,4,2,2,10,3,meio
@@ -7586,7 +7586,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,8,Kairat,14,5,7,1,3,3,5,8,rebaixamento
 1964,8,Torpedo Kutaisi,15,5,8,2,1,5,5,8,rebaixamento
 1964,8,Shinnik Yaroslavl,16,5,7,1,3,3,4,8,rebaixamento
-1964,8,Volga Nizhny Novgorod,17,4,7,0,4,3,2,9,rebaixamento
+1964,8,Volga Gorky,17,4,7,0,4,3,2,9,rebaixamento
 1964,9,Torpedo Moscow,1,12,9,5,2,2,16,8,titulo
 1964,9,Dinamo Tbilisi,2,12,9,5,2,2,13,7,meio
 1964,9,Dynamo Kyiv,3,11,9,3,5,1,9,7,meio
@@ -7602,7 +7602,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,9,Krylia Sovetov Samara,13,7,8,1,5,2,2,4,meio
 1964,9,Kairat,14,6,8,1,4,3,7,10,rebaixamento
 1964,9,Torpedo Kutaisi,15,6,9,2,2,5,5,8,rebaixamento
-1964,9,Volga Nizhny Novgorod,16,6,8,1,4,3,5,11,rebaixamento
+1964,9,Volga Gorky,16,6,8,1,4,3,5,11,rebaixamento
 1964,9,Shinnik Yaroslavl,17,5,8,1,3,4,6,11,rebaixamento
 1964,10,Torpedo Moscow,1,14,10,6,2,2,19,8,titulo
 1964,10,Dinamo Tbilisi,2,12,10,5,2,3,14,9,meio
@@ -7617,7 +7617,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,10,CSKA Moscow,11,9,9,2,5,2,5,7,meio
 1964,10,Kairat,12,8,9,2,4,3,8,10,meio
 1964,10,Zimbru Chișinău,13,8,9,3,2,4,4,8,meio
-1964,10,Volga Nizhny Novgorod,14,8,9,2,4,3,6,11,rebaixamento
+1964,10,Volga Gorky,14,8,9,2,4,3,6,11,rebaixamento
 1964,10,Zenit Saint Petersburg,15,7,10,2,3,5,10,12,rebaixamento
 1964,10,Torpedo Kutaisi,16,6,10,2,2,6,5,15,rebaixamento
 1964,10,Shinnik Yaroslavl,17,5,9,1,3,5,6,12,rebaixamento
@@ -7633,7 +7633,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,11,Dynamo Moscow,10,10,10,3,4,3,11,8,meio
 1964,11,Kairat,11,10,10,3,4,3,10,10,meio
 1964,11,Krylia Sovetov Samara,12,9,10,2,5,3,4,7,meio
-1964,11,Volga Nizhny Novgorod,13,9,10,2,5,3,6,11,meio
+1964,11,Volga Gorky,13,9,10,2,5,3,6,11,meio
 1964,11,Zenit Saint Petersburg,14,8,11,2,4,5,11,13,rebaixamento
 1964,11,Zimbru Chișinău,15,8,10,3,2,5,4,9,rebaixamento
 1964,11,Shinnik Yaroslavl,16,6,10,1,4,5,6,12,rebaixamento
@@ -7650,7 +7650,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,12,Dinamo Minsk,10,11,11,3,5,3,7,7,meio
 1964,12,Krylia Sovetov Samara,11,11,11,3,5,3,5,7,meio
 1964,12,Neftçi Bakı,12,11,11,3,5,3,8,11,meio
-1964,12,Volga Nizhny Novgorod,13,11,11,3,5,3,7,11,meio
+1964,12,Volga Gorky,13,11,11,3,5,3,7,11,meio
 1964,12,Zenit Saint Petersburg,14,8,12,2,4,6,11,17,rebaixamento
 1964,12,Zimbru Chișinău,15,8,11,3,2,6,4,10,rebaixamento
 1964,12,Torpedo Kutaisi,16,8,12,3,2,7,6,18,rebaixamento
@@ -7667,7 +7667,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,13,Kairat,10,11,12,3,5,4,10,11,meio
 1964,13,Neftçi Bakı,11,11,12,3,5,4,8,12,meio
 1964,13,Krylia Sovetov Samara,12,11,12,3,5,4,5,10,meio
-1964,13,Volga Nizhny Novgorod,13,11,12,3,5,4,7,15,meio
+1964,13,Volga Gorky,13,11,12,3,5,4,7,15,meio
 1964,13,Zenit Saint Petersburg,14,8,13,2,4,7,11,19,rebaixamento
 1964,13,Zimbru Chișinău,15,8,12,3,2,7,5,14,rebaixamento
 1964,13,Torpedo Kutaisi,16,8,12,3,2,7,6,18,rebaixamento
@@ -7680,7 +7680,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,14,SKA Rostov-on-Don,6,15,13,7,1,5,20,10,meio
 1964,14,Dinamo Minsk,7,14,13,4,6,3,8,7,meio
 1964,14,CSKA Moscow,8,14,13,4,6,3,10,10,meio
-1964,14,Volga Nizhny Novgorod,9,13,13,4,5,4,8,15,meio
+1964,14,Volga Gorky,9,13,13,4,5,4,8,15,meio
 1964,14,Dynamo Moscow,10,12,13,3,6,4,12,10,meio
 1964,14,Kairat,11,11,13,3,5,5,10,12,meio
 1964,14,Neftçi Bakı,12,11,13,3,5,5,8,13,meio
@@ -7698,7 +7698,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,15,CSKA Moscow,7,16,14,5,6,3,11,10,meio
 1964,15,Dinamo Minsk,8,15,14,4,7,3,8,7,meio
 1964,15,Dynamo Moscow,9,14,14,4,6,4,13,10,meio
-1964,15,Volga Nizhny Novgorod,10,13,14,4,5,5,8,16,meio
+1964,15,Volga Gorky,10,13,14,4,5,5,8,16,meio
 1964,15,Kairat,11,12,14,3,6,5,12,14,meio
 1964,15,Neftçi Bakı,12,11,14,3,5,6,8,14,meio
 1964,15,Krylia Sovetov Samara,13,11,14,3,5,6,5,15,meio
@@ -7715,7 +7715,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,16,Dynamo Kyiv,7,18,15,6,6,3,20,14,meio
 1964,16,Dinamo Minsk,8,16,15,4,8,3,8,7,meio
 1964,16,Dynamo Moscow,9,14,15,4,6,5,13,11,meio
-1964,16,Volga Nizhny Novgorod,10,14,15,4,6,5,9,17,meio
+1964,16,Volga Gorky,10,14,15,4,6,5,9,17,meio
 1964,16,Torpedo Kutaisi,11,13,15,5,3,7,9,19,meio
 1964,16,Kairat,12,12,15,3,6,6,13,17,meio
 1964,16,Krylia Sovetov Samara,13,12,15,3,6,6,6,16,meio
@@ -7732,7 +7732,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,17,Dynamo Kyiv,7,19,16,6,7,3,22,16,meio
 1964,17,Dinamo Minsk,8,17,16,4,9,3,8,7,meio
 1964,17,Dynamo Moscow,9,15,16,4,7,5,13,11,meio
-1964,17,Volga Nizhny Novgorod,10,15,16,4,7,5,9,17,meio
+1964,17,Volga Gorky,10,15,16,4,7,5,9,17,meio
 1964,17,Neftçi Bakı,11,13,16,4,5,7,11,17,meio
 1964,17,Krylia Sovetov Samara,12,13,16,3,7,6,6,16,meio
 1964,17,Torpedo Kutaisi,13,13,16,5,3,8,9,20,meio
@@ -7749,7 +7749,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,18,Dynamo Kyiv,7,20,17,6,8,3,23,17,meio
 1964,18,Dinamo Minsk,8,18,17,4,10,3,8,7,meio
 1964,18,Dynamo Moscow,9,17,17,5,7,5,16,13,meio
-1964,18,Volga Nizhny Novgorod,10,17,17,5,7,5,10,17,meio
+1964,18,Volga Gorky,10,17,17,5,7,5,10,17,meio
 1964,18,Krylia Sovetov Samara,11,14,17,3,8,6,7,17,meio
 1964,18,Neftçi Bakı,12,13,17,4,5,8,11,18,meio
 1964,18,Torpedo Kutaisi,13,13,17,5,3,9,9,24,meio
@@ -7766,7 +7766,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,19,Shakhtar Donetsk,7,20,18,6,8,4,21,15,meio
 1964,19,Dynamo Moscow,8,19,18,6,7,5,18,13,meio
 1964,19,Dinamo Minsk,9,18,18,4,10,4,8,9,meio
-1964,19,Volga Nizhny Novgorod,10,17,18,5,7,6,10,20,meio
+1964,19,Volga Gorky,10,17,18,5,7,6,10,20,meio
 1964,19,Krylia Sovetov Samara,11,16,18,4,8,6,10,18,meio
 1964,19,Neftçi Bakı,12,15,18,5,5,8,13,18,meio
 1964,19,Torpedo Kutaisi,13,14,18,5,4,9,9,24,meio
@@ -7783,7 +7783,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,20,Spartak Moscow,7,22,19,8,6,5,21,14,meio
 1964,20,Dynamo Moscow,8,20,19,6,8,5,19,14,meio
 1964,20,Dinamo Minsk,9,19,19,4,11,4,8,9,meio
-1964,20,Volga Nizhny Novgorod,10,17,19,5,7,7,10,21,meio
+1964,20,Volga Gorky,10,17,19,5,7,7,10,21,meio
 1964,20,Neftçi Bakı,11,16,19,5,6,8,15,20,meio
 1964,20,Krylia Sovetov Samara,12,16,18,4,8,6,10,18,meio
 1964,20,Torpedo Kutaisi,13,15,19,5,5,9,9,24,meio
@@ -7800,7 +7800,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,21,Dynamo Moscow,7,22,20,7,8,5,21,15,meio
 1964,21,Spartak Moscow,8,22,20,8,6,6,21,16,meio
 1964,21,Dinamo Minsk,9,19,19,4,11,4,8,9,meio
-1964,21,Volga Nizhny Novgorod,10,18,20,5,8,7,10,21,meio
+1964,21,Volga Gorky,10,18,20,5,8,7,10,21,meio
 1964,21,Neftçi Bakı,11,17,20,5,7,8,15,20,meio
 1964,21,Torpedo Kutaisi,12,17,20,6,5,9,10,24,meio
 1964,21,Krylia Sovetov Samara,13,16,19,4,8,7,10,19,meio
@@ -7817,7 +7817,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,22,Dynamo Moscow,7,22,20,7,8,5,21,15,meio
 1964,22,Spartak Moscow,8,22,21,8,6,7,21,17,meio
 1964,22,Dinamo Minsk,9,21,20,5,11,4,12,9,meio
-1964,22,Volga Nizhny Novgorod,10,20,21,6,8,7,11,21,meio
+1964,22,Volga Gorky,10,20,21,6,8,7,11,21,meio
 1964,22,Neftçi Bakı,11,17,21,5,7,9,15,21,meio
 1964,22,Krylia Sovetov Samara,12,17,20,4,9,7,13,22,meio
 1964,22,Torpedo Kutaisi,13,17,21,6,5,10,10,25,meio
@@ -7834,7 +7834,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,23,Spartak Moscow,7,24,22,9,6,7,25,18,meio
 1964,23,Dynamo Moscow,8,23,21,7,9,5,21,15,meio
 1964,23,Dinamo Minsk,9,22,21,5,12,4,13,10,meio
-1964,23,Volga Nizhny Novgorod,10,20,22,6,8,8,12,25,meio
+1964,23,Volga Gorky,10,20,22,6,8,8,12,25,meio
 1964,23,Zenit Saint Petersburg,11,18,22,6,6,10,17,25,meio
 1964,23,Krylia Sovetov Samara,12,18,21,4,10,7,13,22,meio
 1964,23,Torpedo Kutaisi,13,18,22,6,6,10,10,25,meio
@@ -7851,7 +7851,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,24,Spartak Moscow,7,25,23,9,7,7,27,20,meio
 1964,24,Dinamo Minsk,8,24,22,6,12,4,18,10,meio
 1964,24,Dynamo Moscow,9,23,22,7,9,6,22,17,meio
-1964,24,Volga Nizhny Novgorod,10,20,23,6,8,9,12,26,meio
+1964,24,Volga Gorky,10,20,23,6,8,9,12,26,meio
 1964,24,Neftçi Bakı,11,18,23,5,8,10,15,22,meio
 1964,24,Zenit Saint Petersburg,12,18,23,6,6,11,18,27,meio
 1964,24,Krylia Sovetov Samara,13,18,22,4,10,8,15,26,meio
@@ -7868,7 +7868,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,25,Spartak Moscow,7,27,24,10,7,7,29,21,meio
 1964,25,Dinamo Minsk,8,25,23,6,13,4,19,11,meio
 1964,25,Dynamo Moscow,9,25,23,8,9,6,23,17,meio
-1964,25,Volga Nizhny Novgorod,10,20,23,6,8,9,12,26,meio
+1964,25,Volga Gorky,10,20,23,6,8,9,12,26,meio
 1964,25,Kairat,11,18,23,5,8,10,17,22,meio
 1964,25,Neftçi Bakı,12,18,24,5,8,11,15,23,meio
 1964,25,Zenit Saint Petersburg,13,18,24,6,6,12,19,29,meio
@@ -7885,7 +7885,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,26,Spartak Moscow,7,27,25,10,7,8,29,22,meio
 1964,26,Dinamo Minsk,8,26,24,6,14,4,19,11,meio
 1964,26,Dynamo Moscow,9,25,24,8,9,7,23,18,meio
-1964,26,Volga Nizhny Novgorod,10,21,24,6,9,9,12,26,meio
+1964,26,Volga Gorky,10,21,24,6,9,9,12,26,meio
 1964,26,Zenit Saint Petersburg,11,20,25,7,6,12,20,29,meio
 1964,26,Kairat,12,19,24,5,9,10,17,22,meio
 1964,26,Neftçi Bakı,13,19,25,5,9,11,15,23,meio
@@ -7903,7 +7903,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,27,Dinamo Minsk,8,26,25,6,14,5,19,12,meio
 1964,27,Dynamo Moscow,9,26,25,8,10,7,25,20,meio
 1964,27,Zenit Saint Petersburg,10,22,26,8,6,12,24,30,meio
-1964,27,Volga Nizhny Novgorod,11,22,25,6,10,9,14,28,meio
+1964,27,Volga Gorky,11,22,25,6,10,9,14,28,meio
 1964,27,Neftçi Bakı,12,20,26,5,10,11,16,24,meio
 1964,27,Torpedo Kutaisi,13,20,26,7,6,13,14,33,meio
 1964,27,Kairat,14,19,25,5,9,11,17,23,rebaixamento
@@ -7921,7 +7921,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,28,Dinamo Minsk,9,27,26,6,15,5,20,13,meio
 1964,28,Zenit Saint Petersburg,10,23,27,8,7,12,25,31,meio
 1964,28,Neftçi Bakı,11,22,27,6,10,11,17,24,meio
-1964,28,Volga Nizhny Novgorod,12,22,26,6,10,10,14,29,meio
+1964,28,Volga Gorky,12,22,26,6,10,10,14,29,meio
 1964,28,Krylia Sovetov Samara,13,21,26,5,11,10,18,32,meio
 1964,28,Torpedo Kutaisi,14,20,27,7,6,14,14,34,rebaixamento
 1964,28,Kairat,15,19,26,5,9,12,17,24,rebaixamento
@@ -7938,7 +7938,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,29,Dynamo Moscow,9,28,27,9,10,8,27,22,meio
 1964,29,Zenit Saint Petersburg,10,23,28,8,7,13,26,33,meio
 1964,29,Krylia Sovetov Samara,11,23,27,6,11,10,19,32,meio
-1964,29,Volga Nizhny Novgorod,12,23,27,6,11,10,15,30,meio
+1964,29,Volga Gorky,12,23,27,6,11,10,15,30,meio
 1964,29,Neftçi Bakı,13,22,27,6,10,11,17,24,meio
 1964,29,Torpedo Kutaisi,14,22,28,8,6,14,16,34,rebaixamento
 1964,29,Kairat,15,19,27,5,9,13,17,25,rebaixamento
@@ -7953,7 +7953,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,30,Spartak Moscow,7,31,29,12,7,10,33,27,meio
 1964,30,Dynamo Moscow,8,30,28,10,10,8,29,23,meio
 1964,30,Dinamo Minsk,9,28,28,6,16,6,21,16,meio
-1964,30,Volga Nizhny Novgorod,10,25,28,7,11,10,16,30,meio
+1964,30,Volga Gorky,10,25,28,7,11,10,16,30,meio
 1964,30,Zenit Saint Petersburg,11,24,29,8,8,13,26,33,meio
 1964,30,Krylia Sovetov Samara,12,24,28,6,12,10,19,32,meio
 1964,30,Neftçi Bakı,13,22,28,6,10,12,20,28,meio
@@ -7970,7 +7970,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,31,Dynamo Moscow,7,32,29,11,10,8,31,24,meio
 1964,31,Spartak Moscow,8,31,30,12,7,11,33,30,meio
 1964,31,Dinamo Minsk,9,28,29,6,16,7,22,18,meio
-1964,31,Volga Nizhny Novgorod,10,25,29,7,11,11,16,32,meio
+1964,31,Volga Gorky,10,25,29,7,11,11,16,32,meio
 1964,31,Neftçi Bakı,11,24,29,7,10,12,22,28,meio
 1964,31,Zenit Saint Petersburg,12,24,29,8,8,13,26,33,meio
 1964,31,Krylia Sovetov Samara,13,24,29,6,12,11,19,34,meio
@@ -7990,7 +7990,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,32,Zenit Saint Petersburg,10,26,30,9,8,13,30,33,meio
 1964,32,Krylia Sovetov Samara,11,26,30,7,12,11,23,34,meio
 1964,32,Neftçi Bakı,12,25,30,7,11,12,23,29,meio
-1964,32,Volga Nizhny Novgorod,13,25,30,7,11,12,18,37,meio
+1964,32,Volga Gorky,13,25,30,7,11,12,18,37,meio
 1964,32,Kairat,14,24,30,7,10,13,22,26,rebaixamento
 1964,32,Torpedo Kutaisi,15,24,30,9,6,15,17,36,rebaixamento
 1964,32,Shinnik Yaroslavl,16,19,30,5,9,16,18,46,rebaixamento
@@ -8009,7 +8009,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,33,Kairat,12,26,31,8,10,13,23,26,meio
 1964,33,Zenit Saint Petersburg,13,26,31,9,8,14,30,35,meio
 1964,33,Torpedo Kutaisi,14,26,31,10,6,15,19,36,rebaixamento
-1964,33,Volga Nizhny Novgorod,15,26,31,7,12,12,19,38,rebaixamento
+1964,33,Volga Gorky,15,26,31,7,12,12,19,38,rebaixamento
 1964,33,Shinnik Yaroslavl,16,19,31,5,9,17,19,48,rebaixamento
 1964,33,Zimbru Chișinău,17,17,31,6,5,20,15,44,rebaixamento
 1964,34,Torpedo Moscow,1,46,32,19,8,5,52,19,titulo
@@ -8025,7 +8025,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1964,34,Zenit Saint Petersburg,11,27,32,9,9,14,30,35,meio
 1964,34,Neftçi Bakı,12,27,32,8,11,13,25,30,meio
 1964,34,Torpedo Kutaisi,13,27,32,10,7,15,20,37,meio
-1964,34,Volga Nizhny Novgorod,14,27,32,7,13,12,19,38,rebaixamento
+1964,34,Volga Gorky,14,27,32,7,13,12,19,38,rebaixamento
 1964,34,Kairat,15,26,32,8,10,14,23,27,rebaixamento
 1964,34,Shinnik Yaroslavl,16,21,32,6,9,17,20,48,rebaixamento
 1964,34,Zimbru Chișinău,17,18,32,6,6,20,15,44,rebaixamento

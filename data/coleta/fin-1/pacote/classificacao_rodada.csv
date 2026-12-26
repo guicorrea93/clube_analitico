@@ -5305,10 +5305,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,1,FC Lahti,5,1,1,0,1,0,1,1,meio
 2014,1,MyPa,6,1,1,0,1,0,1,1,meio
 2014,1,RoPS,7,1,1,0,1,0,1,1,meio
-2014,1,SJK,8,1,1,0,1,0,1,1,rebaixamento
+2014,1,SJK,8,1,1,0,1,0,1,1,meio
 2014,1,TPS,9,0,1,0,0,1,0,1,meio
 2014,1,KuPS,10,0,1,0,0,1,1,3,meio
-2014,1,Jaro,11,0,1,0,0,1,0,2,rebaixamento
+2014,1,Jaro,11,0,1,0,0,1,0,2,meio
 2014,1,IFK Mariehamn,12,0,1,0,0,1,0,3,rebaixamento
 2014,2,VPS,1,6,2,2,0,0,4,0,titulo
 2014,2,Inter Turku,2,6,2,2,0,0,4,1,meio
@@ -5317,10 +5317,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,2,Jaro,5,3,2,1,0,1,4,3,meio
 2014,2,HJK,6,3,2,1,0,1,4,4,meio
 2014,2,Honka,7,3,2,1,0,1,2,2,meio
-2014,2,IFK Mariehamn,8,3,2,1,0,1,2,3,rebaixamento
+2014,2,IFK Mariehamn,8,3,2,1,0,1,2,3,meio
 2014,2,SJK,9,1,2,0,1,1,2,3,meio
 2014,2,RoPS,10,1,2,0,1,1,1,3,meio
-2014,2,TPS,11,0,2,0,0,2,0,2,rebaixamento
+2014,2,TPS,11,0,2,0,0,2,0,2,meio
 2014,2,KuPS,12,0,2,0,0,2,2,7,rebaixamento
 2014,3,VPS,1,7,3,2,1,0,5,1,titulo
 2014,3,Jaro,2,6,3,2,0,1,6,4,meio
@@ -5329,10 +5329,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,3,MyPa,5,5,3,1,2,0,4,3,meio
 2014,3,FC Lahti,6,4,3,1,1,1,5,4,meio
 2014,3,SJK,7,4,3,1,1,1,4,3,meio
-2014,3,HJK,8,4,3,1,1,1,6,6,rebaixamento
+2014,3,HJK,8,4,3,1,1,1,6,6,meio
 2014,3,Honka,9,4,3,1,1,1,4,4,meio
 2014,3,RoPS,10,4,3,1,1,1,2,3,meio
-2014,3,TPS,11,0,3,0,0,3,0,3,rebaixamento
+2014,3,TPS,11,0,3,0,0,3,0,3,meio
 2014,3,KuPS,12,0,3,0,0,3,2,9,rebaixamento
 2014,4,Jaro,1,9,4,3,0,1,9,5,titulo
 2014,4,MyPa,2,8,4,2,2,0,5,3,meio
@@ -5341,10 +5341,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,4,Honka,5,7,4,2,1,1,7,5,meio
 2014,4,SJK,6,7,4,2,1,1,5,3,meio
 2014,4,Inter Turku,7,6,4,2,0,2,5,5,meio
-2014,4,IFK Mariehamn,8,6,4,2,0,2,4,6,rebaixamento
+2014,4,IFK Mariehamn,8,6,4,2,0,2,4,6,meio
 2014,4,HJK,9,4,4,1,1,2,6,7,meio
 2014,4,RoPS,10,4,4,1,1,2,2,4,meio
-2014,4,TPS,11,3,4,1,0,3,1,3,rebaixamento
+2014,4,TPS,11,3,4,1,0,3,1,3,meio
 2014,4,KuPS,12,0,4,0,0,4,2,11,rebaixamento
 2014,5,Jaro,1,10,5,3,1,1,10,6,titulo
 2014,5,IFK Mariehamn,2,9,5,3,0,2,6,7,meio
@@ -5353,10 +5353,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,5,SJK,5,8,5,2,2,1,6,4,meio
 2014,5,MyPa,6,8,5,2,2,1,6,5,meio
 2014,5,HJK,7,7,5,2,1,2,8,7,meio
-2014,5,VPS,8,7,5,2,1,2,5,4,rebaixamento
+2014,5,VPS,8,7,5,2,1,2,5,4,meio
 2014,5,Inter Turku,9,7,5,2,1,2,6,6,meio
 2014,5,RoPS,10,7,5,2,1,2,4,4,meio
-2014,5,TPS,11,3,5,1,0,4,1,5,rebaixamento
+2014,5,TPS,11,3,5,1,0,4,1,5,meio
 2014,5,KuPS,12,1,5,0,1,4,3,12,rebaixamento
 2014,6,Jaro,1,13,6,4,1,1,11,6,titulo
 2014,6,MyPa,2,11,6,3,2,1,10,6,meio
@@ -5365,10 +5365,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,6,Honka,5,9,6,2,3,1,8,6,meio
 2014,6,SJK,6,9,6,2,3,1,6,4,meio
 2014,6,IFK Mariehamn,7,9,6,3,0,3,6,8,meio
-2014,6,Inter Turku,8,8,6,2,2,2,6,6,rebaixamento
+2014,6,Inter Turku,8,8,6,2,2,2,6,6,meio
 2014,6,VPS,9,7,6,2,1,3,5,5,meio
 2014,6,RoPS,10,7,6,2,1,3,4,5,meio
-2014,6,KuPS,11,4,6,1,1,4,4,12,rebaixamento
+2014,6,KuPS,11,4,6,1,1,4,4,12,meio
 2014,6,TPS,12,3,6,1,0,5,2,9,rebaixamento
 2014,7,MyPa,1,14,7,4,2,1,13,8,titulo
 2014,7,Jaro,2,13,7,4,1,2,13,9,meio
@@ -5377,10 +5377,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,7,IFK Mariehamn,5,10,7,3,1,3,8,10,meio
 2014,7,FC Lahti,6,9,7,2,3,2,8,6,meio
 2014,7,Inter Turku,7,9,7,2,3,2,8,8,meio
-2014,7,SJK,8,9,7,2,3,2,6,6,rebaixamento
+2014,7,SJK,8,9,7,2,3,2,6,6,meio
 2014,7,VPS,9,8,7,2,2,3,6,6,meio
 2014,7,RoPS,10,7,7,2,1,4,4,6,meio
-2014,7,TPS,11,6,7,2,0,5,4,9,rebaixamento
+2014,7,TPS,11,6,7,2,0,5,4,9,meio
 2014,7,KuPS,12,5,7,1,2,4,5,13,rebaixamento
 2014,8,HJK,1,16,8,5,1,2,14,7,titulo
 2014,8,Jaro,2,16,8,5,1,2,15,9,meio
@@ -5389,10 +5389,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,8,SJK,5,12,8,3,3,2,9,6,meio
 2014,8,Honka,6,12,8,3,3,2,9,8,meio
 2014,8,Inter Turku,7,10,8,2,4,2,8,8,meio
-2014,8,IFK Mariehamn,8,10,8,3,1,4,8,13,rebaixamento
+2014,8,IFK Mariehamn,8,10,8,3,1,4,8,13,meio
 2014,8,VPS,9,9,8,2,3,3,6,6,meio
 2014,8,KuPS,10,8,8,2,2,4,7,13,meio
-2014,8,RoPS,11,7,8,2,1,5,4,7,rebaixamento
+2014,8,RoPS,11,7,8,2,1,5,4,7,meio
 2014,8,TPS,12,6,8,2,0,6,4,11,rebaixamento
 2014,9,HJK,1,19,9,6,1,2,16,7,titulo
 2014,9,Jaro,2,19,9,6,1,2,16,9,meio
@@ -5401,10 +5401,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,9,Honka,5,13,9,3,4,2,11,10,meio
 2014,9,SJK,6,12,9,3,3,3,9,7,meio
 2014,9,VPS,7,12,9,3,3,3,8,6,meio
-2014,9,IFK Mariehamn,8,11,9,3,2,4,10,15,rebaixamento
+2014,9,IFK Mariehamn,8,11,9,3,2,4,10,15,meio
 2014,9,Inter Turku,9,10,9,2,4,3,8,10,meio
 2014,9,KuPS,10,8,9,2,2,5,7,15,meio
-2014,9,RoPS,11,7,9,2,1,6,4,9,rebaixamento
+2014,9,RoPS,11,7,9,2,1,6,4,9,meio
 2014,9,TPS,12,6,9,2,0,7,4,13,rebaixamento
 2014,10,HJK,1,22,10,7,1,2,17,7,titulo
 2014,10,Jaro,2,19,10,6,1,3,17,11,meio
@@ -5413,10 +5413,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,10,VPS,5,15,10,4,3,3,11,6,meio
 2014,10,Honka,6,13,10,3,4,3,11,13,meio
 2014,10,SJK,7,12,10,3,3,4,9,8,meio
-2014,10,IFK Mariehamn,8,12,10,3,3,4,10,15,rebaixamento
+2014,10,IFK Mariehamn,8,12,10,3,3,4,10,15,meio
 2014,10,Inter Turku,9,11,10,2,5,3,9,11,meio
 2014,10,KuPS,10,11,10,3,2,5,10,15,meio
-2014,10,RoPS,11,10,10,3,1,6,6,10,rebaixamento
+2014,10,RoPS,11,10,10,3,1,6,6,10,meio
 2014,10,TPS,12,6,10,2,0,8,4,16,rebaixamento
 2014,11,HJK,1,25,11,8,1,2,19,7,titulo
 2014,11,Jaro,2,19,11,6,1,4,17,13,meio
@@ -5425,10 +5425,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,11,VPS,5,16,11,4,4,3,12,7,meio
 2014,11,Honka,6,16,11,4,4,3,12,13,meio
 2014,11,SJK,7,15,11,4,3,4,10,8,meio
-2014,11,KuPS,8,14,11,4,2,5,14,15,rebaixamento
+2014,11,KuPS,8,14,11,4,2,5,14,15,meio
 2014,11,Inter Turku,9,14,11,3,5,3,11,12,meio
 2014,11,IFK Mariehamn,10,12,11,3,3,5,10,19,meio
-2014,11,RoPS,11,10,11,3,1,7,6,11,rebaixamento
+2014,11,RoPS,11,10,11,3,1,7,6,11,meio
 2014,11,TPS,12,6,11,2,0,9,5,18,rebaixamento
 2014,12,HJK,1,26,12,8,2,2,19,7,titulo
 2014,12,Jaro,2,22,12,7,1,4,19,13,meio
@@ -5437,10 +5437,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,12,MyPa,5,18,12,5,3,4,17,17,meio
 2014,12,KuPS,6,17,12,5,2,5,17,15,meio
 2014,12,Honka,7,17,12,4,5,3,13,14,meio
-2014,12,VPS,8,16,12,4,4,4,12,10,rebaixamento
+2014,12,VPS,8,16,12,4,4,4,12,10,meio
 2014,12,Inter Turku,9,14,12,3,5,4,11,14,meio
 2014,12,IFK Mariehamn,10,12,12,3,3,6,11,22,meio
-2014,12,RoPS,11,11,12,3,2,7,6,11,rebaixamento
+2014,12,RoPS,11,11,12,3,2,7,6,11,meio
 2014,12,TPS,12,9,12,3,0,9,8,19,rebaixamento
 2014,13,HJK,1,29,13,9,2,2,22,7,titulo
 2014,13,Jaro,2,22,13,7,1,5,21,17,meio
@@ -5449,10 +5449,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,13,KuPS,5,20,13,6,2,5,19,15,meio
 2014,13,MyPa,6,18,13,5,3,5,17,18,meio
 2014,13,Inter Turku,7,17,13,4,5,4,12,14,meio
-2014,13,Honka,8,17,13,4,5,4,13,16,rebaixamento
+2014,13,Honka,8,17,13,4,5,4,13,16,meio
 2014,13,VPS,9,16,13,4,4,5,12,13,meio
 2014,13,IFK Mariehamn,10,15,13,4,3,6,15,24,meio
-2014,13,RoPS,11,11,13,3,2,8,6,12,rebaixamento
+2014,13,RoPS,11,11,13,3,2,8,6,12,meio
 2014,13,TPS,12,9,13,3,0,10,8,21,rebaixamento
 2014,14,HJK,1,30,14,9,3,2,23,8,titulo
 2014,14,FC Lahti,2,24,14,6,6,2,16,8,meio
@@ -5461,10 +5461,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,14,KuPS,5,21,14,6,3,5,20,16,meio
 2014,14,MyPa,6,19,14,5,4,5,18,19,meio
 2014,14,Honka,7,18,14,4,6,4,14,17,meio
-2014,14,Inter Turku,8,17,14,4,5,5,12,17,rebaixamento
+2014,14,Inter Turku,8,17,14,4,5,5,12,17,meio
 2014,14,VPS,9,16,14,4,4,6,12,14,meio
 2014,14,IFK Mariehamn,10,15,14,4,3,7,15,25,meio
-2014,14,RoPS,11,14,14,4,2,8,9,12,rebaixamento
+2014,14,RoPS,11,14,14,4,2,8,9,12,meio
 2014,14,TPS,12,10,14,3,1,10,9,22,rebaixamento
 2014,15,HJK,1,33,15,10,3,2,28,8,titulo
 2014,15,FC Lahti,2,27,15,7,6,2,17,8,meio
@@ -5473,10 +5473,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,15,KuPS,5,21,15,6,3,6,21,19,meio
 2014,15,MyPa,6,20,15,5,5,5,19,20,meio
 2014,15,Inter Turku,7,20,15,5,5,5,15,17,meio
-2014,15,Honka,8,18,15,4,6,5,15,19,rebaixamento
+2014,15,Honka,8,18,15,4,6,5,15,19,meio
 2014,15,IFK Mariehamn,9,18,15,5,3,7,18,26,meio
 2014,15,VPS,10,16,15,4,4,7,12,17,meio
-2014,15,RoPS,11,15,15,4,3,8,10,13,rebaixamento
+2014,15,RoPS,11,15,15,4,3,8,10,13,meio
 2014,15,TPS,12,10,15,3,1,11,9,27,rebaixamento
 2014,16,HJK,1,36,16,11,3,2,30,8,titulo
 2014,16,SJK,2,30,16,9,3,4,18,10,meio
@@ -5485,10 +5485,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,16,KuPS,5,24,16,7,3,6,22,19,meio
 2014,16,Honka,6,21,16,5,6,5,17,20,meio
 2014,16,Inter Turku,7,20,16,5,5,6,16,19,meio
-2014,16,MyPa,8,20,16,5,5,6,19,24,rebaixamento
+2014,16,MyPa,8,20,16,5,5,6,19,24,meio
 2014,16,VPS,9,19,16,5,4,7,16,17,meio
 2014,16,IFK Mariehamn,10,18,16,5,3,8,18,28,meio
-2014,16,RoPS,11,16,16,4,4,8,11,14,rebaixamento
+2014,16,RoPS,11,16,16,4,4,8,11,14,meio
 2014,16,TPS,12,10,16,3,1,12,9,28,rebaixamento
 2014,17,HJK,1,37,17,11,4,2,30,8,titulo
 2014,17,SJK,2,33,17,10,3,4,21,10,meio
@@ -5497,10 +5497,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,17,KuPS,5,25,17,7,4,6,23,20,meio
 2014,17,Inter Turku,6,23,17,6,5,6,19,21,meio
 2014,17,MyPa,7,23,17,6,5,6,23,27,meio
-2014,17,VPS,8,22,17,6,4,7,18,17,rebaixamento
+2014,17,VPS,8,22,17,6,4,7,18,17,meio
 2014,17,Honka,9,21,17,5,6,6,20,24,meio
 2014,17,IFK Mariehamn,10,18,17,5,3,9,18,31,meio
-2014,17,RoPS,11,16,17,4,4,9,11,16,rebaixamento
+2014,17,RoPS,11,16,17,4,4,9,11,16,meio
 2014,17,TPS,12,10,17,3,1,13,11,31,rebaixamento
 2014,18,HJK,1,38,18,11,5,2,32,10,titulo
 2014,18,SJK,2,34,18,10,4,4,22,11,meio
@@ -5509,10 +5509,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,18,Jaro,5,25,18,7,4,7,25,23,meio
 2014,18,VPS,6,25,18,7,4,7,20,18,meio
 2014,18,Inter Turku,7,23,18,6,5,7,20,24,meio
-2014,18,MyPa,8,23,18,6,5,7,23,30,rebaixamento
+2014,18,MyPa,8,23,18,6,5,7,23,30,meio
 2014,18,Honka,9,21,18,5,6,7,20,26,meio
 2014,18,IFK Mariehamn,10,21,18,6,3,9,21,32,meio
-2014,18,RoPS,11,19,18,5,4,9,13,16,rebaixamento
+2014,18,RoPS,11,19,18,5,4,9,13,16,meio
 2014,18,TPS,12,13,18,4,1,13,14,31,rebaixamento
 2014,19,HJK,1,41,19,12,5,2,33,10,titulo
 2014,19,SJK,2,35,19,10,5,4,22,11,meio
@@ -5521,10 +5521,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,19,KuPS,5,27,19,7,6,6,25,22,meio
 2014,19,MyPa,6,26,19,7,5,7,26,30,meio
 2014,19,Jaro,7,25,19,7,4,8,25,24,meio
-2014,19,Inter Turku,8,23,19,6,5,8,20,25,rebaixamento
+2014,19,Inter Turku,8,23,19,6,5,8,20,25,meio
 2014,19,RoPS,9,22,19,6,4,9,16,16,meio
 2014,19,Honka,10,21,19,5,6,8,21,29,meio
-2014,19,IFK Mariehamn,11,21,19,6,3,10,21,35,rebaixamento
+2014,19,IFK Mariehamn,11,21,19,6,3,10,21,35,meio
 2014,19,TPS,12,13,19,4,1,14,14,34,rebaixamento
 2014,20,HJK,1,44,20,13,5,2,35,10,titulo
 2014,20,FC Lahti,2,35,20,9,8,3,22,10,meio
@@ -5533,10 +5533,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,20,VPS,5,29,20,8,5,7,23,19,meio
 2014,20,Jaro,6,28,20,8,4,8,30,24,meio
 2014,20,MyPa,7,26,20,7,5,8,26,33,meio
-2014,20,RoPS,8,25,20,7,4,9,20,18,rebaixamento
+2014,20,RoPS,8,25,20,7,4,9,20,18,meio
 2014,20,Inter Turku,9,23,20,6,5,9,22,29,meio
 2014,20,Honka,10,21,20,5,6,9,21,34,meio
-2014,20,IFK Mariehamn,11,21,20,6,3,11,23,39,rebaixamento
+2014,20,IFK Mariehamn,11,21,20,6,3,11,23,39,meio
 2014,20,TPS,12,14,20,4,2,14,14,34,rebaixamento
 2014,21,HJK,1,45,21,13,6,2,38,13,titulo
 2014,21,FC Lahti,2,38,21,10,8,3,23,10,meio
@@ -5545,10 +5545,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,21,VPS,5,29,21,8,5,8,24,21,meio
 2014,21,MyPa,6,29,21,8,5,8,31,36,meio
 2014,21,Jaro,7,28,21,8,4,9,30,25,meio
-2014,21,RoPS,8,25,21,7,4,10,20,19,rebaixamento
+2014,21,RoPS,8,25,21,7,4,10,20,19,meio
 2014,21,Inter Turku,9,24,21,6,6,9,25,32,meio
 2014,21,IFK Mariehamn,10,24,21,7,3,11,25,40,meio
-2014,21,Honka,11,22,21,5,7,9,22,35,rebaixamento
+2014,21,Honka,11,22,21,5,7,9,22,35,meio
 2014,21,TPS,12,15,21,4,3,14,15,35,rebaixamento
 2014,22,HJK,1,48,22,14,6,2,39,13,titulo
 2014,22,FC Lahti,2,41,22,11,8,3,26,11,meio
@@ -5557,10 +5557,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,22,Jaro,5,29,22,8,5,9,32,27,meio
 2014,22,VPS,6,29,22,8,5,9,25,24,meio
 2014,22,MyPa,7,29,22,8,5,9,31,37,meio
-2014,22,RoPS,8,28,22,8,4,10,23,20,rebaixamento
+2014,22,RoPS,8,28,22,8,4,10,23,20,meio
 2014,22,Inter Turku,9,25,22,6,7,9,27,34,meio
 2014,22,IFK Mariehamn,10,25,22,7,4,11,26,41,meio
-2014,22,Honka,11,23,22,5,8,9,23,36,rebaixamento
+2014,22,Honka,11,23,22,5,8,9,23,36,meio
 2014,22,TPS,12,16,22,4,4,14,17,37,rebaixamento
 2014,23,HJK,1,51,23,15,6,2,41,13,titulo
 2014,23,FC Lahti,2,44,23,12,8,3,30,12,meio
@@ -5569,10 +5569,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,23,Jaro,5,30,23,8,6,9,33,28,meio
 2014,23,VPS,6,29,23,8,5,10,26,28,meio
 2014,23,MyPa,7,29,23,8,5,10,31,39,meio
-2014,23,RoPS,8,28,23,8,4,11,23,21,rebaixamento
+2014,23,RoPS,8,28,23,8,4,11,23,21,meio
 2014,23,IFK Mariehamn,9,28,23,8,4,11,30,42,meio
 2014,23,Inter Turku,10,26,23,6,8,9,28,35,meio
-2014,23,Honka,11,23,23,5,8,10,24,40,rebaixamento
+2014,23,Honka,11,23,23,5,8,10,24,40,meio
 2014,23,TPS,12,17,23,4,5,14,18,38,rebaixamento
 2014,24,HJK,1,54,24,16,6,2,43,13,titulo
 2014,24,FC Lahti,2,44,24,12,8,4,33,16,meio
@@ -5581,10 +5581,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,24,RoPS,5,31,24,9,4,11,27,24,meio
 2014,24,IFK Mariehamn,6,31,24,9,4,11,31,42,meio
 2014,24,Jaro,7,30,24,8,6,10,33,29,meio
-2014,24,VPS,8,29,24,8,5,11,26,29,rebaixamento
+2014,24,VPS,8,29,24,8,5,11,26,29,meio
 2014,24,MyPa,9,29,24,8,5,11,31,40,meio
 2014,24,Inter Turku,10,26,24,6,8,10,28,37,meio
-2014,24,Honka,11,23,24,5,8,11,25,42,rebaixamento
+2014,24,Honka,11,23,24,5,8,11,25,42,meio
 2014,24,TPS,12,20,24,5,5,14,20,39,rebaixamento
 2014,25,HJK,1,54,25,16,6,3,43,15,titulo
 2014,25,SJK,2,46,25,13,7,5,29,16,meio
@@ -5593,10 +5593,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,25,IFK Mariehamn,5,34,25,10,4,11,34,43,meio
 2014,25,Jaro,6,31,25,8,7,10,36,32,meio
 2014,25,RoPS,7,31,25,9,4,12,28,27,meio
-2014,25,VPS,8,30,25,8,6,11,26,29,rebaixamento
+2014,25,VPS,8,30,25,8,6,11,26,29,meio
 2014,25,MyPa,9,30,25,8,6,11,33,42,meio
 2014,25,Inter Turku,10,27,25,6,9,10,28,37,meio
-2014,25,Honka,11,24,25,5,9,11,28,45,rebaixamento
+2014,25,Honka,11,24,25,5,9,11,28,45,meio
 2014,25,TPS,12,21,25,5,6,14,20,39,rebaixamento
 2014,26,HJK,1,57,26,17,6,3,47,16,titulo
 2014,26,SJK,2,47,26,13,8,5,29,16,meio
@@ -5605,10 +5605,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,26,IFK Mariehamn,5,37,26,11,4,11,37,44,meio
 2014,26,VPS,6,33,26,9,6,11,28,30,meio
 2014,26,Jaro,7,31,26,8,7,11,37,36,meio
-2014,26,RoPS,8,31,26,9,4,13,30,31,rebaixamento
+2014,26,RoPS,8,31,26,9,4,13,30,31,meio
 2014,26,MyPa,9,30,26,8,6,12,34,45,meio
 2014,26,Inter Turku,10,28,26,6,10,10,28,37,meio
-2014,26,TPS,11,24,26,6,6,14,24,41,rebaixamento
+2014,26,TPS,11,24,26,6,6,14,24,41,meio
 2014,26,Honka,12,24,26,5,9,12,29,47,rebaixamento
 2014,27,HJK,1,58,27,17,7,3,49,18,titulo
 2014,27,SJK,2,48,27,13,9,5,30,17,meio
@@ -5617,10 +5617,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,27,KuPS,5,39,27,10,9,8,37,34,meio
 2014,27,RoPS,6,34,27,10,4,13,32,32,meio
 2014,27,VPS,7,34,27,9,7,11,31,33,meio
-2014,27,MyPa,8,33,27,9,6,12,36,46,rebaixamento
+2014,27,MyPa,8,33,27,9,6,12,36,46,meio
 2014,27,Jaro,9,32,27,8,8,11,40,39,meio
 2014,27,Inter Turku,10,28,27,6,10,11,28,39,meio
-2014,27,TPS,11,24,27,6,6,15,25,43,rebaixamento
+2014,27,TPS,11,24,27,6,6,15,25,43,meio
 2014,27,Honka,12,24,27,5,9,13,30,49,rebaixamento
 2014,28,HJK,1,61,28,18,7,3,51,18,titulo
 2014,28,SJK,2,49,28,13,10,5,32,19,meio
@@ -5629,10 +5629,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,28,KuPS,5,39,28,10,9,9,39,37,meio
 2014,28,VPS,6,37,28,10,7,11,33,33,meio
 2014,28,Jaro,7,35,28,9,8,11,43,41,meio
-2014,28,RoPS,8,34,28,10,4,14,32,34,rebaixamento
+2014,28,RoPS,8,34,28,10,4,14,32,34,meio
 2014,28,MyPa,9,33,28,9,6,13,36,48,meio
 2014,28,Inter Turku,10,31,28,7,10,11,34,40,meio
-2014,28,Honka,11,27,28,6,9,13,32,49,rebaixamento
+2014,28,Honka,11,27,28,6,9,13,32,49,meio
 2014,28,TPS,12,24,28,6,6,16,26,49,rebaixamento
 2014,29,HJK,1,64,29,19,7,3,56,19,titulo
 2014,29,SJK,2,52,29,14,10,5,34,20,meio
@@ -5641,10 +5641,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,29,KuPS,5,40,29,10,10,9,40,38,meio
 2014,29,Jaro,6,38,29,10,8,11,44,41,meio
 2014,29,VPS,7,38,29,10,8,11,33,33,meio
-2014,29,RoPS,8,34,29,10,4,15,32,35,rebaixamento
+2014,29,RoPS,8,34,29,10,4,15,32,35,meio
 2014,29,MyPa,9,34,29,9,7,13,36,48,meio
 2014,29,Inter Turku,10,32,29,7,11,11,36,42,meio
-2014,29,Honka,11,28,29,6,10,13,34,51,rebaixamento
+2014,29,Honka,11,28,29,6,10,13,34,51,meio
 2014,29,TPS,12,24,29,6,6,17,27,51,rebaixamento
 2014,30,HJK,1,67,30,20,7,3,60,20,titulo
 2014,30,SJK,2,53,30,14,11,5,35,21,meio
@@ -5653,10 +5653,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,30,VPS,5,41,30,11,8,11,34,33,meio
 2014,30,KuPS,6,40,30,10,10,10,41,41,meio
 2014,30,Jaro,7,38,30,10,8,12,44,45,meio
-2014,30,RoPS,8,35,30,10,5,15,32,35,rebaixamento
+2014,30,RoPS,8,35,30,10,5,15,32,35,meio
 2014,30,MyPa,9,35,30,9,8,13,36,48,meio
 2014,30,Inter Turku,10,32,30,7,11,12,36,43,meio
-2014,30,Honka,11,29,30,6,11,13,35,52,rebaixamento
+2014,30,Honka,11,29,30,6,11,13,35,52,meio
 2014,30,TPS,12,24,30,6,6,18,28,55,rebaixamento
 2014,31,HJK,1,68,31,20,8,3,61,21,titulo
 2014,31,SJK,2,53,31,14,11,6,35,24,meio
@@ -5665,10 +5665,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,31,VPS,5,44,31,12,8,11,37,33,meio
 2014,31,KuPS,6,43,31,11,10,10,42,41,meio
 2014,31,Jaro,7,38,31,10,8,13,45,47,meio
-2014,31,MyPa,8,38,31,10,8,13,38,49,rebaixamento
+2014,31,MyPa,8,38,31,10,8,13,38,49,meio
 2014,31,Inter Turku,9,35,31,8,11,12,40,44,meio
 2014,31,RoPS,10,35,31,10,5,16,33,39,meio
-2014,31,Honka,11,30,31,6,12,13,36,53,rebaixamento
+2014,31,Honka,11,30,31,6,12,13,36,53,meio
 2014,31,TPS,12,24,31,6,6,19,28,56,rebaixamento
 2014,32,HJK,1,69,32,20,9,3,62,22,titulo
 2014,32,SJK,2,56,32,15,11,6,37,25,meio
@@ -5677,10 +5677,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,32,IFK Mariehamn,5,45,32,13,6,13,46,54,meio
 2014,32,KuPS,6,44,32,11,11,10,44,43,meio
 2014,32,Jaro,7,41,32,11,8,13,46,47,meio
-2014,32,MyPa,8,39,32,10,9,13,40,51,rebaixamento
+2014,32,MyPa,8,39,32,10,9,13,40,51,meio
 2014,32,Inter Turku,9,36,32,8,12,12,42,46,meio
 2014,32,RoPS,10,35,32,10,5,17,34,41,meio
-2014,32,Honka,11,31,32,6,13,13,38,55,rebaixamento
+2014,32,Honka,11,31,32,6,13,13,38,55,meio
 2014,32,TPS,12,24,32,6,6,20,28,57,rebaixamento
 2014,33,HJK,1,72,33,21,9,3,65,22,titulo
 2014,33,SJK,2,59,33,16,11,6,40,26,meio
@@ -5689,10 +5689,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014,33,IFK Mariehamn,5,48,33,14,6,13,49,55,meio
 2014,33,Jaro,6,44,33,12,8,13,47,47,meio
 2014,33,KuPS,7,44,33,11,11,11,44,44,meio
-2014,33,MyPa,8,39,33,10,9,14,41,54,rebaixamento
+2014,33,MyPa,8,39,33,10,9,14,41,54,meio
 2014,33,Inter Turku,9,36,33,8,12,13,42,47,meio
 2014,33,RoPS,10,35,33,10,5,18,34,44,meio
-2014,33,Honka,11,31,33,6,13,14,38,57,rebaixamento
+2014,33,Honka,11,31,33,6,13,14,38,57,meio
 2014,33,TPS,12,24,33,6,6,21,29,60,rebaixamento
 2016,1,HJK,1,3,1,1,0,0,2,0,titulo
 2016,1,VPS,2,3,1,1,0,0,2,0,meio
@@ -7937,7 +7937,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,1,HJK,2,3,1,1,0,0,2,0,meio
 2023,1,Inter Turku,3,3,1,1,0,0,2,1,meio
 2023,1,SJK,4,3,1,1,0,0,2,1,meio
-2023,1,IFK Mariehamn,5,1,1,0,1,0,1,1,rebaixamento
+2023,1,IFK Mariehamn,5,1,1,0,1,0,1,1,meio
 2023,1,Ilves,6,1,1,0,1,0,1,1,meio
 2023,1,FC Lahti,7,1,1,0,1,0,0,0,meio
 2023,1,VPS,8,1,1,0,1,0,0,0,meio
@@ -7949,7 +7949,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,2,AC Oulu,2,4,2,1,1,0,4,2,meio
 2023,2,FC Lahti,3,4,2,1,1,0,3,2,meio
 2023,2,Ilves,4,4,2,1,1,0,3,2,meio
-2023,2,SJK,5,4,2,1,1,0,2,1,rebaixamento
+2023,2,SJK,5,4,2,1,1,0,2,1,meio
 2023,2,Inter Turku,6,3,2,1,0,1,3,3,meio
 2023,2,Haka,7,1,2,0,1,1,3,4,meio
 2023,2,IFK Mariehamn,8,1,2,0,1,1,3,4,meio
@@ -7961,7 +7961,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,3,AC Oulu,2,5,3,1,2,0,5,3,meio
 2023,3,FC Lahti,3,5,3,1,2,0,3,2,meio
 2023,3,SJK,4,5,3,1,2,0,2,1,meio
-2023,3,Ilves,5,4,3,1,1,1,3,3,rebaixamento
+2023,3,Ilves,5,4,3,1,1,1,3,3,meio
 2023,3,KTP,6,4,3,1,1,1,2,3,meio
 2023,3,KuPS,7,4,4,1,1,2,2,3,meio
 2023,3,Honka,8,4,3,1,1,1,1,2,meio
@@ -7973,7 +7973,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,4,SJK,2,8,4,2,2,0,5,1,meio
 2023,4,Ilves,3,7,4,2,1,1,4,3,meio
 2023,4,Inter Turku,4,6,3,2,0,1,5,4,meio
-2023,4,Honka,5,6,5,1,3,1,2,3,rebaixamento
+2023,4,Honka,5,6,5,1,3,1,2,3,meio
 2023,4,FC Lahti,6,5,4,1,2,1,4,4,meio
 2023,4,AC Oulu,7,5,4,1,2,1,5,6,meio
 2023,4,KuPS,8,4,4,1,1,2,2,3,meio
@@ -7985,7 +7985,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,5,SJK,2,11,5,3,2,0,7,2,meio
 2023,5,KuPS,3,10,6,3,1,2,6,4,meio
 2023,5,Honka,4,9,6,2,3,1,5,3,meio
-2023,5,AC Oulu,5,8,5,2,2,1,7,7,rebaixamento
+2023,5,AC Oulu,5,8,5,2,2,1,7,7,meio
 2023,5,Ilves,6,7,5,2,1,2,5,5,meio
 2023,5,Inter Turku,7,6,4,2,0,2,6,6,meio
 2023,5,Haka,8,5,5,1,2,2,8,9,meio
@@ -7997,7 +7997,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,6,HJK,2,14,7,4,2,1,14,6,meio
 2023,6,SJK,3,11,5,3,2,0,7,2,meio
 2023,6,Honka,4,9,8,2,3,3,5,6,meio
-2023,6,Haka,5,8,6,2,2,2,10,9,rebaixamento
+2023,6,Haka,5,8,6,2,2,2,10,9,meio
 2023,6,AC Oulu,6,8,6,2,2,2,7,9,meio
 2023,6,Ilves,7,7,5,2,1,2,5,5,meio
 2023,6,Inter Turku,8,6,4,2,0,2,6,6,meio
@@ -8009,7 +8009,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,7,HJK,2,18,9,5,3,1,19,8,meio
 2023,7,SJK,3,14,6,4,2,0,8,2,meio
 2023,7,AC Oulu,4,11,7,3,2,2,9,10,meio
-2023,7,Honka,5,9,8,2,3,3,5,6,rebaixamento
+2023,7,Honka,5,9,8,2,3,3,5,6,meio
 2023,7,Haka,6,8,7,2,2,3,11,11,meio
 2023,7,Ilves,7,8,7,2,2,3,6,7,meio
 2023,7,Inter Turku,8,6,5,2,0,3,7,10,meio
@@ -8021,7 +8021,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,8,HJK,2,18,9,5,3,1,19,8,meio
 2023,8,SJK,3,17,7,5,2,0,10,2,meio
 2023,8,AC Oulu,4,14,9,4,2,3,12,14,meio
-2023,8,Honka,5,12,10,3,3,4,8,8,rebaixamento
+2023,8,Honka,5,12,10,3,3,4,8,8,meio
 2023,8,Haka,6,9,8,2,3,3,13,13,meio
 2023,8,KTP,7,9,9,2,3,4,8,13,meio
 2023,8,Ilves,8,8,7,2,2,3,6,7,meio
@@ -8033,7 +8033,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,9,SJK,2,20,8,6,2,0,11,2,meio
 2023,9,HJK,3,19,10,5,4,1,19,8,meio
 2023,9,AC Oulu,4,14,9,4,2,3,12,14,meio
-2023,9,Inter Turku,5,13,8,4,1,3,13,11,rebaixamento
+2023,9,Inter Turku,5,13,8,4,1,3,13,11,meio
 2023,9,Honka,6,12,11,3,3,5,8,10,meio
 2023,9,Ilves,7,11,8,3,2,3,8,7,meio
 2023,9,KTP,8,9,9,2,3,4,8,13,meio
@@ -8045,7 +8045,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,10,SJK,2,21,9,6,3,0,11,2,meio
 2023,10,HJK,3,20,11,5,5,1,19,8,meio
 2023,10,AC Oulu,4,17,11,5,2,4,15,17,meio
-2023,10,Inter Turku,5,16,9,5,1,3,15,12,rebaixamento
+2023,10,Inter Turku,5,16,9,5,1,3,15,12,meio
 2023,10,Ilves,6,12,9,3,3,3,10,9,meio
 2023,10,Honka,7,12,11,3,3,5,8,10,meio
 2023,10,KTP,8,12,11,3,3,5,10,15,meio
@@ -8057,7 +8057,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,11,SJK,2,24,10,7,3,0,13,3,meio
 2023,11,HJK,3,23,12,6,5,1,21,9,meio
 2023,11,AC Oulu,4,18,12,5,3,4,16,18,meio
-2023,11,Inter Turku,5,17,10,5,2,3,16,13,rebaixamento
+2023,11,Inter Turku,5,17,10,5,2,3,16,13,meio
 2023,11,Honka,6,16,13,4,4,5,11,12,meio
 2023,11,Ilves,7,14,11,3,5,3,12,11,meio
 2023,11,KTP,8,12,11,3,3,5,10,15,meio
@@ -8069,7 +8069,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,12,SJK,2,27,11,8,3,0,15,3,meio
 2023,12,HJK,3,26,13,7,5,1,22,9,meio
 2023,12,Inter Turku,4,20,11,6,2,3,18,14,meio
-2023,12,AC Oulu,5,18,12,5,3,4,16,18,rebaixamento
+2023,12,AC Oulu,5,18,12,5,3,4,16,18,meio
 2023,12,Honka,6,16,13,4,4,5,11,12,meio
 2023,12,Ilves,7,14,12,3,5,4,13,13,meio
 2023,12,KTP,8,12,12,3,3,6,10,16,meio
@@ -8081,7 +8081,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,13,KuPS,2,28,14,9,1,4,17,6,meio
 2023,13,SJK,3,28,13,8,4,1,17,8,meio
 2023,13,AC Oulu,4,21,13,6,3,4,20,19,meio
-2023,13,Inter Turku,5,20,11,6,2,3,18,14,rebaixamento
+2023,13,Inter Turku,5,20,11,6,2,3,18,14,meio
 2023,13,Honka,6,20,15,5,5,5,13,13,meio
 2023,13,Ilves,7,15,13,3,6,4,14,14,meio
 2023,13,KTP,8,15,13,4,3,6,12,16,meio
@@ -8093,7 +8093,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,14,HJK,2,28,16,7,7,2,24,12,meio
 2023,14,SJK,3,28,13,8,4,1,17,8,meio
 2023,14,AC Oulu,4,24,14,7,3,4,23,19,meio
-2023,14,Inter Turku,5,20,12,6,2,4,18,17,rebaixamento
+2023,14,Inter Turku,5,20,12,6,2,4,18,17,meio
 2023,14,Honka,6,20,15,5,5,5,13,13,meio
 2023,14,KTP,7,16,14,4,4,6,12,16,meio
 2023,14,Ilves,8,15,13,3,6,4,14,14,meio
@@ -8105,7 +8105,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,15,SJK,2,31,14,9,4,1,18,8,meio
 2023,15,HJK,3,28,16,7,7,2,24,12,meio
 2023,15,AC Oulu,4,27,15,8,3,4,25,20,meio
-2023,15,Inter Turku,5,21,14,6,3,5,20,21,rebaixamento
+2023,15,Inter Turku,5,21,14,6,3,5,20,21,meio
 2023,15,Honka,6,20,16,5,5,6,13,14,meio
 2023,15,Ilves,7,17,15,3,8,4,14,14,meio
 2023,15,KTP,8,17,15,4,5,6,12,16,meio
@@ -8117,7 +8117,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,16,KuPS,2,32,17,10,2,5,22,11,meio
 2023,16,HJK,3,31,17,8,7,2,25,12,meio
 2023,16,AC Oulu,4,30,17,9,3,5,28,24,meio
-2023,16,Inter Turku,5,22,16,6,4,6,22,24,rebaixamento
+2023,16,Inter Turku,5,22,16,6,4,6,22,24,meio
 2023,16,Honka,6,20,16,5,5,6,13,14,meio
 2023,16,VPS,7,18,16,5,3,8,15,18,meio
 2023,16,Ilves,8,17,16,3,8,5,14,15,meio
@@ -8129,7 +8129,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,17,HJK,2,34,18,9,7,2,27,13,meio
 2023,17,KuPS,3,32,17,10,2,5,22,11,meio
 2023,17,AC Oulu,4,30,18,9,3,6,29,28,meio
-2023,17,VPS,5,24,18,7,3,8,21,19,rebaixamento
+2023,17,VPS,5,24,18,7,3,8,21,19,meio
 2023,17,Honka,6,23,17,6,5,6,17,15,meio
 2023,17,Inter Turku,7,22,16,6,4,6,22,24,meio
 2023,17,Ilves,8,17,17,3,8,6,14,17,meio
@@ -8141,7 +8141,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,18,KuPS,2,35,18,11,2,5,24,11,meio
 2023,18,SJK,3,35,17,10,5,2,22,12,meio
 2023,18,AC Oulu,4,30,18,9,3,6,29,28,meio
-2023,18,Inter Turku,5,28,18,8,4,6,28,25,rebaixamento
+2023,18,Inter Turku,5,28,18,8,4,6,28,25,meio
 2023,18,VPS,6,24,18,7,3,8,21,19,meio
 2023,18,Honka,7,23,18,6,5,7,17,16,meio
 2023,18,FC Lahti,8,18,18,4,6,8,16,25,meio
@@ -8153,7 +8153,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,19,HJK,2,37,19,10,7,2,31,15,meio
 2023,19,SJK,3,35,19,10,5,4,26,18,meio
 2023,19,AC Oulu,4,31,19,9,4,6,30,29,meio
-2023,19,Inter Turku,5,28,19,8,4,7,28,26,rebaixamento
+2023,19,Inter Turku,5,28,19,8,4,7,28,26,meio
 2023,19,VPS,6,27,19,8,3,8,24,21,meio
 2023,19,Honka,7,26,19,7,5,7,18,16,meio
 2023,19,KTP,8,20,19,5,5,9,17,27,meio
@@ -8165,7 +8165,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,20,HJK,2,40,20,11,7,2,34,16,meio
 2023,20,SJK,3,35,20,10,5,5,26,21,meio
 2023,20,AC Oulu,4,31,20,9,4,7,30,32,meio
-2023,20,VPS,5,30,20,9,3,8,26,21,rebaixamento
+2023,20,VPS,5,30,20,9,3,8,26,21,meio
 2023,20,Honka,6,29,20,8,5,7,19,16,meio
 2023,20,Inter Turku,7,28,20,8,4,8,29,29,meio
 2023,20,Ilves,8,20,20,4,8,8,18,22,meio
@@ -8177,7 +8177,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,21,KuPS,2,42,21,13,3,5,32,13,meio
 2023,21,SJK,3,38,21,11,5,5,29,23,meio
 2023,21,VPS,4,33,21,10,3,8,28,22,meio
-2023,21,Honka,5,32,21,9,5,7,21,16,rebaixamento
+2023,21,Honka,5,32,21,9,5,7,21,16,meio
 2023,21,Inter Turku,6,31,21,9,4,8,31,30,meio
 2023,21,AC Oulu,7,31,21,9,4,8,31,35,meio
 2023,21,Haka,8,21,21,4,9,8,26,37,meio
@@ -8189,7 +8189,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2023,22,KuPS,2,43,22,13,4,5,34,15,meio
 2023,22,SJK,3,38,22,11,5,6,29,24,meio
 2023,22,VPS,4,36,22,11,3,8,30,23,meio
-2023,22,Honka,5,35,22,10,5,7,23,17,rebaixamento
+2023,22,Honka,5,35,22,10,5,7,23,17,meio
 2023,22,Inter Turku,6,34,22,10,4,8,33,31,meio
 2023,22,AC Oulu,7,31,22,9,4,9,32,37,meio
 2023,22,Haka,8,24,22,5,9,8,27,37,meio

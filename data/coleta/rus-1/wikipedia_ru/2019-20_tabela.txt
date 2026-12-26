@@ -1,0 +1,106 @@
+<noinclude>'''ПРОЧИТАЙ СЛЕДУЮЩЕЕ ПЕРЕД ПРАВКОЙ:''' пожалуйста, не забывайте обновлять дату ({{para|update}}).<br>'''ПОСЛЕ ПРАВКИ:''' Страницы с шаблоном могут быть обновлены не сразу, как обновить страницу описано в статье [[ВП:КЭШ]].
+{{main|Чемпионат России по футболу 2019/2020}}</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|template_name=Таблица чемпионата России по футболу 2019/2020
+|source=[https://premierliga.ru/tournaments/championship/tournament-table/ РПЛ]
+
+<!--Обновляйте положение команд здесь-->
+|team1 =ZEN
+|team2 =LOK
+|team3 =KRA
+|team4 =CSK
+|team5 =ROS
+|team6 =DIN
+|team7 =SPA
+|team8 =ARS
+|team9 =UFA
+|team10=RUB
+|team11=URA
+|team12=SOC
+|team13=AKH
+|team14=TAM
+|team15=KRY
+|team16=ORE
+
+<!--Выход команд в ЛЧ/ЛЕ, вылет в ФНЛ-->
+|result1=CLGS |result2=CLGS |result3=CL4Q |result4=ELGS |result5=EL3Q |result6=EL2Q |result13=RPO |result14=RPO |result15=REL |result16=REL
+
+<!--Обновляйте результаты команд, менять положение команд не требуется
+НЕ ЗАБЫВАЙТЕ ОБНОВЛЯТЬ ДАТУ-->
+|update=23 июля 2020 года
+|win_ARS=11|draw_ARS=5 |loss_ARS=14|gf_ARS=37|ga_ARS=41<!-- Арсенал -->
+|win_AKH=7 |draw_AKH=10|loss_AKH=13|gf_AKH=27|ga_AKH=46<!-- Ахмат -->
+|win_DIN=11|draw_DIN=8 |loss_DIN=11|gf_DIN=27|ga_DIN=30<!-- Динамо -->
+|win_ZEN=22|draw_ZEN=6 |loss_ZEN=2 |gf_ZEN=65|ga_ZEN=18<!-- Зенит -->
+|win_KRA=14|draw_KRA=10|loss_KRA=6 |gf_KRA=49|ga_KRA=30<!-- Краснодар -->
+|win_KRY=8 |draw_KRY=7 |loss_KRY=15|gf_KRY=33|ga_KRY=40<!-- Крылья Советов -->
+|win_LOK=16|draw_LOK=9 |loss_LOK=5 |gf_LOK=41|ga_LOK=29<!-- Локомотив -->
+|win_ORE=7 |draw_ORE=6 |loss_ORE=17|gf_ORE=28|ga_ORE=52<!-- Оренбург -->
+|win_ROS=12|draw_ROS=9 |loss_ROS=9 |gf_ROS=45|ga_ROS=50<!-- Ростов -->
+|win_RUB=8 |draw_RUB=11|loss_RUB=11|gf_RUB=18|ga_RUB=28<!-- Рубин -->
+|win_SOC=8 |draw_SOC=9 |loss_SOC=13|gf_SOC=40|ga_SOC=39<!-- Сочи -->
+|win_SPA=11|draw_SPA=6 |loss_SPA=13|gf_SPA=35|ga_SPA=33<!-- Спартак -->
+|win_TAM=9 |draw_TAM=4 |loss_TAM=17|gf_TAM=37|ga_TAM=41<!-- Тамбов -->
+|win_URA=9 |draw_URA=8 |loss_URA=13|gf_URA=36|ga_URA=53<!-- Урал -->
+|win_UFA=8 |draw_UFA=14|loss_UFA=8 |gf_UFA=22|ga_UFA=24<!-- Уфа -->
+|win_CSK=14|draw_CSK=8 |loss_CSK=8 |gf_CSK=43|ga_CSK=29<!-- ЦСКА -->
+
+<!--Сокращения команд и ссылки-->
+|name_ARS= [[Арсенал (футбольный клуб, Тула)|Арсенал]]
+|name_AKH= [[Ахмат (футбольный клуб)|Ахмат]]
+|name_DIN= [[Динамо (футбольный клуб, Москва)|Динамо]]
+|name_ZEN= [[Зенит (футбольный клуб, Санкт-Петербург)|Зенит]]
+|name_KRA= [[Краснодар (футбольный клуб)|Краснодар]]
+|name_KRY= [[Крылья Советов (футбольный клуб, Самара)|Крылья Советов]]
+|name_LOK= [[Локомотив (футбольный клуб, Москва)|Локомотив]]
+|name_ORE= [[Оренбург (футбольный клуб)|Оренбург]]
+|name_ROS= [[Ростов (футбольный клуб)|Ростов]]
+|name_RUB= [[Рубин (футбольный клуб)|Рубин]]
+|name_SOC= [[Сочи (футбольный клуб)|Сочи]]
+|name_SPA= [[Спартак (футбольный клуб, Москва)|Спартак]]
+|name_TAM= [[Тамбов (футбольный клуб)|Тамбов]]
+|name_URA= [[Урал (футбольный клуб)|Урал]]
+|name_UFA= [[Уфа (футбольный клуб)|Уфа]]
+|name_CSK= [[ЦСКА (футбольный клуб, Москва)|ЦСКА]]
+
+<!--Статус-->
+
+<!--Личные встречи-->
+<!--Head-to-head-->
+|hth_ARS=Очки в личных встречах: Арсенал 4, Уфа 1
+|hth_UFA=ARS
+
+|hth_RUB=Очки в личных встречах: Рубин 4, Урал 1
+|hth_URA=RUB
+
+|hth_AKH=Очки в личных встречах: Ахмат 8, Тамбов 4, Крылья Советов 4<br>По лучшей разности забитых и пропущенных мячей в личных встречах: Тамбов +1, Крылья Советов -1
+|hth_TAM=AKH
+|hth_KRY=AKH
+
+<!--Квалификация-->
+|status_text_X=Команда квалифицировалась как минимум в Лигу Европы, но может квалифицироваться в Лигу чемпионов
+|status_text_Y=Команда будет участвовать в стыковых матчах с командой ФНЛ
+
+<!--Настройки таблицы и правила-->
+|show_limit=5
+|note_RUB=Клуб отстранён от участия в еврокубках<ref>{{cite web|url= https://ru.uefa.com/insideuefa/about-uefa/news/newsid=2577201.html |title= Следственная палата ИФКК вынесла решение по делу "Рубина" |publisher=UEFA.com|date=2018-10-18|access-date=2018-10-18|lang=ru}}</ref>.
+|class_rules=<ref name="reglament">{{cite web|url=https://premierliga.ru/netcat_files/86/58/Reglament_ChR_2019_2020.pdf|title=РЕГЛАМЕНТ Российской Премьер-Лиги (Чемпионата России по футболу среди команд клубов Премьер – Лиги) сезона 2019-2020 гг.|publisher=[[Российский футбольный союз]]|date=2019-06-26|access-date=2019-07-06|lang=ru|archive-url=https://web.archive.org/web/20190716090009/https://premierliga.ru/netcat_files/86/58/Reglament_ChR_2019_2020.pdf|archive-date=2019-07-16}}</ref>
+<blockquote>
+Пункт 17.3. В случае равенства очков у двух и более команд места команд в таблице Чемпионата определяются:
+* по результатам игр между собой (число очков, количество побед, разность забитых и пропущенных мячей, число забитых мячей);
+* по наибольшему числу побед во всех матчах;
+* по лучшей разности забитых и пропущенных мячей во всех матчах;
+* по наибольшему числу забитых мячей во всех матчах;
+Пункт 17.4. При абсолютном равенстве всех указанных показателей места команд в ''итоговой'' турнирной таблице определяются в дополнительном матче (турнире) между этими командами.
+</blockquote>
+
+<!--Цвета и ссылки для ЛЧ/ЛЕ и вылета в ФНЛ-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Групповой этап [[Лига чемпионов УЕФА 2020/2021|Лиги чемпионов]]
+|col_CL4Q=green2 |text_CL4Q=Раунд плей-офф [[Лига чемпионов УЕФА 2020/2021|Лиги чемпионов]]
+|col_ELGS=blue1  |text_ELGS=Групповой этап [[Лига Европы УЕФА 2020/2021|Лиги Европы]]
+|col_EL3Q=blue2  |text_EL3Q=3-й кв. раунд [[Лига Европы УЕФА 2020/2021|Лиги Европы]]
+|col_EL2Q=blue3  |text_EL2Q=2-й кв. раунд [[Лига Европы УЕФА 2020/2021|Лиги Европы]]
+|col_RPO=    |text_RPO=Стыковые матчи<br>{{nobr|за сохранение места в Премьер-Лиге}} — отменены<ref>{{cite web|url=https://www.sport-express.ru/football/rfpl/news/v-etom-sezone-ne-budet-stykovyh-matchey-rpl-fnl-rpl-mozhet-rasshiritsya-na-sleduyuschiy-sezon-esli-nyneshniy-ne-doigrayut-1667224/|title=Вариант завершения чемпионата: расширение РПЛ до 18 клубов без стыков, следующий сезон — с сокращением до 16 и без Кубка|publisher=[[Sport-express.ru]]|date=2019-06-26|access-date=2019-07-06|lang=ru|archive-url=https://web.archive.org/web/20200522000151/https://www.sport-express.ru/football/rfpl/news/v-etom-sezone-ne-budet-stykovyh-matchey-rpl-fnl-rpl-mozhet-rasshiritsya-na-sleduyuschiy-sezon-esli-nyneshniy-ne-doigrayut-1667224/|archive-date=2020-05-22}}</ref>
+|col_REL=red1    |text_REL=[[Файл:Красная стрелка вниз.png|12px]] Выбывание в [[Первенство ФНЛ 2020/2021|ФНЛ]]
+}}<noinclude>[[Категория:Шаблоны:Сезоны Российской премьер-лиги|2019-20]]</noinclude>

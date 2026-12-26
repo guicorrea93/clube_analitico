@@ -35,7 +35,9 @@ sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada
 import clubes_swe as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import copa  # noqa: E402
+import fora_de_campo  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -161,6 +163,14 @@ DECIDIDOS: dict[tuple, tuple] = {
     ("2004", "GIF Sundsvall", "Örgryte IS", "2004-04-18"): (
         3, 0, "1-1 em campo; vitória dada ao GIF Sundsvall pela SvFF em 05/11/2004 (jogadores estrangeiros irregulares no "
               "Örgryte IS; Wikipédia sueca, \"Fotbollsallsvenskan 2004\", com a decisão da SvFF)"),
+}
+# W.O. que só a nota da matriz da Wikipédia diz, sem o "+:-" na célula (item 4 do parecer de 26/12/2026; a nota lida pelo
+# fora_de_campo.py): (temporada, mandante, visitante) -> (vencedor, placar de campo, texto). Os gols ficam os da célula,
+# como as tabelas publicadas contam
+WO_NOTA: dict[tuple, tuple] = {
+    ("1930/31", "IFK Göteborg", "Sandvikens IF"): (
+        "Sandvikens IF", (4, 1), "contado 0-0 nas tabelas, com os 2 pontos para o Sandvikens IF; o jogo foi atrasado e o "
+                                 "Sandvikens e a arbitragem estavam prontos no horário marcado"),
 }
 # clube que não está na temporada seguinte sem ter caído em campo (D-18; regra HUN1-004): o motivo e a fonte
 NAO_REBAIXADOS: dict[tuple, str] = {}
@@ -412,6 +422,10 @@ def carregar_ogol(t: str) -> list[dict]:
             if j["data"] not in ds:
                 j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF "
                                                            f"({data_entre(ds[0], ds[-1])}); fica a do ogol") if x)
+            else:   # D-245 (26/12/2026): o dia do ogol, com a nota do intervalo (módulo comum intervalos.py)
+                ivd = {"tipo": "intervalo", "ini": ds[0], "fim": ds[-1], "dias": list(ds), "incerto": False}
+                j["obs"] = "; ".join(x for x in (j["obs"], intervalos.decidir(ivd, dia_fonte=j["data"], fonte="ogol")[1])
+                                     if x)
         if j["data"] in ds:
             continue
         # data do ogol fora da temporada, com o mesmo dia e mês da RSSSF: o ano do ogol está errado
@@ -557,10 +571,7 @@ def datas_expr(expr: str, ano: int) -> tuple[str, ...] | None:
 def data_entre(d1: str, d2: str) -> str:
     """D-228: "data entre 20 e 21/05", ou "data entre 30/11 e 01/12" quando o intervalo atravessa o mês (e com o ano, se
     atravessar o ano)."""
-    a, b = date.fromisoformat(d1), date.fromisoformat(d2)
-    if a.year != b.year:
-        return f"data entre {a:%d/%m/%Y} e {b:%d/%m/%Y}"
-    return f"data entre {a:%d} e {b:%d/%m}" if a.month == b.month else f"data entre {a:%d/%m} e {b:%d/%m}"
+    return f"data entre {intervalos.dias_intervalo(d1, d2)}"   # (o texto do módulo comum: "9 e 10/08")
 
 
 def datas_rsssf(t: str) -> list[tuple[set, set, int, int, tuple[str, ...]]]:
@@ -755,9 +766,17 @@ def liga_wiki(t: str, W: dict, pts, ocorr: list[str]) -> dict:
                                             f"Wikipédia; o 3-0 é o placar do pacote para o W.O.)", obs) if x)
             if j.get("troca"):
                 obs = "; ".join(x for x in (obs, j["troca"]) if x)
+            wo_nota = WO_NOTA.get((t, j["m"], j["v"]))
+            if wo_nota and not j["wo"]:
+                r = fora_de_campo.ler(nota)
+                if not r or r["tipo"] != "awd":
+                    raise SystemExit(f"{t}: WO_NOTA sem a nota de W.O. na matriz: {j['m']} x {j['v']}")
+                obs = "; ".join(x for x in (fora_de_campo.observacao(dict(r, placar_campo=wo_nota[1]), vencedor=wo_nota[0])
+                                            + f" ({wo_nota[2]})", obs) if x)
+                USADOS_WO_NOTA.add((t, j["m"], j["v"]))
             js.append({"m": j["m"], "v": j["v"], "nm": j["nm"], "nv": j["nv"], "gm": j["gm"], "gv": j["gv"], "fase": "Liga",
                        "grupo": None, "rodada": None, "data": None, "hora": None, "fonte": "Wikipédia (matriz)",
-                       "fonte_id": None, "especial": "awd" if j["wo"] else None, "pen": j["pen"],
+                       "fonte_id": None, "especial": "awd" if j["wo"] or wo_nota else None, "pen": j["pen"],
                        "campo": (0, 0) if j["wo"] else None, "obs": obs})
     for (t_, m, v), (venc, motivo) in PENALTI_VENCEDOR.items():   # vencedor dos pênaltis trocado na matriz (HUN1-012)
         cand = [j for j in js if t_ == t and (j["m"], j["v"]) == (m, v) and j["gm"] == j["gv"]]
@@ -817,6 +836,7 @@ TROCA_MATRIZ: dict[str, list[tuple]] = {}
 # (gols, gols, fonte)
 CORRIGE_MATRIZ: dict[tuple, tuple] = {}
 USADOS_MATRIZ: set = set()
+USADOS_WO_NOTA: set = set()
 DATAS_FINAL: dict[str, tuple] = {}
 ANULADOS_CLUBE: dict[str, tuple] = {}
 VAGA_VENDIDA: dict[str, tuple] = {}
@@ -1425,7 +1445,8 @@ def main() -> None:
             if iv:
                 fora_iv = sum(1 for j in iv if j["data"] not in j["intervalo_rs"])
                 ocorr[t].append(f"{len(iv)} jogos de rodadas de vários dias na RSSSF (\"[Apr 25-26]\"), sem o dia de cada jogo: "
-                                f"fica o dia do ogol (D-228); {fora_iv} fora do intervalo")
+                                f"fica o dia do ogol, com \"data entre ... (a página dá só o intervalo; dia do ogol)\" (D-245); {fora_iv} fora "
+                                f"do intervalo")
             for x in fd.get(t, []):
                 cand = [j for j in jogos if (j["m"], j["v"]) == (x["m"], x["v"]) and j["data"] == x["data"]
                         and j["fonte"] == "ogol" and not j["especial"] and (j["gm"], j["gv"]) != (x["gm"], x["gv"])]
@@ -1991,6 +2012,8 @@ def main() -> None:
     linhas_rel += montar_copa(tab, nomes, ocorr, camp_rs)   # a copa de 1896 a 1925
     if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
         raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
+    if set(WO_NOTA) - USADOS_WO_NOTA:
+        raise SystemExit(f"WO_NOTA sem o jogo: {sorted(set(WO_NOTA) - USADOS_WO_NOTA)}")
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,

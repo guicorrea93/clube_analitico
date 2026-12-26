@@ -153,6 +153,17 @@ ADMINISTRATIVOS: dict[tuple, str] = {
     (2000, "Toulouse FC"): "rebaixado administrativamente pela DNCG (para o National)",
     (2016, "SC Bastia"): "rebaixado administrativamente pela DNCG",
     (1932, "FC Antibes"): "1º do grupo B, excluído da final por suborno (revisão FR-020); não há 3º lugar oficial",
+    # parecer de 26/12/2026, item 1 (D-18): fora da zona, com o motivo (nota da tabela da Wikipédia)
+    (1971, "Paris Saint-Germain"): "rebaixado administrativamente para a Division 3 depois da separação do Paris FC, "
+                                   "que ficou com a vaga (terminou em 16º)",
+}
+# clube que não está na temporada seguinte e não caiu (D-18; parecer de 26/12/2026, item 1: desistência não é queda):
+# (ano, clube) -> motivo. Fonte: a nota da tabela da Wikipédia.
+NAO_REBAIXADOS: dict[tuple, str] = {
+    (1948, "SR Colmar"): "renunciou ao status profissional e foi para o CFA (amador); terminou em 11º, fora da zona de "
+                         "queda",
+    (1969, "FC Rouen"): "renunciou ao status profissional e foi para a Division 2; terminou em 12º, e naquela temporada "
+                        "ninguém caiu em campo (a Division 1 passou a 20 clubes)",
 }
 # ajuste de pontos da Wikipédia (en) que não é punição: (ano, clube) -> motivo
 IGNORAR_AJUSTE: dict[tuple, str] = {
@@ -169,6 +180,10 @@ OBS_CLASSIF: dict[tuple, str] = {
     # FR-013 (decisão D-24 b): contado como o Lyon, com nota
     (1945, "Olympique Lyon"): "Lyon OU (Lyon olympique universitaire); o Olympique Lyonnais nasceu em 1950 da seção de futebol "
                               "do LOU e é contado como o mesmo clube",
+    # parecer de 26/12/2026, item 1 (D-18 d): rebaixados em campo e readmitidos (nota da tabela da Wikipédia)
+    (1969, "AC Ajaccio"): "rebaixado em campo (perdeu o play-off de rebaixamento) e readmitido: a Division 1 passou a 20 "
+                          "clubes",
+    (1969, "Valenciennes FC"): "rebaixado em campo (18º) e readmitido: a Division 1 passou a 20 clubes",
 }
 # punição que só a RSSSF traz e que não se confirma: (ano, clube) -> motivo (revisão FR-010)
 NAO_PUNIR: dict[tuple, str] = {
@@ -1055,8 +1070,9 @@ def main() -> None:
             prox_clubes = {j["m"] for j in base[prox]} | {j["v"] for j in base[prox]}
             if not base[prox] or prox in FORCAR_OGOL:   # a base não traz a temporada seguinte: clubes pelo ogol
                 prox_clubes = {clube_ogol(o, k, mapa_ogol, prox) for o in ogol.get(prox, []) for k in ("mandante", "visitante")}
-            rebaixados = {c for c in clubes_ano if c not in prox_clubes and (a, c) not in FUSOES}
-            for (ano, c), motivo in FUSOES.items():
+            rebaixados = {c for c in clubes_ano if c not in prox_clubes and (a, c) not in FUSOES
+                          and (a, c) not in NAO_REBAIXADOS}
+            for (ano, c), motivo in {**FUSOES, **NAO_REBAIXADOS}.items():
                 if ano == a:
                     ocorr[a].append(f"{clubes.exibicao(c)} não está na temporada seguinte, mas não caiu: {motivo}")
         else:
@@ -1079,6 +1095,7 @@ def main() -> None:
                 "situacao": "campeao" if pos == 1 and not sem_titulo else "rebaixado" if c in rebaixados else None,
                 "fonte": fonte_ordem if c in ordem else "calculada (campanha nos grupos)",
                 "observacao": FUSOES.get((a, c)) or ADMINISTRATIVOS.get((a, c)) or OBS_CLASSIF.get((a, c)) or
+                (f"não caiu: {NAO_REBAIXADOS[(a, c)]}" if (a, c) in NAO_REBAIXADOS else None) or
                 ((w and next((notas_wiki.traduzir(x["nota"] or x["hth"]) for x in w["times"] if x["clube"] == c), None)) or None)
                 if c in ordem else "não foi ao grupo final"})
 

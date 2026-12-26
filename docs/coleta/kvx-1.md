@@ -4,9 +4,11 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 
 **Edições:** 33, de 1991/92 a 2025/26: os títulos do Kosovo "as independent entity in football" da lista de campeões da RSSSF (escopo A, Guilherme, 23/12/2026). 1991/92 a 1996/97: a liga paralela da FFK, não reconhecida na época (1991/92 a 1995/96 só com o campeão; 1996/97 só com a tabela final da RSSSF, cujos números não fecham). Desde 1999/00, a Superliga. Ficam de fora 1997/98 (abandonada; a tabela "Most titles" do artigo da liga na Wikipédia dá o título à Besa, mas a RSSSF diz "tournament abandoned", o ogol "Não Disputada" e a lista de campeões do mesmo artigo "Competition not held"), 1998/99 (não disputada, a guerra), a liga provincial da Iugoslávia (1945 a 1990/91), as barragens com a Liga e Parë e 2026/27.
 
-**Total:** 4904 jogos (4453 com data, 4904 com rodada), 12519 gols, 39 clubes. Gols com autor: 1159, os das rodadas da RSSSF de 2003/04 a 2006/07 (só nos jogos em que os autores batem com o placar). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
+**Total:** 4904 jogos (4454 com data, 4904 com rodada), 12519 gols, 39 clubes. Gols com autor: 1159, os das rodadas da RSSSF de 2003/04 a 2006/07 (só nos jogos em que os autores batem com o placar). Sem a ESPN e sem o football-data (não têm a liga): sem cartões.
 
-**Intervalo de datas (D-228, 25/12/2026):** 383 jogos sob intervalo de datas nas rodadas da RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"), de 2002/03 a 2005/06 e em 2011/12 e 2012/13: ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação; nenhuma outra fonte dá o dia deles (0 com a data de outra fonte).
+**Intervalo de datas (D-228, 25/12/2026):** 397 jogos sob intervalo de datas nas rodadas da RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"), de 2002/03 a 2005/06 e em 2011/12 e 2012/13: ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação; nenhuma outra fonte dá o dia deles (0 com a data de outra fonte; a D-245 não tem caso). Dia marcado "?" na página (D-246, 26/12/2026): 1 jogos com o dia, com "data incerta (a página: 14/05?)".
+
+**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** 1 jogos cuja nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca "awd", com "W.O.: vitória dada ao ..." na observação (o placar fica o da matriz, que as tabelas contam): 2002/03 1.
 
 **Fontes:**
 - ogol (zerozero: "liga-kosovo"): base dos jogos desde 2016/17, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-kvx-1/`;
@@ -107,7 +109,7 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 - Gjilani: o Gjilani foi desclassificado depois de não comparecer na 12ª e na 13ª rodadas, e todos os jogos dele foram anulados (RSSSF, kosovo04.html: "Gjilani have been automatically relegated following two no-shows in rounds 12 and 13 [...] All their matches were annulled"); os 13 jogos dele ficam no pacote sem placar (n/p), com o de campo na observação, e ele fica no fim da classificação, sem números
 - Getoari não está na temporada seguinte, mas não caiu: desistiu ou foi excluído antes de 2004/05, sem se inscrever em nenhuma das 3 primeiras divisões, o que salvou o Vëllaznimi da queda (RSSSF, kosovo04.html: "Getoari either withdrew or were disqualified for the 2004/05 season")
 - rebaixados (Besiana, Vushtrria) diferentes da marca da RSSSF (Besiana, Getoari, Vushtrria)
-- 84 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
+- 98 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
 
 ### 2004/05
 
@@ -115,6 +117,7 @@ Gerado por `python coleta/kvx-1/importar.py`. Pacote em `data/coleta/kvx-1/pacot
 - RSSSF rodada a rodada: 192 jogos (124 com a data do dia; os outros só com a rodada, quando a RSSSF dá mais de um dia para ela)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Ferizaj', 'Drita'])
 - 66 jogos sob intervalo de datas na RSSSF ("Round 4 [Sep 13,14]", "[Oct 30,31]"): ficam sem data, com "data entre ..." (D-228)
+- 1 jogos sob dia incerto na RSSSF ("Round 18 [May 14?]"): 1 com o dia, com "data incerta (a página: ...?)" (D-246)
 
 ### 2005/06
 

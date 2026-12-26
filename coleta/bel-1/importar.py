@@ -61,6 +61,22 @@ INTERROMPIDAS = {2019: "interrompida em março de 2020 pela pandemia de covid-19
                        "Club Brugge foi declarado campeão e não houve play-offs"}
 # clube que não está na temporada seguinte sem ter caído: (ano, clube) -> motivo
 NAO_REBAIXADOS: dict[tuple, str] = {}
+# observação da linha da classificação, pelo motivo da queda ou da permanência (D-18; parecer de 26/12/2026, item 1):
+# (ano, clube) -> texto. Fonte: a nota da tabela e a seção "Relegated teams" da Wikipédia.
+OBS_CLASSIF: dict[tuple, str] = {
+    (1963, "Turnhout"): "rebaixado fora de campo: excluído da 1ª divisão por corrupção (terminou em 14º)",
+    (2001, "RWD Molenbeek"): "rebaixado para a 3ª divisão por ficar sem a licença profissional (terminou em 10º)",
+    (2001, "Eendracht Aalst"): "rebaixado; ficou também sem a licença profissional",
+    (2001, "KSK Beveren"): "rebaixado em campo (18º) e readmitido: o RWD Molenbeek e o Eendracht Aalst ficaram sem a "
+                           "licença profissional",
+}
+# ponto de partida do play-off do título que a tabela da Wikipédia escreve com meio ponto (o leitor comum só lê inteiros):
+# (ano, clube) -> (pontos de partida, nota). 2010/11: a RSSSF (belg2011) dá ao Standard 25 de partida e 51 no fim, empatado
+# com o Genk; a Wikipédia dá 24,5 (adjust_points) e diz no texto que o meio ponto do arredondamento sai no desempate
+PONTO_PARTIDA: dict[tuple, tuple] = {
+    (2010, "Standard Liège"): (25, "empatado com o Genk em 51 pontos, ficou em 2º: o meio ponto do arredondamento (24,5 "
+                                   "para 25) sai no desempate (RSSSF e Wikipédia)"),
+}
 # explicação de cada divergência que sobra entre fontes (vai para o relatório, antes das ocorrências da temporada)
 EXPLICACOES: dict[int, list[str]] = {
     1948: ["na matriz de resultados da Wikipédia os nomes de KVM e RCM estão cruzados (KVM leva ao Racing Mechelen); pelos "
@@ -1008,6 +1024,10 @@ def main() -> None:
                     erro = []
                     for x in tb["times"]:
                         c = x["clube"]
+                        if (a, c) in PONTO_PARTIDA and fase == "Play-off do título" and not x["ajuste"]:
+                            x["ajuste"] = PONTO_PARTIDA[(a, c)][0]
+                            ocorr[a].append(f"{c}: {PONTO_PARTIDA[(a, c)][0]} pontos de partida no play-off do título "
+                                            f"(a Wikipédia escreve meio ponto; PONTO_PARTIDA)")
                         nomes[c][f"wikipedia:{x['nome']}"].add(a)
                         cp = calc_po.get(c, [0] * 7)
                         pub = [sum(x[k] or 0 for k in ("vitorias", "empates", "derrotas")), x["vitorias"], x["empates"],
@@ -1102,7 +1122,8 @@ def main() -> None:
                 "temporada": T, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": pts, "ajuste_pontos": pts - p,
                 "situacao": "campeao" if pos == 1 else "rebaixado" if c in rebaixados else None, "fonte": fonte_final,
-                "observacao": "; ".join(x for x in (obs, nota) if x) or None})
+                "observacao": "; ".join(x for x in (obs, PONTO_PARTIDA.get((a, c), (0, None))[1], OBS_CLASSIF.get((a, c)), nota)
+                                        if x) or None})
 
         # ---- partidas, gols, cartões, estatísticas
         jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, j["m"]))

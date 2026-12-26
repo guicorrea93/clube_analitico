@@ -294,6 +294,12 @@ Registradas em `coleta/ger-1/importar.py`; cada uma também aparece no relatóri
 - **1979/80:** 3º lugar dividido entre Stuttgart e Kaiserslautern (41 pontos e 75-53 de gols; não havia outro critério)
 - **1994/95:** Dynamo Dresden, 18º, também perdeu a licença
 
+### Observações na classificação final (`OBS_CLASSIF`)
+
+- **1964/65 · Hertha BSC:** rebaixado pela federação, com a licença cassada por pagamentos irregulares a jogadores (terminou em 14º)
+- **1964/65 · Karlsruher SC:** rebaixado em campo (15º) e readmitido: a liga passou a 18 clubes depois da cassação do Hertha
+- **1964/65 · FC Schalke 04:** rebaixado em campo (16º) e readmitido: a liga passou a 18 clubes depois da cassação do Hertha
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1964/65:** Dortmund x Duisburg em 19/11/1964 (base e ogol); só o transfermarkt dá 14/11 (revisão DE-004). Fica a base: duas fontes contra uma
@@ -328,6 +334,7 @@ Registradas em `coleta/ger-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos da RSSSF estão na 2. Bundesliga 1999/2000 (duit00) e no DFB-Pokal (duit97); nas eras antigas (duit1903 a duit1944 e duithist4763) toda data de jogo é de um dia só.
+- Parecer de 26/12/2026: D-247 em 1938/39, 1939/40 e 1940/41 (fase de grupos com grupos de 3 e de 4): quem parou nos grupos segue pelos pontos por jogo, não pela posição no grupo. Nas outras temporadas com grupos do mesmo tamanho segue a posição no grupo. Item 2: 1954/55, 1957/58, 1958/59 e 1961/62 são exceções declaradas da trava de ordem: a ordem é a do grupo da fase final, e os pontos da linha somam a eliminatória. Item 1: o Hertha 1964/65 segue rebaixado (licença cassada por pagamentos irregulares); Karlsruhe e Schalke ficam 'rebaixado em campo e readmitido', porque a liga passou a 18 clubes.
 
 ## 10. Arquivos
 

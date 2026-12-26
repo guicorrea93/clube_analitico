@@ -33,7 +33,9 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_hun as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import epocas  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -206,6 +208,30 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("1998/99", "Gázszer"): "jogou 1999/00 até a 17ª rodada e vendeu a vaga ao Pécsi MFC (magyarfutball; D-70)",
     ("2003/04", "Siófok"): "fusão: o Balaton FC (Siófok) fundiu-se com o Diósgyőri VTK, que seguiu em Miskolc como DVTK "
                            "(RSSSF; D-73)",
+    # parecer da revisão de 26/12/2026 (item 1, D-18): expulsão e falta de licença fora da zona de queda não são queda
+    ("2005/06", "Ferencváros"): "expulso da 1ª divisão: a licença de 2006/07 foi retirada em 25/07/2006, três dias antes do "
+                                "início da temporada, por não cumprir as exigências financeiras (RSSSF hong06: \"Expelled\"; "
+                                "o Vasas, 15º, ficou com a vaga)",
+    ("2014/15", "Győri ETO"): "não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: \"Denied Licence\"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)",
+    ("2014/15", "Kecskemét"): "não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: \"Denied Licence\"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)",
+    ("2014/15", "Pécsi MFC"): "não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: \"Denied Licence\"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)",
+    ("2014/15", "Nyíregyháza"): "não obteve a licença da 1ª divisão para 2015/16 (RSSSF hong2015: \"Denied Licence\"; a linha de queda fica abaixo do 14º: caíram o 15º e o 16º; D-18, parecer de 26/12/2026)",
+}
+# na zona de queda e na temporada seguinte (D-18 d): sem a marca, com "rebaixado em campo, readmitido: <motivo>"
+READMITIDOS: dict[tuple, str] = {
+    ("2005/06", "Vasas"): "ficou com a vaga do Ferencváros, expulso sem a licença (RSSSF hong06: \"Reprieved\")",
+}
+# nomes de época (D-03, item 6 do parecer de 26/12/2026): {chave: {temporada: nome na tabela da Wikipédia}}, para
+# epocas.epocas() (módulo comum); vão no nomes_fonte como "epoca:<nome>:<faixa>"
+NOME_TABELA: dict[str, dict[str, str]] = defaultdict(dict)
+# nomes da tabela que a regra comum toma por época e não são (a conferência à mão): {exibição: [nomes]}; a sigla por
+# extenso ("Budapesti AK" é o BAK, "FTC" é o Ferencváros) e o nome de hoje mais longo que o de exibição ("Debreceni VSC")
+EPOCAS_IGNORAR: dict[str, list[str]] = {
+    "BAK": ["Budapesti AK"], "BTC": ["Budapesti TC"], "MAFC": ["Műegyetemi AFC"], "MÚE": ["Magyar Úszó Egylet"],
+    "VAC": ["Vívó és Atlétikai Club"], "Ferencváros": ["FTC"], "Zalaegerszeg": ["ZTE"], "Debrecen": ["Debreceni VSC"],
+    "Diósgyőr": ["Diósgyőri VTK"], "Kaposvár": ["Kaposvári Rákóczi"], "Komló": ["Komlói Bányász SK"],
+    "PVSK": ["Pécsi Vasutas SK"], "REAC": ["Rákospalota"], "Salgótarján": ["Salgótarjáni BTC"],
+    "Szegedi VSE": ["Szegedi Tisza Vasutas SE"], "MÁVAG": ["MÁV Gépgyári SK"], "Békéscsaba": ["Békéscsabai Előre"],
 }
 # temporada seguinte fora do escopo (1944 e 1956, abandonadas): quem caiu, pela marca do magyarfutball (HUN1-021)
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {
@@ -487,8 +513,9 @@ def carregar_ogol(t: str) -> list[dict]:
         d_rs = min(validas)[1] if validas else j["data"]
         if d_rs != j["data"]:
             j["data_rs"] = d_rs
-    # D-228: rodada de vários dias na RSSSF ("[Nov 15,16]"), sem o dia de cada jogo: fica o dia do ogol; se ele cair fora
-    # do intervalo, a observação diz
+    # D-228 / D-245: rodada de vários dias na RSSSF ("[Nov 15,16]"), sem o dia de cada jogo: fica o dia do ogol, com "data
+    # entre ... (a página dá só o intervalo; dia do ogol)" (D-245, módulo comum intervalos.py); se ele cair fora do
+    # intervalo, fica o do ogol e a observação diz
     ivs = intervalos_rsssf(t)
     for j in res:
         if not j["data"] or j["gm"] is None:
@@ -497,7 +524,10 @@ def carregar_ogol(t: str) -> list[dict]:
         if len(cand) != 1:
             continue
         j["intervalo_rs"] = d1, d2 = cand[0][4]
-        if not d1 <= j["data"] <= d2:
+        if d1 <= j["data"] <= d2:
+            ivd = {"tipo": "intervalo", "ini": d1, "fim": d2, "dias": [d1, d2], "incerto": False}
+            j["obs"] = "; ".join(x for x in (j["obs"], intervalos.decidir(ivd, dia_fonte=j["data"], fonte="ogol")[1]) if x)
+        else:
             j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF "
                                                        f"({data_entre(d1, d2)}); fica a do ogol") if x)
     return res
@@ -613,11 +643,8 @@ MESES = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov
 
 def data_entre(d1: str, d2: str) -> str:
     """D-228: "data entre 20 e 21/05", ou "data entre 30/11 e 01/12" quando o intervalo atravessa o mês (e com o ano, se
-    atravessar o ano)."""
-    a, b = date.fromisoformat(d1), date.fromisoformat(d2)
-    if a.year != b.year:
-        return f"data entre {a:%d/%m/%Y} e {b:%d/%m/%Y}"
-    return f"data entre {a:%d} e {b:%d/%m}" if a.month == b.month else f"data entre {a:%d/%m} e {b:%d/%m}"
+    atravessar o ano): o texto do módulo comum (intervalos.dias_intervalo; o dia do mesmo mês sem o zero, "9 e 10/08")."""
+    return f"data entre {intervalos.dias_intervalo(d1, d2)}"
 
 
 # D-228: cabeçalho de rodada de vários dias ("[Nov 15,16]", "[Mar 24-25]", "[Oct 31, Nov 1]", "[Aug 30-Sep 1]")
@@ -1662,7 +1689,9 @@ def main() -> None:
             if iv:
                 fora_iv = sum(1 for j in iv if not j["intervalo_rs"][0] <= j["data"] <= j["intervalo_rs"][1])
                 ocorr[t].append(f"{len(iv)} jogos de rodadas de vários dias na RSSSF (\"[Nov 15,16]\"), sem o dia de cada "
-                                f"jogo: fica o dia do ogol (D-228); {fora_iv} fora do intervalo")
+                                f"jogo: fica o dia do ogol, com \"data entre ... (a página dá só o intervalo; dia do ogol)\" "
+                                f"(D-245); {fora_iv} fora do intervalo")
+                N_D228["dia do ogol"] += len(iv) - fora_iv
             for x in fd.get(t, []):
                 cand = [j for j in jogos if (j["m"], j["v"]) == (x["m"], x["v"]) and j["data"] == x["data"]
                         and j["fonte"] == "ogol" and not j["especial"] and (j["gm"], j["gv"]) != (x["gm"], x["gv"])]
@@ -1807,6 +1836,7 @@ def main() -> None:
             tb = e["tb"]
             for x in tb["ativos"]:
                 nomes[x["clube"]][f"wikipedia:{x['nome']}"].add(t)
+                NOME_TABELA[x["clube"]].setdefault(t, x["nome"])
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
                     if t in BONUS and x["ajuste"] > 0:
@@ -1988,6 +2018,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
@@ -2186,10 +2218,14 @@ def main() -> None:
 
     if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
         raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
+    EPOCAS = epocas.epocas(NOME_TABELA, exibicao=clubes.exibicao,
+                           cidades=lambda c: [clubes.CLUBES[c][0]] if c in clubes.CLUBES else [],
+                           ordem=TEMPORADAS_ORDEM.get, ignorar=EPOCAS_IGNORAR)
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
-                                  "nomes_fonte": "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))})
+                                  "nomes_fonte": "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
+                                                          + epocas.nomes_fonte(EPOCAS.get(clubes.exibicao(c), [])))})
     tab["paises"] = [{"codigo": "HUN", "nome": "Hungria", "confederacao": "UEFA"},
                      {"codigo": "ROU", "nome": "Romênia", "confederacao": "UEFA"},
                      {"codigo": "SRB", "nome": "Sérvia", "confederacao": "UEFA"},
@@ -2224,7 +2260,8 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Datas (D-228):** {N_D228['com a nota']} jogos sem data (da matriz da Wikipédia) estão sob um intervalo de datas "
         f"na página da temporada na RSSSF (\"[Sep 26,27]\") e levam \"data entre ... (a página dá só o intervalo)\" na "
         f"observação; {N_D228['sem par no pacote'] + N_D228['sem nome no cadastro']} não casam. Nos jogos com data (do ogol), "
-        f"fica o dia do ogol, com aviso se cair fora do intervalo.", "",
+        f"fica o dia do ogol (D-245, 26/12/2026): {N_D228['dia do ogol']} dentro do intervalo, com \"data entre ... (a página "
+        f"dá só o intervalo; dia do ogol)\" na observação, e os de fora do intervalo com aviso.", "",
         "**Fontes:**",
         "- Wikipédia (en): matriz de resultados de cada temporada (base dos jogos até 1999/00 e em 2000/01 e 2001/02, cujas "
         "fases o ogol não separa), tabelas (ordem oficial, punições) e confrontos de colocação de 1970;",
@@ -2277,7 +2314,8 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- Nas fontes sem link (ogol, RSSSF), o nome pelos padrões do cadastro (`PADROES`), com os nomes de época da RSSSF "
         "(\"Bp.Kinizsi\" = Ferencváros, \"Bp.Dózsa\" = Újpest, \"KAC\" = Kispest = Honvéd, \"Bástya\" = Szegedi AK até 1931 "
         "e \"Bp.Bástya\" = MTK em 1951-1952).",
-        "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.", "",
+        "- Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.",
+        "- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira `epoca:<nome>:<faixa>` no `nomes_fonte` quando traz palavra nova ou não tem a palavra principal do nome de hoje (regra comum, `coleta/comum-europa/epocas.py`); a sigla por extenso (\"Budapesti AK\" do BAK, \"FTC\") e o nome de hoje mais longo que o de exibição ficam de fora (EPOCAS_IGNORAR).", "",
         "## O que não deu para coletar", "",
         "- **Autores dos gols e cartões:** a ESPN e o football-data não têm a liga; só a ficha de cada jogo no ogol.",
         "- **Datas antes de 2000/01:** o ogol não tem os jogos (a página da edição vem vazia); a RSSSF e a Wikipédia só têm "

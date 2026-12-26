@@ -676,6 +676,9 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - IFK Mariehamn x VPS (2014-04-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - HJK x RoPS (2014-10-26): fica 3-0 pela matriz da Wikipédia (igual ao football-data); o ogol dá 0-3, que fecha pior com as tabelas
 - RSSSF — HJK x RoPS: ogol 3-0, RSSSF 0-3
+- MyPa não está na temporada seguinte, mas não caiu: 8º, fora da zona de queda (a RSSSF, fin2014.html, risca a linha depois do 11º): ficou sem a licença para 2015 por problemas financeiros (RSSSF: "MyPa-47 and Honka were refused licenses for 2015 for financial reasons")
+- Honka não está na temporada seguinte, mas não caiu: 11º, fora da zona de queda (a RSSSF, fin2014.html, risca a linha depois do 11º): ficou sem a licença para 2015 por problemas financeiros (RSSSF: "MyPa-47 and Honka were refused licenses for 2015 for financial reasons")
+- rebaixados (TPS) diferentes da marca da Wikipédia (Honka, MyPa, TPS)
 - hora pela ordem da PE-57 (duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data, depois o ogol), diferente da do ogol em 2 jogos: SJK x TPS (2014-09-21): 16:00, do football-data; o ogol dá 18:30; HJK x RoPS (2014-10-26): 14:00, do football-data; o ogol dá 15:00
 
 ### 2015
@@ -755,6 +758,8 @@ Gerado por `python coleta/fin-1/importar.py`. Pacote em `data/coleta/fin-1/pacot
 - football-data — Honka x AC Oulu (2023-10-28): ogol 4-1, football-data 5-0
 - football-data — Honka x VPS (2023-11-01): ogol 1-0, 0-3, football-data 0-1
 - football-data — VPS x Honka (2023-11-05): ogol 0-0, football-data 1-0
+- Honka não está na temporada seguinte, mas não caiu: 5º, no grupo do título: ficou sem a licença da 1ª divisão para 2024 e foi para a 4ª divisão (RSSSF, fin2023.html: "Honka were denied a first level license for the 2024 season ... they therefore were relegated to the fourth level"; Wikipédia, 2024 Veikkausliiga: "Honka were demoted due to bankruptcy"); a vaga ficou com o Gnistan
+- rebaixados (KTP) diferentes da marca da Wikipédia (Honka, KTP)
 - artilheiro: a lista do transfermarkt é só da 1ª fase (fica fora do voto): Bojan Radulović 15
 
 ### 2024

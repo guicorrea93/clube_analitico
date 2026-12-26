@@ -4,8 +4,9 @@ Chave: o nome de exibição no painel, o nome do artigo da Wikipédia sem a sigl
 refundados ("Zimbru Chișinău", "Sheriff Tiraspol", "Tiligul-Tiras Tiraspol", artigo CS Tiligul-Tiras Tiraspol; "Spartanii
 Sportul", artigo CSF Spartanii Sportul). Ficam com a sigla os clubes cujo nome é o da cidade (FC Bălți, FC Tiraspol, FC
 Tighina, FC Ungheni, FC Florești, FC Costuleni), como o OFK Beograd do srb-1. O Rapid Ghidighici de 2005 a 2008 (artigo
-"FC Rapid Ghidighici (2005–2008)", o Steaua/CSCA-Steaua Chișinău) fica com os anos, para não se confundir com o FC Rapid
-Ghidighici (o CSCA-Rapid), que é outro artigo. País: MDA para todos, também os da Transnístria (Sheriff, Tiligul-Tiras,
+"FC Rapid Ghidighici (2005–2008)", o "Rapid" que desistiu em 2007/08, com os jogos anulados) fica com os anos, para não se
+confundir com o FC Rapid Ghidighici (o clube do exército de 1950: SKA/Victoria Cahul, Steaua, CSCA-Steaua e CSCA-Rapid
+Chișinău, Rapid Ghidighici), que é outro artigo. País: MDA para todos, também os da Transnístria (Sheriff, Tiligul-Tiras,
 FC Tiraspol, Dinamo-Auto, Iskra-Stal, FC Tighina, Happy End, Energhetic), como o escopo aprovado em 23/12/2026, com a
 observação (OBSERVACAO).
 
@@ -13,10 +14,16 @@ Identidade (Guilherme, 23/12/2026, identidade 1): um clube por artigo da Wikipé
 redirecionamentos (consulta de 23/12/2026): o Constructorul Chișinău (campeão de 1996/97) com o FC Tiraspol ("FC
 Constructorul Chișinău" vai para FC Tiraspol: o clube mudou-se para Tiraspol em 2001/02); o Olimpia, o Zaria e o CSF Bălți
 com o FC Bălți; o Dinamo Bender com o FC Tighina; o CSCA-Rapid Chișinău com o FC Rapid Ghidighici; o Amocom e o Sportul
-Chișinău com o Unisport-Auto; o Cristalul Fălești com o Spicul Fălești; o Codru Călărași com o ULIM Chișinău; o FC Prut
+Chișinău com o Unisport-Auto; o Cristalul Fălești com o Spicul Fălești; o FC Prut
 (1992) com o Prut Leova; o Viitorul Orhei com o Milsami; o FC Hîncești (2001/02 e 2002/03) com o Petrocub Hîncești; o
 Agro Chișinău com o Agro-Goliador; o FC Politehnica Chișinău com o Politehnica UTM; o CF Gagauziya (2010/11) com o Univer
 Comrat; o FC Saxan com o FC Saksan; o Dacia Chișinău e o Dacia Buiucani são artigos diferentes.
+
+Revisão de 26/12/2026: o Steaua Chișinău de 2004/05 vai para o FC Rapid Ghidighici, o clube de 1950 (D-242, MDA1-002: a
+Wikipédia ru, "Рапид (Гидигич, 1950)", tem "2003—2005 — «Стяуа» (Кишинёв)", e o Rapid de 2005 só foi fundado em 2005; o
+redirecionamento da en "Steaua Chișinău" -> "FC Rapid Ghidighici (2005–2008)" é que está errado). O Codru Călărași (1992/93
+a 1996/97), que a en redireciona para o ULIM Chișinău, nome que o clube nunca usou na liga, fica no cadastro com o nome e a
+cidade da época (MDA1-003; avisos-do-painel.md, seção 4).
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF escreve "Zimbrul",
 "Constructorul Chis.", "Dinamo Codru Chis.", "Tricon Cahul", "Bugiac", "Victoria", "Haiduc-Sporting", "Serif", "CSCA-Rapid", "Sf. Gheorghe").
@@ -47,7 +54,7 @@ CLUBES: dict[str, list] = {
     "Spicul Chișcăreni": ["Chișcăreni", "MDA"], "Spicul Fălești": ["Fălești", "MDA"],
     "Spumante Cricova": ["Cricova", "MDA"], "Stimold-MIF Chișinău": ["Chișinău", "MDA"],
     "Tiligul-Tiras Tiraspol": ["Tiraspol", "MDA"], "Torentul Chișinău": ["Chișinău", "MDA"],
-    "ULIM Chișinău": ["Chișinău", "MDA"], "Unisport-Auto Chișinău": ["Chișinău", "MDA"],
+    "Codru Călărași": ["Călărași", "MDA"], "Unisport-Auto Chișinău": ["Chișinău", "MDA"],
     "Univer Comrat": ["Comrat", "MDA"], "Universul Ciuciuleni": ["Ciuciuleni", "MDA"],
     "Veris Chișinău": ["Chișinău", "MDA"], "Zimbru Chișinău": ["Chișinău", "MDA"],
     # (só em 2026/27, fora do escopo: para saber quem caiu em 2025/26; não vai para o pacote)
@@ -64,6 +71,13 @@ OBSERVACAO: dict[str, str] = {
     "Dinamo-Auto Tiraspol": _TRANS.format(c="Tiraspol (Ternovca)"), "Iskra-Stal": _TRANS.format(c="Rîbnița"),
     "FC Tighina": _TRANS.format(c="Bender (Tighina)"), "Happy End Camenca": _TRANS.format(c="Camenca"),
     "Energhetic Dubăsari": _TRANS.format(c="Dubăsari"),
+    "Rapid Ghidighici": ("o clube do exército de 1950 (Wikipédia ru, \"Рапид (футбольный клуб, Гидигич, 1950)\"): SKA e "
+                         "SKA-Victoria em Cahul (até 1998; Victoria Cahul na liga em 1996/97 e 1997/98), Steaua em Chișinău "
+                         "(2003-2005; na liga em 2004/05), CSCA-Steaua e CSCA-Rapid em Chișinău (2007-2011), Rapid em "
+                         "Ghidighici (2011-2014); o Steaua de 2004/05 aqui pela D-242 (o Rapid Ghidighici de 2005 a 2008 é "
+                         "outro clube, fundado em 2005)"),
+    "Codru Călărași": ("jogou a liga como Codru Călărași, de 1992/93 a 1996/97; a Wikipédia en redireciona o nome para o "
+                       "CS ULIM Chișinău, nome que o clube não usou na liga"),
 }
 
 # alvo do link da Wikipédia (como está nas tabelas e nas matrizes das temporadas) -> chave
@@ -98,7 +112,9 @@ LINKS = {
     "FC Prut": "Prut Leova", "FC Rapid Ghidighici": "Rapid Ghidighici", "CSCA-Rapid Chişinău": "Rapid Ghidighici",
     "CSCA-Rapid Chișinău": "Rapid Ghidighici", "CSCA–Rapid Chişinău": "Rapid Ghidighici",
     "CSCA–Rapid Chișinău": "Rapid Ghidighici", "FC Rapid Ghidighici (2005–2008)": "Rapid Ghidighici (2005–2008)",
-    "FC Rapid Ghidighici (2005–08)": "Rapid Ghidighici (2005–2008)", "Steaua Chișinău": "Rapid Ghidighici (2005–2008)",
+    "FC Rapid Ghidighici (2005–08)": "Rapid Ghidighici (2005–2008)",
+    # (D-242: o link "Steaua Chișinău" da tabela de 2004/05 redireciona para o Rapid de 2005; o Steaua é o clube de 1950)
+    "Steaua Chișinău": "Rapid Ghidighici",
     "FC Saksan": "Saksan", "FC Saxan": "Saksan", "FC Sfîntul Gheorghe": "Sfîntul Gheorghe",
     "FC Sfântul Gheorghe Suruceni": "Sfîntul Gheorghe", "FC Sheriff Tiraspol": "Sheriff Tiraspol",
     "FC Sinteza Căușeni": "Sinteza Căușeni", "Sinteza Căuşeni": "Sinteza Căușeni", "Sinteza Căușeni": "Sinteza Căușeni",
@@ -117,8 +133,8 @@ LINKS = {
     "FC Zimbru Chişinău": "Zimbru Chișinău", "Zimbru Chișinău": "Zimbru Chișinău", "Roma Bălți": "Roma Bălți",
     "Roma Bălţi": "Roma Bălți", "Speranța Nisporeni": "Speranța Nisporeni", "Speranţa Nisporeni": "Speranța Nisporeni",
     "Stimold-MIF Chișinău": "Stimold-MIF Chișinău", "Stimold MIF Chişinău": "Stimold-MIF Chișinău",
-    "Stimold MIF Chișinău": "Stimold-MIF Chișinău", "ULIM Chișinău": "ULIM Chișinău", "Codru Călăraşi": "ULIM Chișinău",
-    "Codru Călărași": "ULIM Chișinău",
+    "Stimold MIF Chișinău": "Stimold-MIF Chișinău", "ULIM Chișinău": "Codru Călărași", "Codru Călăraşi": "Codru Călărași",
+    "Codru Călărași": "Codru Călărași",
 }
 
 # código do ogol -> chave (preenchido pelos calendários; desde 2007/08)
@@ -152,7 +168,7 @@ PADROES: list[tuple[str, str]] = [
     (r"^(fc )?(constructorul leova|prut)( leova)?$", "Prut Leova"),
     (r"^(fc )?nistru( otaci| o)?$|^nistru (unisport|unusport)( otaci)?$", "Nistru Otaci"),
     (r"^(fc )?nistru( cioburciu| c| ciob)$", "Nistru Cioburciu"),
-    (r"^(fc )?(codru|codru ulim|ulim)( calarasi| chisinau)?$", "ULIM Chișinău"),
+    (r"^(fc )?(codru|codru ulim|ulim)( calarasi| chisinau)?$", "Codru Călărași"),
     (r"^(fc )?universul( ciuciuleni)?$", "Universul Ciuciuleni"),
     (r"^(fc )?(tricon|cahul|cahul 2005)( cahul)?$", "Cahul-2005"),
     # (o Victoria Cahul de 1996/97 e 1997/98: as temporadas ligam a "CSCA-Rapid Chișinău", que vai para o FC Rapid Ghidighici)
@@ -176,7 +192,7 @@ PADROES: list[tuple[str, str]] = [
     (r"^(fc )?(dacia)( chisinau)?$", "Dacia Chișinău"),
     (r"^(fc )?(dacia buiucani|dacia buiuc|dacia bui)( chisinau)?$", "Dacia Buiucani"),
     (r"^(fc )?(politehnica|politechnica|politehnica utm)( chisinau)?$", "Politehnica UTM Chișinău"),
-    (r"^(fc )?(steaua|csca steaua)( chisinau)?$", "Rapid Ghidighici (2005–2008)"),
+    (r"^(fc )?(steaua|csca steaua)( chisinau)?$", "Rapid Ghidighici"),   # (D-242)
     (r"^(fc )?(csca rapid|rapid|csca)( chisinau| ghidighici)?$", "Rapid Ghidighici"),
     (r"^(fc )?(iskra stal|iskra|iscra stali|iscra stal)( ribnita)?$", "Iskra-Stal"),
     (r"^(fc )?(academia|academica|academia utm)( chisinau)?$", "Academia Chișinău"),
@@ -200,10 +216,10 @@ FAMILIAS: list[list[str]] = []
 
 
 def por_temporada(c: str | None, t: str | None) -> str | None:
-    """O "Codru" das fontes sem link: o Codru Călărași (ULIM) até 2000/01, o Codru Lozova desde 2019; o "Speranța": a de
+    """O "Codru" das fontes sem link: o Codru Călărași até 2000/01, o Codru Lozova desde 2019; o "Speranța": a de
     Nisporeni, menos em 2012/13 e 2013/14 (a de Crihana Veche)."""
-    if c in ("ULIM Chișinău", "Codru Lozova") and t:
-        return "ULIM Chișinău" if int(t[:4]) < 2010 else "Codru Lozova"
+    if c in ("Codru Călărași", "Codru Lozova") and t:
+        return "Codru Călărași" if int(t[:4]) < 2010 else "Codru Lozova"
     if c in ("Speranța Nisporeni", "Speranța Crihana Veche") and t:
         return "Speranța Crihana Veche" if t in ("2012/13", "2013/14") else "Speranța Nisporeni"
     return c

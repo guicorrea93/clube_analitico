@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 2999 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2669 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 3060 | 70% | 0% | 40% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 2378 | 100% | 56% | 99% | 40% | 0% | 0% | 0% | 35% | 1.9 |
+| 2000s | 2378 | 100% | 57% | 99% | 40% | 0% | 0% | 0% | 35% | 1.9 |
 | 2010s | 2617 | 100% | 98% | 95% | 95% | 19% | 0% | 27% | 54% | 3.1 |
 | 2020s | 1432 | 100% | 100% | 80% | 100% | 75% | 0% | 100% | 99% | 5.2 |
 
@@ -312,6 +312,13 @@ Registradas em `coleta/gre-1/importar.py`; cada uma também aparece no relatóri
 
 - **2004/05 · Chalkidona:** fundiu-se com o Atromitos em 2005 (a caixa da Wikipédia lista como rebaixados só Aris, Ergotelis e Kerkyra)
 
+### Rebaixamentos fora de campo (observação na classificação) (`ADMINISTRATIVOS`)
+
+- **1979/80 · Iraklis:** rebaixado fora de campo: culpado de tentar subornar o Filotas Pellios antes da semifinal da Copa da Grécia (nota da tabela da Wikipédia)
+- **2010/11 · Iraklis:** posto em último pela comissão disciplinar (documentos falsos na janela de inverno) e sem a licença para 2011/12 por dívidas: rebaixado para a Football League (Wikipédia)
+- **2010/11 · Kavala:** rebaixado fora de campo pelo escândalo de manipulação de resultados (Koriopolis): a licença profissional foi cassada em 23/08/2011 (Wikipédia)
+- **2010/11 · Olympiacos Volos:** rebaixado fora de campo pelo escândalo de manipulação de resultados (Koriopolis): a licença profissional foi cassada em 23/08/2011 (Wikipédia)
+
 ### Células da matriz da RSSSF com nota (placar dado na nota) (`NOTAS_MATRIZ`)
 
 - **1969/70 · 1:** [2, 0, awd] 0-0 em campo; vitória dada ao Aris porque o Panachaiki tentou combinar o resultado (RSSSF)
@@ -359,7 +366,7 @@ Registradas em `coleta/gre-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols e cartões: só com a ESPN (2006/07+), que quase não tem lances de 2011/12 a 2014/15; antes, só as fichas dos jogos-desempate da Wikipédia.
 - Jogos de acesso e rebaixamento contra clubes da 2ª divisão ficam de fora (1959/60, 1967/68, 1968/69, 2000/01 a 2003/04, 2013/14, 2018/19 a 2021/22).
 - Play-off europeu de 2015/16: a tabela da Wikipédia dá 1 gol a menos a AEK (pró) e Panionios (contra) que os jogos do ogol; sem terceira fonte (a ESPN e o football-data não têm os play-offs), fica o ogol.
-- 1997/98 e 1999/00: fora dos intervalos da RSSSF, 125 jogos (49 e 76) ficam com o dia do ogol, que põe a rodada num dia só, embora o football-data e o engsoccerdata deem outro dia. É pendência, fora da D-228.
+- 1997/98 e 1999/00: fora dos intervalos da RSSSF, o ogol põe a rodada num dia só e o football-data dá outro dia. Em 1999/00, 58 jogos ficam com o dia da RSSSF e do football-data, que concordam (parecer de 26/12/2026, item 5). Os de 1997/98 (a página não dá datas) e os de 1999/00 sem a RSSSF a favor ficam com o dia do ogol.
 - A hora é a local de Atenas (PE-T1). Vem da ESPN (UTC) e do football-data (horário de Londres), convertidas. Quando as duas diferem, fica a que o ogol confirma e, sem isso, a da ESPN (PE-57, 8 jogos). A hora do ogol (horário de Brasília, convertida) só entra nos jogos sem as outras duas, e só nas temporadas em que ela bate com outra fonte de hora local em 95% ou mais, com 20 jogos conferidos no mínimo (PE-55, decisão do Guilherme de 25/12/2026). Nas temporadas sem ESPN e sem football-data, a conferência é feita com o calendário do transfermarkt (2004/05, 2005/06 e 2013/14). Foram 312 jogos com a hora do ogol pela PE-55. Em 2004/05 (74,5%, abaixo dos 95%), a hora do ogol entra jogo a jogo, só nos 158 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Seguem sem hora 140 jogos, porque o ogol não passa na conferência ou o transfermarkt dá outra hora (tabela no relatório).
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
@@ -369,7 +376,8 @@ Registradas em `coleta/gre-1/importar.py`; cada uma também aparece no relatóri
 - Identidade: Chalkidona em 2004/05 (o ogol põe no Atromitos, que absorveu o clube em 2005); Rodos x AE Rodos e AO Kerkyra x PAE Kerkyra separados como na Wikipédia; Megas Alexandros (1959/60) como Pierikos.
 - Desempates de posição que só estão nas notas da Wikipédia (1959/60 a 1966/67, 1973/74, 1982/83, 1983/84), sem data.
 - Decisão D-32 b (04/12/2026; GRE1-001): de 2007/08 a 2016/17, do 2º ao 5º pela tabela do play-off europeu, com os números da fase regular. 1932/33: AEK 1-2 Aris e Aris x AEK não disputado (as Wikipédias e as listas de campeões contra a RSSSF; GRE1-002). 2019/20: a punição de Xanthi e Panionios contada uma vez (GRE1-004).
-- D-228: os 335 jogos de 1998/99 e 1999/00 que a RSSSF põe sob um intervalo de datas ('Round 3 [Oct 2-4]') ficam com o dia exato do football-data, igual ao do engsoccerdata. Em 60 deles esse dia troca o do ogol, que põe a rodada num dia só; a observação guarda o dia do ogol. 4 caem fora do intervalo (adiados ou antecipados), com aviso. Nenhum ficou sem data.
+- D-228 e D-245 (26/12/2026): os 335 jogos de 1998/99 e 1999/00 que a RSSSF põe sob um intervalo de datas ('Round 3 [Oct 2-4]') ficam com o dia exato do football-data (igual ao do engsoccerdata), com a nota do módulo comum: 'data entre X e Y (a página dá só o intervalo; dia do football-data e do engsoccerdata)'. Em 58 deles esse dia troca o do ogol, que põe a rodada num dia só, e a nota guarda o dia do ogol. 4 caem fora do intervalo (adiados ou antecipados): o dia fica, com 'fora dele (fica: jogo adiado ou antecipado)'. Nenhum ficou sem data.
+- Parecer de 26/12/2026, item 5 (datas por duas fontes): onde a RSSSF dá a data própria do jogo e o football-data dá o mesmo dia, contra o ogol, fica o dia das duas, com 'data do football-data e da RSSSF; o ogol dá ... (a data da rodada)'. Fica o ogol quando a ESPN dá o dia dele. São 78 jogos: 58 de 1999/00 (10 deles o ogol punha em dez/2000), 3 de 2006/07, 6 de 2007/08, 7 de 2008/09, 2 de 2014/15 e 2 de 2023/24. O id do jogo segue a data de antes. Item 2: o play-off europeu (2007/08 a 2016/17) é exceção declarada da trava de ordem. Item 1: Iraklis 1979/80 (suborno) e 2010/11 (posto em último), Kavala e Olympiacos Volos 2010/11 (Koriopolis), rebaixados fora de campo com o motivo na observação.
 
 ## 10. Arquivos
 

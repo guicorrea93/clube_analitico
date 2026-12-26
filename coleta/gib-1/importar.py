@@ -34,6 +34,7 @@ import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import ogol_ficha  # noqa: E402
 import rsssf_gib  # noqa: E402
+import intervalos  # noqa: E402  (D-246: a nota padrão do dia incerto, 26/12/2026)
 import wiki_gre  # noqa: E402
 from edicoes import (ANTIGAS, DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, RAIZ, SEM_CAMPEAO, SO_RSSSF, SO_TABELA,  # noqa: E402
                      TEMPORADAS, WIKI, ano_fim, ano_inicio, nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
@@ -819,6 +820,8 @@ def casar_rsssf(t: str, etapas: list[dict], jogos: list[dict], pts, ocorr: list[
         j["_rs"] = r
         r["_j"] = j
         j["rodada"] = r["rodada"]
+        if not j["data"] and r["data"] and r.get("data_incerta"):   # (D-246: o dia com "?" da RSSSF)
+            j["_d246"] = True
         j["data"] = j["data"] or r["data"]
         j["fonte"] = "Wikipédia (matriz) + RSSSF"
         if r["nota"] and re.search(r"(?i)award", r["nota"]):
@@ -1633,6 +1636,8 @@ def liga_rsssf(t: str, W: dict, pts, ocorr: list[str]) -> dict:
         ocorr.append(f"rodadas: {RODADA_PELA_ORDEM[t]}")
     for j in jogos:
         r_ = j.pop("_r", None)
+        if r_ and r_.get("data_incerta") and j["data"] == r_["data"]:   # (D-246: o dia com "?" da RSSSF)
+            j["_d246"] = True
         if r_ and r_.get("intervalo"):   # (D-228: o intervalo de datas da rodada vai até a gravação das partidas)
             j["_iv"] = r_["intervalo"]
     ordem = None
@@ -3063,6 +3068,8 @@ def main() -> None:
                         N_D228["fora do intervalo"] += 1
                         obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá só o intervalo (entre {rsssf_gib.dias_intervalo(iv)}); "
                                                            "a data do ogol, que fica, cai fora dele") if x_)
+            if j.get("_d246") and j["data"]:   # D-246 (26/12/2026): "data incerta (a página: 19/04?)"
+                obs = "; ".join(x_ for x_ in (obs, intervalos.nota_d246(j["data"])) if x_)
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)

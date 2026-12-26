@@ -241,23 +241,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1945/46,6,Roma,14,4,3,7,16,22,11,0,,Wikipédia (ordem oficial),
 1945/46,7,Livorno,14,4,2,8,13,35,10,0,,Wikipédia (ordem oficial),
 1945/46,8,Bari,14,1,3,10,6,35,5,0,,Wikipédia (ordem oficial),
-1945/46,9,Brescia,26,12,6,8,38,33,30,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,10,Modena,26,8,10,8,24,22,26,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,11,Bologna,26,11,4,11,30,33,26,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,12,Fiorentina,20,10,3,7,32,16,23,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,13,Triestina,26,8,7,11,23,32,23,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,14,Andrea Doria,26,7,8,11,25,34,22,0,,calculada (campanha nos grupos),fundiu-se com a Sampierdarenese em 1946 e formou a Sampdoria
-1945/46,15,Atalanta,26,7,7,12,21,28,21,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,16,Vicenza,26,8,4,14,28,38,20,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,17,Genoa,26,6,7,13,21,46,19,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,18,Pescara,20,6,6,8,27,26,18,0,,calculada (campanha nos grupos),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
-1945/46,19,Lazio,20,6,5,9,19,19,17,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,20,Palermo FC,20,6,5,9,16,23,17,0,,calculada (campanha nos grupos),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
-1945/46,21,Venezia,26,4,9,13,19,37,17,0,,calculada (campanha nos grupos),não foi ao grupo final
-1945/46,22,Salernitana,20,5,4,11,20,32,14,0,,calculada (campanha nos grupos),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
-1945/46,23,Sampierdarenese,26,4,6,16,18,53,14,0,,calculada (campanha nos grupos),fundiu-se com a Andrea Doria em 1946 e formou a Sampdoria
-1945/46,24,Siena,20,2,9,9,13,36,13,0,,calculada (campanha nos grupos),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
-1945/46,25,Ancona,20,3,3,14,12,41,9,0,,calculada (campanha nos grupos),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
+1945/46,9,Brescia,26,12,6,8,38,33,30,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,10,Fiorentina,20,10,3,7,32,16,23,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,11,Modena,26,8,10,8,24,22,26,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,12,Bologna,26,11,4,11,30,33,26,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,13,Pescara,20,6,6,8,27,26,18,0,,calculada (campanha nos grupos; D-247: pontos por jogo),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
+1945/46,14,Triestina,26,8,7,11,23,32,23,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,15,Lazio,20,6,5,9,19,19,17,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,16,Palermo FC,20,6,5,9,16,23,17,0,,calculada (campanha nos grupos; D-247: pontos por jogo),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
+1945/46,17,Andrea Doria,26,7,8,11,25,34,22,0,,calculada (campanha nos grupos; D-247: pontos por jogo),fundiu-se com a Sampierdarenese em 1946 e formou a Sampdoria
+1945/46,18,Atalanta,26,7,7,12,21,28,21,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,19,Vicenza,26,8,4,14,28,38,20,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,20,Genoa,26,6,7,13,21,46,19,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,21,Salernitana,20,5,4,11,20,32,14,0,,calculada (campanha nos grupos; D-247: pontos por jogo),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
+1945/46,22,Venezia,26,4,9,13,19,37,17,0,,calculada (campanha nos grupos; D-247: pontos por jogo),não foi ao grupo final
+1945/46,23,Siena,20,2,9,9,13,36,13,0,,calculada (campanha nos grupos; D-247: pontos por jogo),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
+1945/46,24,Sampierdarenese,26,4,6,16,18,53,14,0,,calculada (campanha nos grupos; D-247: pontos por jogo),fundiu-se com a Andrea Doria em 1946 e formou a Sampdoria
+1945/46,25,Ancona,20,3,3,14,12,41,9,0,,calculada (campanha nos grupos; D-247: pontos por jogo),clube da Serie B no torneio misto do Centro-Sul; voltou à Serie B
 1946/47,1,Torino,38,28,7,3,104,35,63,0,campeao,Wikipédia (ordem oficial),
 1946/47,2,Juventus,38,22,9,7,83,38,53,0,,Wikipédia (ordem oficial),
 1946/47,3,Modena,38,21,9,8,45,24,51,0,,Wikipédia (ordem oficial),
@@ -277,7 +277,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1946/47,17,Fiorentina,38,10,12,16,46,69,32,0,,Wikipédia (ordem oficial),
 1946/47,18,Brescia,38,10,11,17,45,58,31,0,rebaixado,Wikipédia (ordem oficial),
 1946/47,19,Venezia,38,10,7,21,43,66,27,0,rebaixado,Wikipédia (ordem oficial),
-1946/47,20,Triestina,38,5,8,25,32,79,18,0,,Wikipédia (ordem oficial),
+1946/47,20,Triestina,38,5,8,25,32,79,18,0,,Wikipédia (ordem oficial),rebaixado em campo (20º) e readmitido por razões políticas (o Território Livre de Trieste)
 1947/48,1,Torino,40,29,7,4,125,33,65,0,campeao,Wikipédia (ordem oficial),
 1947/48,2,Milan,40,21,7,12,76,48,49,0,,Wikipédia (ordem oficial),
 1947/48,3,Juventus,40,19,11,10,74,48,49,0,,Wikipédia (ordem oficial),
@@ -416,7 +416,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1953/54,17,Palermo FC,34,9,8,17,37,59,26,0,rebaixado,Wikipédia (ordem oficial),
 1953/54,18,Legnano,34,6,13,15,44,58,25,0,rebaixado,Wikipédia (ordem oficial),
 1954/55,1,Milan,34,19,10,5,81,35,48,0,campeao,Wikipédia (ordem oficial),
-1954/55,2,Udinese,34,16,12,6,58,42,44,0,rebaixado,Wikipédia (ordem oficial),
+1954/55,2,Udinese,34,16,12,6,58,42,44,0,rebaixado,Wikipédia (ordem oficial),rebaixado pela FIGC por um caso de corrupção (terminou em 2º)
 1954/55,3,Roma,34,13,15,6,53,39,41,0,,Wikipédia (ordem oficial),
 1954/55,4,Bologna,34,15,10,9,56,47,40,0,,Wikipédia (ordem oficial),
 1954/55,5,Fiorentina,34,14,11,9,49,48,39,0,,Wikipédia (ordem oficial),
@@ -426,7 +426,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1954/55,9,Sampdoria,34,11,12,11,54,44,34,0,,Wikipédia (ordem oficial),
 1954/55,10,Torino,34,12,10,12,42,45,34,0,,Wikipédia (ordem oficial),
 1954/55,11,Genoa,34,9,13,12,34,44,31,0,,Wikipédia (ordem oficial),
-1954/55,12,Catania,34,10,10,14,38,47,30,0,rebaixado,Wikipédia (ordem oficial),
+1954/55,12,Catania,34,10,10,14,38,47,30,0,rebaixado,Wikipédia (ordem oficial),rebaixado pela FIGC por um caso de corrupção (terminou em 12º)
 1954/55,13,Lazio,34,11,8,15,41,52,30,0,,Wikipédia (ordem oficial),
 1954/55,14,Triestina,34,9,12,13,34,52,30,0,,Wikipédia (ordem oficial),
 1954/55,15,Atalanta,34,8,12,14,35,38,28,0,,Wikipédia (ordem oficial),

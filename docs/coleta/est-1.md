@@ -4,7 +4,7 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 **Edições:** 55, de 1921 a 2026: os 55 títulos "Republic of Estonia" da lista da RSSSF (estchamp.html): 19 do entreguerras (o mata-mata de 1921 a 1928, a liga de 1929 a 1936 e de outono-primavera de 1937/38 a 1939/40) e 36 desde 1992 (a primavera de 1992, outono-primavera de 1992/93 a 1997/98, o outono de transição de 1998 e a Meistriliiga de ano civil desde 1999). Ficam de fora 1941 e 1944 (não disputados), 1942 e 1943 (guerra), a liga da RSS da Estônia (1945-1991), os torneios de acesso e as barragens com a Esiliiga e 2027 (escopo A, Guilherme, 23/12/2026).
 
-**Total:** 5733 jogos (4723 com data, 4682 com rodada), 19489 gols (4495 com o autor), 61 clubes. Sem a ESPN e sem o football-data (não têm a liga estoniana): sem cartões.
+**Total:** 5733 jogos (4724 com data, 4682 com rodada), 19489 gols (4495 com o autor), 61 clubes. Sem a ESPN e sem o football-data (não têm a liga estoniana): sem cartões.
 
 **Fontes:**
 - Wikipédia em estoniano: os jogos do mata-mata de 1921 a 1928 ("1924. aasta Eesti jalgpalli meistrivõistluste 1. klass", pelo interlink do artigo em inglês), com a data, o estádio, o público, o árbitro e os autores dos gols (`coleta/est-1/wiki_et.py`); em 1928, só a final do Liiduklass;
@@ -226,8 +226,8 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 ### 1997/98
 
-- D-228: 22 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
-- RSSSF rodada a rodada: 83 de 86 jogos da matriz com a rodada (49 com a data); 3 jogos da RSSSF sem par na matriz (ex.: Lelle 2-1 Jõhvi, rodada 6)
+- D-228: 25 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
+- RSSSF rodada a rodada: 83 de 86 jogos da matriz com a rodada (50 com a data); 3 jogos da RSSSF sem par na matriz (ex.: Lelle 2-1 Jõhvi, rodada 6)
 - tabela da Wikipédia x jogos — Lantana Tallinn tabela [10, 4, 3, 3, 13, 9, 25] jogos [10, 4, 3, 3, 17, 17, 25] (a tabela da RSSSF fecha com os jogos)
 
 ### 1998
@@ -427,6 +427,8 @@ Gerado por `python coleta/est-1/importar.py`. Pacote em `data/coleta/est-1/pacot
 
 - Narva Trans x Flora (Tallinn) (2022-09-17): fica 0-4 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 0-3, que fecha pior com as tabelas
 - Tartu Tammeka x Tallinna Legion (2022-08-27): fica 2-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-4, que fecha pior com as tabelas
+- Tallinna Legion não está na temporada seguinte, mas não caiu: 9º, ganhou a barragem (Elva 0-3 Legion), mas desistiu antes de 2023, o que manteve o Vaprus na liga (RSSSF, est2022.html: "as Legion withdrew before the 2023 season, Vaprus were reprieved from relegation")
+- rebaixados (—) diferentes da marca da Wikipédia (Tallinna Legion)
 
 ### 2023
 

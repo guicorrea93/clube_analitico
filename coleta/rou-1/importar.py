@@ -36,6 +36,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 import clubes_rou as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_rou  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -132,14 +133,19 @@ ORDEM_FASES = {"Liga": 0, "Fase regular": 0, "Primeira fase": 0, "Grupo do títu
 CORRIGE_OGOL: dict[str, tuple] = {
     "8656639": ("2022-03-21", 1, 0, "o ogol dá 01/04/2023 (o jogo do play-out de 2022/23); data do football-data"),
 }
-# D-228 (Guilherme, 25/12/2026): rodada da RSSSF com intervalo de datas e o jogo com a data exata do ogol fora dele: fica
-# a do ogol, com a observação (como o cze-1, RC5-129). As páginas de temporada da RSSSF (roem99.html em diante) não são
-# lidas pelo importador; a conferência (25/12/2026) achou na liga só dois cabeçalhos de intervalo, ambos em roem99.html
-# (1998/99): "Round 6 [Sep 12,13]" e "Round 22 [Apr 2-4]", com 18 jogos, todos com a data do ogol; 17 caem dentro do
-# intervalo e este, fora. Os outros intervalos das páginas são da copa e da 2ª divisão. id do ogol -> observação
+# D-228 e D-245 (Guilherme, 25 e 26/12/2026): rodada da RSSSF com intervalo de datas. As páginas de temporada da RSSSF
+# (roem99.html em diante) não são lidas pelo importador; a conferência (25/12/2026) achou na liga só dois cabeçalhos de
+# intervalo, ambos em roem99.html (1998/99): "Round 6 [Sep 12,13]" e "Round 22 [Apr 2-4]", com 18 jogos, todos com a data
+# do ogol, que dá dias diferentes nas duas rodadas (não põe a rodada num dia só). Pela D-245, os 17 que caem dentro do
+# intervalo ficam com o dia do ogol e a nota "data entre ... (a página dá só o intervalo; dia do ogol)"; o que cai fora
+# (FORA_DO_INTERVALO) fica com a data do ogol, sem 3ª fonte, e a nota. (temporada, rodada) -> (1º dia, último dia)
+INTERVALOS_RSSSF: dict[tuple[str, int], tuple[str, str]] = {
+    ("1998/99", 6): ("1998-09-12", "1998-09-13"),
+    ("1998/99", 22): ("1999-04-02", "1999-04-04"),
+}
+# id do ogol -> observação (o texto da D-228 do módulo comum intervalos.py, com o dia do ogol)
 FORA_DO_INTERVALO: dict[str, str] = {
-    "8466836": "data do ogol (11/09/1998) fora do intervalo da RSSSF, que dá a 6ª rodada entre 12 e 13/09 (a página dá só "
-               "o intervalo); sem 3ª fonte, fica a do ogol",
+    "8466836": "data entre 12 e 13/09 (a página dá só o intervalo); o ogol dá 11/09/1998, fora dele, e fica (sem 3ª fonte)",
 }
 # mando e placar do ogol trocados, sem a matriz da Wikipédia na temporada: id -> (mandante, visitante, gols, gols, motivo)
 CORRIGE_MANDO: dict[str, tuple] = {}
@@ -195,6 +201,24 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("2002/03", "Astra Giurgiu"): ("fundiu-se com o Petrolul Ploiești, campeão da Divizia B, que vendeu a vaga de acesso ao "
                                    "Oțelul Galați (Wikipédia, 2002/03 e 2003/04)"),
     ("2021/22", "Academica Clinceni"): _DESISTIU, ("2021/22", "Gaz Metan Mediaș"): _DESISTIU,
+    # item 1 do parecer da revisão de 26/12/2026 (D-18: só a zona de queda e o play-off perdido são rebaixamento): saídas
+    # da liga fora da zona, por licença negada, desistência, dissolução ou fusão, e as sem motivo nas fontes
+    ("1953", "CA Câmpulung Moldovenesc"): "dissolvido no verão de 1953, depois do 1º turno (Wikipédia: \"CA Câmpulung Moldovenesc was disbanded in the summer of 1953, after the first part of the season\")",
+    ("2005/06", "Sportul Studențesc"): "impedido de jogar 2006/07 por não cumprir os requisitos da licença, 4º colocado; o Pandurii, 15º, ficou na Liga I (Wikipédia: \"was denied the right to participate ... because it failed to meet the licensing requirements\")",
+    ("2009/10", "Internațional Curtea de Argeș"): "licença negada para 2010/11, 12º colocado; o Pandurii, o melhor dos rebaixados, ficou (Wikipédia: \"Internațional were denied a licence for the 2010–11 season\")",
+    ("2010/11", "Politehnica Timișoara"): "licença negada para 2011/12 pelas dívidas, 2º colocado (Wikipédia: \"Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt\")",
+    ("2010/11", "Gloria Bistrița"): "licença negada para 2011/12 pelas dívidas, 14º colocado, fora da zona (Wikipédia: \"Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt\")",
+    ("2012/13", "Rapid București"): "licença negada para 2013/14, 8º colocado; o Concordia Chiajna, 15º, ficou (Wikipédia: \"Rapid did not obtain a licence for the 2013–14 season, therefore Concordia Chiajna were spared from relegation\")",
+    ("2013/14", "FC Vaslui"): "licença negada para 2014/15 por razões financeiras, 6º colocado (Wikipédia: \"Vaslui did not receive a license for financial reasons\")",
+}
+# D-18 d (item 1 do parecer da revisão de 26/12/2026): o clube da zona de queda que ficou na liga, sem a marca, com
+# "rebaixado em campo, readmitido: <motivo>" na observação: (temporada, clube) -> motivo
+READMITIDOS: dict[tuple, str] = {
+    ("2005/06", "Pandurii Târgu Jiu"): "ficou na Liga I porque o Sportul Studențesc não teve a licença (Wikipédia: \"Pandurii Lignitul Târgu Jiu (15th place) was spared from relegation\")",
+    ("2008/09", "Gaz Metan Mediaș"): "ficou na Liga I como o melhor dos rebaixados, porque o Argeș Pitești foi rebaixado por suborno de árbitros (Wikipédia: \"Gaz Metan as best-placed relegated team were therefore spared from relegation\")",
+    ("2009/10", "Pandurii Târgu Jiu"): "ficou na Liga I como o melhor dos rebaixados, porque o Internațional não teve a licença (Wikipédia: \"Pandurii Târgu Jiu as the best-placed relegated team were therefore spared from relegation\")",
+    ("2010/11", "Sportul Studențesc"): "ficou na Liga I, o único dos rebaixados com a licença (Wikipédia: \"Sportul Studențesc as the only team from the relegated sides holding a Liga I licence were hence spared from relegation\")",
+    ("2012/13", "Concordia Chiajna"): "ficou na Liga I porque o Rapid não teve a licença (Wikipédia: \"therefore Concordia Chiajna were spared from relegation\")",
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 PUBLICADOS_CONFIRMADOS: dict[str, tuple[set, str]] = {}
@@ -1855,6 +1879,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS and c not in rebaixados:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
@@ -1914,6 +1940,12 @@ def main() -> None:
             obs = j["obs"]
             if str(j.get("fonte_id") or "").removeprefix("ogol:") in FORA_DO_INTERVALO:
                 obs = "; ".join(x_ for x_ in (obs, FORA_DO_INTERVALO[str(j["fonte_id"]).removeprefix("ogol:")]) if x_)
+            elif (t, j["rodada"]) in INTERVALOS_RSSSF and j["data"]:   # D-245: o dia do ogol dentro do intervalo
+                a_, b_ = INTERVALOS_RSSSF[(t, j["rodada"])]
+                iv_ = {"tipo": "intervalo", "ini": a_, "fim": b_, "dias": [a_, b_], "incerto": False}
+                d_, nota_ = intervalos.decidir(iv_, j["data"], "ogol")
+                if d_:
+                    obs = "; ".join(x_ for x_ in (obs, nota_) if x_)
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)

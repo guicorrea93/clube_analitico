@@ -3,10 +3,10 @@
 Chave: o nome de exibição no painel, o título do artigo da Wikipédia (en) sem a sigla (FC, PFC, FK, SC, JK) e sem o ano.
 Os clubes que já estão noutro cadastro ficam com a chave de lá: "CSKA Moscow", "Dynamo Moscow", "Spartak Moscow",
 "Lokomotiv Moscow", "Torpedo Moscow", "Zenit Saint Petersburg", "Krylia Sovetov Samara", "Rotor Volgograd", "Ural
-Yekaterinburg", "Volga Nizhny Novgorod", "Shinnik Yaroslavl", "Fakel Voronezh", "Kuban Krasnodar", "Spartak Vladikavkaz"
+Yekaterinburg", "Shinnik Yaroslavl", "Fakel Voronezh", "Kuban Krasnodar", "Spartak Vladikavkaz"
 (clubes_rus.py); "Dynamo Kyiv", "Shakhtar Donetsk", "Metalist Kharkiv", "Chornomorets Odesa", "Dnipro", "Zorya
 Luhansk", "Karpaty Lviv", "Tavriya Simferopol", "Metalurh Zaporizhzhia", "SC Odesa" (clubes_ukr.py); "Dinamo Tbilisi",
-"Torpedo Kutaisi", "Guria Lanchkhuti", "Locomotive Tbilisi", "Spartaki Tbilisi" (clubes_geo.py); "Dinamo Minsk"
+"Torpedo Kutaisi", "Guria Lanchkhuti", "Locomotive Tbilisi" (clubes_geo.py); "Dinamo Minsk"
 (clubes_blr.py); "Ararat Yerevan" (clubes_arm.py); "Neftçi Bakı", "Kəpəz" (clubes_aze.py); "Kairat" (clubes_kaz.py);
 "Zimbru Chișinău" (clubes_mda.py); "Žalgiris" (clubes_ltu.py); "Daugava Riga" (o clube soviético, à parte do "Daugava
 Rīga (2003)"; clubes_lva.py); "Tallinna Kalev" (clubes_est.py); "Pakhtakor" (coleta/uzb-1/clubes_uzb.py) e "Pamir
@@ -24,15 +24,23 @@ Zenit Leningrad"; em 1938 os dois jogaram a mesma temporada: o Stalinets é o Ze
 juntou a ele, fica à parte, "Zenit Leningrad", como os clubes da mesma época no mesmo artigo do lux-1); Krasnaya Zarya
 e Elektrik Leningrad (FC Elektrosila Leningrad, à parte do Zenit); Metallurg Moskva (FC Serp i Molot Moscow); Traktor
 e Torpedo Stalingrad (FC Rotor Volgograd); Krylya Sovetov e Zenit Kuibyshev (PFC Krylia Sovetov Samara; a RSSSF de
-1953: "Krylya Sovetov Kuibyshev changed name to Zenit"); SKVO e SKA Rostov-na-Donu (FC SKA Rostov-on-Don); UralMash Sverdlovsk (FC Ural Yekaterinburg); Torpedo Gorkiy (FC Torpedo NN Nizhny Novgorod); Volga
-Gorkiy (FC Volga Nizhny Novgorod); Trud Voronezh (FC Fakel Voronezh); Spartak Orjonikidze (FC Spartak Vladikavkaz);
+1953: "Krylya Sovetov Kuibyshev changed name to Zenit"); SKVO e SKA Rostov-na-Donu (FC SKA Rostov-on-Don); UralMash Sverdlovsk (FC Ural Yekaterinburg); Torpedo Gorkiy (FC Torpedo NN Nizhny Novgorod, exibição
+"Torpedo Nizhny Novgorod", URS1-007); Trud Voronezh (FC Fakel Voronezh); Spartak Orjonikidze (FC Spartak Vladikavkaz);
 Stakhanovets e Shakhtyor Stalino e Shakhtyor Donetsk (FC Shakhtar Donetsk); Avangard Kharkov e Metallist Kharkov (FC
 Metalist Kharkiv); Zarya Lugansk e Zarya Voroshilovgrad (FC Zorya Luhansk); Dnepr Dnepropetrovsk (FC Dnipro); SKA Odessa
 (SC Odesa); Dinamo, Spartak e Belarus Minsk (FC Dinamo Minsk); Dinamo e Spartak Yerevan e Ararat (FC Ararat Yerevan;
 o "Dinamo Yerevan" do arm-1 é outro clube, dos anos 1990); Neftyanik e Neftchi Baku (Neftçi PFK); Dinamo Kirovabad
 (Kəpəz); Temp Baku (Stroitel Baku); Burevestnik, Moldova e Nistru Kishinev (FC Zimbru Chișinău); Spartak e Žalgiris
-Vilnius (FK Žalgiris); Lokomotiv Tbilisi (FC Locomotive Tbilisi); Spartak Tbilisi (FC Spartaki Tbilisi); Kalev Tallinn
-(JK Tallinna Kalev). O Dinamo Leningrad (FC Dynamo Saint Petersburg) é à parte do Zenit.
+Vilnius (FK Žalgiris); Lokomotiv Tbilisi (FC Locomotive Tbilisi); Kalev Tallinn (JK Tallinna Kalev). O Dinamo Leningrad
+(FC Dynamo Saint Petersburg) é à parte do Zenit.
+
+Refundação = outro clube (D-230, Guilherme, 26/12/2026: a D-29 a vale mesmo quando a Wikipédia en tem um artigo só): o
+Volga de Gorky de 1964 (clube de 1963, dissolvido em 1984; o artigo en "FC Volga Nizhny Novgorod": "The team was disbanded
+in 1984. In 1998, a new club called FC Elektronika Nizhny Novgorod was founded") é "Volga Gorky", à parte do "Volga Nizhny
+Novgorod" do rus-1 (o clube de 1998); o Spartak Tbilisi de 1950 e 1951 (clube de 1946, dissolvido nos anos 1980; a
+Wikipédia ru: "основан 1946, 2002"; "1948—1980-е (расформирован)") é "Spartak Tbilisi (1946)", à parte do "Spartaki
+Tbilisi" do geo-1 (o clube refundado em 2002). O Dinamo Odessa de 1938 e 1939 fica à parte do Chornomorets (D-236 A: o
+Dinamo foi dissolvido em 1940; o artigo en "FC Dynamo Odesa" é próprio).
 
 Links vermelhos (sem artigo), com a chave pelo nome do link, como no est-1: "Admiralteyets Leningrad" (também
 "Admiralteets" e "Admiralteet" nos links: um clube só), "Trudovyye Rezervy Leningrad", "Burevestnik Moscow", "Pishchevik
@@ -64,7 +72,7 @@ CLUBES: dict[str, list] = {
     "Dynamo Rostov-on-Don": ["Rostov-on-Don", "RUS"], "SKA Rostov-on-Don": ["Rostov-on-Don", "RUS"],
     "VVS Moscow": ["Moscou", "RUS"], "VMS Moscow": ["Moscou", "RUS"], "MVO Moscow": ["Moscou", "RUS"],
     "ODO Sverdlovsk": ["Yekaterinburg", "RUS"], "Ural Yekaterinburg": ["Yekaterinburg", "RUS"],
-    "Torpedo NN Nizhny Novgorod": ["Nizhny Novgorod", "RUS"], "Volga Nizhny Novgorod": ["Nizhny Novgorod", "RUS"],
+    "Torpedo Nizhny Novgorod": ["Nizhny Novgorod", "RUS"], "Volga Gorky": ["Nizhny Novgorod", "RUS"],
     "Shinnik Yaroslavl": ["Yaroslavl", "RUS"], "Fakel Voronezh": ["Voronezh", "RUS"],
     "Kuban Krasnodar": ["Krasnodar", "RUS"], "Spartak Vladikavkaz": ["Vladikavkaz", "RUS"],
     # Ucrânia
@@ -76,7 +84,7 @@ CLUBES: dict[str, list] = {
     "Spartak Kharkiv": ["Kharkiv", "UKR"],
     # Geórgia
     "Dinamo Tbilisi": ["Tbilisi", "GEO"], "Torpedo Kutaisi": ["Kutaisi", "GEO"], "Guria Lanchkhuti": ["Lanchkhuti", "GEO"],
-    "Locomotive Tbilisi": ["Tbilisi", "GEO"], "Spartaki Tbilisi": ["Tbilisi", "GEO"],
+    "Locomotive Tbilisi": ["Tbilisi", "GEO"], "Spartak Tbilisi (1946)": ["Tbilisi", "GEO"],
     # Belarus, Armênia, Azerbaijão, Cazaquistão, Uzbequistão, Tajiquistão, Moldávia, Lituânia, Letônia, Estônia
     "Dinamo Minsk": ["Minsk", "BLR"], "Ararat Yerevan": ["Yerevan", "ARM"], "Neftçi Bakı": ["Baku", "AZE"],
     "Kəpəz": ["Ganja", "AZE"], "Stroitel Baku": ["Baku", "AZE"], "Kairat": ["Almaty", "KAZ"],
@@ -100,7 +108,9 @@ LINKS = {
     "FC Dynamo Rostov-on-Don": "Dynamo Rostov-on-Don", "FC SKA Rostov-on-Don": "SKA Rostov-on-Don",
     "VVS Moscow": "VVS Moscow", "VMS Moscow": "VMS Moscow", "ODO Sverdlovsk": "ODO Sverdlovsk",
     "FC Ural Yekaterinburg": "Ural Yekaterinburg", "FC Uralmash Sverdlovsk": "Ural Yekaterinburg",
-    "FC Torpedo NN Nizhny Novgorod": "Torpedo NN Nizhny Novgorod", "FC Volga Nizhny Novgorod": "Volga Nizhny Novgorod",
+    # (D-230: o link do Volga de 1964 e o do Spartak Tbilisi de 1950-1951 levam ao artigo do clube refundado; na urs-1, o
+    # clube soviético, com chave própria)
+    "FC Torpedo NN Nizhny Novgorod": "Torpedo Nizhny Novgorod", "FC Volga Nizhny Novgorod": "Volga Gorky",
     "FC Shinnik Yaroslavl": "Shinnik Yaroslavl", "FC Fakel Voronezh": "Fakel Voronezh",
     "FC Kuban Krasnodar": "Kuban Krasnodar", "FC Spartak Vladikavkaz": "Spartak Vladikavkaz",
     "FC Dynamo Kyiv": "Dynamo Kyiv", "FC Shakhtar Donetsk": "Shakhtar Donetsk", "FC Metalist Kharkiv": "Metalist Kharkiv",
@@ -110,7 +120,7 @@ LINKS = {
     "FC Lokomotyv Kharkiv": "Lokomotyv Kharkiv", "FC Lokomotyv Kyiv": "Lokomotyv Kyiv",
     "FC Silmash Kharkiv": "Silmash Kharkiv", "FC Spartak Kharkiv": "Spartak Kharkiv",
     "FC Dinamo Tbilisi": "Dinamo Tbilisi", "FC Torpedo Kutaisi": "Torpedo Kutaisi", "FC Guria Lanchkhuti": "Guria Lanchkhuti",
-    "FC Locomotive Tbilisi": "Locomotive Tbilisi", "FC Spartaki Tbilisi": "Spartaki Tbilisi",
+    "FC Locomotive Tbilisi": "Locomotive Tbilisi", "FC Spartaki Tbilisi": "Spartak Tbilisi (1946)",
     "FC Dinamo Minsk": "Dinamo Minsk", "FC Ararat Yerevan": "Ararat Yerevan", "Neftçi PFK": "Neftçi Bakı",
     "Kapaz PFK": "Kəpəz", "Stroitel Baku": "Stroitel Baku", "FC Kairat": "Kairat", "Pakhtakor FC": "Pakhtakor",
     "CSKA Pamir Dushanbe": "Pamir Dushanbe", "FC Zimbru Chișinău": "Zimbru Chișinău", "FK Žalgiris": "Žalgiris",
@@ -134,8 +144,8 @@ ALIAS: dict[str, str] = {
     "ska rostov na donu": "SKA Rostov-on-Don", "vvs moskva": "VVS Moscow", "vms moskva": "VMS Moscow",
     # ("Kalinin": a Wikipédia de 1952, sem link)
     "mvo kalinin": "MVO Moscow", "mvo moskva": "MVO Moscow", "kalinin": "MVO Moscow", "odo sverdlovsk": "ODO Sverdlovsk",
-    "uralmash sverdlovsk": "Ural Yekaterinburg", "torpedo gorkiy": "Torpedo NN Nizhny Novgorod",
-    "volga gorkiy": "Volga Nizhny Novgorod", "shinnik yaroslavl": "Shinnik Yaroslavl", "trud voronezh": "Fakel Voronezh",
+    "uralmash sverdlovsk": "Ural Yekaterinburg", "torpedo gorkiy": "Torpedo Nizhny Novgorod",
+    "volga gorkiy": "Volga Gorky", "shinnik yaroslavl": "Shinnik Yaroslavl", "trud voronezh": "Fakel Voronezh",
     "fakel voronezh": "Fakel Voronezh", "kuban krasnodar": "Kuban Krasnodar", "spartak orjonikidze": "Spartak Vladikavkaz",
     "spartak vladikavkaz": "Spartak Vladikavkaz",
     "dinamo kiev": "Dynamo Kyiv", "dinamo kyiv": "Dynamo Kyiv", "stakhanovets stalino": "Shakhtar Donetsk",
@@ -146,7 +156,7 @@ ALIAS: dict[str, str] = {
     "dinamo odessa": "Dynamo Odesa", "lokomotiv kharkov": "Lokomotyv Kharkiv", "lokomotiv kiev": "Lokomotyv Kyiv",
     "selmash kharkov": "Silmash Kharkiv", "spartak kharkov": "Spartak Kharkiv",
     "dinamo tbilisi": "Dinamo Tbilisi", "torpedo kutaisi": "Torpedo Kutaisi", "guria lanchkhuti": "Guria Lanchkhuti",
-    "lokomotiv tbilisi": "Locomotive Tbilisi", "spartak tbilisi": "Spartaki Tbilisi",
+    "lokomotiv tbilisi": "Locomotive Tbilisi", "spartak tbilisi": "Spartak Tbilisi (1946)",
     "dinamo minsk": "Dinamo Minsk", "spartak minsk": "Dinamo Minsk", "belarus minsk": "Dinamo Minsk",
     "dinamo yerevan": "Ararat Yerevan", "spartak yerevan": "Ararat Yerevan", "ararat yerevan": "Ararat Yerevan",
     "neftyanik baku": "Neftçi Bakı", "neftchi baku": "Neftçi Bakı", "dinamo kirovabad": "Kəpəz", "temp baku": "Stroitel Baku",
@@ -213,3 +223,7 @@ def familia(chave: str) -> list[str]:
 
 def exibicao(chave_clube: str) -> str:
     return chave_clube
+
+
+def cidade(chave_clube: str) -> str | None:
+    return (CLUBES.get(chave_clube) or [None])[0]

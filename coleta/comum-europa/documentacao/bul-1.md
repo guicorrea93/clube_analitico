@@ -180,7 +180,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Spartak Varna: 1
 - Sportklub Sofia: 1
 
-**Rebaixamentos:** 192 no total; quem mais caiu: Spartak Varna (10), Dunav Ruse (9), Beroe Stara Zagora (9), Minyor Pernik (9), Marek Dupnitsa (8).
+**Rebaixamentos:** 185 no total; quem mais caiu: Spartak Varna (10), Dunav Ruse (9), Beroe Stara Zagora (9), Minyor Pernik (9), Spartak Pleven (8).
 
 **Punições em pontos:**
 
@@ -225,6 +225,13 @@ Registradas em `coleta/bul-1/importar.py`; cada uma também aparece no relatóri
 - **2005/06 · Pirin Blagoevgrad:** excluído depois de dois jogos por não acertar as dívidas e mandado à 3ª divisão regional, com os resultados anulados (Wikipédia; D-18: exclusão não é queda em campo)
 - **1966/67 · Spartak Plovdiv:** fundiu-se com o Botev Plovdiv e o Akademik Plovdiv no Trakia Plovdiv, que ficou com a vaga do Botev; o Maritsa Plovdiv subiu na vaga do Spartak (RSSSF)
 - **1967/68 · Spartak Sofia:** jogou o 1º turno de 1968/69 e fundiu-se com o Levski no Levski-Spartak no inverno; o Akademik Sofia ficou com os pontos dele (RSSSF; a tabela da Wikipédia de 1968/69 traz o Akademik)
+- **1981/82 · Marek Dupnitsa:** saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Beroe, Akademik Sofia")
+- **1983/84 · Volov Shumen:** saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Lokomotiv Plovdiv, Haskovo")
+- **1983/84 · Belasitsa Petrich:** saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: "relegated: Lokomotiv Plovdiv, Haskovo")
+- **2010/11 · Pirin 1922 Blagoevgrad:** licença profissional negada para 2011/12, 13º colocado (Wikipédia: "The team did not receive a license for professional football for the next season"; RSSSF, bulg2011.html: "the forced relegation of Pirin Blagoevgrad")
+- **2014/15 · Lokomotiv Sofia:** licença negada para 2015/16, 3º colocado (RSSSF, bulg2015.html: "Lokomotiv (Sofija) and CSKA were denied a top level license for 2015/16")
+- **2014/15 · CSKA Sofia:** licença negada para 2015/16, 5º colocado (RSSSF, bulg2015.html: "Lokomotiv (Sofija) and CSKA were denied a top level license for 2015/16")
+- **2018/19 · Vereya:** expulso da liga pela federação em 07/05/2019, depois de um aviso da UEFA (Wikipédia: "BFU expels a club from the First League"); expulsão não é queda (D-18)
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -262,6 +269,7 @@ Registradas em `coleta/bul-1/importar.py`; cada uma também aparece no relatóri
 - Base: o mata-mata pela RSSSF (bulghist.html), os clubes pelos links da Wikipédia; a liga pelo ogol desde 1999/00 e pela matriz da Wikipédia antes (com a trava do isr-1). 2 pontos até 1992/93, 3 desde 1993/94; 0-0 sem ponto de 1984/85 a 1986/87.
 - Anulados: a seleção (VSO) em 1953, o Yantra em 1993/94 e o Pirin em 2005/06 (no fim, sem números). Rebaixados pela marca da Wikipédia em 1939/40, 1948/49 e 1951; não caíram: Slavia 1950, VVS 1955, Spartak Plovdiv 1966/67, Spartak Sofia 1967/68, Yantra 1993/94, Hebar e Velbazhd 2000/01, Pirin 2005/06.
 - Identidade 1 (22/12/2026): 137 clubes; deriva de link (Vladislav, Ticha, Chernomorets, Vidima-Rakovski, Pirin) e links vermelhos explicados em clubes_bul.py. A final de 1931/32 é um jogo só (bulg32.html e Wikipédia).
+- Parecer de 26/12/2026. Item 4: 38 W.O. da matriz da Wikipédia com "awd" (1953: os 8 do Marek; 1968/69: os 15 do Lokomotiv Sofia; 1969/70: os 12 do Beroe; 1997/98: 3). Item 1 (D-18): não caíram Lokomotiv Sofia e CSKA 2014/15 e Pirin 1922 2010/11 (licença negada); o Vereya 2018/19 foi expulso pela federação; o Marek 1981/82 e o Volov e o Belasitsa 1983/84 saíram fora da zona sem motivo nas fontes. Os rebaixados por punição continuam: Dunav e Chernomorets 1972/73, Spartak Pleven 1982/83, Metalurg 1998/99. Nomes de época pela função comum (epocas.py): 79 entradas em 38 clubes.
 
 ## 10. Arquivos
 

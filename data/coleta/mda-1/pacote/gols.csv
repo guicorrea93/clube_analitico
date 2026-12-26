@@ -605,18 +605,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-99-0119,Moldova-Gaz Chișinău,Pustovit,,,normal,RSSSF
 1998-99-0121,Agro-Goliador Chișinău,Gilca,,,normal,RSSSF
 1998-99-0121,Unisport-Auto Chișinău,Cojusea,,,normal,RSSSF
-1999-00-0001,Agro-Goliador Chișinău,Toloconnicov,,,normal,RSSSF
-1999-00-0001,Zimbru Chișinău,Miterev,,,normal,RSSSF
-1999-00-0001,Zimbru Chișinău,Kulik,,,normal,RSSSF
-1999-00-0002,FC Bălți,Podgaetschii,,,contra,RSSSF
-1999-00-0003,Moldova-Gaz Chișinău,Martin,,,normal,RSSSF
-1999-00-0003,Moldova-Gaz Chișinău,Pustovit,,,normal,RSSSF
-1999-00-0003,Sheriff Tiraspol,Porosin,,,normal,RSSSF
-1999-00-0003,Sheriff Tiraspol,Porosin,,,normal,RSSSF
-1999-00-0003,Sheriff Tiraspol,Hodishvili,,,normal,RSSSF
-1999-00-0004,Nistru Otaci,S.Chirilov,,,normal,RSSSF
-1999-00-0005,Tiligul-Tiras Tiraspol,Prigoniuc,,,normal,RSSSF
-1999-00-0005,Energhetic Dubăsari,Zalevschii,,,normal,RSSSF
+1999-00-0001,FC Bălți,Podgaetschii,,,contra,RSSSF
+1999-00-0002,Moldova-Gaz Chișinău,Martin,,,normal,RSSSF
+1999-00-0002,Moldova-Gaz Chișinău,Pustovit,,,normal,RSSSF
+1999-00-0002,Sheriff Tiraspol,Porosin,,,normal,RSSSF
+1999-00-0002,Sheriff Tiraspol,Porosin,,,normal,RSSSF
+1999-00-0002,Sheriff Tiraspol,Hodishvili,,,normal,RSSSF
+1999-00-0003,Nistru Otaci,S.Chirilov,,,normal,RSSSF
+1999-00-0004,Tiligul-Tiras Tiraspol,Prigoniuc,,,normal,RSSSF
+1999-00-0004,Energhetic Dubăsari,Zalevschii,,,normal,RSSSF
+1999-00-0005,Agro-Goliador Chișinău,Toloconnicov,,,normal,RSSSF
+1999-00-0005,Zimbru Chișinău,Miterev,,,normal,RSSSF
+1999-00-0005,Zimbru Chișinău,Kulik,,,normal,RSSSF
 1999-00-0006,Sheriff Tiraspol,Stukalin,,,normal,RSSSF
 1999-00-0006,Sheriff Tiraspol,Mudziri,,,normal,RSSSF
 1999-00-0006,Sheriff Tiraspol,Porosin,,,normal,RSSSF
@@ -2053,7 +2053,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0028,Unisport-Auto Chișinău,Odibe,,,normal,RSSSF
 2004-05-0028,Unisport-Auto Chișinău,Greciuchin,,,normal,RSSSF
 2004-05-0028,Unisport-Auto Chișinău,Ribacov,,,normal,RSSSF
-2004-05-0028,Rapid Ghidighici (2005–2008),Sohirev,,,normal,RSSSF
+2004-05-0028,Rapid Ghidighici,Sohirev,,,normal,RSSSF
 2004-05-0029,FC Tiraspol,Barburos,,,normal,RSSSF
 2004-05-0029,FC Tiraspol,Barburos,,,normal,RSSSF
 2004-05-0029,Dacia Chișinău,Tamascov,,,normal,RSSSF
@@ -2091,7 +2091,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0043,Tiligul-Tiras Tiraspol,Bulat,,,normal,RSSSF
 2004-05-0045,Nistru Otaci,Bursuc,,,normal,RSSSF
 2004-05-0045,Nistru Otaci,Pogreban,,,normal,RSSSF
-2004-05-0046,Rapid Ghidighici (2005–2008),Miron,,,normal,RSSSF
+2004-05-0046,Rapid Ghidighici,Miron,,,normal,RSSSF
 2004-05-0046,FC Tiraspol,Carabulea,,,normal,RSSSF
 2004-05-0047,Sheriff Tiraspol,Cocis,,,normal,RSSSF
 2004-05-0047,Sheriff Tiraspol,Cocis,,,normal,RSSSF
@@ -2170,7 +2170,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0087,FC Tiraspol,Corneencov,,,normal,RSSSF
 2004-05-0087,FC Tiraspol,Necsulescu,,,normal,RSSSF
 2004-05-0087,FC Tiraspol,Alexeev,,,normal,RSSSF
-2004-05-0087,Rapid Ghidighici (2005–2008),Ciubco,,,normal,RSSSF
+2004-05-0087,Rapid Ghidighici,Ciubco,,,normal,RSSSF
 2004-05-0088,Tiligul-Tiras Tiraspol,D.Popovici,,,normal,RSSSF
 2004-05-0089,Dacia Chișinău,S.Japalau,,,normal,RSSSF
 2004-05-0091,Sheriff Tiraspol,Ieboa,,,normal,RSSSF
@@ -2195,7 +2195,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-05-0099,Tiligul-Tiras Tiraspol,Taranu,,,normal,RSSSF
 2004-05-0099,Tiligul-Tiras Tiraspol,Butelschi,,,normal,RSSSF
 2004-05-0099,Tiligul-Tiras Tiraspol,dos Santos,,,normal,RSSSF
-2004-05-0099,Rapid Ghidighici (2005–2008),Ciubco,,,normal,RSSSF
+2004-05-0099,Rapid Ghidighici,Ciubco,,,normal,RSSSF
 2004-05-0100,Zimbru Chișinău,Petrosian,,,normal,RSSSF
 2004-05-0101,Nistru Otaci,Pogreban,,,normal,RSSSF
 2004-05-0101,Nistru Otaci,Cuico,,,contra,RSSSF

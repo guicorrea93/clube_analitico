@@ -630,6 +630,8 @@ Gerado por `python coleta/mlt-1/importar.py`. Pacote em `data/coleta/mlt-1/pacot
 - Floriana x Sliema Wanderers (3-0): a RSSSF dá o jogo na outra casa; fica o mando da matriz da Wikipédia
 - Sliema Wanderers x Floriana (0-0): a RSSSF dá o jogo na outra casa; fica o mando da matriz da Wikipédia
 - RSSSF rodada a rodada: 90 de 90 jogos da matriz com par nela (a data e a rodada, quando ela dá)
+- St. Andrews não está na temporada seguinte, mas não caiu: 7º de 10, fora da zona de queda (RSSSF, malt94.html: "Rabat and Mqabba relegated"): o Luxol St Andrews fundiu-se com o Birkirkara no Birkirkara Luxol de 1994/95 (RSSSF: "Birkirkara and Luxol merged to form Birkirkara Luxol for the 1994/95 season"; a Wikipédia, 1993–94 Maltese Premier League, diz que ele foi para a 3ª divisão "due to the refresh the team"): não queda em campo (D-18)
+- rebaixados (Mqabba, Rabat Ajax) diferentes da marca da Wikipédia (Mqabba, Rabat Ajax, St. Andrews)
 
 ### 1994/95
 

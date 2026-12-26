@@ -971,7 +971,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,1,Baník Ostrava,10,0,1,0,0,1,1,2,meio
 1995/96,1,Opava,11,0,1,0,0,1,1,2,meio
 1995/96,1,Slavia Praga,12,0,1,0,0,1,1,2,meio
-1995/96,1,Slovácká Slavia,13,0,1,0,0,1,0,1,rebaixamento
+1995/96,1,Slovácká Slavia,13,0,1,0,0,1,0,1,meio
 1995/96,1,Viktoria Plzeň,14,0,1,0,0,1,0,1,meio
 1995/96,1,Zbrojovka Brno,15,0,1,0,0,1,0,1,rebaixamento
 1995/96,1,Dynamo České Budějovice,16,0,1,0,0,1,0,3,rebaixamento
@@ -987,7 +987,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,2,Slavia Praga,10,3,2,1,0,1,3,2,meio
 1995/96,2,Viktoria Plzeň,11,3,2,1,0,1,3,1,meio
 1995/96,2,Union Cheb,12,3,2,1,0,1,1,3,meio
-1995/96,2,Hradec Králové,13,1,2,0,1,1,1,2,rebaixamento
+1995/96,2,Hradec Králové,13,1,2,0,1,1,1,2,meio
 1995/96,2,Zlín,14,1,2,0,1,1,1,3,meio
 1995/96,2,Slovácká Slavia,15,1,2,0,1,1,2,3,rebaixamento
 1995/96,2,Zbrojovka Brno,16,0,2,0,0,2,0,4,rebaixamento
@@ -1003,7 +1003,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,3,Baník Ostrava,10,4,3,1,1,1,5,3,meio
 1995/96,3,Dynamo České Budějovice,11,3,3,1,0,2,3,5,meio
 1995/96,3,Union Cheb,12,3,3,1,0,2,2,5,meio
-1995/96,3,Hradec Králové,13,2,3,0,2,1,3,4,rebaixamento
+1995/96,3,Hradec Králové,13,2,3,0,2,1,3,4,meio
 1995/96,3,Zlín,14,1,3,0,1,2,1,4,meio
 1995/96,3,Slovácká Slavia,15,1,3,0,1,2,2,7,rebaixamento
 1995/96,3,Zbrojovka Brno,16,0,3,0,0,3,0,6,rebaixamento
@@ -1019,7 +1019,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,4,Baník Ostrava,10,5,4,1,2,1,6,4,meio
 1995/96,4,Opava,11,4,4,1,1,2,3,4,meio
 1995/96,4,Zbrojovka Brno,12,3,4,1,0,3,5,8,meio
-1995/96,4,Dynamo České Budějovice,13,3,4,1,0,3,5,10,rebaixamento
+1995/96,4,Dynamo České Budějovice,13,3,4,1,0,3,5,10,meio
 1995/96,4,Hradec Králové,14,2,4,0,2,2,3,5,meio
 1995/96,4,Slovácká Slavia,15,2,4,0,2,2,4,9,rebaixamento
 1995/96,4,Zlín,16,1,4,0,1,3,1,7,rebaixamento
@@ -1035,7 +1035,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,5,Union Cheb,10,6,5,2,0,3,4,8,meio
 1995/96,5,Baník Ostrava,11,5,5,1,2,2,6,5,meio
 1995/96,5,Opava,12,5,5,1,2,2,4,5,meio
-1995/96,5,Zbrojovka Brno,13,4,5,1,1,3,5,8,rebaixamento
+1995/96,5,Zbrojovka Brno,13,4,5,1,1,3,5,8,meio
 1995/96,5,Zlín,14,2,5,0,2,3,1,7,meio
 1995/96,5,Hradec Králové,15,2,5,0,2,3,3,10,rebaixamento
 1995/96,5,Slovácká Slavia,16,2,5,0,2,3,4,11,rebaixamento
@@ -1051,7 +1051,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,6,Opava,10,8,6,2,2,2,5,5,meio
 1995/96,6,Zbrojovka Brno,11,7,6,2,1,3,7,8,meio
 1995/96,6,Viktoria Žižkov,12,7,6,1,4,1,8,12,meio
-1995/96,6,Baník Ostrava,13,5,6,1,2,3,6,6,rebaixamento
+1995/96,6,Baník Ostrava,13,5,6,1,2,3,6,6,meio
 1995/96,6,Hradec Králové,14,3,6,0,3,3,5,12,meio
 1995/96,6,Zlín,15,2,6,0,2,4,1,8,rebaixamento
 1995/96,6,Slovácká Slavia,16,2,6,0,2,4,4,13,rebaixamento
@@ -1067,7 +1067,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,7,Zbrojovka Brno,10,10,7,3,1,3,9,8,meio
 1995/96,7,Viktoria Žižkov,11,10,7,2,4,1,11,12,meio
 1995/96,7,Baník Ostrava,12,8,7,2,2,3,8,7,meio
-1995/96,7,Opava,13,8,7,2,2,3,5,7,rebaixamento
+1995/96,7,Opava,13,8,7,2,2,3,5,7,meio
 1995/96,7,Hradec Králové,14,6,7,1,3,3,7,13,meio
 1995/96,7,Slovácká Slavia,15,2,7,0,2,5,5,15,rebaixamento
 1995/96,7,Zlín,16,2,7,0,2,5,1,11,rebaixamento
@@ -1083,7 +1083,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,8,Opava,10,11,8,3,2,3,6,7,meio
 1995/96,8,Viktoria Plzeň,11,10,8,3,1,4,11,11,meio
 1995/96,8,Viktoria Žižkov,12,10,8,2,4,2,11,13,meio
-1995/96,8,Baník Ostrava,13,8,8,2,2,4,10,10,rebaixamento
+1995/96,8,Baník Ostrava,13,8,8,2,2,4,10,10,meio
 1995/96,8,Hradec Králové,14,6,8,1,3,4,8,15,meio
 1995/96,8,Slovácká Slavia,15,3,8,0,3,5,7,17,rebaixamento
 1995/96,8,Zlín,16,2,8,0,2,6,1,13,rebaixamento
@@ -1099,7 +1099,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,9,Viktoria Plzeň,10,13,9,4,1,4,13,11,meio
 1995/96,9,Zbrojovka Brno,11,13,9,4,1,4,12,14,meio
 1995/96,9,Baník Ostrava,12,11,9,3,2,4,15,13,meio
-1995/96,9,Opava,13,11,9,3,2,4,7,10,rebaixamento
+1995/96,9,Opava,13,11,9,3,2,4,7,10,meio
 1995/96,9,Slovácká Slavia,14,6,9,1,3,5,8,17,meio
 1995/96,9,Hradec Králové,15,6,9,1,3,5,8,16,rebaixamento
 1995/96,9,Zlín,16,2,9,0,2,7,1,16,rebaixamento
@@ -1115,7 +1115,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,10,Zbrojovka Brno,10,14,10,4,2,4,14,16,meio
 1995/96,10,Opava,11,14,10,4,2,4,9,10,meio
 1995/96,10,Viktoria Plzeň,12,13,10,4,1,5,13,14,meio
-1995/96,10,Baník Ostrava,13,11,10,3,2,5,16,15,rebaixamento
+1995/96,10,Baník Ostrava,13,11,10,3,2,5,16,15,meio
 1995/96,10,Hradec Králové,14,9,10,2,3,5,10,17,meio
 1995/96,10,Slovácká Slavia,15,6,10,1,3,6,9,26,rebaixamento
 1995/96,10,Zlín,16,3,10,0,3,7,1,16,rebaixamento
@@ -1131,7 +1131,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,11,Viktoria Plzeň,10,16,11,5,1,5,16,14,meio
 1995/96,11,Zbrojovka Brno,11,14,11,4,2,5,15,19,meio
 1995/96,11,Opava,12,14,11,4,2,5,10,12,meio
-1995/96,11,Baník Ostrava,13,11,11,3,2,6,17,17,rebaixamento
+1995/96,11,Baník Ostrava,13,11,11,3,2,6,17,17,meio
 1995/96,11,Hradec Králové,14,9,11,2,3,6,10,20,meio
 1995/96,11,Slovácká Slavia,15,7,11,1,4,6,10,27,rebaixamento
 1995/96,11,Zlín,16,3,11,0,3,8,1,19,rebaixamento
@@ -1147,7 +1147,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,12,Zbrojovka Brno,10,17,12,5,2,5,17,19,meio
 1995/96,12,Opava,11,17,12,5,2,5,12,12,meio
 1995/96,12,Viktoria Plzeň,12,16,12,5,1,6,16,16,meio
-1995/96,12,Baník Ostrava,13,11,12,3,2,7,17,20,rebaixamento
+1995/96,12,Baník Ostrava,13,11,12,3,2,7,17,20,meio
 1995/96,12,Hradec Králové,14,9,12,2,3,7,10,22,meio
 1995/96,12,Slovácká Slavia,15,7,12,1,4,7,10,29,rebaixamento
 1995/96,12,Zlín,16,6,12,1,3,8,2,19,rebaixamento
@@ -1163,7 +1163,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,13,Jablonec,10,19,13,5,4,4,16,13,meio
 1995/96,13,Opava,11,18,13,5,3,5,13,13,meio
 1995/96,13,Zbrojovka Brno,12,17,13,5,2,6,17,23,meio
-1995/96,13,Baník Ostrava,13,14,13,4,2,7,20,21,rebaixamento
+1995/96,13,Baník Ostrava,13,14,13,4,2,7,20,21,meio
 1995/96,13,Hradec Králové,14,9,13,2,3,8,10,25,meio
 1995/96,13,Slovácká Slavia,15,8,13,1,5,7,11,30,rebaixamento
 1995/96,13,Zlín,16,7,13,1,4,8,3,20,rebaixamento
@@ -1179,7 +1179,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,14,Jablonec,10,20,14,5,5,4,17,14,meio
 1995/96,14,Dynamo České Budějovice,11,19,14,6,1,7,18,24,meio
 1995/96,14,Zbrojovka Brno,12,17,14,5,2,7,17,25,meio
-1995/96,14,Baník Ostrava,13,15,14,4,3,7,20,21,rebaixamento
+1995/96,14,Baník Ostrava,13,15,14,4,3,7,20,21,meio
 1995/96,14,Hradec Králové,14,9,14,2,3,9,12,28,meio
 1995/96,14,Zlín,15,8,14,1,5,8,3,20,rebaixamento
 1995/96,14,Slovácká Slavia,16,8,14,1,5,8,11,32,rebaixamento
@@ -1195,7 +1195,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,15,Union Cheb,10,22,15,6,4,5,23,23,meio
 1995/96,15,Dynamo České Budějovice,11,20,15,6,2,7,21,27,meio
 1995/96,15,Zbrojovka Brno,12,17,15,5,2,8,17,28,meio
-1995/96,15,Baník Ostrava,13,15,15,4,3,8,21,23,rebaixamento
+1995/96,15,Baník Ostrava,13,15,15,4,3,8,21,23,meio
 1995/96,15,Slovácká Slavia,14,11,15,2,5,8,12,32,meio
 1995/96,15,Hradec Králové,15,9,15,2,3,10,13,31,rebaixamento
 1995/96,15,Zlín,16,8,15,1,5,9,3,23,rebaixamento
@@ -1211,7 +1211,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,16,Union Cheb,10,23,16,6,5,5,23,23,meio
 1995/96,16,Dynamo České Budějovice,11,23,16,7,2,7,23,27,meio
 1995/96,16,Zbrojovka Brno,12,18,16,5,3,8,18,29,meio
-1995/96,16,Baník Ostrava,13,16,16,4,4,8,23,25,rebaixamento
+1995/96,16,Baník Ostrava,13,16,16,4,4,8,23,25,meio
 1995/96,16,Slovácká Slavia,14,12,16,2,6,8,12,32,meio
 1995/96,16,Zlín,15,11,16,2,5,9,5,23,rebaixamento
 1995/96,16,Hradec Králové,16,9,16,2,3,11,13,33,rebaixamento
@@ -1227,7 +1227,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,17,Union Cheb,10,24,17,6,6,5,24,24,meio
 1995/96,17,Dynamo České Budějovice,11,23,17,7,2,8,24,29,meio
 1995/96,17,Zbrojovka Brno,12,19,17,5,4,8,19,30,meio
-1995/96,17,Baník Ostrava,13,17,17,4,5,8,24,26,rebaixamento
+1995/96,17,Baník Ostrava,13,17,17,4,5,8,24,26,meio
 1995/96,17,Slovácká Slavia,14,12,17,2,6,9,12,36,meio
 1995/96,17,Zlín,15,11,17,2,5,10,5,24,rebaixamento
 1995/96,17,Hradec Králové,16,9,17,2,3,12,14,35,rebaixamento
@@ -1243,7 +1243,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,18,Union Cheb,10,24,18,6,6,6,24,27,meio
 1995/96,18,Dynamo České Budějovice,11,24,18,7,3,8,26,31,meio
 1995/96,18,Baník Ostrava,12,20,18,5,5,8,28,27,meio
-1995/96,18,Zbrojovka Brno,13,19,18,5,4,9,21,33,rebaixamento
+1995/96,18,Zbrojovka Brno,13,19,18,5,4,9,21,33,meio
 1995/96,18,Zlín,14,14,18,3,5,10,7,25,meio
 1995/96,18,Slovácká Slavia,15,12,18,2,6,10,12,40,rebaixamento
 1995/96,18,Hradec Králové,16,12,18,3,3,12,16,35,rebaixamento
@@ -1259,7 +1259,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,19,Dynamo České Budějovice,10,25,19,7,4,8,26,31,meio
 1995/96,19,Union Cheb,11,24,19,6,6,7,24,29,meio
 1995/96,19,Zbrojovka Brno,12,20,19,5,5,9,21,33,meio
-1995/96,19,Baník Ostrava,13,20,19,5,5,9,28,30,rebaixamento
+1995/96,19,Baník Ostrava,13,20,19,5,5,9,28,30,meio
 1995/96,19,Zlín,14,15,19,3,6,10,7,25,meio
 1995/96,19,Hradec Králové,15,15,19,4,3,12,18,35,rebaixamento
 1995/96,19,Slovácká Slavia,16,13,19,2,7,10,13,41,rebaixamento
@@ -1275,7 +1275,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,20,Viktoria Žižkov,10,27,20,7,6,7,26,23,meio
 1995/96,20,Union Cheb,11,24,20,6,6,8,24,31,meio
 1995/96,20,Baník Ostrava,12,23,20,6,5,9,31,32,meio
-1995/96,20,Zbrojovka Brno,13,21,20,5,6,9,22,34,rebaixamento
+1995/96,20,Zbrojovka Brno,13,21,20,5,6,9,22,34,meio
 1995/96,20,Zlín,14,16,20,3,7,10,8,26,meio
 1995/96,20,Hradec Králové,15,15,20,4,3,13,18,37,rebaixamento
 1995/96,20,Slovácká Slavia,16,13,20,2,7,11,13,45,rebaixamento
@@ -1291,7 +1291,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,21,Viktoria Žižkov,10,27,21,7,6,8,27,25,meio
 1995/96,21,Union Cheb,11,27,21,7,6,8,28,31,meio
 1995/96,21,Zbrojovka Brno,12,24,21,6,6,9,25,35,meio
-1995/96,21,Baník Ostrava,13,23,21,6,5,10,31,33,rebaixamento
+1995/96,21,Baník Ostrava,13,23,21,6,5,10,31,33,meio
 1995/96,21,Zlín,14,16,21,3,7,11,10,29,meio
 1995/96,21,Hradec Králové,15,15,21,4,3,14,20,41,rebaixamento
 1995/96,21,Slovácká Slavia,16,13,21,2,7,12,14,48,rebaixamento
@@ -1307,7 +1307,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,22,Viktoria Žižkov,10,30,22,8,6,8,28,25,meio
 1995/96,22,Union Cheb,11,27,22,7,6,9,29,34,meio
 1995/96,22,Baník Ostrava,12,26,22,7,5,10,33,34,meio
-1995/96,22,Zbrojovka Brno,13,25,22,6,7,9,26,36,rebaixamento
+1995/96,22,Zbrojovka Brno,13,25,22,6,7,9,26,36,meio
 1995/96,22,Zlín,14,16,22,3,7,12,10,30,meio
 1995/96,22,Hradec Králové,15,16,22,4,4,14,20,41,rebaixamento
 1995/96,22,Slovácká Slavia,16,13,22,2,7,13,15,50,rebaixamento
@@ -1323,7 +1323,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,23,Viktoria Plzeň,10,30,23,8,6,9,28,28,meio
 1995/96,23,Union Cheb,11,28,23,7,7,9,30,35,meio
 1995/96,23,Zbrojovka Brno,12,28,23,7,7,9,28,36,meio
-1995/96,23,Baník Ostrava,13,26,23,7,5,11,33,36,rebaixamento
+1995/96,23,Baník Ostrava,13,26,23,7,5,11,33,36,meio
 1995/96,23,Hradec Králové,14,19,23,5,4,14,23,41,meio
 1995/96,23,Zlín,15,17,23,3,8,12,11,31,rebaixamento
 1995/96,23,Slovácká Slavia,16,13,23,2,7,14,15,51,rebaixamento
@@ -1339,7 +1339,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,24,Dynamo České Budějovice,10,31,24,9,4,11,31,39,meio
 1995/96,24,Viktoria Plzeň,11,30,24,8,6,10,28,29,meio
 1995/96,24,Union Cheb,12,28,24,7,7,10,31,39,meio
-1995/96,24,Baník Ostrava,13,26,24,7,5,12,34,39,rebaixamento
+1995/96,24,Baník Ostrava,13,26,24,7,5,12,34,39,meio
 1995/96,24,Hradec Králové,14,22,24,6,4,14,25,41,meio
 1995/96,24,Zlín,15,18,24,3,9,12,12,32,rebaixamento
 1995/96,24,Slovácká Slavia,16,13,24,2,7,15,15,53,rebaixamento
@@ -1355,7 +1355,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,25,Viktoria Žižkov,10,32,25,8,8,9,32,31,meio
 1995/96,25,Dynamo České Budějovice,11,32,25,9,5,11,31,39,meio
 1995/96,25,Baník Ostrava,12,29,25,8,5,12,36,39,meio
-1995/96,25,Union Cheb,13,29,25,7,8,10,33,41,rebaixamento
+1995/96,25,Union Cheb,13,29,25,7,8,10,33,41,meio
 1995/96,25,Hradec Králové,14,22,25,6,4,15,25,43,meio
 1995/96,25,Zlín,15,18,25,3,9,13,12,33,rebaixamento
 1995/96,25,Slovácká Slavia,16,13,25,2,7,16,15,55,rebaixamento
@@ -1371,7 +1371,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,26,Viktoria Žižkov,10,32,26,8,8,10,33,35,meio
 1995/96,26,Dynamo České Budějovice,11,32,26,9,5,12,31,43,meio
 1995/96,26,Baník Ostrava,12,29,26,8,5,13,36,41,meio
-1995/96,26,Union Cheb,13,29,26,7,8,11,33,43,rebaixamento
+1995/96,26,Union Cheb,13,29,26,7,8,11,33,43,meio
 1995/96,26,Hradec Králové,14,25,26,7,4,15,26,43,meio
 1995/96,26,Zlín,15,21,26,4,9,13,13,33,rebaixamento
 1995/96,26,Slovácká Slavia,16,13,26,2,7,17,15,59,rebaixamento
@@ -1387,7 +1387,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,27,Dynamo České Budějovice,10,35,27,10,5,12,33,43,meio
 1995/96,27,Viktoria Žižkov,11,32,27,8,8,11,33,40,meio
 1995/96,27,Baník Ostrava,12,32,27,9,5,13,37,41,meio
-1995/96,27,Union Cheb,13,29,27,7,8,12,33,46,rebaixamento
+1995/96,27,Union Cheb,13,29,27,7,8,12,33,46,meio
 1995/96,27,Hradec Králové,14,28,27,8,4,15,27,43,meio
 1995/96,27,Zlín,15,21,27,4,9,14,13,35,rebaixamento
 1995/96,27,Slovácká Slavia,16,16,27,3,7,17,17,60,rebaixamento
@@ -1403,7 +1403,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,28,Viktoria Žižkov,10,35,28,9,8,11,35,40,meio
 1995/96,28,Dynamo České Budějovice,11,35,28,10,5,13,34,46,meio
 1995/96,28,Baník Ostrava,12,32,28,9,5,14,37,42,meio
-1995/96,28,Union Cheb,13,32,28,8,8,12,35,46,rebaixamento
+1995/96,28,Union Cheb,13,32,28,8,8,12,35,46,meio
 1995/96,28,Hradec Králové,14,28,28,8,4,16,28,45,meio
 1995/96,28,Zlín,15,24,28,5,9,14,15,35,rebaixamento
 1995/96,28,Slovácká Slavia,16,16,28,3,7,18,17,62,rebaixamento
@@ -1419,7 +1419,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,29,Viktoria Žižkov,10,36,29,9,9,11,36,41,meio
 1995/96,29,Dynamo České Budějovice,11,36,29,10,6,13,35,47,meio
 1995/96,29,Baník Ostrava,12,35,29,10,5,14,40,43,meio
-1995/96,29,Union Cheb,13,32,29,8,8,13,35,47,rebaixamento
+1995/96,29,Union Cheb,13,32,29,8,8,13,35,47,meio
 1995/96,29,Hradec Králové,14,29,29,8,5,16,28,45,meio
 1995/96,29,Zlín,15,24,29,5,9,15,16,38,rebaixamento
 1995/96,29,Slovácká Slavia,16,16,29,3,7,19,17,63,rebaixamento
@@ -1435,7 +1435,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1995/96,30,Viktoria Žižkov,10,37,30,9,10,11,38,43,meio
 1995/96,30,Dynamo České Budějovice,11,37,30,10,7,13,35,47,meio
 1995/96,30,Baník Ostrava,12,35,30,10,5,15,40,46,meio
-1995/96,30,Union Cheb,13,33,30,8,9,13,35,47,rebaixamento
+1995/96,30,Union Cheb,13,33,30,8,9,13,35,47,meio
 1995/96,30,Hradec Králové,14,29,30,8,5,17,28,46,meio
 1995/96,30,Zlín,15,27,30,6,9,15,17,38,rebaixamento
 1995/96,30,Slovácká Slavia,16,17,30,3,8,19,19,65,rebaixamento
@@ -5286,7 +5286,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,1,Zbrojovka Brno,5,3,1,1,0,0,1,0,meio
 2004/05,1,Zlín,6,3,1,1,0,0,1,0,meio
 2004/05,1,Sparta Praga,7,1,1,0,1,0,1,1,meio
-2004/05,1,Baník Ostrava,8,0,1,0,0,1,1,2,rebaixamento
+2004/05,1,Baník Ostrava,8,0,1,0,0,1,1,2,meio
 2004/05,1,Dynamo České Budějovice,9,0,1,0,0,1,1,2,meio
 2004/05,1,Drnovice,10,0,1,0,0,1,0,1,meio
 2004/05,1,Jablonec,11,0,1,0,0,1,0,1,meio
@@ -5302,7 +5302,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,2,Zlín,5,3,2,1,0,1,2,2,meio
 2004/05,2,Mladá Boleslav,6,3,2,1,0,1,2,2,meio
 2004/05,2,Sigma Olomouc,7,3,2,1,0,1,2,2,meio
-2004/05,2,Slavia Praga,8,3,2,1,0,1,1,1,rebaixamento
+2004/05,2,Slavia Praga,8,3,2,1,0,1,1,1,meio
 2004/05,2,Baník Ostrava,9,1,2,0,1,1,2,3,meio
 2004/05,2,Jablonec,10,1,2,0,1,1,1,2,meio
 2004/05,2,Dynamo České Budějovice,11,1,2,0,1,1,1,2,meio
@@ -5318,7 +5318,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,3,Mladá Boleslav,5,4,3,1,1,1,2,2,meio
 2004/05,3,Baník Ostrava,6,4,3,1,1,1,4,3,meio
 2004/05,3,Jablonec,7,4,3,1,1,1,2,2,meio
-2004/05,3,Zlín,8,4,3,1,1,1,2,2,rebaixamento
+2004/05,3,Zlín,8,4,3,1,1,1,2,2,meio
 2004/05,3,Příbram,9,4,3,1,1,1,2,3,meio
 2004/05,3,Slavia Praga,10,3,3,1,0,2,2,3,meio
 2004/05,3,Dynamo České Budějovice,11,1,3,0,1,2,1,4,meio
@@ -5334,7 +5334,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,4,Slavia Praga,5,6,4,2,0,2,5,3,meio
 2004/05,4,Zlín,6,5,4,1,2,1,2,2,meio
 2004/05,4,Příbram,7,5,4,1,2,1,2,3,meio
-2004/05,4,Baník Ostrava,8,5,4,1,2,1,5,4,rebaixamento
+2004/05,4,Baník Ostrava,8,5,4,1,2,1,5,4,meio
 2004/05,4,Dynamo České Budějovice,9,4,4,1,1,2,4,4,meio
 2004/05,4,Mladá Boleslav,10,4,4,1,1,2,2,5,meio
 2004/05,4,Jablonec,11,4,4,1,1,2,2,3,meio
@@ -5350,7 +5350,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,5,Baník Ostrava,5,8,5,2,2,1,6,4,meio
 2004/05,5,Zlín,6,8,5,2,2,1,3,2,meio
 2004/05,5,Slavia Praga,7,7,5,2,1,2,6,4,meio
-2004/05,5,Mladá Boleslav,8,5,5,1,2,2,3,6,rebaixamento
+2004/05,5,Mladá Boleslav,8,5,5,1,2,2,3,6,meio
 2004/05,5,Příbram,9,5,5,1,2,2,2,6,meio
 2004/05,5,Jablonec,10,5,5,1,2,2,3,4,meio
 2004/05,5,Dynamo České Budějovice,11,4,5,1,1,3,4,6,meio
@@ -5366,7 +5366,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,6,Baník Ostrava,5,11,6,3,2,1,8,5,meio
 2004/05,6,Slavia Praga,6,10,6,3,1,2,8,5,meio
 2004/05,6,Zlín,7,8,6,2,2,2,3,4,meio
-2004/05,6,Dynamo České Budějovice,8,5,6,1,2,3,5,7,rebaixamento
+2004/05,6,Dynamo České Budějovice,8,5,6,1,2,3,5,7,meio
 2004/05,6,Mladá Boleslav,9,5,6,1,2,3,3,8,meio
 2004/05,6,Příbram,10,5,6,1,2,3,3,8,meio
 2004/05,6,Jablonec,11,5,6,1,2,3,4,8,meio
@@ -5382,7 +5382,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,7,Zbrojovka Brno,5,13,7,4,1,2,7,8,meio
 2004/05,7,Slavia Praga,6,11,7,3,2,2,9,6,meio
 2004/05,7,Zlín,7,8,7,2,2,3,4,7,meio
-2004/05,7,Jablonec,8,6,7,1,3,3,5,9,rebaixamento
+2004/05,7,Jablonec,8,6,7,1,3,3,5,9,meio
 2004/05,7,Slovan Liberec,9,6,7,4,0,3,9,3,meio
 2004/05,7,Drnovice,10,6,7,2,0,5,7,9,meio
 2004/05,7,Dynamo České Budějovice,11,5,7,1,2,4,5,9,meio
@@ -5398,7 +5398,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,8,Zbrojovka Brno,5,13,8,4,1,3,7,9,meio
 2004/05,8,Slavia Praga,6,12,8,3,3,2,9,6,meio
 2004/05,8,Zlín,7,9,8,2,3,3,5,8,meio
-2004/05,8,Jablonec,8,9,8,2,3,3,6,9,rebaixamento
+2004/05,8,Jablonec,8,9,8,2,3,3,6,9,meio
 2004/05,8,Slovan Liberec,9,9,8,5,0,3,10,3,meio
 2004/05,8,Příbram,10,8,8,2,2,4,7,13,meio
 2004/05,8,Drnovice,11,7,8,2,1,5,8,10,meio
@@ -5414,7 +5414,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,9,Zbrojovka Brno,5,14,9,4,2,3,8,10,meio
 2004/05,9,Slavia Praga,6,12,9,3,3,3,9,8,meio
 2004/05,9,Jablonec,7,12,9,3,3,3,9,10,meio
-2004/05,9,Slovan Liberec,8,12,9,6,0,3,14,3,rebaixamento
+2004/05,9,Slovan Liberec,8,12,9,6,0,3,14,3,meio
 2004/05,9,Zlín,9,10,9,2,4,3,6,9,meio
 2004/05,9,Drnovice,10,8,9,2,2,5,9,11,meio
 2004/05,9,Příbram,11,8,9,2,2,5,8,16,meio
@@ -5430,7 +5430,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,10,Baník Ostrava,5,15,10,4,3,3,13,14,meio
 2004/05,10,Zbrojovka Brno,6,14,10,4,2,4,9,12,meio
 2004/05,10,Slovan Liberec,7,13,10,6,1,3,15,4,meio
-2004/05,10,Jablonec,8,13,10,3,4,3,10,11,rebaixamento
+2004/05,10,Jablonec,8,13,10,3,4,3,10,11,meio
 2004/05,10,Drnovice,9,11,10,3,2,5,11,12,meio
 2004/05,10,Zlín,10,11,10,2,5,3,8,11,meio
 2004/05,10,Chmel Blšany,11,9,10,2,3,5,6,10,meio
@@ -5446,7 +5446,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,11,Baník Ostrava,5,16,11,4,4,3,14,15,meio
 2004/05,11,Slavia Praga,6,15,11,4,3,4,10,9,meio
 2004/05,11,Slovan Liberec,7,14,11,6,2,3,16,5,meio
-2004/05,11,Zbrojovka Brno,8,14,11,4,2,5,10,14,rebaixamento
+2004/05,11,Zbrojovka Brno,8,14,11,4,2,5,10,14,meio
 2004/05,11,Drnovice,9,12,11,3,3,5,12,13,meio
 2004/05,11,Zlín,10,11,11,2,5,4,9,14,meio
 2004/05,11,Příbram,11,11,11,3,2,6,11,19,meio
@@ -5462,7 +5462,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,12,Slavia Praga,5,18,12,5,3,4,12,10,meio
 2004/05,12,Baník Ostrava,6,17,12,4,5,3,15,16,meio
 2004/05,12,Slovan Liberec,7,15,12,6,3,3,17,6,meio
-2004/05,12,Zbrojovka Brno,8,15,12,4,3,5,11,15,rebaixamento
+2004/05,12,Zbrojovka Brno,8,15,12,4,3,5,11,15,meio
 2004/05,12,Zlín,9,14,12,3,5,4,12,15,meio
 2004/05,12,Drnovice,10,12,12,3,3,6,13,16,meio
 2004/05,12,Chmel Blšany,11,12,12,3,3,6,7,13,meio
@@ -5478,7 +5478,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,13,Slavia Praga,5,21,13,6,3,4,17,11,meio
 2004/05,13,Baník Ostrava,6,17,13,4,5,4,16,19,meio
 2004/05,13,Slovan Liberec,7,16,13,6,4,3,18,7,meio
-2004/05,13,Zbrojovka Brno,8,15,13,4,3,6,11,16,rebaixamento
+2004/05,13,Zbrojovka Brno,8,15,13,4,3,6,11,16,meio
 2004/05,13,Drnovice,9,15,13,4,3,6,15,16,meio
 2004/05,13,Zlín,10,14,13,3,5,5,12,16,meio
 2004/05,13,Chmel Blšany,11,12,13,3,3,7,7,16,meio
@@ -5494,7 +5494,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,14,Sigma Olomouc,5,22,14,7,1,6,16,15,meio
 2004/05,14,Slovan Liberec,6,19,14,7,4,3,22,7,meio
 2004/05,14,Baník Ostrava,7,18,14,4,6,4,18,21,meio
-2004/05,14,Drnovice,8,16,14,4,4,6,17,18,rebaixamento
+2004/05,14,Drnovice,8,16,14,4,4,6,17,18,meio
 2004/05,14,Zlín,9,15,14,3,6,5,14,18,meio
 2004/05,14,Zbrojovka Brno,10,15,14,4,3,7,11,20,meio
 2004/05,14,Mladá Boleslav,11,13,14,3,4,7,13,18,meio
@@ -5510,7 +5510,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,15,Sigma Olomouc,5,23,15,7,2,6,16,15,meio
 2004/05,15,Slovan Liberec,6,22,15,8,4,3,24,8,meio
 2004/05,15,Baník Ostrava,7,18,15,4,6,5,18,22,meio
-2004/05,15,Zlín,8,18,15,4,6,5,16,19,rebaixamento
+2004/05,15,Zlín,8,18,15,4,6,5,16,19,meio
 2004/05,15,Drnovice,9,17,15,4,5,6,17,18,meio
 2004/05,15,Zbrojovka Brno,10,15,15,4,3,8,11,22,meio
 2004/05,15,Chmel Blšany,11,15,15,4,3,8,10,21,meio
@@ -5526,7 +5526,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,16,Sigma Olomouc,5,26,16,8,2,6,17,15,meio
 2004/05,16,Slovan Liberec,6,23,16,8,5,3,25,9,meio
 2004/05,16,Zlín,7,21,16,5,6,5,18,19,meio
-2004/05,16,Baník Ostrava,8,19,16,4,7,5,18,22,rebaixamento
+2004/05,16,Baník Ostrava,8,19,16,4,7,5,18,22,meio
 2004/05,16,Drnovice,9,17,16,4,5,7,17,20,meio
 2004/05,16,Zbrojovka Brno,10,16,16,4,4,8,12,23,meio
 2004/05,16,Chmel Blšany,11,16,16,4,4,8,11,22,meio
@@ -5542,7 +5542,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,17,Sigma Olomouc,5,26,17,8,2,7,19,18,meio
 2004/05,17,Slovan Liberec,6,24,17,8,6,3,26,10,meio
 2004/05,17,Baník Ostrava,7,22,17,5,7,5,19,22,meio
-2004/05,17,Zlín,8,21,17,5,6,6,18,21,rebaixamento
+2004/05,17,Zlín,8,21,17,5,6,6,18,21,meio
 2004/05,17,Zbrojovka Brno,9,19,17,5,4,8,14,24,meio
 2004/05,17,Chmel Blšany,10,19,17,5,4,8,13,22,meio
 2004/05,17,Drnovice,11,17,17,4,5,8,17,21,meio
@@ -5558,7 +5558,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,18,Sigma Olomouc,5,27,18,8,3,7,21,20,meio
 2004/05,18,Slovan Liberec,6,25,18,8,7,3,28,12,meio
 2004/05,18,Baník Ostrava,7,23,18,5,8,5,19,22,meio
-2004/05,18,Zlín,8,22,18,5,7,6,18,21,rebaixamento
+2004/05,18,Zlín,8,22,18,5,7,6,18,21,meio
 2004/05,18,Drnovice,9,20,18,5,5,8,19,21,meio
 2004/05,18,Chmel Blšany,10,19,18,5,4,9,15,26,meio
 2004/05,18,Zbrojovka Brno,11,19,18,5,4,9,14,25,meio
@@ -5574,7 +5574,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,19,Sigma Olomouc,5,28,19,8,4,7,21,20,meio
 2004/05,19,Slovan Liberec,6,26,19,8,8,3,29,13,meio
 2004/05,19,Baník Ostrava,7,26,19,6,8,5,21,22,meio
-2004/05,19,Zlín,8,23,19,5,8,6,19,22,rebaixamento
+2004/05,19,Zlín,8,23,19,5,8,6,19,22,meio
 2004/05,19,Drnovice,9,20,19,5,5,9,20,23,meio
 2004/05,19,Mladá Boleslav,10,20,19,4,8,7,19,23,meio
 2004/05,19,Zbrojovka Brno,11,19,19,5,4,10,14,27,meio
@@ -5590,7 +5590,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,20,Sigma Olomouc,5,31,20,9,4,7,22,20,meio
 2004/05,20,Baník Ostrava,6,29,20,7,8,5,23,23,meio
 2004/05,20,Slovan Liberec,7,26,20,8,8,4,30,15,meio
-2004/05,20,Zlín,8,23,20,5,8,7,19,23,rebaixamento
+2004/05,20,Zlín,8,23,20,5,8,7,19,23,meio
 2004/05,20,Drnovice,9,23,20,6,5,9,22,24,meio
 2004/05,20,Mladá Boleslav,10,21,20,4,9,7,20,24,meio
 2004/05,20,Zbrojovka Brno,11,20,20,5,5,10,14,27,meio
@@ -5606,7 +5606,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,21,Sigma Olomouc,5,32,21,9,5,7,24,22,meio
 2004/05,21,Baník Ostrava,6,30,21,7,9,5,24,24,meio
 2004/05,21,Slovan Liberec,7,26,21,8,8,5,31,18,meio
-2004/05,21,Mladá Boleslav,8,24,21,5,9,7,23,25,rebaixamento
+2004/05,21,Mladá Boleslav,8,24,21,5,9,7,23,25,meio
 2004/05,21,Zlín,9,24,21,5,9,7,20,24,meio
 2004/05,21,Drnovice,10,23,21,6,5,10,23,26,meio
 2004/05,21,Chmel Blšany,11,21,21,5,6,10,18,31,meio
@@ -5622,7 +5622,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,22,Jablonec,5,32,22,8,8,6,22,19,meio
 2004/05,22,Sigma Olomouc,6,32,22,9,5,8,24,26,meio
 2004/05,22,Slovan Liberec,7,29,22,9,8,5,33,19,meio
-2004/05,22,Mladá Boleslav,8,25,22,5,10,7,23,25,rebaixamento
+2004/05,22,Mladá Boleslav,8,25,22,5,10,7,23,25,meio
 2004/05,22,Zlín,9,24,22,5,9,8,20,26,meio
 2004/05,22,Drnovice,10,24,22,6,6,10,23,26,meio
 2004/05,22,Chmel Blšany,11,22,22,5,7,10,18,31,meio
@@ -5638,7 +5638,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,23,Baník Ostrava,5,33,23,8,9,6,28,25,meio
 2004/05,23,Slovan Liberec,6,32,23,10,8,5,34,19,meio
 2004/05,23,Jablonec,7,32,23,8,8,7,23,22,meio
-2004/05,23,Zlín,8,25,23,5,10,8,23,29,rebaixamento
+2004/05,23,Zlín,8,25,23,5,10,8,23,29,meio
 2004/05,23,Drnovice,9,25,23,6,7,10,23,26,meio
 2004/05,23,Příbram,10,25,23,6,7,10,23,34,meio
 2004/05,23,Mladá Boleslav,11,25,23,5,10,8,23,27,meio
@@ -5654,7 +5654,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,24,Slovan Liberec,5,35,24,11,8,5,36,20,meio
 2004/05,24,Baník Ostrava,6,33,24,8,9,7,29,27,meio
 2004/05,24,Jablonec,7,32,24,8,8,8,24,24,meio
-2004/05,24,Příbram,8,28,24,7,7,10,24,34,rebaixamento
+2004/05,24,Příbram,8,28,24,7,7,10,24,34,meio
 2004/05,24,Mladá Boleslav,9,26,24,5,11,8,24,28,meio
 2004/05,24,Zlín,10,26,24,5,11,8,24,30,meio
 2004/05,24,Slovácko,11,25,24,9,10,5,24,17,meio
@@ -5670,7 +5670,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,25,Baník Ostrava,5,36,25,9,9,7,31,27,meio
 2004/05,25,Slovan Liberec,6,35,25,11,8,6,36,22,meio
 2004/05,25,Jablonec,7,33,25,8,9,8,24,24,meio
-2004/05,25,Zlín,8,29,25,6,11,8,25,30,rebaixamento
+2004/05,25,Zlín,8,29,25,6,11,8,25,30,meio
 2004/05,25,Drnovice,9,28,25,7,7,11,25,27,meio
 2004/05,25,Příbram,10,28,25,7,7,11,25,37,meio
 2004/05,25,Mladá Boleslav,11,26,25,5,11,9,24,30,meio
@@ -5686,7 +5686,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,26,Slovan Liberec,5,36,26,11,9,6,37,23,meio
 2004/05,26,Baník Ostrava,6,36,26,9,9,8,31,29,meio
 2004/05,26,Jablonec,7,33,26,8,9,9,24,25,meio
-2004/05,26,Drnovice,8,31,26,8,7,11,27,27,rebaixamento
+2004/05,26,Drnovice,8,31,26,8,7,11,27,27,meio
 2004/05,26,Mladá Boleslav,9,29,26,6,11,9,26,31,meio
 2004/05,26,Zlín,10,29,26,6,11,9,25,32,meio
 2004/05,26,Příbram,11,28,26,7,7,12,25,38,meio
@@ -5702,7 +5702,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,27,Slovan Liberec,5,39,27,12,9,6,40,23,meio
 2004/05,27,Baník Ostrava,6,37,27,9,10,8,33,31,meio
 2004/05,27,Jablonec,7,36,27,9,9,9,26,26,meio
-2004/05,27,Drnovice,8,32,27,8,8,11,27,27,rebaixamento
+2004/05,27,Drnovice,8,32,27,8,8,11,27,27,meio
 2004/05,27,Chmel Blšany,9,30,27,7,9,11,23,35,meio
 2004/05,27,Mladá Boleslav,10,30,27,6,12,9,26,31,meio
 2004/05,27,Zlín,11,29,27,6,11,10,26,34,meio
@@ -5718,7 +5718,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,28,Slovan Liberec,5,42,28,13,9,6,41,23,meio
 2004/05,28,Jablonec,6,39,28,10,9,9,29,26,meio
 2004/05,28,Baník Ostrava,7,37,28,9,10,9,33,32,meio
-2004/05,28,Drnovice,8,35,28,9,8,11,28,27,rebaixamento
+2004/05,28,Drnovice,8,35,28,9,8,11,28,27,meio
 2004/05,28,Chmel Blšany,9,31,28,7,10,11,23,35,meio
 2004/05,28,Mladá Boleslav,10,30,28,6,12,10,26,33,meio
 2004/05,28,Zbrojovka Brno,11,30,28,8,6,14,26,39,meio
@@ -5734,7 +5734,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,29,Slovan Liberec,5,45,29,14,9,6,44,25,meio
 2004/05,29,Jablonec,6,42,29,11,9,9,31,27,meio
 2004/05,29,Baník Ostrava,7,37,29,9,10,10,33,34,meio
-2004/05,29,Drnovice,8,35,29,9,8,12,29,31,rebaixamento
+2004/05,29,Drnovice,8,35,29,9,8,12,29,31,meio
 2004/05,29,Zlín,9,33,29,7,12,10,29,34,meio
 2004/05,29,Příbram,10,32,29,8,8,13,28,41,meio
 2004/05,29,Chmel Blšany,11,31,29,7,10,12,24,37,meio
@@ -5750,7 +5750,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,30,Slovan Liberec,5,46,30,14,10,6,45,26,meio
 2004/05,30,Jablonec,6,45,30,12,9,9,33,27,meio
 2004/05,30,Baník Ostrava,7,37,30,9,10,11,33,36,meio
-2004/05,30,Drnovice,8,35,30,9,8,13,30,34,rebaixamento
+2004/05,30,Drnovice,8,35,30,9,8,13,30,34,meio
 2004/05,30,Příbram,9,35,30,9,8,13,30,41,meio
 2004/05,30,Zlín,10,33,30,7,12,11,29,35,meio
 2004/05,30,Zbrojovka Brno,11,33,30,9,6,15,30,42,meio

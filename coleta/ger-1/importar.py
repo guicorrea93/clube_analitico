@@ -99,6 +99,27 @@ NOMES_ARTILHEIRO = {
 CORRECOES_DIR = DADOS / "correcoes"
 DATAS: dict[str, list] = {}
 RELEGATION: dict[int, str] = {}
+# observação da linha da classificação, pelo motivo da queda ou da permanência (D-18; parecer de 26/12/2026, item 1):
+# (ano, clube) -> texto. Fonte: a nota da tabela da Wikipédia (1964–65 Bundesliga).
+OBS_CLASSIF: dict[tuple, str] = {
+    (1964, "Hertha BSC"): "rebaixado pela federação, com a licença cassada por pagamentos irregulares a jogadores "
+                          "(terminou em 14º)",
+    (1964, "Karlsruher SC"): "rebaixado em campo (15º) e readmitido: a liga passou a 18 clubes depois da cassação do Hertha",
+    (1964, "FC Schalke 04"): "rebaixado em campo (16º) e readmitido: a liga passou a 18 clubes depois da cassação do Hertha",
+}
+# trava "pontos fora de ordem" do testar_carga (ordem.py, parecer de 26/12/2026): casos legítimos. Lido com ast, sem
+# executar o importador; tem de ficar um dicionário literal. Eras antigas: os que pararam na fase de grupos seguem pela
+# posição no grupo; os pontos da linha somam também a eliminatória antes do grupo.
+EXCECOES_ORDEM = {
+    ("1954/55", "Kickers Offenbach", "Wormatia Worms"): "à frente no grupo 2 da fase final (4 pontos cada, saldo -1 x -5); "
+                                                        "os 7 pontos do Wormatia somam as 2 eliminatórias",
+    ("1957/58", "Pirmasens", "Colônia"): "à frente no grupo 1 da fase final (2 x 1 ponto); os 4 pontos do Colônia somam a "
+                                         "eliminatória",
+    ("1958/59", "Pirmasens", "Werder Bremen"): "à frente no grupo 2 da fase final (4 x 3 pontos); os 5 pontos do Werder "
+                                               "somam a eliminatória",
+    ("1961/62", "Tasmania Berlin", "Schalke 04"): "à frente no grupo 1 da fase final (3 pontos cada, saldo 0 x -1); os 5 "
+                                                  "pontos do Schalke somam a eliminatória",
+}
 FICHAS = RAIZ / "data" / "cache" / "ogol-ger-1" / "fichas"
 
 # mando trocado na base: (ano, data, mandante da base, visitante da base) -> motivo
@@ -1030,7 +1051,8 @@ def main() -> None:
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + ajuste.get(c, 0), "ajuste_pontos": ajuste.get(c, 0),
                 "situacao": "campeao" if pos == 1 and not sem_titulo else "rebaixado" if c in rebaixados else None,
                 "fonte": fonte_ordem if c in ordem else "calculada (campanha nos grupos)",
-                "observacao": ((w and next((notas_wiki.traduzir(x["hth"] or x["nota"]) for x in w["times"] if x["clube"] == c), None)) or None)
+                "observacao": OBS_CLASSIF.get((a, c)) or
+                ((w and next((notas_wiki.traduzir(x["hth"] or x["nota"]) for x in w["times"] if x["clube"] == c), None)) or None)
                 if c in ordem else "não foi ao grupo final"})
 
         # ---- partidas, gols, cartões, estatísticas

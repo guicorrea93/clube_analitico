@@ -3865,7 +3865,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,1,Brigittenauer AC,5,2,1,1,0,0,2,1,meio
 1931/32,1,Admira Wacker,6,1,1,0,1,0,1,1,meio
 1931/32,1,Floridsdorfer AC,7,1,1,0,1,0,1,1,meio
-1931/32,1,Wiener Sport-Club,8,0,1,0,0,1,2,4,rebaixamento
+1931/32,1,Wiener Sport-Club,8,0,1,0,0,1,2,4,meio
 1931/32,1,Wacker Viena,9,0,1,0,0,1,1,2,meio
 1931/32,1,Hakoah Viena,10,0,1,0,0,1,1,3,meio
 1931/32,1,Rapid Viena,11,0,1,0,0,1,0,3,meio
@@ -3877,7 +3877,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,2,Austria Viena,5,2,2,1,0,1,7,7,meio
 1931/32,2,Brigittenauer AC,6,2,2,1,0,1,4,4,meio
 1931/32,2,Rapid Viena,7,2,2,1,0,1,5,6,meio
-1931/32,2,Slovan HAC,8,2,2,1,0,1,3,4,rebaixamento
+1931/32,2,Slovan HAC,8,2,2,1,0,1,3,4,meio
 1931/32,2,Floridsdorfer AC,9,1,2,0,1,1,3,4,meio
 1931/32,2,Wiener Sport-Club,10,1,2,0,1,1,3,5,meio
 1931/32,2,Admira Wacker,11,1,2,0,1,1,1,2,meio
@@ -3889,7 +3889,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,3,Austria Viena,5,4,3,2,0,1,10,9,meio
 1931/32,3,Wacker Viena,6,3,3,1,1,1,5,4,meio
 1931/32,3,Nicholson Viena,7,3,3,1,1,1,6,5,meio
-1931/32,3,Wiener Sport-Club,8,2,3,0,2,1,5,7,rebaixamento
+1931/32,3,Wiener Sport-Club,8,2,3,0,2,1,5,7,meio
 1931/32,3,Slovan HAC,9,2,3,1,0,2,3,6,meio
 1931/32,3,Floridsdorfer AC,10,1,3,0,1,2,3,5,meio
 1931/32,3,Admira Wacker,11,1,3,0,1,2,2,5,meio
@@ -3901,7 +3901,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,4,Wacker Viena,5,4,4,1,2,1,8,7,meio
 1931/32,4,Nicholson Viena,6,4,4,1,2,1,9,8,meio
 1931/32,4,Austria Viena,7,4,4,2,0,2,12,13,meio
-1931/32,4,Admira Wacker,8,3,4,1,1,2,6,7,rebaixamento
+1931/32,4,Admira Wacker,8,3,4,1,1,2,6,7,meio
 1931/32,4,Floridsdorfer AC,9,3,4,1,1,2,4,5,meio
 1931/32,4,Wiener Sport-Club,10,2,4,0,2,2,6,10,meio
 1931/32,4,Slovan HAC,11,2,4,1,0,3,3,16,meio
@@ -3913,7 +3913,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,5,Admira Wacker,5,5,5,2,1,2,8,7,meio
 1931/32,5,Wacker Viena,6,5,5,1,3,1,9,8,meio
 1931/32,5,Austria Viena,7,5,5,2,1,2,13,14,meio
-1931/32,5,Nicholson Viena,8,4,5,1,2,2,10,12,rebaixamento
+1931/32,5,Nicholson Viena,8,4,5,1,2,2,10,12,meio
 1931/32,5,Wiener Sport-Club,9,4,5,1,2,2,8,11,meio
 1931/32,5,Floridsdorfer AC,10,3,5,1,1,3,5,7,meio
 1931/32,5,Slovan HAC,11,2,5,1,0,4,3,18,meio
@@ -3925,7 +3925,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,6,Brigittenauer AC,5,7,6,3,1,2,9,10,meio
 1931/32,6,Nicholson Viena,6,6,6,2,2,2,15,12,meio
 1931/32,6,Wacker Viena,7,6,6,1,4,1,10,9,meio
-1931/32,6,Austria Viena,8,6,6,2,2,2,14,15,rebaixamento
+1931/32,6,Austria Viena,8,6,6,2,2,2,14,15,meio
 1931/32,6,Wiener Sport-Club,9,4,6,1,2,3,9,15,meio
 1931/32,6,Floridsdorfer AC,10,3,6,1,1,4,5,12,meio
 1931/32,6,Slovan HAC,11,3,6,1,1,4,4,19,meio
@@ -3937,7 +3937,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,7,Brigittenauer AC,5,9,7,4,1,2,10,10,meio
 1931/32,7,Wacker Viena,6,8,7,2,4,1,12,9,meio
 1931/32,7,Austria Viena,7,8,7,3,2,2,17,16,meio
-1931/32,7,Nicholson Viena,8,6,7,2,2,3,16,16,rebaixamento
+1931/32,7,Nicholson Viena,8,6,7,2,2,3,16,16,meio
 1931/32,7,Wiener Sport-Club,9,4,7,1,2,4,10,21,meio
 1931/32,7,Floridsdorfer AC,10,3,7,1,1,5,5,14,meio
 1931/32,7,Slovan HAC,11,3,7,1,1,5,4,20,meio
@@ -3949,7 +3949,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,8,Wacker Viena,5,10,8,3,4,1,16,10,meio
 1931/32,8,Austria Viena,6,10,8,4,2,2,19,16,meio
 1931/32,8,Brigittenauer AC,7,9,8,4,1,3,10,12,meio
-1931/32,8,Nicholson Viena,8,6,8,2,2,4,16,18,rebaixamento
+1931/32,8,Nicholson Viena,8,6,8,2,2,4,16,18,meio
 1931/32,8,Wiener Sport-Club,9,4,8,1,2,5,10,24,meio
 1931/32,8,Hakoah Viena,10,3,8,1,1,6,7,21,meio
 1931/32,8,Floridsdorfer AC,11,3,8,1,1,6,5,15,meio
@@ -3961,7 +3961,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,9,Wacker Viena,5,12,9,4,4,1,17,10,meio
 1931/32,9,Austria Viena,6,12,9,5,2,2,26,21,meio
 1931/32,9,Brigittenauer AC,7,10,9,4,2,3,11,13,meio
-1931/32,9,Nicholson Viena,8,6,9,2,2,5,16,20,rebaixamento
+1931/32,9,Nicholson Viena,8,6,9,2,2,5,16,20,meio
 1931/32,9,Wiener Sport-Club,9,5,9,1,3,5,11,25,meio
 1931/32,9,Hakoah Viena,10,4,9,1,2,6,8,22,meio
 1931/32,9,Slovan HAC,11,4,9,1,2,6,5,22,meio
@@ -3973,7 +3973,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,10,Austria Viena,5,14,10,6,2,2,32,22,meio
 1931/32,10,Wacker Viena,6,12,10,4,4,2,18,14,meio
 1931/32,10,Brigittenauer AC,7,10,10,4,2,4,11,16,meio
-1931/32,10,Wiener Sport-Club,8,7,10,2,3,5,14,25,rebaixamento
+1931/32,10,Wiener Sport-Club,8,7,10,2,3,5,14,25,meio
 1931/32,10,Nicholson Viena,9,6,10,2,2,6,16,22,meio
 1931/32,10,Slovan HAC,10,6,10,2,2,6,7,22,meio
 1931/32,10,Hakoah Viena,11,4,10,1,2,7,9,28,meio
@@ -3985,7 +3985,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,11,Austria Viena,5,14,11,6,2,3,32,25,meio
 1931/32,11,Wacker Viena,6,13,11,4,5,2,19,15,meio
 1931/32,11,Brigittenauer AC,7,12,11,5,2,4,13,17,meio
-1931/32,11,Wiener Sport-Club,8,9,11,3,3,5,20,26,rebaixamento
+1931/32,11,Wiener Sport-Club,8,9,11,3,3,5,20,26,meio
 1931/32,11,Slovan HAC,9,7,11,2,3,6,8,23,meio
 1931/32,11,Nicholson Viena,10,6,11,2,2,7,17,24,meio
 1931/32,11,Hakoah Viena,11,4,11,1,2,8,10,34,meio
@@ -3997,7 +3997,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,12,Austria Viena,5,14,12,6,2,4,32,26,meio
 1931/32,12,Wiener AC,6,14,12,6,2,4,26,22,meio
 1931/32,12,Brigittenauer AC,7,14,12,6,2,4,17,19,meio
-1931/32,12,Wiener Sport-Club,8,9,12,3,3,6,24,31,rebaixamento
+1931/32,12,Wiener Sport-Club,8,9,12,3,3,6,24,31,meio
 1931/32,12,Nicholson Viena,9,8,12,3,2,7,20,26,meio
 1931/32,12,Slovan HAC,10,7,12,2,3,7,10,26,meio
 1931/32,12,Hakoah Viena,11,5,12,1,3,8,11,35,meio
@@ -4009,7 +4009,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,13,Brigittenauer AC,5,15,13,6,3,4,18,20,meio
 1931/32,13,Austria Viena,6,14,13,6,2,5,33,29,meio
 1931/32,13,Wacker Viena,7,14,13,4,6,3,20,20,meio
-1931/32,13,Wiener Sport-Club,8,10,13,3,4,6,27,34,rebaixamento
+1931/32,13,Wiener Sport-Club,8,10,13,3,4,6,27,34,meio
 1931/32,13,Nicholson Viena,9,9,13,3,3,7,21,27,meio
 1931/32,13,Slovan HAC,10,7,13,2,3,8,10,27,meio
 1931/32,13,Hakoah Viena,11,7,13,2,3,8,12,35,meio
@@ -4021,7 +4021,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,14,Austria Viena,5,16,14,7,2,5,39,29,meio
 1931/32,14,Brigittenauer AC,6,15,14,6,3,5,19,22,meio
 1931/32,14,Wacker Viena,7,14,14,4,6,4,20,26,meio
-1931/32,14,Nicholson Viena,8,11,14,4,3,7,25,28,rebaixamento
+1931/32,14,Nicholson Viena,8,11,14,4,3,7,25,28,meio
 1931/32,14,Wiener Sport-Club,9,10,14,3,4,7,27,40,meio
 1931/32,14,Slovan HAC,10,9,14,3,3,8,12,28,meio
 1931/32,14,Floridsdorfer AC,11,7,14,3,1,10,27,33,meio
@@ -4033,7 +4033,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,15,Wiener AC,5,18,15,7,4,4,33,27,meio
 1931/32,15,Brigittenauer AC,6,16,15,6,4,5,20,23,meio
 1931/32,15,Wacker Viena,7,16,15,5,6,4,23,28,meio
-1931/32,15,Nicholson Viena,8,11,15,4,3,8,25,32,rebaixamento
+1931/32,15,Nicholson Viena,8,11,15,4,3,8,25,32,meio
 1931/32,15,Wiener Sport-Club,9,10,15,3,4,8,29,43,meio
 1931/32,15,Slovan HAC,10,9,15,3,3,9,14,31,meio
 1931/32,15,Hakoah Viena,11,8,15,2,4,9,13,45,meio
@@ -4045,7 +4045,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,16,Wiener AC,5,20,16,8,4,4,35,27,meio
 1931/32,16,Wacker Viena,6,16,16,5,6,5,23,30,meio
 1931/32,16,Brigittenauer AC,7,16,16,6,4,6,20,27,meio
-1931/32,16,Nicholson Viena,8,11,16,4,3,9,27,37,rebaixamento
+1931/32,16,Nicholson Viena,8,11,16,4,3,9,27,37,meio
 1931/32,16,Wiener Sport-Club,9,10,16,3,4,9,31,47,meio
 1931/32,16,Slovan HAC,10,10,16,3,4,9,15,32,meio
 1931/32,16,Floridsdorfer AC,11,9,16,4,1,11,33,41,meio
@@ -4057,7 +4057,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,17,Wiener AC,5,20,17,8,4,5,36,30,meio
 1931/32,17,Wacker Viena,6,16,17,5,6,6,24,33,meio
 1931/32,17,Brigittenauer AC,7,16,17,6,4,7,20,31,meio
-1931/32,17,Nicholson Viena,8,13,17,5,3,9,30,38,rebaixamento
+1931/32,17,Nicholson Viena,8,13,17,5,3,9,30,38,meio
 1931/32,17,Floridsdorfer AC,9,11,17,5,1,11,36,42,meio
 1931/32,17,Wiener Sport-Club,10,10,17,3,4,10,32,51,meio
 1931/32,17,Slovan HAC,11,10,17,3,4,10,15,33,meio
@@ -4069,7 +4069,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,18,Wiener AC,5,20,18,8,4,6,36,32,meio
 1931/32,18,Wacker Viena,6,18,18,6,6,6,26,33,meio
 1931/32,18,Brigittenauer AC,7,18,18,7,4,7,22,32,meio
-1931/32,18,Nicholson Viena,8,14,18,5,4,9,31,39,rebaixamento
+1931/32,18,Nicholson Viena,8,14,18,5,4,9,31,39,meio
 1931/32,18,Floridsdorfer AC,9,12,18,5,2,11,37,43,meio
 1931/32,18,Wiener Sport-Club,10,11,18,3,5,10,33,52,meio
 1931/32,18,Slovan HAC,11,10,18,3,4,11,15,35,meio
@@ -4081,7 +4081,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,19,Wiener AC,5,21,19,8,5,6,37,33,meio
 1931/32,19,Wacker Viena,6,19,19,6,7,6,27,34,meio
 1931/32,19,Brigittenauer AC,7,19,19,7,5,7,23,33,meio
-1931/32,19,Nicholson Viena,8,15,19,5,5,9,32,40,rebaixamento
+1931/32,19,Nicholson Viena,8,15,19,5,5,9,32,40,meio
 1931/32,19,Floridsdorfer AC,9,13,19,5,3,11,39,45,meio
 1931/32,19,Wiener Sport-Club,10,12,19,3,6,10,34,53,meio
 1931/32,19,Slovan HAC,11,11,19,3,5,11,17,37,meio
@@ -4093,7 +4093,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,20,Wiener AC,5,21,20,8,5,7,38,36,meio
 1931/32,20,Wacker Viena,6,21,20,7,7,6,30,36,meio
 1931/32,20,Brigittenauer AC,7,21,20,8,5,7,26,35,meio
-1931/32,20,Nicholson Viena,8,17,20,6,5,9,33,40,rebaixamento
+1931/32,20,Nicholson Viena,8,17,20,6,5,9,33,40,meio
 1931/32,20,Floridsdorfer AC,9,13,20,5,3,12,41,48,meio
 1931/32,20,Wiener Sport-Club,10,12,20,3,6,11,34,54,meio
 1931/32,20,Hakoah Viena,11,12,20,3,6,11,22,59,meio
@@ -4105,7 +4105,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,21,Wiener AC,5,22,21,8,6,7,40,38,meio
 1931/32,21,Wacker Viena,6,21,21,7,7,7,32,39,meio
 1931/32,21,Brigittenauer AC,7,21,21,8,5,8,27,38,meio
-1931/32,21,Nicholson Viena,8,18,21,6,6,9,35,42,rebaixamento
+1931/32,21,Nicholson Viena,8,18,21,6,6,9,35,42,meio
 1931/32,21,Wiener Sport-Club,9,14,21,4,6,11,36,55,meio
 1931/32,21,Hakoah Viena,10,14,21,4,6,11,25,61,meio
 1931/32,21,Floridsdorfer AC,11,13,21,5,3,13,43,52,meio
@@ -4117,7 +4117,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1931/32,22,Wiener AC,5,24,22,9,6,7,44,40,meio
 1931/32,22,Wacker Viena,6,21,22,7,7,8,32,42,meio
 1931/32,22,Brigittenauer AC,7,21,22,8,5,9,28,43,meio
-1931/32,22,Nicholson Viena,8,19,22,6,7,9,36,43,rebaixamento
+1931/32,22,Nicholson Viena,8,19,22,6,7,9,36,43,meio
 1931/32,22,Wiener Sport-Club,9,16,22,5,6,11,41,56,meio
 1931/32,22,Hakoah Viena,10,15,22,4,7,11,26,62,meio
 1931/32,22,Floridsdorfer AC,11,13,22,5,3,14,44,56,meio
@@ -6237,7 +6237,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,1,Floridsdorfer AC,3,2,1,1,0,0,6,4,meio
 1943/44,1,Austria Viena,4,2,1,1,0,0,3,2,meio
 1943/44,1,Wacker Viena,5,0,1,0,0,1,4,6,meio
-1943/44,1,Markersdorf,6,0,1,0,0,1,2,3,rebaixamento
+1943/44,1,Markersdorf,6,0,1,0,0,1,2,3,meio
 1943/44,1,Wiener Sport-Club,7,0,1,0,0,1,1,3,meio
 1943/44,1,FC Wien,8,0,1,0,0,1,0,3,meio
 1943/44,2,Rapid Viena,1,3,2,1,1,0,5,2,titulo
@@ -6245,7 +6245,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,2,First Vienna,3,2,1,1,0,0,3,1,meio
 1943/44,2,Austria Viena,4,2,2,1,0,1,5,5,meio
 1943/44,2,Markersdorf,5,2,2,1,0,1,4,4,meio
-1943/44,2,Wacker Viena,6,2,2,1,0,1,7,8,rebaixamento
+1943/44,2,Wacker Viena,6,2,2,1,0,1,7,8,meio
 1943/44,2,FC Wien,7,2,2,1,0,1,4,5,meio
 1943/44,2,Wiener AC,8,0,1,0,0,1,2,4,meio
 1943/44,2,Wiener Sport-Club,9,0,2,0,0,2,2,5,meio
@@ -6254,7 +6254,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,3,Rapid Viena,3,3,3,1,1,1,6,4,meio
 1943/44,3,Wacker Viena,4,3,3,1,1,1,9,10,meio
 1943/44,3,FC Wien,5,3,3,1,1,1,7,8,meio
-1943/44,3,First Vienna,6,2,2,1,0,1,7,6,rebaixamento
+1943/44,3,First Vienna,6,2,2,1,0,1,7,6,meio
 1943/44,3,Markersdorf,7,2,2,1,0,1,4,4,meio
 1943/44,3,Wiener AC,8,2,2,1,0,1,7,8,meio
 1943/44,3,Wiener Sport-Club,9,1,3,0,1,2,4,7,meio
@@ -6263,7 +6263,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,4,First Vienna,3,4,3,2,0,1,13,7,meio
 1943/44,4,Wiener AC,4,4,3,2,0,1,14,14,meio
 1943/44,4,Austria Viena,5,4,4,2,0,2,8,12,meio
-1943/44,4,Rapid Viena,6,3,3,1,1,1,6,4,rebaixamento
+1943/44,4,Rapid Viena,6,3,3,1,1,1,6,4,meio
 1943/44,4,Wacker Viena,7,3,4,1,1,2,10,16,meio
 1943/44,4,Markersdorf,8,2,3,1,0,2,10,11,meio
 1943/44,4,Wiener Sport-Club,9,1,4,0,1,3,5,9,meio
@@ -6272,7 +6272,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,5,Wiener AC,3,6,4,3,0,1,16,15,meio
 1943/44,5,FC Wien,4,5,4,2,1,1,9,9,meio
 1943/44,5,Markersdorf,5,4,4,2,0,2,12,11,meio
-1943/44,5,Austria Viena,6,4,5,2,0,3,9,16,rebaixamento
+1943/44,5,Austria Viena,6,4,5,2,0,3,9,16,meio
 1943/44,5,Rapid Viena,7,3,4,1,1,2,7,6,meio
 1943/44,5,Wacker Viena,8,3,5,1,1,3,10,18,meio
 1943/44,5,Wiener Sport-Club,9,1,5,0,1,4,8,14,meio
@@ -6281,7 +6281,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,6,Wiener AC,3,8,5,4,0,1,20,15,meio
 1943/44,6,Markersdorf,4,6,5,3,0,2,14,12,meio
 1943/44,6,Austria Viena,5,6,6,3,0,3,13,17,meio
-1943/44,6,FC Wien,6,5,5,2,1,2,11,16,rebaixamento
+1943/44,6,FC Wien,6,5,5,2,1,2,11,16,meio
 1943/44,6,Rapid Viena,7,3,5,1,1,3,8,8,meio
 1943/44,6,Wacker Viena,8,3,6,1,1,4,10,22,meio
 1943/44,6,Wiener Sport-Club,9,1,6,0,1,5,9,18,meio
@@ -6290,7 +6290,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,7,Wiener AC,3,10,6,5,0,1,24,16,meio
 1943/44,7,FC Wien,4,7,6,3,1,2,14,18,meio
 1943/44,7,Markersdorf,5,6,6,3,0,3,15,14,meio
-1943/44,7,Austria Viena,6,6,6,3,0,3,13,17,rebaixamento
+1943/44,7,Austria Viena,6,6,6,3,0,3,13,17,meio
 1943/44,7,Rapid Viena,7,3,6,1,1,4,10,18,meio
 1943/44,7,Wacker Viena,8,3,7,1,1,5,12,25,meio
 1943/44,7,Wiener Sport-Club,9,1,7,0,1,6,10,22,meio
@@ -6299,7 +6299,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,8,Wiener AC,3,10,7,5,0,2,25,20,meio
 1943/44,8,Markersdorf,4,8,7,4,0,3,18,15,meio
 1943/44,8,Austria Viena,5,8,7,4,0,3,17,18,meio
-1943/44,8,FC Wien,6,7,7,3,1,3,15,21,rebaixamento
+1943/44,8,FC Wien,6,7,7,3,1,3,15,21,meio
 1943/44,8,Rapid Viena,7,5,7,2,1,4,12,19,meio
 1943/44,8,Wacker Viena,8,3,8,1,1,6,13,27,meio
 1943/44,8,Wiener Sport-Club,9,1,7,0,1,6,10,22,meio
@@ -6308,7 +6308,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,9,Wiener AC,3,11,8,5,1,2,27,22,meio
 1943/44,9,FC Wien,4,9,8,4,1,3,19,21,meio
 1943/44,9,Markersdorf,5,8,8,4,0,4,19,24,meio
-1943/44,9,Austria Viena,6,8,8,4,0,4,17,22,rebaixamento
+1943/44,9,Austria Viena,6,8,8,4,0,4,17,22,meio
 1943/44,9,Rapid Viena,7,5,8,2,1,5,13,21,meio
 1943/44,9,Wiener Sport-Club,8,3,8,1,1,6,12,23,meio
 1943/44,9,Wacker Viena,9,3,8,1,1,6,13,27,meio
@@ -6317,7 +6317,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,10,Wiener AC,3,11,8,5,1,2,27,22,meio
 1943/44,10,Austria Viena,4,10,9,5,0,4,20,23,meio
 1943/44,10,FC Wien,5,9,9,4,1,4,19,22,meio
-1943/44,10,Markersdorf,6,8,9,4,0,5,20,27,rebaixamento
+1943/44,10,Markersdorf,6,8,9,4,0,5,20,27,meio
 1943/44,10,Rapid Viena,7,7,9,3,1,5,14,21,meio
 1943/44,10,Wacker Viena,8,3,9,1,1,7,13,30,meio
 1943/44,10,Wiener Sport-Club,9,3,9,1,1,7,12,28,meio
@@ -6326,7 +6326,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,11,Wiener AC,3,12,9,5,2,2,28,23,meio
 1943/44,11,FC Wien,4,10,10,4,2,4,20,23,meio
 1943/44,11,Austria Viena,5,10,10,5,0,5,24,29,meio
-1943/44,11,Markersdorf,6,10,10,5,0,5,23,28,rebaixamento
+1943/44,11,Markersdorf,6,10,10,5,0,5,23,28,meio
 1943/44,11,Rapid Viena,7,7,10,3,1,6,16,24,meio
 1943/44,11,Wacker Viena,8,5,10,2,1,7,19,34,meio
 1943/44,11,Wiener Sport-Club,9,3,10,1,1,8,13,31,meio
@@ -6335,7 +6335,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,12,Wiener AC,3,12,10,5,2,3,28,24,meio
 1943/44,12,Austria Viena,4,12,11,6,0,5,26,29,meio
 1943/44,12,FC Wien,5,11,11,4,3,4,20,23,meio
-1943/44,12,Markersdorf,6,10,10,5,0,5,23,28,rebaixamento
+1943/44,12,Markersdorf,6,10,10,5,0,5,23,28,meio
 1943/44,12,Rapid Viena,7,7,11,3,1,7,16,26,meio
 1943/44,12,Wacker Viena,8,5,11,2,1,8,19,35,meio
 1943/44,12,Wiener Sport-Club,9,5,11,2,1,8,14,31,meio
@@ -6344,7 +6344,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,13,Wiener AC,3,14,11,6,2,3,29,24,meio
 1943/44,13,Austria Viena,4,12,12,6,0,6,27,31,meio
 1943/44,13,FC Wien,5,11,12,4,3,5,20,24,meio
-1943/44,13,Markersdorf,6,10,11,5,0,6,23,29,rebaixamento
+1943/44,13,Markersdorf,6,10,11,5,0,6,23,29,meio
 1943/44,13,Rapid Viena,7,7,11,3,1,7,16,26,meio
 1943/44,13,Wiener Sport-Club,8,7,12,3,1,8,15,31,meio
 1943/44,13,Wacker Viena,9,5,12,2,1,9,19,41,meio
@@ -6353,7 +6353,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,14,Wiener AC,3,14,12,6,2,4,31,28,meio
 1943/44,14,Austria Viena,4,12,13,6,0,7,28,35,meio
 1943/44,14,FC Wien,5,11,12,4,3,5,20,24,meio
-1943/44,14,Markersdorf,6,10,12,5,0,7,26,33,rebaixamento
+1943/44,14,Markersdorf,6,10,12,5,0,7,26,33,meio
 1943/44,14,Rapid Viena,7,9,12,4,1,7,20,28,meio
 1943/44,14,Wacker Viena,8,7,13,3,1,9,23,44,meio
 1943/44,14,Wiener Sport-Club,9,7,13,3,1,9,16,33,meio
@@ -6362,7 +6362,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,15,Wiener AC,3,14,13,6,2,5,32,30,meio
 1943/44,15,Austria Viena,4,14,14,7,0,7,30,36,meio
 1943/44,15,Markersdorf,5,11,13,5,1,7,29,36,meio
-1943/44,15,FC Wien,6,11,13,4,3,6,22,28,rebaixamento
+1943/44,15,FC Wien,6,11,13,4,3,6,22,28,meio
 1943/44,15,Rapid Viena,7,10,13,4,2,7,23,31,meio
 1943/44,15,Wacker Viena,8,9,14,4,1,9,25,45,meio
 1943/44,15,Wiener Sport-Club,9,7,14,3,1,10,17,35,meio
@@ -6371,7 +6371,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,16,Wiener AC,3,14,14,6,2,6,33,35,meio
 1943/44,16,Austria Viena,4,14,14,7,0,7,30,36,meio
 1943/44,16,Markersdorf,5,13,14,6,1,7,36,38,meio
-1943/44,16,FC Wien,6,13,14,5,3,6,24,29,rebaixamento
+1943/44,16,FC Wien,6,13,14,5,3,6,24,29,meio
 1943/44,16,Rapid Viena,7,10,14,4,2,8,24,34,meio
 1943/44,16,Wiener Sport-Club,8,9,15,4,1,10,22,36,meio
 1943/44,16,Wacker Viena,9,9,15,4,1,10,26,47,meio
@@ -6380,7 +6380,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,17,Austria Viena,3,16,15,8,0,7,32,37,meio
 1943/44,17,Markersdorf,4,14,15,6,2,7,38,40,meio
 1943/44,17,Wiener AC,5,14,15,6,2,7,34,37,meio
-1943/44,17,FC Wien,6,14,15,5,4,6,26,31,rebaixamento
+1943/44,17,FC Wien,6,14,15,5,4,6,26,31,meio
 1943/44,17,Rapid Viena,7,11,15,4,3,8,28,38,meio
 1943/44,17,Wacker Viena,8,10,16,4,2,10,30,51,meio
 1943/44,17,Wiener Sport-Club,9,9,15,4,1,10,22,36,meio
@@ -6389,7 +6389,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1943/44,18,Wiener AC,3,16,16,7,2,7,35,37,meio
 1943/44,18,FC Wien,4,16,16,6,4,6,30,34,meio
 1943/44,18,Austria Viena,5,16,16,8,0,8,35,41,meio
-1943/44,18,Markersdorf,6,15,16,6,3,7,43,45,rebaixamento
+1943/44,18,Markersdorf,6,15,16,6,3,7,43,45,meio
 1943/44,18,Rapid Viena,7,13,16,5,3,8,37,42,meio
 1943/44,18,Wacker Viena,8,10,16,4,2,10,30,51,meio
 1943/44,18,Wiener Sport-Club,9,9,16,4,1,11,26,45,meio
@@ -12519,7 +12519,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,1,Simmeringer SC,6,1,1,0,1,0,4,4,meio
 1965/66,1,LASK,7,1,1,0,1,0,1,1,meio
 1965/66,1,Wiener Sport-Club,8,1,1,0,1,0,1,1,meio
-1965/66,1,Admira Wacker,9,1,1,0,1,0,0,0,rebaixamento
+1965/66,1,Admira Wacker,9,1,1,0,1,0,0,0,meio
 1965/66,1,Wacker Innsbruck,10,1,1,0,1,0,0,0,meio
 1965/66,1,Rapid Viena,11,0,1,0,0,1,1,3,meio
 1965/66,1,SV Schwechat,12,0,1,0,0,1,1,3,meio
@@ -12533,7 +12533,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,2,Red Bull Salzburg,6,2,2,1,0,1,4,2,meio
 1965/66,2,Rapid Viena,7,2,2,1,0,1,5,4,meio
 1965/66,2,FC Kärnten,8,2,2,1,0,1,7,7,meio
-1965/66,2,Wiener Sport-Club,9,2,2,0,2,0,3,3,rebaixamento
+1965/66,2,Wiener Sport-Club,9,2,2,0,2,0,3,3,meio
 1965/66,2,1. Wiener Neustädter SC,10,2,2,1,0,1,3,4,meio
 1965/66,2,Simmeringer SC,11,1,2,0,1,1,4,5,meio
 1965/66,2,Grazer AK,12,1,2,0,1,1,2,5,meio
@@ -12547,7 +12547,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,3,FC Kärnten,6,3,3,1,1,1,8,8,meio
 1965/66,3,Kapfenberger SV,7,3,3,1,1,1,6,7,meio
 1965/66,3,1. Wiener Neustädter SC,8,3,3,1,1,1,5,6,meio
-1965/66,3,SV Schwechat,9,2,3,1,0,2,6,6,rebaixamento
+1965/66,3,SV Schwechat,9,2,3,1,0,2,6,6,meio
 1965/66,3,Red Bull Salzburg,10,2,3,1,0,2,6,7,meio
 1965/66,3,Wiener Sport-Club,11,2,3,0,2,1,4,5,meio
 1965/66,3,Grazer AK,12,2,3,0,2,1,4,7,meio
@@ -12561,7 +12561,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,4,FC Kärnten,6,5,4,2,1,1,10,8,meio
 1965/66,4,Wiener Sport-Club,7,4,4,1,2,1,6,5,meio
 1965/66,4,Kapfenberger SV,8,4,4,1,2,1,6,7,meio
-1965/66,4,Simmeringer SC,9,3,4,1,1,2,7,10,rebaixamento
+1965/66,4,Simmeringer SC,9,3,4,1,1,2,7,10,meio
 1965/66,4,1. Wiener Neustädter SC,10,3,4,1,1,2,6,14,meio
 1965/66,4,Red Bull Salzburg,11,2,4,1,0,3,6,8,meio
 1965/66,4,SV Schwechat,12,2,4,1,0,3,6,8,meio
@@ -12575,7 +12575,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,5,LASK,6,6,5,2,2,1,10,8,meio
 1965/66,5,FC Kärnten,7,5,5,2,1,2,11,11,meio
 1965/66,5,SV Schwechat,8,4,5,2,0,3,7,8,meio
-1965/66,5,Kapfenberger SV,9,4,5,1,2,2,6,13,rebaixamento
+1965/66,5,Kapfenberger SV,9,4,5,1,2,2,6,13,meio
 1965/66,5,Simmeringer SC,10,3,5,1,1,3,8,15,meio
 1965/66,5,1. Wiener Neustädter SC,11,3,5,1,1,3,6,15,meio
 1965/66,5,Grazer AK,12,2,5,0,2,3,6,12,meio
@@ -12589,7 +12589,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,6,Wiener Sport-Club,6,6,6,2,2,2,11,8,meio
 1965/66,6,SV Schwechat,7,6,6,3,0,3,8,8,meio
 1965/66,6,FC Kärnten,8,5,6,2,1,3,11,12,meio
-1965/66,6,Kapfenberger SV,9,5,6,1,3,2,6,13,rebaixamento
+1965/66,6,Kapfenberger SV,9,5,6,1,3,2,6,13,meio
 1965/66,6,Simmeringer SC,10,4,6,1,2,3,11,18,meio
 1965/66,6,1. Wiener Neustädter SC,11,4,6,1,2,3,9,18,meio
 1965/66,6,First Vienna,12,2,6,1,0,5,11,20,meio
@@ -12603,7 +12603,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,7,Wiener Sport-Club,6,8,7,3,2,2,14,8,meio
 1965/66,7,FC Kärnten,7,7,7,3,1,3,13,12,meio
 1965/66,7,SV Schwechat,8,6,7,3,0,4,8,10,meio
-1965/66,7,Kapfenberger SV,9,5,7,1,3,3,7,17,rebaixamento
+1965/66,7,Kapfenberger SV,9,5,7,1,3,3,7,17,meio
 1965/66,7,First Vienna,10,4,7,2,0,5,13,20,meio
 1965/66,7,Red Bull Salzburg,11,4,7,2,0,5,11,18,meio
 1965/66,7,Simmeringer SC,12,4,7,1,2,4,11,20,meio
@@ -12617,7 +12617,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,8,LASK,6,9,8,3,3,2,13,10,meio
 1965/66,8,FC Kärnten,7,7,8,3,1,4,14,15,meio
 1965/66,8,First Vienna,8,6,8,3,0,5,17,21,meio
-1965/66,8,SV Schwechat,9,6,8,3,0,5,9,13,rebaixamento
+1965/66,8,SV Schwechat,9,6,8,3,0,5,9,13,meio
 1965/66,8,Kapfenberger SV,10,6,8,1,4,3,11,21,meio
 1965/66,8,Red Bull Salzburg,11,4,8,2,0,6,13,23,meio
 1965/66,8,Simmeringer SC,12,4,8,1,2,5,12,24,meio
@@ -12631,7 +12631,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,9,LASK,6,10,9,3,4,2,14,11,meio
 1965/66,9,FC Kärnten,7,9,9,4,1,4,16,15,meio
 1965/66,9,First Vienna,8,8,9,4,0,5,19,22,meio
-1965/66,9,SV Schwechat,9,7,9,3,1,5,10,14,rebaixamento
+1965/66,9,SV Schwechat,9,7,9,3,1,5,10,14,meio
 1965/66,9,1. Wiener Neustädter SC,10,6,9,2,2,5,12,23,meio
 1965/66,9,Kapfenberger SV,11,6,9,1,4,4,11,25,meio
 1965/66,9,Grazer AK,12,5,9,1,3,5,12,23,meio
@@ -12645,7 +12645,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,10,LASK,6,10,10,3,4,3,14,12,meio
 1965/66,10,FC Kärnten,7,10,10,4,2,4,16,15,meio
 1965/66,10,First Vienna,8,10,10,5,0,5,20,22,meio
-1965/66,10,SV Schwechat,9,9,10,4,1,5,13,14,rebaixamento
+1965/66,10,SV Schwechat,9,9,10,4,1,5,13,14,meio
 1965/66,10,Kapfenberger SV,10,7,10,1,5,4,11,25,meio
 1965/66,10,Simmeringer SC,11,6,10,2,2,6,13,28,meio
 1965/66,10,1. Wiener Neustädter SC,12,6,10,2,2,6,12,27,meio
@@ -12659,7 +12659,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,11,First Vienna,6,12,11,6,0,5,24,23,meio
 1965/66,11,FC Kärnten,7,11,11,4,3,4,18,17,meio
 1965/66,11,LASK,8,10,11,3,4,4,14,15,meio
-1965/66,11,SV Schwechat,9,9,11,4,1,6,14,17,rebaixamento
+1965/66,11,SV Schwechat,9,9,11,4,1,6,14,17,meio
 1965/66,11,1. Wiener Neustädter SC,10,8,11,3,2,6,14,28,meio
 1965/66,11,Grazer AK,11,7,11,2,3,6,15,26,meio
 1965/66,11,Kapfenberger SV,12,7,11,1,5,5,12,27,meio
@@ -12673,7 +12673,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,12,First Vienna,6,13,12,6,1,5,25,24,meio
 1965/66,12,FC Kärnten,7,12,12,4,4,4,19,18,meio
 1965/66,12,SV Schwechat,8,11,12,5,1,6,19,20,meio
-1965/66,12,LASK,9,11,12,3,5,4,14,15,rebaixamento
+1965/66,12,LASK,9,11,12,3,5,4,14,15,meio
 1965/66,12,1. Wiener Neustädter SC,10,9,12,3,3,6,15,29,meio
 1965/66,12,Grazer AK,11,7,12,2,3,7,15,30,meio
 1965/66,12,Kapfenberger SV,12,7,12,1,5,6,15,32,meio
@@ -12687,7 +12687,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,13,Wacker Innsbruck,6,13,13,5,3,5,20,13,meio
 1965/66,13,LASK,7,13,13,4,5,4,19,16,meio
 1965/66,13,SV Schwechat,8,13,13,6,1,6,22,21,meio
-1965/66,13,FC Kärnten,9,13,13,4,5,4,20,19,rebaixamento
+1965/66,13,FC Kärnten,9,13,13,4,5,4,20,19,meio
 1965/66,13,Grazer AK,10,9,13,3,3,7,17,31,meio
 1965/66,13,1. Wiener Neustädter SC,11,9,13,3,3,7,16,33,meio
 1965/66,13,Kapfenberger SV,12,8,13,1,6,6,16,33,meio
@@ -12701,7 +12701,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,14,Wacker Innsbruck,6,14,14,5,4,5,20,13,meio
 1965/66,14,SV Schwechat,7,14,14,6,2,6,23,22,meio
 1965/66,14,LASK,8,13,14,4,5,5,19,19,meio
-1965/66,14,FC Kärnten,9,13,14,4,5,5,21,22,rebaixamento
+1965/66,14,FC Kärnten,9,13,14,4,5,5,21,22,meio
 1965/66,14,Grazer AK,10,10,14,3,4,7,17,31,meio
 1965/66,14,Kapfenberger SV,11,10,14,2,6,6,17,33,meio
 1965/66,14,1. Wiener Neustädter SC,12,9,14,3,3,8,16,38,meio
@@ -12715,7 +12715,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,15,Wacker Innsbruck,6,16,15,6,4,5,22,13,meio
 1965/66,15,LASK,7,14,15,4,6,5,19,19,meio
 1965/66,15,SV Schwechat,8,14,15,6,2,7,23,24,meio
-1965/66,15,FC Kärnten,9,13,15,4,5,6,21,23,rebaixamento
+1965/66,15,FC Kärnten,9,13,15,4,5,6,21,23,meio
 1965/66,15,Kapfenberger SV,10,12,15,3,6,6,19,34,meio
 1965/66,15,Grazer AK,11,11,15,3,5,7,17,31,meio
 1965/66,15,1. Wiener Neustädter SC,12,10,15,3,4,8,16,38,meio
@@ -12729,7 +12729,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,16,First Vienna,6,18,16,8,2,6,33,28,meio
 1965/66,16,LASK,7,16,16,5,6,5,22,21,meio
 1965/66,16,SV Schwechat,8,16,16,7,2,7,24,24,meio
-1965/66,16,FC Kärnten,9,13,16,4,5,7,23,26,rebaixamento
+1965/66,16,FC Kärnten,9,13,16,4,5,7,23,26,meio
 1965/66,16,Grazer AK,10,13,16,4,5,7,21,32,meio
 1965/66,16,Kapfenberger SV,11,13,16,3,7,6,19,34,meio
 1965/66,16,1. Wiener Neustädter SC,12,10,16,3,4,9,17,42,meio
@@ -12743,7 +12743,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,17,Wacker Innsbruck,6,19,17,7,5,5,24,14,meio
 1965/66,17,SV Schwechat,7,16,17,7,2,8,26,27,meio
 1965/66,17,LASK,8,16,17,5,6,6,24,25,meio
-1965/66,17,FC Kärnten,9,14,17,4,6,7,24,27,rebaixamento
+1965/66,17,FC Kärnten,9,14,17,4,6,7,24,27,meio
 1965/66,17,Grazer AK,10,14,17,4,6,7,22,33,meio
 1965/66,17,Kapfenberger SV,11,13,17,3,7,7,19,36,meio
 1965/66,17,Red Bull Salzburg,12,10,17,3,4,10,18,37,meio
@@ -12757,7 +12757,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,18,Wacker Innsbruck,6,20,18,7,6,5,24,14,meio
 1965/66,18,SV Schwechat,7,18,18,8,2,8,30,27,meio
 1965/66,18,LASK,8,16,18,5,6,7,24,27,meio
-1965/66,18,Grazer AK,9,15,18,4,7,7,22,33,rebaixamento
+1965/66,18,Grazer AK,9,15,18,4,7,7,22,33,meio
 1965/66,18,FC Kärnten,10,14,18,4,6,8,24,29,meio
 1965/66,18,Kapfenberger SV,11,14,18,3,8,7,19,36,meio
 1965/66,18,Red Bull Salzburg,12,10,18,3,4,11,19,43,meio
@@ -12771,7 +12771,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,19,Wacker Innsbruck,6,21,19,7,7,5,24,14,meio
 1965/66,19,SV Schwechat,7,19,19,8,3,8,30,27,meio
 1965/66,19,LASK,8,18,19,6,6,7,28,27,meio
-1965/66,19,Grazer AK,9,16,19,4,8,7,24,35,rebaixamento
+1965/66,19,Grazer AK,9,16,19,4,8,7,24,35,meio
 1965/66,19,FC Kärnten,10,15,19,4,7,8,24,29,meio
 1965/66,19,Kapfenberger SV,11,14,19,3,8,8,19,40,meio
 1965/66,19,1. Wiener Neustädter SC,12,12,19,4,4,11,18,47,meio
@@ -12785,7 +12785,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,20,First Vienna,6,22,20,9,4,7,38,34,meio
 1965/66,20,SV Schwechat,7,21,20,9,3,8,34,28,meio
 1965/66,20,LASK,8,18,20,6,6,8,28,29,meio
-1965/66,20,Grazer AK,9,18,20,5,8,7,26,35,rebaixamento
+1965/66,20,Grazer AK,9,18,20,5,8,7,26,35,meio
 1965/66,20,FC Kärnten,10,17,20,5,7,8,25,29,meio
 1965/66,20,Kapfenberger SV,11,16,20,4,8,8,20,40,meio
 1965/66,20,1. Wiener Neustädter SC,12,12,20,4,4,12,18,51,meio
@@ -12799,7 +12799,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,21,Wacker Innsbruck,6,23,21,8,7,6,27,18,meio
 1965/66,21,SV Schwechat,7,21,21,9,3,9,35,34,meio
 1965/66,21,Grazer AK,8,20,21,6,8,7,29,36,meio
-1965/66,21,LASK,9,19,21,6,7,8,30,31,rebaixamento
+1965/66,21,LASK,9,19,21,6,7,8,30,31,meio
 1965/66,21,FC Kärnten,10,19,21,6,7,8,28,30,meio
 1965/66,21,Kapfenberger SV,11,16,21,4,8,9,21,43,meio
 1965/66,21,1. Wiener Neustädter SC,12,14,21,5,4,12,21,52,meio
@@ -12813,7 +12813,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,22,Wacker Innsbruck,6,23,22,8,7,7,27,20,meio
 1965/66,22,SV Schwechat,7,21,22,9,3,10,36,36,meio
 1965/66,22,LASK,8,21,22,7,7,8,32,32,meio
-1965/66,22,FC Kärnten,9,21,22,7,7,8,30,30,rebaixamento
+1965/66,22,FC Kärnten,9,21,22,7,7,8,30,30,meio
 1965/66,22,Grazer AK,10,20,22,6,8,8,29,37,meio
 1965/66,22,Kapfenberger SV,11,18,22,5,8,9,23,44,meio
 1965/66,22,1. Wiener Neustädter SC,12,16,22,6,4,12,23,53,meio
@@ -12827,7 +12827,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,23,Wacker Innsbruck,6,24,23,8,8,7,28,21,meio
 1965/66,23,LASK,7,23,23,8,7,8,36,33,meio
 1965/66,23,FC Kärnten,8,23,23,8,7,8,34,31,meio
-1965/66,23,Grazer AK,9,22,23,7,8,8,31,38,rebaixamento
+1965/66,23,Grazer AK,9,22,23,7,8,8,31,38,meio
 1965/66,23,SV Schwechat,10,21,23,9,3,11,37,38,meio
 1965/66,23,Kapfenberger SV,11,18,23,5,8,10,25,49,meio
 1965/66,23,1. Wiener Neustädter SC,12,16,23,6,4,13,23,57,meio
@@ -12841,7 +12841,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,24,FC Kärnten,6,25,24,9,7,8,35,31,meio
 1965/66,24,Wacker Innsbruck,7,24,24,8,8,8,28,24,meio
 1965/66,24,LASK,8,23,24,8,7,9,36,34,meio
-1965/66,24,Grazer AK,9,22,24,7,8,9,33,42,rebaixamento
+1965/66,24,Grazer AK,9,22,24,7,8,9,33,42,meio
 1965/66,24,SV Schwechat,10,21,24,9,3,12,38,40,meio
 1965/66,24,Kapfenberger SV,11,19,24,5,9,10,25,49,meio
 1965/66,24,1. Wiener Neustädter SC,12,17,24,6,5,13,23,57,meio
@@ -12855,7 +12855,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,25,FC Kärnten,6,27,25,10,7,8,37,32,meio
 1965/66,25,LASK,7,25,25,9,7,9,41,36,meio
 1965/66,25,Wacker Innsbruck,8,24,25,8,8,9,30,29,meio
-1965/66,25,SV Schwechat,9,22,25,9,4,12,38,40,rebaixamento
+1965/66,25,SV Schwechat,9,22,25,9,4,12,38,40,meio
 1965/66,25,Grazer AK,10,22,25,7,8,10,33,44,meio
 1965/66,25,Kapfenberger SV,11,20,25,5,10,10,25,49,meio
 1965/66,25,1. Wiener Neustädter SC,12,17,25,6,5,14,24,59,meio
@@ -12869,7 +12869,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1965/66,26,First Vienna,6,29,26,11,7,8,53,49,meio
 1965/66,26,LASK,7,27,26,10,7,9,45,37,meio
 1965/66,26,Wacker Innsbruck,8,25,26,8,9,9,32,31,meio
-1965/66,26,SV Schwechat,9,23,26,9,5,12,40,42,rebaixamento
+1965/66,26,SV Schwechat,9,23,26,9,5,12,40,42,meio
 1965/66,26,Grazer AK,10,23,26,7,9,10,35,46,meio
 1965/66,26,Kapfenberger SV,11,20,26,5,10,11,26,51,meio
 1965/66,26,1. Wiener Neustädter SC,12,19,26,7,5,14,30,60,meio
@@ -14539,7 +14539,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,1,WSG Tirol,5,2,1,1,0,0,2,1,meio
 1970/71,1,Admira Wacker,6,2,1,1,0,0,1,0,meio
 1970/71,1,Red Bull Salzburg,7,2,1,1,0,0,1,0,meio
-1970/71,1,Rapid Viena,8,1,1,0,1,0,1,1,rebaixamento
+1970/71,1,Rapid Viena,8,1,1,0,1,0,1,1,meio
 1970/71,1,Wacker Viena,9,1,1,0,1,0,1,1,meio
 1970/71,1,Radenthein,10,0,1,0,0,1,3,4,meio
 1970/71,1,Grazer AK,11,0,1,0,0,1,1,2,meio
@@ -14555,7 +14555,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,2,Sturm Graz,5,2,2,1,0,1,3,2,meio
 1970/71,2,Radenthein,6,2,2,1,0,1,5,5,meio
 1970/71,2,VÖEST Linz,7,2,2,1,0,1,4,4,meio
-1970/71,2,WSG Tirol,8,2,2,1,0,1,4,4,rebaixamento
+1970/71,2,WSG Tirol,8,2,2,1,0,1,4,4,meio
 1970/71,2,Wacker Innsbruck,9,2,2,1,0,1,4,4,meio
 1970/71,2,Simmeringer SC,10,2,2,1,0,1,3,3,meio
 1970/71,2,LASK,11,2,2,1,0,1,5,6,meio
@@ -14571,7 +14571,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,3,Admira Wacker,5,4,3,2,0,1,7,3,meio
 1970/71,3,Sturm Graz,6,4,3,2,0,1,4,2,meio
 1970/71,3,Wacker Innsbruck,7,4,3,2,0,1,7,6,meio
-1970/71,3,Wiener Sport-Club,8,3,3,1,1,1,6,4,rebaixamento
+1970/71,3,Wiener Sport-Club,8,3,3,1,1,1,6,4,meio
 1970/71,3,Schwarz-Weiß Bregenz,9,2,3,1,0,2,5,5,meio
 1970/71,3,Simmeringer SC,10,2,3,1,0,2,5,6,meio
 1970/71,3,LASK,11,2,3,1,0,2,6,9,meio
@@ -14587,7 +14587,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,4,First Vienna,5,5,4,2,1,1,6,4,meio
 1970/71,4,Wacker Innsbruck,6,5,4,2,1,1,8,7,meio
 1970/71,4,Red Bull Salzburg,7,5,4,2,1,1,5,4,meio
-1970/71,4,Radenthein,8,4,4,2,0,2,6,9,rebaixamento
+1970/71,4,Radenthein,8,4,4,2,0,2,6,9,meio
 1970/71,4,Wiener Sport-Club,9,3,4,1,1,2,6,5,meio
 1970/71,4,Schwarz-Weiß Bregenz,10,3,4,1,1,2,6,6,meio
 1970/71,4,Austria Viena,11,3,4,1,1,2,4,4,meio
@@ -14603,7 +14603,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,5,Red Bull Salzburg,5,7,5,3,1,1,7,5,meio
 1970/71,5,Sturm Graz,6,6,5,3,0,2,8,5,meio
 1970/71,5,Wiener Sport-Club,7,5,5,2,1,2,9,5,meio
-1970/71,5,Austria Viena,8,5,5,2,1,2,5,4,rebaixamento
+1970/71,5,Austria Viena,8,5,5,2,1,2,5,4,meio
 1970/71,5,Wacker Innsbruck,9,5,5,2,1,2,8,10,meio
 1970/71,5,Radenthein,10,5,5,2,1,2,7,10,meio
 1970/71,5,Schwarz-Weiß Bregenz,11,4,5,1,2,2,7,7,meio
@@ -14619,7 +14619,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,6,WSG Tirol,5,7,6,3,1,2,12,9,meio
 1970/71,6,Wacker Innsbruck,6,7,6,3,1,2,12,10,meio
 1970/71,6,First Vienna,7,7,6,3,1,2,9,7,meio
-1970/71,6,Austria Viena,8,7,6,3,1,2,7,5,rebaixamento
+1970/71,6,Austria Viena,8,7,6,3,1,2,7,5,meio
 1970/71,6,Wiener Sport-Club,9,6,6,2,2,2,12,8,meio
 1970/71,6,Radenthein,10,6,6,2,2,2,9,12,meio
 1970/71,6,VÖEST Linz,11,5,6,2,1,3,8,12,meio
@@ -14635,7 +14635,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,7,Sturm Graz,5,9,7,4,1,2,10,5,meio
 1970/71,7,First Vienna,6,9,7,4,1,2,11,7,meio
 1970/71,7,Wiener Sport-Club,7,8,7,3,2,2,13,8,meio
-1970/71,7,Wacker Innsbruck,8,7,7,3,1,3,12,11,rebaixamento
+1970/71,7,Wacker Innsbruck,8,7,7,3,1,3,12,11,meio
 1970/71,7,Austria Viena,9,7,7,3,1,3,8,7,meio
 1970/71,7,LASK,10,6,7,3,0,4,13,17,meio
 1970/71,7,Radenthein,11,6,7,2,2,3,9,14,meio
@@ -14651,7 +14651,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,8,Wacker Innsbruck,5,9,8,4,1,3,16,11,meio
 1970/71,8,Wiener Sport-Club,6,9,8,3,3,2,14,9,meio
 1970/71,8,WSG Tirol,7,9,8,4,1,3,17,13,meio
-1970/71,8,First Vienna,8,9,8,4,1,3,11,11,rebaixamento
+1970/71,8,First Vienna,8,9,8,4,1,3,11,11,meio
 1970/71,8,LASK,9,8,8,4,0,4,19,18,meio
 1970/71,8,Austria Viena,10,8,8,3,2,3,10,9,meio
 1970/71,8,Grazer AK,11,7,8,3,1,4,11,13,meio
@@ -14667,7 +14667,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,9,Sturm Graz,5,11,9,5,1,3,13,8,meio
 1970/71,9,Red Bull Salzburg,6,11,9,4,3,2,13,14,meio
 1970/71,9,WSG Tirol,7,10,9,4,2,3,18,14,meio
-1970/71,9,LASK,8,9,9,4,1,4,20,19,rebaixamento
+1970/71,9,LASK,8,9,9,4,1,4,20,19,meio
 1970/71,9,Austria Viena,9,9,9,3,3,3,10,9,meio
 1970/71,9,First Vienna,10,9,9,4,1,4,12,13,meio
 1970/71,9,VÖEST Linz,11,8,9,3,2,4,12,16,meio
@@ -14683,7 +14683,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,10,Wiener Sport-Club,5,12,10,4,4,2,17,11,meio
 1970/71,10,Wacker Innsbruck,6,11,10,5,1,4,17,12,meio
 1970/71,10,WSG Tirol,7,11,10,4,3,3,20,16,meio
-1970/71,10,Austria Viena,8,11,10,4,3,3,12,10,rebaixamento
+1970/71,10,Austria Viena,8,11,10,4,3,3,12,10,meio
 1970/71,10,LASK,9,10,10,4,2,4,21,20,meio
 1970/71,10,First Vienna,10,10,10,4,2,4,13,14,meio
 1970/71,10,VÖEST Linz,11,10,10,4,2,4,13,16,meio
@@ -14699,7 +14699,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,11,Wiener Sport-Club,5,13,11,4,5,2,17,11,meio
 1970/71,11,WSG Tirol,6,13,11,5,3,3,23,18,meio
 1970/71,11,Sturm Graz,7,13,11,6,1,4,17,12,meio
-1970/71,11,LASK,8,11,11,4,3,4,23,22,rebaixamento
+1970/71,11,LASK,8,11,11,4,3,4,23,22,meio
 1970/71,11,Austria Viena,9,11,11,4,3,4,14,13,meio
 1970/71,11,First Vienna,10,11,11,4,3,4,14,15,meio
 1970/71,11,VÖEST Linz,11,11,11,4,3,4,14,17,meio
@@ -14715,7 +14715,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,12,Wacker Innsbruck,5,14,12,6,2,4,20,14,meio
 1970/71,12,Wiener Sport-Club,6,13,12,4,5,3,18,13,meio
 1970/71,12,Sturm Graz,7,13,12,6,1,5,18,14,meio
-1970/71,12,First Vienna,8,13,12,5,3,4,16,16,rebaixamento
+1970/71,12,First Vienna,8,13,12,5,3,4,16,16,meio
 1970/71,12,Austria Viena,9,12,12,4,4,4,15,14,meio
 1970/71,12,VÖEST Linz,10,12,12,4,4,4,16,19,meio
 1970/71,12,LASK,11,11,12,4,3,5,23,25,meio
@@ -14731,7 +14731,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,13,Wiener Sport-Club,5,15,13,5,5,3,21,14,meio
 1970/71,13,WSG Tirol,6,15,13,6,3,4,26,21,meio
 1970/71,13,First Vienna,7,14,13,5,4,4,16,16,meio
-1970/71,13,Sturm Graz,8,13,13,6,1,6,19,16,rebaixamento
+1970/71,13,Sturm Graz,8,13,13,6,1,6,19,16,meio
 1970/71,13,VÖEST Linz,9,13,13,4,5,4,17,20,meio
 1970/71,13,Austria Viena,10,12,13,4,4,5,16,17,meio
 1970/71,13,LASK,11,12,13,4,4,5,23,25,meio
@@ -14747,7 +14747,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,14,Wacker Innsbruck,5,16,14,7,2,5,26,16,meio
 1970/71,14,WSG Tirol,6,15,14,6,3,5,26,22,meio
 1970/71,14,Sturm Graz,7,14,14,6,2,6,19,16,meio
-1970/71,14,LASK,8,14,14,5,4,5,27,26,rebaixamento
+1970/71,14,LASK,8,14,14,5,4,5,27,26,meio
 1970/71,14,First Vienna,9,14,14,5,4,5,16,17,meio
 1970/71,14,VÖEST Linz,10,14,14,4,6,4,17,20,meio
 1970/71,14,Austria Viena,11,13,14,4,5,5,17,18,meio
@@ -14763,7 +14763,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,15,Wacker Innsbruck,5,18,15,8,2,5,27,16,meio
 1970/71,15,WSG Tirol,6,16,15,6,4,5,28,24,meio
 1970/71,15,VÖEST Linz,7,16,15,5,6,4,18,20,meio
-1970/71,15,First Vienna,8,15,15,5,5,5,18,19,rebaixamento
+1970/71,15,First Vienna,8,15,15,5,5,5,18,19,meio
 1970/71,15,Sturm Graz,9,14,15,6,2,7,19,17,meio
 1970/71,15,LASK,10,14,15,5,4,6,27,27,meio
 1970/71,15,Austria Viena,11,14,15,4,6,5,17,18,meio
@@ -14779,7 +14779,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,16,Wiener Sport-Club,5,19,16,6,7,3,31,17,meio
 1970/71,16,VÖEST Linz,6,18,16,6,6,4,22,20,meio
 1970/71,16,WSG Tirol,7,16,16,6,4,6,29,26,meio
-1970/71,16,LASK,8,16,16,6,4,6,31,29,rebaixamento
+1970/71,16,LASK,8,16,16,6,4,6,31,29,meio
 1970/71,16,First Vienna,9,16,16,5,6,5,20,21,meio
 1970/71,16,Grazer AK,10,15,16,7,1,8,19,29,meio
 1970/71,16,Sturm Graz,11,14,16,6,2,8,22,21,meio
@@ -14795,7 +14795,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,17,Admira Wacker,5,20,17,9,2,6,33,23,meio
 1970/71,17,VÖEST Linz,6,19,17,6,7,4,23,21,meio
 1970/71,17,First Vienna,7,18,17,6,6,5,22,22,meio
-1970/71,17,WSG Tirol,8,17,17,6,5,6,30,27,rebaixamento
+1970/71,17,WSG Tirol,8,17,17,6,5,6,30,27,meio
 1970/71,17,Sturm Graz,9,16,17,7,2,8,24,22,meio
 1970/71,17,LASK,10,16,17,6,4,7,31,30,meio
 1970/71,17,Grazer AK,11,16,17,7,2,8,21,31,meio
@@ -14811,7 +14811,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,18,VÖEST Linz,5,21,18,7,7,4,24,21,meio
 1970/71,18,Wiener Sport-Club,6,20,18,6,8,4,33,20,meio
 1970/71,18,WSG Tirol,7,19,18,7,5,6,31,27,meio
-1970/71,18,First Vienna,8,19,18,6,7,5,23,23,rebaixamento
+1970/71,18,First Vienna,8,19,18,6,7,5,23,23,meio
 1970/71,18,LASK,9,18,18,7,4,7,32,30,meio
 1970/71,18,Grazer AK,10,18,18,8,2,8,23,32,meio
 1970/71,18,Sturm Graz,11,16,18,7,2,9,25,24,meio
@@ -14827,7 +14827,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,19,Wiener Sport-Club,5,22,19,7,8,4,41,21,meio
 1970/71,19,Admira Wacker,6,22,19,10,2,7,36,26,meio
 1970/71,19,LASK,7,20,19,8,4,7,34,31,meio
-1970/71,19,First Vienna,8,20,19,6,8,5,25,25,rebaixamento
+1970/71,19,First Vienna,8,20,19,6,8,5,25,25,meio
 1970/71,19,WSG Tirol,9,19,19,7,5,7,31,30,meio
 1970/71,19,Sturm Graz,10,18,19,8,2,9,27,25,meio
 1970/71,19,Grazer AK,11,18,19,8,2,9,23,33,meio
@@ -14843,7 +14843,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,20,Admira Wacker,5,24,20,11,2,7,38,27,meio
 1970/71,20,Wiener Sport-Club,6,22,20,7,8,5,43,24,meio
 1970/71,20,LASK,7,22,20,9,4,7,37,33,meio
-1970/71,20,First Vienna,8,22,20,7,8,5,28,26,rebaixamento
+1970/71,20,First Vienna,8,22,20,7,8,5,28,26,meio
 1970/71,20,Sturm Graz,9,19,20,8,3,9,27,25,meio
 1970/71,20,WSG Tirol,10,19,20,7,5,8,31,31,meio
 1970/71,20,Grazer AK,11,18,20,8,2,10,24,36,meio
@@ -14859,7 +14859,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,21,VÖEST Linz,5,25,21,9,7,5,32,27,meio
 1970/71,21,LASK,6,24,21,10,4,7,40,35,meio
 1970/71,21,First Vienna,7,24,21,8,8,5,31,27,meio
-1970/71,21,Wiener Sport-Club,8,22,21,7,8,6,46,29,rebaixamento
+1970/71,21,Wiener Sport-Club,8,22,21,7,8,6,46,29,meio
 1970/71,21,WSG Tirol,9,20,21,7,6,8,33,33,meio
 1970/71,21,Grazer AK,10,20,21,9,2,10,25,36,meio
 1970/71,21,Sturm Graz,11,19,21,8,3,10,29,28,meio
@@ -14875,7 +14875,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,22,VÖEST Linz,5,26,22,9,8,5,33,28,meio
 1970/71,22,Admira Wacker,6,25,22,11,3,8,40,30,meio
 1970/71,22,Wiener Sport-Club,7,24,22,8,8,6,47,29,meio
-1970/71,22,LASK,8,24,22,10,4,8,41,39,rebaixamento
+1970/71,22,LASK,8,24,22,10,4,8,41,39,meio
 1970/71,22,WSG Tirol,9,22,22,8,6,8,34,33,meio
 1970/71,22,Sturm Graz,10,21,22,9,3,10,31,29,meio
 1970/71,22,Grazer AK,11,21,22,9,3,10,26,37,meio
@@ -14891,7 +14891,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,23,Admira Wacker,5,27,23,12,3,8,43,32,meio
 1970/71,23,VÖEST Linz,6,27,23,9,9,5,36,31,meio
 1970/71,23,Wiener Sport-Club,7,26,23,9,8,6,49,30,meio
-1970/71,23,LASK,8,24,23,10,4,9,42,41,rebaixamento
+1970/71,23,LASK,8,24,23,10,4,9,42,41,meio
 1970/71,23,Sturm Graz,9,23,23,10,3,10,33,30,meio
 1970/71,23,Grazer AK,10,23,23,10,3,10,30,38,meio
 1970/71,23,WSG Tirol,11,22,23,8,6,9,35,35,meio
@@ -14907,7 +14907,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,24,First Vienna,5,29,24,10,9,5,40,31,meio
 1970/71,24,VÖEST Linz,6,29,24,10,9,5,39,32,meio
 1970/71,24,Wiener Sport-Club,7,28,24,10,8,6,50,30,meio
-1970/71,24,LASK,8,26,24,11,4,9,45,41,rebaixamento
+1970/71,24,LASK,8,26,24,11,4,9,45,41,meio
 1970/71,24,Sturm Graz,9,23,24,10,3,11,33,31,meio
 1970/71,24,Grazer AK,10,23,24,10,3,11,30,44,meio
 1970/71,24,WSG Tirol,11,22,24,8,6,10,35,38,meio
@@ -14923,7 +14923,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,25,VÖEST Linz,5,30,25,10,10,5,39,32,meio
 1970/71,25,Wiener Sport-Club,6,29,25,10,9,6,51,31,meio
 1970/71,25,Admira Wacker,7,29,25,13,3,9,45,38,meio
-1970/71,25,LASK,8,27,25,11,5,9,46,42,rebaixamento
+1970/71,25,LASK,8,27,25,11,5,9,46,42,meio
 1970/71,25,WSG Tirol,9,24,25,9,6,10,42,39,meio
 1970/71,25,Sturm Graz,10,23,25,10,3,12,33,33,meio
 1970/71,25,Austria Viena,11,23,25,7,9,9,34,36,meio
@@ -14939,7 +14939,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,26,Admira Wacker,5,30,26,13,4,9,47,40,meio
 1970/71,26,VÖEST Linz,6,30,26,10,10,6,39,36,meio
 1970/71,26,Wiener Sport-Club,7,29,26,10,9,7,53,34,meio
-1970/71,26,LASK,8,29,26,12,5,9,47,42,rebaixamento
+1970/71,26,LASK,8,29,26,12,5,9,47,42,meio
 1970/71,26,Austria Viena,9,25,26,8,9,9,38,38,meio
 1970/71,26,WSG Tirol,10,24,26,9,6,11,44,43,meio
 1970/71,26,Grazer AK,11,24,26,10,4,12,32,48,meio
@@ -14955,7 +14955,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,27,VÖEST Linz,5,32,27,11,10,6,42,37,meio
 1970/71,27,Admira Wacker,6,30,27,13,4,10,48,43,meio
 1970/71,27,LASK,7,30,27,12,6,9,47,42,meio
-1970/71,27,Wiener Sport-Club,8,29,27,10,9,8,53,35,rebaixamento
+1970/71,27,Wiener Sport-Club,8,29,27,10,9,8,53,35,meio
 1970/71,27,WSG Tirol,9,26,27,10,6,11,45,43,meio
 1970/71,27,Grazer AK,10,26,27,11,4,12,33,48,meio
 1970/71,27,Austria Viena,11,25,27,8,9,10,38,39,meio
@@ -14971,7 +14971,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,28,VÖEST Linz,5,34,28,12,10,6,43,37,meio
 1970/71,28,LASK,6,32,28,13,6,9,50,43,meio
 1970/71,28,Admira Wacker,7,32,28,14,4,10,52,46,meio
-1970/71,28,Wiener Sport-Club,8,29,28,10,9,9,53,36,rebaixamento
+1970/71,28,Wiener Sport-Club,8,29,28,10,9,9,53,36,meio
 1970/71,28,WSG Tirol,9,28,28,11,6,11,46,43,meio
 1970/71,28,Grazer AK,10,28,28,12,4,12,34,48,meio
 1970/71,28,Austria Viena,11,27,28,9,9,10,39,39,meio
@@ -14987,7 +14987,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,29,VÖEST Linz,5,36,29,13,10,6,44,37,meio
 1970/71,29,LASK,6,34,29,14,6,9,52,44,meio
 1970/71,29,Admira Wacker,7,32,29,14,4,11,54,51,meio
-1970/71,29,Wiener Sport-Club,8,29,29,10,9,10,54,38,rebaixamento
+1970/71,29,Wiener Sport-Club,8,29,29,10,9,10,54,38,meio
 1970/71,29,WSG Tirol,9,29,29,11,7,11,48,45,meio
 1970/71,29,Grazer AK,10,28,29,12,4,13,35,50,meio
 1970/71,29,Austria Viena,11,27,29,9,9,11,40,43,meio
@@ -15003,7 +15003,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1970/71,30,LASK,5,36,30,15,6,9,53,44,meio
 1970/71,30,VÖEST Linz,6,36,30,13,10,7,44,38,meio
 1970/71,30,Admira Wacker,7,32,30,14,4,12,55,57,meio
-1970/71,30,WSG Tirol,8,31,30,12,7,11,50,45,rebaixamento
+1970/71,30,WSG Tirol,8,31,30,12,7,11,50,45,meio
 1970/71,30,Wiener Sport-Club,9,29,30,10,9,11,54,40,meio
 1970/71,30,Austria Viena,10,29,30,10,9,11,43,45,meio
 1970/71,30,Grazer AK,11,28,30,12,4,14,36,54,meio
@@ -24038,7 +24038,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,1,LASK,6,1,1,0,1,0,0,0,meio
 1996/97,1,SV Ried,7,1,1,0,1,0,0,0,meio
 1996/97,1,Sturm Graz,8,0,1,0,0,1,2,3,meio
-1996/97,1,Admira Wacker,9,0,1,0,0,1,0,1,rebaixamento
+1996/97,1,Admira Wacker,9,0,1,0,0,1,0,1,meio
 1996/97,1,VÖEST Linz,10,0,1,0,0,1,0,2,meio
 1996/97,2,Wacker Innsbruck,1,6,2,2,0,0,4,1,titulo
 1996/97,2,Austria Viena,2,6,2,2,0,0,4,2,meio
@@ -24048,7 +24048,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,2,Admira Wacker,6,1,2,0,1,1,2,3,meio
 1996/97,2,Sturm Graz,7,1,2,0,1,1,2,3,meio
 1996/97,2,SV Ried,8,1,2,0,1,1,1,2,meio
-1996/97,2,LASK,9,1,2,0,1,1,1,3,rebaixamento
+1996/97,2,LASK,9,1,2,0,1,1,1,3,meio
 1996/97,2,VÖEST Linz,10,0,2,0,0,2,0,3,meio
 1996/97,3,Austria Viena,1,9,3,3,0,0,5,2,titulo
 1996/97,3,Wacker Innsbruck,2,7,3,2,1,0,5,2,meio
@@ -24058,7 +24058,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,3,Grazer AK,6,2,3,0,2,1,3,4,meio
 1996/97,3,Sturm Graz,7,2,3,0,2,1,3,4,meio
 1996/97,3,LASK,8,2,3,0,2,1,2,4,meio
-1996/97,3,SV Ried,9,1,3,0,1,2,1,3,rebaixamento
+1996/97,3,SV Ried,9,1,3,0,1,2,1,3,meio
 1996/97,3,VÖEST Linz,10,1,3,0,1,2,1,4,meio
 1996/97,4,Austria Viena,1,10,4,3,1,0,6,3,titulo
 1996/97,4,Red Bull Salzburg,2,10,4,3,1,0,3,0,meio
@@ -24068,7 +24068,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,4,Sturm Graz,6,5,4,1,2,1,5,5,meio
 1996/97,4,Admira Wacker,7,3,4,0,3,1,5,6,meio
 1996/97,4,LASK,8,2,4,0,2,2,3,7,meio
-1996/97,4,SV Ried,9,1,4,0,1,3,2,5,rebaixamento
+1996/97,4,SV Ried,9,1,4,0,1,3,2,5,meio
 1996/97,4,VÖEST Linz,10,1,4,0,1,3,1,5,meio
 1996/97,5,Austria Viena,1,13,5,4,1,0,7,3,titulo
 1996/97,5,Wacker Innsbruck,2,11,5,3,2,0,10,4,meio
@@ -24078,7 +24078,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,5,Grazer AK,6,5,5,1,2,2,6,8,meio
 1996/97,5,SV Ried,7,4,5,1,1,3,6,5,meio
 1996/97,5,Admira Wacker,8,3,5,0,3,2,5,7,meio
-1996/97,5,LASK,9,3,5,0,3,2,4,8,rebaixamento
+1996/97,5,LASK,9,3,5,0,3,2,4,8,meio
 1996/97,5,VÖEST Linz,10,1,5,0,1,4,1,9,meio
 1996/97,6,Wacker Innsbruck,1,14,6,4,2,0,13,5,titulo
 1996/97,6,Red Bull Salzburg,2,14,6,4,2,0,8,1,meio
@@ -24088,7 +24088,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,6,Grazer AK,6,6,6,1,3,2,8,10,meio
 1996/97,6,SV Ried,7,4,6,1,1,4,6,9,meio
 1996/97,6,Admira Wacker,8,3,6,0,3,3,5,10,meio
-1996/97,6,LASK,9,3,6,0,3,3,5,11,rebaixamento
+1996/97,6,LASK,9,3,6,0,3,3,5,11,meio
 1996/97,6,VÖEST Linz,10,2,6,0,2,4,1,9,meio
 1996/97,7,Red Bull Salzburg,1,17,7,5,2,0,9,1,titulo
 1996/97,7,Wacker Innsbruck,2,14,7,4,2,1,13,6,meio
@@ -24098,7 +24098,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,7,Grazer AK,6,7,7,1,4,2,8,10,meio
 1996/97,7,LASK,7,6,7,1,3,3,7,12,meio
 1996/97,7,SV Ried,8,5,7,1,2,4,9,12,meio
-1996/97,7,Admira Wacker,9,4,7,0,4,3,6,11,rebaixamento
+1996/97,7,Admira Wacker,9,4,7,0,4,3,6,11,meio
 1996/97,7,VÖEST Linz,10,3,7,0,3,4,2,10,meio
 1996/97,8,Red Bull Salzburg,1,17,8,5,2,1,9,3,titulo
 1996/97,8,Wacker Innsbruck,2,15,8,4,3,1,14,7,meio
@@ -24108,7 +24108,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,8,Grazer AK,6,10,8,2,4,2,9,10,meio
 1996/97,8,LASK,7,9,8,2,3,3,10,13,meio
 1996/97,8,Admira Wacker,8,7,8,1,4,3,8,12,meio
-1996/97,8,SV Ried,9,5,8,1,2,5,10,14,rebaixamento
+1996/97,8,SV Ried,9,5,8,1,2,5,10,14,meio
 1996/97,8,VÖEST Linz,10,3,8,0,3,5,2,11,meio
 1996/97,9,Red Bull Salzburg,1,20,9,6,2,1,13,3,titulo
 1996/97,9,Wacker Innsbruck,2,18,9,5,3,1,15,7,meio
@@ -24118,7 +24118,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,9,Grazer AK,6,10,9,2,4,3,10,12,meio
 1996/97,9,LASK,7,10,9,2,4,3,10,13,meio
 1996/97,9,SV Ried,8,8,9,2,2,5,12,15,meio
-1996/97,9,Admira Wacker,9,7,9,1,4,4,9,16,rebaixamento
+1996/97,9,Admira Wacker,9,7,9,1,4,4,9,16,meio
 1996/97,9,VÖEST Linz,10,4,9,0,4,5,2,11,meio
 1996/97,10,Red Bull Salzburg,1,23,10,7,2,1,16,4,titulo
 1996/97,10,Wacker Innsbruck,2,21,10,6,3,1,17,7,meio
@@ -24128,7 +24128,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,10,LASK,6,11,10,2,5,3,10,13,meio
 1996/97,10,Sturm Graz,7,10,10,2,4,4,9,11,meio
 1996/97,10,SV Ried,8,8,10,2,2,6,12,16,meio
-1996/97,10,Admira Wacker,9,7,10,1,4,5,9,18,rebaixamento
+1996/97,10,Admira Wacker,9,7,10,1,4,5,9,18,meio
 1996/97,10,VÖEST Linz,10,5,10,0,5,5,2,11,meio
 1996/97,11,Red Bull Salzburg,1,24,11,7,3,1,17,5,titulo
 1996/97,11,Rapid Viena,2,21,11,5,6,0,21,8,meio
@@ -24138,7 +24138,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,11,Grazer AK,6,13,11,3,4,4,11,16,meio
 1996/97,11,SV Ried,7,11,11,3,2,6,14,16,meio
 1996/97,11,LASK,8,11,11,2,5,4,10,15,meio
-1996/97,11,VÖEST Linz,9,8,11,1,5,5,5,11,rebaixamento
+1996/97,11,VÖEST Linz,9,8,11,1,5,5,5,11,meio
 1996/97,11,Admira Wacker,10,8,11,1,5,5,10,19,meio
 1996/97,12,Red Bull Salzburg,1,27,12,8,3,1,18,5,titulo
 1996/97,12,Wacker Innsbruck,2,24,12,7,3,2,21,10,meio
@@ -24148,7 +24148,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,12,LASK,6,14,12,3,5,4,13,15,meio
 1996/97,12,Sturm Graz,7,13,12,3,4,5,13,13,meio
 1996/97,12,SV Ried,8,11,12,3,2,7,14,20,meio
-1996/97,12,VÖEST Linz,9,8,12,1,5,6,5,13,rebaixamento
+1996/97,12,VÖEST Linz,9,8,12,1,5,6,5,13,meio
 1996/97,12,Admira Wacker,10,8,12,1,5,6,10,22,meio
 1996/97,13,Red Bull Salzburg,1,28,13,8,4,1,18,5,titulo
 1996/97,13,Rapid Viena,2,24,13,6,6,1,25,13,meio
@@ -24158,7 +24158,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,13,Grazer AK,6,17,13,4,5,4,14,16,meio
 1996/97,13,Sturm Graz,7,16,13,4,4,5,16,13,meio
 1996/97,13,SV Ried,8,14,13,4,2,7,17,22,meio
-1996/97,13,VÖEST Linz,9,8,13,1,5,7,5,16,rebaixamento
+1996/97,13,VÖEST Linz,9,8,13,1,5,7,5,16,meio
 1996/97,13,Admira Wacker,10,8,13,1,5,7,11,24,meio
 1996/97,14,Red Bull Salzburg,1,28,14,8,4,2,18,7,titulo
 1996/97,14,Rapid Viena,2,27,14,7,6,1,27,13,meio
@@ -24168,7 +24168,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,14,Austria Viena,6,18,14,5,3,6,17,24,meio
 1996/97,14,Grazer AK,7,17,14,4,5,5,15,18,meio
 1996/97,14,SV Ried,8,14,14,4,2,8,17,25,meio
-1996/97,14,VÖEST Linz,9,11,14,2,5,7,7,16,rebaixamento
+1996/97,14,VÖEST Linz,9,11,14,2,5,7,7,16,meio
 1996/97,14,Admira Wacker,10,9,14,1,6,7,12,25,meio
 1996/97,15,Rapid Viena,1,30,15,8,6,1,30,14,titulo
 1996/97,15,Red Bull Salzburg,2,29,15,8,5,2,19,8,meio
@@ -24178,7 +24178,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,15,Grazer AK,6,18,15,4,6,5,16,19,meio
 1996/97,15,Austria Viena,7,18,15,5,3,7,17,27,meio
 1996/97,15,SV Ried,8,17,15,5,2,8,21,26,meio
-1996/97,15,Admira Wacker,9,12,15,2,6,7,15,25,rebaixamento
+1996/97,15,Admira Wacker,9,12,15,2,6,7,15,25,meio
 1996/97,15,VÖEST Linz,10,11,15,2,5,8,8,20,meio
 1996/97,16,Rapid Viena,1,33,16,9,6,1,31,14,titulo
 1996/97,16,Red Bull Salzburg,2,32,16,9,5,2,22,8,meio
@@ -24188,7 +24188,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,16,Sturm Graz,6,19,16,5,4,7,21,19,meio
 1996/97,16,Grazer AK,7,18,16,4,6,6,17,21,meio
 1996/97,16,SV Ried,8,17,16,5,2,9,21,29,meio
-1996/97,16,Admira Wacker,9,15,16,3,6,7,18,26,rebaixamento
+1996/97,16,Admira Wacker,9,15,16,3,6,7,18,26,meio
 1996/97,16,VÖEST Linz,10,11,16,2,5,9,8,21,meio
 1996/97,17,Rapid Viena,1,36,17,10,6,1,37,14,titulo
 1996/97,17,Red Bull Salzburg,2,35,17,10,5,2,23,8,meio
@@ -24198,7 +24198,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,17,Sturm Graz,6,20,17,5,5,7,23,21,meio
 1996/97,17,Grazer AK,7,19,17,4,7,6,19,23,meio
 1996/97,17,SV Ried,8,17,17,5,2,10,21,35,meio
-1996/97,17,Admira Wacker,9,15,17,3,6,8,18,27,rebaixamento
+1996/97,17,Admira Wacker,9,15,17,3,6,8,18,27,meio
 1996/97,17,VÖEST Linz,10,14,17,3,5,9,9,21,meio
 1996/97,18,Rapid Viena,1,37,18,10,7,1,38,15,titulo
 1996/97,18,Red Bull Salzburg,2,36,18,10,6,2,24,9,meio
@@ -24208,7 +24208,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,18,Sturm Graz,6,21,18,5,6,7,23,21,meio
 1996/97,18,Grazer AK,7,19,18,4,7,7,20,25,meio
 1996/97,18,Admira Wacker,8,18,18,4,6,8,19,27,meio
-1996/97,18,VÖEST Linz,9,17,18,4,5,9,11,22,rebaixamento
+1996/97,18,VÖEST Linz,9,17,18,4,5,9,11,22,meio
 1996/97,18,SV Ried,10,17,18,5,2,11,21,36,meio
 1996/97,19,Rapid Viena,1,40,19,11,7,1,42,17,titulo
 1996/97,19,Red Bull Salzburg,2,39,19,11,6,2,28,9,meio
@@ -24218,7 +24218,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,19,Sturm Graz,6,22,19,5,7,7,23,21,meio
 1996/97,19,Grazer AK,7,20,19,4,8,7,21,26,meio
 1996/97,19,VÖEST Linz,8,18,19,4,6,9,11,22,meio
-1996/97,19,Admira Wacker,9,18,19,4,6,9,19,31,rebaixamento
+1996/97,19,Admira Wacker,9,18,19,4,6,9,19,31,meio
 1996/97,19,SV Ried,10,17,19,5,2,12,22,38,meio
 1996/97,20,Rapid Viena,1,43,20,12,7,1,45,17,titulo
 1996/97,20,Red Bull Salzburg,2,40,20,11,7,2,28,9,meio
@@ -24228,7 +24228,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,20,Sturm Graz,6,23,20,5,8,7,24,22,meio
 1996/97,20,VÖEST Linz,7,21,20,5,6,9,14,22,meio
 1996/97,20,Grazer AK,8,20,20,4,8,8,21,29,meio
-1996/97,20,SV Ried,9,20,20,6,2,12,25,38,rebaixamento
+1996/97,20,SV Ried,9,20,20,6,2,12,25,38,meio
 1996/97,20,Admira Wacker,10,18,20,4,6,10,19,34,meio
 1996/97,21,Rapid Viena,1,43,21,12,7,2,45,18,titulo
 1996/97,21,Red Bull Salzburg,2,43,21,12,7,2,30,9,meio
@@ -24238,7 +24238,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,21,Sturm Graz,6,26,21,6,8,7,25,22,meio
 1996/97,21,Grazer AK,7,23,21,5,8,8,22,29,meio
 1996/97,21,VÖEST Linz,8,21,21,5,6,10,14,24,meio
-1996/97,21,SV Ried,9,20,21,6,2,13,25,41,rebaixamento
+1996/97,21,SV Ried,9,20,21,6,2,13,25,41,meio
 1996/97,21,Admira Wacker,10,18,21,4,6,11,19,35,meio
 1996/97,22,Rapid Viena,1,44,22,12,8,2,45,18,titulo
 1996/97,22,Red Bull Salzburg,2,44,22,12,8,2,30,9,meio
@@ -24248,7 +24248,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,22,Austria Viena,6,27,22,8,3,11,25,38,meio
 1996/97,22,Grazer AK,7,24,22,5,9,8,22,29,meio
 1996/97,22,VÖEST Linz,8,21,22,5,6,11,14,25,meio
-1996/97,22,Admira Wacker,9,21,22,5,6,11,22,37,rebaixamento
+1996/97,22,Admira Wacker,9,21,22,5,6,11,22,37,meio
 1996/97,22,SV Ried,10,21,22,6,3,13,25,41,meio
 1996/97,23,Red Bull Salzburg,1,47,23,13,8,2,32,10,titulo
 1996/97,23,Rapid Viena,2,44,23,12,8,3,45,21,meio
@@ -24258,7 +24258,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,23,Sturm Graz,6,28,23,6,10,7,25,22,meio
 1996/97,23,Grazer AK,7,25,23,5,10,8,23,30,meio
 1996/97,23,SV Ried,8,24,23,7,3,13,28,41,meio
-1996/97,23,Admira Wacker,9,22,23,5,7,11,23,38,rebaixamento
+1996/97,23,Admira Wacker,9,22,23,5,7,11,23,38,meio
 1996/97,23,VÖEST Linz,10,21,23,5,6,12,14,27,meio
 1996/97,24,Rapid Viena,1,47,24,13,8,3,47,21,titulo
 1996/97,24,Red Bull Salzburg,2,47,24,13,8,3,32,12,meio
@@ -24268,7 +24268,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,24,Austria Viena,6,31,24,9,4,11,27,38,meio
 1996/97,24,Grazer AK,7,28,24,6,10,8,24,30,meio
 1996/97,24,SV Ried,8,24,24,7,3,14,29,43,meio
-1996/97,24,Admira Wacker,9,22,24,5,7,12,24,41,rebaixamento
+1996/97,24,Admira Wacker,9,22,24,5,7,12,24,41,meio
 1996/97,24,VÖEST Linz,10,21,24,5,6,13,14,28,meio
 1996/97,25,Red Bull Salzburg,1,50,25,14,8,3,33,12,titulo
 1996/97,25,Rapid Viena,2,47,25,13,8,4,47,23,meio
@@ -24278,7 +24278,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,25,Grazer AK,6,31,25,7,10,8,26,31,meio
 1996/97,25,Austria Viena,7,31,25,9,4,12,27,39,meio
 1996/97,25,SV Ried,8,27,25,8,3,14,30,43,meio
-1996/97,25,VÖEST Linz,9,22,25,5,7,13,15,29,rebaixamento
+1996/97,25,VÖEST Linz,9,22,25,5,7,13,15,29,meio
 1996/97,25,Admira Wacker,10,22,25,5,7,13,24,42,meio
 1996/97,26,Red Bull Salzburg,1,51,26,14,9,3,33,12,titulo
 1996/97,26,Rapid Viena,2,50,26,14,8,4,49,24,meio
@@ -24288,7 +24288,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,26,Grazer AK,6,32,26,7,11,8,27,32,meio
 1996/97,26,Austria Viena,7,32,26,9,5,12,28,40,meio
 1996/97,26,SV Ried,8,28,26,8,4,14,32,45,meio
-1996/97,26,VÖEST Linz,9,23,26,5,8,13,17,31,rebaixamento
+1996/97,26,VÖEST Linz,9,23,26,5,8,13,17,31,meio
 1996/97,26,Admira Wacker,10,22,26,5,7,14,25,44,meio
 1996/97,27,Rapid Viena,1,53,27,15,8,4,53,26,titulo
 1996/97,27,Red Bull Salzburg,2,51,27,14,9,4,33,13,meio
@@ -24298,7 +24298,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,27,Grazer AK,6,35,27,8,11,8,28,32,meio
 1996/97,27,Austria Viena,7,33,27,9,6,12,30,42,meio
 1996/97,27,SV Ried,8,31,27,9,4,14,34,46,meio
-1996/97,27,VÖEST Linz,9,23,27,5,8,14,19,35,rebaixamento
+1996/97,27,VÖEST Linz,9,23,27,5,8,14,19,35,meio
 1996/97,27,Admira Wacker,10,22,27,5,7,15,25,51,meio
 1996/97,28,Rapid Viena,1,54,28,15,9,4,54,27,titulo
 1996/97,28,Red Bull Salzburg,2,54,28,15,9,4,36,14,meio
@@ -24308,7 +24308,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,28,Grazer AK,6,35,28,8,11,9,29,35,meio
 1996/97,28,Austria Viena,7,34,28,9,7,12,31,43,meio
 1996/97,28,SV Ried,8,31,28,9,4,15,34,47,meio
-1996/97,28,VÖEST Linz,9,24,28,5,9,14,20,36,rebaixamento
+1996/97,28,VÖEST Linz,9,24,28,5,9,14,20,36,meio
 1996/97,28,Admira Wacker,10,22,28,5,7,16,25,53,meio
 1996/97,29,Rapid Viena,1,57,29,16,9,4,57,27,titulo
 1996/97,29,Red Bull Salzburg,2,55,29,15,10,4,37,15,meio
@@ -24318,7 +24318,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,29,Grazer AK,6,35,29,8,11,10,29,36,meio
 1996/97,29,SV Ried,7,34,29,10,4,15,36,48,meio
 1996/97,29,Austria Viena,8,34,29,9,7,13,32,45,meio
-1996/97,29,VÖEST Linz,9,24,29,5,9,15,20,37,rebaixamento
+1996/97,29,VÖEST Linz,9,24,29,5,9,15,20,37,meio
 1996/97,29,Admira Wacker,10,23,29,5,8,16,26,54,meio
 1996/97,30,Rapid Viena,1,58,30,16,10,4,57,27,titulo
 1996/97,30,Red Bull Salzburg,2,58,30,16,10,4,43,17,meio
@@ -24328,7 +24328,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,30,Grazer AK,6,38,30,9,11,10,30,36,meio
 1996/97,30,Austria Viena,7,35,30,9,8,13,32,45,meio
 1996/97,30,SV Ried,8,34,30,10,4,16,36,49,meio
-1996/97,30,VÖEST Linz,9,25,30,5,10,15,22,39,rebaixamento
+1996/97,30,VÖEST Linz,9,25,30,5,10,15,22,39,meio
 1996/97,30,Admira Wacker,10,24,30,5,9,16,28,56,meio
 1996/97,31,Rapid Viena,1,61,31,17,10,4,59,28,titulo
 1996/97,31,Red Bull Salzburg,2,59,31,16,11,4,45,19,meio
@@ -24338,7 +24338,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,31,Grazer AK,6,38,31,9,11,11,31,38,meio
 1996/97,31,SV Ried,7,35,31,10,5,16,36,49,meio
 1996/97,31,Austria Viena,8,35,31,9,8,14,34,48,meio
-1996/97,31,VÖEST Linz,9,26,31,5,11,15,24,41,rebaixamento
+1996/97,31,VÖEST Linz,9,26,31,5,11,15,24,41,meio
 1996/97,31,Admira Wacker,10,24,31,5,9,17,28,57,meio
 1996/97,32,Rapid Viena,1,62,32,17,11,4,60,29,titulo
 1996/97,32,Red Bull Salzburg,2,62,32,17,11,4,49,21,meio
@@ -24348,7 +24348,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,32,Grazer AK,6,39,32,9,12,11,32,39,meio
 1996/97,32,Austria Viena,7,38,32,10,8,14,36,49,meio
 1996/97,32,SV Ried,8,35,32,10,5,17,38,53,meio
-1996/97,32,VÖEST Linz,9,26,32,5,11,16,24,43,rebaixamento
+1996/97,32,VÖEST Linz,9,26,32,5,11,16,24,43,meio
 1996/97,32,Admira Wacker,10,24,32,5,9,18,29,59,meio
 1996/97,33,Red Bull Salzburg,1,65,33,18,11,4,51,22,titulo
 1996/97,33,Rapid Viena,2,63,33,17,12,4,62,31,meio
@@ -24358,7 +24358,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,33,Grazer AK,6,42,33,10,12,11,34,40,meio
 1996/97,33,Austria Viena,7,39,33,10,9,14,37,50,meio
 1996/97,33,SV Ried,8,36,33,10,6,17,40,55,meio
-1996/97,33,VÖEST Linz,9,27,33,5,12,16,25,44,rebaixamento
+1996/97,33,VÖEST Linz,9,27,33,5,12,16,25,44,meio
 1996/97,33,Admira Wacker,10,24,33,5,9,19,30,61,meio
 1996/97,34,Red Bull Salzburg,1,68,34,19,11,4,53,22,titulo
 1996/97,34,Rapid Viena,2,63,34,17,12,5,62,33,meio
@@ -24368,7 +24368,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,34,Grazer AK,6,43,34,10,13,11,35,41,meio
 1996/97,34,Austria Viena,7,42,34,11,9,14,38,50,meio
 1996/97,34,SV Ried,8,39,34,11,6,17,41,55,meio
-1996/97,34,VÖEST Linz,9,28,34,5,13,16,26,45,rebaixamento
+1996/97,34,VÖEST Linz,9,28,34,5,13,16,26,45,meio
 1996/97,34,Admira Wacker,10,25,34,5,10,19,32,63,meio
 1996/97,35,Red Bull Salzburg,1,68,35,19,11,5,54,25,titulo
 1996/97,35,Rapid Viena,2,63,35,17,12,6,62,36,meio
@@ -24378,7 +24378,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,35,Austria Viena,6,45,35,12,9,14,41,51,meio
 1996/97,35,LASK,7,44,35,9,17,9,38,43,meio
 1996/97,35,SV Ried,8,39,35,11,6,18,42,58,meio
-1996/97,35,VÖEST Linz,9,31,35,6,13,16,29,45,rebaixamento
+1996/97,35,VÖEST Linz,9,31,35,6,13,16,29,45,meio
 1996/97,35,Admira Wacker,10,28,35,6,10,19,35,64,meio
 1996/97,36,Red Bull Salzburg,1,69,36,19,12,5,54,25,titulo
 1996/97,36,Rapid Viena,2,66,36,18,12,6,69,36,meio
@@ -24388,7 +24388,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1996/97,36,Austria Viena,6,46,36,12,10,14,41,51,meio
 1996/97,36,LASK,7,44,36,9,17,10,38,47,meio
 1996/97,36,SV Ried,8,42,36,12,6,18,44,59,meio
-1996/97,36,VÖEST Linz,9,31,36,6,13,17,30,47,rebaixamento
+1996/97,36,VÖEST Linz,9,31,36,6,13,17,30,47,meio
 1996/97,36,Admira Wacker,10,28,36,6,10,20,35,71,meio
 1997/98,1,Sturm Graz,1,3,1,1,0,0,4,0,titulo
 1997/98,1,Austria Viena,2,3,1,1,0,0,3,0,meio
@@ -32223,7 +32223,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,1,Austria Viena,7,-13,1,0,0,1,1,3,meio
 2019/20,1,Hartberg,8,-15,1,0,0,1,1,2,meio
 2019/20,1,Wolfsberger AC,9,-16,1,1,0,0,3,0,meio
-2019/20,1,Rapid Viena,10,-20,1,0,0,1,0,2,rebaixamento
+2019/20,1,Rapid Viena,10,-20,1,0,0,1,0,2,meio
 2019/20,1,Red Bull Salzburg,11,-21,1,1,0,0,2,0,meio
 2019/20,1,LASK,12,-28,1,1,0,0,2,0,meio
 2019/20,2,Mattersburg,1,-6,2,1,0,1,3,5,titulo
@@ -32235,7 +32235,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,2,Hartberg,7,-12,2,1,0,1,5,3,meio
 2019/20,2,Austria Viena,8,-13,2,0,0,2,1,6,meio
 2019/20,2,Wolfsberger AC,9,-16,2,1,0,1,3,1,meio
-2019/20,2,Red Bull Salzburg,10,-18,2,2,0,0,6,1,rebaixamento
+2019/20,2,Red Bull Salzburg,10,-18,2,2,0,0,6,1,meio
 2019/20,2,Rapid Viena,11,-19,2,0,1,1,2,4,meio
 2019/20,2,LASK,12,-25,2,2,0,0,5,0,meio
 2019/20,3,WSG Tirol,1,-6,3,1,1,1,6,5,titulo
@@ -32247,7 +32247,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,3,Austria Viena,7,-10,3,1,0,2,6,7,meio
 2019/20,3,Admira Wacker,8,-10,3,0,0,3,1,8,meio
 2019/20,3,Red Bull Salzburg,9,-15,3,3,0,0,11,3,meio
-2019/20,3,Wolfsberger AC,10,-16,3,1,0,2,5,6,rebaixamento
+2019/20,3,Wolfsberger AC,10,-16,3,1,0,2,5,6,meio
 2019/20,3,Rapid Viena,11,-16,3,1,1,1,4,5,meio
 2019/20,3,LASK,12,-22,3,3,0,0,6,0,meio
 2019/20,4,WSG Tirol,1,-5,4,1,2,1,7,6,titulo
@@ -32259,7 +32259,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,4,Admira Wacker,7,-9,4,0,1,3,2,9,meio
 2019/20,4,Sturm Graz,8,-10,4,2,0,2,4,2,meio
 2019/20,4,Red Bull Salzburg,9,-12,4,4,0,0,17,3,meio
-2019/20,4,Wolfsberger AC,10,-13,4,2,0,2,10,6,rebaixamento
+2019/20,4,Wolfsberger AC,10,-13,4,2,0,2,10,6,meio
 2019/20,4,Rapid Viena,11,-13,4,2,1,1,5,5,meio
 2019/20,4,LASK,12,-21,4,3,1,0,7,1,meio
 2019/20,5,St. Pölten,1,-4,5,1,2,2,4,12,titulo
@@ -32271,7 +32271,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,5,Rheindorf Altach,7,-8,5,1,1,3,9,14,meio
 2019/20,5,Red Bull Salzburg,8,-9,5,5,0,0,22,3,meio
 2019/20,5,Admira Wacker,9,-9,5,0,1,4,2,14,meio
-2019/20,5,Wolfsberger AC,10,-10,5,3,0,2,15,8,rebaixamento
+2019/20,5,Wolfsberger AC,10,-10,5,3,0,2,15,8,meio
 2019/20,5,Rapid Viena,11,-13,5,2,1,2,6,7,meio
 2019/20,5,LASK,12,-18,5,4,1,0,9,2,meio
 2019/20,6,Mattersburg,1,-3,6,2,0,4,7,17,titulo
@@ -32283,7 +32283,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,6,Wolfsberger AC,7,-7,6,4,0,2,16,8,meio
 2019/20,6,Austria Viena,8,-8,6,1,2,3,10,13,meio
 2019/20,6,Rheindorf Altach,9,-8,6,1,1,4,10,16,meio
-2019/20,6,Admira Wacker,10,-9,6,0,1,5,3,17,rebaixamento
+2019/20,6,Admira Wacker,10,-9,6,0,1,5,3,17,meio
 2019/20,6,Rapid Viena,11,-10,6,3,1,2,9,8,meio
 2019/20,6,LASK,12,-18,6,4,1,1,9,3,meio
 2019/20,7,WSG Tirol,1,-2,7,2,2,3,10,13,titulo
@@ -32295,7 +32295,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,7,St. Pölten,7,-4,7,1,2,4,5,21,meio
 2019/20,7,Rheindorf Altach,8,-5,7,2,1,4,16,16,meio
 2019/20,7,Rapid Viena,9,-7,7,4,1,2,14,8,meio
-2019/20,7,Austria Viena,10,-8,7,1,2,4,10,16,rebaixamento
+2019/20,7,Austria Viena,10,-8,7,1,2,4,10,16,meio
 2019/20,7,Admira Wacker,11,-9,7,0,1,6,3,22,meio
 2019/20,7,LASK,12,-15,7,5,1,1,11,3,meio
 2019/20,8,Wolfsberger AC,1,-1,8,6,0,2,21,8,titulo
@@ -32307,7 +32307,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,8,Rapid Viena,7,-4,8,5,1,2,16,8,meio
 2019/20,8,Hartberg,8,-4,8,3,2,3,16,18,meio
 2019/20,8,Rheindorf Altach,9,-5,8,2,1,5,16,18,meio
-2019/20,8,Austria Viena,10,-5,8,2,2,4,12,16,rebaixamento
+2019/20,8,Austria Viena,10,-5,8,2,2,4,12,16,meio
 2019/20,8,Admira Wacker,11,-8,8,0,2,6,4,23,meio
 2019/20,8,LASK,12,-14,8,5,2,1,13,5,meio
 2019/20,9,Red Bull Salzburg,1,1,9,8,1,0,40,9,titulo
@@ -32319,7 +32319,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,9,Hartberg,7,-3,9,3,3,3,19,21,meio
 2019/20,9,St. Pölten,8,-3,9,1,3,5,6,25,meio
 2019/20,9,Rheindorf Altach,9,-5,9,2,1,6,16,20,meio
-2019/20,9,Austria Viena,10,-5,9,2,2,5,13,20,rebaixamento
+2019/20,9,Austria Viena,10,-5,9,2,2,5,13,20,meio
 2019/20,9,Admira Wacker,11,-8,9,0,2,7,5,27,meio
 2019/20,9,LASK,12,-11,9,6,2,1,16,5,meio
 2019/20,10,Red Bull Salzburg,1,4,10,9,1,0,46,9,titulo
@@ -32331,7 +32331,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,10,Austria Viena,7,-2,10,3,2,5,14,20,meio
 2019/20,10,Hartberg,8,-3,10,3,3,4,20,23,meio
 2019/20,10,St. Pölten,9,-3,10,1,3,6,6,29,meio
-2019/20,10,Rheindorf Altach,10,-5,10,2,1,7,16,26,rebaixamento
+2019/20,10,Rheindorf Altach,10,-5,10,2,1,7,16,26,meio
 2019/20,10,Admira Wacker,11,-5,10,1,2,7,8,28,meio
 2019/20,10,LASK,12,-8,10,7,2,1,18,6,meio
 2019/20,11,Red Bull Salzburg,1,5,11,9,2,0,47,10,titulo
@@ -32343,7 +32343,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,11,Austria Viena,7,-1,11,3,3,5,16,22,meio
 2019/20,11,WSG Tirol,8,-1,11,2,3,6,13,21,meio
 2019/20,11,Admira Wacker,9,-2,11,2,2,7,12,29,meio
-2019/20,11,St. Pölten,10,-2,11,1,4,6,8,31,rebaixamento
+2019/20,11,St. Pölten,10,-2,11,1,4,6,8,31,meio
 2019/20,11,LASK,11,-5,11,8,2,1,25,8,meio
 2019/20,11,Rheindorf Altach,12,-5,11,2,1,8,17,30,meio
 2019/20,12,Red Bull Salzburg,1,8,12,10,2,0,50,12,titulo
@@ -32355,7 +32355,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,12,Mattersburg,7,1,12,3,1,8,17,35,meio
 2019/20,12,Austria Viena,8,-1,12,3,3,6,18,25,meio
 2019/20,12,Admira Wacker,9,-1,12,2,3,7,14,31,meio
-2019/20,12,LASK,10,-2,12,9,2,1,26,8,rebaixamento
+2019/20,12,LASK,10,-2,12,9,2,1,26,8,meio
 2019/20,12,St. Pölten,11,-2,12,1,4,7,8,35,meio
 2019/20,12,Rheindorf Altach,12,-5,12,2,1,9,17,31,meio
 2019/20,13,Red Bull Salzburg,1,11,13,11,2,0,53,12,titulo
@@ -32367,7 +32367,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,13,Rapid Viena,7,1,13,6,3,4,25,18,meio
 2019/20,13,Mattersburg,8,1,13,3,1,9,17,38,meio
 2019/20,13,St. Pölten,9,1,13,2,4,7,9,35,meio
-2019/20,13,Austria Viena,10,-1,13,3,3,7,18,27,rebaixamento
+2019/20,13,Austria Viena,10,-1,13,3,3,7,18,27,meio
 2019/20,13,Admira Wacker,11,-1,13,2,3,8,14,32,meio
 2019/20,13,Rheindorf Altach,12,-2,13,3,1,9,21,31,meio
 2019/20,14,Red Bull Salzburg,1,14,14,12,2,0,56,12,titulo
@@ -32379,7 +32379,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,14,St. Pölten,7,4,14,3,4,7,14,36,meio
 2019/20,14,Austria Viena,8,2,14,4,3,7,20,28,meio
 2019/20,14,WSG Tirol,9,2,14,3,3,8,17,32,meio
-2019/20,14,Mattersburg,10,1,14,3,1,10,18,40,rebaixamento
+2019/20,14,Mattersburg,10,1,14,3,1,10,18,40,meio
 2019/20,14,Admira Wacker,11,-1,14,2,3,9,14,33,meio
 2019/20,14,Rheindorf Altach,12,-2,14,3,1,10,21,34,meio
 2019/20,15,Red Bull Salzburg,1,15,15,12,3,0,58,14,titulo
@@ -32391,7 +32391,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,15,St. Pölten,7,5,15,3,5,7,16,38,meio
 2019/20,15,Austria Viena,8,3,15,4,4,7,20,28,meio
 2019/20,15,WSG Tirol,9,2,15,3,3,9,17,34,meio
-2019/20,15,Mattersburg,10,1,15,3,1,11,19,44,rebaixamento
+2019/20,15,Mattersburg,10,1,15,3,1,11,19,44,meio
 2019/20,15,Admira Wacker,11,0,15,2,4,9,14,33,meio
 2019/20,15,Rheindorf Altach,12,-2,15,3,1,11,22,36,meio
 2019/20,16,Red Bull Salzburg,1,16,16,12,4,0,59,15,titulo
@@ -32403,7 +32403,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,16,Austria Viena,7,6,16,5,4,7,25,28,meio
 2019/20,16,St. Pölten,8,6,16,3,6,7,16,38,meio
 2019/20,16,WSG Tirol,9,2,16,3,3,10,18,39,meio
-2019/20,16,Mattersburg,10,2,16,3,2,11,19,44,rebaixamento
+2019/20,16,Mattersburg,10,2,16,3,2,11,19,44,meio
 2019/20,16,Rheindorf Altach,11,1,16,4,1,11,24,37,meio
 2019/20,16,Admira Wacker,12,1,16,2,5,9,15,34,meio
 2019/20,17,Red Bull Salzburg,1,19,17,13,4,0,64,16,titulo
@@ -32415,7 +32415,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,17,Austria Viena,7,7,17,5,5,7,27,30,meio
 2019/20,17,St. Pölten,8,6,17,3,6,8,18,41,meio
 2019/20,17,Rheindorf Altach,9,4,17,5,1,11,26,38,meio
-2019/20,17,Admira Wacker,10,4,17,3,5,9,17,35,rebaixamento
+2019/20,17,Admira Wacker,10,4,17,3,5,9,17,35,meio
 2019/20,17,WSG Tirol,11,2,17,3,3,11,19,44,meio
 2019/20,17,Mattersburg,12,2,17,3,2,12,20,46,meio
 2019/20,18,Red Bull Salzburg,1,20,18,13,5,0,66,18,titulo
@@ -32427,7 +32427,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,18,Austria Viena,7,8,18,5,6,7,28,31,meio
 2019/20,18,Rheindorf Altach,8,7,18,6,1,11,29,38,meio
 2019/20,18,St. Pölten,9,6,18,3,6,9,18,44,meio
-2019/20,18,Mattersburg,10,5,18,4,2,12,23,47,rebaixamento
+2019/20,18,Mattersburg,10,5,18,4,2,12,23,47,meio
 2019/20,18,Admira Wacker,11,4,18,3,5,10,17,38,meio
 2019/20,18,WSG Tirol,12,2,18,3,3,12,20,47,meio
 2019/20,19,Red Bull Salzburg,1,20,19,13,5,1,68,21,titulo
@@ -32439,7 +32439,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,19,Austria Viena,7,9,19,5,7,7,30,33,meio
 2019/20,19,Rheindorf Altach,8,8,19,6,2,11,31,40,meio
 2019/20,19,Mattersburg,9,8,19,5,2,12,25,48,meio
-2019/20,19,St. Pölten,10,7,19,3,7,9,20,46,rebaixamento
+2019/20,19,St. Pölten,10,7,19,3,7,9,20,46,meio
 2019/20,19,Admira Wacker,11,5,19,3,6,10,19,40,meio
 2019/20,19,WSG Tirol,12,2,19,3,3,13,20,49,meio
 2019/20,20,Red Bull Salzburg,1,21,20,13,6,1,70,23,titulo
@@ -32451,7 +32451,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,20,Austria Viena,7,10,20,5,8,7,32,35,meio
 2019/20,20,Rheindorf Altach,8,9,20,6,3,11,31,40,meio
 2019/20,20,Mattersburg,9,9,20,5,3,12,25,48,meio
-2019/20,20,St. Pölten,10,7,20,3,7,10,21,50,rebaixamento
+2019/20,20,St. Pölten,10,7,20,3,7,10,21,50,meio
 2019/20,20,Admira Wacker,11,5,20,3,6,11,19,42,meio
 2019/20,20,WSG Tirol,12,5,20,4,3,13,22,49,meio
 2019/20,21,Red Bull Salzburg,1,21,21,13,6,2,72,26,titulo
@@ -32463,7 +32463,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,21,Rheindorf Altach,7,12,21,7,3,11,34,42,meio
 2019/20,21,Austria Viena,8,11,21,5,9,7,33,36,meio
 2019/20,21,Mattersburg,9,9,21,5,3,13,26,51,meio
-2019/20,21,St. Pölten,10,7,21,3,7,11,21,54,rebaixamento
+2019/20,21,St. Pölten,10,7,21,3,7,11,21,54,meio
 2019/20,21,Admira Wacker,11,6,21,3,7,11,20,43,meio
 2019/20,21,WSG Tirol,12,6,21,4,4,13,23,50,meio
 2019/20,22,Red Bull Salzburg,1,24,22,14,6,2,74,26,titulo
@@ -32475,7 +32475,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2019/20,22,Austria Viena,7,12,22,5,10,7,33,36,meio
 2019/20,22,Rheindorf Altach,8,12,22,7,3,12,34,44,meio
 2019/20,22,Admira Wacker,9,9,22,4,7,11,22,43,meio
-2019/20,22,WSG Tirol,10,9,22,5,4,13,26,50,rebaixamento
+2019/20,22,WSG Tirol,10,9,22,5,4,13,26,50,meio
 2019/20,22,Mattersburg,11,9,22,5,3,14,26,52,meio
 2019/20,22,St. Pölten,12,8,22,3,8,11,21,54,meio
 2020/21,1,SV Ried,1,-5,1,1,0,0,3,2,titulo

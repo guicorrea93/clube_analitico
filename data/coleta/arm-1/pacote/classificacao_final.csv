@@ -4,17 +4,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,3,Urartu,22,17,2,3,77,26,36,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,4,Ararat Yerevan,22,15,4,3,78,15,34,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,5,Van Yerevan,22,11,1,10,48,53,23,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1992,6,Lernagorts Kapan,22,8,3,11,42,47,19,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992,6,Lernagorts Kapan,22,8,3,11,42,47,19,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: desistiu antes do começo de 1993 (Wikipédia en, 1993: ""Syunik Kapan withdrew before start of the season"")"
 1992,7,Kotayk,22,7,3,12,32,45,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,8,Nairi,22,6,5,11,26,52,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,9,Erebuni-Homenmen,22,6,4,12,39,42,16,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,10,BMA-Arai Echmiadzin,22,3,5,14,30,61,11,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,11,Arabkir,22,3,3,16,29,62,9,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1992,12,Kilikia,22,3,2,17,21,107,8,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: fundiu-se com o Malatia no começo de 1993, e a vaga ficou com o Malatia-Kilikia (Wikipédia, artigo Kilikia FC: ""At the beginning of 1993, the club merged with fellow financially struggling club FC Malatia"")"
+1992,12,Kilikia (1992),22,3,2,17,21,107,8,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: fundiu-se com o Malatia no começo de 1993, e a vaga ficou com o Malatia-Kilikia (Wikipédia, artigo Kilikia FC: ""At the beginning of 1993, the club merged with fellow financially struggling club FC Malatia"")"
 1992,13,Kasakh,22,15,3,4,60,26,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,14,Shengavit,22,13,5,4,53,31,31,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: o 14º lugar no grupo de rebaixamento o mantinha na liga (Wikipédia: ""APL""), mas o clube deixou de existir em 1993 (Wikipédia, artigo Shengavit FC: ""The clubs existed between 1990 and 1993""; ""1993–2007 No Participation"")"
 1992,15,Impuls,22,13,4,5,54,33,30,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1992,16,Malatia,22,11,5,6,58,37,27,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1992,16,Malatia,22,11,5,6,58,37,27,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","rebaixado em campo, readmitido: fundiu-se com o Kilikia (12º) no começo de 1993, e o Malatia-Kilikia jogou a liga de 1993 (Wikipédia en, 1993: ""Kilikia FC merged with FC Malatia to form Malatia-Kilikia Yerevan"")"
 1992,17,Aznavour,22,11,5,6,42,29,27,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,18,Yeghvard,22,10,4,8,49,39,24,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1992,19,Lori,22,9,4,9,45,63,22,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
@@ -34,7 +34,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993,9,Nairi,28,8,4,16,29,61,20,0,,Wikipédia (ordem oficial),
 1993,10,Arabkir,28,8,4,16,37,75,20,0,,Wikipédia (ordem oficial),
 1993,11,Kotayk,28,9,1,18,57,76,19,0,,Wikipédia (ordem oficial),
-1993,12,Impuls,28,8,2,18,42,89,18,0,,Wikipédia (ordem oficial),
+1993,12,Impuls,28,8,2,18,42,89,18,0,,Wikipédia (ordem oficial),"não caiu: desistiu antes do começo de 1994 e foi dissolvido (Wikipédia en, 1994: ""Impuls withdrew before start of the season""; artigo Impuls FC: ""In 1994, the club was dissolved due to financial difficulties"")"
 1993,13,BMA-Arai Echmiadzin,28,6,4,18,42,78,16,0,,Wikipédia (ordem oficial),
 1993,14,Kasakh,28,5,2,21,25,116,12,0,rebaixado,Wikipédia (ordem oficial),
 1993,15,Malatia,28,2,5,21,25,92,9,0,rebaixado,Wikipédia (ordem oficial),
@@ -58,13 +58,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995,3,Aznavour,10,4,1,5,10,14,13,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1995,4,Erebuni-Homenmen,10,3,3,4,11,13,12,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1995,5,Zangezour,10,3,3,4,13,22,12,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1995,6,Yerazank,10,0,5,5,4,13,5,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,6,Yerazank,10,0,5,5,4,13,5,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","rebaixado pela RSSSF (arme95.html: ""Relegated""; ""Promoted: FC Yerevan and Karabagh Yerevan"") e pela Wikipédia en; a Wikipédia ru e o klisf dizem que os últimos dos dois grupos mantiveram os lugares (o Yerazank desistiu antes de 1995/96; o Kotayk-2, ex-Banants, virou o FC Yerevan): fica a RSSSF, com esta nota (D-244, Guilherme, 26/12/2026)"
 1995,7,Ararat Yerevan,10,6,2,2,34,11,20,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1995,8,Pyunik,10,5,4,1,31,8,19,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1995,9,Kotayk,10,4,3,3,18,13,15,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1995,10,Van Yerevan,10,4,1,5,15,21,13,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 1995,11,Aragats Gyumri,10,2,3,5,14,31,9,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-1995,12,Urartu,10,2,1,7,15,43,7,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)",
+1995,12,Urartu,10,2,1,7,15,43,7,0,rebaixado,"Wikipédia (grupo do título, depois o de rebaixamento)","rebaixado pela RSSSF (arme95.html: ""Relegated""; ""Promoted: FC Yerevan and Karabagh Yerevan"") e pela Wikipédia en; a Wikipédia ru e o klisf dizem que os últimos dos dois grupos mantiveram os lugares (o Yerazank desistiu antes de 1995/96; o Kotayk-2, ex-Banants, virou o FC Yerevan): fica a RSSSF, com esta nota (D-244, Guilherme, 26/12/2026)"
 1995/96,1,Pyunik,22,19,3,0,71,14,60,0,campeao,Wikipédia (ordem oficial),
 1995/96,2,Shirak,22,16,3,3,67,23,51,0,,Wikipédia (ordem oficial),
 1995/96,3,FC Yerevan,22,13,5,4,43,24,44,0,,Wikipédia (ordem oficial),
@@ -82,7 +82,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,3,FC Yerevan,22,16,2,4,58,24,50,0,,Wikipédia (ordem oficial),
 1996/97,4,Shirak,22,15,2,5,57,11,47,0,,Wikipédia (ordem oficial),
 1996/97,5,Araks Ararat,22,13,3,6,49,26,42,0,,Wikipédia (ordem oficial),
-1996/97,6,Van Yerevan,22,11,1,10,41,34,34,0,,Wikipédia (ordem oficial),
+1996/97,6,Van Yerevan,22,11,1,10,41,34,34,0,,Wikipédia (ordem oficial),"não caiu: faliu e foi dissolvido antes do começo de 1997 (Wikipédia en, 1997: ""Van Yerevan were went into bankruptcy and disbanded before the start of the season"")"
 1996/97,7,Kotayk,22,8,4,10,41,27,28,0,,Wikipédia (ordem oficial),
 1996/97,8,Lernayin Artsakh,22,7,4,11,23,29,25,0,,Wikipédia (ordem oficial),
 1996/97,9,Erebuni-Homenmen,22,7,1,14,30,59,22,0,,Wikipédia (ordem oficial),
@@ -95,7 +95,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997,4,Pyunik,18,11,2,5,42,16,35,0,,Wikipédia (ordem oficial),
 1997,5,Araks Ararat,18,8,3,7,28,27,27,0,,Wikipédia (ordem oficial),
 1997,6,Ararat Yerevan,18,7,6,5,32,21,27,0,,Wikipédia (ordem oficial),
-1997,7,Kotayk,18,5,4,9,31,33,19,0,,Wikipédia (ordem oficial),
+1997,7,Kotayk,18,5,4,9,31,33,19,0,,Wikipédia (ordem oficial),"não caiu: excluído antes do começo de 1998, por não pagar a taxa de inscrição (Wikipédia en, 1998: ""Kotayk were expelled from the competition because did not pay the start tax""; RSSSF, arme98.html: ""Kotayk Abovyan failed to pay the start tax and do not participate"")"
 1997,8,Lernayin Artsakh,18,5,3,10,13,28,18,0,,Wikipédia (ordem oficial),
 1997,9,Dvin Artashat,18,1,4,13,16,52,7,0,,Wikipédia (ordem oficial),
 1997,10,Lori,18,0,1,17,7,76,1,0,rebaixado,Wikipédia (ordem oficial),
@@ -112,9 +112,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,2,Ararat Yerevan,32,22,6,4,63,21,72,0,,Wikipédia (ordem oficial),
 1999,3,Araks Ararat,32,22,5,5,78,19,71,0,,Wikipédia (ordem oficial),
 1999,4,Zvartnots-AAL,32,16,6,10,50,38,54,0,,Wikipédia (ordem oficial),
-1999,5,FC Yerevan,32,15,6,11,60,43,51,0,,Wikipédia (ordem oficial),
-1999,6,Erebuni-Homenmen,32,12,5,15,41,44,41,0,,Wikipédia (ordem oficial),
-1999,7,Kilikia,32,10,4,18,57,55,34,0,,Wikipédia (ordem oficial),
+1999,5,FC Yerevan,32,15,6,11,60,43,51,0,,Wikipédia (ordem oficial),"não caiu: desistiu antes do começo de 2000 (RSSSF, arme00.html: ""FK Yerevan and Erebuni withdrew before the season""; Wikipédia en, 2000: ""Withdrew"")"
+1999,6,Erebuni-Homenmen,32,12,5,15,41,44,41,0,,Wikipédia (ordem oficial),"não caiu: desistiu antes do começo de 2000 (RSSSF, arme00.html: ""FK Yerevan and Erebuni withdrew before the season""; Wikipédia en, 2000: ""Withdrew"")"
+1999,7,Kilikia,32,10,4,18,57,55,34,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: perdeu o play-off com o Mika-Kasakh (0-1, 12/12/1999) e ficou porque o FK Yerevan e o Erebuni desistiram antes de 2000 (RSSSF, arme00.html: ""FK Yerevan and Erebuni withdrew before the season; because of this, Kilikia kept their place"")"
 1999,8,Dvin Artashat,32,2,2,28,20,116,8,0,rebaixado,Wikipédia (ordem oficial),
 1999,9,Aragats Gyumri,32,2,2,28,23,120,8,0,rebaixado,Wikipédia (ordem oficial),
 1999,10,Lernayin Artsakh,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números: o Karabakh Stepanakert foi excluído por problemas financeiros e os resultados dele foram anulados, porque jogou menos da metade dos jogos (RSSSF, arme99.html: ""Karabakh (Stepanakert) were expelled for financial problems, their results were annulled""; Wikipédia: ""expelled during the season due to financial trouble"")"
@@ -137,17 +137,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,9,Ulisses,22,4,4,14,18,48,16,0,,Wikipédia (ordem oficial),
 2001,10,Kotayk,22,3,3,16,19,65,12,0,,Wikipédia (ordem oficial),
 2001,11,Lernayin Artsakh,22,2,6,14,19,63,12,0,,Wikipédia (ordem oficial),
-2001,12,Lori,22,1,2,19,17,83,5,0,,Wikipédia (ordem oficial),
+2001,12,Lori,22,1,2,19,17,83,5,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o Malatia foi dissolvido antes de 2002 e o Lori ficou com a vaga (Wikipédia en, 2002: ""Malatia were disbanded before the season began, therefore FC Lori were given the chance to stay up"", sem fonte citada)"
 2001,13,Kilikia,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números: o Kilikia foi expulso depois de 1 jogo, por não pagar a taxa de inscrição e se recusar a jogar duas vezes, e o resultado foi anulado (RSSSF, arme01.html: ""Kilikia did not play entrance fee and refused to play twice, leading to their expulsion""; Wikipédia: ""expelled after playing a one match"")"
 2002,1,Pyunik,22,19,2,1,85,14,59,0,campeao,Wikipédia (ordem oficial),
 2002,2,Shirak,22,16,3,3,49,15,51,0,,Wikipédia (ordem oficial),
 2002,3,Urartu,22,16,2,4,43,15,50,0,,Wikipédia (ordem oficial),
 2002,4,Spartak Yerevan,22,15,4,3,58,16,49,0,,Wikipédia (ordem oficial),"não caiu: fundiu-se com o Banants antes de 2003 (RSSSF, arme03.html: ""Banants and Spartak have merged"")"
-2002,5,Ararat Yerevan,22,9,6,7,39,22,33,0,,Wikipédia (ordem oficial),
+2002,5,Ararat Yerevan,22,9,6,7,39,22,33,0,,Wikipédia (ordem oficial),"não caiu: excluído antes do começo de 2003 (Wikipédia en, 2003: ""Ararat Yerevan were expelled before start of the season"")"
 2002,6,Mika,22,9,6,7,35,28,33,0,,Wikipédia (ordem oficial),
-2002,7,Zvartnots-AAL,22,10,2,10,57,29,32,0,,Wikipédia (ordem oficial),
+2002,7,Zvartnots-AAL,22,10,2,10,57,29,32,0,,Wikipédia (ordem oficial),"não caiu: desistiu antes do começo de 2003 (Wikipédia en, 2003: ""Lernayin Artsakh, Zvartnots-AAL and Armavir were withdraw before start of the season"")"
 2002,8,Lernagorts Kapan,22,6,5,11,21,43,23,0,,Wikipédia (ordem oficial),
-2002,9,Lernayin Artsakh,22,5,2,15,21,52,17,0,,Wikipédia (ordem oficial),
+2002,9,Lernayin Artsakh,22,5,2,15,21,52,17,0,,Wikipédia (ordem oficial),"não caiu: desistiu antes do começo de 2003 (Wikipédia en, 2003: ""Lernayin Artsakh, Zvartnots-AAL and Armavir were withdraw before start of the season"")"
 2002,10,Ulisses,22,3,3,16,19,63,12,0,,Wikipédia (ordem oficial),
 2002,11,Kotayk,22,2,5,15,17,62,11,0,,Wikipédia (ordem oficial),
 2002,12,Lori,22,1,2,19,15,100,5,0,rebaixado,Wikipédia (ordem oficial),
@@ -158,7 +158,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,5,Kotayk,28,8,7,13,29,56,31,0,,Wikipédia (ordem oficial),
 2003,6,Ulisses,28,5,4,19,18,69,19,0,,Wikipédia (ordem oficial),
 2003,7,Lernagorts Kapan,28,3,6,19,20,72,15,0,,Wikipédia (ordem oficial),
-2003,8,Araks Ararat,28,2,3,23,17,86,9,0,rebaixado,Wikipédia (ordem oficial),
+2003,8,Araks Ararat (2002),28,2,3,23,17,86,9,0,rebaixado,Wikipédia (ordem oficial),
 2004,1,Pyunik,28,22,5,1,89,25,71,0,campeao,Wikipédia (ordem oficial),
 2004,2,Mika,28,16,7,5,41,23,55,0,,Wikipédia (ordem oficial),
 2004,3,Urartu,28,12,7,9,40,39,43,0,,Wikipédia (ordem oficial),
@@ -166,11 +166,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,5,Ulisses,28,7,6,15,23,51,27,0,,Wikipédia (ordem oficial),
 2004,6,Kilikia,28,7,5,16,32,49,26,0,,Wikipédia (ordem oficial),
 2004,7,Kotayk,28,6,6,16,31,54,24,0,,Wikipédia (ordem oficial),
-2004,8,Shirak,28,4,9,15,27,49,21,0,,Wikipédia (ordem oficial),
+2004,8,Shirak,28,4,9,15,27,49,21,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: em dezembro de 2004 a federação revogou o rebaixamento, como primeiro passo do aumento da liga para 14 clubes (RSSSF, arme04.html: ""the executive committee of the AFA decided to revoke the relegation of Shirak"")"
 2005,1,Pyunik,20,11,6,3,35,15,39,0,campeao,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2005,2,Mika,20,9,8,3,30,16,35,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2005,3,Urartu,20,9,6,5,31,27,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
-2005,4,Kotayk,20,8,7,5,22,19,31,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
+2005,4,Kotayk,20,8,7,5,22,19,31,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: dissolvido antes do começo de 2006 (Wikipédia en, 2006: ""Kotayk were disbanded before start of the season""; RSSSF, arme06.html: ""Esteghlal-Kotayk disbanded just before season"")"
 2005,5,Kilikia,20,4,5,11,20,32,17,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2005,6,Ulisses,20,2,2,16,12,41,8,0,,"Wikipédia (grupo do título, depois o de rebaixamento)",
 2005,7,Lernagorts Kapan,18,4,2,12,11,39,14,0,,"Wikipédia (grupo do título, depois o de rebaixamento)","não caiu: o Lernagorts-Ararat, que a RSSSF chama de Ararat Yerevan, foi dissolvido depois da temporada (RSSSF, arme06.html: ""Ararat Yerevan disbanded and newly promoted Ararat-2 reverted to their old name - Ararat"")"
@@ -212,23 +212,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,2,Urartu,28,20,4,4,58,24,64,0,,Wikipédia (ordem oficial),
 2010,3,Ulisses,28,17,4,7,44,23,55,0,,Wikipédia (ordem oficial),
 2010,4,Mika,28,14,4,10,47,31,46,0,,Wikipédia (ordem oficial),
-2010,5,Impuls,28,10,7,11,29,43,37,0,,Wikipédia (ordem oficial),
+2010,5,Impuls (2009),28,10,7,11,29,43,37,0,,Wikipédia (ordem oficial),
 2010,6,Gandzasar Kapan,28,8,3,17,24,45,27,0,,Wikipédia (ordem oficial),
 2010,7,Kilikia,28,4,3,21,19,60,15,0,,Wikipédia (ordem oficial),"não caiu: dissolvido depois da temporada, o que salvou o Shirak da queda (RSSSF, arme2010.html: ""Kilikia were dissolved after the season, saving Shirak from relegation""; Wikipédia: ""Kilikia decided not to participate in 2011"")"
-2010,8,Shirak,28,2,4,22,22,68,10,0,,Wikipédia (ordem oficial),"o comitê executivo da federação armênia deixou o Shirak na Liga Premier da temporada seguinte, apesar do último lugar, que o rebaixaria"
+2010,8,Shirak,28,2,4,22,22,68,10,0,,Wikipédia (ordem oficial),"o comitê executivo da federação armênia deixou o Shirak na Liga Premier da temporada seguinte, apesar do último lugar, que o rebaixaria; rebaixado em campo, readmitido: o Kilikia foi dissolvido depois da temporada, e o comitê executivo da federação manteve o Shirak em 12/11/2010 (RSSSF, arme2010.html: ""Kilikia were dissolved after the season, saving Shirak from relegation""; Wikipédia ru, 2011)"
 2011,1,Ulisses,28,15,8,5,38,22,53,0,campeao,Wikipédia (ordem oficial),
 2011,2,Pyunik,28,12,10,6,33,28,46,0,,Wikipédia (ordem oficial),
-2011,3,Gandzasar Kapan,28,12,10,6,31,16,46,0,,Wikipédia (ordem oficial),
+2011,3,Gandzasar Kapan,28,12,10,6,31,18,46,0,,Wikipédia (ordem oficial),
 2011,4,Urartu,28,12,8,8,42,30,44,0,,Wikipédia (ordem oficial),
 2011,5,Mika,28,12,8,8,36,25,44,0,,Wikipédia (ordem oficial),
-2011,6,Impuls,28,10,7,11,37,36,37,0,,Wikipédia (ordem oficial),
-2011,7,Shirak,28,6,7,15,25,42,25,0,,Wikipédia (ordem oficial),
+2011,6,Impuls (2009),28,10,7,11,37,36,37,0,,Wikipédia (ordem oficial),
+2011,7,Shirak,28,6,7,15,27,42,25,0,,Wikipédia (ordem oficial),
 2011,8,Ararat Yerevan,28,2,4,22,14,57,10,0,,Wikipédia (ordem oficial),
 2012/13,1,Shirak,42,26,10,6,70,38,88,0,campeao,Wikipédia (ordem oficial),
 2012/13,2,Mika,42,24,7,11,57,40,79,0,,Wikipédia (ordem oficial),
 2012/13,3,Gandzasar Kapan,42,18,13,11,48,37,67,0,,Wikipédia (ordem oficial),
 2012/13,4,Pyunik,42,19,6,17,67,51,63,0,,Wikipédia (ordem oficial),
-2012/13,5,Impuls,42,18,6,18,66,65,60,0,,Wikipédia (ordem oficial),"não caiu: dissolvido no fim da temporada (RSSSF, arme2013.html: ""Impuls were dissolved at the end of the season""; Wikipédia: ""the team was dissolved by the decision of the owners"")"
+2012/13,5,Impuls (2009),42,18,6,18,66,65,60,0,,Wikipédia (ordem oficial),"não caiu: dissolvido no fim da temporada (RSSSF, arme2013.html: ""Impuls were dissolved at the end of the season""; Wikipédia: ""the team was dissolved by the decision of the owners"")"
 2012/13,6,Ulisses,42,11,12,19,41,50,45,0,,Wikipédia (ordem oficial),
 2012/13,7,Ararat Yerevan,42,9,6,27,28,69,33,0,,Wikipédia (ordem oficial),
 2012/13,8,Urartu,42,5,16,21,37,64,31,0,,Wikipédia (ordem oficial),"o comitê executivo da federação armênia deixou o Banants na Liga Premier da temporada seguinte, apesar do último lugar, que o rebaixaria"
@@ -272,7 +272,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018/19,2,Pyunik,32,18,6,8,46,32,60,0,,Wikipédia (ordem oficial),
 2018/19,3,Urartu,32,14,10,8,43,35,52,0,,Wikipédia (ordem oficial),
 2018/19,4,Alashkert,32,15,6,11,37,27,51,0,,Wikipédia (ordem oficial),
-2018/19,5,Lori,32,11,11,10,42,40,44,0,,Wikipédia (ordem oficial),
+2018/19,5,Lori (2017),32,11,11,10,42,40,44,0,,Wikipédia (ordem oficial),
 2018/19,6,Gandzasar Kapan,32,10,8,14,38,33,38,0,,Wikipédia (ordem oficial),
 2018/19,7,Shirak,32,7,15,10,26,30,36,0,,Wikipédia (ordem oficial),
 2018/19,8,Noah,32,6,10,16,25,49,28,0,,Wikipédia (ordem oficial),
@@ -281,7 +281,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20,2,Noah,28,14,6,8,37,27,48,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2019/20,3,Alashkert,28,14,5,9,51,31,47,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2019/20,4,Shirak,28,13,7,8,40,30,46,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
-2019/20,5,Lori,27,10,10,7,35,33,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
+2019/20,5,Lori (2017),27,10,10,7,35,33,40,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2019/20,6,Ararat Yerevan,27,9,6,12,31,36,33,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2019/20,7,Urartu,22,8,6,8,26,27,30,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
 2019/20,8,Pyunik,22,8,2,12,39,42,26,0,,"Wikipédia (grupo do título, depois o de rebaixamento, depois a fase regular)",
@@ -294,7 +294,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,5,Ararat-Armenia,24,10,8,6,32,17,38,0,,Wikipédia (ordem oficial),
 2020/21,6,Van,24,9,4,11,25,30,31,0,,Wikipédia (ordem oficial),
 2020/21,7,Pyunik,24,6,7,11,20,18,25,0,,Wikipédia (ordem oficial),
-2020/21,8,Lori,24,7,2,15,16,44,23,0,,Wikipédia (ordem oficial),"os jogos do Lori das rodadas 19 a 27 foram dados por 3-0 aos outros 8 clubes; não caiu: excluído depois de 16 jogos, com os 8 restantes dados por 0-3 contra ele (RSSSF, arme2021.html: ""Lori excluded after playing 16 matches""; Wikipédia: ""declared 3–0 forfeits"")"
+2020/21,8,Lori (2017),24,7,2,15,16,44,23,0,,Wikipédia (ordem oficial),"os jogos do Lori das rodadas 19 a 27 foram dados por 3-0 aos outros 8 clubes; não caiu: excluído depois de 16 jogos, com os 8 restantes dados por 0-3 contra ele (RSSSF, arme2021.html: ""Lori excluded after playing 16 matches""; Wikipédia: ""declared 3–0 forfeits"")"
 2020/21,9,Shirak,24,2,7,15,19,53,13,0,rebaixado,Wikipédia (ordem oficial),
 2020/21,10,Gandzasar Kapan,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números (resultados anulados): o Gandzasar desistiu em 03/11/2020, por causa da guerra de Nagorno-Karabakh, e todos os resultados dele foram anulados (RSSSF, arme2021.html: ""Gandzasar withdrew on Nov 3; all their results were annulled""; Wikipédia: ""Gandzasar were excluded from the league"")"
 2021/22,1,Pyunik,32,23,6,3,52,25,75,0,campeao,Wikipédia (ordem oficial),
@@ -305,7 +305,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021/22,6,Noah,32,9,12,11,38,43,39,0,,Wikipédia (ordem oficial),
 2021/22,7,Noravank,32,7,7,18,36,55,28,0,,Wikipédia (ordem oficial),"não caiu: dissolvido depois da temporada (RSSSF, arme2022.html: ""the dissolution of cup winners SC Noravank"" e ""the exclusion or withdrawal of Noravank for the 2022/23"")"
 2021/22,8,Van,32,6,7,19,19,47,25,0,,Wikipédia (ordem oficial),
-2021/22,9,BKMA Yerevan,32,4,6,22,25,60,18,0,,Wikipédia (ordem oficial),
+2021/22,9,BKMA Yerevan (2019),32,4,6,22,25,60,18,0,,Wikipédia (ordem oficial),
 2021/22,10,Sevan,0,0,0,0,0,0,0,0,,Wikipédia (ordem oficial),"sem números (resultados anulados): o Sevan foi excluído em 01/12/2021, depois de dois W.O. seguidos, e todos os resultados dele foram anulados (RSSSF, arme2022.html: ""Sevan excluded after two successive no-shows; all results annulled""; Wikipédia: ""Sevan was expelled from the league on 1 December 2021"")"
 2022/23,1,Urartu,36,26,5,5,68,25,83,0,campeao,Wikipédia (ordem oficial),
 2022/23,2,Pyunik,36,25,5,6,72,23,80,0,,Wikipédia (ordem oficial),
@@ -315,7 +315,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,6,Ararat Yerevan,36,10,8,18,29,42,38,0,,Wikipédia (ordem oficial),
 2022/23,7,Shirak,36,10,6,20,25,55,36,0,,Wikipédia (ordem oficial),
 2022/23,8,Noah,36,8,8,20,34,66,32,0,,Wikipédia (ordem oficial),"vitórias: Noah 8, BKMA 7"
-2022/23,9,BKMA Yerevan,36,7,11,18,36,53,32,0,,Wikipédia (ordem oficial),"vitórias: Noah 8, BKMA 7"
+2022/23,9,BKMA Yerevan (2019),36,7,11,18,36,53,32,0,,Wikipédia (ordem oficial),"vitórias: Noah 8, BKMA 7"
 2022/23,10,Lernayin Artsakh,36,5,7,24,16,59,22,0,rebaixado,Wikipédia (ordem oficial),
 2023/24,1,Pyunik,36,24,10,2,84,28,82,0,campeao,Wikipédia (ordem oficial),
 2023/24,2,Noah,36,26,2,8,69,33,80,0,,Wikipédia (ordem oficial),
@@ -326,25 +326,25 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,7,West Armenia,36,11,4,21,43,73,37,0,,Wikipédia (ordem oficial),
 2023/24,8,Shirak,36,8,9,19,28,46,33,0,,Wikipédia (ordem oficial),
 2023/24,9,Van,36,8,8,20,32,67,32,0,,Wikipédia (ordem oficial),
-2023/24,10,BKMA Yerevan,36,7,6,23,32,67,27,0,,Wikipédia (ordem oficial),
+2023/24,10,BKMA Yerevan (2019),36,7,6,23,32,67,27,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: a liga passou a 11 clubes em 2024/25 (RSSSF, arme2025.html: ""BKMA weren't relegated, and the league has been expanded to 11 teams"")"
 2024/25,1,Noah,30,24,3,3,92,20,75,0,campeao,Wikipédia (ordem oficial),
 2024/25,2,Ararat-Armenia,30,21,3,6,75,28,66,0,,Wikipédia (ordem oficial),
 2024/25,3,Urartu,30,19,5,6,64,31,62,0,,Wikipédia (ordem oficial),
 2024/25,4,Pyunik,30,17,2,11,59,37,53,0,,Wikipédia (ordem oficial),
 2024/25,5,Van,30,15,7,8,56,36,52,0,,Wikipédia (ordem oficial),
-2024/25,6,BKMA Yerevan,30,10,6,14,44,54,36,0,,Wikipédia (ordem oficial),
+2024/25,6,BKMA Yerevan (2019),30,10,6,14,44,54,36,0,,Wikipédia (ordem oficial),
 2024/25,7,Shirak,30,10,5,15,30,50,35,0,,Wikipédia (ordem oficial),
 2024/25,8,Ararat Yerevan,30,9,5,16,36,59,32,0,,Wikipédia (ordem oficial),
 2024/25,9,Alashkert,30,6,8,16,24,52,26,0,,Wikipédia (ordem oficial),
 2024/25,10,West Armenia,30,7,2,21,22,78,23,0,,Wikipédia (ordem oficial),"em 07/05/2025 o West Armenia ficou perto da expulsão, por não ir ao jogo com o Ararat-Armenia; em 17/05/2025 foi expulso, e os jogos dele foram dados por 3-0 aos adversários; não caiu: expulso em 17/05/2025, com os jogos restantes dados por 0-3 contra ele (Wikipédia: ""On 17 May 2025, they were officially expelled"")"
-2024/25,11,Gandzasar Kapan,30,2,4,24,16,73,10,0,,Wikipédia (ordem oficial),
+2024/25,11,Gandzasar Kapan,30,2,4,24,16,73,10,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o West Armenia foi excluído e a liga de 2025/26 ficou com 10 clubes, com o Gandzasar (Wikipédia ru, 2025/26: «Гандзасар» сохранил прописку, а «Вест Армения» была дисквалифицирована)"
 2025/26,1,Ararat-Armenia,27,18,6,3,50,25,60,0,campeao,Wikipédia (ordem oficial),
 2025/26,2,Noah,27,16,8,3,61,19,56,0,,Wikipédia (ordem oficial),
 2025/26,3,Pyunik,27,17,4,6,37,18,55,0,,Wikipédia (ordem oficial),
 2025/26,4,Alashkert,27,16,5,6,42,23,53,0,,Wikipédia (ordem oficial),
 2025/26,5,Urartu,27,14,7,6,43,26,49,0,,Wikipédia (ordem oficial),
 2025/26,6,Van,27,9,4,14,27,40,31,0,,Wikipédia (ordem oficial),
-2025/26,7,BKMA Yerevan,27,4,11,12,30,42,23,0,,Wikipédia (ordem oficial),
+2025/26,7,BKMA Yerevan (2019),27,4,11,12,30,42,23,0,,Wikipédia (ordem oficial),
 2025/26,8,Gandzasar Kapan,27,5,6,16,20,41,21,0,,Wikipédia (ordem oficial),
 2025/26,9,Ararat Yerevan,27,3,4,20,21,63,13,0,,Wikipédia (ordem oficial),"vitórias: Ararat 3, Shirak 2"
-2025/26,10,Shirak,27,2,7,18,17,51,13,0,,Wikipédia (ordem oficial),"vitórias: Ararat 3, Shirak 2"
+2025/26,10,Shirak,27,2,7,18,17,51,13,0,,Wikipédia (ordem oficial),"vitórias: Ararat 3, Shirak 2; rebaixado em campo, readmitido: a liga passou a 12 clubes em 2026/27 (Wikipédia ru, 2026/27: em 08/06/2026 o comitê executivo da federação aprovou o aumento, e o Shirak «сохранил прописку»)"

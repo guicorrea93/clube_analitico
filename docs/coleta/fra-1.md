@@ -268,6 +268,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 
 - 1 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
 - data diferente no ogol em 1 jogos (ex.: SR Colmar x OGC Nice: base 1949-04-14, ogol 1949-04-15); fica a da base
+- Colmar não está na temporada seguinte, mas não caiu: renunciou ao status profissional e foi para o CFA (amador); terminou em 11º, fora da zona de queda
 - 10 jogos com a hora do ogol à meia-noite de Paris ou depois, ou às 23:00 na noite em que acaba o horário de verão (é o 00:00 do ogol, hora desconhecida, convertido para o horário de Brasília): ficam sem hora
 - 1 jogos com a data do transfermarkt e do ogol 1 ou 2 dias diferente da base: fica a base (decisão PE-53; lista na seção "Datas com 1 ou 2 dias de diferença")
 
@@ -405,6 +406,7 @@ Gerado por `python coleta/fra-1/importar.py`. Pacote em `data/coleta/fra-1/pacot
 ### 1969/70
 
 - 2 datas corrigidas: o transfermarkt e o ogol concordam contra a base (lista em data/coleta/fra-1/correcoes/datas.csv)
+- Rouen não está na temporada seguinte, mas não caiu: renunciou ao status profissional e foi para a Division 2; terminou em 12º, e naquela temporada ninguém caiu em campo (a Division 1 passou a 20 clubes)
 
 ### 1970/71
 

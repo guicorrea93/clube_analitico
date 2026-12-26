@@ -125,7 +125,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Vítkovice: 1
 - Vencedores das edições não oficiais (fora da contagem): Slavia Praga 1
 
-**Rebaixamentos:** 157 no total; quem mais caiu: Viktoria Plzeň (9), Čechie Karlín (7), SK Libeň (6), Bohemians 1905 (6), Žilina (6).
+**Rebaixamentos:** 152 no total; quem mais caiu: Viktoria Plzeň (9), Čechie Karlín (7), SK Libeň (6), Bohemians 1905 (6), Žilina (6).
 
 **Punições em pontos:**
 
@@ -136,7 +136,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/tch-1/importar.py`; cada uma também aparece no relatório, na temporada.
 
-- nenhuma
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **1925 · DFC Praga:** desistiu da liga depois da temporada (RSSSF tsjslhist: "DFC Praha withdrew from league")
+- **1937/38 · Slovan Bratislava:** a liga de 1938/39 é a do Protetorado da Boêmia e Morávia, sem os clubes eslovacos (o 1. ČsŠK Bratislava foi para a liga eslovaca); não caiu em campo: o 5º de 12
+- **1946/47 · Kladno:** expulso da liga depois da temporada (RSSSF tsjslhist: "Bata Zlin, SK Zidenice & SK Kladno were expelled from league"); caíram o 12º, o 13º e o 14º
+- **1946/47 · Zlín:** expulso da liga depois da temporada (RSSSF tsjslhist: "Bata Zlin, SK Zidenice & SK Kladno were expelled from league"); caíram o 12º, o 13º e o 14º
+- **1946/47 · Zbrojovka Brno:** expulso da liga depois da temporada (RSSSF tsjslhist: "Bata Zlin, SK Zidenice & SK Kladno were expelled from league"); caíram o 12º, o 13º e o 14º
 
 ## 8. O que não deu para coletar
 
@@ -157,6 +163,8 @@ Registradas em `coleta/tch-1/importar.py`; cada uma também aparece no relatóri
 
 - Identidade pelos links da Wikipédia através das trocas de nome da era comunista; o Dukla Praha histórico é o mesmo do `cze-1` em 1993/94, mas a RSSSF diz que ele é hoje o Marila Příbram (no `cze-1`, Příbram ficou à parte, pela Wikipédia).
 - Classificação de 1945/46: a final (Sparta x Slavia) e depois a posição nos grupos; títulos do Protetorado contados (Sparta 21, Slavia 13 no total).
+- Rebaixados (D-18, parecer de 26/12/2026): não caíram, com "não caiu: ..." (NAO_REBAIXADOS), 1925 DFC Praga (desistiu, RSSSF tsjslhist), 1937/38 Slovan Bratislava (a liga de 1938/39 é a do Protetorado, sem os eslovacos) e 1946/47 Kladno, Zlín e Zbrojovka Brno (expulsos, RSSSF). 1952 segue com 7 rebaixados fora de um bloco de queda: a liga de 1953 foi reorganizada e as fontes baixadas não dão o motivo.
+- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira "epoca:<nome>:<faixa>" pela regra comum (epocas.py). São 86 faixas em 34 clubes (Železničáři Prague, ATK Prague, Spartak Prague Sokolovo, Baťa Zlín...). "Prague" e "Praha" contam como a cidade de hoje, então "Sparta Prague" não é nome de época.
 
 ## 10. Arquivos
 

@@ -172,6 +172,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 - placar diferente na matriz da Wikipédia — HAŠK x Concordia (1935-05-30): RSSSF 1-1, matriz 1-0 (fica a RSSSF, que fecha melhor com as tabelas)
 - placar diferente na matriz da Wikipédia — Građanski Zagreb x Concordia (1935-09-06): RSSSF 1-0, matriz 1-1 (fica a RSSSF, que fecha melhor com as tabelas)
 - placar diferente na matriz da Wikipédia — Jugoslavija x BASK (1935-09-15): RSSSF 1-2, matriz 2-2 (fica a RSSSF, que fecha melhor com as tabelas)
+- D-247: os 12 eliminados na fase de grupos (grupos de tamanhos diferentes) na ordem dos pontos por jogo, do saldo por jogo e dos gols pró por jogo
 
 ### 1936
 
@@ -209,6 +210,7 @@ Gerado por `python coleta/yug-1/importar.py`. Pacote em `data/coleta/yug-1/pacot
 - tabela (Fase final) da Wikipédia x jogos — BASK tabela [22, 6, 7, 9, 27, 36, 19] jogos [22, 6, 7, 9, 27, 37, 19] (a tabela da RSSSF fecha com os jogos)
 - tabela (Fase final) da Wikipédia x jogos — Gragjanski Skopje tabela [22, 7, 2, 13, 31, 57, 16] jogos [22, 7, 2, 13, 32, 57, 16] (a tabela da RSSSF fecha com os jogos)
 - tabela (Fase final) da Wikipédia x jogos — Varaždin tabela [22, 4, 2, 16, 23, 54, 10] jogos [22, 3, 4, 15, 23, 54, 10] (a tabela da RSSSF fecha com os jogos)
+- Sparta Zemun não está na temporada seguinte, mas não caiu: fundiu-se em janeiro de 1939 com o ZAŠK no SK Zemun, que jogou 1939/40; a temporada não teve rebaixamento (RSSSF, joeg39.html: "in January 1939, Sparta (Zemun) merged with ZAŠK into SK Zemun")
 
 ### 1939/40
 

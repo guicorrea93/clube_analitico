@@ -30,6 +30,7 @@ import clubes_irl as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
+import intervalos  # noqa: E402  (D-228, D-245: as notas padrão da Europa, 26/12/2026)
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, RAIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
                      nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
@@ -106,6 +107,15 @@ CAMPEAO_RSSSF: dict[str, str] = {}
 # (temporada, mandante, visitante, data) -> (gols, gols, motivo): placar oficial de jogo decidido fora de campo
 DECIDIDOS: dict[tuple, tuple] = {}
 # clube que não está na temporada seguinte sem ter caído em campo (D-18; regra HUN1-004): o motivo e a fonte
+# a trava "pontos fora de ordem" (testar_carga.py; parecer de 26/12/2026): os casos legítimos
+EXCECOES_ORDEM = {
+    ("1992/93", 6): ("a Premier Division se dividiu depois de 22 rodadas em grupo dos 6 de cima e dos 6 de baixo, com os "
+                     "pontos levados (Wikipédia, 1992–93 League of Ireland Premier Division: \"The division was then split "
+                     "into two groups, a top six and a bottom six\"): o 7º pode ter mais pontos que o 6º"),
+    ("1993/94", 6): ("a Premier Division se dividiu depois de 22 rodadas em grupo dos 6 de cima e dos 6 de baixo, com os "
+                     "pontos levados (Wikipédia, 1993–94 League of Ireland Premier Division: \"The division was then split "
+                     "into two groups, a top six and a bottom six\"): o 7º pode ter mais pontos que o 6º"),
+}
 NAO_REBAIXADOS: dict[tuple, str] = {
     ("2006", "Shelbourne"): ("o campeão foi rebaixado pela liga para a First Division de 2007 por causa das dívidas, e o "
                              "Waterford United, que tinha perdido a barragem, ficou com a vaga (Wikipédia: \"Shelbourne were "
@@ -2914,14 +2924,19 @@ def main() -> None:
                     j = cand[perto[0][1]]
                 usados_iv.add(id(j))
                 n_iv += 1
-                if not iv[0] <= j["data"] <= iv[1]:
+                # D-245 (26/12/2026): o dia do ogol dentro do intervalo fica, com "data entre ... (a página dá só o
+                # intervalo; dia do ogol)"; fora dele não vale (D-228): sem data, com a nota (intervalos.decidir)
+                data_, nota_ = intervalos.decidir({"tipo": "intervalo", "ini": iv[0], "fim": iv[1], "dias": list(iv),
+                                                   "incerto": False}, j["data"], "ogol")
+                if data_ is None:
                     fora_iv += 1
-                    j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF ({data_entre(iv)}); "
-                                                               f"fica a do ogol") if x)
+                    j["data"], j["hora"] = None, None
+                j["obs"] = "; ".join(x for x in (j["obs"], nota_) if x)
             N_D228[t] = (len(rs_iv[t]), n_iv, fora_iv)
-            ocorr[t].append(f"{n_iv} jogos de rodadas de vários dias na RSSSF (\"[Nov 21-23]\", sem o dia de cada jogo; D-228): "
-                            f"fica o dia do ogol" + (f"; {fora_iv} caem fora do intervalo (aviso na observação)" if fora_iv else
-                                                     ", todos dentro do intervalo"))
+            ocorr[t].append(f"{n_iv} jogos de rodadas de vários dias na RSSSF (\"[Nov 21-23]\", sem o dia de cada jogo; D-228 e "
+                            f"D-245): fica o dia do ogol, com \"data entre ... (a página dá só o intervalo; dia do ogol)\""
+                            + (f"; {fora_iv} com o dia do ogol fora do intervalo ficam sem data, com a nota" if fora_iv else
+                               ", todos dentro do intervalo"))
         # ---- partidas, gols e cartões
         if era_ogol or all(j["data"] for j in jogos):
             jogos.sort(key=lambda j: (j["data"] or "9999", j["rodada"] or 0, ORDEM_FASES.get(j["fase"], 50), j["m"]))

@@ -78,6 +78,16 @@ def data_colchete(txt: str | None, temporada: str) -> str | None:
     return data_valida(ano, mes, int(m.group(2)))
 
 
+def dia_incerto(txt: str | None, temporada: str) -> str | None:
+    """D-246 (26/12/2026): "[Nov 29?]" -> o dia (fica, com "data incerta (a página: 29/11?)"); None se não for."""
+    s = (txt or "").strip().strip("[]").strip()
+    m = re.match(r"^([A-Za-z]+)\.?\s+(\d{1,2})\s*\?$", s)
+    if not m or not mes_de(m.group(1)):
+        return None
+    mes = mes_de(m.group(1))
+    return data_valida(ano_do_mes(temporada, mes), mes, int(m.group(2)))
+
+
 def intervalo_colchete(txt: str | None, temporada: str) -> tuple[str, str] | None:
     """D-228 (Guilherme, 25/12/2026): (1º dia, último dia) do colchete de vários dias, que fica sem data: "[Oct 2,3]",
     "[Sep 18-20]", "[Apr 30, May 1]", "[Apr 18,19,20]". None no colchete de um dia só, no que não começa pelo mês ou com
@@ -396,6 +406,7 @@ def jogos(t: str, temporada: str) -> list[dict]:
     "Relegation Playoff, group A")."""
     res, rodada, data = [], None, None
     iv = None   # (D-228: o intervalo de datas da rodada, "Round 5 [Oct 2,3]")
+    inc = None   # (D-246: o dia com "?" da linha de data)
     titulos: list[str] = []
     for l in _corpo(t):
         s = l.strip()
@@ -406,6 +417,8 @@ def jogos(t: str, temporada: str) -> list[dict]:
             rodada = int(m.group(1))
             data = data_colchete(m.group(2), temporada)
             iv = None if data else intervalo_colchete(m.group(2), temporada)
+            inc = dia_incerto(m.group(2), temporada) if not data and not iv else None   # (D-246: "Round 7 [Oct 26?]")
+            data = data or inc
             continue
         sem_data = re.sub(r"\s*\[.*$", "", s).strip()
         ns = nova_secao(sem_data, titulos) if not l[0].isspace() and not re.search(r"\d\s*-\s*\d", sem_data) else None
@@ -415,6 +428,8 @@ def jogos(t: str, temporada: str) -> list[dict]:
             mb = re.search(r"\[.*?\]", s)
             data = data_colchete(mb.group(0), temporada) if mb else None
             iv = None if data or not mb else intervalo_colchete(mb.group(0), temporada)
+            inc = dia_incerto(mb.group(0), temporada) if mb and not data and not iv else None   # (D-246)
+            data = data or inc
             continue
         if re.match(r"(?i)^(final tables?|table|table at abandonment|halfway table)\s*:?\s*$", s):
             rodada = None
@@ -422,6 +437,8 @@ def jogos(t: str, temporada: str) -> list[dict]:
         if s.startswith("[") and not l[0].isspace() and re.match(r"^\[[A-Za-z]+\.?\s+\d", s):
             data = data_colchete(s, temporada)
             iv = None if data else intervalo_colchete(s, temporada)
+            inc = dia_incerto(s, temporada) if not data and not iv else None   # (D-246: "[Nov 29?]")
+            data = data or inc
             continue
         if s.startswith("[") and l[0].isspace() and res:
             res[-1]["gols_txt"] = ((res[-1]["gols_txt"] or "") + " " + s).strip()
@@ -457,7 +474,7 @@ def jogos(t: str, temporada: str) -> list[dict]:
         res.append({"rodada": rodada, "data": d_jogo or data, "intervalo": None if d_jogo or data else iv,
                     "m": a.strip(), "v": b.strip(), "gm": int(gm), "gv": int(gv),
                     "nota": awd or nota_txt, "secao": " / ".join(titulos), "gols_txt": None, "awd": bool(awd),
-                    "mando": True})
+                    "mando": True, "data_incerta": bool(inc) and not d_jogo and data == inc})
     return res
 
 

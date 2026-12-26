@@ -308,6 +308,12 @@ Registradas em `coleta/ita-1/importar.py`; cada uma também aparece no relatóri
 - **1954/55 · SPAL 1907 Ferrara:** rebaixado em campo e readmitido (ficou no lugar de Udinese e Catania, punidos)
 - **1954/55 · Pro Patria:** rebaixado em campo e readmitido (ficou no lugar de Udinese e Catania, punidos)
 - **2005/06 · A.C.R. Messina:** rebaixado em campo e readmitido (Calciopoli)
+- **1946/47 · Unione Triestina:** rebaixado em campo (20º) e readmitido por razões políticas (o Território Livre de Trieste)
+
+### Rebaixamentos fora de campo (observação na classificação) (`ADMINISTRATIVOS`)
+
+- **1954/55 · Udinese Calcio:** rebaixado pela FIGC por um caso de corrupção (terminou em 2º)
+- **1954/55 · Calcio Catania:** rebaixado pela FIGC por um caso de corrupção (terminou em 12º)
 
 ### Ordem entre empatados pela Wikipédia it (classifica avulsa) (`ORDEM_ITWIKI`)
 
@@ -351,6 +357,7 @@ Registradas em `coleta/ita-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols e cartões antes de 2001/02: jogo a jogo (ficha do ogol).
 - Era antiga (1898 a 1928/29, IT-017, em antigo.py): 29 edições pela Wikipédia em italiano. 138 jogos sem data: 124 vêm só do Tabellone (matriz, sem data) e 14 têm a data em branco, "???" ou "a tav." no calendário; em 1927/28 a Wikipédia dá "11 dic." a duas rodadas seguidas do Grupo B (9 clubes com 2 jogos no dia); 36 classificações de grupo diferem dos jogos (quase todas em 1 ou 2 gols, ou um jogo que o calendário não traz), listadas no relatório. A RSSSF (italhist98-25.html e ital24-29.html, em data/coleta/ita-1/rsssf-antigo/) só tem tabelas a partir de 1909/10; o próximo passo seria o Almanacco Illustrato.
 - Era antiga: a classificação final de cada edição é montada (campeão do albo d'oro, depois a fase alcançada e a posição no grupo); não há classificação oficial além do campeão.
+- D-247 nas eras antigas (1898 a 1928/29, 'sem classificação oficial além do campeão'): a ordem segue a fase alcançada, depois a seção e a posição no grupo, mesmo com seções de tamanhos diferentes (12 temporadas). Não foi trocada pelos pontos por jogo: a estrutura em árvore (Norte e Sul, seções, grupos nacionais) não define uma mesma fase. Fica para o Guilherme.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
@@ -358,6 +365,7 @@ Registradas em `coleta/ita-1/importar.py`; cada uma também aparece no relatóri
 - Era antiga (revisão de 03/12/2026): vice = o finalista derrotado quando a última fase do campeão é uma final (1901 Genoa, 1902 Milan, 1921/22 CCI Fortitudo, 1923/24 Savoia; RC4-004); mando invertido no jogo de volta do calendário da it.wiki (RC4-005); finais em tabela simples lidas (1921/22, 1923/24 a 1925/26).
 - Era antiga (revisão de 03/12/2026, 2ª parte): datas com "&nbsp;" e "1° apr." lidas, cada data só pelas linhas do rowspan e linhas de tabela escritas em várias linhas de texto juntadas (713 jogos sem data caem para 138; RC4-007); o calendário de um lado só (data, jogo, placar) é o jogo como escrito, sem inverter o mando (128 jogos de 1921/22 CCI, 1922/23 e 1924/25 voltam ao mando certo); 1912/13: os 6 jogos das seções que o regulamento manteve no grupo final ficam uma vez só (RC4-006) e o "Verona" da tabela é o Hellas de 1907; 1909: fichas lidas antes do calendário não duplicam o jogo; fases em português e na ordem das datas (RC4-008).
 - Regra D-228 (25/12/2026), intervalo de datas: o único intervalo nas fontes da 1ª divisão é a 30ª rodada de 1947/48 na RSSSF (ital48.html, '15-22 apr 1948'). Os 10 jogos têm o dia exato do engsoccerdata e do ogol (Inter x Livorno em 15/04 e os outros em 21/04), todos dentro do intervalo, e ficam como estão. A Wikipédia it não dá intervalo em nenhuma célula de data de jogo.
+- Parecer de 26/12/2026: D-247 em 1945/46 (grupos Norte de 14 e Centro-Sul de 11): os 17 que não foram ao grupo final seguem pelos pontos por jogo, depois o saldo e os gols pró por jogo (do 10º ao 24º mudam; o Brescia segue 9º). Item 1 (D-18): a Triestina 1946/47, 20ª, foi readmitida por razões políticas ('rebaixado em campo e readmitido'). A Udinese (2ª) e o Catania (12º) de 1954/55 seguem rebaixados pela FIGC por corrupção, com o motivo. Item 2: 1979/80, Pescara acima de Milan e Lazio (rebaixados pelo Totonero), exceção declarada da trava de ordem.
 
 ## 10. Arquivos
 

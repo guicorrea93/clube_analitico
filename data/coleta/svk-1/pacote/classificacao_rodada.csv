@@ -4480,7 +4480,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,1,Dukla Banská Bystrica,3,3,1,1,0,0,2,1,meio
 2014/15,1,Slovan Bratislava,4,3,1,1,0,0,2,1,meio
 2014/15,1,Senica,5,3,1,1,0,0,1,0,meio
-2014/15,1,Žilina,6,3,1,1,0,0,1,0,rebaixamento
+2014/15,1,Žilina,6,3,1,1,0,0,1,0,meio
 2014/15,1,DAC Dunajská Streda,7,0,1,0,0,1,1,2,meio
 2014/15,1,VSS Košice,8,0,1,0,0,1,1,2,meio
 2014/15,1,Železiarne Podbrezová,9,0,1,0,0,1,1,2,meio
@@ -4492,7 +4492,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,2,Spartak Trnava,3,4,2,1,1,0,3,0,meio
 2014/15,2,Dukla Banská Bystrica,4,4,2,1,1,0,4,3,meio
 2014/15,2,Senica,5,4,2,1,1,0,3,2,meio
-2014/15,2,Spartak Myjava,6,3,2,1,0,1,2,2,rebaixamento
+2014/15,2,Spartak Myjava,6,3,2,1,0,1,2,2,meio
 2014/15,2,Slovan Bratislava,7,3,2,1,0,1,2,3,meio
 2014/15,2,DAC Dunajská Streda,8,1,2,0,1,1,1,2,meio
 2014/15,2,Ružomberok,9,1,2,0,1,1,1,2,meio
@@ -4504,7 +4504,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,3,Žilina,3,7,3,2,1,0,6,2,meio
 2014/15,3,Spartak Myjava,4,6,3,2,0,1,4,3,meio
 2014/15,3,Senica,5,5,3,1,2,0,4,3,meio
-2014/15,3,Dukla Banská Bystrica,6,4,3,1,1,1,5,5,rebaixamento
+2014/15,3,Dukla Banská Bystrica,6,4,3,1,1,1,5,5,meio
 2014/15,3,ViOn Zlaté Moravce,7,4,3,1,1,1,4,5,meio
 2014/15,3,Slovan Bratislava,8,3,3,1,0,2,2,7,meio
 2014/15,3,DAC Dunajská Streda,9,2,3,0,2,1,2,3,meio
@@ -4516,7 +4516,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,4,Spartak Trnava,3,7,4,2,1,1,7,2,meio
 2014/15,4,Senica,4,6,4,1,3,0,4,3,meio
 2014/15,4,Spartak Myjava,5,6,4,2,0,2,5,5,meio
-2014/15,4,Slovan Bratislava,6,6,4,2,0,2,4,8,rebaixamento
+2014/15,4,Slovan Bratislava,6,6,4,2,0,2,4,8,meio
 2014/15,4,DAC Dunajská Streda,7,5,4,1,2,1,5,4,meio
 2014/15,4,ViOn Zlaté Moravce,8,5,4,1,2,1,4,5,meio
 2014/15,4,Dukla Banská Bystrica,9,4,4,1,1,2,5,8,meio
@@ -4528,7 +4528,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,5,Spartak Myjava,3,9,5,3,0,2,7,5,meio
 2014/15,5,Senica,4,9,5,2,3,0,6,4,meio
 2014/15,5,Slovan Bratislava,5,9,5,3,0,2,6,9,meio
-2014/15,5,Spartak Trnava,6,7,5,2,1,2,7,3,rebaixamento
+2014/15,5,Spartak Trnava,6,7,5,2,1,2,7,3,meio
 2014/15,5,Železiarne Podbrezová,7,6,5,2,0,3,6,6,meio
 2014/15,5,DAC Dunajská Streda,8,5,5,1,2,2,6,6,meio
 2014/15,5,Dukla Banská Bystrica,9,5,5,1,2,2,5,8,meio
@@ -4540,7 +4540,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,6,Žilina,3,11,6,3,2,1,8,4,meio
 2014/15,6,Spartak Trnava,4,10,6,3,1,2,9,3,meio
 2014/15,6,Spartak Myjava,5,9,6,3,0,3,7,6,meio
-2014/15,6,Železiarne Podbrezová,6,9,6,3,0,3,7,6,rebaixamento
+2014/15,6,Železiarne Podbrezová,6,9,6,3,0,3,7,6,meio
 2014/15,6,Senica,7,9,6,2,3,1,7,8,meio
 2014/15,6,DAC Dunajská Streda,8,8,6,2,2,2,7,6,meio
 2014/15,6,Dukla Banská Bystrica,9,6,6,1,3,2,6,9,meio
@@ -4552,7 +4552,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,7,Spartak Myjava,3,12,7,4,0,3,9,7,meio
 2014/15,7,Slovan Bratislava,4,12,7,4,0,3,11,12,meio
 2014/15,7,Spartak Trnava,5,10,7,3,1,3,9,5,meio
-2014/15,7,Senica,6,10,7,2,4,1,8,9,rebaixamento
+2014/15,7,Senica,6,10,7,2,4,1,8,9,meio
 2014/15,7,DAC Dunajská Streda,7,9,7,2,3,2,7,6,meio
 2014/15,7,Železiarne Podbrezová,8,9,7,3,0,4,7,8,meio
 2014/15,7,Dukla Banská Bystrica,9,7,7,1,4,2,6,9,meio
@@ -4564,7 +4564,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,8,Slovan Bratislava,3,15,8,5,0,3,14,13,meio
 2014/15,8,Spartak Myjava,4,12,8,4,0,4,9,9,meio
 2014/15,8,Spartak Trnava,5,11,8,3,2,3,11,7,meio
-2014/15,8,Senica,6,11,8,2,5,1,10,11,rebaixamento
+2014/15,8,Senica,6,11,8,2,5,1,10,11,meio
 2014/15,8,DAC Dunajská Streda,7,10,8,2,4,2,9,8,meio
 2014/15,8,Železiarne Podbrezová,8,10,8,3,1,4,7,8,meio
 2014/15,8,Ružomberok,9,7,8,1,4,3,7,9,meio
@@ -4576,7 +4576,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,9,Spartak Myjava,3,15,9,5,0,4,11,9,meio
 2014/15,9,Slovan Bratislava,4,15,9,5,0,4,14,16,meio
 2014/15,9,Senica,5,14,9,3,5,1,11,11,meio
-2014/15,9,Spartak Trnava,6,11,9,3,2,4,11,9,rebaixamento
+2014/15,9,Spartak Trnava,6,11,9,3,2,4,11,9,meio
 2014/15,9,DAC Dunajská Streda,7,11,9,2,5,2,10,9,meio
 2014/15,9,Železiarne Podbrezová,8,10,9,3,1,5,7,11,meio
 2014/15,9,ViOn Zlaté Moravce,9,8,9,1,5,3,6,13,meio
@@ -4588,7 +4588,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,10,Slovan Bratislava,3,18,10,6,0,4,16,17,meio
 2014/15,10,Spartak Myjava,4,16,10,5,1,4,13,11,meio
 2014/15,10,Senica,5,15,10,3,6,1,11,11,meio
-2014/15,10,Spartak Trnava,6,14,10,4,2,4,16,11,rebaixamento
+2014/15,10,Spartak Trnava,6,14,10,4,2,4,16,11,meio
 2014/15,10,Železiarne Podbrezová,7,13,10,4,1,5,10,11,meio
 2014/15,10,DAC Dunajská Streda,8,11,10,2,5,3,10,12,meio
 2014/15,10,Ružomberok,9,8,10,1,5,4,9,12,meio
@@ -4600,7 +4600,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,11,Slovan Bratislava,3,19,11,6,1,4,17,18,meio
 2014/15,11,Spartak Myjava,4,16,11,5,1,5,13,13,meio
 2014/15,11,Senica,5,16,11,3,7,1,12,12,meio
-2014/15,11,Spartak Trnava,6,14,11,4,2,5,16,12,rebaixamento
+2014/15,11,Spartak Trnava,6,14,11,4,2,5,16,12,meio
 2014/15,11,Železiarne Podbrezová,7,14,11,4,2,5,11,12,meio
 2014/15,11,DAC Dunajská Streda,8,12,11,2,6,3,11,13,meio
 2014/15,11,VSS Košice,9,11,11,3,2,6,15,19,meio
@@ -4612,7 +4612,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,12,Senica,3,19,12,4,7,1,14,13,meio
 2014/15,12,Slovan Bratislava,4,19,12,6,1,5,17,19,meio
 2014/15,12,Železiarne Podbrezová,5,17,12,5,2,5,12,12,meio
-2014/15,12,Spartak Myjava,6,16,12,5,1,6,14,15,rebaixamento
+2014/15,12,Spartak Myjava,6,16,12,5,1,6,14,15,meio
 2014/15,12,DAC Dunajská Streda,7,15,12,3,6,3,14,15,meio
 2014/15,12,Spartak Trnava,8,14,12,4,2,6,17,14,meio
 2014/15,12,VSS Košice,9,14,12,4,2,6,17,19,meio
@@ -4624,7 +4624,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,13,Senica,3,22,13,5,7,1,17,15,meio
 2014/15,13,Spartak Myjava,4,19,13,6,1,6,15,15,meio
 2014/15,13,Slovan Bratislava,5,19,13,6,1,6,17,23,meio
-2014/15,13,Spartak Trnava,6,17,13,5,2,6,20,15,rebaixamento
+2014/15,13,Spartak Trnava,6,17,13,5,2,6,20,15,meio
 2014/15,13,Železiarne Podbrezová,7,17,13,5,2,6,12,13,meio
 2014/15,13,VSS Košice,8,15,13,4,3,6,18,20,meio
 2014/15,13,DAC Dunajská Streda,9,15,13,3,6,4,15,18,meio
@@ -4636,7 +4636,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,14,Senica,3,23,14,5,8,1,18,16,meio
 2014/15,14,Spartak Myjava,4,20,14,6,2,6,15,15,meio
 2014/15,14,Slovan Bratislava,5,20,14,6,2,6,18,24,meio
-2014/15,14,Spartak Trnava,6,18,14,5,3,6,21,16,rebaixamento
+2014/15,14,Spartak Trnava,6,18,14,5,3,6,21,16,meio
 2014/15,14,Železiarne Podbrezová,7,18,14,5,3,6,14,15,meio
 2014/15,14,DAC Dunajská Streda,8,16,14,3,7,4,16,19,meio
 2014/15,14,VSS Košice,9,15,14,4,3,7,18,23,meio
@@ -4648,7 +4648,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,15,Senica,3,26,15,6,8,1,20,16,meio
 2014/15,15,Slovan Bratislava,4,23,15,7,2,6,20,25,meio
 2014/15,15,Spartak Trnava,5,21,15,6,3,6,22,16,meio
-2014/15,15,Spartak Myjava,6,20,15,6,2,7,16,19,rebaixamento
+2014/15,15,Spartak Myjava,6,20,15,6,2,7,16,19,meio
 2014/15,15,Železiarne Podbrezová,7,19,15,5,4,6,17,18,meio
 2014/15,15,DAC Dunajská Streda,8,17,15,3,8,4,17,20,meio
 2014/15,15,VSS Košice,9,16,15,4,4,7,19,24,meio
@@ -4660,7 +4660,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,16,Senica,3,26,16,6,8,2,20,19,meio
 2014/15,16,Slovan Bratislava,4,26,16,8,2,6,23,25,meio
 2014/15,16,Spartak Trnava,5,22,16,6,4,6,23,17,meio
-2014/15,16,DAC Dunajská Streda,6,20,16,4,8,4,20,20,rebaixamento
+2014/15,16,DAC Dunajská Streda,6,20,16,4,8,4,20,20,meio
 2014/15,16,Železiarne Podbrezová,7,20,16,5,5,6,18,19,meio
 2014/15,16,Spartak Myjava,8,20,16,6,2,8,16,20,meio
 2014/15,16,ViOn Zlaté Moravce,9,17,16,4,5,7,13,22,meio
@@ -4672,7 +4672,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,17,Senica,3,29,17,7,8,2,22,20,meio
 2014/15,17,Slovan Bratislava,4,26,17,8,2,7,24,27,meio
 2014/15,17,Spartak Trnava,5,23,17,6,5,6,23,17,meio
-2014/15,17,Spartak Myjava,6,23,17,7,2,8,19,21,rebaixamento
+2014/15,17,Spartak Myjava,6,23,17,7,2,8,19,21,meio
 2014/15,17,Železiarne Podbrezová,7,21,17,5,6,6,18,19,meio
 2014/15,17,DAC Dunajská Streda,8,20,17,4,8,5,21,23,meio
 2014/15,17,VSS Košice,9,19,17,5,4,8,21,27,meio
@@ -4684,7 +4684,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,18,Senica,3,29,18,7,8,3,23,23,meio
 2014/15,18,Spartak Trnava,4,26,18,7,5,6,26,18,meio
 2014/15,18,Spartak Myjava,5,26,18,8,2,8,20,21,meio
-2014/15,18,Slovan Bratislava,6,26,18,8,2,8,24,28,rebaixamento
+2014/15,18,Slovan Bratislava,6,26,18,8,2,8,24,28,meio
 2014/15,18,DAC Dunajská Streda,7,21,18,4,9,5,21,23,meio
 2014/15,18,Železiarne Podbrezová,8,21,18,5,6,7,19,21,meio
 2014/15,18,VSS Košice,9,19,18,5,4,9,22,30,meio
@@ -4696,7 +4696,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,19,Senica,3,30,19,7,9,3,24,24,meio
 2014/15,19,Spartak Myjava,4,29,19,9,2,8,22,22,meio
 2014/15,19,Slovan Bratislava,5,29,19,9,2,8,25,28,meio
-2014/15,19,Spartak Trnava,6,27,19,7,6,6,27,19,rebaixamento
+2014/15,19,Spartak Trnava,6,27,19,7,6,6,27,19,meio
 2014/15,19,VSS Košice,7,22,19,6,4,9,24,31,meio
 2014/15,19,Železiarne Podbrezová,8,21,19,5,6,8,19,22,meio
 2014/15,19,DAC Dunajská Streda,9,21,19,4,9,6,22,26,meio
@@ -4708,7 +4708,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,20,Spartak Trnava,3,30,20,8,6,6,32,20,meio
 2014/15,20,Senica,4,30,20,7,9,4,25,26,meio
 2014/15,20,Spartak Myjava,5,29,20,9,2,9,23,27,meio
-2014/15,20,Slovan Bratislava,6,29,20,9,2,9,25,30,rebaixamento
+2014/15,20,Slovan Bratislava,6,29,20,9,2,9,25,30,meio
 2014/15,20,VSS Košice,7,23,20,6,5,9,25,32,meio
 2014/15,20,Železiarne Podbrezová,8,22,20,5,7,8,20,23,meio
 2014/15,20,DAC Dunajská Streda,9,22,20,4,10,6,23,27,meio
@@ -4720,7 +4720,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,21,Senica,3,33,21,8,9,4,28,27,meio
 2014/15,21,Slovan Bratislava,4,32,21,10,2,9,27,30,meio
 2014/15,21,Spartak Trnava,5,31,21,8,7,6,33,21,meio
-2014/15,21,Spartak Myjava,6,29,21,9,2,10,24,29,rebaixamento
+2014/15,21,Spartak Myjava,6,29,21,9,2,10,24,29,meio
 2014/15,21,DAC Dunajská Streda,7,25,21,5,10,6,24,27,meio
 2014/15,21,VSS Košice,8,23,21,6,5,10,26,35,meio
 2014/15,21,Železiarne Podbrezová,9,22,21,5,7,9,20,24,meio
@@ -4732,7 +4732,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,22,Spartak Trnava,3,34,22,9,7,6,34,21,meio
 2014/15,22,Senica,4,33,22,8,9,5,29,29,meio
 2014/15,22,Slovan Bratislava,5,32,22,10,2,10,27,31,meio
-2014/15,22,Spartak Myjava,6,29,22,9,2,11,24,31,rebaixamento
+2014/15,22,Spartak Myjava,6,29,22,9,2,11,24,31,meio
 2014/15,22,DAC Dunajská Streda,7,28,22,6,10,6,25,27,meio
 2014/15,22,VSS Košice,8,26,22,7,5,10,28,35,meio
 2014/15,22,Železiarne Podbrezová,9,25,22,6,7,9,22,25,meio
@@ -4744,7 +4744,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,23,Spartak Trnava,3,37,23,10,7,6,37,21,meio
 2014/15,23,Slovan Bratislava,4,35,23,11,2,10,29,32,meio
 2014/15,23,Senica,5,34,23,8,10,5,30,30,meio
-2014/15,23,Spartak Myjava,6,30,23,9,3,11,25,32,rebaixamento
+2014/15,23,Spartak Myjava,6,30,23,9,3,11,25,32,meio
 2014/15,23,VSS Košice,7,29,23,8,5,10,30,36,meio
 2014/15,23,DAC Dunajská Streda,8,28,23,6,10,7,25,30,meio
 2014/15,23,Železiarne Podbrezová,9,25,23,6,7,10,23,27,meio
@@ -4756,7 +4756,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,24,Spartak Trnava,3,40,24,11,7,6,38,21,meio
 2014/15,24,Senica,4,37,24,9,10,5,34,30,meio
 2014/15,24,Slovan Bratislava,5,35,24,11,2,11,30,35,meio
-2014/15,24,Spartak Myjava,6,30,24,9,3,12,26,34,rebaixamento
+2014/15,24,Spartak Myjava,6,30,24,9,3,12,26,34,meio
 2014/15,24,VSS Košice,7,29,24,8,5,11,31,40,meio
 2014/15,24,Železiarne Podbrezová,8,28,24,7,7,10,25,28,meio
 2014/15,24,DAC Dunajská Streda,9,28,24,6,10,8,25,31,meio
@@ -4768,7 +4768,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,25,Spartak Trnava,3,41,25,11,8,6,38,21,meio
 2014/15,25,Senica,4,37,25,9,10,6,35,32,meio
 2014/15,25,Slovan Bratislava,5,36,25,11,3,11,30,35,meio
-2014/15,25,Spartak Myjava,6,33,25,10,3,12,29,36,rebaixamento
+2014/15,25,Spartak Myjava,6,33,25,10,3,12,29,36,meio
 2014/15,25,Ružomberok,7,30,25,7,9,9,32,35,meio
 2014/15,25,VSS Košice,8,29,25,8,5,12,32,42,meio
 2014/15,25,Železiarne Podbrezová,9,28,25,7,7,11,26,32,meio
@@ -4780,7 +4780,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,26,Spartak Trnava,3,41,26,11,8,7,38,22,meio
 2014/15,26,Slovan Bratislava,4,39,26,12,3,11,31,35,meio
 2014/15,26,Senica,5,37,26,9,10,7,37,35,meio
-2014/15,26,Spartak Myjava,6,36,26,11,3,12,30,36,rebaixamento
+2014/15,26,Spartak Myjava,6,36,26,11,3,12,30,36,meio
 2014/15,26,Ružomberok,7,30,26,7,9,10,32,36,meio
 2014/15,26,VSS Košice,8,30,26,8,6,12,33,43,meio
 2014/15,26,Železiarne Podbrezová,9,29,26,7,8,11,27,33,meio
@@ -4792,7 +4792,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,27,Spartak Trnava,3,44,27,12,8,7,41,23,meio
 2014/15,27,Senica,4,40,27,10,10,7,41,35,meio
 2014/15,27,Slovan Bratislava,5,39,27,12,3,12,32,37,meio
-2014/15,27,Spartak Myjava,6,37,27,11,4,12,32,38,rebaixamento
+2014/15,27,Spartak Myjava,6,37,27,11,4,12,32,38,meio
 2014/15,27,VSS Košice,7,33,27,9,6,12,35,44,meio
 2014/15,27,Ružomberok,8,30,27,7,9,11,32,37,meio
 2014/15,27,Železiarne Podbrezová,9,29,27,7,8,12,28,36,meio
@@ -4804,7 +4804,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,28,Spartak Trnava,3,47,28,13,8,7,43,24,meio
 2014/15,28,Slovan Bratislava,4,42,28,13,3,12,36,38,meio
 2014/15,28,Senica,5,40,28,10,10,8,42,39,meio
-2014/15,28,Spartak Myjava,6,37,28,11,4,13,32,39,rebaixamento
+2014/15,28,Spartak Myjava,6,37,28,11,4,13,32,39,meio
 2014/15,28,VSS Košice,7,33,28,9,6,13,35,45,meio
 2014/15,28,DAC Dunajská Streda,8,32,28,7,11,10,28,38,meio
 2014/15,28,Ružomberok,9,30,28,7,9,12,33,39,meio
@@ -4816,7 +4816,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,29,Spartak Trnava,3,47,29,13,8,8,43,25,meio
 2014/15,29,Slovan Bratislava,4,45,29,14,3,12,42,41,meio
 2014/15,29,Senica,5,40,29,10,10,9,42,43,meio
-2014/15,29,Spartak Myjava,6,37,29,11,4,14,35,45,rebaixamento
+2014/15,29,Spartak Myjava,6,37,29,11,4,14,35,45,meio
 2014/15,29,VSS Košice,7,36,29,10,6,13,36,45,meio
 2014/15,29,DAC Dunajská Streda,8,35,29,8,11,10,29,38,meio
 2014/15,29,Ružomberok,9,33,29,8,9,12,35,39,meio
@@ -4828,7 +4828,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,30,Spartak Trnava,3,50,30,14,8,8,47,27,meio
 2014/15,30,Slovan Bratislava,4,48,30,15,3,12,43,41,meio
 2014/15,30,Senica,5,40,30,10,10,10,44,47,meio
-2014/15,30,Spartak Myjava,6,37,30,11,4,15,36,48,rebaixamento
+2014/15,30,Spartak Myjava,6,37,30,11,4,15,36,48,meio
 2014/15,30,Ružomberok,7,36,30,9,9,12,36,39,meio
 2014/15,30,VSS Košice,8,36,30,10,6,14,36,46,meio
 2014/15,30,DAC Dunajská Streda,9,35,30,8,11,11,29,39,meio
@@ -4840,7 +4840,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,31,Spartak Trnava,3,53,31,15,8,8,50,27,meio
 2014/15,31,Slovan Bratislava,4,51,31,16,3,12,45,42,meio
 2014/15,31,Senica,5,43,31,11,10,10,48,49,meio
-2014/15,31,VSS Košice,6,39,31,11,6,14,41,46,rebaixamento
+2014/15,31,VSS Košice,6,39,31,11,6,14,41,46,meio
 2014/15,31,Spartak Myjava,7,37,31,11,4,16,36,51,meio
 2014/15,31,Ružomberok,8,36,31,9,9,13,38,43,meio
 2014/15,31,DAC Dunajská Streda,9,36,31,8,12,11,29,39,meio
@@ -4852,7 +4852,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,32,Spartak Trnava,3,56,32,16,8,8,53,28,meio
 2014/15,32,Slovan Bratislava,4,54,32,17,3,12,46,42,meio
 2014/15,32,Senica,5,44,32,11,11,10,49,50,meio
-2014/15,32,VSS Košice,6,40,32,11,7,14,42,47,rebaixamento
+2014/15,32,VSS Košice,6,40,32,11,7,14,42,47,meio
 2014/15,32,DAC Dunajská Streda,7,39,32,9,12,11,32,41,meio
 2014/15,32,Spartak Myjava,8,38,32,11,5,16,37,52,meio
 2014/15,32,Ružomberok,9,37,32,9,10,13,39,44,meio
@@ -4864,7 +4864,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,33,Slovan Bratislava,3,57,33,18,3,12,49,42,meio
 2014/15,33,Spartak Trnava,4,56,33,16,8,9,53,31,meio
 2014/15,33,Senica,5,47,33,12,11,10,52,50,meio
-2014/15,33,VSS Košice,6,41,33,11,8,14,43,48,rebaixamento
+2014/15,33,VSS Košice,6,41,33,11,8,14,43,48,meio
 2014/15,33,Ružomberok,7,40,33,10,10,13,41,45,meio
 2014/15,33,DAC Dunajská Streda,8,39,33,9,12,12,32,44,meio
 2014/15,33,Spartak Myjava,9,39,33,11,6,16,38,53,meio
@@ -6689,264 +6689,264 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2021/22,1,Slovan Bratislava,2,3,1,1,0,0,4,1,meio
 2021/22,1,Zemplín Michalovce,3,3,1,1,0,0,4,1,meio
 2021/22,1,Žilina,4,3,1,1,0,0,3,0,meio
-2021/22,1,Spartak Trnava,5,3,1,1,0,0,2,0,rebaixamento
+2021/22,1,Spartak Trnava,5,3,1,1,0,0,2,0,meio
 2021/22,1,Ružomberok,6,1,1,0,1,0,0,0,meio
 2021/22,1,Senica,7,1,1,0,1,0,0,0,meio
 2021/22,1,Pohronie,8,0,1,0,0,1,0,2,meio
 2021/22,1,DAC Dunajská Streda,9,0,1,0,0,1,1,4,meio
-2021/22,1,Tatran Liptovský Mikuláš,10,0,1,0,0,1,1,4,rebaixamento
+2021/22,1,Tatran Liptovský Mikuláš,10,0,1,0,0,1,1,4,meio
 2021/22,1,Sereď,11,0,1,0,0,1,0,3,meio
 2021/22,1,ViOn Zlaté Moravce,12,0,1,0,0,1,0,4,rebaixamento
 2021/22,2,Slovan Bratislava,1,6,2,2,0,0,6,1,titulo
 2021/22,2,Žilina,2,6,2,2,0,0,4,0,meio
 2021/22,2,Ružomberok,3,4,2,1,1,0,3,2,meio
 2021/22,2,Senica,4,4,2,1,1,0,2,1,meio
-2021/22,2,AS Trenčín,5,3,2,1,0,1,4,2,rebaixamento
+2021/22,2,AS Trenčín,5,3,2,1,0,1,4,2,meio
 2021/22,2,Zemplín Michalovce,6,3,2,1,0,1,4,3,meio
 2021/22,2,Spartak Trnava,7,3,2,1,0,1,3,2,meio
 2021/22,2,Pohronie,8,3,2,1,0,1,2,2,meio
 2021/22,2,DAC Dunajská Streda,9,3,2,1,0,1,4,5,meio
-2021/22,2,Sereď,10,0,2,0,0,2,2,6,rebaixamento
+2021/22,2,Sereď,10,0,2,0,0,2,2,6,meio
 2021/22,2,Tatran Liptovský Mikuláš,11,0,2,0,0,2,2,7,meio
 2021/22,2,ViOn Zlaté Moravce,12,0,2,0,0,2,0,5,rebaixamento
 2021/22,3,Žilina,1,9,3,3,0,0,7,1,titulo
 2021/22,3,Ružomberok,2,7,3,2,1,0,4,2,meio
 2021/22,3,Spartak Trnava,3,6,3,2,0,1,7,2,meio
 2021/22,3,Slovan Bratislava,4,6,3,2,0,1,6,2,meio
-2021/22,3,AS Trenčín,5,6,3,2,0,1,6,3,rebaixamento
+2021/22,3,AS Trenčín,5,6,3,2,0,1,6,3,meio
 2021/22,3,Senica,6,5,3,1,2,0,3,2,meio
 2021/22,3,Zemplín Michalovce,7,3,3,1,0,2,5,5,meio
 2021/22,3,DAC Dunajská Streda,8,3,3,1,0,2,4,6,meio
 2021/22,3,Pohronie,9,3,3,1,0,2,3,5,meio
-2021/22,3,Sereď,10,3,3,1,0,2,3,6,rebaixamento
+2021/22,3,Sereď,10,3,3,1,0,2,3,6,meio
 2021/22,3,ViOn Zlaté Moravce,11,1,3,0,1,2,1,6,meio
 2021/22,3,Tatran Liptovský Mikuláš,12,0,3,0,0,3,2,11,rebaixamento
 2021/22,4,Spartak Trnava,1,9,4,3,0,1,9,2,titulo
 2021/22,4,Slovan Bratislava,2,9,4,3,0,1,9,3,meio
 2021/22,4,Žilina,3,9,4,3,0,1,8,3,meio
 2021/22,4,Ružomberok,4,8,4,2,2,0,5,3,meio
-2021/22,4,AS Trenčín,5,7,4,2,1,1,7,4,rebaixamento
+2021/22,4,AS Trenčín,5,7,4,2,1,1,7,4,meio
 2021/22,4,Senica,6,6,4,1,3,0,4,3,meio
 2021/22,4,DAC Dunajská Streda,7,4,4,1,1,2,5,7,meio
 2021/22,4,Pohronie,8,4,4,1,1,2,4,6,meio
 2021/22,4,Sereď,9,4,4,1,1,2,4,7,meio
-2021/22,4,Zemplín Michalovce,10,3,4,1,0,3,6,8,rebaixamento
+2021/22,4,Zemplín Michalovce,10,3,4,1,0,3,6,8,meio
 2021/22,4,Tatran Liptovský Mikuláš,11,3,4,1,0,3,4,12,meio
 2021/22,4,ViOn Zlaté Moravce,12,1,4,0,1,3,1,8,rebaixamento
 2021/22,5,Žilina,1,12,5,4,0,1,11,3,titulo
 2021/22,5,Slovan Bratislava,2,12,5,4,0,1,10,3,meio
 2021/22,5,Spartak Trnava,3,10,5,3,1,1,9,2,meio
 2021/22,5,Ružomberok,4,9,5,2,3,0,5,3,meio
-2021/22,5,AS Trenčín,5,8,5,2,2,1,8,5,rebaixamento
+2021/22,5,AS Trenčín,5,8,5,2,2,1,8,5,meio
 2021/22,5,Zemplín Michalovce,6,6,5,2,0,3,8,9,meio
 2021/22,5,Senica,7,6,5,1,3,1,4,6,meio
 2021/22,5,DAC Dunajská Streda,8,5,5,1,2,2,6,8,meio
 2021/22,5,Pohronie,9,4,5,1,1,3,4,7,meio
-2021/22,5,Sereď,10,4,5,1,1,3,4,8,rebaixamento
+2021/22,5,Sereď,10,4,5,1,1,3,4,8,meio
 2021/22,5,ViOn Zlaté Moravce,11,4,5,1,1,3,2,8,meio
 2021/22,5,Tatran Liptovský Mikuláš,12,3,5,1,0,4,5,14,rebaixamento
 2021/22,6,Slovan Bratislava,1,15,6,5,0,1,14,4,titulo
 2021/22,6,Žilina,2,13,6,4,1,1,12,4,meio
 2021/22,6,Spartak Trnava,3,11,6,3,2,1,10,3,meio
 2021/22,6,Ružomberok,4,10,6,2,4,0,5,3,meio
-2021/22,6,AS Trenčín,5,9,6,2,3,1,8,5,rebaixamento
+2021/22,6,AS Trenčín,5,9,6,2,3,1,8,5,meio
 2021/22,6,Senica,6,9,6,2,3,1,6,7,meio
 2021/22,6,DAC Dunajská Streda,7,8,6,2,2,2,9,8,meio
 2021/22,6,Zemplín Michalovce,8,7,6,2,1,3,8,9,meio
 2021/22,6,Sereď,9,5,6,1,2,3,4,8,meio
-2021/22,6,Pohronie,10,4,6,1,1,4,4,10,rebaixamento
+2021/22,6,Pohronie,10,4,6,1,1,4,4,10,meio
 2021/22,6,ViOn Zlaté Moravce,11,4,6,1,1,4,3,12,meio
 2021/22,6,Tatran Liptovský Mikuláš,12,3,6,1,0,5,6,16,rebaixamento
 2021/22,7,Slovan Bratislava,1,16,7,5,1,1,15,5,titulo
 2021/22,7,Spartak Trnava,2,14,7,4,2,1,12,4,meio
 2021/22,7,Žilina,3,13,7,4,1,2,13,7,meio
 2021/22,7,AS Trenčín,4,12,7,3,3,1,11,6,meio
-2021/22,7,Senica,5,12,7,3,3,1,7,7,rebaixamento
+2021/22,7,Senica,5,12,7,3,3,1,7,7,meio
 2021/22,7,Ružomberok,6,11,7,2,5,0,7,5,meio
 2021/22,7,DAC Dunajská Streda,7,9,7,2,3,2,10,9,meio
 2021/22,7,Sereď,8,8,7,2,2,3,6,8,meio
 2021/22,7,Zemplín Michalovce,9,7,7,2,1,4,9,11,meio
-2021/22,7,ViOn Zlaté Moravce,10,5,7,1,2,4,5,14,rebaixamento
+2021/22,7,ViOn Zlaté Moravce,10,5,7,1,2,4,5,14,meio
 2021/22,7,Pohronie,11,4,7,1,1,5,4,11,meio
 2021/22,7,Tatran Liptovský Mikuláš,12,3,7,1,0,6,6,18,rebaixamento
 2021/22,8,Slovan Bratislava,1,17,8,5,2,1,17,7,titulo
 2021/22,8,Spartak Trnava,2,17,8,5,2,1,14,4,meio
 2021/22,8,Žilina,3,14,8,4,2,2,15,9,meio
 2021/22,8,AS Trenčín,4,13,8,3,4,1,14,9,meio
-2021/22,8,Senica,5,13,8,3,4,1,10,10,rebaixamento
+2021/22,8,Senica,5,13,8,3,4,1,10,10,meio
 2021/22,8,DAC Dunajská Streda,6,12,8,3,3,2,12,10,meio
 2021/22,8,Ružomberok,7,11,8,2,5,1,8,7,meio
 2021/22,8,Zemplín Michalovce,8,10,8,3,1,4,11,12,meio
 2021/22,8,Sereď,9,8,8,2,2,4,6,10,meio
-2021/22,8,Tatran Liptovský Mikuláš,10,6,8,2,0,6,11,19,rebaixamento
+2021/22,8,Tatran Liptovský Mikuláš,10,6,8,2,0,6,11,19,meio
 2021/22,8,ViOn Zlaté Moravce,11,5,8,1,2,5,6,16,meio
 2021/22,8,Pohronie,12,4,8,1,1,6,5,16,rebaixamento
 2021/22,9,Slovan Bratislava,1,20,9,6,2,1,20,7,titulo
 2021/22,9,Spartak Trnava,2,20,9,6,2,1,17,4,meio
 2021/22,9,AS Trenčín,3,14,9,3,5,1,16,11,meio
 2021/22,9,Žilina,4,14,9,4,2,3,15,11,meio
-2021/22,9,Ružomberok,5,14,9,3,5,1,10,7,rebaixamento
+2021/22,9,Ružomberok,5,14,9,3,5,1,10,7,meio
 2021/22,9,Zemplín Michalovce,6,13,9,4,1,4,12,12,meio
 2021/22,9,Senica,7,13,9,3,4,2,10,13,meio
 2021/22,9,DAC Dunajská Streda,8,12,9,3,3,3,12,13,meio
 2021/22,9,Sereď,9,8,9,2,2,5,6,11,meio
-2021/22,9,Tatran Liptovský Mikuláš,10,7,9,2,1,6,13,21,rebaixamento
+2021/22,9,Tatran Liptovský Mikuláš,10,7,9,2,1,6,13,21,meio
 2021/22,9,ViOn Zlaté Moravce,11,6,9,1,3,5,8,18,meio
 2021/22,9,Pohronie,12,5,9,1,2,6,7,18,rebaixamento
 2021/22,10,Slovan Bratislava,1,23,10,7,2,1,25,8,titulo
 2021/22,10,Spartak Trnava,2,23,10,7,2,1,18,4,meio
 2021/22,10,Ružomberok,3,17,10,4,5,1,14,8,meio
 2021/22,10,Zemplín Michalovce,4,16,10,5,1,4,13,12,meio
-2021/22,10,DAC Dunajská Streda,5,15,10,4,3,3,16,15,rebaixamento
+2021/22,10,DAC Dunajská Streda,5,15,10,4,3,3,16,15,meio
 2021/22,10,AS Trenčín,6,14,10,3,5,2,16,12,meio
 2021/22,10,Žilina,7,14,10,4,2,4,15,12,meio
 2021/22,10,Senica,8,13,10,3,4,3,11,15,meio
 2021/22,10,Sereď,9,11,10,3,2,5,8,12,meio
-2021/22,10,Tatran Liptovský Mikuláš,10,7,10,2,1,7,14,25,rebaixamento
+2021/22,10,Tatran Liptovský Mikuláš,10,7,10,2,1,7,14,25,meio
 2021/22,10,ViOn Zlaté Moravce,11,6,10,1,3,6,10,22,meio
 2021/22,10,Pohronie,12,5,10,1,2,7,8,23,rebaixamento
 2021/22,11,Slovan Bratislava,1,26,11,8,2,1,28,8,titulo
 2021/22,11,Spartak Trnava,2,23,11,7,2,2,18,7,meio
 2021/22,11,Ružomberok,3,18,11,4,6,1,16,10,meio
 2021/22,11,DAC Dunajská Streda,4,18,11,5,3,3,18,15,meio
-2021/22,11,Zemplín Michalovce,5,17,11,5,2,4,14,13,rebaixamento
+2021/22,11,Zemplín Michalovce,5,17,11,5,2,4,14,13,meio
 2021/22,11,AS Trenčín,6,14,11,3,5,3,17,14,meio
 2021/22,11,Žilina,7,14,11,4,2,5,15,14,meio
 2021/22,11,Senica,8,14,11,3,5,3,12,16,meio
 2021/22,11,Sereď,9,12,11,3,3,5,10,14,meio
-2021/22,11,Tatran Liptovský Mikuláš,10,10,11,3,1,7,16,26,rebaixamento
+2021/22,11,Tatran Liptovský Mikuláš,10,10,11,3,1,7,16,26,meio
 2021/22,11,ViOn Zlaté Moravce,11,7,11,1,4,6,12,24,meio
 2021/22,11,Pohronie,12,6,11,1,3,7,10,25,rebaixamento
 2021/22,12,Slovan Bratislava,1,29,12,9,2,1,32,8,titulo
 2021/22,12,Spartak Trnava,2,26,12,8,2,2,20,7,meio
 2021/22,12,Ružomberok,3,21,12,5,6,1,18,10,meio
 2021/22,12,DAC Dunajská Streda,4,21,12,6,3,3,19,15,meio
-2021/22,12,AS Trenčín,5,17,12,4,5,3,18,14,rebaixamento
+2021/22,12,AS Trenčín,5,17,12,4,5,3,18,14,meio
 2021/22,12,Zemplín Michalovce,6,17,12,5,2,5,14,14,meio
 2021/22,12,Žilina,7,15,12,4,3,5,16,15,meio
 2021/22,12,Senica,8,14,12,3,5,4,12,18,meio
 2021/22,12,Sereď,9,13,12,3,4,5,11,15,meio
-2021/22,12,Tatran Liptovský Mikuláš,10,10,12,3,1,8,16,30,rebaixamento
+2021/22,12,Tatran Liptovský Mikuláš,10,10,12,3,1,8,16,30,meio
 2021/22,12,ViOn Zlaté Moravce,11,7,12,1,4,7,12,25,meio
 2021/22,12,Pohronie,12,6,12,1,3,8,10,27,rebaixamento
 2021/22,13,Slovan Bratislava,1,32,13,10,2,1,35,10,titulo
 2021/22,13,Spartak Trnava,2,29,13,9,2,2,22,8,meio
 2021/22,13,Ružomberok,3,24,13,6,6,1,21,11,meio
 2021/22,13,DAC Dunajská Streda,4,21,13,6,3,4,19,16,meio
-2021/22,13,Žilina,5,18,13,5,3,5,20,16,rebaixamento
+2021/22,13,Žilina,5,18,13,5,3,5,20,16,meio
 2021/22,13,AS Trenčín,6,17,13,4,5,4,20,17,meio
 2021/22,13,Zemplín Michalovce,7,17,13,5,2,6,14,16,meio
 2021/22,13,Senica,8,14,13,3,5,5,13,20,meio
 2021/22,13,Sereď,9,13,13,3,4,6,12,18,meio
-2021/22,13,Tatran Liptovský Mikuláš,10,13,13,4,1,8,17,30,rebaixamento
+2021/22,13,Tatran Liptovský Mikuláš,10,13,13,4,1,8,17,30,meio
 2021/22,13,Pohronie,11,9,13,2,3,8,12,27,meio
 2021/22,13,ViOn Zlaté Moravce,12,7,13,1,4,8,13,29,rebaixamento
 2021/22,14,Slovan Bratislava,1,35,14,11,2,1,36,10,titulo
 2021/22,14,Spartak Trnava,2,32,14,10,2,2,24,8,meio
 2021/22,14,Ružomberok,3,24,14,6,6,2,21,12,meio
 2021/22,14,Žilina,4,21,14,6,3,5,22,17,meio
-2021/22,14,DAC Dunajská Streda,5,21,14,6,3,5,20,19,rebaixamento
+2021/22,14,DAC Dunajská Streda,5,21,14,6,3,5,20,19,meio
 2021/22,14,AS Trenčín,6,20,14,5,5,4,24,19,meio
 2021/22,14,Zemplín Michalovce,7,17,14,5,2,7,16,20,meio
 2021/22,14,Sereď,8,16,14,4,4,6,15,19,meio
 2021/22,14,Senica,9,14,14,3,5,6,14,22,meio
-2021/22,14,Tatran Liptovský Mikuláš,10,13,14,4,1,9,17,32,rebaixamento
+2021/22,14,Tatran Liptovský Mikuláš,10,13,14,4,1,9,17,32,meio
 2021/22,14,ViOn Zlaté Moravce,11,10,14,2,4,8,15,30,meio
 2021/22,14,Pohronie,12,9,14,2,3,9,13,29,rebaixamento
 2021/22,15,Slovan Bratislava,1,38,15,12,2,1,38,11,titulo
 2021/22,15,Spartak Trnava,2,33,15,10,3,2,24,8,meio
 2021/22,15,Ružomberok,3,27,15,7,6,2,24,12,meio
 2021/22,15,DAC Dunajská Streda,4,24,15,7,3,5,21,19,meio
-2021/22,15,Žilina,5,22,15,6,4,5,24,19,rebaixamento
+2021/22,15,Žilina,5,22,15,6,4,5,24,19,meio
 2021/22,15,AS Trenčín,6,20,15,5,5,5,24,22,meio
 2021/22,15,Sereď,7,19,15,5,4,6,18,20,meio
 2021/22,15,Zemplín Michalovce,8,17,15,5,2,8,17,22,meio
 2021/22,15,Senica,9,14,15,3,5,7,14,23,meio
-2021/22,15,Tatran Liptovský Mikuláš,10,14,15,4,2,9,19,34,rebaixamento
+2021/22,15,Tatran Liptovský Mikuláš,10,14,15,4,2,9,19,34,meio
 2021/22,15,ViOn Zlaté Moravce,11,11,15,2,5,8,15,30,meio
 2021/22,15,Pohronie,12,9,15,2,3,10,14,32,rebaixamento
 2021/22,16,Slovan Bratislava,1,41,16,13,2,1,40,11,titulo
 2021/22,16,Spartak Trnava,2,33,16,10,3,3,24,11,meio
 2021/22,16,Ružomberok,3,30,16,8,6,2,27,12,meio
 2021/22,16,DAC Dunajská Streda,4,27,16,8,3,5,22,19,meio
-2021/22,16,Žilina,5,23,16,6,5,5,26,21,rebaixamento
+2021/22,16,Žilina,5,23,16,6,5,5,26,21,meio
 2021/22,16,AS Trenčín,6,20,16,5,5,6,24,23,meio
 2021/22,16,Zemplín Michalovce,7,20,16,6,2,8,18,22,meio
 2021/22,16,Sereď,8,19,16,5,4,7,18,22,meio
 2021/22,16,Senica,9,15,16,3,6,7,16,25,meio
-2021/22,16,ViOn Zlaté Moravce,10,14,16,3,5,8,17,30,rebaixamento
+2021/22,16,ViOn Zlaté Moravce,10,14,16,3,5,8,17,30,meio
 2021/22,16,Tatran Liptovský Mikuláš,11,14,16,4,2,10,19,35,meio
 2021/22,16,Pohronie,12,9,16,2,3,11,14,34,rebaixamento
 2021/22,17,Slovan Bratislava,1,44,17,14,2,1,42,12,titulo
 2021/22,17,Spartak Trnava,2,36,17,11,3,3,25,11,meio
 2021/22,17,Ružomberok,3,33,17,9,6,2,30,12,meio
 2021/22,17,DAC Dunajská Streda,4,30,17,9,3,5,24,19,meio
-2021/22,17,Žilina,5,23,17,6,5,6,26,22,rebaixamento
+2021/22,17,Žilina,5,23,17,6,5,6,26,22,meio
 2021/22,17,Sereď,6,22,17,6,4,7,22,24,meio
 2021/22,17,AS Trenčín,7,20,17,5,5,7,26,27,meio
 2021/22,17,Zemplín Michalovce,8,20,17,6,2,9,18,25,meio
 2021/22,17,Senica,9,18,17,4,6,7,17,25,meio
-2021/22,17,ViOn Zlaté Moravce,10,14,17,3,5,9,18,32,rebaixamento
+2021/22,17,ViOn Zlaté Moravce,10,14,17,3,5,9,18,32,meio
 2021/22,17,Tatran Liptovský Mikuláš,11,14,17,4,2,11,19,36,meio
 2021/22,17,Pohronie,12,9,17,2,3,12,14,36,rebaixamento
 2021/22,18,Slovan Bratislava,1,45,18,14,3,1,42,12,titulo
 2021/22,18,Spartak Trnava,2,39,18,12,3,3,27,11,meio
 2021/22,18,Ružomberok,3,34,18,9,7,2,31,13,meio
 2021/22,18,DAC Dunajská Streda,4,31,18,9,4,5,24,19,meio
-2021/22,18,Žilina,5,26,18,7,5,6,29,23,rebaixamento
+2021/22,18,Žilina,5,26,18,7,5,6,29,23,meio
 2021/22,18,Sereď,6,23,18,6,5,7,23,25,meio
 2021/22,18,Senica,7,21,18,5,6,7,18,25,meio
 2021/22,18,AS Trenčín,8,20,18,5,5,8,27,30,meio
 2021/22,18,Zemplín Michalovce,9,20,18,6,2,10,18,27,meio
-2021/22,18,ViOn Zlaté Moravce,10,15,18,3,6,9,19,33,rebaixamento
+2021/22,18,ViOn Zlaté Moravce,10,15,18,3,6,9,19,33,meio
 2021/22,18,Tatran Liptovský Mikuláš,11,15,18,4,3,11,20,37,meio
 2021/22,18,Pohronie,12,9,18,2,3,13,14,37,rebaixamento
 2021/22,19,Slovan Bratislava,1,46,19,14,4,1,43,13,titulo
 2021/22,19,Spartak Trnava,2,42,19,13,3,3,28,11,meio
 2021/22,19,Ružomberok,3,35,19,9,8,2,31,13,meio
 2021/22,19,DAC Dunajská Streda,4,32,19,9,5,5,24,19,meio
-2021/22,19,Žilina,5,27,19,7,6,6,30,24,rebaixamento
+2021/22,19,Žilina,5,27,19,7,6,6,30,24,meio
 2021/22,19,Senica,6,24,19,6,6,7,19,25,meio
 2021/22,19,Sereď,7,23,19,6,5,8,23,26,meio
 2021/22,19,Zemplín Michalovce,8,23,19,7,2,10,19,27,meio
 2021/22,19,AS Trenčín,9,20,19,5,5,9,27,31,meio
-2021/22,19,Tatran Liptovský Mikuláš,10,16,19,4,4,11,22,39,rebaixamento
+2021/22,19,Tatran Liptovský Mikuláš,10,16,19,4,4,11,22,39,meio
 2021/22,19,ViOn Zlaté Moravce,11,15,19,3,6,10,19,34,meio
 2021/22,19,Pohronie,12,10,19,2,4,13,16,39,rebaixamento
 2021/22,20,Slovan Bratislava,1,49,20,15,4,1,48,13,titulo
 2021/22,20,Spartak Trnava,2,43,20,13,4,3,29,12,meio
 2021/22,20,Ružomberok,3,38,20,10,8,2,36,14,meio
 2021/22,20,DAC Dunajská Streda,4,33,20,9,6,5,25,20,meio
-2021/22,20,Žilina,5,27,20,7,6,7,31,29,rebaixamento
+2021/22,20,Žilina,5,27,20,7,6,7,31,29,meio
 2021/22,20,Sereď,6,26,20,7,5,8,24,26,meio
 2021/22,20,Senica,7,24,20,6,6,8,19,30,meio
 2021/22,20,AS Trenčín,8,23,20,6,5,9,30,31,meio
 2021/22,20,Zemplín Michalovce,9,23,20,7,2,11,19,28,meio
-2021/22,20,Tatran Liptovský Mikuláš,10,17,20,4,5,11,22,39,rebaixamento
+2021/22,20,Tatran Liptovský Mikuláš,10,17,20,4,5,11,22,39,meio
 2021/22,20,ViOn Zlaté Moravce,11,16,20,3,7,10,19,34,meio
 2021/22,20,Pohronie,12,10,20,2,4,14,16,42,rebaixamento
 2021/22,21,Slovan Bratislava,1,52,21,16,4,1,52,16,titulo
 2021/22,21,Spartak Trnava,2,44,21,13,5,3,29,12,meio
 2021/22,21,Ružomberok,3,38,21,10,8,3,38,17,meio
 2021/22,21,DAC Dunajská Streda,4,33,21,9,6,6,25,22,meio
-2021/22,21,Žilina,5,30,21,8,6,7,33,30,rebaixamento
+2021/22,21,Žilina,5,30,21,8,6,7,33,30,meio
 2021/22,21,Sereď,6,29,21,8,5,8,26,27,meio
 2021/22,21,AS Trenčín,7,24,21,6,6,9,30,31,meio
 2021/22,21,Senica,8,24,21,6,6,9,20,32,meio
 2021/22,21,Zemplín Michalovce,9,23,21,7,2,12,20,30,meio
-2021/22,21,Tatran Liptovský Mikuláš,10,20,21,5,5,11,25,41,rebaixamento
+2021/22,21,Tatran Liptovský Mikuláš,10,20,21,5,5,11,25,41,meio
 2021/22,21,ViOn Zlaté Moravce,11,19,21,4,7,10,21,34,meio
 2021/22,21,Pohronie,12,10,21,2,4,15,19,46,rebaixamento
 2021/22,22,Slovan Bratislava,1,53,22,16,5,1,52,16,titulo
 2021/22,22,Spartak Trnava,2,45,22,13,6,3,29,12,meio
 2021/22,22,Ružomberok,3,41,22,11,8,3,39,17,meio
 2021/22,22,DAC Dunajská Streda,4,36,22,10,6,6,28,23,meio
-2021/22,22,Sereď,5,32,22,9,5,8,28,28,rebaixamento
+2021/22,22,Sereď,5,32,22,9,5,8,28,28,meio
 2021/22,22,Žilina,6,30,22,8,6,8,34,33,meio
 2021/22,22,Senica,7,27,22,7,6,9,21,32,meio
 2021/22,22,AS Trenčín,8,25,22,6,7,9,32,33,meio
 2021/22,22,Zemplín Michalovce,9,23,22,7,2,13,20,31,meio
-2021/22,22,Tatran Liptovský Mikuláš,10,21,22,5,6,11,27,43,rebaixamento
+2021/22,22,Tatran Liptovský Mikuláš,10,21,22,5,6,11,27,43,meio
 2021/22,22,ViOn Zlaté Moravce,11,19,22,4,7,11,22,36,meio
 2021/22,22,Pohronie,12,10,22,2,4,16,19,47,rebaixamento
 2022/23,1,Ružomberok,1,3,1,1,0,0,2,0,titulo

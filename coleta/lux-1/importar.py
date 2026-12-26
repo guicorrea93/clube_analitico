@@ -36,6 +36,7 @@ import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_lux  # noqa: E402
+import intervalos  # noqa: E402  (D-246: a nota padrão do dia incerto, 26/12/2026)
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, MATA_MATA, OGOL_DESDE, PROXIMA, RAIZ, RSSSF_ATE, SO_TABELA, TEMPORADAS,  # noqa: E402
                      ano_fim, ano_inicio, nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
@@ -1080,6 +1081,8 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
                 j["data"], j["rodada"] = x.get("data"), x.get("rodada")
                 if fonte == "RSSSF" and x.get("intervalo"):
                     j["_iv"] = x["intervalo"]   # (D-228)
+                if fonte == "RSSSF" and x.get("data_incerta") and j["data"]:
+                    j["_d246"] = True   # (D-246: o dia com "?" da RSSSF)
                 j["hora"] = x.get("hora") if fonte == "ogol" else None
                 j["fonte_id"] = f"ogol:{x['id']}" if x.get("id") else None
                 if x.get("wo") or (x.get("nota") and re.search(r"(?i)award", x["nota"])):
@@ -1102,6 +1105,10 @@ def aplicar_externo(t: str, etapas: list[dict], xs: list[dict], fonte: str, pts,
                     if j["data"] and j["data"] != x["data"]:
                         j["data_outra"] = j["data"]
                     j["data"] = x["data"]
+                    if fonte == "RSSSF" and x.get("data_incerta"):
+                        j["_d246"] = True   # (D-246: o dia com "?" da RSSSF)
+                    elif fonte == "ogol":
+                        j.pop("_d246", None)
                 if x.get("hora") and fonte == "ogol":
                     j["hora"] = x["hora"]
                 if x.get("rodada") and (not j["rodada"] or fonte == "ogol"):
@@ -1973,6 +1980,8 @@ def main() -> None:
             obs = j["obs"]
             if j.get("data_outra"):
                 obs = "; ".join(x_ for x_ in (obs, f"a RSSSF dá a data {j['data_outra']}") if x_)
+            if j.get("_d246") and j["data"]:   # D-246 (26/12/2026): "data incerta (a página: 29/11?)"
+                obs = "; ".join(x_ for x_ in (obs, intervalos.nota_d246(j["data"])) if x_)
             iv = j.get("_iv")
             if iv:   # D-228 (Guilherme, 25/12/2026): a RSSSF dá só o intervalo de datas ("Round 5 [Oct 2,3]")
                 N_D228["sob intervalo"] += 1

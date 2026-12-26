@@ -299,7 +299,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1950,Liga,,6,Zenit Leningrad,Zenit Saint Petersburg,36,19,5,12,70,59,43,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
 1950,Liga,,7,Krylia Sovetov Kuybyshev,Krylia Sovetov Samara,36,15,10,11,44,44,40,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
 1950,Liga,,8,Dynamo Leningrad,Dynamo Saint Petersburg,36,14,10,12,63,50,38,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
-1950,Liga,,9,Spartak Tbilisi,Spartaki Tbilisi,36,14,9,13,50,53,37,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
+1950,Liga,,9,Spartak Tbilisi,Spartak Tbilisi (1946),36,14,9,13,50,53,37,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
 1950,Liga,,10,Torpedo Moscow,Torpedo Moscow,36,13,10,13,57,60,36,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
 1950,Liga,,11,Shakhtyor Stalino,Shakhtar Donetsk,36,13,7,16,49,63,33,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
 1950,Liga,,12,Daugava Riga,Daugava Riga,36,12,8,16,37,45,32,https://en.wikipedia.org/wiki/1950_Soviet_Top_League
@@ -318,7 +318,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1950,Liga,,6,Zenit Leningrad,Zenit Saint Petersburg,36,19,5,12,70,59,43,https://www.rsssf.org/tabless/su50.html
 1950,Liga,,7,Krylya Sovetov Kuibyshev,Krylia Sovetov Samara,36,15,10,11,44,44,40,https://www.rsssf.org/tabless/su50.html
 1950,Liga,,8,Dinamo Leningrad,Dynamo Saint Petersburg,36,14,10,12,63,50,38,https://www.rsssf.org/tabless/su50.html
-1950,Liga,,9,Spartak Tbilisi,Spartaki Tbilisi,36,14,9,13,50,53,37,https://www.rsssf.org/tabless/su50.html
+1950,Liga,,9,Spartak Tbilisi,Spartak Tbilisi (1946),36,14,9,13,50,53,37,https://www.rsssf.org/tabless/su50.html
 1950,Liga,,10,Torpedo Moskva,Torpedo Moscow,36,13,10,13,57,60,36,https://www.rsssf.org/tabless/su50.html
 1950,Liga,,11,Shakhtyor Stalino,Shakhtar Donetsk,36,13,7,16,49,63,33,https://www.rsssf.org/tabless/su50.html
 1950,Liga,,12,Daugava Riga,Daugava Riga,36,12,8,16,37,45,32,https://www.rsssf.org/tabless/su50.html
@@ -342,8 +342,8 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1951,Liga,,11,Daugava Riga,Daugava Riga,28,9,7,12,44,44,25,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
 1951,Liga,,12,Torpedo Moscow,Torpedo Moscow,28,8,8,12,37,48,24,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
 1951,Liga,,13,VMS Moscow,VMS Moscow,28,7,9,12,30,50,23,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
-1951,Liga,,14,Spartak Tbilisi,Spartaki Tbilisi,28,7,2,19,32,56,16,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
-1951,Liga,,15,Torpedo Gorky,Torpedo NN Nizhny Novgorod,28,4,6,18,20,62,14,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
+1951,Liga,,14,Spartak Tbilisi,Spartak Tbilisi (1946),28,7,2,19,32,56,16,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
+1951,Liga,,15,Torpedo Gorky,Torpedo Nizhny Novgorod,28,4,6,18,20,62,14,https://en.wikipedia.org/wiki/1951_Soviet_Top_League
 1951,Liga,,1,CDSA Moskva,CSKA Moscow,28,18,7,3,53,19,43,https://www.rsssf.org/tabless/su51.html
 1951,Liga,,2,Dinamo Tbilisi,Dinamo Tbilisi,28,15,6,7,59,36,36,https://www.rsssf.org/tabless/su51.html
 1951,Liga,,3,Shakhtyor Stalino,Shakhtar Donetsk,28,12,10,6,44,30,34,https://www.rsssf.org/tabless/su51.html
@@ -357,8 +357,8 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1951,Liga,,11,Daugava Riga,Daugava Riga,28,9,7,12,44,44,25,https://www.rsssf.org/tabless/su51.html
 1951,Liga,,12,Torpedo Moskva,Torpedo Moscow,28,8,8,12,37,48,24,https://www.rsssf.org/tabless/su51.html
 1951,Liga,,13,VMS Moskva,VMS Moscow,28,7,9,12,30,50,23,https://www.rsssf.org/tabless/su51.html
-1951,Liga,,14,Spartak Tbilisi,Spartaki Tbilisi,28,7,2,19,32,56,16,https://www.rsssf.org/tabless/su51.html
-1951,Liga,,15,Torpedo Gorkiy,Torpedo NN Nizhny Novgorod,28,4,6,18,20,62,14,https://www.rsssf.org/tabless/su51.html
+1951,Liga,,14,Spartak Tbilisi,Spartak Tbilisi (1946),28,7,2,19,32,56,16,https://www.rsssf.org/tabless/su51.html
+1951,Liga,,15,Torpedo Gorkiy,Torpedo Nizhny Novgorod,28,4,6,18,20,62,14,https://www.rsssf.org/tabless/su51.html
 1952,Liga,,1,Spartak Moscow,Spartak Moscow,13,9,2,2,26,12,20,https://en.wikipedia.org/wiki/1952_Soviet_Top_League
 1952,Liga,,2,Dynamo Kiev,Dynamo Kyiv,13,7,3,3,26,14,17,https://en.wikipedia.org/wiki/1952_Soviet_Top_League
 1952,Liga,,3,Dynamo Moscow,Dynamo Moscow,13,7,3,3,24,14,17,https://en.wikipedia.org/wiki/1952_Soviet_Top_League
@@ -421,7 +421,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1954,Liga,,10,Lokomotiv Moscow,Lokomotiv Moscow,24,7,7,10,21,23,21,https://en.wikipedia.org/wiki/1954_Soviet_Top_League
 1954,Liga,,11,Krylia Sovetov Kuybyshev,Krylia Sovetov Samara,24,7,6,11,20,28,20,https://en.wikipedia.org/wiki/1954_Soviet_Top_League
 1954,Liga,,12,Lokomotiv Kharkov,Lokomotyv Kharkiv,24,6,5,13,19,39,17,https://en.wikipedia.org/wiki/1954_Soviet_Top_League
-1954,Liga,,13,Torpedo Gorkiy,Torpedo NN Nizhny Novgorod,24,3,8,13,17,39,14,https://en.wikipedia.org/wiki/1954_Soviet_Top_League
+1954,Liga,,13,Torpedo Gorkiy,Torpedo Nizhny Novgorod,24,3,8,13,17,39,14,https://en.wikipedia.org/wiki/1954_Soviet_Top_League
 1954,Liga,,1,Dinamo Moskva,Dynamo Moscow,24,15,5,4,44,20,35,https://www.rsssf.org/tabless/su54.html
 1954,Liga,,2,Spartak Moskva,Spartak Moscow,24,14,3,7,49,26,31,https://www.rsssf.org/tabless/su54.html
 1954,Liga,,3,Spartak Minsk,Dinamo Minsk,24,12,6,6,29,23,30,https://www.rsssf.org/tabless/su54.html
@@ -434,7 +434,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1954,Liga,,10,Lokomotiv Moskva,Lokomotiv Moscow,24,7,7,10,21,23,21,https://www.rsssf.org/tabless/su54.html
 1954,Liga,,11,Krylya Sovetov Kuibyshev,Krylia Sovetov Samara,24,7,6,11,20,28,20,https://www.rsssf.org/tabless/su54.html
 1954,Liga,,12,Lokomotiv Kharkov,Lokomotyv Kharkiv,24,6,5,13,19,39,17,https://www.rsssf.org/tabless/su54.html
-1954,Liga,,13,Torpedo Gorkiy,Torpedo NN Nizhny Novgorod,24,3,8,13,17,39,14,https://www.rsssf.org/tabless/su54.html
+1954,Liga,,13,Torpedo Gorkiy,Torpedo Nizhny Novgorod,24,3,8,13,17,39,14,https://www.rsssf.org/tabless/su54.html
 1955,Liga,,1,Dynamo Moscow,Dynamo Moscow,22,15,4,3,52,16,34,https://en.wikipedia.org/wiki/1955_Soviet_Top_League
 1955,Liga,,2,Spartak Moscow,Spartak Moscow,22,15,3,4,55,27,33,https://en.wikipedia.org/wiki/1955_Soviet_Top_League
 1955,Liga,,3,CDSA Moscow,CSKA Moscow,22,12,7,3,35,20,31,https://en.wikipedia.org/wiki/1955_Soviet_Top_League
@@ -872,7 +872,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1964,Liga,,11,Zenit Leningrad,Zenit Saint Petersburg,32,9,9,14,30,35,27,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
 1964,Liga,,12,Neftyanik Baku,Neftçi Bakı,32,8,11,13,25,30,27,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
 1964,Liga,,13,Torpedo Kutaisi,Torpedo Kutaisi,32,10,7,15,20,37,27,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
-1964,Liga,,14,Volga Gorky,Volga Nizhny Novgorod,32,7,13,12,19,38,27,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
+1964,Liga,,14,Volga Gorky,Volga Gorky,32,7,13,12,19,38,27,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
 1964,Liga,,15,Kairat Alma-Ata,Kairat,32,8,10,14,23,27,26,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
 1964,Liga,,16,Shinnik Yaroslavl,Shinnik Yaroslavl,32,6,9,17,20,48,21,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
 1964,Liga,,17,Moldova Chișinău,Zimbru Chișinău,32,6,6,20,15,44,18,https://en.wikipedia.org/wiki/1964_Soviet_Top_League
@@ -889,7 +889,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1964,Liga,,11,Zenit Leningrad,Zenit Saint Petersburg,32,9,9,14,30,35,27,https://www.rsssf.org/tabless/su64.html
 1964,Liga,,12,Neftyanik Baku,Neftçi Bakı,32,8,11,13,25,30,27,https://www.rsssf.org/tabless/su64.html
 1964,Liga,,13,Torpedo Kutaisi,Torpedo Kutaisi,32,10,7,15,20,37,27,https://www.rsssf.org/tabless/su64.html
-1964,Liga,,14,Volga Gorkiy,Volga Nizhny Novgorod,32,7,13,12,19,38,27,https://www.rsssf.org/tabless/su64.html
+1964,Liga,,14,Volga Gorkiy,Volga Gorky,32,7,13,12,19,38,27,https://www.rsssf.org/tabless/su64.html
 1964,Liga,,15,Kayrat Alma-Ata,Kairat,32,8,10,14,23,27,26,https://www.rsssf.org/tabless/su64.html
 1964,Liga,,16,Shinnik Yaroslavl,Shinnik Yaroslavl,32,6,9,17,20,48,21,https://www.rsssf.org/tabless/su64.html
 1964,Liga,,17,Moldova Kishinev,Zimbru Chișinău,32,6,6,20,15,44,18,https://www.rsssf.org/tabless/su64.html

@@ -552,6 +552,7 @@ Gerado por `python coleta/pol-1/importar.py`. Pacote em `data/coleta/pol-1/pacot
 - tabela da Wikipédia x jogos — Śląsk Wrocław tabela [30, 7, 15, 8, 34, 35, 29] jogos [30, 7, 14, 9, 34, 35, 28]
 - tabela da Wikipédia x jogos — Pogoń Szczecin tabela [30, 6, 10, 14, 34, 50, 19] jogos [30, 7, 9, 14, 34, 50, 20]
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 3 posições (ex.: ['Śląsk Wrocław', 'Widzew Łódź'])
+- ordem oficial: do 7º ao 9º pela tabela do 90minut.pl (liga585), que fecha com os jogos (ogol e 90minut): o Śląsk tem 7-14-9 e 28 pontos (Pogoń 2-1 Śląsk em 24/06/1989); a Wikipédia en dá 7-15-8, 29 pontos, e o põe em 7º (ORDEM_90MINUT)
 - 90minut: "GKS Jastrzębie (Jastrzębie Zdrój)" casado com GKS Jastrzębie pelos jogos (30 placares iguais)
 - 90minut: 240 de 240 jogos casados (data, hora e público); 52 datas do 90minut
 - 90minut: autores dos gols em 217 de 217 jogos com gols (566 de 566 gols)

@@ -61,7 +61,11 @@ _KSK_1963 = ("a federação deu derrota ao Karşıyaka no 4-0 contra o Kasımpa�
              "isso ele caiu, com mais pontos que o Beykoz; depois o Danıştay (Conselho de Estado) devolveu a vitória, e o "
              "Karşıyaka voltou à 1ª divisão em 1966/67 (Wikipédia turca; TUR1-012)")
 # observação na linha da classificação: (ano, clube) -> texto; e no jogo: (ano, mandante, visitante, data) -> texto
-OBS_CLUBE = {(1963, "Karşıyaka"): _KSK_1963}
+OBS_CLUBE = {(1963, "Karşıyaka"): _KSK_1963,
+             # parecer de 26/12/2026, item 1 (D-18 d): o último que não caiu (texto da temporada na Wikipédia en)
+             (1988, "Samsunspor"): "não foi rebaixado: poupado pela federação depois do acidente com o ônibus do clube em "
+                                   "20/01/1989, que matou três jogadores; os 18 jogos que faltavam valeram 3-0 para os "
+                                   "adversários"}
 OBS_JOGO = {(1963, "Karşıyaka", "Kasımpaşa", "1964-05-23"): _KSK_1963}
 EXPLICACOES: dict[int, list[str]] = {
     1963: [_KSK_1963],

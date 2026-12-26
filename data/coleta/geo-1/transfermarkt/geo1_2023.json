@@ -1,0 +1,1442 @@
+[
+{
+"id": "4016437",
+"data": "2023-02-25",
+"gm": 1,
+"gv": 0,
+"m": "FC Samtredia",
+"v": "FC Telavi"
+},
+{
+"id": "4016438",
+"data": "2023-02-25",
+"gm": 1,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016439",
+"data": "2023-02-26",
+"gm": 3,
+"gv": 4,
+"m": "FC Gagra",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016440",
+"data": "2023-02-26",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016441",
+"data": "2023-02-26",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016445",
+"data": "2023-03-03",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016442",
+"data": "2023-03-04",
+"gm": 2,
+"gv": 1,
+"m": "Shukura Kobuleti",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016443",
+"data": "2023-03-04",
+"gm": 0,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016444",
+"data": "2023-03-04",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Gagra"
+},
+{
+"id": "4016446",
+"data": "2023-03-04",
+"gm": 4,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016448",
+"data": "2023-03-08",
+"gm": 3,
+"gv": 5,
+"m": "FC Gagra",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016450",
+"data": "2023-03-08",
+"gm": 1,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Telavi"
+},
+{
+"id": "4016451",
+"data": "2023-03-08",
+"gm": 0,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016447",
+"data": "2023-03-08",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016449",
+"data": "2023-03-08",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016452",
+"data": "2023-03-12",
+"gm": 1,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "FC Telavi"
+},
+{
+"id": "4016456",
+"data": "2023-03-12",
+"gm": 3,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Gagra"
+},
+{
+"id": "4016455",
+"data": "2023-03-12",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016453",
+"data": "2023-03-12",
+"gm": 3,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016454",
+"data": "2023-03-13",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016461",
+"data": "2023-03-18",
+"gm": 1,
+"gv": 4,
+"m": "FC Gagra",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016459",
+"data": "2023-03-18",
+"gm": 3,
+"gv": 3,
+"m": "FC Samtredia",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016460",
+"data": "2023-03-18",
+"gm": 2,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016457",
+"data": "2023-03-18",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016458",
+"data": "2023-03-19",
+"gm": 0,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016462",
+"data": "2023-04-01",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Telavi"
+},
+{
+"id": "4016463",
+"data": "2023-04-01",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Gagra"
+},
+{
+"id": "4016465",
+"data": "2023-04-01",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Samtredia"
+},
+{
+"id": "4016464",
+"data": "2023-04-02",
+"gm": 1,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016466",
+"data": "2023-04-02",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016468",
+"data": "2023-04-08",
+"gm": 0,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016469",
+"data": "2023-04-08",
+"gm": 1,
+"gv": 4,
+"m": "FC Telavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016471",
+"data": "2023-04-08",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016470",
+"data": "2023-04-09",
+"gm": 0,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016467",
+"data": "2023-04-09",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016473",
+"data": "2023-04-12",
+"gm": 0,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016475",
+"data": "2023-04-12",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016476",
+"data": "2023-04-13",
+"gm": 1,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "FC Gagra"
+},
+{
+"id": "4016472",
+"data": "2023-04-13",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Telavi"
+},
+{
+"id": "4016474",
+"data": "2023-04-13",
+"gm": 0,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016481",
+"data": "2023-04-21",
+"gm": 0,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016477",
+"data": "2023-04-21",
+"gm": 2,
+"gv": 2,
+"m": "FC Telavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016479",
+"data": "2023-04-21",
+"gm": 1,
+"gv": 3,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016478",
+"data": "2023-04-22",
+"gm": 2,
+"gv": 0,
+"m": "FC Gagra",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016480",
+"data": "2023-04-22",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Samtredia"
+},
+{
+"id": "4016485",
+"data": "2023-04-25",
+"gm": 0,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016482",
+"data": "2023-04-25",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016486",
+"data": "2023-04-26",
+"gm": 1,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gagra"
+},
+{
+"id": "4016483",
+"data": "2023-04-26",
+"gm": 1,
+"gv": 3,
+"m": "Shukura Kobuleti",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016484",
+"data": "2023-04-26",
+"gm": 0,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016490",
+"data": "2023-04-30",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Telavi"
+},
+{
+"id": "4016488",
+"data": "2023-04-30",
+"gm": 4,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016487",
+"data": "2023-04-30",
+"gm": 0,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016491",
+"data": "2023-04-30",
+"gm": 3,
+"gv": 3,
+"m": "FC Saburtalo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016489",
+"data": "2023-04-30",
+"gm": 5,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016493",
+"data": "2023-05-05",
+"gm": 2,
+"gv": 3,
+"m": "Shukura Kobuleti",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016495",
+"data": "2023-05-05",
+"gm": 0,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016492",
+"data": "2023-05-06",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016496",
+"data": "2023-05-06",
+"gm": 0,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016494",
+"data": "2023-05-06",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "4016497",
+"data": "2023-05-09",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016501",
+"data": "2023-05-10",
+"gm": 0,
+"gv": 0,
+"m": "FC Gagra",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016498",
+"data": "2023-05-10",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016500",
+"data": "2023-05-10",
+"gm": 1,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016499",
+"data": "2023-05-10",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016505",
+"data": "2023-05-14",
+"gm": 1,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016506",
+"data": "2023-05-14",
+"gm": 2,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Samtredia"
+},
+{
+"id": "4016502",
+"data": "2023-05-14",
+"gm": 6,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "4016503",
+"data": "2023-05-14",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Gagra"
+},
+{
+"id": "4016504",
+"data": "2023-05-15",
+"gm": 2,
+"gv": 3,
+"m": "Shukura Kobuleti",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016510",
+"data": "2023-05-20",
+"gm": 1,
+"gv": 2,
+"m": "FC Gagra",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016507",
+"data": "2023-05-20",
+"gm": 1,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016508",
+"data": "2023-05-20",
+"gm": 1,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016511",
+"data": "2023-05-20",
+"gm": 1,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016509",
+"data": "2023-05-20",
+"gm": 4,
+"gv": 4,
+"m": "Dinamo Tbilisi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016514",
+"data": "2023-05-24",
+"gm": 2,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "FC Samtredia"
+},
+{
+"id": "4016512",
+"data": "2023-05-24",
+"gm": 2,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016513",
+"data": "2023-05-24",
+"gm": 5,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016515",
+"data": "2023-05-24",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Telavi"
+},
+{
+"id": "4016516",
+"data": "2023-05-24",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Gagra"
+},
+{
+"id": "4016517",
+"data": "2023-05-28",
+"gm": 0,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Samtredia"
+},
+{
+"id": "4016520",
+"data": "2023-05-28",
+"gm": 2,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016519",
+"data": "2023-05-28",
+"gm": 1,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016518",
+"data": "2023-05-28",
+"gm": 0,
+"gv": 3,
+"m": "FC Telavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016521",
+"data": "2023-05-28",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016524",
+"data": "2023-06-01",
+"gm": 3,
+"gv": 4,
+"m": "Shukura Kobuleti",
+"v": "FC Gagra"
+},
+{
+"id": "4016526",
+"data": "2023-06-01",
+"gm": 0,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016525",
+"data": "2023-06-01",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016523",
+"data": "2023-06-01",
+"gm": 6,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Telavi"
+},
+{
+"id": "4016522",
+"data": "2023-06-01",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016533",
+"data": "2023-06-05",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016536",
+"data": "2023-06-05",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016534",
+"data": "2023-06-05",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016535",
+"data": "2023-06-06",
+"gm": 2,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016532",
+"data": "2023-06-06",
+"gm": 0,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Gagra"
+},
+{
+"id": "4016527",
+"data": "2023-08-05",
+"gm": 0,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016529",
+"data": "2023-08-05",
+"gm": 5,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016530",
+"data": "2023-08-06",
+"gm": 0,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "FC Telavi"
+},
+{
+"id": "4016531",
+"data": "2023-08-08",
+"gm": 1,
+"gv": 3,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016528",
+"data": "2023-08-29",
+"gm": 0,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016538",
+"data": "2023-08-12",
+"gm": 0,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Telavi"
+},
+{
+"id": "4016541",
+"data": "2023-08-13",
+"gm": 1,
+"gv": 6,
+"m": "FC Gagra",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016539",
+"data": "2023-08-14",
+"gm": 2,
+"gv": 3,
+"m": "FC Samtredia",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016540",
+"data": "2023-08-15",
+"gm": 5,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016537",
+"data": "2023-09-20",
+"gm": 1,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016542",
+"data": "2023-08-19",
+"gm": 5,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016546",
+"data": "2023-08-19",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016544",
+"data": "2023-08-20",
+"gm": 4,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Gagra"
+},
+{
+"id": "4016545",
+"data": "2023-08-20",
+"gm": 0,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "FC Telavi"
+},
+{
+"id": "4016543",
+"data": "2023-08-20",
+"gm": 1,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016554",
+"data": "2023-08-25",
+"gm": 5,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016552",
+"data": "2023-08-25",
+"gm": 2,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016551",
+"data": "2023-08-26",
+"gm": 0,
+"gv": 0,
+"m": "FC Samtredia",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016555",
+"data": "2023-08-27",
+"gm": 0,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016553",
+"data": "2023-08-27",
+"gm": 0,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016556",
+"data": "2023-09-01",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Telavi"
+},
+{
+"id": "4016558",
+"data": "2023-09-01",
+"gm": 4,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016559",
+"data": "2023-09-02",
+"gm": 2,
+"gv": 3,
+"m": "Shukura Kobuleti",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016560",
+"data": "2023-09-02",
+"gm": 5,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Gagra"
+},
+{
+"id": "4016557",
+"data": "2023-09-02",
+"gm": 1,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "FC Samtredia"
+},
+{
+"id": "4016565",
+"data": "2023-09-16",
+"gm": 2,
+"gv": 1,
+"m": "FC Telavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016561",
+"data": "2023-09-16",
+"gm": 0,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016562",
+"data": "2023-09-16",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016563",
+"data": "2023-09-17",
+"gm": 1,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016564",
+"data": "2023-09-17",
+"gm": 4,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016572",
+"data": "2023-09-23",
+"gm": 3,
+"gv": 1,
+"m": "FC Samtredia",
+"v": "FC Gagra"
+},
+{
+"id": "4016574",
+"data": "2023-09-23",
+"gm": 0,
+"gv": 0,
+"m": "Shukura Kobuleti",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016570",
+"data": "2023-09-24",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016573",
+"data": "2023-09-24",
+"gm": 0,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Telavi"
+},
+{
+"id": "4016571",
+"data": "2023-09-24",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016578",
+"data": "2023-09-27",
+"gm": 1,
+"gv": 0,
+"m": "FC Gagra",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016579",
+"data": "2023-09-28",
+"gm": 0,
+"gv": 3,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Samtredia"
+},
+{
+"id": "4016576",
+"data": "2023-09-28",
+"gm": 2,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016575",
+"data": "2023-09-28",
+"gm": 0,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016577",
+"data": "2023-09-29",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016582",
+"data": "2023-10-02",
+"gm": 0,
+"gv": 6,
+"m": "Shukura Kobuleti",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016580",
+"data": "2023-10-02",
+"gm": 2,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gagra"
+},
+{
+"id": "4016583",
+"data": "2023-10-02",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016584",
+"data": "2023-10-03",
+"gm": 5,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016581",
+"data": "2023-10-03",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016590",
+"data": "2023-10-07",
+"gm": 3,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016592",
+"data": "2023-10-07",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016591",
+"data": "2023-10-08",
+"gm": 5,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016593",
+"data": "2023-10-08",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016589",
+"data": "2023-10-08",
+"gm": 4,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Telavi"
+},
+{
+"id": "4016596",
+"data": "2023-10-20",
+"gm": 1,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016598",
+"data": "2023-10-20",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016594",
+"data": "2023-10-21",
+"gm": 2,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016597",
+"data": "2023-10-21",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "4016595",
+"data": "2023-10-21",
+"gm": 2,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Samtredia"
+},
+{
+"id": "4016602",
+"data": "2023-10-28",
+"gm": 1,
+"gv": 3,
+"m": "FC Samtredia",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016601",
+"data": "2023-10-28",
+"gm": 0,
+"gv": 1,
+"m": "FC Telavi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016599",
+"data": "2023-10-28",
+"gm": 3,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016603",
+"data": "2023-10-29",
+"gm": 0,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016600",
+"data": "2023-10-29",
+"gm": 1,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016608",
+"data": "2023-11-03",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Samtredia"
+},
+{
+"id": "4016604",
+"data": "2023-11-03",
+"gm": 0,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016606",
+"data": "2023-11-03",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Gagra"
+},
+{
+"id": "4016607",
+"data": "2023-11-04",
+"gm": 1,
+"gv": 2,
+"m": "Shukura Kobuleti",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016605",
+"data": "2023-11-04",
+"gm": 4,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "4016610",
+"data": "2023-11-10",
+"gm": 1,
+"gv": 2,
+"m": "FC Samtredia",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016609",
+"data": "2023-11-10",
+"gm": 1,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016612",
+"data": "2023-11-10",
+"gm": 4,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016611",
+"data": "2023-11-11",
+"gm": 3,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016613",
+"data": "2023-11-11",
+"gm": 2,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016616",
+"data": "2023-11-23",
+"gm": 2,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016617",
+"data": "2023-11-24",
+"gm": 0,
+"gv": 9,
+"m": "Shukura Kobuleti",
+"v": "FC Samtredia"
+},
+{
+"id": "4016615",
+"data": "2023-11-24",
+"gm": 2,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4016618",
+"data": "2023-11-24",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Telavi"
+},
+{
+"id": "4016614",
+"data": "2023-11-24",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Gagra"
+},
+{
+"id": "4016620",
+"data": "2023-11-28",
+"gm": 4,
+"gv": 3,
+"m": "FC Gagra",
+"v": "FC Samtredia"
+},
+{
+"id": "4016623",
+"data": "2023-11-28",
+"gm": 1,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Dila Gori"
+},
+{
+"id": "4016621",
+"data": "2023-11-28",
+"gm": 3,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "4016619",
+"data": "2023-11-28",
+"gm": 6,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4016622",
+"data": "2023-11-28",
+"gm": 9,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Shukura Kobuleti"
+},
+{
+"id": "4016624",
+"data": "2023-12-02",
+"gm": 2,
+"gv": 3,
+"m": "FC Samtredia",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4016625",
+"data": "2023-12-02",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4016626",
+"data": "2023-12-02",
+"gm": 3,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Telavi"
+},
+{
+"id": "4016627",
+"data": "2023-12-02",
+"gm": 0,
+"gv": 9,
+"m": "Shukura Kobuleti",
+"v": "FC Gagra"
+},
+{
+"id": "4016628",
+"data": "2023-12-02",
+"gm": 0,
+"gv": 3,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+}
+]

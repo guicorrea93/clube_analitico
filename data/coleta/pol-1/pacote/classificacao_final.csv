@@ -811,9 +811,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1988/89,4,Legia Varsóvia,30,14,9,7,41,19,43,6,,Wikipédia (ordem oficial),
 1988/89,5,Stal Mielec,30,13,7,10,35,27,33,0,,Wikipédia (ordem oficial),
 1988/89,6,Lech Poznań,30,11,10,9,39,32,33,1,,Wikipédia (ordem oficial),
-1988/89,7,Śląsk Wrocław,30,7,14,9,34,35,28,0,,Wikipédia (ordem oficial),
-1988/89,8,Widzew Łódź,30,9,12,9,27,27,29,-1,,Wikipédia (ordem oficial),
-1988/89,9,Jagiellonia Białystok,30,9,12,9,22,27,29,-1,,Wikipédia (ordem oficial),
+1988/89,7,Widzew Łódź,30,9,12,9,27,27,29,-1,,Wikipédia (ordem oficial),"do 7º ao 9º pela tabela do 90minut.pl (liga585), que fecha com os jogos (ogol e 90minut): o Śląsk tem 7-14-9 e 28 pontos (Pogoń 2-1 Śląsk em 24/06/1989); a Wikipédia en dá 7-15-8, 29 pontos, e o põe em 7º"
+1988/89,8,Jagiellonia Białystok,30,9,12,9,22,27,29,-1,,Wikipédia (ordem oficial),"do 7º ao 9º pela tabela do 90minut.pl (liga585), que fecha com os jogos (ogol e 90minut): o Śląsk tem 7-14-9 e 28 pontos (Pogoń 2-1 Śląsk em 24/06/1989); a Wikipédia en dá 7-15-8, 29 pontos, e o põe em 7º"
+1988/89,9,Śląsk Wrocław,30,7,14,9,34,35,28,0,,Wikipédia (ordem oficial),"do 7º ao 9º pela tabela do 90minut.pl (liga585), que fecha com os jogos (ogol e 90minut): o Śląsk tem 7-14-9 e 28 pontos (Pogoń 2-1 Śląsk em 24/06/1989); a Wikipédia en dá 7-15-8, 29 pontos, e o põe em 7º"
 1988/89,10,ŁKS Łódź,30,8,11,11,34,45,26,-1,,Wikipédia (ordem oficial),
 1988/89,11,Olimpia Poznań,30,9,9,12,33,41,25,-2,,Wikipédia (ordem oficial),
 1988/89,12,Wisła Cracóvia,30,10,6,14,35,48,23,-3,,Wikipédia (ordem oficial),
@@ -1027,22 +1027,22 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,14,Stomil Olsztyn,30,10,4,16,22,41,34,0,,Wikipédia (ordem oficial),
 2000/01,15,Wisła Płock,30,9,4,17,37,55,31,0,rebaixado,Wikipédia (ordem oficial),
 2000/01,16,Ruch Radzionków,30,9,4,17,27,51,31,0,rebaixado,Wikipédia (ordem oficial),
-2001/02,1,Legia Varsóvia,14,7,7,0,19,10,28,0,campeao,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,2,Wisła Cracóvia,14,8,3,3,22,14,27,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,3,Amica Wronki,14,7,3,4,21,11,24,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,4,Polonia Varsóvia,14,5,4,5,16,19,19,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,5,Odra Wodzisław,14,2,5,7,12,19,11,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,6,GKS Katowice,14,4,5,5,10,15,17,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,7,Ruch Chorzów,14,3,4,7,14,18,13,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,8,Pogoń Szczecin,14,2,5,7,9,17,11,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo do título (os pontos da 1ª fase não contam)
-2001/02,9,Górnik Zabrze,14,8,4,2,23,11,28,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,10,Widzew Łódź,14,6,7,1,19,8,25,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,11,Zagłębie Lubin,14,5,5,4,18,16,20,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,12,Dyskobolia,14,6,2,6,18,15,20,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,13,KSZO Ostrowiec,14,4,5,5,14,19,17,0,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,14,RKS Radomsko,14,3,6,5,13,18,15,0,rebaixado,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,15,Śląsk Wrocław,14,2,4,8,14,22,10,0,rebaixado,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
-2001/02,16,Stomil Olsztyn,14,2,7,5,11,21,13,0,rebaixado,"Wikipédia (grupo do título, depois grupo de rebaixamento)",números só do grupo de rebaixamento (os pontos da 1ª fase não contam)
+2001/02,1,Legia Varsóvia,14,7,7,0,19,10,42,14,campeao,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 14 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,2,Wisła Cracóvia,14,8,3,3,22,14,41,14,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 14 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,3,Amica Wronki,14,7,3,4,21,11,36,12,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 12 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,4,Polonia Varsóvia,14,5,4,5,16,19,32,13,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 13 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,5,Odra Wodzisław,14,2,5,7,12,19,27,16,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 16 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,6,GKS Katowice,14,4,5,5,10,15,26,9,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 9 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,7,Ruch Chorzów,14,3,4,7,14,18,23,10,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 10 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,8,Pogoń Szczecin,14,2,5,7,9,17,23,12,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo do título; os pontos levam 12 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,9,Górnik Zabrze,14,8,4,2,23,11,34,6,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 6 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,10,Widzew Łódź,14,6,7,1,19,8,31,6,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 6 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,11,Zagłębie Lubin,14,5,5,4,18,16,29,9,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 9 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,12,Dyskobolia,14,6,2,6,18,15,28,8,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 8 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,13,KSZO Ostrowiec,14,4,5,5,14,19,25,8,,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 8 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,14,RKS Radomsko,14,3,6,5,13,18,23,8,rebaixado,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 8 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,15,Śląsk Wrocław,14,2,4,8,14,22,19,9,rebaixado,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 9 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
+2001/02,16,Stomil Olsztyn,14,2,7,5,11,21,18,5,rebaixado,"Wikipédia (grupo do título, depois grupo de rebaixamento)","números só do grupo de rebaixamento; os pontos levam 5 de bônus da 1ª fase (a metade dos pontos, arredondada: tabelas do 90minut.pl e da RSSSF; a Wikipédia en não traz)"
 2002/03,1,Wisła Cracóvia,30,21,5,4,75,28,68,0,campeao,Wikipédia (ordem oficial),
 2002/03,2,Dyskobolia,30,18,8,4,56,26,62,0,,Wikipédia (ordem oficial),
 2002/03,3,GKS Katowice,30,19,4,7,39,21,61,0,,Wikipédia (ordem oficial),
@@ -1148,9 +1148,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,11,Lechia Gdańsk,30,9,5,16,30,44,32,0,,Wikipédia (ordem oficial),confronto direto: ODR 1-0 LGD; LGD 3-1 ODR
 2008/09,12,Odra Wodzisław,30,8,8,14,23,40,32,0,,Wikipédia (ordem oficial),confronto direto: ODR 1-0 LGD; LGD 3-1 ODR
 2008/09,13,Arka Gdynia,30,7,9,14,27,39,30,0,,Wikipédia (ordem oficial),confronto direto: ARK 2-1 CRA; CRA 0-0 ARK
-2008/09,14,Cracovia,30,7,9,14,24,40,30,0,,Wikipédia (ordem oficial),confronto direto: ARK 2-1 CRA; CRA 0-0 ARK
+2008/09,14,Cracovia,30,7,9,14,24,40,30,0,,Wikipédia (ordem oficial),"ficaria na zona de queda em campo; ficou porque o ŁKS Łódź, sem licença, foi posto em último; confronto direto: ARK 2-1 CRA; CRA 0-0 ARK"
 2008/09,15,Górnik Zabrze,30,7,8,15,20,33,29,0,rebaixado,Wikipédia (ordem oficial),
-2008/09,16,ŁKS Łódź,30,10,5,15,27,43,35,0,rebaixado,Wikipédia (ordem oficial),
+2008/09,16,ŁKS Łódź,30,10,5,15,27,43,35,0,rebaixado,Wikipédia (ordem oficial),"posto em último e rebaixado: ficou sem a licença para 2009/10 por problemas financeiros (em campo, 35 pontos)"
 2009/10,1,Lech Poznań,30,19,8,3,51,20,65,0,campeao,Wikipédia (ordem oficial),
 2009/10,2,Wisła Cracóvia,30,19,5,6,48,20,62,0,,Wikipédia (ordem oficial),
 2009/10,3,Ruch Chorzów,30,16,5,9,40,30,53,0,,Wikipédia (ordem oficial),
@@ -1204,7 +1204,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,3,Śląsk Wrocław,30,13,8,9,44,42,47,0,,Wikipédia (ordem oficial),
 2012/13,4,Piast Gliwice,30,13,7,10,41,41,46,0,,Wikipédia (ordem oficial),
 2012/13,5,Górnik Zabrze,30,12,7,11,35,31,43,0,,Wikipédia (ordem oficial),
-2012/13,6,Polonia Varsóvia,30,11,9,10,45,34,42,0,rebaixado,Wikipédia (ordem oficial),
+2012/13,6,Polonia Varsóvia,30,11,9,10,45,34,42,0,rebaixado,Wikipédia (ordem oficial),rebaixado fora de campo: ficou sem a licença da Ekstraklasa para 2013/14 por problemas financeiros (terminou em 6º)
 2012/13,7,Wisła Cracóvia,30,10,8,12,28,35,38,0,,Wikipédia (ordem oficial),confronto direto: WIS 1-0 LGD; LGD 0-0 WIS
 2012/13,8,Lechia Gdańsk,30,10,8,12,42,43,38,0,,Wikipédia (ordem oficial),confronto direto: WIS 1-0 LGD; LGD 0-0 WIS
 2012/13,9,Zagłębie Lubin,30,11,7,12,38,37,37,-3,,Wikipédia (ordem oficial),3 pontos a menos por um escândalo de suborno na temporada 2005/06
@@ -1213,7 +1213,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,12,Pogoń Szczecin,30,10,5,15,29,39,35,0,,Wikipédia (ordem oficial),
 2012/13,13,Widzew Łódź,30,8,9,13,30,41,33,0,,Wikipédia (ordem oficial),
 2012/13,14,Podbeskidzie,30,8,8,14,39,43,32,0,,Wikipédia (ordem oficial),
-2012/13,15,Ruch Chorzów,30,8,7,15,35,48,31,0,,Wikipédia (ordem oficial),
+2012/13,15,Ruch Chorzów,30,8,7,15,35,48,31,0,,Wikipédia (ordem oficial),"rebaixado em campo (15º) e readmitido: ficou com a vaga da Polonia Varsóvia, sem licença"
 2012/13,16,GKS Bełchatów,30,7,10,13,24,38,31,0,rebaixado,Wikipédia (ordem oficial),confronto direto: RUC 2-1 GKS; GKS 0-3 RUC
 2013/14,1,Legia Varsóvia,37,26,3,8,75,34,50,-31,campeao,"Wikipédia (grupo do título, depois grupo de rebaixamento)",
 2013/14,2,Lech Poznań,37,19,9,9,68,40,40,-26,,"Wikipédia (grupo do título, depois grupo de rebaixamento)",

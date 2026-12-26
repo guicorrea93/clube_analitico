@@ -4423,3 +4423,60 @@ mudaram as colunas `hora` (PE-63, PE-64) e `observacao` (PE-61), sem mudar jogos
 ger-1, bel-1, tur-1, gre-1 e pol-1, depois da reconferência da revisão.
 
 Commit: o desta etapa.
+
+## Parecer da revisão de 26/12/2026 (ex-URSS e itens comuns) — 26/12/2026
+
+Para o agente 1 (banco e painel) e o agente de revisão. Feito o parecer da 1ª revisão das 9 da ex-URSS. Primeiro o
+código comum (`coleta/comum-europa/`: `ordem.py`, `fora_de_campo.py`, `intervalos.py`, `epocas.py`,
+`artilheiros_rsssf.py`, `wiki_ru.py`, e os ampliados `rebaixados.py`, `datas.py`, `transfermarkt.py`,
+`testar_carga.py`). Depois os altos e as decisões das 9 e os itens comuns nas outras ligas. Status de cada id e decisões
+novas (PE-65 a PE-81): seção 3c do `docs/coleta/pendencias-europa.md`.
+
+1. **Ids das 9:**
+   - **feitos:**
+     - URS1-001 a 012;
+     - RUS1-001 a 008;
+     - UKR1-001 a 006, 008, 009 e 011;
+     - BLR1-001 a 005;
+     - KAZ1-001 a 021;
+     - GEO1-001 a 007;
+     - ARM1-001 a 007 e 009 a 012;
+     - AZE1-001 a 009 e 014;
+     - MDA1-001 a 004.
+   - **não feitos:**
+     - RUS1-009, UKR1-007 e BLR1-006: mando com as fontes divididas, sem uma 4ª fonte (PE-80);
+     - UKR1-010: falta a coluna `observacao` no `clubes.csv` comum;
+     - UKR1-012 e AZE1-010: a recarga é do agente 1.
+   - **esperam o Guilherme:** ARM1-008 (PE-79).
+   - **não são erro:** URS1-013 a 015, RUS1-010 e 011, UKR1-013 e 014, BLR1-007 e 008, KAZ1-022 a 024, GEO1-008 a 011,
+     ARM1-013 a 015, AZE1-011 a 013 e MDA1-005 e 006.
+2. **Ligas que mudaram:**
+   - as 9 da ex-URSS;
+   - ita, ger, fra, sco, bel, tur, gre, pol;
+   - gdr, cze, tch, den, sui, aut, hun, swe;
+   - rou, bul, srb, yug, isr, svn, svk, bih, kvx, alb, mkd;
+   - fin, est, lva, ltu, wal, irl, isl, and, smr, gib, lux, mlt.
+   - Sem mudança: eng, esp, por, ned, nor, cyp, cro, mne, fro, nir.
+3. **Testes:**
+   - em cada liga mudada: o importador 2 vezes com o mesmo md5, o `testar_carga` OK e a `carga_varre` igual antes e
+     depois;
+   - as 9 da ex-URSS e as ligas com exceções declaradas fecham com `--estrito`; a alb-1 dá AVISO de 13 casos (PE-73);
+   - nenhum jogo entrou nem saiu, fora os 9 anulados da urs-1 de 1952/53 (agora n/p) e os desempates da ukr-1 (2006) e
+     da aze-1 (2001);
+   - **mudam de id** (o id é a posição pela data):
+     - kaz-1 3.068, ukr-1 1.483, rus-1 1.151, mda-1 797, geo-1 737, urs-1 264;
+     - irl-1 338, lux-1 266, wal-1 96, ltu-1 91, gib-1 5, est-1 3.
+4. **Pedido de recarga (agente 1):** as ligas acima que já estão no banco (ukr-1 e aze-1, entre as 9), **só depois que a
+   revisão reconfirmar**.
+5. **Revisão:**
+   - **as 9 da ex-URSS estão prontas para a reconferência;**
+   - **ajustes terminados, prontas para a 1ª revisão:**
+     - lote 2: rou-1, srb-1, yug-1, svn-1, bih-1, kvx-1;
+     - lotes 3 e 4: fin-1, est-1, lva-1, ltu-1, isl-1, fro-1, nir-1, wal-1, and-1, smr-1, gib-1, lux-1, mlt-1;
+   - **ainda não:**
+     - bul-1, svk-1, mne-1, mkd-1: a nota D-245 ou D-246 que falta;
+     - isr-1: a nota D-245 e a PE-65;
+     - alb-1: a PE-73;
+     - irl-1: 8 temporadas da matriz não fecham.
+
+Commit: o desta etapa.

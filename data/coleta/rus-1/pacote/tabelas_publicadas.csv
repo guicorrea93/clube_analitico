@@ -360,7 +360,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001,Liga,,11,Rostselmash,Rostov,30,8,8,14,29,43,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
 2001,Liga,,12,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,8,14,31,47,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
 2001,Liga,,13,Anzhi Makhachkala,Anzhi Makhachkala,30,7,11,12,28,34,32,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
-2001,Liga,,14,Torpedo-ZIL Moscow,Torpedo-ZIL Moscow,30,7,10,13,22,35,31,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
+2001,Liga,,14,Torpedo-ZIL Moscow,FC Moscow,30,7,10,13,22,35,31,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
 2001,Liga,,15,Fakel Voronezh,Fakel Voronezh,30,8,4,18,30,53,28,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
 2001,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,5,8,17,19,54,23,https://en.wikipedia.org/wiki/2001_Russian_Top_Division
 2001,Liga,,1,Spartak Moskva,Spartak Moscow,30,17,9,4,56,30,60,https://www.rsssf.org/tablesr/rus01.html
@@ -376,7 +376,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001,Liga,,11,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,8,14,31,47,32,https://www.rsssf.org/tablesr/rus01.html
 2001,Liga,,12,Rostselmash Rostov-na-Donu,Rostov,30,8,8,14,29,43,32,https://www.rsssf.org/tablesr/rus01.html
 2001,Liga,,13,Anzhi Makhachkala,Anzhi Makhachkala,30,7,11,12,28,34,32,https://www.rsssf.org/tablesr/rus01.html
-2001,Liga,,14,Torpedo-ZIL Moskva,Torpedo-ZIL Moscow,30,7,10,13,22,35,31,https://www.rsssf.org/tablesr/rus01.html
+2001,Liga,,14,Torpedo-ZIL Moskva,FC Moscow,30,7,10,13,22,35,31,https://www.rsssf.org/tablesr/rus01.html
 2001,Liga,,15,Fakel Voronezh,Fakel Voronezh,30,8,4,18,30,53,28,https://www.rsssf.org/tablesr/rus01.html
 2001,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,5,8,17,19,54,23,https://www.rsssf.org/tablesr/rus01.html
 2002,Liga,,1,Lokomotiv Moscow,Lokomotiv Moscow,30,19,9,2,46,14,66,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
@@ -392,7 +392,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002,Liga,,11,Rostselmash,Rostov,30,7,10,13,29,49,31,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
 2002,Liga,,12,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,6,16,31,42,30,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
 2002,Liga,,13,Uralan Elista,Elista,30,6,11,13,32,42,29,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
-2002,Liga,,14,Torpedo-ZIL Moscow,Torpedo-ZIL Moscow,30,6,10,14,20,39,28,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
+2002,Liga,,14,Torpedo-ZIL Moscow,FC Moscow,30,6,10,14,20,39,28,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
 2002,Liga,,15,Anzhi Makhachkala,Anzhi Makhachkala,30,5,10,15,22,43,25,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
 2002,Liga,,16,Sokol Saratov,Sokol Saratov,30,5,8,17,24,45,23,https://en.wikipedia.org/wiki/2002_Russian_Premier_League
 2002,Liga,,1,CSKA Moskva,CSKA Moscow,30,21,3,6,60,26,66,https://www.rsssf.org/tablesr/rus02.html
@@ -408,7 +408,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002,Liga,,11,Rostselmash Rostov-na-Donu,Rostov,30,7,10,13,29,49,31,https://www.rsssf.org/tablesr/rus02.html
 2002,Liga,,12,Alania Vladikavkaz,Spartak Vladikavkaz,30,8,6,16,31,42,30,https://www.rsssf.org/tablesr/rus02.html
 2002,Liga,,13,Uralan Elista,Elista,30,6,11,13,32,42,29,https://www.rsssf.org/tablesr/rus02.html
-2002,Liga,,14,Torpedo-ZIL Moskva,Torpedo-ZIL Moscow,30,6,10,14,20,39,28,https://www.rsssf.org/tablesr/rus02.html
+2002,Liga,,14,Torpedo-ZIL Moskva,FC Moscow,30,6,10,14,20,39,28,https://www.rsssf.org/tablesr/rus02.html
 2002,Liga,,15,Anzhi Makhachkala,Anzhi Makhachkala,30,5,10,15,22,43,25,https://www.rsssf.org/tablesr/rus02.html
 2002,Liga,,16,Sokol Saratov,Sokol Saratov,30,5,8,17,24,45,23,https://www.rsssf.org/tablesr/rus02.html
 2003,Liga,,1,CSKA Moscow,CSKA Moscow,30,17,8,5,56,32,59,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
@@ -424,7 +424,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2003,Liga,,11,Rostov,Rostov,30,8,10,12,30,42,34,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
 2003,Liga,,12,Rotor Volgograd,Rotor Volgograd,30,9,5,16,33,44,32,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
 2003,Liga,,13,Spartak-Alania Vladikavkaz,Spartak Vladikavkaz,30,9,4,17,23,43,31,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
-2003,Liga,,14,Torpedo-Metallurg Moscow,Torpedo-ZIL Moscow,30,8,5,17,25,39,29,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
+2003,Liga,,14,Torpedo-Metallurg Moscow,FC Moscow,30,8,5,17,25,39,29,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
 2003,Liga,,15,Uralan Elista,Elista,30,6,10,14,23,47,28,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
 2003,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,6,6,18,30,49,24,https://en.wikipedia.org/wiki/2003_Russian_Premier_League
 2003,Liga,,1,CSKA Moskva,CSKA Moscow,30,17,8,5,56,32,59,https://www.rsssf.org/tablesr/rus03.html
@@ -440,7 +440,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2003,Liga,,11,FK Rostov,Rostov,30,8,10,12,30,42,34,https://www.rsssf.org/tablesr/rus03.html
 2003,Liga,,12,Rotor Volgograd,Rotor Volgograd,30,9,5,16,33,44,32,https://www.rsssf.org/tablesr/rus03.html
 2003,Liga,,13,Spartak-Alania Vladikavkaz,Spartak Vladikavkaz,30,9,4,17,23,43,31,https://www.rsssf.org/tablesr/rus03.html
-2003,Liga,,14,Torpedo-Metallurg Moskva,Torpedo-ZIL Moscow,30,8,5,17,25,39,29,https://www.rsssf.org/tablesr/rus03.html
+2003,Liga,,14,Torpedo-Metallurg Moskva,FC Moscow,30,8,5,17,25,39,29,https://www.rsssf.org/tablesr/rus03.html
 2003,Liga,,15,Uralan Elista,Elista,30,6,10,14,23,47,28,https://www.rsssf.org/tablesr/rus03.html
 2003,Liga,,16,Chernomorets Novorossiysk,Chernomorets Novorossiysk,30,6,6,18,30,49,24,https://www.rsssf.org/tablesr/rus03.html
 2004,Liga,,1,Lokomotiv Moscow,Lokomotiv Moscow,30,18,7,5,44,19,61,https://en.wikipedia.org/wiki/2004_Russian_Premier_League
@@ -1001,7 +1001,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2020/21,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,7,13,10,26,36,34,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
 2020/21,Liga,,13,Ufa,Ufa,30,6,7,17,26,46,25,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
 2020/21,Liga,,14,Arsenal Tula,Arsenal Tula,30,6,5,19,28,51,23,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
-2020/21,Liga,,15,Rotor Volgograd,Rotor Volgograd,30,5,7,18,15,52,22,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
+2020/21,Liga,,15,Rotor Volgograd,Rotor Volgograd (2016),30,5,7,18,15,52,22,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
 2020/21,Liga,,16,Tambov,Tambov,30,3,4,23,19,65,13,https://en.wikipedia.org/wiki/2020–21_Russian_Premier_League
 2020/21,Liga,,1,Zenit Sankt-Peterburg,Zenit Saint Petersburg,30,19,8,3,76,26,65,https://www.rsssf.org/tablesr/rus2021.html
 2020/21,Liga,,2,Spartak Moskva,Spartak Moscow,30,17,6,7,56,37,57,https://www.rsssf.org/tablesr/rus2021.html
@@ -1017,7 +1017,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2020/21,Liga,,12,Ural Yekaterinburg,Ural Yekaterinburg,30,7,13,10,26,36,34,https://www.rsssf.org/tablesr/rus2021.html
 2020/21,Liga,,13,FC Ufa,Ufa,30,6,7,17,26,46,25,https://www.rsssf.org/tablesr/rus2021.html
 2020/21,Liga,,14,Arsenal Tula,Arsenal Tula,30,6,5,19,28,51,23,https://www.rsssf.org/tablesr/rus2021.html
-2020/21,Liga,,15,Rotor Volgograd,Rotor Volgograd,30,5,7,18,15,52,22,https://www.rsssf.org/tablesr/rus2021.html
+2020/21,Liga,,15,Rotor Volgograd,Rotor Volgograd (2016),30,5,7,18,15,52,22,https://www.rsssf.org/tablesr/rus2021.html
 2020/21,Liga,,16,FC Tambov,Tambov,30,3,4,23,19,65,13,https://www.rsssf.org/tablesr/rus2021.html
 2021/22,Liga,,1,Zenit Saint Petersburg,Zenit Saint Petersburg,30,19,8,3,66,28,65,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League
 2021/22,Liga,,2,Sochi,Sochi,30,17,5,8,54,30,56,https://en.wikipedia.org/wiki/2021–22_Russian_Premier_League

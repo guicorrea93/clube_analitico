@@ -37,6 +37,7 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 import clubes_and as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
+import intervalos  # noqa: E402  (D-228: as notas padrão da Europa, 26/12/2026)
 import wiki_gre  # noqa: E402
 from edicoes import (ANTIGAS, DADOS, GRUPOS, INTERROMPIDA, OGOL_DESDE, RAIZ, SO_TABELA, TEMPORADAS, WIKI,  # noqa: E402
                      ano_fim, ano_inicio, janela, nome_oficial, rsssf_nome, rsssf_url, wiki_titulo)
@@ -767,13 +768,13 @@ def _opcoes_rs(txt: str | None, t: str) -> tuple[str, str] | None:
 
 
 def dias_opcoes(op: tuple[str, str]) -> str:
-    """"09/03 ou 16/03"."""
-    return " ou ".join(f"{date.fromisoformat(d).day:02d}/{date.fromisoformat(d).month:02d}" for d in op)
+    """"9 ou 16/03" (o texto do módulo comum, intervalos.py, 26/12/2026; antes, "09/03 ou 16/03")."""
+    return intervalos._dias_alternativas(list(op))
 
 
 def texto_opcoes(op: tuple[str, str]) -> str:
-    """"data 09/03 ou 16/03 (a página dá as duas)" (PE-61)."""
-    return f"data {dias_opcoes(op)} (a página dá as duas)"
+    """"data 9 ou 16/03 (a página dá as duas)" (PE-61, no texto padrão do intervalos.nota_d228)."""
+    return intervalos.nota_d228({"tipo": "alternativas", "ini": op[0], "fim": op[1], "dias": list(op), "incerto": False})
 
 
 # PE-61: as contas da regra e as rodadas com duas datas, para o relatório

@@ -32,6 +32,8 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 import clubes_bul as clubes  # noqa: E402
 import rsssf_bul  # noqa: E402
 import casar_tabela  # noqa: E402
+import epocas  # noqa: E402
+import fora_de_campo  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -119,6 +121,15 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("1967/68", "Spartak Sofia"): ("jogou o 1º turno de 1968/69 e fundiu-se com o Levski no Levski-Spartak no inverno; o "
                                    "Akademik Sofia ficou com os pontos dele (RSSSF; a tabela da Wikipédia de 1968/69 traz o "
                                    "Akademik)"),
+    # item 1 do parecer da revisão de 26/12/2026 (D-18: só a zona de queda e o play-off perdido são rebaixamento): saídas
+    # da liga fora da zona, por licença negada, desistência, dissolução ou fusão, e as sem motivo nas fontes
+    ("1981/82", "Marek Dupnitsa"): "saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: \"relegated: Beroe, Akademik Sofia\")",
+    ("1983/84", "Volov Shumen"): "saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: \"relegated: Lokomotiv Plovdiv, Haskovo\")",
+    ("1983/84", "Belasitsa Petrich"): "saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: \"relegated: Lokomotiv Plovdiv, Haskovo\")",
+    ("2010/11", "Pirin 1922 Blagoevgrad"): "licença profissional negada para 2011/12, 13º colocado (Wikipédia: \"The team did not receive a license for professional football for the next season\"; RSSSF, bulg2011.html: \"the forced relegation of Pirin Blagoevgrad\")",
+    ("2014/15", "Lokomotiv Sofia"): "licença negada para 2015/16, 3º colocado (RSSSF, bulg2015.html: \"Lokomotiv (Sofija) and CSKA were denied a top level license for 2015/16\")",
+    ("2014/15", "CSKA Sofia"): "licença negada para 2015/16, 5º colocado (RSSSF, bulg2015.html: \"Lokomotiv (Sofija) and CSKA were denied a top level license for 2015/16\")",
+    ("2018/19", "Vereya"): "expulso da liga pela federação em 07/05/2019, depois de um aviso da UEFA (Wikipédia: \"BFU expels a club from the First League\"); expulsão não é queda (D-18)",
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia (a seguinte só veio dois anos depois)
@@ -170,6 +181,13 @@ EXCLUIDO: dict[str, tuple[str, str]] = {}
 # nome da época (D-03): vai no nomes_fonte como "epoca:" e o painel o mostra nas telas de edição. O nome com que o clube
 # aparece nas tabelas da Wikipédia das temporadas, quando é outro que o de hoje
 EPOCAS: dict[str, list[tuple[str, str, str]]] = {}
+# nomes da fonte que a regra comum (epocas.py) tomaria por nome de época e não são (a conferência à mão, 26/12/2026):
+# nome de exibição -> [nomes]
+EPOCAS_IGNORAR: dict[str, list[str]] = {
+    # (a mesma palavra em outra transliteração ou forma; o nome de hoje sem o prefixo do clube)
+    "Beroe Stara Zagora": ["Beroya (Stara Zagora)"], "Belite Orli Pleven": ["Belite orleta (Pleven)"],
+    "PSFC Chernomorets Burgas": ["Chernomorets Burgas"], "SFC Etar Veliko Tarnovo": ["Etar"],
+}
 
 COMPETICAO = {
     "slug": "bul-1", "nome": "Campeonato Búlgaro", "nome_curto": "Búlgaro", "tipo": "liga", "nivel": 1,
@@ -944,6 +962,35 @@ RETIRADO_WO: dict[str, str] = {}
 FORA_DE_CAMPO = re.compile(r"(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|"
                            r"fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused")
 
+
+# Item 4 do parecer da revisão de 26/12/2026 (fora_de_campo.py): o jogo cuja nota (da matriz da Wikipédia ou da RSSSF) diz
+# que o resultado foi dado fora de campo ("Match awarded.", "walkover", "rated 0–3 for the opponents", "awarded to X") e
+# que ficava sem a marca "awd" (o caminho em que a matriz é a base dos jogos, ou em que o ogol leva a nota da matriz, não
+# passava pelo FORA_DE_CAMPO). Fica "awd", com o placar que já está (o da matriz, que as tabelas contam), e o texto padrão
+# "W.O.: vitória dada ao X (nota da matriz da Wikipédia); em campo 1-1" antes da nota. id da partida -> por que a nota
+# do jogo não é W.O. dele (fica como está)
+WO_NAO_E: dict[str, str] = {}
+_NOTA_WO = re.compile(r"(nota da matriz da Wikipédia|nota da RSSSF|RSSSF): (.*?)(?=; (?:nota da |RSSSF: |data |W\.O\.|jogo )|$)")
+
+
+def wo_pela_nota(obs: str | None, j: dict) -> str | None:
+    """A observação nova (com o "W.O.: vitória dada ao ..." na frente) do jogo sem marca cuja nota é de W.O.; None se a
+    nota não é de W.O. (fora_de_campo.ler) ou se o placar não tem vencedor."""
+    if j["gm"] is None or j["gm"] == j["gv"]:
+        return None
+    for m_ in _NOTA_WO.finditer(obs or ""):
+        r = fora_de_campo.ler(m_.group(2))
+        if not r or r["tipo"] != "awd":
+            continue
+        campo = r["placar_campo"]
+        if not campo and r["placar_oficial"] and r["placar_oficial"] != (j["gm"], j["gv"]) and                 re.search(r"(?i)score of|by the result|abandon", m_.group(2)):
+            campo = r["placar_oficial"]   # ("abandoned ... with a score of 0–1": o placar de campo)
+        fonte = "nota da matriz da Wikipédia" if m_.group(1).endswith("Wikipédia") else "nota da RSSSF"
+        venc = j["m"] if j["gm"] > j["gv"] else j["v"]
+        return "; ".join([fora_de_campo.observacao({**r, "placar_campo": campo}, fonte, clubes.exibicao(venc)), obs])
+    return None
+
+WO_NOTA: Counter = Counter()   # (a conta por temporada, para o relatório)
 
 def wo_pendente(v: dict, fase: str, grupo) -> dict:
     """Jogo da matriz com a célula "–" e a nota de resultado dado fora de campo: sem placar até resolver_wo."""
@@ -2130,6 +2177,11 @@ def main() -> None:
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            if not j["especial"] and pid not in WO_NAO_E:   # item 4 do parecer de 26/12/2026: W.O. pela nota (fora_de_campo)
+                obs_wo = wo_pela_nota(obs, j)
+                if obs_wo:
+                    j["especial"], obs = "awd", obs_wo
+                    WO_NOTA[t] += 1
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)
@@ -2272,6 +2324,20 @@ def main() -> None:
             nomes[x["clube"]][f"wikipedia:{x['clube']}"].add(x["temporada"])
     if set(CORRIGE_MATRIZ) - USADOS_MATRIZ:
         raise SystemExit(f"correção de placar da matriz sem o jogo: {sorted(set(CORRIGE_MATRIZ) - USADOS_MATRIZ)}")
+    # D-03 (item 6 do parecer da revisão de 26/12/2026; epocas.py): os nomes de época pelos nomes que a Wikipédia (as
+    # tabelas e a matriz) e, sem ela, a RSSSF dão ao clube em cada temporada; o EPOCAS estava vazio. Na temporada com mais
+    # de um nome na mesma fonte, vale o 1º na ordem alfabética (a escolha é fixa entre uma rodada e outra)
+    nome_tabela = defaultdict(dict)
+    for c_, por_nome in nomes.items():
+        for fonte_ in ("wikipedia", "rsssf"):
+            for k_, ts_ in sorted(por_nome.items()):
+                if k_.startswith(fonte_ + ":"):
+                    for t_ in ts_:
+                        nome_tabela[c_].setdefault(t_, k_.split(":", 1)[1])
+    _ordem_t = {t_: i_ for i_, t_ in enumerate(TEMPORADAS)}
+    EPOCAS.update(epocas.epocas(dict(nome_tabela), exibicao=clubes.exibicao,
+                                cidades=lambda c_: [clubes.CLUBES[c_][0]] if c_ in clubes.CLUBES else [],
+                                ordem=lambda t_: _ordem_t.get(t_, len(_ordem_t)), ignorar=EPOCAS_IGNORAR))
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
@@ -2636,6 +2702,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"**Total:** {jogos} jogos ({com_data} com data, {com_hora} com a hora local), {gols} gols, {len(tab['clubes'])} clubes. Sem a ESPN e sem o "
         "football-data (não têm a liga búlgara): sem autores dos gols nem cartões (só os das fichas das finais do "
         "mata-mata, na Wikipédia).", "",
+        *([f"**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** {sum(WO_NOTA.values())} jogos cuja "
+            "nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca \"awd\", "
+            "com \"W.O.: vitória dada ao ...\" na observação (o placar fica o da matriz, que as tabelas contam): "
+            + ", ".join(f"{t_} {n_}" for t_, n_ in sorted(WO_NOTA.items())) + ".", ""] if WO_NOTA else []),
         "**Fontes:**",
         "- RSSSF: a página única bulghist.html (o mata-mata, com os jogos, e as tabelas até 1992), a página de cada "
         "temporada (tablesb/bulgYY.html: as datas do mata-mata até 1936/37 e as tabelas desde 1992/93), a lista de campeões "

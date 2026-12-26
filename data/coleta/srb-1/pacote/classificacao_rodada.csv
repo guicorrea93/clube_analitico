@@ -3639,7 +3639,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,1,Smederevo,9,1,1,0,1,0,0,0,meio
 2004/05,1,Red Star Belgrade,10,0,1,0,0,1,0,1,meio
 2004/05,1,Železnik,11,0,1,0,0,1,0,1,meio
-2004/05,1,Budućnost Podgorica,12,0,1,0,0,1,3,5,rebaixamento
+2004/05,1,Budućnost Podgorica,12,0,1,0,0,1,3,5,meio
 2004/05,1,Obilić,13,0,1,0,0,1,2,4,meio
 2004/05,1,Čukarički,14,0,1,0,0,1,1,3,rebaixamento
 2004/05,1,Radnički Beograd,15,0,1,0,0,1,0,2,rebaixamento
@@ -3655,7 +3655,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,2,Budućnost Podgorica,9,3,2,1,0,1,4,5,meio
 2004/05,2,OFK Beograd,10,3,2,1,0,1,3,4,meio
 2004/05,2,Smederevo,11,2,2,0,2,0,0,0,meio
-2004/05,2,Železnik,12,1,2,0,1,1,2,3,rebaixamento
+2004/05,2,Železnik,12,1,2,0,1,1,2,3,meio
 2004/05,2,Čukarički,13,1,2,0,1,1,1,3,meio
 2004/05,2,Hajduk Beograd,14,1,2,0,1,1,0,2,rebaixamento
 2004/05,2,Sutjeska Nikšić,15,1,2,0,1,1,1,4,rebaixamento
@@ -3671,7 +3671,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,3,Borac Čačak,9,4,3,1,1,1,2,3,meio
 2004/05,3,Hajduk Kula,10,4,3,1,1,1,3,6,meio
 2004/05,3,Smederevo,11,3,3,0,3,0,1,1,meio
-2004/05,3,Železnik,12,2,3,0,2,1,3,4,rebaixamento
+2004/05,3,Železnik,12,2,3,0,2,1,3,4,meio
 2004/05,3,Sutjeska Nikšić,13,2,3,0,2,1,2,5,meio
 2004/05,3,Hajduk Beograd,14,1,3,0,1,2,2,5,rebaixamento
 2004/05,3,Čukarički,15,1,3,0,1,2,1,5,rebaixamento
@@ -3687,7 +3687,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,4,Sutjeska Nikšić,9,5,4,1,2,1,3,5,meio
 2004/05,4,Vojvodina,10,4,4,1,1,2,7,9,meio
 2004/05,4,Borac Čačak,11,4,4,1,1,2,2,5,meio
-2004/05,4,Smederevo,12,3,4,0,3,1,2,4,rebaixamento
+2004/05,4,Smederevo,12,3,4,0,3,1,2,4,meio
 2004/05,4,Obilić,13,3,4,1,0,3,4,8,meio
 2004/05,4,Železnik,14,2,4,0,2,2,4,7,rebaixamento
 2004/05,4,Čukarički,15,2,4,0,2,2,1,5,rebaixamento
@@ -3703,7 +3703,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,5,Radnički Beograd,9,6,5,2,0,3,4,4,meio
 2004/05,5,Sutjeska Nikšić,10,5,5,1,2,2,3,6,meio
 2004/05,5,Čukarički,11,5,5,1,2,2,3,6,meio
-2004/05,5,Smederevo,12,4,5,0,4,1,2,4,rebaixamento
+2004/05,5,Smederevo,12,4,5,0,4,1,2,4,meio
 2004/05,5,Borac Čačak,13,4,5,1,1,3,2,6,meio
 2004/05,5,Železnik,14,3,5,0,3,2,4,7,rebaixamento
 2004/05,5,Obilić,15,3,5,1,0,4,5,10,rebaixamento
@@ -3719,7 +3719,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,6,Radnički Beograd,9,7,6,2,1,3,6,6,meio
 2004/05,6,Borac Čačak,10,7,6,2,1,3,3,6,meio
 2004/05,6,Železnik,11,6,6,1,3,2,6,8,meio
-2004/05,6,Sutjeska Nikšić,12,6,6,1,3,2,4,7,rebaixamento
+2004/05,6,Sutjeska Nikšić,12,6,6,1,3,2,4,7,meio
 2004/05,6,Čukarički,13,5,6,1,2,3,4,8,meio
 2004/05,6,Smederevo,14,4,6,0,4,2,2,5,rebaixamento
 2004/05,6,Obilić,15,4,6,1,1,4,6,11,rebaixamento
@@ -3735,7 +3735,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,7,Sutjeska Nikšić,9,9,7,2,3,2,5,7,meio
 2004/05,7,Borac Čačak,10,8,7,2,2,3,5,8,meio
 2004/05,7,Smederevo,11,7,7,1,4,2,5,5,meio
-2004/05,7,Radnički Beograd,12,7,7,2,1,4,6,9,rebaixamento
+2004/05,7,Radnički Beograd,12,7,7,2,1,4,6,9,meio
 2004/05,7,Železnik,13,6,7,1,3,3,6,9,meio
 2004/05,7,Čukarički,14,5,7,1,2,4,4,9,rebaixamento
 2004/05,7,Obilić,15,4,7,1,1,5,7,15,rebaixamento
@@ -3751,7 +3751,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,8,Smederevo,9,10,8,2,4,2,6,5,meio
 2004/05,8,Borac Čačak,10,9,8,2,3,3,6,9,meio
 2004/05,8,Sutjeska Nikšić,11,9,8,2,3,3,5,10,meio
-2004/05,8,Radnički Beograd,12,8,8,2,2,4,7,10,rebaixamento
+2004/05,8,Radnički Beograd,12,8,8,2,2,4,7,10,meio
 2004/05,8,Železnik,13,6,8,1,3,4,7,11,meio
 2004/05,8,Čukarički,14,5,8,1,2,5,4,11,rebaixamento
 2004/05,8,Obilić,15,4,8,1,1,6,8,18,rebaixamento
@@ -3767,7 +3767,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,9,Sutjeska Nikšić,9,12,9,3,3,3,8,12,meio
 2004/05,9,Smederevo,10,11,9,2,5,2,7,6,meio
 2004/05,9,Radnički Beograd,11,11,9,3,2,4,9,11,meio
-2004/05,9,Borac Čačak,12,9,9,2,3,4,6,13,rebaixamento
+2004/05,9,Borac Čačak,12,9,9,2,3,4,6,13,meio
 2004/05,9,Železnik,13,6,9,1,3,5,7,14,meio
 2004/05,9,Čukarički,14,6,9,1,3,5,5,12,rebaixamento
 2004/05,9,Hajduk Beograd,15,6,9,1,3,5,7,15,rebaixamento
@@ -3783,7 +3783,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,10,Smederevo,9,14,10,3,5,2,8,6,meio
 2004/05,10,Radnički Beograd,10,12,10,3,3,4,10,12,meio
 2004/05,10,Sutjeska Nikšić,11,12,10,3,3,4,8,15,meio
-2004/05,10,Borac Čačak,12,9,10,2,3,5,6,15,rebaixamento
+2004/05,10,Borac Čačak,12,9,10,2,3,5,6,15,meio
 2004/05,10,Čukarički,13,7,10,1,4,5,5,12,meio
 2004/05,10,Železnik,14,6,10,1,3,6,7,15,rebaixamento
 2004/05,10,Obilić,15,6,10,1,3,6,10,20,rebaixamento
@@ -3799,7 +3799,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,11,Radnički Beograd,9,15,11,4,3,4,11,12,meio
 2004/05,11,Sutjeska Nikšić,10,15,11,4,3,4,9,15,meio
 2004/05,11,Smederevo,11,14,11,3,5,3,8,8,meio
-2004/05,11,Borac Čačak,12,12,11,3,3,5,8,16,rebaixamento
+2004/05,11,Borac Čačak,12,12,11,3,3,5,8,16,meio
 2004/05,11,Čukarički,13,7,11,1,4,6,5,13,meio
 2004/05,11,Železnik,14,6,11,1,3,7,7,16,rebaixamento
 2004/05,11,Obilić,15,6,11,1,3,7,11,23,rebaixamento
@@ -3815,7 +3815,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,12,Radnički Beograd,9,15,12,4,3,5,11,16,meio
 2004/05,12,Sutjeska Nikšić,10,15,12,4,3,5,10,17,meio
 2004/05,12,Smederevo,11,14,12,3,5,4,8,11,meio
-2004/05,12,Borac Čačak,12,13,12,3,4,5,8,16,rebaixamento
+2004/05,12,Borac Čačak,12,13,12,3,4,5,8,16,meio
 2004/05,12,Čukarički,13,10,12,2,4,6,8,13,meio
 2004/05,12,Železnik,14,7,12,1,4,7,9,18,rebaixamento
 2004/05,12,Obilić,15,7,12,1,4,7,11,23,rebaixamento
@@ -3831,7 +3831,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,13,Vojvodina,9,16,13,4,4,5,15,15,meio
 2004/05,13,Sutjeska Nikšić,10,16,13,4,4,5,10,17,meio
 2004/05,13,Radnički Beograd,11,15,13,4,3,6,12,18,meio
-2004/05,13,Čukarički,12,13,13,3,4,6,11,15,rebaixamento
+2004/05,13,Čukarički,12,13,13,3,4,6,11,15,meio
 2004/05,13,Borac Čačak,13,13,13,3,4,6,10,19,meio
 2004/05,13,Obilić,14,10,13,2,4,7,13,23,rebaixamento
 2004/05,13,Železnik,15,7,13,1,4,8,9,20,rebaixamento
@@ -3847,7 +3847,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,14,Smederevo,9,17,14,4,5,5,9,13,meio
 2004/05,14,Čukarički,10,16,14,4,4,6,14,15,meio
 2004/05,14,Borac Čačak,11,16,14,4,4,6,11,19,meio
-2004/05,14,Sutjeska Nikšić,12,16,14,4,4,6,10,20,rebaixamento
+2004/05,14,Sutjeska Nikšić,12,16,14,4,4,6,10,20,meio
 2004/05,14,Radnički Beograd,13,15,14,4,3,7,13,20,meio
 2004/05,14,Obilić,14,10,14,2,4,8,14,27,rebaixamento
 2004/05,14,Železnik,15,7,14,1,4,9,9,21,rebaixamento
@@ -3863,7 +3863,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,15,Hajduk Kula,9,18,15,4,6,5,16,18,meio
 2004/05,15,Smederevo,10,17,15,4,5,6,9,15,meio
 2004/05,15,Čukarički,11,16,15,4,4,7,15,18,meio
-2004/05,15,Radnički Beograd,12,16,15,4,4,7,13,20,rebaixamento
+2004/05,15,Radnički Beograd,12,16,15,4,4,7,13,20,meio
 2004/05,15,Borac Čačak,13,16,15,4,4,7,12,22,meio
 2004/05,15,Obilić,14,13,15,3,4,8,16,27,rebaixamento
 2004/05,15,Hajduk Beograd,15,8,15,1,5,9,11,29,rebaixamento
@@ -3879,7 +3879,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,16,Radnički Beograd,9,19,16,5,4,7,16,20,meio
 2004/05,16,Sutjeska Nikšić,10,19,16,5,4,7,13,24,meio
 2004/05,16,Smederevo,11,18,16,4,6,6,10,16,meio
-2004/05,16,Čukarički,12,16,16,4,4,8,15,19,rebaixamento
+2004/05,16,Čukarički,12,16,16,4,4,8,15,19,meio
 2004/05,16,Obilić,13,16,16,4,4,8,17,27,meio
 2004/05,16,Borac Čačak,14,16,16,4,4,8,12,24,rebaixamento
 2004/05,16,Železnik,15,10,16,2,4,10,15,28,rebaixamento
@@ -3895,7 +3895,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,17,Radnički Beograd,9,22,17,6,4,7,19,20,meio
 2004/05,17,Smederevo,10,19,17,4,7,6,11,17,meio
 2004/05,17,Sutjeska Nikšić,11,19,17,5,4,8,13,26,meio
-2004/05,17,Čukarički,12,17,17,4,5,8,16,20,rebaixamento
+2004/05,17,Čukarički,12,17,17,4,5,8,16,20,meio
 2004/05,17,Obilić,13,16,17,4,4,9,17,29,meio
 2004/05,17,Borac Čačak,14,16,17,4,4,9,13,27,rebaixamento
 2004/05,17,Železnik,15,10,17,2,4,11,15,30,rebaixamento
@@ -3911,7 +3911,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,18,Vojvodina,9,22,18,6,4,8,20,23,meio
 2004/05,18,Smederevo,10,20,18,4,8,6,12,18,meio
 2004/05,18,Sutjeska Nikšić,11,20,18,5,5,8,14,27,meio
-2004/05,18,Obilić,12,19,18,5,4,9,20,30,rebaixamento
+2004/05,18,Obilić,12,19,18,5,4,9,20,30,meio
 2004/05,18,Čukarički,13,17,18,4,5,9,16,23,meio
 2004/05,18,Borac Čačak,14,16,18,4,4,10,13,29,rebaixamento
 2004/05,18,Železnik,15,13,18,3,4,11,16,30,rebaixamento
@@ -3927,7 +3927,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,19,Vojvodina,9,22,19,6,4,9,20,24,meio
 2004/05,19,Obilić,10,22,19,6,4,9,22,31,meio
 2004/05,19,Čukarički,11,20,19,5,5,9,19,24,meio
-2004/05,19,Smederevo,12,20,19,4,8,7,13,22,rebaixamento
+2004/05,19,Smederevo,12,20,19,4,8,7,13,22,meio
 2004/05,19,Sutjeska Nikšić,13,20,19,5,5,9,14,28,meio
 2004/05,19,Borac Čačak,14,17,19,4,5,10,14,30,rebaixamento
 2004/05,19,Železnik,15,13,19,3,4,12,16,31,rebaixamento
@@ -3943,7 +3943,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,20,Obilić,9,25,20,7,4,9,23,31,meio
 2004/05,20,Smederevo,10,23,20,5,8,7,16,23,meio
 2004/05,20,Vojvodina,11,22,20,6,4,10,20,27,meio
-2004/05,20,Čukarički,12,20,20,5,5,10,19,25,rebaixamento
+2004/05,20,Čukarički,12,20,20,5,5,10,19,25,meio
 2004/05,20,Borac Čačak,13,20,20,5,5,10,17,30,meio
 2004/05,20,Sutjeska Nikšić,14,20,20,5,5,10,14,29,rebaixamento
 2004/05,20,Železnik,15,16,20,4,4,12,19,31,rebaixamento
@@ -3959,7 +3959,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,21,Obilić,9,26,21,7,5,9,23,31,meio
 2004/05,21,Vojvodina,10,23,21,6,5,10,20,27,meio
 2004/05,21,Borac Čačak,11,23,21,6,5,10,21,31,meio
-2004/05,21,Smederevo,12,23,21,5,8,8,17,27,rebaixamento
+2004/05,21,Smederevo,12,23,21,5,8,8,17,27,meio
 2004/05,21,Sutjeska Nikšić,13,21,21,5,6,10,14,29,meio
 2004/05,21,Čukarički,14,20,21,5,5,11,19,27,rebaixamento
 2004/05,21,Železnik,15,19,21,5,4,12,21,31,rebaixamento
@@ -3975,7 +3975,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,22,Smederevo,9,26,22,6,8,8,19,27,meio
 2004/05,22,Obilić,10,26,22,7,5,10,23,35,meio
 2004/05,22,Vojvodina,11,24,22,6,6,10,22,29,meio
-2004/05,22,Borac Čačak,12,24,22,6,6,10,21,31,rebaixamento
+2004/05,22,Borac Čačak,12,24,22,6,6,10,21,31,meio
 2004/05,22,Železnik,13,22,22,6,4,12,22,31,meio
 2004/05,22,Sutjeska Nikšić,14,21,22,5,6,11,14,30,rebaixamento
 2004/05,22,Čukarički,15,20,22,5,5,12,19,32,rebaixamento
@@ -3991,7 +3991,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,23,Smederevo,9,29,23,7,8,8,21,28,meio
 2004/05,23,Vojvodina,10,27,23,7,6,10,23,29,meio
 2004/05,23,Obilić,11,27,23,7,6,10,23,35,meio
-2004/05,23,Borac Čačak,12,24,23,6,6,11,21,32,rebaixamento
+2004/05,23,Borac Čačak,12,24,23,6,6,11,21,32,meio
 2004/05,23,Železnik,13,22,23,6,4,13,23,35,meio
 2004/05,23,Čukarički,14,21,23,5,6,12,20,33,rebaixamento
 2004/05,23,Sutjeska Nikšić,15,21,23,5,6,12,15,32,rebaixamento
@@ -4007,7 +4007,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,24,Vojvodina,9,30,24,8,6,10,24,29,meio
 2004/05,24,Obilić,10,30,24,8,6,10,24,35,meio
 2004/05,24,Smederevo,11,29,24,7,8,9,21,29,meio
-2004/05,24,Železnik,12,25,24,7,4,13,25,36,rebaixamento
+2004/05,24,Železnik,12,25,24,7,4,13,25,36,meio
 2004/05,24,Borac Čačak,13,24,24,6,6,12,21,34,meio
 2004/05,24,Čukarički,14,21,24,5,6,13,20,34,rebaixamento
 2004/05,24,Sutjeska Nikšić,15,21,24,5,6,13,15,34,rebaixamento
@@ -4023,7 +4023,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,25,Hajduk Kula,9,30,25,7,9,9,25,28,meio
 2004/05,25,Obilić,10,30,25,8,6,11,24,36,meio
 2004/05,25,Smederevo,11,29,25,7,8,10,21,31,meio
-2004/05,25,Železnik,12,28,25,8,4,13,27,36,rebaixamento
+2004/05,25,Železnik,12,28,25,8,4,13,27,36,meio
 2004/05,25,Borac Čačak,13,27,25,7,6,12,23,35,meio
 2004/05,25,Čukarički,14,24,25,6,6,13,22,35,rebaixamento
 2004/05,25,Sutjeska Nikšić,15,22,25,5,7,13,16,35,rebaixamento
@@ -4039,7 +4039,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,26,Vojvodina,9,31,26,8,7,11,26,33,meio
 2004/05,26,Železnik,10,31,26,9,4,13,30,38,meio
 2004/05,26,Hajduk Kula,11,30,26,7,9,10,26,32,meio
-2004/05,26,Borac Čačak,12,30,26,8,6,12,25,35,rebaixamento
+2004/05,26,Borac Čačak,12,30,26,8,6,12,25,35,meio
 2004/05,26,Smederevo,13,30,26,7,9,10,22,32,meio
 2004/05,26,Čukarički,14,24,26,6,6,14,22,37,rebaixamento
 2004/05,26,Sutjeska Nikšić,15,22,26,5,7,14,16,36,rebaixamento
@@ -4055,7 +4055,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,27,Hajduk Kula,9,33,27,8,9,10,28,32,meio
 2004/05,27,Smederevo,10,33,27,8,9,10,25,32,meio
 2004/05,27,Železnik,11,32,27,9,5,13,30,38,meio
-2004/05,27,Vojvodina,12,31,27,8,7,12,26,35,rebaixamento
+2004/05,27,Vojvodina,12,31,27,8,7,12,26,35,meio
 2004/05,27,Borac Čačak,13,30,27,8,6,13,27,38,meio
 2004/05,27,Čukarički,14,27,27,7,6,14,27,37,rebaixamento
 2004/05,27,Sutjeska Nikšić,15,22,27,5,7,15,16,38,rebaixamento
@@ -4071,7 +4071,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,28,Radnički Beograd,9,34,28,10,4,14,31,34,meio
 2004/05,28,Vojvodina,10,34,28,9,7,12,28,35,meio
 2004/05,28,Hajduk Kula,11,33,28,8,9,11,28,33,meio
-2004/05,28,Smederevo,12,33,28,8,9,11,25,34,rebaixamento
+2004/05,28,Smederevo,12,33,28,8,9,11,25,34,meio
 2004/05,28,Borac Čačak,13,31,28,8,7,13,28,39,meio
 2004/05,28,Čukarički,14,28,28,7,7,14,28,38,rebaixamento
 2004/05,28,Sutjeska Nikšić,15,22,28,5,7,16,18,41,rebaixamento
@@ -4087,7 +4087,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,29,Smederevo,9,36,29,9,9,11,26,34,meio
 2004/05,29,Obilić,10,36,29,10,6,13,34,45,meio
 2004/05,29,Radnički Beograd,11,35,29,10,5,14,32,35,meio
-2004/05,29,Vojvodina,12,35,29,9,8,12,29,36,rebaixamento
+2004/05,29,Vojvodina,12,35,29,9,8,12,29,36,meio
 2004/05,29,Čukarički,13,31,29,8,7,14,30,39,meio
 2004/05,29,Borac Čačak,14,31,29,8,7,14,29,42,rebaixamento
 2004/05,29,Sutjeska Nikšić,15,22,29,5,7,17,19,43,rebaixamento
@@ -4103,7 +4103,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,30,Železnik,9,38,30,11,5,14,38,45,meio
 2004/05,30,Smederevo,10,37,30,9,10,11,28,36,meio
 2004/05,30,Obilić,11,36,30,10,6,14,35,47,meio
-2004/05,30,Radnički Beograd,12,35,30,10,5,15,33,38,rebaixamento
+2004/05,30,Radnički Beograd,12,35,30,10,5,15,33,38,meio
 2004/05,30,Borac Čačak,13,34,30,9,7,14,34,44,meio
 2004/05,30,Čukarički,14,32,30,8,8,14,32,41,rebaixamento
 2004/05,30,Sutjeska Nikšić,15,22,30,5,7,18,21,48,rebaixamento
@@ -4858,7 +4858,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,1,Banat Zrenjanin,4,1,1,0,1,0,0,0,meio
 2007/08,1,Borac Čačak,5,1,1,0,1,0,0,0,meio
 2007/08,1,Mladost Lučani,6,1,1,0,1,0,0,0,meio
-2007/08,1,Red Star Belgrade,7,1,1,0,1,0,0,0,rebaixamento
+2007/08,1,Red Star Belgrade,7,1,1,0,1,0,0,0,meio
 2007/08,1,Smederevo,8,1,1,0,1,0,0,0,meio
 2007/08,1,Čukarički,9,1,1,0,1,0,0,0,meio
 2007/08,1,Bežanija,10,0,1,0,0,1,1,2,rebaixamento
@@ -4870,7 +4870,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,2,Red Star Belgrade,4,4,2,1,1,0,1,0,meio
 2007/08,2,Napredak Kruševac,5,3,2,1,0,1,1,2,meio
 2007/08,2,Banat Zrenjanin,6,2,2,0,2,0,1,1,meio
-2007/08,2,Mladost Lučani,7,2,2,0,2,0,0,0,rebaixamento
+2007/08,2,Mladost Lučani,7,2,2,0,2,0,0,0,meio
 2007/08,2,Vojvodina,8,1,2,0,1,1,1,2,meio
 2007/08,2,Smederevo,9,1,2,0,1,1,0,1,meio
 2007/08,2,Borac Čačak,10,1,2,0,1,1,0,2,rebaixamento
@@ -4882,7 +4882,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,3,Hajduk Kula,4,4,3,1,1,1,2,2,meio
 2007/08,3,Smederevo,5,4,3,1,1,1,1,1,meio
 2007/08,3,Borac Čačak,6,4,3,1,1,1,1,2,meio
-2007/08,3,Mladost Lučani,7,3,3,0,3,0,0,0,rebaixamento
+2007/08,3,Mladost Lučani,7,3,3,0,3,0,0,0,meio
 2007/08,3,Napredak Kruševac,8,3,3,1,0,2,1,3,meio
 2007/08,3,Vojvodina,9,2,3,0,2,1,2,3,meio
 2007/08,3,Banat Zrenjanin,10,2,3,0,2,1,3,5,rebaixamento
@@ -4894,7 +4894,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,4,Smederevo,4,7,4,2,1,1,2,1,meio
 2007/08,4,Mladost Lučani,5,6,4,1,3,0,1,0,meio
 2007/08,4,Vojvodina,6,5,4,1,2,1,3,3,meio
-2007/08,4,Hajduk Kula,7,4,4,1,1,2,2,3,rebaixamento
+2007/08,4,Hajduk Kula,7,4,4,1,1,2,2,3,meio
 2007/08,4,Borac Čačak,8,4,4,1,1,2,1,3,meio
 2007/08,4,Čukarički,9,4,4,1,1,2,2,5,meio
 2007/08,4,Napredak Kruševac,10,3,4,1,0,3,1,4,rebaixamento
@@ -4906,7 +4906,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,5,OFK Beograd,4,7,5,2,1,2,6,5,meio
 2007/08,5,Smederevo,5,7,5,2,1,2,2,3,meio
 2007/08,5,Mladost Lučani,6,6,5,1,3,1,2,2,meio
-2007/08,5,Čukarički,7,5,5,1,2,2,3,6,rebaixamento
+2007/08,5,Čukarički,7,5,5,1,2,2,3,6,meio
 2007/08,5,Hajduk Kula,8,5,5,1,2,2,3,4,meio
 2007/08,5,Borac Čačak,9,5,5,1,2,2,1,3,meio
 2007/08,5,Banat Zrenjanin,10,5,5,1,2,2,6,8,rebaixamento
@@ -4918,7 +4918,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,6,Vojvodina,4,9,6,2,3,1,6,5,meio
 2007/08,6,Banat Zrenjanin,5,8,6,2,2,2,8,8,meio
 2007/08,6,Borac Čačak,6,8,6,2,2,2,2,3,meio
-2007/08,6,Hajduk Kula,7,8,6,2,2,2,4,4,rebaixamento
+2007/08,6,Hajduk Kula,7,8,6,2,2,2,4,4,meio
 2007/08,6,Smederevo,8,7,6,2,1,3,2,4,meio
 2007/08,6,Mladost Lučani,9,6,6,1,3,2,3,6,meio
 2007/08,6,Čukarički,10,5,6,1,2,3,3,8,rebaixamento
@@ -4930,7 +4930,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,7,OFK Beograd,4,11,7,3,2,2,9,6,meio
 2007/08,7,Borac Čačak,5,11,7,3,2,2,4,3,meio
 2007/08,7,Banat Zrenjanin,6,9,7,2,3,2,8,8,meio
-2007/08,7,Hajduk Kula,7,8,7,2,2,3,4,6,rebaixamento
+2007/08,7,Hajduk Kula,7,8,7,2,2,3,4,6,meio
 2007/08,7,Čukarički,8,8,7,2,2,3,5,9,meio
 2007/08,7,Mladost Lučani,9,7,7,1,4,2,3,6,meio
 2007/08,7,Smederevo,10,7,7,2,1,4,3,6,rebaixamento
@@ -4942,7 +4942,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,8,Borac Čačak,4,14,8,4,2,2,6,4,meio
 2007/08,8,OFK Beograd,5,12,8,3,3,2,11,8,meio
 2007/08,8,Čukarički,6,9,8,2,3,3,5,9,meio
-2007/08,8,Banat Zrenjanin,7,9,8,2,3,3,8,10,rebaixamento
+2007/08,8,Banat Zrenjanin,7,9,8,2,3,3,8,10,meio
 2007/08,8,Smederevo,8,8,8,2,2,4,4,7,meio
 2007/08,8,Mladost Lučani,9,8,8,1,5,2,5,8,meio
 2007/08,8,Hajduk Kula,10,8,8,2,2,4,5,8,rebaixamento
@@ -4954,7 +4954,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,9,Borac Čačak,4,15,9,4,3,2,7,5,meio
 2007/08,9,OFK Beograd,5,12,9,3,3,3,11,10,meio
 2007/08,9,Smederevo,6,11,9,3,2,4,7,9,meio
-2007/08,9,Mladost Lučani,7,11,9,2,5,2,6,8,rebaixamento
+2007/08,9,Mladost Lučani,7,11,9,2,5,2,6,8,meio
 2007/08,9,Čukarički,8,10,9,2,4,3,6,10,meio
 2007/08,9,Banat Zrenjanin,9,9,9,2,3,4,10,13,meio
 2007/08,9,Hajduk Kula,10,8,9,2,2,5,6,10,rebaixamento
@@ -4966,7 +4966,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,10,OFK Beograd,4,15,10,4,3,3,12,10,meio
 2007/08,10,Borac Čačak,5,15,10,4,3,3,9,9,meio
 2007/08,10,Čukarički,6,13,10,3,4,3,8,10,meio
-2007/08,10,Smederevo,7,11,10,3,2,5,7,10,rebaixamento
+2007/08,10,Smederevo,7,11,10,3,2,5,7,10,meio
 2007/08,10,Mladost Lučani,8,11,10,2,5,3,6,10,meio
 2007/08,10,Banat Zrenjanin,9,10,10,2,4,4,10,13,meio
 2007/08,10,Hajduk Kula,10,9,10,2,3,5,6,10,rebaixamento
@@ -4978,7 +4978,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,11,OFK Beograd,4,18,11,5,3,3,15,11,meio
 2007/08,11,Borac Čačak,5,16,11,4,4,3,9,9,meio
 2007/08,11,Čukarički,6,14,11,3,5,3,8,10,meio
-2007/08,11,Banat Zrenjanin,7,13,11,3,4,4,12,14,rebaixamento
+2007/08,11,Banat Zrenjanin,7,13,11,3,4,4,12,14,meio
 2007/08,11,Mladost Lučani,8,12,11,2,6,3,7,11,meio
 2007/08,11,Smederevo,9,11,11,3,2,6,8,13,meio
 2007/08,11,Hajduk Kula,10,9,11,2,3,6,7,13,rebaixamento
@@ -4990,7 +4990,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,12,OFK Beograd,4,21,12,6,3,3,16,11,meio
 2007/08,12,Banat Zrenjanin,5,16,12,4,4,4,14,15,meio
 2007/08,12,Borac Čačak,6,16,12,4,4,4,10,11,meio
-2007/08,12,Mladost Lučani,7,15,12,3,6,3,10,13,rebaixamento
+2007/08,12,Mladost Lučani,7,15,12,3,6,3,10,13,meio
 2007/08,12,Čukarički,8,14,12,3,5,4,8,11,meio
 2007/08,12,Napredak Kruševac,9,12,12,3,3,6,8,13,meio
 2007/08,12,Smederevo,10,11,12,3,2,7,10,16,rebaixamento
@@ -5002,7 +5002,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,13,OFK Beograd,4,21,13,6,3,4,16,13,meio
 2007/08,13,Borac Čačak,5,19,13,5,4,4,12,11,meio
 2007/08,13,Banat Zrenjanin,6,16,13,4,4,5,14,16,meio
-2007/08,13,Mladost Lučani,7,16,13,3,7,3,12,15,rebaixamento
+2007/08,13,Mladost Lučani,7,16,13,3,7,3,12,15,meio
 2007/08,13,Čukarički,8,15,13,3,6,4,9,12,meio
 2007/08,13,Napredak Kruševac,9,12,13,3,3,7,9,15,meio
 2007/08,13,Smederevo,10,11,13,3,2,8,12,21,rebaixamento
@@ -5014,7 +5014,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,14,OFK Beograd,4,22,14,6,4,4,16,13,meio
 2007/08,14,Borac Čačak,5,20,14,5,5,4,12,11,meio
 2007/08,14,Mladost Lučani,6,19,14,4,7,3,15,15,meio
-2007/08,14,Čukarički,7,16,14,3,7,4,11,14,rebaixamento
+2007/08,14,Čukarički,7,16,14,3,7,4,11,14,meio
 2007/08,14,Banat Zrenjanin,8,16,14,4,4,6,14,18,meio
 2007/08,14,Napredak Kruševac,9,13,14,3,4,7,9,15,meio
 2007/08,14,Smederevo,10,12,14,3,3,8,14,23,rebaixamento
@@ -5026,7 +5026,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,15,Borac Čačak,4,23,15,6,5,4,14,11,meio
 2007/08,15,OFK Beograd,5,22,15,6,4,5,17,18,meio
 2007/08,15,Čukarički,6,19,15,4,7,4,14,15,meio
-2007/08,15,Mladost Lučani,7,19,15,4,7,4,15,17,rebaixamento
+2007/08,15,Mladost Lučani,7,19,15,4,7,4,15,17,meio
 2007/08,15,Banat Zrenjanin,8,16,15,4,4,7,15,21,meio
 2007/08,15,Hajduk Kula,9,14,15,3,5,7,13,18,meio
 2007/08,15,Napredak Kruševac,10,13,15,3,4,8,9,17,rebaixamento
@@ -5038,7 +5038,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,16,Borac Čačak,4,23,16,6,5,5,14,15,meio
 2007/08,16,OFK Beograd,5,22,16,6,4,6,17,20,meio
 2007/08,16,Čukarički,6,20,16,4,8,4,15,16,meio
-2007/08,16,Mladost Lučani,7,19,16,4,7,5,15,18,rebaixamento
+2007/08,16,Mladost Lučani,7,19,16,4,7,5,15,18,meio
 2007/08,16,Banat Zrenjanin,8,19,16,5,4,7,17,21,meio
 2007/08,16,Hajduk Kula,9,15,16,3,6,7,14,19,meio
 2007/08,16,Smederevo,10,15,16,4,3,9,17,27,rebaixamento
@@ -5050,7 +5050,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,17,Čukarički,4,23,17,5,8,4,18,16,meio
 2007/08,17,Borac Čačak,5,23,17,6,5,6,14,17,meio
 2007/08,17,OFK Beograd,6,22,17,6,4,7,17,23,meio
-2007/08,17,Banat Zrenjanin,7,19,17,5,4,8,17,22,rebaixamento
+2007/08,17,Banat Zrenjanin,7,19,17,5,4,8,17,22,meio
 2007/08,17,Mladost Lučani,8,19,17,4,7,6,15,22,meio
 2007/08,17,Smederevo,9,18,17,5,3,9,19,27,meio
 2007/08,17,Napredak Kruševac,10,16,17,4,4,9,10,19,rebaixamento
@@ -5062,7 +5062,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,18,Borac Čačak,4,24,18,6,6,6,14,17,meio
 2007/08,18,Čukarički,5,23,18,5,8,5,18,18,meio
 2007/08,18,OFK Beograd,6,22,18,6,4,8,17,25,meio
-2007/08,18,Smederevo,7,21,18,6,3,9,20,27,rebaixamento
+2007/08,18,Smederevo,7,21,18,6,3,9,20,27,meio
 2007/08,18,Banat Zrenjanin,8,20,18,5,5,8,18,23,meio
 2007/08,18,Mladost Lučani,9,20,18,4,8,6,16,23,meio
 2007/08,18,Napredak Kruševac,10,19,18,5,4,9,12,19,rebaixamento
@@ -5074,7 +5074,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,19,Borac Čačak,4,27,19,7,6,6,18,18,meio
 2007/08,19,Čukarički,5,26,19,6,8,5,20,18,meio
 2007/08,19,OFK Beograd,6,23,19,6,5,8,18,26,meio
-2007/08,19,Mladost Lučani,7,21,19,4,9,6,17,24,rebaixamento
+2007/08,19,Mladost Lučani,7,21,19,4,9,6,17,24,meio
 2007/08,19,Smederevo,8,21,19,6,3,10,20,28,meio
 2007/08,19,Banat Zrenjanin,9,21,19,5,6,8,20,25,meio
 2007/08,19,Napredak Kruševac,10,19,19,5,4,10,12,21,rebaixamento
@@ -5086,7 +5086,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,20,Borac Čačak,4,28,20,7,7,6,18,18,meio
 2007/08,20,Čukarički,5,27,20,6,9,5,20,18,meio
 2007/08,20,Banat Zrenjanin,6,24,20,6,6,8,21,25,meio
-2007/08,20,OFK Beograd,7,23,20,6,5,9,18,28,rebaixamento
+2007/08,20,OFK Beograd,7,23,20,6,5,9,18,28,meio
 2007/08,20,Mladost Lučani,8,22,20,4,10,6,18,25,meio
 2007/08,20,Smederevo,9,21,20,6,3,11,20,29,meio
 2007/08,20,Napredak Kruševac,10,20,20,5,5,10,13,22,rebaixamento
@@ -5098,7 +5098,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,21,Borac Čačak,4,31,21,8,7,6,20,19,meio
 2007/08,21,Čukarički,5,27,21,6,9,6,21,20,meio
 2007/08,21,Mladost Lučani,6,25,21,5,10,6,20,26,meio
-2007/08,21,Banat Zrenjanin,7,24,21,6,6,9,22,27,rebaixamento
+2007/08,21,Banat Zrenjanin,7,24,21,6,6,9,22,27,meio
 2007/08,21,Smederevo,8,24,21,7,3,11,22,30,meio
 2007/08,21,OFK Beograd,9,23,21,6,5,10,19,30,meio
 2007/08,21,Napredak Kruševac,10,20,21,5,5,11,13,23,rebaixamento
@@ -5110,7 +5110,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,22,Borac Čačak,4,31,22,8,7,7,20,20,meio
 2007/08,22,Čukarički,5,30,22,7,9,6,22,20,meio
 2007/08,22,Mladost Lučani,6,26,22,5,11,6,22,28,meio
-2007/08,22,Smederevo,7,25,22,7,4,11,23,31,rebaixamento
+2007/08,22,Smederevo,7,25,22,7,4,11,23,31,meio
 2007/08,22,Banat Zrenjanin,8,24,22,6,6,10,24,33,meio
 2007/08,22,OFK Beograd,9,23,22,6,5,11,19,31,meio
 2007/08,22,Hajduk Kula,10,22,22,5,7,10,17,23,rebaixamento
@@ -5122,7 +5122,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,23,Čukarički,4,33,23,8,9,6,24,20,meio
 2007/08,23,Borac Čačak,5,32,23,8,8,7,20,20,meio
 2007/08,23,Smederevo,6,28,23,8,4,11,24,31,meio
-2007/08,23,Mladost Lučani,7,26,23,5,11,7,22,29,rebaixamento
+2007/08,23,Mladost Lučani,7,26,23,5,11,7,22,29,meio
 2007/08,23,Banat Zrenjanin,8,24,23,6,6,11,24,35,meio
 2007/08,23,OFK Beograd,9,24,23,6,6,11,19,31,meio
 2007/08,23,Hajduk Kula,10,22,23,5,7,11,18,27,rebaixamento
@@ -5134,7 +5134,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,24,Čukarički,4,34,24,8,10,6,25,21,meio
 2007/08,24,Borac Čačak,5,33,24,8,9,7,21,21,meio
 2007/08,24,Smederevo,6,31,24,9,4,11,26,32,meio
-2007/08,24,Mladost Lučani,7,27,24,5,12,7,24,31,rebaixamento
+2007/08,24,Mladost Lučani,7,27,24,5,12,7,24,31,meio
 2007/08,24,Banat Zrenjanin,8,25,24,6,7,11,26,37,meio
 2007/08,24,OFK Beograd,9,25,24,6,7,11,20,32,meio
 2007/08,24,Napredak Kruševac,10,24,24,6,6,12,15,29,rebaixamento
@@ -5146,7 +5146,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,25,Čukarički,4,34,25,8,10,7,25,22,meio
 2007/08,25,Borac Čačak,5,34,25,8,10,7,22,22,meio
 2007/08,25,Smederevo,6,32,25,9,5,11,27,33,meio
-2007/08,25,Mladost Lučani,7,30,25,6,12,7,27,32,rebaixamento
+2007/08,25,Mladost Lučani,7,30,25,6,12,7,27,32,meio
 2007/08,25,Hajduk Kula,8,26,25,6,8,11,20,28,meio
 2007/08,25,Banat Zrenjanin,9,26,25,6,8,11,27,38,meio
 2007/08,25,Napredak Kruševac,10,25,25,6,7,12,16,30,rebaixamento
@@ -5158,7 +5158,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,26,Čukarički,4,34,26,8,10,8,25,24,meio
 2007/08,26,Borac Čačak,5,34,26,8,10,8,22,23,meio
 2007/08,26,Smederevo,6,32,26,9,5,12,28,35,meio
-2007/08,26,Mladost Lučani,7,31,26,6,13,7,27,32,rebaixamento
+2007/08,26,Mladost Lučani,7,31,26,6,13,7,27,32,meio
 2007/08,26,Napredak Kruševac,8,28,26,7,7,12,18,30,meio
 2007/08,26,OFK Beograd,9,28,26,7,7,12,23,36,meio
 2007/08,26,Hajduk Kula,10,27,26,6,9,11,20,28,rebaixamento
@@ -5170,7 +5170,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,27,Čukarički,4,34,27,8,10,9,25,25,meio
 2007/08,27,Borac Čačak,5,34,27,8,10,9,22,25,meio
 2007/08,27,Smederevo,6,33,27,9,6,12,28,35,meio
-2007/08,27,Mladost Lučani,7,32,27,6,14,7,27,32,rebaixamento
+2007/08,27,Mladost Lučani,7,32,27,6,14,7,27,32,meio
 2007/08,27,OFK Beograd,8,31,27,8,7,12,25,37,meio
 2007/08,27,Napredak Kruševac,9,29,27,7,8,12,18,30,meio
 2007/08,27,Hajduk Kula,10,28,27,6,10,11,20,28,rebaixamento
@@ -5182,7 +5182,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,28,Čukarički,4,34,28,8,10,10,25,26,meio
 2007/08,28,Borac Čačak,5,34,28,8,10,10,22,30,meio
 2007/08,28,Smederevo,6,33,28,9,6,13,28,36,meio
-2007/08,28,Mladost Lučani,7,32,28,6,14,8,27,34,rebaixamento
+2007/08,28,Mladost Lučani,7,32,28,6,14,8,27,34,meio
 2007/08,28,Napredak Kruševac,8,32,28,8,8,12,19,30,meio
 2007/08,28,OFK Beograd,9,32,28,8,8,12,27,39,meio
 2007/08,28,Hajduk Kula,10,29,28,6,11,11,20,28,rebaixamento
@@ -5194,7 +5194,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,29,Borac Čačak,4,37,29,9,10,10,24,30,meio
 2007/08,29,Napredak Kruševac,5,35,29,9,8,12,23,30,meio
 2007/08,29,Čukarički,6,34,29,8,10,11,26,29,meio
-2007/08,29,OFK Beograd,7,33,29,8,9,12,28,40,rebaixamento
+2007/08,29,OFK Beograd,7,33,29,8,9,12,28,40,meio
 2007/08,29,Smederevo,8,33,29,9,6,14,28,37,meio
 2007/08,29,Mladost Lučani,9,32,29,6,14,9,27,35,meio
 2007/08,29,Hajduk Kula,10,30,29,6,12,11,21,29,rebaixamento
@@ -5206,7 +5206,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,30,Borac Čačak,4,40,30,10,10,10,26,31,meio
 2007/08,30,Napredak Kruševac,5,38,30,10,8,12,24,30,meio
 2007/08,30,Čukarički,6,34,30,8,10,12,27,31,meio
-2007/08,30,OFK Beograd,7,33,30,8,9,13,28,41,rebaixamento
+2007/08,30,OFK Beograd,7,33,30,8,9,13,28,41,meio
 2007/08,30,Hajduk Kula,8,33,30,7,12,11,22,29,meio
 2007/08,30,Smederevo,9,33,30,9,6,15,31,41,meio
 2007/08,30,Mladost Lučani,10,32,30,6,14,10,27,37,rebaixamento
@@ -5218,7 +5218,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,31,Borac Čačak,4,40,31,10,10,11,27,33,meio
 2007/08,31,Napredak Kruševac,5,38,31,10,8,13,24,32,meio
 2007/08,31,Čukarički,6,37,31,9,10,12,28,31,meio
-2007/08,31,Hajduk Kula,7,36,31,8,12,11,24,29,rebaixamento
+2007/08,31,Hajduk Kula,7,36,31,8,12,11,24,29,meio
 2007/08,31,Mladost Lučani,8,35,31,7,14,10,29,38,meio
 2007/08,31,OFK Beograd,9,33,31,8,9,14,29,44,meio
 2007/08,31,Smederevo,10,33,31,9,6,16,32,43,rebaixamento
@@ -5230,7 +5230,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,32,Borac Čačak,4,43,32,11,10,11,28,33,meio
 2007/08,32,Napredak Kruševac,5,41,32,11,8,13,25,32,meio
 2007/08,32,Čukarički,6,40,32,10,10,12,31,31,meio
-2007/08,32,Hajduk Kula,7,36,32,8,12,12,24,30,rebaixamento
+2007/08,32,Hajduk Kula,7,36,32,8,12,12,24,30,meio
 2007/08,32,Mladost Lučani,8,35,32,7,14,11,29,41,meio
 2007/08,32,OFK Beograd,9,33,32,8,9,15,29,45,meio
 2007/08,32,Smederevo,10,33,32,9,6,17,32,44,rebaixamento
@@ -5242,7 +5242,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2007/08,33,Borac Čačak,4,46,33,12,10,11,29,33,meio
 2007/08,33,Napredak Kruševac,5,41,33,11,8,14,25,33,meio
 2007/08,33,Čukarički,6,40,33,10,10,13,31,32,meio
-2007/08,33,Mladost Lučani,7,38,33,8,14,11,32,41,rebaixamento
+2007/08,33,Mladost Lučani,7,38,33,8,14,11,32,41,meio
 2007/08,33,Hajduk Kula,8,37,33,8,13,12,25,31,meio
 2007/08,33,OFK Beograd,9,36,33,9,9,15,31,45,meio
 2007/08,33,Smederevo,10,36,33,10,6,17,33,44,rebaixamento

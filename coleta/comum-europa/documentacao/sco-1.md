@@ -247,6 +247,7 @@ Registradas em `coleta/sco-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Temporadas em que as duas tabelas publicadas erram em clubes diferentes: o ogol fecha com uma delas em cada clube; conferir com uma terceira fonte (jornais da época, fitbastats.com, statto.com).
+- Parecer de 26/12/2026, item 2: o split da Premiership (desde 2000/01: depois da 33ª rodada, dois grupos de 6) é exceção declarada da trava de ordem (EXCECOES_ORDEM ('*', 6)). São os 35 casos de clubes do grupo de baixo com mais pontos que os de cima.
 
 ## 10. Arquivos
 

@@ -36,31 +36,31 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0015,Slavia Mozyr,Lovchev,70,,normal,RSSSF
 1997-0016,Torpedo Minsk,Volovik,10,,normal,RSSSF
 1997-0016,Torpedo Minsk,Dumenko,73,,normal,RSSSF
-1997-0017,Ataka Minsk,Ermakovich,35,,normal,RSSSF
-1997-0017,Naftan Novopolotsk,Kononov,41,,normal,RSSSF
-1997-0018,Belshina Bobruisk,Balashov,43,,normal,RSSSF
-1997-0018,Belshina Bobruisk,Khlebosolov,52,,normal,RSSSF
-1997-0018,Belshina Bobruisk,Kovalevich,55,,normal,RSSSF
-1997-0018,Dynamo Brest,Belash,41,,normal,RSSSF
-1997-0019,Dinamo Minsk,V.Makovskij,20,,normal,RSSSF
-1997-0019,Dinamo Minsk,V.Makovskij,87,,normal,RSSSF
-1997-0019,Dinamo Minsk,Lavrik,36,,penalti,RSSSF
-1997-0020,Dinamo-93 Minsk,Mayorov,5,,normal,RSSSF
-1997-0020,Dinamo-93 Minsk,Turchinovich,21,,penalti,RSSSF
-1997-0020,Dinamo-93 Minsk,Nikiforenko,80,,normal,RSSSF
-1997-0021,Kommunalnik Slonim,Bal',30,,normal,RSSSF
-1997-0021,Torpedo Mogilev,Bayda,64,,normal,RSSSF
-1997-0022,Slavia Mozyr,Kushnir,10,,normal,RSSSF
-1997-0022,Slavia Mozyr,Berishvili,13,,penalti,RSSSF
-1997-0022,Slavia Mozyr,Lovchev,41,,normal,RSSSF
-1997-0022,Slavia Mozyr,Golmak,55,,normal,RSSSF
-1997-0022,Slavia Mozyr,Golmak,81,,normal,RSSSF
-1997-0022,Slavia Mozyr,Denisyuk,85,,normal,RSSSF
-1997-0022,Torpedo Minsk,Sayenko,36,,normal,RSSSF
-1997-0023,Neman Grodno,Solodovnikov,20,,normal,RSSSF
-1997-0023,Neman Grodno,Yuyko,41,,normal,RSSSF
-1997-0023,Neman Grodno,Tzibul',74,,normal,RSSSF
-1997-0024,Vitebsk,Eremeyev,57,,normal,RSSSF
+1997-0017,Belshina Bobruisk,Balashov,43,,normal,RSSSF
+1997-0017,Belshina Bobruisk,Khlebosolov,52,,normal,RSSSF
+1997-0017,Belshina Bobruisk,Kovalevich,55,,normal,RSSSF
+1997-0017,Dynamo Brest,Belash,41,,normal,RSSSF
+1997-0018,Dinamo-93 Minsk,Mayorov,5,,normal,RSSSF
+1997-0018,Dinamo-93 Minsk,Turchinovich,21,,penalti,RSSSF
+1997-0018,Dinamo-93 Minsk,Nikiforenko,80,,normal,RSSSF
+1997-0019,Kommunalnik Slonim,Bal',30,,normal,RSSSF
+1997-0019,Torpedo Mogilev,Bayda,64,,normal,RSSSF
+1997-0020,Vitebsk,Eremeyev,57,,normal,RSSSF
+1997-0021,Ataka Minsk,Ermakovich,35,,normal,RSSSF
+1997-0021,Naftan Novopolotsk,Kononov,41,,normal,RSSSF
+1997-0022,Dinamo Minsk,V.Makovskij,20,,normal,RSSSF
+1997-0022,Dinamo Minsk,V.Makovskij,87,,normal,RSSSF
+1997-0022,Dinamo Minsk,Lavrik,36,,penalti,RSSSF
+1997-0023,Slavia Mozyr,Kushnir,10,,normal,RSSSF
+1997-0023,Slavia Mozyr,Berishvili,13,,penalti,RSSSF
+1997-0023,Slavia Mozyr,Lovchev,41,,normal,RSSSF
+1997-0023,Slavia Mozyr,Golmak,55,,normal,RSSSF
+1997-0023,Slavia Mozyr,Golmak,81,,normal,RSSSF
+1997-0023,Slavia Mozyr,Denisyuk,85,,normal,RSSSF
+1997-0023,Torpedo Minsk,Sayenko,36,,normal,RSSSF
+1997-0024,Neman Grodno,Solodovnikov,20,,normal,RSSSF
+1997-0024,Neman Grodno,Yuyko,41,,normal,RSSSF
+1997-0024,Neman Grodno,Tzibul',74,,normal,RSSSF
 1997-0026,Dinamo-93 Minsk,Savostikov,4,,normal,RSSSF
 1997-0026,Dinamo-93 Minsk,Turchinovich,18,,penalti,RSSSF
 1997-0027,Ataka Minsk,Shcherbin,68,,normal,RSSSF
@@ -123,45 +123,45 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0047,Dynamo Brest,Kirilko,88,,normal,RSSSF
 1997-0048,Dnepr Mogilev,Chayka,10,,normal,RSSSF
 1997-0048,Dnepr Mogilev,Kapov,84,,normal,RSSSF
-1997-0049,Dinamo-93 Minsk,Akulich,75,,normal,RSSSF
-1997-0050,Dnepr Mogilev,Boltrushevich,65,,penalti,RSSSF
-1997-0050,Slavia Mozyr,Sysoyev,18,,normal,RSSSF
-1997-0050,Slavia Mozyr,Berishvili,64,,normal,RSSSF
-1997-0051,Dynamo Brest,Gerasimuk,55,,penalti,RSSSF
-1997-0051,Dynamo Brest,Koval'chuk,56,,normal,RSSSF
-1997-0051,Transmash Mogilev,G.Karasyov,35,,normal,RSSSF
-1997-0051,Transmash Mogilev,G.Karasyov,78,,normal,RSSSF
-1997-0052,Molodechno,Demidchik,47,,normal,RSSSF
-1997-0052,Dinamo Minsk,V.Makovskij,58,,normal,RSSSF
-1997-0053,Naftan Novopolotsk,Stripeykis,50,,normal,RSSSF
-1997-0053,Belshina Bobruisk,Timofeev,34,,normal,RSSSF
-1997-0053,Belshina Bobruisk,Khlebosolov,63,,penalti,RSSSF
-1997-0054,Torpedo Mogilev,Kuz'minich,26,,normal,RSSSF
-1997-0055,Neman Grodno,Krivonos,9,,normal,RSSSF
-1997-0055,Neman Grodno,Solodovnikov,90,,normal,RSSSF
-1997-0057,Ataka Minsk,Shcherbin,62,,normal,RSSSF
-1997-0058,Belshina Bobruisk,Balashov,13,,normal,RSSSF
-1997-0058,Belshina Bobruisk,Putrash,18,,normal,RSSSF
-1997-0058,Belshina Bobruisk,Putrash,56,,normal,RSSSF
-1997-0058,Belshina Bobruisk,Khlebosolov,85,,normal,RSSSF
-1997-0058,Kommunalnik Slonim,Dym,23,,normal,RSSSF
-1997-0060,Dnepr Mogilev,Chayka,23,,normal,RSSSF
-1997-0060,Torpedo Minsk,Karasyov,62,,normal,RSSSF
-1997-0061,Dynamo Brest,Manchak,13,,normal,RSSSF
-1997-0061,Dynamo Brest,Koval'chuk,16,,normal,RSSSF
-1997-0061,Dynamo Brest,Grib,21,,normal,RSSSF
-1997-0061,Shakhtyor Soligorsk,Solomonov,31,,normal,RSSSF
-1997-0061,Shakhtyor Soligorsk,Solomonov,54,,normal,RSSSF
-1997-0062,Molodechno,Fedorovich,55,,normal,RSSSF
-1997-0062,Neman Grodno,Solodovnikov,87,,normal,RSSSF
-1997-0063,Naftan Novopolotsk,Stripeykis,22,,normal,RSSSF
-1997-0063,Naftan Novopolotsk,Stripeykis,90,,normal,RSSSF
-1997-0063,Naftan Novopolotsk,Tikhomirov,40,,normal,RSSSF
-1997-0063,Naftan Novopolotsk,Lyashenko,49,,normal,RSSSF
-1997-0063,Naftan Novopolotsk,Lyashenko,86,,normal,RSSSF
-1997-0063,Torpedo Mogilev,Kuz'menok,57,,normal,RSSSF
-1997-0064,Vitebsk,Malyavko,81,,normal,RSSSF
-1997-0064,Slavia Mozyr,Lovchev,36,,normal,RSSSF
+1997-0049,Neman Grodno,Krivonos,9,,normal,RSSSF
+1997-0049,Neman Grodno,Solodovnikov,90,,normal,RSSSF
+1997-0050,Dinamo-93 Minsk,Akulich,75,,normal,RSSSF
+1997-0051,Dnepr Mogilev,Boltrushevich,65,,penalti,RSSSF
+1997-0051,Slavia Mozyr,Sysoyev,18,,normal,RSSSF
+1997-0051,Slavia Mozyr,Berishvili,64,,normal,RSSSF
+1997-0052,Dynamo Brest,Gerasimuk,55,,penalti,RSSSF
+1997-0052,Dynamo Brest,Koval'chuk,56,,normal,RSSSF
+1997-0052,Transmash Mogilev,G.Karasyov,35,,normal,RSSSF
+1997-0052,Transmash Mogilev,G.Karasyov,78,,normal,RSSSF
+1997-0053,Molodechno,Demidchik,47,,normal,RSSSF
+1997-0053,Dinamo Minsk,V.Makovskij,58,,normal,RSSSF
+1997-0054,Naftan Novopolotsk,Stripeykis,50,,normal,RSSSF
+1997-0054,Belshina Bobruisk,Timofeev,34,,normal,RSSSF
+1997-0054,Belshina Bobruisk,Khlebosolov,63,,penalti,RSSSF
+1997-0055,Torpedo Mogilev,Kuz'minich,26,,normal,RSSSF
+1997-0057,Belshina Bobruisk,Balashov,13,,normal,RSSSF
+1997-0057,Belshina Bobruisk,Putrash,18,,normal,RSSSF
+1997-0057,Belshina Bobruisk,Putrash,56,,normal,RSSSF
+1997-0057,Belshina Bobruisk,Khlebosolov,85,,normal,RSSSF
+1997-0057,Kommunalnik Slonim,Dym,23,,normal,RSSSF
+1997-0059,Dnepr Mogilev,Chayka,23,,normal,RSSSF
+1997-0059,Torpedo Minsk,Karasyov,62,,normal,RSSSF
+1997-0060,Dynamo Brest,Manchak,13,,normal,RSSSF
+1997-0060,Dynamo Brest,Koval'chuk,16,,normal,RSSSF
+1997-0060,Dynamo Brest,Grib,21,,normal,RSSSF
+1997-0060,Shakhtyor Soligorsk,Solomonov,31,,normal,RSSSF
+1997-0060,Shakhtyor Soligorsk,Solomonov,54,,normal,RSSSF
+1997-0061,Molodechno,Fedorovich,55,,normal,RSSSF
+1997-0061,Neman Grodno,Solodovnikov,87,,normal,RSSSF
+1997-0062,Naftan Novopolotsk,Stripeykis,22,,normal,RSSSF
+1997-0062,Naftan Novopolotsk,Stripeykis,90,,normal,RSSSF
+1997-0062,Naftan Novopolotsk,Tikhomirov,40,,normal,RSSSF
+1997-0062,Naftan Novopolotsk,Lyashenko,49,,normal,RSSSF
+1997-0062,Naftan Novopolotsk,Lyashenko,86,,normal,RSSSF
+1997-0062,Torpedo Mogilev,Kuz'menok,57,,normal,RSSSF
+1997-0063,Vitebsk,Malyavko,81,,normal,RSSSF
+1997-0063,Slavia Mozyr,Lovchev,36,,normal,RSSSF
+1997-0064,Ataka Minsk,Shcherbin,62,,normal,RSSSF
 1997-0065,Belshina Bobruisk,Smirnykh,48,,normal,RSSSF
 1997-0065,Belshina Bobruisk,Khlebosolov,64,,penalti,RSSSF
 1997-0065,Dinamo-93 Minsk,Turchinovich,75,,normal,RSSSF
@@ -178,16 +178,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0067,Shakhtyor Soligorsk,Veraksa,9,,normal,RSSSF
 1997-0068,Neman Grodno,Tzybul',35,,normal,RSSSF
 1997-0068,Dnepr Mogilev,Kasyuk,30,,contra,RSSSF
-1997-0069,Slavia Mozyr,Berishvili,8,,normal,RSSSF
-1997-0069,Slavia Mozyr,Lovchev,34,,normal,RSSSF
-1997-0069,Slavia Mozyr,Kushnir,71,,normal,RSSSF
-1997-0069,Slavia Mozyr,Kapel'yan,82,,contra,RSSSF
-1997-0070,Torpedo Minsk,Yaromko,83,,normal,RSSSF
-1997-0070,Dynamo Brest,Klimov,7,,normal,RSSSF
-1997-0070,Dynamo Brest,Klimov,59,,normal,RSSSF
-1997-0070,Dynamo Brest,Gerasimuk,51,,penalti,RSSSF
-1997-0071,Torpedo Mogilev,Bayda,41,,normal,RSSSF
-1997-0071,Torpedo Mogilev,Kuz'menok,66,,normal,RSSSF
+1997-0069,Torpedo Minsk,Yaromko,83,,normal,RSSSF
+1997-0069,Dynamo Brest,Klimov,7,,normal,RSSSF
+1997-0069,Dynamo Brest,Klimov,59,,normal,RSSSF
+1997-0069,Dynamo Brest,Gerasimuk,51,,penalti,RSSSF
+1997-0070,Torpedo Mogilev,Bayda,41,,normal,RSSSF
+1997-0070,Torpedo Mogilev,Kuz'menok,66,,normal,RSSSF
+1997-0071,Slavia Mozyr,Berishvili,8,,normal,RSSSF
+1997-0071,Slavia Mozyr,Lovchev,34,,normal,RSSSF
+1997-0071,Slavia Mozyr,Kushnir,71,,normal,RSSSF
+1997-0071,Slavia Mozyr,Kapel'yan,82,,contra,RSSSF
 1997-0072,Naftan Novopolotsk,Stripeykis,86,,normal,RSSSF
 1997-0074,Kommunalnik Slonim,Kuznetzov,9,,normal,RSSSF
 1997-0074,Kommunalnik Slonim,Mikhalev,28,,normal,RSSSF
@@ -204,56 +204,56 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0077,Dinamo-93 Minsk,Turchinovich,53,,normal,RSSSF
 1997-0077,Dinamo-93 Minsk,Savostikov,56,,normal,RSSSF
 1997-0077,Dinamo-93 Minsk,Lukashenko,64,,normal,RSSSF
-1997-0079,Torpedo Mogilev,Migurskij,29,,penalti,RSSSF
-1997-0079,Ataka Minsk,Gavlush,2,,normal,RSSSF
-1997-0079,Ataka Minsk,Ermakovich,11,,normal,RSSSF
-1997-0079,Ataka Minsk,Ermakovich,53,,normal,RSSSF
-1997-0079,Ataka Minsk,Ermakovich,58,,normal,RSSSF
-1997-0079,Ataka Minsk,Tupitzkij,60,,normal,RSSSF
-1997-0079,Ataka Minsk,Tupitzkij,76,,normal,RSSSF
-1997-0079,Ataka Minsk,Kapel'yan,75,,normal,RSSSF
-1997-0080,Vitebsk,Naumov,42,,normal,RSSSF
-1997-0080,Vitebsk,Sivkov,74,,normal,RSSSF
-1997-0081,Dinamo Minsk,Dovnar,42,,normal,RSSSF
-1997-0081,Dinamo Minsk,V.Makovskij,48,,normal,RSSSF
-1997-0082,Dinamo-93 Minsk,Turchinovich,24,,normal,RSSSF
-1997-0082,Dinamo-93 Minsk,Turchinovich,64,,normal,RSSSF
-1997-0082,Dinamo-93 Minsk,Turchinovich,66,,normal,RSSSF
-1997-0082,Dinamo-93 Minsk,Skripchenko,82,,normal,RSSSF
-1997-0082,Dinamo-93 Minsk,Mayorov,89,,normal,RSSSF
-1997-0082,Kommunalnik Slonim,Dym,35,,penalti,RSSSF
-1997-0082,Kommunalnik Slonim,Tatarashvili,87,,normal,RSSSF
-1997-0083,Dnepr Mogilev,Solodukhin,7,,normal,RSSSF
-1997-0083,Dnepr Mogilev,Solodukhin,25,,normal,RSSSF
-1997-0083,Dnepr Mogilev,Kalachyov,81,,normal,RSSSF
-1997-0084,Dynamo Brest,Gerasimuk,39,,penalti,RSSSF
-1997-0084,Dynamo Brest,Belash,71,,normal,RSSSF
-1997-0085,Molodechno,Kozyak,25,,normal,RSSSF
-1997-0085,Molodechno,Lobanov,54,,normal,RSSSF
-1997-0086,Slavia Mozyr,Maleyev,76,,normal,RSSSF
-1997-0087,Shakhtyor Soligorsk,Kavalenya,51,,normal,RSSSF
-1997-0087,Torpedo Minsk,Dumenko,24,,normal,RSSSF
-1997-0088,Belshina Bobruisk,Kovalevich,5,,normal,RSSSF
-1997-0088,Belshina Bobruisk,Balashov,29,,normal,RSSSF
-1997-0088,Belshina Bobruisk,Balashov,75,,normal,RSSSF
-1997-0088,Belshina Bobruisk,Putrash,71,,normal,RSSSF
+1997-0078,Vitebsk,Naumov,42,,normal,RSSSF
+1997-0078,Vitebsk,Sivkov,74,,normal,RSSSF
+1997-0080,Torpedo Mogilev,Migurskij,29,,penalti,RSSSF
+1997-0080,Ataka Minsk,Gavlush,2,,normal,RSSSF
+1997-0080,Ataka Minsk,Ermakovich,11,,normal,RSSSF
+1997-0080,Ataka Minsk,Ermakovich,53,,normal,RSSSF
+1997-0080,Ataka Minsk,Ermakovich,58,,normal,RSSSF
+1997-0080,Ataka Minsk,Tupitzkij,60,,normal,RSSSF
+1997-0080,Ataka Minsk,Tupitzkij,76,,normal,RSSSF
+1997-0080,Ataka Minsk,Kapel'yan,75,,normal,RSSSF
+1997-0081,Dinamo-93 Minsk,Turchinovich,24,,normal,RSSSF
+1997-0081,Dinamo-93 Minsk,Turchinovich,64,,normal,RSSSF
+1997-0081,Dinamo-93 Minsk,Turchinovich,66,,normal,RSSSF
+1997-0081,Dinamo-93 Minsk,Skripchenko,82,,normal,RSSSF
+1997-0081,Dinamo-93 Minsk,Mayorov,89,,normal,RSSSF
+1997-0081,Kommunalnik Slonim,Dym,35,,penalti,RSSSF
+1997-0081,Kommunalnik Slonim,Tatarashvili,87,,normal,RSSSF
+1997-0082,Dnepr Mogilev,Solodukhin,7,,normal,RSSSF
+1997-0082,Dnepr Mogilev,Solodukhin,25,,normal,RSSSF
+1997-0082,Dnepr Mogilev,Kalachyov,81,,normal,RSSSF
+1997-0083,Dynamo Brest,Gerasimuk,39,,penalti,RSSSF
+1997-0083,Dynamo Brest,Belash,71,,normal,RSSSF
+1997-0084,Molodechno,Kozyak,25,,normal,RSSSF
+1997-0084,Molodechno,Lobanov,54,,normal,RSSSF
+1997-0085,Slavia Mozyr,Maleyev,76,,normal,RSSSF
+1997-0086,Shakhtyor Soligorsk,Kavalenya,51,,normal,RSSSF
+1997-0086,Torpedo Minsk,Dumenko,24,,normal,RSSSF
+1997-0087,Belshina Bobruisk,Kovalevich,5,,normal,RSSSF
+1997-0087,Belshina Bobruisk,Balashov,29,,normal,RSSSF
+1997-0087,Belshina Bobruisk,Balashov,75,,normal,RSSSF
+1997-0087,Belshina Bobruisk,Putrash,71,,normal,RSSSF
+1997-0088,Dinamo Minsk,Dovnar,42,,normal,RSSSF
+1997-0088,Dinamo Minsk,V.Makovskij,48,,normal,RSSSF
 1997-0089,Belshina Bobruisk,Putrash,35,,normal,RSSSF
 1997-0089,Belshina Bobruisk,Khlebosolov,49,,penalti,RSSSF
 1997-0089,Belshina Bobruisk,Balashov,54,,normal,RSSSF
 1997-0089,Molodechno,Kozyak,41,,normal,RSSSF
-1997-0090,Dinamo Minsk,Dovnar,23,,normal,RSSSF
-1997-0090,Dinamo Minsk,Podrez,41,,normal,RSSSF
-1997-0090,Dinamo Minsk,Lagodich,44,,normal,RSSSF
-1997-0090,Dnepr Mogilev,Solodukhin,28,,normal,RSSSF
-1997-0092,Kommunalnik Slonim,Tatarashvili,74,,normal,RSSSF
-1997-0092,Neman Grodno,Tzybul',47,,normal,RSSSF
-1997-0093,Slavia Mozyr,Lovchev,25,,normal,RSSSF
-1997-0093,Dynamo Brest,Grib,18,,normal,RSSSF
-1997-0094,Torpedo Minsk,Kamyshov,74,,normal,RSSSF
-1997-0094,Torpedo Minsk,Boyko,78,,normal,RSSSF
-1997-0095,Transmash Mogilev,Nikonchuk,53,,normal,RSSSF
-1997-0095,Transmash Mogilev,Lugovskoy,84,,normal,RSSSF
-1997-0096,Vitebsk,Naumov,64,,normal,RSSSF
+1997-0091,Kommunalnik Slonim,Tatarashvili,74,,normal,RSSSF
+1997-0091,Neman Grodno,Tzybul',47,,normal,RSSSF
+1997-0092,Slavia Mozyr,Lovchev,25,,normal,RSSSF
+1997-0092,Dynamo Brest,Grib,18,,normal,RSSSF
+1997-0093,Transmash Mogilev,Nikonchuk,53,,normal,RSSSF
+1997-0093,Transmash Mogilev,Lugovskoy,84,,normal,RSSSF
+1997-0094,Vitebsk,Naumov,64,,normal,RSSSF
+1997-0095,Dinamo Minsk,Dovnar,23,,normal,RSSSF
+1997-0095,Dinamo Minsk,Podrez,41,,normal,RSSSF
+1997-0095,Dinamo Minsk,Lagodich,44,,normal,RSSSF
+1997-0095,Dnepr Mogilev,Solodukhin,28,,normal,RSSSF
+1997-0096,Torpedo Minsk,Kamyshov,74,,normal,RSSSF
+1997-0096,Torpedo Minsk,Boyko,78,,normal,RSSSF
 1997-0097,Dynamo Brest,Grib,86,,normal,RSSSF
 1997-0097,Molodechno,Kozyak,35,,normal,RSSSF
 1997-0097,Molodechno,Kozyak,48,,normal,RSSSF
@@ -283,53 +283,53 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0104,Dinamo-93 Minsk,Turchinovich,10,,normal,RSSSF
 1997-0104,Dinamo-93 Minsk,Skripchenko,52,,normal,RSSSF
 1997-0104,Dinamo-93 Minsk,Akulich,80,,normal,RSSSF
-1997-0105,Ataka Minsk,Tupitzkij,27,,normal,RSSSF
-1997-0105,Ataka Minsk,Kozlovskij,88,,normal,RSSSF
-1997-0106,Belshina Bobruisk,Balashov,17,,normal,RSSSF
-1997-0107,Dinamo Minsk,Podrez,6,,normal,RSSSF
-1997-0107,Dinamo Minsk,Podrez,10,,normal,RSSSF
-1997-0107,Dinamo Minsk,Podrez,21,,normal,RSSSF
-1997-0107,Dinamo Minsk,V.Makovskij,15,,normal,RSSSF
-1997-0108,Dinamo-93 Minsk,Turchinovich,21,,normal,RSSSF
-1997-0108,Dinamo-93 Minsk,Turchinovich,59,,penalti,RSSSF
-1997-0108,Dinamo-93 Minsk,Vitalij Lesun,66,,normal,RSSSF
-1997-0108,Dinamo-93 Minsk,Vitalij Lesun,71,,normal,RSSSF
-1997-0108,Dinamo-93 Minsk,Vitalij Lesun,81,,normal,RSSSF
-1997-0108,Dinamo-93 Minsk,Klimovich,73,,normal,RSSSF
-1997-0108,Transmash Mogilev,Nikonchuk,24,,normal,RSSSF
-1997-0108,Transmash Mogilev,Nikonchuk,46,,normal,RSSSF
-1997-0108,Transmash Mogilev,Nikonchuk,56,,normal,RSSSF
-1997-0109,Dnepr Mogilev,Solodukhin,43,,normal,RSSSF
-1997-0109,Dnepr Mogilev,Solodukhin,68,,normal,RSSSF
-1997-0110,Molodechno,Krivitzkij,44,,normal,RSSSF
-1997-0110,Molodechno,Kozyak,46,,normal,RSSSF
-1997-0110,Molodechno,Lobanov,87,,normal,RSSSF
-1997-0110,Shakhtyor Soligorsk,Myasnikovich,12,,normal,RSSSF
-1997-0110,Shakhtyor Soligorsk,Veraksa,62,,normal,RSSSF
-1997-0111,Torpedo Minsk,Karasyov,4,,normal,RSSSF
+1997-0105,Dinamo-93 Minsk,Turchinovich,21,,normal,RSSSF
+1997-0105,Dinamo-93 Minsk,Turchinovich,59,,penalti,RSSSF
+1997-0105,Dinamo-93 Minsk,Vitalij Lesun,66,,normal,RSSSF
+1997-0105,Dinamo-93 Minsk,Vitalij Lesun,71,,normal,RSSSF
+1997-0105,Dinamo-93 Minsk,Vitalij Lesun,81,,normal,RSSSF
+1997-0105,Dinamo-93 Minsk,Klimovich,73,,normal,RSSSF
+1997-0105,Transmash Mogilev,Nikonchuk,24,,normal,RSSSF
+1997-0105,Transmash Mogilev,Nikonchuk,46,,normal,RSSSF
+1997-0105,Transmash Mogilev,Nikonchuk,56,,normal,RSSSF
+1997-0106,Ataka Minsk,Tupitzkij,27,,normal,RSSSF
+1997-0106,Ataka Minsk,Kozlovskij,88,,normal,RSSSF
+1997-0107,Belshina Bobruisk,Balashov,17,,normal,RSSSF
+1997-0108,Dnepr Mogilev,Solodukhin,43,,normal,RSSSF
+1997-0108,Dnepr Mogilev,Solodukhin,68,,normal,RSSSF
+1997-0109,Molodechno,Krivitzkij,44,,normal,RSSSF
+1997-0109,Molodechno,Kozyak,46,,normal,RSSSF
+1997-0109,Molodechno,Lobanov,87,,normal,RSSSF
+1997-0109,Shakhtyor Soligorsk,Myasnikovich,12,,normal,RSSSF
+1997-0109,Shakhtyor Soligorsk,Veraksa,62,,normal,RSSSF
+1997-0110,Torpedo Minsk,Karasyov,4,,normal,RSSSF
+1997-0112,Dinamo Minsk,Podrez,6,,normal,RSSSF
+1997-0112,Dinamo Minsk,Podrez,10,,normal,RSSSF
+1997-0112,Dinamo Minsk,Podrez,21,,normal,RSSSF
+1997-0112,Dinamo Minsk,V.Makovskij,15,,normal,RSSSF
 1997-0113,Dnepr Mogilev,Ogorodnik,46,,normal,RSSSF
 1997-0114,Belshina Bobruisk,Putrash,19,,normal,RSSSF
 1997-0114,Belshina Bobruisk,Borisik,78,,normal,RSSSF
 1997-0114,Torpedo Minsk,Volovik,62,,normal,RSSSF
-1997-0115,Dinamo Minsk,Dovnar,33,,normal,RSSSF
-1997-0115,Dinamo Minsk,Podrez,75,,normal,RSSSF
-1997-0115,Neman Grodno,Tarashchik,25,,normal,RSSSF
-1997-0116,Kommunalnik Slonim,Tatarashvili,64,,normal,RSSSF
-1997-0116,Kommunalnik Slonim,Tatarashvili,88,,normal,RSSSF
-1997-0116,Kommunalnik Slonim,Kuprikov,17,,normal,RSSSF
-1997-0116,Transmash Mogilev,Nikonchuk,77,,normal,RSSSF
-1997-0117,Naftan Novopolotsk,Lobanov,58,,normal,RSSSF
-1997-0117,Molodechno,Chernyshov,75,,penalti,RSSSF
-1997-0118,Dinamo-93 Minsk,Savostikov,18,,normal,RSSSF
-1997-0118,Dinamo-93 Minsk,Skripchenko,70,,penalti,RSSSF
-1997-0118,Dinamo-93 Minsk,Akulich,75,,normal,RSSSF
-1997-0118,Dinamo-93 Minsk,Akulich,85,,normal,RSSSF
-1997-0119,Slavia Mozyr,Polyakov,64,,normal,RSSSF
-1997-0119,Slavia Mozyr,Gorovoj,76,,normal,RSSSF
-1997-0120,Vitebsk,Dyatlov,8,,normal,RSSSF
-1997-0120,Vitebsk,Razumov,19,,normal,RSSSF
-1997-0120,Vitebsk,Naumov,29,,normal,RSSSF
-1997-0120,Vitebsk,Naumov,53,,penalti,RSSSF
+1997-0115,Kommunalnik Slonim,Tatarashvili,64,,normal,RSSSF
+1997-0115,Kommunalnik Slonim,Tatarashvili,88,,normal,RSSSF
+1997-0115,Kommunalnik Slonim,Kuprikov,17,,normal,RSSSF
+1997-0115,Transmash Mogilev,Nikonchuk,77,,normal,RSSSF
+1997-0116,Naftan Novopolotsk,Lobanov,58,,normal,RSSSF
+1997-0116,Molodechno,Chernyshov,75,,penalti,RSSSF
+1997-0117,Slavia Mozyr,Polyakov,64,,normal,RSSSF
+1997-0117,Slavia Mozyr,Gorovoj,76,,normal,RSSSF
+1997-0118,Vitebsk,Dyatlov,8,,normal,RSSSF
+1997-0118,Vitebsk,Razumov,19,,normal,RSSSF
+1997-0118,Vitebsk,Naumov,29,,normal,RSSSF
+1997-0118,Vitebsk,Naumov,53,,penalti,RSSSF
+1997-0119,Dinamo Minsk,Dovnar,33,,normal,RSSSF
+1997-0119,Dinamo Minsk,Podrez,75,,normal,RSSSF
+1997-0119,Neman Grodno,Tarashchik,25,,normal,RSSSF
+1997-0120,Dinamo-93 Minsk,Savostikov,18,,normal,RSSSF
+1997-0120,Dinamo-93 Minsk,Skripchenko,70,,penalti,RSSSF
+1997-0120,Dinamo-93 Minsk,Akulich,75,,normal,RSSSF
+1997-0120,Dinamo-93 Minsk,Akulich,85,,normal,RSSSF
 1997-0121,Dynamo Brest,Vasilyuk,10,,normal,RSSSF
 1997-0121,Dynamo Brest,Vasilyuk,54,,normal,RSSSF
 1997-0122,Belshina Bobruisk,Khlebosolov,20,,penalti,RSSSF
@@ -357,120 +357,120 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0128,Vitebsk,Sivkov,7,,normal,RSSSF
 1997-0128,Vitebsk,Razumov,17,,normal,RSSSF
 1997-0128,Vitebsk,Gormash,77,,normal,RSSSF
-1997-0129,Belshina Bobruisk,Khlebosolov,34,,penalti,RSSSF
-1997-0129,Belshina Bobruisk,I.Gradoboyev,51,,normal,RSSSF
-1997-0129,Belshina Bobruisk,Putrash,69,,normal,RSSSF
-1997-0129,Dnepr Mogilev,Shuneyko,35,,normal,RSSSF
-1997-0130,Dinamo Minsk,Lavrik,23,,normal,RSSSF
-1997-0130,Dinamo Minsk,V.Makovskij,24,,normal,RSSSF
-1997-0130,Dinamo Minsk,V.Makovskij,55,,normal,RSSSF
-1997-0131,Dinamo-93 Minsk,Lesun,58,,normal,RSSSF
-1997-0131,Dinamo-93 Minsk,Artamonov,61,,normal,RSSSF
-1997-0131,Dinamo-93 Minsk,Artamonov,73,,normal,RSSSF
-1997-0131,Dinamo-93 Minsk,Akulich,83,,normal,RSSSF
-1997-0131,Molodechno,Lobanov,28,,normal,RSSSF
-1997-0132,Kommunalnik Slonim,Nikitochkin,74,,normal,RSSSF
-1997-0132,Kommunalnik Slonim,Tatarashvili,87,,normal,RSSSF
-1997-0132,Ataka Minsk,Lisovskij,56,,normal,RSSSF
-1997-0133,Slavia Mozyr,Kushnir,61,,normal,RSSSF
-1997-0134,Torpedo Mogilev,Teplyakov,53,,normal,RSSSF
-1997-0134,Torpedo Mogilev,Teplyakov,62,,normal,RSSSF
-1997-0134,Torpedo Mogilev,Bayda,56,,penalti,RSSSF
-1997-0134,Torpedo Mogilev,Kuz'minich,86,,normal,RSSSF
+1997-0129,Dinamo-93 Minsk,Lesun,58,,normal,RSSSF
+1997-0129,Dinamo-93 Minsk,Artamonov,61,,normal,RSSSF
+1997-0129,Dinamo-93 Minsk,Artamonov,73,,normal,RSSSF
+1997-0129,Dinamo-93 Minsk,Akulich,83,,normal,RSSSF
+1997-0129,Molodechno,Lobanov,28,,normal,RSSSF
+1997-0130,Torpedo Mogilev,Teplyakov,53,,normal,RSSSF
+1997-0130,Torpedo Mogilev,Teplyakov,62,,normal,RSSSF
+1997-0130,Torpedo Mogilev,Bayda,56,,penalti,RSSSF
+1997-0130,Torpedo Mogilev,Kuz'minich,86,,normal,RSSSF
+1997-0131,Slavia Mozyr,Kushnir,61,,normal,RSSSF
+1997-0132,Belshina Bobruisk,Khlebosolov,34,,penalti,RSSSF
+1997-0132,Belshina Bobruisk,I.Gradoboyev,51,,normal,RSSSF
+1997-0132,Belshina Bobruisk,Putrash,69,,normal,RSSSF
+1997-0132,Dnepr Mogilev,Shuneyko,35,,normal,RSSSF
+1997-0133,Dinamo Minsk,Lavrik,23,,normal,RSSSF
+1997-0133,Dinamo Minsk,V.Makovskij,24,,normal,RSSSF
+1997-0133,Dinamo Minsk,V.Makovskij,55,,normal,RSSSF
+1997-0134,Kommunalnik Slonim,Nikitochkin,74,,normal,RSSSF
+1997-0134,Kommunalnik Slonim,Tatarashvili,87,,normal,RSSSF
+1997-0134,Ataka Minsk,Lisovskij,56,,normal,RSSSF
 1997-0135,Torpedo Minsk,Levitzkij,36,,normal,RSSSF
 1997-0135,Torpedo Minsk,Yaromko,63,,normal,RSSSF
 1997-0136,Naftan Novopolotsk,Gamanovich,37,,normal,RSSSF
 1997-0136,Naftan Novopolotsk,Stripeykis,60,,normal,RSSSF
-1997-0137,Dnepr Mogilev,Chayka,42,,normal,RSSSF
-1997-0137,Dnepr Mogilev,Solodukhin,75,,normal,RSSSF
-1997-0137,Dinamo-93 Minsk,Lesun,63,,normal,RSSSF
-1997-0138,Dynamo Brest,Razin,53,,normal,RSSSF
-1997-0138,Dynamo Brest,Vasilyuk,77,,normal,RSSSF
-1997-0138,Belshina Bobruisk,Khlebosolov,70,,penalti,RSSSF
-1997-0139,Molodechno,Sorokin,9,,normal,RSSSF
-1997-0139,Molodechno,Sorokin,20,,normal,RSSSF
-1997-0139,Molodechno,Lobanov,88,,normal,RSSSF
-1997-0139,Vitebsk,Razumov,84,,normal,RSSSF
-1997-0140,Naftan Novopolotsk,Stripeykis,12,,normal,RSSSF
-1997-0140,Naftan Novopolotsk,Tikhomirov,18,,normal,RSSSF
-1997-0140,Naftan Novopolotsk,Gamanovich,45,,penalti,RSSSF
-1997-0140,Naftan Novopolotsk,Gamanovich,89,,normal,RSSSF
-1997-0140,Naftan Novopolotsk,Tarakanov,77,,normal,RSSSF
-1997-0140,Naftan Novopolotsk,Shevchenko,78,,normal,RSSSF
-1997-0141,Neman Grodno,Solodovnikov,44,,normal,RSSSF
-1997-0141,Transmash Mogilev,Nikonchuk,3,,normal,RSSSF
-1997-0141,Transmash Mogilev,Volod'kin,52,,normal,RSSSF
-1997-0141,Transmash Mogilev,Kulish,54,,normal,RSSSF
-1997-0142,Dinamo Minsk,Volodenkov,11,,normal,RSSSF
-1997-0142,Dinamo Minsk,Volodenkov,62,,normal,RSSSF
-1997-0142,Dinamo Minsk,V.Makovskij,25,,normal,RSSSF
-1997-0142,Dinamo Minsk,Podrez,75,,normal,RSSSF
-1997-0143,Torpedo Minsk,Kirilko,13,,normal,RSSSF
-1997-0143,Torpedo Minsk,Levitzkij,36,,normal,RSSSF
-1997-0143,Torpedo Minsk,Volovik,69,,normal,RSSSF
-1997-0143,Torpedo Minsk,Volovik,89,,normal,RSSSF
-1997-0143,Torpedo Minsk,Yaromko,73,,normal,RSSSF
-1997-0144,Torpedo Mogilev,Bayda,23,,penalti,RSSSF
-1997-0144,Torpedo Mogilev,Teplyakov,66,,normal,RSSSF
-1997-0145,Ataka Minsk,Lisovskij,14,,normal,RSSSF
-1997-0145,Ataka Minsk,Lisovskij,83,,normal,RSSSF
-1997-0145,Ataka Minsk,Gavlush,38,,normal,RSSSF
-1997-0145,Molodechno,Lobanov,76,,normal,RSSSF
+1997-0137,Molodechno,Sorokin,9,,normal,RSSSF
+1997-0137,Molodechno,Sorokin,20,,normal,RSSSF
+1997-0137,Molodechno,Lobanov,88,,normal,RSSSF
+1997-0137,Vitebsk,Razumov,84,,normal,RSSSF
+1997-0138,Naftan Novopolotsk,Stripeykis,12,,normal,RSSSF
+1997-0138,Naftan Novopolotsk,Tikhomirov,18,,normal,RSSSF
+1997-0138,Naftan Novopolotsk,Gamanovich,45,,penalti,RSSSF
+1997-0138,Naftan Novopolotsk,Gamanovich,89,,normal,RSSSF
+1997-0138,Naftan Novopolotsk,Tarakanov,77,,normal,RSSSF
+1997-0138,Naftan Novopolotsk,Shevchenko,78,,normal,RSSSF
+1997-0139,Neman Grodno,Solodovnikov,44,,normal,RSSSF
+1997-0139,Transmash Mogilev,Nikonchuk,3,,normal,RSSSF
+1997-0139,Transmash Mogilev,Volod'kin,52,,normal,RSSSF
+1997-0139,Transmash Mogilev,Kulish,54,,normal,RSSSF
+1997-0140,Dinamo Minsk,Volodenkov,11,,normal,RSSSF
+1997-0140,Dinamo Minsk,Volodenkov,62,,normal,RSSSF
+1997-0140,Dinamo Minsk,V.Makovskij,25,,normal,RSSSF
+1997-0140,Dinamo Minsk,Podrez,75,,normal,RSSSF
+1997-0141,Torpedo Mogilev,Bayda,23,,penalti,RSSSF
+1997-0141,Torpedo Mogilev,Teplyakov,66,,normal,RSSSF
+1997-0142,Dnepr Mogilev,Chayka,42,,normal,RSSSF
+1997-0142,Dnepr Mogilev,Solodukhin,75,,normal,RSSSF
+1997-0142,Dinamo-93 Minsk,Lesun,63,,normal,RSSSF
+1997-0143,Dynamo Brest,Razin,53,,normal,RSSSF
+1997-0143,Dynamo Brest,Vasilyuk,77,,normal,RSSSF
+1997-0143,Belshina Bobruisk,Khlebosolov,70,,penalti,RSSSF
+1997-0144,Torpedo Minsk,Kirilko,13,,normal,RSSSF
+1997-0144,Torpedo Minsk,Levitzkij,36,,normal,RSSSF
+1997-0144,Torpedo Minsk,Volovik,69,,normal,RSSSF
+1997-0144,Torpedo Minsk,Volovik,89,,normal,RSSSF
+1997-0144,Torpedo Minsk,Yaromko,73,,normal,RSSSF
+1997-0145,Slavia Mozyr,Berishvili,22,,penalti,RSSSF
+1997-0145,Slavia Mozyr,Maleyev,26,,normal,RSSSF
+1997-0145,Slavia Mozyr,Denisyuk,49,,normal,RSSSF
+1997-0145,Slavia Mozyr,Esaiashvili,61,,normal,RSSSF
 1997-0146,Belshina Bobruisk,Balashov,60,,normal,RSSSF
 1997-0146,Shakhtyor Soligorsk,Myasnikovich,52,,normal,RSSSF
-1997-0148,Dinamo-93 Minsk,Artamonov,18,,normal,RSSSF
-1997-0148,Dynamo Brest,Vasilyuk,47,,normal,RSSSF
-1997-0149,Naftan Novopolotsk,Gamanovich,58,,normal,RSSSF
-1997-0150,Slavia Mozyr,Berishvili,22,,penalti,RSSSF
-1997-0150,Slavia Mozyr,Maleyev,26,,normal,RSSSF
-1997-0150,Slavia Mozyr,Denisyuk,49,,normal,RSSSF
-1997-0150,Slavia Mozyr,Esaiashvili,61,,normal,RSSSF
-1997-0151,Transmash Mogilev,Nikonchuk,31,,normal,RSSSF
-1997-0151,Transmash Mogilev,Nikonchuk,41,,normal,RSSSF
-1997-0151,Transmash Mogilev,Kulish,47,,normal,RSSSF
-1997-0151,Torpedo Mogilev,Kuz'menok,60,,normal,RSSSF
-1997-0151,Torpedo Mogilev,Kuz'menok,64,,normal,RSSSF
-1997-0152,Vitebsk,Gormash,8,,normal,RSSSF
-1997-0154,Dnepr Mogilev,Vol'skij,6,,normal,RSSSF
-1997-0154,Dnepr Mogilev,Solodukhin,9,,normal,RSSSF
-1997-0154,Dnepr Mogilev,Chayka,81,,normal,RSSSF
-1997-0154,Molodechno,Lobanov,32,,normal,RSSSF
+1997-0147,Dinamo-93 Minsk,Artamonov,18,,normal,RSSSF
+1997-0147,Dynamo Brest,Vasilyuk,47,,normal,RSSSF
+1997-0148,Naftan Novopolotsk,Gamanovich,58,,normal,RSSSF
+1997-0149,Transmash Mogilev,Nikonchuk,31,,normal,RSSSF
+1997-0149,Transmash Mogilev,Nikonchuk,41,,normal,RSSSF
+1997-0149,Transmash Mogilev,Kulish,47,,normal,RSSSF
+1997-0149,Torpedo Mogilev,Kuz'menok,60,,normal,RSSSF
+1997-0149,Torpedo Mogilev,Kuz'menok,64,,normal,RSSSF
+1997-0150,Vitebsk,Gormash,8,,normal,RSSSF
+1997-0151,Ataka Minsk,Lisovskij,14,,normal,RSSSF
+1997-0151,Ataka Minsk,Lisovskij,83,,normal,RSSSF
+1997-0151,Ataka Minsk,Gavlush,38,,normal,RSSSF
+1997-0151,Molodechno,Lobanov,76,,normal,RSSSF
+1997-0153,Dnepr Mogilev,Vol'skij,6,,normal,RSSSF
+1997-0153,Dnepr Mogilev,Solodukhin,9,,normal,RSSSF
+1997-0153,Dnepr Mogilev,Chayka,81,,normal,RSSSF
+1997-0153,Molodechno,Lobanov,32,,normal,RSSSF
 1997-0155,Dynamo Brest,Vasilyuk,64,,normal,RSSSF
 1997-0155,Dynamo Brest,Gerasimuk,66,,normal,RSSSF
 1997-0156,Kommunalnik Slonim,Dym,9,,normal,RSSSF
 1997-0157,Shakhtyor Soligorsk,Krot,43,,normal,RSSSF
 1997-0158,Vitebsk,Razumov,29,,normal,RSSSF
-1997-0159,Torpedo Mogilev,Maksimenko,17,,normal,RSSSF
-1997-0159,Torpedo Mogilev,Teplyakov,54,,normal,RSSSF
-1997-0159,Torpedo Mogilev,Gorbachyov,63,,normal,RSSSF
-1997-0159,Belshina Bobruisk,Khlebosolov,6,,normal,RSSSF
-1997-0159,Belshina Bobruisk,Khlebosolov,26,,normal,RSSSF
-1997-0159,Belshina Bobruisk,Smirnykh,70,,normal,RSSSF
-1997-0159,Belshina Bobruisk,Smirnykh,72,,normal,RSSSF
-1997-0160,Transmash Mogilev,Nikonchuk,16,,penalti,RSSSF
-1997-0160,Dinamo Minsk,V.Makovskij,29,,normal,RSSSF
+1997-0159,Transmash Mogilev,Nikonchuk,16,,penalti,RSSSF
+1997-0159,Dinamo Minsk,V.Makovskij,29,,normal,RSSSF
+1997-0160,Torpedo Mogilev,Maksimenko,17,,normal,RSSSF
+1997-0160,Torpedo Mogilev,Teplyakov,54,,normal,RSSSF
+1997-0160,Torpedo Mogilev,Gorbachyov,63,,normal,RSSSF
+1997-0160,Belshina Bobruisk,Khlebosolov,6,,normal,RSSSF
+1997-0160,Belshina Bobruisk,Khlebosolov,26,,normal,RSSSF
+1997-0160,Belshina Bobruisk,Smirnykh,70,,normal,RSSSF
+1997-0160,Belshina Bobruisk,Smirnykh,72,,normal,RSSSF
 1997-0161,Belshina Bobruisk,Khripach,26,,normal,RSSSF
 1997-0161,Belshina Bobruisk,Balashov,67,,normal,RSSSF
 1997-0161,Belshina Bobruisk,Khlebosolov,76,,normal,RSSSF
 1997-0162,Dnepr Mogilev,Chayka,37,,normal,RSSSF
 1997-0162,Dnepr Mogilev,Lukashov,90,,normal,RSSSF
-1997-0164,Slavia Mozyr,Kushnir,36,,normal,RSSSF
-1997-0164,Slavia Mozyr,Denisyuk,51,,normal,RSSSF
-1997-0165,Naftan Novopolotsk,Shevchenko,51,,normal,RSSSF
-1997-0165,Naftan Novopolotsk,Gamanovich,73,,normal,RSSSF
-1997-0165,Dinamo Minsk,Lavrik,41,,normal,RSSSF
-1997-0165,Dinamo Minsk,Zhuravel',57,,normal,RSSSF
-1997-0165,Dinamo Minsk,Dovnar,69,,normal,RSSSF
-1997-0166,Shakhtyor Soligorsk,Krot,48,,normal,RSSSF
-1997-0166,Neman Grodno,Mazurchik,2,,normal,RSSSF
-1997-0166,Neman Grodno,Puzyna,89,,normal,RSSSF
-1997-0167,Torpedo Minsk,Levitzkij,15,,normal,RSSSF
-1997-0167,Torpedo Minsk,Levitzkij,86,,penalti,RSSSF
-1997-0167,Torpedo Minsk,Levitzkij,90,,normal,RSSSF
-1997-0167,Torpedo Minsk,Yaromko,22,,normal,RSSSF
-1997-0167,Torpedo Minsk,Gol'mak,47,,normal,RSSSF
-1997-0167,Kommunalnik Slonim,Gol'mak,11,,contra,RSSSF
-1997-0167,Kommunalnik Slonim,A.Degil',72,,normal,RSSSF
+1997-0163,Slavia Mozyr,Kushnir,36,,normal,RSSSF
+1997-0163,Slavia Mozyr,Denisyuk,51,,normal,RSSSF
+1997-0164,Naftan Novopolotsk,Shevchenko,51,,normal,RSSSF
+1997-0164,Naftan Novopolotsk,Gamanovich,73,,normal,RSSSF
+1997-0164,Dinamo Minsk,Lavrik,41,,normal,RSSSF
+1997-0164,Dinamo Minsk,Zhuravel',57,,normal,RSSSF
+1997-0164,Dinamo Minsk,Dovnar,69,,normal,RSSSF
+1997-0165,Shakhtyor Soligorsk,Krot,48,,normal,RSSSF
+1997-0165,Neman Grodno,Mazurchik,2,,normal,RSSSF
+1997-0165,Neman Grodno,Puzyna,89,,normal,RSSSF
+1997-0166,Torpedo Minsk,Levitzkij,15,,normal,RSSSF
+1997-0166,Torpedo Minsk,Levitzkij,86,,penalti,RSSSF
+1997-0166,Torpedo Minsk,Levitzkij,90,,normal,RSSSF
+1997-0166,Torpedo Minsk,Yaromko,22,,normal,RSSSF
+1997-0166,Torpedo Minsk,Gol'mak,47,,normal,RSSSF
+1997-0166,Kommunalnik Slonim,Gol'mak,11,,contra,RSSSF
+1997-0166,Kommunalnik Slonim,A.Degil',72,,normal,RSSSF
 1997-0169,Belshina Bobruisk,Putrash,35,,normal,RSSSF
 1997-0169,Belshina Bobruisk,Balashov,49,,normal,RSSSF
 1997-0169,Belshina Bobruisk,Derban,60,,normal,RSSSF
@@ -486,65 +486,65 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0172,Vitebsk,Naumov,71,,normal,RSSSF
 1997-0173,Neman Grodno,Tzybul',46,,normal,RSSSF
 1997-0173,Neman Grodno,Tzybul',90,,normal,RSSSF
-1997-0174,Torpedo Mogilev,Kutzenko,74,,normal,RSSSF
-1997-0175,Transmash Mogilev,Kozlov,11,,normal,RSSSF
-1997-0175,Transmash Mogilev,Kozlov,39,,normal,RSSSF
-1997-0175,Transmash Mogilev,Kulish,19,,normal,RSSSF
-1997-0175,Transmash Mogilev,Skorobogat'ko,84,,normal,RSSSF
-1997-0175,Dynamo Brest,Vasilyuk,90,,normal,RSSSF
+1997-0174,Transmash Mogilev,Kozlov,11,,normal,RSSSF
+1997-0174,Transmash Mogilev,Kozlov,39,,normal,RSSSF
+1997-0174,Transmash Mogilev,Kulish,19,,normal,RSSSF
+1997-0174,Transmash Mogilev,Skorobogat'ko,84,,normal,RSSSF
+1997-0174,Dynamo Brest,Vasilyuk,90,,normal,RSSSF
+1997-0175,Torpedo Mogilev,Kutzenko,74,,normal,RSSSF
 1997-0176,Dnepr Mogilev,Ogorodnik,80,,normal,RSSSF
 1997-0177,Dinamo Minsk,Dovgulevetz,22,,normal,RSSSF
 1997-0177,Dinamo Minsk,Makarenko,43,,normal,RSSSF
 1997-0177,Dinamo Minsk,Podrez,87,,normal,RSSSF
 1997-0177,Dinamo-93 Minsk,Turchinovich,8,,normal,RSSSF
 1997-0178,Neman Grodno,Tzybul',90,,normal,RSSSF
-1997-0179,Shakhtyor Soligorsk,Kavalenya,3,,normal,RSSSF
-1997-0179,Shakhtyor Soligorsk,Kavalenya,67,,normal,RSSSF
-1997-0179,Shakhtyor Soligorsk,Lyubchuk,53,,normal,RSSSF
-1997-0180,Vitebsk,Demenkovetz,58,,normal,RSSSF
-1997-0181,Torpedo Minsk,Kamyshov,2,,normal,RSSSF
-1997-0181,Torpedo Minsk,Yaromko,14,,normal,RSSSF
-1997-0181,Torpedo Minsk,Yaromko,17,,normal,RSSSF
-1997-0181,Torpedo Minsk,Yaromko,69,,normal,RSSSF
-1997-0181,Dnepr Mogilev,Ogorodnik,23,,normal,RSSSF
-1997-0181,Dnepr Mogilev,Boltrushevich,37,,normal,RSSSF
-1997-0181,Dnepr Mogilev,Chayka,71,,normal,RSSSF
-1997-0183,Transmash Mogilev,Kulish,1,,normal,RSSSF
-1997-0183,Transmash Mogilev,Kozlov,89,,normal,RSSSF
-1997-0183,Ataka Minsk,Pankovetz,38,,normal,RSSSF
+1997-0179,Torpedo Minsk,Kamyshov,2,,normal,RSSSF
+1997-0179,Torpedo Minsk,Yaromko,14,,normal,RSSSF
+1997-0179,Torpedo Minsk,Yaromko,17,,normal,RSSSF
+1997-0179,Torpedo Minsk,Yaromko,69,,normal,RSSSF
+1997-0179,Dnepr Mogilev,Ogorodnik,23,,normal,RSSSF
+1997-0179,Dnepr Mogilev,Boltrushevich,37,,normal,RSSSF
+1997-0179,Dnepr Mogilev,Chayka,71,,normal,RSSSF
+1997-0180,Transmash Mogilev,Kulish,1,,normal,RSSSF
+1997-0180,Transmash Mogilev,Kozlov,89,,normal,RSSSF
+1997-0180,Ataka Minsk,Pankovetz,38,,normal,RSSSF
+1997-0181,Vitebsk,Demenkovetz,58,,normal,RSSSF
+1997-0182,Shakhtyor Soligorsk,Kavalenya,3,,normal,RSSSF
+1997-0182,Shakhtyor Soligorsk,Kavalenya,67,,normal,RSSSF
+1997-0182,Shakhtyor Soligorsk,Lyubchuk,53,,normal,RSSSF
 1997-0184,Kommunalnik Slonim,Savitzkij,80,,normal,RSSSF
 1997-0186,Belshina Bobruisk,Putrash,15,,normal,RSSSF
 1997-0186,Belshina Bobruisk,E.Gradoboyev,43,,normal,RSSSF
-1997-0187,Dynamo Brest,Vasilyuk,63,,normal,RSSSF
-1997-0187,Torpedo Minsk,Karasyov,34,,normal,RSSSF
-1997-0188,Molodechno,Lobanov,37,,normal,RSSSF
-1997-0189,Naftan Novopolotsk,Gamanovich,10,,normal,RSSSF
-1997-0189,Naftan Novopolotsk,Chernyshov,40,,normal,RSSSF
-1997-0189,Transmash Mogilev,Kozlov,26,,normal,RSSSF
-1997-0189,Transmash Mogilev,Skorobogat'ko,44,,normal,RSSSF
-1997-0190,Shakhtyor Soligorsk,Zhuravskij,2,,normal,RSSSF
-1997-0191,Vitebsk,Voropayev,58,,normal,RSSSF
-1997-0191,Dinamo Minsk,Podrez,17,,normal,RSSSF
-1997-0191,Dinamo Minsk,Malyavko,69,,contra,RSSSF
+1997-0187,Vitebsk,Voropayev,58,,normal,RSSSF
+1997-0187,Dinamo Minsk,Podrez,17,,normal,RSSSF
+1997-0187,Dinamo Minsk,Malyavko,69,,contra,RSSSF
+1997-0188,Naftan Novopolotsk,Gamanovich,10,,normal,RSSSF
+1997-0188,Naftan Novopolotsk,Chernyshov,40,,normal,RSSSF
+1997-0188,Transmash Mogilev,Kozlov,26,,normal,RSSSF
+1997-0188,Transmash Mogilev,Skorobogat'ko,44,,normal,RSSSF
+1997-0189,Dynamo Brest,Vasilyuk,63,,normal,RSSSF
+1997-0189,Torpedo Minsk,Karasyov,34,,normal,RSSSF
+1997-0190,Molodechno,Lobanov,37,,normal,RSSSF
+1997-0191,Shakhtyor Soligorsk,Zhuravskij,2,,normal,RSSSF
 1997-0192,Dnepr Mogilev,Ogorodnik,55,,normal,RSSSF
 1997-0192,Neman Grodno,Boriseyko,49,,normal,RSSSF
-1997-0194,Belshina Bobruisk,Borisik,71,,normal,RSSSF
-1997-0194,Dinamo Minsk,Zhuravel',4,,normal,RSSSF
-1997-0194,Dinamo Minsk,Osipovich,87,,normal,RSSSF
-1997-0195,Slavia Mozyr,Polyakov,57,,normal,RSSSF
-1997-0197,Dynamo Brest,Savchuk,2,,normal,RSSSF
-1997-0197,Dynamo Brest,Prokopyuk,38,,normal,RSSSF
-1997-0197,Dynamo Brest,Grib,44,,normal,RSSSF
-1997-0197,Dynamo Brest,Vasilyuk,72,,normal,RSSSF
-1997-0197,Dynamo Brest,Vasilyuk,82,,normal,RSSSF
-1997-0197,Kommunalnik Slonim,Tatarashvili,29,,penalti,RSSSF
-1997-0197,Kommunalnik Slonim,Bal',58,,normal,RSSSF
-1997-0197,Kommunalnik Slonim,Vrublevskij,83,,normal,RSSSF
-1997-0199,Naftan Novopolotsk,Kononov,42,,normal,RSSSF
-1997-0199,Neman Grodno,Mazurchik,55,,normal,RSSSF
-1997-0200,Vitebsk,Gormash,19,,normal,RSSSF
-1997-0200,Vitebsk,Kulanin,45,,penalti,RSSSF
-1997-0200,Vitebsk,Razumov,58,,normal,RSSSF
+1997-0194,Slavia Mozyr,Polyakov,57,,normal,RSSSF
+1997-0196,Dynamo Brest,Savchuk,2,,normal,RSSSF
+1997-0196,Dynamo Brest,Prokopyuk,38,,normal,RSSSF
+1997-0196,Dynamo Brest,Grib,44,,normal,RSSSF
+1997-0196,Dynamo Brest,Vasilyuk,72,,normal,RSSSF
+1997-0196,Dynamo Brest,Vasilyuk,82,,normal,RSSSF
+1997-0196,Kommunalnik Slonim,Tatarashvili,29,,penalti,RSSSF
+1997-0196,Kommunalnik Slonim,Bal',58,,normal,RSSSF
+1997-0196,Kommunalnik Slonim,Vrublevskij,83,,normal,RSSSF
+1997-0198,Naftan Novopolotsk,Kononov,42,,normal,RSSSF
+1997-0198,Neman Grodno,Mazurchik,55,,normal,RSSSF
+1997-0199,Vitebsk,Gormash,19,,normal,RSSSF
+1997-0199,Vitebsk,Kulanin,45,,penalti,RSSSF
+1997-0199,Vitebsk,Razumov,58,,normal,RSSSF
+1997-0200,Belshina Bobruisk,Borisik,71,,normal,RSSSF
+1997-0200,Dinamo Minsk,Zhuravel',4,,normal,RSSSF
+1997-0200,Dinamo Minsk,Osipovich,87,,normal,RSSSF
 1997-0201,Belshina Bobruisk,I.Gradoboyev,80,,normal,RSSSF
 1997-0201,Vitebsk,Demenkovetz,18,,normal,RSSSF
 1997-0201,Vitebsk,Eremeyev,25,,normal,RSSSF
@@ -560,9 +560,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0204,Neman Grodno,Drachilovskij,83,,normal,RSSSF
 1997-0204,Dynamo Brest,Vasilyuk,52,,normal,RSSSF
 1997-0205,Naftan Novopolotsk,Tarakanov,26,,normal,RSSSF
-1997-0206,Torpedo Minsk,Pavlyukovich,37,,normal,RSSSF
-1997-0206,Shakhtyor Soligorsk,Komkov,80,,normal,RSSSF
-1997-0206,Shakhtyor Soligorsk,Krot,88,,penalti,RSSSF
+1997-0207,Torpedo Minsk,Pavlyukovich,37,,normal,RSSSF
+1997-0207,Shakhtyor Soligorsk,Komkov,80,,normal,RSSSF
+1997-0207,Shakhtyor Soligorsk,Krot,88,,penalti,RSSSF
 1997-0208,Transmash Mogilev,Mozolovskij,13,,normal,RSSSF
 1997-0209,Ataka Minsk,Gavlush,13,,normal,RSSSF
 1997-0209,Ataka Minsk,Doroshkevich,61,,normal,RSSSF
@@ -575,35 +575,35 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1997-0211,Dynamo Brest,Savchuk,29,,normal,RSSSF
 1997-0211,Dynamo Brest,Sosnitzkij,31,,penalti,RSSSF
 1997-0211,Slavia Mozyr,Kukar,39,,normal,RSSSF
-1997-0212,Molodechno,Lesun,76,,normal,RSSSF
-1997-0212,Belshina Bobruisk,Kovalevich,11,,normal,RSSSF
-1997-0213,Naftan Novopolotsk,Stripeykis,40,,normal,RSSSF
-1997-0214,Neman Grodno,Kasyuk,69,,normal,RSSSF
+1997-0212,Naftan Novopolotsk,Stripeykis,40,,normal,RSSSF
+1997-0213,Neman Grodno,Kasyuk,69,,normal,RSSSF
+1997-0214,Molodechno,Lesun,76,,normal,RSSSF
+1997-0214,Belshina Bobruisk,Kovalevich,11,,normal,RSSSF
 1997-0215,Shakhtyor Soligorsk,Lukin,68,,normal,RSSSF
 1997-0216,Torpedo Minsk,Galukhin,55,,normal,RSSSF
 1997-0216,Torpedo Minsk,Volovik,73,,normal,RSSSF
 1997-0216,Torpedo Minsk,Volovik,86,,normal,RSSSF
 1997-0216,Torpedo Mogilev,Kuz'menok,86,,normal,RSSSF
-1997-0217,Ataka Minsk,Doroshkevich,36,,normal,RSSSF
-1997-0217,Torpedo Minsk,Pavlyukovich,63,,normal,RSSSF
-1997-0217,Torpedo Minsk,Pavlyukovich,71,,normal,RSSSF
-1997-0218,Belshina Bobruisk,Khlebosolov,45,,penalti,RSSSF
-1997-0219,Dinamo Minsk,V.Makovskij,42,,normal,RSSSF
-1997-0219,Dinamo Minsk,Koval'chuk,51,,normal,RSSSF
-1997-0221,Dnepr Mogilev,Ogorodnik,75,,normal,RSSSF
-1997-0222,Molodechno,Lobanov,71,,normal,RSSSF
-1997-0222,Dynamo Brest,Vasil'ev,74,,normal,RSSSF
-1997-0222,Dynamo Brest,Vasilyuk,76,,normal,RSSSF
-1997-0222,Dynamo Brest,Vasilyuk,88,,normal,RSSSF
-1997-0223,Naftan Novopolotsk,Kononov,5,,normal,RSSSF
-1997-0223,Naftan Novopolotsk,Stripeykis,73,,normal,RSSSF
-1997-0223,Shakhtyor Soligorsk,Lukin,19,,normal,RSSSF
-1997-0223,Shakhtyor Soligorsk,Lukin,40,,normal,RSSSF
-1997-0223,Shakhtyor Soligorsk,Kavalenya,44,,normal,RSSSF
-1997-0224,Vitebsk,Konoplyov,7,,penalti,RSSSF
-1997-0224,Vitebsk,Eremeyev,32,,normal,RSSSF
-1997-0224,Vitebsk,Demenkovetz,71,,normal,RSSSF
-1997-0224,Vitebsk,Naumov,82,,normal,RSSSF
+1997-0217,Dinamo Minsk,V.Makovskij,42,,normal,RSSSF
+1997-0217,Dinamo Minsk,Koval'chuk,51,,normal,RSSSF
+1997-0218,Dnepr Mogilev,Ogorodnik,75,,normal,RSSSF
+1997-0219,Naftan Novopolotsk,Kononov,5,,normal,RSSSF
+1997-0219,Naftan Novopolotsk,Stripeykis,73,,normal,RSSSF
+1997-0219,Shakhtyor Soligorsk,Lukin,19,,normal,RSSSF
+1997-0219,Shakhtyor Soligorsk,Lukin,40,,normal,RSSSF
+1997-0219,Shakhtyor Soligorsk,Kavalenya,44,,normal,RSSSF
+1997-0220,Vitebsk,Konoplyov,7,,penalti,RSSSF
+1997-0220,Vitebsk,Eremeyev,32,,normal,RSSSF
+1997-0220,Vitebsk,Demenkovetz,71,,normal,RSSSF
+1997-0220,Vitebsk,Naumov,82,,normal,RSSSF
+1997-0221,Ataka Minsk,Doroshkevich,36,,normal,RSSSF
+1997-0221,Torpedo Minsk,Pavlyukovich,63,,normal,RSSSF
+1997-0221,Torpedo Minsk,Pavlyukovich,71,,normal,RSSSF
+1997-0222,Belshina Bobruisk,Khlebosolov,45,,penalti,RSSSF
+1997-0224,Molodechno,Lobanov,71,,normal,RSSSF
+1997-0224,Dynamo Brest,Vasil'ev,74,,normal,RSSSF
+1997-0224,Dynamo Brest,Vasilyuk,76,,normal,RSSSF
+1997-0224,Dynamo Brest,Vasilyuk,88,,normal,RSSSF
 1997-0225,Dnepr Mogilev,Solodukhin,29,,normal,RSSSF
 1997-0226,Kommunalnik Slonim,Pashkevich,15,,normal,RSSSF
 1997-0226,Kommunalnik Slonim,Tatarashvili,83,,normal,RSSSF
@@ -4441,14 +4441,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0057,Shakhtyor Soligorsk,Alyaksandr Klimenka,49,,normal,RSSSF
 2005-0057,Shakhtyor Soligorsk,Artsyom Hancharyk,83,,normal,RSSSF
 2005-0057,Shakhtyor Soligorsk,Artsyom Hancharyk,86,,normal,RSSSF
-2005-0058,Neman Grodno,Andrei Lyasyuk,77,,normal,RSSSF
-2005-0059,Gomel,Dzmitry Dzenisyuk,80,,normal,RSSSF
-2005-0060,Darida Minsk Raion,Karen Muradyan,23,,normal,RSSSF
-2005-0060,Darida Minsk Raion,Karen Muradyan,54,,normal,RSSSF
-2005-0060,Darida Minsk Raion,Jonas Petrauskas,73,,normal,RSSSF
-2005-0060,Darida Minsk Raion,Aleh Kuzmyanok,81,,normal,RSSSF
-2005-0060,Dnepr Mogilev,Vasyl Baranov,68,,normal,RSSSF
-2005-0061,Dynamo Brest,Viktar Sokal,3,,normal,RSSSF
+2005-0058,Gomel,Dzmitry Dzenisyuk,80,,normal,RSSSF
+2005-0059,Darida Minsk Raion,Karen Muradyan,23,,normal,RSSSF
+2005-0059,Darida Minsk Raion,Karen Muradyan,54,,normal,RSSSF
+2005-0059,Darida Minsk Raion,Jonas Petrauskas,73,,normal,RSSSF
+2005-0059,Darida Minsk Raion,Aleh Kuzmyanok,81,,normal,RSSSF
+2005-0059,Dnepr Mogilev,Vasyl Baranov,68,,normal,RSSSF
+2005-0060,Dynamo Brest,Viktar Sokal,3,,normal,RSSSF
+2005-0061,Neman Grodno,Andrei Lyasyuk,77,,normal,RSSSF
 2005-0062,SKVICh Minsk,Simon-Pierre Atangana,78,,normal,RSSSF
 2005-0062,SKVICh Minsk,Simon-Pierre Atangana,87,,normal,RSSSF
 2005-0062,SKVICh Minsk,Simon-Pierre Atangana,89,,normal,RSSSF
@@ -4471,19 +4471,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0067,Partizan Minsk,Hamlet Mkhitaryan,34,,normal,RSSSF
 2005-0067,Partizan Minsk,Alyaksandr Stashchanyuk,66,,normal,RSSSF
 2005-0067,Darida Minsk Raion,Alyaksandr Tsyarentsyeu,87,,normal,RSSSF
-2005-0068,Shakhtyor Soligorsk,Syarhei Nikifarenka,4,,normal,RSSSF
-2005-0068,Shakhtyor Soligorsk,Alyaksandr Yurevich,23,,normal,RSSSF
-2005-0068,Shakhtyor Soligorsk,Alyaksei Syalitski,61,,contra,RSSSF
-2005-0068,SKA-1938 Minsk,Vital Shapyatouski,57,,normal,RSSSF
-2005-0069,Slavia Mozyr,Stanislau Karatkevich,57,,penalti,RSSSF
-2005-0069,Dynamo Brest,Vadzim Boika,25,,normal,RSSSF
-2005-0069,Dynamo Brest,Maksim Sukhaveyeu,35,,normal,RSSSF
-2005-0069,Dynamo Brest,Viktar Sokal,85,,penalti,RSSSF
-2005-0070,SKVICh Minsk,Mikalai Shvydakou,18,,normal,RSSSF
-2005-0070,SKVICh Minsk,Andrei Kukharonak,70,,normal,RSSSF
-2005-0070,SKVICh Minsk,Syarhei Kryvets,73,,normal,RSSSF
-2005-0070,SKVICh Minsk,Simon-Pierre Atangana,86,,normal,RSSSF
-2005-0070,Neman Grodno,Aleh Kirenya,90,1,normal,RSSSF
+2005-0068,SKVICh Minsk,Mikalai Shvydakou,18,,normal,RSSSF
+2005-0068,SKVICh Minsk,Andrei Kukharonak,70,,normal,RSSSF
+2005-0068,SKVICh Minsk,Syarhei Kryvets,73,,normal,RSSSF
+2005-0068,SKVICh Minsk,Simon-Pierre Atangana,86,,normal,RSSSF
+2005-0068,Neman Grodno,Aleh Kirenya,90,1,normal,RSSSF
+2005-0069,Shakhtyor Soligorsk,Syarhei Nikifarenka,4,,normal,RSSSF
+2005-0069,Shakhtyor Soligorsk,Alyaksandr Yurevich,23,,normal,RSSSF
+2005-0069,Shakhtyor Soligorsk,Alyaksei Syalitski,61,,contra,RSSSF
+2005-0069,SKA-1938 Minsk,Vital Shapyatouski,57,,normal,RSSSF
+2005-0070,Slavia Mozyr,Stanislau Karatkevich,57,,penalti,RSSSF
+2005-0070,Dynamo Brest,Vadzim Boika,25,,normal,RSSSF
+2005-0070,Dynamo Brest,Maksim Sukhaveyeu,35,,normal,RSSSF
+2005-0070,Dynamo Brest,Viktar Sokal,85,,penalti,RSSSF
 2005-0071,Dinamo Minsk,Eduardo Moreira,60,,normal,RSSSF
 2005-0071,Dinamo Minsk,Andrei Razin,71,,normal,RSSSF
 2005-0071,Dinamo Minsk,Andrei Razin,83,,normal,RSSSF
@@ -4546,28 +4546,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0091,Torpedo-BelAZ Zhodino,Vital Radzivonau,51,,normal,RSSSF
 2005-0091,Torpedo-BelAZ Zhodino,Yury Darashkevich,90,2,normal,RSSSF
 2005-0091,Partizan Minsk,Hamlet Mkhitaryan,36,,normal,RSSSF
-2005-0092,Dinamo Minsk,Syarhei Kislyak,33,,penalti,RSSSF
-2005-0092,Dinamo Minsk,Leanid Kovel,42,,normal,RSSSF
-2005-0092,Dinamo Minsk,Leanid Kovel,47,,normal,RSSSF
-2005-0092,Partizan Minsk,Vyachaslau Hleb,13,,normal,RSSSF
-2005-0093,Naftan Novopolotsk,Suliko Kakabadze,50,,normal,RSSSF
-2005-0093,Naftan Novopolotsk,Ihor Chumachenko,53,,normal,RSSSF
-2005-0093,Naftan Novopolotsk,Valery Stripeikis,84,,normal,RSSSF
-2005-0094,SKA-1938 Minsk,Ihar Antsypau,24,,contra,RSSSF
-2005-0094,SKVICh Minsk,Syarhei Kryvets,13,,normal,RSSSF
-2005-0095,Shakhtyor Soligorsk,Alyaksandr Klimenka,34,,normal,RSSSF
-2005-0095,Shakhtyor Soligorsk,Artsyom Hancharyk,82,,normal,RSSSF
-2005-0096,Darida Minsk Raion,Ruslan Kandrashuk,68,,normal,RSSSF
-2005-0097,Gomel,Yury Markhel,66,,normal,RSSSF
-2005-0097,Dnepr Mogilev,Illya Halyuza,16,,normal,RSSSF
-2005-0097,Dnepr Mogilev,Vitaliy Bondarev,59,,normal,RSSSF
-2005-0098,Torpedo-BelAZ Zhodino,Vital Radzivonau,9,,normal,RSSSF
-2005-0098,Torpedo-BelAZ Zhodino,Vital Radzivonau,45,1,normal,RSSSF
-2005-0098,Torpedo-BelAZ Zhodino,Vital Radzivonau,55,,normal,RSSSF
-2005-0098,Torpedo-BelAZ Zhodino,Andrei Dzivakou,28,,penalti,RSSSF
-2005-0098,Torpedo-BelAZ Zhodino,Yauhen Zuyeu,41,,normal,RSSSF
-2005-0098,Torpedo-BelAZ Zhodino,Syarhei Irkha,90,3,normal,RSSSF
-2005-0098,Slavia Mozyr,Stanislau Karatkevich,85,,normal,RSSSF
+2005-0092,Naftan Novopolotsk,Suliko Kakabadze,50,,normal,RSSSF
+2005-0092,Naftan Novopolotsk,Ihor Chumachenko,53,,normal,RSSSF
+2005-0092,Naftan Novopolotsk,Valery Stripeikis,84,,normal,RSSSF
+2005-0093,SKA-1938 Minsk,Ihar Antsypau,24,,contra,RSSSF
+2005-0093,SKVICh Minsk,Syarhei Kryvets,13,,normal,RSSSF
+2005-0094,Darida Minsk Raion,Ruslan Kandrashuk,68,,normal,RSSSF
+2005-0095,Gomel,Yury Markhel,66,,normal,RSSSF
+2005-0095,Dnepr Mogilev,Illya Halyuza,16,,normal,RSSSF
+2005-0095,Dnepr Mogilev,Vitaliy Bondarev,59,,normal,RSSSF
+2005-0096,Torpedo-BelAZ Zhodino,Vital Radzivonau,9,,normal,RSSSF
+2005-0096,Torpedo-BelAZ Zhodino,Vital Radzivonau,45,1,normal,RSSSF
+2005-0096,Torpedo-BelAZ Zhodino,Vital Radzivonau,55,,normal,RSSSF
+2005-0096,Torpedo-BelAZ Zhodino,Andrei Dzivakou,28,,penalti,RSSSF
+2005-0096,Torpedo-BelAZ Zhodino,Yauhen Zuyeu,41,,normal,RSSSF
+2005-0096,Torpedo-BelAZ Zhodino,Syarhei Irkha,90,3,normal,RSSSF
+2005-0096,Slavia Mozyr,Stanislau Karatkevich,85,,normal,RSSSF
+2005-0097,Shakhtyor Soligorsk,Alyaksandr Klimenka,34,,normal,RSSSF
+2005-0097,Shakhtyor Soligorsk,Artsyom Hancharyk,82,,normal,RSSSF
+2005-0098,Dinamo Minsk,Syarhei Kislyak,33,,penalti,RSSSF
+2005-0098,Dinamo Minsk,Leanid Kovel,42,,normal,RSSSF
+2005-0098,Dinamo Minsk,Leanid Kovel,47,,normal,RSSSF
+2005-0098,Partizan Minsk,Vyachaslau Hleb,13,,normal,RSSSF
 2005-0099,Darida Minsk Raion,Karen Muradyan,17,,normal,RSSSF
 2005-0099,BATE Borisov,Alyaksandr Kabets,21,,normal,RSSSF
 2005-0100,Dynamo Brest,Viktar Sokal,34,,normal,RSSSF
@@ -4609,13 +4609,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0110,Dinamo Minsk,Syarhei Kislyak,56,,normal,RSSSF
 2005-0110,Dinamo Minsk,Leanid Kovel,90,2,normal,RSSSF
 2005-0110,Dinamo Minsk,Leanid Kovel,90,3,normal,RSSSF
-2005-0111,Shakhtyor Soligorsk,Artsyom Hancharyk,43,,penalti,RSSSF
-2005-0111,Shakhtyor Soligorsk,Artsyom Hancharyk,53,,normal,RSSSF
-2005-0111,Shakhtyor Soligorsk,Syarhei Nikifarenka,90,2,normal,RSSSF
-2005-0111,Partizan Minsk,Mikhail Afanasyeu,20,,normal,RSSSF
-2005-0112,BATE Borisov,Alyaksandr Kabets,10,,normal,RSSSF
-2005-0112,BATE Borisov,Maksim Zhaunerchyk,87,,normal,RSSSF
-2005-0112,Dnepr Mogilev,Vitaliy Bondarev,14,,normal,RSSSF
+2005-0111,BATE Borisov,Alyaksandr Kabets,10,,normal,RSSSF
+2005-0111,BATE Borisov,Maksim Zhaunerchyk,87,,normal,RSSSF
+2005-0111,Dnepr Mogilev,Vitaliy Bondarev,14,,normal,RSSSF
+2005-0112,Shakhtyor Soligorsk,Artsyom Hancharyk,43,,penalti,RSSSF
+2005-0112,Shakhtyor Soligorsk,Artsyom Hancharyk,53,,normal,RSSSF
+2005-0112,Shakhtyor Soligorsk,Syarhei Nikifarenka,90,2,normal,RSSSF
+2005-0112,Partizan Minsk,Mikhail Afanasyeu,20,,normal,RSSSF
 2005-0113,Darida Minsk Raion,Dzmitry Kavalyonak,33,,normal,RSSSF
 2005-0113,SKA-1938 Minsk,Ryhor Hryts,58,,normal,RSSSF
 2005-0113,SKA-1938 Minsk,Yury Prakopchyk,79,,penalti,RSSSF
@@ -5315,13 +5315,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0022,BATE Borisov,Dzmitry Platonau,69,,normal,RSSSF
 2007-0022,BATE Borisov,Henadz Bliznyuk,79,,normal,RSSSF
 2007-0022,BATE Borisov,Vital Radzivonau,90,3,normal,RSSSF
-2007-0023,Dinamo Minsk,Márcio da Silva,80,,normal,RSSSF
-2007-0024,Darida Minsk Raion,Andrei Misyuk,13,,normal,RSSSF
-2007-0026,Neman Grodno,Alexander Alumona,57,,normal,RSSSF
-2007-0026,Neman Grodno,Dzmitry Makar,90,2,normal,RSSSF
-2007-0027,Partizan Minsk,Ryhor Zubovich,4,,normal,RSSSF
-2007-0028,Smorgon,Dzmitry Lebyadzeu,74,,normal,RSSSF
-2007-0028,Vitebsk,Yauhen Zuyeu,24,,normal,RSSSF
+2007-0023,Darida Minsk Raion,Andrei Misyuk,13,,normal,RSSSF
+2007-0025,Neman Grodno,Alexander Alumona,57,,normal,RSSSF
+2007-0025,Neman Grodno,Dzmitry Makar,90,2,normal,RSSSF
+2007-0026,Partizan Minsk,Ryhor Zubovich,4,,normal,RSSSF
+2007-0027,Smorgon,Dzmitry Lebyadzeu,74,,normal,RSSSF
+2007-0027,Vitebsk,Yauhen Zuyeu,24,,normal,RSSSF
+2007-0028,Dinamo Minsk,Márcio da Silva,80,,normal,RSSSF
 2007-0030,Dynamo Brest,Viktar Sokal,60,,penalti,RSSSF
 2007-0030,Dynamo Brest,Viktar Sokal,82,,penalti,RSSSF
 2007-0030,BATE Borisov,Maksim Zhaunerchyk,90,4,normal,RSSSF
@@ -5723,15 +5723,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0175,Minsk,Mikita Nikalajevič,44,,normal,RSSSF
 2018-0175,Minsk,Dzmitryj Biassmiertny,51,,normal,RSSSF
 2018-0176,Shakhtyor Soligorsk,Elis Bakaj,76,,penalti,RSSSF
-2018-0177,Torpedo Minsk,Cédric Kouadio,45,,normal,RSSSF
-2018-0177,Torpedo Minsk,Dzmitryj Tamiela,90,2,normal,RSSSF
-2018-0178,BATE Borisov,Stanislaŭ Drahun,53,,normal,RSSSF
-2018-0178,BATE Borisov,Dzianis Paliakoŭ,78,,normal,RSSSF
-2018-0178,Dinamo Minsk,Kehinde Fatai,20,,normal,RSSSF
-2018-0179,Dynamo Brest,Joel Fameyeh,14,,normal,RSSSF
-2018-0179,Dynamo Brest,Joel Fameyeh,73,,normal,RSSSF
-2018-0179,Dynamo Brest,Arcióm Býkaŭ,33,,normal,RSSSF
-2018-0179,Dynamo Brest,Arcióm Býkaŭ,70,,normal,RSSSF
+2018-0177,BATE Borisov,Stanislaŭ Drahun,53,,normal,RSSSF
+2018-0177,BATE Borisov,Dzianis Paliakoŭ,78,,normal,RSSSF
+2018-0177,Dinamo Minsk,Kehinde Fatai,20,,normal,RSSSF
+2018-0178,Dynamo Brest,Joel Fameyeh,14,,normal,RSSSF
+2018-0178,Dynamo Brest,Joel Fameyeh,73,,normal,RSSSF
+2018-0178,Dynamo Brest,Arcióm Býkaŭ,33,,normal,RSSSF
+2018-0178,Dynamo Brest,Arcióm Býkaŭ,70,,normal,RSSSF
+2018-0179,Torpedo Minsk,Cédric Kouadio,45,,normal,RSSSF
+2018-0179,Torpedo Minsk,Dzmitryj Tamiela,90,2,normal,RSSSF
 2018-0180,Torpedo-BelAZ Zhodino,Jean-Morel Poé,20,,normal,RSSSF
 2018-0180,Torpedo-BelAZ Zhodino,Aliaxander Katliaroŭ,73,,normal,RSSSF
 2018-0181,Neman Grodno,Paviel Ciesliukievič,31,,normal,RSSSF
@@ -5915,11 +5915,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0015,Dynamo Brest,Paviel Savicki,35,,penalti,RSSSF
 2019-0015,Dynamo Brest,Paviel Niachajčyk,60,,normal,RSSSF
 2019-0015,Dynamo Brest,Joel Fameyeh,85,,normal,RSSSF
-2019-0015,Dnyapro Mogilev,Mikita Sciapanaŭ,63,,normal,RSSSF
+2019-0015,Dnepr Mogilev,Mikita Sciapanaŭ,63,,normal,RSSSF
 2019-0016,Slavia Mozyr,Maxym Slyusar,68,,penalti,RSSSF
 2019-0016,Torpedo-BelAZ Zhodino,Stefan Bukorac,2,,normal,RSSSF
 2019-0016,Torpedo-BelAZ Zhodino,Marko Obradović,40,,normal,RSSSF
-2019-0017,Dnyapro Mogilev,Aliaxiej Zalieski,20,,normal,RSSSF
+2019-0017,Dnepr Mogilev,Aliaxiej Zalieski,20,,normal,RSSSF
 2019-0017,Slavia Mozyr,Redvan Memeshev,48,,normal,RSSSF
 2019-0017,Slavia Mozyr,Arsieni Bandarenka,53,,contra,RSSSF
 2019-0018,Gomel,Ciarenci Lucevič,10,,normal,RSSSF
@@ -5967,7 +5967,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0040,SKA-1938 Minsk,Hayk Musakhanyan,90,4,normal,RSSSF
 2019-0040,SKA-1938 Minsk,Usievalad Sadoŭski,68,,normal,RSSSF
 2019-0040,SKA-1938 Minsk,David Tweh,70,,normal,RSSSF
-2019-0042,Dnyapro Mogilev,Dzmitryj Padstrelaŭ,79,,normal,RSSSF
+2019-0042,Dnepr Mogilev,Dzmitryj Padstrelaŭ,79,,normal,RSSSF
 2019-0043,Minsk,Arciom Vasiĺjeŭ,12,,normal,RSSSF
 2019-0043,Dynamo Brest,Paviel Savicki,74,,penalti,RSSSF
 2019-0043,Dynamo Brest,Joel Fameyeh,76,,normal,RSSSF
@@ -6027,8 +6027,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0062,Shakhtyor Soligorsk,Elis Bakaj,74,,penalti,RSSSF
 2019-0063,Slutsk,Murat Hotov,10,,normal,RSSSF
 2019-0063,Slutsk,Vitaĺ Kibuk,85,,normal,RSSSF
-2019-0063,Dnyapro Mogilev,Aliaxiej Zalieski,40,,normal,RSSSF
-2019-0063,Dnyapro Mogilev,Vadzim Pabudziej,70,,normal,RSSSF
+2019-0063,Dnepr Mogilev,Aliaxiej Zalieski,40,,normal,RSSSF
+2019-0063,Dnepr Mogilev,Vadzim Pabudziej,70,,normal,RSSSF
 2019-0064,Dynamo Brest,Dzianis Lapcieŭ,70,,normal,RSSSF
 2019-0065,Shakhtyor Soligorsk,Valiery Hramyka,28,,normal,RSSSF
 2019-0066,Vitebsk,Vladislav Ryzhkov,27,,normal,RSSSF
@@ -6038,7 +6038,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0067,BATE Borisov,Bojan Dubajić,67,,normal,RSSSF
 2019-0067,BATE Borisov,Bojan Dubajić,79,,normal,RSSSF
 2019-0068,Dinamo Minsk,Dmytro Bilonoh,89,,normal,RSSSF
-2019-0069,Dnyapro Mogilev,Dzmitryj Padstrelaŭ,8,,normal,RSSSF
+2019-0069,Dnepr Mogilev,Dzmitryj Padstrelaŭ,8,,normal,RSSSF
 2019-0069,Gomel,Ruslan Bolov,44,,normal,RSSSF
 2019-0070,Dynamo Brest,Dzianis Lapcieŭ,36,,normal,RSSSF
 2019-0070,Dynamo Brest,Joel Fameyeh,40,,normal,RSSSF
@@ -6056,7 +6056,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0074,Shakhtyor Soligorsk,Valiery Hramyka,3,,normal,RSSSF
 2019-0074,Shakhtyor Soligorsk,Mikalaj Januš,53,,normal,RSSSF
 2019-0074,Shakhtyor Soligorsk,Elis Bakaj,62,,penalti,RSSSF
-2019-0074,Dnyapro Mogilev,Dzmitryj Padstrelaŭ,10,,normal,RSSSF
+2019-0074,Dnepr Mogilev,Dzmitryj Padstrelaŭ,10,,normal,RSSSF
 2019-0075,BATE Borisov,Ihar Stasievič,45,1,normal,RSSSF
 2019-0075,BATE Borisov,Maxim Skavyš,88,,normal,RSSSF
 2019-0077,Vitebsk,Kiryl Piačenin,8,,normal,RSSSF
@@ -6071,9 +6071,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0082,Minsk,Olexander Vasylyev,10,,penalti,RSSSF
 2019-0082,Minsk,Jaŭhien Šaŭčenka,76,,normal,RSSSF
 2019-0082,Neman Grodno,Andréj Jakímaŭ,71,,normal,RSSSF
-2019-0083,Dnyapro Mogilev,Aliaxiej Zalieski,37,,normal,RSSSF
-2019-0083,Dnyapro Mogilev,Arsieni Bandarenka,53,,normal,RSSSF
-2019-0083,Dnyapro Mogilev,Zoran Marušić,55,,normal,RSSSF
+2019-0083,Dnepr Mogilev,Aliaxiej Zalieski,37,,normal,RSSSF
+2019-0083,Dnepr Mogilev,Arsieni Bandarenka,53,,normal,RSSSF
+2019-0083,Dnepr Mogilev,Zoran Marušić,55,,normal,RSSSF
 2019-0084,Slavia Mozyr,Arciom Piatrenka,21,,normal,RSSSF
 2019-0084,Slutsk,Murat Hotov,25,,normal,RSSSF
 2019-0085,Torpedo-BelAZ Zhodino,Bohdan Myshenko,14,,normal,RSSSF
@@ -6108,7 +6108,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0095,Slutsk,Paviel Nazaranka,45,1,normal,RSSSF
 2019-0096,Vitebsk,Siarhiej Volkaŭ,73,,normal,RSSSF
 2019-0096,Vitebsk,Uladzislaŭ Fiadosaŭ,84,,normal,RSSSF
-2019-0096,Dnyapro Mogilev,Lieanid Chankievič,26,,normal,RSSSF
+2019-0096,Dnepr Mogilev,Lieanid Chankievič,26,,normal,RSSSF
 2019-0097,Neman Grodno,Valiery Žukoŭski,24,,penalti,RSSSF
 2019-0097,Neman Grodno,Hlieb Rassadkin,34,,normal,RSSSF
 2019-0097,Neman Grodno,Andréj Jakímaŭ,44,,normal,RSSSF
@@ -6156,9 +6156,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0111,Isloch Minsk Raion,Momo Yansane,55,,normal,RSSSF
 2019-0111,Slavia Mozyr,Aliaxander Anufryjeŭ,90,2,normal,RSSSF
 2019-0112,Slutsk,Yacouba Bamba,5,,normal,RSSSF
-2019-0113,Dnyapro Mogilev,Vadzim Pabudziej,6,,normal,RSSSF
-2019-0113,Dnyapro Mogilev,Vadzim Pabudziej,30,,normal,RSSSF
-2019-0113,Dnyapro Mogilev,Aliaxiej Zalieski,59,,normal,RSSSF
+2019-0113,Dnepr Mogilev,Vadzim Pabudziej,6,,normal,RSSSF
+2019-0113,Dnepr Mogilev,Vadzim Pabudziej,30,,normal,RSSSF
+2019-0113,Dnepr Mogilev,Aliaxiej Zalieski,59,,normal,RSSSF
 2019-0113,SKA-1938 Minsk,Aliaxander Svirepa,24,,normal,RSSSF
 2019-0113,SKA-1938 Minsk,Illia Škuryn,32,,normal,RSSSF
 2019-0113,SKA-1938 Minsk,Illia Škuryn,75,,normal,RSSSF
@@ -6232,7 +6232,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0136,Shakhtyor Soligorsk,Jury Kavalioŭ,69,,normal,RSSSF
 2019-0136,Shakhtyor Soligorsk,Alexei Pustozyorov,40,,contra,RSSSF
 2019-0136,Shakhtyor Soligorsk,Lasha Shindagoridze,77,,normal,RSSSF
-2019-0137,Dnyapro Mogilev,Dzmitryj M. Ihnacienka,62,,normal,RSSSF
+2019-0137,Dnepr Mogilev,Dzmitryj M. Ihnacienka,62,,normal,RSSSF
 2019-0138,Slutsk,Artyom Serdyuk,78,,normal,RSSSF
 2019-0139,Dynamo Brest,Siarhiéj Kisliák,4,,normal,RSSSF
 2019-0139,Dynamo Brest,Michaíl Hardziajčúk,21,,normal,RSSSF
@@ -6255,8 +6255,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0144,Gorodeya,Artyom Arkhipov,43,,normal,RSSSF
 2019-0144,Gorodeya,Kiryl Paŭliučak,49,,normal,RSSSF
 2019-0144,Gorodeya,Lazar Sajčić,83,,normal,RSSSF
-2019-0144,Dnyapro Mogilev,Raman Hryboŭski,16,,penalti,RSSSF
-2019-0144,Dnyapro Mogilev,Vadzim Pabudziej,65,,normal,RSSSF
+2019-0144,Dnepr Mogilev,Raman Hryboŭski,16,,penalti,RSSSF
+2019-0144,Dnepr Mogilev,Vadzim Pabudziej,65,,normal,RSSSF
 2019-0145,Gomel,Ilya Gultyayev,27,,normal,RSSSF
 2019-0145,Gomel,Vitaliy Kvashuk,75,,penalti,RSSSF
 2019-0145,Isloch Minsk Raion,Aliaxander Makaś,30,,normal,RSSSF
@@ -6317,8 +6317,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0166,Vitebsk,Anton J. Macviejenka,56,,normal,RSSSF
 2019-0167,Dynamo Brest,Michaíl Hardziajčúk,46,,normal,RSSSF
 2019-0167,BATE Borisov,Stanislaŭ Drahun,53,,normal,RSSSF
-2019-0168,Dnyapro Mogilev,Zoran Marušić,70,,normal,RSSSF
-2019-0168,Dnyapro Mogilev,Raman Hryboŭski,88,,normal,RSSSF
+2019-0168,Dnepr Mogilev,Zoran Marušić,70,,normal,RSSSF
+2019-0168,Dnepr Mogilev,Raman Hryboŭski,88,,normal,RSSSF
 2019-0169,Minsk,Yevhen Zubeiko,5,,normal,RSSSF
 2019-0169,SKA-1938 Minsk,Illia Škuryn,15,,normal,RSSSF
 2019-0169,SKA-1938 Minsk,Illia Škuryn,42,,penalti,RSSSF
@@ -6353,8 +6353,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0183,Vitebsk,Arcióm Hurénka,26,,normal,RSSSF
 2019-0183,Vitebsk,Ruslán Ciévieraŭ,77,,normal,RSSSF
 2019-0184,Neman Grodno,Valiery Žukoŭski,69,,normal,RSSSF
-2019-0185,Dnyapro Mogilev,Zoran Marušić,82,,normal,RSSSF
-2019-0185,Dnyapro Mogilev,Zoran Marušić,90,4,normal,RSSSF
+2019-0185,Dnepr Mogilev,Zoran Marušić,82,,normal,RSSSF
+2019-0185,Dnepr Mogilev,Zoran Marušić,90,4,normal,RSSSF
 2019-0186,Dynamo Brest,Siarhiej Kryviec,79,,normal,RSSSF
 2019-0186,Dynamo Brest,Siarhiéj Kisliák,90,,normal,RSSSF
 2019-0186,Dynamo Brest,Olexiy Khoblenko,90,4,normal,RSSSF
@@ -6370,13 +6370,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0190,Dynamo Brest,Paviel Niachajčyk,61,,normal,RSSSF
 2019-0190,Dynamo Brest,Olexiy Khoblenko,72,,normal,RSSSF
 2019-0191,Isloch Minsk Raion,Momo Yansane,35,,normal,RSSSF
-2019-0191,Dnyapro Mogilev,Raman Hryboŭski,60,,normal,RSSSF
-2019-0193,SKA-1938 Minsk,Illia Škuryn,5,,normal,RSSSF
-2019-0193,SKA-1938 Minsk,Illia Škuryn,24,,normal,RSSSF
-2019-0193,SKA-1938 Minsk,Illia Škuryn,85,,penalti,RSSSF
-2019-0193,Dinamo Minsk,Dmytro Bilonoh,18,,normal,RSSSF
-2019-0193,Dinamo Minsk,Pilip Ivanoŭ,23,,normal,RSSSF
-2019-0193,Dinamo Minsk,Nino Galović,60,,normal,RSSSF
+2019-0191,Dnepr Mogilev,Raman Hryboŭski,60,,normal,RSSSF
+2019-0192,SKA-1938 Minsk,Illia Škuryn,5,,normal,RSSSF
+2019-0192,SKA-1938 Minsk,Illia Škuryn,24,,normal,RSSSF
+2019-0192,SKA-1938 Minsk,Illia Škuryn,85,,penalti,RSSSF
+2019-0192,Dinamo Minsk,Dmytro Bilonoh,18,,normal,RSSSF
+2019-0192,Dinamo Minsk,Pilip Ivanoŭ,23,,normal,RSSSF
+2019-0192,Dinamo Minsk,Nino Galović,60,,normal,RSSSF
 2019-0194,Shakhtyor Soligorsk,Darko Bodul,51,,normal,RSSSF
 2019-0194,Shakhtyor Soligorsk,Mikalaj Januš,70,,normal,RSSSF
 2019-0194,BATE Borisov,Ihar Stasievič,37,,normal,RSSSF
@@ -6392,8 +6392,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0200,Isloch Minsk Raion,Aliaxander Makaś,47,,normal,RSSSF
 2019-0200,Isloch Minsk Raion,Momo Yansane,69,,normal,RSSSF
 2019-0200,Isloch Minsk Raion,Godfrey Stephen,72,,normal,RSSSF
-2019-0201,Dnyapro Mogilev,Dzmitryj Padstrelaŭ,32,,normal,RSSSF
-2019-0201,Dnyapro Mogilev,Raman Hryboŭski,65,,normal,RSSSF
+2019-0201,Dnepr Mogilev,Dzmitryj Padstrelaŭ,32,,normal,RSSSF
+2019-0201,Dnepr Mogilev,Raman Hryboŭski,65,,normal,RSSSF
 2019-0202,Dynamo Brest,Dzianis Lapcieŭ,8,,normal,RSSSF
 2019-0202,Shakhtyor Soligorsk,Uladzimir Chvaščynski,22,,normal,RSSSF
 2019-0203,Torpedo-BelAZ Zhodino,Dmytro Yusov,33,,normal,RSSSF
@@ -6426,8 +6426,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0212,BATE Borisov,Stanislaŭ Drahun,19,,normal,RSSSF
 2019-0212,BATE Borisov,Stanislaŭ Drahun,76,,penalti,RSSSF
 2019-0212,BATE Borisov,Jaŭhien Biarozkin,41,,normal,RSSSF
-2019-0213,Dnyapro Mogilev,Jury Kazloŭ,86,,normal,RSSSF
-2019-0213,Dnyapro Mogilev,Aliaxiej Zalieski,90,,normal,RSSSF
+2019-0213,Dnepr Mogilev,Jury Kazloŭ,86,,normal,RSSSF
+2019-0213,Dnepr Mogilev,Aliaxiej Zalieski,90,,normal,RSSSF
 2019-0213,Torpedo-BelAZ Zhodino,Dmytro Yusov,74,,normal,RSSSF
 2019-0214,Dynamo Brest,Olexiy Khoblenko,38,,normal,RSSSF
 2019-0215,Gorodeya,Andrei Sorokin,53,,normal,RSSSF
@@ -6451,9 +6451,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0221,SKA-1938 Minsk,Illia Škuryn,75,,normal,RSSSF
 2019-0221,SKA-1938 Minsk,Illia Škuryn,78,,normal,RSSSF
 2019-0221,SKA-1938 Minsk,Vasiĺ Soŭpieĺ,85,,normal,RSSSF
-2019-0221,Dnyapro Mogilev,Jury Kazloŭ,31,,normal,RSSSF
-2019-0221,Dnyapro Mogilev,Raman Hryboŭski,46,,normal,RSSSF
-2019-0221,Dnyapro Mogilev,Raman Hryboŭski,63,,normal,RSSSF
+2019-0221,Dnepr Mogilev,Jury Kazloŭ,31,,normal,RSSSF
+2019-0221,Dnepr Mogilev,Raman Hryboŭski,46,,normal,RSSSF
+2019-0221,Dnepr Mogilev,Raman Hryboŭski,63,,normal,RSSSF
 2019-0222,Shakhtyor Soligorsk,Azdren Llullaku,9,,normal,RSSSF
 2019-0223,Slutsk,Marat Burayev,13,,normal,RSSSF
 2019-0223,Slutsk,Vitaĺ Trubila,39,,normal,RSSSF
@@ -8874,19 +8874,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0192,Dinamo Minsk,Siarhiej Palicievič,86,,normal,RSSSF
 2023-0193,Neman Grodno,Jahór Zubóvič,40,,normal,RSSSF
 2023-0193,Neman Grodno,Aliaxiej Liahčylin,90,3,normal,RSSSF
-2023-0194,BATE Borisov,Dzmitryj Padstrelaŭ,8,,normal,RSSSF
-2023-0194,BATE Borisov,Dzianis Lapcieŭ,14,,normal,RSSSF
-2023-0194,BATE Borisov,Dzianis Lapcieŭ,32,,normal,RSSSF
-2023-0194,BATE Borisov,Arciom A. Kancavy,17,,normal,RSSSF
-2023-0194,BATE Borisov,Arciom A. Kancavy,86,,normal,RSSSF
-2023-0194,BATE Borisov,Dzmitryj Ancilieŭski,20,,normal,RSSSF
-2023-0194,BATE Borisov,Kirýl Čarnavók,85,,normal,RSSSF
-2023-0195,SKA-1938 Minsk,Hierman Barkoŭski,77,,normal,RSSSF
-2023-0195,Torpedo-BelAZ Zhodino,Aliaxandr Xienafontaŭ,4,,normal,RSSSF
-2023-0195,Torpedo-BelAZ Zhodino,Aliaxandr Xienafontaŭ,22,,normal,RSSSF
-2023-0196,Minsk,Dmitriy Bukshtan,31,,contra,RSSSF
-2023-0196,Minsk,Radzivón Piačúra,67,,normal,RSSSF
-2023-0196,Belshina Bobruisk,Iĺja Kucharčyk,33,,normal,RSSSF
+2023-0194,Minsk,Dmitriy Bukshtan,31,,contra,RSSSF
+2023-0194,Minsk,Radzivón Piačúra,67,,normal,RSSSF
+2023-0194,Belshina Bobruisk,Iĺja Kucharčyk,33,,normal,RSSSF
+2023-0195,BATE Borisov,Dzmitryj Padstrelaŭ,8,,normal,RSSSF
+2023-0195,BATE Borisov,Dzianis Lapcieŭ,14,,normal,RSSSF
+2023-0195,BATE Borisov,Dzianis Lapcieŭ,32,,normal,RSSSF
+2023-0195,BATE Borisov,Arciom A. Kancavy,17,,normal,RSSSF
+2023-0195,BATE Borisov,Arciom A. Kancavy,86,,normal,RSSSF
+2023-0195,BATE Borisov,Dzmitryj Ancilieŭski,20,,normal,RSSSF
+2023-0195,BATE Borisov,Kirýl Čarnavók,85,,normal,RSSSF
+2023-0196,SKA-1938 Minsk,Hierman Barkoŭski,77,,normal,RSSSF
+2023-0196,Torpedo-BelAZ Zhodino,Aliaxandr Xienafontaŭ,4,,normal,RSSSF
+2023-0196,Torpedo-BelAZ Zhodino,Aliaxandr Xienafontaŭ,22,,normal,RSSSF
 2023-0197,Isloch Minsk Raion,Aliaxandr Huz,25,,normal,RSSSF
 2023-0197,Isloch Minsk Raion,Alieh Patocki,63,,normal,RSSSF
 2023-0197,Isloch Minsk Raion,Aliaxandr Makaś,74,,normal,RSSSF
@@ -9131,304 +9131,304 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0083,Slavia Mozyr,Páviel Čykída,39,,normal,RSSSF
 2024-0083,Slavia Mozyr,Uladzislaŭ Ložkin,78,,normal,RSSSF
 2024-0083,Slavia Mozyr,Ivan Hrudźko,86,,normal,RSSSF
-2024-0084,Naftan Novopolotsk,Román Paparýha,45,,penalti,RSSSF
-2024-0084,Naftan Novopolotsk,Román Paparýha,70,,normal,RSSSF
-2024-0084,Isloch Minsk Raion,Aliaxándr Šasciúk,52,,penalti,RSSSF
-2024-0085,Neman Grodno,Güljigit Alıkulov,11,,normal,RSSSF
-2024-0085,Neman Grodno,Güljigit Alıkulov,38,,normal,RSSSF
-2024-0087,Torpedo-BelAZ Zhodino,Dzianis Liavicki,14,,normal,RSSSF
-2024-0087,Torpedo-BelAZ Zhodino,Iĺjá Rúcki,57,,normal,RSSSF
-2024-0087,Torpedo-BelAZ Zhodino,Aliaxandr Xienafontaŭ,68,,normal,RSSSF
-2024-0087,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,89,,normal,RSSSF
-2024-0087,Dnepr Mogilev,Júrij Kločkóv,39,,normal,RSSSF
-2024-0087,Dnepr Mogilev,Mikalaj Sobalieŭ,88,,normal,RSSSF
-2024-0088,Isloch Minsk Raion,Valieryj Siańko,33,,normal,RSSSF
-2024-0089,Torpedo-BelAZ Zhodino,Maxím Skávyš,47,,normal,RSSSF
-2024-0090,Dynamo Brest,Jegór Korcóv,21,,normal,RSSSF
-2024-0090,Dynamo Brest,Jegór Korcóv,45,,normal,RSSSF
-2024-0090,Dynamo Brest,Jegór Korcóv,77,,normal,RSSSF
-2024-0090,Dynamo Brest,Maxím Kasaráb,60,,normal,RSSSF
-2024-0090,Dynamo Brest,Michaíl Hardziajčúk,61,,normal,RSSSF
-2024-0090,Dynamo Brest,Hiérman Barkóŭski,70,,normal,RSSSF
-2024-0090,Dnepr Mogilev,Daniíl Vigóvskij,52,,normal,RSSSF
-2024-0091,Neman Grodno,Leonard Gweth,76,,normal,RSSSF
-2024-0092,Dinamo Minsk,Aliaxándr Sialiáva,15,,normal,RSSSF
-2024-0092,Dinamo Minsk,Uladzimir Chvaščynski,18,,normal,RSSSF
-2024-0092,Dinamo Minsk,Paviel Siadźko,42,,penalti,RSSSF
-2024-0092,Dinamo Minsk,Ramán Biehunóŭ,55,,normal,RSSSF
-2024-0092,Dinamo Minsk,Raymond Adeola,65,,normal,RSSSF
-2024-0093,Arsenal Dzerzhinsk,Daníla Godjájev,51,,normal,RSSSF
-2024-0093,Arsenal Dzerzhinsk,Dmitrij Radikovskij,53,,normal,RSSSF
-2024-0095,Slavia Mozyr,Uladzislaŭ Ložkin,64,,normal,RSSSF
-2024-0095,Minsk,Daniil Dušeŭski,77,,normal,RSSSF
-2024-0096,Gomel,Rody Effaghe Jr,86,,normal,RSSSF
-2024-0096,Shakhtyor Soligorsk,Uladzisláŭ Kábyšaŭ,46,,normal,RSSSF
-2024-0096,Shakhtyor Soligorsk,Dzianís Kavaliévič,54,,normal,RSSSF
-2024-0097,Smorgon,Jonathan John,22,,normal,RSSSF
-2024-0097,Smorgon,Kirýl Lieanóvič,36,,normal,RSSSF
-2024-0097,Smorgon,Ciaréncij Lucévič,74,,normal,RSSSF
-2024-0097,Smorgon,Ciaréncij Lucévič,77,,normal,RSSSF
-2024-0097,Slutsk,Uladzislaŭ Syčoŭ,11,,normal,RSSSF
-2024-0098,BATE Borisov,Alieh Nikifarenka,17,,normal,RSSSF
-2024-0098,BATE Borisov,Alieh Nikifarenka,23,,normal,RSSSF
-2024-0098,BATE Borisov,Aliaxándr Anúfryjeŭ,26,,normal,RSSSF
-2024-0098,Dynamo Brest,Hiérman Barkóŭski,67,,normal,RSSSF
-2024-0099,Minsk,Cimafiéj Simaniénka,90,2,normal,RSSSF
-2024-0099,Arsenal Dzerzhinsk,Ruslán Mialkóŭski,20,,normal,RSSSF
-2024-0099,Arsenal Dzerzhinsk,Aliaxandr A. Pazniak,36,,normal,RSSSF
-2024-0100,Slavia Mozyr,Páviel Čykída,90,4,penalti,RSSSF
-2024-0101,Dinamo Minsk,Paviel Siadźko,38,,penalti,RSSSF
-2024-0101,Dinamo Minsk,Trafím Mieĺničénka,83,,normal,RSSSF
-2024-0101,Neman Grodno,Güljigit Alıkulov,72,,normal,RSSSF
-2024-0102,Dnepr Mogilev,Donald Dongo,55,,normal,RSSSF
-2024-0102,Vitebsk,Ruslán Ciévieraŭ,44,,normal,RSSSF
-2024-0102,Vitebsk,Mihaíl Bašílov,79,,normal,RSSSF
-2024-0103,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,90,,normal,RSSSF
-2024-0104,Dynamo Brest,Jegór Korcóv,82,,normal,RSSSF
-2024-0104,Vitebsk,Karén Vardanián,54,,normal,RSSSF
-2024-0106,Dinamo Minsk,Dzmítryj Padstrélaŭ,26,,normal,RSSSF
-2024-0106,Dinamo Minsk,Igoŕ Školik,52,,normal,RSSSF
-2024-0107,Neman Grodno,Páviel Savícki,7,,penalti,RSSSF
-2024-0107,Neman Grodno,Páviel Savícki,70,,normal,RSSSF
-2024-0107,Smorgon,Mohamed Bamba,43,,normal,RSSSF
-2024-0108,Shakhtyor Soligorsk,Andrej Dzienisiuk,69,,normal,RSSSF
-2024-0109,Naftan Novopolotsk,Román Paparýha,1,,normal,RSSSF
-2024-0109,Naftan Novopolotsk,Román Paparýha,42,,normal,RSSSF
-2024-0109,Naftan Novopolotsk,Antón Sučkóŭ,33,,normal,RSSSF
-2024-0110,Isloch Minsk Raion,Aliaxándr Šasciúk,54,,normal,RSSSF
-2024-0110,Dnepr Mogilev,Maxim Kovieĺ,90,4,contra,RSSSF
-2024-0111,Slutsk,Oralhan Ömırtaëv,67,,normal,RSSSF
-2024-0112,Dinamo Minsk,Paviel Siadźko,17,,normal,RSSSF
-2024-0113,Torpedo-BelAZ Zhodino,Aliaxiéj Zaliéski,12,,penalti,RSSSF
-2024-0113,Torpedo-BelAZ Zhodino,Maxim Miakiš,19,,normal,RSSSF
-2024-0113,Torpedo-BelAZ Zhodino,Maxím Skávyš,41,,normal,RSSSF
-2024-0114,Gomel,Iľja Griščenko,34,,normal,RSSSF
-2024-0114,Gomel,Rody Effaghe Jr,44,,normal,RSSSF
-2024-0114,Gomel,Rody Effaghe Jr,83,,normal,RSSSF
-2024-0114,Gomel,Paviel Nazaranka,80,,normal,RSSSF
-2024-0114,Gomel,Uladzislaŭ Jackievič,88,,normal,RSSSF
-2024-0116,Isloch Minsk Raion,Aliaxándr Šasciúk,52,,normal,RSSSF
-2024-0117,Dnepr Mogilev,Mikíta Krasnóŭ,31,,penalti,RSSSF
-2024-0117,Dnepr Mogilev,Aliaxandr Aliexandrovič,75,,normal,RSSSF
-2024-0117,Shakhtyor Soligorsk,Dzianís Kavaliévič,10,,normal,RSSSF
-2024-0117,Shakhtyor Soligorsk,Uladzisláŭ Kábyšaŭ,73,,normal,RSSSF
-2024-0117,Shakhtyor Soligorsk,Dzmitryj Alisiejka,86,,contra,RSSSF
-2024-0118,Neman Grodno,Páviel Savícki,5,,normal,RSSSF
-2024-0118,Neman Grodno,Güljigit Alıkulov,74,,normal,RSSSF
-2024-0119,Naftan Novopolotsk,Mikita Bylinkin,81,,contra,RSSSF
-2024-0119,Slutsk,Uladzislaŭ Syčoŭ,27,,normal,RSSSF
-2024-0119,Slutsk,Siarhiéj Pušniakóŭ,57,,normal,RSSSF
-2024-0119,Slutsk,Oralhan Ömırtaëv,66,,normal,RSSSF
-2024-0119,Slutsk,Oralhan Ömırtaëv,76,,normal,RSSSF
-2024-0120,Minsk,Uladzisláŭ Varáksa,41,,normal,RSSSF
-2024-0121,Vitebsk,Iĺjá Lukašévič (Šac),19,,contra,RSSSF
-2024-0121,Vitebsk,Karén Vardanián,55,,normal,RSSSF
-2024-0121,Shakhtyor Soligorsk,Uladzisláŭ Kábyšaŭ,41,,penalti,RSSSF
-2024-0122,Dnepr Mogilev,Júrij Kločkóv,69,,penalti,RSSSF
-2024-0122,Slavia Mozyr,Andréj Salaviéj,81,,normal,RSSSF
-2024-0122,Slavia Mozyr,Andréj Salaviéj,88,,normal,RSSSF
-2024-0123,Gomel,Andréj Patápienka,32,,normal,RSSSF
-2024-0123,Slutsk,Nikíta M. Méľnikov,8,,normal,RSSSF
-2024-0123,Slutsk,Vadzím Kurlóvič,48,,normal,RSSSF
-2024-0124,Dynamo Brest,Hiérman Barkóŭski,21,,normal,RSSSF
-2024-0124,Dynamo Brest,Michaíl Hardziajčúk,46,,normal,RSSSF
-2024-0124,Dynamo Brest,Michaíl Hardziajčúk,78,,penalti,RSSSF
-2024-0124,Isloch Minsk Raion,Aliaxándr Šasciúk,40,,normal,RSSSF
-2024-0124,Isloch Minsk Raion,Ibrahim Fard,53,,normal,RSSSF
-2024-0125,Torpedo-BelAZ Zhodino,Maxím Skávyš,34,,normal,RSSSF
-2024-0125,Arsenal Dzerzhinsk,Aliaxiéj Zaliéski,88,,contra,RSSSF
-2024-0126,Slavia Mozyr,Kirýl Sidarénka,19,,penalti,RSSSF
-2024-0126,Vitebsk,Ruslán Ciévieraŭ,14,,normal,RSSSF
-2024-0126,Vitebsk,Jaŭhién Krasnóŭ,90,2,penalti,RSSSF
-2024-0127,BATE Borisov,Temúr Jíkia,52,,penalti,RSSSF
-2024-0127,Naftan Novopolotsk,Román Paparýha,90,3,normal,RSSSF
-2024-0128,Isloch Minsk Raion,Radzivón Miadzviédzieŭ,90,4,normal,RSSSF
-2024-0129,Dynamo Brest,Iĺjá Čarniák,18,,normal,RSSSF
-2024-0129,Dynamo Brest,Dzianís Kavaliévič,83,,normal,RSSSF
-2024-0130,Arsenal Dzerzhinsk,Vadím Harutyunyán,22,,normal,RSSSF
-2024-0130,Arsenal Dzerzhinsk,Jahór Bábič,56,,normal,RSSSF
-2024-0130,Arsenal Dzerzhinsk,Arcióm Piatrénka,,,normal,RSSSF
-2024-0130,Dnepr Mogilev,Júrij Kločkóv,78,,penalti,RSSSF
-2024-0131,Neman Grodno,Páviel Savícki,83,,normal,RSSSF
-2024-0131,Gomel,Rody Effaghe Jr,12,,normal,RSSSF
-2024-0132,Slutsk,Kirýl Capiankóŭ,6,,normal,RSSSF
-2024-0133,Dynamo Brest,Siarhiéj Kisliák,17,,normal,RSSSF
-2024-0133,Dynamo Brest,Stane Essono,45,,normal,RSSSF
-2024-0133,Dynamo Brest,Dzianís Kavaliévič,70,,normal,RSSSF
-2024-0135,Dnepr Mogilev,Mikíta Krasnóŭ,48,,normal,RSSSF
-2024-0135,Dnepr Mogilev,Júrij Kločkóv,90,5,normal,RSSSF
-2024-0135,Slutsk,Siarhiéj Pušniakóŭ,8,,normal,RSSSF
-2024-0135,Slutsk,Iván Júryn,12,,normal,RSSSF
-2024-0135,Slutsk,Kirýl Capiankóŭ,45,1,normal,RSSSF
-2024-0137,Torpedo-BelAZ Zhodino,Cimafiéj Šarkóŭski,72,,normal,RSSSF
-2024-0137,Neman Grodno,Leonard C. Gweth,55,,normal,RSSSF
-2024-0137,Neman Grodno,Andréj Vasíĺjev,67,,normal,RSSSF
-2024-0137,Neman Grodno,Páviel Savícki,77,,normal,RSSSF
-2024-0137,Neman Grodno,Maxím Kraŭcóŭ,88,,normal,RSSSF
-2024-0138,Gomel,Rody Effaghe Jr,42,,normal,RSSSF
-2024-0138,Gomel,Fawaz Abdullahi,64,,normal,RSSSF
-2024-0139,Smorgon,Abdoul A. Touré,56,,normal,RSSSF
-2024-0139,Minsk,Cimafiéj Simaniénka,44,,normal,RSSSF
-2024-0140,Arsenal Dzerzhinsk,Júryj Laviéc,50,,penalti,RSSSF
-2024-0140,Arsenal Dzerzhinsk,Júryj Laviéc,90,6,normal,RSSSF
-2024-0140,Arsenal Dzerzhinsk,Vadím Harutyunyán,,,normal,RSSSF
-2024-0140,Isloch Minsk Raion,Miras Köbeëv,27,,normal,RSSSF
-2024-0141,Slutsk,Siarhiéj Pušniakóŭ,61,,normal,RSSSF
-2024-0141,Slutsk,Iĺjá Cišúraŭ,86,,normal,RSSSF
-2024-0142,Minsk,Radzivón Piačúra,67,,normal,RSSSF
-2024-0142,Minsk,Jaŭhién Malašévič,74,,normal,RSSSF
-2024-0142,Minsk,Eduárd Žaŭniéraŭ,90,3,normal,RSSSF
-2024-0142,Dynamo Brest,Hiérman Barkóŭski,3,,normal,RSSSF
-2024-0142,Dynamo Brest,Michaíl Hardziajčúk,55,,normal,RSSSF
-2024-0143,Shakhtyor Soligorsk,Páviel Čykída,64,,contra,RSSSF
-2024-0144,Smorgon,Abdoul A. Touré,27,,normal,RSSSF
-2024-0145,BATE Borisov,Oralhan Ömırtaëv,82,,normal,RSSSF
-2024-0145,Torpedo-BelAZ Zhodino,Vadzím Pabudziéj,10,,normal,RSSSF
-2024-0145,Torpedo-BelAZ Zhodino,Maxím Skávyš,49,,normal,RSSSF
-2024-0146,Neman Grodno,Páviel Savícki,25,,normal,RSSSF
-2024-0146,Neman Grodno,Güljigit Alıkulov,57,,normal,RSSSF
-2024-0146,Neman Grodno,Júrij Pántja,63,,normal,RSSSF
-2024-0146,Dnepr Mogilev,Júrij Kločkóv,18,,normal,RSSSF
-2024-0147,Dynamo Brest,Uladzisláŭ Liach,10,,normal,RSSSF
-2024-0147,Dynamo Brest,Uladzisláŭ Liach,45,,normal,RSSSF
-2024-0147,Dynamo Brest,Aliaxándr Svirépa,53,,normal,RSSSF
-2024-0148,Gomel,Jevhénij Čahovéć,9,,normal,RSSSF
-2024-0148,Gomel,Rody Effaghe Jr,45,1,normal,RSSSF
-2024-0148,Smorgon,Macviéj Dúksa,15,,normal,RSSSF
-2024-0149,Minsk,Radzivón Piačúra,36,,normal,RSSSF
-2024-0149,Minsk,Kirýl Zabiélin,39,,normal,RSSSF
-2024-0150,Arsenal Dzerzhinsk,Júryj Laviéc,24,,penalti,RSSSF
-2024-0150,Arsenal Dzerzhinsk,Daníla Godjájev,38,,normal,RSSSF
-2024-0150,Arsenal Dzerzhinsk,Dzmítryj Maciáš,85,,normal,RSSSF
-2024-0151,Neman Grodno,Leonard C. Gweth,23,,normal,RSSSF
-2024-0152,Dnepr Mogilev,Júrij Kločkóv,21,,normal,RSSSF
-2024-0152,BATE Borisov,Temúr Jíkia,45,2,normal,RSSSF
-2024-0154,Dinamo Minsk,Pedro Igor,63,,normal,RSSSF
-2024-0154,Dinamo Minsk,Trafím Mieĺničénka,89,,normal,RSSSF
-2024-0156,Arsenal Dzerzhinsk,Atila Freire,65,,normal,RSSSF
-2024-0156,Slavia Mozyr,Alexandr Şirobokov,25,,normal,RSSSF
-2024-0157,Isloch Minsk Raion,Hlieb Róŭda,26,,normal,RSSSF
-2024-0157,Isloch Minsk Raion,Hlieb Róŭda,44,,normal,RSSSF
-2024-0157,Isloch Minsk Raion,Aliaxándr Bućkó,90,2,normal,RSSSF
-2024-0158,Torpedo-BelAZ Zhodino,Aliaxiéj Zaliéski,32,,normal,RSSSF
-2024-0158,Torpedo-BelAZ Zhodino,Maxím Skávyš,51,,normal,RSSSF
-2024-0158,Torpedo-BelAZ Zhodino,Maxím Skávyš,87,,normal,RSSSF
-2024-0158,Torpedo-BelAZ Zhodino,Iĺjá Rúcki,84,,normal,RSSSF
-2024-0159,BATE Borisov,Oralhan Ömırtaëv,88,,normal,RSSSF
-2024-0160,Naftan Novopolotsk,Maxím Žítnev,5,,normal,RSSSF
-2024-0160,Naftan Novopolotsk,Maxím Žítnev,24,,normal,RSSSF
-2024-0160,Naftan Novopolotsk,Antón Sučkóŭ,68,,normal,RSSSF
-2024-0160,Dynamo Brest,Jegór Korcóv,23,,normal,RSSSF
-2024-0160,Dynamo Brest,Jegór Korcóv,56,,normal,RSSSF
-2024-0160,Dynamo Brest,Michaíl Hardziajčúk,50,,normal,RSSSF
-2024-0160,Dynamo Brest,Michaíl Hardziajčúk,62,,normal,RSSSF
-2024-0160,Dynamo Brest,Michaíl Hardziajčúk,69,,normal,RSSSF
-2024-0160,Dynamo Brest,Aliaxándr Svirépa,53,,normal,RSSSF
-2024-0161,Dinamo Minsk,Raí de Oliveira,45,2,normal,RSSSF
-2024-0161,Dinamo Minsk,Pedro Igor,76,,penalti,RSSSF
-2024-0162,Minsk,Kirýl Šaŭčénka,9,,contra,RSSSF
-2024-0162,Minsk,Moustapha Djimet,34,,normal,RSSSF
-2024-0162,Minsk,Aliaxándr Michaliénka,53,,normal,RSSSF
-2024-0162,Gomel,Fawaz Abdullahi,87,,normal,RSSSF
-2024-0163,Torpedo-BelAZ Zhodino,Maxím Skávyš,47,,normal,RSSSF
-2024-0163,Torpedo-BelAZ Zhodino,Cimafiéj Šarkóŭski,90,1,normal,RSSSF
-2024-0163,Minsk,Moustapha Djimet,2,,normal,RSSSF
-2024-0163,Minsk,Jaŭhién Malašévič,65,,normal,RSSSF
-2024-0164,Vitebsk,Karén Vardanyán,59,,normal,RSSSF
-2024-0165,Gomel,Fernando Neto,54,,normal,RSSSF
-2024-0165,Gomel,Rody Effaghe Jr,89,,normal,RSSSF
-2024-0165,Naftan Novopolotsk,Antón Sučkóŭ,11,,normal,RSSSF
-2024-0166,Neman Grodno,Páviel Savícki,51,,normal,RSSSF
-2024-0168,Dnepr Mogilev,Iĺjá Baltrušévič,67,,normal,RSSSF
-2024-0168,Dnepr Mogilev,Guilherme Brito,85,,normal,RSSSF
-2024-0168,Smorgon,Páviel Hórbač,81,,normal,RSSSF
-2024-0169,Dynamo Brest,Aliaxándr Svirépa,6,,normal,RSSSF
-2024-0169,Dynamo Brest,Hiérman Barkóŭski,45,,normal,RSSSF
-2024-0169,Arsenal Dzerzhinsk,Ruslán Mialkóŭski,61,,normal,RSSSF
-2024-0170,Isloch Minsk Raion,Aliaxándr Šasciúk,2,,normal,RSSSF
-2024-0170,BATE Borisov,Aliaxándr Anúfryjeŭ,31,,normal,RSSSF
-2024-0170,BATE Borisov,Yann E. Affi,74,,normal,RSSSF
-2024-0171,Dinamo Minsk,Steven Alfred,10,,normal,RSSSF
-2024-0171,Dinamo Minsk,Dzmítryj Padstrélaŭ,57,,normal,RSSSF
-2024-0173,BATE Borisov,Oralhan Ömırtaëv,90,4,normal,RSSSF
-2024-0173,Shakhtyor Soligorsk,Dzianís Kavaliévič,60,,normal,RSSSF
-2024-0174,Gomel,Aliaxiéj Anciliéŭski,83,,normal,RSSSF
-2024-0174,Gomel,Jahór Trajakóŭ,90,3,normal,RSSSF
-2024-0174,Dynamo Brest,Hiérman Barkóŭski,5,,normal,RSSSF
-2024-0175,Dinamo Minsk,Boni Amian,51,,normal,RSSSF
-2024-0175,Dinamo Minsk,Boni Amian,89,,normal,RSSSF
-2024-0176,Slutsk,Kirýl Capiankóŭ,33,,normal,RSSSF
-2024-0176,Arsenal Dzerzhinsk,Ruslán Mialkóŭski,75,,normal,RSSSF
-2024-0177,Vitebsk,Karén Vardanyán,27,,penalti,RSSSF
-2024-0177,Vitebsk,Semjón Jegórov,48,,normal,RSSSF
-2024-0177,Vitebsk,Dzmítryj Hirs,81,,normal,RSSSF
-2024-0178,Minsk,Cimafiéj Simaniénka,7,,normal,RSSSF
-2024-0178,Minsk,Jaŭhién Malašévič,21,,normal,RSSSF
-2024-0178,Dnepr Mogilev,Mikíta Krasnóŭ,57,,normal,RSSSF
-2024-0178,Dnepr Mogilev,Donald Dongo,81,,normal,RSSSF
-2024-0179,Naftan Novopolotsk,Ihnát Pranóvič,39,,normal,RSSSF
-2024-0179,Torpedo-BelAZ Zhodino,Dzianís Lápcieŭ,77,,normal,RSSSF
-2024-0180,Neman Grodno,Aliéh Jeŭdakímaŭ,71,,normal,RSSSF
-2024-0181,Dynamo Brest,David Tweh,73,,normal,RSSSF
-2024-0181,Slutsk,Kirýl Capiankóŭ,21,,normal,RSSSF
-2024-0181,Slutsk,Kirýl Capiankóŭ,41,,normal,RSSSF
-2024-0182,Vitebsk,Jaŭhién Krasnóŭ,45,,normal,RSSSF
-2024-0182,Vitebsk,Karén Vardanyán,77,,normal,RSSSF
-2024-0182,Minsk,Moustapha Djimet,75,,normal,RSSSF
-2024-0183,Isloch Minsk Raion,Aliaxándr Bućkó,33,,normal,RSSSF
-2024-0183,Isloch Minsk Raion,Hlieb Róŭda,38,,normal,RSSSF
-2024-0183,Isloch Minsk Raion,Jaŭhién Júdčyc,48,,normal,RSSSF
-2024-0183,Smorgon,Kirýl Lieanóvič,55,,penalti,RSSSF
-2024-0183,Smorgon,Kirýl Lieanóvič,86,,penalti,RSSSF
-2024-0184,Slavia Mozyr,Páviel Čykída,48,,penalti,RSSSF
-2024-0184,Slavia Mozyr,Andréj Šamrúk,60,,normal,RSSSF
-2024-0184,BATE Borisov,Víktar Sótnikaŭ,5,,normal,RSSSF
-2024-0184,BATE Borisov,Aliaxándr Anúfryjeŭ,40,,normal,RSSSF
-2024-0184,BATE Borisov,Oralhan Ömırtaëv,75,,normal,RSSSF
-2024-0185,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,11,,normal,RSSSF
-2024-0185,Torpedo-BelAZ Zhodino,Alimardón Şükürov,66,,normal,RSSSF
-2024-0185,Gomel,Rody Effaghe Jr,37,,penalti,RSSSF
-2024-0185,Gomel,Aliaxiéj Anciliéŭski,52,,normal,RSSSF
-2024-0186,Neman Grodno,Leonard C. Gweth,13,,normal,RSSSF
-2024-0186,Neman Grodno,Güljigit Alıkulov,17,,normal,RSSSF
-2024-0186,Neman Grodno,Páviel Savícki,29,,normal,RSSSF
-2024-0186,Neman Grodno,Júrij Pántja,90,3,normal,RSSSF
-2024-0187,Naftan Novopolotsk,Maxím Žítnev,24,,normal,RSSSF
-2024-0187,Naftan Novopolotsk,Ihnát Pranóvič,76,,normal,RSSSF
-2024-0187,Naftan Novopolotsk,Román Paparýha,88,,normal,RSSSF
-2024-0188,Dinamo Minsk,Steven Alfred,4,,normal,RSSSF
-2024-0188,Dinamo Minsk,Steven Alfred,36,,normal,RSSSF
-2024-0188,Dinamo Minsk,Aliaxiéj Haŭrylóvič,70,,normal,RSSSF
-2024-0189,Naftan Novopolotsk,Antón Sučkóŭ,35,,normal,RSSSF
-2024-0189,Dinamo Minsk,Raí de Oliveira,11,,normal,RSSSF
-2024-0189,Dinamo Minsk,Aliaxiéj Haŭrylóvič,63,,normal,RSSSF
-2024-0190,Dinamo Minsk,Vadzím Pihás,34,,normal,RSSSF
-2024-0190,Dinamo Minsk,Steven Alfred,74,,normal,RSSSF
-2024-0191,Vitebsk,Michaíl Kaliádka,16,,contra,RSSSF
-2024-0191,Vitebsk,Karén Vardanyán,27,,normal,RSSSF
-2024-0191,Vitebsk,Dzmítryj Hirs,34,,normal,RSSSF
-2024-0191,Vitebsk,Ramán Lisóŭski,90,3,normal,RSSSF
-2024-0193,Smorgon,Rayan-Elie Guibero,12,,normal,RSSSF
-2024-0193,Smorgon,Andréj Lieŭkaviéc,86,,penalti,RSSSF
-2024-0194,BATE Borisov,Iĺjá Aliexijévič,30,,normal,RSSSF
-2024-0194,BATE Borisov,Uladzisláŭ Rusiénčyk,53,,normal,RSSSF
-2024-0194,BATE Borisov,Uladzisláŭ Rusiénčyk,58,,normal,RSSSF
-2024-0194,Arsenal Dzerzhinsk,Ramán Viahiéra,44,,normal,RSSSF
-2024-0194,Arsenal Dzerzhinsk,Daníla Godjájev,55,,normal,RSSSF
-2024-0195,Gomel,Fernando Neto,49,,normal,RSSSF
-2024-0195,Dnepr Mogilev,Gabriel Feliciano,51,,normal,RSSSF
-2024-0196,Minsk,Moustapha Djimet,8,,normal,RSSSF
-2024-0196,Minsk,Moustapha Djimet,63,,normal,RSSSF
-2024-0196,Minsk,Moustapha Djimet,68,,normal,RSSSF
-2024-0196,Isloch Minsk Raion,Aliaxándr Bućkó,86,,normal,RSSSF
-2024-0196,Isloch Minsk Raion,Aliaxándr Bućkó,90,4,normal,RSSSF
-2024-0197,Torpedo-BelAZ Zhodino,Maxím Skávyš,66,,normal,RSSSF
-2024-0197,Torpedo-BelAZ Zhodino,Antón Kavalióŭ,70,,normal,RSSSF
-2024-0197,Torpedo-BelAZ Zhodino,Aliaxiéj Butarévič,85,,normal,RSSSF
-2024-0197,Dynamo Brest,Jegór Korcóv,64,,normal,RSSSF
-2024-0198,Arsenal Dzerzhinsk,Daníla Godjájev,34,,normal,RSSSF
-2024-0198,Dinamo Minsk,Raí de Oliveira,39,,normal,RSSSF
-2024-0198,Dinamo Minsk,Stanislaŭ Atraškievič,78,,contra,RSSSF
+2024-0084,Arsenal Dzerzhinsk,Daníla Godjájev,34,,normal,RSSSF
+2024-0084,Dinamo Minsk,Raí de Oliveira,39,,normal,RSSSF
+2024-0084,Dinamo Minsk,Stanislaŭ Atraškievič,78,,contra,RSSSF
+2024-0085,Naftan Novopolotsk,Román Paparýha,45,,penalti,RSSSF
+2024-0085,Naftan Novopolotsk,Román Paparýha,70,,normal,RSSSF
+2024-0085,Isloch Minsk Raion,Aliaxándr Šasciúk,52,,penalti,RSSSF
+2024-0086,Neman Grodno,Güljigit Alıkulov,11,,normal,RSSSF
+2024-0086,Neman Grodno,Güljigit Alıkulov,38,,normal,RSSSF
+2024-0088,Torpedo-BelAZ Zhodino,Dzianis Liavicki,14,,normal,RSSSF
+2024-0088,Torpedo-BelAZ Zhodino,Iĺjá Rúcki,57,,normal,RSSSF
+2024-0088,Torpedo-BelAZ Zhodino,Aliaxandr Xienafontaŭ,68,,normal,RSSSF
+2024-0088,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,89,,normal,RSSSF
+2024-0088,Dnepr Mogilev,Júrij Kločkóv,39,,normal,RSSSF
+2024-0088,Dnepr Mogilev,Mikalaj Sobalieŭ,88,,normal,RSSSF
+2024-0089,Isloch Minsk Raion,Valieryj Siańko,33,,normal,RSSSF
+2024-0090,Torpedo-BelAZ Zhodino,Maxím Skávyš,47,,normal,RSSSF
+2024-0091,Dynamo Brest,Jegór Korcóv,21,,normal,RSSSF
+2024-0091,Dynamo Brest,Jegór Korcóv,45,,normal,RSSSF
+2024-0091,Dynamo Brest,Jegór Korcóv,77,,normal,RSSSF
+2024-0091,Dynamo Brest,Maxím Kasaráb,60,,normal,RSSSF
+2024-0091,Dynamo Brest,Michaíl Hardziajčúk,61,,normal,RSSSF
+2024-0091,Dynamo Brest,Hiérman Barkóŭski,70,,normal,RSSSF
+2024-0091,Dnepr Mogilev,Daniíl Vigóvskij,52,,normal,RSSSF
+2024-0092,Neman Grodno,Leonard Gweth,76,,normal,RSSSF
+2024-0093,Dinamo Minsk,Aliaxándr Sialiáva,15,,normal,RSSSF
+2024-0093,Dinamo Minsk,Uladzimir Chvaščynski,18,,normal,RSSSF
+2024-0093,Dinamo Minsk,Paviel Siadźko,42,,penalti,RSSSF
+2024-0093,Dinamo Minsk,Ramán Biehunóŭ,55,,normal,RSSSF
+2024-0093,Dinamo Minsk,Raymond Adeola,65,,normal,RSSSF
+2024-0094,Arsenal Dzerzhinsk,Daníla Godjájev,51,,normal,RSSSF
+2024-0094,Arsenal Dzerzhinsk,Dmitrij Radikovskij,53,,normal,RSSSF
+2024-0096,Slavia Mozyr,Uladzislaŭ Ložkin,64,,normal,RSSSF
+2024-0096,Minsk,Daniil Dušeŭski,77,,normal,RSSSF
+2024-0097,Gomel,Rody Effaghe Jr,86,,normal,RSSSF
+2024-0097,Shakhtyor Soligorsk,Uladzisláŭ Kábyšaŭ,46,,normal,RSSSF
+2024-0097,Shakhtyor Soligorsk,Dzianís Kavaliévič,54,,normal,RSSSF
+2024-0098,Smorgon,Jonathan John,22,,normal,RSSSF
+2024-0098,Smorgon,Kirýl Lieanóvič,36,,normal,RSSSF
+2024-0098,Smorgon,Ciaréncij Lucévič,74,,normal,RSSSF
+2024-0098,Smorgon,Ciaréncij Lucévič,77,,normal,RSSSF
+2024-0098,Slutsk,Uladzislaŭ Syčoŭ,11,,normal,RSSSF
+2024-0099,BATE Borisov,Alieh Nikifarenka,17,,normal,RSSSF
+2024-0099,BATE Borisov,Alieh Nikifarenka,23,,normal,RSSSF
+2024-0099,BATE Borisov,Aliaxándr Anúfryjeŭ,26,,normal,RSSSF
+2024-0099,Dynamo Brest,Hiérman Barkóŭski,67,,normal,RSSSF
+2024-0100,Minsk,Cimafiéj Simaniénka,90,2,normal,RSSSF
+2024-0100,Arsenal Dzerzhinsk,Ruslán Mialkóŭski,20,,normal,RSSSF
+2024-0100,Arsenal Dzerzhinsk,Aliaxandr A. Pazniak,36,,normal,RSSSF
+2024-0101,Slavia Mozyr,Páviel Čykída,90,4,penalti,RSSSF
+2024-0102,Dinamo Minsk,Paviel Siadźko,38,,penalti,RSSSF
+2024-0102,Dinamo Minsk,Trafím Mieĺničénka,83,,normal,RSSSF
+2024-0102,Neman Grodno,Güljigit Alıkulov,72,,normal,RSSSF
+2024-0103,Dnepr Mogilev,Donald Dongo,55,,normal,RSSSF
+2024-0103,Vitebsk,Ruslán Ciévieraŭ,44,,normal,RSSSF
+2024-0103,Vitebsk,Mihaíl Bašílov,79,,normal,RSSSF
+2024-0104,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,90,,normal,RSSSF
+2024-0105,Dynamo Brest,Jegór Korcóv,82,,normal,RSSSF
+2024-0105,Vitebsk,Karén Vardanián,54,,normal,RSSSF
+2024-0107,Dinamo Minsk,Dzmítryj Padstrélaŭ,26,,normal,RSSSF
+2024-0107,Dinamo Minsk,Igoŕ Školik,52,,normal,RSSSF
+2024-0108,Neman Grodno,Páviel Savícki,7,,penalti,RSSSF
+2024-0108,Neman Grodno,Páviel Savícki,70,,normal,RSSSF
+2024-0108,Smorgon,Mohamed Bamba,43,,normal,RSSSF
+2024-0109,Shakhtyor Soligorsk,Andrej Dzienisiuk,69,,normal,RSSSF
+2024-0110,Naftan Novopolotsk,Román Paparýha,1,,normal,RSSSF
+2024-0110,Naftan Novopolotsk,Román Paparýha,42,,normal,RSSSF
+2024-0110,Naftan Novopolotsk,Antón Sučkóŭ,33,,normal,RSSSF
+2024-0111,Isloch Minsk Raion,Aliaxándr Šasciúk,54,,normal,RSSSF
+2024-0111,Dnepr Mogilev,Maxim Kovieĺ,90,4,contra,RSSSF
+2024-0112,Slutsk,Oralhan Ömırtaëv,67,,normal,RSSSF
+2024-0113,Dinamo Minsk,Paviel Siadźko,17,,normal,RSSSF
+2024-0114,Torpedo-BelAZ Zhodino,Aliaxiéj Zaliéski,12,,penalti,RSSSF
+2024-0114,Torpedo-BelAZ Zhodino,Maxim Miakiš,19,,normal,RSSSF
+2024-0114,Torpedo-BelAZ Zhodino,Maxím Skávyš,41,,normal,RSSSF
+2024-0115,Gomel,Iľja Griščenko,34,,normal,RSSSF
+2024-0115,Gomel,Rody Effaghe Jr,44,,normal,RSSSF
+2024-0115,Gomel,Rody Effaghe Jr,83,,normal,RSSSF
+2024-0115,Gomel,Paviel Nazaranka,80,,normal,RSSSF
+2024-0115,Gomel,Uladzislaŭ Jackievič,88,,normal,RSSSF
+2024-0117,Isloch Minsk Raion,Aliaxándr Šasciúk,52,,normal,RSSSF
+2024-0118,Dnepr Mogilev,Mikíta Krasnóŭ,31,,penalti,RSSSF
+2024-0118,Dnepr Mogilev,Aliaxandr Aliexandrovič,75,,normal,RSSSF
+2024-0118,Shakhtyor Soligorsk,Dzianís Kavaliévič,10,,normal,RSSSF
+2024-0118,Shakhtyor Soligorsk,Uladzisláŭ Kábyšaŭ,73,,normal,RSSSF
+2024-0118,Shakhtyor Soligorsk,Dzmitryj Alisiejka,86,,contra,RSSSF
+2024-0119,Neman Grodno,Páviel Savícki,5,,normal,RSSSF
+2024-0119,Neman Grodno,Güljigit Alıkulov,74,,normal,RSSSF
+2024-0120,Naftan Novopolotsk,Mikita Bylinkin,81,,contra,RSSSF
+2024-0120,Slutsk,Uladzislaŭ Syčoŭ,27,,normal,RSSSF
+2024-0120,Slutsk,Siarhiéj Pušniakóŭ,57,,normal,RSSSF
+2024-0120,Slutsk,Oralhan Ömırtaëv,66,,normal,RSSSF
+2024-0120,Slutsk,Oralhan Ömırtaëv,76,,normal,RSSSF
+2024-0121,Minsk,Uladzisláŭ Varáksa,41,,normal,RSSSF
+2024-0122,Vitebsk,Iĺjá Lukašévič (Šac),19,,contra,RSSSF
+2024-0122,Vitebsk,Karén Vardanián,55,,normal,RSSSF
+2024-0122,Shakhtyor Soligorsk,Uladzisláŭ Kábyšaŭ,41,,penalti,RSSSF
+2024-0123,Dnepr Mogilev,Júrij Kločkóv,69,,penalti,RSSSF
+2024-0123,Slavia Mozyr,Andréj Salaviéj,81,,normal,RSSSF
+2024-0123,Slavia Mozyr,Andréj Salaviéj,88,,normal,RSSSF
+2024-0124,Gomel,Andréj Patápienka,32,,normal,RSSSF
+2024-0124,Slutsk,Nikíta M. Méľnikov,8,,normal,RSSSF
+2024-0124,Slutsk,Vadzím Kurlóvič,48,,normal,RSSSF
+2024-0125,Dynamo Brest,Hiérman Barkóŭski,21,,normal,RSSSF
+2024-0125,Dynamo Brest,Michaíl Hardziajčúk,46,,normal,RSSSF
+2024-0125,Dynamo Brest,Michaíl Hardziajčúk,78,,penalti,RSSSF
+2024-0125,Isloch Minsk Raion,Aliaxándr Šasciúk,40,,normal,RSSSF
+2024-0125,Isloch Minsk Raion,Ibrahim Fard,53,,normal,RSSSF
+2024-0126,Torpedo-BelAZ Zhodino,Maxím Skávyš,34,,normal,RSSSF
+2024-0126,Arsenal Dzerzhinsk,Aliaxiéj Zaliéski,88,,contra,RSSSF
+2024-0127,Slavia Mozyr,Kirýl Sidarénka,19,,penalti,RSSSF
+2024-0127,Vitebsk,Ruslán Ciévieraŭ,14,,normal,RSSSF
+2024-0127,Vitebsk,Jaŭhién Krasnóŭ,90,2,penalti,RSSSF
+2024-0128,BATE Borisov,Temúr Jíkia,52,,penalti,RSSSF
+2024-0128,Naftan Novopolotsk,Román Paparýha,90,3,normal,RSSSF
+2024-0129,Isloch Minsk Raion,Radzivón Miadzviédzieŭ,90,4,normal,RSSSF
+2024-0130,Dynamo Brest,Iĺjá Čarniák,18,,normal,RSSSF
+2024-0130,Dynamo Brest,Dzianís Kavaliévič,83,,normal,RSSSF
+2024-0131,Arsenal Dzerzhinsk,Vadím Harutyunyán,22,,normal,RSSSF
+2024-0131,Arsenal Dzerzhinsk,Jahór Bábič,56,,normal,RSSSF
+2024-0131,Arsenal Dzerzhinsk,Arcióm Piatrénka,,,normal,RSSSF
+2024-0131,Dnepr Mogilev,Júrij Kločkóv,78,,penalti,RSSSF
+2024-0132,Neman Grodno,Páviel Savícki,83,,normal,RSSSF
+2024-0132,Gomel,Rody Effaghe Jr,12,,normal,RSSSF
+2024-0133,Slutsk,Kirýl Capiankóŭ,6,,normal,RSSSF
+2024-0134,Dynamo Brest,Siarhiéj Kisliák,17,,normal,RSSSF
+2024-0134,Dynamo Brest,Stane Essono,45,,normal,RSSSF
+2024-0134,Dynamo Brest,Dzianís Kavaliévič,70,,normal,RSSSF
+2024-0136,Dnepr Mogilev,Mikíta Krasnóŭ,48,,normal,RSSSF
+2024-0136,Dnepr Mogilev,Júrij Kločkóv,90,5,normal,RSSSF
+2024-0136,Slutsk,Siarhiéj Pušniakóŭ,8,,normal,RSSSF
+2024-0136,Slutsk,Iván Júryn,12,,normal,RSSSF
+2024-0136,Slutsk,Kirýl Capiankóŭ,45,1,normal,RSSSF
+2024-0138,Torpedo-BelAZ Zhodino,Cimafiéj Šarkóŭski,72,,normal,RSSSF
+2024-0138,Neman Grodno,Leonard C. Gweth,55,,normal,RSSSF
+2024-0138,Neman Grodno,Andréj Vasíĺjev,67,,normal,RSSSF
+2024-0138,Neman Grodno,Páviel Savícki,77,,normal,RSSSF
+2024-0138,Neman Grodno,Maxím Kraŭcóŭ,88,,normal,RSSSF
+2024-0139,Gomel,Rody Effaghe Jr,42,,normal,RSSSF
+2024-0139,Gomel,Fawaz Abdullahi,64,,normal,RSSSF
+2024-0140,Smorgon,Abdoul A. Touré,56,,normal,RSSSF
+2024-0140,Minsk,Cimafiéj Simaniénka,44,,normal,RSSSF
+2024-0141,Arsenal Dzerzhinsk,Júryj Laviéc,50,,penalti,RSSSF
+2024-0141,Arsenal Dzerzhinsk,Júryj Laviéc,90,6,normal,RSSSF
+2024-0141,Arsenal Dzerzhinsk,Vadím Harutyunyán,,,normal,RSSSF
+2024-0141,Isloch Minsk Raion,Miras Köbeëv,27,,normal,RSSSF
+2024-0142,Slutsk,Siarhiéj Pušniakóŭ,61,,normal,RSSSF
+2024-0142,Slutsk,Iĺjá Cišúraŭ,86,,normal,RSSSF
+2024-0143,Minsk,Radzivón Piačúra,67,,normal,RSSSF
+2024-0143,Minsk,Jaŭhién Malašévič,74,,normal,RSSSF
+2024-0143,Minsk,Eduárd Žaŭniéraŭ,90,3,normal,RSSSF
+2024-0143,Dynamo Brest,Hiérman Barkóŭski,3,,normal,RSSSF
+2024-0143,Dynamo Brest,Michaíl Hardziajčúk,55,,normal,RSSSF
+2024-0144,Shakhtyor Soligorsk,Páviel Čykída,64,,contra,RSSSF
+2024-0145,Smorgon,Abdoul A. Touré,27,,normal,RSSSF
+2024-0146,BATE Borisov,Oralhan Ömırtaëv,82,,normal,RSSSF
+2024-0146,Torpedo-BelAZ Zhodino,Vadzím Pabudziéj,10,,normal,RSSSF
+2024-0146,Torpedo-BelAZ Zhodino,Maxím Skávyš,49,,normal,RSSSF
+2024-0147,Neman Grodno,Páviel Savícki,25,,normal,RSSSF
+2024-0147,Neman Grodno,Güljigit Alıkulov,57,,normal,RSSSF
+2024-0147,Neman Grodno,Júrij Pántja,63,,normal,RSSSF
+2024-0147,Dnepr Mogilev,Júrij Kločkóv,18,,normal,RSSSF
+2024-0148,Dynamo Brest,Uladzisláŭ Liach,10,,normal,RSSSF
+2024-0148,Dynamo Brest,Uladzisláŭ Liach,45,,normal,RSSSF
+2024-0148,Dynamo Brest,Aliaxándr Svirépa,53,,normal,RSSSF
+2024-0149,Gomel,Jevhénij Čahovéć,9,,normal,RSSSF
+2024-0149,Gomel,Rody Effaghe Jr,45,1,normal,RSSSF
+2024-0149,Smorgon,Macviéj Dúksa,15,,normal,RSSSF
+2024-0150,Minsk,Radzivón Piačúra,36,,normal,RSSSF
+2024-0150,Minsk,Kirýl Zabiélin,39,,normal,RSSSF
+2024-0151,Arsenal Dzerzhinsk,Júryj Laviéc,24,,penalti,RSSSF
+2024-0151,Arsenal Dzerzhinsk,Daníla Godjájev,38,,normal,RSSSF
+2024-0151,Arsenal Dzerzhinsk,Dzmítryj Maciáš,85,,normal,RSSSF
+2024-0152,Neman Grodno,Leonard C. Gweth,23,,normal,RSSSF
+2024-0153,Dnepr Mogilev,Júrij Kločkóv,21,,normal,RSSSF
+2024-0153,BATE Borisov,Temúr Jíkia,45,2,normal,RSSSF
+2024-0155,Dinamo Minsk,Pedro Igor,63,,normal,RSSSF
+2024-0155,Dinamo Minsk,Trafím Mieĺničénka,89,,normal,RSSSF
+2024-0157,Arsenal Dzerzhinsk,Atila Freire,65,,normal,RSSSF
+2024-0157,Slavia Mozyr,Alexandr Şirobokov,25,,normal,RSSSF
+2024-0158,Isloch Minsk Raion,Hlieb Róŭda,26,,normal,RSSSF
+2024-0158,Isloch Minsk Raion,Hlieb Róŭda,44,,normal,RSSSF
+2024-0158,Isloch Minsk Raion,Aliaxándr Bućkó,90,2,normal,RSSSF
+2024-0159,Torpedo-BelAZ Zhodino,Aliaxiéj Zaliéski,32,,normal,RSSSF
+2024-0159,Torpedo-BelAZ Zhodino,Maxím Skávyš,51,,normal,RSSSF
+2024-0159,Torpedo-BelAZ Zhodino,Maxím Skávyš,87,,normal,RSSSF
+2024-0159,Torpedo-BelAZ Zhodino,Iĺjá Rúcki,84,,normal,RSSSF
+2024-0160,BATE Borisov,Oralhan Ömırtaëv,88,,normal,RSSSF
+2024-0161,Naftan Novopolotsk,Maxím Žítnev,5,,normal,RSSSF
+2024-0161,Naftan Novopolotsk,Maxím Žítnev,24,,normal,RSSSF
+2024-0161,Naftan Novopolotsk,Antón Sučkóŭ,68,,normal,RSSSF
+2024-0161,Dynamo Brest,Jegór Korcóv,23,,normal,RSSSF
+2024-0161,Dynamo Brest,Jegór Korcóv,56,,normal,RSSSF
+2024-0161,Dynamo Brest,Michaíl Hardziajčúk,50,,normal,RSSSF
+2024-0161,Dynamo Brest,Michaíl Hardziajčúk,62,,normal,RSSSF
+2024-0161,Dynamo Brest,Michaíl Hardziajčúk,69,,normal,RSSSF
+2024-0161,Dynamo Brest,Aliaxándr Svirépa,53,,normal,RSSSF
+2024-0162,Dinamo Minsk,Raí de Oliveira,45,2,normal,RSSSF
+2024-0162,Dinamo Minsk,Pedro Igor,76,,penalti,RSSSF
+2024-0163,Minsk,Kirýl Šaŭčénka,9,,contra,RSSSF
+2024-0163,Minsk,Moustapha Djimet,34,,normal,RSSSF
+2024-0163,Minsk,Aliaxándr Michaliénka,53,,normal,RSSSF
+2024-0163,Gomel,Fawaz Abdullahi,87,,normal,RSSSF
+2024-0164,Torpedo-BelAZ Zhodino,Maxím Skávyš,47,,normal,RSSSF
+2024-0164,Torpedo-BelAZ Zhodino,Cimafiéj Šarkóŭski,90,1,normal,RSSSF
+2024-0164,Minsk,Moustapha Djimet,2,,normal,RSSSF
+2024-0164,Minsk,Jaŭhién Malašévič,65,,normal,RSSSF
+2024-0165,Vitebsk,Karén Vardanyán,59,,normal,RSSSF
+2024-0166,Gomel,Fernando Neto,54,,normal,RSSSF
+2024-0166,Gomel,Rody Effaghe Jr,89,,normal,RSSSF
+2024-0166,Naftan Novopolotsk,Antón Sučkóŭ,11,,normal,RSSSF
+2024-0167,Neman Grodno,Páviel Savícki,51,,normal,RSSSF
+2024-0169,Dnepr Mogilev,Iĺjá Baltrušévič,67,,normal,RSSSF
+2024-0169,Dnepr Mogilev,Guilherme Brito,85,,normal,RSSSF
+2024-0169,Smorgon,Páviel Hórbač,81,,normal,RSSSF
+2024-0170,Dynamo Brest,Aliaxándr Svirépa,6,,normal,RSSSF
+2024-0170,Dynamo Brest,Hiérman Barkóŭski,45,,normal,RSSSF
+2024-0170,Arsenal Dzerzhinsk,Ruslán Mialkóŭski,61,,normal,RSSSF
+2024-0171,Isloch Minsk Raion,Aliaxándr Šasciúk,2,,normal,RSSSF
+2024-0171,BATE Borisov,Aliaxándr Anúfryjeŭ,31,,normal,RSSSF
+2024-0171,BATE Borisov,Yann E. Affi,74,,normal,RSSSF
+2024-0172,Dinamo Minsk,Steven Alfred,10,,normal,RSSSF
+2024-0172,Dinamo Minsk,Dzmítryj Padstrélaŭ,57,,normal,RSSSF
+2024-0174,BATE Borisov,Oralhan Ömırtaëv,90,4,normal,RSSSF
+2024-0174,Shakhtyor Soligorsk,Dzianís Kavaliévič,60,,normal,RSSSF
+2024-0175,Gomel,Aliaxiéj Anciliéŭski,83,,normal,RSSSF
+2024-0175,Gomel,Jahór Trajakóŭ,90,3,normal,RSSSF
+2024-0175,Dynamo Brest,Hiérman Barkóŭski,5,,normal,RSSSF
+2024-0176,Dinamo Minsk,Boni Amian,51,,normal,RSSSF
+2024-0176,Dinamo Minsk,Boni Amian,89,,normal,RSSSF
+2024-0177,Slutsk,Kirýl Capiankóŭ,33,,normal,RSSSF
+2024-0177,Arsenal Dzerzhinsk,Ruslán Mialkóŭski,75,,normal,RSSSF
+2024-0178,Vitebsk,Karén Vardanyán,27,,penalti,RSSSF
+2024-0178,Vitebsk,Semjón Jegórov,48,,normal,RSSSF
+2024-0178,Vitebsk,Dzmítryj Hirs,81,,normal,RSSSF
+2024-0179,Minsk,Cimafiéj Simaniénka,7,,normal,RSSSF
+2024-0179,Minsk,Jaŭhién Malašévič,21,,normal,RSSSF
+2024-0179,Dnepr Mogilev,Mikíta Krasnóŭ,57,,normal,RSSSF
+2024-0179,Dnepr Mogilev,Donald Dongo,81,,normal,RSSSF
+2024-0180,Naftan Novopolotsk,Ihnát Pranóvič,39,,normal,RSSSF
+2024-0180,Torpedo-BelAZ Zhodino,Dzianís Lápcieŭ,77,,normal,RSSSF
+2024-0181,Neman Grodno,Aliéh Jeŭdakímaŭ,71,,normal,RSSSF
+2024-0182,Dynamo Brest,David Tweh,73,,normal,RSSSF
+2024-0182,Slutsk,Kirýl Capiankóŭ,21,,normal,RSSSF
+2024-0182,Slutsk,Kirýl Capiankóŭ,41,,normal,RSSSF
+2024-0183,Vitebsk,Jaŭhién Krasnóŭ,45,,normal,RSSSF
+2024-0183,Vitebsk,Karén Vardanyán,77,,normal,RSSSF
+2024-0183,Minsk,Moustapha Djimet,75,,normal,RSSSF
+2024-0184,Isloch Minsk Raion,Aliaxándr Bućkó,33,,normal,RSSSF
+2024-0184,Isloch Minsk Raion,Hlieb Róŭda,38,,normal,RSSSF
+2024-0184,Isloch Minsk Raion,Jaŭhién Júdčyc,48,,normal,RSSSF
+2024-0184,Smorgon,Kirýl Lieanóvič,55,,penalti,RSSSF
+2024-0184,Smorgon,Kirýl Lieanóvič,86,,penalti,RSSSF
+2024-0185,Slavia Mozyr,Páviel Čykída,48,,penalti,RSSSF
+2024-0185,Slavia Mozyr,Andréj Šamrúk,60,,normal,RSSSF
+2024-0185,BATE Borisov,Víktar Sótnikaŭ,5,,normal,RSSSF
+2024-0185,BATE Borisov,Aliaxándr Anúfryjeŭ,40,,normal,RSSSF
+2024-0185,BATE Borisov,Oralhan Ömırtaëv,75,,normal,RSSSF
+2024-0186,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,11,,normal,RSSSF
+2024-0186,Torpedo-BelAZ Zhodino,Alimardón Şükürov,66,,normal,RSSSF
+2024-0186,Gomel,Rody Effaghe Jr,37,,penalti,RSSSF
+2024-0186,Gomel,Aliaxiéj Anciliéŭski,52,,normal,RSSSF
+2024-0187,Neman Grodno,Leonard C. Gweth,13,,normal,RSSSF
+2024-0187,Neman Grodno,Güljigit Alıkulov,17,,normal,RSSSF
+2024-0187,Neman Grodno,Páviel Savícki,29,,normal,RSSSF
+2024-0187,Neman Grodno,Júrij Pántja,90,3,normal,RSSSF
+2024-0188,Naftan Novopolotsk,Maxím Žítnev,24,,normal,RSSSF
+2024-0188,Naftan Novopolotsk,Ihnát Pranóvič,76,,normal,RSSSF
+2024-0188,Naftan Novopolotsk,Román Paparýha,88,,normal,RSSSF
+2024-0189,Dinamo Minsk,Steven Alfred,4,,normal,RSSSF
+2024-0189,Dinamo Minsk,Steven Alfred,36,,normal,RSSSF
+2024-0189,Dinamo Minsk,Aliaxiéj Haŭrylóvič,70,,normal,RSSSF
+2024-0190,Naftan Novopolotsk,Antón Sučkóŭ,35,,normal,RSSSF
+2024-0190,Dinamo Minsk,Raí de Oliveira,11,,normal,RSSSF
+2024-0190,Dinamo Minsk,Aliaxiéj Haŭrylóvič,63,,normal,RSSSF
+2024-0191,Dinamo Minsk,Vadzím Pihás,34,,normal,RSSSF
+2024-0191,Dinamo Minsk,Steven Alfred,74,,normal,RSSSF
+2024-0192,Vitebsk,Michaíl Kaliádka,16,,contra,RSSSF
+2024-0192,Vitebsk,Karén Vardanyán,27,,normal,RSSSF
+2024-0192,Vitebsk,Dzmítryj Hirs,34,,normal,RSSSF
+2024-0192,Vitebsk,Ramán Lisóŭski,90,3,normal,RSSSF
+2024-0194,Smorgon,Rayan-Elie Guibero,12,,normal,RSSSF
+2024-0194,Smorgon,Andréj Lieŭkaviéc,86,,penalti,RSSSF
+2024-0195,BATE Borisov,Iĺjá Aliexijévič,30,,normal,RSSSF
+2024-0195,BATE Borisov,Uladzisláŭ Rusiénčyk,53,,normal,RSSSF
+2024-0195,BATE Borisov,Uladzisláŭ Rusiénčyk,58,,normal,RSSSF
+2024-0195,Arsenal Dzerzhinsk,Ramán Viahiéra,44,,normal,RSSSF
+2024-0195,Arsenal Dzerzhinsk,Daníla Godjájev,55,,normal,RSSSF
+2024-0196,Gomel,Fernando Neto,49,,normal,RSSSF
+2024-0196,Dnepr Mogilev,Gabriel Feliciano,51,,normal,RSSSF
+2024-0197,Minsk,Moustapha Djimet,8,,normal,RSSSF
+2024-0197,Minsk,Moustapha Djimet,63,,normal,RSSSF
+2024-0197,Minsk,Moustapha Djimet,68,,normal,RSSSF
+2024-0197,Isloch Minsk Raion,Aliaxándr Bućkó,86,,normal,RSSSF
+2024-0197,Isloch Minsk Raion,Aliaxándr Bućkó,90,4,normal,RSSSF
+2024-0198,Torpedo-BelAZ Zhodino,Maxím Skávyš,66,,normal,RSSSF
+2024-0198,Torpedo-BelAZ Zhodino,Antón Kavalióŭ,70,,normal,RSSSF
+2024-0198,Torpedo-BelAZ Zhodino,Aliaxiéj Butarévič,85,,normal,RSSSF
+2024-0198,Dynamo Brest,Jegór Korcóv,64,,normal,RSSSF
 2024-0200,Dnepr Mogilev,Daniíl Vigóvskij,81,,normal,RSSSF
 2024-0200,Torpedo-BelAZ Zhodino,Vadzím Pabudziéj,75,,normal,RSSSF
 2024-0201,Dynamo Brest,Michaíl Hardziajčúk,34,,penalti,RSSSF
@@ -9829,177 +9829,182 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0124,Slavia Mozyr,Uladzisláŭ Pólaz,35,,normal,RSSSF
 2025-0124,Isloch Minsk Raion,Aliaxándr Šasciúk,61,,normal,RSSSF
 2025-0125,Maxline Vitebsk,Zachár Vólkaŭ,15,,normal,RSSSF
-2025-0126,Molodechno,Artúr Sagítov,5,,normal,RSSSF
-2025-0126,Molodechno,Jahór Imiarákaŭ,68,,normal,RSSSF
-2025-0126,Molodechno,Iĺjá Kóvaĺ,90,1,normal,RSSSF
-2025-0126,Neman Grodno,Valon Ahmedi,51,,normal,RSSSF
-2025-0126,Neman Grodno,Jahór Zubóvič,82,,normal,RSSSF
-2025-0127,Gomel,Raymond Adeola,42,,normal,RSSSF
-2025-0128,Slavia Mozyr,Andréj Salavéj,27,,normal,RSSSF
-2025-0128,Slavia Mozyr,Mikaláj Ivanóŭ,90,4,normal,RSSSF
-2025-0129,Isloch Minsk Raion,Uladzímir Chvaščýnski,49,,normal,RSSSF
-2025-0129,Isloch Minsk Raion,Maxím Kavaliévič,64,,normal,RSSSF
-2025-0131,Vitebsk,Dmítrij Radikóvskij,33,,normal,RSSSF
-2025-0131,Minsk,Aliaxándr Makáś,27,,normal,RSSSF
-2025-0131,Minsk,Arcióm Túryč,42,,normal,RSSSF
-2025-0132,Maxline Vitebsk,Mikíta Baranók,37,,normal,RSSSF
-2025-0132,Maxline Vitebsk,Aliéh Nikifarénka,52,,normal,RSSSF
-2025-0132,Maxline Vitebsk,Aliéh Nikifarénka,71,,normal,RSSSF
-2025-0132,Maxline Vitebsk,Aliaxiéj Naskó,78,,normal,RSSSF
-2025-0133,Dinamo Minsk,Páviel Apiaciónak,21,,normal,RSSSF
-2025-0133,Dinamo Minsk,Kiryl Pramudraŭ,32,,contra,RSSSF
-2025-0133,Dinamo Minsk,Jaŭhién Malašévič,44,,normal,RSSSF
-2025-0133,Dinamo Minsk,Mikíta Dziémčanka,48,,normal,RSSSF
-2025-0134,Dynamo Brest,Jegór Korcóv,23,,normal,RSSSF
-2025-0134,Dynamo Brest,Ígoŕ Konoválov,85,,normal,RSSSF
-2025-0136,Slavia Mozyr,Uladzisláŭ Pólaz,54,,normal,RSSSF
-2025-0136,Slavia Mozyr,Olexándr Batýščev,65,,normal,RSSSF
-2025-0136,Gomel,Raymond Adeola,82,,penalti,RSSSF
-2025-0137,Smorgon,Andréj Lieŭkaviéc,3,,penalti,RSSSF
-2025-0137,Arsenal Dzerzhinsk,Dzmitryj Lucik,4,,normal,RSSSF
-2025-0138,BATE Borisov,Maxím Samatój,34,,contra,RSSSF
-2025-0138,BATE Borisov,Yao Jean Charles,69,,normal,RSSSF
-2025-0138,Molodechno,Jean-Paul Assoumou Mba,89,,normal,RSSSF
-2025-0139,Naftan Novopolotsk,Ališér Rahímov,45,,normal,RSSSF
-2025-0139,Naftan Novopolotsk,Kirýl Lieanóvič,78,,normal,RSSSF
-2025-0139,Naftan Novopolotsk,Kirýl Lieanóvič,89,,normal,RSSSF
-2025-0140,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,4,,normal,RSSSF
-2025-0140,Torpedo-BelAZ Zhodino,Steven Alfred,79,,normal,RSSSF
-2025-0140,Slutsk,Jahór Chraliankóŭ,25,,normal,RSSSF
-2025-0140,Slutsk,Nikíta Hrisánfov,77,,normal,RSSSF
-2025-0141,Maxline Vitebsk,Aliaxiéj Naskó,84,,normal,RSSSF
-2025-0141,Dynamo Brest,Adewale Oladoye,39,,normal,RSSSF
-2025-0142,Isloch Minsk Raion,Aliaxándr Šasciúk,41,,normal,RSSSF
-2025-0143,Gomel,Daniíl Silínski,16,,normal,RSSSF
-2025-0143,Gomel,Cimafiéj Simaniénka,40,,normal,RSSSF
-2025-0143,BATE Borisov,Uladzisláŭ U. Jackiévič,34,,normal,RSSSF
-2025-0143,BATE Borisov,Arsiénij Ahiéjeŭ,80,,normal,RSSSF
-2025-0143,BATE Borisov,Vadzím Kisialióŭ,88,,penalti,RSSSF
-2025-0144,Maxline Vitebsk,Zachár Vólkaŭ,5,,normal,RSSSF
-2025-0144,Maxline Vitebsk,Siarhiéj Balanóvič,74,,normal,RSSSF
-2025-0145,Smorgon,Maxím Budźkó,3,,normal,RSSSF
-2025-0146,Arsenal Dzerzhinsk,Kirýl Pramúdraŭ,51,,contra,RSSSF
-2025-0146,Torpedo-BelAZ Zhodino,Kirýl Pramúdraŭ,33,,normal,RSSSF
-2025-0147,Molodechno,Nikíta Šélest,76,,normal,RSSSF
-2025-0147,Minsk,Charles M. Ikechukwu,8,,normal,RSSSF
-2025-0147,Minsk,Charles M. Ikechukwu,60,,normal,RSSSF
-2025-0147,Minsk,Aliaxándr Makáś,38,,normal,RSSSF
-2025-0148,Dinamo Minsk,Jaŭhién Malašévič,20,,normal,RSSSF
-2025-0148,Dinamo Minsk,Mikíta Dziémčanka,42,,normal,RSSSF
-2025-0148,Dinamo Minsk,Maxím Miákiš,56,,normal,RSSSF
-2025-0148,Slavia Mozyr,Páviel Apiaciónak,51,,contra,RSSSF
-2025-0149,Isloch Minsk Raion,Aliaxándr Šasciúk,24,,normal,RSSSF
-2025-0149,Isloch Minsk Raion,Aliaxándr Šasciúk,53,,penalti,RSSSF
-2025-0149,Isloch Minsk Raion,Siarhiéj Vólkaŭ,45,,normal,RSSSF
-2025-0150,Slutsk,Aliaxándr Anúfryjeŭ,7,,normal,RSSSF
-2025-0150,Slutsk,Arcióm Sakalóŭski,88,,normal,RSSSF
-2025-0150,Neman Grodno,Jahór Zubóvič,90,5,penalti,RSSSF
-2025-0151,Gomel,Cimafiéj Simaniénka,12,,normal,RSSSF
-2025-0151,Minsk,Nabil D. Natama,79,,normal,RSSSF
-2025-0152,Naftan Novopolotsk,Ruslán Ro'zíyev,53,,normal,RSSSF
-2025-0152,Naftan Novopolotsk,Arcióm Drabatóvič,74,,normal,RSSSF
-2025-0152,Isloch Minsk Raion,Aliaxándr Šasciúk,19,,normal,RSSSF
-2025-0152,Isloch Minsk Raion,Jaŭhién Júdčyc,22,,normal,RSSSF
-2025-0153,Neman Grodno,Páviel Savícki,76,,normal,RSSSF
-2025-0154,Molodechno,Álex Radžábov,45,,normal,RSSSF
-2025-0155,BATE Borisov,Yao Jean Charles,24,,normal,RSSSF
-2025-0155,BATE Borisov,Aliaxándr Svirépa,54,,normal,RSSSF
-2025-0155,Dinamo Minsk,Maxím Miákiš,72,,normal,RSSSF
-2025-0155,Dinamo Minsk,Karén Vardanyán,80,,normal,RSSSF
-2025-0156,Slavia Mozyr,Andréj Salaviéj,8,,normal,RSSSF
-2025-0156,Slavia Mozyr,Andréj Salaviéj,90,3,normal,RSSSF
-2025-0157,Maxline Vitebsk,Rafael Juninho,13,,normal,RSSSF
-2025-0158,Torpedo-BelAZ Zhodino,Steven Alfred,16,,normal,RSSSF
-2025-0158,Torpedo-BelAZ Zhodino,Dzmítryj Baradzín,90,3,normal,RSSSF
-2025-0159,Arsenal Dzerzhinsk,Aliaxándr Francúzaŭ,70,,normal,RSSSF
-2025-0160,Torpedo-BelAZ Zhodino,Kiríll Gluščenkóv,77,,normal,RSSSF
-2025-0161,BATE Borisov,Mikíta Nieskarómny,54,,normal,RSSSF
-2025-0161,BATE Borisov,Jean-Charles Yao,68,,normal,RSSSF
-2025-0161,BATE Borisov,Uladzisláŭ U. Jackiévič,90,,normal,RSSSF
-2025-0162,Smorgon,Christian Intsoen,12,,normal,RSSSF
-2025-0162,Naftan Novopolotsk,Jevhén Protásov,28,,normal,RSSSF
-2025-0163,Minsk,Arcióm Túryč,29,,normal,RSSSF
-2025-0163,Minsk,Nabil D. Natama,82,,normal,RSSSF
-2025-0163,Dinamo Minsk,Eduárd Žaŭniéraŭ,45,1,contra,RSSSF
-2025-0164,Isloch Minsk Raion,Kirýl Hómanaŭ,65,,normal,RSSSF
-2025-0165,Dynamo Brest,Michaíl Hardziajčúk,18,,normal,RSSSF
-2025-0165,Dynamo Brest,Jegór Korcóv,43,,normal,RSSSF
-2025-0166,Gomel,Aliaxiéj Anciliéŭski,84,,normal,RSSSF
-2025-0167,Isloch Minsk Raion,Aliaxándr Šasciúk,75,,normal,RSSSF
-2025-0167,Gomel,Hieorhij Kukuškin,38,,normal,RSSSF
-2025-0168,Naftan Novopolotsk,Kirýl Lieanóvič,3,,normal,RSSSF
-2025-0168,Naftan Novopolotsk,Kirýl Lieanóvič,31,,normal,RSSSF
-2025-0168,Naftan Novopolotsk,Ruslán Ro'zíyev,20,,normal,RSSSF
-2025-0168,Naftan Novopolotsk,Ihnát Pranóvič,27,,normal,RSSSF
-2025-0168,Naftan Novopolotsk,Aĺbiért Kapýcič,88,,normal,RSSSF
-2025-0169,Smorgon,Lamah Bamba,75,,normal,RSSSF
-2025-0170,Neman Grodno,Güljigít Börübáyev,42,,normal,RSSSF
-2025-0170,Neman Grodno,Iván Sadóŭničy,59,,normal,RSSSF
-2025-0170,Neman Grodno,Arcióm Dzieviaciéń,86,,normal,RSSSF
-2025-0170,Maxline Vitebsk,Aliaxiéj Naskó,11,,normal,RSSSF
-2025-0171,Vitebsk,Jan Skíbski,16,,normal,RSSSF
-2025-0171,Dinamo Minsk,Iván Báchar,37,,normal,RSSSF
-2025-0171,Dinamo Minsk,Moustapha Djimet,38,,normal,RSSSF
-2025-0173,Minsk,Arcióm Túryč,9,,normal,RSSSF
-2025-0173,Minsk,Iĺjá Dubiniéc,53,,normal,RSSSF
-2025-0173,Minsk,Uladzisláŭ Varáksa,71,,normal,RSSSF
-2025-0174,Dynamo Brest,Iván Ziańkóŭ,87,,normal,RSSSF
-2025-0175,Smorgon,Jahór Bábič,28,,normal,RSSSF
-2025-0175,Dinamo Minsk,Moustapha Djimet,45,,normal,RSSSF
-2025-0175,Dinamo Minsk,Fawaz Abdullahi,90,3,normal,RSSSF
-2025-0176,Gomel,Daniíl Silínski,25,,normal,RSSSF
-2025-0176,Gomel,Daniíl Silínski,78,,normal,RSSSF
-2025-0176,Gomel,Andréj Patápienka,40,,normal,RSSSF
-2025-0176,Neman Grodno,Júrij Kločkóv,89,,normal,RSSSF
-2025-0177,Torpedo-BelAZ Zhodino,Mamadou H. Camara,6,,normal,RSSSF
-2025-0177,Torpedo-BelAZ Zhodino,Teýmur Çaryýew,26,,normal,RSSSF
-2025-0177,Torpedo-BelAZ Zhodino,Uladzisláŭ Klimóvič,66,,normal,RSSSF
-2025-0177,Torpedo-BelAZ Zhodino,Kiríll Gluščenkóv,86,,normal,RSSSF
-2025-0177,Naftan Novopolotsk,Ruslán Ro'zíyev,30,,normal,RSSSF
-2025-0177,Naftan Novopolotsk,Ruslán Ro'zíyev,45,,normal,RSSSF
-2025-0178,Arsenal Dzerzhinsk,Valieryj Siańko,37,,normal,RSSSF
-2025-0178,Minsk,Mihaíl Ščetínin,62,,contra,RSSSF
-2025-0179,Dynamo Brest,Ramán Juzapčúk,4,,normal,RSSSF
-2025-0179,Dynamo Brest,Arsiénij Ahiéjeŭ,32,,contra,RSSSF
-2025-0179,Dynamo Brest,Dzianís M. Kavaliévič,72,,normal,RSSSF
-2025-0180,Maxline Vitebsk,Aĺfred Mazuryč,21,,normal,RSSSF
-2025-0180,Maxline Vitebsk,Mikíta Baranók,90,3,normal,RSSSF
-2025-0180,Slavia Mozyr,Mikaláj Ivanóŭ,26,,penalti,RSSSF
-2025-0180,Slavia Mozyr,Aliaxiéj Ivanóŭ,31,,normal,RSSSF
-2025-0180,Slavia Mozyr,Uladzisláŭ Pólaz,66,,normal,RSSSF
-2025-0181,Vitebsk,Zachár Čarviakóŭ,12,,normal,RSSSF
-2025-0182,Dinamo Minsk,Karén Vardanyán,13,,normal,RSSSF
-2025-0182,Dinamo Minsk,Aliaxiéj Haŭrylóvič,90,4,penalti,RSSSF
-2025-0182,Isloch Minsk Raion,Uladzímir Chvaščýnski,59,,normal,RSSSF
-2025-0183,Gomel,Cimafiéj Simaniénka,23,,normal,RSSSF
-2025-0183,Gomel,Raymond Adeola,45,2,normal,RSSSF
-2025-0183,Molodechno,Artúr Sagítov,32,,normal,RSSSF
-2025-0184,Smorgon,Maxím Jablónski,36,,penalti,RSSSF
-2025-0185,BATE Borisov,Uladzisláŭ U. Jackiévič,73,,normal,RSSSF
-2025-0187,Minsk,Uladzisláŭ Varáksa,26,,normal,RSSSF
-2025-0188,Molodechno,Artúr Sagítov,75,,normal,RSSSF
-2025-0188,Dinamo Minsk,Karén Vardanyán,28,,normal,RSSSF
-2025-0188,Dinamo Minsk,Aliaxiéj Haŭrylóvič,36,,normal,RSSSF
-2025-0188,Dinamo Minsk,Ramán Biehunóŭ,82,,penalti,RSSSF
-2025-0189,Naftan Novopolotsk,Kirýl Lieanóvič,5,,penalti,RSSSF
-2025-0189,Naftan Novopolotsk,Jevhén Čahoveć,13,,contra,RSSSF
-2025-0189,Naftan Novopolotsk,Ruslán Ro'zíyev,52,,normal,RSSSF
-2025-0189,Naftan Novopolotsk,Ruslán Ro'zíyev,62,,normal,RSSSF
-2025-0189,Naftan Novopolotsk,Ališér Rahímov,90,4,normal,RSSSF
-2025-0189,Gomel,Dzianís Lápcieŭ,20,,normal,RSSSF
-2025-0189,Gomel,Aliaxiéj Anciliéŭski,85,,penalti,RSSSF
-2025-0189,Gomel,Cimafiéj Simaniénka,90,2,normal,RSSSF
-2025-0190,Neman Grodno,Jahór Zubóvič,79,,normal,RSSSF
-2025-0190,Torpedo-BelAZ Zhodino,Kiríll Gluščenkóv,40,,normal,RSSSF
-2025-0191,Slavia Mozyr,Andréj Salaviéj,37,,normal,RSSSF
-2025-0191,Slavia Mozyr,Nikíta V. Méĺnikov,42,,normal,RSSSF
-2025-0191,Slavia Mozyr,Mikaláj Ivanóŭ,90,,penalti,RSSSF
-2025-0191,Smorgon,Uladzislaŭ Čabatar,35,,normal,RSSSF
-2025-0192,Vitebsk,Zachár Čarviakóŭ,12,,normal,RSSSF
-2025-0193,Isloch Minsk Raion,Aliaxándr Šasciúk,58,,normal,RSSSF
-2025-0195,Dynamo Brest,Mikíta Sciapánaŭ,24,,normal,RSSSF
-2025-0195,Dynamo Brest,Ramán Juzapčúk,51,,normal,RSSSF
-2025-0195,Vitebsk,Jaŭhién Krasnóŭ,85,,normal,RSSSF
+2025-0126,Slavia Mozyr,Andréj Salavéj,27,,normal,RSSSF
+2025-0126,Slavia Mozyr,Mikaláj Ivanóŭ,90,4,normal,RSSSF
+2025-0127,Isloch Minsk Raion,Uladzímir Chvaščýnski,49,,normal,RSSSF
+2025-0127,Isloch Minsk Raion,Maxím Kavaliévič,64,,normal,RSSSF
+2025-0129,Vitebsk,Dmítrij Radikóvskij,33,,normal,RSSSF
+2025-0129,Minsk,Aliaxándr Makáś,27,,normal,RSSSF
+2025-0129,Minsk,Arcióm Túryč,42,,normal,RSSSF
+2025-0130,Maxline Vitebsk,Mikíta Baranók,37,,normal,RSSSF
+2025-0130,Maxline Vitebsk,Aliéh Nikifarénka,52,,normal,RSSSF
+2025-0130,Maxline Vitebsk,Aliéh Nikifarénka,71,,normal,RSSSF
+2025-0130,Maxline Vitebsk,Aliaxiéj Naskó,78,,normal,RSSSF
+2025-0131,Dinamo Minsk,Páviel Apiaciónak,21,,normal,RSSSF
+2025-0131,Dinamo Minsk,Kiryl Pramudraŭ,32,,contra,RSSSF
+2025-0131,Dinamo Minsk,Jaŭhién Malašévič,44,,normal,RSSSF
+2025-0131,Dinamo Minsk,Mikíta Dziémčanka,48,,normal,RSSSF
+2025-0132,Dynamo Brest,Jegór Korcóv,23,,normal,RSSSF
+2025-0132,Dynamo Brest,Ígoŕ Konoválov,85,,normal,RSSSF
+2025-0133,Slavia Mozyr,Uladzisláŭ Pólaz,54,,normal,RSSSF
+2025-0133,Slavia Mozyr,Olexándr Batýščev,65,,normal,RSSSF
+2025-0133,Gomel,Raymond Adeola,82,,penalti,RSSSF
+2025-0134,Smorgon,Andréj Lieŭkaviéc,3,,penalti,RSSSF
+2025-0134,Arsenal Dzerzhinsk,Dzmitryj Lucik,4,,normal,RSSSF
+2025-0135,BATE Borisov,Maxím Samatój,34,,contra,RSSSF
+2025-0135,BATE Borisov,Yao Jean Charles,69,,normal,RSSSF
+2025-0135,Molodechno,Jean-Paul Assoumou Mba,89,,normal,RSSSF
+2025-0136,Naftan Novopolotsk,Ališér Rahímov,45,,normal,RSSSF
+2025-0136,Naftan Novopolotsk,Kirýl Lieanóvič,78,,normal,RSSSF
+2025-0136,Naftan Novopolotsk,Kirýl Lieanóvič,89,,normal,RSSSF
+2025-0137,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,4,,normal,RSSSF
+2025-0137,Torpedo-BelAZ Zhodino,Steven Alfred,79,,normal,RSSSF
+2025-0137,Slutsk,Jahór Chraliankóŭ,25,,normal,RSSSF
+2025-0137,Slutsk,Nikíta Hrisánfov,77,,normal,RSSSF
+2025-0138,Maxline Vitebsk,Aliaxiéj Naskó,84,,normal,RSSSF
+2025-0138,Dynamo Brest,Adewale Oladoye,39,,normal,RSSSF
+2025-0139,Isloch Minsk Raion,Aliaxándr Šasciúk,41,,normal,RSSSF
+2025-0140,Gomel,Daniíl Silínski,16,,normal,RSSSF
+2025-0140,Gomel,Cimafiéj Simaniénka,40,,normal,RSSSF
+2025-0140,BATE Borisov,Uladzisláŭ U. Jackiévič,34,,normal,RSSSF
+2025-0140,BATE Borisov,Arsiénij Ahiéjeŭ,80,,normal,RSSSF
+2025-0140,BATE Borisov,Vadzím Kisialióŭ,88,,penalti,RSSSF
+2025-0141,Maxline Vitebsk,Zachár Vólkaŭ,5,,normal,RSSSF
+2025-0141,Maxline Vitebsk,Siarhiéj Balanóvič,74,,normal,RSSSF
+2025-0142,Smorgon,Maxím Budźkó,3,,normal,RSSSF
+2025-0143,Arsenal Dzerzhinsk,Kirýl Pramúdraŭ,51,,contra,RSSSF
+2025-0143,Torpedo-BelAZ Zhodino,Kirýl Pramúdraŭ,33,,normal,RSSSF
+2025-0144,Molodechno,Nikíta Šélest,76,,normal,RSSSF
+2025-0144,Minsk,Charles M. Ikechukwu,8,,normal,RSSSF
+2025-0144,Minsk,Charles M. Ikechukwu,60,,normal,RSSSF
+2025-0144,Minsk,Aliaxándr Makáś,38,,normal,RSSSF
+2025-0145,Dinamo Minsk,Jaŭhién Malašévič,20,,normal,RSSSF
+2025-0145,Dinamo Minsk,Mikíta Dziémčanka,42,,normal,RSSSF
+2025-0145,Dinamo Minsk,Maxím Miákiš,56,,normal,RSSSF
+2025-0145,Slavia Mozyr,Páviel Apiaciónak,51,,contra,RSSSF
+2025-0146,Isloch Minsk Raion,Aliaxándr Šasciúk,24,,normal,RSSSF
+2025-0146,Isloch Minsk Raion,Aliaxándr Šasciúk,53,,penalti,RSSSF
+2025-0146,Isloch Minsk Raion,Siarhiéj Vólkaŭ,45,,normal,RSSSF
+2025-0147,Gomel,Cimafiéj Simaniénka,12,,normal,RSSSF
+2025-0147,Minsk,Nabil D. Natama,79,,normal,RSSSF
+2025-0148,Naftan Novopolotsk,Ruslán Ro'zíyev,53,,normal,RSSSF
+2025-0148,Naftan Novopolotsk,Arcióm Drabatóvič,74,,normal,RSSSF
+2025-0148,Isloch Minsk Raion,Aliaxándr Šasciúk,19,,normal,RSSSF
+2025-0148,Isloch Minsk Raion,Jaŭhién Júdčyc,22,,normal,RSSSF
+2025-0149,Molodechno,Álex Radžábov,45,,normal,RSSSF
+2025-0150,BATE Borisov,Yao Jean Charles,24,,normal,RSSSF
+2025-0150,BATE Borisov,Aliaxándr Svirépa,54,,normal,RSSSF
+2025-0150,Dinamo Minsk,Maxím Miákiš,72,,normal,RSSSF
+2025-0150,Dinamo Minsk,Karén Vardanyán,80,,normal,RSSSF
+2025-0151,Slavia Mozyr,Andréj Salaviéj,8,,normal,RSSSF
+2025-0151,Slavia Mozyr,Andréj Salaviéj,90,3,normal,RSSSF
+2025-0152,Maxline Vitebsk,Rafael Juninho,13,,normal,RSSSF
+2025-0153,Torpedo-BelAZ Zhodino,Steven Alfred,16,,normal,RSSSF
+2025-0153,Torpedo-BelAZ Zhodino,Dzmítryj Baradzín,90,3,normal,RSSSF
+2025-0154,Molodechno,Artúr Sagítov,5,,normal,RSSSF
+2025-0154,Molodechno,Jahór Imiarákaŭ,68,,normal,RSSSF
+2025-0154,Molodechno,Iĺjá Kóvaĺ,90,1,normal,RSSSF
+2025-0154,Neman Grodno,Valon Ahmedi,51,,normal,RSSSF
+2025-0154,Neman Grodno,Jahór Zubóvič,82,,normal,RSSSF
+2025-0155,Arsenal Dzerzhinsk,Aliaxándr Francúzaŭ,70,,normal,RSSSF
+2025-0156,Torpedo-BelAZ Zhodino,Kiríll Gluščenkóv,77,,normal,RSSSF
+2025-0157,BATE Borisov,Mikíta Nieskarómny,54,,normal,RSSSF
+2025-0157,BATE Borisov,Jean-Charles Yao,68,,normal,RSSSF
+2025-0157,BATE Borisov,Uladzisláŭ U. Jackiévič,90,,normal,RSSSF
+2025-0158,Smorgon,Christian Intsoen,12,,normal,RSSSF
+2025-0158,Naftan Novopolotsk,Jevhén Protásov,28,,normal,RSSSF
+2025-0159,Minsk,Arcióm Túryč,29,,normal,RSSSF
+2025-0159,Minsk,Nabil D. Natama,82,,normal,RSSSF
+2025-0159,Dinamo Minsk,Eduárd Žaŭniéraŭ,45,1,contra,RSSSF
+2025-0160,Isloch Minsk Raion,Kirýl Hómanaŭ,65,,normal,RSSSF
+2025-0161,Dynamo Brest,Michaíl Hardziajčúk,18,,normal,RSSSF
+2025-0161,Dynamo Brest,Jegór Korcóv,43,,normal,RSSSF
+2025-0162,Gomel,Aliaxiéj Anciliéŭski,84,,normal,RSSSF
+2025-0163,Naftan Novopolotsk,Kirýl Lieanóvič,3,,normal,RSSSF
+2025-0163,Naftan Novopolotsk,Kirýl Lieanóvič,31,,normal,RSSSF
+2025-0163,Naftan Novopolotsk,Ruslán Ro'zíyev,20,,normal,RSSSF
+2025-0163,Naftan Novopolotsk,Ihnát Pranóvič,27,,normal,RSSSF
+2025-0163,Naftan Novopolotsk,Aĺbiért Kapýcič,88,,normal,RSSSF
+2025-0164,Smorgon,Lamah Bamba,75,,normal,RSSSF
+2025-0165,Isloch Minsk Raion,Aliaxándr Šasciúk,75,,normal,RSSSF
+2025-0165,Gomel,Hieorhij Kukuškin,38,,normal,RSSSF
+2025-0166,Neman Grodno,Güljigít Börübáyev,42,,normal,RSSSF
+2025-0166,Neman Grodno,Iván Sadóŭničy,59,,normal,RSSSF
+2025-0166,Neman Grodno,Arcióm Dzieviaciéń,86,,normal,RSSSF
+2025-0166,Maxline Vitebsk,Aliaxiéj Naskó,11,,normal,RSSSF
+2025-0167,Vitebsk,Jan Skíbski,16,,normal,RSSSF
+2025-0167,Dinamo Minsk,Iván Báchar,37,,normal,RSSSF
+2025-0167,Dinamo Minsk,Moustapha Djimet,38,,normal,RSSSF
+2025-0169,Minsk,Arcióm Túryč,9,,normal,RSSSF
+2025-0169,Minsk,Iĺjá Dubiniéc,53,,normal,RSSSF
+2025-0169,Minsk,Uladzisláŭ Varáksa,71,,normal,RSSSF
+2025-0170,Dynamo Brest,Iván Ziańkóŭ,87,,normal,RSSSF
+2025-0171,Smorgon,Jahór Bábič,28,,normal,RSSSF
+2025-0171,Dinamo Minsk,Moustapha Djimet,45,,normal,RSSSF
+2025-0171,Dinamo Minsk,Fawaz Abdullahi,90,3,normal,RSSSF
+2025-0172,Gomel,Daniíl Silínski,25,,normal,RSSSF
+2025-0172,Gomel,Daniíl Silínski,78,,normal,RSSSF
+2025-0172,Gomel,Andréj Patápienka,40,,normal,RSSSF
+2025-0172,Neman Grodno,Júrij Kločkóv,89,,normal,RSSSF
+2025-0173,Torpedo-BelAZ Zhodino,Mamadou H. Camara,6,,normal,RSSSF
+2025-0173,Torpedo-BelAZ Zhodino,Teýmur Çaryýew,26,,normal,RSSSF
+2025-0173,Torpedo-BelAZ Zhodino,Uladzisláŭ Klimóvič,66,,normal,RSSSF
+2025-0173,Torpedo-BelAZ Zhodino,Kiríll Gluščenkóv,86,,normal,RSSSF
+2025-0173,Naftan Novopolotsk,Ruslán Ro'zíyev,30,,normal,RSSSF
+2025-0173,Naftan Novopolotsk,Ruslán Ro'zíyev,45,,normal,RSSSF
+2025-0174,Arsenal Dzerzhinsk,Valieryj Siańko,37,,normal,RSSSF
+2025-0174,Minsk,Mihaíl Ščetínin,62,,contra,RSSSF
+2025-0175,Dynamo Brest,Ramán Juzapčúk,4,,normal,RSSSF
+2025-0175,Dynamo Brest,Arsiénij Ahiéjeŭ,32,,contra,RSSSF
+2025-0175,Dynamo Brest,Dzianís M. Kavaliévič,72,,normal,RSSSF
+2025-0176,Maxline Vitebsk,Aĺfred Mazuryč,21,,normal,RSSSF
+2025-0176,Maxline Vitebsk,Mikíta Baranók,90,3,normal,RSSSF
+2025-0176,Slavia Mozyr,Mikaláj Ivanóŭ,26,,penalti,RSSSF
+2025-0176,Slavia Mozyr,Aliaxiéj Ivanóŭ,31,,normal,RSSSF
+2025-0176,Slavia Mozyr,Uladzisláŭ Pólaz,66,,normal,RSSSF
+2025-0177,Vitebsk,Zachár Čarviakóŭ,12,,normal,RSSSF
+2025-0178,Dinamo Minsk,Karén Vardanyán,13,,normal,RSSSF
+2025-0178,Dinamo Minsk,Aliaxiéj Haŭrylóvič,90,4,penalti,RSSSF
+2025-0178,Isloch Minsk Raion,Uladzímir Chvaščýnski,59,,normal,RSSSF
+2025-0179,Gomel,Cimafiéj Simaniénka,23,,normal,RSSSF
+2025-0179,Gomel,Raymond Adeola,45,2,normal,RSSSF
+2025-0179,Molodechno,Artúr Sagítov,32,,normal,RSSSF
+2025-0180,Smorgon,Maxím Jablónski,36,,penalti,RSSSF
+2025-0181,BATE Borisov,Uladzisláŭ U. Jackiévič,73,,normal,RSSSF
+2025-0182,Minsk,Uladzisláŭ Varáksa,26,,normal,RSSSF
+2025-0183,Molodechno,Artúr Sagítov,75,,normal,RSSSF
+2025-0183,Dinamo Minsk,Karén Vardanyán,28,,normal,RSSSF
+2025-0183,Dinamo Minsk,Aliaxiéj Haŭrylóvič,36,,normal,RSSSF
+2025-0183,Dinamo Minsk,Ramán Biehunóŭ,82,,penalti,RSSSF
+2025-0184,Naftan Novopolotsk,Kirýl Lieanóvič,5,,penalti,RSSSF
+2025-0184,Naftan Novopolotsk,Jevhén Čahoveć,13,,contra,RSSSF
+2025-0184,Naftan Novopolotsk,Ruslán Ro'zíyev,52,,normal,RSSSF
+2025-0184,Naftan Novopolotsk,Ruslán Ro'zíyev,62,,normal,RSSSF
+2025-0184,Naftan Novopolotsk,Ališér Rahímov,90,4,normal,RSSSF
+2025-0184,Gomel,Dzianís Lápcieŭ,20,,normal,RSSSF
+2025-0184,Gomel,Aliaxiéj Anciliéŭski,85,,penalti,RSSSF
+2025-0184,Gomel,Cimafiéj Simaniénka,90,2,normal,RSSSF
+2025-0185,Neman Grodno,Jahór Zubóvič,79,,normal,RSSSF
+2025-0185,Torpedo-BelAZ Zhodino,Kiríll Gluščenkóv,40,,normal,RSSSF
+2025-0186,Vitebsk,Zachár Čarviakóŭ,12,,normal,RSSSF
+2025-0188,Slavia Mozyr,Andréj Salaviéj,37,,normal,RSSSF
+2025-0188,Slavia Mozyr,Nikíta V. Méĺnikov,42,,normal,RSSSF
+2025-0188,Slavia Mozyr,Mikaláj Ivanóŭ,90,,penalti,RSSSF
+2025-0188,Smorgon,Uladzislaŭ Čabatar,35,,normal,RSSSF
+2025-0189,Neman Grodno,Páviel Savícki,76,,normal,RSSSF
+2025-0190,Slutsk,Aliaxándr Anúfryjeŭ,7,,normal,RSSSF
+2025-0190,Slutsk,Arcióm Sakalóŭski,88,,normal,RSSSF
+2025-0190,Neman Grodno,Jahór Zubóvič,90,5,penalti,RSSSF
+2025-0191,Isloch Minsk Raion,Aliaxándr Šasciúk,58,,normal,RSSSF
+2025-0192,Dynamo Brest,Mikíta Sciapánaŭ,24,,normal,RSSSF
+2025-0192,Dynamo Brest,Ramán Juzapčúk,51,,normal,RSSSF
+2025-0192,Vitebsk,Jaŭhién Krasnóŭ,85,,normal,RSSSF
+2025-0194,Smorgon,Iĺjá Bahdanóvič,72,,normal,RSSSF
+2025-0195,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,14,,normal,RSSSF
+2025-0195,Torpedo-BelAZ Zhodino,Aliaxiéj Butarévič,21,,normal,RSSSF
+2025-0195,Torpedo-BelAZ Zhodino,Dzmítryj Baradzín,25,,normal,RSSSF
+2025-0195,Slavia Mozyr,Aliaxiéj Ivanóŭ,31,,normal,RSSSF
+2025-0195,Slavia Mozyr,Andréj Salavéj,87,,normal,RSSSF
 2025-0196,Maxline Vitebsk,Aliéh Nikifarénka,18,,normal,RSSSF
 2025-0196,Maxline Vitebsk,Ruslán Lisakóvič,58,,normal,RSSSF
 2025-0196,Maxline Vitebsk,Abú-Saíd Eĺdarúšev,62,,normal,RSSSF
@@ -10010,85 +10015,80 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0198,Slutsk,Iľjá Gríščenko,90,2,penalti,RSSSF
 2025-0198,Molodechno,Arcióm Tólkin,18,,contra,RSSSF
 2025-0198,Molodechno,Aliaxándr Bućkó,79,,normal,RSSSF
-2025-0199,Smorgon,Iĺjá Bahdanóvič,72,,normal,RSSSF
-2025-0200,Torpedo-BelAZ Zhodino,Iĺjá Vasiliévič,14,,normal,RSSSF
-2025-0200,Torpedo-BelAZ Zhodino,Aliaxiéj Butarévič,21,,normal,RSSSF
-2025-0200,Torpedo-BelAZ Zhodino,Dzmítryj Baradzín,25,,normal,RSSSF
-2025-0200,Slavia Mozyr,Aliaxiéj Ivanóŭ,31,,normal,RSSSF
-2025-0200,Slavia Mozyr,Andréj Salavéj,87,,normal,RSSSF
-2025-0201,Naftan Novopolotsk,Ališér Rahímov,2,,normal,RSSSF
-2025-0201,Dinamo Minsk,Ibrahim Fard,34,,normal,RSSSF
-2025-0201,Dinamo Minsk,Karén Vardanyán,43,,normal,RSSSF
-2025-0201,Dinamo Minsk,Fawaz Abdullahi,48,,normal,RSSSF
-2025-0202,Gomel,Raymond Adeola,31,,normal,RSSSF
-2025-0202,Gomel,Raymond Adeola,56,,normal,RSSSF
-2025-0202,Gomel,Dzianís Lápcieŭ,45,2,normal,RSSSF
-2025-0202,Gomel,Daniíl Silínski,50,,normal,RSSSF
-2025-0202,Slutsk,Aliaxándr Anúfryjeŭ,79,,normal,RSSSF
+2025-0199,Minsk,Aliaxándr Makáś,12,,normal,RSSSF
+2025-0199,Minsk,Uladzisláŭ Varáksa,42,,normal,RSSSF
+2025-0199,Smorgon,Maxím Jablónski,27,,normal,RSSSF
+2025-0199,Smorgon,Maxím Budźkó,57,,normal,RSSSF
+2025-0200,BATE Borisov,Hayk Musaxanyan,48,,normal,RSSSF
+2025-0201,Gomel,Raymond Adeola,31,,normal,RSSSF
+2025-0201,Gomel,Raymond Adeola,56,,normal,RSSSF
+2025-0201,Gomel,Dzianís Lápcieŭ,45,2,normal,RSSSF
+2025-0201,Gomel,Daniíl Silínski,50,,normal,RSSSF
+2025-0201,Slutsk,Aliaxándr Anúfryjeŭ,79,,normal,RSSSF
+2025-0202,Naftan Novopolotsk,Ališér Rahímov,2,,normal,RSSSF
+2025-0202,Dinamo Minsk,Ibrahim Fard,34,,normal,RSSSF
+2025-0202,Dinamo Minsk,Karén Vardanyán,43,,normal,RSSSF
+2025-0202,Dinamo Minsk,Fawaz Abdullahi,48,,normal,RSSSF
 2025-0203,Slavia Mozyr,Aliaxiéj D. Ivanóŭ,36,,normal,RSSSF
 2025-0203,Slavia Mozyr,Michaíl Sačkoŭski,90,1,normal,RSSSF
 2025-0203,Neman Grodno,Andréj Jakímaŭ,6,,normal,RSSSF
-2025-0204,Arsenal Dzerzhinsk,Júryj Laviéc,87,,normal,RSSSF
-2025-0205,Maxline Vitebsk,Abú-Saíd Eĺdarúšev,19,,normal,RSSSF
-2025-0206,Isloch Minsk Raion,Kirýl Hómanaŭ,76,,normal,RSSSF
-2025-0206,Dynamo Brest,Michaíl Hardziajčúk,45,,normal,RSSSF
-2025-0207,Minsk,Aliaxándr Makáś,12,,normal,RSSSF
-2025-0207,Minsk,Uladzisláŭ Varáksa,42,,normal,RSSSF
-2025-0207,Smorgon,Maxím Jablónski,27,,normal,RSSSF
-2025-0207,Smorgon,Maxím Budźkó,57,,normal,RSSSF
-2025-0208,BATE Borisov,Hayk Musaxanyan,48,,normal,RSSSF
-2025-0209,Dinamo Minsk,Maxím Miákiš,38,,normal,RSSSF
-2025-0209,Dinamo Minsk,Karén Vardanyán,43,,normal,RSSSF
-2025-0209,Dinamo Minsk,Karén Vardanyán,57,,normal,RSSSF
-2025-0209,Slutsk,Uladzisláŭ Kuĺčýcki,90,2,normal,RSSSF
-2025-0210,Dynamo Brest,Jegór Korcóv,11,,normal,RSSSF
-2025-0211,Maxline Vitebsk,Ruslán Lisakóvič,15,,normal,RSSSF
-2025-0211,Maxline Vitebsk,Aleksandar Mesarović,22,,normal,RSSSF
-2025-0211,Maxline Vitebsk,Nikíta Gluškóv,57,,normal,RSSSF
-2025-0211,Isloch Minsk Raion,Nurdöölöt Stalbekov,86,,normal,RSSSF
-2025-0212,BATE Borisov,Aliaxándr Šviédčykaŭ,64,,normal,RSSSF
-2025-0212,BATE Borisov,Yao Jean Charles,76,,normal,RSSSF
-2025-0213,Slavia Mozyr,Uladzisláŭ Pólaz,2,,normal,RSSSF
-2025-0213,Slavia Mozyr,Páviel Čykída,45,,normal,RSSSF
-2025-0214,Vitebsk,Dmítrij Radikóvskij,45,,normal,RSSSF
-2025-0214,Vitebsk,Christian Intsoen,61,,contra,RSSSF
-2025-0215,Minsk,Nabil D. Natama,73,,normal,RSSSF
-2025-0217,BATE Borisov,Jean-Charles Yao,36,,normal,RSSSF
-2025-0217,Slavia Mozyr,Ciaréncij Lucévič,48,,normal,RSSSF
-2025-0218,Dinamo Minsk,Iván Báchar,78,,normal,RSSSF
-2025-0219,Gomel,Aliaxiéj Anciliéŭski,11,,normal,RSSSF
-2025-0219,Gomel,Dzianís Lápcieŭ,62,,normal,RSSSF
-2025-0219,Gomel,Jaŭhién Barsukóŭ,83,,penalti,RSSSF
-2025-0221,Minsk,Nabil D. Natama,4,,normal,RSSSF
-2025-0221,Neman Grodno,Jahór Zubóvič,10,,normal,RSSSF
-2025-0221,Neman Grodno,Júrij Kločkóv,37,,normal,RSSSF
-2025-0221,Neman Grodno,Páviel Savícki,45,,penalti,RSSSF
-2025-0221,Neman Grodno,Maxím Kraŭcóŭ,81,,normal,RSSSF
-2025-0222,Maxline Vitebsk,Nikíta A. Gluškóv,59,,normal,RSSSF
-2025-0223,Naftan Novopolotsk,Jevhén Protásov,56,,normal,RSSSF
-2025-0223,Slutsk,Andréj U. Liebiedzieŭ,11,,contra,RSSSF
-2025-0223,Slutsk,Nemanja Dragutinović,27,,normal,RSSSF
+2025-0204,Isloch Minsk Raion,Kirýl Hómanaŭ,76,,normal,RSSSF
+2025-0204,Dynamo Brest,Michaíl Hardziajčúk,45,,normal,RSSSF
+2025-0205,Arsenal Dzerzhinsk,Júryj Laviéc,87,,normal,RSSSF
+2025-0206,Maxline Vitebsk,Abú-Saíd Eĺdarúšev,19,,normal,RSSSF
+2025-0207,Gomel,Raymond Adeola,42,,normal,RSSSF
+2025-0209,Dynamo Brest,Jegór Korcóv,11,,normal,RSSSF
+2025-0210,Maxline Vitebsk,Ruslán Lisakóvič,15,,normal,RSSSF
+2025-0210,Maxline Vitebsk,Aleksandar Mesarović,22,,normal,RSSSF
+2025-0210,Maxline Vitebsk,Nikíta Gluškóv,57,,normal,RSSSF
+2025-0210,Isloch Minsk Raion,Nurdöölöt Stalbekov,86,,normal,RSSSF
+2025-0211,Slavia Mozyr,Uladzisláŭ Pólaz,2,,normal,RSSSF
+2025-0211,Slavia Mozyr,Páviel Čykída,45,,normal,RSSSF
+2025-0212,Vitebsk,Dmítrij Radikóvskij,45,,normal,RSSSF
+2025-0212,Vitebsk,Christian Intsoen,61,,contra,RSSSF
+2025-0214,Dinamo Minsk,Maxím Miákiš,38,,normal,RSSSF
+2025-0214,Dinamo Minsk,Karén Vardanyán,43,,normal,RSSSF
+2025-0214,Dinamo Minsk,Karén Vardanyán,57,,normal,RSSSF
+2025-0214,Slutsk,Uladzisláŭ Kuĺčýcki,90,2,normal,RSSSF
+2025-0215,BATE Borisov,Aliaxándr Šviédčykaŭ,64,,normal,RSSSF
+2025-0215,BATE Borisov,Yao Jean Charles,76,,normal,RSSSF
+2025-0216,Minsk,Nabil D. Natama,73,,normal,RSSSF
+2025-0217,Gomel,Aliaxiéj Anciliéŭski,11,,normal,RSSSF
+2025-0217,Gomel,Dzianís Lápcieŭ,62,,normal,RSSSF
+2025-0217,Gomel,Jaŭhién Barsukóŭ,83,,penalti,RSSSF
+2025-0218,Maxline Vitebsk,Nikíta A. Gluškóv,59,,normal,RSSSF
+2025-0219,Dinamo Minsk,Iván Báchar,78,,normal,RSSSF
+2025-0220,Minsk,Nabil D. Natama,4,,normal,RSSSF
+2025-0220,Neman Grodno,Jahór Zubóvič,10,,normal,RSSSF
+2025-0220,Neman Grodno,Júrij Kločkóv,37,,normal,RSSSF
+2025-0220,Neman Grodno,Páviel Savícki,45,,penalti,RSSSF
+2025-0220,Neman Grodno,Maxím Kraŭcóŭ,81,,normal,RSSSF
+2025-0221,Naftan Novopolotsk,Jevhén Protásov,56,,normal,RSSSF
+2025-0221,Slutsk,Andréj U. Liebiedzieŭ,11,,contra,RSSSF
+2025-0221,Slutsk,Nemanja Dragutinović,27,,normal,RSSSF
+2025-0222,BATE Borisov,Jean-Charles Yao,36,,normal,RSSSF
+2025-0222,Slavia Mozyr,Ciaréncij Lucévič,48,,normal,RSSSF
 2025-0224,Vitebsk,Ruslán Ciévieraŭ,89,,normal,RSSSF
 2025-0224,Torpedo-BelAZ Zhodino,Vadzím Pabudziéj,30,,normal,RSSSF
 2025-0225,Arsenal Dzerzhinsk,Macviéj Michájryn,66,,normal,RSSSF
 2025-0225,Arsenal Dzerzhinsk,Mikíta Kapliénka,85,,normal,RSSSF
 2025-0225,Slutsk,Arcióm Sakalóŭski,23,,normal,RSSSF
-2025-0226,BATE Borisov,Uladzisláŭ U. Jackiévič,35,,normal,RSSSF
-2025-0226,BATE Borisov,Uladzisláŭ U. Jackiévič,44,,normal,RSSSF
-2025-0226,BATE Borisov,Uladzisláŭ U. Jackiévič,65,,normal,RSSSF
-2025-0226,BATE Borisov,Daníla Žúĺpa,63,,normal,RSSSF
-2025-0226,BATE Borisov,Kirýl Apanasiévič,79,,normal,RSSSF
-2025-0227,Dinamo Minsk,Iván Báchar,42,,normal,RSSSF
-2025-0227,Dinamo Minsk,Aliaxiéj Vakúlič,80,,normal,RSSSF
-2025-0228,Maxline Vitebsk,Abú-Saíd Eĺdarúšev,27,,penalti,RSSSF
-2025-0228,Maxline Vitebsk,Mikíta Baranók,40,,normal,RSSSF
-2025-0228,Maxline Vitebsk,Hlieb Žérdzieŭ,42,,normal,RSSSF
-2025-0228,Maxline Vitebsk,Ode Abdullahi,45,,normal,RSSSF
-2025-0228,Maxline Vitebsk,Nikíta A. Gluškóv,90,2,normal,RSSSF
-2025-0229,Neman Grodno,Siarhiéj Pušniakóŭ,61,,normal,RSSSF
-2025-0229,Neman Grodno,Júrij Kločkóv,64,,normal,RSSSF
-2025-0229,Neman Grodno,Maxím Kraŭcóŭ,81,,normal,RSSSF
-2025-0229,Vitebsk,Ruslán Ciévieraŭ,84,,normal,RSSSF
+2025-0226,Neman Grodno,Siarhiéj Pušniakóŭ,61,,normal,RSSSF
+2025-0226,Neman Grodno,Júrij Kločkóv,64,,normal,RSSSF
+2025-0226,Neman Grodno,Maxím Kraŭcóŭ,81,,normal,RSSSF
+2025-0226,Vitebsk,Ruslán Ciévieraŭ,84,,normal,RSSSF
+2025-0227,BATE Borisov,Uladzisláŭ U. Jackiévič,35,,normal,RSSSF
+2025-0227,BATE Borisov,Uladzisláŭ U. Jackiévič,44,,normal,RSSSF
+2025-0227,BATE Borisov,Uladzisláŭ U. Jackiévič,65,,normal,RSSSF
+2025-0227,BATE Borisov,Daníla Žúĺpa,63,,normal,RSSSF
+2025-0227,BATE Borisov,Kirýl Apanasiévič,79,,normal,RSSSF
+2025-0228,Dinamo Minsk,Iván Báchar,42,,normal,RSSSF
+2025-0228,Dinamo Minsk,Aliaxiéj Vakúlič,80,,normal,RSSSF
+2025-0229,Maxline Vitebsk,Abú-Saíd Eĺdarúšev,27,,penalti,RSSSF
+2025-0229,Maxline Vitebsk,Mikíta Baranók,40,,normal,RSSSF
+2025-0229,Maxline Vitebsk,Hlieb Žérdzieŭ,42,,normal,RSSSF
+2025-0229,Maxline Vitebsk,Ode Abdullahi,45,,normal,RSSSF
+2025-0229,Maxline Vitebsk,Nikíta A. Gluškóv,90,2,normal,RSSSF
 2025-0230,Slavia Mozyr,Aliaxiéj D. Ivanóŭ,52,,normal,RSSSF
 2025-0230,Slavia Mozyr,Andréj Salaviéj,81,,normal,RSSSF
 2025-0230,Minsk,Arsiénij Mihdaliónak,79,,normal,RSSSF
@@ -10103,18 +10103,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0234,Smorgon,Sekou Doumbia,28,,normal,RSSSF
 2025-0235,Isloch Minsk Raion,Adeola Olaleye Jr,15,,normal,RSSSF
 2025-0235,Isloch Minsk Raion,Maxím Kavaliévič,21,,normal,RSSSF
-2025-0236,Minsk,Valiancín Dzichcijéŭski,69,,normal,RSSSF
-2025-0236,Minsk,Kirýl Zabiélin,90,4,normal,RSSSF
-2025-0237,Molodechno,Jean-Paul Assoumou Mba,12,,normal,RSSSF
-2025-0237,Torpedo-BelAZ Zhodino,Maxím Skávyš,79,,normal,RSSSF
-2025-0237,Torpedo-BelAZ Zhodino,Páviel Siadźkó,86,,normal,RSSSF
-2025-0238,Naftan Novopolotsk,Michaíl Kaliádka,49,,normal,RSSSF
-2025-0238,Naftan Novopolotsk,Jevhén Protásov,52,,normal,RSSSF
-2025-0239,Dynamo Brest,Dzianís Paliakóŭ,4,,normal,RSSSF
-2025-0239,Dynamo Brest,Michaíl Hardziajčúk,17,,normal,RSSSF
-2025-0240,Slavia Mozyr,Uladzisláŭ Pólaz,6,,normal,RSSSF
-2025-0240,Slavia Mozyr,Kirýl Čarnavók,41,,normal,RSSSF
-2025-0240,Slavia Mozyr,Andréj Salaviéj,72,,normal,RSSSF
+2025-0236,Naftan Novopolotsk,Michaíl Kaliádka,49,,normal,RSSSF
+2025-0236,Naftan Novopolotsk,Jevhén Protásov,52,,normal,RSSSF
+2025-0237,Dynamo Brest,Dzianís Paliakóŭ,4,,normal,RSSSF
+2025-0237,Dynamo Brest,Michaíl Hardziajčúk,17,,normal,RSSSF
+2025-0238,Slavia Mozyr,Uladzisláŭ Pólaz,6,,normal,RSSSF
+2025-0238,Slavia Mozyr,Kirýl Čarnavók,41,,normal,RSSSF
+2025-0238,Slavia Mozyr,Andréj Salaviéj,72,,normal,RSSSF
+2025-0239,Minsk,Valiancín Dzichcijéŭski,69,,normal,RSSSF
+2025-0239,Minsk,Kirýl Zabiélin,90,4,normal,RSSSF
+2025-0240,Molodechno,Jean-Paul Assoumou Mba,12,,normal,RSSSF
+2025-0240,Torpedo-BelAZ Zhodino,Maxím Skávyš,79,,normal,RSSSF
+2025-0240,Torpedo-BelAZ Zhodino,Páviel Siadźkó,86,,normal,RSSSF
 2026-0001,Minsk,Aliaxándr Xienafóntaŭ,35,,normal,RSSSF
 2026-0001,Arsenal Dzerzhinsk,Mark Mókin,17,,normal,RSSSF
 2026-0002,Vitebsk,Román Minájev,74,,normal,RSSSF
@@ -10434,13 +10434,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0124,Slavia Mozyr,Andréj Salaviéj,43,,normal,RSSSF
 2026-0124,Slavia Mozyr,Aliaxiéj Anciliéŭski,65,,normal,RSSSF
 2026-0124,Slavia Mozyr,Kirýl Čarnavók,84,,normal,RSSSF
-2026-0125,Minsk,Hieórhij Kukúškin,14,,contra,RSSSF
-2026-0126,Dynamo Brest,Dzianís Liavícki,77,,normal,RSSSF
-2026-0127,Vitebsk,Marin Žgomba,90,,normal,RSSSF
-2026-0128,Baranovichi,Márcin Arciúch,31,,normal,RSSSF
-2026-0128,Baranovichi,Fiódar Liébiedzieŭ,87,,normal,RSSSF
-2026-0128,BATE Borisov,Uladzisláŭ U. Jackiévič,49,,normal,RSSSF
-2026-0128,BATE Borisov,Uladzisláŭ U. Jackiévič,90,1,normal,RSSSF
+2026-0125,Dynamo Brest,Dzianís Liavícki,77,,normal,RSSSF
+2026-0126,Vitebsk,Marin Žgomba,90,,normal,RSSSF
+2026-0127,Baranovichi,Márcin Arciúch,31,,normal,RSSSF
+2026-0127,Baranovichi,Fiódar Liébiedzieŭ,87,,normal,RSSSF
+2026-0127,BATE Borisov,Uladzisláŭ U. Jackiévič,49,,normal,RSSSF
+2026-0127,BATE Borisov,Uladzisláŭ U. Jackiévič,90,1,normal,RSSSF
+2026-0128,Minsk,Hieórhij Kukúškin,14,,contra,RSSSF
 2026-0129,Arsenal Dzerzhinsk,Dzmítryj Anciliéŭski,20,,penalti,RSSSF
 2026-0129,Slavia Mozyr,Kirýl Čarnavók,70,,normal,RSSSF
 2026-0129,Slavia Mozyr,Andréj Salaviéj,72,,normal,RSSSF

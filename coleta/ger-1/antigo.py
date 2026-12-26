@@ -24,6 +24,7 @@ import re
 from collections import defaultdict
 
 import clubes_ger as clubes
+import ordem as ordem_m
 from edicoes import DADOS
 from rsssf_antigo import fase_final, pos_guerra, texto
 from wiki_tabela import _fecha, _partes, limpar
@@ -309,7 +310,25 @@ def montar(tab: dict, nomes: dict, ocorr: dict) -> list[tuple]:
                 terceiro[w] = 1
                 terceiro[j["v"] if w == j["m"] else j["m"]] = 0
         pos_grupo = {x["clube"]: x["posicao"] for v in grupos.values() for x in v}
-        ordem = sorted(prof, key=lambda c: (c != campeao, -prof[c], -terceiro.get(c, -1), pos_grupo.get(c, 0),
+        # D-247 (26/12/2026): com grupos de tamanhos diferentes na fase de grupos (1938/39 a 1940/41: grupos de 3 e de 4),
+        # os que pararam nela seguem pelos pontos por jogo, depois o saldo e os gols pró por jogo (não pela posição no grupo)
+        tam_g = defaultdict(set)
+        for j in jogos:
+            if j["fase"] == "Fase de grupos":
+                tam_g[j["grupo"]] |= {j["m"], j["v"]}
+        d247 = len({len(v) for v in tam_g.values()}) > 1
+        k_grupos = ORDEM.index("Fase de grupos")
+
+        def por_jogo(c):
+            if not (d247 and prof[c] == k_grupos):
+                return (pos_grupo.get(c, 0), 0.0, 0.0, 0.0)
+            return (0, *ordem_m.chave_d247(dict(zip(("jogos", "gols_pro", "gols_contra", "pontos"),
+                                                    (calc[c][k] for k in (0, 4, 5, 6))))))
+        if d247:
+            ocorr[a].append("D-247: a fase de grupos tem grupos de tamanhos diferentes "
+                            f"({', '.join(f'{g} {len(v)}' for g, v in sorted(tam_g.items()))}); os que pararam nela "
+                            "seguem pelos pontos por jogo")
+        ordem = sorted(prof, key=lambda c: (c != campeao, -prof[c], -terceiro.get(c, -1), *por_jogo(c),
                                             -calc[c][6], -(calc[c][4] - calc[c][5]), -calc[c][4], clubes.exibicao(c)))
         finalistas = {finais[0]["m"], finais[0]["v"]} if finais else set()
         vice = next((c for c in ordem if c in finalistas and c != campeao), None) if campeao else None

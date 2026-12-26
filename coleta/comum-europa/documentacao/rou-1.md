@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Colțea Brașov: 1
 - CSM Reșița: 1
 
-**Rebaixamentos:** 228 no total; quem mais caiu: Politehnica Timișoara (10), Universitatea Cluj (9), Petrolul Ploiești (9), Jiul Petroșani (8), Rapid București (7).
+**Rebaixamentos:** 221 no total; quem mais caiu: Universitatea Cluj (9), Petrolul Ploiești (9), Politehnica Timișoara (9), Jiul Petroșani (8), Politehnica Iași (7).
 
 **Punições em pontos:**
 
@@ -226,6 +226,21 @@ Registradas em `coleta/rou-1/importar.py`; cada uma também aparece no relatóri
 - **2002/03 · Astra Giurgiu:** fundiu-se com o Petrolul Ploiești, campeão da Divizia B, que vendeu a vaga de acesso ao Oțelul Galați (Wikipédia, 2002/03 e 2003/04)
 - **2021/22 · Academica Clinceni:** desistiu da liga (Wikipédia: "clubs withdrew from the league")
 - **2021/22 · Gaz Metan Mediaș:** desistiu da liga (Wikipédia: "clubs withdrew from the league")
+- **1953 · CA Câmpulung Moldovenesc:** dissolvido no verão de 1953, depois do 1º turno (Wikipédia: "CA Câmpulung Moldovenesc was disbanded in the summer of 1953, after the first part of the season")
+- **2005/06 · Sportul Studențesc:** impedido de jogar 2006/07 por não cumprir os requisitos da licença, 4º colocado; o Pandurii, 15º, ficou na Liga I (Wikipédia: "was denied the right to participate ... because it failed to meet the licensing requirements")
+- **2009/10 · Internațional Curtea de Argeș:** licença negada para 2010/11, 12º colocado; o Pandurii, o melhor dos rebaixados, ficou (Wikipédia: "Internațional were denied a licence for the 2010–11 season")
+- **2010/11 · Politehnica Timișoara:** licença negada para 2011/12 pelas dívidas, 2º colocado (Wikipédia: "Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt")
+- **2010/11 · Gloria Bistrița:** licença negada para 2011/12 pelas dívidas, 14º colocado, fora da zona (Wikipédia: "Timișoara and Gloria Bistrița were denied a licence for the 2011–12 season because of accumulated debt")
+- **2012/13 · Rapid București:** licença negada para 2013/14, 8º colocado; o Concordia Chiajna, 15º, ficou (Wikipédia: "Rapid did not obtain a licence for the 2013–14 season, therefore Concordia Chiajna were spared from relegation")
+- **2013/14 · FC Vaslui:** licença negada para 2014/15 por razões financeiras, 6º colocado (Wikipédia: "Vaslui did not receive a license for financial reasons")
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **2005/06 · Pandurii Târgu Jiu:** ficou na Liga I porque o Sportul Studențesc não teve a licença (Wikipédia: "Pandurii Lignitul Târgu Jiu (15th place) was spared from relegation")
+- **2008/09 · Gaz Metan Mediaș:** ficou na Liga I como o melhor dos rebaixados, porque o Argeș Pitești foi rebaixado por suborno de árbitros (Wikipédia: "Gaz Metan as best-placed relegated team were therefore spared from relegation")
+- **2009/10 · Pandurii Târgu Jiu:** ficou na Liga I como o melhor dos rebaixados, porque o Internațional não teve a licença (Wikipédia: "Pandurii Târgu Jiu as the best-placed relegated team were therefore spared from relegation")
+- **2010/11 · Sportul Studențesc:** ficou na Liga I, o único dos rebaixados com a licença (Wikipédia: "Sportul Studențesc as the only team from the relegated sides holding a Liga I licence were hence spared from relegation")
+- **2012/13 · Concordia Chiajna:** ficou na Liga I porque o Rapid não teve a licença (Wikipédia: "therefore Concordia Chiajna were spared from relegation")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -260,7 +275,8 @@ Registradas em `coleta/rou-1/importar.py`; cada uma também aparece no relatóri
 - 1932/33, 1933/34 e 1937/38: dois grupos (matriz da Wikipédia) e final de ida e volta (RSSSF, sem data); o campeão e o vice pela final, os outros pela posição no grupo. Desde 2015/16, play-off e play-out com a metade dos pontos da fase regular (em ajuste_pontos).
 - Identidade 1 (16/12/2026): FCSB = CCA/Steaua; Universitatea Craiova (CS) e FC U Craiova 1948; Farul antigo e FCV Farul (Viitorul); o Dinamo Orașul Stalin e o Dinamo Cluj juntos (Dinamo Brașov); os Politehnica Timișoara de 2002 a 2011 juntos com o FC Politehnica; o ogol de 1997/98 dá o Universitatea Cluj como CFR Cluj; o de 1954 a 1956, o Dinamo Brașov com o código do FC Brașov e as edições com o ano seguinte.
 - W.O. da matriz (3-0) que as tabelas contam sem os gols e derrota para os dois (1936/37, 1940/41) pelas notas da matriz e da RSSSF; 1989/90: a matriz troca o Petrolul e o Politehnica Timișoara (fica o ogol).
-- D-228 (25/12/2026): só a página de 1998/99 da RSSSF tem rodadas da liga com intervalo de datas (a 6ª, "[Sep 12,13]", e a 22ª, "[Apr 2-4]"; 18 jogos), todos com a data exata do ogol. 17 caem dentro do intervalo; o Ceahlăul x Argeș (11/09/1998) cai fora e fica com a data do ogol, com a observação (FORA_DO_INTERVALO).
+- D-228 e D-245 (25 e 26/12/2026): só a página de 1998/99 da RSSSF tem rodadas da liga com intervalo de datas (a 6ª, "[Sep 12,13]", e a 22ª, "[Apr 2-4]"; 18 jogos), todos com a data do ogol. Os 17 que caem dentro do intervalo levam "data entre ... (a página dá só o intervalo; dia do ogol)" (INTERVALOS_RSSSF). O Ceahlăul x Argeș (11/09/1998) cai fora e fica com a data do ogol, com a observação (FORA_DO_INTERVALO).
+- Item 1 do parecer de 26/12/2026 (D-18). Não caíram, por licença negada (notas da Wikipédia): Sportul Studențesc 2005/06, Internațional 2009/10, Politehnica Timișoara e Gloria Bistrița 2010/11, Rapid 2012/13 e FC Vaslui 2013/14. Também não caiu o CA Câmpulung Moldovenesc em 1953 (dissolvido). Ficaram, com "rebaixado em campo, readmitido" (READMITIDOS): Pandurii 2005/06 e 2009/10, Gaz Metan 2008/09, Sportul 2010/11 e Concordia 2012/13. O Argeș 2008/09, rebaixado por suborno de árbitros, continua rebaixado.
 
 ## 10. Arquivos
 

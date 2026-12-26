@@ -196,6 +196,13 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 - **2005/06 · Amica Wronki:** fundiu-se com o Lech Poznań depois da temporada (nota da tabela da Wikipédia)
 - **2007/08 · Dyskobolia:** fundiu-se com a Polonia Varsóvia, que ficou com a vaga em 2008/09
 
+### Observações na classificação final (`OBS_CLASSIF`)
+
+- **2008/09 · ŁKS Łódź:** posto em último e rebaixado: ficou sem a licença para 2009/10 por problemas financeiros (em campo, 35 pontos)
+- **2008/09 · Cracovia:** ficaria na zona de queda em campo; ficou porque o ŁKS Łódź, sem licença, foi posto em último
+- **2012/13 · Polonia Varsóvia:** rebaixado fora de campo: ficou sem a licença da Ekstraklasa para 2013/14 por problemas financeiros (terminou em 6º)
+- **2012/13 · Ruch Chorzów:** rebaixado em campo (15º) e readmitido: ficou com a vaga da Polonia Varsóvia, sem licença
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1922:** a Wikipédia polonesa dá Warta 23:6, Pogoń 37:6 e Ruch 6:38 (gols), como os jogos; a Wikipédia em inglês e a RSSSF dão 33:6, 37:8 e 8:38 (https://pl.wikipedia.org/wiki/Mistrzostwa_Polski_w_piłce_nożnej_(1922))
@@ -237,6 +244,7 @@ Registradas em `coleta/pol-1/importar.py`; cada uma também aparece no relatóri
 - Em três jogos o 90minut dá o mando ao contrário do ogol (2003/04 Widzew x Polonia, 2008/09 Górnik Zabrze x Piast, 2011/12 Polonia x Lechia): os autores vêm do 90minut, cada gol com o seu clube, e o mando fica o do ogol até aparecer uma terceira fonte.
 - Pela PE-57, em 9 jogos desde 2012/13 a hora passou a ser a do football-data e do ogol, que concordam contra a do 90minut (o 90minut costuma dar a hora real do início, com o atraso). Nos 2 jogos em que as três fontes dão três horas diferentes (GKS Bełchatów x Jagiellonia Białystok, 30/05/2013: 90minut 18:50, football-data 18:45, ogol 18:00; Korona Kielce x Warta Poznań, 06/10/2023: 90minut 18:50, football-data 18:00, ogol 18:45), fica a do football-data, pela PE-57 ao pé da letra: não há duas que concordem e a ESPN não tem a liga polonesa (PE-64, decisão do Guilherme de 26/12/2026).
 - D-228 (25/12/2026): conferida, sem caso. As datas vêm do 90minut (19.282 jogos, todos com dia simples), do ogol e de dias simples da RSSSF e das fichas. Nas páginas de temporada da RSSSF, os intervalos são da 2ª e da 3ª divisões.
+- Parecer de 26/12/2026. Item 2, 1988/89: do 7º ao 9º vale a tabela do 90minut.pl (liga585), que fecha com os jogos (ogol e 90minut). Ficam Widzew 7º, Jagiellonia 8º e Śląsk 9º, com 28 pontos (a Wikipédia en dá 7-15-8, 29 pontos, e o põe em 7º). Item 3/D-74, 2001/02: os grupos finais levam o bônus da 1ª fase (a metade dos pontos, arredondada), pelas tabelas do 90minut.pl e da RSSSF (ex.: Legia 42, Odra 27). Item 2: 2005/06, o Lech posto em último (sem licença; 90minut.pl), exceção declarada da trava. Item 1, observações: ŁKS 2008/09 (posto em último sem licença), Cracovia 2008/09, Polonia 2012/13 (rebaixado fora de campo sem licença, 6º) e Ruch 2012/13 (readmitido).
 
 ## 10. Arquivos
 

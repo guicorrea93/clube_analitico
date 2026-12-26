@@ -8,6 +8,8 @@ Gerado por `python coleta/isr-1/importar.py`. Pacote em `data/coleta/isr-1/pacot
 
 **Hora:** a hora local de Israel (PE-T1, `coleta/comum-europa/fuso.py`): 3439 pelo ogol e 2141 pela ESPN (2106 delas iguais à do ogol). Ordem da PE-57 (Guilherme, 25/12/2026): duas fontes que concordam valem contra uma; sem isso, a ESPN, depois o football-data (que não tem a liga), depois o ogol. A ESPN e o ogol dão horas diferentes em 29 jogos (fica a da ESPN; lista nas ocorrências da temporada). A hora desconhecida do ogol e a hora local antes das 08:00 não entram.
 
+**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** 3 jogos cuja nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca "awd", com "W.O.: vitória dada ao ..." na observação (o placar fica o da matriz, que as tabelas contam): 1954/55 3.
+
 **Fontes:**
 - ogol (zerozero, "liga-israelita"): base dos jogos desde 1985/86, com data, hora (no horário de Brasília; no pacote, a hora local de Israel) e rodada (as edições de antes vêm vazias); calendários em `data/cache/ogol-isr-1/`;
 - Wikipédia (en): matriz de resultados (base dos jogos de 1949/50 a 1984/85, sem datas; depois, conferência jogo a jogo) e tabelas (ordem oficial, punições, notas);

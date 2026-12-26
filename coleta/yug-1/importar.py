@@ -24,6 +24,8 @@ sys.path.insert(0, str(AQUI.parent / "comum-europa"))
 sys.path.insert(0, str(AQUI))
 import clubes_yug as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import ordem as ordem_comum  # noqa: E402
+import epocas  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_yug  # noqa: E402
 from edicoes import (DADOS, ENTREGUERRAS, LIGA, PENALTIS, RAIZ, SO_MATRIZ, TEMPORADAS, ano_fim, ano_inicio,  # noqa: E402
@@ -32,6 +34,17 @@ from pacote import gravar  # noqa: E402
 from wiki_tabela import _fecha, limpar  # noqa: E402
 from wiki_tabela import resultados as wiki_resultados  # noqa: E402
 from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
+
+# nomes de época (D-03): nome de exibição -> [(nome, 1ª temporada, última)], pela regra comum (epocas.py)
+EPOCAS: dict[str, list[tuple[str, str, str]]] = {}
+# nomes da fonte que a regra comum (epocas.py) tomaria por nome de época e não são (a conferência à mão, 26/12/2026):
+# nome de exibição -> [nomes]
+EPOCAS_IGNORAR: dict[str, list[str]] = {
+    # (a tradução em inglês do nome de hoje, nas seleções das repúblicas de 1945 e na tabela de 1945/46; o prefixo do clube)
+    "Bosna i Hercegovina": ["Bosnia and Herzegovina"], "Crna Gora": ["Montenegro"], "Hrvatska": ["Croatia"],
+    "Jugoslovenska armija": ["Yugoslav Army"], "Red Star Belgrade": ["Crvena zvezda"], "Concordia": ["HŠK Concordia"],
+    "RNK Split": ["Split"], "ASK Primorje": ["Primorje (Ljubljana)"],
+}
 
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "yug-1.md"
@@ -101,6 +114,9 @@ NAO_REBAIXADOS: dict[tuple, str] = {
                                                "\"Olimpija Ljubljana had withdrawn to enter the new Slovenian championship\")"),
     ("1991/92", "Sarajevo"): _BIH, ("1991/92", "Željezničar Sarajevo"): _BIH, ("1991/92", "Sloboda Tuzla"): _BIH,
     ("1991/92", "Velež Mostar"): _BIH, ("1991/92", "Vardar"): _MKD, ("1991/92", "Pelister"): _MKD,
+    # item 1 do parecer da revisão de 26/12/2026 (D-18: só a zona de queda e o play-off perdido são rebaixamento): saídas
+    # da liga fora da zona, por licença negada, desistência, dissolução ou fusão, e as sem motivo nas fontes
+    ("1938/39", "Sparta Zemun"): "fundiu-se em janeiro de 1939 com o ZAŠK no SK Zemun, que jogou 1939/40; a temporada não teve rebaixamento (RSSSF, joeg39.html: \"in January 1939, Sparta (Zemun) merged with ZAŠK into SK Zemun\")",
 }
 EXPLICACOES: dict[str, list[str]] = {
     "1950": ["a marca de rebaixado do Spartak Subotica nas tabelas é a vaga na barragem de rebaixamento (RSSSF: "
@@ -788,10 +804,26 @@ def main() -> None:
     for t in TEMPORADAS:
         pts, W, R, etapas, jogos = montados[t]
         linhas_rel.append(fechar(t, pts, W, R, etapas, jogos, ocorr[t], nomes, tab, camp_rs, clubes_de, seg_srb))
+    # D-03 (item 6 do parecer da revisão de 26/12/2026; epocas.py): os nomes de época pelos nomes que a Wikipédia (as
+    # tabelas e a matriz) e, sem ela, a RSSSF dão ao clube em cada temporada; o EPOCAS estava vazio. Na temporada com mais
+    # de um nome na mesma fonte, vale o 1º na ordem alfabética (a escolha é fixa entre uma rodada e outra)
+    nome_tabela = defaultdict(dict)
+    for c_, por_nome in nomes.items():
+        for fonte_ in ("wikipedia", "rsssf"):
+            for k_, ts_ in sorted(por_nome.items()):
+                if k_.startswith(fonte_ + ":"):
+                    for t_ in ts_:
+                        nome_tabela[c_].setdefault(t_, k_.split(":", 1)[1])
+    _ordem_t = {t_: i_ for i_, t_ in enumerate(TEMPORADAS)}
+    EPOCAS.update(epocas.epocas(dict(nome_tabela), exibicao=clubes.exibicao,
+                                cidades=lambda c_: [clubes.CLUBES[c_][0]] if c_ in clubes.CLUBES else [],
+                                ordem=lambda t_: _ordem_t.get(t_, len(_ordem_t)), ignorar=EPOCAS_IGNORAR))
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
-                                  "nomes_fonte": "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))})
+                                  "nomes_fonte": "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
+                                                          + [f"epoca:{n}:{a}-{b}" if a != b else f"epoca:{n}:{a}"
+                                                             for n, a, b in EPOCAS.get(clubes.exibicao(c), [])])})
     tab["paises"] = PAISES
     tab["artilheiros"] = artilheiros(ocorr, tab)
     faltou = (set(CHAVE_WIKI) - CHAVE_USADA) | (set(PLACAR_RSSSF) - PLACAR_USADO)
@@ -1003,6 +1035,8 @@ def fechar(t, pts, W, R, etapas, jogos, ocorr, nomes, tab, camp_rs, clubes_de, s
         ocorr.append(f"rebaixados ({', '.join(sorted(rebaixados)) or '—'}) diferentes da marca das tabelas "
                      f"({', '.join(sorted(marca))})")
     # ---- classificação final
+    if t in D247:   # (D-247)
+        ordem = ordem_d247(t, ordem, numeros, jogos, ocorr)
     for pos, c in enumerate(ordem, 1):
         jj, v_, e_, d_, gp, gc, p, b = numeros.get(c, [0] * 8)
         aj = ajuste_final.get(c, 0)
@@ -1171,6 +1205,29 @@ TOPS_CLUBE = {("1934/35", "Hajduk"): "Hajduk Split"}
 TOPS_NOME = {"Šeljezničar": "Željezničar Sarajevo", "Dinamo V": "Cibalia"}
 TOPS_ROTULO = {"1930/31": "1931", "1931/32": "1932", "1932/33": "1933", "1935/36": "1936"}
 
+
+
+# D-247 (Guilherme, 26/12/2026): a D-02 (ordem pela fase alcançada) com grupos de tamanhos diferentes: entre os que pararam
+# na mesma fase de grupos, a ordem é pontos por jogo, depois saldo por jogo e gols pró por jogo (ordem.ordenar_d247); até
+# 26/12 era a posição no grupo e os pontos crus. temporada -> a fase de grupos
+D247: dict[str, str] = {"1934/35": "Fase de grupos"}
+
+
+def ordem_d247(t: str, ordem_: list[str], numeros: dict, jogos: list[dict], oc: list[str]) -> list[str]:
+    """Reordena, nos lugares que eles já ocupam, os clubes que só jogaram a fase D247[t] (os eliminados nela)."""
+    fases_de = defaultdict(set)
+    for j in jogos:
+        for c in (j["m"], j["v"]):
+            fases_de[c].add(j["fase"])
+    bloco = [c for c in ordem_ if fases_de.get(c) == {D247[t]} and c in numeros]
+    linhas = [{"clube": c, "jogos": numeros[c][0], "pontos": numeros[c][6], "gols_pro": numeros[c][4],
+               "gols_contra": numeros[c][5]} for c in bloco]
+    novo = iter(x["clube"] for x in ordem_comum.ordenar_d247(linhas))
+    res = [next(novo) if c in set(bloco) else c for c in ordem_]
+    if res != ordem_:
+        oc.append(f"D-247: os {len(bloco)} eliminados na {D247[t].lower()} (grupos de tamanhos diferentes) na ordem dos pontos "
+                  f"por jogo, do saldo por jogo e dos gols pró por jogo")
+    return res
 
 def artilheiros(ocorr, tab) -> list[dict]:
     """joegtops.html: "1928    Ljubo Benčić        Hajduk S        8"; os empates nas linhas seguintes, sem o ano. Os

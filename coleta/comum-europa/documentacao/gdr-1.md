@@ -19,7 +19,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - Wikipédia (en): tabela e matriz de resultados de cada temporada (conferência) e as fichas dos jogos de 1948 e 1949;
 - ogol ("Liga da Rep. Democrática Alemã"): jogos só de 1984/85 a 1990/91, com rodada e placar e sem data; servem só para os nomes dos clubes no ogol (`nomes_fonte` do `clubes.csv`, de onde saem os escudos; CL4-036) e conferem os jogos da RSSSF. Antes de 1984/85 o ogol só traz o campeão de cada edição.
 
-**Regras da importação:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), marcado `awd`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da tabela da RSSSF (sem ela, a da Wikipédia).
+**Regras da importação:** 2 pontos por vitória. Jogo dado fora de campo: vitória e 2 pontos para um lado, gols 0:0 (como a RSSSF), marcado `awd`; o W.O. que só a nota da RSSSF diz ("awarded; abandoned ...", 1990/91 Chemie Leipzig 0:2 Carl Zeiss Jena) também (fora_de_campo.py, parecer de 26/12/2026). Nomes de época (D-03): o nome da tabela da Wikipédia em cada temporada, pela regra comum (epocas.py), sem contar a sigla da RDA (BSG, SC, ZSG...), vai no `nomes_fonte` como `epoca:`. Cada tabela publicada é comparada com a calculada dos jogos; a ordem da classificação final é a da tabela da RSSSF (sem ela, a da Wikipédia).
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (saldo de gols em 40, média de gols em 1, confronto direto em 1).
 
@@ -104,7 +104,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Hansa Rostock: 1
 - Sem campeão: 1955
 
-**Rebaixamentos:** 86 no total; quem mais caiu: Union Berlin (6), Lokomotive Stendal (5), Hallescher FC (5), Hansa Rostock (5), Chemie Leipzig (5).
+**Rebaixamentos:** 85 no total; quem mais caiu: Union Berlin (6), Lokomotive Stendal (5), Hallescher FC (5), Hansa Rostock (5), Chemie Leipzig (5).
 
 **Punições em pontos:**
 
@@ -117,6 +117,7 @@ Registradas em `coleta/gdr-1/importar.py`; cada uma também aparece no relatóri
 ### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
 
 - **1949/50 · SG Friedrichstadt:** não caiu: o clube foi dissolvido depois da temporada (GDR1-007)
+- **1949/50 · Franz Mehring Marga:** não caiu: a BSG "Franz Mehring" Marga passou a se chamar BSG Aktivist Brieske-Ost em 1950 e jogou a Oberliga de 1950/51 (Wikipédia de, "FSV Glückauf Brieske-Senftenberg": "1949 ... in Betriebssportgemeinschaft (BSG) 'Franz Mehring' Marga und ab 1950 BSG Aktivist Brieske-Ost umbenannt"); no cadastro são dois clubes (pergunta ao Guilherme)
 
 ### Punições que nenhuma tabela usada traz (`PUNICOES`)
 
@@ -158,6 +159,8 @@ Registradas em `coleta/gdr-1/importar.py`; cada uma também aparece no relatóri
 - Identidade dos clubes (coleta/comum-europa/clubes_gdr.py), sobretudo Chemie Leipzig, e o título de 1952/53 (Dynamo Dresden, como a RSSSF); as 19 tabelas que diferem dos jogos.
 - Decisões de 04/12/2026: mudança de cidade imposta pelo regime = o mesmo clube (D-29 a e c: Empor Lauter/Hansa Rostock, Vorwärts Leipzig/Berlim/Frankfurt); SG Planitz e Planitzer SC no FSV Zwickau (D-64 e); Waggonbau/Motor Dessau no Dessau 05, e o SG Friedrichstadt à parte do Dresdner SC (D-64 f); o SC Lokomotive Leipzig (1954-1963) no VfB Leipzig, e não no Chemie Leipzig, como a Wikipédia en (D-64 g; a alemã liga ao Chemie).
 - D-228 (intervalo de datas): nenhum caso. Todas as linhas de data das páginas da RSSSF são de um dia só, e cada "ROUND" zera a data (GDR1-001), sem herdar a da rodada anterior.
+- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira "epoca:" pela regra comum (epocas.py), sem contar a sigla da RDA (BSG, SC, ZSG, ASK...). São 52 faixas em 24 clubes (SC Aufbau Magdeburg, ZSG Horch Zwickau, FC Karl-Marx-Stadt...); "Berliner FC Dynamo" fica de fora (é o BFC por extenso).
+- Parecer de 26/12/2026: o W.O. que só a nota da RSSSF diz (1990/91 Chemie Leipzig 0:2 Carl Zeiss Jena, "awarded; abandoned due riots at 83' (0:1)") fica awd, com "em campo 0-1". Rebaixados (D-18): o Franz Mehring Marga de 1949/50 (6º) não caiu, porque passou a se chamar Aktivist Brieske-Ost em 1950 (Wikipédia de). O cadastro ainda tem os dois nomes à parte.
 
 ## 10. Arquivos
 

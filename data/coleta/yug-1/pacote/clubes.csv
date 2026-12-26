@@ -1,5 +1,5 @@
 clube,regiao,cidade,pais,nomes_fonte
-ASK Primorje,,Ljubljana,SVN,rsssf:Primorje (Ljubljana):1928-1934/35|wikipedia:Primorje:1933-1934/35
+ASK Primorje,,Ljubljana,SVN,rsssf:Primorje (Ljubljana):1928-1934/35|wikipedia:Primorje:1933-1934/35|epoca:Primorje:1933-1934/35
 BASK,,Belgrado,SRB,rsssf:BASK:1936/37-1939/40|rsssf:BASK (Beograd):1932-1939/40|wikipedia:BASK:1933-1938/39
 Bata Borovo,,Borovo,CRO,rsssf:Bata:1939/40|rsssf:Bata (Borovo):1939/40
 Bačka 1901,,Subotica,SRB,rsssf:Bačka:1939/40|rsssf:Bačka (Subotica):1923-1939/40
@@ -7,8 +7,8 @@ Bor,,Bor,SRB,rsssf:Bor:1968/69-1974/75|wikipedia:Bor:1968/69-1974/75
 Borac Banja Luka,,Banja Luka,BIH,rsssf:Borac:1961/62-1979/80|rsssf:Borac (Banja Luka):1961/62-1979/80|rsssf:Borac BL:1980/81|rsssf:Borac Banja Luka:1980/81-1991/92|wikipedia:Borac Banja Luka:1961/62-1991/92
 Borac Čačak,,Čačak,SRB,rsssf:Borac (Čačak):1945/46|rsssf:Borac Č:1945/46
 Bosna i Hercegovina,,Sarajevo,YUG,rsssf:Bosnia and Herzegovina:1945
-Budućnost Podgorica,,Podgorica,MNE,rsssf:Buducnost:1980/81-1986/87|rsssf:Buducnost Titograd:1980/81-1991/92|rsssf:Budućnost:1946/47-1979/80|rsssf:Budućnost (Titograd):1946/47-1979/80|wikipedia:Budućnost:1948/49-1991/92|wikipedia:Budućnost Titograd:1946/47
-Cibalia,,Vinkovci,CRO,rsssf:Dinamo V:1982/83-1986/87|rsssf:Dinamo Vinkovci:1982/83-1986/87|wikipedia:Dinamo Vinkovci:1982/83-1986/87
+Budućnost Podgorica,,Podgorica,MNE,rsssf:Buducnost:1980/81-1986/87|rsssf:Buducnost Titograd:1980/81-1991/92|rsssf:Budućnost:1946/47-1979/80|rsssf:Budućnost (Titograd):1946/47-1979/80|wikipedia:Budućnost:1948/49-1991/92|wikipedia:Budućnost Titograd:1946/47|epoca:Budućnost Titograd:1946/47
+Cibalia,,Vinkovci,CRO,rsssf:Dinamo V:1982/83-1986/87|rsssf:Dinamo Vinkovci:1982/83-1986/87|wikipedia:Dinamo Vinkovci:1982/83-1986/87|epoca:Dinamo Vinkovci:1982/83-1986/87
 Concordia,,Zagreb,CRO,rsssf:Konkordija:1936/37-1939/40|rsssf:Konkordija (Zagreb):1930-1939/40|wikipedia:Concordia:1930-1937/38|wikipedia:Concordia Zagreb:1933|wikipedia:HŠK Concordia:1936/37
 Crna Gora,,Cetinje,YUG,rsssf:Montenegro:1945
 Crnogorac Cetinje,,Cetinje,MNE,rsssf:Crnogorac (Cetinje):1936
@@ -36,15 +36,15 @@ Makedonija,,Skopje,YUG,rsssf:Macedonia:1945
 Maribor,,Maribor,SVN,rsssf:Maribor:1967/68-1971/72|wikipedia:Maribor:1967/68-1971/72
 Mačva Šabac,,Šabac,SRB,rsssf:Mačva:1951-1952|rsssf:Mačva (Šabac):1931-1952|wikipedia:Mačva Šabac:1931-1952
 NAK Novi Sad,,Novi Sad,SRB,rsssf:NAK (Novi Sad):1936-1936/37
-NK Zagreb,,Zagreb,CRO,rsssf:Borac:1951|rsssf:Borac (Zagreb):1951|rsssf:NK Zagreb:1954/55-1957/58|rsssf:Zagreb:1952-1981/82|wikipedia:Borac Zagreb:1951|wikipedia:NK Zagreb:1952-1981/82
+NK Zagreb,,Zagreb,CRO,rsssf:Borac:1951|rsssf:Borac (Zagreb):1951|rsssf:NK Zagreb:1954/55-1957/58|rsssf:Zagreb:1952-1981/82|wikipedia:Borac Zagreb:1951|wikipedia:NK Zagreb:1952-1981/82|epoca:Borac Zagreb:1951
 Nafta Lendava,,Lendava,SVN,rsssf:Nafta:1946/47|rsssf:Nafta (Lendava):1946/47|wikipedia:Nafta Lendava:1946/47
 Napredak Kruševac,,Kruševac,SRB,rsssf:Napredak:1951-1980/81|rsssf:Napredak (Krusevac):1976/77-1979/80|rsssf:Napredak (Kruševac):1951|rsssf:Napredak Krusevac:1980/81-1988/89|wikipedia:Napredak Kruševac:1951-1988/89
 Naša Krila Zemun,,Belgrado,SRB,rsssf:Naša krila:1948/49-1950|rsssf:Naša krila (Zemun):1948/49-1950|wikipedia:Naša Krila:1948/49-1950
 Novi Sad,,Novi Sad,SRB,rsssf:Novi Sad:1961/62-1963/64|wikipedia:Novi Sad:1961/62-1963/64
-OFK Beograd,,Belgrado,SRB,rsssf:BSK:1936/37-1956/57|rsssf:BSK (Beograd):1927-1956/57|rsssf:Beograd:1980/81-1985/86|rsssf:Metalac:1946/47-1950|rsssf:Metalac (Beograd):1945/46-1948/49|rsssf:Metalac B:1945/46|rsssf:OFK Beograd:1957/58-1991/92|wikipedia:BSK:1928-1956/57|wikipedia:BSK Belgrade:1927-1953/54|wikipedia:Metalac Belgrade:1946/47-1948/49|wikipedia:OFK Belgrade:1957/58-1985/86|wikipedia:OFK Beograd:1991/92
+OFK Beograd,,Belgrado,SRB,rsssf:BSK:1936/37-1956/57|rsssf:BSK (Beograd):1927-1956/57|rsssf:Beograd:1980/81-1985/86|rsssf:Metalac:1946/47-1950|rsssf:Metalac (Beograd):1945/46-1948/49|rsssf:Metalac B:1945/46|rsssf:OFK Beograd:1957/58-1991/92|wikipedia:BSK:1928-1956/57|wikipedia:BSK Belgrade:1927-1953/54|wikipedia:Metalac Belgrade:1946/47-1948/49|wikipedia:OFK Belgrade:1957/58-1985/86|wikipedia:OFK Beograd:1991/92|epoca:BSK Belgrade:1927|epoca:BSK:1928-1939/40|epoca:Metalac (Beograd):1945/46|epoca:Metalac Belgrade:1946/47-1948/49|epoca:BSK Belgrade:1950-1953/54|epoca:BSK:1954/55-1956/57
 Obilić Veliki Bečkerek,,Zrenjanin,SRB,rsssf:Obilić (Vel. Bečkerek):1931-1932|rsssf:Obilić (Vel.Bečkerek):1931-1932
-Olimpija Ljubljana (1945),,Ljubljana,SVN,rsssf:Odred:1953/54|rsssf:Odred (Ljubljana):1953/54|rsssf:Olimpija:1965/66-1983/84|rsssf:Olimpija (Ljubljana):1965/66-1979/80|rsssf:Olimpija Ljubljana:1980/81-1990/91|wikipedia:Odred:1953/54|wikipedia:Olimpija:1965/66-1990/91
-Osijek,,Osijek,CRO,rsssf:Osijek:1977/78-1990/91|rsssf:Proleter:1953/54-1955/56|rsssf:Proleter (Osijek):1953/54-1955/56|wikipedia:Osijek:1977/78-1990/91|wikipedia:Proleter Osijek:1953/54-1955/56
+Olimpija Ljubljana (1945),,Ljubljana,SVN,rsssf:Odred:1953/54|rsssf:Odred (Ljubljana):1953/54|rsssf:Olimpija:1965/66-1983/84|rsssf:Olimpija (Ljubljana):1965/66-1979/80|rsssf:Olimpija Ljubljana:1980/81-1990/91|wikipedia:Odred:1953/54|wikipedia:Olimpija:1965/66-1990/91|epoca:Odred:1953/54
+Osijek,,Osijek,CRO,rsssf:Osijek:1977/78-1990/91|rsssf:Proleter:1953/54-1955/56|rsssf:Proleter (Osijek):1953/54-1955/56|wikipedia:Osijek:1977/78-1990/91|wikipedia:Proleter Osijek:1953/54-1955/56|epoca:Proleter Osijek:1953/54-1955/56
 PSK Pančevo,,Pančevo,SRB,rsssf:PSK (Pančevo):1931
 Partizan,,Belgrado,SRB,rsssf:Partizan:1946/47-1986/87|rsssf:Partizan (Beograd):1946/47-1979/80|rsssf:Partizan Beograd:1980/81-1991/92|wikipedia:Partizan:1946/47-1991/92
 Pelister,,Bitola,MKD,rsssf:Pelister Bitola:1991/92|wikipedia:Pelister:1991/92
@@ -56,10 +56,10 @@ Rabotnički,,Skopje,MKD,rsssf:Rabotnički:1952-1953/54|rsssf:Rabotnički (Skopje
 Rad,,Belgrado,SRB,rsssf:Rad Beograd:1987/88-1991/92|wikipedia:Rad:1987/88-1991/92
 Radnički Beograd,,Belgrado,SRB,rsssf:Radnički:1953/54-1959/60|rsssf:Radnički (Beograd):1953/54-1965/66|rsssf:Radnički B:1957/58-1965/66|wikipedia:Radnički Beograd:1953/54-1965/66
 Radnički Kragujevac,,Kragujevac,SRB,rsssf:Radnički (Kragujevac):1934/35-1975/76|rsssf:Radnički K:1945/46-1975/76|wikipedia:Radnički Kragujevac:1969/70-1975/76
-Radnički Niš,,Niš,SRB,rsssf:Građanski (Niš):1934/35-1936|rsssf:Radnicki:1983/84-1984/85|rsssf:Radnicki N:1980/81-1986/87|rsssf:Radnicki Nis:1980/81-1991/92|rsssf:Radnički:1962/63-1979/80|rsssf:Radnički (Niš):1962/63-1979/80|rsssf:Radnički N:1965/66-1975/76|wikipedia:Radnički Niš:1962/63-1991/92
-Radnički Sombor,,Sombor,SRB,rsssf:Somborski SK:1924
+Radnički Niš,,Niš,SRB,rsssf:Građanski (Niš):1934/35-1936|rsssf:Radnicki:1983/84-1984/85|rsssf:Radnicki N:1980/81-1986/87|rsssf:Radnicki Nis:1980/81-1991/92|rsssf:Radnički:1962/63-1979/80|rsssf:Radnički (Niš):1962/63-1979/80|rsssf:Radnički N:1965/66-1975/76|wikipedia:Radnički Niš:1962/63-1991/92|epoca:Građanski (Niš):1934/35-1936
+Radnički Sombor,,Sombor,SRB,rsssf:Somborski SK:1924|epoca:Somborski SK:1924
 Red Star Belgrade,,Belgrado,SRB,rsssf:C. Zvezda:1980/81-1986/87|rsssf:C.Zvezda:1983/84-1984/85|rsssf:C.Zvezda Beograd:1980/81-1990/91|rsssf:Crvena zvezda:1945/46-1979/80|rsssf:Crvena zvezda (Beograd):1945/46-1979/80|rsssf:Crvena zvezda Beograd:1991/92|wikipedia:Red Star:1954/55-1991/92|wikipedia:Red Star Belgrade:1946/47-1991/92
-Rijeka,,Rijeka,CRO,rsssf:Kvarner:1946/47|rsssf:Kvarner (Rijeka):1946/47|rsssf:Rijeka:1958/59-1990/91|rsssf:Rijeka Rijeka:1976/77|wikipedia:Kvarner Rijeka:1946/47|wikipedia:Rijeka:1958/59-1990/91
+Rijeka,,Rijeka,CRO,rsssf:Kvarner:1946/47|rsssf:Kvarner (Rijeka):1946/47|rsssf:Rijeka:1958/59-1990/91|rsssf:Rijeka Rijeka:1976/77|wikipedia:Kvarner Rijeka:1946/47|wikipedia:Rijeka:1958/59-1990/91|epoca:Kvarner Rijeka:1946/47
 SAND Subotica,,Subotica,SRB,rsssf:SAND (Subotica):1927-1931|wikipedia:SAND Subotica:1927
 SAŠK Napredak,,Sarajevo,BIH,rsssf:SAŠK:1939/40|rsssf:SAŠK (Sarajevo):1923-1939/40|wikipedia:SAŠK:1928-1931|wikipedia:SAŠK Sarajevo:1927
 SK Ljubljana,,Ljubljana,SVN,rsssf:Ljubljana:1936-1939/40|wikipedia:SK Ljubljana:1936/37-1938/39
@@ -81,16 +81,16 @@ Teteks,,Tetovo,MKD,rsssf:Teteks:1981/82|rsssf:Teteks Tetovo:1981/82|wikipedia:Te
 Trepça,,Mitrovica,KVX,rsssf:Trepča:1977/78|rsssf:Trepča (Kos. Mitrovica):1977/78|wikipedia:Trepça:1977/78
 Trešnjevka,,Zagreb,CRO,rsssf:Trešnjevka:1963/64-1965/66|rsssf:Trešnjevka (Zagreb):1963/64-1965/66|wikipedia:Trešnjevka:1963/64-1965/66
 Tri Zvezde Apatin,,Apatin,SRB,rsssf:Tri Zvezde (Apatin):1934/35
-Varaždin,,Varaždin,CRO,rsssf:Slavija (Varaždin):1934/35-1939/40|rsssf:Slavija V:1938/39|rsssf:Slavija V.:1939/40|wikipedia:Slavija Varaždin:1938/39
-Vardar,,Skopje,MKD,rsssf:Pobeda:1946/47|rsssf:Pobeda (Skopje):1929-1946/47|rsssf:Vardar:1947/48-1986/87|rsssf:Vardar (Skopje):1947/48-1979/80|rsssf:Vardar Skopje:1980/81-1991/92|wikipedia:Pobeda Skopje:1946/47|wikipedia:Vardar:1947/48-1991/92
+Varaždin,,Varaždin,CRO,rsssf:Slavija (Varaždin):1934/35-1939/40|rsssf:Slavija V:1938/39|rsssf:Slavija V.:1939/40|wikipedia:Slavija Varaždin:1938/39|epoca:Slavija (Varaždin):1934/35|epoca:Slavija Varaždin:1938/39|epoca:Slavija (Varaždin):1939/40
+Vardar,,Skopje,MKD,rsssf:Pobeda:1946/47|rsssf:Pobeda (Skopje):1929-1946/47|rsssf:Vardar:1947/48-1986/87|rsssf:Vardar (Skopje):1947/48-1979/80|rsssf:Vardar Skopje:1980/81-1991/92|wikipedia:Pobeda Skopje:1946/47|wikipedia:Vardar:1947/48-1991/92|epoca:Pobeda (Skopje):1929|epoca:Pobeda Skopje:1946/47
 Velež Mostar,,Mostar,BIH,rsssf:Velez:1980/81-1986/87|rsssf:Velez Mostar:1980/81-1991/92|rsssf:Velež:1952/53-1979/80|rsssf:Velež (Mostar):1952/53-1979/80|wikipedia:Velež:1952/53-1991/92
 Viktorija Zagreb,,Zagreb,CRO,rsssf:Viktorija (Zagreb):1932
-Vojvodina,,Novi Sad,SRB,rsssf:Sloga:1948/49|rsssf:Sloga (Novi Sad):1948/49|rsssf:Vojvodina:1939/40-1985/86|rsssf:Vojvodina (Novi Sad):1931-1979/80|rsssf:Vojvodina Novi Sad:1980/81-1991/92|wikipedia:Sloga Novi Sad:1948/49|wikipedia:Vojvodina:1933-1991/92
+Vojvodina,,Novi Sad,SRB,rsssf:Sloga:1948/49|rsssf:Sloga (Novi Sad):1948/49|rsssf:Vojvodina:1939/40-1985/86|rsssf:Vojvodina (Novi Sad):1931-1979/80|rsssf:Vojvodina Novi Sad:1980/81-1991/92|wikipedia:Sloga Novi Sad:1948/49|wikipedia:Vojvodina:1933-1991/92|epoca:Sloga Novi Sad:1948/49
 Vojvodina (seleção),,Novi Sad,YUG,rsssf:Vojvodina:1945
-Zemun,,Belgrado,SRB,rsssf:Galenika:1982/83|rsssf:Galenika Zemun:1982/83|rsssf:Zemun:1939/40-1991/92|wikipedia:Galenika Zemun:1982/83|wikipedia:Zemun:1990/91-1991/92
+Zemun,,Belgrado,SRB,rsssf:Galenika:1982/83|rsssf:Galenika Zemun:1982/83|rsssf:Zemun:1939/40-1991/92|wikipedia:Galenika Zemun:1982/83|wikipedia:Zemun:1990/91-1991/92|epoca:Galenika Zemun:1982/83
 Čelik Zenica,,Zenica,BIH,rsssf:Celik:1983/84-1986/87|rsssf:Celik Zenica:1983/84-1988/89|rsssf:Čelik:1966/67-1979/80|rsssf:Čelik (Zenica):1966/67-1979/80|wikipedia:Čelik:1966/67-1988/89|wikipedia:Čelik Zenica:1986/87
 ŽAK Kikinda,,Kikinda,SRB,rsssf:ŽAK (Velika Kikinda):1936
 ŽAK Subotica,,Subotica,SRB,rsssf:ŽAK:1939/40|rsssf:ŽAK (Subotica):1936-1939/40
 ŽSK Veliki Bečkerek,,Zrenjanin,SRB,rsssf:ŽSK (Veliki Bečkerek):1934/35
-Železničar Niš,,Niš,SRB,rsssf:14. Oktobar:1946/47|rsssf:14. Oktobar (Niš):1946/47|rsssf:Železničar (Niš):1945/46|rsssf:Železničar N:1945/46|wikipedia:14. Oktobar Niš:1946/47
+Železničar Niš,,Niš,SRB,rsssf:14. Oktobar:1946/47|rsssf:14. Oktobar (Niš):1946/47|rsssf:Železničar (Niš):1945/46|rsssf:Železničar N:1945/46|wikipedia:14. Oktobar Niš:1946/47|epoca:14. Oktobar Niš:1946/47
 Željezničar Sarajevo,,Sarajevo,BIH,rsssf:Zeljeznicar:1980/81-1986/87|rsssf:Zeljeznicar Sarajevo:1980/81-1991/92|rsssf:Željezničar:1946/47-1979/80|rsssf:Željezničar (Sarajevo):1946/47-1979/80|wikipedia:Željezničar:1946/47-1991/92

@@ -45,7 +45,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 1323 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1320 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1308 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1308 | 22% | 0% | 53% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1308 | 23% | 0% | 53% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1736 | 96% | 15% | 98% | 0% | 0% | 0% | 0% | 48% | 0.0 |
 | 2010s | 1638 | 100% | 90% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1440 | 100% | 100% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -212,6 +212,7 @@ Registradas em `coleta/lux-1/importar.py`; cada uma também aparece no relatóri
 - Em 1921/22, as duas matrizes são iguais e ficam a 2 gols das duas tabelas no Red Boys e no Tricolore Muhlenweg. Em 1924/25, o Spora é campeão pela federação, como na RSSSF e na Wikipédia, mas a classificação usa os números dos jogos: o Stade fica em 2º, também com 21 pontos, sem o ponto a menos que o livro da federação lhe dá.
 - Ficam fora do escopo, por decisão do Guilherme em 23/12/2026: 1912/13 e 1940/41 a 1943/44 (não disputados; a Gauliga Moselland, liga alemã da ocupação, também fica fora), 2019/20 (abandonada, sem campeão), as barragens com a 2ª divisão e 2026/27. Fica fora também o desempate pelo 2º lugar do grupo A de 1990/91, entre o Red Boys e o Jeunesse Wasserbillig, que é da 2ª divisão.
 - A hora (desde 2006/07, pelo ogol) é a local de Luxemburgo, passada do horário de Brasília (PE-T1); 2006/07 fica sem hora, porque o ogol só tem a meia-noite que marca os jogos sem hora.
+- D-246 (26/12/2026): 12 jogos com o dia marcado '?' na RSSSF ficam com o dia, com 'data incerta (a página: DD/MM?)': os 6 da rodada 7 de 1997/98 ('Round 7 [Oct 26?]'), 5 de 1998/99 ('[Jan 27?]', '[May 4?]', '[Apr 6?]' duas vezes, '[Mar 30?]') e o Grevenmacher x Union de 2000/01 ('[Nov 29?]'). Nenhum clube fica com dois jogos no mesmo dia.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 

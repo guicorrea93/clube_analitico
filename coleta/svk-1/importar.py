@@ -99,12 +99,29 @@ DECIDIDOS: dict[tuple, tuple] = {}
 NAO_REBAIXADOS: dict[tuple, str] = {
     ("2007/08", "Senec"): ("fundiu-se com o DAC Dunajská Streda, que ficou com a vaga dele na Superliga de 2008/09 "
                            "(Wikipédia: \"merged with FC Senec and took their place in Superliga\")"),
+    # item 1 do parecer da revisão de 26/12/2026 (D-18: só a zona de queda e o play-off perdido são rebaixamento): saídas
+    # da liga fora da zona, por licença negada, desistência, dissolução ou fusão, e as sem motivo nas fontes
+    ("2014/15", "VSS Košice"): "licença negada para 2015/16, 6º colocado (RSSSF, slow2015.html: \"Denied License\"; \"as MFK Košice did not obtain a first level license for 2015/16, ŽP Šport Podbrezová remain at the top level\")",
+    ("2021/22", "Sereď"): "licença negada para 2022/23, 5º colocado (RSSSF, slow2022.html: \"Sereď were denied a license for the 2022/23 season\")",
+    ("2021/22", "Senica"): "licença negada para 2022/23, 10º colocado, fora da zona (RSSSF, slow2022.html: \"Senica were denied a license for the 2022/23 season, thus Zlaté Moravce did not need to play off against relegation\")",
+}
+# D-18 d (item 1 do parecer da revisão de 26/12/2026): o clube da zona de queda que ficou na liga, sem a marca, com
+# "rebaixado em campo, readmitido: <motivo>" na observação: (temporada, clube) -> motivo
+READMITIDOS: dict[tuple, str] = {
+    ("2014/15", "Železiarne Podbrezová"): "ficou na liga porque o Košice não teve a licença (RSSSF, slow2015.html: \"ŽP Šport Podbrezová remain at the top level\")",
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia (a seguinte só veio dois anos depois)
 REBAIXADOS_PELA_MARCA: set = set()
 PUBLICADOS_CONFIRMADOS: dict[str, tuple[set, str]] = {}
-PONTOS_OFICIAIS: dict[tuple, tuple[int, str]] = {}
+# pontos oficiais diferentes dos calculados (punição que a tabela da Wikipédia não traz): (temporada, clube) -> (pontos,
+# nota). 1999/00 (item 2 do parecer da revisão de 26/12/2026, a trava "pontos fora de ordem"): o Humenné, 12º, tinha 37
+# pontos, acima dos 34 do Dubnica, 11º; a RSSSF dá 34, com "HFC Humenné 3 points deducted" (slow00.html), e a Wikipédia,
+# que não traz a punição na tabela, já o põe abaixo do Dubnica (os dois com 34; o Dubnica pelo saldo, -10 a -12)
+PONTOS_OFICIAIS: dict[tuple, tuple[int, str]] = {
+    ("1999/00", "Futura Humenné"): (34, "3 pontos a menos (RSSSF, slow00.html: \"HFC Humenné 3 points deducted\"; a ordem da "
+                                        "tabela da Wikipédia, sem a punição, já o põe abaixo do Dubnica)"),
+}
 JOGOS_SEM_PONTOS: dict[str, list[tuple[str, str, str]]] = {}
 PENALTI_VENCEDOR: dict[tuple, tuple[str, str]] = {}
 PUNICAO_DEVOLVIDA: dict[tuple, str] = {}
@@ -718,7 +735,11 @@ VAGA_VENDIDA: dict[str, tuple] = {}
 # temporadas do ogol com fases que ele não separa: a base é a matriz da Wikipédia, com as datas do ogol
 MATRIZ_COM_DATAS_OGOL: set = set(GRUPOS)
 LEVA_SO_DO_GRUPO = {"2006/07"}   # o grupo do título leva só o confronto direto da 1ª fase (Wikipédia: 14 + 14 jogos)
-ULTIMA_FASE: dict[str, tuple] = {}
+# a classificação final com os números das tabelas publicadas da última fase (D-74; item 3 do parecer da revisão de
+# 26/12/2026, o modelo do arm-1): 2006/07, em que o grupo do título leva só os jogos da fase regular entre os 8 (14 + 14
+# jogos, LEVA_SO_DO_GRUPO); a soma das fases dava 36 jogos e ajustes de -11 a -22 pontos. Os 4 eliminados na fase regular
+# ficam com os números dela (22 jogos)
+ULTIMA_FASE: dict[str, tuple] = {"2006/07": ("Grupo do título",)}
 # ajuste positivo da tabela que é bônus, não punição: temporada -> o que é
 BONUS: dict[str, str] = {}
 
@@ -1902,12 +1923,14 @@ def main() -> None:
         # (os jogos do play-off ficam fora dos números da classificação: são os da liga)
         todos = [j for j in jogos if not j["fase"].startswith(("Desempate", "Play-off", "Final", "Disputa", "Semifinal"))]
         if t in ULTIMA_FASE:   # a tabela publicada da última fase (D-74); os eliminados antes, com os jogos da 1ª fase
-            numeros = calcular([j for j in todos if j["fase"] == "Primeira fase"], pts)
+            numeros = calcular([j for j in todos if j["fase"] in ("Primeira fase", "Fase regular")], pts)
             for e in etapas:
                 if e["fase"] in ULTIMA_FASE[t]:
                     for x in e["tb"]["ativos"]:
                         q = pub_wiki(x, pts)
                         numeros[x["clube"]] = q[:6] + [pts[0] * q[1] + pts[1] * q[2] + pts[2] * q[3], 0]
+            ocorr[t].append(f"a classificação final traz os números das tabelas publicadas ({', '.join(ULTIMA_FASE[t]).lower()}), "
+                            f"não a soma dos jogos (D-74); os eliminados antes, os da fase regular")
         elif est["numeros"] == "publicados":   # tabelas sem os jogos: o grupo pela tabela, mais o mata-mata
             numeros = defaultdict(lambda: [0] * 8)
             ko = calcular(todos, pts)
@@ -1998,6 +2021,8 @@ def main() -> None:
                 obs.append(EXCLUI_CLUBE[t][1])
             if (t, c) in NAO_REBAIXADOS and t not in INTERROMPIDA:   # saiu da liga sem cair (D-18)
                 obs.append(f"não caiu: {NAO_REBAIXADOS[(t, c)]}")
+            if (t, c) in READMITIDOS and c not in rebaixados:   # (D-18 d)
+                obs.append(f"rebaixado em campo, readmitido: {READMITIDOS[(t, c)]}")
             if c in REBAIXADOS_SEM_SEGUINTE.get(t, (set(), ""))[0]:
                 obs.append(REBAIXADOS_SEM_SEGUINTE[t][1])
             if c in POSICAO_OFICIAL.get(t, {}):
@@ -2122,7 +2147,7 @@ def main() -> None:
             f"punições: {pun}" if pun else "",
             f"pontos de bônus {BONUS.get(t, '')} (em ajuste_pontos): "
             + "; ".join(f"{c} {v}" for c, v in bonus.items()) if bonus else "",
-            "pontos oficiais da RSSSF e do magyarfutball: " + "; ".join(f"{c}, {pt} ({m})" for (t_, c), (pt, m)
+            "pontos oficiais (punição que a tabela da Wikipédia não traz): " + "; ".join(f"{c}, {pt} ({m})" for (t_, c), (pt, m)
                                                                            in PONTOS_OFICIAIS.items() if t_ == t)
             if any(t_ == t for t_, _ in PONTOS_OFICIAIS) else "",
             "; ".join(f"{c}: {m}" for (t_, c), m in PUNICAO_DEVOLVIDA.items() if t_ == t),

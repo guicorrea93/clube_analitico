@@ -4,7 +4,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 **Edições:** 56, de 1922 a 2026: os títulos da Lituânia independente na lista da RSSSF ("as independent state"). O campeonato de 1922 a 1938/39 (a liga de Kaunas em 1922 e 1923; grupos regionais e final de 1924 a 1930 e em 1935; liga nacional nos outros anos; "1937" é a 1ª temporada de outono a primavera, como na RSSSF) e o de desde 1990 (1990 com a Aukščiausioji lyga e o mata-mata de 8; outono-primavera de 1991/92 a 1998/99; o outono de transição de 1999; ano civil desde 2000). Ficam de fora 1939/40 (abandonada), 1941 e 1943/44 (incompletas), 1942 e 1942/43 (guerra), a liga da RSS da Lituânia (1945-1989), o grupo B de 1996/97 (2º nível pela RSSSF), as barragens com a I Lyga e 2027.
 
-**Total:** 5719 jogos (4824 com data, 5123 com rodada), 15700 gols, 120 clubes, 1834 gols com autor (33 no mata-mata de 1990, pela Wikipédia em lituano, e 1801 pela RSSSF: o jogo extra de 1994/95 e as rodadas de 2004, 2006, do começo de 2007, de 2022 e de 2026). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões, e sem autores dos gols nas outras temporadas. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
+**Total:** 5719 jogos (4825 com data, 5124 com rodada), 15700 gols, 120 clubes, 1834 gols com autor (33 no mata-mata de 1990, pela Wikipédia em lituano, e 1801 pela RSSSF: o jogo extra de 1994/95 e as rodadas de 2004, 2006, do começo de 2007, de 2022 e de 2026). Sem a ESPN e sem o football-data (não têm a liga lituana): sem cartões, e sem autores dos gols nas outras temporadas. De 1922 a 1938/39, só as tabelas finais e os placares das finais, dos desempates e dos jogos regionais sem tabela.
 
 **Fontes:**
 - ogol (zerozero, "liga-lituana"): base dos jogos desde 2005, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (as edições de 1990 a 2004 vêm vazias; 2007 sem a rodada, que fica a da RSSSF); calendários em `data/cache/ogol-ltu-1/`;
@@ -137,7 +137,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 
 ### 1931
 
-- sem ocorrências
+- Freya Klaipėda não está na temporada seguinte, mas não caiu: 3º de 7, fora da zona (o 7º, o Tauras, jogou a barragem e caiu: RSSSF, litohist.html, "Promotion: Makabi Kaunas - Tauras Kaunas +:-"): jogou a liga de 1932 como Freya VfR Klaipėda (RSSSF, litohist.html, tabela de 1932), que tem cadastro próprio
 
 ### 1932
 
@@ -282,7 +282,7 @@ Gerado por `python coleta/ltu-1/importar.py`. Pacote em `data/coleta/ltu-1/pacot
 ### 2000
 
 - a Wikipédia marca o Kareda e o Polonija como rebaixados: os dois foram excluídos por serem times-satélite do FBK Kaunas e do Žalgiris (RSSSF, lito01.html), o que não é queda em campo (D-18); o "Sakalas Šiauliai" de 2001 a 2003 fica com chave própria, separado do FK Kareda (PE-29, decisão do Guilherme, 24/12/2026): o link redireciona para o FC Šiauliai, a nota do topo desse artigo o manda para o FK Kareda e a RSSSF diz que é o Klevas Šiauliai renomeado ("Klevas (renamed Sakalas) Siauliai")
-- RSSSF rodada a rodada: 178 de 180 jogos da matriz com a rodada (178 com a data)
+- RSSSF rodada a rodada: 179 de 180 jogos da matriz com a rodada (179 com a data)
 - Kareda Kaunas não está na temporada seguinte, mas não caiu: foi excluído por ser time-satélite do FBK Kaunas (RSSSF, lito01.html: "Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius"); a exclusão não é queda em campo (D-18)
 - Polonia Wilno não está na temporada seguinte, mas não caiu: ganhou a barragem para ficar na 1ª divisão (RSSSF, lito00.html: "Inkaras and Polonija remain at 1st level"), mas foi excluído por ser time-satélite do Žalgiris (lito01.html: "Kareda Kaunas and Polonija Vilnius were not anymore eligible to play as being farm clubs of FBK Kaunas and Zalgiris Vilnius"); não caiu em campo (D-18)
 - rebaixados (Banga Gargždai) diferentes da marca da Wikipédia (Banga Gargždai, Kareda Kaunas, Polonia Wilno)

@@ -40,6 +40,7 @@ from edicoes import DADOS, DIVISIONE, RAIZ, TEMPORADAS, nome_oficial, rsssf_url,
 from fuso import hora_local, mudou_dia  # noqa: E402
 from pacote import gravar  # noqa: E402
 import notas_wiki  # noqa: E402
+import ordem as ordem_m  # noqa: E402
 from wiki_tabela import limpar, tabelas as wiki_tabelas  # noqa: E402
 
 ROMA = ZoneInfo("Europe/Rome")
@@ -98,6 +99,23 @@ READMITIDOS: dict[tuple, str] = {
     (1954, "SPAL 1907 Ferrara"): "rebaixado em campo e readmitido (ficou no lugar de Udinese e Catania, punidos)",
     (1954, "Pro Patria"): "rebaixado em campo e readmitido (ficou no lugar de Udinese e Catania, punidos)",
     (2005, "A.C.R. Messina"): "rebaixado em campo e readmitido (Calciopoli)",
+    # parecer de 26/12/2026, item 1 (D-18 d): o 20º de 1946/47 ficou na Serie A (nota da tabela da Wikipédia)
+    (1946, "Unione Triestina"): "rebaixado em campo (20º) e readmitido por razões políticas (o Território Livre de "
+                                "Trieste)",
+}
+# rebaixado fora da zona de queda, por decisão fora de campo: fica a marca (D-18: o que a fonte oficial chama de queda),
+# com o motivo na observação (parecer de 26/12/2026, item 1). Fonte: a nota da tabela da Wikipédia.
+ADMINISTRATIVOS: dict[tuple, str] = {
+    (1954, "Udinese Calcio"): "rebaixado pela FIGC por um caso de corrupção (terminou em 2º)",
+    (1954, "Calcio Catania"): "rebaixado pela FIGC por um caso de corrupção (terminou em 12º)",
+}
+# trava "pontos fora de ordem" do testar_carga (ordem.py, parecer de 26/12/2026): casos legítimos. Lido com ast, sem
+# executar o importador; tem de ficar um dicionário literal.
+EXCECOES_ORDEM = {
+    ("1979/80", "Pescara", "Milan"): "Milan e Lazio foram rebaixados pelo Totonero e postos nos últimos lugares; o Pescara "
+                                     "caiu em campo",
+    ("1979/80", "Pescara", "Lazio"): "Milan e Lazio foram rebaixados pelo Totonero e postos nos últimos lugares; o Pescara "
+                                     "caiu em campo",
 }
 # ordem entre empatados pela Wikipédia it (classifica avulsa, a regra da época): ano -> {posição: clube} (revisão IT-014,
 # decisão D-19 a). Nenhum caso muda título, vaga ou rebaixamento
@@ -793,7 +811,12 @@ def main() -> None:
         # 1945/46: a classificação final é a do grupo final; os outros clubes seguem pela campanha nos grupos
         if a == DIVISIONE:
             grupos_calc = calcular([j for j in jogos if j["fase"] == "Grupos"], pv)
-            resto = ordenar({c: grupos_calc[c] for c in grupos_calc if c not in ordem}, {}, "saldo")
+            # D-247 (26/12/2026): os grupos têm tamanhos diferentes (Norte 14, Centro-Sul 11): os que não foram ao grupo
+            # final seguem pelos pontos por jogo, depois o saldo e os gols pró por jogo
+            resto = sorted((c for c in grupos_calc if c not in ordem),
+                           key=lambda c: ordem_m.chave_d247(dict(zip(("jogos", "gols_pro", "gols_contra", "pontos"),
+                                                                     (grupos_calc[c][k] for k in (0, 4, 5, 6))))) +
+                           (clubes.exibicao(c),))
             ordem_final = ordem + resto
             # os 8 finalistas com os números do grupo final; os outros, com os dos grupos (revisão IT-016)
             calc_final = dict(grupos_calc)
@@ -825,6 +848,10 @@ def main() -> None:
                 assert c in ordem_final and c not in rebaixados, (a, c)
                 obs_declassado[c] = motivo
                 ocorr[a].append(f"{clubes.exibicao(c)}: {motivo}")
+        for (ano, c), motivo in ADMINISTRATIVOS.items():
+            if ano == a:
+                assert c in rebaixados, (a, c)
+                obs_declassado[c] = motivo
         campeao, vice = ordem_final[0], ordem_final[1]
         sem_titulo = a in camp_wiki and camp_wiki[a] is None
         if sem_titulo:
@@ -837,7 +864,7 @@ def main() -> None:
                 "temporada": T, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + ajuste.get(c, 0), "ajuste_pontos": ajuste.get(c, 0),
                 "situacao": "campeao" if pos == 1 and not sem_titulo else "rebaixado" if c in rebaixados else None,
-                "fonte": fonte_ordem if c in ordem else "calculada (campanha nos grupos)",
+                "fonte": fonte_ordem if c in ordem else "calculada (campanha nos grupos; D-247: pontos por jogo)",
                 "observacao": obs_declassado.get(c) or (((w and next((notas_wiki.traduzir(x["hth"] or x["nota"]) for x in w["times"]
                                                                        if x["clube"] == c), None)) or None)
                                                         if c in ordem else "não foi ao grupo final")})

@@ -7,7 +7,7 @@ Shakhter-Bulat, o Bulat/Bolat de Temirtau; "Turkestan", artigo FC Turkestan, o Y
 
 Identidade (Guilherme, 23/12/2026, identidade 1): um clube por artigo da Wikipédia (em inglês), seguindo os
 redirecionamentos (consulta de 23/12/2026): o FC Astana-1964 e o FC Astana-64 com o FC Zhenis (e o Zhenis/Jenis de 2024
-a 2026); o FC Spartak Semey e o FC Elimai com o FC Yelimay; o FC Bolat com o FC Shakhter-Bulat; o FC Esil Bogatyr com o
+a 2026); o FC Spartak Semey com o FC Yelimay (o FC Elimai, à parte desde 26/12/2026: D-233); o FC Bolat com o FC Shakhter-Bulat; o FC Esil Bogatyr com o
 FC Kyzylzhar; o FC Energetik-2 com o FC Ekibastuz (o Ekibastuzets é outro artigo); o FC Almaty com o FC Alma-Ata; o FC
 Yassi com o FC Turkestan; o FC Dynamo Alma-Ata com o FC Dinamo Alma-Ata. Os dois "FK Astana" ficam separados: o de 1964
 (campeão em 2000, 2001 e 2006) é o Zhenis; o de 2009 é o Astana. O "CSKA Kairat" de 1998 a 2000 liga ao FC CSKA Almaty
@@ -20,6 +20,17 @@ jogaram juntos de 1992 a 2000. O Ordabasy fica com a linha que virou o Dostyk (o
 ganha a chave "Zhiger (Shymkent)" (sem artigo próprio na Wikipédia: "FC Zhiger" é link vermelho).
 Links vermelhos ou que não levam a um clube: "FC Dostyk" de 1993 (vai para a lista de finais da Copa do Cazaquistão) é o
 Dostyk de Almaty ("Dostyk (Almaty)"; o Dostyk de 2000 a 2002, de Shymkent, é o Ordabasy); "FC Nasha Kampaniya" (1998).
+
+Refundações e times que o artigo da Wikipédia en junta (Guilherme, 26/12/2026; D-230, regra da Europa: refundação = outro
+clube, D-29 a, mesmo com um artigo só na Wikipédia en):
+- D-239 (KAZ1-005): o time de Shortandy/Stepnogorsk (Avtomobilist 1997, Khimik 1998, Akmola 1999) é "Akmola (Stepnogorsk)",
+  à parte do Okzhetpes de Kokshetau: em 1999 eram dois times, um em cada divisão (Wikipédia ru 2000: "«Акмола» (Степногорск)
+  — 16-е место" saiu e "«Акмола» (Кокшетау) — 3-е место" subiu da 1ª liga; a ru liga o de Stepnogorsk ao artigo "Аксу
+  (футбольный клуб, Степногорск)"). A Wikipédia en liga os dois ao FC Okzhetpes: por_temporada() troca de 1997 a 1999.
+- D-233 (KAZ1-021): o Elimai de 2024-2026 é "Elimai", à parte do Yelimay/Spartak Semey de 1992 a 2014 (a ru separa os
+  artigos: "Елимай (футбольный клуб, 2022)" e "Спартак (футбольный клуб, Семей)"); por_temporada() troca desde 2022.
+Nome de exibição (D-35, KAZ1-015): o "Altai" de Oskemen fica "Altai (Oskemen)" no painel (o banco já tem o "Al-Tai" da
+Arábia Saudita, da ksa-1, que sem acento, caixa e pontuação também vira "altai"); a chave não muda (EXIBICAO).
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF escreve "Qayrat",
 "Tobil", "Yertis", "Oqjetpes", "Shahter", "Escibastusez" e, desde 2022, no alfabeto latino novo: "Qızıljar", "Şaxtyor").
@@ -43,6 +54,8 @@ CLUBES: dict[str, list] = {
     "Turkestan": ["Turkistan", "KAZ"], "Ulytau": ["Zhezkazgan", "KAZ"], "Vostok": ["Oskemen", "KAZ"],
     "Yelimay": ["Semey", "KAZ"], "Zhenis": ["Astana", "KAZ"], "Zhetysu": ["Taldykorgan", "KAZ"],
     "Zhiger (Shymkent)": ["Shymkent", "KAZ"],
+    "Akmola (Stepnogorsk)": ["Stepnogorsk", "KAZ"],   # D-239 (26/12/2026): o time de Shortandy/Stepnogorsk, 1997-1999
+    "Elimai": ["Semey", "KAZ"],                       # D-233 (26/12/2026): o Elimai de 2022 (2024-2026)
 }
 
 # alvo do link da Wikipédia (como está nas tabelas e nas matrizes das temporadas, sem a âncora "#...") -> chave
@@ -132,18 +145,32 @@ OBSERVACAO: dict[str, str] = {
                           "de 1992 a 2000 e se fundiram no Dostyk em 2000; o Zhiger fica à parte (Guilherme, 23/12/2026)"),
     "Dostyk (Almaty)": ("o Dostyk de Almaty (1993); \"FC Dostyk\" na Wikipédia vai para a lista de finais da Copa do "
                         "Cazaquistão; o Dostyk de Shymkent (2000 a 2002) é o Ordabasy"),
+    "Akmola (Stepnogorsk)": ("o time de Shortandy e Stepnogorsk (Avtomobilist em 1997, Khimik em 1998, Akmola em 1999), à "
+                             "parte do Okzhetpes de Kokshetau: em 1999 eram dois times, um em cada divisão (Wikipédia ru "
+                             "2000); a Wikipédia en liga os dois ao FC Okzhetpes (Guilherme, 26/12/2026, D-239)"),
+    "Elimai": ("o Elimai de 2024 a 2026, clube fundado em 2022 (Wikipédia ru: \"Елимай (футбольный клуб, 2022)\"), à parte "
+               "do Yelimay/Spartak Semey de 1992 a 2014; a Wikipédia en redireciona o FC Elimai ao FC Yelimay (Guilherme, "
+               "26/12/2026, D-233)"),
 }
+
+# nome de exibição que não é a chave (D-35: nome único no banco; KAZ1-015)
+EXIBICAO: dict[str, str] = {"Altai": "Altai (Oskemen)"}
 
 
 def por_temporada(c: str | None, t: str | None) -> str | None:
     """O "Astana" das fontes sem link: o Zhenis (o FK Astana de 1964) até 2008, o Astana (o de 2009) desde 2009. (Os outros
     nomes que mudam de clube com a temporada ficam em esd(): "Khimik" é o Tobol até 1994 e o Okzhetpes em 1998;
     "Metallist" é o Kyzylzhar em 1992 e o Ulytau depois; "Dostyk" é o Dostyk de Almaty em 1993 e o Ordabasy de 2000 a
-    2002.)"""
+    2002. D-239: o "Okzhetpes" de 1997 a 1999 é o Akmola de Stepnogorsk; D-233: o "Yelimay" desde 2022 é o Elimai.)"""
     if not t or c is None:
         return c
-    if c == "Astana" and int(t[:4]) < 2009:
+    a = int(t[:4])
+    if c == "Astana" and a < 2009:
         return "Zhenis"
+    if c == "Okzhetpes" and 1997 <= a <= 1999:   # D-239: o time de Shortandy/Stepnogorsk
+        return "Akmola (Stepnogorsk)"
+    if c == "Yelimay" and a >= 2022:              # D-233: o Elimai de 2022
+        return "Elimai"
     return c
 
 
@@ -167,7 +194,7 @@ def link(alvo: str | None, nome: str | None = None, temporada: str | None = None
     a, _, ancora = alvo.strip().partition("#")
     if a == "FC Ordabasy" and (ancora == "Zhiger" or _normal(nome or "").startswith("zhiger")):
         return "Zhiger (Shymkent)"
-    return LINKS.get(a, a if a in CLUBES else None)
+    return por_temporada(LINKS.get(a, a if a in CLUBES else None), temporada)
 
 
 def esd(nome: str, temporada: str | None = None) -> str | None:
@@ -196,4 +223,8 @@ def familia(chave: str) -> list[str]:
 
 
 def exibicao(chave_clube: str) -> str:
-    return chave_clube
+    return EXIBICAO.get(chave_clube, chave_clube)
+
+
+def cidade(chave_clube: str) -> str | None:
+    return CLUBES.get(chave_clube, [None])[0]

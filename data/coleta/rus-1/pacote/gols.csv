@@ -7631,7 +7631,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0019,Tambov,Valeriu Ciuperca,14,,normal,ESPN
 2020-21-0020,Akhmat Grozny,Vladimir Iljin,47,,normal,ESPN
 2020-21-0020,Akhmat Grozny,Odise Roshi,53,,normal,ESPN
-2020-21-0020,Rotor Volgograd,Sergey Serchenkov,58,,normal,ESPN
+2020-21-0020,Rotor Volgograd (2016),Sergey Serchenkov,58,,normal,ESPN
 2020-21-0020,Akhmat Grozny,Odise Roshi,61,,normal,ESPN
 2020-21-0021,Dynamo Moscow,Maximilian Philipp,42,,penalti,ESPN
 2020-21-0021,Dynamo Moscow,Nikolay Komlichenko,45,,normal,ESPN
@@ -7651,7 +7651,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0027,Akhmat Grozny,Vladimir Iljin,73,,penalti,ESPN
 2020-21-0027,Akhmat Grozny,Artem Timofeev,74,,normal,ESPN
 2020-21-0028,Sochi,Nikita Burmistrov,21,,normal,ESPN
-2020-21-0028,Rotor Volgograd,Kamil Mullin,52,,normal,ESPN
+2020-21-0028,Rotor Volgograd (2016),Kamil Mullin,52,,normal,ESPN
 2020-21-0028,Sochi,Nikita Burmistrov,59,,normal,ESPN
 2020-21-0029,Ural Yekaterinburg,Vyacheslav Podberezkin,3,,normal,ESPN
 2020-21-0030,Zenit Saint Petersburg,Douglas Santos,41,,normal,ESPN
@@ -7679,7 +7679,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0040,Rubin Kazan,Hwang In-Beom,47,,normal,ESPN
 2020-21-0040,Rubin Kazan,Denis Makarov,56,,normal,ESPN
 2020-21-0040,Rubin Kazan,Denis Makarov,69,,normal,ESPN
-2020-21-0041,Rotor Volgograd,Kamil Mullin,32,,normal,ESPN
+2020-21-0041,Rotor Volgograd (2016),Kamil Mullin,32,,normal,ESPN
 2020-21-0041,Khimki,Aleksandr Lomovitski,56,,normal,ESPN
 2020-21-0042,Arsenal Tula,Daniil Khlusevich,36,,normal,ESPN
 2020-21-0042,Spartak Moscow,Aleksandr Sobolev,41,,normal,ESPN
@@ -7752,7 +7752,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0070,Lokomotiv Moscow,Fedor Smolov,45,,normal,ESPN
 2020-21-0071,Rubin Kazan,Djordje Despotovic,42,,normal,ESPN
 2020-21-0071,Rubin Kazan,Khvicha Kvaratskhelia,59,,normal,ESPN
-2020-21-0071,Rotor Volgograd,Flamarion Jovino Filho,61,,normal,ESPN
+2020-21-0071,Rotor Volgograd (2016),Flamarion Jovino Filho,61,,normal,ESPN
 2020-21-0071,Rubin Kazan,Oleg Shatov,75,,penalti,ESPN
 2020-21-0072,Khimki,Aleksandr Lomovitski,19,,normal,ESPN
 2020-21-0073,Zenit Saint Petersburg,Aleksandr Erokhin,65,,normal,ESPN
@@ -7806,9 +7806,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0090,Spartak Moscow,Victor Moses,33,,normal,ESPN
 2020-21-0090,Krasnodar,Leon Sabua,58,,normal,ESPN
 2020-21-0090,Spartak Moscow,Jordan Larsson,81,,normal,ESPN
-2020-21-0091,Rotor Volgograd,Flamarion Jovino Filho,19,,normal,ESPN
+2020-21-0091,Rotor Volgograd (2016),Flamarion Jovino Filho,19,,normal,ESPN
 2020-21-0091,Lokomotiv Moscow,Dmitri Rybchinsky,28,,normal,ESPN
-2020-21-0091,Rotor Volgograd,Andrés Ponce,57,,normal,ESPN
+2020-21-0091,Rotor Volgograd (2016),Andrés Ponce,57,,normal,ESPN
 2020-21-0092,Zenit Saint Petersburg,Aleksandr Erokhin,26,,normal,ESPN
 2020-21-0092,Rubin Kazan,Djordje Despotovic,43,,normal,ESPN
 2020-21-0092,Rubin Kazan,Darko Jevtic,69,,normal,ESPN
@@ -7846,7 +7846,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0105,Sochi,Sergei Terekhov,53,,normal,ESPN
 2020-21-0105,Ufa,Komnen Andric,87,,penalti,ESPN
 2020-21-0106,Arsenal Tula,Kirill Panchenko,5,,normal,ESPN
-2020-21-0106,Rotor Volgograd,Danil Stepanov,62,,normal,ESPN
+2020-21-0106,Rotor Volgograd (2016),Danil Stepanov,62,,normal,ESPN
 2020-21-0107,Akhmat Grozny,Artem Timofeev,87,,normal,ESPN
 2020-21-0108,Spartak Moscow,Aleksandr Sobolev,6,,normal,ESPN
 2020-21-0108,Ural Yekaterinburg,Pavel Pogrebnyak,11,,normal,ESPN
@@ -7925,7 +7925,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0136,Sochi,Marko Dugandzic,31,,normal,ESPN
 2020-21-0136,Sochi,Artur Yusupov,45,2,normal,ESPN
 2020-21-0137,Khimki,Ilya Kukharchuk,12,,normal,ESPN
-2020-21-0138,Rotor Volgograd,Kamil Mullin,78,,normal,ESPN
+2020-21-0138,Rotor Volgograd (2016),Kamil Mullin,78,,normal,ESPN
 2020-21-0139,Sochi,Christian Noboa,57,,normal,ESPN
 2020-21-0140,Zenit Saint Petersburg,Artem Dzyuba,14,,normal,ESPN
 2020-21-0140,Zenit Saint Petersburg,Artem Dzyuba,34,,penalti,ESPN
@@ -7942,7 +7942,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0143,Krasnodar,Shapi Suleymanov,80,,normal,ESPN
 2020-21-0143,Krasnodar,Marcus Berg,84,,normal,ESPN
 2020-21-0144,Rubin Kazan,Ilya Samoshnikov,20,,normal,ESPN
-2020-21-0145,Rotor Volgograd,Flamarion Jovino Filho,81,,penalti,ESPN
+2020-21-0145,Rotor Volgograd (2016),Flamarion Jovino Filho,81,,penalti,ESPN
 2020-21-0146,Sochi,Anton Zabolotny,52,,normal,ESPN
 2020-21-0146,Sochi,Artur Yusupov,71,,normal,ESPN
 2020-21-0147,Zenit Saint Petersburg,Sardar Azmoun,8,,normal,ESPN
@@ -7962,9 +7962,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0152,Ural Yekaterinburg,Othman El Kabir,29,,normal,ESPN
 2020-21-0152,Tambov,German Onugkha,45,,normal,ESPN
 2020-21-0153,Tambov,Artyom Arkhipov,41,,normal,ESPN
-2020-21-0153,Rotor Volgograd,Zurab Gigashvili,54,,contra,ESPN
-2020-21-0153,Rotor Volgograd,Andrés Ponce,58,,normal,ESPN
-2020-21-0153,Rotor Volgograd,Nikolay Kipiani,71,,normal,ESPN
+2020-21-0153,Rotor Volgograd (2016),Zurab Gigashvili,54,,contra,ESPN
+2020-21-0153,Rotor Volgograd (2016),Andrés Ponce,58,,normal,ESPN
+2020-21-0153,Rotor Volgograd (2016),Nikolay Kipiani,71,,normal,ESPN
 2020-21-0154,Khimki,Mohamed Konaté,49,,normal,ESPN
 2020-21-0154,Khimki,Denis Glushakov,62,,normal,ESPN
 2020-21-0154,Ufa,Vladislav Kamilov,90,4,normal,ESPN
@@ -8157,7 +8157,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0218,Krasnodar,Dmitriy Stotskiy,59,,normal,ESPN
 2020-21-0218,Sochi,Anton Zabolotny,85,,normal,ESPN
 2020-21-0218,Sochi,Christian Noboa,90,4,normal,ESPN
-2020-21-0219,Rotor Volgograd,Aleksey Shchetkin,23,,normal,ESPN
+2020-21-0219,Rotor Volgograd (2016),Aleksey Shchetkin,23,,normal,ESPN
 2020-21-0220,Rubin Kazan,Djordje Despotovic,15,,normal,ESPN
 2020-21-0220,Rubin Kazan,Hwang In-Beom,80,,normal,ESPN
 2020-21-0221,Khimki,Mohamed Konaté,10,,normal,ESPN
@@ -8178,7 +8178,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0225,Tambov,Artyom Arkhipov,63,,normal,ESPN
 2020-21-0225,Akhmat Grozny,Vladimir Iljin,80,,normal,ESPN
 2020-21-0226,Sochi,Aleksandr Rudenko,9,,normal,ESPN
-2020-21-0226,Rotor Volgograd,Aleksey Shchetkin,30,,normal,ESPN
+2020-21-0226,Rotor Volgograd (2016),Aleksey Shchetkin,30,,normal,ESPN
 2020-21-0226,Sochi,Artur Yusupov,90,3,normal,ESPN
 2020-21-0227,Arsenal Tula,Daniil Khlusevich,25,,normal,ESPN
 2020-21-0227,Arsenal Tula,Luka Djordjevic,32,,normal,ESPN
@@ -8208,7 +8208,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-21-0237,Rostov,Iury Gazinsky,49,,contra,ESPN
 2020-21-0237,Krasnodar,Wanderson,60,,normal,ESPN
 2020-21-0237,Krasnodar,Kaio,90,7,normal,ESPN
-2020-21-0238,Rotor Volgograd,Flamarion Jovino Filho,78,,penalti,ESPN
+2020-21-0238,Rotor Volgograd (2016),Flamarion Jovino Filho,78,,penalti,ESPN
 2020-21-0238,Rubin Kazan,Djordje Despotovic,90,3,penalti,ESPN
 2020-21-0239,Zenit Saint Petersburg,Artem Dzyuba,11,,normal,ESPN
 2020-21-0239,Tambov,Kirill Klimov,45,,normal,ESPN

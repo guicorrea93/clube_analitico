@@ -32,6 +32,7 @@ import clubes_isl as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
+import intervalos  # noqa: E402  (D-228, D-245: as notas padrão da Europa, 26/12/2026)
 import rsssf_isl  # noqa: E402
 import wiki_gre  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, OGOL_COM_JOGOS, RAIZ, SEM_JOGOS, TEMPORADAS, ano_fim,  # noqa: E402
@@ -2699,14 +2700,19 @@ def main() -> None:
                     j = cand[perto[0][1]]
                 usados_iv.add(id(j))
                 n_iv += 1
-                if not iv[0] <= j["data"] <= iv[1]:
+                # D-245 (26/12/2026): o dia do ogol dentro do intervalo fica, com "data entre ... (a página dá só o
+                # intervalo; dia do ogol)"; fora dele não vale (D-228): sem data, com a nota (intervalos.decidir)
+                data_, nota_ = intervalos.decidir({"tipo": "intervalo", "ini": iv[0], "fim": iv[1], "dias": list(iv),
+                                                   "incerto": False}, j["data"], "ogol")
+                if data_ is None:
                     fora_iv += 1
-                    j["obs"] = "; ".join(x for x in (j["obs"], f"o ogol dá um dia fora do intervalo da RSSSF ({data_entre(iv)}); "
-                                                               f"fica a do ogol") if x)
+                    j["data"], j["hora"] = None, None
+                j["obs"] = "; ".join(x for x in (j["obs"], nota_) if x)
             N_D228[t] = (len(rs_iv[t]), n_iv, fora_iv)
             ocorr[t].append(f"{n_iv} jogos de rodadas de vários dias na RSSSF (\"Round 9 [Jul 6,7]\", sem o dia de cada jogo; "
-                            f"D-228): fica o dia do ogol" + (f"; {fora_iv} caem fora do intervalo (aviso na observação)" if fora_iv
-                                                             else ", todos dentro do intervalo"))
+                            f"D-228 e D-245): fica o dia do ogol, com \"data entre ... (a página dá só o intervalo; dia do "
+                            f"ogol)\"" + (f"; {fora_iv} com o dia do ogol fora do intervalo ficam sem data, com a nota" if fora_iv
+                                          else ", todos dentro do intervalo"))
         # ---- partidas, gols e cartões
         if t == "1929":   # (a eliminatória na ordem das fontes)
             pass

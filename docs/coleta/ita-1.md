@@ -444,6 +444,7 @@ Gerado por `python coleta/ita-1/importar.py`. Pacote em `data/coleta/ita-1/pacot
 - a base não fecha nesta temporada (370 jogos): montada pelo calendário do ogol (380 jogos), com 380 jogos da base
 - 2 datas corrigidas pelo Calendario da Wikipédia it (igual à RSSSF); a base e o ogol traziam outra (lista em data/coleta/ita-1/correcoes/datas.csv)
 - data diferente no ogol em 2 jogos (ex.: AC Milan x Unione Triestina: base 1947-01-01, ogol 1946-09-29); fica a da base
+- Triestina: rebaixado em campo (20º) e readmitido por razões políticas (o Território Livre de Trieste)
 
 ### 1947/48
 

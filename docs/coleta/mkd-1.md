@@ -6,6 +6,8 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 
 **Total:** 6492 jogos (5202 com data, 5310 com rodada), 17308 gols, 47 clubes. Gols com autor: 6029, os das rodadas da RSSSF de 2000/01 a 2014/15 (quando a conta fecha com o placar) e os da ficha da barragem de 1993/94. Sem a ESPN e sem o football-data (não têm a liga macedônia): sem cartões.
 
+**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** 13 jogos cuja nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca "awd", com "W.O.: vitória dada ao ..." na observação (o placar fica o da matriz, que as tabelas contam): 1992/93 4, 1993/94 1, 1995/96 2, 1996/97 4, 1997/98 1, 1998/99 1.
+
 **Fontes:**
 - ogol (zerozero: "liga-macedonia"): base dos jogos desde 2005/06, com data, hora (a do ogol, que vem no horário de Brasília, convertida para a local; a que cai no dia seguinte fica sem hora) e rodada (de 1992/93 a 2004/05 as edições vêm vazias; o mesmo slug tem a liga da república iugoslava, fora do escopo); em 2010/11 sem as datas ("0000-00-00", que vêm da RSSSF); em 2014/15 (só as rodadas 1 a 18) e 2015/16 (três turnos e grupos), a base é a matriz, com as datas do ogol; calendários em `data/cache/ogol-mkd-1/`;
 - Wikipédia (en): a matriz de resultados (base dos jogos de 1992/93 a 2004/05, 2014/15 e 2015/16; depois, conferência jogo a jogo), as tabelas (ordem oficial, punições, notas), a ficha da barragem de 1993/94 e os artilheiros (a ficha do artigo e a tabela "Top goalscorers");
@@ -148,6 +150,7 @@ Gerado por `python coleta/mkd-1/importar.py`. Pacote em `data/coleta/mkd-1/pacot
 ### 2001/02
 
 - RSSSF rodada a rodada: 192 de 192 jogos da matriz com a rodada (192 com a data)
+- a classificação final traz os números das tabelas publicadas (grupo do título, grupo de rebaixamento), não a soma dos jogos (D-74); os eliminados antes, os da fase regular
 
 ### 2002/03
 

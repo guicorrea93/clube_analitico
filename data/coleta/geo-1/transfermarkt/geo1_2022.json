@@ -1,0 +1,1442 @@
+[
+{
+"id": "3755382",
+"data": "2022-02-25",
+"gm": 4,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3755383",
+"data": "2022-02-25",
+"gm": 4,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3755384",
+"data": "2022-02-26",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Gagra"
+},
+{
+"id": "3755385",
+"data": "2022-02-26",
+"gm": 0,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "3755386",
+"data": "2022-02-27",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3759341",
+"data": "2022-03-04",
+"gm": 1,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Saburtalo"
+},
+{
+"id": "3759342",
+"data": "2022-03-04",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3759343",
+"data": "2022-03-04",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3759344",
+"data": "2022-03-05",
+"gm": 0,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Telavi"
+},
+{
+"id": "3759345",
+"data": "2022-03-05",
+"gm": 3,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3763225",
+"data": "2022-03-08",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3763226",
+"data": "2022-03-08",
+"gm": 2,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3763227",
+"data": "2022-03-09",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3763229",
+"data": "2022-03-09",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "3763228",
+"data": "2022-04-06",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3763230",
+"data": "2022-03-13",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3767744",
+"data": "2022-03-14",
+"gm": 1,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3763234",
+"data": "2022-03-15",
+"gm": 2,
+"gv": 2,
+"m": "FC Gagra",
+"v": "FC Telavi"
+},
+{
+"id": "3763233",
+"data": "2022-04-06",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3763231",
+"data": "2022-04-06",
+"gm": 4,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3771743",
+"data": "2022-03-18",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3771744",
+"data": "2022-03-19",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3771746",
+"data": "2022-04-14",
+"gm": 1,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gagra"
+},
+{
+"id": "3771747",
+"data": "2022-04-14",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3771745",
+"data": "2022-04-14",
+"gm": 1,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3771757",
+"data": "2022-04-02",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Telavi"
+},
+{
+"id": "3771759",
+"data": "2022-04-02",
+"gm": 0,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3771758",
+"data": "2022-04-02",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3771760",
+"data": "2022-04-02",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "3771756",
+"data": "2022-04-03",
+"gm": 2,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "FC Gagra"
+},
+{
+"id": "3771762",
+"data": "2022-04-10",
+"gm": 0,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3771761",
+"data": "2022-04-10",
+"gm": 0,
+"gv": 3,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3771763",
+"data": "2022-04-10",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3771764",
+"data": "2022-04-10",
+"gm": 3,
+"gv": 3,
+"m": "FC Saburtalo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3771765",
+"data": "2022-04-11",
+"gm": 0,
+"gv": 3,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3794691",
+"data": "2022-04-18",
+"gm": 1,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3794692",
+"data": "2022-04-18",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Telavi"
+},
+{
+"id": "3794693",
+"data": "2022-04-18",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3794694",
+"data": "2022-04-18",
+"gm": 5,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Gagra"
+},
+{
+"id": "3794695",
+"data": "2022-04-18",
+"gm": 3,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3798133",
+"data": "2022-04-23",
+"gm": 0,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3798134",
+"data": "2022-04-23",
+"gm": 1,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3798135",
+"data": "2022-04-23",
+"gm": 1,
+"gv": 0,
+"m": "FC Gagra",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3798136",
+"data": "2022-04-23",
+"gm": 0,
+"gv": 2,
+"m": "FC Telavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3798137",
+"data": "2022-04-23",
+"gm": 0,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3798138",
+"data": "2022-04-29",
+"gm": 1,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3798139",
+"data": "2022-04-29",
+"gm": 3,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Saburtalo"
+},
+{
+"id": "3798140",
+"data": "2022-04-29",
+"gm": 1,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Dila Gori"
+},
+{
+"id": "3798141",
+"data": "2022-04-29",
+"gm": 5,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3798142",
+"data": "2022-04-29",
+"gm": 0,
+"gv": 3,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3808494",
+"data": "2022-05-03",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3808495",
+"data": "2022-05-03",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3808496",
+"data": "2022-05-03",
+"gm": 2,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3808497",
+"data": "2022-05-03",
+"gm": 3,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Gagra"
+},
+{
+"id": "3808498",
+"data": "2022-05-04",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3808510",
+"data": "2022-05-08",
+"gm": 3,
+"gv": 7,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3808511",
+"data": "2022-05-08",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3808512",
+"data": "2022-05-08",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3808513",
+"data": "2022-05-09",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Telavi"
+},
+{
+"id": "3808514",
+"data": "2022-05-09",
+"gm": 5,
+"gv": 3,
+"m": "FC Gagra",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3815245",
+"data": "2022-05-12",
+"gm": 0,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3815246",
+"data": "2022-05-12",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3815247",
+"data": "2022-05-13",
+"gm": 0,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3815248",
+"data": "2022-05-13",
+"gm": 0,
+"gv": 3,
+"m": "FC Locomotive Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3815249",
+"data": "2022-05-13",
+"gm": 1,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Gagra"
+},
+{
+"id": "3815250",
+"data": "2022-05-16",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3815251",
+"data": "2022-05-17",
+"gm": 0,
+"gv": 2,
+"m": "FC Gagra",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3815252",
+"data": "2022-05-17",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3815253",
+"data": "2022-05-17",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Telavi"
+},
+{
+"id": "3815254",
+"data": "2022-05-17",
+"gm": 7,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3815255",
+"data": "2022-05-21",
+"gm": 3,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3815256",
+"data": "2022-05-21",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3815257",
+"data": "2022-05-21",
+"gm": 0,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3815258",
+"data": "2022-05-22",
+"gm": 1,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3815259",
+"data": "2022-05-22",
+"gm": 0,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3822452",
+"data": "2022-05-25",
+"gm": 3,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "3822453",
+"data": "2022-05-25",
+"gm": 4,
+"gv": 4,
+"m": "Dinamo Batumi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3822454",
+"data": "2022-05-26",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Gagra"
+},
+{
+"id": "3822455",
+"data": "2022-05-27",
+"gm": 1,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3822456",
+"data": "2022-05-27",
+"gm": 4,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3822457",
+"data": "2022-06-15",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3822458",
+"data": "2022-06-16",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3822459",
+"data": "2022-06-16",
+"gm": 0,
+"gv": 3,
+"m": "FC Gagra",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3822460",
+"data": "2022-06-16",
+"gm": 2,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3822461",
+"data": "2022-06-16",
+"gm": 3,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3822462",
+"data": "2022-06-20",
+"gm": 5,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3822463",
+"data": "2022-06-20",
+"gm": 5,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "3822464",
+"data": "2022-06-20",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3822465",
+"data": "2022-06-21",
+"gm": 1,
+"gv": 0,
+"m": "FC Saburtalo",
+"v": "FC Telavi"
+},
+{
+"id": "3822466",
+"data": "2022-06-21",
+"gm": 4,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3822472",
+"data": "2022-06-24",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Gagra"
+},
+{
+"id": "3822473",
+"data": "2022-06-25",
+"gm": 3,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3822474",
+"data": "2022-06-25",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3822475",
+"data": "2022-06-25",
+"gm": 5,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3822476",
+"data": "2022-06-26",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "3822481",
+"data": "2022-06-29",
+"gm": 3,
+"gv": 3,
+"m": "FC Gagra",
+"v": "FC Saburtalo"
+},
+{
+"id": "3822482",
+"data": "2022-06-29",
+"gm": 4,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3822483",
+"data": "2022-06-29",
+"gm": 4,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3822484",
+"data": "2022-07-02",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Telavi"
+},
+{
+"id": "3822485",
+"data": "2022-07-02",
+"gm": 4,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3902096",
+"data": "2022-08-13",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3902095",
+"data": "2022-08-13",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3902097",
+"data": "2022-08-14",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "3902098",
+"data": "2022-08-14",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3902099",
+"data": "2022-08-15",
+"gm": 2,
+"gv": 4,
+"m": "FC Saburtalo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3902678",
+"data": "2022-08-20",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3902679",
+"data": "2022-08-20",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3902681",
+"data": "2022-08-21",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Telavi"
+},
+{
+"id": "3902680",
+"data": "2022-08-21",
+"gm": 3,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3902682",
+"data": "2022-08-21",
+"gm": 3,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3902683",
+"data": "2022-08-25",
+"gm": 1,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3902684",
+"data": "2022-08-26",
+"gm": 1,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3902686",
+"data": "2022-08-27",
+"gm": 2,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gagra"
+},
+{
+"id": "3902685",
+"data": "2022-08-27",
+"gm": 1,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3902687",
+"data": "2022-08-27",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3902688",
+"data": "2022-08-30",
+"gm": 3,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Saburtalo"
+},
+{
+"id": "3902689",
+"data": "2022-09-01",
+"gm": 0,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Gagra"
+},
+{
+"id": "3902691",
+"data": "2022-09-01",
+"gm": 3,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3902690",
+"data": "2022-09-01",
+"gm": 5,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3902692",
+"data": "2022-09-01",
+"gm": 4,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Telavi"
+},
+{
+"id": "3902693",
+"data": "2022-09-05",
+"gm": 2,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3902694",
+"data": "2022-09-05",
+"gm": 1,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3902695",
+"data": "2022-09-05",
+"gm": 1,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3902696",
+"data": "2022-09-06",
+"gm": 3,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3902697",
+"data": "2022-09-06",
+"gm": 0,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3921975",
+"data": "2022-09-09",
+"gm": 0,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Telavi"
+},
+{
+"id": "3921976",
+"data": "2022-09-10",
+"gm": 0,
+"gv": 3,
+"m": "Sioni Bolnisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3921977",
+"data": "2022-09-10",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3921978",
+"data": "2022-09-10",
+"gm": 5,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3921979",
+"data": "2022-09-10",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Gagra"
+},
+{
+"id": "3921980",
+"data": "2022-09-17",
+"gm": 0,
+"gv": 3,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3921982",
+"data": "2022-09-18",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3921981",
+"data": "2022-09-18",
+"gm": 0,
+"gv": 1,
+"m": "FC Gagra",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3921983",
+"data": "2022-09-18",
+"gm": 2,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3921984",
+"data": "2022-09-18",
+"gm": 0,
+"gv": 3,
+"m": "FC Telavi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3936011",
+"data": "2022-10-01",
+"gm": 0,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Dila Gori"
+},
+{
+"id": "3936012",
+"data": "2022-10-01",
+"gm": 0,
+"gv": 3,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Saburtalo"
+},
+{
+"id": "3936013",
+"data": "2022-10-01",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3936014",
+"data": "2022-10-02",
+"gm": 1,
+"gv": 1,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3936015",
+"data": "2022-10-02",
+"gm": 0,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3938606",
+"data": "2022-10-07",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3938607",
+"data": "2022-10-07",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3938608",
+"data": "2022-10-08",
+"gm": 2,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Gagra"
+},
+{
+"id": "3938609",
+"data": "2022-10-09",
+"gm": 1,
+"gv": 4,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3938610",
+"data": "2022-10-09",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3943129",
+"data": "2022-10-15",
+"gm": 2,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Telavi"
+},
+{
+"id": "3943130",
+"data": "2022-10-15",
+"gm": 2,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3943131",
+"data": "2022-10-16",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3943132",
+"data": "2022-10-16",
+"gm": 0,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3943133",
+"data": "2022-10-16",
+"gm": 3,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3946150",
+"data": "2022-10-21",
+"gm": 2,
+"gv": 4,
+"m": "FC Saburtalo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3946151",
+"data": "2022-10-22",
+"gm": 0,
+"gv": 0,
+"m": "FC Locomotive Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3946152",
+"data": "2022-10-22",
+"gm": 2,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3946153",
+"data": "2022-10-23",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3946154",
+"data": "2022-10-23",
+"gm": 1,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Gagra"
+},
+{
+"id": "3946155",
+"data": "2022-10-29",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Telavi"
+},
+{
+"id": "3946156",
+"data": "2022-10-29",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3946157",
+"data": "2022-10-29",
+"gm": 4,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3946158",
+"data": "2022-10-30",
+"gm": 1,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3946159",
+"data": "2022-10-30",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3946160",
+"data": "2022-11-04",
+"gm": 2,
+"gv": 1,
+"m": "FC Gagra",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3946161",
+"data": "2022-11-05",
+"gm": 0,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3946162",
+"data": "2022-11-06",
+"gm": 0,
+"gv": 2,
+"m": "FC Locomotive Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3946163",
+"data": "2022-11-06",
+"gm": 2,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3946164",
+"data": "2022-11-06",
+"gm": 0,
+"gv": 2,
+"m": "FC Saburtalo",
+"v": "FC Dila Gori"
+},
+{
+"id": "3946165",
+"data": "2022-11-10",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "3946166",
+"data": "2022-11-11",
+"gm": 1,
+"gv": 0,
+"m": "Sioni Bolnisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3946168",
+"data": "2022-11-11",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Gagra"
+},
+{
+"id": "3946169",
+"data": "2022-11-12",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3946167",
+"data": "2022-11-12",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "3946170",
+"data": "2022-11-26",
+"gm": 1,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "3946171",
+"data": "2022-11-26",
+"gm": 3,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Sioni Bolnisi"
+},
+{
+"id": "3946172",
+"data": "2022-11-26",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "3946173",
+"data": "2022-11-26",
+"gm": 1,
+"gv": 4,
+"m": "FC Gagra",
+"v": "Dinamo Batumi"
+},
+{
+"id": "3946174",
+"data": "2022-11-26",
+"gm": 0,
+"gv": 1,
+"m": "FC Locomotive Tbilisi",
+"v": "FC Saburtalo"
+},
+{
+"id": "3946176",
+"data": "2022-12-03",
+"gm": 5,
+"gv": 2,
+"m": "Sioni Bolnisi",
+"v": "FC Locomotive Tbilisi"
+},
+{
+"id": "3946177",
+"data": "2022-12-03",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "3946178",
+"data": "2022-12-03",
+"gm": 0,
+"gv": 1,
+"m": "FC Saburtalo",
+"v": "FC Telavi"
+},
+{
+"id": "3946179",
+"data": "2022-12-03",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "3946175",
+"data": "2022-12-03",
+"gm": 3,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Samgurali Tskaltubo"
+}
+]

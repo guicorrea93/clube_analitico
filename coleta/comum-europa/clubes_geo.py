@@ -17,11 +17,16 @@ Zestafoni leva ao FC Margveti Zestaponi; o FC ASMC Sokhumi leva ao FC Dinamo Sok
 Mertskhali; o FC Samgurali Tsqaltubo leva ao FC Samgurali Tskaltubo; o Sanavardo, o Lokomotivi e o Iberia Samtredia são o
 FC Samtredia; o Liakhvi, o Spartaki e o FC Tskhinvali são o mesmo artigo (FC Tskhinvali). O "FC Tbilisi" de 1999/2000 liga
 ao FC Norchi Dinamoeli; o FC Tbilisi de 2003/04 a 2005/06 é o artigo FC Tbilisi. O Spartaki-Lazika Zugdidi de 2003/04
-liga ao FC Spartaki Tbilisi. O Merani-91 e o Merani-Olimpi (o mesmo clube, com outro nome na 2ª fase de 2002/03) são o FC
-Merani Tbilisi; o Merani Martvili e o Merani Tbilisi (2015) são outros artigos. O Margveti Zestaponi, o FC Zestaponi e o
+liga ao FC Spartaki Tbilisi. O Merani-91 e o Merani-Olimpi (o mesmo clube, com outro nome na 2ª fase de 2002/03), que a
+Wikipédia (en) liga ao FC Merani Tbilisi, são o FC Tbilisi (D-241, Guilherme, 26/12/2026: troca de nome, D-29 a 3; RSSSF,
+geor04.html: "Merani-Olimpi Tbilisi changed name to FC Tbilisi"; a Wikipédia ru liga o "Мерани-Олимпи" de 2002/03 ao artigo
+"Тбилиси (футбольный клуб)"): a chave "Tbilisi", com os nomes de época; o "Merani Tbilisi" é só o Merani de 2006/07 e
+2007/08, outro clube (a ru: "Мерани (футбольный клуб, Тбилиси)"); o Merani Martvili e o Merani Tbilisi (2015) são outros
+artigos. O Margveti Zestaponi, o FC Zestaponi e o
 Metalurgi Zestafoni são três artigos (a RSSSF avisa que são clubes distintos). O Tskhumi Sokhumi é diferente do Dinamo
 Sokhumi. Link vermelho: "TSU Tbilisi" (1996/97 a 2000/01, o Shevardeni 1906 renomeado na pausa de inverno de 1996/97
-segundo a RSSSF, mas a Wikipédia liga o Shevardeni-1906 a outro artigo; fica a chave do nome, "TSU Tbilisi").
+segundo a RSSSF, mas a Wikipédia en fala em fusão com o Universiteti e a ru tem dois artigos; fica a chave do nome, "TSU
+Tbilisi", à parte do Shevardeni-1906: D-240, Guilherme, 26/12/2026).
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF escreve "Kolheti Hobi",
 "Merzhali Osurgeti", "Liahvi", "Samgurali Tskhaltubo", "Dinamo Tb", "Dinamo Bt", "Lok", "Georgia" (o WIT Georgia) e, de
@@ -165,8 +170,16 @@ FAMILIAS: list[list[str]] = []
 
 OBSERVACAO: dict[str, str] = {
     "TSU Tbilisi": ("link vermelho na Wikipédia (\"TSU Tbilisi\"); a RSSSF (geor97.html) diz que o Shevardeni 1906 foi "
-                    "renomeado TSU Tbilisi na pausa de inverno de 1996/97, mas a Wikipédia liga o Shevardeni-1906 a outro "
-                    "artigo; fica a chave do nome (identidade 1)"),
+                    "renomeado TSU Tbilisi na pausa de inverno de 1996/97, mas a Wikipédia en fala em fusão com o Universiteti "
+                    "Tbilisi (1995/96: \"Shevardeni were merged with Universiteti Tbilisi\") e a ru tem dois artigos "
+                    "(\"Шевардени-1906\" e \"ТГУ\"): clube à parte do Shevardeni-1906 (D-240, Guilherme, 26/12/2026)"),
+    "Tbilisi": ("o Merani-91 / Merani-Olimpi Tbilisi (1996/97 a 2002/03) e o FC Tbilisi (2003/04 a 2005/06) são o mesmo clube, "
+                "com troca de nome (D-241, Guilherme, 26/12/2026; RSSSF, geor04.html: \"Merani-Olimpi Tbilisi changed name to FC "
+                "Tbilisi\"; a Wikipédia ru liga o Merani-Olimpi de 2002/03 ao artigo do FC Tbilisi); o Merani Tbilisi de "
+                "2006/07 e 2007/08 é outro clube"),
+    "Merani Tbilisi": ("o Merani Tbilisi de 2006/07 e 2007/08 (dissolvido em 2009), outro clube que o Merani-91 / Merani-Olimpi, "
+                       "que virou o FC Tbilisi (D-241, Guilherme, 26/12/2026; a Wikipédia ru: \"Мерани (футбольный клуб, "
+                       "Тбилиси)\", à parte do \"Тбилиси (футбольный клуб)\")"),
     "Merani Tbilisi (2015)": ("o FC Merani Tbilisi fundado em 2015 (como Norchi Dinamo), um artigo à parte do FC Merani "
                               "Tbilisi dissolvido em 2009 (a Wikipédia: \"it should not be confused with the club dissolved "
                               "in 2009\")"),
@@ -176,12 +189,14 @@ OBSERVACAO: dict[str, str] = {
 def por_temporada(c: str | None, t: str | None, n: str = "") -> str | None:
     """Os nomes das fontes sem link que mudam de clube com a temporada: "Iberia" é o Dinamo Tbilisi em 1990, 1991 e
     1991/92 (Iberia Tbilisi, Iberia-Dinamo) e o Samtredia (Iberia Samtredia) depois; "Merani" é o Merani Tbilisi até 2008
-    e o Merani Tbilisi (2015) em 2020; "Tbilisi" é o Norchi Dinamoeli em 1999/2000 e o FC Tbilisi de 2003/04 a
+    e o Merani Tbilisi (2015) em 2020, e o Merani-91 / Merani-Olimpi (até 2002/03) é o FC Tbilisi (D-241); "Tbilisi" é o Norchi Dinamoeli em 1999/2000 e o FC Tbilisi de 2003/04 a
     2005/06; "Spartaki" é o Tskhinvali, menos o Spartaki Tbilisi de 2005/06 (o Spartaki-Lazika de 2003/04 fica no padrão
     próprio)."""
     if not t or c is None:
         return c
     a = int(t[:4])
+    if c == "Merani Tbilisi" and a <= 2002:   # (o Merani-91 / Merani-Olimpi é o FC Tbilisi: D-241)
+        return "Tbilisi"
     if c == "Samtredia" and re.match(r"^iberia$", n) and a <= 1991:
         return "Dinamo Tbilisi"
     if c == "Merani Tbilisi" and a >= 2015:
@@ -210,7 +225,10 @@ def link(alvo: str | None, nome: str | None = None, temporada: str | None = None
     if not alvo:
         return None
     a = alvo.strip().partition("#")[0]
-    return LINKS.get(a, a if a in CLUBES else None)
+    c = LINKS.get(a, a if a in CLUBES else None)
+    if c == "Merani Tbilisi" and temporada and int(temporada[:4]) <= 2002:
+        return "Tbilisi"   # (o "FC Merani Tbilisi" das tabelas de 1996/97 a 2002/03 é o Merani-91, o FC Tbilisi: D-241)
+    return c
 
 
 def esd(nome: str, temporada: str | None = None) -> str | None:

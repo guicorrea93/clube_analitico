@@ -4,7 +4,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 
 **Edições:** 106, de 1921/22 a 2026: a liga da República da Irlanda inteira, os 106 títulos da lista da RSSSF (ierchamp.html). A League of Ireland em divisão única (1921/22 a 1984/85), a Premier Division de inverno (1985/86 a 2001/02), a temporada curta de transição 2002/03 (julho de 2002 a janeiro de 2003, edição própria) e a Premier Division de ano civil (2003 a 2026). O Derry City (da Irlanda do Norte, na liga desde 1985/86) tem o país NIR. Ficam de fora a Irish League de antes de 1921 (de toda a ilha; é a da Irlanda do Norte), as barragens com a First Division e 2027.
 
-**Total:** 16189 jogos (5709 com data, 5895 com rodada, 4270 com hora), 48701 gols, 50 clubes; 3161 gols com autor (ESPN, nos jogos de 2009 a 2016 e em parte dos de 2021, os que ela traz com os lances; e os das fichas da Wikipédia em dois jogos extras pelo título); 0 cartões (a ESPN não traz os cartões desta liga). 85 das 106 temporadas fecham inteiras com as tabelas publicadas.
+**Total:** 16189 jogos (5698 com data, 5895 com rodada, 4270 com hora), 48701 gols, 50 clubes; 3161 gols com autor (ESPN, nos jogos de 2009 a 2016 e em parte dos de 2021, os que ela traz com os lances; e os das fichas da Wikipédia em dois jogos extras pelo título); 0 cartões (a ESPN não traz os cartões desta liga). 85 das 106 temporadas fecham inteiras com as tabelas publicadas.
 
 **Fontes:**
 - ogol (zerozero: "liga-rep-irlanda-116"): base dos jogos desde 1996/97, com data, hora (convertida do horário de Brasília para a hora local) e rodada (as edições de antes vêm vazias); as edições pelo id, porque o ogol dá o rótulo do ano do fim ("1997" = 1996/97) e repete "2003" (2002/03 e 2003); calendários em `data/cache/ogol-irl-1/`;
@@ -528,7 +528,7 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na matriz da Wikipédia — Finn Harps x Bohemian: ogol 1-2, 2-2; Wikipédia 1-2, 3-3
 - RSSSF — Shamrock Rovers x Shelbourne: ogol 6-4, RSSSF 0-2
 - RSSSF — Derry City x Shelbourne: ogol 1-1, RSSSF 2-2
-- 35 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228): fica o dia do ogol; 7 caem fora do intervalo (aviso na observação)
+- 35 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228 e D-245): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)"; 7 com o dia do ogol fora do intervalo ficam sem data, com a nota
 
 ### 1997/98
 
@@ -538,12 +538,12 @@ Gerado por `python coleta/irl-1/importar.py`. Pacote em `data/coleta/irl-1/pacot
 - placar diferente na matriz da Wikipédia — Shamrock Rovers x Derry City: ogol 1-0, 3-1; Wikipédia 1-0, 3-0
 - placar diferente na matriz da Wikipédia — Dundalk x University College Dublin: ogol 1-1, 1-2; Wikipédia 1-2
 - placar diferente na matriz da Wikipédia — University College Dublin x Dundalk: ogol 1-3; Wikipédia 1-1, 1-3
-- 117 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228): fica o dia do ogol; 2 caem fora do intervalo (aviso na observação)
+- 117 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228 e D-245): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)"; 2 com o dia do ogol fora do intervalo ficam sem data, com a nota
 
 ### 1998/99
 
 - 197 jogos do ogol com a hora que ele põe quando não a tem (a meia-noite da Europa vista de Brasília, ou uma hora que passa da meia-noite na hora local), sem hora: Dundalk x Sligo Rovers (1998-08-27, 19:00 no ogol); Bohemian x Finn Harps (1998-08-28, 19:00 no ogol); Shelbourne x Shamrock Rovers (1998-08-28, 19:00 no ogol); Waterford x University College Dublin (1998-08-28, 19:00 no ogol); Bray Wanderers x Cork City (1998-08-30, 19:00 no ogol); e mais 192
-- 35 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228): fica o dia do ogol; 2 caem fora do intervalo (aviso na observação)
+- 35 jogos de rodadas de vários dias na RSSSF ("[Nov 21-23]", sem o dia de cada jogo; D-228 e D-245): fica o dia do ogol, com "data entre ... (a página dá só o intervalo; dia do ogol)"; 2 com o dia do ogol fora do intervalo ficam sem data, com a nota
 
 ### 1999/00
 

@@ -196,8 +196,10 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - Interskonto: o Interskonto, o time B do Skonto, tem o link do Skonto FC na Wikipédia, mas jogou a mesma liga que ele (RSSSF: "INTERSKONTO Riga"): clube à parte
 - Ķīmiķis: o Ķīmiķis tem o link do Dinaburg FC na Wikipédia (o nome soviético do clube), mas jogou a mesma liga que o Auseklis, que o artigo do Dinaburg dá como o clube em 1994 ("In 1992-1994 the team briefly played as Auseklis Daugavpils"): clube à parte
 - VEF Rīga não está na temporada seguinte, mas não caiu: o DAG Rīga (o VEF) fundiu-se em 1995 com o FK Liepāja (o Liepājas Metalurgs), formando o DAG Liepāja (Wikipédia, artigo do FK Liepājas Metalurgs: "In 1995 FK Liepāja was merged with FC Dag Rīga to form DAG Liepāja")
+- Pārdaugava não está na temporada seguinte, mas não caiu: 6º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da temporada (Wikipédia: "Dissolved after the season")
 - Interskonto não está na temporada seguinte, mas não caiu: 8º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º); não está em 1995 e as fontes não dizem por quê (o time B do Skonto em 1995 é o Skonto/Metāls; suposição: foi a mesma vaga)
-- rebaixados (Gemma, Pārdaugava, Ķīmiķis) diferentes da marca da Wikipédia (Gemma, Liepājas Metalurgs, Pārdaugava, Ķīmiķis)
+- Gemma não está na temporada seguinte, mas não caiu: 10º de 12, fora da zona de queda (a RSSSF, let94.html, risca a linha depois do 10º; a Wikipédia, 1994 Latvian Higher League, dá como rebaixados só o FK Liepāja e o Ķīmiķis): dissolvido depois da temporada (Wikipédia: "Dissolved after the season")
+- rebaixados (Ķīmiķis) diferentes da marca da Wikipédia (Gemma, Liepājas Metalurgs, Pārdaugava, Ķīmiķis)
 
 ### 1995
 
@@ -208,6 +210,8 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 
 - Skonto/Metāls: o Skonto/Metāls, time ligado ao Skonto, tem o link do Skonto FC na Wikipédia, mas jogou a mesma liga que ele (RSSSF: "Skonto/Metals"): clube à parte
 - RSSSF rodada a rodada: 126 de 144 jogos da matriz com a rodada (109 com a data); 3 jogos da RSSSF sem par na matriz (ex.: RAF 2-1 Skonto/Metals, rodada 14)
+- Starts não está na temporada seguinte, mas não caiu: 6º, no grupo do título (a zona de queda era o grupo B: o 9º na barragem e o 10º rebaixado): não cumpriu as exigências da federação para a Virslīga e jogou a Pirmā līga de 1997 (RSSSF, let97.html: "like Starts, Jurnieks could not fulfill all requirements that the LFF imposes on Virsliga clubs, and therefore both will play in the Pirma liga in 1997")
+- rebaixados (Jūrnieks, Skonto/Metāls) diferentes da marca da Wikipédia (Jūrnieks, Skonto/Metāls, Starts)
 
 ### 1997
 
@@ -215,7 +219,8 @@ Gerado por `python coleta/lva-1/importar.py`. Pacote em `data/coleta/lva-1/pacot
 - D-228: 63 jogos com só o intervalo de dias na RSSSF ficam sem data, com "data entre ... (a página dá só o intervalo)" (0 com a data de outra fonte)
 - RSSSF rodada a rodada: 107 de 108 jogos da matriz com a rodada (44 com a data); 1 jogos da RSSSF sem par na matriz (ex.: Lokomotive 2-3 FK Valmiera, rodada 27)
 - RAF Jelgava não está na temporada seguinte, mas não caiu: o Universitāte (RAF Jelgava) recusou-se a jogar a Virslīga de 1998 por problemas financeiros (RSSSF, let98.html: "Universitate refused to play in Virsliga due to financial problems")
-- rebaixados (Lokomotīve Daugavpils) diferentes da marca da Wikipédia (Lokomotīve Daugavpils, RAF Jelgava)
+- Lokomotīve Daugavpils não está na temporada seguinte, mas não caiu: 8º de 9, fora da zona de queda (a RSSSF, let97.html, risca a linha depois do 8º): desistiu da Virslīga de 1998 e o FK Rēzekne ficou na liga (RSSSF, let97.html: "after the season, Universitate and Lokomotive withdrew from the Virsliga 1998, and FK Rezekne retained its first division status"; let98.html: "Lokomotive do not exist anymore due to financial problems")
+- rebaixados (—) diferentes da marca da Wikipédia (Lokomotīve Daugavpils, RAF Jelgava)
 - autores dos gols pela RSSSF (rodadas da página da temporada): 89 jogos, 281 gols
 - autores da RSSSF fora: Lokomotīve Daugavpils 1-1 Valmiera (rodada 9): os autores da RSSSF não fecham com o placar ("[Molotkovs 67, Krasovskis 49]"); sem autores
 

@@ -9,10 +9,19 @@ redirecionamentos (consulta de 22/12/2026): o "FC Alania Vladikavkaz" das tabela
 Spartak Vladikavkaz, Spartak-Alania e Alania de 1992 a 2012/13); o Terek com o Akhmat Grozny; o Uralmash com o Ural; o
 Rostselmash com o Rostov; o Torpedo-Luzhniki com o Torpedo Moscow; o Asmaral com o Presnya Moscow; o Uralan com o Elista;
 o Dynamo-Gazovik com o Tyumen; o Luch-Energiya com o Luch Vladivostok; o KAMAZ-Chally com o KAMAZ; o Energiya-Tekstilshchik
-com o Tekstilshchik Kamyshin; o Pari NN com o Nizhny Novgorod. Ficam separados (artigos diferentes): o Torpedo-ZIL (Torpedo-
-Metallurg, 2001 a 2003) e o FC Moscow (2004 a 2009), cada um com o seu artigo, e os dois separados do Torpedo Moscow;
-o Zhemchuzhina-Sochi (1991 a 2012) e o PFC Sochi (de 2018); o Volga Nizhny Novgorod e o Nizhny Novgorod (de 2015); o
-Kuban Krasnodar e o Krasnodar.
+com o Tekstilshchik Kamyshin; o Pari NN com o Nizhny Novgorod. Ficam separados (artigos diferentes): o Zhemchuzhina-Sochi
+(1991 a 2012) e o PFC Sochi (de 2018); o Volga Nizhny Novgorod e o Nizhny Novgorod (de 2015); o Kuban Krasnodar e o
+Krasnodar; o Torpedo Moscow e o FC Moscow.
+
+Revisão de 26/12/2026 (decisões do Guilherme):
+- D-237 (RUS1-008): o Torpedo-ZIL (2001 e 2002), o Torpedo-Metallurg (2003) e o FC Moscow (2004 a 2009) são um clube só
+  (troca de nome na mesma cidade, D-29 a 3), na chave "FC Moscow", com os nomes de época (EPOCAS do importador). Prova: a
+  Wikipédia ru tem um artigo só (Москва (футбольный клуб), 1997-2010), o artigo en do Torpedo-ZIL diz "dissolved 2004
+  (became FC Moscow)" e a RSSSF (rus04.html) "The name change became official on May 28".
+- D-231 (RUS1-007), pela D-230 (refundação = outro clube, D-29 a): o Rotor de 2020/21 é o "Rotor-Volgograd" criado em maio
+  de 2016, depois da liquidação do Rotor em 2015 (Wikipédia ru, Ротор (футбольный клуб)): chave própria, "Rotor Volgograd
+  (2016)". A chave "Rotor Volgograd" fica com o clube histórico (o Traktor/Torpedo Stalingrado da urs-1 e o Rotor de 1992
+  a 2004): POR_TEMPORADA abaixo.
 
 Nas fontes sem link: OGOL (código do ogol -> chave) e PADROES (nome normalizado -> chave; a RSSSF escreve "Spartak
 Moskva", "Zenit Sankt-Peterburg", "Lokomotiv NN", "Krylya Sovetov Samara" e, desde 2024/25, "Zenít (Sankt-Peterbúrg)",
@@ -42,7 +51,7 @@ CLUBES: dict[str, list] = {
     "Sokol Saratov": ["Saratov", "RUS"], "Spartak Moscow": ["Moscou", "RUS"], "Spartak Nalchik": ["Nalchik", "RUS"],
     "Spartak Vladikavkaz": ["Vladikavkaz", "RUS"], "Tambov": ["Tambov", "RUS"],
     "Tekstilshchik Kamyshin": ["Kamyshin", "RUS"], "Tom Tomsk": ["Tomsk", "RUS"], "Torpedo Moscow": ["Moscou", "RUS"],
-    "Torpedo-ZIL Moscow": ["Moscou", "RUS"], "Tosno": ["Tosno", "RUS"], "Tyumen": ["Tyumen", "RUS"], "Ufa": ["Ufa", "RUS"],
+    "Rotor Volgograd (2016)": ["Volgograd", "RUS"], "Tosno": ["Tosno", "RUS"], "Tyumen": ["Tyumen", "RUS"], "Ufa": ["Ufa", "RUS"],
     "Ural Yekaterinburg": ["Yekaterinburg", "RUS"], "Volga Nizhny Novgorod": ["Nizhny Novgorod", "RUS"],
     "Yenisey Krasnoyarsk": ["Krasnoyarsk", "RUS"], "Zenit Saint Petersburg": ["São Petersburgo", "RUS"],
     "Zhemchuzhina-Sochi": ["Sochi", "RUS"],
@@ -72,7 +81,7 @@ LINKS = {
     "FC Alania Vladikavkaz": "Spartak Vladikavkaz", "FC Spartak Vladikavkaz": "Spartak Vladikavkaz", "FC Tambov": "Tambov",
     "FC Energiya-Tekstilshchik Kamyshin": "Tekstilshchik Kamyshin", "FC Tekstilshchik Kamyshin": "Tekstilshchik Kamyshin",
     "FC Tom Tomsk": "Tom Tomsk", "FC Torpedo Moscow": "Torpedo Moscow", "FC Torpedo-Luzhniki Moscow": "Torpedo Moscow",
-    "FC Torpedo-ZIL Moscow": "Torpedo-ZIL Moscow", "FC Tosno": "Tosno", "FC Tyumen": "Tyumen", "FC Ufa": "Ufa",
+    "FC Torpedo-ZIL Moscow": "FC Moscow", "FC Tosno": "Tosno", "FC Tyumen": "Tyumen", "FC Ufa": "Ufa",
     "FC Ural Sverdlovsk Oblast": "Ural Yekaterinburg", "FC Ural Yekaterinburg": "Ural Yekaterinburg",
     "FC Uralmash Yekaterinburg": "Ural Yekaterinburg", "FC Volga Nizhny Novgorod": "Volga Nizhny Novgorod",
     "FC Yenisey Krasnoyarsk": "Yenisey Krasnoyarsk", "FC Zenit Saint Petersburg": "Zenit Saint Petersburg",
@@ -98,7 +107,7 @@ OGOL: dict[str, str] = {
     "242704": "Rodina Moscow", "10776": "Tekstilshchik Kamyshin", "38360": "Tyumen", "3793": "Dynamo Stavropol",
     "31553": "Lokomotiv Nizhny Novgorod", "36014": "Okean Nakhodka", "27766": "Presnya Moscow",
     "31586": "Zhemchuzhina-Sochi", "12091": "KAMAZ Naberezhnye Chelny", "13740": "Lada-Tolyatti",
-    "2101": "Chernomorets Novorossiysk", "2100": "Elista", "13385": "Sokol Saratov", "2099": "Torpedo-ZIL Moscow",
+    "2101": "Chernomorets Novorossiysk", "2100": "Elista", "13385": "Sokol Saratov", "2099": "FC Moscow",
 }
 
 # nome normalizado (o da RSSSF: "spartak moskva", "zenit sankt peterburg", "lokomotiv nn"; o da ESPN) -> chave, para a RSSSF
@@ -111,7 +120,7 @@ PADROES: list[tuple[str, str]] = [
     (r"^lokomotiv( moskva| moscow| m)?$", "Lokomotiv Moscow"),
     (r"^lokomotiv (nn|nizhniy novgorod|nizhny novgorod|n ?n)$", "Lokomotiv Nizhny Novgorod"),
     (r"^torpedo( moskva| moscow| luzhniki( moskva)?| l)?$", "Torpedo Moscow"),
-    (r"^torpedo (zil|metall?(urg)?)( moskva)?$|^torpedo m(et|etallurg)?$", "Torpedo-ZIL Moscow"),
+    (r"^torpedo (zil|metall?(urg)?)( moskva)?$|^torpedo m(et|etallurg)?$", "FC Moscow"),   # (D-237)
     (r"^(fk |fc )?moskva$|^fc moscow$", "FC Moscow"),
     (r"^zenit( sankt peterburg| st petersburg| saint petersburg| sankt peterbu?rg| spb)?$", "Zenit Saint Petersburg"),
     (r"^(spartak |sp )?alani[jy]?a( vladikavkaz)?$|^spartak (alani[jy]?a|vladikavkaz|vl)( vladikavkaz)?$", "Spartak Vladikavkaz"),
@@ -165,8 +174,14 @@ PADROES: list[tuple[str, str]] = [
 # (sem refundados que o ogol junte num código)
 FAMILIAS: list[list[str]] = []
 
+# o clube refundado que as fontes dão com o nome (e o link, e o código do ogol) do antigo: (chave antiga, 1ª temporada do
+# novo) -> chave do novo. D-231: o Rotor-Volgograd de 2016 (na liga em 2020/21)
+POR_TEMPORADA: dict[str, tuple[str, str]] = {"Rotor Volgograd": ("2016", "Rotor Volgograd (2016)")}
+
 
 def por_temporada(c: str | None, t: str | None) -> str | None:
+    if c in POR_TEMPORADA and t and t[:4] >= POR_TEMPORADA[c][0]:
+        return POR_TEMPORADA[c][1]
     return c
 
 
@@ -187,7 +202,7 @@ def link(alvo: str | None, nome: str | None = None, temporada: str | None = None
     if not alvo:
         return None
     a = alvo.strip()
-    return LINKS.get(a, a if a in CLUBES else None)
+    return por_temporada(LINKS.get(a, a if a in CLUBES else None), temporada)
 
 
 def esd(nome: str, temporada: str | None = None) -> str | None:

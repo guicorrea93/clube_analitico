@@ -10,9 +10,11 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 - ogol (zerozero, "liga-russa"): base dos jogos em todas as edições, com data, rodada e, desde 2004, hora (no horário de Brasília; em 2004, quase toda a meia-noite que ele põe quando não tem a hora); calendários em `data/cache/ogol-rus-1/`;
 - Wikipédia (en): a matriz de resultados (conferência jogo a jogo; em 1992, a base dos jogos, com as datas do ogol) e as tabelas (ordem oficial, punições, notas);
 - RSSSF: a página de cada temporada (tablesr/rus92.html a rus09.html, rus2010.html, rus2012.html = 2011/12 a rus2026.html, em UTF-16): as tabelas, os jogos rodada a rodada (voto na conferência do ogol; a rodada certa dos grupos finais de 2011/12; a data dos jogos remarcados até 2006, que o ogol deixa no dia da rodada; as notas dos resultados dados fora de campo), a lista de campeões (ruschamp.html) e a de artilheiros (rustops.html);
-- ESPN ("rus.1", um dia por consulta): autores dos gols, cartões, estádio e público, desde 2007.
+- ESPN ("rus.1", um dia por consulta): autores dos gols, cartões, estádio e público, desde 2007;
+- transfermarkt (revisão de 26/12/2026, RUS1-004): o calendário de 1992 a 2006 (gesamtspielplan RU1, em `data/coleta/rus-1/transfermarkt/cal/`), a 3ª fonte das datas;
+- Wikipédia (ru) (revisão de 26/12/2026, RUS1-001/002): a tabela de cada temporada (em `data/coleta/rus-1/wikipedia_ru/`), a 3ª fonte da ordem oficial.
 
-**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1). Resultado dado fora de campo (nota da RSSSF): fica o placar técnico, com o de campo na observação. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo. Pontos: 2 por vitória até 1994, 3 desde 1995. Datas: até 2006, a da RSSSF quando fica a 2 dias ou mais da do ogol (o jogo remarcado); desde 2007, a ESPN desempata. Hora: a de Moscou (a da ESPN ou a do ogol convertida do horário de Brasília).
+**Regras:** cada tabela publicada (Wikipédia e RSSSF, casadas pelo nome e pelos números) é comparada com a tabela calculada dos jogos. Placar do ogol diferente da matriz da Wikipédia: as trocas pela matriz só ficam quando melhoram a conferência da temporada inteira (trava do isr-1). Resultado dado fora de campo (nota da RSSSF): fica o placar técnico, com o de campo na observação. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, depois de buscar o motivo: só a zona de queda e o play-off perdido são rebaixamento (D-18); quem saiu fora da zona tem o motivo em `NAO_REBAIXADOS`, e o da zona que ficou, em `READMITIDOS` ("rebaixado em campo, readmitido"). Ordem: a da tabela da Wikipédia en, menos quando a RSSSF e a Wikipédia ru concordam noutra (`ordem.ordem_oficial`; 1993, 2001 e 2006), com a trava "pontos fora de ordem" do teste de carga. 1992: os números das tabelas publicadas dos grupos finais (D-74, `ULTIMA_FASE`). Pontos: 2 por vitória até 1994, 3 desde 1995. Datas: até 2006, o dia do transfermarkt e da RSSSF quando os dois concordam noutro dia que o do ogol (o ogol dá o dia da rodada; `datas.data_por_fontes`); sem o transfermarkt, a da RSSSF quando fica a 2 dias ou mais da do ogol (o jogo remarcado); desde 2007, a ESPN desempata. As regras de intervalo de datas (D-228, D-245, D-246) não entram: a data vem sempre do ogol, que dá o dia; o intervalo e o "?" da RSSSF ficam fora da comparação. Artilheiros: a lista da RSSSF (leitor comum `artilheiros_rsssf`), só com a 2ª fonte, a tabela da Wikipédia en (D-75). Hora: a de Moscou (a da ESPN ou a do ogol convertida do horário de Brasília).
 
 **Formatos:** 1992, dois grupos de 10 (turno e returno) e depois o grupo do título (8) e o do rebaixamento (12), cada clube contra os do outro grupo, levando os jogos da 1ª fase com os do mesmo grupo. De 1993 a 2010 e desde 2012/13, pontos corridos em turno e returno (18 clubes em 1993, 1996 e 1997; 16 nos outros anos). 2011/12: 30 rodadas e depois o grupo do título e o do rebaixamento (8 cada, mais 14 rodadas), com os pontos levados. 1996 e 2002: o título decidido num jogo extra (a final Spartak x Alania e o jogo de ouro CSKA x Lokomotiv), na fase "Desempate da final".
 
@@ -62,30 +64,35 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 - Dynamo Stavropol x Okean Nakhodka (rodada 11): fica 2-0 pela RSSSF, que fecha com as tabelas; a matriz da Wikipédia dá 2-1
 - Dynamo Stavropol x Krylia Sovetov Samara (rodada 3): fica 0-3, resultado dado fora de campo (matriz da Wikipédia e nota da RSSSF); em campo 2-0
 - Torpedo Moscow x Tyumen (rodada 6): fica 3-0, resultado dado fora de campo (matriz da Wikipédia e nota da RSSSF); em campo 3-2
-- 27 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Lokomotiv Moscow x Okean Nakhodka, ogol 1992-04-01, RSSSF 1992-04-03)
 - RSSSF rodada a rodada: 284 de 284 jogos da matriz com a rodada (284 com a data)
+- transfermarkt (calendário, 3ª fonte das datas): 180 jogos; casados 180 de 284, 104 sem par
+- 39 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Dynamo Moscow x CSKA Moscow, ogol 1992-05-02, transfermarkt e RSSSF 1992-05-03)
+- 11 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; o transfermarkt não tem o jogo ou dá outra data; ex.: Ural Yekaterinburg x Kuban Krasnodar, ogol 1992-10-25, RSSSF 1992-11-10)
+- 10 datas do ogol a um dia das da RSSSF, sem o transfermarkt de acordo com a RSSSF (ficam as do ogol; ex.: Lokomotiv Moscow x Lokomotiv Nizhny Novgorod, ogol 1992-09-11, RSSSF 1992-09-12)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Okean Nakhodka', 'Krylia Sovetov Samara'])
+- a classificação final traz os números das tabelas publicadas (grupo do título, grupo de rebaixamento), não a soma dos jogos (D-74)
 
 ### 1993
 
 - Luch Vladivostok e Okean Nakhodka (15º e 16º) caíram no torneio por 3 vagas com clubes da 2ª divisão, que o Krylia Sovetov (14º) passou (RSSSF, rus93.html: "Tournament for 3 places in the Supreme League'94", fora do escopo); a marca da Wikipédia só traz os dois últimos
-- 35 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Luch Vladivostok x Rotor Volgograd, ogol 1993-03-13, RSSSF 1993-03-11)
-- 63 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Luch Vladivostok x Tekstilshchik Kamyshin, ogol 1993-03-07, RSSSF 1993-03-08)
+- transfermarkt (calendário, 3ª fonte das datas): 306 jogos; casados 306 de 306
+- 98 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Luch Vladivostok x Tekstilshchik Kamyshin, ogol 1993-03-07, transfermarkt e RSSSF 1993-03-08)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 4 posições (ex.: ['Tekstilshchik Kamyshin', 'Lokomotiv Moscow'])
+- ordem oficial: ordem da RSSSF e da Wikipédia ru; a Wikipédia en dá 9º KAMAZ Naberezhnye Chelny, 10º CSKA Moscow
 - rebaixados (Luch Vladivostok, Okean Nakhodka, Presnya Moscow, Rostov) diferentes da marca da Wikipédia (Presnya Moscow, Rostov)
 
 ### 1994
 
 - Tekstilshchik Kamyshin x KAMAZ Naberezhnye Chelny (1994-09-11): fica 3-0 pela matriz da Wikipédia (igual à RSSSF); o ogol dá 1-0, que fecha pior com as tabelas
 - Tekstilshchik Kamyshin x KAMAZ Naberezhnye Chelny (1994-09-11): resultado dado fora de campo: 3-0 (RSSSF, rodada 23: "[Awarded; originally 1-0 (Sergei Sergeyev 90 pen). Att: 7,400)"); em campo 1-0
-- 18 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Zhemchuzhina-Sochi x Spartak Moscow, ogol 1994-03-15, RSSSF 1994-03-11)
-- 35 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: CSKA Moscow x KAMAZ Naberezhnye Chelny, ogol 1994-03-15, RSSSF 1994-03-14)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 239 de 240, 1 placar diferente
+- 53 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Zhemchuzhina-Sochi x Spartak Moscow, ogol 1994-03-15, transfermarkt e RSSSF 1994-03-11)
 
 ### 1995
 
 - a tabela da RSSSF dá ao Lokomotiv Nizhny Novgorod 5 vitórias e 14 derrotas com 29 pontos, que são 6 vitórias e 13 derrotas (6 x 3 + 11): erro de digitação dela; a da Wikipédia fecha com os jogos
-- 10 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Spartak Vladikavkaz x CSKA Moscow, ogol 1995-04-15, RSSSF 1995-07-04)
-- 6 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Spartak Moscow x Torpedo Moscow, ogol 1995-09-16, RSSSF 1995-09-17)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- 16 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Spartak Vladikavkaz x CSKA Moscow, ogol 1995-04-15, transfermarkt e RSSSF 1995-07-04)
 - tabela da RSSSF x jogos — Lokomotiv Nizhny Novgorod tabela [30, 5, 11, 14, 28, 42, 29] jogos [30, 6, 11, 13, 28, 42, 29] (a tabela da Wikipédia fecha com os jogos)
 
 ### 1996
@@ -94,68 +101,73 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 - Lada-Tolyatti x Zhemchuzhina-Sochi (1996-10-12): DA no ogol; fica 0-3 pela matriz da Wikipédia
 - Krylia Sovetov Samara x Zhemchuzhina-Sochi (1996-07-17): resultado dado fora de campo: 0-3 (RSSSF, rodada 17: "[Awarded; actual score 2-2 (Vasiliy Mazur 47 pen, Zurab Tsiklauri 72 – Gocha Gogrichiani 37, Giorgi Gogiashvili 62. Att: 2,000)]"); em campo 2-2
 - Lada-Tolyatti x Zhemchuzhina-Sochi (1996-10-12): resultado dado fora de campo: 0-3 (RSSSF, rodada 31: "[Awarded; actual score 1-1 (Maxim Buznikin 85 – Zurab Ionanidze 50. Att: 1,000)]"); em campo 1-1
-- 27 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Zhemchuzhina-Sochi x Spartak Moscow, ogol 1996-03-02, RSSSF 1996-05-21)
-- 26 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Baltika Kaliningrad x Spartak Moscow, ogol 1996-03-09, RSSSF 1996-03-10)
+- transfermarkt (calendário, 3ª fonte das datas): 307 jogos; casados 306 de 306
+- 53 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Zhemchuzhina-Sochi x Spartak Moscow, ogol 1996-03-02, transfermarkt e RSSSF 1996-05-21)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (saldo) difere em 2 posições (ex.: ['Lokomotiv Nizhny Novgorod', 'Krylia Sovetov Samara'])
 
 ### 1997
 
-- 9 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Rostov x Lokomotiv Nizhny Novgorod, ogol 1997-07-30, RSSSF 1997-08-06)
-- 18 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Tyumen x Rostov, ogol 1997-03-16, RSSSF 1997-03-17)
+- transfermarkt (calendário, 3ª fonte das datas): 306 jogos; casados 306 de 306
+- 27 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Tyumen x Rostov, ogol 1997-03-16, transfermarkt e RSSSF 1997-03-17)
 
 ### 1998
 
-- 7 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Dynamo Moscow x Spartak Moscow, ogol 1998-04-11, RSSSF 1998-05-13)
-- 15 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Rotor Volgograd x Shinnik Yaroslavl, ogol 1998-04-05, RSSSF 1998-04-04)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- 21 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Rotor Volgograd x Shinnik Yaroslavl, ogol 1998-04-05, transfermarkt e RSSSF 1998-04-04)
 
 ### 1999
 
 - Spartak Vladikavkaz x Rotor Volgograd (1999-07-21): DA no ogol; fica 3-0 pela matriz da Wikipédia
 - Spartak Vladikavkaz x Rotor Volgograd (1999-07-21): resultado dado fora de campo: 3-0 (RSSSF, rodada 17: "[Awarded; Rotor walked out of the field at 68th minute when the score was 1-1 (Giorgi Demetradze 52 – Vitaliy Abramov 23) in protest against two referee's mistakes. Att: 15,000]"); em campo 1-1
-- 9 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Rostov x Saturn Ramenskoye, ogol 1999-07-03, RSSSF 1999-06-30)
-- 7 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Lokomotiv Moscow x Torpedo Moscow, ogol 1999-04-11, RSSSF 1999-04-12)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 239 de 240, 1 placar diferente
+- 15 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Lokomotiv Moscow x Torpedo Moscow, ogol 1999-04-11, transfermarkt e RSSSF 1999-04-12)
 
 ### 2000
 
-- 13 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Anzhi Makhachkala x Torpedo Moscow, ogol 2000-03-25, RSSSF 2000-05-03)
-- 18 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Lokomotiv Moscow x CSKA Moscow, ogol 2000-03-25, RSSSF 2000-03-24)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- 30 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Lokomotiv Moscow x CSKA Moscow, ogol 2000-03-25, transfermarkt e RSSSF 2000-03-24)
 
 ### 2001
 
-- sem ocorrências
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- ordem oficial: ordem da RSSSF e da Wikipédia ru; a Wikipédia en dá 11º Rostov, 12º Spartak Vladikavkaz
 
 ### 2002
 
-- 11 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Elista x Zenit Saint Petersburg, ogol 2002-05-13, RSSSF 2002-07-20)
-- 56 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Torpedo Moscow x Sokol Saratov, ogol 2002-03-08, RSSSF 2002-03-09)
+- transfermarkt (calendário, 3ª fonte das datas): 241 jogos; casados 239 de 240, 1 ambíguo
+- 66 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Torpedo Moscow x Sokol Saratov, ogol 2002-03-08, transfermarkt e RSSSF 2002-03-09)
+- 1 datas do ogol a um dia das da RSSSF, sem o transfermarkt de acordo com a RSSSF (ficam as do ogol; ex.: CSKA Moscow x Lokomotiv Moscow, ogol 2002-07-29, RSSSF 2002-07-28)
 
 ### 2003
 
-- 9 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: CSKA Moscow x Elista, ogol 2003-07-26, RSSSF 2003-07-24)
-- 63 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: CSKA Moscow x Rubin Kazan, ogol 2003-03-15, RSSSF 2003-03-16)
-- Torpedo-ZIL Moscow não está na temporada seguinte, mas não caiu: 14º, fora da zona de rebaixamento: em 2004 o clube, então Torpedo-Metallurg, virou a base do FC Moscow, que ficou com a vaga (RSSSF, rus04.html: "the creation of FK Moskva on the basis of Torpedo-Metallurg ... The name change became official on May 28"; a Wikipédia tem um artigo para cada um)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- 72 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: CSKA Moscow x Rubin Kazan, ogol 2003-03-15, transfermarkt e RSSSF 2003-03-16)
 
 ### 2004
 
-- 2 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Rotor Volgograd x Shinnik Yaroslavl, ogol 2004-08-04, RSSSF 2004-08-25)
-- 7 datas do ogol a um dia das da RSSSF (ficam as do ogol, sem 3ª fonte; ex.: Rostov x Krylia Sovetov Samara, ogol 2004-07-25, RSSSF 2004-07-24)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- 9 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Rostov x Krylia Sovetov Samara, ogol 2004-07-25, transfermarkt e RSSSF 2004-07-24)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Krylia Sovetov Samara', 'Zenit Saint Petersburg'])
+- artilheiro lido pela coluna do clube da lista da RSSSF (um espaço só entre o jogador e o clube): Aleksandr Kerzhakov (Zenit) 18
 - 201 jogos com a hora do ogol depois da meia-noite na hora de Moscou (a meia-noite do dia, vista de Brasília: o ogol não tem a hora), sem hora: CSKA Moscow x FC Moscow (2004-03-12, 21:00 no ogol); Krylia Sovetov Samara x Saturn Ramenskoye (2004-03-13, 21:00 no ogol); Kuban Krasnodar x Amkar Perm (2004-03-13, 21:00 no ogol); Rostov x Torpedo Moscow (2004-03-13, 21:00 no ogol); Spartak Moscow x Dynamo Moscow (2004-03-13, 21:00 no ogol); e mais 196
 
 ### 2005
 
 - a tabela da Wikipédia dá ao Dynamo Moscow 20 jogos e 6 derrotas (são 30 e 16): erro de digitação; a da RSSSF fecha com os jogos (daí os 235 jogos esperados pela tabela da Wikipédia)
 - Torpedo x FK Rostov (2005-03-13): fica 3-1 (o ogol dá Torpedo Moscow x Rostov (1ª rodada, 13/03/2005) como "WO", sem placar; a RSSSF dá 3-1 com os autores dos gols (Panov, Volkov e Semshov; Mnguni) e o público, como a matriz da Wikipédia)
-- 2 datas da RSSSF no lugar das do ogol (2 dias ou mais de diferença: o jogo remarcado, que o ogol deixa no dia da rodada; ex.: Zenit Saint Petersburg x Torpedo Moscow, ogol 2005-05-14, RSSSF 2005-05-05)
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
+- 2 datas do transfermarkt e da RSSSF no lugar das do ogol (o dia da rodada; ex.: Zenit Saint Petersburg x Torpedo Moscow, ogol 2005-05-14, transfermarkt e RSSSF 2005-05-05)
 - tabela da Wikipédia x jogos — Dynamo Moscow tabela [20, 12, 2, 6, 36, 46, 38] jogos [30, 12, 2, 16, 36, 46, 38] (a tabela da RSSSF fecha com os jogos)
 - 240 jogos para 16 clubes (esperados 235)
 
 ### 2006
 
 - Rubin x Spartak Nalchik: a tabela da Wikipédia dá ao Rubin uma vitória e 2 gols a mais e ao Spartak Nalchik o contrário; o ogol, a matriz da Wikipédia e a RSSSF dão Spartak Nalchik 3-1 Rubin e Rubin 0-0 Spartak Nalchik, e a tabela da RSSSF fecha com os jogos
+- transfermarkt (calendário, 3ª fonte das datas): 240 jogos; casados 240 de 240
 - tabela da Wikipédia x jogos — Rubin Kazan tabela [30, 14, 7, 9, 45, 35, 49] jogos [30, 13, 7, 10, 43, 37, 46] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Spartak Nalchik tabela [30, 10, 8, 12, 31, 34, 38] jogos [30, 11, 8, 11, 33, 32, 41] (a tabela da RSSSF fecha com os jogos)
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 2 posições (ex.: ['Krylia Sovetov Samara', 'Spartak Nalchik'])
+- ordem oficial: ordem da RSSSF e da Wikipédia ru; a Wikipédia en dá 9º Krylia Sovetov Samara, 10º Spartak Nalchik
 
 ### 2007
 
@@ -241,11 +253,11 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 ### 2020/21
 
 - Tambov (16º, o último) caiu em campo e foi dissolvido em maio de 2021 (a Wikipédia o marca como dissolvido, "D")
-- Rotor Volgograd x Krasnodar (2020-09-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
-- Rostov x Rotor Volgograd (2020-09-19): DA no ogol; fica 3-0 pela matriz da Wikipédia
-- Rotor Volgograd x Krasnodar (2020-09-13): resultado dado fora de campo: 0-3 (RSSSF, rodada 7: "[Technical result. Rotor are on a coronavirus lockdown]")
-- Rostov x Rotor Volgograd (2020-09-19): resultado dado fora de campo: 3-0 (RSSSF, rodada 8: "[Technical result. Rotor are on a coronavirus lockdown]")
-- rebaixados (Rotor Volgograd, Tambov) diferentes da marca da Wikipédia (Rotor Volgograd)
+- Rotor Volgograd (2016) x Krasnodar (2020-09-13): DA no ogol; fica 0-3 pela matriz da Wikipédia
+- Rostov x Rotor Volgograd (2016) (2020-09-19): DA no ogol; fica 3-0 pela matriz da Wikipédia
+- Rotor Volgograd (2016) x Krasnodar (2020-09-13): resultado dado fora de campo: 0-3 (RSSSF, rodada 7: "[Technical result. Rotor are on a coronavirus lockdown]")
+- Rostov x Rotor Volgograd (2016) (2020-09-19): resultado dado fora de campo: 3-0 (RSSSF, rodada 8: "[Technical result. Rotor are on a coronavirus lockdown]")
+- rebaixados (Rotor Volgograd (2016), Tambov) diferentes da marca da Wikipédia (Rotor Volgograd (2016))
 
 ### 2021/22
 
@@ -269,7 +281,7 @@ Gerado por `python coleta/rus-1/importar.py`. Pacote em `data/coleta/rus-1/pacot
 
 ## Identidade dos clubes
 
-- Cadastro em `coleta/comum-europa/clubes_rus.py` (identidade 1, Guilherme, 22/12/2026): um clube por artigo da Wikipédia (em inglês), seguindo os redirecionamentos de 22/12/2026. O "FC Alania Vladikavkaz" das tabelas leva ao artigo do Spartak Vladikavkaz (o clube de 1921, campeão de 1995, com os nomes de época em `EPOCAS`); o Terek com o Akhmat Grozny; o Uralmash com o Ural; o Rostselmash com o Rostov; o Asmaral com o Presnya Moscow; o Uralan com o Elista; o Pari NN com o Nizhny Novgorod. Ficam separados, cada um com o seu artigo: o Torpedo-ZIL (2001 a 2003) e o FC Moscow (2004 a 2009, que nasceu dele), os dois fora do Torpedo Moscow; o Zhemchuzhina-Sochi e o PFC Sochi; o Volga Nizhny Novgorod e o Nizhny Novgorod; o Kuban Krasnodar e o Krasnodar.
+- Cadastro em `coleta/comum-europa/clubes_rus.py` (identidade 1, Guilherme, 22/12/2026): um clube por artigo da Wikipédia (em inglês), seguindo os redirecionamentos de 22/12/2026. O "FC Alania Vladikavkaz" das tabelas leva ao artigo do Spartak Vladikavkaz (o clube de 1921, campeão de 1995, com os nomes de época em `EPOCAS`); o Terek com o Akhmat Grozny; o Uralmash com o Ural; o Rostselmash com o Rostov; o Asmaral com o Presnya Moscow; o Uralan com o Elista; o Pari NN com o Nizhny Novgorod. D-237 (26/12/2026): o Torpedo-ZIL (2001 e 2002), o Torpedo-Metallurg (2003) e o FC Moscow (2004 a 2009) são um clube só, o FC Moscow, com os nomes de época (troca de nome na mesma cidade; a Wikipédia ru tem um artigo só), fora do Torpedo Moscow. D-231 (26/12/2026, pela D-230): o Rotor de 2020/21 é o Rotor-Volgograd criado em 2016, depois da liquidação do Rotor em 2015: chave própria, "Rotor Volgograd (2016)"; o "Rotor Volgograd" fica com o clube de 1992 a 2004 (e o soviético, na urs-1). Ficam separados, cada um com o seu artigo: o Zhemchuzhina-Sochi e o PFC Sochi; o Volga Nizhny Novgorod e o Nizhny Novgorod; o Kuban Krasnodar e o Krasnodar.
 - Nas fontes sem link (ogol, RSSSF, ESPN), o código do ogol e os padrões do cadastro (`OGOL`, `PADROES`); os nomes curtos das rodadas da RSSSF ("Lokomotiv NN", "Krylya Sov", "Dinamo Mh") entre os clubes da temporada (`nome_rs_curto`); a ESPN pelo voto dos jogos de mesma data e placar no ogol.
 - Os nomes de cada fonte, com as temporadas, estão em `nomes_fonte` do `clubes.csv`.
 

@@ -19,7 +19,7 @@ Gerado por `python coleta/comum-europa/documentar.py` a partir do pacote `data/c
 - Wikipédia (en): tabelas da fase regular e dos grupos (ordem oficial, punições), matriz de resultados (conferência e placar dos jogos decididos fora de campo);
 - RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de campeões e de artilheiros.
 
-**Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a da Wikipédia. Com grupos (2018/19, 2019/20 e desde 2021/22), a classificação final é o grupo do título, depois do 7º ao 10º pela fase regular, depois o grupo de rebaixamento, com os números de todos os jogos da liga (o play-off europeu fica fora da conta). 2 pontos por vitória em 1993/94 e 3 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
+**Regras da importação:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a da Wikipédia. Com grupos (2018/19, 2019/20 e desde 2021/22), a classificação final é o grupo do título, depois do 7º ao 10º pela fase regular, depois o grupo de rebaixamento, com os números de todos os jogos da liga (o play-off europeu fica fora da conta). 2 pontos por vitória em 1993/94 e 3 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, menos quem saiu por desistência fora da zona de queda (D-18, parecer de 26/12/2026: NAO_REBAIXADOS, "não caiu: ..." na observação: 1995/96 Union Cheb e 2004/05 Drnovice); a Karviná de 2025/26, rebaixada pela federação, fica rebaixada, com a observação.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (confronto direto em 33, saldo em 0, vitórias em 0).
 
@@ -36,7 +36,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | público | árbitro | estatísticas | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1990s | 1680 | 75% | 0% | 100% | 0% | 0% | 0% | 0% | 27% | 0.0 |
+| 1990s | 1680 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 27% | 0.0 |
 | 2000s | 2400 | 100% | 58% | 100% | 0% | 0% | 0% | 0% | 96% | 0.0 |
 | 2010s | 2467 | 100% | 99% | 97% | 0% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 1687 | 100% | 100% | 91% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -93,7 +93,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Slovan Liberec: 3
 - Baník Ostrava: 1
 
-**Rebaixamentos:** 62 no total; quem mais caiu: Dynamo České Budějovice (6), Bohemians 1905 (5), Hradec Králové (5), Karviná (4), Opava (4).
+**Rebaixamentos:** 60 no total; quem mais caiu: Dynamo České Budějovice (6), Bohemians 1905 (5), Hradec Králové (5), Karviná (4), Opava (4).
 
 **Punições em pontos:**
 
@@ -114,6 +114,15 @@ Registradas em `coleta/cze-1/importar.py`; cada uma também aparece no relatóri
 - **1995/96 · Slavia Praga · Opava:** [3, 0, awd] resultado dado fora de campo: 3-0 (o Opava não compareceu; RSSSF)
 - **2002/03 · Bohemians 1905 · Sparta Praga:** [0, 3, awd] resultado dado fora de campo: 0-3 (jogo abandonado com 1-2; RSSSF)
 - **2009/10 · Bohemians 1905 · Bohemians Střížkov:** [3, 0, awd] resultado dado fora de campo: 3-0 (o Bohemians Střížkov não compareceu; RSSSF)
+
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **1995/96 · Union Cheb:** desistiu da 1ª divisão depois da temporada (RSSSF tsje96: "Resigned"; caíram o 15º e o 16º; a vaga foi para o Bohemians Praha)
+- **2004/05 · Drnovice:** desistiu da 1ª divisão no fim da temporada por motivo financeiro e foi para a 2ª (RSSSF tsje05, [*1]: "withdrew voluntarily to the second level at the end of the season for financial reasons"; caíram o 15º e o 16º)
+
+### Rebaixamentos fora de campo e casos especiais (observação da edição) (`FORA_DE_CAMPO`)
+
+- **2025/26 · Karviná:** rebaixado fora de campo: a FAČR (comissão de ética) o rebaixou à 2ª divisão em 15/06/2026 por manipulação de resultados, e o clube desistiu do recurso em 28/06/2026 (Wikipédia en 2025–26: "administratively relegated")
 
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
@@ -137,13 +146,14 @@ Registradas em `coleta/cze-1/importar.py`; cada uma também aparece no relatóri
 - Autores dos gols só de 1998/99 a 2011/12 (página da RSSSF, quando a conta fecha com o placar: 7.121 gols); antes e depois, nenhuma fonte em lote (a ESPN e o football-data não cobrem a Tchéquia). Sem cartões, público, estádio e árbitro: só a ficha de cada jogo no ogol, jogo a jogo.
 - Jogos de acesso e rebaixamento contra clubes da 2ª divisão ficam de fora.
 - A liga tchecoslovaca (1925-1993) e a do Protetorado (1938/39-1943/44) ficam na competição da Tchecoslováquia (decisão do Guilherme, 25/11/2026).
-- De 1996/97 a 2000/01, 428 jogos ficam sem data (D-228): a página da RSSSF dá só o intervalo da rodada ("Round 21 [Mar 25,26,28]", "[Nov 20,21]"), e o ogol, a única outra fonte com data, põe todos os jogos de cada intervalo num dia só, o da rodada (como na CZE1-002). A observação traz "data entre ... (a página dá só o intervalo)" e o dia que o ogol dá.
+- De 1996/97 a 2000/01, 428 jogos estão sob um intervalo de datas na página da RSSSF ("Round 21 [Mar 25,26,28]", "[Nov 20,21]"). Pela D-245 (26/12/2026, que revê a PE-58), eles ficam com o dia do ogol, que cai dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" na observação. O ogol põe os jogos de cada intervalo num dia só, o da rodada (como na CZE1-002), então o dia de cada jogo pode ser outro dentro do intervalo. O transfermarkt, que dá o dia de cada jogo, não foi baixado para essas temporadas.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade: o Dukla Praha histórico (1993/94) separado do 1. FK Příbram (o ogol usa o mesmo código) e do FK Dukla Praha de hoje; Bohemians 1905 x Bohemians de Střížkov (2008/09 e 2009/10).
 - Classificação com grupos (2018/19, 2019/20, desde 2021/22): do 7º ao 10º pela fase regular (o play-off europeu não muda a posição).
-- D-228 (25/12/2026): o leitor rsssf_cze.jogos(dois_dias=True) passa a ler todo intervalo de datas, também na linha da rodada e quando atravessa o mês. Os 428 jogos sob intervalo (1996/97 a 2000/01) ficam sem data, com "data entre ...". Isso substitui o RC5-129, que deixava a data do ogol: nos 55 intervalos, o ogol põe os jogos num dia só. O id dos jogos não muda.
+- D-228 e D-245: o leitor rsssf_cze.jogos(dois_dias=True) lê todo intervalo de datas, também na linha da rodada e quando atravessa o mês. Os 428 jogos sob intervalo (1996/97 a 2000/01) ficam com o dia do ogol e a nota "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026, módulo comum intervalos.py). Antes, pela D-228 e pela PE-58, ficavam sem data. O id dos jogos não muda.
+- Rebaixados (D-18, parecer de 26/12/2026): quem saiu por desistência fora da zona de queda não caiu (NAO_REBAIXADOS, com "não caiu: ..." na observação): 1995/96 Union Cheb ("Resigned", RSSSF tsje96) e 2004/05 Drnovice (desistiu para a 2ª divisão por motivo financeiro, tsje05). A Karviná de 2025/26 fica rebaixada (FORA_DE_CAMPO), com a observação: a FAČR a rebaixou administrativamente em 15/06/2026 por manipulação de resultados.
 
 ## 10. Arquivos
 

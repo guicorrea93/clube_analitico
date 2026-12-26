@@ -128,7 +128,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Montpellier: 1
 - Sem campeão: 1992/93
 
-**Rebaixamentos:** 243 no total; quem mais caiu: Metz (12), Strasbourg (10), Valenciennes (8), Rennes (8), Sochaux (7).
+**Rebaixamentos:** 241 no total; quem mais caiu: Metz (12), Strasbourg (10), Valenciennes (8), Rennes (8), Sochaux (7).
 
 **Punições em pontos:**
 
@@ -175,6 +175,11 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 
 - **1992/93 · Alen Bokšić:** [23] a RSSSF dá 22; fica a contagem oficial da LFP (23), como no ES-005 (decisão D-17 b)
 
+### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
+
+- **1948/49 · SR Colmar:** renunciou ao status profissional e foi para o CFA (amador); terminou em 11º, fora da zona de queda
+- **1969/70 · FC Rouen:** renunciou ao status profissional e foi para a Division 2; terminou em 12º, e naquela temporada ninguém caiu em campo (a Division 1 passou a 20 clubes)
+
 ### Temporadas montadas pelo calendário do ogol (`FORCAR_OGOL`)
 
 - **1932/33:** o engsoccerdata junta os dois grupos de 1932/33 num só, de 14 clubes, todos os jogos em 01/07/1933
@@ -204,6 +209,7 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **2000/01 · Toulouse FC:** rebaixado administrativamente pela DNCG (para o National)
 - **2016/17 · SC Bastia:** rebaixado administrativamente pela DNCG
 - **1932/33 · FC Antibes:** 1º do grupo B, excluído da final por suborno (revisão FR-020); não há 3º lugar oficial
+- **1971/72 · Paris Saint-Germain:** rebaixado administrativamente para a Division 3 depois da separação do Paris FC, que ficou com a vaga (terminou em 16º)
 
 ### Ajustes da Wikipédia que não são punição (`IGNORAR_AJUSTE`)
 
@@ -244,6 +250,8 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 - **1992/93 · Olympique Marseille:** Valenciennes x Marseille (20/05/1993) declarado perdido para os dois (caso VA-OM); sem desconto de pontos
 - **1992/93 · Valenciennes FC:** Valenciennes x Marseille (20/05/1993) declarado perdido para os dois (caso VA-OM); sem desconto de pontos
 - **1945/46 · Olympique Lyon:** Lyon OU (Lyon olympique universitaire); o Olympique Lyonnais nasceu em 1950 da seção de futebol do LOU e é contado como o mesmo clube
+- **1969/70 · AC Ajaccio:** rebaixado em campo (perdeu o play-off de rebaixamento) e readmitido: a Division 1 passou a 20 clubes
+- **1969/70 · Valenciennes FC:** rebaixado em campo (18º) e readmitido: a Division 1 passou a 20 clubes
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -292,6 +300,7 @@ Registradas em `coleta/fra-1/importar.py`; cada uma também aparece no relatóri
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Regra D-228 (25/12/2026), intervalo de datas: nenhum jogo da 1ª divisão. Os intervalos das páginas da RSSSF (fran01, fran02, fran98) são da Division 2 e das copas, e o importador não lê data de jogo da RSSSF; as datas são do engsoccerdata, ogol, football-data e ESPN, com o dia exato.
+- Parecer de 26/12/2026, item 1 (D-18; desistência não é queda): Colmar 1948/49 (11º) e Rouen 1969/70 (12º) renunciaram ao status profissional e ficam sem 'rebaixado', com 'não caiu: ...' (nota da tabela da Wikipédia). O PSG 1971/72 segue rebaixado, para a Division 3 depois da separação do Paris FC. Ajaccio e Valenciennes 1969/70 ficam 'rebaixado em campo e readmitido' (a D1 passou a 20 clubes).
 
 ## 10. Arquivos
 

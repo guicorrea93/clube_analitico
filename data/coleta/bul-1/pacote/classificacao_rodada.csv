@@ -4912,7 +4912,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,1,PSFC Chernomorets Burgas,10,1,1,0,1,0,0,0,meio
 2010/11,1,Minyor Pernik,11,0,1,0,0,1,1,2,meio
 2010/11,1,Pirin 1922 Blagoevgrad,12,0,1,0,0,1,1,2,meio
-2010/11,1,CSKA Sofia,13,0,1,0,0,1,0,1,rebaixamento
+2010/11,1,CSKA Sofia,13,0,1,0,0,1,0,1,meio
 2010/11,1,Montana,14,0,1,0,0,1,0,1,meio
 2010/11,1,Slavia Sofia,15,0,1,0,0,1,0,1,rebaixamento
 2010/11,1,Sliven,16,0,1,0,0,1,0,1,rebaixamento
@@ -4928,7 +4928,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,2,Lokomotiv Sofia,10,3,2,1,0,1,2,3,meio
 2010/11,2,Pirin 1922 Blagoevgrad,11,3,2,1,0,1,3,3,meio
 2010/11,2,Akademik Sofia,12,1,2,0,1,1,1,2,meio
-2010/11,2,Montana,13,1,2,0,1,1,0,1,rebaixamento
+2010/11,2,Montana,13,1,2,0,1,1,0,1,meio
 2010/11,2,Minyor Pernik,14,0,2,0,0,2,2,4,meio
 2010/11,2,CSKA Sofia,15,0,2,0,0,2,1,3,rebaixamento
 2010/11,2,Sliven,16,0,2,0,0,2,1,3,rebaixamento
@@ -4944,7 +4944,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,3,Kaliakra Kavarna,10,4,3,1,1,1,1,4,meio
 2010/11,3,Pirin 1922 Blagoevgrad,11,3,3,1,0,2,4,5,meio
 2010/11,3,Slavia Sofia,12,3,3,1,0,2,3,4,meio
-2010/11,3,CSKA Sofia,13,1,3,0,1,2,3,5,rebaixamento
+2010/11,3,CSKA Sofia,13,1,3,0,1,2,3,5,meio
 2010/11,3,Akademik Sofia,14,1,3,0,1,2,1,3,meio
 2010/11,3,Sliven,15,0,3,0,0,3,1,4,rebaixamento
 2010/11,3,Minyor Pernik,16,0,3,0,0,3,3,7,rebaixamento
@@ -4960,7 +4960,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,4,Montana,10,4,4,1,1,2,4,4,meio
 2010/11,4,Kaliakra Kavarna,11,4,4,1,1,2,1,7,meio
 2010/11,4,CSKA Sofia,12,4,4,1,1,2,4,5,meio
-2010/11,4,Pirin 1922 Blagoevgrad,13,3,4,1,0,3,4,7,rebaixamento
+2010/11,4,Pirin 1922 Blagoevgrad,13,3,4,1,0,3,4,7,meio
 2010/11,4,Sliven,14,3,4,1,0,3,2,4,meio
 2010/11,4,Akademik Sofia,15,1,4,0,1,3,1,4,rebaixamento
 2010/11,4,Minyor Pernik,16,0,4,0,0,4,4,10,rebaixamento
@@ -4976,7 +4976,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,5,CSKA Sofia,10,7,5,2,1,2,7,6,meio
 2010/11,5,Cherno More Varna,11,6,5,2,0,3,3,5,meio
 2010/11,5,Vidima-Rakovski Sevlievo,12,5,5,1,2,2,6,7,meio
-2010/11,5,Pirin 1922 Blagoevgrad,13,3,5,1,0,4,4,10,rebaixamento
+2010/11,5,Pirin 1922 Blagoevgrad,13,3,5,1,0,4,4,10,meio
 2010/11,5,Sliven,14,3,5,1,0,4,3,7,meio
 2010/11,5,Akademik Sofia,15,1,5,0,1,4,1,6,rebaixamento
 2010/11,5,Minyor Pernik,16,0,5,0,0,5,5,12,rebaixamento
@@ -4992,7 +4992,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,6,Montana,10,7,6,2,1,3,7,8,meio
 2010/11,6,Kaliakra Kavarna,11,7,6,2,1,3,3,10,meio
 2010/11,6,Pirin 1922 Blagoevgrad,12,6,6,2,0,4,6,11,meio
-2010/11,6,Vidima-Rakovski Sevlievo,13,5,6,1,2,3,6,8,rebaixamento
+2010/11,6,Vidima-Rakovski Sevlievo,13,5,6,1,2,3,6,8,meio
 2010/11,6,Sliven,14,4,6,1,1,4,3,7,meio
 2010/11,6,Akademik Sofia,15,1,6,0,1,5,1,10,rebaixamento
 2010/11,6,Minyor Pernik,16,0,6,0,0,6,5,16,rebaixamento
@@ -5008,7 +5008,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,7,Kaliakra Kavarna,10,8,7,2,2,3,3,10,meio
 2010/11,7,CSKA Sofia,11,8,7,2,2,3,8,8,meio
 2010/11,7,Pirin 1922 Blagoevgrad,12,7,7,2,1,4,6,11,meio
-2010/11,7,Sliven,13,7,7,2,1,4,9,8,rebaixamento
+2010/11,7,Sliven,13,7,7,2,1,4,9,8,meio
 2010/11,7,Vidima-Rakovski Sevlievo,14,5,7,1,2,4,7,14,meio
 2010/11,7,Minyor Pernik,15,3,7,1,0,6,7,16,rebaixamento
 2010/11,7,Akademik Sofia,16,2,7,0,2,5,3,12,rebaixamento
@@ -5024,7 +5024,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,8,Montana,10,8,8,2,2,4,9,12,meio
 2010/11,8,Kaliakra Kavarna,11,8,8,2,2,4,3,15,meio
 2010/11,8,Pirin 1922 Blagoevgrad,12,8,8,2,2,4,7,12,meio
-2010/11,8,Sliven,13,7,8,2,1,5,9,11,rebaixamento
+2010/11,8,Sliven,13,7,8,2,1,5,9,11,meio
 2010/11,8,Vidima-Rakovski Sevlievo,14,5,8,1,2,5,7,17,meio
 2010/11,8,Minyor Pernik,15,4,8,1,1,6,8,17,rebaixamento
 2010/11,8,Akademik Sofia,16,2,8,0,2,6,5,15,rebaixamento
@@ -5040,7 +5040,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,9,Montana,10,9,9,2,3,4,9,12,meio
 2010/11,9,Pirin 1922 Blagoevgrad,11,9,9,2,3,4,7,12,meio
 2010/11,9,Sliven,12,8,9,2,2,5,10,12,meio
-2010/11,9,Kaliakra Kavarna,13,8,9,2,2,5,3,16,rebaixamento
+2010/11,9,Kaliakra Kavarna,13,8,9,2,2,5,3,16,meio
 2010/11,9,Vidima-Rakovski Sevlievo,14,5,9,1,2,6,7,19,meio
 2010/11,9,Minyor Pernik,15,5,9,1,2,6,10,19,rebaixamento
 2010/11,9,Akademik Sofia,16,5,9,1,2,6,6,15,rebaixamento
@@ -5056,7 +5056,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,10,Montana,10,12,10,3,3,4,10,12,meio
 2010/11,10,Pirin 1922 Blagoevgrad,11,9,10,2,3,5,8,16,meio
 2010/11,10,Kaliakra Kavarna,12,9,10,2,3,5,3,16,meio
-2010/11,10,Sliven,13,8,10,2,2,6,10,13,rebaixamento
+2010/11,10,Sliven,13,8,10,2,2,6,10,13,meio
 2010/11,10,Akademik Sofia,14,8,10,2,2,6,8,15,meio
 2010/11,10,Minyor Pernik,15,5,10,1,2,7,10,21,rebaixamento
 2010/11,10,Vidima-Rakovski Sevlievo,16,5,10,1,2,7,7,20,rebaixamento
@@ -5072,7 +5072,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,11,Cherno More Varna,10,15,11,5,0,6,13,17,meio
 2010/11,11,Pirin 1922 Blagoevgrad,11,10,11,2,4,5,9,17,meio
 2010/11,11,Kaliakra Kavarna,12,10,11,2,4,5,4,17,meio
-2010/11,11,Sliven,13,9,11,2,3,6,10,13,rebaixamento
+2010/11,11,Sliven,13,9,11,2,3,6,10,13,meio
 2010/11,11,Akademik Sofia,14,8,11,2,2,7,8,16,meio
 2010/11,11,Minyor Pernik,15,5,11,1,2,8,12,25,rebaixamento
 2010/11,11,Vidima-Rakovski Sevlievo,16,5,11,1,2,8,8,22,rebaixamento
@@ -5088,7 +5088,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,12,Montana,10,16,12,4,4,4,15,13,meio
 2010/11,12,Akademik Sofia,11,11,12,3,2,7,9,16,meio
 2010/11,12,Pirin 1922 Blagoevgrad,12,10,12,2,4,6,9,18,meio
-2010/11,12,Kaliakra Kavarna,13,10,12,2,4,6,4,18,rebaixamento
+2010/11,12,Kaliakra Kavarna,13,10,12,2,4,6,4,18,meio
 2010/11,12,Sliven,14,10,12,2,4,6,11,14,meio
 2010/11,12,Vidima-Rakovski Sevlievo,15,8,12,2,2,8,9,22,rebaixamento
 2010/11,12,Minyor Pernik,16,6,12,1,3,8,12,25,rebaixamento
@@ -5104,7 +5104,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,13,Montana,10,16,13,4,4,5,15,15,meio
 2010/11,13,Kaliakra Kavarna,11,13,13,3,4,6,8,18,meio
 2010/11,13,Akademik Sofia,12,11,13,3,2,8,9,19,meio
-2010/11,13,Pirin 1922 Blagoevgrad,13,10,13,2,4,7,9,19,rebaixamento
+2010/11,13,Pirin 1922 Blagoevgrad,13,10,13,2,4,7,9,19,meio
 2010/11,13,Sliven,14,10,13,2,4,7,11,17,meio
 2010/11,13,Minyor Pernik,15,9,13,2,3,8,14,26,rebaixamento
 2010/11,13,Vidima-Rakovski Sevlievo,16,8,13,2,2,9,10,24,rebaixamento
@@ -5120,7 +5120,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,14,Montana,10,16,14,4,4,6,17,18,meio
 2010/11,14,Kaliakra Kavarna,11,16,14,4,4,6,9,18,meio
 2010/11,14,Akademik Sofia,12,11,14,3,2,9,9,20,meio
-2010/11,14,Pirin 1922 Blagoevgrad,13,10,14,2,4,8,9,20,rebaixamento
+2010/11,14,Pirin 1922 Blagoevgrad,13,10,14,2,4,8,9,20,meio
 2010/11,14,Sliven,14,10,14,2,4,8,11,18,meio
 2010/11,14,Minyor Pernik,15,9,14,2,3,9,14,29,rebaixamento
 2010/11,14,Vidima-Rakovski Sevlievo,16,8,14,2,2,10,11,26,rebaixamento
@@ -5136,7 +5136,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,15,Montana,10,16,15,4,4,7,17,21,meio
 2010/11,15,Kaliakra Kavarna,11,16,15,4,4,7,9,19,meio
 2010/11,15,Akademik Sofia,12,12,15,3,3,9,10,21,meio
-2010/11,15,Minyor Pernik,13,12,15,3,3,9,18,30,rebaixamento
+2010/11,15,Minyor Pernik,13,12,15,3,3,9,18,30,meio
 2010/11,15,Pirin 1922 Blagoevgrad,14,11,15,2,5,8,10,21,meio
 2010/11,15,Sliven,15,10,15,2,4,9,12,22,rebaixamento
 2010/11,15,Vidima-Rakovski Sevlievo,16,9,15,2,3,10,12,27,rebaixamento
@@ -5152,7 +5152,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,16,Montana,10,16,16,4,4,8,17,23,meio
 2010/11,16,Kaliakra Kavarna,11,16,16,4,4,8,9,20,meio
 2010/11,16,Akademik Sofia,12,13,16,3,4,9,11,22,meio
-2010/11,16,Minyor Pernik,13,12,16,3,3,10,18,33,rebaixamento
+2010/11,16,Minyor Pernik,13,12,16,3,3,10,18,33,meio
 2010/11,16,Pirin 1922 Blagoevgrad,14,11,16,2,5,9,10,22,meio
 2010/11,16,Sliven,15,10,16,2,4,10,12,23,rebaixamento
 2010/11,16,Vidima-Rakovski Sevlievo,16,9,16,2,3,11,12,30,rebaixamento
@@ -5168,7 +5168,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,17,Montana,10,19,17,5,4,8,20,25,meio
 2010/11,17,Akademik Sofia,11,16,17,4,4,9,12,22,meio
 2010/11,17,Kaliakra Kavarna,12,16,17,4,4,9,11,23,meio
-2010/11,17,Minyor Pernik,13,15,17,4,3,10,20,34,rebaixamento
+2010/11,17,Minyor Pernik,13,15,17,4,3,10,20,34,meio
 2010/11,17,Sliven,14,13,17,3,4,10,13,23,meio
 2010/11,17,Pirin 1922 Blagoevgrad,15,11,17,2,5,10,10,23,rebaixamento
 2010/11,17,Vidima-Rakovski Sevlievo,16,9,17,2,3,12,12,31,rebaixamento
@@ -5184,7 +5184,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,18,Montana,10,19,18,5,4,9,20,26,meio
 2010/11,18,Minyor Pernik,11,18,18,5,3,10,21,34,meio
 2010/11,18,Akademik Sofia,12,17,18,4,5,9,12,22,meio
-2010/11,18,Kaliakra Kavarna,13,16,18,4,4,10,11,24,rebaixamento
+2010/11,18,Kaliakra Kavarna,13,16,18,4,4,10,11,24,meio
 2010/11,18,Sliven,14,13,18,3,4,11,13,26,meio
 2010/11,18,Pirin 1922 Blagoevgrad,15,11,18,2,5,11,11,25,rebaixamento
 2010/11,18,Vidima-Rakovski Sevlievo,16,9,18,2,3,13,12,32,rebaixamento
@@ -5200,7 +5200,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,19,Montana,10,22,19,6,4,9,22,27,meio
 2010/11,19,Minyor Pernik,11,21,19,6,3,10,24,34,meio
 2010/11,19,Akademik Sofia,12,17,19,4,5,10,12,25,meio
-2010/11,19,Kaliakra Kavarna,13,16,19,4,4,11,11,27,rebaixamento
+2010/11,19,Kaliakra Kavarna,13,16,19,4,4,11,11,27,meio
 2010/11,19,Sliven,14,16,19,4,4,11,16,26,meio
 2010/11,19,Pirin 1922 Blagoevgrad,15,12,19,2,6,11,12,26,rebaixamento
 2010/11,19,Vidima-Rakovski Sevlievo,16,12,19,3,3,13,15,32,rebaixamento
@@ -5216,7 +5216,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,20,Minyor Pernik,10,24,20,7,3,10,25,34,meio
 2010/11,20,Montana,11,22,20,6,4,10,22,30,meio
 2010/11,20,Akademik Sofia,12,17,20,4,5,11,12,28,meio
-2010/11,20,Kaliakra Kavarna,13,16,20,4,4,12,11,28,rebaixamento
+2010/11,20,Kaliakra Kavarna,13,16,20,4,4,12,11,28,meio
 2010/11,20,Sliven,14,16,20,4,4,12,16,28,meio
 2010/11,20,Pirin 1922 Blagoevgrad,15,15,20,3,6,11,15,26,rebaixamento
 2010/11,20,Vidima-Rakovski Sevlievo,16,12,20,3,3,14,15,34,rebaixamento
@@ -5232,7 +5232,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,21,Minyor Pernik,10,25,21,7,4,10,25,34,meio
 2010/11,21,Montana,11,23,21,6,5,10,23,31,meio
 2010/11,21,Sliven,12,17,21,4,5,12,16,28,meio
-2010/11,21,Kaliakra Kavarna,13,17,21,4,5,12,13,30,rebaixamento
+2010/11,21,Kaliakra Kavarna,13,17,21,4,5,12,13,30,meio
 2010/11,21,Akademik Sofia,14,17,21,4,5,12,12,30,meio
 2010/11,21,Pirin 1922 Blagoevgrad,15,15,21,3,6,12,15,28,rebaixamento
 2010/11,21,Vidima-Rakovski Sevlievo,16,12,21,3,3,15,15,39,rebaixamento
@@ -5248,7 +5248,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,22,Minyor Pernik,10,25,22,7,4,11,25,36,meio
 2010/11,22,Montana,11,23,22,6,5,11,23,32,meio
 2010/11,22,Akademik Sofia,12,20,22,5,5,12,13,30,meio
-2010/11,22,Pirin 1922 Blagoevgrad,13,18,22,4,6,12,16,28,rebaixamento
+2010/11,22,Pirin 1922 Blagoevgrad,13,18,22,4,6,12,16,28,meio
 2010/11,22,Kaliakra Kavarna,14,17,22,4,5,13,13,31,meio
 2010/11,22,Sliven,15,17,22,4,5,13,17,30,rebaixamento
 2010/11,22,Vidima-Rakovski Sevlievo,16,15,22,4,3,15,17,40,rebaixamento
@@ -5264,7 +5264,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,23,Minyor Pernik,10,28,23,8,4,11,26,36,meio
 2010/11,23,Montana,11,23,23,6,5,12,24,36,meio
 2010/11,23,Akademik Sofia,12,20,23,5,5,13,13,32,meio
-2010/11,23,Pirin 1922 Blagoevgrad,13,18,23,4,6,13,16,29,rebaixamento
+2010/11,23,Pirin 1922 Blagoevgrad,13,18,23,4,6,13,16,29,meio
 2010/11,23,Kaliakra Kavarna,14,17,23,4,5,14,14,34,meio
 2010/11,23,Sliven,15,17,23,4,5,14,18,33,rebaixamento
 2010/11,23,Vidima-Rakovski Sevlievo,16,15,23,4,3,16,17,44,rebaixamento
@@ -5280,7 +5280,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,24,Minyor Pernik,10,28,24,8,4,12,26,39,meio
 2010/11,24,Montana,11,26,24,7,5,12,25,36,meio
 2010/11,24,Pirin 1922 Blagoevgrad,12,21,24,5,6,13,18,29,meio
-2010/11,24,Kaliakra Kavarna,13,20,24,5,5,14,15,34,rebaixamento
+2010/11,24,Kaliakra Kavarna,13,20,24,5,5,14,15,34,meio
 2010/11,24,Akademik Sofia,14,20,24,5,5,14,13,33,meio
 2010/11,24,Vidima-Rakovski Sevlievo,15,18,24,5,3,16,19,45,rebaixamento
 2010/11,24,Sliven,16,17,24,4,5,15,18,38,rebaixamento
@@ -5296,7 +5296,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,25,Minyor Pernik,10,31,25,9,4,12,27,39,meio
 2010/11,25,Montana,11,27,25,7,6,12,26,37,meio
 2010/11,25,Pirin 1922 Blagoevgrad,12,21,25,5,6,14,20,32,meio
-2010/11,25,Akademik Sofia,13,20,25,5,5,15,13,34,rebaixamento
+2010/11,25,Akademik Sofia,13,20,25,5,5,15,13,34,meio
 2010/11,25,Kaliakra Kavarna,14,20,25,5,5,15,15,37,meio
 2010/11,25,Vidima-Rakovski Sevlievo,15,19,25,5,4,16,20,46,rebaixamento
 2010/11,25,Sliven,16,17,25,4,5,16,18,42,rebaixamento
@@ -5312,7 +5312,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,26,Minyor Pernik,10,31,26,9,4,13,27,41,meio
 2010/11,26,Montana,11,28,26,7,7,12,26,37,meio
 2010/11,26,Kaliakra Kavarna,12,23,26,6,5,15,16,37,meio
-2010/11,26,Pirin 1922 Blagoevgrad,13,22,26,5,7,14,22,34,rebaixamento
+2010/11,26,Pirin 1922 Blagoevgrad,13,22,26,5,7,14,22,34,meio
 2010/11,26,Akademik Sofia,14,20,26,5,5,16,14,37,meio
 2010/11,26,Vidima-Rakovski Sevlievo,15,20,26,5,5,16,21,47,rebaixamento
 2010/11,26,Sliven,16,18,26,4,6,16,19,43,rebaixamento
@@ -5328,7 +5328,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,27,Minyor Pernik,10,31,27,9,4,14,27,42,meio
 2010/11,27,Montana,11,29,27,7,8,12,28,39,meio
 2010/11,27,Kaliakra Kavarna,12,26,27,7,5,15,17,37,meio
-2010/11,27,Pirin 1922 Blagoevgrad,13,25,27,6,7,14,28,34,rebaixamento
+2010/11,27,Pirin 1922 Blagoevgrad,13,25,27,6,7,14,28,34,meio
 2010/11,27,Vidima-Rakovski Sevlievo,14,20,27,5,5,17,21,48,meio
 2010/11,27,Akademik Sofia,15,20,27,5,5,17,14,43,rebaixamento
 2010/11,27,Sliven,16,19,27,4,7,16,21,45,rebaixamento
@@ -5344,7 +5344,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,28,Minyor Pernik,10,32,28,9,5,14,29,44,meio
 2010/11,28,Montana,11,29,28,7,8,13,29,43,meio
 2010/11,28,Pirin 1922 Blagoevgrad,12,26,28,6,8,14,30,36,meio
-2010/11,28,Kaliakra Kavarna,13,26,28,7,5,16,17,39,rebaixamento
+2010/11,28,Kaliakra Kavarna,13,26,28,7,5,16,17,39,meio
 2010/11,28,Vidima-Rakovski Sevlievo,14,21,28,5,6,17,23,50,meio
 2010/11,28,Akademik Sofia,15,20,28,5,5,18,15,45,rebaixamento
 2010/11,28,Sliven,16,19,28,4,7,17,21,47,rebaixamento
@@ -5360,7 +5360,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,29,Slavia Sofia,10,32,29,9,5,15,34,37,meio
 2010/11,29,Montana,11,32,29,8,8,13,30,43,meio
 2010/11,29,Kaliakra Kavarna,12,29,29,8,5,16,19,40,meio
-2010/11,29,Pirin 1922 Blagoevgrad,13,27,29,6,9,14,31,37,rebaixamento
+2010/11,29,Pirin 1922 Blagoevgrad,13,27,29,6,9,14,31,37,meio
 2010/11,29,Vidima-Rakovski Sevlievo,14,22,29,5,7,17,24,51,meio
 2010/11,29,Akademik Sofia,15,20,29,5,5,19,15,48,rebaixamento
 2010/11,29,Sliven,16,19,29,4,7,18,22,49,rebaixamento
@@ -5376,7 +5376,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2010/11,30,Slavia Sofia,10,32,30,9,5,16,34,38,meio
 2010/11,30,Montana,11,32,30,8,8,14,30,46,meio
 2010/11,30,Kaliakra Kavarna,12,30,30,8,6,16,19,40,meio
-2010/11,30,Pirin 1922 Blagoevgrad,13,27,30,6,9,15,32,39,rebaixamento
+2010/11,30,Pirin 1922 Blagoevgrad,13,27,30,6,9,15,32,39,meio
 2010/11,30,Vidima-Rakovski Sevlievo,14,25,30,6,7,17,26,52,meio
 2010/11,30,Akademik Sofia,15,20,30,5,5,20,16,51,rebaixamento
 2010/11,30,Sliven,16,19,30,4,7,19,22,52,rebaixamento
@@ -6706,9 +6706,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2013/14,26,Neftochimic Burgas,14,12,26,3,3,20,15,66,rebaixamento
 2014/15,1,Slavia Sofia,1,3,1,1,0,0,4,1,titulo
 2014/15,1,Botev Plovdiv,2,3,1,1,0,0,1,0,meio
-2014/15,1,CSKA Sofia,3,3,1,1,0,0,1,0,rebaixamento
+2014/15,1,CSKA Sofia,3,3,1,1,0,0,1,0,meio
 2014/15,1,Haskovo,4,3,1,1,0,0,1,0,meio
-2014/15,1,Beroe Stara Zagora,5,1,1,0,1,0,1,1,rebaixamento
+2014/15,1,Beroe Stara Zagora,5,1,1,0,1,0,1,1,meio
 2014/15,1,Cherno More Varna,6,1,1,0,1,0,1,1,meio
 2014/15,1,Levski Sofia,7,1,1,0,1,0,1,1,meio
 2014/15,1,Lokomotiv Plovdiv,8,1,1,0,1,0,1,1,meio
@@ -6718,9 +6718,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,1,Marek Dupnitsa,12,0,1,0,0,1,1,4,rebaixamento
 2014/15,2,CSKA Sofia,1,6,2,2,0,0,3,0,titulo
 2014/15,2,Slavia Sofia,2,4,2,1,1,0,5,2,meio
-2014/15,2,Botev Plovdiv,3,4,2,1,1,0,2,1,rebaixamento
+2014/15,2,Botev Plovdiv,3,4,2,1,1,0,2,1,meio
 2014/15,2,Lokomotiv Sofia,4,3,2,1,0,1,2,1,meio
-2014/15,2,Haskovo,5,3,2,1,0,1,2,2,rebaixamento
+2014/15,2,Haskovo,5,3,2,1,0,1,2,2,meio
 2014/15,2,Marek Dupnitsa,6,3,2,1,0,1,3,5,meio
 2014/15,2,Beroe Stara Zagora,7,2,2,0,2,0,2,2,meio
 2014/15,2,Lokomotiv Plovdiv,8,2,2,0,2,0,2,2,meio
@@ -6730,9 +6730,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,2,Litex Lovech,12,0,2,0,0,2,0,3,rebaixamento
 2014/15,3,CSKA Sofia,1,7,3,2,1,0,5,2,titulo
 2014/15,3,Botev Plovdiv,2,7,3,2,1,0,4,2,meio
-2014/15,3,Slavia Sofia,3,5,3,1,2,0,7,4,rebaixamento
+2014/15,3,Slavia Sofia,3,5,3,1,2,0,7,4,meio
 2014/15,3,Lokomotiv Plovdiv,4,5,3,1,2,0,4,3,meio
-2014/15,3,Ludogorets Razgrad,5,4,3,1,1,1,3,1,rebaixamento
+2014/15,3,Ludogorets Razgrad,5,4,3,1,1,1,3,1,meio
 2014/15,3,Levski Sofia,6,4,3,1,1,1,2,3,meio
 2014/15,3,Lokomotiv Sofia,7,3,3,1,0,2,2,2,meio
 2014/15,3,Haskovo,8,3,3,1,0,2,3,4,meio
@@ -6742,9 +6742,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,3,Cherno More Varna,12,2,3,0,2,1,2,3,rebaixamento
 2014/15,4,CSKA Sofia,1,10,4,3,1,0,9,2,titulo
 2014/15,4,Botev Plovdiv,2,8,4,2,2,0,7,5,meio
-2014/15,4,Ludogorets Razgrad,3,7,4,2,1,1,7,2,rebaixamento
+2014/15,4,Ludogorets Razgrad,3,7,4,2,1,1,7,2,meio
 2014/15,4,Lokomotiv Sofia,4,6,4,2,0,2,3,2,meio
-2014/15,4,Marek Dupnitsa,5,6,4,2,0,2,4,8,rebaixamento
+2014/15,4,Marek Dupnitsa,5,6,4,2,0,2,4,8,meio
 2014/15,4,Slavia Sofia,6,5,4,1,2,1,7,5,meio
 2014/15,4,Beroe Stara Zagora,7,5,4,1,2,1,5,5,meio
 2014/15,4,Lokomotiv Plovdiv,8,5,4,1,2,1,5,7,meio
@@ -6754,9 +6754,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,4,Cherno More Varna,12,2,4,0,2,2,2,4,rebaixamento
 2014/15,5,Ludogorets Razgrad,1,10,5,3,1,1,9,2,titulo
 2014/15,5,CSKA Sofia,2,10,5,3,1,1,9,4,meio
-2014/15,5,Beroe Stara Zagora,3,8,5,2,2,1,7,5,rebaixamento
+2014/15,5,Beroe Stara Zagora,3,8,5,2,2,1,7,5,meio
 2014/15,5,Botev Plovdiv,4,8,5,2,2,1,8,7,meio
-2014/15,5,Litex Lovech,5,7,5,2,1,2,8,7,rebaixamento
+2014/15,5,Litex Lovech,5,7,5,2,1,2,8,7,meio
 2014/15,5,Lokomotiv Sofia,6,7,5,2,1,2,3,2,meio
 2014/15,5,Levski Sofia,7,7,5,2,1,2,5,6,meio
 2014/15,5,Marek Dupnitsa,8,7,5,2,1,2,4,8,meio
@@ -6766,9 +6766,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,5,Cherno More Varna,12,2,5,0,2,3,2,7,rebaixamento
 2014/15,6,CSKA Sofia,1,13,6,4,1,1,14,4,titulo
 2014/15,6,Ludogorets Razgrad,2,11,6,3,2,1,11,4,meio
-2014/15,6,Beroe Stara Zagora,3,11,6,3,2,1,10,5,rebaixamento
+2014/15,6,Beroe Stara Zagora,3,11,6,3,2,1,10,5,meio
 2014/15,6,Botev Plovdiv,4,11,6,3,2,1,10,7,meio
-2014/15,6,Litex Lovech,5,10,6,3,1,2,11,7,rebaixamento
+2014/15,6,Litex Lovech,5,10,6,3,1,2,11,7,meio
 2014/15,6,Lokomotiv Sofia,6,8,6,2,2,2,5,4,meio
 2014/15,6,Levski Sofia,7,7,6,2,1,3,5,9,meio
 2014/15,6,Marek Dupnitsa,8,7,6,2,1,3,4,13,meio
@@ -6778,9 +6778,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,6,Haskovo,12,4,6,1,1,4,3,11,rebaixamento
 2014/15,7,CSKA Sofia,1,16,7,5,1,1,17,4,titulo
 2014/15,7,Botev Plovdiv,2,14,7,4,2,1,12,8,meio
-2014/15,7,Litex Lovech,3,13,7,4,1,2,13,7,rebaixamento
+2014/15,7,Litex Lovech,3,13,7,4,1,2,13,7,meio
 2014/15,7,Ludogorets Razgrad,4,12,7,3,3,1,12,5,meio
-2014/15,7,Beroe Stara Zagora,5,12,7,3,3,1,11,6,rebaixamento
+2014/15,7,Beroe Stara Zagora,5,12,7,3,3,1,11,6,meio
 2014/15,7,Lokomotiv Sofia,6,11,7,3,2,2,6,4,meio
 2014/15,7,Levski Sofia,7,10,7,3,1,3,6,9,meio
 2014/15,7,Marek Dupnitsa,8,7,7,2,1,4,4,14,meio
@@ -6790,9 +6790,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,7,Haskovo,12,4,7,1,1,5,4,13,rebaixamento
 2014/15,8,CSKA Sofia,1,17,8,5,2,1,18,5,titulo
 2014/15,8,Litex Lovech,2,16,8,5,1,2,15,7,meio
-2014/15,8,Beroe Stara Zagora,3,15,8,4,3,1,15,6,rebaixamento
+2014/15,8,Beroe Stara Zagora,3,15,8,4,3,1,15,6,meio
 2014/15,8,Ludogorets Razgrad,4,15,8,4,3,1,14,6,meio
-2014/15,8,Lokomotiv Sofia,5,14,8,4,2,2,8,4,rebaixamento
+2014/15,8,Lokomotiv Sofia,5,14,8,4,2,2,8,4,meio
 2014/15,8,Botev Plovdiv,6,14,8,4,2,2,13,10,meio
 2014/15,8,Levski Sofia,7,13,8,4,1,3,8,9,meio
 2014/15,8,Marek Dupnitsa,8,7,8,2,1,5,4,18,meio
@@ -6802,9 +6802,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,8,Haskovo,12,4,8,1,1,6,4,15,rebaixamento
 2014/15,9,CSKA Sofia,1,20,9,6,2,1,21,5,titulo
 2014/15,9,Beroe Stara Zagora,2,18,9,5,3,1,18,6,meio
-2014/15,9,Ludogorets Razgrad,3,18,9,5,3,1,18,7,rebaixamento
+2014/15,9,Ludogorets Razgrad,3,18,9,5,3,1,18,7,meio
 2014/15,9,Litex Lovech,4,16,9,5,1,3,16,11,meio
-2014/15,9,Levski Sofia,5,16,9,5,1,3,12,10,rebaixamento
+2014/15,9,Levski Sofia,5,16,9,5,1,3,12,10,meio
 2014/15,9,Botev Plovdiv,6,15,9,4,3,2,14,11,meio
 2014/15,9,Lokomotiv Sofia,7,14,9,4,2,3,8,7,meio
 2014/15,9,Cherno More Varna,8,9,9,2,3,4,9,10,meio
@@ -6814,9 +6814,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,9,Haskovo,12,4,9,1,1,7,5,19,rebaixamento
 2014/15,10,CSKA Sofia,1,23,10,7,2,1,23,6,titulo
 2014/15,10,Litex Lovech,2,19,10,6,1,3,19,11,meio
-2014/15,10,Levski Sofia,3,19,10,6,1,3,15,12,rebaixamento
+2014/15,10,Levski Sofia,3,19,10,6,1,3,15,12,meio
 2014/15,10,Beroe Stara Zagora,4,18,10,5,3,2,19,8,meio
-2014/15,10,Ludogorets Razgrad,5,18,10,5,3,2,20,10,rebaixamento
+2014/15,10,Ludogorets Razgrad,5,18,10,5,3,2,20,10,meio
 2014/15,10,Botev Plovdiv,6,18,10,5,3,2,16,11,meio
 2014/15,10,Lokomotiv Sofia,7,17,10,5,2,3,9,7,meio
 2014/15,10,Cherno More Varna,8,9,10,2,3,5,9,11,meio
@@ -6826,9 +6826,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,10,Haskovo,12,4,10,1,1,8,5,20,rebaixamento
 2014/15,11,CSKA Sofia,1,26,11,8,2,1,24,6,titulo
 2014/15,11,Beroe Stara Zagora,2,21,11,6,3,2,22,8,meio
-2014/15,11,Levski Sofia,3,20,11,6,2,3,16,13,rebaixamento
+2014/15,11,Levski Sofia,3,20,11,6,2,3,16,13,meio
 2014/15,11,Ludogorets Razgrad,4,19,11,5,4,2,20,10,meio
-2014/15,11,Litex Lovech,5,19,11,6,1,4,19,13,rebaixamento
+2014/15,11,Litex Lovech,5,19,11,6,1,4,19,13,meio
 2014/15,11,Botev Plovdiv,6,18,11,5,3,3,16,12,meio
 2014/15,11,Lokomotiv Sofia,7,17,11,5,2,4,9,10,meio
 2014/15,11,Cherno More Varna,8,12,11,3,3,5,10,11,meio
@@ -6838,9 +6838,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,11,Haskovo,12,4,11,1,1,9,5,21,rebaixamento
 2014/15,12,CSKA Sofia,1,29,12,9,2,1,26,6,titulo
 2014/15,12,Ludogorets Razgrad,2,22,12,6,4,2,23,11,meio
-2014/15,12,Beroe Stara Zagora,3,21,12,6,3,3,22,12,rebaixamento
+2014/15,12,Beroe Stara Zagora,3,21,12,6,3,3,22,12,meio
 2014/15,12,Levski Sofia,4,21,12,6,3,3,17,14,meio
-2014/15,12,Lokomotiv Sofia,5,20,12,6,2,4,12,11,rebaixamento
+2014/15,12,Lokomotiv Sofia,5,20,12,6,2,4,12,11,meio
 2014/15,12,Litex Lovech,6,19,12,6,1,5,19,15,meio
 2014/15,12,Botev Plovdiv,7,18,12,5,3,4,17,15,meio
 2014/15,12,Cherno More Varna,8,15,12,4,3,5,14,11,meio
@@ -6850,9 +6850,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,12,Haskovo,12,4,12,1,1,10,6,24,rebaixamento
 2014/15,13,CSKA Sofia,1,32,13,10,2,1,29,6,titulo
 2014/15,13,Ludogorets Razgrad,2,25,13,7,4,2,25,11,meio
-2014/15,13,Litex Lovech,3,22,13,7,1,5,23,17,rebaixamento
+2014/15,13,Litex Lovech,3,22,13,7,1,5,23,17,meio
 2014/15,13,Beroe Stara Zagora,4,21,13,6,3,4,23,15,meio
-2014/15,13,Botev Plovdiv,5,21,13,6,3,4,20,16,rebaixamento
+2014/15,13,Botev Plovdiv,5,21,13,6,3,4,20,16,meio
 2014/15,13,Levski Sofia,6,21,13,6,3,4,17,17,meio
 2014/15,13,Lokomotiv Sofia,7,20,13,6,2,5,14,15,meio
 2014/15,13,Cherno More Varna,8,15,13,4,3,6,14,13,meio
@@ -6862,9 +6862,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,13,Haskovo,12,4,13,1,1,11,6,25,rebaixamento
 2014/15,14,CSKA Sofia,1,33,14,10,3,1,29,6,titulo
 2014/15,14,Ludogorets Razgrad,2,28,14,8,4,2,29,11,meio
-2014/15,14,Beroe Stara Zagora,3,24,14,7,3,4,25,15,rebaixamento
+2014/15,14,Beroe Stara Zagora,3,24,14,7,3,4,25,15,meio
 2014/15,14,Levski Sofia,4,24,14,7,3,4,18,17,meio
-2014/15,14,Litex Lovech,5,22,14,7,1,6,23,19,rebaixamento
+2014/15,14,Litex Lovech,5,22,14,7,1,6,23,19,meio
 2014/15,14,Botev Plovdiv,6,21,14,6,3,5,21,18,meio
 2014/15,14,Lokomotiv Sofia,7,20,14,6,2,6,14,16,meio
 2014/15,14,Cherno More Varna,8,18,14,5,3,6,16,14,meio
@@ -6874,9 +6874,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,14,Haskovo,12,4,14,1,1,12,6,26,rebaixamento
 2014/15,15,CSKA Sofia,1,36,15,11,3,1,33,8,titulo
 2014/15,15,Ludogorets Razgrad,2,31,15,9,4,2,31,11,meio
-2014/15,15,Beroe Stara Zagora,3,27,15,8,3,4,26,15,rebaixamento
+2014/15,15,Beroe Stara Zagora,3,27,15,8,3,4,26,15,meio
 2014/15,15,Botev Plovdiv,4,24,15,7,3,5,23,19,meio
-2014/15,15,Levski Sofia,5,24,15,7,3,5,18,18,rebaixamento
+2014/15,15,Levski Sofia,5,24,15,7,3,5,18,18,meio
 2014/15,15,Lokomotiv Sofia,6,23,15,7,2,6,16,17,meio
 2014/15,15,Litex Lovech,7,22,15,7,1,7,24,21,meio
 2014/15,15,Cherno More Varna,8,21,15,6,3,6,19,15,meio
@@ -6886,9 +6886,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,15,Haskovo,12,4,15,1,1,13,8,30,rebaixamento
 2014/15,16,CSKA Sofia,1,37,16,11,4,1,34,9,titulo
 2014/15,16,Ludogorets Razgrad,2,32,16,9,5,2,32,12,meio
-2014/15,16,Beroe Stara Zagora,3,28,16,8,4,4,27,16,rebaixamento
+2014/15,16,Beroe Stara Zagora,3,28,16,8,4,4,27,16,meio
 2014/15,16,Levski Sofia,4,27,16,8,3,5,21,18,meio
-2014/15,16,Lokomotiv Sofia,5,26,16,8,2,6,18,18,rebaixamento
+2014/15,16,Lokomotiv Sofia,5,26,16,8,2,6,18,18,meio
 2014/15,16,Litex Lovech,6,25,16,8,1,7,27,21,meio
 2014/15,16,Botev Plovdiv,7,24,16,7,3,6,23,22,meio
 2014/15,16,Cherno More Varna,8,21,16,6,3,7,19,18,meio
@@ -6898,9 +6898,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,16,Haskovo,12,4,16,1,1,14,9,32,rebaixamento
 2014/15,17,CSKA Sofia,1,38,17,11,5,1,34,9,titulo
 2014/15,17,Ludogorets Razgrad,2,35,17,10,5,2,37,13,meio
-2014/15,17,Beroe Stara Zagora,3,28,17,8,4,5,27,17,rebaixamento
+2014/15,17,Beroe Stara Zagora,3,28,17,8,4,5,27,17,meio
 2014/15,17,Levski Sofia,4,28,17,8,4,5,23,20,meio
-2014/15,17,Litex Lovech,5,26,17,8,2,7,29,23,rebaixamento
+2014/15,17,Litex Lovech,5,26,17,8,2,7,29,23,meio
 2014/15,17,Lokomotiv Sofia,6,26,17,8,2,7,19,23,meio
 2014/15,17,Botev Plovdiv,7,24,17,7,3,7,23,25,meio
 2014/15,17,Cherno More Varna,8,22,17,6,4,7,20,19,meio
@@ -6910,9 +6910,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,17,Haskovo,12,7,17,2,1,14,10,32,rebaixamento
 2014/15,18,CSKA Sofia,1,41,18,12,5,1,36,9,titulo
 2014/15,18,Ludogorets Razgrad,2,38,18,11,5,2,41,13,meio
-2014/15,18,Litex Lovech,3,29,18,9,2,7,31,23,rebaixamento
+2014/15,18,Litex Lovech,3,29,18,9,2,7,31,23,meio
 2014/15,18,Lokomotiv Sofia,4,29,18,9,2,7,21,23,meio
-2014/15,18,Beroe Stara Zagora,5,28,18,8,4,6,27,21,rebaixamento
+2014/15,18,Beroe Stara Zagora,5,28,18,8,4,6,27,21,meio
 2014/15,18,Levski Sofia,6,28,18,8,4,6,23,21,meio
 2014/15,18,Botev Plovdiv,7,27,18,8,3,7,25,25,meio
 2014/15,18,Cherno More Varna,8,25,18,7,4,7,21,19,meio
@@ -6922,9 +6922,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,18,Haskovo,12,7,18,2,1,15,10,34,rebaixamento
 2014/15,19,CSKA Sofia,1,44,19,13,5,1,39,10,titulo
 2014/15,19,Ludogorets Razgrad,2,41,19,12,5,2,42,13,meio
-2014/15,19,Litex Lovech,3,32,19,10,2,7,35,24,rebaixamento
+2014/15,19,Litex Lovech,3,32,19,10,2,7,35,24,meio
 2014/15,19,Lokomotiv Sofia,4,32,19,10,2,7,25,23,meio
-2014/15,19,Beroe Stara Zagora,5,31,19,9,4,6,30,21,rebaixamento
+2014/15,19,Beroe Stara Zagora,5,31,19,9,4,6,30,21,meio
 2014/15,19,Levski Sofia,6,28,19,8,4,7,24,24,meio
 2014/15,19,Botev Plovdiv,7,27,19,8,3,8,25,26,meio
 2014/15,19,Cherno More Varna,8,25,19,7,4,8,22,22,meio
@@ -6934,9 +6934,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,19,Haskovo,12,7,19,2,1,16,11,38,rebaixamento
 2014/15,20,CSKA Sofia,1,44,20,13,5,2,39,12,titulo
 2014/15,20,Ludogorets Razgrad,2,41,20,12,5,3,42,14,meio
-2014/15,20,Litex Lovech,3,35,20,11,2,7,36,24,rebaixamento
+2014/15,20,Litex Lovech,3,35,20,11,2,7,36,24,meio
 2014/15,20,Lokomotiv Sofia,4,35,20,11,2,7,27,23,meio
-2014/15,20,Beroe Stara Zagora,5,34,20,10,4,6,33,21,rebaixamento
+2014/15,20,Beroe Stara Zagora,5,34,20,10,4,6,33,21,meio
 2014/15,20,Levski Sofia,6,31,20,9,4,7,32,24,meio
 2014/15,20,Botev Plovdiv,7,30,20,9,3,8,28,26,meio
 2014/15,20,Cherno More Varna,8,28,20,8,4,8,24,22,meio
@@ -6946,9 +6946,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,20,Haskovo,12,7,20,2,1,17,11,46,rebaixamento
 2014/15,21,Ludogorets Razgrad,1,44,21,13,5,3,43,14,titulo
 2014/15,21,CSKA Sofia,2,44,21,13,5,3,39,13,meio
-2014/15,21,Lokomotiv Sofia,3,38,21,12,2,7,29,24,rebaixamento
+2014/15,21,Lokomotiv Sofia,3,38,21,12,2,7,29,24,meio
 2014/15,21,Beroe Stara Zagora,4,37,21,11,4,6,34,21,meio
-2014/15,21,Litex Lovech,5,36,21,11,3,7,36,24,rebaixamento
+2014/15,21,Litex Lovech,5,36,21,11,3,7,36,24,meio
 2014/15,21,Botev Plovdiv,6,33,21,10,3,8,30,26,meio
 2014/15,21,Levski Sofia,7,31,21,9,4,8,32,25,meio
 2014/15,21,Cherno More Varna,8,28,21,8,4,9,25,24,meio
@@ -6958,9 +6958,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2014/15,21,Haskovo,12,7,21,2,1,18,12,51,rebaixamento
 2014/15,22,Ludogorets Razgrad,1,47,22,14,5,3,46,14,titulo
 2014/15,22,CSKA Sofia,2,44,22,13,5,4,39,15,meio
-2014/15,22,Litex Lovech,3,39,22,12,3,7,37,24,rebaixamento
+2014/15,22,Litex Lovech,3,39,22,12,3,7,37,24,meio
 2014/15,22,Lokomotiv Sofia,4,39,22,12,3,7,29,24,meio
-2014/15,22,Beroe Stara Zagora,5,38,22,11,5,6,34,21,rebaixamento
+2014/15,22,Beroe Stara Zagora,5,38,22,11,5,6,34,21,meio
 2014/15,22,Botev Plovdiv,6,36,22,11,3,8,32,26,meio
 2014/15,22,Levski Sofia,7,34,22,10,4,8,36,25,meio
 2014/15,22,Cherno More Varna,8,31,22,9,4,9,26,24,meio
@@ -8028,7 +8028,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,1,Slavia Sofia,7,1,1,0,1,0,1,1,meio
 2018/19,1,Septemvri Sofia,8,1,1,0,1,0,0,0,meio
 2018/19,1,Vereya,9,1,1,0,1,0,0,0,meio
-2018/19,1,Botev Vratsa,10,0,1,0,0,1,1,2,rebaixamento
+2018/19,1,Botev Vratsa,10,0,1,0,0,1,1,2,meio
 2018/19,1,Dunav Ruse,11,0,1,0,0,1,1,2,meio
 2018/19,1,Botev Plovdiv,12,0,1,0,0,1,0,1,meio
 2018/19,1,SFC Etar Veliko Tarnovo,13,0,1,0,0,1,0,1,rebaixamento
@@ -8042,7 +8042,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,2,Botev Plovdiv,7,3,2,1,0,1,2,1,meio
 2018/19,2,SFC Etar Veliko Tarnovo,8,3,2,1,0,1,1,1,meio
 2018/19,2,Dunav Ruse,9,3,2,1,0,1,4,3,meio
-2018/19,2,Beroe Stara Zagora,10,2,2,0,2,0,2,2,rebaixamento
+2018/19,2,Beroe Stara Zagora,10,2,2,0,2,0,2,2,meio
 2018/19,2,Vereya,11,1,2,0,1,1,0,1,meio
 2018/19,2,Septemvri Sofia,12,1,2,0,1,1,0,2,meio
 2018/19,2,Botev Vratsa,13,0,2,0,0,2,2,5,rebaixamento
@@ -8056,7 +8056,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,3,Slavia Sofia,7,4,3,1,1,1,5,5,meio
 2018/19,3,Ludogorets Razgrad,8,4,3,1,1,1,2,2,meio
 2018/19,3,Cherno More Varna,9,4,3,1,1,1,5,8,meio
-2018/19,3,Dunav Ruse,10,3,3,1,0,2,4,6,rebaixamento
+2018/19,3,Dunav Ruse,10,3,3,1,0,2,4,6,meio
 2018/19,3,SFC Etar Veliko Tarnovo,11,3,3,1,0,2,1,3,meio
 2018/19,3,Lokomotiv Plovdiv,12,3,3,1,0,2,3,6,meio
 2018/19,3,Vereya,13,1,3,0,1,2,0,3,rebaixamento
@@ -8070,7 +8070,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,4,Vitosha Bistritsa,7,6,4,2,0,2,4,5,meio
 2018/19,4,Cherno More Varna,8,5,4,1,2,1,6,9,meio
 2018/19,4,Septemvri Sofia,9,4,4,1,1,2,6,5,meio
-2018/19,4,Slavia Sofia,10,4,4,1,1,2,6,7,rebaixamento
+2018/19,4,Slavia Sofia,10,4,4,1,1,2,6,7,meio
 2018/19,4,SFC Etar Veliko Tarnovo,11,4,4,1,1,2,2,4,meio
 2018/19,4,Dunav Ruse,12,3,4,1,0,3,5,8,meio
 2018/19,4,Botev Vratsa,13,3,4,1,0,3,4,8,rebaixamento
@@ -8084,7 +8084,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,5,Slavia Sofia,7,7,5,2,1,2,8,7,meio
 2018/19,5,Cherno More Varna,8,6,5,1,3,1,6,9,meio
 2018/19,5,Botev Plovdiv,9,6,5,2,0,3,5,4,meio
-2018/19,5,Botev Vratsa,10,6,5,2,0,3,6,8,rebaixamento
+2018/19,5,Botev Vratsa,10,6,5,2,0,3,6,8,meio
 2018/19,5,Septemvri Sofia,11,4,5,1,1,3,6,7,meio
 2018/19,5,SFC Etar Veliko Tarnovo,12,4,5,1,1,3,2,6,meio
 2018/19,5,Dunav Ruse,13,3,5,1,0,4,5,10,rebaixamento
@@ -8098,7 +8098,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,6,Lokomotiv Plovdiv,7,9,6,3,0,3,7,8,meio
 2018/19,6,Vitosha Bistritsa,8,9,6,3,0,3,5,7,meio
 2018/19,6,Slavia Sofia,9,8,6,2,2,2,8,7,meio
-2018/19,6,Dunav Ruse,10,6,6,2,0,4,7,10,rebaixamento
+2018/19,6,Dunav Ruse,10,6,6,2,0,4,7,10,meio
 2018/19,6,Botev Vratsa,11,6,6,2,0,4,6,12,meio
 2018/19,6,Septemvri Sofia,12,4,6,1,1,4,6,9,meio
 2018/19,6,SFC Etar Veliko Tarnovo,13,4,6,1,1,4,3,8,rebaixamento
@@ -8112,7 +8112,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,7,Botev Plovdiv,7,10,7,3,1,3,7,4,meio
 2018/19,7,Vitosha Bistritsa,8,9,7,3,0,4,5,8,meio
 2018/19,7,Slavia Sofia,9,9,7,2,3,2,8,7,meio
-2018/19,7,Botev Vratsa,10,7,7,2,1,4,6,12,rebaixamento
+2018/19,7,Botev Vratsa,10,7,7,2,1,4,6,12,meio
 2018/19,7,SFC Etar Veliko Tarnovo,11,7,7,2,1,4,5,8,meio
 2018/19,7,Dunav Ruse,12,6,7,2,0,5,8,13,meio
 2018/19,7,Septemvri Sofia,13,4,7,1,1,5,6,11,rebaixamento
@@ -8126,7 +8126,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,8,Botev Plovdiv,7,11,8,3,2,3,7,4,meio
 2018/19,8,Vitosha Bistritsa,8,10,8,3,1,4,6,9,meio
 2018/19,8,SFC Etar Veliko Tarnovo,9,10,8,3,1,4,9,10,meio
-2018/19,8,Slavia Sofia,10,10,8,2,4,2,8,7,rebaixamento
+2018/19,8,Slavia Sofia,10,10,8,2,4,2,8,7,meio
 2018/19,8,Botev Vratsa,11,8,8,2,2,4,7,13,meio
 2018/19,8,Dunav Ruse,12,6,8,2,0,6,10,17,meio
 2018/19,8,Septemvri Sofia,13,4,8,1,1,6,6,12,rebaixamento
@@ -8140,7 +8140,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,9,Cherno More Varna,7,12,9,3,3,3,11,14,meio
 2018/19,9,Botev Plovdiv,8,11,9,3,2,4,9,7,meio
 2018/19,9,SFC Etar Veliko Tarnovo,9,11,9,3,2,4,10,11,meio
-2018/19,9,Vitosha Bistritsa,10,10,9,3,1,5,7,13,rebaixamento
+2018/19,9,Vitosha Bistritsa,10,10,9,3,1,5,7,13,meio
 2018/19,9,Botev Vratsa,11,8,9,2,2,5,7,15,meio
 2018/19,9,Dunav Ruse,12,7,9,2,1,6,11,18,meio
 2018/19,9,Septemvri Sofia,13,4,9,1,1,7,7,15,rebaixamento
@@ -8154,7 +8154,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,10,Vitosha Bistritsa,7,13,10,4,1,5,9,14,meio
 2018/19,10,Slavia Sofia,8,13,10,3,4,3,10,9,meio
 2018/19,10,SFC Etar Veliko Tarnovo,9,12,10,3,3,4,10,11,meio
-2018/19,10,Cherno More Varna,10,12,10,3,3,4,12,19,rebaixamento
+2018/19,10,Cherno More Varna,10,12,10,3,3,4,12,19,meio
 2018/19,10,Botev Vratsa,11,11,10,3,2,5,8,15,meio
 2018/19,10,Dunav Ruse,12,8,10,2,2,6,12,19,meio
 2018/19,10,Septemvri Sofia,13,4,10,1,1,8,8,17,rebaixamento
@@ -8168,7 +8168,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,11,SFC Etar Veliko Tarnovo,7,15,11,4,3,4,11,11,meio
 2018/19,11,Cherno More Varna,8,15,11,4,3,4,16,21,meio
 2018/19,11,Vitosha Bistritsa,9,13,11,4,1,6,9,15,meio
-2018/19,11,Slavia Sofia,10,13,11,3,4,4,10,11,rebaixamento
+2018/19,11,Slavia Sofia,10,13,11,3,4,4,10,11,meio
 2018/19,11,Botev Vratsa,11,11,11,3,2,6,9,19,meio
 2018/19,11,Dunav Ruse,12,8,11,2,2,7,13,23,meio
 2018/19,11,Septemvri Sofia,13,4,11,1,1,9,8,20,rebaixamento
@@ -8182,7 +8182,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,12,Slavia Sofia,7,16,12,4,4,4,13,12,meio
 2018/19,12,SFC Etar Veliko Tarnovo,8,15,12,4,3,5,11,14,meio
 2018/19,12,Cherno More Varna,9,15,12,4,3,5,17,23,meio
-2018/19,12,Vitosha Bistritsa,10,13,12,4,1,7,10,17,rebaixamento
+2018/19,12,Vitosha Bistritsa,10,13,12,4,1,7,10,17,meio
 2018/19,12,Botev Vratsa,11,12,12,3,3,6,11,21,meio
 2018/19,12,Dunav Ruse,12,11,12,3,2,7,14,23,meio
 2018/19,12,Septemvri Sofia,13,4,12,1,1,10,9,23,rebaixamento
@@ -8196,7 +8196,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,13,SFC Etar Veliko Tarnovo,7,18,13,5,3,5,14,14,meio
 2018/19,13,Cherno More Varna,8,18,13,5,3,5,20,25,meio
 2018/19,13,Slavia Sofia,9,16,13,4,4,5,13,15,meio
-2018/19,13,Vitosha Bistritsa,10,13,13,4,1,8,11,19,rebaixamento
+2018/19,13,Vitosha Bistritsa,10,13,13,4,1,8,11,19,meio
 2018/19,13,Botev Vratsa,11,12,13,3,3,7,11,22,meio
 2018/19,13,Dunav Ruse,12,11,13,3,2,8,16,26,meio
 2018/19,13,Septemvri Sofia,13,4,13,1,1,11,10,27,rebaixamento
@@ -8210,7 +8210,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,14,SFC Etar Veliko Tarnovo,7,18,14,5,3,6,15,18,meio
 2018/19,14,Cherno More Varna,8,18,14,5,3,6,21,27,meio
 2018/19,14,Slavia Sofia,9,16,14,4,4,6,13,17,meio
-2018/19,14,Botev Vratsa,10,15,14,4,3,7,13,23,rebaixamento
+2018/19,14,Botev Vratsa,10,15,14,4,3,7,13,23,meio
 2018/19,14,Dunav Ruse,11,14,14,4,2,8,19,26,meio
 2018/19,14,Vitosha Bistritsa,12,13,14,4,1,9,11,22,meio
 2018/19,14,Septemvri Sofia,13,7,14,2,1,11,11,27,rebaixamento
@@ -8224,7 +8224,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,15,SFC Etar Veliko Tarnovo,7,21,15,6,3,6,16,18,meio
 2018/19,15,Lokomotiv Plovdiv,8,21,15,6,3,6,14,14,meio
 2018/19,15,Botev Vratsa,9,18,15,5,3,7,14,23,meio
-2018/19,15,Slavia Sofia,10,17,15,4,5,6,14,18,rebaixamento
+2018/19,15,Slavia Sofia,10,17,15,4,5,6,14,18,meio
 2018/19,15,Dunav Ruse,11,14,15,4,2,9,19,27,meio
 2018/19,15,Vitosha Bistritsa,12,13,15,4,1,10,11,25,meio
 2018/19,15,Septemvri Sofia,13,7,15,2,1,12,11,29,rebaixamento
@@ -8238,7 +8238,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,16,Cherno More Varna,7,21,16,6,3,7,23,29,meio
 2018/19,16,Botev Vratsa,8,21,16,6,3,7,17,24,meio
 2018/19,16,Lokomotiv Plovdiv,9,21,16,6,3,7,14,15,meio
-2018/19,16,Slavia Sofia,10,17,16,4,5,7,14,19,rebaixamento
+2018/19,16,Slavia Sofia,10,17,16,4,5,7,14,19,meio
 2018/19,16,Vitosha Bistritsa,11,16,16,5,1,10,12,25,meio
 2018/19,16,Dunav Ruse,12,14,16,4,2,10,19,29,meio
 2018/19,16,Septemvri Sofia,13,10,16,3,1,12,13,30,rebaixamento
@@ -8252,7 +8252,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,17,Botev Vratsa,7,24,17,7,3,7,21,25,meio
 2018/19,17,SFC Etar Veliko Tarnovo,8,24,17,7,3,7,17,19,meio
 2018/19,17,Lokomotiv Plovdiv,9,22,17,6,4,7,16,17,meio
-2018/19,17,Slavia Sofia,10,20,17,5,5,7,15,19,rebaixamento
+2018/19,17,Slavia Sofia,10,20,17,5,5,7,15,19,meio
 2018/19,17,Vitosha Bistritsa,11,16,17,5,1,11,12,28,meio
 2018/19,17,Dunav Ruse,12,14,17,4,2,11,19,32,meio
 2018/19,17,Septemvri Sofia,13,10,17,3,1,13,14,34,rebaixamento
@@ -8266,7 +8266,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,18,SFC Etar Veliko Tarnovo,7,27,18,8,3,7,19,20,meio
 2018/19,18,Botev Vratsa,8,24,18,7,3,8,22,27,meio
 2018/19,18,Lokomotiv Plovdiv,9,22,18,6,4,8,16,19,meio
-2018/19,18,Slavia Sofia,10,21,18,5,6,7,16,20,rebaixamento
+2018/19,18,Slavia Sofia,10,21,18,5,6,7,16,20,meio
 2018/19,18,Vitosha Bistritsa,11,19,18,6,1,11,14,28,meio
 2018/19,18,Dunav Ruse,12,15,18,4,3,11,20,33,meio
 2018/19,18,Septemvri Sofia,13,11,18,3,2,13,16,36,rebaixamento
@@ -8280,7 +8280,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,19,SFC Etar Veliko Tarnovo,7,27,19,8,3,8,20,22,meio
 2018/19,19,Botev Vratsa,8,24,19,7,3,9,22,28,meio
 2018/19,19,Lokomotiv Plovdiv,9,22,19,6,4,9,16,21,meio
-2018/19,19,Slavia Sofia,10,21,19,5,6,8,16,22,rebaixamento
+2018/19,19,Slavia Sofia,10,21,19,5,6,8,16,22,meio
 2018/19,19,Vitosha Bistritsa,11,19,19,6,1,12,14,31,meio
 2018/19,19,Dunav Ruse,12,15,19,4,3,12,21,35,meio
 2018/19,19,Septemvri Sofia,13,14,19,4,2,13,18,37,rebaixamento
@@ -8294,7 +8294,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,20,SFC Etar Veliko Tarnovo,7,30,20,9,3,8,22,22,meio
 2018/19,20,Lokomotiv Plovdiv,8,25,20,7,4,9,20,21,meio
 2018/19,20,Botev Vratsa,9,24,20,7,3,10,22,32,meio
-2018/19,20,Slavia Sofia,10,24,20,6,6,8,20,22,rebaixamento
+2018/19,20,Slavia Sofia,10,24,20,6,6,8,20,22,meio
 2018/19,20,Vitosha Bistritsa,11,20,20,6,2,12,15,32,meio
 2018/19,20,Dunav Ruse,12,15,20,4,3,13,21,37,meio
 2018/19,20,Septemvri Sofia,13,14,20,4,2,14,18,39,rebaixamento
@@ -8308,7 +8308,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,21,SFC Etar Veliko Tarnovo,7,33,21,10,3,8,25,22,meio
 2018/19,21,Botev Vratsa,8,27,21,8,3,10,23,32,meio
 2018/19,21,Lokomotiv Plovdiv,9,26,21,7,5,9,21,22,meio
-2018/19,21,Slavia Sofia,10,24,21,6,6,9,20,23,rebaixamento
+2018/19,21,Slavia Sofia,10,24,21,6,6,9,20,23,meio
 2018/19,21,Vitosha Bistritsa,11,20,21,6,2,13,15,33,meio
 2018/19,21,Septemvri Sofia,12,17,21,5,2,14,19,39,meio
 2018/19,21,Dunav Ruse,13,15,21,4,3,14,21,40,rebaixamento
@@ -8322,7 +8322,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,22,SFC Etar Veliko Tarnovo,7,33,22,10,3,9,25,23,meio
 2018/19,22,Botev Vratsa,8,27,22,8,3,11,24,34,meio
 2018/19,22,Slavia Sofia,9,27,22,7,6,9,23,25,meio
-2018/19,22,Lokomotiv Plovdiv,10,26,22,7,5,10,21,24,rebaixamento
+2018/19,22,Lokomotiv Plovdiv,10,26,22,7,5,10,21,24,meio
 2018/19,22,Vitosha Bistritsa,11,20,22,6,2,14,15,35,meio
 2018/19,22,Septemvri Sofia,12,20,22,6,2,14,21,39,meio
 2018/19,22,Dunav Ruse,13,18,22,5,3,14,22,40,rebaixamento
@@ -8336,7 +8336,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,23,SFC Etar Veliko Tarnovo,7,36,23,11,3,9,27,23,meio
 2018/19,23,Slavia Sofia,8,30,23,8,6,9,26,26,meio
 2018/19,23,Botev Vratsa,9,27,23,8,3,12,25,37,meio
-2018/19,23,Lokomotiv Plovdiv,10,26,23,7,5,11,21,26,rebaixamento
+2018/19,23,Lokomotiv Plovdiv,10,26,23,7,5,11,21,26,meio
 2018/19,23,Vitosha Bistritsa,11,21,23,6,3,14,15,35,meio
 2018/19,23,Septemvri Sofia,12,21,23,6,3,14,21,39,meio
 2018/19,23,Dunav Ruse,13,18,23,5,3,15,22,41,rebaixamento
@@ -8350,7 +8350,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,24,SFC Etar Veliko Tarnovo,7,37,24,11,4,9,28,24,meio
 2018/19,24,Slavia Sofia,8,30,24,8,6,10,26,29,meio
 2018/19,24,Lokomotiv Plovdiv,9,29,24,8,5,11,25,27,meio
-2018/19,24,Botev Vratsa,10,27,24,8,3,13,25,39,rebaixamento
+2018/19,24,Botev Vratsa,10,27,24,8,3,13,25,39,meio
 2018/19,24,Vitosha Bistritsa,11,22,24,6,4,14,16,36,meio
 2018/19,24,Septemvri Sofia,12,21,24,6,3,15,22,44,meio
 2018/19,24,Dunav Ruse,13,19,24,5,4,15,23,42,rebaixamento
@@ -8364,7 +8364,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,25,SFC Etar Veliko Tarnovo,7,37,25,11,4,10,29,27,meio
 2018/19,25,Slavia Sofia,8,33,25,9,6,10,28,30,meio
 2018/19,25,Lokomotiv Plovdiv,9,32,25,9,5,11,29,28,meio
-2018/19,25,Botev Vratsa,10,30,25,9,3,13,28,39,rebaixamento
+2018/19,25,Botev Vratsa,10,30,25,9,3,13,28,39,meio
 2018/19,25,Vitosha Bistritsa,11,25,25,7,4,14,17,36,meio
 2018/19,25,Septemvri Sofia,12,21,25,6,3,16,23,46,meio
 2018/19,25,Dunav Ruse,13,19,25,5,4,16,24,46,rebaixamento
@@ -8378,7 +8378,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2018/19,26,SFC Etar Veliko Tarnovo,7,40,26,12,4,10,30,27,meio
 2018/19,26,Lokomotiv Plovdiv,8,35,26,10,5,11,32,28,meio
 2018/19,26,Slavia Sofia,9,33,26,9,6,11,28,31,meio
-2018/19,26,Botev Vratsa,10,31,26,9,4,13,29,40,rebaixamento
+2018/19,26,Botev Vratsa,10,31,26,9,4,13,29,40,meio
 2018/19,26,Vitosha Bistritsa,11,25,26,7,4,15,17,39,meio
 2018/19,26,Septemvri Sofia,12,21,26,6,3,17,23,52,meio
 2018/19,26,Dunav Ruse,13,20,26,5,5,16,25,47,rebaixamento

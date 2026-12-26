@@ -88,7 +88,7 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 ### 1925
 
-- sem ocorrências
+- DFC Praga não está na temporada seguinte, mas não caiu (D-18): desistiu da liga depois da temporada (RSSSF tsjslhist: "DFC Praha withdrew from league")
 
 ### 1925/26
 
@@ -144,7 +144,7 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 ### 1937/38
 
-- sem ocorrências
+- Slovan Bratislava não está na temporada seguinte, mas não caiu (D-18): a liga de 1938/39 é a do Protetorado da Boêmia e Morávia, sem os clubes eslovacos (o 1. ČsŠK Bratislava foi para a liga eslovaca); não caiu em campo: o 5º de 12
 
 ### 1938/39
 
@@ -184,7 +184,9 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 ### 1946/47
 
-- sem ocorrências
+- Kladno não está na temporada seguinte, mas não caiu (D-18): expulso da liga depois da temporada (RSSSF tsjslhist: "Bata Zlin, SK Zidenice & SK Kladno were expelled from league"); caíram o 12º, o 13º e o 14º
+- Zbrojovka Brno não está na temporada seguinte, mas não caiu (D-18): expulso da liga depois da temporada (RSSSF tsjslhist: "Bata Zlin, SK Zidenice & SK Kladno were expelled from league"); caíram o 12º, o 13º e o 14º
+- Zlín não está na temporada seguinte, mas não caiu (D-18): expulso da liga depois da temporada (RSSSF tsjslhist: "Bata Zlin, SK Zidenice & SK Kladno were expelled from league"); caíram o 12º, o 13º e o 14º
 
 ### 1947/48
 
@@ -396,6 +398,7 @@ Gerado por `python coleta/tch-1/importar.py`. Pacote em `data/coleta/tch-1/pacot
 
 - Cadastro em `coleta/comum-europa/clubes_tch.py`, pelo alvo do link da Wikipédia (a linhagem através das trocas de nome da era comunista). Os clubes que também jogaram a liga tcheca têm a mesma chave do `cze-1`; os eslovacos têm o país de hoje (SVK).
 - Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv`.
+- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira `epoca:<nome>:<faixa>` no `nomes_fonte` quando traz palavra nova ou não tem a palavra principal do nome de hoje (regra comum, `coleta/comum-europa/epocas.py`); "Prague"/"Praha" contam como a cidade de hoje.
 
 ## O que não deu para coletar
 

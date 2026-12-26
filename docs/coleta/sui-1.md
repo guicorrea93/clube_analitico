@@ -14,7 +14,7 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - ogol (zerozero): base dos jogos desde 1933/34, com data, hora e rodada; calendários em `data/cache/ogol-sui-1/`;
 - football-data (hora, conferência) e ESPN (autores dos gols e cartões), nas temporadas que cobrem.
 
-**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (até 1932/33: o grupo final ou a final, depois a posição no grupo regional; com grupos finais, o grupo do título, depois o de rebaixamento, depois a fase regular). Pontos 2-1-0 até 1994/95 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (antes de 1923/24, a marca da tabela). O grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03) fica de fora.
+**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a oficial (até 1932/33: o grupo final ou a final, depois os eliminados nos grupos regionais pelos pontos por jogo, o saldo por jogo e os gols pró por jogo da tabela do grupo, D-247 de 26/12/2026; com grupos finais, o grupo do título, depois o de rebaixamento, depois a fase regular). Pontos 2-1-0 até 1994/95 e 3-1-0 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte (antes de 1923/24, a marca da tabela). O grupo de acesso e rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03) fica de fora.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (média de gols em 146 tabelas, saldo em 86, confronto direto em 8).
 
@@ -1299,4 +1299,4 @@ Gerado por `python coleta/sui-1/importar.py`. Pacote em `data/coleta/sui-1/pacot
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **Rodadas até 1932/33** (só a data).
 - **O grupo de acesso e rebaixamento de 1987/88 a 2002/03** (com clubes da 2ª divisão; fora do escopo).
-- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 ("[May 17-18]", 7 jogos), que vem do ogol: os 7 ficam com o dia exato dele (17 ou 18/05), todos dentro do intervalo. Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com "data entre ...".
+- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 ("[May 17-18]", 7 jogos), que vem do ogol: os 7 ficam com o dia dele (17 ou 18/05), todos dentro do intervalo, com "data entre 17 e 18/05 (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026). Nas páginas lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com "data entre ...".

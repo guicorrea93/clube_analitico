@@ -100,6 +100,12 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("2008/09", "Marsaxlokk"): ("começou a temporada de 2009/10 na 1ª divisão e foi rebaixado em 11/09/2009, com os "
                                 "resultados anulados, por suborno num jogo de 23/11/2008 contra o Msida St. Joseph (RSSSF, "
                                 "malt2010.html): exclusão, não queda em campo (D-18)"),
+    # (item 1 do parecer de 26/12/2026, D-18: fora da zona de queda)
+    ("1993/94", "St. Andrews"): ("7º de 10, fora da zona de queda (RSSSF, malt94.html: \"Rabat and Mqabba relegated\"): "
+                                 "o Luxol St Andrews fundiu-se com o Birkirkara no Birkirkara Luxol de 1994/95 (RSSSF: "
+                                 "\"Birkirkara and Luxol merged to form Birkirkara Luxol for the 1994/95 season\"; a "
+                                 "Wikipédia, 1993–94 Maltese Premier League, diz que ele foi para a 3ª divisão \"due to the "
+                                 "refresh the team\"): não queda em campo (D-18)"),
 }
 # clube que caiu em campo, mas foi readmitido (está na temporada seguinte, e pela regra não é rebaixado): (temporada,
 # clube) -> o que houve (vai na observação da linha)

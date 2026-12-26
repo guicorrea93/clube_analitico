@@ -233,7 +233,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - SJK: 1
 - IFK Mariehamn: 1
 
-**Rebaixamentos:** 178 no total; quem mais caiu: VPS (10), KTP (8), TPS (7), OTP (6), RoPS (6).
+**Rebaixamentos:** 175 no total; quem mais caiu: VPS (10), KTP (8), TPS (7), OTP (6), RoPS (6).
 
 **Punições em pontos:**
 
@@ -284,6 +284,9 @@ Registradas em `coleta/fin-1/importar.py`; cada uma também aparece no relatóri
 - **2005 · Allianssi:** não recebeu a licença para 2006 e desistiu (RSSSF, finhist.html: "Allianssi Vantaa did not get a licence to the Premier Division and withdrew")
 - **2010 · Tampere United:** banido de todas as competições nacionais em 2011 por causa da ligação com uma empresa de apostas ilegais (RSSSF, finhist.html: "TamU Tampere were banned from all domestic competitions")
 - **2010 · AC Oulu:** não recebeu a licença para 2011 e jogou a 2ª divisão (RSSSF, finhist.html: "AC Oulu did not get a licence to the Premier Division and played in Division One instead")
+- **2014 · Myllykosken Pallo −47:** 8º, fora da zona de queda (a RSSSF, fin2014.html, risca a linha depois do 11º): ficou sem a licença para 2015 por problemas financeiros (RSSSF: "MyPa-47 and Honka were refused licenses for 2015 for financial reasons")
+- **2014 · Honka:** 11º, fora da zona de queda (a RSSSF, fin2014.html, risca a linha depois do 11º): ficou sem a licença para 2015 por problemas financeiros (RSSSF: "MyPa-47 and Honka were refused licenses for 2015 for financial reasons")
+- **2023 · Honka:** 5º, no grupo do título: ficou sem a licença da 1ª divisão para 2024 e foi para a 4ª divisão (RSSSF, fin2023.html: "Honka were denied a first level license for the 2024 season ... they therefore were relegated to the fourth level"; Wikipédia, 2024 Veikkausliiga: "Honka were demoted due to bankruptcy"); a vaga ficou com o Gnistan
 
 ## 8. O que não deu para coletar
 
@@ -310,6 +313,7 @@ Registradas em `coleta/fin-1/importar.py`; cada uma também aparece no relatóri
 - Fases: o grupo do título, com os pontos levados, de 1979 a 1983, em 1988, 1989, 1993, 1996, 1999, 2002 e desde 2019 (menos 2020, em que a fase final foi cancelada pela covid e a tabela das 22 rodadas valeu). O mata-mata do título de 1984, 1985 e 1990 vem da finhist.html, sem datas. 11 desempates entre clubes da 1ª divisão (finhist.html) ficam na fase 'Desempate'. Em 2019, as tabelas da fase regular e dos grupos vêm da RSSSF, porque a Wikipédia só tem a tabela final. Correções do ogol: AC Oulu 0-3 Inter Turku em 2022 (W.O.; RSSSF: 'awarded 0-3; originally 1-0'); o fase '' do ogol em 2023 e 2024 é o play-off europeu (fora).
 - Identidade 1 (23/12/2026), 159 clubes. Nome de exibição (PE-T3, decisão do Guilherme, 24/12/2026, como na isl-1): os 32 clubes de nome por extenso aparecem com o nome curto do artigo ou das tabelas (HJK, TPS, KuPS, MyPa, VPS, KTP, RoPS, SJK...); a chave do cadastro não muda (EXIBICAO em clubes_fin.py). Juntos o clube poliesportivo e o futebol de HIFK, Ilves e TPS (o mesmo time aparece ligado aos dois artigos na mesma temporada). Separados: IKissat e Ilves (o redirecionamento 'IKissat Tampere' -> 'Ilves' engana); Kuusysi e FC Lahti antes de 1996. O código 1906 do ogol é o KooTeePee até 2008 e o KTP desde 2015. Não caíram (D-18): OTP 1991 (fusão no FC Oulu), PK-35 1998 (virou o Jokerit), Atlantis 2001 (virou o Allianssi), Jokerit 2003 (desistiu), Allianssi 2005 (sem licença), Tampere United 2010 (banido) e AC Oulu 2010 (sem licença).
 - Artilheiros (ajustes de 25/12/2026): a lista da RSSSF (fintops.html, a principal; as da 1ª fase e da liga interna da SPL ficam fora) vota com a ficha de cada artigo, as 'Top scorers' dos artigos Mestaruussarja e Veikkausliiga (en), a 'Maalikuninkaat' do Veikkausliiga (fi), as estatísticas do ogol (desde 2008) e a lista do transfermarkt (só nas temporadas de fase única). PE-T2: vale o fato (jogador e gols) que dois sites dão, e o artigo e a lista da mesma Wikipédia contam como um site. O nome é o da Wikipédia em inglês e o clube o que mais fontes dão (coleta/fin-1/artilheiros_fontes.py). O que ficou de fora de cada temporada está nas ocorrências; por exemplo, o Kimmo Tarkkio de 1990 e o Leo Turunen de 1944, cujo clube é o Sudet pela RSSSF e o HJK nas outras fontes.
+- Ajustes de 26/12/2026 (parecer da revisão do lote 1, item 1; D-18): o MyPa (8º) e o Honka (11º) de 2014 ficaram sem licença para 2015 por problemas financeiros, e o Honka de 2023 (5º, grupo do título) ficou sem a licença da 1ª divisão para 2024 (RSSSF, fin2014.html e fin2023.html). Os três deixam de ser rebaixados ('não caiu', NAO_REBAIXADOS). Conferi com a linha tracejada e os grupos de rebaixamento da RSSSF os outros rebaixados que ficam fora do fim da tabela (1955, 1958, 1971, 1975, 1980, 1982, 1989, 2002, 2005, 2015, 2017, 2018, 2020): todos estão na zona ou perderam a barragem.
 
 ## 10. Arquivos
 

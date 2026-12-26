@@ -171,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - VÖEST Linz: 1
 - Grazer AK: 1
 
-**Rebaixamentos:** 182 no total; quem mais caiu: First Vienna (7), Simmeringer SC (7), LASK (7), Wiener AC (6), Red Bull Salzburg (6).
+**Rebaixamentos:** 176 no total; quem mais caiu: First Vienna (7), Simmeringer SC (7), LASK (7), Wiener AC (6), Red Bull Salzburg (6).
 
 **Punições em pontos:**
 
@@ -189,6 +189,18 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 ### Fora da temporada seguinte sem ter sido rebaixado (`NAO_REBAIXADOS`)
 
 - **2006/07 · Pasching:** vendeu a licença, e o Austria Kärnten jogou 2007/08 no lugar dele (RSSSF, oost07)
+- **1931/32 · Nicholson Viena:** o SC Nicholson jogou 1932/33 e passou a se chamar FC Wien em fevereiro de 1933 (RSSSF, oost33: "SC Nicholson changed name to FC Wien in February 1933"); no cadastro são dois clubes (pergunta ao Guilherme)
+- **1943/44 · Markersdorf:** desistiu no fim da temporada, e o Wiener Sport-Club ficou com a vaga (RSSSF, oost44: "At the end of the season, LSV Markersdorf/Pielach withdrew")
+- **1965/66 · SV Schwechat:** fundiu-se (por um tempo) com o Austria Viena depois da temporada e perdeu a vaga, que ficou com o 1. Wiener Neustädter SC (RSSSF, oost66)
+- **1970/71 · WSG Tirol:** formou em 1971 com o Wacker Innsbruck a Spielgemeinschaft Wattens-Wacker Innsbruck (SSW Innsbruck), que jogou 1971/72 (Wikipédia de, "WSG Tirol": "1971 gelang es, mit dem zweiten Tiroler Erstligisten, dem FC Wacker Innsbruck, eine Spielgemeinschaft einzugehen")
+- **1996/97 · VÖEST Linz:** o FC Linz fundiu-se com o LASK no fim da temporada, e o Admira/Wacker (10º) jogou o play-off de rebaixamento no lugar dele (RSSSF, oost97: "LASK and FC Linz are to merge into LASK Linz at the end of the season")
+- **2019/20 · Mattersburg:** a falência veio depois da temporada; era o 10º, fora da zona de queda (o 12º)
+
+### Rebaixados em campo e readmitidos (`READMITIDOS`)
+
+- **1943/44 · Wiener Sport-Club:** ficou com a vaga do Markersdorf, que desistiu (RSSSF, oost44: "which enabled Wiener Sport-Club to keep their place")
+- **1965/66 · 1. Wiener Neustädter SC:** ficou com a vaga do Schwechat, que se fundiu com o Austria (RSSSF, oost66: "thereby saving 1. Wiener Neustädter SC from relegation")
+- **2019/20 · WSG Tirol:** ficou com a vaga do Mattersburg, que pediu falência em 05/08/2020
 
 ### Jogos decididos fora de campo, com o placar oficial dado à mão (`DECIDIDOS`)
 
@@ -206,7 +218,7 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 - **Autores dos gols e cartões** antes da cobertura da ESPN.
 - **O grupo intermediário de 1985/86 a 1992/93** (com clubes da 2ª divisão; fora do escopo).
 - **Datas conferidas:** cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada); ficam as do ogol, à espera de uma 3ª fonte (contadas temporada a temporada acima).
-- **Rodadas com só o intervalo de datas na RSSSF** ("Round 9 [Sep 14,15]", 159 jogos de 1996/97 e 1997/98; D-228): todos ficam com o dia exato do ogol; o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.
+- **Rodadas com só o intervalo de datas na RSSSF** ("Round 9 [Sep 14,15]", 159 jogos de 1996/97 e 1997/98; D-228 e D-245): todos ficam com o dia do ogol; os que caem dentro do intervalo levam "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026), e o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: ogol 11/03/1997, RSSSF 8 e 9/03) leva a observação. Nenhum jogo ficou sem data por isso.
 
 ## 9. Pendências
 
@@ -216,7 +228,7 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 
 - Autores dos gols e cartões só onde a ESPN cobre.
 - De 1911/12 a 1915/16 e de 1938/39 a 1942/43, alguns jogos foram decididos fora de campo com o placar de campo valendo para os gols das tabelas: o jogo fica 3-0 para o vencedor (como o ogol registra), com o placar de campo na observação.
-- Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF); cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte. Nas rodadas em que a RSSSF dá só o intervalo de datas ("Round 9 [Sep 14,15]"; 159 jogos de 1996/97 e 1997/98), fica o dia exato do ogol (D-228); o único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97, em 11/03/1997 pelo ogol, 8 e 9/03 pela RSSSF) leva a observação.
+- Datas: o ogol erra o ano em alguns jogos antigos (corrigidos pela RSSSF). Cerca de 235 datas do ogol diferem da RSSSF em dias (a RSSSF às vezes dá a data da rodada) e ficam as do ogol, à espera de uma 3ª fonte. Nas rodadas em que a RSSSF dá só o intervalo de datas ("Round 9 [Sep 14,15]"; 159 jogos de 1996/97 e 1997/98), fica o dia do ogol. Os 158 que caem dentro do intervalo levam "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026). O único fora do intervalo (Admira Wacker x VÖEST Linz, W.O. de 1996/97: 11/03/1997 pelo ogol, 8 e 9/03 pela RSSSF) leva a observação.
 - Fora do escopo (decisão do Guilherme, 02/12/2026): 1944/45 (interrompido, sem campeão) e, de 1985/86 a 1992/93, o grupo intermediário com clubes da 2ª divisão (fica só o grupo do título e a 1ª fase).
 - A hora é a local de Viena (PE-T1): pela ESPN e pelo ogol (no horário de Brasília, convertida) desde 1998/99; de 1911/12 a 1964/65 o ogol já dá a hora local e ela fica como vem; de 1965/66 a 1997/98 não há hora.
 
@@ -227,6 +239,7 @@ Registradas em `coleta/aut-1/importar.py`; cada uma também aparece no relatóri
 - Clubes que o ogol junta num código e a Wikipédia separa (Innsbruck, Klagenfurt, Linz, Nicholson/FC Wien, Reichsbahn/Ostbahn): o importador escolhe o membro que está nas tabelas da temporada (FAMILIAS).
 - W.O. de mesa com o placar de campo nas tabelas (1911/12 a 1915/16, 1938/39 a 1942/43): fica o 3-0, e o cálculo das tabelas usa os gols de campo (MESA e a regra do 3-0 do ogol). Os demais W.O. pelas notas "awd" da RSSSF, com a nota na observação. O 3-0 do ogol que fecha com as tabelas e difere da matriz da Wikipédia é placar de campo (a matriz troca o mando nesses jogos).
 - 1935/36: Austria x Libertas não disputado, derrota por 0-0 para os dois; 1941/42: os jogos do Sturm, que desistiu, anulados; 1980/81: a tabela da Wikipédia dá 49 gols sofridos ao Sport-Club (são 69; a soma não fecha).
+- Rebaixados (D-18, parecer de 26/12/2026): fusão, troca de nome, desistência e falência fora da zona de queda não são queda (NAO_REBAIXADOS, com "não caiu: ..."). Os casos: 1931/32 Nicholson (passou a FC Wien em 1933, RSSSF), 1943/44 Markersdorf (desistiu), 1965/66 Schwechat (fusão com o Austria), 1970/71 WSG Wattens (Spielgemeinschaft com o Wacker Innsbruck, Wikipédia de), 1996/97 FC Linz (fusão com o LASK) e 2019/20 Mattersburg (falência). Quem ficou com a vaga na zona de queda leva "rebaixado em campo, readmitido" (D-18 d; READMITIDOS): 1943/44 Wiener Sport-Club, 1965/66 1. Wiener Neustädter SC e 2019/20 WSG Tirol.
 
 ## 10. Arquivos
 

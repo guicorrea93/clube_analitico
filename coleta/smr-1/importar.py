@@ -43,6 +43,8 @@ import casar_tabela  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import rsssf_smr  # noqa: E402
+import fora_de_campo  # noqa: E402  (W.O. da nota da matriz, item 4 do parecer de 26/12/2026)
+import ordem as ordem_comum  # noqa: E402  (D-247: pontos por jogo, 26/12/2026)
 from datas import data_ogol  # noqa: E402
 from edicoes import (DADOS, GRUPOS, INTERROMPIDA, LIGA_PLAYOFF, OGOL_COM_JOGOS, RAIZ, SERIE_A1, SO_LIGA,  # noqa: E402
                      SO_TABELA_LIGA, TEMPORADAS, TRES_FASES, ano_fim, ano_inicio, nome_oficial, rsssf_nome, rsssf_url,
@@ -167,6 +169,13 @@ PLAYOFF_2O_LUGAR: dict[str, str] = {
 }
 SEM_TRADUCAO: list[tuple] = []
 
+# a trava "pontos fora de ordem" (testar_carga.py; parecer de 26/12/2026): os casos legítimos
+EXCECOES_ORDEM = {
+    ("2018/19", "fase:Segunda fase"): ("a ordem de cada grupo é a da tabela da 2ª fase, que começa do zero; a coluna pontos "
+                                       "é a da temporada toda (1ª e 2ª fases)"),
+    ("2019/20", "fase:Segunda fase"): ("a ordem de cada grupo é a da tabela da 2ª fase no abandono (covid-19), que começa do "
+                                       "zero; a coluna pontos é a da temporada toda (1ª e 2ª fases)"),
+}
 ORDEM_FASES = {"Liga": 0, "Fase regular": 0, "Fase de grupos": 0, "Primeira fase": 0, "Segunda fase": 1,
                "Fase preliminar": 2, "Eliminatória": 3, "Quartas de final": 3, "Semifinal do 5º ao 8º lugar": 4,
                "Disputa do 7º lugar": 5, "Disputa do 5º lugar": 6, "Semifinal": 7, "Disputa do 3º lugar": 8, "Final": 9}
@@ -775,6 +784,11 @@ def jogos_liga(t: str, e: dict, idx: int, W: dict, R: dict, O: list[dict], pts, 
             nomes[w["v"]][f"wikipedia:{w['nv']}"].add(t)
             if w.get("nota"):
                 j["nota_wiki"] = w["nota"]
+                wo = fora_de_campo.ler(w["nota"])   # (item 4 do parecer de 26/12/2026: "awarded to Tre Fiori 3-0")
+                if wo and wo["tipo"] == "awd" and j["especial"] != "awd":
+                    j["especial"] = "awd"
+                    venc = j["m"] if (j["gm"] or 0) > (j["gv"] or 0) else j["v"] if (j["gv"] or 0) > (j["gm"] or 0) else None
+                    j["obs"].append(fora_de_campo.observacao(wo, "nota da matriz da Wikipédia", ex(venc) if venc else None))
         if j["gm"] is None:   # "DA" no ogol (W.O., sem placar): o placar da RSSSF ou da matriz
             alt = fx.get("rs") or fx.get("wiki")
             if alt is None:
@@ -1450,12 +1464,11 @@ def main() -> None:
             ordem_liga = list(next(iter(reg_final["grupos"].values())))
         elif reg_final["fase"] == "Segunda fase":   # o grupo 1 (o do título) acima do grupo 2
             ordem_liga = reg_final["grupos"]["Q1"] + reg_final["grupos"]["Q2"]
-        else:   # os dois grupos: pela pontuação, depois o saldo e os gols (as tabelas dos grupos)
+        else:   # os dois grupos (D-247, 26/12/2026): pelos pontos por jogo, depois o saldo e os gols pró por jogo
             calc = calcular(reg_final["jogos"], pts)
-            pos_g = {c: k for g in reg_final["grupos"].values() for k, c in enumerate(g)}
-            ordem_liga = sorted((c for g in reg_final["grupos"].values() for c in g),
-                                key=lambda c: (pos_g[c], -(calc[c][6] + ajuste.get(c, 0)), -(calc[c][4] - calc[c][5]),
-                                               -calc[c][4], c))
+            linha_ = {c: {"pontos": calc[c][6] + ajuste.get(c, 0), "jogos": calc[c][0], "gols_pro": calc[c][4],
+                          "gols_contra": calc[c][5]} for g in reg_final["grupos"].values() for c in g}
+            ordem_liga = sorted(linha_, key=lambda c: (ordem_comum.chave_d247(linha_[c]), c))
         finais = [j for j in po if j["fase"] == "Final"]
         campeao = vice = None
         nome_c = camp_rs.get(t, (None, None, ""))
@@ -1568,8 +1581,9 @@ def main() -> None:
                        "RSSSF e Wikipédia (o campeão declarado; o grupo 1 da 2ª fase, depois o grupo 2, pela tabela no "
                        "abandono)")
         if len(reg_final["grupos"]) == 2 and reg_final["fase"] == "Fase de grupos":
-            fonte_ordem = fonte_ordem.replace("depois a última fase de liga", "depois os outros pela posição no grupo e, na "
-                                              "mesma posição, pelos pontos, o saldo e os gols")
+            fonte_ordem = fonte_ordem.replace("depois a última fase de liga", "depois os outros pelos pontos por jogo, o "
+                                              "saldo por jogo e os gols pró por jogo (D-247: os grupos têm tamanhos "
+                                              "diferentes)")
         if t in SO_TABELA_LIGA:
             fonte_ordem += "; os números da fase de liga pela tabela publicada (sem os jogos), mais os do play-off"
         for pos, c in enumerate(ordem, 1):

@@ -24,6 +24,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # leitor da Wikipédia do grego, no fim da busca
 sys.path.append(str(AQUI.parent / "cze-1"))   # texto da RSSSF do tcheco
 import clubes_tch as clubes  # noqa: E402
+import epocas  # noqa: E402
 import casar_tabela  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -36,6 +37,27 @@ from wiki_tabela import tabelas as wiki_tabelas  # noqa: E402
 PACOTE = DADOS / "pacote"
 RELATORIO = RAIZ / "docs" / "coleta" / "tch-1.md"
 URL_HIST = "https://www.rsssf.org/tablest/tsjslhist.html"
+# não está na temporada seguinte sem ter caído (D-18, parecer de 26/12/2026: desistência, expulsão e saída política fora
+# da zona de queda não são queda): (ano, clube) -> motivo; vai na observação como "não caiu: ..."
+NAO_REBAIXADOS: dict[tuple, str] = {
+    (1924, "DFC Praga"): "desistiu da liga depois da temporada (RSSSF tsjslhist: \"DFC Praha withdrew from league\")",
+    (1937, "Slovan Bratislava"): "a liga de 1938/39 é a do Protetorado da Boêmia e Morávia, sem os clubes eslovacos (o 1. "
+                                 "ČsŠK Bratislava foi para a liga eslovaca); não caiu em campo: o 5º de 12",
+    (1946, "Kladno"): "expulso da liga depois da temporada (RSSSF tsjslhist: \"Bata Zlin, SK Zidenice & SK Kladno were expelled from league\"); caíram o 12º, o 13º e o 14º",
+    (1946, "Zlín"): "expulso da liga depois da temporada (RSSSF tsjslhist: \"Bata Zlin, SK Zidenice & SK Kladno were expelled from league\"); caíram o 12º, o 13º e o 14º",
+    (1946, "Zbrojovka Brno"): "expulso da liga depois da temporada (RSSSF tsjslhist: \"Bata Zlin, SK Zidenice & SK Kladno were expelled from league\"); caíram o 12º, o 13º e o 14º",
+}
+# nomes de época (D-03, item 6 do parecer de 26/12/2026): {chave: {temporada: nome na tabela da Wikipédia}}, para
+# epocas.epocas() (módulo comum); vão no nomes_fonte como "epoca:<nome>:<faixa>"
+NOME_TABELA: dict[str, dict[str, str]] = defaultdict(dict)
+# nomes da tabela que a regra comum toma por época e não são (a conferência à mão): {exibição: [nomes]}
+EPOCAS_IGNORAR: dict[str, list[str]] = {}
+
+
+def cidades_epoca(c: str) -> list[str]:
+    """A cidade de hoje e as formas dela que a Wikipédia en usa nos nomes ("Sparta Prague" não é nome de época)."""
+    cid = clubes.CLUBES[c][0] if c in clubes.CLUBES else None
+    return [cid] + (["Prague", "Praha"] if cid == "Praga" else [])
 
 # jogos que a matriz da Wikipédia não tem: ano -> [(fase, mandante, visitante, gols, gols, observação)]
 EXTRAS = {1945: [("Final", "Sparta Praga", "Slavia Praga", 4, 2, "final entre os primeiros dos grupos, 1º jogo (RSSSF)"),
@@ -284,6 +306,7 @@ def main() -> None:
             grupo = f"Grupo {'AB'[k]}" if grupos else None
             for x in tb["times"]:
                 nomes[x["clube"]][f"wikipedia:{x['nome']}"].add(a)
+                NOME_TABELA[x["clube"]].setdefault(T, x["nome"])
                 if x["ajuste"]:
                     ajuste[x["clube"]] = x["ajuste"]
             rs = rs_lista[k] if k < len(rs_lista) else None
@@ -398,6 +421,9 @@ def main() -> None:
             fonte_cl = "Wikipédia (ordem oficial)"
         prox = next((b for b in TEMPORADAS if b > a), None)
         rebaixados = set() if prox is None else {c for c in clubes_ano if c not in clubes_de[prox]}
+        for c in sorted(rebaixados & {c_ for (a_, c_) in NAO_REBAIXADOS if a_ == a}):
+            rebaixados.discard(c)
+            ocorr[a].append(f"{c} não está na temporada seguinte, mas não caiu (D-18): {NAO_REBAIXADOS[(a, c)]}")
         campeao = ordem_final[0]
         nome_rs = camp_rs.get(T)
         if a in PROTETORADO:
@@ -416,7 +442,8 @@ def main() -> None:
                 "temporada": T, "posicao": pos, "clube": clubes.exibicao(c), "jogos": j_, "vitorias": v_, "empates": e_,
                 "derrotas": d_, "gols_pro": gp, "gols_contra": gc, "pontos": p + ajuste.get(c, 0), "ajuste_pontos": ajuste.get(c, 0),
                 "situacao": "campeao" if pos == 1 else "rebaixado" if c in rebaixados else None, "fonte": fonte_cl,
-                "observacao": "; ".join(x for x in (obs_num, next((notas_wiki.traduzir(x["nota"] or x["hth"]) for tb in tbs
+                "observacao": "; ".join(x for x in (obs_num, f"não caiu: {NAO_REBAIXADOS[(a, c)]}" if (a, c) in
+                                                    NAO_REBAIXADOS else None, next((notas_wiki.traduzir(x["nota"] or x["hth"]) for tb in tbs
                                                                    for x in tb["times"] if x["clube"] == c and
                                                                    (x["nota"] or x["hth"])), None)) if x) or None})
 
@@ -472,10 +499,15 @@ def main() -> None:
         print(f"{T}: {len(todos)} jogos, {n} clubes, tabelas {conferidas} ok / {divergentes} div, campeão {clubes.exibicao(campeao)}",
               flush=True)
 
+    ordem_t = {temporada(b): i for i, b in enumerate(TEMPORADAS)}
+    EPOCAS = epocas.epocas(NOME_TABELA, exibicao=clubes.exibicao,
+                           cidades=cidades_epoca, ordem=ordem_t.get,
+                           ignorar=EPOCAS_IGNORAR)
     for c, (cidade, pais) in sorted(clubes.CLUBES.items()):
         if c in nomes:
             tab["clubes"].append({"clube": clubes.exibicao(c), "regiao": None, "cidade": cidade, "pais": pais,
-                                  "nomes_fonte": "|".join(f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items()))})
+                                  "nomes_fonte": "|".join([f"{k}:{faixa(v)}" for k, v in sorted(nomes[c].items())]
+                                                          + epocas.nomes_fonte(EPOCAS.get(clubes.exibicao(c), [])))})
     tab["paises"] = [{"codigo": "TCH", "nome": "Tchecoslováquia", "confederacao": "UEFA"},
                      {"codigo": "CZE", "nome": "Tchéquia", "confederacao": "UEFA"},
                      {"codigo": "SVK", "nome": "Eslováquia", "confederacao": "UEFA"},
@@ -518,7 +550,8 @@ def relatorio(linhas, ocorr, tab, criterios) -> None:
         "- Cadastro em `coleta/comum-europa/clubes_tch.py`, pelo alvo do link da Wikipédia (a linhagem através das trocas de "
         "nome da era comunista). Os clubes que também jogaram a liga tcheca têm a mesma chave do `cze-1`; os eslovacos têm o "
         "país de hoje (SVK).",
-        "- Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv`.", "",
+        "- Os nomes de cada fonte, com os anos, estão em `nomes_fonte` do `clubes.csv`.",
+        "- Nomes de época (D-03, item 6 do parecer de 26/12/2026): o nome da tabela da Wikipédia em cada temporada vira `epoca:<nome>:<faixa>` no `nomes_fonte` quando traz palavra nova ou não tem a palavra principal do nome de hoje (regra comum, `coleta/comum-europa/epocas.py`); \"Prague\"/\"Praha\" contam como a cidade de hoje.", "",
         "## O que não deu para coletar", "",
         "- **Datas, rodadas, autores dos gols, cartões, público:** a matriz da Wikipédia não traz; o ogol, a ESPN e o "
         "football-data não têm esta liga.",

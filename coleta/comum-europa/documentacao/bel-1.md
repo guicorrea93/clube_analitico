@@ -207,6 +207,13 @@ Registradas em `coleta/bel-1/importar.py`; cada uma também aparece no relatóri
 - **Ole Martin Aarst:** Ole Martin Årst
 - **Albert De Hert:** Albert Dehert
 
+### Observações na classificação final (`OBS_CLASSIF`)
+
+- **1963/64 · Turnhout:** rebaixado fora de campo: excluído da 1ª divisão por corrupção (terminou em 14º)
+- **2001/02 · RWD Molenbeek:** rebaixado para a 3ª divisão por ficar sem a licença profissional (terminou em 10º)
+- **2001/02 · Eendracht Aalst:** rebaixado; ficou também sem a licença profissional
+- **2001/02 · KSK Beveren:** rebaixado em campo (18º) e readmitido: o RWD Molenbeek e o Eendracht Aalst ficaram sem a licença profissional
+
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
 - **1948/49:** na matriz de resultados da Wikipédia os nomes de KVM e RCM estão cruzados (KVM leva ao Racing Mechelen); pelos códigos (KVM = KV, RCM = Racing, como na tabela do artigo) os jogos fecham com as duas tabelas (MATRIZ_CODIGOS)
@@ -255,6 +262,10 @@ Registradas em `coleta/bel-1/importar.py`; cada uma também aparece no relatóri
 - Jogos de play-off de acesso e rebaixamento contra clubes da 2ª divisão (até 2008/09) ficam de fora; desde 2016/17 os clubes da 2ª divisão no play-off europeu entram nos jogos, mas não na classificação final.
 - Artilheiros só desde 1945/46 (lista da RSSSF).
 - Hora local de Bruxelas (PE-T1): a da ESPN e a do football-data, na ordem da PE-57. Onde as duas faltam, entra a hora do ogol (PE-55), só nas temporadas em que ela bate com outra fonte em 95% ou mais: 1988/89, 1989/90, 1997/98, 1998/99 e 2005/06, conferidas com o calendário do transfermarkt, e os jogos de play-off de 2009/10 em diante, conferidos com a ESPN e o football-data da mesma temporada. Em 2004/05 o ogol bate com o transfermarkt só em 94,3%, e por isso a hora do ogol entra jogo a jogo, só nos 263 jogos em que o transfermarkt dá a mesma hora (PE-63, decisão do Guilherme de 26/12/2026). Os outros 41 ficam sem hora (16 com outra hora no transfermarkt e 25 sem a hora dele). Não há hora antes de 1988/89, de 1990/91 a 1996/97 e de 1999/00 a 2003/04. Em 1994/95 o ogol dá 1 hora a menos que o transfermarkt. Os play-offs de 2012/13 e 2015/16 e os jogos que faltam de 2007/08 também ficam sem hora, porque o ogol erra 1 hora em parte dessas temporadas.
+
+**Com o agente de revisão:** decisões da coleta que ele confere.
+
+- Parecer de 26/12/2026: no play-off do título de 2010/11, o Standard sai com 25 pontos de partida e 51 no fim, empatado com o Genk (RSSSF belg2011: 51 [25]). A Wikipédia escreve 24,5 e o leitor lia 0; antes ele tinha 26 pontos. O Standard segue em 2º: o meio ponto do arredondamento sai no desempate (PONTO_PARTIDA). Item 1, observações: Turnhout 1963/64 (excluído por corrupção), RWD Molenbeek 2001/02 (10º, rebaixado sem a licença profissional), Eendracht Aalst 2001/02 (também sem licença) e KSK Beveren 2001/02 (rebaixado em campo e readmitido).
 
 ## 10. Arquivos
 

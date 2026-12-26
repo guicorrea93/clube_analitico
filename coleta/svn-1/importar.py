@@ -100,6 +100,12 @@ NAO_REBAIXADOS: dict[tuple, str] = {
     ("2004/05", "Olimpija Ljubljana (1945)"): _DISSOLVIDO_05,
     ("2025/26", "Domžale"): ("desistiu depois de 18 rodadas por insolvência e foi dissolvido (Wikipédia: \"withdrew from the "
                              "league after 18 rounds due to financial insolvency\")"),
+    # item 1 do parecer da revisão de 26/12/2026 (D-18: só a zona de queda e o play-off perdido são rebaixamento): saídas
+    # da liga fora da zona, por licença negada, desistência, dissolução ou fusão, e as sem motivo nas fontes
+    ("1993/94", "Svoboda Ljubljana"): "saiu da liga fora da zona de queda (as fontes não dão o motivo); a zona eram os 2 últimos (Wikipédia: \"relegated: Krka, Slovan\"; RSSSF, slov94.html)",
+    ("2003/04", "Šmartno ob Paki"): "rebaixado administrativamente à 2ª divisão por razões financeiras, fora da zona (Wikipédia, grupo de rebaixamento: \"Šmartno were administratively relegated to the Second League due to financial reasons\")",
+    ("2016/17", "Koper"): "licença negada para 2017/18, 6º colocado (RSSSF, slov2017.html: \"Denied License\")",
+    ("2023/24", "Rogaška"): "licença negada para 2024/25, 8º colocado (RSSSF, slov2024.html: \"Denied License\")",
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia (a seguinte só veio dois anos depois)
@@ -516,12 +522,13 @@ APELIDOS_D228 = {"ajdovscina": "Primorje Ajdovscina", "ruse": "Pohorje", "m sobo
 
 
 def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
-    """D-228 (regra comum do Guilherme, 25/12/2026; intervalos.py): o jogo sob intervalo de datas nas rodadas da RSSSF
-    ("Round 7 [Sep 18,19]", "Round 9 [Oct 2-4]", "[Nov 14,15]") fica sem data, com "data entre 18 e 19/09 (a página dá
-    só o intervalo)", a não ser que outra fonte dê o dia de cada jogo. A data aqui é a do ogol, e em todos os intervalos
-    (1997/98 a 2001/02) ele põe os jogos do intervalo num dia só, o da rodada (o transfermarkt também, às vezes no outro
-    dia do intervalo): esses jogos ficam sem data, como no cze-1. Nas rodadas em que a página dá o dia de cada jogo, o
-    ogol quase sempre bate com ela (451 de 475 jogos casados de 1997/98 a 2001/02)."""
+    """D-228, D-245 e D-246 (regras comuns do Guilherme, 25 e 26/12/2026; intervalos.py): o jogo sob intervalo de datas
+    nas rodadas da RSSSF ("Round 7 [Sep 18,19]", "Round 9 [Oct 2-4]", "[Nov 14,15]") fica sem data, com "data entre 18 e
+    19/09 (a página dá só o intervalo)", a não ser que outra fonte dê o dia do jogo. A data aqui é a do ogol, que em todos
+    os intervalos (1997/98 a 2001/02) põe os jogos do intervalo num dia só, o da rodada: até 25/12 (PE-58) esses jogos
+    ficavam sem data; pela D-245 (26/12/2026) fica o dia do ogol, com "data entre 18 e 19/09 (a página dá só o intervalo;
+    dia do ogol)". Nas rodadas em que a página dá o dia de cada jogo, o ogol quase sempre bate com ela (451 de 475 jogos
+    casados de 1997/98 a 2001/02)."""
     pg = pagina_rsssf(t)
     if not pg:
         return
@@ -532,12 +539,12 @@ def d228(t: str, jogos: list[dict], ocorr: list[str]) -> None:
     N_D228.update(n)
     if n["sob intervalo"]:
         ocorr.append(f"{n['sob intervalo']} jogos sob intervalo de datas na RSSSF (\"Round 7 [Sep 18,19]\", D-228): "
-                     f"{n['sem data']} ficam sem data, com \"data entre ...\""
-                     + (f" ({n['sem data (o ogol põe a rodada num dia só)']} porque o ogol põe todos os jogos do intervalo "
-                        f"num dia só, o da rodada)" if n["sem data (o ogol põe a rodada num dia só)"] else "")
-                     + (f"; {n['data exata de outra fonte']} ficam com a data do ogol"
-                        + (f" ({n['fora do intervalo']} fora dele)" if n["fora do intervalo"] else "")
-                        if n["data exata de outra fonte"] else ""))
+                     + (f"{n['sem data']} ficam sem data, com \"data entre ...\"; " if n["sem data"] else "")
+                     + f"{n['D-245']} ficam com o dia do ogol, com \"data entre ... (a página dá só o intervalo; dia do "
+                       f"ogol)\" (D-245)"
+                     + (f"; {n['fora do intervalo']} com a data do ogol fora do intervalo" if n["fora do intervalo"] else ""))
+    if n["D-246"] or n["dia incerto, sem data (clube com 2 jogos no dia)"]:
+        ocorr.append(f"{n['D-246']} jogos com o dia incerto da página (\"[Sep 20?]\"), com \"data incerta\" (D-246)")
     for x in sem_par:
         ocorr.append(f"D-228: jogo da RSSSF sob intervalo sem par no pacote — {x}")
 
@@ -2077,7 +2084,8 @@ def main() -> None:
         d228(t, jogos, ocorr[t])
 
         # ---- partidas, gols e cartões
-        if era_ogol or all(j["data"] for j in jogos):
+        # (o dia incerto da D-246, "_dia_incerto", não muda a ordem nem os ids: o jogo ordena como sem data)
+        if era_ogol or all(j["data"] and not j.get("_dia_incerto") for j in jogos):
             jogos.sort(key=lambda j: (j.get("_data_ord") or j["data"] or "9999", j["rodada"] or 0,
                                       ORDEM_FASES.get(j["fase"], 50), j["m"]))
         else:
@@ -2286,10 +2294,11 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "2ª divisão e 2026/27.", "",
         f"**Total:** {jogos} jogos ({com_data} com data, {com_hora} com a hora local), {gols} gols, {len(tab['clubes'])} clubes. Sem a ESPN e sem o "
         "football-data (não têm a liga eslovena): sem autores dos gols nem cartões.", "",
-        f"**Intervalo de datas (D-228, 25/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas nas rodadas "
-        "da RSSSF (1997/98 a 2001/02: \"Round 7 [Sep 18,19]\", \"Round 9 [Oct 2-4]\"). O ogol põe os jogos de cada "
-        f"intervalo num dia só, o da rodada, e não o de cada jogo: {N_D228['sem data']} ficam sem data, com \"data entre "
-        "... (a página dá só o intervalo)\" na observação, que diz também o dia que o ogol dá.", "",
+        f"**Intervalo de datas (D-228 e D-245, 25 e 26/12/2026):** {N_D228['sob intervalo']} jogos sob intervalo de datas "
+        "nas rodadas da RSSSF (1997/98 a 2001/02: \"Round 7 [Sep 18,19]\", \"Round 9 [Oct 2-4]\"). O ogol põe os jogos de "
+        "cada intervalo num dia só, o da rodada; pela D-245 (26/12/2026, no lugar da PE-58 de 25/12) fica o dia do ogol, "
+        f"com \"data entre ... (a página dá só o intervalo; dia do ogol)\" na observação: {N_D228['D-245']} jogos"
+        + (f"; {N_D228['sem data']} sem data" if N_D228["sem data"] else "") + ".", "",
         "**Fontes:**",
         "- ogol (zerozero, \"liga-eslovena\"): base dos jogos, com data, hora (no horário de Brasília; no pacote, a hora local da Eslovênia) e rodada; calendários em "
         "`data/cache/ogol-svn-1/`;",

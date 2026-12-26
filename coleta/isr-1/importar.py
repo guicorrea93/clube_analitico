@@ -27,6 +27,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia, no fim da busca
 import clubes_isr as clubes  # noqa: E402
 import casar_tabela  # noqa: E402
+import fora_de_campo  # noqa: E402
 import fuso  # noqa: E402
 import notas_wiki  # noqa: E402
 import wiki_gre  # noqa: E402
@@ -115,7 +116,15 @@ NAO_REBAIXADOS: dict[tuple, str] = {
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 # temporadas em que "rebaixado" é a marca da Wikipédia (a seguinte só veio dois anos depois)
 REBAIXADOS_PELA_MARCA: set = set()
-PUBLICADOS_CONFIRMADOS: dict[str, tuple[set, str]] = {}
+# os números publicados no lugar dos da matriz, quando as duas tabelas concordam nos jogos, vitórias, empates, derrotas e
+# pontos (os gols divergem entre elas): temporada -> (clubes, a prova). 1955/56 (item 2 do parecer da revisão de
+# 26/12/2026, a trava "pontos fora de ordem"): a matriz dá ao Beitar Tel Aviv 9-0-13 e 18 pontos, que o punham em 7º com
+# menos pontos que o Maccabi Netanya (20); a Wikipédia e a RSSSF dão 10-0-12 e 20 pontos (41-48 na Wikipédia, 42-44 na
+# RSSSF) e o põem em 7º, à frente do Netanya pelo saldo
+PUBLICADOS_CONFIRMADOS: dict[str, tuple[set, str]] = {
+    "1955/56": ({"Beitar Tel Aviv"}, "a Wikipédia e a RSSSF dão 10-0-12 e 20 pontos; os gols, 41-48, são os da Wikipédia, "
+                                     "a ordem oficial (a RSSSF dá 42-44)"),
+}
 PONTOS_OFICIAIS: dict[tuple, tuple[int, str]] = {}
 JOGOS_SEM_PONTOS: dict[str, list[tuple[str, str, str]]] = {}
 PENALTI_VENCEDOR: dict[tuple, tuple[str, str]] = {}
@@ -124,6 +133,12 @@ DIVERGENCIAS: dict[str, str] = {}
 ARTILHEIRO_CERTO: dict[str, list[tuple[str, str, int]]] = {}
 ARTILHEIRO_DIVERGE: dict[str, str] = {}
 POSICAO_OFICIAL: dict[str, dict[str, tuple[int, str]]] = {}
+# exceções da trava "pontos fora de ordem" (ordem.py, testar_carga.py; item 2 do parecer da revisão de 26/12/2026)
+EXCECOES_ORDEM = {
+    ("2000/01", 6): "a liga se divide depois da 33ª rodada: os 6 de cima e os 6 de baixo jogam entre si as rodadas 34 a 38 "
+                    "(RSSSF, isra01.html: \"The 6 best teams after 33 rounds will play in the upper group\"); o Hapoel Petah "
+                    "Tikva, 6º com 46 pontos, fica acima do Maccabi Netanya (49) e do Maccabi Petah Tikva (47), do grupo de baixo",
+}
 EXPLICACOES: dict[str, list[str]] = {}
 # derrota para os dois: temporada -> [(mandante, visitante, fase, motivo)]
 DERROTA_DOIS: dict[str, list[tuple]] = {}
@@ -897,6 +912,35 @@ RETIRADO_WO: dict[str, str] = {}
 FORA_DE_CAMPO = re.compile(r"(?i)rated with|awarded|walk ?over|forfeit|technical|not (?:to )?conduct|interrupted|abandon|expell?ed|"
                            r"fail(?:ed|ing)? to appear|did not (?:travel|appear|arrive)|would not travel|refused")
 
+
+# Item 4 do parecer da revisão de 26/12/2026 (fora_de_campo.py): o jogo cuja nota (da matriz da Wikipédia ou da RSSSF) diz
+# que o resultado foi dado fora de campo ("Match awarded.", "walkover", "rated 0–3 for the opponents", "awarded to X") e
+# que ficava sem a marca "awd" (o caminho em que a matriz é a base dos jogos, ou em que o ogol leva a nota da matriz, não
+# passava pelo FORA_DE_CAMPO). Fica "awd", com o placar que já está (o da matriz, que as tabelas contam), e o texto padrão
+# "W.O.: vitória dada ao X (nota da matriz da Wikipédia); em campo 1-1" antes da nota. id da partida -> por que a nota
+# do jogo não é W.O. dele (fica como está)
+WO_NAO_E: dict[str, str] = {}
+_NOTA_WO = re.compile(r"(nota da matriz da Wikipédia|nota da RSSSF|RSSSF): (.*?)(?=; (?:nota da |RSSSF: |data |W\.O\.|jogo )|$)")
+
+
+def wo_pela_nota(obs: str | None, j: dict) -> str | None:
+    """A observação nova (com o "W.O.: vitória dada ao ..." na frente) do jogo sem marca cuja nota é de W.O.; None se a
+    nota não é de W.O. (fora_de_campo.ler) ou se o placar não tem vencedor."""
+    if j["gm"] is None or j["gm"] == j["gv"]:
+        return None
+    for m_ in _NOTA_WO.finditer(obs or ""):
+        r = fora_de_campo.ler(m_.group(2))
+        if not r or r["tipo"] != "awd":
+            continue
+        campo = r["placar_campo"]
+        if not campo and r["placar_oficial"] and r["placar_oficial"] != (j["gm"], j["gv"]) and                 re.search(r"(?i)score of|by the result|abandon", m_.group(2)):
+            campo = r["placar_oficial"]   # ("abandoned ... with a score of 0–1": o placar de campo)
+        fonte = "nota da matriz da Wikipédia" if m_.group(1).endswith("Wikipédia") else "nota da RSSSF"
+        venc = j["m"] if j["gm"] > j["gv"] else j["v"]
+        return "; ".join([fora_de_campo.observacao({**r, "placar_campo": campo}, fonte, clubes.exibicao(venc)), obs])
+    return None
+
+WO_NOTA: Counter = Counter()   # (a conta por temporada, para o relatório)
 
 def wo_pendente(v: dict, fase: str, grupo) -> dict:
     """Jogo da matriz com a célula "–" e a nota de resultado dado fora de campo: sem placar até resolver_wo."""
@@ -2082,6 +2126,11 @@ def main() -> None:
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            if not j["especial"] and pid not in WO_NAO_E:   # item 4 do parecer de 26/12/2026: W.O. pela nota (fora_de_campo)
+                obs_wo = wo_pela_nota(obs, j)
+                if obs_wo:
+                    j["especial"], obs = "awd", obs_wo
+                    WO_NOTA[t] += 1
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)
@@ -2268,6 +2317,10 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         f"sem isso, a ESPN, depois o football-data (que não tem a liga), depois o ogol. A ESPN e o ogol dão horas "
         f"diferentes em {sum(len(v) for v in HORA_DIVERGE.values())} jogos (fica a da ESPN; lista nas ocorrências da "
         f"temporada). A hora desconhecida do ogol e a hora local antes das 08:00 não entram.", "",
+        *([f"**W.O. pela nota (item 4 do parecer de 26/12/2026, fora_de_campo.py):** {sum(WO_NOTA.values())} jogos cuja "
+            "nota (da matriz da Wikipédia ou da RSSSF) diz que o resultado foi dado fora de campo ganham a marca \"awd\", "
+            "com \"W.O.: vitória dada ao ...\" na observação (o placar fica o da matriz, que as tabelas contam): "
+            + ", ".join(f"{t_} {n_}" for t_, n_ in sorted(WO_NOTA.items())) + ".", ""] if WO_NOTA else []),
         "**Fontes:**",
         "- ogol (zerozero, \"liga-israelita\"): base dos jogos desde 1985/86, com data, hora (no horário de Brasília; no pacote, a hora local de Israel) e rodada (as edições de antes "
         "vêm vazias); calendários em `data/cache/ogol-isr-1/`;",

@@ -74,6 +74,12 @@ ACRESCIMOS: dict[tuple, tuple] = {
                                   "16/01/2016"),
 }
 
+# trava "pontos fora de ordem" do testar_carga (ordem.py, parecer de 26/12/2026): casos legítimos. Lido com ast, sem
+# executar o importador; tem de ficar um dicionário literal.
+EXCECOES_ORDEM = {
+    ("*", 6): "split da Premiership (desde 2000/01): depois da 33ª rodada a tabela se divide em dois grupos de 6 e os "
+              "do grupo de baixo não passam os de cima, mesmo com mais pontos",
+}
 # até 1920/21 não havia rebaixamento: os últimos pediam reeleição à liga (desde 1921/22, acesso e rebaixamento automáticos)
 SEM_REBAIXAMENTO = set(range(1890, 1921))
 # clube que não está na temporada seguinte sem ter sido rebaixado: (ano, clube) -> motivo

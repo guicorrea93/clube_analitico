@@ -7,7 +7,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1993,3,Grupo de rebaixamento,grupos,1,pontos_corridos,"pontos, saldo de gols, gols marcados"
 1994,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
 1995,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
-1996,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"
+1996,1,Liga,liga,,pontos_corridos,"pontos, número de vitórias, saldo de gols"
 1997,1,Liga,liga,,pontos_corridos,"pontos, confronto direto, saldo de gols"
 1997,2,Desempate,mata_mata,,jogo_unico,"jogo único; empate, jogo extra"
 1998,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols marcados"

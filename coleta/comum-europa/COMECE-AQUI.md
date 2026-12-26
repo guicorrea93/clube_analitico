@@ -4,7 +4,7 @@ Para o agente de coleta Europa (agente 3) que for continuar este trabalho. Leia 
 `docs/agentes-internacionais-COMECE-AQUI.md`, que traz o formato do pacote, as pastas de cada agente e as regras de
 identidade dos clubes. Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 25/12/2026.
+Última atualização: 26/12/2026.
 
 **Documentação completa:** `coleta/comum-europa/documentacao/`. Tem o índice (`README.md`) e uma ficha por liga, com:
 - tudo o que o pacote tem;
@@ -807,6 +807,14 @@ Correções em lote ficam em `data/coleta/<slug>/correcoes/` (datas, jogos a tav
    (PE-58 a PE-64) e as ligas prontas para a 1ª revisão estão na seção 3b de `docs/coleta/pendencias-europa.md`; o
    recado, no fim de `docs/coleta/pedidos-europa.md`.
 
+   **Parecer da revisão de 26/12/2026 (1ª revisão das 9 da ex-URSS, D-230 a D-247):** feito primeiro o código comum (seção
+   "Código comum de 26/12/2026", abaixo), depois os altos e as decisões das 9 e os itens comuns em todas as 58 ligas. A
+   D-245 revê a PE-58: o dia de uma fonte independente dentro do intervalo fica, com a nota "data entre ... (a página dá
+   só o intervalo; dia do ogol)" (cze-1 428, svn-1 328, alb-1 72, den-1 60, bih-1 20). A D-230 é a regra da Europa:
+   clube refundado é outro clube, com chave nova (ex.: "Rotor Volgograd (2016)", "Karpaty Lviv (2020)"); a exceção é a
+   D-235 (Pyunik). O que foi feito, os ids e o que espera o Guilherme estão na seção 3c de
+   `docs/coleta/pendencias-europa.md`; o recado, no fim de `docs/coleta/pedidos-europa.md`.
+
    **Correções do plano (seção 3 e regras da seção 2.2), feitas em 25/11/2026:**
    - colunas `pontos_empate` e `pontos_derrota` preenchidas no 3-2-1 da Grécia (até 1972/73 e na era antiga) e da Turquia
      antiga;
@@ -877,6 +885,29 @@ Passos de uma liga:
 6. Testar a carga e escrever o recado em `pedidos-europa.md`.
 7. Pôr a liga em `LIGAS` e `PENDENCIAS` no `documentar.py`, rodá-lo e atualizar este arquivo.
 8. Pedir o ok do commit. A documentação vai no mesmo commit da liga.
+
+## 4a. Código comum de 26/12/2026
+
+Novos em `coleta/comum-europa/` (o detalhe e os exemplos estão na docstring de cada um):
+- `ordem.py`: a trava "pontos fora de ordem" (`fora_de_ordem`), a ordem oficial pela dupla de fontes que concorda
+  (`ordem_oficial(en, rsssf, ru)`) e a D-247 (`chave_d247`, `ordenar_d247`: pontos por jogo, saldo por jogo, gols pró
+  por jogo). Exceções legítimas no `importar.py` da liga, num dicionário LITERAL `EXCECOES_ORDEM` (lido com ast):
+  `{("2006", "Clube de cima", "Clube de baixo"): "motivo", ("*", 6): "split depois do 6º", ("2010/11",
+  "fase:Play-off europeu"): "..."}`;
+- `fora_de_campo.py`: W.O., derrota para os dois e anulado pela nota da matriz ou da RSSSF (`ler`) e pela célula
+  (`celula`: "[[Walkover|0–3]]", "+:–", "-:-"), com a observação padrão (`observacao`). Use em todo caminho em que um
+  jogo leva nota;
+- `intervalos.py`: D-228, D-245 e D-246 (`ler` o colchete, `decidir` a data e a nota, `nota_d228/245/246`). Padronize por
+  ele as cópias locais (svn, bih, kvx, alb, and, smr, srb, swe, hun, cro, cze, wal, nir, fro);
+- `epocas.py`: nomes de época (D-03) pelos nomes de cada temporada (`epocas`, `nomes_fonte`); confira a lista e tire os
+  falsos com `ignorar`;
+- `artilheiros_rsssf.py`: leitor das listas de artilheiros da RSSSF (parênteses, 2 espaços, a coluna do clube);
+- `wiki_ru.py`: tabela, matriz e "Изменения" da Wikipédia ru, a 3ª fonte da ex-URSS (nunca sozinha).
+
+Ampliados: `rebaixados.py` (`notas_rsssf`, `mudancas_wiki`, `situacao_queda`: só a zona é queda, D-18), `datas.py`
+(`data_por_fontes`: 2 fontes contra o ogol; `corrigir_par`: troca o mando antes do placar), `transfermarkt.py`
+(`votar_nomes`, `casar`) e `testar_carga.py` (roda a trava: AVISO; com `--estrito`, ERRO). As 9 da ex-URSS e as ligas
+consertadas em 26/12 fecham com `--estrito`; ainda dão AVISO alb-1 (13 casos sem 3ª fonte, decisão do Guilherme).
 
 ## 5. Teste de carga
 
@@ -1178,6 +1209,21 @@ antigas, o ogol pode trazer a hora local sem converter (Portugal 1935-1954, Fran
   Kreuztabelle alemã pode ter os placares certos; só vale se somar as tabelas finais.
 - **Módulos de mesmo nome:** duas ligas com um módulo próprio de mesmo nome (artilheiros_fontes.py no and-1 e no fin-1)
   quebravam o `documentar.py`; ele agora limpa todo módulo carregado da pasta de uma liga.
+
+**Armadilhas de 26/12/2026:**
+- **Saiu da liga não é rebaixado:** só a zona de queda (e a barragem perdida) é rebaixamento; quem saiu por falência,
+  expulsão, licença ou desistência fora da zona fica "não caiu: <motivo>" (`rebaixados.situacao_queda`).
+- **Ordem com pontos iguais:** a trava não pega; só a `ordem_oficial` com a RSSSF e a ru resolve (URS1-003, KAZ1-001).
+- **Wikipédia ru:** a matriz de turno único pode vir só com o triângulo de cima (geo-1 1991), e então a linha não é o
+  mandante; as páginas do Azerbaijão não têm "Изменения" (as saídas estão em "Детали чемпионата") e usam "ЗГ"/"ПГ" e
+  `{{нп5|...}}`. A ru pode copiar a RSSSF: duas que nunca discordam podem valer como uma (GEO1-003).
+- **transfermarkt:** o `saison_id` muda de regra por país e por época (kaz-1 ano − 1; blr-1 1991 = 1992, 1994 = outono de
+  1995; arm-1 2007 e 2008 deslocados). O `calendario()` não devolve a rodada; no par com o mesmo placar duas vezes, o
+  `casar()` dá "ambíguo" (desempate pela rodada ou pela data do ogol, como no aze-1 e no geo-1).
+- **Ano da data da RSSSF:** "julho em diante = ano de início" falha na temporada que começa em maio ou junho (aze-1
+  2003/04, mda-1 2025/26) e na de ano civil (RUS1-005); tire o ano da sequência da página.
+- **Siglas parecidas em `epocas.py`:** "CDKA" e "CSKA" passam como a mesma palavra; force à mão (urs-1
+  `EPOCAS_FORCAR`). Prefixos da RDA e dos Bálcãs (BSG, RNK, PSFC...) viram falso nome de época: tire com `ignorar`.
 
 ## 7. Decisões do Guilherme já tomadas
 

@@ -2473,7 +2473,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,1,SO Montpellier,8,2,1,1,0,0,3,2,meio
 1948/49,1,Stade Français,9,1,1,0,1,0,1,1,meio
 1948/49,1,Nice,10,1,1,0,1,0,1,1,meio
-1948/49,1,Saint-Étienne,11,0,1,0,0,1,2,3,rebaixamento
+1948/49,1,Saint-Étienne,11,0,1,0,0,1,2,3,meio
 1948/49,1,CO Roubaix-Tourcoing,12,0,1,0,0,1,2,3,meio
 1948/49,1,FC Nancy (1935),13,0,1,0,0,1,2,4,meio
 1948/49,1,Racing Paris,14,0,1,0,0,1,1,2,meio
@@ -2491,7 +2491,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,2,Rennes,8,2,2,1,0,1,7,3,meio
 1948/49,2,Stade Français,9,2,2,0,2,0,3,3,meio
 1948/49,2,Cannes,10,2,2,1,0,1,2,2,meio
-1948/49,2,Strasbourg,11,2,2,1,0,1,4,5,rebaixamento
+1948/49,2,Strasbourg,11,2,2,1,0,1,4,5,meio
 1948/49,2,FC Nancy (1935),12,2,2,1,0,1,3,4,meio
 1948/49,2,SO Montpellier,13,2,2,1,0,1,3,6,meio
 1948/49,2,Toulouse FC (1937),14,2,2,1,0,1,2,4,meio
@@ -2509,7 +2509,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,3,Rennes,8,3,3,1,1,1,8,4,meio
 1948/49,3,Stade Français,9,3,3,0,3,0,5,5,meio
 1948/49,3,Reims,10,3,3,1,1,1,8,9,meio
-1948/49,3,Strasbourg,11,3,3,1,1,1,5,6,rebaixamento
+1948/49,3,Strasbourg,11,3,3,1,1,1,5,6,meio
 1948/49,3,CO Roubaix-Tourcoing,12,2,3,1,0,2,7,9,meio
 1948/49,3,Toulouse FC (1937),13,2,3,1,0,2,3,6,meio
 1948/49,3,SO Montpellier,14,2,3,1,0,2,3,7,meio
@@ -2527,7 +2527,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,4,Reims,8,5,4,2,1,1,13,12,meio
 1948/49,4,Rennes,9,4,4,1,2,1,9,5,meio
 1948/49,4,FC Nancy (1935),10,4,4,2,0,2,5,7,meio
-1948/49,4,SO Montpellier,11,4,4,2,0,2,5,8,rebaixamento
+1948/49,4,SO Montpellier,11,4,4,2,0,2,5,8,meio
 1948/49,4,CO Roubaix-Tourcoing,12,3,4,1,1,2,9,11,meio
 1948/49,4,Stade Français,13,3,4,0,3,1,8,10,meio
 1948/49,4,Metz,14,3,4,1,1,2,6,12,meio
@@ -2545,7 +2545,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,5,Sète,8,6,5,2,2,1,6,4,meio
 1948/49,5,Racing Paris,9,6,5,2,2,1,15,11,meio
 1948/49,5,CO Roubaix-Tourcoing,10,5,5,2,1,2,11,12,meio
-1948/49,5,FC Nancy (1935),11,4,5,2,0,3,6,9,rebaixamento
+1948/49,5,FC Nancy (1935),11,4,5,2,0,3,6,9,meio
 1948/49,5,SO Montpellier,12,4,5,2,0,3,5,11,meio
 1948/49,5,Stade Français,13,3,5,0,3,2,9,12,meio
 1948/49,5,Colmar,14,3,5,0,3,2,12,18,meio
@@ -2563,7 +2563,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,6,Nice,8,7,6,3,1,2,11,12,meio
 1948/49,6,Strasbourg,9,7,6,3,1,2,9,10,meio
 1948/49,6,CO Roubaix-Tourcoing,10,5,6,2,1,3,12,15,meio
-1948/49,6,Colmar,11,5,6,1,3,2,14,19,rebaixamento
+1948/49,6,Colmar,11,5,6,1,3,2,14,19,meio
 1948/49,6,Saint-Étienne,12,5,6,2,1,3,11,15,meio
 1948/49,6,Metz,13,5,6,2,1,3,13,20,meio
 1948/49,6,FC Nancy (1935),14,4,6,2,0,4,7,11,meio
@@ -2581,7 +2581,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,7,Sochaux,8,7,7,3,1,3,14,10,meio
 1948/49,7,CO Roubaix-Tourcoing,9,7,7,3,1,3,17,16,meio
 1948/49,7,Colmar,10,7,7,2,3,2,17,19,meio
-1948/49,7,Strasbourg,11,7,7,3,1,3,10,12,rebaixamento
+1948/49,7,Strasbourg,11,7,7,3,1,3,10,12,meio
 1948/49,7,Saint-Étienne,12,7,7,3,1,3,13,16,meio
 1948/49,7,Metz,13,7,7,3,1,3,16,21,meio
 1948/49,7,Toulouse FC (1937),14,5,7,2,1,4,8,13,meio
@@ -2599,7 +2599,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,8,Colmar,8,9,8,3,3,2,22,20,meio
 1948/49,8,Sochaux,9,8,8,3,2,3,16,12,meio
 1948/49,8,Nice,10,8,8,3,2,3,13,15,meio
-1948/49,8,Saint-Étienne,11,8,8,3,2,3,15,18,rebaixamento
+1948/49,8,Saint-Étienne,11,8,8,3,2,3,15,18,meio
 1948/49,8,Toulouse FC (1937),12,7,8,3,1,4,12,14,meio
 1948/49,8,Metz,13,7,8,3,1,4,17,26,meio
 1948/49,8,Strasbourg,14,7,8,3,1,4,10,18,meio
@@ -2617,7 +2617,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,9,CO Roubaix-Tourcoing,8,10,9,4,2,3,19,17,meio
 1948/49,9,Nice,9,10,9,4,2,3,16,15,meio
 1948/49,9,Saint-Étienne,10,10,9,4,2,3,19,19,meio
-1948/49,9,Colmar,11,9,9,3,3,3,22,22,rebaixamento
+1948/49,9,Colmar,11,9,9,3,3,3,22,22,meio
 1948/49,9,Metz,12,9,9,4,1,4,19,27,meio
 1948/49,9,Strasbourg,13,8,9,3,2,4,11,19,meio
 1948/49,9,Toulouse FC (1937),14,7,9,3,1,5,13,16,meio
@@ -2635,7 +2635,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,10,Saint-Étienne,8,12,10,5,2,3,22,20,meio
 1948/49,10,CO Roubaix-Tourcoing,9,11,10,4,3,3,21,19,meio
 1948/49,10,Sète,10,11,10,4,3,3,12,12,meio
-1948/49,10,Colmar,11,10,10,3,4,3,23,23,rebaixamento
+1948/49,10,Colmar,11,10,10,3,4,3,23,23,meio
 1948/49,10,Metz,12,10,10,4,2,4,21,29,meio
 1948/49,10,SO Montpellier,13,8,10,3,2,5,15,22,meio
 1948/49,10,Strasbourg,14,8,10,3,2,5,11,21,meio
@@ -2653,7 +2653,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,11,Nice,8,12,11,5,2,4,20,18,meio
 1948/49,11,Colmar,9,12,11,4,4,3,27,26,meio
 1948/49,11,CO Roubaix-Tourcoing,10,11,11,4,3,4,21,21,meio
-1948/49,11,Sète,11,11,11,4,3,4,15,16,rebaixamento
+1948/49,11,Sète,11,11,11,4,3,4,15,16,meio
 1948/49,11,Metz,12,10,11,4,2,5,22,31,meio
 1948/49,11,Toulouse FC (1937),13,9,11,4,1,6,15,20,meio
 1948/49,11,SO Montpellier,14,8,11,3,2,6,15,25,meio
@@ -2671,7 +2671,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,12,Sète,8,13,12,5,3,4,16,16,meio
 1948/49,12,Sochaux,9,12,12,5,2,5,26,20,meio
 1948/49,12,Colmar,10,12,12,4,4,4,27,28,meio
-1948/49,12,Metz,11,12,12,5,2,5,24,32,rebaixamento
+1948/49,12,Metz,11,12,12,5,2,5,24,32,meio
 1948/49,12,CO Roubaix-Tourcoing,12,11,12,4,3,5,21,22,meio
 1948/49,12,Toulouse FC (1937),13,11,12,5,1,6,20,21,meio
 1948/49,12,SO Montpellier,14,8,12,3,2,7,15,28,meio
@@ -2689,7 +2689,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,13,Sochaux,8,14,13,6,2,5,29,21,meio
 1948/49,13,Colmar,9,14,13,5,4,4,29,28,meio
 1948/49,13,Sète,10,13,13,5,3,5,17,21,meio
-1948/49,13,CO Roubaix-Tourcoing,11,12,13,4,4,5,23,24,rebaixamento
+1948/49,13,CO Roubaix-Tourcoing,11,12,13,4,4,5,23,24,meio
 1948/49,13,Metz,12,12,13,5,2,6,25,34,meio
 1948/49,13,Toulouse FC (1937),13,11,13,5,1,7,20,23,meio
 1948/49,13,SO Montpellier,14,10,13,4,2,7,17,29,meio
@@ -2707,7 +2707,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,14,Sochaux,8,15,14,6,3,5,30,22,meio
 1948/49,14,Colmar,9,14,14,5,4,5,29,30,meio
 1948/49,14,Sète,10,14,14,5,4,5,17,21,meio
-1948/49,14,Toulouse FC (1937),11,13,14,6,1,7,24,24,rebaixamento
+1948/49,14,Toulouse FC (1937),11,13,14,6,1,7,24,24,meio
 1948/49,14,CO Roubaix-Tourcoing,12,13,14,4,5,5,24,25,meio
 1948/49,14,Metz,13,12,14,5,2,7,26,38,meio
 1948/49,14,Strasbourg,14,12,14,5,2,7,16,29,meio
@@ -2725,7 +2725,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,15,Saint-Étienne,8,17,15,6,5,4,32,30,meio
 1948/49,15,Colmar,9,16,15,6,4,5,31,31,meio
 1948/49,15,Sète,10,14,15,5,4,6,17,28,meio
-1948/49,15,Toulouse FC (1937),11,13,15,6,1,8,25,26,rebaixamento
+1948/49,15,Toulouse FC (1937),11,13,15,6,1,8,25,26,meio
 1948/49,15,CO Roubaix-Tourcoing,12,13,15,4,5,6,25,29,meio
 1948/49,15,SO Montpellier,13,12,15,5,2,8,22,34,meio
 1948/49,15,Metz,14,12,15,5,2,8,27,42,meio
@@ -2743,7 +2743,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,16,Sochaux,8,17,16,7,3,6,37,24,meio
 1948/49,16,Colmar,9,16,16,6,4,6,32,34,meio
 1948/49,16,CO Roubaix-Tourcoing,10,15,16,5,5,6,26,29,meio
-1948/49,16,Sète,11,15,16,5,5,6,18,29,rebaixamento
+1948/49,16,Sète,11,15,16,5,5,6,18,29,meio
 1948/49,16,SO Montpellier,12,14,16,6,2,8,25,35,meio
 1948/49,16,Toulouse FC (1937),13,13,16,6,1,9,25,31,meio
 1948/49,16,FC Nancy (1935),14,12,16,4,4,8,23,34,meio
@@ -2761,7 +2761,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,17,Sochaux,8,17,17,7,3,7,38,28,meio
 1948/49,17,Colmar,9,16,17,6,4,7,34,39,meio
 1948/49,17,Toulouse FC (1937),10,15,17,7,1,9,27,32,meio
-1948/49,17,CO Roubaix-Tourcoing,11,15,17,5,5,7,26,32,rebaixamento
+1948/49,17,CO Roubaix-Tourcoing,11,15,17,5,5,7,26,32,meio
 1948/49,17,Sète,12,15,17,5,5,7,18,31,meio
 1948/49,17,Metz,13,14,17,6,2,9,32,45,meio
 1948/49,17,SO Montpellier,14,14,17,6,2,9,26,37,meio
@@ -2779,7 +2779,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,18,Sochaux,8,17,18,7,3,8,38,31,meio
 1948/49,18,Toulouse FC (1937),9,17,18,8,1,9,30,32,meio
 1948/49,18,Colmar,10,17,18,6,5,7,35,40,meio
-1948/49,18,SO Montpellier,11,16,18,7,2,9,30,38,rebaixamento
+1948/49,18,SO Montpellier,11,16,18,7,2,9,30,38,meio
 1948/49,18,CO Roubaix-Tourcoing,12,15,18,5,5,8,27,36,meio
 1948/49,18,Strasbourg,13,15,18,6,3,9,23,36,meio
 1948/49,18,Sète,14,15,18,5,5,8,19,37,meio
@@ -2797,7 +2797,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,19,Sochaux,8,19,19,8,3,8,41,31,meio
 1948/49,19,Colmar,9,19,19,7,5,7,37,41,meio
 1948/49,19,Toulouse FC (1937),10,17,19,8,1,10,30,34,meio
-1948/49,19,SO Montpellier,11,17,19,7,3,9,31,39,rebaixamento
+1948/49,19,SO Montpellier,11,17,19,7,3,9,31,39,meio
 1948/49,19,Sète,12,17,19,6,5,8,20,37,meio
 1948/49,19,Metz,13,15,19,6,3,10,37,51,meio
 1948/49,19,CO Roubaix-Tourcoing,14,15,19,5,5,9,29,46,meio
@@ -2815,7 +2815,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,20,Sochaux,8,20,20,8,4,8,42,32,meio
 1948/49,20,Nice,9,20,20,7,6,7,35,38,meio
 1948/49,20,Toulouse FC (1937),10,19,20,9,1,10,33,34,meio
-1948/49,20,Sète,11,19,20,7,5,8,22,37,rebaixamento
+1948/49,20,Sète,11,19,20,7,5,8,22,37,meio
 1948/49,20,SO Montpellier,12,17,20,7,3,10,34,43,meio
 1948/49,20,Strasbourg,13,17,20,7,3,10,26,39,meio
 1948/49,20,Cannes,14,15,20,6,3,11,24,31,meio
@@ -2833,7 +2833,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,21,Nice,8,22,21,8,6,7,36,38,meio
 1948/49,21,Colmar,9,21,21,8,5,8,42,49,meio
 1948/49,21,Toulouse FC (1937),10,20,21,9,2,10,33,34,meio
-1948/49,21,Sète,11,20,21,7,6,8,22,37,rebaixamento
+1948/49,21,Sète,11,20,21,7,6,8,22,37,meio
 1948/49,21,SO Montpellier,12,17,21,7,3,11,36,47,meio
 1948/49,21,FC Nancy (1935),13,17,21,6,5,10,35,48,meio
 1948/49,21,Strasbourg,14,17,21,7,3,11,26,40,meio
@@ -2851,7 +2851,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,22,Colmar,8,23,22,9,5,8,45,49,meio
 1948/49,22,Sochaux,9,22,22,9,4,9,47,37,meio
 1948/49,22,Toulouse FC (1937),10,22,22,10,2,10,38,35,meio
-1948/49,22,Sète,11,21,22,7,7,8,22,37,rebaixamento
+1948/49,22,Sète,11,21,22,7,7,8,22,37,meio
 1948/49,22,SO Montpellier,12,19,22,8,3,11,38,48,meio
 1948/49,22,Strasbourg,13,18,22,7,4,11,26,40,meio
 1948/49,22,CO Roubaix-Tourcoing,14,18,22,6,6,10,33,53,meio
@@ -2869,7 +2869,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,23,Sochaux,8,24,23,10,4,9,52,38,meio
 1948/49,23,Colmar,9,23,23,9,5,9,47,54,meio
 1948/49,23,Sète,10,23,23,8,7,8,23,37,meio
-1948/49,23,Toulouse FC (1937),11,22,23,10,2,11,38,37,rebaixamento
+1948/49,23,Toulouse FC (1937),11,22,23,10,2,11,38,37,meio
 1948/49,23,SO Montpellier,12,20,23,8,4,11,38,48,meio
 1948/49,23,FC Nancy (1935),13,19,23,7,5,11,39,52,meio
 1948/49,23,Stade Français,14,19,23,5,9,9,36,49,meio
@@ -2887,7 +2887,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,24,Nice,8,26,24,9,8,7,40,41,meio
 1948/49,24,Colmar,9,23,24,9,5,10,47,56,meio
 1948/49,24,Sète,10,23,24,8,7,9,23,38,meio
-1948/49,24,Toulouse FC (1937),11,22,24,10,2,12,39,41,rebaixamento
+1948/49,24,Toulouse FC (1937),11,22,24,10,2,12,39,41,meio
 1948/49,24,SO Montpellier,12,22,24,9,4,11,39,48,meio
 1948/49,24,FC Nancy (1935),13,21,24,8,5,11,41,52,meio
 1948/49,24,Stade Français,14,21,24,6,9,9,39,51,meio
@@ -2905,7 +2905,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,25,Saint-Étienne,8,27,25,10,7,8,53,53,meio
 1948/49,25,SO Montpellier,9,24,25,10,4,11,43,48,meio
 1948/49,25,Sète,10,24,25,8,8,9,24,39,meio
-1948/49,25,Colmar,11,23,25,9,5,11,47,58,rebaixamento
+1948/49,25,Colmar,11,23,25,9,5,11,47,58,meio
 1948/49,25,Stade Français,12,23,25,7,9,9,42,52,meio
 1948/49,25,Toulouse FC (1937),13,22,25,10,2,13,40,44,meio
 1948/49,25,FC Nancy (1935),14,21,25,8,5,12,43,55,meio
@@ -2923,7 +2923,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,26,Saint-Étienne,8,27,26,10,7,9,54,59,meio
 1948/49,26,Toulouse FC (1937),9,24,26,11,2,13,41,44,meio
 1948/49,26,SO Montpellier,10,24,26,10,4,12,43,49,meio
-1948/49,26,Sète,11,24,26,8,8,10,25,41,rebaixamento
+1948/49,26,Sète,11,24,26,8,8,10,25,41,meio
 1948/49,26,Stade Français,12,23,26,7,9,10,44,55,meio
 1948/49,26,Colmar,13,23,26,9,5,12,47,61,meio
 1948/49,26,Strasbourg,14,22,26,9,4,13,33,52,meio
@@ -2941,7 +2941,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,27,Saint-Étienne,8,29,27,11,7,9,60,59,meio
 1948/49,27,Toulouse FC (1937),9,26,27,12,2,13,48,44,meio
 1948/49,27,Stade Français,10,25,27,8,9,10,50,58,meio
-1948/49,27,SO Montpellier,11,24,27,10,4,13,43,54,rebaixamento
+1948/49,27,SO Montpellier,11,24,27,10,4,13,43,54,meio
 1948/49,27,Sète,12,24,27,8,8,11,25,43,meio
 1948/49,27,Colmar,13,23,27,9,5,13,47,68,meio
 1948/49,27,FC Nancy (1935),14,22,27,8,6,13,44,57,meio
@@ -2959,7 +2959,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,28,Nice,8,30,28,10,10,8,45,46,meio
 1948/49,28,Toulouse FC (1937),9,28,28,13,2,13,49,44,meio
 1948/49,28,SO Montpellier,10,26,28,11,4,13,49,55,meio
-1948/49,28,Stade Français,11,25,28,8,9,11,51,64,rebaixamento
+1948/49,28,Stade Français,11,25,28,8,9,11,51,64,meio
 1948/49,28,FC Nancy (1935),12,24,28,9,6,13,47,57,meio
 1948/49,28,Colmar,13,24,28,9,6,13,49,70,meio
 1948/49,28,Sète,14,24,28,8,8,12,25,46,meio
@@ -2977,7 +2977,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,29,Racing Paris,8,31,29,12,7,10,60,46,meio
 1948/49,29,Toulouse FC (1937),9,30,29,14,2,13,50,44,meio
 1948/49,29,SO Montpellier,10,27,29,11,5,13,51,57,meio
-1948/49,29,Stade Français,11,27,29,9,9,11,52,64,rebaixamento
+1948/49,29,Stade Français,11,27,29,9,9,11,52,64,meio
 1948/49,29,Sète,12,26,29,9,8,12,28,46,meio
 1948/49,29,Colmar,13,25,29,9,7,13,49,70,meio
 1948/49,29,FC Nancy (1935),14,24,29,9,6,14,48,61,meio
@@ -2995,7 +2995,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,30,Saint-Étienne,8,33,30,13,7,10,66,67,meio
 1948/49,30,Toulouse FC (1937),9,30,30,14,2,14,51,46,meio
 1948/49,30,SO Montpellier,10,29,30,12,5,13,53,58,meio
-1948/49,30,Stade Français,11,28,30,9,10,11,54,66,rebaixamento
+1948/49,30,Stade Français,11,28,30,9,10,11,54,66,meio
 1948/49,30,Sète,12,26,30,9,8,13,29,49,meio
 1948/49,30,Colmar,13,25,30,9,7,14,50,72,meio
 1948/49,30,FC Nancy (1935),14,24,30,9,6,15,48,62,meio
@@ -3013,7 +3013,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,31,Racing Paris,8,33,31,13,7,11,64,50,meio
 1948/49,31,Toulouse FC (1937),9,32,31,15,2,14,53,47,meio
 1948/49,31,Stade Français,10,30,31,10,10,11,55,66,meio
-1948/49,31,SO Montpellier,11,29,31,12,5,14,53,61,rebaixamento
+1948/49,31,SO Montpellier,11,29,31,12,5,14,53,61,meio
 1948/49,31,Sète,12,28,31,10,8,13,32,51,meio
 1948/49,31,Strasbourg,13,26,31,10,6,15,37,57,meio
 1948/49,31,Colmar,14,25,31,9,7,15,52,76,meio
@@ -3031,7 +3031,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,32,Saint-Étienne,8,34,32,13,8,11,67,69,meio
 1948/49,32,Toulouse FC (1937),9,32,32,15,2,15,54,50,meio
 1948/49,32,Stade Français,10,30,32,10,10,12,56,69,meio
-1948/49,32,SO Montpellier,11,29,32,12,5,15,54,64,rebaixamento
+1948/49,32,SO Montpellier,11,29,32,12,5,15,54,64,meio
 1948/49,32,Sète,12,28,32,10,8,14,33,56,meio
 1948/49,32,Colmar,13,27,32,10,7,15,57,77,meio
 1948/49,32,FC Nancy (1935),14,26,32,10,6,16,51,67,meio
@@ -3049,7 +3049,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,33,Racing Paris,8,34,33,13,8,12,67,54,meio
 1948/49,33,Toulouse FC (1937),9,34,33,16,2,15,56,51,meio
 1948/49,33,Stade Français,10,31,33,10,11,12,58,71,meio
-1948/49,33,SO Montpellier,11,29,33,12,5,16,54,65,rebaixamento
+1948/49,33,SO Montpellier,11,29,33,12,5,16,54,65,meio
 1948/49,33,Colmar,12,29,33,11,7,15,58,77,meio
 1948/49,33,Sète,13,29,33,10,9,14,33,56,meio
 1948/49,33,CO Roubaix-Tourcoing,14,27,33,10,7,16,51,89,meio
@@ -3067,7 +3067,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1948/49,34,Saint-Étienne,8,35,34,13,9,12,68,72,meio
 1948/49,34,Toulouse FC (1937),9,34,34,16,2,16,56,53,meio
 1948/49,34,Stade Français,10,32,34,10,12,12,59,72,meio
-1948/49,34,Colmar,11,31,34,12,7,15,61,78,rebaixamento
+1948/49,34,Colmar,11,31,34,12,7,15,61,78,meio
 1948/49,34,SO Montpellier,12,29,34,12,5,17,57,71,meio
 1948/49,34,CO Roubaix-Tourcoing,13,29,34,11,7,16,55,89,meio
 1948/49,34,Sète,14,29,34,10,9,15,34,58,meio
@@ -16510,7 +16510,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,1,Rennes,9,1,1,0,1,0,1,1,meio
 1969/70,1,Valenciennes,10,1,1,0,1,0,1,1,meio
 1969/70,1,Olympique de Marseille,11,1,1,0,1,0,0,0,meio
-1969/70,1,Sochaux,12,1,1,0,1,0,0,0,rebaixamento
+1969/70,1,Sochaux,12,1,1,0,1,0,0,0,meio
 1969/70,1,Red Star,13,0,1,0,0,1,3,4,meio
 1969/70,1,Rouen,14,0,1,0,0,1,2,3,meio
 1969/70,1,Nîmes,15,0,1,0,0,1,0,1,meio
@@ -16528,7 +16528,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,2,Olympique de Marseille,9,2,2,0,2,0,1,1,meio
 1969/70,2,Strasbourg,10,2,2,1,0,1,5,6,meio
 1969/70,2,Ajaccio,11,2,2,1,0,1,3,4,meio
-1969/70,2,Nîmes,12,1,2,0,1,1,1,2,rebaixamento
+1969/70,2,Nîmes,12,1,2,0,1,1,1,2,meio
 1969/70,2,Valenciennes,13,1,2,0,1,1,1,2,meio
 1969/70,2,Sedan,14,1,2,0,1,1,3,5,meio
 1969/70,2,Sochaux,15,1,2,0,1,1,0,3,meio
@@ -16546,7 +16546,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,3,Rouen,9,3,3,1,1,1,7,4,meio
 1969/70,3,Bordeaux,10,3,3,1,1,1,6,6,meio
 1969/70,3,Nantes,11,3,3,1,1,1,4,4,meio
-1969/70,3,Sedan,12,2,3,0,2,1,5,7,rebaixamento
+1969/70,3,Sedan,12,2,3,0,2,1,5,7,meio
 1969/70,3,Bastia,13,2,3,1,0,2,4,9,meio
 1969/70,3,Valenciennes,14,1,3,0,1,2,3,6,meio
 1969/70,3,Nîmes,15,1,3,0,1,2,1,5,meio
@@ -16564,7 +16564,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,4,Bordeaux,9,5,4,2,1,1,7,6,meio
 1969/70,4,Ajaccio,10,5,4,2,1,1,4,4,meio
 1969/70,4,Nantes,11,3,4,1,1,2,4,5,meio
-1969/70,4,Sochaux,12,3,4,1,1,2,1,5,rebaixamento
+1969/70,4,Sochaux,12,3,4,1,1,2,1,5,meio
 1969/70,4,Sedan,13,2,4,0,2,2,5,8,meio
 1969/70,4,Bastia,14,2,4,1,0,3,4,10,meio
 1969/70,4,Metz,15,1,4,0,1,3,3,8,meio
@@ -16582,7 +16582,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,5,Rouen,9,5,5,2,1,2,8,5,meio
 1969/70,5,Ajaccio,10,5,5,2,1,2,4,6,meio
 1969/70,5,Nantes,11,4,5,1,2,2,6,7,meio
-1969/70,5,Sedan,12,4,5,1,2,2,6,8,rebaixamento
+1969/70,5,Sedan,12,4,5,1,2,2,6,8,meio
 1969/70,5,Sochaux,13,4,5,1,2,2,3,7,meio
 1969/70,5,Nîmes,14,3,5,1,1,3,7,10,meio
 1969/70,5,Valenciennes,15,3,5,1,1,3,4,8,meio
@@ -16600,7 +16600,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,6,Nantes,9,6,6,2,2,2,12,8,meio
 1969/70,6,Rouen,10,6,6,2,2,2,9,6,meio
 1969/70,6,Ajaccio,11,6,6,2,2,2,6,8,meio
-1969/70,6,Nîmes,12,5,6,2,1,3,12,11,rebaixamento
+1969/70,6,Nîmes,12,5,6,2,1,3,12,11,meio
 1969/70,6,Valenciennes,13,5,6,2,1,3,6,8,meio
 1969/70,6,Sochaux,14,5,6,1,3,2,4,8,meio
 1969/70,6,Sedan,15,4,6,1,2,3,7,13,meio
@@ -16618,7 +16618,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,7,Nantes,9,6,7,2,2,3,13,10,meio
 1969/70,7,Nîmes,10,6,7,2,2,3,14,13,meio
 1969/70,7,Rouen,11,6,7,2,2,3,9,9,meio
-1969/70,7,Valenciennes,12,6,7,2,2,3,6,8,rebaixamento
+1969/70,7,Valenciennes,12,6,7,2,2,3,6,8,meio
 1969/70,7,Ajaccio,13,6,7,2,2,3,6,9,meio
 1969/70,7,Sochaux,14,6,7,1,4,2,6,10,meio
 1969/70,7,Sedan,15,5,7,1,3,3,7,13,meio
@@ -16636,7 +16636,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,8,Rouen,9,8,8,3,2,3,12,9,meio
 1969/70,8,Red Star,10,8,8,3,2,3,16,16,meio
 1969/70,8,Valenciennes,11,8,8,3,2,3,8,8,meio
-1969/70,8,Nîmes,12,7,8,2,3,3,15,14,rebaixamento
+1969/70,8,Nîmes,12,7,8,2,3,3,15,14,meio
 1969/70,8,Sedan,13,7,8,2,3,3,8,13,meio
 1969/70,8,Ajaccio,14,6,8,2,2,4,6,10,meio
 1969/70,8,Metz,15,6,8,2,2,4,10,15,meio
@@ -16654,7 +16654,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,9,Lyon,9,9,9,4,1,4,21,24,meio
 1969/70,9,Rouen,10,8,9,3,2,4,12,11,meio
 1969/70,9,Sochaux,11,8,9,2,4,3,12,14,meio
-1969/70,9,Valenciennes,12,8,9,3,2,4,9,14,rebaixamento
+1969/70,9,Valenciennes,12,8,9,3,2,4,9,14,meio
 1969/70,9,Sedan,13,8,9,2,4,3,8,13,meio
 1969/70,9,Nîmes,14,7,9,2,3,4,15,15,meio
 1969/70,9,Metz,15,7,9,2,3,4,10,15,meio
@@ -16672,7 +16672,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,10,Angoulême,9,10,10,3,4,3,13,13,meio
 1969/70,10,Nîmes,10,9,10,3,3,4,18,17,meio
 1969/70,10,Metz,11,9,10,3,3,4,12,16,meio
-1969/70,10,Lyon,12,9,10,4,1,5,21,26,rebaixamento
+1969/70,10,Lyon,12,9,10,4,1,5,21,26,meio
 1969/70,10,Rouen,13,8,10,3,2,5,13,14,meio
 1969/70,10,Ajaccio,14,8,10,3,2,5,8,12,meio
 1969/70,10,Sedan,15,8,10,2,4,4,9,16,meio
@@ -16690,7 +16690,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,11,Sochaux,9,11,11,3,5,3,18,18,meio
 1969/70,11,Angoulême,10,11,11,3,5,3,13,13,meio
 1969/70,11,Lyon,11,11,11,5,1,5,22,26,meio
-1969/70,11,Sedan,12,10,11,3,4,4,13,16,rebaixamento
+1969/70,11,Sedan,12,10,11,3,4,4,13,16,meio
 1969/70,11,Rouen,13,9,11,3,3,5,14,15,meio
 1969/70,11,Metz,14,9,11,3,3,5,13,18,meio
 1969/70,11,Ajaccio,15,8,11,3,2,6,10,15,meio
@@ -16708,7 +16708,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,12,Red Star,9,12,12,4,4,4,20,23,meio
 1969/70,12,Lyon,10,12,12,5,2,5,23,27,meio
 1969/70,12,Rouen,11,11,12,4,3,5,19,15,meio
-1969/70,12,Sochaux,12,11,12,3,5,4,18,19,rebaixamento
+1969/70,12,Sochaux,12,11,12,3,5,4,18,19,meio
 1969/70,12,Metz,13,11,12,4,3,5,17,19,meio
 1969/70,12,Sedan,14,11,12,3,5,4,16,19,meio
 1969/70,12,Ajaccio,15,10,12,4,2,6,11,15,meio
@@ -16726,7 +16726,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,13,Lyon,9,13,13,5,3,5,27,31,meio
 1969/70,13,Metz,10,12,13,4,4,5,17,19,meio
 1969/70,13,Angoulême,11,12,13,3,6,4,14,16,meio
-1969/70,13,Red Star,12,12,13,4,4,5,21,29,rebaixamento
+1969/70,13,Red Star,12,12,13,4,4,5,21,29,meio
 1969/70,13,Rouen,13,11,13,4,3,6,20,21,meio
 1969/70,13,Sochaux,14,11,13,3,5,5,18,22,meio
 1969/70,13,Ajaccio,15,10,13,4,2,7,12,17,meio
@@ -16744,7 +16744,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,14,Angers,9,14,14,5,4,5,23,24,meio
 1969/70,14,Sochaux,10,13,14,4,5,5,20,23,meio
 1969/70,14,Lyon,11,13,14,5,3,6,28,35,meio
-1969/70,14,Red Star,12,13,14,4,5,5,22,30,rebaixamento
+1969/70,14,Red Star,12,13,14,4,5,5,22,30,meio
 1969/70,14,Rouen,13,12,14,4,4,6,23,24,meio
 1969/70,14,Metz,14,12,14,4,4,6,18,21,meio
 1969/70,14,Ajaccio,15,12,14,5,2,7,13,17,meio
@@ -16762,7 +16762,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,15,Angers,9,15,15,5,5,5,25,26,meio
 1969/70,15,Sochaux,10,14,15,4,6,5,22,25,meio
 1969/70,15,Rouen,11,13,15,4,5,6,24,25,meio
-1969/70,15,Metz,12,13,15,4,5,6,19,22,rebaixamento
+1969/70,15,Metz,12,13,15,4,5,6,19,22,meio
 1969/70,15,Lyon,13,13,15,5,3,7,28,36,meio
 1969/70,15,Red Star,14,13,15,4,5,6,22,33,meio
 1969/70,15,Ajaccio,15,12,15,5,2,8,14,19,meio
@@ -16780,7 +16780,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,16,Metz,9,15,16,5,5,6,23,22,meio
 1969/70,16,Angers,10,15,16,5,5,6,26,30,meio
 1969/70,16,Ajaccio,11,14,16,6,2,8,15,19,meio
-1969/70,16,Sochaux,12,14,16,4,6,6,22,29,rebaixamento
+1969/70,16,Sochaux,12,14,16,4,6,6,22,29,meio
 1969/70,16,Rouen,13,13,16,4,5,7,24,26,meio
 1969/70,16,Lyon,14,13,16,5,3,8,28,40,meio
 1969/70,16,Red Star,15,13,16,4,5,7,22,35,meio
@@ -16798,7 +16798,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,17,Metz,9,16,17,5,6,6,23,22,meio
 1969/70,17,Sochaux,10,16,17,5,6,6,24,29,meio
 1969/70,17,Nîmes,11,15,17,6,3,8,31,27,meio
-1969/70,17,Ajaccio,12,15,17,6,3,8,15,19,rebaixamento
+1969/70,17,Ajaccio,12,15,17,6,3,8,15,19,meio
 1969/70,17,Lyon,13,15,17,6,3,8,30,40,meio
 1969/70,17,Bastia,14,14,17,6,2,9,28,37,meio
 1969/70,17,Valenciennes,15,14,17,5,4,8,17,27,meio
@@ -16816,7 +16816,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,18,Sochaux,9,18,18,6,6,6,26,30,meio
 1969/70,18,Nîmes,10,17,18,7,3,8,36,29,meio
 1969/70,18,Ajaccio,11,17,18,7,3,8,19,21,meio
-1969/70,18,Angers,12,17,18,6,5,7,29,34,rebaixamento
+1969/70,18,Angers,12,17,18,6,5,7,29,34,meio
 1969/70,18,Valenciennes,13,16,18,6,4,8,19,27,meio
 1969/70,18,Lyon,14,15,18,6,3,9,32,45,meio
 1969/70,18,Bastia,15,14,18,6,2,10,29,39,meio
@@ -16834,7 +16834,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,19,Sochaux,9,18,19,6,6,7,26,33,meio
 1969/70,19,Nîmes,10,17,19,7,3,9,36,32,meio
 1969/70,19,Ajaccio,11,17,19,7,3,9,20,23,meio
-1969/70,19,Angers,12,17,19,6,5,8,30,36,rebaixamento
+1969/70,19,Angers,12,17,19,6,5,8,30,36,meio
 1969/70,19,Lyon,13,17,19,7,3,9,34,46,meio
 1969/70,19,Valenciennes,14,16,19,6,4,9,20,30,meio
 1969/70,19,Rouen,15,15,19,5,5,9,26,30,meio
@@ -16852,7 +16852,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,20,Sochaux,9,18,20,6,6,8,26,34,meio
 1969/70,20,Nîmes,10,17,20,7,3,10,36,36,meio
 1969/70,20,Bastia,11,17,20,7,3,10,34,42,meio
-1969/70,20,Angers,12,17,20,6,5,9,31,39,rebaixamento
+1969/70,20,Angers,12,17,20,6,5,9,31,39,meio
 1969/70,20,Ajaccio,13,17,20,7,3,10,20,29,meio
 1969/70,20,Red Star,14,17,20,6,5,9,27,39,meio
 1969/70,20,Lyon,15,17,20,7,3,10,34,47,meio
@@ -16870,7 +16870,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,21,Nîmes,9,19,21,8,3,10,40,37,meio
 1969/70,21,Angers,10,19,21,7,5,9,33,39,meio
 1969/70,21,Ajaccio,11,19,21,8,3,10,21,29,meio
-1969/70,21,Lyon,12,19,21,8,3,10,36,47,rebaixamento
+1969/70,21,Lyon,12,19,21,8,3,10,36,47,meio
 1969/70,21,Red Star,13,19,21,7,5,9,28,39,meio
 1969/70,21,Sochaux,14,18,21,6,6,9,26,36,meio
 1969/70,21,Rouen,15,17,21,5,7,9,27,31,meio
@@ -16888,7 +16888,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,22,Metz,9,20,22,7,6,9,29,29,meio
 1969/70,22,Angers,10,20,22,7,6,9,35,41,meio
 1969/70,22,Nîmes,11,19,22,8,3,11,40,38,meio
-1969/70,22,Bastia,12,19,22,8,3,11,38,47,rebaixamento
+1969/70,22,Bastia,12,19,22,8,3,11,38,47,meio
 1969/70,22,Sochaux,13,19,22,6,7,9,28,38,meio
 1969/70,22,Ajaccio,14,19,22,8,3,11,22,33,meio
 1969/70,22,Lyon,15,19,22,8,3,11,37,50,meio
@@ -16906,7 +16906,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,23,Red Star,9,22,23,8,6,9,32,40,meio
 1969/70,23,Nîmes,10,21,23,9,3,11,42,38,meio
 1969/70,23,Angers,11,20,23,7,6,10,35,42,meio
-1969/70,23,Rouen,12,19,23,6,7,10,28,33,rebaixamento
+1969/70,23,Rouen,12,19,23,6,7,10,28,33,meio
 1969/70,23,Bastia,13,19,23,8,3,12,38,50,meio
 1969/70,23,Sochaux,14,19,23,6,7,10,28,40,meio
 1969/70,23,Ajaccio,15,19,23,8,3,12,24,37,meio
@@ -16924,7 +16924,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,24,Metz,9,22,24,8,6,10,34,32,meio
 1969/70,24,Angers,10,22,24,8,6,10,36,42,meio
 1969/70,24,Nîmes,11,21,24,9,3,12,42,39,meio
-1969/70,24,Rouen,12,21,24,7,7,10,30,33,rebaixamento
+1969/70,24,Rouen,12,21,24,7,7,10,30,33,meio
 1969/70,24,Sochaux,13,21,24,7,7,10,31,42,meio
 1969/70,24,Bastia,14,19,24,8,3,13,38,52,meio
 1969/70,24,Ajaccio,15,19,24,8,3,13,24,39,meio
@@ -16942,7 +16942,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,25,Rouen,9,23,25,8,7,10,32,33,meio
 1969/70,25,Red Star,10,23,25,8,7,10,33,43,meio
 1969/70,25,Sochaux,11,23,25,8,7,10,32,42,meio
-1969/70,25,Metz,12,22,25,8,6,11,34,34,rebaixamento
+1969/70,25,Metz,12,22,25,8,6,11,34,34,meio
 1969/70,25,Angers,13,22,25,8,6,11,36,43,meio
 1969/70,25,Ajaccio,14,21,25,9,3,13,26,39,meio
 1969/70,25,Bastia,15,19,25,8,3,14,38,54,meio
@@ -16960,7 +16960,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,26,Sochaux,9,24,26,8,8,10,33,43,meio
 1969/70,26,Nîmes,10,23,26,10,3,13,46,43,meio
 1969/70,26,Metz,11,23,26,8,7,11,34,34,meio
-1969/70,26,Angers,12,23,26,8,7,11,36,43,rebaixamento
+1969/70,26,Angers,12,23,26,8,7,11,36,43,meio
 1969/70,26,Red Star,13,23,26,8,7,11,35,47,meio
 1969/70,26,Ajaccio,14,21,26,9,3,14,27,41,meio
 1969/70,26,Bastia,15,21,26,9,3,14,41,56,meio
@@ -16978,7 +16978,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,27,Rouen,9,25,27,8,9,10,33,34,meio
 1969/70,27,Angers,10,25,27,9,7,11,37,43,meio
 1969/70,27,Red Star,11,24,27,8,8,11,36,48,meio
-1969/70,27,Sochaux,12,24,27,8,8,11,33,45,rebaixamento
+1969/70,27,Sochaux,12,24,27,8,8,11,33,45,meio
 1969/70,27,Nîmes,13,23,27,10,3,14,47,46,meio
 1969/70,27,Rennes,14,23,27,7,9,11,41,60,meio
 1969/70,27,Lyon,15,22,27,9,4,14,42,64,meio
@@ -16996,7 +16996,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,28,Angers,9,26,28,9,8,11,38,44,meio
 1969/70,28,Red Star,10,26,28,9,8,11,38,49,meio
 1969/70,28,Nîmes,11,25,28,11,3,14,49,47,meio
-1969/70,28,Metz,12,25,28,9,7,12,37,36,rebaixamento
+1969/70,28,Metz,12,25,28,9,7,12,37,36,meio
 1969/70,28,Sochaux,13,24,28,8,8,12,33,47,meio
 1969/70,28,Ajaccio,14,23,28,10,3,15,29,42,meio
 1969/70,28,Rennes,15,23,28,7,9,12,43,63,meio
@@ -17014,7 +17014,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,29,Angers,9,28,29,10,8,11,39,44,meio
 1969/70,29,Red Star,10,28,29,10,8,11,41,49,meio
 1969/70,29,Nîmes,11,27,29,12,3,14,51,47,meio
-1969/70,29,Sochaux,12,26,29,9,8,12,37,48,rebaixamento
+1969/70,29,Sochaux,12,26,29,9,8,12,37,48,meio
 1969/70,29,Metz,13,25,29,9,7,13,38,40,meio
 1969/70,29,Lyon,14,24,29,10,4,15,44,66,meio
 1969/70,29,Ajaccio,15,23,29,10,3,16,29,44,meio
@@ -17032,7 +17032,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,30,Angers,9,29,30,10,9,11,40,45,meio
 1969/70,30,Rouen,10,28,30,9,10,11,37,38,meio
 1969/70,30,Sochaux,11,28,30,10,8,12,41,50,meio
-1969/70,30,Nîmes,12,27,30,12,3,15,52,49,rebaixamento
+1969/70,30,Nîmes,12,27,30,12,3,15,52,49,meio
 1969/70,30,Metz,13,27,30,10,7,13,40,40,meio
 1969/70,30,Ajaccio,14,25,30,11,3,16,32,45,meio
 1969/70,30,Lyon,15,24,30,10,4,16,45,68,meio
@@ -17050,7 +17050,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,31,Rouen,9,30,31,10,10,11,39,38,meio
 1969/70,31,Sochaux,10,30,31,11,8,12,42,50,meio
 1969/70,31,Red Star,11,30,31,11,8,12,43,53,meio
-1969/70,31,Nîmes,12,29,31,13,3,15,56,51,rebaixamento
+1969/70,31,Nîmes,12,29,31,13,3,15,56,51,meio
 1969/70,31,Metz,13,29,31,11,7,13,44,42,meio
 1969/70,31,Ajaccio,14,25,31,11,3,17,32,47,meio
 1969/70,31,Bastia,15,24,31,10,4,17,47,65,meio
@@ -17068,7 +17068,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,32,Angers,9,31,32,11,9,12,46,51,meio
 1969/70,32,Sochaux,10,31,32,11,9,12,44,52,meio
 1969/70,32,Nîmes,11,30,32,13,4,15,57,52,meio
-1969/70,32,Rouen,12,30,32,10,10,12,39,43,rebaixamento
+1969/70,32,Rouen,12,30,32,10,10,12,39,43,meio
 1969/70,32,Red Star,13,30,32,11,8,13,44,58,meio
 1969/70,32,Lyon,14,26,32,11,4,17,52,73,meio
 1969/70,32,Ajaccio,15,25,32,11,3,18,32,48,meio
@@ -17086,7 +17086,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,33,Metz,9,32,33,12,8,13,47,44,meio
 1969/70,33,Sochaux,10,32,33,11,10,12,46,54,meio
 1969/70,33,Nîmes,11,31,33,13,5,15,59,54,meio
-1969/70,33,Rouen,12,31,33,10,11,12,40,44,rebaixamento
+1969/70,33,Rouen,12,31,33,10,11,12,40,44,meio
 1969/70,33,Red Star,13,30,33,11,8,14,45,63,meio
 1969/70,33,Lyon,14,28,33,12,4,17,54,74,meio
 1969/70,33,Rennes,15,27,33,8,11,14,48,70,meio
@@ -17104,7 +17104,7 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 1969/70,34,Sochaux,9,34,34,12,10,12,48,55,meio
 1969/70,34,Nantes,10,33,34,13,7,14,62,56,meio
 1969/70,34,Nîmes,11,32,34,13,6,15,60,55,meio
-1969/70,34,Rouen,12,32,34,10,12,12,41,45,rebaixamento
+1969/70,34,Rouen,12,32,34,10,12,12,41,45,meio
 1969/70,34,Red Star,13,30,34,11,8,15,45,67,meio
 1969/70,34,Rennes,14,29,34,9,11,14,52,73,meio
 1969/70,34,Lyon,15,28,34,12,4,18,57,78,meio

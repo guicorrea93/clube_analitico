@@ -134,13 +134,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1934/35,11,Varaždin,2,0,0,2,0,8,0,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Qualificação adicional; os números são os dela
 1934/35,12,Radnički Niš,8,5,0,3,19,23,10,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 2; os números são os dela
 1934/35,13,Sparta Zemun,8,4,0,4,22,18,8,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 2; os números são os dela
-1934/35,14,Vojvodina,8,2,2,4,16,22,6,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 1; os números são os dela
+1934/35,14,Radnički Kragujevac,8,3,1,4,13,15,7,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 2; os números são os dela
 1934/35,15,SAŠK Napredak,6,2,1,3,8,9,5,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 3; os números são os dela
-1934/35,16,Krajišnik Banja Luka,6,1,2,3,15,13,4,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 4; os números são os dela
-1934/35,17,Radnički Kragujevac,8,3,1,4,13,15,7,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 2; os números são os dela
-1934/35,18,Tri Zvezde Apatin,8,2,1,5,13,28,5,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 1; os números são os dela
-1934/35,19,Ilirija,6,2,0,4,5,10,4,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 5; os números são os dela
-1934/35,20,RNK Split,6,1,2,3,5,16,4,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 3; os números são os dela
+1934/35,16,Vojvodina,8,2,2,4,16,22,6,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 1; os números são os dela
+1934/35,17,Krajišnik Banja Luka,6,1,2,3,15,13,4,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 4; os números são os dela
+1934/35,18,Ilirija,6,2,0,4,5,10,4,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 5; os números são os dela
+1934/35,19,RNK Split,6,1,2,3,5,16,4,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 3; os números são os dela
+1934/35,20,Tri Zvezde Apatin,8,2,1,5,13,28,5,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 1; os números são os dela
 1934/35,21,Hajduk Osijek,6,0,3,3,3,23,3,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 4; os números são os dela
 1934/35,22,ŽSK Veliki Bečkerek,8,1,1,6,9,41,3,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 1; os números são os dela
 1934/35,23,SSK Skopje,8,1,0,7,13,34,2,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",eliminado na fase Fase de grupos · 2; os números são os dela
@@ -189,7 +189,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1938/39,8,BASK,22,6,7,9,27,37,19,0,,Wikipédia (ordem oficial),
 1938/39,9,SK Ljubljana,22,7,4,11,23,41,18,0,,Wikipédia (ordem oficial),
 1938/39,10,Gragjanski Skopje,22,7,2,13,32,57,16,0,,Wikipédia (ordem oficial),
-1938/39,11,Sparta Zemun,22,5,3,14,21,60,13,0,rebaixado,Wikipédia (ordem oficial),
+1938/39,11,Sparta Zemun,22,5,3,14,21,60,13,0,,Wikipédia (ordem oficial),"não caiu: fundiu-se em janeiro de 1939 com o ZAŠK no SK Zemun, que jogou 1939/40; a temporada não teve rebaixamento (RSSSF, joeg39.html: ""in January 1939, Sparta (Zemun) merged with ZAŠK into SK Zemun"")"
 1938/39,12,Varaždin,22,3,4,15,23,54,10,0,,Wikipédia (ordem oficial),
 1939/40,1,Građanski Zagreb,10,8,0,2,25,11,16,0,campeao,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",
 1939/40,2,OFK Beograd,10,7,1,2,30,7,15,0,,"Wikipédia (ordem oficial); os eliminados antes, pela fase alcançada (D-02), com os números dessa fase (D-74 A)",

@@ -99,6 +99,12 @@ def _data(s: str, ano0: int) -> str | None:
     return f"{ano}-{mes:02d}-{int(m.group(2)):02d}"
 
 
+def dia_incerto(s: str, ano0: int) -> str | None:
+    """D-246 (26/12/2026): "Apr 19?" -> "2001-04-19" (o dia fica, com "data incerta"); "May ?" e o resto, None."""
+    m = re.match(r"^\s*([A-Z][a-z]{2})\s+(\d{1,2})\s*\?\s*$", s or "")
+    return _data(f"{m.group(1)} {m.group(2)}", ano0) if m else None
+
+
 def intervalo(s: str, ano0: int) -> tuple[str, str] | None:
     """D-228 (Guilherme, 25/12/2026): (1º dia, último dia) do intervalo de datas que a RSSSF dá no lugar da data ("Oct 6-9",
     "Dec 3-17", "Feb 21,22", "Nov 29-Dec 1"); None se não for intervalo."""
@@ -149,6 +155,7 @@ def rodadas(linhas: list[str], ano0: int) -> list[dict]:
         nota_aberta["nota"] = (nota_aberta["nota"] + " " + txt.split("]")[0].strip()).strip()
         if "]" in txt:
             nota_aberta = None
+    inc = None   # (D-246: o dia com "?" da linha de data)
     for l in linhas:
         st = l.strip()
         if not st:
@@ -164,11 +171,15 @@ def rodadas(linhas: list[str], ano0: int) -> list[dict]:
             ordem += 1
             rodada, data = int(m.group(1)), _data(m.group(2) or "", ano0)
             iv = intervalo(m.group(2) or "", ano0)
+            inc = dia_incerto(m.group(2) or "", ano0) if not data and not iv else None   # (D-246)
+            data = data or inc
             nota_aberta = None
             continue
         m = DATA_LINHA.match(st)
         if m and l[:1] == "[":   # "[Aug 7]": a data dos jogos de baixo; à direita, o resto da nota do jogo de cima
             data, iv = _data(m.group(1), ano0), intervalo(m.group(1), ano0)
+            inc = dia_incerto(m.group(1), ano0) if not data and not iv else None   # (D-246: "[Apr 19?]")
+            data = data or inc
             continua(m.group(2).strip())
             continue
         if l[:1] == " ":   # linha recuada: o resto da nota do jogo de cima, ou uma nota a mais ("[att: 772]")
@@ -217,7 +228,7 @@ def rodadas(linhas: list[str], ano0: int) -> list[dict]:
         j = {"secao": secao, "rodada": rodada, "ordem_rodada": ordem, "data": d_jogo or data,
              "intervalo": None if d_jogo or data else iv, "a": _lado(a), "b": b,
              "gm": gm, "gv": gv, "especial": esp, "nota": None if d_jogo else (nota or None), "campo": None,
-             "autores": None}
+             "autores": None, "data_incerta": bool(inc) and not d_jogo and data == inc}
         res.append(j)
         if nota and not fechou and not d_jogo:
             nota_aberta = j

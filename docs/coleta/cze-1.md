@@ -11,9 +11,9 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 - Wikipédia (en): tabelas da fase regular e dos grupos (ordem oficial, punições), matriz de resultados (conferência e placar dos jogos decididos fora de campo);
 - RSSSF: tabela final e jogos de cada temporada (conferência; autores dos gols de 1998/99 a 2011/12), lista de campeões e de artilheiros.
 
-**Datas (D-228):** 428 jogos estão sob um intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]", de 1996/97 a 2000/01). Sem outra fonte com o dia de cada jogo, 428 ficam sem data, com "data entre ..." na observação: o ogol põe todos os jogos de cada intervalo num dia só, o da rodada (como na CZE1-002).
+**Datas (D-228, D-245):** 428 jogos estão sob um intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]", de 1996/97 a 2000/01). Pela D-245 (26/12/2026, que revê a PE-58), 428 ficam com o dia do ogol, que cai dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" na observação (428 deles em blocos em que o ogol põe todos os jogos num dia só, o da rodada, como na CZE1-002); 0 ficam sem data (D-228), com o dia do ogol fora do intervalo.
 
-**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a da Wikipédia. Com grupos (2018/19, 2019/20 e desde 2021/22), a classificação final é o grupo do título, depois do 7º ao 10º pela fase regular, depois o grupo de rebaixamento, com os números de todos os jogos da liga (o play-off europeu fica fora da conta). 2 pontos por vitória em 1993/94 e 3 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte.
+**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a da Wikipédia. Com grupos (2018/19, 2019/20 e desde 2021/22), a classificação final é o grupo do título, depois do 7º ao 10º pela fase regular, depois o grupo de rebaixamento, com os números de todos os jogos da liga (o play-off europeu fica fora da conta). 2 pontos por vitória em 1993/94 e 3 depois. Rebaixado = clube que não está na 1ª divisão na temporada seguinte, menos quem saiu por desistência fora da zona de queda (D-18, parecer de 26/12/2026: NAO_REBAIXADOS, "não caiu: ..." na observação: 1995/96 Union Cheb e 2004/05 Drnovice); a Karviná de 2025/26, rebaixada pela federação, fica rebaixada, com a observação.
 
 **Desempate:** o critério calculado que reproduz a ordem oficial (confronto direto em 33, saldo em 0, vitórias em 0).
 
@@ -72,33 +72,34 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 - Slavia Praga x Opava (1996-03-03): resultado dado fora de campo: 3-0 (o Opava não compareceu; RSSSF)
 - placar diferente na matriz da Wikipédia — Baník Ostrava x Viktoria Žižkov: ogol 2-2; Wikipédia 0-1 (RSSSF = ogol)
 - placar diferente na matriz da Wikipédia — Baník Ostrava x Dynamo České Budějovice: ogol 0-1; Wikipédia 3-1 (RSSSF = ogol)
+- Union Cheb não está na temporada seguinte, mas não caiu (D-18): desistiu da 1ª divisão depois da temporada (RSSSF tsje96: "Resigned"; caíram o 15º e o 16º; a vaga foi para o Bohemians Praha)
 - 96 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 
 ### 1996/97
 
-- 110 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
+- 110 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam com o dia do ogol, dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 1997/98
 
 - placar diferente na matriz da Wikipédia — Viktoria Plzeň x Lázně Bohdaneč: ogol 1-2; Wikipédia 0-0 (RSSSF = ogol)
-- 208 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
+- 208 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam com o dia do ogol, dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 1998/99
 
 - 50 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
-- 32 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
+- 32 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam com o dia do ogol, dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 1999/00
 
 - 42 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
-- 68 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
+- 68 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam com o dia do ogol, dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 2000/01
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 2 posições (ex.: ['Teplice', 'Bohemians 1905'])
 - 78 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
-- 10 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam sem data, com "data entre ..." (D-228): o ogol põe os jogos de cada intervalo num dia só, o da rodada
+- 10 jogos sob intervalo de datas na RSSSF ("[Nov 20,21]", "Round 3 [Aug 13-15]") ficam com o dia do ogol, dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245)
 
 ### 2001/02
 
@@ -118,6 +119,7 @@ Gerado por `python coleta/cze-1/importar.py`. Pacote em `data/coleta/cze-1/pacot
 ### 2004/05
 
 - tabela da RSSSF da fase regular não encontrada na página da temporada
+- Drnovice não está na temporada seguinte, mas não caiu (D-18): desistiu da 1ª divisão no fim da temporada por motivo financeiro e foi para a 2ª (RSSSF tsje05, [*1]: "withdrew voluntarily to the second level at the end of the season for financial reasons"; caíram o 15º e o 16º)
 - 9 datas do ogol trocadas pela da RSSSF (mesmo jogo e placar; o ogol põe o domingo da rodada)
 - 11 jogos ficam sem hora: a do ogol (horário de Brasília), convertida para a de Praga, cai no dia seguinte (hora desconhecida no ogol) — Slavia Praga x Příbram (2004-11-13, 22:00 de Brasília); Slovácko x Baník Ostrava (2004-11-13, 22:00 de Brasília); Zbrojovka Brno x Sparta Praga (2004-11-13, 22:00 de Brasília); Dynamo České Budějovice x Slovan Liberec (2004-11-27, 22:00 de Brasília); Opava x Zlín (2004-11-27, 22:00 de Brasília); Slovácko x Mladá Boleslav (2004-11-27, 22:00 de Brasília); Teplice x Sparta Praga (2004-11-27, 22:00 de Brasília); Sparta Praga x Drnovice (2004-12-03, 22:00 de Brasília); e mais 3
 

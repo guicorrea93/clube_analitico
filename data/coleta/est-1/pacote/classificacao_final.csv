@@ -278,7 +278,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,7,Viljandi,36,6,8,22,33,88,26,0,,Wikipédia (ordem oficial),"não caiu: desistiu de 2013, o que manteve o Tammeka na liga (RSSSF, est2012.html: ""FC Viljandi later withdrew for 2013 ... because of this, Tartu JK Tammeka remained in Meistriliiga"")"
 2012,8,Kuressaare,36,5,11,20,31,80,26,0,,Wikipédia (ordem oficial),
 2012,9,Tallinna Kalev,36,4,9,23,27,87,21,0,,Wikipédia (ordem oficial),
-2012,10,Tartu Tammeka,36,4,8,24,30,79,20,0,,Wikipédia (ordem oficial),
+2012,10,Tartu Tammeka,36,4,8,24,30,79,20,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o Viljandi desistiu de 2013 (RSSSF, est2012.html: ""because of this, Tartu JK Tammeka remained in Meistriliiga"")"
 2013,1,Levadia Tallinn,36,30,1,5,69,24,91,0,campeao,Wikipédia (ordem oficial),
 2013,2,Nõmme Kalju,36,26,6,4,78,23,84,0,,Wikipédia (ordem oficial),
 2013,3,Sillamäe Kalev,36,23,6,7,75,22,75,0,,Wikipédia (ordem oficial),
@@ -368,7 +368,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021,7,Kuressaare,30,10,4,16,39,47,34,0,,"RSSSF (play-off do título, do 5º lugar e do rebaixamento)",
 2021,8,Viljandi Tulevik,30,9,3,18,39,62,30,0,,"RSSSF (play-off do título, do 5º lugar e do rebaixamento)","não caiu: desistiu por problemas financeiros depois da temporada, o que manteve o Vaprus na liga (RSSSF, est2021.html: ""after the season, Viljandi Tulevik voluntary withdrew because of financial reasons; because of this Pärnu Vaprus remained at the top level"")"
 2021,9,Tartu Tammeka,30,7,4,19,34,72,25,0,,"RSSSF (play-off do título, do 5º lugar e do rebaixamento)",
-2021,10,Pärnu Vaprus,30,5,3,22,24,88,18,0,,"RSSSF (play-off do título, do 5º lugar e do rebaixamento)",
+2021,10,Pärnu Vaprus,30,5,3,22,24,88,18,0,,"RSSSF (play-off do título, do 5º lugar e do rebaixamento)","rebaixado em campo, readmitido: o Viljandi Tulevik desistiu depois da temporada (RSSSF, est2021.html: ""because of this Pärnu Vaprus remained at the top level"")"
 2022,1,Flora (Tallinn),36,31,4,1,94,21,97,0,campeao,Wikipédia (ordem oficial),
 2022,2,Levadia Tallinn,36,24,7,5,74,25,79,0,,Wikipédia (ordem oficial),
 2022,3,Paide Linnameeskond,36,19,8,9,84,37,65,0,,Wikipédia (ordem oficial),
@@ -377,8 +377,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022,6,Tartu Tammeka,36,10,9,17,38,57,39,0,,Wikipédia (ordem oficial),
 2022,7,Narva Trans,36,10,8,18,43,58,38,0,,Wikipédia (ordem oficial),
 2022,8,Tallinna Kalev,36,10,5,21,42,92,35,0,,Wikipédia (ordem oficial),
-2022,9,Tallinna Legion,36,6,8,22,34,82,22,-4,rebaixado,Wikipédia (ordem oficial),4 pontos a menos por não cumprir as regras de licenciamento de clubes
-2022,10,Pärnu Vaprus,36,3,2,31,32,96,11,0,,Wikipédia (ordem oficial),
+2022,9,Tallinna Legion,36,6,8,22,34,82,22,-4,,Wikipédia (ordem oficial),"4 pontos a menos por não cumprir as regras de licenciamento de clubes; não caiu: 9º, ganhou a barragem (Elva 0-3 Legion), mas desistiu antes de 2023, o que manteve o Vaprus na liga (RSSSF, est2022.html: ""as Legion withdrew before the 2023 season, Vaprus were reprieved from relegation"")"
+2022,10,Pärnu Vaprus,36,3,2,31,32,96,11,0,,Wikipédia (ordem oficial),"rebaixado em campo, readmitido: o Legion desistiu antes de 2023 (RSSSF, est2022.html: ""as Legion withdrew before the 2023 season, Vaprus were reprieved from relegation"")"
 2023,1,Flora (Tallinn),36,23,10,3,74,24,79,0,campeao,Wikipédia (ordem oficial),
 2023,2,Levadia Tallinn,36,22,11,3,67,24,77,0,,Wikipédia (ordem oficial),
 2023,3,Tallinna Kalev,36,14,11,11,49,41,53,0,,Wikipédia (ordem oficial),"pontos no confronto direto: Tallinna Kalev 8, Paide Linnameeskond 2"

@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 1207 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1732 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1905 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 2404 | 38% | 0% | 61% | 0% | 0% | 0% | 0% | 3% | 0.0 |
+| 1990s | 2404 | 41% | 0% | 61% | 0% | 0% | 0% | 0% | 3% | 0.0 |
 | 2000s | 1880 | 100% | 14% | 100% | 0% | 0% | 0% | 0% | 80% | 0.0 |
 | 2010s | 1840 | 100% | 92% | 100% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 1094 | 100% | 100% | 99% | 0% | 0% | 0% | 0% | 0% | 0.0 |
@@ -239,7 +239,7 @@ Registradas em `coleta/alb-1/importar.py`; cada uma também aparece no relatóri
 - Artilheiro só nas 13 temporadas cuja página da RSSSF o traz.
 - Fora do escopo (decisão do Guilherme, 23/12/2026): os torneios da ocupação italiana (1939, 1940 e 1942), a 1948/49 anulada (alba49.html), as barragens com a 2ª divisão e 2026/27.
 - A hora do ogol vem no horário de Brasília e passa para a hora local em hora_ogol (fuso.hora_local). A que cai depois da meia-noite local é a hora desconhecida, e o jogo fica sem hora, com aviso na temporada. Os 4 jogos de 2023/24 com essa hora ficam no dia seguinte, o da RSSSF e do transfermarkt (CORRIGE_OGOL, 25/12/2026). Os 2 de 2008/09 ficam com a data do ogol, que é também a da RSSSF.
-- Intervalo de datas (D-228, 25/12/2026): 143 jogos de 1996/97 a 1998/99 estão sob intervalo nas rodadas da RSSSF ("Round 2 [Sep 20,21]"). Ficam sem data, com "data entre ... (a página dá só o intervalo)", 95 deles: os 8 de 1996/97, sem outra fonte, e 87 de 1997/98 e 1998/99, em rodadas em que o ogol põe todos os jogos do intervalo num dia só, o da rodada. Os outros 48, de 1998/99, ficam com a data do ogol, que dá dias diferentes no intervalo; 24 deles caem fora do intervalo, quase sempre 1 dia antes, e a observação diz.
+- Intervalo de datas (D-228 e D-245, 26/12/2026): 143 jogos de 1996/97 a 1998/99 estão sob intervalo nas rodadas da RSSSF ("Round 2 [Sep 20,21]"). 96 ficam com o dia do ogol dentro do intervalo, com "(...; dia do ogol)": os 72 de 1997/98, que até 25/12 (PE-58) ficavam sem data, e 24 de 1998/99. 23 ficam sem data: os 8 de 1996/97, sem outra fonte, e 15 de 1998/99 em que o ogol põe a rodada toda num dia fora do intervalo. Os outros 24 de 1998/99 ficam com o dia do ogol fora do intervalo, quase sempre 1 dia antes, porque ele dá dias diferentes na rodada; a observação diz.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
@@ -247,6 +247,7 @@ Registradas em `coleta/alb-1/importar.py`; cada uma também aparece no relatóri
 - Fases: grupos e final em 1931, 1945, 1946 e 1948; 1ª fase e grupos finais acumulados em 1950, 1976/77, 1987/88 e 1988/89; grupo final do zero em 1952; três grupos em sede única em 1996/97; Final Four em 2023/24 e 2024/25; grupo dos 4 em 2025/26, com a metade dos pontos arredondada para baixo. Decisões entre clubes da 1ª divisão (desempates e ordem_decisoes): título em 1930 (os dois W.O.), 1957, 1961, 1965/66 e 1999/00; queda em 1937, 1977/78, 2002/03 e 2005/06; Intertoto em 1999/00.
 - ogol corrigido: 2 placares de 2009/10 (Kastrioti 1-2 Skënderbeu e o W.O. de Vllaznia x Skënderbeu); 3 mandos (Vllaznia 1-1 Lushnja em 2008/09 e 2 jogos de Skënderbeu x Vllaznia em 2016/17); e 1 jogo trocado em 1999/00 (Bylis 2-1 Dinamo City no lugar de um Elbasani 0-0 Flamurtari repetido). Derrota para os dois: 1965/66 (Labinoti x Traktori) e 1966/67 (17 Nëntori x Partizani). Não caíram (D-18): SK Vlora e Muzaka em 1931 e Elbasani em 1932 (sem 2ª divisão em campo); Bardhyli e Dragoi em 1937 (a guerra); Liria e Ylli em 1945 (dissolvidos); Besa, Apolonia, Erzeni e Spartaku Kuçova em 1946 (desistiram); Vlora em 1948 (jogou a de 1949 e foi excluída); Lezha em 1950 (desistiu); Dinamo Vlora em 1952 (substituída); Dinamo Durrës, Dinamo Shkodra, Luftëtari Tiranë e Tekstilisti em 1955; Bylis em 2013/14 e Kamza em 2018/19 (excluídos).
 - Identidade 1 (23/12/2026): 47 clubes pelos links da Wikipédia (_redirecionamentos.json). Os nomes do regime comunista e os de 1949, que são só a cidade, ficam com o clube do artigo e com o nome da época (epoca:). Uma exceção aprovada: a Dinamo Durrës fica separada do Teuta. Ficam à parte os links vermelhos (Dinamo Shkodra, Dinamo Vlora, Spartaku Korçë, Spartaku Shkodër), os nomes sem link de 1945 (Liria Korçë, Ylli Shkodër) e o AF Elbasani, que tem artigo próprio.
+- Parecer de 26/12/2026. Item 4: 7 W.O. da matriz ("Match awarded.": 6 de 1966/67 e o Albpetrol x Tirana de 1996/97) com "awd". D-247: os eliminados na 1ª fase de 1931, 1948 e 1952 (grupos de tamanhos diferentes) pelos pontos por jogo. A trava "pontos fora de ordem" acusa 13 casos de 1936 a 1952: a Wikipédia e a RSSSF divergem na ordem, ou a matriz não fecha. Sem 3ª fonte, fica a ordem da Wikipédia (AVISO, decisão pendente).
 
 ## 10. Arquivos
 

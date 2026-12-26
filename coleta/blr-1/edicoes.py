@@ -60,8 +60,8 @@ def janela(t: str) -> tuple[str, str]:
         return f"{ano_inicio(t)}-07-01", f"{ano_inicio(t) + 1}-07-15"
     if t == "1992":
         return "1992-04-01", "1992-06-30"
-    if t == "1995":
-        return "1995-07-15", "1995-12-15"
+    if t == "1995":   # (de 10/07 a 06/11/1995: Wikipédia ru, "Чемпионат Белоруссии по футболу 1995")
+        return "1995-07-01", "1995-12-15"
     return f"{t}-01-01", f"{t}-12-31"
 
 

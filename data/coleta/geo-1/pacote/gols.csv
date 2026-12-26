@@ -88,9 +88,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0059,Torpedo Kutaisi,Gogiashvili,35,,normal,RSSSF
 1999-00-0059,Torpedo Kutaisi,Megreladze,81,,normal,RSSSF
 1999-00-0060,Samtredia,Delidze,75,,normal,RSSSF
-1999-00-0060,Merani Tbilisi,Metreveli,64,,normal,RSSSF
+1999-00-0060,Tbilisi,Metreveli,64,,normal,RSSSF
 1999-00-0061,Kolkheti Khobi,Kvekveskiri,17,,normal,RSSSF
-1999-00-0061,Merani Tbilisi,Tolordava,25,,normal,RSSSF
+1999-00-0061,Tbilisi,Tolordava,25,,normal,RSSSF
 1999-00-0062,Kolkheti-1913 Poti,Trapaidze,16,,normal,RSSSF
 1999-00-0062,Kolkheti-1913 Poti,Gogoladze,45,,normal,RSSSF
 1999-00-0063,TSU Tbilisi,Tsutsunava,17,,normal,RSSSF
@@ -100,24 +100,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0064,Dila Gori,Tokadze,60,,normal,RSSSF
 1999-00-0064,Dila Gori,Sultanishvili,79,,normal,RSSSF
 1999-00-0073,Dila Gori,Z.Aianidi,60,,contra,RSSSF
-1999-00-0074,Merani Tbilisi,B.Ambidze,35,,normal,RSSSF
-1999-00-0074,Kolkheti-1913 Poti,Gaganidze,32,,normal,RSSSF
-1999-00-0074,Kolkheti-1913 Poti,Trapaidze,89,,normal,RSSSF
-1999-00-0075,Samtredia,Gegeshidze,89,,penalti,RSSSF
+1999-00-0074,Samtredia,Gegeshidze,89,,penalti,RSSSF
+1999-00-0075,Tbilisi,B.Ambidze,35,,normal,RSSSF
+1999-00-0075,Kolkheti-1913 Poti,Gaganidze,32,,normal,RSSSF
+1999-00-0075,Kolkheti-1913 Poti,Trapaidze,89,,normal,RSSSF
 1999-00-0077,Dila Gori,Sultanishvili,66,,normal,RSSSF
 1999-00-0077,Dila Gori,Arutyunyan,88,,normal,RSSSF
 1999-00-0078,Kolkheti Khobi,Chichinadze,70,,normal,RSSSF
 1999-00-0078,Torpedo Kutaisi,Ionanidze,60,,normal,RSSSF
 1999-00-0078,Torpedo Kutaisi,Ionanidze,74,,normal,RSSSF
 1999-00-0079,Kolkheti-1913 Poti,Gogoladze,49,,normal,RSSSF
-1999-00-0081,Merani Tbilisi,Devidze,18,,normal,RSSSF
-1999-00-0081,Merani Tbilisi,Devidze,56,,normal,RSSSF
-1999-00-0081,Merani Tbilisi,Davitashvili,50,,normal,RSSSF
-1999-00-0081,Dila Gori,Margishvili,86,,normal,RSSSF
-1999-00-0082,Samtredia,Ivechiani,35,,normal,RSSSF
-1999-00-0082,Samtredia,Khmaladze,39,,normal,RSSSF
-1999-00-0082,Kolkheti Khobi,Danelia,86,,normal,RSSSF
-1999-00-0083,TSU Tbilisi,Glazava,35,,normal,RSSSF
+1999-00-0081,Samtredia,Ivechiani,35,,normal,RSSSF
+1999-00-0081,Samtredia,Khmaladze,39,,normal,RSSSF
+1999-00-0081,Kolkheti Khobi,Danelia,86,,normal,RSSSF
+1999-00-0082,TSU Tbilisi,Glazava,35,,normal,RSSSF
+1999-00-0083,Tbilisi,Devidze,18,,normal,RSSSF
+1999-00-0083,Tbilisi,Devidze,56,,normal,RSSSF
+1999-00-0083,Tbilisi,Davitashvili,50,,normal,RSSSF
+1999-00-0083,Dila Gori,Margishvili,86,,normal,RSSSF
 1999-00-0084,Torpedo Kutaisi,Megreladze,7,,normal,RSSSF
 1999-00-0084,Torpedo Kutaisi,Megreladze,29,,normal,RSSSF
 1999-00-0084,Torpedo Kutaisi,Ionanidze,27,,normal,RSSSF
@@ -134,8 +134,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0094,Kolkheti-1913 Poti,Gvasalia,11,,normal,RSSSF
 1999-00-0094,Kolkheti-1913 Poti,Shalamberidze,13,,normal,RSSSF
 1999-00-0094,Kolkheti-1913 Poti,Gaganidze,60,,normal,RSSSF
-1999-00-0095,Merani Tbilisi,Ambidze,79,,normal,RSSSF
-1999-00-0095,Merani Tbilisi,Davitashvili,90,,normal,RSSSF
+1999-00-0095,Tbilisi,Ambidze,79,,normal,RSSSF
+1999-00-0095,Tbilisi,Davitashvili,90,,normal,RSSSF
 1999-00-0096,Torpedo Kutaisi,Ionanidze,2,,normal,RSSSF
 1999-00-0096,Torpedo Kutaisi,Ionanidze,60,,normal,RSSSF
 1999-00-0096,Torpedo Kutaisi,Ionanidze,72,,normal,RSSSF
@@ -169,9 +169,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0116,Torpedo Kutaisi,Ionanidze,58,,normal,RSSSF
 1999-00-0116,Torpedo Kutaisi,Ionanidze,65,,normal,RSSSF
 1999-00-0116,Kolkheti-1913 Poti,Kobuladze,80,,normal,RSSSF
-1999-00-0117,Dinamo Batumi,A.Mujiri,16,,normal,RSSSF
-1999-00-0117,Dinamo Batumi,Glonti,90,,normal,RSSSF
-1999-00-0117,Torpedo Kutaisi,D.Janashia,31,,normal,RSSSF
+1999-00-0120,Dinamo Batumi,A.Mujiri,16,,normal,RSSSF
+1999-00-0120,Dinamo Batumi,Glonti,90,,normal,RSSSF
+1999-00-0120,Torpedo Kutaisi,D.Janashia,31,,normal,RSSSF
 1999-00-0122,Sioni Bolnisi,Isiani,25,,penalti,RSSSF
 1999-00-0123,Torpedo Kutaisi,Akhvlediani,25,,normal,RSSSF
 1999-00-0123,Torpedo Kutaisi,D.Janashia,72,,normal,RSSSF
@@ -283,16 +283,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0170,Locomotive Tbilisi,Khurodze,84,,normal,RSSSF
 1999-00-0170,Locomotive Tbilisi,Dzodzuashvili,76,,normal,RSSSF
 1999-00-0170,Kolkheti Khobi,Z.Aianidi,85,,normal,RSSSF
-1999-00-0171,Merani Tbilisi,Tolordava,64,,penalti,RSSSF
+1999-00-0171,Tbilisi,Tolordava,64,,penalti,RSSSF
 1999-00-0172,TSU Tbilisi,Tsotsonava,68,,normal,RSSSF
 1999-00-0177,TSU Tbilisi,Tsutsunava,85,,normal,RSSSF
 1999-00-0177,TSU Tbilisi,Dekanosidze,90,,normal,RSSSF
-1999-00-0180,Norchi Dinamoeli,Goncharov,65,,normal,RSSSF
-1999-00-0180,Norchi Dinamoeli,Burduli,66,,normal,RSSSF
-1999-00-0180,Norchi Dinamoeli,Gadelia,82,,normal,RSSSF
+1999-00-0179,Norchi Dinamoeli,Goncharov,65,,normal,RSSSF
+1999-00-0179,Norchi Dinamoeli,Burduli,66,,normal,RSSSF
+1999-00-0179,Norchi Dinamoeli,Gadelia,82,,normal,RSSSF
 1999-00-0181,Kolkheti Khobi,Chitaia,81,,normal,RSSSF
-1999-00-0181,Merani Tbilisi,Kvetenadze,30,,penalti,RSSSF
-1999-00-0181,Merani Tbilisi,Kakabadze,37,,normal,RSSSF
+1999-00-0181,Tbilisi,Kvetenadze,30,,penalti,RSSSF
+1999-00-0181,Tbilisi,Kakabadze,37,,normal,RSSSF
 1999-00-0182,Locomotive Tbilisi,Goderdzishvili,73,,penalti,RSSSF
 1999-00-0183,Samgurali Tskaltubo,Giorgobiani,44,,normal,RSSSF
 1999-00-0183,Samgurali Tskaltubo,Khundadze,65,,normal,RSSSF
@@ -301,10 +301,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0185,Arsenali Tbilisi,Kakashvili,10,,normal,RSSSF
 1999-00-0185,Arsenali Tbilisi,Suladze,75,,normal,RSSSF
 1999-00-0185,Samgurali Tskaltubo,Dzagnidze,80,,normal,RSSSF
-1999-00-0186,Merani Tbilisi,Kvetenadze,4,,penalti,RSSSF
-1999-00-0187,Metalurgi Rustavi,V.Kilasonia,16,,normal,RSSSF
-1999-00-0187,Metalurgi Rustavi,G.Kilasonia,44,,normal,RSSSF
-1999-00-0188,Locomotive Tbilisi,Rusia,76,,normal,RSSSF
+1999-00-0186,Metalurgi Rustavi,V.Kilasonia,16,,normal,RSSSF
+1999-00-0186,Metalurgi Rustavi,G.Kilasonia,44,,normal,RSSSF
+1999-00-0187,Locomotive Tbilisi,Rusia,76,,normal,RSSSF
+1999-00-0188,Tbilisi,Kvetenadze,4,,penalti,RSSSF
 1999-00-0189,Arsenali Tbilisi,Gadelia,13,,normal,RSSSF
 1999-00-0189,Arsenali Tbilisi,Gadelia,68,,normal,RSSSF
 1999-00-0189,Arsenali Tbilisi,Tsivtsivadze,48,,normal,RSSSF
@@ -321,8 +321,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0193,TSU Tbilisi,Beradze,70,,normal,RSSSF
 1999-00-0193,TSU Tbilisi,Tsotsonava,72,,normal,RSSSF
 1999-00-0193,TSU Tbilisi,Adamia,76,,normal,RSSSF
-1999-00-0194,Merani Tbilisi,Rostiashvili,31,,normal,RSSSF
-1999-00-0195,Metalurgi Rustavi,Mishveladze,30,,normal,RSSSF
+1999-00-0194,Metalurgi Rustavi,Mishveladze,30,,normal,RSSSF
+1999-00-0196,Tbilisi,Rostiashvili,31,,normal,RSSSF
 1999-00-0197,Locomotive Tbilisi,Jugeli,5,,normal,RSSSF
 1999-00-0197,Locomotive Tbilisi,Jugeli,73,,normal,RSSSF
 1999-00-0197,Locomotive Tbilisi,Rusia,8,,normal,RSSSF
@@ -330,34 +330,34 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0197,Locomotive Tbilisi,Khizanishvili,44,,normal,RSSSF
 1999-00-0197,Locomotive Tbilisi,Abramidze,87,,normal,RSSSF
 1999-00-0197,Locomotive Tbilisi,Kvaratskhelia,89,,normal,RSSSF
-1999-00-0198,Merani Tbilisi,Kakabadze,5,,normal,RSSSF
-1999-00-0198,Merani Tbilisi,Davitashvili,22,,normal,RSSSF
-1999-00-0198,Merani Tbilisi,Devidze,35,,normal,RSSSF
-1999-00-0198,Merani Tbilisi,Devidze,70,,normal,RSSSF
-1999-00-0199,Metalurgi Rustavi,V.Kilasonia,39,,normal,RSSSF
-1999-00-0199,Metalurgi Rustavi,V.Kilasonia,45,,normal,RSSSF
-1999-00-0199,Metalurgi Rustavi,V.Kilasonia,85,,normal,RSSSF
-1999-00-0200,Samgurali Tskaltubo,Darsadze,19,,normal,RSSSF
-1999-00-0200,Samgurali Tskaltubo,Sukhiashvili,55,,normal,RSSSF
-1999-00-0200,Samgurali Tskaltubo,Kvernadze,63,,normal,RSSSF
-1999-00-0200,TSU Tbilisi,Eradze,16,,normal,RSSSF
+1999-00-0198,Metalurgi Rustavi,V.Kilasonia,39,,normal,RSSSF
+1999-00-0198,Metalurgi Rustavi,V.Kilasonia,45,,normal,RSSSF
+1999-00-0198,Metalurgi Rustavi,V.Kilasonia,85,,normal,RSSSF
+1999-00-0199,Samgurali Tskaltubo,Darsadze,19,,normal,RSSSF
+1999-00-0199,Samgurali Tskaltubo,Sukhiashvili,55,,normal,RSSSF
+1999-00-0199,Samgurali Tskaltubo,Kvernadze,63,,normal,RSSSF
+1999-00-0199,TSU Tbilisi,Eradze,16,,normal,RSSSF
+1999-00-0200,Tbilisi,Kakabadze,5,,normal,RSSSF
+1999-00-0200,Tbilisi,Davitashvili,22,,normal,RSSSF
+1999-00-0200,Tbilisi,Devidze,35,,normal,RSSSF
+1999-00-0200,Tbilisi,Devidze,70,,normal,RSSSF
 1999-00-0205,TSU Tbilisi,Tsotsonava,9,,normal,RSSSF
 1999-00-0205,TSU Tbilisi,Tsotsonava,37,,normal,RSSSF
 1999-00-0206,Kolkheti Khobi,Chitaia,10,,normal,RSSSF
 1999-00-0206,Norchi Dinamoeli,Chivadze,30,,normal,RSSSF
 1999-00-0206,Norchi Dinamoeli,Mancharauli,71,,normal,RSSSF
 1999-00-0207,Metalurgi Rustavi,V.Kilasonia,11,,normal,RSSSF
-1999-00-0207,Merani Tbilisi,Kobesashvili,32,,normal,RSSSF
+1999-00-0207,Tbilisi,Kobesashvili,32,,normal,RSSSF
 1999-00-0208,Samgurali Tskaltubo,Kutateladze,31,,normal,RSSSF
 1999-00-0209,TSU Tbilisi,Tsotsonava,20,,normal,RSSSF
 1999-00-0209,TSU Tbilisi,Tsotsonava,85,,normal,RSSSF
 1999-00-0209,TSU Tbilisi,Tsotsonava,89,,normal,RSSSF
 1999-00-0209,TSU Tbilisi,Adamia,88,,normal,RSSSF
 1999-00-0210,Locomotive Tbilisi,Jugeli,68,,normal,RSSSF
-1999-00-0211,Merani Tbilisi,Davitashvili,90,,normal,RSSSF
-1999-00-0212,Metalurgi Rustavi,V.Kilasonia,83,,normal,RSSSF
-1999-00-0212,Samgurali Tskaltubo,Kutateladze,30,,normal,RSSSF
-1999-00-0212,Samgurali Tskaltubo,Darsadze,87,,normal,RSSSF
+1999-00-0211,Metalurgi Rustavi,V.Kilasonia,83,,normal,RSSSF
+1999-00-0211,Samgurali Tskaltubo,Kutateladze,30,,normal,RSSSF
+1999-00-0211,Samgurali Tskaltubo,Darsadze,87,,normal,RSSSF
+1999-00-0212,Tbilisi,Davitashvili,90,,normal,RSSSF
 1999-00-0213,Kolkheti Khobi,V.Chitaia,65,,normal,RSSSF
 1999-00-0213,Metalurgi Rustavi,V.Kilasonia,26,,normal,RSSSF
 1999-00-0213,Metalurgi Rustavi,V.Kilasonia,58,,normal,RSSSF
@@ -369,19 +369,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-00-0215,Samgurali Tskaltubo,Kutateladze,75,,normal,RSSSF
 1999-00-0216,TSU Tbilisi,Eradze,34,,normal,RSSSF
 1999-00-0216,TSU Tbilisi,Adamia,54,,normal,RSSSF
-1999-00-0216,Merani Tbilisi,Rostiashvili,30,,normal,RSSSF
+1999-00-0216,Tbilisi,Rostiashvili,30,,normal,RSSSF
 1999-00-0217,Samgurali Tskaltubo,Sukhiashvili,23,,penalti,RSSSF
 1999-00-0217,Samgurali Tskaltubo,Kutateladze,27,,normal,RSSSF
-1999-00-0218,Merani Tbilisi,Davitashvili,72,,normal,RSSSF
-1999-00-0218,Merani Tbilisi,Davitashvili,85,,normal,RSSSF
-1999-00-0218,Merani Tbilisi,Rostiashvili,88,,normal,RSSSF
-1999-00-0218,Locomotive Tbilisi,Goderdzishvili,20,,normal,RSSSF
-1999-00-0219,Metalurgi Rustavi,Kitashvili,66,,normal,RSSSF
-1999-00-0219,Metalurgi Rustavi,V.Kilasonia,81,,normal,RSSSF
-1999-00-0220,Norchi Dinamoeli,Gadelia,21,,normal,RSSSF
-1999-00-0220,Norchi Dinamoeli,Gadelia,27,,normal,RSSSF
-1999-00-0221,Merani Tbilisi,Purtseladze,48,,normal,RSSSF
-1999-00-0221,Merani Tbilisi,Davitashvili,90,,normal,RSSSF
+1999-00-0218,Metalurgi Rustavi,Kitashvili,66,,normal,RSSSF
+1999-00-0218,Metalurgi Rustavi,V.Kilasonia,81,,normal,RSSSF
+1999-00-0219,Norchi Dinamoeli,Gadelia,21,,normal,RSSSF
+1999-00-0219,Norchi Dinamoeli,Gadelia,27,,normal,RSSSF
+1999-00-0220,Tbilisi,Davitashvili,72,,normal,RSSSF
+1999-00-0220,Tbilisi,Davitashvili,85,,normal,RSSSF
+1999-00-0220,Tbilisi,Rostiashvili,88,,normal,RSSSF
+1999-00-0220,Locomotive Tbilisi,Goderdzishvili,20,,normal,RSSSF
+1999-00-0221,Tbilisi,Purtseladze,48,,normal,RSSSF
+1999-00-0221,Tbilisi,Davitashvili,90,,normal,RSSSF
 1999-00-0222,Locomotive Tbilisi,Jugeli,24,,penalti,RSSSF
 1999-00-0222,Locomotive Tbilisi,Jugeli,60,,penalti,RSSSF
 1999-00-0222,Metalurgi Rustavi,Kiteishvili,42,,normal,RSSSF
@@ -400,17 +400,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0001,WIT Georgia,L.Nozadze,16,,normal,RSSSF
 2000-01-0001,WIT Georgia,G.Koridze,24,,normal,RSSSF
 2000-01-0001,WIT Georgia,Kipiani,76,,normal,RSSSF
-2000-01-0002,Merani Tbilisi,D.Goderdzishvili,8,,normal,RSSSF
-2000-01-0003,Metalurgi Rustavi,Kiteishvili,62,,normal,RSSSF
-2000-01-0003,Metalurgi Rustavi,Kiteishvili,72,,normal,RSSSF
-2000-01-0003,Metalurgi Rustavi,K.Aladashvili,80,,normal,RSSSF
-2000-01-0003,Dinamo Batumi,A.Mudzhiri,18,,penalti,RSSSF
-2000-01-0004,Locomotive Tbilisi,Goncharov,33,,normal,RSSSF
-2000-01-0005,Dinamo Tbilisi,I.Vashakidze,65,,normal,RSSSF
+2000-01-0002,Metalurgi Rustavi,Kiteishvili,62,,normal,RSSSF
+2000-01-0002,Metalurgi Rustavi,Kiteishvili,72,,normal,RSSSF
+2000-01-0002,Metalurgi Rustavi,K.Aladashvili,80,,normal,RSSSF
+2000-01-0002,Dinamo Batumi,A.Mudzhiri,18,,penalti,RSSSF
+2000-01-0003,Locomotive Tbilisi,Goncharov,33,,normal,RSSSF
+2000-01-0004,Dinamo Tbilisi,I.Vashakidze,65,,normal,RSSSF
+2000-01-0005,Tbilisi,D.Goderdzishvili,8,,normal,RSSSF
 2000-01-0006,Torpedo Kutaisi,Ionanidze,52,,normal,RSSSF
 2000-01-0007,Dila Gori,A.Khmaladze,9,,normal,RSSSF
 2000-01-0007,Dila Gori,Khorguashvili,75,,normal,RSSSF
-2000-01-0007,Merani Tbilisi,Goderdzishvili,84,,normal,RSSSF
+2000-01-0007,Tbilisi,Goderdzishvili,84,,normal,RSSSF
 2000-01-0008,Dinamo Batumi,Aphkhazava,14,,normal,RSSSF
 2000-01-0008,Dinamo Batumi,Aphkhazava,55,,penalti,RSSSF
 2000-01-0008,Dinamo Batumi,Tsutsunava,31,,normal,RSSSF
@@ -427,23 +427,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0011,Locomotive Tbilisi,Rusia,73,,normal,RSSSF
 2000-01-0011,Locomotive Tbilisi,Levan Silagadze,83,,normal,RSSSF
 2000-01-0012,Sioni Bolnisi,Tchankotadze,50,,contra,RSSSF
-2000-01-0013,Merani Tbilisi,Bolkvadze,80,,normal,RSSSF
-2000-01-0013,Merani Tbilisi,Minashvili,90,,normal,RSSSF
-2000-01-0013,WIT Georgia,L.Melkadze,4,,penalti,RSSSF
-2000-01-0013,WIT Georgia,L.Melkadze,35,,normal,RSSSF
-2000-01-0014,Metalurgi Rustavi,Mishvelidze,82,,normal,RSSSF
-2000-01-0015,Dila Gori,Edzhoshvili,80,,normal,RSSSF
-2000-01-0016,Sioni Bolnisi,Isiani,58,,normal,RSSSF
-2000-01-0016,Dinamo Tbilisi,Datuadze,33,,penalti,RSSSF
-2000-01-0016,Dinamo Tbilisi,Gadelia,66,,normal,RSSSF
-2000-01-0017,TSU Tbilisi,Akhaladze,8,,penalti,RSSSF
-2000-01-0017,Locomotive Tbilisi,Davitashvili,6,,normal,RSSSF
-2000-01-0017,Locomotive Tbilisi,Rusia,35,,normal,RSSSF
-2000-01-0017,Locomotive Tbilisi,G.Shengelia,43,,normal,RSSSF
-2000-01-0017,Locomotive Tbilisi,G.Shengelia,54,,normal,RSSSF
-2000-01-0017,Locomotive Tbilisi,G.Shengelia,87,,normal,RSSSF
+2000-01-0013,Metalurgi Rustavi,Mishvelidze,82,,normal,RSSSF
+2000-01-0014,Dila Gori,Edzhoshvili,80,,normal,RSSSF
+2000-01-0015,Sioni Bolnisi,Isiani,58,,normal,RSSSF
+2000-01-0015,Dinamo Tbilisi,Datuadze,33,,penalti,RSSSF
+2000-01-0015,Dinamo Tbilisi,Gadelia,66,,normal,RSSSF
+2000-01-0016,TSU Tbilisi,Akhaladze,8,,penalti,RSSSF
+2000-01-0016,Locomotive Tbilisi,Davitashvili,6,,normal,RSSSF
+2000-01-0016,Locomotive Tbilisi,Rusia,35,,normal,RSSSF
+2000-01-0016,Locomotive Tbilisi,G.Shengelia,43,,normal,RSSSF
+2000-01-0016,Locomotive Tbilisi,G.Shengelia,54,,normal,RSSSF
+2000-01-0016,Locomotive Tbilisi,G.Shengelia,87,,normal,RSSSF
+2000-01-0017,Tbilisi,Bolkvadze,80,,normal,RSSSF
+2000-01-0017,Tbilisi,Minashvili,90,,normal,RSSSF
+2000-01-0017,WIT Georgia,L.Melkadze,4,,penalti,RSSSF
+2000-01-0017,WIT Georgia,L.Melkadze,35,,normal,RSSSF
 2000-01-0018,Torpedo Kutaisi,Ionanidze,20,,normal,RSSSF
-2000-01-0018,Torpedo Kutaisi,Imedadze (,42,,normal,RSSSF
+2000-01-0018,Torpedo Kutaisi,Imedadze,42,,normal,RSSSF
 2000-01-0019,Dila Gori,Khorguashvili,70,,penalti,RSSSF
 2000-01-0019,Dila Gori,Kotorashvili,90,,normal,RSSSF
 2000-01-0019,Metalurgi Rustavi,Meladze,71,,penalti,RSSSF
@@ -458,17 +458,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0021,TSU Tbilisi,Tsutsunava,83,,normal,RSSSF
 2000-01-0021,TSU Tbilisi,Akhaladze,72,,normal,RSSSF
 2000-01-0022,Torpedo Kutaisi,Ionanidze,62,,normal,RSSSF
-2000-01-0023,Merani Tbilisi,D.Goderdzishvili,13,,normal,RSSSF
-2000-01-0023,Merani Tbilisi,D.Goderdzishvili,77,,normal,RSSSF
-2000-01-0023,Merani Tbilisi,D.Goderdzishvili,84,,penalti,RSSSF
+2000-01-0023,Tbilisi,D.Goderdzishvili,13,,normal,RSSSF
+2000-01-0023,Tbilisi,D.Goderdzishvili,77,,normal,RSSSF
+2000-01-0023,Tbilisi,D.Goderdzishvili,84,,penalti,RSSSF
 2000-01-0023,Samtredia,Odikadze,55,,normal,RSSSF
 2000-01-0024,WIT Georgia,Giorgi Koridze,88,,normal,RSSSF
 2000-01-0025,Dinamo Tbilisi,Giorgi V. Mikadze,33,,normal,RSSSF
 2000-01-0025,Dinamo Tbilisi,Kemoklidze,37,,normal,RSSSF
 2000-01-0026,Metalurgi Rustavi,Lasha Silagadze,9,,normal,RSSSF
 2000-01-0026,Metalurgi Rustavi,Mishvelidze,90,,normal,RSSSF
-2000-01-0026,Merani Tbilisi,Tchincharauli,2,,normal,RSSSF
-2000-01-0026,Merani Tbilisi,D.Goderdzishvili,30,,normal,RSSSF
+2000-01-0026,Tbilisi,Tchincharauli,2,,normal,RSSSF
+2000-01-0026,Tbilisi,D.Goderdzishvili,30,,normal,RSSSF
 2000-01-0027,TSU Tbilisi,Gagnidze,10,,contra,RSSSF
 2000-01-0027,TSU Tbilisi,Gotsiridze,30,,normal,RSSSF
 2000-01-0027,TSU Tbilisi,Eradze,89,,normal,RSSSF
@@ -484,7 +484,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0033,Locomotive Tbilisi,Gogichaishvili,35,,penalti,RSSSF
 2000-01-0033,Locomotive Tbilisi,Goncharov,37,,normal,RSSSF
 2000-01-0033,Locomotive Tbilisi,Dzodzuashvili,88,,normal,RSSSF
-2000-01-0034,Merani Tbilisi,Devidze,82,,normal,RSSSF
+2000-01-0035,Tbilisi,Devidze,82,,normal,RSSSF
 2000-01-0036,WIT Georgia,L.Melkadze,48,,normal,RSSSF
 2000-01-0037,Dinamo Batumi,Ghlonti,49,,normal,RSSSF
 2000-01-0037,Locomotive Tbilisi,Rusia,35,,normal,RSSSF
@@ -499,13 +499,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0041,TSU Tbilisi,Gotsiridze,39,,normal,RSSSF
 2000-01-0042,Torpedo Kutaisi,Ionanidze,65,,penalti,RSSSF
 2000-01-0042,Torpedo Kutaisi,Imedadze,87,,normal,RSSSF
-2000-01-0042,Merani Tbilisi,Goderdzishvili,16,,normal,RSSSF
+2000-01-0042,Tbilisi,Goderdzishvili,16,,normal,RSSSF
 2000-01-0044,Kolkheti-1913 Poti,Kuntelia,52,,normal,RSSSF
-2000-01-0046,Metalurgi Rustavi,Mishvelidze,66,,normal,RSSSF
-2000-01-0046,TSU Tbilisi,A.Bokeria,65,,normal,RSSSF
-2000-01-0047,Torpedo Kutaisi,Chkhetiani,30,,normal,RSSSF
-2000-01-0047,Torpedo Kutaisi,Akvlediani,40,,normal,RSSSF
-2000-01-0047,Torpedo Kutaisi,Guchua,53,,normal,RSSSF
+2000-01-0045,Metalurgi Rustavi,Mishvelidze,66,,normal,RSSSF
+2000-01-0045,TSU Tbilisi,A.Bokeria,65,,normal,RSSSF
+2000-01-0046,Torpedo Kutaisi,Chkhetiani,30,,normal,RSSSF
+2000-01-0046,Torpedo Kutaisi,Akvlediani,40,,normal,RSSSF
+2000-01-0046,Torpedo Kutaisi,Guchua,53,,normal,RSSSF
 2000-01-0048,WIT Georgia,Dekanosidze,65,,normal,RSSSF
 2000-01-0049,Dinamo Batumi,A.Mudzhiri,56,,normal,RSSSF
 2000-01-0049,Dinamo Batumi,Apkhazava,60,,normal,RSSSF
@@ -525,17 +525,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0054,Locomotive Tbilisi,Tchitchveishvili,65,,normal,RSSSF
 2000-01-0054,Locomotive Tbilisi,Gogichaishvili,76,,normal,RSSSF
 2000-01-0054,Kolkheti-1913 Poti,Ghaghanidze,39,,normal,RSSSF
-2000-01-0055,Merani Tbilisi,Goderdzishvili,26,,normal,RSSSF
-2000-01-0055,Dinamo Batumi,Apkhazava,84,,penalti,RSSSF
-2000-01-0056,Metalurgi Rustavi,Iremashvili,40,,contra,RSSSF
-2000-01-0056,Sioni Bolnisi,Moseshvili,6,,normal,RSSSF
-2000-01-0056,Sioni Bolnisi,Gamtsemlidze,37,,normal,RSSSF
-2000-01-0057,Dinamo Tbilisi,Gadelia,52,,normal,RSSSF
-2000-01-0057,Dinamo Tbilisi,Datvadze,68,,normal,RSSSF
-2000-01-0057,Dinamo Tbilisi,A.Sakhvadze,73,,normal,RSSSF
-2000-01-0057,Dinamo Tbilisi,K.Gogoladze,78,,normal,RSSSF
-2000-01-0057,Dinamo Tbilisi,Zirakishvili,88,,normal,RSSSF
-2000-01-0058,Torpedo Kutaisi,Asatiani,24,,normal,RSSSF
+2000-01-0055,Metalurgi Rustavi,Iremashvili,40,,contra,RSSSF
+2000-01-0055,Sioni Bolnisi,Moseshvili,6,,normal,RSSSF
+2000-01-0055,Sioni Bolnisi,Gamtsemlidze,37,,normal,RSSSF
+2000-01-0056,Dinamo Tbilisi,Gadelia,52,,normal,RSSSF
+2000-01-0056,Dinamo Tbilisi,Datvadze,68,,normal,RSSSF
+2000-01-0056,Dinamo Tbilisi,A.Sakhvadze,73,,normal,RSSSF
+2000-01-0056,Dinamo Tbilisi,K.Gogoladze,78,,normal,RSSSF
+2000-01-0056,Dinamo Tbilisi,Zirakishvili,88,,normal,RSSSF
+2000-01-0057,Torpedo Kutaisi,Asatiani,24,,normal,RSSSF
+2000-01-0058,Tbilisi,Goderdzishvili,26,,normal,RSSSF
+2000-01-0058,Dinamo Batumi,Apkhazava,84,,penalti,RSSSF
 2000-01-0059,Locomotive Tbilisi,Rusia,9,,normal,RSSSF
 2000-01-0060,Kolkheti-1913 Poti,Kuntelia,16,,normal,RSSSF
 2000-01-0061,Dinamo Batumi,Ghlonti,9,,normal,RSSSF
@@ -556,7 +556,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0002,Dinamo Tbilisi,Mikadze,14,,normal,RSSSF
 2001-02-0002,Dinamo Tbilisi,Bobokhidze,84,,normal,RSSSF
 2001-02-0003,Guria Lanchkhuti,Katsiashvili,68,,normal,RSSSF
-2001-02-0003,Merani Tbilisi,Devidze,8,,normal,RSSSF
+2001-02-0003,Tbilisi,Devidze,8,,normal,RSSSF
 2001-02-0004,Kolkheti-1913 Poti,Panchulidze,15,,normal,RSSSF
 2001-02-0004,Kolkheti-1913 Poti,E.Gvasalia,16,,normal,RSSSF
 2001-02-0004,Kolkheti-1913 Poti,E.Gvasalia,34,,normal,RSSSF
@@ -579,9 +579,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0009,Samgurali Tskaltubo,Darsadze,36,,normal,RSSSF
 2001-02-0009,Samgurali Tskaltubo,Jincharadze,84,,normal,RSSSF
 2001-02-0009,Guria Lanchkhuti,Margishvili,66,,normal,RSSSF
-2001-02-0010,Merani Tbilisi,Gagua,3,,normal,RSSSF
-2001-02-0010,Merani Tbilisi,Davitashvili,85,,normal,RSSSF
-2001-02-0010,Merani Tbilisi,Mukhin,90,,normal,RSSSF
+2001-02-0010,Tbilisi,Gagua,3,,normal,RSSSF
+2001-02-0010,Tbilisi,Davitashvili,85,,normal,RSSSF
+2001-02-0010,Tbilisi,Mukhin,90,,normal,RSSSF
 2001-02-0011,Torpedo Kutaisi,Ashvetia,12,,penalti,RSSSF
 2001-02-0011,Torpedo Kutaisi,Kutateladze,27,,normal,RSSSF
 2001-02-0011,Torpedo Kutaisi,Ionanidze,61,,normal,RSSSF
@@ -592,9 +592,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0015,Kolkheti-1913 Poti,Tsivtsivadze,37,,normal,RSSSF
 2001-02-0015,Kolkheti-1913 Poti,Kvirkvelia,38,,normal,RSSSF
 2001-02-0015,Locomotive Tbilisi,Datvadze,4,,normal,RSSSF
-2001-02-0016,Merani Tbilisi,Davitashvili,30,,normal,RSSSF
-2001-02-0016,Merani Tbilisi,Bajelidze,40,,normal,RSSSF
-2001-02-0016,Merani Tbilisi,Devidze,76,,normal,RSSSF
+2001-02-0016,Tbilisi,Davitashvili,30,,normal,RSSSF
+2001-02-0016,Tbilisi,Bajelidze,40,,normal,RSSSF
+2001-02-0016,Tbilisi,Devidze,76,,normal,RSSSF
 2001-02-0017,WIT Georgia,Melkadze,23,,normal,RSSSF
 2001-02-0017,WIT Georgia,Melkadze,52,,normal,RSSSF
 2001-02-0017,WIT Georgia,Metreveli,83,,normal,RSSSF
@@ -620,12 +620,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0023,Torpedo Kutaisi,Ashvetia,32,,penalti,RSSSF
 2001-02-0023,Torpedo Kutaisi,Didava,82,,normal,RSSSF
 2001-02-0023,Torpedo Kutaisi,Ionanidze,87,,normal,RSSSF
-2001-02-0024,Merani Tbilisi,Davitashvili,50,,normal,RSSSF
+2001-02-0024,Tbilisi,Davitashvili,50,,normal,RSSSF
 2001-02-0025,Dinamo Batumi,Abkhazava,71,,normal,RSSSF
 2001-02-0026,Torpedo Kutaisi,Ashvetia,10,,normal,RSSSF
 2001-02-0026,Torpedo Kutaisi,Ashvetia,19,,normal,RSSSF
 2001-02-0026,Torpedo Kutaisi,Paramonov,86,,normal,RSSSF
-2001-02-0027,Merani Tbilisi,Gagua,57,,normal,RSSSF
+2001-02-0027,Tbilisi,Gagua,57,,normal,RSSSF
 2001-02-0028,Sioni Bolnisi,Isiani,82,,normal,RSSSF
 2001-02-0028,Sioni Bolnisi,Minashvili,89,,normal,RSSSF
 2001-02-0028,Kolkheti-1913 Poti,Tsivtsivadze,17,,normal,RSSSF
@@ -642,8 +642,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0035,Torpedo Kutaisi,Makhviladze,72,,normal,RSSSF
 2001-02-0035,Torpedo Kutaisi,Didava,82,,normal,RSSSF
 2001-02-0035,Dinamo Batumi,Khujadze,56,,normal,RSSSF
-2001-02-0036,Merani Tbilisi,Bajelidze,25,,normal,RSSSF
-2001-02-0036,Merani Tbilisi,Gagua,27,,normal,RSSSF
+2001-02-0036,Tbilisi,Bajelidze,25,,normal,RSSSF
+2001-02-0036,Tbilisi,Gagua,27,,normal,RSSSF
 2001-02-0036,WIT Georgia,Gogoberishvili,77,,penalti,RSSSF
 2001-02-0037,Dinamo Batumi,Machutadze,60,,normal,RSSSF
 2001-02-0037,Dinamo Batumi,Machutadze,63,,normal,RSSSF
@@ -683,10 +683,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0048,Torpedo Kutaisi,Kutateladze,71,,normal,RSSSF
 2001-02-0048,WIT Georgia,Adamia,76,,normal,RSSSF
 2001-02-0049,Dinamo Batumi,V.Darchidze,47,,normal,RSSSF
-2001-02-0050,Merani Tbilisi,I.Shengelia,3,,normal,RSSSF
-2001-02-0050,Merani Tbilisi,I.Shengelia,32,,normal,RSSSF
-2001-02-0050,Merani Tbilisi,S.Davitashvili,48,,normal,RSSSF
-2001-02-0050,Merani Tbilisi,D.Bolkvadze,56,,normal,RSSSF
+2001-02-0051,Tbilisi,I.Shengelia,3,,normal,RSSSF
+2001-02-0051,Tbilisi,I.Shengelia,32,,normal,RSSSF
+2001-02-0051,Tbilisi,S.Davitashvili,48,,normal,RSSSF
+2001-02-0051,Tbilisi,D.Bolkvadze,56,,normal,RSSSF
 2001-02-0052,WIT Georgia,G.Adamia,45,,normal,RSSSF
 2001-02-0052,Kolkheti-1913 Poti,G.Panchulidze,58,,normal,RSSSF
 2001-02-0053,Torpedo Kutaisi,A.Poroshyn,39,,normal,RSSSF
@@ -712,28 +712,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0060,Torpedo Kutaisi,A.Poroshyn,61,,normal,RSSSF
 2001-02-0060,Torpedo Kutaisi,Z.Ionanidze,35,,normal,RSSSF
 2001-02-0060,Torpedo Kutaisi,S.Babunashvili,79,,normal,RSSSF
-2001-02-0060,Merani Tbilisi,S.Davitashvili,38,,normal,RSSSF
-2001-02-0060,Merani Tbilisi,D.Bolkvadze,41,,normal,RSSSF
+2001-02-0060,Tbilisi,S.Davitashvili,38,,normal,RSSSF
+2001-02-0060,Tbilisi,D.Bolkvadze,41,,normal,RSSSF
 2001-02-0061,Dinamo Tbilisi,L.Burduli,20,,normal,RSSSF
 2001-02-0061,Guria Lanchkhuti,K.Metreveli,56,,normal,RSSSF
-2001-02-0062,Merani Tbilisi,V.Gagua,63,,normal,RSSSF
-2001-02-0062,Kolkheti-1913 Poti,Mumladze,51,,normal,RSSSF
-2001-02-0062,Kolkheti-1913 Poti,Mumladze,84,,normal,RSSSF
-2001-02-0063,Metalurgi Zestafoni,Getsadze,31,,normal,RSSSF
-2001-02-0063,Metalurgi Zestafoni,Getsadze,43,,normal,RSSSF
-2001-02-0063,Metalurgi Rustavi,Jugeli,89,,penalti,RSSSF
-2001-02-0064,Samgurali Tskaltubo,Khundadze,75,,normal,RSSSF
-2001-02-0064,Torpedo Kutaisi,Didava,16,,normal,RSSSF
-2001-02-0064,Torpedo Kutaisi,A.Poroshyn,30,,normal,RSSSF
-2001-02-0064,Torpedo Kutaisi,Z.Kutateladze,40,,normal,RSSSF
-2001-02-0064,Torpedo Kutaisi,Z.Ionanidze,77,,normal,RSSSF
+2001-02-0062,Metalurgi Zestafoni,Getsadze,31,,normal,RSSSF
+2001-02-0062,Metalurgi Zestafoni,Getsadze,43,,normal,RSSSF
+2001-02-0062,Metalurgi Rustavi,Jugeli,89,,penalti,RSSSF
+2001-02-0063,Samgurali Tskaltubo,Khundadze,75,,normal,RSSSF
+2001-02-0063,Torpedo Kutaisi,Didava,16,,normal,RSSSF
+2001-02-0063,Torpedo Kutaisi,A.Poroshyn,30,,normal,RSSSF
+2001-02-0063,Torpedo Kutaisi,Z.Kutateladze,40,,normal,RSSSF
+2001-02-0063,Torpedo Kutaisi,Z.Ionanidze,77,,normal,RSSSF
+2001-02-0064,Tbilisi,V.Gagua,63,,normal,RSSSF
+2001-02-0064,Kolkheti-1913 Poti,Mumladze,51,,normal,RSSSF
+2001-02-0064,Kolkheti-1913 Poti,Mumladze,84,,normal,RSSSF
 2001-02-0065,WIT Georgia,A.Gogoberishvili,19,,normal,RSSSF
-2001-02-0066,Merani Tbilisi,L.Bajelidze,10,,normal,RSSSF
-2001-02-0066,Merani Tbilisi,V.Gagua,30,,normal,RSSSF
-2001-02-0066,Merani Tbilisi,V.Gagua,60,,normal,RSSSF
-2001-02-0066,Merani Tbilisi,I.Shengelia,58,,normal,RSSSF
-2001-02-0066,Guria Lanchkhuti,K.Metreveli,15,,normal,RSSSF
-2001-02-0066,Guria Lanchkhuti,Z.Endeladze,78,,normal,RSSSF
+2001-02-0067,Tbilisi,L.Bajelidze,10,,normal,RSSSF
+2001-02-0067,Tbilisi,V.Gagua,30,,normal,RSSSF
+2001-02-0067,Tbilisi,V.Gagua,60,,normal,RSSSF
+2001-02-0067,Tbilisi,I.Shengelia,58,,normal,RSSSF
+2001-02-0067,Guria Lanchkhuti,K.Metreveli,15,,normal,RSSSF
+2001-02-0067,Guria Lanchkhuti,Z.Endeladze,78,,normal,RSSSF
 2001-02-0068,Locomotive Tbilisi,D.Datvadze,20,,normal,RSSSF
 2001-02-0068,Torpedo Kutaisi,Z.Kutateladze,21,,normal,RSSSF
 2001-02-0069,Metalurgi Zestafoni,A.Shekriladze,72,,normal,RSSSF
@@ -760,14 +760,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0077,Locomotive Tbilisi,R.Oniani,85,,normal,RSSSF
 2001-02-0078,Sioni Bolnisi,B.Ambidze,61,,normal,RSSSF
 2001-02-0078,Sioni Bolnisi,S.Isiani,75,,normal,RSSSF
-2001-02-0078,Merani Tbilisi,V.Gagua,5,,normal,RSSSF
+2001-02-0078,Tbilisi,V.Gagua,5,,normal,RSSSF
 2001-02-0079,Locomotive Tbilisi,G.Anchabadze,79,,normal,RSSSF
 2001-02-0079,Locomotive Tbilisi,G.Koridze,86,,normal,RSSSF
-2001-02-0080,Merani Tbilisi,V.Gagua,48,,normal,RSSSF
-2001-02-0080,Merani Tbilisi,S.Davitashvili,58,,normal,RSSSF
-2001-02-0080,Merani Tbilisi,D.Bolkvadze,75,,normal,RSSSF
-2001-02-0081,Samgurali Tskaltubo,K.Janashia,67,,normal,RSSSF
-2001-02-0081,Sioni Bolnisi,B.Shengelia,30,,normal,RSSSF
+2001-02-0080,Samgurali Tskaltubo,K.Janashia,67,,normal,RSSSF
+2001-02-0080,Sioni Bolnisi,B.Shengelia,30,,normal,RSSSF
+2001-02-0081,Tbilisi,V.Gagua,48,,normal,RSSSF
+2001-02-0081,Tbilisi,S.Davitashvili,58,,normal,RSSSF
+2001-02-0081,Tbilisi,D.Bolkvadze,75,,normal,RSSSF
 2001-02-0084,Dinamo Tbilisi,I.Vashakidze,31,,normal,RSSSF
 2001-02-0084,Dinamo Tbilisi,Z.Zirakishvili,81,,normal,RSSSF
 2001-02-0084,Dinamo Batumi,V.Darchidze,47,,normal,RSSSF
@@ -790,13 +790,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0093,Kolkheti-1913 Poti,V.Torchinava,5,,normal,RSSSF
 2001-02-0093,Kolkheti-1913 Poti,M.Kobuladze,67,,normal,RSSSF
 2001-02-0093,Sioni Bolnisi,K.Daushvili,85,,normal,RSSSF
-2001-02-0094,Merani Tbilisi,L.Bajelidze,45,,normal,RSSSF
-2001-02-0094,Metalurgi Zestafoni,B.Amashukeli,63,,normal,RSSSF
-2001-02-0095,Samgurali Tskaltubo,M.Khundadze,70,,normal,RSSSF
-2001-02-0095,Samgurali Tskaltubo,S.Darsadze,90,,normal,RSSSF
-2001-02-0095,Dinamo Batumi,P.Machutadze,24,,normal,RSSSF
-2001-02-0095,Dinamo Batumi,S.Abkhazava,68,,normal,RSSSF
-2001-02-0095,Dinamo Batumi,S.Abkhazava,85,,normal,RSSSF
+2001-02-0094,Samgurali Tskaltubo,M.Khundadze,70,,normal,RSSSF
+2001-02-0094,Samgurali Tskaltubo,S.Darsadze,90,,normal,RSSSF
+2001-02-0094,Dinamo Batumi,P.Machutadze,24,,normal,RSSSF
+2001-02-0094,Dinamo Batumi,S.Abkhazava,68,,normal,RSSSF
+2001-02-0094,Dinamo Batumi,S.Abkhazava,85,,normal,RSSSF
+2001-02-0095,Tbilisi,L.Bajelidze,45,,normal,RSSSF
+2001-02-0095,Metalurgi Zestafoni,B.Amashukeli,63,,normal,RSSSF
 2001-02-0096,Torpedo Kutaisi,Z.Kutateladze,70,,normal,RSSSF
 2001-02-0096,Torpedo Kutaisi,Z.Kutateladze,90,,normal,RSSSF
 2001-02-0096,Torpedo Kutaisi,Z.Ionanidze,76,,normal,RSSSF
@@ -812,18 +812,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0101,Sioni Bolnisi,S.Isiani,79,,normal,RSSSF
 2001-02-0101,Sioni Bolnisi,B.Moseshvili,87,,normal,RSSSF
 2001-02-0102,WIT Georgia,L.Gochashvili,15,,normal,RSSSF
-2001-02-0102,Merani Tbilisi,R.Gogitadze,29,,normal,RSSSF
-2001-02-0102,Merani Tbilisi,S.Davitashvili,72,,normal,RSSSF
-2001-02-0102,Merani Tbilisi,S.Davitashvili,85,,normal,RSSSF
-2001-02-0102,Merani Tbilisi,S.Davitashvili,89,,normal,RSSSF
+2001-02-0102,Tbilisi,R.Gogitadze,29,,normal,RSSSF
+2001-02-0102,Tbilisi,S.Davitashvili,72,,normal,RSSSF
+2001-02-0102,Tbilisi,S.Davitashvili,85,,normal,RSSSF
+2001-02-0102,Tbilisi,S.Davitashvili,89,,normal,RSSSF
 2001-02-0103,Guria Lanchkhuti,K.Metreveli,17,,normal,RSSSF
 2001-02-0103,Guria Lanchkhuti,K.Metreveli,56,,normal,RSSSF
 2001-02-0103,Metalurgi Rustavi,R.Gotsiridze,87,,normal,RSSSF
 2001-02-0104,Kolkheti-1913 Poti,E.Gvasalia,80,,normal,RSSSF
-2001-02-0105,Merani Tbilisi,D.Bolkvadze,90,,normal,RSSSF
-2001-02-0106,Samgurali Tskaltubo,G.Mikadze,13,,normal,RSSSF
-2001-02-0106,WIT Georgia,S.Sultanishvili,53,,normal,RSSSF
-2001-02-0106,WIT Georgia,G.Adamia,74,,normal,RSSSF
+2001-02-0105,Samgurali Tskaltubo,G.Mikadze,13,,normal,RSSSF
+2001-02-0105,WIT Georgia,S.Sultanishvili,53,,normal,RSSSF
+2001-02-0105,WIT Georgia,G.Adamia,74,,normal,RSSSF
+2001-02-0106,Tbilisi,D.Bolkvadze,90,,normal,RSSSF
 2001-02-0107,Torpedo Kutaisi,Z.Kutateladze,3,,normal,RSSSF
 2001-02-0107,Torpedo Kutaisi,G.Didava,33,,normal,RSSSF
 2001-02-0107,Torpedo Kutaisi,G.Shengelia,66,,normal,RSSSF
@@ -838,8 +838,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0110,Dinamo Batumi,T.Tugushi,37,,normal,RSSSF
 2001-02-0110,Dinamo Batumi,D.Janashia,63,,normal,RSSSF
 2001-02-0110,Dinamo Batumi,P.Machutadze,78,,normal,RSSSF
-2001-02-0111,Locomotive Tbilisi,A.Kaidarashvili,87,,normal,RSSSF
-2001-02-0112,Metalurgi Rustavi,A.Jeladze,89,,normal,RSSSF
+2001-02-0111,Metalurgi Rustavi,A.Jeladze,89,,normal,RSSSF
+2001-02-0113,Locomotive Tbilisi,A.Kaidarashvili,87,,normal,RSSSF
 2001-02-0114,Torpedo Kutaisi,A.Poroshyn,13,,normal,RSSSF
 2001-02-0114,Torpedo Kutaisi,A.Poroshyn,85,,normal,RSSSF
 2001-02-0114,Torpedo Kutaisi,S.Babunashvili,44,,normal,RSSSF
@@ -857,12 +857,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0121,Dinamo Batumi,V.Darchidze,85,,normal,RSSSF
 2001-02-0122,Dinamo Tbilisi,L.Burduli,25,,penalti,RSSSF
 2001-02-0122,Dinamo Tbilisi,G.Shashiashvili,70,,normal,RSSSF
-2001-02-0123,Merani Tbilisi,L.Bajelidze,83,,normal,RSSSF
-2001-02-0123,Torpedo Kutaisi,Z.Kutateladze,40,,normal,RSSSF
-2001-02-0124,Metalurgi Zestafoni,Z.Kraveishvili,1,,normal,RSSSF
-2001-02-0124,Metalurgi Zestafoni,D.Vardiashvili,78,,normal,RSSSF
-2001-02-0124,Metalurgi Zestafoni,Z.Endeladze,82,,normal,RSSSF
-2001-02-0124,Metalurgi Zestafoni,Z.Endeladze,85,,normal,RSSSF
+2001-02-0123,Metalurgi Zestafoni,Z.Kraveishvili,1,,normal,RSSSF
+2001-02-0123,Metalurgi Zestafoni,D.Vardiashvili,78,,normal,RSSSF
+2001-02-0123,Metalurgi Zestafoni,Z.Endeladze,82,,normal,RSSSF
+2001-02-0123,Metalurgi Zestafoni,Z.Endeladze,85,,normal,RSSSF
+2001-02-0125,Tbilisi,L.Bajelidze,83,,normal,RSSSF
+2001-02-0125,Torpedo Kutaisi,Z.Kutateladze,40,,normal,RSSSF
 2001-02-0126,WIT Georgia,O.Gvelesiani,14,,normal,RSSSF
 2001-02-0126,WIT Georgia,K.Tsutsunava,44,,normal,RSSSF
 2001-02-0126,WIT Georgia,L.Gochashvili,50,,normal,RSSSF
@@ -871,7 +871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0127,Dinamo Tbilisi,A.Amisulashvili,47,,normal,RSSSF
 2001-02-0127,Dinamo Tbilisi,V.Daraselia,58,,normal,RSSSF
 2001-02-0128,Kolkheti-1913 Poti,H.Tsivtsivadze,60,,normal,RSSSF
-2001-02-0128,Merani Tbilisi,A.Koshkadze,58,,normal,RSSSF
+2001-02-0128,Tbilisi,A.Koshkadze,58,,normal,RSSSF
 2001-02-0129,Locomotive Tbilisi,D.Datvadze,36,,normal,RSSSF
 2001-02-0129,Locomotive Tbilisi,S.Davitashvili,44,,normal,RSSSF
 2001-02-0129,Locomotive Tbilisi,K.Gogichaishvili,90,,penalti,RSSSF
@@ -914,7 +914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0143,Sioni Bolnisi,S.Isiani,84,,normal,RSSSF
 2001-02-0143,Metalurgi Rustavi,D.Goderdzishvili,16,,normal,RSSSF
 2001-02-0143,Metalurgi Rustavi,D.Goderdzishvili,61,,normal,RSSSF
-2001-02-0144,Merani Tbilisi,I.Shengelia,58,,normal,RSSSF
+2001-02-0144,Tbilisi,I.Shengelia,58,,normal,RSSSF
 2001-02-0144,Torpedo Kutaisi,A.Poroshyn,48,,normal,RSSSF
 2001-02-0144,Torpedo Kutaisi,G.Didava,85,,normal,RSSSF
 2001-02-0145,Dinamo Tbilisi,G.Anchabadze,55,,normal,RSSSF
@@ -956,8 +956,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0162,WIT Georgia,D.Digmelashvili,71,,penalti,RSSSF
 2001-02-0162,Sioni Bolnisi,G.Koridze,34,,normal,RSSSF
 2001-02-0163,Dinamo Batumi,S.Abkhazava,12,,normal,RSSSF
-2001-02-0163,Merani Tbilisi,I.Devidze,22,,normal,RSSSF
-2001-02-0163,Merani Tbilisi,L.Grigoryev,44,,normal,RSSSF
+2001-02-0163,Tbilisi,I.Devidze,22,,normal,RSSSF
+2001-02-0163,Tbilisi,L.Grigoryev,44,,normal,RSSSF
 2001-02-0164,Dinamo Tbilisi,M.Bobokhidze,73,,normal,RSSSF
 2001-02-0165,Locomotive Tbilisi,Z.Janashia,35,,normal,RSSSF
 2001-02-0166,Guria Lanchkhuti,R.Kikacheishvili,17,,normal,RSSSF
@@ -1019,10 +1019,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-02-0187,Locomotive Tbilisi,S.Davitashvili,84,,normal,RSSSF
 2001-02-0187,Locomotive Tbilisi,S.Davitashvili,89,,normal,RSSSF
 2001-02-0187,Dinamo Batumi,Z.Gvazava,57,,normal,RSSSF
-2001-02-0188,Merani Tbilisi,K.Metreveli,1,,normal,RSSSF
-2001-02-0188,Merani Tbilisi,M.Kobuladze,52,,contra,RSSSF
-2001-02-0188,Merani Tbilisi,A.Koshkadze,56,,normal,RSSSF
-2001-02-0188,Merani Tbilisi,D.Bolkvadze,74,,normal,RSSSF
+2001-02-0188,Tbilisi,K.Metreveli,1,,normal,RSSSF
+2001-02-0188,Tbilisi,M.Kobuladze,52,,contra,RSSSF
+2001-02-0188,Tbilisi,A.Koshkadze,56,,normal,RSSSF
+2001-02-0188,Tbilisi,D.Bolkvadze,74,,normal,RSSSF
 2001-02-0188,Kolkheti-1913 Poti,D.Odikadze,26,,normal,RSSSF
 2001-02-0189,Torpedo Kutaisi,M.Asatiani,77,,penalti,RSSSF
 2001-02-0190,Metalurgi Rustavi,D.Goderdzishvili,15,,normal,RSSSF
@@ -1052,11 +1052,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0011,WIT Georgia,Melkadze,16,,normal,RSSSF
 2002-03-0011,WIT Georgia,Melkadze,83,,normal,RSSSF
 2002-03-0012,Dila Gori,Jobadze,89,,normal,RSSSF
-2002-03-0013,WIT Georgia,Melkadze,4,,normal,RSSSF
-2002-03-0013,WIT Georgia,Melkadze,82,,normal,RSSSF
-2002-03-0014,Metalurgi Zestafoni,Khachapuridze,22,,normal,RSSSF
-2002-03-0014,Metalurgi Zestafoni,Vachiberadze,26,,normal,RSSSF
-2002-03-0014,Sioni Bolnisi,Datvadze,23,,normal,RSSSF
+2002-03-0013,Metalurgi Zestafoni,Khachapuridze,22,,normal,RSSSF
+2002-03-0013,Metalurgi Zestafoni,Vachiberadze,26,,normal,RSSSF
+2002-03-0013,Sioni Bolnisi,Datvadze,23,,normal,RSSSF
+2002-03-0014,WIT Georgia,Melkadze,4,,normal,RSSSF
+2002-03-0014,WIT Georgia,Melkadze,82,,normal,RSSSF
 2002-03-0016,Dinamo Tbilisi,Samkharadze,90,,normal,RSSSF
 2002-03-0017,Kolkheti-1913 Poti,Goncharov,72,,normal,RSSSF
 2002-03-0019,Metalurgi Zestafoni,Vachiberadze,20,,normal,RSSSF
@@ -1065,12 +1065,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0021,Torpedo Kutaisi,Zirakishvili,67,,normal,RSSSF
 2002-03-0022,WIT Georgia,Adamia,42,,normal,RSSSF
 2002-03-0022,Dinamo Tbilisi,Sakhvadze,90,,normal,RSSSF
-2002-03-0023,Merani Tbilisi,Pirtskhalaishvili,30,,normal,RSSSF
-2002-03-0023,Merani Tbilisi,Pirtskhalaishvili,63,,normal,RSSSF
+2002-03-0023,Tbilisi,Pirtskhalaishvili,30,,normal,RSSSF
+2002-03-0023,Tbilisi,Pirtskhalaishvili,63,,normal,RSSSF
 2002-03-0023,Dinamo Batumi,Darchidze,84,,normal,RSSSF
 2002-03-0024,Dila Gori,Khmaladze,50,,normal,RSSSF
-2002-03-0024,Merani Tbilisi,Chigvinidze,40,,normal,RSSSF
-2002-03-0024,Merani Tbilisi,Chigvinidze,49,,normal,RSSSF
+2002-03-0024,Tbilisi,Chigvinidze,40,,normal,RSSSF
+2002-03-0024,Tbilisi,Chigvinidze,49,,normal,RSSSF
 2002-03-0025,WIT Georgia,E.Merebashvili,61,,normal,RSSSF
 2002-03-0026,Kolkheti-1913 Poti,Gvasalia,38,,normal,RSSSF
 2002-03-0026,Kolkheti-1913 Poti,Goncharov,43,,penalti,RSSSF
@@ -1081,8 +1081,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0028,Sioni Bolnisi,Kraveishvili,50,,normal,RSSSF
 2002-03-0028,Sioni Bolnisi,Goderdzishvili,61,,normal,RSSSF
 2002-03-0029,Dinamo Tbilisi,Salukvadze,50,,contra,RSSSF
-2002-03-0030,Merani Tbilisi,Pirtskhalaishvili,3,,normal,RSSSF
-2002-03-0030,Merani Tbilisi,Koshkadze,38,,normal,RSSSF
+2002-03-0030,Tbilisi,Pirtskhalaishvili,3,,normal,RSSSF
+2002-03-0030,Tbilisi,Koshkadze,38,,normal,RSSSF
 2002-03-0030,Metalurgi Zestafoni,Vachiberadze,14,,normal,RSSSF
 2002-03-0030,Metalurgi Zestafoni,Endeladze,44,,normal,RSSSF
 2002-03-0030,Metalurgi Zestafoni,Gureshidze,78,,normal,RSSSF
@@ -1107,14 +1107,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0037,Dinamo Tbilisi,Shashiashvili,76,,normal,RSSSF
 2002-03-0037,Dinamo Tbilisi,Daraselia,82,,normal,RSSSF
 2002-03-0038,Kolkheti-1913 Poti,Fanchulidze,44,,normal,RSSSF
-2002-03-0038,Merani Tbilisi,Tutarashvili,88,,normal,RSSSF
+2002-03-0038,Tbilisi,Tutarashvili,88,,normal,RSSSF
 2002-03-0039,Locomotive Tbilisi,Davitashvili,76,,normal,RSSSF
 2002-03-0039,Locomotive Tbilisi,Z.Janashia,81,,normal,RSSSF
 2002-03-0040,Metalurgi Zestafoni,Gureshidze,86,,normal,RSSSF
 2002-03-0041,Torpedo Kutaisi,Didava,27,,normal,RSSSF
 2002-03-0041,Torpedo Kutaisi,Asatiani,52,,normal,RSSSF
 2002-03-0041,Torpedo Kutaisi,Babunashvili,76,,normal,RSSSF
-2002-03-0044,Merani Tbilisi,Koshkadze,90,,normal,RSSSF
+2002-03-0044,Tbilisi,Koshkadze,90,,normal,RSSSF
 2002-03-0044,Milani Tsnori,Samkharadze,88,,normal,RSSSF
 2002-03-0045,WIT Georgia,Adamia,3,,normal,RSSSF
 2002-03-0045,WIT Georgia,Nozadze,56,,normal,RSSSF
@@ -1147,9 +1147,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0058,Dinamo Tbilisi,Akhalaia,15,,normal,RSSSF
 2002-03-0058,Dinamo Tbilisi,Akhalaia,31,,normal,RSSSF
 2002-03-0058,Dinamo Tbilisi,Gogoberishvili,80,,normal,RSSSF
-2002-03-0059,Merani Tbilisi,Pirtskhalaishvili,38,,normal,RSSSF
-2002-03-0059,Merani Tbilisi,Koshkadze,55,,normal,RSSSF
-2002-03-0059,Merani Tbilisi,Chigvinidze,61,,normal,RSSSF
+2002-03-0059,Tbilisi,Pirtskhalaishvili,38,,normal,RSSSF
+2002-03-0059,Tbilisi,Koshkadze,55,,normal,RSSSF
+2002-03-0059,Tbilisi,Chigvinidze,61,,normal,RSSSF
 2002-03-0059,Locomotive Tbilisi,Burnadze,78,,normal,RSSSF
 2002-03-0059,Locomotive Tbilisi,Oniani,90,,normal,RSSSF
 2002-03-0060,Dinamo Tbilisi,Daraselia,9,,normal,RSSSF
@@ -1167,7 +1167,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0064,Sioni Bolnisi,Goderdzishvili,68,,normal,RSSSF
 2002-03-0064,Sioni Bolnisi,Shavgulidze,30,,normal,RSSSF
 2002-03-0064,Sioni Bolnisi,Shavgulidze,63,,normal,RSSSF
-2002-03-0064,Merani Tbilisi,Koshkadze,83,,normal,RSSSF
+2002-03-0064,Tbilisi,Koshkadze,83,,normal,RSSSF
 2002-03-0065,Locomotive Tbilisi,Z.Janashia,85,,normal,RSSSF
 2002-03-0065,Dinamo Batumi,Modebadze,55,,normal,RSSSF
 2002-03-0065,Dinamo Batumi,Tugushi,77,,normal,RSSSF
@@ -1189,10 +1189,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0073,Dinamo Batumi,Darchidze,65,,normal,RSSSF
 2002-03-0073,Metalurgi Rustavi,Sokhadze,62,,normal,RSSSF
 2002-03-0073,Metalurgi Rustavi,Aladashvili,63,,normal,RSSSF
-2002-03-0074,Merani Tbilisi,Pirtskhalaishvili,38,,normal,RSSSF
-2002-03-0074,Torpedo Kutaisi,Ionanidze,83,,normal,RSSSF
-2002-03-0075,WIT Georgia,Melkadze,36,,normal,RSSSF
-2002-03-0075,WIT Georgia,Kobiashvili,55,,normal,RSSSF
+2002-03-0074,WIT Georgia,Melkadze,36,,normal,RSSSF
+2002-03-0074,WIT Georgia,Kobiashvili,55,,normal,RSSSF
+2002-03-0075,Tbilisi,Pirtskhalaishvili,38,,normal,RSSSF
+2002-03-0075,Torpedo Kutaisi,Ionanidze,83,,normal,RSSSF
 2002-03-0076,Dinamo Tbilisi,Amisulashvili,16,,normal,RSSSF
 2002-03-0076,Dinamo Tbilisi,Bobokhidze,18,,normal,RSSSF
 2002-03-0076,Dinamo Tbilisi,Anchabadze,66,,normal,RSSSF
@@ -1214,7 +1214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0081,Dinamo Batumi,Modebadze,75,,normal,RSSSF
 2002-03-0082,WIT Georgia,Kobiashvili,36,,normal,RSSSF
 2002-03-0082,WIT Georgia,Kipiani,69,,normal,RSSSF
-2002-03-0082,Merani Tbilisi,Koshkadze,84,,normal,RSSSF
+2002-03-0082,Tbilisi,Koshkadze,84,,normal,RSSSF
 2002-03-0083,Locomotive Tbilisi,Rusia,59,,normal,RSSSF
 2002-03-0083,Locomotive Tbilisi,Siradze,67,,normal,RSSSF
 2002-03-0084,Dila Gori,Dzodzuashvili,70,,normal,RSSSF
@@ -1224,7 +1224,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0085,Dinamo Batumi,Modebadze,5,,normal,RSSSF
 2002-03-0085,Dinamo Batumi,Modebadze,75,,normal,RSSSF
 2002-03-0085,Dinamo Batumi,Katsarava,88,,normal,RSSSF
-2002-03-0085,Merani Tbilisi,Gujabidze,90,,penalti,RSSSF
+2002-03-0085,Tbilisi,Gujabidze,90,,penalti,RSSSF
 2002-03-0086,WIT Georgia,Nozadze,70,,normal,RSSSF
 2002-03-0087,Kolkheti-1913 Poti,Goncharov,34,,normal,RSSSF
 2002-03-0087,Kolkheti-1913 Poti,Goncharov,69,,normal,RSSSF
@@ -1249,7 +1249,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0094,WIT Georgia,Melkadze,25,,normal,RSSSF
 2002-03-0094,WIT Georgia,Melkadze,88,,normal,RSSSF
 2002-03-0094,WIT Georgia,Melkadze,90,,normal,RSSSF
-2002-03-0095,Merani Tbilisi,Bajelidze,64,,normal,RSSSF
+2002-03-0095,Tbilisi,Bajelidze,64,,normal,RSSSF
 2002-03-0096,Dinamo Batumi,Modebadze,14,,normal,RSSSF
 2002-03-0097,Dinamo Tbilisi,Kandelaki,41,,normal,RSSSF
 2002-03-0097,Dinamo Tbilisi,Mikadze,84,,normal,RSSSF
@@ -1258,9 +1258,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0099,Locomotive Tbilisi,Orbeladze,11,,normal,RSSSF
 2002-03-0099,Locomotive Tbilisi,Merebashvili,84,,contra,RSSSF
 2002-03-0099,WIT Georgia,Melkadze,27,,penalti,RSSSF
-2002-03-0100,Merani Tbilisi,Chigvinadze,20,,normal,RSSSF
-2002-03-0100,Merani Tbilisi,Chigvinadze,29,,normal,RSSSF
-2002-03-0100,Merani Tbilisi,Koshkadze,72,,penalti,RSSSF
+2002-03-0100,Tbilisi,Chigvinadze,20,,normal,RSSSF
+2002-03-0100,Tbilisi,Chigvinadze,29,,normal,RSSSF
+2002-03-0100,Tbilisi,Koshkadze,72,,penalti,RSSSF
 2002-03-0101,Milani Tsnori,Shelegia,70,,normal,RSSSF
 2002-03-0101,Metalurgi Rustavi,Gotsiridze,36,,normal,RSSSF
 2002-03-0101,Metalurgi Rustavi,Gotsiridze,58,,normal,RSSSF
@@ -1286,8 +1286,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0111,Dila Gori,Dzodzuashvili,80,,normal,RSSSF
 2002-03-0112,Milani Tsnori,Samkharadze,45,,normal,RSSSF
 2002-03-0112,Milani Tsnori,Gambashidze,88,,normal,RSSSF
-2002-03-0112,Merani Tbilisi,Koshkadze,56,,normal,RSSSF
-2002-03-0112,Merani Tbilisi,Koshkadze,72,,normal,RSSSF
+2002-03-0112,Tbilisi,Koshkadze,56,,normal,RSSSF
+2002-03-0112,Tbilisi,Koshkadze,72,,normal,RSSSF
 2002-03-0113,Sioni Bolnisi,Bakradze,12,,normal,RSSSF
 2002-03-0114,Dila Gori,Sultanishvili,16,,normal,RSSSF
 2002-03-0114,Dila Gori,Sultanishvili,36,,normal,RSSSF
@@ -1295,9 +1295,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0115,Dinamo Batumi,Togonidze,54,,penalti,RSSSF
 2002-03-0115,Dinamo Batumi,Modebadze,58,,normal,RSSSF
 2002-03-0115,Dinamo Batumi,Darchidze,86,,normal,RSSSF
-2002-03-0116,Merani Tbilisi,Gadigadze,90,,normal,RSSSF
-2002-03-0116,Dinamo Tbilisi,Aleksidze,71,,normal,RSSSF
-2002-03-0116,Dinamo Tbilisi,Aleksidze,90,,penalti,RSSSF
+2002-03-0117,Tbilisi,Gadigadze,90,,normal,RSSSF
+2002-03-0117,Dinamo Tbilisi,Aleksidze,71,,normal,RSSSF
+2002-03-0117,Dinamo Tbilisi,Aleksidze,90,,penalti,RSSSF
 2002-03-0118,Torpedo Kutaisi,Babunashvili,45,,normal,RSSSF
 2002-03-0118,Locomotive Tbilisi,Chichiveishvili,50,,normal,RSSSF
 2002-03-0119,WIT Georgia,Berelidze,46,,normal,RSSSF
@@ -1330,16 +1330,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0126,Dinamo Tbilisi,Amisulashvili,27,,normal,RSSSF
 2002-03-0126,Dinamo Tbilisi,Daraselia,48,,normal,RSSSF
 2002-03-0127,Locomotive Tbilisi,Gallardo,57,,normal,RSSSF
-2002-03-0128,Merani Tbilisi,Bajelidze,10,,normal,RSSSF
-2002-03-0128,Merani Tbilisi,Meskhi,13,,normal,RSSSF
-2002-03-0128,Merani Tbilisi,Koshkadze,51,,normal,RSSSF
-2002-03-0128,Sioni Bolnisi,Goderdzishvili,65,,penalti,RSSSF
-2002-03-0128,Sioni Bolnisi,Datvadze,74,,normal,RSSSF
-2002-03-0129,Metalurgi Zestafoni,Endeladze,6,,normal,RSSSF
-2002-03-0129,Metalurgi Zestafoni,Popkhadze,33,,normal,RSSSF
-2002-03-0129,Metalurgi Zestafoni,Popkhadze,52,,normal,RSSSF
-2002-03-0129,Metalurgi Zestafoni,Nishnianidze,57,,normal,RSSSF
-2002-03-0129,Metalurgi Zestafoni,Nishnianidze,85,,normal,RSSSF
+2002-03-0128,Metalurgi Zestafoni,Endeladze,6,,normal,RSSSF
+2002-03-0128,Metalurgi Zestafoni,Popkhadze,33,,normal,RSSSF
+2002-03-0128,Metalurgi Zestafoni,Popkhadze,52,,normal,RSSSF
+2002-03-0128,Metalurgi Zestafoni,Nishnianidze,57,,normal,RSSSF
+2002-03-0128,Metalurgi Zestafoni,Nishnianidze,85,,normal,RSSSF
+2002-03-0129,Tbilisi,Bajelidze,10,,normal,RSSSF
+2002-03-0129,Tbilisi,Meskhi,13,,normal,RSSSF
+2002-03-0129,Tbilisi,Koshkadze,51,,normal,RSSSF
+2002-03-0129,Sioni Bolnisi,Goderdzishvili,65,,penalti,RSSSF
+2002-03-0129,Sioni Bolnisi,Datvadze,74,,normal,RSSSF
 2002-03-0130,Torpedo Kutaisi,Poroshyn,10,,normal,RSSSF
 2002-03-0130,Torpedo Kutaisi,Asatiani,20,,normal,RSSSF
 2002-03-0130,Torpedo Kutaisi,Ionanidze,39,,normal,RSSSF
@@ -1419,28 +1419,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0161,Torpedo Kutaisi,Ionanidze,57,,normal,RSSSF
 2002-03-0161,Torpedo Kutaisi,Kutateladze,77,,normal,RSSSF
 2002-03-0161,Locomotive Tbilisi,R.Oniani,11,,normal,RSSSF
-2002-03-0163,Dinamo Batumi,Nadirashvili,17,,contra,RSSSF
-2002-03-0164,Dila Gori,Chitaia,53,,normal,RSSSF
-2002-03-0164,Dila Gori,Gilauri,78,,normal,RSSSF
+2002-03-0163,Dila Gori,Chitaia,53,,normal,RSSSF
+2002-03-0163,Dila Gori,Gilauri,78,,normal,RSSSF
+2002-03-0165,Dinamo Batumi,Nadirashvili,17,,contra,RSSSF
 2002-03-0167,Dinamo Batumi,Modebadze,8,,normal,RSSSF
 2002-03-0167,Dinamo Batumi,Modebadze,46,,normal,RSSSF
-2002-03-0168,Merani Tbilisi,Mikuchadze,9,,normal,RSSSF
-2002-03-0168,Merani Tbilisi,G.Chelidze,21,,normal,RSSSF
-2002-03-0168,Merani Tbilisi,G.Chelidze,57,,normal,RSSSF
-2002-03-0168,Merani Tbilisi,Khojava,44,,normal,RSSSF
-2002-03-0169,Merani Tbilisi,Meskhi,52,,normal,RSSSF
-2002-03-0169,Dila Gori,Mushkudiani,53,,normal,RSSSF
-2002-03-0169,Dila Gori,B.Chitaia,78,,normal,RSSSF
-2002-03-0170,Metalurgi Rustavi,Jeladze,35,,penalti,RSSSF
-2002-03-0170,Metalurgi Rustavi,Adeishvili,88,,normal,RSSSF
-2002-03-0171,Milani Tsnori,Bajelidze,21,,normal,RSSSF
-2002-03-0171,Milani Tsnori,Gambashidze,65,,normal,RSSSF
-2002-03-0171,Milani Tsnori,Egadze,89,,normal,RSSSF
-2002-03-0174,Metalurgi Rustavi,Nozadze,23,,normal,RSSSF
-2002-03-0174,Metalurgi Rustavi,I.Aladashvili,34,,normal,RSSSF
+2002-03-0168,Tbilisi,Mikuchadze,9,,normal,RSSSF
+2002-03-0168,Tbilisi,G.Chelidze,21,,normal,RSSSF
+2002-03-0168,Tbilisi,G.Chelidze,57,,normal,RSSSF
+2002-03-0168,Tbilisi,Khojava,44,,normal,RSSSF
+2002-03-0169,Metalurgi Rustavi,Jeladze,35,,penalti,RSSSF
+2002-03-0169,Metalurgi Rustavi,Adeishvili,88,,normal,RSSSF
+2002-03-0170,Milani Tsnori,Bajelidze,21,,normal,RSSSF
+2002-03-0170,Milani Tsnori,Gambashidze,65,,normal,RSSSF
+2002-03-0170,Milani Tsnori,Egadze,89,,normal,RSSSF
+2002-03-0171,Tbilisi,Meskhi,52,,normal,RSSSF
+2002-03-0171,Dila Gori,Mushkudiani,53,,normal,RSSSF
+2002-03-0171,Dila Gori,B.Chitaia,78,,normal,RSSSF
+2002-03-0173,Metalurgi Rustavi,Nozadze,23,,normal,RSSSF
+2002-03-0173,Metalurgi Rustavi,I.Aladashvili,34,,normal,RSSSF
 2002-03-0175,Dinamo Batumi,Gursashvili,14,,normal,RSSSF
 2002-03-0175,Dinamo Batumi,Shengelia,57,,normal,RSSSF
-2002-03-0176,Merani Tbilisi,Davitashvili,64,,normal,RSSSF
+2002-03-0176,Tbilisi,Davitashvili,64,,normal,RSSSF
 2002-03-0177,Dila Gori,Sultanishvili,79,,normal,RSSSF
 2002-03-0178,Dila Gori,Mushkudiani,6,,normal,RSSSF
 2002-03-0178,Dila Gori,Morchiladze,21,,normal,RSSSF
@@ -1448,18 +1448,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0178,Dila Gori,Sultanishvili,89,,normal,RSSSF
 2002-03-0180,Metalurgi Rustavi,I.Aladashvili,21,,normal,RSSSF
 2002-03-0180,Milani Tsnori,Medoevi,79,,normal,RSSSF
-2002-03-0181,Merani Tbilisi,Davitashvili,12,,normal,RSSSF
-2002-03-0181,Merani Tbilisi,Davitashvili,14,,normal,RSSSF
-2002-03-0181,Merani Tbilisi,Davitashvili,26,,normal,RSSSF
-2002-03-0181,Merani Tbilisi,Aptsiauri,22,,normal,RSSSF
-2002-03-0181,Merani Tbilisi,Aptsiauri,44,,normal,RSSSF
-2002-03-0181,Merani Tbilisi,Ninua,47,,normal,RSSSF
-2002-03-0182,Metalurgi Rustavi,I.Aladashvili,53,,normal,RSSSF
-2002-03-0183,Milani Tsnori,Medoievi,37,,penalti,RSSSF
+2002-03-0181,Metalurgi Rustavi,I.Aladashvili,53,,normal,RSSSF
+2002-03-0182,Milani Tsnori,Medoievi,37,,penalti,RSSSF
+2002-03-0183,Tbilisi,Davitashvili,12,,normal,RSSSF
+2002-03-0183,Tbilisi,Davitashvili,14,,normal,RSSSF
+2002-03-0183,Tbilisi,Davitashvili,26,,normal,RSSSF
+2002-03-0183,Tbilisi,Aptsiauri,22,,normal,RSSSF
+2002-03-0183,Tbilisi,Aptsiauri,44,,normal,RSSSF
+2002-03-0183,Tbilisi,Ninua,47,,normal,RSSSF
 2002-03-0184,Dila Gori,Xarebava,7,,normal,RSSSF
-2002-03-0184,Merani Tbilisi,Khojava,22,,normal,RSSSF
-2002-03-0184,Merani Tbilisi,Mikuchadze,56,,normal,RSSSF
-2002-03-0184,Merani Tbilisi,Davitashvili,77,,normal,RSSSF
+2002-03-0184,Tbilisi,Khojava,22,,normal,RSSSF
+2002-03-0184,Tbilisi,Mikuchadze,56,,normal,RSSSF
+2002-03-0184,Tbilisi,Davitashvili,77,,normal,RSSSF
 2002-03-0185,Dinamo Batumi,Pirtskhalaishvili,45,,normal,RSSSF
 2002-03-0186,Milani Tsnori,Medoievi,35,,normal,RSSSF
 2002-03-0187,Dinamo Batumi,Kacharava,1,,normal,RSSSF
@@ -1471,11 +1471,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-03-0190,Dila Gori,Mushkudiani,83,,normal,RSSSF
 2002-03-0190,Dila Gori,Mushkudiani,89,,normal,RSSSF
 2002-03-0190,Milani Tsnori,Medoievi,14,,penalti,RSSSF
-2002-03-0191,Metalurgi Rustavi,I.Aladashvili,9,,normal,RSSSF
-2002-03-0192,Dinamo Batumi,Gusharashvili,2,,normal,RSSSF
-2002-03-0192,Dinamo Batumi,Bejanidze,14,,normal,RSSSF
-2002-03-0192,Dinamo Batumi,Purtskhvanidze,30,,normal,RSSSF
-2002-03-0192,Dinamo Batumi,Shengelia,44,,normal,RSSSF
+2002-03-0191,Dinamo Batumi,Gusharashvili,2,,normal,RSSSF
+2002-03-0191,Dinamo Batumi,Bejanidze,14,,normal,RSSSF
+2002-03-0191,Dinamo Batumi,Purtskhvanidze,30,,normal,RSSSF
+2002-03-0191,Dinamo Batumi,Shengelia,44,,normal,RSSSF
+2002-03-0192,Metalurgi Rustavi,I.Aladashvili,9,,normal,RSSSF
 2003-04-0001,Dinamo Tbilisi,Akhalaia,18,,normal,RSSSF
 2003-04-0001,Dinamo Tbilisi,Akhalaia,24,,normal,RSSSF
 2003-04-0001,Dinamo Tbilisi,Akhalaia,57,,normal,RSSSF
@@ -3874,84 +3874,84 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0179,Dinamo Batumi,Revaz Injgia,64,,normal,RSSSF
 2025-0001,Iberia 1999,Gizo Mamageishvili,47,,normal,RSSSF
 2025-0001,Iberia 1999,Giorgi Tabatadze,75,,normal,RSSSF
-2025-0002,Iberia 1999,Irakli Sixarulidze,39,,normal,RSSSF
-2025-0002,Iberia 1999,Eric L. Pimentel,65,,contra,RSSSF
-2025-0004,Dinamo Tbilisi,Irakli Iakobidze,10,,normal,RSSSF
-2025-0004,Dinamo Tbilisi,Nika Ninua,90,5,normal,RSSSF
-2025-0004,Samgurali Tskaltubo,Luka Xorxeli,60,,penalti,RSSSF
-2025-0007,Torpedo Kutaisi,Jaduli Iobashvili,55,,contra,RSSSF
-2025-0007,Telavi,Vato Arveladze,12,,normal,RSSSF
-2025-0007,Telavi,Jaduli Iobashvili,73,,normal,RSSSF
-2025-0008,Iberia 1999,Irakli Sixarulidze,45,3,normal,RSSSF
-2025-0009,Dinamo Batumi,Luka Culukidze,9,,normal,RSSSF
-2025-0009,Dinamo Batumi,Uerdi Mara,20,,normal,RSSSF
-2025-0009,Gagra,Levan Gegechkori,16,,penalti,RSSSF
-2025-0011,Samgurali Tskaltubo,Demur Chixladze,19,,normal,RSSSF
-2025-0011,Samgurali Tskaltubo,Lasha Shergelashvili,36,,normal,RSSSF
-2025-0011,Samgurali Tskaltubo,Giorgi Phanculaia,39,,normal,RSSSF
-2025-0011,Gareji Sagarejo,François Ekongolo,2,,normal,RSSSF
-2025-0012,Telavi,Dachi Cnobiladze,6,,normal,RSSSF
-2025-0012,Dinamo Tbilisi,Mate Vacadze,24,,normal,RSSSF
-2025-0013,Torpedo Kutaisi,Paata Ghudushauri,17,,normal,RSSSF
-2025-0013,Dila Gori,Irakli Bughridze,15,,normal,RSSSF
-2025-0013,Dila Gori,Ibrahima Dramé,86,,normal,RSSSF
-2025-0014,Iberia 1999,Iuri Tabatadze,51,,normal,RSSSF
-2025-0014,Dinamo Batumi,Nika Kalandarishvili,39,,normal,RSSSF
-2025-0015,Samgurali Tskaltubo,Vinícius Vianna,25,,normal,RSSSF
-2025-0015,Samgurali Tskaltubo,Davit Mujiri,66,,normal,RSSSF
-2025-0017,Dila Gori,Irakli Bughridze,31,,normal,RSSSF
-2025-0017,Dila Gori,Shota Sheqiladze,44,,normal,RSSSF
-2025-0017,Dila Gori,Shota Sheqiladze,45,1,normal,RSSSF
-2025-0017,Dila Gori,Shota Sheqiladze,51,,normal,RSSSF
-2025-0017,Dila Gori,João Araújo,54,,normal,RSSSF
-2025-0017,Dila Gori,Aleksandre Andronikashvili,81,,penalti,RSSSF
-2025-0017,Telavi,Davit Kutalia,67,,normal,RSSSF
-2025-0018,Dinamo Batumi,Revaz Injgia,49,,normal,RSSSF
-2025-0019,Dinamo Tbilisi,Otar Aphciauri,15,,normal,RSSSF
-2025-0022,Dila Gori,Aboubacar Konté,22,,normal,RSSSF
-2025-0022,Dila Gori,Shota Sheqiladze,56,,normal,RSSSF
-2025-0022,Gareji Sagarejo,Tornike Dzebniauri,90,5,normal,RSSSF
-2025-0023,Dinamo Batumi,Jalen Blesa,24,,normal,RSSSF
-2025-0025,Dila Gori,Aleksandre Andronikashvili,79,,normal,RSSSF
-2025-0025,Dinamo Batumi,Jalen Blesa,13,,normal,RSSSF
-2025-0026,Dinamo Tbilisi,Nika Ninua,19,,normal,RSSSF
-2025-0026,Dinamo Tbilisi,Léo Assunção,25,,normal,RSSSF
-2025-0026,Dinamo Tbilisi,Vaxtang Salia,86,,normal,RSSSF
-2025-0026,Dinamo Tbilisi,Teimuraz Odikadze,89,,normal,RSSSF
-2025-0028,Torpedo Kutaisi,Felipe Pires,47,,normal,RSSSF
-2025-0028,Samgurali Tskaltubo,Gean Rodrigues,12,,normal,RSSSF
-2025-0029,Telavi,Jaduli Iobashvili,81,,normal,RSSSF
-2025-0030,Dinamo Tbilisi,Teimuraz Odikadze,86,,normal,RSSSF
-2025-0030,Iberia 1999,Iuri Tabatadze,33,,normal,RSSSF
-2025-0030,Iberia 1999,Iuri Tabatadze,41,,normal,RSSSF
-2025-0032,Dila Gori,Ibrahima Dramé,52,,normal,RSSSF
-2025-0033,Dinamo Batumi,Luka Kaphianidze,45,,normal,RSSSF
-2025-0033,Dinamo Batumi,Jalen Blesa,60,,normal,RSSSF
-2025-0034,Gagra,Wanderson Silva,86,,normal,RSSSF
-2025-0036,Torpedo Kutaisi,Solomon Kverkvelia,22,,normal,RSSSF
-2025-0036,Torpedo Kutaisi,Giorgi Koxreidze,26,,normal,RSSSF
-2025-0037,Dinamo Batumi,Luka Culukidze,8,,normal,RSSSF
-2025-0037,Dinamo Batumi,Gytis Paulauskas,88,,normal,RSSSF
-2025-0038,Iberia 1999,Iuri Tabatadze,5,,penalti,RSSSF
-2025-0038,Iberia 1999,Iva Gelashvili,89,,normal,RSSSF
-2025-0038,Gareji Sagarejo,Levan Papava,52,,normal,RSSSF
-2025-0039,Gagra,Zurab Chavchanidze,70,,normal,RSSSF
-2025-0040,Dinamo Tbilisi,Tornike Morchiladze,52,,normal,RSSSF
-2025-0040,Dinamo Tbilisi,Léo Assunção,56,,normal,RSSSF
-2025-0040,Dila Gori,Blankson Anoff,90,4,normal,RSSSF
-2025-0041,Iberia 1999,Irakli Sixarulidze,70,,normal,RSSSF
-2025-0042,Gareji Sagarejo,François Ekongolo,8,,normal,RSSSF
-2025-0042,Torpedo Kutaisi,Solomon Kverkvelia,90,5,normal,RSSSF
-2025-0044,Samgurali Tskaltubo,Gean Rodrigues,16,,normal,RSSSF
-2025-0044,Samgurali Tskaltubo,Lasha Shergelashvili,27,,normal,RSSSF
-2025-0044,Samgurali Tskaltubo,Davit Mujiri,31,,normal,RSSSF
-2025-0044,Samgurali Tskaltubo,Luka Xorxeli,36,,normal,RSSSF
-2025-0044,Samgurali Tskaltubo,Luka Xorxeli,45,4,penalti,RSSSF
-2025-0044,Samgurali Tskaltubo,Demur Chixladze,59,,normal,RSSSF
-2025-0044,Samgurali Tskaltubo,Irakli Janjghava,79,,normal,RSSSF
-2025-0045,Gagra,Giorgi Papuashvili,56,,normal,RSSSF
-2025-0045,Torpedo Kutaisi,Cotne Phacacia,32,,normal,RSSSF
-2025-0045,Torpedo Kutaisi,Felipe Pires,75,,normal,RSSSF
+2025-0002,Gagra,Giorgi Papuashvili,56,,normal,RSSSF
+2025-0002,Torpedo Kutaisi,Cotne Phacacia,32,,normal,RSSSF
+2025-0002,Torpedo Kutaisi,Felipe Pires,75,,normal,RSSSF
+2025-0003,Iberia 1999,Irakli Sixarulidze,39,,normal,RSSSF
+2025-0003,Iberia 1999,Eric L. Pimentel,65,,contra,RSSSF
+2025-0005,Dinamo Tbilisi,Irakli Iakobidze,10,,normal,RSSSF
+2025-0005,Dinamo Tbilisi,Nika Ninua,90,5,normal,RSSSF
+2025-0005,Samgurali Tskaltubo,Luka Xorxeli,60,,penalti,RSSSF
+2025-0008,Torpedo Kutaisi,Jaduli Iobashvili,55,,contra,RSSSF
+2025-0008,Telavi,Vato Arveladze,12,,normal,RSSSF
+2025-0008,Telavi,Jaduli Iobashvili,73,,normal,RSSSF
+2025-0009,Iberia 1999,Irakli Sixarulidze,45,3,normal,RSSSF
+2025-0010,Dinamo Batumi,Luka Culukidze,9,,normal,RSSSF
+2025-0010,Dinamo Batumi,Uerdi Mara,20,,normal,RSSSF
+2025-0010,Gagra,Levan Gegechkori,16,,penalti,RSSSF
+2025-0012,Samgurali Tskaltubo,Demur Chixladze,19,,normal,RSSSF
+2025-0012,Samgurali Tskaltubo,Lasha Shergelashvili,36,,normal,RSSSF
+2025-0012,Samgurali Tskaltubo,Giorgi Phanculaia,39,,normal,RSSSF
+2025-0012,Gareji Sagarejo,François Ekongolo,2,,normal,RSSSF
+2025-0013,Telavi,Dachi Cnobiladze,6,,normal,RSSSF
+2025-0013,Dinamo Tbilisi,Mate Vacadze,24,,normal,RSSSF
+2025-0014,Torpedo Kutaisi,Paata Ghudushauri,17,,normal,RSSSF
+2025-0014,Dila Gori,Irakli Bughridze,15,,normal,RSSSF
+2025-0014,Dila Gori,Ibrahima Dramé,86,,normal,RSSSF
+2025-0015,Iberia 1999,Iuri Tabatadze,51,,normal,RSSSF
+2025-0015,Dinamo Batumi,Nika Kalandarishvili,39,,normal,RSSSF
+2025-0016,Samgurali Tskaltubo,Vinícius Vianna,25,,normal,RSSSF
+2025-0016,Samgurali Tskaltubo,Davit Mujiri,66,,normal,RSSSF
+2025-0018,Dila Gori,Irakli Bughridze,31,,normal,RSSSF
+2025-0018,Dila Gori,Shota Sheqiladze,44,,normal,RSSSF
+2025-0018,Dila Gori,Shota Sheqiladze,45,1,normal,RSSSF
+2025-0018,Dila Gori,Shota Sheqiladze,51,,normal,RSSSF
+2025-0018,Dila Gori,João Araújo,54,,normal,RSSSF
+2025-0018,Dila Gori,Aleksandre Andronikashvili,81,,penalti,RSSSF
+2025-0018,Telavi,Davit Kutalia,67,,normal,RSSSF
+2025-0019,Dinamo Batumi,Revaz Injgia,49,,normal,RSSSF
+2025-0020,Dinamo Tbilisi,Otar Aphciauri,15,,normal,RSSSF
+2025-0023,Dila Gori,Aboubacar Konté,22,,normal,RSSSF
+2025-0023,Dila Gori,Shota Sheqiladze,56,,normal,RSSSF
+2025-0023,Gareji Sagarejo,Tornike Dzebniauri,90,5,normal,RSSSF
+2025-0024,Dinamo Batumi,Jalen Blesa,24,,normal,RSSSF
+2025-0026,Dila Gori,Aleksandre Andronikashvili,79,,normal,RSSSF
+2025-0026,Dinamo Batumi,Jalen Blesa,13,,normal,RSSSF
+2025-0027,Dinamo Tbilisi,Nika Ninua,19,,normal,RSSSF
+2025-0027,Dinamo Tbilisi,Léo Assunção,25,,normal,RSSSF
+2025-0027,Dinamo Tbilisi,Vaxtang Salia,86,,normal,RSSSF
+2025-0027,Dinamo Tbilisi,Teimuraz Odikadze,89,,normal,RSSSF
+2025-0029,Torpedo Kutaisi,Felipe Pires,47,,normal,RSSSF
+2025-0029,Samgurali Tskaltubo,Gean Rodrigues,12,,normal,RSSSF
+2025-0030,Telavi,Jaduli Iobashvili,81,,normal,RSSSF
+2025-0031,Dinamo Tbilisi,Teimuraz Odikadze,86,,normal,RSSSF
+2025-0031,Iberia 1999,Iuri Tabatadze,33,,normal,RSSSF
+2025-0031,Iberia 1999,Iuri Tabatadze,41,,normal,RSSSF
+2025-0033,Dila Gori,Ibrahima Dramé,52,,normal,RSSSF
+2025-0034,Dinamo Batumi,Luka Kaphianidze,45,,normal,RSSSF
+2025-0034,Dinamo Batumi,Jalen Blesa,60,,normal,RSSSF
+2025-0035,Gagra,Wanderson Silva,86,,normal,RSSSF
+2025-0037,Torpedo Kutaisi,Solomon Kverkvelia,22,,normal,RSSSF
+2025-0037,Torpedo Kutaisi,Giorgi Koxreidze,26,,normal,RSSSF
+2025-0038,Dinamo Batumi,Luka Culukidze,8,,normal,RSSSF
+2025-0038,Dinamo Batumi,Gytis Paulauskas,88,,normal,RSSSF
+2025-0039,Iberia 1999,Iuri Tabatadze,5,,penalti,RSSSF
+2025-0039,Iberia 1999,Iva Gelashvili,89,,normal,RSSSF
+2025-0039,Gareji Sagarejo,Levan Papava,52,,normal,RSSSF
+2025-0040,Gagra,Zurab Chavchanidze,70,,normal,RSSSF
+2025-0041,Dinamo Tbilisi,Tornike Morchiladze,52,,normal,RSSSF
+2025-0041,Dinamo Tbilisi,Léo Assunção,56,,normal,RSSSF
+2025-0041,Dila Gori,Blankson Anoff,90,4,normal,RSSSF
+2025-0042,Iberia 1999,Irakli Sixarulidze,70,,normal,RSSSF
+2025-0043,Gareji Sagarejo,François Ekongolo,8,,normal,RSSSF
+2025-0043,Torpedo Kutaisi,Solomon Kverkvelia,90,5,normal,RSSSF
+2025-0045,Samgurali Tskaltubo,Gean Rodrigues,16,,normal,RSSSF
+2025-0045,Samgurali Tskaltubo,Lasha Shergelashvili,27,,normal,RSSSF
+2025-0045,Samgurali Tskaltubo,Davit Mujiri,31,,normal,RSSSF
+2025-0045,Samgurali Tskaltubo,Luka Xorxeli,36,,normal,RSSSF
+2025-0045,Samgurali Tskaltubo,Luka Xorxeli,45,4,penalti,RSSSF
+2025-0045,Samgurali Tskaltubo,Demur Chixladze,59,,normal,RSSSF
+2025-0045,Samgurali Tskaltubo,Irakli Janjghava,79,,normal,RSSSF
 2025-0046,Dila Gori,Jean-Marc Tiboué,65,,normal,RSSSF
 2025-0051,Dila Gori,Otar Pharulava,20,,normal,RSSSF
 2025-0051,Dila Gori,Arouna Ouattara,90,6,normal,RSSSF
@@ -4027,13 +4027,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0089,Samgurali Tskaltubo,Vinícius Vianna,68,,normal,RSSSF
 2025-0090,Gareji Sagarejo,Vaxo Bedoshvili,19,,normal,RSSSF
 2025-0090,Gareji Sagarejo,Sergo Kuxianidze,84,,normal,RSSSF
-2025-0092,Iberia 1999,Derek Agyakwa,9,,normal,RSSSF
-2025-0092,Iberia 1999,Nikoloz Dadiani,45,,normal,RSSSF
-2025-0092,Telavi,Phiruz Gabitashvili,36,,normal,RSSSF
-2025-0092,Telavi,Jaduli Iobashvili,45,3,normal,RSSSF
-2025-0092,Telavi,Mixeil Basheleishvili,85,,normal,RSSSF
-2025-0094,Dila Gori,Déo Bassinga,34,,normal,RSSSF
-2025-0094,Dila Gori,Pedro Mendes,90,3,normal,RSSSF
+2025-0091,Iberia 1999,Derek Agyakwa,9,,normal,RSSSF
+2025-0091,Iberia 1999,Nikoloz Dadiani,45,,normal,RSSSF
+2025-0091,Telavi,Phiruz Gabitashvili,36,,normal,RSSSF
+2025-0091,Telavi,Jaduli Iobashvili,45,3,normal,RSSSF
+2025-0091,Telavi,Mixeil Basheleishvili,85,,normal,RSSSF
+2025-0093,Dila Gori,Déo Bassinga,34,,normal,RSSSF
+2025-0093,Dila Gori,Pedro Mendes,90,3,normal,RSSSF
 2025-0098,Dinamo Tbilisi,Tornike Morchiladze,72,,normal,RSSSF
 2025-0098,Samgurali Tskaltubo,Wellissol de Oliveira,63,,normal,RSSSF
 2025-0099,Dila Gori,Jean-Marc Tiboué,76,,normal,RSSSF

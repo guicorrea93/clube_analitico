@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 1320 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1860 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2168 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 1846 | 95% | 58% | 78% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 1846 | 99% | 58% | 78% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1980 | 100% | 56% | 100% | 40% | 0% | 0% | 0% | 83% | 1.1 |
 | 2010s | 2180 | 100% | 100% | 54% | 87% | 45% | 0% | 0% | 60% | 2.5 |
 | 2020s | 1158 | 100% | 100% | 51% | 83% | 94% | 0% | 0% | 99% | 3.8 |
@@ -214,14 +214,14 @@ Registradas em `coleta/den-1/importar.py`; cada uma também aparece no relatóri
 - Sem datas até 1944/45 e sem rodadas até 1990; de 1945/46 a 1990, data (e público, nos primeiros anos) do haslund.info quando o placar é o mesmo da matriz da Wikipédia (27 jogos sem data; em 1990 as linhas do AGF e do B 1903 no haslund têm outros placares). Autores dos gols e cartões só com a ESPN (desde 2006/07; quase sem lances de 2011/12 a 2013/14) e, para os gols, com as páginas da RSSSF.
 - Fora do escopo (decisão do Guilherme, 25/11/2026): Copenhague de 1889 a 1912, 1914/15 (suspenso), 1927/28 (sem campeão) e 2026/27 (em andamento).
 - A hora é a local de Copenhague (PE-T1): pela ESPN desde 2006/07 e pelo ogol (no horário de Brasília, convertida) desde 1991; não há hora antes de 1991, e 2004/05 fica com 127 de 198, porque o ogol dá a marca de hora desconhecida.
-- 1997/98: 60 jogos sem data (D-228). A RSSSF dá só o intervalo da rodada ("Round 5 [Aug 22,24]"), e o ogol, a única fonte com data nessa temporada, põe os jogos desses 10 intervalos num dia só, o da rodada. A observação traz "data entre ... (a página dá só o intervalo)".
+- 1997/98: 120 jogos estão sob o intervalo da rodada na RSSSF ("Round 5 [Aug 22-24]"). Pela D-245 (26/12/2026, que revê a PE-58), 116 ficam com o dia do ogol dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)". Em 10 intervalos o ogol põe os jogos num dia só, o da rodada: são 60 jogos que antes ficavam sem data, e o dia de cada um pode ser outro dentro do intervalo. Os 4 adiados ficam com o dia do ogol, fora do intervalo, com aviso.
 
 **Com o agente de revisão:** decisões da coleta que ele confere.
 
 - Identidade: KB, B 1903 e FC København separados (como a RSSSF); pelos links, Farum = Nordsjælland; o clube de base fica separado da 'overbygning' que o sucedeu (D-64 c): B 1901 e Nykøbing FC, Horsens fS e AC Horsens, Haderslev FK e SønderjyskE, Helsingør IF e FC Helsingør; em 1976 a matriz da Wikipédia liga o Randers Freja ao Randers FC (fica o Freja, pela tabela); o BK Viktoria de 1928/29 sem cidade confirmada.
 - Antes de 1945: ordem pela final e pelo mata-mata, depois pela tabela; números da tabela mais os do mata-mata.
 - Superliga com grupos (1991/92-1994/95 e desde 2016/17): fase regular pelo primeiro encontro de cada par (o ogol não numera as rodadas); 2016/17 completado pelo football-data nos grupos de classificação; do 7º ao 14º de 2016/17 a 2019/20 pela fase regular.
-- D-228 (25/12/2026): 120 jogos de 1997/98 estão sob intervalo de datas na RSSSF. Ficam 60 com a data do ogol, nos 10 intervalos em que ele dá dias diferentes aos jogos (4 adiados, fora do intervalo, com aviso). Ficam 60 sem data, com "data entre ...". O id dos jogos não muda.
+- D-228 e D-245: 120 jogos de 1997/98 estão sob intervalo de datas na RSSSF. 116 ficam com o dia de uma fonte independente dentro do intervalo, com "data entre ... (a página dá só o intervalo; dia do ogol)" (D-245, 26/12/2026; entram os 60 que a PE-58 deixava sem data). 4 adiados ficam com o dia do ogol, fora do intervalo, com aviso. O id dos jogos não muda.
 
 ## 10. Arquivos
 

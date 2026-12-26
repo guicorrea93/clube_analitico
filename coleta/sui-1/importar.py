@@ -34,6 +34,8 @@ sys.path.append(str(AQUI.parent / "gre-1"))   # fichas e seções da Wikipédia,
 sys.path.append(str(AQUI.parent / "cze-1"))   # leitor das páginas de temporada da RSSSF (mesmo formato)
 import clubes_sui as clubes  # noqa: E402
 import fuso  # noqa: E402
+import intervalos  # noqa: E402
+import ordem as ordem_m  # noqa: E402
 import notas_wiki  # noqa: E402
 import rebaixados as rebaixados_m  # noqa: E402
 import rsssf_cze as rsssf  # noqa: E402
@@ -178,6 +180,44 @@ DECIDIDOS: dict[tuple, tuple] = {
                                                            "para o St. Gallen (RSSSF; em campo, 0-1)"),
 }
 NAO_REBAIXADOS: dict[tuple, str] = {}
+# exceções da trava "pontos fora de ordem" (testar_carga.py, ordem.py; parecer de 26/12/2026, item 2): dicionário literal
+EXCECOES_ORDEM = {
+    ("1909/10", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1912/13", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1918/19", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1923/24", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1924/25", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1927/28", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1928/29", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    ("1929/30", "fase:Grupo final"): (
+        "ordem do grupo final (D-02: quem foi mais longe fica acima); os pontos somam os do grupo regional e os do final"),
+    # a ordem do grupo é a da tabela publicada (Wikipédia); os jogos da RSSSF, que dão os números da classificação, somam
+    # outros pontos (um resultado diferente entre as fontes)
+    ("1918/19", "Urania Genève", "Neuchâtel Xamax"): "ordem do grupo Oeste publicado (Wikipédia: FC Genf 11 pts, "
+                                                     "Cantonal 10); os jogos da RSSSF dão 12 ao Cantonal (Xamax)",
+    ("1918/19", "Lausanne-Sport", "Neuchâtel Xamax"): "ordem do grupo Oeste publicado (Wikipédia: Lausanne 11 pts, "
+                                                      "Cantonal 10); os jogos da RSSSF dão 12 ao Cantonal (Xamax)",
+    ("1921/22", "Biel-Bienne", "Basel"): "ordem do grupo Centro publicado (Wikipédia: Biel 16 pts, Basel 15); os jogos da "
+                                         "RSSSF dão 17 ao Basel",
+    ("1925/26", "Basel", "FC Bern"): "ordem do grupo Centro publicado (Wikipédia: Basel e FC Bern com 20 pts); os jogos da "
+                                     "RSSSF dão 22 ao FC Bern",
+    ("1925/26", "Solothurn", "Aarau"): "ordem do grupo Centro publicado (Wikipédia: Solothurn e Aarau com 15 pts); os jogos "
+                                       "da RSSSF dão 13 ao Solothurn",
+    ("1925/26", "Brühl St. Gallen", "Winterthur"): "ordem do grupo Leste publicado (Wikipédia: Brühl 15 pts, Winterthur "
+                                                   "14); os jogos da RSSSF dão 13 ao Brühl",
+    ("2024/25", 6): "a Super League se divide depois da 33ª rodada: o 6º fecha o grupo do título e o 7º abre o de "
+                    "rebaixamento (o pacote não separa as fases)",
+}
+# rodada de vários dias na página da RSSSF ("[May 17-18]") com o dia de cada jogo pelo ogol (D-245, 26/12/2026):
+# (temporada, rodada) -> (1º dia, último dia, página)
+INTERVALO_OGOL: dict[tuple, tuple] = {("1968/69", 24): ("1969-05-17", "1969-05-18", "zwit69")}
 # observação da edição (SUI1-005: 2º lugar dividido no grupo final, sem jogo de desempate; RSSSF)
 OBS_EDICAO = {
     "1902/03": "2º lugar dividido entre Zürich e FC Neuchâtel (empatados no grupo final; o jogo entre eles não foi "
@@ -719,13 +759,26 @@ def liga_rsssf(t: str, W: dict, pts, ocorr: list[str]) -> dict:
         if seg:
             c_ = calcular(seg, pts)
             ordem += sorted(c_, key=lambda c: (-c_[c][6], -(c_[c][4] - c_[c][5]), -c_[c][4]))
-        resto = []
-        for tb in regionais:
+        # D-247 (26/12/2026): os que pararam nos grupos regionais (de tamanhos e números de jogos diferentes) pelos pontos
+        # por jogo da tabela publicada do grupo, depois o saldo por jogo e os gols pró por jogo; no empate, a posição no
+        # grupo (antes era a posição no grupo primeiro: todos os 2ºs, depois os 3ºs...). Dentro de cada grupo vale a ordem
+        # da tabela publicada (o desempate oficial): os lugares que os clubes do grupo ocupam na lista são preenchidos na
+        # ordem do grupo
+        resto, grupo_de = [], {}
+        for g, tb in enumerate(regionais):
             for x in tb["ativos"]:
                 if x["clube"] not in ordem:
                     p = pub_wiki(x, pts)
-                    resto.append((x["posicao"], -p[6], -(p[4] - p[5]), -p[4], x["clube"]))
-        ordem += [c for *_, c in sorted(resto)]
+                    k = ordem_m.chave_d247({"pontos": p[6], "jogos": p[0], "gols_pro": p[4], "gols_contra": p[5]})
+                    resto.append((k, x["posicao"], x["clube"]))
+                    grupo_de[x["clube"]] = (g, x["posicao"])
+        lista = [c for *_, c in sorted(resto)]
+        for g in {v[0] for v in grupo_de.values()}:
+            lugares = [i for i, c in enumerate(lista) if grupo_de[c][0] == g]
+            na_ordem = sorted((lista[i] for i in lugares), key=lambda c: grupo_de[c][1])
+            for i, c in zip(lugares, na_ordem):
+                lista[i] = c
+        ordem += lista
     n_reg = len(regionais)
     partes = [f"{n_reg} grupos regionais em turno e returno" if n_reg > 1 else
               "grupo único em turno e returno" if n_reg == 1 else "mata-mata regional"]
@@ -738,7 +791,7 @@ def liga_rsssf(t: str, W: dict, pts, ocorr: list[str]) -> dict:
     if any(j["fase"].startswith("Desempate") for j in jogos):
         partes.append("desempates em jogo extra")
     return {"etapas": etapas, "jogos": jogos, "ordem": ordem, "formato": "; ".join(partes),
-            "fonte_ordem": "Wikipédia e RSSSF (grupo final ou final, depois a posição no grupo regional)" if tbs else
+            "fonte_ordem": "Wikipédia e RSSSF (grupo final ou final, depois os grupos regionais pelos pontos por jogo, D-247)" if tbs else
                            "RSSSF (a fase em que cada clube caiu)",
             "numeros": None, "ogol": False}
 
@@ -1445,6 +1498,13 @@ def main() -> None:
             fontes = [j["fonte"]] + (["football-data"] if x else []) + (["ESPN"] if e else [])
             ids = ([j["fonte_id"]] if j["fonte_id"] else []) + ([f"espn:{e['id']}"] if e else [])
             obs = j["obs"]
+            iv_og = INTERVALO_OGOL.get((t, j["rodada"]))
+            if iv_og and j["fonte"] == "ogol" and j["data"]:   # D-245: o dia do ogol, com a nota do intervalo
+                ivd = {"tipo": "intervalo", "ini": iv_og[0], "fim": iv_og[1], "dias": list(iv_og[:2]), "incerto": False}
+                dia_iv, nota_iv = intervalos.decidir(ivd, dia_fonte=j["data"], fonte="ogol")
+                obs = "; ".join(x_ for x_ in (obs, nota_iv) if x_)
+                if not dia_iv:
+                    raise SystemExit(f"{t}: dia do ogol fora do intervalo da RSSSF: {j['m']} x {j['v']} ({j['data']})")
             if j.get("pen"):
                 obs = "; ".join(x_ for x_ in (obs, f"empate; {j['pen'][0]}-{j['pen'][1]} nos pênaltis (o vencedor ganhou 2 "
                                                    f"pontos e o perdedor 1)") if x_)
@@ -1596,7 +1656,8 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- ogol (zerozero): base dos jogos desde 1933/34, com data, hora e rodada; calendários em `data/cache/ogol-sui-1/`;",
         "- football-data (hora, conferência) e ESPN (autores dos gols e cartões), nas temporadas que cobrem.", "",
         "**Regras:** cada tabela publicada é comparada com a tabela calculada dos jogos. A ordem da classificação final é a "
-        "oficial (até 1932/33: o grupo final ou a final, depois a posição no grupo regional; com grupos finais, o grupo do "
+        "oficial (até 1932/33: o grupo final ou a final, depois os eliminados nos grupos regionais pelos pontos por jogo, "
+        "o saldo por jogo e os gols pró por jogo da tabela do grupo, D-247 de 26/12/2026; com grupos finais, o grupo do "
         "título, depois o de rebaixamento, depois a fase regular). Pontos 2-1-0 até 1994/95 e 3-1-0 depois. Rebaixado = "
         "clube que não está na 1ª divisão na temporada seguinte (antes de 1923/24, a marca da tabela). O grupo de acesso e "
         "rebaixamento com clubes da 2ª divisão (1987/88 a 2002/03) fica de fora.", "",
@@ -1622,8 +1683,9 @@ def relatorio(linhas, ocorr, tab, criterios, mapa_espn) -> None:
         "- **Rodadas até 1932/33** (só a data).",
         "- **O grupo de acesso e rebaixamento de 1987/88 a 2002/03** (com clubes da 2ª divisão; fora do escopo).",
         "- **Rodadas com só o intervalo de datas na RSSSF** (D-228): na 1ª divisão, só a 24ª de 1968/69 (\"[May 17-18]\", "
-        "7 jogos), que vem do ogol: os 7 ficam com o dia exato dele (17 ou 18/05), todos dentro do intervalo. Nas páginas "
-        "lidas jogo a jogo (até 1932/33) não há nenhum; se houver, o jogo fica sem data, com \"data entre ...\".",
+        "7 jogos), que vem do ogol: os 7 ficam com o dia dele (17 ou 18/05), todos dentro do intervalo, com \"data entre 17 "
+        "e 18/05 (a página dá só o intervalo; dia do ogol)\" (D-245, 26/12/2026). Nas páginas lidas jogo a jogo (até "
+        "1932/33) não há nenhum; se houver, o jogo fica sem data, com \"data entre ...\".",
     ]
     RELATORIO.parent.mkdir(parents=True, exist_ok=True)
     RELATORIO.write_text("\n".join(out) + "\n", encoding="utf-8")

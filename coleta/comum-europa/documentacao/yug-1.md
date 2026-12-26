@@ -147,7 +147,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Srbija: 1
 - Željezničar Sarajevo: 1
 
-**Rebaixamentos:** 94 no total; quem mais caiu: Vardar (7), NK Zagreb (6), Spartak Subotica (5), Čelik Zenica (5), Budućnost Podgorica (4).
+**Rebaixamentos:** 93 no total; quem mais caiu: Vardar (7), NK Zagreb (6), Spartak Subotica (5), Čelik Zenica (5), Budućnost Podgorica (4).
 
 **Punições em pontos:**
 
@@ -176,6 +176,7 @@ Registradas em `coleta/yug-1/importar.py`; cada uma também aparece no relatóri
 - **1991/92 · Velež Mostar:** saiu depois de 1991/92, com a guerra na Bósnia (RSSSF, joeg92.html: "After the season, the Bosnian teams (Sarajevo, Zeljeznicar, Sloboda, Velez) left the championship")
 - **1991/92 · Vardar:** saiu depois de 1991/92 para o campeonato macedônio (RSSSF, joeg92.html: "as did the Macedonian clubs (Vardar Skopje, Pelister Bitola)")
 - **1991/92 · Pelister:** saiu depois de 1991/92 para o campeonato macedônio (RSSSF, joeg92.html: "as did the Macedonian clubs (Vardar Skopje, Pelister Bitola)")
+- **1938/39 · Sparta Zemun:** fundiu-se em janeiro de 1939 com o ZAŠK no SK Zemun, que jogou 1939/40; a temporada não teve rebaixamento (RSSSF, joeg39.html: "in January 1939, Sparta (Zemun) merged with ZAŠK into SK Zemun")
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`)
 
@@ -212,6 +213,7 @@ Registradas em `coleta/yug-1/importar.py`; cada uma também aparece no relatóri
 - Identidade 1 pelos redirecionamentos de 22/12/2026: BSK e Metalac são o OFK Beograd; Pobeda (1946/47) é o Vardar; Građanski Niš é o Radnički Niš. O HAŠK fica como um clube só ('HAŠK', 'NK HAŠK' e 'HAŠK Mladost' nos links). O 'Prishtina' (FC Prishtina) fica separado do 'Priština' do srb-1. As seleções de 1945 têm o país YUG.
 - Não caíram: Naša Krila em 1950 (dissolvido); Dinamo, Hajduk, Osijek, Rijeka e Olimpija em 1990/91 (saíram para as ligas croata e eslovena); os bósnios e os macedônios em 1991/92. O Vardar em 1963/64 (terremoto de Skopje) e o Velež em 1989/90 (liga de 19) ficaram, apesar da marca de rebaixado.
 - 1936, 1/8 de final: Građanski Niš (Radnički Niš) 2-1 Građanski Skopje, pela chave da Wikipédia (agregado 2-5) e pelos autores da própria RSSSF (Tričković 2; Atanacković); a linha da RSSSF dá 1-2 (PLACAR_RSSSF, 25/12/2026). A troca muda a ordem do 5º ao 12º lugar da classificação de 1936 (campeão e vice iguais). Ver também o 1925 Jugoslavija x Hajduk: um jogo ou dois.
+- Parecer de 26/12/2026. Não caiu o Sparta Zemun em 1938/39: fundiu-se com o ZAŠK no SK Zemun (RSSSF, joeg39.html). D-247: em 1934/35, os eliminados nos grupos (de 4 e de 5 clubes) pelos pontos por jogo. Nomes de época pela função comum (epocas.py): 23 entradas em 15 clubes, sem as traduções em inglês das seleções de 1945.
 
 ## 10. Arquivos
 

@@ -8,10 +8,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,1,MOİK Bakı,7,3,1,1,0,0,1,0,meio
 2004/05,1,Gənclərbirliyi Sumqayıt,8,1,1,0,1,0,1,1,meio
 2004/05,1,Turan Tovuz,9,1,1,0,1,0,1,1,meio
-2004/05,1,Xəzər Lənkəran,10,1,1,0,1,0,1,1,rebaixamento
+2004/05,1,Xəzər Lənkəran,10,1,1,0,1,0,1,1,meio
 2004/05,1,Şamaxı,11,1,1,0,1,0,1,1,meio
 2004/05,1,Göyəzən Qazax,12,0,1,0,0,1,0,1,meio
-2004/05,1,Adliyyə Bakı,13,0,1,0,0,1,1,3,rebaixamento
+2004/05,1,Adliyyə Bakı,13,0,1,0,0,1,1,3,meio
 2004/05,1,Bakılı Bakı,14,0,1,0,0,1,0,2,meio
 2004/05,1,Karat Bakı,15,0,1,0,0,1,0,2,meio
 2004/05,1,Neftçi Bakı,16,0,1,0,0,1,0,2,rebaixamento
@@ -26,10 +26,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,2,Xəzər Lənkəran,7,4,2,1,1,0,3,2,meio
 2004/05,2,Şamaxı,8,4,2,1,1,0,2,1,meio
 2004/05,2,FK Bakı,9,3,2,1,0,1,2,2,meio
-2004/05,2,Neftçi Bakı,10,3,2,1,0,1,1,2,rebaixamento
+2004/05,2,Neftçi Bakı,10,3,2,1,0,1,1,2,meio
 2004/05,2,Kəpəz,11,3,2,1,0,1,2,3,meio
 2004/05,2,Şəmkir,12,3,2,1,0,1,3,2,meio
-2004/05,2,Göyəzən Qazax,13,0,2,0,0,2,0,2,rebaixamento
+2004/05,2,Göyəzən Qazax,13,0,2,0,0,2,0,2,meio
 2004/05,2,Adliyyə Bakı,14,0,2,0,0,2,2,6,meio
 2004/05,2,Bakılı Bakı,15,0,2,0,0,2,1,5,meio
 2004/05,2,Şahdağ Qusar,16,0,2,0,0,2,0,4,rebaixamento
@@ -44,10 +44,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,3,MOİK Bakı,7,6,3,2,0,1,4,2,meio
 2004/05,3,Kəpəz,8,6,3,2,0,1,5,4,meio
 2004/05,3,Turan Tovuz,9,5,3,1,2,0,5,2,meio
-2004/05,3,Xəzər Lənkəran,10,4,3,1,1,1,3,4,rebaixamento
+2004/05,3,Xəzər Lənkəran,10,4,3,1,1,1,3,4,meio
 2004/05,3,Neftçi Bakı,11,4,3,1,1,1,2,3,meio
 2004/05,3,Şəmkir,12,3,3,1,0,2,4,4,meio
-2004/05,3,Göyəzən Qazax,13,1,3,0,1,2,0,2,rebaixamento
+2004/05,3,Göyəzən Qazax,13,1,3,0,1,2,0,2,meio
 2004/05,3,Karat Bakı,14,1,3,0,1,2,0,7,meio
 2004/05,3,Şahdağ Qusar,15,1,3,0,1,2,1,5,meio
 2004/05,3,Adliyyə Bakı,16,0,3,0,0,3,3,9,rebaixamento
@@ -62,10 +62,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,4,Neftçi Bakı,7,7,4,2,1,1,5,3,meio
 2004/05,4,MOİK Bakı,8,7,4,2,1,1,5,3,meio
 2004/05,4,Xəzər Lənkəran,9,7,4,2,1,1,5,4,meio
-2004/05,4,Gənclərbirliyi Sumqayıt,10,7,4,2,1,1,9,5,rebaixamento
+2004/05,4,Gənclərbirliyi Sumqayıt,10,7,4,2,1,1,9,5,meio
 2004/05,4,Kəpəz,11,6,4,2,0,2,5,6,meio
 2004/05,4,Karat Bakı,12,4,4,1,1,2,3,8,meio
-2004/05,4,Şəmkir,13,3,4,1,0,3,4,6,rebaixamento
+2004/05,4,Şəmkir,13,3,4,1,0,3,4,6,meio
 2004/05,4,Adliyyə Bakı,14,3,4,1,0,3,4,9,meio
 2004/05,4,Şahdağ Qusar,15,2,4,0,2,2,2,6,meio
 2004/05,4,Göyəzən Qazax,16,1,4,0,1,3,0,3,rebaixamento
@@ -80,10 +80,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,5,Turan Tovuz,7,9,5,2,3,0,9,2,meio
 2004/05,5,Şamaxı,8,9,5,2,3,0,5,2,meio
 2004/05,5,Kəpəz,9,9,5,3,0,2,6,6,meio
-2004/05,5,MOİK Bakı,10,8,5,2,2,1,5,3,rebaixamento
+2004/05,5,MOİK Bakı,10,8,5,2,2,1,5,3,meio
 2004/05,5,Gənclərbirliyi Sumqayıt,11,7,5,2,1,2,9,7,meio
 2004/05,5,Şahdağ Qusar,12,5,5,1,2,2,6,7,meio
-2004/05,5,Karat Bakı,13,5,5,1,2,2,4,9,rebaixamento
+2004/05,5,Karat Bakı,13,5,5,1,2,2,4,9,meio
 2004/05,5,Şəmkir,14,3,5,1,0,4,4,7,meio
 2004/05,5,Bakılı Bakı,15,3,5,1,0,4,4,11,meio
 2004/05,5,Adliyyə Bakı,16,3,5,1,0,4,4,10,rebaixamento
@@ -98,10 +98,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,6,Turan Tovuz,7,12,6,3,3,0,11,2,meio
 2004/05,6,Şamaxı,8,9,6,2,3,1,5,3,meio
 2004/05,6,Kəpəz,9,9,6,3,0,3,6,9,meio
-2004/05,6,Karat Bakı,10,8,6,2,2,2,5,9,rebaixamento
+2004/05,6,Karat Bakı,10,8,6,2,2,2,5,9,meio
 2004/05,6,Şahdağ Qusar,11,8,6,2,2,2,7,7,meio
 2004/05,6,MOİK Bakı,12,8,6,2,2,2,5,4,meio
-2004/05,6,Gənclərbirliyi Sumqayıt,13,7,6,2,1,3,9,13,rebaixamento
+2004/05,6,Gənclərbirliyi Sumqayıt,13,7,6,2,1,3,9,13,meio
 2004/05,6,Şəmkir,14,3,6,1,0,5,4,9,meio
 2004/05,6,Bakılı Bakı,15,3,6,1,0,5,4,13,meio
 2004/05,6,Adliyyə Bakı,16,3,6,1,0,5,4,11,rebaixamento
@@ -116,10 +116,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,7,Turan Tovuz,7,12,7,3,3,1,14,6,meio
 2004/05,7,Şamaxı,8,12,7,3,3,1,7,3,meio
 2004/05,7,Kəpəz,9,10,7,3,1,3,7,10,meio
-2004/05,7,Gənclərbirliyi Sumqayıt,10,8,7,2,2,3,10,14,rebaixamento
+2004/05,7,Gənclərbirliyi Sumqayıt,10,8,7,2,2,3,10,14,meio
 2004/05,7,Karat Bakı,11,8,7,2,2,3,5,11,meio
 2004/05,7,Şahdağ Qusar,12,8,7,2,2,3,8,11,meio
-2004/05,7,MOİK Bakı,13,8,7,2,2,3,5,6,rebaixamento
+2004/05,7,MOİK Bakı,13,8,7,2,2,3,5,6,meio
 2004/05,7,Şəmkir,14,6,7,2,0,5,7,10,meio
 2004/05,7,Adliyyə Bakı,15,6,7,2,0,5,6,11,meio
 2004/05,7,Bakılı Bakı,16,3,7,1,0,6,4,16,rebaixamento
@@ -134,10 +134,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,8,Turan Tovuz,7,15,8,4,3,1,15,6,meio
 2004/05,8,Şamaxı,8,15,8,4,3,1,8,3,meio
 2004/05,8,Kəpəz,9,13,8,4,1,3,10,11,meio
-2004/05,8,Şahdağ Qusar,10,11,8,3,2,3,11,12,rebaixamento
+2004/05,8,Şahdağ Qusar,10,11,8,3,2,3,11,12,meio
 2004/05,8,MOİK Bakı,11,9,8,2,3,3,5,6,meio
 2004/05,8,Gənclərbirliyi Sumqayıt,12,8,8,2,2,4,10,15,meio
-2004/05,8,Karat Bakı,13,8,8,2,2,4,6,14,rebaixamento
+2004/05,8,Karat Bakı,13,8,8,2,2,4,6,14,meio
 2004/05,8,Şəmkir,14,6,8,2,0,6,7,11,meio
 2004/05,8,Adliyyə Bakı,15,6,8,2,0,6,6,12,meio
 2004/05,8,Bakılı Bakı,16,3,8,1,0,7,4,17,rebaixamento
@@ -152,10 +152,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,9,Neftçi Bakı,7,17,9,5,2,2,10,5,meio
 2004/05,9,Turan Tovuz,8,16,9,4,4,1,15,6,meio
 2004/05,9,Kəpəz,9,14,9,4,2,3,12,13,meio
-2004/05,9,Şahdağ Qusar,10,14,9,4,2,3,14,14,rebaixamento
+2004/05,9,Şahdağ Qusar,10,14,9,4,2,3,14,14,meio
 2004/05,9,Gənclərbirliyi Sumqayıt,11,11,9,3,2,4,12,16,meio
 2004/05,9,Karat Bakı,12,11,9,3,2,4,7,14,meio
-2004/05,9,MOİK Bakı,13,9,9,2,3,4,5,9,rebaixamento
+2004/05,9,MOİK Bakı,13,9,9,2,3,4,5,9,meio
 2004/05,9,Şəmkir,14,6,9,2,0,7,9,14,meio
 2004/05,9,Adliyyə Bakı,15,6,9,2,0,7,6,13,meio
 2004/05,9,Bakılı Bakı,16,4,9,1,1,7,6,19,rebaixamento
@@ -170,10 +170,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,10,Turan Tovuz,7,19,10,5,4,1,16,6,meio
 2004/05,10,Şamaxı,8,18,10,5,3,2,11,7,meio
 2004/05,10,Kəpəz,9,14,10,4,2,4,12,14,meio
-2004/05,10,Şahdağ Qusar,10,14,10,4,2,4,14,15,rebaixamento
+2004/05,10,Şahdağ Qusar,10,14,10,4,2,4,14,15,meio
 2004/05,10,Gənclərbirliyi Sumqayıt,11,11,10,3,2,5,12,17,meio
 2004/05,10,Karat Bakı,12,11,10,3,2,5,7,16,meio
-2004/05,10,Adliyyə Bakı,13,9,10,3,0,7,7,13,rebaixamento
+2004/05,10,Adliyyə Bakı,13,9,10,3,0,7,7,13,meio
 2004/05,10,MOİK Bakı,14,9,10,2,3,5,5,10,meio
 2004/05,10,Şəmkir,15,6,10,2,0,8,10,16,meio
 2004/05,10,Göyəzən Qazax,16,6,10,1,3,6,5,12,rebaixamento
@@ -188,10 +188,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,11,Xəzər Lənkəran,7,21,11,6,3,2,14,5,meio
 2004/05,11,Turan Tovuz,8,20,11,5,5,1,17,7,meio
 2004/05,11,Kəpəz,9,15,11,4,3,4,12,14,meio
-2004/05,11,Şahdağ Qusar,10,14,11,4,2,5,14,18,rebaixamento
+2004/05,11,Şahdağ Qusar,10,14,11,4,2,5,14,18,meio
 2004/05,11,Gənclərbirliyi Sumqayıt,11,12,11,3,3,5,13,18,meio
 2004/05,11,Karat Bakı,12,11,11,3,2,6,7,19,meio
-2004/05,11,MOİK Bakı,13,10,11,2,4,5,5,10,rebaixamento
+2004/05,11,MOİK Bakı,13,10,11,2,4,5,5,10,meio
 2004/05,11,Adliyyə Bakı,14,9,11,3,0,8,7,15,meio
 2004/05,11,Şəmkir,15,7,11,2,1,8,11,17,meio
 2004/05,11,Göyəzən Qazax,16,7,11,1,4,6,5,12,rebaixamento
@@ -206,10 +206,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,12,Xəzər Lənkəran,7,24,12,7,3,2,17,5,meio
 2004/05,12,Turan Tovuz,8,23,12,6,5,1,20,7,meio
 2004/05,12,Kəpəz,9,15,12,4,3,5,12,15,meio
-2004/05,12,Şahdağ Qusar,10,14,12,4,2,6,15,20,rebaixamento
+2004/05,12,Şahdağ Qusar,10,14,12,4,2,6,15,20,meio
 2004/05,12,Gənclərbirliyi Sumqayıt,11,12,12,3,3,6,13,21,meio
 2004/05,12,Karat Bakı,12,11,12,3,2,7,7,22,meio
-2004/05,12,Şəmkir,13,10,12,3,1,8,13,17,rebaixamento
+2004/05,12,Şəmkir,13,10,12,3,1,8,13,17,meio
 2004/05,12,MOİK Bakı,14,10,12,2,4,6,5,13,meio
 2004/05,12,Adliyyə Bakı,15,9,12,3,0,9,7,18,meio
 2004/05,12,Göyəzən Qazax,16,7,12,1,4,7,5,14,rebaixamento
@@ -224,10 +224,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,13,İmişli,7,25,13,7,4,2,13,6,meio
 2004/05,13,Turan Tovuz,8,23,13,6,5,2,23,11,meio
 2004/05,13,Kəpəz,9,18,13,5,3,5,15,17,meio
-2004/05,13,Gənclərbirliyi Sumqayıt,10,15,13,4,3,6,14,21,rebaixamento
+2004/05,13,Gənclərbirliyi Sumqayıt,10,15,13,4,3,6,14,21,meio
 2004/05,13,Şahdağ Qusar,11,14,13,4,2,7,15,21,meio
 2004/05,13,Şəmkir,12,13,13,4,1,8,14,17,meio
-2004/05,13,Karat Bakı,13,11,13,3,2,8,9,25,rebaixamento
+2004/05,13,Karat Bakı,13,11,13,3,2,8,9,25,meio
 2004/05,13,MOİK Bakı,14,11,13,2,5,6,6,14,meio
 2004/05,13,Adliyyə Bakı,15,9,13,3,0,10,7,20,meio
 2004/05,13,Göyəzən Qazax,16,8,13,1,5,7,6,15,rebaixamento
@@ -242,10 +242,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,14,İmişli,7,28,14,8,4,2,15,6,meio
 2004/05,14,Turan Tovuz,8,26,14,7,5,2,25,12,meio
 2004/05,14,Kəpəz,9,19,14,5,4,5,16,18,meio
-2004/05,14,Gənclərbirliyi Sumqayıt,10,18,14,5,3,6,15,21,rebaixamento
+2004/05,14,Gənclərbirliyi Sumqayıt,10,18,14,5,3,6,15,21,meio
 2004/05,14,Şahdağ Qusar,11,15,14,4,3,7,15,21,meio
 2004/05,14,Şəmkir,12,13,14,4,1,9,14,19,meio
-2004/05,14,Karat Bakı,13,11,14,3,2,9,10,27,rebaixamento
+2004/05,14,Karat Bakı,13,11,14,3,2,9,10,27,meio
 2004/05,14,MOİK Bakı,14,11,14,2,5,7,6,16,meio
 2004/05,14,Adliyyə Bakı,15,10,14,3,1,10,8,21,meio
 2004/05,14,Göyəzən Qazax,16,8,14,1,5,8,6,16,rebaixamento
@@ -260,10 +260,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,15,Xəzər Lənkəran,7,28,15,8,4,3,21,9,meio
 2004/05,15,İmişli,8,28,15,8,4,3,15,8,meio
 2004/05,15,Gənclərbirliyi Sumqayıt,9,21,15,6,3,6,18,23,meio
-2004/05,15,Kəpəz,10,19,15,5,4,6,16,20,rebaixamento
+2004/05,15,Kəpəz,10,19,15,5,4,6,16,20,meio
 2004/05,15,Şahdağ Qusar,11,15,15,4,3,8,15,23,meio
 2004/05,15,Şəmkir,12,14,15,4,2,9,14,19,meio
-2004/05,15,Karat Bakı,13,14,15,4,2,9,14,28,rebaixamento
+2004/05,15,Karat Bakı,13,14,15,4,2,9,14,28,meio
 2004/05,15,MOİK Bakı,14,12,15,2,6,7,6,16,meio
 2004/05,15,Göyəzən Qazax,15,11,15,2,5,8,8,16,meio
 2004/05,15,Adliyyə Bakı,16,10,15,3,1,11,8,22,rebaixamento
@@ -278,10 +278,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,16,Xəzər Lənkəran,7,31,16,9,4,3,24,10,meio
 2004/05,16,İmişli,8,28,16,8,4,4,15,9,meio
 2004/05,16,Gənclərbirliyi Sumqayıt,9,24,16,7,3,6,19,23,meio
-2004/05,16,Kəpəz,10,19,16,5,4,7,16,21,rebaixamento
+2004/05,16,Kəpəz,10,19,16,5,4,7,16,21,meio
 2004/05,16,Şahdağ Qusar,11,15,16,4,3,9,16,26,meio
 2004/05,16,Şəmkir,12,14,16,4,2,10,15,21,meio
-2004/05,16,Karat Bakı,13,14,16,4,2,10,16,32,rebaixamento
+2004/05,16,Karat Bakı,13,14,16,4,2,10,16,32,meio
 2004/05,16,Göyəzən Qazax,14,14,16,3,5,8,11,17,meio
 2004/05,16,MOİK Bakı,15,12,16,2,6,8,6,19,meio
 2004/05,16,Adliyyə Bakı,16,10,16,3,1,12,9,25,rebaixamento
@@ -296,10 +296,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,17,Turan Tovuz,7,32,17,9,5,3,27,13,meio
 2004/05,17,İmişli,8,31,17,9,4,4,17,10,meio
 2004/05,17,Gənclərbirliyi Sumqayıt,9,24,17,7,3,7,19,25,meio
-2004/05,17,Kəpəz,10,19,17,5,4,8,16,23,rebaixamento
+2004/05,17,Kəpəz,10,19,17,5,4,8,16,23,meio
 2004/05,17,Şəmkir,11,17,17,5,2,10,17,21,meio
 2004/05,17,Şahdağ Qusar,12,16,17,4,4,9,17,27,meio
-2004/05,17,MOİK Bakı,13,15,17,3,6,8,8,19,rebaixamento
+2004/05,17,MOİK Bakı,13,15,17,3,6,8,8,19,meio
 2004/05,17,Göyəzən Qazax,14,14,17,3,5,9,12,19,meio
 2004/05,17,Karat Bakı,15,14,17,4,2,11,16,34,meio
 2004/05,17,Adliyyə Bakı,16,10,17,3,1,13,9,31,rebaixamento
@@ -314,10 +314,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,18,Turan Tovuz,7,32,18,9,5,4,27,14,meio
 2004/05,18,İmişli,8,31,18,9,4,5,17,11,meio
 2004/05,18,Gənclərbirliyi Sumqayıt,9,25,18,7,4,7,20,26,meio
-2004/05,18,Kəpəz,10,20,18,5,5,8,16,23,rebaixamento
+2004/05,18,Kəpəz,10,20,18,5,5,8,16,23,meio
 2004/05,18,Şəmkir,11,18,18,5,3,10,18,22,meio
 2004/05,18,Göyəzən Qazax,12,17,18,4,5,9,14,20,meio
-2004/05,18,Şahdağ Qusar,13,17,18,4,5,9,17,27,rebaixamento
+2004/05,18,Şahdağ Qusar,13,17,18,4,5,9,17,27,meio
 2004/05,18,MOİK Bakı,14,15,18,3,6,9,9,21,meio
 2004/05,18,Karat Bakı,15,14,18,4,2,12,16,36,meio
 2004/05,18,Adliyyə Bakı,16,11,18,3,2,13,10,32,rebaixamento
@@ -332,10 +332,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,19,Turan Tovuz,7,35,19,10,5,4,29,14,meio
 2004/05,19,İmişli,8,34,19,10,4,5,20,11,meio
 2004/05,19,Gənclərbirliyi Sumqayıt,9,25,19,7,4,8,20,27,meio
-2004/05,19,Kəpəz,10,20,19,5,5,9,16,25,rebaixamento
+2004/05,19,Kəpəz,10,20,19,5,5,9,16,25,meio
 2004/05,19,Şəmkir,11,18,19,5,3,11,19,24,meio
 2004/05,19,Göyəzən Qazax,12,17,19,4,5,10,14,22,meio
-2004/05,19,Şahdağ Qusar,13,17,19,4,5,10,17,30,rebaixamento
+2004/05,19,Şahdağ Qusar,13,17,19,4,5,10,17,30,meio
 2004/05,19,Karat Bakı,14,17,19,5,2,12,17,36,meio
 2004/05,19,MOİK Bakı,15,16,19,3,7,9,9,21,meio
 2004/05,19,Adliyyə Bakı,16,11,19,3,2,14,10,33,rebaixamento
@@ -350,10 +350,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,20,Turan Tovuz,7,38,20,11,5,4,32,14,meio
 2004/05,20,İmişli,8,37,20,11,4,5,21,11,meio
 2004/05,20,Gənclərbirliyi Sumqayıt,9,26,20,7,5,8,20,27,meio
-2004/05,20,Kəpəz,10,23,20,6,5,9,19,25,rebaixamento
+2004/05,20,Kəpəz,10,23,20,6,5,9,19,25,meio
 2004/05,20,Şəmkir,11,18,20,5,3,12,21,27,meio
 2004/05,20,Göyəzən Qazax,12,18,20,4,6,10,16,24,meio
-2004/05,20,Karat Bakı,13,18,20,5,3,12,19,38,rebaixamento
+2004/05,20,Karat Bakı,13,18,20,5,3,12,19,38,meio
 2004/05,20,Şahdağ Qusar,14,17,20,4,5,11,17,33,meio
 2004/05,20,MOİK Bakı,15,16,20,3,7,10,9,22,meio
 2004/05,20,Adliyyə Bakı,16,12,20,3,3,14,10,33,rebaixamento
@@ -368,10 +368,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,21,Turan Tovuz,7,41,21,12,5,4,35,14,meio
 2004/05,21,İmişli,8,38,21,11,5,5,21,11,meio
 2004/05,21,Gənclərbirliyi Sumqayıt,9,26,21,7,5,9,21,29,meio
-2004/05,21,Kəpəz,10,23,21,6,5,10,19,26,rebaixamento
+2004/05,21,Kəpəz,10,23,21,6,5,10,19,26,meio
 2004/05,21,Göyəzən Qazax,11,21,21,5,6,10,17,24,meio
 2004/05,21,Karat Bakı,12,19,21,5,4,12,20,39,meio
-2004/05,21,Şahdağ Qusar,13,18,21,4,6,11,17,33,rebaixamento
+2004/05,21,Şahdağ Qusar,13,18,21,4,6,11,17,33,meio
 2004/05,21,Şəmkir,14,18,21,5,3,13,21,31,meio
 2004/05,21,MOİK Bakı,15,17,21,3,8,10,9,22,meio
 2004/05,21,Adliyyə Bakı,16,12,21,3,3,15,10,34,rebaixamento
@@ -386,10 +386,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,22,Turan Tovuz,7,44,22,13,5,4,38,14,meio
 2004/05,22,İmişli,8,38,22,11,5,6,21,12,meio
 2004/05,22,Gənclərbirliyi Sumqayıt,9,26,22,7,5,10,21,30,meio
-2004/05,22,Kəpəz,10,24,22,6,6,10,20,27,rebaixamento
+2004/05,22,Kəpəz,10,24,22,6,6,10,20,27,meio
 2004/05,22,Karat Bakı,11,22,22,6,4,12,21,39,meio
 2004/05,22,Göyəzən Qazax,12,21,22,5,6,11,17,25,meio
-2004/05,22,Şahdağ Qusar,13,21,22,5,6,11,20,33,rebaixamento
+2004/05,22,Şahdağ Qusar,13,21,22,5,6,11,20,33,meio
 2004/05,22,Şəmkir,14,19,22,5,4,13,22,32,meio
 2004/05,22,MOİK Bakı,15,17,22,3,8,11,9,23,meio
 2004/05,22,Adliyyə Bakı,16,15,22,4,3,15,11,34,rebaixamento
@@ -404,10 +404,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,23,Turan Tovuz,7,45,23,13,6,4,39,15,meio
 2004/05,23,İmişli,8,41,23,12,5,6,23,13,meio
 2004/05,23,Gənclərbirliyi Sumqayıt,9,26,23,7,5,11,21,35,meio
-2004/05,23,Kəpəz,10,25,23,6,7,10,21,28,rebaixamento
+2004/05,23,Kəpəz,10,25,23,6,7,10,21,28,meio
 2004/05,23,Karat Bakı,11,25,23,7,4,12,24,40,meio
 2004/05,23,Göyəzən Qazax,12,21,23,5,6,12,18,28,meio
-2004/05,23,Şahdağ Qusar,13,21,23,5,6,12,20,35,rebaixamento
+2004/05,23,Şahdağ Qusar,13,21,23,5,6,12,20,35,meio
 2004/05,23,Şəmkir,14,20,23,5,5,13,23,33,meio
 2004/05,23,MOİK Bakı,15,17,23,3,8,12,10,26,meio
 2004/05,23,Adliyyə Bakı,16,15,23,4,3,16,12,36,rebaixamento
@@ -422,10 +422,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,24,Turan Tovuz,7,46,24,13,7,4,40,16,meio
 2004/05,24,İmişli,8,42,24,12,6,6,25,15,meio
 2004/05,24,Kəpəz,9,28,24,7,7,10,27,29,meio
-2004/05,24,Karat Bakı,10,28,24,8,4,12,27,42,rebaixamento
+2004/05,24,Karat Bakı,10,28,24,8,4,12,27,42,meio
 2004/05,24,Gənclərbirliyi Sumqayıt,11,26,24,7,5,12,22,41,meio
 2004/05,24,Şəmkir,12,23,24,6,5,13,26,33,meio
-2004/05,24,Şahdağ Qusar,13,22,24,5,7,12,20,35,rebaixamento
+2004/05,24,Şahdağ Qusar,13,22,24,5,7,12,20,35,meio
 2004/05,24,Göyəzən Qazax,14,21,24,5,6,13,18,31,meio
 2004/05,24,MOİK Bakı,15,20,24,4,8,12,16,26,meio
 2004/05,24,Adliyyə Bakı,16,15,24,4,3,17,12,42,rebaixamento
@@ -440,10 +440,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,25,Turan Tovuz,7,49,25,14,7,4,42,16,meio
 2004/05,25,İmişli,8,43,25,12,7,6,26,16,meio
 2004/05,25,Kəpəz,9,31,25,8,7,10,29,29,meio
-2004/05,25,Karat Bakı,10,31,25,9,4,12,29,42,rebaixamento
+2004/05,25,Karat Bakı,10,31,25,9,4,12,29,42,meio
 2004/05,25,Gənclərbirliyi Sumqayıt,11,26,25,7,5,13,22,43,meio
 2004/05,25,Şəmkir,12,23,25,6,5,14,26,35,meio
-2004/05,25,Şahdağ Qusar,13,22,25,5,7,13,20,37,rebaixamento
+2004/05,25,Şahdağ Qusar,13,22,25,5,7,13,20,37,meio
 2004/05,25,Göyəzən Qazax,14,21,25,5,6,14,18,33,meio
 2004/05,25,MOİK Bakı,15,20,25,4,8,13,16,27,meio
 2004/05,25,Adliyyə Bakı,16,15,25,4,3,18,13,44,rebaixamento
@@ -458,10 +458,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,26,Turan Tovuz,7,52,26,15,7,4,45,16,meio
 2004/05,26,İmişli,8,44,26,12,8,6,27,17,meio
 2004/05,26,Kəpəz,9,34,26,9,7,10,30,29,meio
-2004/05,26,Karat Bakı,10,34,26,10,4,12,32,44,rebaixamento
+2004/05,26,Karat Bakı,10,34,26,10,4,12,32,44,meio
 2004/05,26,Gənclərbirliyi Sumqayıt,11,29,26,8,5,13,25,43,meio
 2004/05,26,Şəmkir,12,26,26,7,5,14,27,35,meio
-2004/05,26,Şahdağ Qusar,13,22,26,5,7,14,20,38,rebaixamento
+2004/05,26,Şahdağ Qusar,13,22,26,5,7,14,20,38,meio
 2004/05,26,Göyəzən Qazax,14,21,26,5,6,15,18,36,meio
 2004/05,26,MOİK Bakı,15,20,26,4,8,14,16,28,meio
 2004/05,26,Adliyyə Bakı,16,15,26,4,3,19,15,47,rebaixamento
@@ -476,10 +476,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,27,FK Bakı,7,54,27,15,9,3,39,12,meio
 2004/05,27,İmişli,8,45,27,12,9,6,27,17,meio
 2004/05,27,Kəpəz,9,35,27,9,8,10,30,29,meio
-2004/05,27,Karat Bakı,10,34,27,10,4,13,32,48,rebaixamento
+2004/05,27,Karat Bakı,10,34,27,10,4,13,32,48,meio
 2004/05,27,Gənclərbirliyi Sumqayıt,11,30,27,8,6,13,26,44,meio
 2004/05,27,Şəmkir,12,26,27,7,5,15,28,39,meio
-2004/05,27,Göyəzən Qazax,13,24,27,6,6,15,21,36,rebaixamento
+2004/05,27,Göyəzən Qazax,13,24,27,6,6,15,21,36,meio
 2004/05,27,Şahdağ Qusar,14,23,27,5,8,14,21,39,meio
 2004/05,27,MOİK Bakı,15,20,27,4,8,15,16,29,meio
 2004/05,27,Adliyyə Bakı,16,16,27,4,4,19,16,48,rebaixamento
@@ -494,10 +494,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,28,Şamaxı,7,57,28,16,9,3,37,18,meio
 2004/05,28,İmişli,8,45,28,12,9,7,27,19,meio
 2004/05,28,Kəpəz,9,38,28,10,8,10,31,29,meio
-2004/05,28,Karat Bakı,10,34,28,10,4,14,33,51,rebaixamento
+2004/05,28,Karat Bakı,10,34,28,10,4,14,33,51,meio
 2004/05,28,Gənclərbirliyi Sumqayıt,11,30,28,8,6,14,26,45,meio
 2004/05,28,Şəmkir,12,29,28,8,5,15,29,39,meio
-2004/05,28,Göyəzən Qazax,13,24,28,6,6,16,21,42,rebaixamento
+2004/05,28,Göyəzən Qazax,13,24,28,6,6,16,21,42,meio
 2004/05,28,Şahdağ Qusar,14,23,28,5,8,15,21,41,meio
 2004/05,28,MOİK Bakı,15,20,28,4,8,16,16,30,meio
 2004/05,28,Adliyyə Bakı,16,16,28,4,4,20,16,50,rebaixamento
@@ -512,10 +512,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,29,Şamaxı,7,60,29,17,9,3,39,18,meio
 2004/05,29,İmişli,8,48,29,13,9,7,30,19,meio
 2004/05,29,Kəpəz,9,38,29,10,8,11,31,31,meio
-2004/05,29,Karat Bakı,10,34,29,10,4,15,33,53,rebaixamento
+2004/05,29,Karat Bakı,10,34,29,10,4,15,33,53,meio
 2004/05,29,Gənclərbirliyi Sumqayıt,11,30,29,8,6,15,26,47,meio
 2004/05,29,Şəmkir,12,29,29,8,5,16,29,41,meio
-2004/05,29,Göyəzən Qazax,13,27,29,7,6,16,23,42,rebaixamento
+2004/05,29,Göyəzən Qazax,13,27,29,7,6,16,23,42,meio
 2004/05,29,Şahdağ Qusar,14,23,29,5,8,16,21,42,meio
 2004/05,29,MOİK Bakı,15,20,29,4,8,17,17,32,meio
 2004/05,29,Adliyyə Bakı,16,19,29,5,4,20,18,51,rebaixamento
@@ -530,10 +530,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,30,Şamaxı,7,60,30,17,9,4,39,19,meio
 2004/05,30,İmişli,8,48,30,13,9,8,30,20,meio
 2004/05,30,Kəpəz,9,41,30,11,8,11,35,32,meio
-2004/05,30,Karat Bakı,10,34,30,10,4,16,34,57,rebaixamento
+2004/05,30,Karat Bakı,10,34,30,10,4,16,34,57,meio
 2004/05,30,Şəmkir,11,32,30,9,5,16,32,41,meio
 2004/05,30,Gənclərbirliyi Sumqayıt,12,30,30,8,6,16,27,50,meio
-2004/05,30,Göyəzən Qazax,13,27,30,7,6,17,24,46,rebaixamento
+2004/05,30,Göyəzən Qazax,13,27,30,7,6,17,24,46,meio
 2004/05,30,Şahdağ Qusar,14,26,30,6,8,16,24,43,meio
 2004/05,30,MOİK Bakı,15,23,30,5,8,17,20,32,meio
 2004/05,30,Adliyyə Bakı,16,19,30,5,4,21,19,57,rebaixamento
@@ -548,10 +548,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,31,Şamaxı,7,63,31,18,9,4,42,19,meio
 2004/05,31,İmişli,8,51,31,14,9,8,32,20,meio
 2004/05,31,Kəpəz,9,41,31,11,8,12,36,34,meio
-2004/05,31,Karat Bakı,10,34,31,10,4,17,35,60,rebaixamento
+2004/05,31,Karat Bakı,10,34,31,10,4,17,35,60,meio
 2004/05,31,Şəmkir,11,32,31,9,5,17,32,43,meio
 2004/05,31,Göyəzən Qazax,12,30,31,8,6,17,26,47,meio
-2004/05,31,Gənclərbirliyi Sumqayıt,13,30,31,8,6,17,28,52,rebaixamento
+2004/05,31,Gənclərbirliyi Sumqayıt,13,30,31,8,6,17,28,52,meio
 2004/05,31,Şahdağ Qusar,14,26,31,6,8,17,25,45,meio
 2004/05,31,MOİK Bakı,15,24,31,5,9,17,20,32,meio
 2004/05,31,Adliyyə Bakı,16,22,31,6,4,21,21,58,rebaixamento
@@ -566,10 +566,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,32,Şamaxı,7,63,32,18,9,5,42,21,meio
 2004/05,32,İmişli,8,51,32,14,9,9,32,22,meio
 2004/05,32,Kəpəz,9,41,32,11,8,13,36,35,meio
-2004/05,32,Karat Bakı,10,37,32,11,4,17,38,60,rebaixamento
+2004/05,32,Karat Bakı,10,37,32,11,4,17,38,60,meio
 2004/05,32,Gənclərbirliyi Sumqayıt,11,33,32,9,6,17,31,53,meio
 2004/05,32,Şəmkir,12,32,32,9,5,18,32,44,meio
-2004/05,32,Göyəzən Qazax,13,30,32,8,6,18,27,50,rebaixamento
+2004/05,32,Göyəzən Qazax,13,30,32,8,6,18,27,50,meio
 2004/05,32,Şahdağ Qusar,14,29,32,7,8,17,28,46,meio
 2004/05,32,MOİK Bakı,15,27,32,6,9,17,21,32,meio
 2004/05,32,Adliyyə Bakı,16,22,32,6,4,22,21,62,rebaixamento
@@ -584,10 +584,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,33,Şamaxı,7,66,33,19,9,5,44,22,meio
 2004/05,33,İmişli,8,54,33,15,9,9,34,23,meio
 2004/05,33,Kəpəz,9,42,33,11,9,13,37,36,meio
-2004/05,33,Karat Bakı,10,37,33,11,4,18,38,61,rebaixamento
+2004/05,33,Karat Bakı,10,37,33,11,4,18,38,61,meio
 2004/05,33,Göyəzən Qazax,11,33,33,9,6,18,30,51,meio
 2004/05,33,Gənclərbirliyi Sumqayıt,12,33,33,9,6,18,32,55,meio
-2004/05,33,Şəmkir,13,32,33,9,5,19,33,46,rebaixamento
+2004/05,33,Şəmkir,13,32,33,9,5,19,33,46,meio
 2004/05,33,Şahdağ Qusar,14,29,33,7,8,18,28,51,meio
 2004/05,33,MOİK Bakı,15,27,33,6,9,18,21,34,meio
 2004/05,33,Adliyyə Bakı,16,25,33,7,4,22,24,62,rebaixamento
@@ -602,10 +602,10 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2004/05,34,Şamaxı,7,66,34,19,9,6,44,24,meio
 2004/05,34,İmişli,8,57,34,16,9,9,35,23,meio
 2004/05,34,Kəpəz,9,42,34,11,9,14,37,37,meio
-2004/05,34,Karat Bakı,10,40,34,12,4,18,40,62,rebaixamento
+2004/05,34,Karat Bakı,10,40,34,12,4,18,40,62,meio
 2004/05,34,Göyəzən Qazax,11,33,34,9,6,19,30,52,meio
 2004/05,34,Gənclərbirliyi Sumqayıt,12,33,34,9,6,19,32,58,meio
-2004/05,34,Şəmkir,13,32,34,9,5,20,34,48,rebaixamento
+2004/05,34,Şəmkir,13,32,34,9,5,20,34,48,meio
 2004/05,34,Şahdağ Qusar,14,32,34,8,8,18,29,51,meio
 2004/05,34,MOİK Bakı,15,30,34,7,9,18,24,34,meio
 2004/05,34,Adliyyə Bakı,16,25,34,7,4,23,24,66,rebaixamento
@@ -6171,60 +6171,60 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2024/25,3,Kəpəz,10,0,3,0,0,3,0,8,rebaixamento
 2024/25,4,Turan Tovuz,1,10,4,3,1,0,5,0,titulo
 2024/25,4,Qarabağ,2,9,4,3,0,1,8,2,meio
-2024/25,4,Zirə,3,9,4,3,0,1,8,2,meio
-2024/25,4,Araz-Naxçıvan,4,7,4,2,1,1,4,5,meio
-2024/25,4,Sabah Bakı,5,6,4,2,0,2,6,6,meio
-2024/25,4,Sumqayıt,6,6,4,2,0,2,5,5,meio
-2024/25,4,Səbail,7,4,4,1,1,2,7,7,meio
-2024/25,4,Şamaxı,8,3,4,1,0,3,3,5,meio
+2024/25,4,Araz-Naxçıvan,3,7,4,2,1,1,4,5,meio
+2024/25,4,Zirə,4,6,4,2,0,2,6,3,meio
+2024/25,4,Şamaxı,5,6,4,2,0,2,4,3,meio
+2024/25,4,Sabah Bakı,6,6,4,2,0,2,6,6,meio
+2024/25,4,Sumqayıt,7,6,4,2,0,2,5,5,meio
+2024/25,4,Səbail,8,4,4,1,1,2,7,7,meio
 2024/25,4,Neftçi Bakı,9,3,4,0,3,1,2,4,meio
 2024/25,4,Kəpəz,10,0,4,0,0,4,0,12,rebaixamento
 2024/25,5,Turan Tovuz,1,13,5,4,1,0,6,0,titulo
 2024/25,5,Qarabağ,2,12,5,4,0,1,11,3,meio
 2024/25,5,Araz-Naxçıvan,3,10,5,3,1,1,5,5,meio
-2024/25,5,Zirə,4,9,5,3,0,2,9,5,meio
-2024/25,5,Sabah Bakı,5,9,5,3,0,2,9,8,meio
-2024/25,5,Sumqayıt,6,6,5,2,0,3,5,6,meio
-2024/25,5,Səbail,7,4,5,1,1,3,7,8,meio
-2024/25,5,Şamaxı,8,4,5,1,1,3,5,7,meio
+2024/25,5,Sabah Bakı,4,9,5,3,0,2,9,8,meio
+2024/25,5,Şamaxı,5,7,5,2,1,2,6,5,meio
+2024/25,5,Zirə,6,6,5,2,0,3,7,6,meio
+2024/25,5,Sumqayıt,7,6,5,2,0,3,5,6,meio
+2024/25,5,Səbail,8,4,5,1,1,3,7,8,meio
 2024/25,5,Neftçi Bakı,9,4,5,0,4,1,4,6,meio
 2024/25,5,Kəpəz,10,0,5,0,0,5,2,15,rebaixamento
 2024/25,6,Qarabağ,1,15,6,5,0,1,13,4,titulo
 2024/25,6,Turan Tovuz,2,14,6,4,2,0,8,2,meio
 2024/25,6,Araz-Naxçıvan,3,13,6,4,1,1,6,5,meio
-2024/25,6,Zirə,4,12,6,4,0,2,11,5,meio
+2024/25,6,Şamaxı,4,10,6,3,1,2,7,5,meio
 2024/25,6,Sabah Bakı,5,10,6,3,1,2,11,10,meio
-2024/25,6,Şamaxı,6,7,6,2,1,3,6,7,meio
+2024/25,6,Zirə,6,9,6,3,0,3,9,6,meio
 2024/25,6,Sumqayıt,7,6,6,2,0,4,5,7,meio
 2024/25,6,Səbail,8,4,6,1,1,4,8,10,meio
 2024/25,6,Neftçi Bakı,9,4,6,0,4,2,4,8,meio
 2024/25,6,Kəpəz,10,0,6,0,0,6,2,16,rebaixamento
 2024/25,7,Qarabağ,1,18,7,6,0,1,16,4,titulo
 2024/25,7,Araz-Naxçıvan,2,16,7,5,1,1,8,6,meio
-2024/25,7,Zirə,3,15,7,5,0,2,13,5,meio
-2024/25,7,Turan Tovuz,4,14,7,4,2,1,9,4,meio
+2024/25,7,Turan Tovuz,3,14,7,4,2,1,9,4,meio
+2024/25,7,Şamaxı,4,13,7,4,1,2,9,5,meio
 2024/25,7,Sabah Bakı,5,13,7,4,1,2,15,12,meio
-2024/25,7,Şamaxı,6,10,7,3,1,3,8,7,meio
+2024/25,7,Zirə,6,12,7,4,0,3,11,6,meio
 2024/25,7,Sumqayıt,7,6,7,2,0,5,5,9,meio
 2024/25,7,Səbail,8,4,7,1,1,5,10,14,meio
 2024/25,7,Neftçi Bakı,9,4,7,0,4,3,4,11,meio
 2024/25,7,Kəpəz,10,0,7,0,0,7,2,18,rebaixamento
 2024/25,8,Qarabağ,1,21,8,7,0,1,19,6,titulo
 2024/25,8,Araz-Naxçıvan,2,19,8,6,1,1,11,8,meio
-2024/25,8,Zirə,3,18,8,6,0,2,16,5,meio
+2024/25,8,Zirə,3,15,8,5,0,3,14,6,meio
 2024/25,8,Turan Tovuz,4,15,8,4,3,1,11,6,meio
-2024/25,8,Sabah Bakı,5,13,8,4,1,3,17,15,meio
-2024/25,8,Şamaxı,6,11,8,3,2,3,10,9,meio
+2024/25,8,Şamaxı,5,14,8,4,2,2,11,7,meio
+2024/25,8,Sabah Bakı,6,13,8,4,1,3,17,15,meio
 2024/25,8,Sumqayıt,7,7,8,2,1,5,6,10,meio
 2024/25,8,Neftçi Bakı,8,5,8,0,5,3,5,12,meio
 2024/25,8,Səbail,9,4,8,1,1,6,12,17,meio
 2024/25,8,Kəpəz,10,0,8,0,0,8,2,21,rebaixamento
 2024/25,9,Qarabağ,1,24,9,8,0,1,20,6,titulo
 2024/25,9,Araz-Naxçıvan,2,20,9,6,2,1,12,9,meio
-2024/25,9,Zirə,3,18,9,6,0,3,16,6,meio
-2024/25,9,Turan Tovuz,4,18,9,5,3,1,12,6,meio
+2024/25,9,Turan Tovuz,3,18,9,5,3,1,12,6,meio
+2024/25,9,Zirə,4,15,9,5,0,4,14,7,meio
 2024/25,9,Sabah Bakı,5,14,9,4,2,3,18,16,meio
-2024/25,9,Şamaxı,6,11,9,3,2,4,10,11,meio
+2024/25,9,Şamaxı,6,14,9,4,2,3,11,9,meio
 2024/25,9,Səbail,7,7,9,2,1,6,14,17,meio
 2024/25,9,Sumqayıt,8,7,9,2,1,6,6,11,meio
 2024/25,9,Neftçi Bakı,9,5,9,0,5,4,8,16,meio
@@ -6232,9 +6232,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2024/25,10,Qarabağ,1,27,10,9,0,1,25,6,titulo
 2024/25,10,Araz-Naxçıvan,2,23,10,7,2,1,13,9,meio
 2024/25,10,Turan Tovuz,3,21,10,6,3,1,16,8,meio
-2024/25,10,Zirə,4,19,10,6,1,3,17,7,meio
+2024/25,10,Zirə,4,16,10,5,1,4,15,8,meio
 2024/25,10,Sabah Bakı,5,15,10,4,3,3,19,17,meio
-2024/25,10,Şamaxı,6,11,10,3,2,5,10,12,meio
+2024/25,10,Şamaxı,6,14,10,4,2,4,11,10,meio
 2024/25,10,Neftçi Bakı,7,8,10,1,5,4,11,17,meio
 2024/25,10,Səbail,8,7,10,2,1,7,15,20,meio
 2024/25,10,Sumqayıt,9,7,10,2,1,7,8,15,meio
@@ -6242,9 +6242,9 @@ temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,g
 2024/25,11,Qarabağ,1,30,11,10,0,1,28,6,titulo
 2024/25,11,Turan Tovuz,2,24,11,7,3,1,18,9,meio
 2024/25,11,Araz-Naxçıvan,3,24,11,7,3,1,14,10,meio
-2024/25,11,Zirə,4,20,11,6,2,3,18,8,meio
+2024/25,11,Zirə,4,17,11,5,2,4,16,9,meio
 2024/25,11,Sabah Bakı,5,16,11,4,4,3,19,17,meio
-2024/25,11,Şamaxı,6,11,11,3,2,6,10,15,meio
+2024/25,11,Şamaxı,6,14,11,4,2,5,11,13,meio
 2024/25,11,Sumqayıt,7,10,11,3,1,7,9,15,meio
 2024/25,11,Neftçi Bakı,8,9,11,1,6,4,11,17,meio
 2024/25,11,Səbail,9,7,11,2,1,8,15,21,meio

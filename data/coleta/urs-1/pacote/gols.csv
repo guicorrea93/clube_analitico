@@ -5648,8 +5648,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0006,Ararat Yerevan,Ilya Mkrtchan,22,,normal,RSSSF
 1950-0006,Torpedo Moscow,Antonin Sochnev,27,,normal,RSSSF
 1950-0007,Lokomotiv Moscow,Viktor Stroke,13,,normal,RSSSF
-1950-0008,Spartaki Tbilisi,Avtandil Paichadze,75,,normal,RSSSF
-1950-0008,Spartaki Tbilisi,Avtandil Paichadze,,,penalti,RSSSF
+1950-0008,Spartak Tbilisi (1946),Avtandil Paichadze,75,,normal,RSSSF
+1950-0008,Spartak Tbilisi (1946),Avtandil Paichadze,,,penalti,RSSSF
 1950-0008,Dinamo Minsk,Anatoliy Yegorov,62,,normal,RSSSF
 1950-0009,Rotor Volgograd,Yuriy Belousov,87,,normal,RSSSF
 1950-0009,CSKA Moscow,Alexei Vodyagin,76,,normal,RSSSF
@@ -5661,8 +5661,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0011,Zenit Saint Petersburg,Friedrich Maryutin,68,,normal,RSSSF
 1950-0012,Lokomotiv Moscow,Igor Petrov,90,,normal,RSSSF
 1950-0014,Dynamo Saint Petersburg,Anatoliy Viktorov,66,,normal,RSSSF
-1950-0015,Spartaki Tbilisi,Vladimir Lomaia,30,,normal,RSSSF
-1950-0015,Spartaki Tbilisi,Avtandil Paichadze,88,,normal,RSSSF
+1950-0015,Spartak Tbilisi (1946),Vladimir Lomaia,30,,normal,RSSSF
+1950-0015,Spartak Tbilisi (1946),Avtandil Paichadze,88,,normal,RSSSF
 1950-0015,Torpedo Moscow,Nikolai Yefimov,69,,normal,RSSSF
 1950-0016,Lokomotyv Kharkiv,Mikhail Labunskiy,30,,normal,RSSSF
 1950-0018,Rotor Volgograd,Pyotr Kalmykov,60,,normal,RSSSF
@@ -5678,7 +5678,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0020,Dynamo Saint Petersburg,Pyotr Katrovskiy,87,,normal,RSSSF
 1950-0022,Shakhtar Donetsk,Viktor Kolesnikov,65,,penalti,RSSSF
 1950-0022,Lokomotiv Moscow,Igor Petrov,,,normal,RSSSF
-1950-0023,Spartaki Tbilisi,Avtandil Paichadze,83,,penalti,RSSSF
+1950-0023,Spartak Tbilisi (1946),Avtandil Paichadze,83,,penalti,RSSSF
 1950-0023,Zenit Saint Petersburg,Ivan Komarov,17,,normal,RSSSF
 1950-0023,Zenit Saint Petersburg,Alexandr Ivanov,48,,normal,RSSSF
 1950-0023,Zenit Saint Petersburg,Friedrich Maryutin,55,,normal,RSSSF
@@ -5740,7 +5740,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0048,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
 1950-0048,Spartak Moscow,Alexei Paramonov,,,normal,RSSSF
 1950-0048,Spartak Moscow,Alexei Paramonov,,,normal,RSSSF
-1950-0048,Spartaki Tbilisi,Avtandil Paichadze,,,penalti,RSSSF
+1950-0048,Spartak Tbilisi (1946),Avtandil Paichadze,,,penalti,RSSSF
 1950-0049,Dinamo Tbilisi,Mikhail Jojua,33,,normal,RSSSF
 1950-0049,Dinamo Tbilisi,Avtandil Gogoberidze,62,,normal,RSSSF
 1950-0049,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
@@ -5841,7 +5841,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0080,Neftçi Bakı,Isai Abramashvili,,,normal,RSSSF
 1950-0082,Daugava Riga,Yuriy Chernetsov,5,,normal,RSSSF
 1950-0082,Dinamo Tbilisi,Avtandil Gogoberidze,57,,normal,RSSSF
-1950-0083,Spartaki Tbilisi,Avtandil Paichadze,,,normal,RSSSF
+1950-0083,Spartak Tbilisi (1946),Avtandil Paichadze,,,normal,RSSSF
 1950-0084,Dynamo Kyiv,Pavel Vinkovatov,65,,normal,RSSSF
 1950-0084,VVS Moscow,Viktor Fyodorov,14,,normal,RSSSF
 1950-0084,VVS Moscow,Viktor Fyodorov,57,,normal,RSSSF
@@ -5860,7 +5860,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0088,Zenit Saint Petersburg,Boris Levin-Kogan,59,,normal,RSSSF
 1950-0088,Zenit Saint Petersburg,Anatoliy Korotkov,71,,penalti,RSSSF
 1950-0088,Zenit Saint Petersburg,Ivan Komarov,82,,normal,RSSSF
-1950-0089,Spartaki Tbilisi,Sergei Ninua,,,normal,RSSSF
+1950-0089,Spartak Tbilisi (1946),Sergei Ninua,,,normal,RSSSF
 1950-0089,Lokomotiv Moscow,Vasiliy Panfilov,,,normal,RSSSF
 1950-0089,Lokomotiv Moscow,Igor Petrov,,,normal,RSSSF
 1950-0090,Ararat Yerevan,Amazasp Mkhoyan,,,normal,RSSSF
@@ -5890,8 +5890,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0099,Dynamo Moscow,Vasiliy Kartsev,75,,normal,RSSSF
 1950-0099,Dynamo Moscow,Konstantin Beskov,86,,penalti,RSSSF
 1950-0099,Dynamo Moscow,Konstantin Beskov,88,,penalti,RSSSF
-1950-0100,Spartaki Tbilisi,Viktor Berezhnoi,20,,normal,RSSSF
-1950-0100,Spartaki Tbilisi,Konstantin Gagnidze,65,,normal,RSSSF
+1950-0100,Spartak Tbilisi (1946),Viktor Berezhnoi,20,,normal,RSSSF
+1950-0100,Spartak Tbilisi (1946),Konstantin Gagnidze,65,,normal,RSSSF
 1950-0100,Dynamo Kyiv,Dezideriy Tovt,27,,normal,RSSSF
 1950-0101,Neftçi Bakı,Valeriy Anoshkin,,,normal,RSSSF
 1950-0102,Dinamo Tbilisi,Nikolai Todria,43,,normal,RSSSF
@@ -5944,7 +5944,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0119,Lokomotyv Kharkiv,Sergei Chizhov,1,,normal,RSSSF
 1950-0119,Lokomotyv Kharkiv,Ivan Boboshko,45,,normal,RSSSF
 1950-0119,VVS Moscow,Viktor Fyodorov,35,,normal,RSSSF
-1950-0120,Spartaki Tbilisi,Archil Berdzenishvili,57,,normal,RSSSF
+1950-0120,Spartak Tbilisi (1946),Archil Berdzenishvili,57,,normal,RSSSF
 1950-0121,Dynamo Saint Petersburg,Alexandr Smolin,8,,normal,RSSSF
 1950-0121,Dynamo Saint Petersburg,Gennadiy Bondarenko,84,,normal,RSSSF
 1950-0122,Zenit Saint Petersburg,Alexandr Ivanov,27,,normal,RSSSF
@@ -5957,7 +5957,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0125,Dynamo Kyiv,Pavel Vinkovatov,56,,normal,RSSSF
 1950-0126,Shakhtar Donetsk,Oleg Zhukov,22,,normal,RSSSF
 1950-0126,Spartak Moscow,Nikita Simonyan,20,,normal,RSSSF
-1950-0127,Spartaki Tbilisi,Avtandil Paichadze,13,,normal,RSSSF
+1950-0127,Spartak Tbilisi (1946),Avtandil Paichadze,13,,normal,RSSSF
 1950-0127,Dinamo Tbilisi,Boris Paichadze,19,,normal,RSSSF
 1950-0127,Dinamo Tbilisi,Boris Paichadze,56,,normal,RSSSF
 1950-0127,Dinamo Tbilisi,Boris Paichadze,83,,normal,RSSSF
@@ -5985,9 +5985,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0135,Krylia Sovetov Samara,Boris Smyslov,,,normal,RSSSF
 1950-0135,Torpedo Moscow,Vladimir Nechayev,,,normal,RSSSF
 1950-0135,Torpedo Moscow,Viktor Ponomaryov,,,normal,RSSSF
-1950-0136,Spartaki Tbilisi,Vladimir Lomaia,,,normal,RSSSF
-1950-0136,Spartaki Tbilisi,Vladimir Lomaia,,,normal,RSSSF
-1950-0136,Spartaki Tbilisi,Konstantin Gagnidze,,,normal,RSSSF
+1950-0136,Spartak Tbilisi (1946),Vladimir Lomaia,,,normal,RSSSF
+1950-0136,Spartak Tbilisi (1946),Vladimir Lomaia,,,normal,RSSSF
+1950-0136,Spartak Tbilisi (1946),Konstantin Gagnidze,,,normal,RSSSF
 1950-0136,Ararat Yerevan,Armenak Durgaryan,,,normal,RSSSF
 1950-0137,Spartak Moscow,Nikita Simonyan,24,,normal,RSSSF
 1950-0137,Spartak Moscow,Nikita Simonyan,55,,normal,RSSSF
@@ -6048,7 +6048,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0154,CSKA Moscow,Boris Koverznev,,,normal,RSSSF
 1950-0154,CSKA Moscow,Vladimir Dyomin,,,normal,RSSSF
 1950-0154,CSKA Moscow,Alexei Grinin,,,normal,RSSSF
-1950-0154,Spartaki Tbilisi,Avtandil Paichadze,,,normal,RSSSF
+1950-0154,Spartak Tbilisi (1946),Avtandil Paichadze,,,normal,RSSSF
 1950-0155,Dynamo Moscow,Vladimir Savdunin,65,,normal,RSSSF
 1950-0155,Spartak Moscow,Nikolai Parshin,75,,normal,RSSSF
 1950-0156,Lokomotiv Moscow,Viktor Lakhonin,,,normal,RSSSF
@@ -6075,7 +6075,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0161,VVS Moscow,Vsevolod Bobrov,59,,normal,RSSSF
 1950-0162,Ararat Yerevan,Viktor Merkulov,46,,normal,RSSSF
 1950-0163,Daugava Riga,Boris Kurnev,,,penalti,RSSSF
-1950-0163,Spartaki Tbilisi,Avtandil Paichadze,,,normal,RSSSF
+1950-0163,Spartak Tbilisi (1946),Avtandil Paichadze,,,normal,RSSSF
 1950-0164,Dynamo Moscow,Vasiliy Trofimov,1,,normal,RSSSF
 1950-0164,Dynamo Moscow,Vasiliy Trofimov,56,,normal,RSSSF
 1950-0164,Dynamo Moscow,Vasiliy Trofimov,65,,normal,RSSSF
@@ -6160,10 +6160,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0183,Dynamo Moscow,Vasiliy Trofimov,67,,normal,RSSSF
 1950-0183,Dynamo Moscow,Sergei Salnikov,82,,normal,RSSSF
 1950-0184,Zenit Saint Petersburg,Ivan Komarov,40,,normal,RSSSF
-1950-0184,Spartaki Tbilisi,Avtandil Paichadze,25,,penalti,RSSSF
-1950-0184,Spartaki Tbilisi,Merab Gamkrelidze,29,,normal,RSSSF
-1950-0184,Spartaki Tbilisi,Irakliy Burchuladze,,,normal,RSSSF
-1950-0184,Spartaki Tbilisi,Irakliy Burchuladze,59,,normal,RSSSF
+1950-0184,Spartak Tbilisi (1946),Avtandil Paichadze,25,,penalti,RSSSF
+1950-0184,Spartak Tbilisi (1946),Merab Gamkrelidze,29,,normal,RSSSF
+1950-0184,Spartak Tbilisi (1946),Irakliy Burchuladze,,,normal,RSSSF
+1950-0184,Spartak Tbilisi (1946),Irakliy Burchuladze,59,,normal,RSSSF
 1950-0185,Dinamo Tbilisi,Georgiy Garishvili,8,,normal,RSSSF
 1950-0187,Dynamo Saint Petersburg,Yevgeniy Sobakin,3,,normal,RSSSF
 1950-0187,Dynamo Saint Petersburg,Alexandr Tenyagin,5,,normal,RSSSF
@@ -6181,9 +6181,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0190,Torpedo Moscow,Viktor Ponomaryov,,,normal,RSSSF
 1950-0190,Torpedo Moscow,Antonin Sochnev,,,normal,RSSSF
 1950-0190,Torpedo Moscow,Nikolai Yefimov,,,normal,RSSSF
-1950-0190,Spartaki Tbilisi,Avtandil Paichadze,,,penalti,RSSSF
-1950-0190,Spartaki Tbilisi,Avtandil Paichadze,,,normal,RSSSF
-1950-0190,Spartaki Tbilisi,Georgiy Aroshidze,,,normal,RSSSF
+1950-0190,Spartak Tbilisi (1946),Avtandil Paichadze,,,penalti,RSSSF
+1950-0190,Spartak Tbilisi (1946),Avtandil Paichadze,,,normal,RSSSF
+1950-0190,Spartak Tbilisi (1946),Georgiy Aroshidze,,,normal,RSSSF
 1950-0191,Dynamo Moscow,Ivan Konov,32,,normal,RSSSF
 1950-0191,Dynamo Moscow,Sergei Salnikov,34,,normal,RSSSF
 1950-0191,Dynamo Moscow,Sergei Salnikov,74,,normal,RSSSF
@@ -6231,7 +6231,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0201,Dynamo Saint Petersburg,Yevgeniy Sobakin,,,normal,RSSSF
 1950-0201,Dynamo Saint Petersburg,Vasiliy Fomin,60,,normal,RSSSF
 1950-0201,Dynamo Saint Petersburg,Vasiliy Fomin,,,normal,RSSSF
-1950-0202,Spartaki Tbilisi,Georgiy Aroshidze,77,,normal,RSSSF
+1950-0202,Spartak Tbilisi (1946),Georgiy Aroshidze,77,,normal,RSSSF
 1950-0202,VVS Moscow,Spartak Jejelava,79,,normal,RSSSF
 1950-0204,CSKA Moscow,Vladimir Dyomin,,,normal,RSSSF
 1950-0204,CSKA Moscow,Vladimir Dyomin,,,normal,RSSSF
@@ -6265,10 +6265,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0212,Ararat Yerevan,Viktor Merkulov,,,normal,RSSSF
 1950-0212,VVS Moscow,Spartak Jejelava,,,normal,RSSSF
 1950-0212,VVS Moscow,Viktor Shuvalov,,,normal,RSSSF
-1950-0213,Spartaki Tbilisi,Konstantin Gagnidze,,,normal,RSSSF
-1950-0213,Spartaki Tbilisi,Konstantin Gagnidze,,,normal,RSSSF
-1950-0213,Spartaki Tbilisi,Zaur Kaloyev,,,normal,RSSSF
-1950-0213,Spartaki Tbilisi,Vladimir Lomaia,,,normal,RSSSF
+1950-0213,Spartak Tbilisi (1946),Konstantin Gagnidze,,,normal,RSSSF
+1950-0213,Spartak Tbilisi (1946),Konstantin Gagnidze,,,normal,RSSSF
+1950-0213,Spartak Tbilisi (1946),Zaur Kaloyev,,,normal,RSSSF
+1950-0213,Spartak Tbilisi (1946),Vladimir Lomaia,,,normal,RSSSF
 1950-0213,Krylia Sovetov Samara,Nikolai Zaitsev,,,normal,RSSSF
 1950-0214,CSKA Moscow,Boris Koverznev,25,,normal,RSSSF
 1950-0214,CSKA Moscow,Boris Koverznev,35,,normal,RSSSF
@@ -6325,8 +6325,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0232,Dynamo Kyiv,Dezideriy Tovt,79,,penalti,RSSSF
 1950-0232,Zenit Saint Petersburg,Nikolai Smirnov,,,normal,RSSSF
 1950-0232,Zenit Saint Petersburg,Anatoliy Korotkov,42,,penalti,RSSSF
-1950-0233,Spartaki Tbilisi,Sh.Alpaidze,12,,normal,RSSSF
-1950-0233,Spartaki Tbilisi,Georgiy Aroshidze,75,,normal,RSSSF
+1950-0233,Spartak Tbilisi (1946),Sh.Alpaidze,12,,normal,RSSSF
+1950-0233,Spartak Tbilisi (1946),Georgiy Aroshidze,75,,normal,RSSSF
 1950-0233,Spartak Moscow,Nikita Simonyan,20,,normal,RSSSF
 1950-0234,VVS Moscow,Viktor Shuvalov,,,normal,RSSSF
 1950-0234,VVS Moscow,Sergei Korshunov,,,normal,RSSSF
@@ -6340,9 +6340,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0238,Ararat Yerevan,Amazasp Mkhoyan,79,,normal,RSSSF
 1950-0240,CSKA Moscow,Vladimir Dyomin,17,,normal,RSSSF
 1950-0240,CSKA Moscow,Valentin Nikolayev,86,,normal,RSSSF
-1950-0241,Spartaki Tbilisi,Merab Gamkrelidze,,,normal,RSSSF
-1950-0241,Spartaki Tbilisi,Georgiy Aroshidze,,,normal,RSSSF
-1950-0241,Spartaki Tbilisi,Ivan Shudra,,,normal,RSSSF
+1950-0241,Spartak Tbilisi (1946),Merab Gamkrelidze,,,normal,RSSSF
+1950-0241,Spartak Tbilisi (1946),Georgiy Aroshidze,,,normal,RSSSF
+1950-0241,Spartak Tbilisi (1946),Ivan Shudra,,,normal,RSSSF
 1950-0241,Neftçi Bakı,Sergei Kalashyan,,,normal,RSSSF
 1950-0241,Neftçi Bakı,Valeriy Anoshkin,,,normal,RSSSF
 1950-0241,Neftçi Bakı,Nikolai Rasskazov,,,normal,RSSSF
@@ -6368,7 +6368,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0249,Shakhtar Donetsk,Leonid Savinov,19,,normal,RSSSF
 1950-0249,Shakhtar Donetsk,Vladimir Kornev,46,,normal,RSSSF
 1950-0249,Shakhtar Donetsk,Ivan Kostenchak,,,normal,RSSSF
-1950-0250,Spartaki Tbilisi,Konstantin Gagnidze,,,normal,RSSSF
+1950-0250,Spartak Tbilisi (1946),Konstantin Gagnidze,,,normal,RSSSF
 1950-0251,Dinamo Minsk,Anatoliy Yegorov,,,normal,RSSSF
 1950-0251,Dinamo Minsk,Nikolai Barmashov,,,penalti,RSSSF
 1950-0251,VVS Moscow,Spartak Jejelava,,,normal,RSSSF
@@ -6402,8 +6402,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0257,Spartak Moscow,Alexei Paramonov,,,normal,RSSSF
 1950-0257,Spartak Moscow,Anatoliy Ilyin,,,normal,RSSSF
 1950-0257,Lokomotiv Moscow,Boris Lagutin,,,normal,RSSSF
-1950-0258,Spartaki Tbilisi,Irakliy Burchuladze,,,normal,RSSSF
-1950-0258,Spartaki Tbilisi,Viktor Berezhnoi,,,normal,RSSSF
+1950-0258,Spartak Tbilisi (1946),Irakliy Burchuladze,,,normal,RSSSF
+1950-0258,Spartak Tbilisi (1946),Viktor Berezhnoi,,,normal,RSSSF
 1950-0259,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
 1950-0259,Krylia Sovetov Samara,Dmitriy Sinyakov,,,normal,RSSSF
 1950-0259,Krylia Sovetov Samara,Nikolai Zaitsev,,,normal,RSSSF
@@ -6435,7 +6435,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0267,Dynamo Moscow,Konstantin Beskov,88,,normal,RSSSF
 1950-0267,Dynamo Moscow,Ivan Konov,44,,normal,RSSSF
 1950-0267,Dynamo Moscow,Sergei Salnikov,46,,normal,RSSSF
-1950-0267,Spartaki Tbilisi,Irakliy Burchuladze,36,,normal,RSSSF
+1950-0267,Spartak Tbilisi (1946),Irakliy Burchuladze,36,,normal,RSSSF
 1950-0268,Dynamo Saint Petersburg,Vasiliy Fomin,5,,normal,RSSSF
 1950-0268,Dynamo Saint Petersburg,Boris Chuchelov,20,,normal,RSSSF
 1950-0268,Dynamo Saint Petersburg,Boris Chuchelov,,,normal,RSSSF
@@ -6451,7 +6451,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0271,VVS Moscow,Sergei Korshunov,48,,normal,RSSSF
 1950-0271,VVS Moscow,Alexei Anisimov,85,,normal,RSSSF
 1950-0271,VVS Moscow,Viktor Fyodorov,90,,normal,RSSSF
-1950-0272,Spartaki Tbilisi,Vladimir Lomaia,,,normal,RSSSF
+1950-0272,Spartak Tbilisi (1946),Vladimir Lomaia,,,normal,RSSSF
 1950-0273,Shakhtar Donetsk,Viktor Kolesnikov,80,,normal,RSSSF
 1950-0273,Shakhtar Donetsk,Leonid Savinov,88,,normal,RSSSF
 1950-0273,Dinamo Tbilisi,Yuriy Vardimiadi,60,,normal,RSSSF
@@ -6474,7 +6474,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0280,Lokomotyv Kharkiv,Pyotr Ponomarenko,,,normal,RSSSF
 1950-0280,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
 1950-0281,Dynamo Kyiv,Dezideriy Tovt,60,,normal,RSSSF
-1950-0281,Spartaki Tbilisi,Merab Gamkrelidze,5,,normal,RSSSF
+1950-0281,Spartak Tbilisi (1946),Merab Gamkrelidze,5,,normal,RSSSF
 1950-0282,Shakhtar Donetsk,Viktor Fomin,27,,normal,RSSSF
 1950-0282,Shakhtar Donetsk,Viktor Fomin,40,,normal,RSSSF
 1950-0282,Shakhtar Donetsk,Viktor Fomin,44,,normal,RSSSF
@@ -6522,7 +6522,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0294,Dynamo Saint Petersburg,Boris Chuchelov,79,,normal,RSSSF
 1950-0294,Torpedo Moscow,Viktor Ponomaryov,52,,normal,RSSSF
 1950-0294,Torpedo Moscow,Alexandr Ponomaryov,74,,normal,RSSSF
-1950-0295,Spartaki Tbilisi,Merab Gamkrelidze,75,,normal,RSSSF
+1950-0295,Spartak Tbilisi (1946),Merab Gamkrelidze,75,,normal,RSSSF
 1950-0296,Neftçi Bakı,Valeriy Anoshkin,,,normal,RSSSF
 1950-0296,Ararat Yerevan,Arutyun Kegeyan,,,normal,RSSSF
 1950-0297,Lokomotiv Moscow,Nikolai Alekseyev,46,,normal,RSSSF
@@ -6531,7 +6531,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0298,Shakhtar Donetsk,Viktor Fomin,75,,normal,RSSSF
 1950-0299,Daugava Riga,Janis Uzulis,74,,normal,RSSSF
 1950-0300,Ararat Yerevan,Vladimir Bogdanovich,64,,normal,RSSSF
-1950-0300,Spartaki Tbilisi,Archil Berdzenishvili,83,,normal,RSSSF
+1950-0300,Spartak Tbilisi (1946),Archil Berdzenishvili,83,,normal,RSSSF
 1950-0301,Dinamo Tbilisi,Avtandil Gogoberidze,51,,normal,RSSSF
 1950-0301,Dinamo Tbilisi,Avtandil Gogoberidze,53,,normal,RSSSF
 1950-0302,Zenit Saint Petersburg,Friedrich Maryutin,74,,normal,RSSSF
@@ -6573,10 +6573,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0314,Spartak Moscow,Vasiliy Sokolov,42,,normal,RSSSF
 1950-0314,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
 1950-0314,Lokomotyv Kharkiv,Vitaliy Zub,30,,normal,RSSSF
-1950-0315,Spartaki Tbilisi,Avtandil Paichadze,18,,penalti,RSSSF
-1950-0315,Spartaki Tbilisi,Avtandil Paichadze,73,,normal,RSSSF
-1950-0315,Spartaki Tbilisi,Georgiy Aroshidze,80,,normal,RSSSF
-1950-0315,Spartaki Tbilisi,Archil Berdzenishvili,84,,normal,RSSSF
+1950-0315,Spartak Tbilisi (1946),Avtandil Paichadze,18,,penalti,RSSSF
+1950-0315,Spartak Tbilisi (1946),Avtandil Paichadze,73,,normal,RSSSF
+1950-0315,Spartak Tbilisi (1946),Georgiy Aroshidze,80,,normal,RSSSF
+1950-0315,Spartak Tbilisi (1946),Archil Berdzenishvili,84,,normal,RSSSF
 1950-0316,Dinamo Tbilisi,Mikhail Jojua,42,,normal,RSSSF
 1950-0316,Dinamo Tbilisi,Avtandil Gogoberidze,57,,normal,RSSSF
 1950-0316,CSKA Moscow,Vyacheslav Solovyov,26,,normal,RSSSF
@@ -6607,8 +6607,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0324,Spartak Moscow,Alexei Paramonov,20,,normal,RSSSF
 1950-0324,Spartak Moscow,Viktor Terentyev,40,,penalti,RSSSF
 1950-0324,Dinamo Minsk,Nikolai Barmashov,11,,penalti,RSSSF
-1950-0325,Spartaki Tbilisi,Irakliy Burchuladze,50,,normal,RSSSF
-1950-0325,Spartaki Tbilisi,Akakiy Khurtsidze,60,,normal,RSSSF
+1950-0325,Spartak Tbilisi (1946),Irakliy Burchuladze,50,,normal,RSSSF
+1950-0325,Spartak Tbilisi (1946),Akakiy Khurtsidze,60,,normal,RSSSF
 1950-0325,CSKA Moscow,Vladimir Dyomin,15,,normal,RSSSF
 1950-0325,CSKA Moscow,Alexei Vodyagin,77,,normal,RSSSF
 1950-0326,Lokomotyv Kharkiv,Sergei Chizhov,,,normal,RSSSF
@@ -6641,8 +6641,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1950-0333,Spartak Moscow,Alexei Paramonov,,,normal,RSSSF
 1950-0333,Spartak Moscow,Igor Netto,,,normal,RSSSF
 1950-0334,Lokomotyv Kharkiv,Anatoliy Gorokhov,5,,normal,RSSSF
-1950-0335,Spartaki Tbilisi,Merab Gamkrelidze,,,normal,RSSSF
-1950-0335,Spartaki Tbilisi,Irakliy Burchuladze,,,normal,RSSSF
+1950-0335,Spartak Tbilisi (1946),Merab Gamkrelidze,,,normal,RSSSF
+1950-0335,Spartak Tbilisi (1946),Irakliy Burchuladze,,,normal,RSSSF
 1950-0335,Daugava Riga,Maks Levitanus,,,normal,RSSSF
 1950-0335,Daugava Riga,Maks Levitanus,,,normal,RSSSF
 1950-0336,VVS Moscow,Sergei Korshunov,60,,normal,RSSSF
@@ -6676,7 +6676,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0001,Dinamo Tbilisi,Avtandil Gogoberidze,87,,penalti,RSSSF
 1951-0001,Dinamo Tbilisi,Yuriy Katanov,47,,contra,RSSSF
 1951-0001,Dinamo Tbilisi,Yuriy Vardimiadi,60,,normal,RSSSF
-1951-0003,Torpedo NN Nizhny Novgorod,Alexei Suryaninov,33,,penalti,RSSSF
+1951-0003,Torpedo Nizhny Novgorod,Alexei Suryaninov,33,,penalti,RSSSF
 1951-0003,Dynamo Saint Petersburg,Boris Chuchelov,7,,normal,RSSSF
 1951-0003,Dynamo Saint Petersburg,Boris Chuchelov,,,normal,RSSSF
 1951-0003,Dynamo Saint Petersburg,Gennadiy Bondarenko,,,normal,RSSSF
@@ -6686,7 +6686,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0004,Dynamo Moscow,Sergei Solovyov,36,,normal,RSSSF
 1951-0004,Dynamo Moscow,Sergei Solovyov,52,,normal,RSSSF
 1951-0006,CSKA Moscow,Alexei Vodyagin,84,,normal,RSSSF
-1951-0007,Spartaki Tbilisi,Nukuri Sikharulidze,38,,normal,RSSSF
+1951-0007,Spartak Tbilisi (1946),Nukuri Sikharulidze,38,,normal,RSSSF
 1951-0007,Torpedo Moscow,Nikolai Yefimov,33,,normal,RSSSF
 1951-0008,Dynamo Kyiv,Georgiy Ponomaryov,5,,normal,RSSSF
 1951-0008,Dynamo Kyiv,Georgiy Ponomaryov,22,,normal,RSSSF
@@ -6697,11 +6697,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0009,VVS Moscow,Vsevolod Bobrov,49,,normal,RSSSF
 1951-0009,VVS Moscow,Vsevolod Bobrov,86,,normal,RSSSF
 1951-0009,VVS Moscow,Sergei Korshunov,87,,normal,RSSSF
-1951-0009,Torpedo NN Nizhny Novgorod,Viktor Gorbunov,76,,normal,RSSSF
+1951-0009,Torpedo Nizhny Novgorod,Viktor Gorbunov,76,,normal,RSSSF
 1951-0010,Dynamo Saint Petersburg,Alexei Kolobov,58,,normal,RSSSF
-1951-0011,Spartaki Tbilisi,Zaur Kaloyev,37,,normal,RSSSF
-1951-0011,Spartaki Tbilisi,Zaur Kaloyev,73,,normal,RSSSF
-1951-0011,Spartaki Tbilisi,Anatoliy Norakidze,71,,normal,RSSSF
+1951-0011,Spartak Tbilisi (1946),Zaur Kaloyev,37,,normal,RSSSF
+1951-0011,Spartak Tbilisi (1946),Zaur Kaloyev,73,,normal,RSSSF
+1951-0011,Spartak Tbilisi (1946),Anatoliy Norakidze,71,,normal,RSSSF
 1951-0011,Dynamo Moscow,Alexandr Sokolov,50,,normal,RSSSF
 1951-0011,Dynamo Moscow,Konstantin Beskov,65,,normal,RSSSF
 1951-0012,Dinamo Tbilisi,Boris Paichadze,6,,normal,RSSSF
@@ -6717,7 +6717,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0014,Krylia Sovetov Samara,Alexandr Gulevskiy,12,,normal,RSSSF
 1951-0014,Zenit Saint Petersburg,Alexandr Ivanov,24,,normal,RSSSF
 1951-0015,Spartak Moscow,Yuriy Sedov,1,,normal,RSSSF
-1951-0016,Spartaki Tbilisi,Nukuri Sikharulidze,52,,normal,RSSSF
+1951-0016,Spartak Tbilisi (1946),Nukuri Sikharulidze,52,,normal,RSSSF
 1951-0016,VVS Moscow,Sergei Korshunov,35,,normal,RSSSF
 1951-0016,VVS Moscow,Alexei Anisimov,47,,normal,RSSSF
 1951-0016,VVS Moscow,Viktor Shuvalov,64,,normal,RSSSF
@@ -6748,8 +6748,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0023,Daugava Riga,Alfons Jegers,48,,normal,RSSSF
 1951-0023,Daugava Riga,Boris Kurnev,68,,normal,RSSSF
 1951-0023,Zenit Saint Petersburg,Alexandr Ivanov,63,,normal,RSSSF
-1951-0024,Torpedo NN Nizhny Novgorod,Jesus Varela,,,normal,RSSSF
-1951-0024,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,,,normal,RSSSF
+1951-0024,Torpedo Nizhny Novgorod,Jesus Varela,,,normal,RSSSF
+1951-0024,Torpedo Nizhny Novgorod,Vladimir Lazarev,,,normal,RSSSF
 1951-0025,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
 1951-0025,Krylia Sovetov Samara,Vasiliy Vasilyev,,,normal,RSSSF
 1951-0025,Torpedo Moscow,Yuriy Zolotov,16,,normal,RSSSF
@@ -6770,7 +6770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0030,Krylia Sovetov Samara,Viktor Voroshilov,12,,normal,RSSSF
 1951-0030,Krylia Sovetov Samara,Nikolai Pozdnyakov,84,,normal,RSSSF
 1951-0031,CSKA Moscow,Vladimir Dyomin,81,,normal,RSSSF
-1951-0032,Torpedo NN Nizhny Novgorod,Jesus Varela,76,,normal,RSSSF
+1951-0032,Torpedo Nizhny Novgorod,Jesus Varela,76,,normal,RSSSF
 1951-0032,Torpedo Moscow,Pavel Solomatin,75,,normal,RSSSF
 1951-0033,Zenit Saint Petersburg,Anatoliy Korotkov,20,,normal,RSSSF
 1951-0033,Zenit Saint Petersburg,Friedrich Maryutin,25,,normal,RSSSF
@@ -6780,7 +6780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0033,Dynamo Saint Petersburg,Alexei Kolobov,62,,normal,RSSSF
 1951-0034,VMS Moscow,Mikhail Didevich,8,,normal,RSSSF
 1951-0034,VMS Moscow,Mikhail Didevich,60,,normal,RSSSF
-1951-0034,Spartaki Tbilisi,Anatoliy Norakidze,13,,normal,RSSSF
+1951-0034,Spartak Tbilisi (1946),Anatoliy Norakidze,13,,normal,RSSSF
 1951-0035,Dynamo Moscow,Vasiliy Trofimov,52,,normal,RSSSF
 1951-0035,Dynamo Moscow,Konstantin Beskov,55,,normal,RSSSF
 1951-0035,Dynamo Moscow,Konstantin Beskov,80,,normal,RSSSF
@@ -6799,7 +6799,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0041,VMS Moscow,Vladimir Pochtovik,63,,penalti,RSSSF
 1951-0041,Krylia Sovetov Samara,Vasiliy Vasilyev,10,,normal,RSSSF
 1951-0041,Krylia Sovetov Samara,Viktor Voroshilov,48,,penalti,RSSSF
-1951-0042,Torpedo NN Nizhny Novgorod,Vitaliy Golubev,30,,contra,RSSSF
+1951-0042,Torpedo Nizhny Novgorod,Vitaliy Golubev,30,,contra,RSSSF
 1951-0042,Dynamo Kyiv,Fyodor Dashkov,78,,normal,RSSSF
 1951-0044,Spartak Moscow,Igor Netto,21,,normal,RSSSF
 1951-0044,Spartak Moscow,Alexei Paramonov,68,,normal,RSSSF
@@ -6821,7 +6821,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0049,Dynamo Kyiv,Pavel Vinkovatov,24,,normal,RSSSF
 1951-0049,Dynamo Kyiv,Pavel Vinkovatov,77,,normal,RSSSF
 1951-0049,Dynamo Kyiv,Mikhail Mikhalina,29,,normal,RSSSF
-1951-0050,Torpedo NN Nizhny Novgorod,Jesus Varela,14,,normal,RSSSF
+1951-0050,Torpedo Nizhny Novgorod,Jesus Varela,14,,normal,RSSSF
 1951-0050,Spartak Moscow,Nikolai Parshin,7,,normal,RSSSF
 1951-0050,Spartak Moscow,Nikolai Parshin,68,,normal,RSSSF
 1951-0050,Spartak Moscow,Nikita Simonyan,82,,normal,RSSSF
@@ -6838,7 +6838,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0053,Daugava Riga,Boris Kurnev,13,,normal,RSSSF
 1951-0053,Daugava Riga,Janis Uzulis,20,,normal,RSSSF
 1951-0053,Daugava Riga,Alfons Jegers,,,normal,RSSSF
-1951-0053,Spartaki Tbilisi,Irakliy Kokhadze,53,,normal,RSSSF
+1951-0053,Spartak Tbilisi (1946),Irakliy Kokhadze,53,,normal,RSSSF
 1951-0054,Shakhtar Donetsk,Alexandr Ponomaryov,84,,normal,RSSSF
 1951-0055,Spartak Moscow,Nikolai Parshin,50,,normal,RSSSF
 1951-0055,Dynamo Moscow,Vasiliy Trofimov,23,,normal,RSSSF
@@ -6851,8 +6851,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0058,Dynamo Kyiv,Pavel Vinkovatov,75,,normal,RSSSF
 1951-0059,CSKA Moscow,Alexei Grinin,7,,normal,RSSSF
 1951-0059,CSKA Moscow,Boris Koverznev,68,,normal,RSSSF
-1951-0060,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,11,,normal,RSSSF
-1951-0060,Torpedo NN Nizhny Novgorod,Jesus Varela,41,,normal,RSSSF
+1951-0060,Torpedo Nizhny Novgorod,Vladimir Lazarev,11,,normal,RSSSF
+1951-0060,Torpedo Nizhny Novgorod,Jesus Varela,41,,normal,RSSSF
 1951-0060,Daugava Riga,Pyotr Katrovskiy,45,,normal,RSSSF
 1951-0061,Shakhtar Donetsk,Viktor Fomin,73,,normal,RSSSF
 1951-0062,Dinamo Tbilisi,Georgiy Antadze,23,,normal,RSSSF
@@ -6864,7 +6864,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0065,Krylia Sovetov Samara,Nikolai Zaitsev,63,,normal,RSSSF
 1951-0065,Krylia Sovetov Samara,Boris Smyslov,77,,normal,RSSSF
 1951-0065,VVS Moscow,Alexei Anisimov,28,,normal,RSSSF
-1951-0066,Spartaki Tbilisi,Anatoliy Norakidze,,,normal,RSSSF
+1951-0066,Spartak Tbilisi (1946),Anatoliy Norakidze,,,normal,RSSSF
 1951-0066,CSKA Moscow,Valentin Nikolayev,,,normal,RSSSF
 1951-0066,CSKA Moscow,Boris Koverznev,88,,normal,RSSSF
 1951-0067,Shakhtar Donetsk,Alexandr Alpatov,41,,normal,RSSSF
@@ -6916,7 +6916,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0080,Zenit Saint Petersburg,Viktor Zhilin,53,,normal,RSSSF
 1951-0080,Torpedo Moscow,Vladimir Nechayev,48,,normal,RSSSF
 1951-0081,Dynamo Moscow,Vitaliy Zub,70,,normal,RSSSF
-1951-0081,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,65,,normal,RSSSF
+1951-0081,Torpedo Nizhny Novgorod,Vladimir Lazarev,65,,normal,RSSSF
 1951-0083,Dynamo Kyiv,Dezideriy Tovt,46,,normal,RSSSF
 1951-0083,Shakhtar Donetsk,Alexandr Ponomaryov,47,,normal,RSSSF
 1951-0083,Shakhtar Donetsk,Alexandr Ponomaryov,72,,normal,RSSSF
@@ -6929,7 +6929,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0084,VMS Moscow,Pavel Khudoyash,4,,normal,RSSSF
 1951-0084,VMS Moscow,Vladimir Suchkov,,,normal,RSSSF
 1951-0084,VMS Moscow,Yevgeniy Bologov,,,normal,RSSSF
-1951-0085,Spartaki Tbilisi,Zaur Kaloyev,63,,normal,RSSSF
+1951-0085,Spartak Tbilisi (1946),Zaur Kaloyev,63,,normal,RSSSF
 1951-0086,Daugava Riga,Pyotr Katrovskiy,18,,normal,RSSSF
 1951-0086,VVS Moscow,Vsevolod Bobrov,6,,normal,RSSSF
 1951-0086,VVS Moscow,Sergei Korshunov,59,,normal,RSSSF
@@ -6952,8 +6952,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0092,Dynamo Kyiv,Fyodor Dashkov,51,,normal,RSSSF
 1951-0092,Dynamo Kyiv,Nikolai Gavrilyuk,56,,normal,RSSSF
 1951-0092,Dynamo Kyiv,Dezideriy Tovt,60,,normal,RSSSF
-1951-0092,Spartaki Tbilisi,Merab Gamkrelidze,25,,normal,RSSSF
-1951-0092,Spartaki Tbilisi,Archil Berdzenishvili,86,,normal,RSSSF
+1951-0092,Spartak Tbilisi (1946),Merab Gamkrelidze,25,,normal,RSSSF
+1951-0092,Spartak Tbilisi (1946),Archil Berdzenishvili,86,,normal,RSSSF
 1951-0093,VMS Moscow,Nikolai Ovchinnikov,,,contra,RSSSF
 1951-0093,VMS Moscow,Vladimir Suchkov,48,,normal,RSSSF
 1951-0093,VVS Moscow,Sergei Korshunov,47,,normal,RSSSF
@@ -6975,9 +6975,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0096,Spartak Moscow,Alexandr Rystsov,44,,normal,RSSSF
 1951-0097,Dynamo Kyiv,Pavel Vinkovatov,23,,penalti,RSSSF
 1951-0097,Dinamo Tbilisi,Archil Kiladze,88,,normal,RSSSF
-1951-0098,Torpedo NN Nizhny Novgorod,Yuriy Shebilov,16,,normal,RSSSF
-1951-0098,Torpedo NN Nizhny Novgorod,Boris Safronov,67,,normal,RSSSF
-1951-0098,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,73,,normal,RSSSF
+1951-0098,Torpedo Nizhny Novgorod,Yuriy Shebilov,16,,normal,RSSSF
+1951-0098,Torpedo Nizhny Novgorod,Boris Safronov,67,,normal,RSSSF
+1951-0098,Torpedo Nizhny Novgorod,Vladimir Lazarev,73,,normal,RSSSF
 1951-0098,VVS Moscow,Spartak Jejelava,54,,normal,RSSSF
 1951-0100,Shakhtar Donetsk,Viktor Fomin,14,,normal,RSSSF
 1951-0101,CSKA Moscow,Vladimir Dyomin,22,,normal,RSSSF
@@ -7025,9 +7025,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0116,VVS Moscow,Alexei Anisimov,55,,normal,RSSSF
 1951-0116,VVS Moscow,Alexei Anisimov,59,,normal,RSSSF
 1951-0117,Shakhtar Donetsk,Oleg Zhukov,63,,normal,RSSSF
-1951-0118,Spartaki Tbilisi,Eduard Dalakyan,17,,normal,RSSSF
-1951-0118,Spartaki Tbilisi,Zaur Kaloyev,77,,normal,RSSSF
-1951-0118,Spartaki Tbilisi,Nukuri Sikharulidze,82,,normal,RSSSF
+1951-0118,Spartak Tbilisi (1946),Eduard Dalakyan,17,,normal,RSSSF
+1951-0118,Spartak Tbilisi (1946),Zaur Kaloyev,77,,normal,RSSSF
+1951-0118,Spartak Tbilisi (1946),Nukuri Sikharulidze,82,,normal,RSSSF
 1951-0118,Daugava Riga,Pyotr Katrovskiy,,,normal,RSSSF
 1951-0119,CSKA Moscow,Alexei Grinin,39,,penalti,RSSSF
 1951-0119,Krylia Sovetov Samara,Fyodor Novikov,21,,normal,RSSSF
@@ -7036,7 +7036,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0121,Dinamo Tbilisi,Mikhail Jojua,88,,normal,RSSSF
 1951-0123,Torpedo Moscow,Yuriy Chaiko,45,,normal,RSSSF
 1951-0123,Torpedo Moscow,Boris Zapryagayev,83,,normal,RSSSF
-1951-0123,Torpedo NN Nizhny Novgorod,Vladimir Nenastin,39,,penalti,RSSSF
+1951-0123,Torpedo Nizhny Novgorod,Vladimir Nenastin,39,,penalti,RSSSF
 1951-0124,Dynamo Moscow,Ivan Konov,8,,normal,RSSSF
 1951-0124,Dynamo Moscow,Ivan Konov,75,,penalti,RSSSF
 1951-0124,Dynamo Moscow,Ivan Konov,83,,normal,RSSSF
@@ -7062,12 +7062,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0130,Shakhtar Donetsk,Leonid Savinov,65,,normal,RSSSF
 1951-0130,Shakhtar Donetsk,Oleg Zhukov,66,,normal,RSSSF
 1951-0130,Daugava Riga,Boris Tsybin,42,,normal,RSSSF
-1951-0131,Spartaki Tbilisi,Zaur Kaloyev,,,normal,RSSSF
-1951-0131,Spartaki Tbilisi,Zaur Kaloyev,,,normal,RSSSF
-1951-0131,Spartaki Tbilisi,Zaur Kaloyev,,,normal,RSSSF
-1951-0131,Spartaki Tbilisi,Eduard Dalakyan,,,normal,RSSSF
-1951-0131,Spartaki Tbilisi,Merab Gamkrelidze,,,normal,RSSSF
-1951-0131,Spartaki Tbilisi,Anatoliy Norakidze,,,normal,RSSSF
+1951-0131,Spartak Tbilisi (1946),Zaur Kaloyev,,,normal,RSSSF
+1951-0131,Spartak Tbilisi (1946),Zaur Kaloyev,,,normal,RSSSF
+1951-0131,Spartak Tbilisi (1946),Zaur Kaloyev,,,normal,RSSSF
+1951-0131,Spartak Tbilisi (1946),Eduard Dalakyan,,,normal,RSSSF
+1951-0131,Spartak Tbilisi (1946),Merab Gamkrelidze,,,normal,RSSSF
+1951-0131,Spartak Tbilisi (1946),Anatoliy Norakidze,,,normal,RSSSF
 1951-0132,Zenit Saint Petersburg,Alexandr Ivanov,21,,normal,RSSSF
 1951-0132,CSKA Moscow,Boris Koverznev,54,,normal,RSSSF
 1951-0132,CSKA Moscow,Alexei Grinin,58,,normal,RSSSF
@@ -7079,13 +7079,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0133,Spartak Moscow,Anatoliy Ilyin,,,normal,RSSSF
 1951-0133,Spartak Moscow,Anatoliy Ilyin,12,,normal,RSSSF
 1951-0133,Spartak Moscow,Alexandr Rystsov,62,,normal,RSSSF
-1951-0135,Torpedo NN Nizhny Novgorod,Konstantin Titkin,60,,normal,RSSSF
-1951-0135,Torpedo NN Nizhny Novgorod,Viktor Gorbunov,63,,normal,RSSSF
+1951-0135,Torpedo Nizhny Novgorod,Konstantin Titkin,60,,normal,RSSSF
+1951-0135,Torpedo Nizhny Novgorod,Viktor Gorbunov,63,,normal,RSSSF
 1951-0135,Dinamo Tbilisi,Givi Javakhadze,40,,normal,RSSSF
 1951-0136,Dynamo Moscow,Konstantin Beskov,18,,normal,RSSSF
 1951-0136,Dynamo Moscow,Vasiliy Trofimov,23,,normal,RSSSF
 1951-0136,Dynamo Moscow,Vitaliy Zub,39,,normal,RSSSF
-1951-0136,Spartaki Tbilisi,Nukuri Sikharulidze,82,,normal,RSSSF
+1951-0136,Spartak Tbilisi (1946),Nukuri Sikharulidze,82,,normal,RSSSF
 1951-0137,Krylia Sovetov Samara,Alexandr Gulevskiy,77,,normal,RSSSF
 1951-0138,Daugava Riga,Yuriy Chernetsov,31,,normal,RSSSF
 1951-0138,Daugava Riga,Alfons Jegers,76,,normal,RSSSF
@@ -7103,9 +7103,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0142,Dinamo Tbilisi,Avtandil Chkuaseli,14,,normal,RSSSF
 1951-0142,Dinamo Tbilisi,Yuriy Vardimiadi,66,,normal,RSSSF
 1951-0142,Dinamo Tbilisi,Nikolai Todria,86,,normal,RSSSF
-1951-0143,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,24,,normal,RSSSF
-1951-0143,Spartaki Tbilisi,Nukuri Sikharulidze,10,,normal,RSSSF
-1951-0143,Spartaki Tbilisi,Anatoliy Norakidze,11,,normal,RSSSF
+1951-0143,Torpedo Nizhny Novgorod,Vladimir Lazarev,24,,normal,RSSSF
+1951-0143,Spartak Tbilisi (1946),Nukuri Sikharulidze,10,,normal,RSSSF
+1951-0143,Spartak Tbilisi (1946),Anatoliy Norakidze,11,,normal,RSSSF
 1951-0144,Krylia Sovetov Samara,Vasiliy Vasilyev,,,normal,RSSSF
 1951-0144,Krylia Sovetov Samara,Viktor Karpov,28,,normal,RSSSF
 1951-0145,Spartak Moscow,Alexei Paramonov,39,,normal,RSSSF
@@ -7115,9 +7115,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0146,CSKA Moscow,Nikolai Degtyaryov,84,,contra,RSSSF
 1951-0146,Shakhtar Donetsk,Viktor Kolesnikov,31,,normal,RSSSF
 1951-0147,VVS Moscow,Sergei Korshunov,87,,penalti,RSSSF
-1951-0148,Spartaki Tbilisi,Mikhail Basilashvili,60,,normal,RSSSF
-1951-0148,Spartaki Tbilisi,Zaur Kaloyev,65,,normal,RSSSF
-1951-0149,Torpedo NN Nizhny Novgorod,Nikolai Matveyev,13,,normal,RSSSF
+1951-0148,Spartak Tbilisi (1946),Mikhail Basilashvili,60,,normal,RSSSF
+1951-0148,Spartak Tbilisi (1946),Zaur Kaloyev,65,,normal,RSSSF
+1951-0149,Torpedo Nizhny Novgorod,Nikolai Matveyev,13,,normal,RSSSF
 1951-0149,Zenit Saint Petersburg,Alexandr Ivanov,75,,normal,RSSSF
 1951-0150,VMS Moscow,Dmitriy Chikhradze,4,,normal,RSSSF
 1951-0152,Dinamo Tbilisi,Avtandil Gogoberidze,30,,normal,RSSSF
@@ -7129,15 +7129,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0153,Torpedo Moscow,Antonin Sochnev,80,,normal,RSSSF
 1951-0153,Torpedo Moscow,Antonin Sochnev,84,,normal,RSSSF
 1951-0153,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
-1951-0154,Spartaki Tbilisi,Zaur Kaloyev,24,,normal,RSSSF
+1951-0154,Spartak Tbilisi (1946),Zaur Kaloyev,24,,normal,RSSSF
 1951-0154,Zenit Saint Petersburg,Friedrich Maryutin,13,,normal,RSSSF
 1951-0154,Zenit Saint Petersburg,Alexandr Ivanov,20,,normal,RSSSF
 1951-0155,VVS Moscow,Sergei Korshunov,42,,normal,RSSSF
 1951-0155,VVS Moscow,Nikolai Khodtsev,83,,normal,RSSSF
 1951-0155,Spartak Moscow,Alexandr Rystsov,9,,normal,RSSSF
 1951-0155,Spartak Moscow,Alexei Paramonov,60,,normal,RSSSF
-1951-0156,Spartaki Tbilisi,Zaur Kaloyev,25,,normal,RSSSF
-1951-0156,Spartaki Tbilisi,Anatoliy Norakidze,,,normal,RSSSF
+1951-0156,Spartak Tbilisi (1946),Zaur Kaloyev,25,,normal,RSSSF
+1951-0156,Spartak Tbilisi (1946),Anatoliy Norakidze,,,normal,RSSSF
 1951-0156,Dynamo Saint Petersburg,Vasiliy Fomin,36,,normal,RSSSF
 1951-0156,Dynamo Saint Petersburg,Alexei Kolobov,,,normal,RSSSF
 1951-0156,Dynamo Saint Petersburg,Alexei Kolobov,87,,normal,RSSSF
@@ -7157,7 +7157,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0161,Daugava Riga,Hugo Prieditis,86,,normal,RSSSF
 1951-0162,VMS Moscow,Dmitriy Chikhradze,1,,normal,RSSSF
 1951-0162,VMS Moscow,Dmitriy Chikhradze,27,,normal,RSSSF
-1951-0162,Torpedo NN Nizhny Novgorod,Alexandr Denisov,2,,normal,RSSSF
+1951-0162,Torpedo Nizhny Novgorod,Alexandr Denisov,2,,normal,RSSSF
 1951-0163,Torpedo Moscow,Vladimir Nazarov,53,,normal,RSSSF
 1951-0163,Dynamo Saint Petersburg,Alexei Kolobov,18,,normal,RSSSF
 1951-0163,Dynamo Saint Petersburg,Vladimir Tsvetkov,75,,normal,RSSSF
@@ -7228,9 +7228,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0183,Dinamo Tbilisi,Avtandil Gogoberidze,74,,normal,RSSSF
 1951-0184,Spartak Moscow,Nikolai Dementyev,1,,normal,RSSSF
 1951-0184,Spartak Moscow,Anatoliy Ilyin,30,,normal,RSSSF
-1951-0184,Spartaki Tbilisi,Eduard Dalakyan,35,,normal,RSSSF
-1951-0184,Spartaki Tbilisi,Zaur Kaloyev,46,,normal,RSSSF
-1951-0184,Spartaki Tbilisi,Anatoliy Norakidze,86,,normal,RSSSF
+1951-0184,Spartak Tbilisi (1946),Eduard Dalakyan,35,,normal,RSSSF
+1951-0184,Spartak Tbilisi (1946),Zaur Kaloyev,46,,normal,RSSSF
+1951-0184,Spartak Tbilisi (1946),Anatoliy Norakidze,86,,normal,RSSSF
 1951-0185,VMS Moscow,Anatoliy Klysh,19,,normal,RSSSF
 1951-0185,VMS Moscow,Yevgeniy Gorbunov,72,,normal,RSSSF
 1951-0185,Dynamo Moscow,Vasiliy Trofimov,10,,normal,RSSSF
@@ -7264,7 +7264,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0197,Spartak Moscow,Anatoliy Ilyin,9,,normal,RSSSF
 1951-0197,Zenit Saint Petersburg,Friedrich Maryutin,38,,normal,RSSSF
 1951-0197,Zenit Saint Petersburg,Vladimir Vinogradov,83,,normal,RSSSF
-1951-0198,Spartaki Tbilisi,Anatoliy Norakidze,30,,normal,RSSSF
+1951-0198,Spartak Tbilisi (1946),Anatoliy Norakidze,30,,normal,RSSSF
 1951-0198,Shakhtar Donetsk,Viktor Fomin,40,,normal,RSSSF
 1951-0198,Shakhtar Donetsk,Dmitriy Ivanov,46,,normal,RSSSF
 1951-0199,Krylia Sovetov Samara,Boris Khrenov,77,,contra,RSSSF
@@ -7278,7 +7278,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1951-0201,Torpedo Moscow,Yuriy Zolotov,34,,normal,RSSSF
 1951-0202,Dinamo Tbilisi,Yuriy Vardimiadi,5,,normal,RSSSF
 1951-0202,Shakhtar Donetsk,Alexandr Ponomaryov,10,,normal,RSSSF
-1951-0203,Torpedo NN Nizhny Novgorod,Nikolai Matveyev,61,,normal,RSSSF
+1951-0203,Torpedo Nizhny Novgorod,Nikolai Matveyev,61,,normal,RSSSF
 1951-0203,Dynamo Moscow,Alexandr Sokolov,20,,normal,RSSSF
 1951-0203,Dynamo Moscow,Sergei Salnikov,35,,normal,RSSSF
 1951-0203,Dynamo Moscow,Sergei Salnikov,66,,normal,RSSSF
@@ -7357,484 +7357,484 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1952-0020,MVO Moscow,Vladimir Grachov,,,contra,RSSSF
 1952-0020,MVO Moscow,Nikolai Yakovlev,,,normal,RSSSF
 1952-0020,MVO Moscow,Yuriy Fetiskin,,,normal,RSSSF
-1952-0021,Shakhtar Donetsk,Viktor Fomin,63,,penalti,RSSSF
-1952-0021,Daugava Riga,Voldemars Sudmalis,,,normal,RSSSF
-1952-0022,Spartak Moscow,Nikita Simonyan,15,,normal,RSSSF
-1952-0022,Spartak Moscow,Nikita Simonyan,31,,normal,RSSSF
-1952-0022,Spartak Moscow,Nikita Simonyan,62,,normal,RSSSF
-1952-0023,Torpedo Moscow,Vladimir Nechayev,54,,normal,RSSSF
-1952-0023,Torpedo Moscow,Yuriy Zolotov,59,,normal,RSSSF
-1952-0023,Dynamo Kyiv,Andrei Zazroyev,10,,normal,RSSSF
-1952-0023,Dynamo Kyiv,Viktor Zhuravlyov,84,,normal,RSSSF
-1952-0024,Krylia Sovetov Samara,Vasiliy Vasilyev,18,,normal,RSSSF
-1952-0024,Krylia Sovetov Samara,Viktor Voroshilov,50,,normal,RSSSF
-1952-0024,Krylia Sovetov Samara,Nikolai Zaitsev,71,,normal,RSSSF
-1952-0024,Krylia Sovetov Samara,Viktor Karpov,90,,normal,RSSSF
-1952-0024,Zenit Saint Petersburg,Nikolai Smirnov,63,,normal,RSSSF
-1952-0026,Daugava Riga,Mechislav Selitskiy,,,normal,RSSSF
-1952-0026,MVO Moscow,Alexandr Shcherbakov,,,normal,RSSSF
-1952-0026,MVO Moscow,Anatoliy A.Ilyin,,,normal,RSSSF
-1952-0027,Dinamo Minsk,Viktor Vasilyev,,,normal,RSSSF
-1952-0027,Dinamo Minsk,Viktor Yurov,,,normal,RSSSF
-1952-0028,Dynamo Moscow,Yevgeniy Baikov,12,,normal,RSSSF
-1952-0028,VVS Moscow,Sergei Korshunov,23,,normal,RSSSF
-1952-0029,Spartak Moscow,Igor Netto,24,,normal,RSSSF
-1952-0029,Spartak Moscow,Nikita Simonyan,39,,normal,RSSSF
-1952-0029,Spartak Moscow,Viktor Belov,59,,penalti,RSSSF
-1952-0029,Spartak Moscow,Alexei Paramonov,70,,normal,RSSSF
-1952-0029,Dynamo Kyiv,Viktor Zhuravlyov,78,,normal,RSSSF
-1952-0030,Dinamo Tbilisi,Avtandil Gogoberidze,33,,normal,RSSSF
-1952-0031,Dynamo Moscow,Vladimir Ilyin,53,,normal,RSSSF
-1952-0031,Dynamo Moscow,Konstantin Beskov,75,,normal,RSSSF
-1952-0032,Zenit Saint Petersburg,Friedrich Maryutin,15,,normal,RSSSF
-1952-0032,Zenit Saint Petersburg,Nikolai Smirnov,42,,normal,RSSSF
-1952-0032,Dynamo Saint Petersburg,Vladimir Tsvetkov,42,,normal,RSSSF
-1952-0033,Shakhtar Donetsk,Viktor Fomin,9,,normal,RSSSF
-1952-0033,Shakhtar Donetsk,Leonid Savinov,53,,normal,RSSSF
-1952-0033,Shakhtar Donetsk,Valentin Sapronov,55,,normal,RSSSF
-1952-0033,Shakhtar Donetsk,Ivan Boboshko,,,normal,RSSSF
-1952-0033,MVO Moscow,Yuriy Fetiskin,,,normal,RSSSF
-1952-0033,MVO Moscow,Nikolai Yakovlev,,,normal,RSSSF
-1952-0033,MVO Moscow,Alexandr Shcherbakov,54,,normal,RSSSF
-1952-0035,Spartak Moscow,Alexei Paramonov,16,,normal,RSSSF
-1952-0035,Spartak Moscow,Alexei Paramonov,18,,normal,RSSSF
-1952-0035,Spartak Moscow,Nikolai Dementyev,,,normal,RSSSF
-1952-0035,Spartak Moscow,Anatoliy M.Ilyin,80,,normal,RSSSF
-1952-0036,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
-1952-0036,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
-1952-0036,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
-1952-0036,Dinamo Tbilisi,Yuriy Vardimiadi,,,normal,RSSSF
-1952-0036,Dinamo Minsk,Viktor Vasilyev,,,normal,RSSSF
-1952-0037,Lokomotiv Moscow,Nikolai Alekseyev,75,,normal,RSSSF
-1952-0037,Zenit Saint Petersburg,Vasiliy Yeremeyev,1,,normal,RSSSF
-1952-0037,Zenit Saint Petersburg,Yuriy Voinov,77,,normal,RSSSF
-1952-0038,MVO Moscow,Anatoliy Akimov,25,,normal,RSSSF
-1952-0039,Spartak Moscow,Nikita Simonyan,31,,normal,RSSSF
-1952-0039,Spartak Moscow,Oleg Timakov,90,,normal,RSSSF
-1952-0039,Daugava Riga,Yuriy Sedov,40,,contra,RSSSF
-1952-0040,Dynamo Kyiv,Viktor Zhuravlyov,2,,normal,RSSSF
-1952-0041,Dinamo Tbilisi,Revaz Makharadze,,,penalti,RSSSF
-1952-0041,Shakhtar Donetsk,Viktor Fomin,2,,normal,RSSSF
-1952-0042,Torpedo Moscow,Vladimir Gabichvadze,,,penalti,RSSSF
-1952-0043,Dynamo Saint Petersburg,Pyotr Dementyev,8,,normal,RSSSF
-1952-0045,Krylia Sovetov Samara,Fyodor Novikov,,,normal,RSSSF
-1952-0045,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
-1952-0045,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
-1952-0045,Dinamo Tbilisi,Mikhail Jojua,,,normal,RSSSF
-1952-0045,Dinamo Tbilisi,Revaz Makharadze,,,normal,RSSSF
-1952-0046,MVO Moscow,Yuriy Fetiskin,31,,normal,RSSSF
-1952-0046,Zenit Saint Petersburg,Alexandr Ivanov,21,,normal,RSSSF
-1952-0047,Spartak Moscow,Valentin Yemyshev,58,,normal,RSSSF
-1952-0047,Spartak Moscow,Alexei Paramonov,75,,normal,RSSSF
-1952-0047,Spartak Moscow,Alexei Paramonov,86,,normal,RSSSF
-1952-0047,Shakhtar Donetsk,Alexandr Ponomaryov,52,,normal,RSSSF
-1952-0047,Shakhtar Donetsk,Viktor Fomin,89,,penalti,RSSSF
-1952-0048,VVS Moscow,Sergei Korshunov,,,penalti,RSSSF
-1952-0048,Dinamo Minsk,Ivan Mozer,,,normal,RSSSF
-1952-0049,Dynamo Moscow,Sergei Solovyov,2,,normal,RSSSF
-1952-0049,Dynamo Moscow,Alexandr Tenyagin,35,,normal,RSSSF
-1952-0049,Daugava Riga,Mechislav Selitskiy,48,,normal,RSSSF
-1952-0051,Lokomotiv Moscow,Irakliy Kokhadze,,,normal,RSSSF
-1952-0051,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
-1952-0051,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
-1952-0051,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
-1952-0051,Krylia Sovetov Samara,Fyodor Novikov,,,normal,RSSSF
-1952-0052,Spartak Moscow,Nikolai Parshin,50,,normal,RSSSF
-1952-0052,Spartak Moscow,Alexei Paramonov,,,normal,RSSSF
-1952-0052,Spartak Moscow,Valentin Yemyshev,,,normal,RSSSF
-1952-0052,Spartak Moscow,Anatoliy M.Ilyin,89,,normal,RSSSF
-1952-0052,Zenit Saint Petersburg,Vladimir Vinogradov,12,,normal,RSSSF
-1952-0054,Dynamo Moscow,Vladimir Ilyin,63,,normal,RSSSF
-1952-0054,Dynamo Moscow,Yevgeniy Baikov,64,,normal,RSSSF
-1952-0054,Dynamo Moscow,Sergei Salnikov,68,,normal,RSSSF
-1952-0054,Dynamo Moscow,Sergei Solovyov,88,,normal,RSSSF
-1952-0054,MVO Moscow,Vladimir Kuleshov,37,,normal,RSSSF
-1952-0056,Zenit Saint Petersburg,Vasiliy Yeremeyev,,,normal,RSSSF
-1952-0056,Dinamo Tbilisi,Revaz Makharadze,,,normal,RSSSF
-1952-0056,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
-1952-0057,VVS Moscow,Vsevolod Bobrov,,,normal,RSSSF
-1952-0057,Krylia Sovetov Samara,Yevgeniy Rogov,42,,contra,RSSSF
-1952-0057,Krylia Sovetov Samara,Boris Smyslov,57,,normal,RSSSF
-1952-0058,Torpedo Moscow,Vladimir Gabichvadze,42,,normal,RSSSF
-1952-0058,Torpedo Moscow,Vladimir Gabichvadze,73,,normal,RSSSF
-1952-0059,Spartak Moscow,Alexei Paramonov,7,,normal,RSSSF
-1952-0060,Lokomotiv Moscow,Boris Pirogov,36,,normal,RSSSF
-1952-0060,Lokomotiv Moscow,Nikolai Chesnokov,41,,penalti,RSSSF
-1952-0060,Dinamo Tbilisi,Avtandil Chkuaseli,90,,normal,RSSSF
-1952-0061,Dynamo Moscow,Sergei Salnikov,5,,normal,RSSSF
-1952-0061,Dynamo Moscow,Sergei Salnikov,9,,normal,RSSSF
-1952-0061,Dynamo Moscow,Alexandr Tenyagin,77,,normal,RSSSF
-1952-0061,Dinamo Minsk,Viktor Yurov,61,,normal,RSSSF
-1952-0062,Zenit Saint Petersburg,Alexandr Ivanov,23,,normal,RSSSF
-1952-0062,Zenit Saint Petersburg,Alexandr Ivanov,34,,normal,RSSSF
-1952-0062,Zenit Saint Petersburg,Friedrich Maryutin,42,,normal,RSSSF
-1952-0062,Shakhtar Donetsk,Viktor Kolesnikov,5,,normal,RSSSF
-1952-0062,Shakhtar Donetsk,Alexandr Ponomaryov,33,,normal,RSSSF
-1952-0062,Shakhtar Donetsk,Alexandr Ponomaryov,43,,normal,RSSSF
-1952-0063,Spartak Moscow,Yuriy Sedov,83,,normal,RSSSF
-1952-0064,VVS Moscow,Sergei Korshunov,20,,penalti,RSSSF
-1952-0064,VVS Moscow,Anatoliy Isayev,74,,normal,RSSSF
-1952-0064,Dynamo Kyiv,Andrei Zazroyev,13,,penalti,RSSSF
-1952-0064,Dynamo Kyiv,Pavel Vinkovatov,63,,normal,RSSSF
-1952-0065,Lokomotiv Moscow,Igor Petrov,48,,normal,RSSSF
-1952-0065,Lokomotiv Moscow,Igor Petrov,,,normal,RSSSF
-1952-0066,Dinamo Tbilisi,Mikhail Potapov,13,,contra,RSSSF
-1952-0066,Dynamo Saint Petersburg,Alexei Kolobov,56,,normal,RSSSF
-1952-0067,Spartak Moscow,Alexei Paramonov,56,,normal,RSSSF
-1952-0067,MVO Moscow,Anatoliy A.Ilyin,84,,normal,RSSSF
-1952-0068,Zenit Saint Petersburg,Alexandr Ivanov,,,penalti,RSSSF
-1952-0069,Dynamo Moscow,Vladimir Ilyin,25,,normal,RSSSF
-1952-0069,Dynamo Moscow,Vladimir Ilyin,62,,normal,RSSSF
-1952-0069,Dynamo Moscow,Sergei Salnikov,79,,normal,RSSSF
-1952-0069,Shakhtar Donetsk,Alexandr Ponomaryov,70,,normal,RSSSF
-1952-0070,Dynamo Kyiv,Zoltan Sengetovskiy,70,,normal,RSSSF
-1952-0070,Dynamo Kyiv,Mikhail Mikhalina,75,,normal,RSSSF
-1952-0071,Torpedo Moscow,Vitaliy Vatskevich,75,,normal,RSSSF
-1952-0071,Krylia Sovetov Samara,Alexandr Gulevskiy,3,,normal,RSSSF
-1952-0072,MVO Moscow,Yuriy Fetiskin,,,normal,RSSSF
-1952-0072,MVO Moscow,Valentin Nikolayev,,,normal,RSSSF
-1952-0072,Dinamo Minsk,Vadim Radzishevskiy,,,normal,RSSSF
-1952-0073,Spartak Moscow,Valentin Yemyshev,20,,normal,RSSSF
-1952-0073,Spartak Moscow,Anatoliy M.Ilyin,80,,normal,RSSSF
-1952-0073,Dinamo Tbilisi,Avtandil Chkuaseli,12,,normal,RSSSF
-1952-0074,Lokomotiv Moscow,Vasiliy Panfilov,57,,penalti,RSSSF
-1952-0074,Lokomotiv Moscow,Boris Lagutin,,,normal,RSSSF
-1952-0074,VVS Moscow,Isai Abramashvili,12,,normal,RSSSF
-1952-0074,VVS Moscow,Sergei Korshunov,42,,normal,RSSSF
-1952-0074,VVS Moscow,Vasiliy Volkov,62,,normal,RSSSF
-1952-0075,Krylia Sovetov Samara,Yuriy Belousov,12,,normal,RSSSF
-1952-0076,Dynamo Saint Petersburg,Vasiliy Fomin,,,normal,RSSSF
-1952-0076,Shakhtar Donetsk,Leonid Savinov,2,,normal,RSSSF
-1952-0077,Zenit Saint Petersburg,Nikolai Smirnov,73,,normal,RSSSF
-1952-0079,Lokomotiv Moscow,Boris Lagutin,71,,penalti,RSSSF
-1952-0079,Lokomotiv Moscow,Igor Petrov,,,normal,RSSSF
-1952-0079,Lokomotiv Moscow,Igor Petrov,78,,normal,RSSSF
-1952-0080,Dynamo Kyiv,Andrei Zazroyev,28,,normal,RSSSF
-1952-0080,Dynamo Kyiv,Andrei Zazroyev,64,,normal,RSSSF
-1952-0080,Dynamo Kyiv,Pavel Vinkovatov,60,,normal,RSSSF
-1952-0081,VVS Moscow,Vasiliy Volkov,30,,normal,RSSSF
-1952-0081,Dynamo Saint Petersburg,Vasiliy Fomin,,,normal,RSSSF
-1952-0082,MVO Moscow,Valentin Nikolayev,,,normal,RSSSF
-1952-0082,Dinamo Tbilisi,Avtandil Gogoberidze,5,,normal,RSSSF
-1952-0083,Dynamo Moscow,Vladimir Ilyin,68,,normal,RSSSF
-1952-0083,Dynamo Moscow,Vladimir Savdunin,72,,normal,RSSSF
-1952-0083,Zenit Saint Petersburg,Ivan Komarov,9,,normal,RSSSF
-1952-0084,Lokomotiv Moscow,Nikolai Chesnokov,,,normal,RSSSF
-1952-0084,Lokomotiv Moscow,Boris Pirogov,,,normal,RSSSF
-1952-0085,Zenit Saint Petersburg,Vladimir Vinogradov,,,normal,RSSSF
-1952-0085,Zenit Saint Petersburg,Vasiliy Yeremeyev,,,normal,RSSSF
-1952-0085,Zenit Saint Petersburg,Alexandr Ivanov,,,normal,RSSSF
-1952-0085,Zenit Saint Petersburg,Pavel Mimrik,,,contra,RSSSF
-1952-0086,Dynamo Moscow,Vladimir Ilyin,8,,normal,RSSSF
-1952-0086,Dynamo Moscow,Alexandr Tenyagin,80,,normal,RSSSF
-1952-0086,Dinamo Tbilisi,Avtandil Gogoberidze,53,,normal,RSSSF
-1952-0086,Dinamo Tbilisi,Konstantin Gagnidze,85,,normal,RSSSF
-1952-0087,Spartak Moscow,Alexandr Rystsov,,,normal,RSSSF
-1952-0087,VVS Moscow,Vasiliy Volkov,,,normal,RSSSF
-1952-0087,VVS Moscow,Vsevolod Bobrov,,,normal,RSSSF
-1952-0088,Lokomotiv Moscow,Boris Lagutin,40,,normal,RSSSF
-1952-0088,Lokomotiv Moscow,Vasiliy Panfilov,42,,normal,RSSSF
-1952-0088,Lokomotiv Moscow,Vasiliy Panfilov,,,normal,RSSSF
-1952-0089,Daugava Riga,Bruno Praulins,5,,normal,RSSSF
-1952-0089,Daugava Riga,Pyotr Katrovskiy,,,normal,RSSSF
-1952-0090,Dinamo Tbilisi,Yuriy Vardimiadi,4,,normal,RSSSF
-1952-0091,Dynamo Moscow,Vladimir Shabrov,10,,normal,RSSSF
-1952-0091,Dynamo Moscow,Vladimir Ilyin,11,,normal,RSSSF
-1952-0091,Dynamo Moscow,Vladimir Ilyin,68,,normal,RSSSF
-1952-0091,Dynamo Moscow,Yevgeniy Baikov,78,,normal,RSSSF
-1952-0091,Dynamo Moscow,Yevgeniy Baikov,86,,normal,RSSSF
-1953-0002,Dynamo Kyiv,Viktor Belkov,20,,normal,RSSSF
-1953-0003,Dynamo Moscow,Vladimir Savdunin,36,,normal,RSSSF
-1953-0003,Dynamo Moscow,Alexandr Tenyagin,77,,normal,RSSSF
-1953-0004,Žalgiris,Stepas Petraitis,14,,penalti,RSSSF
-1953-0004,Žalgiris,Romualdas Lutkevicius,20,,normal,RSSSF
-1953-0004,Žalgiris,Agustin Gomez,41,,contra,RSSSF
-1953-0004,Torpedo Moscow,Pavel Solomatin,53,,normal,RSSSF
-1953-0005,Lokomotiv Moscow,Ivan Larin,8,,normal,RSSSF
-1953-0005,Lokomotiv Moscow,Mikhail Didevich,26,,normal,RSSSF
-1953-0005,Dynamo Saint Petersburg,Gennadiy Zabelin,68,,contra,RSSSF
-1953-0006,Dinamo Tbilisi,Avtandil Gogoberidze,68,,penalti,RSSSF
-1953-0006,Dinamo Tbilisi,Avtandil Gogoberidze,82,,penalti,RSSSF
-1953-0006,Dinamo Tbilisi,Zaur Kaloyev,75,,normal,RSSSF
-1953-0006,Zenit Saint Petersburg,Alexandr Ivanov,32,,normal,RSSSF
-1953-0007,Dynamo Kyiv,Pavel Vinkovatov,82,,normal,RSSSF
-1953-0009,Lokomotyv Kharkiv,Georgiy Borzenko,4,,normal,RSSSF
-1953-0009,Lokomotyv Kharkiv,Ivan Zherebkin,75,,normal,RSSSF
-1953-0011,Dinamo Tbilisi,Avtandil Gogoberidze,20,,normal,RSSSF
-1953-0011,Dinamo Tbilisi,Avtandil Gogoberidze,50,,penalti,RSSSF
-1953-0012,Zenit Saint Petersburg,Alexandr Ivanov,43,,normal,RSSSF
-1953-0013,Torpedo Moscow,Vitaliy Vatskevich,,,normal,RSSSF
-1953-0013,Spartak Moscow,Viktor Terentyev,26,,normal,RSSSF
-1953-0014,Dynamo Moscow,Alexandr Tenyagin,24,,normal,RSSSF
-1953-0014,Dynamo Moscow,Konstantin Beskov,42,,normal,RSSSF
-1953-0014,Dynamo Moscow,Konstantin Beskov,63,,penalti,RSSSF
-1953-0014,Lokomotiv Moscow,Yuriy Korotkov,83,,normal,RSSSF
-1953-0018,Lokomotiv Moscow,Boris Pirogov,,,normal,RSSSF
-1953-0018,Lokomotiv Moscow,Yuriy Korotkov,,,normal,RSSSF
-1953-0018,Lokomotiv Moscow,Boris Lagutin,,,normal,RSSSF
-1953-0018,Lokomotiv Moscow,Alexandr Yeroshin,,,contra,RSSSF
-1953-0018,Lokomotyv Kharkiv,Georgiy Borzenko,,,normal,RSSSF
-1953-0020,Torpedo Moscow,Pavel Solomatin,35,,normal,RSSSF
-1953-0020,Torpedo Moscow,Vitaliy Vatskevich,38,,normal,RSSSF
-1953-0020,Torpedo Moscow,Ivan Gorovoi,52,,normal,RSSSF
-1953-0020,Dynamo Kyiv,Vladimir Bogdanovich,12,,normal,RSSSF
-1953-0020,Dynamo Kyiv,Andrei Zazroyev,64,,penalti,RSSSF
-1953-0021,Lokomotiv Moscow,Igor Petrov,23,,normal,RSSSF
-1953-0021,Lokomotiv Moscow,Igor Petrov,28,,normal,RSSSF
-1953-0021,Lokomotiv Moscow,Igor Petrov,71,,normal,RSSSF
-1953-0021,Lokomotiv Moscow,Yuriy Korotkov,44,,normal,RSSSF
-1953-0021,Dinamo Tbilisi,Avtandil Gogoberidze,77,,normal,RSSSF
-1953-0021,Dinamo Tbilisi,Konstantin Gagnidze,90,,normal,RSSSF
-1953-0022,Krylia Sovetov Samara,Fyodor Novikov,46,,normal,RSSSF
-1953-0023,Torpedo Moscow,Vitaliy Vatskevich,35,,normal,RSSSF
-1953-0023,Torpedo Moscow,Yuriy Chaiko,,,normal,RSSSF
-1953-0024,Dynamo Moscow,Vladimir Ilyin,13,,normal,RSSSF
-1953-0024,Dynamo Moscow,Vladimir Ilyin,85,,normal,RSSSF
-1953-0024,Spartak Moscow,Nikita Simonyan,40,,penalti,RSSSF
-1953-0024,Spartak Moscow,Nikita Simonyan,73,,normal,RSSSF
-1953-0025,Zenit Saint Petersburg,Nikolai Smirnov,30,,normal,RSSSF
-1953-0027,Torpedo Moscow,Vitaliy Vatskevich,5,,normal,RSSSF
-1953-0027,Torpedo Moscow,Vitaliy Vatskevich,28,,normal,RSSSF
-1953-0028,Spartak Moscow,Alexei Paramonov,16,,normal,RSSSF
-1953-0028,Spartak Moscow,Boris Tatushin,53,,normal,RSSSF
-1953-0028,Spartak Moscow,Igor Netto,56,,normal,RSSSF
-1953-0028,Dynamo Kyiv,Mikhail Koman,75,,normal,RSSSF
-1953-0029,Zenit Saint Petersburg,Alexandr Ivanov,67,,normal,RSSSF
-1953-0030,Dynamo Moscow,Sergei Salnikov,31,,penalti,RSSSF
-1953-0030,Dynamo Moscow,Vladimir Savdunin,87,,normal,RSSSF
-1953-0030,Dinamo Tbilisi,Nikolai Todria,51,,normal,RSSSF
-1953-0030,Dinamo Tbilisi,Konstantin Gagnidze,77,,normal,RSSSF
-1953-0031,Dynamo Saint Petersburg,Alexandr Dontsov,72,,normal,RSSSF
-1953-0031,Torpedo Moscow,Yuriy Chaiko,13,,normal,RSSSF
-1953-0031,Torpedo Moscow,Ivan Gorovoi,15,,normal,RSSSF
-1953-0032,Krylia Sovetov Samara,Alexandr Gulevskiy,78,,normal,RSSSF
-1953-0032,Krylia Sovetov Samara,Grigoriy Gornostayev,88,,normal,RSSSF
-1953-0033,Spartak Moscow,Nikolai Parshin,,,normal,RSSSF
-1953-0033,Spartak Moscow,Nikolai Parshin,,,normal,RSSSF
-1953-0033,Spartak Moscow,Nikolai Parshin,,,normal,RSSSF
-1953-0033,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
-1953-0033,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
-1953-0033,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
-1953-0033,Spartak Moscow,Boris Tatushin,,,normal,RSSSF
-1953-0034,Zenit Saint Petersburg,Pyotr Katrovskiy,60,,normal,RSSSF
-1953-0035,Dinamo Tbilisi,Avtandil Gogoberidze,77,,normal,RSSSF
-1953-0036,Zenit Saint Petersburg,Friedrich Maryutin,36,,normal,RSSSF
-1953-0036,Zenit Saint Petersburg,Vladimir Sorokin,77,,normal,RSSSF
-1953-0037,Lokomotiv Moscow,Mikhail Mukhortov,62,,normal,RSSSF
-1953-0038,Krylia Sovetov Samara,Alexandr Gulevskiy,18,,normal,RSSSF
-1953-0039,Dynamo Kyiv,Vladimir Bogdanovich,54,,normal,RSSSF
-1953-0039,Dynamo Kyiv,Mikhail Koman,70,,normal,RSSSF
-1953-0039,Dynamo Kyiv,Andrei Zazroyev,71,,normal,RSSSF
-1953-0039,Dynamo Saint Petersburg,Saveliy Safronov,7,,normal,RSSSF
-1953-0039,Dynamo Saint Petersburg,Vladimir Tsvetkov,16,,normal,RSSSF
-1953-0039,Dynamo Saint Petersburg,Vladimir Rudnev,52,,normal,RSSSF
-1953-0040,Lokomotyv Kharkiv,Georgiy Borzenko,13,,normal,RSSSF
-1953-0041,Krylia Sovetov Samara,Viktor Voroshilov,88,,normal,RSSSF
-1953-0041,Dinamo Tbilisi,Zaur Kaloyev,8,,normal,RSSSF
-1953-0041,Dinamo Tbilisi,Nukuri Sikharulidze,31,,normal,RSSSF
-1953-0042,Torpedo Moscow,Zoltan Brenyo,35,,normal,RSSSF
-1953-0042,Torpedo Moscow,Vitaliy Vatskevich,55,,normal,RSSSF
-1953-0042,Torpedo Moscow,Vitaliy Vatskevich,82,,normal,RSSSF
-1953-0042,Dynamo Moscow,Sergei Salnikov,7,,normal,RSSSF
-1953-0042,Dynamo Moscow,Sergei Salnikov,66,,normal,RSSSF
-1953-0042,Dynamo Moscow,Vladimir Savdunin,14,,normal,RSSSF
-1953-0042,Dynamo Moscow,Vladimir Savdunin,86,,normal,RSSSF
-1953-0042,Dynamo Moscow,Boris Khrenov,20,,contra,RSSSF
-1953-0042,Dynamo Moscow,Vladimir Ilyin,40,,normal,RSSSF
-1953-0042,Dynamo Moscow,Vladimir Ilyin,58,,normal,RSSSF
-1953-0042,Dynamo Moscow,Sergei Korshunov,69,,normal,RSSSF
-1953-0043,Lokomotyv Kharkiv,Alexei Azarov,31,,normal,RSSSF
-1953-0043,Dynamo Kyiv,Andrei Zazroyev,37,,normal,RSSSF
-1953-0044,Spartak Moscow,Alexei Paramonov,44,,normal,RSSSF
-1953-0044,Spartak Moscow,Valentin Yemyshev,65,,normal,RSSSF
-1953-0044,Spartak Moscow,Nikita Simonyan,,,penalti,RSSSF
-1953-0045,Žalgiris,Stepas Petraitis,23,,normal,RSSSF
-1953-0045,Dynamo Saint Petersburg,Alexei Kolobov,12,,normal,RSSSF
-1953-0045,Dynamo Saint Petersburg,Alexei Kolobov,45,,normal,RSSSF
-1953-0045,Dynamo Saint Petersburg,Vladimir Solovyov,,,normal,RSSSF
-1953-0046,Dinamo Tbilisi,Nukuri Sikharulidze,22,,normal,RSSSF
-1953-0046,Dinamo Tbilisi,Vladimir Eloshvili,39,,normal,RSSSF
-1953-0046,Dinamo Tbilisi,Yuriy Vardimiadi,47,,normal,RSSSF
-1953-0046,Dinamo Tbilisi,Zaur Kaloyev,88,,normal,RSSSF
-1953-0047,Krylia Sovetov Samara,Mikhail Koman,47,,contra,RSSSF
-1953-0048,Dynamo Saint Petersburg,Vladimir Tsvetkov,32,,normal,RSSSF
-1953-0048,Dynamo Moscow,Sergei Korshunov,71,,normal,RSSSF
-1953-0048,Dynamo Moscow,Sergei Salnikov,74,,normal,RSSSF
-1953-0048,Dynamo Moscow,Vladimir Savdunin,80,,normal,RSSSF
-1953-0049,Lokomotiv Moscow,Mikhail Mukhortov,28,,normal,RSSSF
-1953-0049,Lokomotiv Moscow,Yevgeniy Goryanskiy,80,,normal,RSSSF
-1953-0049,Lokomotiv Moscow,Ivan Larin,85,,normal,RSSSF
-1953-0049,Spartak Moscow,Nikita Simonyan,15,,normal,RSSSF
-1953-0049,Spartak Moscow,Nikita Simonyan,83,,normal,RSSSF
-1953-0049,Spartak Moscow,Boris Tatushin,59,,normal,RSSSF
-1953-0050,Lokomotyv Kharkiv,Sergei Chizhov,19,,normal,RSSSF
-1953-0050,Lokomotyv Kharkiv,Sergei Chizhov,27,,normal,RSSSF
-1953-0051,Dinamo Tbilisi,Konstantin Gagnidze,66,,normal,RSSSF
-1953-0051,Dinamo Tbilisi,Zaur Kaloyev,73,,normal,RSSSF
-1953-0051,Žalgiris,Voldemar Rilis,52,,normal,RSSSF
-1953-0052,Lokomotiv Moscow,Yuriy Korotkov,75,,normal,RSSSF
-1953-0053,Dynamo Saint Petersburg,Georgiy Grammatikopulo,12,,normal,RSSSF
-1953-0053,Spartak Moscow,Nikita Simonyan,19,,normal,RSSSF
-1953-0053,Spartak Moscow,Nikita Simonyan,37,,normal,RSSSF
-1953-0053,Spartak Moscow,Boris Tatushin,56,,normal,RSSSF
-1953-0054,Lokomotyv Kharkiv,Georgiy Borzenko,17,,normal,RSSSF
-1953-0054,Lokomotyv Kharkiv,Georgiy Borzenko,54,,normal,RSSSF
-1953-0054,Lokomotyv Kharkiv,Sergei Chizhov,27,,normal,RSSSF
-1953-0054,Lokomotyv Kharkiv,Vitaliy Zub,56,,normal,RSSSF
-1953-0054,Lokomotyv Kharkiv,Alexei Azarov,58,,normal,RSSSF
-1953-0054,Krylia Sovetov Samara,Viktor Voroshilov,49,,normal,RSSSF
-1953-0054,Krylia Sovetov Samara,Viktor Voroshilov,72,,penalti,RSSSF
-1953-0055,Torpedo Moscow,Sergei Severov,,,contra,RSSSF
-1953-0055,Torpedo Moscow,Zoltan Brenyo,,,normal,RSSSF
-1953-0055,Zenit Saint Petersburg,Vladimir Dobrikov,,,normal,RSSSF
-1953-0057,Spartak Moscow,Nikolai Dementyev,10,,normal,RSSSF
-1953-0057,Spartak Moscow,Anatoliy M.Ilyin,26,,normal,RSSSF
-1953-0057,Spartak Moscow,Nikita Simonyan,30,,normal,RSSSF
-1953-0057,Spartak Moscow,Alexei Paramonov,63,,normal,RSSSF
-1953-0057,Dinamo Tbilisi,Zaur Kaloyev,45,,normal,RSSSF
-1953-0058,Zenit Saint Petersburg,Pyotr Katrovskiy,19,,normal,RSSSF
-1953-0058,Zenit Saint Petersburg,Friedrich Maryutin,27,,normal,RSSSF
-1953-0058,Dynamo Kyiv,Andrei Zazroyev,58,,normal,RSSSF
-1953-0060,Torpedo Moscow,Vitaliy Vatskevich,,,normal,RSSSF
-1953-0060,Torpedo Moscow,Boris Safronov,,,normal,RSSSF
-1953-0061,Zenit Saint Petersburg,Yuriy Volodin,42,,normal,RSSSF
-1953-0061,Zenit Saint Petersburg,Pyotr Katrovskiy,83,,normal,RSSSF
-1953-0061,Dinamo Tbilisi,Nukuri Sikharulidze,25,,normal,RSSSF
-1953-0062,Dynamo Saint Petersburg,Alexandr Tenyagin,73,,normal,RSSSF
-1953-0062,Dynamo Saint Petersburg,Georgiy Grammatikopulo,80,,normal,RSSSF
-1953-0062,Lokomotyv Kharkiv,Georgiy Borzenko,25,,normal,RSSSF
-1953-0063,Lokomotiv Moscow,Yuriy Korotkov,5,,normal,RSSSF
-1953-0063,Lokomotiv Moscow,Viktor Rogov,,,normal,RSSSF
-1953-0064,Dynamo Moscow,Vladimir Ilyin,54,,normal,RSSSF
-1953-0064,Dynamo Moscow,Vladimir Ryzhkin,67,,normal,RSSSF
-1953-0065,Spartak Moscow,Alexei Paramonov,8,,normal,RSSSF
-1953-0065,Spartak Moscow,Alexei Paramonov,23,,normal,RSSSF
-1953-0065,Spartak Moscow,Boris Tatushin,60,,normal,RSSSF
-1953-0065,Spartak Moscow,Boris Tatushin,72,,normal,RSSSF
-1953-0065,Spartak Moscow,Boris Tatushin,81,,normal,RSSSF
-1953-0065,Spartak Moscow,Valentin Yemyshev,67,,normal,RSSSF
-1953-0065,Spartak Moscow,Nikita Simonyan,79,,penalti,RSSSF
-1953-0065,Torpedo Moscow,Yuriy Chaiko,21,,normal,RSSSF
-1953-0066,Zenit Saint Petersburg,Nikolai Samarin,76,,normal,RSSSF
-1953-0066,Dynamo Saint Petersburg,Gennadiy Bondarenko,25,,normal,RSSSF
-1953-0066,Dynamo Saint Petersburg,Gennadiy Bondarenko,66,,normal,RSSSF
-1953-0067,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
-1953-0067,Krylia Sovetov Samara,Fyodor Novikov,,,normal,RSSSF
-1953-0067,Krylia Sovetov Samara,Grigoriy Gornostayev,,,normal,RSSSF
-1953-0068,Dynamo Moscow,Vladimir Savdunin,16,,normal,RSSSF
-1953-0068,Dynamo Moscow,Vladimir Savdunin,68,,normal,RSSSF
-1953-0068,Dynamo Moscow,Ivan Larin,20,,contra,RSSSF
-1953-0069,Lokomotyv Kharkiv,Alexei Azarov,68,,normal,RSSSF
-1953-0069,Dinamo Tbilisi,Zaur Kaloyev,,,normal,RSSSF
-1953-0070,Dynamo Kyiv,Mikhail Koman,35,,normal,RSSSF
-1953-0070,Dynamo Kyiv,Mikhail Koman,84,,normal,RSSSF
-1953-0070,Dynamo Kyiv,Pavel Vinkovatov,53,,normal,RSSSF
-1953-0070,Torpedo Moscow,Yuriy Chaiko,72,,penalti,RSSSF
-1953-0071,Lokomotyv Kharkiv,Georgiy Borzenko,19,,normal,RSSSF
-1953-0072,Žalgiris,Iozas Maculis,36,,normal,RSSSF
-1953-0072,Dynamo Moscow,Alexei Vodyagin,75,,normal,RSSSF
-1953-0073,Krylia Sovetov Samara,Alexandr Gulevskiy,86,,normal,RSSSF
-1953-0073,Zenit Saint Petersburg,Pyotr Katrovskiy,39,,normal,RSSSF
-1953-0073,Zenit Saint Petersburg,Friedrich Maryutin,80,,normal,RSSSF
-1953-0075,Spartak Moscow,Valentin Yemyshev,17,,normal,RSSSF
-1953-0075,Lokomotiv Moscow,Yevgeniy Goryanskiy,40,,normal,RSSSF
-1953-0076,Dynamo Moscow,Sergei Salnikov,20,,normal,RSSSF
-1953-0076,Dynamo Moscow,Vladimir Ilyin,38,,normal,RSSSF
-1953-0077,Krylia Sovetov Samara,Viktor Brovkin,46,,normal,RSSSF
-1953-0077,Dynamo Saint Petersburg,Vladimir Tsvetkov,28,,normal,RSSSF
-1953-0077,Dynamo Saint Petersburg,Georgiy Grammatikopulo,,,normal,RSSSF
-1953-0077,Dynamo Saint Petersburg,Georgiy Grammatikopulo,,,normal,RSSSF
-1953-0078,Lokomotyv Kharkiv,Vitaliy Zub,71,,normal,RSSSF
-1953-0078,Lokomotyv Kharkiv,Georgiy Borzenko,78,,penalti,RSSSF
-1953-0079,Dinamo Tbilisi,Avtandil Gogoberidze,50,,normal,RSSSF
-1953-0079,Dinamo Tbilisi,Avtandil Chkuaseli,74,,normal,RSSSF
-1953-0079,Dinamo Tbilisi,Nukuri Sikharulidze,86,,normal,RSSSF
-1953-0080,Zenit Saint Petersburg,Pyotr Katrovskiy,5,,normal,RSSSF
-1953-0080,Zenit Saint Petersburg,Yuriy Volodin,25,,normal,RSSSF
-1953-0080,Zenit Saint Petersburg,Yuriy Volodin,27,,normal,RSSSF
-1953-0080,Zenit Saint Petersburg,Yuriy Volodin,29,,normal,RSSSF
-1953-0080,Zenit Saint Petersburg,Yuriy Voinov,35,,normal,RSSSF
-1953-0080,Lokomotyv Kharkiv,Vitaliy Zub,19,,normal,RSSSF
-1953-0080,Lokomotyv Kharkiv,Alexei Azarov,80,,normal,RSSSF
-1953-0081,Spartak Moscow,Vsevolod Bobrov,50,,normal,RSSSF
-1953-0081,Spartak Moscow,Vsevolod Bobrov,84,,normal,RSSSF
-1953-0082,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
-1953-0082,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
-1953-0082,Dinamo Tbilisi,Konstantin Gagnidze,,,normal,RSSSF
-1953-0082,Dinamo Tbilisi,Zaur Kaloyev,,,normal,RSSSF
-1953-0082,Dinamo Tbilisi,Revaz Makharadze,,,normal,RSSSF
-1953-0083,Zenit Saint Petersburg,Pyotr Katrovskiy,,,normal,RSSSF
-1953-0083,Zenit Saint Petersburg,Pyotr Katrovskiy,,,normal,RSSSF
-1953-0083,Zenit Saint Petersburg,Pyotr Katrovskiy,,,normal,RSSSF
-1953-0083,Zenit Saint Petersburg,Alexandr Ivanov,,,normal,RSSSF
-1953-0084,Torpedo Moscow,Viktor Fyodorov,,,normal,RSSSF
-1953-0084,Torpedo Moscow,Viktor Fyodorov,,,normal,RSSSF
-1953-0084,Torpedo Moscow,Viktor Fyodorov,,,normal,RSSSF
-1953-0084,Torpedo Moscow,Vitaliy Vatskevich,,,penalti,RSSSF
-1953-0084,Torpedo Moscow,Valentin Ivanov,,,normal,RSSSF
-1953-0084,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
-1953-0085,Dynamo Kyiv,Mikhail Koman,10,,normal,RSSSF
-1953-0085,Dynamo Kyiv,Andrei Zazroyev,55,,normal,RSSSF
-1953-0085,Dynamo Kyiv,Mikhail Mikhalina,78,,normal,RSSSF
-1953-0086,Dinamo Tbilisi,Alexandr Kotrikadze,33,,normal,RSSSF
-1953-0086,Dinamo Tbilisi,Avtandil Gogoberidze,48,,normal,RSSSF
-1953-0086,Dinamo Tbilisi,Avtandil Chkuaseli,74,,normal,RSSSF
-1953-0086,Dynamo Moscow,Vladimir Ryzhkin,59,,normal,RSSSF
-1953-0086,Dynamo Moscow,Konstantin Beskov,76,,penalti,RSSSF
-1953-0087,Žalgiris,Raimondas Beinoravicus,88,,normal,RSSSF
-1953-0087,Spartak Moscow,Aleksandras Maculis,9,,contra,RSSSF
-1953-0087,Spartak Moscow,Pranas Lutkevicius,18,,contra,RSSSF
-1953-0087,Spartak Moscow,Vsevolod Bobrov,48,,normal,RSSSF
-1953-0087,Spartak Moscow,Valentin Yemyshev,86,,normal,RSSSF
-1953-0088,Lokomotiv Moscow,Alexandr Skorokhov,75,,contra,RSSSF
-1953-0088,Krylia Sovetov Samara,Alexandr Gulevskiy,89,,normal,RSSSF
-1953-0089,Torpedo Moscow,Yevgeniy Malov,60,,normal,RSSSF
-1953-0089,Torpedo Moscow,Vitaliy Vatskevich,80,,normal,RSSSF
-1953-0090,Dynamo Kyiv,Andrei Zazroyev,25,,normal,RSSSF
-1953-0090,Žalgiris,Martinas Dauksa,32,,normal,RSSSF
-1953-0091,Spartak Moscow,Nikolai Dementyev,,,normal,RSSSF
-1953-0091,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
-1953-0091,Spartak Moscow,Valentin Yemyshev,,,normal,RSSSF
-1953-0092,Dynamo Moscow,Sergei Korshunov,40,,normal,RSSSF
-1953-0092,Dynamo Moscow,Sergei Korshunov,70,,normal,RSSSF
-1953-0093,Dinamo Tbilisi,Avtandil Gogoberidze,2,,penalti,RSSSF
-1953-0093,Dinamo Tbilisi,Alexandr Kotrikadze,35,,normal,RSSSF
-1953-0093,Krylia Sovetov Samara,Alexandr Gulevskiy,60,,normal,RSSSF
-1953-0094,Torpedo Moscow,Valentin Ivanov,26,,normal,RSSSF
-1953-0094,Torpedo Moscow,Viktor Fyodorov,50,,normal,RSSSF
-1953-0094,Dynamo Saint Petersburg,Georgiy Grammatikopulo,15,,normal,RSSSF
-1953-0095,Dinamo Tbilisi,Avtandil Chkuaseli,30,,normal,RSSSF
-1953-0095,Dinamo Tbilisi,Avtandil Gogoberidze,40,,normal,RSSSF
-1953-0095,Dinamo Tbilisi,Konstantin Gagnidze,72,,normal,RSSSF
-1953-0097,Žalgiris,Vitautas Saunoris,34,,normal,RSSSF
-1953-0098,Krylia Sovetov Samara,Alexandr Gulevskiy,34,,normal,RSSSF
-1953-0098,Krylia Sovetov Samara,Viktor Voroshilov,43,,penalti,RSSSF
-1953-0098,Krylia Sovetov Samara,Viktor Voroshilov,70,,penalti,RSSSF
-1953-0098,Krylia Sovetov Samara,Fyodor Novikov,62,,normal,RSSSF
-1953-0098,Krylia Sovetov Samara,Nikolai Zaitsev,84,,normal,RSSSF
-1953-0099,Lokomotiv Moscow,Boris Lagutin,50,,normal,RSSSF
-1953-0099,Dynamo Kyiv,Viktor Fomin,45,,normal,RSSSF
-1953-0099,Dynamo Kyiv,Mikhail Koman,62,,normal,RSSSF
-1953-0100,Spartak Moscow,Boris Tatushin,35,,normal,RSSSF
-1953-0100,Dynamo Moscow,Sergei Salnikov,4,,normal,RSSSF
-1953-0101,Dynamo Kyiv,Mikhail Koman,71,,normal,RSSSF
-1953-0102,Žalgiris,Zenonas Ganusauskas,7,,normal,RSSSF
-1953-0102,Dinamo Tbilisi,Avtandil Gogoberidze,24,,normal,RSSSF
-1953-0103,Spartak Moscow,Nikolai Parshin,60,,normal,RSSSF
-1953-0103,Spartak Moscow,Anatoliy M.Ilyin,,,normal,RSSSF
-1953-0104,Dynamo Moscow,Konstantin Beskov,12,,normal,RSSSF
-1953-0104,Krylia Sovetov Samara,Boris Zapryagayev,41,,normal,RSSSF
-1953-0105,Dynamo Saint Petersburg,Gennadiy Bondarenko,8,,normal,RSSSF
-1953-0106,Torpedo Moscow,Valentin Ivanov,25,,normal,RSSSF
-1953-0106,Torpedo Moscow,Yuriy Zolotov,33,,normal,RSSSF
-1953-0106,Torpedo Moscow,Vyacheslav Solovyov,,,normal,RSSSF
-1953-0106,Torpedo Moscow,Yevgeniy Malov,,,normal,RSSSF
-1953-0106,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
-1953-0107,Zenit Saint Petersburg,Yuriy Volodin,13,,normal,RSSSF
-1953-0108,Torpedo Moscow,Yevgeniy Malov,88,,normal,RSSSF
-1953-0109,Spartak Moscow,Nikita Simonyan,40,,normal,RSSSF
-1953-0110,Dynamo Saint Petersburg,Alexandr Dontsov,60,,normal,RSSSF
-1953-0110,Dynamo Kyiv,Pavel Vinkovatov,3,,normal,RSSSF
+1952-0022,Shakhtar Donetsk,Viktor Fomin,63,,penalti,RSSSF
+1952-0022,Daugava Riga,Voldemars Sudmalis,,,normal,RSSSF
+1952-0023,Spartak Moscow,Nikita Simonyan,15,,normal,RSSSF
+1952-0023,Spartak Moscow,Nikita Simonyan,31,,normal,RSSSF
+1952-0023,Spartak Moscow,Nikita Simonyan,62,,normal,RSSSF
+1952-0024,Torpedo Moscow,Vladimir Nechayev,54,,normal,RSSSF
+1952-0024,Torpedo Moscow,Yuriy Zolotov,59,,normal,RSSSF
+1952-0024,Dynamo Kyiv,Andrei Zazroyev,10,,normal,RSSSF
+1952-0024,Dynamo Kyiv,Viktor Zhuravlyov,84,,normal,RSSSF
+1952-0025,Krylia Sovetov Samara,Vasiliy Vasilyev,18,,normal,RSSSF
+1952-0025,Krylia Sovetov Samara,Viktor Voroshilov,50,,normal,RSSSF
+1952-0025,Krylia Sovetov Samara,Nikolai Zaitsev,71,,normal,RSSSF
+1952-0025,Krylia Sovetov Samara,Viktor Karpov,90,,normal,RSSSF
+1952-0025,Zenit Saint Petersburg,Nikolai Smirnov,63,,normal,RSSSF
+1952-0028,Daugava Riga,Mechislav Selitskiy,,,normal,RSSSF
+1952-0028,MVO Moscow,Alexandr Shcherbakov,,,normal,RSSSF
+1952-0028,MVO Moscow,Anatoliy A.Ilyin,,,normal,RSSSF
+1952-0029,Dinamo Minsk,Viktor Vasilyev,,,normal,RSSSF
+1952-0029,Dinamo Minsk,Viktor Yurov,,,normal,RSSSF
+1952-0030,Dynamo Moscow,Yevgeniy Baikov,12,,normal,RSSSF
+1952-0030,VVS Moscow,Sergei Korshunov,23,,normal,RSSSF
+1952-0031,Spartak Moscow,Igor Netto,24,,normal,RSSSF
+1952-0031,Spartak Moscow,Nikita Simonyan,39,,normal,RSSSF
+1952-0031,Spartak Moscow,Viktor Belov,59,,penalti,RSSSF
+1952-0031,Spartak Moscow,Alexei Paramonov,70,,normal,RSSSF
+1952-0031,Dynamo Kyiv,Viktor Zhuravlyov,78,,normal,RSSSF
+1952-0032,Dinamo Tbilisi,Avtandil Gogoberidze,33,,normal,RSSSF
+1952-0034,Dynamo Moscow,Vladimir Ilyin,53,,normal,RSSSF
+1952-0034,Dynamo Moscow,Konstantin Beskov,75,,normal,RSSSF
+1952-0035,Zenit Saint Petersburg,Friedrich Maryutin,15,,normal,RSSSF
+1952-0035,Zenit Saint Petersburg,Nikolai Smirnov,42,,normal,RSSSF
+1952-0035,Dynamo Saint Petersburg,Vladimir Tsvetkov,42,,normal,RSSSF
+1952-0036,Shakhtar Donetsk,Viktor Fomin,9,,normal,RSSSF
+1952-0036,Shakhtar Donetsk,Leonid Savinov,53,,normal,RSSSF
+1952-0036,Shakhtar Donetsk,Valentin Sapronov,55,,normal,RSSSF
+1952-0036,Shakhtar Donetsk,Ivan Boboshko,,,normal,RSSSF
+1952-0036,MVO Moscow,Yuriy Fetiskin,,,normal,RSSSF
+1952-0036,MVO Moscow,Nikolai Yakovlev,,,normal,RSSSF
+1952-0036,MVO Moscow,Alexandr Shcherbakov,54,,normal,RSSSF
+1952-0038,Spartak Moscow,Alexei Paramonov,16,,normal,RSSSF
+1952-0038,Spartak Moscow,Alexei Paramonov,18,,normal,RSSSF
+1952-0038,Spartak Moscow,Nikolai Dementyev,,,normal,RSSSF
+1952-0038,Spartak Moscow,Anatoliy M.Ilyin,80,,normal,RSSSF
+1952-0039,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
+1952-0039,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
+1952-0039,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
+1952-0039,Dinamo Tbilisi,Yuriy Vardimiadi,,,normal,RSSSF
+1952-0039,Dinamo Minsk,Viktor Vasilyev,,,normal,RSSSF
+1952-0040,Lokomotiv Moscow,Nikolai Alekseyev,75,,normal,RSSSF
+1952-0040,Zenit Saint Petersburg,Vasiliy Yeremeyev,1,,normal,RSSSF
+1952-0040,Zenit Saint Petersburg,Yuriy Voinov,77,,normal,RSSSF
+1952-0041,MVO Moscow,Anatoliy Akimov,25,,normal,RSSSF
+1952-0042,Spartak Moscow,Nikita Simonyan,31,,normal,RSSSF
+1952-0042,Spartak Moscow,Oleg Timakov,90,,normal,RSSSF
+1952-0042,Daugava Riga,Yuriy Sedov,40,,contra,RSSSF
+1952-0043,Dynamo Kyiv,Viktor Zhuravlyov,2,,normal,RSSSF
+1952-0044,Dinamo Tbilisi,Revaz Makharadze,,,penalti,RSSSF
+1952-0044,Shakhtar Donetsk,Viktor Fomin,2,,normal,RSSSF
+1952-0045,Torpedo Moscow,Vladimir Gabichvadze,,,penalti,RSSSF
+1952-0046,Dynamo Saint Petersburg,Pyotr Dementyev,8,,normal,RSSSF
+1952-0048,Krylia Sovetov Samara,Fyodor Novikov,,,normal,RSSSF
+1952-0048,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
+1952-0048,Dinamo Tbilisi,Avtandil Chkuaseli,,,normal,RSSSF
+1952-0048,Dinamo Tbilisi,Mikhail Jojua,,,normal,RSSSF
+1952-0048,Dinamo Tbilisi,Revaz Makharadze,,,normal,RSSSF
+1952-0049,MVO Moscow,Yuriy Fetiskin,31,,normal,RSSSF
+1952-0049,Zenit Saint Petersburg,Alexandr Ivanov,21,,normal,RSSSF
+1952-0050,Spartak Moscow,Valentin Yemyshev,58,,normal,RSSSF
+1952-0050,Spartak Moscow,Alexei Paramonov,75,,normal,RSSSF
+1952-0050,Spartak Moscow,Alexei Paramonov,86,,normal,RSSSF
+1952-0050,Shakhtar Donetsk,Alexandr Ponomaryov,52,,normal,RSSSF
+1952-0050,Shakhtar Donetsk,Viktor Fomin,89,,penalti,RSSSF
+1952-0051,VVS Moscow,Sergei Korshunov,,,penalti,RSSSF
+1952-0051,Dinamo Minsk,Ivan Mozer,,,normal,RSSSF
+1952-0052,Dynamo Moscow,Sergei Solovyov,2,,normal,RSSSF
+1952-0052,Dynamo Moscow,Alexandr Tenyagin,35,,normal,RSSSF
+1952-0052,Daugava Riga,Mechislav Selitskiy,48,,normal,RSSSF
+1952-0054,Lokomotiv Moscow,Irakliy Kokhadze,,,normal,RSSSF
+1952-0054,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
+1952-0054,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
+1952-0054,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
+1952-0054,Krylia Sovetov Samara,Fyodor Novikov,,,normal,RSSSF
+1952-0055,Spartak Moscow,Nikolai Parshin,50,,normal,RSSSF
+1952-0055,Spartak Moscow,Alexei Paramonov,,,normal,RSSSF
+1952-0055,Spartak Moscow,Valentin Yemyshev,,,normal,RSSSF
+1952-0055,Spartak Moscow,Anatoliy M.Ilyin,89,,normal,RSSSF
+1952-0055,Zenit Saint Petersburg,Vladimir Vinogradov,12,,normal,RSSSF
+1952-0057,Dynamo Moscow,Vladimir Ilyin,63,,normal,RSSSF
+1952-0057,Dynamo Moscow,Yevgeniy Baikov,64,,normal,RSSSF
+1952-0057,Dynamo Moscow,Sergei Salnikov,68,,normal,RSSSF
+1952-0057,Dynamo Moscow,Sergei Solovyov,88,,normal,RSSSF
+1952-0057,MVO Moscow,Vladimir Kuleshov,37,,normal,RSSSF
+1952-0059,Zenit Saint Petersburg,Vasiliy Yeremeyev,,,normal,RSSSF
+1952-0059,Dinamo Tbilisi,Revaz Makharadze,,,normal,RSSSF
+1952-0059,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
+1952-0060,VVS Moscow,Vsevolod Bobrov,,,normal,RSSSF
+1952-0060,Krylia Sovetov Samara,Yevgeniy Rogov,42,,contra,RSSSF
+1952-0060,Krylia Sovetov Samara,Boris Smyslov,57,,normal,RSSSF
+1952-0061,Torpedo Moscow,Vladimir Gabichvadze,42,,normal,RSSSF
+1952-0061,Torpedo Moscow,Vladimir Gabichvadze,73,,normal,RSSSF
+1952-0062,Spartak Moscow,Alexei Paramonov,7,,normal,RSSSF
+1952-0063,Lokomotiv Moscow,Boris Pirogov,36,,normal,RSSSF
+1952-0063,Lokomotiv Moscow,Nikolai Chesnokov,41,,penalti,RSSSF
+1952-0063,Dinamo Tbilisi,Avtandil Chkuaseli,90,,normal,RSSSF
+1952-0064,Dynamo Moscow,Sergei Salnikov,5,,normal,RSSSF
+1952-0064,Dynamo Moscow,Sergei Salnikov,9,,normal,RSSSF
+1952-0064,Dynamo Moscow,Alexandr Tenyagin,77,,normal,RSSSF
+1952-0064,Dinamo Minsk,Viktor Yurov,61,,normal,RSSSF
+1952-0065,Zenit Saint Petersburg,Alexandr Ivanov,23,,normal,RSSSF
+1952-0065,Zenit Saint Petersburg,Alexandr Ivanov,34,,normal,RSSSF
+1952-0065,Zenit Saint Petersburg,Friedrich Maryutin,42,,normal,RSSSF
+1952-0065,Shakhtar Donetsk,Viktor Kolesnikov,5,,normal,RSSSF
+1952-0065,Shakhtar Donetsk,Alexandr Ponomaryov,33,,normal,RSSSF
+1952-0065,Shakhtar Donetsk,Alexandr Ponomaryov,43,,normal,RSSSF
+1952-0066,Spartak Moscow,Yuriy Sedov,83,,normal,RSSSF
+1952-0067,VVS Moscow,Sergei Korshunov,20,,penalti,RSSSF
+1952-0067,VVS Moscow,Anatoliy Isayev,74,,normal,RSSSF
+1952-0067,Dynamo Kyiv,Andrei Zazroyev,13,,penalti,RSSSF
+1952-0067,Dynamo Kyiv,Pavel Vinkovatov,63,,normal,RSSSF
+1952-0068,Lokomotiv Moscow,Igor Petrov,48,,normal,RSSSF
+1952-0068,Lokomotiv Moscow,Igor Petrov,,,normal,RSSSF
+1952-0069,Dinamo Tbilisi,Mikhail Potapov,13,,contra,RSSSF
+1952-0069,Dynamo Saint Petersburg,Alexei Kolobov,56,,normal,RSSSF
+1952-0070,Spartak Moscow,Alexei Paramonov,56,,normal,RSSSF
+1952-0070,MVO Moscow,Anatoliy A.Ilyin,84,,normal,RSSSF
+1952-0071,Zenit Saint Petersburg,Alexandr Ivanov,,,penalti,RSSSF
+1952-0072,Dynamo Moscow,Vladimir Ilyin,25,,normal,RSSSF
+1952-0072,Dynamo Moscow,Vladimir Ilyin,62,,normal,RSSSF
+1952-0072,Dynamo Moscow,Sergei Salnikov,79,,normal,RSSSF
+1952-0072,Shakhtar Donetsk,Alexandr Ponomaryov,70,,normal,RSSSF
+1952-0073,Dynamo Kyiv,Zoltan Sengetovskiy,70,,normal,RSSSF
+1952-0073,Dynamo Kyiv,Mikhail Mikhalina,75,,normal,RSSSF
+1952-0074,Torpedo Moscow,Vitaliy Vatskevich,75,,normal,RSSSF
+1952-0074,Krylia Sovetov Samara,Alexandr Gulevskiy,3,,normal,RSSSF
+1952-0075,MVO Moscow,Yuriy Fetiskin,,,normal,RSSSF
+1952-0075,MVO Moscow,Valentin Nikolayev,,,normal,RSSSF
+1952-0075,Dinamo Minsk,Vadim Radzishevskiy,,,normal,RSSSF
+1952-0076,Spartak Moscow,Valentin Yemyshev,20,,normal,RSSSF
+1952-0076,Spartak Moscow,Anatoliy M.Ilyin,80,,normal,RSSSF
+1952-0076,Dinamo Tbilisi,Avtandil Chkuaseli,12,,normal,RSSSF
+1952-0077,Lokomotiv Moscow,Vasiliy Panfilov,57,,penalti,RSSSF
+1952-0077,Lokomotiv Moscow,Boris Lagutin,,,normal,RSSSF
+1952-0077,VVS Moscow,Isai Abramashvili,12,,normal,RSSSF
+1952-0077,VVS Moscow,Sergei Korshunov,42,,normal,RSSSF
+1952-0077,VVS Moscow,Vasiliy Volkov,62,,normal,RSSSF
+1952-0078,Krylia Sovetov Samara,Yuriy Belousov,12,,normal,RSSSF
+1952-0079,Dynamo Saint Petersburg,Vasiliy Fomin,,,normal,RSSSF
+1952-0079,Shakhtar Donetsk,Leonid Savinov,2,,normal,RSSSF
+1952-0080,Zenit Saint Petersburg,Nikolai Smirnov,73,,normal,RSSSF
+1952-0082,Lokomotiv Moscow,Boris Lagutin,71,,penalti,RSSSF
+1952-0082,Lokomotiv Moscow,Igor Petrov,,,normal,RSSSF
+1952-0082,Lokomotiv Moscow,Igor Petrov,78,,normal,RSSSF
+1952-0083,Dynamo Kyiv,Andrei Zazroyev,28,,normal,RSSSF
+1952-0083,Dynamo Kyiv,Andrei Zazroyev,64,,normal,RSSSF
+1952-0083,Dynamo Kyiv,Pavel Vinkovatov,60,,normal,RSSSF
+1952-0084,VVS Moscow,Vasiliy Volkov,30,,normal,RSSSF
+1952-0084,Dynamo Saint Petersburg,Vasiliy Fomin,,,normal,RSSSF
+1952-0085,MVO Moscow,Valentin Nikolayev,,,normal,RSSSF
+1952-0085,Dinamo Tbilisi,Avtandil Gogoberidze,5,,normal,RSSSF
+1952-0086,Dynamo Moscow,Vladimir Ilyin,68,,normal,RSSSF
+1952-0086,Dynamo Moscow,Vladimir Savdunin,72,,normal,RSSSF
+1952-0086,Zenit Saint Petersburg,Ivan Komarov,9,,normal,RSSSF
+1952-0087,Lokomotiv Moscow,Nikolai Chesnokov,,,normal,RSSSF
+1952-0087,Lokomotiv Moscow,Boris Pirogov,,,normal,RSSSF
+1952-0088,Zenit Saint Petersburg,Vladimir Vinogradov,,,normal,RSSSF
+1952-0088,Zenit Saint Petersburg,Vasiliy Yeremeyev,,,normal,RSSSF
+1952-0088,Zenit Saint Petersburg,Alexandr Ivanov,,,normal,RSSSF
+1952-0088,Zenit Saint Petersburg,Pavel Mimrik,,,contra,RSSSF
+1952-0089,Dynamo Moscow,Vladimir Ilyin,8,,normal,RSSSF
+1952-0089,Dynamo Moscow,Alexandr Tenyagin,80,,normal,RSSSF
+1952-0089,Dinamo Tbilisi,Avtandil Gogoberidze,53,,normal,RSSSF
+1952-0089,Dinamo Tbilisi,Konstantin Gagnidze,85,,normal,RSSSF
+1952-0090,Spartak Moscow,Alexandr Rystsov,,,normal,RSSSF
+1952-0090,VVS Moscow,Vasiliy Volkov,,,normal,RSSSF
+1952-0090,VVS Moscow,Vsevolod Bobrov,,,normal,RSSSF
+1952-0091,Lokomotiv Moscow,Boris Lagutin,40,,normal,RSSSF
+1952-0091,Lokomotiv Moscow,Vasiliy Panfilov,42,,normal,RSSSF
+1952-0091,Lokomotiv Moscow,Vasiliy Panfilov,,,normal,RSSSF
+1952-0092,Daugava Riga,Bruno Praulins,5,,normal,RSSSF
+1952-0092,Daugava Riga,Pyotr Katrovskiy,,,normal,RSSSF
+1952-0093,Dinamo Tbilisi,Yuriy Vardimiadi,4,,normal,RSSSF
+1952-0094,Dynamo Moscow,Vladimir Shabrov,10,,normal,RSSSF
+1952-0094,Dynamo Moscow,Vladimir Ilyin,11,,normal,RSSSF
+1952-0094,Dynamo Moscow,Vladimir Ilyin,68,,normal,RSSSF
+1952-0094,Dynamo Moscow,Yevgeniy Baikov,78,,normal,RSSSF
+1952-0094,Dynamo Moscow,Yevgeniy Baikov,86,,normal,RSSSF
+1953-0003,Dynamo Kyiv,Viktor Belkov,20,,normal,RSSSF
+1953-0004,Dynamo Moscow,Vladimir Savdunin,36,,normal,RSSSF
+1953-0004,Dynamo Moscow,Alexandr Tenyagin,77,,normal,RSSSF
+1953-0005,Žalgiris,Stepas Petraitis,14,,penalti,RSSSF
+1953-0005,Žalgiris,Romualdas Lutkevicius,20,,normal,RSSSF
+1953-0005,Žalgiris,Agustin Gomez,41,,contra,RSSSF
+1953-0005,Torpedo Moscow,Pavel Solomatin,53,,normal,RSSSF
+1953-0006,Lokomotiv Moscow,Ivan Larin,8,,normal,RSSSF
+1953-0006,Lokomotiv Moscow,Mikhail Didevich,26,,normal,RSSSF
+1953-0006,Dynamo Saint Petersburg,Gennadiy Zabelin,68,,contra,RSSSF
+1953-0008,Dinamo Tbilisi,Avtandil Gogoberidze,68,,penalti,RSSSF
+1953-0008,Dinamo Tbilisi,Avtandil Gogoberidze,82,,penalti,RSSSF
+1953-0008,Dinamo Tbilisi,Zaur Kaloyev,75,,normal,RSSSF
+1953-0008,Zenit Saint Petersburg,Alexandr Ivanov,32,,normal,RSSSF
+1953-0009,Dynamo Kyiv,Pavel Vinkovatov,82,,normal,RSSSF
+1953-0011,Lokomotyv Kharkiv,Georgiy Borzenko,4,,normal,RSSSF
+1953-0011,Lokomotyv Kharkiv,Ivan Zherebkin,75,,normal,RSSSF
+1953-0013,Dinamo Tbilisi,Avtandil Gogoberidze,20,,normal,RSSSF
+1953-0013,Dinamo Tbilisi,Avtandil Gogoberidze,50,,penalti,RSSSF
+1953-0014,Zenit Saint Petersburg,Alexandr Ivanov,43,,normal,RSSSF
+1953-0015,Torpedo Moscow,Vitaliy Vatskevich,,,normal,RSSSF
+1953-0015,Spartak Moscow,Viktor Terentyev,26,,normal,RSSSF
+1953-0016,Dynamo Moscow,Alexandr Tenyagin,24,,normal,RSSSF
+1953-0016,Dynamo Moscow,Konstantin Beskov,42,,normal,RSSSF
+1953-0016,Dynamo Moscow,Konstantin Beskov,63,,penalti,RSSSF
+1953-0016,Lokomotiv Moscow,Yuriy Korotkov,83,,normal,RSSSF
+1953-0021,Lokomotiv Moscow,Boris Pirogov,,,normal,RSSSF
+1953-0021,Lokomotiv Moscow,Yuriy Korotkov,,,normal,RSSSF
+1953-0021,Lokomotiv Moscow,Boris Lagutin,,,normal,RSSSF
+1953-0021,Lokomotiv Moscow,Alexandr Yeroshin,,,contra,RSSSF
+1953-0021,Lokomotyv Kharkiv,Georgiy Borzenko,,,normal,RSSSF
+1953-0024,Torpedo Moscow,Pavel Solomatin,35,,normal,RSSSF
+1953-0024,Torpedo Moscow,Vitaliy Vatskevich,38,,normal,RSSSF
+1953-0024,Torpedo Moscow,Ivan Gorovoi,52,,normal,RSSSF
+1953-0024,Dynamo Kyiv,Vladimir Bogdanovich,12,,normal,RSSSF
+1953-0024,Dynamo Kyiv,Andrei Zazroyev,64,,penalti,RSSSF
+1953-0025,Lokomotiv Moscow,Igor Petrov,23,,normal,RSSSF
+1953-0025,Lokomotiv Moscow,Igor Petrov,28,,normal,RSSSF
+1953-0025,Lokomotiv Moscow,Igor Petrov,71,,normal,RSSSF
+1953-0025,Lokomotiv Moscow,Yuriy Korotkov,44,,normal,RSSSF
+1953-0025,Dinamo Tbilisi,Avtandil Gogoberidze,77,,normal,RSSSF
+1953-0025,Dinamo Tbilisi,Konstantin Gagnidze,90,,normal,RSSSF
+1953-0026,Krylia Sovetov Samara,Fyodor Novikov,46,,normal,RSSSF
+1953-0027,Torpedo Moscow,Vitaliy Vatskevich,35,,normal,RSSSF
+1953-0027,Torpedo Moscow,Yuriy Chaiko,,,normal,RSSSF
+1953-0028,Dynamo Moscow,Vladimir Ilyin,13,,normal,RSSSF
+1953-0028,Dynamo Moscow,Vladimir Ilyin,85,,normal,RSSSF
+1953-0028,Spartak Moscow,Nikita Simonyan,40,,penalti,RSSSF
+1953-0028,Spartak Moscow,Nikita Simonyan,73,,normal,RSSSF
+1953-0029,Zenit Saint Petersburg,Nikolai Smirnov,30,,normal,RSSSF
+1953-0032,Torpedo Moscow,Vitaliy Vatskevich,5,,normal,RSSSF
+1953-0032,Torpedo Moscow,Vitaliy Vatskevich,28,,normal,RSSSF
+1953-0034,Spartak Moscow,Alexei Paramonov,16,,normal,RSSSF
+1953-0034,Spartak Moscow,Boris Tatushin,53,,normal,RSSSF
+1953-0034,Spartak Moscow,Igor Netto,56,,normal,RSSSF
+1953-0034,Dynamo Kyiv,Mikhail Koman,75,,normal,RSSSF
+1953-0035,Zenit Saint Petersburg,Alexandr Ivanov,67,,normal,RSSSF
+1953-0036,Dynamo Moscow,Sergei Salnikov,31,,penalti,RSSSF
+1953-0036,Dynamo Moscow,Vladimir Savdunin,87,,normal,RSSSF
+1953-0036,Dinamo Tbilisi,Nikolai Todria,51,,normal,RSSSF
+1953-0036,Dinamo Tbilisi,Konstantin Gagnidze,77,,normal,RSSSF
+1953-0037,Dynamo Saint Petersburg,Alexandr Dontsov,72,,normal,RSSSF
+1953-0037,Torpedo Moscow,Yuriy Chaiko,13,,normal,RSSSF
+1953-0037,Torpedo Moscow,Ivan Gorovoi,15,,normal,RSSSF
+1953-0038,Krylia Sovetov Samara,Alexandr Gulevskiy,78,,normal,RSSSF
+1953-0038,Krylia Sovetov Samara,Grigoriy Gornostayev,88,,normal,RSSSF
+1953-0039,Spartak Moscow,Nikolai Parshin,,,normal,RSSSF
+1953-0039,Spartak Moscow,Nikolai Parshin,,,normal,RSSSF
+1953-0039,Spartak Moscow,Nikolai Parshin,,,normal,RSSSF
+1953-0039,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
+1953-0039,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
+1953-0039,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
+1953-0039,Spartak Moscow,Boris Tatushin,,,normal,RSSSF
+1953-0040,Zenit Saint Petersburg,Pyotr Katrovskiy,60,,normal,RSSSF
+1953-0041,Dinamo Tbilisi,Avtandil Gogoberidze,77,,normal,RSSSF
+1953-0042,Zenit Saint Petersburg,Friedrich Maryutin,36,,normal,RSSSF
+1953-0042,Zenit Saint Petersburg,Vladimir Sorokin,77,,normal,RSSSF
+1953-0043,Lokomotiv Moscow,Mikhail Mukhortov,62,,normal,RSSSF
+1953-0044,Krylia Sovetov Samara,Alexandr Gulevskiy,18,,normal,RSSSF
+1953-0045,Dynamo Kyiv,Vladimir Bogdanovich,54,,normal,RSSSF
+1953-0045,Dynamo Kyiv,Mikhail Koman,70,,normal,RSSSF
+1953-0045,Dynamo Kyiv,Andrei Zazroyev,71,,normal,RSSSF
+1953-0045,Dynamo Saint Petersburg,Saveliy Safronov,7,,normal,RSSSF
+1953-0045,Dynamo Saint Petersburg,Vladimir Tsvetkov,16,,normal,RSSSF
+1953-0045,Dynamo Saint Petersburg,Vladimir Rudnev,52,,normal,RSSSF
+1953-0046,Lokomotyv Kharkiv,Georgiy Borzenko,13,,normal,RSSSF
+1953-0047,Krylia Sovetov Samara,Viktor Voroshilov,88,,normal,RSSSF
+1953-0047,Dinamo Tbilisi,Zaur Kaloyev,8,,normal,RSSSF
+1953-0047,Dinamo Tbilisi,Nukuri Sikharulidze,31,,normal,RSSSF
+1953-0048,Torpedo Moscow,Zoltan Brenyo,35,,normal,RSSSF
+1953-0048,Torpedo Moscow,Vitaliy Vatskevich,55,,normal,RSSSF
+1953-0048,Torpedo Moscow,Vitaliy Vatskevich,82,,normal,RSSSF
+1953-0048,Dynamo Moscow,Sergei Salnikov,7,,normal,RSSSF
+1953-0048,Dynamo Moscow,Sergei Salnikov,66,,normal,RSSSF
+1953-0048,Dynamo Moscow,Vladimir Savdunin,14,,normal,RSSSF
+1953-0048,Dynamo Moscow,Vladimir Savdunin,86,,normal,RSSSF
+1953-0048,Dynamo Moscow,Boris Khrenov,20,,contra,RSSSF
+1953-0048,Dynamo Moscow,Vladimir Ilyin,40,,normal,RSSSF
+1953-0048,Dynamo Moscow,Vladimir Ilyin,58,,normal,RSSSF
+1953-0048,Dynamo Moscow,Sergei Korshunov,69,,normal,RSSSF
+1953-0049,Lokomotyv Kharkiv,Alexei Azarov,31,,normal,RSSSF
+1953-0049,Dynamo Kyiv,Andrei Zazroyev,37,,normal,RSSSF
+1953-0050,Spartak Moscow,Alexei Paramonov,44,,normal,RSSSF
+1953-0050,Spartak Moscow,Valentin Yemyshev,65,,normal,RSSSF
+1953-0050,Spartak Moscow,Nikita Simonyan,,,penalti,RSSSF
+1953-0051,Žalgiris,Stepas Petraitis,23,,normal,RSSSF
+1953-0051,Dynamo Saint Petersburg,Alexei Kolobov,12,,normal,RSSSF
+1953-0051,Dynamo Saint Petersburg,Alexei Kolobov,45,,normal,RSSSF
+1953-0051,Dynamo Saint Petersburg,Vladimir Solovyov,,,normal,RSSSF
+1953-0052,Dinamo Tbilisi,Nukuri Sikharulidze,22,,normal,RSSSF
+1953-0052,Dinamo Tbilisi,Vladimir Eloshvili,39,,normal,RSSSF
+1953-0052,Dinamo Tbilisi,Yuriy Vardimiadi,47,,normal,RSSSF
+1953-0052,Dinamo Tbilisi,Zaur Kaloyev,88,,normal,RSSSF
+1953-0053,Krylia Sovetov Samara,Mikhail Koman,47,,contra,RSSSF
+1953-0054,Dynamo Saint Petersburg,Vladimir Tsvetkov,32,,normal,RSSSF
+1953-0054,Dynamo Moscow,Sergei Korshunov,71,,normal,RSSSF
+1953-0054,Dynamo Moscow,Sergei Salnikov,74,,normal,RSSSF
+1953-0054,Dynamo Moscow,Vladimir Savdunin,80,,normal,RSSSF
+1953-0055,Lokomotiv Moscow,Mikhail Mukhortov,28,,normal,RSSSF
+1953-0055,Lokomotiv Moscow,Yevgeniy Goryanskiy,80,,normal,RSSSF
+1953-0055,Lokomotiv Moscow,Ivan Larin,85,,normal,RSSSF
+1953-0055,Spartak Moscow,Nikita Simonyan,15,,normal,RSSSF
+1953-0055,Spartak Moscow,Nikita Simonyan,83,,normal,RSSSF
+1953-0055,Spartak Moscow,Boris Tatushin,59,,normal,RSSSF
+1953-0056,Lokomotyv Kharkiv,Sergei Chizhov,19,,normal,RSSSF
+1953-0056,Lokomotyv Kharkiv,Sergei Chizhov,27,,normal,RSSSF
+1953-0057,Dinamo Tbilisi,Konstantin Gagnidze,66,,normal,RSSSF
+1953-0057,Dinamo Tbilisi,Zaur Kaloyev,73,,normal,RSSSF
+1953-0057,Žalgiris,Voldemar Rilis,52,,normal,RSSSF
+1953-0058,Lokomotiv Moscow,Yuriy Korotkov,75,,normal,RSSSF
+1953-0059,Dynamo Saint Petersburg,Georgiy Grammatikopulo,12,,normal,RSSSF
+1953-0059,Spartak Moscow,Nikita Simonyan,19,,normal,RSSSF
+1953-0059,Spartak Moscow,Nikita Simonyan,37,,normal,RSSSF
+1953-0059,Spartak Moscow,Boris Tatushin,56,,normal,RSSSF
+1953-0060,Lokomotyv Kharkiv,Georgiy Borzenko,17,,normal,RSSSF
+1953-0060,Lokomotyv Kharkiv,Georgiy Borzenko,54,,normal,RSSSF
+1953-0060,Lokomotyv Kharkiv,Sergei Chizhov,27,,normal,RSSSF
+1953-0060,Lokomotyv Kharkiv,Vitaliy Zub,56,,normal,RSSSF
+1953-0060,Lokomotyv Kharkiv,Alexei Azarov,58,,normal,RSSSF
+1953-0060,Krylia Sovetov Samara,Viktor Voroshilov,49,,normal,RSSSF
+1953-0060,Krylia Sovetov Samara,Viktor Voroshilov,72,,penalti,RSSSF
+1953-0061,Torpedo Moscow,Sergei Severov,,,contra,RSSSF
+1953-0061,Torpedo Moscow,Zoltan Brenyo,,,normal,RSSSF
+1953-0061,Zenit Saint Petersburg,Vladimir Dobrikov,,,normal,RSSSF
+1953-0063,Spartak Moscow,Nikolai Dementyev,10,,normal,RSSSF
+1953-0063,Spartak Moscow,Anatoliy M.Ilyin,26,,normal,RSSSF
+1953-0063,Spartak Moscow,Nikita Simonyan,30,,normal,RSSSF
+1953-0063,Spartak Moscow,Alexei Paramonov,63,,normal,RSSSF
+1953-0063,Dinamo Tbilisi,Zaur Kaloyev,45,,normal,RSSSF
+1953-0064,Zenit Saint Petersburg,Pyotr Katrovskiy,19,,normal,RSSSF
+1953-0064,Zenit Saint Petersburg,Friedrich Maryutin,27,,normal,RSSSF
+1953-0064,Dynamo Kyiv,Andrei Zazroyev,58,,normal,RSSSF
+1953-0066,Torpedo Moscow,Vitaliy Vatskevich,,,normal,RSSSF
+1953-0066,Torpedo Moscow,Boris Safronov,,,normal,RSSSF
+1953-0067,Zenit Saint Petersburg,Yuriy Volodin,42,,normal,RSSSF
+1953-0067,Zenit Saint Petersburg,Pyotr Katrovskiy,83,,normal,RSSSF
+1953-0067,Dinamo Tbilisi,Nukuri Sikharulidze,25,,normal,RSSSF
+1953-0068,Dynamo Saint Petersburg,Alexandr Tenyagin,73,,normal,RSSSF
+1953-0068,Dynamo Saint Petersburg,Georgiy Grammatikopulo,80,,normal,RSSSF
+1953-0068,Lokomotyv Kharkiv,Georgiy Borzenko,25,,normal,RSSSF
+1953-0069,Lokomotiv Moscow,Yuriy Korotkov,5,,normal,RSSSF
+1953-0069,Lokomotiv Moscow,Viktor Rogov,,,normal,RSSSF
+1953-0070,Dynamo Moscow,Vladimir Ilyin,54,,normal,RSSSF
+1953-0070,Dynamo Moscow,Vladimir Ryzhkin,67,,normal,RSSSF
+1953-0071,Spartak Moscow,Alexei Paramonov,8,,normal,RSSSF
+1953-0071,Spartak Moscow,Alexei Paramonov,23,,normal,RSSSF
+1953-0071,Spartak Moscow,Boris Tatushin,60,,normal,RSSSF
+1953-0071,Spartak Moscow,Boris Tatushin,72,,normal,RSSSF
+1953-0071,Spartak Moscow,Boris Tatushin,81,,normal,RSSSF
+1953-0071,Spartak Moscow,Valentin Yemyshev,67,,normal,RSSSF
+1953-0071,Spartak Moscow,Nikita Simonyan,79,,penalti,RSSSF
+1953-0071,Torpedo Moscow,Yuriy Chaiko,21,,normal,RSSSF
+1953-0072,Zenit Saint Petersburg,Nikolai Samarin,76,,normal,RSSSF
+1953-0072,Dynamo Saint Petersburg,Gennadiy Bondarenko,25,,normal,RSSSF
+1953-0072,Dynamo Saint Petersburg,Gennadiy Bondarenko,66,,normal,RSSSF
+1953-0073,Krylia Sovetov Samara,Alexandr Gulevskiy,,,normal,RSSSF
+1953-0073,Krylia Sovetov Samara,Fyodor Novikov,,,normal,RSSSF
+1953-0073,Krylia Sovetov Samara,Grigoriy Gornostayev,,,normal,RSSSF
+1953-0074,Dynamo Moscow,Vladimir Savdunin,16,,normal,RSSSF
+1953-0074,Dynamo Moscow,Vladimir Savdunin,68,,normal,RSSSF
+1953-0074,Dynamo Moscow,Ivan Larin,20,,contra,RSSSF
+1953-0075,Lokomotyv Kharkiv,Alexei Azarov,68,,normal,RSSSF
+1953-0075,Dinamo Tbilisi,Zaur Kaloyev,,,normal,RSSSF
+1953-0076,Dynamo Kyiv,Mikhail Koman,35,,normal,RSSSF
+1953-0076,Dynamo Kyiv,Mikhail Koman,84,,normal,RSSSF
+1953-0076,Dynamo Kyiv,Pavel Vinkovatov,53,,normal,RSSSF
+1953-0076,Torpedo Moscow,Yuriy Chaiko,72,,penalti,RSSSF
+1953-0077,Lokomotyv Kharkiv,Georgiy Borzenko,19,,normal,RSSSF
+1953-0078,Žalgiris,Iozas Maculis,36,,normal,RSSSF
+1953-0078,Dynamo Moscow,Alexei Vodyagin,75,,normal,RSSSF
+1953-0079,Krylia Sovetov Samara,Alexandr Gulevskiy,86,,normal,RSSSF
+1953-0079,Zenit Saint Petersburg,Pyotr Katrovskiy,39,,normal,RSSSF
+1953-0079,Zenit Saint Petersburg,Friedrich Maryutin,80,,normal,RSSSF
+1953-0081,Spartak Moscow,Valentin Yemyshev,17,,normal,RSSSF
+1953-0081,Lokomotiv Moscow,Yevgeniy Goryanskiy,40,,normal,RSSSF
+1953-0082,Dynamo Moscow,Sergei Salnikov,20,,normal,RSSSF
+1953-0082,Dynamo Moscow,Vladimir Ilyin,38,,normal,RSSSF
+1953-0083,Krylia Sovetov Samara,Viktor Brovkin,46,,normal,RSSSF
+1953-0083,Dynamo Saint Petersburg,Vladimir Tsvetkov,28,,normal,RSSSF
+1953-0083,Dynamo Saint Petersburg,Georgiy Grammatikopulo,,,normal,RSSSF
+1953-0083,Dynamo Saint Petersburg,Georgiy Grammatikopulo,,,normal,RSSSF
+1953-0084,Lokomotyv Kharkiv,Vitaliy Zub,71,,normal,RSSSF
+1953-0084,Lokomotyv Kharkiv,Georgiy Borzenko,78,,penalti,RSSSF
+1953-0085,Dinamo Tbilisi,Avtandil Gogoberidze,50,,normal,RSSSF
+1953-0085,Dinamo Tbilisi,Avtandil Chkuaseli,74,,normal,RSSSF
+1953-0085,Dinamo Tbilisi,Nukuri Sikharulidze,86,,normal,RSSSF
+1953-0086,Zenit Saint Petersburg,Pyotr Katrovskiy,5,,normal,RSSSF
+1953-0086,Zenit Saint Petersburg,Yuriy Volodin,25,,normal,RSSSF
+1953-0086,Zenit Saint Petersburg,Yuriy Volodin,27,,normal,RSSSF
+1953-0086,Zenit Saint Petersburg,Yuriy Volodin,29,,normal,RSSSF
+1953-0086,Zenit Saint Petersburg,Yuriy Voinov,35,,normal,RSSSF
+1953-0086,Lokomotyv Kharkiv,Vitaliy Zub,19,,normal,RSSSF
+1953-0086,Lokomotyv Kharkiv,Alexei Azarov,80,,normal,RSSSF
+1953-0087,Spartak Moscow,Vsevolod Bobrov,50,,normal,RSSSF
+1953-0087,Spartak Moscow,Vsevolod Bobrov,84,,normal,RSSSF
+1953-0088,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
+1953-0088,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
+1953-0088,Dinamo Tbilisi,Konstantin Gagnidze,,,normal,RSSSF
+1953-0088,Dinamo Tbilisi,Zaur Kaloyev,,,normal,RSSSF
+1953-0088,Dinamo Tbilisi,Revaz Makharadze,,,normal,RSSSF
+1953-0089,Zenit Saint Petersburg,Pyotr Katrovskiy,,,normal,RSSSF
+1953-0089,Zenit Saint Petersburg,Pyotr Katrovskiy,,,normal,RSSSF
+1953-0089,Zenit Saint Petersburg,Pyotr Katrovskiy,,,normal,RSSSF
+1953-0089,Zenit Saint Petersburg,Alexandr Ivanov,,,normal,RSSSF
+1953-0090,Torpedo Moscow,Viktor Fyodorov,,,normal,RSSSF
+1953-0090,Torpedo Moscow,Viktor Fyodorov,,,normal,RSSSF
+1953-0090,Torpedo Moscow,Viktor Fyodorov,,,normal,RSSSF
+1953-0090,Torpedo Moscow,Vitaliy Vatskevich,,,penalti,RSSSF
+1953-0090,Torpedo Moscow,Valentin Ivanov,,,normal,RSSSF
+1953-0090,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
+1953-0091,Dynamo Kyiv,Mikhail Koman,10,,normal,RSSSF
+1953-0091,Dynamo Kyiv,Andrei Zazroyev,55,,normal,RSSSF
+1953-0091,Dynamo Kyiv,Mikhail Mikhalina,78,,normal,RSSSF
+1953-0092,Dinamo Tbilisi,Alexandr Kotrikadze,33,,normal,RSSSF
+1953-0092,Dinamo Tbilisi,Avtandil Gogoberidze,48,,normal,RSSSF
+1953-0092,Dinamo Tbilisi,Avtandil Chkuaseli,74,,normal,RSSSF
+1953-0092,Dynamo Moscow,Vladimir Ryzhkin,59,,normal,RSSSF
+1953-0092,Dynamo Moscow,Konstantin Beskov,76,,penalti,RSSSF
+1953-0093,Žalgiris,Raimondas Beinoravicus,88,,normal,RSSSF
+1953-0093,Spartak Moscow,Aleksandras Maculis,9,,contra,RSSSF
+1953-0093,Spartak Moscow,Pranas Lutkevicius,18,,contra,RSSSF
+1953-0093,Spartak Moscow,Vsevolod Bobrov,48,,normal,RSSSF
+1953-0093,Spartak Moscow,Valentin Yemyshev,86,,normal,RSSSF
+1953-0094,Lokomotiv Moscow,Alexandr Skorokhov,75,,contra,RSSSF
+1953-0094,Krylia Sovetov Samara,Alexandr Gulevskiy,89,,normal,RSSSF
+1953-0095,Torpedo Moscow,Yevgeniy Malov,60,,normal,RSSSF
+1953-0095,Torpedo Moscow,Vitaliy Vatskevich,80,,normal,RSSSF
+1953-0096,Dynamo Kyiv,Andrei Zazroyev,25,,normal,RSSSF
+1953-0096,Žalgiris,Martinas Dauksa,32,,normal,RSSSF
+1953-0097,Spartak Moscow,Nikolai Dementyev,,,normal,RSSSF
+1953-0097,Spartak Moscow,Nikita Simonyan,,,normal,RSSSF
+1953-0097,Spartak Moscow,Valentin Yemyshev,,,normal,RSSSF
+1953-0098,Dynamo Moscow,Sergei Korshunov,40,,normal,RSSSF
+1953-0098,Dynamo Moscow,Sergei Korshunov,70,,normal,RSSSF
+1953-0099,Dinamo Tbilisi,Avtandil Gogoberidze,2,,penalti,RSSSF
+1953-0099,Dinamo Tbilisi,Alexandr Kotrikadze,35,,normal,RSSSF
+1953-0099,Krylia Sovetov Samara,Alexandr Gulevskiy,60,,normal,RSSSF
+1953-0100,Torpedo Moscow,Valentin Ivanov,26,,normal,RSSSF
+1953-0100,Torpedo Moscow,Viktor Fyodorov,50,,normal,RSSSF
+1953-0100,Dynamo Saint Petersburg,Georgiy Grammatikopulo,15,,normal,RSSSF
+1953-0101,Dinamo Tbilisi,Avtandil Chkuaseli,30,,normal,RSSSF
+1953-0101,Dinamo Tbilisi,Avtandil Gogoberidze,40,,normal,RSSSF
+1953-0101,Dinamo Tbilisi,Konstantin Gagnidze,72,,normal,RSSSF
+1953-0103,Žalgiris,Vitautas Saunoris,34,,normal,RSSSF
+1953-0104,Krylia Sovetov Samara,Alexandr Gulevskiy,34,,normal,RSSSF
+1953-0104,Krylia Sovetov Samara,Viktor Voroshilov,43,,penalti,RSSSF
+1953-0104,Krylia Sovetov Samara,Viktor Voroshilov,70,,penalti,RSSSF
+1953-0104,Krylia Sovetov Samara,Fyodor Novikov,62,,normal,RSSSF
+1953-0104,Krylia Sovetov Samara,Nikolai Zaitsev,84,,normal,RSSSF
+1953-0105,Lokomotiv Moscow,Boris Lagutin,50,,normal,RSSSF
+1953-0105,Dynamo Kyiv,Viktor Fomin,45,,normal,RSSSF
+1953-0105,Dynamo Kyiv,Mikhail Koman,62,,normal,RSSSF
+1953-0106,Spartak Moscow,Boris Tatushin,35,,normal,RSSSF
+1953-0106,Dynamo Moscow,Sergei Salnikov,4,,normal,RSSSF
+1953-0107,Dynamo Kyiv,Mikhail Koman,71,,normal,RSSSF
+1953-0108,Žalgiris,Zenonas Ganusauskas,7,,normal,RSSSF
+1953-0108,Dinamo Tbilisi,Avtandil Gogoberidze,24,,normal,RSSSF
+1953-0109,Spartak Moscow,Nikolai Parshin,60,,normal,RSSSF
+1953-0109,Spartak Moscow,Anatoliy M.Ilyin,,,normal,RSSSF
+1953-0110,Dynamo Moscow,Konstantin Beskov,12,,normal,RSSSF
+1953-0110,Krylia Sovetov Samara,Boris Zapryagayev,41,,normal,RSSSF
+1953-0111,Dynamo Saint Petersburg,Gennadiy Bondarenko,8,,normal,RSSSF
+1953-0112,Torpedo Moscow,Valentin Ivanov,25,,normal,RSSSF
+1953-0112,Torpedo Moscow,Yuriy Zolotov,33,,normal,RSSSF
+1953-0112,Torpedo Moscow,Vyacheslav Solovyov,,,normal,RSSSF
+1953-0112,Torpedo Moscow,Yevgeniy Malov,,,normal,RSSSF
+1953-0112,Dinamo Tbilisi,Avtandil Gogoberidze,,,normal,RSSSF
+1953-0113,Zenit Saint Petersburg,Yuriy Volodin,13,,normal,RSSSF
+1953-0114,Torpedo Moscow,Yevgeniy Malov,88,,normal,RSSSF
+1953-0115,Spartak Moscow,Nikita Simonyan,40,,normal,RSSSF
+1953-0116,Dynamo Saint Petersburg,Alexandr Dontsov,60,,normal,RSSSF
+1953-0116,Dynamo Kyiv,Pavel Vinkovatov,3,,normal,RSSSF
 1954-0001,Dinamo Tbilisi,Avtandil Gogoberidze,45,,penalti,RSSSF
 1954-0001,Dinamo Tbilisi,Zaur Kaloyev,89,,normal,RSSSF
 1954-0001,Spartak Moscow,Boris Tatushin,59,,normal,RSSSF
@@ -7846,7 +7846,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0004,Torpedo Moscow,Valentin Ivanov,38,,normal,RSSSF
 1954-0004,Torpedo Moscow,Vitaliy Vatskevich,70,,normal,RSSSF
 1954-0005,CSKA Moscow,Vasiliy Buzunov,,,normal,RSSSF
-1954-0005,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,,,penalti,RSSSF
+1954-0005,Torpedo Nizhny Novgorod,Nikolai Yefimov,,,penalti,RSSSF
 1954-0006,Dinamo Tbilisi,Avtandil Gogoberidze,20,,normal,RSSSF
 1954-0006,Dinamo Tbilisi,Revaz Makharadze,48,,normal,RSSSF
 1954-0006,Dinamo Tbilisi,Alexandr Kotrikadze,77,,normal,RSSSF
@@ -7857,7 +7857,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0007,Torpedo Moscow,Alexandr Dontsov,84,,contra,RSSSF
 1954-0007,Trudovyye Rezervy Leningrad,Vladimir Solovyov,21,,normal,RSSSF
 1954-0007,Trudovyye Rezervy Leningrad,Vladimir Tsvetkov,48,,normal,RSSSF
-1954-0009,Torpedo NN Nizhny Novgorod,Nikolai Matveyev,41,,normal,RSSSF
+1954-0009,Torpedo Nizhny Novgorod,Nikolai Matveyev,41,,normal,RSSSF
 1954-0009,Spartak Moscow,Anatoliy Maslyonkin,47,,normal,RSSSF
 1954-0009,Spartak Moscow,Anatoliy Maslyonkin,,,normal,RSSSF
 1954-0009,Spartak Moscow,Anatoliy M.Ilyin,57,,normal,RSSSF
@@ -7884,7 +7884,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0018,Torpedo Moscow,Eduard Streltsov,43,,normal,RSSSF
 1954-0018,Torpedo Moscow,Alexei Anisimov,59,,normal,RSSSF
 1954-0018,Torpedo Moscow,Vitaliy Vatskevich,62,,normal,RSSSF
-1954-0018,Torpedo NN Nizhny Novgorod,Jesus Varela,58,,normal,RSSSF
+1954-0018,Torpedo Nizhny Novgorod,Jesus Varela,58,,normal,RSSSF
 1954-0019,Dinamo Tbilisi,Alexandr Kotrikadze,28,,normal,RSSSF
 1954-0019,Dynamo Moscow,Vladimir Savdunin,46,,normal,RSSSF
 1954-0019,Dynamo Moscow,Vladimir Ilyin,52,,normal,RSSSF
@@ -7919,7 +7919,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0033,Lokomotyv Kharkiv,Vitaliy Zub,40,,normal,RSSSF
 1954-0035,Torpedo Moscow,Eduard Streltsov,,,normal,RSSSF
 1954-0036,Zenit Saint Petersburg,Mikhail Ilyichov,80,,normal,RSSSF
-1954-0036,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,52,,normal,RSSSF
+1954-0036,Torpedo Nizhny Novgorod,Vladimir Lazarev,52,,normal,RSSSF
 1954-0037,CSKA Moscow,Sergei Korshunov,5,,normal,RSSSF
 1954-0037,CSKA Moscow,Yuriy Fetiskin,60,,normal,RSSSF
 1954-0038,Dynamo Kyiv,Georgiy Grammatikopulo,7,,normal,RSSSF
@@ -7990,7 +7990,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0074,CSKA Moscow,Sergei Korshunov,14,,normal,RSSSF
 1954-0075,Lokomotyv Kharkiv,Yuriy Kalabukhov,75,,normal,RSSSF
 1954-0076,Trudovyye Rezervy Leningrad,Vladimir Solovyov,38,,normal,RSSSF
-1954-0076,Torpedo NN Nizhny Novgorod,Arkadiy Afanasyev,81,,normal,RSSSF
+1954-0076,Torpedo Nizhny Novgorod,Arkadiy Afanasyev,81,,normal,RSSSF
 1954-0077,Spartak Moscow,Alexei Paramonov,15,,normal,RSSSF
 1954-0077,Spartak Moscow,Alexei Paramonov,60,,normal,RSSSF
 1954-0077,Spartak Moscow,Anatoliy Isayev,26,,normal,RSSSF
@@ -8004,7 +8004,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0080,Dynamo Kyiv,Mikhail Koman,,,normal,RSSSF
 1954-0081,Krylia Sovetov Samara,Viktor Kirsh,38,,normal,RSSSF
 1954-0082,Spartak Moscow,Boris Tatushin,10,,normal,RSSSF
-1954-0082,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,55,,penalti,RSSSF
+1954-0082,Torpedo Nizhny Novgorod,Nikolai Yefimov,55,,penalti,RSSSF
 1954-0083,CSKA Moscow,Valentin Yemyshev,14,,normal,RSSSF
 1954-0083,CSKA Moscow,Viktor Fyodorov,27,,normal,RSSSF
 1954-0083,CSKA Moscow,Sergei Korshunov,,,penalti,RSSSF
@@ -8016,7 +8016,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0085,Dynamo Kyiv,Pavel Vinkovatov,18,,normal,RSSSF
 1954-0085,Dynamo Kyiv,Alexandr Koltsov,60,,normal,RSSSF
 1954-0085,Dynamo Kyiv,Georgiy Grammatikopulo,75,,penalti,RSSSF
-1954-0086,Torpedo NN Nizhny Novgorod,Viktor Belov,,,normal,RSSSF
+1954-0086,Torpedo Nizhny Novgorod,Viktor Belov,,,normal,RSSSF
 1954-0086,Lokomotiv Moscow,Yuriy Kovalyov,,,normal,RSSSF
 1954-0086,Lokomotiv Moscow,Valentin Bubukin,,,normal,RSSSF
 1954-0087,Trudovyye Rezervy Leningrad,Antonin Sochnev,24,,normal,RSSSF
@@ -8029,9 +8029,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0090,Lokomotiv Moscow,Yevgeniy Malov,20,,normal,RSSSF
 1954-0090,Lokomotiv Moscow,Yuriy Kovalyov,45,,normal,RSSSF
 1954-0092,Dynamo Kyiv,Mikhail Koman,8,,normal,RSSSF
-1954-0092,Torpedo NN Nizhny Novgorod,Vladimir Lazarev,22,,normal,RSSSF
-1954-0092,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,37,,penalti,RSSSF
-1954-0092,Torpedo NN Nizhny Novgorod,Jesus Varela,84,,normal,RSSSF
+1954-0092,Torpedo Nizhny Novgorod,Vladimir Lazarev,22,,normal,RSSSF
+1954-0092,Torpedo Nizhny Novgorod,Nikolai Yefimov,37,,penalti,RSSSF
+1954-0092,Torpedo Nizhny Novgorod,Jesus Varela,84,,normal,RSSSF
 1954-0093,Lokomotyv Kharkiv,Vitaliy Zub,,,normal,RSSSF
 1954-0093,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
 1954-0093,Krylia Sovetov Samara,Viktor Voroshilov,,,normal,RSSSF
@@ -8040,7 +8040,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0094,Dynamo Moscow,Yevgeniy Baikov,87,,normal,RSSSF
 1954-0095,Dynamo Kyiv,Viktor Terentyev,35,,normal,RSSSF
 1954-0095,Krylia Sovetov Samara,Viktor Voroshilov,36,,normal,RSSSF
-1954-0096,Torpedo NN Nizhny Novgorod,Nikolai Golyakov,14,,contra,RSSSF
+1954-0096,Torpedo Nizhny Novgorod,Nikolai Golyakov,14,,contra,RSSSF
 1954-0097,Dinamo Minsk,Anatoliy Yegorov,9,,normal,RSSSF
 1954-0097,Dinamo Minsk,Anatoliy Yegorov,25,,normal,RSSSF
 1954-0098,Dinamo Tbilisi,Alexandr Kotrikadze,17,,normal,RSSSF
@@ -8063,14 +8063,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0102,Lokomotiv Moscow,Yevgeniy Goryanskiy,,,penalti,RSSSF
 1954-0103,Dinamo Tbilisi,Georgiy Antadze,19,,normal,RSSSF
 1954-0103,Dinamo Tbilisi,Avtandil Gogoberidze,23,,penalti,RSSSF
-1954-0103,Torpedo NN Nizhny Novgorod,Alexandr Denisov,82,,normal,RSSSF
+1954-0103,Torpedo Nizhny Novgorod,Alexandr Denisov,82,,normal,RSSSF
 1954-0104,Spartak Moscow,Igor Netto,11,,normal,RSSSF
 1954-0104,Spartak Moscow,Nikolai Parshin,80,,normal,RSSSF
 1954-0105,Dynamo Moscow,Genrikh Fedosov,47,,normal,RSSSF
 1954-0105,Dynamo Moscow,Vladimir Ryzhkin,60,,normal,RSSSF
 1954-0105,Dynamo Moscow,Stanislav Yazvetskiy,67,,contra,RSSSF
 1954-0105,Lokomotyv Kharkiv,Vitaliy Zub,27,,normal,RSSSF
-1954-0106,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,45,,normal,RSSSF
+1954-0106,Torpedo Nizhny Novgorod,Nikolai Yefimov,45,,normal,RSSSF
 1954-0106,Trudovyye Rezervy Leningrad,Alexei Kolobov,30,,normal,RSSSF
 1954-0106,Trudovyye Rezervy Leningrad,Antonin Sochnev,50,,normal,RSSSF
 1954-0107,Torpedo Moscow,Yevgeniy Bologov,43,,contra,RSSSF
@@ -8080,8 +8080,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0108,Dinamo Tbilisi,Boris Khasaia,,,normal,RSSSF
 1954-0109,Dynamo Moscow,Vladimir Ilyin,27,,normal,RSSSF
 1954-0109,Zenit Saint Petersburg,Pyotr Katrovskiy,18,,normal,RSSSF
-1954-0110,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,55,,penalti,RSSSF
-1954-0110,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,73,,normal,RSSSF
+1954-0110,Torpedo Nizhny Novgorod,Nikolai Yefimov,55,,penalti,RSSSF
+1954-0110,Torpedo Nizhny Novgorod,Nikolai Yefimov,73,,normal,RSSSF
 1954-0110,CSKA Moscow,Viktor Fyodorov,47,,normal,RSSSF
 1954-0111,Krylia Sovetov Samara,Leonid Guzik,,,normal,RSSSF
 1954-0111,Spartak Moscow,Anatoliy M.Ilyin,,,normal,RSSSF
@@ -8125,8 +8125,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1954-0122,Spartak Moscow,Nikolai Dementyev,50,,normal,RSSSF
 1954-0122,Trudovyye Rezervy Leningrad,Vasiliy Fomin,3,,normal,RSSSF
 1954-0122,Trudovyye Rezervy Leningrad,Alexei Kolobov,75,,normal,RSSSF
-1954-0123,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,80,,penalti,RSSSF
-1954-0123,Torpedo NN Nizhny Novgorod,Nikolai Yefimov,90,,normal,RSSSF
+1954-0123,Torpedo Nizhny Novgorod,Nikolai Yefimov,80,,penalti,RSSSF
+1954-0123,Torpedo Nizhny Novgorod,Nikolai Yefimov,90,,normal,RSSSF
 1954-0123,Dynamo Moscow,Vladimir Ilyin,32,,normal,RSSSF
 1954-0123,Dynamo Moscow,Vladimir Ilyin,56,,normal,RSSSF
 1954-0123,Dynamo Moscow,Vladimir Savdunin,41,,normal,RSSSF
@@ -12948,7 +12948,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1962-0328,SKA Rostov-on-Don,Gennadiy Matveyev,69,,normal,RSSSF
 1962-0329,Pakhtakor,Hamid Rahmatullayev,23,,normal,RSSSF
 1962-0329,Pakhtakor,Stanislav Semyonov,57,,normal,RSSSF
-1962-0329,Zimbru Chișinău,,48,,normal,RSSSF
 1962-0331,Dinamo Tbilisi,Boris Sichinava,12,,normal,RSSSF
 1962-0331,Dinamo Tbilisi,Georgiy Sichinava,62,,normal,RSSSF
 1962-0331,Zenit Saint Petersburg,Nikolai Ryazanov,10,,normal,RSSSF
@@ -13853,7 +13852,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0009,Dinamo Tbilisi,Vladimir Barkaia,22,,normal,RSSSF
 1964-0009,Dinamo Tbilisi,Vladimir Barkaia,34,,normal,RSSSF
 1964-0010,Dynamo Kyiv,Vadim Sosnikhin,82,,normal,RSSSF
-1964-0010,Volga Nizhny Novgorod,Vladimir Brednev,73,,normal,RSSSF
+1964-0010,Volga Gorky,Vladimir Brednev,73,,normal,RSSSF
 1964-0011,Kairat,Sergei Kvochkin,47,,normal,RSSSF
 1964-0011,Kairat,Vadim Stepanov,83,,normal,RSSSF
 1964-0011,Zenit Saint Petersburg,Stanislav Zavidonov,18,,normal,RSSSF
@@ -13932,7 +13931,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0053,Shinnik Yaroslavl,Yuriy Zubkov,35,,normal,RSSSF
 1964-0054,Spartak Moscow,Sergei Rozhkov,19,,normal,RSSSF
 1964-0054,Dynamo Kyiv,Oleg Bazilevich,79,,normal,RSSSF
-1964-0055,Volga Nizhny Novgorod,Vladimir Brednev,65,,normal,RSSSF
+1964-0055,Volga Gorky,Vladimir Brednev,65,,normal,RSSSF
 1964-0055,Torpedo Moscow,Gennadiy Kostylev,45,,contra,RSSSF
 1964-0056,Zenit Saint Petersburg,Viktor Spiridonov,16,,normal,RSSSF
 1964-0056,Zenit Saint Petersburg,Stanislav Zavidonov,48,,normal,RSSSF
@@ -13958,15 +13957,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0065,Kairat,Oleg Maltsev,33,,normal,RSSSF
 1964-0065,Kairat,Oleg Maltsev,63,,normal,RSSSF
 1964-0066,Shakhtar Donetsk,Anatoliy Korshunov,85,,normal,RSSSF
-1964-0068,Volga Nizhny Novgorod,German Zabelin,35,,penalti,RSSSF
-1964-0068,Volga Nizhny Novgorod,Vladimir Mikhailov,47,,normal,RSSSF
-1964-0068,Volga Nizhny Novgorod,Vladimir Mikhailov,80,,normal,RSSSF
+1964-0068,Volga Gorky,German Zabelin,35,,penalti,RSSSF
+1964-0068,Volga Gorky,Vladimir Mikhailov,47,,normal,RSSSF
+1964-0068,Volga Gorky,Vladimir Mikhailov,80,,normal,RSSSF
 1964-0068,Shinnik Yaroslavl,Alexandr Lenyov,86,,normal,RSSSF
 1964-0068,Shinnik Yaroslavl,Genrikh Fedosov,88,,normal,RSSSF
 1964-0070,Torpedo Moscow,Oleg Sergeyev,30,,normal,RSSSF
 1964-0070,Torpedo Moscow,Vyacheslav Solovyov,51,,normal,RSSSF
 1964-0070,Torpedo Moscow,Vyacheslav Solovyov,74,,normal,RSSSF
-1964-0071,Volga Nizhny Novgorod,Yuriy Golov,13,,normal,RSSSF
+1964-0071,Volga Gorky,Yuriy Golov,13,,normal,RSSSF
 1964-0072,Kairat,Sergei Kvochkin,61,,normal,RSSSF
 1964-0073,Krylia Sovetov Samara,Nikolai Osyanin,48,,normal,RSSSF
 1964-0073,Krylia Sovetov Samara,Anatoliy Zhukov,75,,normal,RSSSF
@@ -13990,7 +13989,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0080,Shakhtar Donetsk,Anatoliy Korshunov,42,,normal,RSSSF
 1964-0080,Shakhtar Donetsk,Yuriy Ananchenko,63,,normal,RSSSF
 1964-0081,CSKA Moscow,Valentin Denisov,46,,normal,RSSSF
-1964-0083,Volga Nizhny Novgorod,German Zabelin,54,,normal,RSSSF
+1964-0083,Volga Gorky,German Zabelin,54,,normal,RSSSF
 1964-0084,Dynamo Kyiv,Viktor Serebryanikov,11,,normal,RSSSF
 1964-0084,Dynamo Kyiv,Oleg Bazilevich,15,,normal,RSSSF
 1964-0084,Dynamo Kyiv,Oleg Bazilevich,53,,normal,RSSSF
@@ -14004,7 +14003,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0088,Dinamo Tbilisi,Vladimir Barkaia,26,,normal,RSSSF
 1964-0089,CSKA Moscow,Vladimir Polikarpov,9,,normal,RSSSF
 1964-0089,Dynamo Moscow,Valeriy Korolenkov,1,,penalti,RSSSF
-1964-0090,Volga Nizhny Novgorod,Gennadiy Kostylev,77,,normal,RSSSF
+1964-0090,Volga Gorky,Gennadiy Kostylev,77,,normal,RSSSF
 1964-0091,Dynamo Kyiv,Ferents Medvid,8,,normal,RSSSF
 1964-0091,Shakhtar Donetsk,Vitaliy Khmelnitskiy,82,,normal,RSSSF
 1964-0093,Krylia Sovetov Samara,Anatoliy Zhukov,33,,normal,RSSSF
@@ -14077,7 +14076,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0120,SKA Rostov-on-Don,Gennadiy Matveyev,3,,normal,RSSSF
 1964-0120,SKA Rostov-on-Don,Alexei Yeskov,48,,normal,RSSSF
 1964-0122,Torpedo Kutaisi,Albert Avaliani,37,,normal,RSSSF
-1964-0123,Volga Nizhny Novgorod,Yuriy Golov,14,,normal,RSSSF
+1964-0123,Volga Gorky,Yuriy Golov,14,,normal,RSSSF
 1964-0123,Krylia Sovetov Samara,Nikolai Osyanin,,,normal,RSSSF
 1964-0124,Torpedo Moscow,Oleg Sergeyev,48,,normal,RSSSF
 1964-0124,Torpedo Moscow,Valeriy Voronin,67,,normal,RSSSF
@@ -14096,7 +14095,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0129,Dynamo Kyiv,Viktor Kanevskiy,27,,normal,RSSSF
 1964-0129,Dynamo Kyiv,Viktor Kanevskiy,69,,normal,RSSSF
 1964-0130,Shinnik Yaroslavl,Genrikh Fedosov,76,,normal,RSSSF
-1964-0132,Volga Nizhny Novgorod,Vladimir Mikhailov,60,,normal,RSSSF
+1964-0132,Volga Gorky,Vladimir Mikhailov,60,,normal,RSSSF
 1964-0132,Spartak Moscow,Yuriy Falin,29,,normal,RSSSF
 1964-0132,Spartak Moscow,Yuriy Falin,35,,normal,RSSSF
 1964-0132,Spartak Moscow,Yuriy Sevidov,62,,normal,RSSSF
@@ -14122,7 +14121,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0142,Dynamo Kyiv,Viktor Kanevskiy,55,,normal,RSSSF
 1964-0142,Dynamo Kyiv,Valeriy Verigin,70,,normal,RSSSF
 1964-0142,Dynamo Kyiv,Yozhef Sabo,84,,normal,RSSSF
-1964-0144,Volga Nizhny Novgorod,Gennadiy Kostylev,15,,normal,RSSSF
+1964-0144,Volga Gorky,Gennadiy Kostylev,15,,normal,RSSSF
 1964-0145,Zenit Saint Petersburg,Lev Burchalkin,75,,normal,RSSSF
 1964-0148,CSKA Moscow,Vladimir Fedotov,4,,normal,RSSSF
 1964-0148,CSKA Moscow,Vladimir Fedotov,25,,normal,RSSSF
@@ -14197,7 +14196,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0186,Zenit Saint Petersburg,Vasiliy Danilov,38,,normal,RSSSF
 1964-0186,Zenit Saint Petersburg,Nikolai Ryazanov,65,,normal,RSSSF
 1964-0187,SKA Rostov-on-Don,Viktor Ponedelnik,34,,normal,RSSSF
-1964-0188,Volga Nizhny Novgorod,Vladimir Mikhailov,25,,normal,RSSSF
+1964-0188,Volga Gorky,Vladimir Mikhailov,25,,normal,RSSSF
 1964-0189,Torpedo Moscow,Valeriy Voronin,78,,normal,RSSSF
 1964-0190,CSKA Moscow,Vladimir Fedotov,14,,normal,RSSSF
 1964-0190,CSKA Moscow,Boris Kazakov,19,,normal,RSSSF
@@ -14264,8 +14263,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0221,Dynamo Moscow,Nikolai Bobkov,89,,normal,RSSSF
 1964-0222,Krylia Sovetov Samara,Boris Kokh,23,,normal,RSSSF
 1964-0223,Torpedo Moscow,Valentin Ivanov,44,,normal,RSSSF
-1964-0224,Volga Nizhny Novgorod,German Zabelin,38,,normal,RSSSF
-1964-0224,Volga Nizhny Novgorod,German Zabelin,53,,normal,RSSSF
+1964-0224,Volga Gorky,German Zabelin,38,,normal,RSSSF
+1964-0224,Volga Gorky,German Zabelin,53,,normal,RSSSF
 1964-0224,Dynamo Moscow,Igor Chislenko,5,,normal,RSSSF
 1964-0224,Dynamo Moscow,Valeriy Korolenkov,87,,normal,RSSSF
 1964-0225,SKA Rostov-on-Don,Valeriy Burov,67,,normal,RSSSF
@@ -14273,14 +14272,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0228,Neftçi Bakı,Eduard Markarov,24,,normal,RSSSF
 1964-0228,Neftçi Bakı,Eduard Markarov,90,,normal,RSSSF
 1964-0229,Krylia Sovetov Samara,Anatoliy Kazakov,83,,normal,RSSSF
-1964-0229,Volga Nizhny Novgorod,Alexandr Kalashnikov,88,,normal,RSSSF
+1964-0229,Volga Gorky,Alexandr Kalashnikov,88,,normal,RSSSF
 1964-0230,Shakhtar Donetsk,Yuriy Ananchenko,39,,normal,RSSSF
 1964-0230,Shakhtar Donetsk,Anatoliy Samsonov,77,,normal,RSSSF
 1964-0231,SKA Rostov-on-Don,Viktor Ponedelnik,57,,normal,RSSSF
 1964-0232,Spartak Moscow,Vyacheslav Ambartsumyan,48,,normal,RSSSF
 1964-0232,Spartak Moscow,Gennadiy Logofet,66,,normal,RSSSF
 1964-0232,Zenit Saint Petersburg,Stanislav Zavidonov,16,,normal,RSSSF
-1964-0233,Volga Nizhny Novgorod,German Zabelin,14,,normal,RSSSF
+1964-0233,Volga Gorky,German Zabelin,14,,normal,RSSSF
 1964-0233,Dinamo Minsk,Ivan Mozer,50,,normal,RSSSF
 1964-0234,Dinamo Tbilisi,Mikhail Meskhi,2,,normal,RSSSF
 1964-0234,Dinamo Tbilisi,Mikhail Meskhi,39,,normal,RSSSF
@@ -14306,7 +14305,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0240,Torpedo Kutaisi,Valeryan Chkhartishvili,24,,normal,RSSSF
 1964-0242,Kairat,Sergei Kvochkin,31,,normal,RSSSF
 1964-0242,Kairat,Timur Segizbayev,85,,normal,RSSSF
-1964-0243,Volga Nizhny Novgorod,Vladimir Brednev,2,,normal,RSSSF
+1964-0243,Volga Gorky,Vladimir Brednev,2,,normal,RSSSF
 1964-0244,Shakhtar Donetsk,Nikolai Chernyshenko,77,,normal,RSSSF
 1964-0245,Dynamo Moscow,Igor Chislenko,14,,normal,RSSSF
 1964-0245,Dynamo Moscow,Igor Chislenko,28,,normal,RSSSF
@@ -14337,8 +14336,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0257,CSKA Moscow,Yuriy Basalik,61,,normal,RSSSF
 1964-0257,CSKA Moscow,Boris Kazakov,62,,normal,RSSSF
 1964-0257,CSKA Moscow,Valentin Denisov,77,,normal,RSSSF
-1964-0257,Volga Nizhny Novgorod,Vladimir Brednev,67,,normal,RSSSF
-1964-0257,Volga Nizhny Novgorod,Gennadiy Kostylev,70,,normal,RSSSF
+1964-0257,Volga Gorky,Vladimir Brednev,67,,normal,RSSSF
+1964-0257,Volga Gorky,Gennadiy Kostylev,70,,normal,RSSSF
 1964-0258,Torpedo Moscow,Vladimir Shcherbakov,19,,normal,RSSSF
 1964-0258,Dynamo Kyiv,Andrei Biba,15,,normal,RSSSF
 1964-0259,Krylia Sovetov Samara,Anatoliy Kazakov,43,,normal,RSSSF
@@ -14381,8 +14380,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1964-0274,Torpedo Kutaisi,Jumber Khazhalia,,,normal,RSSSF
 1964-0274,Torpedo Kutaisi,Valeryan Chkhartishvili,,,normal,RSSSF
 1964-0274,Torpedo Kutaisi,Valeryan Chkhartishvili,,,normal,RSSSF
-1964-0274,Volga Nizhny Novgorod,Vladimir Mikhailov,,,penalti,RSSSF
-1964-0274,Volga Nizhny Novgorod,Vladimir Mikhailov,,,normal,RSSSF
+1964-0274,Volga Gorky,Vladimir Mikhailov,,,penalti,RSSSF
+1964-0274,Volga Gorky,Vladimir Mikhailov,,,normal,RSSSF
 1965-0001,Dinamo Tbilisi,Nomal Maisuradze,23,,normal,RSSSF
 1965-0001,Dinamo Tbilisi,Nomal Maisuradze,75,,normal,RSSSF
 1965-0001,Dinamo Tbilisi,Vladimir Barkaia,63,,normal,RSSSF
@@ -19272,102 +19271,102 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1972-0079,SKA Rostov-on-Don,Anatoliy Maslyayev,35,,normal,RSSSF
 1972-0079,Neftçi Bakı,Valeriy Gajiyev,46,,normal,RSSSF
 1972-0080,Torpedo Moscow,Yuriy Smirnov,46,,normal,RSSSF
-1972-0082,Torpedo Moscow,Vadim Nikonov,83,,normal,RSSSF
-1972-0083,Ararat Yerevan,Levon Ishtoyan,14,,normal,RSSSF
-1972-0083,Ararat Yerevan,Arkadiy Andriasyan,25,,normal,RSSSF
-1972-0083,Ararat Yerevan,Arkadiy Andriasyan,89,,normal,RSSSF
-1972-0083,Ararat Yerevan,Oganes Zanazanyan,40,,penalti,RSSSF
-1972-0083,Zenit Saint Petersburg,Boris Kokh,55,,normal,RSSSF
-1972-0083,Zenit Saint Petersburg,Anatoliy Zinchenko,87,,normal,RSSSF
-1972-0085,Dinamo Minsk,Anatoliy Bogovik,13,,normal,RSSSF
-1972-0086,Kairat,Vyacheslav Matveyev,68,,normal,RSSSF
-1972-0086,Dynamo Kyiv,Vladimir Muntyan,3,,normal,RSSSF
-1972-0087,SKA Rostov-on-Don,Yevgeniy Aleksandrov,5,,normal,RSSSF
-1972-0087,SKA Rostov-on-Don,Gennadiy Antonov,24,,normal,RSSSF
-1972-0087,SKA Rostov-on-Don,Gennadiy Antonov,48,,normal,RSSSF
-1972-0087,SKA Rostov-on-Don,Anzor Chikhladze,84,,normal,RSSSF
-1972-0088,Zorya Luhansk,Alexandr Zhuravlyov,30,,penalti,RSSSF
-1972-0088,Zorya Luhansk,Vyacheslav Semyonov,51,,normal,RSSSF
-1972-0088,Zorya Luhansk,Vyacheslav Semyonov,85,,normal,RSSSF
-1972-0088,Zorya Luhansk,Yuriy Yeliseyev,70,,normal,RSSSF
-1972-0088,Karpaty Lviv,Eduard Kozinkevich,7,,normal,RSSSF
-1972-0089,Torpedo Moscow,Yuriy Smirnov,47,,normal,RSSSF
-1972-0090,Ararat Yerevan,Sergei Pogosov,2,,normal,RSSSF
-1972-0090,Ararat Yerevan,Nazar Petrosyan,89,,normal,RSSSF
-1972-0091,Dinamo Tbilisi,Vissarion Mchedlishvili,56,,normal,RSSSF
-1972-0092,Kairat,Nurlan Atantayev,74,,normal,RSSSF
-1972-0093,Lokomotiv Moscow,Dmitriy Dimitriadi,76,,normal,RSSSF
-1972-0093,Dynamo Moscow,Gennadiy Yevryuzhikhin,32,,penalti,RSSSF
-1972-0093,Dynamo Moscow,Vladimir Eshtrekov,54,,normal,RSSSF
-1972-0093,Dynamo Moscow,Anatoliy Kozhemyakin,74,,normal,RSSSF
-1972-0094,Neftçi Bakı,Anatoliy Banishevskiy,54,,normal,RSSSF
-1972-0094,Dynamo Kyiv,Vladimir Muntyan,19,,normal,RSSSF
-1972-0094,Dynamo Kyiv,Vladimir Muntyan,46,,normal,RSSSF
-1972-0094,Dynamo Kyiv,Vladimir Muntyan,53,,normal,RSSSF
-1972-0094,Dynamo Kyiv,Viktor Kolotov,68,,normal,RSSSF
-1972-0095,SKA Rostov-on-Don,Viktor Bondarenko,14,,normal,RSSSF
-1972-0095,SKA Rostov-on-Don,Alexandr Pleshakov,15,,normal,RSSSF
-1972-0095,SKA Rostov-on-Don,Alexei Yeskov,17,,penalti,RSSSF
-1972-0095,Karpaty Lviv,Lev Brovarskiy,81,,normal,RSSSF
-1972-0096,Zorya Luhansk,Sergei Kuznetsov,9,,normal,RSSSF
-1972-0096,Zorya Luhansk,Sergei Kuznetsov,78,,normal,RSSSF
-1972-0096,Zorya Luhansk,Vyacheslav Semyonov,14,,normal,RSSSF
-1972-0098,Zenit Saint Petersburg,Georgiy Khromchenkov,43,,normal,RSSSF
-1972-0098,Zenit Saint Petersburg,Alexandr Nikolayev,60,,normal,RSSSF
-1972-0098,Dynamo Kyiv,Viktor Kolotov,65,,normal,RSSSF
-1972-0098,Dynamo Kyiv,Oleg Blokhin,76,,normal,RSSSF
-1972-0099,CSKA Moscow,Wilhelm Tellinger,49,,normal,RSSSF
-1972-0099,CSKA Moscow,Grigoriy Yanets,66,,normal,RSSSF
-1972-0099,CSKA Moscow,Boris Kopeikin,86,,normal,RSSSF
-1972-0099,Lokomotiv Moscow,Anatoliy Piskunov,33,,normal,RSSSF
-1972-0099,Lokomotiv Moscow,Yuriy Popkov,72,,normal,RSSSF
-1972-0100,Dnipro,Viktor Romanyuk,2,,normal,RSSSF
-1972-0100,Dnipro,Viktor Romanyuk,24,,normal,RSSSF
-1972-0100,Dnipro,Anatoliy Pilipchuk,80,,normal,RSSSF
-1972-0100,Dnipro,Roman Schneidermann,83,,normal,RSSSF
-1972-0101,Dynamo Kyiv,Vladimir Muntyan,30,,penalti,RSSSF
-1972-0101,Dinamo Tbilisi,David Kipiani,54,,normal,RSSSF
-1972-0102,Karpaty Lviv,Roman Zhuravskiy,15,,normal,RSSSF
-1972-0102,Karpaty Lviv,Eduard Kozinkevich,36,,normal,RSSSF
-1972-0103,Zenit Saint Petersburg,Georgiy Khromchenkov,49,,normal,RSSSF
-1972-0104,Ararat Yerevan,Arkadiy Andriasyan,57,,normal,RSSSF
-1972-0105,SKA Rostov-on-Don,Gennadiy Antonov,7,,normal,RSSSF
-1972-0105,SKA Rostov-on-Don,Alexei Yeskov,48,,normal,RSSSF
-1972-0106,Dynamo Moscow,Andrei Yakubik,83,,normal,RSSSF
-1972-0107,Dnipro,Viktor Romanyuk,31,,normal,RSSSF
-1972-0107,Dnipro,Roman Schneidermann,63,,normal,RSSSF
-1972-0107,Dnipro,Anatoliy Pilipchuk,67,,normal,RSSSF
-1972-0107,Dnipro,Anatoliy Grinko,72,,normal,RSSSF
-1972-0107,Dnipro,Pyotr Slobodyan,79,,normal,RSSSF
-1972-0108,Dynamo Kyiv,Viktor Kolotov,25,,normal,RSSSF
-1972-0108,Dynamo Kyiv,Oleg Blokhin,30,,normal,RSSSF
-1972-0108,Ararat Yerevan,Furman Abramyan,57,,normal,RSSSF
-1972-0108,Ararat Yerevan,Nikolai Kazaryan,60,,normal,RSSSF
-1972-0110,Spartak Moscow,Sergei Olshanskiy,45,,normal,RSSSF
-1972-0110,Spartak Moscow,Valeriy Andreyev,51,,normal,RSSSF
-1972-0110,Spartak Moscow,Valeriy Andreyev,52,,normal,RSSSF
-1972-0110,Spartak Moscow,Vitaliy Mirzoyev,56,,normal,RSSSF
-1972-0110,Spartak Moscow,Galimzyan Husainov,86,,normal,RSSSF
-1972-0111,Zenit Saint Petersburg,Mikhail Fokin,17,,normal,RSSSF
-1972-0111,Zenit Saint Petersburg,Georgiy Vyun,41,,normal,RSSSF
-1972-0111,Zenit Saint Petersburg,Georgiy Khromchenkov,52,,normal,RSSSF
-1972-0111,Lokomotiv Moscow,Yuriy Chesnokov,5,,normal,RSSSF
-1972-0112,Dinamo Minsk,Anatoliy Bogovik,14,,normal,RSSSF
-1972-0112,SKA Rostov-on-Don,Gennadiy Antonov,52,,normal,RSSSF
-1972-0113,Torpedo Moscow,Yuriy Smirnov,64,,normal,RSSSF
-1972-0113,Torpedo Moscow,Yuriy Smirnov,71,,normal,RSSSF
-1972-0113,Zorya Luhansk,Anatoliy Kuksov,20,,normal,RSSSF
-1972-0113,Zorya Luhansk,Yuriy Yeliseyev,51,,normal,RSSSF
-1972-0113,Zorya Luhansk,Vladimir Onishchenko,59,,normal,RSSSF
-1972-0113,Zorya Luhansk,Vladimir Onishchenko,90,,normal,RSSSF
-1972-0114,Dinamo Minsk,Yevgeniy Toleiko,3,,normal,RSSSF
-1972-0114,Dinamo Minsk,Anatoliy Vasilyev,32,,normal,RSSSF
-1972-0114,Dinamo Minsk,Anatoliy Bogovik,58,,normal,RSSSF
-1972-0115,Dynamo Moscow,Alexei Petrushin,22,,normal,RSSSF
-1972-0115,Spartak Moscow,Valeriy Andreyev,7,,normal,RSSSF
-1972-0115,Spartak Moscow,Mikhail Bulgakov,33,,normal,RSSSF
-1972-0115,Spartak Moscow,Vitaliy Mirzoyev,41,,normal,RSSSF
-1972-0115,Spartak Moscow,Gennadiy Logofet,57,,normal,RSSSF
+1972-0081,Torpedo Moscow,Vadim Nikonov,83,,normal,RSSSF
+1972-0082,Ararat Yerevan,Levon Ishtoyan,14,,normal,RSSSF
+1972-0082,Ararat Yerevan,Arkadiy Andriasyan,25,,normal,RSSSF
+1972-0082,Ararat Yerevan,Arkadiy Andriasyan,89,,normal,RSSSF
+1972-0082,Ararat Yerevan,Oganes Zanazanyan,40,,penalti,RSSSF
+1972-0082,Zenit Saint Petersburg,Boris Kokh,55,,normal,RSSSF
+1972-0082,Zenit Saint Petersburg,Anatoliy Zinchenko,87,,normal,RSSSF
+1972-0084,Dinamo Minsk,Anatoliy Bogovik,13,,normal,RSSSF
+1972-0085,Kairat,Vyacheslav Matveyev,68,,normal,RSSSF
+1972-0085,Dynamo Kyiv,Vladimir Muntyan,3,,normal,RSSSF
+1972-0086,SKA Rostov-on-Don,Yevgeniy Aleksandrov,5,,normal,RSSSF
+1972-0086,SKA Rostov-on-Don,Gennadiy Antonov,24,,normal,RSSSF
+1972-0086,SKA Rostov-on-Don,Gennadiy Antonov,48,,normal,RSSSF
+1972-0086,SKA Rostov-on-Don,Anzor Chikhladze,84,,normal,RSSSF
+1972-0087,Zorya Luhansk,Alexandr Zhuravlyov,30,,penalti,RSSSF
+1972-0087,Zorya Luhansk,Vyacheslav Semyonov,51,,normal,RSSSF
+1972-0087,Zorya Luhansk,Vyacheslav Semyonov,85,,normal,RSSSF
+1972-0087,Zorya Luhansk,Yuriy Yeliseyev,70,,normal,RSSSF
+1972-0087,Karpaty Lviv,Eduard Kozinkevich,7,,normal,RSSSF
+1972-0088,Torpedo Moscow,Yuriy Smirnov,47,,normal,RSSSF
+1972-0089,Ararat Yerevan,Sergei Pogosov,2,,normal,RSSSF
+1972-0089,Ararat Yerevan,Nazar Petrosyan,89,,normal,RSSSF
+1972-0090,Dinamo Tbilisi,Vissarion Mchedlishvili,56,,normal,RSSSF
+1972-0091,Kairat,Nurlan Atantayev,74,,normal,RSSSF
+1972-0092,Lokomotiv Moscow,Dmitriy Dimitriadi,76,,normal,RSSSF
+1972-0092,Dynamo Moscow,Gennadiy Yevryuzhikhin,32,,penalti,RSSSF
+1972-0092,Dynamo Moscow,Vladimir Eshtrekov,54,,normal,RSSSF
+1972-0092,Dynamo Moscow,Anatoliy Kozhemyakin,74,,normal,RSSSF
+1972-0093,Neftçi Bakı,Anatoliy Banishevskiy,54,,normal,RSSSF
+1972-0093,Dynamo Kyiv,Vladimir Muntyan,19,,normal,RSSSF
+1972-0093,Dynamo Kyiv,Vladimir Muntyan,46,,normal,RSSSF
+1972-0093,Dynamo Kyiv,Vladimir Muntyan,53,,normal,RSSSF
+1972-0093,Dynamo Kyiv,Viktor Kolotov,68,,normal,RSSSF
+1972-0094,SKA Rostov-on-Don,Viktor Bondarenko,14,,normal,RSSSF
+1972-0094,SKA Rostov-on-Don,Alexandr Pleshakov,15,,normal,RSSSF
+1972-0094,SKA Rostov-on-Don,Alexei Yeskov,17,,penalti,RSSSF
+1972-0094,Karpaty Lviv,Lev Brovarskiy,81,,normal,RSSSF
+1972-0095,Zorya Luhansk,Sergei Kuznetsov,9,,normal,RSSSF
+1972-0095,Zorya Luhansk,Sergei Kuznetsov,78,,normal,RSSSF
+1972-0095,Zorya Luhansk,Vyacheslav Semyonov,14,,normal,RSSSF
+1972-0097,Zenit Saint Petersburg,Georgiy Khromchenkov,43,,normal,RSSSF
+1972-0097,Zenit Saint Petersburg,Alexandr Nikolayev,60,,normal,RSSSF
+1972-0097,Dynamo Kyiv,Viktor Kolotov,65,,normal,RSSSF
+1972-0097,Dynamo Kyiv,Oleg Blokhin,76,,normal,RSSSF
+1972-0098,CSKA Moscow,Wilhelm Tellinger,49,,normal,RSSSF
+1972-0098,CSKA Moscow,Grigoriy Yanets,66,,normal,RSSSF
+1972-0098,CSKA Moscow,Boris Kopeikin,86,,normal,RSSSF
+1972-0098,Lokomotiv Moscow,Anatoliy Piskunov,33,,normal,RSSSF
+1972-0098,Lokomotiv Moscow,Yuriy Popkov,72,,normal,RSSSF
+1972-0099,Dnipro,Viktor Romanyuk,2,,normal,RSSSF
+1972-0099,Dnipro,Viktor Romanyuk,24,,normal,RSSSF
+1972-0099,Dnipro,Anatoliy Pilipchuk,80,,normal,RSSSF
+1972-0099,Dnipro,Roman Schneidermann,83,,normal,RSSSF
+1972-0100,Dynamo Kyiv,Vladimir Muntyan,30,,penalti,RSSSF
+1972-0100,Dinamo Tbilisi,David Kipiani,54,,normal,RSSSF
+1972-0101,Karpaty Lviv,Roman Zhuravskiy,15,,normal,RSSSF
+1972-0101,Karpaty Lviv,Eduard Kozinkevich,36,,normal,RSSSF
+1972-0102,Zenit Saint Petersburg,Georgiy Khromchenkov,49,,normal,RSSSF
+1972-0103,Ararat Yerevan,Arkadiy Andriasyan,57,,normal,RSSSF
+1972-0104,SKA Rostov-on-Don,Gennadiy Antonov,7,,normal,RSSSF
+1972-0104,SKA Rostov-on-Don,Alexei Yeskov,48,,normal,RSSSF
+1972-0105,Dynamo Moscow,Andrei Yakubik,83,,normal,RSSSF
+1972-0106,Dnipro,Viktor Romanyuk,31,,normal,RSSSF
+1972-0106,Dnipro,Roman Schneidermann,63,,normal,RSSSF
+1972-0106,Dnipro,Anatoliy Pilipchuk,67,,normal,RSSSF
+1972-0106,Dnipro,Anatoliy Grinko,72,,normal,RSSSF
+1972-0106,Dnipro,Pyotr Slobodyan,79,,normal,RSSSF
+1972-0107,Dynamo Kyiv,Viktor Kolotov,25,,normal,RSSSF
+1972-0107,Dynamo Kyiv,Oleg Blokhin,30,,normal,RSSSF
+1972-0107,Ararat Yerevan,Furman Abramyan,57,,normal,RSSSF
+1972-0107,Ararat Yerevan,Nikolai Kazaryan,60,,normal,RSSSF
+1972-0109,Spartak Moscow,Sergei Olshanskiy,45,,normal,RSSSF
+1972-0109,Spartak Moscow,Valeriy Andreyev,51,,normal,RSSSF
+1972-0109,Spartak Moscow,Valeriy Andreyev,52,,normal,RSSSF
+1972-0109,Spartak Moscow,Vitaliy Mirzoyev,56,,normal,RSSSF
+1972-0109,Spartak Moscow,Galimzyan Husainov,86,,normal,RSSSF
+1972-0110,Zenit Saint Petersburg,Mikhail Fokin,17,,normal,RSSSF
+1972-0110,Zenit Saint Petersburg,Georgiy Vyun,41,,normal,RSSSF
+1972-0110,Zenit Saint Petersburg,Georgiy Khromchenkov,52,,normal,RSSSF
+1972-0110,Lokomotiv Moscow,Yuriy Chesnokov,5,,normal,RSSSF
+1972-0111,Dinamo Minsk,Anatoliy Bogovik,14,,normal,RSSSF
+1972-0111,SKA Rostov-on-Don,Gennadiy Antonov,52,,normal,RSSSF
+1972-0112,Torpedo Moscow,Yuriy Smirnov,64,,normal,RSSSF
+1972-0112,Torpedo Moscow,Yuriy Smirnov,71,,normal,RSSSF
+1972-0112,Zorya Luhansk,Anatoliy Kuksov,20,,normal,RSSSF
+1972-0112,Zorya Luhansk,Yuriy Yeliseyev,51,,normal,RSSSF
+1972-0112,Zorya Luhansk,Vladimir Onishchenko,59,,normal,RSSSF
+1972-0112,Zorya Luhansk,Vladimir Onishchenko,90,,normal,RSSSF
+1972-0113,Dinamo Minsk,Yevgeniy Toleiko,3,,normal,RSSSF
+1972-0113,Dinamo Minsk,Anatoliy Vasilyev,32,,normal,RSSSF
+1972-0113,Dinamo Minsk,Anatoliy Bogovik,58,,normal,RSSSF
+1972-0114,Dynamo Moscow,Alexei Petrushin,22,,normal,RSSSF
+1972-0114,Spartak Moscow,Valeriy Andreyev,7,,normal,RSSSF
+1972-0114,Spartak Moscow,Mikhail Bulgakov,33,,normal,RSSSF
+1972-0114,Spartak Moscow,Vitaliy Mirzoyev,41,,normal,RSSSF
+1972-0114,Spartak Moscow,Gennadiy Logofet,57,,normal,RSSSF
 1972-0117,Dinamo Minsk,Yuzef Yurgelevich,72,,normal,RSSSF
 1972-0117,Dinamo Minsk,Anatoliy Vasilyev,83,,normal,RSSSF
 1972-0117,Spartak Moscow,Vladimir Redin,21,,normal,RSSSF
@@ -19798,17 +19797,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1973-0063,Spartak Moscow,Vladimir Redin,35,,normal,RSSSF
 1973-0063,Spartak Moscow,Mikhail Bulgakov,65,,penalti,RSSSF
 1973-0064,Zorya Luhansk,Vladimir Belousov,51,,normal,RSSSF
-1973-0066,Kairat,Sergei Rozhkov,36,,normal,RSSSF
-1973-0066,Ararat Yerevan,Nikolai Kazaryan,2,,normal,RSSSF
-1973-0066,Ararat Yerevan,Nikolai Kazaryan,51,,normal,RSSSF
-1973-0066,Ararat Yerevan,Sergei Bondarenko,61,,normal,RSSSF
-1973-0066,Ararat Yerevan,Oganes Zanazanyan,78,,normal,RSSSF
-1973-0067,Torpedo Moscow,Anatoliy Degtyaryov,30,,normal,RSSSF
-1973-0067,Torpedo Moscow,Vladimir Yurin,44,,normal,RSSSF
-1973-0067,Torpedo Moscow,Anatoliy Fetisov,60,,normal,RSSSF
-1973-0067,Dnipro,Roman Schneidermann,9,,penalti,RSSSF
-1973-0068,Dynamo Moscow,Anatoliy Kozhemyakin,32,,normal,RSSSF
-1973-0068,Dynamo Moscow,Mikhail Gershkovich,75,,normal,RSSSF
+1973-0066,Dynamo Moscow,Anatoliy Kozhemyakin,32,,normal,RSSSF
+1973-0066,Dynamo Moscow,Mikhail Gershkovich,75,,normal,RSSSF
+1973-0067,Kairat,Sergei Rozhkov,36,,normal,RSSSF
+1973-0067,Ararat Yerevan,Nikolai Kazaryan,2,,normal,RSSSF
+1973-0067,Ararat Yerevan,Nikolai Kazaryan,51,,normal,RSSSF
+1973-0067,Ararat Yerevan,Sergei Bondarenko,61,,normal,RSSSF
+1973-0067,Ararat Yerevan,Oganes Zanazanyan,78,,normal,RSSSF
+1973-0068,Torpedo Moscow,Anatoliy Degtyaryov,30,,normal,RSSSF
+1973-0068,Torpedo Moscow,Vladimir Yurin,44,,normal,RSSSF
+1973-0068,Torpedo Moscow,Anatoliy Fetisov,60,,normal,RSSSF
+1973-0068,Dnipro,Roman Schneidermann,9,,penalti,RSSSF
 1973-0069,Dynamo Kyiv,Oleg Blokhin,75,,normal,RSSSF
 1973-0069,SKA Rostov-on-Don,Nikolai Ivanov,89,,normal,RSSSF
 1973-0070,Pakhtakor,Nikolai Golikov,26,,normal,RSSSF
@@ -20829,22 +20828,22 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1975-0015,Dynamo Kyiv,Vladimir Troshkin,44,,normal,RSSSF
 1975-0015,Dynamo Kyiv,Vladimir Troshkin,49,,normal,RSSSF
 1975-0016,Ararat Yerevan,Arkadiy Andriasyan,9,,normal,RSSSF
-1975-0017,Lokomotiv Moscow,Alexei Ovchinnikov,25,,normal,RSSSF
-1975-0018,Shakhtar Donetsk,Vitaliy Starukhin,32,,normal,RSSSF
-1975-0018,Shakhtar Donetsk,Alexandr N.Vasin,74,,penalti,RSSSF
-1975-0018,Dnipro,Roman Schneidermann,68,,normal,RSSSF
-1975-0018,Dnipro,Valeriy Porkuyan,70,,normal,RSSSF
-1975-0019,Spartak Moscow,Sergei Olshanskiy,45,,normal,RSSSF
-1975-0019,Spartak Moscow,Mikhail Bulgakov,89,,normal,RSSSF
-1975-0020,Zenit Saint Petersburg,Vyacheslav Bulavin,44,,normal,RSSSF
-1975-0020,Zenit Saint Petersburg,Alexandr Nikolayev,63,,normal,RSSSF
-1975-0020,Zenit Saint Petersburg,Alexandr Markin,78,,normal,RSSSF
-1975-0020,Chornomorets Odesa,Vladimir Rodionov,7,,normal,RSSSF
-1975-0021,Dynamo Moscow,Oleg Dolmatov,71,,normal,RSSSF
-1975-0021,Dynamo Moscow,Mikhail Gershkovich,90,,normal,RSSSF
-1975-0021,Dinamo Tbilisi,Vladimir Gutsayev,4,,normal,RSSSF
-1975-0021,Dinamo Tbilisi,Vladimir Gutsayev,33,,normal,RSSSF
-1975-0021,Dinamo Tbilisi,Manuchar Machaidze,69,,normal,RSSSF
+1975-0017,Dynamo Moscow,Oleg Dolmatov,71,,normal,RSSSF
+1975-0017,Dynamo Moscow,Mikhail Gershkovich,90,,normal,RSSSF
+1975-0017,Dinamo Tbilisi,Vladimir Gutsayev,4,,normal,RSSSF
+1975-0017,Dinamo Tbilisi,Vladimir Gutsayev,33,,normal,RSSSF
+1975-0017,Dinamo Tbilisi,Manuchar Machaidze,69,,normal,RSSSF
+1975-0018,Lokomotiv Moscow,Alexei Ovchinnikov,25,,normal,RSSSF
+1975-0019,Shakhtar Donetsk,Vitaliy Starukhin,32,,normal,RSSSF
+1975-0019,Shakhtar Donetsk,Alexandr N.Vasin,74,,penalti,RSSSF
+1975-0019,Dnipro,Roman Schneidermann,68,,normal,RSSSF
+1975-0019,Dnipro,Valeriy Porkuyan,70,,normal,RSSSF
+1975-0020,Spartak Moscow,Sergei Olshanskiy,45,,normal,RSSSF
+1975-0020,Spartak Moscow,Mikhail Bulgakov,89,,normal,RSSSF
+1975-0021,Zenit Saint Petersburg,Vyacheslav Bulavin,44,,normal,RSSSF
+1975-0021,Zenit Saint Petersburg,Alexandr Nikolayev,63,,normal,RSSSF
+1975-0021,Zenit Saint Petersburg,Alexandr Markin,78,,normal,RSSSF
+1975-0021,Chornomorets Odesa,Vladimir Rodionov,7,,normal,RSSSF
 1975-0022,Torpedo Moscow,Sergei Grishin,18,,normal,RSSSF
 1975-0022,Torpedo Moscow,Vadim Nikonov,78,,penalti,RSSSF
 1975-0022,Karpaty Lviv,Vladimir Danilyuk,9,,normal,RSSSF
@@ -22821,23 +22820,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1978-0208,CSKA Moscow,Alexandr Tarkhanov,75,,normal,RSSSF
 1978-0209,Lokomotiv Moscow,Valeriy Petrakov,46,,normal,RSSSF
 1978-0209,Lokomotiv Moscow,Vladimir Shevchuk,53,,normal,RSSSF
-1978-0210,Dnipro,Anatoliy Demyanenko,7,,normal,RSSSF
-1978-0210,Dnipro,Vladimir Kutsev,22,,normal,RSSSF
-1978-0210,Zenit Saint Petersburg,Vladimir Klementyev,32,,normal,RSSSF
-1978-0211,Kairat,Vladimir Nikitenko,8,,normal,RSSSF
-1978-0211,Kairat,Sergei Gorokhovodatskiy,57,,normal,RSSSF
-1978-0211,Zorya Luhansk,Alexandr Malyshenko,32,,normal,RSSSF
-1978-0213,Spartak Moscow,Sergei Shavlo,36,,normal,RSSSF
-1978-0213,Spartak Moscow,Sergei Shavlo,51,,normal,RSSSF
-1978-0213,Spartak Moscow,Georgiy Yartsev,54,,normal,RSSSF
-1978-0213,Spartak Moscow,Georgiy Yartsev,83,,normal,RSSSF
-1978-0213,Spartak Moscow,Yuriy Gavrilov,65,,normal,RSSSF
-1978-0213,Neftçi Bakı,Tofik Abbasov,61,,penalti,RSSSF
-1978-0214,Dinamo Tbilisi,Ramaz Shengelia,2,,normal,RSSSF
-1978-0214,Dinamo Tbilisi,Vitaliy Daraselia,9,,normal,RSSSF
-1978-0214,Dinamo Tbilisi,Vakhtang Koridze,19,,normal,RSSSF
-1978-0214,Dinamo Tbilisi,Vladimir Gutsayev,84,,normal,RSSSF
-1978-0214,CSKA Moscow,Alexandr Pogorelov,40,,normal,RSSSF
+1978-0210,Dinamo Tbilisi,Ramaz Shengelia,2,,normal,RSSSF
+1978-0210,Dinamo Tbilisi,Vitaliy Daraselia,9,,normal,RSSSF
+1978-0210,Dinamo Tbilisi,Vakhtang Koridze,19,,normal,RSSSF
+1978-0210,Dinamo Tbilisi,Vladimir Gutsayev,84,,normal,RSSSF
+1978-0210,CSKA Moscow,Alexandr Pogorelov,40,,normal,RSSSF
+1978-0211,Dnipro,Anatoliy Demyanenko,7,,normal,RSSSF
+1978-0211,Dnipro,Vladimir Kutsev,22,,normal,RSSSF
+1978-0211,Zenit Saint Petersburg,Vladimir Klementyev,32,,normal,RSSSF
+1978-0212,Kairat,Vladimir Nikitenko,8,,normal,RSSSF
+1978-0212,Kairat,Sergei Gorokhovodatskiy,57,,normal,RSSSF
+1978-0212,Zorya Luhansk,Alexandr Malyshenko,32,,normal,RSSSF
+1978-0214,Spartak Moscow,Sergei Shavlo,36,,normal,RSSSF
+1978-0214,Spartak Moscow,Sergei Shavlo,51,,normal,RSSSF
+1978-0214,Spartak Moscow,Georgiy Yartsev,54,,normal,RSSSF
+1978-0214,Spartak Moscow,Georgiy Yartsev,83,,normal,RSSSF
+1978-0214,Spartak Moscow,Yuriy Gavrilov,65,,normal,RSSSF
+1978-0214,Neftçi Bakı,Tofik Abbasov,61,,penalti,RSSSF
 1978-0215,Dynamo Kyiv,Sergei Baltacha,11,,normal,RSSSF
 1978-0215,Dynamo Kyiv,Vladimir Onishchenko,41,,normal,RSSSF
 1978-0215,Dynamo Kyiv,Alexandr Berezhnoi,85,,normal,RSSSF
@@ -23129,18 +23128,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0109,Zorya Luhansk,Anatoliy Kuksov,75,,normal,RSSSF
 1979-0109,Chornomorets Odesa,Anatoliy Doroshenko,83,,normal,RSSSF
 1979-0110,Spartak Moscow,Alexandr Sorokin,67,,normal,RSSSF
-1979-0111,Spartak Moscow,Yuriy Gavrilov,52,,normal,RSSSF
-1979-0111,Spartak Moscow,Yuriy Gavrilov,82,,normal,RSSSF
-1979-0111,Spartak Moscow,Fyodor Cherenkov,71,,normal,RSSSF
-1979-0111,Spartak Moscow,Alexandr Sorokin,86,,normal,RSSSF
-1979-0112,Dynamo Moscow,Alexandr Minayev,16,,normal,RSSSF
-1979-0112,Dynamo Moscow,Alexandr Maksimenkov,61,,normal,RSSSF
-1979-0112,Dynamo Moscow,Alexandr Maksimenkov,73,,normal,RSSSF
-1979-0113,Kairat,Valeriy Gladilin,40,,normal,RSSSF
-1979-0113,Kairat,Sergei Stukashov,43,,normal,RSSSF
-1979-0113,Kairat,Vladimir Nikitenko,63,,normal,RSSSF
-1979-0113,Kairat,Nikolai Leksin,83,,normal,RSSSF
-1979-0113,SKA Rostov-on-Don,Yuriy Churkin,86,,normal,RSSSF
+1979-0111,Kairat,Valeriy Gladilin,40,,normal,RSSSF
+1979-0111,Kairat,Sergei Stukashov,43,,normal,RSSSF
+1979-0111,Kairat,Vladimir Nikitenko,63,,normal,RSSSF
+1979-0111,Kairat,Nikolai Leksin,83,,normal,RSSSF
+1979-0111,SKA Rostov-on-Don,Yuriy Churkin,86,,normal,RSSSF
+1979-0112,Spartak Moscow,Yuriy Gavrilov,52,,normal,RSSSF
+1979-0112,Spartak Moscow,Yuriy Gavrilov,82,,normal,RSSSF
+1979-0112,Spartak Moscow,Fyodor Cherenkov,71,,normal,RSSSF
+1979-0112,Spartak Moscow,Alexandr Sorokin,86,,normal,RSSSF
+1979-0113,Dynamo Moscow,Alexandr Minayev,16,,normal,RSSSF
+1979-0113,Dynamo Moscow,Alexandr Maksimenkov,61,,normal,RSSSF
+1979-0113,Dynamo Moscow,Alexandr Maksimenkov,73,,normal,RSSSF
 1979-0114,Neftçi Bakı,Samed Kurbanov,56,,normal,RSSSF
 1979-0114,Neftçi Bakı,Abdulgani Nurmamedov,75,,normal,RSSSF
 1979-0114,Zenit Saint Petersburg,Vladimir Kazachonok,8,,normal,RSSSF
@@ -26050,24 +26049,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1983-0074,Spartak Moscow,Yuriy Reznik,47,,normal,RSSSF
 1983-0074,Spartak Moscow,Valeriy Gladilin,49,,normal,RSSSF
 1983-0074,Spartak Moscow,Sergei Rodionov,84,,normal,RSSSF
-1983-0076,Dinamo Minsk,Alexandr Prokopenko,27,,normal,RSSSF
-1983-0076,Dinamo Minsk,Georgiy Kondratyev,48,,normal,RSSSF
-1983-0076,Dinamo Minsk,Igor Gurinovich,67,,normal,RSSSF
-1983-0076,Dinamo Minsk,Sergei Gotsmanov,75,,normal,RSSSF
-1983-0077,Ararat Yerevan,Sashik Keropyan,35,,normal,RSSSF
-1983-0077,Ararat Yerevan,Babken Melikyan,52,,normal,RSSSF
-1983-0077,Ararat Yerevan,Khoren Oganesyan,75,,normal,RSSSF
-1983-0078,CSKA Moscow,Viktor Kolyadko,64,,normal,RSSSF
-1983-0078,Žalgiris,Sigitas Jakubauskas,24,,normal,RSSSF
-1983-0078,Žalgiris,Sigitas Jakubauskas,85,,normal,RSSSF
-1983-0080,Dynamo Kyiv,Alexandr Zavarov,14,,normal,RSSSF
-1983-0080,Dynamo Kyiv,Leonid Buryak,37,,penalti,RSSSF
-1983-0080,Dnipro,Viktor Kuznetsov,41,,normal,RSSSF
-1983-0081,Metalist Kharkiv,Vladimir Linke,41,,normal,RSSSF
-1983-0082,Neftçi Bakı,Samedaga Shihlarov,18,,normal,RSSSF
-1983-0082,Neftçi Bakı,Igor Ponomaryov,80,,penalti,RSSSF
-1983-0082,Spartak Moscow,Yuriy Gavrilov,32,,normal,RSSSF
-1983-0083,Zimbru Chișinău,Yuriy Dubrovny,30,,normal,RSSSF
+1983-0076,Ararat Yerevan,Sashik Keropyan,35,,normal,RSSSF
+1983-0076,Ararat Yerevan,Babken Melikyan,52,,normal,RSSSF
+1983-0076,Ararat Yerevan,Khoren Oganesyan,75,,normal,RSSSF
+1983-0078,Dynamo Kyiv,Alexandr Zavarov,14,,normal,RSSSF
+1983-0078,Dynamo Kyiv,Leonid Buryak,37,,penalti,RSSSF
+1983-0078,Dnipro,Viktor Kuznetsov,41,,normal,RSSSF
+1983-0079,Metalist Kharkiv,Vladimir Linke,41,,normal,RSSSF
+1983-0080,Neftçi Bakı,Samedaga Shihlarov,18,,normal,RSSSF
+1983-0080,Neftçi Bakı,Igor Ponomaryov,80,,penalti,RSSSF
+1983-0080,Spartak Moscow,Yuriy Gavrilov,32,,normal,RSSSF
+1983-0081,Zimbru Chișinău,Yuriy Dubrovny,30,,normal,RSSSF
+1983-0082,Dinamo Minsk,Alexandr Prokopenko,27,,normal,RSSSF
+1983-0082,Dinamo Minsk,Georgiy Kondratyev,48,,normal,RSSSF
+1983-0082,Dinamo Minsk,Igor Gurinovich,67,,normal,RSSSF
+1983-0082,Dinamo Minsk,Sergei Gotsmanov,75,,normal,RSSSF
+1983-0083,CSKA Moscow,Viktor Kolyadko,64,,normal,RSSSF
+1983-0083,Žalgiris,Sigitas Jakubauskas,24,,normal,RSSSF
+1983-0083,Žalgiris,Sigitas Jakubauskas,85,,normal,RSSSF
 1983-0084,Dynamo Moscow,Valeriy Matyunin,64,,normal,RSSSF
 1983-0084,Torpedo Kutaisi,Efik Ugulava,38,,normal,RSSSF
 1983-0085,Chornomorets Odesa,Vladimir Pokonin,20,,normal,RSSSF
@@ -27840,11 +27839,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1985-0190,Zenit Saint Petersburg,Vyacheslav Melnikov,63,,normal,RSSSF
 1985-0190,Zenit Saint Petersburg,Vladimir Klementyev,79,,normal,RSSSF
 1985-0190,Chornomorets Odesa,Vladimir Ploskina,67,,penalti,RSSSF
-1985-0191,Dinamo Minsk,Georgiy Kondratyev,29,,normal,RSSSF
-1985-0191,Dinamo Minsk,Georgiy Kondratyev,57,,normal,RSSSF
-1985-0191,Dnipro,Oleg Protasov,27,,normal,RSSSF
-1985-0192,Spartak Moscow,Andrei Rudakov,11,,normal,RSSSF
-1985-0192,Spartak Moscow,Sergei Rodionov,13,,normal,RSSSF
+1985-0191,Spartak Moscow,Andrei Rudakov,11,,normal,RSSSF
+1985-0191,Spartak Moscow,Sergei Rodionov,13,,normal,RSSSF
+1985-0192,Dinamo Minsk,Georgiy Kondratyev,29,,normal,RSSSF
+1985-0192,Dinamo Minsk,Georgiy Kondratyev,57,,normal,RSSSF
+1985-0192,Dnipro,Oleg Protasov,27,,normal,RSSSF
 1985-0193,Zenit Saint Petersburg,Yuriy Gerasimov,16,,normal,RSSSF
 1985-0193,Ararat Yerevan,Albert Sarkisyan,63,,normal,RSSSF
 1985-0194,Dynamo Moscow,Viktor Vasilyev,73,,normal,RSSSF
@@ -29282,12 +29281,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1988-0008,Dinamo Tbilisi,Tengiz Sulakvelidze,29,,normal,RSSSF
 1988-0008,Dinamo Tbilisi,Gia Guruli,39,,penalti,RSSSF
 1988-0008,Dinamo Minsk,Andrei Zygmantovich,43,,penalti,RSSSF
-1988-0009,Ararat Yerevan,Ashot Khachatryan,48,,normal,RSSSF
-1988-0010,Chornomorets Odesa,Alexandr Shcherbakov,29,,normal,RSSSF
-1988-0011,Dnipro,Yevgeniy Shakhov,18,,normal,RSSSF
-1988-0011,Metalist Kharkiv,Oleg Morozov,10,,normal,RSSSF
-1988-0012,Shakhtar Donetsk,Alexei Kobozev,14,,normal,RSSSF
-1988-0012,Dynamo Kyiv,Alexandr Zavarov,72,,normal,RSSSF
+1988-0009,Shakhtar Donetsk,Alexei Kobozev,14,,normal,RSSSF
+1988-0009,Dynamo Kyiv,Alexandr Zavarov,72,,normal,RSSSF
+1988-0010,Ararat Yerevan,Ashot Khachatryan,48,,normal,RSSSF
+1988-0011,Chornomorets Odesa,Alexandr Shcherbakov,29,,normal,RSSSF
+1988-0012,Dnipro,Yevgeniy Shakhov,18,,normal,RSSSF
+1988-0012,Metalist Kharkiv,Oleg Morozov,10,,normal,RSSSF
 1988-0014,Dynamo Moscow,Boris Pozdnyakov,41,,normal,RSSSF
 1988-0014,Dynamo Moscow,Alexandr Borodyuk,54,,penalti,RSSSF
 1988-0015,Zenit Saint Petersburg,Sergei Dmitriyev,15,,normal,RSSSF
@@ -30791,21 +30790,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0055,Shakhtar Donetsk,Alexei Kobozev,64,,normal,RSSSF
 1991-0055,Chornomorets Odesa,Igor Savelyev,66,,normal,RSSSF
 1991-0055,Chornomorets Odesa,Ivan Getsko,86,,penalti,RSSSF
-1991-0056,Dnipro,Dmitriy Mikhailenko,5,,normal,RSSSF
-1991-0056,Spartak Vladikavkaz,Bakhva Tedeyev,3,,normal,RSSSF
-1991-0058,Chornomorets Odesa,Igor Savelyev,56,,normal,RSSSF
-1991-0058,Chornomorets Odesa,Oleg Koshelyuk,59,,normal,RSSSF
-1991-0058,Chornomorets Odesa,Alexandr Spitsyn,60,,normal,RSSSF
-1991-0059,Dinamo Minsk,Erik Yakhimovich,42,,normal,RSSSF
-1991-0059,Dinamo Minsk,Ruslan Uzakov,70,,contra,RSSSF
-1991-0059,Pakhtakor,Igor Shkvyrin,89,,penalti,RSSSF
-1991-0060,Lokomotiv Moscow,Oleg Samatov,86,,normal,RSSSF
-1991-0060,Dynamo Kyiv,Sergei Yuran,50,,normal,RSSSF
-1991-0060,Dynamo Kyiv,Oleg Salenko,63,,normal,RSSSF
-1991-0061,Dynamo Moscow,Sergei Kiryakov,10,,normal,RSSSF
-1991-0061,Dynamo Moscow,Igor Kolyvanov,18,,normal,RSSSF
-1991-0062,Spartak Moscow,Gennadiy Perepadenko,35,,normal,RSSSF
-1991-0062,Spartak Moscow,Vasiliy Kulkov,66,,normal,RSSSF
+1991-0056,Dinamo Minsk,Erik Yakhimovich,42,,normal,RSSSF
+1991-0056,Dinamo Minsk,Ruslan Uzakov,70,,contra,RSSSF
+1991-0056,Pakhtakor,Igor Shkvyrin,89,,penalti,RSSSF
+1991-0057,Dnipro,Dmitriy Mikhailenko,5,,normal,RSSSF
+1991-0057,Spartak Vladikavkaz,Bakhva Tedeyev,3,,normal,RSSSF
+1991-0059,Spartak Moscow,Gennadiy Perepadenko,35,,normal,RSSSF
+1991-0059,Spartak Moscow,Vasiliy Kulkov,66,,normal,RSSSF
+1991-0060,Chornomorets Odesa,Igor Savelyev,56,,normal,RSSSF
+1991-0060,Chornomorets Odesa,Oleg Koshelyuk,59,,normal,RSSSF
+1991-0060,Chornomorets Odesa,Alexandr Spitsyn,60,,normal,RSSSF
+1991-0061,Lokomotiv Moscow,Oleg Samatov,86,,normal,RSSSF
+1991-0061,Dynamo Kyiv,Sergei Yuran,50,,normal,RSSSF
+1991-0061,Dynamo Kyiv,Oleg Salenko,63,,normal,RSSSF
+1991-0062,Dynamo Moscow,Sergei Kiryakov,10,,normal,RSSSF
+1991-0062,Dynamo Moscow,Igor Kolyvanov,18,,normal,RSSSF
 1991-0065,Dynamo Moscow,Igor Kolyvanov,19,,penalti,RSSSF
 1991-0065,Dynamo Moscow,Igor Kolyvanov,23,,normal,RSSSF
 1991-0065,Dynamo Moscow,Igor Kolyvanov,39,,normal,RSSSF
@@ -30879,24 +30878,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0099,Metalurh Zaporizhzhia,Sergei Puchkov,84,,penalti,RSSSF
 1991-0100,Spartak Vladikavkaz,Anri Bestayev,1,,normal,RSSSF
 1991-0100,Spartak Vladikavkaz,Viktor Vasilyev,64,,normal,RSSSF
-1991-0102,Ararat Yerevan,Yervand Sukiasyan,62,,normal,RSSSF
-1991-0102,Ararat Yerevan,Albert Sarkisyan,65,,penalti,RSSSF
-1991-0102,Pakhtakor,Gintaras Kvitkauskas,36,,normal,RSSSF
-1991-0103,Dinamo Minsk,Viktor Sokol,7,,normal,RSSSF
-1991-0103,Dinamo Minsk,Viktor Sokol,34,,normal,RSSSF
-1991-0103,Dinamo Minsk,Viktor Sokol,35,,penalti,RSSSF
-1991-0103,Dinamo Minsk,Valeriy Velichko,33,,normal,RSSSF
-1991-0103,Dnipro,Vladimir Bagmut,71,,penalti,RSSSF
-1991-0104,Dynamo Moscow,Andrei Kobelev,2,,normal,RSSSF
-1991-0104,Spartak Moscow,Andrei Mokh,51,,normal,RSSSF
-1991-0105,Metalist Kharkiv,Guram Ajoyev,75,,normal,RSSSF
-1991-0105,Metalist Kharkiv,Sergei Kandaurov,77,,normal,RSSSF
-1991-0105,Shakhtar Donetsk,Alexei Kobozev,28,,normal,RSSSF
-1991-0105,Shakhtar Donetsk,Igor Stolovitskiy,76,,normal,RSSSF
-1991-0106,Metalurh Zaporizhzhia,Sergei Kuznetsov,29,,normal,RSSSF
-1991-0106,Metalurh Zaporizhzhia,Yuriy Vernidub,51,,normal,RSSSF
-1991-0107,Spartak Vladikavkaz,Nazim Suleymanov,79,,normal,RSSSF
-1991-0107,Dynamo Kyiv,Nikolai Yurchenko,58,,normal,RSSSF
+1991-0102,Dinamo Minsk,Viktor Sokol,7,,normal,RSSSF
+1991-0102,Dinamo Minsk,Viktor Sokol,34,,normal,RSSSF
+1991-0102,Dinamo Minsk,Viktor Sokol,35,,penalti,RSSSF
+1991-0102,Dinamo Minsk,Valeriy Velichko,33,,normal,RSSSF
+1991-0102,Dnipro,Vladimir Bagmut,71,,penalti,RSSSF
+1991-0103,Dynamo Moscow,Andrei Kobelev,2,,normal,RSSSF
+1991-0103,Spartak Moscow,Andrei Mokh,51,,normal,RSSSF
+1991-0104,Metalist Kharkiv,Guram Ajoyev,75,,normal,RSSSF
+1991-0104,Metalist Kharkiv,Sergei Kandaurov,77,,normal,RSSSF
+1991-0104,Shakhtar Donetsk,Alexei Kobozev,28,,normal,RSSSF
+1991-0104,Shakhtar Donetsk,Igor Stolovitskiy,76,,normal,RSSSF
+1991-0105,Metalurh Zaporizhzhia,Sergei Kuznetsov,29,,normal,RSSSF
+1991-0105,Metalurh Zaporizhzhia,Yuriy Vernidub,51,,normal,RSSSF
+1991-0106,Spartak Vladikavkaz,Nazim Suleymanov,79,,normal,RSSSF
+1991-0106,Dynamo Kyiv,Nikolai Yurchenko,58,,normal,RSSSF
+1991-0107,Ararat Yerevan,Yervand Sukiasyan,62,,normal,RSSSF
+1991-0107,Ararat Yerevan,Albert Sarkisyan,65,,penalti,RSSSF
+1991-0107,Pakhtakor,Gintaras Kvitkauskas,36,,normal,RSSSF
 1991-0108,CSKA Moscow,Oleg Sergeyev,23,,normal,RSSSF
 1991-0108,CSKA Moscow,Dmitriy Kuznetsov,50,,penalti,RSSSF
 1991-0108,CSKA Moscow,Igor Korneyev,67,,normal,RSSSF
@@ -31070,20 +31069,20 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1991-0174,Pakhtakor,Abdukahar Marufaliyev,89,,normal,RSSSF
 1991-0174,Dynamo Moscow,Viktor Leonenko,21,,normal,RSSSF
 1991-0174,Dynamo Moscow,Sergei Kiryakov,73,,normal,RSSSF
-1991-0177,Metalurh Zaporizhzhia,Yuriy Dudnik,16,,normal,RSSSF
-1991-0177,Metalurh Zaporizhzhia,Oleg Golovan,49,,normal,RSSSF
-1991-0177,Dynamo Kyiv,Akhrik Tsveiba,43,,normal,RSSSF
-1991-0178,Spartak Vladikavkaz,Nazim Suleymanov,20,,normal,RSSSF
-1991-0178,Spartak Vladikavkaz,Sergei Gazdanov,83,,normal,RSSSF
-1991-0179,Torpedo Moscow,Sergei Agashkov,20,,penalti,RSSSF
-1991-0179,Torpedo Moscow,Gennadiy Grishin,49,,normal,RSSSF
-1991-0180,CSKA Moscow,Igor Korneyev,29,,normal,RSSSF
-1991-0180,CSKA Moscow,Oleg Sergeyev,87,,normal,RSSSF
-1991-0180,Pamir Dushanbe,Rashid Rahimov,89,,normal,RSSSF
-1991-0181,Metalist Kharkiv,Yuriy Tarasov,90,,normal,RSSSF
-1991-0181,Spartak Moscow,Alexandr Mostovoi,51,,penalti,RSSSF
-1991-0181,Spartak Moscow,Valeriy Karpin,78,,normal,RSSSF
-1991-0181,Spartak Moscow,Valeriy Karpin,87,,normal,RSSSF
+1991-0177,Metalist Kharkiv,Yuriy Tarasov,90,,normal,RSSSF
+1991-0177,Spartak Moscow,Alexandr Mostovoi,51,,penalti,RSSSF
+1991-0177,Spartak Moscow,Valeriy Karpin,78,,normal,RSSSF
+1991-0177,Spartak Moscow,Valeriy Karpin,87,,normal,RSSSF
+1991-0178,Metalurh Zaporizhzhia,Yuriy Dudnik,16,,normal,RSSSF
+1991-0178,Metalurh Zaporizhzhia,Oleg Golovan,49,,normal,RSSSF
+1991-0178,Dynamo Kyiv,Akhrik Tsveiba,43,,normal,RSSSF
+1991-0179,Spartak Vladikavkaz,Nazim Suleymanov,20,,normal,RSSSF
+1991-0179,Spartak Vladikavkaz,Sergei Gazdanov,83,,normal,RSSSF
+1991-0180,Torpedo Moscow,Sergei Agashkov,20,,penalti,RSSSF
+1991-0180,Torpedo Moscow,Gennadiy Grishin,49,,normal,RSSSF
+1991-0181,CSKA Moscow,Igor Korneyev,29,,normal,RSSSF
+1991-0181,CSKA Moscow,Oleg Sergeyev,87,,normal,RSSSF
+1991-0181,Pamir Dushanbe,Rashid Rahimov,89,,normal,RSSSF
 1991-0182,Ararat Yerevan,Artashes Adamyan,17,,normal,RSSSF
 1991-0182,Ararat Yerevan,Karen Markosyan,40,,normal,RSSSF
 1991-0182,Shakhtar Donetsk,Sergei Rebrov,78,,normal,RSSSF

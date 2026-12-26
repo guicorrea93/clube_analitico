@@ -820,7 +820,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1963/64,11,Daring Club de Bruxelles,30,8,9,13,41,48,25,0,,Wikipédia (ordem oficial),
 1963/64,12,Club Brugge,30,8,8,14,35,48,24,0,,Wikipédia (ordem oficial),
 1963/64,13,Sint-Truiden,30,8,8,14,36,50,24,0,,Wikipédia (ordem oficial),
-1963/64,14,Turnhout,30,7,10,13,28,50,24,0,rebaixado,Wikipédia (ordem oficial),
+1963/64,14,Turnhout,30,7,10,13,28,50,24,0,rebaixado,Wikipédia (ordem oficial),rebaixado fora de campo: excluído da 1ª divisão por corrupção (terminou em 14º)
 1963/64,15,Berchem Sport,30,8,6,16,29,49,22,0,,Wikipédia (ordem oficial),
 1963/64,16,KV Mechelen,30,3,10,17,20,47,16,0,rebaixado,Wikipédia (ordem oficial),
 1964/65,1,Anderlecht,30,24,3,3,87,22,51,0,campeao,Wikipédia (ordem oficial),
@@ -1481,15 +1481,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,7,Lokeren,34,15,10,9,43,33,55,0,,Wikipédia (ordem oficial),
 2001/02,8,Sint-Truiden,34,16,5,13,52,47,53,0,,Wikipédia (ordem oficial),
 2001/02,9,Germinal Beerschot,34,11,16,7,68,51,49,0,,Wikipédia (ordem oficial),
-2001/02,10,RWD Molenbeek,34,13,5,16,50,59,44,0,rebaixado,Wikipédia (ordem oficial),
+2001/02,10,RWD Molenbeek,34,13,5,16,50,59,44,0,rebaixado,Wikipédia (ordem oficial),rebaixado para a 3ª divisão por ficar sem a licença profissional (terminou em 10º)
 2001/02,11,RAA Louviéroise,34,12,8,14,41,52,44,0,,Wikipédia (ordem oficial),
 2001/02,12,Charleroi,34,11,6,17,40,63,39,0,,Wikipédia (ordem oficial),
 2001/02,13,KFC Lommel SK,34,10,9,15,54,66,39,0,,Wikipédia (ordem oficial),
 2001/02,14,Westerlo,34,9,9,16,49,61,36,0,,Wikipédia (ordem oficial),
 2001/02,15,Lierse,34,9,8,17,55,65,35,0,,Wikipédia (ordem oficial),
 2001/02,16,Antwerp,34,7,10,17,47,67,31,0,,Wikipédia (ordem oficial),
-2001/02,17,Eendracht Aalst,34,4,9,21,32,73,21,0,rebaixado,Wikipédia (ordem oficial),
-2001/02,18,KSK Beveren,34,2,8,24,30,91,14,0,,Wikipédia (ordem oficial),
+2001/02,17,Eendracht Aalst,34,4,9,21,32,73,21,0,rebaixado,Wikipédia (ordem oficial),rebaixado; ficou também sem a licença profissional
+2001/02,18,KSK Beveren,34,2,8,24,30,91,14,0,,Wikipédia (ordem oficial),rebaixado em campo (18º) e readmitido: o RWD Molenbeek e o Eendracht Aalst ficaram sem a licença profissional
 2002/03,1,Club Brugge,32,25,4,3,96,33,79,0,campeao,Wikipédia (ordem oficial),
 2002/03,2,Anderlecht,32,23,2,7,72,33,71,0,,Wikipédia (ordem oficial),
 2002/03,3,Lokeren,32,18,6,8,69,51,60,0,,Wikipédia (ordem oficial),
@@ -1633,7 +1633,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,15,Roeselare,28,4,6,18,29,58,18,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),
 2009/10,16,Excelsior Mouscron,0,0,0,0,0,0,0,0,rebaixado,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),saiu em dezembro de 2009 (falência); os jogos dele foram anulados
 2010/11,1,Genk,40,25,8,7,80,39,51,-32,campeao,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 32 de partida (a metade dos pontos da fase regular) mais os do play-off
-2010/11,2,Standard Liège,40,23,6,11,68,44,26,-49,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 0 de partida (a metade dos pontos da fase regular) mais os do play-off
+2010/11,2,Standard Liège,40,23,6,11,68,44,51,-24,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),"pontos do play-off do título: 25 de partida (a metade dos pontos da fase regular) mais os do play-off; empatado com o Genk em 51 pontos, ficou em 2º: o meio ponto do arredondamento (24,5 para 25) sai no desempate (RSSSF e Wikipédia)"
 2010/11,3,Anderlecht,40,22,10,8,72,36,44,-32,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 33 de partida (a metade dos pontos da fase regular) mais os do play-off
 2010/11,4,Club Brugge,40,20,9,11,73,41,43,-26,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 27 de partida (a metade dos pontos da fase regular) mais os do play-off
 2010/11,5,Gent,40,17,10,13,68,64,33,-28,,Wikipédia (play-off do título; depois a fase regular e o play-off de rebaixamento),pontos do play-off do título: 29 de partida (a metade dos pontos da fase regular) mais os do play-off

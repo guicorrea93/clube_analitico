@@ -122,6 +122,17 @@ NAO_REBAIXADOS: dict[tuple, str] = {
                                  "competitions\")"),
     ("2010", "AC Oulu"): ("não recebeu a licença para 2011 e jogou a 2ª divisão (RSSSF, finhist.html: \"AC Oulu did not get "
                           "a licence to the Premier Division and played in Division One instead\")"),
+    # (item 1 do parecer de 26/12/2026, D-18: fora da zona de queda e sem a licença não é queda)
+    ("2014", "Myllykosken Pallo −47"): ("8º, fora da zona de queda (a RSSSF, fin2014.html, risca a linha depois do 11º): ficou sem a licença "
+                       "para 2015 por problemas financeiros (RSSSF: \"MyPa-47 and Honka were refused licenses for 2015 for "
+                       "financial reasons\")"),
+    ("2014", "Honka"): ("11º, fora da zona de queda (a RSSSF, fin2014.html, risca a linha depois do 11º): ficou sem a "
+                        "licença para 2015 por problemas financeiros (RSSSF: \"MyPa-47 and Honka were refused licenses for "
+                        "2015 for financial reasons\")"),
+    ("2023", "Honka"): ("5º, no grupo do título: ficou sem a licença da 1ª divisão para 2024 e foi para a 4ª divisão (RSSSF, "
+                        "fin2023.html: \"Honka were denied a first level license for the 2024 season ... they therefore "
+                        "were relegated to the fourth level\"; Wikipédia, 2024 Veikkausliiga: \"Honka were demoted due to "
+                        "bankruptcy\"); a vaga ficou com o Gnistan"),
 }
 REBAIXADOS_SEM_SEGUINTE: dict[str, tuple[set, str]] = {}
 REBAIXADOS_PELA_MARCA: set = set()

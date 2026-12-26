@@ -1,0 +1,1442 @@
+[
+{
+"id": "4555723",
+"data": "2025-02-28",
+"gm": 2,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "4555725",
+"data": "2025-03-01",
+"gm": 1,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573656",
+"data": "2025-04-01",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573654",
+"data": "2025-04-01",
+"gm": 0,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573655",
+"data": "2025-04-01",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Gareji"
+},
+{
+"id": "4573450",
+"data": "2025-03-05",
+"gm": 1,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573452",
+"data": "2025-03-05",
+"gm": 2,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573449",
+"data": "2025-03-06",
+"gm": 0,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573453",
+"data": "2025-03-06",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573451",
+"data": "2025-03-06",
+"gm": 0,
+"gv": 0,
+"m": "FC Gareji",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573455",
+"data": "2025-03-09",
+"gm": 1,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Telavi"
+},
+{
+"id": "4573457",
+"data": "2025-03-10",
+"gm": 0,
+"gv": 0,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573458",
+"data": "2025-03-10",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573454",
+"data": "2025-03-10",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Gagra"
+},
+{
+"id": "4573456",
+"data": "2025-03-11",
+"gm": 3,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gareji"
+},
+{
+"id": "4573463",
+"data": "2025-03-15",
+"gm": 1,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573459",
+"data": "2025-03-15",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573461",
+"data": "2025-03-15",
+"gm": 1,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573462",
+"data": "2025-03-16",
+"gm": 0,
+"gv": 1,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Gareji"
+},
+{
+"id": "4573460",
+"data": "2025-03-16",
+"gm": 0,
+"gv": 2,
+"m": "FC Gagra",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573464",
+"data": "2025-03-28",
+"gm": 0,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Gagra"
+},
+{
+"id": "4573467",
+"data": "2025-03-28",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Gareji"
+},
+{
+"id": "4573466",
+"data": "2025-03-28",
+"gm": 0,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573465",
+"data": "2025-03-28",
+"gm": 1,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573468",
+"data": "2025-03-28",
+"gm": 6,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Telavi"
+},
+{
+"id": "4573471",
+"data": "2025-04-05",
+"gm": 0,
+"gv": 4,
+"m": "FC Gagra",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573472",
+"data": "2025-04-05",
+"gm": 1,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573469",
+"data": "2025-04-05",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573470",
+"data": "2025-04-05",
+"gm": 4,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573473",
+"data": "2025-04-06",
+"gm": 1,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Gareji"
+},
+{
+"id": "4573477",
+"data": "2025-04-09",
+"gm": 2,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573475",
+"data": "2025-04-09",
+"gm": 0,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573474",
+"data": "2025-04-09",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573476",
+"data": "2025-04-10",
+"gm": 0,
+"gv": 1,
+"m": "FC Gareji",
+"v": "FC Gagra"
+},
+{
+"id": "4573478",
+"data": "2025-04-10",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Telavi"
+},
+{
+"id": "4573482",
+"data": "2025-04-13",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573481",
+"data": "2025-04-13",
+"gm": 2,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573480",
+"data": "2025-04-14",
+"gm": 2,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Gareji"
+},
+{
+"id": "4573483",
+"data": "2025-04-14",
+"gm": 0,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Gagra"
+},
+{
+"id": "4573479",
+"data": "2025-04-14",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573487",
+"data": "2025-04-17",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573486",
+"data": "2025-04-19",
+"gm": 0,
+"gv": 1,
+"m": "FC Gagra",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573485",
+"data": "2025-04-19",
+"gm": 0,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573488",
+"data": "2025-04-19",
+"gm": 7,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Telavi"
+},
+{
+"id": "4573484",
+"data": "2025-04-19",
+"gm": 1,
+"gv": 1,
+"m": "FC Gareji",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573491",
+"data": "2025-04-24",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573492",
+"data": "2025-04-24",
+"gm": 0,
+"gv": 1,
+"m": "FC Gareji",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573489",
+"data": "2025-04-24",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Gagra"
+},
+{
+"id": "4573493",
+"data": "2025-04-25",
+"gm": 2,
+"gv": 1,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573490",
+"data": "2025-04-25",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573495",
+"data": "2025-04-28",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Gagra"
+},
+{
+"id": "4573498",
+"data": "2025-04-28",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573496",
+"data": "2025-04-29",
+"gm": 1,
+"gv": 0,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Telavi"
+},
+{
+"id": "4573494",
+"data": "2025-04-29",
+"gm": 0,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573497",
+"data": "2025-04-29",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Batumi",
+"v": "FC Gareji"
+},
+{
+"id": "4573499",
+"data": "2025-05-02",
+"gm": 1,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573503",
+"data": "2025-05-03",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573500",
+"data": "2025-05-03",
+"gm": 2,
+"gv": 1,
+"m": "FC Gareji",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573501",
+"data": "2025-05-03",
+"gm": 1,
+"gv": 3,
+"m": "FC Telavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573502",
+"data": "2025-05-03",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573508",
+"data": "2025-05-07",
+"gm": 0,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573507",
+"data": "2025-05-07",
+"gm": 0,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gagra"
+},
+{
+"id": "4573504",
+"data": "2025-05-07",
+"gm": 2,
+"gv": 3,
+"m": "Dinamo Batumi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573506",
+"data": "2025-05-08",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "4573505",
+"data": "2025-05-08",
+"gm": 4,
+"gv": 1,
+"m": "FC Gareji",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573513",
+"data": "2025-05-11",
+"gm": 2,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573510",
+"data": "2025-05-11",
+"gm": 1,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573509",
+"data": "2025-05-12",
+"gm": 1,
+"gv": 2,
+"m": "FC Gareji",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573511",
+"data": "2025-05-12",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573512",
+"data": "2025-05-12",
+"gm": 2,
+"gv": 3,
+"m": "FC Telavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573516",
+"data": "2025-05-15",
+"gm": 0,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573517",
+"data": "2025-05-16",
+"gm": 0,
+"gv": 0,
+"m": "FC Gareji",
+"v": "FC Telavi"
+},
+{
+"id": "4573518",
+"data": "2025-05-16",
+"gm": 2,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573514",
+"data": "2025-05-16",
+"gm": 0,
+"gv": 3,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573559",
+"data": "2025-05-16",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573520",
+"data": "2025-05-20",
+"gm": 4,
+"gv": 3,
+"m": "FC Dila Gori",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573521",
+"data": "2025-05-20",
+"gm": 1,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573523",
+"data": "2025-05-20",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573519",
+"data": "2025-05-21",
+"gm": 1,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Gareji"
+},
+{
+"id": "4573522",
+"data": "2025-05-21",
+"gm": 1,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573526",
+"data": "2025-05-24",
+"gm": 1,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573528",
+"data": "2025-05-24",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573527",
+"data": "2025-05-25",
+"gm": 3,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Telavi"
+},
+{
+"id": "4573524",
+"data": "2025-05-25",
+"gm": 3,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573525",
+"data": "2025-05-25",
+"gm": 1,
+"gv": 1,
+"m": "FC Gareji",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573533",
+"data": "2025-05-28",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573531",
+"data": "2025-05-29",
+"gm": 0,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Gareji"
+},
+{
+"id": "4573532",
+"data": "2025-05-29",
+"gm": 1,
+"gv": 3,
+"m": "FC Telavi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573529",
+"data": "2025-05-29",
+"gm": 3,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "4573530",
+"data": "2025-05-29",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Batumi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573536",
+"data": "2025-08-02",
+"gm": 2,
+"gv": 3,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "4573534",
+"data": "2025-08-02",
+"gm": 2,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573535",
+"data": "2025-08-03",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Gareji"
+},
+{
+"id": "4573538",
+"data": "2025-08-03",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Gagra"
+},
+{
+"id": "4573537",
+"data": "2025-08-04",
+"gm": 1,
+"gv": 4,
+"m": "Dinamo Batumi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573540",
+"data": "2025-08-09",
+"gm": 0,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573542",
+"data": "2025-08-09",
+"gm": 1,
+"gv": 1,
+"m": "FC Telavi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573539",
+"data": "2025-08-10",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573543",
+"data": "2025-08-10",
+"gm": 0,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573541",
+"data": "2025-08-11",
+"gm": 0,
+"gv": 1,
+"m": "FC Gareji",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573545",
+"data": "2025-08-16",
+"gm": 1,
+"gv": 3,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573544",
+"data": "2025-08-17",
+"gm": 0,
+"gv": 6,
+"m": "FC Dila Gori",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573547",
+"data": "2025-08-17",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Telavi"
+},
+{
+"id": "4573546",
+"data": "2025-08-17",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Gagra"
+},
+{
+"id": "4573548",
+"data": "2025-08-18",
+"gm": 2,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gareji"
+},
+{
+"id": "4573552",
+"data": "2025-08-23",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573553",
+"data": "2025-08-23",
+"gm": 0,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573550",
+"data": "2025-08-23",
+"gm": 0,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573551",
+"data": "2025-08-24",
+"gm": 2,
+"gv": 0,
+"m": "FC Gagra",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573549",
+"data": "2025-08-24",
+"gm": 2,
+"gv": 2,
+"m": "FC Gareji",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573555",
+"data": "2025-08-29",
+"gm": 0,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Gareji"
+},
+{
+"id": "4573556",
+"data": "2025-08-29",
+"gm": 0,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573554",
+"data": "2025-08-29",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573558",
+"data": "2025-08-30",
+"gm": 1,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Gagra"
+},
+{
+"id": "4573557",
+"data": "2025-08-30",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Telavi"
+},
+{
+"id": "4573563",
+"data": "2025-09-13",
+"gm": 6,
+"gv": 2,
+"m": "Torpedo Kutaisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573515",
+"data": "2025-09-13",
+"gm": 0,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "4573562",
+"data": "2025-09-13",
+"gm": 0,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Gareji"
+},
+{
+"id": "4573561",
+"data": "2025-09-14",
+"gm": 0,
+"gv": 2,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573560",
+"data": "2025-09-14",
+"gm": 2,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573564",
+"data": "2025-09-19",
+"gm": 1,
+"gv": 2,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573568",
+"data": "2025-09-19",
+"gm": 2,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573567",
+"data": "2025-09-19",
+"gm": 1,
+"gv": 3,
+"m": "Dinamo Batumi",
+"v": "FC Telavi"
+},
+{
+"id": "4573566",
+"data": "2025-09-20",
+"gm": 2,
+"gv": 4,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573565",
+"data": "2025-09-20",
+"gm": 2,
+"gv": 2,
+"m": "FC Gareji",
+"v": "FC Gagra"
+},
+{
+"id": "4573573",
+"data": "2025-09-27",
+"gm": 4,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Gagra"
+},
+{
+"id": "4573570",
+"data": "2025-09-27",
+"gm": 1,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573571",
+"data": "2025-09-28",
+"gm": 1,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Gareji"
+},
+{
+"id": "4573569",
+"data": "2025-09-28",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573572",
+"data": "2025-09-28",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573577",
+"data": "2025-10-03",
+"gm": 2,
+"gv": 2,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573578",
+"data": "2025-10-03",
+"gm": 1,
+"gv": 3,
+"m": "FC Gareji",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573576",
+"data": "2025-10-03",
+"gm": 1,
+"gv": 3,
+"m": "FC Gagra",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573574",
+"data": "2025-10-03",
+"gm": 1,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Telavi"
+},
+{
+"id": "4573575",
+"data": "2025-10-03",
+"gm": 2,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573579",
+"data": "2025-10-17",
+"gm": 0,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573580",
+"data": "2025-10-17",
+"gm": 3,
+"gv": 2,
+"m": "FC Gareji",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573582",
+"data": "2025-10-17",
+"gm": 0,
+"gv": 2,
+"m": "FC Gagra",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573581",
+"data": "2025-10-18",
+"gm": 2,
+"gv": 3,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573583",
+"data": "2025-10-18",
+"gm": 1,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573588",
+"data": "2025-10-21",
+"gm": 5,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "FC Gagra"
+},
+{
+"id": "4573586",
+"data": "2025-10-21",
+"gm": 3,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573584",
+"data": "2025-10-22",
+"gm": 0,
+"gv": 1,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Telavi"
+},
+{
+"id": "4573587",
+"data": "2025-10-22",
+"gm": 2,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573585",
+"data": "2025-10-22",
+"gm": 1,
+"gv": 4,
+"m": "Dinamo Batumi",
+"v": "FC Gareji"
+},
+{
+"id": "4573593",
+"data": "2025-10-26",
+"gm": 2,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573591",
+"data": "2025-10-26",
+"gm": 4,
+"gv": 1,
+"m": "FC Gagra",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573590",
+"data": "2025-10-27",
+"gm": 2,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573592",
+"data": "2025-10-27",
+"gm": 3,
+"gv": 1,
+"m": "Dinamo Tbilisi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573589",
+"data": "2025-10-28",
+"gm": 1,
+"gv": 4,
+"m": "FC Gareji",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573598",
+"data": "2025-11-02",
+"gm": 1,
+"gv": 3,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Gareji"
+},
+{
+"id": "4573595",
+"data": "2025-11-02",
+"gm": 3,
+"gv": 0,
+"m": "Dinamo Tbilisi",
+"v": "FC Telavi"
+},
+{
+"id": "4573596",
+"data": "2025-11-02",
+"gm": 1,
+"gv": 1,
+"m": "FC Samgurali Tskaltubo",
+"v": "FC Gagra"
+},
+{
+"id": "4573597",
+"data": "2025-11-03",
+"gm": 1,
+"gv": 0,
+"m": "FC Dila Gori",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573594",
+"data": "2025-11-04",
+"gm": 0,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573602",
+"data": "2025-11-07",
+"gm": 0,
+"gv": 1,
+"m": "FC Gareji",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573599",
+"data": "2025-11-07",
+"gm": 1,
+"gv": 3,
+"m": "FC Gagra",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573600",
+"data": "2025-11-08",
+"gm": 0,
+"gv": 2,
+"m": "FC Telavi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573603",
+"data": "2025-11-08",
+"gm": 5,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573601",
+"data": "2025-11-08",
+"gm": 2,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573607",
+"data": "2025-11-21",
+"gm": 0,
+"gv": 1,
+"m": "FC Kolkheti-1913 Poti",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573605",
+"data": "2025-11-21",
+"gm": 3,
+"gv": 3,
+"m": "FC Gareji",
+"v": "FC Telavi"
+},
+{
+"id": "4573606",
+"data": "2025-11-21",
+"gm": 2,
+"gv": 4,
+"m": "Dinamo Tbilisi",
+"v": "FC Gagra"
+},
+{
+"id": "4573604",
+"data": "2025-11-21",
+"gm": 1,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573608",
+"data": "2025-11-22",
+"gm": 2,
+"gv": 4,
+"m": "FC Samgurali Tskaltubo",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573610",
+"data": "2025-11-25",
+"gm": 4,
+"gv": 1,
+"m": "FC Gagra",
+"v": "FC Gareji"
+},
+{
+"id": "4573611",
+"data": "2025-11-25",
+"gm": 1,
+"gv": 2,
+"m": "FC Telavi",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573609",
+"data": "2025-11-26",
+"gm": 1,
+"gv": 0,
+"m": "Iberia 1999 Tbilisi",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573612",
+"data": "2025-11-26",
+"gm": 4,
+"gv": 0,
+"m": "Torpedo Kutaisi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573613",
+"data": "2025-11-26",
+"gm": 2,
+"gv": 1,
+"m": "FC Dila Gori",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573617",
+"data": "2025-11-30",
+"gm": 0,
+"gv": 4,
+"m": "FC Gareji",
+"v": "Iberia 1999 Tbilisi"
+},
+{
+"id": "4573618",
+"data": "2025-11-30",
+"gm": 1,
+"gv": 4,
+"m": "FC Kolkheti-1913 Poti",
+"v": "FC Dila Gori"
+},
+{
+"id": "4573615",
+"data": "2025-11-30",
+"gm": 2,
+"gv": 2,
+"m": "Dinamo Tbilisi",
+"v": "Torpedo Kutaisi"
+},
+{
+"id": "4573616",
+"data": "2025-11-30",
+"gm": 4,
+"gv": 0,
+"m": "FC Samgurali Tskaltubo",
+"v": "Dinamo Batumi"
+},
+{
+"id": "4573614",
+"data": "2025-12-01",
+"gm": 1,
+"gv": 2,
+"m": "FC Gagra",
+"v": "FC Telavi"
+},
+{
+"id": "4573622",
+"data": "2025-12-05",
+"gm": 3,
+"gv": 2,
+"m": "Dinamo Batumi",
+"v": "FC Kolkheti-1913 Poti"
+},
+{
+"id": "4573619",
+"data": "2025-12-06",
+"gm": 3,
+"gv": 0,
+"m": "FC Telavi",
+"v": "FC Samgurali Tskaltubo"
+},
+{
+"id": "4573623",
+"data": "2025-12-06",
+"gm": 2,
+"gv": 1,
+"m": "Torpedo Kutaisi",
+"v": "FC Gareji"
+},
+{
+"id": "4573620",
+"data": "2025-12-06",
+"gm": 2,
+"gv": 2,
+"m": "FC Dila Gori",
+"v": "Dinamo Tbilisi"
+},
+{
+"id": "4573621",
+"data": "2025-12-06",
+"gm": 2,
+"gv": 1,
+"m": "Iberia 1999 Tbilisi",
+"v": "FC Gagra"
+}
+]

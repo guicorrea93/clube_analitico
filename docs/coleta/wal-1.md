@@ -4,7 +4,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 
 **Edições:** 34, de 1992/93 a 2025/26: os títulos "League of Wales" da lista da RSSSF (walchamp.html). Ficam de fora os play-offs de vaga europeia (desde 2010/11), as barragens e promoções com a 2ª divisão, as ligas regionais de antes de 1992 e 2026/27.
 
-**Total:** 8963 jogos (7327 com data, 6923 com rodada), 28192 gols (11603 com autor: 3248 da RSSSF e 8355 da ESPN), 44 clubes. Sem cartões.
+**Total:** 8963 jogos (7329 com data, 6923 com rodada), 28192 gols (11603 com autor: 3248 da RSSSF e 8355 da ESPN), 44 clubes. Sem cartões.
 
 **Hora:** a hora local do País de Gales (PE-T1), em 5443 jogos, pela ordem única das fontes (PE-57, decisão do Guilherme de 25/12/2026): duas que concordam valem contra uma; sem isso, a da ESPN (desde 2010/11; UTC, no dia do jogo, com o mesmo par e o mesmo placar; 101 jogos com ela no lugar da do ogol e 235 sem a do ogol), depois a do ogol, que vem no horário de Brasília, passada para o fuso da liga (`coleta/comum-europa/fuso.py`). 935 jogos do ogol sem hora (o ogol mostra a meia-noite do dia seguinte na Europa Central, de 19:00 a 21:00 em Brasília; quase todos de 1999/2000 a 2001/02) ficam sem hora. Nenhum jogo muda de dia com a conversão.
 
@@ -77,6 +77,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - tabela da RSSSF x jogos — Aberystwyth Town tabela [38, 15, 10, 13, 57, 56, 55] jogos [38, 15, 10, 13, 57, 55, 55] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Conwy Borough tabela [38, 13, 6, 19, 55, 70, 45] jogos [38, 13, 6, 19, 58, 70, 45] (a tabela da Wikipédia fecha com os jogos)
 - tabela da RSSSF x jogos — Afan Lido tabela [38, 8, 15, 15, 52, 66, 39] jogos [38, 8, 16, 14, 52, 64, 40] (a tabela da Wikipédia fecha com os jogos)
+- Haverfordwest County não está na temporada seguinte, mas não caiu: 16º, saiu para a Welsh Division One por conta própria (Wikipédia, 1993–94 League of Wales: "Resigned for Welsh Division One", a marca do 16º; a RSSSF, wal94.html, não dá a zona): desistência, não queda em campo (D-18)
 
 ### 1994/95
 
@@ -128,7 +129,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - Caersws x The New Saints (1999-03-09): fica 3-1 (RSSSF), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 2-0
 - Caersws x Conwy Borough (1999-03-27): fica 0-3 (RSSSF), que fecha melhor com as tabelas; a matriz da Wikipédia dá 1-3
 - placar diferente — Aberystwyth Town x Conwy Borough (sem data): matriz da Wikipédia 3-0, RSSSF 3-1 (fica a matriz, que fecha igual com as tabelas)
-- 72 jogos sem data (sem par datado no ogol ou na RSSSF; ex.: Aberystwyth Town x Caernarfon Town 1-1)
+- 70 jogos sem data (sem par datado no ogol ou na RSSSF; ex.: Aberystwyth Town x Caernarfon Town 1-1)
 - tabela da Wikipédia x jogos — Connah's Quay Nomads tabela [32, 10, 8, 14, 43, 46, 38] jogos [32, 10, 8, 14, 44, 47, 38] (a tabela da RSSSF fecha com os jogos)
 - tabela da Wikipédia x jogos — Rhyl tabela [32, 7, 2, 23, 40, 80, 23] jogos [32, 7, 2, 23, 41, 81, 23] (a tabela da RSSSF fecha com os jogos)
 - tabela da RSSSF x jogos — Aberystwyth Town tabela [32, 16, 9, 7, 59, 48, 57] jogos [32, 16, 9, 7, 59, 47, 57] (a tabela da Wikipédia fecha com os jogos)
@@ -260,6 +261,7 @@ Gerado por `python coleta/wal-1/importar.py`. Pacote em `data/coleta/wal-1/pacot
 - Bala Town x Connah's Quay Nomads (2013-04-27): fica 1-0 (RSSSF e ogol), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 0-5
 - Connah's Quay Nomads x Bala Town (2013-03-15): fica 0-5 (RSSSF e ogol), que fecha melhor com as tabelas (junto com o outro jogo trocado); a matriz da Wikipédia dá 1-0
 - tabela (Grupo de rebaixamento) da Wikipédia x jogos — Aberystwyth Town tabela [32, 9, 10, 13, 37, 58, 37] jogos [32, 9, 10, 13, 40, 59, 37] (a tabela da RSSSF fecha com os jogos)
+- Llanelli Town não está na temporada seguinte, mas não caiu: 11º, liquidado depois de jogar todos os jogos, o que salvou o Afan Lido (RSSSF, wal2013.html: "on Apr 22, Llanelli were liquidated, after having played all their fixtures; due to this, Afan Lido escaped relegation"): não queda em campo (D-18)
 - 5 jogos com outra hora que a do ogol, pela ordem única das fontes de hora (duas que concordam valem contra uma; sem isso, a ESPN e depois o ogol): Newtown x Carmarthen Town (2012-10-20): 15:45 pela ESPN, 19:30 no ogol; Llanelli Town x Connah's Quay Nomads (2012-11-11): 14:30 pela ESPN, 19:30 no ogol; Carmarthen Town x Prestatyn Town (2012-11-17): 15:45 pela ESPN, 14:30 no ogol; The New Saints x Connah's Quay Nomads (2012-12-21): 19:45 pela ESPN, 14:30 no ogol; Port Talbot Town x The New Saints (2013-03-24): 15:30 pela ESPN, 14:30 no ogol
 
 ### 2013/14

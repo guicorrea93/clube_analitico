@@ -125,22 +125,21 @@ PE-63 (decisão do Guilherme de 26/12/2026): nas temporadas abaixo dos 95% em qu
 |---|---|---|---|---|---|---|---|---|
 | 2004/05 | 212 | 212 | 158 | 74,5% | transfermarkt | 0 | — | 158 |
 | 2005/06 | 240 | 232 | 227 | 97,8% | transfermarkt | 235 | 5 | — |
-| 2006/07 | 1 | 229 | 218 | 95,2% | ESPN/football-data | 1 | 0 | — |
 | 2007/08 | 7 | 217 | 135 | 62,2% | ESPN/football-data | 0 | — | — |
-| 2008/09 | 17 | 231 | 66 | 28,6% | ESPN/football-data | 0 | — | — |
+| 2008/09 | 13 | 231 | 66 | 28,6% | ESPN/football-data | 0 | — | — |
 | 2009/10 | 13 | 239 | 142 | 59,4% | ESPN/football-data | 0 | — | — |
 | 2010/11 | 14 | 238 | 139 | 58,4% | ESPN/football-data | 0 | — | — |
 | 2011/12 | 17 | 223 | 209 | 93,7% | ESPN/football-data | 0 | — | — |
 | 2012/13 | 13 | 226 | 199 | 88,1% | ESPN/football-data | 0 | — | — |
 | 2013/14 | 12 | 306 | 305 | 99,7% | ESPN/football-data | 12 | 0 | — |
-| 2014/15 | 22 | 289 | 288 | 99,7% | ESPN/football-data | 22 | 0 | — |
+| 2014/15 | 20 | 289 | 288 | 99,7% | ESPN/football-data | 20 | 0 | — |
 | 2015/16 | 24 | 228 | 225 | 98,7% | ESPN/football-data | 24 | 0 | — |
 | 2016/17 | 12 | 240 | 235 | 97,9% | ESPN/football-data | 12 | 0 | — |
 | 2017/18 | 2 | 238 | 234 | 98,3% | ESPN/football-data | 2 | 0 | — |
 | 2018/19 | 1 | 239 | 230 | 96,2% | ESPN/football-data | 1 | 0 | — |
 | 2024/25 | 3 | 233 | 233 | 100,0% | ESPN/football-data | 3 | 0 | — |
 
-Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 ficaram sem hora.
+Total: 467 jogos ganharam a hora do ogol (309 pela PE-55 e 158 pela PE-63); 136 ficaram sem hora.
 
 ## Conferência e ocorrências, temporada a temporada
 
@@ -620,6 +619,7 @@ Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 
 - placar diferente na matriz da Wikipédia — Iraklis x Aris Salônica: ogol 2-0; Wikipédia 2-0, 2-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Iraklis x Panionios: ogol 1-2; Wikipédia 1-2, 2-2 (football-data e engsoccerdata = ogol)
 - D-228: 66 jogos sob intervalo de datas na RSSSF ("Round 3 [Oct 2-4]"): 66 com o dia exato de outra fonte (o football-data, igual ao engsoccerdata; 12 trocam o dia do ogol, que põe a rodada num dia só), 0 sem data, 1 com a data fora do intervalo (aviso na observação)
+- datas por duas fontes (parecer de 26/12/2026, item 5): 58 jogos com o dia da RSSSF e do football-data, que concordam; o ogol dá o dia da rodada
 - tabela publicada x jogos (RSSSF) — AEK Atenas tabela [34, 20, 6, 6, 69, 39, 66] jogos [34, 20, 6, 8, 69, 39, 66] (a tabela da Wikipédia fecha com os jogos)
 - tabela publicada x jogos (RSSSF) — Xanthi tabela [34, 11, 8, 16, 36, 43, 41] jogos [34, 11, 8, 15, 36, 43, 41] (a tabela da Wikipédia fecha com os jogos)
 
@@ -663,8 +663,8 @@ Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 
 - placar diferente na matriz da Wikipédia — Ionikos x Egaleo: ogol 0-1; Wikipédia 1-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Ionikos x Ergotelis: ogol 1-3; Wikipédia 0-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Ergotelis: ogol 1-0; Wikipédia 3-1 (football-data e engsoccerdata = ogol)
+- datas por duas fontes (parecer de 26/12/2026, item 5): 3 jogos com o dia da RSSSF e do football-data, que concordam; o ogol dá o dia da rodada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (confronto) difere em 4 posições (ex.: ['Larissa', 'Xanthi'])
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 1 jogo; o ogol bate com a outra fonte (ESPN/football-data) em 218 de 229 jogos conferidos (95,2%): entra a hora do ogol em 1
 
 ### 2007/08
 
@@ -683,6 +683,7 @@ Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 
 - placar diferente na matriz da Wikipédia — Panionios x Panathinaikos: ogol 1-0; Wikipédia 1-0, 1-2 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Panionios x Xanthi: ogol 3-2; Wikipédia 2-2 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — Panionios x Veria: ogol 2-2; Wikipédia 3-2 (football-data e engsoccerdata = ogol)
+- datas por duas fontes (parecer de 26/12/2026, item 5): 6 jogos com o dia da RSSSF e do football-data, que concordam; o ogol dá o dia da rodada
 - tabela publicada x jogos (Wikipédia) — Aris Salônica tabela [30, 14, 8, 8, 32, 20, 50] jogos [30, 14, 8, 8, 33, 20, 50] (a tabela da RSSSF fecha com os jogos)
 - tabela publicada x jogos (Wikipédia) — Iraklis tabela [30, 8, 11, 11, 28, 33, 35] jogos [30, 8, 11, 11, 28, 34, 35] (a tabela da RSSSF fecha com os jogos)
 - a tabela da Wikipédia não fecha com os jogos e a da RSSSF fecha: fica a ordem da RSSSF
@@ -702,7 +703,8 @@ Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 
 - placar diferente na matriz da Wikipédia — PAOK x AEK Atenas: ogol 1-1; Wikipédia 0-1, 1-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Larissa: ogol 1-0; Wikipédia 1-0, 1-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 0-0; Wikipédia 0-0, 0-1 (football-data e engsoccerdata = ogol)
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 17 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 66 de 231 jogos conferidos (28,6%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
+- datas por duas fontes (parecer de 26/12/2026, item 5): 7 jogos com o dia da RSSSF e do football-data, que concordam; o ogol dá o dia da rodada
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 13 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 66 de 231 jogos conferidos (28,6%): fica sem hora (precisa de 95% ou mais em 20 jogos conferidos ou mais)
 
 ### 2009/10
 
@@ -833,8 +835,9 @@ Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 
 - placar diferente na matriz da Wikipédia — PAOK x Asteras Tripolis: ogol 0-0; Wikipédia 0-0, 0-0 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Atromitos: ogol 2-1; Wikipédia 0-1, 2-1 (football-data e engsoccerdata = ogol)
 - placar diferente na matriz da Wikipédia — PAOK x Panathinaikos: ogol 1-2; Wikipédia 0-1, 1-2 (football-data e engsoccerdata = ogol)
+- datas por duas fontes (parecer de 26/12/2026, item 5): 2 jogos com o dia da RSSSF e do football-data, que concordam; o ogol dá o dia da rodada
 - nenhum critério calculado reproduz a ordem oficial; o mais próximo (vitorias) difere em 8 posições (ex.: ['AEL Kalloni', 'Panthrakikos'])
-- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 22 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 288 de 289 jogos conferidos (99,7%): entra a hora do ogol em 22
+- hora do ogol onde faltam a da ESPN e a do football-data (PE-55): 20 jogos; o ogol bate com a outra fonte (ESPN/football-data) em 288 de 289 jogos conferidos (99,7%): entra a hora do ogol em 20
 
 ### 2015/16
 
@@ -992,6 +995,7 @@ Total: 470 jogos ganharam a hora do ogol (312 pela PE-55 e 158 pela PE-63); 140 
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x Kifisia: ogol 3-3; Wikipédia 1-2, 3-3
 - placar diferente na matriz da Wikipédia — Asteras Tripolis x OFI Creta: ogol 3-0; Wikipédia 1-1, 3-0
 - ... e mais 43 pares com placar diferente na matriz da Wikipédia
+- datas por duas fontes (parecer de 26/12/2026, item 5): 2 jogos com o dia da RSSSF e do football-data, que concordam; o ogol dá o dia da rodada
 - hora diferente na ESPN (19:30) e no football-data (19:00): Atromitos x Panserraikos (2023-11-11); fica 19:30 (o ogol dá a mesma)
 - hora diferente na ESPN (21:00) e no football-data (20:00): Panathinaikos x PAS Giannina (2024-01-03); fica 21:00 (o ogol dá a mesma)
 

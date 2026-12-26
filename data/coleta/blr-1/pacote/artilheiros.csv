@@ -1,39 +1,41 @@
 temporada,jogador,clube,gols,fonte
-1992,Andrej Skorogobatko,Dnepr Mogilev,11,RSSSF (tablesw/witrtops.html)
-1992/93,Sergey Baranovsky,Dinamo Minsk,19,RSSSF (tablesw/witrtops.html)
-1993/94,Petr Kachuro,Dinamo-93 Minsk,21,RSSSF (tablesw/witrtops.html)
-1994/95,Pavel Shavrov,Dinamo-93 Minsk,19,RSSSF (tablesw/witrtops.html)
-1995,Sergei Yaromko,Slavia Mozyr,16,RSSSF (tablesw/witrtops.html)
-1996,Andrei Khlebosolov,Belshina Bobruisk,34,RSSSF (tablesw/witrtops.html)
-1997,Andrei Khlebosolov,Belshina Bobruisk,19,RSSSF (tablesw/witrtops.html)
-1998,Sergei Yaromko,Torpedo Minsk,19,RSSSF (tablesw/witrtops.html)
-1999,Valery Stripeikis,Slavia Mozyr,21,RSSSF (tablesw/witrtops.html)
-2000,Roman Vasilyuk,Slavia Mozyr,31,RSSSF (tablesw/witrtops.html)
-2001,Sergey Davydov,Neman Grodno,25,RSSSF (tablesw/witrtops.html)
-2002,Valery Stripeikis,Belshina Bobruisk,18,RSSSF (tablesw/witrtops.html)
-2003,Genady Bliznyuk,Gomel,18,RSSSF (tablesw/witrtops.html)
-2003,Sergei Kornilenko,Dinamo Minsk,18,RSSSF (tablesw/witrtops.html)
-2004,Valery Stripeikis,Naftan Novopolotsk,18,RSSSF (tablesw/witrtops.html)
-2005,Valery Stripeikis,Naftan Novopolotsk,16,RSSSF (tablesw/witrtops.html)
-2006,Aleksandr Klimenko,Shakhtyor Soligorsk,17,RSSSF (tablesw/witrtops.html)
-2007,Roman Vasilyuk,Gomel,24,RSSSF (tablesw/witrtops.html)
-2008,Gennadi Bliznyuk,BATE Borisov,16,RSSSF (tablesw/witrtops.html)
-2008,Vitali Rodionov,BATE Borisov,16,RSSSF (tablesw/witrtops.html)
-2009,Maycon Rogerio Silva,Gomel,15,RSSSF (tablesw/witrtops.html)
-2010,Renan Bardini Bressan,BATE Borisov,15,RSSSF (tablesw/witrtops.html)
-2011,Renan Bardini Bressan,BATE Borisov,13,RSSSF (tablesw/witrtops.html)
-2012,Dzmitry Asipenka,Shakhtyor Soligorsk,14,RSSSF (tablesw/witrtops.html)
-2013,Vitali Rodionov,BATE Borisov,14,RSSSF (tablesw/witrtops.html)
-2014,Mikalay Yanush,Shakhtyor Soligorsk,15,RSSSF (tablesw/witrtops.html)
-2015,Mikalay Yanush,Shakhtyor Soligorsk,15,RSSSF (tablesw/witrtops.html)
-2016,Vitali Rodionov,BATE Borisov,15,RSSSF (tablesw/witrtops.html)
-2016,Mikhail Gordeichuk,BATE Borisov,15,RSSSF (tablesw/witrtops.html)
-2017,Mikhail Gordeichuk,BATE Borisov,18,RSSSF (tablesw/witrtops.html)
-2018,Pavel Savitski,Dynamo Brest,15,RSSSF (tablesw/witrtops.html)
-2019,Ilya Shkurin,SKA-1938 Minsk,19,RSSSF (tablesw/witrtops.html)
-2020,Maksim Skavysh,BATE Borisov,19,RSSSF (tablesw/witrtops.html)
-2021,Dembo Darboe,Shakhtyor Soligorsk,19,RSSSF (tablesw/witrtops.html)
-2022,Bobur Abdikholikov,SKA-1938 Minsk,26,RSSSF (tablesw/witrtops.html)
-2023,Vladislav Morozov,Dinamo Minsk,16,RSSSF (tablesw/witrtops.html)
-2024,Rody Junior Effaghe,Gomel,17,RSSSF (tablesw/witrtops.html)
-2025,Aleksandr Shestyuk,Isloch Minsk Raion,17,RSSSF (tablesw/witrtops.html)
+1992,Andrej Skorogobatko,Dnepr Mogilev,11,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1992/93,Sergey Baranovsky,Dinamo Minsk,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru + transfermarkt
+1992/93,Miroslav Romashchenko,Rechitsa,19,Wikipédia ru + transfermarkt
+1993/94,Petr Kachuro,Dinamo-93 Minsk,21,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1994/95,Pavel Shavrov,Dinamo-93 Minsk,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1995,Sergei Yaromko,Slavia Mozyr,16,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1996,Andrei Khlebosolov,Belshina Bobruisk,34,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1997,Andrei Khlebosolov,Belshina Bobruisk,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1998,Sergei Yaromko,Torpedo Minsk,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+1999,Valery Stripeikis,Slavia Mozyr,22,Wikipédia ru + transfermarkt
+2000,Roman Vasilyuk,Slavia Mozyr,31,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2001,Sergey Davydov,Neman Grodno,25,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2002,Valery Stripeikis,Belshina Bobruisk,18,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2003,Genady Bliznyuk,Gomel,18,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2003,Sergei Kornilenko,Dinamo Minsk,18,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2004,Valery Stripeikis,Naftan Novopolotsk,18,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2005,Valery Stripeikis,Naftan Novopolotsk,16,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2006,Aleksandr Klimenko,Shakhtyor Soligorsk,17,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2007,Roman Vasilyuk,Gomel,24,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2008,Gennadi Bliznyuk,BATE Borisov,16,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2008,Vitali Rodionov,BATE Borisov,16,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2009,Maycon Rogerio Silva,Gomel,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2010,Renan Bardini Bressan,BATE Borisov,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2011,Renan Bardini Bressan,BATE Borisov,13,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2012,Dzmitry Asipenka,Shakhtyor Soligorsk,14,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2013,Vitali Rodionov,BATE Borisov,14,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2014,Mikalay Yanush,Shakhtyor Soligorsk,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2015,Mikalay Yanush,Shakhtyor Soligorsk,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2016,Vitali Rodionov,BATE Borisov,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2016,Mikhail Gordeichuk,BATE Borisov,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2017,Mikhail Gordeichuk,BATE Borisov,18,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2018,Pavel Savitski,Dynamo Brest,15,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2019,Ilya Shkurin,SKA-1938 Minsk,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2020,Maksim Skavysh,BATE Borisov,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2021,Dembo Darboe,Shakhtyor Soligorsk,19,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2022,Bobur Abdikholikov,SKA-1938 Minsk,26,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2023,Vladislav Morozov,Dinamo Minsk,16,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2024,Rody Junior Effaghe,Gomel,17,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2025,Aleksandr Shestyuk,Isloch Minsk Raion,17,RSSSF (tablesw/witrtops.html) + Wikipédia ru
+2026,Timofey Simanenka,Gomel,15,RSSSF (tablesw/witr2026.html) + transfermarkt
