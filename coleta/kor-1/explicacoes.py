@@ -34,6 +34,9 @@ GOL_FALTANDO = {
 # placar. Onde a RSSSF tem os autores (1991, 1993, 1995, 1996, 1999, 2001, 2002), ela confirma o mesmo jogador; o
 # pênalti vem da RSSSF (a Wikipédia não marca). O minuto é o da Wikipédia (a RSSSF escreve "90" ou "90+").
 _KO = "Wikipédia em coreano, {a}년 K리그의 경기 결과"
+# fonte do gol no gols.csv (RC5-332, 26/12/2026): a de onde o autor veio, não a do portal; o gol de 1990 (acima) fica com a
+# do portal, como antes (a revisão pediu só estes 24)
+FONTE_GOL: dict[str, str] = {}
 for _chave, _gol, _fonte in (
         ("1984_1_16", ("m", "김용세", 2, 45, 1, "normal"), "Kim Yong-se, 90+1"),
         ("1985_1_4", ("m", "오필환", 2, 45, 3, "normal"), "Oh Pil-hwan, 90+3"),
@@ -62,6 +65,7 @@ for _chave, _gol, _fonte in (
 ):
     GOL_FALTANDO[_chave] = ([_gol], f"um gol que o boletim do portal não tem ({_fonte}) entra pela {_KO.format(a=_chave[:4])}: "
                                     "o placar e os outros autores são os mesmos do boletim")
+    FONTE_GOL[_chave] = f"Wikipédia ko ({_chave[:4]}년 K리그의 경기 결과)"
 
 # 2026, Gwangju FC 2-5 FC Seoul (30/08): o boletim do portal não tem o 4º gol do FC Seoul; a linha do tempo do site oficial
 # (2026_1_153, "득점 이승모", 1º tempo, minuto 53, e o resumo de gols, "time" 53) e a OSEN ("전반 추가시간 이승모") dão o Lee
@@ -69,6 +73,7 @@ for _chave, _gol, _fonte in (
 GOL_FALTANDO["2026_1_153"] = ([("v", "이승모", 1, 45, 8, "normal")],
                               "o 4º gol do FC Seoul (Lee Seung-mo, 45+8) não está no boletim do portal; está na linha do tempo do "
                               "site oficial da K League (1º tempo, minuto 53) e na OSEN (\"전반 추가시간\", acréscimo do 1º tempo)")
+FONTE_GOL["2026_1_153"] = "site oficial da K League"
 
 # linhas da tabela da RSSSF que não fecham com os jogos, e o que a Wikipédia em coreano (tabela do ano) diz
 TABELA_RSSSF = {

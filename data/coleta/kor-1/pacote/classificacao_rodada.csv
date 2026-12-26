@@ -1,4 +1,3739 @@
 temporada,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,zona
+1985,1,Busan IPark,1,2,1,1,0,0,2,0,titulo
+1985,1,Jeju United,2,2,1,1,0,0,3,2,meio
+1985,1,FC Seoul,3,2,1,1,0,0,1,0,meio
+1985,1,Hanil Bank,4,1,1,0,1,0,2,2,meio
+1985,1,Sangmu,5,1,1,0,1,0,2,2,meio
+1985,1,Hallelujah FC,6,0,1,0,0,1,2,3,meio
+1985,1,Pohang Steelers,7,0,1,0,0,1,0,1,meio
+1985,1,Ulsan Hyundai,8,0,1,0,0,1,0,2,meio
+1985,2,Busan IPark,1,3,2,1,1,0,3,1,titulo
+1985,2,Hanil Bank,2,3,2,1,1,0,5,4,meio
+1985,2,FC Seoul,3,3,2,1,1,0,1,0,meio
+1985,2,Jeju United,4,2,2,1,0,1,5,5,meio
+1985,2,Ulsan Hyundai,5,2,2,1,0,1,3,3,meio
+1985,2,Hallelujah FC,6,1,2,0,1,1,2,3,meio
+1985,2,Pohang Steelers,7,1,2,0,1,1,1,2,meio
+1985,2,Sangmu,8,1,2,0,1,1,3,5,meio
+1985,3,FC Seoul,1,5,3,2,1,0,4,1,titulo
+1985,3,Hanil Bank,2,4,3,1,2,0,5,4,meio
+1985,3,Busan IPark,3,3,3,1,1,1,3,2,meio
+1985,3,Pohang Steelers,4,3,3,1,1,1,3,3,meio
+1985,3,Sangmu,5,3,3,1,1,1,4,5,meio
+1985,3,Ulsan Hyundai,6,2,3,1,0,2,4,5,meio
+1985,3,Hallelujah FC,7,2,3,0,2,1,2,3,meio
+1985,3,Jeju United,8,2,3,1,0,2,6,8,meio
+1985,4,FC Seoul,1,6,4,2,2,0,5,2,titulo
+1985,4,Hanil Bank,2,5,4,1,3,0,6,5,meio
+1985,4,Jeju United,3,4,4,2,0,2,9,8,meio
+1985,4,Busan IPark,4,4,4,1,2,1,4,3,meio
+1985,4,Pohang Steelers,5,4,4,1,2,1,3,3,meio
+1985,4,Ulsan Hyundai,6,3,4,1,1,2,5,6,meio
+1985,4,Hallelujah FC,7,3,4,0,3,1,2,3,meio
+1985,4,Sangmu,8,3,4,1,1,2,4,8,meio
+1985,5,Jeju United,1,6,5,3,0,2,11,9,titulo
+1985,5,FC Seoul,2,6,5,2,2,1,5,3,meio
+1985,5,Hanil Bank,3,6,5,1,4,0,6,5,meio
+1985,5,Hallelujah FC,4,5,5,1,3,1,5,3,meio
+1985,5,Busan IPark,5,5,5,1,3,1,4,3,meio
+1985,5,Ulsan Hyundai,6,5,5,2,1,2,6,6,meio
+1985,5,Pohang Steelers,7,4,5,1,2,2,4,5,meio
+1985,5,Sangmu,8,3,5,1,1,3,4,11,meio
+1985,6,FC Seoul,1,8,6,3,2,1,8,3,titulo
+1985,6,Ulsan Hyundai,2,7,6,3,1,2,8,7,meio
+1985,6,Hallelujah FC,3,6,6,1,4,1,5,3,meio
+1985,6,Jeju United,4,6,6,3,0,3,12,11,meio
+1985,6,Busan IPark,5,6,6,1,4,1,4,3,meio
+1985,6,Hanil Bank,6,6,6,1,4,1,6,8,meio
+1985,6,Pohang Steelers,7,5,6,1,3,2,5,6,meio
+1985,6,Sangmu,8,4,6,1,2,3,5,12,meio
+1985,7,FC Seoul,1,9,7,3,3,1,9,4,titulo
+1985,7,Ulsan Hyundai,2,9,7,4,1,2,9,7,meio
+1985,7,Busan IPark,3,8,7,2,4,1,6,4,meio
+1985,7,Pohang Steelers,4,7,7,2,3,2,6,6,meio
+1985,7,Hallelujah FC,5,6,7,1,4,2,5,4,meio
+1985,7,Jeju United,6,6,7,3,0,4,13,13,meio
+1985,7,Hanil Bank,7,6,7,1,4,2,6,9,meio
+1985,7,Sangmu,8,5,7,1,3,3,6,13,meio
+1985,8,Busan IPark,1,10,8,3,4,1,8,5,titulo
+1985,8,Pohang Steelers,2,9,8,3,3,2,9,6,meio
+1985,8,FC Seoul,3,9,8,3,3,2,9,7,meio
+1985,8,Ulsan Hyundai,4,9,8,4,1,3,10,9,meio
+1985,8,Hallelujah FC,5,8,8,2,4,2,6,4,meio
+1985,8,Hanil Bank,6,7,8,1,5,2,7,10,meio
+1985,8,Jeju United,7,6,8,3,0,5,13,14,meio
+1985,8,Sangmu,8,6,8,1,4,3,7,14,meio
+1985,9,FC Seoul,1,11,9,4,3,2,11,7,titulo
+1985,9,Busan IPark,2,11,9,3,5,1,8,5,meio
+1985,9,Ulsan Hyundai,3,11,9,5,1,3,11,9,meio
+1985,9,Pohang Steelers,4,10,9,3,4,2,9,6,meio
+1985,9,Hallelujah FC,5,8,9,2,4,3,6,6,meio
+1985,9,Hanil Bank,6,8,9,1,6,2,8,11,meio
+1985,9,Jeju United,7,7,9,3,1,5,14,15,meio
+1985,9,Sangmu,8,6,9,1,4,4,7,15,meio
+1985,10,FC Seoul,1,12,10,4,4,2,12,8,titulo
+1985,10,Ulsan Hyundai,2,12,10,5,2,3,11,9,meio
+1985,10,Pohang Steelers,3,11,10,3,5,2,9,6,meio
+1985,10,Busan IPark,4,11,10,3,5,2,9,7,meio
+1985,10,Hallelujah FC,5,9,10,2,5,3,6,6,meio
+1985,10,Hanil Bank,6,9,10,1,7,2,8,11,meio
+1985,10,Jeju United,7,8,10,3,2,5,15,16,meio
+1985,10,Sangmu,8,8,10,2,4,4,9,16,meio
+1985,11,Ulsan Hyundai,1,14,11,6,2,3,12,9,titulo
+1985,11,Busan IPark,2,13,11,4,5,2,10,7,meio
+1985,11,FC Seoul,3,12,11,4,4,3,12,9,meio
+1985,11,Pohang Steelers,4,11,11,3,5,3,9,7,meio
+1985,11,Hallelujah FC,5,11,11,3,5,3,7,6,meio
+1985,11,Jeju United,6,9,11,3,3,5,16,17,meio
+1985,11,Hanil Bank,7,9,11,1,7,3,8,12,meio
+1985,11,Sangmu,8,9,11,2,5,4,10,17,meio
+1985,12,FC Seoul,1,14,12,5,4,3,15,11,titulo
+1985,12,Ulsan Hyundai,2,14,12,6,2,4,14,12,meio
+1985,12,Busan IPark,3,13,12,4,5,3,12,10,meio
+1985,12,Pohang Steelers,4,11,12,3,5,4,9,8,meio
+1985,12,Jeju United,5,11,12,4,3,5,17,17,meio
+1985,12,Hallelujah FC,6,11,12,3,5,4,9,9,meio
+1985,12,Hanil Bank,7,11,12,2,7,3,11,14,meio
+1985,12,Sangmu,8,11,12,3,5,4,13,19,meio
+1985,13,FC Seoul,1,16,13,6,4,3,19,11,titulo
+1985,13,Ulsan Hyundai,2,15,13,6,3,4,15,13,meio
+1985,13,Busan IPark,3,14,13,4,6,3,12,10,meio
+1985,13,Pohang Steelers,4,13,13,4,5,4,11,9,meio
+1985,13,Jeju United,5,12,13,4,4,5,18,18,meio
+1985,13,Hallelujah FC,6,12,13,3,6,4,9,9,meio
+1985,13,Sangmu,7,11,13,3,5,5,14,21,meio
+1985,13,Hanil Bank,8,11,13,2,7,4,11,18,meio
+1985,14,FC Seoul,1,18,14,7,4,3,20,11,titulo
+1985,14,Ulsan Hyundai,2,17,14,7,3,4,16,13,meio
+1985,14,Busan IPark,3,16,14,5,6,3,13,10,meio
+1985,14,Pohang Steelers,4,13,14,4,5,5,11,11,meio
+1985,14,Hanil Bank,5,13,14,3,7,4,13,18,meio
+1985,14,Jeju United,6,12,14,4,4,6,18,19,meio
+1985,14,Hallelujah FC,7,12,14,3,6,5,9,10,meio
+1985,14,Sangmu,8,11,14,3,5,6,14,22,meio
+1985,15,FC Seoul,1,19,15,7,5,3,22,13,titulo
+1985,15,Ulsan Hyundai,2,19,15,8,3,4,17,13,meio
+1985,15,Busan IPark,3,16,15,5,6,4,13,11,meio
+1985,15,Jeju United,4,14,15,5,4,6,23,19,meio
+1985,15,Pohang Steelers,5,14,15,4,6,5,13,13,meio
+1985,15,Hanil Bank,6,13,15,3,7,5,15,21,meio
+1985,15,Sangmu,7,13,15,4,5,6,17,24,meio
+1985,15,Hallelujah FC,8,12,15,3,6,6,9,15,meio
+1985,16,FC Seoul,1,21,16,8,5,3,26,14,titulo
+1985,16,Ulsan Hyundai,2,20,16,8,4,4,17,13,meio
+1985,16,Pohang Steelers,3,16,16,5,6,5,14,13,meio
+1985,16,Busan IPark,4,16,16,5,6,5,13,12,meio
+1985,16,Jeju United,5,15,16,5,5,6,23,19,meio
+1985,16,Hanil Bank,6,14,16,3,8,5,15,21,meio
+1985,16,Sangmu,7,14,16,4,6,6,17,24,meio
+1985,16,Hallelujah FC,8,12,16,3,6,7,10,19,meio
+1985,17,FC Seoul,1,21,17,8,5,4,27,16,titulo
+1985,17,Ulsan Hyundai,2,20,17,8,4,5,17,15,meio
+1985,17,Pohang Steelers,3,18,17,6,6,5,16,13,meio
+1985,17,Busan IPark,4,18,17,6,6,5,17,15,meio
+1985,17,Jeju United,5,17,17,6,5,6,25,20,meio
+1985,17,Hanil Bank,6,15,17,3,9,5,17,23,meio
+1985,17,Sangmu,7,14,17,4,6,7,20,28,meio
+1985,17,Hallelujah FC,8,13,17,3,7,7,12,21,meio
+1985,18,FC Seoul,1,22,18,8,6,4,28,17,titulo
+1985,18,Ulsan Hyundai,2,22,18,9,4,5,19,15,meio
+1985,18,Pohang Steelers,3,20,18,7,6,5,19,14,meio
+1985,18,Busan IPark,4,19,18,6,7,5,18,16,meio
+1985,18,Jeju United,5,17,18,6,5,7,25,21,meio
+1985,18,Sangmu,6,16,18,5,6,7,21,28,meio
+1985,18,Hanil Bank,7,15,18,3,9,6,17,25,meio
+1985,18,Hallelujah FC,8,13,18,3,7,8,13,24,meio
+1985,19,FC Seoul,1,24,19,9,6,4,31,17,titulo
+1985,19,Pohang Steelers,2,22,19,8,6,5,20,14,meio
+1985,19,Ulsan Hyundai,3,22,19,9,4,6,19,16,meio
+1985,19,Busan IPark,4,21,19,7,7,5,20,16,meio
+1985,19,Jeju United,5,19,19,7,5,7,26,21,meio
+1985,19,Sangmu,6,16,19,5,6,8,21,29,meio
+1985,19,Hanil Bank,7,15,19,3,9,7,17,28,meio
+1985,19,Hallelujah FC,8,13,19,3,7,9,13,26,meio
+1985,20,FC Seoul,1,26,20,10,6,4,34,18,titulo
+1985,20,Pohang Steelers,2,24,20,9,6,5,24,16,meio
+1985,20,Busan IPark,3,23,20,8,7,5,21,16,meio
+1985,20,Ulsan Hyundai,4,22,20,9,4,7,20,19,meio
+1985,20,Jeju United,5,19,20,7,5,8,28,25,meio
+1985,20,Sangmu,6,18,20,6,6,8,22,29,meio
+1985,20,Hanil Bank,7,15,20,3,9,8,17,29,meio
+1985,20,Hallelujah FC,8,13,20,3,7,10,13,27,meio
+1985,21,FC Seoul,1,27,21,10,7,4,35,19,titulo
+1985,21,Pohang Steelers,2,25,21,9,7,5,25,17,meio
+1985,21,Busan IPark,3,25,21,9,7,5,22,16,meio
+1985,21,Ulsan Hyundai,4,24,21,10,4,7,23,21,meio
+1985,21,Jeju United,5,19,21,7,5,9,28,26,meio
+1985,21,Sangmu,6,19,21,6,7,8,23,30,meio
+1985,21,Hanil Bank,7,16,21,3,10,8,18,30,meio
+1985,21,Hallelujah FC,8,13,21,3,7,11,15,30,meio
+1987,1,FC Seoul,1,2,1,1,0,0,3,2,titulo
+1987,1,Pohang Steelers,2,1,1,0,1,0,2,2,meio
+1987,1,Ulsan Hyundai,3,1,1,0,1,0,2,2,meio
+1987,1,Busan IPark,4,0,0,0,0,0,0,0,meio
+1987,1,Jeju United,5,0,1,0,0,1,2,3,meio
+1987,2,FC Seoul,1,2,2,1,0,1,3,3,titulo
+1987,2,Jeju United,2,2,2,1,0,1,3,3,meio
+1987,2,Pohang Steelers,3,2,2,0,2,0,3,3,meio
+1987,2,Ulsan Hyundai,4,2,2,0,2,0,3,3,meio
+1987,2,Busan IPark,5,0,0,0,0,0,0,0,meio
+1987,3,Ulsan Hyundai,1,4,3,1,2,0,6,4,titulo
+1987,3,Pohang Steelers,2,3,3,0,3,0,3,3,meio
+1987,3,Jeju United,3,2,2,1,0,1,3,3,meio
+1987,3,FC Seoul,4,2,3,1,0,2,4,6,meio
+1987,3,Busan IPark,5,1,1,0,1,0,0,0,meio
+1987,4,Ulsan Hyundai,1,4,4,1,2,1,6,5,titulo
+1987,4,Pohang Steelers,2,4,4,0,4,0,3,3,meio
+1987,4,FC Seoul,3,4,4,2,0,2,5,6,meio
+1987,4,Jeju United,4,2,2,1,0,1,3,3,meio
+1987,4,Busan IPark,5,2,2,0,2,0,0,0,meio
+1987,5,Busan IPark,1,4,3,1,2,0,4,0,titulo
+1987,5,Jeju United,2,4,3,2,0,1,4,3,meio
+1987,5,Ulsan Hyundai,3,4,5,1,2,2,6,6,meio
+1987,5,Pohang Steelers,4,4,4,0,4,0,3,3,meio
+1987,5,FC Seoul,5,4,5,2,0,3,5,10,meio
+1987,6,Busan IPark,1,6,4,2,2,0,6,0,titulo
+1987,6,Jeju United,2,5,4,2,1,1,5,4,meio
+1987,6,Ulsan Hyundai,3,5,6,1,3,2,7,7,meio
+1987,6,Pohang Steelers,4,4,4,0,4,0,3,3,meio
+1987,6,FC Seoul,5,4,6,2,0,4,5,12,meio
+1987,7,Busan IPark,1,8,5,3,2,0,8,0,titulo
+1987,7,FC Seoul,2,6,7,3,0,4,6,12,meio
+1987,7,Ulsan Hyundai,3,5,6,1,3,2,7,7,meio
+1987,7,Jeju United,4,5,5,2,1,2,5,6,meio
+1987,7,Pohang Steelers,5,4,5,0,4,1,3,4,meio
+1987,8,Busan IPark,1,9,6,3,3,0,8,0,titulo
+1987,8,Pohang Steelers,2,6,6,1,4,1,8,6,meio
+1987,8,Jeju United,3,6,6,2,2,2,5,6,meio
+1987,8,FC Seoul,4,6,8,3,0,5,8,17,meio
+1987,8,Ulsan Hyundai,5,5,6,1,3,2,7,7,meio
+1987,9,Busan IPark,1,11,7,4,3,0,11,2,titulo
+1987,9,Jeju United,2,8,7,3,2,2,10,7,meio
+1987,9,Pohang Steelers,3,6,7,1,4,2,9,11,meio
+1987,9,FC Seoul,4,6,8,3,0,5,8,17,meio
+1987,9,Ulsan Hyundai,5,5,7,1,3,3,9,10,meio
+1987,10,Busan IPark,1,12,8,4,4,0,12,3,titulo
+1987,10,Jeju United,2,9,8,3,3,2,11,8,meio
+1987,10,Pohang Steelers,3,7,8,1,5,2,10,12,meio
+1987,10,Ulsan Hyundai,4,6,8,1,4,3,10,11,meio
+1987,10,FC Seoul,5,6,8,3,0,5,8,17,meio
+1987,11,Busan IPark,1,12,8,4,4,0,12,3,titulo
+1987,11,Jeju United,2,11,9,4,3,2,13,9,meio
+1987,11,Ulsan Hyundai,3,8,9,2,4,3,13,13,meio
+1987,11,Pohang Steelers,4,7,9,1,5,3,12,15,meio
+1987,11,FC Seoul,5,6,9,3,0,6,9,19,meio
+1987,12,Busan IPark,1,12,8,4,4,0,12,3,titulo
+1987,12,Jeju United,2,12,10,4,4,2,13,9,meio
+1987,12,Pohang Steelers,3,9,10,2,5,3,14,15,meio
+1987,12,Ulsan Hyundai,4,8,10,2,4,4,13,15,meio
+1987,12,FC Seoul,5,7,10,3,1,6,9,19,meio
+1987,13,Busan IPark,1,12,9,4,4,1,14,6,titulo
+1987,13,Jeju United,2,12,10,4,4,2,13,9,meio
+1987,13,Pohang Steelers,3,11,11,3,5,3,17,17,meio
+1987,13,Ulsan Hyundai,4,9,11,2,5,4,14,16,meio
+1987,13,FC Seoul,5,8,11,3,2,6,10,20,meio
+1987,14,Busan IPark,1,13,10,4,5,1,14,6,titulo
+1987,14,Jeju United,2,12,10,4,4,2,13,9,meio
+1987,14,Pohang Steelers,3,12,12,3,6,3,17,17,meio
+1987,14,FC Seoul,4,10,12,4,2,6,12,20,meio
+1987,14,Ulsan Hyundai,5,9,12,2,5,5,14,18,meio
+1987,15,Busan IPark,1,14,11,4,6,1,14,6,titulo
+1987,15,Jeju United,2,12,11,4,4,3,13,10,meio
+1987,15,Pohang Steelers,3,12,12,3,6,3,17,17,meio
+1987,15,Ulsan Hyundai,4,11,13,3,5,5,15,18,meio
+1987,15,FC Seoul,5,11,13,4,3,6,12,20,meio
+1987,16,Busan IPark,1,16,12,5,6,1,18,7,titulo
+1987,16,Jeju United,2,14,12,5,4,3,15,11,meio
+1987,16,Pohang Steelers,3,12,12,3,6,3,17,17,meio
+1987,16,Ulsan Hyundai,4,11,14,3,5,6,16,20,meio
+1987,16,FC Seoul,5,11,14,4,3,7,13,24,meio
+1987,17,Busan IPark,1,16,12,5,6,1,18,7,titulo
+1987,17,Jeju United,2,16,13,6,4,3,17,12,meio
+1987,17,Pohang Steelers,3,13,13,3,7,3,19,19,meio
+1987,17,Ulsan Hyundai,4,12,15,3,6,6,18,22,meio
+1987,17,FC Seoul,5,11,15,4,3,8,14,26,meio
+1987,18,Jeju United,1,18,14,7,4,3,18,12,titulo
+1987,18,Busan IPark,2,16,12,5,6,1,18,7,meio
+1987,18,Pohang Steelers,3,15,14,4,7,3,23,21,meio
+1987,18,Ulsan Hyundai,4,12,16,3,6,7,20,26,meio
+1987,18,FC Seoul,5,11,16,4,3,9,14,27,meio
+1987,19,Busan IPark,1,18,13,6,6,1,19,7,titulo
+1987,19,Jeju United,2,18,14,7,4,3,18,12,meio
+1987,19,Pohang Steelers,3,15,15,4,7,4,23,22,meio
+1987,19,Ulsan Hyundai,4,14,17,4,6,7,22,27,meio
+1987,19,FC Seoul,5,11,17,4,3,10,15,29,meio
+1987,20,Busan IPark,1,19,14,6,7,1,21,9,titulo
+1987,20,Jeju United,2,18,14,7,4,3,18,12,meio
+1987,20,Pohang Steelers,3,16,16,4,8,4,25,24,meio
+1987,20,Ulsan Hyundai,4,15,18,4,7,7,24,29,meio
+1987,20,FC Seoul,5,12,18,4,4,10,17,31,meio
+1987,21,Busan IPark,1,21,15,7,7,1,22,9,titulo
+1987,21,Jeju United,2,18,15,7,4,4,18,13,meio
+1987,21,Ulsan Hyundai,3,17,19,5,7,7,25,29,meio
+1987,21,Pohang Steelers,4,16,16,4,8,4,25,24,meio
+1987,21,FC Seoul,5,12,19,4,4,11,17,32,meio
+1987,22,Busan IPark,1,23,16,8,7,1,24,9,titulo
+1987,22,Jeju United,2,19,16,7,5,4,19,14,meio
+1987,22,Ulsan Hyundai,3,18,20,5,8,7,26,30,meio
+1987,22,Pohang Steelers,4,16,16,4,8,4,25,24,meio
+1987,22,FC Seoul,5,12,20,4,4,12,17,34,meio
+1987,23,Busan IPark,1,24,17,8,8,1,26,11,titulo
+1987,23,Jeju United,2,20,17,7,6,4,21,16,meio
+1987,23,Pohang Steelers,3,18,17,5,8,4,27,25,meio
+1987,23,Ulsan Hyundai,4,18,20,5,8,7,26,30,meio
+1987,23,FC Seoul,5,12,21,4,4,13,18,36,meio
+1987,24,Busan IPark,1,26,18,9,8,1,28,11,titulo
+1987,24,Pohang Steelers,2,20,18,6,8,4,29,25,meio
+1987,24,Jeju United,3,20,18,7,6,5,21,18,meio
+1987,24,Ulsan Hyundai,4,18,20,5,8,7,26,30,meio
+1987,24,FC Seoul,5,12,22,4,4,14,18,38,meio
+1987,25,Busan IPark,1,27,19,9,9,1,28,11,titulo
+1987,25,Pohang Steelers,2,22,19,7,8,4,32,25,meio
+1987,25,Jeju United,3,20,19,7,6,6,21,21,meio
+1987,25,Ulsan Hyundai,4,19,21,5,9,7,26,30,meio
+1987,25,FC Seoul,5,12,22,4,4,14,18,38,meio
+1987,26,Busan IPark,1,28,20,9,10,1,28,11,titulo
+1987,26,Pohang Steelers,2,22,20,7,8,5,33,27,meio
+1987,26,Jeju United,3,22,20,8,6,6,23,22,meio
+1987,26,Ulsan Hyundai,4,20,22,5,10,7,26,30,meio
+1987,26,FC Seoul,5,12,22,4,4,14,18,38,meio
+1987,27,Busan IPark,1,28,20,9,10,1,28,11,titulo
+1987,27,Pohang Steelers,2,24,21,8,8,5,37,30,meio
+1987,27,Jeju United,3,24,21,9,6,6,26,22,meio
+1987,27,Ulsan Hyundai,4,20,23,5,10,8,29,34,meio
+1987,27,FC Seoul,5,12,23,4,4,15,18,41,meio
+1987,28,Busan IPark,1,28,20,9,10,1,28,11,titulo
+1987,28,Pohang Steelers,2,26,22,9,8,5,39,31,meio
+1987,28,Jeju United,3,25,22,9,7,6,26,22,meio
+1987,28,Ulsan Hyundai,4,20,24,5,10,9,30,36,meio
+1987,28,FC Seoul,5,13,24,4,5,15,18,41,meio
+1987,29,Busan IPark,1,30,21,10,10,1,30,11,titulo
+1987,29,Pohang Steelers,2,26,23,9,8,6,39,33,meio
+1987,29,Jeju United,3,25,22,9,7,6,26,22,meio
+1987,29,Ulsan Hyundai,4,20,25,5,10,10,30,37,meio
+1987,29,FC Seoul,5,15,25,5,5,15,19,41,meio
+1987,30,Busan IPark,1,30,22,10,10,2,30,13,titulo
+1987,30,Pohang Steelers,2,28,24,10,8,6,41,33,meio
+1987,30,Jeju United,3,25,22,9,7,6,26,22,meio
+1987,30,Ulsan Hyundai,4,21,26,5,11,10,30,37,meio
+1987,30,FC Seoul,5,16,26,5,6,15,19,41,meio
+1987,31,Busan IPark,1,32,23,11,10,2,32,14,titulo
+1987,31,Pohang Steelers,2,28,24,10,8,6,41,33,meio
+1987,31,Jeju United,3,25,23,9,7,7,27,24,meio
+1987,31,Ulsan Hyundai,4,23,27,6,11,10,32,38,meio
+1987,31,FC Seoul,5,16,27,5,6,16,20,43,meio
+1987,32,Busan IPark,1,33,24,11,11,2,33,15,titulo
+1987,32,Pohang Steelers,2,28,24,10,8,6,41,33,meio
+1987,32,Jeju United,3,25,24,9,7,8,27,25,meio
+1987,32,Ulsan Hyundai,4,25,28,7,11,10,33,38,meio
+1987,32,FC Seoul,5,17,28,5,7,16,21,44,meio
+1987,33,Busan IPark,1,35,25,12,11,2,36,17,titulo
+1987,33,Pohang Steelers,2,30,25,11,8,6,48,34,meio
+1987,33,Jeju United,3,25,25,9,7,9,29,28,meio
+1987,33,Ulsan Hyundai,4,25,28,7,11,10,33,38,meio
+1987,33,FC Seoul,5,17,29,5,7,17,22,51,meio
+1987,34,Busan IPark,1,36,26,12,12,2,38,19,titulo
+1987,34,Pohang Steelers,2,30,26,11,8,7,48,35,meio
+1987,34,Jeju United,3,26,26,9,8,9,31,30,meio
+1987,34,Ulsan Hyundai,4,25,28,7,11,10,33,38,meio
+1987,34,FC Seoul,5,19,30,6,7,17,23,51,meio
+1987,35,Busan IPark,1,38,27,13,12,2,39,19,titulo
+1987,35,Pohang Steelers,2,32,27,12,8,7,52,36,meio
+1987,35,Jeju United,3,26,27,9,8,10,32,34,meio
+1987,35,Ulsan Hyundai,4,25,29,7,11,11,33,39,meio
+1987,35,FC Seoul,5,19,30,6,7,17,23,51,meio
+1987,36,Busan IPark,1,39,28,13,13,2,40,20,titulo
+1987,36,Pohang Steelers,2,34,28,13,8,7,55,36,meio
+1987,36,Jeju United,3,26,28,9,8,11,32,37,meio
+1987,36,Ulsan Hyundai,4,26,30,7,12,11,34,40,meio
+1987,36,FC Seoul,5,19,30,6,7,17,23,51,meio
+1987,37,Busan IPark,1,40,29,13,14,2,40,20,titulo
+1987,37,Pohang Steelers,2,34,29,13,8,8,57,39,meio
+1987,37,Jeju United,3,27,29,9,9,11,32,37,meio
+1987,37,Ulsan Hyundai,4,26,30,7,12,11,34,40,meio
+1987,37,FC Seoul,5,21,31,7,7,17,26,53,meio
+1987,38,Busan IPark,1,42,30,14,14,2,41,20,titulo
+1987,38,Pohang Steelers,2,36,30,14,8,8,59,39,meio
+1987,38,Jeju United,3,27,30,9,9,12,32,38,meio
+1987,38,Ulsan Hyundai,4,26,30,7,12,11,34,40,meio
+1987,38,FC Seoul,5,21,32,7,7,18,26,55,meio
+1987,39,Busan IPark,1,44,31,15,14,2,41,20,titulo
+1987,39,Pohang Steelers,2,38,31,15,8,8,62,41,meio
+1987,39,Jeju United,3,27,31,9,9,13,34,41,meio
+1987,39,Ulsan Hyundai,4,26,31,7,12,12,34,40,meio
+1987,39,FC Seoul,5,21,32,7,7,18,26,55,meio
+1987,40,Busan IPark,1,46,32,16,14,2,41,20,titulo
+1987,40,Pohang Steelers,2,40,32,16,8,8,64,41,meio
+1987,40,Jeju United,3,27,32,9,9,14,34,43,meio
+1987,40,Ulsan Hyundai,4,26,32,7,12,13,34,40,meio
+1987,40,FC Seoul,5,21,32,7,7,18,26,55,meio
+1988,1,Jeju United,1,2,1,1,0,0,1,0,titulo
+1988,1,Busan IPark,2,1,1,0,1,0,0,0,meio
+1988,1,FC Seoul,3,1,1,0,1,0,0,0,meio
+1988,1,Ulsan Hyundai,4,0,0,0,0,0,0,0,meio
+1988,1,Pohang Steelers,5,0,1,0,0,1,0,1,meio
+1988,2,Busan IPark,1,3,2,1,1,0,3,1,titulo
+1988,2,Jeju United,2,2,1,1,0,0,1,0,meio
+1988,2,FC Seoul,3,2,2,0,2,0,2,2,meio
+1988,2,Pohang Steelers,4,1,2,0,1,1,2,3,meio
+1988,2,Ulsan Hyundai,5,0,1,0,0,1,1,3,meio
+1988,3,Jeju United,1,4,2,2,0,0,3,0,titulo
+1988,3,Busan IPark,2,3,2,1,1,0,3,1,meio
+1988,3,Pohang Steelers,3,3,3,1,1,1,3,3,meio
+1988,3,FC Seoul,4,2,3,0,2,1,2,4,meio
+1988,3,Ulsan Hyundai,5,0,2,0,0,2,1,4,meio
+1988,4,Jeju United,1,6,3,3,0,0,5,1,titulo
+1988,4,Pohang Steelers,2,5,4,2,1,1,5,3,meio
+1988,4,Busan IPark,3,3,3,1,1,1,3,3,meio
+1988,4,FC Seoul,4,2,3,0,2,1,2,4,meio
+1988,4,Ulsan Hyundai,5,0,3,0,0,3,2,6,meio
+1988,5,Jeju United,1,6,4,3,0,1,5,2,titulo
+1988,5,Pohang Steelers,2,5,4,2,1,1,5,3,meio
+1988,5,Busan IPark,3,5,4,2,1,1,4,3,meio
+1988,5,Ulsan Hyundai,4,2,4,1,0,3,3,6,meio
+1988,5,FC Seoul,5,2,4,0,2,2,2,5,meio
+1988,6,Busan IPark,1,7,5,3,1,1,7,4,titulo
+1988,6,Pohang Steelers,2,7,5,3,1,1,6,3,meio
+1988,6,Jeju United,3,6,4,3,0,1,5,2,meio
+1988,6,FC Seoul,4,2,5,0,2,3,2,6,meio
+1988,6,Ulsan Hyundai,5,2,5,1,0,4,4,9,meio
+1988,7,Pohang Steelers,1,9,6,4,1,1,7,3,titulo
+1988,7,Busan IPark,2,7,5,3,1,1,7,4,meio
+1988,7,Jeju United,3,6,5,3,0,2,6,4,meio
+1988,7,FC Seoul,4,4,6,1,2,3,4,7,meio
+1988,7,Ulsan Hyundai,5,2,6,1,0,5,4,10,meio
+1988,8,Pohang Steelers,1,10,7,4,2,1,8,4,titulo
+1988,8,Busan IPark,2,8,6,3,2,1,8,5,meio
+1988,8,Jeju United,3,6,6,3,0,3,6,6,meio
+1988,8,FC Seoul,4,4,6,1,2,3,4,7,meio
+1988,8,Ulsan Hyundai,5,4,7,2,0,5,6,10,meio
+1988,9,Pohang Steelers,1,10,7,4,2,1,8,4,titulo
+1988,9,Busan IPark,2,8,7,3,2,2,9,7,meio
+1988,9,Jeju United,3,8,7,4,0,3,8,7,meio
+1988,9,Ulsan Hyundai,4,6,8,3,0,5,7,10,meio
+1988,9,FC Seoul,5,4,7,1,2,4,4,8,meio
+1988,10,Pohang Steelers,1,11,8,4,3,1,9,5,titulo
+1988,10,Jeju United,2,9,8,4,1,3,9,8,meio
+1988,10,Busan IPark,3,8,8,3,2,3,9,8,meio
+1988,10,Ulsan Hyundai,4,6,8,3,0,5,7,10,meio
+1988,10,FC Seoul,5,6,8,2,2,4,5,8,meio
+1988,11,Pohang Steelers,1,13,9,5,3,1,14,6,titulo
+1988,11,Busan IPark,2,10,9,4,2,3,10,8,meio
+1988,11,Jeju United,3,9,8,4,1,3,9,8,meio
+1988,11,Ulsan Hyundai,4,6,9,3,0,6,7,11,meio
+1988,11,FC Seoul,5,6,9,2,2,5,6,13,meio
+1988,12,Pohang Steelers,1,13,10,5,3,2,15,9,titulo
+1988,12,Busan IPark,2,10,9,4,2,3,10,8,meio
+1988,12,Jeju United,3,10,9,4,2,3,10,9,meio
+1988,12,Ulsan Hyundai,4,8,10,4,0,6,10,12,meio
+1988,12,FC Seoul,5,7,10,2,3,5,7,14,meio
+1988,13,Pohang Steelers,1,13,10,5,3,2,15,9,titulo
+1988,13,Jeju United,2,12,10,5,2,3,12,9,meio
+1988,13,Ulsan Hyundai,3,10,11,5,0,6,14,12,meio
+1988,13,Busan IPark,4,10,10,4,2,4,10,10,meio
+1988,13,FC Seoul,5,7,11,2,3,6,7,18,meio
+1988,14,Pohang Steelers,1,14,11,5,4,2,17,11,titulo
+1988,14,Jeju United,2,13,11,5,3,3,14,11,meio
+1988,14,Busan IPark,3,11,11,4,3,4,11,11,meio
+1988,14,Ulsan Hyundai,4,10,11,5,0,6,14,12,meio
+1988,14,FC Seoul,5,8,12,2,4,6,8,19,meio
+1988,15,Jeju United,1,15,12,6,3,3,15,11,titulo
+1988,15,Pohang Steelers,2,14,11,5,4,2,17,11,meio
+1988,15,Ulsan Hyundai,3,11,12,5,1,6,16,14,meio
+1988,15,Busan IPark,4,11,12,4,3,5,11,12,meio
+1988,15,FC Seoul,5,9,13,2,5,6,10,21,meio
+1988,16,Jeju United,1,16,13,6,4,3,15,11,titulo
+1988,16,Pohang Steelers,2,14,12,5,4,3,17,13,meio
+1988,16,Ulsan Hyundai,3,13,13,6,1,6,18,14,meio
+1988,16,Busan IPark,4,11,12,4,3,5,11,12,meio
+1988,16,FC Seoul,5,10,14,2,6,6,10,21,meio
+1988,17,Jeju United,1,17,14,6,5,3,15,11,titulo
+1988,17,Pohang Steelers,2,16,13,6,4,3,19,14,meio
+1988,17,Ulsan Hyundai,3,14,14,6,2,6,18,14,meio
+1988,17,Busan IPark,4,11,13,4,3,6,12,14,meio
+1988,17,FC Seoul,5,10,14,2,6,6,10,21,meio
+1988,18,Jeju United,1,17,14,6,5,3,15,11,titulo
+1988,18,Ulsan Hyundai,2,16,15,7,2,6,21,14,meio
+1988,18,Pohang Steelers,3,16,14,6,4,4,19,16,meio
+1988,18,FC Seoul,4,12,15,3,6,6,12,21,meio
+1988,18,Busan IPark,5,11,14,4,3,7,12,17,meio
+1988,19,Jeju United,1,18,15,6,6,3,15,11,titulo
+1988,19,Pohang Steelers,2,17,15,6,5,4,19,16,meio
+1988,19,Ulsan Hyundai,3,16,15,7,2,6,21,14,meio
+1988,19,FC Seoul,4,13,16,3,7,6,13,22,meio
+1988,19,Busan IPark,5,12,15,4,4,7,13,18,meio
+1988,20,Jeju United,1,19,16,6,7,3,16,12,titulo
+1988,20,Pohang Steelers,2,18,16,6,6,4,20,17,meio
+1988,20,Ulsan Hyundai,3,16,15,7,2,6,21,14,meio
+1988,20,Busan IPark,4,14,16,5,4,7,16,19,meio
+1988,20,FC Seoul,5,13,17,3,7,7,14,25,meio
+1988,21,Jeju United,1,19,16,6,7,3,16,12,titulo
+1988,21,Pohang Steelers,2,19,17,6,7,4,20,17,meio
+1988,21,Ulsan Hyundai,3,18,16,8,2,6,22,14,meio
+1988,21,Busan IPark,4,14,17,5,4,8,16,20,meio
+1988,21,FC Seoul,5,14,18,3,8,7,14,25,meio
+1988,22,Pohang Steelers,1,20,18,6,8,4,22,19,titulo
+1988,22,Ulsan Hyundai,2,19,17,8,3,6,24,16,meio
+1988,22,Jeju United,3,19,17,6,7,4,17,14,meio
+1988,22,FC Seoul,4,16,19,4,8,7,16,26,meio
+1988,22,Busan IPark,5,14,17,5,4,8,16,20,meio
+1988,23,Pohang Steelers,1,22,19,7,8,4,23,19,titulo
+1988,23,Ulsan Hyundai,2,21,18,9,3,6,27,17,meio
+1988,23,Jeju United,3,19,18,6,7,5,18,17,meio
+1988,23,FC Seoul,4,16,19,4,8,7,16,26,meio
+1988,23,Busan IPark,5,14,18,5,4,9,16,21,meio
+1988,24,Pohang Steelers,1,24,20,8,8,4,26,20,titulo
+1988,24,Ulsan Hyundai,2,23,19,10,3,6,28,17,meio
+1988,24,Jeju United,3,19,19,6,7,6,18,18,meio
+1988,24,FC Seoul,4,16,19,4,8,7,16,26,meio
+1988,24,Busan IPark,5,14,19,5,4,10,17,24,meio
+1988,25,Ulsan Hyundai,1,24,20,10,4,6,29,18,titulo
+1988,25,Pohang Steelers,2,24,20,8,8,4,26,20,meio
+1988,25,Jeju United,3,19,20,6,7,7,18,19,meio
+1988,25,FC Seoul,4,17,20,4,9,7,17,27,meio
+1988,25,Busan IPark,5,16,20,6,4,10,18,24,meio
+1988,26,Pohang Steelers,1,25,21,8,9,4,26,20,titulo
+1988,26,Ulsan Hyundai,2,24,21,10,4,7,30,22,meio
+1988,26,Jeju United,3,19,20,6,7,7,18,19,meio
+1988,26,Busan IPark,4,18,21,7,4,10,22,25,meio
+1988,26,FC Seoul,5,18,21,4,10,7,17,27,meio
+1988,27,Pohang Steelers,1,27,22,9,9,4,27,20,titulo
+1988,27,Ulsan Hyundai,2,24,22,10,4,8,30,23,meio
+1988,27,FC Seoul,3,20,22,5,10,7,19,28,meio
+1988,27,Jeju United,4,19,21,6,7,8,19,21,meio
+1988,27,Busan IPark,5,18,21,7,4,10,22,25,meio
+1988,28,Pohang Steelers,1,27,23,9,9,5,27,23,titulo
+1988,28,Ulsan Hyundai,2,24,23,10,4,9,30,25,meio
+1988,28,Jeju United,3,21,22,7,7,8,21,21,meio
+1988,28,Busan IPark,4,20,22,8,4,10,25,25,meio
+1988,28,FC Seoul,5,20,22,5,10,7,19,28,meio
+1988,29,Pohang Steelers,1,27,23,9,9,5,27,23,titulo
+1988,29,Ulsan Hyundai,2,25,24,10,5,9,30,25,meio
+1988,29,Jeju United,3,22,23,7,8,8,23,23,meio
+1988,29,Busan IPark,4,21,23,8,5,10,27,27,meio
+1988,29,FC Seoul,5,21,23,5,11,7,19,28,meio
+1988,30,Pohang Steelers,1,27,24,9,9,6,28,25,titulo
+1988,30,Ulsan Hyundai,2,25,24,10,5,9,30,25,meio
+1988,30,Jeju United,3,24,24,8,8,8,25,24,meio
+1988,30,FC Seoul,4,23,24,6,11,7,22,29,meio
+1988,30,Busan IPark,5,21,24,8,5,11,28,30,meio
+1989,1,Busan IPark,1,2,1,1,0,0,2,1,titulo
+1989,1,Pohang Steelers,2,2,1,1,0,0,2,1,meio
+1989,1,FC Seoul,3,1,1,0,1,0,2,2,meio
+1989,1,Seongnam FC,4,1,1,0,1,0,2,2,meio
+1989,1,Jeju United,5,0,1,0,0,1,1,2,meio
+1989,1,Ulsan Hyundai,6,0,1,0,0,1,1,2,meio
+1989,2,Busan IPark,1,4,2,2,0,0,5,2,titulo
+1989,2,Seongnam FC,2,3,2,1,1,0,3,2,meio
+1989,2,Pohang Steelers,3,3,2,1,1,0,2,1,meio
+1989,2,FC Seoul,4,1,2,0,1,1,2,3,meio
+1989,2,Jeju United,5,1,2,0,1,1,1,2,meio
+1989,2,Ulsan Hyundai,6,0,2,0,0,2,2,5,meio
+1989,3,Busan IPark,1,6,3,3,0,0,7,3,titulo
+1989,3,Seongnam FC,2,3,3,1,1,1,4,4,meio
+1989,3,FC Seoul,3,3,3,1,1,1,3,3,meio
+1989,3,Pohang Steelers,4,3,3,1,1,1,2,2,meio
+1989,3,Ulsan Hyundai,5,2,3,1,0,2,4,6,meio
+1989,3,Jeju United,6,1,3,0,1,2,2,4,meio
+1989,4,Busan IPark,1,6,4,3,0,1,7,4,titulo
+1989,4,FC Seoul,2,4,4,1,2,1,5,5,meio
+1989,4,Pohang Steelers,3,4,4,1,2,1,4,4,meio
+1989,4,Seongnam FC,4,4,4,1,2,1,4,4,meio
+1989,4,Jeju United,5,3,4,1,1,2,3,4,meio
+1989,4,Ulsan Hyundai,6,3,4,1,1,2,4,6,meio
+1989,5,Busan IPark,1,7,5,3,1,1,8,5,titulo
+1989,5,Seongnam FC,2,6,5,2,2,1,7,5,meio
+1989,5,FC Seoul,3,5,5,1,3,1,6,6,meio
+1989,5,Jeju United,4,5,5,2,1,2,5,5,meio
+1989,5,Pohang Steelers,5,4,5,1,2,2,5,7,meio
+1989,5,Ulsan Hyundai,6,3,5,1,1,3,5,8,meio
+1989,6,Busan IPark,1,9,6,4,1,1,9,5,titulo
+1989,6,Jeju United,2,7,6,3,1,2,7,6,meio
+1989,6,Pohang Steelers,3,6,6,2,2,2,8,8,meio
+1989,6,Seongnam FC,4,6,6,2,2,2,8,8,meio
+1989,6,FC Seoul,5,5,6,1,3,2,6,7,meio
+1989,6,Ulsan Hyundai,6,3,6,1,1,4,6,10,meio
+1989,7,Busan IPark,1,11,7,5,1,1,10,5,titulo
+1989,7,Jeju United,2,9,7,4,1,2,8,6,meio
+1989,7,Pohang Steelers,3,7,7,2,3,2,8,8,meio
+1989,7,Seongnam FC,4,6,7,2,2,3,8,9,meio
+1989,7,FC Seoul,5,5,7,1,3,3,6,8,meio
+1989,7,Ulsan Hyundai,6,4,7,1,2,4,6,10,meio
+1989,8,Busan IPark,1,12,8,5,2,1,13,8,titulo
+1989,8,Jeju United,2,9,8,4,1,3,8,8,meio
+1989,8,FC Seoul,3,7,8,2,3,3,8,8,meio
+1989,8,Seongnam FC,4,7,8,2,3,3,11,12,meio
+1989,8,Pohang Steelers,5,7,8,2,3,3,8,9,meio
+1989,8,Ulsan Hyundai,6,6,8,2,2,4,7,10,meio
+1989,9,Busan IPark,1,13,9,5,3,1,14,9,titulo
+1989,9,Jeju United,2,11,9,5,1,3,9,8,meio
+1989,9,FC Seoul,3,8,9,2,4,3,9,9,meio
+1989,9,Pohang Steelers,4,8,9,2,4,3,9,10,meio
+1989,9,Seongnam FC,5,7,9,2,3,4,11,13,meio
+1989,9,Ulsan Hyundai,6,7,9,2,3,4,8,11,meio
+1989,10,Busan IPark,1,13,10,5,3,2,14,12,titulo
+1989,10,Jeju United,2,12,10,5,2,3,10,9,meio
+1989,10,Pohang Steelers,3,10,10,3,4,3,12,10,meio
+1989,10,FC Seoul,4,9,10,2,5,3,12,12,meio
+1989,10,Seongnam FC,5,8,10,2,4,4,12,14,meio
+1989,10,Ulsan Hyundai,6,8,10,2,4,4,11,14,meio
+1989,11,Busan IPark,1,14,11,5,4,2,17,15,titulo
+1989,11,Jeju United,2,12,11,5,2,4,10,10,meio
+1989,11,FC Seoul,3,11,11,3,5,3,13,12,meio
+1989,11,Pohang Steelers,4,10,11,3,4,4,12,12,meio
+1989,11,Ulsan Hyundai,5,10,11,3,4,4,13,14,meio
+1989,11,Seongnam FC,6,9,11,2,5,4,15,17,meio
+1989,12,Busan IPark,1,16,12,6,4,2,19,16,titulo
+1989,12,FC Seoul,2,13,12,4,5,3,14,12,meio
+1989,12,Jeju United,3,12,12,5,2,5,10,11,meio
+1989,12,Pohang Steelers,4,11,12,3,5,4,12,12,meio
+1989,12,Ulsan Hyundai,5,11,12,3,5,4,13,14,meio
+1989,12,Seongnam FC,6,9,12,2,5,5,16,19,meio
+1989,13,Busan IPark,1,17,13,6,5,2,19,16,titulo
+1989,13,FC Seoul,2,14,13,4,6,3,16,14,meio
+1989,13,Jeju United,3,14,13,6,2,5,11,11,meio
+1989,13,Ulsan Hyundai,4,12,13,3,6,4,13,14,meio
+1989,13,Pohang Steelers,5,11,13,3,5,5,12,13,meio
+1989,13,Seongnam FC,6,10,13,2,6,5,18,21,meio
+1989,14,Busan IPark,1,19,14,7,5,2,21,17,titulo
+1989,14,FC Seoul,2,15,14,4,7,3,17,15,meio
+1989,14,Jeju United,3,15,14,6,3,5,14,14,meio
+1989,14,Pohang Steelers,4,12,14,3,6,5,15,16,meio
+1989,14,Ulsan Hyundai,5,12,14,3,6,5,14,16,meio
+1989,14,Seongnam FC,6,11,14,2,7,5,19,22,meio
+1989,15,Busan IPark,1,20,15,7,6,2,22,18,titulo
+1989,15,Jeju United,2,17,15,7,3,5,16,14,meio
+1989,15,FC Seoul,3,16,15,4,8,3,18,16,meio
+1989,15,Seongnam FC,4,13,15,3,7,5,23,23,meio
+1989,15,Pohang Steelers,5,12,15,3,6,6,16,20,meio
+1989,15,Ulsan Hyundai,6,12,15,3,6,6,14,18,meio
+1989,16,Busan IPark,1,20,16,7,6,3,23,20,titulo
+1989,16,FC Seoul,2,18,16,5,8,3,20,17,meio
+1989,16,Jeju United,3,18,16,7,4,5,17,15,meio
+1989,16,Seongnam FC,4,14,16,3,8,5,24,24,meio
+1989,16,Pohang Steelers,5,13,16,3,7,6,17,21,meio
+1989,16,Ulsan Hyundai,6,13,16,3,7,6,15,19,meio
+1989,17,Busan IPark,1,21,17,7,7,3,24,21,titulo
+1989,17,FC Seoul,2,19,17,5,9,3,20,17,meio
+1989,17,Jeju United,3,19,17,7,5,5,18,16,meio
+1989,17,Seongnam FC,4,15,17,3,9,5,24,24,meio
+1989,17,Pohang Steelers,5,14,17,3,8,6,17,21,meio
+1989,17,Ulsan Hyundai,6,14,17,3,8,6,15,19,meio
+1989,18,Jeju United,1,21,18,8,5,5,19,16,titulo
+1989,18,Busan IPark,2,21,18,7,7,4,24,22,meio
+1989,18,FC Seoul,3,20,18,5,10,3,21,18,meio
+1989,18,Seongnam FC,4,16,18,3,10,5,26,26,meio
+1989,18,Pohang Steelers,5,15,18,3,9,6,18,22,meio
+1989,18,Ulsan Hyundai,6,15,18,3,9,6,17,21,meio
+1989,19,Busan IPark,1,23,19,8,7,4,26,23,titulo
+1989,19,FC Seoul,2,22,19,6,10,3,22,18,meio
+1989,19,Jeju United,3,22,19,8,6,5,21,18,meio
+1989,19,Seongnam FC,4,17,19,3,11,5,28,28,meio
+1989,19,Pohang Steelers,5,15,19,3,9,7,19,24,meio
+1989,19,Ulsan Hyundai,6,15,19,3,9,7,17,22,meio
+1989,20,Busan IPark,1,24,20,8,8,4,26,23,titulo
+1989,20,FC Seoul,2,22,20,6,10,4,22,19,meio
+1989,20,Jeju United,3,22,20,8,6,6,21,20,meio
+1989,20,Seongnam FC,4,19,20,4,11,5,30,28,meio
+1989,20,Ulsan Hyundai,5,17,20,4,9,7,18,22,meio
+1989,20,Pohang Steelers,6,16,20,3,10,7,19,24,meio
+1989,21,Jeju United,1,24,21,9,6,6,24,21,titulo
+1989,21,Busan IPark,2,24,21,8,8,5,26,24,meio
+1989,21,FC Seoul,3,23,21,6,11,4,22,19,meio
+1989,21,Seongnam FC,4,20,21,4,12,5,30,28,meio
+1989,21,Ulsan Hyundai,5,19,21,5,9,7,19,22,meio
+1989,21,Pohang Steelers,6,16,21,3,10,8,20,27,meio
+1989,22,Jeju United,1,25,22,9,7,6,25,22,titulo
+1989,22,Busan IPark,2,25,22,8,9,5,26,24,meio
+1989,22,FC Seoul,3,24,22,6,12,4,24,21,meio
+1989,22,Seongnam FC,4,21,22,4,13,5,32,30,meio
+1989,22,Ulsan Hyundai,5,20,22,5,10,7,19,22,meio
+1989,22,Pohang Steelers,6,17,22,3,11,8,21,28,meio
+1989,23,FC Seoul,1,26,23,7,12,4,25,21,titulo
+1989,23,Jeju United,2,26,23,9,8,6,25,22,meio
+1989,23,Busan IPark,3,25,23,8,9,6,26,25,meio
+1989,23,Seongnam FC,4,22,23,4,14,5,32,30,meio
+1989,23,Ulsan Hyundai,5,20,23,5,10,8,19,23,meio
+1989,23,Pohang Steelers,6,19,23,4,11,8,22,28,meio
+1989,24,FC Seoul,1,28,24,8,12,4,28,21,titulo
+1989,24,Jeju United,2,27,24,9,9,6,27,24,meio
+1989,24,Busan IPark,3,25,24,8,9,7,27,27,meio
+1989,24,Seongnam FC,4,23,24,4,15,5,34,32,meio
+1989,24,Pohang Steelers,5,21,24,5,11,8,24,29,meio
+1989,24,Ulsan Hyundai,6,20,24,5,10,9,19,26,meio
+1989,25,FC Seoul,1,29,25,8,13,4,28,21,titulo
+1989,25,Jeju United,2,27,25,9,9,7,27,25,meio
+1989,25,Busan IPark,3,26,25,8,10,7,27,27,meio
+1989,25,Seongnam FC,4,23,25,4,15,6,34,33,meio
+1989,25,Pohang Steelers,5,23,25,6,11,8,25,29,meio
+1989,25,Ulsan Hyundai,6,22,25,6,10,9,20,26,meio
+1989,26,FC Seoul,1,29,26,8,13,5,30,24,titulo
+1989,26,Jeju United,2,28,26,9,10,7,29,27,meio
+1989,26,Busan IPark,3,28,26,9,10,7,30,29,meio
+1989,26,Pohang Steelers,4,25,26,7,11,8,27,29,meio
+1989,26,Seongnam FC,5,23,26,4,15,7,34,35,meio
+1989,26,Ulsan Hyundai,6,23,26,6,11,9,22,28,meio
+1989,27,FC Seoul,1,30,27,8,14,5,32,26,titulo
+1989,27,Jeju United,2,29,27,9,11,7,31,29,meio
+1989,27,Busan IPark,3,29,27,9,11,7,32,31,meio
+1989,27,Pohang Steelers,4,26,27,7,12,8,29,31,meio
+1989,27,Seongnam FC,5,25,27,5,15,7,35,35,meio
+1989,27,Ulsan Hyundai,6,23,27,6,11,10,22,29,meio
+1989,28,Jeju United,1,31,28,10,11,7,32,29,titulo
+1989,28,FC Seoul,2,30,28,8,14,6,33,28,meio
+1989,28,Busan IPark,3,29,28,9,11,8,32,32,meio
+1989,28,Pohang Steelers,4,28,28,8,12,8,31,32,meio
+1989,28,Seongnam FC,5,26,28,5,16,7,35,35,meio
+1989,28,Ulsan Hyundai,6,24,28,6,12,10,22,29,meio
+1989,29,Jeju United,1,32,29,10,12,7,33,30,titulo
+1989,29,FC Seoul,2,31,29,8,15,6,34,29,meio
+1989,29,Busan IPark,3,31,29,10,11,8,33,32,meio
+1989,29,Pohang Steelers,4,29,29,8,13,8,32,33,meio
+1989,29,Seongnam FC,5,26,29,5,16,8,35,36,meio
+1989,29,Ulsan Hyundai,6,25,29,6,13,10,23,30,meio
+1989,30,Jeju United,1,34,30,11,12,7,35,30,titulo
+1989,30,Busan IPark,2,33,30,11,11,8,36,34,meio
+1989,30,FC Seoul,3,31,30,8,15,7,34,31,meio
+1989,30,Pohang Steelers,4,31,30,9,13,8,34,34,meio
+1989,30,Seongnam FC,5,26,30,5,16,9,37,39,meio
+1989,30,Ulsan Hyundai,6,25,30,6,13,11,24,32,meio
+1989,31,Jeju United,1,35,31,11,13,7,36,31,titulo
+1989,31,Busan IPark,2,35,31,12,11,8,38,35,meio
+1989,31,FC Seoul,3,33,31,9,15,7,35,31,meio
+1989,31,Pohang Steelers,4,31,31,9,13,9,35,36,meio
+1989,31,Seongnam FC,5,27,31,5,17,9,38,40,meio
+1989,31,Ulsan Hyundai,6,25,31,6,13,12,24,33,meio
+1989,32,Jeju United,1,37,32,12,13,7,37,31,titulo
+1989,32,FC Seoul,2,35,32,10,15,7,37,32,meio
+1989,32,Busan IPark,3,35,32,12,11,9,39,37,meio
+1989,32,Pohang Steelers,4,33,32,10,13,9,37,37,meio
+1989,32,Seongnam FC,5,27,32,5,17,10,38,41,meio
+1989,32,Ulsan Hyundai,6,25,32,6,13,13,25,35,meio
+1989,33,Jeju United,1,38,33,12,14,7,39,33,titulo
+1989,33,FC Seoul,2,37,33,11,15,7,39,33,meio
+1989,33,Busan IPark,3,35,33,12,11,10,40,39,meio
+1989,33,Pohang Steelers,4,35,33,11,13,9,39,38,meio
+1989,33,Seongnam FC,5,27,33,5,17,11,39,43,meio
+1989,33,Ulsan Hyundai,6,26,33,6,14,13,27,37,meio
+1989,34,Jeju United,1,40,34,13,14,7,41,33,titulo
+1989,34,FC Seoul,2,39,34,12,15,7,41,33,meio
+1989,34,Pohang Steelers,3,36,34,11,14,9,40,39,meio
+1989,34,Busan IPark,4,35,34,12,11,11,40,41,meio
+1989,34,Seongnam FC,5,28,34,5,18,11,40,44,meio
+1989,34,Ulsan Hyundai,6,26,34,6,14,14,27,39,meio
+1989,35,FC Seoul,1,41,35,13,15,7,43,34,titulo
+1989,35,Jeju United,2,40,35,13,14,8,41,35,meio
+1989,35,Busan IPark,3,37,35,13,11,11,42,41,meio
+1989,35,Pohang Steelers,4,36,35,11,14,10,41,41,meio
+1989,35,Seongnam FC,5,30,35,6,18,11,41,44,meio
+1989,35,Ulsan Hyundai,6,26,35,6,14,15,27,40,meio
+1989,36,FC Seoul,1,43,36,14,15,7,44,34,titulo
+1989,36,Jeju United,2,42,36,14,14,8,43,35,meio
+1989,36,Busan IPark,3,37,36,13,11,12,42,43,meio
+1989,36,Pohang Steelers,4,36,36,11,14,11,41,42,meio
+1989,36,Seongnam FC,5,30,36,6,18,12,42,46,meio
+1989,36,Ulsan Hyundai,6,28,36,7,14,15,29,41,meio
+1989,37,FC Seoul,1,44,37,14,16,7,46,36,titulo
+1989,37,Jeju United,2,43,37,14,15,8,45,37,meio
+1989,37,Pohang Steelers,3,38,37,12,14,11,43,43,meio
+1989,37,Busan IPark,4,38,37,13,12,12,42,43,meio
+1989,37,Seongnam FC,5,31,37,6,19,12,42,46,meio
+1989,37,Ulsan Hyundai,6,28,37,7,14,16,30,43,meio
+1989,38,Jeju United,1,45,38,15,15,8,47,38,titulo
+1989,38,FC Seoul,2,44,38,14,16,8,47,38,meio
+1989,38,Pohang Steelers,3,40,38,13,14,11,47,46,meio
+1989,38,Busan IPark,4,39,38,13,13,12,42,43,meio
+1989,38,Seongnam FC,5,32,38,6,20,12,42,46,meio
+1989,38,Ulsan Hyundai,6,28,38,7,14,17,33,47,meio
+1989,39,Jeju United,1,47,39,16,15,8,48,38,titulo
+1989,39,FC Seoul,2,46,39,15,16,8,51,38,meio
+1989,39,Busan IPark,3,41,39,14,13,12,43,43,meio
+1989,39,Pohang Steelers,4,40,39,13,14,12,47,47,meio
+1989,39,Seongnam FC,5,32,39,6,20,13,42,50,meio
+1989,39,Ulsan Hyundai,6,28,39,7,14,18,33,48,meio
+1989,40,Jeju United,1,49,40,17,15,8,51,40,titulo
+1989,40,FC Seoul,2,47,40,15,17,8,53,40,meio
+1989,40,Busan IPark,3,42,40,14,14,12,44,44,meio
+1989,40,Pohang Steelers,4,40,40,13,14,13,49,50,meio
+1989,40,Seongnam FC,5,33,40,6,21,13,44,52,meio
+1989,40,Ulsan Hyundai,6,29,40,7,15,18,34,49,meio
+1990,1,Busan IPark,1,2,1,1,0,0,1,0,titulo
+1990,1,Ulsan Hyundai,2,2,1,1,0,0,1,0,meio
+1990,1,FC Seoul,3,1,1,0,1,0,1,1,meio
+1990,1,Jeju United,4,1,1,0,1,0,1,1,meio
+1990,1,Pohang Steelers,5,0,1,0,0,1,0,1,meio
+1990,1,Seongnam FC,6,0,1,0,0,1,0,1,meio
+1990,2,Ulsan Hyundai,1,3,2,1,1,0,1,0,titulo
+1990,2,Seongnam FC,2,2,2,1,0,1,2,1,meio
+1990,2,FC Seoul,3,2,2,0,2,0,2,2,meio
+1990,2,Jeju United,4,2,2,0,2,0,1,1,meio
+1990,2,Busan IPark,5,2,2,1,0,1,1,2,meio
+1990,2,Pohang Steelers,6,1,2,0,1,1,1,2,meio
+1990,3,FC Seoul,1,4,3,1,2,0,5,3,titulo
+1990,3,Ulsan Hyundai,2,4,3,1,2,0,3,2,meio
+1990,3,Pohang Steelers,3,3,3,1,1,1,2,2,meio
+1990,3,Busan IPark,4,3,3,1,1,1,3,4,meio
+1990,3,Seongnam FC,5,2,3,1,0,2,3,4,meio
+1990,3,Jeju United,6,2,3,0,2,1,1,2,meio
+1990,4,FC Seoul,1,6,4,2,2,0,6,3,titulo
+1990,4,Ulsan Hyundai,2,5,4,1,3,0,3,2,meio
+1990,4,Jeju United,3,4,4,1,2,1,2,2,meio
+1990,4,Pohang Steelers,4,4,4,1,2,1,2,2,meio
+1990,4,Busan IPark,5,3,4,1,1,2,3,5,meio
+1990,4,Seongnam FC,6,2,4,1,0,3,3,5,meio
+1990,5,Ulsan Hyundai,1,7,5,2,3,0,5,3,titulo
+1990,5,FC Seoul,2,6,5,2,2,1,7,5,meio
+1990,5,Pohang Steelers,3,5,5,1,3,1,2,2,meio
+1990,5,Busan IPark,4,5,5,2,1,2,4,5,meio
+1990,5,Jeju United,5,4,5,1,2,2,2,3,meio
+1990,5,Seongnam FC,6,3,5,1,1,3,3,5,meio
+1990,6,FC Seoul,1,7,6,2,3,1,8,6,titulo
+1990,6,Ulsan Hyundai,2,7,6,2,3,1,5,4,meio
+1990,6,Busan IPark,3,7,6,3,1,2,5,5,meio
+1990,6,Seongnam FC,4,5,6,2,1,3,4,5,meio
+1990,6,Jeju United,5,5,6,1,3,2,3,4,meio
+1990,6,Pohang Steelers,6,5,6,1,3,2,2,3,meio
+1990,7,FC Seoul,1,8,7,2,4,1,9,7,titulo
+1990,7,Ulsan Hyundai,2,8,7,2,4,1,5,4,meio
+1990,7,Busan IPark,3,8,7,3,2,2,6,6,meio
+1990,7,Jeju United,4,7,7,2,3,2,4,4,meio
+1990,7,Pohang Steelers,5,6,7,1,4,2,2,3,meio
+1990,7,Seongnam FC,6,5,7,2,1,4,4,6,meio
+1990,8,Ulsan Hyundai,1,10,8,3,4,1,7,4,titulo
+1990,8,FC Seoul,2,9,8,2,5,1,10,8,meio
+1990,8,Pohang Steelers,3,8,8,2,4,2,3,3,meio
+1990,8,Busan IPark,4,8,8,3,2,3,6,8,meio
+1990,8,Jeju United,5,7,8,2,3,3,4,5,meio
+1990,8,Seongnam FC,6,6,8,2,2,4,5,7,meio
+1990,9,FC Seoul,1,11,9,3,5,1,11,8,titulo
+1990,9,Ulsan Hyundai,2,11,9,3,5,1,8,5,meio
+1990,9,Busan IPark,3,9,9,3,3,3,6,8,meio
+1990,9,Jeju United,4,8,9,2,4,3,5,6,meio
+1990,9,Pohang Steelers,5,8,9,2,4,3,3,4,meio
+1990,9,Seongnam FC,6,7,9,2,3,4,5,7,meio
+1990,10,FC Seoul,1,13,10,4,5,1,13,8,titulo
+1990,10,Ulsan Hyundai,2,11,10,3,5,2,8,7,meio
+1990,10,Busan IPark,3,10,10,3,4,3,6,8,meio
+1990,10,Jeju United,4,9,10,2,5,3,5,6,meio
+1990,10,Pohang Steelers,5,9,10,2,5,3,3,4,meio
+1990,10,Seongnam FC,6,8,10,2,4,4,5,7,meio
+1990,11,FC Seoul,1,14,11,4,6,1,14,9,titulo
+1990,11,Busan IPark,2,12,11,4,4,3,8,8,meio
+1990,11,Jeju United,3,11,11,3,5,3,7,7,meio
+1990,11,Ulsan Hyundai,4,11,11,3,5,3,8,9,meio
+1990,11,Seongnam FC,5,9,11,2,5,4,6,8,meio
+1990,11,Pohang Steelers,6,9,11,2,5,4,4,6,meio
+1990,12,FC Seoul,1,15,12,4,7,1,15,10,titulo
+1990,12,Jeju United,2,13,12,4,5,3,10,9,meio
+1990,12,Busan IPark,3,12,12,4,4,4,8,10,meio
+1990,12,Seongnam FC,4,11,12,3,5,4,8,8,meio
+1990,12,Ulsan Hyundai,5,11,12,3,5,4,10,12,meio
+1990,12,Pohang Steelers,6,10,12,2,6,4,5,7,meio
+1990,13,FC Seoul,1,17,13,5,7,1,17,10,titulo
+1990,13,Jeju United,2,13,13,4,5,4,10,11,meio
+1990,13,Seongnam FC,3,12,13,3,6,4,9,9,meio
+1990,13,Pohang Steelers,4,12,13,3,6,4,6,7,meio
+1990,13,Ulsan Hyundai,5,12,13,3,6,4,11,13,meio
+1990,13,Busan IPark,6,12,13,4,4,5,8,11,meio
+1990,14,FC Seoul,1,18,14,5,8,1,18,11,titulo
+1990,14,Seongnam FC,2,14,14,4,6,4,12,11,meio
+1990,14,Pohang Steelers,3,13,14,3,7,4,8,9,meio
+1990,14,Ulsan Hyundai,4,13,14,3,7,4,13,15,meio
+1990,14,Jeju United,5,13,14,4,5,5,12,14,meio
+1990,14,Busan IPark,6,13,14,4,5,5,9,12,meio
+1990,15,FC Seoul,1,20,15,6,8,1,21,13,titulo
+1990,15,Pohang Steelers,2,15,15,4,7,4,10,9,meio
+1990,15,Seongnam FC,3,14,15,4,6,5,12,13,meio
+1990,15,Jeju United,4,14,15,4,6,5,12,14,meio
+1990,15,Busan IPark,5,14,15,4,6,5,9,12,meio
+1990,15,Ulsan Hyundai,6,13,15,3,7,5,15,18,meio
+1990,16,FC Seoul,1,22,16,7,8,1,24,14,titulo
+1990,16,Jeju United,2,16,16,5,6,5,13,14,meio
+1990,16,Busan IPark,3,16,16,5,6,5,12,13,meio
+1990,16,Pohang Steelers,4,15,16,4,7,5,10,10,meio
+1990,16,Seongnam FC,5,14,16,4,6,6,13,16,meio
+1990,16,Ulsan Hyundai,6,13,16,3,7,6,16,21,meio
+1990,17,FC Seoul,1,22,17,7,8,2,26,17,titulo
+1990,17,Pohang Steelers,2,17,17,5,7,5,13,12,meio
+1990,17,Jeju United,3,17,17,5,7,5,14,15,meio
+1990,17,Busan IPark,4,17,17,5,7,5,13,14,meio
+1990,17,Seongnam FC,5,15,17,4,7,6,14,17,meio
+1990,17,Ulsan Hyundai,6,14,17,3,8,6,17,22,meio
+1990,18,FC Seoul,1,24,18,8,8,2,27,17,titulo
+1990,18,Pohang Steelers,2,18,18,5,8,5,13,12,meio
+1990,18,Busan IPark,3,18,18,5,8,5,13,14,meio
+1990,18,Jeju United,4,17,18,5,7,6,14,16,meio
+1990,18,Ulsan Hyundai,5,16,18,4,8,6,20,24,meio
+1990,18,Seongnam FC,6,15,18,4,7,7,16,20,meio
+1990,19,FC Seoul,1,26,19,9,8,2,29,18,titulo
+1990,19,Pohang Steelers,2,19,19,5,9,5,14,13,meio
+1990,19,Jeju United,3,18,19,5,8,6,15,17,meio
+1990,19,Busan IPark,4,18,19,5,8,6,14,16,meio
+1990,19,Ulsan Hyundai,5,17,19,4,9,6,21,25,meio
+1990,19,Seongnam FC,6,16,19,4,8,7,17,21,meio
+1990,20,FC Seoul,1,28,20,10,8,2,31,19,titulo
+1990,20,Pohang Steelers,2,21,20,6,9,5,17,13,meio
+1990,20,Busan IPark,3,20,20,6,8,6,16,17,meio
+1990,20,Jeju United,4,18,20,5,8,7,16,19,meio
+1990,20,Ulsan Hyundai,5,17,20,4,9,7,22,27,meio
+1990,20,Seongnam FC,6,16,20,4,8,8,17,24,meio
+1990,21,FC Seoul,1,30,21,11,8,2,34,19,titulo
+1990,21,Pohang Steelers,2,23,21,7,9,5,21,15,meio
+1990,21,Busan IPark,3,21,21,6,9,6,17,18,meio
+1990,21,Ulsan Hyundai,4,18,21,4,10,7,23,28,meio
+1990,21,Jeju United,5,18,21,5,8,8,18,23,meio
+1990,21,Seongnam FC,6,16,21,4,8,9,17,27,meio
+1990,22,FC Seoul,1,30,22,11,8,3,34,20,titulo
+1990,22,Pohang Steelers,2,25,22,8,9,5,22,15,meio
+1990,22,Busan IPark,3,23,22,7,9,6,19,19,meio
+1990,22,Ulsan Hyundai,4,19,22,4,11,7,23,28,meio
+1990,22,Jeju United,5,19,22,5,9,8,18,23,meio
+1990,22,Seongnam FC,6,16,22,4,8,10,18,29,meio
+1990,23,FC Seoul,1,32,23,12,8,3,36,21,titulo
+1990,23,Pohang Steelers,2,25,23,8,9,6,23,17,meio
+1990,23,Busan IPark,3,25,23,8,9,6,21,20,meio
+1990,23,Ulsan Hyundai,4,20,23,4,12,7,25,30,meio
+1990,23,Jeju United,5,19,23,5,9,9,19,25,meio
+1990,23,Seongnam FC,6,17,23,4,9,10,20,31,meio
+1990,24,FC Seoul,1,32,24,12,8,4,36,22,titulo
+1990,24,Busan IPark,2,27,24,9,9,6,22,20,meio
+1990,24,Pohang Steelers,3,25,24,8,9,7,23,18,meio
+1990,24,Ulsan Hyundai,4,22,24,5,12,7,26,30,meio
+1990,24,Jeju United,5,21,24,6,9,9,22,26,meio
+1990,24,Seongnam FC,6,17,24,4,9,11,21,34,meio
+1990,25,FC Seoul,1,33,25,12,9,4,37,23,titulo
+1990,25,Busan IPark,2,28,25,9,10,6,22,20,meio
+1990,25,Pohang Steelers,3,25,25,8,9,8,24,20,meio
+1990,25,Ulsan Hyundai,4,23,25,5,13,7,27,31,meio
+1990,25,Jeju United,5,22,25,6,10,9,22,26,meio
+1990,25,Seongnam FC,6,19,25,5,9,11,23,35,meio
+1990,26,FC Seoul,1,34,26,12,10,4,37,23,titulo
+1990,26,Busan IPark,2,28,26,9,10,7,24,23,meio
+1990,26,Pohang Steelers,3,26,26,8,10,8,25,21,meio
+1990,26,Ulsan Hyundai,4,25,26,6,13,7,30,33,meio
+1990,26,Jeju United,5,23,26,6,11,9,23,27,meio
+1990,26,Seongnam FC,6,20,26,5,10,11,23,35,meio
+1990,27,FC Seoul,1,36,27,13,10,4,38,23,titulo
+1990,27,Busan IPark,2,30,27,10,10,7,26,23,meio
+1990,27,Pohang Steelers,3,26,27,8,10,9,25,22,meio
+1990,27,Ulsan Hyundai,4,26,27,6,14,7,30,33,meio
+1990,27,Jeju United,5,24,27,6,12,9,23,27,meio
+1990,27,Seongnam FC,6,20,27,5,10,12,23,37,meio
+1990,28,FC Seoul,1,36,28,13,10,5,38,24,titulo
+1990,28,Busan IPark,2,32,28,11,10,7,27,23,meio
+1990,28,Pohang Steelers,3,26,28,8,10,10,25,23,meio
+1990,28,Jeju United,4,26,28,7,12,9,24,27,meio
+1990,28,Ulsan Hyundai,5,26,28,6,14,8,30,34,meio
+1990,28,Seongnam FC,6,22,28,6,10,12,24,37,meio
+1990,29,FC Seoul,1,37,29,13,11,5,39,25,titulo
+1990,29,Busan IPark,2,33,29,11,11,7,28,24,meio
+1990,29,Pohang Steelers,3,28,29,9,10,10,28,25,meio
+1990,29,Jeju United,4,28,29,8,12,9,26,28,meio
+1990,29,Ulsan Hyundai,5,26,29,6,14,9,32,37,meio
+1990,29,Seongnam FC,6,22,29,6,10,13,25,39,meio
+1990,30,FC Seoul,1,39,30,14,11,5,40,25,titulo
+1990,30,Busan IPark,2,35,30,12,11,7,30,25,meio
+1990,30,Pohang Steelers,3,28,30,9,10,11,29,28,meio
+1990,30,Jeju United,4,28,30,8,12,10,27,30,meio
+1990,30,Ulsan Hyundai,5,26,30,6,14,10,32,38,meio
+1990,30,Seongnam FC,6,24,30,7,10,13,28,40,meio
+1991,1,Jeju United,1,2,1,1,0,0,2,1,titulo
+1991,1,Busan IPark,2,1,1,0,1,0,1,1,meio
+1991,1,FC Seoul,3,1,1,0,1,0,1,1,meio
+1991,1,Pohang Steelers,4,1,1,0,1,0,0,0,meio
+1991,1,Ulsan Hyundai,5,1,1,0,1,0,0,0,meio
+1991,1,Seongnam FC,6,0,1,0,0,1,1,2,meio
+1991,2,Busan IPark,1,3,2,1,1,0,3,2,titulo
+1991,2,Jeju United,2,3,2,1,1,0,2,1,meio
+1991,2,Pohang Steelers,3,3,2,1,1,0,1,0,meio
+1991,2,FC Seoul,4,2,2,0,2,0,1,1,meio
+1991,2,Ulsan Hyundai,5,1,2,0,1,1,1,2,meio
+1991,2,Seongnam FC,6,0,2,0,0,2,1,3,meio
+1991,3,Busan IPark,1,5,3,2,1,0,5,2,titulo
+1991,3,Jeju United,2,4,3,1,2,0,2,1,meio
+1991,3,FC Seoul,3,3,3,0,3,0,1,1,meio
+1991,3,Pohang Steelers,4,3,3,1,1,1,1,2,meio
+1991,3,Ulsan Hyundai,5,2,3,0,2,1,1,2,meio
+1991,3,Seongnam FC,6,1,3,0,1,2,1,3,meio
+1991,4,Busan IPark,1,7,4,3,1,0,6,2,titulo
+1991,4,Pohang Steelers,2,5,4,2,1,1,5,5,meio
+1991,4,Ulsan Hyundai,3,4,4,1,2,1,3,2,meio
+1991,4,Jeju United,4,4,4,1,2,1,2,2,meio
+1991,4,FC Seoul,5,3,4,0,3,1,4,5,meio
+1991,4,Seongnam FC,6,1,4,0,1,3,1,5,meio
+1991,5,Busan IPark,1,8,5,3,2,0,8,4,titulo
+1991,5,Pohang Steelers,2,7,5,3,1,1,6,5,meio
+1991,5,Ulsan Hyundai,3,6,5,2,2,1,4,2,meio
+1991,5,Jeju United,4,4,5,1,2,2,2,3,meio
+1991,5,FC Seoul,5,3,5,0,3,2,4,6,meio
+1991,5,Seongnam FC,6,2,5,0,2,3,3,7,meio
+1991,6,Busan IPark,1,8,6,3,2,1,10,7,titulo
+1991,6,Ulsan Hyundai,2,8,6,3,2,1,5,2,meio
+1991,6,Pohang Steelers,3,7,6,3,1,2,6,6,meio
+1991,6,FC Seoul,4,5,6,1,3,2,7,8,meio
+1991,6,Jeju United,5,5,6,1,3,2,3,4,meio
+1991,6,Seongnam FC,6,3,6,0,3,3,4,8,meio
+1991,7,Busan IPark,1,9,7,3,3,1,10,7,titulo
+1991,7,Ulsan Hyundai,2,9,7,3,3,1,5,2,meio
+1991,7,Pohang Steelers,3,9,7,4,1,2,7,6,meio
+1991,7,FC Seoul,4,7,7,2,3,2,8,8,meio
+1991,7,Jeju United,5,5,7,1,3,3,3,5,meio
+1991,7,Seongnam FC,6,3,7,0,3,4,4,9,meio
+1991,8,Busan IPark,1,11,8,4,3,1,12,7,titulo
+1991,8,Ulsan Hyundai,2,11,8,4,3,1,8,4,meio
+1991,8,Pohang Steelers,3,9,8,4,1,3,7,7,meio
+1991,8,FC Seoul,4,7,8,2,3,3,10,11,meio
+1991,8,Jeju United,5,7,8,2,3,3,4,5,meio
+1991,8,Seongnam FC,6,3,8,0,3,5,4,11,meio
+1991,9,Ulsan Hyundai,1,13,9,5,3,1,10,4,titulo
+1991,9,Busan IPark,2,12,9,4,4,1,12,7,meio
+1991,9,Pohang Steelers,3,10,9,4,2,3,9,9,meio
+1991,9,FC Seoul,4,8,9,2,4,3,12,13,meio
+1991,9,Jeju United,5,8,9,2,4,3,4,5,meio
+1991,9,Seongnam FC,6,3,9,0,3,6,4,13,meio
+1991,10,Busan IPark,1,14,10,5,4,1,14,8,titulo
+1991,10,Ulsan Hyundai,2,14,10,5,4,1,10,4,meio
+1991,10,Pohang Steelers,3,10,10,4,2,4,10,11,meio
+1991,10,Jeju United,4,9,10,2,5,3,4,5,meio
+1991,10,FC Seoul,5,8,10,2,4,4,13,16,meio
+1991,10,Seongnam FC,6,5,10,1,3,6,7,14,meio
+1991,11,Ulsan Hyundai,1,14,11,5,4,2,10,5,titulo
+1991,11,Busan IPark,2,14,11,5,4,2,16,12,meio
+1991,11,Jeju United,3,11,11,3,5,3,8,7,meio
+1991,11,Pohang Steelers,4,11,11,4,3,4,10,11,meio
+1991,11,FC Seoul,5,9,11,2,5,4,13,16,meio
+1991,11,Seongnam FC,6,7,11,2,3,6,8,14,meio
+1991,12,Busan IPark,1,16,12,6,4,2,18,12,titulo
+1991,12,Ulsan Hyundai,2,16,12,6,4,2,12,6,meio
+1991,12,Jeju United,3,11,12,3,5,4,9,9,meio
+1991,12,Pohang Steelers,4,11,12,4,3,5,10,13,meio
+1991,12,FC Seoul,5,10,12,2,6,4,14,17,meio
+1991,12,Seongnam FC,6,8,12,2,4,6,9,15,meio
+1991,13,Busan IPark,1,17,13,6,5,2,18,12,titulo
+1991,13,Ulsan Hyundai,2,17,13,6,5,2,12,6,meio
+1991,13,FC Seoul,3,12,13,3,6,4,15,17,meio
+1991,13,Pohang Steelers,4,12,13,4,4,5,10,13,meio
+1991,13,Jeju United,5,11,13,3,5,5,9,10,meio
+1991,13,Seongnam FC,6,9,13,2,5,6,9,15,meio
+1991,14,Busan IPark,1,19,14,7,5,2,19,12,titulo
+1991,14,Ulsan Hyundai,2,18,14,6,6,2,13,7,meio
+1991,14,Pohang Steelers,3,13,14,4,5,5,11,14,meio
+1991,14,FC Seoul,4,12,14,3,6,5,15,18,meio
+1991,14,Jeju United,5,11,14,3,5,6,10,12,meio
+1991,14,Seongnam FC,6,11,14,3,5,6,11,16,meio
+1991,15,Busan IPark,1,21,15,8,5,2,20,12,titulo
+1991,15,Ulsan Hyundai,2,20,15,7,6,2,15,7,meio
+1991,15,Pohang Steelers,3,15,15,5,5,5,13,15,meio
+1991,15,FC Seoul,4,12,15,3,6,6,15,20,meio
+1991,15,Jeju United,5,11,15,3,5,7,11,14,meio
+1991,15,Seongnam FC,6,11,15,3,5,7,11,17,meio
+1991,16,Busan IPark,1,22,16,8,6,2,21,13,titulo
+1991,16,Ulsan Hyundai,2,20,16,7,6,3,16,10,meio
+1991,16,Pohang Steelers,3,15,16,5,5,6,14,17,meio
+1991,16,FC Seoul,4,14,16,4,6,6,17,21,meio
+1991,16,Seongnam FC,5,13,16,4,5,7,14,18,meio
+1991,16,Jeju United,6,12,16,3,6,7,12,15,meio
+1991,17,Busan IPark,1,23,17,8,7,2,21,13,titulo
+1991,17,Ulsan Hyundai,2,21,17,7,7,3,16,10,meio
+1991,17,Pohang Steelers,3,17,17,6,5,6,17,18,meio
+1991,17,Jeju United,4,14,17,4,6,7,13,15,meio
+1991,17,FC Seoul,5,14,17,4,6,7,17,22,meio
+1991,17,Seongnam FC,6,13,17,4,5,8,15,21,meio
+1991,18,Busan IPark,1,25,18,9,7,2,22,13,titulo
+1991,18,Ulsan Hyundai,2,22,18,7,8,3,16,10,meio
+1991,18,Pohang Steelers,3,17,18,6,5,7,17,19,meio
+1991,18,FC Seoul,4,16,18,5,6,7,20,23,meio
+1991,18,Jeju United,5,15,18,4,7,7,13,15,meio
+1991,18,Seongnam FC,6,13,18,4,5,9,16,24,meio
+1991,19,Busan IPark,1,27,19,10,7,2,23,13,titulo
+1991,19,Ulsan Hyundai,2,23,19,7,9,3,17,11,meio
+1991,19,Pohang Steelers,3,18,19,6,6,7,18,20,meio
+1991,19,FC Seoul,4,16,19,5,6,8,20,24,meio
+1991,19,Jeju United,5,15,19,4,7,8,15,19,meio
+1991,19,Seongnam FC,6,15,19,5,5,9,20,26,meio
+1991,20,Busan IPark,1,28,20,10,8,2,23,13,titulo
+1991,20,Ulsan Hyundai,2,23,20,7,9,4,17,12,meio
+1991,20,Pohang Steelers,3,19,20,6,7,7,18,20,meio
+1991,20,Jeju United,4,17,20,5,7,8,16,19,meio
+1991,20,Seongnam FC,5,17,20,6,5,9,23,28,meio
+1991,20,FC Seoul,6,16,20,5,6,9,22,27,meio
+1991,21,Busan IPark,1,30,21,11,8,2,26,15,titulo
+1991,21,Ulsan Hyundai,2,24,21,7,10,4,18,13,meio
+1991,21,Pohang Steelers,3,20,21,6,8,7,18,20,meio
+1991,21,Jeju United,4,18,21,5,8,8,16,19,meio
+1991,21,FC Seoul,5,17,21,5,7,9,23,28,meio
+1991,21,Seongnam FC,6,17,21,6,5,10,25,31,meio
+1991,22,Busan IPark,1,32,22,12,8,2,28,16,titulo
+1991,22,Ulsan Hyundai,2,26,22,8,10,4,20,13,meio
+1991,22,Pohang Steelers,3,20,22,6,8,8,18,22,meio
+1991,22,Jeju United,4,19,22,5,9,8,18,21,meio
+1991,22,Seongnam FC,5,18,22,6,6,10,27,33,meio
+1991,22,FC Seoul,6,17,22,5,7,10,24,30,meio
+1991,23,Busan IPark,1,34,23,13,8,2,30,17,titulo
+1991,23,Ulsan Hyundai,2,28,23,9,10,4,21,13,meio
+1991,23,Pohang Steelers,3,22,23,7,8,8,21,24,meio
+1991,23,Jeju United,4,19,23,5,9,9,20,24,meio
+1991,23,Seongnam FC,5,18,23,6,6,11,28,35,meio
+1991,23,FC Seoul,6,17,23,5,7,11,24,31,meio
+1991,24,Busan IPark,1,35,24,13,9,2,30,17,titulo
+1991,24,Ulsan Hyundai,2,29,24,9,11,4,21,13,meio
+1991,24,Pohang Steelers,3,23,24,7,9,8,23,26,meio
+1991,24,Jeju United,4,20,24,5,10,9,20,24,meio
+1991,24,Seongnam FC,5,19,24,6,7,11,28,35,meio
+1991,24,FC Seoul,6,18,24,5,8,11,26,33,meio
+1991,25,Busan IPark,1,37,25,14,9,2,33,17,titulo
+1991,25,Ulsan Hyundai,2,29,25,9,11,5,21,14,meio
+1991,25,Pohang Steelers,3,24,25,7,10,8,23,26,meio
+1991,25,Jeju United,4,21,25,5,11,9,20,24,meio
+1991,25,FC Seoul,5,20,25,6,8,11,27,33,meio
+1991,25,Seongnam FC,6,19,25,6,7,12,28,38,meio
+1991,26,Busan IPark,1,39,26,15,9,2,35,17,titulo
+1991,26,Ulsan Hyundai,2,29,26,9,11,6,21,16,meio
+1991,26,Pohang Steelers,3,26,26,8,10,8,27,28,meio
+1991,26,Jeju United,4,22,26,5,12,9,20,24,meio
+1991,26,FC Seoul,5,21,26,6,9,11,27,33,meio
+1991,26,Seongnam FC,6,19,26,6,7,13,30,42,meio
+1991,27,Busan IPark,1,40,27,15,10,2,35,17,titulo
+1991,27,Ulsan Hyundai,2,29,27,9,11,7,23,20,meio
+1991,27,Pohang Steelers,3,27,27,8,11,8,29,30,meio
+1991,27,Jeju United,4,23,27,5,13,9,20,24,meio
+1991,27,FC Seoul,5,22,27,6,10,11,29,35,meio
+1991,27,Seongnam FC,6,21,27,7,7,13,34,44,meio
+1991,28,Busan IPark,1,42,28,16,10,2,36,17,titulo
+1991,28,Ulsan Hyundai,2,29,28,9,11,8,24,23,meio
+1991,28,Pohang Steelers,3,27,28,8,11,9,29,31,meio
+1991,28,Jeju United,4,25,28,6,13,9,23,25,meio
+1991,28,Seongnam FC,5,23,28,8,7,13,36,45,meio
+1991,28,FC Seoul,6,22,28,6,10,12,30,37,meio
+1991,29,Busan IPark,1,42,29,16,10,3,37,19,titulo
+1991,29,Ulsan Hyundai,2,31,29,10,11,8,26,24,meio
+1991,29,Pohang Steelers,3,27,29,8,11,10,30,34,meio
+1991,29,Jeju United,4,25,29,6,13,10,23,26,meio
+1991,29,Seongnam FC,5,25,29,9,7,13,39,46,meio
+1991,29,FC Seoul,6,24,29,7,10,12,31,37,meio
+1991,30,Busan IPark,1,43,30,16,11,3,38,20,titulo
+1991,30,Ulsan Hyundai,2,31,30,10,11,9,26,25,meio
+1991,30,Pohang Steelers,3,29,30,9,11,10,31,34,meio
+1991,30,Jeju United,4,26,30,6,14,10,24,27,meio
+1991,30,Seongnam FC,5,26,30,9,8,13,40,47,meio
+1991,30,FC Seoul,6,25,30,7,11,12,32,38,meio
+1991,31,Busan IPark,1,44,31,16,12,3,39,21,titulo
+1991,31,Ulsan Hyundai,2,32,31,10,12,9,27,26,meio
+1991,31,Pohang Steelers,3,30,31,9,12,10,32,35,meio
+1991,31,Jeju United,4,27,31,6,15,10,25,28,meio
+1991,31,FC Seoul,5,27,31,8,11,12,35,39,meio
+1991,31,Seongnam FC,6,26,31,9,8,14,41,50,meio
+1991,32,Busan IPark,1,45,32,16,13,3,40,22,titulo
+1991,32,Ulsan Hyundai,2,33,32,10,13,9,29,28,meio
+1991,32,Pohang Steelers,3,31,32,9,13,10,34,37,meio
+1991,32,FC Seoul,4,28,32,8,12,12,36,40,meio
+1991,32,Seongnam FC,5,28,32,10,8,14,43,51,meio
+1991,32,Jeju United,6,27,32,6,15,11,26,30,meio
+1991,33,Busan IPark,1,46,33,16,14,3,40,22,titulo
+1991,33,Ulsan Hyundai,2,34,33,10,14,9,29,28,meio
+1991,33,Pohang Steelers,3,33,33,10,13,10,38,38,meio
+1991,33,FC Seoul,4,29,33,8,13,12,38,42,meio
+1991,33,Jeju United,5,28,33,6,16,11,28,32,meio
+1991,33,Seongnam FC,6,28,33,10,8,15,44,55,meio
+1991,34,Busan IPark,1,48,34,17,14,3,42,23,titulo
+1991,34,Pohang Steelers,2,35,34,11,13,10,40,39,meio
+1991,34,Ulsan Hyundai,3,34,34,10,14,10,30,30,meio
+1991,34,Seongnam FC,4,30,34,11,8,15,46,56,meio
+1991,34,FC Seoul,5,29,34,8,13,13,39,44,meio
+1991,34,Jeju United,6,28,34,6,16,12,29,34,meio
+1991,35,Busan IPark,1,49,35,17,15,3,42,23,titulo
+1991,35,Ulsan Hyundai,2,36,35,11,14,10,32,31,meio
+1991,35,Pohang Steelers,3,35,35,11,13,11,40,40,meio
+1991,35,Seongnam FC,4,31,35,11,9,15,46,56,meio
+1991,35,Jeju United,5,30,35,7,16,12,30,34,meio
+1991,35,FC Seoul,6,29,35,8,13,14,40,46,meio
+1991,36,Busan IPark,1,50,36,17,16,3,45,26,titulo
+1991,36,Ulsan Hyundai,2,36,36,11,14,11,32,32,meio
+1991,36,Pohang Steelers,3,35,36,11,13,12,43,44,meio
+1991,36,Jeju United,4,32,36,8,16,12,34,37,meio
+1991,36,Seongnam FC,5,32,36,11,10,15,49,59,meio
+1991,36,FC Seoul,6,31,36,9,13,14,41,46,meio
+1991,37,Busan IPark,1,50,37,17,16,4,45,27,titulo
+1991,37,Ulsan Hyundai,2,38,37,12,14,11,34,33,meio
+1991,37,Pohang Steelers,3,36,37,11,14,12,43,44,meio
+1991,37,Jeju United,4,34,37,9,16,12,35,37,meio
+1991,37,FC Seoul,5,32,37,9,14,14,41,46,meio
+1991,37,Seongnam FC,6,32,37,11,10,16,50,61,meio
+1991,38,Busan IPark,1,50,38,17,16,5,46,29,titulo
+1991,38,Ulsan Hyundai,2,39,38,12,15,11,34,33,meio
+1991,38,Pohang Steelers,3,38,38,12,14,12,45,45,meio
+1991,38,Jeju United,4,35,38,9,17,12,35,37,meio
+1991,38,Seongnam FC,5,34,38,12,10,16,53,61,meio
+1991,38,FC Seoul,6,32,38,9,14,15,41,49,meio
+1991,39,Busan IPark,1,51,39,17,17,5,47,30,titulo
+1991,39,Ulsan Hyundai,2,40,39,12,16,11,35,34,meio
+1991,39,Pohang Steelers,3,39,39,12,15,12,46,46,meio
+1991,39,Jeju United,4,37,39,10,17,12,37,38,meio
+1991,39,Seongnam FC,5,35,39,12,11,16,54,62,meio
+1991,39,FC Seoul,6,32,39,9,14,16,42,51,meio
+1991,40,Busan IPark,1,52,40,17,18,5,49,32,titulo
+1991,40,Ulsan Hyundai,2,42,40,13,16,11,36,34,meio
+1991,40,Pohang Steelers,3,39,40,12,15,13,46,47,meio
+1991,40,Jeju United,4,37,40,10,17,13,38,40,meio
+1991,40,Seongnam FC,5,37,40,13,11,16,56,63,meio
+1991,40,FC Seoul,6,33,40,9,15,16,44,53,meio
+1992,1,Ulsan Hyundai,1,2,1,1,0,0,3,1,titulo
+1992,1,Busan IPark,2,1,1,0,1,0,0,0,meio
+1992,1,FC Seoul,3,1,1,0,1,0,0,0,meio
+1992,1,Pohang Steelers,4,1,1,0,1,0,0,0,meio
+1992,1,Seongnam FC,5,1,1,0,1,0,0,0,meio
+1992,1,Jeju United,6,0,1,0,0,1,1,3,meio
+1992,2,Pohang Steelers,1,3,2,1,1,0,2,1,titulo
+1992,2,Seongnam FC,2,3,2,1,1,0,1,0,meio
+1992,2,Ulsan Hyundai,3,2,2,1,0,1,3,2,meio
+1992,2,Busan IPark,4,2,2,0,2,0,0,0,meio
+1992,2,FC Seoul,5,2,2,0,2,0,0,0,meio
+1992,2,Jeju United,6,0,2,0,0,2,2,5,meio
+1992,3,Seongnam FC,1,5,3,2,1,0,3,1,titulo
+1992,3,FC Seoul,2,4,3,1,2,0,2,1,meio
+1992,3,Ulsan Hyundai,3,3,3,1,1,1,5,4,meio
+1992,3,Pohang Steelers,4,3,3,1,1,1,3,3,meio
+1992,3,Busan IPark,5,3,3,0,3,0,2,2,meio
+1992,3,Jeju United,6,0,3,0,0,3,3,7,meio
+1992,4,FC Seoul,1,6,4,2,2,0,4,1,titulo
+1992,4,Seongnam FC,2,6,4,2,2,0,4,2,meio
+1992,4,Busan IPark,3,5,4,1,3,0,4,3,meio
+1992,4,Pohang Steelers,4,4,4,1,2,1,4,4,meio
+1992,4,Ulsan Hyundai,5,3,4,1,1,2,5,6,meio
+1992,4,Jeju United,6,0,4,0,0,4,4,9,meio
+1992,5,Seongnam FC,1,8,5,3,2,0,8,2,titulo
+1992,5,FC Seoul,2,6,5,2,2,1,5,3,meio
+1992,5,Ulsan Hyundai,3,5,5,2,1,2,6,6,meio
+1992,5,Busan IPark,4,5,5,1,3,1,4,7,meio
+1992,5,Pohang Steelers,5,4,5,1,2,2,4,5,meio
+1992,5,Jeju United,6,2,5,1,0,4,6,10,meio
+1992,6,Seongnam FC,1,8,6,3,2,1,9,4,titulo
+1992,6,FC Seoul,2,8,6,3,2,1,7,4,meio
+1992,6,Ulsan Hyundai,3,7,6,3,1,2,9,7,meio
+1992,6,Busan IPark,4,7,6,2,3,1,8,8,meio
+1992,6,Pohang Steelers,5,4,6,1,2,3,5,9,meio
+1992,6,Jeju United,6,2,6,1,0,5,7,13,meio
+1992,7,Seongnam FC,1,9,7,3,3,1,10,5,titulo
+1992,7,FC Seoul,2,9,7,3,3,1,8,5,meio
+1992,7,Ulsan Hyundai,3,8,7,3,2,2,10,8,meio
+1992,7,Busan IPark,4,8,7,2,4,1,9,9,meio
+1992,7,Pohang Steelers,5,6,7,2,2,3,6,9,meio
+1992,7,Jeju United,6,2,7,1,0,6,7,14,meio
+1992,8,Seongnam FC,1,10,8,3,4,1,10,5,titulo
+1992,8,Ulsan Hyundai,2,9,8,3,3,2,10,8,meio
+1992,8,FC Seoul,3,9,8,3,3,2,8,7,meio
+1992,8,Busan IPark,4,9,8,2,5,1,9,9,meio
+1992,8,Pohang Steelers,5,8,8,3,2,3,8,9,meio
+1992,8,Jeju United,6,3,8,1,1,6,7,14,meio
+1992,9,Seongnam FC,1,11,9,3,5,1,10,5,titulo
+1992,9,Ulsan Hyundai,2,11,9,4,3,2,12,9,meio
+1992,9,Busan IPark,3,10,9,2,6,1,10,10,meio
+1992,9,FC Seoul,4,9,9,3,3,3,9,9,meio
+1992,9,Pohang Steelers,5,9,9,3,3,3,8,9,meio
+1992,9,Jeju United,6,4,9,1,2,6,8,15,meio
+1992,10,Seongnam FC,1,12,10,3,6,1,11,6,titulo
+1992,10,Ulsan Hyundai,2,11,10,4,3,3,12,10,meio
+1992,10,FC Seoul,3,11,10,4,3,3,11,10,meio
+1992,10,Busan IPark,4,11,10,2,7,1,11,11,meio
+1992,10,Pohang Steelers,5,11,10,4,3,3,9,9,meio
+1992,10,Jeju United,6,4,10,1,2,7,9,17,meio
+1992,11,Seongnam FC,1,13,11,3,7,1,11,6,titulo
+1992,11,Ulsan Hyundai,2,13,11,5,3,3,14,11,meio
+1992,11,FC Seoul,3,12,11,4,4,3,11,10,meio
+1992,11,Busan IPark,4,12,11,2,8,1,12,12,meio
+1992,11,Pohang Steelers,5,12,11,4,4,3,10,10,meio
+1992,11,Jeju United,6,4,11,1,2,8,10,19,meio
+1992,12,Seongnam FC,1,14,12,3,8,1,12,7,titulo
+1992,12,FC Seoul,2,14,12,5,4,3,15,12,meio
+1992,12,Ulsan Hyundai,3,14,12,5,4,3,15,12,meio
+1992,12,Busan IPark,4,12,12,2,8,2,14,16,meio
+1992,12,Pohang Steelers,5,12,12,4,4,4,10,12,meio
+1992,12,Jeju United,6,6,12,2,2,8,12,19,meio
+1992,13,Ulsan Hyundai,1,16,13,6,4,3,19,12,titulo
+1992,13,FC Seoul,2,16,13,6,4,3,17,13,meio
+1992,13,Seongnam FC,3,15,13,3,9,1,13,8,meio
+1992,13,Pohang Steelers,4,12,13,4,4,5,11,14,meio
+1992,13,Busan IPark,5,12,13,2,8,3,14,20,meio
+1992,13,Jeju United,6,7,13,2,3,8,13,20,meio
+1992,14,Ulsan Hyundai,1,17,14,6,5,3,20,13,titulo
+1992,14,Seongnam FC,2,17,14,4,9,1,15,8,meio
+1992,14,FC Seoul,3,17,14,6,5,3,18,14,meio
+1992,14,Pohang Steelers,4,12,14,4,4,6,11,16,meio
+1992,14,Busan IPark,5,12,14,2,8,4,15,22,meio
+1992,14,Jeju United,6,9,14,3,3,8,15,21,meio
+1992,15,Seongnam FC,1,19,15,5,9,1,16,8,titulo
+1992,15,Ulsan Hyundai,2,17,15,6,5,4,20,14,meio
+1992,15,FC Seoul,3,17,15,6,5,4,19,18,meio
+1992,15,Pohang Steelers,4,14,15,5,4,6,12,16,meio
+1992,15,Busan IPark,5,12,15,2,8,5,15,23,meio
+1992,15,Jeju United,6,11,15,4,3,8,19,22,meio
+1992,16,Ulsan Hyundai,1,19,16,7,5,4,22,15,titulo
+1992,16,Seongnam FC,2,19,16,5,9,2,16,9,meio
+1992,16,FC Seoul,3,19,16,7,5,4,20,18,meio
+1992,16,Pohang Steelers,4,16,16,6,4,6,15,18,meio
+1992,16,Busan IPark,5,12,16,2,8,6,17,26,meio
+1992,16,Jeju United,6,11,16,4,3,9,20,24,meio
+1992,17,Ulsan Hyundai,1,21,17,8,5,4,24,15,titulo
+1992,17,Seongnam FC,2,19,17,5,9,3,16,11,meio
+1992,17,FC Seoul,3,19,17,7,5,5,20,20,meio
+1992,17,Pohang Steelers,4,18,17,7,4,6,18,18,meio
+1992,17,Busan IPark,5,14,17,3,8,6,19,26,meio
+1992,17,Jeju United,6,11,17,4,3,10,20,27,meio
+1992,18,Ulsan Hyundai,1,21,18,8,5,5,24,17,titulo
+1992,18,Seongnam FC,2,21,18,6,9,3,18,12,meio
+1992,18,Pohang Steelers,3,19,18,7,5,6,18,18,meio
+1992,18,FC Seoul,4,19,18,7,5,6,21,22,meio
+1992,18,Busan IPark,5,15,18,3,9,6,19,26,meio
+1992,18,Jeju United,6,13,18,5,3,10,22,27,meio
+1992,19,Seongnam FC,1,23,19,7,9,3,20,13,titulo
+1992,19,Ulsan Hyundai,2,21,19,8,5,6,25,19,meio
+1992,19,Pohang Steelers,3,21,19,8,5,6,21,19,meio
+1992,19,FC Seoul,4,20,19,7,6,6,21,22,meio
+1992,19,Busan IPark,5,16,19,3,10,6,19,26,meio
+1992,19,Jeju United,6,13,19,5,3,11,23,30,meio
+1992,20,Seongnam FC,1,25,20,8,9,3,21,13,titulo
+1992,20,Ulsan Hyundai,2,23,20,9,5,6,26,19,meio
+1992,20,Pohang Steelers,3,23,20,9,5,6,23,20,meio
+1992,20,FC Seoul,4,20,20,7,6,7,22,24,meio
+1992,20,Busan IPark,5,16,20,3,10,7,19,27,meio
+1992,20,Jeju United,6,13,20,5,3,12,23,31,meio
+1992,21,Seongnam FC,1,27,21,9,9,3,22,13,titulo
+1992,21,Ulsan Hyundai,2,25,21,10,5,6,27,19,meio
+1992,21,Pohang Steelers,3,24,21,9,6,6,24,21,meio
+1992,21,FC Seoul,4,21,21,7,7,7,23,25,meio
+1992,21,Busan IPark,5,16,21,3,10,8,19,28,meio
+1992,21,Jeju United,6,13,21,5,3,13,23,32,meio
+1992,22,Seongnam FC,1,27,22,9,9,4,22,14,titulo
+1992,22,Pohang Steelers,2,26,22,10,6,6,25,21,meio
+1992,22,Ulsan Hyundai,3,25,22,10,5,7,28,21,meio
+1992,22,FC Seoul,4,23,22,8,7,7,25,26,meio
+1992,22,Busan IPark,5,18,22,4,10,8,20,28,meio
+1992,22,Jeju United,6,13,22,5,3,14,23,33,meio
+1992,23,Pohang Steelers,1,28,23,11,6,6,27,22,titulo
+1992,23,Seongnam FC,2,27,23,9,9,5,23,16,meio
+1992,23,Ulsan Hyundai,3,25,23,10,5,8,29,23,meio
+1992,23,FC Seoul,4,24,23,8,8,7,26,27,meio
+1992,23,Busan IPark,5,20,23,5,10,8,22,29,meio
+1992,23,Jeju United,6,14,23,5,4,14,24,34,meio
+1992,24,Seongnam FC,1,28,24,9,10,5,24,17,titulo
+1992,24,Pohang Steelers,2,28,24,11,6,7,27,24,meio
+1992,24,Ulsan Hyundai,3,27,24,11,5,8,32,25,meio
+1992,24,FC Seoul,4,25,24,8,9,7,27,28,meio
+1992,24,Busan IPark,5,22,24,6,10,8,24,29,meio
+1992,24,Jeju United,6,14,24,5,4,15,26,37,meio
+1992,25,Seongnam FC,1,30,25,10,10,5,25,17,titulo
+1992,25,Pohang Steelers,2,29,25,11,7,7,27,24,meio
+1992,25,Ulsan Hyundai,3,27,25,11,5,9,32,26,meio
+1992,25,FC Seoul,4,26,25,8,10,7,27,28,meio
+1992,25,Busan IPark,5,23,25,6,11,8,24,29,meio
+1992,25,Jeju United,6,15,25,5,5,15,26,37,meio
+1992,26,Seongnam FC,1,31,26,10,11,5,25,17,titulo
+1992,26,Pohang Steelers,2,30,26,11,8,7,27,24,meio
+1992,26,Ulsan Hyundai,3,27,26,11,5,10,32,27,meio
+1992,26,FC Seoul,4,27,26,8,11,7,27,28,meio
+1992,26,Busan IPark,5,25,26,7,11,8,25,29,meio
+1992,26,Jeju United,6,16,26,5,6,15,26,37,meio
+1992,27,Seongnam FC,1,32,27,10,12,5,25,17,titulo
+1992,27,Pohang Steelers,2,31,27,11,9,7,27,24,meio
+1992,27,Ulsan Hyundai,3,28,27,11,6,10,33,28,meio
+1992,27,FC Seoul,4,28,27,8,12,7,28,29,meio
+1992,27,Busan IPark,5,25,27,7,11,9,25,32,meio
+1992,27,Jeju United,6,18,27,6,6,15,29,37,meio
+1992,28,Seongnam FC,1,33,28,10,13,5,25,17,titulo
+1992,28,Pohang Steelers,2,31,28,11,9,8,28,27,meio
+1992,28,Ulsan Hyundai,3,30,28,12,6,10,36,29,meio
+1992,28,FC Seoul,4,29,28,8,13,7,29,30,meio
+1992,28,Busan IPark,5,26,28,7,12,9,25,32,meio
+1992,28,Jeju United,6,19,28,6,7,15,30,38,meio
+1992,29,Seongnam FC,1,34,29,10,14,5,26,18,titulo
+1992,29,Pohang Steelers,2,33,29,12,9,8,29,27,meio
+1992,29,Ulsan Hyundai,3,30,29,12,6,11,36,30,meio
+1992,29,FC Seoul,4,29,29,8,13,8,29,33,meio
+1992,29,Busan IPark,5,27,29,7,13,9,26,33,meio
+1992,29,Jeju United,6,21,29,7,7,15,33,38,meio
+1992,30,Pohang Steelers,1,35,30,13,9,8,32,28,titulo
+1992,30,Seongnam FC,2,34,30,10,14,6,27,21,meio
+1992,30,Ulsan Hyundai,3,32,30,13,6,11,38,31,meio
+1992,30,FC Seoul,4,29,30,8,13,9,30,35,meio
+1992,30,Busan IPark,5,28,30,7,14,9,26,33,meio
+1992,30,Jeju United,6,22,30,7,8,15,33,38,meio
+1993,1,Pohang Steelers,1,2,1,1,0,0,1,1,titulo
+1993,1,Busan IPark,2,2,1,1,0,0,0,0,meio
+1993,1,Jeju United,3,2,1,1,0,0,0,0,meio
+1993,1,FC Seoul,4,1,1,0,0,1,1,1,meio
+1993,1,Seongnam FC,5,1,1,0,0,1,0,0,meio
+1993,1,Ulsan Hyundai,6,1,1,0,0,1,0,0,meio
+1993,2,Pohang Steelers,1,6,2,2,0,0,4,1,titulo
+1993,2,FC Seoul,2,5,2,1,0,1,2,1,meio
+1993,2,Seongnam FC,3,5,2,1,0,1,2,1,meio
+1993,2,Jeju United,4,2,2,1,0,1,1,2,meio
+1993,2,Busan IPark,5,2,2,1,0,1,0,3,meio
+1993,2,Ulsan Hyundai,6,1,2,0,0,2,0,1,meio
+1993,3,Pohang Steelers,1,6,3,2,0,1,4,2,titulo
+1993,3,Seongnam FC,2,6,3,1,0,2,2,1,meio
+1993,3,Jeju United,3,6,3,2,0,1,2,2,meio
+1993,3,Busan IPark,4,6,3,2,0,1,2,3,meio
+1993,3,FC Seoul,5,5,3,1,0,2,2,3,meio
+1993,3,Ulsan Hyundai,6,3,3,1,0,2,0,1,meio
+1993,4,Pohang Steelers,1,10,4,3,0,1,6,2,titulo
+1993,4,Jeju United,2,8,4,3,0,1,2,2,meio
+1993,4,Seongnam FC,3,7,4,1,0,3,2,1,meio
+1993,4,Busan IPark,4,7,4,2,0,2,2,3,meio
+1993,4,FC Seoul,5,7,4,2,0,2,2,3,meio
+1993,4,Ulsan Hyundai,6,3,4,1,0,3,0,3,meio
+1993,5,Pohang Steelers,1,12,5,4,0,1,6,2,titulo
+1993,5,Jeju United,2,9,5,3,0,2,3,3,meio
+1993,5,FC Seoul,3,9,5,3,0,2,3,4,meio
+1993,5,Seongnam FC,4,8,5,1,0,4,2,1,meio
+1993,5,Ulsan Hyundai,5,7,5,2,0,3,2,3,meio
+1993,5,Busan IPark,6,7,5,2,0,3,2,5,meio
+1993,6,FC Seoul,1,13,6,4,0,2,5,4,titulo
+1993,6,Seongnam FC,2,12,6,2,0,4,4,1,meio
+1993,6,Pohang Steelers,3,12,6,4,0,2,6,4,meio
+1993,6,Jeju United,4,11,6,4,0,2,3,3,meio
+1993,6,Ulsan Hyundai,5,8,6,2,0,4,2,3,meio
+1993,6,Busan IPark,6,7,6,2,0,4,2,7,meio
+1993,7,Seongnam FC,1,14,7,3,0,4,4,1,titulo
+1993,7,FC Seoul,2,13,7,4,0,3,5,6,meio
+1993,7,Pohang Steelers,3,12,7,4,0,3,6,5,meio
+1993,7,Ulsan Hyundai,4,12,7,3,0,4,4,3,meio
+1993,7,Jeju United,5,12,7,4,0,3,3,3,meio
+1993,7,Busan IPark,6,11,7,3,0,4,3,7,meio
+1993,8,Seongnam FC,1,18,8,4,0,4,6,1,titulo
+1993,8,Pohang Steelers,2,16,8,5,0,3,7,5,meio
+1993,8,FC Seoul,3,15,8,5,0,3,6,7,meio
+1993,8,Ulsan Hyundai,4,12,8,3,0,5,4,5,meio
+1993,8,Jeju United,5,12,8,4,0,4,3,4,meio
+1993,8,Busan IPark,6,12,8,3,0,5,4,8,meio
+1993,9,Seongnam FC,1,22,9,5,0,4,7,1,titulo
+1993,9,Pohang Steelers,2,16,9,5,0,4,7,6,meio
+1993,9,Ulsan Hyundai,3,16,9,4,0,5,5,5,meio
+1993,9,Busan IPark,4,16,9,4,0,5,6,9,meio
+1993,9,FC Seoul,5,15,9,5,0,4,6,8,meio
+1993,9,Jeju United,6,12,9,4,0,5,4,6,meio
+1993,10,Seongnam FC,1,24,10,6,0,4,7,1,titulo
+1993,10,Busan IPark,2,20,10,5,0,5,8,9,meio
+1993,10,Pohang Steelers,3,17,10,5,0,5,7,6,meio
+1993,10,FC Seoul,4,17,10,6,0,4,7,9,meio
+1993,10,Ulsan Hyundai,5,16,10,4,0,6,5,7,meio
+1993,10,Jeju United,6,13,10,4,0,6,5,7,meio
+1993,11,Seongnam FC,1,26,11,7,0,4,8,2,titulo
+1993,11,Busan IPark,2,21,11,5,0,6,9,10,meio
+1993,11,FC Seoul,3,21,11,7,0,4,9,10,meio
+1993,11,Ulsan Hyundai,4,18,11,5,0,6,5,7,meio
+1993,11,Pohang Steelers,5,17,11,5,0,6,8,8,meio
+1993,11,Jeju United,6,14,11,4,0,7,5,7,meio
+1993,12,Seongnam FC,1,30,12,8,0,4,9,2,titulo
+1993,12,Busan IPark,2,23,12,6,0,6,12,13,meio
+1993,12,Ulsan Hyundai,3,22,12,6,0,6,7,7,meio
+1993,12,FC Seoul,4,21,12,7,0,5,9,12,meio
+1993,12,Pohang Steelers,5,18,12,5,0,7,11,11,meio
+1993,12,Jeju United,6,14,12,4,0,8,5,8,meio
+1993,13,Seongnam FC,1,30,13,8,0,5,9,3,titulo
+1993,13,Ulsan Hyundai,2,26,13,7,0,6,8,7,meio
+1993,13,FC Seoul,3,25,13,8,0,5,11,12,meio
+1993,13,Busan IPark,4,23,13,6,0,7,12,15,meio
+1993,13,Pohang Steelers,5,20,13,6,0,7,12,12,meio
+1993,13,Jeju United,6,15,13,4,0,9,6,9,meio
+1993,14,Seongnam FC,1,34,14,9,0,5,14,3,titulo
+1993,14,Ulsan Hyundai,2,26,14,7,0,7,9,11,meio
+1993,14,FC Seoul,3,25,14,8,0,6,11,17,meio
+1993,14,Pohang Steelers,4,24,14,7,0,7,16,13,meio
+1993,14,Busan IPark,5,23,14,6,0,8,12,17,meio
+1993,14,Jeju United,6,19,14,5,0,9,8,9,meio
+1993,15,Seongnam FC,1,34,15,9,0,6,15,5,titulo
+1993,15,Pohang Steelers,2,28,15,8,0,7,18,14,meio
+1993,15,Ulsan Hyundai,3,28,15,8,0,7,9,11,meio
+1993,15,FC Seoul,4,25,15,8,0,7,11,18,meio
+1993,15,Busan IPark,5,24,15,6,0,9,12,17,meio
+1993,15,Jeju United,6,23,15,6,0,9,9,9,meio
+1993,16,Seongnam FC,1,35,16,9,0,7,15,5,titulo
+1993,16,Pohang Steelers,2,32,16,9,0,7,20,15,meio
+1993,16,Ulsan Hyundai,3,32,16,9,0,7,10,11,meio
+1993,16,Busan IPark,4,26,16,7,0,9,12,17,meio
+1993,16,FC Seoul,5,25,16,8,0,8,12,20,meio
+1993,16,Jeju United,6,23,16,6,0,10,9,10,meio
+1993,17,Seongnam FC,1,35,17,9,0,8,16,7,titulo
+1993,17,Ulsan Hyundai,2,34,17,10,0,7,11,12,meio
+1993,17,Pohang Steelers,3,33,17,9,0,8,21,16,meio
+1993,17,Busan IPark,4,28,17,8,0,9,13,18,meio
+1993,17,Jeju United,5,27,17,7,0,10,11,11,meio
+1993,17,FC Seoul,6,26,17,8,0,9,13,21,meio
+1993,18,Seongnam FC,1,39,18,10,0,8,17,7,titulo
+1993,18,Pohang Steelers,2,34,18,9,0,9,23,18,meio
+1993,18,Ulsan Hyundai,3,34,18,10,0,8,11,13,meio
+1993,18,FC Seoul,4,30,18,9,0,9,14,21,meio
+1993,18,Jeju United,5,29,18,8,0,10,13,13,meio
+1993,18,Busan IPark,6,28,18,8,0,10,13,19,meio
+1993,19,Seongnam FC,1,43,19,11,0,8,18,7,titulo
+1993,19,Pohang Steelers,2,34,19,9,0,10,23,19,meio
+1993,19,Ulsan Hyundai,3,34,19,10,0,9,11,14,meio
+1993,19,FC Seoul,4,34,19,10,0,9,17,21,meio
+1993,19,Busan IPark,5,32,19,9,0,10,14,19,meio
+1993,19,Jeju United,6,29,19,8,0,11,13,16,meio
+1993,20,Seongnam FC,1,47,20,12,0,8,20,7,titulo
+1993,20,FC Seoul,2,36,20,11,0,9,17,21,meio
+1993,20,Pohang Steelers,3,35,20,9,0,11,23,19,meio
+1993,20,Ulsan Hyundai,4,34,20,10,0,10,11,15,meio
+1993,20,Jeju United,5,33,20,9,0,11,14,16,meio
+1993,20,Busan IPark,6,32,20,9,0,11,14,21,meio
+1993,21,Seongnam FC,1,51,21,13,0,8,22,7,titulo
+1993,21,Ulsan Hyundai,2,38,21,11,0,10,13,15,meio
+1993,21,Pohang Steelers,3,37,21,10,0,11,25,21,meio
+1993,21,FC Seoul,4,36,21,11,0,10,17,23,meio
+1993,21,Jeju United,5,33,21,9,0,12,14,18,meio
+1993,21,Busan IPark,6,33,21,9,0,12,16,23,meio
+1993,22,Seongnam FC,1,55,22,14,0,8,23,7,titulo
+1993,22,Pohang Steelers,2,41,22,11,0,11,27,21,meio
+1993,22,Ulsan Hyundai,3,38,22,11,0,11,13,16,meio
+1993,22,FC Seoul,4,38,22,12,0,10,17,23,meio
+1993,22,Busan IPark,5,34,22,9,0,13,16,23,meio
+1993,22,Jeju United,6,33,22,9,0,13,14,20,meio
+1993,23,Seongnam FC,1,56,23,14,0,9,24,8,titulo
+1993,23,Pohang Steelers,2,45,23,12,0,11,29,21,meio
+1993,23,FC Seoul,3,40,23,13,0,10,18,24,meio
+1993,23,Ulsan Hyundai,4,38,23,11,0,12,13,18,meio
+1993,23,Jeju United,5,35,23,10,0,13,14,20,meio
+1993,23,Busan IPark,6,35,23,9,0,14,16,23,meio
+1993,24,Seongnam FC,1,56,24,14,0,10,25,12,titulo
+1993,24,Pohang Steelers,2,46,24,12,0,12,30,22,meio
+1993,24,FC Seoul,3,44,24,14,0,10,22,25,meio
+1993,24,Ulsan Hyundai,4,40,24,12,0,12,14,19,meio
+1993,24,Jeju United,5,39,24,11,0,13,17,22,meio
+1993,24,Busan IPark,6,35,24,9,0,15,18,26,meio
+1993,25,Seongnam FC,1,60,25,15,0,10,27,13,titulo
+1993,25,FC Seoul,2,48,25,15,0,10,23,25,meio
+1993,25,Pohang Steelers,3,46,25,12,0,13,31,24,meio
+1993,25,Ulsan Hyundai,4,42,25,13,0,12,14,19,meio
+1993,25,Jeju United,5,39,25,11,0,14,17,23,meio
+1993,25,Busan IPark,6,36,25,9,0,16,18,26,meio
+1993,26,Seongnam FC,1,62,26,16,0,10,28,14,titulo
+1993,26,FC Seoul,2,50,26,16,0,10,23,25,meio
+1993,26,Pohang Steelers,3,47,26,12,0,14,31,24,meio
+1993,26,Ulsan Hyundai,4,46,26,14,0,12,15,19,meio
+1993,26,Jeju United,5,39,26,11,0,15,17,24,meio
+1993,26,Busan IPark,6,37,26,9,0,17,19,27,meio
+1993,27,Seongnam FC,1,64,27,17,0,10,30,16,titulo
+1993,27,FC Seoul,2,50,27,16,0,11,23,26,meio
+1993,27,Ulsan Hyundai,3,50,27,15,0,12,16,19,meio
+1993,27,Pohang Steelers,4,49,27,13,0,14,32,25,meio
+1993,27,Jeju United,5,40,27,11,0,16,19,26,meio
+1993,27,Busan IPark,6,38,27,9,0,18,20,28,meio
+1993,28,Seongnam FC,1,64,28,17,0,11,32,21,titulo
+1993,28,Ulsan Hyundai,2,54,28,16,0,12,21,21,meio
+1993,28,FC Seoul,3,54,28,17,0,11,24,26,meio
+1993,28,Pohang Steelers,4,50,28,13,0,15,33,26,meio
+1993,28,Jeju United,5,42,28,12,0,16,20,27,meio
+1993,28,Busan IPark,6,38,28,9,0,19,20,29,meio
+1993,29,Seongnam FC,1,64,29,17,0,12,32,22,titulo
+1993,29,FC Seoul,2,58,29,18,0,11,25,26,meio
+1993,29,Ulsan Hyundai,3,55,29,16,0,13,21,21,meio
+1993,29,Pohang Steelers,4,52,29,14,0,15,33,26,meio
+1993,29,Jeju United,5,46,29,13,0,16,22,28,meio
+1993,29,Busan IPark,6,38,29,9,0,20,21,31,meio
+1993,30,Seongnam FC,1,68,30,18,0,12,35,23,titulo
+1993,30,FC Seoul,2,59,30,18,0,12,28,29,meio
+1993,30,Ulsan Hyundai,3,56,30,16,0,14,22,22,meio
+1993,30,Pohang Steelers,4,52,30,14,0,16,34,29,meio
+1993,30,Jeju United,5,48,30,14,0,16,25,31,meio
+1993,30,Busan IPark,6,40,30,10,0,20,22,32,meio
+1994,1,Jeju United,1,3,1,1,0,0,3,1,titulo
+1994,1,Seongnam FC,2,3,1,1,0,0,2,1,meio
+1994,1,Busan IPark,3,1,1,0,1,0,2,2,meio
+1994,1,Ulsan Hyundai,4,1,1,0,1,0,2,2,meio
+1994,1,Chonbuk Buffalo,5,0,0,0,0,0,0,0,meio
+1994,1,FC Seoul,6,0,1,0,0,1,1,2,meio
+1994,1,Pohang Steelers,7,0,1,0,0,1,1,3,meio
+1994,2,Jeju United,1,6,2,2,0,0,5,1,titulo
+1994,2,Ulsan Hyundai,2,4,2,1,1,0,4,2,meio
+1994,2,Seongnam FC,3,3,2,1,0,1,2,2,meio
+1994,2,Pohang Steelers,4,3,2,1,0,1,2,3,meio
+1994,2,Busan IPark,5,1,1,0,1,0,2,2,meio
+1994,2,Chonbuk Buffalo,6,0,1,0,0,1,0,2,meio
+1994,2,FC Seoul,7,0,2,0,0,2,1,4,meio
+1994,3,Ulsan Hyundai,1,7,3,2,1,0,6,2,titulo
+1994,3,Jeju United,2,6,2,2,0,0,5,1,meio
+1994,3,Pohang Steelers,3,4,3,1,1,1,2,3,meio
+1994,3,FC Seoul,4,3,3,1,0,2,4,5,meio
+1994,3,Seongnam FC,5,3,3,1,0,2,2,4,meio
+1994,3,Busan IPark,6,2,2,0,2,0,2,2,meio
+1994,3,Chonbuk Buffalo,7,0,2,0,0,2,1,5,meio
+1994,4,Ulsan Hyundai,1,7,3,2,1,0,6,2,titulo
+1994,4,Jeju United,2,6,3,2,0,1,5,3,meio
+1994,4,FC Seoul,3,6,4,2,0,2,6,5,meio
+1994,4,Seongnam FC,4,6,4,2,0,2,4,4,meio
+1994,4,Pohang Steelers,5,5,4,1,2,1,3,4,meio
+1994,4,Busan IPark,6,2,3,0,2,1,2,4,meio
+1994,4,Chonbuk Buffalo,7,1,3,0,1,2,2,6,meio
+1994,5,Ulsan Hyundai,1,10,4,3,1,0,7,2,titulo
+1994,5,Jeju United,2,7,4,2,1,1,6,4,meio
+1994,5,Seongnam FC,3,7,5,2,1,2,5,5,meio
+1994,5,FC Seoul,4,6,4,2,0,2,6,5,meio
+1994,5,Busan IPark,5,5,4,1,2,1,4,5,meio
+1994,5,Pohang Steelers,6,5,5,1,2,2,3,5,meio
+1994,5,Chonbuk Buffalo,7,1,4,0,1,3,3,8,meio
+1994,6,Ulsan Hyundai,1,13,5,4,1,0,10,3,titulo
+1994,6,Busan IPark,2,8,5,2,2,1,7,7,meio
+1994,6,Pohang Steelers,3,8,6,2,2,2,5,5,meio
+1994,6,Jeju United,4,7,5,2,1,2,8,7,meio
+1994,6,Seongnam FC,5,7,5,2,1,2,5,5,meio
+1994,6,FC Seoul,6,6,5,2,0,3,6,7,meio
+1994,6,Chonbuk Buffalo,7,1,5,0,1,4,4,11,meio
+1994,7,Ulsan Hyundai,1,16,6,5,1,0,11,3,titulo
+1994,7,Seongnam FC,2,10,6,3,1,2,7,6,meio
+1994,7,Busan IPark,3,9,6,2,3,1,7,7,meio
+1994,7,Pohang Steelers,4,8,6,2,2,2,5,5,meio
+1994,7,Jeju United,5,7,6,2,1,3,8,8,meio
+1994,7,FC Seoul,6,7,6,2,1,3,6,7,meio
+1994,7,Chonbuk Buffalo,7,1,6,0,1,5,5,13,meio
+1994,8,Ulsan Hyundai,1,19,7,6,1,0,13,4,titulo
+1994,8,Seongnam FC,2,13,7,4,1,2,8,6,meio
+1994,8,Jeju United,3,10,7,3,1,3,9,8,meio
+1994,8,Busan IPark,4,9,7,2,3,2,8,9,meio
+1994,8,Pohang Steelers,5,8,7,2,2,3,5,6,meio
+1994,8,FC Seoul,6,7,7,2,1,4,6,8,meio
+1994,8,Chonbuk Buffalo,7,1,6,0,1,5,5,13,meio
+1994,9,Ulsan Hyundai,1,20,8,6,2,0,13,4,titulo
+1994,9,Seongnam FC,2,16,8,5,1,2,9,6,meio
+1994,9,Jeju United,3,11,8,3,2,3,9,8,meio
+1994,9,Busan IPark,4,10,8,2,4,2,10,11,meio
+1994,9,Pohang Steelers,5,8,7,2,2,3,5,6,meio
+1994,9,FC Seoul,6,8,8,2,2,4,8,10,meio
+1994,9,Chonbuk Buffalo,7,1,7,0,1,6,5,14,meio
+1994,10,Ulsan Hyundai,1,21,9,6,3,0,14,5,titulo
+1994,10,Seongnam FC,2,16,8,5,1,2,9,6,meio
+1994,10,Jeju United,3,14,9,4,2,3,11,9,meio
+1994,10,Busan IPark,4,10,9,2,4,3,11,13,meio
+1994,10,Pohang Steelers,5,9,8,2,3,3,6,7,meio
+1994,10,FC Seoul,6,9,9,2,3,4,9,11,meio
+1994,10,Chonbuk Buffalo,7,2,8,0,2,6,6,15,meio
+1994,11,Ulsan Hyundai,1,22,10,6,4,0,16,7,titulo
+1994,11,Seongnam FC,2,19,9,6,1,2,10,6,meio
+1994,11,Jeju United,3,14,10,4,2,4,11,10,meio
+1994,11,Pohang Steelers,4,10,9,2,4,3,8,9,meio
+1994,11,Busan IPark,5,10,10,2,4,4,12,15,meio
+1994,11,FC Seoul,6,9,9,2,3,4,9,11,meio
+1994,11,Chonbuk Buffalo,7,5,9,1,2,6,8,16,meio
+1994,12,Ulsan Hyundai,1,22,11,6,4,1,17,10,titulo
+1994,12,Seongnam FC,2,19,10,6,1,3,10,7,meio
+1994,12,Jeju United,3,17,11,5,2,4,13,10,meio
+1994,12,Pohang Steelers,4,13,10,3,4,3,9,9,meio
+1994,12,FC Seoul,5,12,10,3,3,4,12,12,meio
+1994,12,Busan IPark,6,10,10,2,4,4,12,15,meio
+1994,12,Chonbuk Buffalo,7,5,10,1,2,7,8,18,meio
+1994,13,Ulsan Hyundai,1,22,11,6,4,1,17,10,titulo
+1994,13,Seongnam FC,2,22,11,7,1,3,12,8,meio
+1994,13,Jeju United,3,18,12,5,3,4,14,11,meio
+1994,13,Pohang Steelers,4,14,11,3,5,3,9,9,meio
+1994,13,FC Seoul,5,13,11,3,4,4,13,13,meio
+1994,13,Busan IPark,6,10,11,2,4,5,13,17,meio
+1994,13,Chonbuk Buffalo,7,6,11,1,3,7,8,18,meio
+1994,14,Ulsan Hyundai,1,23,12,6,5,1,17,10,titulo
+1994,14,Seongnam FC,2,23,12,7,2,3,12,8,meio
+1994,14,Jeju United,3,18,12,5,3,4,14,11,meio
+1994,14,FC Seoul,4,16,12,4,4,4,18,15,meio
+1994,14,Pohang Steelers,5,15,12,3,6,3,9,9,meio
+1994,14,Busan IPark,6,11,12,2,5,5,13,17,meio
+1994,14,Chonbuk Buffalo,7,6,12,1,3,8,10,23,meio
+1994,15,Seongnam FC,1,26,13,8,2,3,18,10,titulo
+1994,15,Ulsan Hyundai,2,24,13,6,6,1,19,12,meio
+1994,15,Jeju United,3,19,13,5,4,4,15,12,meio
+1994,15,Pohang Steelers,4,16,13,3,7,3,10,10,meio
+1994,15,FC Seoul,5,16,13,4,4,5,20,21,meio
+1994,15,Busan IPark,6,12,13,2,6,5,15,19,meio
+1994,15,Chonbuk Buffalo,7,6,12,1,3,8,10,23,meio
+1994,16,Seongnam FC,1,27,14,8,3,3,18,10,titulo
+1994,16,Ulsan Hyundai,2,25,14,6,7,1,19,12,meio
+1994,16,Jeju United,3,19,13,5,4,4,15,12,meio
+1994,16,Pohang Steelers,4,19,14,4,7,3,14,12,meio
+1994,16,FC Seoul,5,19,14,5,4,5,22,21,meio
+1994,16,Busan IPark,6,12,14,2,6,6,17,23,meio
+1994,16,Chonbuk Buffalo,7,6,13,1,3,9,10,25,meio
+1994,17,Seongnam FC,1,27,14,8,3,3,18,10,titulo
+1994,17,Ulsan Hyundai,2,26,15,6,8,1,20,13,meio
+1994,17,Pohang Steelers,3,22,15,5,7,3,19,14,meio
+1994,17,Jeju United,4,19,14,5,4,5,15,13,meio
+1994,17,FC Seoul,5,19,15,5,4,6,24,26,meio
+1994,17,Busan IPark,6,15,15,3,6,6,18,23,meio
+1994,17,Chonbuk Buffalo,7,7,14,1,4,9,11,26,meio
+1994,18,Seongnam FC,1,30,15,9,3,3,21,12,titulo
+1994,18,Ulsan Hyundai,2,26,16,6,8,2,21,15,meio
+1994,18,Pohang Steelers,3,22,16,5,7,4,21,17,meio
+1994,18,Jeju United,4,22,15,6,4,5,18,15,meio
+1994,18,FC Seoul,5,22,16,6,4,6,26,27,meio
+1994,18,Busan IPark,6,15,15,3,6,6,18,23,meio
+1994,18,Chonbuk Buffalo,7,7,15,1,4,10,13,29,meio
+1994,19,Seongnam FC,1,33,16,10,3,3,24,14,titulo
+1994,19,Ulsan Hyundai,2,26,16,6,8,2,21,15,meio
+1994,19,Pohang Steelers,3,25,17,6,7,4,24,17,meio
+1994,19,Jeju United,4,23,16,6,5,5,20,17,meio
+1994,19,FC Seoul,5,23,17,6,5,6,28,29,meio
+1994,19,Busan IPark,6,15,16,3,6,7,20,26,meio
+1994,19,Chonbuk Buffalo,7,7,16,1,4,11,13,32,meio
+1994,20,Seongnam FC,1,34,17,10,4,3,25,15,titulo
+1994,20,Ulsan Hyundai,2,27,17,6,9,2,21,15,meio
+1994,20,Pohang Steelers,3,26,18,6,8,4,24,17,meio
+1994,20,Jeju United,4,24,17,6,6,5,21,18,meio
+1994,20,FC Seoul,5,23,17,6,5,6,28,29,meio
+1994,20,Busan IPark,6,15,17,3,6,8,23,30,meio
+1994,20,Chonbuk Buffalo,7,10,17,2,4,11,17,35,meio
+1994,21,Seongnam FC,1,35,18,10,5,3,26,16,titulo
+1994,21,Pohang Steelers,2,29,19,7,8,4,28,19,meio
+1994,21,Ulsan Hyundai,3,28,18,6,10,2,22,16,meio
+1994,21,FC Seoul,4,26,18,7,5,6,30,30,meio
+1994,21,Jeju United,5,24,17,6,6,5,21,18,meio
+1994,21,Busan IPark,6,15,18,3,6,9,25,34,meio
+1994,21,Chonbuk Buffalo,7,10,18,2,4,12,18,37,meio
+1994,22,Seongnam FC,1,36,19,10,6,3,27,17,titulo
+1994,22,Ulsan Hyundai,2,31,19,7,10,2,23,16,meio
+1994,22,Pohang Steelers,3,29,19,7,8,4,28,19,meio
+1994,22,FC Seoul,4,29,19,8,5,6,35,31,meio
+1994,22,Jeju United,5,24,18,6,6,6,21,19,meio
+1994,22,Busan IPark,6,15,19,3,6,10,26,39,meio
+1994,22,Chonbuk Buffalo,7,11,19,2,5,12,19,38,meio
+1994,23,Seongnam FC,1,37,20,10,7,3,28,18,titulo
+1994,23,Ulsan Hyundai,2,34,20,8,10,2,24,16,meio
+1994,23,Pohang Steelers,3,30,20,7,9,4,29,20,meio
+1994,23,FC Seoul,4,30,20,8,6,6,36,32,meio
+1994,23,Jeju United,5,25,19,6,7,6,22,20,meio
+1994,23,Busan IPark,6,15,20,3,6,11,26,40,meio
+1994,23,Chonbuk Buffalo,7,11,19,2,5,12,19,38,meio
+1994,24,Seongnam FC,1,37,20,10,7,3,28,18,titulo
+1994,24,Ulsan Hyundai,2,34,21,8,10,3,25,18,meio
+1994,24,Pohang Steelers,3,33,21,8,9,4,31,21,meio
+1994,24,FC Seoul,4,30,21,8,6,7,37,34,meio
+1994,24,Jeju United,5,28,20,7,7,6,25,22,meio
+1994,24,Busan IPark,6,15,21,3,6,12,28,43,meio
+1994,24,Chonbuk Buffalo,7,14,20,3,5,12,21,39,meio
+1994,25,Seongnam FC,1,40,21,11,7,3,29,18,titulo
+1994,25,Pohang Steelers,2,36,22,9,9,4,34,23,meio
+1994,25,Ulsan Hyundai,3,34,21,8,10,3,25,18,meio
+1994,25,FC Seoul,4,33,22,9,6,7,38,34,meio
+1994,25,Jeju United,5,28,21,7,7,7,25,23,meio
+1994,25,Busan IPark,6,15,22,3,6,13,28,44,meio
+1994,25,Chonbuk Buffalo,7,14,21,3,5,13,23,42,meio
+1994,26,Seongnam FC,1,40,22,11,7,4,29,20,titulo
+1994,26,Pohang Steelers,2,37,23,9,10,4,34,23,meio
+1994,26,Ulsan Hyundai,3,35,22,8,11,3,25,18,meio
+1994,26,FC Seoul,4,33,22,9,6,7,38,34,meio
+1994,26,Jeju United,5,31,22,8,7,7,27,23,meio
+1994,26,Busan IPark,6,18,23,4,6,13,31,46,meio
+1994,26,Chonbuk Buffalo,7,14,22,3,5,14,25,45,meio
+1994,27,Seongnam FC,1,43,23,12,7,4,31,20,titulo
+1994,27,Ulsan Hyundai,2,38,23,9,11,3,29,19,meio
+1994,27,Pohang Steelers,3,37,24,9,10,5,34,25,meio
+1994,27,Jeju United,4,34,23,9,7,7,29,24,meio
+1994,27,FC Seoul,5,33,23,9,6,8,39,38,meio
+1994,27,Busan IPark,6,18,23,4,6,13,31,46,meio
+1994,27,Chonbuk Buffalo,7,14,23,3,5,15,26,47,meio
+1994,28,Seongnam FC,1,46,24,13,7,4,34,22,titulo
+1994,28,Ulsan Hyundai,2,38,24,9,11,4,29,21,meio
+1994,28,Pohang Steelers,3,37,24,9,10,5,34,25,meio
+1994,28,Jeju United,4,37,24,10,7,7,31,24,meio
+1994,28,FC Seoul,5,33,24,9,6,9,40,40,meio
+1994,28,Busan IPark,6,21,24,5,6,13,33,47,meio
+1994,28,Chonbuk Buffalo,7,14,24,3,5,16,28,50,meio
+1994,29,Seongnam FC,1,46,25,13,7,5,35,25,titulo
+1994,29,Jeju United,2,40,25,11,7,7,35,26,meio
+1994,29,Ulsan Hyundai,3,38,25,9,11,5,29,22,meio
+1994,29,Pohang Steelers,4,37,25,9,10,6,36,29,meio
+1994,29,FC Seoul,5,36,25,10,6,9,43,41,meio
+1994,29,Busan IPark,6,24,25,6,6,13,34,47,meio
+1994,29,Chonbuk Buffalo,7,14,24,3,5,16,28,50,meio
+1994,30,Seongnam FC,1,47,26,13,8,5,37,27,titulo
+1994,30,Jeju United,2,43,26,12,7,7,39,27,meio
+1994,30,Ulsan Hyundai,3,39,26,9,12,5,31,24,meio
+1994,30,Pohang Steelers,4,38,26,9,11,6,38,31,meio
+1994,30,FC Seoul,5,37,26,10,7,9,45,43,meio
+1994,30,Busan IPark,6,24,25,6,6,13,34,47,meio
+1994,30,Chonbuk Buffalo,7,14,25,3,5,17,29,54,meio
+1994,31,Seongnam FC,1,47,27,13,8,6,38,29,titulo
+1994,31,Jeju United,2,43,26,12,7,7,39,27,meio
+1994,31,Ulsan Hyundai,3,42,27,10,12,5,33,25,meio
+1994,31,Pohang Steelers,4,41,27,10,11,6,40,31,meio
+1994,31,FC Seoul,5,40,27,11,7,9,47,43,meio
+1994,31,Busan IPark,6,24,26,6,6,14,34,49,meio
+1994,31,Chonbuk Buffalo,7,14,26,3,5,18,29,56,meio
+1994,32,Seongnam FC,1,50,28,14,8,6,40,29,titulo
+1994,32,Jeju United,2,46,27,13,7,7,41,28,meio
+1994,32,Pohang Steelers,3,44,28,11,11,6,42,32,meio
+1994,32,Ulsan Hyundai,4,42,27,10,12,5,33,25,meio
+1994,32,FC Seoul,5,40,28,11,7,10,48,45,meio
+1994,32,Busan IPark,6,24,27,6,6,15,34,51,meio
+1994,32,Chonbuk Buffalo,7,14,27,3,5,19,30,58,meio
+1994,33,Seongnam FC,1,51,29,14,9,6,41,30,titulo
+1994,33,Jeju United,2,47,28,13,8,7,42,29,meio
+1994,33,Pohang Steelers,3,47,29,12,11,6,45,34,meio
+1994,33,Ulsan Hyundai,4,42,28,10,12,6,35,28,meio
+1994,33,FC Seoul,5,40,28,11,7,10,48,45,meio
+1994,33,Busan IPark,6,27,28,7,6,15,36,51,meio
+1994,33,Chonbuk Buffalo,7,14,28,3,5,20,30,60,meio
+1994,34,Seongnam FC,1,51,29,14,9,6,41,30,titulo
+1994,34,Jeju United,2,50,29,14,8,7,45,29,meio
+1994,34,Pohang Steelers,3,50,30,13,11,6,49,37,meio
+1994,34,Ulsan Hyundai,4,45,29,11,12,6,36,28,meio
+1994,34,FC Seoul,5,40,29,11,7,11,51,49,meio
+1994,34,Busan IPark,6,27,29,7,6,16,36,54,meio
+1994,34,Chonbuk Buffalo,7,14,29,3,5,21,30,61,meio
+1994,35,Seongnam FC,1,54,30,15,9,6,42,30,titulo
+1994,35,Jeju United,2,51,30,14,9,7,47,31,meio
+1994,35,Pohang Steelers,3,50,30,13,11,6,49,37,meio
+1994,35,Ulsan Hyundai,4,46,30,11,13,6,38,30,meio
+1994,35,FC Seoul,5,43,30,12,7,11,53,50,meio
+1994,35,Busan IPark,6,27,30,7,6,17,37,56,meio
+1994,35,Chonbuk Buffalo,7,14,30,3,5,22,30,62,meio
+1997,1,Busan IPark,1,3,1,1,0,0,1,0,titulo
+1997,1,Pohang Steelers,2,3,1,1,0,0,1,0,meio
+1997,1,Suwon Samsung Bluewings,3,3,1,1,0,0,1,0,meio
+1997,1,Jeju United,4,1,1,0,1,0,1,1,meio
+1997,1,Ulsan Hyundai,5,1,1,0,1,0,1,1,meio
+1997,1,Daejeon Hana Citizen,6,1,1,0,1,0,0,0,meio
+1997,1,FC Seoul,7,1,1,0,1,0,0,0,meio
+1997,1,Jeonbuk Hyundai Motors,8,0,1,0,0,1,0,1,meio
+1997,1,Jeonnam Dragons,9,0,1,0,0,1,0,1,meio
+1997,1,Seongnam FC,10,0,1,0,0,1,0,1,meio
+1997,2,Busan IPark,1,6,2,2,0,0,3,1,titulo
+1997,2,Suwon Samsung Bluewings,2,6,2,2,0,0,2,0,meio
+1997,2,Ulsan Hyundai,3,4,2,1,1,0,3,1,meio
+1997,2,Daejeon Hana Citizen,4,4,2,1,1,0,2,0,meio
+1997,2,Jeonbuk Hyundai Motors,5,3,2,1,0,1,3,2,meio
+1997,2,Pohang Steelers,6,3,2,1,0,1,1,2,meio
+1997,2,FC Seoul,7,1,2,0,1,1,1,2,meio
+1997,2,Jeju United,8,1,2,0,1,1,1,3,meio
+1997,2,Jeonnam Dragons,9,0,2,0,0,2,0,2,meio
+1997,2,Seongnam FC,10,0,2,0,0,2,1,4,meio
+1997,3,Busan IPark,1,9,3,3,0,0,6,1,titulo
+1997,3,Ulsan Hyundai,2,7,3,2,1,0,5,1,meio
+1997,3,Pohang Steelers,3,6,3,2,0,1,6,4,meio
+1997,3,Suwon Samsung Bluewings,4,6,3,2,0,1,2,2,meio
+1997,3,Jeonbuk Hyundai Motors,5,4,3,1,1,1,5,4,meio
+1997,3,Daejeon Hana Citizen,6,4,3,1,1,1,2,3,meio
+1997,3,Jeonnam Dragons,7,3,3,1,0,2,1,2,meio
+1997,3,FC Seoul,8,2,3,0,2,1,3,4,meio
+1997,3,Jeju United,9,1,3,0,1,2,3,8,meio
+1997,3,Seongnam FC,10,0,3,0,0,3,1,5,meio
+1997,4,Busan IPark,1,10,4,3,1,0,6,1,titulo
+1997,4,Ulsan Hyundai,2,10,4,3,1,0,6,1,meio
+1997,4,Pohang Steelers,3,7,4,2,1,1,6,4,meio
+1997,4,Suwon Samsung Bluewings,4,7,4,2,1,1,2,2,meio
+1997,4,Jeonbuk Hyundai Motors,5,5,4,1,2,1,5,4,meio
+1997,4,Daejeon Hana Citizen,6,5,4,1,2,1,2,3,meio
+1997,4,Jeonnam Dragons,7,4,4,1,1,2,3,4,meio
+1997,4,FC Seoul,8,3,4,0,3,1,5,6,meio
+1997,4,Jeju United,9,2,4,0,2,2,3,8,meio
+1997,4,Seongnam FC,10,0,4,0,0,4,1,6,meio
+1997,5,Busan IPark,1,13,5,4,1,0,8,1,titulo
+1997,5,Ulsan Hyundai,2,11,5,3,2,0,6,1,meio
+1997,5,Suwon Samsung Bluewings,3,10,5,3,1,1,4,3,meio
+1997,5,Pohang Steelers,4,8,5,2,2,1,6,4,meio
+1997,5,Daejeon Hana Citizen,5,6,5,1,3,1,3,4,meio
+1997,5,Jeonbuk Hyundai Motors,6,5,5,1,2,2,5,6,meio
+1997,5,Jeonnam Dragons,7,5,5,1,2,2,4,5,meio
+1997,5,FC Seoul,8,4,5,0,4,1,5,6,meio
+1997,5,Jeju United,9,2,5,0,2,3,4,10,meio
+1997,5,Seongnam FC,10,1,5,0,1,4,1,6,meio
+1997,6,Busan IPark,1,14,6,4,2,0,8,1,titulo
+1997,6,Ulsan Hyundai,2,12,6,3,3,0,8,3,meio
+1997,6,Suwon Samsung Bluewings,3,11,6,3,2,1,5,4,meio
+1997,6,Pohang Steelers,4,9,6,2,3,1,8,6,meio
+1997,6,Daejeon Hana Citizen,5,7,6,1,4,1,5,6,meio
+1997,6,Jeonbuk Hyundai Motors,6,6,6,1,3,2,7,8,meio
+1997,6,Jeonnam Dragons,7,6,6,1,3,2,4,5,meio
+1997,6,FC Seoul,8,5,6,0,5,1,7,8,meio
+1997,6,Jeju United,9,3,6,0,3,3,6,12,meio
+1997,6,Seongnam FC,10,2,6,0,2,4,2,7,meio
+1997,7,Ulsan Hyundai,1,15,7,4,3,0,9,3,titulo
+1997,7,Busan IPark,2,14,7,4,2,1,8,2,meio
+1997,7,Pohang Steelers,3,12,7,3,3,1,10,7,meio
+1997,7,Suwon Samsung Bluewings,4,12,7,3,3,1,6,5,meio
+1997,7,Jeonbuk Hyundai Motors,5,7,7,1,4,2,9,10,meio
+1997,7,Jeonnam Dragons,6,7,7,1,4,2,6,7,meio
+1997,7,Daejeon Hana Citizen,7,7,7,1,4,2,6,8,meio
+1997,7,FC Seoul,8,6,7,0,6,1,8,9,meio
+1997,7,Jeju United,9,6,7,1,3,3,9,14,meio
+1997,7,Seongnam FC,10,2,7,0,2,5,4,10,meio
+1997,8,Pohang Steelers,1,15,8,4,3,1,11,7,titulo
+1997,8,Ulsan Hyundai,2,15,8,4,3,1,9,6,meio
+1997,8,Suwon Samsung Bluewings,3,15,8,4,3,1,9,7,meio
+1997,8,Busan IPark,4,14,8,4,2,2,8,3,meio
+1997,8,Jeonbuk Hyundai Motors,5,10,8,2,4,2,12,10,meio
+1997,8,Jeonnam Dragons,6,10,8,2,4,2,8,7,meio
+1997,8,FC Seoul,7,7,8,0,7,1,10,11,meio
+1997,8,Daejeon Hana Citizen,8,7,8,1,4,3,8,11,meio
+1997,8,Jeju United,9,6,8,1,3,4,9,16,meio
+1997,8,Seongnam FC,10,3,8,0,3,5,6,12,meio
+1997,9,Busan IPark,1,17,9,5,2,2,12,4,titulo
+1997,9,Pohang Steelers,2,16,9,4,4,1,13,9,meio
+1997,9,Ulsan Hyundai,3,16,9,4,4,1,9,6,meio
+1997,9,Suwon Samsung Bluewings,4,15,9,4,3,2,10,11,meio
+1997,9,Jeonbuk Hyundai Motors,5,11,9,2,5,2,14,12,meio
+1997,9,Jeonnam Dragons,6,11,9,2,5,2,8,7,meio
+1997,9,FC Seoul,7,10,9,1,7,1,11,11,meio
+1997,9,Daejeon Hana Citizen,8,8,9,1,5,3,12,15,meio
+1997,9,Jeju United,9,6,9,1,3,5,9,17,meio
+1997,9,Seongnam FC,10,4,9,0,4,5,10,16,meio
+1997,10,Busan IPark,1,18,10,5,3,2,13,5,titulo
+1997,10,Pohang Steelers,2,17,10,4,5,1,14,10,meio
+1997,10,Ulsan Hyundai,3,16,10,4,4,2,10,8,meio
+1997,10,Suwon Samsung Bluewings,4,16,10,4,4,2,11,12,meio
+1997,10,Jeonnam Dragons,5,14,10,3,5,2,10,8,meio
+1997,10,Jeonbuk Hyundai Motors,6,12,10,2,6,2,15,13,meio
+1997,10,FC Seoul,7,11,10,1,8,1,13,13,meio
+1997,10,Daejeon Hana Citizen,8,9,10,1,6,3,13,16,meio
+1997,10,Jeju United,9,7,10,1,4,5,11,19,meio
+1997,10,Seongnam FC,10,5,10,0,5,5,11,17,meio
+1997,11,Busan IPark,1,21,11,6,3,2,17,6,titulo
+1997,11,Suwon Samsung Bluewings,2,19,11,5,4,2,12,12,meio
+1997,11,Jeonnam Dragons,3,17,11,4,5,2,12,8,meio
+1997,11,Pohang Steelers,4,17,11,4,5,2,15,14,meio
+1997,11,Ulsan Hyundai,5,16,11,4,4,3,14,13,meio
+1997,11,Jeonbuk Hyundai Motors,6,15,11,3,6,2,20,17,meio
+1997,11,FC Seoul,7,11,11,1,8,2,13,14,meio
+1997,11,Daejeon Hana Citizen,8,9,11,1,6,4,13,17,meio
+1997,11,Seongnam FC,9,8,11,1,5,5,12,17,meio
+1997,11,Jeju United,10,7,11,1,4,6,11,21,meio
+1997,12,Busan IPark,1,22,12,6,4,2,17,6,titulo
+1997,12,Suwon Samsung Bluewings,2,22,12,6,4,2,13,12,meio
+1997,12,Pohang Steelers,3,20,12,5,5,2,16,14,meio
+1997,12,Jeonnam Dragons,4,18,12,4,6,2,14,10,meio
+1997,12,Ulsan Hyundai,5,17,12,4,5,3,14,13,meio
+1997,12,Jeonbuk Hyundai Motors,6,16,12,3,7,2,22,19,meio
+1997,12,FC Seoul,7,11,12,1,8,3,13,15,meio
+1997,12,Daejeon Hana Citizen,8,9,12,1,6,5,13,18,meio
+1997,12,Seongnam FC,9,9,12,1,6,5,13,18,meio
+1997,12,Jeju United,10,8,12,1,5,6,12,22,meio
+1997,13,Pohang Steelers,1,23,13,6,5,2,17,14,titulo
+1997,13,Suwon Samsung Bluewings,2,23,13,6,5,2,15,14,meio
+1997,13,Busan IPark,3,22,13,6,4,3,18,8,meio
+1997,13,Jeonnam Dragons,4,21,13,5,6,2,16,11,meio
+1997,13,Ulsan Hyundai,5,20,13,5,5,3,16,14,meio
+1997,13,Jeonbuk Hyundai Motors,6,19,13,4,7,2,25,21,meio
+1997,13,FC Seoul,7,11,13,1,8,4,13,16,meio
+1997,13,Seongnam FC,8,10,13,1,7,5,15,20,meio
+1997,13,Daejeon Hana Citizen,9,9,13,1,6,6,14,20,meio
+1997,13,Jeju United,10,8,13,1,5,7,14,25,meio
+1997,14,Busan IPark,1,25,14,7,4,3,19,8,titulo
+1997,14,Jeonnam Dragons,2,24,14,6,6,2,17,11,meio
+1997,14,Ulsan Hyundai,3,23,14,6,5,3,18,14,meio
+1997,14,Pohang Steelers,4,23,14,6,5,3,17,15,meio
+1997,14,Suwon Samsung Bluewings,5,23,14,6,5,3,16,16,meio
+1997,14,Jeonbuk Hyundai Motors,6,19,14,4,7,3,25,22,meio
+1997,14,Seongnam FC,7,13,14,2,7,5,16,20,meio
+1997,14,FC Seoul,8,11,14,1,8,5,13,18,meio
+1997,14,Jeju United,9,11,14,2,5,7,16,26,meio
+1997,14,Daejeon Hana Citizen,10,9,14,1,6,7,14,21,meio
+1997,15,Busan IPark,1,28,15,8,4,3,20,8,titulo
+1997,15,Jeonnam Dragons,2,27,15,7,6,2,19,11,meio
+1997,15,Ulsan Hyundai,3,26,15,7,5,3,22,16,meio
+1997,15,Pohang Steelers,4,24,15,6,6,3,19,17,meio
+1997,15,Suwon Samsung Bluewings,5,24,15,6,6,3,18,18,meio
+1997,15,Jeonbuk Hyundai Motors,6,20,15,4,8,3,25,22,meio
+1997,15,Seongnam FC,7,13,15,2,7,6,18,24,meio
+1997,15,FC Seoul,8,11,15,1,8,6,13,20,meio
+1997,15,Jeju United,9,11,15,2,5,8,16,27,meio
+1997,15,Daejeon Hana Citizen,10,10,15,1,7,7,14,21,meio
+1997,16,Busan IPark,1,31,16,9,4,3,22,9,titulo
+1997,16,Jeonnam Dragons,2,30,16,8,6,2,22,11,meio
+1997,16,Ulsan Hyundai,3,27,16,7,6,3,24,18,meio
+1997,16,Pohang Steelers,4,27,16,7,6,3,22,19,meio
+1997,16,Suwon Samsung Bluewings,5,25,16,6,7,3,20,20,meio
+1997,16,Jeonbuk Hyundai Motors,6,23,16,5,8,3,28,22,meio
+1997,16,Seongnam FC,7,13,16,2,7,7,18,27,meio
+1997,16,FC Seoul,8,11,16,1,8,7,13,23,meio
+1997,16,Jeju United,9,11,16,2,5,9,18,30,meio
+1997,16,Daejeon Hana Citizen,10,10,16,1,7,8,15,23,meio
+1997,17,Busan IPark,1,34,17,10,4,3,23,9,titulo
+1997,17,Jeonnam Dragons,2,33,17,9,6,2,24,12,meio
+1997,17,Pohang Steelers,3,30,17,8,6,3,24,20,meio
+1997,17,Ulsan Hyundai,4,27,17,7,6,4,25,20,meio
+1997,17,Jeonbuk Hyundai Motors,5,26,17,6,8,3,31,23,meio
+1997,17,Suwon Samsung Bluewings,6,25,17,6,7,4,21,22,meio
+1997,17,Daejeon Hana Citizen,7,13,17,2,7,8,18,23,meio
+1997,17,Seongnam FC,8,13,17,2,7,8,19,30,meio
+1997,17,FC Seoul,9,11,17,1,8,8,13,24,meio
+1997,17,Jeju United,10,11,17,2,5,10,18,33,meio
+1997,18,Busan IPark,1,37,18,11,4,3,24,9,titulo
+1997,18,Jeonnam Dragons,2,36,18,10,6,2,26,13,meio
+1997,18,Ulsan Hyundai,3,30,18,8,6,4,28,21,meio
+1997,18,Pohang Steelers,4,30,18,8,6,4,25,22,meio
+1997,18,Suwon Samsung Bluewings,5,28,18,7,7,4,23,23,meio
+1997,18,Jeonbuk Hyundai Motors,6,26,18,6,8,4,32,25,meio
+1997,18,Daejeon Hana Citizen,7,16,18,3,7,8,21,25,meio
+1997,18,Seongnam FC,8,13,18,2,7,9,19,31,meio
+1997,18,FC Seoul,9,11,18,1,8,9,15,27,meio
+1997,18,Jeju United,10,11,18,2,5,11,19,36,meio
+2001,1,Daejeon Hana Citizen,1,3,1,1,0,0,4,1,titulo
+2001,1,Busan IPark,2,3,1,1,0,0,3,1,meio
+2001,1,Seongnam FC,3,3,1,1,0,0,2,1,meio
+2001,1,FC Seoul,4,3,1,1,0,0,1,0,meio
+2001,1,Jeju United,5,1,1,0,1,0,0,0,meio
+2001,1,Ulsan Hyundai,6,1,1,0,1,0,0,0,meio
+2001,1,Jeonnam Dragons,7,0,1,0,0,1,1,2,meio
+2001,1,Suwon Samsung Bluewings,8,0,1,0,0,1,0,1,meio
+2001,1,Pohang Steelers,9,0,1,0,0,1,1,3,meio
+2001,1,Jeonbuk Hyundai Motors,10,0,1,0,0,1,1,4,meio
+2001,2,Daejeon Hana Citizen,1,6,2,2,0,0,6,1,titulo
+2001,2,Busan IPark,2,4,2,1,1,0,4,2,meio
+2001,2,Ulsan Hyundai,3,4,2,1,1,0,3,1,meio
+2001,2,Seongnam FC,4,4,2,1,1,0,3,2,meio
+2001,2,Jeju United,5,4,2,1,1,0,2,1,meio
+2001,2,FC Seoul,6,3,2,1,0,1,1,2,meio
+2001,2,Suwon Samsung Bluewings,7,1,2,0,1,1,1,2,meio
+2001,2,Pohang Steelers,8,1,2,0,1,1,2,4,meio
+2001,2,Jeonnam Dragons,9,0,2,0,0,2,2,4,meio
+2001,2,Jeonbuk Hyundai Motors,10,0,2,0,0,2,2,7,meio
+2001,3,Seongnam FC,1,7,3,2,1,0,6,2,titulo
+2001,3,Daejeon Hana Citizen,2,6,3,2,0,1,8,4,meio
+2001,3,Busan IPark,3,5,3,1,2,0,6,4,meio
+2001,3,Ulsan Hyundai,4,5,3,1,2,0,5,3,meio
+2001,3,Suwon Samsung Bluewings,5,4,3,1,1,1,4,4,meio
+2001,3,Pohang Steelers,6,4,3,1,1,1,4,5,meio
+2001,3,Jeju United,7,4,3,1,1,1,2,4,meio
+2001,3,Jeonnam Dragons,8,3,3,1,0,2,3,4,meio
+2001,3,FC Seoul,9,3,3,1,0,2,1,3,meio
+2001,3,Jeonbuk Hyundai Motors,10,0,3,0,0,3,3,9,meio
+2001,4,Seongnam FC,1,10,4,3,1,0,7,2,titulo
+2001,4,Ulsan Hyundai,2,8,4,2,2,0,7,4,meio
+2001,4,Pohang Steelers,3,7,4,2,1,1,7,6,meio
+2001,4,Daejeon Hana Citizen,4,6,4,2,0,2,9,7,meio
+2001,4,Busan IPark,5,6,4,1,3,0,7,5,meio
+2001,4,Jeju United,6,5,4,1,2,1,2,4,meio
+2001,4,Suwon Samsung Bluewings,7,4,4,1,1,2,5,6,meio
+2001,4,Jeonnam Dragons,8,4,4,1,1,2,4,5,meio
+2001,4,FC Seoul,9,4,4,1,1,2,1,3,meio
+2001,4,Jeonbuk Hyundai Motors,10,0,4,0,0,4,3,10,meio
+2001,5,Seongnam FC,1,11,5,3,2,0,8,3,titulo
+2001,5,Daejeon Hana Citizen,2,9,5,3,0,2,10,7,meio
+2001,5,Busan IPark,3,9,5,2,3,0,9,6,meio
+2001,5,Ulsan Hyundai,4,8,5,2,2,1,7,5,meio
+2001,5,Pohang Steelers,5,8,5,2,2,1,8,7,meio
+2001,5,Suwon Samsung Bluewings,6,5,5,1,2,2,6,7,meio
+2001,5,Jeonnam Dragons,7,5,5,1,2,2,5,6,meio
+2001,5,FC Seoul,8,5,5,1,2,2,2,4,meio
+2001,5,Jeju United,9,5,5,1,2,2,3,6,meio
+2001,5,Jeonbuk Hyundai Motors,10,1,5,0,1,4,4,11,meio
+2001,6,Busan IPark,1,12,6,3,3,0,10,6,titulo
+2001,6,Ulsan Hyundai,2,11,6,3,2,1,11,5,meio
+2001,6,Seongnam FC,3,11,6,3,2,1,9,5,meio
+2001,6,Pohang Steelers,4,11,6,3,2,1,10,8,meio
+2001,6,Daejeon Hana Citizen,5,10,6,3,1,2,10,7,meio
+2001,6,Suwon Samsung Bluewings,6,8,6,2,2,2,9,8,meio
+2001,6,Jeonnam Dragons,7,6,6,1,3,2,5,6,meio
+2001,6,Jeju United,8,5,6,1,2,3,4,9,meio
+2001,6,FC Seoul,9,5,6,1,2,3,2,8,meio
+2001,6,Jeonbuk Hyundai Motors,10,1,6,0,1,5,4,12,meio
+2001,7,Seongnam FC,1,14,7,4,2,1,13,6,titulo
+2001,7,Pohang Steelers,2,14,7,4,2,1,11,8,meio
+2001,7,Busan IPark,3,12,7,3,3,1,10,8,meio
+2001,7,Ulsan Hyundai,4,11,7,3,2,2,11,6,meio
+2001,7,Suwon Samsung Bluewings,5,11,7,3,2,2,11,9,meio
+2001,7,Daejeon Hana Citizen,6,10,7,3,1,3,11,11,meio
+2001,7,FC Seoul,7,8,7,2,2,3,4,8,meio
+2001,7,Jeonnam Dragons,8,6,7,1,3,3,6,8,meio
+2001,7,Jeju United,9,6,7,1,3,3,4,9,meio
+2001,7,Jeonbuk Hyundai Motors,10,2,7,0,2,5,4,12,meio
+2001,8,Pohang Steelers,1,17,8,5,2,1,12,8,titulo
+2001,8,Seongnam FC,2,14,8,4,2,2,13,7,meio
+2001,8,Ulsan Hyundai,3,14,8,4,2,2,12,6,meio
+2001,8,Suwon Samsung Bluewings,4,14,8,4,2,2,14,11,meio
+2001,8,Busan IPark,5,12,8,3,3,2,12,11,meio
+2001,8,FC Seoul,6,11,8,3,2,3,7,9,meio
+2001,8,Daejeon Hana Citizen,7,10,8,3,1,4,11,13,meio
+2001,8,Jeju United,8,9,8,2,3,3,6,9,meio
+2001,8,Jeonnam Dragons,9,6,8,1,3,4,6,9,meio
+2001,8,Jeonbuk Hyundai Motors,10,2,8,0,2,6,5,15,meio
+2001,9,Pohang Steelers,1,20,9,6,2,1,13,8,titulo
+2001,9,Suwon Samsung Bluewings,2,17,9,5,2,2,17,13,meio
+2001,9,Seongnam FC,3,15,9,4,3,2,13,7,meio
+2001,9,Busan IPark,4,15,9,4,3,2,13,11,meio
+2001,9,Ulsan Hyundai,5,14,9,4,2,3,13,8,meio
+2001,9,FC Seoul,6,12,9,3,3,3,7,9,meio
+2001,9,Daejeon Hana Citizen,7,10,9,3,1,5,11,14,meio
+2001,9,Jeonnam Dragons,8,9,9,2,3,4,8,10,meio
+2001,9,Jeju United,9,9,9,2,3,4,6,10,meio
+2001,9,Jeonbuk Hyundai Motors,10,2,9,0,2,7,7,18,meio
+2001,10,Pohang Steelers,1,21,10,6,3,1,13,8,titulo
+2001,10,Suwon Samsung Bluewings,2,17,10,5,2,3,17,14,meio
+2001,10,Seongnam FC,3,16,10,4,4,2,14,8,meio
+2001,10,Busan IPark,4,16,10,4,4,2,13,11,meio
+2001,10,Ulsan Hyundai,5,15,10,4,3,3,14,9,meio
+2001,10,FC Seoul,6,15,10,4,3,3,8,9,meio
+2001,10,Daejeon Hana Citizen,7,13,10,4,1,5,13,15,meio
+2001,10,Jeonnam Dragons,8,10,10,2,4,4,9,11,meio
+2001,10,Jeju United,9,10,10,2,4,4,7,11,meio
+2001,10,Jeonbuk Hyundai Motors,10,2,10,0,2,8,8,20,meio
+2001,11,Pohang Steelers,1,22,11,6,4,1,13,8,titulo
+2001,11,Suwon Samsung Bluewings,2,20,11,6,2,3,19,15,meio
+2001,11,Busan IPark,3,19,11,5,4,2,15,11,meio
+2001,11,Seongnam FC,4,17,11,4,5,2,14,8,meio
+2001,11,FC Seoul,5,16,11,4,4,3,8,9,meio
+2001,11,Ulsan Hyundai,6,15,11,4,3,4,14,11,meio
+2001,11,Daejeon Hana Citizen,7,13,11,4,1,6,14,17,meio
+2001,11,Jeonnam Dragons,8,11,11,2,5,4,9,11,meio
+2001,11,Jeju United,9,11,11,2,5,4,7,11,meio
+2001,11,Jeonbuk Hyundai Motors,10,3,11,0,3,8,8,20,meio
+2001,12,Suwon Samsung Bluewings,1,23,12,7,2,3,20,15,titulo
+2001,12,Pohang Steelers,2,22,12,6,4,2,13,9,meio
+2001,12,Seongnam FC,3,20,12,5,5,2,17,9,meio
+2001,12,Busan IPark,4,19,12,5,4,3,16,14,meio
+2001,12,FC Seoul,5,17,12,4,5,3,8,9,meio
+2001,12,Ulsan Hyundai,6,15,12,4,3,5,15,14,meio
+2001,12,Jeonnam Dragons,7,14,12,3,5,4,12,13,meio
+2001,12,Daejeon Hana Citizen,8,14,12,4,2,6,14,17,meio
+2001,12,Jeju United,9,11,12,2,5,5,9,14,meio
+2001,12,Jeonbuk Hyundai Motors,10,6,12,1,3,8,11,21,meio
+2001,13,Suwon Samsung Bluewings,1,24,13,7,3,3,22,17,titulo
+2001,13,Pohang Steelers,2,23,13,6,5,2,14,10,meio
+2001,13,Busan IPark,3,22,13,6,4,3,18,15,meio
+2001,13,Seongnam FC,4,21,13,5,6,2,18,10,meio
+2001,13,FC Seoul,5,17,13,4,5,4,9,11,meio
+2001,13,Ulsan Hyundai,6,16,13,4,4,5,17,16,meio
+2001,13,Daejeon Hana Citizen,7,15,13,4,3,6,15,18,meio
+2001,13,Jeonnam Dragons,8,14,13,3,5,5,13,15,meio
+2001,13,Jeju United,9,14,13,3,5,5,11,15,meio
+2001,13,Jeonbuk Hyundai Motors,10,7,13,1,4,8,12,22,meio
+2001,14,Seongnam FC,1,24,14,6,6,2,20,11,titulo
+2001,14,Suwon Samsung Bluewings,2,24,14,7,3,4,23,19,meio
+2001,14,Busan IPark,3,23,14,6,5,3,20,17,meio
+2001,14,Pohang Steelers,4,23,14,6,5,3,14,11,meio
+2001,14,FC Seoul,5,20,14,5,5,4,10,11,meio
+2001,14,Ulsan Hyundai,6,17,14,4,5,5,17,16,meio
+2001,14,Daejeon Hana Citizen,7,16,14,4,4,6,15,18,meio
+2001,14,Jeju United,8,15,14,3,6,5,13,17,meio
+2001,14,Jeonnam Dragons,9,14,14,3,5,6,13,16,meio
+2001,14,Jeonbuk Hyundai Motors,10,10,14,2,4,8,13,22,meio
+2001,15,Pohang Steelers,1,26,15,7,5,3,17,13,titulo
+2001,15,Seongnam FC,2,25,15,6,7,2,20,11,meio
+2001,15,Suwon Samsung Bluewings,3,25,15,7,4,4,24,20,meio
+2001,15,Busan IPark,4,24,15,6,6,3,21,18,meio
+2001,15,FC Seoul,5,21,15,5,6,4,11,12,meio
+2001,15,Ulsan Hyundai,6,17,15,4,5,6,19,19,meio
+2001,15,Daejeon Hana Citizen,7,17,15,4,5,6,15,18,meio
+2001,15,Jeju United,8,16,15,3,7,5,13,17,meio
+2001,15,Jeonnam Dragons,9,15,15,3,6,6,14,17,meio
+2001,15,Jeonbuk Hyundai Motors,10,11,15,2,5,8,13,22,meio
+2001,16,Pohang Steelers,1,27,16,7,6,3,17,13,titulo
+2001,16,Seongnam FC,2,26,16,6,8,2,20,11,meio
+2001,16,Suwon Samsung Bluewings,3,25,16,7,4,5,25,22,meio
+2001,16,Busan IPark,4,25,16,6,7,3,21,18,meio
+2001,16,FC Seoul,5,24,16,6,6,4,15,12,meio
+2001,16,Jeju United,6,19,16,4,7,5,15,18,meio
+2001,16,Jeonnam Dragons,7,18,16,4,6,6,16,17,meio
+2001,16,Ulsan Hyundai,8,17,16,4,5,7,19,23,meio
+2001,16,Daejeon Hana Citizen,9,17,16,4,5,7,15,20,meio
+2001,16,Jeonbuk Hyundai Motors,10,12,16,2,6,8,13,22,meio
+2001,17,Seongnam FC,1,29,17,7,8,2,23,12,titulo
+2001,17,Busan IPark,2,28,17,7,7,3,22,18,meio
+2001,17,FC Seoul,3,27,17,7,6,4,17,13,meio
+2001,17,Pohang Steelers,4,27,17,7,6,4,18,16,meio
+2001,17,Suwon Samsung Bluewings,5,25,17,7,4,6,25,23,meio
+2001,17,Jeonnam Dragons,6,21,17,5,6,6,19,18,meio
+2001,17,Jeju United,7,20,17,4,8,5,17,20,meio
+2001,17,Daejeon Hana Citizen,8,18,17,4,6,7,17,22,meio
+2001,17,Ulsan Hyundai,9,17,17,4,5,8,20,26,meio
+2001,17,Jeonbuk Hyundai Motors,10,12,17,2,6,9,14,24,meio
+2001,18,FC Seoul,1,30,18,8,6,4,20,14,titulo
+2001,18,Seongnam FC,2,29,18,7,8,3,24,15,meio
+2001,18,Busan IPark,3,29,18,7,8,3,23,19,meio
+2001,18,Suwon Samsung Bluewings,4,28,18,8,4,6,27,23,meio
+2001,18,Pohang Steelers,5,27,18,7,6,5,18,17,meio
+2001,18,Jeju United,6,23,18,5,8,5,18,20,meio
+2001,18,Jeonnam Dragons,7,21,18,5,6,7,19,20,meio
+2001,18,Ulsan Hyundai,8,20,18,5,5,8,22,26,meio
+2001,18,Daejeon Hana Citizen,9,19,18,4,7,7,18,23,meio
+2001,18,Jeonbuk Hyundai Motors,10,12,18,2,6,10,14,26,meio
+2001,19,Busan IPark,1,32,19,8,8,3,25,19,titulo
+2001,19,Suwon Samsung Bluewings,2,31,19,9,4,6,30,24,meio
+2001,19,FC Seoul,3,31,19,8,7,4,21,15,meio
+2001,19,Seongnam FC,4,30,19,7,9,3,25,16,meio
+2001,19,Pohang Steelers,5,28,19,7,7,5,18,17,meio
+2001,19,Jeju United,6,24,19,5,9,5,18,20,meio
+2001,19,Ulsan Hyundai,7,23,19,6,5,8,23,26,meio
+2001,19,Jeonnam Dragons,8,21,19,5,6,8,19,21,meio
+2001,19,Daejeon Hana Citizen,9,19,19,4,7,8,18,25,meio
+2001,19,Jeonbuk Hyundai Motors,10,12,19,2,6,11,15,29,meio
+2001,20,Suwon Samsung Bluewings,1,34,20,10,4,6,31,24,titulo
+2001,20,FC Seoul,2,34,20,9,7,4,22,15,meio
+2001,20,Seongnam FC,3,33,20,8,9,3,26,16,meio
+2001,20,Busan IPark,4,32,20,8,8,4,25,20,meio
+2001,20,Pohang Steelers,5,28,20,7,7,6,19,20,meio
+2001,20,Jeju United,6,27,20,6,9,5,20,21,meio
+2001,20,Jeonnam Dragons,7,24,20,6,6,8,22,22,meio
+2001,20,Ulsan Hyundai,8,23,20,6,5,9,23,27,meio
+2001,20,Daejeon Hana Citizen,9,19,20,4,7,9,19,27,meio
+2001,20,Jeonbuk Hyundai Motors,10,12,20,2,6,12,15,30,meio
+2001,21,Suwon Samsung Bluewings,1,35,21,10,5,6,32,25,titulo
+2001,21,Seongnam FC,2,34,21,8,10,3,27,17,meio
+2001,21,FC Seoul,3,34,21,9,7,5,22,16,meio
+2001,21,Busan IPark,4,33,21,8,9,4,26,21,meio
+2001,21,Pohang Steelers,5,29,21,7,8,6,20,21,meio
+2001,21,Jeju United,6,28,21,6,10,5,21,22,meio
+2001,21,Ulsan Hyundai,7,26,21,7,5,9,24,27,meio
+2001,21,Jeonnam Dragons,8,25,21,6,7,8,23,23,meio
+2001,21,Daejeon Hana Citizen,9,20,21,4,8,9,20,28,meio
+2001,21,Jeonbuk Hyundai Motors,10,13,21,2,7,12,16,31,meio
+2001,22,Suwon Samsung Bluewings,1,38,22,11,5,6,35,25,titulo
+2001,22,Seongnam FC,2,37,22,9,10,3,30,17,meio
+2001,22,FC Seoul,3,35,22,9,8,5,25,19,meio
+2001,22,Busan IPark,4,34,22,8,10,4,29,24,meio
+2001,22,Jeju United,5,29,22,6,11,5,22,23,meio
+2001,22,Ulsan Hyundai,6,29,22,8,5,9,26,28,meio
+2001,22,Pohang Steelers,7,29,22,7,8,7,21,23,meio
+2001,22,Jeonnam Dragons,8,25,22,6,7,9,23,26,meio
+2001,22,Daejeon Hana Citizen,9,20,22,4,8,10,20,31,meio
+2001,22,Jeonbuk Hyundai Motors,10,14,22,2,8,12,17,32,meio
+2001,23,Seongnam FC,1,40,23,10,10,3,32,17,titulo
+2001,23,Suwon Samsung Bluewings,2,38,23,11,5,7,35,27,meio
+2001,23,FC Seoul,3,35,23,9,8,6,26,21,meio
+2001,23,Busan IPark,4,34,23,8,10,5,31,28,meio
+2001,23,Jeju United,5,32,23,7,11,5,26,25,meio
+2001,23,Ulsan Hyundai,6,32,23,9,5,9,28,29,meio
+2001,23,Pohang Steelers,7,32,23,8,8,7,23,24,meio
+2001,23,Jeonnam Dragons,8,26,23,6,8,9,23,26,meio
+2001,23,Daejeon Hana Citizen,9,20,23,4,8,11,21,33,meio
+2001,23,Jeonbuk Hyundai Motors,10,15,23,2,9,12,17,32,meio
+2001,24,Seongnam FC,1,41,24,10,11,3,33,18,titulo
+2001,24,Suwon Samsung Bluewings,2,38,24,11,5,8,35,28,meio
+2001,24,FC Seoul,3,38,24,10,8,6,27,21,meio
+2001,24,Pohang Steelers,4,35,24,9,8,7,24,24,meio
+2001,24,Busan IPark,5,34,24,8,10,6,31,29,meio
+2001,24,Jeju United,6,33,24,7,12,5,28,27,meio
+2001,24,Ulsan Hyundai,7,33,24,9,6,9,30,31,meio
+2001,24,Jeonnam Dragons,8,27,24,6,9,9,24,27,meio
+2001,24,Daejeon Hana Citizen,9,21,24,4,9,11,21,33,meio
+2001,24,Jeonbuk Hyundai Motors,10,16,24,2,10,12,17,32,meio
+2001,25,Seongnam FC,1,44,25,11,11,3,34,18,titulo
+2001,25,Suwon Samsung Bluewings,2,41,25,12,5,8,38,30,meio
+2001,25,FC Seoul,3,41,25,11,8,6,30,23,meio
+2001,25,Busan IPark,4,37,25,9,10,6,35,31,meio
+2001,25,Pohang Steelers,5,35,25,9,8,8,25,26,meio
+2001,25,Jeju United,6,33,25,7,12,6,28,28,meio
+2001,25,Ulsan Hyundai,7,33,25,9,6,10,32,35,meio
+2001,25,Jeonnam Dragons,8,27,25,6,9,10,26,30,meio
+2001,25,Daejeon Hana Citizen,9,21,25,4,9,12,23,36,meio
+2001,25,Jeonbuk Hyundai Motors,10,19,25,3,10,12,19,33,meio
+2001,26,Seongnam FC,1,45,26,11,12,3,35,19,titulo
+2001,26,FC Seoul,2,42,26,11,9,6,30,23,meio
+2001,26,Suwon Samsung Bluewings,3,41,26,12,5,9,39,33,meio
+2001,26,Busan IPark,4,38,26,9,11,6,36,32,meio
+2001,26,Pohang Steelers,5,38,26,10,8,8,28,27,meio
+2001,26,Jeju United,6,34,26,7,13,6,29,29,meio
+2001,26,Ulsan Hyundai,7,33,26,9,6,11,32,38,meio
+2001,26,Jeonnam Dragons,8,28,26,6,10,10,27,31,meio
+2001,26,Jeonbuk Hyundai Motors,9,22,26,4,10,12,22,33,meio
+2001,26,Daejeon Hana Citizen,10,22,26,4,10,12,23,36,meio
+2001,27,Seongnam FC,1,45,27,11,12,4,35,20,titulo
+2001,27,FC Seoul,2,43,27,11,10,6,30,23,meio
+2001,27,Suwon Samsung Bluewings,3,41,27,12,5,10,40,35,meio
+2001,27,Busan IPark,4,41,27,10,11,6,38,33,meio
+2001,27,Pohang Steelers,5,38,27,10,8,9,28,29,meio
+2001,27,Ulsan Hyundai,6,36,27,10,6,11,34,39,meio
+2001,27,Jeju United,7,35,27,7,14,6,29,29,meio
+2001,27,Jeonnam Dragons,8,28,27,6,10,11,28,33,meio
+2001,27,Jeonbuk Hyundai Motors,9,25,27,5,10,12,23,33,meio
+2001,27,Daejeon Hana Citizen,10,25,27,5,10,12,25,36,meio
+2002,1,Seongnam FC,1,3,1,1,0,0,3,2,titulo
+2002,1,Jeonbuk Hyundai Motors,2,3,1,1,0,0,2,1,meio
+2002,1,Suwon Samsung Bluewings,3,3,1,1,0,0,2,1,meio
+2002,1,Ulsan Hyundai,4,3,1,1,0,0,2,1,meio
+2002,1,Jeonnam Dragons,5,3,1,1,0,0,1,0,meio
+2002,1,Pohang Steelers,6,0,1,0,0,1,2,3,meio
+2002,1,Busan IPark,7,0,1,0,0,1,1,2,meio
+2002,1,FC Seoul,8,0,1,0,0,1,1,2,meio
+2002,1,Jeju United,9,0,1,0,0,1,1,2,meio
+2002,1,Daejeon Hana Citizen,10,0,1,0,0,1,0,1,meio
+2002,2,Suwon Samsung Bluewings,1,6,2,2,0,0,4,2,titulo
+2002,2,Jeonbuk Hyundai Motors,2,4,2,1,1,0,3,2,meio
+2002,2,Jeonnam Dragons,3,4,2,1,1,0,1,0,meio
+2002,2,Busan IPark,4,3,2,1,0,1,4,3,meio
+2002,2,Jeju United,5,3,2,1,0,1,3,2,meio
+2002,2,Ulsan Hyundai,6,3,2,1,0,1,3,3,meio
+2002,2,Seongnam FC,7,3,2,1,0,1,4,5,meio
+2002,2,Pohang Steelers,8,1,2,0,1,1,3,4,meio
+2002,2,FC Seoul,9,1,2,0,1,1,1,2,meio
+2002,2,Daejeon Hana Citizen,10,0,2,0,0,2,0,3,meio
+2002,3,Jeju United,1,6,3,2,0,1,4,2,titulo
+2002,3,Suwon Samsung Bluewings,2,6,3,2,0,1,4,5,meio
+2002,3,Jeonbuk Hyundai Motors,3,5,3,1,2,0,3,2,meio
+2002,3,FC Seoul,4,4,3,1,1,1,4,2,meio
+2002,3,Pohang Steelers,5,4,3,1,1,1,5,5,meio
+2002,3,Ulsan Hyundai,6,4,3,1,1,1,3,3,meio
+2002,3,Jeonnam Dragons,7,4,3,1,1,1,1,1,meio
+2002,3,Seongnam FC,8,4,3,1,1,1,5,6,meio
+2002,3,Busan IPark,9,3,3,1,0,2,5,5,meio
+2002,3,Daejeon Hana Citizen,10,1,3,0,1,2,1,4,meio
+2002,4,Jeonbuk Hyundai Motors,1,8,4,2,2,0,5,3,titulo
+2002,4,Pohang Steelers,2,7,4,2,1,1,7,5,meio
+2002,4,Seongnam FC,3,7,4,2,1,1,7,7,meio
+2002,4,Jeju United,4,6,4,2,0,2,5,4,meio
+2002,4,Suwon Samsung Bluewings,5,6,4,2,0,2,4,7,meio
+2002,4,FC Seoul,6,5,4,1,2,1,5,3,meio
+2002,4,Ulsan Hyundai,7,5,4,1,2,1,3,3,meio
+2002,4,Jeonnam Dragons,8,5,4,1,2,1,1,1,meio
+2002,4,Busan IPark,9,3,4,1,0,3,6,7,meio
+2002,4,Daejeon Hana Citizen,10,2,4,0,2,2,2,5,meio
+2002,5,Jeonbuk Hyundai Motors,1,9,5,2,3,0,7,5,titulo
+2002,5,FC Seoul,2,8,5,2,2,1,8,4,meio
+2002,5,Pohang Steelers,3,8,5,2,2,1,8,6,meio
+2002,5,Seongnam FC,4,8,5,2,2,1,9,9,meio
+2002,5,Suwon Samsung Bluewings,5,7,5,2,1,2,6,9,meio
+2002,5,Ulsan Hyundai,6,6,5,1,3,1,3,3,meio
+2002,5,Jeonnam Dragons,7,6,5,1,3,1,2,2,meio
+2002,5,Jeju United,8,6,5,2,0,3,6,7,meio
+2002,5,Busan IPark,9,4,5,1,1,3,8,9,meio
+2002,5,Daejeon Hana Citizen,10,3,5,0,3,2,2,5,meio
+2002,6,Jeonbuk Hyundai Motors,1,10,6,2,4,0,8,6,titulo
+2002,6,FC Seoul,2,9,6,2,3,1,9,5,meio
+2002,6,Pohang Steelers,3,9,6,2,3,1,9,7,meio
+2002,6,Jeonnam Dragons,4,9,6,2,3,1,3,2,meio
+2002,6,Seongnam FC,5,9,6,2,3,1,10,10,meio
+2002,6,Suwon Samsung Bluewings,6,8,6,2,2,2,7,10,meio
+2002,6,Ulsan Hyundai,7,7,6,1,4,1,4,4,meio
+2002,6,Jeju United,8,7,6,2,1,3,7,8,meio
+2002,6,Busan IPark,9,4,6,1,1,4,8,10,meio
+2002,6,Daejeon Hana Citizen,10,4,6,0,4,2,3,6,meio
+2002,7,Pohang Steelers,1,12,7,3,3,1,11,8,titulo
+2002,7,Jeonnam Dragons,2,12,7,3,3,1,5,3,meio
+2002,7,FC Seoul,3,10,7,2,4,1,10,6,meio
+2002,7,Jeonbuk Hyundai Motors,4,10,7,2,4,1,9,8,meio
+2002,7,Seongnam FC,5,10,7,2,4,1,12,12,meio
+2002,7,Suwon Samsung Bluewings,6,9,7,2,3,2,9,12,meio
+2002,7,Ulsan Hyundai,7,8,7,1,5,1,5,5,meio
+2002,7,Busan IPark,8,7,7,2,1,4,11,10,meio
+2002,7,Jeju United,9,7,7,2,1,4,8,10,meio
+2002,7,Daejeon Hana Citizen,10,4,7,0,4,3,3,9,meio
+2002,8,Jeonnam Dragons,1,15,8,4,3,1,7,4,titulo
+2002,8,FC Seoul,2,13,8,3,4,1,13,7,meio
+2002,8,Seongnam FC,3,13,8,3,4,1,14,12,meio
+2002,8,Pohang Steelers,4,12,8,3,3,2,12,11,meio
+2002,8,Jeonbuk Hyundai Motors,5,10,8,2,4,2,9,9,meio
+2002,8,Jeju United,6,10,8,3,1,4,11,12,meio
+2002,8,Suwon Samsung Bluewings,7,9,8,2,3,3,10,14,meio
+2002,8,Ulsan Hyundai,8,8,8,1,5,2,5,7,meio
+2002,8,Busan IPark,9,7,8,2,1,5,13,13,meio
+2002,8,Daejeon Hana Citizen,10,7,8,1,4,3,4,9,meio
+2002,9,Seongnam FC,1,16,9,4,4,1,15,12,titulo
+2002,9,Jeonnam Dragons,2,15,9,4,3,2,7,5,meio
+2002,9,FC Seoul,3,13,9,3,4,2,14,9,meio
+2002,9,Jeonbuk Hyundai Motors,4,13,9,3,4,2,11,10,meio
+2002,9,Suwon Samsung Bluewings,5,12,9,3,3,3,13,14,meio
+2002,9,Pohang Steelers,6,12,9,3,3,3,12,14,meio
+2002,9,Ulsan Hyundai,7,11,9,2,5,2,8,7,meio
+2002,9,Busan IPark,8,10,9,3,1,5,15,14,meio
+2002,9,Jeju United,9,10,9,3,1,5,12,14,meio
+2002,9,Daejeon Hana Citizen,10,7,9,1,4,4,4,12,meio
+2002,10,Jeonbuk Hyundai Motors,1,16,10,4,4,2,12,10,titulo
+2002,10,Jeonnam Dragons,2,16,10,4,4,2,8,6,meio
+2002,10,Seongnam FC,3,16,10,4,4,2,15,14,meio
+2002,10,Suwon Samsung Bluewings,4,15,10,4,3,3,15,14,meio
+2002,10,Pohang Steelers,5,15,10,4,3,3,14,14,meio
+2002,10,FC Seoul,6,13,10,3,4,3,14,10,meio
+2002,10,Ulsan Hyundai,7,12,10,2,6,2,8,7,meio
+2002,10,Busan IPark,8,11,10,3,2,5,15,14,meio
+2002,10,Jeju United,9,10,10,3,1,6,12,16,meio
+2002,10,Daejeon Hana Citizen,10,8,10,1,5,4,5,13,meio
+2002,11,Seongnam FC,1,19,11,5,4,2,18,15,titulo
+2002,11,FC Seoul,2,16,11,4,4,3,16,11,meio
+2002,11,Jeonnam Dragons,3,16,11,4,4,3,8,7,meio
+2002,11,Jeonbuk Hyundai Motors,4,16,11,4,4,3,12,12,meio
+2002,11,Ulsan Hyundai,5,15,11,3,6,2,10,7,meio
+2002,11,Suwon Samsung Bluewings,6,15,11,4,3,4,16,16,meio
+2002,11,Pohang Steelers,7,15,11,4,3,4,15,17,meio
+2002,11,Busan IPark,8,14,11,4,2,5,18,15,meio
+2002,11,Jeju United,9,13,11,4,1,6,13,16,meio
+2002,11,Daejeon Hana Citizen,10,8,11,1,5,5,6,16,meio
+2002,12,Seongnam FC,1,22,12,6,4,2,22,18,titulo
+2002,12,FC Seoul,2,17,12,4,5,3,17,12,meio
+2002,12,Jeonnam Dragons,3,17,12,4,5,3,9,8,meio
+2002,12,Jeonbuk Hyundai Motors,4,17,12,4,5,3,15,15,meio
+2002,12,Ulsan Hyundai,5,16,12,3,7,2,11,8,meio
+2002,12,Suwon Samsung Bluewings,6,16,12,4,4,4,17,17,meio
+2002,12,Pohang Steelers,7,16,12,4,4,4,18,20,meio
+2002,12,Busan IPark,8,14,12,4,2,6,21,19,meio
+2002,12,Jeju United,9,14,12,4,2,6,14,17,meio
+2002,12,Daejeon Hana Citizen,10,9,12,1,6,5,7,17,meio
+2002,13,Seongnam FC,1,25,13,7,4,2,25,20,titulo
+2002,13,FC Seoul,2,20,13,5,5,3,19,12,meio
+2002,13,Jeonnam Dragons,3,20,13,5,5,3,10,8,meio
+2002,13,Jeonbuk Hyundai Motors,4,18,13,4,6,3,16,16,meio
+2002,13,Suwon Samsung Bluewings,5,17,13,4,5,4,17,17,meio
+2002,13,Pohang Steelers,6,17,13,4,5,4,18,20,meio
+2002,13,Ulsan Hyundai,7,16,13,3,7,3,11,9,meio
+2002,13,Busan IPark,8,15,13,4,3,6,22,20,meio
+2002,13,Jeju United,9,14,13,4,2,7,16,20,meio
+2002,13,Daejeon Hana Citizen,10,9,13,1,6,6,7,19,meio
+2002,14,Seongnam FC,1,26,14,7,5,2,28,23,titulo
+2002,14,FC Seoul,2,20,14,5,5,4,20,14,meio
+2002,14,Jeonnam Dragons,3,20,14,5,5,4,10,9,meio
+2002,14,Pohang Steelers,4,20,14,5,5,4,19,20,meio
+2002,14,Ulsan Hyundai,5,19,14,4,7,3,14,11,meio
+2002,14,Jeonbuk Hyundai Motors,6,19,14,4,7,3,19,19,meio
+2002,14,Suwon Samsung Bluewings,7,18,14,4,6,4,18,18,meio
+2002,14,Jeju United,8,17,14,5,2,7,18,21,meio
+2002,14,Busan IPark,9,16,14,4,4,6,23,21,meio
+2002,14,Daejeon Hana Citizen,10,9,14,1,6,7,9,22,meio
+2002,15,Seongnam FC,1,29,15,8,5,2,29,23,titulo
+2002,15,Suwon Samsung Bluewings,2,21,15,5,6,4,20,19,meio
+2002,15,Jeonnam Dragons,3,21,15,5,6,4,12,11,meio
+2002,15,Pohang Steelers,4,21,15,5,6,4,19,20,meio
+2002,15,FC Seoul,5,20,15,5,5,5,20,15,meio
+2002,15,Ulsan Hyundai,6,20,15,4,8,3,16,13,meio
+2002,15,Jeonbuk Hyundai Motors,7,19,15,4,7,4,20,21,meio
+2002,15,Jeju United,8,18,15,5,3,7,20,23,meio
+2002,15,Busan IPark,9,17,15,4,5,6,25,23,meio
+2002,15,Daejeon Hana Citizen,10,10,15,1,7,7,9,22,meio
+2002,16,Seongnam FC,1,32,16,9,5,2,30,23,titulo
+2002,16,Jeonnam Dragons,2,24,16,6,6,4,15,13,meio
+2002,16,FC Seoul,3,23,16,6,5,5,23,15,meio
+2002,16,Pohang Steelers,4,22,16,5,7,4,19,20,meio
+2002,16,Suwon Samsung Bluewings,5,21,16,5,6,5,20,20,meio
+2002,16,Ulsan Hyundai,6,20,16,4,8,4,16,16,meio
+2002,16,Jeonbuk Hyundai Motors,7,19,16,4,7,5,22,24,meio
+2002,16,Jeju United,8,19,16,5,4,7,20,23,meio
+2002,16,Busan IPark,9,18,16,4,6,6,25,23,meio
+2002,16,Daejeon Hana Citizen,10,11,16,1,8,7,9,22,meio
+2002,17,Seongnam FC,1,35,17,10,5,2,31,23,titulo
+2002,17,FC Seoul,2,26,17,7,5,5,25,16,meio
+2002,17,Suwon Samsung Bluewings,3,24,17,6,6,5,21,20,meio
+2002,17,Jeonnam Dragons,4,24,17,6,6,5,15,14,meio
+2002,17,Jeonbuk Hyundai Motors,5,22,17,5,7,5,25,24,meio
+2002,17,Pohang Steelers,6,22,17,5,7,5,20,22,meio
+2002,17,Ulsan Hyundai,7,20,17,4,8,5,16,17,meio
+2002,17,Jeju United,8,20,17,5,5,7,22,25,meio
+2002,17,Busan IPark,9,19,17,4,7,6,27,25,meio
+2002,17,Daejeon Hana Citizen,10,11,17,1,8,8,9,25,meio
+2002,18,Seongnam FC,1,36,18,10,6,2,32,24,titulo
+2002,18,Suwon Samsung Bluewings,2,27,18,7,6,5,22,20,meio
+2002,18,FC Seoul,3,26,18,7,5,6,25,17,meio
+2002,18,Jeonbuk Hyundai Motors,4,25,18,6,7,5,27,25,meio
+2002,18,Jeonnam Dragons,5,25,18,6,7,5,16,15,meio
+2002,18,Ulsan Hyundai,6,23,18,5,8,5,18,18,meio
+2002,18,Busan IPark,7,22,18,5,7,6,28,25,meio
+2002,18,Pohang Steelers,8,22,18,5,7,6,21,24,meio
+2002,18,Jeju United,9,20,18,5,5,8,23,27,meio
+2002,18,Daejeon Hana Citizen,10,11,18,1,8,9,9,26,meio
+2002,19,Seongnam FC,1,36,19,10,6,3,32,25,titulo
+2002,19,Suwon Samsung Bluewings,2,30,19,8,6,5,24,21,meio
+2002,19,FC Seoul,3,29,19,8,5,6,27,18,meio
+2002,19,Jeonnam Dragons,4,28,19,7,7,5,17,15,meio
+2002,19,Jeonbuk Hyundai Motors,5,25,19,6,7,6,28,27,meio
+2002,19,Pohang Steelers,6,25,19,6,7,6,22,24,meio
+2002,19,Ulsan Hyundai,7,23,19,5,8,6,18,19,meio
+2002,19,Jeju United,8,23,19,6,5,8,25,28,meio
+2002,19,Busan IPark,9,22,19,5,7,7,29,27,meio
+2002,19,Daejeon Hana Citizen,10,11,19,1,8,10,10,28,meio
+2002,20,Seongnam FC,1,36,20,10,6,4,33,28,titulo
+2002,20,Suwon Samsung Bluewings,2,31,20,8,7,5,24,21,meio
+2002,20,FC Seoul,3,29,20,8,5,7,27,19,meio
+2002,20,Jeonnam Dragons,4,29,20,7,8,5,17,15,meio
+2002,20,Pohang Steelers,5,28,20,7,7,6,23,24,meio
+2002,20,Jeonbuk Hyundai Motors,6,26,20,6,8,6,29,28,meio
+2002,20,Ulsan Hyundai,7,26,20,6,8,6,21,20,meio
+2002,20,Busan IPark,8,25,20,6,7,7,30,27,meio
+2002,20,Jeju United,9,23,20,6,5,9,25,29,meio
+2002,20,Daejeon Hana Citizen,10,12,20,1,9,10,11,29,meio
+2002,21,Seongnam FC,1,37,21,10,7,4,33,28,titulo
+2002,21,Suwon Samsung Bluewings,2,32,21,8,8,5,24,21,meio
+2002,21,Jeonnam Dragons,3,30,21,7,9,5,18,16,meio
+2002,21,FC Seoul,4,29,21,8,5,8,28,21,meio
+2002,21,Ulsan Hyundai,5,29,21,7,8,6,23,21,meio
+2002,21,Pohang Steelers,6,29,21,7,8,6,24,25,meio
+2002,21,Jeonbuk Hyundai Motors,7,27,21,6,9,6,30,29,meio
+2002,21,Busan IPark,8,26,21,6,8,7,31,28,meio
+2002,21,Jeju United,9,24,21,6,6,9,26,30,meio
+2002,21,Daejeon Hana Citizen,10,13,21,1,10,10,12,30,meio
+2002,22,Seongnam FC,1,37,22,10,7,5,33,29,titulo
+2002,22,Suwon Samsung Bluewings,2,33,22,8,9,5,25,22,meio
+2002,22,Jeonnam Dragons,3,33,22,8,9,5,20,17,meio
+2002,22,FC Seoul,4,32,22,9,5,8,29,21,meio
+2002,22,Ulsan Hyundai,5,32,22,8,8,6,26,22,meio
+2002,22,Pohang Steelers,6,32,22,8,8,6,26,26,meio
+2002,22,Jeonbuk Hyundai Motors,7,28,22,6,10,6,31,30,meio
+2002,22,Busan IPark,8,26,22,6,8,8,32,30,meio
+2002,22,Jeju United,9,24,22,6,6,10,27,33,meio
+2002,22,Daejeon Hana Citizen,10,13,22,1,10,11,13,32,meio
+2002,23,Seongnam FC,1,40,23,11,7,5,35,29,titulo
+2002,23,Suwon Samsung Bluewings,2,36,23,9,9,5,29,23,meio
+2002,23,Ulsan Hyundai,3,35,23,9,8,6,28,23,meio
+2002,23,Jeonnam Dragons,4,34,23,8,10,5,20,17,meio
+2002,23,FC Seoul,5,33,23,9,6,8,31,23,meio
+2002,23,Pohang Steelers,6,33,23,8,9,6,26,26,meio
+2002,23,Jeonbuk Hyundai Motors,7,28,23,6,10,7,31,32,meio
+2002,23,Busan IPark,8,26,23,6,8,9,33,34,meio
+2002,23,Jeju United,9,25,23,6,7,10,29,35,meio
+2002,23,Daejeon Hana Citizen,10,13,23,1,10,12,14,34,meio
+2002,24,Seongnam FC,1,40,24,11,7,6,35,30,titulo
+2002,24,Suwon Samsung Bluewings,2,39,24,10,9,5,31,24,meio
+2002,24,Ulsan Hyundai,3,38,24,10,8,6,29,23,meio
+2002,24,FC Seoul,4,36,24,10,6,8,34,25,meio
+2002,24,Jeonnam Dragons,5,34,24,8,10,6,20,18,meio
+2002,24,Pohang Steelers,6,33,24,8,9,7,27,28,meio
+2002,24,Jeonbuk Hyundai Motors,7,31,24,7,10,7,33,32,meio
+2002,24,Jeju United,8,28,24,7,7,10,30,35,meio
+2002,24,Busan IPark,9,26,24,6,8,10,33,36,meio
+2002,24,Daejeon Hana Citizen,10,13,24,1,10,13,16,37,meio
+2002,25,Seongnam FC,1,43,25,12,7,6,37,30,titulo
+2002,25,Ulsan Hyundai,2,41,25,11,8,6,30,23,meio
+2002,25,FC Seoul,3,39,25,11,6,8,35,25,meio
+2002,25,Suwon Samsung Bluewings,4,39,25,10,9,6,31,25,meio
+2002,25,Jeonbuk Hyundai Motors,5,34,25,8,10,7,34,32,meio
+2002,25,Jeonnam Dragons,6,34,25,8,10,7,20,19,meio
+2002,25,Pohang Steelers,7,33,25,8,9,8,27,29,meio
+2002,25,Jeju United,8,29,25,7,8,10,30,35,meio
+2002,25,Busan IPark,9,26,25,6,8,11,33,38,meio
+2002,25,Daejeon Hana Citizen,10,14,25,1,11,13,16,37,meio
+2002,26,Seongnam FC,1,46,26,13,7,6,39,31,titulo
+2002,26,Ulsan Hyundai,2,44,26,12,8,6,33,25,meio
+2002,26,Suwon Samsung Bluewings,3,42,26,11,9,6,35,26,meio
+2002,26,FC Seoul,4,39,26,11,6,9,36,29,meio
+2002,26,Pohang Steelers,5,36,26,9,9,8,30,30,meio
+2002,26,Jeonbuk Hyundai Motors,6,34,26,8,10,8,36,35,meio
+2002,26,Jeonnam Dragons,7,34,26,8,10,8,20,21,meio
+2002,26,Jeju United,8,32,26,8,8,10,32,35,meio
+2002,26,Busan IPark,9,26,26,6,8,12,34,41,meio
+2002,26,Daejeon Hana Citizen,10,14,26,1,11,14,17,39,meio
+2002,27,Seongnam FC,1,49,27,14,7,6,43,32,titulo
+2002,27,Ulsan Hyundai,2,47,27,13,8,6,37,27,meio
+2002,27,Suwon Samsung Bluewings,3,45,27,12,9,6,40,26,meio
+2002,27,FC Seoul,4,40,27,11,7,9,37,30,meio
+2002,27,Jeonnam Dragons,5,37,27,9,10,8,21,21,meio
+2002,27,Pohang Steelers,6,36,27,9,9,9,31,34,meio
+2002,27,Jeonbuk Hyundai Motors,7,35,27,8,11,8,37,36,meio
+2002,27,Jeju United,8,32,27,8,8,11,32,40,meio
+2002,27,Busan IPark,9,26,27,6,8,13,36,45,meio
+2002,27,Daejeon Hana Citizen,10,14,27,1,11,15,17,40,meio
+2003,1,FC Seoul,1,3,1,1,0,0,4,3,titulo
+2003,1,Busan IPark,2,3,1,1,0,0,1,0,meio
+2003,1,Seongnam FC,3,3,1,1,0,0,1,0,meio
+2003,1,Suwon Samsung Bluewings,4,3,1,1,0,0,1,0,meio
+2003,1,Ulsan Hyundai,5,3,1,1,0,0,1,0,meio
+2003,1,Jeonbuk Hyundai Motors,6,1,1,0,1,0,1,1,meio
+2003,1,Jeonnam Dragons,7,1,1,0,1,0,1,1,meio
+2003,1,Pohang Steelers,8,0,1,0,0,1,3,4,meio
+2003,1,Daegu FC,9,0,1,0,0,1,0,1,meio
+2003,1,Daejeon Hana Citizen,10,0,1,0,0,1,0,1,meio
+2003,1,Gwangju Sangmu,11,0,1,0,0,1,0,1,meio
+2003,1,Jeju United,12,0,1,0,0,1,0,1,meio
+2003,2,Seongnam FC,1,6,2,2,0,0,3,0,titulo
+2003,2,Jeonbuk Hyundai Motors,2,4,2,1,1,0,6,2,meio
+2003,2,FC Seoul,3,4,2,1,1,0,4,3,meio
+2003,2,Suwon Samsung Bluewings,4,4,2,1,1,0,1,0,meio
+2003,2,Pohang Steelers,5,3,2,1,0,1,5,5,meio
+2003,2,Ulsan Hyundai,6,3,2,1,0,1,2,2,meio
+2003,2,Daejeon Hana Citizen,7,3,2,1,0,1,1,1,meio
+2003,2,Busan IPark,8,3,2,1,0,1,2,5,meio
+2003,2,Jeonnam Dragons,9,2,2,0,2,0,1,1,meio
+2003,2,Gwangju Sangmu,10,1,2,0,1,1,0,1,meio
+2003,2,Jeju United,11,0,2,0,0,2,0,2,meio
+2003,2,Daegu FC,12,0,2,0,0,2,0,3,meio
+2003,3,Seongnam FC,1,9,3,3,0,0,5,1,titulo
+2003,3,FC Seoul,2,7,3,2,1,0,5,3,meio
+2003,3,Daejeon Hana Citizen,3,6,3,2,0,1,3,1,meio
+2003,3,Ulsan Hyundai,4,6,3,2,0,1,4,3,meio
+2003,3,Busan IPark,5,6,3,2,0,1,4,6,meio
+2003,3,Jeonbuk Hyundai Motors,6,4,3,1,1,1,6,3,meio
+2003,3,Suwon Samsung Bluewings,7,4,3,1,1,1,2,2,meio
+2003,3,Jeonnam Dragons,8,3,3,0,3,0,1,1,meio
+2003,3,Pohang Steelers,9,3,3,1,0,2,6,7,meio
+2003,3,Daegu FC,10,1,3,0,1,2,0,3,meio
+2003,3,Gwangju Sangmu,11,1,3,0,1,2,0,3,meio
+2003,3,Jeju United,12,0,3,0,0,3,1,4,meio
+2003,4,Seongnam FC,1,12,4,4,0,0,7,2,titulo
+2003,4,Daejeon Hana Citizen,2,9,4,3,0,1,5,2,meio
+2003,4,FC Seoul,3,8,4,2,2,0,6,4,meio
+2003,4,Jeonbuk Hyundai Motors,4,7,4,2,1,1,8,4,meio
+2003,4,Suwon Samsung Bluewings,5,7,4,2,1,1,3,2,meio
+2003,4,Jeonnam Dragons,6,6,4,1,3,0,3,1,meio
+2003,4,Ulsan Hyundai,7,6,4,2,0,2,5,5,meio
+2003,4,Busan IPark,8,6,4,2,0,2,4,8,meio
+2003,4,Pohang Steelers,9,3,4,1,0,3,7,9,meio
+2003,4,Daegu FC,10,2,4,0,2,2,1,4,meio
+2003,4,Gwangju Sangmu,11,1,4,0,1,3,1,5,meio
+2003,4,Jeju United,12,0,4,0,0,4,1,5,meio
+2003,5,Seongnam FC,1,15,5,5,0,0,11,4,titulo
+2003,5,Daejeon Hana Citizen,2,10,5,3,1,1,5,2,meio
+2003,5,FC Seoul,3,9,5,2,3,0,7,5,meio
+2003,5,Ulsan Hyundai,4,9,5,3,0,2,7,6,meio
+2003,5,Jeonbuk Hyundai Motors,5,8,5,2,2,1,8,4,meio
+2003,5,Suwon Samsung Bluewings,6,8,5,2,2,1,3,2,meio
+2003,5,Busan IPark,7,7,5,2,1,2,5,9,meio
+2003,5,Jeonnam Dragons,8,6,5,1,3,1,4,3,meio
+2003,5,Pohang Steelers,9,4,5,1,1,3,7,9,meio
+2003,5,Daegu FC,10,3,5,0,3,2,2,5,meio
+2003,5,Gwangju Sangmu,11,2,5,0,2,3,2,6,meio
+2003,5,Jeju United,12,0,5,0,0,5,3,9,meio
+2003,6,Seongnam FC,1,18,6,6,0,0,13,4,titulo
+2003,6,Daejeon Hana Citizen,2,13,6,4,1,1,8,4,meio
+2003,6,FC Seoul,3,12,6,3,3,0,10,5,meio
+2003,6,Jeonbuk Hyundai Motors,4,9,6,2,3,1,9,5,meio
+2003,6,Suwon Samsung Bluewings,5,9,6,2,3,1,4,3,meio
+2003,6,Ulsan Hyundai,6,9,6,3,0,3,7,9,meio
+2003,6,Busan IPark,7,7,6,2,1,3,5,11,meio
+2003,6,Jeonnam Dragons,8,6,6,1,3,2,6,6,meio
+2003,6,Daegu FC,9,6,6,1,3,2,4,5,meio
+2003,6,Gwangju Sangmu,10,5,6,1,2,3,4,7,meio
+2003,6,Pohang Steelers,11,4,6,1,1,4,7,11,meio
+2003,6,Jeju United,12,0,6,0,0,6,4,11,meio
+2003,7,Seongnam FC,1,21,7,7,0,0,16,4,titulo
+2003,7,Daejeon Hana Citizen,2,14,7,4,2,1,8,4,meio
+2003,7,FC Seoul,3,13,7,3,4,0,10,5,meio
+2003,7,Suwon Samsung Bluewings,4,10,7,2,4,1,5,4,meio
+2003,7,Busan IPark,5,10,7,3,1,3,8,13,meio
+2003,7,Jeonbuk Hyundai Motors,6,9,7,2,3,2,9,8,meio
+2003,7,Ulsan Hyundai,7,9,7,3,0,4,9,12,meio
+2003,7,Jeonnam Dragons,8,7,7,1,4,2,7,7,meio
+2003,7,Daegu FC,9,7,7,1,4,2,5,6,meio
+2003,7,Pohang Steelers,10,7,7,2,1,4,9,12,meio
+2003,7,Gwangju Sangmu,11,5,7,1,2,4,5,9,meio
+2003,7,Jeju United,12,1,7,0,1,6,5,12,meio
+2003,8,Seongnam FC,1,22,8,7,1,0,16,4,titulo
+2003,8,Daejeon Hana Citizen,2,17,8,5,2,1,10,4,meio
+2003,8,FC Seoul,3,16,8,4,4,0,12,6,meio
+2003,8,Jeonbuk Hyundai Motors,4,12,8,3,3,2,10,8,meio
+2003,8,Jeonnam Dragons,5,10,8,2,4,2,9,8,meio
+2003,8,Suwon Samsung Bluewings,6,10,8,2,4,2,5,6,meio
+2003,8,Ulsan Hyundai,7,10,8,3,1,4,9,12,meio
+2003,8,Busan IPark,8,10,8,3,1,4,10,16,meio
+2003,8,Gwangju Sangmu,9,8,8,2,2,4,8,11,meio
+2003,8,Daegu FC,10,7,8,1,4,3,5,7,meio
+2003,8,Pohang Steelers,11,7,8,2,1,5,10,14,meio
+2003,8,Jeju United,12,1,8,0,1,7,6,14,meio
+2003,9,Seongnam FC,1,25,9,8,1,0,19,4,titulo
+2003,9,Daejeon Hana Citizen,2,17,9,5,2,2,10,7,meio
+2003,9,FC Seoul,3,16,9,4,4,1,12,9,meio
+2003,9,Jeonbuk Hyundai Motors,4,15,9,4,3,2,12,9,meio
+2003,9,Ulsan Hyundai,5,13,9,4,1,4,12,12,meio
+2003,9,Suwon Samsung Bluewings,6,13,9,3,4,2,7,7,meio
+2003,9,Gwangju Sangmu,7,11,9,3,2,4,10,12,meio
+2003,9,Jeonnam Dragons,8,10,9,2,4,3,10,10,meio
+2003,9,Pohang Steelers,9,10,9,3,1,5,12,15,meio
+2003,9,Busan IPark,10,10,9,3,1,5,11,18,meio
+2003,9,Daegu FC,11,7,9,1,4,4,6,9,meio
+2003,9,Jeju United,12,1,9,0,1,8,7,16,meio
+2003,10,Seongnam FC,1,25,10,8,1,1,20,6,titulo
+2003,10,Daejeon Hana Citizen,2,20,10,6,2,2,11,7,meio
+2003,10,Jeonbuk Hyundai Motors,3,18,10,5,3,2,15,11,meio
+2003,10,Suwon Samsung Bluewings,4,16,10,4,4,2,10,8,meio
+2003,10,FC Seoul,5,16,10,4,4,2,13,12,meio
+2003,10,Ulsan Hyundai,6,14,10,4,2,4,13,13,meio
+2003,10,Jeonnam Dragons,7,13,10,3,4,3,12,11,meio
+2003,10,Pohang Steelers,8,11,10,3,2,5,13,16,meio
+2003,10,Gwangju Sangmu,9,11,10,3,2,5,12,15,meio
+2003,10,Busan IPark,10,10,10,3,1,6,11,19,meio
+2003,10,Daegu FC,11,8,10,1,5,4,7,10,meio
+2003,10,Jeju United,12,2,10,0,2,8,8,17,meio
+2003,11,Seongnam FC,1,26,11,8,2,1,20,6,titulo
+2003,11,Jeonbuk Hyundai Motors,2,21,11,6,3,2,17,12,meio
+2003,11,Daejeon Hana Citizen,3,20,11,6,2,3,12,9,meio
+2003,11,FC Seoul,4,19,11,5,4,2,17,13,meio
+2003,11,Suwon Samsung Bluewings,5,17,11,4,5,2,10,8,meio
+2003,11,Ulsan Hyundai,6,15,11,4,3,4,13,13,meio
+2003,11,Jeonnam Dragons,7,14,11,3,5,3,14,13,meio
+2003,11,Daegu FC,8,11,11,2,5,4,9,11,meio
+2003,11,Pohang Steelers,9,11,11,3,2,6,14,18,meio
+2003,11,Gwangju Sangmu,10,11,11,3,2,6,13,19,meio
+2003,11,Busan IPark,11,11,11,3,2,6,11,19,meio
+2003,11,Jeju United,12,3,11,0,3,8,10,19,meio
+2003,12,Seongnam FC,1,29,12,9,2,1,24,6,titulo
+2003,12,Daejeon Hana Citizen,2,23,12,7,2,3,14,9,meio
+2003,12,Jeonbuk Hyundai Motors,3,22,12,6,4,2,19,14,meio
+2003,12,FC Seoul,4,20,12,5,5,2,17,13,meio
+2003,12,Ulsan Hyundai,5,18,12,5,3,4,16,14,meio
+2003,12,Suwon Samsung Bluewings,6,17,12,4,5,3,11,11,meio
+2003,12,Jeonnam Dragons,7,15,12,3,6,3,15,14,meio
+2003,12,Pohang Steelers,8,12,12,3,3,6,16,20,meio
+2003,12,Gwangju Sangmu,9,12,12,3,3,6,13,19,meio
+2003,12,Daegu FC,10,11,12,2,5,5,9,13,meio
+2003,12,Busan IPark,11,11,12,3,2,7,11,23,meio
+2003,12,Jeju United,12,4,12,0,4,8,11,20,meio
+2003,13,Seongnam FC,1,29,13,9,2,2,25,8,titulo
+2003,13,Daejeon Hana Citizen,2,26,13,8,2,3,16,10,meio
+2003,13,FC Seoul,3,23,13,6,5,2,21,15,meio
+2003,13,Jeonbuk Hyundai Motors,4,23,13,6,5,2,20,15,meio
+2003,13,Ulsan Hyundai,5,21,13,6,3,4,18,15,meio
+2003,13,Jeonnam Dragons,6,18,13,4,6,3,17,15,meio
+2003,13,Suwon Samsung Bluewings,7,17,13,4,5,4,12,13,meio
+2003,13,Gwangju Sangmu,8,15,13,4,3,6,15,20,meio
+2003,13,Daegu FC,9,12,13,2,6,5,10,14,meio
+2003,13,Pohang Steelers,10,12,13,3,3,7,17,22,meio
+2003,13,Busan IPark,11,11,13,3,2,8,12,25,meio
+2003,13,Jeju United,12,4,13,0,4,9,13,24,meio
+2003,14,Seongnam FC,1,30,14,9,3,2,28,11,titulo
+2003,14,Jeonbuk Hyundai Motors,2,26,14,7,5,2,21,15,meio
+2003,14,Daejeon Hana Citizen,3,26,14,8,2,4,16,14,meio
+2003,14,Ulsan Hyundai,4,24,14,7,3,4,22,15,meio
+2003,14,FC Seoul,5,24,14,6,6,2,24,18,meio
+2003,14,Jeonnam Dragons,6,21,14,5,6,3,19,16,meio
+2003,14,Suwon Samsung Bluewings,7,18,14,4,6,4,12,13,meio
+2003,14,Pohang Steelers,8,15,14,4,3,7,18,22,meio
+2003,14,Gwangju Sangmu,9,15,14,4,3,7,16,22,meio
+2003,14,Daegu FC,10,12,14,2,6,6,10,15,meio
+2003,14,Busan IPark,11,12,14,3,3,8,12,25,meio
+2003,14,Jeju United,12,4,14,0,4,10,13,25,meio
+2003,15,Seongnam FC,1,31,15,9,4,2,29,12,titulo
+2003,15,Jeonbuk Hyundai Motors,2,29,15,8,5,2,25,17,meio
+2003,15,Ulsan Hyundai,3,27,15,8,3,4,25,15,meio
+2003,15,Daejeon Hana Citizen,4,26,15,8,2,5,16,16,meio
+2003,15,FC Seoul,5,25,15,6,7,2,26,20,meio
+2003,15,Jeonnam Dragons,6,22,15,5,7,3,20,17,meio
+2003,15,Suwon Samsung Bluewings,7,19,15,4,7,4,14,15,meio
+2003,15,Pohang Steelers,8,18,15,5,3,7,19,22,meio
+2003,15,Gwangju Sangmu,9,15,15,4,3,8,18,26,meio
+2003,15,Busan IPark,10,15,15,4,3,8,14,25,meio
+2003,15,Daegu FC,11,12,15,2,6,7,10,18,meio
+2003,15,Jeju United,12,4,15,0,4,11,13,26,meio
+2003,16,Seongnam FC,1,34,16,10,4,2,32,14,titulo
+2003,16,Ulsan Hyundai,2,30,16,9,3,4,26,15,meio
+2003,16,Jeonbuk Hyundai Motors,3,29,16,8,5,3,27,20,meio
+2003,16,Daejeon Hana Citizen,4,27,16,8,3,5,17,17,meio
+2003,16,FC Seoul,5,26,16,6,8,2,27,21,meio
+2003,16,Jeonnam Dragons,6,22,16,5,7,4,21,19,meio
+2003,16,Suwon Samsung Bluewings,7,22,16,5,7,4,16,16,meio
+2003,16,Pohang Steelers,8,21,16,6,3,7,20,22,meio
+2003,16,Gwangju Sangmu,9,15,16,4,3,9,18,27,meio
+2003,16,Busan IPark,10,15,16,4,3,9,14,26,meio
+2003,16,Daegu FC,11,13,16,2,7,7,10,18,meio
+2003,16,Jeju United,12,5,16,0,5,11,13,26,meio
+2003,17,Seongnam FC,1,34,17,10,4,3,32,16,titulo
+2003,17,Ulsan Hyundai,2,33,17,10,3,4,28,16,meio
+2003,17,Jeonbuk Hyundai Motors,3,30,17,8,6,3,29,22,meio
+2003,17,Daejeon Hana Citizen,4,27,17,8,3,6,17,18,meio
+2003,17,FC Seoul,5,26,17,6,8,3,28,23,meio
+2003,17,Jeonnam Dragons,6,25,17,6,7,4,22,19,meio
+2003,17,Pohang Steelers,7,24,17,7,3,7,22,22,meio
+2003,17,Suwon Samsung Bluewings,8,23,17,5,8,4,18,18,meio
+2003,17,Gwangju Sangmu,9,18,17,5,3,9,20,27,meio
+2003,17,Busan IPark,10,16,17,4,4,9,16,28,meio
+2003,17,Daegu FC,11,14,17,2,8,7,12,20,meio
+2003,17,Jeju United,12,5,17,0,5,12,13,28,meio
+2003,18,Seongnam FC,1,37,18,11,4,3,33,16,titulo
+2003,18,Ulsan Hyundai,2,36,18,11,3,4,31,18,meio
+2003,18,Jeonbuk Hyundai Motors,3,31,18,8,7,3,31,24,meio
+2003,18,Daejeon Hana Citizen,4,28,18,8,4,6,19,20,meio
+2003,18,FC Seoul,5,26,18,6,8,4,29,25,meio
+2003,18,Jeonnam Dragons,6,25,18,6,7,5,24,22,meio
+2003,18,Pohang Steelers,7,25,18,7,4,7,23,23,meio
+2003,18,Suwon Samsung Bluewings,8,24,18,5,9,4,19,19,meio
+2003,18,Busan IPark,9,19,18,5,4,9,18,29,meio
+2003,18,Gwangju Sangmu,10,18,18,5,3,10,21,29,meio
+2003,18,Daegu FC,11,17,18,3,8,7,14,21,meio
+2003,18,Jeju United,12,5,18,0,5,13,13,29,meio
+2003,19,Seongnam FC,1,40,19,12,4,3,34,16,titulo
+2003,19,Ulsan Hyundai,2,39,19,12,3,4,33,19,meio
+2003,19,Jeonbuk Hyundai Motors,3,31,19,8,7,4,32,26,meio
+2003,19,FC Seoul,4,29,19,7,8,4,34,25,meio
+2003,19,Daejeon Hana Citizen,5,29,19,8,5,6,19,20,meio
+2003,19,Jeonnam Dragons,6,28,19,7,7,5,28,23,meio
+2003,19,Suwon Samsung Bluewings,7,27,19,6,9,4,21,20,meio
+2003,19,Pohang Steelers,8,26,19,7,5,7,23,23,meio
+2003,19,Busan IPark,9,19,19,5,4,10,19,33,meio
+2003,19,Gwangju Sangmu,10,18,19,5,3,11,21,30,meio
+2003,19,Daegu FC,11,17,19,3,8,8,14,26,meio
+2003,19,Jeju United,12,5,19,0,5,14,14,31,meio
+2003,20,Seongnam FC,1,43,20,13,4,3,37,18,titulo
+2003,20,Ulsan Hyundai,2,40,20,12,4,4,33,19,meio
+2003,20,Jeonbuk Hyundai Motors,3,32,20,8,8,4,33,27,meio
+2003,20,Daejeon Hana Citizen,4,32,20,9,5,6,20,20,meio
+2003,20,FC Seoul,5,30,20,7,9,4,35,26,meio
+2003,20,Suwon Samsung Bluewings,6,30,20,7,9,4,22,20,meio
+2003,20,Jeonnam Dragons,7,29,20,7,8,5,29,24,meio
+2003,20,Pohang Steelers,8,27,20,7,6,7,23,23,meio
+2003,20,Busan IPark,9,20,20,5,5,10,20,34,meio
+2003,20,Gwangju Sangmu,10,18,20,5,3,12,21,31,meio
+2003,20,Daegu FC,11,17,20,3,8,9,16,29,meio
+2003,20,Jeju United,12,5,20,0,5,15,14,32,meio
+2003,21,Seongnam FC,1,46,21,14,4,3,39,19,titulo
+2003,21,Ulsan Hyundai,2,43,21,13,4,4,35,19,meio
+2003,21,FC Seoul,3,33,21,8,9,4,37,27,meio
+2003,21,Daejeon Hana Citizen,4,33,21,9,6,6,21,21,meio
+2003,21,Jeonnam Dragons,5,32,21,8,8,5,31,25,meio
+2003,21,Jeonbuk Hyundai Motors,6,32,21,8,8,5,34,29,meio
+2003,21,Pohang Steelers,7,30,21,8,6,7,24,23,meio
+2003,21,Suwon Samsung Bluewings,8,30,21,7,9,5,23,22,meio
+2003,21,Busan IPark,9,20,21,5,5,11,20,35,meio
+2003,21,Gwangju Sangmu,10,19,21,5,4,12,22,32,meio
+2003,21,Daegu FC,11,17,21,3,8,10,17,31,meio
+2003,21,Jeju United,12,5,21,0,5,16,14,34,meio
+2003,22,Seongnam FC,1,49,22,15,4,3,42,21,titulo
+2003,22,Ulsan Hyundai,2,46,22,14,4,4,37,19,meio
+2003,22,FC Seoul,3,34,22,8,10,4,38,28,meio
+2003,22,Jeonnam Dragons,4,33,22,8,9,5,32,26,meio
+2003,22,Jeonbuk Hyundai Motors,5,33,22,8,9,5,35,30,meio
+2003,22,Suwon Samsung Bluewings,6,33,22,8,9,5,25,23,meio
+2003,22,Daejeon Hana Citizen,7,33,22,9,6,7,23,24,meio
+2003,22,Pohang Steelers,8,31,22,8,7,7,25,24,meio
+2003,22,Busan IPark,9,20,22,5,5,12,21,37,meio
+2003,22,Gwangju Sangmu,10,19,22,5,4,13,22,34,meio
+2003,22,Daegu FC,11,17,22,3,8,11,18,33,meio
+2003,22,Jeju United,12,8,22,1,5,16,16,35,meio
+2003,23,Seongnam FC,1,49,23,15,4,4,43,23,titulo
+2003,23,Ulsan Hyundai,2,47,23,14,5,4,37,19,meio
+2003,23,Jeonbuk Hyundai Motors,3,36,23,9,9,5,39,32,meio
+2003,23,Jeonnam Dragons,4,36,23,9,9,5,36,29,meio
+2003,23,Suwon Samsung Bluewings,5,36,23,9,9,5,27,24,meio
+2003,23,Daejeon Hana Citizen,6,36,23,10,6,7,26,25,meio
+2003,23,FC Seoul,7,34,23,8,10,5,40,32,meio
+2003,23,Pohang Steelers,8,32,23,8,8,7,26,25,meio
+2003,23,Busan IPark,9,21,23,5,6,12,22,38,meio
+2003,23,Gwangju Sangmu,10,19,23,5,4,14,23,37,meio
+2003,23,Daegu FC,11,17,23,3,8,12,21,37,meio
+2003,23,Jeju United,12,9,23,1,6,16,16,35,meio
+2003,24,Seongnam FC,1,52,24,16,4,4,45,23,titulo
+2003,24,Ulsan Hyundai,2,47,24,14,5,5,37,21,meio
+2003,24,Jeonbuk Hyundai Motors,3,37,24,9,10,5,40,33,meio
+2003,24,Jeonnam Dragons,4,37,24,9,10,5,37,30,meio
+2003,24,Suwon Samsung Bluewings,5,37,24,9,10,5,27,24,meio
+2003,24,Daejeon Hana Citizen,6,36,24,10,6,8,26,27,meio
+2003,24,FC Seoul,7,35,24,8,11,5,44,36,meio
+2003,24,Pohang Steelers,8,33,24,8,9,7,30,29,meio
+2003,24,Gwangju Sangmu,9,22,24,6,4,14,25,37,meio
+2003,24,Busan IPark,10,22,24,5,7,12,22,38,meio
+2003,24,Daegu FC,11,18,24,3,9,12,21,37,meio
+2003,24,Jeju United,12,10,24,1,7,16,16,35,meio
+2003,25,Seongnam FC,1,55,25,17,4,4,50,26,titulo
+2003,25,Ulsan Hyundai,2,48,25,14,6,5,38,22,meio
+2003,25,FC Seoul,3,38,25,9,11,5,46,37,meio
+2003,25,Jeonbuk Hyundai Motors,4,38,25,9,11,5,41,34,meio
+2003,25,Jeonnam Dragons,5,38,25,9,11,5,38,31,meio
+2003,25,Suwon Samsung Bluewings,6,37,25,9,10,6,27,25,meio
+2003,25,Daejeon Hana Citizen,7,37,25,10,7,8,27,28,meio
+2003,25,Pohang Steelers,8,36,25,9,9,7,31,29,meio
+2003,25,Gwangju Sangmu,9,25,25,7,4,14,26,37,meio
+2003,25,Busan IPark,10,22,25,5,7,13,23,40,meio
+2003,25,Daegu FC,11,18,25,3,9,13,21,38,meio
+2003,25,Jeju United,12,10,25,1,7,17,19,40,meio
+2003,26,Seongnam FC,1,58,26,18,4,4,51,26,titulo
+2003,26,Ulsan Hyundai,2,51,26,15,6,5,40,22,meio
+2003,26,FC Seoul,3,41,26,10,11,5,49,38,meio
+2003,26,Jeonnam Dragons,4,41,26,10,11,5,41,31,meio
+2003,26,Suwon Samsung Bluewings,5,40,26,10,10,6,31,28,meio
+2003,26,Jeonbuk Hyundai Motors,6,38,26,9,11,6,41,36,meio
+2003,26,Daejeon Hana Citizen,7,38,26,10,8,8,27,28,meio
+2003,26,Pohang Steelers,8,37,26,9,10,7,31,29,meio
+2003,26,Gwangju Sangmu,9,25,26,7,4,15,26,38,meio
+2003,26,Busan IPark,10,22,26,5,7,14,23,43,meio
+2003,26,Daegu FC,11,18,26,3,9,14,22,41,meio
+2003,26,Jeju United,12,10,26,1,7,18,22,44,meio
+2003,27,Seongnam FC,1,61,27,19,4,4,52,26,titulo
+2003,27,Ulsan Hyundai,2,51,27,15,6,6,41,24,meio
+2003,27,Jeonnam Dragons,3,42,27,10,12,5,41,31,meio
+2003,27,FC Seoul,4,41,27,10,11,6,50,40,meio
+2003,27,Suwon Samsung Bluewings,5,41,27,10,11,6,31,28,meio
+2003,27,Daejeon Hana Citizen,6,41,27,11,8,8,29,29,meio
+2003,27,Pohang Steelers,7,40,27,10,10,7,32,29,meio
+2003,27,Jeonbuk Hyundai Motors,8,38,27,9,11,7,41,37,meio
+2003,27,Gwangju Sangmu,9,25,27,7,4,16,26,39,meio
+2003,27,Busan IPark,10,25,27,6,7,14,25,44,meio
+2003,27,Daegu FC,11,19,27,3,10,14,22,41,meio
+2003,27,Jeju United,12,11,27,1,8,18,22,44,meio
+2003,28,Seongnam FC,1,64,28,20,4,4,53,26,titulo
+2003,28,Ulsan Hyundai,2,54,28,16,6,6,43,25,meio
+2003,28,Suwon Samsung Bluewings,3,44,28,11,11,6,33,28,meio
+2003,28,Jeonnam Dragons,4,43,28,10,13,5,44,34,meio
+2003,28,Daejeon Hana Citizen,5,42,28,11,9,8,32,32,meio
+2003,28,FC Seoul,6,41,28,10,11,7,51,42,meio
+2003,28,Pohang Steelers,7,40,28,10,10,8,32,30,meio
+2003,28,Jeonbuk Hyundai Motors,8,38,28,9,11,8,41,39,meio
+2003,28,Gwangju Sangmu,9,28,28,8,4,16,28,40,meio
+2003,28,Busan IPark,10,28,28,7,7,14,26,44,meio
+2003,28,Daegu FC,11,19,28,3,10,15,22,42,meio
+2003,28,Jeju United,12,11,28,1,8,19,23,46,meio
+2003,29,Seongnam FC,1,67,29,21,4,4,55,26,titulo
+2003,29,Ulsan Hyundai,2,57,29,17,6,6,46,27,meio
+2003,29,Suwon Samsung Bluewings,3,47,29,12,11,6,34,28,meio
+2003,29,Jeonnam Dragons,4,46,29,11,13,5,46,35,meio
+2003,29,Daejeon Hana Citizen,5,42,29,11,9,9,33,35,meio
+2003,29,FC Seoul,6,41,29,10,11,8,52,44,meio
+2003,29,Jeonbuk Hyundai Motors,7,41,29,10,11,8,46,39,meio
+2003,29,Pohang Steelers,8,40,29,10,10,9,34,33,meio
+2003,29,Gwangju Sangmu,9,28,29,8,4,17,28,41,meio
+2003,29,Busan IPark,10,28,29,7,7,15,26,49,meio
+2003,29,Daegu FC,11,19,29,3,10,16,22,44,meio
+2003,29,Jeju United,12,14,29,2,8,19,26,47,meio
+2003,30,Seongnam FC,1,70,30,22,4,4,57,27,titulo
+2003,30,Ulsan Hyundai,2,57,30,17,6,7,47,29,meio
+2003,30,Jeonnam Dragons,3,49,30,12,13,5,49,37,meio
+2003,30,Suwon Samsung Bluewings,4,47,30,12,11,7,35,30,meio
+2003,30,Daejeon Hana Citizen,5,45,30,12,9,9,35,36,meio
+2003,30,FC Seoul,6,44,30,11,11,8,56,45,meio
+2003,30,Jeonbuk Hyundai Motors,7,44,30,11,11,8,48,40,meio
+2003,30,Pohang Steelers,8,40,30,10,10,10,36,36,meio
+2003,30,Gwangju Sangmu,9,31,30,9,4,17,30,41,meio
+2003,30,Busan IPark,10,28,30,7,7,16,26,51,meio
+2003,30,Daegu FC,11,19,30,3,10,17,23,46,meio
+2003,30,Jeju United,12,14,30,2,8,20,27,51,meio
+2003,31,Seongnam FC,1,71,31,22,5,4,59,29,titulo
+2003,31,Ulsan Hyundai,2,60,31,18,6,7,48,29,meio
+2003,31,Jeonnam Dragons,3,50,31,12,14,5,50,38,meio
+2003,31,Jeonbuk Hyundai Motors,4,47,31,12,11,8,50,41,meio
+2003,31,Suwon Samsung Bluewings,5,47,31,12,11,8,37,33,meio
+2003,31,FC Seoul,6,45,31,11,12,8,58,47,meio
+2003,31,Daejeon Hana Citizen,7,45,31,12,9,10,35,37,meio
+2003,31,Pohang Steelers,8,41,31,10,11,10,36,36,meio
+2003,31,Gwangju Sangmu,9,32,31,9,5,17,31,42,meio
+2003,31,Busan IPark,10,31,31,8,7,16,29,53,meio
+2003,31,Daegu FC,11,20,31,3,11,17,23,46,meio
+2003,31,Jeju United,12,14,31,2,8,21,28,53,meio
+2003,32,Seongnam FC,1,74,32,23,5,4,61,30,titulo
+2003,32,Ulsan Hyundai,2,61,32,18,7,7,49,30,meio
+2003,32,Jeonnam Dragons,3,50,32,12,14,6,51,40,meio
+2003,32,Suwon Samsung Bluewings,4,50,32,13,11,8,39,33,meio
+2003,32,Daejeon Hana Citizen,5,48,32,13,9,10,36,37,meio
+2003,32,Jeonbuk Hyundai Motors,6,47,32,12,11,9,50,43,meio
+2003,32,FC Seoul,7,45,32,11,12,9,58,49,meio
+2003,32,Pohang Steelers,8,44,32,11,11,10,38,37,meio
+2003,32,Gwangju Sangmu,9,35,32,10,5,17,33,42,meio
+2003,32,Busan IPark,10,31,32,8,7,17,29,54,meio
+2003,32,Daegu FC,11,21,32,3,12,17,24,47,meio
+2003,32,Jeju United,12,14,32,2,8,22,29,55,meio
+2003,33,Seongnam FC,1,75,33,23,6,4,62,31,titulo
+2003,33,Ulsan Hyundai,2,62,33,18,8,7,51,32,meio
+2003,33,Jeonnam Dragons,3,51,33,12,15,6,54,43,meio
+2003,33,Suwon Samsung Bluewings,4,51,33,13,12,8,41,35,meio
+2003,33,Jeonbuk Hyundai Motors,5,50,33,13,11,9,51,43,meio
+2003,33,Daejeon Hana Citizen,6,48,33,13,9,11,37,39,meio
+2003,33,FC Seoul,7,45,33,11,12,10,58,50,meio
+2003,33,Pohang Steelers,8,44,33,11,11,11,38,38,meio
+2003,33,Gwangju Sangmu,9,38,33,11,5,17,34,42,meio
+2003,33,Busan IPark,10,32,33,8,8,17,30,55,meio
+2003,33,Daegu FC,11,24,33,4,12,17,26,48,meio
+2003,33,Jeju United,12,15,33,2,9,22,32,58,meio
+2003,34,Seongnam FC,1,76,34,23,7,4,63,32,titulo
+2003,34,Ulsan Hyundai,2,63,34,18,9,7,52,33,meio
+2003,34,Jeonnam Dragons,3,54,34,13,15,6,55,43,meio
+2003,34,Suwon Samsung Bluewings,4,52,34,13,13,8,41,35,meio
+2003,34,Jeonbuk Hyundai Motors,5,51,34,13,12,9,51,43,meio
+2003,34,Daejeon Hana Citizen,6,49,34,13,10,11,37,39,meio
+2003,34,FC Seoul,7,48,34,12,12,10,60,50,meio
+2003,34,Pohang Steelers,8,44,34,11,11,12,38,39,meio
+2003,34,Gwangju Sangmu,9,38,34,11,5,18,34,43,meio
+2003,34,Busan IPark,10,35,34,9,8,17,31,55,meio
+2003,34,Daegu FC,11,25,34,4,13,17,26,48,meio
+2003,34,Jeju United,12,15,34,2,9,23,32,60,meio
+2003,35,Seongnam FC,1,79,35,24,7,4,66,33,titulo
+2003,35,Ulsan Hyundai,2,63,35,18,9,8,52,35,meio
+2003,35,Jeonnam Dragons,3,55,35,13,16,6,55,43,meio
+2003,35,Suwon Samsung Bluewings,4,55,35,14,13,8,43,35,meio
+2003,35,Daejeon Hana Citizen,5,52,35,14,10,11,40,41,meio
+2003,35,Jeonbuk Hyundai Motors,6,51,35,13,12,10,52,45,meio
+2003,35,FC Seoul,7,48,35,12,12,11,61,52,meio
+2003,35,Pohang Steelers,8,47,35,12,11,12,40,40,meio
+2003,35,Gwangju Sangmu,9,41,35,12,5,18,36,44,meio
+2003,35,Busan IPark,10,35,35,9,8,18,32,58,meio
+2003,35,Daegu FC,11,25,35,4,13,18,28,51,meio
+2003,35,Jeju United,12,16,35,2,10,23,32,60,meio
+2003,36,Seongnam FC,1,82,36,25,7,4,71,34,titulo
+2003,36,Ulsan Hyundai,2,64,36,18,10,8,53,36,meio
+2003,36,Jeonnam Dragons,3,58,36,14,16,6,56,43,meio
+2003,36,Suwon Samsung Bluewings,4,58,36,15,13,8,46,35,meio
+2003,36,Jeonbuk Hyundai Motors,5,54,36,14,12,10,55,47,meio
+2003,36,Daejeon Hana Citizen,6,53,36,14,11,11,41,42,meio
+2003,36,Pohang Steelers,7,50,36,13,11,12,41,40,meio
+2003,36,FC Seoul,8,48,36,12,12,12,62,57,meio
+2003,36,Gwangju Sangmu,9,41,36,12,5,19,36,45,meio
+2003,36,Busan IPark,10,35,36,9,8,19,32,61,meio
+2003,36,Daegu FC,11,25,36,4,13,19,28,52,meio
+2003,36,Jeju United,12,16,36,2,10,24,34,63,meio
+2003,37,Seongnam FC,1,83,37,25,8,4,71,34,titulo
+2003,37,Ulsan Hyundai,2,65,37,18,11,8,53,36,meio
+2003,37,Suwon Samsung Bluewings,3,61,37,16,13,8,48,36,meio
+2003,37,Jeonnam Dragons,4,59,37,14,17,6,56,43,meio
+2003,37,Jeonbuk Hyundai Motors,5,57,37,15,12,10,57,47,meio
+2003,37,Pohang Steelers,6,53,37,14,11,12,45,41,meio
+2003,37,Daejeon Hana Citizen,7,53,37,14,11,12,41,43,meio
+2003,37,FC Seoul,8,48,37,12,12,13,63,59,meio
+2003,37,Gwangju Sangmu,9,41,37,12,5,20,36,47,meio
+2003,37,Busan IPark,10,38,37,10,8,19,33,61,meio
+2003,37,Daegu FC,11,26,37,4,14,19,28,52,meio
+2003,37,Jeju United,12,16,37,2,10,25,35,67,meio
+2003,38,Seongnam FC,1,83,38,25,8,5,72,36,titulo
+2003,38,Ulsan Hyundai,2,65,38,18,11,9,54,38,meio
+2003,38,Jeonnam Dragons,3,62,38,15,17,6,58,44,meio
+2003,38,Suwon Samsung Bluewings,4,61,38,16,13,9,49,38,meio
+2003,38,Jeonbuk Hyundai Motors,5,60,38,16,12,10,59,48,meio
+2003,38,Daejeon Hana Citizen,6,56,38,15,11,12,44,43,meio
+2003,38,Pohang Steelers,7,54,38,14,12,12,46,42,meio
+2003,38,FC Seoul,8,48,38,12,12,14,63,62,meio
+2003,38,Gwangju Sangmu,9,42,38,12,6,20,37,48,meio
+2003,38,Busan IPark,10,41,38,11,8,19,35,62,meio
+2003,38,Daegu FC,11,29,38,5,14,19,29,52,meio
+2003,38,Jeju United,12,16,38,2,10,26,35,68,meio
+2003,39,Seongnam FC,1,86,39,26,8,5,73,36,titulo
+2003,39,Ulsan Hyundai,2,66,39,18,12,9,55,39,meio
+2003,39,Jeonnam Dragons,3,65,39,16,17,6,60,45,meio
+2003,39,Suwon Samsung Bluewings,4,62,39,16,14,9,51,40,meio
+2003,39,Jeonbuk Hyundai Motors,5,61,39,16,13,10,61,50,meio
+2003,39,Daejeon Hana Citizen,6,56,39,15,11,13,45,45,meio
+2003,39,Pohang Steelers,7,54,39,14,12,13,46,43,meio
+2003,39,FC Seoul,8,49,39,12,13,14,64,63,meio
+2003,39,Gwangju Sangmu,9,43,39,12,7,20,37,48,meio
+2003,39,Busan IPark,10,41,39,11,8,20,35,64,meio
+2003,39,Daegu FC,11,32,39,6,14,19,31,52,meio
+2003,39,Jeju United,12,17,39,2,11,26,35,68,meio
+2003,40,Seongnam FC,1,87,40,26,9,5,74,37,titulo
+2003,40,Ulsan Hyundai,2,67,40,18,13,9,55,39,meio
+2003,40,Jeonnam Dragons,3,66,40,16,18,6,60,45,meio
+2003,40,Suwon Samsung Bluewings,4,63,40,16,15,9,51,40,meio
+2003,40,Jeonbuk Hyundai Motors,5,61,40,16,13,11,61,51,meio
+2003,40,Daejeon Hana Citizen,6,59,40,16,11,13,46,45,meio
+2003,40,Pohang Steelers,7,55,40,14,13,13,46,43,meio
+2003,40,FC Seoul,8,50,40,12,14,14,64,63,meio
+2003,40,Gwangju Sangmu,9,43,40,12,7,21,37,50,meio
+2003,40,Busan IPark,10,42,40,11,9,20,35,64,meio
+2003,40,Daegu FC,11,35,40,7,14,19,33,52,meio
+2003,40,Jeju United,12,18,40,2,12,26,36,69,meio
+2003,41,Seongnam FC,1,90,41,27,9,5,78,40,titulo
+2003,41,Jeonnam Dragons,2,69,41,17,18,6,63,45,meio
+2003,41,Ulsan Hyundai,3,67,41,18,13,10,56,42,meio
+2003,41,Jeonbuk Hyundai Motors,4,64,41,17,13,11,64,52,meio
+2003,41,Suwon Samsung Bluewings,5,63,41,16,15,10,52,43,meio
+2003,41,Daejeon Hana Citizen,6,59,41,16,11,14,46,48,meio
+2003,41,Pohang Steelers,7,58,41,15,13,13,49,43,meio
+2003,41,FC Seoul,8,53,41,13,14,14,66,63,meio
+2003,41,Gwangju Sangmu,9,43,41,12,7,22,40,54,meio
+2003,41,Busan IPark,10,42,41,11,9,21,35,67,meio
+2003,41,Daegu FC,11,35,41,7,14,20,33,54,meio
+2003,41,Jeju United,12,21,41,3,12,26,39,70,meio
+2003,42,Seongnam FC,1,91,42,27,10,5,81,43,titulo
+2003,42,Jeonnam Dragons,2,69,42,17,18,7,63,46,meio
+2003,42,Ulsan Hyundai,3,67,42,18,13,11,57,44,meio
+2003,42,Suwon Samsung Bluewings,4,66,42,17,15,10,53,43,meio
+2003,42,Jeonbuk Hyundai Motors,5,65,42,17,14,11,68,56,meio
+2003,42,Daejeon Hana Citizen,6,62,42,17,11,14,47,48,meio
+2003,42,Pohang Steelers,7,61,42,16,13,13,51,44,meio
+2003,42,FC Seoul,8,56,42,14,14,14,67,63,meio
+2003,42,Gwangju Sangmu,9,43,42,12,7,23,40,55,meio
+2003,42,Busan IPark,10,43,42,11,10,21,39,71,meio
+2003,42,Daegu FC,11,36,42,7,15,20,36,57,meio
+2003,42,Jeju United,12,21,42,3,12,27,39,71,meio
+2003,43,Seongnam FC,1,91,43,27,10,6,83,47,titulo
+2003,43,Jeonnam Dragons,2,70,43,17,19,7,64,47,meio
+2003,43,Ulsan Hyundai,3,70,43,19,13,11,58,44,meio
+2003,43,Suwon Samsung Bluewings,4,69,43,18,15,10,57,45,meio
+2003,43,Jeonbuk Hyundai Motors,5,68,43,18,14,11,71,57,meio
+2003,43,Daejeon Hana Citizen,6,62,43,17,11,15,47,49,meio
+2003,43,Pohang Steelers,7,61,43,16,13,14,51,45,meio
+2003,43,FC Seoul,8,56,43,14,14,15,68,66,meio
+2003,43,Gwangju Sangmu,9,46,43,13,7,23,41,55,meio
+2003,43,Busan IPark,10,46,43,12,10,21,40,71,meio
+2003,43,Daegu FC,11,37,43,7,16,20,37,58,meio
+2003,43,Jeju United,12,21,43,3,12,28,39,72,meio
+2003,44,Seongnam FC,1,91,44,27,10,7,85,50,titulo
+2003,44,Ulsan Hyundai,2,73,44,20,13,11,63,44,meio
+2003,44,Suwon Samsung Bluewings,3,72,44,19,15,10,59,46,meio
+2003,44,Jeonnam Dragons,4,71,44,17,20,7,65,48,meio
+2003,44,Jeonbuk Hyundai Motors,5,69,44,18,15,11,72,58,meio
+2003,44,Daejeon Hana Citizen,6,65,44,18,11,15,50,51,meio
+2003,44,Pohang Steelers,7,64,44,17,13,14,53,46,meio
+2003,44,FC Seoul,8,56,44,14,14,16,69,68,meio
+2003,44,Busan IPark,9,49,44,13,10,21,41,71,meio
+2003,44,Gwangju Sangmu,10,46,44,13,7,24,41,60,meio
+2003,44,Daegu FC,11,37,44,7,16,21,38,60,meio
+2003,44,Jeju United,12,21,44,3,12,29,39,73,meio
+2012,1,Gyeongnam FC,1,3,1,1,0,0,3,0,titulo
+2012,1,Jeju United,2,3,1,1,0,0,3,1,meio
+2012,1,Jeonbuk Hyundai Motors,3,3,1,1,0,0,3,2,meio
+2012,1,Gwangju FC,4,3,1,1,0,0,1,0,meio
+2012,1,Suwon Samsung Bluewings,5,3,1,1,0,0,1,0,meio
+2012,1,Ulsan Hyundai,6,3,1,1,0,0,1,0,meio
+2012,1,Daegu FC,7,1,1,0,1,0,1,1,meio
+2012,1,FC Seoul,8,1,1,0,1,0,1,1,meio
+2012,1,Gangwon FC,9,1,1,0,1,0,0,0,meio
+2012,1,Jeonnam Dragons,10,1,1,0,1,0,0,0,meio
+2012,1,Seongnam FC,11,0,1,0,0,1,2,3,meio
+2012,1,Busan IPark,12,0,1,0,0,1,0,1,meio
+2012,1,Pohang Steelers,13,0,1,0,0,1,0,1,meio
+2012,1,Sangju Sangmu,14,0,1,0,0,1,0,1,meio
+2012,1,Incheon United,15,0,1,0,0,1,1,3,rebaixamento
+2012,1,Daejeon Hana Citizen,16,0,1,0,0,1,0,3,rebaixamento
+2012,2,Suwon Samsung Bluewings,1,6,2,2,0,0,3,0,titulo
+2012,2,Jeonbuk Hyundai Motors,2,6,2,2,0,0,4,2,meio
+2012,2,Ulsan Hyundai,3,6,2,2,0,0,3,1,meio
+2012,2,Jeju United,4,4,2,1,1,0,4,2,meio
+2012,2,FC Seoul,5,4,2,1,1,0,3,1,meio
+2012,2,Gangwon FC,6,4,2,1,1,0,2,0,meio
+2012,2,Gwangju FC,7,4,2,1,1,0,2,1,meio
+2012,2,Gyeongnam FC,8,3,2,1,0,1,4,2,meio
+2012,2,Seongnam FC,9,1,2,0,1,1,3,4,meio
+2012,2,Busan IPark,10,1,2,0,1,1,1,2,meio
+2012,2,Pohang Steelers,11,1,2,0,1,1,1,2,meio
+2012,2,Sangju Sangmu,12,1,2,0,1,1,1,2,meio
+2012,2,Daegu FC,13,1,2,0,1,1,1,3,meio
+2012,2,Jeonnam Dragons,14,1,2,0,1,1,0,2,meio
+2012,2,Incheon United,15,0,2,0,0,2,1,5,rebaixamento
+2012,2,Daejeon Hana Citizen,16,0,2,0,0,2,0,4,rebaixamento
+2012,3,Suwon Samsung Bluewings,1,9,3,3,0,0,6,0,titulo
+2012,3,Ulsan Hyundai,2,9,3,3,0,0,6,1,meio
+2012,3,FC Seoul,3,7,3,2,1,0,5,1,meio
+2012,3,Gwangju FC,4,7,3,2,1,0,5,3,meio
+2012,3,Jeonbuk Hyundai Motors,5,7,3,2,1,0,5,3,meio
+2012,3,Jeju United,6,4,3,1,1,1,6,5,meio
+2012,3,Sangju Sangmu,7,4,3,1,1,1,4,4,meio
+2012,3,Daegu FC,8,4,3,1,1,1,2,3,meio
+2012,3,Gangwon FC,9,4,3,1,1,1,2,3,meio
+2012,3,Gyeongnam FC,10,3,3,1,0,2,6,5,meio
+2012,3,Busan IPark,11,2,3,0,2,1,3,4,meio
+2012,3,Pohang Steelers,12,2,3,0,2,1,3,4,meio
+2012,3,Jeonnam Dragons,13,2,3,0,2,1,1,3,meio
+2012,3,Seongnam FC,14,1,3,0,1,2,3,7,meio
+2012,3,Incheon United,15,0,3,0,0,3,1,6,rebaixamento
+2012,3,Daejeon Hana Citizen,16,0,3,0,0,3,0,6,rebaixamento
+2012,4,FC Seoul,1,10,4,3,1,0,7,2,titulo
+2012,4,Gwangju FC,2,10,4,3,1,0,7,4,meio
+2012,4,Suwon Samsung Bluewings,3,9,4,3,0,1,7,2,meio
+2012,4,Ulsan Hyundai,4,9,4,3,0,1,6,2,meio
+2012,4,Jeju United,5,7,4,2,1,1,8,6,meio
+2012,4,Jeonbuk Hyundai Motors,6,7,4,2,1,1,6,5,meio
+2012,4,Daegu FC,7,7,4,2,1,1,3,3,meio
+2012,4,Pohang Steelers,8,5,4,1,2,1,5,5,meio
+2012,4,Jeonnam Dragons,9,5,4,1,2,1,4,4,meio
+2012,4,Sangju Sangmu,10,4,4,1,1,2,5,6,meio
+2012,4,Gangwon FC,11,4,4,1,1,2,3,5,meio
+2012,4,Seongnam FC,12,4,4,1,1,2,5,8,meio
+2012,4,Gyeongnam FC,13,3,4,1,0,3,7,8,meio
+2012,4,Incheon United,14,3,4,1,0,3,3,7,meio
+2012,4,Busan IPark,15,2,4,0,2,2,4,6,rebaixamento
+2012,4,Daejeon Hana Citizen,16,0,4,0,0,4,1,8,rebaixamento
+2012,5,Suwon Samsung Bluewings,1,12,5,4,0,1,9,2,titulo
+2012,5,Gwangju FC,2,11,5,3,2,0,8,5,meio
+2012,5,Jeju United,3,10,5,3,1,1,11,6,meio
+2012,5,Ulsan Hyundai,4,10,5,3,1,1,8,4,meio
+2012,5,FC Seoul,5,10,5,3,1,1,7,4,meio
+2012,5,Daegu FC,6,10,5,3,1,1,6,5,meio
+2012,5,Pohang Steelers,7,8,5,2,2,1,6,5,meio
+2012,5,Jeonbuk Hyundai Motors,8,7,5,2,1,2,8,8,meio
+2012,5,Sangju Sangmu,9,5,5,1,2,2,7,8,meio
+2012,5,Busan IPark,10,5,5,1,2,2,5,6,meio
+2012,5,Jeonnam Dragons,11,5,5,1,2,2,4,5,meio
+2012,5,Gangwon FC,12,5,5,1,2,2,4,6,meio
+2012,5,Gyeongnam FC,13,4,5,1,1,3,7,8,meio
+2012,5,Seongnam FC,14,4,5,1,1,3,5,9,meio
+2012,5,Incheon United,15,4,5,1,1,3,3,7,rebaixamento
+2012,5,Daejeon Hana Citizen,16,0,5,0,0,5,1,11,rebaixamento
+2012,6,Jeju United,1,13,6,4,1,1,13,6,titulo
+2012,6,Suwon Samsung Bluewings,2,13,6,4,1,1,10,3,meio
+2012,6,FC Seoul,3,13,6,4,1,1,9,4,meio
+2012,6,Ulsan Hyundai,4,13,6,4,1,1,9,4,meio
+2012,6,Pohang Steelers,5,11,6,3,2,1,8,5,meio
+2012,6,Gwangju FC,6,11,6,3,2,1,8,6,meio
+2012,6,Jeonbuk Hyundai Motors,7,10,6,3,1,2,10,8,meio
+2012,6,Daegu FC,8,10,6,3,1,2,6,7,meio
+2012,6,Busan IPark,9,8,6,2,2,2,6,6,meio
+2012,6,Gangwon FC,10,8,6,2,2,2,6,7,meio
+2012,6,Jeonnam Dragons,11,6,6,1,3,2,5,6,meio
+2012,6,Sangju Sangmu,12,5,6,1,2,3,7,10,meio
+2012,6,Gyeongnam FC,13,4,6,1,1,4,7,10,meio
+2012,6,Incheon United,14,4,6,1,1,4,4,9,meio
+2012,6,Seongnam FC,15,4,6,1,1,4,5,11,rebaixamento
+2012,6,Daejeon Hana Citizen,16,0,6,0,0,6,1,12,rebaixamento
+2012,7,Suwon Samsung Bluewings,1,16,7,5,1,1,12,3,titulo
+2012,7,Jeju United,2,14,7,4,2,1,13,6,meio
+2012,7,FC Seoul,3,14,7,4,2,1,9,4,meio
+2012,7,Ulsan Hyundai,4,14,7,4,2,1,9,4,meio
+2012,7,Jeonbuk Hyundai Motors,5,13,7,4,1,2,11,8,meio
+2012,7,Gwangju FC,6,12,7,3,3,1,9,7,meio
+2012,7,Pohang Steelers,7,11,7,3,2,2,8,7,meio
+2012,7,Daegu FC,8,10,7,3,1,3,8,10,meio
+2012,7,Busan IPark,9,9,7,2,3,2,6,6,meio
+2012,7,Gangwon FC,10,8,7,2,2,3,6,8,meio
+2012,7,Gyeongnam FC,11,7,7,2,1,4,10,12,meio
+2012,7,Seongnam FC,12,7,7,2,1,4,6,11,meio
+2012,7,Jeonnam Dragons,13,6,7,1,3,3,5,7,meio
+2012,7,Sangju Sangmu,14,5,7,1,2,4,8,12,meio
+2012,7,Incheon United,15,5,7,1,2,4,5,10,rebaixamento
+2012,7,Daejeon Hana Citizen,16,3,7,1,0,6,3,13,rebaixamento
+2012,8,Suwon Samsung Bluewings,1,19,8,6,1,1,13,3,titulo
+2012,8,Jeju United,2,17,8,5,2,1,16,8,meio
+2012,8,FC Seoul,3,15,8,4,3,1,11,6,meio
+2012,8,Ulsan Hyundai,4,15,8,4,3,1,11,6,meio
+2012,8,Jeonbuk Hyundai Motors,5,14,8,4,2,2,11,8,meio
+2012,8,Gwangju FC,6,13,8,3,4,1,11,9,meio
+2012,8,Pohang Steelers,7,11,8,3,2,3,10,10,meio
+2012,8,Gangwon FC,8,11,8,3,2,3,8,8,meio
+2012,8,Busan IPark,9,10,8,2,4,2,6,6,meio
+2012,8,Daegu FC,10,10,8,3,1,4,8,11,meio
+2012,8,Seongnam FC,11,10,8,3,1,4,7,11,meio
+2012,8,Sangju Sangmu,12,8,8,2,2,4,9,12,meio
+2012,8,Jeonnam Dragons,13,7,8,1,4,3,7,9,meio
+2012,8,Gyeongnam FC,14,7,8,2,1,5,10,14,meio
+2012,8,Incheon United,15,5,8,1,2,5,5,11,rebaixamento
+2012,8,Daejeon Hana Citizen,16,3,8,1,0,7,3,14,rebaixamento
+2012,9,Suwon Samsung Bluewings,1,20,9,6,2,1,13,3,titulo
+2012,9,Jeju United,2,18,9,5,3,1,17,9,meio
+2012,9,Ulsan Hyundai,3,18,9,5,3,1,12,6,meio
+2012,9,FC Seoul,4,16,9,4,4,1,12,7,meio
+2012,9,Jeonbuk Hyundai Motors,5,14,9,4,2,3,11,9,meio
+2012,9,Pohang Steelers,6,14,9,4,2,3,11,10,meio
+2012,9,Busan IPark,7,13,9,3,4,2,7,6,meio
+2012,9,Gwangju FC,8,13,9,3,4,2,13,13,meio
+2012,9,Seongnam FC,9,13,9,4,1,4,11,13,meio
+2012,9,Daegu FC,10,13,9,4,1,4,10,12,meio
+2012,9,Gangwon FC,11,11,9,3,2,4,8,9,meio
+2012,9,Jeonnam Dragons,12,10,9,2,4,3,10,10,meio
+2012,9,Gyeongnam FC,13,8,9,2,2,5,10,14,meio
+2012,9,Sangju Sangmu,14,8,9,2,2,5,10,14,meio
+2012,9,Incheon United,15,5,9,1,2,6,5,12,rebaixamento
+2012,9,Daejeon Hana Citizen,16,3,9,1,0,8,4,17,rebaixamento
+2012,10,Suwon Samsung Bluewings,1,23,10,7,2,1,15,4,titulo
+2012,10,Jeju United,2,21,10,6,3,1,20,10,meio
+2012,10,Ulsan Hyundai,3,21,10,6,3,1,14,6,meio
+2012,10,FC Seoul,4,19,10,5,4,1,14,8,meio
+2012,10,Jeonbuk Hyundai Motors,5,17,10,5,2,3,16,11,meio
+2012,10,Busan IPark,6,16,10,4,4,2,9,7,meio
+2012,10,Daegu FC,7,16,10,5,1,4,11,12,meio
+2012,10,Pohang Steelers,8,14,10,4,2,4,11,11,meio
+2012,10,Gwangju FC,9,13,10,3,4,3,15,18,meio
+2012,10,Seongnam FC,10,13,10,4,1,5,12,15,meio
+2012,10,Jeonnam Dragons,11,11,10,2,5,3,10,10,meio
+2012,10,Gangwon FC,12,11,10,3,2,5,9,11,meio
+2012,10,Sangju Sangmu,13,8,10,2,2,6,11,16,meio
+2012,10,Gyeongnam FC,14,8,10,2,2,6,11,17,meio
+2012,10,Incheon United,15,6,10,1,3,6,5,12,rebaixamento
+2012,10,Daejeon Hana Citizen,16,3,10,1,0,9,4,19,rebaixamento
+2012,11,Ulsan Hyundai,1,24,11,7,3,1,15,6,titulo
+2012,11,Suwon Samsung Bluewings,2,23,11,7,2,2,16,6,meio
+2012,11,Jeju United,3,22,11,6,4,1,21,11,meio
+2012,11,FC Seoul,4,22,11,6,4,1,16,9,meio
+2012,11,Busan IPark,5,19,11,5,4,2,10,7,meio
+2012,11,Jeonbuk Hyundai Motors,6,18,11,5,3,3,19,14,meio
+2012,11,Daegu FC,7,17,11,5,2,4,13,14,meio
+2012,11,Pohang Steelers,8,14,11,4,2,5,12,13,meio
+2012,11,Gwangju FC,9,14,11,3,5,3,17,20,meio
+2012,11,Seongnam FC,10,14,11,4,2,5,13,16,meio
+2012,11,Jeonnam Dragons,11,11,11,2,5,4,10,11,meio
+2012,11,Sangju Sangmu,12,11,11,3,2,6,14,16,meio
+2012,11,Gangwon FC,13,11,11,3,2,6,9,14,meio
+2012,11,Gyeongnam FC,14,8,11,2,2,7,11,18,meio
+2012,11,Incheon United,15,7,11,1,4,6,8,15,rebaixamento
+2012,11,Daejeon Hana Citizen,16,6,11,2,0,9,6,20,rebaixamento
+2012,12,Suwon Samsung Bluewings,1,26,12,8,2,2,20,7,titulo
+2012,12,Jeju United,2,25,12,7,4,1,25,13,meio
+2012,12,FC Seoul,3,25,12,7,4,1,17,9,meio
+2012,12,Ulsan Hyundai,4,24,12,7,3,2,16,8,meio
+2012,12,Busan IPark,5,22,12,6,4,2,12,7,meio
+2012,12,Jeonbuk Hyundai Motors,6,21,12,6,3,3,21,15,meio
+2012,12,Seongnam FC,7,17,12,5,2,5,14,16,meio
+2012,12,Daegu FC,8,17,12,5,2,5,13,16,meio
+2012,12,Pohang Steelers,9,15,12,4,3,5,12,13,meio
+2012,12,Jeonnam Dragons,10,14,12,3,5,4,12,12,meio
+2012,12,Gwangju FC,11,14,12,3,5,4,18,24,meio
+2012,12,Sangju Sangmu,12,11,12,3,2,7,15,18,meio
+2012,12,Gangwon FC,13,11,12,3,2,7,11,18,meio
+2012,12,Gyeongnam FC,14,8,12,2,2,8,11,19,meio
+2012,12,Incheon United,15,7,12,1,4,7,8,16,rebaixamento
+2012,12,Daejeon Hana Citizen,16,7,12,2,1,9,6,20,rebaixamento
+2012,13,Suwon Samsung Bluewings,1,29,13,9,2,2,22,8,titulo
+2012,13,FC Seoul,2,28,13,8,4,1,19,10,meio
+2012,13,Jeju United,3,25,13,7,4,2,25,14,meio
+2012,13,Jeonbuk Hyundai Motors,4,24,13,7,3,3,24,15,meio
+2012,13,Ulsan Hyundai,5,24,13,7,3,3,17,10,meio
+2012,13,Busan IPark,6,23,13,6,5,2,12,7,meio
+2012,13,Pohang Steelers,7,18,13,5,3,5,14,14,meio
+2012,13,Daegu FC,8,18,13,5,3,5,14,17,meio
+2012,13,Jeonnam Dragons,9,17,13,4,5,4,13,12,meio
+2012,13,Seongnam FC,10,17,13,5,2,6,14,18,meio
+2012,13,Gwangju FC,11,14,13,3,5,5,19,26,meio
+2012,13,Sangju Sangmu,12,11,13,3,2,8,15,21,meio
+2012,13,Gyeongnam FC,13,11,13,3,2,8,13,19,meio
+2012,13,Gangwon FC,14,11,13,3,2,8,12,20,meio
+2012,13,Incheon United,15,8,13,1,5,7,8,16,rebaixamento
+2012,13,Daejeon Hana Citizen,16,8,13,2,2,9,7,21,rebaixamento
+2012,14,FC Seoul,1,31,14,9,4,1,22,11,titulo
+2012,14,Suwon Samsung Bluewings,2,29,14,9,2,3,22,11,meio
+2012,14,Jeju United,3,28,14,8,4,2,27,15,meio
+2012,14,Jeonbuk Hyundai Motors,4,27,14,8,3,3,27,15,meio
+2012,14,Ulsan Hyundai,5,24,14,7,3,4,18,12,meio
+2012,14,Busan IPark,6,24,14,6,6,2,12,7,meio
+2012,14,Daegu FC,7,19,14,5,4,5,14,17,meio
+2012,14,Jeonnam Dragons,8,18,14,4,6,4,13,12,meio
+2012,14,Pohang Steelers,9,18,14,5,3,6,14,15,meio
+2012,14,Seongnam FC,10,18,14,5,3,6,14,18,meio
+2012,14,Gyeongnam FC,11,14,14,4,2,8,14,19,meio
+2012,14,Gangwon FC,12,14,14,4,2,8,14,21,meio
+2012,14,Gwangju FC,13,14,14,3,5,6,20,28,meio
+2012,14,Sangju Sangmu,14,11,14,3,2,9,16,23,meio
+2012,14,Daejeon Hana Citizen,15,11,14,3,2,9,9,22,rebaixamento
+2012,14,Incheon United,16,8,14,1,5,8,9,19,rebaixamento
+2012,15,FC Seoul,1,34,15,10,4,1,23,11,titulo
+2012,15,Suwon Samsung Bluewings,2,32,15,10,2,3,25,11,meio
+2012,15,Jeonbuk Hyundai Motors,3,30,15,9,3,3,30,16,meio
+2012,15,Jeju United,4,28,15,8,4,3,28,18,meio
+2012,15,Ulsan Hyundai,5,27,15,8,3,4,20,13,meio
+2012,15,Busan IPark,6,24,15,6,6,3,13,9,meio
+2012,15,Daegu FC,7,22,15,6,4,5,17,17,meio
+2012,15,Pohang Steelers,8,19,15,5,4,6,15,16,meio
+2012,15,Jeonnam Dragons,9,18,15,4,6,5,13,15,meio
+2012,15,Seongnam FC,10,18,15,5,3,7,14,19,meio
+2012,15,Gyeongnam FC,11,17,15,5,2,8,15,19,meio
+2012,15,Gwangju FC,12,14,15,3,5,7,20,29,meio
+2012,15,Gangwon FC,13,14,15,4,2,9,14,23,meio
+2012,15,Daejeon Hana Citizen,14,14,15,4,2,9,11,22,meio
+2012,15,Sangju Sangmu,15,11,15,3,2,10,16,26,rebaixamento
+2012,15,Incheon United,16,9,15,1,6,8,10,20,rebaixamento
+2012,16,FC Seoul,1,34,16,10,4,2,23,12,titulo
+2012,16,Jeonbuk Hyundai Motors,2,33,16,10,3,3,35,17,meio
+2012,16,Suwon Samsung Bluewings,3,33,16,10,3,3,26,12,meio
+2012,16,Jeju United,4,29,16,8,5,3,29,19,meio
+2012,16,Ulsan Hyundai,5,27,16,8,3,5,22,16,meio
+2012,16,Busan IPark,6,27,16,7,6,3,14,9,meio
+2012,16,Pohang Steelers,7,22,16,6,4,6,16,16,meio
+2012,16,Daegu FC,8,22,16,6,4,6,18,22,meio
+2012,16,Jeonnam Dragons,9,21,16,5,6,5,14,15,meio
+2012,16,Gyeongnam FC,10,20,16,6,2,8,18,21,meio
+2012,16,Seongnam FC,11,18,16,5,3,8,14,20,meio
+2012,16,Gwangju FC,12,15,16,3,6,7,20,29,meio
+2012,16,Sangju Sangmu,13,14,16,4,2,10,18,27,meio
+2012,16,Gangwon FC,14,14,16,4,2,10,15,25,meio
+2012,16,Daejeon Hana Citizen,15,14,16,4,2,10,11,23,rebaixamento
+2012,16,Incheon United,16,10,16,1,7,8,10,20,rebaixamento
+2012,17,Jeonbuk Hyundai Motors,1,36,17,11,3,3,40,20,titulo
+2012,17,Suwon Samsung Bluewings,2,36,17,11,3,3,30,13,meio
+2012,17,FC Seoul,3,35,17,10,5,2,24,13,meio
+2012,17,Jeju United,4,29,17,8,5,4,29,20,meio
+2012,17,Ulsan Hyundai,5,28,17,8,4,5,23,17,meio
+2012,17,Busan IPark,6,27,17,7,6,4,15,11,meio
+2012,17,Pohang Steelers,7,25,17,7,4,6,17,16,meio
+2012,17,Daegu FC,8,25,17,7,4,6,20,23,meio
+2012,17,Jeonnam Dragons,9,21,17,5,6,6,14,21,meio
+2012,17,Gyeongnam FC,10,20,17,6,2,9,21,26,meio
+2012,17,Gwangju FC,11,18,17,4,6,7,26,29,meio
+2012,17,Seongnam FC,12,18,17,5,3,9,14,23,meio
+2012,17,Daejeon Hana Citizen,13,17,17,5,2,10,14,23,meio
+2012,17,Sangju Sangmu,14,14,17,4,2,11,18,28,meio
+2012,17,Gangwon FC,15,14,17,4,2,11,16,29,rebaixamento
+2012,17,Incheon United,16,13,17,2,7,8,11,20,rebaixamento
+2012,18,Jeonbuk Hyundai Motors,1,39,18,12,3,3,43,20,titulo
+2012,18,Suwon Samsung Bluewings,2,39,18,12,3,3,33,15,meio
+2012,18,FC Seoul,3,38,18,11,5,2,25,13,meio
+2012,18,Jeju United,4,32,18,9,5,4,34,22,meio
+2012,18,Ulsan Hyundai,5,31,18,9,4,5,26,18,meio
+2012,18,Busan IPark,6,27,18,7,6,5,17,16,meio
+2012,18,Daegu FC,7,26,18,7,5,6,22,25,meio
+2012,18,Pohang Steelers,8,25,18,7,4,7,18,19,meio
+2012,18,Gyeongnam FC,9,23,18,7,2,9,24,26,meio
+2012,18,Jeonnam Dragons,10,21,18,5,6,7,16,24,meio
+2012,18,Seongnam FC,11,19,18,5,4,9,14,23,meio
+2012,18,Gwangju FC,12,18,18,4,6,8,26,32,meio
+2012,18,Daejeon Hana Citizen,13,18,18,5,3,10,16,25,meio
+2012,18,Incheon United,14,14,18,2,8,8,11,20,meio
+2012,18,Sangju Sangmu,15,14,18,4,2,12,18,29,rebaixamento
+2012,18,Gangwon FC,16,14,18,4,2,12,16,32,rebaixamento
+2012,19,Jeonbuk Hyundai Motors,1,42,19,13,3,3,45,20,titulo
+2012,19,FC Seoul,2,41,19,12,5,2,28,15,meio
+2012,19,Suwon Samsung Bluewings,3,39,19,12,3,4,33,20,meio
+2012,19,Ulsan Hyundai,4,34,19,10,4,5,27,18,meio
+2012,19,Jeju United,5,32,19,9,5,5,34,24,meio
+2012,19,Busan IPark,6,30,19,8,6,5,20,17,meio
+2012,19,Daegu FC,7,29,19,8,5,6,24,25,meio
+2012,19,Pohang Steelers,8,28,19,8,4,7,23,19,meio
+2012,19,Gyeongnam FC,9,24,19,7,3,9,24,26,meio
+2012,19,Jeonnam Dragons,10,21,19,5,6,8,16,25,meio
+2012,19,Seongnam FC,11,19,19,5,4,10,15,25,meio
+2012,19,Gwangju FC,12,18,19,4,6,9,28,35,meio
+2012,19,Daejeon Hana Citizen,13,18,19,5,3,11,17,28,meio
+2012,19,Gangwon FC,14,17,19,5,2,12,18,33,meio
+2012,19,Incheon United,15,15,19,2,9,8,11,20,rebaixamento
+2012,19,Sangju Sangmu,16,14,19,4,2,13,18,31,rebaixamento
+2012,20,Jeonbuk Hyundai Motors,1,43,20,13,4,3,45,20,titulo
+2012,20,FC Seoul,2,42,20,12,6,2,28,15,meio
+2012,20,Suwon Samsung Bluewings,3,39,20,12,3,5,33,23,meio
+2012,20,Ulsan Hyundai,4,35,20,10,5,5,29,20,meio
+2012,20,Jeju United,5,33,20,9,6,5,36,26,meio
+2012,20,Busan IPark,6,30,20,8,6,6,21,19,meio
+2012,20,Daegu FC,7,30,20,8,6,6,25,26,meio
+2012,20,Pohang Steelers,8,28,20,8,4,8,23,20,meio
+2012,20,Gyeongnam FC,9,27,20,8,3,9,27,26,meio
+2012,20,Jeonnam Dragons,10,22,20,5,7,8,17,26,meio
+2012,20,Seongnam FC,11,20,20,5,5,10,16,26,meio
+2012,20,Gangwon FC,12,20,20,6,2,12,21,33,meio
+2012,20,Gwangju FC,13,19,20,4,7,9,29,36,meio
+2012,20,Incheon United,14,18,20,3,9,8,13,21,meio
+2012,20,Daejeon Hana Citizen,15,18,20,5,3,12,17,31,rebaixamento
+2012,20,Sangju Sangmu,16,17,20,5,2,13,19,31,rebaixamento
+2012,21,Jeonbuk Hyundai Motors,1,46,21,14,4,3,48,20,titulo
+2012,21,FC Seoul,2,42,21,12,6,3,30,18,meio
+2012,21,Suwon Samsung Bluewings,3,39,21,12,3,6,33,26,meio
+2012,21,Ulsan Hyundai,4,38,21,11,5,5,31,21,meio
+2012,21,Jeju United,5,36,21,10,6,5,40,27,meio
+2012,21,Busan IPark,6,33,21,9,6,6,24,21,meio
+2012,21,Pohang Steelers,7,31,21,9,4,8,24,20,meio
+2012,21,Daegu FC,8,31,21,8,7,6,26,27,meio
+2012,21,Gyeongnam FC,9,27,21,8,3,10,27,27,meio
+2012,21,Seongnam FC,10,23,21,6,5,10,18,27,meio
+2012,21,Jeonnam Dragons,11,22,21,5,7,9,19,29,meio
+2012,21,Incheon United,12,21,21,4,9,8,16,23,meio
+2012,21,Gangwon FC,13,20,21,6,2,13,22,35,meio
+2012,21,Gwangju FC,14,19,21,4,7,10,30,38,meio
+2012,21,Sangju Sangmu,15,18,21,5,3,13,20,32,rebaixamento
+2012,21,Daejeon Hana Citizen,16,18,21,5,3,13,18,35,rebaixamento
+2012,22,Jeonbuk Hyundai Motors,1,49,22,15,4,3,50,21,titulo
+2012,22,FC Seoul,2,45,22,13,6,3,36,18,meio
+2012,22,Ulsan Hyundai,3,41,22,12,5,5,33,22,meio
+2012,22,Suwon Samsung Bluewings,4,40,22,12,4,6,33,26,meio
+2012,22,Jeju United,5,39,22,11,6,5,46,27,meio
+2012,22,Pohang Steelers,6,34,22,10,4,8,26,21,meio
+2012,22,Busan IPark,7,33,22,9,6,7,24,27,meio
+2012,22,Daegu FC,8,32,22,8,8,6,26,27,meio
+2012,22,Gyeongnam FC,9,27,22,8,3,11,27,29,meio
+2012,22,Seongnam FC,10,26,22,7,5,10,20,27,meio
+2012,22,Jeonnam Dragons,11,22,22,5,7,10,19,35,meio
+2012,22,Incheon United,12,21,22,4,9,9,17,25,meio
+2012,22,Gangwon FC,13,20,22,6,2,14,23,37,meio
+2012,22,Gwangju FC,14,19,22,4,7,11,31,40,meio
+2012,22,Sangju Sangmu,15,19,22,5,4,13,22,34,rebaixamento
+2012,22,Daejeon Hana Citizen,16,19,22,5,4,13,20,37,rebaixamento
+2012,23,Jeonbuk Hyundai Motors,1,50,23,15,5,3,50,21,titulo
+2012,23,FC Seoul,2,48,23,14,6,3,38,18,meio
+2012,23,Ulsan Hyundai,3,41,23,12,5,6,33,23,meio
+2012,23,Suwon Samsung Bluewings,4,41,23,12,5,6,35,28,meio
+2012,23,Jeju United,5,39,23,11,6,6,47,30,meio
+2012,23,Busan IPark,6,36,23,10,6,7,25,27,meio
+2012,23,Pohang Steelers,7,34,23,10,4,9,27,23,meio
+2012,23,Daegu FC,8,32,23,8,8,7,26,28,meio
+2012,23,Gyeongnam FC,9,30,23,9,3,11,30,30,meio
+2012,23,Seongnam FC,10,27,23,7,6,10,20,27,meio
+2012,23,Incheon United,11,24,23,5,9,9,18,25,meio
+2012,23,Gangwon FC,12,23,23,7,2,14,25,38,meio
+2012,23,Jeonnam Dragons,13,23,23,5,8,10,19,35,meio
+2012,23,Gwangju FC,14,20,23,4,8,11,33,42,meio
+2012,23,Sangju Sangmu,15,20,23,5,5,13,22,34,rebaixamento
+2012,23,Daejeon Hana Citizen,16,19,23,5,4,14,20,39,rebaixamento
+2012,24,Jeonbuk Hyundai Motors,1,53,24,16,5,3,53,23,titulo
+2012,24,FC Seoul,2,49,24,14,7,3,41,21,meio
+2012,24,Suwon Samsung Bluewings,3,44,24,13,5,6,38,29,meio
+2012,24,Ulsan Hyundai,4,42,24,12,6,6,33,23,meio
+2012,24,Jeju United,5,40,24,11,7,6,50,33,meio
+2012,24,Busan IPark,6,37,24,10,7,7,25,27,meio
+2012,24,Pohang Steelers,7,35,24,10,5,9,27,23,meio
+2012,24,Daegu FC,8,32,24,8,8,8,27,30,meio
+2012,24,Gyeongnam FC,9,30,24,9,3,12,30,31,meio
+2012,24,Seongnam FC,10,30,24,8,6,10,22,28,meio
+2012,24,Incheon United,11,24,24,5,9,10,19,28,meio
+2012,24,Gangwon FC,12,24,24,7,3,14,25,38,meio
+2012,24,Sangju Sangmu,13,23,24,6,5,13,23,34,meio
+2012,24,Jeonnam Dragons,14,23,24,5,8,11,21,38,meio
+2012,24,Gwangju FC,15,21,24,4,9,11,33,42,rebaixamento
+2012,24,Daejeon Hana Citizen,16,20,24,5,5,14,20,39,rebaixamento
+2012,25,Jeonbuk Hyundai Motors,1,53,25,16,5,4,53,24,titulo
+2012,25,FC Seoul,2,52,25,15,7,3,44,23,meio
+2012,25,Ulsan Hyundai,3,45,25,13,6,6,36,25,meio
+2012,25,Suwon Samsung Bluewings,4,44,25,13,5,7,40,32,meio
+2012,25,Jeju United,5,40,25,11,7,7,51,35,meio
+2012,25,Busan IPark,6,40,25,11,7,7,27,27,meio
+2012,25,Pohang Steelers,7,38,25,11,5,9,30,24,meio
+2012,25,Gyeongnam FC,8,33,25,10,3,12,34,32,meio
+2012,25,Daegu FC,9,32,25,8,8,9,28,34,meio
+2012,25,Seongnam FC,10,30,25,8,6,11,23,31,meio
+2012,25,Incheon United,11,27,25,6,9,10,20,28,meio
+2012,25,Sangju Sangmu,12,26,25,7,5,13,25,35,meio
+2012,25,Gangwon FC,13,24,25,7,3,15,27,41,meio
+2012,25,Daejeon Hana Citizen,14,23,25,6,5,14,21,39,meio
+2012,25,Jeonnam Dragons,15,23,25,5,8,12,21,39,rebaixamento
+2012,25,Gwangju FC,16,21,25,4,9,12,33,44,rebaixamento
+2012,26,Jeonbuk Hyundai Motors,1,56,26,17,5,4,55,24,titulo
+2012,26,FC Seoul,2,55,26,16,7,3,46,24,meio
+2012,26,Ulsan Hyundai,3,48,26,14,6,6,37,25,meio
+2012,26,Suwon Samsung Bluewings,4,45,26,13,6,7,40,32,meio
+2012,26,Jeju United,5,41,26,11,8,7,52,36,meio
+2012,26,Busan IPark,6,41,26,11,8,7,27,27,meio
+2012,26,Pohang Steelers,7,38,26,11,5,10,30,26,meio
+2012,26,Daegu FC,8,35,26,9,8,9,29,34,meio
+2012,26,Gyeongnam FC,9,33,26,10,3,13,35,34,meio
+2012,26,Incheon United,10,30,26,7,9,10,22,28,meio
+2012,26,Seongnam FC,11,30,26,8,6,12,23,32,meio
+2012,26,Sangju Sangmu,12,26,26,7,5,14,25,36,meio
+2012,26,Gangwon FC,13,25,26,7,4,15,28,42,meio
+2012,26,Gwangju FC,14,24,26,5,9,12,34,44,meio
+2012,26,Jeonnam Dragons,15,23,26,5,8,13,21,40,rebaixamento
+2012,26,Daejeon Hana Citizen,16,23,26,6,5,15,21,41,rebaixamento
+2012,27,FC Seoul,1,58,27,17,7,3,49,26,titulo
+2012,27,Jeonbuk Hyundai Motors,2,57,27,17,6,4,55,24,meio
+2012,27,Ulsan Hyundai,3,49,27,14,7,6,38,26,meio
+2012,27,Suwon Samsung Bluewings,4,48,27,14,6,7,43,33,meio
+2012,27,Busan IPark,5,42,27,11,9,7,27,27,meio
+2012,27,Jeju United,6,41,27,11,8,8,52,38,meio
+2012,27,Pohang Steelers,7,41,27,12,5,10,34,29,meio
+2012,27,Daegu FC,8,36,27,9,9,9,30,35,meio
+2012,27,Gyeongnam FC,9,34,27,10,4,13,36,35,meio
+2012,27,Incheon United,10,33,27,8,9,10,24,28,meio
+2012,27,Seongnam FC,11,30,27,8,6,13,25,35,meio
+2012,27,Gwangju FC,12,27,27,6,9,12,36,44,meio
+2012,27,Sangju Sangmu,13,26,27,7,5,15,26,39,meio
+2012,27,Gangwon FC,14,25,27,7,4,16,28,44,meio
+2012,27,Daejeon Hana Citizen,15,24,27,6,6,15,22,42,rebaixamento
+2012,27,Jeonnam Dragons,16,23,27,5,8,14,24,44,rebaixamento
+2012,28,Jeonbuk Hyundai Motors,1,58,28,17,7,4,58,27,titulo
+2012,28,FC Seoul,2,58,28,17,7,4,49,28,meio
+2012,28,Suwon Samsung Bluewings,3,51,28,15,6,7,45,33,meio
+2012,28,Ulsan Hyundai,4,49,28,14,7,7,38,27,meio
+2012,28,Busan IPark,5,45,28,12,9,7,29,28,meio
+2012,28,Pohang Steelers,6,44,28,13,5,10,38,31,meio
+2012,28,Jeju United,7,42,28,11,9,8,55,41,meio
+2012,28,Incheon United,8,36,28,9,9,10,25,28,meio
+2012,28,Daegu FC,9,36,28,9,9,10,32,39,meio
+2012,28,Gyeongnam FC,10,34,28,10,4,14,36,36,meio
+2012,28,Seongnam FC,11,33,28,9,6,13,28,35,meio
+2012,28,Gwangju FC,12,27,28,6,9,13,37,46,meio
+2012,28,Daejeon Hana Citizen,13,27,28,7,6,15,24,43,meio
+2012,28,Sangju Sangmu,14,26,28,7,5,16,26,42,meio
+2012,28,Jeonnam Dragons,15,26,28,6,8,14,25,44,rebaixamento
+2012,28,Gangwon FC,16,25,28,7,4,17,29,46,rebaixamento
+2012,29,FC Seoul,1,61,29,18,7,4,52,28,titulo
+2012,29,Jeonbuk Hyundai Motors,2,58,29,17,7,5,59,29,meio
+2012,29,Suwon Samsung Bluewings,3,52,29,15,7,7,47,35,meio
+2012,29,Ulsan Hyundai,4,52,29,15,7,7,42,30,meio
+2012,29,Pohang Steelers,5,47,29,14,5,10,39,31,meio
+2012,29,Busan IPark,6,45,29,12,9,8,29,30,meio
+2012,29,Jeju United,7,42,29,11,9,9,56,43,meio
+2012,29,Incheon United,8,39,29,10,9,10,27,29,meio
+2012,29,Daegu FC,9,39,29,10,9,10,34,39,meio
+2012,29,Gyeongnam FC,10,37,29,11,4,14,38,36,meio
+2012,29,Seongnam FC,11,36,29,10,6,13,30,36,meio
+2012,29,Daejeon Hana Citizen,12,28,29,7,7,15,26,45,meio
+2012,29,Gwangju FC,13,27,29,6,9,14,37,47,meio
+2012,29,Sangju Sangmu,14,26,29,7,5,17,29,46,meio
+2012,29,Jeonnam Dragons,15,26,29,6,8,15,25,47,rebaixamento
+2012,29,Gangwon FC,16,25,29,7,4,18,29,48,rebaixamento
+2012,30,FC Seoul,1,64,30,19,7,4,54,28,titulo
+2012,30,Jeonbuk Hyundai Motors,2,59,30,17,8,5,60,30,meio
+2012,30,Suwon Samsung Bluewings,3,53,30,15,8,7,48,36,meio
+2012,30,Ulsan Hyundai,4,53,30,15,8,7,43,31,meio
+2012,30,Pohang Steelers,5,50,30,15,5,10,40,31,meio
+2012,30,Busan IPark,6,46,30,12,10,8,29,30,meio
+2012,30,Jeju United,7,43,30,11,10,9,56,43,meio
+2012,30,Gyeongnam FC,8,40,30,12,4,14,40,37,meio
+2012,30,Incheon United,9,40,30,10,10,10,27,29,meio
+2012,30,Daegu FC,10,39,30,10,9,11,34,41,meio
+2012,30,Seongnam FC,11,37,30,10,7,13,31,37,meio
+2012,30,Jeonnam Dragons,12,29,30,7,8,15,29,50,meio
+2012,30,Daejeon Hana Citizen,13,28,30,7,7,16,26,46,meio
+2012,30,Gwangju FC,14,27,30,6,9,15,38,49,meio
+2012,30,Sangju Sangmu,15,27,30,7,6,17,29,46,rebaixamento
+2012,30,Gangwon FC,16,25,30,7,4,19,32,52,rebaixamento
+2012,31,FC Seoul,1,67,31,20,7,4,56,28,titulo
+2012,31,Jeonbuk Hyundai Motors,2,62,31,18,8,5,61,30,meio
+2012,31,Ulsan Hyundai,3,56,31,16,8,7,45,32,meio
+2012,31,Suwon Samsung Bluewings,4,53,31,15,8,8,49,38,meio
+2012,31,Pohang Steelers,5,53,31,16,5,10,42,32,meio
+2012,31,Busan IPark,6,46,31,12,10,9,29,32,meio
+2012,31,Jeju United,7,43,31,11,10,10,56,44,meio
+2012,31,Incheon United,8,43,31,11,10,10,29,30,meio
+2012,31,Daegu FC,9,42,31,11,9,11,36,41,meio
+2012,31,Gyeongnam FC,10,40,31,12,4,15,41,39,meio
+2012,31,Seongnam FC,11,37,31,10,7,14,32,39,meio
+2012,31,Daejeon Hana Citizen,12,31,31,8,7,16,28,47,meio
+2012,31,Jeonnam Dragons,13,30,31,7,9,15,30,51,meio
+2012,31,Gwangju FC,14,28,31,6,10,15,39,50,meio
+2012,31,Sangju Sangmu,15,27,31,7,6,18,29,48,rebaixamento
+2012,31,Gangwon FC,16,25,31,7,4,20,33,54,rebaixamento
+2012,32,FC Seoul,1,70,32,21,7,4,59,30,titulo
+2012,32,Jeonbuk Hyundai Motors,2,65,32,19,8,5,63,31,meio
+2012,32,Ulsan Hyundai,3,57,32,16,9,7,47,34,meio
+2012,32,Suwon Samsung Bluewings,4,56,32,16,8,8,51,39,meio
+2012,32,Pohang Steelers,5,53,32,16,5,11,44,35,meio
+2012,32,Busan IPark,6,47,32,12,11,9,31,34,meio
+2012,32,Incheon United,7,44,32,11,11,10,30,31,meio
+2012,32,Jeju United,8,43,32,11,10,11,57,46,meio
+2012,32,Daegu FC,9,43,32,11,10,11,37,42,meio
+2012,32,Gyeongnam FC,10,40,32,12,4,16,42,41,meio
+2012,32,Seongnam FC,11,40,32,11,7,14,33,39,meio
+2012,32,Jeonnam Dragons,12,33,32,8,9,15,32,51,meio
+2012,32,Daejeon Hana Citizen,13,32,32,8,8,16,29,48,meio
+2012,32,Gwangju FC,14,29,32,6,11,15,40,51,meio
+2012,32,Sangju Sangmu,15,27,32,7,6,19,29,50,rebaixamento
+2012,32,Gangwon FC,16,25,32,7,4,21,33,55,rebaixamento
+2012,33,FC Seoul,1,73,33,22,7,4,61,31,titulo
+2012,33,Jeonbuk Hyundai Motors,2,68,33,20,8,5,66,32,meio
+2012,33,Ulsan Hyundai,3,57,33,16,9,8,48,36,meio
+2012,33,Suwon Samsung Bluewings,4,56,33,16,8,9,52,42,meio
+2012,33,Pohang Steelers,5,53,33,16,5,12,45,37,meio
+2012,33,Incheon United,6,47,33,12,11,10,32,31,meio
+2012,33,Busan IPark,7,47,33,12,11,10,31,35,meio
+2012,33,Jeju United,8,46,33,12,10,11,59,47,meio
+2012,33,Daegu FC,9,46,33,12,10,11,38,42,meio
+2012,33,Gyeongnam FC,10,43,33,13,4,16,43,41,meio
+2012,33,Seongnam FC,11,40,33,11,7,15,33,40,meio
+2012,33,Daejeon Hana Citizen,12,35,33,9,8,16,30,48,meio
+2012,33,Jeonnam Dragons,13,33,33,8,9,16,32,52,meio
+2012,33,Gwangju FC,14,29,33,6,11,16,40,52,meio
+2012,33,Gangwon FC,15,28,33,8,4,21,34,55,rebaixamento
+2012,33,Sangju Sangmu,16,27,33,7,6,20,29,52,rebaixamento
+2012,34,FC Seoul,1,73,34,22,7,5,61,32,titulo
+2012,34,Jeonbuk Hyundai Motors,2,69,34,20,9,5,68,34,meio
+2012,34,Suwon Samsung Bluewings,3,59,34,17,8,9,53,42,meio
+2012,34,Ulsan Hyundai,4,57,34,16,9,9,49,39,meio
+2012,34,Pohang Steelers,5,56,34,17,5,12,48,38,meio
+2012,34,Incheon United,6,50,34,13,11,10,34,32,meio
+2012,34,Busan IPark,7,48,34,12,12,10,33,37,meio
+2012,34,Jeju United,8,47,34,12,11,11,59,47,meio
+2012,34,Daegu FC,9,46,34,12,10,12,39,44,meio
+2012,34,Gyeongnam FC,10,44,34,13,5,16,43,41,meio
+2012,34,Seongnam FC,11,43,34,12,7,15,35,40,meio
+2012,34,Daejeon Hana Citizen,12,36,34,9,9,16,31,49,meio
+2012,34,Jeonnam Dragons,13,34,34,8,10,16,32,52,meio
+2012,34,Gwangju FC,14,30,34,6,12,16,41,53,meio
+2012,34,Gangwon FC,15,29,34,8,5,21,34,55,rebaixamento
+2012,34,Sangju Sangmu,16,27,34,7,6,21,29,54,rebaixamento
+2012,35,FC Seoul,1,76,35,23,7,5,62,32,titulo
+2012,35,Jeonbuk Hyundai Motors,2,69,35,20,9,6,68,37,meio
+2012,35,Suwon Samsung Bluewings,3,62,35,18,8,9,54,42,meio
+2012,35,Pohang Steelers,4,59,35,18,5,12,51,38,meio
+2012,35,Ulsan Hyundai,5,58,35,16,10,9,49,39,meio
+2012,35,Incheon United,6,51,35,13,12,10,34,32,meio
+2012,35,Jeju United,7,48,35,12,12,11,59,47,meio
+2012,35,Busan IPark,8,48,35,12,12,11,33,38,meio
+2012,35,Daegu FC,9,47,35,12,11,12,41,46,meio
+2012,35,Gyeongnam FC,10,44,35,13,5,17,43,42,meio
+2012,35,Seongnam FC,11,44,35,12,8,15,35,40,meio
+2012,35,Daejeon Hana Citizen,12,39,35,10,9,16,36,52,meio
+2012,35,Jeonnam Dragons,13,35,35,8,11,16,34,54,meio
+2012,35,Gwangju FC,14,33,35,7,12,16,43,53,meio
+2012,35,Gangwon FC,15,29,35,8,5,22,37,60,rebaixamento
+2012,35,Sangju Sangmu,16,27,35,7,6,22,29,56,rebaixamento
+2012,36,FC Seoul,1,79,36,24,7,5,64,33,titulo
+2012,36,Jeonbuk Hyundai Motors,2,72,36,21,9,6,71,38,meio
+2012,36,Suwon Samsung Bluewings,3,65,36,19,8,9,56,43,meio
+2012,36,Pohang Steelers,4,59,36,18,5,13,51,40,meio
+2012,36,Ulsan Hyundai,5,58,36,16,10,10,50,42,meio
+2012,36,Incheon United,6,52,36,13,13,10,34,32,meio
+2012,36,Busan IPark,7,51,36,13,12,11,35,38,meio
+2012,36,Jeju United,8,48,36,12,12,12,60,49,meio
+2012,36,Seongnam FC,9,47,36,13,8,15,38,42,meio
+2012,36,Daegu FC,10,47,36,12,11,13,41,49,meio
+2012,36,Gyeongnam FC,11,44,36,13,5,18,44,44,meio
+2012,36,Daejeon Hana Citizen,12,42,36,11,9,16,38,52,meio
+2012,36,Jeonnam Dragons,13,36,36,8,12,16,34,54,meio
+2012,36,Gwangju FC,14,33,36,7,12,17,45,56,meio
+2012,36,Gangwon FC,15,32,36,9,5,22,40,60,rebaixamento
+2012,36,Sangju Sangmu,16,27,36,7,6,23,29,58,rebaixamento
+2012,37,FC Seoul,1,80,37,24,8,5,65,34,titulo
+2012,37,Jeonbuk Hyundai Motors,2,73,37,21,10,6,72,39,meio
+2012,37,Suwon Samsung Bluewings,3,66,37,19,9,9,56,43,meio
+2012,37,Pohang Steelers,4,62,37,19,5,13,55,40,meio
+2012,37,Ulsan Hyundai,5,59,37,16,11,10,50,42,meio
+2012,37,Incheon United,6,55,37,14,13,10,37,34,meio
+2012,37,Jeju United,7,51,37,13,12,12,62,50,meio
+2012,37,Busan IPark,8,51,37,13,12,12,36,40,meio
+2012,37,Daegu FC,9,50,37,13,11,13,45,50,meio
+2012,37,Seongnam FC,10,48,37,13,9,15,40,44,meio
+2012,37,Gyeongnam FC,11,44,37,13,5,19,44,48,meio
+2012,37,Daejeon Hana Citizen,12,42,37,11,9,17,39,56,meio
+2012,37,Jeonnam Dragons,13,37,37,8,13,16,36,56,meio
+2012,37,Gangwon FC,14,35,37,10,5,22,42,60,meio
+2012,37,Gwangju FC,15,33,37,7,12,18,47,59,rebaixamento
+2012,37,Sangju Sangmu,16,27,37,7,6,24,29,60,rebaixamento
+2012,38,FC Seoul,1,81,38,24,9,5,66,35,titulo
+2012,38,Jeonbuk Hyundai Motors,2,76,38,22,10,6,75,39,meio
+2012,38,Suwon Samsung Bluewings,3,67,38,19,10,9,57,44,meio
+2012,38,Pohang Steelers,4,65,38,20,5,13,56,40,meio
+2012,38,Ulsan Hyundai,5,59,38,16,11,11,50,43,meio
+2012,38,Incheon United,6,58,38,15,13,10,39,35,meio
+2012,38,Jeju United,7,54,38,14,12,12,64,50,meio
+2012,38,Busan IPark,8,51,38,13,12,13,36,43,meio
+2012,38,Daegu FC,9,50,38,13,11,14,45,51,meio
+2012,38,Seongnam FC,10,48,38,13,9,16,41,46,meio
+2012,38,Gyeongnam FC,11,44,38,13,5,20,44,50,meio
+2012,38,Daejeon Hana Citizen,12,42,38,11,9,18,40,61,meio
+2012,38,Jeonnam Dragons,13,40,38,9,13,16,37,56,meio
+2012,38,Gangwon FC,14,38,38,11,5,22,47,61,meio
+2012,38,Gwangju FC,15,36,38,8,12,18,49,59,rebaixamento
+2012,38,Sangju Sangmu,16,27,38,7,6,25,29,62,rebaixamento
+2012,39,FC Seoul,1,84,39,25,9,5,69,36,titulo
+2012,39,Jeonbuk Hyundai Motors,2,77,39,22,11,6,76,40,meio
+2012,39,Suwon Samsung Bluewings,3,68,39,19,11,9,58,45,meio
+2012,39,Pohang Steelers,4,66,39,20,6,13,57,41,meio
+2012,39,Ulsan Hyundai,5,59,39,16,11,12,51,46,meio
+2012,39,Incheon United,6,59,39,15,14,10,39,35,meio
+2012,39,Jeju United,7,55,39,14,13,12,65,51,meio
+2012,39,Daegu FC,8,53,39,14,11,14,47,51,meio
+2012,39,Busan IPark,9,52,39,13,13,13,36,43,meio
+2012,39,Seongnam FC,10,49,39,13,10,16,42,47,meio
+2012,39,Gyeongnam FC,11,45,39,13,6,20,44,50,meio
+2012,39,Daejeon Hana Citizen,12,43,39,11,10,18,41,62,meio
+2012,39,Jeonnam Dragons,13,41,39,9,14,16,37,56,meio
+2012,39,Gangwon FC,14,39,39,11,6,22,48,62,meio
+2012,39,Gwangju FC,15,37,39,8,13,18,50,60,rebaixamento
+2012,39,Sangju Sangmu,16,27,39,7,6,26,29,64,rebaixamento
+2012,40,FC Seoul,1,87,40,26,9,5,72,36,titulo
+2012,40,Jeonbuk Hyundai Motors,2,77,40,22,11,7,78,43,meio
+2012,40,Pohang Steelers,3,69,40,21,6,13,60,43,meio
+2012,40,Suwon Samsung Bluewings,4,69,40,19,12,9,58,45,meio
+2012,40,Incheon United,5,62,40,16,14,10,40,35,meio
+2012,40,Ulsan Hyundai,6,60,40,16,12,12,51,46,meio
+2012,40,Jeju United,7,58,40,15,13,12,67,52,meio
+2012,40,Daegu FC,8,54,40,14,12,14,49,53,meio
+2012,40,Busan IPark,9,52,40,13,13,14,37,45,meio
+2012,40,Seongnam FC,10,49,40,13,10,17,45,51,meio
+2012,40,Gyeongnam FC,11,45,40,13,6,21,44,53,meio
+2012,40,Jeonnam Dragons,12,44,40,10,14,16,39,56,meio
+2012,40,Daejeon Hana Citizen,13,43,40,11,10,19,41,63,meio
+2012,40,Gwangju FC,14,40,40,9,13,18,54,63,meio
+2012,40,Gangwon FC,15,40,40,11,7,22,50,64,rebaixamento
+2012,40,Sangju Sangmu,16,27,40,7,6,27,29,66,rebaixamento
+2012,41,FC Seoul,1,90,41,27,9,5,73,36,titulo
+2012,41,Jeonbuk Hyundai Motors,2,78,41,22,12,7,81,46,meio
+2012,41,Pohang Steelers,3,70,41,21,7,13,61,44,meio
+2012,41,Suwon Samsung Bluewings,4,70,41,19,13,9,58,45,meio
+2012,41,Incheon United,5,63,41,16,15,10,41,36,meio
+2012,41,Ulsan Hyundai,6,61,41,16,13,12,54,49,meio
+2012,41,Jeju United,7,58,41,15,13,13,67,53,meio
+2012,41,Daegu FC,8,57,41,15,12,14,51,53,meio
+2012,41,Busan IPark,9,53,41,13,14,14,38,46,meio
+2012,41,Seongnam FC,10,49,41,13,10,18,45,53,meio
+2012,41,Jeonnam Dragons,11,47,41,11,14,16,42,58,meio
+2012,41,Gyeongnam FC,12,46,41,13,7,21,44,53,meio
+2012,41,Daejeon Hana Citizen,13,46,41,12,10,19,43,63,meio
+2012,41,Gwangju FC,14,41,41,9,14,18,55,64,meio
+2012,41,Gangwon FC,15,40,41,11,7,23,52,67,rebaixamento
+2012,41,Sangju Sangmu,16,27,41,7,6,28,29,68,rebaixamento
+2012,42,FC Seoul,1,93,42,28,9,5,74,36,titulo
+2012,42,Jeonbuk Hyundai Motors,2,78,42,22,12,8,81,47,meio
+2012,42,Suwon Samsung Bluewings,3,73,42,20,13,9,60,46,meio
+2012,42,Pohang Steelers,4,71,42,21,8,13,64,47,meio
+2012,42,Incheon United,5,64,42,16,16,10,43,38,meio
+2012,42,Ulsan Hyundai,6,62,42,16,14,12,56,51,meio
+2012,42,Jeju United,7,59,42,15,14,13,69,55,meio
+2012,42,Daegu FC,8,58,42,15,13,14,53,55,meio
+2012,42,Busan IPark,9,53,42,13,14,15,39,48,meio
+2012,42,Jeonnam Dragons,10,50,42,12,14,16,44,58,meio
+2012,42,Seongnam FC,11,49,42,13,10,19,45,55,meio
+2012,42,Gyeongnam FC,12,47,42,13,8,21,47,56,meio
+2012,42,Daejeon Hana Citizen,13,47,42,12,11,19,44,64,meio
+2012,42,Gangwon FC,14,43,42,12,7,23,54,67,meio
+2012,42,Gwangju FC,15,42,42,9,15,18,56,65,rebaixamento
+2012,42,Sangju Sangmu,16,27,42,7,6,29,29,70,rebaixamento
+2012,43,FC Seoul,1,93,43,28,9,6,74,41,titulo
+2012,43,Jeonbuk Hyundai Motors,2,78,43,22,12,9,82,49,meio
+2012,43,Pohang Steelers,3,74,43,22,8,13,69,47,meio
+2012,43,Suwon Samsung Bluewings,4,73,43,20,13,10,61,48,meio
+2012,43,Incheon United,5,67,43,17,16,10,45,38,meio
+2012,43,Ulsan Hyundai,6,65,43,17,14,12,57,51,meio
+2012,43,Jeju United,7,62,43,16,14,13,71,56,meio
+2012,43,Daegu FC,8,61,43,16,13,14,55,55,meio
+2012,43,Busan IPark,9,53,43,13,14,16,39,49,meio
+2012,43,Jeonnam Dragons,10,53,43,13,14,16,47,59,meio
+2012,43,Gyeongnam FC,11,50,43,14,8,21,49,57,meio
+2012,43,Seongnam FC,12,49,43,13,10,20,45,56,meio
+2012,43,Daejeon Hana Citizen,13,47,43,12,11,20,45,67,meio
+2012,43,Gangwon FC,14,46,43,13,7,23,55,67,meio
+2012,43,Gwangju FC,15,42,43,9,15,19,56,67,rebaixamento
+2012,43,Sangju Sangmu,16,27,43,7,6,30,29,72,rebaixamento
+2012,44,FC Seoul,1,96,44,29,9,6,76,42,titulo
+2012,44,Jeonbuk Hyundai Motors,2,79,44,22,13,9,82,49,meio
+2012,44,Pohang Steelers,3,77,44,23,8,13,72,47,meio
+2012,44,Suwon Samsung Bluewings,4,73,44,20,13,11,61,51,meio
+2012,44,Ulsan Hyundai,5,68,44,18,14,12,60,52,meio
+2012,44,Incheon United,6,67,44,17,16,11,46,40,meio
+2012,44,Jeju United,7,63,44,16,15,13,71,56,meio
+2012,44,Daegu FC,8,61,44,16,13,15,55,56,meio
+2012,44,Busan IPark,9,53,44,13,14,17,40,51,meio
+2012,44,Jeonnam Dragons,10,53,44,13,14,17,47,60,meio
+2012,44,Seongnam FC,11,52,44,14,10,20,47,56,meio
+2012,44,Gyeongnam FC,12,50,44,14,8,22,50,60,meio
+2012,44,Daejeon Hana Citizen,13,50,44,13,11,20,46,67,meio
+2012,44,Gangwon FC,14,49,44,14,7,23,57,68,meio
+2012,44,Gwangju FC,15,45,44,10,15,19,57,67,rebaixamento
+2012,44,Sangju Sangmu,16,27,44,7,6,31,29,74,rebaixamento
 2013,1,Jeonbuk Hyundai Motors,1,3,1,1,0,0,3,1,titulo
 2013,1,Suwon Samsung Bluewings,2,3,1,1,0,0,2,1,meio
 2013,1,Ulsan Hyundai,3,3,1,1,0,0,2,1,meio

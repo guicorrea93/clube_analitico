@@ -13,7 +13,10 @@
   da liga); antes, a soma dos jogos com o campeão e o vice da decisão em cima.
 - Casos especiais com prova em explicacoes.py: W.O. (1987 e 2012), gols que faltam no boletim (1990; e, desde 24/12/2026,
   23 jogos de 1984 a 2002 pela Wikipédia em coreano, "NNNN년 K리그의 경기 결과", e 1 de 2026 pelo site oficial), empate
-  nos pênaltis decidido no sorteio (1998), o porquê das diferenças de artilheiro (ARTILHEIRO).
+  nos pênaltis decidido no sorteio (1998), o porquê das diferenças de artilheiro (ARTILHEIRO). Esses gols têm a fonte de
+  onde vieram (explicacoes.FONTE_GOL), não a do portal.
+- Rodada: de 2013 em diante a do site oficial; de 1984 a 2012 a do calendário da Wikipédia em coreano, com o jogo adiado
+  na rodada original (D-252, rodadas_wiki_ko.py); onde ela não tem o jogo (e em 1983), a ordem do jogo de cada clube na fase.
 - Estrangeiros de antes de 2013 sem nome em inglês: o artigo ligado na Wikipédia em coreano (nomes_wiki_ko.py), se não
   o hangul romanizado.
 - Conferência: as tabelas da RSSSF (temporada regular, 1983-2009 na skorhist.html; 2010 em diante nas páginas de cada
@@ -37,11 +40,12 @@ sys.path.insert(0, str(AQUI))
 import ler_oficial  # noqa: E402
 import ler_portal  # noqa: E402
 import ler_rsssf  # noqa: E402
+import rodadas_wiki_ko  # noqa: E402
 from campeoes_wiki import artilheiros, podio  # noqa: E402
 from clubes_kor import CLUBES, clube  # noqa: E402
 from competicoes import eh_primeira  # noqa: E402
 from edicoes import ANOS, FASES, nome_oficial, pontos  # noqa: E402
-from explicacoes import AWD, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
+from explicacoes import AWD, FONTE_GOL, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
 from nomes_kor import NOME_POR_CODIGO, _palavra, nome as nome_jog, romanizar  # noqa: E402
 from nomes_wiki_ko import nome_wiki_ko  # noqa: E402
 
@@ -132,7 +136,8 @@ def ler_jogo(ano: int, j: dict) -> dict:
     if chave in GOL_FALTANDO:
         for lado, h, meio, mi, acr, tipo in GOL_FALTANDO[chave][0]:
             b["gols"].append({"lado": lado, "jogador": h, "numero": None, "minuto": ler_portal.BASE_MIN[meio] + mi + (acr or 0),
-                              "acrescimo": acr, "meio": meio, "tipo": tipo, "obs": "", "player_id": None})
+                              "acrescimo": acr, "meio": meio, "tipo": tipo, "obs": "", "player_id": None,
+                              "fonte": FONTE_GOL.get(chave)})
         b["gols"].sort(key=lambda g: (g["meio"], g["minuto"] or 0))
     em =sum(1 for g in b["gols"] if g["lado"] == "m")
     ev = sum(1 for g in b["gols"] if g["lado"] == "v")
@@ -310,7 +315,7 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
         for g in b["gols"]:
             mi, ac = minuto(g["minuto"], g["meio"], g["acrescimo"])
             gols.append({"clube": lados[g["lado"]], "jogador": exibir(g["lado"], g["jogador"], g.get("player_id")),
-                         "minuto": mi, "acrescimo": ac, "tipo": g["tipo"]})
+                         "minuto": mi, "acrescimo": ac, "tipo": g["tipo"], "fonte": g.get("fonte")})
         gols_boletim = gols
         if chave in AWD:
             gols = []
@@ -389,6 +394,9 @@ def montar(ano, jogos, difs_placar, gols_dif, conf, cart_staff) -> dict:
     mm_f = [f for f in dict.fromkeys(j["fase"] for j in jogos) if f not in liga_f]
     if ano < 2013:
         rodadas_por_ordem([j for j in jogos if j["fase"] in liga_f or j["fase"] == "Grupos finais"])
+        rodada_ko = rodadas_wiki_ko.aplicar(ano, jogos)   # 1984-2012: a rodada da Wikipédia em coreano (D-252)
+    else:
+        rodada_ko = None
     liga = [j for j in jogos if j["fase"] in liga_f or j["fase"] == "Grupos finais"]
     t = tabela(ano, liga)
     regular = [j for j in jogos if j["fase"] in liga_f and not j["grupo_split"]]
@@ -491,7 +499,7 @@ def montar(ano, jogos, difs_placar, gols_dif, conf, cart_staff) -> dict:
     return {"jogos": jogos, "clf": clf, "tab": t, "fases": fases_pac, "campeao": campeao, "vice": vice, "art": art, "por_jog": por_jog,
             "difs_placar": difs_placar, "gols_dif": gols_dif, "conf": conf, "cart_staff": cart_staff, "obs": obs,
             "classificacao": fonte_clf, "num_clubes": len(t), "grupos": grupos, "regular": regular, "difs_oficial": difs_of,
-            "ajuste": ajuste}
+            "ajuste": ajuste, "rodada_ko": rodada_ko}
 
 
 def confrontos(lst: list[dict]) -> dict[tuple, list[dict]]:
@@ -720,7 +728,7 @@ def main() -> None:
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0)
             for g in j["gols"]:
                 go_l.append({"partida_id": pid, "clube": g["clube"], "jogador": g["jogador"], "minuto": g["minuto"],
-                             "acrescimo": g["acrescimo"], "tipo": g["tipo"], "fonte": FONTE})
+                             "acrescimo": g["acrescimo"], "tipo": g["tipo"], "fonte": g.get("fonte") or FONTE})
                 autores += 1
             for c in j["cartoes"]:
                 ca_l.append({"partida_id": pid, "clube": c["clube"], "jogador": c["jogador"], "minuto": c["minuto"],
@@ -796,6 +804,11 @@ def main() -> None:
         print(a, r["campeao"], "| tabela ok", r["tab_ok"], "difs", r["tab_difs"][:3], "| placar", r["difs_placar"][:2],
               "| rsssf", r["conf"]["RSSSF"][0], r["conf"]["RSSSF"][1][:2], "| ogol", r["conf"]["ogol"][0], r["conf"]["ogol"][1][:2],
               "| art", r.get("art_dif", ""))
+    for a, r, *_ in rel:
+        if r["rodada_ko"] and r["rodada_ko"][0]:
+            print(a, "rodada pela Wikipédia em coreano:", dict(r["rodada_ko"][0]))
+            for n in r["rodada_ko"][1]:
+                print("    " + n)
 
 
 def gols_texto(j: dict) -> str:

@@ -28,8 +28,8 @@ conferência do placar e nome dos jogadores em inglês) e a classificação fina
 1983 a 2009, em `data/coleta/kor-1/rsssf/`: conferência dos placares e das tabelas); Wikipédia em inglês (lista de campeões e
 lista de artilheiros, "K League Top Scorer Award", em `data/coleta/kor-1/wikipedia/`) e em coreano (tabela e resultados de
 cada ano, consultada nas divergências; desde 24/12/2026 as páginas "NNNN년 K리그의 경기 결과" de 1983 a 2012, em
-`data/cache/wikipedia-ko-kor-1/`, dão os autores que faltavam no boletim em 23 jogos, a conferência dos placares de 1997 e o
-nome dos estrangeiros pelo artigo ligado: `coleta/kor-1/nomes_wiki_ko.py`, saída em
+`data/cache/wikipedia-ko-kor-1/`, dão os autores que faltavam no boletim em 23 jogos, a conferência dos placares de 1997, a
+rodada de 1984 a 2012 (desde 26/12/2026) e o nome dos estrangeiros pelo artigo ligado: `coleta/kor-1/nomes_wiki_ko.py`, saída em
 `data/coleta/kor-1/wikipedia/estrangeiros_ko.json`); ogol (calendário de 2008 a 2025, para os escudos e a conferência:
 `data/coleta/kor-1/ogol/` e `data/cache/ogol-kor-1/`).
 
@@ -49,7 +49,9 @@ pênaltis); 3/1/0 em 1994-1997 e de 2001 em diante; em 1998-1999, prorrogação 
 2 na prorrogação, 1 nos pênaltis); em 2000, 3 no tempo normal ou na prorrogação e 1 nos pênaltis. Fases: dois turnos em
 1984, 1986, 1995, 1996 e 2004-2006; decisão do título entre os campeões dos turnos (1984, 1986, 1995, 1996) ou playoff
 (1998-2000, 2004-2011); de 2012 em diante a liga se divide em grupo do título (A) e grupo de baixo (B) nas últimas rodadas,
-com os pontos acumulados (fase única "Liga", como no Escocês; a observação do jogo diz o grupo). Classificação final: de
+com os pontos acumulados (fase única "Liga", como no Escocês; a observação do jogo diz o grupo). Rodada: de 2013 em diante
+a do site oficial; de 1984 a 2012 a do calendário da Wikipédia em coreano (decisão D-252, 26/12/2026: o jogo adiado fica na
+rodada original; `coleta/kor-1/rodadas_wiki_ko.py`); em 1983, a ordem do jogo de cada clube na fase. Classificação final: de
 2013 em diante, a oficial da K League; antes, a soma dos jogos, com o campeão e o vice da decisão em 1º e 2º, depois os
 eliminados do playoff pela fase em que caíram e o resto pela tabela (os números de jogos, vitórias, gols e pontos são só da
 liga, sem playoff nem final, como a tabela da RSSSF). Rebaixado: de 2012 em diante, o clube que não está na edição
@@ -74,7 +76,8 @@ League contra a soma dos jogos; campeão e vice com a Wikipédia. Nas divergênc
 **Edições com jogos incompletos:** nenhuma: todos os jogos da 1ª divisão estão no portal. {n_sem} jogos ficaram sem os autores
 dos gols (o boletim não fecha com o placar; lista em cada edição). Os 24 jogos em que o boletim tinha um autor a
 menos (1984-2002 e um de 2026) foram completados em 24/12/2026 pela Wikipédia em coreano e pelo site oficial, com a
-RSSSF confirmando onde ela tem os autores (prova de cada um em `coleta/kor-1/explicacoes.py`, GOL_FALTANDO).
+RSSSF confirmando onde ela tem os autores (prova de cada um em `coleta/kor-1/explicacoes.py`, GOL_FALTANDO); no `gols.csv`
+esses gols têm a fonte de onde vieram ("Wikipédia ko (NNNN년 K리그의 경기 결과)" e "site oficial da K League").
 
 **Resumo:** {n_j} jogos, {n_g} gols com autor, {n_c} cartões.
 """
