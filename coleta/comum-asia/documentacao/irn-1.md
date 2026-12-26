@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 6756 (6755 com placar); **gols:** 14960; **gols com autor:** 13465 (90%); **cartões:** 0.
 - **Clubes:** 108; **artilheiros:** 21 edições com artilheiro (23 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
-- **No banco:** sim; **último commit do pacote:** 2792ee37.
+- **No banco:** sim; **último commit do pacote:** 435fed5b.
 - **Observação da competição:** Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)
 
 ## 2. Edições, fontes e regras
@@ -348,7 +348,8 @@ sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
 
-- RC5-213 (baixa) C data (leitor da RSSSF: '[date?]') — 2004/05: RSSSF iran05, Round 22: o jogo vem depois de '[date?]' ('[May 15] Perspolis 1-2 Sepahan / [date?] Pegah 1-1 Saba'): o leitor ignorou o '[date?]' e herdou o 15/05 do cabeçalho anterior; o transfermarkt que a coleta já tem
+- RC5-321 (baixa) C ids dos jogos (sem aviso) — 1992/93: a Wikipédia en (1992–93 Azadegan League) confirma os jogos (semifinal 1-0 e 1-1, final 1-1 e 5-3 p), mas o recado não avisa que o id da final mudou, e o parecer de 26/12 diz 'nenhum id mudou de jogo' | SUGESTÃO: avisar o
+- RC5-326 (baixa) D autores (mesmo jogador com 2 nomes; lixo no nome) — 2012/13 a 2025/26; 1999/00; 2016/17: somados, os nomes dão o que a Wikipédia en diz (Ghazi 12 em 2016/17, Azadi 8 em 2023/24): os gols estão certos, mas o jogador fica partido; os 3 '[pen]' são pênaltis | SUGESTÃO: um nome só por jogador quando a ficha do t
 
 ## 10. Arquivos e comandos
 

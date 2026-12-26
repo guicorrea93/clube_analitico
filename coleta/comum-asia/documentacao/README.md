@@ -7,16 +7,16 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Campeonato Japonês | 61 (1965–2026) | 0 | 12390 | 28086 | 31790 | 41 | 58 / 3 | sim | 5e73b311 | 0 | [jpn-1](jpn-1.md) |
-| Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18659 | 25492 | 26 | 38 / 6 | sim | 92a877e9 | 0 | [kor-1](kor-1.md) |
-| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 15474 | 4801 | 43 | 38 / 5 | sim | a7661e6c | 0 | [ksa-1](ksa-1.md) |
-| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 11693 | 5209 | 23 | 31 / 0 | sim | c7c6d438 | 0 | [uae-1](uae-1.md) |
-| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6756 | 13465 | 0 | 108 | 24 / 4 | sim | 2792ee37 | 1 | [irn-1](irn-1.md) |
-| Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 8732 | 0 | 20 | 27 / 1 | sim | 084313d3 | 0 | [qat-1](qat-1.md) |
-| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5867 | 10334 | 0 | 54 | 25 / 0 | sim | 442788e3 | 2 | [tha-1](tha-1.md) |
-| Campeonato Malaio | 44 (1982–2025/26) | 10 | 4427 | 6741 | 0 | 42 | 31 / 0 | sim | 68f1a4f5 | 3 | [mas-1](mas-1.md) |
-| Campeonato Australiano | 49 (1977–2025/26) | 1 | 8384 | 19001 | 11503 | 55 | 46 / 1 | sim | ad8f8620 | 6 | [aus-1](aus-1.md) |
-| Campeonato Uzbeque | 35 (1992–2026) | 0 | 7902 | 16264 | 6108 | 42 | 31 / 4 | sim | 75e72a94 | 4 | [uzb-1](uzb-1.md) |
-| Campeonato Chinês | 67 (1951–2026) | 19 | 8093 | 15957 | 0 | 134 | 33 / 0 | não | f4b32e48 | 0 | [chn-1](chn-1.md) |
+| Campeonato Sul-Coreano | 44 (1983–2026) | 0 | 7391 | 18659 | 25492 | 26 | 38 / 6 | sim | bf9fb8f9 | 1 | [kor-1](kor-1.md) |
+| Campeonato Saudita | 69 (1957/58–2025/26) | 12 | 5968 | 15474 | 4801 | 43 | 38 / 5 | sim | 494ec363 | 3 | [ksa-1](ksa-1.md) |
+| Campeonato dos Emirados Árabes Unidos | 53 (1973/74–2025/26) | 21 | 4581 | 11693 | 5209 | 23 | 31 / 0 | sim | 0f77fe8f | 4 | [uae-1](uae-1.md) |
+| Campeonato Iraniano | 44 (1970/71–2025/26) | 11 | 6756 | 13465 | 0 | 108 | 24 / 4 | sim | 435fed5b | 2 | [irn-1](irn-1.md) |
+| Campeonato Catariano | 62 (1963/64–2025/26) | 32 | 3606 | 8751 | 0 | 20 | 28 / 0 | sim | 3d0db766 | 14 | [qat-1](qat-1.md) |
+| Campeonato Tailandês | 29 (1996/97–2025/26) | 2 | 5867 | 10334 | 0 | 54 | 25 / 0 | sim | 10d57db5 | 2 | [tha-1](tha-1.md) |
+| Campeonato Malaio | 44 (1982–2025/26) | 10 | 4427 | 6741 | 0 | 42 | 31 / 0 | sim | a13bc84e | 3 | [mas-1](mas-1.md) |
+| Campeonato Australiano | 49 (1977–2025/26) | 1 | 8384 | 19001 | 11400 | 55 | 46 / 1 | sim | 8a0cad34 | 5 | [aus-1](aus-1.md) |
+| Campeonato Uzbeque | 35 (1992–2026) | 0 | 7902 | 16264 | 6095 | 42 | 31 / 4 | sim | 7951df40 | 7 | [uzb-1](uzb-1.md) |
+| Campeonato Chinês | 67 (1951–2026) | 19 | 8099 | 15957 | 0 | 133 | 33 / 0 | não | 153726db | 11 | [chn-1](chn-1.md) |
 | Campeonato Iraquiano | 53 (1974/75–2025/26) | 0 | 14244 | 6746 | 0 | 80 | 39 / 8 | não | 163fa383 | 0 | [irq-1](irq-1.md) |
 | Campeonato Jordaniano | 74 (1944–2025/26) | 33 | 4121 | 1836 | 0 | 40 | 35 / 2 | não | 99cf6ae9 | 0 | [jor-1](jor-1.md) |
 | Campeonato Vietnamita | 43 (1980–2025/26) | 0 | 5303 | 6092 | 0 | 60 | 28 / 6 | não | 3b733cb9 | 0 | [vie-1](vie-1.md) |

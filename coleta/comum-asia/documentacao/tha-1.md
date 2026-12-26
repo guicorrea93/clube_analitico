@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5867 (5867 com placar); **gols:** 15909; **gols com autor:** 10334 (65%); **cartões:** 0.
 - **Clubes:** 54; **artilheiros:** 29 edições com artilheiro (32 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 441 linhas.
-- **No banco:** sim; **último commit do pacote:** 442788e3.
+- **No banco:** sim; **último commit do pacote:** 10d57db5.
 - **Observação da competição:** Thailand Soccer League (1996/97-1997), Thai Premier League (1998-2000, 2009-2016), Thai League (2001/02-2004/05), Thailand Premier League (2006-2008) e Thai League 1 (2017 em diante)
 
 ## 2. Edições, fontes e regras
@@ -332,8 +332,8 @@ dele). Do agente, pelos artigos dos clubes na Wikipédia em inglês (data/coleta
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tha-1.md`):
 
-- THA1-021 (baixa) D artilheiros — todas: a Wikipédia en dá o artilheiro das 29 temporadas (infobox) e a th dá a lista de cada temporada (seção "ผู้ทำประตูสูงสุด"); transfermarkt tem a lista de 2013 em diante | SUGESTÃO (D-75): importar o artilheiro onde duas fo
-- RC5-219 (media) pacote no disco x commit — 1996/97 a 2025/26: o recado de 25/12 diz que as pendências de fonte do multiagente (lote 1, com a tha) 'ficaram fora do git' e só voltam com ordem do Guilherme; esta reconferência usou o commit (git show HEAD), não o disco | SUGESTÃO: o ag
+- RC5-320 (baixa) C ids dos jogos (sem aviso) — 2001/02: o recado do lote 1 (25/12) não avisa o agente 1, ao contrário da aus-1 1984 e da irq-1 1979/80, e o parecer de 26/12 diz 'nenhum id mudou de jogo' | SUGESTÃO: avisar o agente 1 no próximo recado ('os ids de 2001/02 mudam
+- RC5-322 (baixa) C público — 2021/22: a Wikipédia en (2021–22 Thai League 1, 'Attendances by home match played') dá 1,088 nesse jogo e o total do Port 18.263, que fecha com os outros jogos do pacote; 10888 parece erro de digitação do site | SUGESTÃO: 1088 co
 
 ## 10. Arquivos e comandos
 

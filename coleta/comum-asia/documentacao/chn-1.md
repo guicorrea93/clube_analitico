@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 67, de 1951 a 2026; 19 sem jogos.
-- **Jogos:** 8093 (8093 com placar); **gols:** 21544; **gols com autor:** 15957 (74%); **cartões:** 0.
-- **Clubes:** 134; **artilheiros:** 24 edições com artilheiro (27 linhas, com empates).
+- **Jogos:** 8099 (8099 com placar); **gols:** 21552; **gols com autor:** 15957 (74%); **cartões:** 0.
+- **Clubes:** 133; **artilheiros:** 24 edições com artilheiro (27 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
-- **No banco:** ainda não; **último commit do pacote:** f4b32e48.
+- **No banco:** ainda não; **último commit do pacote:** 153726db.
 - **Observação da competição:** Jia-A League (1994-2003) e Chinese Super League (2004 em diante); de 1951 a 1993 (amador e semiprofissional) na parte 2
 
 ## 2. Edições, fontes e regras
@@ -21,9 +21,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Edições:** 67, de 1951 a 2026 (escopo aprovado pelo Guilherme em 16/12/2026, opção C, em duas partes). Parte 1: a era profissional, de 1994 a 2026 (Jia-A League até 2003, Chinese Super League de 2004 em diante), pontos corridos em turno e returno (vitória valendo 2 pontos em 1994), 2020 e 2021 (covid) com duas fases. Parte 2: as eras amadora e semiprofissional, de 1951 a 1993 (`historico.py`): torneios em fases de 1951 a 1977 (grupos em cidades-sede, grupo final e grupos de colocação), liga de 1978 em diante, com seleções de região e de província, unidades do exército, institutos de esporte e a seleção B; anos sem campeonato não entram. Campeão: a lista da RSSSF (`chinachamp.html`); vice: a lista de campeões da Wikipédia (1951 a 1986) ou o 2º da classificação. Sem campeão: 1966 e 1976 (não terminados), 1983 (Jogos Nacionais: só os vencedores dos grupos norte e sul) e 2003 (título do Shanghai Shenhua cassado em 2013 por manipulação de resultados). Títulos: Liaoning Whowin 8, Dalian Shide 8, Guangzhou FC 8, Beijing Guoan 6, Bayi 5, Shandong Taishan 5, Shanghai Port 4, Shanghai Shenhua 3, North East China 2, Tianjin Jinmen Tiger 2, Central Sports Institute 1, Beijing Youth B 1, Beijing Youth 1, Beijing Sports Institute 1, Yanbian Funde 1, Guangdong Hongyuan 1, China B 1, Shenzhen FC 1, Changchun Yatai 1, Jiangsu FC 1, Wuhan Three Towns 1, Dalian Yingbo 1.
 
-**Fontes:** ogol (competição "china-super-league", id 117: jogos de todas as temporadas menos 2002 e 2003; 1998 e 1999 sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`data/coleta/chn-1/rsssf/`, pasta `tablesc/`: uma página por temporada de 1990 a 2025, com a tabela e, menos em 2011 e 2025, os jogos, com os autores dos gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`). Pendências de fonte de 25/12/2026: transfermarkt (rodadas, `baixar_tm_gols.py`, `data/coleta/chn-1/transfermarkt/` e `data/cache/tm-chn-1/`): os autores dos gols de 3592 jogos de 1994 a 2026 (só onde o placar parcial sobe um gol por vez e termina no placar do pacote; de 1994 a 2001 o transfermarkt tem poucos lances; de 2002 a 2005 não tem os jogos); nome chinês na ordem chinesa (`nomes_tm.py`); os placares conferem com os do pacote em todos os jogos casados, menos 2 (1999, Tianjin 4-1 Yanbian, e 2001, Guangzhou City 2-0 Bayi: fica o placar da RSSSF, que fecha a tabela); zuqiuziliao.cn (中文足球资料大全, pelo Web Archive; `baixar_zuqiuziliao.py`, `ler_zuqiuziliao.py`, `data/cache/zuqiuziliao-chn-1/`): os 1148 jogos de 1951 a 1988 dos quadros de resultados que fecham time a time com uma tabela da RSSSF (turno único em sede: sem mando nem data; os resultados levados de uma fase para a outra entram uma vez só).
+**Fontes:** ogol (competição "china-super-league", id 117: jogos de todas as temporadas menos 2002 e 2003; 1998 e 1999 sem as datas; `data/coleta/chn-1/ogol/` e `data/cache/ogol-chn-1/`); RSSSF (`data/coleta/chn-1/rsssf/`, pasta `tablesc/`: uma página por temporada de 1990 a 2025, com a tabela e, menos em 2011 e 2025, os jogos, com os autores dos gols de 2001 a 2010; `chinahist.html`, as tabelas de 1951 a 1989, com poucos jogos); Wikipédia em inglês (lista de campeões, artigos das temporadas com a tabela e, em várias, a matriz de resultados, e os artigos dos clubes, em `data/coleta/chn-1/wikipedia/`). Pendências de fonte de 25/12/2026: transfermarkt (rodadas, `baixar_tm_gols.py`, `data/coleta/chn-1/transfermarkt/` e `data/cache/tm-chn-1/`): os autores dos gols de 3592 jogos de 1994 a 2026 (só onde o placar parcial sobe um gol por vez e termina no placar do pacote; de 1994 a 2001 o transfermarkt tem poucos lances; de 2002 a 2005 não tem os jogos); nome chinês na ordem chinesa (`nomes_tm.py`); os placares conferem com os do pacote em todos os jogos casados, menos 2 (1999, Tianjin 4-1 Yanbian, e 2001, Guangzhou City 2-0 Bayi: fica o placar da RSSSF, que fecha a tabela); zuqiuziliao.cn (中文足球资料大全, pelo Web Archive; `baixar_zuqiuziliao.py`, `ler_zuqiuziliao.py`, `data/cache/zuqiuziliao-chn-1/`): os 1151 jogos de 1951 a 1988 dos quadros de resultados que fecham time a time com uma tabela da RSSSF (turno único em sede: sem mando nem data; os resultados levados de uma fase para a outra entram uma vez só).
 
-**Clubes:** 134, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning, Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, Henan, August 1st/Army = Bayi); o Beijing Youth (campeão de 1963) é outro clube, à parte do Beijing Guoan (decisões do Guilherme de 24/12/2026). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio mudam quase todo ano; a identidade segue a regra D-29 a, pelos artigos dos clubes e pelo código do clube no ogol (motivos no `coleta/chn-1/clubes_chn.py`): mudança de cidade é o mesmo clube (Beijing Chengfeng = Shanghai Pudong/International = Xi'an e Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City = Shenyang Ginde = Changsha Ginde = Guangzhou R&F; Chongqing Liangjiang Athletic = Wuhan Qianwei = Chongqing Lifan...); separados: Dalian Shide ≠ Dalian Professional ≠ Dalian Yingbo, Guangzhou FC ≠ Guangzhou City ≠ Guangzhou Matsunichi, Qingdao Hainiu ≠ Qingdao FC ≠ Qingdao West Coast.
+**Clubes:** 133, todos da China. Nome atual (ou o último), na grafia da Wikipédia em inglês; de 1951 a 1993, os times sem clube herdeiro com o nome da RSSSF (as seleções de província, as unidades do exército, os institutos, os times B e de juventude). O time de antes de 1994 só é o clube de hoje quando o artigo dele tem o nome naquela época (Liaoning, Tianjin, Shandong, Hubei, Jilin, Sichuan, Guangdong, Guangzhou, Dalian, Jiangsu, Shanghai, Beijing, Henan, August 1st/Army = Bayi); o Beijing Youth (campeão de 1963) é outro clube, à parte do Beijing Guoan (decisões do Guilherme de 24/12/2026). Homônimos com a cidade: Air Force de Beijing e Navy de Beijing. Os nomes de patrocínio mudam quase todo ano; a identidade segue a regra D-29 a, pelos artigos dos clubes e pelo código do clube no ogol (motivos no `coleta/chn-1/clubes_chn.py`): mudança de cidade é o mesmo clube (Beijing Chengfeng = Shanghai Pudong/International = Xi'an e Shaanxi Chanba = Guizhou e Beijing Renhe; Guangzhou City = Shenyang Ginde = Changsha Ginde = Guangzhou R&F; Chongqing Liangjiang Athletic = Wuhan Qianwei = Chongqing Lifan...); separados: Dalian Shide ≠ Dalian Professional ≠ Dalian Yingbo, Guangzhou FC ≠ Guangzhou City ≠ Guangzhou Matsunichi, Qingdao Hainiu ≠ Qingdao FC ≠ Qingdao West Coast.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado e o de campo na observação (2008: o Wuhan Guanggu, excluído, com todos os jogos dados por 0-3; os que não foram jogados ficam sem data); jogo abandonado sem placar dado fica de fora. Jogos: do ogol, com a RSSSF completando os que faltam; 2002 e 2003 (o ogol não tem) e 2020 e 2021 (o ogol não separa as fases) pela RSSSF; o ogol e a RSSSF são casados pelo par e pela data mais perto; onde a RSSSF e a matriz da Wikipédia dão o mesmo placar e o ogol outro, fica o das duas; onde o ogol discorda de uma delas só, fica o placar que fecha a tabela da RSSSF; a data da RSSSF entra quando a do ogol é a do dia seguinte, falta (1998 e 1999, com o mesmo placar) ou põe um clube em dois jogos no dia; os autores e o público da RSSSF entram também nos jogos do ogol (mesmo placar). Correções com prova em `coleta/chn-1/explicacoes.py`: mando, data e placar do ogol contra duas fontes (RSSSF, transfermarkt, Soccerway; revisão de 16/12/2026). Hora: a de Pequim, passada da hora de Brasília do ogol (com o horário de verão); vazia de 1994 a 1999, em 2005 e onde o ogol tem a hora padrão. Classificação: a tabela final da RSSSF (a da Wikipédia em 2026, com as punições do início da temporada), com o campeão em cima; 2020 pelas disputas de colocação; 2021 pelas tabelas da segunda fase; empatados pelo confronto direto (2014). Rebaixado: o marcado na tabela ("Relegated", "Demoted"; 2026 pela Wikipédia) e as quedas que a tabela final não marca (2000, 2003, 2021); quem caiu em campo e ficou na liga fica sem a marca, com a nota (D-18 d). Na observação de cada linha: o motivo das punições, as saídas da liga (desfeito, fundido, excluído), os resultados cassados pela CFA em 2013 (D-157 A) e a cidade de cada época (D-29 a 1). Artilheiro: a lista publicada onde duas fontes se conferem e a soma erra (2001, 2002, 2005, 2009; D-75 A); nas outras, a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
@@ -42,11 +42,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1950s | 7 | 84 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 7 | 629 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 6 | 419 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 7 | 86 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 7 | 628 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 6 | 423 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 30 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 931 | 100% | 2% | 96% | 0% | 0% | 0% | 16% | 0.0 |
+| 1990s | 10 | 932 | 100% | 2% | 96% | 0% | 0% | 0% | 16% | 0.0 |
 | 2000s | 10 | 1998 | 99% | 48% | 100% | 0% | 0% | 9% | 90% | 0.0 |
 | 2010s | 10 | 2400 | 100% | 95% | 100% | 0% | 0% | 0% | 100% | 0.0 |
 | 2020s | 7 | 1602 | 100% | 78% | 48% | 0% | 0% | 0% | 96% | 0.0 |
@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1955: 11 clubes
 - 1956: 10 clubes
 - 1957 a 1958: 12 clubes
-- 1960: 25 clubes
+- 1960: 24 clubes
 - 1961: 32 clubes
 - 1962: 29 clubes
 - 1963: 42 clubes
@@ -91,7 +91,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Pontos por vitória:**
 
-- 1951 a 1994: 2
+- 1951 a 1956: 2
+- 1957 a 1958: 3
+- 1960 a 1994: 2
 - 1995 a 2026: 3
 
 **Nome oficial:**
@@ -107,7 +109,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1955: pontos corridos, 11 clubes (jogos em parte)
 - 1956: torneio em fases, 10 clubes (jogos em parte)
 - 1957 a 1958: pontos corridos, 12 clubes (só a tabela)
-- 1960: torneio em fases, 25 clubes (jogos em parte)
+- 1960: torneio em fases, 24 clubes (jogos em parte)
 - 1961: torneio em fases, 32 clubes (jogos em parte)
 - 1962: torneio em fases, 29 clubes (jogos em parte)
 - 1963: torneio em fases, 42 clubes (jogos em parte)
@@ -151,26 +153,28 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Observações das edições:**
 
 - 1951: times de região e de indústria (Nordeste, Leste, Norte, Centro-Sul, Noroeste, Sudoeste, Exército e Ferrovias), em Tianjin, num turno só; 28 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data
-- 1953: dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o pódio é o da lista de campeões da Wikipédia; 12 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data
+- 1953: dois grupos de 4 em Xangai e a final (Exército 2-0 Nordeste); sem tabela de colocação: o campeão é o da lista de campeões da Wikipédia e o vice (East China) e o 3º (North East China) os do zuqiuziliao 1953a, pela decisão D-249 (a RSSSF e a lista en dão o North East China vice); 12 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1954: 10 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1955: o Central Sports Institute e o Dalian Shipyards terminaram empatados e decidiram o título em jogo extra (1-1 e, na repetição, 2-0)
 - 1956: dois grupos de 5 em Xi'an e jogos de colocação; a classificação é a "Final Placings" da RSSSF (só a ordem); 20 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data
-- 1958: Bayi ("August 1st") jogou sem concorrer à colocação e fica fora da classificação
-- 1960: Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação; 161 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data
+- 1957: pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: "NB: 3-2-1 points system"); a ordem é pela média de pontos por jogo (RSSSF: "Beijing and August 1st only played second round. Positions decided on points average")
+- 1958: pontos 3-2-1: vitória 3, empate 2, derrota 1 (RSSSF chinahist: "NB: 3-2-1 points system"); Bayi ("August 1st") jogou sem concorrer à colocação e fica fora da classificação
+- 1960: Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação; 162 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 6 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1961: torneios em Changchun, Changsha e Xangai e o grupo final em Pequim e Tianjin; a classificação é só a do grupo final (8 times); 45 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data
-- 1962: Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação; 177 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data
-- 1963: Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação; 246 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data
+- 1962: Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação; 174 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 5 tabela(s) da RSSSF; torneio em sede, sem mando nem data
+- 1963: Beijing Sports Institute ("Beijing Sports Inst.") jogou sem concorrer à colocação e fica fora da classificação; 247 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1965: Beijing Sports Institute ("Beijing Sports I.") jogou sem concorrer à colocação e fica fora da classificação; Shanghai Shenhua ("Shanghai") jogou sem concorrer à colocação e fica fora da classificação
 - 1966: campeonato parado na primeira fase pela Revolução Cultural: a classificação é a tabela no momento da suspensão; sem campeão: campeonato parado na primeira fase pela Revolução Cultural (RSSSF: "not completed"; "tournament suspended during First Round because of Cultural Revolution")
 - 1973: China national team ("National Team") jogou sem concorrer à colocação e fica fora da classificação; Bayi ("Army") jogou sem concorrer à colocação e fica fora da classificação; 21 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1974: 78 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 1 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1976: campeonato não terminado: só a primeira fase (quatro grupos), sem classificação; sem campeão: campeonato não terminado (RSSSF: "not finished"; só a primeira fase); 109 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 3 tabela(s) da RSSSF; torneio em sede, sem mando nem data
-- 1977: 211 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data
+- 1977: 215 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 11 tabela(s) da RSSSF; torneio em sede, sem mando nem data
+- 1982: todos os jogos decididos na prorrogação ou nos pênaltis; os gols pró e contra da tabela são só os dos 90 minutos (RSSSF chinahist: "All matches decided after extra time or penalties", "Goals for and against only for 90 minutes")
 - 1983: sem campeão nacional (Jogos Nacionais): grupo norte (Tianjin) e grupo sul (Guangdong), sem classificação; sem campeão: sem campeão nacional por causa dos Jogos Nacionais: Tianjin venceu o grupo norte e Guangdong o grupo sul (RSSSF: "No Overall Champion because of National Games")
 - 1987: a 1ª divisão dividida em Jia A e Jia B: o pacote tem a Jia A (o campeão sai dela)
 - 1988: primeira fase com os 20 times da Jia A e da Jia B de 1987 e a China B; os 12 primeiros em dois grupos de 6; a classificação é a agregada da RSSSF (12 primeiros) e a ordem do 13º ao 21º; 30 jogos dos quadros de resultados do zuqiuziliao (Web Archive), que fecham time a time com 2 tabela(s) da RSSSF; torneio em sede, sem mando nem data
 - 1989: a 1ª divisão dividida em Jia A e Jia B: o pacote tem a Jia A (a China B, a seleção B, campeã)
-- 1993: campeonato profissional experimental na província de Guangdong (dezembro de 1992 a março de 1993): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis
+- 1993: campeonato profissional experimental na província de Guangdong (de 31/12/1992 a 28/02/1993; RSSSF china93): dois grupos de 4 e a segunda fase com o grupo do título e o de consolação; o empate era decidido nos pênaltis
 - 1994: primeira temporada profissional (Jia-A); vitória valia 2 pontos; autores dos gols de 23 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote)
 - 1995: autores dos gols de 20 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote)
 - 1996: Shenzhen FC x Shanghai Shenhua (1996-09-08): corrigido: data do ogol (1996-09-08) errada: a RSSSF (china96) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/1995) dão 10/09/1996 (CHN1-009); autores dos gols de 19 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote)
@@ -238,7 +242,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Edição | Campeão | Vice |
 |---|---|---|
 | 1951 | North East China | East China |
-| 1953 | Bayi | North East China |
+| 1953 | Bayi | East China |
 | 1954 | North East China | South Central China |
 | 1955 | Central Sports Institute | Dalian Shipyards |
 | 1956 | Beijing Youth B | Shanghai Sports Institute |
@@ -305,7 +309,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Shanghai Port | Shanghai Shenhua |
 | 2026 | Dalian Yingbo | Chengdu Rongcheng |
 
-**Rebaixados marcados na classificação:** 51 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Qingdao Hainiu (3), Liaoning Whowin (3), Shenzhen FC (3), Guangzhou FC (3), Guangzhou City (2).
+**Rebaixados marcados na classificação:** 94 em 40 edições (só onde a tabela publicada marca a queda); quem mais caiu: Yanbian Funde (5), Wuhan Optics Valley (5), Guangzhou FC (5), Guangzhou City (4), Jiangsu FC (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -448,6 +452,20 @@ cada um) e pelo código do clube no ogol (o mesmo código passa por todos os nom
 
 - De 1951 a 1992 faltam jogos: 1955, 1957, 1958, 1964 a 1966, 1978 a 1987 e 1989 a 1992. Os quadros do zuqiuziliao não fecham com a RSSSF ou não existem, e os de ida e volta (1978, 1989, 1991, 1992) fecham, mas não dizem o mando. Faltam também os autores dos gols do zuqiuziliao, que estão nas células sem o lado. A classificação de 1953 continua só com o pódio. As de 1961 (do 10º em diante), 1976 e 1983 não existem como ranking nacional: o zuqiuziliao também só dá a posição em cada sede. Divergências que não apliquei: 1953 (vice, ver a proposta) e 1955, onde o zuqiuziliao põe o East China SI em 5º (1:0 no desempate) e a RSSSF põe o North East SI (1-1 e 1-0 na repetição). Fonte que resolveria: o arquivo da CFA ou o Zhongguo Zuqiu Yundongshi.
 - Autores dos gols: de 1994 a 2000 há poucos lances no transfermarkt (só 51 a 87 gols com autor por temporada). De 2002 a 2005 o transfermarkt não tem os jogos. Em 2008 faltam 96 gols, e em 2020 faltam os 48 jogos da segunda fase (o transfermarkt só tem a primeira). Os artilheiros de 1994 a 2000, 2008 e 2020 ficam sem soma. Cartões: o transfermarkt só mostra os vermelhos, e ficaram fora (como no ksa-1). Estádio: sem fonte. Fonte que resolveria: o site da CSL (csl-china.com, fora do ar), o sina.com.cn ou o FBref.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chn-1.md`):
+
+- RC5-301 (alta) B rebaixados — 1957, 1978-1982, 1985, 1988-1992: RSSSF chinahist: 1957 "Wuhan Sports Institute relegated."; a linha "-----" marca a zona de queda e a temporada seguinte confirma (os 4 de baixo somem e entram os 4 de cima da Division 2): 1978 13-16 Fujian, Jiangsu FC, S
+- RC5-302 (media) C jogos — 1960, 1963, 1977: Nesses grupos os outros pares que já tinham se enfrentado jogaram de novo com outro placar (1960 16-23: 6 de 7; 1963 13-21: 8 de 9; 1977 G1 1 de 2, 7-12 8 de 9, 23-28 7 de 8, 33-40 2 de 3): o grupo não levava resultados,
+- RC5-303 (media) C jogos — 1962: Em 1962 os pares que já se enfrentaram não jogaram de novo (os outros 13 pares levados têm todos o mesmo placar e o leitor os pulou). Esses 3 escaparam porque o zuqiuziliao muda o nome do time entre os quadros: "化工" x "辽
+- RC5-304 (media) C jogos — 1993: RSSSF china93, Championship Group, [Feb 28]: "Guangdong Hongyuan awd Dalian Hualu [awarded 2-0, Dalian forfeited]"; a tabela final conta o jogo (Dalian 6 1 0/4 1 4-5; Guangdong 9-9). Linha que o leitor não entende ("awd"
+- RC5-305 (alta) A vice — 1953: 3 fontes: RSSSF chinahist e a lista en (que parece copiar a RSSSF) dão NE vice; o zuqiuziliao 1953a (fonte K. Dalglish) dá "华东 - 东北 1:0（林耀清）（华东队获亚军，东北队列第三）" e "华东 - 铁路 2:1"; a 3ª fonte, Wikipédia zh 上海足球队 (citando o livr
+- RC5-306 (media) E clubes — 1960 (e 1956, 1957): A regra da própria coleta (clubes_chn.py: o clube de hoje quando o link da lista de campeões da Wikipédia aponta para ele; Shanghai = Shanghai Shenhua) põe o 3º de 1960 no Shenhua: a lista en dá "[[Shanghai Greenland She
+- RC5-307 (baixa) C fases — 1974, 1956 (e 1961, 1963, 1977): RSSSF chinahist: as frases são notas do texto, não o título do grupo (1974: "Positions 11-23 / Played in Xian. / Shanghai Youth and Gaungdong Youth qualified..."). | SUGESTÃO: 1974 "Positions 11-23" e "Championship Group
+- RC5-308 (baixa) C jogos — 1974, 1988: Nos mesmos grupos 13 (1974) e 13 e 14 (1988) pares jogaram de novo com outro placar; em 1988 todos os 12 já tinham se enfrentado no turno único da 1ª fase. O jogo existe (a contagem está certa); só a nota é falsa. | SUGE
+- RC5-309 (baixa) A edições — 1957, 1958: RSSSF chinahist 1957 e 1958: "NB: 3-2-1 points system" (vitória 3, empate 2, derrota 1; Beijing 1957: 8-3-0 = 30); em 1957 a ordem é pela média de pontos ("Positions decided on points average"). | SUGESTÃO: pontos_vitori
+- RC5-310 (baixa) E clubes — 1961-1963: RSSSF: "Beijing Sports T. [T.=Teachers]"; zuqiuziliao: "北京体师" (北京体育师范学院). | SUGESTÃO: "Beijing Sports Teachers" (B, C); fonte: https://www.rsssf.org/tablesc/chinahist.html ; mexer em: coleta/chn-1/clubes_chn.py, ANTIGAS
+- RC5-311 (baixa) A edições — 1993: RSSSF china93: 1ª rodada [Dec 31], última [Feb 28]. | SUGESTÃO: ano_inicio 1992 (ou nota) e "dezembro de 1992 a fevereiro de 1993"; fonte: https://www.rsssf.org/tablesc/china93.html ; mexer em: coleta/chn-1/historico.py 
 
 ## 10. Arquivos e comandos
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17193; **gols com autor:** 15474 (90%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 27 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** a7661e6c.
+- **No banco:** sim; **último commit do pacote:** 494ec363.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -316,10 +316,10 @@ Registradas em `coleta/ksa-1/explicacoes.py`; cada uma também aparece no relat�
 - **1993 · Semifinal · Al-Ettifaq · Al-Shabab:** [data = 1993-07-09] a página sau93 não dá a data; a Wikipédia en (1992–93 Saudi Premier League) dá 09/07/1993
 - **1993 · Semifinal · Al-Hilal · Al-Ittihad:** [data = 1993-07-15] a página sau93 não dá a data; a Wikipédia en (1992–93 Saudi Premier League) dá 15/07/1993
 - **1993 · Semifinal · Al-Shabab · Al-Ettifaq:** [data = 1993-07-16] a página sau93 não dá a data; a Wikipédia en (1992–93 Saudi Premier League) dá 16/07/1993
-- **1993 · Final · Al-Shabab · Al-Hilal:** [data = 1993-07-28] a página sau93 não dá a data; a Wikipédia en (1992–93 Saudi Premier League) dá 28/07/1993
-- **1994 · Semifinal · Al-Hilal · Al-Nassr:** [data = 1994-04-21] a página sau94 não dá a data; a Wikipédia en (1993–94 Saudi Premier League) dá 21/04/1994
-- **1994 · Semifinal · Al-Riyadh · Al-Shabab:** [data = 1994-04-22] a página sau94 não dá a data; a Wikipédia en (1993–94 Saudi Premier League) dá 22/04/1994
-- **1994 · Final · Al-Nassr · Al-Riyadh:** [data = 1994-04-29] a página sau94 não dá a data; a Wikipédia en (1993–94 Saudi Premier League) dá 29/04/1994
+- **1993 · Final · Al-Shabab · Al-Hilal:** [data = 1993-07-28] a página sau93 não dá a data; a Wikipédia en (1992–93 Saudi Premier League) dá 28/07/1993; o Goal Arabia também dá 28/07/1993 (quarta); a Wikipédia ar (الدوري السعودي الممتاز 1992–93) e o kooora (web.archive.org/web/20160304111622/http://www.kooora.com/?c=5416&stage=4) dão 23/07/1993 (sexta); nenhuma cita fonte para o dia (RC5-331)
+- **1994 · Semifinal · Al-Hilal · Al-Nassr:** [data = 1994-04-21] a página sau94 não dá a data; a Wikipédia en (1993–94 Saudi Premier League) dá 21/04/1994; a Wikipédia ar (الدوري السعودي الممتاز 1993–94) dá 22/04/1994; nenhuma das duas cita fonte para o dia (RC5-331)
+- **1994 · Semifinal · Al-Riyadh · Al-Shabab:** [data = 1994-04-22] a página sau94 não dá a data; a Wikipédia en (1993–94 Saudi Premier League) dá 22/04/1994; a Wikipédia ar (الدوري السعودي الممتاز 1993–94) dá 23/04/1994; nenhuma das duas cita fonte para o dia (RC5-331)
+- **1994 · Final · Al-Nassr · Al-Riyadh:** [data = 1994-04-29] a página sau94 não dá a data; a Wikipédia en (1993–94 Saudi Premier League) dá 29/04/1994; a Wikipédia ar (الدوري السعودي الممتاز 1993–94) dá 30/04/1994 e o kooora (web.archive.org/web/20170509003209/http://www.kooora.com/?c=5415), 20/04/1994; nenhuma cita fonte para o dia (RC5-331)
 
 ### Jogos da RSSSF corrigidos ou com divergência sem terceira fonte (com a prova) (`RSSSF_CORRIGE`, 13)
 
@@ -377,6 +377,12 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 - Autores dos gols: RSSSF (1974/75-2005/06, com falhas: 1997/98 sem nenhum, 2003/04 66%), transfermarkt (2006/07-2021/22: completo em 8 temporadas; 2006/07 81 de 132 jogos, 2007/08 91 de 132, 2012/13 164, 2013/14 155, 2014/15 178, 2016/17 181 e 2017/18 178 de 182, 2020/21 239 de 240: a página da rodada não tem todos os autores) e ESPN (2022/23-2025/26). Sem cartões de 2006/07 a 2021/22: a página da rodada do transfermarkt só mostra os vermelhos; os amarelos estão no relatório de cada jogo (spielbericht, cerca de 3.000 páginas) ou no FBref.
 - Placares diferentes entre a RSSSF e o ogol, sem terceira fonte, em 1999/00 (4), 2000/01 (Al-Qadsiah x Sadous, awd), 2001/02 (1), 2002/03 (1) e 2005/06 (2). Fica a fonte dos jogos do ano, conferida com a tabela da RSSSF: o transfermarkt cobre esses anos só em parte, e onde cobre (1999/00 Al-Tai x Al-Hilal, 2005/06 Al-Hazem x Al-Ittihad) a tabela da RSSSF fecha com o placar que ficou. 1997/98 e 2003/04: diferenças de 1 gol entre os jogos e a tabela da RSSSF (Al-Najma x Al-Ettifaq e Al-Ahli x Al-Taawoun em 1997/98; Al-Tai x Al-Shabab e Al-Khaleej x Al-Riyadh em 2003/04), sem fonte de jogos para desempatar.
 - Datas: 41 jogos sem data. São as 13 finais da Copa do Rei de 1957/58 a 1973/74, os 4 jogos do playoff de 1981/82, as 4 semifinais de 1991/92 (a Wikipédia en dá datas, mas com mando e ordem diferentes dos da RSSSF), 16 jogos da liga de 1997/98 sem data na RSSSF e 4 de 2004/05 (o ogol põe dois jogos do Al-Ansar e dois do Ohod no mesmo dia, e o transfermarkt não tem esses jogos). Os jogos do 3º lugar de 1992/93 e 1993/94 só estão na Wikipédia en e ficaram fora.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
+
+- RC5-327 (media) C jogos (ids que mudaram de jogo) — 1992/93: Os ids passaram a seguir a ordem das datas novas. | SUGESTÃO: avisar o agente 1 no recado (os 2 ids de 1992/93 trocam de jogo, como a aus-1 1984) ou manter os ids antigos; fonte: git diff e0afcd3af a7661e6c0 -- data/cole
+- RC5-331 (baixa) B datas (finais) — 1992/93; 1993/94: A Wikipédia ar dá 23/07/1993 para a final de 1992/93 e 22/04, 23/04 e 30/04/1994 em 1993/94 (as outras 4 datas novas, as semifinais de 1992/93 e 2001/02, batem); nenhuma das duas cita fonte para o dia. | SUGESTÃO: nota '
+- RC5-333 (baixa) D nomes de jogadores com caractere quebrado — 2002/03 a 2005/06: O apóstrofo e as aspas do cp1252 (’ “ ”) lidos como latin-1. | SUGESTÃO: 'Ala’a Al-Kowaykabi', 'Modi N’Gay', 'Marcelo Tavarez "Camacho"' (decodificar a fonte como cp1252 ou trocar \x92 por ’ e \x93/\x94 por aspas); fonte
 
 ## 10. Arquivos e comandos
 
