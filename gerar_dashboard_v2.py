@@ -102,7 +102,7 @@ BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PA
             "AIA": "ai", "ARU": "aw", "ATG": "ag", "BAH": "bs", "BER": "bm", "BLZ": "bz", "BOE": "bq", "BRB": "bb", "CAY": "ky", "DMA": "dm",
             "GLP": "gp", "GRN": "gd", "GUF": "gf", "LCA": "lc", "MSR": "ms", "MTQ": "mq", "SKN": "kn", "SXM": "sx", "TCA": "tc", "VGB": "vg",
             "VIN": "vc", "VIR": "vi", "MTN": "mr", "CGO": "cg", "ZAM": "zm", "GUI": "gn", "BOT": "bw", "DOM": "do", "GUY": "gy", "PUR": "pr",
-            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki"}
+            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -142,7 +142,10 @@ LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "ar
              "nzl-2", "nzl-copa", "tuv-1", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-copa", "fij-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2", "kir-1",   # Oceania (recado da revisão de 24/12)
              "aia-1", "aru-1", "atg-1", "bah-1", "ber-1", "blz-1", "bon-1", "brb-1", "cay-1", "cub-1", "dma-1", "glp-1", "grn-1",   # CONCACAF
              "guf-1", "lca-1", "msr-1", "mtq-1", "skn-1", "smn-1", "sxm-1", "tca-1", "vgb-1", "vin-1", "vir-1",   # (revisão de 26/12)
-             "sen-1", "mtn-1", "cgo-1", "zam-1", "gui-1", "bot-1"}   # África (revisão de 26/12)
+             "sen-1", "mtn-1", "cgo-1", "zam-1", "gui-1", "bot-1",   # África (revisão de 26/12)
+             "tha-1", "mas-1", "aus-1", "uzb-1",   # Ásia (revisão de 26/12, 4º recado)
+             "bra-rn-1", "bra-pb-1", "bra-ma-1", "bra-se-1", "bra-df-1", "bra-ms-1", "bra-rr-1", "bra-ro-1", "bra-pi-1",
+             "bra-ac-1", "bra-es-1", "bra-to-1", "bra-ap-1"}   # 13 estaduais (altos de dfd9b513; revisão de 26/12)
 
 
 def competicoes_dos_pacotes() -> None:

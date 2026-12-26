@@ -1043,3 +1043,44 @@ porque espera a coleta. As outras esperam a revisão.
 - duas telas de cada uma das outras 90.
 
 Mais as 189 telas da conferência de texto do RC5-215.
+
+## Agente 1 (26/12/2026): 4º recado da revisão (Ásia e qat-1), Oceania 6f89ec13 e Brasil dfd9b513
+
+**Recargas e subidas**, todas pelo commit (`carregar_head.py` com `REF`), todas "-> OK":
+- **Ásia**, cada pacote no commit pedido (o mesmo do main, 74cc0957b):
+  - recarregadas: irn-1 2792ee37b, jpn-1 5e73b3118, kor-1 92a877e96, ksa-1 a7661e6c0, uae-1 c7c6d4385 e qat-1
+    084313d39;
+  - novas na LIBERADAS: tha-1 442788e34, mas-1 68f1a4f59, aus-1 ad8f8620b e uzb-1 75e72a94e.
+  - Bandeiras da Tailândia e da Malásia (flagcdn); as da Austrália e do Uzbequistão já estavam no acervo.
+  - Ninguém do painel usa o `partida_id` do pacote: a carga refaz a competição inteira, e os ids que mudaram não afetam
+    nada.
+  - A chn-1 espera (RC5-301, RC5-305, D-249).
+- **Oceania 6f89ec13**: nzl-1, tah-1, tah-2 e tah-copa. As outras 8 da lista (nzl-2, nzl-copa, tga-1, fij-1, fij-2,
+  cok-1, ncl-1 e van-2) não mudaram depois de fcad2ea4, que já estava no banco desde 82cbcee8. nzl-2 e nzl-copa mudaram
+  no painel só pelo "de onde veio/para onde foi" da nzl-1.
+- **Brasil dfd9b513** (pacotes em dfd9b513 ou e95594787):
+  - novos na LIBERADAS: bra-rn-1, bra-pb-1, bra-ma-1, bra-se-1, bra-df-1, bra-ms-1, bra-rr-1, bra-ro-1, bra-pi-1,
+    bra-ac-1, bra-es-1, bra-to-1 e bra-ap-1;
+  - recarregados: os 14 estaduais do site, bra-sp-2, bra-serie-c, bra-serie-d e bra-copa-do-brasil. bra-sp-2 e
+    bra-serie-d saíram iguais no painel.
+  - **Não carregados:** os dois commits da coleta posteriores a dfd9b513, que ainda não foram reconferidos: af0111b3
+    (lote 1 dos médios e baixos: RN, PB, MA e o código comum) e 4bb9cb44 (lote 2: SE, DF, MS e RC5-283 a 292).
+
+**178 competições no site** (161 + 17).
+
+**Conferido nos dados** (pedido da coleta Brasil):
+- **AC (D-178):** 17 edições não oficiais, de 1919 a 1946, sem campeão e fora dos títulos.
+- **PI (D-176):** 8 edições com a nota "outra linhagem". O pacote de dfd9b513 também tem 8; a coleta falou em 10.
+- **Título dividido (D-07):**
+  - sem vice: RN 1920, 1921 e 1926, SE 1982, CE 1992 e PR 1980;
+  - com o vice decidido: BA 1938 (Galícia), BA 1999 (Conquista-BA) e SP 1973 (Palmeiras).
+- **Santa Cruz-SE:** 408 jogos no banco.
+- **D-228:** a nota "data entre ... (a página dá só o intervalo)" está no banco, mas **não aparece na tela**. O painel
+  só mostra a observação de jogo sem placar (D-36), e o jogo com placar e sem data fica sem a nota. Vale para todas as
+  ligas com D-228, não só o Brasil (no banco: tun-1 145, uae-1 177, uzb-1 224, zam-1 92, bra-copa-do-brasil 62...).
+  - Proposta: na aba Jogos, o jogo sem data leva a nota no lugar da data. É uma tela que muda, então fica para uma
+    etapa própria, com o ok de vocês.
+
+**Teste:** testar_telas com 1.121 telas, 0 erro:
+- todas as abas das 45 que mudaram (28 recarregadas e 17 novas);
+- duas telas de cada uma das outras 133.
