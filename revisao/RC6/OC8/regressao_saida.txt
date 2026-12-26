@@ -1,0 +1,672 @@
+===== asa-1 =====
+total: edições 30 -> 30; jogos 1068 -> 1068; gols 6336 -> 6336; datas vazias 1 -> 1; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== asa-2 =====
+total: edições 4 -> 4; jogos 102 -> 102; gols 448 -> 448; datas vazias 0 -> 0; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== asa-copa =====
+total: edições 4 -> 4; jogos 17 -> 17; gols 90 -> 90; datas vazias 0 -> 0; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== cok-1 =====
+total: edições 53 -> 53; jogos 817 -> 817; gols 3679 -> 3679; datas vazias 20 -> 23; fora da janela 0 -> 0
+  2007: vazias 3->6
+  [partidas] linhas 817 -> 817; saíram 0; entraram 0; mudaram: data 6, observacao 6
+     data ('2009', 'rsssf:cook09:55|ogol:7350216'): '2009-11-04' -> '2009-11-06'
+     data ('2007', 'rsssf:cook07:33'): '2007-10-26' -> ''
+     data ('2007', 'rsssf:cook07:34'): '2007-10-26' -> ''
+     data ('2007', 'rsssf:cook07:35'): '2007-10-26' -> ''
+     data ('2009', 'rsssf:cook09:57|ogol:7350218'): '2009-11-04' -> '2009-11-06'
+     data ('2009', 'rsssf:cook09:56|ogol:7350217'): '2009-11-04' -> '2009-11-06'
+     observacao ('2009', 'rsssf:cook09:55|ogol:7350216'): 'data aproximada (RSSSF: de 4 a 7/11)' -> 'data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)'
+     observacao ('2007', 'rsssf:cook07:33'): 'data aproximada (RSSSF: de 26 a 28/10)' -> 'data entre 26 e 28/10 (a página dá só o intervalo)'
+     observacao ('2007', 'rsssf:cook07:34'): 'data aproximada (RSSSF: de 26 a 28/10)' -> 'data entre 26 e 28/10 (a página dá só o intervalo)'
+     observacao ('2007', 'rsssf:cook07:35'): 'data aproximada (RSSSF: de 26 a 28/10)' -> 'data entre 26 e 28/10 (a página dá só o intervalo)'
+     observacao ('2009', 'rsssf:cook09:57|ogol:7350218'): 'data aproximada (RSSSF: de 4 a 7/11)' -> 'data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)'
+     observacao ('2009', 'rsssf:cook09:56|ogol:7350217'): 'data aproximada (RSSSF: de 4 a 7/11)' -> 'data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== cok-copa =====
+total: edições 45 -> 45; jogos 103 -> 103; gols 387 -> 387; datas vazias 21 -> 21; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== fij-1 =====
+total: edições 50 -> 50; jogos 2175 -> 2175; gols 6719 -> 6719; datas vazias 15 -> 275; fora da janela 0 -> 0
+  1999: vazias 5->15
+  2000: vazias 6->64
+  2001: vazias 3->59
+  2002: vazias 0->47
+  2003: vazias 0->27
+  2004: vazias 0->48
+  2005: vazias 0->9
+  2006: vazias 1->6
+  [partidas] linhas 2175 -> 2175; saíram 0; entraram 0; mudaram: data 260, gols_texto 25, observacao 260
+     data ('2004', 'rsssf:fiji04:151'): '2004-07-10' -> ''
+     data ('2001', 'rsssf:fiji01:116'): '2001-04-27' -> ''
+     data ('2002', 'rsssf:fiji02:90'): '2002-03-09' -> ''
+     data ('2003', 'rsssf:fiji03:141'): '2003-05-03' -> ''
+     data ('2001', 'rsssf:fiji01:206'): '2001-09-22' -> ''
+     data ('2004', 'rsssf:fiji04:112'): '2004-04-17' -> ''
+     data ('2000', 'rsssf:fiji00:77'): '2000-03-17' -> ''
+     data ('2003', 'rsssf:fiji03:118'): '2003-04-05' -> ''
+     data ('2000', 'rsssf:fiji00:70'): '2000-03-04' -> ''
+     data ('2000', 'rsssf:fiji00:190'): '2000-10-28' -> ''
+     data ('2003', 'rsssf:fiji03:53'): '2003-02-15' -> ''
+     data ('2000', 'rsssf:fiji00:158'): '2000-09-16' -> ''
+     data ('2001', 'rsssf:fiji01:76'): '2001-03-17' -> ''
+     data ('2001', 'rsssf:fiji01:207'): '2001-09-22' -> ''
+     data ('2004', 'rsssf:fiji04:142'): '2004-07-03' -> ''
+     data ('2004', 'rsssf:fiji04:44'): '2004-05-21' -> ''
+     data ('2000', 'rsssf:fiji00:164'): '2000-09-16' -> ''
+     data ('1999', 'rsssf:fiji99:105'): '1999-09-10' -> ''
+     data ('2004', 'rsssf:fiji04:166'): '2004-05-21' -> ''
+     data ('2000', 'rsssf:fiji00:138'): '2000-07-15' -> ''
+     data ('2001', 'rsssf:fiji01:213'): '2001-09-22' -> ''
+     data ('2005', 'rsssf:fiji05:364'): '2005-08-20' -> ''
+     data ('2002', 'rsssf:fiji02:169'): '2002-06-22' -> ''
+     data ('2001', 'rsssf:fiji01:34'): '2001-02-10' -> ''
+     data ('2000', 'rsssf:fiji00:71'): '2000-03-04' -> ''
+     data ('2000', 'rsssf:fiji00:194'): '2000-10-28' -> ''
+     data ('2001', 'rsssf:fiji01:74'): '2001-03-17' -> ''
+     data ('2002', 'rsssf:fiji02:92'): '2002-06-22' -> ''
+     data ('2001', 'rsssf:fiji01:69'): '2001-03-09' -> ''
+     data ('2001', 'rsssf:fiji01:77'): '2001-03-17' -> ''
+     data ('1999', 'rsssf:fiji99:107'): '1999-09-10' -> ''
+     data ('2002', 'rsssf:fiji02:124'): '2002-04-13' -> ''
+     data ('2004', 'rsssf:fiji04:177'): '2004-07-10' -> ''
+     data ('2000', 'rsssf:fiji00:73'): '2000-03-04' -> ''
+     data ('2001', 'rsssf:fiji01:211'): '2001-09-22' -> ''
+     data ('2004', 'rsssf:fiji04:161'): '2004-09-18' -> ''
+     data ('2002', 'rsssf:fiji02:80'): '2002-03-02' -> ''
+     data ('2004', 'rsssf:fiji04:114'): '2004-04-17' -> ''
+     data ('2004', 'rsssf:fiji04:92'): '2004-03-27' -> ''
+     data ('2003', 'rsssf:fiji03:121'): '2003-04-05' -> ''
+     gols_texto ('2004', 'rsssf:fiji04:112'): 'Osea Vakatalesau (2), Vijendra Deepak' -> ''
+     gols_texto ('2010', 'rsssf:fiji2010:200'): 'Joseph Mishra (2), Krishna Sami' -> ''
+     gols_texto ('2008', 'rsssf:fiji08:134'): 'Kamlesh Krishna (2), Uraia Loki, Tevita Cokocokovata' -> ''
+     gols_texto ('2008', 'rsssf:fiji08:39'): 'Esala Ali (2), Monit Chand, Rajnesh Raju (2)' -> ''
+     gols_texto ('2009', 'rsssf:fiji09:82'): 'Sumit Kumar (2), Nathan Kumar, Dinesh Mudaliar, Sandeep Nair' -> ''
+     gols_texto ('2008', 'rsssf:fiji08:81'): 'Epeli Saukuru (2)' -> ''
+     observacao ('2004', 'rsssf:fiji04:151'): '' -> 'data entre 10 e 11/07 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:116'): 'data aproximada (RSSSF: de 27 a 29/04)' -> 'data entre 27 e 29/04 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:fiji02:90'): '' -> 'data entre 9 e 10/03 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:fiji03:141'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:206'): 'data aproximada (RSSSF: de 22 a 24/09)' -> 'data entre 22 e 24/09 (a página dá só o intervalo)'
+     observacao ('2004', 'rsssf:fiji04:112'): '' -> 'data entre 17 e 18/04 (a página dá só o intervalo)'
+  [conferencia] linhas 50 -> 50; saíram 0; entraram 0; mudaram: gols_com_autor 5
+     gols_com_autor 2009: '54' -> '103'
+     gols_com_autor 2008: '42' -> '77'
+     gols_com_autor 2004: '5' -> '12'
+     gols_com_autor 2007: '40' -> '42'
+     gols_com_autor 2010: '43' -> '75'
+  [gols] 201 -> 326; partidas com nº de gols mudado 25: [('2004-0023', (0, 4)), ('2004-0036', (0, 3)), ('2007-0062', (0, 2)), ('2008-0002', (0, 5)), ('2008-0013', (0, 2)), ('2008-0027', (0, 5)), ('2008-0030', (0, 4)), ('2008-0078', (0, 5)), ('2008-0079', (0, 3)), ('2008-0080', (0, 9)), ('2008-0082', (0, 2)), ('2009-0007', (0, 5))]
+  varreduras: 43 em 24/12 -> 4 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 1999 1999-09-10 Lautoka: Lautoka 1-0 Suva (Fase única); Lautoka 1-0 Nasinu (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-09-16 Ba FC: Ba FC 7-0 Rewa (Fase única); Ba FC 0-0 Labasa (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-09-16 Labasa: Tavua 2-0 Labasa (Fase única); Ba FC 0-0 Labasa (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-09-16 Nadroga: Rewa 3-1 Nadroga (Fase única); Nadroga 1-1 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-09-16 Navua: Lautoka 5-0 Navua (Fase única); Rewa 2-2 Navua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-09-16 Rewa: Rewa 3-1 Nadroga (Fase única); Ba FC 7-0 Rewa (Fase única); Rewa 2-2 Navua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-09-16 Tavua: Tavua 2-0 Labasa (Fase única); Nadroga 1-1 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-10-20 Labasa: Nadi 7-3 Labasa (Fase única); Labasa 3-3 Nadroga (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-10-20 Nadroga: Suva 1-0 Nadroga (Fase única); Labasa 3-3 Nadroga (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-10-20 Navua: Rewa 1-2 Navua (Fase única); Navua 0-0 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-10-28 Ba FC: Nasinu 1-4 Ba FC (Fase única); Rewa 0-3 Ba FC (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-10-28 Nasinu: Nasinu 1-4 Ba FC (Fase única); Lautoka 1-2 Nasinu (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-10-28 Tavua: Tavua 3-4 Nadi (Fase única); Suva 3-0 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-11-11 Nasinu: Nadroga 0-0 Nasinu (Fase única); Nasinu 1-1 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2000 2000-11-11 Tavua: Rewa 1-0 Tavua (Fase única); Nasinu 1-1 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-03-09 Fiji Olympians: Fiji Olympians 1-1 Nadi (Fase única); Fiji Olympians 3-0 Nasinu (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-03-17 Fiji Olympians: Nadi 1-1 Fiji Olympians (Fase única); Nasinu 2-1 Fiji Olympians (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-03-24 Labasa: Tavua 1-1 Labasa (Fase única); Labasa 4-3 Rewa (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-03-24 Tavua: Tavua 1-1 Labasa (Fase única); Lautoka 0-2 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-15 Ba FC: Nadroga 1-1 Ba FC (Fase única); Ba FC 2-0 Suva (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Ba FC: Ba FC 2-1 Fiji Olympians (Fase única); Ba FC 2-0 Nadi (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Fiji Olympians: Ba FC 2-1 Fiji Olympians (Fase única); Fiji Olympians 8-2 Tavua (Fase única); Fiji Olympians 3-0 Rewa (Fase única); Nadroga 0-0 Fiji Olympians (Fase única); Lautoka 0-4 Fiji Olympians (Fase única); Tavua 0-1 Fiji Olympians (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Labasa: Suva 0-2 Labasa (Fase única); Labasa 2-1 Nasinu (Fase única); Labasa 1-0 Suva (Fase única); Labasa 3-1 Nadroga (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Lautoka: Lautoka 0-4 Fiji Olympians (Fase única); Nadroga 1-0 Lautoka (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Nadi: Ba FC 2-0 Nadi (Fase única); Nadi 1-2 Rewa (Fase única); Rewa 3-1 Nadi (Fase única); Nadi 2-0 Nasinu (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Nadroga: Nadroga 1-1 Navua (Fase única); Nadroga 0-0 Fiji Olympians (Fase única); Nadroga 1-0 Lautoka (Fase única); Labasa 3-1 Nadroga (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Nasinu: Labasa 2-1 Nasinu (Fase única); Nadi 2-0 Nasinu (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Navua: Nadroga 1-1 Navua (Fase única); Navua 0-0 Tavua (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Rewa: Nadi 1-2 Rewa (Fase única); Rewa 3-1 Nadi (Fase única); Fiji Olympians 3-0 Rewa (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Suva: Suva 0-2 Labasa (Fase única); Suva 2-0 Tavua (Fase única); Labasa 1-0 Suva (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2001 2001-09-22 Tavua: Fiji Olympians 8-2 Tavua (Fase única); Suva 2-0 Tavua (Fase única); Navua 0-0 Tavua (Fase única); Tavua 0-1 Fiji Olympians (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2003 2003-03-22 Labasa: Suva 1-1 Labasa (Fase única); Navua 0-1 Labasa (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2004 2004-05-21 Labasa: Nasinu 1-0 Labasa (Fase única); Navua 1-0 Labasa (Fase única)
+    (saiu) 2 jogos no mesmo dia: 2006 2006-08-19 Nadi: Nadi 1-1 Fiji Olympians (Fase única); Nadi 3-1 Nadroga (Fase única)
+    (saiu) jogo repetido: 2001 2001-09-15 Fiji Olympians x Labasa (2x)
+    (saiu) jogo repetido: 2001 2001-09-22 Fiji Olympians x Tavua (2x)
+    (saiu) jogo repetido: 2001 2001-09-22 Labasa x Suva (2x)
+    (saiu) jogo repetido: 2001 2001-09-22 Nadi x Rewa (2x)
+    (saiu) jogo repetido: 2001 2001-09-29 Labasa x Lautoka (2x)
+===== fij-2 =====
+total: edições 26 -> 26; jogos 526 -> 526; gols 1617 -> 1617; datas vazias 36 -> 40; fora da janela 0 -> 0
+  1999: vazias 2->5
+  2010: vazias 0->1
+  [partidas] linhas 526 -> 526; saíram 0; entraram 0; mudaram: data 4, id 12, observacao 4
+     data ('1999', 'rsssf:fiji99:327'): '1999-09-10' -> ''
+     data ('2010', 'rsssf:fiji2010:430'): '2010-05-15' -> ''
+     data ('1999', 'rsssf:fiji99:328'): '1999-09-10' -> ''
+     data ('1999', 'rsssf:fiji99:313'): '1999-04-17' -> ''
+     id ('1999', 'rsssf:fiji99:331'): '1999-0010' -> '1999-0007'
+     id ('2010', 'rsssf:fiji2010:445'): '2010-0009' -> '2010-0008'
+     id ('1999', 'rsssf:fiji99:327'): '1999-0008' -> '1999-0011'
+     id ('1999', 'rsssf:fiji99:323'): '1999-0011' -> '1999-0009'
+     id ('1999', 'rsssf:fiji99:320'): '1999-0007' -> '1999-0006'
+     id ('1999', 'rsssf:fiji99:324'): '1999-0012' -> '1999-0010'
+     observacao ('1999', 'rsssf:fiji99:327'): 'abandonado com 5-1; não vale na tabela; data aproximada (RSSSF: de 10 a 12/09)' -> 'abandonado com 5-1; não vale na tabela; data entre 10 e 12/09 (a página dá só o intervalo)'
+     observacao ('2010', 'rsssf:fiji2010:430'): 'data aproximada (RSSSF)' -> 'data entre 15 e 16/05 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:fiji99:328'): 'abandonado com 1-1; não vale na tabela; data aproximada (RSSSF: de 10 a 12/09)' -> 'abandonado com 1-1; não vale na tabela; data entre 10 e 12/09 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:fiji99:313'): '' -> 'data entre 17 e 18/04 (a página dá só o intervalo)'
+  varreduras: 27 em 24/12 -> 27 hoje; novos 0:
+===== fij-copa =====
+total: edições 35 -> 35; jogos 518 -> 518; gols 1174 -> 1174; datas vazias 38 -> 38; fora da janela 0 -> 0
+  varreduras: 125 em 24/12 -> 125 hoje; novos 0:
+===== kir-1 =====
+total: edições 17 -> 17; jogos 433 -> 433; gols 2079 -> 2079; datas vazias 10 -> 10; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== ncl-1 =====
+total: edições 76 -> 76; jogos 2473 -> 2473; gols 9963 -> 9963; datas vazias 17 -> 51; fora da janela 0 -> 0
+  1999: vazias 1->4
+  2000: vazias 0->2
+  2002: vazias 2->10
+  2003/04: vazias 1->5
+  2004/05: vazias 0->17
+  [partidas] linhas 2473 -> 2473; saíram 0; entraram 0; mudaram: data 34, observacao 34
+     data ('2004/05', 'rsssf:newcal05:72'): '2004-08-28' -> ''
+     data ('2002', 'rsssf:newcal02:130'): '2002-06-01' -> ''
+     data ('2004/05', 'rsssf:newcal05:177'): '2004-11-27' -> ''
+     data ('2000', 'rsssf:newcal00:38'): '2000-10-28' -> ''
+     data ('2002', 'rsssf:newcal02:137'): '2002-06-15' -> ''
+     data ('2002', 'rsssf:newcal02:136'): '2002-06-15' -> ''
+     data ('2000', 'rsssf:newcal00:37'): '2000-10-28' -> ''
+     data ('1999', 'rsssf:newcal99:113'): '1999-10-22' -> ''
+     data ('2004/05', 'rsssf:newcal05:167'): '2004-11-13' -> ''
+     data ('2002', 'rsssf:newcal02:132'): '2002-06-01' -> ''
+     data ('2004/05', 'rsssf:newcal05:169'): '2004-11-13' -> ''
+     data ('2004/05', 'rsssf:newcal05:168'): '2004-11-13' -> ''
+     data ('2003/04', 'rsssf:newcal04:223'): '2004-03-20' -> ''
+     data ('2004/05', 'rsssf:newcal05:83'): '2004-09-04' -> ''
+     data ('2004/05', 'rsssf:newcal05:82'): '2004-09-04' -> ''
+     data ('2004/05', 'rsssf:newcal05:73'): '2004-08-28' -> ''
+     data ('1999', 'rsssf:newcal99:112'): '1999-10-22' -> ''
+     data ('2002', 'rsssf:newcal02:138'): '2002-06-15' -> ''
+     data ('2003/04', 'rsssf:newcal04:225'): '2004-03-20' -> ''
+     data ('2002', 'rsssf:newcal02:135'): '2002-06-15' -> ''
+     data ('2004/05', 'rsssf:newcal05:178'): '2004-11-27' -> ''
+     data ('2002', 'rsssf:newcal02:131'): '2002-06-01' -> ''
+     data ('2004/05', 'rsssf:newcal05:179'): '2004-11-27' -> ''
+     data ('2004/05', 'rsssf:newcal05:84'): '2004-09-04' -> ''
+     data ('2004/05', 'rsssf:newcal05:74'): '2004-08-28' -> ''
+     data ('2004/05', 'rsssf:newcal05:85'): '2004-09-04' -> ''
+     data ('2002', 'rsssf:newcal02:129'): '2002-06-01' -> ''
+     data ('2004/05', 'rsssf:newcal05:181'): '2004-11-27' -> ''
+     data ('2004/05', 'rsssf:newcal05:75'): '2004-08-28' -> ''
+     data ('2003/04', 'rsssf:newcal04:224'): '2004-03-20' -> ''
+     data ('2004/05', 'rsssf:newcal05:71'): '2004-08-28' -> ''
+     data ('2004/05', 'rsssf:newcal05:180'): '2004-11-27' -> ''
+     data ('2003/04', 'rsssf:newcal04:222'): '2004-03-20' -> ''
+     data ('1999', 'rsssf:newcal99:111'): '1999-10-22' -> ''
+     observacao ('2004/05', 'rsssf:newcal05:72'): '' -> 'data entre 28 e 29/08 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:newcal02:130'): '' -> 'data entre 1 e 2/06 (a página dá só o intervalo)'
+     observacao ('2004/05', 'rsssf:newcal05:177'): '' -> 'data entre 27 e 28/11 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:38'): '' -> 'data entre 28 e 29/10 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:newcal02:137'): '' -> 'data entre 15 e 16/06 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:newcal02:136'): '' -> 'data entre 15 e 16/06 (a página dá só o intervalo)'
+  varreduras: 3 em 24/12 -> 3 hoje; novos 0:
+===== ncl-2 =====
+total: edições 21 -> 21; jogos 1287 -> 1287; gols 6497 -> 6497; datas vazias 117 -> 141; fora da janela 0 -> 0
+  2002: vazias 32->37
+  2004/05: vazias 7->13
+  2005/06: vazias 8->15
+  2007/08: vazias 13->14
+  2008/09: vazias 1->6
+  [partidas] linhas 1287 -> 1287; saíram 0; entraram 0; mudaram: data 24, observacao 24
+     data ('2004/05', 'rsssf:newcal05:558'): '2004-09-11' -> ''
+     data ('2002', 'rsssf:newcal02:616'): '2002-05-24' -> ''
+     data ('2002', 'rsssf:newcal02:618'): '2002-05-24' -> ''
+     data ('2004/05', 'rsssf:newcal05:556'): '2004-09-11' -> ''
+     data ('2005/06', 'rsssf:newcal06:587'): '2006-03-18' -> ''
+     data ('2008/09', 'rsssf:newcal09:716'): '2008-11-08' -> ''
+     data ('2005/06', 'rsssf:newcal06:721'): '2006-03-18' -> ''
+     data ('2005/06', 'rsssf:newcal06:586'): '2006-03-18' -> ''
+     data ('2002', 'rsssf:newcal02:614'): '2002-05-24' -> ''
+     data ('2002', 'rsssf:newcal02:615'): '2002-05-24' -> ''
+     data ('2007/08', 'rsssf:newcal08:746'): '2007-09-29' -> ''
+     data ('2008/09', 'rsssf:newcal09:717'): '2008-11-08' -> ''
+     data ('2008/09', 'rsssf:newcal09:714'): '2008-11-08' -> ''
+     data ('2008/09', 'rsssf:newcal09:715'): '2008-11-08' -> ''
+     data ('2008/09', 'rsssf:newcal09:713'): '2008-11-08' -> ''
+     data ('2004/05', 'rsssf:newcal05:562'): '2004-09-18' -> ''
+     data ('2004/05', 'rsssf:newcal05:563'): '2004-09-18' -> ''
+     data ('2005/06', 'rsssf:newcal06:722'): '2006-03-18' -> ''
+     data ('2005/06', 'rsssf:newcal06:723'): '2006-03-18' -> ''
+     data ('2005/06', 'rsssf:newcal06:585'): '2006-03-18' -> ''
+     data ('2005/06', 'rsssf:newcal06:589'): '2006-03-18' -> ''
+     data ('2004/05', 'rsssf:newcal05:557'): '2004-09-11' -> ''
+     data ('2002', 'rsssf:newcal02:617'): '2002-05-24' -> ''
+     data ('2004/05', 'rsssf:newcal05:564'): '2004-09-18' -> ''
+     observacao ('2004/05', 'rsssf:newcal05:558'): '' -> 'data entre 11 e 12/09 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:newcal02:616'): 'W.O.: vitória do Olympique Nouméa sem placar' -> 'W.O.: vitória do Olympique Nouméa sem placar; data entre 24 e 25/05 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:newcal02:618'): '' -> 'data entre 24 e 25/05 (a página dá só o intervalo)'
+     observacao ('2004/05', 'rsssf:newcal05:556'): 'W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3]' -> 'W.O. / decisão fora de campo: placar dado 0-3; RSSSF: [awarded 0-3]; data entre 11 e 12/09 (a página dá só o intervalo)'
+     observacao ('2005/06', 'rsssf:newcal06:587'): '' -> 'data entre 18 e 19/03 (a página dá só o intervalo)'
+     observacao ('2008/09', 'rsssf:newcal09:716'): '' -> 'data entre 8 e 9/11 (a página dá só o intervalo)'
+  varreduras: 1 em 24/12 -> 1 hoje; novos 0:
+===== ncl-copa =====
+total: edições 71 -> 71; jogos 549 -> 549; gols 2242 -> 2242; datas vazias 94 -> 94; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== nzl-1 =====
+total: edições 56 -> 56; jogos 7849 -> 7849; gols 27683 -> 27683; datas vazias 3875 -> 4047; fora da janela 0 -> 0
+  1997/98: vazias 1->91
+  1999: vazias 2->84
+  [partidas] linhas 7849 -> 7849; saíram 0; entraram 0; mudaram: data 172, observacao 172
+     data ('1999', 'rsssf:nz99:124'): '1999-05-08' -> ''
+     data ('1999', 'rsssf:nz99:309'): '1999-05-15' -> ''
+     data ('1997/98', 'rsssf:nz98:109'): '1998-01-17' -> ''
+     data ('1999', 'rsssf:nz99:145'): '1999-05-29' -> ''
+     data ('1999', 'rsssf:nz99:397'): '1999-08-28' -> ''
+     data ('1999', 'rsssf:nz99:358'): '1999-07-17' -> ''
+     data ('1997/98', 'rsssf:nz98:45'): '1997-11-08' -> ''
+     data ('1997/98', 'rsssf:nz98:36'): '1997-11-01' -> ''
+     data ('1997/98', 'rsssf:nz98:71'): '1997-11-29' -> ''
+     data ('1999', 'rsssf:nz99:98'): '1999-04-10' -> ''
+     data ('1997/98', 'rsssf:nz98:95'): '1997-12-20' -> ''
+     data ('1997/98', 'rsssf:nz98:151'): '1998-02-14' -> ''
+     data ('1999', 'rsssf:nz99:338'): '1999-06-26' -> ''
+     data ('1997/98', 'rsssf:nz98:149'): '1998-02-14' -> ''
+     data ('1997/98', 'rsssf:nz98:51'): '1997-11-15' -> ''
+     data ('1997/98', 'rsssf:nz98:205'): '1998-04-04' -> ''
+     data ('1999', 'rsssf:nz99:53'): '1999-03-14' -> ''
+     data ('1999', 'rsssf:nz99:357'): '1999-07-17' -> ''
+     data ('1997/98', 'rsssf:nz98:118'): '1998-01-24' -> ''
+     data ('1997/98', 'rsssf:nz98:115'): '1998-01-24' -> ''
+     data ('1997/98', 'rsssf:nz98:92'): '1997-12-20' -> ''
+     data ('1999', 'rsssf:nz99:104'): '1999-04-17' -> ''
+     data ('1997/98', 'rsssf:nz98:91'): '1997-12-20' -> ''
+     data ('1999', 'rsssf:nz99:95'): '1999-04-10' -> ''
+     data ('1999', 'rsssf:nz99:312'): '1999-05-15' -> ''
+     data ('1997/98', 'rsssf:nz98:37'): '1997-11-01' -> ''
+     data ('1999', 'rsssf:nz99:64'): '1999-03-21' -> ''
+     data ('1997/98', 'rsssf:nz98:35'): '1997-11-01' -> ''
+     data ('1999', 'rsssf:nz99:317'): '1999-05-29' -> ''
+     data ('1997/98', 'rsssf:nz98:75'): '1997-12-06' -> ''
+     data ('1997/98', 'rsssf:nz98:199'): '1998-03-28' -> ''
+     data ('1997/98', 'rsssf:nz98:179'): '1998-03-14' -> ''
+     data ('1997/98', 'rsssf:nz98:77'): '1997-12-06' -> ''
+     data ('1997/98', 'rsssf:nz98:63'): '1997-11-22' -> ''
+     data ('1997/98', 'rsssf:nz98:172'): '1998-03-07' -> ''
+     data ('1999', 'rsssf:nz99:73'): '1999-03-28' -> ''
+     data ('1999', 'rsssf:nz99:144'): '1999-05-29' -> ''
+     data ('1999', 'rsssf:nz99:340'): '1999-06-26' -> ''
+     data ('1999', 'rsssf:nz99:59'): '1999-03-21' -> ''
+     data ('1999', 'rsssf:nz99:311'): '1999-05-15' -> ''
+     observacao ('1999', 'rsssf:nz99:124'): '' -> 'data entre 8 e 9/05 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:nz99:309'): '' -> 'data entre 15 e 16/05 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:109'): 'data aproximada (RSSSF: de 17 a 18/01)' -> 'data entre 17 e 18/01 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:nz99:145'): '' -> 'data entre 29 e 30/05 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:nz99:397'): '' -> 'data entre 28 e 29/08 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:nz99:358'): '' -> 'data entre 17 e 18/07 (a página dá só o intervalo)'
+  varreduras: 7 em 24/12 -> 1 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Dunedin Technical: Northern Hearts 1-3 Dunedin Technical (Fase regional); Dunedin Technical 1-1 Nelson Suburbs (Fase regional)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-15 Nelson Suburbs: Caversham 2-4 Nelson Suburbs (Fase regional); Dunedin Technical 1-1 Nelson Suburbs (Fase regional)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-05-29 Northern Hearts: Marlborough 1-2 Northern Hearts (Fase regional); Nelson Suburbs 6-1 Northern Hearts (Fase regional)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-06-05 Dunedin Technical: Southland 0-5 Dunedin Technical (Fase regional); Dunedin Technical 8-1 Marlborough (Fase regional)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-06-05 Marlborough: Caversham 4-1 Marlborough (Fase regional); Dunedin Technical 8-1 Marlborough (Fase regional)
+    (saiu) 2 jogos no mesmo dia: 1999 1999-07-17 Caversham: Nelson Suburbs 3-1 Caversham (Fase regional); Marlborough 2-5 Caversham (Fase regional)
+===== nzl-2 =====
+total: edições 57 -> 57; jogos 20670 -> 20670; gols 74060 -> 74060; datas vazias 19020 -> 19063; fora da janela 0 -> 0
+  2000: vazias 290->299
+  2001: vazias 327->332
+  2002: vazias 189->211
+  2003: vazias 193->200
+  [partidas] linhas 20670 -> 20670; saíram 1; entraram 0; mudaram: data 42, observacao 42
+     saíram (amostra): [('2001', 'unzs:Capital_2001:10|rsssf:nz01:1428')]
+     data ('2000', 'unzs:Capital_2000:4|rsssf:nz00:1311'): '2000-04-01' -> ''
+     data ('2003', 'unzs:Capital_2003:6|rsssf:nz03:1373'): '2003-04-19' -> ''
+     data ('2002', 'unzs:Capital_2002:3|rsssf:nz02:1359'): '2002-06-22' -> ''
+     data ('2002', 'unzs:Capital_2002:5|rsssf:nz02:1310'): '2002-05-11' -> ''
+     data ('2002', 'unzs:Capital_2002:9|rsssf:nz02:1312'): '2002-05-11' -> ''
+     data ('2003', 'unzs:Capital_2003:3|rsssf:nz03:1369'): '2003-04-19' -> ''
+     data ('2001', 'unzs:Capital_2001:2|rsssf:nz01:1364'): '2001-05-18' -> ''
+     data ('2002', 'unzs:Capital_2002:10|rsssf:nz02:1278'): '2002-04-05' -> ''
+     data ('2002', 'unzs:Capital_2002:10|rsssf:nz02:1294'): '2002-04-19' -> ''
+     data ('2001', 'unzs:Capital_2001:8|rsssf:nz01:1362'): '2001-05-18' -> ''
+     data ('2003', 'unzs:Capital_2003:7|rsssf:nz03:1388'): '2003-04-26' -> ''
+     data ('2003', 'unzs:Capital_2003:9|rsssf:nz03:1387'): '2003-04-26' -> ''
+     data ('2000', 'unzs:Capital_2000:5|rsssf:nz00:1298'): '2000-03-26' -> ''
+     data ('2000', 'unzs:FootballSouth_2000:1|rsssf:nz00:431'): '2000-04-01' -> ''
+     data ('2001', 'unzs:Capital_2001:6|rsssf:nz01:1351'): '2001-05-12' -> ''
+     data ('2000', 'unzs:Capital_2000:7|rsssf:nz00:1303'): '2000-03-26' -> ''
+     data ('2000', 'unzs:Capital_2000:2|rsssf:nz00:1315'): '2000-04-01' -> ''
+     data ('2002', 'unzs:Capital_2002:3|rsssf:nz02:1302'): '2002-04-27' -> ''
+     data ('2002', 'unzs:Capital_2002:5|rsssf:nz02:1411'): '2002-07-27' -> ''
+     data ('2002', 'unzs:Capital_2002:9|rsssf:nz02:1297'): '2002-04-19' -> ''
+     data ('2002', 'unzs:Capital_2002:5|rsssf:nz02:1368'): '2002-06-29' -> ''
+     data ('2000', 'unzs:Capital_2000:2|rsssf:nz00:1300'): '2000-03-26' -> ''
+     data ('2003', 'unzs:Capital_2003:4|rsssf:nz03:1371'): '2003-04-19' -> ''
+     data ('2003', 'unzs:Capital_2003:9|rsssf:nz03:1344'): '2003-04-05' -> ''
+     data ('2002', 'unzs:Capital_2002:1|rsssf:nz02:1377'): '2002-07-06' -> ''
+     data ('2001', 'unzs:Capital_2001:5|rsssf:nz01:1349'): '2001-05-12' -> ''
+     data ('2002', 'unzs:Capital_2002:5|rsssf:nz02:1279'): '2002-04-05' -> ''
+     data ('2002', 'unzs:Capital_2002:5|rsssf:nz02:1295'): '2002-04-19' -> ''
+     data ('2002', 'unzs:Capital_2002:2|rsssf:nz02:1304'): '2002-04-27' -> ''
+     data ('2000', 'unzs:Capital_2000:3|rsssf:nz00:1305'): '2000-03-26' -> ''
+     data ('2002', 'unzs:Capital_2002:2|rsssf:nz02:1375'): '2002-07-06' -> ''
+     data ('2003', 'unzs:Capital_2003:2|rsssf:nz03:1340'): '2003-04-05' -> ''
+     data ('2000', 'unzs:FootballSouth_2000:5|rsssf:nz00:489'): '2000-04-29' -> ''
+     data ('2000', 'unzs:Capital_2000:8|rsssf:nz00:1313'): '2000-04-01' -> ''
+     data ('2002', 'unzs:Capital_2002:2|rsssf:nz02:1361'): '2002-06-22' -> ''
+     data ('2002', 'unzs:Capital_2002:9|rsssf:nz02:1286'): '2002-04-13' -> ''
+     data ('2002', 'unzs:Capital_2002:1|rsssf:nz02:1415'): '2002-07-27' -> ''
+     data ('2002', 'unzs:Capital_2002:3|rsssf:nz02:1313'): '2002-05-11' -> ''
+     data ('2002', 'unzs:Capital_2002:1|rsssf:nz02:1281'): '2002-04-05' -> ''
+     data ('2002', 'unzs:Capital_2002:3|rsssf:nz02:1287'): '2002-04-13' -> ''
+     observacao ('2000', 'unzs:Capital_2000:4|rsssf:nz00:1311'): 'data e rodada da RSSSF' -> 'rodada da RSSSF; data entre 1 e 2/04 (a página dá só o intervalo)'
+     observacao ('2003', 'unzs:Capital_2003:6|rsssf:nz03:1373'): 'data e rodada da RSSSF' -> 'rodada da RSSSF; data entre 19 e 20/04 (a página dá só o intervalo)'
+     observacao ('2002', 'unzs:Capital_2002:3|rsssf:nz02:1359'): 'data e rodada da RSSSF' -> 'rodada da RSSSF; data entre 22 e 23/06 (a página dá só o intervalo)'
+     observacao ('2002', 'unzs:Capital_2002:5|rsssf:nz02:1310'): 'data e rodada da RSSSF' -> 'rodada da RSSSF; data entre 11 e 12/05 (a página dá só o intervalo)'
+     observacao ('2002', 'unzs:Capital_2002:9|rsssf:nz02:1312'): 'data e rodada da RSSSF' -> 'rodada da RSSSF; data entre 11 e 12/05 (a página dá só o intervalo)'
+     observacao ('2003', 'unzs:Capital_2003:3|rsssf:nz03:1369'): 'data e rodada da RSSSF' -> 'rodada da RSSSF; data entre 19 e 20/04 (a página dá só o intervalo)'
+  varreduras: 3 em 24/12 -> 3 hoje; novos 0:
+===== nzl-copa =====
+total: edições 98 -> 98; jogos 8361 -> 8360; gols 36712 -> 36706; datas vazias 4771 -> 5205; fora da janela 0 -> 0
+  1998: vazias 4->8
+  1999: vazias 124->128
+  2000: vazias 6->16
+  2001: vazias 11->47
+  2002: vazias 18->83
+  2003: vazias 12->14
+  2004: jogos 133->132; gols 600->594; vazias 7->5
+  2005: vazias 3->79
+  2006: vazias 2->70
+  2007: vazias 0->68
+  2008: vazias 102->116
+  2009: vazias 0->88
+  2014: vazias 0->1
+  [partidas] linhas 8361 -> 8360; saíram 1; entraram 0; mudaram: data 438, grupo 1, id 320, observacao 438
+     saíram (amostra): [('2004', 'rsssf:nz04:1384')]
+     data ('2006', 'unzs:2006:65:1|rsssf:nz06:767|wikipedia:2006:486'): '2006-06-17' -> ''
+     data ('2007', 'unzs:2007:71:5|rsssf:nz07:533|wikipedia:2007:744'): '2007-07-14' -> ''
+     data ('2002', 'unzs:2002:50:5|rsssf:nz02:503|wikipedia:2002:200'): '2002-05-04' -> ''
+     data ('2002', 'unzs:2002:14:5|rsssf:nz02:430'): '2002-04-13' -> ''
+     data ('2009', 'unzs:2009:45:5|rsssf:nz09:246'): '2009-04-25' -> ''
+     data ('2009', 'unzs:2009:70:5|rsssf:nz09:318|wikipedia:2009:583'): '2009-06-01' -> ''
+     data ('2005', 'unzs:2005:15:1|rsssf:nz05:404'): '2005-05-07' -> ''
+     data ('2006', 'unzs:2006:30:5|rsssf:nz06:654'): '2006-05-20' -> ''
+     data ('2008', 'unzs:2008:64:5|rsssf:nz08:287|wikipedia:2008:457'): '2008-06-14' -> ''
+     data ('2005', 'unzs:2005:39:5|rsssf:nz05:445|wikipedia:2005:64'): '2005-05-21' -> ''
+     data ('2001', 'unzs:2001:53:1|rsssf:nz01:525|wikipedia:2001:271'): '2001-05-26' -> ''
+     data ('2006', 'unzs:2006:68:5|rsssf:nz06:763|wikipedia:2006:570'): '2006-06-17' -> ''
+     data ('2009', 'unzs:2009:73:5|rsssf:nz09:324|wikipedia:2009:634'): '2009-06-01' -> ''
+     data ('2002', 'unzs:2002:67:5|rsssf:nz02:562|wikipedia:2002:565'): '2002-06-02' -> ''
+     data ('2002', 'unzs:2002:49:1|rsssf:nz02:498|wikipedia:2002:152'): '2002-05-04' -> ''
+     data ('2005', 'unzs:2005:29:1|rsssf:nz05:391'): '2005-05-07' -> ''
+     data ('1998', 'unzs:1998:68:1|rsssf:nz98:433|wikipedia:1998:710'): '1998-06-20' -> ''
+     data ('2001', 'unzs:2001:46:5|rsssf:nz01:511|wikipedia:2001:115'): '2001-05-26' -> ''
+     data ('2007', 'unzs:2007:31:5|rsssf:nz07:383'): '2007-05-19' -> ''
+     data ('2005', 'unzs:2005:39:1|rsssf:nz05:474|wikipedia:2005:52'): '2005-05-21' -> ''
+     data ('2002', 'unzs:2002:11:1|rsssf:nz02:396'): '2002-04-13' -> ''
+     data ('2009', 'unzs:2009:36:1|rsssf:nz09:232'): '2009-04-25' -> ''
+     data ('2002', 'unzs:2002:15:5|rsssf:nz02:405'): '2002-04-13' -> ''
+     data ('2001', 'unzs:2001:51:1|rsssf:nz01:522|wikipedia:2001:223'): '2001-05-26' -> ''
+     data ('2009', 'unzs:2009:12:1|rsssf:nz09:201'): '2009-04-25' -> ''
+     data ('2006', 'unzs:2006:17:5|rsssf:nz06:690'): '2006-05-20' -> ''
+     data ('2005', 'unzs:2005:53:5|rsssf:nz05:479|wikipedia:2005:400'): '2005-05-21' -> ''
+     data ('2007', 'unzs:2007:11:5|rsssf:nz07:365'): '2007-05-19' -> ''
+     data ('2009', 'unzs:2009:73:1|rsssf:nz09:323|wikipedia:2009:622'): '2009-06-01' -> ''
+     data ('2002', 'unzs:2002:6:1|rsssf:nz02:424'): '2002-04-13' -> ''
+     data ('2007', 'unzs:2007:62:1|rsssf:nz07:487|wikipedia:2007:546'): '2007-06-16' -> ''
+     data ('2007', 'unzs:2007:60:5|rsssf:nz07:500|wikipedia:2007:510'): '2007-06-16' -> ''
+     data ('2006', 'unzs:2006:20:5|rsssf:nz06:646'): '2006-05-20' -> ''
+     data ('2007', 'unzs:2007:32:5|rsssf:nz07:384'): '2007-05-19' -> ''
+     data ('2000', 'unzs:2000:10:1|rsssf:nz00:432'): '2000-04-01' -> ''
+     data ('2001', 'unzs:2001:60:1|rsssf:nz01:554|wikipedia:2001:418'): '2001-06-09' -> ''
+     data ('2005', 'unzs:2005:34:5|rsssf:nz05:413'): '2005-05-07' -> ''
+     data ('2007', 'unzs:2007:60:1|rsssf:nz07:493|wikipedia:2007:498'): '2007-06-16' -> ''
+     data ('2006', 'unzs:2006:36:1|rsssf:nz06:658'): '2006-05-20' -> ''
+     data ('2005', 'unzs:2005:6:5|rsssf:nz05:367'): '2005-05-07' -> ''
+     grupo ('1971', 'unzs:1971:37:1|rsssf:nz71:226|wikipedia:1971:404'): 'Wellington' -> ''
+     id ('2000', 'unzs:2000:27:5|rsssf:nz00:447'): '2000-0053' -> '2000-0050'
+     id ('2007', 'unzs:2007:71:5|rsssf:nz07:533|wikipedia:2007:744'): '2007-0118' -> '2007-0119'
+     id ('2002', 'unzs:2002:50:5|rsssf:nz02:503|wikipedia:2002:200'): '2002-0096' -> '2002-0097'
+     id ('2004', 'unzs:2004:70:1|rsssf:nz04:1608|wikipedia:2004:663'): '2004-0122' -> '2004-0121'
+     id ('2005', 'unzs:2005:15:1|rsssf:nz05:404'): '2005-0017' -> '2005-0029'
+     id ('2014', 'unzs:2014:13:4|rsssf:nz2014:209|wikipedia:2014:463'): '2014-0018' -> '2014-0017'
+     observacao ('2006', 'unzs:2006:65:1|rsssf:nz06:767|wikipedia:2006:486'): 'data da RSSSF; data aproximada (RSSSF: de 17 a 26/06)' -> 'data entre 17 e 26/06 (a página dá só o intervalo)'
+     observacao ('2007', 'unzs:2007:71:5|rsssf:nz07:533|wikipedia:2007:744'): 'depois da prorrogação; data da RSSSF; data aproximada (RSSSF: de 14 a 22/07)' -> 'depois da prorrogação; data entre 14 e 22/07 (a página dá só o intervalo)'
+     observacao ('2002', 'unzs:2002:50:5|rsssf:nz02:503|wikipedia:2002:200'): 'data da RSSSF' -> 'data entre 4 e 5/05 (a página dá só o intervalo)'
+     observacao ('2002', 'unzs:2002:14:5|rsssf:nz02:430'): 'W.O. a favor do Waitaki Boys High School; o Ultimate NZ Soccer dá 2-0; data da RSSSF' -> 'W.O. a favor do Waitaki Boys High School; o Ultimate NZ Soccer dá 2-0; data entre 13 e 14/04 (a página dá só o intervalo)'
+     observacao ('2009', 'unzs:2009:45:5|rsssf:nz09:246'): 'data da RSSSF' -> 'data entre 16 e 23/05 (a página dá só o intervalo)'
+     observacao ('2009', 'unzs:2009:70:5|rsssf:nz09:318|wikipedia:2009:583'): 'data da RSSSF' -> 'data entre 13 e 20/06 (a página dá só o intervalo)'
+  [classificacao_final] linhas 8430 -> 8430; saíram 0; entraram 0; mudaram: derrotas 1, gols_contra 2, gols_pro 2, jogos 2, pontos 1, vitorias 1
+     derrotas ('2004', 'Whangarei'): '2' -> '1'
+     gols_contra ('2004', 'Whangarei'): '9' -> '4'
+     gols_contra ('2004', 'Kerikeri'): '18' -> '17'
+     gols_pro ('2004', 'Whangarei'): '4' -> '3'
+     gols_pro ('2004', 'Kerikeri'): '20' -> '15'
+     jogos ('2004', 'Whangarei'): '4' -> '3'
+     jogos ('2004', 'Kerikeri'): '6' -> '5'
+     pontos ('2004', 'Kerikeri'): '15' -> '12'
+     vitorias ('2004', 'Kerikeri'): '5' -> '4'
+  [clubes] linhas 662 -> 662; saíram 0; entraram 0; mudaram: nomes_fonte 1
+     nomes_fonte Whangarei: 'rsssf:FC Whangarei:2000-2005|rsssf:Whangarei:1967-2019|rsssf:Whangarei Marist:2004|unzs:Whangarei:1967-2019|wikipedia:Whangarei:1967-2019' -> 'rsssf:FC Whangarei:2000-2005|rsssf:Whangarei:1967-2019|unzs:Whangarei:1967-2019|wikipedia:Whangarei:1967-2019'
+  [conferencia] linhas 98 -> 98; saíram 0; entraram 0; mudaram: gols 1, jogos 1, jogos_esperados 1
+     gols 2004: '600' -> '594'
+     jogos 2004: '133' -> '132'
+     jogos_esperados 2004: '133' -> '132'
+  [gols] 4934 -> 4934; partidas com nº de gols mudado 16: [('2004-0118', (0, 10)), ('2004-0119', (10, 5)), ('2004-0120', (5, 3)), ('2004-0121', (3, 5)), ('2004-0122', (5, 3)), ('2004-0123', (3, 5)), ('2004-0124', (5, 7)), ('2004-0125', (7, 2)), ('2004-0126', (2, 0)), ('2004-0127', (0, 5)), ('2004-0128', (5, 1)), ('2004-0129', (1, 3))]
+  varreduras: 62 em 24/12 -> 0 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Bay Olympic: Glenfield Rovers 2-3 Bay Olympic (5ª fase); Ngaruawahia United 2-1 Bay Olympic (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Central United: Tauranga City 1-2 Central United (5ª fase); Central United 2-1 Western Suburbs (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Dunedin Technical: Dunedin Technical 2-0 Christchurch Technical (5ª fase); Tawa 0-5 Dunedin Technical (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Ellerslie: Oratia United 0-5 Ellerslie (5ª fase); Metro FC 3-1 Ellerslie (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Metro FC: Metro FC 1-0 West Auckland (5ª fase); Metro FC 3-1 Ellerslie (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Ngaruawahia United: Ngaruawahia United 1-0 Hamilton Wanderers (5ª fase); Ngaruawahia United 2-1 Bay Olympic (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Tawa: Tawa 2-1 North Wellington (5ª fase); Tawa 0-5 Dunedin Technical (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 1998 1998-06-20 Western Suburbs: Western Suburbs 3-2 Wellington Olympic (5ª fase); Central United 2-1 Western Suburbs (Quartas de final)
+    (saiu) 2 jogos no mesmo dia: 2004 2004-05-01 Whangarei: Whangarei - Papatoetoe (2ª fase); Whangarei 1-5 Kerikeri (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Bohemian Celtic: Glen Eden United 1-4 Bohemian Celtic (1ª fase); Whangarei 1-2 Bohemian Celtic (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Eastbourne: Porirua City 0-1 Eastbourne (1ª fase); Eastbourne 0-10 Western Suburbs (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Hamilton North: Hamilton North 2-1 West Hamilton United (1ª fase); Claudelands Rovers 5-1 Hamilton North (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Invercargill Old Boys: Southend United 1-1 Invercargill Old Boys (1ª fase); Green Island 0-3 Invercargill Old Boys (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Island Bay United: Wellington Marist 1-2 Island Bay United (1ª fase); Island Bay United 0-4 Miramar Rangers (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Kapiti Coast United: Upper Hutt City 1-2 Kapiti Coast United (1ª fase); Kapiti Coast United 1-3 Wellington United (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Kerikeri: Western Springs 1-2 Kerikeri (1ª fase); Kerikeri 4-1 Waitemata (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Mount Albert Grammar: Mount Albert Grammar 4-1 Old Blues (1ª fase); Mount Albert Grammar 0-3 Papatoetoe (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Naenae: Brooklyn Northern United 1-2 Naenae (1ª fase); Stop Out 3-2 Naenae (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 North Wellington: North Wellington 2-1 Wellington College (1ª fase); North Wellington 0-3 Tawa (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 O'Carrolls: Okaihau/Kaeo United 0-6 O'Carrolls (1ª fase); O'Carrolls 3-1 Taupo (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Stokes Valley: Victoria University 2-3 Stokes Valley (1ª fase); Petone 6-1 Stokes Valley (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Stop Out: Wainuiomata 3-5 Stop Out (1ª fase); Stop Out 3-2 Naenae (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Tawa: Tawa 4-1 Douglas Villa (1ª fase); North Wellington 0-3 Tawa (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Te Atatu: Te Atatu 3-1 Otahuhu United (1ª fase); Te Atatu 3-1 Huntly Thistle (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Te Puke United: Tauranga Boys High School 0-1 Te Puke United (1ª fase); Te Puke United 3-1 Otorohanga Wanderers (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Waitemata: Waitemata 2-1 Pukekohe (1ª fase); Kerikeri 4-1 Waitemata (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Waterside Karori: Paekakariki 1-4 Waterside Karori (1ª fase); Wairarapa United 1-1 Waterside Karori (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 West End: West End 9-0 Redemption (1ª fase); Queenstown Rovers 8-1 West End (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Westlake Boys High School: Westlake Boys High School 3-1 Beachlands Maraetai (1ª fase); Mt Albert-Ponsonby 6-1 Westlake Boys High School (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-04-25 Whangarei: Internationale 2-5 Whangarei (1ª fase); Whangarei 1-2 Bohemian Celtic (2ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Bohemian Celtic: Bohemian Celtic 1-1 Albany United (3ª fase); Metro FC 3-0 Bohemian Celtic (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Caversham: Caversham 5-1 Northern AFC (3ª fase); Invercargill Old Boys 0-6 Caversham (4ª fase); Caversham 3-0 Dunedin Technical (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Central United: Central United 2-0 Warkworth (3ª fase); Onehunga-Mangere United 0-6 Central United (4ª fase); Waitakere City 3-2 Central United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Christchurch United: Cashmere Wanderers 1-5 Christchurch United (3ª fase); Christchurch United 0-1 Woolston Technical (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Dunedin Technical: Dunedin Technical 3-0 Roslyn-Wakari (3ª fase); Otago University 1-3 Dunedin Technical (4ª fase); Caversham 3-0 Dunedin Technical (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 East Coast Bays: East Coast Bays 4-0 Claudelands Rovers (3ª fase); Manurewa 1-1 East Coast Bays (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Eastern Suburbs: Eastern Suburbs 2-1 Mt Albert-Ponsonby (3ª fase); Waitakere City 5-1 Eastern Suburbs (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Ellerslie: O'Carrolls 3-4 Ellerslie (3ª fase); Ellerslie 0-1 Forrest Hill-Milford United (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Ferrymead Bays: Ferrymead Bays 0-0 Nomads United (3ª fase); Ferrymead Bays 0-0 Nelson Suburbs (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Forrest Hill-Milford United: Melville United 2-3 Forrest Hill-Milford United (3ª fase); Ellerslie 0-1 Forrest Hill-Milford United (4ª fase); Glenfield Rovers 2-5 Forrest Hill-Milford United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Glenfield Rovers: Birkenhead United 2-4 Glenfield Rovers (3ª fase); Papatoetoe 1-2 Glenfield Rovers (4ª fase); Glenfield Rovers 2-5 Forrest Hill-Milford United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Hamilton Wanderers: Hamilton Wanderers 2-0 Papakura City (3ª fase); Three Kings United 4-1 Hamilton Wanderers (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Invercargill Old Boys: Invercargill Old Boys 3-1 Waihopai (3ª fase); Invercargill Old Boys 0-6 Caversham (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Lynn-Avon United: Lynn-Avon United 7-2 Mangere United (3ª fase); Lynn-Avon United 4-3 Takapuna (4ª fase); Lynn-Avon United 1-2 Three Kings United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Manurewa: Manurewa 1-0 Ngaruawahia United (3ª fase); Manurewa 1-1 East Coast Bays (4ª fase); Manurewa 3-1 Metro FC (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Maycenvale United: Maycenvale United 5-2 Feilding United (3ª fase); Miramar Rangers 10-2 Maycenvale United (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Metro FC: Metro FC 2-0 Onehunga Sports (3ª fase); Metro FC 3-0 Bohemian Celtic (4ª fase); Manurewa 3-1 Metro FC (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Miramar Rangers: Miramar Rangers 2-1 Western Suburbs (3ª fase); Miramar Rangers 10-2 Maycenvale United (4ª fase); Miramar Rangers 6-1 Wellington United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Nelson Suburbs: Nelson City 0-6 Nelson Suburbs (3ª fase); Ferrymead Bays 0-0 Nelson Suburbs (4ª fase); Nelson Suburbs 2-0 Woolston Technical (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Onehunga-Mangere United: Onehunga-Mangere United 4-0 Te Puke United (3ª fase); Onehunga-Mangere United 0-6 Central United (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Otago University: Queenstown Rovers 0-1 Otago University (3ª fase); Otago University 1-3 Dunedin Technical (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Palmerston North End: Napier City Rovers 0-1 Palmerston North End (3ª fase); Waterside Karori 3-2 Palmerston North End (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Papatoetoe: Waiuku 1-3 Papatoetoe (3ª fase); Papatoetoe 1-2 Glenfield Rovers (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Red Sox Manawatu: Red Sox Manawatu 4-0 Western (Taranaki) (3ª fase); Wellington Olympic 4-2 Red Sox Manawatu (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Takapuna: Kerikeri 0-1 Takapuna (3ª fase); Lynn-Avon United 4-3 Takapuna (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Taradale: Taradale 4-0 Moturoa (3ª fase); Wellington United 6-0 Taradale (4ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Three Kings United: Three Kings United 13-2 Te Atatu (3ª fase); Three Kings United 4-1 Hamilton Wanderers (4ª fase); Lynn-Avon United 1-2 Three Kings United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Waitakere City: Waitakere City 9-0 Bay Olympic (3ª fase); Waitakere City 5-1 Eastern Suburbs (4ª fase); Waitakere City 3-2 Central United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Waterside Karori: Waterside Karori 2-0 Tawa (3ª fase); Waterside Karori 3-2 Palmerston North End (4ª fase); Wellington Olympic 2-1 Waterside Karori (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Wellington Olympic: Wellington Olympic 2-0 Petone (3ª fase); Wellington Olympic 4-2 Red Sox Manawatu (4ª fase); Wellington Olympic 2-1 Waterside Karori (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Wellington United: Wellington United 1-0 Stop Out (3ª fase); Wellington United 6-0 Taradale (4ª fase); Miramar Rangers 6-1 Wellington United (5ª fase)
+    (saiu) 2 jogos no mesmo dia: 2009 2009-06-01 Woolston Technical: Coastal Spirit 1-3 Woolston Technical (3ª fase); Christchurch United 0-1 Woolston Technical (4ª fase); Nelson Suburbs 2-0 Woolston Technical (5ª fase)
+===== png-1 =====
+total: edições 19 -> 19; jogos 1337 -> 1337; gols 4704 -> 4704; datas vazias 1 -> 1; fora da janela 0 -> 0
+  varreduras: 5 em 24/12 -> 5 hoje; novos 0:
+===== sam-1 =====
+total: edições 36 -> 36; jogos 1451 -> 1451; gols 7306 -> 7306; datas vazias 39 -> 39; fora da janela 0 -> 0
+  varreduras: 1 em 24/12 -> 1 hoje; novos 0:
+===== sam-2 =====
+total: edições 13 -> 13; jogos 288 -> 288; gols 1373 -> 1373; datas vazias 0 -> 0; fora da janela 0 -> 0
+  varreduras: 10 em 24/12 -> 10 hoje; novos 0:
+===== sam-copa =====
+total: edições 9 -> 9; jogos 58 -> 58; gols 211 -> 211; datas vazias 12 -> 12; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== sol-1 =====
+total: edições 25 -> 25; jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 3 -> 3; fora da janela 0 -> 0
+  varreduras: 6 em 24/12 -> 6 hoje; novos 0:
+===== sol-copa =====
+total: edições 2 -> 2; jogos 24 -> 24; gols 113 -> 113; datas vazias 0 -> 0; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tah-1 =====
+total: edições 79 -> 79; jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 124 -> 214; fora da janela 0 -> 0
+  1970: vazias 0->4
+  1971: vazias 0->8
+  2002/03: vazias 7->63
+  2003/04: vazias 37->53
+  2004/05: vazias 3->5
+  2006/07: vazias 17->21
+  [partidas] linhas 2647 -> 2647; saíram 0; entraram 0; mudaram: data 90, observacao 90
+     data ('2002/03', 'rsssf:tahiti03:87'): '2002-10-24' -> ''
+     data ('2002/03', 'rsssf:tahiti03:107'): '2002-11-14' -> ''
+     data ('2002/03', 'rsssf:tahiti03:222'): '2003-03-08' -> ''
+     data ('2002/03', 'rsssf:tahiti03:103'): '2002-11-07' -> ''
+     data ('2004/05', 'rsssf:tahiti05:35'): '2005-01-29' -> ''
+     data ('2002/03', 'rsssf:tahiti03:125'): '2002-12-05' -> ''
+     data ('2002/03', 'rsssf:tahiti03:317'): '2003-03-08' -> ''
+     data ('2002/03', 'rsssf:tahiti03:252'): '2003-04-11' -> ''
+     data ('2002/03', 'rsssf:tahiti03:242'): '2003-04-04' -> ''
+     data ('2003/04', 'rsssf:tahiti04:64'): '2003-10-04' -> ''
+     data ('2006/07', 'rsssf:tahiti07:41'): '2006-09-07' -> ''
+     data ('2002/03', 'rsssf:tahiti03:66'): '2002-10-03' -> ''
+     data ('2002/03', 'rsssf:tahiti03:34'): '2002-09-05' -> ''
+     data ('2002/03', 'rsssf:tahiti03:237'): '2003-03-29' -> ''
+     data ('2002/03', 'rsssf:tahiti03:100'): '2002-11-07' -> ''
+     data ('2002/03', 'rsssf:tahiti03:56'): '2002-09-26' -> ''
+     data ('2002/03', 'rsssf:tahiti03:250'): '2003-04-11' -> ''
+     data ('2006/07', 'rsssf:tahiti07:40'): '2006-09-07' -> ''
+     data ('2003/04', 'rsssf:tahiti04:109'): '2003-12-06' -> ''
+     data ('2002/03', 'rsssf:tahiti03:93'): '2002-10-30' -> ''
+     data ('2002/03', 'rsssf:tahiti03:96'): '2002-10-30' -> ''
+     data ('2003/04', 'rsssf:tahiti04:68'): '2003-10-04' -> ''
+     data ('2002/03', 'rsssf:tahiti03:322'): '2003-03-15' -> ''
+     data ('2002/03', 'rsssf:tahiti03:41'): '2002-09-12' -> ''
+     data ('2002/03', 'rsssf:tahiti03:275'): '2003-05-03' -> ''
+     data ('2002/03', 'rsssf:tahiti03:256'): '2003-04-18' -> ''
+     data ('2003/04', 'rsssf:tahiti04:66'): '2003-10-04' -> ''
+     data ('2003/04', 'rsssf:tahiti04:115'): '2004-01-17' -> ''
+     data ('1971', 'rsssf:tahiti71:140'): '1971-05-22' -> ''
+     data ('2004/05', 'rsssf:tahiti05:36'): '2005-01-29' -> ''
+     data ('2003/04', 'rsssf:tahiti04:222'): '2004-03-06' -> ''
+     data ('2003/04', 'rsssf:tahiti04:108'): '2003-12-06' -> ''
+     data ('2003/04', 'rsssf:tahiti04:179'): '2004-03-06' -> ''
+     data ('2006/07', 'rsssf:tahiti07:42'): '2006-09-07' -> ''
+     data ('2003/04', 'rsssf:tahiti04:106'): '2003-12-06' -> ''
+     data ('2002/03', 'rsssf:tahiti03:353'): '2003-04-18' -> ''
+     data ('2002/03', 'rsssf:tahiti03:336'): '2003-04-04' -> ''
+     data ('2002/03', 'rsssf:tahiti03:234'): '2003-03-29' -> ''
+     data ('2002/03', 'rsssf:tahiti03:329'): '2003-03-29' -> ''
+     data ('2003/04', 'rsssf:tahiti04:107'): '2003-12-06' -> ''
+     observacao ('2002/03', 'rsssf:tahiti03:87'): '' -> 'data entre 24 e 25/10 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:107'): '' -> 'data entre 14 e 15/11 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:222'): 'data aproximada (RSSSF)' -> 'data entre 8 e 9/03 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:103'): '' -> 'data entre 7 e 8/11 (a página dá só o intervalo)'
+     observacao ('2004/05', 'rsssf:tahiti05:35'): 'data aproximada (RSSSF)' -> 'data entre 29 e 30/01 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:125'): '' -> 'data entre 5 e 6/12 (a página dá só o intervalo)'
+  varreduras: 3 em 24/12 -> 3 hoje; novos 0:
+===== tah-2 =====
+total: edições 31 -> 31; jogos 1995 -> 1995; gols 8715 -> 8715; datas vazias 86 -> 91; fora da janela 0 -> 0
+  2007/08: vazias 26->31
+  [partidas] linhas 1995 -> 1995; saíram 0; entraram 0; mudaram: data 5, observacao 5
+     data ('2007/08', 'rsssf:tahiti08:617'): '2007-09-22' -> ''
+     data ('2007/08', 'rsssf:tahiti08:620'): '2007-09-22' -> ''
+     data ('2007/08', 'rsssf:tahiti08:618'): '2007-09-22' -> ''
+     data ('2007/08', 'rsssf:tahiti08:619'): '2007-09-22' -> ''
+     data ('2007/08', 'rsssf:tahiti08:621'): '2007-09-22' -> ''
+     observacao ('2007/08', 'rsssf:tahiti08:617'): '' -> 'data entre 22 e 23/09 (a página dá só o intervalo)'
+     observacao ('2007/08', 'rsssf:tahiti08:620'): '' -> 'data entre 22 e 23/09 (a página dá só o intervalo)'
+     observacao ('2007/08', 'rsssf:tahiti08:618'): '' -> 'data entre 22 e 23/09 (a página dá só o intervalo)'
+     observacao ('2007/08', 'rsssf:tahiti08:619'): '' -> 'data entre 22 e 23/09 (a página dá só o intervalo)'
+     observacao ('2007/08', 'rsssf:tahiti08:621'): 'placar em campo 3-2; RSSSF: awarded 0-3, originally 3-2' -> 'placar em campo 3-2; data entre 22 e 23/09 (a página dá só o intervalo); RSSSF: awarded 0-3, originally 3-2'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tah-copa =====
+total: edições 82 -> 82; jogos 612 -> 612; gols 2522 -> 2522; datas vazias 94 -> 110; fora da janela 0 -> 0
+  2003: vazias 13->17
+  2005: vazias 0->4
+  2006: vazias 0->8
+  [partidas] linhas 612 -> 612; saíram 0; entraram 0; mudaram: data 16, observacao 16
+     data ('2006', 'rsssf:tahiti06:409'): '2006-02-24' -> ''
+     data ('2005', 'rsssf:tahiti05:191'): '2005-05-06' -> ''
+     data ('2006', 'rsssf:tahiti06:406'): '2006-02-24' -> ''
+     data ('2006', 'rsssf:tahiti06:411'): '2006-02-24' -> ''
+     data ('2005', 'rsssf:tahiti05:192'): '2005-05-06' -> ''
+     data ('2006', 'rsssf:tahiti06:407'): '2006-02-24' -> ''
+     data ('2005', 'rsssf:tahiti05:177'): '2005-04-09' -> ''
+     data ('2006', 'rsssf:tahiti06:405'): '2006-02-24' -> ''
+     data ('2006', 'rsssf:tahiti06:412'): '2006-02-24' -> ''
+     data ('2003', 'rsssf:tahiti03:422'): '2003-04-23' -> ''
+     data ('2003', 'rsssf:tahiti03:424'): '2003-04-23' -> ''
+     data ('2005', 'rsssf:tahiti05:178'): '2005-04-09' -> ''
+     data ('2003', 'rsssf:tahiti03:425'): '2003-04-23' -> ''
+     data ('2003', 'rsssf:tahiti03:423'): '2003-04-23' -> ''
+     data ('2006', 'rsssf:tahiti06:410'): '2006-02-24' -> ''
+     data ('2006', 'rsssf:tahiti06:408'): '2006-02-24' -> ''
+     observacao ('2006', 'rsssf:tahiti06:409'): 'data aproximada (RSSSF: de 24 a 26/02)' -> 'data entre 24 e 26/02 (a página dá só o intervalo)'
+     observacao ('2005', 'rsssf:tahiti05:191'): 'data aproximada (RSSSF: de 6 a 8/05)' -> 'data entre 6 e 8/05 (a página dá só o intervalo)'
+     observacao ('2006', 'rsssf:tahiti06:406'): 'data aproximada (RSSSF: de 24 a 26/02)' -> 'data entre 24 e 26/02 (a página dá só o intervalo)'
+     observacao ('2006', 'rsssf:tahiti06:411'): 'data aproximada (RSSSF: de 24 a 26/02)' -> 'data entre 24 e 26/02 (a página dá só o intervalo)'
+     observacao ('2005', 'rsssf:tahiti05:192'): 'data aproximada (RSSSF: de 6 a 8/05)' -> 'data entre 6 e 8/05 (a página dá só o intervalo)'
+     observacao ('2006', 'rsssf:tahiti06:407'): 'data aproximada (RSSSF: de 24 a 26/02)' -> 'data entre 24 e 26/02 (a página dá só o intervalo)'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tga-1 =====
+total: edições 43 -> 43; jogos 237 -> 237; gols 1147 -> 1147; datas vazias 40 -> 42; fora da janela 0 -> 0
+  2013/14: vazias 0->2
+  [partidas] linhas 237 -> 237; saíram 0; entraram 0; mudaram: data 2, observacao 2
+     data ('2013/14', 'rsssf:tonga2014:22'): '2013-10-26' -> ''
+     data ('2013/14', 'rsssf:tonga2014:21'): '2013-10-26' -> ''
+     observacao ('2013/14', 'rsssf:tonga2014:22'): "a RSSSF estranha o adversário (talvez seja o Ahi 'o Ulakai, que é o próprio 'Ahau); corrigido: nota da página traduzida" -> "a RSSSF estranha o adversário (talvez seja o Ahi 'o Ulakai, que é o próprio 'Ahau); data entre 26 e 27/10 (a página dá só o
+     observacao ('2013/14', 'rsssf:tonga2014:21'): '' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tga-2 =====
+total: edições 6 -> 6; jogos 61 -> 61; gols 228 -> 228; datas vazias 15 -> 15; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tga-copa =====
+total: edições 18 -> 18; jogos 55 -> 55; gols 289 -> 289; datas vazias 6 -> 6; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tuv-1 =====
+total: edições 35 -> 35; jogos 183 -> 183; gols 811 -> 811; datas vazias 44 -> 44; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== tuv-copa =====
+total: edições 28 -> 28; jogos 86 -> 86; gols 333 -> 333; datas vazias 28 -> 28; fora da janela 0 -> 0
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== van-1 =====
+total: edições 16 -> 16; jogos 259 -> 259; gols 1230 -> 1230; datas vazias 0 -> 0; fora da janela 1 -> 1
+  varreduras: 0 em 24/12 -> 0 hoje; novos 0:
+===== van-2 =====
+total: edições 17 -> 17; jogos 1067 -> 1067; gols 3386 -> 3386; datas vazias 8 -> 8; fora da janela 0 -> 0
+  [partidas] linhas 1067 -> 1067; saíram 0; entraram 0; mudaram: data 2, observacao 2
+     data ('2018/19', 'rsssf:vanuatu2019:167'): '2019-03-30' -> '2019-03-23'
+     data ('2018/19', 'rsssf:vanuatu2019:156'): '2019-03-23' -> '2019-03-16'
+     observacao ('2018/19', 'rsssf:vanuatu2019:167'): '' -> 'corrigido: data do ogol (jogo 6893650, rodada 13); a RSSSF põe o jogo em 30/03, o dia da rodada 14, em que o Tupuji Imere jogou com o ABM Galaxy'
+     observacao ('2018/19', 'rsssf:vanuatu2019:156'): '' -> 'corrigido: data do ogol (jogo 6893645, rodada 12); a RSSSF põe o jogo em 23/03, o dia em que o Ifira jogou com o Tupuji Imere (rodada 13, ogol 6893650)'
+  [conferencia] linhas 17 -> 17; saíram 0; entraram 0; mudaram: observacao 1
+     observacao 2018/19: 'campeão Tafea (lista da RSSSF: Tafea FC; 1º da tabela final da página); Top-4: ABM Galaxy (igual à lista da RSSSF); divergência sem explicação' -> 'campeão Tafea (lista da RSSSF: Tafea FC; 1º da tabela final da página); Top-4: ABM Galaxy (igual à lista da RSSSF); o Tupuji I
+  varreduras: 1 em 24/12 -> 0 hoje; novos 0:
+    (saiu) 2 jogos no mesmo dia: 2018/19 2019-03-30 Tupuji Imere: Tupuji Imere 4-1 Ifira Black Bird (Fase única); Tupuji Imere 0-1 ABM Galaxy (Fase única)

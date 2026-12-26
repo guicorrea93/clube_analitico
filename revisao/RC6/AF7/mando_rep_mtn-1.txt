@@ -1,0 +1,16 @@
+atual 17 antes 18
+NOVO ('2011/12', 'Fase única', '', 'FC Trarza Nadi Sporting', 'ASC Police') [('2011-12-23', '8', '-', 'postponed due to traffic accident involving Police'), ('2012-01-15', '8', '0-1', '')]
+NOVO ('2011/12', 'Fase única', '', 'FC Trarza Nadi Sporting', "Nouakchott King's") [('2012-05-05', '20', '-', "abandonado ou suspenso; não vale na tabela; abd 20' Mohamed Lemine M boye (Zem Z"), ('2012-05-26', '20', '1-2', '')]
+NOVO ('2015/16', 'Fase única', '', 'AS Garde Nationale', 'ASAC Concorde') [('2016-01-03', '11', '2-1', ''), ('2016-05-06', '24', '1-1', '')]
+NOVO ('2015/16', 'Fase única', '', 'AS Garde Nationale', 'FC Toujounine') [('2015-12-20', '9', '3-0', ''), ('2016-04-27', '22', '2-2', '')]
+NOVO ('2017/18', 'Fase única', '', 'ASAC Concorde', 'FC Teïssir') [('2017-12-24', '13', '4-0', ''), ('2018-06-10', '26', '2-1', '')]
+NOVO ('2017/18', 'Fase única', '', 'Chemal FC', 'AS Garde Nationale') [('2017-10-14', '3', '1-0', ''), ('2018-02-24', '16', '2-0', '')]
+NOVO ('2017/18', 'Fase única', '', 'FC Teïssir', 'FC Tevragh-Zeïne') [('2017-12-19', '12', '2-8', ''), ('2018-05-10', '25', '0-1', '')]
+SAIU ('2004', 'Fase única', '', 'ASC SNIM', 'ASC Mauritel')
+SAIU ('2009', 'Fase única', '', 'FC Tevragh-Zeïne', 'Chemal FC')
+SAIU ('2011/12', 'Fase única', '', 'FC Legwareb-Trarza', 'ASC Police')
+SAIU ('2011/12', 'Fase única', '', 'FC Legwareb-Trarza', "Nouakchott King's")
+SAIU ('2017/18', 'Fase única', '', 'ASAC Concorde', 'Chemal FC')
+SAIU ('2018/19', 'Fase única', '', 'ASC Police', 'AS Armée Nationale')
+SAIU ('2018/19', 'Fase única', '', 'Chemal FC', 'FC Tevragh-Zeïne')
+SAIU ('2018/19', 'Fase única', '', "Nouakchott King's", 'AS Garde Nationale')

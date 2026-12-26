@@ -1,0 +1,21 @@
+######## cod-1: base 541ed9fe4^ (16/12) x atual; edições 63 / 63; jogos 4451 / 4451
+== por temporada (base -> atual), só o que muda
+  1984: sem_data: 6 -> 11
+== classificação final: edições com qualquer linha diferente
+== tabelas publicadas: base 91 / atual 91; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_entre': 5, 'obs': 5}
+  -- data_sumiu_entre (5)
+    1984 AS Dragons x FC Saint-Eloi Lupopo r-> rsssf:zaire84:22: '1984-09-02' -> '' | obs 'data entre 02/09/1984 e 16/09/1984 (a página dá só o intervalo)'
+    1984 FC Bemika x AS Dragons r-> rsssf:zaire84:17: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 FC Saint-Eloi Lupopo x Sisa Bazaire r-> rsssf:zaire84:16: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 SM Sanga Balende x OC Muungano r-> rsssf:zaire84:15: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 Zaire Bank Kananga x Maison Lukosa r-> rsssf:zaire84:18: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+  -- obs (5)
+    1984 AS Dragons x FC Saint-Eloi Lupopo: '' -> 'data entre 02/09/1984 e 16/09/1984 (a página dá só o intervalo)'
+    1984 FC Bemika x AS Dragons: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 FC Saint-Eloi Lupopo x Sisa Bazaire: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 SM Sanga Balende x OC Muungano: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 Zaire Bank Kananga x Maison Lukosa: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+== D-228 no atual: 5 com 'data entre' (5 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 36 / atual 36

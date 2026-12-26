@@ -1,0 +1,375 @@
+== zam-1: 882db7c46 -> WORK
+edições: 65 -> 65; jogos 7523 -> 7522; clubes 72 -> 68
+clubes novos: ['Ndola FC', 'Nkwiza']
+clubes sumidos: ['Bancroft North End', 'Broken Hill Warriors', 'Chibuluma Modern Stars', 'FC Leopards', 'Lusaka Celtic', 'Profund Warriors']
+
+-- por edição (só onde muda) --
+[1962]
+    vice: 'Nchanga Sports' -> 'City of Lusaka'
+    num_clubes: '3' -> '13'
+    obs: 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)' -> 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); vice City of Lusaka (lista de participantes da RSSSF, zambianfootball.co.zm e Wikipédia en); o "Top of table (Dec 1962)" da RSSSF dá 2º Nchanga Sports e 3º City of Lusaka'
+    2º: 'Nchanga Sports' -> 'City of Lusaka'
+    3º: 'City of Lusaka' -> 'Nchanga Sports'
+    posições mudam (2): City of Lusaka:3->2, Nchanga Sports:2->3
+    pares de jogos: +7 -7
+[1963]
+    vice: 'Mufulira Blackpool' -> 'Roan United'
+    num_clubes: '3' -> '10'
+    2º: 'Mufulira Blackpool' -> 'Roan United'
+    3º: 'Lusaka Queens Park' -> ''
+    classif. +['Roan United'] -['Lusaka Queens Park']
+[1964]
+    vice: 'Bancroft North End' -> 'Roan United'
+    num_clubes: '3' -> '9'
+    obs: '' -> '13 clubes começaram a temporada e 9 a terminaram ("13 clubs ... started the season, 9 finished it")'
+    2º: 'Bancroft North End' -> 'Roan United'
+    3º: 'Kitwe United' -> ''
+    classif. +['Mufulira Blackpool', 'Roan United'] -['Bancroft North End', 'Kitwe United']
+    pares de jogos: +1 -1
+[1965]
+    vice: 'Broken Hill Warriors' -> ''
+    num_clubes: '2' -> '10'
+    2º: 'Broken Hill Warriors' -> ''
+    3º: '' -> 'Kabwe Warriors'
+    classif. +['Kabwe Warriors'] -['Broken Hill Warriors']
+    pares de jogos: +2 -2
+[1966]
+    num_clubes: '4' -> '12'
+    clubes na classificação 4 -> 5
+    3º: 'Kitwe United' -> ''
+    classif. +['Kabwe United'] -[]
+[1967]
+    vice: 'City of Lusaka' -> ''
+    num_clubes: '3' -> ''
+    clubes na classificação 3 -> 1
+    2º: 'City of Lusaka' -> ''
+    3º: 'Kitwe United' -> ''
+    classif. +[] -['City of Lusaka', 'Kitwe United']
+[1968]
+    num_clubes: '3' -> ''
+    3º: 'Kitwe United' -> ''
+[1971]
+    vice: 'Kalulushi Modern Stars' -> ''
+    num_clubes: '3' -> ''
+    clubes na classificação 3 -> 1
+    2º: 'Kalulushi Modern Stars' -> ''
+    3º: 'Kitwe United' -> ''
+    classif. +[] -['Kalulushi Modern Stars', 'Kitwe United']
+[1973]
+    vice: 'Lusaka Tigers' -> ''
+    num_clubes: '2' -> ''
+    clubes na classificação 2 -> 1
+    2º: 'Lusaka Tigers' -> ''
+    classif. +[] -['Lusaka Tigers']
+[1975]
+    vice: 'Mufulira Blackpool' -> ''
+    num_clubes: '2' -> '14'
+    2º: 'Mufulira Blackpool' -> ''
+    classif. +['Kabwe Warriors'] -['Mufulira Blackpool']
+[1976]
+    vice: 'Kabwe Warriors' -> ''
+    num_clubes: '3' -> ''
+    clubes na classificação 3 -> 2
+    2º: 'Kabwe Warriors' -> ''
+    3º: 'City of Lusaka' -> 'Ndola United'
+    classif. +['Ndola United'] -['City of Lusaka', 'Kabwe Warriors']
+[1979]
+    num_clubes: '14' -> '16'
+    obs: 'a RSSSF só traz a tabela final' -> 'a RSSSF só traz a "Reported Table": tabela relatada (incompleta, 17 a 25 jogos por clube), não a final'
+    clubes na classificação 14 -> 16
+    classif. +['Kabwe United', 'Mufulira Blackpool'] -[]
+[1980]
+    vice: 'Kabwe Warriors' -> ''
+    num_clubes: '2' -> '18'
+    2º: 'Kabwe Warriors' -> ''
+    3º: '' -> 'Kabwe Warriors'
+[1981]
+    num_clubes: '2' -> '12'
+    obs: 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)' -> 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); rebaixado: Roan United ("Relegated: Roan United")'
+    datas vazias 0 -> 2
+[1982]
+    vice: 'Kabwe Warriors' -> 'Mufulira Blackpool'
+    num_clubes: '5' -> '12'
+    obs: '' -> 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)'
+    2º: 'Kabwe Warriors' -> 'Mufulira Blackpool'
+    classif. +['City of Lusaka', 'Mufulira Blackpool'] -['Red Arrows', 'Strike Rovers']
+[1986]
+    rebaixados: [] -> ['Kabwe United', 'Konkola Blades']
+[1987]
+    classif. +['NAPSA Stars'] -['Profund Warriors']
+[1988]
+    pontos_vitoria: '2' -> '3'
+[1989]
+    pontos_vitoria: '2' -> '3'
+[1990]
+    pontos_vitoria: '2' -> '3'
+[1991]
+    classif. +['NAPSA Stars'] -['Profund Warriors']
+[1993]
+    rebaixados: ['Chambishi', 'City of Lusaka', 'Ndola United', 'Profund Warriors'] -> ['Chambishi', 'City of Lusaka', 'NAPSA Stars', 'Ndola United']
+    classif. +['NAPSA Stars'] -['Profund Warriors']
+[1995]
+    rebaixados: ['Kalulushi Modern Stars', 'Ndola United', 'Profund Warriors', 'Zesco United'] -> ['Kalulushi Modern Stars', 'NAPSA Stars', 'Ndola United', 'Zesco United']
+    classif. +['NAPSA Stars'] -['Profund Warriors']
+[1997]
+    vice: 'City Snipers' -> 'Nkana'
+    datas vazias 6 -> 7
+    2º: 'City Snipers' -> 'Nkana'
+    3º: 'Indeni' -> 'Nchanga Rangers'
+    rebaixados: ['Indeni', 'Lusaka City Council'] -> ['City Snipers', 'Indeni', 'Lifebuoy Strikers', 'Lusaka City Council']
+    posições mudam (15): Nkana:4->2, Nchanga Rangers:5->3, Roan United:6->4, Kabwe Warriors:7->5, Kalulushi Modern Stars:8->6, Mufulira Wanderers:9->7, Konkola Blades:10->8, Zanaco:11->9, Zamsure:12->10, City of Lusaka:13->11, Lusaka Dynamos:14->12, Lusaka City Council:15->13 ...
+[1998]
+    obs: 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos)' -> 'a RSSSF só traz a ordem dos primeiros (ou a ordem e os pontos); segundo outras fontes o Power Dynamos terminou em 2º e o Nkana em 3º; a página não diz por que o Roan United falta na tabela'
+[1999]
+    datas vazias 6 -> 69
+    posições mudam (7): Lusaka Tigers:16->10, Green Buffaloes:10->11, Railway Express:11->12, Ndola Wanderers:12->13, Nkwazi:13->14, Kalulushi Modern Stars:14->15, Mufulira Blackpool:15->16
+[2000]
+    formato: 'jogos incompletos (faltam 2 jogos na página; alguns placares não fecham com a tabela)' -> 'pontos corridos'
+    obs: '' -> 'faltam 2 jogos na página; alguns placares não fecham com a tabela final'
+    jogos 239 -> 238
+    gols 458 -> 457
+    datas vazias 0 -> 31
+    rebaixados: ['Lusaka Tigers', 'Nkwazi', 'Profund Warriors'] -> ['Lusaka Tigers', 'NAPSA Stars', 'Nkwiza']
+    classif. +['NAPSA Stars', 'Nkwiza'] -['Nkwazi', 'Profund Warriors']
+    pares de jogos: +58 -59
+[2001]
+    num_clubes: '17' -> '16'
+    formato: 'jogos incompletos (faltam 3 jogos na página; alguns placares não fecham com a tabela)' -> 'pontos corridos'
+    obs: '' -> 'faltam 3 jogos na página; alguns placares não fecham com a tabela final'
+    datas vazias 1 -> 24
+    clubes na classificação 17 -> 16
+    rebaixados: ['Chibuluma Modern Stars', 'Indeni', 'Ndola United', 'Roan United'] -> ['Indeni', 'Kalulushi Modern Stars', 'Ndola United', 'Roan United']
+    classif. +[] -['Chibuluma Modern Stars']
+    pares de jogos: +29 -29
+[2002]
+    datas vazias 2 -> 34
+[2004]
+    rebaixados: ['Forest Rangers', 'Konkola Blades', 'Lusaka Celtic', 'Nkana'] -> ['Forest Rangers', 'Kafue Celtic', 'Konkola Blades', 'Nkana']
+    classif. +['Kafue Celtic'] -['Lusaka Celtic']
+    pares de jogos: +30 -30
+[2006]
+    rebaixados: ['Chambishi', 'Kitwe United', 'Lusaka Celtic', 'Nkwazi'] -> ['Chambishi', 'Kafue Celtic', 'Kitwe United', 'Nkwazi']
+    classif. +['Kafue Celtic'] -['Lusaka Celtic']
+    pares de jogos: +30 -30
+[2017]
+    datas vazias 10 -> 0
+[2019]
+    3º: 'Zanaco' -> 'Buildcon'
+    posições mudam (10): Buildcon:4->3, Zanaco:3->4, Kabwe Warriors:7->6, Nkwazi:6->7, Lusaka Dynamos:9->8, Forest Rangers:8->9, Nkana:13->12, Green Buffaloes:12->13, FC MUZA:19->18, Kitwe United:18->19
+[2019/20]
+    formato: 'pontos corridos + fase final' -> 'pontos corridos'
+[2025/26]
+    rebaixados: ['FC Leopards', 'Mines United'] -> ['Mines United', 'Prison Leopards']
+    classif. +['Prison Leopards'] -['FC Leopards']
+    pares de jogos: +35 -35
+
+-- jogo a jogo: data/rodada/fase/grupo/placar/especial --
+totais por campo: {'resultado_especial': 5, 'observacao': 144, 'fase': 261, 'data': 152, 'rodada': 277}
+  data por temporada: {'1981': 2, '1997': 1, '1999': 63, '2000': 24, '2001': 20, '2002': 32, '2017': 10}
+  rodada por temporada: {'1997': 1, '1999': 96, '2000': 180}
+  fase por temporada: {'1981': 3, '1997': 13, '2019/20': 245}
+  resultado_especial por temporada: {'1972': 3, '1999': 2}
+    resultado_especial 1972 Green Buffaloes x Kalulushi Modern Stars: 'awd' -> 'wo'
+    resultado_especial 1972 Kabwe Warriors x Mufulira Blackpool: 'awd' -> 'wo'
+    resultado_especial 1972 Kabwe Warriors x Roan United: 'abd' -> 'wo'
+    resultado_especial 1999 Mufulira Blackpool x Nchanga Rangers: 'wo' -> 'vit_v'
+    resultado_especial 1999 Nkana x Roan United: 'awd' -> 'wo'
+    fase 1981 Kabwe Warriors x City of Lusaka: 'Primeira fase' -> 'Fase única'
+    fase 1981 Green Buffaloes x Ndola United: 'Fase final' -> 'Fase única'
+    fase 1981 Nkana x Power Dynamos: 'Fase final' -> 'Fase única'
+    fase 1997 Indeni x Lusaka Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 1997 Zamsure x City Snipers: 'Primeira fase' -> 'Fase única'
+    fase 1997 Kabwe Warriors x Lifebuoy Strikers: 'Primeira fase' -> 'Fase única'
+    fase 1997 Nkana x Power Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 1997 Nkana x Mufulira Wanderers: 'Primeira fase' -> 'Fase única'
+    fase 1997 Roan United x Power Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 1997 Zamsure x Nkana: 'Primeira fase' -> 'Fase única'
+    fase 1997 Power Dynamos x Nkana: 'Primeira fase' -> 'Fase única'
+    fase 1997 Lifebuoy Strikers x Nchanga Rangers: 'Primeira fase' -> 'Fase única'
+    fase 1997 Mufulira Wanderers x City of Lusaka: 'Primeira fase' -> 'Fase única'
+    fase 1997 Zanaco x Kabwe Warriors: 'Primeira fase' -> 'Fase única'
+    fase 1997 City Snipers x Zamsure: 'Primeira fase' -> 'Fase única'
+    fase 1997 Power Dynamos x Indeni: 'Fase final' -> 'Fase única'
+    fase 2019/20 Kabwe Youth Academy x Buildcon: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Mufulira Wanderers x NAPSA Stars: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkwazi x Forest Rangers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kansanshi Dynamos x Power Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Eagles x Kabwe Warriors: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zesco United x Zanaco: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Red Arrows x Nakambala Leopards: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkana x Green Buffaloes: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Lusaka Dynamos x Lumwana Radiants: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zanaco x Green Eagles: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Forest Rangers x Kabwe Youth Academy: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Buildcon x Nkana: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Warriors x Nkwazi: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Power Dynamos x Lusaka Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Lumwana Radiants x Red Arrows: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 NAPSA Stars x Kansanshi Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Buffaloes x Mufulira Wanderers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nakambala Leopards x Zesco United: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkwazi x Zanaco: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Buildcon x Forest Rangers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Red Arrows x Power Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zesco United x Lumwana Radiants: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Youth Academy x Kabwe Warriors: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kansanshi Dynamos x Green Buffaloes: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Eagles x Nakambala Leopards: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Lusaka Dynamos x NAPSA Stars: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkana x Mufulira Wanderers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zanaco x Kabwe Youth Academy: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nakambala Leopards x Nkwazi: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Mufulira Wanderers x Kansanshi Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Warriors x Buildcon: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Forest Rangers x Nkana: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Buffaloes x Lusaka Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 NAPSA Stars x Red Arrows: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Lumwana Radiants x Green Eagles: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Power Dynamos x Zesco United: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Forest Rangers x Kabwe Warriors: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Buildcon x Zanaco: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkana x Kansanshi Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Eagles x Power Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Red Arrows x Green Buffaloes: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Youth Academy x Nakambala Leopards: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkwazi x Lumwana Radiants: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Lusaka Dynamos x Mufulira Wanderers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zesco United x NAPSA Stars: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Mufulira Wanderers x Red Arrows: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Warriors x Nkana: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Power Dynamos x Nkwazi: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nakambala Leopards x Buildcon: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kansanshi Dynamos x Lusaka Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Lumwana Radiants x Kabwe Youth Academy: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 NAPSA Stars x Green Eagles: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Buffaloes x Zesco United: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zanaco x Forest Rangers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Forest Rangers x Nakambala Leopards: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Buildcon x Lumwana Radiants: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkana x Lusaka Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Nkwazi x NAPSA Stars: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Red Arrows x Kansanshi Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Zesco United x Mufulira Wanderers: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Youth Academy x Power Dynamos: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Eagles x Green Buffaloes: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Kabwe Warriors x Zanaco: 'Primeira fase' -> 'Fase única'
+    fase 2019/20 Green Buffaloes x Nkwazi: 'Primeira fase' -> 'Fase única'
+
+-- amostra de datas mudadas (até 60) --
+    1981 Green Buffaloes x Ndola United: '1981-08-02' -> ''
+    1981 Nkana x Power Dynamos: '1981-08-02' -> ''
+    1997 Power Dynamos x Indeni: '1997-11-08' -> ''
+    1999 Ndola Wanderers x Zanaco: '1999-06-26' -> ''
+    1999 Nkana x Zamsure: '1999-11-03' -> ''
+    1999 Nkana x Roan United: '1999-06-26' -> ''
+    1999 Nkana x Lusaka Tigers: '1999-06-12' -> ''
+    1999 Nkana x Lusaka Tigers: '1999-10-10' -> ''
+    1999 Konkola Blades x Nkwazi: '1999-06-12' -> ''
+    1999 Mufulira Wanderers x Ndola Wanderers: '1999-06-12' -> ''
+    1999 Power Dynamos x Zanaco: '1999-06-12' -> ''
+    1999 Railway Express x Mufulira Blackpool: '1999-06-12' -> ''
+    1999 Roan United x Lusaka Tigers: '1999-06-12' -> ''
+    1999 Nchanga Rangers x Zamsure: '1999-06-12' -> ''
+    1999 Green Buffaloes x Kalulushi Modern Stars: '1999-06-12' -> ''
+    1999 Roan United x Zamsure: '1999-06-12' -> ''
+    1999 Roan United x Nkwazi: '1999-06-26' -> ''
+    1999 Kalulushi Modern Stars x Zamsure: '1999-06-26' -> ''
+    1999 Konkola Blades x Green Buffaloes: '1999-06-26' -> ''
+    1999 Kabwe Warriors x Railway Express: '1999-06-26' -> ''
+    1999 Lusaka Tigers x Nchanga Rangers: '1999-06-26' -> ''
+    1999 Zanaco x Lusaka Tigers: '1999-06-26' -> ''
+    1999 Zamsure x Mufulira Blackpool: '1999-06-26' -> ''
+    1999 Green Buffaloes x Kabwe Warriors: '1999-06-26' -> ''
+    1999 Railway Express x Nkwazi: '1999-06-26' -> ''
+    1999 Mufulira Wanderers x Roan United: '1999-06-26' -> ''
+    1999 Kalulushi Modern Stars x Nkana: '1999-06-26' -> ''
+    1999 Power Dynamos x Ndola Wanderers: '1999-06-26' -> ''
+    1999 Nchanga Rangers x Konkola Blades: '1999-06-26' -> ''
+    1999 Nkana x Mufulira Wanderers: '1999-06-26' -> ''
+    1999 Mufulira Blackpool x Kalulushi Modern Stars: '1999-06-26' -> ''
+    1999 Kabwe Warriors x Nchanga Rangers: '1999-06-26' -> ''
+    1999 Konkola Blades x Zanaco: '1999-06-26' -> ''
+    1999 Power Dynamos x Lusaka Tigers: '1999-06-26' -> ''
+    1999 Green Buffaloes x Nkwazi: '1999-06-26' -> ''
+    1999 Zamsure x Ndola Wanderers: '1999-06-26' -> ''
+    1999 Roan United x Railway Express: '1999-06-26' -> ''
+    1999 Green Buffaloes x Power Dynamos: '1999-10-10' -> ''
+    1999 Zamsure x Kabwe Warriors: '1999-08-07' -> ''
+    1999 Ndola Wanderers x Nkana: '1999-08-07' -> ''
+    1999 Nchanga Rangers x Mufulira Wanderers: '1999-08-07' -> ''
+    1999 Zanaco x Roan United: '1999-08-07' -> ''
+    1999 Mufulira Blackpool x Lusaka Tigers: '1999-08-07' -> ''
+    1999 Power Dynamos x Nkwazi: '1999-08-07' -> ''
+    1999 Green Buffaloes x Zanaco: '1999-08-15' -> ''
+    1999 Mufulira Wanderers x Zamsure: '1999-08-15' -> ''
+    1999 Roan United x Kalulushi Modern Stars: '1999-08-15' -> ''
+    1999 Konkola Blades x Lusaka Tigers: '1999-08-15' -> ''
+    1999 Kabwe Warriors x Ndola Wanderers: '1999-08-15' -> ''
+    1999 Nkwazi x Mufulira Blackpool: '1999-08-15' -> ''
+    1999 Zamsure x Nkwazi: '1999-08-15' -> ''
+    1999 Nchanga Rangers x Railway Express: '1999-08-15' -> ''
+    1999 Kabwe Warriors x Kalulushi Modern Stars: '1999-08-15' -> ''
+    1999 Konkola Blades x Mufulira Blackpool: '1999-08-15' -> ''
+    1999 Zanaco x Mufulira Wanderers: '1999-08-15' -> ''
+    1999 Lusaka Tigers x Ndola Wanderers: '1999-08-15' -> ''
+    1999 Lusaka Tigers x Power Dynamos: '1999-10-10' -> ''
+    1999 Lusaka Tigers x Kabwe Warriors: '1999-10-10' -> ''
+    1999 Konkola Blades x Nkana: '1999-10-10' -> ''
+    1999 Zamsure x Railway Express: '1999-10-10' -> ''
+
+-- amostra de rodadas mudadas (até 40) --
+    1997 Power Dynamos x Indeni: '26' -> '30'
+    1999 Kabwe Warriors x Mufulira Wanderers: '' -> '1'
+    1999 Mufulira Blackpool x Nchanga Rangers: '' -> '1'
+    1999 Ndola Wanderers x Zanaco: '' -> '1'
+    1999 Ndola Wanderers x Zanaco: '' -> '17'
+    1999 Ndola Wanderers x Zanaco: '' -> '29'
+    1999 Lusaka Tigers x Green Buffaloes: '' -> '1'
+    1999 Nkwazi x Roan United: '' -> '1'
+    1999 Konkola Blades x Railway Express: '' -> '1'
+    1999 Kalulushi Modern Stars x Power Dynamos: '' -> '1'
+    1999 Nkana x Zamsure: '' -> '1'
+    1999 Nkana x Zamsure: '' -> '13'
+    1999 Zanaco x Kabwe Warriors: '' -> '6'
+    1999 Nkwazi x Nchanga Rangers: '' -> '6'
+    1999 Mufulira Wanderers x Railway Express: '' -> '6'
+    1999 Konkola Blades x Power Dynamos: '' -> '6'
+    1999 Lusaka Tigers x Zamsure: '' -> '6'
+    1999 Mufulira Blackpool x Nkana: '' -> '6'
+    1999 Ndola Wanderers x Kalulushi Modern Stars: '' -> '6'
+    1999 Roan United x Green Buffaloes: '' -> '6'
+    1999 Nkana x Roan United: '' -> '17'
+    1999 Nkana x Lusaka Tigers: '' -> '24'
+    1999 Power Dynamos x Zanaco: '' -> '28'
+    1999 Roan United x Zamsure: '' -> '9'
+    1999 Konkola Blades x Roan United: '' -> '13'
+    1999 Nkana x Power Dynamos: '' -> '13'
+    1999 Nkwazi x Kabwe Warriors: '' -> '13'
+    1999 Nchanga Rangers x Mufulira Blackpool: '' -> '14'
+    1999 Power Dynamos x Zamsure: '' -> '14'
+    1999 Railway Express x Lusaka Tigers: '' -> '14'
+    1999 Roan United x Kabwe Warriors: '' -> '14'
+    1999 Zanaco x Kalulushi Modern Stars: '' -> '14'
+    1999 Nkwazi x Nkana: '' -> '14'
+    1999 Roan United x Nkwazi: '' -> '16'
+    1999 Kalulushi Modern Stars x Zamsure: '' -> '17'
+    1999 Konkola Blades x Green Buffaloes: '' -> '17'
+    1999 Kabwe Warriors x Railway Express: '' -> '17'
+    1999 Lusaka Tigers x Nchanga Rangers: '' -> '17'
+    1999 Zanaco x Lusaka Tigers: '' -> '18'
+    1999 Zamsure x Mufulira Blackpool: '' -> '18'
+
+-- artilheiros --
+29 -> 21; +[('1962', 'Ron Jervis', '45'), ('1972', 'Godfrey Chitalu', '49'), ('1995', 'Aaron Lubunda', '18'), ('2002', 'Rotson Kilambe', '17'), ('2002', 'Zacchariah Simukonda', '17'), ('2003', 'Francis Kombe', '18'), ('2003', 'John Lomani', '18'), ('2003', 'Musonda Mweuke', '18'), ('2004', 'Jimmy Mumba', '15'), ('2005', 'Dube Phiri', '28'), ('2006', 'Winstone Kalengo', '28'), ('2007', 'Rainford Kalaba', '23'), ('2008', 'Roger Kola', '13'), ('2014', 'Jackson Mwanza', '15'), ('2019', 'Laudit Mavugo', '10'), ('2019/20', 'James Chamanga', '16')]
+   -[('2003', 'D.Fichite', '14'), ('2004', 'Bruce Banda', '11'), ('2005', 'Cosmas Banda', '13'), ('2006', 'Winstone Kalengo', '15'), ('2007', 'Lottie Phiri', '12'), ('2007', 'Rainford Kalaba', '12'), ('2008', 'Aubrey Zulu', '7'), ('2008', 'Francis Kombe', '7'), ('2008', 'Kelvin Mumba', '7'), ('2008', 'Kruger Mwansa', '7'), ('2008', 'Mathews Macha', '7'), ('2008', 'Roger Kola', '7'), ('2008', 'Simon Bwalya', '7'), ('2008', 'Timothy Mbewe', '7'), ('2009', 'Patrick Kabamba', '20'), ('2011', 'Evans Kangwa', '14'), ('2014', 'Jimmy Ndhlovu', '14'), ('2016', 'Walter Bwalya', '23'), ('2017', 'Chris Mugalu', '20'), ('2021/22', 'Ricky Banda', '16'), ('2022/23', 'Andrew Phiri', '13'), ('2023/24', 'Andrew Phiri', '11'), ('2023/24', 'Enock Sakala Jr', '11'), ('2024/25', 'Idris Mbombo', '13')]
+
+-- fases --
+   + ('1981', '1', 'Fase única', 'liga', '', 'pontos_corridos', '')
+   + ('1997', '1', 'Fase única', 'liga', '', 'pontos_corridos', '')
+   + ('2019/20', '1', 'Fase única', 'liga', '', 'pontos_corridos', '')
+   - ('1981', '1', 'Primeira fase', 'liga', '', 'pontos_corridos', '')
+   - ('1981', '2', 'Fase final', 'liga', '', 'pontos_corridos', '')
+   - ('1997', '1', 'Primeira fase', 'liga', '', 'pontos_corridos', '')
+   - ('1997', '2', 'Fase final', 'liga', '', 'pontos_corridos', '')
+   - ('2019/20', '1', 'Primeira fase', 'liga', '', 'pontos_corridos', '')
+   - ('2019/20', '2', 'Fase final', 'liga', '', 'pontos_corridos', '')

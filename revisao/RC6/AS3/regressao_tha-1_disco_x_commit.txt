@@ -1,0 +1,14 @@
+clubes.csv: 54 -> 54; sumidos: []; novos: []
+partidas: 5866 -> 5867; classificacao: 441 -> 441
+artilheiros: 31 -> 32; gols: 167 -> 10334
+
+== por edição (só o que mudou) ==
+2001/02: jogos 131->132; gols 274->275
+
+== jogos: 0 só na base, 1 só no atual (chave temporada+data+clubes+placar) ==
+
+== classificação: linhas que mudaram ==
+
+== varredura no pacote atual ==
+  clube com 2 jogos no dia: ('1997-01-23', 'Port')
+  clube com 2 jogos no dia: ('1997-01-23', 'Navy')

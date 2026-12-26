@@ -1,0 +1,26 @@
+######## alg-1: base ccb16f587^ (16/12) x atual; edições 64 / 64; jogos 15226 / 15226
+== por temporada (base -> atual), só o que muda
+  1978/79: sem_data: 0 -> 3
+  1982/83: sem_data: 0 -> 4
+  1983/84: sem_data: 0 -> 1
+== classificação final: edições com qualquer linha diferente
+  1962/63: posições ['SC Perrégaux 10->7', 'NA Hussein Dey 11->13', 'MSP Batna 12->16', 'CR Témouchent 13->8', 'OM Saint-Eugène 14->15', 'MC Oran 15->9', 'RC Cité Petit 16->11', 'MO Constantine 6->12', 'JSM Tiaret 7->6', 'ASO Chlef 8->10', 'USM Sétif 9->14']; números []; situação []; saíram []; entraram []
+  1963/64: posições ['ES Mostaganem 10->8', 'USM Blida 11->9', 'MO Constantine 12->36', 'MC Alger 13->10', 'JSM Tiaret 14->11', 'USH Constantine 15->37', 'OMR El Annasser 16->12', 'SCM Oran 17->14', 'JS Djijel 18->38', 'GS Perrégaux 19->15', 'WA Boufarik 20->13', 'MC El Eulma 21->39', 'CC Sig 22->16', 'JS Kabylie 23->21', 'US Biskra 24->40', 'GC Mascara 25->17', 'JS El Biar 26->23', 'RC Oran 27->18', 'USM El Harrach 28->24', 'USM Bel-Abbès 29->19', 'OM Saint-Eugène 30->26', 'CR Témouchent 31->20', 'ASO Chlef 32->27', 'CA Planteurs 33->22', 'ASPTT Alger 34->30', 'RC Relizane 35->25', 'OM Arzew 36->28', 'RC Arbaâ 37->31', 'EM Oran 38->29', 'Stade Guyotville 39->32']; números []; situação []; saíram []; entraram []
+  1997/98: posições ['MC Alger 10->11', 'CR Belouizdad 11->10']; números []; situação []; saíram []; entraram []
+  1998/99: posições ['ES Mostaganem 14->15', "AS Aïn M'lila 15->14", 'JSM Tiaret 16->20', 'USM El Harrach 17->16', 'GC Mascara 18->21', 'NA Hussein Dey 19->17', 'RC Kouba 20->22', 'JSM Tébessa 21->18', 'ASM Oran 22->23', 'US Chaouia 23->19', 'USM Annaba 4->5', 'WA Tlemcen 5->4', 'CA Batna 8->9', 'MC Oran 9->8']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 65 / atual 65; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 8, 'data_trocada': 1}
+  -- data_sumiu_SEM_entre (8)
+    1978/79 ASO Chlef x NA Hussein Dey r21->21 rsssf:alg79:230: '1979-03-23' -> '' | obs 'Later'
+    1978/79 DNC Alger x ES Sétif r21->21 rsssf:alg79:231: '1979-03-23' -> '' | obs 'Later'
+    1978/79 ES Sétif x NA Hussein Dey r13->13 rsssf:alg79:159: '1978-12-15' -> '' | obs 'Later'
+    1982/83 GC Mascara x NA Hussein Dey r22->22 rsssf:alg83:264: '1983-04-08' -> '' | obs 'Later'
+    1982/83 JS Kabylie x CR Belouizdad r21->21 rsssf:alg83:254: '1983-03-25' -> '' | obs 'Later'
+    1982/83 NA Hussein Dey x MC Alger r9->9 rsssf:alg83:134: '1982-11-26' -> '' | obs 'Later'
+    1982/83 USM Aïn Beïda x JS Kabylie r22->22 rsssf:alg83:263: '1983-04-08' -> '' | obs 'Later'
+    1983/84 ES Guelma x JS Kabylie r26->26 rsssf:alg84:305: '1984-04-20' -> '' | obs 'Later'
+  -- data_trocada (1)
+    1997/98 USM El Harrach x CR Belouizdad r6->6 rsssf:alg98:149: '1998-03-05' -> '1998-05-28' | obs 'played May 28'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 71 / atual 71

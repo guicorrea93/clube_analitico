@@ -1,0 +1,13 @@
+== geo-1: 55 clubes
+Dinamo Tbilisi (Tbilisi, GEO): pacotes=[('urs-1', 'Dinamo Tbilisi', 'GEO', 'Tbilisi')] banco=[]
+Guria Lanchkhuti (Lanchkhuti, GEO): pacotes=[('urs-1', 'Guria Lanchkhuti', 'GEO', 'Lanchkhuti')] banco=[]
+Locomotive Tbilisi (Tbilisi, GEO): pacotes=[('urs-1', 'Locomotive Tbilisi', 'GEO', 'Tbilisi')] banco=[]
+Spartaki Tbilisi (Tbilisi, GEO): pacotes=[('urs-1', 'Spartaki Tbilisi', 'GEO', 'Tbilisi')] banco=[]
+Torpedo Kutaisi (Kutaisi, GEO): pacotes=[('urs-1', 'Torpedo Kutaisi', 'GEO', 'Kutaisi')] banco=[]
+
+== urs-1: clubes do país GEO
+Dinamo Tbilisi (Tbilisi): MESMA CHAVE | rsssf:Dinamo Tb:1936 outono-1989|rsssf:Dinamo Tbilisi:1936 outono-1989|wikipedia:Dinamo Tbilisi:1961-1989|wikipedia:Dynamo Tbilisi:1936 outono-1960
+Guria Lanchkhuti (Lanchkhuti): MESMA CHAVE | rsssf:Guria:1987|rsssf:Guria Lanchkhuti:1987|wikipedia:Guria Lanchkhuti:1987
+Locomotive Tbilisi (Tbilisi): MESMA CHAVE | rsssf:Lokomotiv Tb:1938-1940|rsssf:Lokomotiv Tbilisi:1938|wikipedia:Lokomotiv Tbilisi:1938
+Spartaki Tbilisi (Tbilisi): MESMA CHAVE | rsssf:Spartak Tb:1950-1951|rsssf:Spartak Tbilisi:1950-1951|wikipedia:Spartak Tbilisi:1950-1951
+Torpedo Kutaisi (Kutaisi): MESMA CHAVE | rsssf:Torpedo Kut:1962-1986|rsssf:Torpedo Kutaisi:1962-1986|wikipedia:FC Torpedo Kutaisi:1962|wikipedia:Torpedo Kutaisi:1962-1986

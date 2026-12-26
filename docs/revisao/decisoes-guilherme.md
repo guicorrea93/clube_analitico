@@ -178,6 +178,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-227 (painel, ncl-2, respondida em 24/12):** A, a ncl-2 espera o painel aceitar competição só com jogos.
 - **D-228 (regra comum, respondida em 25/12):** A, intervalo de datas = sem data + "data entre ..." em todas as coletas.
 - **D-229 (nzl-copa, dada à coleta em 25/12):** NZLC-016 fica "wo" (vencedor sem placar oficial).
+- **D-230 a D-247 (Europa lote 1 e regras comuns, respondidas em 26/12):** recomendação em todas (D-230: refundação = outro clube
+  na Europa; D-245: o dia do ogol/Soccerway dentro do intervalo fica, com nota; D-246: dia com "?" fica, com nota; D-247: D-02 por pontos por jogo).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3629,6 +3631,295 @@ numerada aqui pela revisão.
 | D | Competição | Pergunta | Resposta |
 |---|---|---|---|
 | D-229 | Chatham Cup (nzl-copa) | As desclassificações com placar de campo (NZLC-016): "wo" ou "awd"? | "wo": há vencedor e não há placar oficial; o placar de campo e o motivo ficam na observação ("awd" sem gols é derrota para os dois) |
+
+## Decisões novas (26/12/2026, Europa lote 1 e três regras comuns)
+
+1ªs revisões das 9 ligas da antiga URSS (urs-1, rus-1, ukr-1, blr-1, kaz-1, geo-1, arm-1, aze-1, mda-1) e três regras comuns
+vindas das reconferências da África. A D-230 é a regra geral de identidade na Europa (refundação = outro clube, D-29 a,
+mesmo com um artigo só na Wikipédia en); a D-235 é a exceção (o clube novo assumiu a história). **Todas respondidas em 26/12:
+recomendação.**
+
+| D | Competição | Pergunta | Recomendação |
+|---|---|---|---|
+| D-230 | URSS (regra da Europa) | Clube refundado que a Wikipédia en cobre num artigo só: vale a D-29 a (outro clube) ou a identidade 1? | A: refundação = outro clube (D-29 a), mesmo com um artigo só na Wikipédia en (**respondida 26/12: recomendação**) |
+| D-231 | Rússia | O Rotor de 2020/21 é o mesmo do Rotor soviético e de 1992 a 2004? | A: o Rotor de 2020/21 (Rotor-Volgograd de 2016) com chave própria (**respondida 26/12: recomendação**) |
+| D-232 | Ucrânia | Clubes refundados: Karpaty (2020), Metalist (2019) e Obolon (2013) são os clubes antigos? | A: Karpaty (2020), Metalist (2019) e Obolon (2013) refundados à parte (**respondida 26/12: recomendação**) |
+| D-233 | Cazaquistão | O Elimai de 2024-2026 é o Yelimay (Spartak Semey) campeão de 1994, 1995 e 1998? | A: o Elimai de 2024-2026 à parte do Yelimay/Spartak Semey (**respondida 26/12: recomendação**) |
+| D-234 | Armênia | Clubes dissolvidos e "revividos" anos depois, no mesmo artigo da Wikipédia en | B: os dissolvidos e 'revividos' à parte (Kilikia, Lori, Impuls, BKMA, Araks) (**respondida 26/12: recomendação**) |
+| D-235 | Armênia | Pyunik de 1992-1998 e Pyunik de 2001 em diante: um clube só? | A: o Pyunik um clube só (o de 2001 assumiu a história), com nota (**respondida 26/12: recomendação**) |
+| D-236 | URSS | O Dinamo Odessa de 1938 e 1939 é o Chornomorets? | A: o Dinamo Odessa de 1938-1939 à parte do Chornomorets (**respondida 26/12: recomendação**) |
+| D-237 | Rússia | Torpedo-ZIL e FC Moscow: reabrir a PE-43 com prova nova? | B: Torpedo-ZIL, Torpedo-Metallurg e FC Moscow um clube só (troca de nome) (**respondida 26/12: recomendação**) |
+| D-238 | Bielorrússia | O clube de Mogilev: Dnepr, Dnyapro (2019) e Dnepr de novo (2022 a 2026) são um clube só? | A: o clube de Mogilev num cadastro só, 'Dnyapro Mogilev' como nome de época em 2019 (**respondida 26/12: recomendação**) |
+| D-239 | Cazaquistão | O Avtomobilist (Shortandy, 1997), o Khimik (Stepnogorsk, 1998) e o Akmola (Stepnogorsk, 1999) são o Okzhetpes de Kokshetau? | A: o time de Shortandy/Stepnogorsk (1997-1999) à parte do Okzhetpes; o de 1999 rebaixado (**respondida 26/12: recomendação**) |
+| D-240 | Geórgia | O TSU Tbilisi (1996/97 a 2000/01) é o Shevardeni-1906 Tbilisi (1990 a 1995/96)? | A: TSU Tbilisi e Shevardeni-1906 separados, como está (**respondida 26/12: recomendação**) |
+| D-241 | Geórgia | O Merani-91 / Merani-Olimpi (1996/97 a 2002/03) é o FC Tbilisi (2003/04 a 2005/06)? E o Merani de 2006/07-2007/08? | A: Merani-91/Merani-Olimpi = FC Tbilisi (troca de nome); o Merani de 2006/07 à parte (**respondida 26/12: recomendação**) |
+| D-242 | Moldávia | O Steaua Chișinău de 2004/05: Rapid Ghidighici (o clube de 1950) ou Rapid Ghidighici (2005–2008)? | B: o Steaua de 2004/05 no Rapid Ghidighici de 1950 (**respondida 26/12: recomendação**) |
+| D-243 | Cazaquistão | 1996: o Caspiy (4º), o Zhetysu (9º) e o Tobol (11º) foram rebaixados? | A: 1996, o 4º, o 9º e o 11º sem a marca de rebaixado (saíram da liga), com nota (**respondida 26/12: recomendação**) |
+| D-244 | Armênia | 1995 (primavera de transição, sem campeão): Yerazank e Banants caíram? | A: 1995 com os rebaixados da RSSSF, com nota da divergência (**respondida 26/12: recomendação**) |
+| D-245 | todas as coletas | Intervalo de datas (D-228) quando uma fonte independente (ogol, Soccerway) dá o dia do jogo dentro do intervalo: fica o dia ou fica sem data? | A: fica o dia da fonte independente, com a nota "data entre ... (a página dá só o intervalo; dia do <fonte>)" (**respondida 26/12: recomendação**) |
+| D-246 | todas as coletas | Dia marcado como incerto na página ("[Oct 28?]", "[date?]" com dia): fica o dia ou fica sem data? | A: fica o dia, com a nota "data incerta (a página: 28/10?)" (**respondida 26/12: recomendação**) |
+| D-247 | todas as coletas | D-02 (ordem pela fase alcançada) com grupos de tamanhos diferentes: comparar os eliminados por pontos crus ou por pontos por jogo? | A: pontos por jogo (depois saldo por jogo e gols pró por jogo) (**respondida 26/12: recomendação**) |
+
+#### D-230 (URS1-D1) Clube refundado que a Wikipédia en cobre num artigo só: vale a D-29 a (outro clube) ou a identidade 1?
+- **Hoje:** a identidade 1 (um clube por artigo da Wikipédia en, aprovada para a urs-1 em 23/12) junta dois casos que a
+  D-29 a 2 ("refundação = outro clube", 04/12) e o caso Pas Hamedan (15/12) separariam:
+  - o Volga de Gorky de 1964 (clube de 1963, dissolvido em 1984) fica com a chave "Volga Nizhny Novgorod" do rus-1, o
+    clube fundado em 1998 como Elektronika (Premier Liga 2011/12 a 2013/14);
+  - o Spartak Tbilisi de 1951 (clube de 1946, dissolvido nos anos 1980) fica com a chave "Spartaki Tbilisi" do geo-1, o
+    clube refundado em 2002 (2003/04 a 2005/06).
+  - O mesmo vale para o Rotor de 2020/21 no rus-1 (RUS1-D2).
+- **Opções:**
+  - A) vale a D-29 a: cada refundação ganha chave própria (ex.: "Volga Gorky", "Spartak Tbilisi (1946)"), com a cidade e o
+    país de hoje;
+  - B) vale a identidade 1: fica como está (um clube por artigo da Wikipédia en).
+- **Prova:**
+  - https://en.wikipedia.org/wiki/FC_Volga_Nizhny_Novgorod ("The team was disbanded in 1984. In 1998, a new club called FC
+    Elektronika Nizhny Novgorod was founded ... In 2004 it was renamed to Volga");
+  - https://ru.wikipedia.org/wiki/Волга_(футбольный_клуб,_Горький) (artigo à parte, 1963-1984; o de 1998 é outro artigo);
+  - https://ru.wikipedia.org/wiki/Спартак_(футбольный_клуб,_Тбилиси) ("основан 1946, 2002"; "1948—1980-е (расформирован)");
+  - https://en.wikipedia.org/wiki/FC_Spartaki_Tbilisi ("founded = 1946, 2002").
+- **Recomendação:** A. As duas fontes dizem que o clube acabou e outro foi fundado depois; a D-29 a é a regra geral e a
+  identidade 1 só escolhe o cadastro quando não há regra. No Volga, o próprio artigo en diz "a new club".
+- **Ids:** URS1-001, URS1-002 (e RUS1-007).
+
+#### D-231 (RUS1-D2) O Rotor de 2020/21 é o mesmo do Rotor soviético e de 1992 a 2004?
+- **Hoje:** uma chave só, "Rotor Volgograd", da urs-1 (Traktor e Torpedo Stalingrado, 1938-1950, e 1989-1990) ao rus-1 (1992
+  a 2004 e 2020/21), pela identidade 1 (um artigo da Wikipédia en).
+- **Opções:**
+  - A) o Rotor de 2020/21 (o "Rotor-Volgograd" criado em 2016) com chave própria (D-29 a 2: refundação = outro clube);
+  - B) como está (identidade 1).
+- **Prova:** https://ru.wikipedia.org/wiki/Ротор_(футбольный_клуб) ("В российский период после нескольких ликвидаций
+  возрождался на базе команд «Ротор-2», «Волгоград»"; "В апреле 2015 года команда из-за долгов была расформирована, юридическое
+  лицо ликвидировано"; "В мае 2016 ... было учреждено ГАУ ВО ФК «Ротор-Волгоград»"); o footballfacts (citado pela ru) tem dois
+  cadastros: "«Баррикады», «Ротор» (1923—2012)" e "«Волгоград», «Ротор»".
+- **Recomendação:** A, pela mesma regra da URS1-D1: o clube de 2016 é uma entidade nova, criada depois da liquidação do
+  anterior. Se a resposta da URS1-D1 for B, esta também é B.
+- **Ids:** RUS1-007.
+
+#### D-232 (UKR1-D1) Clubes refundados: Karpaty (2020), Metalist (2019) e Obolon (2013) são os clubes antigos?
+- **Hoje:** a coleta segue a identidade 1 (um clube por artigo da Wikipédia em inglês) e junta, num cadastro só:
+  - o Karpaty Lviv de 2024/25 e 2025/26 com o de 1992 a 2019/20 (o antigo acabou em 2021);
+  - o Metalist Kharkiv de 2022/23 (fundado em 2019) com o de 1925 (até 2015/16);
+  - o Obolon Kyiv de 2024/25 e 2025/26 (o antigo Obolon-Brovar, de 2013; outro código no ogol) com o de 2002/03 a 2011/12.
+  O Kryvbas (de 1959 a 2013 e o de 2020) também está junto, mas aí a Wikipédia uk também tem um artigo só.
+- **Opções:**
+  - A) separar os três (cada refundado é um cadastro novo, sem os títulos e as temporadas do antigo);
+  - B) deixar juntos, como hoje (identidade 1).
+- **Prova:** a Wikipédia em ucraniano, a língua do país, tem artigos separados e os usa nas tabelas das temporadas:
+  https://uk.wikipedia.org/wiki/Карпати_(Львів,_2020) ;
+  https://uk.wikipedia.org/wiki/Металіст_(футбольний_клуб,_2019) ;
+  https://uk.wikipedia.org/wiki/Оболонь_(футбольний_клуб,_2013) e https://uk.wikipedia.org/wiki/Оболонь_(футбольний_клуб,_1992).
+  O ogol dá dois códigos ao Obolon (2158 e 84680). A sua D-29 a (2) diz: "refundação = outro clube".
+- **Recomendação:** A. É a regra D-29 a, e a fonte do país separa os três. O Kryvbas fica junto: as duas Wikipédias têm um
+  artigo só.
+- **Ids:** UKR1-011.
+
+#### D-233 (KAZ1-D3) O Elimai de 2024-2026 é o Yelimay (Spartak Semey) campeão de 1994, 1995 e 1998?
+- **Hoje:** um cadastro "Yelimay" para os dois, pelo redirecionamento da Wikipédia en (identidade 1).
+- **Opções:** A) o Elimai de 2024-2026 num cadastro à parte ("Elimai"), como refundação (D-29 a 2); B) como está.
+- **Prova:** a Wikipédia ru separa os artigos: "Елимай (футбольный клуб, 2022)" nas temporadas de 2024 a 2026 e "Спартак (футбольный
+  клуб, Семей)" para o Yelimay/Spartak de 1992 a 2014 (https://ru.wikipedia.org/wiki/Чемпионат_Казахстана_по_футболу_2024 ,
+  https://ru.wikipedia.org/wiki/Чемпионат_Казахстана_по_футболу_1998).
+- **Recomendação:** A, se o artigo en não disser que o Elimai assumiu a história do Spartak; a ru diz que é um clube de 2022.
+- **Ids:** KAZ1-021.
+
+#### D-234 (ARM1-D2) Clubes dissolvidos e "revividos" anos depois, no mesmo artigo da Wikipédia en
+- **Hoje:** um cadastro cada, pela regra "um clube por artigo da Wikipédia" (identidade 1): (a) Lori Vanadzor (1992-2002) e
+  Lori (2018/19-2020/21); Impuls (1992-1994) e Impuls (2010-2012/13); BKMA/CSKA Yerevan (1996/97, falido) e BKMA (desde
+  2021/22); Araks Ararat (1993-2000) e o Araks de 2003; (b) o Kilikia de 1992 (dissolvido em 1994) e o Kilikia de 1999 a 2010.
+- **Opções:** A) como está; B) separar os clubes de antes e de depois da dissolução (D-29 a 2: refundação = outro clube; caso
+  Pas Hamedan e Kokand, 16/12: sem prova de continuidade, separado), com a nota "o clube atual se diz o mesmo".
+- **Prova:** https://en.wikipedia.org/wiki/Lori_FC ("After retiring from professional football in 2002, the club was revived
+  in 2017"); https://en.wikipedia.org/wiki/Impuls_FC ("In 1994, the club was dissolved ... In 2009, Impuls FC was revived");
+  https://en.wikipedia.org/wiki/FC_BKMA_Yerevan ("In 2019, BKMA was revived"); https://en.wikipedia.org/wiki/Araks_Ararat_FC
+  (dissolvido em 2001, "resurrected a year later for the 2002 season"); https://en.wikipedia.org/wiki/Kilikia_FC ("In early
+  1994, the two clubs were separated and disbanded"; "Kilikia F.C. was revived in 1997").
+- **Recomendação:** B em (a) e (b), como no Kokand: a única prova de continuidade é o mesmo artigo, que fala em "revived"
+  depois de anos sem time (8 a 22 anos; no Araks, 1 ano). Se preferir manter o Araks (um ano só, mesma cidade e nome), A só
+  para ele.
+- **Ids:** ARM1-002, ARM1-003.
+
+#### D-235 (ARM1-D1) Pyunik de 1992-1998 e Pyunik de 2001 em diante: um clube só?
+- **Hoje:** um cadastro "Pyunik" junta o Homenetmen/AOSS e o Pyunik [I] (1992 a 1998) com o Pyunik [II] (desde 2001, que
+  absorveu o Armenicum): 16 títulos, inclusive 1992 (dividido com o Shirak), 1995/96 e 1996/97. O Kilikia de 1999 a 2010
+  (que a RSSSF diz ser o Pyunik [I] com outro nome) fica à parte. O código da coleta diz "decisão do Guilherme, 22/12/2026",
+  mas não há registro dela em `decisoes-guilherme.md` nem em `pedidos-europa.md`.
+- **Opções:** A) como está (16 títulos para o Pyunik, como a federação e a Wikipédia en), com nota no Pyunik ("de 1999 a 2000
+  não jogou; voltou em 2001 com o time do Armenicum") e no Kilikia ("o Pyunik de 1995-1998 com outro nome, pela RSSSF");
+  B) pela D-29 a: o Pyunik [I] e o Kilikia de 1999 a 2010 num clube (troca de nome), e o Pyunik de 2001 como clube novo
+  (refundação com a vaga do Armenicum): os títulos de 1992, 1995/96 e 1996/97 vão para esse clube (a Wikipédia ru o chama de
+  "Киликия (АОСС и «Пюник»)").
+- **Prova:** https://www.rsssf.org/tablesa/arme98.html ("Pyunik become Kilikia");
+  https://ru.wikipedia.org/wiki/Пюник_(футбольный_клуб) ("в 1999-м расформирован. В 2001 году был воссоздан на базе ...
+  «Арменикум»"); https://ru.wikipedia.org/wiki/Киликия_(футбольный_клуб) (AOSS 1992-1995, Pyunik 1995-1999, Kilikia desde
+  1999); https://en.wikipedia.org/wiki/FC_Pyunik ("Champions (16)", "absorption of FC Armenicum");
+  https://ru.wikipedia.org/wiki/Чемпионат_Армении_по_футболу (a mesma página conta 16 para o Pyunik numa tabela e 3 para o
+  "Киликия (АОСС и «Пюник»)" na outra).
+- **Recomendação:** A. A federação, a liga e a Wikipédia en contam uma história só, e o Pyunik de 2001 assumiu a história do
+  de 1992 (D-29 a 4; como a exceção Hafia, D-116). As fontes que separam não concordam entre si nem dentro da mesma página.
+- **Ids:** ARM1-001.
+
+#### D-236 (URS1-D2) O Dinamo Odessa de 1938 e 1939 é o Chornomorets?
+- **Hoje:** o Dinamo Odessa (1938 10º, 1939 14º, rebaixado) fica à parte ("Dynamo Odesa"), fora do Chornomorets Odesa
+  (1959 a 1991 na urs-1 e no ukr-1).
+- **Opções:**
+  - A) como está: separado;
+  - B) juntar ao Chornomorets (o nome da época "Dinamo Odessa" em 1938-1939).
+- **Prova:**
+  - https://ru.wikipedia.org/wiki/Черноморец_(футбольный_клуб,_Одесса) ("26 марта 1936 года считается официальным началом
+    истории ... «Черноморец». С 1936 по 1939 гг. команда называлась «Динамо» (Одесса)"; a ru liga o Dinamo das tabelas de
+    1938 a 1940 ao Chornomorets);
+  - https://en.wikipedia.org/wiki/FC_Dynamo_Odesa (artigo próprio: "widely believed that the club along with Pishchevik were
+    predecessors of FC Chornomorets"; "In 1940 the Dynamo Odesa football team was dissolved and its players joined
+    Pishchevik"; "after the World War II FC Dynamo Odesa was revived").
+- **Recomendação:** A. O Dinamo foi dissolvido em 1940 e o clube com esse nome voltou a existir à parte; a passagem dos
+  jogadores ao Pishchevik não é a continuação do clube (caso Pas Hamedan). Se o Guilherme preferir a história oficial do
+  Chornomorets, é a B (uma linha em FAMILIAS no clubes_urs.py).
+- **Ids:** URS1-012.
+
+#### D-237 (RUS1-D1) Torpedo-ZIL e FC Moscow: reabrir a PE-43 com prova nova?
+- **Hoje:** dois cadastros, "Torpedo-ZIL Moscow" (2001 a 2003) e "FC Moscow" (2004 a 2009), pela identidade 1 (PE-43,
+  recomendação aprovada em 24/12). Na época, a prova de troca de nome era só a RSSSF.
+- **Opções:**
+  - A) como está: separados (PE-43);
+  - B) um clube só, com os nomes de época Torpedo-ZIL (2001-2002), Torpedo-Metallurg (2003) e FC Moscow (2004-2009) (D-29 a 3:
+    troca de nome na mesma cidade).
+- **Prova (nova):**
+  - https://ru.wikipedia.org/wiki/Москва_(футбольный_клуб) (um artigo só, "существовавший в 1997—2010 годах", seções
+    "Основание и первые сезоны «Торпедо-ЗИЛ»" e "Высший дивизион и переименование в «Торпедо-Металлург»"; as tabelas da ru de
+    2001 a 2003 ligam o Torpedo-ZIL a esse artigo);
+  - https://en.wikipedia.org/wiki/FC_Torpedo-ZIL_Moscow (infobox: "dissolved 2004 (became FC Moscow)");
+  - Sport-Express citado pela en ("'Торпедо-Металлург' меняет название на 'Москву'": muda o nome) e a RSSSF rus04 ("The name
+    change became official on May 28").
+- **Recomendação:** B. Três fontes falam em troca de nome do mesmo clube, na mesma cidade; o artigo en à parte é o único
+  apoio da separação. A mudança é uma linha em FAMILIAS no clubes_rus.py; a observação de 2003 ("Torpedo-ZIL não caiu: virou o
+  FC Moscow") passa a desnecessária.
+- **Ids:** RUS1-008.
+
+#### D-238 (BLR1-D1) O clube de Mogilev: Dnepr, Dnyapro (2019) e Dnepr de novo (2022 a 2026) são um clube só?
+- **Hoje:** dois cadastros. "Dnepr Mogilev" tem de 1992 a 2018 e mais 2022, 2024 e 2026. "Dnyapro Mogilev" tem só 2019, o
+  ano depois da fusão com o Luch Minsk. Em 2018, o Dnepr foi 16º e ficou como "não caiu", porque a fusão o manteve na liga.
+- **Opções:**
+  - A) um cadastro só para o clube de Mogilev, com "Dnyapro Mogilev" como nome da época em 2019;
+  - B) como hoje: o de 2019 à parte, e o de 2022 em diante junto do antigo;
+  - C) três cadastros, como a Wikipédia russa: até 2018, de 2019 a 2020, e desde 2022.
+- **Prova:**
+  - RSSSF, https://www.rsssf.org/tablesw/witr2018.html: "in March 2019, Luch Minsk merged with Dnyapro Mahilyou into Dnyapro
+    Mahilyou, thus enabling the Mahilyou club to remain at the top level". "Dniapro" é o nome bielorrusso do Dnepr.
+  - Wikipédia ru: https://ru.wikipedia.org/wiki/Днепр_(футбольный_клуб,_Могилёв) ;
+    https://ru.wikipedia.org/wiki/Дняпро_(футбольный_клуб,_Могилёв) ; https://ru.wikipedia.org/wiki/Днепр-Могилёв
+  - A Wikipédia en tem dois artigos. A coleta seguiu os dois, e por isso separou só o ano de 2019.
+- **Recomendação:** A. É a D-29 a (4): a fusão continua o clube que assume a história. A RSSSF diz que foi o de Mogilev
+  que ficou. Com A, o "não caiu" de 2018 continua certo e o clube não muda de cadastro por um ano só.
+- **Ids:** BLR1-005.
+
+#### D-239 (KAZ1-D1) O Avtomobilist (Shortandy, 1997), o Khimik (Stepnogorsk, 1998) e o Akmola (Stepnogorsk, 1999) são o Okzhetpes de Kokshetau?
+- **Hoje:** um cadastro só, "Okzhetpes" (Kokshetau), com os nomes de época Kokshetau 1992, Kokshe 1996, Avtomobilist 1997, Khimik 1998,
+  Akmola 1999-2000 e Esil 2001-2003, porque a Wikipédia en liga todos ao artigo FC Okzhetpes (identidade 1). Por isso o 16º e último
+  de 1999 não aparece como rebaixado: o cadastro "está" em 2000.
+- **Opções:**
+  - A) separar o time de Shortandy/Stepnogorsk (Avtomobilist 1997, Khimik 1998, Akmola 1999) num cadastro próprio (ex. "Akmola
+    (Stepnogorsk)"), rebaixado em 1999; o Okzhetpes fica com 1992, 1996 e 2000 em diante (o "Akmola" de Kokshetau que subiu em 2000);
+  - B) como está (a mudança de cidade do mesmo clube, D-29 a 1), com o 1999 sem rebaixado.
+- **Prova:** RSSSF: "11.Avtomobilist Shortandy" (https://www.rsssf.org/tablesk/kaz97.html), "8.Khimik Stepnogorsk"
+  (https://www.rsssf.org/tablesk/kaz98.html), "Akmola Stepnogorsk" em 1999; Wikipédia ru 1997: "«Автомобилист» (Шортанды) — 1-е
+  место (впервые)", a estreia (https://ru.wikipedia.org/wiki/Чемпионат_Казахстана_по_футболу_1997); Wikipédia ru 2000: saiu da
+  liga "«Акмола» (Степногорск) — 16-е место" e subiu da 1ª liga "«Акмола» (Кокшетау) — 3-е место"
+  (https://ru.wikipedia.org/wiki/Чемпионат_Казахстана_по_футболу_2000). Em 1999 eram dois times, um em cada divisão; o regulamento de
+  1999 rebaixava o 15º e o 16º (o Zhetysu, 15º, ficou por decisão da federação).
+- **Recomendação:** A. Dois times que jogam ao mesmo tempo em divisões diferentes não podem ser o mesmo clube, e o 16º de 1999 foi
+  rebaixado. O Okzhetpes de 1996 (Kokshe) desistiu depois da 19ª rodada (ru 1996) e, pela D-18, fica sem marca.
+- **Ids:** KAZ1-005 (e KAZ1-006, KAZ1-020).
+
+#### D-240 (GEO1-D1) O TSU Tbilisi (1996/97 a 2000/01) é o Shevardeni-1906 Tbilisi (1990 a 1995/96)?
+- **Hoje:** dois cadastros; o Shevardeni "não caiu" em 1995/96 porque "fundiu-se com o Universiteti" (identidade 1: a Wikipédia en liga
+  o Shevardeni a um artigo e o TSU é link vermelho).
+- **Opções:** A) como está (fusão que cria clube novo, D-29 a 4); B) um cadastro só, "TSU Tbilisi", com "Shevardeni-1906 Tbilisi"
+  como nome da época até 1995/96 (troca de nome, D-29 a 3).
+- **Prova:** RSSSF: o Shevardeni 1906 foi renomeado TSU Tbilisi na pausa de inverno de 1996/97 (https://www.rsssf.org/tablesg/geor97.html);
+  Wikipédia en 1995/96: "Shevardeni were merged with Universiteti Tbilisi and from the following season played as TSU Tbilisi"
+  (https://en.wikipedia.org/wiki/1995–96_Umaglesi_Liga); a Wikipédia ru tem dois artigos, "Шевардени-1906" e "ТГУ"
+  (https://ru.wikipedia.org/wiki/Чемпионат_Грузии_по_футболу_1996/1997).
+- **Recomendação:** A. Duas das três fontes falam em fusão ou tratam como clubes diferentes, e nada diz que o TSU assumiu a história do
+  Shevardeni (o vice de 1992/93).
+- **Ids:** GEO1-006.
+
+#### D-241 (GEO1-D2) O Merani-91 / Merani-Olimpi (1996/97 a 2002/03) é o FC Tbilisi (2003/04 a 2005/06)? E o Merani de 2006/07-2007/08?
+- **Hoje:** "Merani Tbilisi" junta o Merani-91/Merani-Olimpi (1996/97 a 2002/03) e o Merani de 2006/07 e 2007/08; o FC Tbilisi (3º em
+  2004/05) é outro cadastro, e o Merani de 2002/03 "não caiu: virou o FC Tbilisi".
+- **Opções:**
+  - A) o Merani-91/Merani-Olimpi e o FC Tbilisi num cadastro só (troca de nome, D-29 a 3), com os nomes de época; o Merani de 2006/07 e
+    2007/08 num cadastro à parte;
+  - B) como está.
+- **Prova:** RSSSF: "Merani-Olimpi Tbilisi changed name to FC Tbilisi" (https://www.rsssf.org/tablesg/geor04.html); a Wikipédia ru liga
+  o "Мерани-Олимпи" de 2002/03 ao artigo "Тбилиси (футбольный клуб)" (https://ru.wikipedia.org/wiki/Чемпионат_Грузии_по_футболу_2002/2003)
+  e o Merani de 2006/07 a outro artigo, "Мерани (футбольный клуб, Тбилиси)" (https://ru.wikipedia.org/wiki/Чемпионат_Грузии_по_футболу_2006/2007).
+- **Recomendação:** A. Duas fontes dizem que o Merani-Olimpi só mudou de nome; o Merani que volta em 2006/07, depois que o FC Tbilisi foi
+  para Rustavi (Olimpi), é outro time.
+- **Ids:** GEO1-007.
+
+#### D-242 (MDA1-D1) O Steaua Chișinău de 2004/05: Rapid Ghidighici (o clube de 1950) ou Rapid Ghidighici (2005–2008)?
+- **Hoje:** o Steaua de 2004/05 (8º, rebaixado) está no "Rapid Ghidighici (2005–2008)", porque o link "Steaua Chișinău" da
+  Wikipédia en redireciona para esse artigo (identidade 1). O Victoria Cahul de 1996/97 e 1997/98 e o CSCA-Steaua de 2007/08
+  estão no "Rapid Ghidighici".
+- **Opções:** A) como está (o redirecionamento da en); B) o Steaua de 2004/05 no "Rapid Ghidighici", o clube do exército
+  que foi SKA/Victoria (Cahul), Steaua e CSCA (Chișinău) e Rapid (Ghidighici), com as cidades de cada época na observação
+  (D-29 a 1); o "Rapid Ghidighici (2005–2008)" fica sem temporadas no pacote (os jogos dele de 2007/08 estão fora, anulados).
+- **Prova:** https://ru.wikipedia.org/wiki/Рапид_(футбольный_клуб,_Гидигич,_1950) (nomes: "1992—1998 — «СКА-Виктория»
+  (Кахул)", "2003—2005 — «Стяуа» (Кишинёв)", "2007—2008 — «ЦСКА-Стяуа»", "2008—2011 — «ЦСКА-Рапид» ... после слияния с ФК
+  «Рапид» Гидигич"); https://ru.wikipedia.org/wiki/Рапид_(футбольный_клуб,_Гидигич,_2005) ("основан 2005"; Divizia A em
+  2005/06, promovido em 2006/07); https://ru.wikipedia.org/wiki/Чемпионат_Молдовы_по_футболу_2004/2005 (a tabela e a matriz
+  ligam o Steaua ao clube de 1950).
+- **Recomendação:** B. Um clube fundado em 2005 não jogou a liga de 2004/05; o redirecionamento da en é que está errado.
+- **Ids:** MDA1-002.
+
+#### D-243 (KAZ1-D2) 1996: o Caspiy (4º), o Zhetysu (9º) e o Tobol (11º) foram rebaixados?
+- **Hoje:** os três (e o Ordabasy, 16º) estão marcados "rebaixado", pela regra "não está na temporada seguinte", sem um motivo escrito.
+- **Opções:**
+  - A) sem marca nos três de cima, com a observação "saiu da liga depois da temporada (desistência ou rebaixamento administrativo,
+    RSSSF)"; o Ordabasy (16º) como está;
+  - B) como está (os quatro rebaixados);
+  - C) nenhum dos quatro rebaixado.
+- **Prova:** RSSSF: "It would seem that Bulat Temirtau were not relegated after all, as instead Kaynar Taldy-Kurgan, Munayshi Aktau,
+  Tobol Kustanay, and SKIF Ordabasy Chimkent either withdrew or were relegated" (https://www.rsssf.org/tablesk/kaz96.html) e "relegated
+  or withdrew" (https://www.rsssf.org/tablesk/kaz97.html); a Wikipédia ru 1997 só os lista como "покинули" (saíram), com as posições 4,
+  9, 11 e 16 (https://ru.wikipedia.org/wiki/Чемпионат_Казахстана_по_футболу_1997).
+- **Recomendação:** A. Um 4º, um 9º e um 11º não caem pela posição; é saída da liga, que a D-18 não conta como queda. O 16º estava
+  na zona.
+- **Ids:** KAZ1-006.
+
+#### D-244 (ARM1-D3) 1995 (primavera de transição, sem campeão): Yerazank e Banants caíram?
+- **Hoje:** Yerazank (6º do grupo 1) e Urartu (o Banants, 6º do grupo 2) rebaixados, pela RSSSF.
+- **Opções:** A) como está (RSSSF e Wikipédia en: "Relegated"; "Promoted: FC Yerevan and Karabagh Yerevan"); B) ninguém caiu
+  em 1995 (Wikipédia ru e klisf): os dois "mantiveram os lugares"; o Yerazank desistiu antes de 1995/96 (o Karabakh ficou
+  com a vaga) e o Kotayk-2 (o ex-Banants) virou o FC Yerevan; o Yerazank fica "não caiu: desistiu" (D-18) e o Banants "não
+  caiu: virou o FC Yerevan".
+- **Prova:** https://www.rsssf.org/tablesa/arme95.html ; https://ru.wikipedia.org/wiki/Чемпионат_Армении_по_футболу_1995
+  ("«Еразанк» (Ереван) и «Котайк»-2 (Абовян), ставшие последними в своих группах, сохранили места в Высшей лиге");
+  https://ru.wikipedia.org/wiki/Чемпионат_Армении_по_футболу_1995/1996 ("«Еразанк» (Ереван) снят с чемпионата", "«Котайк»-2
+  (Абовян) переименован в ФК «Ереван»"); https://web.archive.org/web/20100828231327/http://www.klisf.info/tourns/arm/1995/10.htm
+  ("Команда «Котайк-2» (Абовян) ранее выступала под наименованием «Бананц»").
+- **Recomendação:** A, com nota da divergência nas duas linhas. São duas fontes contra duas, numa edição sem campeão; o
+  efeito é só a marca de rebaixado.
+- **Ids:** ARM1-004.
+
+#### D-245 (regra comum) Intervalo de datas (D-228) quando uma fonte independente (ogol, Soccerway) dá o dia do jogo dentro do intervalo: fica o dia ou fica sem data?
+- **Hoje:** a coleta África (541ed9fe) deixou 293 jogos com o dia do ogol ou do Soccerway dentro do intervalo (egy 126, nig 54, alg 36, mar 30, mtn 14, ben 10, mli 10, cgo 7, lbr 4, sey 2); a revisão (AF5 a AF8) conferiu que o ogol e o Soccerway dão exatamente aquele dia àquele jogo. A D-228 diz "sem data".
+- **Opções:** A) fica o dia da fonte independente, com a nota; B) sem data sempre (os 293 perdem a data); C) só quando duas fontes independentes concordam.
+- **Recomendação:** A. A D-228 tira a data quando ninguém sabe o dia; aqui uma fonte que não copia a RSSSF sabe, e a nota guarda o intervalo da página.
+- **Ids:** RC5-226, AF5..AF8 (25/12).
+
+#### D-246 (regra comum) Dia marcado como incerto na página ("[Oct 28?]", "[date?]" com dia): fica o dia ou fica sem data?
+- **Hoje:** o leitor grava o dia com "?" como data certa e sem nota (cgo-1 19 jogos, zam-1 10; um deles faz o Mufulira Wanderers jogar 2 vezes no mesmo dia em 1972); outras coletas já põem a nota (FIJ2-010).
+- **Opções:** A) fica o dia, com a nota "data incerta"; B) sem data, com a nota "data provável ..." (como a D-228); C) como está.
+- **Recomendação:** A. O dia provável é a melhor informação que existe; a nota avisa. Se o dia cria clube com 2 jogos no mesmo dia, fica sem data.
+- **Ids:** RC5-234 (AF6-N03).
+
+#### D-247 (regra comum) D-02 (ordem pela fase alcançada) com grupos de tamanhos diferentes: comparar os eliminados por pontos crus ou por pontos por jogo?
+- **Hoje:** a D-02 com os pontos crus põe embaixo quem jogou o grupo menor (alg-1 1963/64: o ES Sétif, 2º do seu grupo, cai de 7º para 34º; cod-1 2016/17: o AS Dauphin Noir de 9º para 15º; sdn-1 2025: o Umm Mughad de 10º para 17º; também cod-1 2008/09, 2010, 2015/16, 2017/18, gha-1 1970, tan-1 2007).
+- **Opções:** A) entre os que pararam na mesma fase, pontos por jogo (depois saldo e gols pró por jogo); B) pontos crus, como está; C) a posição dentro do grupo primeiro (todos os 2ºs, depois os 3ºs...), depois pontos por jogo.
+- **Recomendação:** A. É a regra mais simples que trata os grupos de tamanhos diferentes com justiça; onde a federação publica uma ordem, a tabela publicada vale (D-74).
+- **Ids:** RC5-240 (AF8-N06).
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

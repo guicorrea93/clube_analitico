@@ -1,0 +1,58 @@
+alg-1: {'E4': 15, 'data_mudou_ccb': 8, 'entre': 37, 'entre_ok_cab': 36, 'entre_com_dia': 36, 'entre_dia_confere': 36, 'E1': 1}
+== E1 (1)
+   1997/98 WA Boufarik x USM Blida (alg98:335): data entre 11/06/1998 e 12/06/1998 | cabeçalho 'Jun 18' (l.334) | nota 'SM Blida' | linha 'WA Boufarik             0-2 USM Blida'
+== E2 (0)
+== E3 (0)
+== E4 (15)
+   1964/65 MC Saïda x Hamra Annaba (alg65:73): pacote 1964-10-04 | nota 'Amara 13, 25; Adyou 88'
+   1964/65 NA Hussein Dey x MC Saïda (alg65:173): pacote 1965-01-24 | nota 'Bahmane 48; Amara 62 pen, Kebaili 10'
+   1964/65 JSM Tiaret x MC Alger (alg65:240): pacote 1965-04-04 | nota 'Skander 49, Mayouti 59, Souidi 63; Aouedj 29, 74'
+   1965/66 MC Saïda x MO Constantine (alg66:191): pacote 1966-01-23 | nota 'Amara 4, Kerroum 49, Kebaili 64; Saadane 78, Abdenouri 83'
+   1965/66 MC Saïda x CR Belouizdad (alg66:272): pacote 1966-04-17 | nota 'Kebaili 1, Amara Said 27; Kalem 15, 35'
+   1966/67 MC Saïda x ES Guelma (alg67:92): pacote 1966-11-06 | nota 'Amara 70, Tlemcani 75; Seguir 6'
+   1966/67 MC Oran x MC Saïda (alg67:96): pacote 1966-11-13 | nota 'Freha 22, Amara 29'
+   1966/67 CR Belouizdad x ASM Oran (alg67:160): pacote 1967-03-19 | nota 'Chenene 42, Amar 83; Bessol 12'
+   1968/69 USM Bel-Abbès x ES Guelma (alg69:74): pacote 1968-10-06 | nota 'Amar 6, 21, 24, Lahmar 16; Kharoubi 53'
+   1968/69 USM Bel-Abbès x NA Hussein Dey (alg69:140): pacote 1969-01-19 | nota 'Faycel 20, Lahmar 36, 38; Aouar 6'
+   1969/70 NA Hussein Dey x MC Oran (alg70:64): pacote 1969-10-19 | nota 'Benabid 5, 62, Lamara 57'
+   1969/70 NA Hussein Dey x CR Belouizdad (alg70:135): pacote 1970-01-25 | nota 'Nazef 47 Lamara 52; Lalmas 25, Kalem 67, Messahel 82'
+   1970/71 JSM Tiaret x CS Constantine (alg71:90): pacote 1970-10-25 | nota 'Benferhat 22, 52, Benmessaoud 76, Amara 85'
+   1970/71 RC Kouba x JSM Tiaret (alg71:97): pacote 1970-11-08 | nota 'Ait Mesbah 29, 79, Ait Cheggou 64; Braik "Bannus" II 7, Amara 57 pen'
+   1971/72 CR Belouizdad x USM Bel-Abbès (alg72:56): pacote 1971-09-05 | nota 'Madani 30 pen, Lalmas 50, Kalem 74, Salmi 74; Amar 33 pen'
+== E2ok (36)
+   1997/98 MO Constantine x CA Batna (alg98:271): 1998-05-29 = ogol ('1998-05-29', 'MO Constantine', 'CA Batna')
+   1997/98 MC Oran x WA Tlemcen (alg98:273): 1998-05-29 = ogol ('1998-05-29', 'MC Oran', 'WA Tlemcen')
+   1997/98 CS Constantine x US Chaouia (alg98:275): 1998-05-29 = ogol ('1998-05-29', 'CS Constantinois', 'US Chaouia')
+   1997/98 WA Boufarik x USM Blida (alg98:277): 1998-05-29 = ogol ('1998-05-29', 'WA Boufarik', 'USM Blida')
+   1997/98 JS Kabylie x ES Sétif (alg98:278): 1998-05-29 = ogol ('1998-05-29', 'JS Kabylie', 'ES Sétif')
+   1997/98 ES Mostaganem x USM Alger (alg98:280): 1998-05-29 = ogol ('1998-05-29', 'ES Mostaganem', 'USM Alger')
+   1997/98 AS Aïn M'lila x MC Alger (alg98:282): 1998-05-29 = ogol ('1998-05-29', 'AS Ain Mlila', 'MC Alger')
+   1997/98 WA Tlemcen x CR Belouizdad (alg98:286): 1998-06-12 = ogol ('1998-06-12', 'WA Tlemcen', 'CR Belouizdad')
+   1997/98 US Chaouia x MO Constantine (alg98:288): 1998-06-12 = ogol ('1998-06-12', 'US Chaouia', 'MO Constantine')
+   1997/98 CA Batna x MC Oran (alg98:290): 1998-06-12 = ogol ('1998-06-12', 'CA Batna', 'MC Oran')
+   1997/98 USM El Harrach x CS Constantine (alg98:292): 1998-06-12 = ogol ('1998-06-12', 'USM El Harrach', 'CS Constantinois')
+   1997/98 MC Alger x WA Boufarik (alg98:294): 1998-06-12 = ogol ('1998-06-12', 'MC Alger', 'WA Boufarik')
+   1997/98 USM Blida x JS Kabylie (alg98:295): 1998-06-12 = ogol ('1998-06-12', 'USM Blida', 'JS Kabylie')
+   1997/98 ES Sétif x ES Mostaganem (alg98:296): 1998-06-12 = ogol ('1998-06-12', 'ES Sétif', 'ES Mostaganem')
+   1997/98 USM Alger x AS Aïn M'lila (alg98:298): 1998-06-12 = ogol ('1998-06-12', 'USM Alger', 'AS Ain Mlila')
+   1998/99 MC Alger x USM Alger (alg99:668): 1999-02-18 = ogol ('1999-02-18', 'MC Alger', 'USM Alger')
+   1998/99 WA Tlemcen x ASM Oran (alg99:669): 1999-02-18 = ogol ('1999-02-18', 'WA Tlemcen', 'ASM Oran')
+   1998/99 RC Kouba x USM Blida (alg99:671): 1999-02-18 = ogol ('1999-02-18', 'RC Kouba', 'USM Blida')
+   1998/99 JSM Tiaret x GC Mascara (alg99:673): 1999-02-18 = ogol ('1999-02-18', 'JSM Tiaret', 'GC Mascara')
+   1998/99 IRB Hadjout x CR Belouizdad (alg99:675): 1999-02-18 = ogol ('1999-02-18', 'USMM Hadjout', 'CR Belouizdad')
+   1998/99 ES Mostaganem x MC Oran (alg99:676): 1999-02-18 = ogol ('1999-02-18', 'ES Mostaganem', 'MC Oran')
+   1998/99 SA Mohammadia x WA Boufarik (alg99:677): 1999-02-18 = ogol ('1999-02-18', 'SA Mohammadia', 'WA Boufarik')
+   2000/01 JS Kabylie x ASM Oran (alg01:492): 2001-04-13 = ogol ('2001-04-13', 'JS Kabylie', 'ASM Oran')
+   2000/01 MC Alger x USM El Harrach (alg01:494): 2001-04-13 = ogol ('2001-04-13', 'MC Alger', 'USM El Harrach')
+   2000/01 MC Oran x AS Aïn M'lila (alg01:496): 2001-04-13 = ogol ('2001-04-13', 'MC Oran', 'AS Ain Mlila')
+   2000/01 ES Sétif x WA Tlemcen (alg01:498): 2001-04-13 = ogol ('2001-04-13', 'ES Sétif', 'WA Tlemcen')
+   2000/01 USM Annaba x CS Constantine (alg01:500): 2001-04-13 = ogol ('2001-04-13', 'USM Annaba', 'CS Constantinois')
+   2000/01 CA Batna x JSM Béjaïa (alg01:502): 2001-04-13 = ogol ('2001-04-13', 'CA Batna', 'JSM Bejaïa')
+   2000/01 MO Constantine x USM Blida (alg01:504): 2001-04-13 = ogol ('2001-04-13', 'MO Constantine', 'USM Blida')
+   2001/02 USM Alger x ASM Oran (alg02:255): 2001-12-13 = ogol ('2001-12-13', 'USM Alger', 'ASM Oran')
+   2001/02 CR Belouizdad x USM Annaba (alg02:257): 2001-12-13 = ogol ('2001-12-13', 'CR Belouizdad', 'USM Annaba')
+   2001/02 WA Tlemcen x CA Batna (alg02:259): 2001-12-13 = ogol ('2001-12-13', 'WA Tlemcen', 'CA Batna')
+   2001/02 JS Kabylie x CA Bordj Bou Arréridj (alg02:261): 2001-12-13 = ogol ('2001-12-13', 'JS Kabylie', 'Bordj Bou Arréridj')
+   2001/02 AS Aïn M'lila x RC Kouba (alg02:263): 2001-12-13 = ogol ('2001-12-13', 'AS Ain Mlila', 'RC Kouba')
+   2001/02 USM Blida x MO Constantine (alg02:265): 2001-12-13 = ogol ('2001-12-13', 'USM Blida', 'MO Constantine')
+   2001/02 JSM Béjaïa x ES Sétif (alg02:267): 2001-12-13 = ogol ('2001-12-13', 'JSM Bejaïa', 'ES Sétif')

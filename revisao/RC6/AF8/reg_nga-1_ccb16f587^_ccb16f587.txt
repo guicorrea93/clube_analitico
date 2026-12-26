@@ -1,0 +1,23 @@
+######## nga-1: base ccb16f587^ (16/12) x atual; edições 55 / 55; jogos 8906 / 8906
+== por temporada (base -> atual), só o que muda
+  1999: sem_data: 15 -> 18
+  2000: sem_data: 6 -> 10
+== classificação final: edições com qualquer linha diferente
+  2006: posições ['Kaduna United 10->11', 'Enugu Rangers 11->10', 'Niger Tornadoes 12->13', 'El-Kanemi Warriors 13->12', 'Bendel Insurance 16->17', 'Shooting Stars 17->16', 'Ranchers Bees 18->19', 'Sharks 19->18', 'Enyimba 6->7', 'Kano Pillars 7->6']; números []; situação []; saíram []; entraram []
+  2007: posições ['Prime 12->13', 'Nasarawa United 13->12', 'Niger Tornadoes 16->17', 'Dolphin 17->16', 'Kaduna United 18->19', 'El-Kanemi Warriors 19->18', 'Bendel Insurance 6->8', 'Kwara United 7->6', 'Lobi Stars 8->9', 'Kano Pillars 9->7']; números []; situação []; saíram []; entraram []
+  2019: posições ['Rivers United 10->11', 'Heartland 11->10', 'Katsina United 12->15', 'Delta Force 13->12', 'Wikki Tourists 14->16', 'Plateau United 15->13', 'Sunshine Stars 16->18', 'Gombe United 17->14', 'Bendel Insurance 18->19', 'El-Kanemi Warriors 19->17']; números []; situação []; saíram []; entraram []
+  2023: posições ['Gombe United 14->16', 'Enugu Rangers 15->14', 'Kwara United 16->17', 'Wikki Tourists 17->15']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 48 / atual 48; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 7}
+  -- data_sumiu_SEM_entre (7)
+    1999 Enugu Rangers x Shooting Stars r22->22 rsssf:nig99:310: '1999-05-29' -> '' | obs 'played later'
+    1999 Katsina United x Enugu Rangers r6->6 rsssf:nig99:109: '1999-02-10' -> '' | obs 'played later'
+    1999 Lobi Stars x Shooting Stars r3->3 rsssf:nig99:73: '1999-01-31' -> '' | obs 'played later'
+    2000 Bendel Insurance x Kwara United r29->29 rsssf:nig00:345: '2000-05-27' -> '' | obs 'played later'
+    2000 Heartland x Enyimba r24->24 rsssf:nig00:291: '2000-05-03' -> '' | obs 'played later'
+    2000 Jigawa Golden Stars x Plateau United r17->17 rsssf:nig00:224: '2000-03-29' -> '' | obs 'played later'
+    2000 Lobi Stars x Ifeanyi Ubah r25->25 rsssf:nig00:306: '2000-05-06' -> '' | obs 'played later'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    jogo repetido: ('1999', '1999-03-17', 'Gombe United', 'Julius Berger') x2
+    clube com 2 jogos no mesmo dia: base 14 / atual 14

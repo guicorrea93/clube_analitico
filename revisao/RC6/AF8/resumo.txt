@@ -1,0 +1,72 @@
+# base 16/12 (= banco e site) -> atual
+egy-1 [dfcdd90fb]: {'sem_data': 1, 'classificacao_edicoes': 5, 'tabelas_pub': 0}; jogo a jogo {'rodada': 2, 'data_igual_com_entre': 77, 'obs': 146, 'data_sumiu_entre': 20, 'data_trocada': 51, 'data_sumiu_SEM_entre': 2, 'jogo_sumiu': 1, 'jogo_novo': 1}; D-228 146 (20 sem data, 126 dentro, 0 fora); dia2 8->8; banco=11574 igual_base=11574 igual_atual=11501
+mar-1 [1127f788c]: {'sem_data': 3, 'classificacao_edicoes': 1, 'tabelas_pub': 0}; jogo a jogo {'placar': 11, 'data_sumiu_entre': 50, 'obs': 80, 'data_sumiu_SEM_entre': 11, 'data_igual_com_entre': 30}; D-228 80 (50 sem data, 30 dentro, 0 fora); dia2 3->3; banco=11738 igual_base=11738 igual_atual=11677
+alg-1 [1127f788c]: {'sem_data': 4, 'dia2': 1, 'classificacao_edicoes': 4, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 8, 'data_trocada': 16, 'obs': 37, 'data_sumiu_entre': 1, 'data_igual_com_entre': 21}; D-228 37 (1 sem data, 36 dentro, 0 fora); dia2 71->69; banco=15226 igual_base=15226 igual_atual=15201
+tun-1 [1127f788c]: {'sem_data': 3, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'placar': 3, 'data_sumiu_entre': 145, 'obs': 146, 'data_sumiu_SEM_entre': 2}; D-228 145 (145 sem data, 0 dentro, 0 fora); dia2 0->0; banco=8322 igual_base=8322 igual_atual=8175
+rsa-1 [dfcdd90fb]: {'sem_data': 3, 'dia2': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'rodada': 202, 'data_sumiu_entre': 268, 'obs': 269, 'data_trocada': 1, 'data_sumiu_SEM_entre': 1}; D-228 268 (268 sem data, 0 dentro, 0 fora); dia2 4->3; banco=8108 igual_base=8108 igual_atual=7838
+nga-1 [dfcdd90fb]: {'sem_data': 5, 'dia2': 1, 'classificacao_edicoes': 4, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 341, 'obs': 342, 'data_sumiu_SEM_entre': 7, 'placar': 9}; D-228 341 (341 sem data, 0 dentro, 0 fora); dia2 14->11; banco=8906 igual_base=8906 igual_atual=8558
+gha-1 [1127f788c]: {'sem_data': 2, 'classificacao_edicoes': 3, 'tabelas_pub': 0}; jogo a jogo {'placar': 8, 'obs': 1, 'data_sumiu_SEM_entre': 8, 'data_trocada': 116}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=6069 igual_base=6069 igual_atual=5945
+cmr-1 [1127f788c]: {'sem_data': 3, 'dia2': 1, 'gols': 2, 'classificacao_edicoes': 5, 'tabelas_pub': 0}; jogo a jogo {'placar': 7, 'data_sumiu_entre': 49, 'obs': 53}; D-228 49 (49 sem data, 0 dentro, 0 fora); dia2 22->21; banco=6805 igual_base=6805 igual_atual=6756
+tan-1 [1127f788c]: {'gols': 1, 'sem_data': 4, 'dia2': 1, 'classificacao_edicoes': 6, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 123, 'obs': 124, 'placar': 39, 'data_sumiu_SEM_entre': 1}; D-228 123 (123 sem data, 0 dentro, 0 fora); dia2 7->5; banco=5945 igual_base=5945 igual_atual=5821
+ang-1 [dfcdd90fb]: {'classificacao_edicoes': 1, 'tabelas_pub': 0}; jogo a jogo {'data_trocada': 1}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=6488 igual_base=6488 igual_atual=6487
+cod-1 [dfcdd90fb]: {'sem_data': 1, 'dia2': 1, 'classificacao_edicoes': 13, 'tabelas_pub': 0}; jogo a jogo {'placar': 17, 'data_sumiu_entre': 5, 'obs': 13, 'data_trocada': 1}; D-228 5 (5 sem data, 0 dentro, 0 fora); dia2 38->36; banco=4451 igual_base=4451 igual_atual=4445
+sdn-1 [dfcdd90fb]: {'sem_data': 1, 'classificacao_edicoes': 2, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 79, 'obs': 79}; D-228 79 (79 sem data, 0 dentro, 0 fora); dia2 1->1; banco=4497 igual_base=4497 igual_atual=4418
+mli-1 [1127f788c]: {'sem_data': 7, 'classificacao_edicoes': 3, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 1, 'placar': 37, 'data_sumiu_entre': 47, 'obs': 57, 'data_igual_com_entre': 3, 'data_trocada': 7}; D-228 57 (47 sem data, 10 dentro, 0 fora); dia2 0->0; banco=4568 igual_base=4568 igual_atual=4513
+civ-1 [1127f788c]: {'vice': 2, '3o': 2, 'n_cla': 1, 'formato': 6, 'num_clubes': 1, 'rebaixados': 2, 'sem_data': 8, 'gols': 4, 'jogos': 2, 'classificacao_edicoes': 11, 'tabelas_pub': 8}; jogo a jogo {'jogo_novo': 241, 'data_sumiu_entre': 354, 'obs': 399, 'placar': 50, 'jogo_sumiu': 30, 'data_trocada': 10, 'data_sumiu_SEM_entre': 11, 'fase_grupo': 158}; D-228 359 (359 sem data, 0 dentro, 0 fora); dia2 0->0; banco=5007 igual_base=5007 igual_atual=4624
+lby-1 [cc1fde253]: {'rebaixados': 12, 'sem_data': 3, 'dia2': 1, 'n_cla': 4, 'jogos': 6, 'gols': 6, 'num_clubes': 4, 'formato': 5, '3o': 2, 'classificacao_edicoes': 25, 'tabelas_pub': 10}; jogo a jogo {'jogo_sumiu': 85, 'jogo_novo': 184, 'placar': 4, 'obs': 100, 'rodada': 211, 'data_trocada': 34, 'data_sumiu_entre': 90, 'data_sumiu_SEM_entre': 1, 'fase_grupo': 273}; D-228 97 (97 sem data, 0 dentro, 0 fora); dia2 5->3; banco=5859 igual_base=5859 igual_atual=5717
+gui-1 [529901ab5]: {'num_clubes': 34, 'vice': 5, 'n_cla': 7, 'formato': 4, 'sem_data': 9, 'dia2': 4, 'rebaixados': 3, 'jogos': 2, '3o': 1, 'gols': 2, 'classificacao_edicoes': 10, 'tabelas_pub': 2}; jogo a jogo {'data_sumiu_SEM_entre': 48, 'fase_grupo': 41, 'rodada': 11, 'data_sumiu_entre': 37, 'obs': 40, 'placar': 46, 'jogo_novo': 3, 'data_nova': 2, 'data_trocada': 7}; D-228 37 (37 sem data, 0 dentro, 0 fora); dia2 34->10; banco=3271 igual_base=3271 igual_atual=3177
+bot-1 [1b976e589]: {'num_clubes': 21, 'rebaixados': 10, 'n_cla': 3, 'sem_data': 8, 'dia2': 4, 'jogos': 1, 'gols': 1, '3o': 1, 'classificacao_edicoes': 11, 'tabelas_pub': 0}; jogo a jogo {'obs': 256, 'data_sumiu_entre': 184, 'data_sumiu_SEM_entre': 3, 'placar': 13, 'jogo_sumiu': 3, 'rodada': 157, 'data_trocada': 10}; D-228 184 (184 sem data, 0 dentro, 0 fora); dia2 20->4; banco=5568 igual_base=5568 igual_atual=5368
+# só o ccb16f58
+egy-1 [ccb16f587^]: {'sem_data': 1, 'classificacao_edicoes': 5, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 2, 'data_trocada': 1}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 8->8; banco=?
+mar-1 [ccb16f587^]: {'sem_data': 1, 'classificacao_edicoes': 1, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 11}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 3->3; banco=?
+alg-1 [ccb16f587^]: {'sem_data': 3, 'classificacao_edicoes': 4, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 8, 'data_trocada': 1}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 71->71; banco=?
+tun-1 [ccb16f587^]: {'sem_data': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 2}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+rsa-1 [ccb16f587^]: {'sem_data': 2, 'dia2': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'rodada': 202, 'data_trocada': 1, 'data_sumiu_SEM_entre': 2, 'obs': 2}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 4->3; banco=?
+nga-1 [ccb16f587^]: {'sem_data': 2, 'classificacao_edicoes': 4, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 7}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 14->14; banco=?
+gha-1 [ccb16f587^]: {'sem_data': 2, 'classificacao_edicoes': 3, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 8}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+cmr-1 [ccb16f587^]: {'classificacao_edicoes': 4, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 22->22; banco=?
+tan-1 [ccb16f587^]: {'sem_data': 1, 'classificacao_edicoes': 6, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 2, 'obs': 2}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 7->7; banco=?
+ang-1 [ccb16f587^]: {'classificacao_edicoes': 1, 'tabelas_pub': 0}; jogo a jogo {'data_trocada': 1}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+cod-1 [ccb16f587^]: {'classificacao_edicoes': 13, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 36->36; banco=?
+sdn-1 [ccb16f587^]: {'classificacao_edicoes': 2, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 1->1; banco=?
+mli-1 [ccb16f587^]: {'sem_data': 1, 'classificacao_edicoes': 3, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 1}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+civ-1 [ccb16f587^]: {'classificacao_edicoes': 1, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+lby-1 [ccb16f587^]: {'classificacao_edicoes': 7, 'tabelas_pub': 0}; jogo a jogo {'rodada': 210, 'data_trocada': 34}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 3->3; banco=?
+gui-1 [ccb16f587^]: {'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 10->10; banco=?
+bot-1 [ccb16f587^]: {'sem_data': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_SEM_entre': 4, 'obs': 4, 'rodada': 155}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 8->8; banco=?
+# só o 541ed9fe
+egy-1 [541ed9fe4^]: {'sem_data': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_igual_com_entre': 77, 'obs': 146, 'data_sumiu_entre': 20, 'data_trocada': 49}; D-228 146 (20 sem data, 126 dentro, 0 fora); dia2 8->8; banco=?
+mar-1 [541ed9fe4^]: {'sem_data': 3, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 50, 'obs': 80, 'data_igual_com_entre': 30}; D-228 80 (50 sem data, 30 dentro, 0 fora); dia2 3->3; banco=?
+alg-1 [541ed9fe4^]: {'sem_data': 1, 'dia2': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_trocada': 15, 'obs': 37, 'data_sumiu_entre': 1, 'data_igual_com_entre': 21}; D-228 37 (1 sem data, 36 dentro, 0 fora); dia2 71->69; banco=?
+tun-1 [541ed9fe4^]: {'sem_data': 3, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 145, 'obs': 145}; D-228 145 (145 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+rsa-1 [541ed9fe4^]: {'sem_data': 2, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 267, 'obs': 268, 'data_igual_com_entre': 1}; D-228 268 (268 sem data, 0 dentro, 0 fora); dia2 3->3; banco=?
+nga-1 [541ed9fe4^]: {'sem_data': 5, 'dia2': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 341, 'obs': 341}; D-228 341 (341 sem data, 0 dentro, 0 fora); dia2 14->11; banco=?
+gha-1 [541ed9fe4^]: {'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+cmr-1 [541ed9fe4^]: {'sem_data': 3, 'dia2': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 49, 'obs': 49}; D-228 49 (49 sem data, 0 dentro, 0 fora); dia2 22->21; banco=?
+tan-1 [541ed9fe4^]: {'sem_data': 2, 'dia2': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 120, 'obs': 123, 'data_igual_com_entre': 3}; D-228 123 (123 sem data, 0 dentro, 0 fora); dia2 7->5; banco=?
+ang-1 [541ed9fe4^]: {'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {}; D-228 0 (0 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+cod-1 [541ed9fe4^]: {'sem_data': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 5, 'obs': 5}; D-228 5 (5 sem data, 0 dentro, 0 fora); dia2 36->36; banco=?
+sdn-1 [541ed9fe4^]: {'sem_data': 1, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 79, 'obs': 79}; D-228 79 (79 sem data, 0 dentro, 0 fora); dia2 1->1; banco=?
+mli-1 [541ed9fe4^]: {'sem_data': 6, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 47, 'obs': 57, 'data_igual_com_entre': 3, 'data_trocada': 7}; D-228 57 (47 sem data, 10 dentro, 0 fora); dia2 0->0; banco=?
+civ-1 [541ed9fe4^]: {'sem_data': 7, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 359, 'obs': 359}; D-228 359 (359 sem data, 0 dentro, 0 fora); dia2 0->0; banco=?
+lby-1 [541ed9fe4^]: {'sem_data': 3, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 97, 'obs': 97}; D-228 97 (97 sem data, 0 dentro, 0 fora); dia2 3->3; banco=?
+gui-1 [541ed9fe4^]: {'sem_data': 5, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 37, 'obs': 37}; D-228 37 (37 sem data, 0 dentro, 0 fora); dia2 10->10; banco=?
+bot-1 [541ed9fe4^]: {'sem_data': 6, 'dia2': 2, 'classificacao_edicoes': 0, 'tabelas_pub': 0}; jogo a jogo {'data_sumiu_entre': 161, 'obs': 184, 'data_igual_com_entre': 23}; D-228 184 (184 sem data, 0 dentro, 0 fora); dia2 8->4; banco=?
+# datas na página (datas_pagina.py)
+egy-1: {'entre': 146, 'entre_ok_cab': 146, 'entre_com_dia': 126, 'entre_dia_confere': 126, 'data_mudou_ccb': 2}
+mar-1: {'sem_pagina': 3300, 'E4': 6, 'data_mudou_ccb': 11, 'entre': 80, 'entre_ok_cab': 80, 'entre_com_dia': 30, 'entre_dia_confere': 30}
+alg-1: {'E4': 15, 'data_mudou_ccb': 8, 'entre': 37, 'entre_ok_cab': 36, 'entre_com_dia': 36, 'entre_dia_confere': 36, 'E1': 1}
+tun-1: {'sem_pagina': 2517, 'entre': 145, 'entre_ok_cab': 145, 'E4': 4, 'data_mudou_ccb': 2, 'E3': 2}
+rsa-1: {'entre': 268, 'entre_ok_cab': 268, 'E3': 1, 'data_mudou_ccb': 2, 'E4': 1}
+nga-1: {'entre': 341, 'entre_ok_cab': 337, 'data_mudou_ccb': 7, 'E1': 4, 'E4': 1, 'E3': 3}
+gha-1: {'data_mudou_ccb': 8, 'E3': 1}
+cmr-1: {'entre': 49, 'entre_ok_cab': 49, 'E3': 8}
+tan-1: {'sem_pagina': 133, 'E4': 2, 'entre': 123, 'entre_ok_cab': 123, 'data_mudou_ccb': 1}
+ang-1: {'data_mudou_ccb': 1, 'E4': 1, 'E3': 2}
+cod-1: {'entre': 5, 'entre_ok_cab': 5, 'E4': 1, 'E3': 7}
+sdn-1: {'entre': 79, 'entre_ok_cab': 79, 'E3': 1}
+mli-1: {'data_mudou_ccb': 1, 'entre': 57, 'entre_ok_cab': 57, 'E4': 1, 'entre_com_dia': 10, 'entre_dia_confere': 10}
+civ-1: {'entre': 359, 'entre_ok_cab': 359, 'E3': 1, 'data_mudou_ccb': 7}
+lby-1: {'data_mudou_ccb': 34, 'sem_pagina': 332, 'entre': 97, 'entre_ok_cab': 97}
+gui-1: {'entre': 37, 'entre_ok_cab': 36, 'E1': 1}
+bot-1: {'entre': 184, 'entre_ok_cab': 184, 'E4': 1, 'E3': 2}

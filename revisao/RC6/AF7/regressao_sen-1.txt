@@ -1,0 +1,725 @@
+== sen-1: edições antes 64, agora 64; jogos antes 6232, agora 6232
+edições só antes: ['1990'] | só agora: ['1989/90']
+[1980] campeao: SEIB Diourbel -> Sonacos | ordem da classificação mudou
+[1981] vice: SEIB Diourbel -> Sonacos | terceiro: ASC Niayes -> AS Pikine
+[1982] vice: SEIB Diourbel -> Sonacos | ordem da classificação mudou
+[1983] campeao: SEIB Diourbel -> Sonacos | ordem da classificação mudou
+[1984] terceiro: SEIB Diourbel -> Sonacos | rebaixados: ('ASC Mbosse', 'ASC Niayes') -> ('AS Pikine', 'ASC Mbosse')
+[1987] campeao: SEIB Diourbel -> Sonacos | ordem da classificação mudou
+[1988/89] sem_data: 0 -> 38 | ordem da classificação mudou | clubes nos jogos: sumiram ['SEIB Diourbel'] novos ['Sonacos (1988)']
+[1990/91] rebaixados: ('SEIB Diourbel',) -> ('Sonacos',) | ordem da classificação mudou
+[1991/92] sem_data: 86 -> 220
+[1992/93] sem_data: 33 -> 131
+[1993/94] terceiro: AS Douanes de Dakar -> US Ouakam | ncl: 20 -> 6 | sem_data: 0 -> 1 | rebaixados: () -> ('ASC Mbosse', 'Casa Sports', 'Dial Diop SC', 'US Ouakam')
+[1995] sem_data: 24 -> 93 | ordem da classificação mudou
+[1996] sem_data: 42 -> 82 | rebaixados: () -> ('AS Pikine', 'ASFA', 'ETICS de Mboro', 'US Gorée') | ordem da classificação mudou | clubes nos jogos: sumiram ['ASC Niayes'] novos ['AS Pikine']
+[1998] sem_data: 9 -> 67 | ordem da classificação mudou | clubes nos jogos: sumiram ['ASC Niayes'] novos ['AS Pikine']
+[1999] ordem da classificação mudou | clubes nos jogos: sumiram ['ASC Niayes'] novos ['AS Pikine']
+[2000] ordem da classificação mudou | clubes nos jogos: sumiram ['ASC Niayes'] novos ['AS Pikine']
+[2000/01] rebaixados: ('ASC Niayes', 'Casa Sports') -> ('AS Pikine', 'Casa Sports') | ordem da classificação mudou | clubes nos jogos: sumiram ['ASC Niayes'] novos ['AS Pikine']
+[2003/04] sem_data: 3 -> 10
+[2005] sem_data: 1 -> 7
+[2006] ordem da classificação mudou
+[2006/07] sem_data: 0 -> 7 | ordem da classificação mudou
+[2008] sem_data: 0 -> 1 | ordem da classificação mudou
+[2009] ordem da classificação mudou
+[2010] ordem da classificação mudou
+[2010/11] ordem da classificação mudou | clubes nos jogos: sumiram ['Touré Kunda'] novos ['Mbour Petite Côte']
+[2011/12] ordem da classificação mudou | clubes nos jogos: sumiram ['Touré Kunda'] novos ['Mbour Petite Côte']
+[2013] ordem da classificação mudou | clubes nos jogos: sumiram ['Touré Kunda'] novos ['Mbour Petite Côte']
+[2013/14] ordem da classificação mudou | clubes nos jogos: sumiram ['Touré Kunda'] novos ['Mbour Petite Côte']
+[2019/20] terceiro: ASC Jaraaf -> AS Douanes de Dakar
+[2023/24] gols: 306 -> 307
+[2025/26] gols: 382 -> 383
+
+jogos casados por fonte_id: 6232 | só antes: 0 | só agora: 0
+mudanças por campo: {'data': 460, 'resultado_especial': 139, 'mandante': 108, 'gols_mandante': 3, 'rodada': 10, 'gols_visitante': 2}
+
+-- resultado_especial (139)
+  1997 CSS Richard-Toll x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_v' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1997 ASC Jaraaf x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASC Jaraaf x ETICS de Mboro: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  2025/26 Guédiawaye FC x Sonacos: resultado_especial 'awd' -> '' | obs: abandoned at 1-2 in injury time due to crowd trouble; initially awarded 0-2; on appeal the
+  1991/92 US Rail x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 Port Autonome x ASC La Linguère: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Niayes x Espoirs de Bignona: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Pikine sem placar conhecido (a página diz só quem venceu)
+  1992/93 US Ouakam x SODEFITEX: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Ouakam sem placar conhecido (a página diz só quem venceu)
+  1991/92 Casa Sports x US Ouakam: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Ouakam sem placar conhecido (a página diz só quem venceu)
+  1991/92 SOTRAC x ETICS de Mboro: resultado_especial 'wo' -> 'vit_m' | obs: vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
+  1996 ASFA x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 Casa Sports x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Casa Sports sem placar conhecido (a página diz só quem venceu)
+  1996 Espoirs de Bignona x Port Autonome: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Espoirs de Bignona sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Jeanne d'Arc x Damels de Tivaouane: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Yeggo x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Yeggo sem placar conhecido (a página diz só quem venceu)
+  1991/92 Dial Diop SC x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_v' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1991/92 Port Autonome x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1996 ETICS de Mboro x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Jeanne d'Arc x ASC Yeggo: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Yeggo sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Gorée x Dial Diop SC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Gorée sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Jeanne d'Arc x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1996 CSS Richard-Toll x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do CSS Richard-Toll sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Mbosse x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_v' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  2003/04 Sonacos x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASEC Ndiambour x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1991/92 Port Autonome x SOTRAC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1995 US Rail x ETICS de Mboro: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASEC Ndiambour x Dial Diop SC: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
+  1992/93 SODEFITEX x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do SODEFITEX sem placar conhecido (a página diz só quem venceu)
+  1996 US Ouakam x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1991/92 AS Douanes de Dakar x ETICS de Mboro: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1995 AS Douanes de Dakar x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASEC Ndiambour x Stade de Mbour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1992/93 AS Douanes de Dakar x ASC Mbosse: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1991/92 Casa Sports x US Rail: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1991/92 AS Douanes de Dakar x Damels de Tivaouane: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1997 ASEC Ndiambour x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu); reported 0-0
+  1991/92 US Gorée x Port Autonome: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1996 ASC La Linguère x ASC Jaraaf: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1996 CSS Richard-Toll x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  2003/04 ASEC Ndiambour x ASC Khombole: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1996 US Ouakam x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_v' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC La Linguère x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Gorée x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1996 ASC La Linguère x ASC Niayes: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASEC Ndiambour x ASC Jaraaf: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu); also reporte
+  1995 US Rail x ASC Diamono: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1991/92 Casa Sports x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1992/93 US Rail x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1991/92 AS Douanes de Dakar x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASEC Ndiambour x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1991/92 AS Douanes de Dakar x Dial Diop SC: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
+  1991/92 AS Douanes de Dakar x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1996 ASFA x Sonacos: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Rail x SOTRAC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Gorée x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 Port Autonome x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Yeggo x US Gorée: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Gorée sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Niayes x US Rail: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Pikine sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASC La Linguère x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_v' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1992/93 ETICS de Mboro x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASC Jeanne d'Arc x Sonacos: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1995 ER Guet-Ndarou x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ER Guet-Ndarou sem placar conhecido (a página diz só quem venceu)
+  1991/92 SOTRAC x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
+  1991/92 ETICS de Mboro x US Gorée: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Gorée sem placar conhecido (a página diz só quem venceu)
+  1991/92 Stade de Mbour x ASC La Linguère: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1991/92 Stade de Mbour x Port Autonome: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Stade de Mbour sem placar conhecido (a página diz só quem venceu)
+  2023/24 ASC Jaraaf x Stade de Mbour: resultado_especial 'awd' -> '' | obs: awarded 0-3 in May(!), award revoked in June
+  1996 Sonacos x US Rail: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASEC Ndiambour x ETICS de Mboro: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Jeanne d'Arc x Dial Diop SC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Mbosse x ASC Jaraaf: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Mbosse sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Ouakam x Port Autonome: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1992/93 Casa Sports x Sonacos: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
+  1996 US Gorée x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1995 US Ouakam x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Ouakam sem placar conhecido (a página diz só quem venceu)
+  1991/92 AS Douanes de Dakar x US Rail: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1991/92 Dial Diop SC x SOTRAC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
+  1991/92 Damels de Tivaouane x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Damels de Tivaouane sem placar conhecido (a página diz só quem venceu)
+  1995 ASC Diamono x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 SOTRAC x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_m' | obs: vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Jaraaf x US Rail: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Jaraaf x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 Dial Diop SC x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Dial Diop SC sem placar conhecido (a página diz só quem venceu)
+  2010 ASC La Linguère x Port Autonome: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu); by 1 goal
+  1991/92 ASC Jeanne d'Arc x ASC Jaraaf: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu); replay
+  1991/92 SOTRAC x US Rail: resultado_especial 'wo' -> 'vit_m' | obs: vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASEC Ndiambour x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  1995 ETICS de Mboro x SODEFITEX: resultado_especial 'wo' -> 'vit_v' | obs: vitória do SODEFITEX sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC La Linguère x US Rail: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Ouakam x ASC La Linguère: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1996 CSS Richard-Toll x US Ouakam: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Ouakam sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Gorée x US Rail: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1996 Sonacos x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Ouakam x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASC Mbosse x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Mbosse sem placar conhecido (a página diz só quem venceu)
+  1995 ASFA x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASFA sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Jeanne d'Arc x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1995 ER Guet-Ndarou x Port Autonome: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1995 ASC Jaraaf x ETICS de Mboro: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+  1996 ASEC Ndiambour x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1996 AS Douanes de Dakar x ETICS de Mboro: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1995 ASEC Ndiambour x ASC La Linguère: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC La Linguère sem placar conhecido (a página diz só quem venceu)
+  1991/92 Dial Diop SC x Casa Sports: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Casa Sports sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Rail x ETICS de Mboro: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+  1991/92 US Rail x Dial Diop SC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1996 AS Douanes de Dakar x CSS Richard-Toll: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1996 Espoirs de Bignona x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 Port Autonome x Stade de Mbour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Port Autonome sem placar conhecido (a página diz só quem venceu)
+  1996 ASC Yeggo x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1991/92 SOTRAC x ASC Jaraaf: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Jeanne d'Arc x Casa Sports: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Casa Sports sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASC Jaraaf x US Gorée: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1992/93 US Rail x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1992/93 Port Autonome x ASC Jeanne d'Arc: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1995 Sonacos x SODEFITEX: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
+  1996 ASEC Ndiambour x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  2003/04 ASC Khombole x US Rail: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1991/92 Casa Sports x AS Douanes de Dakar: resultado_especial 'wo' -> 'vit_v' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1996 US Rail x Sonacos: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
+  1995 ASFA x US Gorée: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Gorée sem placar conhecido (a página diz só quem venceu)
+  2003/04 CSS Richard-Toll x ASFA: resultado_especial 'wo' -> 'vit_m' | obs: vitória do CSS Richard-Toll sem placar conhecido (a página diz só quem venceu)
+  1997 ASC Jeanne d'Arc x Sonacos: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
+  1996 US Rail x Port Autonome: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1996 US Gorée x US Ouakam: resultado_especial 'wo' -> 'vit_v' | obs: vitória do US Ouakam sem placar conhecido (a página diz só quem venceu)
+  1991/92 ASEC Ndiambour x ASC Jaraaf: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
+  2010 ASC Jeanne d'Arc x Stade de Mbour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu); by 1 goal
+  1991/92 Damels de Tivaouane x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Damels de Tivaouane sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASC Jaraaf x ASEC Ndiambour: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1995 US Rail x Sonacos: resultado_especial 'wo' -> 'vit_m' | obs: vitória do US Rail sem placar conhecido (a página diz só quem venceu)
+  1996 ETICS de Mboro x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+  1995 ASC Jeanne d'Arc x ETICS de Mboro: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+  1992/93 ASC Jaraaf x ASC La Linguère: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Jaraaf sem placar conhecido (a página diz só quem venceu)
+  1991/92 SOTRAC x Damels de Tivaouane: resultado_especial 'wo' -> 'vit_m' | obs: vitória do SOTRAC sem placar conhecido (a página diz só quem venceu)
+  1996 AS Douanes de Dakar x ASC Yeggo: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
+  1996 Sonacos x ASC Niayes: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Sonacos sem placar conhecido (a página diz só quem venceu)
+  1992/93 US Ouakam x ASC Mbosse: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Mbosse sem placar conhecido (a página diz só quem venceu)
+  1995 Espoirs de Bignona x ASC Diamono: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Espoirs de Bignona sem placar conhecido (a página diz só quem venceu)
+  1991/92 Stade de Mbour x US Ouakam: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Stade de Mbour sem placar conhecido (a página diz só quem venceu)
+
+-- mandante (108)
+  1998 ASC Niayes x US Rail: mandante 'ASC Niayes' -> 'AS Pikine' | obs: data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+  2013/14 Touré Kunda x ASC Yeggo: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x US Gorée: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x ASC Jaraaf: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013/14 Touré Kunda x ASC La Linguère: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1996 ASC Niayes x Espoirs de Bignona: mandante 'ASC Niayes' -> 'AS Pikine' | obs: vitória do AS Pikine sem placar conhecido (a página diz só quem venceu)
+  2013 Touré Kunda x ASC La Linguère: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1988/89 SEIB Diourbel x Saltigue: mandante 'SEIB Diourbel' -> 'Sonacos' | obs: data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+  2013 Touré Kunda x Guédiawaye FC: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2011/12 Touré Kunda x AS Douanes de Dakar: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x ASFA: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2000 ASC Niayes x Sonacos: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013/14 Touré Kunda x AS Pikine: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x ASC Yakaar: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013/14 Touré Kunda x DUC: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x Port Autonome: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013/14 Touré Kunda x ASC Jaraaf: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1988/89 Sonacos x SEIB Diourbel: mandante 'Sonacos' -> 'Sonacos (1988)' | obs: data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+  2011/12 Touré Kunda x Casa Sports: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x Port Autonome: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2011/12 Touré Kunda x ASC Niary Tally: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x US Gorée: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1999 ASC Niayes x ASEC Ndiambour: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013/14 Touré Kunda x Casa Sports: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x ASC Jaraaf: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2000 ASC Niayes x AS Cambérène: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x DUC: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 ASC Niary Tally x ASC Jaraaf: mandante 'ASC Niary Tally' -> 'ASC Jaraaf' | obs: 
+  1988/89 Sonacos x US Gorée: mandante 'Sonacos' -> 'Sonacos (1988)' | obs: data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+  2000/01 ASC Niayes x Casa Sports: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013/14 Touré Kunda x Port Autonome: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2011/12 Touré Kunda x AS Pikine: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASC Niayes x ASFA: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1988/89 SEIB Diourbel x ASC La Linguère: mandante 'SEIB Diourbel' -> 'Sonacos' | obs: data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+  2013/14 Touré Kunda x Diambars: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x DUC: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1996 ASC Niayes x Port Autonome: mandante 'ASC Niayes' -> 'AS Pikine' | obs: empate sem placar conhecido (a página diz só que foi empate)
+  1988/89 Sonacos x ASFA: mandante 'Sonacos' -> 'Sonacos (1988)' | obs: 
+  1998 ASC Niayes x ASC Jeanne d'Arc: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1988/89 Sonacos x SIDEC: mandante 'Sonacos' -> 'Sonacos (1988)' | obs: 
+  2013/14 Touré Kunda x Olympique de Ngor: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013/14 Touré Kunda x ASC Niary Tally: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x ASEC Ndiambour: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1996 ASC Niayes x US Rail: mandante 'ASC Niayes' -> 'AS Pikine' | obs: vitória do AS Pikine sem placar conhecido (a página diz só quem venceu)
+  2010/11 Touré Kunda x AS Douanes de Dakar: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASC Niayes x Port Autonome: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x AS Pikine: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x US Ouakam: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x US Rail: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2011/12 Touré Kunda x ASC Dahra: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1988/89 Sonacos x ASC Jaraaf: mandante 'Sonacos' -> 'Sonacos (1988)' | obs: data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+  2013 Touré Kunda x Casa Sports: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x ASC Yeggo: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x US Gorée: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1999 ASC Niayes x Sonacos: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013 Touré Kunda x US Gorée: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x ASC Jeanne d'Arc: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1998 ASC Niayes x ASEC Ndiambour: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1998 ASC Niayes x DUC: mandante 'ASC Niayes' -> 'AS Pikine' | obs: data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+  2000/01 ASC Niayes x Port Autonome: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2000 ASC Niayes x US Rail: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2000/01 ASC Niayes x CSS Richard-Toll: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1999 ASC Niayes x ASC Police de Dakar: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1988/89 SEIB Diourbel x Casa Sports: mandante 'SEIB Diourbel' -> 'Sonacos' | obs: 
+  2013 Touré Kunda x DUC: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x ASEC Ndiambour: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2000/01 ASC Niayes x Sonacos: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2011/12 Touré Kunda x ASC Jaraaf: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x ASC Niary Tally: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASC Niayes x ASC Jaraaf: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1999 ASC Niayes x ASC Yeggo: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2011/12 Touré Kunda x ASC Yeggo: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x CSS Richard-Toll: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASC Niayes x DUC: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x ASC Dahra: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x US Ouakam: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x ETICS de Mboro: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1999 ASC Niayes x US Rail: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013 Touré Kunda x AS Pikine: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1996 ASC Niayes x ASC Jaraaf: mandante 'ASC Niayes' -> 'AS Pikine' | obs: data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+  2013/14 Touré Kunda x Stade de Mbour: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013/14 Touré Kunda x US Ouakam: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1988/89 SEIB Diourbel x US Ouakam: mandante 'SEIB Diourbel' -> 'Sonacos' | obs: 
+  2000/01 ASC Niayes x Stade de Mbour: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x Casa Sports: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1998 ASC Niayes x CSS Richard-Toll: mandante 'ASC Niayes' -> 'AS Pikine' | obs: data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+  2000 ASC Niayes x CSS Richard-Toll: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2000/01 ASC Niayes x ASC Jeanne d'Arc: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1996 ASC Niayes x Sonacos: mandante 'ASC Niayes' -> 'AS Pikine' | obs: data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+  1996 ASC Niayes x ASFA: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x ASC HLM: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x ASC Jaraaf: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013/14 Touré Kunda x Sonacos: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x AS Douanes de Dakar: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x Diambars: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASC Niayes x ASC Jeanne d'Arc: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  1999 ASC Niayes x AS Douanes de Dakar: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2013 Touré Kunda x ASC Niary Tally: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x ASC Jeanne d'Arc: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASEC Ndiambour x US Gorée: mandante 'ASEC Ndiambour' -> 'AS Pikine' | obs: 
+  2013 Touré Kunda x Olympique de Ngor: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000 ASC Niayes x AS Douanes de Dakar: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x Guédiawaye FC: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2013 Touré Kunda x ASC Jaraaf: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2010/11 Touré Kunda x CSS Richard-Toll: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  2000/01 ASC Niayes x AS Douanes de Dakar: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+  2010/11 Touré Kunda x ASC La Linguère: mandante 'Touré Kunda' -> 'Mbour Petite Côte' | obs: 
+  1999 ASC Niayes x CSS Richard-Toll: mandante 'ASC Niayes' -> 'AS Pikine' | obs: 
+
+-- gols_mandante (3)
+  2025/26 Guédiawaye FC x Sonacos: gols_mandante '0' -> '1' | obs: abandoned at 1-2 in injury time due to crowd trouble; initially awarded 0-2; on appeal the
+  2013 ASC Niary Tally x ASC Jaraaf: gols_mandante '2' -> '1' | obs: 
+  2023/24 ASC Jaraaf x Stade de Mbour: gols_mandante '0' -> '2' | obs: awarded 0-3 in May(!), award revoked in June
+
+-- rodada (10)
+  1993/94 ASEC Ndiambour x US Rail: rodada '1' -> '' | obs: 4-3 pen
+  2009 Casa Sports x ASC La Linguère: rodada '18' -> '' | obs: 
+  2008 AS Douanes de Dakar x Casa Sports: rodada '18' -> '' | obs: 
+  1996 ASC La Linguère x Sonacos: rodada '14' -> '' | obs: 
+  2010 ASC Niary Tally x ASC Jaraaf: rodada '18' -> '' | obs: 
+  2009 ASC La Linguère x Casa Sports: rodada '18' -> '' | obs: aet, 4-2 pen
+  2008 ASC HLM x ASC Yakaar: rodada '18' -> '' | obs: 4-5 pen
+  1996 Sonacos x ASC La Linguère: rodada '14' -> '' | obs: 
+  2010 ASC Jaraaf x ASC Niary Tally: rodada '18' -> '' | obs: 
+  1995 ASC Jaraaf x US Ouakam: rodada '18' -> '' | obs: aet
+
+-- gols_visitante (2)
+  2013 ASC Niary Tally x ASC Jaraaf: gols_visitante '1' -> '2' | obs: 
+  2023/24 ASC Jaraaf x Stade de Mbour: gols_visitante '3' -> '2' | obs: awarded 0-3 in May(!), award revoked in June
+
+-- datas mudadas: {'D-228 sem data': 457, 'ficou sem data (outro motivo)': 2, 'data trocada': 1}
+
+  [D-228 sem data] 457
+   1988/89 ASC Jaraaf x Casa Sports r12: '1989-02-11' -> '' [rsssf:sene89:100] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 ASC Jeanne d'Arc x ETICS de Mboro r12: '1989-02-11' -> '' [rsssf:sene89:99] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 ASC Jeanne d'Arc x Port Autonome r11: '1989-02-04' -> '' [rsssf:sene89:71] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 ASC La Linguère x ASFA r12: '1989-02-11' -> '' [rsssf:sene89:103] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 ASFA x ASC Jaraaf r13: '1989-02-15' -> '' [rsssf:sene89:109] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 ASFA x Dial Diop SC r18: '1989-04-15' -> '' [rsssf:sene89:151] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 ASFA x SIDEC r11: '1989-02-04' -> '' [rsssf:sene89:70] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 CSS Richard-Toll x Port Autonome r20: '1989-05-20' -> '' [rsssf:sene89:183] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 CSS Richard-Toll x SIDEC r12: '1989-02-11' -> '' [rsssf:sene89:106] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 Casa Sports x ASC La Linguère r11: '1989-02-04' -> '' [rsssf:sene89:77] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 Casa Sports x Port Autonome r13: '1989-02-15' -> '' [rsssf:sene89:111] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 Dial Diop SC x ASC Jeanne d'Arc r13: '1989-02-15' -> '' [rsssf:sene89:110] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 Dial Diop SC x SEIB Diourbel r11: '1989-02-04' -> '' [rsssf:sene89:73] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 ETICS de Mboro x Sonacos r13: '1989-02-15' -> '' [rsssf:sene89:116] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 ETICS de Mboro x US Rail r11: '1989-02-04' -> '' [rsssf:sene89:76] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 Port Autonome x Dial Diop SC r12: '1989-02-11' -> '' [rsssf:sene89:102] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 SEIB Diourbel x ASC La Linguère r20: '1989-05-20' -> '' [rsssf:sene89:180] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 SEIB Diourbel x Saltigue r12: '1989-02-11' -> '' [rsssf:sene89:104] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 SIDEC x ASC Jeanne d'Arc r18: '1989-04-15' -> '' [rsssf:sene89:148] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 SIDEC x ETICS de Mboro r20: '1989-05-20' -> '' [rsssf:sene89:178] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 SIDEC x US Rail r13: '1989-02-15' -> '' [rsssf:sene89:115] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 Saltigue x ASC La Linguère r13: '1989-02-15' -> '' [rsssf:sene89:112] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 Saltigue x CSS Richard-Toll r11: '1989-02-04' -> '' [rsssf:sene89:75] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 Saltigue x Casa Sports r18: '1989-04-15' -> '' [rsssf:sene89:152] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 Saltigue x Dial Diop SC r20: '1989-05-20' -> '' [rsssf:sene89:182] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 Sonacos x ASC Jaraaf r20: '1989-05-20' -> '' [rsssf:sene89:184] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 Sonacos x SEIB Diourbel r18: '1989-04-15' -> '' [rsssf:sene89:150] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 Sonacos x US Gorée r12: '1989-02-11' -> '' [rsssf:sene89:101] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1988/89 US Gorée x ASFA r20: '1989-05-20' -> '' [rsssf:sene89:177] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 US Gorée x ETICS de Mboro r18: '1989-04-15' -> '' [rsssf:sene89:149] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 US Gorée x SEIB Diourbel r13: '1989-02-15' -> '' [rsssf:sene89:114] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 US Ouakam x CSS Richard-Toll r13: '1989-02-15' -> '' [rsssf:sene89:113] | data entre 15/02/1989 e 16/02/1989 (a página dá só o intervalo)
+   1988/89 US Ouakam x Casa Sports r20: '1989-05-20' -> '' [rsssf:sene89:179] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 US Ouakam x Port Autonome r18: '1989-04-15' -> '' [rsssf:sene89:154] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 US Ouakam x Sonacos r11: '1989-02-04' -> '' [rsssf:sene89:74] | data entre 04/02/1989 e 05/02/1989 (a página dá só o intervalo)
+   1988/89 US Rail x ASC Jeanne d'Arc r20: '1989-05-20' -> '' [rsssf:sene89:181] | data entre 20/05/1989 e 21/05/1989 (a página dá só o intervalo)
+   1988/89 US Rail x ASC La Linguère r18: '1989-04-15' -> '' [rsssf:sene89:155] | data entre 15/04/1989 e 16/04/1989 (a página dá só o intervalo)
+   1988/89 US Rail x US Ouakam r12: '1989-02-11' -> '' [rsssf:sene89:105] | data entre 11/02/1989 e 12/02/1989 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x ASC Jeanne d'Arc r29: '1992-08-01' -> '' [rsssf:sene92:389] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x ASC La Linguère r27: '1992-07-12' -> '' [rsssf:sene92:368] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x ASC Mbosse r20: '1992-05-16' -> '' [rsssf:sene92:295] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x Casa Sports r4: '1991-12-14' -> '' [rsssf:sene92:98] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x Port Autonome r25: '1992-07-01' -> '' [rsssf:sene92:347] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x Stade de Mbour r3: '1991-12-06' -> '' [rsssf:sene92:89] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 AS Douanes de Dakar x US Gorée r9: '1992-02-29' -> '' [rsssf:sene92:156] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x ASC Mbosse r4: '1991-12-14' -> '' [rsssf:sene92:99] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x ASEC Ndiambour r2: '1991-11-09' -> '' [rsssf:sene92:82] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x Casa Sports r20: '1992-05-16' -> '' [rsssf:sene92:294] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x Damels de Tivaouane r25: '1992-07-01' -> '' [rsssf:sene92:351] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x Dial Diop SC r9: '1992-02-29' -> '' [rsssf:sene92:157] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x ETICS de Mboro r18: '1992-05-02' -> '' [rsssf:sene92:257] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x Port Autonome r28: '1992-07-18' -> '' [rsssf:sene92:378] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x SOTRAC r21: '1992-05-22' -> '' [rsssf:sene92:307] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x Stade de Mbour r16: '1992-04-18' -> '' [rsssf:sene92:239] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 ASC Jaraaf x US Ouakam r14: '1992-04-05' -> '' [rsssf:sene92:214] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x AS Douanes de Dakar r14: '1992-04-05' -> '' [rsssf:sene92:212] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x ASC Jaraaf r12: '1992-03-21' -> '' [rsssf:sene92:193] | abandonado ou suspenso; não vale na tabela; data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x ASC Mbosse r10: '1992-03-07' -> '' [rsssf:sene92:167] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x ASEC Ndiambour r20: '1992-05-16' -> '' [rsssf:sene92:296] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x Stade de Mbour r9: '1992-02-29' -> '' [rsssf:sene92:154] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x US Gorée r28: '1992-07-18' -> '' [rsssf:sene92:377] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x US Ouakam r4: '1991-12-14' -> '' [rsssf:sene92:96] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 ASC Jeanne d'Arc x US Rail r3: '1991-12-06' -> '' [rsssf:sene92:90] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x AS Douanes de Dakar r12: '1992-03-21' -> '' [rsssf:sene92:189] | data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x ASC Jaraaf r8: '1992-02-22' -> '' [rsssf:sene92:147] | data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x ASC Jeanne d'Arc r2: '1991-11-09' -> '' [rsssf:sene92:75] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x ASC Mbosse r24: '1992-06-27' -> '' [rsssf:sene92:342] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x Casa Sports r10: '1992-03-07' -> '' [rsssf:sene92:171] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x Damels de Tivaouane r29: '1992-08-01' -> '' [rsssf:sene92:393] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x Dial Diop SC r4: '1991-12-14' -> '' [rsssf:sene92:101] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x SOTRAC r18: '1992-05-02' -> '' [rsssf:sene92:261] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x Stade de Mbour r28: '1992-07-18' -> '' [rsssf:sene92:384] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 ASC La Linguère x US Ouakam r20: '1992-05-16' -> '' [rsssf:sene92:300] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x ASC Jeanne d'Arc r25: '1992-07-01' -> '' [rsssf:sene92:348] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x ASC La Linguère r9: '1992-02-29' -> '' [rsssf:sene92:161] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x ASEC Ndiambour r29: '1992-08-01' -> '' [rsssf:sene92:387] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x ETICS de Mboro r27: '1992-07-12' -> '' [rsssf:sene92:370] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x Port Autonome r21: '1992-05-22' -> '' [rsssf:sene92:309] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x US Gorée r3: '1991-12-06' -> '' [rsssf:sene92:85] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 ASC Mbosse x US Rail r11: '1992-03-14' -> '' [rsssf:sene92:179] | data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x ASC Mbosse r14: '1992-04-05' -> '' [rsssf:sene92:210] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x Casa Sports r28: '1992-07-18' -> '' [rsssf:sene92:383] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x Damels de Tivaouane r9: '1992-02-29' -> '' [rsssf:sene92:159] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x Port Autonome r11: '1992-03-14' -> '' [rsssf:sene92:178] | data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x SOTRAC r27: '1992-07-12' -> '' [rsssf:sene92:366] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x US Ouakam r3: '1991-12-06' -> '' [rsssf:sene92:87] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 ASEC Ndiambour x US Rail r25: '1992-07-01' -> '' [rsssf:sene92:350] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 Casa Sports x ASC Jeanne d'Arc r11: '1992-03-14' -> '' [rsssf:sene92:180] | data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+   1991/92 Casa Sports x ASC La Linguère r25: '1992-07-01' -> '' [rsssf:sene92:352] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 Casa Sports x Dial Diop SC r27: '1992-07-12' -> '' [rsssf:sene92:372] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 Casa Sports x ETICS de Mboro r29: '1992-08-01' -> '' [rsssf:sene92:392] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 Casa Sports x Port Autonome r3: '1991-12-06' -> '' [rsssf:sene92:86] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 Casa Sports x SOTRAC r9: '1992-02-29' -> '' [rsssf:sene92:160] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 Casa Sports x Stade de Mbour r21: '1992-05-22' -> '' [rsssf:sene92:310] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x AS Douanes de Dakar r16: '1992-04-18' -> '' [rsssf:sene92:233] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x ASC Jaraaf r10: '1992-03-07' -> '' [rsssf:sene92:170] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x ASC Jeanne d'Arc r8: '1992-02-22' -> '' [rsssf:sene92:143] | data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x ASC La Linguère r14: '1992-04-05' -> '' [rsssf:sene92:216] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x ASC Mbosse r2: '1991-11-09' -> '' [rsssf:sene92:77] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x ASEC Ndiambour r24: '1992-06-27' -> '' [rsssf:sene92:340] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x Dial Diop SC r18: '1992-05-02' -> '' [rsssf:sene92:260] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x ETICS de Mboro r4: '1991-12-14' -> '' [rsssf:sene92:102] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x Port Autonome r12: '1992-03-21' -> '' [rsssf:sene92:190] | data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x SOTRAC r20: '1992-05-16' -> '' [rsssf:sene92:298] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 Damels de Tivaouane x US Rail r28: '1992-07-18' -> '' [rsssf:sene92:381] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x ASC Jaraaf r24: '1992-06-27' -> '' [rsssf:sene92:338] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x ASC Mbosse r28: '1992-07-18' -> '' [rsssf:sene92:380] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x ASEC Ndiambour r16: '1992-04-18' -> '' [rsssf:sene92:237] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x Damels de Tivaouane r3: '1991-12-06' -> '' [rsssf:sene92:91] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x ETICS de Mboro r10: '1992-03-07' -> '' [rsssf:sene92:165] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x Port Autonome r14: '1992-04-05' -> '' [rsssf:sene92:213] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x US Ouakam r2: '1991-11-09' -> '' [rsssf:sene92:81] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 Dial Diop SC x US Rail r21: '1992-05-22' -> '' [rsssf:sene92:305] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x AS Douanes de Dakar r28: '1992-07-18' -> '' [rsssf:sene92:382] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x ASC Jaraaf r3: '1991-12-06' -> '' [rsssf:sene92:88] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x ASC Jeanne d'Arc r21: '1992-05-22' -> '' [rsssf:sene92:308] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x ASC La Linguère r11: '1992-03-14' -> '' [rsssf:sene92:177] | data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x ASC Mbosse r12: '1992-03-21' -> '' [rsssf:sene92:191] | data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x Casa Sports r14: '1992-04-05' -> '' [rsssf:sene92:215] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x Dial Diop SC r25: '1992-07-01' -> '' [rsssf:sene92:346] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 ETICS de Mboro x US Ouakam r9: '1992-02-29' -> '' [rsssf:sene92:158] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 Port Autonome x AS Douanes de Dakar r10: '1992-03-07' -> '' [rsssf:sene92:166] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 Port Autonome x Casa Sports r18: '1992-05-02' -> '' [rsssf:sene92:255] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 Port Autonome x Damels de Tivaouane r27: '1992-07-12' -> '' [rsssf:sene92:369] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 Port Autonome x Dial Diop SC r29: '1992-08-01' -> '' [rsssf:sene92:390] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 Port Autonome x ETICS de Mboro r20: '1992-05-16' -> '' [rsssf:sene92:293] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 Port Autonome x US Gorée r4: '1991-12-14' -> '' [rsssf:sene92:97] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 Port Autonome x US Rail r9: '1992-02-29' -> '' [rsssf:sene92:155] | data entre 29/02/1992 e 01/03/1992 (a página dá só o intervalo)
+   1991/92 SOTRAC x ASC La Linguère r3: '1991-12-06' -> '' [rsssf:sene92:92] | data entre 06/12/1991 e 08/12/1991 (a página dá só o intervalo)
+   1991/92 SOTRAC x ASC Mbosse r16: '1992-04-18' -> '' [rsssf:sene92:234] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 SOTRAC x ASEC Ndiambour r12: '1992-03-21' -> '' [rsssf:sene92:187] | data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1991/92 SOTRAC x Casa Sports r24: '1992-06-27' -> '' [rsssf:sene92:341] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 SOTRAC x Dial Diop SC r11: '1992-03-14' -> '' [rsssf:sene92:175] | data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+   1991/92 SOTRAC x Port Autonome r2: '1991-11-09' -> '' [rsssf:sene92:78] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 SOTRAC x Stade de Mbour r25: '1992-07-01' -> '' [rsssf:sene92:349] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 SOTRAC x US Gorée r14: '1992-04-05' -> '' [rsssf:sene92:211] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x AS Douanes de Dakar r18: '1992-05-02' -> '' [rsssf:sene92:258] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x ASC Jeanne d'Arc r24: '1992-06-27' -> '' [rsssf:sene92:335] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x ASEC Ndiambour r4: '1991-12-14' -> '' [rsssf:sene92:100] | data entre 14/12/1991 e 15/12/1991 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x Dial Diop SC r20: '1992-05-16' -> '' [rsssf:sene92:299] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x ETICS de Mboro r2: '1991-11-09' -> '' [rsssf:sene92:79] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x SOTRAC r10: '1992-03-07' -> '' [rsssf:sene92:168] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x US Gorée r12: '1992-03-21' -> '' [rsssf:sene92:188] | data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1991/92 Stade de Mbour x US Rail r29: '1992-08-01' -> '' [rsssf:sene92:394] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x AS Douanes de Dakar r24: '1992-06-27' -> '' [rsssf:sene92:337] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x ASC La Linguère r21: '1992-05-22' -> '' [rsssf:sene92:306] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x ASC Mbosse r18: '1992-05-02' -> '' [rsssf:sene92:254] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x ASEC Ndiambour r8: '1992-02-22' -> '' [rsssf:sene92:146] | data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x Casa Sports r2: '1991-11-09' -> '' [rsssf:sene92:80] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 US Gorée x Damels de Tivaouane r11: '1992-03-14' -> '' [rsssf:sene92:176] | data entre 14/03/1992 e 15/03/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x ETICS de Mboro r16: '1992-04-18' -> '' [rsssf:sene92:238] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x SOTRAC r29: '1992-08-01' -> '' [rsssf:sene92:388] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x Stade de Mbour r27: '1992-07-12' -> '' [rsssf:sene92:367] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 US Gorée x US Ouakam r10: '1992-03-07' -> '' [rsssf:sene92:164] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x ASC Jaraaf r29: '1992-08-01' -> '' [rsssf:sene92:391] | data entre 01/08/1992 e 02/08/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x ASC Mbosse r8: '1992-02-22' -> '' [rsssf:sene92:144] | data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x ASEC Ndiambour r18: '1992-05-02' -> '' [rsssf:sene92:256] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x Casa Sports r16: '1992-04-18' -> '' [rsssf:sene92:236] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x Damels de Tivaouane r21: '1992-05-22' -> '' [rsssf:sene92:304] | data entre 22/05/1992 e 23/05/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x ETICS de Mboro r24: '1992-06-27' -> '' [rsssf:sene92:339] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x SOTRAC r28: '1992-07-18' -> '' [rsssf:sene92:379] | data entre 18/07/1992 e 19/07/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x US Gorée r25: '1992-07-01' -> '' [rsssf:sene92:345] | data entre 01/07/1992 e 02/07/1992 (a página dá só o intervalo)
+   1991/92 US Ouakam x US Rail r27: '1992-07-12' -> '' [rsssf:sene92:371] | data entre 12/07/1992 e 14/07/1992 (a página dá só o intervalo)
+   1991/92 US Rail x AS Douanes de Dakar r2: '1991-11-09' -> '' [rsssf:sene92:76] | data entre 09/11/1991 e 10/11/1991 (a página dá só o intervalo)
+   1991/92 US Rail x ASC Jeanne d'Arc r18: '1992-05-02' -> '' [rsssf:sene92:259] | data entre 02/05/1992 e 03/05/1992 (a página dá só o intervalo)
+   1991/92 US Rail x ASC La Linguère r16: '1992-04-18' -> '' [rsssf:sene92:235] | data entre 18/04/1992 e 20/04/1992 (a página dá só o intervalo)
+   1991/92 US Rail x ASEC Ndiambour r10: '1992-03-07' -> '' [rsssf:sene92:169] | data entre 07/03/1992 e 08/03/1992 (a página dá só o intervalo)
+   1991/92 US Rail x Casa Sports r8: '1992-02-22' -> '' [rsssf:sene92:145] | data entre 22/02/1992 e 23/02/1992 (a página dá só o intervalo)
+   1991/92 US Rail x Port Autonome r24: '1992-06-27' -> '' [rsssf:sene92:336] | data entre 27/06/1992 e 28/06/1992 (a página dá só o intervalo)
+   1991/92 US Rail x Stade de Mbour r14: '1992-04-05' -> '' [rsssf:sene92:217] | data entre 05/04/1992 e 07/04/1992 (a página dá só o intervalo)
+   1991/92 US Rail x US Gorée r20: '1992-05-16' -> '' [rsssf:sene92:297] | data entre 16/05/1992 e 17/05/1992 (a página dá só o intervalo)
+   1991/92 US Rail x US Ouakam r12: '1992-03-21' -> '' [rsssf:sene92:192] | data entre 21/03/1992 e 22/03/1992 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x ASC Jaraaf r10: '1993-03-06' -> '' [rsssf:sene93:137] | data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x ASC Jeanne d'Arc r4: '1993-01-02' -> '' [rsssf:sene93:64] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x ASC La Linguère r17: '1993-05-05' -> '' [rsssf:sene93:254] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x ASEC Ndiambour r8: '1993-02-13' -> '' [rsssf:sene93:106] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x Sonacos r28: '1993-08-11' -> '' [rsssf:sene93:436] | data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x Stade de Mbour r21: '1993-06-05' -> '' [rsssf:sene93:326] | data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+   1992/93 AS Douanes de Dakar x US Ouakam r20: '1993-05-29' -> '' [rsssf:sene93:299] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 ASC Jaraaf x Casa Sports r14: '1993-04-10' -> '' [rsssf:sene93:207] | data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+   1992/93 ASC Jaraaf x Port Autonome r19: '1993-05-22' -> '' [rsssf:sene93:287] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 ASC Jaraaf x SODEFITEX r20: '1993-05-29' -> '' [rsssf:sene93:300] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 ASC Jaraaf x SOTRAC r23: '1993-07-03' -> '' [rsssf:sene93:385] | data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+   1992/93 ASC Jaraaf x Stade de Mbour r17: '1993-05-05' -> '' [rsssf:sene93:260] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 ASC Jeanne d'Arc x AS Douanes de Dakar r19: '1993-05-22' -> '' [rsssf:sene93:285] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 ASC Jeanne d'Arc x ASC Mbosse r21: '1993-06-05' -> '' [rsssf:sene93:328] | data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+   1992/93 ASC Jeanne d'Arc x Casa Sports r23: '1993-07-03' -> '' [rsssf:sene93:388] | data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+   1992/93 ASC Jeanne d'Arc x Dial Diop SC r5: '1993-01-15' -> '' [rsssf:sene93:76] | jogo anulado (1-0); data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 ASC Jeanne d'Arc x Port Autonome r22: '1993-06-19' -> '' [rsssf:sene93:357] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 ASC Jeanne d'Arc x SODEFITEX r14: '1993-04-10' -> '' [rsssf:sene93:203] | data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+   1992/93 ASC Jeanne d'Arc x US Rail r16: '1993-04-17' -> '' [rsssf:sene93:246] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 ASC La Linguère x ASC Jaraaf r22: '1993-06-19' -> '' [rsssf:sene93:360] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 ASC La Linguère x ASC Mbosse r28: '1993-08-11' -> '' [rsssf:sene93:437] | data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+   1992/93 ASC La Linguère x Port Autonome r20: '1993-05-29' -> '' [rsssf:sene93:295] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 ASC La Linguère x SODEFITEX r8: '1993-02-13' -> '' [rsssf:sene93:111] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 ASC La Linguère x SOTRAC r4: '1993-01-02' -> '' [rsssf:sene93:70] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 ASC Mbosse x AS Douanes de Dakar r22: '1993-06-19' -> '' [rsssf:sene93:361] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 ASC Mbosse x Port Autonome r8: '1993-02-13' -> '' [rsssf:sene93:108] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 ASC Mbosse x Sonacos r4: '1993-01-02' -> '' [rsssf:sene93:69] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 ASC Mbosse x US Ouakam r16: '1993-04-17' -> '' [rsssf:sene93:249] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 ASC Mbosse x US Rail r20: '1993-05-29' -> '' [rsssf:sene93:298] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 ASEC Ndiambour x AS Douanes de Dakar r23: '1993-07-03' -> '' [rsssf:sene93:387] | data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+   1992/93 ASEC Ndiambour x ASC Jaraaf r21: '1993-06-05' -> '' [rsssf:sene93:331] | vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu); also reported 0-2; data entre 05/06/1993 e
+   1992/93 ASEC Ndiambour x ASC Mbosse r17: '1993-05-05' -> '' [rsssf:sene93:256] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 ASEC Ndiambour x Casa Sports r5: '1993-01-15' -> '' [rsssf:sene93:81] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 ASEC Ndiambour x Sonacos r14: '1993-04-10' -> '' [rsssf:sene93:209] | data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+   1992/93 ASEC Ndiambour x Stade de Mbour r19: '1993-05-22' -> '' [rsssf:sene93:289] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 Casa Sports x AS Douanes de Dakar r16: '1993-04-17' -> '' [rsssf:sene93:250] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 Casa Sports x ASC Jeanne d'Arc r8: '1993-02-13' -> '' [rsssf:sene93:107] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 Casa Sports x ASEC Ndiambour r20: '1993-05-29' -> '' [rsssf:sene93:302] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 Casa Sports x Dial Diop SC r22: '1993-06-19' -> '' [rsssf:sene93:362] | jogo anulado (2-0); data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Casa Sports x ETICS de Mboro r10: '1993-03-06' -> '' [rsssf:sene93:141] | data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+   1992/93 Casa Sports x US Ouakam r4: '1993-01-02' -> '' [rsssf:sene93:71] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 Dial Diop SC x AS Douanes de Dakar r14: '1993-04-10' -> '' [rsssf:sene93:205] | jogo anulado (1-0); data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Dial Diop SC x ASC Jeanne d'Arc r20: '1993-05-29' -> '' [rsssf:sene93:297] | jogo anulado (0-1); data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Dial Diop SC x ASC La Linguère r21: '1993-06-05' -> '' [rsssf:sene93:327] | jogo anulado (0-1); data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Dial Diop SC x ASC Mbosse r10: '1993-03-06' -> '' [rsssf:sene93:136] | jogo anulado (1-1); data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Dial Diop SC x ETICS de Mboro r23: '1993-07-03' -> '' [rsssf:sene93:391] | jogo anulado (0-2); data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Dial Diop SC x SODEFITEX r16: '1993-04-17' -> '' [rsssf:sene93:243] | jogo anulado (0-1); data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Dial Diop SC x US Rail r4: '1993-01-02' -> '' [rsssf:sene93:65] | jogo anulado (0-4); data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 ETICS de Mboro x ASC Jaraaf r16: '1993-04-17' -> '' [rsssf:sene93:247] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 ETICS de Mboro x ASEC Ndiambour r22: '1993-06-19' -> '' [rsssf:sene93:358] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 ETICS de Mboro x Dial Diop SC r8: '1993-02-13' -> '' [rsssf:sene93:110] | jogo anulado (1-0); data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 ETICS de Mboro x SODEFITEX r4: '1993-01-02' -> '' [rsssf:sene93:67] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 ETICS de Mboro x Sonacos r20: '1993-05-29' -> '' [rsssf:sene93:301] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 Port Autonome x ASC Jaraaf r4: '1993-01-02' -> '' [rsssf:sene93:66] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 Port Autonome x ASC La Linguère r5: '1993-01-15' -> '' [rsssf:sene93:74] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 Port Autonome x ASC Mbosse r23: '1993-07-03' -> '' [rsssf:sene93:389] | data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+   1992/93 Port Autonome x ASEC Ndiambour r16: '1993-04-17' -> '' [rsssf:sene93:245] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 Port Autonome x Dial Diop SC r28: '1993-08-11' -> '' [rsssf:sene93:432] | jogo anulado (3-0); data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 Port Autonome x SOTRAC r21: '1993-06-05' -> '' [rsssf:sene93:325] | data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+   1992/93 Port Autonome x Sonacos r10: '1993-03-06' -> '' [rsssf:sene93:138] | data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+   1992/93 SODEFITEX x ASC Jaraaf r5: '1993-01-15' -> '' [rsssf:sene93:79] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 SODEFITEX x ETICS de Mboro r19: '1993-05-22' -> '' [rsssf:sene93:288] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 SODEFITEX x Port Autonome r17: '1993-05-05' -> '' [rsssf:sene93:257] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x ASC Jaraaf r8: '1993-02-13' -> '' [rsssf:sene93:104] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x ASC La Linguère r19: '1993-05-22' -> '' [rsssf:sene93:291] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x ASC Mbosse r14: '1993-04-10' -> '' [rsssf:sene93:204] | data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x ASEC Ndiambour r10: '1993-03-06' -> '' [rsssf:sene93:139] | data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x Dial Diop SC r17: '1993-05-05' -> '' [rsssf:sene93:253] | jogo anulado (0-0); data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 SOTRAC x ETICS de Mboro r28: '1993-08-11' -> '' [rsssf:sene93:435] | data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x SODEFITEX r22: '1993-06-19' -> '' [rsssf:sene93:355] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x Sonacos r16: '1993-04-17' -> '' [rsssf:sene93:244] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 SOTRAC x Stade de Mbour r5: '1993-01-15' -> '' [rsssf:sene93:75] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 Sonacos x ASC Jeanne d'Arc r17: '1993-05-05' -> '' [rsssf:sene93:258] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 Sonacos x ASC Mbosse r19: '1993-05-22' -> '' [rsssf:sene93:290] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 Sonacos x Casa Sports r21: '1993-06-05' -> '' [rsssf:sene93:330] | data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+   1992/93 Sonacos x ETICS de Mboro r5: '1993-01-15' -> '' [rsssf:sene93:80] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 Sonacos x US Ouakam r23: '1993-07-03' -> '' [rsssf:sene93:386] | data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x ASC La Linguère r16: '1993-04-17' -> '' [rsssf:sene93:248] | data entre 17/04/1993 e 18/04/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x ASEC Ndiambour r4: '1993-01-02' -> '' [rsssf:sene93:68] | data entre 02/01/1993 e 03/01/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x Casa Sports r28: '1993-08-11' -> '' [rsssf:sene93:438] | data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x ETICS de Mboro r14: '1993-04-10' -> '' [rsssf:sene93:208] | data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x SOTRAC r20: '1993-05-29' -> '' [rsssf:sene93:296] | data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x Sonacos r22: '1993-06-19' -> '' [rsssf:sene93:359] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 Stade de Mbour x US Rail r8: '1993-02-13' -> '' [rsssf:sene93:109] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x AS Douanes de Dakar r5: '1993-01-15' -> '' [rsssf:sene93:78] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x ASC Jeanne d'Arc r28: '1993-08-11' -> '' [rsssf:sene93:433] | data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x Casa Sports r19: '1993-05-22' -> '' [rsssf:sene93:292] | data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x ETICS de Mboro r17: '1993-05-05' -> '' [rsssf:sene93:259] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x Port Autonome r14: '1993-04-10' -> '' [rsssf:sene93:206] | data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x Sonacos r8: '1993-02-13' -> '' [rsssf:sene93:105] | data entre 13/02/1993 e 14/02/1993 (a página dá só o intervalo)
+   1992/93 US Ouakam x US Rail r22: '1993-06-19' -> '' [rsssf:sene93:356] | data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
+   1992/93 US Rail x ASC Jaraaf r28: '1993-08-11' -> '' [rsssf:sene93:434] | data entre 11/08/1993 e 12/08/1993 (a página dá só o intervalo)
+   1992/93 US Rail x ASC Mbosse r5: '1993-01-15' -> '' [rsssf:sene93:77] | data entre 15/01/1993 e 16/01/1993 (a página dá só o intervalo)
+   1992/93 US Rail x Casa Sports r17: '1993-05-05' -> '' [rsssf:sene93:255] | data entre 05/05/1993 e 07/05/1993 (a página dá só o intervalo)
+   1992/93 US Rail x Dial Diop SC r19: '1993-05-22' -> '' [rsssf:sene93:286] | jogo anulado (0-0); data entre 22/05/1993 e 23/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O.
+   1992/93 US Rail x ETICS de Mboro r21: '1993-06-05' -> '' [rsssf:sene93:329] | data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
+   1992/93 US Rail x SODEFITEX r10: '1993-03-06' -> '' [rsssf:sene93:140] | data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
+   1992/93 US Rail x Stade de Mbour r23: '1993-07-03' -> '' [rsssf:sene93:390] | data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo)
+   1995 AS Douanes de Dakar x ER Guet-Ndarou r6: '1995-02-18' -> '' [rsssf:sene95:128] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 AS Douanes de Dakar x Port Autonome r5: '1995-02-10' -> '' [rsssf:sene95:115] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 AS Douanes de Dakar x Stade de Mbour r16: '1995-05-12' -> '' [rsssf:sene95:269] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1995 ASC Diamono x ASC Jeanne d'Arc r2: '1995-01-21' -> '' [rsssf:sene95:64] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 ASC Diamono x ETICS de Mboro r16: '1995-05-12' -> '' [rsssf:sene95:262] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1995 ASC Diamono x SODEFITEX r12: '1995-04-15' -> '' [rsssf:sene95:209] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 ASC Diamono x US Ouakam r15: '1995-05-06' -> '' [rsssf:sene95:248] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 ASC Diamono x US Rail r5: '1995-02-10' -> '' [rsssf:sene95:110] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 ASC Jaraaf x ASC Diamono r10: '1995-03-18' -> '' [rsssf:sene95:178] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 ASC Jaraaf x Espoirs de Bignona r16: '1995-05-12' -> '' [rsssf:sene95:264] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1995 ASC Jaraaf x SODEFITEX r9: '1995-03-11' -> '' [rsssf:sene95:165] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 ASC Jaraaf x Sonacos r12: '1995-04-15' -> '' [rsssf:sene95:206] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 ASC Jaraaf x US Rail r2: '1995-01-21' -> '' [rsssf:sene95:62] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 ASC Jeanne d'Arc x SODEFITEX r6: '1995-02-18' -> '' [rsssf:sene95:123] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 ASC Jeanne d'Arc x US Ouakam r5: '1995-02-10' -> '' [rsssf:sene95:108] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 ASC La Linguère x ASEC Ndiambour r5: '1995-02-10' -> '' [rsssf:sene95:117] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 ASC La Linguère x ER Guet-Ndarou r10: '1995-03-18' -> '' [rsssf:sene95:187] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 ASC La Linguère x Stade de Mbour r6: '1995-02-18' -> '' [rsssf:sene95:130] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 ASC La Linguère x US Gorée r3: '1995-01-28' -> '' [rsssf:sene95:88] | data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+   1995 ASEC Ndiambour x AS Douanes de Dakar r9: '1995-03-11' -> '' [rsssf:sene95:171] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 ASEC Ndiambour x CSS Richard-Toll r16: '1995-05-12' -> '' [rsssf:sene95:271] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1995 ASEC Ndiambour x ER Guet-Ndarou r3: '1995-01-28' -> '' [rsssf:sene95:87] | data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+   1995 ASEC Ndiambour x Port Autonome r6: '1995-02-18' -> '' [rsssf:sene95:129] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 ASFA x AS Douanes de Dakar r2: '1995-01-21' -> '' [rsssf:sene95:68] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 ASFA x CSS Richard-Toll r12: '1995-04-15' -> '' [rsssf:sene95:215] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 ASFA x ER Guet-Ndarou r16: '1995-05-12' -> '' [rsssf:sene95:270] | decidido fora de campo; awarded 2-0; Guet-Ndarou forfait; data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo
+   1995 ASFA x Port Autonome r10: '1995-03-18' -> '' [rsssf:sene95:185] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 ASFA x Stade de Mbour r9: '1995-03-11' -> '' [rsssf:sene95:170] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 CSS Richard-Toll x ASC La Linguère r9: '1995-03-11' -> '' [rsssf:sene95:173] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 CSS Richard-Toll x ASFA r3: '1995-01-28' -> '' [rsssf:sene95:89] | data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+   1995 CSS Richard-Toll x ER Guet-Ndarou r2: '1995-01-21' -> '' [rsssf:sene95:71] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 CSS Richard-Toll x US Gorée r6: '1995-02-18' -> '' [rsssf:sene95:131] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 ER Guet-Ndarou x AS Douanes de Dakar r15: '1995-05-06' -> '' [rsssf:sene95:254] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 ER Guet-Ndarou x ASEC Ndiambour r12: '1995-04-15' -> '' [rsssf:sene95:213] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 ER Guet-Ndarou x US Gorée r9: '1995-03-11' -> '' [rsssf:sene95:172] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 ETICS de Mboro x ASC Jaraaf r5: '1995-02-10' -> '' [rsssf:sene95:109] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 ETICS de Mboro x ASC Jeanne d'Arc r12: '1995-04-15' -> '' [rsssf:sene95:207] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 ETICS de Mboro x Sonacos r15: '1995-05-06' -> '' [rsssf:sene95:251] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 ETICS de Mboro x US Ouakam r2: '1995-01-21' -> '' [rsssf:sene95:63] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 ETICS de Mboro x US Rail r10: '1995-03-18' -> '' [rsssf:sene95:179] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 Espoirs de Bignona x ASC Jeanne d'Arc r10: '1995-03-18' -> '' [rsssf:sene95:180] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 Espoirs de Bignona x ETICS de Mboro r9: '1995-03-11' -> '' [rsssf:sene95:167] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 Espoirs de Bignona x Sonacos r2: '1995-01-21' -> '' [rsssf:sene95:65] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 Espoirs de Bignona x US Ouakam r12: '1995-04-15' -> '' [rsssf:sene95:208] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 Espoirs de Bignona x US Rail r15: '1995-05-06' -> '' [rsssf:sene95:250] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 Port Autonome x ASC La Linguère r2: '1995-01-21' -> '' [rsssf:sene95:69] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 Port Autonome x ASEC Ndiambour r15: '1995-05-06' -> '' [rsssf:sene95:255] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 Port Autonome x Stade de Mbour r12: '1995-04-15' -> '' [rsssf:sene95:212] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 Port Autonome x US Gorée r16: '1995-05-12' -> '' [rsssf:sene95:268] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1995 SODEFITEX x ASC Jeanne d'Arc r15: '1995-05-06' -> '' [rsssf:sene95:249] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 SODEFITEX x Sonacos r5: '1995-02-10' -> '' [rsssf:sene95:111] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 SODEFITEX x US Ouakam r10: '1995-03-18' -> '' [rsssf:sene95:181] | decidido fora de campo; ? 2-0 awarded; originally 0-0; data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 Sonacos x ASC Jaraaf r3: '1995-01-28' -> '' [rsssf:sene95:77] | data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+   1995 Sonacos x ASC Jeanne d'Arc r9: '1995-03-11' -> '' [rsssf:sene95:166] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 Sonacos x ETICS de Mboro r6: '1995-02-18' -> '' [rsssf:sene95:125] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 Stade de Mbour x ASC La Linguère r15: '1995-05-06' -> '' [rsssf:sene95:256] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 Stade de Mbour x ASEC Ndiambour r10: '1995-03-18' -> '' [rsssf:sene95:186] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 Stade de Mbour x CSS Richard-Toll r5: '1995-02-10' -> '' [rsssf:sene95:116] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 Stade de Mbour x Port Autonome r3: '1995-01-28' -> '' [rsssf:sene95:86] | data entre 28/01/1995 e 29/01/1995 (a página dá só o intervalo)
+   1995 US Gorée x AS Douanes de Dakar r10: '1995-03-18' -> '' [rsssf:sene95:184] | data entre 18/03/1995 e 19/03/1995 (a página dá só o intervalo)
+   1995 US Gorée x ASC La Linguère r12: '1995-04-15' -> '' [rsssf:sene95:214] | data entre 15/04/1995 e 16/04/1995 (a página dá só o intervalo)
+   1995 US Gorée x ASEC Ndiambour r2: '1995-01-21' -> '' [rsssf:sene95:70] | data entre 21/01/1995 e 22/01/1995 (a página dá só o intervalo)
+   1995 US Gorée x ASFA r5: '1995-02-10' -> '' [rsssf:sene95:114] | data entre 10/02/1995 e 12/02/1995 (a página dá só o intervalo)
+   1995 US Gorée x CSS Richard-Toll r15: '1995-05-06' -> '' [rsssf:sene95:257] | data entre 06/05/1995 e 07/05/1995 (a página dá só o intervalo)
+   1995 US Ouakam x ASC Diamono r6: '1995-02-18' -> '' [rsssf:sene95:122] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 US Ouakam x Sonacos r16: '1995-05-12' -> '' [rsssf:sene95:263] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1995 US Ouakam x US Rail r9: '1995-03-11' -> '' [rsssf:sene95:164] | data entre 11/03/1995 e 12/03/1995 (a página dá só o intervalo)
+   1995 US Rail x Espoirs de Bignona r6: '1995-02-18' -> '' [rsssf:sene95:124] | data entre 18/02/1995 e 19/02/1995 (a página dá só o intervalo)
+   1995 US Rail x SODEFITEX r16: '1995-05-12' -> '' [rsssf:sene95:265] | data entre 12/05/1995 e 14/05/1995 (a página dá só o intervalo)
+   1996 AS Douanes de Dakar x ASC Jeanne d'Arc r3: '1996-02-17' -> '' [rsssf:sene96:78] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 AS Douanes de Dakar x ASEC Ndiambour r6: '1996-03-16' -> '' [rsssf:sene96:113] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 AS Douanes de Dakar x US Ouakam r4: '1996-02-24' -> '' [rsssf:sene96:91] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 ASC Jaraaf x ASFA r5: '1996-03-02' -> '' [rsssf:sene96:97] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 ASC Jaraaf x Sonacos r3: '1996-02-17' -> '' [rsssf:sene96:71] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 ASC Jeanne d'Arc x CSS Richard-Toll r5: '1996-03-02' -> '' [rsssf:sene96:104] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 ASC Jeanne d'Arc x US Ouakam r2: '1996-02-10' -> '' [rsssf:sene96:65] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 ASC La Linguère x ASFA r3: '1996-02-17' -> '' [rsssf:sene96:74] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 ASC La Linguère x Port Autonome r5: '1996-03-02' -> '' [rsssf:sene96:96] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 ASC Niayes x ASC Jaraaf r2: '1996-02-10' -> '' [rsssf:sene96:60] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 ASC Niayes x Sonacos r5: '1996-03-02' -> '' [rsssf:sene96:99] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 ASC Yeggo x ETICS de Mboro r3: '1996-02-17' -> '' [rsssf:sene96:77] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 ASC Yeggo x US Ouakam r6: '1996-03-16' -> '' [rsssf:sene96:114] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 ASEC Ndiambour x ASC Yeggo r5: '1996-03-02' -> '' [rsssf:sene96:101] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 ASEC Ndiambour x US Gorée r3: '1996-02-17' -> '' [rsssf:sene96:79] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 ASFA x ASC Niayes r6: '1996-03-16' -> '' [rsssf:sene96:111] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 ASFA x Port Autonome r4: '1996-02-24' -> '' [rsssf:sene96:87] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 ASFA x US Rail r2: '1996-02-10' -> '' [rsssf:sene96:61] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 CSS Richard-Toll x ASC Yeggo r2: '1996-02-10' -> '' [rsssf:sene96:67] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 CSS Richard-Toll x ASEC Ndiambour r4: '1996-02-24' -> '' [rsssf:sene96:90] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 CSS Richard-Toll x ETICS de Mboro r6: '1996-03-16' -> '' [rsssf:sene96:115] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 ETICS de Mboro x AS Douanes de Dakar r5: '1996-03-02' -> '' [rsssf:sene96:103] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 ETICS de Mboro x ASC Jeanne d'Arc r4: '1996-02-24' -> '' [rsssf:sene96:89] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 ETICS de Mboro x ASEC Ndiambour r2: '1996-02-10' -> '' [rsssf:sene96:64] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 Espoirs de Bignona x ASC La Linguère r2: '1996-02-10' -> '' [rsssf:sene96:59] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 Espoirs de Bignona x ASC Niayes r4: '1996-02-24' -> '' [rsssf:sene96:84] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 Espoirs de Bignona x US Rail r5: '1996-03-02' -> '' [rsssf:sene96:98] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 Port Autonome x ASC Jaraaf r6: '1996-03-16' -> '' [rsssf:sene96:109] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 Port Autonome x Espoirs de Bignona r3: '1996-02-17' -> '' [rsssf:sene96:72] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 Sonacos x ASC La Linguère r4: '1996-02-24' -> '' [rsssf:sene96:85] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 Sonacos x Espoirs de Bignona r6: '1996-03-16' -> '' [rsssf:sene96:110] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 Sonacos x Port Autonome r2: '1996-02-10' -> '' [rsssf:sene96:62] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 US Gorée x AS Douanes de Dakar r2: '1996-02-10' -> '' [rsssf:sene96:66] | data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
+   1996 US Gorée x ASC Jeanne d'Arc r6: '1996-03-16' -> '' [rsssf:sene96:116] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 US Gorée x ASC Yeggo r4: '1996-02-24' -> '' [rsssf:sene96:92] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 US Ouakam x CSS Richard-Toll r3: '1996-02-17' -> '' [rsssf:sene96:76] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1996 US Ouakam x US Gorée r5: '1996-03-02' -> '' [rsssf:sene96:102] | data entre 02/03/1996 e 03/03/1996 (a página dá só o intervalo)
+   1996 US Rail x ASC Jaraaf r4: '1996-02-24' -> '' [rsssf:sene96:86] | data entre 24/02/1996 e 25/02/1996 (a página dá só o intervalo)
+   1996 US Rail x ASC La Linguère r6: '1996-03-16' -> '' [rsssf:sene96:108] | data entre 16/03/1996 e 17/03/1996 (a página dá só o intervalo)
+   1996 US Rail x ASC Niayes r3: '1996-02-17' -> '' [rsssf:sene96:73] | data entre 17/02/1996 e 18/02/1996 (a página dá só o intervalo)
+   1998 AS Douanes de Dakar x ASC Jeanne d'Arc r16: '1998-04-18' -> '' [rsssf:sene98:79] | data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+   1998 AS Douanes de Dakar x ASC La Linguère r21: '1998-07-04' -> '' [rsssf:sene98:110] | data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+   1998 AS Douanes de Dakar x ASEC Ndiambour r22: '1998-07-18' -> '' [rsssf:sene98:119] | data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+   1998 AS Douanes de Dakar x CSS Richard-Toll r19: '1998-05-30' -> '' [rsssf:sene98:88] | data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x AS Douanes de Dakar r23: '1998-07-24' -> '' [rsssf:sene98:126] | data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x ASC Jeanne d'Arc r20: '1998-06-06' -> '' [rsssf:sene98:101] | data entre 06/06/1998 e 08/06/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x ASC La Linguère r16: '1998-04-18' -> '' [rsssf:sene98:77] | data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x ASC Niayes r14: '1998-03-28' -> '' [rsssf:sene98:69] | data entre 28/03/1998 e 29/03/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x Port Autonome r12: '1998-03-14' -> '' [rsssf:sene98:59] | data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x US Ouakam r19: '1998-05-30' -> '' [rsssf:sene98:92] | data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+   1998 ASC Jaraaf x US Rail r22: '1998-07-18' -> '' [rsssf:sene98:121] | data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+   1998 ASC Jeanne d'Arc x ASC Niayes r12: '1998-03-14' -> '' [rsssf:sene98:63] | data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)
+   1998 ASC Jeanne d'Arc x ASC Yeggo r22: '1998-07-18' -> '' [rsssf:sene98:122] | data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+   1998 ASC Jeanne d'Arc x Port Autonome r23: '1998-07-24' -> '' [rsssf:sene98:127] | data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+   1998 ASC Jeanne d'Arc x US Gorée r21: '1998-07-04' -> '' [rsssf:sene98:108] | data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+   1998 ASC Jeanne d'Arc x US Ouakam r24: '1998-08-01' -> '' [rsssf:sene98:138] | data entre 01/08/1998 e 02/08/1998 (a página dá só o intervalo)
+   1998 ASC La Linguère x ASC Niayes r22: '1998-07-18' -> '' [rsssf:sene98:117] | data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
+   1998 ASC La Linguère x Sonacos r23: '1998-07-24' -> '' [rsssf:sene98:132] | data entre 24/07/1998 e 25/07/1998 (a página dá só o intervalo)
+   1998 ASC La Linguère x US Rail r19: '1998-05-30' -> '' [rsssf:sene98:89] | data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+   1998 ASC Niayes x CSS Richard-Toll r21: '1998-07-04' -> '' [rsssf:sene98:109] | data entre 04/07/1998 e 05/07/1998 (a página dá só o intervalo)
+   1998 ASC Niayes x DUC r19: '1998-05-30' -> '' [rsssf:sene98:87] | data entre 30/05/1998 e 01/06/1998 (a página dá só o intervalo)
+
+  [ficou sem data (outro motivo)] 2
+   1993/94 ASEC Ndiambour x US Rail r: '1993-12-19' -> '' [rsssf:sene94:69] | 4-3 pen
+   2008 Guédiawaye FC x CNEPS Excellence r7: '2008-07-31' -> '' [rsssf:sene08:229] | 1-2?; data desconhecida, entre 12 e 22/08/2008 (a página: "date? - between Aug 12 and 22")
+
+  [data trocada] 1
+   2009 ASC Jeanne d'Arc x Casa Sports r10: '2009-06-13' -> '2009-07-13' [rsssf:sene09:268] | 
+
+-- D-228 no pacote atual: 457 jogos com 'data entre'; com data 0; sem data 457
+
+-- varreduras no pacote atual
+
+clubes sumidos: ['ASC Niayes', 'SEIB Diourbel', 'Touré Kunda'] | novos: ['Sonacos (1988)']

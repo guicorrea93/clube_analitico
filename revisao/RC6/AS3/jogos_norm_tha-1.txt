@@ -1,0 +1,33 @@
+depois de normalizar os nomes: 31 só na base, 31 só no atual
+{'mando invertido': 23, 'data mudada': 7, 'data+mando/placar': 1}
+data mudada: 2011 2011-05-28 TOT Sisaket 0 0  ->  2011 2011-12-10 TOT Sisaket 0 0
+data mudada: 2011 2011-12-10 Sisaket TOT 2 0  ->  2011 2011-05-28 Sisaket TOT 2 0
+data mudada: 2014 2014-08-30 PTT Rayong Chainat Hornbill 2 0  ->  2014 2014-08-23 PTT Rayong Chainat Hornbill 2 0
+data mudada: 2014 2014-08-31 Samut Songkhram Super Power Samut Prakan 0 2  ->  2014 2014-08-24 Samut Songkhram Super Power Samut Prakan 0 2
+data mudada: 2014 2014-08-31 Suphanburi Sisaket 2 0  ->  2014 2014-08-24 Suphanburi Sisaket 2 0
+data mudada: 2018 2018-08-08 Chiangrai United Air Force United 1 1  ->  2018 2018-08-04 Chiangrai United Air Force United 1 1
+data mudada: 2020/21 2020-07-05 Nakhon Ratchasima Ratchaburi Mitr Phol 1 0  ->  2020/21 2021-02-10 Nakhon Ratchasima Ratchaburi Mitr Phol 1 0
+data+mando/placar: 2011 2012-01-22 Samut Songkhram TOT 0 1  ->  2011 2012-01-04 TOT Samut Songkhram 1 0
+mando invertido: 2002/03 2002-11-12 Port Krung Thai Bank 1 1  ->  2002/03 2002-11-12 Krung Thai Bank Port 1 1
+mando invertido: 2002/03 2002-11-29 Super Power Samut Prakan Bangkok Christian College 1 1  ->  2002/03 2002-11-29 Bangkok Christian College Super Power Samut Prakan 1 1
+mando invertido: 2002/03 2003-01-19 Krung Thai Bank Bangkok Christian College 1 0  ->  2002/03 2003-01-19 Bangkok Christian College Krung Thai Bank 0 1
+mando invertido: 2002/03 2003-03-16 Bangkok Bank Bangkok Christian College 1 0  ->  2002/03 2003-03-16 Bangkok Christian College Bangkok Bank 0 1
+mando invertido: 2002/03 2003-03-22 Air Force United Port 3 1  ->  2002/03 2003-03-22 Port Air Force United 1 3
+mando invertido: 2002/03 2003-03-23 BBCU TOT 2 2  ->  2002/03 2003-03-23 TOT BBCU 2 2
+mando invertido: 2002/03 2003-05-17 Bangkok Christian College Thailand Tobacco Monopoly 0 2  ->  2002/03 2003-05-17 Thailand Tobacco Monopoly Bangkok Christian College 2 0
+mando invertido: 2003/04 2004-02-27 Air Force United Bangkok United 0 3  ->  2003/04 2004-02-27 Bangkok United Air Force United 3 0
+mando invertido: 2004/05 2004-12-03 Buriram United Port 1 1  ->  2004/05 2004-12-03 Port Buriram United 1 1
+mando invertido: 2006 2006-06-03 Super Power Samut Prakan Thailand Tobacco Monopoly 0 0  ->  2006 2006-06-03 Thailand Tobacco Monopoly Super Power Samut Prakan 0 0
+mando invertido: 2006 2006-06-17 Thailand Tobacco Monopoly Krung Thai Bank 2 2  ->  2006 2006-06-17 Krung Thai Bank Thailand Tobacco Monopoly 2 2
+mando invertido: 2011 2011-06-04 Samut Prakan City Army United 3 3  ->  2011 2011-06-04 Army United Samut Prakan City 3 3
+mando invertido: 2011 2011-12-03 Muangthong United Police United 2 0  ->  2011 2011-12-03 Police United Muangthong United 0 2
+mando invertido: 2011 2011-12-17 Thailand Tobacco Monopoly TOT 3 2  ->  2011 2011-12-17 TOT Thailand Tobacco Monopoly 2 3
+mando invertido: 2011 2011-12-24 Army United Samut Prakan City 0 1  ->  2011 2011-12-24 Samut Prakan City Army United 1 0
+mando invertido: 2011 2011-12-31 Muangthong United Buriram United 0 1  ->  2011 2011-12-31 Buriram United Muangthong United 1 0
+mando invertido: 2014 2014-03-15 Buriram United Police Tero 2 3  ->  2014 2014-03-15 Police Tero Buriram United 3 2
+mando invertido: 2014 2014-03-15 Sisaket Chainat Hornbill 1 1  ->  2014 2014-03-15 Chainat Hornbill Sisaket 1 1
+mando invertido: 2014 2014-05-31 Samut Songkhram TOT 2 1  ->  2014 2014-05-31 TOT Samut Songkhram 1 2
+mando invertido: 2014 2014-06-08 Super Power Samut Prakan Air Force United 0 0  ->  2014 2014-06-08 Air Force United Super Power Samut Prakan 0 0
+mando invertido: 2018 2018-04-08 Navy Muangthong United 0 4  ->  2018 2018-04-08 Muangthong United Navy 4 0
+mando invertido: 2019 2019-04-03 Chiangrai United Buriram United 0 0  ->  2019 2019-04-03 Buriram United Chiangrai United 0 0
+mando invertido: 2019 2019-04-03 Muangthong United Chainat Hornbill 0 3  ->  2019 2019-04-03 Chainat Hornbill Muangthong United 3 0

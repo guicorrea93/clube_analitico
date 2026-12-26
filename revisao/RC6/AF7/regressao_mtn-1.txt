@@ -1,0 +1,197 @@
+== mtn-1: edições antes 47, agora 47; jogos antes 3794, agora 3793
+edições só antes: [] | só agora: []
+[2002] sem_data: 0 -> 5 | clubes nos jogos: sumiram ['AS Gendarmerie'] novos []
+[2003] sem_data: 5 -> 31 | rebaixados: ('AS Armée Nationale', 'ASC Gendrim') -> ('AS Armée Nationale',) | ordem da classificação mudou
+[2004] jogos: 125 -> 124 | ncl: 12 -> 14 | sem_data: 1 -> 19 | rebaixados: () -> ('ASC Gendrim', 'Terrouzi FC') | ordem da classificação mudou
+[2005] ordem da classificação mudou
+[2005/06] ordem da classificação mudou
+[2006/07] sem_data: 0 -> 10
+[2011/12] ordem da classificação mudou | clubes nos jogos: sumiram ['FC Legwareb-Trarza'] novos ['FC Trarza Nadi Sporting']
+[2012/13] ordem da classificação mudou | clubes nos jogos: sumiram ['FC Legwareb-Trarza'] novos ['FC Trarza Nadi Sporting']
+[2015/16] gols: 389 -> 388
+[2020/21] rebaixados: ('ASC Kédia', 'FC Inter Nouakchott', 'JAHE El Mina') -> ('ASC Kédia', 'FC Inter Nouakchott', 'FC Sahel', 'JAHE El Mina')
+[2024/25] gols: 511 -> 513
+
+jogos casados por fonte_id: 3793 | só antes: 1 | só agora: 0
+  SÓ ANTES ('2004', 'rsssf:maur04:242') ASC SNIM ASC Mauritel
+mudanças por campo: {'mandante': 39, 'data': 65, 'gols_mandante': 9, 'gols_visitante': 10, 'resultado_especial': 19}
+
+-- mandante (39)
+  2012/13 FC Legwareb-Trarza x Chemal FC: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2018/19 Chemal FC x FC Tevragh-Zeïne: mandante 'Chemal FC' -> 'FC Tevragh-Zeïne' | obs: 
+  2009 FC Tevragh-Zeïne x Chemal FC: mandante 'FC Tevragh-Zeïne' -> 'Chemal FC' | obs: 
+  2012/13 FC Legwareb-Trarza x FC Tevragh-Zeïne: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x ASC Kédia: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2002 AS Gendarmerie x ASAC Concorde: mandante 'AS Gendarmerie' -> 'ASC Gendrim' | obs: data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+  2012/13 FC Legwareb-Trarza x Ittihad Assaba: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2018/19 ASC Police x AS Armée Nationale: mandante 'ASC Police' -> 'AS Armée Nationale' | obs: 
+  2011/12 FC Legwareb-Trarza x ASC Entente Sebkha: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2017/18 FC Teïssir x ASAC Concorde: mandante 'FC Teïssir' -> 'ASAC Concorde' | obs: 
+  2011/12 FC Legwareb-Trarza x UC Lasa: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x Nouakchott King's: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x ASC SNIM: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x ASC SNIM: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2018/19 Nouakchott King's x AS Garde Nationale: mandante "Nouakchott King's" -> 'AS Garde Nationale' | obs: 
+  2011/12 FC Legwareb-Trarza x ASC Police: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x AS Garde Nationale: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x ASC Imraguens: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x ASC Imraguens: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2015/16 FC Toujounine x AS Garde Nationale: mandante 'FC Toujounine' -> 'AS Garde Nationale' | obs: 
+  2011/12 FC Legwareb-Trarza x ASC Police: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: postponed due to traffic accident involving Police
+  2012/13 FC Legwareb-Trarza x FC Nouadhibou: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x ASAC Concorde: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x AS Armée Nationale: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x FC Ksar: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x Chemal FC: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x FC Ksar: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x FC Nouadhibou: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2012/13 FC Legwareb-Trarza x ASC Police: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x FC Tevragh-Zeïne: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x AS Armée Nationale: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2017/18 AS Garde Nationale x Chemal FC: mandante 'AS Garde Nationale' -> 'Chemal FC' | obs: 
+  2012/13 FC Legwareb-Trarza x Nouakchott King's: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2015/16 ASAC Concorde x AS Garde Nationale: mandante 'ASAC Concorde' -> 'AS Garde Nationale' | obs: 
+  2017/18 ASAC Concorde x Chemal FC: mandante 'ASAC Concorde' -> 'Chemal FC' | obs: 
+  2017/18 FC Tevragh-Zeïne x FC Teïssir: mandante 'FC Tevragh-Zeïne' -> 'FC Teïssir' | obs: 
+  2011/12 FC Legwareb-Trarza x Nouakchott King's: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: abandonado ou suspenso; não vale na tabela; abd 20' Mohamed Lemine M boye (Zem Zem) died v
+  2011/12 FC Legwareb-Trarza x ASAC Concorde: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+  2011/12 FC Legwareb-Trarza x ASC Kédia: mandante 'FC Legwareb-Trarza' -> 'FC Trarza Nadi Sporting' | obs: 
+
+-- gols_mandante (9)
+  2009 FC Tevragh-Zeïne x Chemal FC: gols_mandante '0' -> '1' | obs: 
+  2018/19 ASC Police x AS Armée Nationale: gols_mandante '2' -> '1' | obs: 
+  2017/18 FC Teïssir x ASAC Concorde: gols_mandante '1' -> '2' | obs: 
+  2015/16 FC Toujounine x AS Garde Nationale: gols_mandante '0' -> '3' | obs: 
+  2024/25 FC Nzidane x AS Pompiers: gols_mandante '1' -> '2' | obs: RSSSF 1-1; 2-2 no ogol, no Soccerway e na tabela da Wikipédia fr
+  2017/18 AS Garde Nationale x Chemal FC: gols_mandante '0' -> '2' | obs: 
+  2015/16 ASAC Concorde x AS Garde Nationale: gols_mandante '1' -> '2' | obs: 
+  2017/18 ASAC Concorde x Chemal FC: gols_mandante '0' -> '1' | obs: 
+  2017/18 FC Tevragh-Zeïne x FC Teïssir: gols_mandante '8' -> '2' | obs: 
+
+-- gols_visitante (10)
+  2009 FC Tevragh-Zeïne x Chemal FC: gols_visitante '1' -> '0' | obs: 
+  2018/19 ASC Police x AS Armée Nationale: gols_visitante '1' -> '2' | obs: 
+  2017/18 FC Teïssir x ASAC Concorde: gols_visitante '2' -> '1' | obs: 
+  2015/16 FC Toujounine x AS Garde Nationale: gols_visitante '3' -> '0' | obs: 
+  2015/16 ASC Police x ASC Kédia: gols_visitante '1' -> '0' | obs: RSSSF 2-1; 2-0 no Soccerway, no canal da federação (FFRIM TV) e no Essirage
+  2024/25 FC Nzidane x AS Pompiers: gols_visitante '1' -> '2' | obs: RSSSF 1-1; 2-2 no ogol, no Soccerway e na tabela da Wikipédia fr
+  2017/18 AS Garde Nationale x Chemal FC: gols_visitante '2' -> '0' | obs: 
+  2015/16 ASAC Concorde x AS Garde Nationale: gols_visitante '2' -> '1' | obs: 
+  2017/18 ASAC Concorde x Chemal FC: gols_visitante '1' -> '0' | obs: 
+  2017/18 FC Tevragh-Zeïne x FC Teïssir: gols_visitante '2' -> '8' | obs: 
+
+-- resultado_especial (19)
+  2004 ASC Mauritel x Nouakchott King's: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Nouakchott King's sem placar conhecido (a página diz só quem venceu)
+  2003 ASC Police x Nouakchott King's: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Police sem placar conhecido (a página diz só quem venceu)
+  2005 AS Garde Nationale x ASAC Concorde: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASAC Concorde sem placar conhecido (a página diz só quem venceu)
+  2004 FC Nouadhibou x ASC Mauritel: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Mauritel sem placar conhecido (a página diz só quem venceu)
+  2006/07 ASC Mauritel x ASC Police: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Mauritel sem placar conhecido (a página diz só quem venceu)
+  2003 FC Nouadhibou x Delta FC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do FC Nouadhibou sem placar conhecido (a página diz só quem venceu)
+  2005/06 ASC Mauritel x ACAS Teyarett: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Mauritel sem placar conhecido (a página diz só quem venceu)
+  2006/07 FC Ksar x Nouakchott King's: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Nouakchott King's sem placar conhecido (a página diz só quem venceu)
+  2005 ASC SNIM x ASAC Concorde: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASAC Concorde sem placar conhecido (a página diz só quem venceu)
+  2005 AS Armée Nationale x ASAC Concorde: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AS Armée Nationale sem placar conhecido (a página diz só quem venceu)
+  2005 Nouakchott King's x ASC Air Mauritanie: resultado_especial 'wo' -> 'vit_m' | obs: vitória do Nouakchott King's sem placar conhecido (a página diz só quem venceu)
+  2006/07 AMSME x Chemal FC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do AMSME sem placar conhecido (a página diz só quem venceu)
+  2003 FC Nouadhibou x ASC Police: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Police sem placar conhecido (a página diz só quem venceu)
+  2004 ASC Entente Sebkha x ASC Police: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Entente Sebkha sem placar conhecido (a página diz só quem venceu)
+  2005 ASAC Concorde x ASC Mauritel: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASC Mauritel sem placar conhecido (a página diz só quem venceu)
+  2005 ASAC Concorde x Delta FC: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASAC Concorde sem placar conhecido (a página diz só quem venceu)
+  2006/07 Chemal FC x ASAC Concorde: resultado_especial 'wo' -> 'vit_v' | obs: vitória do ASAC Concorde sem placar conhecido (a página diz só quem venceu)
+  2005/06 ACAS Teyarett x Nouakchott King's: resultado_especial 'wo' -> 'vit_v' | obs: vitória do Nouakchott King's sem placar conhecido (a página diz só quem venceu)
+  2005/06 ASC Mauritel x ASC Police: resultado_especial 'wo' -> 'vit_m' | obs: vitória do ASC Mauritel sem placar conhecido (a página diz só quem venceu)
+
+-- datas mudadas: {'D-228 sem data': 59, 'D-228 com dia de outra fonte': 4, 'data trocada': 2}
+
+  [D-228 sem data] 59
+   2002 AS Gendarmerie x ASAC Concorde r21: '2002-08-09' -> '' [rsssf:maur02:39] | data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+   2002 ASC Mauritel x AS Armée Nationale r21: '2002-08-09' -> '' [rsssf:maur02:40] | data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+   2002 Delta FC x Terrouzi FC r21: '2002-08-09' -> '' [rsssf:maur02:41] | decidido fora de campo; awarded; Terrouzi dns; data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+   2002 FC Nouadhibou x AS Garde Nationale r21: '2002-08-09' -> '' [rsssf:maur02:37] | data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+   2002 Nouakchott King's x ASC Police r21: '2002-08-09' -> '' [rsssf:maur02:38] | data entre 09/08/2002 e 10/08/2002 (a página dá só o intervalo)
+   2003 AS Armée Nationale x AS Garde Nationale r4: '2003-05-09' -> '' [rsssf:maur03:106] | data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+   2003 AS Armée Nationale x ASAC Concorde r3: '2003-05-02' -> '' [rsssf:maur03:91] | data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+   2003 AS Armée Nationale x ASC Entente Sebkha r2: '2003-04-25' -> '' [rsssf:maur03:75] | data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+   2003 AS Garde Nationale x ASC Entente Sebkha r10: '2003-08-01' -> '' [rsssf:maur03:186] | data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+   2003 ASAC Concorde x AS Armée Nationale r10: '2003-08-01' -> '' [rsssf:maur03:185] | data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+   2003 ASAC Concorde x ASC Entente Sebkha r5: '2003-05-16' -> '' [rsssf:maur03:120] | data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+   2003 ASC Entente Sebkha x AS Garde Nationale r3: '2003-05-02' -> '' [rsssf:maur03:92] | data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+   2003 ASC Kédia x ASC Gendrim r3: '2003-05-02' -> '' [rsssf:maur03:85] | data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+   2003 ASC Kédia x Terrouzi FC r2: '2003-04-25' -> '' [rsssf:maur03:70] | data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+   2003 ASC Mauritel x AS Garde Nationale r5: '2003-05-16' -> '' [rsssf:maur03:119] | data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+   2003 ASC Police x ASC Gendrim r2: '2003-04-25' -> '' [rsssf:maur03:71] | data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+   2003 ASC Police x ASC Kédia r14: '2003-08-01' -> '' [rsssf:maur03:237] | also reported 1-0; data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+   2003 ASC Police x ASC SNIM r4: '2003-05-09' -> '' [rsssf:maur03:98] | data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+   2003 ASC SNIM x ASC Kédia r5: '2003-05-16' -> '' [rsssf:maur03:114] | data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+   2003 ASC SNIM x Terrouzi FC r3: '2003-05-02' -> '' [rsssf:maur03:86] | data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+   2003 Delta FC x FC Nouadhibou r3: '2003-05-02' -> '' [rsssf:maur03:84] | data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+   2003 FC Ksar x AS Garde Nationale r2: '2003-04-25' -> '' [rsssf:maur03:76] | data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+   2003 FC Ksar x ASC Mauritel r4: '2003-05-09' -> '' [rsssf:maur03:105] | data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+   2003 FC Ksar x Nouakchott King's r3: '2003-05-02' -> '' [rsssf:maur03:90] | data entre 02/05/2003 e 03/05/2003 (a página dá só o intervalo)
+   2003 FC Nouadhibou x ASC Police r5: '2003-05-16' -> '' [rsssf:maur03:113] | data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+   2003 FC Nouadhibou x ASC SNIM r2: '2003-04-25' -> '' [rsssf:maur03:69] | data entre 25/04/2003 e 26/04/2003 (a página dá só o intervalo)
+   2003 FC Nouadhibou x Terrouzi FC r14: '2003-08-01' -> '' [rsssf:maur03:236] | data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+   2003 Nouakchott King's x AS Armée Nationale r5: '2003-05-16' -> '' [rsssf:maur03:118] | data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+   2003 Nouakchott King's x ASAC Concorde r4: '2003-05-09' -> '' [rsssf:maur03:104] | data entre 09/05/2003 e 10/05/2003 (a página dá só o intervalo)
+   2003 Nouakchott King's x FC Ksar r10: '2003-08-01' -> '' [rsssf:maur03:184] | data entre 01/08/2003 e 02/08/2003 (a página dá só o intervalo)
+   2003 Terrouzi FC x Delta FC r5: '2003-05-16' -> '' [rsssf:maur03:112] | data entre 16/05/2003 e 17/05/2003 (a página dá só o intervalo)
+   2004 ASAC Concorde x Delta FC r15: '2004-06-26' -> '' [rsssf:maur04:223] | data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+   2004 ASC Entente Sebkha x JA SOCOGIM r15: '2004-06-26' -> '' [rsssf:maur04:224] | data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+   2004 ASC Gendrim x AS Garde Nationale r5: '2004-03-06' -> '' [rsssf:maur04:98] | data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+   2004 ASC Mauritel x ASC Entente Sebkha r11: '2004-04-23' -> '' [rsssf:maur04:163] | data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+   2004 ASC Police x Terrouzi FC r15: '2004-06-26' -> '' [rsssf:maur04:222] | Terrouzi forfeit; data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+   2004 ASC SNIM x ASC Gendrim r11: '2004-04-23' -> '' [rsssf:maur04:165] | data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+   2004 ASC SNIM x FC Ksar r15: '2004-06-26' -> '' [rsssf:maur04:221] | data entre 26/06/2004 e 27/06/2004 (a página dá só o intervalo)
+   2004 ASC SNIM x Terrouzi FC r5: '2004-03-06' -> '' [rsssf:maur04:95] | data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+   2004 Chemal FC x ASC Mauritel r2: '2004-02-13' -> '' [rsssf:maur04:56] | data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+   2004 Chemal FC x Delta FC r5: '2004-03-06' -> '' [rsssf:maur04:96] | data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+   2004 Delta FC x ASAC Concorde r2: '2004-02-13' -> '' [rsssf:maur04:61] | data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+   2004 FC Ksar x ASC Police r5: '2004-03-06' -> '' [rsssf:maur04:97] | data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)
+   2004 FC Ksar x ASC SNIM r2: '2004-02-13' -> '' [rsssf:maur04:57] | data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+   2004 FC Ksar x Chemal FC r11: '2004-04-23' -> '' [rsssf:maur04:166] | data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+   2004 FC Nouadhibou x AS Garde Nationale r2: '2004-02-13' -> '' [rsssf:maur04:58] | data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+   2004 Nouakchott King's x AS Garde Nationale r11: '2004-04-23' -> '' [rsssf:maur04:164] | data entre 23/04/2004 e 24/04/2004 (a página dá só o intervalo)
+   2004 Nouakchott King's x ASC Gendrim r2: '2004-02-13' -> '' [rsssf:maur04:60] | data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+   2004 Terrouzi FC x ASC Police r2: '2004-02-13' -> '' [rsssf:maur04:59] | data entre 13/02/2004 e 14/02/2004 (a página dá só o intervalo)
+   2006/07 AMSME x ASC Mauritel r12: '2007-01-13' -> '' [rsssf:maur07:168] | data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+   2006/07 AS Garde Nationale x AS Armée Nationale r18: '2007-03-30' -> '' [rsssf:maur07:232] | data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+   2006/07 ASAC Concorde x AS Garde Nationale r12: '2007-01-13' -> '' [rsssf:maur07:171] | data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+   2006/07 ASAC Concorde x ASC Police r18: '2007-03-30' -> '' [rsssf:maur07:234] | data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+   2006/07 Chemal FC x ASC Entente Sebkha r18: '2007-03-30' -> '' [rsssf:maur07:235] | data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+   2006/07 FC Ksar x ASC Police r12: '2007-01-13' -> '' [rsssf:maur07:169] | data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+   2006/07 FC Trarza x Chemal FC r12: '2007-01-13' -> '' [rsssf:maur07:172] | data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+   2006/07 FC Trarza x FC Ksar r18: '2007-03-30' -> '' [rsssf:maur07:233] | data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+   2006/07 Nouakchott King's x ASC Entente Sebkha r12: '2007-01-13' -> '' [rsssf:maur07:170] | data entre 13/01/2007 e 14/01/2007 (a página dá só o intervalo)
+   2006/07 Nouakchott King's x ASC Mauritel r18: '2007-03-30' -> '' [rsssf:maur07:236] | data entre 30/03/2007 e 31/03/2007 (a página dá só o intervalo)
+
+  [D-228 com dia de outra fonte] 4
+   2022/23 ASC SNIM x Trarza AC Médine r20: '2023-04-16' -> '2023-04-17' [rsssf:maur2023:294 ogol:9351656] | data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+   2022/23 FC Ksar x Chemal FC r19: '2023-04-04' -> '2023-04-05' [rsssf:maur2023:286 ogol:9337258] | data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+   2022/23 FC Tevragh-Zeïne x AS Douanes r20: '2023-04-15' -> '2023-04-16' [rsssf:maur2023:291 ogol:9351659] | data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+   2022/23 Nouakchott King's x FC Ksar r20: '2023-04-17' -> '2023-04-18' [rsssf:maur2023:297 ogol:9351660] | data entre 17/04/2023 e 18/04/2023 (a página dá só o intervalo)
+
+  [data trocada] 2
+   2019/20 FC Sahel x FC Nouadhibou r8: '2019-09-20' -> '2020-09-20' [rsssf:maur2020:137] | 
+   2019/20 JAHE El Mina x FC Nouadhibou r7: '2019-09-15' -> '2020-09-15' [rsssf:maur2020:125] | 
+
+-- D-228 no pacote atual: 73 jogos com 'data entre'; com data 14; sem data 59
+   COM DATA 2022/23 2023-04-01 Trarza AC Médine x ASAC Concorde [rsssf:maur2023:277 ogol:9337259] | data entre 01/04/2023 e 02/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-02 FC Nouadhibou x ASC SNIM [rsssf:maur2023:279 ogol:9337263] | data entre 02/04/2023 e 03/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-02 ASC Police x Kaédi FC [rsssf:maur2023:280 ogol:9337261] | data entre 02/04/2023 e 03/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-03 ASC Gendrim x FC Tevragh-Zeïne [rsssf:maur2023:282 ogol:9337262] | data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-03 AS Douanes x AS Garde Nationale [rsssf:maur2023:283 ogol:9337257] | data entre 03/04/2023 e 04/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-04 Nouakchott King's x FC Inter Nouakchott [rsssf:maur2023:285 ogol:9337260] | data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-05 FC Ksar x Chemal FC [rsssf:maur2023:286 ogol:9337258] | data entre 04/04/2023 e 05/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-15 Kaédi FC x Chemal FC [rsssf:maur2023:290 ogol:9351662] | data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-16 FC Tevragh-Zeïne x AS Douanes [rsssf:maur2023:291 ogol:9351659] | data entre 15/04/2023 e 16/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-16 ASAC Concorde x ASC Police [rsssf:maur2023:293 ogol:9351661] | data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-17 ASC SNIM x Trarza AC Médine [rsssf:maur2023:294 ogol:9351656] | data entre 16/04/2023 e 17/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-17 FC Inter Nouakchott x ASC Gendrim [rsssf:maur2023:296 ogol:9351658] | data entre 17/04/2023 e 18/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-18 Nouakchott King's x FC Ksar [rsssf:maur2023:297 ogol:9351660] | data entre 17/04/2023 e 18/04/2023 (a página dá só o intervalo)
+   COM DATA 2022/23 2023-04-18 AS Garde Nationale x FC Nouadhibou [rsssf:maur2023:299 ogol:9351657] | data entre 18/04/2023 e 19/04/2023 (a página dá só o intervalo)
+
+-- varreduras no pacote atual
+  2 jogos no mesmo dia: ('2004-05-07', 'ASAC Concorde')
+  2 jogos no mesmo dia: ('2004-09-04', 'ASAC Concorde')
+
+clubes sumidos: ['AS Gendarmerie', 'FC Legwareb-Trarza'] | novos: []

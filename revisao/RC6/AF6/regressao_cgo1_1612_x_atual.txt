@@ -1,0 +1,329 @@
+== cgo-1: d85d18d2a -> WORK
+edições: 53 -> 53; jogos 3290 -> 3491; clubes 93 -> 92
+clubes novos: ['Abeilles de Lékana', 'FAC Sport de Makabana']
+clubes sumidos: ['AS Kondzo', 'ASJB', 'Tout Puissant Zala']
+
+-- por edição (só onde muda) --
+[1961]
+    pontos_vitoria: '3' -> '2'
+[1967]
+    pontos_vitoria: '3' -> '2'
+[1968]
+    pontos_vitoria: '3' -> '2'
+[1969]
+    pontos_vitoria: '3' -> '2'
+[1970/71]
+    pontos_vitoria: '3' -> '2'
+[1973]
+    pontos_vitoria: '3' -> '2'
+[1975]
+    pontos_vitoria: '3' -> '2'
+[1976]
+    num_clubes: '2' -> '3'
+    pontos_vitoria: '3' -> '2'
+    clubes na classificação 2 -> 3
+    3º: '' -> 'AC Léopards de Dolisie'
+    classif. +['AC Léopards de Dolisie'] -[]
+[1977/78]
+    pontos_vitoria: '3' -> '2'
+[1979]
+    pontos_vitoria: '3' -> '2'
+[1980]
+    pontos_vitoria: '3' -> '2'
+[1981/82]
+    pontos_vitoria: '3' -> '2'
+[1982/83]
+    pontos_vitoria: '3' -> '2'
+[1983]
+    pontos_vitoria: '3' -> '2'
+[1984]
+    pontos_vitoria: '3' -> '2'
+    rebaixados: [] -> ['US Comirail']
+[1985]
+    pontos_vitoria: '3' -> '2'
+[1986]
+    pontos_vitoria: '3' -> '2'
+    rebaixados: ['V.Club Mokanda'] -> ['Telesport', 'V.Club Mokanda']
+[1987]
+    pontos_vitoria: '3' -> '2'
+[1988]
+    pontos_vitoria: '3' -> '2'
+[1989]
+    pontos_vitoria: '3' -> '2'
+    rebaixados: ['AC Léopards de Dolisie'] -> ['AC Léopards de Dolisie', 'AS Kronembourg']
+    pares de jogos: +4 -4
+[1990]
+    pontos_vitoria: '3' -> '2'
+[1991]
+    pontos_vitoria: '3' -> '2'
+[2002]
+    formato: "jogos incompletos (faltam os jogos do Patronage d'Impfondo no grupo D)" -> '4 grupos + jogos de classificação + mata-mata'
+    datas vazias 5 -> 7
+    classif. +['Jeunesse de Boko'] -['ASJB']
+    pares de jogos: +3 -3
+[2003]
+    num_clubes: '17' -> '16'
+    datas vazias 5 -> 9
+    clubes na classificação 17 -> 16
+    classif. +['Abeilles de Lékana'] -['Abeilles', 'Inter Club de Brazzaville']
+    pares de jogos: +4 -4
+[2004]
+    num_clubes: '3' -> '7'
+    clubes na classificação 3 -> 7
+    classif. +['Abeilles', 'CS La Mancha', 'Munisport', 'V.Club Mokanda'] -[]
+[2005]
+    vice: 'Saint Michel de Ouenzé' -> ''
+    num_clubes: '18' -> '20'
+    formato: 'pontos corridos + jogos de classificação + mata-mata' -> '4 grupos + jogos de classificação + mata-mata'
+    obs: '' -> "sem vice: os dois finalistas (Saint Michel de Ouenzé e Diables Noirs) foram declarados perdedores depois dos distúrbios na final (abandonada aos 87', 2-2); título dado ao AS Police, vencedor do jogo do 3º lugar (decisão D-102)"
+    datas vazias 15 -> 19
+    clubes na classificação 18 -> 20
+    2º: 'Saint Michel de Ouenzé' -> 'Club 57'
+    3º: 'Diables Noirs' -> 'Saint Michel de Ouenzé'
+    classif. +['FAC Sport de Makabana', 'Inter Club de Brazzaville'] -[]
+[2006]
+    num_clubes: '9' -> '20'
+    clubes na classificação 9 -> 20
+    classif. +['AS Cheminots de Pointe-Noire', 'AS Police de Brazzaville', 'AS Ponténégrine', 'Arc-en-Ciel Morandzambé', 'Club 57', 'FC Kondzo', 'Inter Club de Brazzaville', 'Kotoko Mfoa', 'Munisport', 'Pigeon Vert', 'Saint Michel de Ouenzé', 'V.Club Mokanda'] -['AS Kondzo']
+    pares de jogos: +1 -1
+[2007]
+    datas vazias 0 -> 6
+    3º: 'Saint Michel de Ouenzé' -> 'AS Police de Brazzaville'
+    posições mudam (12): AS Police de Brazzaville:4->3, Saint Michel de Ouenzé:3->4, Club 57:14->5, Ajax de Ouenzé:5->6, Etoile du Congo de Brazzaville:6->7, Patronage Sainte-Anne:7->8, Pigeon Vert:8->9, JS Bougainvillées:9->10, V.Club Mokanda:10->11, AS Cheminots de Pointe-Noire:11->12, Inter Club de Dolisie:12->13, ASDP d'Oyo:13->14
+[2008]
+    classif. +['Arc-en-Ciel Morandzambé'] -['Tout Puissant Zala']
+    pares de jogos: +3 -3
+[2009]
+    datas vazias 1 -> 19
+    classif. +['Arc-en-Ciel Morandzambé'] -['Tout Puissant Zala']
+    pares de jogos: +35 -35
+[2010]
+    num_clubes: '8' -> '21'
+    formato: '2 grupos + mata-mata' -> 'fase final + mata-mata'
+    clubes na classificação 8 -> 21
+    rebaixados: [] -> ['FC Bilombé']
+    classif. +['AS Cheminots de Pointe-Noire', 'AS Police de Brazzaville', 'AS Ponténégrine', 'Ajax de Ouenzé', 'CARA', 'CS La Mancha', 'Etoile du Congo de Brazzaville', 'FC Bilombé', 'FC Kondzo', 'JS Bougainvillées', 'Munisport', 'Patronage Sainte-Anne', 'US Saint-Pierre'] -[]
+[2011]
+    num_clubes: '23' -> '24'
+    formato: 'jogos incompletos (só o playoff do título; as poules só com as tabelas)' -> 'jogos incompletos (o playoff do título pela RSSSF; das poules, só os jogos do fim da temporada, pelo Soccerway; a classificação é a das tabelas da RSSSF)'
+    jogos 5 -> 105
+    gols 15 -> 266
+    clubes na classificação 23 -> 24
+    classif. +['Ajax de Ouenzé', 'FC Kondzo'] -['AS Kondzo']
+    pares de jogos: +100 -0
+[2012]
+    num_clubes: '27' -> '28'
+    formato: 'jogos incompletos (só o playoff do título; as poules só com as tabelas)' -> 'jogos incompletos (o playoff do título pela RSSSF; das poules, só os jogos do fim da temporada, pelo Soccerway; a classificação é a das tabelas da RSSSF)'
+    jogos 5 -> 107
+    gols 8 -> 227
+    clubes na classificação 27 -> 28
+    rebaixados: [] -> ['AS Police de Brazzaville', 'ASICO Sport de Dolisie', 'Ajax de Ouenzé', 'Arc-en-Ciel Morandzambé', 'JS Bougainvillées', 'Olympic Vision', 'Olympic de Nkayi', 'Pigeon Vert', 'Saint Michel de Loukoléla', 'V.Club Mokanda']
+    classif. +['Ajax de Ouenzé', 'FC Kondzo'] -['AS Kondzo']
+    pares de jogos: +102 -0
+[2013]
+    datas vazias 1 -> 3
+    rebaixados: ['Munisport', 'US Saint-Pierre'] -> ['FC Cuvette', 'Munisport', 'US Saint-Pierre']
+[2014]
+    datas vazias 16 -> 8
+[2015]
+    num_clubes: '20' -> '18'
+    jogos 155 -> 154
+    datas vazias 1 -> 0
+    clubes na classificação 20 -> 18
+    2º: 'JS Talangaï' -> 'Etoile du Congo de Brazzaville'
+    3º: 'Diables Noirs' -> 'JS Talangaï'
+    classif. +[] -['Pigeon Vert', 'Tout Puissant Mystère']
+    pares de jogos: +0 -1
+[2016]
+    datas vazias 3 -> 7
+[2017]
+    rebaixados: ['AS Kimbonguéla de Kinkala', 'Jeunes Fauves de Dolisie'] -> ['AS Kimbonguéla de Kinkala', "FC Nathaly's", 'Jeunes Fauves de Dolisie']
+[2025]
+    num_clubes: '26' -> '21'
+    obs: 'torneio "ad hoc" em duas zonas, abandonado, sem campeão' -> 'torneio "ad hoc" em duas zonas, organizado pela comissão ad hoc do ministério dos esportes; não reconhecido pela FECOFOOT, CAF e FIFA; abandonado, sem campeão'
+    clubes na classificação 26 -> 21
+    2º: 'V.Club Mokanda' -> 'Inter Club de Brazzaville'
+    3º: 'Inter Club de Brazzaville' -> 'JS Talangaï'
+    classif. +[] -['AS Cheminots de Pointe-Noire', 'AS Ponténégrine', 'Bana Nouvelle Génération', 'FC Kondzo', 'Kouilou Football Académie']
+
+-- jogo a jogo: data/rodada/fase/grupo/placar/especial --
+totais por campo: {'fase': 13, 'observacao': 67, 'rodada': 25, 'resultado_especial': 15, 'data': 52, 'grupo': 41}
+  data por temporada: {'2002': 2, '2003': 3, '2005': 4, '2007': 6, '2009': 15, '2013': 9, '2014': 8, '2015': 1, '2016': 4}
+  rodada por temporada: {'2001': 4, '2003': 8, '2007': 4, '2008': 8, '2010': 1}
+  fase por temporada: {'1991': 1, '2010': 12}
+  grupo por temporada: {'2003': 3, '2005': 15, '2006': 1, '2008': 22}
+  resultado_especial por temporada: {'2001': 1, '2004': 1, '2005': 7, '2007': 1, '2009': 3, '2015': 1, '2018': 1}
+    resultado_especial 2001 AS Police de Brazzaville x Pigeon Vert: 'wo' -> 'vit_m'
+    resultado_especial 2004 AS Police de Brazzaville x Patronage Sainte-Anne: 'wo' -> 'vit_m'
+    resultado_especial 2005 Inter Club de Gamboma x Sonad'Eau de Dolisie: 'wo' -> 'vit_v'
+    resultado_especial 2005 JS Bougainvillées x Elecsport de Nkayi: 'wo' -> 'vit_m'
+    resultado_especial 2005 JS Bougainvillées x Inter Club de Gamboma: 'wo' -> 'vit_m'
+    resultado_especial 2005 AS Ponténégrine x Carpillon de Sibiti: 'wo' -> 'vit_m'
+    resultado_especial 2005 Diables Noirs x Club 57: 'wo' -> 'vit_m'
+    resultado_especial 2005 V.Club Mokanda x Inter Club de Kinkala: 'wo' -> 'vit_m'
+    resultado_especial 2005 Saint Michel de Ouenzé x V.Club Mokanda: 'wo' -> 'vit_m'
+    resultado_especial 2007 JS Bougainvillées x ASDP d'Oyo: 'wo' -> 'vit_m'
+    resultado_especial 2009 V.Club Mokanda x Inter Club de Nkayi: 'wo' -> 'vit_m'
+    resultado_especial 2009 V.Club Mokanda x Saint Michel de Ouenzé: 'wo' -> 'vit_v'
+    resultado_especial 2009 FC Bilombé x AS Police de Brazzaville: 'wo' -> 'vit_v'
+    resultado_especial 2015 AS Cheminots de Pointe-Noire x Tongo FC: 'wo' -> 'vit_v'
+    resultado_especial 2018 Patronage Sainte-Anne x Inter Club de Brazzaville: 'wo' -> 'vit_m'
+    fase 1991 Diables Noirs x Etoile du Congo de Brazzaville: 'Final' -> 'Fase única'
+    fase 2010 Diables Noirs x Inter Club de Brazzaville: 'Primeira fase' -> 'Fase final'
+    fase 2010 Arc-en-Ciel Morandzambé x Saint Michel de Ouenzé: 'Primeira fase' -> 'Fase final'
+    fase 2010 Arc-en-Ciel Morandzambé x Inter Club de Brazzaville: 'Primeira fase' -> 'Fase final'
+    fase 2010 Diables Noirs x Saint Michel de Ouenzé: 'Primeira fase' -> 'Fase final'
+    fase 2010 Diables Noirs x Arc-en-Ciel Morandzambé: 'Primeira fase' -> 'Fase final'
+    fase 2010 Inter Club de Brazzaville x Saint Michel de Ouenzé: 'Primeira fase' -> 'Fase final'
+    fase 2010 Pigeon Vert x AC Léopards de Dolisie: 'Primeira fase' -> 'Fase final'
+    fase 2010 V.Club Mokanda x Nico-Nicoyé: 'Primeira fase' -> 'Fase final'
+    fase 2010 Nico-Nicoyé x Pigeon Vert: 'Primeira fase' -> 'Fase final'
+    fase 2010 V.Club Mokanda x AC Léopards de Dolisie: 'Primeira fase' -> 'Fase final'
+    fase 2010 V.Club Mokanda x Pigeon Vert: 'Primeira fase' -> 'Fase final'
+    fase 2010 Nico-Nicoyé x AC Léopards de Dolisie: 'Primeira fase' -> 'Fase final'
+    grupo 2003 Saint Michel de Ouenzé x Socobois: '' -> 'C'
+    grupo 2003 CARA x Socobois: '' -> 'C'
+    grupo 2003 CS La Mancha x Socobois: '' -> 'C'
+    grupo 2005 AS Ponténégrine x Club 57: '' -> 'B'
+    grupo 2005 Inter Club de Gamboma x Sonad'Eau de Dolisie: '' -> 'A'
+    grupo 2005 Etoile d'Owando x Carpillon de Sibiti: '' -> 'B'
+    grupo 2005 Inter Club de Kinkala x Etoile d'Impfondo: '' -> 'C'
+    grupo 2005 JS Bougainvillées x Elecsport de Nkayi: '' -> 'A'
+    grupo 2005 JS Bougainvillées x Inter Club de Gamboma: '' -> 'A'
+    grupo 2005 AS Ponténégrine x Carpillon de Sibiti: '' -> 'B'
+    grupo 2005 Diables Noirs x Club 57: '' -> 'B'
+    grupo 2005 Saint Michel de Ouenzé x CARA: '' -> 'C'
+    grupo 2005 V.Club Mokanda x Inter Club de Kinkala: '' -> 'C'
+    grupo 2005 Saint Michel de Ouenzé x V.Club Mokanda: '' -> 'C'
+    grupo 2005 Patronage Sainte-Anne x Sonad'Eau de Dolisie: 'D' -> 'A'
+    grupo 2005 Diables Noirs x Etoile d'Owando: 'D' -> 'B'
+    grupo 2005 CARA x Inter Club de Kinkala: 'D' -> 'C'
+    grupo 2005 Carpillon de Sibiti x Diables Noirs: 'D' -> 'B'
+    grupo 2006 Etoile du Congo de Brazzaville x Abeilles: 'D' -> 'A'
+    grupo 2008 FC Bilombé x CARA de Djambala: '' -> '1A'
+    grupo 2008 Diables Noirs x Epéna de la Likouala: 'A' -> '2A'
+    grupo 2008 Diables Noirs x Epéna de la Likouala: 'A' -> '2A'
+    grupo 2008 Saint Michel de Ouenzé x AS Cheminots de Pointe-Noire: 'B' -> '2B'
+    grupo 2008 CARA x Inter Club d'Owando: 'D' -> '1D'
+    grupo 2008 Etoile du Congo de Brazzaville x US Bantou de Dolisie: 'C' -> '1C'
+    grupo 2008 US Saint-Pierre x Engouali d'Ewo: 'D' -> '2D'
+    grupo 2008 JS Bougainvillées x Inter Club de Dolisie: 'C' -> '2C'
+    grupo 2008 AC Léopards de Dolisie x FC Bilombé: '' -> '1A'
+    grupo 2008 Régie Financière de Sibiti x AS Ponténégrine: 'B' -> '1B'
+    grupo 2008 AS Cheminots de Pointe-Noire x CARA de Djambala: 'B' -> '2B'
+    grupo 2008 Diables Noirs x Olympic de Mouyondzi: 'A' -> '2A'
+    grupo 2008 Pigeon Vert x Inter Club d'Owando: 'D' -> '1D'
+    grupo 2008 US Bantou de Dolisie x Inter Club de Nkayi: 'C' -> '1C'
+    grupo 2008 Inter Club de Dolisie x AS Nabemba de Ouesso: 'C' -> '2C'
+    grupo 2008 Inter Club de Brazzaville x US Saint-Pierre: 'D' -> '2D'
+    grupo 2008 FC Bilombé x AC Léopards de Dolisie: '' -> '1A'
+    grupo 2008 Olympic de Mouyondzi x Epéna de la Likouala: 'A' -> '2A'
+    grupo 2008 CARA de Djambala x Saint Michel de Ouenzé: 'B' -> '2B'
+    grupo 2008 Inter Club de Nkayi x Etoile du Congo de Brazzaville: 'C' -> '1C'
+    grupo 2008 CARA x Pigeon Vert: 'D' -> '1D'
+    grupo 2008 JS Bougainvillées x AS Nabemba de Ouesso: 'C' -> '2C'
+
+-- amostra de datas mudadas (até 60) --
+    2002 AS Police de Brazzaville x Régie Financière de Sibiti: '2002-11-04' -> ''
+    2002 V.Club Mokanda x Jeunesse de Boko: '2002-11-04' -> ''
+    2003 Diables Noirs x V.Club Mokanda: '2003-09-21' -> ''
+    2003 Saint Michel de Ouenzé x CS La Mancha: '2003-09-21' -> ''
+    2003 CARA x Socobois: '2003-09-21' -> ''
+    2005 Saint Michel de Ouenzé x CS La Mancha: '2005-09-24' -> ''
+    2005 AS Police de Brazzaville x V.Club Mokanda: '2005-09-24' -> ''
+    2005 Club 57 x JS Bougainvillées: '2005-09-24' -> ''
+    2005 Diables Noirs x Patronage Sainte-Anne: '2005-09-24' -> ''
+    2007 V.Club Mokanda x AS Ponténégrine: '2007-10-31' -> ''
+    2007 Inter Club de Dolisie x Patronage Sainte-Anne: '2007-10-31' -> ''
+    2007 AS Police de Brazzaville x Inter Club de Nkayi: '2007-10-31' -> ''
+    2007 Club 57 x Pigeon Vert: '2007-10-31' -> ''
+    2007 Ajax de Ouenzé x JS Bougainvillées: '2007-10-31' -> ''
+    2007 AS Cheminots de Pointe-Noire x ASDP d'Oyo: '2007-10-31' -> ''
+    2009 Inter Club de Dolisie x AS Police de Brazzaville: '2009-03-11' -> ''
+    2009 JS Bougainvillées x Etoile du Congo de Brazzaville: '2009-03-21' -> ''
+    2009 Inter Club de Dolisie x US Saint-Pierre: '2009-03-21' -> ''
+    2009 Patronage Sainte-Anne x US Saint-Pierre: '2009-09-05' -> ''
+    2009 AC Léopards de Dolisie x V.Club Mokanda: '2009-09-26' -> ''
+    2009 AS Ponténégrine x Etoile du Congo de Brazzaville: '2009-09-26' -> ''
+    2009 AS Cheminots de Pointe-Noire x Inter Club de Brazzaville: '2009-09-26' -> ''
+    2009 AS Cheminots de Pointe-Noire x AS Police de Brazzaville: '2009-09-30' -> ''
+    2009 Diables Noirs x Pigeon Vert: '2009-09-30' -> ''
+    2009 FC Bilombé x Saint Michel de Ouenzé: '2009-09-30' -> ''
+    2009 Etoile du Congo de Brazzaville x Inter Club de Dolisie: '2009-09-30' -> ''
+    2009 CARA x US Saint-Pierre: '2009-09-30' -> ''
+    2009 AC Léopards de Dolisie x Inter Club de Brazzaville: '2009-09-30' -> ''
+    2009 Inter Club de Nkayi x Patronage Sainte-Anne: '2009-09-30' -> ''
+    2009 AS Ponténégrine x JS Bougainvillées: '2009-09-30' -> ''
+    2013 CS La Mancha x AS Cheminots de Pointe-Noire: '2013-11-07' -> '2013-11-08'
+    2013 Nico-Nicoyé x Munisport: '2013-11-07' -> '2013-11-08'
+    2013 Etoile du Congo de Brazzaville x JS Talangaï: '2013-11-07' -> '2013-11-09'
+    2013 AS Ponténégrine x FC Bilombé: '2013-11-07' -> '2013-11-09'
+    2013 Patronage Sainte-Anne x Inter Club de Brazzaville: '2013-11-07' -> '2013-11-10'
+    2013 Tongo FC x Diables Noirs: '2013-11-07' -> '2013-11-10'
+    2013 Saint Michel de Ouenzé x FC Cuvette: '2013-11-10' -> ''
+    2013 Tongo FC x Patronage Sainte-Anne: '2013-11-12' -> '2013-11-13'
+    2013 Inter Club de Brazzaville x Diables Noirs: '2013-11-12' -> ''
+    2014 JS Talangaï x AS Ponténégrine: '' -> '2014-08-03'
+    2014 Etoile du Congo de Brazzaville x Patronage Sainte-Anne: '' -> '2014-08-03'
+    2014 FC Bilombé x Tongo FC: '' -> '2014-08-03'
+    2014 Nico-Nicoyé x V.Club Mokanda: '' -> '2014-08-03'
+    2014 CS La Mancha x Inter Club de Brazzaville: '' -> '2014-08-03'
+    2014 Tongo FC x AS Ponténégrine: '' -> '2014-08-10'
+    2014 Inter Club de Brazzaville x Nico-Nicoyé: '' -> '2014-08-10'
+    2014 Diables Noirs x AS Cheminots de Pointe-Noire: '' -> '2014-08-10'
+    2015 AS Cheminots de Pointe-Noire x Saint Michel de Ouenzé: '' -> '2015-02-15'
+    2016 Nico-Nicoyé x Tongo FC: '2016-07-27' -> ''
+    2016 Jeunes Fauves de Dolisie x FC Kondzo: '2016-07-27' -> ''
+    2016 AS Ponténégrine x V.Club Mokanda: '2016-07-27' -> ''
+    2016 CS La Mancha x FC Kondzo: '2016-08-04' -> ''
+
+-- amostra de rodadas mudadas (até 40) --
+    2001 AS Police de Brazzaville x Pigeon Vert: '5' -> ''
+    2001 Etoile du Congo de Brazzaville x Pigeon Vert: '5' -> ''
+    2001 CS La Mancha x AS Police de Brazzaville: '5' -> ''
+    2001 Etoile du Congo de Brazzaville x CS La Mancha: '5' -> ''
+    2003 Union Sport Mbingui x AS Police de Brazzaville: '1' -> ''
+    2003 AS Police de Brazzaville x Etoile du Congo de Brazzaville: '1' -> ''
+    2003 Union Sport Mbingui x AS Cheminots de Pointe-Noire: '1' -> ''
+    2003 CS La Mancha x Diables Noirs: '1' -> ''
+    2003 JS Bougainvillées x Saint Michel de Ouenzé: '1' -> ''
+    2003 AS Police de Brazzaville x CS La Mancha: '1' -> ''
+    2003 Union Sport Mbingui x Saint Michel de Ouenzé: '1' -> ''
+    2003 CS La Mancha x Saint Michel de Ouenzé: '1' -> ''
+    2007 Saint Michel de Ouenzé x AS Police de Brazzaville: '7' -> ''
+    2007 AS Ponténégrine x Saint Michel de Ouenzé: '7' -> ''
+    2007 Diables Noirs x AS Police de Brazzaville: '7' -> ''
+    2007 AS Ponténégrine x Diables Noirs: '7' -> ''
+    2008 Diables Noirs x Saint Michel de Ouenzé: '3' -> ''
+    2008 FC Bilombé x Etoile du Congo de Brazzaville: '3' -> ''
+    2008 Saint Michel de Ouenzé x Inter Club de Brazzaville: '3' -> ''
+    2008 Diables Noirs x JS Bougainvillées: '3' -> ''
+    2008 AS Ponténégrine x CARA: '3' -> ''
+    2008 Diables Noirs x CARA: '3' -> ''
+    2008 Saint Michel de Ouenzé x FC Bilombé: '3' -> ''
+    2008 CARA x FC Bilombé: '3' -> ''
+    2010 Saint Michel de Ouenzé x AC Léopards de Dolisie: '3' -> ''
+
+-- artilheiros --
+0 -> 16; +[('1979', 'Gaspard Ngouété', '16'), ('1979', 'Joseph Wamba', '16'), ('1980', 'Jacques Ndomba', '12'), ('1982/83', 'Daniel Ebomoua', '21'), ('1983', 'Mandounou Maganga', '14'), ('1984', 'Ange Ngapy', '17'), ('1985', 'Ekiembolé', '19'), ('1986', 'Pongui', '13'), ('1990', 'Bakana', ''), ('1990', 'Dinzebi', ''), ('1991', 'Amouzoud', ''), ('2002', 'Lepaye Wawa', '18'), ('2008', 'Alfred Mfoungang', '7'), ('2009', 'Éric Niemba', '22'), ('2016', 'Rox Thoury Oyoh', '22'), ('2017', 'Bercyl Obassi Ngatsongo', '16')]
+   -[]
+
+-- fases --
+   + ('1991', '1', 'Fase única', 'liga', '', 'pontos_corridos', '')
+   + ('2005', '1', 'Primeira fase', 'grupos', '4', 'pontos_corridos', '')
+   + ('2008', '1', 'Primeira fase', 'grupos', '8', 'pontos_corridos', '')
+   + ('2010', '1', 'Fase final', 'grupos', '2', 'pontos_corridos', '')
+   + ('2011', '1', 'Primeira fase', 'grupos', '2', 'pontos_corridos', '')
+   + ('2011', '2', 'Semifinal', 'mata_mata', '', 'ida_volta', '')
+   + ('2011', '3', 'Final', 'mata_mata', '', 'jogo_unico', '')
+   + ('2012', '1', 'Primeira fase', 'grupos', '2', 'pontos_corridos', '')
+   + ('2012', '2', 'Semifinal', 'mata_mata', '', 'ida_volta', '')
+   + ('2012', '3', 'Final', 'mata_mata', '', 'jogo_unico', '')
+   - ('1991', '1', 'Final', 'mata_mata', '', 'jogo_unico', '')
+   - ('2005', '1', 'Primeira fase', 'liga', '', 'pontos_corridos', '')
+   - ('2008', '1', 'Primeira fase', 'grupos', '4', 'pontos_corridos', '')
+   - ('2010', '1', 'Primeira fase', 'grupos', '2', 'pontos_corridos', '')
+   - ('2011', '1', 'Semifinal', 'mata_mata', '', 'ida_volta', '')
+   - ('2011', '2', 'Final', 'mata_mata', '', 'jogo_unico', '')
+   - ('2012', '1', 'Semifinal', 'mata_mata', '', 'ida_volta', '')
+   - ('2012', '2', 'Final', 'mata_mata', '', 'jogo_unico', '')

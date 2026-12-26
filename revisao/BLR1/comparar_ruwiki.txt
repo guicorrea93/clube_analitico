@@ -1,0 +1,84 @@
+== tabelas (uk x pacote, casadas pelos números J V E D GP GC)
+1992 Shakhtyor Soligorsk: pacote 11º 13 pts | ru 10º 13 pts (Торпедо (Минск))
+1995 linha da ru sem par no pacote: {'pos': 16, 'nome': '« Бобруйск »', 'link': 'Бобруйск (футбольный клуб)', 'j': 15, 'v': 0, 'e': 2, 'd': 13, 'gp': 6, 'gc': 64, 'pts': 2}
+1998 linha da ru sem par no pacote: {'pos': None, 'nome': '«Динамо-93» Минск', 'link': 'Динамо-93', 'j': 15, 'v': 4, 'e': 6, 'd': 5, 'gp': 19, 'gc': 23, 'pts': 18}
+1998 ru 16 linhas x pacote 15
+2013 ru 6 linhas x pacote 12
+2013 ru 6 linhas x pacote 12
+2014 linha da ru sem par no pacote: {'pos': 1, 'nome': 'БАТЭ (Борисов)', 'link': 'БАТЭ (футбольный клуб)', 'j': 32, 'v': 20, 'e': 11, 'd': 1, 'gp': 64, 'gc': 21, 'pts': 71}
+2014 ru 6 linhas x pacote 12
+2014 ru 6 linhas x pacote 12
+2019 Neman Grodno: pacote 10º 36 pts | ru 9º 36 pts (Неман (Гродно))
+2019 Minsk: pacote 9º 36 pts | ru 10º 36 pts (Минск)
+2020 linha da ru sem par no pacote: {'pos': 14, 'nome': 'Слуцк', 'link': 'Слуцк (футбольный клуб)', 'j': 29, 'v': 8, 'e': 3, 'd': 18, 'gp': 31, 'gc': 55, 'pts': 27}
+2020 linha da ru sem par no pacote: {'pos': 16, 'nome': 'Смолевичи', 'link': 'Смолевичи (футбольный клуб)', 'j': 29, 'v': 3, 'e': 5, 'd': 21, 'gp': 27, 'gc': 72, 'pts': 14}
+2022 linha da ru sem par no pacote: {'pos': 1, 'nome': 'Шахтёр (Солигорск)', 'link': 'Шахтёр (футбольный клуб, Солигорск)', 'j': 30, 'v': 20, 'e': 5, 'd': 5, 'gp': 55, 'gc': 17, 'pts': 62}
+2022 linha da ru sem par no pacote: {'pos': 12, 'nome': 'Белшина (Бобруйск)', 'link': 'Белшина (футбольный клуб)', 'j': 30, 'v': 6, 'e': 12, 'd': 12, 'gp': 37, 'gc': 50, 'pts': 27}
+2023 linha da ru sem par no pacote: {'pos': 5, 'nome': 'БАТЭ (Борисов)', 'link': 'БАТЭ (футбольный клуб)', 'j': 28, 'v': 14, 'e': 5, 'd': 9, 'gp': 49, 'gc': 31, 'pts': 47}
+2023 linha da ru sem par no pacote: {'pos': 13, 'nome': 'Шахтёр (Солигорск)', 'link': 'Шахтёр (футбольный клуб, Солигорск)', 'j': 28, 'v': 13, 'e': 5, 'd': 10, 'gp': 49, 'gc': 40, 'pts': 9}
+2026 sem página 'parse'
+resumo {'tabelas': 37, 'diferentes': 11, 'iguais': 26}
+
+== campeões (infobox ru x pacote)
+1992 | pacote: Dinamo Minsk / Dnepr Mogilev | uk: Динамо (Минск) (1-й раз) / Днепр (Могилев) / 3º Динамо (Брест)
+1992/93 | pacote: Dinamo Minsk / Vitebsk | uk: Динамо (Минск) (2-й раз) / КИМ (Витебск) / 3º Беларусь (Минск)
+1993/94 | pacote: Dinamo Minsk / Dinamo-93 Minsk | uk: Динамо (Минск) (3-й раз) / Динамо-93 (Минск) / 3º КИМ (Витебск)
+1994/95 | pacote: Dinamo Minsk / Vitebsk | uk: Динамо (Минск) (4-й раз) / Двина (Витебск) / 3º Динамо-93 (Минск)
+1995 | pacote: Dinamo Minsk / Slavia Mozyr | uk: Динамо (Минск) (5-й раз) / МПКЦ (Мозырь) / 3º Динамо-93 (Минск)
+1996 | pacote: Slavia Mozyr / Dinamo Minsk | uk: МПКЦ (Мозырь) (1-й раз) / Динамо (Минск) / 3º Белшина (Бобруйск)
+1997 | pacote: Dinamo Minsk / Belshina Bobruisk | uk: Динамо (Минск) (6-й раз) / Белшина (Бобруйск) / 3º Локомотив-96 (Витебск)
+1998 | pacote: Dnepr Mogilev / BATE Borisov | uk: Днепр-Трансмаш (Могилёв) (1-й раз) / БАТЭ (Борисов) / 3º Белшина (Бобруйск)
+1999 | pacote: BATE Borisov / Slavia Mozyr | uk: БАТЭ (Борисов) (1-й раз) / Славия (Мозырь) / 3º Гомель
+2000 | pacote: Slavia Mozyr / BATE Borisov | uk: Славия (Мозырь) (2-й раз) / БАТЭ (Борисов) / 3º Динамо (Минск)
+2001 | pacote: Belshina Bobruisk / Dinamo Minsk | uk: Белшина (Бобруйск) (1-й раз) / Динамо (Минск) / 3º БАТЭ (Борисов)
+2002 | pacote: BATE Borisov / Neman Grodno | uk: БАТЭ (Борисов) (2-й раз) / Неман (Гродно) / 3º Шахтёр (Солигорск)
+2003 | pacote: Gomel / BATE Borisov | uk: Гомель (1-й раз) / БАТЭ (Борисов) / 3º Динамо (Минск)
+2004 | pacote: Dinamo Minsk / BATE Borisov | uk: Динамо (Минск) (7-й раз) / БАТЭ (Борисов) / 3º Шахтёр (Солигорск)
+2005 | pacote: Shakhtyor Soligorsk / Dinamo Minsk | uk: Шахтёр (Солигорск) (1-й раз) / Динамо (Минск) / 3º МТЗ-РИПО (Минск)
+2006 | pacote: BATE Borisov / Dinamo Minsk | uk: БАТЭ (Борисов) (3-й раз) / Динамо (Минск) / 3º Шахтёр (Солигорск)
+2007 | pacote: BATE Borisov / Gomel | uk: БАТЭ (Борисов) (4-й раз) / Гомель / 3º Шахтёр (Солигорск)
+2008 | pacote: BATE Borisov / Dinamo Minsk | uk: БАТЭ (Борисов) (5-й раз) / Динамо (Минск) / 3º МТЗ-РИПО (Минск)
+2009 | pacote: BATE Borisov / Dinamo Minsk | uk: БАТЭ (Борисов) (6-й раз) / Динамо (Минск) / 3º Днепр (Могилёв)
+2010 | pacote: BATE Borisov / Shakhtyor Soligorsk | uk: БАТЭ (Борисов) (7-й раз) / Шахтёр (Солигорск) / 3º Минск
+2011 | pacote: BATE Borisov / Shakhtyor Soligorsk | uk: БАТЭ (Борисов) (8-й раз) / Шахтёр (Солигорск) / 3º Гомель
+2012 | pacote: BATE Borisov / Shakhtyor Soligorsk | uk: БАТЭ (Борисов) (9-й раз) / Шахтёр (Солигорск) / 3º Динамо (Минск)
+2013 | pacote: BATE Borisov / Shakhtyor Soligorsk | uk: БАТЭ (Борисов) (10-й раз) / Шахтёр (Солигорск) / 3º Динамо (Минск)
+2014 | pacote: BATE Borisov / Dinamo Minsk | uk: БАТЭ (Борисов) (11-й раз) / Динамо (Минск) / 3º Шахтёр (Солигорск)
+2015 | pacote: BATE Borisov / Dinamo Minsk | uk: БАТЭ (Борисов) (12-й раз) / Динамо (Минск) / 3º Шахтёр (Солигорск)
+2016 | pacote: BATE Borisov / Shakhtyor Soligorsk | uk: БАТЭ (Борисов) (13-й раз) / Шахтёр (Солигорск) / 3º Динамо (Минск)
+2017 | pacote: BATE Borisov / Dinamo Minsk | uk: БАТЭ (Борисов) (14-й раз) / Динамо (Минск) / 3º Шахтёр (Солигорск)
+2018 | pacote: BATE Borisov / Shakhtyor Soligorsk | uk: БАТЭ (Борисов) (15-й раз) / Шахтёр (Солигорск) / 3º Динамо (Минск)
+2019 | pacote: Dynamo Brest / BATE Borisov | uk: Динамо-Брест (1-й раз) / БАТЭ (Борисов) / 3º Шахтёр (Солигорск)
+2020 | pacote: Shakhtyor Soligorsk / BATE Borisov | uk: Шахтёр (Солигорск) (2-й раз) / БАТЭ (Борисов) / 3º Торпедо-БелАЗ (Жодино)
+2021 | pacote: Shakhtyor Soligorsk / BATE Borisov | uk: Шахтёр (Солигорск) (3-й раз) / БАТЭ (Борисов) / 3º Динамо (Минск)
+2022 | pacote:  /  | uk: не определён / не определён / 3º БАТЭ (Борисов)
+2023 | pacote: Dinamo Minsk / Neman Grodno | uk: Динамо (Минск) (8-й раз) / Неман (Гродно) / 3º Торпедо-БелАЗ (Жодино)
+2024 | pacote: Dinamo Minsk / Neman Grodno | uk: Динамо (Минск) (9-й раз) / Неман (Гродно) / 3º Торпедо-БелАЗ (Жодино)
+2025 | pacote: Maxline Vitebsk / Dinamo Minsk | uk: МЛ Витебск (1-й раз) / Динамо (Минск) / 3º Славия-Мозырь
+
+== rebaixados (infobox "Вибули" x pacote)
+
+== mapa uk -> chave (links com mais de uma chave)
+Торпедо (футбольный клуб, Минск) ['Shakhtyor Soligorsk', 'Torpedo Minsk']
+
+== chave -> links da ru (clubes com mais de um artigo na uk)
+Belshina Bobruisk ['Белшина (футбольный клуб)', 'Шинник (футбольный клуб, Бобруйск)']
+Bobruisk ['Бобруйск (футбольный клуб)', 'ФК Бобруйск', 'Фандок (футбольный клуб)']
+Darida Minsk Raion ['Дарида', 'Дарида (футбольный клуб)']
+Dnepr Mogilev ['Днепр (футбольный клуб, Могилёв)', 'Днепр-Могилёв', 'Днепр-Трансмаш']
+Dynamo Brest ['Динамо (футбольный клуб, Брест)', 'Динамо-Брест']
+Gomel ['Гомель (футбольный клуб)', 'Гомсельмаш (футбольный клуб)']
+Lida ['Лида (футбольный клуб)', 'Обувщик (футбольный клуб)', 'Обувщик (футбольный клуб, Лида)']
+Molodechno ['Молодечно (футбольный клуб)', 'Молодечно-2000', 'Молодечно-2018']
+Naftan Novopolotsk ['Нафтан (футбольный клуб)', 'Нафтан-Девон']
+Neman Grodno ['Неман (футбольный клуб, Гродно)', 'Неман-Белкард', 'Химик (футбольный клуб, Гродно)']
+Partizan Minsk ['МТЗ-РИПО', 'Партизан (футбольный клуб, Минск)']
+Rechitsa ['Ведрич (футбольный клуб)', 'Ведрич-97']
+SKA-1938 Minsk ['Звезда-БГУ', 'Звезда-ВА-БДУ', 'Энергетик-БГУ']
+Shakhtyor Soligorsk ['Торпедо (футбольный клуб, Минск)', 'Шахтёр (футбольный клуб, Солигорск)']
+Slavia Mozyr ['МПКЦ', 'Славия (футбольный клуб, Мозырь)', 'Славия-Мозырь']
+Slutsk ['Слуцк (футбольный клуб)', 'Слуцк-2024']
+Torpedo Minsk ['Торпедо (футбольный клуб, Минск)', 'Торпедо-МАЗ', 'Торпедо-СКА']
+Torpedo Mogilev ['Торпедо (футбольный клуб, Могилёв)', 'Торпедо-Кадино']
+Torpedo-BelAZ Zhodino ['Торпедо (футбольный клуб, Жодино)', 'Торпедо-БелАЗ']
+Vitebsk ['Витебск (футбольный клуб)', 'Локомотив-96']

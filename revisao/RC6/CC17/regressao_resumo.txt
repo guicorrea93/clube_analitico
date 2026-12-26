@@ -1,0 +1,49 @@
+RC6/CC17 (25/12/2026): regressão do e0e2d069 (coleta CONCACAF, reconferência de 25/12) nas 20 ligas antigas. Base: pacote
+de a66277554 (igual ao de cfdf9236 nas 20, que é o que o agente 1 recarregou em a52259da). Atual: e0e2d069 (sem mudança local).
+Scripts (cópias de CC14, adaptadas): regressao.py (saída regressao_saida.txt, detalhe regressao_detalhe.txt), varreduras.py,
+conferir_vit.py (os 215 vit_m/vit_v na linha da página), gols_ids.py (gol aponta para jogo com o clube).
+
+Pacote igual ao de a66277554: gua-1, slv-1, can-1. Mudou: os outros 17.
+Campeões e vices: nenhum mudou (edições e situação campeao/vice iguais nas 20). Edições, clubes, artilheiros: iguais.
+Rebaixados 737 -> 737. Jogos: pan-1 +1 (RC5-203), sur-1 -1 (RC5-201); os outros iguais.
+
+Cada mudança e a explicação:
+- mex-1: 1919/20 Tigres (1918) e España de Veracruz com posição vazia (RC5-193; FIM_SEM_NUMEROS; mex20 "ejected"/"withdrew").
+- crc-1 1988/89: ordem 1 Saprissa, 2 Herediano, 3 Alajuelense, 4 Puntarenas, 5 Cartaginés, 6 Limón, 7 Uruguay de Coronado,
+  8 San Carlos, 9 Guanacasteca (novo), 10 Ramonense (sem "posição desconhecida"); num_clubes 8 -> 10; 3º Uruguay -> Alajuelense
+  (RC5-202; cos88 Final Standings e Hexagonal conferidos).
+- hon-1, jam-1, tri-1, hai-1 (4), guy-1, cub-1 (3): "tba" saiu do gols_texto (e 1 linha "tba" do gols.csv em tri-1 2003 e
+  hai-1 2020/21 Clôture): o "[tba]" é cabeçalho dos jogos sem placar de baixo, conferido nas 11 linhas (RC5-195). O recado não
+  cita a cub-1 (3 casos), mas é a mesma regra comum.
+- lca-1 2020 Knights SC x VSADC e sur-1 2019/20 Leo Victor x Inter Moengotapoe, S.N.L. x Notch: saiu "not played" da observação
+  (o "[not played]" é cabeçalho dos jogos de baixo; os três têm placar) (RC5-195; a sur-1 não é citada no recado, mesma regra).
+- pan-1 2007 Apertura: volta o abd de 02/03 Plaza Amador x Atlético Chiriquí (RC5-203); ids 0007-0096 renumerados, gols seguem
+  os jogos certos (gols_ids.py).
+- hai-1: 2003 Ouverture 05/04 AS Capoise x Cavaly (n/p, "ann" na página) e 2025 Spécial 23/05 AS Capoise x Tempête e FICA x
+  Baltimore (n/p) sem "decidido fora de campo"/"a ESPN registra 3-0" (RC5-208); 2020/21 Ouverture replay Arcahaie x Violette:
+  observação reescrita (recado, RC5-161).
+- atg-1 2000/01: Empire 5-2 Bassa (15/02/2001) e Empire 9-1 Lion Hill Spliff voltam ao placar de campo (awd -> sem especial;
+  "award apparently later revoked", antig01 l.233-235 e 247-249); a tabela da página e a do pacote: Empire 22 19 1 2 73-16 58
+  (RC5-208). Gols da edição 297 -> 308. (O recado diz que com os dois 0-3 seria 16-1-4 e 49; seria 17-1-4 e 52. Só o texto.)
+- atg-1 1983/84 Empire e 1994/95 Tryum, lca-1 2016 Ciceron Seagulls e Rovers United, sur-1 23 linhas: posição vazia (RC5-193);
+  todas sem números, rebaixadas, com "posição desconhecida", nenhuma vice. Pódios de sur-1 (9 edições) e atg-1 (2) perdem a
+  linha sem posição no 2º/3º lugar: é o pedido do RC5-193. sur-1 1971 (5 linhas "posição desconhecida" com números): igual.
+- sur-1 1991/92: sai o Robinhood x Santos da Cup Tournament 1992 (suri91 l.36-39); num_clubes 11 -> 10 (RC5-201).
+- sur-1 1955/56: nota "rebaixado: RSSSF suri55 (...)" em Billiton, N.A.K.S. e P.V.V. (RC5-207; suri55 l.179).
+- usa-1 2001 rodada 27: os 4 n/p com 12/09/2001 (RC5-204; usa01 "Round 27 [Sep 12 - cancelled ...]").
+- pur-1 2005: os 2 jogos da rodada 1 com "data provável 23/10/2005 (a página: "[Oct 23; inferred]")" (RC5-205).
+- vin-1 2017: 2 jogos sem data com "jogado até 18/04/2017 (a página: "[before Apr 18; ...]")": regra comum do RC5-185; o
+  "before" vira "até" (CC17-N02).
+- Edições sem campeão com formato "sem campeão (só a nota)": jam-1 1978/79, tri-1 1971, sur-1 1941/42 e 1955, cuw-1 1923/24,
+  1939 e 1946 (RC5-206), sem campeão, sem jogos.
+- wo -> vit_m/vit_v (LCA1-007, VIN1-009, recado item 2): sur-1 43, dom-1 5, cub-1 81, guy-1 11, pur-1 2, lca-1 8, atg-1 56,
+  vin-1 9 = 215 (bate com o recado). conferir_vit.py: todos eram "wo" com os mesmos clubes, nenhum tem gols, nenhum outro campo
+  mudou; os 215 conferidos na linha da página: vencedor certo em todos (204 automáticos; 7 à mão por apelido: Ciudad/Ciudad LH =
+  La Habana, GFC = Georgetown FC, Goldsmitty = Smitty, Niabinghi, ida/volta "drw bt" da lca-1 2000; 3 da sur-1 2001/02 com "X
+  won"). Um tem "[awarded 3-0?]" (cub-1 2002/03 Sancti Spíritus x Provincia LH): o "?" não faz dele W.O.; 26 perderam a nota do
+  colchete (placar provável etc.: CC17-N01, antigo). Classificação: nenhum número mudou em nenhuma das 20 (só as posições acima).
+Varreduras (atual): nenhum clube contra ele mesmo; jogos repetidos e clube 2x no dia iguais à base em todas (varreduras_saida.txt);
+nenhum vice sem campeão; nenhuma data fora da janela nova; nenhum nome quebrado; nenhum ano 0000; nenhum "decidido fora de campo"
+com annulled/revoked na nota. Gols: todos apontam para jogo do clube (gols_ids.py).
+Novos: CC17-N01 (baixa, antigo), CC17-N02 (baixa).
+Recarga: as 17 que mudaram; mex-1, sur-1, atg-1 e lca-1 só depois do esquema aceitar a posição vazia (RC5-193, agente 1).

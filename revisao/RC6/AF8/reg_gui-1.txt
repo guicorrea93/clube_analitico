@@ -1,0 +1,306 @@
+######## gui-1: base 529901ab5 (16/12) x atual; edições 55 / 55; jogos 3271 / 3274
+== por temporada (base -> atual), só o que muda
+  1965: num_clubes: '1' -> ''
+  1966: num_clubes: '1' -> ''
+  1967/68: num_clubes: '1' -> ''
+  1970: num_clubes: '1' -> ''
+  1971: num_clubes: '1' -> ''
+  1972: num_clubes: '1' -> ''
+  1978: num_clubes: '1' -> ''
+  1979: num_clubes: '1' -> ''
+  1980: vice: '' -> 'Gbessia FC'; n_cla: 1 -> 2; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'; num_clubes: '1' -> ''
+  1981: num_clubes: '1' -> ''
+  1982: vice: '' -> 'Kakimbo FC'; n_cla: 1 -> 2; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'; num_clubes: '1' -> ''
+  1983: vice: '' -> 'Horoya AC'; n_cla: 1 -> 2; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só o campeão e o vice)'; num_clubes: '1' -> ''
+  1984: num_clubes: '1' -> ''
+  1985: num_clubes: '1' -> ''
+  1986: num_clubes: '1' -> ''
+  1987: num_clubes: '1' -> ''
+  1987/88: num_clubes: '1' -> ''
+  1989: num_clubes: '1' -> ''
+  1990: num_clubes: '1' -> ''
+  1991: num_clubes: '1' -> ''
+  1993: num_clubes: '1' -> ''
+  1994: num_clubes: '1' -> ''
+  1995: num_clubes: '1' -> ''
+  1996: num_clubes: '1' -> ''
+  1997: num_clubes: '0' -> ''
+  1998: num_clubes: '1' -> '12'
+  1999/00: sem_data: 0 -> 18; dia2: 13 -> 0; num_clubes: '1' -> '14'
+  2001: vice: '' -> 'Satellite FC de Conakry'; n_cla: 1 -> 2; num_clubes: '1' -> '14'
+  2002: vice: '' -> 'AS Kaloum Star'; n_cla: 1 -> 2; sem_data: 0 -> 17; dia2: 8 -> 0; num_clubes: '1' -> '14'
+  2003: sem_data: 20 -> 29; num_clubes: '1' -> '16'
+  2004: num_clubes: '1' -> ''
+  2004/05: rebaixados: '' -> 'ASM Sangarédi,CI Kamsar,Etoile de Guinée,Gangan FC'; n_cla: 6 -> 18; jogos: 50 -> 52; sem_data: 5 -> 16; num_clubes: '6' -> '18'
+  2006: sem_data: 2 -> 3
+  2007: 3o: 'Soumba FC' -> ''; num_clubes: '4' -> '16'
+  2008: rebaixados: '' -> 'AS Kaloum Star,CO Kakandé'; n_cla: 3 -> 5; sem_data: 7 -> 23; dia2: 2 -> 0; num_clubes: '3' -> '14'
+  2009/10: sem_data: 29 -> 40
+  2010/11: sem_data: 0 -> 2
+  2015/16: rebaixados: '' -> 'Flamme Olympique'; jogos: 132 -> 133; gols: 270 -> 272; formato: 'pontos corridos' -> 'pontos corridos + desempate'
+  2017/18: gols: 394 -> 397
+  2018/19: sem_data: 2 -> 0
+  2022/23: dia2: 1 -> 0
+== classificação final: edições com qualquer linha diferente
+  1980: posições []; números []; situação []; saíram []; entraram ['Gbessia FC']
+  1982: posições []; números []; situação []; saíram []; entraram ['Kakimbo FC']
+  1983: posições []; números []; situação []; saíram []; entraram ['Horoya AC']
+  2001: posições []; números []; situação []; saíram []; entraram ['Satellite FC de Conakry']
+  2002: posições []; números []; situação []; saíram []; entraram ['AS Kaloum Star']
+  2004/05: posições []; números []; situação []; saíram []; entraram ['Etoile de Guinée', 'Sifo FC', 'ASM Sangarédi', 'Gangan FC', 'Friguiagbé FC', 'Baraka SSG', 'CI Kamsar', 'Simandou FC', 'CO Kakandé', 'Atlético Coléah', 'UC Kankan', 'Milo FC de Kankan']
+  2006: posições ['Sifo FC 10->11', 'Milo FC de Kankan 11->10', 'ASFAG 14->16', 'Etoile de Guinée 15->14', 'Soumba FC 16->17', 'Baraka SSG 17->15']; números []; situação []; saíram []; entraram []
+  2007: posições ['Soumba FC 3->15', 'Sifo FC 4->16']; números []; situação []; saíram []; entraram []
+  2008: posições []; números []; situação []; saíram []; entraram ['CO Kakandé', 'AS Kaloum Star']
+  2015/16: posições []; números []; situação ["Flamme Olympique ''->'rebaixado'"]; saíram []; entraram []
+== tabelas publicadas: base 25 / atual 25; diferentes 2
+  ('1999/00', 'Fase única', 'A'): base 2 linhas / atual 0
+  ('1999/00', 'Primeira fase', 'A'): base 0 linhas / atual 2
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 48, 'fase_grupo': 41, 'rodada': 11, 'data_sumiu_entre': 37, 'obs': 40, 'placar': 46, 'jogo_novo': 3, 'data_nova': 2, 'data_trocada': 7}
+  -- data_sumiu_SEM_entre (48)
+    1999/00 AS Kaloum Star x Etoile de Guinée r-> rsssf:guinea00:38: '1999-11-28' -> '' | obs ''
+    1999/00 AS Kaloum Star x Makona r-> rsssf:guinea00:37: '1999-11-28' -> '' | obs ''
+    1999/00 ASFAG x AS Kaloum Star r-> rsssf:guinea00:36: '1999-11-28' -> '' | obs ''
+    1999/00 ASM Sangarédi x ASFAG r-> rsssf:guinea00:35: '1999-11-28' -> '' | obs ''
+    1999/00 ASM Sangarédi x Gangan FC r-> rsssf:guinea00:34: '1999-11-28' -> '' | obs ''
+    1999/00 Baraka SSG x Horoya AC r-> rsssf:guinea00:72: '1999-11-28' -> '' | obs ''
+    1999/00 CI Kamsar x Hafia FC r-> rsssf:guinea00:71: '1999-11-28' -> '' | obs ''
+    1999/00 CI Kamsar x Horoya AC r-> rsssf:guinea00:74: '1999-11-28' -> '' | obs ''
+    1999/00 CO Kakandé x Hafia FC r-> rsssf:guinea00:70: '1999-11-28' -> '' | obs ''
+    1999/00 CO Kakandé x Sankaran FC r-> rsssf:guinea00:80: '1999-11-28' -> '' | obs 'decidido fora de campo; awarded 3-0'
+    1999/00 Fello Star x ASM Sangarédi r-> rsssf:guinea00:33: '1999-11-28' -> '' | obs ''
+    1999/00 Hafia FC x Baraka SSG r-> rsssf:guinea00:69: '1999-11-28' -> '' | obs ''
+    1999/00 Horoya AC x CO Kakandé r-> rsssf:guinea00:75: '1999-11-28' -> '' | obs ''
+    1999/00 Horoya AC x Hafia FC r-> rsssf:guinea00:73: '1999-11-28' -> '' | obs ''
+    1999/00 Milo FC de Kankan x CI Kamsar r-> rsssf:guinea00:77: '1999-11-28' -> '' | obs ''
+    1999/00 Milo FC de Kankan x CO Kakandé r-> rsssf:guinea00:76: '1999-11-28' -> '' | obs ''
+    1999/00 Sankaran FC x Hafia FC r-> rsssf:guinea00:79: '1999-11-28' -> '' | obs ''
+    1999/00 Sankaran FC x Milo FC de Kankan r-> rsssf:guinea00:78: '1999-11-28' -> '' | obs ''
+    2002 AS Kaloum Star x Satellite FC de Conakry r-> rsssf:guinea02:63: '2002-04-21' -> '' | obs ''
+    2002 ASFAG x Satellite FC de Conakry r-> rsssf:guinea02:61: '2002-04-21' -> '' | obs ''
+    2002 ASM Sangarédi x Satellite FC de Conakry r-> rsssf:guinea02:56: '2002-04-21' -> '' | obs ''
+    2002 ASM Sangarédi x Satellite FC de Conakry r2-> rsssf:guinea02:60: '2002-04-21' -> '' | obs ''
+    2002 Fello Star x Satellite FC de Conakry r-> rsssf:guinea02:51: '2002-04-21' -> '' | obs ''
+    2002 Gangan FC x Satellite FC de Conakry r-> rsssf:guinea02:57: '2002-04-21' -> '' | obs ''
+    2002 Hafia FC x Satellite FC de Conakry r-> rsssf:guinea02:48: '2002-04-21' -> '' | obs ''
+    2002 Horoya AC x Satellite FC de Conakry r2-> rsssf:guinea02:46: '2002-04-21' -> '' | obs ''
+    2002 Niandan FC x Satellite FC de Conakry r-> rsssf:guinea02:50: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x AS Kaloum Star r-> rsssf:guinea02:64: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x ASM Sangarédi r-> rsssf:guinea02:47: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x ASM Sangarédi r-> rsssf:guinea02:62: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x Fello Star r-> rsssf:guinea02:53: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x Gangan FC r-> rsssf:guinea02:49: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x Hafia FC r-> rsssf:guinea02:52: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x Horoya AC r-> rsssf:guinea02:54: '2002-04-21' -> '' | obs ''
+    2002 Satellite FC de Conakry x Niandan FC r-> rsssf:guinea02:55: '2002-04-21' -> '' | obs ''
+    2008 AS Kaloum Star x Fello Star r12-> rsssf:guinea08:160: '2008-04-22' -> '' | obs 'jogo anulado (2-2); excluído na 1ª rodada ("annulled; Kaloum excluded"; a tabela da rodada 2: "excluded"; a copa também:'
+    2008 AS Kaloum Star x Hafia FC r18->18 rsssf:guinea08:169: '2008-05-11' -> '' | obs 'jogo anulado (2-1); excluído na 1ª rodada ("annulled; Kaloum excluded"; a tabela da rodada 2: "excluded"; a copa também:'
+    2008 ASFAG x Fello Star r10-> rsssf:guinea08:122: '2008-04-16' -> '' | obs ''
+    2008 ASFAG x Hafia FC r10-> rsssf:guinea08:125: '2008-04-16' -> '' | obs ''
+    2008 ASFAG x Horoya AC r12-> rsssf:guinea08:161: '2008-04-22' -> '' | obs ''
+    2008 ASFAG x Horoya AC r18->18 rsssf:guinea08:172: '2008-05-11' -> '' | obs ''
+    2008 Ashanti GB x Satellite FC de Conakry r18->18 rsssf:guinea08:170: '2008-05-11' -> '' | obs ''
+    2008 CI Kamsar x AS Baraka Djoma r18->18 rsssf:guinea08:173: '2008-05-11' -> '' | obs ''
+    2008 CO Kakandé x ASM Sangarédi r18->18 rsssf:guinea08:174: '2008-05-11' -> '' | obs ''
+    2008 Fello Star x Milo FC de Kankan r18->18 rsssf:guinea08:171: '2008-05-11' -> '' | obs ''
+    2008 Hafia FC x Satellite FC de Conakry r12-> rsssf:guinea08:162: '2008-04-22' -> '' | obs ''
+    2010/11 AS Baté Nafadji x Ashanti GB r14->14 rsssf:guinea2011:231: '2011-06-12' -> '' | obs ''
+    2010/11 Hafia FC x Ashanti GB r9->9 rsssf:guinea2011:147: '2011-04-10' -> '' | obs ''
+  -- fase_grupo (41)
+    1999/00 AS Kaloum Star x Etoile de Guinée: Fase única/A -> Primeira fase/A
+    1999/00 AS Kaloum Star x Gangan FC: Fase única/A -> Primeira fase/A
+    1999/00 AS Kaloum Star x Makona: Fase única/A -> Primeira fase/A
+    1999/00 ASFAG x AS Kaloum Star: Fase única/A -> Primeira fase/A
+    1999/00 ASM Sangarédi x ASFAG: Fase única/A -> Primeira fase/A
+    1999/00 ASM Sangarédi x Fello Star: Fase única/A -> Primeira fase/A
+    1999/00 ASM Sangarédi x Gangan FC: Fase única/A -> Primeira fase/A
+    1999/00 Baraka SSG x Horoya AC: Fase única/B -> Primeira fase/B
+    1999/00 CI Kamsar x CO Kakandé: Fase única/B -> Primeira fase/B
+    1999/00 CI Kamsar x Hafia FC: Fase única/B -> Primeira fase/B
+    1999/00 CI Kamsar x Horoya AC: Fase única/B -> Primeira fase/B
+    1999/00 CO Kakandé x CI Kamsar: Fase única/B -> Primeira fase/B
+    1999/00 CO Kakandé x Hafia FC: Fase única/B -> Primeira fase/B
+    1999/00 CO Kakandé x Sankaran FC: Fase única/B -> Primeira fase/B
+    1999/00 Fello Star x ASM Sangarédi: Fase única/A -> Primeira fase/A
+    1999/00 Hafia FC x Baraka SSG: Fase única/B -> Primeira fase/B
+    1999/00 Horoya AC x Baraka SSG: Fase única/B -> Primeira fase/B
+    1999/00 Horoya AC x CO Kakandé: Fase única/B -> Primeira fase/B
+    1999/00 Horoya AC x Hafia FC: Fase única/B -> Primeira fase/B
+    1999/00 Makona x ASFAG: Fase única/A -> Primeira fase/A
+    1999/00 Milo FC de Kankan x CI Kamsar: Fase única/B -> Primeira fase/B
+    1999/00 Milo FC de Kankan x CO Kakandé: Fase única/B -> Primeira fase/B
+    1999/00 Milo FC de Kankan x Sankaran FC: Fase única/B -> Primeira fase/B
+    1999/00 Sankaran FC x Hafia FC: Fase única/B -> Primeira fase/B
+    1999/00 Sankaran FC x Milo FC de Kankan: Fase única/B -> Primeira fase/B
+    2002 ASM Sangarédi x Satellite FC de Conakry: Primeira fase/B -> Primeira fase/A
+    2002 Fello Star x Satellite FC de Conakry: Primeira fase/B -> Primeira fase/A
+    2002 Gangan FC x Satellite FC de Conakry: Primeira fase/B -> Primeira fase/A
+    2002 Hafia FC x Satellite FC de Conakry: Primeira fase/B -> Primeira fase/A
+    2002 Horoya AC x Satellite FC de Conakry: Primeira fase/B -> Primeira fase/A
+    2002 Niandan FC x Satellite FC de Conakry: Primeira fase/B -> Primeira fase/A
+    2002 Satellite FC de Conakry x ASM Sangarédi: Primeira fase/B -> Primeira fase/A
+    2002 Satellite FC de Conakry x Fello Star: Primeira fase/B -> Primeira fase/A
+    2002 Satellite FC de Conakry x Gangan FC: Primeira fase/B -> Primeira fase/A
+    2002 Satellite FC de Conakry x Hafia FC: Primeira fase/B -> Primeira fase/A
+    2002 Satellite FC de Conakry x Horoya AC: Primeira fase/B -> Primeira fase/A
+    2002 Satellite FC de Conakry x Niandan FC: Primeira fase/B -> Primeira fase/A
+    2004/05 ASFAG x Etoile de Guinée: Primeira fase/A -> Primeira fase/B
+    2004/05 CO Kakandé x CI Kamsar: Primeira fase/A -> Primeira fase/B
+    2004/05 Friguiagbé FC x Milo FC de Kankan: Primeira fase/A -> Primeira fase/B
+    2004/05 Horoya AC x UC Kankan: Primeira fase/A -> Primeira fase/B
+  -- rodada (11)
+    2002 2002-04-21 ASM Sangarédi x Satellite FC de Conakry (Fase final): r'2' -> r''
+    2002 2002-04-21 Horoya AC x Satellite FC de Conakry (Primeira fase): r'2' -> r''
+    2002 2002-11-10 Satellite FC de Conakry x AS Kaloum Star (Final): r'2' -> r''
+    2002 2002-11-24 Satellite FC de Conakry x AS Kaloum Star (Final): r'2' -> r''
+    2003  Fello Star x Satellite FC de Conakry (Primeira fase): r'8' -> r''
+    2003  Satellite FC de Conakry x Etoile de Guinée (Primeira fase): r'8' -> r''
+    2008 2008-04-22 AS Kaloum Star x Fello Star (Fase única): r'12' -> r''
+    2008 2008-04-16 ASFAG x Fello Star (Fase única): r'10' -> r''
+    2008 2008-04-16 ASFAG x Hafia FC (Fase única): r'10' -> r''
+    2008 2008-04-22 ASFAG x Horoya AC (Fase única): r'12' -> r''
+    2008 2008-04-22 Hafia FC x Satellite FC de Conakry (Fase única): r'12' -> r''
+  -- data_sumiu_entre (37)
+    2003 AS Kaloum Star x CO Kakandé r3->3 rsssf:guinea03:27: '2003-03-29' -> '' | obs 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 AS Kaloum Star x Gangan FC r1->1 rsssf:guinea03:18: '2003-03-15' -> '' | obs 'vitória do AS Kaloum Star sem placar conhecido (a página diz só quem venceu); data entre 15/03/2003 e 16/03/2003 (a pági'
+    2003 ASFAG x Simandou FC r3->3 rsssf:guinea03:25: '2003-03-29' -> '' | obs 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Baraka SSG x Fello Star r3->3 rsssf:guinea03:31: '2003-03-29' -> '' | obs 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Baraka SSG x Horoya AC r1->1 rsssf:guinea03:20: '2003-03-15' -> '' | obs 'data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)'
+    2003 Etoile de Guinée x UC Kankan r3->3 rsssf:guinea03:32: '2003-03-29' -> '' | obs 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Gangan FC x Sifo FC r3->3 rsssf:guinea03:26: '2003-03-29' -> '' | obs 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Satellite FC de Conakry x Friguiagbé FC r3->3 rsssf:guinea03:30: '2003-03-29' -> '' | obs 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Satellite FC de Conakry x UC Kankan r1->1 rsssf:guinea03:21: '2003-03-15' -> '' | obs 'data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)'
+    2004/05 AS Kaloum Star x Simandou FC r3->3 rsssf:guinea05:50: '2005-01-20' -> '' | obs 'data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)'
+    2004/05 ASM Sangarédi x Gangan FC r2->2 rsssf:guinea05:38: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Baraka SSG x Gangan FC r3->3 rsssf:guinea05:49: '2005-01-20' -> '' | obs 'data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)'
+    2004/05 Friguiagbé FC x Etoile de Guinée r2->2 rsssf:guinea05:43: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Hafia FC x Atlético Coléah r2->2 rsssf:guinea05:35: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Milo FC de Kankan x ASFAG r2->2 rsssf:guinea05:41: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Satellite FC de Conakry x Horoya AC r2->2 rsssf:guinea05:44: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Satellite FC de Conakry x Milo FC de Kankan r3->3 rsssf:guinea05:52: '2005-01-20' -> '' | obs 'vitória do Milo FC de Kankan sem placar conhecido (a página diz só quem venceu); data entre 20/01/2005 e 22/01/2005 (a p'
+    2004/05 Sifo FC x AS Kaloum Star r2->2 rsssf:guinea05:37: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Simandou FC x Baraka SSG r2->2 rsssf:guinea05:36: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 UC Kankan x CO Kakandé r2->2 rsssf:guinea05:42: '2005-01-14' -> '' | obs 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2006 Gangan FC x ASM Sangarédi r18->18 rsssf:guinea06:331: '2006-07-29' -> '' | obs 'no ball to play!!!; data entre 29/07/2006 e 30/07/2006 (a página dá só o intervalo)'
+    2008 AS Baraka Djoma x ASM Sangarédi r4->4 rsssf:guinea08:75: '2008-03-15' -> '' | obs 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 Fello Star x Ashanti GB r4->4 rsssf:guinea08:78: '2008-03-15' -> '' | obs 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 Hafia FC x CI Kamsar r4->4 rsssf:guinea08:77: '2008-03-15' -> '' | obs 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 Horoya AC x Milo FC de Kankan r4->4 rsssf:guinea08:79: '2008-03-15' -> '' | obs 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 UC Kankan x CO Kakandé r4->4 rsssf:guinea08:76: '2008-03-15' -> '' | obs 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2009/10 AS Baraka Djoma x AS Baté Nafadji r4->4 rsssf:guinea2010:98: '2010-01-09' -> '' | obs 'data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)'
+    2009/10 AS Baraka Djoma x Satellite FC de Conakry r8->8 rsssf:guinea2010:155: '2010-02-05' -> '' | obs 'data entre 05/02/2010 e 07/02/2010 (a página dá só o intervalo)'
+    2009/10 AS Baté Nafadji x Hafia FC r2->2 rsssf:guinea2010:66: '2009-12-25' -> '' | obs 'data entre 25/12/2009 e 26/12/2009 (a página dá só o intervalo)'
+    2009/10 AS Kaloum Star x Ashanti GB r4->4 rsssf:guinea2010:99: '2010-01-09' -> '' | obs 'data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)'
+    2009/10 ASFAG x AS Kaloum Star r8->8 rsssf:guinea2010:154: '2010-02-05' -> '' | obs 'data entre 05/02/2010 e 07/02/2010 (a página dá só o intervalo)'
+    2009/10 ASFAG x CI Kamsar r3->3 rsssf:guinea2010:83: '2010-01-02' -> '' | obs 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2009/10 Ashanti GB x ASFAG r2->2 rsssf:guinea2010:65: '2009-12-25' -> '' | obs 'data entre 25/12/2009 e 26/12/2009 (a página dá só o intervalo)'
+    2009/10 Ashanti GB x Fello Star r3->3 rsssf:guinea2010:79: '2010-01-02' -> '' | obs 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2009/10 Hafia FC x Etoile de Guinée r3->3 rsssf:guinea2010:81: '2010-01-02' -> '' | obs 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2009/10 Horoya AC x Satellite FC de Conakry r4->4 rsssf:guinea2010:100: '2010-01-09' -> '' | obs 'data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)'
+    2009/10 Satellite FC de Conakry x AS Baté Nafadji r3->3 rsssf:guinea2010:78: '2010-01-02' -> '' | obs 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+  -- obs (40)
+    2003 AS Kaloum Star x CO Kakandé: '' -> 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 AS Kaloum Star x Gangan FC: 'vitória do AS Kaloum Star sem placar conhecido (a página diz só quem venceu)' -> 'vitória do AS Kaloum Star sem placar conhecido (a página diz só quem venceu); data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)'
+    2003 ASFAG x Simandou FC: '' -> 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Baraka SSG x Fello Star: '' -> 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Baraka SSG x Horoya AC: '' -> 'data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)'
+    2003 Etoile de Guinée x UC Kankan: '' -> 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Gangan FC x Sifo FC: '' -> 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Satellite FC de Conakry x Friguiagbé FC: '' -> 'data entre 29/03/2003 e 30/03/2003 (a página dá só o intervalo)'
+    2003 Satellite FC de Conakry x UC Kankan: '' -> 'data entre 15/03/2003 e 16/03/2003 (a página dá só o intervalo)'
+    2004/05 AS Kaloum Star x Simandou FC: '' -> 'data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)'
+    2004/05 ASM Sangarédi x Gangan FC: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Baraka SSG x Gangan FC: '' -> 'data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)'
+    2004/05 Friguiagbé FC x Etoile de Guinée: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Hafia FC x Atlético Coléah: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Milo FC de Kankan x ASFAG: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Satellite FC de Conakry x Horoya AC: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Satellite FC de Conakry x Milo FC de Kankan: 'vitória do Milo FC de Kankan sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Milo FC de Kankan sem placar conhecido (a página diz só quem venceu); data entre 20/01/2005 e 22/01/2005 (a página dá só o intervalo)'
+    2004/05 Sifo FC x AS Kaloum Star: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 Simandou FC x Baraka SSG: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2004/05 UC Kankan x CO Kakandé: '' -> 'data entre 14/01/2005 e 15/01/2005 (a página dá só o intervalo)'
+    2006 Gangan FC x ASM Sangarédi: 'no ball to play!!!' -> 'no ball to play!!!; data entre 29/07/2006 e 30/07/2006 (a página dá só o intervalo)'
+    2008 AS Baraka Djoma x ASM Sangarédi: '' -> 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 Fello Star x Ashanti GB: '' -> 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 Hafia FC x CI Kamsar: '' -> 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 Horoya AC x Milo FC de Kankan: '' -> 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2008 UC Kankan x CO Kakandé: '' -> 'data entre 15/03/2008 e 16/03/2008 (a página dá só o intervalo)'
+    2009/10 AS Baraka Djoma x AS Baté Nafadji: '' -> 'data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)'
+    2009/10 AS Baraka Djoma x Satellite FC de Conakry: '' -> 'data entre 05/02/2010 e 07/02/2010 (a página dá só o intervalo)'
+    2009/10 AS Baté Nafadji x Hafia FC: '' -> 'data entre 25/12/2009 e 26/12/2009 (a página dá só o intervalo)'
+    2009/10 AS Kaloum Star x Ashanti GB: '' -> 'data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)'
+    2009/10 ASFAG x AS Kaloum Star: '' -> 'data entre 05/02/2010 e 07/02/2010 (a página dá só o intervalo)'
+    2009/10 ASFAG x CI Kamsar: '' -> 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2009/10 Ashanti GB x ASFAG: '' -> 'data entre 25/12/2009 e 26/12/2009 (a página dá só o intervalo)'
+    2009/10 Ashanti GB x Fello Star: '' -> 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2009/10 Hafia FC x Etoile de Guinée: '' -> 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2009/10 Horoya AC x Satellite FC de Conakry: '' -> 'data entre 09/01/2010 e 10/01/2010 (a página dá só o intervalo)'
+    2009/10 Satellite FC de Conakry x AS Baté Nafadji: '' -> 'data entre 02/01/2010 e 03/01/2010 (a página dá só o intervalo)'
+    2017/18 Hafia FC x Fello Star: 'placar em campo 3-2; possibly later awarded 2-0' -> 'possibly later awarded 2-0 (a página não confirma; a tabela conta o 3-2 do campo)'
+    2018/19 ASFAG x Satellite FC de Conakry: '' -> 'data do Soccerway (a página: "[dates?]")'
+    2018/19 Eléphant Coléah x AS Kaloum Star: '' -> 'data do Soccerway (a página: "[dates?]")'
+  -- placar (46)
+    2003  AS Kaloum Star x Gangan FC: - 'wo' -> - 'vit_m'
+    2004/05 2005-11-18 AS Kaloum Star x ASFAG: - 'wo' -> - 'vit_m'
+    2004/05  Satellite FC de Conakry x Milo FC de Kankan: - 'wo' -> - 'vit_v'
+    2006 2006-07-03 AS Kaloum Star x Gangan FC: - 'wo' -> - 'vit_m'
+    2006 2006-05-07 Ashanti GB x AS Kaloum Star: - 'wo' -> - 'vit_v'
+    2006 2006-04-23 Ashanti GB x ASM Sangarédi: - 'wo' -> - 'vit_m'
+    2006 2006-05-07 Baraka SSG x Gangan FC: - 'wo' -> - 'vit_v'
+    2006 2006-05-07 CI Kamsar x Soumba FC: - 'wo' -> - 'vit_v'
+    2006 2006-05-07 CO Kakandé x ASM Sangarédi: - 'wo' -> - 'vit_m'
+    2006 2006-05-07 Etoile de Guinée x Horoya AC: - 'wo' -> - 'vit_v'
+    2006 2006-05-07 Friguiagbé FC x Hafia FC: - 'wo' -> - 'vit_v'
+    2006 2006-04-23 Horoya AC x AS Kaloum Star: - 'wo' -> - 'vit_v'
+    2006 2006-05-11 Sifo FC x Soumba FC: - 'wo' -> - 'vit_m'
+    2006 2006-05-07 Simandou FC x UC Kankan: - 'wo' -> - 'vit_v'
+    2007 2007-02-04 Fello Star x Atlético Coléah: - 'wo' -> - 'vit_m'
+    2008 2008-07-06 Fello Star x CO Kakandé: - 'wo' -> - 'vit_m'
+    2009/10  AS Baté Nafadji x Ashanti GB: - 'wo' -> - 'vit_m'
+    2009/10  AS Kaloum Star x ASFAG: - 'wo' -> - 'vit_v'
+    2009/10  ASFAG x Ashanti GB: - 'wo' -> - 'vit_v'
+    2009/10  ASFAG x Horoya AC: - 'wo' -> - 'vit_m'
+    2009/10  ASM Sangarédi x ASFAG: - 'wo' -> - 'vit_m'
+    2009/10  ASM Sangarédi x Ashanti GB: - 'wo' -> - 'vit_v'
+    2009/10 2010-03-28 ASM Sangarédi x Atlético Coléah: - 'wo' -> - 'vit_m'
+    2009/10  ASM Sangarédi x Etoile de Guinée: - 'wo' -> - 'vit_m'
+    2009/10 2010-08-02 ASM Sangarédi x Horoya AC: - 'wo' -> - 'vit_m'
+    2009/10  Ashanti GB x AS Baté Nafadji: - 'wo' -> - 'vit_m'
+    2009/10 2010-06-16 Ashanti GB x CI Kamsar: - 'wo' -> - 'vit_v'
+    2009/10  Atlético Coléah x ASM Sangarédi: - 'wo' -> - 'vit_m'
+    2009/10  Atlético Coléah x Hafia FC: - 'wo' -> - 'vit_v'
+    2009/10  CI Kamsar x Etoile de Guinée: - 'wo' -> - 'vit_m'
+    2009/10  CI Kamsar x Satellite FC de Conakry: - 'wo' -> - 'vit_m'
+    2009/10  Etoile de Guinée x CI Kamsar: - 'wo' -> - 'vit_m'
+    2009/10  Etoile de Guinée x Fello Star: - 'wo' -> - 'vit_m'
+    2009/10 2010-03-18 Fello Star x AS Kaloum Star: - 'wo' -> - 'vit_m'
+    2009/10 2010-07-11 Hafia FC x Ashanti GB: - 'wo' -> - 'vit_m'
+    2009/10  Hafia FC x Satellite FC de Conakry: - 'wo' -> - 'vit_m'
+    2009/10  Satellite FC de Conakry x AS Kaloum Star: - 'wo' -> - 'vit_m'
+    2009/10 2010-03-24 Satellite FC de Conakry x CI Kamsar: - 'wo' -> - 'vit_v'
+    2011/12 2012-04-14 AS Kaloum Star x Hafia FC: - 'wo' -> - 'vit_m'
+    2011/12 2012-05-03 AS Kaloum Star x Santoba FC: - 'wo' -> - 'vit_m'
+    2011/12  Ashanti GB x Satellite FC de Conakry: - 'wo' -> - 'vit_v'
+    2011/12  Atlético Coléah x AS Baté Nafadji: - 'wo' -> - 'vit_m'
+    2011/12  Santoba FC x ASFAG: - 'wo' -> - 'vit_v'
+    2011/12 2012-05-16 Santoba FC x Fello Star: - 'wo' -> - 'vit_v'
+    2011/12 2012-04-07 Satellite FC de Conakry x Atlético Coléah: - 'wo' -> - 'vit_v'
+    2017/18 2017-12-03 Hafia FC x Fello Star: 2-0 'awd' -> 3-2 ''
+  -- jogo_novo (3)
+    2004/05 2005-11-10 AS Kaloum Star - Hafia FC (vit_v) rsssf:guinea05:316
+    2004/05 2005-11-10 Horoya AC - Fello Star (vit_v) rsssf:guinea05:315
+    2015/16 2016-08-03 Ashanti GB 2-0 Flamme Olympique () rsssf:guinea2016:311
+  -- data_nova (2)
+    2018/19 ASFAG x Satellite FC de Conakry r20->20 rsssf:guinea2019:305: '' -> '2019-05-02' | obs 'data do Soccerway (a página: "[dates?]")'
+    2018/19 Eléphant Coléah x AS Kaloum Star r20->20 rsssf:guinea2019:304: '' -> '2019-05-02' | obs 'data do Soccerway (a página: "[dates?]")'
+  -- data_trocada (7)
+    2022/23 Ashanti GB x ASM Sangarédi r22->22 rsssf:guinea2023:340: '2023-04-28' -> '2023-05-28' | obs ''
+    2022/23 FC Renaissance de Conakry x AS Kaloum Star r22->22 rsssf:guinea2023:333: '2023-04-26' -> '2023-05-26' | obs ''
+    2022/23 Flamme Olympique x FC Séquence r22->22 rsssf:guinea2023:335: '2023-04-27' -> '2023-05-27' | obs ''
+    2022/23 Hafia FC x CI Kamsar r22->22 rsssf:guinea2023:339: '2023-04-28' -> '2023-05-28' | obs ''
+    2022/23 Horoya AC x Académie SOAR r22->22 rsssf:guinea2023:341: '2023-04-28' -> '2023-05-28' | obs ''
+    2022/23 Milo FC de Kankan x Fello Star r22->22 rsssf:guinea2023:337: '2023-04-27' -> '2023-05-27' | obs ''
+    2022/23 Satellite FC de Conakry x Wakriya AC r22->22 rsssf:guinea2023:336: '2023-04-27' -> '2023-05-27' | obs ''
+== D-228 no atual: 37 com 'data entre' (37 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 34 / atual 10
+== banco: 3271 jogos; (jogo, data) iguais à base 3271, iguais ao atual 3177; campeões do banco = do atual em 54/54

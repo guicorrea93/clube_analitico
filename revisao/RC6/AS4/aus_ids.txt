@@ -1,0 +1,94 @@
+== AUS1-003 finais
+1997/98 9 jogos da fase final; Final: 1998-05-16  Final South Melbourne 2-1 Carlton de Melbourne [] 
+   premier: []
+1998/99 9 jogos da fase final; Final: 1999-05-30  Final South Melbourne 3-2 Sydney United [] 
+   premier: ['Premier): Sydney United']
+2000/01 9 jogos da fase final; Final: 2001-06-03  Final Wollongong Wolves 2-1 South Melbourne [] 
+   premier: ['Premier): South Melbourne']
+== AUS1-004 datas
+sem data por temporada: {'1990/91': 1, '1991/92': 1, '1992/93': 1, '1994/95': 129, '1999/00': 4, '2000/01': 29}
+gols_texto com data (dd Mon yy) 1996/97 e 1997/98: 0
+1983 St George x APIA: 1983-09-30  Liga St George 2-1 APIA Leichhardt [] corrigido: o ogol não tem a data; a do ozfootball (rodada 20, 30/09/1983)
+1984 fase final sem data: 0 ; 1987 Liga sem data: 0
+1985 fase final sem data: 0 ; 1987 Liga sem data: 0
+1992/93 fase final sem data: 1 ; 1987 Liga sem data: 1
+1987 fase final sem data: 0 ; 1987 Liga sem data: 0
+== AUS1-008 saídas (trecho da observação da edição)
+1978 Western Suburbs -> ia en, National Soccer League); os jogos dela não entram; o Western Suburbs se juntou ao APIA Leichhardt depois da temporada (ozfootball: "Western Suburbs amalgamated with APIA Lei
+1986 11 clubes -> 4 18-43 nos jogos...): ficam de fora (D-124); a liga cortou 11 clubes para 1987 (Wikipédia en, National Soccer League: "the league dumped 11 teams"; ozfootball): Hakoah Sydney City
+1994/95 excluídos -> , Brunswick Zebras (Melbourne SC) e Heidelberg United foram excluídos da liga depois da temporada (Wikipédia en 1995-96: "Parramatta Eagles, Melbourne SC and Heidelberg United were
+1996/97 Collingwood -> o Collingwood Warriors desistiu depois da temporada (RSSSF aus97: "Collingwood Warriors withdrew after the season"); melho
+1998/99 West Adelaide -> zfootball (o par tinha o mesmo mandante nos dois turnos); o West Adelaide desistiu depois da temporada (RSSSF aus99: "West Adelaide Sharks withdrew after the season"); melhor campa
+1999/00 Newcastle Breakers -> ntervalo na observação (sem o dia no ozfootball; D-228); os Newcastle Breakers foram desfeitos: a Soccer Australia cassou a licença (Wikipédia en Newcastle Jets); o Newcastle Unite
+2000/01 Canberra -> smo mandante nos dois turnos); saíram depois da temporada o Canberra Cosmos (excluído; RSSSF aus01) e o Eastern Pride (rebaixado e desfeito; Wikipédia en Falcons 2000 SC); o Carlto
+2002/03 Adelaide City -> mpionship Playoff") e os 2 primeiros dele, a Grand Final; o Adelaide City saiu da liga depois da temporada (Wikipédia en Adelaide City FC); melhor campanha da fase regular (Premier
+2006/07 New Zealand Knights -> a de casa da covid e quando a data local não é a do jogo; o New Zealand Knights perdeu a licença depois da temporada (Wikipédia en New Zealand Knights FC); Sydney FC: -3 ponto(s) n
+2010/11 Fury -> al não é a do jogo (154 jogos com hora); o North Queensland Fury foi tirado da liga em 01/03/2011, depois da temporada (Wikipédia en)
+2011/12 Gold Coast -> quando a data local não é a do jogo (132 jogos com hora); o Gold Coast United perdeu a licença em 29/02/2012 ("FFA revoked Palmer's Gold Coast United A-League licence"; Wikipédia e
+2024/25 Western United -> quando a data local não é a do jogo (168 jogos com hora); o Western United de Melbourne não jogou a 2025/26 (transfermarkt: "Western United FC (- 2026)"); melhor campanha da fase r
+== AUS1-009 Carlton 2000/01: [('16', '30', '0', '0', '30', '0', '90', '0', 'fora da tabela publicada: desistiu depois da rodada 8 e todos os jogos foram dados 3-0 aos adversári')]
+== AUS1-010 ajustes
+1992/93 Preston Lions -4 | -4 ponto(s): 4 pontos tirados por punição disciplinar (briga de torcida; Wikipédia en: "Preston Makedonia deducted 4 points for crowd disturbances"; ozfootball); rebaixado (RSSSF aushist e ozfootball)
+2000/01 Eastern Pride -20 | -20 ponto(s): perdeu todos os pontos por quebra de regulamento (RSSSF aus01: "stripped of all their points following a breach of regulations")
+2006/07 Sydney FC -3 | eliminado na semifinal menor; -3 ponto(s): 3 pontos tirados por estourar o teto salarial (Wikipédia en: "penalised three competition points following round 18 due to salary cap breaches")
+   2000/01 "também saiu": False
+    1992/93 [' Preston Lions: -4 ponto(s) na tabela (RSSSF']
+    2000/01 [' Eastern Pride: -20 ponto(s) na tabela (RSSSF']
+    2006/07 [' Sydney FC: -3 ponto(s) na tabela (RSSSF']
+== AUS1-011 datas
+2010/11 2010-08-08 15:00 Liga Gold Coast United 0-0 Brisbane Roar [] data do ogol, que o transfermarkt confirma (a RSSSF dá 07/08/2010)
+2013/14 2014-01-18 19:30 Liga Wellington Phoenix 5-0 Melbourne Victory [] data do ogol, que o transfermarkt confirma (a RSSSF dá 19/01/2014); 2014-04-12 16:30 Liga Wellington Phoenix 1-4 Melbourne Victory [] 
+2021/22 2022-02-08 20:05 Liga Newcastle Jets 2-4 Melbourne City [] data do ogol, que o transfermarkt confirma (a RSSSF dá 09/02/2022)
+2021/22 2022-03-05 15:05 Liga Western United de Melbourne 2-1 Newcastle Jets [] data do ogol, que o transfermarkt confirma (a RSSSF dá 04/03/2022)
+2023/24 2023-10-20 19:15 Liga Adelaide United 3-0 Central Coast Mariners [] data do ogol, que o transfermarkt confirma (a RSSSF dá 21/10/2023); 2024-02-03 19:15 Liga Adelaide United 0-4 Central Coast Mariners [] 
+2023/24 2023-10-22 15:00 Liga Western Sydney Wanderers 0-0 Wellington Phoenix [] data do ogol, que o transfermarkt confirma (a RSSSF dá 21/10/2023)
+2023/24 2023-10-22 16:45 Liga Perth Glory 2-2 Newcastle Jets [] data do ogol, que o transfermarkt confirma (a RSSSF dá 21/10/2023); 2024-03-09 18:45 Liga Perth Glory 2-2 Newcastle Jets [] 
+2021/22 2022-01-09  Liga Melbourne City 3-3 Western Sydney Wanderers [] corrigido: o ogol dá 22/12/2021 (data marcada antes do adiamento); a RSSSF e o transfermarkt dão 09/01/2022
+2018/19 2018-12-16 18:35 Liga Adelaide United 0-2 Melbourne City [] ; 2019-05-05  Eliminatória Adelaide United 1-0 Melbourne City [] corrigido: a RSSSF dá 04/05/2019; o ogol e a Wikipédia en dão 05/05/2019; com prorrogação
+== AUS1-012 awd
+1979 1979-03-19  Liga South Melbourne 0-3 Sydney Olympic [awd] jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979); decidido fora de
+1979 1979-03-26  Liga Heidelberg United 3-0 South Melbourne [awd] jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979); decidido fora de
+1979 1979-03-11  Liga Newcastle KB United 3-0 South Melbourne [awd] jogo dado ao adversário: o South Melbourne usou um jogador sem condição (Tony Turner; ozfootball 1979); decidido fora de
+1987 1987-04-05  Liga Heidelberg United 0-3 Footscray JUST [awd] jogo dado ao Footscray JUST: o Heidelberg usou um jogador sem registro (Scott Fraser; ozfootball 1987; a matriz da Wikip
+== AUS1-013 hora
+(desde 2009/10, tem hora): {(False, False): 1808, (True, True): 2376, (True, False): 203}
+2016-10-07 18:50 Liga Brisbane Roar 1-1 Melbourne Victory [] 
+horas mais comuns 2009/10+: [('19', 1116), ('17', 584), ('18', 252), ('16', 208), ('15', 99), ('20', 92), ('14', 21), ('22', 2)]
+horas de Perth em casa: [('18', 71), ('19', 49), ('16', 30), ('17', 20)]
+horas de Wellington em casa: [('19', 88), ('17', 52), ('16', 24), ('18', 8)]
+== AUS1-014 1979: 2 [('Marconi Stallions', '15', '6', '40', '4', '+4 ponto(s): bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979; ozf'), ('Heidelberg United', '14', '7', '36', '1', '+1 ponto(s): bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979; ozf'), ('Hakoah Sydney City East', '15', '3', '34', '1', '+1 ponto(s): bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979; ozf'), ('Brisbane City', '14', '5', '34', '1', '+1 ponto(s): bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979; ozf')]
+    ['2 pontos por vitória e 1 por empate, e 1 ponto de bônus por vitória por 4 gols ou mais (ozfootball e Wikipédia en', ' o bônus está no ajuste de pontos)', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979', ' bônus de 1 ponto por vitória por 4 gols ou mais (regra de 1979']
+== AUS1-015 premier
+1984 ['Premier): Hakoah Sydney City East (conferência norte) e South Melbourne (conferência sul)']
+1985 ['Premier): Hakoah Sydney City East (conferência norte) e South Melbourne (conferência sul)']
+1986 ['Premier): Sydney United (conferência norte) e Brunswick Zebras (conferência sul)']
+1989/90 ['Premier): Marconi Stallions']
+1990/91 ['Premier): Melbourne Knights']
+1998/99 ['Premier): Sydney United']
+2000/01 ['Premier): South Melbourne']
+== AUS1-016
+1978 pontos corridos, 14 clubes | ['houve uma fase final depois da tabela (vencedor: Eastern Suburbs), que não valia o título (Wikipédia en, National Soccer League)']
+1979 pontos corridos, 14 clubes | [' houve uma fase final com Grand Final em ida e volta (vencedor: Sydney City), que não valia o título (Wikipédia en)']
+1980 pontos corridos, 14 clubes | ['houve uma fase final depois da tabela (vencedor: Heidelberg United), que não valia o título (Wikipédia en)']
+1982 pontos corridos, 16 clubes | ['houve uma fase final depois da tabela (vencedor: St George), que não valia o título (Wikipédia en)']
+1987 pontos corridos, 13 clubes (jogos incompletos) | [' a Grand Final pós-temporada (St George 4-0 APIA Leichhardt) não valia o título (ozfootball) e não entra']
+== AUS1-017 1983: [('APIA Leichhardt', '43', '36'), ('West Adelaide', '25', '37')]
+== AUS1-019/020 notas
+1977 notas AUS1-019 nos jogos: 0 | edição: [' o ozfootball dá um dia antes em 158 dos 182 jogos, e sem 3ª fonte elas ficam (AUS1-019)']
+1979 notas AUS1-019 nos jogos: 0 | edição: [' o ozfootball dá um dia antes nas rodadas 1 a 6 (16 jogos), e sem 3ª fonte elas ficam (AUS1-019)']
+1981 notas AUS1-019 nos jogos: 2 | edição: ['Marconi Stallions x Newcastle KB United (1981-06-17): divergência: o ozfootball dá 17/05/1981']
+1982 notas AUS1-019 nos jogos: 1 | edição: [' Canberra City x Wollongong Wolves (1982-03-23): divergência: o ozfootball dá 28/03/1982']
+1984 1984-10-10  Eliminatória Heidelberg United 1-2 Melbourne Knights [] data do ozfootball (a RSSSF não tem); divergência: o ozfootball dá o outro mando (Melbourne Knights 2-1 Heidelberg Unite; 1984-10-17  Preliminar da Grand Final Heidelberg United 3-1 Melbourne Knights [] data do ozfootball (a RSSSF não tem)
+1985 1985-08-21  Eliminatória Preston Lions 2-1 Melbourne Knights [] data do ozfootball (a RSSSF não tem); divergência: o ozfootball dá o outro mando (Melbourne Knights 1-2 Preston Lions, 1
+1989 1989-07-30  Semifinal menor Sydney Olympic 3-2 Melbourne Knights [] divergência: o ozfootball dá o outro mando (Melbourne Knights 2-3 Sydney Olympic, 1989-07-30); fica o da RSSSF, sem 3ª f
+1992/93 1993-04-25  Semifinal de classificação West Adelaide 1-0 Adelaide City [] data do ozfootball (a RSSSF não tem); divergência: o ozfootball dá o outro mando (Adelaide City 0-1 West Adelaide, 1993-
+1992/93 1993-04-28  Semifinal de classificação Adelaide City 2-1 West Adelaide [] data do ozfootball (a RSSSF não tem); divergência: o ozfootball dá o outro mando (West Adelaide 1-2 Adelaide City, 1993-
+== AUS1-021 a 024 clubes: ['Brisbane Lions', 'Brisbane Roar', 'Newcastle Breakers', 'Newcastle Jets', 'Football Kingz', 'New Zealand Knights', 'Eastern Pride']
+   Eastern Pride nomes_fonte: rsssf:Morwell Falcons:1992-1995|rsssf:Gippsland Falcons:1996-1999|rsssf:Eastern Pride:2000
+== AUS1-025 1984: [' o Newcastle KB United jogou as 7 primeiras rodadas e o Adamstown Rosebud assumiu o time, que seguiu como Newcastle Rosebud United (ozfootball, tabela de 1984', ' Wikipédia en Newcastle KB United)']
+== AUS1-029: 2022-02-23 17:25 Liga Western United de Melbourne 3-0 Sydney FC [awd] o ogol dá 1-0 (placar de campo); confirmado: Sydney FC com menos de 3 sub-23 no banco (APL; sydneyfc.com, "Sydney FC acc || 2022-02-26 19:45 Liga Sydney FC 0-3 Melbourne City [awd] o ogol dá 1-2 (placar de campo); confirmado: Sydney FC com menos de 3 sub-23 no banco (APL; sydneyfc.com, "Sydney FC acc
+== AUS1-031 mando repetido (mesmo mandante 2x no par, fase Liga, 1998/99, 2000/01, 2001/02)
+1998/99 0 []
+2000/01 0 []
+2001/02 0 []
+1999/00 5 [('Perth Glory', 'Brisbane Strikers'), ('South Melbourne', 'Melbourne Knights'), ('Wollongong Wolves', 'Northern Spirit'), ('Canberra Cosmos', 'Eastern Pride'), ('Parramatta Power', 'Football Kingz')]

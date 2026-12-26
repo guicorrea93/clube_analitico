@@ -211,3 +211,31 @@ RC5-209,OC7-N01,nzl-copa,media,coleta-oceania
 RC5-210,OC7-N02,nzl-copa,baixa,coleta-oceania
 RC5-211,OC7-N03,nzl-copa,media,coleta-oceania
 RC5-212,OC7-N04,van-2,baixa,coleta-oceania
+RC5-213,AS5-N01,irn-1,baixa,coleta-asia
+RC5-214,T8-N01,hai-1; arg-2; usa-1; tga-2; cod-1; civ-1; png-1 e mais 30,baixa,banco-painel
+RC5-215,T8-N02,sur-1; nca-1; crc-1,media,banco-painel
+RC5-216,T8-N03,sdn-1,baixa,banco-painel
+RC5-217,T8-N04,sur-1,baixa,banco-painel
+RC5-218,AS3-N01,mas-1,baixa,coleta-asia
+RC5-219,AS3-N02,tha-1,media,coleta-asia
+RC5-220,AF7-N01,mtn-1,baixa,coleta-africa
+RC5-221,AF7-N02,mtn-1,baixa,coleta-africa
+RC5-222,AS4-N01,aus-1,baixa,coleta-asia
+RC5-223,AS4-N02,aus-1,media,coleta-asia
+RC5-224,OC8-N01,nzl-copa,baixa,coleta-oceania
+RC5-225,OC8-N02,nzl-2,baixa,coleta-oceania
+RC5-226,OC8-N03,ncl-copa,baixa,coleta-oceania
+RC5-227,CC17-N01,sur-1; cub-1; atg-1; vin-1,baixa,coleta-concacaf
+RC5-228,CC17-N02,vin-1,baixa,coleta-concacaf
+RC5-229,AF5-N01,civ-1,baixa,coleta-africa
+RC5-230,AF5-N02,lby-1,baixa,coleta-africa
+RC5-231,CC16-N01,blz-1; glp-1,baixa,coleta-concacaf
+RC5-232,AF6-N01,zam-1,baixa,coleta-africa
+RC5-233,AF6-N02,cgo-1,baixa,coleta-africa
+RC5-234,AF6-N03,cgo-1,baixa,coleta-africa
+RC5-235,AF8-N01,rsa-1,media,coleta-africa
+RC5-236,AF8-N02,alg-1,baixa,coleta-africa
+RC5-237,AF8-N03,nga-1,baixa,coleta-africa
+RC5-238,AF8-N04,tan-1; nga-1; tun-1,baixa,coleta-africa
+RC5-239,AF8-N05,ang-1,baixa,coleta-africa
+RC5-240,AF8-N06,alg-1; cod-1; sdn-1; gha-1; tan-1,baixa,coleta-africa

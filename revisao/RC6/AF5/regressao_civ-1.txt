@@ -1,0 +1,139 @@
+== 1976
+  vice: 'Gonfreville Alliance de Bouaké' -> 'Alliance Bouaké'
+  classif ordem mudou (2->2 clubes)
+     clubes: -['Gonfreville Alliance de Bouaké'] +['Alliance Bouaké']
+     números mudaram: [('Alliance Bouaké', '', '')]
+== 1993
+  formato: 'sem jogos (só o campeão)' -> 'sem jogos (só os participantes e o campeão)'
+  num_clubes: '1' -> '16'
+  classif ordem mudou (1->16 clubes)
+     clubes: -[] +['AS Denguélé', 'AS Indenié', 'ASC Bouaké', 'Abidjan Université Club', 'Africa Sports', 'Alliance Bouaké', 'Djibetade Tabou', "Rio Sports d'Anyama", 'SC Gagnoa', 'SOA', 'Sabé Sports', 'Sacraboutou Sports', "Stade d'Abidjan", "Stella Club d'Adjamé", 'Séwé Sport']
+     números mudaram: [('AS Denguélé', '', ''), ('AS Indenié', '', ''), ('ASC Bouaké', '', ''), ('Abidjan Université Club', '', ''), ('Africa Sports', '', ''), ('Alliance Bouaké', '', ''), ('Djibetade Tabou', '', ''), ("Rio Sports d'Anyama", '', '')]
+  obs edição: 'a RSSSF só traz os participantes (dois grupos de 8 e os 8 da fase final, sem a ordem) e o campeão'
+== 1997
+  sem data 0->34
+  jogos alterados (placar/especial/mando com placar) 17
+  datas {'trocou': 2, 'sumiu': 30}
+  jogos só no novo 14, só no antigo 14
+     + Primeira fase 1997-02-02 JS Bassam - Sabé Sports [RSSSF]
+     + Primeira fase 1997-02-09 JS Bassam 1-0 Africa Sports [RSSSF]
+     + Primeira fase 1997-03-02 JS Bassam 2-1 Stade d'Abidjan [RSSSF]
+     + Primeira fase 1997-03-15 AS Indenié - JS Bassam [RSSSF]
+     + Primeira fase 1997-04-10 JS Bassam - FC Man [RSSSF]
+     + Primeira fase  Lazer 0-0 JS Bassam [RSSSF]
+     - Primeira fase 1997-02-02 USC Bassam - Sabé Sports
+     - Primeira fase 1997-04-26 Sabé Sports - USC Bassam
+     - Primeira fase 1997-02-09 USC Bassam 1-0 Africa Sports
+     - Primeira fase 1997-03-02 USC Bassam 2-1 Stade d'Abidjan
+     - Primeira fase 1997-03-15 AS Indenié - USC Bassam
+     - Primeira fase 1997-04-05 USC Bassam - FC Man
+  classif ordem mudou (16->16 clubes)
+     clubes: -['USC Bassam'] +['JS Bassam']
+     rebaixados: -['USC Bassam'] +['JS Bassam']
+     números mudaram: [('AS Indenié', '22', ''), ('AS Oumé', '9', ''), ('ASC Bouaké', '16', ''), ('FC Man', '23', ''), ('JS Bassam', '15', ''), ('Lazer', '', ''), ('Réveil Club de Daloa', '13', ''), ('SC Gagnoa', '14', '')]
+== 1998
+  sem data 3->78
+  datas {'sumiu': 75}
+  mando invertido 1
+  classif ordem mudou (16->16 clubes)
+     10:AS Indenié->Rio Sports d'Anyama | 11:Rio Sports d'Anyama->AS Indenié
+== 1999
+  formato: '2 grupos + fase final' -> 'jogos incompletos (faltam 9 jogos da 1ª fase)'
+  jogos 201->201, gols 411->410
+  sem data 1->117
+  jogos alterados (placar/especial/mando com placar) 30
+     ~ 1999-05-29 CO Korhogo 1-0 Stella Club d'Adjamé  ->   CO Korhogo -/abd Stella Club d'Adjamé
+     ~ 1999-11-30 CO Korhogo 4-1 USC Bassam  ->  1999-11-30 CO Korhogo 1-4 USC Bassam
+  datas {'sumiu': 116, 'trocou': 2}
+  mando invertido 6
+  classif ordem mudou (20->20 clubes)
+     números mudaram: [('AS Indenié', '16', ''), ('AS Oumé', '', ''), ('ASC Bouaké', '', ''), ('Alliance Bouaké', '20', ''), ('FC Man', '16', ''), ('Issia Wazi', '', ''), ('RFC Daoukro', '26', ''), ("Rio Sports d'Anyama", '', '')]
+     7:RFC Daoukro->Séwé Sport | 9:Stella Club d'Adjamé->RFC Daoukro | 10:Séwé Sport->Stella Club d'Adjamé | 11:ASC Bouaké->Alliance Bouaké | 13:Alliance Bouaké->FC Man | 14:FC Man->ASC Bouaké | 15:Réveil Club de Daloa->AS Indenié | 16:AS Indenié->Issia Wazi | 17:AS Oumé->SC Gagnoa | 18:SC Gagnoa->AS Oumé | 19:Issia Wazi->Réveil Club de Daloa
+== 2000
+  vice: 'Sabé Sports' -> 'Africa Sports'
+  formato: '2 grupos + desempate + fase final' -> '2 grupos + fase final + desempate'
+  sem data 18->76
+  datas {'sumiu': 58}
+  mando invertido 6
+  classif ordem mudou (16->16 clubes)
+     2:Sabé Sports->Africa Sports | 3:Africa Sports->Sabé Sports
+  fases [('1', 'Primeira fase', 'grupos', '2'), ('2', 'Desempate do 2º lugar', 'mata_mata', ''), ('3', 'Fase final', 'liga', '')] -> [('1', 'Primeira fase', 'grupos', '2'), ('2', 'Fase final', 'liga', ''), ('3', 'Desempate do 2º lugar', 'mata_mata', '')]
+== 2001
+  sem data 1->36
+  jogos alterados (placar/especial/mando com placar) 1
+  datas {'sumiu': 35}
+  mando invertido 2
+     rebaixados: -['Réveil Club de Daloa', 'Toumodi FC'] +[]
+  artilheiros [] -> [('Jean-Marc Bénie', '20')]
+== 2002
+  sem data 8->32
+  jogos alterados (placar/especial/mando com placar) 1
+  datas {'sumiu': 24}
+  grupo mudou 111
+  classif ordem mudou (16->16 clubes)
+     10:CO Bouaflé->RFC Daoukro | 11:RFC Daoukro->CO Bouaflé | 12:Réveil Club de Daloa->Rio Sports d'Anyama | 13:Rio Sports d'Anyama->Réveil Club de Daloa
+== 2003
+  grupo mudou 4
+  classif ordem mudou (16->16 clubes)
+     8:CO Bouaflé->ES Bingerville | 9:ES Bingerville->CO Bouaflé | 10:FC Man->Réveil Club de Daloa | 11:Réveil Club de Daloa->FC Man
+== 2004
+  sem data 0->28
+  datas {'sumiu': 28}
+== 2011
+  formato: 'sem jogos (só a tabela final)' -> 'jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento)'
+  jogos 0->105, gols 0->222
+  jogos só no novo 105, só no antigo 0
+     + Primeira fase 2011-06-05 Jeunesse Club d'Abidjan 0-1 AS Indenié [Soccerway]
+     + Primeira fase 2011-06-05 Séwé Sport 0-2 ASEC Mimosas [Soccerway]
+     + Primeira fase 2011-06-05 Stella Club d'Adjamé 2-2 ASC Ouragahio [Soccerway]
+     + Primeira fase 2011-06-11 AFAD Djékanou 1-1 Stella Club d'Adjamé [Soccerway]
+     + Primeira fase 2011-06-11 AS Indenié 0-1 Africa Sports [Soccerway]
+     + Primeira fase 2011-06-11 Issia Wazi 0-4 SOA [Soccerway]
+  tabelas_publicadas mudou (24->24 linhas): -[('Fase única', 'A', 'ASEC Mimosas', '1', '28'), ('Fase única', 'A', 'FC Adzopé', '7', '7'), ('Fase única', 'A', 'Issia Wazi', '5', '11'), ('Fase única', 'A', 'SOA', '2', '21')] +[('Primeira fase', 'A', 'ASEC Mimosas', '1', '28'), ('Primeira fase', 'A', 'FC Adzopé', '7', '7'), ('Primeira fase', 'A', 'Issia Wazi', '5', '11'), ('Primeira fase', 'A', 'SOA', '2', '21')]
+  fases [] -> [('1', 'Primeira fase', 'grupos', '2'), ('2', 'Fase final', 'liga', '')]
+  obs edição: 'a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)'
+== 2012/13
+  datas {'trocou': 5}
+== 2012
+  formato: 'sem jogos (só a tabela final)' -> 'jogos incompletos (faltam 14 jogos da 1ª fase)'
+  jogos 0->106, gols 0->215
+  jogos só no novo 106, só no antigo 0
+     + Primeira fase 2012-03-18 AS Denguélé 0-0 ASEC Mimosas [Soccerway]
+     + Primeira fase 2012-03-18 Séwé Sport 1-1 Africa Sports [Soccerway]
+     + Primeira fase 2012-03-18 AS Indenié 0-0 Issia Wazi [Soccerway]
+     + Primeira fase 2012-03-18 SOA 0-0 AFAD Djékanou [Soccerway]
+     + Primeira fase 2012-03-24 EF Yéo Martial 1-0 Stella Club d'Adjamé [Soccerway]
+     + Primeira fase 2012-03-24 Jeunesse Club d'Abidjan 1-1 SOA [Soccerway]
+  tabelas_publicadas mudou (24->24 linhas): -[('Fase única', 'A', 'AS Indenié', '6', '14'), ('Fase única', 'A', 'Africa Sports', '4', '16'), ('Fase única', 'A', 'EF Yéo Martial', '5', '15'), ('Fase única', 'A', 'Issia Wazi', '7', '11')] +[('Primeira fase', 'A', 'AS Indenié', '6', '14'), ('Primeira fase', 'A', 'Africa Sports', '4', '16'), ('Primeira fase', 'A', 'EF Yéo Martial', '5', '15'), ('Primeira fase', 'A', 'Issia Wazi', '7', '11')]
+  fases [] -> [('1', 'Primeira fase', 'grupos', '2'), ('2', 'Grupo do rebaixamento', 'liga', ''), ('3', 'Fase final', 'liga', '')]
+  obs edição: 'a RSSSF só traz as tabelas (1ª fase em dois grupos, grupo do título e grupo do rebaixamento); os jogos vêm do Soccerway (decisão D-78)'
+== 2015/16
+  artilheiros [] -> [('Wilfried Yessoh', '17')]
+== 2016/17
+  artilheiros [] -> [('Aristide Bancé', '13')]
+== 2017/18
+  sem data 0->1
+  datas {'sumiu': 1}
+  artilheiros [] -> [('William Togui', '23')]
+== 2018/19
+  artilheiros [] -> [('Mohamed Sylla', '13')]
+== 2019/20
+  datas {'trocou': 1}
+  obs edição: "interrompida em março de 2020 (Covid-19) depois de 20 das 26 rodadas (último jogo em 08/03/2020) e encerrada em 25/06/2020 com o título para o líder (L'Équipe, "
+== 2020/21
+  formato: 'pontos corridos + fase final' -> '2 grupos + fase final'
+  grupo mudou 42
+  classif ordem mudou (14->14 clubes)
+     10:USC Bassam->Stella Club d'Adjamé | 11:Stella Club d'Adjamé->USC Bassam
+  fases [('1', 'Primeira fase', 'liga', ''), ('2', 'Fase final', 'liga', '')] -> [('1', 'Primeira fase', 'grupos', '2'), ('2', 'Fase final', 'liga', '')]
+== 2022/23
+  artilheiros [] -> [('Béranger Diby', '14')]
+== 2023/24
+  jogos 241->241, gols 516->517
+  jogos alterados (placar/especial/mando com placar) 1
+     ~ 2024-06-01 SOL FC 2-0 AS Indenié  ->  2024-06-01 SOL FC 3-0 AS Indenié
+  classif ordem mudou (16->16 clubes)
+     9:CO Korhogo->SOL FC | 10:SOL FC->CO Korhogo
+== 2024/25
+  mando invertido 1
+TOTAIS {'semdata': 371, 'alterados': 50, 'd_trocou': 10, 'd_sumiu': 367, 'mando': 16, 'grupo': 157}

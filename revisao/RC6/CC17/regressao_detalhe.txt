@@ -1,0 +1,364 @@
+==============================================================================================================
+mex-1
+  classif 1919/20 Tigres (1918): posicao: '7' -> ''
+  classif 1919/20 España de Veracruz: posicao: '8' -> ''
+==============================================================================================================
+crc-1
+  classif 1988/89 Alajuelense: posicao: '5' -> '3'
+  classif 1988/89 Municipal Puntarenas: posicao: '6' -> '4'
+  classif 1988/89 Cartaginés: posicao: '7' -> '5'
+  classif 1988/89 Limón Northern: posicao: '8' -> '6'
+  classif 1988/89 Uruguay de Coronado: posicao: '3' -> '7'
+  classif 1988/89 San Carlos: posicao: '4' -> '8'
+  classif 1988/89 Ramonense: posicao: '9' -> '10'; fonte: 'RSSSF (rebaixado fora da classificação parcial)' -> 'RSSSF (cos88, Final Standings da fase regular, sem números)'; observacao: 'posição desconhecida; a página dá como rebaixado' -> 'a página dá como rebaixado'
+==============================================================================================================
+hon-1
+  jogo 2020 Clausura 2020-03-01 Platense de Puerto Cortés x Honduras Progreso rsssf:hond2020:378 espn:563045: gols_texto: 'tba' -> ''
+==============================================================================================================
+gua-1
+==============================================================================================================
+slv-1
+  repetido ('2000-09-07', 'Águila', 'Atlético Marte')
+==============================================================================================================
+pan-1
+  jogo novo: 2007 Apertura 2007-03-02 Plaza Amador - Atlético Chiriquí [abd] rsssf:panama07:52 obs="abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 63' due to crowd trouble"
+  ed 2007 Apertura: jogos 96->97, gols 263->263, datas vazias 0->0
+==============================================================================================================
+jam-1
+  edição 1978/79 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  jogo 2019/20 2020-02-24 Harbour View x Vere United rsssf:jam2020:316: gols_texto: 'tba' -> ''
+  repetido ('2001-02-04', 'Hazard United', 'Montego Bay United')
+==============================================================================================================
+tri-1
+  edição 1971 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  jogo 2019/20 2020-02-05 AC Port of Spain x Central FC rsssf:trin2020:155: gols_texto: 'tba' -> ''
+==============================================================================================================
+hai-1
+  obs 2003 Ouverture 2003-04-05 AS Capoise x Cavaly rsssf:haiti03:166: 'decidido fora de campo; não disputado; a ESPN registra 3-0; awarded 3-0 as Cavaly did not show, assuming they had been g' -> 'awarded 3-0 as Cavaly did not show, assuming they had been granted a postponement; Capoise did not know; award later annulled'
+  jogo 2019 Clôture 2019-09-22 Baltimore x Arcahaie rsssf:haiti2019:385: gols_texto: 'tba' -> ''
+  obs 2020/21 Ouverture 2021-02-24 Arcahaie x Violette rsssf:haiti2021:340: 'jogo repetido (o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado)' -> 'jogo repetido (o primeiro foi suspenso); o primeiro, de 10/01, foi abandonado com 1-1; o 0-3 dado ao Violette foi revogado'
+  jogo 2020/21 Clôture 2021-05-20 Juventus des Cayes x US Rivartibonitienne rsssf:haiti2021:382: gols_texto: 'tba' -> ''
+  jogo 2020/21 Clôture 2021-05-13 Tempête x Ouanaminthe rsssf:haiti2021:450: gols_texto: 'tba' -> ''
+  jogo 2020/21 Clôture 2021-05-26 US Rivartibonitienne x Don Bosco rsssf:haiti2021:478: gols_texto: 'tba' -> ''
+  obs 2025 Spécial 2025-05-23 AS Capoise x Tempête rsssf:haiti2025:182: 'decidido fora de campo; não disputado; a ESPN registra 3-0; Tempête dns, awarded 3-0 but annulled after round 2' -> 'Tempête dns, awarded 3-0 but annulled after round 2'
+  obs 2025 Spécial 2025-05-23 FICA x Baltimore rsssf:haiti2025:183: 'decidido fora de campo; não disputado; a ESPN registra 3-0; Baltimore dns, awarded 3-0 but annulled after round 2' -> 'Baltimore dns, awarded 3-0 but annulled after round 2'
+==============================================================================================================
+sur-1
+  edição 1941/42 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  edição 1955 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  classif 1953 Xerxes de Paramaribo: posicao: '3' -> ''
+  sem-posição 1953 Xerxes de Paramaribo pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1955/56 N.A.K.S.: observacao: '' -> 'rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)'
+  classif 1955/56 P.V.V.: observacao: '' -> 'rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)'
+  classif 1955/56 Billiton: observacao: '' -> 'rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)'
+  classif 1964 Hercules de Paramaribo: posicao: '4' -> ''
+  classif 1964 Uruguay: posicao: '5' -> ''
+  sem-posição 1964 Hercules de Paramaribo pos  (máx. com posição 3) situação rebaixado -> OK
+  sem-posição 1964 Uruguay pos  (máx. com posição 3) situação rebaixado -> OK
+  classif 1965 Sonny Boys: posicao: '4' -> ''
+  sem-posição 1965 Sonny Boys pos  (máx. com posição 3) situação rebaixado -> OK
+  classif 1966 Barcelona de Paramaribo: posicao: '7' -> ''
+  classif 1966 Nautico de Paramaribo: posicao: '8' -> ''
+  sem-posição 1966 Barcelona de Paramaribo pos  (máx. com posição 6) situação rebaixado -> OK
+  sem-posição 1966 Nautico de Paramaribo pos  (máx. com posição 6) situação rebaixado -> OK
+  classif 1967 N.A.K.S.: posicao: '4' -> ''
+  sem-posição 1967 N.A.K.S. pos  (máx. com posição 3) situação rebaixado -> OK
+  classif 1968 Paramount: posicao: '4' -> ''
+  sem-posição 1968 Paramount pos  (máx. com posição 3) situação rebaixado -> OK
+  classif 1979/80 Indramaju: posicao: '3' -> ''
+  sem-posição 1979/80 Indramaju pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1980/81 Fortuna: posicao: '4' -> ''
+  sem-posição 1980/81 Fortuna pos  (máx. com posição 3) situação rebaixado -> OK
+  classif 1981/82 Paloeloe: posicao: '4' -> ''
+  sem-posição 1981/82 Paloeloe pos  (máx. com posição 3) situação rebaixado -> OK
+  classif 1982/83 Boxel: posicao: '3' -> ''
+  sem-posição 1982/83 Boxel pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1983/84 Paraguay: posicao: '3' -> ''
+  classif 1983/84 Takdier Boys: posicao: '4' -> ''
+  sem-posição 1983/84 Paraguay pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1983/84 Takdier Boys pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1984 Producers: posicao: '3' -> ''
+  sem-posição 1984 Producers pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1985/86 Jai Hind: posicao: '3' -> ''
+  classif 1985/86 Leo Victor: posicao: '4' -> ''
+  sem-posição 1985/86 Jai Hind pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1985/86 Leo Victor pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1986 Producers: posicao: '3' -> ''
+  classif 1986 Real Moengotapoe: posicao: '4' -> ''
+  sem-posição 1986 Producers pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1986 Real Moengotapoe pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1987/88 Santos de Nickerie: posicao: '3' -> ''
+  classif 1987/88 Voorwaarts: posicao: '4' -> ''
+  sem-posição 1987/88 Santos de Nickerie pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1987/88 Voorwaarts pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 1988 Jai Hind: posicao: '3' -> ''
+  classif 1988 P.V.V.: posicao: '4' -> ''
+  sem-posição 1988 Jai Hind pos  (máx. com posição 2) situação rebaixado -> OK
+  sem-posição 1988 P.V.V. pos  (máx. com posição 2) situação rebaixado -> OK
+  jogo 1935  Cicerone x M.V.V. de Paramaribo rsssf:suri35:87: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1936/37 1937-12-18 M.V.V. de Paramaribo x Voorwaarts rsssf:suri36:114: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1936/37 1937-12-29 M.V.V. de Paramaribo x P.V.V. rsssf:suri36:120: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1937 1937-07-04 Voorwaarts x Go Ahead de Paramaribo rsssf:suri37:37: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1954/55 1954-03-07 Voorwaarts x Transvaal de Paramaribo rsssf:suri54:36: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1954/55 1954-04-25 M.V.V. de Paramaribo x Billiton rsssf:suri54:48: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1959 1959-05-07 Coronie Boys x M.V.V. de Paramaribo rsssf:suri59:45: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1959  Coronie Boys x Voorwaarts rsssf:suri59:53: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1959  Coronie Boys x Sonny Boys rsssf:suri59:54: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1959 1959-08-23 Coronie Boys x Voorwaarts rsssf:suri59:75: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1963/64 1964-12-18 Leo Victor x N.A.K.S. rsssf:suri63:189: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1963/64  Coronie Boys x N.A.K.S. rsssf:suri63:197: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1967  M.V.V. de Paramaribo x Voorwaarts rsssf:suri67:79: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1969 1969-09-28 Sonny Boys x Funmakers rsssf:suri69:133: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974 1974-04-28 Transvaal de Paramaribo x Leo Victor rsssf:suri74:51: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974 1974-05-15 Voorwaarts x M.V.V. de Paramaribo rsssf:suri74:63: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974 1974-05-29 P.V.V. x Shanti Del rsssf:suri74:69: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1974 1974-07-17 M.V.V. de Paramaribo x Leo Victor rsssf:suri74:105: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1974 1974-07-31 P.V.V. x Jai Hind rsssf:suri74:115: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1974 1974-08-02 Tuna x Shanti Del rsssf:suri74:117: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Indramaju x P.V.V. rsssf:suri74:125: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Jai Hind x M.V.V. de Paramaribo rsssf:suri74:126: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974 1974-08-28 Jai Hind x Indramaju rsssf:suri74:165: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974 1974-09-04 Tuna x P.V.V. rsssf:suri74:171: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Voorwaarts x Indramaju rsssf:suri74:211: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Tuna x Jai Hind rsssf:suri74:212: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Transvaal de Paramaribo x P.V.V. rsssf:suri74:213: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1975/76 1975-03-22 Jai Hind x Santos de Nickerie rsssf:suri75:36: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1975/76 1975-05-23 Voorwaarts x Fortuna rsssf:suri75:74: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1975/76  Jai Hind x Tuna rsssf:suri75:97: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1977/78  Transvaal de Paramaribo x Voorwaarts rsssf:suri77:97: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  HOB x SV Moengotapoe rsssf:suri01:272: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Ricanaumoffo x Leo Victor rsssf:suri01:275: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Transvaal de Paramaribo x FCS Nacional rsssf:suri01:277: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2005-10-22 Boma Star x Inter Moengotapoe rsssf:suri06:81: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2005-10-22 Boskamp x Randjiet Boys rsssf:suri06:82: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2005-10-22 FCS Nacional x Transvaal de Paramaribo rsssf:suri06:83: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-10-23 Voorwaarts x Takdier Boys rsssf:suri06:86: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-11-11 Leo Victor x Boma Star rsssf:suri06:118: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-11-26 Inter Moengotapoe x FCS Nacional rsssf:suri06:146: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-12-03 FCS Nacional x Takdier Boys rsssf:suri06:160: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-12-03 Transvaal de Paramaribo x Boskamp rsssf:suri06:161: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-12-04 Randjiet Boys x Voorwaarts rsssf:suri06:163: resultado_especial: 'wo' -> 'vit_v'
+  obs 2019/20 2020-03-11 Leo Victor x Inter Moengotapoe rsssf:suri2020:106: 'not played' -> ''
+  obs 2019/20 2020-03-13 S.N.L. x Notch rsssf:suri2020:190: 'not played' -> ''
+  ed 1991/92: jogos 3->2, gols 6->6, datas vazias 0->0
+==============================================================================================================
+cuw-1
+  edição 1923/24 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  edição 1939 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  edição 1946 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+==============================================================================================================
+dom-1
+  jogo 2005 2005-09-18 San Cristóbal FC (República Dominicana) x Flamingo de Mendoza rsssf:domrep06:70: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005  Don Bosco Jarabacoa x Sporting (República Dominicana) rsssf:domrep06:173: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005  Bayaguana x La Romana rsssf:domrep06:174: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007  Casa de España x Atlético Pantoja rsssf:domrep07a:98: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007 2007-08-29 Barcelona Atlético x Don Bosco Jarabacoa rsssf:domrep07a:162: resultado_especial: 'wo' -> 'vit_m'
+==============================================================================================================
+cub-1
+  jogo 1912  Rovers AC x CD Hatüey rsssf:cuba12:30: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1912  CD Hispano-América x Euskeria SC rsssf:cuba12:31: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1912 1912-12-29 Rovers AC x Euskeria SC rsssf:cuba12:46: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1930  Deportivo Español (Cuba) x Juventud Asturiana rsssf:cuba30:38: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1956  Diablos Rojos (Santiago de Cuba) x Deportivo Minas rsssf:cuba56:15: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1968 1968-11-14 Industriales (Cuba) x Centrales rsssf:cuba68:69: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1968 1968-11-14 Granjeros x Orientales rsssf:cuba68:70: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1968 1968-11-14 Occidentales x Azucareros (Cuba) rsssf:cuba68:71: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1968 1968-11-21 Occidentales x Centrales rsssf:cuba68:79: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1997  Pinar del Río x Camagüey rsssf:cuba97:20: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1997  Villa Clara x Santiago de Cuba rsssf:cuba97:21: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1997  La Habana x Holguín rsssf:cuba97:22: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Santiago de Cuba x Cienfuegos rsssf:cuba98:52: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Pinar del Río x Camagüey rsssf:cuba98:53: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Cienfuegos x Pinar del Río rsssf:cuba98:58: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Villa Clara x Cienfuegos rsssf:cuba98:61: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Villa Clara x Pinar del Río rsssf:cuba98:66: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Santiago de Cuba x Villa Clara rsssf:cuba98:72: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998  Camagüey x Cienfuegos rsssf:cuba98:73: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998  Villa Clara x Pinar del Río rsssf:cuba98:93: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Camagüey x Santiago de Cuba rsssf:cuba98:94: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  La Habana x Cienfuegos rsssf:cuba98:95: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  La Habana x Villa Clara rsssf:cuba98:104: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998  Santiago de Cuba x Cienfuegos rsssf:cuba98:105: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998  Pinar del Río x Cienfuegos rsssf:cuba98:110: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998  Santiago de Cuba x Pinar del Río rsssf:cuba98:115: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  La Habana x Pinar del Río rsssf:cuba01:18: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Ciego de Ávila x Sancti Spíritus rsssf:cuba01:31: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Matanzas x Cienfuegos rsssf:cuba01:33: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Camagüey x Las Tunas rsssf:cuba01:35: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01 2000-11-08 Ciego de Ávila x Pinar del Río rsssf:cuba01:108: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01 2000-11-08 Sancti Spíritus x La Habana rsssf:cuba01:109: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-11-08 Santiago de Cuba x Industriales (1999) rsssf:cuba01:111: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-11-08 Cienfuegos x Villa Clara rsssf:cuba01:112: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-11-19 Camagüey x Sancti Spíritus rsssf:cuba01:127: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-12-02 Cienfuegos x Camagüey rsssf:cuba01:149: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Camagüey x La Habana rsssf:cuba01:152: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Industriales (1999) x Pinar del Río rsssf:cuba01:153: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Sancti Spíritus x Ciego de Ávila rsssf:cuba01:155: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Holguín x Cienfuegos rsssf:cuba01:160: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Ciego de Ávila x Sancti Spíritus rsssf:cuba01:163: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Isla de la Juventud x Pinar del Río rsssf:cuba02:58: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-09-12 Isla de la Juventud x Matanzas rsssf:cuba02:80: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2001-09-15 La Habana x Industriales (1999) rsssf:cuba02:88: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-09-19 Industriales (1999) x Isla de la Juventud rsssf:cuba02:100: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2001-09-22 Cienfuegos x La Habana rsssf:cuba02:107: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-09-22 Santiago de Cuba x Las Tunas rsssf:cuba02:114: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Sancti Spíritus x Guantánamo rsssf:cuba02:135: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Isla de la Juventud x Villa Clara rsssf:cuba02:136: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-10-03 Cienfuegos x Isla de la Juventud rsssf:cuba02:139: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2001-10-03 Industriales (1999) x Provincia de La Habana rsssf:cuba02:141: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2001-10-03 Pinar del Río x Matanzas rsssf:cuba02:142: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2001-10-03 Ciego de Ávila x Guantánamo rsssf:cuba02:143: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-10-03 Granma x Camagüey rsssf:cuba02:144: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2001-10-03 Sancti Spíritus x Santiago de Cuba rsssf:cuba02:145: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-10-03 Las Tunas x Holguín rsssf:cuba02:146: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-10-17 La Habana x Isla de la Juventud rsssf:cuba02:180: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03  Ciego de Ávila x Camagüey rsssf:cuba03:349: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03 2002-11-06 Granma x Pinar del Río rsssf:cuba03:352: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-11-06 Ciego de Ávila x Cienfuegos rsssf:cuba03:355: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-11-16 Camagüey x La Habana rsssf:cuba03:377: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03 2002-11-20 Cienfuegos x La Habana rsssf:cuba03:387: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-11-20 Ciego de Ávila x Sancti Spíritus rsssf:cuba03:388: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-11-20 Camagüey x Provincia de La Habana rsssf:cuba03:389: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-12-21 Pinar del Río x Provincia de La Habana rsssf:cuba03:419: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-12-21 Villa Clara x Granma rsssf:cuba03:420: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2002-12-21 Cienfuegos x Holguín rsssf:cuba03:421: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03 2003-01-11 Sancti Spíritus x Provincia de La Habana rsssf:cuba03:438: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003  Santiago de Cuba x Sancti Spíritus rsssf:cuba03a:117: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003  Industriales (1999) x Provincia de La Habana rsssf:cuba03a:119: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003  Matanzas x Pinar del Río rsssf:cuba03a:120: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003  Cienfuegos x Isla de la Juventud rsssf:cuba03a:121: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003  Las Tunas x Holguín rsssf:cuba03a:122: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-09-13 La Habana x Provincia de La Habana rsssf:cuba03a:135: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003 2003-09-13 Matanzas x Villa Clara rsssf:cuba03a:137: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003 2003-09-13 Industriales (1999) x Cienfuegos rsssf:cuba03a:138: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-09-13 Granma x Holguín rsssf:cuba03a:141: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-09-13 Guantánamo x Santiago de Cuba rsssf:cuba03a:142: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-09-17 Santiago de Cuba x Granma rsssf:cuba03a:146: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-09-17 Cienfuegos x Matanzas rsssf:cuba03a:149: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-09-17 Ciego de Ávila x Sancti Spíritus rsssf:cuba03a:151: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2023 2023-03-01 La Habana x Pinar del Río rsssf:cuba2023:55: gols_texto: 'tba' -> ''
+  jogo 2025 2025-05-28 La Habana x Artemisa rsssf:cuba2025:89: gols_texto: 'tba' -> ''
+  jogo 2025 2025-05-10 Las Tunas x Ciego de Ávila rsssf:cuba2025:229: gols_texto: 'tba' -> ''
+==============================================================================================================
+guy-1
+  jogo 1991/92  Pele FC x Santos (Guiana) rsssf:guyana91:42: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1992 1992-11-20 Topp XX x Beacons (Bartica) rsssf:guyana92:31: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1992 1992-11-27 Thomas United x Uitvlugt rsssf:guyana92:38: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1992 1992-12-06 Topp XX x Thomas United rsssf:guyana92:46: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1994/95 1994-10-09 Thomas United x Uitvlugt rsssf:guyana95:24: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1995/96 1995-10-14 Beacon FC x Botafogo (Guiana) rsssf:guyana96:27: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1995/96 1996-02-29 Cougars x Milerock rsssf:guyana96:75: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1995/96  Milerock x Pele FC rsssf:guyana96:78: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-05 Georgetown FC x Camptown rsssf:guyana01:377: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-18 Camptown x Paradise rsssf:guyana01:404: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-31 Fruta Conquerors x Netrockers rsssf:guyana01:424: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010 2010-09-19 Rosignol United x Seawall United rsssf:guyana2010:410: gols_texto: 'tba' -> ''
+==============================================================================================================
+pur-1
+  jogo 1998/99  Atléticos de Río Piedras x Piratas de Cabo Rojo rsssf:p-rico99:44: resultado_especial: 'wo' -> 'vit_m'
+  obs 2005  Huracanes de Caguas x Mayagüez FC rsssf:p-rico05:180: '' -> 'data provável 23/10/2005 (a página: "[Oct 23; inferred]")'
+  obs 2005  Academia Quintana x Magic de San Juan rsssf:p-rico05:181: '' -> 'data provável 23/10/2005 (a página: "[Oct 23; inferred]")'
+  jogo 2005  Fraigcomar x Gigantes de Carolina rsssf:p-rico05:208: resultado_especial: 'wo' -> 'vit_m'
+==============================================================================================================
+lca-1
+  classif 2016 Ciceron Seagulls: posicao: '4' -> ''
+  classif 2016 Rovers United: posicao: '5' -> ''
+  sem-posição 2016 Ciceron Seagulls pos  (máx. com posição 3) situação rebaixado -> OK
+  sem-posição 2016 Rovers United pos  (máx. com posição 3) situação rebaixado -> OK
+  jogo 2000  Orion (Santa Lúcia) x Square United rsssf:stlucia00:38: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000  Northern United (Santa Lúcia) x Square United rsssf:stlucia00:42: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000  Roots Alley Ballers x Nyabinghi rsssf:stlucia00:43: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003/04  GSYO x VSADC rsssf:stlucia03:38: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003/04  Roots Alley Ballers x Nyabinghi rsssf:stlucia03:79: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2011 2011-09-11 Pakis x Big Players rsssf:stlucia2012:100: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2011 2011-10-02 Northern United (Santa Lúcia) x Square United rsssf:stlucia2012:128: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2011 2011-10-08 VSADC x Square United rsssf:stlucia2012:141: resultado_especial: 'wo' -> 'vit_m'
+  obs 2020 2020-03-11 Knights SC x VSADC rsssf:stlucia2020:53: 'not played' -> ''
+==============================================================================================================
+atg-1
+  classif 1983/84 Empire: posicao: '2' -> ''
+  sem-posição 1983/84 Empire pos  (máx. com posição 1) situação rebaixado -> OK
+  classif 1994/95 Tryum: posicao: '2' -> ''
+  sem-posição 1994/95 Tryum pos  (máx. com posição 1) situação rebaixado -> OK
+  jogo 1999/00  Empire x Old Road rsssf:antig00:74: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1999/00 1999-10-17 Lion Hill Spliff x Old Road rsssf:antig00:115: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1999/00 1999-10-17 Bassa x Parham FC rsssf:antig00:117: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1999/00  Aston Villa (Antígua) x Lion Hill Spliff rsssf:antig00:124: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1999/00  English Harbour x Parham FC rsssf:antig00:177: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1999/00  Empire x Parham FC rsssf:antig00:239: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1999/00  English Harbour x Jennings United rsssf:antig00:240: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Old Road x Future Stars rsssf:antig01:81: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Police (Antígua) x SAP rsssf:antig01:82: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  English Harbour x Empire rsssf:antig01:97: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01 2000-10-15 Bassa x Bullets rsssf:antig01:104: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-15 Future Stars x Jennings United rsssf:antig01:106: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-15 Lion Hill Spliff x Aston Villa (Antígua) rsssf:antig01:107: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-20 Bassa x Empire rsssf:antig01:112: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01 2000-10-20 Old Road x Lion Hill Spliff rsssf:antig01:113: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-20 SAP x Future Stars rsssf:antig01:114: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-20 Parham FC x English Harbour rsssf:antig01:115: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Police (Antígua) x Future Stars rsssf:antig01:122: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Bassa x Jennings United rsssf:antig01:133: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  SAP x Bullets rsssf:antig01:134: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Empire x Lion Hill Spliff rsssf:antig01:135: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Lion Hill Spliff x Bullets rsssf:antig01:139: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Parham FC x SAP rsssf:antig01:142: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Bassa x English Harbour rsssf:antig01:143: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Old Road x Bassa rsssf:antig01:160: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  English Harbour x Lion Hill Spliff rsssf:antig01:168: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2001-01-07 Bullets x Lion Hill Spliff rsssf:antig01:194: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Empire x Parham FC rsssf:antig01:203: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2001-02-15 Empire x Bassa rsssf:antig01:233: gols_mandante: '0' -> '5'; gols_visitante: '3' -> '2'; resultado_especial: 'awd' -> ''; obs: 'decidido fora de campo; awarded 0-3; originally 5-2; ineligible player Empire (C.Whyte); award appar' -> 'awarded 0-3; originally 5-2; ineligible player Empire (C.Whyte); award apparently later revoked'
+  jogo 2000/01  Empire x Lion Hill Spliff rsssf:antig01:247: gols_mandante: '0' -> '9'; gols_visitante: '3' -> '1'; resultado_especial: 'awd' -> ''; obs: 'decidido fora de campo; awarded 0-3; originally 9-1; ineligible player Empire (C.Whyte); award appar' -> 'awarded 0-3; originally 9-1; ineligible player Empire (C.Whyte); award apparently later revoked; data entre 17/02/2001 e 18/02/2001 (a págin'
+  jogo 2000/01  Police (Antígua) x Parham FC rsssf:antig01:251: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Jennings United x Bassa rsssf:antig01:252: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Empire x Jennings United rsssf:antig02:35: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Hoppers x Freemansville rsssf:antig02:37: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Parham FC x Bullets rsssf:antig02:38: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Freemansville x English Harbour rsssf:antig02:43: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Bullets x Empire rsssf:antig02:44: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  SAP x Hoppers rsssf:antig02:45: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Aston Villa (Antígua) x Parham FC rsssf:antig02:57: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Freemansville x Old Road rsssf:antig02:68: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  SAP x Jennings United rsssf:antig02:84: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Bassa x Empire rsssf:antig02:132: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-12-26 Freemansville x Bassa rsssf:antig02:152: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02 2002-01-24 Aston Villa (Antígua) x Bullets rsssf:antig02:188: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Bullets x Parham FC rsssf:antig02:193: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03 2002-11-27 Freemansville x Bassa rsssf:antig03:120: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03  Freemansville x Lion Hill Spliff rsssf:antig03:135: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002/03  Liberta Black Hawks x English Harbour rsssf:antig03:145: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003/04 2004-01-07 Police (Antígua) x Bassa rsssf:antig04:156: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2005-11-11 Aston Villa (Antígua) x Parham FC rsssf:antig06:178: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-11-19 Aston Villa (Antígua) x Empire rsssf:antig06:193: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-11-20 Hoppers x Wadadli rsssf:antig06:197: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06 2005-12-03 Old Road x Wadadli rsssf:antig06:227: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2005-12-03 Aston Villa (Antígua) x West Ham (Antígua) rsssf:antig06:228: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06  Empire x Wadadli rsssf:antig06:246: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2005/06  West Ham (Antígua) x Parham FC rsssf:antig06:247: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2005-12-30 West Ham (Antígua) x Old Road rsssf:antig06:272: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2009/10 2009-12-05 Smitty x All Saints United rsssf:antig2010:216: resultado_especial: 'wo' -> 'vit_v'
+  ed 2000/01: jogos 109->109, gols 297->308, datas vazias 82->82
+==============================================================================================================
+vin-1
+  obs 2017  Bequia United x Pride and Joy rsssf:stvin2017:68: '' -> 'jogado até 18/04/2017 (a página: "[before Apr 18; inferred from standings for Apr 19]")'
+  obs 2017  Volcanoes x Pride and Joy rsssf:stvin2017:111: '' -> 'jogado até 18/04/2017 (a página: "[before Apr 18; inferred from standings for Apr 19]")'
+  jogo 2018/19 2019-01-18 Avenues United x Jebelle rsssf:stvin2018:158: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2019-01-20 Pride and Joy x Camdonia Chelsea rsssf:stvin2018:163: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-02-21 Pride and Joy x System 3 rsssf:stvin2018:262: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19  Sion Hill x System 3 rsssf:stvin2018:275: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-03-15 Hope International x SV United rsssf:stvin2018:282: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-03-17 Bequia United x BESCO Pastures rsssf:stvin2018:290: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2019-03-17 SV United x Jebelle rsssf:stvin2018:291: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-03-17 Camdonia Chelsea x Pride and Joy rsssf:stvin2018:292: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-03-17 Hope International x Avenues United rsssf:stvin2018:293: resultado_especial: 'wo' -> 'vit_v'
+==============================================================================================================
+usa-1
+  DATA 2001 - -> 2001-09-12 [vazia->tem] Colorado Rapids x Columbus Crew rsssf:usa01:284 obs=''
+  DATA 2001 - -> 2001-09-12 [vazia->tem] DC United x FC Dallas rsssf:usa01:285 obs=''
+  DATA 2001 - -> 2001-09-12 [vazia->tem] New York Red Bulls x Miami Fusion rsssf:usa01:286 obs=''
+  DATA 2001 - -> 2001-09-12 [vazia->tem] Los Angeles Galaxy x San Jose Earthquakes rsssf:usa01:287 obs=''
+  ed 2001: jogos 186->186, gols 567->567, datas vazias 4->0
+  repetido ('2000-10-06', 'Sporting Kansas City', 'Los Angeles Galaxy')
+==============================================================================================================
+can-1

@@ -1,0 +1,22 @@
+######## gha-1: base ccb16f587^ (16/12) x atual; edições 65 / 65; jogos 6069 / 6069
+== por temporada (base -> atual), só o que muda
+  1997/98: sem_data: 0 -> 1
+  1999: sem_data: 0 -> 7
+== classificação final: edições com qualquer linha diferente
+  1969: posições ['Swedru All Blacks 16->17', 'Tema Hurricanes 17->19', 'Abesim Royals 18->24', 'Great Ashanti 19->16', 'Proud United 20->18', 'Titanics 21->20', 'Akwatia CAST 22->21', 'Real Sportive 24->26', 'Standfast 25->22', 'Ashanti Heroes 26->25']; números []; situação []; saíram []; entraram []
+  1970: posições ['Real Sportive 16->19', 'Titanics 17->16', 'Highlanders (Gana) 18->17', 'Savannah Stars 19->21', 'Venomous Vipers 20->22', 'Great Akans 21->24', 'Prestea Mine Stars 22->25', 'Techiman Wonders 23->34', 'Evergreens 24->18', 'Panbros 25->23', 'Fankobaah 26->29', 'Real Manoeuvres 27->30', 'Akotex 28->32', 'Kpandu Mulpo 29->35', 'Ahafoman 30->37', 'Gold Stars 31->48', 'Adansiman 32->20', 'Tema Hurricanes 33->26', 'Okwawu Stores 34->33', 'Adonten United 35->36', 'Yamfo Rangers 36->39', 'Winneba Great Stars 37->44', 'Proud United 38->49', 'Ashanti Heroes 39->27', 'Standfast 40->28', 'Becheman 41->40', 'Aston Villa (Gana) 42->41', 'Tarkwa United 44->50', 'Mighty Stars 45->46', 'Akim United 46->47']; números []; situação []; saíram []; entraram []
+  2004/05: posições ['Tano Bofoakwa 12->14', 'Hasaacas 13->12', 'Okwahu United 14->15', 'Great Olympics 15->13', 'Liberty Professionals 6->7', 'Berekum Arsenal 7->6', 'Power FC 8->9', 'Ashanti Gold 9->8']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 64 / atual 64; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 8}
+  -- data_sumiu_SEM_entre (8)
+    1997/98 Okwahu United x Ashanti Gold r2->2 rsssf:gha98:25: '1997-12-14' -> '' | obs 'played later'
+    1999 Asante Kotoko x Power FC r5->5 rsssf:gha99:86: '1999-03-24' -> '' | obs 'played later'
+    1999 Dawu Youngstars x Okwahu United r8->8 rsssf:gha99:113: '1999-04-17' -> '' | obs 'played later'
+    1999 GHAPOHA Readers x Hearts of Oak r8->8 rsssf:gha99:112: '1999-04-17' -> '' | obs 'played later'
+    1999 Great Olympics x Ebusua Dwarfs r6->6 rsssf:gha99:96: '1999-03-28' -> '' | obs 'played later'
+    1999 Liberty Professionals x Asante Kotoko r6->6 rsssf:gha99:94: '1999-03-28' -> '' | obs 'played later'
+    1999 Real Tamale United x Hearts of Oak r6->6 rsssf:gha99:90: '1999-03-28' -> '' | obs 'played later'
+    1999 Swedru All Blacks x Hasaacas r8->8 rsssf:gha99:117: '1999-04-17' -> '' | obs 'played later'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 0 / atual 0

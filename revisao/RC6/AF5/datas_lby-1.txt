@@ -1,0 +1,35 @@
+D-228: jogos com 'data entre': 97 sem data: 97 com data: 0
+1991/92  trocou                 34
+       1991-07-10->1992-07-10 Rafik de Sorman x Al-Akhdar r20 | 
+       1991-07-10->1992-07-10 Al-Tersana x Al-Shurta r20 | 
+       1991-07-11->1992-07-11 Al-Ahli de Trípoli x Al-Ittihad Al-Askari r20 | 
+       1991-07-12->1992-07-12 Al-Madina de Trípoli x Al-Soukour r20 | 
+       1991-07-12->1992-07-12 Al-Wahda de Trípoli x Darnes r20 | 
+       1991-07-12->1992-07-12 Al-Tahaddi x Al-Hilal de Benghazi r20 | 
+       1991-07-15->1992-07-15 Al-Murooj x Al-Mahalla r20 | 
+       1991-07-16->1992-07-16 Al-Ittihad Al-Askari x Al-Soukour r20 | 
+       1991-07-16->1992-07-16 Al-Wahda de Trípoli x Al-Nasr de Benghazi r20 | 
+       1991-07-18->1992-07-18 Al-Murooj x Rafik de Sorman r21 | 
+       1991-07-20->1992-07-20 Al-Wahda de Trípoli x Al-Mahalla r21 | 
+       1991-07-21->1992-07-21 Al-Tahaddi x Al-Ittihad Al-Askari r21 | 
+2000     D-228 data entre       34
+       2000-01-21->(sem) Al-Mahalla x Al-Hilal de Benghazi r1 | data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)
+       2000-01-21->(sem) Al-Ittihad de Trípoli x Al-Hyad r1 | data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)
+       2000-01-21->(sem) Al-Jadida x Al-Shat r1 | data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)
+2000     outro                  1
+       2000-05-12->(sem) Al-Ahli de Trípoli x Al-Hilal de Benghazi r | 
+2001/02  D-228 data entre       49
+       2001-10-19->(sem) Al-Akhdar x Rafik de Sorman r5 | data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)
+       2001-10-19->(sem) Al-Tahaddi x Al-Olympique r5 | data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)
+       2001-10-19->(sem) Al-Murooj x Al-Ahli de Trípoli r5 | data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)
+2002/03  D-228 data entre       7
+       2002-10-25->(sem) Al-Ahli de Trípoli x Al-Tahaddi r6 | data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)
+       2002-10-25->(sem) Al-Wifaq de Sabratha x Al-Tersana r6 | data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)
+       2002-10-25->(sem) Al-Madina de Trípoli x Rafik de Sorman r6 | also reported 2-1; data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)
+2025/26  trocou                 5
+       2026-01-21->2026-04-09 Al-Soukour x Al-Ittihad Al-Askari r15 | 
+       2026-01-27->2026-04-14 Al-Sadaqa x Al-Soukour r16 | 
+       2026-02-02->2026-04-19 Al-Soukour x Al-Anwar r17 | 
+       2026-02-07->2026-04-24 Al-Hilal de Benghazi x Al-Soukour r18 | 
+       2026-02-09->2026-04-26 Al-Ittihad de Gharyan x Al-Ittihad de Trípoli r18 | 
+TOTAL {'trocou': 39, 'D-228 data entre': 90, 'outro': 1}

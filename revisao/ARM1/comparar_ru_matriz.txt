@@ -1,0 +1,383 @@
+arm-1 1992 PLACAR Ararat Yerevan x Malatia ru {'10:0': 1} pacote {}
+arm-1 1992 PLACAR Urartu x Malatia ru {'12:0': 1} pacote {}
+arm-1 1992 PLACAR Pyunik x Malatia ru {'5:0': 1} pacote {}
+arm-1 1992 PLACAR Erebuni-Homenmen x Malatia ru {'5:1': 1} pacote {}
+arm-1 1992 PLACAR Nairi x Malatia ru {'4:3': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Ararat Yerevan ru {'0:12': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Urartu ru {'1:7': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Pyunik ru {'1:12': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Lernagorts Kapan ru {'0:4': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Erebuni-Homenmen ru {'0:11': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Nairi ru {'0:3': 1} pacote {}
+arm-1 1992 PLACAR Lori x Alashkert ru {} pacote {'3:3': 1}
+arm-1 1992 PLACAR Lori x Akhtamar ru {} pacote {'5:1': 1}
+arm-1 1992 PLACAR Alashkert x Malatia ru {'3:4': 1} pacote {}
+arm-1 1992 PLACAR Alashkert x Yeghvard ru {'4:0': 1} pacote {}
+arm-1 1992 PLACAR Alashkert x Akhtamar ru {'4:2': 1} pacote {}
+arm-1 1992 PLACAR Shirak x Malatia ru {'1:0': 1} pacote {}
+arm-1 1992 PLACAR Kotayk x Malatia ru {'2:1': 1} pacote {}
+arm-1 1992 PLACAR Van Yerevan x Malatia ru {'3:0': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Shirak ru {'0:1': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Kotayk ru {'2:1': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Van Yerevan ru {'1:2': 1} pacote {}
+arm-1 1992 PLACAR Malatia x BMA-Arai Echmiadzin ru {'5:4': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Arabkir ru {'3:2': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Kasakh ru {'5:1': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Shengavit ru {'6:0': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Impuls ru {'3:2': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Aznavour ru {'3:1': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Armavir ru {'3:0': 1} pacote {}
+arm-1 1992 PLACAR Malatia x Debed ru {'9:0': 1} pacote {}
+arm-1 1992 PLACAR BMA-Arai Echmiadzin x Malatia ru {'1:1': 1} pacote {}
+arm-1 1992 PLACAR Arabkir x Malatia ru {'2:2': 1} pacote {}
+arm-1 1992 PLACAR Kasakh x Malatia ru {'2:10': 1} pacote {}
+arm-1 1992 PLACAR Shengavit x Malatia ru {'1:3': 1} pacote {}
+arm-1 1992 PLACAR Impuls x Malatia ru {'1:4': 1, '+:-': 1} pacote {'3:0': 1}
+arm-1 1992 PLACAR Aznavour x Malatia ru {'0:4': 1} pacote {}
+arm-1 1992 PLACAR Armavir x Malatia ru {'0:9': 1} pacote {}
+arm-1 1992 PLACAR Debed x Malatia ru {'2:2': 1} pacote {}
+arm-1 1992 PLACAR Lernagorts Kapan x Arabkir ru {'3:0': 1} pacote {'0:3': 1}
+arm-1 1992 PLACAR Aznavour x Lori ru {'3:1': 1} pacote {'6:1': 1}
+arm-1 1992 PLACAR Aznavour x Nig Aparan ru {'6:1': 1} pacote {'3:1': 1}
+arm-1 1992 PLACAR Lori x Armavir ru {'5:1': 1} pacote {}
+arm-1 1992 PLACAR Lori x Debed ru {'3:3': 1} pacote {}
+arm-1 1992 PLACAR Alashkert x Shengavit ru {'2:4': 1} pacote {'3:4': 1}
+arm-1 1992 {'jogos ru': 407, 'iguais': 354, 'diferentes': 43, 'W.O.': 10}
+arm-1 1993 {'jogos ru': 210, 'iguais': 202, 'W.O.': 8}
+arm-1 1994 {'jogos ru': 210, 'iguais': 204, 'W.O.': 6}
+arm-1 1995 PLACAR Araks Ararat x Erebuni-Homenmen ru {'0:0': 1} pacote {'1:0': 1}
+arm-1 1995 PLACAR Aznavour x Shirak ru {'0:2': 1} pacote {'0:1': 1}
+arm-1 1995 PLACAR Aznavour x Araks Ararat ru {'4:3': 1} pacote {'3:2': 1}
+arm-1 1995 PLACAR Yerazank x Zangezour ru {'2:3': 1} pacote {'0:0': 1}
+arm-1 1995 PLACAR Kotayk x Pyunik ru {'3:2': 1} pacote {'2:1': 1}
+arm-1 1995 {'jogos ru': 60, 'iguais': 55, 'diferentes': 5}
+arm-1 1995/96 sem matriz no ru
+arm-1 1996/97 sem matriz no ru
+arm-1 1997 PLACAR Pyunik x Lernayin Artsakh ru {'3:2': 1} pacote {'3:1': 1}
+arm-1 1997 PLACAR Ararat Yerevan x Araks Ararat ru {'3:0': 1} pacote {'3:1': 1}
+arm-1 1997 PLACAR Ararat Yerevan x Dvin Artashat ru {'2:2': 1} pacote {'3:1': 1}
+arm-1 1997 PLACAR Dvin Artashat x Ararat Yerevan ru {'1:3': 1} pacote {'2:2': 1}
+arm-1 1997 {'jogos ru': 90, 'iguais': 86, 'diferentes': 4}
+arm-1 1998 PLACAR Araks Ararat x Dvin Artashat ru {'3:1': 1} pacote {'2:0': 1}
+arm-1 1998 PLACAR Ararat Yerevan x Pyunik ru {'4:0': 1} pacote {'2:1': 1}
+arm-1 1998 PLACAR Ararat Yerevan x Aragats Gyumri ru {'5:0': 1} pacote {'3:0': 1}
+arm-1 1998 PLACAR Erebuni-Homenmen x FC Yerevan ru {'2:1': 1} pacote {'2:0': 1}
+arm-1 1998 PLACAR Pyunik x Ararat Yerevan ru {'1:2': 1} pacote {'0:4': 1}
+arm-1 1998 PLACAR Dvin Artashat x Araks Ararat ru {'0:2': 1} pacote {'1:3': 1}
+arm-1 1998 PLACAR Dvin Artashat x Lernayin Artsakh ru {} pacote {'4:1': 1}
+arm-1 1998 PLACAR Dvin Artashat x Aragats Gyumri ru {} pacote {'6:3': 1}
+arm-1 1998 PLACAR Lernayin Artsakh x Dvin Artashat ru {} pacote {'1:4': 1}
+arm-1 1998 PLACAR Lernayin Artsakh x Aragats Gyumri ru {} pacote {'2:0': 1}
+arm-1 1998 PLACAR Aragats Gyumri x Dvin Artashat ru {} pacote {'1:3': 1}
+arm-1 1998 PLACAR Aragats Gyumri x Lernayin Artsakh ru {} pacote {'0:2': 1}
+arm-1 1998 {'jogos ru': 102, 'iguais': 94, 'W.O.': 2, 'diferentes': 6}
+arm-1 1999 alvos sem par: ['Лернаин Арцах']
+arm-1 1999 PLACAR Shirak x Dvin Artashat ru {'4:0': 1} pacote {'4:1': 1}
+arm-1 1999 PLACAR Araks Ararat x Kilikia ru {'1:0': 1, '0:1': 1} pacote {'3:1': 1, '1:1': 1}
+arm-1 1999 PLACAR Zvartnots-AAL x Dvin Artashat ru {'4:1': 1, '+:-': 1} pacote {'6:1': 1, '3:0': 1}
+arm-1 1999 PLACAR Kilikia x Araks Ararat ru {'1:3': 1, '1:1': 1} pacote {'0:1': 1, '1:0': 1}
+arm-1 1999 PLACAR Kilikia x Dvin Artashat ru {'+:-': 1} pacote {'1:1': 1}
+arm-1 1999 PLACAR Dvin Artashat x Zvartnots-AAL ru {'0:5': 1} pacote {'0:3': 1}
+arm-1 1999 PLACAR Dvin Artashat x Kilikia ru {'1:1': 1} pacote {'0:3': 1}
+arm-1 1999 {'jogos ru': 144, 'iguais': 126, 'diferentes': 10, 'W.O.': 8}
+arm-1 2000 {'jogos ru': 112, 'iguais': 104, 'W.O.': 8}
+arm-1 2001 alvos sem par: ['Спартак (футбольный клуб, Ереван)']
+arm-1 2001 PLACAR Mika x Lernagorts Kapan ru {'3:1': 1} pacote {'2:1': 1}
+arm-1 2001 {'jogos ru': 110, 'iguais': 106, 'W.O.': 3, 'diferentes': 1}
+arm-1 2002 PLACAR Ararat Yerevan x Urartu ru {'2:2': 1} pacote {'1:2': 1}
+arm-1 2002 {'jogos ru': 132, 'iguais': 130, 'W.O.': 1, 'diferentes': 1}
+arm-1 2003 sem matriz no ru
+arm-1 2004 sem matriz no ru
+arm-1 2005 sem matriz no ru
+arm-1 2006 sem matriz no ru
+arm-1 2007 alvos sem par: ['Лернаин Арцах']
+arm-1 2007 PLACAR Ararat Yerevan x Urartu ru {'1:0': 1, '5:0': 1} pacote {'2:1': 1, '0:6': 1}
+arm-1 2007 PLACAR Ararat Yerevan x Gandzasar Kapan ru {'-:-': 1, '2:0': 1} pacote {'1:0': 1, '5:4': 1}
+arm-1 2007 PLACAR Ararat Yerevan x Kilikia ru {'0:0': 1, '2:0': 1} pacote {'5:0': 1, '2:1': 1}
+arm-1 2007 PLACAR Ararat Yerevan x Mika ru {'0:6': 1, '5:4': 1} pacote {'2:0': 1, '1:2': 1}
+arm-1 2007 PLACAR Ararat Yerevan x Pyunik ru {'2:1': 1, '-:-': 1} pacote {'0:0': 1, '0:6': 1}
+arm-1 2007 PLACAR Ararat Yerevan x Ulisses ru {'1:2': 1, '0:6': 1} pacote {'2:0': 1, '0:0': 1}
+arm-1 2007 PLACAR Ararat Yerevan x Shirak ru {'0:0': 1} pacote {'1:0': 1}
+arm-1 2007 PLACAR Urartu x Ararat Yerevan ru {} pacote {'2:0': 1}
+arm-1 2007 PLACAR Urartu x Gandzasar Kapan ru {'-:-': 1, '1:1': 1} pacote {'2:3': 1, '3:0': 1}
+arm-1 2007 PLACAR Urartu x Kilikia ru {'1:2': 1} pacote {'3:0': 1}
+arm-1 2007 PLACAR Urartu x Mika ru {'3:0': 1} pacote {'1:1': 1, '0:1': 1}
+arm-1 2007 PLACAR Urartu x Pyunik ru {'2:0': 1, '-:-': 1} pacote {'1:2': 1, '2:1': 1}
+arm-1 2007 PLACAR Urartu x Ulisses ru {'0:1': 1, '2:1': 1} pacote {'2:0': 1, '1:2': 1}
+arm-1 2007 PLACAR Urartu x Shirak ru {'1:2': 1} pacote {'3:0': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Ararat Yerevan ru {'0:1': 1} pacote {'2:1': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Urartu ru {'2:0': 1} pacote {'0:1': 1, '3:2': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Kilikia ru {'0:1': 1, '0:0': 1} pacote {'2:0': 1, '4:0': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Mika ru {'3:2': 1} pacote {'0:2': 1, '1:1': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Pyunik ru {'4:0': 1, '-:-': 1} pacote {'0:1': 1, '0:0': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Ulisses ru {'1:1': 1} pacote {'1:2': 1}
+arm-1 2007 PLACAR Gandzasar Kapan x Shirak ru {'1:2': 1} pacote {'0:0': 1}
+arm-1 2007 PLACAR Kilikia x Ararat Yerevan ru {'0:3': 1} pacote {'1:3': 1}
+arm-1 2007 PLACAR Kilikia x Urartu ru {'0:0': 1} pacote {'0:3': 1, '0:6': 1}
+arm-1 2007 PLACAR Kilikia x Gandzasar Kapan ru {'-:-': 1, '1:2': 1} pacote {'0:0': 1, '0:2': 1}
+arm-1 2007 PLACAR Kilikia x Mika ru {'0:6': 1} pacote {'1:2': 1}
+arm-1 2007 PLACAR Kilikia x Pyunik ru {'-:-': 1} pacote {'0:5': 1, '0:2': 1}
+arm-1 2007 PLACAR Kilikia x Ulisses ru {'0:2': 2} pacote {'0:0': 1, '1:2': 1}
+arm-1 2007 PLACAR Kilikia x Shirak ru {'1:2': 1} pacote {'1:4': 1}
+arm-1 2007 PLACAR Mika x Ararat Yerevan ru {'1:1': 1} pacote {'4:1': 1}
+arm-1 2007 PLACAR Mika x Urartu ru {'3:2': 1, '2:1': 1} pacote {'1:1': 1, '0:2': 1}
+arm-1 2007 PLACAR Mika x Gandzasar Kapan ru {'-:-': 1} pacote {'3:2': 1, '1:0': 1}
+arm-1 2007 PLACAR Mika x Kilikia ru {'1:2': 1, '7:0': 1} pacote {'2:1': 1, '3:1': 1}
+arm-1 2007 PLACAR Mika x Pyunik ru {'3:1': 1, '-:-': 1} pacote {'1:2': 1, '1:0': 1}
+arm-1 2007 PLACAR Mika x Ulisses ru {'1:0': 1} pacote {'7:0': 1, '1:1': 1}
+arm-1 2007 PLACAR Mika x Shirak ru {'1:1': 1} pacote {'3:1': 1}
+arm-1 2007 PLACAR Pyunik x Ararat Yerevan ru {'5:1': 1} pacote {'4:1': 1}
+arm-1 2007 PLACAR Pyunik x Urartu ru {'1:0': 1, '2:0': 1} pacote {'5:1': 1, '0:3': 1}
+arm-1 2007 PLACAR Pyunik x Gandzasar Kapan ru {'-:-': 1} pacote {'1:2': 1}
+arm-1 2007 PLACAR Pyunik x Kilikia ru {'5:0': 1} pacote {'2:0': 2}
+arm-1 2007 PLACAR Pyunik x Mika ru {'0:3': 1, '1:2': 1} pacote {'1:0': 2}
+arm-1 2007 PLACAR Pyunik x Ulisses ru {'1:0': 1} pacote {'5:0': 1, '3:0': 1}
+arm-1 2007 PLACAR Pyunik x Shirak ru {'3:0': 1} pacote {'1:2': 1}
+arm-1 2007 PLACAR Ulisses x Ararat Yerevan ru {'2:3': 1} pacote {'2:2': 1}
+arm-1 2007 PLACAR Ulisses x Urartu ru {'0:2': 1, '2:0': 1} pacote {'2:3': 1, '2:1': 1}
+arm-1 2007 PLACAR Ulisses x Gandzasar Kapan ru {'-:-': 1} pacote {'0:2': 1}
+arm-1 2007 PLACAR Ulisses x Kilikia ru {'1:2': 1} pacote {'2:0': 1, '1:0': 1}
+arm-1 2007 PLACAR Ulisses x Mika ru {'2:1': 1} pacote {'0:0': 1}
+arm-1 2007 PLACAR Ulisses x Pyunik ru {'1:0': 1, '-:-': 1} pacote {'1:2': 1, '0:3': 1}
+arm-1 2007 PLACAR Ulisses x Shirak ru {} pacote {'0:2': 1}
+arm-1 2007 PLACAR Shirak x Ararat Yerevan ru {'0:0': 1} pacote {'0:2': 1}
+arm-1 2007 PLACAR Shirak x Urartu ru {'0:1': 1} pacote {'1:1': 1}
+arm-1 2007 PLACAR Shirak x Gandzasar Kapan ru {'-:-': 1, '1:0': 1} pacote {'0:0': 1, '2:1': 1}
+arm-1 2007 PLACAR Shirak x Kilikia ru {'1:5': 1, '3:1': 1} pacote {'0:1': 1, '2:1': 1}
+arm-1 2007 PLACAR Shirak x Mika ru {'1:1': 1, '2:1': 1} pacote {'1:0': 1, '0:0': 1}
+arm-1 2007 PLACAR Shirak x Pyunik ru {'2:1': 1, '-:-': 1} pacote {'1:5': 1, '2:0': 1}
+arm-1 2007 PLACAR Shirak x Ulisses ru {'0:0': 1, '2:0': 1} pacote {'3:1': 1, '0:1': 1}
+arm-1 2007 {'jogos ru': 100, 'iguais': 21, 'diferentes': 79}
+arm-1 2008 PLACAR Ararat Yerevan x Urartu ru {'0:1': 1, '5:0': 1} pacote {'1:0': 2}
+arm-1 2008 PLACAR Ararat Yerevan x Gandzasar Kapan ru {'2:1': 1, '0:0': 1} pacote {'0:1': 1, '2:0': 1}
+arm-1 2008 PLACAR Ararat Yerevan x Kilikia ru {'2:1': 1, '3:1': 1} pacote {'5:0': 1, '2:2': 1}
+arm-1 2008 PLACAR Ararat Yerevan x Mika ru {'1:0': 1} pacote {'2:1': 1, '4:1': 1}
+arm-1 2008 PLACAR Ararat Yerevan x Pyunik ru {'2:0': 1, '2:2': 1} pacote {'0:0': 1, '0:1': 1}
+arm-1 2008 PLACAR Ararat Yerevan x Ulisses ru {'4:1': 1, '0:1': 1} pacote {'3:1': 1, '2:0': 1}
+arm-1 2008 PLACAR Ararat Yerevan x Shirak ru {'2:0': 1} pacote {'2:1': 1}
+arm-1 2008 PLACAR Urartu x Ararat Yerevan ru {} pacote {'2:2': 1}
+arm-1 2008 PLACAR Urartu x Gandzasar Kapan ru {'0:1': 2} pacote {'1:1': 1, '0:0': 1}
+arm-1 2008 PLACAR Urartu x Kilikia ru {'2:0': 1, '1:0': 1} pacote {'4:2': 1, '4:1': 1}
+arm-1 2008 PLACAR Urartu x Mika ru {'2:2': 1} pacote {'0:1': 1, '2:1': 1}
+arm-1 2008 PLACAR Urartu x Pyunik ru {'0:0': 1, '4:1': 1} pacote {'0:1': 1, '1:4': 1}
+arm-1 2008 PLACAR Urartu x Ulisses ru {'2:1': 1, '1:4': 1} pacote {'1:0': 1, '1:1': 1}
+arm-1 2008 PLACAR Urartu x Shirak ru {'1:1': 1} pacote {'2:0': 1}
+arm-1 2008 PLACAR Gandzasar Kapan x Urartu ru {'3:1': 1} pacote {'0:0': 1, '1:0': 1}
+arm-1 2008 PLACAR Gandzasar Kapan x Kilikia ru {'2:0': 1, '4:1': 1} pacote {'3:1': 1, '2:2': 1}
+arm-1 2008 PLACAR Gandzasar Kapan x Mika ru {'0:0': 1} pacote {'1:3': 1}
+arm-1 2008 PLACAR Gandzasar Kapan x Pyunik ru {'2:2': 1} pacote {'1:0': 1, '3:0': 1}
+arm-1 2008 PLACAR Gandzasar Kapan x Ulisses ru {'1:0': 1, '3:0': 1} pacote {'4:1': 1, '0:0': 1}
+arm-1 2008 PLACAR Gandzasar Kapan x Shirak ru {'0:0': 1} pacote {'2:0': 1}
+arm-1 2008 PLACAR Kilikia x Ararat Yerevan ru {'1:1': 1} pacote {'1:5': 1}
+arm-1 2008 PLACAR Kilikia x Urartu ru {'1:2': 1} pacote {'1:1': 1, '0:1': 1}
+arm-1 2008 PLACAR Kilikia x Gandzasar Kapan ru {'0:3': 2} pacote {'1:2': 2}
+arm-1 2008 PLACAR Kilikia x Mika ru {'0:1': 1} pacote {'0:3': 1}
+arm-1 2008 PLACAR Kilikia x Pyunik ru {'1:2': 1} pacote {'0:3': 1, '0:1': 1}
+arm-1 2008 PLACAR Kilikia x Ulisses ru {'1:5': 1, '0:1': 1} pacote {'0:3': 1, '1:1': 1}
+arm-1 2008 PLACAR Kilikia x Shirak ru {'1:1': 1} pacote {'2:1': 1}
+arm-1 2008 PLACAR Mika x Ararat Yerevan ru {'1:3': 1} pacote {'3:1': 1}
+arm-1 2008 PLACAR Mika x Urartu ru {'2:1': 1, '1:0': 1} pacote {'1:3': 1, '1:1': 1}
+arm-1 2008 PLACAR Mika x Gandzasar Kapan ru {} pacote {'2:1': 1}
+arm-1 2008 PLACAR Mika x Pyunik ru {'3:1': 1} pacote {'0:1': 1}
+arm-1 2008 PLACAR Mika x Ulisses ru {'0:1': 1} pacote {'1:0': 1, '0:0': 1}
+arm-1 2008 PLACAR Mika x Shirak ru {'0:0': 1} pacote {'3:1': 1}
+arm-1 2008 PLACAR Pyunik x Ararat Yerevan ru {'2:0': 1} pacote {'0:1': 1, '2:1': 1}
+arm-1 2008 PLACAR Pyunik x Urartu ru {'1:1': 1} pacote {'1:0': 1}
+arm-1 2008 PLACAR Pyunik x Gandzasar Kapan ru {} pacote {'4:1': 1}
+arm-1 2008 PLACAR Pyunik x Kilikia ru {'0:2': 1, '1:0': 1} pacote {'2:0': 1, '3:1': 1}
+arm-1 2008 PLACAR Pyunik x Mika ru {'0:1': 1, '1:0': 1} pacote {'1:1': 1, '3:0': 1}
+arm-1 2008 PLACAR Pyunik x Ulisses ru {'3:0': 1} pacote {'1:0': 1, '3:1': 1}
+arm-1 2008 PLACAR Pyunik x Shirak ru {'3:1': 1} pacote {'0:2': 1}
+arm-1 2008 PLACAR Ulisses x Ararat Yerevan ru {'0:1': 1} pacote {'0:2': 1}
+arm-1 2008 PLACAR Ulisses x Urartu ru {'3:0': 1} pacote {'0:1': 1}
+arm-1 2008 PLACAR Ulisses x Gandzasar Kapan ru {'0:2': 1} pacote {'1:2': 1}
+arm-1 2008 PLACAR Ulisses x Kilikia ru {'0:1': 1} pacote {'3:0': 1, '1:1': 1}
+arm-1 2008 PLACAR Ulisses x Pyunik ru {'1:2': 1} pacote {'1:0': 1}
+arm-1 2008 PLACAR Ulisses x Shirak ru {} pacote {'0:1': 1}
+arm-1 2008 PLACAR Shirak x Ararat Yerevan ru {'0:2': 1} pacote {'1:2': 1}
+arm-1 2008 PLACAR Shirak x Urartu ru {'2:1': 1} pacote {'1:1': 1}
+arm-1 2008 PLACAR Shirak x Gandzasar Kapan ru {'0:0': 1, '0:1': 1} pacote {'2:1': 1, '0:3': 1}
+arm-1 2008 PLACAR Shirak x Kilikia ru {'0:0': 1} pacote {'0:2': 1, '1:0': 1}
+arm-1 2008 PLACAR Shirak x Mika ru {'1:2': 1, '1:1': 1} pacote {'0:0': 1, '0:1': 1}
+arm-1 2008 PLACAR Shirak x Pyunik ru {'0:3': 1, '1:0': 1} pacote {'0:1': 1, '1:2': 1}
+arm-1 2008 PLACAR Shirak x Ulisses ru {'0:1': 1, '1:2': 1} pacote {'0:0': 2}
+arm-1 2008 {'jogos ru': 98, 'iguais': 29, 'diferentes': 69}
+arm-1 2009 PLACAR Ararat Yerevan x Urartu ru {'0:2': 2} pacote {'0:3': 1, '1:1': 1}
+arm-1 2009 PLACAR Ararat Yerevan x Gandzasar Kapan ru {'0:1': 1} pacote {'1:2': 1}
+arm-1 2009 PLACAR Ararat Yerevan x Kilikia ru {'0:1': 1, '1:3': 1} pacote {'0:2': 1, '1:1': 1}
+arm-1 2009 PLACAR Ararat Yerevan x Mika ru {'1:1': 1} pacote {'0:1': 1, '2:2': 1}
+arm-1 2009 PLACAR Ararat Yerevan x Pyunik ru {'1:2': 1, '1:1': 1} pacote {'0:2': 1, '1:0': 1}
+arm-1 2009 PLACAR Ararat Yerevan x Ulisses ru {'2:2': 1, '1:0': 1} pacote {'0:1': 1, '1:1': 1}
+arm-1 2009 PLACAR Ararat Yerevan x Shirak ru {'1:1': 1} pacote {'1:3': 1}
+arm-1 2009 PLACAR Urartu x Ararat Yerevan ru {} pacote {'0:0': 1}
+arm-1 2009 PLACAR Urartu x Gandzasar Kapan ru {'1:2': 1, '1:4': 1} pacote {'1:0': 1, '0:1': 1}
+arm-1 2009 PLACAR Urartu x Kilikia ru {'1:3': 1, '5:1': 1} pacote {'3:0': 1, '5:0': 1}
+arm-1 2009 PLACAR Urartu x Mika ru {'0:0': 1} pacote {'1:2': 1, '2:1': 1}
+arm-1 2009 PLACAR Urartu x Pyunik ru {'0:1': 1, '5:0': 1} pacote {'1:4': 1, '1:0': 1}
+arm-1 2009 PLACAR Urartu x Ulisses ru {'2:1': 1, '1:0': 1} pacote {'1:3': 1, '2:3': 1}
+arm-1 2009 PLACAR Urartu x Shirak ru {'2:3': 1} pacote {'5:1': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Ararat Yerevan ru {'2:1': 1} pacote {'2:3': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Urartu ru {'1:0': 1} pacote {'2:1': 1, '1:2': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Kilikia ru {'1:2': 1, '2:1': 1} pacote {'1:0': 1, '4:1': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Mika ru {'2:3': 1, '1:2': 1} pacote {'0:2': 1, '3:1': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Pyunik ru {'4:1': 1} pacote {'0:4': 1, '0:2': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Ulisses ru {'3:1': 1, '0:2': 1} pacote {'1:2': 1, '0:3': 1}
+arm-1 2009 PLACAR Gandzasar Kapan x Shirak ru {'0:3': 1} pacote {'2:1': 1}
+arm-1 2009 PLACAR Kilikia x Ararat Yerevan ru {'0:2': 1} pacote {'0:0': 1}
+arm-1 2009 PLACAR Kilikia x Urartu ru {'2:1': 1} pacote {'0:2': 1, '1:1': 1}
+arm-1 2009 PLACAR Kilikia x Gandzasar Kapan ru {'1:2': 1, '1:3': 1} pacote {'2:1': 1, '0:1': 1}
+arm-1 2009 PLACAR Kilikia x Mika ru {'0:0': 1, '1:1': 1} pacote {'1:2': 1, '3:2': 1}
+arm-1 2009 PLACAR Kilikia x Pyunik ru {'0:1': 1} pacote {'1:3': 1, '0:3': 1}
+arm-1 2009 PLACAR Kilikia x Ulisses ru {'3:2': 1} pacote {'0:1': 1}
+arm-1 2009 PLACAR Kilikia x Shirak ru {'0:3': 1} pacote {'1:1': 1}
+arm-1 2009 PLACAR Mika x Ararat Yerevan ru {'2:3': 1} pacote {'5:1': 1}
+arm-1 2009 PLACAR Mika x Urartu ru {'2:0': 1, '2:1': 1} pacote {'2:3': 1, '3:1': 1}
+arm-1 2009 PLACAR Mika x Gandzasar Kapan ru {'2:2': 1} pacote {'2:0': 1, '3:1': 1}
+arm-1 2009 PLACAR Mika x Kilikia ru {'0:0': 1, '3:2': 1} pacote {'2:1': 2}
+arm-1 2009 PLACAR Mika x Pyunik ru {'3:1': 1, '2:1': 1} pacote {'2:2': 1, '2:0': 1}
+arm-1 2009 PLACAR Mika x Ulisses ru {} pacote {'0:0': 1}
+arm-1 2009 PLACAR Mika x Shirak ru {'2:0': 1} pacote {'3:2': 1}
+arm-1 2009 PLACAR Pyunik x Ararat Yerevan ru {'1:0': 1} pacote {'6:0': 1}
+arm-1 2009 PLACAR Pyunik x Urartu ru {'0:0': 1} pacote {'1:0': 1}
+arm-1 2009 PLACAR Pyunik x Gandzasar Kapan ru {'3:0': 1} pacote {'0:0': 1, '7:0': 1}
+arm-1 2009 PLACAR Pyunik x Kilikia ru {'3:2': 1, '4:0': 1} pacote {'1:0': 2}
+arm-1 2009 PLACAR Pyunik x Mika ru {'6:0': 1, '1:0': 1} pacote {'3:0': 1, '4:0': 1}
+arm-1 2009 PLACAR Pyunik x Ulisses ru {'4:0': 1} pacote {'3:2': 1, '2:1': 1}
+arm-1 2009 PLACAR Pyunik x Shirak ru {'2:1': 1} pacote {'4:0': 1}
+arm-1 2009 PLACAR Ulisses x Ararat Yerevan ru {'0:1': 1} pacote {'3:2': 1}
+arm-1 2009 PLACAR Ulisses x Urartu ru {'5:0': 1} pacote {'0:1': 1}
+arm-1 2009 PLACAR Ulisses x Gandzasar Kapan ru {'0:3': 1} pacote {'5:0': 1}
+arm-1 2009 PLACAR Ulisses x Kilikia ru {'3:0': 1} pacote {'1:0': 1, '4:0': 1}
+arm-1 2009 PLACAR Ulisses x Mika ru {'3:2': 1, '1:0': 1} pacote {'1:2': 1, '2:2': 1}
+arm-1 2009 PLACAR Ulisses x Pyunik ru {'1:2': 1, '4:0': 1} pacote {'0:3': 1, '1:1': 1}
+arm-1 2009 PLACAR Shirak x Ararat Yerevan ru {'1:2': 1} pacote {'2:2': 1}
+arm-1 2009 PLACAR Shirak x Urartu ru {'3:1': 1} pacote {'1:2': 1}
+arm-1 2009 PLACAR Shirak x Gandzasar Kapan ru {'0:4': 1} pacote {'2:1': 1}
+arm-1 2009 PLACAR Shirak x Kilikia ru {'0:0': 1} pacote {'3:1': 1, '1:1': 1}
+arm-1 2009 PLACAR Shirak x Mika ru {'2:2': 1, '0:0': 1} pacote {'0:4': 1, '0:1': 1}
+arm-1 2009 PLACAR Shirak x Pyunik ru {'2:1': 1, '1:1': 1} pacote {'0:0': 1, '1:3': 1}
+arm-1 2009 PLACAR Shirak x Ulisses ru {'1:3': 1} pacote {'0:0': 1}
+arm-1 2009 {'jogos ru': 98, 'iguais': 23, 'diferentes': 75, 'W.O.': 0}
+arm-1 2010 PLACAR Urartu x Gandzasar Kapan ru {'5:2': 1, '2:0': 1} pacote {'3:0': 1, '5:0': 1}
+arm-1 2010 PLACAR Urartu x Impuls ru {'2:0': 1, '1:1': 1} pacote {'5:2': 1, '6:1': 1}
+arm-1 2010 PLACAR Urartu x Kilikia ru {'5:1': 1} pacote {'1:0': 1}
+arm-1 2010 PLACAR Urartu x Mika ru {'5:0': 1} pacote {'2:0': 1, '2:1': 1}
+arm-1 2010 PLACAR Urartu x Pyunik ru {'6:1': 1, '1:0': 1} pacote {'1:1': 1, '2:2': 1}
+arm-1 2010 PLACAR Urartu x Ulisses ru {'2:1': 1, '2:2': 1} pacote {'2:0': 1, '0:2': 1}
+arm-1 2010 PLACAR Urartu x Shirak ru {'0:2': 1} pacote {'5:1': 1}
+arm-1 2010 PLACAR Gandzasar Kapan x Urartu ru {} pacote {'0:1': 1}
+arm-1 2010 PLACAR Gandzasar Kapan x Impuls ru {'1:1': 1, '1:6': 1} pacote {'1:2': 1, '1:0': 1}
+arm-1 2010 PLACAR Gandzasar Kapan x Kilikia ru {'0:1': 1, '1:0': 1} pacote {'3:0': 2}
+arm-1 2010 PLACAR Gandzasar Kapan x Mika ru {} pacote {'1:1': 1}
+arm-1 2010 PLACAR Gandzasar Kapan x Pyunik ru {'1:0': 1, '3:0': 1} pacote {'1:6': 1, '0:3': 1}
+arm-1 2010 PLACAR Gandzasar Kapan x Shirak ru {'0:3': 1} pacote {'1:0': 1}
+arm-1 2010 PLACAR Impuls x Urartu ru {'1:0': 1} pacote {'0:1': 1}
+arm-1 2010 PLACAR Impuls x Gandzasar Kapan ru {'0:3': 1} pacote {'1:0': 1, '1:1': 1}
+arm-1 2010 PLACAR Impuls x Kilikia ru {'2:1': 1} pacote {'2:0': 1}
+arm-1 2010 PLACAR Impuls x Mika ru {'0:1': 1, '1:1': 1} pacote {'2:2': 1, '2:1': 1}
+arm-1 2010 PLACAR Impuls x Pyunik ru {'2:0': 1} pacote {'0:0': 1, '1:1': 1}
+arm-1 2010 PLACAR Impuls x Ulisses ru {'1:1': 1} pacote {'0:3': 1}
+arm-1 2010 PLACAR Kilikia x Urartu ru {'3:1': 1} pacote {'1:2': 1}
+arm-1 2010 PLACAR Kilikia x Gandzasar Kapan ru {'0:1': 1} pacote {'3:1': 1, '0:2': 1}
+arm-1 2010 PLACAR Kilikia x Impuls ru {'1:1': 1, '0:3': 1} pacote {'0:1': 1, '0:0': 1}
+arm-1 2010 PLACAR Kilikia x Mika ru {'1:2': 1, '0:2': 1} pacote {'1:1': 1, '1:4': 1}
+arm-1 2010 PLACAR Kilikia x Pyunik ru {'0:0': 1} pacote {'0:3': 1, '0:1': 1}
+arm-1 2010 PLACAR Kilikia x Ulisses ru {'1:4': 1, '0:1': 1} pacote {'1:3': 1, '0:3': 1}
+arm-1 2010 PLACAR Kilikia x Shirak ru {'0:3': 1} pacote {'3:1': 1}
+arm-1 2010 PLACAR Mika x Urartu ru {'2:0': 1} pacote {'0:1': 1}
+arm-1 2010 PLACAR Mika x Impuls ru {'0:2': 1} pacote {'1:0': 1, '2:0': 1}
+arm-1 2010 PLACAR Mika x Kilikia ru {'0:1': 1, '6:1': 1} pacote {'2:0': 1, '4:1': 1}
+arm-1 2010 PLACAR Mika x Pyunik ru {'2:0': 1, '4:1': 1} pacote {'0:2': 1, '1:3': 1}
+arm-1 2010 PLACAR Mika x Ulisses ru {'1:3': 1} pacote {'0:1': 1, '2:3': 1}
+arm-1 2010 PLACAR Mika x Shirak ru {'2:3': 1} pacote {'6:1': 1}
+arm-1 2010 PLACAR Pyunik x Urartu ru {'0:1': 1} pacote {'1:0': 1}
+arm-1 2010 PLACAR Pyunik x Gandzasar Kapan ru {'4:2': 1} pacote {'0:1': 1}
+arm-1 2010 PLACAR Pyunik x Impuls ru {'4:2': 1} pacote {'3:0': 1, '3:3': 1}
+arm-1 2010 PLACAR Pyunik x Kilikia ru {'1:0': 1, '4:1': 1} pacote {'4:2': 1, '5:0': 1}
+arm-1 2010 PLACAR Pyunik x Mika ru {'1:0': 1, '3:0': 1} pacote {'4:2': 1, '2:0': 1}
+arm-1 2010 PLACAR Pyunik x Ulisses ru {'2:0': 1} pacote {'1:0': 1, '5:1': 1}
+arm-1 2010 PLACAR Pyunik x Shirak ru {'5:1': 1} pacote {'4:1': 1}
+arm-1 2010 PLACAR Ulisses x Gandzasar Kapan ru {'2:0': 2} pacote {'1:0': 1, '2:1': 1}
+arm-1 2010 PLACAR Ulisses x Impuls ru {'0:0': 1, '3:1': 1} pacote {'2:0': 1, '1:2': 1}
+arm-1 2010 PLACAR Ulisses x Kilikia ru {'4:0': 1} pacote {'2:0': 1, '0:0': 1}
+arm-1 2010 PLACAR Ulisses x Mika ru {'1:0': 1, '2:1': 1} pacote {'0:0': 1, '1:2': 1}
+arm-1 2010 PLACAR Ulisses x Pyunik ru {'1:2': 1, '0:0': 1} pacote {'3:1': 1, '0:1': 1}
+arm-1 2010 PLACAR Ulisses x Shirak ru {} pacote {'4:0': 1}
+arm-1 2010 PLACAR Shirak x Urartu ru {'0:1': 1} pacote {'1:2': 1}
+arm-1 2010 PLACAR Shirak x Gandzasar Kapan ru {'4:1': 1} pacote {'0:2': 1}
+arm-1 2010 PLACAR Shirak x Impuls ru {'0:3': 1} pacote {'1:2': 1}
+arm-1 2010 PLACAR Shirak x Kilikia ru {'0:2': 1} pacote {'4:1': 1, '2:0': 1}
+arm-1 2010 PLACAR Shirak x Mika ru {'1:2': 1, '0:2': 1} pacote {'0:1': 2}
+arm-1 2010 PLACAR Shirak x Pyunik ru {'1:2': 1, '2:0': 1} pacote {'0:3': 1, '0:4': 1}
+arm-1 2010 PLACAR Shirak x Ulisses ru {'0:4': 1} pacote {'0:2': 1}
+arm-1 2010 {'jogos ru': 98, 'iguais': 28, 'diferentes': 70}
+arm-1 2011 PLACAR Ararat Yerevan x Urartu ru {'0:1': 1, '2:1': 1} pacote {'1:1': 1, '0:5': 1}
+arm-1 2011 PLACAR Ararat Yerevan x Gandzasar Kapan ru {'0:3': 1, '1:4': 1} pacote {'0:1': 2}
+arm-1 2011 PLACAR Ararat Yerevan x Impuls ru {'1:1': 1} pacote {'0:2': 1}
+arm-1 2011 PLACAR Ararat Yerevan x Mika ru {'0:5': 1} pacote {'0:3': 1, '1:1': 1}
+arm-1 2011 PLACAR Ararat Yerevan x Pyunik ru {'0:2': 1} pacote {'1:4': 1}
+arm-1 2011 PLACAR Ararat Yerevan x Ulisses ru {'0:1': 1} pacote {'1:2': 1}
+arm-1 2011 PLACAR Ararat Yerevan x Shirak ru {'1:2': 1} pacote {'2:1': 1}
+arm-1 2011 PLACAR Urartu x Ararat Yerevan ru {} pacote {'1:0': 1}
+arm-1 2011 PLACAR Urartu x Gandzasar Kapan ru {'2:2': 1, '3:4': 1} pacote {'0:1': 1, '0:0': 1}
+arm-1 2011 PLACAR Urartu x Impuls ru {'1:3': 1, '2:2': 1} pacote {'2:1': 1, '3:2': 1}
+arm-1 2011 PLACAR Urartu x Mika ru {'1:0': 1} pacote {'2:2': 1, '3:1': 1}
+arm-1 2011 PLACAR Urartu x Pyunik ru {'0:0': 1, '3:2': 1} pacote {'3:4': 1, '3:0': 1}
+arm-1 2011 PLACAR Urartu x Ulisses ru {'3:1': 1, '3:0': 1} pacote {'1:3': 1, '2:1': 1}
+arm-1 2011 PLACAR Urartu x Shirak ru {'2:1': 1} pacote {'2:2': 1}
+arm-1 2011 PLACAR Gandzasar Kapan x Urartu ru {'0:0': 1} pacote {'2:0': 1, '0:1': 1}
+arm-1 2011 PLACAR Gandzasar Kapan x Mika ru {'2:0': 1, '0:1': 1} pacote {'1:0': 1, '2:2': 1}
+arm-1 2011 PLACAR Gandzasar Kapan x Pyunik ru {'1:0': 1} pacote {'1:3': 1, '1:2': 1}
+arm-1 2011 PLACAR Gandzasar Kapan x Ulisses ru {'2:2': 1, '1:2': 1} pacote {'0:0': 1, '0:1': 1}
+arm-1 2011 PLACAR Gandzasar Kapan x Shirak ru {'0:1': 1} pacote {'1:0': 1}
+arm-1 2011 PLACAR Impuls x Ararat Yerevan ru {'1:0': 1} pacote {'2:1': 1}
+arm-1 2011 PLACAR Impuls x Urartu ru {'2:2': 1} pacote {'1:0': 1, '3:1': 1}
+arm-1 2011 PLACAR Impuls x Gandzasar Kapan ru {'1:0': 1, '0:1': 1} pacote {'2:2': 1, '1:1': 1}
+arm-1 2011 PLACAR Impuls x Mika ru {'2:1': 1, '3:1': 1} pacote {'1:0': 1, '0:2': 1}
+arm-1 2011 PLACAR Impuls x Pyunik ru {} pacote {'0:1': 1}
+arm-1 2011 PLACAR Impuls x Ulisses ru {'0:2': 1} pacote {'0:1': 1}
+arm-1 2011 PLACAR Impuls x Shirak ru {'1:1': 1} pacote {'2:1': 1}
+arm-1 2011 PLACAR Mika x Ararat Yerevan ru {'0:0': 1} pacote {'2:0': 1}
+arm-1 2011 PLACAR Mika x Urartu ru {'0:1': 1, '3:2': 1} pacote {'0:0': 2}
+arm-1 2011 PLACAR Mika x Gandzasar Kapan ru {} pacote {'1:0': 1}
+arm-1 2011 PLACAR Mika x Impuls ru {'2:3': 1, '0:0': 1} pacote {'3:2': 1, '2:1': 1}
+arm-1 2011 PLACAR Mika x Pyunik ru {'1:0': 1, '2:1': 1} pacote {'0:1': 1, '0:0': 1}
+arm-1 2011 PLACAR Mika x Ulisses ru {'0:0': 1} pacote {'2:3': 1, '0:1': 1}
+arm-1 2011 PLACAR Mika x Shirak ru {'0:1': 1} pacote {'0:0': 1}
+arm-1 2011 PLACAR Pyunik x Ararat Yerevan ru {'1:1': 1} pacote {'1:0': 1}
+arm-1 2011 PLACAR Pyunik x Urartu ru {'2:2': 1} pacote {'0:3': 1}
+arm-1 2011 PLACAR Pyunik x Gandzasar Kapan ru {'0:1': 1} pacote {'1:1': 2}
+arm-1 2011 PLACAR Pyunik x Impuls ru {'3:1': 1, '1:0': 1} pacote {'2:2': 2}
+arm-1 2011 PLACAR Pyunik x Mika ru {'1:0': 1, '0:3': 1} pacote {'0:1': 1, '1:2': 1}
+arm-1 2011 PLACAR Pyunik x Ulisses ru {'1:2': 1} pacote {'3:1': 1, '0:0': 1}
+arm-1 2011 PLACAR Pyunik x Shirak ru {'0:0': 1} pacote {'1:0': 1}
+arm-1 2011 PLACAR Ulisses x Ararat Yerevan ru {'1:0': 1} pacote {'5:0': 1}
+arm-1 2011 PLACAR Ulisses x Urartu ru {'0:0': 1, '0:1': 1} pacote {'1:0': 2}
+arm-1 2011 PLACAR Ulisses x Gandzasar Kapan ru {'1:2': 1, '1:0': 1} pacote {'0:0': 2}
+arm-1 2011 PLACAR Ulisses x Impuls ru {'1:0': 1} pacote {'0:1': 1, '2:1': 1}
+arm-1 2011 PLACAR Ulisses x Mika ru {'5:0': 1, '1:0': 1} pacote {'1:2': 1, '0:3': 1}
+arm-1 2011 PLACAR Ulisses x Pyunik ru {'0:0': 1, '2:1': 1} pacote {'1:0': 1, '1:1': 1}
+arm-1 2011 PLACAR Ulisses x Shirak ru {} pacote {'1:0': 1}
+arm-1 2011 PLACAR Shirak x Ararat Yerevan ru {'1:1': 1} pacote {'1:0': 1}
+arm-1 2011 PLACAR Shirak x Urartu ru {'2:1': 1} pacote {'1:1': 1}
+arm-1 2011 PLACAR Shirak x Gandzasar Kapan ru {'2:0': 1} pacote {'0:2': 1}
+arm-1 2011 PLACAR Shirak x Impuls ru {'1:3': 1} pacote {'2:1': 1, '2:3': 1}
+arm-1 2011 PLACAR Shirak x Mika ru {'0:2': 1} pacote {'1:1': 1}
+arm-1 2011 PLACAR Shirak x Pyunik ru {'3:0': 1, '2:3': 1} pacote {'2:0': 1, '0:0': 1}
+arm-1 2011 PLACAR Shirak x Ulisses ru {'1:1': 1, '0:0': 1} pacote {'1:3': 1, '0:2': 1}
+arm-1 2011 {'jogos ru': 98, 'iguais': 27, 'diferentes': 71}
+arm-1 2012/13 sem matriz no ru
+arm-1 2013/14 sem matriz no ru
+arm-1 2014/15 sem matriz no ru
+arm-1 2015/16 sem matriz no ru
+arm-1 2016/17 sem matriz no ru
+arm-1 2017/18 sem matriz no ru
+arm-1 2018/19 sem matriz no ru
+arm-1 2019/20 sem matriz no ru
+arm-1 2020/21 sem matriz no ru
+arm-1 2021/22 sem matriz no ru
+arm-1 2022/23 sem matriz no ru
+arm-1 2023/24 sem matriz no ru
+arm-1 2024/25 sem matriz no ru
+arm-1 2025/26 sem matriz no ru
+arm-1 TOTAL {'jogos ru': 2069, 'iguais': 1589, 'diferentes': 434, 'W.O.': 46}

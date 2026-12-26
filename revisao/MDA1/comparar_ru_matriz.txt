@@ -1,0 +1,325 @@
+mda-1 1992 alvos sem par: ['Агро (футбольный клуб)', 'Гагаузия (футбольный клуб)', 'Зимбру (футбольный клуб)', 'Кристалл (футбольный клуб, Фалешты)', 'Молдова (футбольный клуб, Боросений Ной)', 'Олимпия (футбольный клуб, Бельцы)', 'Прут (футбольный клуб)', 'Сперанца (футбольный клуб, Ниспорены)', 'Тигина (футбольный клуб)', 'Тилигул-Тирас', 'Торентул', 'Униспорт-Авто']
+mda-1 1992 {}
+mda-1 1992/93 alvos sem par: ['Агро (футбольный клуб)', 'Динамо (футбольный клуб, Бендеры)', 'Молдова (футбольный клуб, Боросений Ной)', 'Сперанца (футбольный клуб, Ниспорены)']
+mda-1 1992/93 {'jogos ru': 132, 'iguais': 131, 'W.O.': 1}
+mda-1 1993/94 alvos sem par: ['Молдова (футбольный клуб, Боросений Ной)', 'Сперанца (футбольный клуб, Ниспорены)']
+mda-1 1993/94 {'jogos ru': 182, 'iguais': 182}
+mda-1 1994/95 alvos sem par: ['МХМ 93']
+mda-1 1994/95 {'jogos ru': 156, 'iguais': 154, 'W.O.': 2}
+mda-1 1995/96 alvos sem par: ['Сперанца (футбольный клуб, Ниспорены)']
+mda-1 1995/96 {'jogos ru': 210, 'iguais': 201, 'W.O.': 9}
+mda-1 1996/97 alvos sem par: ['Динамо (футбольный клуб, Бендеры)', 'Рапид (футбольный клуб, Гидигич)', 'Сперанца (футбольный клуб, Ниспорены)']
+mda-1 1996/97 {'jogos ru': 156, 'iguais': 146, 'W.O.': 10}
+mda-1 1997/98 {'jogos ru': 182, 'iguais': 177, 'W.O.': 5}
+mda-1 1998/99 PLACAR Moldova-Gaz Chișinău x Zimbru Chișinău ru {'2:1': 1} pacote {}
+mda-1 1998/99 PLACAR Moldova-Gaz Chișinău x FC Tiraspol ru {'2:0': 1} pacote {}
+mda-1 1998/99 PLACAR Moldova-Gaz Chișinău x Tiligul-Tiras Tiraspol ru {'1:2': 1} pacote {}
+mda-1 1998/99 PLACAR Moldova-Gaz Chișinău x Roma Bălți ru {} pacote {'2:1': 1}
+mda-1 1998/99 PLACAR Moldova-Gaz Chișinău x Agro-Goliador Chișinău ru {} pacote {'2:0': 1}
+mda-1 1998/99 PLACAR Moldova-Gaz Chișinău x Unisport-Auto Chișinău ru {} pacote {'1:2': 1}
+mda-1 1998/99 PLACAR Roma Bălți x Zimbru Chișinău ru {'0:0': 1} pacote {}
+mda-1 1998/99 PLACAR Roma Bălți x FC Tiraspol ru {'+:-': 1, '0:0': 1} pacote {'3:0': 1}
+mda-1 1998/99 PLACAR Roma Bălți x Tiligul-Tiras Tiraspol ru {'0:0': 1} pacote {}
+mda-1 1998/99 PLACAR Roma Bălți x Moldova-Gaz Chișinău ru {} pacote {'0:0': 1}
+mda-1 1998/99 PLACAR Roma Bălți x Agro-Goliador Chișinău ru {} pacote {'0:0': 1}
+mda-1 1998/99 PLACAR Roma Bălți x Unisport-Auto Chișinău ru {} pacote {'0:0': 1}
+mda-1 1998/99 PLACAR Agro-Goliador Chișinău x Zimbru Chișinău ru {'1:3': 1} pacote {}
+mda-1 1998/99 PLACAR Agro-Goliador Chișinău x FC Tiraspol ru {'0:0': 1} pacote {}
+mda-1 1998/99 PLACAR Agro-Goliador Chișinău x Tiligul-Tiras Tiraspol ru {'1:1': 1} pacote {}
+mda-1 1998/99 PLACAR Agro-Goliador Chișinău x Moldova-Gaz Chișinău ru {} pacote {'1:3': 1}
+mda-1 1998/99 PLACAR Agro-Goliador Chișinău x Roma Bălți ru {} pacote {'0:0': 1}
+mda-1 1998/99 PLACAR Agro-Goliador Chișinău x Unisport-Auto Chișinău ru {} pacote {'1:1': 1}
+mda-1 1998/99 PLACAR Unisport-Auto Chișinău x Zimbru Chișinău ru {'0:1': 1} pacote {}
+mda-1 1998/99 PLACAR Unisport-Auto Chișinău x FC Tiraspol ru {'0:5': 1} pacote {}
+mda-1 1998/99 PLACAR Unisport-Auto Chișinău x Tiligul-Tiras Tiraspol ru {'1:0': 1} pacote {}
+mda-1 1998/99 PLACAR Unisport-Auto Chișinău x Moldova-Gaz Chișinău ru {} pacote {'0:1': 1}
+mda-1 1998/99 PLACAR Unisport-Auto Chișinău x Roma Bălți ru {} pacote {'0:5': 1}
+mda-1 1998/99 PLACAR Unisport-Auto Chișinău x Agro-Goliador Chișinău ru {} pacote {'1:0': 1}
+mda-1 1998/99 PLACAR Nistru Otaci x Roma Bălți ru {'0:0': 1} pacote {'1:0': 1}
+mda-1 1998/99 PLACAR Nistru Otaci x Agro-Goliador Chișinău ru {'1:0': 1} pacote {'0:0': 1}
+mda-1 1998/99 {'jogos ru': 122, 'iguais': 104, 'W.O.': 3, 'diferentes': 15}
+mda-1 2000/01 {'jogos ru': 112, 'iguais': 110, 'W.O.': 2}
+mda-1 2001/02 {'jogos ru': 112, 'iguais': 112}
+mda-1 2002/03 {'jogos ru': 84, 'iguais': 84}
+mda-1 2003/04 {'jogos ru': 112, 'iguais': 112}
+mda-1 2004/05 alvos sem par: ['Рапид (футбольный клуб, Гидигич)']
+mda-1 2004/05 {'jogos ru': 84, 'iguais': 84}
+mda-1 2005/06 alvos sem par: ['Динамо (футбольный клуб, Бендеры)']
+mda-1 2005/06 {'jogos ru': 84, 'iguais': 84}
+mda-1 2006/07 alvos sem par: ['Динамо (футбольный клуб, Бендеры)']
+mda-1 2006/07 {'jogos ru': 144, 'iguais': 144}
+mda-1 2007/08 alvos sem par: ['Зимбру (футбольный клуб)', 'Искра-Сталь', 'Нистру (футбольный клуб, Отачь)', 'Рапид (футбольный клуб, Гидигич)', 'Шериф (футбольный клуб)']
+mda-1 2007/08 PLACAR Dacia Chișinău x FC Tiraspol ru {} pacote {'0:0': 1}
+mda-1 2007/08 PLACAR Dacia Chișinău x Tiligul-Tiras Tiraspol ru {'2:0': 1} pacote {'3:0': 1}
+mda-1 2007/08 PLACAR Dacia Chișinău x Politehnica UTM Chișinău ru {} pacote {'2:0': 1}
+mda-1 2007/08 PLACAR FC Bălți x Dacia Chișinău ru {} pacote {'1:3': 1}
+mda-1 2007/08 PLACAR FC Bălți x FC Tiraspol ru {'1:1': 1} pacote {}
+mda-1 2007/08 PLACAR FC Bălți x Tiligul-Tiras Tiraspol ru {'1:0': 1} pacote {}
+mda-1 2007/08 PLACAR FC Bălți x FC Tighina ru {'2:2': 1} pacote {'1:0': 1}
+mda-1 2007/08 PLACAR FC Bălți x Politehnica UTM Chișinău ru {} pacote {'2:2': 1}
+mda-1 2007/08 {'jogos ru': 43, 'iguais': 39, 'diferentes': 4}
+mda-1 2008/09 alvos sem par: ['Академия УТМ', 'Нистру (футбольный клуб, Отачь)', 'Рапид (футбольный клуб, Гидигич)']
+mda-1 2008/09 PLACAR Dacia Chișinău x Sheriff Tiraspol ru {'3:0': 1} pacote {}
+mda-1 2008/09 PLACAR Dacia Chișinău x Iskra-Stal ru {'2:0': 1} pacote {}
+mda-1 2008/09 PLACAR Dacia Chișinău x Zimbru Chișinău ru {'1:0': 1} pacote {'3:0': 1}
+mda-1 2008/09 PLACAR Dacia Chișinău x FC Tighina ru {'3:0': 1} pacote {}
+mda-1 2008/09 PLACAR Dacia Chișinău x FC Bălți ru {} pacote {'2:0': 1}
+mda-1 2008/09 PLACAR Dacia Chișinău x FC Tiraspol ru {} pacote {'1:0': 1}
+mda-1 2008/09 PLACAR Iskra-Stal x Sheriff Tiraspol ru {'1:0': 1} pacote {}
+mda-1 2008/09 PLACAR Iskra-Stal x Dacia Chișinău ru {} pacote {'1:0': 1}
+mda-1 2008/09 PLACAR Iskra-Stal x Zimbru Chișinău ru {'0:0': 1} pacote {}
+mda-1 2008/09 PLACAR Iskra-Stal x FC Tighina ru {'1:0': 1} pacote {}
+mda-1 2008/09 PLACAR Iskra-Stal x FC Bălți ru {'2:0': 1} pacote {'0:0': 1}
+mda-1 2008/09 PLACAR Iskra-Stal x FC Tiraspol ru {} pacote {'1:0': 1}
+mda-1 2008/09 PLACAR FC Tighina x Sheriff Tiraspol ru {'2:1': 1} pacote {}
+mda-1 2008/09 PLACAR FC Tighina x Dacia Chișinău ru {'0:3': 1} pacote {'2:1': 1}
+mda-1 2008/09 PLACAR FC Tighina x FC Bălți ru {'2:1': 1} pacote {}
+mda-1 2008/09 PLACAR FC Tighina x FC Tiraspol ru {} pacote {'1:0': 1}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x Sheriff Tiraspol ru {'0:1': 1} pacote {}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x Dacia Chișinău ru {'1:2': 1} pacote {'0:1': 1}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x Iskra-Stal ru {} pacote {'1:2': 1}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x Zimbru Chișinău ru {'0:5': 1} pacote {}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x FC Tighina ru {} pacote {'0:5': 1}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x FC Bălți ru {'0:1': 1} pacote {}
+mda-1 2008/09 PLACAR Tiligul-Tiras Tiraspol x FC Tiraspol ru {} pacote {'0:1': 1}
+mda-1 2008/09 {'jogos ru': 86, 'iguais': 71, 'diferentes': 15, 'W.O.': 0}
+mda-1 2009/10 alvos sem par: ['Академия УТМ', 'Милсами', 'Нистру (футбольный клуб, Отачь)', 'Рапид (футбольный клуб, Гидигич)', 'Сфынтул Георге']
+mda-1 2009/10 PLACAR Iskra-Stal x Sheriff Tiraspol ru {'0:0': 1} pacote {}
+mda-1 2009/10 PLACAR Iskra-Stal x Zimbru Chișinău ru {'1:0': 1} pacote {'0:0': 1}
+mda-1 2009/10 PLACAR Iskra-Stal x Dacia Chișinău ru {} pacote {'0:0': 1}
+mda-1 2009/10 PLACAR FC Bălți x Sheriff Tiraspol ru {'2:1': 1} pacote {}
+mda-1 2009/10 PLACAR FC Bălți x Iskra-Stal ru {'1:0': 1} pacote {'2:1': 1}
+mda-1 2009/10 PLACAR FC Bălți x Zimbru Chișinău ru {} pacote {'1:0': 1}
+mda-1 2009/10 PLACAR FC Bălți x Dacia Chișinău ru {'1:0': 1} pacote {}
+mda-1 2009/10 PLACAR FC Bălți x FC Tiraspol ru {'2:0': 1} pacote {'1:0': 1}
+mda-1 2009/10 PLACAR FC Bălți x FC Tighina ru {'3:0': 1} pacote {}
+mda-1 2009/10 PLACAR FC Tighina x Sheriff Tiraspol ru {'1:1': 1} pacote {}
+mda-1 2009/10 PLACAR FC Tighina x Iskra-Stal ru {'0:0': 1} pacote {'1:1': 1}
+mda-1 2009/10 PLACAR FC Tighina x FC Bălți ru {} pacote {'0:0': 1}
+mda-1 2009/10 PLACAR FC Tighina x Dacia Chișinău ru {'0:4': 1} pacote {}
+mda-1 2009/10 PLACAR FC Tighina x FC Tiraspol ru {'5:3': 1} pacote {}
+mda-1 2009/10 {'jogos ru': 67, 'iguais': 56, 'diferentes': 11}
+mda-1 2010/11 alvos sem par: ['Академия УТМ', 'Гагаузия-Огузспорт', 'Нистру (футбольный клуб, Отачь)', 'Рапид (футбольный клуб, Гидигич)']
+mda-1 2010/11 PLACAR Sheriff Tiraspol x Dacia Chișinău ru {'2:1': 1} pacote {}
+mda-1 2010/11 PLACAR Sheriff Tiraspol x Iskra-Stal ru {'0:0': 1} pacote {'2:1': 1}
+mda-1 2010/11 PLACAR Sheriff Tiraspol x FC Bălți ru {'2:1': 1} pacote {}
+mda-1 2010/11 PLACAR Sheriff Tiraspol x FC Tiraspol ru {} pacote {'0:0': 1}
+mda-1 2010/11 PLACAR Sheriff Tiraspol x FC Costuleni ru {'6:0': 1} pacote {'4:0': 1}
+mda-1 2010/11 PLACAR Sheriff Tiraspol x Sfîntul Gheorghe ru {} pacote {'6:0': 1}
+mda-1 2010/11 PLACAR Zimbru Chișinău x Dacia Chișinău ru {'1:0': 1} pacote {}
+mda-1 2010/11 PLACAR Zimbru Chișinău x Sheriff Tiraspol ru {} pacote {'1:0': 1}
+mda-1 2010/11 PLACAR Zimbru Chișinău x Iskra-Stal ru {'1:0': 1} pacote {}
+mda-1 2010/11 PLACAR Zimbru Chișinău x FC Bălți ru {'1:0': 1} pacote {'0:0': 1}
+mda-1 2010/11 PLACAR Zimbru Chișinău x FC Tiraspol ru {} pacote {'1:0': 1}
+mda-1 2010/11 PLACAR Zimbru Chișinău x FC Costuleni ru {'3:0': 1} pacote {'2:1': 1}
+mda-1 2010/11 PLACAR FC Bălți x Dacia Chișinău ru {'1:0': 1} pacote {}
+mda-1 2010/11 PLACAR FC Bălți x Sheriff Tiraspol ru {} pacote {'1:0': 1}
+mda-1 2010/11 PLACAR FC Bălți x Zimbru Chișinău ru {'2:1': 1} pacote {}
+mda-1 2010/11 PLACAR FC Bălți x Iskra-Stal ru {'0:3': 1} pacote {'2:1': 1}
+mda-1 2010/11 PLACAR FC Bălți x FC Costuleni ru {'1:1': 1} pacote {'0:0': 1}
+mda-1 2010/11 PLACAR FC Bălți x Sfîntul Gheorghe ru {} pacote {'1:1': 1}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x Dacia Chișinău ru {'0:1': 1} pacote {}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x Milsami Orhei ru {'0:2': 1} pacote {}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x Zimbru Chișinău ru {'2:0': 1} pacote {}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x Iskra-Stal ru {'1:1': 1} pacote {}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x FC Bălți ru {'1:3': 1} pacote {}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x FC Tiraspol ru {'2:0': 1} pacote {'0:1': 1}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x FC Costuleni ru {} pacote {'2:0': 1}
+mda-1 2010/11 PLACAR Sfîntul Gheorghe x FC Tighina ru {} pacote {'2:0': 1}
+mda-1 2010/11 PLACAR FC Tighina x Dacia Chișinău ru {'0:7': 1} pacote {}
+mda-1 2010/11 PLACAR FC Tighina x Sheriff Tiraspol ru {} pacote {'0:7': 1}
+mda-1 2010/11 PLACAR FC Tighina x Milsami Orhei ru {'1:6': 1} pacote {}
+mda-1 2010/11 PLACAR FC Tighina x Zimbru Chișinău ru {} pacote {'1:6': 1}
+mda-1 2010/11 PLACAR FC Tighina x Iskra-Stal ru {'0:2': 1} pacote {}
+mda-1 2010/11 PLACAR FC Tighina x FC Bălți ru {} pacote {'0:2': 1}
+mda-1 2010/11 PLACAR FC Tighina x FC Costuleni ru {} pacote {'0:1': 1}
+mda-1 2010/11 PLACAR FC Tighina x Sfîntul Gheorghe ru {'1:0': 1} pacote {}
+mda-1 2010/11 {'jogos ru': 136, 'iguais': 114, 'diferentes': 22, 'W.O.': 0}
+mda-1 2011/12 alvos sem par: ['Рапид (футбольный клуб, Гидигич)']
+mda-1 2011/12 PLACAR Dacia Chișinău x Sheriff Tiraspol ru {'4:0': 1} pacote {}
+mda-1 2011/12 PLACAR Dacia Chișinău x Zimbru Chișinău ru {} pacote {'4:0': 1}
+mda-1 2011/12 PLACAR Dacia Chișinău x Milsami Orhei ru {'0:0': 1} pacote {'2:1': 1}
+mda-1 2011/12 PLACAR Dacia Chișinău x FC Tiraspol ru {} pacote {'0:0': 1}
+mda-1 2011/12 PLACAR Dacia Chișinău x Iskra-Stal ru {'3:0': 1} pacote {}
+mda-1 2011/12 PLACAR Dacia Chișinău x Academia Chișinău ru {'2:0': 1} pacote {'3:0': 1}
+mda-1 2011/12 PLACAR Dacia Chișinău x Sfîntul Gheorghe ru {'3:0': 1} pacote {}
+mda-1 2011/12 PLACAR FC Bălți x Sheriff Tiraspol ru {'1:0': 1} pacote {}
+mda-1 2011/12 PLACAR FC Bălți x Dacia Chișinău ru {} pacote {'1:0': 1}
+mda-1 2011/12 PLACAR FC Bălți x Milsami Orhei ru {'0:0': 1} pacote {}
+mda-1 2011/12 PLACAR FC Bălți x FC Tiraspol ru {} pacote {'0:0': 1}
+mda-1 2011/12 PLACAR FC Bălți x Iskra-Stal ru {'1:0': 1} pacote {'0:0': 1}
+mda-1 2011/12 PLACAR FC Bălți x Academia Chișinău ru {'3:0': 1} pacote {'1:0': 1}
+mda-1 2011/12 PLACAR FC Bălți x Sfîntul Gheorghe ru {'2:0': 1} pacote {}
+mda-1 2011/12 PLACAR FC Bălți x FC Costuleni ru {} pacote {'2:0': 1}
+mda-1 2011/12 PLACAR Iskra-Stal x Sheriff Tiraspol ru {'0:2': 1} pacote {}
+mda-1 2011/12 PLACAR Iskra-Stal x Dacia Chișinău ru {} pacote {'0:2': 1}
+mda-1 2011/12 PLACAR Iskra-Stal x Zimbru Chișinău ru {'0:2': 1} pacote {}
+mda-1 2011/12 PLACAR Iskra-Stal x Milsami Orhei ru {} pacote {'0:2': 1}
+mda-1 2011/12 PLACAR Iskra-Stal x FC Bălți ru {'0:2': 1} pacote {}
+mda-1 2011/12 PLACAR Iskra-Stal x FC Tiraspol ru {} pacote {'0:2': 1}
+mda-1 2011/12 PLACAR Iskra-Stal x Academia Chișinău ru {'1:2': 1} pacote {'1:1': 1}
+mda-1 2011/12 PLACAR Iskra-Stal x Sfîntul Gheorghe ru {'1:1': 1} pacote {}
+mda-1 2011/12 PLACAR Iskra-Stal x FC Costuleni ru {} pacote {'1:1': 1}
+mda-1 2011/12 PLACAR Nistru Otaci x Sheriff Tiraspol ru {'1:3': 1} pacote {}
+mda-1 2011/12 PLACAR Nistru Otaci x Dacia Chișinău ru {} pacote {'1:3': 1}
+mda-1 2011/12 PLACAR Nistru Otaci x Milsami Orhei ru {'1:1': 1} pacote {}
+mda-1 2011/12 PLACAR Nistru Otaci x FC Bălți ru {} pacote {'1:1': 1}
+mda-1 2011/12 PLACAR Nistru Otaci x FC Tiraspol ru {'1:0': 1} pacote {}
+mda-1 2011/12 PLACAR Nistru Otaci x Iskra-Stal ru {'0:0': 1} pacote {'1:0': 1}
+mda-1 2011/12 PLACAR Nistru Otaci x Academia Chișinău ru {'3:0': 1} pacote {'0:0': 1}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x Sheriff Tiraspol ru {'3:1': 1} pacote {}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x Dacia Chișinău ru {} pacote {'3:1': 1}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x Milsami Orhei ru {'0:0': 1} pacote {}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x FC Bălți ru {} pacote {'0:0': 1}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x FC Tiraspol ru {'0:1': 1} pacote {}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x Iskra-Stal ru {'1:0': 1} pacote {'0:1': 1}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x Nistru Otaci ru {'2:0': 1} pacote {'1:0': 1}
+mda-1 2011/12 PLACAR Sfîntul Gheorghe x Academia Chișinău ru {} pacote {'2:0': 1}
+mda-1 2011/12 PLACAR FC Costuleni x Sheriff Tiraspol ru {'1:2': 1} pacote {}
+mda-1 2011/12 PLACAR FC Costuleni x Zimbru Chișinău ru {'0:1': 1} pacote {}
+mda-1 2011/12 PLACAR FC Costuleni x Milsami Orhei ru {'2:2': 1} pacote {}
+mda-1 2011/12 PLACAR FC Costuleni x FC Bălți ru {'1:0': 1} pacote {}
+mda-1 2011/12 PLACAR FC Costuleni x FC Tiraspol ru {'1:0': 1} pacote {'1:2': 1}
+mda-1 2011/12 PLACAR FC Costuleni x Nistru Otaci ru {} pacote {'0:1': 1}
+mda-1 2011/12 PLACAR FC Costuleni x Academia Chișinău ru {} pacote {'2:2': 1}
+mda-1 2011/12 PLACAR FC Costuleni x Sfîntul Gheorghe ru {} pacote {'1:0': 1}
+mda-1 2011/12 {'jogos ru': 167, 'iguais': 137, 'diferentes': 30, 'W.O.': 0}
+mda-1 2012/13 alvos sem par: ['Академия УТМ', 'Рапид (футбольный клуб, Гидигич)', 'Шериф (футбольный клуб)']
+mda-1 2012/13 PLACAR Dacia Chișinău x FC Tiraspol ru {'1:0': 1} pacote {'0:0': 1}
+mda-1 2012/13 PLACAR Dacia Chișinău x Milsami Orhei ru {'0:0': 1} pacote {}
+mda-1 2012/13 PLACAR Dacia Chișinău x Zimbru Chișinău ru {} pacote {'0:0': 1}
+mda-1 2012/13 PLACAR Dacia Chișinău x Iskra-Stal ru {'3:2': 1} pacote {'3:0': 1}
+mda-1 2012/13 PLACAR Dacia Chișinău x FC Bălți ru {'2:0': 1} pacote {}
+mda-1 2012/13 PLACAR Dacia Chișinău x Speranța Crihana Veche ru {} pacote {'3:2': 1}
+mda-1 2012/13 PLACAR Dacia Chișinău x Nistru Otaci ru {} pacote {'2:0': 1}
+mda-1 2012/13 PLACAR Milsami Orhei x Dacia Chișinău ru {} pacote {'1:0': 1}
+mda-1 2012/13 PLACAR Milsami Orhei x FC Tiraspol ru {'1:2': 1} pacote {}
+mda-1 2012/13 PLACAR Milsami Orhei x Zimbru Chișinău ru {} pacote {'2:1': 1}
+mda-1 2012/13 PLACAR Milsami Orhei x Iskra-Stal ru {'2:1': 1} pacote {'3:0': 1}
+mda-1 2012/13 PLACAR Milsami Orhei x FC Bălți ru {'4:0': 1} pacote {}
+mda-1 2012/13 PLACAR Milsami Orhei x Speranța Crihana Veche ru {} pacote {'2:1': 1}
+mda-1 2012/13 PLACAR Milsami Orhei x Nistru Otaci ru {} pacote {'4:0': 1}
+mda-1 2012/13 PLACAR Zimbru Chișinău x FC Costuleni ru {} pacote {'1:1': 1}
+mda-1 2012/13 PLACAR Zimbru Chișinău x Iskra-Stal ru {'1:1': 1} pacote {'0:0': 1}
+mda-1 2012/13 PLACAR Zimbru Chișinău x FC Bălți ru {'0:0': 1} pacote {}
+mda-1 2012/13 PLACAR FC Costuleni x Dacia Chișinău ru {} pacote {'2:1': 1}
+mda-1 2012/13 PLACAR FC Costuleni x FC Tiraspol ru {'1:2': 1} pacote {}
+mda-1 2012/13 PLACAR FC Costuleni x Milsami Orhei ru {} pacote {'1:2': 1}
+mda-1 2012/13 PLACAR FC Costuleni x Zimbru Chișinău ru {'2:2': 1} pacote {}
+mda-1 2012/13 PLACAR FC Costuleni x FC Bălți ru {'2:0': 1} pacote {'4:0': 1}
+mda-1 2012/13 PLACAR FC Costuleni x Nistru Otaci ru {} pacote {'2:0': 1}
+mda-1 2012/13 PLACAR FC Bălți x Dacia Chișinău ru {} pacote {'1:3': 1}
+mda-1 2012/13 PLACAR FC Bălți x FC Tiraspol ru {'0:1': 1} pacote {}
+mda-1 2012/13 PLACAR FC Bălți x Milsami Orhei ru {} pacote {'0:1': 1}
+mda-1 2012/13 PLACAR FC Bălți x Zimbru Chișinău ru {'0:3': 1} pacote {'2:2': 1}
+mda-1 2012/13 PLACAR FC Bălți x Nistru Otaci ru {} pacote {'3:1': 1}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x FC Tiraspol ru {'1:4': 1} pacote {}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x Milsami Orhei ru {'0:1': 1} pacote {}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x Zimbru Chișinău ru {'4:2': 1} pacote {'1:8': 1}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x FC Costuleni ru {} pacote {'1:4': 1}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x Iskra-Stal ru {} pacote {'0:1': 1}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x FC Bălți ru {} pacote {'3:1': 1}
+mda-1 2012/13 PLACAR Speranța Crihana Veche x Nistru Otaci ru {} pacote {'4:2': 1}
+mda-1 2012/13 {'jogos ru': 100, 'iguais': 83, 'diferentes': 17}
+mda-1 2013/14 alvos sem par: ['Академия УТМ', 'Зимбру (футбольный клуб)']
+mda-1 2013/14 PLACAR FC Tiraspol x Sheriff Tiraspol ru {'2:1': 1} pacote {}
+mda-1 2013/14 PLACAR FC Tiraspol x Dacia Chișinău ru {'4:1': 1} pacote {'0:0': 1}
+mda-1 2013/14 PLACAR FC Tiraspol x FC Costuleni ru {} pacote {'1:0': 1}
+mda-1 2013/14 PLACAR FC Tiraspol x Dinamo-Auto Tiraspol ru {'2:1': 1} pacote {'4:1': 1}
+mda-1 2013/14 PLACAR FC Tiraspol x Rapid Ghidighici ru {'2:0': 1} pacote {}
+mda-1 2013/14 PLACAR FC Tiraspol x FC Bălți ru {} pacote {'2:1': 1}
+mda-1 2013/14 PLACAR FC Tiraspol x Speranța Crihana Veche ru {} pacote {'2:0': 1}
+mda-1 2013/14 PLACAR Veris Chișinău x Sheriff Tiraspol ru {'3:3': 1} pacote {}
+mda-1 2013/14 PLACAR Veris Chișinău x FC Tiraspol ru {'1:0': 1} pacote {'3:3': 1}
+mda-1 2013/14 PLACAR Veris Chișinău x Dacia Chișinău ru {'2:0': 1} pacote {}
+mda-1 2013/14 PLACAR Veris Chișinău x Milsami Orhei ru {'3:1': 1} pacote {}
+mda-1 2013/14 PLACAR Veris Chișinău x FC Costuleni ru {} pacote {'2:0': 1}
+mda-1 2013/14 PLACAR Veris Chișinău x Dinamo-Auto Tiraspol ru {} pacote {'3:1': 1}
+mda-1 2013/14 PLACAR Veris Chișinău x Rapid Ghidighici ru {'3:0': 1} pacote {}
+mda-1 2013/14 PLACAR Milsami Orhei x Sheriff Tiraspol ru {'0:0': 1} pacote {}
+mda-1 2013/14 PLACAR Milsami Orhei x FC Tiraspol ru {'2:3': 1} pacote {'0:0': 1}
+mda-1 2013/14 PLACAR Milsami Orhei x Veris Chișinău ru {'0:2': 1} pacote {'2:3': 1}
+mda-1 2013/14 PLACAR Milsami Orhei x Dinamo-Auto Tiraspol ru {} pacote {'6:1': 1}
+mda-1 2013/14 PLACAR Milsami Orhei x Rapid Ghidighici ru {'1:0': 1} pacote {}
+mda-1 2013/14 PLACAR Milsami Orhei x FC Bălți ru {} pacote {'1:0': 1}
+mda-1 2013/14 PLACAR Milsami Orhei x Speranța Crihana Veche ru {} pacote {'3:1': 1}
+mda-1 2013/14 PLACAR Rapid Ghidighici x Sheriff Tiraspol ru {'0:3': 1} pacote {}
+mda-1 2013/14 PLACAR Rapid Ghidighici x Dacia Chișinău ru {'0:3': 1} pacote {}
+mda-1 2013/14 PLACAR Rapid Ghidighici x FC Costuleni ru {'0:3': 1} pacote {}
+mda-1 2013/14 {'jogos ru': 134, 'iguais': 118, 'diferentes': 16, 'W.O.': 0}
+mda-1 2014/15 PLACAR Dacia Chișinău x Milsami Orhei ru {'0:0': 1} pacote {}
+mda-1 2014/15 PLACAR Dacia Chișinău x Sheriff Tiraspol ru {'3:0': 1} pacote {'0:0': 1}
+mda-1 2014/15 PLACAR Dacia Chișinău x Saksan ru {'8:1': 1} pacote {'3:0': 1}
+mda-1 2014/15 PLACAR Dacia Chișinău x Zimbru Chișinău ru {'6:2': 1} pacote {}
+mda-1 2014/15 PLACAR Dacia Chișinău x Academia Chișinău ru {} pacote {'8:1': 1}
+mda-1 2014/15 PLACAR Dacia Chișinău x Dinamo-Auto Tiraspol ru {} pacote {'6:2': 1}
+mda-1 2014/15 PLACAR FC Tiraspol x Milsami Orhei ru {'0:4': 1} pacote {}
+mda-1 2014/15 PLACAR FC Tiraspol x Dacia Chișinău ru {} pacote {'0:4': 1}
+mda-1 2014/15 PLACAR FC Tiraspol x Sheriff Tiraspol ru {'3:1': 1} pacote {}
+mda-1 2014/15 PLACAR FC Tiraspol x Saksan ru {'5:0': 1} pacote {'3:1': 1}
+mda-1 2014/15 PLACAR FC Tiraspol x Zimbru Chișinău ru {'4:0': 1} pacote {}
+mda-1 2014/15 PLACAR FC Tiraspol x Academia Chișinău ru {} pacote {'5:0': 1}
+mda-1 2014/15 PLACAR FC Tiraspol x Dinamo-Auto Tiraspol ru {} pacote {'4:0': 1}
+mda-1 2014/15 PLACAR Zimbru Chișinău x Milsami Orhei ru {'0:1': 1} pacote {}
+mda-1 2014/15 PLACAR Zimbru Chișinău x Dacia Chișinău ru {} pacote {'0:1': 1}
+mda-1 2014/15 PLACAR Zimbru Chișinău x Sheriff Tiraspol ru {'0:0': 1} pacote {}
+mda-1 2014/15 PLACAR Zimbru Chișinău x FC Tiraspol ru {} pacote {'0:0': 1}
+mda-1 2014/15 PLACAR Zimbru Chișinău x Saksan ru {'0:1': 1} pacote {}
+mda-1 2014/15 PLACAR Zimbru Chișinău x Academia Chișinău ru {} pacote {'0:1': 1}
+mda-1 2014/15 PLACAR Zimbru Chișinău x Dinamo-Auto Tiraspol ru {} pacote {'0:0': 1}
+mda-1 2014/15 PLACAR FC Bălți x Milsami Orhei ru {'0:4': 1} pacote {}
+mda-1 2014/15 PLACAR FC Bălți x Dacia Chișinău ru {} pacote {'0:4': 1}
+mda-1 2014/15 PLACAR FC Bălți x Sheriff Tiraspol ru {'0:4': 1} pacote {}
+mda-1 2014/15 PLACAR FC Bălți x FC Tiraspol ru {} pacote {'0:4': 1}
+mda-1 2014/15 PLACAR FC Bălți x Saksan ru {'0:2': 1} pacote {}
+mda-1 2014/15 PLACAR FC Bălți x Zimbru Chișinău ru {} pacote {'0:2': 1}
+mda-1 2014/15 PLACAR FC Bălți x Academia Chișinău ru {'1:5': 1} pacote {}
+mda-1 2014/15 PLACAR FC Bălți x Dinamo-Auto Tiraspol ru {} pacote {'1:5': 1}
+mda-1 2014/15 {'jogos ru': 107, 'iguais': 92, 'diferentes': 15}
+mda-1 2015/16 PLACAR Dacia Chișinău x Sheriff Tiraspol ru {} pacote {'0:1': 1}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Dacia Chișinău ru {'2:0': 1} pacote {}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Zimbru Chișinău ru {} pacote {'2:0': 1}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x FC Bălți ru {'2:0': 1} pacote {'3:0': 1}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Milsami Orhei ru {} pacote {'2:0': 1}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Speranța Nisporeni ru {'2:0': 1} pacote {}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Petrocub Hîncești ru {'2:0': 1} pacote {}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Academia Chișinău ru {} pacote {'2:0': 1}
+mda-1 2015/16 PLACAR Sheriff Tiraspol x Saksan ru {} pacote {'2:0': 1}
+mda-1 2015/16 PLACAR Dinamo-Auto Tiraspol x Dacia Chișinău ru {'0:1': 1} pacote {}
+mda-1 2015/16 PLACAR Dinamo-Auto Tiraspol x Sheriff Tiraspol ru {} pacote {'0:1': 1}
+mda-1 2015/16 PLACAR Dinamo-Auto Tiraspol x FC Bălți ru {'1:0': 1} pacote {}
+mda-1 2015/16 PLACAR Dinamo-Auto Tiraspol x Milsami Orhei ru {} pacote {'1:0': 1}
+mda-1 2015/16 PLACAR Dinamo-Auto Tiraspol x Speranța Nisporeni ru {'3:1': 1} pacote {'2:1': 1}
+mda-1 2015/16 PLACAR Dinamo-Auto Tiraspol x Academia Chișinău ru {} pacote {'3:1': 1}
+mda-1 2015/16 PLACAR Speranța Nisporeni x Dacia Chișinău ru {'1:4': 1} pacote {}
+mda-1 2015/16 PLACAR Speranța Nisporeni x Sheriff Tiraspol ru {} pacote {'1:4': 1}
+mda-1 2015/16 PLACAR Speranța Nisporeni x Zimbru Chișinău ru {'1:2': 1} pacote {}
+mda-1 2015/16 PLACAR Speranța Nisporeni x FC Bălți ru {} pacote {'1:2': 1}
+mda-1 2015/16 PLACAR Speranța Nisporeni x Dinamo-Auto Tiraspol ru {'0:4': 1} pacote {}
+mda-1 2015/16 PLACAR Speranța Nisporeni x Milsami Orhei ru {} pacote {'0:4': 1}
+mda-1 2015/16 PLACAR Speranța Nisporeni x Academia Chișinău ru {} pacote {'0:0': 1}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Dacia Chișinău ru {'0:1': 1} pacote {}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Sheriff Tiraspol ru {} pacote {'0:1': 1}
+mda-1 2015/16 PLACAR Petrocub Hîncești x FC Bălți ru {'1:4': 1} pacote {}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Dinamo-Auto Tiraspol ru {} pacote {'1:4': 1}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Milsami Orhei ru {'0:2': 1} pacote {}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Speranța Nisporeni ru {'4:2': 1} pacote {'0:2': 1}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Academia Chișinău ru {} pacote {'4:2': 1}
+mda-1 2015/16 PLACAR Petrocub Hîncești x Saksan ru {} pacote {'2:0': 1}
+mda-1 2015/16 PLACAR Saksan x Dacia Chișinău ru {'0:1': 1} pacote {}
+mda-1 2015/16 PLACAR Saksan x Sheriff Tiraspol ru {'0:1': 1} pacote {}
+mda-1 2015/16 PLACAR Saksan x Zimbru Chișinău ru {'2:0': 1} pacote {}
+mda-1 2015/16 PLACAR Saksan x Dinamo-Auto Tiraspol ru {'0:3': 1} pacote {'0:1': 1}
+mda-1 2015/16 PLACAR Saksan x Milsami Orhei ru {} pacote {'0:1': 1}
+mda-1 2015/16 PLACAR Saksan x Speranța Nisporeni ru {} pacote {'2:0': 1}
+mda-1 2015/16 {'jogos ru': 131, 'iguais': 113, 'diferentes': 18, 'W.O.': 0}
+mda-1 2016/17 sem matriz no ru
+mda-1 2017 alvos sem par: ['Дачия (футбольный клуб, Кишинёв)', 'Динамо-Авто', 'Зимбру (футбольный клуб)', 'Милсами', 'Олимпия (футбольный клуб, Бельцы)', 'Петрокуб', 'Сперанца (футбольный клуб, Ниспорены)', 'Спикул (футбольный клуб, Кишкэрень)', 'Сфынтул Георге', 'Шериф (футбольный клуб)']
+mda-1 2017 {}
+mda-1 2018 sem matriz no ru
+mda-1 2019 sem matriz no ru
+mda-1 2020/21 sem matriz no ru
+mda-1 2021/22 sem matriz no ru
+mda-1 2022/23 sem matriz no ru
+mda-1 2023/24 sem matriz no ru
+mda-1 TOTAL {'jogos ru': 2843, 'iguais': 2648, 'W.O.': 32, 'diferentes': 163}

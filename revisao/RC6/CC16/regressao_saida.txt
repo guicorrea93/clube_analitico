@@ -1,0 +1,400 @@
+==============================================================================================================
+aru-1
+edições 89 -> 89; jogos 2485 -> 2485; gols(linhas) 801 -> 801; artilheiros 0 -> 0; clubes 49 -> 49; linhas de classificação 540 -> 540
+  rebaixados 54 -> 56
+    + 2005/06 Estudiantes (Aruba) (10º 18j; pos 10; antes: linha existia) obs: 'rebaixado: a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: "2.SV Estudiantes 17 13 2 2 45-22 41"); a página de 2005/06 não fala em rebaixamen'
+    + 2005/06 Sportboys (Aruba) (9º 18j; pos 9; antes: linha existia) obs: 'rebaixado: a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: "4.SV Sportboys 17 7 4 6 28-25 25"); a página de 2005/06 não fala em rebaixamento'
+  jogo mudou 1975 1975-10-21 S.C.A. x Dakota rsssf:nedant75:206: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1984 1984-12-08 Estrella (Aruba) x Dakota rsssf:nedant84:77: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1984 1984-12-09 San Luis Deportivo x Racing Club Aruba rsssf:nedant84:79: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1990  Estrella (Aruba) x Jong Aruba rsssf:aruba90:87: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1991 1991-10-13 La Fama x Jong San Nicolas rsssf:aruba91:76: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998  Estrella (Aruba) x Dakota rsssf:aruba98:27: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1999  Independiente Caravel x Estrella (Aruba) rsssf:aruba99:21: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1999  Dakota x Estrella (Aruba) rsssf:aruba99:22: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1999  Estrella (Aruba) x Racing Club Aruba rsssf:aruba99:63: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1999  Deportivo Nacional (Aruba) x Racing Club Aruba rsssf:aruba99:66: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001  Estrella (Aruba) x Juventud Tanki Leendert rsssf:aruba01:25: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2001  Estrella (Aruba) x Racing Club Aruba rsssf:aruba01:45: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001  Racing Club Aruba x Estrella (Aruba) rsssf:aruba01:115: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2002  Independiente Caravel x Juventud Tanki Leendert rsssf:aruba02:54: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 8, ('wo', 'vit_v'): 6}
+  campos mudados nos jogos pareados: {'resultado_especial': 14}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+bon-1
+edições 52 -> 52; jogos 1259 -> 1259; gols(linhas) 379 -> 379; artilheiros 0 -> 0; clubes 15 -> 15; linhas de classificação 253 -> 253
+  rebaixados 4 -> 4
+  classif-números 1967/68 Flamingo (Bonaire): posicao 5->
+  classif-números 1967/68 Uruguay (Bonaire): posicao 6->
+  classif-números 1967/68 Vespo: posicao 7->
+  jogo mudou 1988 1988-10-09 Juventus (Bonaire) x Estrellas rsssf:nedant88:103: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 1}
+  campos mudados nos jogos pareados: {'resultado_especial': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+sxm-1
+edições 15 -> 15; jogos 345 -> 345; gols(linhas) 1 -> 1; artilheiros 0 -> 0; clubes 24 -> 24; linhas de classificação 70 -> 70
+  rebaixados 0 -> 0
+  jogo mudou 2018/19 2018-11-03 C&D Connection x Hot Spurs (Sint Maarten) rsssf:stmaarten2019:47: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19  758 Boyz x Veendam (Sint Maarten) rsssf:stmaarten2019:60: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2018-12-09 Oualichi x Young Strikers rsssf:stmaarten2019:65: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19 2018-12-15 Oualichi x Flames United rsssf:stmaarten2019:68: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19 2018-12-22 C&D Connection x Oualichi rsssf:stmaarten2019:71: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2019-02-02 Veendam (Sint Maarten) x C&D Connection rsssf:stmaarten2019:85: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19 2019-03-10 C&D Connection x Flames United rsssf:stmaarten2019:139: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19  United Super Stars x Veendam (Sint Maarten) rsssf:stmaarten2019:142: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2019-06-22 Soualiga x Flames United rsssf:stmaarten2019:219: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2019-06-22 C&D Connection x 758 Boyz rsssf:stmaarten2019:220: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2022-11-26 SCSA Eagles x Hot Spurs (Sint Maarten) rsssf:stmaarten2023:48: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2022-11-26 758 Boyz x Belvedere (Sint Maarten) rsssf:stmaarten2023:49: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2022-12-03 758 Boyz x Hot Spurs (Sint Maarten) rsssf:stmaarten2023:52: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2022-12-03 SCSA Eagles x Belvedere (Sint Maarten) rsssf:stmaarten2023:53: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2022-12-17 Belvedere (Sint Maarten) x Hot Spurs (Sint Maarten) rsssf:stmaarten2023:57: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2022/23  Hot Spurs (Sint Maarten) x Belvedere (Sint Maarten) rsssf:stmaarten2023:71: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2023-01-14 SCSA Eagles x 758 Boyz rsssf:stmaarten2023:73: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2023-01-28 Belvedere (Sint Maarten) x SCSA Eagles rsssf:stmaarten2023:76: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2022/23 2023-01-28 Hot Spurs (Sint Maarten) x 758 Boyz rsssf:stmaarten2023:77: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 12, ('wo', 'vit_v'): 7}
+  campos mudados nos jogos pareados: {'resultado_especial': 19}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+smn-1
+edições 54 -> 54; jogos 310 -> 310; gols(linhas) 0 -> 0; artilheiros 0 -> 0; clubes 22 -> 22; linhas de classificação 146 -> 146
+  rebaixados 0 -> 0
+  jogo mudou 2002/03 2003-04-06 Junior Stars x FC Marigot rsssf:stmartin03:15: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2010/11  FC Marigot x FC Concordia rsssf:frant2011:1409: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2010/11 2011-03-18 Junior Stars x FC Concordia rsssf:frant2011:1431: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2010/11 2011-03-18 Saint-Louis Stars x Orléans Attackers rsssf:frant2011:1432: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2010/11 2011-03-18 FC Marigot x Juventus de Saint-Martin rsssf:frant2011:1433: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2010/11 2011-04-08 Saint-Louis Stars x FC Concordia rsssf:frant2011:1444: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2010/11 2011-04-09 Juventus de Saint-Martin x United Stars rsssf:frant2011:1446: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2010/11 2011-04-29 Saint-Louis Stars x FC Marigot rsssf:frant2011:1457: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2010/11 2011-04-26 Juventus de Saint-Martin x FC Marigot rsssf:frant2011:1462: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2010/11 2011-04-27 FC Concordia x Junior Stars rsssf:frant2011:1464: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2011/12  Orléans Attackers x FC Marigot rsssf:frant2012:1416: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2011/12  United Stars x Juventus de Saint-Martin rsssf:frant2012:1417: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2014/15 2015-06-06 FC Marigot x Saint-Louis Stars rsssf:frant2015:1589: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2014/15 2015-06-07 Junior Stars x Orléans Attackers rsssf:frant2015:1591: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2015/16  FC Marigot x Junior Stars rsssf:frant2016:1168: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2020/21  Junior Stars x Phoenicks rsssf:frant2021:791: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 7, ('wo', 'vit_v'): 9}
+  campos mudados nos jogos pareados: {'resultado_especial': 16}
+  varredura: jogos repetidos (mesmo dia, clubes) 1; clube 2x no dia 2
+==============================================================================================================
+tca-1
+edições 27 -> 27; jogos 886 -> 886; gols(linhas) 21 -> 21; artilheiros 0 -> 0; clubes 45 -> 45; linhas de classificação 158 -> 158
+  rebaixados 0 -> 0
+  jogo mudou 2001 2001-01-27 Johnston x Coxco rsssf:turkscaicos01:75: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001 2001-01-27 Pogue Mahone x Atlas FC rsssf:turkscaicos01:78: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2001 2001-01-27 Allegro x BWIC rsssf:turkscaicos01:79: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2001 2001-03-10 Pogue Mahone x Coxco rsssf:turkscaicos01:121: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001 2001-03-24 Projetech x Atlas FC rsssf:turkscaicos01:149: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 2, ('wo', 'vit_m'): 3}
+  campos mudados nos jogos pareados: {'resultado_especial': 5, 'observacao': 4, 'gols_texto': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 13
+==============================================================================================================
+vir-1
+edições 19 -> 19; jogos 150 -> 150; gols(linhas) 74 -> 74; artilheiros 0 -> 0; clubes 18 -> 18; linhas de classificação 81 -> 81
+  rebaixados 0 -> 0
+  jogo mudou 2006/07 2007-02-11 New Vibes x Chelsea United rsssf:usamaagd07:29: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 1}
+  campos mudados nos jogos pareados: {'resultado_especial': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+bah-1
+edições 27 -> 27; jogos 919 -> 919; gols(linhas) 122 -> 122; artilheiros 0 -> 0; clubes 29 -> 29; linhas de classificação 172 -> 172
+  rebaixados 1 -> 1
+  jogo mudou 2009/10 2010-01-03 Sharks FC x FC Nassau rsssf:bahama2010:82: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-01-03 Lyford Cay FC x Baha Juniors FC rsssf:bahama2010:83: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-01-06 FC Nassau x Dynamos FC rsssf:bahama2010:101: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2009/10 2010-01-10 Baha Juniors FC x Cavalier FC rsssf:bahama2010:103: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-01-10 University of the Bahamas FC x Sharks FC rsssf:bahama2010:104: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2009/10 2010-01-13 United FC x Lyford Cay FC rsssf:bahama2010:106: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2009/10 2010-01-17 Dynamos FC x University of the Bahamas FC rsssf:bahama2010:110: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-01-27 Sharks FC x Baha Juniors FC rsssf:bahama2010:134: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-02-03 Baha Juniors FC x Dynamos FC rsssf:bahama2010:137: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2009/10 2010-02-14 FC Nassau x Baha Juniors FC rsssf:bahama2010:142: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-02-14 Sharks FC x Bears FC rsssf:bahama2010:143: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2009/10 2010-02-28 Bears FC x FC Nassau rsssf:bahama2010:154: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2009/10 2010-03-14 Dynamos FC x Bears FC rsssf:bahama2010:159: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2013/14 2014-04-09 Lyford Cay FC x Lyford Cay Warriors rsssf:bahama2014:220: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2016/17 2017-01-08 Breezes Eagles x Bears FC rsssf:bahama2017:68: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2016/17 2017-01-08 United FC x Dynamos FC rsssf:bahama2017:69: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2016/17 2017-02-05 Western Warriors SC x Bears FC rsssf:bahama2017:159: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2016/17  United FC x Lyford Cay FC rsssf:bahama2017:162: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2016/17  Dynamos FC x Lyford Cay FC rsssf:bahama2017:163: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 11, ('wo', 'vit_v'): 8}
+  !! vit_m/vit_v a conferir: 2016/17  United FC x Lyford Cay FC rsssf:bahama2017:162 'wo'->vit_m placar ''-'' obs='vitória do United FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a pá'
+  !! vit_m/vit_v a conferir: 2016/17  Dynamos FC x Lyford Cay FC rsssf:bahama2017:163 'wo'->vit_m placar ''-'' obs='vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a p'
+  campos mudados nos jogos pareados: {'resultado_especial': 19, 'observacao': 5}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+vgb-1
+edições 16 -> 16; jogos 1035 -> 1035; gols(linhas) 618 -> 618; artilheiros 0 -> 0; clubes 18 -> 18; linhas de classificação 152 -> 152
+  rebaixados 7 -> 7
+  jogo mudou 2013/14 2014-03-30 One Love United x Islanders FC rsssf:brmaagd2014:77: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2013/14 2014-04-06 Sugar Boys FC x Wolues FC rsssf:brmaagd2014:81: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2015/16 2015-10-25 Wolues FC x VG Ballstars rsssf:brmaagd2016:48: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2015/16 2015-11-01 Rebels FC x Islanders FC rsssf:brmaagd2016:54: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 2, ('wo', 'vit_m'): 2}
+  campos mudados nos jogos pareados: {'resultado_especial': 4}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+aia-1
+edições 27 -> 27; jogos 653 -> 653; gols(linhas) 12 -> 12; artilheiros 0 -> 0; clubes 22 -> 22; linhas de classificação 161 -> 161
+  rebaixados 0 -> 0
+  campos mudados nos jogos pareados: {'observacao': 3}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+msr-1
+edições 9 -> 9; jogos 3 -> 3; gols(linhas) 0 -> 0; artilheiros 0 -> 0; clubes 7 -> 7; linhas de classificação 16 -> 16
+  rebaixados 0 -> 0
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+mtq-1
+edições 108 -> 108; jogos 4461 -> 4461; gols(linhas) 0 -> 0; artilheiros 5 -> 5; clubes 65 -> 65; linhas de classificação 896 -> 896
+  rebaixados 158 -> 158
+  jogo mudou 1949  CS Case-Pilote x Renouveau rsssf:martinpre61:632: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1949  CS Case-Pilote x Rapid Club Lorrain rsssf:martinpre61:633: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1949  CS Case-Pilote x Samaritaine rsssf:martinpre61:634: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1949  CS Case-Pilote x US Robert rsssf:martinpre61:635: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1949  CS Case-Pilote x Essor-Préchotain rsssf:martinpre61:636: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1949  Club Franciscain x Stade Franciscain rsssf:martinpre61:644: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1952/53  La Gauloise de Trinité x Club Colonial rsssf:martinpre61:772: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1952/53  Golden Star (Martinica) x Racing Club (Martinica) rsssf:martinpre61:777: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1952/53  Golden Star (Martinica) x Club Colonial rsssf:martinpre61:778: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000/01  RC Saint-Joseph x Golden Star (Martinica) rsssf:martin01:46: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 9, ('wo', 'vit_v'): 1}
+  campos mudados nos jogos pareados: {'resultado_especial': 10}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+glp-1
+edições 88 -> 88; jogos 3991 -> 3991; gols(linhas) 0 -> 0; artilheiros 0 -> 0; clubes 58 -> 58; linhas de classificação 510 -> 510
+  rebaixados 80 -> 80
+  jogo mudou 2002/03  Etoile de Morne-à-l'Eau x Evolucas rsssf:guad03:87: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2002/03  Arsenal (Guadalupe) x Red Star (Guadalupe) rsssf:guad03:264: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2002/03  AS Dragon (Guadalupe) x US Ansoise rsssf:guad03:266: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 2, ('wo', 'vit_m'): 1}
+  campos mudados nos jogos pareados: {'resultado_especial': 3}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 2
+==============================================================================================================
+guf-1
+edições 63 -> 63; jogos 3226 -> 3226; gols(linhas) 0 -> 0; artilheiros 3 -> 3; clubes 45 -> 45; linhas de classificação 438 -> 438
+  rebaixados 57 -> 57
+  PÓDIO 2001/02: ['AJ Saint-Georges']/['US Macouria']/[] -> ['AJ Saint-Georges']/[]/[]
+  classif-números 2001/02 US Macouria: posicao 2->
+  jogo mudou 2002/03  Olympique de Cayenne x US Sinnamary rsssf:frguy03:187: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2002/03  US Saint-Élie x Olympique de Cayenne rsssf:frguy03:195: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 1, ('wo', 'vit_m'): 1}
+  campos mudados nos jogos pareados: {'resultado_especial': 2, 'observacao': 116}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 4
+==============================================================================================================
+cay-1
+edições 55 -> 55; jogos 3170 -> 3170; gols(linhas) 409 -> 409; artilheiros 13 -> 13; clubes 75 -> 75; linhas de classificação 521 -> 521
+  rebaixados 35 -> 35
+  jogo mudou 1974/75  Police (Ilhas Cayman) x Ajax (Ilhas Cayman) rsssf:cayman75:31: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1974/75 1974-12-28 West Bay Lions x Saprissa (Ilhas Cayman) rsssf:cayman75:100: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1976/77 1977-03-20 West Indian FC x Cayman National Bank rsssf:cayman77:138: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1977/78 1977-10-17 NETFA x C.I. High School rsssf:cayman78:52: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1977/78 1978-02-18 Innkeepers x West Bay Lions rsssf:cayman78:128: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1984/85 1985-01-05 Ramoon's Rangers x Scholars International rsssf:cayman85:74: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1985/86 1986-04-11 Sunset FC x Innkeepers rsssf:cayman86:182: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1985/86 1986-04-26 East End United x Celtic (Ilhas Cayman) rsssf:cayman86:200: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1987 1987-06-24 Scholars International x Innkeepers rsssf:cayman87:114: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1990/91 1990-10-13 Ramoon's Rangers x Hadsphaltic Eagles rsssf:cayman91:23: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1990/91 1990-10-14 Strikers FC (Ilhas Cayman) x Boca Juniors (Ilhas Cayman) rsssf:cayman91:25: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1990/91 1990-11-24 Strikers FC (Ilhas Cayman) x Hadsphaltic Eagles rsssf:cayman91:33: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1990/91 1990-12-15 Boca Juniors (Ilhas Cayman) x Nissan United rsssf:cayman91:38: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1990/91 1991-03-26 Yobbo Rangers x Cayman National Bank rsssf:cayman91:86: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1996/97 1996-12-03 Bodden Town FC x FC International rsssf:cayman97:99: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99  Scholars International x Sunset FC rsssf:cayman99:81: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99  Soweto United x Bodden Town FC rsssf:cayman99:90: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1998/99  George Town SC x Naya Sporting rsssf:cayman99:102: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99  Soweto United x Sunset FC rsssf:cayman99:103: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1998/99  FC International x Bodden Town FC rsssf:cayman99:104: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1998/99 1999-01-23 Naya Sporting x George Town SC rsssf:cayman99:151: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1998/99 1999-01-24 Soweto United x Sunset FC rsssf:cayman99:154: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2005/06 2006-05-14 Roma United x Scholars International rsssf:cayman06:179: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2007-11-04 East End United x Roma United rsssf:cayman08:48: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2007-11-25 Scholars International x Tigers FC rsssf:cayman08:97: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2007-11-28 Scholars International x Roma United rsssf:cayman08:102: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-02-20 Bodden Town FC x Latinos FC rsssf:cayman08:218: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-02-20 Roma United x Academy SC rsssf:cayman08:219: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-03-08 Future SC x Tigers FC rsssf:cayman08:237: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-04-02 Future SC x George Town SC rsssf:cayman08:247: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-04-02 Scholars International x Bodden Town FC rsssf:cayman08:248: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-04-22 Sunset FC x Roma United rsssf:cayman08:313: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-04-23 Latinos FC x Tigers FC rsssf:cayman08:316: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-04-26 Elite SC x Future SC rsssf:cayman08:320: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-04-27 Latinos FC x East End United rsssf:cayman08:324: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-04-29 Scholars International x Future SC rsssf:cayman08:327: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-04-29 George Town SC x Tigers FC rsssf:cayman08:328: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2007/08 2008-04-30 East End United x Sunset FC rsssf:cayman08:330: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-04-30 Roma United x Elite SC rsssf:cayman08:331: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-05-04 East End United x Scholars International rsssf:cayman08:336: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-05-04 Latinos FC x Sunset FC rsssf:cayman08:337: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2007/08 2008-05-07 Tigers FC x East End United rsssf:cayman08:341: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2022/23 2023-02-05 Roma United x Scholars International rsssf:cayman2023:76: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2022/23 2023-02-12 Scholars International x Academy SC rsssf:cayman2023:82: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 22, ('wo', 'vit_v'): 22}
+  campos mudados nos jogos pareados: {'observacao': 10, 'resultado_especial': 44}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+nca-1
+edições 95 -> 95; jogos 4776 -> 4776; gols(linhas) 3389 -> 3389; artilheiros 0 -> 0; clubes 48 -> 48; linhas de classificação 462 -> 462
+  rebaixados 38 -> 38
+  PÓDIO 1988: ['América de Managua']/['Diriangén']/['Xilotepelt'] -> ['América de Managua']/['Diriangén']/[]
+  classif-números 1988 Xilotepelt: posicao 3->
+  jogo mudou 1988  América de Managua x Diriangén rsssf:nica88:16: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1990  América de Managua x Walter Ferretti rsssf:nica90:41: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99 1998-11-29 Deportivo Jalapa x Matagalpa FC rsssf:nica99:95: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99  Deportivo Jalapa x Walter Ferretti rsssf:nica99:283: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 4}
+  campos mudados nos jogos pareados: {'resultado_especial': 4}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+blz-1
+edições 55 -> 55; jogos 2909 -> 2909; gols(linhas) 2098 -> 2097; artilheiros 0 -> 0; clubes 61 -> 61; linhas de classificação 404 -> 404
+  rebaixados 7 -> 7
+  jogo mudou 1995/96  Juventus (Belize) x Acros rsssf:belize96:40: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1996/97  Juventus (Belize) x Nizhee Corozal rsssf:belize97:20: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1996/97  San Pedro Dolphins x Juventud Benqueña rsssf:belize97:35: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99  Griga United x Southern United (Belize) rsssf:belize99:162: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1998/99  Griga United x Belmopan Bandits rsssf:belize99:183: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2005 2005-05-05 Griga United x Calcutta Bulls rsssf:belize05:133: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2010 Clausura 2010-05-05 Freedom Fighters x Georgetown Ibayani rsssf:belize2010:210: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 5, ('wo', 'vit_v'): 2}
+  campos mudados nos jogos pareados: {'resultado_especial': 7, 'data': 4, 'observacao': 4}
+  datas: {'tinha->vazia intervalo': 4}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 3
+==============================================================================================================
+skn-1
+edições 50 -> 50; jogos 2329 -> 2329; gols(linhas) 970 -> 970; artilheiros 0 -> 0; clubes 34 -> 34; linhas de classificação 273 -> 272
+  rebaixados 41 -> 41
+  PÓDIO 1999: ["St. Paul's United"]/['Garden Hotspurs']/["St. Peter's"] -> ["St. Paul's United"]/['Garden Hotspurs']/[]
+  classif-números 1999 St. Peter's: posicao 3->
+  PÓDIO 2001/02: ['Cayon Rockets']/['Garden Hotspurs']/['Blackburns'] -> ['Cayon Rockets']/['Garden Hotspurs']/[]
+  classificação 2001/02: 4 -> 3 linhas; saíram ['Blackburns'], entraram []
+  classif-números 2001/02 St. Peter's: posicao 4->
+  jogo mudou 1978 1978-09-24 Blackburns x Benfica (São Cristóvão e Névis) rsssf:stkitts78:60: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1978 1978-09-25 Santos (São Cristóvão e Névis) x Chelsea (São Cristóvão e Névis) rsssf:stkitts78:61: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1978 1978-09-28 Village Superstars x Rivals rsssf:stkitts78:62: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1978 1978-10-01 Newtown United x Soho rsssf:stkitts78:63: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1978 1978-10-02 Rovers FC (São Cristóvão e Névis) x Blackburns rsssf:stkitts78:64: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1978 1978-10-05 Rivals x Chelsea (São Cristóvão e Névis) rsssf:stkitts78:65: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000/01 2000-10-25 Saddlers FC x Village Superstars rsssf:stkitts00:49: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001/02  Cayon Rockets x Village Superstars rsssf:stkitts02:56: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2001/02  Garden Hotspurs x Newtown United rsssf:stkitts02:57: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2004/05 2005-02-19 Village Superstars x Garden Hotspurs rsssf:stkitts05:59: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2004/05 2005-02-20 Old Road United x St. Thomas Trinity Strikers rsssf:stkitts05:61: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2004/05 2005-02-26 Garden Hotspurs x St. Thomas Trinity Strikers rsssf:stkitts05:63: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2004/05 2005-03-05 Newtown United x Village Superstars rsssf:stkitts05:71: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2004/05 2005-03-26 St. Peter's x Village Superstars rsssf:stkitts05:117: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 10, ('wo', 'vit_v'): 4}
+  campos mudados nos jogos pareados: {'resultado_especial': 14, 'gols_texto': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 1
+==============================================================================================================
+ber-1
+edições 63 -> 63; jogos 2337 -> 2337; gols(linhas) 1008 -> 1008; artilheiros 11 -> 11; clubes 32 -> 32; linhas de classificação 436 -> 436
+  rebaixados 71 -> 71
+  classif-números 1997/98 Devonshire Colts: posicao 4->
+  classif-números 1997/98 Devonshire Cougars: posicao 5->
+  classif-números 1997/98 North Village Community Club: posicao 6->
+  classif-números 1997/98 Somerset Trojans: posicao 7->
+  classif-números 1997/98 Southampton Rangers: posicao 8->
+  classif-números 1997/98 Hotels International: posicao 9->
+  classif-números 1997/98 PHC Zebras: posicao 10->
+  jogo mudou 2000/01  Devonshire Cougars x Devonshire Colts rsssf:berm01:37: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000/01  Devonshire Colts x Somerset Trojans rsssf:berm01:49: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000/01  Devonshire Colts x Southampton Rangers rsssf:berm01:77: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000/01 2001-01-14 Southampton Rangers x Wolves SC rsssf:berm01:83: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000/01  Devonshire Cougars x Southampton Rangers rsssf:berm01:89: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000/01  Somerset Trojans x Devonshire Colts rsssf:berm01:95: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000/01 2001-02-18 Southampton Rangers x Somerset Trojans rsssf:berm01:99: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001/02  North Village Community Club x Devonshire Colts rsssf:berm02:39: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2001/02  PHC Zebras x North Village Community Club rsssf:berm02:59: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2001/02  St. George's Colts x Dandy Town Hornets rsssf:berm02:61: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001/02  Dandy Town Hornets x Devonshire Cougars rsssf:berm02:73: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001/02 2001-12-09 North Village Community Club x Dandy Town Hornets rsssf:berm02:77: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001/02 2001-12-09 St. George's Colts x Somerset Trojans rsssf:berm02:79: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2001/02 2002-01-06 Devonshire Cougars x North Village Community Club rsssf:berm02:85: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 9, ('wo', 'vit_m'): 5}
+  campos mudados nos jogos pareados: {'resultado_especial': 14, 'observacao': 1}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+brb-1
+edições 67 -> 67; jogos 2251 -> 2251; gols(linhas) 1961 -> 1963; artilheiros 0 -> 0; clubes 51 -> 51; linhas de classificação 361 -> 361
+  EDIÇÃO 1964 num_clubes: '0' -> '10'
+  rebaixados 54 -> 54
+  jogo mudou 1999  Pinelands x Youth Milan rsssf:barb99:31: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000  Notre Dame SC x Brittons Hill rsssf:barb00:28: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000  Pinelands x Youth Milan rsssf:barb00:29: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000  Spooners Hill x Notre Dame SC rsssf:barb00:52: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000 2000-02-20 Spooners Hill x Brittons Hill rsssf:barb00:64: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000 2000-02-20 Pinelands x Benfica (Barbados) rsssf:barb00:65: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000  Benfica (Barbados) x Spooners Hill rsssf:barb00:71: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000  Benfica (Barbados) x Brittons Hill rsssf:barb00:74: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2000  Youth Milan x Spooners Hill rsssf:barb00:75: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2000  Pinelands x Pride of Gall Hill rsssf:barb00:76: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 5, ('wo', 'vit_v'): 5}
+  campos mudados nos jogos pareados: {'resultado_especial': 10, 'observacao': 1, 'gols_texto': 2}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+grn-1
+edições 35 -> 35; jogos 1642 -> 1642; gols(linhas) 0 -> 0; artilheiros 1 -> 1; clubes 35 -> 35; linhas de classificação 246 -> 246
+  EDIÇÃO 2019/20 num_clubes: '2' -> '8'
+  rebaixados 43 -> 43
+  classif-números 1999 Happy Hill SC: posicao 8->7
+  classif-números 1999 Hurricanes FC: posicao 7->8
+  PÓDIO 2002: ['Queens Park Rangers']/['Eagles Super Strikers']/[] -> ['Queens Park Rangers']/[]/[]
+  classif-números 2002 Eagles Super Strikers: posicao 2->
+  jogo mudou 2000 2000-06-06 Paradise FC x Queens Park Rangers rsssf:grenada00:29: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2003 2003-06-14 Paradise FC x Carenage FC rsssf:grenada03:83: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2003 2003-06-22 Fontenoy United x Carenage FC rsssf:grenada03:93: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2003 2003-06-30 Carenage FC x Springs rsssf:grenada03:106: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2003  GBSS x Hard Rock (Granada) rsssf:grenada03:195: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2005 2005-07-24 Springs x Hurricanes FC rsssf:grenada05:116: resultado_especial: 'wo'->'vit_v'
+  resultado_especial (antes->agora): {('wo', 'vit_v'): 4, ('wo', 'vit_m'): 2}
+  campos mudados nos jogos pareados: {'resultado_especial': 6, 'gols_texto': 2}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+dma-1
+edições 62 -> 62; jogos 1346 -> 1345; gols(linhas) 1 -> 1; artilheiros 0 -> 0; clubes 50 -> 50; linhas de classificação 321 -> 321
+  rebaixados 21 -> 21
+  classif-números 1972 Halcyon: posicao 6->5
+  classif-números 1972 Paragons: posicao 5->6
+  PÓDIO 1986: ['Saints SC']/['Celtic United']/[] -> ['Saints SC']/[]/[]
+  classif-números 1986 Celtic United: posicao 2->
+  PÓDIO 2007/08: ['Bath Estate FC']/['Kensborough United']/[] -> ['Bath Estate FC']/[]/[]
+  classif-números 2007/08 Kensborough United: posicao 2->
+  JOGO SUMIU: 2012/13 2012-11-25 Bath Estate FC 5-1 Pointe Michel FC [] rsssf:domi2013:79 obs=''
+  JOGO SUMIU: 2016/17 2017-01-07 Pointe Michel FC - Portsmouth Bombers [n/p] rsssf:domi2017:197 obs='postponed due to colour clash uniforms'
+  jogos novos: 1: 2012/13 - x1
+  jogo mudou 1964 1964-10-11 Spartans SC x Empire (Dominica) rsssf:domi64:46: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1965 1965-10-21 Dominica Grammar School x Spartans SC rsssf:domi65:36: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1967  Cedar United x Dominica Grammar School rsssf:domi67:87: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1967  Blackburns (Dominica) x Combermere SC rsssf:domi67:88: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 1970  Harlem United x Combermere SC rsssf:domi70:50: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1972  Harlem United x Paragons rsssf:domi72:37: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1974  Harlem United x Potters United rsssf:domi74:68: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1974  Kensborough United x Spartans SC rsssf:domi74:69: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1974  Kensborough United x Spurs rsssf:domi74:70: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 1979  Saints SC x Kensborough United rsssf:domi79:22: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2006/07  Bath Estate FC x Portsmouth Bombers rsssf:domi07:38: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2011/12  Harlem United x Wacky Rollers rsssf:domi2012:73: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2011/12  Bath Estate FC x Aicons FC rsssf:domi2012:90: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2018-09-08 Portsmouth Bombers x Pointe Michel FC rsssf:domi2019:54: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19 2018-09-08 Bath Estate FC x Exodus FC rsssf:domi2019:55: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2018-09-09 Wacky Rollers x Middleham United rsssf:domi2019:57: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19 2018-09-09 Mahaut Soca Strikers x Dublanc FC rsssf:domi2019:58: resultado_especial: 'wo'->'vit_v'
+  jogo mudou 2018/19 2018-09-15 South East FC x Mahaut Soca Strikers rsssf:domi2019:62: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19  Pointe Michel FC x Wacky Rollers rsssf:domi2019:68: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19  Dublanc FC x Wacky Rollers rsssf:domi2019:73: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19  South East FC x Wacky Rollers rsssf:domi2019:82: resultado_especial: 'wo'->'vit_m'
+  jogo mudou 2018/19 2018-09-30 Portsmouth Bombers x Exodus FC rsssf:domi2019:86: resultado_especial: 'wo'->'vit_m'
+  resultado_especial (antes->agora): {('wo', 'vit_m'): 16, ('wo', 'vit_v'): 6}
+  campos mudados nos jogos pareados: {'resultado_especial': 22, 'observacao': 3}
+  varredura: jogos repetidos (mesmo dia, clubes) 0; clube 2x no dia 0
+==============================================================================================================
+TOTAL rebaixados nas 21 novas: 671 -> 673; linhas com posição vazia: 17

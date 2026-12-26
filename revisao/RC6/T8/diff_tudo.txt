@@ -1,0 +1,90 @@
+arg-1		seletor:0 []	repetidos:[]	mv:{'foi:0->-1': 5, 'foi:1->-1': 1, 'veio:1->-1': 1}	anos_dica:58	resto:-
+arg-2		seletor:0 []	repetidos:[]	mv:{'veio:0->-1': 5}	anos_dica:0	resto:-
+asa-1		seletor:0 []	repetidos:[]	mv:{'veio:0->-1': 1}	anos_dica:53	resto:-
+aut-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:21	resto:-
+bel-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:87	resto:-
+bol-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:4	resto:-
+bra-al-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:12	resto:-
+bra-am-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:4	resto:-
+bra-ce-1		seletor:1 [('1991', '1990 · Cearense', '1990/91 · Cearense')]	repetidos:[]	mv:{}	anos_dica:30	resto:{'CUR/clubes/der/t': 1, 'CUR/edicoes/por_ed/*': 1}
+bra-mt-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:15	resto:-
+bra-pa-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:25	resto:-
+bra-pr-1		seletor:0 []	repetidos:[]	mv:{'foi:1->-1': 1}	anos_dica:0	resto:-
+bra-rs-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:15	resto:-
+bra-sc-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:6	resto:-
+bra-serie-a		seletor:0 []	repetidos:[]	mv:{}	anos_dica:22	resto:-
+bra-serie-b		seletor:0 []	repetidos:[]	mv:{}	anos_dica:75	resto:-
+bra-serie-c		seletor:0 []	repetidos:[]	mv:{}	anos_dica:119	resto:-
+can-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:27	resto:-
+civ-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:21	resto:-
+cmr-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:163	resto:-
+cod-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:54	resto:-
+cok-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:5	resto:-
+col-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:30	resto:-
+col-2		seletor:6 [('2021-I', '2021 · Colombiano 2ª divisão', '2021-I · Colombiano 2ª divisão'), ('2021-II', '2021 · Colombiano 2ª divisão', '2021-II · Colombiano 2ª divisão'), ('2025-I', '2025 · Colombiano 2ª divisão', '2025-I · Colombiano 2ª divisão'), ('2025-II', '2025 · Colombiano 2ª divisão', '2025-II · Colombiano 2ª divisão'), ('2026-I', '2026 · Colombiano 2ª divisão', '2026-I · Colombiano 2ª divisão'), ('2026-II', '2026 · Colombiano 2ª divisão', '2026-II · Colombiano 2ª divisão')]	repetidos:[]	mv:{}	anos_dica:0	resto:{'CUR/edicoes/por_ed/*': 6, 'TX/cartoes': 1, 'TX/selo': 1}
+col-copa		seletor:3 [('1950-51', '1950 · Copa Colombia', '1950-51 · Copa Colombia'), ('1952-53', '1952 · Copa Colombia', '1952-53 · Copa Colombia'), ('1956-57', '1956 · Copa Colombia', '1956-57 · Copa Colombia')]	repetidos:[]	mv:{}	anos_dica:0	resto:{'CUR/edicoes/menos_clubes/t': 1, 'CUR/edicoes/menos_jogos/t': 1, 'CUR/edicoes/por_ed/*': 3, 'TX/cartoes': 1, 'TX/selo': 1}
+crc-1	RECARGA	seletor:0 []	repetidos:[]	mv:{'foi:0->1': 1}	anos_dica:28	resto:{'CUR/edicoes/por_ed/*': 1, 'EDP/*/n': 1, 'EDS/*/rb': 1, 'EDS/*/tab': 1, 'EDS/*/jogos/*': 235, 'EDS/*/sp/*': 3, 'EDS/*/artof': 2, 'PART/Ramonense': 1}
+cuw-1	RECARGA	seletor:2 [('1940-42', '1940 · Curaçao', '1940-42 · Curaçao'), ('1944-46', '1944 · Curaçao', '1944-46 · Curaçao')]	repetidos:[]	mv:{'foi:0->-1': 3}	anos_dica:188	resto:{'ARTCOB/Hercules': 1, 'ARTCOB/Hercules (Curaçao)': 1, 'CJV/e/Centro Dominguito/*': 1, 'CJV/e/Hercules': 1, 'CJV/e/Hercules (Curaçao)': 1, 'CJV/e/Sithoc/*': 1, 'CJV/gc/Centro Dominguito/*': 1, 'CJV/gc/Hercules': 1, 'CJV/gc/Hercules (Curaçao)': 1, 'CJV/gp/Hercules': 1, 'CJV/gp/Hercules (Curaçao)': 1, 'CJV/gp/Victory Boys/*': 1, 'CJV/j/Centro Dominguito/*': 2, 'CJV/j/Hercules': 1, 'CJV/j/Hercules (Curaçao)': 1, 'CJV/j/Sithoc/*': 1, 'CJV/j/Victory Boys/*': 1, 'CJV/v/Hercules': 1, 'CJV/v/Hercules (Curaçao)': 1, 'CJV/v/Victory Boys/*': 1, 'CUR/campeoes/vices_sem/*': 1, 'CUR/edicoes/por_ed/*': 4, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*': 2, 'ED/*/vice': 1, 'EDS/*/sp': 3, 'EDS/*/tab/*': 11, 'EDS/*/gol/v': 1, 'EDS/*/sp/*': 9, 'EDS/*/jogos/*': 41, 'EDS/*/disputa/*': 2, 'EDS/*/g': 1, 'EDS/*/j': 2, 'EDS/*/jogos': 2, 'PART/Hercules': 1, 'PART/Hercules (Curaçao)': 1, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'VIT/*/*': 10}
+cyp-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:81	resto:-
+den-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:74	resto:-
+dom-1	RECARGA	seletor:0 []	repetidos:[]	mv:{'foi:1->0': 5, 'veio:1->0': 1}	anos_dica:37	resto:{'ARTC/Bayaguana': 1, 'ARTC/Bayaguana (seleção provincial)': 1, 'ARTC/Delfines del Este': 1, 'ARTC/Don Bosco Jarabacoa': 1, 'ARTC/Jarabacoa FC': 1, 'ARTC/La Romana': 1, 'ARTC/San Cristóbal (seleção provincial)': 1, 'ARTCOB/Bancredicard': 1, 'ARTCOB/Bayaguana': 1, 'ARTCOB/Delfines del Este': 1, 'ARTCOB/Don Bosco Jarabacoa': 1, 'ARTCOB/Jarabacoa FC': 1, 'ARTCOB/La Romana': 1, 'ARTCOB/San Cristóbal (seleção provincial)': 1, 'ARTCOB/San Cristóbal FC (República Dominicana)': 1, 'CJV/e/Bayaguana (seleção provincial)': 1, 'CJV/e/Castillo/*': 1, 'CJV/e/Castillo (seleção provincial)': 1, 'CJV/e/Delfines del Este/*': 2, 'CJV/e/Don Bosco Jarabacoa': 1, 'CJV/e/Jarabacoa FC/*': 6, 'CJV/e/La Romana': 1, 'CJV/e/La Romana (seleção provincial)': 1, 'CJV/e/Puerto Plata/*': 1, 'CJV/e/Puerto Plata (seleção provincial)': 1, 'CJV/e/Salcedo/*': 1, 'CJV/e/Salcedo (seleção provincial)': 1, 'CJV/e/San Cristóbal (seleção provincial)': 1, 'CJV/gc/Bayaguana/*': 1, 'CJV/gc/Bayaguana (seleção provincial)': 1, 'CJV/gc/Castillo/*': 1, 'CJV/gc/Castillo (seleção provincial)': 1, 'CJV/gc/Delfines del Este/*': 3, 'CJV/gc/Don Bosco Jarabacoa': 1, 'CJV/gc/Jarabacoa FC/*': 6, 'CJV/gc/La Romana': 1, 'CJV/gc/La Romana (seleção provincial)': 1, 'CJV/gc/Puerto Plata/*': 1, 'CJV/gc/Puerto Plata (seleção provincial)': 1, 'CJV/gc/Salcedo/*': 1, 'CJV/gc/Salcedo (seleção provincial)': 1, 'CJV/gc/San Cristóbal (seleção provincial)': 1, 'CJV/gc/San Cristóbal FC (República Dominicana)/*': 1, 'CJV/gp/Bayaguana/*': 1, 'CJV/gp/Bayaguana (seleção provincial)': 1, 'CJV/gp/Castillo/*': 1, 'CJV/gp/Castillo (seleção provincial)': 1, 'CJV/gp/Delfines del Este/*': 3, 'CJV/gp/Don Bosco Jarabacoa': 1, 'CJV/gp/Jarabacoa FC/*': 6, 'CJV/gp/La Romana': 1, 'CJV/gp/La Romana (seleção provincial)': 1, 'CJV/gp/Puerto Plata/*': 1, 'CJV/gp/Puerto Plata (seleção provincial)': 1, 'CJV/gp/Salcedo/*': 1, 'CJV/gp/Salcedo (seleção provincial)': 1, 'CJV/gp/San Cristóbal (seleção provincial)': 1, 'CJV/gp/San Cristóbal FC (República Dominicana)/*': 1, 'CJV/j/Bayaguana/*': 1, 'CJV/j/Bayaguana (seleção provincial)': 1, 'CJV/j/Castillo/*': 1, 'CJV/j/Castillo (seleção provincial)': 1, 'CJV/j/Delfines del Este/*': 3, 'CJV/j/Don Bosco Jarabacoa': 1, 'CJV/j/Jarabacoa FC/*': 6, 'CJV/j/La Romana': 1, 'CJV/j/La Romana (seleção provincial)': 1, 'CJV/j/Puerto Plata/*': 1, 'CJV/j/Puerto Plata (seleção provincial)': 1, 'CJV/j/Salcedo/*': 1, 'CJV/j/Salcedo (seleção provincial)': 1, 'CJV/j/San Cristóbal (seleção provincial)': 1, 'CJV/j/San Cristóbal FC (República Dominicana)/*': 1, 'CJV/v/Bayaguana/*': 1, 'CJV/v/Bayaguana (seleção provincial)': 1, 'CJV/v/Castillo/*': 1, 'CJV/v/Castillo (seleção provincial)': 1, 'CJV/v/Delfines del Este/*': 3, 'CJV/v/Don Bosco Jarabacoa': 1, 'CJV/v/Jarabacoa FC/*': 6, 'CJV/v/La Romana': 1, 'CJV/v/La Romana (seleção provincial)': 1, 'CJV/v/Puerto Plata/*': 1, 'CJV/v/Puerto Plata (seleção provincial)': 1, 'CJV/v/Salcedo/*': 1, 'CJV/v/Salcedo (seleção provincial)': 1, 'CJV/v/San Cristóbal (seleção provincial)': 1, 'CJV/v/San Cristóbal FC (República Dominicana)/*': 1, 'CUR/campeoes/decadas/*': 2, 'CUR/campeoes/jejum/ate': 1, 'CUR/campeoes/jejum/c': 1, 'CUR/campeoes/jejum/de': 1, 'CUR/campeoes/jejum/n': 1, 'CUR/campeoes/uf/*': 2, 'CUR/campeoes/vices_sem': 1, 'CUR/clubes/lanterna/n': 1, 'CUR/clubes/sem_titulo/n': 1, 'CUR/clubes/uma_vez': 1, 'CUR/clubes/volta/ate': 1, 'CUR/clubes/volta/n': 1, 'CUR/edicoes/estreantes/ano': 1, 'CUR/edicoes/estreantes/est': 1, 'CUR/edicoes/estreantes/g': 1, 'CUR/edicoes/estreantes/j': 1, 'CUR/edicoes/estreantes/n': 1, 'CUR/edicoes/por_ed/*': 2, 'CUR/jogos/mando/*': 2, 'CUR/jogos/placar/*': 6, 'ED/*/campeao': 4, 'ED/*/nota': 2, 'ED/*/vice': 5, 'ED/*/terceiro': 2, 'EDP/*/n': 2, 'EDS/*/tab/*': 26, 'EDS/*/nota': 2, 'EDS/*/tab': 2, 'EDS/*/art/*': 7, 'EDS/*/jogos/*': 163, 'EDS/*/sgol/*': 1, 'EDS/*/sp': 2, 'EDS/*/est': 4, 'EDS/*/artof': 10, 'EDS/*/gol/v': 1, 'EDS/*/gol/m': 2, 'EDS/*/sp/*': 3, 'EDS/*/pun': 1, 'EDS/*/obl': 1, 'EDS/*/rb': 1, 'PART/Atlántico FC/*/*': 1, 'PART/Atlético San Cristóbal (República Dominicana)/*/*': 1, 'PART/Atlético Vega Real/*/*': 1, 'PART/Bancredicard': 1, 'PART/Barcelona Atlético': 1, 'PART/Delfines del Este': 1, 'PART/Don Bosco Jarabacoa': 1, 'PART/Jarabacoa FC': 1, 'PART/La Romana': 1, 'PART/Moca FC': 1, 'PART/San Cristóbal (seleção provincial)': 1, 'PART/San Cristóbal FC (República Dominicana)': 1, 'PART/Universidad O&M/*/*': 1, 'TX/cartoes': 1, 'VIT': 1}
+ecu-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:12	resto:-
+egy-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:20	resto:-
+eng-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:86	resto:-
+esp-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:24	resto:-
+fij-2		seletor:0 []	repetidos:[]	mv:{}	anos_dica:39	resto:-
+fra-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:34	resto:-
+ger-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:61	resto:-
+gha-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:93	resto:-
+gre-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:30	resto:-
+gua-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:100	resto:{'EDS/*/jogos/*': 91, 'EDS/*/sp/*': 2, 'EDS/*/artof': 1}
+guy-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:140	resto:{'EDS/*/jogos/*': 2, 'EDS/*/sp': 3, 'EDS/*/tab/*': 3, 'PART/Seawall United/*/*': 1, 'PART/Uitvlugt/*/*': 1}
+hai-1	RECARGA	seletor:0 []	repetidos:[]	mv:{'foi:0->-1': 7, 'veio:0->-1': 11}	anos_dica:198	resto:{'ARTC/Don Bosco/*/*': 4, 'ARTC/Victory/*/*': 9, 'ARTCOB/Baltimore': 1, 'ARTCOB/Don Bosco': 1, 'CJV/e/Roulado/*': 1, 'CJV/e/Valencia de Léogâne/*': 1, 'CJV/gc/AS Carrefour/*': 1, 'CJV/gc/Cavaly/*': 1, 'CJV/gc/Racing Club Haïtien/*': 1, 'CJV/gp/Baltimore/*': 1, 'CJV/gp/Cavaly/*': 1, 'CJV/gp/Racing Club Haïtien/*': 1, 'CJV/j/AS Carrefour/*': 1, 'CJV/j/Baltimore/*': 1, 'CJV/j/Roulado/*': 1, 'CJV/j/Valencia de Léogâne/*': 1, 'CJV/v/Baltimore/*': 1, 'CJV/v/Cavaly/*': 1, 'CJV/v/Racing Club Haïtien/*': 1, 'CUR/edicoes/por_ed/*': 2, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*': 2, 'EDS/*/disputa/*': 2, 'EDS/*/j': 2, 'EDS/*/jogos': 2, 'EDS/*/sp': 2, 'EDS/*/g': 1, 'EDS/*/sp/*': 5, 'EDS/*/cob': 1, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'VIT/*/*': 18}
+hon-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:0	resto:{'EDS/*/jogos/*': 162, 'EDS/*/sp/*': 1, 'EDS/*/artof': 1}
+hun-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:118	resto:-
+irn-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:89	resto:-
+ita-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:166	resto:-
+jam-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:27	resto:{'CJV/gc/Waterhouse/*': 1, 'CJV/gp/Cavalier/*': 1, 'CJV/j/Cavalier/*': 1, 'CJV/j/Waterhouse/*': 1, 'CJV/v/Cavalier/*': 1, 'CUR/edicoes/por_ed/*': 1, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*': 1, 'EDS/*/rb': 1, 'EDS/*/sp/*': 10, 'EDS/*/jogos/*': 40, 'EDS/*/sp': 2, 'EDS/*/artof': 2, 'EDS/*/disputa/*': 1, 'EDS/*/g': 1, 'EDS/*/j': 1, 'EDS/*/jogos': 1, 'EDS/*/tab/*': 1, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'VIT/*/*': 6}
+jpn-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:22	resto:-
+kir-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:188	resto:-
+lby-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:211	resto:-
+mar-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:28	resto:-
+mex-1	RECARGA	seletor:1 [('1986 México 86', '1985 · México 86', '1985/86 · México 86')]	repetidos:[]	mv:{}	anos_dica:0	resto:{'ARTCOB/Deportivo Español de México': 1, 'CJV/e/Asturias/*': 1, 'CJV/e/Tigres (1918)/*': 1, 'CJV/gc/Club México/*': 1, 'CJV/gc/España de Veracruz/*': 1, 'CJV/gc/Tigres (1918)/*': 1, 'CJV/gp/América do México/*': 1, 'CJV/gp/Club México/*': 1, 'CJV/gp/Deportivo Español de México/*': 1, 'CJV/gp/España de Veracruz/*': 1, 'CJV/gp/Pachuca/*': 1, 'CJV/j/América do México/*': 1, 'CJV/j/Asturias/*': 1, 'CJV/j/Club México/*': 1, 'CJV/j/Deportivo Español de México/*': 1, 'CJV/j/España de Veracruz/*': 1, 'CJV/j/Pachuca/*': 1, 'CJV/j/Tigres (1918)/*': 1, 'CJV/v/América do México/*': 1, 'CJV/v/Club México/*': 1, 'CJV/v/Deportivo Español de México/*': 1, 'CJV/v/España de Veracruz/*': 1, 'CJV/v/Pachuca/*': 1, 'CUR/edicoes/por_ed/*': 2, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*': 3, 'EDS/*/cob': 1, 'EDS/*/disputa/*': 1, 'EDS/*/g': 1, 'EDS/*/gol/gm': 1, 'EDS/*/gol/m': 1, 'EDS/*/gol/v': 1, 'EDS/*/j': 1, 'EDS/*/jogos': 1, 'EDS/*/obl': 1, 'EDS/*/po': 1, 'EDS/*/sp': 1, 'EDS/*/tab/*': 7, 'EDS/*/jogos/*': 10, 'EDS/*/sp/*': 1, 'EDS/*/artof': 2, 'PART/España de Veracruz/*/*': 1, 'PART/Tigres (1918)/*/*': 1, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'VIT/*/*': 56}
+mli-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:229	resto:-
+nca-1	só em B
+ncl-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:24	resto:-
+ned-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:11	resto:-
+nga-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:100	resto:-
+nor-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:175	resto:-
+nzl-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:46	resto:-
+pan-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:0	resto:{'EDS/*/jogos/*': 15, 'EDS/*/sp': 1, 'EDS/*/artof': 3}
+par-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:39	resto:-
+per-1		seletor:0 []	repetidos:[]	mv:{'foi:0->-1': 1, 'veio:0->-1': 1}	anos_dica:24	resto:-
+png-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:107	resto:-
+pol-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:45	resto:-
+pur-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:61	resto:-
+qat-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:2	resto:-
+sam-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:26	resto:-
+sam-2		seletor:0 []	repetidos:[]	mv:{}	anos_dica:67	resto:-
+sco-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:36	resto:-
+sdn-1		seletor:0 []	repetidos:['1974 · Campeonato Sudanês (Shield)']	mv:{}	anos_dica:82	resto:-
+slv-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:112	resto:{'EDS/*/jogos/*': 62, 'EDS/*/sp/*': 2}
+sol-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:17	resto:-
+sui-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:51	resto:-
+sur-1	RECARGA	seletor:1 [('1947-50', '1947 · Suriname', '1947-50 · Suriname')]	repetidos:[]	mv:{'foi:None->-1': 2, 'foi:0->-1': 1, 'veio:0->1': 1}	anos_dica:181	resto:{'ARTCOB/Barcelona de Paramaribo': 1, 'ARTCOB/Hercules de Paramaribo': 1, 'ARTCOB/Paraguay': 1, 'ARTCOB/Producers': 1, 'ARTCOB/Real Moengotapoe': 1, 'CUR/campeoes/apertados/*': 1, 'CUR/clubes/lanterna/n': 1, 'CUR/clubes/sem_titulo/n': 1, 'CUR/clubes/uma_vez': 1, 'CUR/edicoes/por_ed/*': 17, 'ED/*/terceiro': 6, 'EDP/*/n': 16, 'EDS/*/sp': 8, 'EDS/*/rb': 18, 'EDS/*/jogos/*': 331, 'EDS/*/tab/*': 76, 'EDS/*/obl': 1, 'EDS/*/sp/*': 5, 'EDS/*/est': 8, 'PART/Barcelona de Paramaribo': 1, 'PART/Boxel': 1, 'PART/Coronie Boys/*/*': 1, 'PART/Fortuna': 1, 'PART/Hercules de Paramaribo': 1, 'PART/Indramaju': 1, 'PART/Jai Hind': 1, 'PART/Leo Victor': 1, 'PART/M.V.V. de Paramaribo/*/*': 1, 'PART/N.A.K.S.': 1, 'PART/Nautico de Paramaribo': 1, 'PART/P.V.V.': 1, 'PART/Paloeloe': 1, 'PART/Paraguay': 1, 'PART/Paramount': 1, 'PART/Producers': 1, 'PART/Real Moengotapoe': 1, 'PART/Santos de Nickerie': 1, 'PART/Sonny Boys': 1, 'PART/Takdier Boys': 1, 'PART/Tuna/*/*': 1, 'PART/Uruguay': 1, 'PART/Voorwaarts': 1, 'PART/Xerxes de Paramaribo': 1, 'TX/cartoes': 1}
+swe-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:24	resto:-
+tah-2		seletor:0 []	repetidos:[]	mv:{'foi:0->-1': 3}	anos_dica:23	resto:-
+tch-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:71	resto:-
+tga-1		seletor:0 []	repetidos:[]	mv:{'foi:1->-1': 1}	anos_dica:53	resto:-
+tga-2		seletor:0 []	repetidos:[]	mv:{}	anos_dica:39	resto:-
+tri-1	RECARGA	seletor:0 []	repetidos:[]	mv:{'foi:0->-1': 1}	anos_dica:37	resto:{'EDS/*/jogos/*': 85, 'EDS/*/sp': 1, 'EDS/*/sp/*': 2}
+tun-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:13	resto:-
+tur-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:208	resto:-
+tuv-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:15	resto:-
+uru-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:58	resto:-
+uru-2		seletor:0 []	repetidos:[]	mv:{}	anos_dica:9	resto:-
+usa-1	RECARGA	seletor:0 []	repetidos:[]	mv:{}	anos_dica:59	resto:{'EDS/*/sp/*': 3}
+van-1		seletor:0 []	repetidos:[]	mv:{}	anos_dica:35	resto:-
+van-2		seletor:0 []	repetidos:[]	mv:{}	anos_dica:44	resto:-
+
+só anos da dica (63): aut-1 bel-1 bol-1 bra-al-1 bra-am-1 bra-mt-1 bra-pa-1 bra-rs-1 bra-sc-1 bra-serie-a bra-serie-b bra-serie-c can-1 civ-1 cmr-1 cod-1 cok-1 col-1 cyp-1 den-1 ecu-1 egy-1 eng-1 esp-1 fij-2 fra-1 ger-1 gha-1 gre-1 hun-1 irn-1 ita-1 jpn-1 kir-1 lby-1 mar-1 mli-1 ncl-1 ned-1 nga-1 nor-1 nzl-1 par-1 png-1 pol-1 pur-1 qat-1 sam-1 sam-2 sco-1 sdn-1 sol-1 sui-1 swe-1 tch-1 tga-2 tun-1 tur-1 tuv-1 uru-1 uru-2 van-1 van-2

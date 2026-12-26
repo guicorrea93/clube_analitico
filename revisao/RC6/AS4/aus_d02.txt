@@ -1,0 +1,73 @@
+1984: ordem difere em 8; números diferem em 0; top6 pacote ['South Melbourne', 'Sydney Olympic', 'Hakoah Sydney City East', 'Heidelberg United', 'APIA Leichhardt', 'Melbourne Knights']
+   pos 14: esperado Adelaide City, pacote Newcastle Rosebud United
+   pos 15: esperado Newcastle Rosebud United, pacote Canberra City
+   pos 16: esperado Footscray JUST, pacote Adelaide City
+   pos 17: esperado Canberra City, pacote St George
+   pos 18: esperado Green Gully, pacote Footscray JUST
+   pos 19: esperado St George, pacote Green Gully
+   pos 20: esperado West Adelaide, pacote Parramatta FC
+   pos 21: esperado Parramatta FC, pacote West Adelaide
+1985: ordem difere em 8; números diferem em 0; top6 pacote ['Brunswick Zebras', 'Hakoah Sydney City East', 'Marconi Stallions', 'Preston Lions', 'Sydney United', 'South Melbourne']
+   pos 12: esperado Canberra City, pacote Brisbane Lions
+   pos 13: esperado Brisbane Lions, pacote Canberra City
+   pos 18: esperado APIA Leichhardt, pacote West Adelaide
+   pos 19: esperado West Adelaide, pacote Brisbane City
+   pos 20: esperado Wollongong Wolves, pacote APIA Leichhardt
+   pos 21: esperado Brisbane City, pacote Wollongong Wolves
+   pos 23: esperado Newcastle Rosebud United, pacote Footscray JUST
+   pos 24: esperado Footscray JUST, pacote Newcastle Rosebud United
+1988: ordem difere em 0; números diferem em 0; top6 pacote ['Marconi Stallions', 'Sydney United', 'Wollongong Wolves', 'South Melbourne', 'Sydney Olympic', 'Adelaide City']
+1989: ordem difere em 0; números diferem em 0; top6 pacote ['Marconi Stallions', 'Sydney Olympic', 'St George', 'Melbourne Knights', 'Preston Lions', 'Adelaide City']
+1989/90: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney Olympic', 'Marconi Stallions', 'Melbourne Knights', 'South Melbourne', 'Adelaide City', 'APIA Leichhardt']
+1990/91: ordem difere em 0; números diferem em 1; top6 pacote ['South Melbourne', 'Melbourne Knights', 'Adelaide City', 'Marconi Stallions', 'Parramatta FC', 'Sydney Olympic']
+   Wollongong United: pacote [26, 3, 9, 14, 23, 53, 15] esperado [3, 0, 0, 0, 0, 0, 9]
+1991/92: ordem difere em 0; números diferem em 0; top6 pacote ['Adelaide City', 'Melbourne Knights', 'South Melbourne', 'Sydney Olympic', 'Wollongong Wolves', 'Brisbane Strikers']
+1992/93: ordem difere em 0; números diferem em 0; top6 pacote ['Marconi Stallions', 'Adelaide City', 'South Melbourne', 'Wollongong Wolves', 'West Adelaide', 'Parramatta FC']
+1993/94: ordem difere em 0; números diferem em 0; top6 pacote ['Adelaide City', 'Melbourne Knights', 'South Melbourne', 'Marconi Stallions', 'Sydney United', 'Sydney Olympic']
+1994/95: ordem difere em 2; números diferem em 13; top6 pacote ['Melbourne Knights', 'Adelaide City', 'South Melbourne', 'Sydney United', 'Eastern Pride', 'West Adelaide']
+   pos 5: esperado West Adelaide, pacote Eastern Pride
+   pos 6: esperado Eastern Pride, pacote West Adelaide
+   Melbourne Knights: pacote [28, 18, 4, 6, 62, 30, 78] esperado [24, 18, 0, 6, 62, 30, 56]
+   Adelaide City: pacote [27, 18, 4, 5, 44, 23, 77] esperado [23, 18, 0, 5, 44, 23, 56]
+   Sydney United: pacote [27, 16, 6, 5, 37, 23, 73] esperado [22, 16, 1, 5, 37, 23, 50]
+   Eastern Pride: pacote [26, 8, 11, 7, 42, 43, 47] esperado [15, 8, 0, 7, 42, 43, 24]
+   West Adelaide: pacote [26, 8, 9, 9, 29, 34, 46] esperado [18, 8, 1, 9, 29, 34, 25]
+   South Melbourne: pacote [28, 12, 5, 11, 53, 41, 56] esperado [23, 12, 0, 11, 53, 41, 39]
+   Brisbane Strikers: pacote [24, 8, 6, 10, 34, 32, 41] esperado [18, 8, 0, 10, 34, 32, 24]
+   Wollongong Wolves: pacote [24, 8, 4, 12, 39, 46, 38] esperado [20, 8, 0, 12, 39, 46, 24]
+   Sydney Olympic: pacote [24, 8, 4, 12, 27, 34, 37] esperado [20, 8, 0, 12, 27, 34, 24]
+   Marconi Stallions: pacote [24, 6, 7, 11, 34, 43, 35] esperado [17, 6, 0, 11, 34, 43, 18]
+   Brunswick Zebras: pacote [24, 6, 6, 12, 20, 37, 34] esperado [18, 6, 0, 12, 20, 37, 18]
+   Parramatta FC: pacote [24, 7, 3, 14, 25, 34, 33] esperado [21, 7, 0, 14, 25, 34, 21]
+   Heidelberg United: pacote [24, 6, 3, 15, 27, 53, 28] esperado [21, 6, 0, 15, 27, 53, 18]
+1995/96: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne Knights', 'Marconi Stallions', 'Adelaide City', 'Sydney United', 'Sydney Olympic', 'Brisbane Strikers']
+1996/97: ordem difere em 0; números diferem em 0; top6 pacote ['Brisbane Strikers', 'Sydney United', 'South Melbourne', 'Adelaide City', 'Marconi Stallions', 'Melbourne Knights']
+1997/98: ordem difere em 0; números diferem em 0; top6 pacote ['South Melbourne', 'Carlton de Melbourne', 'Marconi Stallions', 'Wollongong Wolves', 'Adelaide City', 'Sydney United']
+1998/99: ordem difere em 0; números diferem em 0; top6 pacote ['South Melbourne', 'Sydney United', 'Perth Glory', 'Marconi Stallions', 'Northern Spirit', 'Adelaide City']
+1999/00: ordem difere em 0; números diferem em 0; top6 pacote ['Wollongong Wolves', 'Perth Glory', 'Carlton de Melbourne', 'Sydney Olympic', 'Adelaide City', 'Marconi Stallions']
+2000/01: ordem difere em 0; números diferem em 0; top6 pacote ['Wollongong Wolves', 'South Melbourne', 'Sydney Olympic', 'Melbourne Knights', 'Perth Glory', 'Marconi Stallions']
+2001/02: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney Olympic', 'Perth Glory', 'Newcastle Jets', 'South Melbourne', 'Brisbane Strikers', 'Melbourne Knights']
+2002/03: ordem difere em 0; números diferem em 0; top6 pacote ['Perth Glory', 'Sydney Olympic', 'Adelaide City', 'Parramatta Power', 'Northern Spirit', 'Newcastle Jets']
+2003/04: ordem difere em 0; números diferem em 0; top6 pacote ['Perth Glory', 'Parramatta Power', 'Adelaide United', 'South Melbourne', 'Marconi Stallions', 'Brisbane Strikers']
+2005/06: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney FC', 'Central Coast Mariners', 'Adelaide United', 'Newcastle Jets', 'Perth Glory', 'Brisbane Roar']
+2006/07: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne Victory', 'Adelaide United', 'Newcastle Jets', 'Sydney FC', 'Brisbane Roar', 'Central Coast Mariners']
+2007/08: ordem difere em 0; números diferem em 0; top6 pacote ['Newcastle Jets', 'Central Coast Mariners', 'Brisbane Roar', 'Sydney FC', 'Melbourne Victory', 'Adelaide United']
+2008/09: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne Victory', 'Adelaide United', 'Brisbane Roar', 'Central Coast Mariners', 'Sydney FC', 'Wellington Phoenix']
+2009/10: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney FC', 'Melbourne Victory', 'Wellington Phoenix', 'Newcastle Jets', 'Gold Coast United', 'Perth Glory']
+2010/11: ordem difere em 0; números diferem em 0; top6 pacote ['Brisbane Roar', 'Central Coast Mariners', 'Gold Coast United', 'Adelaide United', 'Melbourne Victory', 'Wellington Phoenix']
+2011/12: ordem difere em 0; números diferem em 0; top6 pacote ['Brisbane Roar', 'Perth Glory', 'Central Coast Mariners', 'Wellington Phoenix', 'Sydney FC', 'Melbourne City']
+2012/13: ordem difere em 0; números diferem em 0; top6 pacote ['Central Coast Mariners', 'Western Sydney Wanderers', 'Melbourne Victory', 'Brisbane Roar', 'Adelaide United', 'Perth Glory']
+2013/14: ordem difere em 0; números diferem em 0; top6 pacote ['Brisbane Roar', 'Western Sydney Wanderers', 'Central Coast Mariners', 'Melbourne Victory', 'Sydney FC', 'Adelaide United']
+2014/15: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne Victory', 'Sydney FC', 'Adelaide United', 'Melbourne City', 'Wellington Phoenix', 'Brisbane Roar']
+2015/16: ordem difere em 0; números diferem em 0; top6 pacote ['Adelaide United', 'Western Sydney Wanderers', 'Brisbane Roar', 'Melbourne City', 'Perth Glory', 'Melbourne Victory']
+2016/17: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney FC', 'Melbourne Victory', 'Brisbane Roar', 'Perth Glory', 'Melbourne City', 'Western Sydney Wanderers']
+2017/18: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne Victory', 'Newcastle Jets', 'Sydney FC', 'Melbourne City', 'Adelaide United', 'Brisbane Roar']
+2018/19: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney FC', 'Perth Glory', 'Melbourne Victory', 'Adelaide United', 'Melbourne City', 'Wellington Phoenix']
+2019/20: ordem difere em 0; números diferem em 0; top6 pacote ['Sydney FC', 'Melbourne City', 'Western United de Melbourne', 'Perth Glory', 'Wellington Phoenix', 'Brisbane Roar']
+2020/21: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne City', 'Sydney FC', 'Adelaide United', 'Macarthur FC', 'Central Coast Mariners', 'Brisbane Roar']
+2021/22: ordem difere em 0; números diferem em 0; top6 pacote ['Western United de Melbourne', 'Melbourne City', 'Melbourne Victory', 'Adelaide United', 'Central Coast Mariners', 'Wellington Phoenix']
+2022/23: ordem difere em 0; números diferem em 0; top6 pacote ['Central Coast Mariners', 'Melbourne City', 'Adelaide United', 'Sydney FC', 'Western Sydney Wanderers', 'Wellington Phoenix']
+2023/24: ordem difere em 0; números diferem em 0; top6 pacote ['Central Coast Mariners', 'Melbourne Victory', 'Wellington Phoenix', 'Sydney FC', 'Macarthur FC', 'Melbourne City']
+2024/25: ordem difere em 0; números diferem em 0; top6 pacote ['Melbourne City', 'Melbourne Victory', 'Auckland FC', 'Western United de Melbourne', 'Western Sydney Wanderers', 'Adelaide United']
+2025/26: ordem difere em 0; números diferem em 0; top6 pacote ['Auckland FC', 'Sydney FC', 'Newcastle Jets', 'Adelaide United', 'Melbourne Victory', 'Melbourne City']
+TOTAL ordem 18; números 14

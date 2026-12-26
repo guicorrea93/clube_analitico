@@ -1,0 +1,64 @@
+######## cod-1: base dfcdd90fb (16/12) x atual; edições 63 / 63; jogos 4451 / 4451
+== por temporada (base -> atual), só o que muda
+  1984: sem_data: 6 -> 11
+  2006/07: dia2: 2 -> 0
+== classificação final: edições com qualquer linha diferente
+  2004: posições ['AS Kabasha 10->11', 'CS Imana de Matadi 11->12', 'OC Muungano 12->9', 'AC Capaco 6->7', 'SC Cilu 7->6', 'SM Sanga Balende 9->10']; números []; situação []; saíram []; entraram []
+  2005: posições ['OC Bukavu Dawa 7->8', 'SC Cilu 8->9', 'Canon Buromeca 9->7']; números []; situação []; saíram []; entraram []
+  2007/08: posições ['AS Saint-Luc 12->13', 'AS Vita Club de Mbuji-Mayi 13->12']; números []; situação []; saíram []; entraram []
+  2008/09: posições ['AC Capaco 10->11', 'DC Virunga 11->12', 'AS Ibanda Sport 12->13', 'JS Likasi 13->9', 'AS Ndoki ya Ndombe 16->17', 'RC Saint-Clément 17->18', 'AC Nkoy Bilombe 18->19', 'AS Maniema Union 19->16', 'Canon Buromeca 9->10']; números []; situação []; saíram []; entraram []
+  2010: posições ['FC Ajax 10->9', 'DC Virunga 12->13', 'JS Likasi 13->17', 'Olympic Club Kinshasa 14->12', 'AS Kabasha 15->14', 'AS Vutuka 16->15', 'TP Molunge 17->16', 'OC Muungano 18->19', 'AS Bantous 19->20', 'US Tshinkunku 20->18', 'SM Sanga Balende 6->7', 'TS Malekesa 7->10', 'AS Veti Club 8->6', 'DC Motema Pembe 9->8']; números []; situação []; saíram []; entraram []
+  2013/14: posições ['FC MK Etanchéité 8->9', 'Shark XI 9->8']; números []; situação []; saíram []; entraram []
+  2014/15: posições ['Rojolu SC 16->17', 'AS Dauphin Noir 17->16']; números []; situação []; saíram []; entraram []
+  2015/16: posições ['CS Don Bosco 10->9', 'Racing Club Kinshasa 11->10', 'AC Nkoy Bilombe 12->18', 'FC MK Etanchéité 13->11', 'Lubumbashi Sport 14->12', 'CS Eldorado 15->20', 'Rojolu SC 16->14', 'JS Groupe Bazano 17->15', 'AS Nika 18->22', 'AS Dragons 19->16', 'FC Océan Pacifique 20->19', 'CS Makiso 21->23', 'FC Nord Sport 22->17', 'AS New Soger 23->21', 'US Socozaki 24->26', 'TC Elima 25->24', 'US Tshinkunku 26->25', 'AC Capaco 9->13']; números []; situação []; saíram []; entraram []
+  2016/17: posições ['Racing Club Kinshasa 10->9', 'FC Saint-Eloi Lupopo 11->12', 'DC Virunga 12->21', 'AS Dragons 13->10', 'AC Nkoy Bilombe 15->23', 'Shark XI 16->11', 'AC Dibumba 17->16', 'CS Makiso 18->24', 'FC MK Etanchéité 19->13', 'JS Groupe Bazano 20->17', 'FC Océan Pacifique 21->18', 'AS Veti Club 22->19', 'AS Simba 23->20', 'Rojolu SC 24->22', 'AS Dauphin Noir 9->15']; números []; situação []; saíram []; entraram []
+  2017/18: posições ['DC Virunga 13->14', 'OC Muungano 14->15', 'TP Molunge 15->19', 'Ecofoot Katumbi 16->13', 'OC Bukavu Dawa 17->16', 'Racing Club Kinshasa 18->20', 'Lubumbashi Sport 19->17', 'Etoile du Kivu 20->21', 'FC MK Etanchéité 21->22', 'US Tshinkunku 22->18', 'FC Renaissance du Congo 23->24', 'CS Makiso 24->25', 'AC Dibumba 25->23', 'FC Nord Sport 26->27', 'FC Océan Pacifique 27->26']; números []; situação []; saíram []; entraram []
+  2023/24: posições ['US Panda B52 16->17', 'AC Kuya Sport 17->16', 'JS Groupe Bazano 18->19', 'AC Rangers 19->18']; números []; situação []; saíram []; entraram []
+  2024/25: posições ['OC Renaissance du Congo 16->19', 'AS Malole 17->16', 'AS Dauphin Noir 18->20', 'US Tshinkunku 19->17', 'AC Kuya Sport 20->21', 'Lubumbashi Sport 21->18', 'US Panda B52 24->25', 'Etoile du Kivu 25->24']; números []; situação []; saíram []; entraram []
+  2025/26: posições ['AF Anges Verts 12->18', 'Lubumbashi Sport 13->12', 'AC Rangers 14->19', 'Blessing FC 15->13', 'Etoile du Kivu 16->20', 'SM Sanga Balende 17->14', 'FC New Jak 18->23', 'AS Saint-Luc 19->15', 'FC Renaissance du Congo 20->25', 'AS Malole 21->16', 'OC Renaissance du Congo 22->26', 'AS New Soger 23->17', 'OC Bukavu Dawa 24->27', 'US Tshinkunku 25->21', 'DC Motema Pembe 26->29', 'JS Groupe Bazano 27->22', 'FC Tshisekedi Kasalu 28->24', 'US Panda B52 29->28']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 91 / atual 91; diferentes 0
+== jogo a jogo base -> atual: {'placar': 17, 'data_sumiu_entre': 5, 'obs': 13, 'data_trocada': 1}
+  -- placar (17)
+    1967/68  AS Dragons x Diables Rouges de Mbanza-Ngungu: - 'wo' -> - 'vit_m'
+    1968  Standard de Mbandaka x FC IRSAC: - 'wo' -> - 'vit_m'
+    2000  SC Utexafrica x US Tshinkunku: - 'wo' -> - 'vit_m'
+    2002 2002-06-16 AS Makinku x AS Saint-Luc: - 'wo' -> - 'vit_v'
+    2002  AS Makinku x FC Saint-Eloi Lupopo: - 'wo' -> - 'vit_v'
+    2002 2002-09-05 AS Makinku x SC Cilu: - 'wo' -> - 'vit_v'
+    2002 2002-09-08 AS Saint-Luc x SC Cilu: - 'wo' -> - 'vit_m'
+    2002 2002-09-01 FC Saint-Eloi Lupopo x SC Cilu: - 'wo' -> - 'vit_m'
+    2002  SC Cilu x AS Makinku: - 'wo' -> - 'vit_m'
+    2003 2003-07-24 AS Saint-Luc x SM Sanga Balende: - 'wo' -> - 'vit_m'
+    2003 2003-11-16 AS Saint-Luc x TS Malekesa: - 'wo' -> - 'vit_m'
+    2003 2003-11-14 FC Saint-Eloi Lupopo x TS Malekesa: - 'wo' -> - 'vit_m'
+    2005 2005-03-13 AS Ibanda Sport x DC Virunga: - 'wo' -> - 'vit_m'
+    2015/16 2016-01-12 AS Vutuka x Rojolu SC: - 'wo' -> - 'vit_v'
+    2015/16 2015-10-30 CS Don Bosco x JS Groupe Bazano: - 'wo' -> - 'vit_m'
+    2015/16  Lubumbashi Sport x AS Bantous: - 'wo' -> - 'vit_m'
+    2018/19 2019-01-04 FC Mont Bleu x AC Rangers: - 'wo' -> - 'vit_m'
+  -- data_sumiu_entre (5)
+    1984 AS Dragons x FC Saint-Eloi Lupopo r-> rsssf:zaire84:22: '1984-09-02' -> '' | obs 'data entre 02/09/1984 e 16/09/1984 (a página dá só o intervalo)'
+    1984 FC Bemika x AS Dragons r-> rsssf:zaire84:17: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 FC Saint-Eloi Lupopo x Sisa Bazaire r-> rsssf:zaire84:16: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 SM Sanga Balende x OC Muungano r-> rsssf:zaire84:15: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 Zaire Bank Kananga x Maison Lukosa r-> rsssf:zaire84:18: '1984-08-12' -> '' | obs 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+  -- obs (13)
+    1984 AS Dragons x FC Saint-Eloi Lupopo: '' -> 'data entre 02/09/1984 e 16/09/1984 (a página dá só o intervalo)'
+    1984 FC Bemika x AS Dragons: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 FC Saint-Eloi Lupopo x Sisa Bazaire: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 SM Sanga Balende x OC Muungano: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    1984 Zaire Bank Kananga x Maison Lukosa: '' -> 'data entre 12/08/1984 e 19/08/1984 (a página dá só o intervalo)'
+    2001 FC Saint-Eloi Lupopo x DC Motema Pembe: 'decidido fora de campo' -> 'decidido fora de campo; the match was originally scheduled for Oct 14, but DCMP had asked for it to be postponed (without sending Lupopo a copy of the request);'
+    2006/07 AS Kabasha x AS Vita Club: 'decidido fora de campo; awarded 0-3; originally 2-1, Kabasha fielded ineligible Kabengele 34]                     player' -> 'decidido fora de campo; awarded 0-3; originally 2-1, Kabasha fielded ineligible player Ikuku Ajiribonda'
+    2006/07 AS Kabasha x DC Motema Pembe: 'DCMP were late for the match in Aug 12 due refused to play on Aug 13' -> 'DCMP were late for the match in Aug 12 due to a delay with their flight; Kabasha refused to play on Aug 13'
+    2006/07 AS Kabasha x DC Motema Pembe: '' -> 'remarcado para 3/10/2007, em Lukala, com portões fechados; de novo não jogado'
+    2007/08 AS Maniema Union x AS New Soger: 'stade Lumumba, Kindu' -> 'stade Lumumba, Kindu; match cancelled; both clubs progress to second stage (qualifying round)'
+    2007/08 AS New Soger x AS Maniema Union: 'stade de la Kenya, Lubumbashi' -> 'stade de la Kenya, Lubumbashi; match cancelled; both clubs progress to second stage (qualifying round)'
+    2008/09 AS Vita Club x FC Saint-Eloi Lupopo: '' -> 'as this was officially the home match of Lupopo, they qualify on the away goal rule'
+    2023/24 AC Rangers x Les Aigles du Congo: "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 87'" -> "decidido fora de campo; awarded 0-3; abandoned at 1-2 in 87'; match initially stopped by referee after 87' due to error in time keeping; after some minutes he w"
+  -- data_trocada (1)
+    2006/07 AS Kabasha x DC Motema Pembe r9->9 rsssf:zaire07:345: '2007-08-12' -> '2007-10-03' | obs 'remarcado para 3/10/2007, em Lukala, com portões fechados; de novo não jogado'
+== D-228 no atual: 5 com 'data entre' (5 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 38 / atual 36
+== banco: 4451 jogos; (jogo, data) iguais à base 4451, iguais ao atual 4445; campeões do banco = do atual em 60/60

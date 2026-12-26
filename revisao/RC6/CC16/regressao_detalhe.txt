@@ -1,0 +1,698 @@
+==============================================================================================================
+aru-1
+  edição 1944 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  classif 2005/06 Sportboys (Aruba): situacao: '' -> 'rebaixado'; observacao: '' -> 'rebaixado: a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: "4.SV Sportboys 17 7 4 6 28-25 25"); a página de 2005/06 não fala em rebaixamento'
+  classif 2005/06 Estudiantes (Aruba): situacao: '' -> 'rebaixado'; observacao: '' -> 'rebaixado: a RSSSF põe o clube na Division Uno de 2006/07 (aruba07: "2.SV Estudiantes 17 13 2 2 45-22 41"); a página de 2005/06 não fala em rebaixamento'
+  jogo 1975 1975-10-21 S.C.A. x Dakota rsssf:nedant75:206: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1984 1984-12-08 Estrella (Aruba) x Dakota rsssf:nedant84:77: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1984 1984-12-09 San Luis Deportivo x Racing Club Aruba rsssf:nedant84:79: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1990  Estrella (Aruba) x Jong Aruba rsssf:aruba90:87: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1991 1991-10-13 La Fama x Jong San Nicolas rsssf:aruba91:76: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998  Estrella (Aruba) x Dakota rsssf:aruba98:27: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1999  Independiente Caravel x Estrella (Aruba) rsssf:aruba99:21: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1999  Dakota x Estrella (Aruba) rsssf:aruba99:22: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1999  Estrella (Aruba) x Racing Club Aruba rsssf:aruba99:63: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1999  Deportivo Nacional (Aruba) x Racing Club Aruba rsssf:aruba99:66: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001  Estrella (Aruba) x Juventud Tanki Leendert rsssf:aruba01:25: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001  Estrella (Aruba) x Racing Club Aruba rsssf:aruba01:45: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001  Racing Club Aruba x Estrella (Aruba) rsssf:aruba01:115: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2002  Independiente Caravel x Juventud Tanki Leendert rsssf:aruba02:54: resultado_especial: 'wo' -> 'vit_m'
+  VIT 1975 1975-10-21 S.C.A. x Dakota wo->vit_m placar=''-'' obs='vitória do S.C.A. sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1984 1984-12-08 Estrella (Aruba) x Dakota wo->vit_v placar=''-'' obs='vitória do Dakota sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1984 1984-12-09 San Luis Deportivo x Racing Club Aruba wo->vit_m placar=''-'' obs='vitória do San Luis Deportivo sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990  Estrella (Aruba) x Jong Aruba wo->vit_v placar=''-'' obs='vitória do Jong Aruba sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1991 1991-10-13 La Fama x Jong San Nicolas wo->vit_m placar=''-'' obs='vitória do La Fama sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998  Estrella (Aruba) x Dakota wo->vit_v placar=''-'' obs='vitória do Dakota sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1999  Independiente Caravel x Estrella (Aruba) wo->vit_v placar=''-'' obs='vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1999  Dakota x Estrella (Aruba) wo->vit_m placar=''-'' obs='vitória do Dakota sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1999  Estrella (Aruba) x Racing Club Aruba wo->vit_m placar=''-'' obs='vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1999  Deportivo Nacional (Aruba) x Racing Club Aruba wo->vit_v placar=''-'' obs='vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001  Estrella (Aruba) x Juventud Tanki Leendert wo->vit_m placar=''-'' obs='vitória do Estrella (Aruba) sem placar conhecido (a página diz só quem venceu); junho de 2001 (a página dá só o mês)' OK
+  VIT 2001  Estrella (Aruba) x Racing Club Aruba wo->vit_v placar=''-'' obs='vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001  Racing Club Aruba x Estrella (Aruba) wo->vit_m placar=''-'' obs='vitória do Racing Club Aruba sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2002  Independiente Caravel x Juventud Tanki Leendert wo->vit_m placar=''-'' obs='vitória do Independiente Caravel sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+bon-1
+  classif 1967/68 Flamingo (Bonaire): posicao: '5' -> ''
+  classif 1967/68 Uruguay (Bonaire): posicao: '6' -> ''
+  classif 1967/68 Vespo: posicao: '7' -> ''
+  POSIÇÃO VAZIA 1967/68 Flamingo (Bonaire) jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1967/68 Uruguay (Bonaire) jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1967/68 Vespo jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1967/68 Flamingo (Bonaire) pos  (máx. com posição 4) situação rebaixado -> OK
+  sem-posição 1967/68 Uruguay (Bonaire) pos  (máx. com posição 4) situação rebaixado -> OK
+  sem-posição 1967/68 Vespo pos  (máx. com posição 4) situação rebaixado -> OK
+  jogo 1988 1988-10-09 Juventus (Bonaire) x Estrellas rsssf:nedant88:103: resultado_especial: 'wo' -> 'vit_v'
+  VIT 1988 1988-10-09 Juventus (Bonaire) x Estrellas wo->vit_v placar=''-'' obs='vitória do Estrellas sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+sxm-1
+  edição 2001 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  jogo 2018/19 2018-11-03 C&D Connection x Hot Spurs (Sint Maarten) rsssf:stmaarten2019:47: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19  758 Boyz x Veendam (Sint Maarten) rsssf:stmaarten2019:60: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2018-12-09 Oualichi x Young Strikers rsssf:stmaarten2019:65: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2018-12-15 Oualichi x Flames United rsssf:stmaarten2019:68: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2018-12-22 C&D Connection x Oualichi rsssf:stmaarten2019:71: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-02-02 Veendam (Sint Maarten) x C&D Connection rsssf:stmaarten2019:85: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2019-03-10 C&D Connection x Flames United rsssf:stmaarten2019:139: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19  United Super Stars x Veendam (Sint Maarten) rsssf:stmaarten2019:142: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-06-22 Soualiga x Flames United rsssf:stmaarten2019:219: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2019-06-22 C&D Connection x 758 Boyz rsssf:stmaarten2019:220: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2022-11-26 SCSA Eagles x Hot Spurs (Sint Maarten) rsssf:stmaarten2023:48: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2022-11-26 758 Boyz x Belvedere (Sint Maarten) rsssf:stmaarten2023:49: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2022-12-03 758 Boyz x Hot Spurs (Sint Maarten) rsssf:stmaarten2023:52: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2022-12-03 SCSA Eagles x Belvedere (Sint Maarten) rsssf:stmaarten2023:53: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2022-12-17 Belvedere (Sint Maarten) x Hot Spurs (Sint Maarten) rsssf:stmaarten2023:57: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2022/23  Hot Spurs (Sint Maarten) x Belvedere (Sint Maarten) rsssf:stmaarten2023:71: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2023-01-14 SCSA Eagles x 758 Boyz rsssf:stmaarten2023:73: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2023-01-28 Belvedere (Sint Maarten) x SCSA Eagles rsssf:stmaarten2023:76: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2022/23 2023-01-28 Hot Spurs (Sint Maarten) x 758 Boyz rsssf:stmaarten2023:77: resultado_especial: 'wo' -> 'vit_v'
+  VIT 2018/19 2018-11-03 C&D Connection x Hot Spurs (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19  758 Boyz x Veendam (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-12-09 Oualichi x Young Strikers wo->vit_v placar=''-'' obs='vitória do Young Strikers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-12-15 Oualichi x Flames United wo->vit_v placar=''-'' obs='vitória do Flames United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-12-22 C&D Connection x Oualichi wo->vit_m placar=''-'' obs='vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2019-02-02 Veendam (Sint Maarten) x C&D Connection wo->vit_v placar=''-'' obs='vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2019-03-10 C&D Connection x Flames United wo->vit_v placar=''-'' obs='vitória do Flames United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19  United Super Stars x Veendam (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do United Super Stars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2019-06-22 Soualiga x Flames United wo->vit_m placar=''-'' obs='vitória do Soualiga sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2019-06-22 C&D Connection x 758 Boyz wo->vit_m placar=''-'' obs='vitória do C&D Connection sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2022-11-26 SCSA Eagles x Hot Spurs (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2022-11-26 758 Boyz x Belvedere (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2022-12-03 758 Boyz x Hot Spurs (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2022-12-03 SCSA Eagles x Belvedere (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2022-12-17 Belvedere (Sint Maarten) x Hot Spurs (Sint Maarten) wo->vit_v placar=''-'' obs='vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23  Hot Spurs (Sint Maarten) x Belvedere (Sint Maarten) wo->vit_m placar=''-'' obs='vitória do Hot Spurs (Sint Maarten) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2023-01-14 SCSA Eagles x 758 Boyz wo->vit_m placar=''-'' obs='vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2023-01-28 Belvedere (Sint Maarten) x SCSA Eagles wo->vit_v placar=''-'' obs='vitória do SCSA Eagles sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2023-01-28 Hot Spurs (Sint Maarten) x 758 Boyz wo->vit_v placar=''-'' obs='vitória do 758 Boyz sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+smn-1
+  jogo 2002/03 2003-04-06 Junior Stars x FC Marigot rsssf:stmartin03:15: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2010/11  FC Marigot x FC Concordia rsssf:frant2011:1409: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2010/11 2011-03-18 Junior Stars x FC Concordia rsssf:frant2011:1431: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2010/11 2011-03-18 Saint-Louis Stars x Orléans Attackers rsssf:frant2011:1432: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010/11 2011-03-18 FC Marigot x Juventus de Saint-Martin rsssf:frant2011:1433: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010/11 2011-04-08 Saint-Louis Stars x FC Concordia rsssf:frant2011:1444: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010/11 2011-04-09 Juventus de Saint-Martin x United Stars rsssf:frant2011:1446: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2010/11 2011-04-29 Saint-Louis Stars x FC Marigot rsssf:frant2011:1457: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010/11 2011-04-26 Juventus de Saint-Martin x FC Marigot rsssf:frant2011:1462: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010/11 2011-04-27 FC Concordia x Junior Stars rsssf:frant2011:1464: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2011/12  Orléans Attackers x FC Marigot rsssf:frant2012:1416: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2011/12  United Stars x Juventus de Saint-Martin rsssf:frant2012:1417: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2014/15 2015-06-06 FC Marigot x Saint-Louis Stars rsssf:frant2015:1589: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2014/15 2015-06-07 Junior Stars x Orléans Attackers rsssf:frant2015:1591: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2015/16  FC Marigot x Junior Stars rsssf:frant2016:1168: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2020/21  Junior Stars x Phoenicks rsssf:frant2021:791: resultado_especial: 'wo' -> 'vit_m'
+  VIT 2002/03 2003-04-06 Junior Stars x FC Marigot wo->vit_m placar=''-'' obs='vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11  FC Marigot x FC Concordia wo->vit_m placar=''-'' obs='vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-03-18 Junior Stars x FC Concordia wo->vit_m placar=''-'' obs='vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-03-18 Saint-Louis Stars x Orléans Attackers wo->vit_v placar=''-'' obs='vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-03-18 FC Marigot x Juventus de Saint-Martin wo->vit_v placar=''-'' obs='vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-04-08 Saint-Louis Stars x FC Concordia wo->vit_v placar=''-'' obs='vitória do FC Concordia sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-04-09 Juventus de Saint-Martin x United Stars wo->vit_m placar=''-'' obs='vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-04-29 Saint-Louis Stars x FC Marigot wo->vit_v placar=''-'' obs='vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-04-26 Juventus de Saint-Martin x FC Marigot wo->vit_v placar=''-'' obs='vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010/11 2011-04-27 FC Concordia x Junior Stars wo->vit_v placar=''-'' obs='vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2011/12  Orléans Attackers x FC Marigot wo->vit_m placar=''-'' obs='vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2011/12  United Stars x Juventus de Saint-Martin wo->vit_v placar=''-'' obs='vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2014/15 2015-06-06 FC Marigot x Saint-Louis Stars wo->vit_v placar=''-'' obs='vitória do Saint-Louis Stars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2014/15 2015-06-07 Junior Stars x Orléans Attackers wo->vit_v placar=''-'' obs='vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2015/16  FC Marigot x Junior Stars wo->vit_m placar=''-'' obs='vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2020/21  Junior Stars x Phoenicks wo->vit_m placar=''-'' obs='vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)' OK
+  repetido ('2016-03-19', 'FC Concordia', 'Orléans Attackers')
+==============================================================================================================
+tca-1
+  jogo 2001 2001-01-27 Johnston x Coxco rsssf:turkscaicos01:75: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001 2001-01-27 Pogue Mahone x Atlas FC rsssf:turkscaicos01:78: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001 2001-01-27 Allegro x BWIC rsssf:turkscaicos01:79: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001 2001-03-10 Pogue Mahone x Coxco rsssf:turkscaicos01:121: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001 2001-03-24 Projetech x Atlas FC rsssf:turkscaicos01:149: resultado_especial: 'wo' -> 'vit_m'
+  obs 2014/15 2014-12-13 Trailblazers FC x Rozo FC rsssf:turkscaicos2015:62: 'decidido fora de campo; não disputado; a ESPN registra 0-3; initailly awarded 0-3, MR Trailblazers dns; later annulled' -> 'initailly awarded 0-3, MR Trailblazers dns; later annulled'
+  jogo 2019/20 2020-03-07 Beaches FC x SWA Sharks FC rsssf:turkscaicos2020:218: gols_texto: 'tba' -> ''
+  obs 2022/23 2022-11-27 Blue Hills FC x Beaches FC rsssf:turkscaicos2023:55: 'decidido fora de campo; jogo anulado; annulled; earlier awarded 0-3, Blue Hills forfeited' -> 'jogo anulado; annulled; earlier awarded 0-3, Blue Hills forfeited'
+  obs 2022/23 2022-12-04 Blue Hills FC x Flamingo FC rsssf:turkscaicos2023:62: 'decidido fora de campo; jogo anulado; annulled; earlier awarded 0-3, Blue Hills forfeited' -> 'jogo anulado; annulled; earlier awarded 0-3, Blue Hills forfeited'
+  obs 2022/23 2022-12-10 Teachers FC x Blue Hills FC rsssf:turkscaicos2023:67: 'decidido fora de campo; jogo anulado; annulled; earlier awarded 3-0, Blue Hills forfeited' -> 'jogo anulado; annulled; earlier awarded 3-0, Blue Hills forfeited'
+  VIT 2001 2001-01-27 Johnston x Coxco wo->vit_v placar=''-'' obs='vitória do Coxco sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001 2001-01-27 Pogue Mahone x Atlas FC wo->vit_m placar=''-'' obs='vitória do Pogue Mahone sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001 2001-01-27 Allegro x BWIC wo->vit_m placar=''-'' obs='vitória do Allegro sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001 2001-03-10 Pogue Mahone x Coxco wo->vit_v placar=''-'' obs='vitória do Coxco sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001 2001-03-24 Projetech x Atlas FC wo->vit_m placar=''-'' obs='vitória do Projetech sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+vir-1
+  jogo 2006/07 2007-02-11 New Vibes x Chelsea United rsssf:usamaagd07:29: resultado_especial: 'wo' -> 'vit_m'
+  VIT 2006/07 2007-02-11 New Vibes x Chelsea United wo->vit_m placar=''-'' obs='vitória do New Vibes sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+bah-1
+  jogo 2009/10 2010-01-03 Sharks FC x FC Nassau rsssf:bahama2010:82: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-01-03 Lyford Cay FC x Baha Juniors FC rsssf:bahama2010:83: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-01-06 FC Nassau x Dynamos FC rsssf:bahama2010:101: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2009/10 2010-01-10 Baha Juniors FC x Cavalier FC rsssf:bahama2010:103: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-01-10 University of the Bahamas FC x Sharks FC rsssf:bahama2010:104: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2009/10 2010-01-13 United FC x Lyford Cay FC rsssf:bahama2010:106: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2009/10 2010-01-17 Dynamos FC x University of the Bahamas FC rsssf:bahama2010:110: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-01-27 Sharks FC x Baha Juniors FC rsssf:bahama2010:134: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-02-03 Baha Juniors FC x Dynamos FC rsssf:bahama2010:137: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2009/10 2010-02-14 FC Nassau x Baha Juniors FC rsssf:bahama2010:142: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-02-14 Sharks FC x Bears FC rsssf:bahama2010:143: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2009/10 2010-02-28 Bears FC x FC Nassau rsssf:bahama2010:154: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2009/10 2010-03-14 Dynamos FC x Bears FC rsssf:bahama2010:159: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2013/14 2014-04-09 Lyford Cay FC x Lyford Cay Warriors rsssf:bahama2014:220: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2016/17 2017-01-08 Breezes Eagles x Bears FC rsssf:bahama2017:68: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2016/17 2017-01-08 United FC x Dynamos FC rsssf:bahama2017:69: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2016/17 2017-02-05 Western Warriors SC x Bears FC rsssf:bahama2017:159: resultado_especial: 'wo' -> 'vit_m'
+  obs 2016/17  Dynamos FC x Bears FC rsssf:bahama2017:161: 'empate sem placar conhecido (a página diz só drw)' -> 'empate sem placar conhecido (a página diz só drw); jogado até 09/02/2017 (a página: "[until Feb 9]")'
+  jogo 2016/17  United FC x Lyford Cay FC rsssf:bahama2017:162: resultado_especial: 'wo' -> 'vit_m'; obs: 'vitória do United FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do United FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9]")'
+  jogo 2016/17  Dynamos FC x Lyford Cay FC rsssf:bahama2017:163: resultado_especial: 'wo' -> 'vit_m'; obs: 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' -> 'vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9]")'
+  obs 2025/26 2026-02-15 Lyford Cay FC x Baha Juniors FC rsssf:bahama2026:128: 'decidido fora de campo; jogo anulado; annulled; had been awarded 3-0, Baha Juniors forfeited' -> 'jogo anulado; annulled; had been awarded 3-0, Baha Juniors forfeited'
+  obs 2025/26 2026-02-22 Baha Juniors FC x Western Warriors SC rsssf:bahama2026:132: 'decidido fora de campo; jogo anulado; annulled; had been awarded 0-3, Baha Juniors forfeited' -> 'jogo anulado; annulled; had been awarded 0-3, Baha Juniors forfeited'
+  VIT 2009/10 2010-01-03 Sharks FC x FC Nassau wo->vit_m placar=''-'' obs='vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-03 Lyford Cay FC x Baha Juniors FC wo->vit_m placar=''-'' obs='vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-06 FC Nassau x Dynamos FC wo->vit_v placar=''-'' obs='vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-10 Baha Juniors FC x Cavalier FC wo->vit_m placar=''-'' obs='vitória do Baha Juniors FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-10 University of the Bahamas FC x Sharks FC wo->vit_v placar=''-'' obs='vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-13 United FC x Lyford Cay FC wo->vit_v placar=''-'' obs='vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-17 Dynamos FC x University of the Bahamas FC wo->vit_m placar=''-'' obs='vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-01-27 Sharks FC x Baha Juniors FC wo->vit_m placar=''-'' obs='vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-02-03 Baha Juniors FC x Dynamos FC wo->vit_v placar=''-'' obs='vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-02-14 FC Nassau x Baha Juniors FC wo->vit_m placar=''-'' obs='vitória do FC Nassau sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-02-14 Sharks FC x Bears FC wo->vit_v placar=''-'' obs='vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-02-28 Bears FC x FC Nassau wo->vit_m placar=''-'' obs='vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2009/10 2010-03-14 Dynamos FC x Bears FC wo->vit_v placar=''-'' obs='vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2013/14 2014-04-09 Lyford Cay FC x Lyford Cay Warriors wo->vit_m placar=''-'' obs='vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2016/17 2017-01-08 Breezes Eagles x Bears FC wo->vit_v placar=''-'' obs='vitória do Bears FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2016/17 2017-01-08 United FC x Dynamos FC wo->vit_v placar=''-'' obs='vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2016/17 2017-02-05 Western Warriors SC x Bears FC wo->vit_m placar=''-'' obs='vitória do Western Warriors SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2016/17  United FC x Lyford Cay FC wo->vit_m placar=''-'' obs='vitória do United FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9]' VER
+  VIT 2016/17  Dynamos FC x Lyford Cay FC wo->vit_m placar=''-'' obs='vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9' VER
+==============================================================================================================
+vgb-1
+  jogo 2013/14 2014-03-30 One Love United x Islanders FC rsssf:brmaagd2014:77: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2013/14 2014-04-06 Sugar Boys FC x Wolues FC rsssf:brmaagd2014:81: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2015/16 2015-10-25 Wolues FC x VG Ballstars rsssf:brmaagd2016:48: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2015/16 2015-11-01 Rebels FC x Islanders FC rsssf:brmaagd2016:54: resultado_especial: 'wo' -> 'vit_v'
+  VIT 2013/14 2014-03-30 One Love United x Islanders FC wo->vit_v placar=''-'' obs='vitória do Islanders FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2013/14 2014-04-06 Sugar Boys FC x Wolues FC wo->vit_m placar=''-'' obs='vitória do Sugar Boys FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2015/16 2015-10-25 Wolues FC x VG Ballstars wo->vit_m placar=''-'' obs='vitória do Wolues FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2015/16 2015-11-01 Rebels FC x Islanders FC wo->vit_v placar=''-'' obs='vitória do Islanders FC sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+aia-1
+  obs 2021 2021-08-11 Attackers (Anguila) x Roaring Lions rsssf:anguilla2021:69: 'not played' -> ''
+  obs 2021 2021-08-06 Diamond FC x Roaring Lions rsssf:anguilla2021:89: 'not played' -> ''
+  obs 2021 2021-08-08 Kicks United x Lymers rsssf:anguilla2021:100: 'not played' -> ''
+==============================================================================================================
+msr-1
+==============================================================================================================
+mtq-1
+  edição 1934 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  edição 1983 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  edição 1986/87 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  jogo 1949  CS Case-Pilote x Renouveau rsssf:martinpre61:632: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1949  CS Case-Pilote x Rapid Club Lorrain rsssf:martinpre61:633: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1949  CS Case-Pilote x Samaritaine rsssf:martinpre61:634: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1949  CS Case-Pilote x US Robert rsssf:martinpre61:635: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1949  CS Case-Pilote x Essor-Préchotain rsssf:martinpre61:636: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1949  Club Franciscain x Stade Franciscain rsssf:martinpre61:644: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1952/53  La Gauloise de Trinité x Club Colonial rsssf:martinpre61:772: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1952/53  Golden Star (Martinica) x Racing Club (Martinica) rsssf:martinpre61:777: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1952/53  Golden Star (Martinica) x Club Colonial rsssf:martinpre61:778: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  RC Saint-Joseph x Golden Star (Martinica) rsssf:martin01:46: resultado_especial: 'wo' -> 'vit_v'
+  VIT 1949  CS Case-Pilote x Renouveau wo->vit_m placar=''-'' obs='vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1949  CS Case-Pilote x Rapid Club Lorrain wo->vit_m placar=''-'' obs='vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1949  CS Case-Pilote x Samaritaine wo->vit_m placar=''-'' obs='vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1949  CS Case-Pilote x US Robert wo->vit_m placar=''-'' obs='vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1949  CS Case-Pilote x Essor-Préchotain wo->vit_m placar=''-'' obs='vitória do CS Case-Pilote sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1949  Club Franciscain x Stade Franciscain wo->vit_m placar=''-'' obs='vitória do Club Franciscain sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1952/53  La Gauloise de Trinité x Club Colonial wo->vit_m placar=''-'' obs='vitória do La Gauloise de Trinité sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1952/53  Golden Star (Martinica) x Racing Club (Martinica) wo->vit_m placar=''-'' obs='vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1952/53  Golden Star (Martinica) x Club Colonial wo->vit_m placar=''-'' obs='vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01  RC Saint-Joseph x Golden Star (Martinica) wo->vit_v placar=''-'' obs='vitória do Golden Star (Martinica) sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+glp-1
+  edição 1945/46 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  edição 1958/59 formato: 'só o campeão' -> 'sem campeão (só a nota)'
+  jogo 2002/03  Etoile de Morne-à-l'Eau x Evolucas rsssf:guad03:87: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03  Arsenal (Guadalupe) x Red Star (Guadalupe) rsssf:guad03:264: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03  AS Dragon (Guadalupe) x US Ansoise rsssf:guad03:266: resultado_especial: 'wo' -> 'vit_m'
+  VIT 2002/03  Etoile de Morne-à-l'Eau x Evolucas wo->vit_v placar=''-'' obs='vitória do Evolucas sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2002/03  Arsenal (Guadalupe) x Red Star (Guadalupe) wo->vit_v placar=''-'' obs='vitória do Red Star (Guadalupe) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2002/03  AS Dragon (Guadalupe) x US Ansoise wo->vit_m placar=''-'' obs='vitória do AS Dragon (Guadalupe) sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+guf-1
+  classif 2001/02 US Macouria: posicao: '2' -> ''
+  POSIÇÃO VAZIA 2001/02 US Macouria jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: a página da temporada (frguy02: "Relegated: US Macouria")'
+  sem-posição 2001/02 US Macouria pos  (máx. com posição 1) situação rebaixado -> OK
+  jogo 2002/03  Olympique de Cayenne x US Sinnamary rsssf:frguy03:187: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2002/03  US Saint-Élie x Olympique de Cayenne rsssf:frguy03:195: resultado_especial: 'wo' -> 'vit_m'
+  obs 2002/03  ASC Le Geldar x AJ Saint-Georges rsssf:frguy03:200: '' -> 'data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)'
+  obs 2002/03  US Sinnamary x AJ Balata Abriba rsssf:frguy03:201: '' -> 'data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)'
+  obs 2002/03  SC Kouroucien x Olympique de Cayenne rsssf:frguy03:202: '' -> 'data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)'
+  obs 2002/03  ASL Sport Guyanais x EF Iracoubo rsssf:frguy03:203: '' -> 'data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)'
+  obs 2002/03  US Matoury x CSC de Cayenne rsssf:frguy03:204: '' -> 'data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)'
+  obs 2002/03  Cosma Foot x US Saint-Élie rsssf:frguy03:205: '' -> 'data entre 24/05/2003 e 25/05/2003 (a página dá só o intervalo)'
+  obs 2003/04  SC Kouroucien x AJ Saint-Georges rsssf:frguy04:107: '' -> 'data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Sinnamary x Cosma Foot rsssf:frguy04:108: '' -> 'data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Macouria x ASC Remire rsssf:frguy04:109: 'also reported 4-0' -> 'also reported 4-0; data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)'
+  obs 2003/04  CSC de Cayenne x EF Iracoubo rsssf:frguy04:110: '' -> 'data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)'
+  obs 2003/04  ASC Le Geldar x US Matoury rsssf:frguy04:111: '' -> 'data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)'
+  obs 2003/04  EF Iracoubo x ASC Remire rsssf:frguy04:125: '' -> 'data entre 14/02/2004 e 15/02/2004 (a página dá só o intervalo)'
+  obs 2003/04  Cosma Foot x AJ Saint-Georges rsssf:frguy04:126: '' -> 'data entre 14/02/2004 e 15/02/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Matoury x US Macouria rsssf:frguy04:127: '' -> 'data entre 14/02/2004 e 15/02/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Matoury x Cosma Foot rsssf:frguy04:134: '' -> 'data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)'
+  obs 2003/04  ASC Remire x SC Kouroucien rsssf:frguy04:135: '' -> 'data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)'
+  obs 2003/04  EF Iracoubo x US Macouria rsssf:frguy04:136: '' -> 'data entre 06/03/2004 e 07/03/2004 (a página dá só o intervalo)'
+  obs 2003/04  Cosma Foot x CSC de Cayenne rsssf:frguy04:143: '' -> 'data entre 20/03/2004 e 21/03/2004 (a página dá só o intervalo)'
+  obs 2003/04  AJ Saint-Georges x EF Iracoubo rsssf:frguy04:144: '' -> 'data entre 20/03/2004 e 21/03/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Matoury x US Sinnamary rsssf:frguy04:145: '' -> 'data entre 20/03/2004 e 21/03/2004 (a página dá só o intervalo)'
+  obs 2003/04  Cosma Foot x ASC Le Geldar rsssf:frguy04:155: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Sinnamary x AJ Saint-Georges rsssf:frguy04:156: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  EF Iracoubo x SC Kouroucien rsssf:frguy04:157: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  ASC Remire x US Matoury rsssf:frguy04:158: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Macouria x CSC de Cayenne rsssf:frguy04:159: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  Cosma Foot x US Macouria rsssf:frguy04:162: '' -> 'data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  ASC Le Geldar x SC Kouroucien rsssf:frguy04:163: '' -> 'data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Matoury x EF Iracoubo rsssf:frguy04:164: '' -> 'data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  AJ Saint-Georges x CSC de Cayenne rsssf:frguy04:165: '' -> 'data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)'
+  obs 2003/04  US Sinnamary x ASC Remire rsssf:frguy04:166: '' -> 'data entre 15/05/2004 e 16/05/2004 (a página dá só o intervalo)'
+  obs 2004/05  ASC Le Geldar x AJ Balata Abriba rsssf:frguy05:64: '' -> 'data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)'
+  obs 2004/05  US Matoury x AJ Saint-Georges rsssf:frguy05:65: '' -> 'data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)'
+  obs 2004/05  CSC de Cayenne x EF Iracoubo rsssf:frguy05:66: '' -> 'data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)'
+  obs 2004/05  ASC Agouado x US Macouria rsssf:frguy05:67: '' -> 'data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)'
+  obs 2004/05  US Sinnamary x Cosma Foot rsssf:frguy05:68: '' -> 'data entre 27/11/2004 e 28/11/2004 (a página dá só o intervalo)'
+  obs 2004/05  US Macouria x CSC de Cayenne rsssf:frguy05:71: '' -> 'data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  AJ Saint-Georges x ASC Le Geldar rsssf:frguy05:72: '' -> 'data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  US Matoury x ASC Agouado rsssf:frguy05:73: '' -> 'data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  US Sinnamary x AJ Balata Abriba rsssf:frguy05:74: '' -> 'data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  Cosma Foot x EF Iracoubo rsssf:frguy05:75: '' -> 'data entre 04/12/2004 e 05/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  CSC de Cayenne x AJ Saint-Georges rsssf:frguy05:78: '' -> 'data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  ASC Le Geldar x EF Iracoubo rsssf:frguy05:79: '' -> 'data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  ASC Agouado x US Sinnamary rsssf:frguy05:80: '' -> 'data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  US Macouria x Cosma Foot rsssf:frguy05:81: 'award of 3-0 apparently revoked' -> 'award of 3-0 apparently revoked; data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  AJ Balata Abriba x US Matoury rsssf:frguy05:82: '' -> 'data entre 11/12/2004 e 12/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  ASC Le Geldar x US Macouria rsssf:frguy05:85: '' -> 'data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  EF Iracoubo x AJ Saint-Georges rsssf:frguy05:86: '' -> 'data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  AJ Balata Abriba x ASC Agouado rsssf:frguy05:87: '' -> 'data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  Cosma Foot x US Matoury rsssf:frguy05:88: '' -> 'data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  CSC de Cayenne x US Sinnamary rsssf:frguy05:89: '' -> 'data entre 18/12/2004 e 19/12/2004 (a página dá só o intervalo)'
+  obs 2004/05  EF Iracoubo x US Matoury rsssf:frguy05:101: '' -> 'data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  CSC de Cayenne x ASC Le Geldar rsssf:frguy05:102: '' -> 'data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  US Sinnamary x US Macouria rsssf:frguy05:103: '' -> 'data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  AJ Balata Abriba x Cosma Foot rsssf:frguy05:104: '' -> 'data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  ASC Agouado x AJ Saint-Georges rsssf:frguy05:105: '' -> 'data entre 19/02/2005 e 20/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  Cosma Foot x AJ Saint-Georges rsssf:frguy05:108: '' -> 'data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  CSC de Cayenne x AJ Balata Abriba rsssf:frguy05:109: '' -> 'data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  US Macouria x EF Iracoubo rsssf:frguy05:110: '' -> 'data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  US Matoury x US Sinnamary rsssf:frguy05:111: '' -> 'data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  ASC Le Geldar x ASC Agouado rsssf:frguy05:112: '' -> 'data entre 26/02/2005 e 27/02/2005 (a página dá só o intervalo)'
+  obs 2004/05  US Sinnamary x ASC Le Geldar rsssf:frguy05:115: '' -> 'data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)'
+  obs 2004/05  US Macouria x AJ Saint-Georges rsssf:frguy05:116: '' -> 'data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)'
+  obs 2004/05  AJ Balata Abriba x EF Iracoubo rsssf:frguy05:117: '' -> 'data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)'
+  obs 2004/05  Cosma Foot x ASC Agouado rsssf:frguy05:118: '' -> 'data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)'
+  obs 2004/05  CSC de Cayenne x US Matoury rsssf:frguy05:119: '' -> 'data entre 05/03/2005 e 06/03/2005 (a página dá só o intervalo)'
+  obs 2006/07  ASC Remire x Cosma Foot rsssf:frguy07:74: '' -> 'data entre 11/11/2006 e 12/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  US Macouria x US Matoury rsssf:frguy07:75: '' -> 'data entre 11/11/2006 e 12/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  AS Oyapock x US Sinnamary rsssf:frguy07:76: '' -> 'data entre 11/11/2006 e 12/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  US Sinnamary x EF Iracoubo rsssf:frguy07:84: '' -> 'data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  AJ Saint-Georges x CSC de Cayenne rsssf:frguy07:85: '' -> 'data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  ASC Le Geldar x US Macouria rsssf:frguy07:86: '' -> 'data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  US Matoury x ASC Agouado rsssf:frguy07:87: '' -> 'data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  ASC Remire x AS Oyapock rsssf:frguy07:88: '' -> 'data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)'
+  obs 2006/07  Cosma Foot x AJ Balata Abriba rsssf:frguy07:89: '' -> 'data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)'
+  obs 2010/11  AJ Balata Abriba x US Matoury rsssf:frguy2011:67: '' -> 'data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Le Geldar x AJ Saint-Georges rsssf:frguy2011:68: '' -> 'data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Agouado x EF Iracoubo rsssf:frguy2011:69: '' -> 'data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  Olympique de Cayenne x US Macouria rsssf:frguy2011:70: '' -> 'data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  US Sinnamary x ASC Black Stars rsssf:frguy2011:71: '' -> 'data entre 05/11/2010 e 06/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  US Matoury x ASC Agouado rsssf:frguy2011:94: '' -> 'data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  AJ Saint-Georges x CSC de Cayenne rsssf:frguy2011:95: '' -> 'data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  AJ Balata Abriba x ASC Remire rsssf:frguy2011:96: '' -> 'data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  Olympique de Cayenne x EF Iracoubo rsssf:frguy2011:97: '' -> 'data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  US Sinnamary x US Macouria rsssf:frguy2011:98: '' -> 'data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Le Geldar x ASC Black Stars rsssf:frguy2011:99: '' -> 'data entre 26/11/2010 e 27/11/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Black Stars x ASC Agouado rsssf:frguy2011:102: '' -> 'data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  US Sinnamary x AJ Saint-Georges rsssf:frguy2011:103: '' -> 'data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Remire x US Matoury rsssf:frguy2011:104: '' -> 'data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  CSC de Cayenne x EF Iracoubo rsssf:frguy2011:105: '' -> 'data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  US Macouria x AJ Balata Abriba rsssf:frguy2011:106: '' -> 'data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  Olympique de Cayenne x ASC Le Geldar rsssf:frguy2011:107: '' -> 'data entre 03/12/2010 e 04/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Le Geldar x ASC Remire rsssf:frguy2011:110: '' -> 'data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  CSC de Cayenne x US Sinnamary rsssf:frguy2011:111: '' -> 'data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  US Matoury x ASC Black Stars rsssf:frguy2011:112: '' -> 'data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  EF Iracoubo x US Macouria rsssf:frguy2011:113: '' -> 'data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  AJ Balata Abriba x Olympique de Cayenne rsssf:frguy2011:114: '' -> 'data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  ASC Agouado x AJ Saint-Georges rsssf:frguy2011:115: '' -> 'data entre 10/12/2010 e 11/12/2010 (a página dá só o intervalo)'
+  obs 2010/11  AJ Saint-Georges x ASC Le Geldar rsssf:frguy2011:155: '' -> 'data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  US Matoury x AJ Balata Abriba rsssf:frguy2011:156: '' -> 'data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  EF Iracoubo x ASC Agouado rsssf:frguy2011:157: '' -> 'data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  ASC Black Stars x US Sinnamary rsssf:frguy2011:158: '' -> 'data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  US Macouria x Olympique de Cayenne rsssf:frguy2011:159: '' -> 'data entre 18/02/2011 e 19/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  Olympique de Cayenne x CSC de Cayenne rsssf:frguy2011:164: '' -> 'data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  US Sinnamary x ASC Remire rsssf:frguy2011:165: '' -> 'data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  ASC Le Geldar x US Matoury rsssf:frguy2011:166: '' -> 'data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  EF Iracoubo x ASC Black Stars rsssf:frguy2011:167: '' -> 'data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  US Macouria x AJ Saint-Georges rsssf:frguy2011:168: '' -> 'data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  AJ Balata Abriba x ASC Agouado rsssf:frguy2011:169: '' -> 'data entre 25/02/2011 e 26/02/2011 (a página dá só o intervalo)'
+  obs 2010/11  AJ Saint-Georges x US Matoury rsssf:frguy2011:172: '' -> 'data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)'
+  obs 2010/11  ASC Le Geldar x ASC Agouado rsssf:frguy2011:173: '' -> 'data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)'
+  obs 2010/11  ASC Remire x EF Iracoubo rsssf:frguy2011:174: '' -> 'data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)'
+  obs 2010/11  Olympique de Cayenne x US Sinnamary rsssf:frguy2011:175: '' -> 'data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)'
+  obs 2010/11  AJ Balata Abriba x ASC Black Stars rsssf:frguy2011:176: '' -> 'data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)'
+  obs 2010/11  CSC de Cayenne x US Macouria rsssf:frguy2011:177: '' -> 'data entre 17/03/2011 e 19/03/2011 (a página dá só o intervalo)'
+  obs 2011/12  ASC Le Geldar x US Macouria rsssf:frguy2012:182: '' -> 'data entre 02/03/2012 e 03/03/2012 (a página dá só o intervalo)'
+  obs 2011/12  ASC Remire x US Matoury rsssf:frguy2012:183: '' -> 'data entre 02/03/2012 e 03/03/2012 (a página dá só o intervalo)'
+  VIT 2002/03  Olympique de Cayenne x US Sinnamary wo->vit_v placar=''-'' obs='vitória do US Sinnamary sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2002/03  US Saint-Élie x Olympique de Cayenne wo->vit_m placar=''-'' obs='vitória do US Saint-Élie sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+cay-1
+  obs 1970/71  George Town Wanderers x The Braves rsssf:cayman71:133: 'decidido fora de campo; jogo anulado; awarded 0-4, Wanderers forfeited; annulled; data entre 23/01/1971 e 24/01/1971 (a ' -> 'jogo anulado; awarded 0-4, Wanderers forfeited; annulled; data entre 23/01/1971 e 24/01/1971 (a página dá só o intervalo)'
+  obs 1971/72  Police (Ilhas Cayman) x The Cosmos rsssf:cayman72:120: '' -> 'data entre 27/11/1971 e 28/11/1971 (a página dá só o intervalo)'
+  obs 1971/72  By-Rite Stars x The Aliens rsssf:cayman72:121: '' -> 'data entre 27/11/1971 e 28/11/1971 (a página dá só o intervalo)'
+  obs 1971/72  Scotia x By-Rite Stars rsssf:cayman72:130: '' -> 'data entre 18/12/1971 e 19/12/1971 (a página dá só o intervalo)'
+  obs 1971/72  Cable & Wireless (Ilhas Cayman) x Saprissa (Ilhas Cayman) rsssf:cayman72:131: '' -> 'data entre 18/12/1971 e 19/12/1971 (a página dá só o intervalo)'
+  obs 1971/72  Cable & Wireless (Ilhas Cayman) x The Aliens rsssf:cayman72:132: '' -> 'data entre 18/12/1971 e 19/12/1971 (a página dá só o intervalo)'
+  obs 1971/72  By-Rite Stars x The Cosmos rsssf:cayman72:140: '' -> 'data entre 08/01/1972 e 09/01/1972 (a página dá só o intervalo)'
+  obs 1971/72  Cable & Wireless (Ilhas Cayman) x Hadsphaltic Eagles rsssf:cayman72:141: '' -> 'data entre 08/01/1972 e 09/01/1972 (a página dá só o intervalo)'
+  obs 1971/72  Cable & Wireless (Ilhas Cayman) x Police (Ilhas Cayman) rsssf:cayman72:142: '' -> 'data entre 08/01/1972 e 09/01/1972 (a página dá só o intervalo)'
+  obs 1971/72  Police (Ilhas Cayman) x West Bay Lions rsssf:cayman72:143: '' -> 'data entre 08/01/1972 e 09/01/1972 (a página dá só o intervalo)'
+  jogo 1974/75  Police (Ilhas Cayman) x Ajax (Ilhas Cayman) rsssf:cayman75:31: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974/75 1974-12-28 West Bay Lions x Saprissa (Ilhas Cayman) rsssf:cayman75:100: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1976/77 1977-03-20 West Indian FC x Cayman National Bank rsssf:cayman77:138: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1977/78 1977-10-17 NETFA x C.I. High School rsssf:cayman78:52: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1977/78 1978-02-18 Innkeepers x West Bay Lions rsssf:cayman78:128: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1984/85 1985-01-05 Ramoon's Rangers x Scholars International rsssf:cayman85:74: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1985/86 1986-04-11 Sunset FC x Innkeepers rsssf:cayman86:182: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1985/86 1986-04-26 East End United x Celtic (Ilhas Cayman) rsssf:cayman86:200: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1987 1987-06-24 Scholars International x Innkeepers rsssf:cayman87:114: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1990/91 1990-10-13 Ramoon's Rangers x Hadsphaltic Eagles rsssf:cayman91:23: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1990/91 1990-10-14 Strikers FC (Ilhas Cayman) x Boca Juniors (Ilhas Cayman) rsssf:cayman91:25: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1990/91 1990-11-24 Strikers FC (Ilhas Cayman) x Hadsphaltic Eagles rsssf:cayman91:33: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1990/91 1990-12-15 Boca Juniors (Ilhas Cayman) x Nissan United rsssf:cayman91:38: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1990/91 1991-03-26 Yobbo Rangers x Cayman National Bank rsssf:cayman91:86: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1996/97 1996-12-03 Bodden Town FC x FC International rsssf:cayman97:99: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99  Scholars International x Sunset FC rsssf:cayman99:81: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99  Soweto United x Bodden Town FC rsssf:cayman99:90: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998/99  George Town SC x Naya Sporting rsssf:cayman99:102: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99  Soweto United x Sunset FC rsssf:cayman99:103: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998/99  FC International x Bodden Town FC rsssf:cayman99:104: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998/99 1999-01-23 Naya Sporting x George Town SC rsssf:cayman99:151: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1998/99 1999-01-24 Soweto United x Sunset FC rsssf:cayman99:154: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005/06 2006-05-14 Roma United x Scholars International rsssf:cayman06:179: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2007-11-04 East End United x Roma United rsssf:cayman08:48: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2007-11-25 Scholars International x Tigers FC rsssf:cayman08:97: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2007-11-28 Scholars International x Roma United rsssf:cayman08:102: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-02-20 Bodden Town FC x Latinos FC rsssf:cayman08:218: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-02-20 Roma United x Academy SC rsssf:cayman08:219: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-03-08 Future SC x Tigers FC rsssf:cayman08:237: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-04-02 Future SC x George Town SC rsssf:cayman08:247: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-04-02 Scholars International x Bodden Town FC rsssf:cayman08:248: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-04-22 Sunset FC x Roma United rsssf:cayman08:313: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-04-23 Latinos FC x Tigers FC rsssf:cayman08:316: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-04-26 Elite SC x Future SC rsssf:cayman08:320: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-04-27 Latinos FC x East End United rsssf:cayman08:324: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-04-29 Scholars International x Future SC rsssf:cayman08:327: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-04-29 George Town SC x Tigers FC rsssf:cayman08:328: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2007/08 2008-04-30 East End United x Sunset FC rsssf:cayman08:330: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-04-30 Roma United x Elite SC rsssf:cayman08:331: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-05-04 East End United x Scholars International rsssf:cayman08:336: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-05-04 Latinos FC x Sunset FC rsssf:cayman08:337: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2007/08 2008-05-07 Tigers FC x East End United rsssf:cayman08:341: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2022/23 2023-02-05 Roma United x Scholars International rsssf:cayman2023:76: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2022/23 2023-02-12 Scholars International x Academy SC rsssf:cayman2023:82: resultado_especial: 'wo' -> 'vit_m'
+  VIT 1974/75  Police (Ilhas Cayman) x Ajax (Ilhas Cayman) wo->vit_m placar=''-'' obs='vitória do Police (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1974/75 1974-12-28 West Bay Lions x Saprissa (Ilhas Cayman) wo->vit_m placar=''-'' obs='vitória do West Bay Lions sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1976/77 1977-03-20 West Indian FC x Cayman National Bank wo->vit_m placar=''-'' obs='vitória do West Indian FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1977/78 1977-10-17 NETFA x C.I. High School wo->vit_v placar=''-'' obs='vitória do C.I. High School sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1977/78 1978-02-18 Innkeepers x West Bay Lions wo->vit_v placar=''-'' obs='vitória do West Bay Lions sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1984/85 1985-01-05 Ramoon's Rangers x Scholars International wo->vit_v placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1985/86 1986-04-11 Sunset FC x Innkeepers wo->vit_v placar=''-'' obs='vitória do Innkeepers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1985/86 1986-04-26 East End United x Celtic (Ilhas Cayman) wo->vit_m placar=''-'' obs='vitória do East End United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1987 1987-06-24 Scholars International x Innkeepers wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990/91 1990-10-13 Ramoon's Rangers x Hadsphaltic Eagles wo->vit_v placar=''-'' obs='vitória do Hadsphaltic Eagles sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990/91 1990-10-14 Strikers FC (Ilhas Cayman) x Boca Juniors (Ilhas Cayman) wo->vit_v placar=''-'' obs='vitória do Boca Juniors (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990/91 1990-11-24 Strikers FC (Ilhas Cayman) x Hadsphaltic Eagles wo->vit_m placar=''-'' obs='vitória do Strikers FC (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990/91 1990-12-15 Boca Juniors (Ilhas Cayman) x Nissan United wo->vit_m placar=''-'' obs='vitória do Boca Juniors (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990/91 1991-03-26 Yobbo Rangers x Cayman National Bank wo->vit_v placar=''-'' obs='vitória do Cayman National Bank sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1996/97 1996-12-03 Bodden Town FC x FC International wo->vit_m placar=''-'' obs='vitória do Bodden Town FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  Scholars International x Sunset FC wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  Soweto United x Bodden Town FC wo->vit_v placar=''-'' obs='vitória do Bodden Town FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  George Town SC x Naya Sporting wo->vit_m placar=''-'' obs='vitória do George Town SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  Soweto United x Sunset FC wo->vit_v placar=''-'' obs='vitória do Sunset FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  FC International x Bodden Town FC wo->vit_v placar=''-'' obs='vitória do Bodden Town FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99 1999-01-23 Naya Sporting x George Town SC wo->vit_v placar=''-'' obs='vitória do George Town SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99 1999-01-24 Soweto United x Sunset FC wo->vit_v placar=''-'' obs='vitória do Sunset FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2005/06 2006-05-14 Roma United x Scholars International wo->vit_v placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2007-11-04 East End United x Roma United wo->vit_m placar=''-'' obs='vitória do East End United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2007-11-25 Scholars International x Tigers FC wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2007-11-28 Scholars International x Roma United wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-02-20 Bodden Town FC x Latinos FC wo->vit_v placar=''-'' obs='vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-02-20 Roma United x Academy SC wo->vit_m placar=''-'' obs='vitória do Roma United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-03-08 Future SC x Tigers FC wo->vit_m placar=''-'' obs='vitória do Future SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-02 Future SC x George Town SC wo->vit_v placar=''-'' obs='vitória do George Town SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-02 Scholars International x Bodden Town FC wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-22 Sunset FC x Roma United wo->vit_v placar=''-'' obs='vitória do Roma United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-23 Latinos FC x Tigers FC wo->vit_m placar=''-'' obs='vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-26 Elite SC x Future SC wo->vit_v placar=''-'' obs='vitória do Future SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-27 Latinos FC x East End United wo->vit_m placar=''-'' obs='vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-29 Scholars International x Future SC wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-29 George Town SC x Tigers FC wo->vit_m placar=''-'' obs='vitória do George Town SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-30 East End United x Sunset FC wo->vit_v placar=''-'' obs='vitória do Sunset FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-04-30 Roma United x Elite SC wo->vit_v placar=''-'' obs='vitória do Elite SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-05-04 East End United x Scholars International wo->vit_v placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-05-04 Latinos FC x Sunset FC wo->vit_v placar=''-'' obs='vitória do Sunset FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2007/08 2008-05-07 Tigers FC x East End United wo->vit_m placar=''-'' obs='vitória do Tigers FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2023-02-05 Roma United x Scholars International wo->vit_v placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2022/23 2023-02-12 Scholars International x Academy SC wo->vit_m placar=''-'' obs='vitória do Scholars International sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+nca-1
+  classif 1988 Xilotepelt: posicao: '3' -> ''
+  POSIÇÃO VAZIA 1988 Xilotepelt jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1988 Xilotepelt pos  (máx. com posição 2) situação rebaixado -> OK
+  jogo 1988  América de Managua x Diriangén rsssf:nica88:16: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1990  América de Managua x Walter Ferretti rsssf:nica90:41: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99 1998-11-29 Deportivo Jalapa x Matagalpa FC rsssf:nica99:95: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99  Deportivo Jalapa x Walter Ferretti rsssf:nica99:283: resultado_especial: 'wo' -> 'vit_m'
+  VIT 1988  América de Managua x Diriangén wo->vit_m placar=''-'' obs='vitória do América de Managua sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1990  América de Managua x Walter Ferretti wo->vit_m placar=''-'' obs='vitória do América de Managua sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99 1998-11-29 Deportivo Jalapa x Matagalpa FC wo->vit_m placar=''-'' obs='vitória do Deportivo Jalapa sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  Deportivo Jalapa x Walter Ferretti wo->vit_m placar=''-'' obs='vitória do Deportivo Jalapa sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+blz-1
+  jogo 1995/96  Juventus (Belize) x Acros rsssf:belize96:40: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1996/97  Juventus (Belize) x Nizhee Corozal rsssf:belize97:20: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1996/97  San Pedro Dolphins x Juventud Benqueña rsssf:belize97:35: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99  Griga United x Southern United (Belize) rsssf:belize99:162: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1998/99  Griga United x Belmopan Bandits rsssf:belize99:183: resultado_especial: 'wo' -> 'vit_m'
+  DATA 2002/03 2002-11-30 -> - [tinha->vazia intervalo] Nizhee Corozal x Sagitún rsssf:belize03:157 obs='data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)'
+  DATA 2002/03 2002-11-30 -> - [tinha->vazia intervalo] Griga United x Belmopan Bandits rsssf:belize03:158 obs='1-2?; data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)'
+  DATA 2002/03 2002-11-30 -> - [tinha->vazia intervalo] Verdes FC x San Pedro Sea Hawks rsssf:belize03:159 obs='data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)'
+  DATA 2002/03 2002-11-30 -> - [tinha->vazia intervalo] Kulture Yabra x Juventus (Belize) rsssf:belize03:160 obs='3-2?; data entre 30/11/2002 e 01/12/2002 (a página dá só o intervalo)'
+  jogo 2005 2005-05-05 Griga United x Calcutta Bulls rsssf:belize05:133: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2010 Clausura 2010-05-05 Freedom Fighters x Georgetown Ibayani rsssf:belize2010:210: resultado_especial: 'wo' -> 'vit_v'
+  VIT 1995/96  Juventus (Belize) x Acros wo->vit_m placar=''-'' obs='vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1996/97  Juventus (Belize) x Nizhee Corozal wo->vit_m placar=''-'' obs='vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1996/97  San Pedro Dolphins x Juventud Benqueña wo->vit_m placar=''-'' obs='vitória do San Pedro Dolphins sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  Griga United x Southern United (Belize) wo->vit_m placar=''-'' obs='vitória do Griga United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1998/99  Griga United x Belmopan Bandits wo->vit_m placar=''-'' obs='vitória do Griga United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2005 2005-05-05 Griga United x Calcutta Bulls wo->vit_v placar=''-'' obs='vitória do Calcutta Bulls sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2010 Clausura 2010-05-05 Freedom Fighters x Georgetown Ibayani wo->vit_v placar=''-'' obs='vitória do Georgetown Ibayani sem placar conhecido (a página diz só quem venceu)' OK
+  ed 2002/03: jogos 70->70, gols 195->195, datas vazias 9->13
+==============================================================================================================
+skn-1
+  edição 2001/02 observacao: 'jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga (a tabela publicada tem mais); a classificação é a tabela publicada' -> 'jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga e não tem a tabela final (a classificação fica com o campeão, o vice e o rebaixado); a página dá o Blackburns como rebaixado, mas ele jogou 2002/03 na 1ª divisão'
+  edição 2019/20 nome_oficial: 'SKNFA Premier League 2019/20' -> 'SKNFA Super League 2019/20'
+  edição 2021/22 nome_oficial: 'SKNFA Premier League 2021/22' -> 'SKNFA Super League 2021/22'
+  edição 2023 nome_oficial: 'SKNFA Premier League 2023' -> 'SKNFA Super League 2023'
+  edição 2024 nome_oficial: 'SKNFA Premier League 2024' -> 'SKNFA Super League 2024'
+  edição 2025 nome_oficial: 'SKNFA Premier League 2025' -> 'SKNFA Super League 2025'
+  edição 2025/26 nome_oficial: 'SKNFA Premier League 2025/26' -> 'SKNFA Super League 2025/26'
+  classif 1999 St. Peter's: posicao: '3' -> ''
+  POSIÇÃO VAZIA 1999 St. Peter's jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: RSSSF stkitts00, abertura de 2000/01: "Relegated to First Division: St. Peter\'s FC"'
+  sem-posição 1999 St. Peter's pos  (máx. com posição 2) situação rebaixado -> OK
+  classif 2001/02 St. Peter's: posicao: '4' -> ''
+  POSIÇÃO VAZIA 2001/02 St. Peter's jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 2001/02 St. Peter's pos  (máx. com posição 2) situação rebaixado -> OK
+  jogo 1978 1978-09-24 Blackburns x Benfica (São Cristóvão e Névis) rsssf:stkitts78:60: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1978 1978-09-25 Santos (São Cristóvão e Névis) x Chelsea (São Cristóvão e Névis) rsssf:stkitts78:61: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1978 1978-09-28 Village Superstars x Rivals rsssf:stkitts78:62: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1978 1978-10-01 Newtown United x Soho rsssf:stkitts78:63: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1978 1978-10-02 Rovers FC (São Cristóvão e Névis) x Blackburns rsssf:stkitts78:64: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1978 1978-10-05 Rivals x Chelsea (São Cristóvão e Névis) rsssf:stkitts78:65: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2000-10-25 Saddlers FC x Village Superstars rsssf:stkitts00:49: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Cayon Rockets x Village Superstars rsssf:stkitts02:56: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  Garden Hotspurs x Newtown United rsssf:stkitts02:57: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2004/05 2005-02-19 Village Superstars x Garden Hotspurs rsssf:stkitts05:59: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2004/05 2005-02-20 Old Road United x St. Thomas Trinity Strikers rsssf:stkitts05:61: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2004/05 2005-02-26 Garden Hotspurs x St. Thomas Trinity Strikers rsssf:stkitts05:63: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2004/05 2005-03-05 Newtown United x Village Superstars rsssf:stkitts05:71: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2004/05 2005-03-26 St. Peter's x Village Superstars rsssf:stkitts05:117: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2008/09 2009-06-21 Lodge Patriots x St. Paul's United rsssf:stkitts09:364: gols_texto: 'tba' -> ''
+  VIT 1978 1978-09-24 Blackburns x Benfica (São Cristóvão e Névis) wo->vit_m placar=''-'' obs='vitória do Blackburns sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1978 1978-09-25 Santos (São Cristóvão e Névis) x Chelsea (São Cristóvão e Névis) wo->vit_m placar=''-'' obs='vitória do Santos (São Cristóvão e Névis) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1978 1978-09-28 Village Superstars x Rivals wo->vit_m placar=''-'' obs='vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1978 1978-10-01 Newtown United x Soho wo->vit_m placar=''-'' obs='vitória do Newtown United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1978 1978-10-02 Rovers FC (São Cristóvão e Névis) x Blackburns wo->vit_m placar=''-'' obs='vitória do Rovers FC (São Cristóvão e Névis) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1978 1978-10-05 Rivals x Chelsea (São Cristóvão e Névis) wo->vit_m placar=''-'' obs='vitória do Rivals sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01 2000-10-25 Saddlers FC x Village Superstars wo->vit_v placar=''-'' obs='vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02  Cayon Rockets x Village Superstars wo->vit_m placar=''-'' obs='vitória do Cayon Rockets sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02  Garden Hotspurs x Newtown United wo->vit_m placar=''-'' obs='vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2004/05 2005-02-19 Village Superstars x Garden Hotspurs wo->vit_v placar=''-'' obs='vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2004/05 2005-02-20 Old Road United x St. Thomas Trinity Strikers wo->vit_v placar=''-'' obs='vitória do St. Thomas Trinity Strikers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2004/05 2005-02-26 Garden Hotspurs x St. Thomas Trinity Strikers wo->vit_m placar=''-'' obs='vitória do Garden Hotspurs sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2004/05 2005-03-05 Newtown United x Village Superstars wo->vit_v placar=''-'' obs='vitória do Village Superstars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2004/05 2005-03-26 St. Peter's x Village Superstars wo->vit_m placar=''-'' obs="vitória do St. Peter's sem placar conhecido (a página diz só quem venceu)" OK
+==============================================================================================================
+ber-1
+  classif 1997/98 Devonshire Colts: posicao: '4' -> ''
+  classif 1997/98 Devonshire Cougars: posicao: '5' -> ''
+  classif 1997/98 North Village Community Club: posicao: '6' -> ''
+  classif 1997/98 Somerset Trojans: posicao: '7' -> ''
+  classif 1997/98 Southampton Rangers: posicao: '8' -> ''
+  classif 1997/98 Hotels International: posicao: '9' -> ''
+  classif 1997/98 PHC Zebras: posicao: '10' -> ''
+  POSIÇÃO VAZIA 1997/98 Devonshire Colts jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Devonshire Cougars jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 North Village Community Club jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Somerset Trojans jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Southampton Rangers jogos='' situação= fonte='RSSSF (jogos da página)' obs='posição desconhecida; jogou a edição; a página só dá os três primeiros e os rebaixados (nota de berm98)'
+  POSIÇÃO VAZIA 1997/98 Hotels International jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  POSIÇÃO VAZIA 1997/98 PHC Zebras jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1997/98 Devonshire Colts pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Devonshire Cougars pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 North Village Community Club pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Somerset Trojans pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Southampton Rangers pos  (máx. com posição 3) situação  -> OK
+  sem-posição 1997/98 Hotels International pos  (máx. com posição 3) situação rebaixado -> OK
+  sem-posição 1997/98 PHC Zebras pos  (máx. com posição 3) situação rebaixado -> OK
+  jogo 2000/01  Devonshire Cougars x Devonshire Colts rsssf:berm01:37: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Devonshire Colts x Somerset Trojans rsssf:berm01:49: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Devonshire Colts x Southampton Rangers rsssf:berm01:77: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01 2001-01-14 Southampton Rangers x Wolves SC rsssf:berm01:83: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01  Devonshire Cougars x Southampton Rangers rsssf:berm01:89: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000/01  Somerset Trojans x Devonshire Colts rsssf:berm01:95: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000/01 2001-02-18 Southampton Rangers x Somerset Trojans rsssf:berm01:99: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  North Village Community Club x Devonshire Colts rsssf:berm02:39: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  PHC Zebras x North Village Community Club rsssf:berm02:59: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2001/02  St. George's Colts x Dandy Town Hornets rsssf:berm02:61: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02  Dandy Town Hornets x Devonshire Cougars rsssf:berm02:73: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-12-09 North Village Community Club x Dandy Town Hornets rsssf:berm02:77: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2001-12-09 St. George's Colts x Somerset Trojans rsssf:berm02:79: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2001/02 2002-01-06 Devonshire Cougars x North Village Community Club rsssf:berm02:85: resultado_especial: 'wo' -> 'vit_v'
+  obs 2020/21 2020-12-05 PHC Zebras x North Village Community Club rsssf:berm2021:129: 'not played' -> ''
+  VIT 2000/01  Devonshire Cougars x Devonshire Colts wo->vit_v placar=''-'' obs='vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01  Devonshire Colts x Somerset Trojans wo->vit_m placar=''-'' obs='vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01  Devonshire Colts x Southampton Rangers wo->vit_m placar=''-'' obs='vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01 2001-01-14 Southampton Rangers x Wolves SC wo->vit_v placar=''-'' obs='vitória do Wolves SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01  Devonshire Cougars x Southampton Rangers wo->vit_m placar=''-'' obs='vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01  Somerset Trojans x Devonshire Colts wo->vit_v placar=''-'' obs='vitória do Devonshire Colts sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000/01 2001-02-18 Southampton Rangers x Somerset Trojans wo->vit_v placar=''-'' obs='vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02  North Village Community Club x Devonshire Colts wo->vit_m placar=''-'' obs='vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02  PHC Zebras x North Village Community Club wo->vit_m placar=''-'' obs='vitória do PHC Zebras sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02  St. George's Colts x Dandy Town Hornets wo->vit_v placar=''-'' obs='vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02  Dandy Town Hornets x Devonshire Cougars wo->vit_v placar=''-'' obs='vitória do Devonshire Cougars sem placar conhecido (a página diz só quem venceu); data entre 24/11/2001 e 25/11/2001 (a ' OK
+  VIT 2001/02 2001-12-09 North Village Community Club x Dandy Town Hornets wo->vit_v placar=''-'' obs='vitória do Dandy Town Hornets sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02 2001-12-09 St. George's Colts x Somerset Trojans wo->vit_v placar=''-'' obs='vitória do Somerset Trojans sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2001/02 2002-01-06 Devonshire Cougars x North Village Community Club wo->vit_v placar=''-'' obs='vitória do North Village Community Club sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+brb-1
+  jogo 1999  Pinelands x Youth Milan rsssf:barb99:31: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000  Notre Dame SC x Brittons Hill rsssf:barb00:28: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000  Pinelands x Youth Milan rsssf:barb00:29: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000  Spooners Hill x Notre Dame SC rsssf:barb00:52: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000 2000-02-20 Spooners Hill x Brittons Hill rsssf:barb00:64: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000 2000-02-20 Pinelands x Benfica (Barbados) rsssf:barb00:65: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000  Benfica (Barbados) x Spooners Hill rsssf:barb00:71: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000  Benfica (Barbados) x Brittons Hill rsssf:barb00:74: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2000  Youth Milan x Spooners Hill rsssf:barb00:75: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2000  Pinelands x Pride of Gall Hill rsssf:barb00:76: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-01-25 Barbados Defence Force x Ellerton rsssf:barb03:56: gols_texto: "abd at 2-1 in 84' after Rondell Pollard (BDF) collapsed and died on the field" -> ''; obs: 'abandonado ou suspenso; não vale na tabela' -> "abandonado ou suspenso; não vale na tabela; abd at 2-1 in 84' after Rondell Pollard (BDF) collapsed and died on"
+  jogo 2010 2010-02-21 Paradise (Barbados) x Silver Sands rsssf:barb2010:64: gols_texto: 'Karl Cole 51, Carlos Ward 90+2' -> ''
+  VIT 1999  Pinelands x Youth Milan wo->vit_m placar=''-'' obs='vitória do Pinelands sem placar conhecido (a página diz só quem venceu); data provável 14/03/1999 (a página põe "?")' OK
+  VIT 2000  Notre Dame SC x Brittons Hill wo->vit_m placar=''-'' obs='vitória do Notre Dame SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000  Pinelands x Youth Milan wo->vit_v placar=''-'' obs='vitória do Youth Milan sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000  Spooners Hill x Notre Dame SC wo->vit_v placar=''-'' obs='vitória do Notre Dame SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000 2000-02-20 Spooners Hill x Brittons Hill wo->vit_v placar=''-'' obs='vitória do Brittons Hill sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000 2000-02-20 Pinelands x Benfica (Barbados) wo->vit_m placar=''-'' obs='vitória do Pinelands sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000  Benfica (Barbados) x Spooners Hill wo->vit_m placar=''-'' obs='vitória do Benfica (Barbados) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000  Benfica (Barbados) x Brittons Hill wo->vit_v placar=''-'' obs='vitória do Brittons Hill sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000  Youth Milan x Spooners Hill wo->vit_m placar=''-'' obs='vitória do Youth Milan sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2000  Pinelands x Pride of Gall Hill wo->vit_v placar=''-'' obs='vitória do Pride of Gall Hill sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+grn-1
+  classif 1999 Happy Hill SC: posicao: '8' -> '7'
+  classif 1999 Hurricanes FC: posicao: '7' -> '8'
+  classif 2002 Eagles Super Strikers: posicao: '2' -> ''
+  POSIÇÃO VAZIA 2002 Eagles Super Strikers jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 2002 Eagles Super Strikers pos  (máx. com posição 1) situação rebaixado -> OK
+  jogo 2000 2000-06-06 Paradise FC x Queens Park Rangers rsssf:grenada00:29: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003 2003-06-14 Paradise FC x Carenage FC rsssf:grenada03:83: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003 2003-06-22 Fontenoy United x Carenage FC rsssf:grenada03:93: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2003 2003-06-30 Carenage FC x Springs rsssf:grenada03:106: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2003  GBSS x Hard Rock (Granada) rsssf:grenada03:195: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2005 2005-07-24 Springs x Hurricanes FC rsssf:grenada05:116: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2006 2006-07-05 Eagles Super Strikers x GBSS rsssf:grenada06:62: gols_texto: 'tba' -> ''
+  jogo 2025 2025-12-14 St. David's United x St. John's Sports rsssf:grenada2025:223: gols_texto: 'tba' -> ''
+  VIT 2000 2000-06-06 Paradise FC x Queens Park Rangers wo->vit_v placar=''-'' obs='vitória do Queens Park Rangers sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2003 2003-06-14 Paradise FC x Carenage FC wo->vit_m placar=''-'' obs='vitória do Paradise FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2003 2003-06-22 Fontenoy United x Carenage FC wo->vit_m placar=''-'' obs='vitória do Fontenoy United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2003 2003-06-30 Carenage FC x Springs wo->vit_v placar=''-'' obs='vitória do Springs sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2003  GBSS x Hard Rock (Granada) wo->vit_v placar=''-'' obs='vitória do Hard Rock (Granada) sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2005 2005-07-24 Springs x Hurricanes FC wo->vit_v placar=''-'' obs='vitória do Hurricanes FC sem placar conhecido (a página diz só quem venceu)' OK
+==============================================================================================================
+dma-1
+  edição 2012/13 observacao: 'mando do ogol onde ele tem o jogo (edição 65759; DMA1-011)' -> 'mando do ogol onde ele tem o jogo (edição 65759; DMA1-011); mesmo assim nominal (o ogol repete o mando em 23 pares; jogos em campo neutro; RC5-191)'
+  classif 1972 Halcyon: posicao: '6' -> '5'
+  classif 1972 Paragons: posicao: '5' -> '6'
+  classif 1986 Celtic United: posicao: '2' -> ''
+  POSIÇÃO VAZIA 1986 Celtic United jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; a página dá como rebaixado'
+  sem-posição 1986 Celtic United pos  (máx. com posição 1) situação rebaixado -> OK
+  classif 2007/08 Kensborough United: posicao: '2' -> ''
+  POSIÇÃO VAZIA 2007/08 Kensborough United jogos='' situação=rebaixado fonte='RSSSF (rebaixado fora da classificação parcial)' obs='posição desconhecida; rebaixado: RSSSF (domi08: "Relegated: RIC Kensbro")'
+  sem-posição 2007/08 Kensborough United pos  (máx. com posição 1) situação rebaixado -> OK
+  jogo novo: 2012/13 2012-11-25 Pointe Michel FC 1-5 Bath Estate FC [] rsssf:domi2013:79 obs='jogado no Poree, em Pointe Michel (Dominica News Online, 26/11/2012: "trouncing Sam Martin Pointe Michel 5-1 at Poree in'
+  jogo 1964 1964-10-11 Spartans SC x Empire (Dominica) rsssf:domi64:46: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1965 1965-10-21 Dominica Grammar School x Spartans SC rsssf:domi65:36: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1967  Cedar United x Dominica Grammar School rsssf:domi67:87: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1967  Blackburns (Dominica) x Combermere SC rsssf:domi67:88: resultado_especial: 'wo' -> 'vit_v'
+  jogo 1970  Harlem United x Combermere SC rsssf:domi70:50: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1972  Harlem United x Paragons rsssf:domi72:37: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Harlem United x Potters United rsssf:domi74:68: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Kensborough United x Spartans SC rsssf:domi74:69: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1974  Kensborough United x Spurs rsssf:domi74:70: resultado_especial: 'wo' -> 'vit_m'
+  jogo 1979  Saints SC x Kensborough United rsssf:domi79:22: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2006/07  Bath Estate FC x Portsmouth Bombers rsssf:domi07:38: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2011/12  Harlem United x Wacky Rollers rsssf:domi2012:73: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2011/12  Bath Estate FC x Aicons FC rsssf:domi2012:90: resultado_especial: 'wo' -> 'vit_m'
+  obs 2016/17 2017-02-12 Pointe Michel FC x Portsmouth Bombers rsssf:domi2017:203: 'decidido fora de campo; awarded 3-0; Bombers dns' -> 'decidido fora de campo; awarded 3-0; Bombers dns; adiado em 07/01/2017 (choque de uniformes); dado ao Pointe Michel em 12/02 (RC5-190)'
+  jogo 2018/19 2018-09-08 Portsmouth Bombers x Pointe Michel FC rsssf:domi2019:54: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2018-09-08 Bath Estate FC x Exodus FC rsssf:domi2019:55: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2018-09-09 Wacky Rollers x Middleham United rsssf:domi2019:57: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2018-09-09 Mahaut Soca Strikers x Dublanc FC rsssf:domi2019:58: resultado_especial: 'wo' -> 'vit_v'
+  jogo 2018/19 2018-09-15 South East FC x Mahaut Soca Strikers rsssf:domi2019:62: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19  Pointe Michel FC x Wacky Rollers rsssf:domi2019:68: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19  Dublanc FC x Wacky Rollers rsssf:domi2019:73: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19  South East FC x Wacky Rollers rsssf:domi2019:82: resultado_especial: 'wo' -> 'vit_m'
+  jogo 2018/19 2018-09-30 Portsmouth Bombers x Exodus FC rsssf:domi2019:86: resultado_especial: 'wo' -> 'vit_m'
+  obs 2021 2021-07-04 Portsmouth Bombers x Pointe Michel FC rsssf:domi2021:162: 'not played' -> ''
+  obs 2021 2021-07-25 Harlem United x Dublanc FC rsssf:domi2021:191: 'not played' -> ''
+  VIT 1964 1964-10-11 Spartans SC x Empire (Dominica) wo->vit_m placar=''-'' obs='vitória do Spartans SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1965 1965-10-21 Dominica Grammar School x Spartans SC wo->vit_v placar=''-'' obs='vitória do Spartans SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1967  Cedar United x Dominica Grammar School wo->vit_m placar=''-'' obs='vitória do Cedar United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1967  Blackburns (Dominica) x Combermere SC wo->vit_v placar=''-'' obs='vitória do Combermere SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1970  Harlem United x Combermere SC wo->vit_m placar=''-'' obs='vitória do Harlem United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1972  Harlem United x Paragons wo->vit_m placar=''-'' obs='vitória do Harlem United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1974  Harlem United x Potters United wo->vit_m placar=''-'' obs='vitória do Harlem United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1974  Kensborough United x Spartans SC wo->vit_m placar=''-'' obs='vitória do Kensborough United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1974  Kensborough United x Spurs wo->vit_m placar=''-'' obs='vitória do Kensborough United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 1979  Saints SC x Kensborough United wo->vit_m placar=''-'' obs='vitória do Saints SC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2006/07  Bath Estate FC x Portsmouth Bombers wo->vit_v placar=''-'' obs='vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu); data entre 17/02/2007 e 18/02/2007 (a ' OK
+  VIT 2011/12  Harlem United x Wacky Rollers wo->vit_m placar=''-'' obs='vitória do Harlem United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2011/12  Bath Estate FC x Aicons FC wo->vit_m placar=''-'' obs='vitória do Bath Estate FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-09-08 Portsmouth Bombers x Pointe Michel FC wo->vit_v placar=''-'' obs='vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-09-08 Bath Estate FC x Exodus FC wo->vit_m placar=''-'' obs='vitória do Bath Estate FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-09-09 Wacky Rollers x Middleham United wo->vit_v placar=''-'' obs='vitória do Middleham United sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-09-09 Mahaut Soca Strikers x Dublanc FC wo->vit_v placar=''-'' obs='vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19 2018-09-15 South East FC x Mahaut Soca Strikers wo->vit_m placar=''-'' obs='vitória do South East FC sem placar conhecido (a página diz só quem venceu)' OK
+  VIT 2018/19  Pointe Michel FC x Wacky Rollers wo->vit_m placar=''-'' obs='vitória do Pointe Michel FC sem placar conhecido (a página diz só quem venceu); data provável 16/09/2018 (a página: "[Se' OK
+  VIT 2018/19  Dublanc FC x Wacky Rollers wo->vit_m placar=''-'' obs='vitória do Dublanc FC sem placar conhecido (a página diz só quem venceu); data provável 22/09/2018 (a página: "[Sep 22?]' OK
+  VIT 2018/19  South East FC x Wacky Rollers wo->vit_m placar=''-'' obs='vitória do South East FC sem placar conhecido (a página diz só quem venceu); data provável 29/09/2018 (a página: "[Sep 2' OK
+  VIT 2018/19 2018-09-30 Portsmouth Bombers x Exodus FC wo->vit_m placar=''-'' obs='vitória do Portsmouth Bombers sem placar conhecido (a página diz só quem venceu)' OK
+  ed 2016/17: jogos 86->85, gols 317->317, datas vazias 0->0

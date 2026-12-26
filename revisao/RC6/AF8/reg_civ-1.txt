@@ -1,0 +1,1303 @@
+######## civ-1: base 1127f788c (16/12) x atual; edições 67 / 67; jogos 5007 / 5218
+== por temporada (base -> atual), só o que muda
+  1976: vice: 'Gonfreville Alliance de Bouaké' -> 'Alliance Bouaké'
+  1993: 3o: '' -> 'ASC Bouaké'; n_cla: 1 -> 16; formato: 'sem jogos (só o campeão)' -> 'sem jogos (só os participantes e o campeão)'; num_clubes: '1' -> '16'
+  1997: rebaixados: 'AS Oumé,Lazer,Réveil Club de Daloa,USC Bassam' -> 'AS Oumé,JS Bassam,Lazer,Réveil Club de Daloa'; sem_data: 0 -> 34
+  1998: sem_data: 3 -> 78
+  1999: gols: 411 -> 410; sem_data: 1 -> 117; formato: '2 grupos + fase final' -> 'jogos incompletos (faltam 9 jogos da 1ª fase)'
+  2000: vice: 'Sabé Sports' -> 'Africa Sports'; 3o: 'Africa Sports' -> 'Sabé Sports'; sem_data: 18 -> 76; formato: '2 grupos + desempate + fase final' -> '2 grupos + fase final + desempate'
+  2001: rebaixados: 'Réveil Club de Daloa,Toumodi FC' -> ''; sem_data: 1 -> 36
+  2002: sem_data: 8 -> 32
+  2004: sem_data: 0 -> 28
+  2011: jogos: 0 -> 105; gols: 0 -> 222; formato: 'sem jogos (só a tabela final)' -> 'jogos incompletos (faltam 9 jogos da 1ª fase e os 6 do grupo do rebaixamento)'
+  2012: jogos: 0 -> 106; gols: 0 -> 215; formato: 'sem jogos (só a tabela final)' -> 'jogos incompletos (faltam 14 jogos da 1ª fase)'
+  2017/18: sem_data: 0 -> 1
+  2020/21: formato: 'pontos corridos + fase final' -> '2 grupos + fase final'
+  2023/24: gols: 516 -> 517
+== classificação final: edições com qualquer linha diferente
+  1976: posições []; números []; situação []; saíram ['Gonfreville Alliance de Bouaké']; entraram ['Alliance Bouaké']
+  1993: posições []; números []; situação []; saíram []; entraram ['Alliance Bouaké', 'AS Denguélé', 'AS Indenié', 'Djibetade Tabou', "Rio Sports d'Anyama", 'Séwé Sport', "Stade d'Abidjan", 'Africa Sports', 'ASC Bouaké', 'Sabé Sports', 'Sacraboutou Sports', 'SC Gagnoa', 'SOA', "Stella Club d'Adjamé", 'Abidjan Université Club']
+  1997: posições ["Stella Club d'Adjamé 10->9", 'Séwé Sport 9->10']; números ['ASC Bouaké', 'AS Indenié', 'Réveil Club de Daloa', 'AS Oumé', 'SC Gagnoa', 'Lazer', 'FC Man']; situação []; saíram ['USC Bassam']; entraram ['JS Bassam']
+  1998: posições ['AS Indenié 10->11', "Rio Sports d'Anyama 11->10"]; números []; situação []; saíram []; entraram []
+  1999: posições ['Séwé Sport 10->7', 'ASC Bouaké 11->14', 'Alliance Bouaké 13->11', 'FC Man 14->13', 'Réveil Club de Daloa 15->19', 'AS Indenié 16->15', 'AS Oumé 17->18', 'SC Gagnoa 18->17', 'Issia Wazi 19->16', 'RFC Daoukro 7->9', "Stella Club d'Adjamé 9->10"]; números ['SOA', "Rio Sports d'Anyama", 'Satellite FC']; situação []; saíram []; entraram []
+  2000: posições ['Sabé Sports 2->3', 'Africa Sports 3->2']; números []; situação ["Sabé Sports 'vice'->''", "Africa Sports ''->'vice'"]; saíram []; entraram []
+  2001: posições []; números []; situação ["Toumodi FC 'rebaixado'->''", "Réveil Club de Daloa 'rebaixado'->''"]; saíram []; entraram []
+  2002: posições ['CO Bouaflé 10->11', 'RFC Daoukro 11->10', 'Réveil Club de Daloa 12->13', "Rio Sports d'Anyama 13->12"]; números []; situação []; saíram []; entraram []
+  2003: posições ['FC Man 10->11', 'Réveil Club de Daloa 11->10', 'CO Bouaflé 8->9', 'ES Bingerville 9->8']; números []; situação []; saíram []; entraram []
+  2020/21: posições ['USC Bassam 10->11', "Stella Club d'Adjamé 11->10"]; números []; situação []; saíram []; entraram []
+  2023/24: posições ['SOL FC 10->9', 'CO Korhogo 9->10']; números ['AS Indenié']; situação []; saíram []; entraram []
+== tabelas publicadas: base 50 / atual 50; diferentes 8
+  ('2011', 'Fase única', 'A'): base 7 linhas / atual 0
+  ('2011', 'Fase única', 'B'): base 7 linhas / atual 0
+  ('2011', 'Primeira fase', 'A'): base 0 linhas / atual 7
+  ('2011', 'Primeira fase', 'B'): base 0 linhas / atual 7
+  ('2012', 'Fase única', 'A'): base 7 linhas / atual 0
+  ('2012', 'Fase única', 'B'): base 7 linhas / atual 0
+  ('2012', 'Primeira fase', 'A'): base 0 linhas / atual 7
+  ('2012', 'Primeira fase', 'B'): base 0 linhas / atual 7
+== jogo a jogo base -> atual: {'jogo_novo': 241, 'data_sumiu_entre': 354, 'obs': 399, 'placar': 50, 'jogo_sumiu': 30, 'data_trocada': 10, 'data_sumiu_SEM_entre': 11, 'fase_grupo': 158}
+  -- jogo_novo (241)
+    1997 1997-03-15 AS Indenié - JS Bassam (vit_m) rsssf:ivo97:89
+    1997  Africa Sports 1-0 JS Bassam () rsssf:ivo97:157
+    1997 1997-05-31 FC Man - JS Bassam (vit_m) rsssf:ivo97:195
+    1997 1997-05-24 JS Bassam 0-1 AS Indenié () rsssf:ivo97:183
+    1997 1997-02-09 JS Bassam 1-0 Africa Sports () rsssf:ivo97:63
+    1997 1997-04-10 JS Bassam - FC Man (vit_m) rsssf:ivo97:102
+    1997 1997-06-07 JS Bassam 2-0 Lazer (awd) rsssf:ivo97:208
+    1997 1997-02-02 JS Bassam - Sabé Sports (emp) rsssf:ivo97:53
+    1997 1997-03-02 JS Bassam 2-1 Stade d'Abidjan () rsssf:ivo97:75
+    1997 1997-06-29 JS Bassam 0-1 Stella Club d'Adjamé () rsssf:ivo97:224
+    1997  Lazer 0-0 JS Bassam () rsssf:ivo97:111
+    1997  Sabé Sports - JS Bassam (emp) rsssf:ivo97:147
+    1997 1997-05-21 Stade d'Abidjan - JS Bassam (vit_m) rsssf:ivo97:172
+    1997  Stella Club d'Adjamé - JS Bassam (vit_m) rsssf:ivo97:126
+    1998  Issia Wazi 2-0 USC Bassam () rsssf:ivo98:176
+    1999 1999-11-24 CO Korhogo 0-2 Africa Sports () rsssf:ivo99:434
+    1999 1999-09-04 CO Korhogo 2-1 Stade d'Abidjan () rsssf:ivo99:379
+    1999 1999-11-06 Sabé Sports 0-2 Africa Sports () rsssf:ivo99:419
+    1999 1999-11-20 USC Bassam 0-6 ASEC Mimosas () rsssf:ivo99:421
+    1999 1999-11-24 USC Bassam 1-0 Sabé Sports () rsssf:ivo99:435
+    1999 1999-11-17 USC Bassam 0-2 Stade d'Abidjan () rsssf:ivo99:425
+    2000  Africa Sports 3-0 FC Man () rsssf:ivo00:118
+    2000 2000-05-21 CO Korhogo 0-0 Satellite FC () rsssf:ivo00:203
+    2000  Satellite FC 3-3 Africa Sports () rsssf:ivo00:130
+    2000  Satellite FC 1-0 Stade d'Abidjan () rsssf:ivo00:263
+    2000 2000-05-21 Stella Club d'Adjamé 3-2 SOA () rsssf:ivo00:205
+    2000  Toumodi FC 0-0 USC Bassam () rsssf:ivo00:126
+    2001 2001-08-02 ASEC Mimosas 3-1 Stade d'Abidjan () rsssf:ivo01:151
+    2001 2001-09-16 Stade d'Abidjan 1-3 Africa Sports () rsssf:ivo01:186
+    2011 2011-10-01 AFAD Djékanou 1-0 AS Denguélé () soccerway:2FXXY6Kb
+    2011 2011-06-27 AFAD Djékanou 1-1 AS Indenié () soccerway:0E5Wt1Hq
+    2011 2011-10-08 AFAD Djékanou 2-0 ASC Ouragahio () soccerway:Or1Fop44
+    2011 2011-11-03 AFAD Djékanou 1-3 ASEC Mimosas () soccerway:6s321m0J
+    2011 2011-09-04 AFAD Djékanou 0-1 Africa Sports () soccerway:2gdcMTzg
+    2011 2011-11-20 AFAD Djékanou 2-1 Africa Sports () soccerway:6uYZSgAb
+    2011 2011-10-20 AFAD Djékanou 0-1 SOA () soccerway:CnlvB0XF
+    2011 2011-06-11 AFAD Djékanou 1-1 Stella Club d'Adjamé () soccerway:EeWR01iI
+    2011 2011-11-16 AFAD Djékanou 1-1 Stella Club d'Adjamé () soccerway:YcS0GGQh
+    2011 2011-10-16 AFAD Djékanou 1-2 Séwé Sport () soccerway:QVPdbNmA
+    2011 2011-07-03 AS Denguélé 0-1 AFAD Djékanou () soccerway:lznR2rv3
+    2011 2011-07-15 AS Denguélé 0-1 AS Indenié () soccerway:nod6gv1k
+    2011 2011-09-24 AS Denguélé 3-1 ASC Ouragahio () soccerway:WYmEIozI
+    2011 2011-08-13 AS Denguélé 0-0 Africa Sports () soccerway:UTDd4eF7
+    2011 2011-06-11 AS Denguélé 0-0 Jeunesse Club d'Abidjan () soccerway:WCvB4qhg
+    2011 2011-09-25 AS Indenié 0-0 AFAD Djékanou () soccerway:jy4FGP4U
+    2011 2011-10-08 AS Indenié 1-0 AS Denguélé () soccerway:0AFKP2so
+    2011 2011-07-03 AS Indenié 1-0 ASC Ouragahio () soccerway:2DKZb0wS
+    2011 2011-06-11 AS Indenié 0-1 Africa Sports () soccerway:ITxJ2NM5
+    2011 2011-08-14 AS Indenié 0-0 Jeunesse Club d'Abidjan () soccerway:WhfiQxxR
+    2011 2011-09-04 AS Indenié 0-2 Stella Club d'Adjamé () soccerway:fThkOk6t
+    2011 2011-07-15 ASC Ouragahio 1-3 AFAD Djékanou () soccerway:8js1FLN8
+    2011 2011-06-25 ASC Ouragahio 2-3 AS Denguélé () soccerway:UVE0nNgM
+    2011 2011-10-01 ASC Ouragahio 1-2 AS Indenié () soccerway:4vUlVOJN
+    2011 2011-09-03 ASC Ouragahio 1-1 Jeunesse Club d'Abidjan () soccerway:bLk6K755
+    2011 2011-08-17 ASC Ouragahio 1-1 Stella Club d'Adjamé () soccerway:zR0rSb7E
+    2011 2011-11-23 ASEC Mimosas 1-2 AFAD Djékanou () soccerway:SfMrRXvB
+    2011 2011-10-19 ASEC Mimosas 1-2 Africa Sports () soccerway:WSS4d1IM
+    2011 2011-08-21 ASEC Mimosas 4-1 FC Adzopé () soccerway:Gp4m7rDb
+    2011 2011-08-17 ASEC Mimosas 3-1 Issia Wazi () soccerway:OdSMjNSH
+    2011 2011-11-17 ASEC Mimosas 1-1 SOA () soccerway:xjPHCYPH
+    2011 2011-06-22 ASEC Mimosas 3-2 Stade d'Abidjan () soccerway:8274xX77
+    2011 2011-11-06 ASEC Mimosas 2-1 Stella Club d'Adjamé () soccerway:buEI3wsm
+    2011 2011-09-22 ASEC Mimosas 1-0 Séwé Sport () soccerway:OWrWHaRG
+    2011 2011-10-30 ASEC Mimosas 0-0 Séwé Sport () soccerway:Uy8w7iWs
+    2011 2011-09-25 ASEC Mimosas 2-1 USC Bassam () soccerway:QyJmWknR
+    2011 2011-06-19 Africa Sports 0-2 AFAD Djékanou () soccerway:2JNqj5fc
+    2011 2011-10-29 Africa Sports 0-0 AFAD Djékanou () soccerway:b3KLlAGD
+    2011 2011-08-27 Africa Sports 1-0 AS Indenié () soccerway:OjZVIfU0
+    2011 2011-07-23 Africa Sports 1-1 ASC Ouragahio () soccerway:0lMu8wGr
+    2011 2011-11-13 Africa Sports 3-2 ASEC Mimosas () soccerway:CrvhIxdt
+    2011 2011-09-24 Africa Sports 0-0 Jeunesse Club d'Abidjan () soccerway:t0qPzTkn
+    2011 2011-11-05 Africa Sports 1-1 SOA () soccerway:l6Sn9aJP
+    2011 2011-10-08 Africa Sports 0-2 Stella Club d'Adjamé () soccerway:GIc7m6Zi
+    2011 2011-11-23 Africa Sports 1-0 Stella Club d'Adjamé () soccerway:ShsP63gd
+    2011 2011-10-23 Africa Sports 4-0 Séwé Sport () soccerway:OQ7qkJAd
+    2011 2011-10-07 FC Adzopé 1-2 ASEC Mimosas () soccerway:WxO1w7gf
+    2011 2011-09-24 FC Adzopé 0-0 Issia Wazi () soccerway:pMaKQT9l
+    2011 2011-09-07 FC Adzopé 0-1 SOA () soccerway:4lPoCUfe
+    2011 2011-08-17 FC Adzopé 0-1 Stade d'Abidjan () soccerway:lESAAHJj
+    2011 2011-06-12 FC Adzopé 1-1 Séwé Sport () soccerway:z9aj0z0E
+    2011 2011-07-05 FC Adzopé 0-1 USC Bassam () soccerway:fVFv94rn
+    2011 2011-10-02 Issia Wazi 5-4 ASEC Mimosas () soccerway:CYjyNo9D
+    2011 2011-06-25 Issia Wazi 0-0 FC Adzopé () soccerway:fHz6f5Th
+    2011 2011-06-11 Issia Wazi 0-4 SOA () soccerway:StHOsSqm
+    2011 2011-09-03 Issia Wazi 0-3 Séwé Sport () soccerway:xGxgA8P7
+    2011 2011-10-08 Issia Wazi 0-0 USC Bassam () soccerway:b5sBZOhJ
+    2011 2011-07-31 Jeunesse Club d'Abidjan 1-2 AFAD Djékanou () soccerway:8EPm6Hpe
+    2011 2011-08-27 Jeunesse Club d'Abidjan 0-0 AS Denguélé () soccerway:SOuNKGal
+    2011 2011-06-05 Jeunesse Club d'Abidjan 0-1 AS Indenié () soccerway:Acj265Nt
+    2011 2011-06-20 Jeunesse Club d'Abidjan 0-0 ASC Ouragahio () soccerway:8GQilqP9
+    2011 2011-06-25 Jeunesse Club d'Abidjan 0-2 Africa Sports () soccerway:dtauuund
+    2011 2011-10-02 Jeunesse Club d'Abidjan 0-1 Stella Club d'Adjamé () soccerway:AuytXpkB
+    2011 2011-11-12 SOA 2-2 AFAD Djékanou () soccerway:SK5ZaetC
+    2011 2011-09-02 SOA 1-3 ASEC Mimosas () soccerway:G8nzbvzo
+    2011 2011-10-26 SOA 0-0 ASEC Mimosas () soccerway:UNS4hhHl
+    2011 2011-10-15 SOA 2-2 Africa Sports () soccerway:xAq2xtRj
+    2011 2011-06-19 SOA 4-2 FC Adzopé () soccerway:0fFWu6Ea
+    2011 2011-08-27 SOA 3-3 Issia Wazi () soccerway:rZzwEjQr
+    2011 2011-07-03 SOA 3-1 Stade d'Abidjan () soccerway:KOLVl1cU
+    2011 2011-10-29 SOA 0-1 Stella Club d'Adjamé () soccerway:Q9C7CD8K
+    2011 2011-07-16 SOA 1-1 Séwé Sport () soccerway:OA7e5MsB
+    2011 2011-11-23 SOA 0-1 Séwé Sport () soccerway:YglG8POq
+    2011 2011-09-29 Stade d'Abidjan 1-1 ASEC Mimosas () soccerway:t8FdYKBc
+    2011 2011-07-31 Stade d'Abidjan 1-2 Issia Wazi () soccerway:2HfNJLd4
+    2011 2011-10-02 Stade d'Abidjan 3-0 SOA () soccerway:vuqNpk1K
+    2011 2011-06-26 Stade d'Abidjan 0-1 Séwé Sport () soccerway:jqUEhqb5
+    2011 2011-06-20 Stade d'Abidjan 0-1 USC Bassam () soccerway:4nCmxODO
+    2011 2011-08-28 Stella Club d'Adjamé 1-0 AFAD Djékanou () soccerway:GbiwHYbD
+    2011 2011-10-23 Stella Club d'Adjamé 1-2 AFAD Djékanou () soccerway:vZkWCM23
+    2011 2011-07-24 Stella Club d'Adjamé 2-0 AS Denguélé () soccerway:t4u9DahL
+    2011 2011-06-19 Stella Club d'Adjamé 2-1 AS Indenié () soccerway:prgargyi
+    2011 2011-06-05 Stella Club d'Adjamé 2-2 ASC Ouragahio () soccerway:KYAhn2xP
+    2011 2011-10-16 Stella Club d'Adjamé 2-0 ASEC Mimosas () soccerway:U3Wm0qJc
+    2011 2011-11-02 Stella Club d'Adjamé 0-0 Africa Sports () soccerway:bHaf39V6
+    2011 2011-07-16 Stella Club d'Adjamé 1-0 Africa Sports () soccerway:fBaEiIV1
+    2011 2011-07-03 Stella Club d'Adjamé 1-0 Jeunesse Club d'Abidjan () soccerway:fmHR0M8F
+    2011 2011-11-20 Stella Club d'Adjamé 2-1 SOA () soccerway:bFURUFun
+    2011 2011-11-12 Stella Club d'Adjamé 0-1 Séwé Sport () soccerway:OnarbZAO
+    2011 2011-11-06 Séwé Sport 2-4 AFAD Djékanou () soccerway:f77R1HBa
+    2011 2011-11-20 Séwé Sport 1-1 ASEC Mimosas () soccerway:A3NPACfU
+    2011 2011-06-05 Séwé Sport 0-2 ASEC Mimosas () soccerway:AicPoyoL
+    2011 2011-11-16 Séwé Sport 0-2 Africa Sports () soccerway:tOV8Efe5
+    2011 2011-08-27 Séwé Sport 2-1 FC Adzopé () soccerway:xz95WbtA
+    2011 2011-06-19 Séwé Sport 2-0 Issia Wazi () soccerway:dM8uvpqC
+    2011 2011-11-02 Séwé Sport 0-1 SOA () soccerway:2k6o5V0f
+    2011 2011-10-08 Séwé Sport 1-1 SOA () soccerway:juv3yoO6
+    2011 2011-09-25 Séwé Sport 1-1 Stade d'Abidjan () soccerway:jJ2SO7v1
+    2011 2011-10-20 Séwé Sport 3-0 Stella Club d'Adjamé () soccerway:G04yiutp
+    2011 2011-07-23 Séwé Sport 0-0 USC Bassam () soccerway:fiiFLsSi
+    2011 2011-06-26 USC Bassam 2-0 ASEC Mimosas () soccerway:80xbdRbt
+    2011 2011-10-01 USC Bassam 0-0 FC Adzopé () soccerway:bPPguTOs
+    2011 2011-07-16 USC Bassam 3-1 Issia Wazi () soccerway:Kx1430CN
+    2011 2011-08-13 USC Bassam 0-1 SOA () soccerway:WdnvGwdT
+    2011 2011-09-03 USC Bassam 0-0 Stade d'Abidjan () soccerway:hOKuYBHE
+    2012 2012-05-03 AFAD Djékanou 1-0 AS Denguélé () soccerway:WUk95bZ9
+    2012 2012-07-22 AFAD Djékanou 1-0 ASEC Mimosas () soccerway:8Ympsw9r
+    2012 2012-04-11 AFAD Djékanou 0-0 ASEC Mimosas () soccerway:fVLRhLk4
+    2012 2012-03-29 AFAD Djékanou 4-0 ES Bingerville () soccerway:Ya7ZN0jU
+    2012 2012-09-01 AFAD Djékanou 4-1 Jeunesse Club d'Abidjan () soccerway:rRxJKqc4
+    2012 2012-04-16 AFAD Djékanou 2-1 Jeunesse Club d'Abidjan () soccerway:refFqHCj
+    2012 2012-05-16 AFAD Djékanou 3-1 SOA () soccerway:42pYeo2D
+    2012 2012-08-16 AFAD Djékanou 2-0 Stella Club d'Adjamé () soccerway:K6Eh8F7s
+    2012 2012-08-19 AFAD Djékanou 0-1 Séwé Sport () soccerway:ln694X66
+    2012 2012-07-28 AFAD Djékanou 2-0 USC Bassam () soccerway:xEu1we87
+    2012 2012-05-27 AS Denguélé 0-1 ASC Ouragahio () soccerway:4GP6ApH6
+    2012 2012-03-18 AS Denguélé 0-0 ASEC Mimosas () soccerway:8hM9T4Mh
+    2012 2012-04-15 AS Denguélé 0-1 ES Bingerville () soccerway:bNIrkwkT
+    2012 2012-05-06 AS Denguélé 1-1 Jeunesse Club d'Abidjan () soccerway:UPXedfdd
+    2012 2012-04-10 AS Denguélé 3-2 SOA () soccerway:MHNJfsLi
+    2012 2012-05-20 AS Indenié 1-0 Africa Sports () soccerway:h6PuQAb3
+    2012 2012-05-06 AS Indenié 1-1 EF Yéo Martial () soccerway:v3a6BBqA
+    2012 2012-03-18 AS Indenié 0-0 Issia Wazi () soccerway:jLPWX4el
+    2012 2012-07-09 AS Indenié - SOA (awd) soccerway:dU2hZrCc
+    2012 2012-04-11 AS Indenié 0-1 Stella Club d'Adjamé () soccerway:xbPlcLOa
+    2012 2012-05-27 AS Indenié 0-0 Séwé Sport () soccerway:vwGFxlr9
+    2012 2012-06-20 AS Indenié 3-4 USC Bassam () soccerway:06qckRRE
+    2012 2012-05-06 ASC Ouragahio 2-4 AFAD Djékanou () soccerway:ALArKcl3
+    2012 2012-03-31 ASC Ouragahio 0-3 AS Denguélé () soccerway:Gv1hvMzB
+    2012 2012-07-23 ASC Ouragahio 2-2 AS Indenié () soccerway:Gf1tOI3d
+    2012 2012-05-31 ASC Ouragahio 0-0 ASEC Mimosas () soccerway:O6HbC6nf
+    2012 2012-06-10 ASC Ouragahio 1-0 ES Bingerville () soccerway:WjqlNN0C
+    2012 2012-04-15 ASC Ouragahio 1-1 SOA () soccerway:z3d07K4c
+    2012 2012-08-22 ASEC Mimosas 1-0 AFAD Djékanou () soccerway:Uu4x86Db
+    2012 2012-06-09 ASEC Mimosas 1-0 AFAD Djékanou () soccerway:pzotPqWa
+    2012 2012-05-24 ASEC Mimosas 2-0 AS Denguélé () soccerway:CnWOaT2l
+    2012 2012-03-28 ASEC Mimosas 3-1 ASC Ouragahio () soccerway:8Ecptr6b
+    2012 2012-04-01 ASEC Mimosas 0-1 Jeunesse Club d'Abidjan () soccerway:8xtXWwTp
+    2012 2012-07-14 ASEC Mimosas 1-0 Jeunesse Club d'Abidjan () soccerway:hbatli5S
+    2012 2012-05-02 ASEC Mimosas 0-2 SOA () soccerway:OSUmbGRq
+    2012 2012-08-09 ASEC Mimosas 0-0 Stella Club d'Adjamé () soccerway:xSKZifN0
+    2012 2012-08-26 ASEC Mimosas 1-1 Séwé Sport () soccerway:f5dOb2zo
+    2012 2012-08-15 ASEC Mimosas 1-1 USC Bassam () soccerway:AuJsjYiD
+    2012 2012-04-18 Africa Sports 1-1 AS Indenié () soccerway:K0HmUMfD
+    2012 2012-04-12 Africa Sports 1-1 EF Yéo Martial () soccerway:Grytasfm
+    2012 2012-04-15 Africa Sports 1-0 Issia Wazi () soccerway:QXz5gwOO
+    2012 2012-05-13 Africa Sports 1-1 Séwé Sport () soccerway:QaXg276d
+    2012 2012-04-29 Africa Sports 0-1 USC Bassam () soccerway:xC4NBKwg
+    2012 2012-06-10 EF Yéo Martial 0-3 Africa Sports () soccerway:xYc2Tq5e
+    2012 2012-03-31 EF Yéo Martial 2-0 Issia Wazi () soccerway:6HuVt0vJ
+    2012 2012-03-24 EF Yéo Martial 1-0 Stella Club d'Adjamé () soccerway:UBp6n4As
+    2012 2012-04-27 EF Yéo Martial 1-0 Séwé Sport () soccerway:6idv8xwI
+    2012 2012-05-14 EF Yéo Martial 3-1 USC Bassam () soccerway:zVhF9kEM
+    2012 2012-05-19 ES Bingerville 1-2 AFAD Djékanou () soccerway:W8xKJlfK
+    2012 2012-06-16 ES Bingerville 1-0 AS Denguélé () soccerway:SIxcL1VO
+    2012 2012-04-12 ES Bingerville 3-0 ASC Ouragahio () soccerway:jcFziaKG
+    2012 2012-05-06 ES Bingerville 0-0 ASEC Mimosas () soccerway:IoEjIyJF
+    2012 2012-05-28 ES Bingerville 2-1 SOA () soccerway:xUNE8OoJ
+    2012 2012-05-24 Issia Wazi 1-0 AS Indenié () soccerway:4pqo4Typ
+    2012 2012-07-16 Issia Wazi 1-1 AS Indenié () soccerway:hdd1XMtA
+    2012 2012-07-09 Issia Wazi 3-0 ASC Ouragahio () soccerway:UNA6BuKj
+    2012 2012-06-17 Issia Wazi 0-1 Africa Sports () soccerway:MLX5m5dR
+    2012 2012-05-27 Issia Wazi 2-1 EF Yéo Martial () soccerway:n3JNzSCL
+    2012 2012-04-29 Issia Wazi 1-1 Stella Club d'Adjamé () soccerway:px8V9b85
+    2012 2012-03-24 Issia Wazi 0-1 Séwé Sport () soccerway:pv9ZiQnK
+    2012 2012-08-08 Jeunesse Club d'Abidjan 0-0 AFAD Djékanou () soccerway:AHzeaxVQ
+    2012 2012-06-16 Jeunesse Club d'Abidjan 0-0 AFAD Djékanou () soccerway:rVC6u5Gt
+    2012 2012-04-29 Jeunesse Club d'Abidjan 1-0 ASC Ouragahio () soccerway:4rlH3x4M
+    2012 2012-05-27 Jeunesse Club d'Abidjan 0-1 ASEC Mimosas () soccerway:hx61WRwQ
+    2012 2012-08-18 Jeunesse Club d'Abidjan 1-3 ASEC Mimosas () soccerway:tM216gxf
+    2012 2012-05-13 Jeunesse Club d'Abidjan 0-0 ES Bingerville () soccerway:p0UWc7X0
+    2012 2012-03-24 Jeunesse Club d'Abidjan 1-1 SOA () soccerway:lCsqr4yn
+    2012 2012-08-26 Jeunesse Club d'Abidjan 1-0 Stella Club d'Adjamé () soccerway:ADvBM5Si
+    2012 2012-07-08 Jeunesse Club d'Abidjan 2-0 Séwé Sport () soccerway:Qo8PiZ53
+    2012 2012-07-21 Jeunesse Club d'Abidjan 0-0 USC Bassam () soccerway:2X85lLG8
+    2012 2012-03-18 SOA 0-0 AFAD Djékanou () soccerway:xYDQPMLH
+    2012 2012-06-09 SOA 0-1 AS Denguélé () soccerway:OKdXQ51m
+    2012 2012-07-16 SOA 3-0 ASC Ouragahio () soccerway:Q9f9V0BM
+    2012 2012-06-16 SOA 2-3 ASC Ouragahio () soccerway:vc6Fwqog
+    2012 2012-04-01 SOA 1-0 ES Bingerville () soccerway:xfk1x05N
+    2012 2012-07-23 SOA 5-0 Issia Wazi () soccerway:8UcYPvZq
+    2012 2012-05-19 SOA 2-4 Jeunesse Club d'Abidjan () soccerway:GtEjESHs
+    2012 2012-07-08 Stella Club d'Adjamé 2-3 AFAD Djékanou () soccerway:Kp1YkDzG
+    2012 2012-06-10 Stella Club d'Adjamé 0-0 AS Indenié () soccerway:YaiBRNZ7
+    2012 2012-09-01 Stella Club d'Adjamé 1-3 ASEC Mimosas () soccerway:pjZZG1dT
+    2012 2012-05-05 Stella Club d'Adjamé 0-0 Africa Sports () soccerway:6k1bDXEc
+    2012 2012-05-19 Stella Club d'Adjamé 1-1 EF Yéo Martial () soccerway:jHZKG6Lk
+    2012 2012-07-28 Stella Club d'Adjamé 1-0 Jeunesse Club d'Abidjan () soccerway:tnnhuHwe
+    2012 2012-07-22 Stella Club d'Adjamé 0-2 Séwé Sport () soccerway:ll7DnaoL
+    2012 2012-04-14 Stella Club d'Adjamé 0-2 Séwé Sport () soccerway:tpBEDt9t
+    2012 2012-08-19 Stella Club d'Adjamé 2-2 USC Bassam () soccerway:roaI2ByJ
+    2012 2012-03-31 Stella Club d'Adjamé 1-1 USC Bassam () soccerway:xxlEpruf
+    2012 2012-07-19 Séwé Sport 4-3 AFAD Djékanou () soccerway:K8qLt9c2
+    2012 2012-03-31 Séwé Sport 1-0 AS Indenié () soccerway:Y3sNrM96
+    2012 2012-07-29 Séwé Sport 2-0 ASEC Mimosas () soccerway:l2nn1b0E
+    2012 2012-03-18 Séwé Sport 1-1 Africa Sports () soccerway:OYNvWrQ0
+    2012 2012-05-20 Séwé Sport 2-1 Issia Wazi () soccerway:MoHdMScS
+    2012 2012-08-15 Séwé Sport 2-1 Jeunesse Club d'Abidjan () soccerway:lONMDypK
+    2012 2012-06-17 Séwé Sport 0-2 Stella Club d'Adjamé () soccerway:WfJyrqKl
+    2012 2012-08-23 Séwé Sport 2-2 Stella Club d'Adjamé () soccerway:x67p6prB
+    2012 2012-06-10 Séwé Sport 2-1 USC Bassam () soccerway:4KafV5zq
+    2012 2012-09-01 Séwé Sport 1-1 USC Bassam () soccerway:vgWRINRG
+    2012 2012-08-25 USC Bassam 2-1 AFAD Djékanou () soccerway:bLeg4OCN
+    2012 2012-04-14 USC Bassam 0-1 AS Indenié () soccerway:pOSdeagC
+    2012 2012-07-07 USC Bassam 1-1 ASEC Mimosas () soccerway:buGwUVDd
+    2012 2012-05-05 USC Bassam 2-1 Issia Wazi () soccerway:jsJBkUMj
+    2012 2012-08-22 USC Bassam 2-0 Jeunesse Club d'Abidjan () soccerway:YDAT9Srn
+    2012 2012-07-15 USC Bassam 1-1 Stella Club d'Adjamé () soccerway:CrtDrVSk
+    2012 2012-05-28 USC Bassam 1-1 Stella Club d'Adjamé () soccerway:bswTEpj2
+    2012 2012-04-11 USC Bassam 0-0 Séwé Sport () soccerway:p0pA43WP
+    2012 2012-08-09 USC Bassam 0-0 Séwé Sport () soccerway:t0RQgGhl
+    2024/25 2025-02-16 Inova SCA 0-0 SOL FC () rsssf:ivo2025:296
+  -- data_sumiu_entre (354)
+    1997 AS Indenié x Sabé Sports r10->10 rsssf:ivo97:170: '1997-05-17' -> '' | obs 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 AS Indenié x Stade d'Abidjan r8->8 rsssf:ivo97:146: '1997-04-26' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 26/04/1997 e 27/04/1997 (a página dá só o inter'
+    1997 AS Oumé x ASC Bouaké r6->6 rsssf:ivo97:108: '1997-04-12' -> '' | obs 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 AS Oumé x SOA r8->8 rsssf:ivo97:140: '1997-04-26' -> '' | obs 'data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 ASC Bouaké x Issia Wazi r9->9 rsssf:ivo97:154: '1997-05-10' -> '' | obs 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 ASC Bouaké x Réveil Club de Daloa r10->10 rsssf:ivo97:166: '1997-05-17' -> '' | obs 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 ASEC Mimosas x ASC Bouaké r8->8 rsssf:ivo97:142: '1997-04-26' -> '' | obs 'vitória do ASEC Mimosas sem placar conhecido (a página diz só quem venceu); +2 GD; data entre 26/04/1997 e 27/04/1997 (a'
+    1997 Africa Sports x FC Man r8->8 rsssf:ivo97:145: '1997-04-26' -> '' | obs 'data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 Africa Sports x Stade d'Abidjan r6->6 rsssf:ivo97:114: '1997-04-12' -> '' | obs "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); +1 GD?; data entre 12/04/1997 e 13/04/199"
+    1997 FC Man x AS Indenié r6->6 rsssf:ivo97:112: '1997-04-12' -> '' | obs 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 FC Man x Sabé Sports r9->9 rsssf:ivo97:158: '1997-05-10' -> '' | obs 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Issia Wazi x SOA r10->10 rsssf:ivo97:164: '1997-05-17' -> '' | obs 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Lazer x Africa Sports r10->10 rsssf:ivo97:171: '1997-05-17' -> '' | obs 'decidido fora de campo; awarded 0-2; data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Lazer x Stade d'Abidjan r9->9 rsssf:ivo97:160: '1997-05-10' -> '' | obs 'decidido fora de campo; awarded 0-2; data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Réveil Club de Daloa x ASEC Mimosas r9->9 rsssf:ivo97:152: '1997-05-10' -> '' | obs 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Réveil Club de Daloa x Séwé Sport r6->6 rsssf:ivo97:109: '1997-04-12' -> '' | obs 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x AS Oumé r9->9 rsssf:ivo97:153: '1997-05-10' -> '' | obs 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x ASEC Mimosas r10->10 rsssf:ivo97:165: '1997-05-17' -> '' | obs 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x Issia Wazi r6->6 rsssf:ivo97:107: '1997-04-12' -> '' | obs 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x Réveil Club de Daloa r8->8 rsssf:ivo97:141: '1997-04-26' -> '' | obs 'data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 SOA x ASEC Mimosas r6->6 rsssf:ivo97:106: '1997-04-12' -> '' | obs 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 SOA x Séwé Sport r9->9 rsssf:ivo97:155: '1997-05-10' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 10/05/1997 e 11/05/1997 (a página dá só o inter'
+    1997 Sabé Sports x Stella Club d'Adjamé r6->6 rsssf:ivo97:113: '1997-04-12' -> '' | obs 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 Stella Club d'Adjamé x AS Indenié r9->9 rsssf:ivo97:159: '1997-05-10' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 10/05/1997 e 11/05/1997 (a página dá só o inter'
+    1997 Stella Club d'Adjamé x FC Man r10->10 rsssf:ivo97:169: '1997-05-17' -> '' | obs 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Stella Club d'Adjamé x Lazer r8->8 rsssf:ivo97:148: '1997-04-26' -> '' | obs 'decidido fora de campo; awarded 2-0; data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 Séwé Sport x AS Oumé r10->10 rsssf:ivo97:167: '1997-05-17' -> '' | obs 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Séwé Sport x Issia Wazi r8->8 rsssf:ivo97:143: '1997-04-26' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 26/04/1997 e 27/04/1997 (a página dá só o inter'
+    1998 AS Indenié x CO Korhogo r7->7 rsssf:ivo98:120: '1998-03-21' -> '' | obs 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x RFC Daoukro r10->10 rsssf:ivo98:158: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x SC Gagnoa r13->13 rsssf:ivo98:194: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x SOA r12->12 rsssf:ivo98:180: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x Stade d'Abidjan r2->2 rsssf:ivo98:60: '1998-01-10' -> '' | obs 'decidido fora de campo; awarded 1-0 to Stade and 0-5 against ASI for ineligible player; originally 2-1; data entre 10/01'
+    1998 ASEC Mimosas x Africa Sports r8->8 rsssf:ivo98:291: '1998-10-17' -> '' | obs '; data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x CO Korhogo r10->10 rsssf:ivo98:155: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x FC Man r2->2 rsssf:ivo98:62: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x SOA r13->13 rsssf:ivo98:191: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x Sabé Sports r5->5 rsssf:ivo98:276: '1998-08-15' -> '' | obs '; data entre 15/08/1998 e 16/08/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x Stade d'Abidjan r12->12 rsssf:ivo98:179: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x SOA r5->5 rsssf:ivo98:277: '1998-08-15' -> '' | obs '; data entre 15/08/1998 e 16/08/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x Sabé Sports r12->12 rsssf:ivo98:174: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x Stella Club d'Adjamé r10->10 rsssf:ivo98:150: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x Séwé Sport r13->13 rsssf:ivo98:186: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x USC Bassam r2->2 rsssf:ivo98:54: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x Africa Sports r14->14 rsssf:ivo98:199: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x Rio Sports d'Anyama r12->12 rsssf:ivo98:177: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x Stella Club d'Adjamé r9->9 rsssf:ivo98:138: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x USC Bassam r6->6 rsssf:ivo98:103: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x AS Indenié r14->14 rsssf:ivo98:207: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x FC Man r12->12 rsssf:ivo98:182: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x RFC Daoukro r9->9 rsssf:ivo98:143: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x Stade d'Abidjan r6->6 rsssf:ivo98:109: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 FC Man x AS Indenié r11->11 rsssf:ivo98:169: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 FC Man x ASEC Mimosas r9->9 rsssf:ivo98:146: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 FC Man x RFC Daoukro r6->6 rsssf:ivo98:108: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 FC Man x Stade d'Abidjan r14->14 rsssf:ivo98:204: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Alliance Bouaké r10->10 rsssf:ivo98:152: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Rio Sports d'Anyama r2->2 rsssf:ivo98:56: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Sabé Sports r6->6 rsssf:ivo98:104: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Séwé Sport r7->7 rsssf:ivo98:116: '1998-03-21' -> '' | obs 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 RFC Daoukro x ASEC Mimosas r11->11 rsssf:ivo98:167: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 RFC Daoukro x CO Korhogo r2->2 rsssf:ivo98:59: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 RFC Daoukro x FC Man r13->13 rsssf:ivo98:193: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x Africa Sports r11->11 rsssf:ivo98:162: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x Issia Wazi r9->9 rsssf:ivo98:139: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x Stella Club d'Adjamé r6->6 rsssf:ivo98:105: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x USC Bassam r14->14 rsssf:ivo98:198: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x AS Indenié r6->6 rsssf:ivo98:110: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x ASEC Mimosas r14->14 rsssf:ivo98:206: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x FC Man r10->10 rsssf:ivo98:157: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x RFC Daoukro r12->12 rsssf:ivo98:181: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x SOA r9->9 rsssf:ivo98:145: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 SOA x ASEC Mimosas r6->6 rsssf:ivo98:107: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 SOA x CO Korhogo r11->11 rsssf:ivo98:168: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 SOA x FC Man r8->8 rsssf:ivo98:292: '1998-10-17' -> '' | obs 'campo neutro; ; data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)'
+    1998 SOA x RFC Daoukro r14->14 rsssf:ivo98:205: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 SOA x SC Gagnoa r2->2 rsssf:ivo98:61: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 SOA x Stade d'Abidjan r10->10 rsssf:ivo98:156: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x Alliance Bouaké r11->11 rsssf:ivo98:165: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x Issia Wazi r13->13 rsssf:ivo98:187: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x Stella Club d'Adjamé r14->14 rsssf:ivo98:201: '1998-05-16' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 16/05/1998 e 17/05/1998 (a página dá só o inter'
+    1998 Sabé Sports x Séwé Sport r2->2 rsssf:ivo98:57: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x USC Bassam r10->10 rsssf:ivo98:151: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x AS Indenié r9->9 rsssf:ivo98:144: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x CO Korhogo r13->13 rsssf:ivo98:192: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x FC Man r7->7 rsssf:ivo98:119: '1998-03-21' -> '' | obs 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x SC Gagnoa r11->11 rsssf:ivo98:170: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Alliance Bouaké r2->2 rsssf:ivo98:55: '1998-01-10' -> '' | obs 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Issia Wazi r11->11 rsssf:ivo98:163: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Rio Sports d'Anyama r13->13 rsssf:ivo98:189: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Sabé Sports r7->7 rsssf:ivo98:114: '1998-03-21' -> '' | obs 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Africa Sports r6->6 rsssf:ivo98:102: '1998-03-14' -> '' | obs 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Issia Wazi r14->14 rsssf:ivo98:200: '1998-05-16' -> '' | obs 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Rio Sports d'Anyama r10->10 rsssf:ivo98:153: '1998-04-11' -> '' | obs 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Sabé Sports r9->9 rsssf:ivo98:140: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Stella Club d'Adjamé r12->12 rsssf:ivo98:175: '1998-04-29' -> '' | obs 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Africa Sports r9->9 rsssf:ivo98:141: '1998-04-08' -> '' | obs 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Alliance Bouaké r13->13 rsssf:ivo98:188: '1998-05-02' -> '' | obs 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x FC Man r5->5 rsssf:ivo98:278: '1998-08-15' -> '' | obs 'campo neutro; ; data entre 15/08/1998 e 16/08/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Rio Sports d'Anyama r7->7 rsssf:ivo98:115: '1998-03-21' -> '' | obs 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Sabé Sports r8->8 rsssf:ivo98:293: '1998-10-17' -> '' | obs 'campo neutro; ; data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Séwé Sport r11->11 rsssf:ivo98:164: '1998-04-18' -> '' | obs 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1999 AS Indenié x ASEC Mimosas r9->9 rsssf:ivo99:173: '1999-05-25' -> '' | obs 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x Alliance Bouaké r16->16 rsssf:ivo99:272: '1999-07-31' -> '' | obs 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x FC Man r15->15 rsssf:ivo99:260: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x Réveil Club de Daloa r10->10 rsssf:ivo99:189: '1999-05-29' -> '' | obs 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 29/05/1999 e'
+    1999 AS Indenié x Stade d'Abidjan r3->3 rsssf:ivo99:87: '1999-02-13' -> '' | obs "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 3 goals); data entre 13/02/1"
+    1999 AS Indenié x Séwé Sport r8->8 rsssf:ivo99:157: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x ASC Bouaké r14->14 rsssf:ivo99:252: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Africa Sports r10->10 rsssf:ivo99:197: '1999-05-29' -> '' | obs 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x CO Korhogo r15->15 rsssf:ivo99:265: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Rio Sports d'Anyama r16->16 rsssf:ivo99:281: '1999-07-31' -> '' | obs 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x SOA r8->8 rsssf:ivo99:163: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Sabé Sports r9->9 rsssf:ivo99:180: '1999-05-25' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 25/05/1999 e 26/05/1999 (a página dá '
+    1999 AS Oumé x Stella Club d'Adjamé r3->3 rsssf:ivo99:92: '1999-02-13' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 13/02/1999 e 14/02/1999 (a página dá '
+    1999 ASC Bouaké x AS Oumé r5->5 rsssf:ivo99:122: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Africa Sports r6->6 rsssf:ivo99:132: '1999-04-24' -> '' | obs 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Issia Wazi r9->9 rsssf:ivo99:181: '1999-05-25' -> '' | obs 'incorrectly reported as 1-2; data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Rio Sports d'Anyama r12->12 rsssf:ivo99:221: '1999-06-26' -> '' | obs 'vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); inferred (by 5 goals?); data entre 26/06/1999 '
+    1999 ASC Bouaké x Sabé Sports r17->17 rsssf:ivo99:299: '1999-08-14' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 14/08/1999 e 15/08/1999 (a página dá '
+    1999 ASC Bouaké x Satellite FC r10->10 rsssf:ivo99:193: '1999-05-29' -> '' | obs 'also reported 0-1; data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Stella Club d'Adjamé r4->4 rsssf:ivo99:107: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x FC Man r5->5 rsssf:ivo99:112: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x RFC Daoukro r15->15 rsssf:ivo99:257: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x Réveil Club de Daloa r16->16 rsssf:ivo99:275: '1999-07-31' -> '' | obs 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x SC Gagnoa r8->8 rsssf:ivo99:158: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x USC Bassam r3->3 rsssf:ivo99:88: '1999-02-13' -> '' | obs 'inferred; data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x ASC Bouaké r15->15 rsssf:ivo99:263: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x CO Korhogo r9->9 rsssf:ivo99:179: '1999-05-25' -> '' | obs 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Issia Wazi r3->3 rsssf:ivo99:93: '1999-02-13' -> '' | obs 'data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Rio Sports d'Anyama r4->4 rsssf:ivo99:104: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Sabé Sports r7->7 rsssf:ivo99:146: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Satellite FC r17->17 rsssf:ivo99:295: '1999-08-14' -> '' | obs 'data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Stella Club d'Adjamé r5->5 rsssf:ivo99:118: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x AS Indenié r7->7 rsssf:ivo99:143: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x SC Gagnoa r3->3 rsssf:ivo99:85: '1999-02-13' -> '' | obs 'vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 13/02/1999 e 1'
+    1999 Alliance Bouaké x Séwé Sport r5->5 rsssf:ivo99:115: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x USC Bassam r6->6 rsssf:ivo99:129: '1999-04-24' -> '' | obs 'inferred; data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x AS Oumé r6->6 rsssf:ivo99:134: '1999-04-24' -> '' | obs 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 24/04/1999 e'
+    1999 CO Korhogo x Rio Sports d'Anyama r8->8 rsssf:ivo99:164: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x SOA r3->3 rsssf:ivo99:94: '1999-02-13' -> '' | obs 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 13/02/1999 e'
+    1999 CO Korhogo x Sabé Sports r14->14 rsssf:ivo99:251: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x Satellite FC r4->4 rsssf:ivo99:106: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x Stella Club d'Adjamé r10->10 rsssf:ivo99:194: '1999-05-29' -> '' | obs 'abandonado ou suspenso com 1-0; não vale na tabela; abandoned; data entre 29/05/1999 e 30/05/1999 (a página dá só o inte'
+    1999 FC Man x AS Indenié r6->6 rsssf:ivo99:127: '1999-04-24' -> '' | obs 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 24/04/1999 e '
+    1999 FC Man x ASEC Mimosas r14->14 rsssf:ivo99:247: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 FC Man x Alliance Bouaké r8->8 rsssf:ivo99:155: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 FC Man x RFC Daoukro r16->16 rsssf:ivo99:273: '1999-07-31' -> '' | obs 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 FC Man x Stade d'Abidjan r10->10 rsssf:ivo99:191: '1999-05-29' -> '' | obs 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 FC Man x Séwé Sport r3->3 rsssf:ivo99:84: '1999-02-13' -> '' | obs 'inferred; data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 FC Man x USC Bassam r4->4 rsssf:ivo99:102: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x AS Oumé r4->4 rsssf:ivo99:105: '1999-03-06' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 06/03/1999 e 07/03/1999 (a página dá '
+    1999 Issia Wazi x Africa Sports r12->12 rsssf:ivo99:224: '1999-06-26' -> '' | obs 'data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x CO Korhogo r7->7 rsssf:ivo99:149: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Sabé Sports r15->15 rsssf:ivo99:264: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Satellite FC r14->14 rsssf:ivo99:253: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Stella Club d'Adjamé r8->8 rsssf:ivo99:162: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x AS Indenié r4->4 rsssf:ivo99:101: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x ASEC Mimosas r6->6 rsssf:ivo99:126: '1999-04-24' -> '' | obs 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x FC Man r7->7 rsssf:ivo99:142: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x Réveil Club de Daloa r12->12 rsssf:ivo99:217: '1999-06-26' -> '' | obs 'vitória do RFC Daoukro sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 26/06/1999 e'
+    1999 RFC Daoukro x USC Bassam r14->14 rsssf:ivo99:243: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x AS Oumé r7->7 rsssf:ivo99:148: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x ASC Bouaké r3->3 rsssf:ivo99:90: '1999-02-13' -> '' | obs 'data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x CO Korhogo r17->17 rsssf:ivo99:296: '1999-08-14' -> '' | obs 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 14/08/1999 e '
+    1999 Rio Sports d'Anyama x SOA r5->5 rsssf:ivo99:121: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x Satellite FC r15->15 rsssf:ivo99:266: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x ASEC Mimosas r7->7 rsssf:ivo99:140: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x Alliance Bouaké r4->4 rsssf:ivo99:99: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x FC Man r9->9 rsssf:ivo99:174: '1999-05-25' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 25/05/1999 e 26/05/1999 (a página dá '
+    1999 Réveil Club de Daloa x RFC Daoukro r3->3 rsssf:ivo99:86: '1999-02-13' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 13/02/1999 e 14/02/1999 (a página dá só o inter'
+    1999 Réveil Club de Daloa x SC Gagnoa r15->15 rsssf:ivo99:261: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x USC Bassam r17->17 rsssf:ivo99:292: '1999-08-14' -> '' | obs 'vitória do Réveil Club de Daloa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 14/'
+    1999 SC Gagnoa x AS Indenié r5->5 rsssf:ivo99:116: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x ASEC Mimosas r17->17 rsssf:ivo99:289: '1999-08-14' -> '' | obs 'data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x Alliance Bouaké r12->12 rsssf:ivo99:216: '1999-06-26' -> '' | obs 'data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x RFC Daoukro r9->9 rsssf:ivo99:175: '1999-05-25' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 25/05/1999 e 26/05/1999 (a página dá '
+    1999 SC Gagnoa x Réveil Club de Daloa r6->6 rsssf:ivo99:128: '1999-04-24' -> '' | obs 'vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 24/04/1999 e 2'
+    1999 SC Gagnoa x Stade d'Abidjan r4->4 rsssf:ivo99:98: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x Séwé Sport r16->16 rsssf:ivo99:271: '1999-07-31' -> '' | obs 'pontos para o Séwé Sport (decisão fora de campo); placar em campo 0-0; o Gagnoa escalou um jogador irregular e perdeu os'
+    1999 SC Gagnoa x USC Bassam r10->10 rsssf:ivo99:190: '1999-05-29' -> '' | obs 'empate sem placar conhecido (a página diz só que foi empate); data entre 29/05/1999 e 30/05/1999 (a página dá só o inter'
+    1999 SOA x AS Oumé r17->17 rsssf:ivo99:297: '1999-08-14' -> '' | obs 'vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred; data entre 14/08/1999 e 15/08/1999 (a págin'
+    1999 SOA x ASC Bouaké r7->7 rsssf:ivo99:147: '1999-05-08' -> '' | obs 'possibly 3-0; data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 SOA x CO Korhogo r12->12 rsssf:ivo99:225: '1999-06-26' -> '' | obs 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 26/06/1999 e'
+    1999 SOA x Rio Sports d'Anyama r14->14 rsssf:ivo99:250: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 SOA x Sabé Sports r4->4 rsssf:ivo99:108: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 SOA x Satellite FC r9->9 rsssf:ivo99:183: '1999-05-25' -> '' | obs 'vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 25/05/1999 e 26/05/1'
+    1999 SOA x Stella Club d'Adjamé r15->15 rsssf:ivo99:267: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x ASC Bouaké r8->8 rsssf:ivo99:161: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x CO Korhogo r5->5 rsssf:ivo99:120: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x Issia Wazi r6->6 rsssf:ivo99:135: '1999-04-24' -> '' | obs 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 24/04/1999 e'
+    1999 Sabé Sports x Rio Sports d'Anyama r10->10 rsssf:ivo99:195: '1999-05-29' -> '' | obs 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x Satellite FC r3->3 rsssf:ivo99:91: '1999-02-13' -> '' | obs 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 13/02/1999 e'
+    1999 Satellite FC x Africa Sports r8->8 rsssf:ivo99:160: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Issia Wazi r5->5 rsssf:ivo99:119: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Rio Sports d'Anyama r6->6 rsssf:ivo99:136: '1999-04-24' -> '' | obs 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Stella Club d'Adjamé r7->7 rsssf:ivo99:150: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Stade d'Abidjan x AS Indenié r12->12 rsssf:ivo99:218: '1999-06-26' -> '' | obs "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 26/06/19"
+    1999 Stade d'Abidjan x Alliance Bouaké r9->9 rsssf:ivo99:176: '1999-05-25' -> '' | obs 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Stade d'Abidjan x RFC Daoukro r17->17 rsssf:ivo99:290: '1999-08-14' -> '' | obs 'data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 Stade d'Abidjan x Réveil Club de Daloa r5->5 rsssf:ivo99:114: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Stella Club d'Adjamé x AS Oumé r12->12 rsssf:ivo99:223: '1999-06-26' -> '' | obs "vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 26/"
+    1999 Stella Club d'Adjamé x Africa Sports r14->14 rsssf:ivo99:249: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Stella Club d'Adjamé x Issia Wazi r17->17 rsssf:ivo99:298: '1999-08-14' -> '' | obs "vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred; data entre 14/08/1999 e 15"
+    1999 Stella Club d'Adjamé x Rio Sports d'Anyama r9->9 rsssf:ivo99:182: '1999-05-25' -> '' | obs 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Stella Club d'Adjamé x SOA r6->6 rsssf:ivo99:133: '1999-04-24' -> '' | obs 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x AS Indenié r17->17 rsssf:ivo99:293: '1999-08-14' -> '' | obs 'vitória do Séwé Sport sem placar conhecido (a página diz só quem venceu); inferred; data entre 14/08/1999 e 15/08/1999 ('
+    1999 Séwé Sport x ASEC Mimosas r4->4 rsssf:ivo99:100: '1999-03-06' -> '' | obs 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x Alliance Bouaké r14->14 rsssf:ivo99:244: '1999-07-17' -> '' | obs 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x FC Man r12->12 rsssf:ivo99:215: '1999-06-26' -> '' | obs 'data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x RFC Daoukro r10->10 rsssf:ivo99:188: '1999-05-29' -> '' | obs 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x SC Gagnoa r7->7 rsssf:ivo99:141: '1999-05-08' -> '' | obs 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x Stade d'Abidjan r15->15 rsssf:ivo99:258: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x USC Bassam r9->9 rsssf:ivo99:177: '1999-05-25' -> '' | obs 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 USC Bassam x Alliance Bouaké r15->15 rsssf:ivo99:259: '1999-07-28' -> '' | obs 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 USC Bassam x RFC Daoukro r5->5 rsssf:ivo99:113: '1999-03-20' -> '' | obs 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 USC Bassam x Réveil Club de Daloa r8->8 rsssf:ivo99:156: '1999-05-22' -> '' | obs 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    2000 ASC Bouaké x Toumodi FC r9->9 rsssf:ivo00:149: '2000-04-01' -> '' | obs 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 ASC Bouaké x USC Bassam r13->13 rsssf:ivo00:197: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x ASC Bouaké r4->4 rsssf:ivo00:87: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x Africa Sports r4->4 rsssf:ivo00:280: '2000-09-23' -> '' | obs 'data entre 23/09/2000 e 24/09/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x RFC Daoukro r13->13 rsssf:ivo00:198: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x Satellite FC r3->3 rsssf:ivo00:274: '2000-09-20' -> '' | obs 'data entre 20/09/2000 e 21/09/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x Stade d'Abidjan r7->7 rsssf:ivo00:295: '2000-10-18' -> '' | obs 'decidido fora de campo; awarded 5-0 due to forfait; data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x CO Korhogo r7->7 rsssf:ivo00:294: '2000-10-18' -> '' | obs 'data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x SOA r5->5 rsssf:ivo00:97: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x Satellite FC r5->5 rsssf:ivo00:285: '2000-09-27' -> '' | obs 'data entre 27/09/2000 e 29/09/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x Stade d'Abidjan r3->3 rsssf:ivo00:275: '2000-09-20' -> '' | obs 'data entre 20/09/2000 e 21/09/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x Stella Club d'Adjamé r13->13 rsssf:ivo00:191: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x CO Korhogo r13->13 rsssf:ivo00:193: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x FC Man r2->2 rsssf:ivo00:61: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x Satellite FC r5->5 rsssf:ivo00:96: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x Stella Club d'Adjamé r4->4 rsssf:ivo00:84: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x ASEC Mimosas r6->6 rsssf:ivo00:288: '2000-09-30' -> '' | obs 'data entre 30/09/2000 e 04/10/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x Africa Sports r4->4 rsssf:ivo00:82: '2000-02-12' -> '' | obs '0-1?; data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x FC Man r8->8 rsssf:ivo00:132: '2000-03-25' -> '' | obs 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x SOA r9->9 rsssf:ivo00:143: '2000-04-01' -> '' | obs 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x Stade d'Abidjan r5->5 rsssf:ivo00:283: '2000-09-27' -> '' | obs 'data entre 27/09/2000 e 29/09/2000 (a página dá só o intervalo)'
+    2000 FC Man x Alliance Bouaké r9->9 rsssf:ivo00:144: '2000-04-01' -> '' | obs 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 FC Man x SOA r13->13 rsssf:ivo00:192: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 FC Man x Satellite FC r4->4 rsssf:ivo00:83: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x Africa Sports r2->2 rsssf:ivo00:58: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x CO Korhogo r5->5 rsssf:ivo00:95: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x SOA r4->4 rsssf:ivo00:85: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x Satellite FC r13->13 rsssf:ivo00:190: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x Stella Club d'Adjamé r8->8 rsssf:ivo00:131: '2000-03-25' -> '' | obs 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x Sabé Sports r8->8 rsssf:ivo00:137: '2000-03-25' -> '' | obs 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x Séwé Sport r9->9 rsssf:ivo00:147: '2000-04-01' -> '' | obs 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x Toumodi FC r5->5 rsssf:ivo00:101: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x USC Bassam r4->4 rsssf:ivo00:89: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 SOA x CO Korhogo r2->2 rsssf:ivo00:60: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x ASEC Mimosas r5->5 rsssf:ivo00:284: '2000-09-27' -> '' | obs 'data entre 27/09/2000 e 29/09/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x Africa Sports r6->6 rsssf:ivo00:289: '2000-09-30' -> '' | obs 'data entre 30/09/2000 e 04/10/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x CO Korhogo r3->3 rsssf:ivo00:273: '2000-09-20' -> '' | obs 'data entre 20/09/2000 e 21/09/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x Séwé Sport r4->4 rsssf:ivo00:90: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x Toumodi FC r13->13 rsssf:ivo00:195: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x USC Bassam r2->2 rsssf:ivo00:65: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Satellite FC x CO Korhogo r4->4 rsssf:ivo00:278: '2000-09-23' -> '' | obs 'data entre 23/09/2000 e 24/09/2000 (a página dá só o intervalo)'
+    2000 Satellite FC x Sabé Sports r7->7 rsssf:ivo00:293: '2000-10-18' -> '' | obs 'data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)'
+    2000 Satellite FC x Stella Club d'Adjamé r2->2 rsssf:ivo00:59: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x ASEC Mimosas r2->2 rsssf:ivo00:63: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x Sabé Sports r4->4 rsssf:ivo00:279: '2000-09-23' -> '' | obs 'reported 1-2 but final table suggests 2-1; data entre 23/09/2000 e 24/09/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x Satellite FC r6->6 rsssf:ivo00:290: '2000-09-30' -> '' | obs 'data entre 30/09/2000 e 04/10/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x Séwé Sport r13->13 rsssf:ivo00:196: '2000-05-17' -> '' | obs 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Stella Club d'Adjamé x FC Man r5->5 rsssf:ivo00:94: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Stella Club d'Adjamé x Satellite FC r9->9 rsssf:ivo00:142: '2000-04-01' -> '' | obs 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 Séwé Sport x ASC Bouaké r5->5 rsssf:ivo00:100: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Séwé Sport x RFC Daoukro r2->2 rsssf:ivo00:64: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Séwé Sport x USC Bassam r8->8 rsssf:ivo00:136: '2000-03-25' -> '' | obs 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 Toumodi FC x ASC Bouaké r2->2 rsssf:ivo00:66: '2000-02-05' -> '' | obs 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Toumodi FC x Stade d'Abidjan r4->4 rsssf:ivo00:88: '2000-02-12' -> '' | obs 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 USC Bassam x Sabé Sports r9->9 rsssf:ivo00:148: '2000-04-01' -> '' | obs 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 USC Bassam x Stade d'Abidjan r5->5 rsssf:ivo00:99: '2000-02-19' -> '' | obs 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2001 ASEC Mimosas x Africa Sports r9->9 rsssf:ivo01:109: '2001-05-05' -> '' | obs 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Alliance Bouaké r17->17 rsssf:ivo01:176: '2001-09-01' -> '' | obs 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Réveil Club de Daloa r4->4 rsssf:ivo01:61: '2001-03-17' -> '' | obs 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Sabé Sports r2->2 rsssf:ivo01:46: '2001-02-14' -> '' | obs 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Satellite FC r3->3 rsssf:ivo01:50: '2001-02-17' -> '' | obs 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Alliance Bouaké x CO Korhogo r2->2 rsssf:ivo01:45: '2001-02-14' -> '' | obs 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Alliance Bouaké x RFC Daoukro r4->4 rsssf:ivo01:60: '2001-03-17' -> '' | obs 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Alliance Bouaké x Réveil Club de Daloa r9->9 rsssf:ivo01:104: '2001-05-05' -> '' | obs 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 CO Bouaflé x Réveil Club de Daloa r2->2 rsssf:ivo01:43: '2001-02-14' -> '' | obs 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 CO Bouaflé x Satellite FC r17->17 rsssf:ivo01:180: '2001-09-01' -> '' | obs 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 CO Korhogo x CO Bouaflé r3->3 rsssf:ivo01:53: '2001-02-17' -> '' | obs 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 CO Korhogo x Sabé Sports r4->4 rsssf:ivo01:62: '2001-03-17' -> '' | obs 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 FC Man x ASEC Mimosas r4->4 rsssf:ivo01:59: '2001-03-17' -> '' | obs 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 FC Man x Toumodi FC r9->9 rsssf:ivo01:106: '2001-05-05' -> '' | obs 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 RFC Daoukro x FC Man r2->2 rsssf:ivo01:44: '2001-02-14' -> '' | obs 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 RFC Daoukro x Satellite FC r9->9 rsssf:ivo01:107: '2001-05-05' -> '' | obs 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 Réveil Club de Daloa x FC Man r3->3 rsssf:ivo01:51: '2001-02-17' -> '' | obs 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Sabé Sports x CO Bouaflé r9->9 rsssf:ivo01:105: '2001-05-05' -> '' | obs 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 Sabé Sports x RFC Daoukro r3->3 rsssf:ivo01:52: '2001-02-17' -> '' | obs 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Sabé Sports x Réveil Club de Daloa r17->17 rsssf:ivo01:178: '2001-09-01' -> '' | obs 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 Satellite FC x ASEC Mimosas r2->2 rsssf:ivo01:42: '2001-02-14' -> '' | obs 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Satellite FC x Toumodi FC r4->4 rsssf:ivo01:57: '2001-03-17' -> '' | obs 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x ASEC Mimosas r3->3 rsssf:ivo01:49: '2001-02-17' -> '' | obs 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x CO Bouaflé r4->4 rsssf:ivo01:58: '2001-03-17' -> '' | obs 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x CO Korhogo r9->9 rsssf:ivo01:108: '2001-05-05' -> '' | obs 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x FC Man r17->17 rsssf:ivo01:179: '2001-09-01' -> '' | obs 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x Toumodi FC r2->2 rsssf:ivo01:41: '2001-02-14' -> '' | obs 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Toumodi FC x Alliance Bouaké r3->3 rsssf:ivo01:54: '2001-02-17' -> '' | obs 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Toumodi FC x RFC Daoukro r17->17 rsssf:ivo01:177: '2001-09-01' -> '' | obs 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2002 ASC Bouaké x CO Bouaflé r11->11 rsssf:ivo02:197: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 ASC Bouaké x Jeunesse Club d'Abidjan r1->1 rsssf:ivo02:58: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 ASC Bouaké x Satellite FC r12->12 rsssf:ivo02:209: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 ASEC Mimosas x FC Man r1->1 rsssf:ivo02:50: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 ASEC Mimosas x Stade d'Abidjan r12->12 rsssf:ivo02:203: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Africa Sports x CO Korhogo r11->11 rsssf:ivo02:195: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Alliance Bouaké x Stella Club d'Adjamé r1->1 rsssf:ivo02:52: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Alliance Bouaké x Toumodi FC r12->12 rsssf:ivo02:205: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 CO Bouaflé x Réveil Club de Daloa r12->12 rsssf:ivo02:210: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 CO Bouaflé x Sabé Sports r1->1 rsssf:ivo02:55: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 CO Korhogo x Jeunesse Club d'Abidjan r12->12 rsssf:ivo02:207: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 FC Man x Rio Sports d'Anyama r12->12 rsssf:ivo02:202: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Jeunesse Club d'Abidjan x Sabé Sports r11->11 rsssf:ivo02:198: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 RFC Daoukro x Alliance Bouaké r11->11 rsssf:ivo02:191: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Rio Sports d'Anyama x ASEC Mimosas r11->11 rsssf:ivo02:193: '2002-05-11' -> '' | obs 'also reported 0-2; data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Réveil Club de Daloa x Africa Sports r1->1 rsssf:ivo02:56: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Sabé Sports x Africa Sports r12->12 rsssf:ivo02:208: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Satellite FC x CO Korhogo r1->1 rsssf:ivo02:57: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Satellite FC x Réveil Club de Daloa r11->11 rsssf:ivo02:196: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Stade d'Abidjan x FC Man r11->11 rsssf:ivo02:190: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Stade d'Abidjan x Rio Sports d'Anyama r1->1 rsssf:ivo02:51: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Stella Club d'Adjamé x RFC Daoukro r12->12 rsssf:ivo02:204: '2002-05-15' -> '' | obs 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Toumodi FC x RFC Daoukro r1->1 rsssf:ivo02:53: '2002-02-23' -> '' | obs 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Toumodi FC x Stella Club d'Adjamé r11->11 rsssf:ivo02:192: '2002-05-11' -> '' | obs 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2004 AS Denguélé x ASEC Mimosas r2->2 rsssf:ivo04:58: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 AS Denguélé x Stella Club d'Adjamé r11->11 rsssf:ivo04:159: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 ASEC Mimosas x AS Denguélé r15->15 rsssf:ivo04:204: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 ASEC Mimosas x FC Man r12->12 rsssf:ivo04:171: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Africa Sports x Réveil Club de Daloa r15->15 rsssf:ivo04:205: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 CO Bouaflé x Satellite FC r12->12 rsssf:ivo04:166: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 CO Bouaflé x Séwé Sport r15->15 rsssf:ivo04:202: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 CO Korhogo x CO Bouaflé r11->11 rsssf:ivo04:158: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 CO Korhogo x Jeunesse Club d'Abidjan r12->12 rsssf:ivo04:169: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 CO Korhogo x Stade d'Abidjan r15->15 rsssf:ivo04:203: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 ES Bingerville x Stade d'Abidjan r11->11 rsssf:ivo04:161: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 ES Bingerville x Stella Club d'Adjamé r15->15 rsssf:ivo04:200: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 ES Bingerville x Séwé Sport r12->12 rsssf:ivo04:168: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 FC Man x Africa Sports r11->11 rsssf:ivo04:157: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 FC Man x Satellite FC r2->2 rsssf:ivo04:60: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Jeunesse Club d'Abidjan x Réveil Club de Daloa r11->11 rsssf:ivo04:160: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 Jeunesse Club d'Abidjan x Sabé Sports r15->15 rsssf:ivo04:201: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 Réveil Club de Daloa x Africa Sports r2->2 rsssf:ivo04:59: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Sabé Sports x AS Denguélé r12->12 rsssf:ivo04:167: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Sabé Sports x Jeunesse Club d'Abidjan r2->2 rsssf:ivo04:55: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Satellite FC x ASEC Mimosas r11->11 rsssf:ivo04:156: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 Satellite FC x FC Man r15->15 rsssf:ivo04:206: '2004-07-16' -> '' | obs 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 Stade d'Abidjan x Africa Sports r12->12 rsssf:ivo04:165: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Stade d'Abidjan x CO Korhogo r2->2 rsssf:ivo04:57: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Stella Club d'Adjamé x ES Bingerville r2->2 rsssf:ivo04:54: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Stella Club d'Adjamé x Réveil Club de Daloa r12->12 rsssf:ivo04:170: '2004-05-08' -> '' | obs 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Séwé Sport x CO Bouaflé r2->2 rsssf:ivo04:56: '2004-02-28' -> '' | obs 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Séwé Sport x Sabé Sports r11->11 rsssf:ivo04:162: '2004-05-01' -> '' | obs 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+  -- obs (399)
+    1997 AS Indenié x Sabé Sports: '' -> 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 AS Indenié x Stade d'Abidjan: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 AS Indenié x Stella Club d'Adjamé: 'W.O.: vitória do AS Indenié (a tabela conta a vitória sem gols); +2 GD' -> 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); +2 GD'
+    1997 AS Oumé x ASC Bouaké: '' -> 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 AS Oumé x Issia Wazi: 'W.O.: vitória do Issia Wazi (a tabela conta a vitória sem gols); unknown GD' -> 'vitória do Issia Wazi sem placar conhecido (a página diz só quem venceu); unknown GD'
+    1997 AS Oumé x Réveil Club de Daloa: 'W.O.: vitória do AS Oumé (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do AS Oumé sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 AS Oumé x SOA: '' -> 'data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 ASC Bouaké x Issia Wazi: '' -> 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 ASC Bouaké x Réveil Club de Daloa: '' -> 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 ASC Bouaké x Séwé Sport: 'W.O.: vitória do ASC Bouaké (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 ASEC Mimosas x ASC Bouaké: 'W.O.: vitória do ASEC Mimosas (a tabela conta a vitória sem gols); +2 GD' -> 'vitória do ASEC Mimosas sem placar conhecido (a página diz só quem venceu); +2 GD; data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 Africa Sports x FC Man: '' -> 'data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 Africa Sports x Stade d'Abidjan: "W.O.: vitória do Stade d'Abidjan (a tabela conta a vitória sem gols); +1 GD?" -> "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); +1 GD?; data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)"
+    1997 Africa Sports x Stella Club d'Adjamé: 'W.O.: vitória do Africa Sports (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do Africa Sports sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 FC Man x AS Indenié: '' -> 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 FC Man x Sabé Sports: '' -> 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Issia Wazi x AS Oumé: 'W.O.: vitória do Issia Wazi (a tabela conta a vitória sem gols); inferred +2 GD; reported 1-1' -> 'vitória do Issia Wazi sem placar conhecido (a página diz só quem venceu); inferred +2 GD; reported 1-1'
+    1997 Issia Wazi x Réveil Club de Daloa: 'W.O.: vitória do Issia Wazi (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do Issia Wazi sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 Issia Wazi x SOA: '' -> 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Lazer x Africa Sports: 'decidido fora de campo; awarded 0-2' -> 'decidido fora de campo; awarded 0-2; data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Lazer x Stade d'Abidjan: 'decidido fora de campo; awarded 0-2' -> 'decidido fora de campo; awarded 0-2; data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Réveil Club de Daloa x AS Oumé: 'W.O.: vitória do Réveil Club de Daloa (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do Réveil Club de Daloa sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 Réveil Club de Daloa x ASEC Mimosas: '' -> 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Réveil Club de Daloa x Séwé Sport: '' -> 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x AS Oumé: '' -> 'data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x ASEC Mimosas: '' -> 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x Issia Wazi: '' -> 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x Réveil Club de Daloa: '' -> 'data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 SC Gagnoa x Séwé Sport: 'W.O.: vitória do Séwé Sport (a tabela conta a vitória sem gols); +2 GD?' -> 'vitória do Séwé Sport sem placar conhecido (a página diz só quem venceu); +2 GD?'
+    1997 SOA x ASEC Mimosas: '' -> 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 SOA x Séwé Sport: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Sabé Sports x AS Indenié: 'W.O.: vitória do Sabé Sports (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 Sabé Sports x Stade d'Abidjan: 'W.O.: vitória do Sabé Sports (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 Sabé Sports x Stella Club d'Adjamé: '' -> 'data entre 12/04/1997 e 13/04/1997 (a página dá só o intervalo)'
+    1997 Stade d'Abidjan x AS Indenié: "W.O.: vitória do Stade d'Abidjan (a tabela conta a vitória sem gols); +3 GD" -> "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); +3 GD"
+    1997 Stade d'Abidjan x Sabé Sports: 'W.O.: vitória do Sabé Sports (a tabela conta a vitória sem gols); played later; +1 GD' -> 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); played later; +1 GD'
+    1997 Stella Club d'Adjamé x AS Indenié: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 10/05/1997 e 11/05/1997 (a página dá só o intervalo)'
+    1997 Stella Club d'Adjamé x FC Man: '' -> 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Stella Club d'Adjamé x Lazer: 'decidido fora de campo; awarded 2-0' -> 'decidido fora de campo; awarded 2-0; data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1997 Stella Club d'Adjamé x Stade d'Abidjan: "W.O.: vitória do Stade d'Abidjan (a tabela conta a vitória sem gols); +1 GD" -> "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); +1 GD"
+    1997 Séwé Sport x AS Oumé: '' -> 'data entre 17/05/1997 e 18/05/1997 (a página dá só o intervalo)'
+    1997 Séwé Sport x ASC Bouaké: 'W.O.: vitória do ASC Bouaké (a tabela conta a vitória sem gols); +1 GD' -> 'vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); +1 GD'
+    1997 Séwé Sport x Issia Wazi: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 26/04/1997 e 27/04/1997 (a página dá só o intervalo)'
+    1998 AS Indenié x CO Korhogo: '' -> 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x RFC Daoukro: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x SC Gagnoa: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x SOA: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 AS Indenié x Stade d'Abidjan: 'decidido fora de campo; awarded 1-0 to Stade and 0-5 against ASI for ineligible player; originally 2-1' -> 'decidido fora de campo; awarded 1-0 to Stade and 0-5 against ASI for ineligible player; originally 2-1; data entre 10/01/1998 e 11/01/1998 (a página dá só o int'
+    1998 ASEC Mimosas x Africa Sports: 'Abidjan, Stade Houphouët-Boigny' -> '; data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x CO Korhogo: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x FC Man: 'Bouake' -> 'campo neutro'
+    1998 ASEC Mimosas x FC Man: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x SOA: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x SOA: 'played in San Pedro' -> 'campo neutro'
+    1998 ASEC Mimosas x SOA: 'Abidjan, Stade Houphouët-Boigny' -> ''
+    1998 ASEC Mimosas x Sabé Sports: 'Abidjan, Stade Houphouët-Boigny' -> '; data entre 15/08/1998 e 16/08/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x Sabé Sports: 'Abidjan, Stade Houphouët-Boigny' -> ''
+    1998 ASEC Mimosas x Stade d'Abidjan: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 ASEC Mimosas x USC Bassam: 'Abidjan, Stade Houphouët-Boigny' -> ''
+    1998 Africa Sports x ASEC Mimosas: 'Bouake' -> 'campo neutro'
+    1998 Africa Sports x FC Man: 'Daloa' -> 'campo neutro'
+    1998 Africa Sports x SOA: 'Champroux' -> '; data entre 15/08/1998 e 16/08/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x Sabé Sports: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x Stella Club d'Adjamé: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x Séwé Sport: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Africa Sports x USC Bassam: 'played in Bouake' -> 'campo neutro'
+    1998 Africa Sports x USC Bassam: 'Abidjan, Stade Houphouët-Boigny' -> ''
+    1998 Africa Sports x USC Bassam: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x Africa Sports: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x Rio Sports d'Anyama: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x Stella Club d'Adjamé: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Alliance Bouaké x USC Bassam: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x AS Indenié: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x FC Man: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x RFC Daoukro: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 CO Korhogo x Stade d'Abidjan: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 FC Man x AS Indenié: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 FC Man x ASEC Mimosas: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 FC Man x Africa Sports: 'San Pedro)' -> 'campo neutro'
+    1998 FC Man x RFC Daoukro: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 FC Man x Stade d'Abidjan: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 FC Man x USC Bassam: 'San Pedro' -> 'campo neutro'
+    1998 Issia Wazi x Alliance Bouaké: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Rio Sports d'Anyama: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Sabé Sports: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 Issia Wazi x Séwé Sport: '' -> 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 RFC Daoukro x ASEC Mimosas: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 RFC Daoukro x CO Korhogo: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 RFC Daoukro x FC Man: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x Africa Sports: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x Issia Wazi: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x Stella Club d'Adjamé: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 Rio Sports d'Anyama x USC Bassam: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x AS Indenié: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x ASEC Mimosas: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x FC Man: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x RFC Daoukro: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 SC Gagnoa x SOA: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 SOA x ASEC Mimosas: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 SOA x CO Korhogo: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 SOA x FC Man: 'Champroux]   (also reported 1-1)' -> 'também noticiado 1-1'
+    1998 SOA x FC Man: 'Daloa' -> 'campo neutro; ; data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)'
+    1998 SOA x RFC Daoukro: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 SOA x SC Gagnoa: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 SOA x Sabé Sports: 'Bouake' -> 'campo neutro'
+    1998 SOA x Sabé Sports: 'San Pedro' -> 'campo neutro'
+    1998 SOA x Stade d'Abidjan: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x Africa Sports: 'Champroux' -> 'campo neutro'
+    1998 Sabé Sports x Alliance Bouaké: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x FC Man: 'played at Stade Champroux, Abidjan' -> 'campo neutro'
+    1998 Sabé Sports x Issia Wazi: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x Stella Club d'Adjamé: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x Séwé Sport: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x USC Bassam: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Sabé Sports x USC Bassam: 'San Pedro' -> 'campo neutro'
+    1998 Stade d'Abidjan x AS Indenié: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x CO Korhogo: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x FC Man: '' -> 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 Stade d'Abidjan x SC Gagnoa: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Alliance Bouaké: '' -> 'data entre 10/01/1998 e 11/01/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Issia Wazi: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Rio Sports d'Anyama: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 Stella Club d'Adjamé x Sabé Sports: '' -> 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Africa Sports: '' -> 'data entre 14/03/1998 e 15/03/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Issia Wazi: '' -> 'data entre 16/05/1998 e 17/05/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Rio Sports d'Anyama: '' -> 'data entre 11/04/1998 e 12/04/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Sabé Sports: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 Séwé Sport x Stella Club d'Adjamé: '' -> 'data entre 29/04/1998 e 01/05/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x ASEC Mimosas: 'Champroux' -> 'campo neutro'
+    1998 USC Bassam x Africa Sports: '' -> 'data entre 08/04/1998 e 09/04/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Alliance Bouaké: '' -> 'data entre 02/05/1998 e 03/05/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x FC Man: 'Daloa' -> 'campo neutro; ; data entre 15/08/1998 e 16/08/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Rio Sports d'Anyama: '' -> 'data entre 21/03/1998 e 22/03/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x SOA: 'San Pedro' -> 'campo neutro'
+    1998 USC Bassam x Sabé Sports: 'Champroux' -> 'campo neutro; ; data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)'
+    1998 USC Bassam x Séwé Sport: '' -> 'data entre 18/04/1998 e 19/04/1998 (a página dá só o intervalo)'
+    1999 AS Indenié x ASEC Mimosas: '' -> 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x Alliance Bouaké: '' -> 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x FC Man: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x Réveil Club de Daloa: 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)' -> 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 AS Indenié x Stade d'Abidjan: "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 3 goals)" -> "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 3 goals); data entre 13/02/1999 e 14/02/1999 (a página dá só o inter"
+    1999 AS Indenié x Séwé Sport: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x ASC Bouaké: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Africa Sports: '' -> 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x CO Korhogo: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Rio Sports d'Anyama: '' -> 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x SOA: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Sabé Sports: 'empate sem placar conhecido (a página diz só que foi empate); inferred' -> 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 AS Oumé x Stella Club d'Adjamé: 'empate sem placar conhecido (a página diz só que foi empate); inferred' -> 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x AS Oumé: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Africa Sports: '' -> 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Issia Wazi: 'incorrectly reported as 1-2' -> 'incorrectly reported as 1-2; data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Rio Sports d'Anyama: 'vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); inferred (by 5 goals?)' -> 'vitória do ASC Bouaké sem placar conhecido (a página diz só quem venceu); inferred (by 5 goals?); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo'
+    1999 ASC Bouaké x Sabé Sports: 'empate sem placar conhecido (a página diz só que foi empate); inferred' -> 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Satellite FC: 'also reported 0-1' -> 'also reported 0-1; data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 ASC Bouaké x Stella Club d'Adjamé: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x FC Man: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x RFC Daoukro: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x Réveil Club de Daloa: '' -> 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x SC Gagnoa: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 ASEC Mimosas x USC Bassam: 'inferred' -> 'inferred; data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x ASC Bouaké: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x CO Korhogo: '' -> 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Issia Wazi: '' -> 'data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Rio Sports d'Anyama: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Sabé Sports: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Satellite FC: '' -> 'data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 Africa Sports x Stella Club d'Adjamé: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x AS Indenié: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x SC Gagnoa: 'vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x Séwé Sport: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Alliance Bouaké x USC Bassam: 'inferred' -> 'inferred; data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x AS Oumé: 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)' -> 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x Rio Sports d'Anyama: '* Replay on Aug 19; first match was abandoned' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x SOA: 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)' -> 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x Sabé Sports: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x Satellite FC: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x Stella Club d'Adjamé: 'abandoned' -> 'abandonado ou suspenso com 1-0; não vale na tabela; abandoned; data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 CO Korhogo x USC Bassam: '' -> 'RSSSF 4-1; a tabela da RSSSF e a matriz da Wikipédia fr dão 1-4'
+    1999 FC Man x AS Indenié: 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do AS Indenié sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 FC Man x ASEC Mimosas: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 FC Man x Alliance Bouaké: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 FC Man x RFC Daoukro: '' -> 'data entre 31/07/1999 e 01/08/1999 (a página dá só o intervalo)'
+    1999 FC Man x Stade d'Abidjan: '' -> 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 FC Man x Séwé Sport: 'inferred' -> 'inferred; data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 FC Man x USC Bassam: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x AS Oumé: 'empate sem placar conhecido (a página diz só que foi empate); inferred' -> 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Africa Sports: '' -> 'data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x CO Korhogo: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Sabé Sports: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Satellite FC: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Issia Wazi x Stella Club d'Adjamé: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x AS Indenié: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x ASEC Mimosas: '' -> 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x FC Man: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x Réveil Club de Daloa: 'vitória do RFC Daoukro sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do RFC Daoukro sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 RFC Daoukro x Stade d'Abidjan: 'Aug 19 *' -> 'replay em 19/08; o 1º jogo (22/05) foi abandonado aos 75 min, com o Stade vencendo por 1-0, quando o assistente foi ferido por um objeto atirado da arquibancada'
+    1999 RFC Daoukro x USC Bassam: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x AS Oumé: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x ASC Bouaké: '' -> 'data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x CO Korhogo: 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x SOA: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Rio Sports d'Anyama x Satellite FC: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x ASEC Mimosas: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x Alliance Bouaké: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x FC Man: 'empate sem placar conhecido (a página diz só que foi empate); inferred' -> 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x RFC Daoukro: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x SC Gagnoa: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Réveil Club de Daloa x USC Bassam: 'vitória do Réveil Club de Daloa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do Réveil Club de Daloa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 14/08/1999 e 15/08/1999 (a página dá só o i'
+    1999 SC Gagnoa x AS Indenié: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x ASEC Mimosas: '' -> 'data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x Alliance Bouaké: '' -> 'data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x RFC Daoukro: 'empate sem placar conhecido (a página diz só que foi empate); inferred' -> 'empate sem placar conhecido (a página diz só que foi empate); inferred; data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x Réveil Club de Daloa: 'vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do SC Gagnoa sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x Stade d'Abidjan: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 SC Gagnoa x Séwé Sport: 'decidido fora de campo; awarded*' -> 'pontos para o Séwé Sport (decisão fora de campo); placar em campo 0-0; o Gagnoa escalou um jogador irregular e perdeu os pontos (decisão de 19/08); data entre 3'
+    1999 SC Gagnoa x USC Bassam: 'empate sem placar conhecido (a página diz só que foi empate)' -> 'empate sem placar conhecido (a página diz só que foi empate); data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 SOA x AS Oumé: 'vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred' -> 'vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 SOA x ASC Bouaké: 'possibly 3-0' -> 'possibly 3-0; data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 SOA x CO Korhogo: 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals)' -> 'vitória do CO Korhogo sem placar conhecido (a página diz só quem venceu); inferred (by 2 goals); data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 SOA x Rio Sports d'Anyama: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 SOA x Sabé Sports: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 SOA x Satellite FC: 'vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do SOA sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 SOA x Stella Club d'Adjamé: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x ASC Bouaké: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x CO Korhogo: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x Issia Wazi: 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x Rio Sports d'Anyama: '' -> 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 Sabé Sports x Satellite FC: 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)' -> 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 13/02/1999 e 14/02/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Africa Sports: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Issia Wazi: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Rio Sports d'Anyama: '' -> 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 Satellite FC x Stella Club d'Adjamé: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Stade d'Abidjan x AS Indenié: "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)" -> "vitória do Stade d'Abidjan sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 26/06/1999 e 27/06/1999 (a página dá só o interv"
+    1999 Stade d'Abidjan x Alliance Bouaké: '' -> 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Stade d'Abidjan x RFC Daoukro: '' -> 'data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 Stade d'Abidjan x Réveil Club de Daloa: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 Stella Club d'Adjamé x AS Oumé: "vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal)" -> "vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred (by 1 goal); data entre 26/06/1999 e 27/06/1999 (a página dá só o i"
+    1999 Stella Club d'Adjamé x Africa Sports: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Stella Club d'Adjamé x Issia Wazi: "vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred" -> "vitória do Stella Club d'Adjamé sem placar conhecido (a página diz só quem venceu); inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)"
+    1999 Stella Club d'Adjamé x Rio Sports d'Anyama: '' -> 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 Stella Club d'Adjamé x SOA: '' -> 'data entre 24/04/1999 e 25/04/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x AS Indenié: 'vitória do Séwé Sport sem placar conhecido (a página diz só quem venceu); inferred' -> 'vitória do Séwé Sport sem placar conhecido (a página diz só quem venceu); inferred; data entre 14/08/1999 e 15/08/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x ASEC Mimosas: '' -> 'data entre 06/03/1999 e 07/03/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x Alliance Bouaké: '' -> 'data entre 17/07/1999 e 18/07/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x FC Man: '' -> 'data entre 26/06/1999 e 27/06/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x RFC Daoukro: '' -> 'data entre 29/05/1999 e 30/05/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x SC Gagnoa: '' -> 'data entre 08/05/1999 e 09/05/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x Stade d'Abidjan: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 Séwé Sport x USC Bassam: '' -> 'data entre 25/05/1999 e 26/05/1999 (a página dá só o intervalo)'
+    1999 USC Bassam x Alliance Bouaké: '' -> 'data entre 28/07/1999 e 29/07/1999 (a página dá só o intervalo)'
+    1999 USC Bassam x RFC Daoukro: '' -> 'data entre 20/03/1999 e 21/03/1999 (a página dá só o intervalo)'
+    1999 USC Bassam x Réveil Club de Daloa: '' -> 'data entre 22/05/1999 e 23/05/1999 (a página dá só o intervalo)'
+    2000 ASC Bouaké x Toumodi FC: '' -> 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 ASC Bouaké x USC Bassam: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x ASC Bouaké: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x Africa Sports: '' -> 'data entre 23/09/2000 e 24/09/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x RFC Daoukro: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x Satellite FC: '' -> 'data entre 20/09/2000 e 21/09/2000 (a página dá só o intervalo)'
+    2000 ASEC Mimosas x Stade d'Abidjan: 'decidido fora de campo; awarded 5-0 due to forfait' -> 'decidido fora de campo; awarded 5-0 due to forfait; data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x CO Korhogo: '' -> 'data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x SOA: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x Satellite FC: '' -> 'data entre 27/09/2000 e 29/09/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x Stade d'Abidjan: '' -> 'data entre 20/09/2000 e 21/09/2000 (a página dá só o intervalo)'
+    2000 Africa Sports x Stella Club d'Adjamé: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x CO Korhogo: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x FC Man: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x Satellite FC: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Alliance Bouaké x Stella Club d'Adjamé: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x ASEC Mimosas: '' -> 'data entre 30/09/2000 e 04/10/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x Africa Sports: '0-1?' -> '0-1?; data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x FC Man: '' -> 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x SOA: '' -> 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 CO Korhogo x Stade d'Abidjan: '' -> 'data entre 27/09/2000 e 29/09/2000 (a página dá só o intervalo)'
+    2000 FC Man x Alliance Bouaké: '' -> 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 FC Man x SOA: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 FC Man x Satellite FC: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x Africa Sports: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x CO Korhogo: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x SOA: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x Satellite FC: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Jeunesse Club d'Abidjan x Stella Club d'Adjamé: '' -> 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x Sabé Sports: '' -> 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x Séwé Sport: '' -> 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x Toumodi FC: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 RFC Daoukro x USC Bassam: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 SOA x CO Korhogo: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x ASEC Mimosas: '' -> 'data entre 27/09/2000 e 29/09/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x Africa Sports: '' -> 'data entre 30/09/2000 e 04/10/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x CO Korhogo: '' -> 'data entre 20/09/2000 e 21/09/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x Séwé Sport: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x Toumodi FC: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Sabé Sports x USC Bassam: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Satellite FC x CO Korhogo: '' -> 'data entre 23/09/2000 e 24/09/2000 (a página dá só o intervalo)'
+    2000 Satellite FC x Sabé Sports: '' -> 'data entre 18/10/2000 e 19/10/2000 (a página dá só o intervalo)'
+    2000 Satellite FC x Stella Club d'Adjamé: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x ASEC Mimosas: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x Sabé Sports: 'reported 1-2 but final table suggests 2-1' -> 'reported 1-2 but final table suggests 2-1; data entre 23/09/2000 e 24/09/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x Satellite FC: '' -> 'data entre 30/09/2000 e 04/10/2000 (a página dá só o intervalo)'
+    2000 Stade d'Abidjan x Séwé Sport: '' -> 'data entre 17/05/2000 e 18/05/2000 (a página dá só o intervalo)'
+    2000 Stella Club d'Adjamé x FC Man: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Stella Club d'Adjamé x Satellite FC: '' -> 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 Séwé Sport x ASC Bouaké: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2000 Séwé Sport x RFC Daoukro: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Séwé Sport x USC Bassam: '' -> 'data entre 25/03/2000 e 26/03/2000 (a página dá só o intervalo)'
+    2000 Toumodi FC x ASC Bouaké: '' -> 'data entre 05/02/2000 e 06/02/2000 (a página dá só o intervalo)'
+    2000 Toumodi FC x Stade d'Abidjan: '' -> 'data entre 12/02/2000 e 13/02/2000 (a página dá só o intervalo)'
+    2000 USC Bassam x Sabé Sports: '' -> 'data entre 01/04/2000 e 02/04/2000 (a página dá só o intervalo)'
+    2000 USC Bassam x Stade d'Abidjan: '' -> 'data entre 19/02/2000 e 20/02/2000 (a página dá só o intervalo)'
+    2001 ASEC Mimosas x Africa Sports: '' -> 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 ASEC Mimosas x CO Korhogo: '' -> 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco'
+    2001 Africa Sports x Alliance Bouaké: '' -> 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Réveil Club de Daloa: '' -> 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Sabé Sports: '' -> 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Africa Sports x Satellite FC: '' -> 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Alliance Bouaké x Africa Sports: '' -> 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco'
+    2001 Alliance Bouaké x CO Korhogo: '' -> 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Alliance Bouaké x RFC Daoukro: '' -> 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Alliance Bouaké x Réveil Club de Daloa: '' -> 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 CO Bouaflé x Réveil Club de Daloa: '' -> 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 CO Bouaflé x Satellite FC: '' -> 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 CO Korhogo x CO Bouaflé: '' -> 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 CO Korhogo x Sabé Sports: '' -> 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 FC Man x ASEC Mimosas: '' -> 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 FC Man x Stade d'Abidjan: '' -> 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco'
+    2001 FC Man x Toumodi FC: '' -> 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 RFC Daoukro x FC Man: '' -> 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 RFC Daoukro x Satellite FC: '' -> 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 RFC Daoukro x Toumodi FC: '' -> 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco'
+    2001 Réveil Club de Daloa x FC Man: '' -> 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Réveil Club de Daloa x Sabé Sports: '' -> 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco'
+    2001 Sabé Sports x CO Bouaflé: '' -> 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 Sabé Sports x RFC Daoukro: '' -> 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Sabé Sports x Réveil Club de Daloa: '' -> 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 Satellite FC x ASEC Mimosas: '' -> 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Satellite FC x CO Bouaflé: '' -> 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9/04; data deixada em branco'
+    2001 Satellite FC x Toumodi FC: '' -> 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x ASEC Mimosas: '' -> 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x CO Bouaflé: '' -> 'data entre 17/03/2001 e 18/03/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x CO Korhogo: '' -> 'data entre 05/05/2001 e 06/05/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x FC Man: '' -> 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2001 Stade d'Abidjan x Toumodi FC: '' -> 'data entre 14/02/2001 e 15/02/2001 (a página dá só o intervalo)'
+    2001 Toumodi FC x Alliance Bouaké: '' -> 'data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)'
+    2001 Toumodi FC x RFC Daoukro: '' -> 'data entre 01/09/2001 e 02/09/2001 (a página dá só o intervalo)'
+    2002 ASC Bouaké x CO Bouaflé: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 ASC Bouaké x Jeunesse Club d'Abidjan: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 ASC Bouaké x Satellite FC: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 ASEC Mimosas x FC Man: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 ASEC Mimosas x Stade d'Abidjan: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Africa Sports x CO Korhogo: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Alliance Bouaké x Stella Club d'Adjamé: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Alliance Bouaké x Toumodi FC: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 CO Bouaflé x Réveil Club de Daloa: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 CO Bouaflé x Sabé Sports: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 CO Korhogo x Jeunesse Club d'Abidjan: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 FC Man x Rio Sports d'Anyama: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Jeunesse Club d'Abidjan x Réveil Club de Daloa: 'W.O.: vitória do Réveil Club de Daloa (a tabela conta a vitória sem gols); decidido fora de campo; awarded to Daloa; ori' -> 'W.O.: vitória do Réveil Club de Daloa (a tabela conta a vitória sem gols); awarded to Daloa; originally 3-1 but JCA had a suspended keeper coach on the trainer '
+    2002 Jeunesse Club d'Abidjan x Sabé Sports: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 RFC Daoukro x Alliance Bouaké: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Rio Sports d'Anyama x ASEC Mimosas: 'also reported 0-2' -> 'also reported 0-2; data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Réveil Club de Daloa x Africa Sports: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Sabé Sports x Africa Sports: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Satellite FC x CO Korhogo: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Satellite FC x Réveil Club de Daloa: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Stade d'Abidjan x FC Man: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2002 Stade d'Abidjan x Rio Sports d'Anyama: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Stella Club d'Adjamé x RFC Daoukro: '' -> 'data entre 15/05/2002 e 16/05/2002 (a página dá só o intervalo)'
+    2002 Toumodi FC x RFC Daoukro: '' -> 'data entre 23/02/2002 e 24/02/2002 (a página dá só o intervalo)'
+    2002 Toumodi FC x Stella Club d'Adjamé: '' -> 'data entre 11/05/2002 e 12/05/2002 (a página dá só o intervalo)'
+    2004 AS Denguélé x ASEC Mimosas: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 AS Denguélé x Stella Club d'Adjamé: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 ASEC Mimosas x AS Denguélé: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 ASEC Mimosas x FC Man: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Africa Sports x Réveil Club de Daloa: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 CO Bouaflé x Satellite FC: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 CO Bouaflé x Séwé Sport: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 CO Korhogo x CO Bouaflé: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 CO Korhogo x Jeunesse Club d'Abidjan: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 CO Korhogo x Stade d'Abidjan: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 ES Bingerville x Stade d'Abidjan: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 ES Bingerville x Stella Club d'Adjamé: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 ES Bingerville x Séwé Sport: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 FC Man x Africa Sports: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 FC Man x Satellite FC: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Jeunesse Club d'Abidjan x Réveil Club de Daloa: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 Jeunesse Club d'Abidjan x Sabé Sports: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 Réveil Club de Daloa x Africa Sports: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Sabé Sports x AS Denguélé: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Sabé Sports x Jeunesse Club d'Abidjan: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Satellite FC x ASEC Mimosas: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2004 Satellite FC x FC Man: '' -> 'data entre 16/07/2004 e 17/07/2004 (a página dá só o intervalo)'
+    2004 Stade d'Abidjan x Africa Sports: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Stade d'Abidjan x CO Korhogo: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Stella Club d'Adjamé x ES Bingerville: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Stella Club d'Adjamé x Réveil Club de Daloa: '' -> 'data entre 08/05/2004 e 09/05/2004 (a página dá só o intervalo)'
+    2004 Séwé Sport x CO Bouaflé: '' -> 'data entre 28/02/2004 e 29/02/2004 (a página dá só o intervalo)'
+    2004 Séwé Sport x Sabé Sports: '' -> 'data entre 01/05/2004 e 02/05/2004 (a página dá só o intervalo)'
+    2017/18 FC San-Pédro x Williamsville AC: '' -> 'jogo adiado em março; a tabela do Fraternité Matin de 16/04/2018 ainda não o conta e a de 31/05 já conta: jogado entre 17/04 e 30/05/2018, dia sem fonte'
+    2023/24 SOL FC x AS Indenié: '' -> 'RSSSF 2-0; Soccerway e as tabelas da Wikipédia (en e fr) dão 3-0'
+  -- placar (50)
+    1997 1997-02-09 AS Indenié x Stella Club d'Adjamé: - 'wo' -> - 'vit_m'
+    1997 1997-06-29 AS Oumé x Issia Wazi: - 'wo' -> - 'vit_v'
+    1997 1997-05-24 AS Oumé x Réveil Club de Daloa: - 'wo' -> - 'vit_m'
+    1997 1997-03-15 ASC Bouaké x Séwé Sport: - 'wo' -> - 'vit_m'
+    1997  ASEC Mimosas x ASC Bouaké: - 'wo' -> - 'vit_m'
+    1997  Africa Sports x Stade d'Abidjan: - 'wo' -> - 'vit_v'
+    1997 1997-05-31 Africa Sports x Stella Club d'Adjamé: - 'wo' -> - 'vit_m'
+    1997 1997-04-19 Issia Wazi x AS Oumé: - 'wo' -> - 'vit_m'
+    1997 1997-04-05 Issia Wazi x Réveil Club de Daloa: - 'wo' -> - 'vit_m'
+    1997 1997-03-15 Réveil Club de Daloa x AS Oumé: - 'wo' -> - 'vit_m'
+    1997 1997-05-31 SC Gagnoa x Séwé Sport: - 'wo' -> - 'vit_v'
+    1997 1997-03-02 Sabé Sports x AS Indenié: - 'wo' -> - 'vit_m'
+    1997 1997-05-31 Sabé Sports x Stade d'Abidjan: - 'wo' -> - 'vit_m'
+    1997 1997-02-02 Stade d'Abidjan x AS Indenié: - 'wo' -> - 'vit_m'
+    1997  Stade d'Abidjan x Sabé Sports: - 'wo' -> - 'vit_v'
+    1997 1997-03-15 Stella Club d'Adjamé x Stade d'Abidjan: - 'wo' -> - 'vit_v'
+    1997 1997-05-24 Séwé Sport x ASC Bouaké: - 'wo' -> - 'vit_v'
+    1999 1999-07-04 AS Indenié x RFC Daoukro: - 'wo' -> - 'vit_v'
+    1999  AS Indenié x Réveil Club de Daloa: - 'wo' -> - 'vit_m'
+    1999  AS Indenié x Stade d'Abidjan: - 'wo' -> - 'vit_v'
+    1999 1999-02-10 AS Oumé x Satellite FC: - 'wo' -> - 'vit_m'
+    1999 1999-02-10 ASC Bouaké x CO Korhogo: - 'wo' -> - 'vit_m'
+    1999  ASC Bouaké x Rio Sports d'Anyama: - 'wo' -> - 'vit_m'
+    1999 1999-07-04 Alliance Bouaké x Réveil Club de Daloa: - 'wo' -> - 'vit_m'
+    1999  Alliance Bouaké x SC Gagnoa: - 'wo' -> - 'vit_v'
+    1999  CO Korhogo x AS Oumé: - 'wo' -> - 'vit_m'
+    1999  CO Korhogo x SOA: - 'wo' -> - 'vit_m'
+    1999  CO Korhogo x Stella Club d'Adjamé: 1-0 '' -> - 'abd'
+    1999 1999-11-30 CO Korhogo x USC Bassam: 4-1 '' -> 1-4 ''
+    1999  FC Man x AS Indenié: - 'wo' -> - 'vit_v'
+    1999 1999-02-10 FC Man x SC Gagnoa: - 'wo' -> - 'vit_m'
+    1999  RFC Daoukro x Réveil Club de Daloa: - 'wo' -> - 'vit_m'
+    1999  Rio Sports d'Anyama x CO Korhogo: - 'wo' -> - 'vit_v'
+    1999  Réveil Club de Daloa x USC Bassam: - 'wo' -> - 'vit_m'
+    1999  SC Gagnoa x Réveil Club de Daloa: - 'wo' -> - 'vit_m'
+    1999  SOA x AS Oumé: - 'wo' -> - 'vit_m'
+    1999  SOA x CO Korhogo: - 'wo' -> - 'vit_v'
+    1999  SOA x Satellite FC: - 'wo' -> - 'vit_m'
+    1999  Sabé Sports x Issia Wazi: - 'wo' -> - 'vit_m'
+    1999  Sabé Sports x Satellite FC: - 'wo' -> - 'vit_m'
+    1999 1999-07-04 Satellite FC x CO Korhogo: - 'wo' -> - 'vit_m'
+    1999  Stade d'Abidjan x AS Indenié: - 'wo' -> - 'vit_m'
+    1999  Stella Club d'Adjamé x AS Oumé: - 'wo' -> - 'vit_m'
+    1999 1999-07-04 Stella Club d'Adjamé x ASC Bouaké: - 'wo' -> - 'vit_m'
+    1999  Stella Club d'Adjamé x Issia Wazi: - 'wo' -> - 'vit_m'
+    1999  Séwé Sport x AS Indenié: - 'wo' -> - 'vit_m'
+    1999 1999-07-04 USC Bassam x FC Man: - 'wo' -> - 'vit_m'
+    2001  FC Man x Alliance Bouaké: - 'wo' -> - 'vit_v'
+    2002 2002-04-07 Rio Sports d'Anyama x RFC Daoukro: - 'wo' -> - 'vit_m'
+    2023/24 2024-06-01 SOL FC x AS Indenié: 2-0 '' -> 3-0 ''
+  -- jogo_sumiu (30)
+    1997 1997-03-15 AS Indenié - USC Bassam (wo) rsssf:ivo97:89
+    1997 1997-05-10 Africa Sports 1-0 USC Bassam () rsssf:ivo97:157
+    1997 1997-05-31 FC Man - USC Bassam (wo) rsssf:ivo97:195
+    1997 1997-04-12 Lazer 0-0 USC Bassam () rsssf:ivo97:111
+    1997 1997-04-26 Sabé Sports - USC Bassam (emp) rsssf:ivo97:147
+    1997 1997-05-17 Stade d'Abidjan - USC Bassam (wo) rsssf:ivo97:172
+    1997 1997-04-19 Stella Club d'Adjamé - USC Bassam (wo) rsssf:ivo97:126
+    1997 1997-05-24 USC Bassam 0-1 AS Indenié () rsssf:ivo97:183
+    1997 1997-02-09 USC Bassam 1-0 Africa Sports () rsssf:ivo97:63
+    1997 1997-04-05 USC Bassam - FC Man (wo) rsssf:ivo97:102
+    1997 1997-06-07 USC Bassam 2-0 Lazer (awd) rsssf:ivo97:208
+    1997 1997-02-02 USC Bassam - Sabé Sports (emp) rsssf:ivo97:53
+    1997 1997-03-02 USC Bassam 2-1 Stade d'Abidjan () rsssf:ivo97:75
+    1997 1997-06-29 USC Bassam 0-1 Stella Club d'Adjamé () rsssf:ivo97:224
+    1998 1998-04-29 USC Bassam 0-2 Issia Wazi () rsssf:ivo98:176
+    1999 1999-11-20 ASEC Mimosas 6-0 USC Bassam () rsssf:ivo99:421
+    1999 1999-11-24 Africa Sports 2-0 CO Korhogo () rsssf:ivo99:434
+    1999 1999-11-06 Africa Sports 2-0 Sabé Sports () rsssf:ivo99:419
+    1999 1999-11-24 Sabé Sports 0-1 USC Bassam () rsssf:ivo99:435
+    1999 1999-09-04 Stade d'Abidjan 1-2 CO Korhogo () rsssf:ivo99:379
+    1999 1999-11-17 Stade d'Abidjan 2-0 USC Bassam () rsssf:ivo99:425
+    2000 2000-03-25 Africa Sports 3-3 Satellite FC () rsssf:ivo00:130
+    2000  FC Man 0-3 Africa Sports () rsssf:ivo00:118
+    2000 2000-05-21 SOA 2-3 Stella Club d'Adjamé () rsssf:ivo00:205
+    2000 2000-05-21 Satellite FC 0-0 CO Korhogo () rsssf:ivo00:203
+    2000  Stade d'Abidjan 0-1 Satellite FC () rsssf:ivo00:263
+    2000  USC Bassam 0-0 Toumodi FC () rsssf:ivo00:126
+    2001 2001-09-16 Africa Sports 3-1 Stade d'Abidjan () rsssf:ivo01:186
+    2001 2001-08-02 Stade d'Abidjan 1-3 ASEC Mimosas () rsssf:ivo01:151
+    2024/25 2025-02-16 SOL FC 0-0 Inova SCA () rsssf:ivo2025:296
+  -- data_trocada (10)
+    1997 ASEC Mimosas x Issia Wazi r4->4 rsssf:ivo97:84: '1997-03-15' -> '1997-03-18' | obs 'empate sem placar conhecido (a página diz só que foi empate); played Mar 18'
+    1997 Réveil Club de Daloa x Issia Wazi r12->12 rsssf:ivo97:191: '1997-05-31' -> '1997-06-04' | obs 'empate sem placar conhecido (a página diz só que foi empate); played Jun 4'
+    1999 RFC Daoukro x Stade d'Abidjan r8->8 rsssf:ivo99:154: '1999-05-22' -> '1999-08-19' | obs 'replay em 19/08; o 1º jogo (22/05) foi abandonado aos 75 min, com o Stade vencendo por 1-0, quando o assistente foi feri'
+    1999 SOA x Issia Wazi r10->10 rsssf:ivo99:196: '1999-05-29' -> '1999-06-03' | obs 'empate sem placar conhecido (a página diz só que foi empate); Jun 3 - inferred'
+    2012/13 AS Denguélé x Jeunesse Club d'Abidjan r12->12 rsssf:ivo2013:177: '2013-01-26' -> '2013-01-27' | obs ''
+    2012/13 AS Indenié x AFAD Djékanou r12->12 rsssf:ivo2013:178: '2013-01-26' -> '2013-01-27' | obs ''
+    2012/13 EF Yéo Martial x ASEC Mimosas r12->12 rsssf:ivo2013:175: '2013-01-26' -> '2013-01-27' | obs ''
+    2012/13 ES Bingerville x Séwé Sport r12->12 rsssf:ivo2013:174: '2013-01-26' -> '2013-01-27' | obs ''
+    2012/13 SC Gagnoa x USC Bassam r12->12 rsssf:ivo2013:176: '2013-01-26' -> '2013-01-27' | obs ''
+    2019/20 SOL FC x AS Tanda r16->16 rsssf:ivo2020:253: '2020-01-07' -> '2020-02-07' | obs ''
+  -- data_sumiu_SEM_entre (11)
+    1997 Africa Sports x Sabé Sports r4->4 rsssf:ivo97:90: '1997-03-15' -> '' | obs 'played later'
+    1997 Stade d'Abidjan x Sabé Sports r5->5 rsssf:ivo97:101: '1997-04-05' -> '' | obs 'vitória do Sabé Sports sem placar conhecido (a página diz só quem venceu); played later; +1 GD'
+    1999 Réveil Club de Daloa x Stade d'Abidjan r14->14 rsssf:ivo99:245: '1999-07-17' -> '' | obs 'played later'
+    2000 Africa Sports x Jeunesse Club d'Abidjan r9->9 rsssf:ivo00:145: '2000-04-01' -> '' | obs 'later'
+    2001 ASEC Mimosas x CO Korhogo r6->6 rsssf:ivo01:78: '2001-03-07' -> '' | obs 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9'
+    2001 Alliance Bouaké x Africa Sports r6->6 rsssf:ivo01:76: '2001-03-07' -> '' | obs 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9'
+    2001 FC Man x Stade d'Abidjan r6->6 rsssf:ivo01:80: '2001-03-07' -> '' | obs 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9'
+    2001 RFC Daoukro x Toumodi FC r6->6 rsssf:ivo01:77: '2001-03-07' -> '' | obs 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9'
+    2001 Réveil Club de Daloa x Sabé Sports r6->6 rsssf:ivo01:79: '2001-03-07' -> '' | obs 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9'
+    2001 Satellite FC x CO Bouaflé r6->6 rsssf:ivo01:81: '2001-03-07' -> '' | obs 'a página dá a rodada 6 em "Mar 7-9", entre a rodada 5 (31/03 a 06/04) e a 7 (14/04): provável erro de digitação de 7 a 9'
+    2017/18 FC San-Pédro x Williamsville AC r17->17 rsssf:ivo2018:256: '2018-04-11' -> '' | obs 'jogo adiado em março; a tabela do Fraternité Matin de 16/04/2018 ainda não o conta e a de 31/05 já conta: jogado entre 1'
+  -- fase_grupo (158)
+    2002 ASC Bouaké x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 ASC Bouaké x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 ASC Bouaké x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 ASC Bouaké x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 ASC Bouaké x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 ASC Bouaké x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 ASC Bouaké x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 ASEC Mimosas x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 ASEC Mimosas x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 ASEC Mimosas x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 ASEC Mimosas x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 ASEC Mimosas x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 ASEC Mimosas x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2002 ASEC Mimosas x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 Africa Sports x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 Africa Sports x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 Africa Sports x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 Africa Sports x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 Africa Sports x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 Africa Sports x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 Africa Sports x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 Alliance Bouaké x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 Alliance Bouaké x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 Alliance Bouaké x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 Alliance Bouaké x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 Alliance Bouaké x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 Alliance Bouaké x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2002 Alliance Bouaké x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 CO Bouaflé x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 CO Bouaflé x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 CO Bouaflé x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 CO Bouaflé x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 CO Bouaflé x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 CO Bouaflé x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 CO Bouaflé x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 CO Korhogo x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 FC Man x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 FC Man x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 FC Man x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 FC Man x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 FC Man x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 FC Man x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2002 FC Man x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 Jeunesse Club d'Abidjan x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 Jeunesse Club d'Abidjan x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 Jeunesse Club d'Abidjan x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 Jeunesse Club d'Abidjan x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 Jeunesse Club d'Abidjan x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 Jeunesse Club d'Abidjan x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 Jeunesse Club d'Abidjan x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 RFC Daoukro x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 RFC Daoukro x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 RFC Daoukro x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 RFC Daoukro x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 RFC Daoukro x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 RFC Daoukro x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2002 RFC Daoukro x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2002 Rio Sports d'Anyama x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 Réveil Club de Daloa x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 Réveil Club de Daloa x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 Réveil Club de Daloa x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 Réveil Club de Daloa x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 Réveil Club de Daloa x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 Réveil Club de Daloa x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 Réveil Club de Daloa x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 Sabé Sports x Satellite FC: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x ASC Bouaké: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x Africa Sports: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x CO Bouaflé: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x CO Korhogo: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x Jeunesse Club d'Abidjan: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x Réveil Club de Daloa: Primeira fase/B -> Primeira fase/2
+    2002 Satellite FC x Sabé Sports: Primeira fase/B -> Primeira fase/2
+    2002 Stade d'Abidjan x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 Stade d'Abidjan x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 Stade d'Abidjan x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 Stade d'Abidjan x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 Stade d'Abidjan x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 Stade d'Abidjan x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2002 Stade d'Abidjan x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 Stella Club d'Adjamé x Toumodi FC: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x ASEC Mimosas: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x Alliance Bouaké: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x FC Man: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x RFC Daoukro: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x Rio Sports d'Anyama: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x Stade d'Abidjan: Primeira fase/A -> Primeira fase/1
+    2002 Toumodi FC x Stella Club d'Adjamé: Primeira fase/A -> Primeira fase/1
+    2003 Jeunesse Club d'Abidjan x ES Bingerville: Primeira fase/A -> Primeira fase/B
+    2003 RFC Daoukro x Africa Sports: Primeira fase/A -> Primeira fase/B
+    2003 Sabé Sports x Toumodi FC: Primeira fase/A -> Primeira fase/B
+    2003 Stella Club d'Adjamé x Réveil Club de Daloa: Primeira fase/A -> Primeira fase/B
+    2020/21 AFAD Djékanou x AS Indenié: Primeira fase/B -> Primeira fase/A
+    2020/21 AFAD Djékanou x Africa Sports: Primeira fase/B -> Primeira fase/A
+    2020/21 AFAD Djékanou x ES Bafing: Primeira fase/B -> Primeira fase/A
+    2020/21 AFAD Djékanou x FC San-Pédro: Primeira fase/B -> Primeira fase/A
+    2020/21 AFAD Djékanou x SC Gagnoa: Primeira fase/B -> Primeira fase/A
+    2020/21 AFAD Djékanou x USC Bassam: Primeira fase/B -> Primeira fase/A
+    2020/21 AS Indenié x AFAD Djékanou: Primeira fase/B -> Primeira fase/A
+    2020/21 AS Indenié x Africa Sports: Primeira fase/B -> Primeira fase/A
+    2020/21 AS Indenié x ES Bafing: Primeira fase/B -> Primeira fase/A
+    2020/21 AS Indenié x FC San-Pédro: Primeira fase/B -> Primeira fase/A
+    2020/21 AS Indenié x SC Gagnoa: Primeira fase/B -> Primeira fase/A
+    2020/21 AS Indenié x USC Bassam: Primeira fase/B -> Primeira fase/A
+    2020/21 Africa Sports x AFAD Djékanou: Primeira fase/B -> Primeira fase/A
+    2020/21 Africa Sports x AS Indenié: Primeira fase/B -> Primeira fase/A
+    2020/21 Africa Sports x ES Bafing: Primeira fase/B -> Primeira fase/A
+    2020/21 Africa Sports x FC San-Pédro: Primeira fase/B -> Primeira fase/A
+    2020/21 Africa Sports x SC Gagnoa: Primeira fase/B -> Primeira fase/A
+    2020/21 Africa Sports x USC Bassam: Primeira fase/B -> Primeira fase/A
+    2020/21 ES Bafing x AFAD Djékanou: Primeira fase/B -> Primeira fase/A
+    2020/21 ES Bafing x AS Indenié: Primeira fase/B -> Primeira fase/A
+    2020/21 ES Bafing x Africa Sports: Primeira fase/B -> Primeira fase/A
+    2020/21 ES Bafing x FC San-Pédro: Primeira fase/B -> Primeira fase/A
+    2020/21 ES Bafing x SC Gagnoa: Primeira fase/B -> Primeira fase/A
+    2020/21 ES Bafing x USC Bassam: Primeira fase/B -> Primeira fase/A
+    2020/21 FC San-Pédro x AFAD Djékanou: Primeira fase/B -> Primeira fase/A
+    2020/21 FC San-Pédro x AS Indenié: Primeira fase/B -> Primeira fase/A
+    2020/21 FC San-Pédro x Africa Sports: Primeira fase/B -> Primeira fase/A
+    2020/21 FC San-Pédro x ES Bafing: Primeira fase/B -> Primeira fase/A
+    2020/21 FC San-Pédro x SC Gagnoa: Primeira fase/B -> Primeira fase/A
+    2020/21 FC San-Pédro x USC Bassam: Primeira fase/B -> Primeira fase/A
+    2020/21 SC Gagnoa x AFAD Djékanou: Primeira fase/B -> Primeira fase/A
+    2020/21 SC Gagnoa x AS Indenié: Primeira fase/B -> Primeira fase/A
+    2020/21 SC Gagnoa x Africa Sports: Primeira fase/B -> Primeira fase/A
+    2020/21 SC Gagnoa x ES Bafing: Primeira fase/B -> Primeira fase/A
+    2020/21 SC Gagnoa x FC San-Pédro: Primeira fase/B -> Primeira fase/A
+    2020/21 SC Gagnoa x USC Bassam: Primeira fase/B -> Primeira fase/A
+    2020/21 USC Bassam x AFAD Djékanou: Primeira fase/B -> Primeira fase/A
+    2020/21 USC Bassam x AS Indenié: Primeira fase/B -> Primeira fase/A
+    2020/21 USC Bassam x Africa Sports: Primeira fase/B -> Primeira fase/A
+    2020/21 USC Bassam x ES Bafing: Primeira fase/B -> Primeira fase/A
+    2020/21 USC Bassam x FC San-Pédro: Primeira fase/B -> Primeira fase/A
+    2020/21 USC Bassam x SC Gagnoa: Primeira fase/B -> Primeira fase/A
+== D-228 no atual: 359 com 'data entre' (359 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 0 / atual 0
+== banco: 5007 jogos; (jogo, data) iguais à base 5007, iguais ao atual 4624; campeões do banco = do atual em 67/67

@@ -1,0 +1,223 @@
+{'sw': 1582, 'casados': 1541, 'placar_igual': 1523, 'data_igual': 1445, 'sem_par': 31, 'placar_dif': 15, 'data_dif': 96, 'data_longe': 10, 'mando_inv': 13, 'pacote_sem_placar': 3}
+   2011 {'sw': 105, 'casados': 97, 'placar_igual': 97, 'data_igual': 97}
+   2012 {'sw': 107, 'casados': 99, 'data_igual': 97, 'placar_igual': 98}
+   2013 {'sw': 111, 'casados': 108, 'placar_igual': 105, 'data_igual': 79}
+   2014 {'sw': 106, 'casados': 106, 'placar_igual': 99, 'data_igual': 98}
+   2015 {'sw': 107, 'casados': 105, 'placar_igual': 105, 'data_igual': 98}
+   2016 {'sw': 105, 'casados': 101, 'placar_igual': 99, 'data_igual': 97}
+   2017 {'sw': 105, 'casados': 100, 'placar_igual': 99, 'data_igual': 87}
+   2018/19 {'sw': 109, 'casados': 109, 'placar_igual': 109, 'data_igual': 105}
+   2018 {'sw': 104, 'casados': 104, 'placar_igual': 104, 'data_igual': 87}
+   2019/20 {'sw': 107, 'casados': 105, 'placar_igual': 105, 'data_igual': 102}
+   2021 {'sw': 107, 'casados': 105, 'placar_igual': 105, 'data_igual': 103}
+   2021/22 {'sw': 105, 'casados': 105, 'placar_igual': 105, 'data_igual': 102}
+   2022/23 {'sw': 105, 'casados': 105, 'placar_igual': 104, 'data_igual': 101}
+   2023/24 {'sw': 106, 'casados': 106, 'placar_igual': 106, 'data_igual': 106}
+   2025 {'sw': 93, 'casados': 86, 'placar_igual': 83, 'data_igual': 86}
+('2011', 'SEM PAR NO PACOTE') 8
+('2012', 'DATA') 2
+('2012', 'PLACAR') 1
+('2012', 'SEM PAR NO PACOTE') 8
+('2013', 'DATA') 29
+('2013', 'DATA LONGE (>4 d)') 3
+('2013', 'MANDO INVERTIDO') 2
+('2013', 'PLACAR') 3
+('2014', 'DATA') 8
+('2014', 'MANDO INVERTIDO') 1
+('2014', 'PACOTE SEM PLACAR') 2
+('2014', 'PLACAR') 5
+('2015', 'DATA') 7
+('2015', 'DATA LONGE (>4 d)') 2
+('2016', 'DATA') 4
+('2016', 'DATA LONGE (>4 d)') 4
+('2016', 'PLACAR') 2
+('2017', 'DATA') 13
+('2017', 'DATA LONGE (>4 d)') 1
+('2017', 'MANDO INVERTIDO') 1
+('2017', 'PLACAR') 1
+('2017', 'SEM PAR NO PACOTE') 4
+('2018', 'DATA') 17
+('2018', 'MANDO INVERTIDO') 2
+('2018/19', 'DATA') 4
+('2019/20', 'DATA') 3
+('2019/20', 'MANDO INVERTIDO') 1
+('2019/20', 'SEM PAR NO PACOTE') 2
+('2021', 'DATA') 2
+('2021', 'MANDO INVERTIDO') 2
+('2021', 'SEM PAR NO PACOTE') 2
+('2021/22', 'DATA') 3
+('2022/23', 'DATA') 4
+('2022/23', 'MANDO INVERTIDO') 2
+('2022/23', 'PLACAR') 1
+('2023/24', 'MANDO INVERTIDO') 2
+('2025', 'PACOTE SEM PLACAR') 1
+('2025', 'PLACAR') 2
+('2025', 'SEM PAR NO PACOTE') 7
+2011 | SEM PAR NO PACOTE | 2011-08-31 | AS Kondzo | FC Cuvette | (2, 1) |  | 
+2011 | SEM PAR NO PACOTE | 2011-08-24 | Etoile du Congo de Brazzaville | AS Kondzo | (1, 0) |  | 
+2011 | SEM PAR NO PACOTE | 2011-08-05 | Inter Club de Brazzaville | AS Kondzo | (0, 1) |  | 
+2011 | SEM PAR NO PACOTE | 2011-07-30 | Arc-en-Ciel Morandzambé | AS Kondzo | (0, 4) |  | 
+2011 | SEM PAR NO PACOTE | 2011-07-27 | AS Kondzo | Saint Michel de Ouenzé | (1, 2) |  | 
+2011 | SEM PAR NO PACOTE | 2011-07-21 | AS Kondzo | JS Talangaï | (1, 3) |  | 
+2011 | SEM PAR NO PACOTE | 2011-07-13 | AS Kondzo | Ajax de Ouenzé | (1, 1) |  | 
+2011 | SEM PAR NO PACOTE | 2011-07-05 | AS Kondzo | AS Police de Brazzaville | (1, 1) |  | 
+2012 | PLACAR | 2012-12-16 | AC Léopards de Dolisie | Diables Noirs | (2, 1) | Final | pacote 2012-12-16 AC Léopards de Dolisie 1-1 Diables Noirs  RSSSF aet, 4-2 pen
+2012 | DATA | 2012-12-11 | Diables Noirs | AS Ponténégrine | (2, 0) | Semi-finals | pacote 2012-12-08 (RSSSF)
+2012 | DATA | 2012-12-11 | AC Léopards de Dolisie | JS Talangaï | (2, 0) | Semi-finals | pacote 2012-12-08 (RSSSF)
+2012 | SEM PAR NO PACOTE | 2012-11-01 | AS Kondzo | Patronage Sainte-Anne | (4, 1) |  | 
+2012 | SEM PAR NO PACOTE | 2012-10-24 | Inter Club de Brazzaville | AS Kondzo | (1, 2) |  | 
+2012 | SEM PAR NO PACOTE | 2012-10-20 | Saint Michel de Loukoléla | AS Kondzo | (1, 1) |  | 
+2012 | SEM PAR NO PACOTE | 2012-10-14 | Ajax de Ouenzé | AS Kondzo | (0, 0) |  | 
+2012 | SEM PAR NO PACOTE | 2012-10-07 | CARA | AS Kondzo | (1, 0) |  | 
+2012 | SEM PAR NO PACOTE | 2012-09-26 | AS Kondzo | Saint Michel de Ouenzé | (1, 1) |  | 
+2012 | SEM PAR NO PACOTE | 2012-09-22 | AS Kondzo | FC Cuvette | (0, 0) |  | 
+2012 | SEM PAR NO PACOTE | 2012-09-16 | AS Kondzo | JS Talangaï | (2, 2) |  | 
+2013 | DATA LONGE (>4 d) | 2013-11-15 | Inter Club de Brazzaville | Diables Noirs | (0, 1) | Round 34 | pacote: [('2013-03-09', 'Diables Noirs', '1', '2'), ('', 'Inter Club de Brazzaville', '0', '1')]
+2013 | DATA LONGE (>4 d) | 2013-11-12 | Saint Michel de Ouenzé | FC Cuvette | (1, 1) | Round 34 | pacote: [('2013-03-10', 'FC Cuvette', '1', '2'), ('', 'Saint Michel de Ouenzé', '1', '1')]
+2013 | DATA | 2013-11-11 | Nico-Nicoyé | AS Cheminots de Pointe-Noire | (1, 1) | Round 34 | pacote 2013-11-10 (RSSSF)
+2013 | DATA | 2013-11-08 | CARA | FC Cuvette | (2, 0) | Round 33 | pacote 2013-11-07 (RSSSF)
+2013 | DATA | 2013-11-07 | FC Kondzo | Saint Michel de Ouenzé | (2, 2) | Round 33 | pacote 2013-11-09 (RSSSF)
+2013 | PLACAR | 2013-11-03 | FC Cuvette | Etoile du Congo de Brazzaville | (0, 1) | Round 19 | pacote 2013-11-03 FC Cuvette 1-0 Etoile du Congo de Brazzaville  RSSSF o Soccerway dá 0-1; fica o placar da RSSSF (as tabelas fecha
+2013 | DATA | 2013-11-01 | Inter Club de Brazzaville | FC Cuvette | (1, 0) | Round 32 | pacote 2013-10-29 (RSSSF)
+2013 | DATA LONGE (>4 d) | 2013-10-29 | JS Talangaï | Inter Club de Brazzaville | (0, 1) | Round 31 | pacote: [('2013-03-30', 'Inter Club de Brazzaville', '1', '0'), ('2013-11-15', 'JS Talangaï', '0', '1')]
+2013 | DATA | 2013-10-28 | FC Kondzo | FC Cuvette | (1, 1) | Round 31 | pacote 2013-10-26 (RSSSF)
+2013 | PLACAR | 2013-10-27 | Patronage Sainte-Anne | Etoile du Congo de Brazzaville | (3, 0) | Round 31 | pacote 2013-10-27 Patronage Sainte-Anne 0-3 Etoile du Congo de Brazzaville  RSSSF o Soccerway dá 3-0; fica o placar da RSSSF (as tabelas fecha
+2013 | DATA | 2013-10-25 | AS Cheminots de Pointe-Noire | CARA | (3, 3) | Round 30 | pacote 2013-10-24 (RSSSF)
+2013 | DATA | 2013-10-25 | FC Bilombé | Etoile du Congo de Brazzaville | (1, 0) | Round 30 | pacote 2013-10-24 (RSSSF)
+2013 | DATA | 2013-10-25 | JS Talangaï | FC Cuvette | (3, 0) | Round 30 | pacote 2013-10-22 (RSSSF)
+2013 | DATA | 2013-10-20 | CARA | AC Léopards de Dolisie | (0, 1) | Round 29 | pacote 2013-10-16 (RSSSF)
+2013 | DATA | 2013-10-20 | CS La Mancha | Diables Noirs | (2, 3) | Round 29 | pacote 2013-10-17 (RSSSF)
+2013 | DATA | 2013-10-20 | Saint Michel de Ouenzé | AS Cheminots de Pointe-Noire | (2, 2) | Round 29 | pacote 2013-10-16 (RSSSF)
+2013 | DATA | 2013-10-19 | Saint Michel de Ouenzé | Etoile du Congo de Brazzaville | (1, 0) | Round 21 | pacote 2013-10-20 (RSSSF)
+2013 | DATA | 2013-10-19 | Diables Noirs | Nico-Nicoyé | (4, 1) | Round 21 | pacote 2013-10-20 (RSSSF)
+2013 | DATA | 2013-10-19 | AC Léopards de Dolisie | AS Cheminots de Pointe-Noire | (1, 0) | Round 20 | pacote 2013-10-20 (RSSSF)
+2013 | DATA | 2013-10-19 | US Saint-Pierre | CS La Mancha | (0, 3) | Round 21 | pacote 2013-10-20 (RSSSF)
+2013 | DATA | 2013-10-06 | JS Talangaï | Saint Michel de Ouenzé | (0, 1) | Round 27 | pacote 2013-10-05 (RSSSF)
+2013 | DATA | 2013-10-05 | US Saint-Pierre | AS Cheminots de Pointe-Noire | (0, 0) | Round 27 | pacote 2013-10-07 (RSSSF)
+2013 | DATA | 2013-10-02 | FC Cuvette | FC Bilombé | (1, 0) | Round 26 | pacote 2013-10-03 (RSSSF)
+2013 | PLACAR | 2013-09-29 | CS La Mancha | FC Cuvette | (3, 1) | Round 25 | pacote 2013-09-29 CS La Mancha 3-0 FC Cuvette  RSSSF also reported 3-1; o Soccerway também dá a versão "also repo
+2013 | DATA | 2013-09-29 | AS Cheminots de Pointe-Noire | Inter Club de Brazzaville | (1, 0) | Round 25 | pacote 2013-09-28 (RSSSF)
+2013 | MANDO INVERTIDO | 2013-09-29 | Diables Noirs | Patronage Sainte-Anne | (1, 1) | Round 25 | pacote 2013-09-29 Patronage Sainte-Anne 1-1 Diables Noirs  RSSSF
+2013 | DATA | 2013-09-28 | CARA | AS Ponténégrine | (2, 1) | Round 25 | pacote 2013-09-29 (RSSSF)
+2013 | DATA | 2013-09-27 | US Saint-Pierre | Tongo FC | (0, 0) | Round 25 | pacote 2013-09-28 (RSSSF)
+2013 | DATA | 2013-09-23 | Diables Noirs | AS Cheminots de Pointe-Noire | (1, 0) | Round 24 | pacote 2013-09-22 (RSSSF)
+2013 | DATA | 2013-09-23 | CS La Mancha | CARA | (0, 2) | Round 24 | pacote 2013-09-22 (RSSSF)
+2013 | DATA | 2013-09-23 | Tongo FC | FC Bilombé | (0, 1) | Round 24 | pacote 2013-09-21 (RSSSF)
+2013 | DATA | 2013-09-23 | JS Talangaï | Munisport | (4, 0) | Round 24 | pacote 2013-09-22 (RSSSF)
+2013 | DATA | 2013-09-23 | AS Ponténégrine | Inter Club de Brazzaville | (2, 0) | Round 24 | pacote 2013-09-22 (RSSSF)
+2013 | DATA | 2013-09-23 | Saint Michel de Ouenzé | US Saint-Pierre | (0, 1) | Round 24 | pacote 2013-09-21 (RSSSF)
+2013 | DATA | 2013-09-23 | FC Cuvette | Nico-Nicoyé | (2, 4) | Round 24 | pacote 2013-09-22 (RSSSF)
+2013 | MANDO INVERTIDO | 2013-09-23 | FC Kondzo | Patronage Sainte-Anne | (4, 1) | Round 24 | pacote 2013-09-20 Patronage Sainte-Anne 1-4 FC Kondzo  RSSSF
+2013 | DATA | 2013-09-23 | FC Kondzo | Patronage Sainte-Anne | (4, 1) | Round 24 | pacote 2013-09-20 (RSSSF)
+2014 | DATA | 2014-07-26 | Patronage Sainte-Anne | Diables Noirs | (0, 4) | Round 19 | pacote 2014-07-27 (RSSSF)
+2014 | DATA | 2014-07-20 | AS Cheminots de Pointe-Noire | Inter Club de Brazzaville | (0, 1) | Round 18 | pacote 2014-07-21 (RSSSF)
+2014 | DATA | 2014-07-20 | JS Talangaï | FC Bilombé | (0, 1) | Round 18 | pacote 2014-07-17 (RSSSF)
+2014 | DATA | 2014-07-20 | Patronage Sainte-Anne | Nico-Nicoyé | (0, 0) | Round 18 | pacote 2014-07-18 (RSSSF)
+2014 | DATA | 2014-07-20 | V.Club Mokanda | CS La Mancha | (1, 0) | Round 18 | pacote 2014-07-21 (RSSSF)
+2014 | PLACAR | 2014-07-12 | CS La Mancha | Saint Michel de Ouenzé | (1, 1) | Round 17 | pacote 2014-07-12 CS La Mancha 0-0 Saint Michel de Ouenzé  RSSSF also reported 1-1; o Soccerway também dá a versão "also repo
+2014 | PLACAR | 2014-07-04 | Inter Club de Brazzaville | FC Kondzo | (2, 1) | Round 16 | pacote 2014-07-04 Inter Club de Brazzaville 1-0 FC Kondzo  RSSSF also reported 2-1; o Soccerway também dá a versão "also repo
+2014 | MANDO INVERTIDO | 2014-06-03 | Patronage Sainte-Anne | CARA | (0, 1) | Round 4 | pacote 2014-06-03 CARA 1-0 Patronage Sainte-Anne  RSSSF
+2014 | PLACAR | 2014-05-24 | Diables Noirs | JS Talangaï | (3, 0) | Round 15 | pacote 2014-05-24 Diables Noirs 4-0 JS Talangaï  RSSSF also reported 3-0; o Soccerway também dá a versão "also repo
+2014 | DATA | 2014-05-19 | Diables Noirs | Nico-Nicoyé | (3, 0) | Round 14 | pacote 2014-05-20 (RSSSF)
+2014 | DATA | 2014-05-19 | FC Kondzo | Tongo FC | (0, 1) | Round 14 | pacote 2014-05-20 (RSSSF)
+2014 | PLACAR | 2014-05-16 | Saint Michel de Ouenzé | CS La Mancha | (0, 2) | Round 14 | pacote 2014-05-16 Saint Michel de Ouenzé 1-2 CS La Mancha  RSSSF also reported 0-2; o Soccerway também dá a versão "also repo
+2014 | PACOTE SEM PLACAR | 2014-05-07 | Patronage Sainte-Anne | AC Léopards de Dolisie | (0, 3) | Round 14 | pacote 2014-05-07 abd abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 75' due to darkn RSSSF
+2014 | DATA | 2014-04-30 | CARA | AC Léopards de Dolisie | (0, 2) | Round 10 | pacote 2014-05-01 (RSSSF)
+2014 | PACOTE SEM PLACAR | 2014-04-19 | Patronage Sainte-Anne | V.Club Mokanda | (3, 1) | Round 10 | pacote 2014-04-19 abd abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in injury time, V.  RSSSF
+2014 | PLACAR | 2014-03-30 | CS La Mancha | Diables Noirs | (1, 0) | Round 7 | pacote 2014-03-30 CS La Mancha 3-0 Diables Noirs awd RSSSF decidido fora de campo; awarded 3-0, originally 1-0; Diables
+2015 | DATA | 2015-04-11 | AS Ponténégrine | CARA | (0, 2) | Round 8 | pacote 2015-04-12 (RSSSF)
+2015 | DATA | 2015-03-22 | CS La Mancha | Tongo FC | (1, 2) | Round 16 | pacote 2015-03-23 (RSSSF)
+2015 | DATA | 2015-03-20 | Munisport | FC Kondzo | (1, 1) | Round 15 | pacote 2015-03-16 (RSSSF)
+2015 | DATA LONGE (>4 d) | 2015-03-20 | Nico-Nicoyé | Saint Michel de Ouenzé | (4, 1) | Round 15 | pacote: [('2015-03-15', 'Nico-Nicoyé', '4', '1')]
+2015 | DATA | 2015-03-20 | Patronage Sainte-Anne | CS La Mancha | (1, 1) | Round 15 | pacote 2015-03-16 (RSSSF)
+2015 | DATA | 2015-03-20 | Tongo FC | FC Bilombé | (2, 1) | Round 15 | pacote 2015-03-16 (RSSSF)
+2015 | DATA LONGE (>4 d) | 2015-03-20 | V.Club Mokanda | CARA | (2, 1) | Round 15 | pacote: [('2015-03-15', 'V.Club Mokanda', '2', '1')]
+2015 | DATA | 2015-03-07 | JS Poto-Poto | Inter Club de Brazzaville | (0, 1) | Round 13 | pacote 2015-03-09 (RSSSF)
+2015 | DATA | 2015-03-06 | JS Talangaï | FC Bilombé | (0, 0) | Round 13 | pacote 2015-03-07 (RSSSF)
+2016 | DATA | 2016-10-22 | Jeunes Fauves de Dolisie | AC Léopards de Dolisie | (1, 0) |  | pacote 2016-10-23 (RSSSF)
+2016 | DATA LONGE (>4 d) | 2016-10-22 | CS La Mancha | AS Ponténégrine | (2, 3) |  | pacote: [('2016-01-10', 'AS Ponténégrine', '0', '0'), ('2016-10-17', 'CS La Mancha', '2', '3')]
+2016 | DATA LONGE (>4 d) | 2016-10-22 | Tongo FC | AS Cheminots de Pointe-Noire | (0, 2) |  | pacote: [('2016-01-09', 'AS Cheminots de Pointe-Noire', '1', '0'), ('2016-10-17', 'Tongo FC', '0', '2')]
+2016 | DATA | 2016-10-01 | AS Ponténégrine | Pigeon Vert | (3, 0) |  | pacote 2016-10-03 (RSSSF)
+2016 | PLACAR | 2016-09-10 | Inter Club de Brazzaville | AS Ponténégrine | (5, 0) |  | pacote 2016-09-10 Inter Club de Brazzaville 5-1 AS Ponténégrine  RSSSF also reported 5-0; o Soccerway também dá a versão "also repo
+2016 | DATA LONGE (>4 d) | 2016-09-07 | Saint Michel de Ouenzé | AS Ponténégrine | (2, 1) |  | pacote: [('2016-02-02', 'AS Ponténégrine', '0', '0'), ('2016-09-13', 'Saint Michel de Ouenzé', '2', '1')]
+2016 | DATA LONGE (>4 d) | 2016-09-07 | Tongo FC | JS Talangaï | (2, 1) |  | pacote: [('2016-02-03', 'JS Talangaï', '3', '0'), ('2016-09-14', 'Tongo FC', '2', '1')]
+2016 | DATA | 2016-09-05 | JS Talangaï | AS Ponténégrine | (2, 1) |  | pacote 2016-09-07 (RSSSF)
+2016 | PLACAR | 2016-09-03 | AS Cheminots de Pointe-Noire | Diables Noirs | (0, 3) |  | pacote 2016-09-03 AS Cheminots de Pointe-Noire 0-1 Diables Noirs  RSSSF also reported 0-3; o Soccerway também dá a versão "also repo
+2016 | DATA | 2016-09-02 | Munisport | AC Léopards de Dolisie | (1, 5) |  | pacote 2016-09-03 (RSSSF)
+2017 | SEM PAR NO PACOTE | 2017-10-29 | ?CES la Djiri | FC Kondzo | (0, 3) | Final | 
+2017 | SEM PAR NO PACOTE | 2017-10-29 | V.Club Mokanda | FC Nathaly's | (2, 1) | Final | 
+2017 | SEM PAR NO PACOTE | 2017-10-24 | FC Kondzo | ?CES la Djiri | (1, 2) | Final | 
+2017 | SEM PAR NO PACOTE | 2017-10-24 | FC Nathaly's | V.Club Mokanda | (0, 0) | Final | 
+2017 | MANDO INVERTIDO | 2017-09-24 | JS Talangaï | CARA | (0, 0) | Round 34 | pacote 2017-09-23 CARA 0-0 JS Talangaï  RSSSF
+2017 | DATA | 2017-09-24 | JS Talangaï | CARA | (0, 0) | Round 34 | pacote 2017-09-23 (RSSSF)
+2017 | DATA | 2017-09-24 | Tongo FC | Diables Noirs | (1, 2) | Round 34 | pacote 2017-09-23 (RSSSF)
+2017 | DATA | 2017-09-23 | Etoile du Congo de Brazzaville | JS Poto-Poto | (2, 3) | Round 34 | pacote 2017-09-22 (RSSSF)
+2017 | PLACAR | 2017-09-18 | FC Kondzo | CARA | (1, 1) | Round 33 | pacote 2017-09-18 FC Kondzo 2-2 CARA  RSSSF o Soccerway dá 1-1; fica o placar da RSSSF (as tabelas fecha
+2017 | DATA | 2017-09-17 | AS Kimbonguéla de Kinkala | AS Cheminots de Pointe-Noire | (0, 3) | Round 33 | pacote 2017-09-16 (RSSSF)
+2017 | DATA | 2017-09-16 | Patronage Sainte-Anne | AC Léopards de Dolisie | (0, 1) | Round 33 | pacote 2017-09-17 (RSSSF)
+2017 | DATA | 2017-08-26 | JS Poto-Poto | Diables Noirs | (0, 0) | Round 30 | pacote 2017-08-27 (RSSSF)
+2017 | DATA | 2017-08-24 | Inter Club de Brazzaville | CARA | (2, 2) | Round 29 | pacote 2017-08-23 (RSSSF)
+2017 | DATA | 2017-08-24 | CS La Mancha | Patronage Sainte-Anne | (2, 0) | Round 29 | pacote 2017-08-23 (RSSSF)
+2017 | DATA | 2017-08-24 | Tongo FC | AC Léopards de Dolisie | (0, 4) | Round 29 | pacote 2017-08-23 (RSSSF)
+2017 | DATA | 2017-08-23 | JS Poto-Poto | AS Cheminots de Pointe-Noire | (1, 1) | Round 29 | pacote 2017-08-22 (RSSSF)
+2017 | DATA | 2017-07-22 | Nico-Nicoyé | CARA | (0, 2) | Round 26 | pacote 2017-07-23 (RSSSF)
+2017 | DATA LONGE (>4 d) | 2017-07-02 | Etoile du Congo de Brazzaville | FC Nathaly's | (3, 0) | Round 28 | pacote: [('2017-02-23', "FC Nathaly's", '0', '1'), ('2017-08-02', 'Etoile du Congo de Brazzaville', '3', '0')]
+2017 | DATA | 2017-06-29 | CARA | Jeunes Fauves de Dolisie | (3, 0) | Round 24 | pacote 2017-06-28 (RSSSF)
+2017 | DATA | 2017-06-29 | Inter Club de Brazzaville | AC Léopards de Dolisie | (1, 3) | Round 24 | pacote 2017-06-28 (RSSSF)
+2018/19 | DATA | 2019-05-27 | FC Kondzo | Inter Club de Brazzaville | (0, 1) | Round 26 | pacote 2019-05-25 (RSSSF)
+2018/19 | DATA | 2019-05-26 | JS Talangaï | Etoile du Congo de Brazzaville | (4, 3) | Round 26 | pacote 2019-05-25 (RSSSF)
+2018/19 | DATA | 2019-03-24 | AS Otohô | Patronage Sainte-Anne | (3, 0) | Round 11 | pacote 2019-03-25 (RSSSF)
+2018/19 | DATA | 2019-02-27 | Patronage Sainte-Anne | JS Talangaï | (0, 0) | Round 13 | pacote 2019-02-28 (RSSSF)
+2018 | MANDO INVERTIDO | 2018-10-08 | Tongo FC | Etoile du Congo de Brazzaville | (0, 1) | Round 20 | pacote 2018-10-08 Etoile du Congo de Brazzaville 1-0 Tongo FC  RSSSF
+2018 | MANDO INVERTIDO | 2018-10-07 | Diables Noirs | CARA | (1, 0) | Round 22 | pacote 2018-10-07 CARA 0-1 Diables Noirs  RSSSF
+2018 | DATA | 2018-09-26 | Patronage Sainte-Anne | Diables Noirs | (0, 4) | Round 30 | pacote 2018-09-27 (RSSSF)
+2018 | DATA | 2018-09-26 | AS Otohô | AC Léopards de Dolisie | (4, 0) | Round 20 | pacote 2018-09-27 (RSSSF)
+2018 | DATA | 2018-09-26 | CS La Mancha | V.Club Mokanda | (3, 0) | Round 30 | pacote 2018-09-27 (RSSSF)
+2018 | DATA | 2018-09-25 | Tongo FC | AS Otohô | (2, 6) | Round 30 | pacote 2018-09-24 (RSSSF)
+2018 | DATA | 2018-09-16 | CS La Mancha | FC Kondzo | (1, 0) | Round 28 | pacote 2018-09-15 (RSSSF)
+2018 | DATA | 2018-09-16 | AS Cheminots de Pointe-Noire | Tongo FC | (3, 1) | Round 28 | pacote 2018-09-15 (RSSSF)
+2018 | DATA | 2018-09-16 | Diables Noirs | Saint Michel de Ouenzé | (1, 0) | Round 28 | pacote 2018-09-17 (RSSSF)
+2018 | DATA | 2018-09-15 | Etoile du Congo de Brazzaville | V.Club Mokanda | (0, 1) | Round 28 | pacote 2018-09-14 (RSSSF)
+2018 | DATA | 2018-09-15 | JS Poto-Poto | Nico-Nicoyé | (1, 2) | Round 28 | pacote 2018-09-14 (RSSSF)
+2018 | DATA | 2018-09-09 | AC Léopards de Dolisie | Nico-Nicoyé | (8, 0) | Round 27 | pacote 2018-09-08 (RSSSF)
+2018 | DATA | 2018-09-09 | AS Otohô | CARA | (2, 0) | Round 27 | pacote 2018-09-07 (RSSSF)
+2018 | DATA | 2018-09-09 | Patronage Sainte-Anne | AS Cheminots de Pointe-Noire | (2, 3) | Round 27 | pacote 2018-09-10 (RSSSF)
+2018 | DATA | 2018-09-08 | FC Kondzo | Tongo FC | (5, 2) | Round 27 | pacote 2018-09-10 (RSSSF)
+2018 | DATA | 2018-09-08 | Inter Club de Brazzaville | CS La Mancha | (1, 3) | Round 27 | pacote 2018-09-06 (RSSSF)
+2018 | DATA | 2018-09-08 | Saint Michel de Ouenzé | JS Poto-Poto | (2, 3) | Round 27 | pacote 2018-09-06 (RSSSF)
+2018 | DATA | 2018-09-02 | CARA | CS La Mancha | (0, 1) | Round 26 | pacote 2018-09-03 (RSSSF)
+2018 | DATA | 2018-07-22 | CARA | JS Talangaï | (3, 0) | Round 21 | pacote 2018-07-23 (RSSSF)
+2019/20 | SEM PAR NO PACOTE | 2021-01-13 | AS Cheminots de Pointe-Noire | JS Poto-Poto | (3, 0) | Final | 
+2019/20 | SEM PAR NO PACOTE | 2021-01-09 | JS Poto-Poto | AS Cheminots de Pointe-Noire | (0, 3) | Final | 
+2019/20 | MANDO INVERTIDO | 2020-03-12 | Etoile du Congo de Brazzaville | Patronage Sainte-Anne | (1, 3) | Round 21 | pacote 2020-03-12 Patronage Sainte-Anne 3-1 Etoile du Congo de Brazzaville  RSSSF
+2019/20 | DATA | 2020-03-04 | CARA | Inter Club de Brazzaville | (3, 3) | Round 20 | pacote 2020-03-05 (RSSSF)
+2019/20 | DATA | 2020-02-26 | Inter Club de Brazzaville | Racing Club de Brazzaville | (0, 1) | Round 19 | pacote 2020-02-27 (RSSSF)
+2019/20 | DATA | 2020-02-05 | FC Kondzo | Inter Club de Brazzaville | (0, 1) | Round 16 | pacote 2020-02-06 (RSSSF)
+2021 | SEM PAR NO PACOTE | 2021-11-13 | AS Cheminots de Pointe-Noire | Munisport | (1, 0) | Final | 
+2021 | SEM PAR NO PACOTE | 2021-11-09 | Munisport | AS Cheminots de Pointe-Noire | (0, 0) | Final | 
+2021 | MANDO INVERTIDO | 2021-06-09 | Racing Club de Brazzaville | CARA | (2, 1) | Round 22 | pacote 2021-06-11 CARA 1-2 Racing Club de Brazzaville  RSSSF
+2021 | DATA | 2021-06-09 | Racing Club de Brazzaville | CARA | (2, 1) | Round 22 | pacote 2021-06-11 (RSSSF)
+2021 | MANDO INVERTIDO | 2021-05-30 | FC Kondzo | Racing Club de Brazzaville | (4, 4) | Round 19 | pacote 2021-05-30 Racing Club de Brazzaville 4-4 FC Kondzo  RSSSF
+2021 | DATA | 2021-04-13 | FC Kondzo | Nico-Nicoyé | (2, 1) | Round 13 | pacote 2021-04-11 (RSSSF)
+2021/22 | DATA | 2022-05-13 | Nico-Nicoyé | Bana Nouvelle Génération | (2, 0) | Round 24 | pacote 2022-05-14 (RSSSF)
+2021/22 | DATA | 2022-04-30 | Inter Club de Brazzaville | Nico-Nicoyé | (3, 0) | Round 22 | pacote 2022-05-02 (RSSSF)
+2021/22 | DATA | 2022-02-13 | CARA | AS Cheminots de Pointe-Noire | (1, 0) | Round 12 | pacote 2022-02-10 (RSSSF)
+2022/23 | PLACAR | 2023-06-10 | Bana Nouvelle Génération | FC Kondzo | (2, 4) | Round 17 | pacote 2023-06-10 Bana Nouvelle Génération 0-0 FC Kondzo  RSSSF o Soccerway dá 2-4; fica o placar da RSSSF (as tabelas fecha
+2022/23 | DATA | 2023-05-03 | Diables Noirs | AC Léopards de Dolisie | (2, 3) | Round 23 | pacote 2023-05-04 (RSSSF)
+2022/23 | DATA | 2023-04-26 | Diables Noirs | FC Kondzo | (3, 1) | Round 22 | pacote 2023-04-27 (RSSSF)
+2022/23 | MANDO INVERTIDO | 2023-04-05 | AS Jeunesse Unie de Kintélé | Diables Noirs | (1, 3) | Round 16 | pacote 2023-04-05 Diables Noirs 3-1 AS Jeunesse Unie de Kintélé  RSSSF
+2022/23 | MANDO INVERTIDO | 2023-01-28 | Diables Noirs | AS Jeunesse Unie de Kintélé | (3, 0) | Round 11 | pacote 2023-01-28 AS Jeunesse Unie de Kintélé 0-3 Diables Noirs  RSSSF
+2022/23 | DATA | 2023-01-13 | CARA | FC Kondzo | (1, 2) | Round 13 | pacote 2023-01-14 (RSSSF)
+2022/23 | DATA | 2023-01-13 | Patronage Sainte-Anne | Bana Nouvelle Génération | (0, 2) | Round 13 | pacote 2023-01-14 (RSSSF)
+2023/24 | MANDO INVERTIDO | 2024-04-21 | AS Otohô | Bana Nouvelle Génération | (3, 1) | Round 20 | pacote 2024-04-21 Bana Nouvelle Génération 1-3 AS Otohô  RSSSF
+2023/24 | MANDO INVERTIDO | 2024-03-23 | AS Vegas | Bana Nouvelle Génération | (0, 0) | Round 16 | pacote 2024-03-23 Bana Nouvelle Génération 0-0 AS Vegas  RSSSF
+2025 | SEM PAR NO PACOTE | 2025-03-22 | Inter Club de Brazzaville | ?Congo U17 | (3, 1) |  | 
+2025 | SEM PAR NO PACOTE | 2025-03-15 | FC Racine | ?Congo U17 | (2, 1) |  | 
+2025 | SEM PAR NO PACOTE | 2025-03-12 | ?Congo U17 | AS Otohô | (0, 0) |  | 
+2025 | SEM PAR NO PACOTE | 2025-03-08 | JS Poto-Poto | ?Congo U17 | (2, 0) |  | 
+2025 | SEM PAR NO PACOTE | 2025-03-02 | Etoile du Congo de Brazzaville | ?Congo U17 | (1, 0) |  | 
+2025 | PLACAR | 2025-03-02 | V.Club Mokanda | RCST de Dolisie | (3, 0) |  | pacote 2025-03-02 V.Club Mokanda 3-3 RCST de Dolisie  RSSSF o Soccerway dá 3-0; fica o placar da RSSSF (as tabelas fecha
+2025 | SEM PAR NO PACOTE | 2025-02-26 | AS Jeunesse Unie de Kintélé | ?Congo U17 | (1, 0) |  | 
+2025 | SEM PAR NO PACOTE | 2025-02-23 | CARA | ?Congo U17 | (2, 0) |  | 
+2025 | PACOTE SEM PLACAR | 2025-02-01 | AS Cheminots de Pointe-Noire | Club des Jeunes | (0, 3) |  | pacote 2025-02-01 n/p  RSSSF
+2025 | PLACAR | 2025-02-01 | Inter Club de Pointe-Noire | ACJM de Pointe-Noire | (1, 2) |  | pacote 2025-02-01 Inter Club de Pointe-Noire 2-1 ACJM de Pointe-Noire  RSSSF o Soccerway dá 1-2; fica o placar da RSSSF (as tabelas fecha

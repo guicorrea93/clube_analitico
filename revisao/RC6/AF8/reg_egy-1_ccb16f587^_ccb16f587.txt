@@ -1,0 +1,19 @@
+######## egy-1: base ccb16f587^ (16/12) x atual; edições 73 / 73; jogos 11574 / 11574
+== por temporada (base -> atual), só o que muda
+  1997/98: sem_data: 0 -> 2
+== classificação final: edições com qualquer linha diferente
+  1962/63: posições ['Suez 14->17', 'Bahareya 15->14', 'Damanhour 16->18', 'Port Fouad 17->15', 'Beni Suef 18->19', 'Maleyat Kafr El-Zayat 19->16', 'Suez Petrol 22->23', 'El-Mansoura 23->22', 'Olympic Club 6->8', 'Al-Ittihad de Alexandria 7->6', 'Al-Ittihad de Suez 8->9', 'Al-Masry 9->7']; números []; situação []; saíram []; entraram []
+  1963/64: posições ['Suez 12->13', 'Ghazl El-Mahalla 13->12', 'Al-Ittihad de Alexandria 4->6', 'Olympic Club 5->4', 'El-Qanah 6->8', 'Al-Masry 7->5', 'El-Sekka El-Hadid 8->9', 'Al-Ahly 9->7']; números []; situação []; saíram []; entraram []
+  1975/76: posições ['Kafr El-Sheikh 10->13', 'Esco 11->9', 'Al-Ittihad de Alexandria 12->14', 'Plastic 13->10', 'El-Tayaran 14->15', 'Suez 15->11', 'Factory 36 20->21', 'Belqas 21->20', 'El-Minya 22->23', 'Beni Suef 23->22', 'El-Mansoura 6->8', 'Tersana 7->6', 'Al-Masry 8->12', 'El-Sekka El-Hadid 9->7']; números []; situação []; saíram []; entraram []
+  2012/13: posições ['Haras El-Hodoud 10->11', 'El-Dakhleya 11->10', 'El-Gouna 12->13', 'Petrojet 13->12']; números []; situação []; saíram []; entraram []
+  2013/14: posições ['Misr Lel Makkasa 14->15', 'Wadi Degla 15->14', 'Al-Raja 18->19', 'El-Qanah 19->18', 'Al-Ittihad de Alexandria 6->7', 'Ismaily 7->6']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 81 / atual 81; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 2, 'data_trocada': 1}
+  -- data_sumiu_SEM_entre (2)
+    1997/98 Dina Farms x Ismaily r18->18 rsssf:egy98:214: '1998-03-20' -> '' | obs 'played later'
+    1997/98 Zamalek x Ismaily r6->6 rsssf:egy98:95: '1997-10-22' -> '' | obs 'played later'
+  -- data_trocada (1)
+    1997/98 Suez x Zamalek r4->4 rsssf:egy98:75 ogol:11797677: '1997-10-10' -> '1997-11-22' | obs 'played later'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 8 / atual 8

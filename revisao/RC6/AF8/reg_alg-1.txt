@@ -1,0 +1,105 @@
+######## alg-1: base 1127f788c (16/12) x atual; edições 64 / 64; jogos 15226 / 15226
+== por temporada (base -> atual), só o que muda
+  1978/79: sem_data: 0 -> 3
+  1982/83: sem_data: 0 -> 4
+  1983/84: sem_data: 0 -> 1
+  1997/98: sem_data: 0 -> 1; dia2: 2 -> 0
+== classificação final: edições com qualquer linha diferente
+  1962/63: posições ['SC Perrégaux 10->7', 'NA Hussein Dey 11->13', 'MSP Batna 12->16', 'CR Témouchent 13->8', 'OM Saint-Eugène 14->15', 'MC Oran 15->9', 'RC Cité Petit 16->11', 'MO Constantine 6->12', 'JSM Tiaret 7->6', 'ASO Chlef 8->10', 'USM Sétif 9->14']; números []; situação []; saíram []; entraram []
+  1963/64: posições ['ES Mostaganem 10->8', 'USM Blida 11->9', 'MO Constantine 12->36', 'MC Alger 13->10', 'JSM Tiaret 14->11', 'USH Constantine 15->37', 'OMR El Annasser 16->12', 'SCM Oran 17->14', 'JS Djijel 18->38', 'GS Perrégaux 19->15', 'WA Boufarik 20->13', 'MC El Eulma 21->39', 'CC Sig 22->16', 'JS Kabylie 23->21', 'US Biskra 24->40', 'GC Mascara 25->17', 'JS El Biar 26->23', 'RC Oran 27->18', 'USM El Harrach 28->24', 'USM Bel-Abbès 29->19', 'OM Saint-Eugène 30->26', 'CR Témouchent 31->20', 'ASO Chlef 32->27', 'CA Planteurs 33->22', 'ASPTT Alger 34->30', 'RC Relizane 35->25', 'OM Arzew 36->28', 'RC Arbaâ 37->31', 'EM Oran 38->29', 'Stade Guyotville 39->32']; números []; situação []; saíram []; entraram []
+  1997/98: posições ['MC Alger 10->11', 'CR Belouizdad 11->10']; números []; situação []; saíram []; entraram []
+  1998/99: posições ['ES Mostaganem 14->15', "AS Aïn M'lila 15->14", 'JSM Tiaret 16->20', 'USM El Harrach 17->16', 'GC Mascara 18->21', 'NA Hussein Dey 19->17', 'RC Kouba 20->22', 'JSM Tébessa 21->18', 'ASM Oran 22->23', 'US Chaouia 23->19', 'USM Annaba 4->5', 'WA Tlemcen 5->4', 'CA Batna 8->9', 'MC Oran 9->8']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 65 / atual 65; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 8, 'data_trocada': 16, 'obs': 37, 'data_sumiu_entre': 1, 'data_igual_com_entre': 21}
+  -- data_sumiu_SEM_entre (8)
+    1978/79 ASO Chlef x NA Hussein Dey r21->21 rsssf:alg79:230: '1979-03-23' -> '' | obs 'Later'
+    1978/79 DNC Alger x ES Sétif r21->21 rsssf:alg79:231: '1979-03-23' -> '' | obs 'Later'
+    1978/79 ES Sétif x NA Hussein Dey r13->13 rsssf:alg79:159: '1978-12-15' -> '' | obs 'Later'
+    1982/83 GC Mascara x NA Hussein Dey r22->22 rsssf:alg83:264: '1983-04-08' -> '' | obs 'Later'
+    1982/83 JS Kabylie x CR Belouizdad r21->21 rsssf:alg83:254: '1983-03-25' -> '' | obs 'Later'
+    1982/83 NA Hussein Dey x MC Alger r9->9 rsssf:alg83:134: '1982-11-26' -> '' | obs 'Later'
+    1982/83 USM Aïn Beïda x JS Kabylie r22->22 rsssf:alg83:263: '1983-04-08' -> '' | obs 'Later'
+    1983/84 ES Guelma x JS Kabylie r26->26 rsssf:alg84:305: '1984-04-20' -> '' | obs 'Later'
+  -- data_trocada (16)
+    1997/98 AS Aïn M'lila x MC Alger r13->13 rsssf:alg98:282 ogol:10688567: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 CA Batna x MC Oran r14->14 rsssf:alg98:290 ogol:10688570: '1998-06-11' -> '1998-06-12' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 CS Constantine x US Chaouia r13->13 rsssf:alg98:275 ogol:10688563: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 ES Mostaganem x USM Alger r13->13 rsssf:alg98:280 ogol:10688566: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 ES Sétif x ES Mostaganem r14->14 rsssf:alg98:296 ogol:10688573: '1998-06-11' -> '1998-06-12' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 JS Kabylie x ES Sétif r13->13 rsssf:alg98:278 ogol:10688565: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 MC Alger x WA Boufarik r14->14 rsssf:alg98:294 ogol:10688572: '1998-06-11' -> '1998-06-12' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 MC Oran x WA Tlemcen r13->13 rsssf:alg98:273 ogol:10688562: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 MO Constantine x CA Batna r13->13 rsssf:alg98:271 ogol:10688561: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 US Chaouia x MO Constantine r14->14 rsssf:alg98:288 ogol:10688569: '1998-06-11' -> '1998-06-12' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 USM Alger x AS Aïn M'lila r14->14 rsssf:alg98:298 ogol:10688574: '1998-06-11' -> '1998-06-12' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 USM Blida x JS Kabylie r14->14 rsssf:alg98:295 ogol:10688576: '1998-06-11' -> '1998-06-12' | obs "decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherr"
+    1997/98 USM El Harrach x CR Belouizdad r6->6 rsssf:alg98:149: '1998-03-05' -> '1998-05-28' | obs 'played May 28'
+    1997/98 USM El Harrach x CS Constantine r14->14 rsssf:alg98:292 ogol:10688571: '1998-06-11' -> '1998-06-12' | obs "decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0, abandoned in 80' at 1-0; data entre 11/"
+    1997/98 WA Boufarik x USM Blida r13->13 rsssf:alg98:277 ogol:10688564: '1998-05-28' -> '1998-05-29' | obs 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 WA Tlemcen x CR Belouizdad r14->14 rsssf:alg98:286 ogol:10688568: '1998-06-11' -> '1998-06-12' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+  -- obs (37)
+    1997/98 AS Aïn M'lila x MC Alger: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 CA Batna x MC Oran: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 CS Constantine x US Chaouia: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 ES Mostaganem x USM Alger: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 ES Sétif x ES Mostaganem: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 JS Kabylie x ES Sétif: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 MC Alger x WA Boufarik: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 MC Oran x WA Tlemcen: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 MO Constantine x CA Batna: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 US Chaouia x MO Constantine: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 USM Alger x AS Aïn M'lila: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 USM Blida x JS Kabylie: "decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherr" -> "decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'; data entre 11/06/1998 e 12/06/"
+    1997/98 USM El Harrach x CS Constantine: "decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0, abandoned in 80' at 1-0" -> "decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0, abandoned in 80' at 1-0; data entre 11/06/1998 e 12/06/1998 (a página dá só o i"
+    1997/98 WA Boufarik x USM Blida: '' -> 'data entre 28/05/1998 e 29/05/1998 (a página dá só o intervalo)'
+    1997/98 WA Boufarik x USM Blida: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1997/98 WA Tlemcen x CR Belouizdad: '' -> 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+    1998/99 ES Mostaganem x MC Oran: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 IRB Hadjout x CR Belouizdad: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 JSM Tiaret x GC Mascara: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 MC Alger x USM Alger: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 RC Kouba x USM Blida: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 SA Mohammadia x WA Boufarik: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 WA Tlemcen x ASM Oran: '' -> 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    2000/01 CA Batna x JSM Béjaïa: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 ES Sétif x WA Tlemcen: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 JS Kabylie x ASM Oran: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 MC Alger x USM El Harrach: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 MC Oran x AS Aïn M'lila: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 MO Constantine x USM Blida: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 USM Annaba x CS Constantine: '' -> 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2001/02 AS Aïn M'lila x RC Kouba: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 CR Belouizdad x USM Annaba: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 JS Kabylie x CA Bordj Bou Arréridj: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 JSM Béjaïa x ES Sétif: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 USM Alger x ASM Oran: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 USM Blida x MO Constantine: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 WA Tlemcen x CA Batna: '' -> 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+  -- data_sumiu_entre (1)
+    1997/98 WA Boufarik x USM Blida r14->14 rsssf:alg98:335 ogol:10688579: '1998-06-11' -> '' | obs 'data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)'
+  -- data_igual_com_entre (21)
+    1998/99 ES Mostaganem x MC Oran rsssf:alg99:676 ogol:10687851: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 IRB Hadjout x CR Belouizdad rsssf:alg99:675 ogol:10687850: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 JSM Tiaret x GC Mascara rsssf:alg99:673 ogol:10687849: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 MC Alger x USM Alger rsssf:alg99:668 ogol:10687846: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 RC Kouba x USM Blida rsssf:alg99:671 ogol:10687848: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 SA Mohammadia x WA Boufarik rsssf:alg99:677 ogol:10687852: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    1998/99 WA Tlemcen x ASM Oran rsssf:alg99:669 ogol:10687847: 1999-02-18 | 'data entre 18/02/1999 e 19/02/1999 (a página dá só o intervalo)'
+    2000/01 CA Batna x JSM Béjaïa rsssf:alg01:502 ogol:10686273: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 ES Sétif x WA Tlemcen rsssf:alg01:498 ogol:10686271: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 JS Kabylie x ASM Oran rsssf:alg01:492 ogol:10686268: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 MC Alger x USM El Harrach rsssf:alg01:494 ogol:10686269: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 MC Oran x AS Aïn M'lila rsssf:alg01:496 ogol:10686270: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 MO Constantine x USM Blida rsssf:alg01:504 ogol:10686274: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2000/01 USM Annaba x CS Constantine rsssf:alg01:500 ogol:10686272: 2001-04-13 | 'data entre 13/04/2001 e 17/04/2001 (a página dá só o intervalo)'
+    2001/02 AS Aïn M'lila x RC Kouba rsssf:alg02:263 ogol:10685860: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 CR Belouizdad x USM Annaba rsssf:alg02:257 ogol:10685857: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 JS Kabylie x CA Bordj Bou Arréridj rsssf:alg02:261 ogol:10685859: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 JSM Béjaïa x ES Sétif rsssf:alg02:267 ogol:10685862: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 USM Alger x ASM Oran rsssf:alg02:255 ogol:10685856: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 USM Blida x MO Constantine rsssf:alg02:265 ogol:10685861: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+    2001/02 WA Tlemcen x CA Batna rsssf:alg02:259 ogol:10685858: 2001-12-13 | 'data entre 13/12/2001 e 14/12/2001 (a página dá só o intervalo)'
+== D-228 no atual: 37 com 'data entre' (1 sem data, 36 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 71 / atual 69
+== banco: 15226 jogos; (jogo, data) iguais à base 15226, iguais ao atual 15201; campeões do banco = do atual em 64/64

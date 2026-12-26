@@ -428,3 +428,26 @@ banco e painel 112 abertos.
 `achados.csv` em 25/12: 3009 achados, 935 abertos (97 altos, 372 médios, 466 baixos), 1638 corrigidos, 436 `nao-e-erro`.
 Abertos por dono: América do Sul 270, África 186, Brasil 173, banco e painel 110, Ásia 109,
 Europa 48, CONCACAF 29, Oceania 10.
+
+## 20. Reconferências de 25/12 e Europa lote 1 (25 e 26/12/2026)
+
+- **Agente 1:** a52259da conferido (T8): os 5 ids corrigidos e as 17 recargas da CONCACAF iguais ao pacote; novos RC5-214 a
+  RC5-217 (RC5-215: "nullº" nas linhas sem posição).
+- **Ásia (AS3 a AS5):** 109 ids contra 16/12: 93 corrigidos, nenhum alto aberto; novos RC5-213, 218, 219, 222, 223. Depois
+  disso a coleta mandou os ajustes de fonte de 25/12 (partes 1 e 2), ainda não revisados: as 5 ligas esperam.
+- **Oceania (OC8):** fcad2ea4 contra a66277554: 4 de 10 corrigidos; D-228 aplicada (1.088 jogos); novos RC5-224 a 226;
+  liberada a recarga das 12 do site.
+- **África (AF5 a AF8):** 186 ids contra 16/12: 176 corrigidos, nenhum alto aberto, nenhuma regressão nas 15 do site; novos
+  RC5-220, 221, 229, 230, 232 a 240.
+- **CONCACAF (CC16, CC17):** e0e2d069 contra a66277554: 25 corrigidos, 3 abertos sem fonte; nenhuma regressão nas 41; novos
+  RC5-227, 228, 231. A CONCACAF fica com 6 abertos e nenhum alto.
+- **Europa, lote 1 (1ª revisão das 9 da antiga URSS):** urs-1 (15 achados, 1 alto), rus-1 (11, 2), ukr-1 (14, 1), blr-1
+  (8, 0), kaz-1 (24, 6), geo-1 (11, 0), arm-1 (15, 1), aze-1 (14, 3), mda-1 (6, 1): 118 achados, 15 altos. Defeitos comuns:
+  rebaixado por ausência, ordem da Wikipédia en, ULTIMA_FASE vazio, W.O. da matriz sem "awd", datas do ogol, nomes de época.
+- **Decisões:** D-230 a D-247 (26/12, recomendação): a D-230 é a regra de identidade da Europa (refundação = outro clube);
+  D-245 a D-247 são regras comuns (dia de fonte independente dentro do intervalo; dia com "?"; D-02 por pontos por jogo).
+- Recados: seis seções de 26/12 em `recado-rc6-2026-12-15.md`. Roteiros: `revisao/RC6/brutos/`.
+
+`achados.csv` em 26/12: 3155 achados, 745 abertos (77 altos, 296 médios, 372 baixos), 1939 corrigidos, 471 `nao-e-erro`.
+Abertos por dono: América do Sul 270, Brasil 173, Europa 140, banco e painel 112, África 19,
+Ásia 16, Oceania 9, CONCACAF 6.

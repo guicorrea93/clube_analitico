@@ -1,0 +1,433 @@
+clubes.csv: 44 -> 42; sumidos: ['Kelantan Darul Naim', 'Royal Malaysian Air Force']; novos: []
+partidas: 3880 -> 4063; classificacao: 550 -> 550
+artilheiros: 6 -> 16; gols: 1596 -> 1596
+
+== por edição (só o que mudou) ==
+1982: ncl_ed '3'->'16'
+1986: pv ''->'3'
+1987: jogos 0->136; gols 0->391; dmin ''->'1987-06-12'; dmax ''->'1987-09-03'; pv ''->'3'
+1988: clubes sumidos ['Royal Malaysian Air Force'] novos ['ATM']; rebaixados sumidos [] novos ['ATM', 'Brunei FA', 'Melaka United', 'Negeri Sembilan', 'Perak', 'Perlis', 'Sabah', 'Terengganu']
+1989: jogos 25->72; gols 62->202; dmax '1989-07-30'->'1989-10-29'; rebaixados sumidos [] novos ['Kelantan', 'Penang']
+1990: pv '3'->'2'; rebaixados sumidos [] novos ['Perlis', 'Sarawak']
+1991: pv ''->'2'
+1992: rebaixados sumidos [] novos ['Sabah']
+1995: pv ''->'3'
+1997: rebaixados sumidos [] novos ['Johor FA', 'Kelantan']
+1999: pv ''->'3'; rebaixados sumidos [] novos ['Kedah Darul Aman']
+2001: gols 361->362
+2003: rebaixados sumidos [] novos ["Johor Darul Ta'zim", 'Kelantan', 'Melaka Telekom']
+2004: rebaixados sumidos [] novos ['Kedah Darul Aman', 'Sarawak']
+2006/07: rebaixados sumidos [] novos ['Melaka United']
+2009: rebaixados sumidos ['Sri Pahang'] novos []
+2011: rebaixados sumidos [] novos ['Perlis', 'Sri Pahang']
+2012: rebaixados sumidos [] novos ['Kedah Darul Aman', 'Sabah', 'Sarawak']
+2015: rebaixados sumidos [] novos ['ATM']
+2017: dmax '2017-11-04'->'2017-10-28'
+2023: clubes sumidos ['Kelantan Darul Naim'] novos ['Kelantan The Real Warriors']
+2024/25: clubes sumidos ['Kelantan Darul Naim'] novos ['Kelantan The Real Warriors']
+
+== jogos: 71 só na base, 254 só no atual (chave temporada+data+clubes+placar) ==
+  - 1989 | 1989-07-01 | Kuala Lumpur City | Selangor | 3 | 0
+  - 1989 | 1989-07-05 | Sri Pahang | Johor FA | 2 | 0
+  - 2001 | 2001-07-14 | Melaka United | Kelantan | 1 | 1
+  - 2009 | 2009-01-03 | Kelantan | Plus FC | 1 | 0
+  - 2010 | 2010-07-20 | Johor Darul Ta'zim | T-Team | 2 | 2
+  - 2010 | 2010-07-20 | Kuala Lumpur City | Kelantan | 0 | 2
+  - 2010 | 2010-07-20 | Negeri Sembilan | Perak | 0 | 0
+  - 2010 | 2010-07-20 | Plus FC | Kedah Darul Aman | 1 | 1
+  - 2010 | 2010-07-20 | Selangor | Penang | 3 | 0
+  - 2010 | 2010-07-20 | Sri Pahang | Perlis | 3 | 2
+  - 2010 | 2010-07-20 | Terengganu | Johor FA | 2 | 0
+  - 2017 | 2017-01-21 | Kelantan | Melaka United | 0 | 2
+  - 2017 | 2017-04-21 | Kelantan | Johor Darul Ta'zim | 2 | 3
+  - 2017 | 2017-05-10 | PKNS | Kedah Darul Aman | 4 | 4
+  - 2017 | 2017-05-10 | Sarawak | Selangor | 1 | 1
+  - 2017 | 2017-11-04 | Kedah Darul Aman | Johor Darul Ta'zim | 0 | 0
+  - 2018 | 2018-03-17 | PKNS | Kelantan | 1 | 0
+  - 2019 | 2019-04-19 | Johor Darul Ta'zim | PKNS | 3 | 1
+  - 2019 | 2019-04-30 | PKNP | Perak | 0 | 4
+  - 2019 | 2019-06-16 | Petaling Jaya City | Perak | 0 | 1
+  - 2019 | 2019-07-10 | Johor Darul Ta'zim | Petaling Jaya City | 0 | 1
+  - 2023 | 2023-02-26 | Selangor | Kelantan Darul Naim | 1 | 0
+  - 2023 | 2023-03-01 | Sabah | Kelantan Darul Naim | 3 | 1
+  - 2023 | 2023-03-04 | Kelantan Darul Naim | Perak | 0 | 0
+  - 2023 | 2023-03-13 | Kelantan Darul Naim | Kedah Darul Aman | 2 | 3
+  - 2023 | 2023-03-18 | PDRM | Kelantan Darul Naim | 2 | 0
+  - 2023 | 2023-03-31 | Terengganu | Kelantan Darul Naim | 2 | 1
+  - 2023 | 2023-04-05 | Kuching City | Kelantan Darul Naim | 1 | 1
+  - 2023 | 2023-04-10 | Sri Pahang | Kelantan Darul Naim | 1 | 0
+  - 2023 | 2023-04-18 | Penang | Kelantan Darul Naim | 2 | 0
+  - 2023 | 2023-05-13 | Johor Darul Ta'zim | Kelantan Darul Naim | 6 | 0
+  - 2023 | 2023-05-20 | Kelantan Darul Naim | Kuala Lumpur City | 1 | 3
+  - 2023 | 2023-05-23 | Negeri Sembilan | Kelantan Darul Naim | 3 | 3
+  - 2023 | 2023-06-02 | Kelantan Darul Naim | Kelantan | 4 | 1
+  - 2023 | 2023-06-07 | Kelantan Darul Naim | Selangor | 1 | 7
+  - 2023 | 2023-06-26 | Kelantan Darul Naim | Sabah | 0 | 3
+  - 2023 | 2023-07-07 | Perak | Kelantan Darul Naim | 1 | 1
+  - 2023 | 2023-07-14 | Kedah Darul Aman | Kelantan Darul Naim | 3 | 1
+  - 2023 | 2023-07-28 | Kelantan Darul Naim | PDRM | 2 | 2
+  - 2023 | 2023-08-08 | Kelantan Darul Naim | Terengganu | 1 | 4
+  - 2023 | 2023-08-27 | Kelantan Darul Naim | Sri Pahang | 1 | 5
+  - 2023 | 2023-09-04 | Kelantan Darul Naim | Kuching City | 2 | 1
+  - 2023 | 2023-10-01 | Kelantan Darul Naim | Penang | 1 | 0
+  - 2023 | 2023-10-28 | Kelantan Darul Naim | Johor Darul Ta'zim | 0 | 2
+  - 2023 | 2023-11-26 | Kuala Lumpur City | Kelantan Darul Naim | 3 | 0
+  - 2023 | 2023-12-01 | Kelantan Darul Naim | Negeri Sembilan | 0 | 4
+  - 2023 | 2023-12-16 | Kelantan | Kelantan Darul Naim | 2 | 6
+  - 2024/25 | 2024-05-11 | Sri Pahang | Kelantan Darul Naim | 1 | 0
+  - 2024/25 | 2024-05-17 | Kelantan Darul Naim | Sabah | 2 | 3
+  - 2024/25 | 2024-05-24 | Terengganu | Kelantan Darul Naim | 3 | 0
+  - 2024/25 | 2024-06-23 | Kelantan Darul Naim | PDRM | 1 | 0
+  - 2024/25 | 2024-07-12 | Kedah Darul Aman | Kelantan Darul Naim | 3 | 0
+  - 2024/25 | 2024-07-26 | Kelantan Darul Naim | Perak | 1 | 3
+  - 2024/25 | 2024-08-01 | Penang | Kelantan Darul Naim | 3 | 0
+  - 2024/25 | 2024-08-10 | Selangor | Kelantan Darul Naim | 2 | 0
+  - 2024/25 | 2024-08-26 | Kuching City | Kelantan Darul Naim | 1 | 0
+  - 2024/25 | 2024-09-22 | Kelantan Darul Naim | Johor Darul Ta'zim | 1 | 6
+  - 2024/25 | 2024-09-27 | Negeri Sembilan | Kelantan Darul Naim | 2 | 3
+  - 2024/25 | 2024-10-18 | Kelantan Darul Naim | Kuala Lumpur City | 1 | 3
+  - 2024/25 | 2024-10-25 | Kelantan Darul Naim | Sri Pahang | 1 | 1
+  - 2024/25 | 2024-11-03 | Sabah | Kelantan Darul Naim | 4 | 1
+  - 2024/25 | 2024-12-04 | Kelantan Darul Naim | Terengganu | 1 | 2
+  - 2024/25 | 2024-12-18 | PDRM | Kelantan Darul Naim | 5 | 0
+  - 2024/25 | 2025-01-10 | Kelantan Darul Naim | Kedah Darul Aman | 0 | 1
+  - 2024/25 | 2025-01-26 | Perak | Kelantan Darul Naim | 7 | 0
+  - 2024/25 | 2025-02-07 | Kelantan Darul Naim | Penang | 1 | 6
+  - 2024/25 | 2025-02-26 | Kelantan Darul Naim | Kuching City | 0 | 3
+  - 2024/25 | 2025-03-08 | Kelantan Darul Naim | Selangor | 0 | 7
+  - 2024/25 | 2025-04-10 | Johor Darul Ta'zim | Kelantan Darul Naim | 9 | 0
+  - 2024/25 | 2025-04-13 | Kelantan Darul Naim | Negeri Sembilan | 1 | 2
+  - 2024/25 | 2025-04-20 | Kuala Lumpur City | Kelantan Darul Naim | 5 | 2
+  + 1987 | 1987-06-12 | Brunei FA | Sri Pahang | 0 | 3
+  + 1987 | 1987-06-12 | Kedah Darul Aman | Sarawak | 2 | 1
+  + 1987 | 1987-06-12 | Kuala Lumpur City | ATM | 4 | 0
+  + 1987 | 1987-06-13 | Perlis | Selangor | 1 | 1
+  + 1987 | 1987-06-14 | Melaka United | Johor FA | 0 | 1
+  + 1987 | 1987-06-14 | Penang | Sarawak | 3 | 2
+  + 1987 | 1987-06-15 | Brunei FA | Terengganu | 1 | 1
+  + 1987 | 1987-06-15 | Sabah | Sri Pahang | 0 | 1
+  + 1987 | 1987-06-16 | Kedah Darul Aman | Perak | 3 | 0
+  + 1987 | 1987-06-16 | Negeri Sembilan | Melaka United | 6 | 1
+  + 1987 | 1987-06-17 | ATM | Kelantan | 1 | 2
+  + 1987 | 1987-06-17 | Sabah | Terengganu | 1 | 0
+  + 1987 | 1987-06-19 | Selangor | Penang | 5 | 0
+  + 1987 | 1987-06-20 | Perlis | Kedah Darul Aman | 1 | 0
+  + 1987 | 1987-06-21 | Johor FA | Penang | 3 | 1
+  + 1987 | 1987-06-21 | Negeri Sembilan | Kuala Lumpur City | 1 | 7
+  + 1987 | 1987-06-21 | Sarawak | Kelantan | 1 | 1
+  + 1987 | 1987-06-21 | Sri Pahang | Singapore FA | 2 | 0
+  + 1987 | 1987-06-22 | Sabah | Brunei FA | 0 | 0
+  + 1987 | 1987-06-23 | Kedah Darul Aman | ATM | 0 | 0
+  + 1987 | 1987-06-23 | Perak | Perlis | 0 | 1
+  + 1987 | 1987-06-26 | Kelantan | Singapore FA | 0 | 1
+  + 1987 | 1987-06-27 | Perak | Kuala Lumpur City | 0 | 0
+  + 1987 | 1987-06-28 | Johor FA | Brunei FA | 5 | 0
+  + 1987 | 1987-06-28 | Melaka United | Sabah | 0 | 1
+  + 1987 | 1987-06-28 | Penang | Sri Pahang | 0 | 2
+  + 1987 | 1987-06-28 | Sarawak | ATM | 0 | 1
+  + 1987 | 1987-06-28 | Selangor | Negeri Sembilan | 3 | 0
+  + 1987 | 1987-06-30 | Johor FA | Sabah | 2 | 2
+  + 1987 | 1987-06-30 | Kuala Lumpur City | Perlis | 4 | 0
+  + 1987 | 1987-06-30 | Melaka United | Brunei FA | 0 | 3
+  + 1987 | 1987-06-30 | Singapore FA | Perak | 5 | 1
+  + 1987 | 1987-06-30 | Terengganu | Kedah Darul Aman | 1 | 1
+  + 1987 | 1987-07-03 | Kedah Darul Aman | Johor FA | 0 | 0
+  + 1987 | 1987-07-03 | Negeri Sembilan | Singapore FA | 0 | 4
+  + 1987 | 1987-07-03 | Penang | ATM | 1 | 0
+  + 1987 | 1987-07-03 | Perak | Kelantan | 2 | 1
+  + 1987 | 1987-07-03 | Perlis | Brunei FA | 2 | 0
+  + 1987 | 1987-07-03 | Sri Pahang | Kuala Lumpur City | 3 | 0
+  + 1987 | 1987-07-03 | Terengganu | Sarawak | 4 | 1
+  + 1987 | 1987-07-05 | Perlis | Johor FA | 0 | 1
+  + 1987 | 1987-07-05 | Selangor | Kelantan | 1 | 2
+  + 1987 | 1987-07-05 | Singapore FA | Melaka United | 4 | 2
+  + 1987 | 1987-07-05 | Sri Pahang | Sarawak | 4 | 0
+  + 1987 | 1987-07-07 | Kuala Lumpur City | Terengganu | 1 | 2
+  + 1987 | 1987-07-10 | Brunei FA | Singapore FA | 0 | 3
+  + 1987 | 1987-07-10 | Kedah Darul Aman | Sri Pahang | 0 | 0
+  + 1987 | 1987-07-10 | Negeri Sembilan | Perlis | 1 | 2
+  + 1987 | 1987-07-10 | Terengganu | Kelantan | 1 | 1
+  + 1987 | 1987-07-12 | ATM | Selangor | 0 | 2
+  + 1987 | 1987-07-12 | Johor FA | Kuala Lumpur City | 1 | 2
+  + 1987 | 1987-07-12 | Melaka United | Penang | 2 | 2
+  + 1987 | 1987-07-13 | Brunei FA | Perak | 3 | 2
+  + 1987 | 1987-07-13 | Sabah | Singapore FA | 1 | 2
+  + 1987 | 1987-07-13 | Sarawak | Perlis | 2 | 1
+  + 1987 | 1987-07-14 | Kelantan | Negeri Sembilan | 4 | 0
+  + 1987 | 1987-07-15 | Sabah | Perak | 2 | 2
+  + 1987 | 1987-07-16 | Singapore FA | Terengganu | 0 | 1
+  + 1987 | 1987-07-17 | Johor FA | ATM | 3 | 0
+  + 1987 | 1987-07-17 | Kelantan | Sri Pahang | 3 | 1
+  + 1987 | 1987-07-17 | Melaka United | Kedah Darul Aman | 1 | 3
+  + 1987 | 1987-07-17 | Selangor | Sarawak | 3 | 0
+  + 1987 | 1987-07-18 | Perlis | Sabah | 2 | 1
+  + 1987 | 1987-07-19 | Kelantan | Penang | 4 | 0
+  + 1987 | 1987-07-19 | Negeri Sembilan | Terengganu | 0 | 5
+  + 1987 | 1987-07-19 | Perak | Sarawak | 5 | 0
+  + 1987 | 1987-07-19 | Selangor | Kedah Darul Aman | 0 | 0
+  + 1987 | 1987-07-20 | Kuala Lumpur City | Sabah | 5 | 0
+  + 1987 | 1987-07-22 | ATM | Melaka United | 3 | 1
+  + 1987 | 1987-07-24 | Kedah Darul Aman | Penang | 4 | 0
+  + 1987 | 1987-07-24 | Perak | Sri Pahang | 1 | 5
+  + 1987 | 1987-07-24 | Terengganu | Selangor | 1 | 0
+  + 1987 | 1987-07-25 | Perlis | Melaka United | 3 | 1
+  + 1987 | 1987-07-26 | Penang | Kuala Lumpur City | 1 | 2
+  + 1987 | 1987-07-26 | Sarawak | Sabah | 2 | 0
+  + 1987 | 1987-07-28 | Melaka United | Perak | 1 | 1
+  + 1987 | 1987-07-28 | Sri Pahang | Negeri Sembilan | 2 | 0
+  + 1987 | 1987-07-29 | Singapore FA | Kedah Darul Aman | 2 | 0
+  + 1987 | 1987-07-31 | Brunei FA | Kedah Darul Aman | 2 | 2
+  + 1987 | 1987-07-31 | Johor FA | Kelantan | 5 | 0
+  + 1987 | 1987-08-01 | Penang | Perlis | 0 | 2
+  + 1987 | 1987-08-01 | Selangor | Perak | 5 | 0
+  + 1987 | 1987-08-02 | Kuala Lumpur City | Singapore FA | 2 | 1
+  + 1987 | 1987-08-02 | Melaka United | Kelantan | 1 | 2
+  + 1987 | 1987-08-02 | Negeri Sembilan | Johor FA | 0 | 4
+  + 1987 | 1987-08-02 | Sri Pahang | Terengganu | 2 | 0
+  + 1987 | 1987-08-03 | Sabah | Kedah Darul Aman | 0 | 3
+  + 1987 | 1987-08-05 | Brunei FA | Sarawak | 1 | 0
+  + 1987 | 1987-08-07 | Kelantan | Kuala Lumpur City | 0 | 0
+  + 1987 | 1987-08-07 | Perlis | ATM | 2 | 0
+  + 1987 | 1987-08-07 | Terengganu | Melaka United | 1 | 0
+  + 1987 | 1987-08-08 | Brunei FA | Selangor | 0 | 1
+  + 1987 | 1987-08-08 | Sabah | Penang | 2 | 1
+  + 1987 | 1987-08-09 | Johor FA | Sri Pahang | 2 | 1
+  + 1987 | 1987-08-09 | Perak | ATM | 1 | 0
+  + 1987 | 1987-08-09 | Sarawak | Negeri Sembilan | 1 | 0
+  + 1987 | 1987-08-10 | Brunei FA | Penang | 2 | 0
+  + 1987 | 1987-08-10 | Kelantan | Kedah Darul Aman | 0 | 0
+  + 1987 | 1987-08-10 | Sabah | Selangor | 1 | 1
+  + 1987 | 1987-08-12 | Kuala Lumpur City | Melaka United | 4 | 0
+  + 1987 | 1987-08-14 | Sarawak | Johor FA | 2 | 1
+  + 1987 | 1987-08-14 | Sri Pahang | ATM | 4 | 1
+  + 1987 | 1987-08-14 | Terengganu | Perak | 1 | 1
+  + 1987 | 1987-08-15 | Kuala Lumpur City | Selangor | 2 | 0
+  + 1987 | 1987-08-15 | Perlis | Kelantan | 2 | 0
+  + 1987 | 1987-08-16 | ATM | Negeri Sembilan | 0 | 0
+  + 1987 | 1987-08-16 | Penang | Singapore FA | 2 | 1
+  + 1987 | 1987-08-16 | Sarawak | Melaka United | 3 | 0
+  + 1987 | 1987-08-18 | Kuala Lumpur City | Brunei FA | 1 | 1
+  + 1987 | 1987-08-19 | Perak | Negeri Sembilan | 4 | 0
+  + 1987 | 1987-08-19 | Selangor | Johor FA | 2 | 1
+  + 1987 | 1987-08-20 | Singapore FA | Sarawak | 4 | 0
+  + 1987 | 1987-08-21 | ATM | Terengganu | 1 | 4
+  + 1987 | 1987-08-21 | Kedah Darul Aman | Kuala Lumpur City | 2 | 1
+  + 1987 | 1987-08-21 | Kelantan | Brunei FA | 6 | 0
+  + 1987 | 1987-08-21 | Negeri Sembilan | Sabah | 1 | 2
+  + 1987 | 1987-08-22 | Johor FA | Perak | 2 | 0
+  + 1987 | 1987-08-23 | Kelantan | Sabah | 6 | 0
+  + 1987 | 1987-08-23 | Negeri Sembilan | Brunei FA | 1 | 1
+  + 1987 | 1987-08-23 | Penang | Terengganu | 2 | 1
+  + 1987 | 1987-08-23 | Selangor | Sri Pahang | 1 | 2
+  + 1987 | 1987-08-23 | Singapore FA | Perlis | 2 | 1
+  + 1987 | 1987-08-25 | Singapore FA | Johor FA | 1 | 2
+  + 1987 | 1987-08-26 | ATM | Brunei FA | 1 | 0
+  + 1987 | 1987-08-26 | Melaka United | Selangor | 0 | 4
+  + 1987 | 1987-08-28 | ATM | Sabah | 2 | 4
+  + 1987 | 1987-08-28 | Kedah Darul Aman | Negeri Sembilan | 2 | 0
+  + 1987 | 1987-08-28 | Perak | Penang | 2 | 2
+  + 1987 | 1987-08-28 | Sri Pahang | Perlis | 1 | 1
+  + 1987 | 1987-08-28 | Terengganu | Johor FA | 2 | 0
+  + 1987 | 1987-08-30 | Penang | Negeri Sembilan | 3 | 0
+  + 1987 | 1987-08-30 | Sarawak | Kuala Lumpur City | 1 | 2
+  + 1987 | 1987-08-30 | Singapore FA | Selangor | 2 | 1
+  + 1987 | 1987-08-30 | Sri Pahang | Melaka United | 2 | 1
+  + 1987 | 1987-08-30 | Terengganu | Perlis | 2 | 1
+  + 1987 | 1987-09-03 | Singapore FA | ATM | 3 | 0
+  + 1989 | 1989-07-01 | Selangor | Kuala Lumpur City | 0 | 3
+  + 1989 | 1989-07-05 | Sri Pahang | Johor FA | 2 | 1
+  + 1989 | 1989-09-03 | Johor FA | Sarawak | 4 | 0
+  + 1989 | 1989-09-03 | Kedah Darul Aman | Kelantan | 2 | 0
+  + 1989 | 1989-09-03 | Selangor | Singapore FA | 1 | 0
+  + 1989 | 1989-09-05 | Sri Pahang | Sarawak | 7 | 1
+  + 1989 | 1989-09-06 | Penang | Selangor | 0 | 2
+  + 1989 | 1989-09-06 | Singapore FA | Johor FA | 1 | 1
+  + 1989 | 1989-09-08 | Kelantan | Sri Pahang | 0 | 0
+  + 1989 | 1989-09-10 | Johor FA | Penang | 2 | 2
+  + 1989 | 1989-09-12 | Kedah Darul Aman | Singapore FA | 2 | 1
+  + 1989 | 1989-09-12 | Kuala Lumpur City | Kelantan | 3 | 0
+  + 1989 | 1989-09-16 | Singapore FA | Kedah Darul Aman | 3 | 1
+  + 1989 | 1989-09-17 | Kelantan | Kuala Lumpur City | 0 | 4
+  + 1989 | 1989-09-17 | Penang | Johor FA | 0 | 4
+  + 1989 | 1989-09-17 | Sarawak | Sri Pahang | 2 | 0
+  + 1989 | 1989-09-20 | Johor FA | Selangor | 0 | 1
+  + 1989 | 1989-09-20 | Kedah Darul Aman | Penang | 2 | 1
+  + 1989 | 1989-09-20 | Sri Pahang | Singapore FA | 3 | 3
+  + 1989 | 1989-09-24 | Penang | Sri Pahang | 0 | 1
+  + 1989 | 1989-09-24 | Sarawak | Kelantan | 1 | 0
+  + 1989 | 1989-09-24 | Selangor | Kedah Darul Aman | 2 | 0
+  + 1989 | 1989-09-24 | Singapore FA | Kuala Lumpur City | 1 | 1
+  + 1989 | 1989-09-29 | Kedah Darul Aman | Johor FA | 1 | 2
+  + 1989 | 1989-09-29 | Kelantan | Singapore FA | 3 | 1
+  + 1989 | 1989-10-01 | Sri Pahang | Kuala Lumpur City | 3 | 1
+  + 1989 | 1989-10-06 | Kuala Lumpur City | Sarawak | 7 | 1
+  + 1989 | 1989-10-08 | Johor FA | Sri Pahang | 1 | 0
+  + 1989 | 1989-10-08 | Kelantan | Penang | 1 | 0
+  + 1989 | 1989-10-08 | Kuala Lumpur City | Selangor | 0 | 1
+  + 1989 | 1989-10-08 | Singapore FA | Sarawak | 1 | 2
+  + 1989 | 1989-10-11 | Penang | Singapore FA | 2 | 0
+  + 1989 | 1989-10-11 | Selangor | Kelantan | 4 | 1
+  + 1989 | 1989-10-11 | Sri Pahang | Kedah Darul Aman | 1 | 2
+  + 1989 | 1989-10-13 | Kuala Lumpur City | Johor FA | 3 | 1
+  + 1989 | 1989-10-14 | Sri Pahang | Selangor | 0 | 1
+  + 1989 | 1989-10-15 | Johor FA | Kelantan | 2 | 1
+  + 1989 | 1989-10-15 | Kedah Darul Aman | Kuala Lumpur City | 2 | 0
+  + 1989 | 1989-10-15 | Sarawak | Penang | 3 | 2
+  + 1989 | 1989-10-21 | Kelantan | Kedah Darul Aman | 0 | 0
+  + 1989 | 1989-10-22 | Kuala Lumpur City | Penang | 2 | 1
+  + 1989 | 1989-10-22 | Sarawak | Johor FA | 2 | 2
+  + 1989 | 1989-10-22 | Singapore FA | Selangor | 0 | 1
+  + 1989 | 1989-10-25 | Selangor | Penang | 2 | 2
+  + 1989 | 1989-10-26 | Kuala Lumpur City | Sri Pahang | 1 | 0
+  + 1989 | 1989-10-27 | Johor FA | Singapore FA | 2 | 1
+  + 1989 | 1989-10-27 | Kedah Darul Aman | Sarawak | 4 | 1
+  + 1989 | 1989-10-29 | Selangor | Sarawak | 8 | 0
+  + 1989 | 1989-10-29 | Sri Pahang | Kelantan | 1 | 0
+  + 2001 | 2001-07-14 | Melaka United | Kelantan | 2 | 1
+  + 2009 | 2009-05-26 | Kelantan | Plus FC | 1 | 0
+  + 2010 | 2010-07-17 | Johor Darul Ta'zim | T-Team | 2 | 2
+  + 2010 | 2010-07-17 | Kuala Lumpur City | Kelantan | 0 | 2
+  + 2010 | 2010-07-17 | Negeri Sembilan | Perak | 0 | 0
+  + 2010 | 2010-07-17 | Plus FC | Kedah Darul Aman | 1 | 1
+  + 2010 | 2010-07-17 | Selangor | Penang | 3 | 0
+  + 2010 | 2010-07-17 | Sri Pahang | Perlis | 3 | 2
+  + 2010 | 2010-07-17 | Terengganu | Johor FA | 2 | 0
+  + 2017 | 2017-02-21 | Kelantan | Melaka United | 0 | 2
+  + 2017 | 2017-04-12 | Kelantan | Johor Darul Ta'zim | 2 | 3
+  + 2017 | 2017-05-09 | PKNS | Kedah Darul Aman | 4 | 4
+  + 2017 | 2017-05-09 | Sarawak | Selangor | 1 | 1
+  + 2017 | 2017-10-28 | Kedah Darul Aman | Johor Darul Ta'zim | 0 | 0
+  + 2018 | 2018-03-09 | PKNS | Kelantan | 1 | 0
+  + 2019 | 2019-04-20 | Johor Darul Ta'zim | PKNS | 3 | 1
+  + 2019 | 2019-04-27 | PKNP | Perak | 0 | 4
+  + 2019 | 2019-06-14 | Petaling Jaya City | Perak | 0 | 1
+  + 2019 | 2019-07-16 | Johor Darul Ta'zim | Petaling Jaya City | 0 | 1
+  + 2023 | 2023-02-26 | Selangor | Kelantan The Real Warriors | 1 | 0
+  + 2023 | 2023-03-01 | Sabah | Kelantan The Real Warriors | 3 | 1
+  + 2023 | 2023-03-04 | Kelantan The Real Warriors | Perak | 0 | 0
+  + 2023 | 2023-03-13 | Kelantan The Real Warriors | Kedah Darul Aman | 2 | 3
+  + 2023 | 2023-03-18 | PDRM | Kelantan The Real Warriors | 2 | 0
+  + 2023 | 2023-03-31 | Terengganu | Kelantan The Real Warriors | 2 | 1
+  + 2023 | 2023-04-05 | Kuching City | Kelantan The Real Warriors | 1 | 1
+  + 2023 | 2023-04-10 | Sri Pahang | Kelantan The Real Warriors | 1 | 0
+  + 2023 | 2023-04-18 | Penang | Kelantan The Real Warriors | 2 | 0
+  + 2023 | 2023-05-13 | Johor Darul Ta'zim | Kelantan The Real Warriors | 6 | 0
+  + 2023 | 2023-05-20 | Kelantan The Real Warriors | Kuala Lumpur City | 1 | 3
+  + 2023 | 2023-05-23 | Negeri Sembilan | Kelantan The Real Warriors | 3 | 3
+  + 2023 | 2023-06-02 | Kelantan The Real Warriors | Kelantan | 4 | 1
+  + 2023 | 2023-06-07 | Kelantan The Real Warriors | Selangor | 1 | 7
+  + 2023 | 2023-06-26 | Kelantan The Real Warriors | Sabah | 0 | 3
+  + 2023 | 2023-07-07 | Perak | Kelantan The Real Warriors | 1 | 1
+  + 2023 | 2023-07-14 | Kedah Darul Aman | Kelantan The Real Warriors | 3 | 1
+  + 2023 | 2023-07-28 | Kelantan The Real Warriors | PDRM | 2 | 2
+  + 2023 | 2023-08-08 | Kelantan The Real Warriors | Terengganu | 1 | 4
+  + 2023 | 2023-08-27 | Kelantan The Real Warriors | Sri Pahang | 1 | 5
+  + 2023 | 2023-09-04 | Kelantan The Real Warriors | Kuching City | 2 | 1
+  + 2023 | 2023-10-01 | Kelantan The Real Warriors | Penang | 1 | 0
+  + 2023 | 2023-10-28 | Kelantan The Real Warriors | Johor Darul Ta'zim | 0 | 2
+  + 2023 | 2023-11-26 | Kuala Lumpur City | Kelantan The Real Warriors | 3 | 0
+  + 2023 | 2023-12-01 | Kelantan The Real Warriors | Negeri Sembilan | 0 | 4
+  + 2023 | 2023-12-16 | Kelantan | Kelantan The Real Warriors | 2 | 6
+  + 2024/25 | 2024-05-11 | Sri Pahang | Kelantan The Real Warriors | 1 | 0
+  + 2024/25 | 2024-05-17 | Kelantan The Real Warriors | Sabah | 2 | 3
+  + 2024/25 | 2024-05-24 | Terengganu | Kelantan The Real Warriors | 3 | 0
+  + 2024/25 | 2024-06-23 | Kelantan The Real Warriors | PDRM | 1 | 0
+  + 2024/25 | 2024-07-12 | Kedah Darul Aman | Kelantan The Real Warriors | 3 | 0
+  + 2024/25 | 2024-07-26 | Kelantan The Real Warriors | Perak | 1 | 3
+  + 2024/25 | 2024-08-01 | Penang | Kelantan The Real Warriors | 3 | 0
+  + 2024/25 | 2024-08-10 | Selangor | Kelantan The Real Warriors | 2 | 0
+  + 2024/25 | 2024-08-26 | Kuching City | Kelantan The Real Warriors | 1 | 0
+  + 2024/25 | 2024-09-22 | Kelantan The Real Warriors | Johor Darul Ta'zim | 1 | 6
+  + 2024/25 | 2024-09-27 | Negeri Sembilan | Kelantan The Real Warriors | 2 | 3
+  + 2024/25 | 2024-10-18 | Kelantan The Real Warriors | Kuala Lumpur City | 1 | 3
+  + 2024/25 | 2024-10-25 | Kelantan The Real Warriors | Sri Pahang | 1 | 1
+  + 2024/25 | 2024-11-03 | Sabah | Kelantan The Real Warriors | 4 | 1
+  + 2024/25 | 2024-12-04 | Kelantan The Real Warriors | Terengganu | 1 | 2
+  + 2024/25 | 2024-12-18 | PDRM | Kelantan The Real Warriors | 5 | 0
+  + 2024/25 | 2025-01-10 | Kelantan The Real Warriors | Kedah Darul Aman | 0 | 1
+  + 2024/25 | 2025-01-26 | Perak | Kelantan The Real Warriors | 7 | 0
+  + 2024/25 | 2025-02-07 | Kelantan The Real Warriors | Penang | 1 | 6
+  + 2024/25 | 2025-02-26 | Kelantan The Real Warriors | Kuching City | 0 | 3
+  + 2024/25 | 2025-03-08 | Kelantan The Real Warriors | Selangor | 0 | 7
+  + 2024/25 | 2025-04-10 | Johor Darul Ta'zim | Kelantan The Real Warriors | 9 | 0
+  + 2024/25 | 2025-04-13 | Kelantan The Real Warriors | Negeri Sembilan | 1 | 2
+  + 2024/25 | 2025-04-20 | Kuala Lumpur City | Kelantan The Real Warriors | 5 | 2
+
+== classificação: linhas que mudaram ==
+  1987 1º Sri Pahang: jogos ''->'16'; vitorias ''->'12'; empates ''->'2'; derrotas ''->'2'; gols_pro ''->'35'; gols_contra ''->'10'
+  1987 10º Sabah: jogos ''->'16'; vitorias ''->'5'; empates ''->'4'; derrotas ''->'7'; gols_pro ''->'17'; gols_contra ''->'30'
+  1987 11º Perak: jogos ''->'16'; vitorias ''->'4'; empates ''->'5'; derrotas ''->'7'; gols_pro ''->'22'; gols_contra ''->'31'
+  1987 12º Brunei FA: jogos ''->'16'; vitorias ''->'4'; empates ''->'5'; derrotas ''->'7'; gols_pro ''->'14'; gols_contra ''->'28'
+  1987 13º Penang: jogos ''->'16'; vitorias ''->'5'; empates ''->'2'; derrotas ''->'9'; gols_pro ''->'18'; gols_contra ''->'34'
+  1987 14º Sarawak: jogos ''->'16'; vitorias ''->'5'; empates ''->'1'; derrotas ''->'10'; gols_pro ''->'16'; gols_contra ''->'32'
+  1987 15º ATM: jogos ''->'16'; vitorias ''->'3'; empates ''->'2'; derrotas ''->'11'; gols_pro ''->'10'; gols_contra ''->'31'
+  1987 16º Negeri Sembilan: jogos ''->'16'; vitorias ''->'1'; empates ''->'2'; derrotas ''->'13'; gols_pro ''->'10'; gols_contra ''->'45'
+  1987 17º Melaka United: jogos ''->'16'; vitorias ''->'0'; empates ''->'2'; derrotas ''->'14'; gols_pro ''->'11'; gols_contra ''->'43'
+  1987 2º Kuala Lumpur City: jogos ''->'16'; vitorias ''->'10'; empates ''->'3'; derrotas ''->'3'; gols_pro ''->'37'; gols_contra ''->'13'
+  1987 3º Singapore FA: jogos ''->'16'; vitorias ''->'11'; empates ''->'0'; derrotas ''->'5'; gols_pro ''->'35'; gols_contra ''->'15'
+  1987 4º Johor FA: jogos ''->'16'; vitorias ''->'10'; empates ''->'2'; derrotas ''->'4'; gols_pro ''->'33'; gols_contra ''->'13'
+  1987 5º Terengganu: jogos ''->'16'; vitorias ''->'9'; empates ''->'4'; derrotas ''->'3'; gols_pro ''->'27'; gols_contra ''->'13'
+  1987 6º Perlis: jogos ''->'16'; vitorias ''->'9'; empates ''->'2'; derrotas ''->'5'; gols_pro ''->'22'; gols_contra ''->'16'
+  1987 7º Kelantan: jogos ''->'16'; vitorias ''->'8'; empates ''->'4'; derrotas ''->'4'; gols_pro ''->'32'; gols_contra ''->'16'
+  1987 8º Kedah Darul Aman: jogos ''->'16'; vitorias ''->'7'; empates ''->'7'; derrotas ''->'2'; gols_pro ''->'22'; gols_contra ''->'9'
+  1987 9º Selangor: jogos ''->'16'; vitorias ''->'8'; empates ''->'3'; derrotas ''->'5'; gols_pro ''->'30'; gols_contra ''->'12'
+  1988 10º Negeri Sembilan: situacao ''->'rebaixado'
+  1988 11º Terengganu: situacao ''->'rebaixado'
+  1988 12º Perak: situacao ''->'rebaixado'
+  1988 13º Melaka United: situacao ''->'rebaixado'
+  1988 14º Perlis: situacao ''->'rebaixado'
+  1988 15º Sabah: situacao ''->'rebaixado'
+  1988 16º Brunei FA: situacao ''->'rebaixado'
+  1988 17º ATM: clube 'Royal Malaysian Air Force'->'ATM'; situacao ''->'rebaixado'
+  1989 8º Penang: situacao ''->'rebaixado'
+  1989 9º Kelantan: gols_contra '26'->'25'; situacao ''->'rebaixado'
+  1990 1º Selangor: pontos '35'->'25'
+  1990 10º Sarawak: pontos '6'->'5'; situacao ''->'rebaixado'
+  1990 2º Singapore FA: pontos '36'->'25'
+  1990 3º Perak: pontos '34'->'24'
+  1990 4º Johor FA: clube 'Kuala Lumpur City'->'Johor FA'; vitorias '7'->'8'; empates '5'->'3'; derrotas '6'->'7'; gols_pro '29'->'31'; gols_contra '19'->'23'; pontos '26'->'20'
+  1990 5º Kuala Lumpur City: clube 'Johor FA'->'Kuala Lumpur City'; vitorias '8'->'7'; empates '3'->'5'; derrotas '7'->'6'; gols_pro '31'->'29'; gols_contra '23'->'19'; pontos '27'->'19'
+  1990 6º Kedah Darul Aman: pontos '25'->'19'
+  1990 7º Sri Pahang: pontos '22'->'18'
+  1990 8º Sabah: pontos '22'->'15'
+  1990 9º Perlis: pontos '15'->'11'; situacao ''->'rebaixado'
+  1992 8º Sabah: situacao ''->'rebaixado'
+  1993 3º Perak: gols_pro '3'->'23'
+  1995 1º Sri Pahang: vitorias ''->'20'; empates ''->'5'; derrotas ''->'3'; gols_pro ''->'46'; gols_contra ''->'23'; pontos '20'->'65'
+  1995 10º Perlis: vitorias ''->'9'; empates ''->'5'; derrotas ''->'14'; gols_pro ''->'37'; gols_contra ''->'46'; pontos '9'->'32'
+  1995 11º Negeri Sembilan: vitorias ''->'8'; empates ''->'6'; derrotas ''->'14'; gols_pro ''->'31'; gols_contra ''->'45'; pontos '8'->'30'
+  1995 12º Kuala Lumpur City: vitorias ''->'6'; empates ''->'10'; derrotas ''->'12'; gols_pro ''->'29'; gols_contra ''->'36'; pontos '6'->'28'
+  1995 13º Melaka United: vitorias ''->'7'; empates ''->'5'; derrotas ''->'16'; gols_pro ''->'42'; gols_contra ''->'65'; pontos '7'->'26'
+  1995 14º Penang: vitorias ''->'6'; empates ''->'6'; derrotas ''->'16'; gols_pro ''->'29'; gols_contra ''->'56'; pontos '6'->'24'
+  1995 15º Kelantan: vitorias ''->'5'; empates ''->'8'; derrotas ''->'15'; gols_pro ''->'31'; gols_contra ''->'49'; pontos '5'->'23'
+  1995 2º Selangor: vitorias ''->'15'; empates ''->'9'; derrotas ''->'4'; gols_pro ''->'58'; gols_contra ''->'34'; pontos '15'->'54'
+  1995 3º Sarawak: vitorias ''->'15'; empates ''->'9'; derrotas ''->'4'; gols_pro ''->'37'; gols_contra ''->'17'; pontos '15'->'54'
+  1995 4º Kedah Darul Aman: vitorias ''->'12'; empates ''->'9'; derrotas ''->'7'; gols_pro ''->'57'; gols_contra ''->'39'; pontos '12'->'45'
+  1995 5º Sabah: vitorias ''->'13'; empates ''->'5'; derrotas ''->'10'; gols_pro ''->'60'; gols_contra ''->'45'; pontos '13'->'44'
+  1995 6º Johor FA: vitorias ''->'12'; empates ''->'6'; derrotas ''->'10'; gols_pro ''->'43'; gols_contra ''->'36'; pontos '12'->'42'
+  1995 7º Perak: vitorias ''->'12'; empates ''->'4'; derrotas ''->'12'; gols_pro ''->'27'; gols_contra ''->'29'; pontos '12'->'40'
+  1995 8º Terengganu: vitorias ''->'12'; empates ''->'3'; derrotas ''->'13'; gols_pro ''->'43'; gols_contra ''->'53'; pontos '12'->'39'
+  1995 9º Brunei FA: vitorias ''->'10'; empates ''->'6'; derrotas ''->'12'; gols_pro ''->'49'; gols_contra ''->'47'; pontos '10'->'36'
+  1997 12º Johor FA: situacao ''->'rebaixado'
+  1997 13º Kelantan: situacao ''->'rebaixado'
+  1999 10º Kedah Darul Aman: situacao ''->'rebaixado'
+  2003 10º Kelantan: situacao ''->'rebaixado'
+  2003 7º Johor Darul Ta'zim: situacao ''->'rebaixado'
+  2003 9º Melaka Telekom: situacao ''->'rebaixado'
+  2004 7º Sarawak: situacao ''->'rebaixado'
+  2004 8º Kedah Darul Aman: situacao ''->'rebaixado'
+  2006/07 13º Melaka United: situacao ''->'rebaixado'
+  2009 13º Sri Pahang: situacao 'rebaixado'->''
+  2011 13º Sri Pahang: situacao ''->'rebaixado'
+  2011 14º Perlis: situacao ''->'rebaixado'
+  2012 11º Sarawak: situacao ''->'rebaixado'
+  2012 12º Kedah Darul Aman: situacao ''->'rebaixado'
+  2012 13º Sabah: situacao ''->'rebaixado'
+  2013 7º Perak: clube 'PKNS'->'Perak'; empates '4'->'5'; derrotas '10'->'9'; gols_pro '34'->'23'; gols_contra '34'->'27'; pontos '28'->'29'
+  2013 8º PKNS: clube 'Perak'->'PKNS'; empates '5'->'4'; derrotas '9'->'10'; gols_pro '23'->'34'; gols_contra '27'->'34'; pontos '29'->'28'
+  2015 11º ATM: situacao ''->'rebaixado'
+  2020 12º PDRM: vitorias ''->'0'; empates ''->'2'; derrotas ''->'9'; gols_pro ''->'5'; gols_contra ''->'29'; pontos '0'->'-1'; ajuste_pontos ''->'-3'
+  2023 12º Kelantan The Real Warriors: clube 'Kelantan Darul Naim'->'Kelantan The Real Warriors'
+  2024/25 13º Kelantan The Real Warriors: clube 'Kelantan Darul Naim'->'Kelantan The Real Warriors'
+
+== varredura no pacote atual ==

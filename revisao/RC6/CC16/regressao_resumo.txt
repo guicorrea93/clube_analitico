@@ -1,0 +1,24 @@
+RC6 / CC16 - regressão das 21 ligas novas da CONCACAF: pacote de a66277554 (reconferência de 25/12) x atual (e0e2d069).
+Scripts: regressao.py (saída regressao_saida.txt, detalhe regressao_detalhe.txt), vit_wo.py (vit_wo_saida.txt),
+wo_bt.py (wo_bt_saida.txt), varreduras_ref.py (varreduras_ref_saida.txt), reverso_datas.py, ids.py (ids_saida.txt).
+
+Campeões e vices: nenhum mudou (edicoes e situação campeao/vice da classificação). Edições, clubes: iguais nas 21.
+Jogos: iguais, menos dma-1 1346 -> 1345 (RC5-190; e o 25/11/2012 com mando trocado, RC5-191).
+Pódio: só onde a linha sem posição ocupava 2º/3º (guf-1 2001/02, grn-1 2002, dma-1 1986 e 2007/08, nca-1 1988,
+skn-1 1999 e 2001/02 - RC5-193/RC5-186).
+vit_m/vit_v: 215 nas 21 (por liga igual ao recado); todos eram 'wo' com 'vitória do X sem placar conhecido', sem placar,
+o lado bate com a obs e a linha da página tem bt/lt sem marca de W.O. Os 'wo' que sobraram são W.O. de verdade, menos 4
+'bt/lt (placar?)' em blz-1 1998/99 e glp-1 2002/03 (CC16-N01, baixa; já eram assim).
+Posição vazia: 17 linhas (ber 7, bon 3, dma 2, skn 2, grn 1, guf 1, nca 1), todas sem números, nenhuma campeão/vice.
+Por liga (tudo explicado):
+  aru-1 RC5-184 (+2 rebaixados), RC5-206 (1944), 14 vit | bon-1 RC5-193, 1 vit | sxm-1 19 vit, RC5-206 (2001)
+  smn-1 16 vit | tca-1 5 vit, RC5-208 (4 obs), RC5-195 (1 tba) | vir-1 1 vit | vgb-1 4 vit | msr-1 igual
+  bah-1 19 vit, RC5-185 (3 obs), RC5-208 (2 obs de 2025/26, não citados no recado, certos pela regra)
+  aia-1 RC5-195 (3 obs) | mtq-1 10 vit, RC5-206 (3) | glp-1 3 vit, RC5-206 (2) | guf-1 2 vit, RC5-193, RC5-196 (116)
+  cay-1 44 vit, RC5-197 (9), RC5-208 (1) | nca-1 4 vit, RC5-193 | blz-1 7 vit, RC5-159 (4), RC5-195 (gol 'tba' 2005/06)
+  skn-1 14 vit, RC5-186, RC5-187 (6 nomes), RC5-193 (2), RC5-195 (1 tba) | ber-1 14 vit, RC5-193 (7), RC5-195
+  brb-1 10 vit, RC5-194, BRB1-013 (2010-0008 +2 gols, 2003-0009 nota) | grn-1 6 vit, RC5-188, RC5-192, RC5-193, RC5-195 (2)
+  dma-1 22 vit, RC5-189, RC5-190, RC5-191, RC5-193 (2), RC5-195 (2 'not played' de 2021)
+Varreduras (clube x ele mesmo, jogo repetido, 2 jogos no dia, vice sem campeão, nome, ano 0000): nada novo desde
+a66277554 (os 3 repetidos de smn-1, tca-1 e blz-1 já existiam; 'nome suspeito' da vgb-1 é falso: o 'â' de Britânicas).
+Regressões: nenhuma.

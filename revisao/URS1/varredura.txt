@@ -1,0 +1,66 @@
+urs-1	1936 primavera	pontos != V*pv+E+ajuste	Dynamo Kyiv: 4*3+0+0 = 12, pontos 14
+urs-1	1936 primavera	pontos != V*pv+E+ajuste	Spartak Moscow: 3*3+1+0 = 10, pontos 13
+urs-1	1936 primavera	pontos != V*pv+E+ajuste	CSKA Moscow: 2*3+1+0 = 7, pontos 11
+urs-1	1936 primavera	pontos != V*pv+E+ajuste	Lokomotiv Moscow: 2*3+0+0 = 6, pontos 10
+urs-1	1936 primavera	pontos != V*pv+E+ajuste	Dynamo Saint Petersburg: 1*3+1+0 = 4, pontos 9
+urs-1	1936 primavera	pontos != V*pv+E+ajuste	Elektrosila Leningrad: 1*3+1+0 = 4, pontos 9
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Spartak Moscow: 4*3+2+0 = 14, pontos 17
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Dynamo Moscow: 3*3+3+0 = 12, pontos 16
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Dinamo Tbilisi: 3*3+3+0 = 12, pontos 16
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Lokomotiv Moscow: 4*3+0+0 = 12, pontos 15
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Elektrosila Leningrad: 3*3+0+0 = 9, pontos 13
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Dynamo Kyiv: 1*3+3+0 = 6, pontos 12
+urs-1	1936 outono	pontos != V*pv+E+ajuste	Dynamo Saint Petersburg: 1*3+3+0 = 6, pontos 12
+urs-1	1936 outono	pontos != V*pv+E+ajuste	CSKA Moscow: 2*3+0+0 = 6, pontos 11
+urs-1	1937	pontos != V*pv+E+ajuste	Dynamo Moscow: 8*3+6+0 = 30, pontos 38
+urs-1	1937	pontos != V*pv+E+ajuste	Spartak Moscow: 8*3+5+0 = 29, pontos 37
+urs-1	1937	pontos != V*pv+E+ajuste	Dynamo Kyiv: 7*3+6+0 = 27, pontos 36
+urs-1	1937	pontos != V*pv+E+ajuste	Dinamo Tbilisi: 7*3+4+0 = 25, pontos 34
+urs-1	1937	pontos != V*pv+E+ajuste	Serp i Molot Moscow: 7*3+2+0 = 23, pontos 32
+urs-1	1937	pontos != V*pv+E+ajuste	Lokomotiv Moscow: 5*3+5+0 = 20, pontos 31
+urs-1	1937	pontos != V*pv+E+ajuste	Dynamo Saint Petersburg: 2*3+9+0 = 15, pontos 29
+urs-1	1937	pontos != V*pv+E+ajuste	Elektrosila Leningrad: 4*3+4+0 = 16, pontos 28
+urs-1	1937	pontos != V*pv+E+ajuste	CSKA Moscow: 3*3+1+0 = 10, pontos 23
+urs-1	1940	jogou e não está na classificação	Locomotive Tbilisi
+urs-1	1960	pontos fora de ordem	6º CSKA Moscow 7 < 7º Spartak Moscow 13
+urs-1	1960	pontos fora de ordem	12º Daugava Riga 6 < 13º Metalist Kharkiv 12
+urs-1	1960	pontos fora de ordem	18º Kairat 6 < 19º Tallinna Kalev 7
+urs-1	1961	pontos fora de ordem	10º Pakhtakor 30 < 11º Dynamo Moscow 41
+urs-1	1962	pontos fora de ordem	12º Zimbru Chișinău 11 < 13º Lokomotiv Moscow 22
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Ural Yekaterinburg x Lokomotiv Moscow (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Ararat Yerevan x Kairat (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Krylia Sovetov Samara x Pakhtakor (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Kairat x Krylia Sovetov Samara (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Lokomotiv Moscow x Ararat Yerevan (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Pakhtakor x Ural Yekaterinburg (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Ararat Yerevan x Pakhtakor (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Krylia Sovetov Samara x Lokomotiv Moscow (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Ural Yekaterinburg x Kairat (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Pakhtakor x Ararat Yerevan (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Kairat x Ararat Yerevan (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Lokomotiv Moscow x Ural Yekaterinburg (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Pakhtakor x Krylia Sovetov Samara (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Ararat Yerevan x Lokomotiv Moscow (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Krylia Sovetov Samara x Kairat (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Ural Yekaterinburg x Pakhtakor (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Kairat x Ural Yekaterinburg (2x)
+urs-1	1969	mesmo mando repetido na fase	Segunda fase: Lokomotiv Moscow x Krylia Sovetov Samara (2x)
+urs-1	1969	pontos fora de ordem	14º Torpedo Kutaisi 14 < 15º Ararat Yerevan 37
+urs-1	1970	mesmo mando repetido na fase	Desempate: CSKA Moscow x Dynamo Moscow (2x)
+urs-1	1973	pontos != V*pv+E+ajuste	Ararat Yerevan: 18*2+7+3 = 46, pontos 39
+urs-1	1973	pontos != V*pv+E+ajuste	Dynamo Kyiv: 16*2+8+4 = 44, pontos 36
+urs-1	1973	pontos != V*pv+E+ajuste	Dynamo Moscow: 13*2+10+7 = 43, pontos 33
+urs-1	1973	pontos != V*pv+E+ajuste	Spartak Moscow: 14*2+8+3 = 39, pontos 31
+urs-1	1973	pontos != V*pv+E+ajuste	Dinamo Tbilisi: 13*2+7+5 = 38, pontos 31
+urs-1	1973	pontos != V*pv+E+ajuste	Shakhtar Donetsk: 14*2+7+3 = 38, pontos 31
+urs-1	1973	pontos != V*pv+E+ajuste	Zorya Luhansk: 14*2+6+1 = 35, pontos 29
+urs-1	1973	pontos != V*pv+E+ajuste	Dnipro: 9*2+9+8 = 35, pontos 26
+urs-1	1973	pontos != V*pv+E+ajuste	Kairat: 8*2+11+10 = 37, pontos 26
+urs-1	1973	pontos != V*pv+E+ajuste	CSKA Moscow: 10*2+9+5 = 34, pontos 25
+urs-1	1973	pontos != V*pv+E+ajuste	Zenit Saint Petersburg: 9*2+12+3 = 33, pontos 21
+urs-1	1973	pontos != V*pv+E+ajuste	Pakhtakor: 9*2+6+2 = 26, pontos 20
+urs-1	1973	pontos != V*pv+E+ajuste	Torpedo Moscow: 9*2+8+1 = 27, pontos 19
+urs-1	1973	pontos != V*pv+E+ajuste	Karpaty Lviv: 8*2+6+3 = 25, pontos 19
+urs-1	1973	pontos != V*pv+E+ajuste	Dinamo Minsk: 7*2+9+3 = 26, pontos 17
+urs-1	1973	pontos != V*pv+E+ajuste	SKA Rostov-on-Don: 3*2+9+5 = 20, pontos 11
+urs-1	1990	jogou e não está na classificação	Žalgiris

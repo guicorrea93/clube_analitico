@@ -1,0 +1,1053 @@
+######## lby-1: base cc1fde253 (16/12) x atual; edições 54 / 54; jogos 5859 / 5958
+== por temporada (base -> atual), só o que muda
+  1970/71: rebaixados: '' -> 'Al-Dhahra'
+  1998/99: rebaixados: '' -> 'Al-Intilaq,Al-Soukour,Al-Wiffak de Benghazi'
+  2000: rebaixados: '' -> 'Al-Ahli de Benghazi,Al-Hyad,Al-Jadida'; sem_data: 2 -> 37; dia2: 2 -> 0
+  2001/02: rebaixados: 'Al-Akhdar,Al-Mahalla,Al-Murooj,Al-Swihli' -> 'Al-Akhdar,Al-Mahalla,Al-Murooj,Al-Sawaed'; sem_data: 2 -> 58
+  2002/03: sem_data: 0 -> 7
+  2003/04: rebaixados: 'Al-Tersana,Al-Wahda de Trípoli' -> 'Al-Charara,Al-Tersana,Al-Wahda de Trípoli'; n_cla: 15 -> 14; jogos: 183 -> 182; gols: 366 -> 364; num_clubes: '15' -> '14'
+  2004/05: rebaixados: 'Al-Ahli de Trípoli,Al-Nasr de Benghazi,Al-Swihli,Al-Tahaddi' -> 'Al-Nasr de Benghazi'
+  2005/06: rebaixados: 'Al-Dhahra,Al-Harati,Al-Wifaq de Sabratha' -> 'Al-Dhahra,Al-Majd de Trípoli,Al-Mustaqbal,Al-Swihli,Al-Uruba,Al-Wahda de Trípoli,Al-Wifaq de Sabratha'; n_cla: 20 -> 18; num_clubes: '20' -> '18'
+  2006/07: rebaixados: 'Al-Hilal de Benghazi,Rafik de Sorman' -> 'Al-Charara,Al-Hilal de Benghazi,Rafik de Sorman'
+  2008/09: rebaixados: 'Al-Amen Al-Aam,Al-Jazeera,Al-Wahda de Trípoli,Al-Wifaq de Sabratha' -> 'Al-Jazeera,Al-Shurta,Al-Wahda de Trípoli,Al-Wifaq de Sabratha'
+  2009/10: rebaixados: 'Al-Najma,Al-Tahaddi' -> ''; n_cla: 15 -> 14; jogos: 184 -> 182; gols: 444 -> 440; formato: 'pontos corridos + grupos do título e do rebaixamento' -> 'pontos corridos'; num_clubes: '15' -> '14'
+  2010/11: jogos: 0 -> 104; gols: 0 -> 236; formato: 'temporada não terminada' -> 'temporada não terminada (jogos incompletos: 104 dos 119)'
+  2013/14: formato: 'pontos corridos + fase final' -> '2 grupos + fase final'
+  2017/18: rebaixados: 'Abe Al-Ashhar,Al-Andalus,Al-Charara,Al-Qurthabia' -> 'Abe Al-Ashhar,Al-Andalus,Al-Charara,Al-Najma,Al-Qurthabia,Al-Tersana'; jogos: 196 -> 193; gols: 460 -> 452; formato: '4 grupos + grupos do título e do rebaixamento + mata-mata' -> '4 grupos + grupos do título e do rebaixamento'
+  2018/19: 3o: 'Al-Nasr de Benghazi' -> 'Al-Akhdar'
+  2021/22: n_cla: 22 -> 20; jogos: 200 -> 196; gols: 428 -> 419; formato: '2 grupos + grupos do título e do rebaixamento + mata-mata' -> '2 grupos + fase final + mata-mata'; num_clubes: '22' -> '20'
+  2024/25: rebaixados: 'Al-Ansar Al-Bayda,Al-Bashayer,Al-Dhahra,Al-Mahdia,Al-Nahda de Sabha,Al-Wefaq de Ajdabiya,Asarya,Branes' -> 'Al-Ansar Al-Bayda,Al-Bashayer,Al-Mahdia,Al-Nahda de Sabha,Asarya,Branes'
+  2025/26: 3o: 'Al-Ahli de Trípoli' -> 'Al-Akhdar'; jogos: 316 -> 321; gols: 739 -> 753
+== classificação final: edições com qualquer linha diferente
+  1970/71: posições ['Al-Afriqi 8->9', 'Al-Tahaddi 9->8']; números []; situação ["Al-Dhahra ''->'rebaixado'"]; saíram []; entraram []
+  1982/83: posições []; números []; situação []; saíram ['Al-Bashaer']; entraram ['Al-Bashayer']
+  1983/84: posições ['Al-Kudos 12->13', 'Al-Shabab Al-Arabe 13->12', 'Al-Swihli 6->8', 'Al-Madina de Trípoli 7->6', 'Al-Afriqi 8->9', 'Al-Hilal de Benghazi 9->7']; números []; situação []; saíram []; entraram []
+  1984/85: posições ['Al-Shabab Al-Arabe 14->15', 'Al-Remal 15->14', 'Al-Tahaddi 6->8', 'Al-Ittihad de Trípoli 7->6', 'Al-Wahda de Trípoli 8->9', 'Al-Soukour 9->7']; números []; situação []; saíram []; entraram []
+  1993/94: posições ['Al-Soukour 10->13', 'Rafik de Sorman 11->9', 'Al-Murooj 12->14', 'Al-Dhahra 13->10', 'Al-Tahaddi 14->15', 'Darnes 15->11', 'Al-Afriqi 18->19', 'Al-Wahda de Trípoli 19->18', 'Al-Tersana 20->21', 'Al-Ittihad Al-Askari 21->20', 'Al-Ahli de Benghazi 6->7', 'Al-Swihli 7->6', 'Al-Majd de Trípoli 8->12', 'Al-Yarmouk 9->8']; números []; situação []; saíram []; entraram []
+  1996/97: posições ['Al-Dhahra 10->13', 'Al-Madina de Trípoli 11->9', 'Al-Intilaq 12->14', 'Al-Olympique 13->10', 'Al-Charara 14->15', 'Al-Qurthabia 15->12', 'Al-Afriqi 16->18', 'Al-Sadaqa 17->16', 'Al-Tersana 18->19', 'Al-Murooj 19->17', 'Rafik de Sorman 24->25', 'Al-Ittihad de Gharyan 25->24', 'Al-Nasr de Benghazi 8->11', 'Al-Yarmouk 9->8']; números []; situação []; saíram []; entraram []
+  1998/99: posições ['Al-Nasr de Benghazi 10->15', 'Al-Wiffak de Benghazi 11->14', 'Al-Yarmouk 12->11', 'Al-Swihli 13->9', 'Al-Murooj 14->10', 'Al-Intilaq 15->13', 'Al-Wahda de Trípoli 9->12']; números ['Al-Soukour']; situação ["Al-Wiffak de Benghazi ''->'rebaixado'", "Al-Intilaq ''->'rebaixado'", "Al-Soukour ''->'rebaixado'"]; saíram []; entraram []
+  2000: posições ['Al-Akhdar 10->11', 'Al-Murooj 11->9', 'Al-Swihli 8->10', 'Al-Nasr de Benghazi 9->8']; números []; situação ["Al-Ahli de Benghazi ''->'rebaixado'", "Al-Hyad ''->'rebaixado'", "Al-Jadida ''->'rebaixado'"]; saíram []; entraram []
+  2001/02: posições []; números []; situação ["Al-Sawaed ''->'rebaixado'", "Al-Swihli 'rebaixado'->''"]; saíram ['Al-Tahra']; entraram ['Al-Dhahra']
+  2003/04: posições []; números []; situação ["Al-Charara ''->'rebaixado'"]; saíram ['Al-Shat']; entraram []
+  2004/05: posições []; números []; situação ["Al-Swihli 'rebaixado'->''", "Al-Tahaddi 'rebaixado'->''", "Al-Ahli de Trípoli 'rebaixado'->''"]; saíram []; entraram []
+  2005/06: posições ['Al-Charara 10->8', 'Al-Majd de Trípoli 11->16', 'Al-Hilal de Benghazi 12->9', 'Al-Shat 13->10', 'Al-Madina de Trípoli 15->11', 'Al-Wahda de Trípoli 16->12', 'Al-Swihli 17->14', 'Al-Mustaqbal 18->15', 'Al-Wifaq de Sabratha 19->17', 'Al-Dhahra 20->18', 'Al-Uruba 8->13', 'Rafik de Sorman 9->7']; números []; situação ["Al-Majd de Trípoli ''->'rebaixado'", "Al-Wahda de Trípoli ''->'rebaixado'", "Al-Swihli ''->'rebaixado'", "Al-Mustaqbal ''->'rebaixado'", "Al-Uruba ''->'rebaixado'"]; saíram ['Al-Harati', 'Al-Soukour']; entraram []
+  2006/07: posições []; números []; situação ["Al-Charara ''->'rebaixado'"]; saíram []; entraram []
+  2008/09: posições []; números []; situação []; saíram ['Al-Amen Al-Aam']; entraram ['Al-Shurta']
+  2009/10: posições []; números []; situação ["Al-Najma 'rebaixado'->''", "Al-Tahaddi 'rebaixado'->''"]; saíram ['Al-Wahda de Trípoli']; entraram []
+  2013/14: posições ['Al-Najma 10->11', 'Al-Akhdar 11->10']; números []; situação []; saíram []; entraram []
+  2016: posições ['Al-Najma 10->14', 'Al-Shat 11->8', 'Shabab Al-Jabal 12->15', 'Al-Olympique 13->11', "Al-Ta'awon 14->17", 'Khaleej Surt 15->12', 'Darnes 16->18', 'Al-Wahda de Trípoli 17->13', 'Al-Tahaddi 18->19', 'Al-Charara 19->16', 'Al-Hilal de Benghazi 6->9', 'Al-Ittihad de Trípoli 7->6', 'Al-Akhdar 8->10', 'Abe Al-Ashhar 9->7']; números []; situação []; saíram []; entraram []
+  2017/18: posições ['Al-Wahda de Trípoli 12->13', 'Khaleej Surt 13->12', 'Al-Mahalla 20->21', 'Al-Najma 21->20', 'Ngom Ajdabiya 23->24', 'Al-Tersana 24->25', 'Abe Al-Ashhar 25->23', 'Al-Tahaddi 5->6', 'Al-Madina de Trípoli 6->5']; números []; situação ["Al-Najma ''->'rebaixado'", "Al-Tersana ''->'rebaixado'"]; saíram []; entraram []
+  2018/19: posições ['Al-Wahda de Trípoli 10->11', 'Shabab Al-Jabal 11->10', 'Abu Salim 12->13', 'Al-Sadaqa 13->12', 'Al-Ittihad de Trípoli 2->4', 'Al-Shat 20->21', 'Khaleej Surt 21->20', 'Al-Nasr de Benghazi 3->2', 'Al-Madina de Trípoli 4->5', 'Al-Akhdar 5->3', 'Al-Ahli de Trípoli 6->7', 'Al-Hilal de Benghazi 7->6']; números []; situação []; saíram []; entraram []
+  2021: posições ['Al-Sadaqa 12->14', 'Al-Mahalla 13->12', 'Al-Tahaddi 14->16', 'Al-Madina de Trípoli 15->13', 'Darnes 16->18', 'Al-Khums 17->15', 'Shabab Al-Jabal 18->20', 'Al-Shat 19->17', "Al-Ta'awon 20->21", 'Rafik de Sorman 21->19', 'Al-Anwar 22->23', 'Al-Wahda de Trípoli 23->22', 'Al-Olympique 6->8', 'Al-Nasr de Benghazi 7->6', 'Al-Ittihad de Misrata 8->9', 'Khaleej Surt 9->7']; números []; situação []; saíram []; entraram []
+  2021/22: posições ['Al-Sadaqa 10->12', 'Al-Mahalla 11->9', "Al-Ta'awon 12->13", 'Al-Madina de Trípoli 13->11', 'Al-Tahaddi 14->16', 'Abu Salim 15->14', 'Darnes 16->17', 'Al-Khums 17->15', 'Al-Hilal de Benghazi 8->10', 'Al-Ittihad de Misrata 9->8']; números []; situação []; saíram ['Al-Thahra', 'Al-Wefaq de Ajdabiya']; entraram []
+  2022/23: posições ['Al-Swihli 10->11', "Al-Ta'awon 11->10", 'Asarya 12->14', 'Al-Sadaqa 13->12', 'Al-Khums 14->15', 'Al-Soukour 15->13', 'Al-Madina de Trípoli 16->17', 'Al-Tahaddi 17->16']; números []; situação []; saíram []; entraram []
+  2023/24: posições ['Al-Anwar 12->16', 'Abu Salim 13->12', 'Al-Sadaqa 14->17', 'Al-Khums 15->13', 'Al-Tahaddi 16->19', 'Al-Malaab Al-Libby 17->14', 'Al-Murooj 18->20', 'Al-Bashayer 19->15', 'Al-Soukour 20->21', 'Asarya 21->18']; números []; situação []; saíram []; entraram []
+  2024/25: posições ['Al-Madina de Trípoli 10->8', 'Al-Ittihad de Misrata 11->9', 'Al-Olympique 12->11', 'Al-Watan 15->17', 'Al-Anwar 16->18', 'Al-Shabab Al-Ghar 17->15', 'Al-Soukour 18->19', 'Al-Andalus 19->20', 'Al-Malaab Al-Libby 20->22', 'Abu Salim 21->16', 'Al-Borouq 22->21', 'Al-Khums 23->26', 'Al-Murooj 24->31', 'Al-Bashayer 25->23', 'Khaleej Surt 26->24', 'Abe Al-Ashhar 27->28', 'Branes 28->33', 'Al-Ansar Al-Bayda 29->25', 'Al-Tersana 30->27', 'Al-Dhahra 31->29', 'Al-Mahdia 32->34', 'Al-Wefaq de Ajdabiya 33->30', 'Asarya 34->32', 'Al-Sadaqa 8->10', 'Al-Tahaddi 9->12']; números []; situação ["Al-Dhahra 'rebaixado'->''", "Al-Wefaq de Ajdabiya 'rebaixado'->''"]; saíram []; entraram []
+  2025/26: posições ['Al-Madina de Trípoli 10->11', 'Al-Ittihad de Misrata 11->12', 'Al-Afriqi 12->7', 'Al-Tahaddi 16->18', 'Al-Shomooa 17->16', 'As-Sabah 18->17', 'Khaleej Surt 20->22', 'Al-Malaab Al-Libby 21->20', 'Al-Sadaqa 22->23', 'Al-Wefaq de Ajdabiya 23->25', 'Al-Shabab Al-Ghar 24->26', 'Al-Khums 25->21', 'Al-Tersana 26->27', 'Al-Murooj 27->29', 'Al-Anwar 28->31', 'Al-Qadisiyah de Bani Walid 29->24', 'Al-Ahli de Trípoli 3->8', 'Al-Borouq 30->32', 'Al-Ittihad de Gharyan 31->33', 'Al-Andalus 32->36', 'Al-Dhahra 33->28', 'Abu Salim 36->30', 'Al-Ittihad de Trípoli 4->9', 'Al-Olympique 7->10', 'Al-Akhdar 8->3', 'Al-Ahli de Benghazi 9->4']; números ['Al-Hilal de Benghazi', 'Al-Nasr de Benghazi', 'Al-Ittihad Al-Askari']; situação []; saíram []; entraram []
+== tabelas publicadas: base 81 / atual 84; diferentes 10
+  ('1970/71', 'Fase única', ''): base 0 linhas / atual 11
+  ('1982/83', 'Primeira fase', 'A'): base 8 linhas / atual 8
+  ('2001/02', 'Fase única', ''): base 16 linhas / atual 16
+  ('2008/09', 'Fase única', ''): base 16 linhas / atual 16
+  ('2009/10', 'Fase única', ''): base 0 linhas / atual 13
+  ('2009/10', 'Primeira fase', ''): base 13 linhas / atual 0
+  ('2025/26', 'Fase final', '1'): base 0 linhas / atual 6
+  ('2025/26', 'Fase final', '2'): base 0 linhas / atual 6
+  ('2025/26', 'Primeira fase', '1'): base 16 linhas / atual 10
+  ('2025/26', 'Primeira fase', '2'): base 15 linhas / atual 9
+== jogo a jogo base -> atual: {'jogo_sumiu': 85, 'jogo_novo': 184, 'placar': 4, 'obs': 100, 'rodada': 211, 'data_trocada': 34, 'data_sumiu_entre': 90, 'data_sumiu_SEM_entre': 1, 'fase_grupo': 273}
+  -- jogo_sumiu (85)
+    1982/83 1983-02-25 Al-Afriqi 2-0 Al-Bashaer () rsssf:lib83:26
+    1982/83 1983-08-02 Al-Ahli de Benghazi 1-0 Al-Bashaer () rsssf:lib83:143
+    1982/83 1983-05-06 Al-Bashaer 1-0 Al-Afriqi () rsssf:lib83:86
+    1982/83 1983-03-27 Al-Bashaer 0-1 Al-Ahli de Benghazi () rsssf:lib83:65
+    1982/83 1983-03-18 Al-Bashaer 2-0 Al-Charara () rsssf:lib83:51
+    1982/83 1983-07-14 Al-Bashaer 0-2 Al-Ittihad de Trípoli () rsssf:lib83:122
+    1982/83 1983-03-11 Al-Bashaer 3-4 Al-Madina de Trípoli () rsssf:lib83:44
+    1982/83 1983-07-15 Al-Bashaer - Al-Shabab Al-Arabe (n/p) rsssf:lib83:133
+    1982/83 1983-05-13 Al-Bashaer 1-3 Al-Tahaddi () rsssf:lib83:95
+    1982/83 1983-05-23 Al-Charara 0-0 Al-Bashaer () rsssf:lib83:113
+    1982/83 1983-04-24 Al-Ittihad de Trípoli 4-0 Al-Bashaer () rsssf:lib83:80
+    1982/83 1983-05-19 Al-Madina de Trípoli 3-1 Al-Bashaer () rsssf:lib83:106
+    1982/83 1983-04-09 Al-Shabab Al-Arabe 2-1 Al-Bashaer () rsssf:lib83:69
+    1982/83 1983-03-05 Al-Tahaddi 5-0 Al-Bashaer () rsssf:lib83:36
+    2001/02 2002-03-27 Al-Ahli de Trípoli 1-2 Al-Tahra () rsssf:lib02:261
+    2001/02 2002-04-06 Al-Akhdar 3-0 Al-Tahra () rsssf:lib02:286
+    2001/02 2002-04-12 Al-Hilal de Benghazi 1-2 Al-Tahra () rsssf:lib02:299
+    2001/02 2001-10-19 Al-Ittihad de Trípoli 2-1 Al-Tahra () rsssf:lib02:78
+    2001/02 2002-01-26 Al-Madina de Trípoli 2-2 Al-Tahra () rsssf:lib02:167
+    2001/02 2002-02-01 Al-Mahalla 2-0 Al-Tahra () rsssf:lib02:177
+    2001/02 2002-03-01 Al-Murooj 0-0 Al-Tahra () rsssf:lib02:220
+    2001/02 2002-05-04 Al-Nasr de Benghazi 1-1 Al-Tahra () rsssf:lib02:338
+    2001/02 2002-03-31 Al-Olympique 0-2 Al-Tahra () rsssf:lib02:275
+    2001/02 2002-04-25 Al-Sawaed 0-1 Al-Tahra () rsssf:lib02:322
+    2001/02 2001-09-07 Al-Swihli 0-2 Al-Tahra () rsssf:lib02:41
+    2001/02 2001-09-28 Al-Tahaddi 1-1 Al-Tahra () rsssf:lib02:57
+    2001/02 2001-11-09 Al-Tahra 0-2 Al-Ahli de Trípoli () rsssf:lib02:97
+    2001/02 2001-12-20 Al-Tahra 1-0 Al-Akhdar () rsssf:lib02:117
+    2001/02 2001-12-28 Al-Tahra 1-5 Al-Hilal de Benghazi () rsssf:lib02:127
+    2001/02 2002-03-04 Al-Tahra 0-1 Al-Ittihad de Trípoli () rsssf:lib02:233
+    2001/02 2002-05-10 Al-Tahra 2-0 Al-Madina de Trípoli () rsssf:lib02:351
+    2001/02 2002-05-17 Al-Tahra 2-0 Al-Mahalla () rsssf:lib02:367
+    2001/02 2001-10-12 Al-Tahra 0-1 Al-Murooj () rsssf:lib02:68
+    2001/02 2002-01-18 Al-Tahra 2-3 Al-Nasr de Benghazi () rsssf:lib02:157
+    2001/02 2001-12-02 Al-Tahra 1-1 Al-Olympique () rsssf:lib02:107
+    2001/02 2002-01-12 Al-Tahra 1-1 Al-Sawaed () rsssf:lib02:147
+    2001/02 2002-02-14 Al-Tahra 1-0 Al-Swihli () rsssf:lib02:191
+    2001/02 2002-02-27 Al-Tahra 0-6 Al-Tahaddi () rsssf:lib02:207
+    2001/02 2002-01-04 Al-Tahra 1-2 Al-Tersana () rsssf:lib02:137
+    2001/02 2002-03-14 Al-Tahra 1-1 Al-Wifaq de Sabratha () rsssf:lib02:243
+    2001/02 2002-02-19 Al-Tahra 0-2 Rafik de Sorman () rsssf:lib02:197
+    2001/02 2002-04-19 Al-Tersana 1-1 Al-Tahra () rsssf:lib02:311
+    2001/02 2001-11-02 Al-Wifaq de Sabratha 3-0 Al-Tahra () rsssf:lib02:88
+    2001/02 2001-09-21 Rafik de Sorman 1-0 Al-Tahra () rsssf:lib02:47
+    2003/04 2004-05-21 Al-Charara 1-1 Al-Shat () rsssf:lib04:337
+    2008/09 2009-06-05 Al-Ahli de Benghazi 4-0 Al-Amen Al-Aam () rsssf:lib09:424
+    2008/09 2009-06-18 Al-Ahli de Trípoli 1-2 Al-Amen Al-Aam () rsssf:lib09:452
+    2008/09 2009-01-15 Al-Akhdar 1-0 Al-Amen Al-Aam () rsssf:lib09:204
+    2008/09 2009-01-20 Al-Amen Al-Aam 0-2 Al-Ahli de Benghazi () rsssf:lib09:218
+    2008/09 2009-02-04 Al-Amen Al-Aam 0-1 Al-Ahli de Trípoli () rsssf:lib09:250
+    2008/09 2009-05-27 Al-Amen Al-Aam 1-0 Al-Akhdar () rsssf:lib09:410
+    2008/09 2009-03-20 Al-Amen Al-Aam 3-1 Al-Hilal de Benghazi () rsssf:lib09:283
+    2008/09 2009-04-25 Al-Amen Al-Aam 0-2 Al-Ittihad de Trípoli () rsssf:lib09:358
+    2008/09 2009-06-12 Al-Amen Al-Aam 2-1 Al-Jazeera () rsssf:lib09:437
+    2008/09 2009-04-11 Al-Amen Al-Aam 0-1 Al-Madina de Trípoli () rsssf:lib09:328
+    2008/09 2008-11-14 Al-Amen Al-Aam 0-1 Al-Nasr de Benghazi () rsssf:lib09:132
+    2008/09 2009-04-02 Al-Amen Al-Aam 1-3 Al-Olympique () rsssf:lib09:311
+    2008/09 2008-12-25 Al-Amen Al-Aam 0-3 Al-Shat () rsssf:lib09:192
+    2008/09 2008-12-19 Al-Amen Al-Aam 1-2 Al-Swihli () rsssf:lib09:177
+    2008/09 2008-12-16 Al-Amen Al-Aam 0-2 Al-Tersana () rsssf:lib09:164
+    2008/09 2009-03-14 Al-Amen Al-Aam 1-0 Al-Wahda de Trípoli () rsssf:lib09:273
+    2008/09 2008-10-31 Al-Amen Al-Aam 0-0 Al-Wifaq de Sabratha () rsssf:lib09:91
+    2008/09 2009-06-24 Al-Amen Al-Aam 2-0 Khaleej Surt () rsssf:lib09:469
+    2008/09 2008-10-24 Al-Hilal de Benghazi 1-0 Al-Amen Al-Aam () rsssf:lib09:78
+    2008/09 2008-11-20 Al-Ittihad de Trípoli 1-0 Al-Amen Al-Aam () rsssf:lib09:148
+    2008/09 2009-02-11 Al-Jazeera 1-1 Al-Amen Al-Aam () rsssf:lib09:238
+    2008/09 2008-11-10 Al-Madina de Trípoli 2-0 Al-Amen Al-Aam () rsssf:lib09:119
+    2008/09 2009-04-17 Al-Nasr de Benghazi 1-0 Al-Amen Al-Aam () rsssf:lib09:339
+    2008/09 2008-11-06 Al-Olympique 2-1 Al-Amen Al-Aam () rsssf:lib09:107
+    2008/09 2009-05-21 Al-Shat 0-2 Al-Amen Al-Aam () rsssf:lib09:398
+    2008/09 2009-05-14 Al-Swihli 1-1 Al-Amen Al-Aam () rsssf:lib09:382
+    2008/09 2009-04-30 Al-Tersana 2-2 Al-Amen Al-Aam () rsssf:lib09:368
+    2008/09 2008-10-18 Al-Wahda de Trípoli 0-1 Al-Amen Al-Aam () rsssf:lib09:68
+    2008/09 2009-03-29 Al-Wifaq de Sabratha 0-0 Al-Amen Al-Aam () rsssf:lib09:301
+    2008/09 2009-02-08 Khaleej Surt 1-1 Al-Amen Al-Aam () rsssf:lib09:265
+    2009/10 2010-06-09 Al-Olympique 2-1 Al-Wahda de Trípoli () rsssf:lib2010:420
+    2009/10 2010-06-05 Al-Wahda de Trípoli 0-1 Al-Olympique () rsssf:lib2010:417
+    2017/18 2017-11-16 Al-Ahli de Benghazi 1-2 Al-Ittihad de Trípoli () rsssf:lib2018:676
+    2017/18 2017-11-16 Al-Ahli de Trípoli 0-2 Al-Tahaddi () rsssf:lib2018:675
+    2017/18 2017-11-25 Al-Ittihad de Trípoli 1-2 Al-Tahaddi () rsssf:lib2018:679
+    2021/22 2022-07-05 Al-Khums 1-1 Al-Thahra () rsssf:lib2022:552
+    2021/22 2022-07-01 Al-Thahra 1-3 Al-Khums () rsssf:lib2022:548
+    2021/22 2022-06-30 Al-Wefaq de Ajdabiya 0-1 Shabab Al-Jabal () rsssf:lib2022:546
+    2021/22 2022-07-05 Shabab Al-Jabal 1-1 Al-Wefaq de Ajdabiya () rsssf:lib2022:551
+    2025/26 2026-05-14 Al-Ahli de Trípoli 0-1 Al-Madina de Trípoli () ogol:12214308
+  -- jogo_novo (184)
+    1982/83 1983-02-25 Al-Afriqi 2-0 Al-Bashayer () rsssf:lib83:26
+    1982/83 1983-08-02 Al-Ahli de Benghazi 1-0 Al-Bashayer () rsssf:lib83:143
+    1982/83 1983-05-06 Al-Bashayer 1-0 Al-Afriqi () rsssf:lib83:86
+    1982/83 1983-03-27 Al-Bashayer 0-1 Al-Ahli de Benghazi () rsssf:lib83:65
+    1982/83 1983-03-18 Al-Bashayer 2-0 Al-Charara () rsssf:lib83:51
+    1982/83 1983-07-14 Al-Bashayer 0-2 Al-Ittihad de Trípoli () rsssf:lib83:122
+    1982/83 1983-03-11 Al-Bashayer 3-4 Al-Madina de Trípoli () rsssf:lib83:44
+    1982/83 1983-07-15 Al-Bashayer - Al-Shabab Al-Arabe (n/p) rsssf:lib83:133
+    1982/83 1983-05-13 Al-Bashayer 1-3 Al-Tahaddi () rsssf:lib83:95
+    1982/83 1983-05-23 Al-Charara 0-0 Al-Bashayer () rsssf:lib83:113
+    1982/83 1983-04-24 Al-Ittihad de Trípoli 4-0 Al-Bashayer () rsssf:lib83:80
+    1982/83 1983-05-19 Al-Madina de Trípoli 3-1 Al-Bashayer () rsssf:lib83:106
+    1982/83 1983-04-09 Al-Shabab Al-Arabe 2-1 Al-Bashayer () rsssf:lib83:69
+    1982/83 1983-03-05 Al-Tahaddi 5-0 Al-Bashayer () rsssf:lib83:36
+    2001/02 2002-03-27 Al-Ahli de Trípoli 1-2 Al-Dhahra () rsssf:lib02:261
+    2001/02 2002-04-06 Al-Akhdar 3-0 Al-Dhahra () rsssf:lib02:286
+    2001/02  Al-Dhahra 0-2 Al-Ahli de Trípoli () rsssf:lib02:97
+    2001/02  Al-Dhahra 1-0 Al-Akhdar () rsssf:lib02:117
+    2001/02  Al-Dhahra 1-5 Al-Hilal de Benghazi () rsssf:lib02:127
+    2001/02 2002-03-04 Al-Dhahra 0-1 Al-Ittihad de Trípoli () rsssf:lib02:233
+    2001/02 2002-05-10 Al-Dhahra 2-0 Al-Madina de Trípoli () rsssf:lib02:351
+    2001/02 2002-05-17 Al-Dhahra 2-0 Al-Mahalla () rsssf:lib02:367
+    2001/02 2001-10-12 Al-Dhahra 0-1 Al-Murooj () rsssf:lib02:68
+    2001/02 2002-01-18 Al-Dhahra 2-3 Al-Nasr de Benghazi () rsssf:lib02:157
+    2001/02 2001-12-02 Al-Dhahra 1-1 Al-Olympique () rsssf:lib02:107
+    2001/02  Al-Dhahra 1-1 Al-Sawaed () rsssf:lib02:147
+    2001/02 2002-02-14 Al-Dhahra 1-0 Al-Swihli () rsssf:lib02:191
+    2001/02 2002-02-27 Al-Dhahra 0-6 Al-Tahaddi () rsssf:lib02:207
+    2001/02  Al-Dhahra 1-2 Al-Tersana () rsssf:lib02:137
+    2001/02 2002-03-14 Al-Dhahra 1-1 Al-Wifaq de Sabratha () rsssf:lib02:243
+    2001/02 2002-02-19 Al-Dhahra 0-2 Rafik de Sorman () rsssf:lib02:197
+    2001/02 2002-04-12 Al-Hilal de Benghazi 1-2 Al-Dhahra () rsssf:lib02:299
+    2001/02  Al-Ittihad de Trípoli 2-1 Al-Dhahra () rsssf:lib02:78
+    2001/02 2002-01-26 Al-Madina de Trípoli 2-2 Al-Dhahra () rsssf:lib02:167
+    2001/02 2002-02-01 Al-Mahalla 2-0 Al-Dhahra () rsssf:lib02:177
+    2001/02 2002-03-01 Al-Murooj 0-0 Al-Dhahra () rsssf:lib02:220
+    2001/02 2002-05-04 Al-Nasr de Benghazi 1-1 Al-Dhahra () rsssf:lib02:338
+    2001/02 2002-03-31 Al-Olympique 0-2 Al-Dhahra () rsssf:lib02:275
+    2001/02 2002-04-25 Al-Sawaed 0-1 Al-Dhahra () rsssf:lib02:322
+    2001/02 2001-09-07 Al-Swihli 0-2 Al-Dhahra () rsssf:lib02:41
+    2001/02 2001-09-28 Al-Tahaddi 1-1 Al-Dhahra () rsssf:lib02:57
+    2001/02 2002-04-19 Al-Tersana 1-1 Al-Dhahra () rsssf:lib02:311
+    2001/02  Al-Wifaq de Sabratha 3-0 Al-Dhahra () rsssf:lib02:88
+    2001/02 2001-09-21 Rafik de Sorman 1-0 Al-Dhahra () rsssf:lib02:47
+    2008/09 2009-06-05 Al-Ahli de Benghazi 4-0 Al-Shurta () rsssf:lib09:424
+    2008/09 2009-06-18 Al-Ahli de Trípoli 1-2 Al-Shurta () rsssf:lib09:452
+    2008/09 2009-01-15 Al-Akhdar 1-0 Al-Shurta () rsssf:lib09:204
+    2008/09 2008-10-24 Al-Hilal de Benghazi 1-0 Al-Shurta () rsssf:lib09:78
+    2008/09 2008-11-20 Al-Ittihad de Trípoli 1-0 Al-Shurta () rsssf:lib09:148
+    2008/09 2009-02-11 Al-Jazeera 1-1 Al-Shurta () rsssf:lib09:238
+    2008/09 2008-11-10 Al-Madina de Trípoli 2-0 Al-Shurta () rsssf:lib09:119
+    2008/09 2009-04-17 Al-Nasr de Benghazi 1-0 Al-Shurta () rsssf:lib09:339
+    2008/09 2008-11-06 Al-Olympique 2-1 Al-Shurta () rsssf:lib09:107
+    2008/09 2009-05-21 Al-Shat 0-2 Al-Shurta () rsssf:lib09:398
+    2008/09 2009-01-20 Al-Shurta 0-2 Al-Ahli de Benghazi () rsssf:lib09:218
+    2008/09 2009-02-04 Al-Shurta 0-1 Al-Ahli de Trípoli () rsssf:lib09:250
+    2008/09 2009-05-27 Al-Shurta 1-0 Al-Akhdar () rsssf:lib09:410
+    2008/09 2009-03-20 Al-Shurta 3-1 Al-Hilal de Benghazi () rsssf:lib09:283
+    2008/09 2009-04-25 Al-Shurta 0-2 Al-Ittihad de Trípoli () rsssf:lib09:358
+    2008/09 2009-06-12 Al-Shurta 2-1 Al-Jazeera () rsssf:lib09:437
+    2008/09 2009-04-11 Al-Shurta 0-1 Al-Madina de Trípoli () rsssf:lib09:328
+    2008/09 2008-11-14 Al-Shurta 0-1 Al-Nasr de Benghazi () rsssf:lib09:132
+    2008/09 2009-04-02 Al-Shurta 1-3 Al-Olympique () rsssf:lib09:311
+    2008/09 2008-12-25 Al-Shurta 0-3 Al-Shat () rsssf:lib09:192
+    2008/09 2008-12-19 Al-Shurta 1-2 Al-Swihli () rsssf:lib09:177
+    2008/09 2008-12-16 Al-Shurta 0-2 Al-Tersana () rsssf:lib09:164
+    2008/09 2009-03-14 Al-Shurta 1-0 Al-Wahda de Trípoli () rsssf:lib09:273
+    2008/09 2008-10-31 Al-Shurta 0-0 Al-Wifaq de Sabratha () rsssf:lib09:91
+    2008/09 2009-06-24 Al-Shurta 2-0 Khaleej Surt () rsssf:lib09:469
+    2008/09 2009-05-14 Al-Swihli 1-1 Al-Shurta () rsssf:lib09:382
+    2008/09 2009-04-30 Al-Tersana 2-2 Al-Shurta () rsssf:lib09:368
+    2008/09 2008-10-18 Al-Wahda de Trípoli 0-1 Al-Shurta () rsssf:lib09:68
+    2008/09 2009-03-29 Al-Wifaq de Sabratha 0-0 Al-Shurta () rsssf:lib09:301
+    2008/09 2009-02-08 Khaleej Surt 1-1 Al-Shurta () rsssf:lib09:265
+    2010/11 2010-12-14 Al-Ahli de Benghazi 1-1 Al-Ittihad de Trípoli () soccerway:xOwgREGs
+    2010/11 2010-12-04 Al-Ahli de Benghazi 2-1 Al-Madina de Trípoli () soccerway:SbNuKHOK
+    2010/11 2010-11-08 Al-Ahli de Benghazi 0-0 Al-Nasr de Benghazi () soccerway:04XwmJmq
+    2010/11 2010-10-30 Al-Ahli de Benghazi 2-1 Al-Tahaddi () soccerway:fNnifAkh
+    2010/11 2011-01-27 Al-Ahli de Benghazi 2-1 Al-Tersana () soccerway:CjcW1JlM
+    2010/11 2011-01-18 Al-Ahli de Benghazi 2-0 Darnes () soccerway:2wV2lKZS
+    2010/11 2010-12-31 Al-Ahli de Benghazi 1-0 Khaleej Surt () soccerway:QZKByjp6
+    2010/11 2010-12-25 Al-Ahli de Trípoli 1-0 Al-Ahli de Benghazi () soccerway:G2bLqExQ
+    2010/11 2010-12-05 Al-Ahli de Trípoli 1-0 Al-Akhdar () soccerway:CWbCEenr
+    2010/11 2010-10-25 Al-Ahli de Trípoli 0-0 Al-Madina de Trípoli () soccerway:bHnIwk5B
+    2010/11 2010-12-20 Al-Ahli de Trípoli 2-0 Al-Najma () soccerway:4MwIooes
+    2010/11 2011-01-26 Al-Ahli de Trípoli 3-3 Al-Olympique () soccerway:4QgO3uK9
+    2010/11 2011-01-09 Al-Ahli de Trípoli 2-0 Al-Tersana () soccerway:OrCVgO5i
+    2010/11 2010-11-05 Al-Ahli de Trípoli 3-1 Khaleej Surt () soccerway:zBgo8TJi
+    2010/11 2011-02-02 Al-Akhdar 2-0 Al-Ahli de Benghazi () soccerway:Kt4Nged2
+    2010/11 2010-12-26 Al-Akhdar 4-1 Al-Najma () soccerway:YsomuYps
+    2010/11 2011-01-12 Al-Akhdar 2-1 Al-Nasr de Benghazi () soccerway:Qanb5R3A
+    2010/11 2010-10-24 Al-Akhdar 4-0 Al-Shat () soccerway:dpSlrDjt
+    2010/11 2010-11-20 Al-Akhdar 2-0 Al-Tersana () soccerway:0pZg6bfL
+    2010/11 2011-01-17 Al-Akhdar 4-1 Khaleej Surt () soccerway:UuFwh2z4
+    2010/11 2010-11-09 Al-Hilal de Benghazi 1-1 Al-Ahli de Trípoli () soccerway:f3QnocIe
+    2010/11 2010-12-12 Al-Hilal de Benghazi 1-1 Al-Akhdar () soccerway:vmbIXGwE
+    2010/11 2011-01-01 Al-Hilal de Benghazi 0-3 Al-Nasr de Benghazi () soccerway:nk9KZTEI
+    2010/11 2010-10-24 Al-Hilal de Benghazi 0-0 Al-Olympique () soccerway:j7RhsX5n
+    2010/11 2010-11-05 Al-Hilal de Benghazi 1-1 Al-Swihli () soccerway:M7ks994o
+    2010/11 2011-01-07 Al-Hilal de Benghazi 1-0 Al-Tahaddi () soccerway:8nK4ysjN
+    2010/11 2010-12-05 Al-Hilal de Benghazi 2-4 Khaleej Surt () soccerway:hnfBCF1l
+    2010/11 2011-01-03 Al-Ittihad de Trípoli 1-0 Al-Ahli de Trípoli () soccerway:fwmrt5yh
+    2010/11 2010-12-21 Al-Ittihad de Trípoli 2-0 Al-Akhdar () soccerway:nsVk7vuF
+    2010/11 2010-12-26 Al-Ittihad de Trípoli 1-0 Al-Hilal de Benghazi () soccerway:WS3jvh0m
+    2010/11 2011-01-28 Al-Ittihad de Trípoli 3-0 Al-Najma () soccerway:faKr1w4S
+    2010/11 2011-01-23 Al-Ittihad de Trípoli 2-1 Al-Nasr de Benghazi () soccerway:rymO9Do7
+    2010/11 2010-12-02 Al-Ittihad de Trípoli 1-1 Al-Tersana () soccerway:SK2GjSlH
+    2010/11 2010-11-21 Al-Madina de Trípoli 4-0 Al-Hilal de Benghazi () soccerway:EBHtcfH7
+    2010/11 2010-12-09 Al-Madina de Trípoli 0-1 Al-Ittihad de Trípoli () soccerway:8Oig67l4
+    2010/11 2011-01-06 Al-Madina de Trípoli 4-0 Al-Olympique () soccerway:822mw3LA
+    2010/11 2010-11-08 Al-Madina de Trípoli 0-1 Al-Tahaddi () soccerway:Cvyrnw3k
+    2010/11 2011-01-02 Al-Madina de Trípoli 2-1 Al-Wahda de Trípoli () soccerway:GnlvsoMo
+    2010/11 2011-01-25 Al-Madina de Trípoli 1-1 Khaleej Surt () soccerway:rB5F51kc
+    2010/11 2010-10-25 Al-Najma 0-1 Al-Ahli de Benghazi () soccerway:UsrEvVk5
+    2010/11 2011-01-16 Al-Najma 0-0 Al-Hilal de Benghazi () soccerway:zJFZhrLc
+    2010/11 2011-02-02 Al-Najma 2-1 Al-Madina de Trípoli () soccerway:6NiG17F8
+    2010/11 2010-12-13 Al-Najma 1-0 Al-Olympique () soccerway:zFiRVf8Q
+    2010/11 2010-12-06 Al-Najma 1-3 Al-Shat () soccerway:QahJAgW0
+    2010/11 2011-01-02 Al-Najma 1-1 Al-Tersana () soccerway:bRylI1qo
+    2010/11 2010-11-06 Al-Najma 0-1 Al-Wahda de Trípoli () soccerway:UXhk7mZc
+    2010/11 2010-11-21 Al-Nasr de Benghazi 2-1 Al-Ahli de Trípoli () soccerway:6oEYbGne
+    2010/11 2011-01-17 Al-Nasr de Benghazi 1-2 Al-Madina de Trípoli () soccerway:8WDsiMkA
+    2010/11 2010-12-02 Al-Nasr de Benghazi 2-0 Al-Najma () soccerway:pdDBi8ZA
+    2010/11 2010-12-27 Al-Nasr de Benghazi 2-0 Al-Wahda de Trípoli () soccerway:EigewCFg
+    2010/11 2010-11-03 Al-Olympique 0-0 Al-Ahli de Benghazi () soccerway:6B1Kkn4N
+    2010/11 2011-01-18 Al-Olympique 0-1 Al-Ittihad de Trípoli () soccerway:8GVbk0KM
+    2010/11 2011-01-01 Al-Olympique 2-2 Al-Shat () soccerway:4QJFzAaC
+    2010/11 2010-12-04 Al-Olympique 2-0 Al-Tahaddi () soccerway:bPIyLc9E
+    2010/11 2010-11-20 Al-Olympique 0-0 Al-Wahda de Trípoli () soccerway:0YrY0xIr
+    2010/11 2010-12-24 Al-Olympique 1-1 Darnes () soccerway:IogMMjVC
+    2010/11 2011-02-01 Al-Shat 0-1 Al-Ahli de Trípoli () soccerway:860Jfysd
+    2010/11 2010-10-30 Al-Shat 0-1 Al-Hilal de Benghazi () soccerway:xnhnejzn
+    2010/11 2011-01-08 Al-Shat 0-4 Al-Ittihad de Trípoli () soccerway:vVAzWKDp
+    2010/11 2010-12-24 Al-Shat 1-0 Al-Madina de Trípoli () soccerway:dxhQLApJ
+    2010/11 2010-11-09 Al-Shat 1-1 Al-Swihli () soccerway:YgPjpHX1
+    2010/11 2011-01-19 Al-Shat 2-3 Al-Tahaddi () soccerway:vaMUqvrp
+    2010/11 2010-11-20 Al-Shat 0-0 Darnes () soccerway:f7Yc5I9R
+    2010/11 2010-11-21 Al-Swihli 1-2 Al-Ahli de Benghazi () soccerway:08Dxbz21
+    2010/11 2011-01-19 Al-Swihli 0-1 Al-Ahli de Trípoli () soccerway:MNBZrbcj
+    2010/11 2011-01-08 Al-Swihli 1-2 Al-Akhdar () soccerway:nwJ8z15T
+    2010/11 2010-11-26 Al-Swihli 0-1 Al-Ittihad de Trípoli () soccerway:KWzRyTZN
+    2010/11 2010-10-30 Al-Swihli 1-1 Al-Madina de Trípoli () soccerway:IHgUzmkU
+    2010/11 2011-02-03 Al-Swihli 0-0 Al-Olympique () soccerway:zcdK0RUE
+    2010/11 2010-12-13 Al-Swihli 0-0 Darnes () soccerway:hj2MWzgK
+    2010/11 2011-01-25 Al-Tahaddi 0-0 Al-Akhdar () soccerway:0EAwrICd
+    2010/11 2011-02-03 Al-Tahaddi 2-2 Al-Ittihad de Trípoli () soccerway:EmeOaopL
+    2010/11 2010-11-20 Al-Tahaddi 1-1 Al-Najma () soccerway:SfFUadXl
+    2010/11 2010-12-15 Al-Tahaddi 1-0 Al-Nasr de Benghazi () soccerway:ALkEOC00
+    2010/11 2011-01-03 Al-Tahaddi 1-1 Al-Swihli () soccerway:zk4uuPjb
+    2010/11 2010-11-04 Al-Tahaddi 0-0 Darnes () soccerway:GpmjpQRp
+    2010/11 2010-12-14 Al-Tersana 0-0 Al-Madina de Trípoli () soccerway:plwcQYVm
+    2010/11 2011-02-04 Al-Tersana 1-0 Al-Nasr de Benghazi () soccerway:dCpTb5aR
+    2010/11 2010-11-08 Al-Tersana 2-1 Al-Olympique () soccerway:889A4oJG
+    2010/11 2010-11-03 Al-Tersana 2-0 Al-Shat () soccerway:Ey1Ol6JT
+    2010/11 2010-12-23 Al-Tersana 2-1 Al-Swihli () soccerway:OOgINWF6
+    2010/11 2010-10-24 Al-Tersana 4-0 Al-Tahaddi () soccerway:4AVdtiLh
+    2010/11 2011-01-18 Al-Tersana 0-0 Al-Wahda de Trípoli () soccerway:Q78njt5G
+    2010/11 2011-01-06 Al-Wahda de Trípoli 0-1 Al-Ahli de Benghazi () soccerway:Eu3qvq64
+    2010/11 2010-12-12 Al-Wahda de Trípoli 1-2 Al-Ahli de Trípoli () soccerway:MRoS8X0D
+    2010/11 2010-10-31 Al-Wahda de Trípoli 2-2 Al-Akhdar () soccerway:SzoahlK4
+    2010/11 2011-02-02 Al-Wahda de Trípoli 0-0 Al-Hilal de Benghazi () soccerway:SWhC2m02
+    2010/11 2011-01-27 Al-Wahda de Trípoli 0-2 Al-Shat () soccerway:ITcS2aZF
+    2010/11 2010-12-05 Al-Wahda de Trípoli 2-2 Al-Swihli () soccerway:6kMqJyvR
+    2010/11 2010-11-10 Al-Wahda de Trípoli 4-3 Khaleej Surt () soccerway:4Iuo8KP8
+    2010/11 2010-10-31 Darnes 2-4 Al-Ahli de Trípoli () soccerway:YDoegU4b
+    2010/11 2010-12-31 Darnes 2-1 Al-Akhdar () soccerway:d0G7xWUa
+    2010/11 2011-01-26 Darnes 1-0 Al-Hilal de Benghazi () soccerway:M14J4L43
+    2010/11 2010-11-10 Darnes 2-1 Al-Najma () soccerway:QRts90A2
+    2010/11 2011-01-07 Darnes 2-0 Al-Nasr de Benghazi () soccerway:QNUaxNzH
+    2010/11 2010-12-06 Darnes 0-0 Al-Tersana () soccerway:n9gFBZGf
+    2010/11 2010-10-25 Darnes 1-1 Al-Wahda de Trípoli () soccerway:nZK1uBza
+    2010/11 2011-01-13 Khaleej Surt 0-6 Al-Ittihad de Trípoli () soccerway:KYJXLwf8
+    2010/11 2011-01-09 Khaleej Surt 2-1 Al-Najma () soccerway:IL9vVvTj
+    2010/11 2010-11-26 Khaleej Surt 4-1 Al-Nasr de Benghazi () soccerway:x8oMx9KH
+    2010/11 2010-10-30 Khaleej Surt 2-2 Al-Olympique () soccerway:begrdWKu
+    2010/11 2010-12-15 Khaleej Surt 3-1 Al-Shat () soccerway:Sd09Phof
+    2010/11 2010-12-25 Khaleej Surt 1-0 Al-Tahaddi () soccerway:xCaHpfNJ
+    2010/11 2011-02-01 Khaleej Surt 1-3 Darnes () soccerway:Eq1FeHRk
+    2025/26 2026-04-24 Al-Hilal de Benghazi 2-1 Al-Soukour () soccerway:OYbNxhqL
+    2025/26 2026-04-26 Al-Ittihad de Gharyan 0-2 Al-Ittihad de Trípoli () soccerway:CYw6BfTO
+    2025/26 2026-05-14 Al-Madina de Trípoli 0-1 Al-Ahli de Trípoli () ogol:12214308
+    2025/26 2026-04-14 Al-Sadaqa 2-2 Al-Soukour () soccerway:lhfzeEsh
+    2025/26 2026-04-19 Al-Soukour 1-2 Al-Anwar () soccerway:MoMVW1e2
+    2025/26 2026-04-09 Al-Soukour 1-1 Al-Ittihad Al-Askari () soccerway:hUderybn
+  -- placar (4)
+    1983/84 1984-04-20 Al-Nasr de Benghazi x Al-Dhahra: 3-1 '' -> 0-1 ''
+    1983/84 1984-06-19 Al-Nasr de Benghazi x Darnes: 0-1 '' -> 3-1 ''
+    2000  Al-Mahalla x Al-Shat: - 'wo' -> - 'vit_m'
+    2000  Al-Shat x Al-Jadida: - 'wo' -> - 'vit_v'
+  -- obs (100)
+    1983/84 Al-Nasr de Benghazi x Al-Dhahra: '' -> 'placar da tabela de confrontos da página (a lista de jogos troca os placares de Al-Nasr x Al-Dhahra e Al-Nasr x Darnes)'
+    1983/84 Al-Nasr de Benghazi x Darnes: '' -> 'placar da tabela de confrontos da página (a lista de jogos troca os placares de Al-Nasr x Al-Dhahra e Al-Nasr x Darnes)'
+    2000 Al-Ahli de Benghazi x Al-Ahli de Trípoli: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Ahli de Benghazi x Al-Tahaddi: '' -> 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Ahli de Trípoli x Al-Olympique: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Ahli de Trípoli x Al-Swihli: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Akhdar x Al-Olympique: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Akhdar x Al-Swihli: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Hilal de Benghazi x Al-Ittihad de Trípoli: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hilal de Benghazi x Al-Jadida: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hilal de Benghazi x Al-Nasr de Benghazi: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hyad x Al-Hilal de Benghazi: '' -> 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Hyad x Al-Jadida: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hyad x Al-Shat: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Ittihad de Trípoli x Al-Hyad: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Ittihad de Trípoli x Al-Mahalla: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Jadida x Al-Shat: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Madina de Trípoli x Al-Ahli de Trípoli: '' -> 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Madina de Trípoli x Al-Akhdar: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Madina de Trípoli x Al-Tahaddi: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Mahalla x Al-Hilal de Benghazi: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Hyad: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Jadida: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Mahalla: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Nasr de Benghazi: '' -> 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Nasr de Benghazi x Al-Ittihad de Trípoli: '' -> 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Nasr de Benghazi x Al-Mahalla: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Olympique x Al-Ahli de Benghazi: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Olympique x Al-Swihli: '' -> 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Shat x Al-Ittihad de Trípoli: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Shat x Al-Murooj: '' -> 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Shat x Al-Nasr de Benghazi: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Swihli x Al-Ahli de Benghazi: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Swihli x Al-Madina de Trípoli: '' -> 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Tahaddi x Al-Ahli de Trípoli: '' -> 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Tahaddi x Al-Akhdar: '' -> 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2001/02 Al-Ahli de Trípoli x Al-Hilal de Benghazi: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Ahli de Trípoli x Al-Olympique: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ahli de Trípoli x Al-Tersana: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Akhdar x Al-Ahli de Trípoli: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Akhdar x Rafik de Sorman: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Hilal de Benghazi x Al-Swihli: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Hilal de Benghazi x Rafik de Sorman: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Ahli de Trípoli: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Hilal de Benghazi: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Olympique: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Sawaed: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Tersana: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Murooj: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Nasr de Benghazi: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Swihli: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Tahaddi: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Mahalla x Al-Sawaed: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Mahalla x Al-Swihli: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Mahalla x Rafik de Sorman: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Murooj x Al-Ahli de Trípoli: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Murooj x Al-Akhdar: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Ittihad de Trípoli: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Mahalla: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Murooj: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Tahaddi: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Rafik de Sorman: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Olympique x Al-Akhdar: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Olympique x Al-Hilal de Benghazi: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Olympique x Al-Murooj: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Madina de Trípoli: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Murooj: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Swihli: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Tahaddi: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Swihli x Rafik de Sorman: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Akhdar: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Hilal de Benghazi: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Mahalla: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Olympique: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Al-Mahalla: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Al-Murooj: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Al-Swihli: '' -> 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Rafik de Sorman: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Akhdar: '' -> 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Madina de Trípoli: '' -> 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Mahalla: '' -> 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Nasr de Benghazi: '' -> 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Olympique: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Swihli: '' -> 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Rafik de Sorman x Al-Madina de Trípoli: '' -> 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2002/03 Al-Ahli de Trípoli x Al-Tahaddi: '' -> 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Madina de Trípoli x Rafik de Sorman: 'also reported 2-1' -> 'also reported 2-1; data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Olympique x Al-Hilal de Benghazi: '' -> 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Soukour x Al-Dhahra: '' -> 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Swihli x Al-Nasr de Benghazi: '' -> 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Wahda de Trípoli x Al-Ittihad de Trípoli: '' -> 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Wifaq de Sabratha x Al-Tersana: '' -> 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2021 Abu Salim x Al-Madina de Trípoli: '' -> 'Soccerway: 1-3'
+    2021/22 Al-Ahli de Benghazi x Al-Akhdar: '' -> 'Soccerway: 1-2'
+    2021/22 Al-Mahalla x Al-Khums: '' -> 'Soccerway: 2-0'
+    2022/23 Al-Ahli de Benghazi x Abu Salim: 'decidido fora de campo; awarded 0-2, Ahly B dns]   [in Monastir' -> 'decidido fora de campo; awarded 0-2, Ahly B dns; in Monastir'
+    2022/23 Al-Ittihad de Trípoli x Al-Ahli de Trípoli: 'decidido fora de campo; awarded 0-2, Ittihad dns]  [in Radès' -> 'decidido fora de campo; awarded 0-2, Ittihad dns; in Radès'
+    2022/23 Al-Swihli x Al-Olympique: 'also reported 2-0' -> 'also reported 2-0; Soccerway e ogol: 2-0'
+    2024/25 Al-Ahli de Trípoli x Al-Ahli de Benghazi: 'Arena Civica, Milano; abandoned at 2-0 just before half-time;' -> 'Arena Civica, Milano; abandoned at 2-0 just before half-time; result apparently stood'
+    2024/25 Al-Ittihad de Trípoli x Al-Akhdar: 'Stadio Città di Meda, Meda]           result apparently stood' -> 'Stadio Città di Meda, Meda'
+  -- rodada (211)
+    1991/92 1992-02-07 Al-Afriqi x Al-Ahli de Benghazi (Fase única): r'' -> r'4'
+    1991/92 1992-03-13 Al-Afriqi x Al-Akhdar (Fase única): r'' -> r'9'
+    1991/92 1992-04-10 Al-Afriqi x Al-Dhahra (Fase única): r'' -> r'10'
+    1991/92 1992-01-17 Al-Afriqi x Al-Hilal de Benghazi (Fase única): r'' -> r'1'
+    1991/92 1992-05-29 Al-Afriqi x Al-Ittihad de Trípoli (Fase única): r'' -> r'17'
+    1991/92 1992-02-14 Al-Afriqi x Al-Madina de Trípoli (Fase única): r'' -> r'5'
+    1991/92 1992-02-01 Al-Afriqi x Al-Murooj (Fase única): r'' -> r'3'
+    1991/92 1992-04-24 Al-Afriqi x Al-Shurta (Fase única): r'' -> r'12'
+    1991/92 1992-06-18 Al-Afriqi x Al-Wahda de Trípoli (Fase única): r'' -> r'19'
+    1991/92 1992-06-05 Al-Afriqi x Darnes (Fase única): r'' -> r'18'
+    1991/92 1992-02-22 Al-Afriqi x Ittihad Tawergha (Fase única): r'' -> r'6'
+    1991/92 1992-02-28 Al-Afriqi x Rafik de Sorman (Fase única): r'' -> r'7'
+    1991/92 1992-01-17 Al-Ahli de Benghazi x Al-Ahli de Trípoli (Fase única): r'' -> r'1'
+    1991/92 1992-05-29 Al-Ahli de Benghazi x Al-Akhdar (Fase única): r'' -> r'17'
+    1991/92 1992-06-07 Al-Ahli de Benghazi x Al-Hilal de Benghazi (Fase única): r'' -> r'18'
+    1991/92 1992-04-10 Al-Ahli de Benghazi x Al-Mahalla (Fase única): r'' -> r'10'
+    1991/92 1992-05-08 Al-Ahli de Benghazi x Al-Tahaddi (Fase única): r'' -> r'14'
+    1991/92 1992-05-15 Al-Ahli de Benghazi x Al-Tersana (Fase única): r'' -> r'15'
+    1991/92 1992-02-01 Al-Ahli de Benghazi x Al-Wahda de Trípoli (Fase única): r'' -> r'3'
+    1991/92 1992-04-24 Al-Ahli de Benghazi x Darnes (Fase única): r'' -> r'12'
+    1991/92 1992-04-19 Al-Ahli de Benghazi x Ittihad Tawergha (Fase única): r'' -> r'11'
+    1991/92 1992-08-05 Al-Ahli de Benghazi x Rafik de Sorman (Fase única): r'' -> r'23'
+    1991/92 1992-05-08 Al-Ahli de Trípoli x Al-Afriqi (Fase única): r'' -> r'14'
+    1991/92 1992-01-25 Al-Ahli de Trípoli x Al-Dhahra (Fase única): r'' -> r'2'
+    1991/92 1992-05-14 Al-Ahli de Trípoli x Al-Hilal de Benghazi (Fase única): r'' -> r'14'
+    1991/92 1992-07-11 Al-Ahli de Trípoli x Al-Ittihad Al-Askari (Fase única): r'' -> r'20'
+    1991/92 1992-02-15 Al-Ahli de Trípoli x Al-Ittihad de Trípoli (Fase única): r'' -> r'5'
+    1991/92 1992-08-01 Al-Ahli de Trípoli x Al-Madina de Trípoli (Fase única): r'' -> r'23'
+    1991/92 1992-01-31 Al-Ahli de Trípoli x Al-Mahalla (Fase única): r'' -> r'3'
+    1991/92 1992-02-22 Al-Ahli de Trípoli x Al-Murooj (Fase única): r'' -> r'6'
+    1991/92 1992-07-29 Al-Ahli de Trípoli x Al-Nasr de Benghazi (Fase única): r'' -> r'22'
+    1991/92 1992-04-11 Al-Ahli de Trípoli x Al-Shurta (Fase única): r'' -> r'10'
+    1991/92 1992-05-01 Al-Ahli de Trípoli x Al-Soukour (Fase única): r'' -> r'13'
+    1991/92 1992-03-14 Al-Ahli de Trípoli x Al-Tersana (Fase única): r'' -> r'9'
+    1991/92 1992-06-10 Al-Ahli de Trípoli x Al-Wahda de Trípoli (Fase única): r'' -> r'18'
+    1991/92 1992-08-06 Al-Ahli de Trípoli x Ittihad Tawergha (Fase única): r'' -> r'23'
+    1991/92 1992-04-17 Al-Akhdar x Al-Ahli de Trípoli (Fase única): r'' -> r'11'
+    1991/92 1992-02-14 Al-Akhdar x Al-Hilal de Benghazi (Fase única): r'' -> r'5'
+    1991/92 1992-06-02 Al-Akhdar x Al-Ittihad Al-Askari (Fase única): r'' -> r'17'
+    1991/92 1992-06-14 Al-Akhdar x Al-Madina de Trípoli (Fase única): r'' -> r'19'
+    1991/92 1992-01-24 Al-Akhdar x Al-Nasr de Benghazi (Fase única): r'' -> r'2'
+    1991/92 1992-02-07 Al-Akhdar x Al-Shurta (Fase única): r'' -> r'4'
+    1991/92 1992-03-06 Al-Akhdar x Al-Soukour (Fase única): r'' -> r'8'
+    1991/92 1992-06-05 Al-Akhdar x Al-Swihli (Fase única): r'' -> r'18'
+    1991/92 1992-04-24 Al-Akhdar x Al-Tersana (Fase única): r'' -> r'12'
+    1991/92 1992-04-10 Al-Akhdar x Darnes (Fase única): r'' -> r'10'
+    1991/92 1992-05-22 Al-Dhahra x Al-Ahli de Benghazi (Fase única): r'' -> r'16'
+    1991/92 1992-01-17 Al-Dhahra x Al-Akhdar (Fase única): r'' -> r'1'
+    1991/92 1992-05-09 Al-Dhahra x Al-Madina de Trípoli (Fase única): r'' -> r'14'
+    1991/92 1992-05-29 Al-Dhahra x Al-Nasr de Benghazi (Fase única): r'' -> r'17'
+    1991/92 1992-06-02 Al-Dhahra x Al-Shurta (Fase única): r'' -> r'17'
+    1991/92 1992-03-13 Al-Dhahra x Al-Swihli (Fase única): r'' -> r'9'
+    1991/92 1992-02-07 Al-Dhahra x Al-Tersana (Fase única): r'' -> r'4'
+    1991/92 1992-08-05 Al-Dhahra x Al-Wahda de Trípoli (Fase única): r'' -> r'23'
+    1991/92 1992-02-15 Al-Dhahra x Darnes (Fase única): r'' -> r'5'
+    1991/92 1992-04-25 Al-Dhahra x Rafik de Sorman (Fase única): r'' -> r'12'
+    1991/92 1992-06-14 Al-Hilal de Benghazi x Al-Dhahra (Fase única): r'' -> r'19'
+    1991/92 1992-04-28 Al-Hilal de Benghazi x Al-Ittihad de Trípoli (Fase única): r'' -> r'12'
+    1991/92 1992-04-17 Al-Hilal de Benghazi x Al-Madina de Trípoli (Fase única): r'' -> r'11'
+    1991/92 1992-01-24 Al-Hilal de Benghazi x Al-Mahalla (Fase única): r'' -> r'2'
+    1991/92 1992-05-01 Al-Hilal de Benghazi x Al-Murooj (Fase única): r'' -> r'13'
+    1991/92 1992-02-01 Al-Hilal de Benghazi x Al-Soukour (Fase única): r'' -> r'3'
+    1991/92 1992-05-29 Al-Hilal de Benghazi x Al-Tersana (Fase única): r'' -> r'17'
+    1991/92 1992-05-09 Al-Hilal de Benghazi x Darnes (Fase única): r'' -> r'14'
+    1991/92 1992-06-02 Al-Hilal de Benghazi x Ittihad Tawergha (Fase única): r'' -> r'17'
+    1991/92 1992-05-16 Al-Ittihad Al-Askari x Al-Afriqi (Fase única): r'' -> r'15'
+    1991/92 1992-04-16 Al-Ittihad Al-Askari x Al-Ahli de Benghazi (Fase única): r'' -> r'10'
+    1991/92 1992-02-29 Al-Ittihad Al-Askari x Al-Dhahra (Fase única): r'' -> r'7'
+    1991/92 1992-07-28 Al-Ittihad Al-Askari x Al-Hilal de Benghazi (Fase única): r'' -> r'22'
+    1991/92 1992-01-17 Al-Ittihad Al-Askari x Al-Murooj (Fase única): r'' -> r'1'
+    1991/92 1992-03-06 Al-Ittihad Al-Askari x Al-Shurta (Fase única): r'' -> r'8'
+    1991/92 1992-07-16 Al-Ittihad Al-Askari x Al-Soukour (Fase única): r'' -> r'20'
+    1991/92 1992-06-18 Al-Ittihad Al-Askari x Al-Swihli (Fase única): r'' -> r'19'
+    1991/92 1992-07-28 Al-Ittihad de Trípoli x Al-Ahli de Benghazi (Fase única): r'' -> r'22'
+    1991/92 1992-05-22 Al-Ittihad de Trípoli x Al-Akhdar (Fase única): r'' -> r'16'
+    1991/92 1992-06-09 Al-Ittihad de Trípoli x Al-Dhahra (Fase única): r'' -> r'18'
+    1991/92 1992-03-13 Al-Ittihad de Trípoli x Al-Ittihad Al-Askari (Fase única): r'' -> r'9'
+    1991/92 1992-04-24 Al-Ittihad de Trípoli x Al-Madina de Trípoli (Fase única): r'' -> r'12'
+    1991/92 1992-01-18 Al-Ittihad de Trípoli x Al-Mahalla (Fase única): r'' -> r'1'
+    1991/92 1992-02-29 Al-Ittihad de Trípoli x Al-Shurta (Fase única): r'' -> r'7'
+    1991/92 1992-08-05 Al-Ittihad de Trípoli x Al-Swihli (Fase única): r'' -> r'23'
+    1991/92 1992-04-19 Al-Ittihad de Trípoli x Al-Tahaddi (Fase única): r'' -> r'11'
+    1991/92 1992-05-03 Al-Ittihad de Trípoli x Al-Tersana (Fase única): r'' -> r'13'
+    1991/92 1992-05-15 Al-Ittihad de Trípoli x Darnes (Fase única): r'' -> r'15'
+    1991/92 1992-06-04 Al-Ittihad de Trípoli x Rafik de Sorman (Fase única): r'' -> r'18'
+    1991/92 1992-02-22 Al-Madina de Trípoli x Al-Ahli de Benghazi (Fase única): r'' -> r'6'
+    1991/92 1992-08-06 Al-Madina de Trípoli x Al-Ittihad Al-Askari (Fase única): r'' -> r'23'
+    1991/92 1992-02-28 Al-Madina de Trípoli x Al-Murooj (Fase única): r'' -> r'7'
+    1991/92 1992-06-05 Al-Madina de Trípoli x Al-Shurta (Fase única): r'' -> r'18'
+    1991/92 1992-07-12 Al-Madina de Trípoli x Al-Soukour (Fase única): r'' -> r'20'
+    1991/92 1992-05-15 Al-Madina de Trípoli x Al-Tahaddi (Fase única): r'' -> r'15'
+    1991/92 1992-05-21 Al-Madina de Trípoli x Al-Tersana (Fase única): r'' -> r'16'
+    1991/92 1992-02-08 Al-Madina de Trípoli x Al-Wahda de Trípoli (Fase única): r'' -> r'4'
+    1991/92 1992-01-24 Al-Madina de Trípoli x Darnes (Fase única): r'' -> r'2'
+    1991/92 1992-05-01 Al-Madina de Trípoli x Ittihad Tawergha (Fase única): r'' -> r'13'
+    1991/92 1992-06-14 Al-Mahalla x Al-Afriqi (Fase única): r'' -> r'19'
+    1991/92 1992-05-08 Al-Mahalla x Al-Akhdar (Fase única): r'' -> r'14'
+    1991/92 1992-04-17 Al-Mahalla x Al-Dhahra (Fase única): r'' -> r'11'
+    1991/92 1992-02-07 Al-Mahalla x Al-Ittihad Al-Askari (Fase única): r'' -> r'4'
+    1991/92 1992-03-06 Al-Mahalla x Al-Madina de Trípoli (Fase única): r'' -> r'8'
+    1991/92 1992-07-24 Al-Mahalla x Al-Nasr de Benghazi (Fase única): r'' -> r'22'
+    1991/92 1992-03-15 Al-Mahalla x Al-Shurta (Fase única): r'' -> r'9'
+    1991/92 1992-05-02 Al-Mahalla x Al-Tahaddi (Fase única): r'' -> r'13'
+    1991/92 1992-02-28 Al-Mahalla x Ittihad Tawergha (Fase única): r'' -> r'7'
+    1991/92 1992-05-21 Al-Mahalla x Rafik de Sorman (Fase única): r'' -> r'16'
+    1991/92 1992-01-24 Al-Murooj x Al-Ahli de Benghazi (Fase única): r'' -> r'2'
+    1991/92 1992-08-01 Al-Murooj x Al-Akhdar (Fase única): r'' -> r'23'
+    1991/92 1992-05-15 Al-Murooj x Al-Dhahra (Fase única): r'' -> r'15'
+    1991/92 1992-04-16 Al-Murooj x Al-Ittihad de Trípoli (Fase única): r'' -> r'10'
+    1991/92 1992-07-15 Al-Murooj x Al-Mahalla (Fase única): r'' -> r'20'
+    1991/92 1992-05-29 Al-Murooj x Al-Soukour (Fase única): r'' -> r'17'
+    1991/92 1992-05-22 Al-Murooj x Al-Tahaddi (Fase única): r'' -> r'16'
+    1991/92 1992-02-14 Al-Murooj x Al-Wahda de Trípoli (Fase única): r'' -> r'5'
+    1991/92 1992-04-28 Al-Murooj x Darnes (Fase única): r'' -> r'12'
+    1991/92 1992-07-18 Al-Murooj x Rafik de Sorman (Fase única): r'' -> r'21'
+    1991/92 1992-04-17 Al-Nasr de Benghazi x Al-Afriqi (Fase única): r'' -> r'11'
+    1991/92 1992-02-14 Al-Nasr de Benghazi x Al-Ahli de Benghazi (Fase única): r'' -> r'5'
+    1991/92 1992-03-03 Al-Nasr de Benghazi x Al-Hilal de Benghazi (Fase única): r'' -> r'7'
+    1991/92 1992-05-22 Al-Nasr de Benghazi x Al-Ittihad Al-Askari (Fase única): r'' -> r'16'
+    1991/92 1992-06-14 Al-Nasr de Benghazi x Al-Ittihad de Trípoli (Fase única): r'' -> r'19'
+    1991/92 1992-01-31 Al-Nasr de Benghazi x Al-Madina de Trípoli (Fase única): r'' -> r'3'
+    1991/92 1992-02-07 Al-Nasr de Benghazi x Al-Murooj (Fase única): r'' -> r'4'
+    1991/92 1992-01-17 Al-Nasr de Benghazi x Al-Shurta (Fase única): r'' -> r'1'
+    1991/92 1992-05-08 Al-Nasr de Benghazi x Al-Swihli (Fase única): r'' -> r'14'
+    1991/92 1992-05-16 Al-Nasr de Benghazi x Rafik de Sorman (Fase única): r'' -> r'15'
+    1991/92 1992-05-02 Al-Shurta x Al-Ahli de Benghazi (Fase única): r'' -> r'13'
+    1991/92 1992-05-22 Al-Shurta x Al-Hilal de Benghazi (Fase única): r'' -> r'16'
+    1991/92 1992-04-19 Al-Shurta x Al-Murooj (Fase única): r'' -> r'11'
+    1991/92 1992-02-14 Al-Shurta x Al-Soukour (Fase única): r'' -> r'5'
+    1991/92 1992-07-25 Al-Shurta x Al-Swihli (Fase única): r'' -> r'22'
+    1991/92 1992-08-01 Al-Shurta x Darnes (Fase única): r'' -> r'23'
+    1991/92 1992-05-08 Al-Shurta x Ittihad Tawergha (Fase única): r'' -> r'14'
+    1991/92 1992-01-24 Al-Soukour x Al-Afriqi (Fase única): r'' -> r'2'
+    1991/92 1992-06-14 Al-Soukour x Al-Ahli de Benghazi (Fase única): r'' -> r'19'
+    1991/92 1992-02-21 Al-Soukour x Al-Dhahra (Fase única): r'' -> r'6'
+    1991/92 1992-05-08 Al-Soukour x Al-Ittihad de Trípoli (Fase única): r'' -> r'14'
+    1991/92 1992-05-15 Al-Soukour x Al-Mahalla (Fase única): r'' -> r'15'
+    1991/92 1992-02-28 Al-Soukour x Al-Nasr de Benghazi (Fase única): r'' -> r'7'
+    1991/92 1992-01-17 Al-Soukour x Al-Tersana (Fase única): r'' -> r'1'
+    1991/92 1992-07-31 Al-Soukour x Al-Wahda de Trípoli (Fase única): r'' -> r'23'
+    1991/92 1992-02-07 Al-Soukour x Ittihad Tawergha (Fase única): r'' -> r'4'
+    1991/92 1992-04-15 Al-Soukour x Rafik de Sorman (Fase única): r'' -> r'10'
+    1991/92 1992-05-22 Al-Swihli x Al-Afriqi (Fase única): r'' -> r'16'
+    1991/92 1992-04-28 Al-Swihli x Al-Ahli de Benghazi (Fase única): r'' -> r'12'
+    1991/92 1992-02-07 Al-Swihli x Al-Ahli de Trípoli (Fase única): r'' -> r'4'
+    1991/92 1992-04-16 Al-Swihli x Al-Hilal de Benghazi (Fase única): r'' -> r'10'
+    1991/92 1992-01-17 Al-Swihli x Al-Madina de Trípoli (Fase única): r'' -> r'1'
+    1991/92 1992-02-14 Al-Swihli x Al-Mahalla (Fase única): r'' -> r'5'
+    1991/92 1992-06-14 Al-Swihli x Al-Murooj (Fase única): r'' -> r'19'
+    1991/92 1992-04-19 Al-Swihli x Al-Soukour (Fase única): r'' -> r'11'
+    1991/92 1992-02-28 Al-Swihli x Al-Tersana (Fase única): r'' -> r'7'
+    1991/92 1992-05-05 Al-Swihli x Ittihad Tawergha (Fase única): r'' -> r'13'
+    1991/92 1992-03-06 Al-Tahaddi x Al-Afriqi (Fase única): r'' -> r'8'
+    1991/92 1992-02-28 Al-Tahaddi x Al-Ahli de Trípoli (Fase única): r'' -> r'7'
+    1991/92 1992-03-03 Al-Tahaddi x Al-Akhdar (Fase única): r'' -> r'7'
+    1991/92 1992-01-31 Al-Tahaddi x Al-Dhahra (Fase única): r'' -> r'3'
+    1991/92 1992-07-12 Al-Tahaddi x Al-Hilal de Benghazi (Fase única): r'' -> r'20'
+    1991/92 1992-07-21 Al-Tahaddi x Al-Ittihad Al-Askari (Fase única): r'' -> r'21'
+    1991/92 1992-08-05 Al-Tahaddi x Al-Nasr de Benghazi (Fase única): r'' -> r'23'
+    1991/92 1992-06-14 Al-Tahaddi x Al-Shurta (Fase única): r'' -> r'19'
+    1991/92 1992-04-24 Al-Tahaddi x Al-Soukour (Fase única): r'' -> r'12'
+    1991/92 1992-01-24 Al-Tahaddi x Al-Swihli (Fase única): r'' -> r'2'
+    1991/92 1992-07-29 Al-Tahaddi x Al-Wahda de Trípoli (Fase única): r'' -> r'22'
+    1991/92 1992-07-25 Al-Tersana x Al-Afriqi (Fase única): r'' -> r'22'
+    1991/92 1992-01-26 Al-Tersana x Al-Ittihad Al-Askari (Fase única): r'' -> r'2'
+    1991/92 1992-06-07 Al-Tersana x Al-Mahalla (Fase única): r'' -> r'18'
+    1991/92 1992-05-09 Al-Tersana x Al-Murooj (Fase única): r'' -> r'14'
+    1991/92 1992-04-11 Al-Tersana x Al-Nasr de Benghazi (Fase única): r'' -> r'10'
+    1991/92 1992-07-10 Al-Tersana x Al-Shurta (Fase única): r'' -> r'20'
+    1991/92 1992-02-14 Al-Tersana x Al-Tahaddi (Fase única): r'' -> r'5'
+    1991/92 1992-06-14 Al-Tersana x Ittihad Tawergha (Fase única): r'' -> r'19'
+    1991/92 1992-02-23 Al-Tersana x Rafik de Sorman (Fase única): r'' -> r'6'
+    1991/92 1992-02-28 Al-Wahda de Trípoli x Al-Akhdar (Fase única): r'' -> r'7'
+    1991/92 1992-05-06 Al-Wahda de Trípoli x Al-Hilal de Benghazi (Fase única): r'' -> r'13'
+    1991/92 1992-05-29 Al-Wahda de Trípoli x Al-Ittihad Al-Askari (Fase única): r'' -> r'17'
+    1991/92 1992-07-24 Al-Wahda de Trípoli x Al-Ittihad de Trípoli (Fase única): r'' -> r'22'
+    1991/92 1992-07-20 Al-Wahda de Trípoli x Al-Mahalla (Fase única): r'' -> r'21'
+    1991/92 1992-07-16 Al-Wahda de Trípoli x Al-Nasr de Benghazi (Fase única): r'' -> r'20'
+    1991/92 1992-02-23 Al-Wahda de Trípoli x Al-Shurta (Fase única): r'' -> r'6'
+    1991/92 1992-05-15 Al-Wahda de Trípoli x Al-Swihli (Fase única): r'' -> r'15'
+    1991/92 1992-03-06 Al-Wahda de Trípoli x Al-Tersana (Fase única): r'' -> r'8'
+    1991/92 1992-07-12 Al-Wahda de Trípoli x Darnes (Fase única): r'' -> r'20'
+    1991/92 1992-01-24 Al-Wahda de Trípoli x Rafik de Sorman (Fase única): r'' -> r'2'
+    1991/92 1992-07-21 Darnes x Al-Ahli de Trípoli (Fase única): r'' -> r'21'
+    1991/92 1992-06-14 Darnes x Al-Ittihad Al-Askari (Fase única): r'' -> r'19'
+    1991/92 1992-05-30 Darnes x Al-Mahalla (Fase única): r'' -> r'17'
+    1991/92 1992-05-01 Darnes x Al-Nasr de Benghazi (Fase única): r'' -> r'13'
+    1991/92 1992-07-28 Darnes x Al-Soukour (Fase única): r'' -> r'22'
+    1991/92 1992-02-21 Darnes x Al-Swihli (Fase única): r'' -> r'6'
+    1991/92 1992-02-08 Darnes x Al-Tahaddi (Fase única): r'' -> r'4'
+    1991/92 1992-04-17 Darnes x Al-Tersana (Fase única): r'' -> r'11'
+    1991/92 1992-07-24 Darnes x Rafik de Sorman (Fase única): r'' -> r'22'
+    1991/92 1992-01-31 Ittihad Tawergha x Al-Akhdar (Fase única): r'' -> r'3'
+    1991/92 1992-07-28 Ittihad Tawergha x Al-Dhahra (Fase única): r'' -> r'22'
+    1991/92 1992-04-10 Ittihad Tawergha x Al-Ittihad Al-Askari (Fase única): r'' -> r'10'
+    1991/92 1992-01-24 Ittihad Tawergha x Al-Ittihad de Trípoli (Fase única): r'' -> r'2'
+    1991/92 1992-05-19 Ittihad Tawergha x Al-Murooj (Fase única): r'' -> r'15'
+    1991/92 1992-04-25 Ittihad Tawergha x Al-Nasr de Benghazi (Fase única): r'' -> r'12'
+    1991/92 1992-05-29 Ittihad Tawergha x Al-Tahaddi (Fase única): r'' -> r'17'
+    1991/92 1992-01-18 Ittihad Tawergha x Al-Wahda de Trípoli (Fase única): r'' -> r'1'
+    1991/92 1992-05-22 Ittihad Tawergha x Darnes (Fase única): r'' -> r'16'
+    1991/92 1992-06-14 Rafik de Sorman x Al-Ahli de Trípoli (Fase única): r'' -> r'19'
+    1991/92 1992-07-10 Rafik de Sorman x Al-Akhdar (Fase única): r'' -> r'20'
+    1991/92 1992-02-07 Rafik de Sorman x Al-Hilal de Benghazi (Fase única): r'' -> r'4'
+    1991/92 1992-04-19 Rafik de Sorman x Al-Ittihad Al-Askari (Fase única): r'' -> r'11'
+    1991/92 1992-03-13 Rafik de Sorman x Al-Madina de Trípoli (Fase única): r'' -> r'9'
+    1991/92 1992-01-31 Rafik de Sorman x Al-Shurta (Fase única): r'' -> r'3'
+    1991/92 1992-05-01 Rafik de Sorman x Al-Swihli (Fase única): r'' -> r'13'
+    1991/92 1992-01-17 Rafik de Sorman x Al-Tahaddi (Fase única): r'' -> r'1'
+    1991/92 1992-02-14 Rafik de Sorman x Ittihad Tawergha (Fase única): r'' -> r'5'
+    2000 2000-05-12 Al-Ahli de Trípoli x Al-Hilal de Benghazi (Final): r'9' -> r''
+  -- data_trocada (34)
+    1991/92 Al-Ahli de Benghazi x Rafik de Sorman r->23 rsssf:lib92:360: '1991-08-05' -> '1992-08-05' | obs ''
+    1991/92 Al-Ahli de Trípoli x Al-Ittihad Al-Askari r->20 rsssf:lib92:312: '1991-07-11' -> '1992-07-11' | obs ''
+    1991/92 Al-Ahli de Trípoli x Al-Madina de Trípoli r->23 rsssf:lib92:356: '1991-08-01' -> '1992-08-01' | obs ''
+    1991/92 Al-Ahli de Trípoli x Al-Nasr de Benghazi r->22 rsssf:lib92:346: '1991-07-29' -> '1992-07-29' | obs ''
+    1991/92 Al-Ahli de Trípoli x Ittihad Tawergha r->23 rsssf:lib92:363: '1991-08-06' -> '1992-08-06' | obs ''
+    1991/92 Al-Dhahra x Al-Wahda de Trípoli r->23 rsssf:lib92:359: '1991-08-05' -> '1992-08-05' | obs ''
+    1991/92 Al-Ittihad Al-Askari x Al-Hilal de Benghazi r->22 rsssf:lib92:342: '1991-07-28' -> '1992-07-28' | obs ''
+    1991/92 Al-Ittihad Al-Askari x Al-Soukour r->20 rsssf:lib92:320: '1991-07-16' -> '1992-07-16' | obs ''
+    1991/92 Al-Ittihad de Trípoli x Al-Ahli de Benghazi r->22 rsssf:lib92:341: '1991-07-28' -> '1992-07-28' | obs ''
+    1991/92 Al-Ittihad de Trípoli x Al-Swihli r->23 rsssf:lib92:358: '1991-08-05' -> '1992-08-05' | obs ''
+    1991/92 Al-Madina de Trípoli x Al-Ittihad Al-Askari r->23 rsssf:lib92:364: '1991-08-06' -> '1992-08-06' | obs ''
+    1991/92 Al-Madina de Trípoli x Al-Soukour r->20 rsssf:lib92:314: '1991-07-12' -> '1992-07-12' | obs ''
+    1991/92 Al-Mahalla x Al-Nasr de Benghazi r->22 rsssf:lib92:334: '1991-07-24' -> '1992-07-24' | obs ''
+    1991/92 Al-Murooj x Al-Akhdar r->23 rsssf:lib92:353: '1991-08-01' -> '1992-08-01' | obs ''
+    1991/92 Al-Murooj x Al-Mahalla r->20 rsssf:lib92:318: '1991-07-15' -> '1992-07-15' | obs ''
+    1991/92 Al-Murooj x Rafik de Sorman r->21 rsssf:lib92:325: '1991-07-18' -> '1992-07-18' | obs ''
+    1991/92 Al-Shurta x Al-Swihli r->22 rsssf:lib92:339: '1991-07-25' -> '1992-07-25' | obs ''
+    1991/92 Al-Shurta x Darnes r->23 rsssf:lib92:355: '1991-08-01' -> '1992-08-01' | obs ''
+    1991/92 Al-Soukour x Al-Wahda de Trípoli r->23 rsssf:lib92:351: '1991-07-31' -> '1992-07-31' | obs ''
+    1991/92 Al-Tahaddi x Al-Hilal de Benghazi r->20 rsssf:lib92:316: '1991-07-12' -> '1992-07-12' | obs ''
+    1991/92 Al-Tahaddi x Al-Ittihad Al-Askari r->21 rsssf:lib92:329: '1991-07-21' -> '1992-07-21' | obs ''
+    1991/92 Al-Tahaddi x Al-Nasr de Benghazi r->23 rsssf:lib92:361: '1991-08-05' -> '1992-08-05' | obs ''
+    1991/92 Al-Tahaddi x Al-Wahda de Trípoli r->22 rsssf:lib92:347: '1991-07-29' -> '1992-07-29' | obs ''
+    1991/92 Al-Tersana x Al-Afriqi r->22 rsssf:lib92:338: '1991-07-25' -> '1992-07-25' | obs ''
+    1991/92 Al-Tersana x Al-Shurta r->20 rsssf:lib92:310: '1991-07-10' -> '1992-07-10' | obs ''
+    1991/92 Al-Wahda de Trípoli x Al-Ittihad de Trípoli r->22 rsssf:lib92:335: '1991-07-24' -> '1992-07-24' | obs ''
+    1991/92 Al-Wahda de Trípoli x Al-Mahalla r->21 rsssf:lib92:327: '1991-07-20' -> '1992-07-20' | obs ''
+    1991/92 Al-Wahda de Trípoli x Al-Nasr de Benghazi r->20 rsssf:lib92:321: '1991-07-16' -> '1992-07-16' | obs ''
+    1991/92 Al-Wahda de Trípoli x Darnes r->20 rsssf:lib92:315: '1991-07-12' -> '1992-07-12' | obs ''
+    1991/92 Darnes x Al-Ahli de Trípoli r->21 rsssf:lib92:330: '1991-07-21' -> '1992-07-21' | obs ''
+    1991/92 Darnes x Al-Soukour r->22 rsssf:lib92:344: '1991-07-28' -> '1992-07-28' | obs ''
+    1991/92 Darnes x Rafik de Sorman r->22 rsssf:lib92:336: '1991-07-24' -> '1992-07-24' | obs ''
+    1991/92 Ittihad Tawergha x Al-Dhahra r->22 rsssf:lib92:343: '1991-07-28' -> '1992-07-28' | obs ''
+    1991/92 Rafik de Sorman x Al-Akhdar r->20 rsssf:lib92:309: '1991-07-10' -> '1992-07-10' | obs ''
+  -- data_sumiu_entre (90)
+    2000 Al-Ahli de Benghazi x Al-Ahli de Trípoli r4->4 rsssf:lib00:87: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Ahli de Benghazi x Al-Tahaddi r6->6 rsssf:lib00:111: '2000-04-13' -> '' | obs 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Ahli de Trípoli x Al-Olympique r1->1 rsssf:lib00:52: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Ahli de Trípoli x Al-Swihli r5->5 rsssf:lib00:100: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Akhdar x Al-Olympique r4->4 rsssf:lib00:88: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Akhdar x Al-Swihli r1->1 rsssf:lib00:53: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Hilal de Benghazi x Al-Ittihad de Trípoli r4->4 rsssf:lib00:82: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hilal de Benghazi x Al-Jadida r2->2 rsssf:lib00:61: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hilal de Benghazi x Al-Nasr de Benghazi r5->5 rsssf:lib00:96: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hyad x Al-Hilal de Benghazi r6->6 rsssf:lib00:108: '2000-04-13' -> '' | obs 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Hyad x Al-Jadida r4->4 rsssf:lib00:84: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Hyad x Al-Shat r5->5 rsssf:lib00:94: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Ittihad de Trípoli x Al-Hyad r1->1 rsssf:lib00:47: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Ittihad de Trípoli x Al-Mahalla r5->5 rsssf:lib00:97: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Jadida x Al-Shat r1->1 rsssf:lib00:48: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Madina de Trípoli x Al-Ahli de Trípoli r6->6 rsssf:lib00:112: '2000-04-13' -> '' | obs 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Madina de Trípoli x Al-Akhdar r2->2 rsssf:lib00:65: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Madina de Trípoli x Al-Tahaddi r1->1 rsssf:lib00:51: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Mahalla x Al-Hilal de Benghazi r1->1 rsssf:lib00:46: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Hyad r2->2 rsssf:lib00:59: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Jadida r5->5 rsssf:lib00:95: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Mahalla r4->4 rsssf:lib00:83: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Murooj x Al-Nasr de Benghazi r1->1 rsssf:lib00:49: '2000-01-21' -> '' | obs 'data entre 21/01/2000 e 22/01/2000 (a página dá só o intervalo)'
+    2000 Al-Nasr de Benghazi x Al-Ittihad de Trípoli r6->6 rsssf:lib00:106: '2000-04-13' -> '' | obs 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Nasr de Benghazi x Al-Mahalla r2->2 rsssf:lib00:60: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Olympique x Al-Ahli de Benghazi r5->5 rsssf:lib00:101: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2000 Al-Olympique x Al-Swihli r6->6 rsssf:lib00:113: '2000-04-13' -> '' | obs 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Shat x Al-Ittihad de Trípoli r2->2 rsssf:lib00:58: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Shat x Al-Murooj r6->6 rsssf:lib00:107: '2000-04-13' -> '' | obs 'data entre 13/04/2000 e 14/04/2000 (a página dá só o intervalo)'
+    2000 Al-Shat x Al-Nasr de Benghazi r4->4 rsssf:lib00:85: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Swihli x Al-Ahli de Benghazi r2->2 rsssf:lib00:64: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Swihli x Al-Madina de Trípoli r4->4 rsssf:lib00:89: '2000-02-18' -> '' | obs 'data entre 18/02/2000 e 19/02/2000 (a página dá só o intervalo)'
+    2000 Al-Tahaddi x Al-Ahli de Trípoli r2->2 rsssf:lib00:63: '2000-02-04' -> '' | obs 'data entre 04/02/2000 e 05/02/2000 (a página dá só o intervalo)'
+    2000 Al-Tahaddi x Al-Akhdar r5->5 rsssf:lib00:99: '2000-02-24' -> '' | obs 'data entre 24/02/2000 e 25/02/2000 (a página dá só o intervalo)'
+    2001/02 Al-Ahli de Trípoli x Al-Hilal de Benghazi r11->11 rsssf:lib02:138: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Ahli de Trípoli x Al-Olympique r9->9 rsssf:lib02:118: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ahli de Trípoli x Al-Tersana r12->12 rsssf:lib02:148: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Akhdar x Al-Ahli de Trípoli r10->10 rsssf:lib02:128: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Akhdar x Rafik de Sorman r5->5 rsssf:lib02:75: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Hilal de Benghazi x Al-Swihli r5->5 rsssf:lib02:82: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Hilal de Benghazi x Rafik de Sorman r6->6 rsssf:lib02:92: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Ahli de Trípoli r6->6 rsssf:lib02:87: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Hilal de Benghazi r9->9 rsssf:lib02:116: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Olympique r7->7 rsssf:lib02:96: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Sawaed r11->11 rsssf:lib02:136: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Ittihad de Trípoli x Al-Tersana r10->10 rsssf:lib02:126: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Murooj r12->12 rsssf:lib02:145: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Nasr de Benghazi r6->6 rsssf:lib02:89: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Swihli r9->9 rsssf:lib02:120: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Madina de Trípoli x Al-Tahaddi r11->11 rsssf:lib02:142: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Mahalla x Al-Sawaed r6->6 rsssf:lib02:90: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Mahalla x Al-Swihli r10->10 rsssf:lib02:130: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Mahalla x Rafik de Sorman r11->11 rsssf:lib02:141: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Murooj x Al-Ahli de Trípoli r5->5 rsssf:lib02:77: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Murooj x Al-Akhdar r7->7 rsssf:lib02:95: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Ittihad de Trípoli r12->12 rsssf:lib02:146: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Mahalla r7->7 rsssf:lib02:99: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Murooj r11->11 rsssf:lib02:135: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Al-Tahaddi r10->10 rsssf:lib02:132: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Nasr de Benghazi x Rafik de Sorman r9->9 rsssf:lib02:121: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Olympique x Al-Akhdar r11->11 rsssf:lib02:139: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Olympique x Al-Hilal de Benghazi r12->12 rsssf:lib02:149: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Olympique x Al-Murooj r6->6 rsssf:lib02:86: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Madina de Trípoli r5->5 rsssf:lib02:80: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Murooj r10->10 rsssf:lib02:125: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Swihli r7->7 rsssf:lib02:100: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Sawaed x Al-Tahaddi r9->9 rsssf:lib02:122: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Swihli x Rafik de Sorman r12->12 rsssf:lib02:151: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Akhdar r6->6 rsssf:lib02:85: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Hilal de Benghazi r7->7 rsssf:lib02:102: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Mahalla r12->12 rsssf:lib02:152: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Tahaddi x Al-Olympique r5->5 rsssf:lib02:76: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Al-Mahalla r5->5 rsssf:lib02:81: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Al-Murooj r9->9 rsssf:lib02:115: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Al-Swihli r6->6 rsssf:lib02:91: '2001-11-02' -> '' | obs 'data entre 02/11/2001 e 03/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Tersana x Rafik de Sorman r7->7 rsssf:lib02:101: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Akhdar r12->12 rsssf:lib02:150: '2002-01-12' -> '' | obs 'data entre 12/01/2002 e 13/01/2002 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Madina de Trípoli r7->7 rsssf:lib02:98: '2001-11-09' -> '' | obs 'data entre 09/11/2001 e 10/11/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Mahalla r9->9 rsssf:lib02:119: '2001-12-20' -> '' | obs 'data entre 20/12/2001 e 21/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Nasr de Benghazi r5->5 rsssf:lib02:79: '2001-10-19' -> '' | obs 'data entre 19/10/2001 e 20/10/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Olympique r10->10 rsssf:lib02:129: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2001/02 Al-Wifaq de Sabratha x Al-Swihli r11->11 rsssf:lib02:140: '2002-01-04' -> '' | obs 'data entre 04/01/2002 e 05/01/2002 (a página dá só o intervalo)'
+    2001/02 Rafik de Sorman x Al-Madina de Trípoli r10->10 rsssf:lib02:131: '2001-12-28' -> '' | obs 'data entre 28/12/2001 e 30/12/2001 (a página dá só o intervalo)'
+    2002/03 Al-Ahli de Trípoli x Al-Tahaddi r6->6 rsssf:lib03:89: '2002-10-25' -> '' | obs 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Madina de Trípoli x Rafik de Sorman r6->6 rsssf:lib03:91: '2002-10-25' -> '' | obs 'also reported 2-1; data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Olympique x Al-Hilal de Benghazi r6->6 rsssf:lib03:95: '2002-10-25' -> '' | obs 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Soukour x Al-Dhahra r6->6 rsssf:lib03:94: '2002-10-25' -> '' | obs 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Swihli x Al-Nasr de Benghazi r6->6 rsssf:lib03:93: '2002-10-25' -> '' | obs 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Wahda de Trípoli x Al-Ittihad de Trípoli r6->6 rsssf:lib03:92: '2002-10-25' -> '' | obs 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+    2002/03 Al-Wifaq de Sabratha x Al-Tersana r6->6 rsssf:lib03:90: '2002-10-25' -> '' | obs 'data entre 25/10/2002 e 26/10/2002 (a página dá só o intervalo)'
+  -- data_sumiu_SEM_entre (1)
+    2000 Al-Ahli de Trípoli x Al-Hilal de Benghazi r9-> rsssf:lib00:209: '2000-05-12' -> '' | obs ''
+  -- fase_grupo (273)
+    2009/10 Al-Ahli de Benghazi x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Benghazi x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Ahli de Trípoli x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Akhdar x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Hilal de Benghazi x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Ittihad de Trípoli x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Madina de Trípoli x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Najma x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Nasr de Benghazi x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Olympique x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Shat x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Al-Tersana: Primeira fase/ -> Fase única/
+    2009/10 Al-Swihli x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tahaddi x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Al-Tersana x Khaleej Surt: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Ahli de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Ahli de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Akhdar: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Hilal de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Ittihad de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Madina de Trípoli: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Najma: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Nasr de Benghazi: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Olympique: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Shat: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Swihli: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Tahaddi: Primeira fase/ -> Fase única/
+    2009/10 Khaleej Surt x Al-Tersana: Primeira fase/ -> Fase única/
+    2013/14 Al-Ahli de Trípoli x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Ahli de Trípoli x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Ahli de Trípoli x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Ahli de Trípoli x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Ahli de Trípoli x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Ahli de Trípoli x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Ahli de Trípoli x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Akhdar x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Hilal de Benghazi x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Madina de Trípoli x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Nasr de Benghazi x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Swihli x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Al-Tersana x Khaleej Surt: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Ahli de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Akhdar: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Hilal de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Madina de Trípoli: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Nasr de Benghazi: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Swihli: Primeira fase/B -> Primeira fase/A
+    2013/14 Khaleej Surt x Al-Tersana: Primeira fase/B -> Primeira fase/A
+    2025/26 Abe Al-Ashhar x Al-Ittihad de Gharyan: Primeira fase/1 -> Primeira fase/2
+    2025/26 Abe Al-Ashhar x Al-Ittihad de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Abe Al-Ashhar x Al-Shomooa: Primeira fase/1 -> Primeira fase/2
+    2025/26 Abe Al-Ashhar x Al-Tersana: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Gharyan x Al-Majd de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Gharyan x Al-Shomooa: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Gharyan x Al-Tersana: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Misrata x Abe Al-Ashhar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Misrata x Al-Ittihad de Gharyan: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Misrata x Al-Olympique: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Misrata x Al-Shabab Al-Ghar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Trípoli x Al-Ittihad de Misrata: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Trípoli x Al-Majd de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Trípoli x Al-Shabab Al-Ghar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Ittihad de Trípoli x Al-Shomooa: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Majd de Trípoli x Abe Al-Ashhar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Majd de Trípoli x Al-Ittihad de Misrata: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Majd de Trípoli x Al-Olympique: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Majd de Trípoli x Al-Shabab Al-Ghar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Olympique x Abe Al-Ashhar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Olympique x Al-Ittihad de Gharyan: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Olympique x Al-Ittihad de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Olympique x Al-Tersana: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shabab Al-Ghar x Abe Al-Ashhar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shabab Al-Ghar x Al-Ittihad de Gharyan: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shabab Al-Ghar x Al-Olympique: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shabab Al-Ghar x Al-Tersana: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shomooa x Al-Ittihad de Misrata: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shomooa x Al-Majd de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shomooa x Al-Olympique: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Shomooa x Al-Shabab Al-Ghar: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Tersana x Al-Ittihad de Misrata: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Tersana x Al-Ittihad de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Tersana x Al-Majd de Trípoli: Primeira fase/1 -> Primeira fase/2
+    2025/26 Al-Tersana x Al-Shomooa: Primeira fase/1 -> Primeira fase/2
+== D-228 no atual: 97 com 'data entre' (97 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 5 / atual 3
+== banco: 5859 jogos; (jogo, data) iguais à base 5859, iguais ao atual 5717; campeões do banco = do atual em 51/51

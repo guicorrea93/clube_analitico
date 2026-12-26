@@ -1,0 +1,179 @@
+== BRB1-013 (gols 2010-0008, 2003-0009, 2011-0086)
+    2003-0009 2003-01-25 Barbados Defence Force   Ellerton abd | gt:  | obs: abandonado ou suspenso; não vale na tabela; abd at 2-1 in 84' after Rondell Pollard (BDF) collapsed and died on
+    2004-0011 2004-02-08 Notre Dame SC 4 0 Paradise (Barbados)  | gt:  | obs: 
+    2008-0096 2008-10-05 Tudor Bridge 0 5 Barbados Defence Force  | gt:  | obs: match abandoned at 0-5 in 25' as Tudor Bridge was left with 6 players; result stood
+    2008-0105 2008-10-07 Tudor Bridge 0 13 Paradise (Barbados)  | gt:  | obs: 
+    2010-0008 2010-02-21 Paradise (Barbados) 1 1 Silver Sands  | gt:  | obs: 
+    2011-0086 2011-06-26 Paradise (Barbados) 3 0 Pride of Gall Hill awd | gt: Armando Lashley 8; Curtis Odle 10, 18 | obs: decidido fora de campo; awarded 3-0, originally 1-2
+    colunas gols: ['partida_id', 'clube', 'jogador', 'minuto', 'acrescimo', 'tipo', 'fonte']
+    gol {'partida_id': '2010-0008', 'clube': 'Paradise (Barbados)', 'jogador': 'Karl Cole', 'minuto': '51', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+    gol {'partida_id': '2010-0008', 'clube': 'Silver Sands', 'jogador': 'Carlos Ward', 'minuto': '90', 'acrescimo': '2', 'tipo': 'normal', 'fonte': 'RSSSF'}
+== BRB1-022
+    1 Paradise (Barbados) 11 5 3 3 23 13 18 campeao | RSSSF (barb03 + jogos da fase final) | 
+    2 Barbados Defence Force 11 6 4 1 24 12 22 vice | RSSSF (barb03 + jogos da fase final) | 
+    3 Notre Dame SC 11 6 2 3 21 12 20  | RSSSF (barb03 + jogos da fase final) | 
+    4 Youth Milan 11 5 5 1 26 15 20  | RSSSF (barb03 + jogos da fase final) | 
+    5 Ellerton 10 5 2 3 19 15 17  | RSSSF (barb03) | 
+    6 Silver Sands 10 4 4 2 18 16 16  | RSSSF (barb03) | 
+    7 St. John Sonnets 10 3 4 3 17 21 13  | RSSSF (barb03) | 
+    8 Pride of Gall Hill 10 3 3 4 16 11 12  | RSSSF (barb03) | 
+    9 Haynesville United 10 3 1 6 17 30 10  | RSSSF (barb03) | 
+    10 Ivy Rovers 10 3 1 6 14 18 9  | RSSSF (barb03) | os números da página não fecham com os pontos (a página não fala em punição)
+    11 Brittons Hill 10 2 3 5 14 24 9  | RSSSF (barb03) | 
+    12 Benfica (Barbados) 10 1 0 9 8 30 3  | RSSSF (barb03) | 
+== BLZ1-007
+    2016-10-09 | Freedom Fighters | 0 | 2 | FC Belize |  | rsssf:belize2017:116 | a Wikipédia en (2016–17 Premier League of Belize, matriz) dá o mando dos dois jogos do par trocado (Freedom Fighters 1-6 FC Belize e FC Belize 2-0 Freedom Fighters); fica a RSSSF, que dá a data e a rodada (sem 3ª fonte; BLZ1-007)
+    2016-12-04 | FC Belize | 6 | 1 | Freedom Fighters |  | rsssf:belize2017:212 | a Wikipédia en (2016–17 Premier League of Belize, matriz) dá o mando dos dois jogos do par trocado (Freedom Fighters 1-6 FC Belize e FC Belize 2-0 Freedom Fighters); fica a RSSSF, que dá a data e a rodada (sem 3ª fonte; BLZ1-007)
+    2017-02-08 | Police United (Belize) | 0 | 0 | Belmopan Bandits |  | rsssf:belize2017:284 | a Wikipédia en (2016–17 Premier League of Belize, matriz) dá o mando dos dois jogos do par trocado (Police United 1-1 Belmopan Bandits e Belmopan Bandits 0-0 Police United); fica a RSSSF, que dá a data e a rodada (sem 3ª fonte; BLZ1-007)
+    2017-03-18 | Belmopan Bandits | 1 | 1 | Police United (Belize) |  | rsssf:belize2017:336 | a Wikipédia en (2016–17 Premier League of Belize, matriz) dá o mando dos dois jogos do par trocado (Police United 1-1 Belmopan Bandits e Belmopan Bandits 0-0 Police United); fica a RSSSF, que dá a data e a rodada (sem 3ª fonte; BLZ1-007)
+== BLZ1-009
+    {'campeao': 'Nizhee Corozal', 'vice': 'Cemcol Milpros', 'observacao': 'jogos incompletos: a página da RSSSF tem só parte dos jogos'}
+    {'campeao': 'Nizhee Corozal', 'vice': 'Kulture Yabra', 'observacao': 'só o campeão (lista da RSSSF, belizechamp.html): a RSSSF não tem os jogos desta temporada'}
+== RC5-185
+    2016-11-09 | Future Stars (Bahamas) | 2 | 5 | Lyford Cay FC |  | rsssf:bahama2017:100 | 
+    2016-11-20 | Lyford Cay FC | 1 | 0 | Baha Juniors FC |  | rsssf:bahama2017:104 | 
+    2016-12-07 | Western Warriors SC | 1 | 1 | Lyford Cay FC |  | rsssf:bahama2017:111 | 
+    2016-12-18 | Lyford Cay FC | 1 | 1 | University of the Bahamas FC |  | rsssf:bahama2017:116 | 
+     | United FC |  |  | Lyford Cay FC | vit_m | rsssf:bahama2017:162 | vitória do United FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9]")
+     | Dynamos FC |  |  | Lyford Cay FC | vit_m | rsssf:bahama2017:163 | vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: "[until Feb 9]")
+    2016-11-16 | Dynamos FC | 1 | 0 | Bears FC |  | rsssf:bahama2017:47 | 
+     | Dynamos FC |  |  | Bears FC | emp | rsssf:bahama2017:161 | empate sem placar conhecido (a página diz só drw); jogado até 09/02/2017 (a página: "[until Feb 9]")
+== RC5-186
+    1 Cayon Rockets        campeao | lista de campeões da RSSSF (stkittschamp.html; campeão e vice) | 
+    2 Garden Hotspurs        vice | lista de campeões da RSSSF (stkittschamp.html; campeão e vice) | 
+    (vazia) St. Peter's        rebaixado | RSSSF (rebaixado fora da classificação parcial) | posição desconhecida; a página dá como rebaixado
+    {'campeao': 'Cayon Rockets', 'vice': 'Garden Hotspurs', 'num_clubes': '7', 'observacao': 'jogos incompletos: a página da RSSSF não tem alguns jogos da fase de liga e não tem a tabela final (a classificação fica com o campeão, o vice e o rebaixado); a página dá o Blackburns como rebaixado, mas ele jogou 2002/03 na 1ª divisão'}
+== RC5-187
+    2017/18 SKNFA Super League 2017/18
+    2019/20 SKNFA Super League 2019/20
+    2021/22 SKNFA Super League 2021/22
+    2023 SKNFA Super League 2023
+    2024 SKNFA Super League 2024
+    2025 SKNFA Super League 2025
+    2025/26 SKNFA Super League 2025/26
+== RC5-188
+    1 SAFL 17 8 6 3 27 17 30 campeao | RSSSF (grenada99) | 
+    2 Fontenoy United 17 8 4 5 34 17 28 vice | RSSSF (grenada99) | 
+    3 GBSS 16 8 3 5 37 26 27  | RSSSF (grenada99) | 
+    4 Hard Rock (Granada) 16 8 3 5 26 23 27  | RSSSF (grenada99) | 
+    5 St. John's Sports 17 7 5 5 33 29 26  | RSSSF (grenada99) | 
+    6 Queens Park Rangers 17 7 3 7 27 24 24  | RSSSF (grenada99) | 
+    7 Happy Hill SC 16 7 3 6 25 26 24 rebaixado | RSSSF (grenada99) | 
+    8 Hurricanes FC 17 7 3 7 24 23 24 rebaixado | RSSSF (grenada99) | 
+    9 Eagles Super Strikers 17 5 2 10 25 45 17 rebaixado | RSSSF (grenada99) | 
+    10 Police (Granada) 16 1 2 13 14 52 5 rebaixado | RSSSF (grenada99) | 
+== RC5-189
+    1 Harlem United 5 4 1 0   9 campeao | RSSSF (domi72) | 
+    2 Saints SC 4 1 3 0 4 2 5 vice | RSSSF (domi72) | 
+    3 Spartans SC 4 2 1 1 7 7 5  | RSSSF (domi72) | 
+    4 Celtic United 4 1 1 2 3 5 3  | RSSSF (domi72) | 
+    5 Halcyon 2 0 0 2 1 4 0  | RSSSF (domi72) | 
+    6 Paragons 3 0 0 3   0  | RSSSF (domi72) | 
+== RC5-190
+    2016-10-15 | Portsmouth Bombers | 3 | 1 | Pointe Michel FC |  | rsssf:domi2017:113 | 
+    2017-02-12 | Pointe Michel FC | 3 | 0 | Portsmouth Bombers | awd | rsssf:domi2017:203 | decidido fora de campo; awarded 3-0; Bombers dns; adiado em 07/01/2017 (choque de uniformes); dado ao Pointe Michel em 12/02 (RC5-190)
+== RC5-191
+    2012-11-25 | Pointe Michel FC | 1 | 5 | Bath Estate FC |  | rsssf:domi2013:79 | jogado no Poree, em Pointe Michel (Dominica News Online, 26/11/2012: "trouncing Sam Martin Pointe Michel 5-1 at Poree in Pointe Michel"); a página e o ogol põem o Bath Estate primeiro (RC5-191)
+    2013-01-05 | Bath Estate FC | 14 | 1 | Pointe Michel FC |  | rsssf:domi2013:91 | 
+    {'observacao': 'mando do ogol onde ele tem o jogo (edição 65759; DMA1-011); mesmo assim nominal (o ogol repete o mando em 23 pares; jogos em campo neutro; RC5-191)'}
+== RC5-192
+    {'num_clubes': '8'}
+    1 Paradise FC 1 1 0 0 6 1 3  | RSSSF (grenada2020) | 
+    2 St. John's Sports 0 0 0 0 0 0 0  | RSSSF (grenada2020) | 
+    3 Hurricanes FC 0 0 0 0 0 0 0  | RSSSF (grenada2020) | 
+    4 Hard Rock (Granada) 0 0 0 0 0 0 0  | RSSSF (grenada2020) | 
+    5 FC Camerhogne 0 0 0 0 0 0 0  | RSSSF (grenada2020) | 
+    6 Queens Park Rangers 0 0 0 0 0 0 0  | RSSSF (grenada2020) | 
+    7 Mount Rich SC 0 0 0 0 0 0 0  | RSSSF (grenada2020) | 
+    8 SAB Spartans 1 0 0 1 1 6 0  | RSSSF (grenada2020) | 
+== RC5-194
+    {'num_clubes': '10'}
+== RC5-195
+    2020-12-05 | PHC Zebras | 3 | 1 | North Village Community Club |  | rsssf:berm2021:129 | 
+== RC5-196 (ex. 2003/04 Kouroucien x Saint-Georges)
+    2003-10-09 | AJ Saint-Georges | 2 | 2 | SC Kouroucien |  | rsssf:frguy04:49 | 
+     | SC Kouroucien | 2 | 0 | AJ Saint-Georges |  | rsssf:frguy04:107 | data entre 17/01/2004 e 18/01/2004 (a página dá só o intervalo)
+== RC5-201
+    {'num_clubes': '10'}
+== RC5-202
+    1 Saprissa 10 5 4 1 21 7 15 campeao | RSSSF (cos88) | bônus de pontos pelas etapas da fase regular («bonus for winning 9-match stages», RSSSF cos88)
+    2 Herediano 10 2 4 4 10 14 8 vice | RSSSF (cos88) | 
+    3 Alajuelense 10 4 5 1 15 7 13  | RSSSF (cos88) | 
+    4 Municipal Puntarenas 10 5 2 3 14 17 12  | RSSSF (cos88) | 
+    5 Cartaginés 10 5 0 5 11 12 10  | RSSSF (cos88) | 
+    6 Limón Northern 10 0 3 7 9 23 3  | RSSSF (cos88) | 
+    7 Uruguay de Coronado 36 10 9 17 40 48 29  | RSSSF (cos88) | 
+    8 San Carlos 36 5 19 12 24 41 29  | RSSSF (cos88) | 
+    9 Guanacasteca         | RSSSF (cos88, Final Standings da fase regular, sem números) | 
+    10 Ramonense        rebaixado | RSSSF (cos88, Final Standings da fase regular, sem números) | a página dá como rebaixado
+    {'campeao': 'Saprissa', 'vice': 'Herediano', 'num_clubes': '10'}
+== RC5-203
+    2007-03-02 | Plaza Amador |  |  | Atlético Chiriquí | abd | rsssf:panama07:52 | abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 63' due to crowd trouble
+    2007-03-23 | Plaza Amador |  |  | Atlético Chiriquí | n/p | rsssf:panama07:58 | annulled; originally 1-0 after remaining 27' behind closed doors; jogo repetido (o primeiro foi suspenso)
+    2007-05-09 | Plaza Amador | 0 | 2 | Atlético Chiriquí |  | rsssf:panama07:60 | complete replay
+    2007-04-14 | Atlético Chiriquí | 3 | 3 | Plaza Amador |  | rsssf:panama07:139 | 
+== RC5-204
+    2001-09-12 27 Colorado Rapids x Columbus Crew rsssf:usa01:284 
+    2001-09-12 27 DC United x FC Dallas rsssf:usa01:285 
+    2001-09-12 27 New York Red Bulls x Miami Fusion rsssf:usa01:286 
+    2001-09-12 27 Los Angeles Galaxy x San Jose Earthquakes rsssf:usa01:287 
+    2001-09-15 28 New England Revolution x New York Red Bulls rsssf:usa01:291 
+    2001-09-15 28 DC United x Miami Fusion rsssf:usa01:292 
+    2001-09-15 28 Columbus Crew x Tampa Bay Mutiny rsssf:usa01:293 
+    2001-09-15 28 FC Dallas x Chicago Fire rsssf:usa01:294 
+    2001-09-16 28 Sporting Kansas City x Colorado Rapids rsssf:usa01:296 
+    2001-09-16 28 San Jose Earthquakes x Los Angeles Galaxy rsssf:usa01:297 
+== RC5-205
+     | Huracanes de Caguas | 1 | 0 | Mayagüez FC |  | rsssf:p-rico05:180 | data provável 23/10/2005 (a página: "[Oct 23; inferred]")
+    2005-11-20 | Mayagüez FC | 0 | 1 | Huracanes de Caguas |  | rsssf:p-rico05:189 | 
+     | Academia Quintana | 1 | 0 | Magic de San Juan |  | rsssf:p-rico05:181 | data provável 23/10/2005 (a página: "[Oct 23; inferred]")
+    2005-11-20 | Academia Quintana | 2 | 0 | Magic de San Juan |  | rsssf:p-rico05:188 | 
+== RC5-206
+    jam-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+    tri-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+    sur-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+    sur-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+    cuw-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+    cuw-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+    cuw-1     {'campeao': '', 'vice': '', 'formato': 'sem campeão (só a nota)'}
+== RC5-207
+    1 Robinhood 8 6 1 1 39 8 13 campeao | RSSSF (suri55, Top Final Table) | 
+    2 Voorwaarts 4 2 0 2 13 6 4 vice | RSSSF (suri55) | 
+    3 Sonny Boys 4 2 2 0 11 8 6  | RSSSF (suri55) | 
+    4 Transvaal de Paramaribo 5 1 4 0 6 5 6  | RSSSF (suri55) | 
+    5 Leo Victor 3 2 1 0 12 8 5  | RSSSF (suri55) | 
+    6 M.V.V. de Paramaribo 3 1 2 0 9 8 4  | RSSSF (suri55) | 
+    7 N.A.K.S. 4 1 2 1 7 15 4 rebaixado | RSSSF (suri55) | rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)
+    8 P.V.V. 5 0 1 4 9 17 1 rebaixado | RSSSF (suri55) | rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)
+    9 Billiton 5 0 0 5 5 22 0 rebaixado | RSSSF (suri55) | rebaixado: RSSSF suri55 («NB: Billiton S.C., N.A.K.S. and P.V.V. relegated; no clubs promoted»)
+== RC5-208
+    2003-04-05 | AS Capoise |  |  | Cavaly | n/p | rsssf:haiti03:166 | awarded 3-0 as Cavaly did not show, assuming they had been granted a postponement; Capoise did not know; award later annulled
+    2003-05-20 | AS Capoise |  |  | Cavaly | n/p | rsssf:haiti03:176 | eventually win for Capoise, presumably by 3-0 award
+    2025 Spécial 2025-05-23 AS Capoise   Tempête n/p Tempête dns, awarded 3-0 but annulled after round 2
+    2025 Spécial 2025-05-23 FICA   Baltimore n/p Baltimore dns, awarded 3-0 but annulled after round 2
+    hai-1 n/p com 'a ESPN registra': 0
+    2000-10-20 | Bassa |  |  | Empire | vit_v | rsssf:antig01:112 | vitória do Empire sem placar conhecido (a página diz só quem venceu)
+    2001-02-15 | Empire | 5 | 2 | Bassa |  | rsssf:antig01:233 | awarded 0-3; originally 5-2; ineligible player Empire (C.Whyte); award apparently later revoked
+     | Empire |  |  | Lion Hill Spliff | vit_m | rsssf:antig01:135 | vitória do Empire sem placar conhecido (a página diz só quem venceu); data entre 03/11/2000 e 06/11/2000 (a página dá só o intervalo)
+     | Empire | 9 | 1 | Lion Hill Spliff |  | rsssf:antig01:247 | awarded 0-3; originally 9-1; ineligible player Empire (C.Whyte); award apparently later revoked; data entre 17/02/2001 e 18/02/2001 (a página dá só o intervalo)
+    1 Empire 22 19 1 2 73 16 58 campeao | RSSSF (antig01) | 
+    2 Bassa 22 11 4 7 54 40 37 vice | RSSSF (antig01) | 
+    3 SAP 22 10 3 9 42 35 33  | RSSSF (antig01) | 
+    4 English Harbour 22 9 4 9 30 25 31  | RSSSF (antig01) | 
+    5 Aston Villa (Antígua) 22 8 6 8 49 47 30  | RSSSF (antig01) | 
+    6 Old Road 22 8 6 8 40 46 30  | RSSSF (antig01) | 
+    7 Parham FC 22 7 8 7 28 26 29  | RSSSF (antig01) | 
+    8 Bullets 22 8 5 9 27 31 29  | RSSSF (antig01) | 
+    9 Future Stars 22 8 3 11 33 39 27  | RSSSF (antig01) | 
+    10 Jennings United 22 5 8 9 31 38 23  | RSSSF (antig01) | 
+    11 Police (Antígua) 22 6 4 12 29 61 22  | RSSSF (antig01) | 
+    12 Lion Hill Spliff 22 5 4 13 26 50 19  | RSSSF (antig01) | 
+== RC5-193 (posição vazia nas ligas antigas)
+    sur-1 23 com números: 0 campeão/vice: 0
+    atg-1 2 com números: 0 campeão/vice: 0
+    lca-1 2 com números: 0 campeão/vice: 0
+    mex-1 2 com números: 0 campeão/vice: 0
+    crc-1 0 com números: 0 campeão/vice: 0
+== LCA1-007 / VIN1-009: wo restantes
+    lca-1 Counter({'awd': 15, 'n/p': 8, 'vit_m': 6, 'vit_v': 2, 'emp': 1, 'wo': 1})
+    vin-1 Counter({'awd': 7, 'wo': 6, 'vit_m': 5, 'vit_v': 4, 'n/p': 1, 'abd': 1, 'emp': 1})

@@ -1,0 +1,41 @@
+===== chn-1: eaf5088ad x atual =====
+  edicoes: 33 -> 67
+  partidas: 6891 -> 6945
+  classificacao_final: 496 -> 985
+  clubes: 47 -> 134
+  gols: 4930 -> 4950
+  artilheiros: 12 -> 12
+  edições: 33 -> 67; novas 34 (['1951']..['1993']); sumidas []
+  1997: gols: 305 -> 303
+  1999: datas_vazias: 10 -> 0
+  2000: rebaixados: () -> ('Xiamen Blue Lions', 'Yanbian Funde')
+  2002: jogos: 209 -> 210 | gols: 548 -> 549
+  2003: rebaixados: () -> ('Bayi', 'Harbin Guoli')
+  2014: pontos/ordem: ORDEM MUDOU; 
+  2020: rebaixados: ('Cangzhou Mighty Lions',) -> ()
+  2021: rebaixados: () -> ('Qingdao FC',)
+  2026: pontos/ordem: Beijing Guoan:55->50; Shandong Taishan:53->47; Shanghai Port:50->45; Shanghai Shenhua:50->40; Zhejiang FC:42->37; Tianjin Jinmen Tiger:41->31; Henan FC:34->28; Wuhan Three Towns:27->22; Qingdao Hainiu:22->15
+  clubes novos: ['1st Ministry Machine Building', 'Air Force de Beijing', 'Anhui', 'Bayi Youth', 'Beijing Army Unit', 'Beijing Sports Institute', 'Beijing Sports Team', 'Beijing Sports Team B', 'Beijing Sports Team C', 'Beijing Workers', 'Beijing Youth', 'Beijing Youth B', 'Central Sports Institute', 'Chemicals', 'Chengdu', 'Chengdu Army Unit', 'China B', 'China Olympic XI', 'Chongqing', 'Dalian Shipyards', 'East China', 'East China Sports Institute', 'Engineering Industry', 'Foshan', 'Fujian', 'Gansu', 'Guangdong Meixian', 'Guangdong Youth', 'Guangdong Youth A', 'Guangdong Youth B', 'Guangxi', 'Guangzhou Army Unit', 'Guangzhou Qianwei', 'Guiyang', 'Guizhou', 'Hebei', 'Hebei Youth', 'Heilongjiang', 'Hunan', 'Inner Mongolia', "Ji'nan Army Unit", 'Jiangxi', 'Jilin Youth', 'Kunming Army Unit', 'Lanzhou Army Unit', 'Liaoning B', 'Liaoning Workers', 'Liaoning Youth', 'Light Industry', 'Locomotive', 'Nanjing Army Unit', 'Navy de Beijing', 'Ningxia', 'North China', 'North East China', 'North East Sports Institute', 'North West China', 'Qinghai', 'Red Flag', 'Shaanxi', 'Shanghai A', 'Shanghai C', 'Shanghai D', 'Shanghai Red Team', 'Shanghai Sports Institute', 'Shanghai Workers', 'Shanghai Yangpu', 'Shanghai Youth', 'Shanxi', 'Shenyang', 'Shenyang Army Unit', 'Shenyang Sports Institute', 'Shenyang Youth', 'Sichuan Youth', 'South Central China', 'South Central Sports Institute', 'South West China', 'South West Sports Institute', 'Tianjin B', 'Tianjin Youth', 'Tibet', 'Wuhan', 'Wuhan Army Unit', 'Wuhan Sports Institute', 'Xinjiang', 'Yunnan', 'Zhejiang']
+  clubes sumidos: []
+  artilheiros saíram: [('2001', 'Hao Haidong', 'Dalian Shide', '15'), ('2002', 'Li Jinyu', 'Liaoning Whowin', '14'), ('2005', 'Jelic', 'Beijing Guoan', '20')]
+  artilheiros entraram: [('2001', 'Hao Haidong', 'Dalian Shide', '16'), ('2002', 'Li Jinyu', 'Liaoning Whowin', '16'), ('2005', 'Jelic', 'Beijing Guoan', '21')]
+  jogos (mesmo id): 6891; só no antigo 0; só no atual 54
+  campos mudados: {'gols_mandante': 485, 'gols_visitante': 424, 'hora': 5639, 'observacao': 68, 'data': 260, 'mandante': 611, 'visitante': 610}
+  varredura atual:
+===== irn-1: a8e11a97f x atual =====
+  edicoes: 44 -> 44
+  partidas: 6754 -> 6754
+  classificacao_final: 722 -> 722
+  clubes: 108 -> 108
+  gols: 2287 -> 2287
+  artilheiros: 3 -> 3
+  edições: 44 -> 44; novas 0 ([]..[]); sumidas []
+  clubes novos: []
+  clubes sumidos: []
+  artilheiros saíram: []
+  artilheiros entraram: []
+  jogos (mesmo id): 6754; só no antigo 0; só no atual 0
+  campos mudados: {}
+  varredura atual:
+    2 jogos no mesmo dia: 2005-05-15 Damash Gilan
+    2 jogos no mesmo dia: 2005-05-15 Saba Battery

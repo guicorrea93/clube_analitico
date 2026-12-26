@@ -1,0 +1,22 @@
+######## mar-1: base ccb16f587^ (16/12) x atual; edições 110 / 110; jogos 11738 / 11738
+== por temporada (base -> atual), só o que muda
+  1997/98: sem_data: 16 -> 27
+== classificação final: edições com qualquer linha diferente
+  1986/87: posições ['RS Settat 10->11', 'MC Oujda 11->10', 'Chabab Mohammédia 16->17', 'RS Berkane 17->16']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 78 / atual 78; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 11}
+  -- data_sumiu_SEM_entre (11)
+    1997/98 Hassania Agadir x RS Settat r24->24 rsssf:maro98:265: '1998-03-20' -> '' | obs 'played later'
+    1997/98 IR Tanger x Raja Casablanca r18->18 rsssf:maro98:210: '1998-01-25' -> '' | obs 'played later'
+    1997/98 JS Massira x FAR Rabat r4->4 rsssf:maro98:70: '1997-09-21' -> '' | obs 'played later'
+    1997/98 JS Massira x Raja Casablanca r24->24 rsssf:maro98:271: '1998-03-20' -> '' | obs 'played later'
+    1997/98 MC Oujda x OC Khouribga r7->7 rsssf:maro98:100: '1997-10-12' -> '' | obs 'played later'
+    1997/98 OC Khouribga x FAR Rabat r18->18 rsssf:maro98:211: '1998-01-25' -> '' | obs 'played later'
+    1997/98 RS Settat x FAR Rabat r7->7 rsssf:maro98:99: '1997-10-12' -> '' | obs 'played later'
+    1997/98 Raja Casablanca x CODM Meknès r7->7 rsssf:maro98:101: '1997-10-12' -> '' | obs 'played later'
+    1997/98 Raja Casablanca x Chabab Mohammédia r11->11 rsssf:maro98:141: '1997-11-09' -> '' | obs 'played later'
+    1997/98 Raja Casablanca x OC Khouribga r23->23 rsssf:maro98:261: '1998-03-13' -> '' | obs 'played later'
+    1997/98 Wydad Fès x FAR Rabat r9->9 rsssf:maro98:120: '1997-10-26' -> '' | obs 'played later'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 3 / atual 3

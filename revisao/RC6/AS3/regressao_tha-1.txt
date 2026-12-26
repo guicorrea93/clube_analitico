@@ -1,0 +1,1179 @@
+clubes.csv: 56 -> 54; sumidos: ['Bangkok Metropolitan Administration', 'Esan United', 'Rattana Bundit', 'Sinthana', 'Sisaket United']; novos: ['Air Force United', 'RBAC', 'Sisaket']
+partidas: 5866 -> 5866; classificacao: 441 -> 441
+artilheiros: 0 -> 31; gols: 167 -> 167
+
+== por edição (só o que mudou) ==
+1996/97: vice 'Bangkok Metropolitan Administration'->'RBAC'; clubes sumidos ['Bangkok Metropolitan Administration', 'Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU', 'RBAC']; rebaixados sumidos [] novos ['Bangkok Bank of Commerce', 'Krung Thai Bank', 'Rajvithi', 'Singha-Thamrongthai', 'Super Power Samut Prakan', 'Thailand Tobacco Monopoly']
+1997: campeao 'Uthai Thani'->'Air Force United'; vice 'Sinthana'->'BBCU'; clubes sumidos ['Bangkok Metropolitan Administration', 'Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU', 'RBAC']; rebaixados sumidos [] novos ['Navy', 'Police United']
+1998: campeao 'Sinthana'->'BBCU'; vice 'Uthai Thani'->'Air Force United'; clubes sumidos ['Bangkok Metropolitan Administration', 'Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU', 'RBAC']
+1999: campeao 'Uthai Thani'->'Air Force United'; clubes sumidos ['Bangkok Metropolitan Administration', 'Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU', 'RBAC']; rebaixados sumidos [] novos ['Army United']
+2000: vice 'Uthai Thani'->'Air Force United'; clubes sumidos ['Bangkok Metropolitan Administration', 'Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU', 'RBAC']
+2001/02: clubes sumidos ['Rattana Bundit', 'Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU', 'RBAC']; rebaixados sumidos [] novos ['Navy', 'Police United', 'RBAC']
+2002/03: clubes sumidos ['Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU']
+2003/04: clubes sumidos ['Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU']; rebaixados sumidos ['Sinthana', 'Uthai Thani'] novos ['Air Force United', 'BBCU']
+2010: clubes sumidos ['Esan United'] novos ['Sisaket']; rebaixados sumidos [] novos ['Bangkok United']
+2011: clubes sumidos ['Esan United'] novos ['Sisaket']
+2012: clubes sumidos ['Esan United'] novos ['Sisaket']
+2014: clubes sumidos ['Sisaket United', 'Uthai Thani'] novos ['Air Force United', 'Sisaket']; rebaixados sumidos ['Uthai Thani'] novos ['Air Force United']
+2015: clubes sumidos ['Sisaket United'] novos ['Sisaket']
+2016: clubes sumidos ['Sisaket United'] novos ['Sisaket']
+2017: clubes sumidos ['Sisaket United'] novos ['Sisaket']; rebaixados sumidos ['Sisaket United'] novos ['Sisaket']
+2018: clubes sumidos ['Uthai Thani'] novos ['Air Force United']; rebaixados sumidos ['Uthai Thani'] novos ['Air Force United']
+
+== jogos: 553 só na base, 553 só no atual (chave temporada+data+clubes+placar) ==
+  - 1996/97 | 1996-08-17 | Uthai Thani | Krung Thai Bank | 2 | 1
+  - 1996/97 | 1996-08-18 | Bangkok Metropolitan Administration | Port | 1 | 0
+  - 1996/97 | 1996-08-18 | TOT | Sinthana | 0 | 1
+  - 1996/97 | 1996-09-18 | Bangkok Metropolitan Administration | Sinthana | 3 | 0
+  - 1996/97 | 1996-09-18 | Uthai Thani | Thai Farmers Bank | 1 | 0
+  - 1996/97 | 1996-10-06 | Bangkok Metropolitan Administration | Police Tero | 1 | 0
+  - 1996/97 | 1996-10-06 | Uthai Thani | Port | 4 | 3
+  - 1996/97 | 1997-01-08 | Sinthana | Krung Thai Bank | 2 | 0
+  - 1996/97 | 1997-01-09 | Sinthana | Uthai Thani | 3 | 0
+  - 1996/97 | 1997-01-30 | Bangkok Metropolitan Administration | Rajvithi | 4 | 1
+  - 1996/97 | 1997-02-23 | Bangkok Metropolitan Administration | Thai Farmers Bank | 2 | 0
+  - 1996/97 | 1997-03-16 | Bangkok Bank | Bangkok Metropolitan Administration | 2 | 0
+  - 1999 | 1999-04-24 | Bangkok Metropolitan Administration | Port | 0 | 3
+  - 1999 | 1999-04-24 | Sinthana | Police Tero | 1 | 0
+  - 1999 | 1999-04-24 | Uthai Thani | Bangkok Bank | 0 | 0
+  - 1999 | 1999-05-01 | Uthai Thani | Army United | 2 | 0
+  - 1999 | 1999-05-03 | Uthai Thani | Thai Farmers Bank | 0 | 1
+  - 1999 | 1999-05-08 | Army United | Sinthana | 1 | 1
+  - 1999 | 1999-05-08 | Bangkok Metropolitan Administration | Bangkok Bank | 2 | 1
+  - 1999 | 1999-05-08 | Krung Thai Bank | Uthai Thani | 3 | 3
+  - 1999 | 1999-05-11 | Super Power Samut Prakan | Bangkok Metropolitan Administration | 2 | 2
+  - 1999 | 1999-05-11 | Uthai Thani | Sinthana | 5 | 2
+  - 1999 | 1999-05-15 | Super Power Samut Prakan | Uthai Thani | 2 | 2
+  - 1999 | 1999-05-15 | TOT | Bangkok Metropolitan Administration | 0 | 0
+  - 1999 | 1999-05-18 | Bangkok Metropolitan Administration | Army United | 3 | 0
+  - 1999 | 1999-05-18 | Sinthana | Super Power Samut Prakan | 1 | 0
+  - 1999 | 1999-05-18 | Uthai Thani | Port | 0 | 1
+  - 1999 | 1999-05-25 | Police Tero | Uthai Thani | 0 | 1
+  - 1999 | 1999-05-25 | Sinthana | Bangkok Metropolitan Administration | 1 | 0
+  - 1999 | 1999-05-29 | Thai Farmers Bank | Sinthana | 2 | 3
+  - 1999 | 1999-05-29 | Uthai Thani | Bangkok Metropolitan Administration | 3 | 2
+  - 1999 | 1999-06-01 | TOT | Sinthana | 0 | 1
+  - 1999 | 1999-06-01 | Thai Farmers Bank | Bangkok Metropolitan Administration | 2 | 2
+  - 1999 | 1999-06-05 | Krung Thai Bank | Bangkok Metropolitan Administration | 2 | 0
+  - 1999 | 1999-06-05 | Port | Sinthana | 1 | 0
+  - 1999 | 1999-06-05 | Uthai Thani | Bangkok Bank of Commerce | 1 | 0
+  - 1999 | 1999-06-08 | Bangkok Bank | Sinthana | 2 | 0
+  - 1999 | 1999-06-08 | Bangkok Bank of Commerce | Bangkok Metropolitan Administration | 1 | 1
+  - 2000 | 2000-05-28 | Uthai Thani | Police Tero | 2 | 5
+  - 2000 | 2000-05-30 | Krung Thai Bank | Bangkok Metropolitan Administration | 2 | 0
+  - 2000 | 2000-05-30 | Navy | Sinthana | 0 | 0
+  - 2000 | 2000-06-06 | Bangkok Metropolitan Administration | TOT | 3 | 1
+  - 2000 | 2000-06-06 | Uthai Thani | Sinthana | 2 | 1
+  - 2000 | 2000-06-13 | Bangkok Metropolitan Administration | Port | 2 | 0
+  - 2000 | 2000-06-13 | Sinthana | Super Power Samut Prakan | 1 | 1
+  - 2000 | 2000-06-13 | Uthai Thani | Thai Farmers Bank | 2 | 1
+  - 2000 | 2000-06-17 | Bangkok Bank | Sinthana | 1 | 0
+  - 2000 | 2000-06-17 | Bangkok Metropolitan Administration | Police Tero | 0 | 1
+  - 2000 | 2000-06-17 | Uthai Thani | Port | 0 | 0
+  - 2000 | 2000-06-20 | Police United | Sinthana | 1 | 0
+  - 2000 | 2000-06-20 | Uthai Thani | Bangkok Metropolitan Administration | 1 | 1
+  - 2000 | 2000-06-24 | Bangkok Metropolitan Administration | Bangkok Bank | 1 | 1
+  - 2000 | 2000-06-24 | Krung Thai Bank | Uthai Thani | 1 | 3
+  - 2000 | 2000-06-24 | Sinthana | Police Tero | 0 | 1
+  - 2000 | 2000-06-27 | Bangkok Metropolitan Administration | Thai Farmers Bank | 3 | 5
+  - 2000 | 2000-06-27 | Port | Sinthana | 0 | 0
+  - 2000 | 2000-06-27 | Uthai Thani | Navy | 0 | 1
+  - 2000 | 2000-07-01 | Bangkok Metropolitan Administration | Super Power Samut Prakan | 1 | 0
+  - 2000 | 2000-07-01 | Krung Thai Bank | Sinthana | 0 | 2
+  - 2000 | 2000-07-01 | Uthai Thani | Police United | 5 | 1
+  - 2000 | 2000-07-04 | Bangkok Metropolitan Administration | Navy | 2 | 1
+  - 2000 | 2000-07-04 | Sinthana | Thai Farmers Bank | 1 | 1
+  - 2000 | 2000-07-04 | Uthai Thani | Bangkok Bank | 2 | 0
+  - 2000 | 2000-07-08 | Super Power Samut Prakan | Uthai Thani | 0 | 1
+  - 2000 | 2000-07-08 | TOT | Sinthana | 2 | 1
+  - 2000 | 2000-07-09 | Bangkok Metropolitan Administration | Police United | 0 | 3
+  - 2000 | 2000-07-11 | Sinthana | Bangkok Metropolitan Administration | 0 | 5
+  - 2000 | 2000-07-11 | TOT | Uthai Thani | 0 | 3
+  - 2000 | 2000-07-22 | Police United | Bangkok Metropolitan Administration | 2 | 2
+  - 2000 | 2000-07-22 | Sinthana | TOT | 2 | 0
+  - 2000 | 2000-07-22 | Uthai Thani | Super Power Samut Prakan | 2 | 0
+  - 2000 | 2000-07-25 | Bangkok Bank | Uthai Thani | 0 | 2
+  - 2000 | 2000-07-25 | Navy | Bangkok Metropolitan Administration | 0 | 1
+  - 2000 | 2000-07-25 | Thai Farmers Bank | Sinthana | 2 | 0
+  - 2000 | 2000-07-28 | Police United | Uthai Thani | 0 | 1
+  - 2000 | 2000-07-28 | Sinthana | Krung Thai Bank | 4 | 1
+  - 2000 | 2000-07-28 | Super Power Samut Prakan | Bangkok Metropolitan Administration | 2 | 2
+  - 2000 | 2000-08-01 | Navy | Uthai Thani | 1 | 2
+  - 2000 | 2000-08-01 | Sinthana | Port | 2 | 3
+  - 2000 | 2000-08-01 | Thai Farmers Bank | Bangkok Metropolitan Administration | 2 | 0
+  - 2000 | 2000-08-05 | Bangkok Bank | Bangkok Metropolitan Administration | 0 | 0
+  - 2000 | 2000-08-05 | Police Tero | Sinthana | 5 | 0
+  - 2000 | 2000-08-05 | Uthai Thani | Krung Thai Bank | 3 | 0
+  - 2000 | 2000-08-08 | Bangkok Metropolitan Administration | Uthai Thani | 1 | 1
+  - 2000 | 2000-08-08 | Sinthana | Police United | 1 | 0
+  - 2000 | 2000-08-12 | Police Tero | Bangkok Metropolitan Administration | 0 | 0
+  - 2000 | 2000-08-12 | Port | Uthai Thani | 0 | 0
+  - 2000 | 2000-08-12 | Sinthana | Bangkok Bank | 1 | 1
+  - 2000 | 2000-08-15 | Port | Bangkok Metropolitan Administration | 0 | 3
+  - 2000 | 2000-08-15 | Super Power Samut Prakan | Sinthana | 1 | 1
+  - 2000 | 2000-08-15 | Thai Farmers Bank | Uthai Thani | 2 | 1
+  - 2000 | 2000-08-19 | Bangkok Metropolitan Administration | Sinthana | 3 | 1
+  - 2000 | 2000-08-19 | Uthai Thani | TOT | 0 | 2
+  - 2000 | 2000-08-22 | Sinthana | Uthai Thani | 0 | 0
+  - 2000 | 2000-08-22 | TOT | Bangkok Metropolitan Administration | 3 | 6
+  - 2000 | 2000-08-26 | Bangkok Metropolitan Administration | Krung Thai Bank | 3 | 3
+  - 2000 | 2000-08-26 | Police Tero | Uthai Thani | 2 | 1
+  - 2000 | 2000-08-26 | Sinthana | Navy | 2 | 2
+  - 2001/02 | 2001-06-23 | Uthai Thani | Rattana Bundit | 3 | 0
+  - 2001/02 | 2001-06-24 | Sinthana | Police United | 0 | 0
+  - 2001/02 | 2001-06-29 | Navy | Sinthana | 3 | 1
+  - 2001/02 | 2001-06-30 | Super Power Samut Prakan | Uthai Thani | 0 | 0
+  - 2001/02 | 2001-07-02 | Sinthana | Thailand Tobacco Monopoly | 1 | 1
+  - 2001/02 | 2001-07-05 | Rattana Bundit | Police Tero | 0 | 2
+  - 2001/02 | 2001-07-05 | Super Power Samut Prakan | Sinthana | 1 | 1
+  - 2001/02 | 2001-07-07 | Port | Uthai Thani | 2 | 2
+  - 2001/02 | 2001-07-08 | Sinthana | Rattana Bundit | 0 | 0
+  - 2001/02 | 2001-07-12 | Uthai Thani | Sinthana | 5 | 1
+  - 2001/02 | 2001-07-13 | TOT | Rattana Bundit | 0 | 1
+  - 2001/02 | 2001-07-15 | Police Tero | Uthai Thani | 4 | 0
+  - 2001/02 | 2001-07-15 | Sinthana | Krung Thai Bank | 1 | 2
+  - 2001/02 | 2001-07-16 | Rattana Bundit | Port | 0 | 0
+  - 2001/02 | 2001-07-20 | TOT | Sinthana | 0 | 4
+  - 2001/02 | 2001-07-21 | Bangkok Bank | Uthai Thani | 0 | 0
+  - 2001/02 | 2001-07-22 | Rattana Bundit | Thailand Tobacco Monopoly | 2 | 3
+  - 2001/02 | 2001-07-23 | Sinthana | Port | 1 | 0
+  - 2001/02 | 2001-07-26 | Bangkok Bank | Sinthana | 2 | 2
+  - 2001/02 | 2001-07-27 | Navy | Rattana Bundit | 0 | 2
+  - 2001/02 | 2001-07-28 | Police Tero | Sinthana | 2 | 1
+  - 2001/02 | 2001-07-28 | Uthai Thani | Krung Thai Bank | 1 | 1
+  - 2001/02 | 2001-08-02 | TOT | Uthai Thani | 0 | 2
+  - 2001/02 | 2001-08-03 | Rattana Bundit | Police United | 1 | 1
+  - 2001/02 | 2001-08-05 | Uthai Thani | Navy | 2 | 0
+  - 2001/02 | 2001-08-06 | Rattana Bundit | Bangkok Bank | 0 | 1
+  - 2001/02 | 2001-08-10 | Uthai Thani | Thailand Tobacco Monopoly | 2 | 1
+  - 2001/02 | 2001-08-11 | Super Power Samut Prakan | Rattana Bundit | 1 | 1
+  - 2001/02 | 2001-08-16 | Krung Thai Bank | Rattana Bundit | 2 | 0
+  - 2001/02 | 2001-08-18 | Police United | Uthai Thani | 1 | 2
+  - 2001/02 | 2001-10-26 | Port | Sinthana | 1 | 1
+  - 2001/02 | 2001-11-10 | Port | Rattana Bundit | 1 | 1
+  - 2001/02 | 2001-11-10 | Sinthana | Bangkok Bank | 0 | 0
+  - 2001/02 | 2001-11-11 | Navy | Uthai Thani | 1 | 1
+  - 2001/02 | 2001-11-16 | Uthai Thani | Super Power Samut Prakan | 0 | 2
+  - 2001/02 | 2001-11-24 | Rattana Bundit | Uthai Thani | 1 | 0
+  - 2001/02 | 2001-11-25 | Police United | Sinthana | 0 | 3
+  - 2001/02 | 2001-11-29 | Police United | Rattana Bundit | 2 | 0
+  - 2001/02 | 2001-11-29 | Thailand Tobacco Monopoly | Sinthana | 0 | 1
+  - 2001/02 | 2001-12-07 | Krung Thai Bank | Sinthana | 1 | 1
+  - 2001/02 | 2001-12-07 | Uthai Thani | Police United | 0 | 2
+  - 2001/02 | 2001-12-08 | Rattana Bundit | Navy | 0 | 0
+  - 2001/02 | 2001-12-12 | Rattana Bundit | TOT | 0 | 0
+  - 2001/02 | 2001-12-12 | Uthai Thani | Police Tero | 1 | 0
+  - 2001/02 | 2001-12-15 | Rattana Bundit | Sinthana | 0 | 1
+  - 2001/02 | 2001-12-15 | Uthai Thani | TOT | 0 | 0
+  - 2001/02 | 2001-12-22 | Sinthana | Police Tero | 0 | 0
+  - 2001/02 | 2001-12-23 | Bangkok Bank | Rattana Bundit | 1 | 0
+  - 2001/02 | 2001-12-23 | Krung Thai Bank | Uthai Thani | 0 | 1
+  - 2001/02 | 2001-12-27 | Rattana Bundit | Super Power Samut Prakan | 0 | 1
+  - 2001/02 | 2001-12-27 | Uthai Thani | Bangkok Bank | 0 | 1
+  - 2001/02 | 2001-12-28 | Sinthana | TOT | 2 | 2
+  - 2001/02 | 2002-01-04 | Rattana Bundit | Krung Thai Bank | 0 | 0
+  - 2001/02 | 2002-01-05 | Sinthana | Uthai Thani | 0 | 0
+  - 2001/02 | 2002-01-13 | Police Tero | Rattana Bundit | 4 | 0
+  - 2001/02 | 2002-01-13 | Sinthana | Navy | 0 | 0
+  - 2001/02 | 2002-01-13 | Thailand Tobacco Monopoly | Uthai Thani | 3 | 0
+  - 2001/02 | 2002-01-20 | Sinthana | Super Power Samut Prakan | 3 | 1
+  - 2001/02 | 2002-01-20 | Thailand Tobacco Monopoly | Rattana Bundit | 1 | 1
+  - 2001/02 | 2002-01-20 | Uthai Thani | Port | 1 | 1
+  - 2002/03 | 2002-10-26 | Sinthana | Thailand Tobacco Monopoly | 3 | 3
+  - 2002/03 | 2002-10-27 | Uthai Thani | Krung Thai Bank | 1 | 4
+  - 2002/03 | 2002-11-02 | Sinthana | Port | 1 | 2
+  - 2002/03 | 2002-11-03 | Uthai Thani | Bangkok Christian College | 6 | 2
+  - 2002/03 | 2002-11-10 | Bangkok Bank | Uthai Thani | 2 | 2
+  - 2002/03 | 2002-11-12 | Port | Krung Thai Bank | 1 | 1
+  - 2002/03 | 2002-11-12 | Sinthana | Bangkok Christian College | 0 | 0
+  - 2002/03 | 2002-11-17 | Uthai Thani | Sinthana | 3 | 1
+  - 2002/03 | 2002-11-23 | Super Power Samut Prakan | Uthai Thani | 0 | 2
+  - 2002/03 | 2002-11-24 | Bangkok Bank | Sinthana | 2 | 2
+  - 2002/03 | 2002-11-29 | Super Power Samut Prakan | Bangkok Christian College | 1 | 1
+  - 2002/03 | 2002-11-30 | Sinthana | TOT | 1 | 0
+  - 2002/03 | 2002-11-30 | Uthai Thani | Port | 3 | 0
+  - 2002/03 | 2003-01-04 | Sinthana | Police Tero | 1 | 0
+  - 2002/03 | 2003-01-05 | Uthai Thani | TOT | 1 | 0
+  - 2002/03 | 2003-01-11 | Krung Thai Bank | Sinthana | 3 | 0
+  - 2002/03 | 2003-01-12 | Thailand Tobacco Monopoly | Uthai Thani | 1 | 0
+  - 2002/03 | 2003-01-18 | Sinthana | Super Power Samut Prakan | 0 | 2
+  - 2002/03 | 2003-01-18 | Uthai Thani | Police Tero | 0 | 4
+  - 2002/03 | 2003-01-19 | Krung Thai Bank | Bangkok Christian College | 1 | 0
+  - 2002/03 | 2003-03-08 | Bangkok Christian College | Sinthana | 2 | 5
+  - 2002/03 | 2003-03-09 | Uthai Thani | Bangkok Bank | 1 | 3
+  - 2002/03 | 2003-03-15 | Uthai Thani | Thailand Tobacco Monopoly | 0 | 4
+  - 2002/03 | 2003-03-16 | Bangkok Bank | Bangkok Christian College | 1 | 0
+  - 2002/03 | 2003-03-16 | Sinthana | Krung Thai Bank | 0 | 0
+  - 2002/03 | 2003-03-22 | Uthai Thani | Port | 3 | 1
+  - 2002/03 | 2003-03-23 | Sinthana | TOT | 2 | 2
+  - 2002/03 | 2003-03-30 | Police Tero | Sinthana | 1 | 1
+  - 2002/03 | 2003-04-01 | TOT | Uthai Thani | 2 | 3
+  - 2002/03 | 2003-04-08 | Sinthana | Uthai Thani | 1 | 0
+  - 2002/03 | 2003-04-20 | Super Power Samut Prakan | Sinthana | 1 | 1
+  - 2002/03 | 2003-04-26 | Bangkok Christian College | Uthai Thani | 1 | 0
+  - 2002/03 | 2003-04-27 | Port | Sinthana | 1 | 1
+  - 2002/03 | 2003-05-03 | Police Tero | Uthai Thani | 2 | 1
+  - 2002/03 | 2003-05-10 | Krung Thai Bank | Uthai Thani | 1 | 0
+  - 2002/03 | 2003-05-13 | Thailand Tobacco Monopoly | Sinthana | 0 | 0
+  - 2002/03 | 2003-05-17 | Bangkok Christian College | Thailand Tobacco Monopoly | 0 | 2
+  - 2002/03 | 2003-05-17 | Sinthana | Bangkok Bank | 1 | 1
+  - 2002/03 | 2003-05-17 | Uthai Thani | Super Power Samut Prakan | 0 | 0
+  - 2003/04 | 2003-12-28 | Sinthana | Port | 0 | 1
+  - 2003/04 | 2003-12-28 | Uthai Thani | Navy | 1 | 1
+  - 2003/04 | 2004-01-03 | Bangkok United | Sinthana | 2 | 1
+  - 2003/04 | 2004-01-04 | Port | Uthai Thani | 4 | 1
+  - 2003/04 | 2004-01-11 | Uthai Thani | Sinthana | 1 | 0
+  - 2003/04 | 2004-01-18 | Bangkok Bank | Uthai Thani | 1 | 2
+  - 2003/04 | 2004-01-20 | Sinthana | Navy | 1 | 2
+  - 2003/04 | 2004-01-31 | Bangkok Bank | Sinthana | 1 | 1
+  - 2003/04 | 2004-02-01 | Super Power Samut Prakan | Uthai Thani | 5 | 1
+  - 2003/04 | 2004-02-27 | Uthai Thani | Bangkok United | 0 | 3
+  - 2003/04 | 2004-02-29 | Sinthana | Police Tero | 3 | 4
+  - 2003/04 | 2004-03-06 | Krung Thai Bank | Sinthana | 6 | 1
+  - 2003/04 | 2004-03-07 | Thailand Tobacco Monopoly | Uthai Thani | 0 | 0
+  - 2003/04 | 2004-03-12 | Uthai Thani | Police Tero | 0 | 0
+  - 2003/04 | 2004-03-14 | Sinthana | Super Power Samut Prakan | 1 | 2
+  - 2003/04 | 2004-04-04 | Sinthana | Thailand Tobacco Monopoly | 1 | 3
+  - 2003/04 | 2004-04-11 | Uthai Thani | Krung Thai Bank | 0 | 1
+  - 2003/04 | 2004-04-23 | Uthai Thani | Bangkok United | 1 | 3
+  - 2003/04 | 2004-04-25 | Police Tero | Sinthana | 3 | 0
+  - 2003/04 | 2004-05-01 | Port | Sinthana | 1 | 3
+  - 2003/04 | 2004-05-02 | Navy | Uthai Thani | 2 | 0
+  - 2003/04 | 2004-05-07 | Thailand Tobacco Monopoly | Sinthana | 1 | 3
+  - 2003/04 | 2004-05-09 | Krung Thai Bank | Uthai Thani | 4 | 1
+  - 2003/04 | 2004-05-16 | Sinthana | Uthai Thani | 0 | 1
+  - 2003/04 | 2004-05-21 | Uthai Thani | Bangkok Bank | 0 | 5
+  - 2003/04 | 2004-05-23 | Navy | Sinthana | 1 | 0
+  - 2003/04 | 2004-06-12 | Uthai Thani | Thailand Tobacco Monopoly | 1 | 1
+  - 2003/04 | 2004-06-13 | Sinthana | Krung Thai Bank | 2 | 2
+  - 2003/04 | 2004-06-19 | Police Tero | Uthai Thani | 4 | 2
+  - 2003/04 | 2004-06-19 | Super Power Samut Prakan | Sinthana | 5 | 0
+  - 2003/04 | 2004-06-27 | Sinthana | Bangkok United | 1 | 2
+  - 2003/04 | 2004-06-27 | Uthai Thani | Port | 1 | 0
+  - 2003/04 | 2004-07-03 | Sinthana | Bangkok Bank | 0 | 3
+  - 2003/04 | 2004-07-03 | Uthai Thani | Super Power Samut Prakan | 1 | 4
+  - 2004/05 | 2004-12-03 | Buriram United | Port | 1 | 1
+  - 2006 | 2006-06-03 | Super Power Samut Prakan | Thailand Tobacco Monopoly | 0 | 0
+  - 2006 | 2006-06-17 | Thailand Tobacco Monopoly | Krung Thai Bank | 2 | 2
+  - 2010 | 2010-03-20 | Esan United | Muangthong United | 1 | 2
+  - 2010 | 2010-03-28 | Army United | Esan United | 2 | 2
+  - 2010 | 2010-04-03 | Esan United | TOT | 1 | 1
+  - 2010 | 2010-04-10 | Navy | Esan United | 4 | 3
+  - 2010 | 2010-04-18 | Chonburi | Esan United | 3 | 1
+  - 2010 | 2010-04-25 | Esan United | Police United | 2 | 4
+  - 2010 | 2010-05-02 | Port | Esan United | 2 | 0
+  - 2010 | 2010-05-09 | Esan United | Samut Songkhram | 1 | 1
+  - 2010 | 2010-05-16 | BG Pathum United | Esan United | 3 | 1
+  - 2010 | 2010-06-06 | Esan United | Super Power Samut Prakan | 0 | 0
+  - 2010 | 2010-06-13 | Buriram United | Esan United | 1 | 0
+  - 2010 | 2010-06-20 | Esan United | Police Tero | 1 | 0
+  - 2010 | 2010-06-27 | Thailand Tobacco Monopoly | Esan United | 0 | 0
+  - 2010 | 2010-07-03 | Esan United | Samut Prakan City | 1 | 1
+  - 2010 | 2010-07-14 | Bangkok United | Esan United | 0 | 1
+  - 2010 | 2010-07-18 | Muangthong United | Esan United | 6 | 0
+  - 2010 | 2010-07-24 | Esan United | Army United | 0 | 1
+  - 2010 | 2010-07-28 | TOT | Esan United | 3 | 2
+  - 2010 | 2010-08-07 | Esan United | Navy | 4 | 1
+  - 2010 | 2010-08-14 | Esan United | Chonburi | 0 | 1
+  - 2010 | 2010-08-18 | Police United | Esan United | 0 | 1
+  - 2010 | 2010-08-22 | Esan United | Port | 1 | 1
+  - 2010 | 2010-09-11 | Esan United | BG Pathum United | 1 | 2
+  - 2010 | 2010-09-19 | Esan United | Bangkok United | 1 | 1
+  - 2010 | 2010-09-25 | Super Power Samut Prakan | Esan United | 6 | 3
+  - 2010 | 2010-10-02 | Police Tero | Esan United | 2 | 3
+  - 2010 | 2010-10-10 | Samut Songkhram | Esan United | 1 | 0
+  - 2010 | 2010-10-17 | Esan United | Thailand Tobacco Monopoly | 4 | 0
+  - 2010 | 2010-10-20 | Esan United | Buriram United | 0 | 3
+  - 2010 | 2010-10-24 | Samut Prakan City | Esan United | 2 | 1
+  - 2011 | 2011-02-19 | Esan United | Navy | 2 | 0
+  - 2011 | 2011-02-26 | Samut Songkhram | Esan United | 2 | 1
+  - 2011 | 2011-03-13 | Esan United | Sriracha | 1 | 1
+  - 2011 | 2011-03-19 | Army United | Esan United | 1 | 1
+  - 2011 | 2011-03-27 | Chiangrai United | Esan United | 1 | 0
+  - 2011 | 2011-04-02 | Esan United | Police Tero | 0 | 3
+  - 2011 | 2011-04-06 | Police United | Esan United | 2 | 2
+  - 2011 | 2011-04-10 | Esan United | Khon Kaen | 2 | 0
+  - 2011 | 2011-04-17 | Chonburi | Esan United | 5 | 0
+  - 2011 | 2011-04-24 | Esan United | Samut Prakan City | 2 | 0
+  - 2011 | 2011-05-07 | Esan United | BG Pathum United | 2 | 0
+  - 2011 | 2011-05-14 | Port | Esan United | 0 | 0
+  - 2011 | 2011-05-21 | Esan United | Super Power Samut Prakan | 2 | 2
+  - 2011 | 2011-05-28 | TOT | Esan United | 0 | 0
+  - 2011 | 2011-06-04 | Esan United | Buriram United | 1 | 0
+  - 2011 | 2011-06-04 | Samut Prakan City | Army United | 3 | 3
+  - 2011 | 2011-06-12 | Thailand Tobacco Monopoly | Esan United | 2 | 2
+  - 2011 | 2011-06-26 | Muangthong United | Esan United | 1 | 0
+  - 2011 | 2011-07-30 | Esan United | Samut Songkhram | 2 | 0
+  - 2011 | 2011-08-06 | Sriracha | Esan United | 1 | 1
+  - 2011 | 2011-08-13 | Esan United | Army United | 2 | 1
+  - 2011 | 2011-08-21 | Esan United | Chiangrai United | 0 | 0
+  - 2011 | 2011-09-10 | Police Tero | Esan United | 0 | 1
+  - 2011 | 2011-09-18 | Esan United | Police United | 1 | 1
+  - 2011 | 2011-09-24 | Khon Kaen | Esan United | 1 | 1
+  - 2011 | 2011-10-08 | Navy | Esan United | 2 | 0
+  - 2011 | 2011-10-22 | Samut Prakan City | Esan United | 1 | 0
+  - 2011 | 2011-11-26 | Esan United | Port | 0 | 1
+  - 2011 | 2011-12-03 | Muangthong United | Police United | 2 | 0
+  - 2011 | 2011-12-04 | Super Power Samut Prakan | Esan United | 2 | 1
+  - 2011 | 2011-12-10 | Esan United | TOT | 2 | 0
+  - 2011 | 2011-12-17 | Thailand Tobacco Monopoly | TOT | 3 | 2
+  - 2011 | 2011-12-18 | Esan United | Muangthong United | 1 | 2
+  - 2011 | 2011-12-21 | Esan United | Chonburi | 1 | 1
+  - 2011 | 2011-12-24 | Army United | Samut Prakan City | 0 | 1
+  - 2011 | 2011-12-25 | Buriram United | Esan United | 2 | 1
+  - 2011 | 2011-12-31 | Muangthong United | Buriram United | 0 | 1
+  - 2011 | 2012-01-07 | BG Pathum United | Esan United | 2 | 0
+  - 2011 | 2012-01-14 | Esan United | Thailand Tobacco Monopoly | 1 | 2
+  - 2011 | 2012-01-22 | Samut Songkhram | TOT | 0 | 1
+  - 2012 | 2012-03-18 | BBCU | Esan United | 1 | 0
+  - 2012 | 2012-03-24 | Esan United | Super Power Samut Prakan | 2 | 1
+  - 2012 | 2012-03-28 | Army United | Esan United | 1 | 0
+  - 2012 | 2012-04-01 | Esan United | Songkhla United | 1 | 2
+  - 2012 | 2012-04-07 | Chonburi | Esan United | 5 | 1
+  - 2012 | 2012-04-21 | Esan United | Muangthong United | 1 | 1
+  - 2012 | 2012-04-29 | Samut Prakan City | Esan United | 2 | 2
+  - 2012 | 2012-05-06 | Esan United | Police United | 1 | 1
+  - 2012 | 2012-05-12 | Chiangrai United | Esan United | 2 | 1
+  - 2012 | 2012-05-20 | Esan United | Thailand Tobacco Monopoly | 2 | 1
+  - 2012 | 2012-05-26 | Samut Songkhram | Esan United | 0 | 0
+  - 2012 | 2012-05-30 | Esan United | Police Tero | 4 | 0
+  - 2012 | 2012-06-02 | Port | Esan United | 0 | 1
+  - 2012 | 2012-06-13 | Esan United | BG Pathum United | 1 | 0
+  - 2012 | 2012-07-07 | Chainat Hornbill | Esan United | 1 | 1
+  - 2012 | 2012-07-15 | Esan United | TOT | 1 | 1
+  - 2012 | 2012-07-22 | Esan United | Buriram United | 1 | 1
+  - 2012 | 2012-07-25 | Buriram United | Esan United | 2 | 2
+  - 2012 | 2012-07-29 | TOT | Esan United | 3 | 1
+  - 2012 | 2012-08-04 | Esan United | Chainat Hornbill | 3 | 3
+  - 2012 | 2012-08-08 | BG Pathum United | Esan United | 0 | 0
+  - 2012 | 2012-08-11 | Esan United | Port | 2 | 1
+  - 2012 | 2012-08-19 | Police Tero | Esan United | 0 | 1
+  - 2012 | 2012-08-25 | Esan United | Samut Songkhram | 2 | 1
+  - 2012 | 2012-09-02 | Esan United | Army United | 1 | 1
+  - 2012 | 2012-09-09 | Thailand Tobacco Monopoly | Esan United | 0 | 0
+  - 2012 | 2012-09-16 | Esan United | Chiangrai United | 3 | 3
+  - 2012 | 2012-09-23 | Police United | Esan United | 0 | 1
+  - 2012 | 2012-09-30 | Esan United | Samut Prakan City | 0 | 1
+  - 2012 | 2012-10-06 | Muangthong United | Esan United | 3 | 0
+  - 2012 | 2012-10-10 | Esan United | Chonburi | 2 | 1
+  - 2012 | 2012-10-14 | Songkhla United | Esan United | 1 | 1
+  - 2012 | 2012-10-21 | Super Power Samut Prakan | Esan United | 2 | 1
+  - 2012 | 2012-10-28 | Esan United | BBCU | 1 | 0
+  - 2014 | 2014-02-23 | Sisaket United | Super Power Samut Prakan | 0 | 1
+  - 2014 | 2014-02-23 | Uthai Thani | TOT | 0 | 0
+  - 2014 | 2014-03-08 | Bangkok United | Sisaket United | 1 | 2
+  - 2014 | 2014-03-09 | Police United | Uthai Thani | 5 | 1
+  - 2014 | 2014-03-15 | Buriram United | Police Tero | 2 | 3
+  - 2014 | 2014-03-15 | Sisaket United | Chainat Hornbill | 1 | 1
+  - 2014 | 2014-03-16 | Uthai Thani | Songkhla United | 1 | 1
+  - 2014 | 2014-03-22 | TOT | Sisaket United | 3 | 1
+  - 2014 | 2014-03-23 | Ratchaburi Mitr Phol | Uthai Thani | 2 | 0
+  - 2014 | 2014-03-26 | Sisaket United | Police United | 1 | 0
+  - 2014 | 2014-03-26 | Uthai Thani | Police Tero | 0 | 0
+  - 2014 | 2014-03-30 | BG Pathum United | Uthai Thani | 2 | 0
+  - 2014 | 2014-03-30 | Songkhla United | Sisaket United | 2 | 1
+  - 2014 | 2014-04-05 | Uthai Thani | PTT Rayong | 2 | 2
+  - 2014 | 2014-04-06 | Sisaket United | Ratchaburi Mitr Phol | 0 | 0
+  - 2014 | 2014-04-09 | Chiangrai United | Uthai Thani | 2 | 0
+  - 2014 | 2014-04-09 | Police Tero | Sisaket United | 2 | 1
+  - 2014 | 2014-04-19 | Uthai Thani | Samut Songkhram | 0 | 1
+  - 2014 | 2014-04-20 | Sisaket United | BG Pathum United | 3 | 4
+  - 2014 | 2014-04-26 | Suphanburi | Uthai Thani | 1 | 0
+  - 2014 | 2014-04-27 | PTT Rayong | Sisaket United | 2 | 4
+  - 2014 | 2014-05-04 | Sisaket United | Chiangrai United | 0 | 1
+  - 2014 | 2014-05-04 | Uthai Thani | Buriram United | 0 | 2
+  - 2014 | 2014-05-11 | Chonburi | Uthai Thani | 2 | 0
+  - 2014 | 2014-05-11 | Sisaket United | Samut Songkhram | 2 | 1
+  - 2014 | 2014-05-17 | Port | Uthai Thani | 1 | 2
+  - 2014 | 2014-05-17 | Sisaket United | Suphanburi | 1 | 5
+  - 2014 | 2014-05-28 | Army United | Uthai Thani | 2 | 0
+  - 2014 | 2014-05-28 | Sisaket United | Chonburi | 0 | 0
+  - 2014 | 2014-05-31 | Samut Songkhram | TOT | 2 | 1
+  - 2014 | 2014-05-31 | Uthai Thani | Sisaket United | 2 | 0
+  - 2014 | 2014-06-04 | Buriram United | Sisaket United | 2 | 0
+  - 2014 | 2014-06-04 | Muangthong United | Uthai Thani | 3 | 1
+  - 2014 | 2014-06-08 | Sisaket United | Muangthong United | 1 | 1
+  - 2014 | 2014-06-08 | Super Power Samut Prakan | Uthai Thani | 0 | 0
+  - 2014 | 2014-06-15 | Army United | Sisaket United | 2 | 2
+  - 2014 | 2014-06-15 | Uthai Thani | Bangkok United | 4 | 3
+  - 2014 | 2014-06-21 | Chainat Hornbill | Uthai Thani | 1 | 3
+  - 2014 | 2014-06-21 | Sisaket United | Port | 0 | 1
+  - 2014 | 2014-06-25 | Super Power Samut Prakan | Sisaket United | 0 | 1
+  - 2014 | 2014-06-25 | TOT | Uthai Thani | 2 | 1
+  - 2014 | 2014-06-28 | Uthai Thani | Police United | 1 | 1
+  - 2014 | 2014-06-29 | Sisaket United | Bangkok United | 1 | 3
+  - 2014 | 2014-07-06 | Sisaket United | Chainat Hornbill | 2 | 0
+  - 2014 | 2014-07-06 | Songkhla United | Uthai Thani | 1 | 1
+  - 2014 | 2014-07-13 | Sisaket United | TOT | 1 | 0
+  - 2014 | 2014-07-13 | Uthai Thani | Ratchaburi Mitr Phol | 1 | 2
+  - 2014 | 2014-07-19 | Police United | Sisaket United | 2 | 2
+  - 2014 | 2014-07-20 | Police Tero | Uthai Thani | 0 | 0
+  - 2014 | 2014-07-23 | Sisaket United | Songkhla United | 3 | 2
+  - 2014 | 2014-07-23 | Uthai Thani | BG Pathum United | 2 | 3
+  - 2014 | 2014-07-26 | PTT Rayong | Uthai Thani | 1 | 1
+  - 2014 | 2014-07-26 | Ratchaburi Mitr Phol | Sisaket United | 0 | 0
+  - 2014 | 2014-08-02 | Uthai Thani | Chiangrai United | 1 | 0
+  - 2014 | 2014-08-03 | Sisaket United | Police Tero | 3 | 2
+  - 2014 | 2014-08-09 | BG Pathum United | Sisaket United | 2 | 1
+  - 2014 | 2014-08-10 | Samut Songkhram | Uthai Thani | 4 | 0
+  - 2014 | 2014-08-13 | Sisaket United | PTT Rayong | 0 | 0
+  - 2014 | 2014-08-13 | Uthai Thani | Suphanburi | 2 | 0
+  - 2014 | 2014-08-16 | Buriram United | Uthai Thani | 2 | 0
+  - 2014 | 2014-08-16 | Chiangrai United | Sisaket United | 1 | 1
+  - 2014 | 2014-08-20 | Samut Songkhram | Sisaket United | 0 | 1
+  - 2014 | 2014-08-20 | Uthai Thani | Chonburi | 1 | 3
+  - 2014 | 2014-08-24 | Uthai Thani | Port | 1 | 1
+  - 2014 | 2014-08-30 | PTT Rayong | Chainat Hornbill | 2 | 0
+  - 2014 | 2014-08-31 | Samut Songkhram | Super Power Samut Prakan | 0 | 2
+  - 2014 | 2014-08-31 | Suphanburi | Sisaket United | 2 | 0
+  - 2014 | 2014-10-15 | Sisaket United | Buriram United | 1 | 3
+  - 2014 | 2014-10-15 | Uthai Thani | Muangthong United | 0 | 1
+  - 2014 | 2014-10-19 | Chonburi | Sisaket United | 2 | 1
+  - 2014 | 2014-10-19 | Uthai Thani | Army United | 1 | 1
+  - 2014 | 2014-10-22 | Sisaket United | Uthai Thani | 5 | 4
+  - 2014 | 2014-10-26 | Muangthong United | Sisaket United | 0 | 0
+  - 2014 | 2014-10-26 | Super Power Samut Prakan | Uthai Thani | 3 | 2
+  - 2014 | 2014-10-29 | Bangkok United | Uthai Thani | 3 | 0
+  - 2014 | 2014-10-29 | Sisaket United | Army United | 4 | 2
+  - 2014 | 2014-11-02 | Port | Sisaket United | 3 | 1
+  - 2014 | 2014-11-02 | Uthai Thani | Chainat Hornbill | 0 | 0
+  - 2015 | 2015-02-18 | Sisaket United | Police Tero | 2 | 0
+  - 2015 | 2015-03-07 | Sisaket United | Saraburi | 1 | 0
+  - 2015 | 2015-03-11 | Muangthong United | Sisaket United | 1 | 0
+  - 2015 | 2015-03-14 | BG Pathum United | Sisaket United | 3 | 2
+  - 2015 | 2015-03-22 | Buriram United | Sisaket United | 1 | 0
+  - 2015 | 2015-04-04 | Sisaket United | Port | 2 | 1
+  - 2015 | 2015-04-25 | Suphanburi | Sisaket United | 2 | 1
+  - 2015 | 2015-04-29 | TOT | Sisaket United | 1 | 0
+  - 2015 | 2015-05-03 | Sisaket United | Chiangrai United | 1 | 0
+  - 2015 | 2015-05-09 | Chonburi | Sisaket United | 1 | 1
+  - 2015 | 2015-06-21 | Sisaket United | Navy | 2 | 4
+  - 2015 | 2015-06-27 | Bangkok United | Sisaket United | 2 | 0
+  - 2015 | 2015-07-04 | Sisaket United | Chainat Hornbill | 2 | 1
+  - 2015 | 2015-07-11 | Army United | Sisaket United | 1 | 1
+  - 2015 | 2015-07-15 | Sisaket United | Super Power Samut Prakan | 1 | 1
+  - 2015 | 2015-07-19 | Ratchaburi Mitr Phol | Sisaket United | 5 | 1
+  - 2015 | 2015-07-25 | Sisaket United | Nakhon Ratchasima | 1 | 0
+  - 2015 | 2015-08-02 | Police Tero | Sisaket United | 1 | 1
+  - 2015 | 2015-08-09 | Sisaket United | Buriram United | 0 | 1
+  - 2015 | 2015-08-15 | Saraburi | Sisaket United | 0 | 0
+  - 2015 | 2015-08-19 | Sisaket United | Muangthong United | 1 | 3
+  - 2015 | 2015-09-12 | Sisaket United | Suphanburi | 2 | 5
+  - 2015 | 2015-09-20 | Sisaket United | TOT | 1 | 0
+  - 2015 | 2015-09-26 | Chiangrai United | Sisaket United | 3 | 0
+  - 2015 | 2015-10-17 | Sisaket United | Chonburi | 1 | 1
+  - 2015 | 2015-10-24 | Navy | Sisaket United | 3 | 2
+  - 2015 | 2015-10-28 | Sisaket United | Bangkok United | 1 | 0
+  - 2015 | 2015-11-01 | Chainat Hornbill | Sisaket United | 1 | 2
+  - 2015 | 2015-11-14 | Port | Sisaket United | 3 | 1
+  - 2015 | 2015-11-25 | Sisaket United | Army United | 0 | 0
+  - 2015 | 2015-11-28 | Super Power Samut Prakan | Sisaket United | 0 | 0
+  - 2015 | 2015-12-06 | Sisaket United | Ratchaburi Mitr Phol | 0 | 1
+  - 2015 | 2015-12-09 | Nakhon Ratchasima | Sisaket United | 1 | 0
+  - 2015 | 2015-12-13 | Sisaket United | BG Pathum United | 0 | 0
+  - 2016 | 2016-03-05 | Sisaket United | Sukhothai | 2 | 0
+  - 2016 | 2016-03-09 | BBCU | Sisaket United | 2 | 0
+  - 2016 | 2016-03-13 | Sisaket United | Chainat Hornbill | 2 | 1
+  - 2016 | 2016-03-16 | Suphanburi | Sisaket United | 1 | 0
+  - 2016 | 2016-03-30 | Super Power Samut Prakan | Sisaket United | 1 | 1
+  - 2016 | 2016-04-03 | Sisaket United | Army United | 2 | 0
+  - 2016 | 2016-04-23 | Muangthong United | Sisaket United | 4 | 0
+  - 2016 | 2016-04-27 | Sisaket United | Nakhon Ratchasima | 1 | 0
+  - 2016 | 2016-05-01 | Police Tero | Sisaket United | 2 | 1
+  - 2016 | 2016-05-07 | Sisaket United | Ratchaburi Mitr Phol | 1 | 1
+  - 2016 | 2016-05-11 | BG Pathum United | Sisaket United | 3 | 1
+  - 2016 | 2016-05-14 | Sisaket United | Navy | 1 | 1
+  - 2016 | 2016-05-22 | Bangkok United | Sisaket United | 6 | 1
+  - 2016 | 2016-05-28 | Samut Prakan City | Sisaket United | 0 | 5
+  - 2016 | 2016-06-11 | Sisaket United | Chonburi | 1 | 0
+  - 2016 | 2016-06-18 | Chiangrai United | Sisaket United | 3 | 1
+  - 2016 | 2016-06-22 | Sisaket United | Buriram United | 2 | 2
+  - 2016 | 2016-06-25 | Sukhothai | Sisaket United | 1 | 1
+  - 2016 | 2016-06-29 | Sisaket United | BBCU | 0 | 0
+  - 2016 | 2016-07-03 | Chainat Hornbill | Sisaket United | 1 | 0
+  - 2016 | 2016-07-09 | Sisaket United | Super Power Samut Prakan | 5 | 1
+  - 2016 | 2016-07-16 | Army United | Sisaket United | 1 | 1
+  - 2016 | 2016-07-20 | Sisaket United | Muangthong United | 0 | 1
+  - 2016 | 2016-07-24 | Nakhon Ratchasima | Sisaket United | 1 | 1
+  - 2016 | 2016-07-31 | Sisaket United | Police Tero | 0 | 2
+  - 2016 | 2016-08-07 | Ratchaburi Mitr Phol | Sisaket United | 4 | 0
+  - 2016 | 2016-08-13 | Sisaket United | BG Pathum United | 3 | 3
+  - 2016 | 2016-08-20 | Navy | Sisaket United | 2 | 0
+  - 2016 | 2016-09-11 | Sisaket United | Bangkok United | 2 | 4
+  - 2016 | 2016-09-18 | Sisaket United | Samut Prakan City | 4 | 0
+  - 2016 | 2016-09-25 | Chonburi | Sisaket United | 4 | 2
+  - 2017 | 2017-02-11 | Sisaket United | Ubon UMT United | 0 | 2
+  - 2017 | 2017-02-18 | Chiangrai United | Sisaket United | 3 | 1
+  - 2017 | 2017-02-24 | BG Pathum United | Sisaket United | 6 | 0
+  - 2017 | 2017-03-04 | Sisaket United | Sukhothai | 3 | 1
+  - 2017 | 2017-03-08 | Police Tero | Sisaket United | 1 | 0
+  - 2017 | 2017-03-12 | Sisaket United | Chonburi | 1 | 2
+  - 2017 | 2017-04-03 | Samut Prakan City | Sisaket United | 2 | 1
+  - 2017 | 2017-04-08 | Sisaket United | Nakhon Ratchasima | 3 | 3
+  - 2017 | 2017-04-19 | Muangthong United | Sisaket United | 3 | 0
+  - 2017 | 2017-04-22 | Sisaket United | Super Power Samut Prakan | 1 | 0
+  - 2017 | 2017-04-29 | Buriram United | Sisaket United | 3 | 0
+  - 2017 | 2017-05-03 | Ratchaburi Mitr Phol | Sisaket United | 5 | 2
+  - 2017 | 2017-05-07 | Sisaket United | Suphanburi | 2 | 2
+  - 2017 | 2017-05-13 | Bangkok United | Sisaket United | 5 | 1
+  - 2017 | 2017-05-17 | Sisaket United | Navy | 4 | 2
+  - 2017 | 2017-05-20 | Thai Honda | Sisaket United | 2 | 3
+  - 2017 | 2017-05-27 | Sisaket United | Port | 2 | 2
+  - 2017 | 2017-06-18 | Sisaket United | Chiangrai United | 1 | 2
+  - 2017 | 2017-06-24 | Sisaket United | BG Pathum United | 0 | 0
+  - 2017 | 2017-06-28 | Sukhothai | Sisaket United | 2 | 1
+  - 2017 | 2017-07-02 | Sisaket United | Police Tero | 2 | 1
+  - 2017 | 2017-07-05 | Chonburi | Sisaket United | 1 | 0
+  - 2017 | 2017-07-09 | Sisaket United | Samut Prakan City | 0 | 2
+  - 2017 | 2017-07-30 | Nakhon Ratchasima | Sisaket United | 3 | 0
+  - 2017 | 2017-08-06 | Sisaket United | Muangthong United | 2 | 2
+  - 2017 | 2017-09-10 | Super Power Samut Prakan | Sisaket United | 1 | 3
+  - 2017 | 2017-09-16 | Sisaket United | Buriram United | 1 | 5
+  - 2017 | 2017-09-20 | Sisaket United | Ratchaburi Mitr Phol | 0 | 3
+  - 2017 | 2017-09-23 | Suphanburi | Sisaket United | 4 | 1
+  - 2017 | 2017-10-14 | Sisaket United | Bangkok United | 2 | 7
+  - 2017 | 2017-10-22 | Navy | Sisaket United | 1 | 0
+  - 2017 | 2017-11-08 | Sisaket United | Thai Honda | 2 | 5
+  - 2017 | 2017-11-11 | Port | Sisaket United | 5 | 3
+  - 2017 | 2017-11-18 | Ubon UMT United | Sisaket United | 2 | 1
+  - 2018 | 2018-02-10 | Uthai Thani | Sukhothai | 1 | 2
+  - 2018 | 2018-02-18 | Ratchaburi Mitr Phol | Uthai Thani | 1 | 0
+  - 2018 | 2018-02-23 | Uthai Thani | Muangthong United | 0 | 1
+  - 2018 | 2018-03-03 | Ubon UMT United | Uthai Thani | 1 | 0
+  - 2018 | 2018-03-10 | Samut Prakan City | Uthai Thani | 2 | 0
+  - 2018 | 2018-03-18 | Uthai Thani | Chainat Hornbill | 2 | 2
+  - 2018 | 2018-03-28 | Port | Uthai Thani | 3 | 1
+  - 2018 | 2018-03-31 | Uthai Thani | Prachuap | 1 | 3
+  - 2018 | 2018-04-08 | Nakhon Ratchasima | Uthai Thani | 0 | 1
+  - 2018 | 2018-04-08 | Navy | Muangthong United | 0 | 4
+  - 2018 | 2018-04-11 | Uthai Thani | Chiangrai United | 0 | 2
+  - 2018 | 2018-04-21 | Navy | Uthai Thani | 1 | 1
+  - 2018 | 2018-04-25 | Uthai Thani | Chonburi | 1 | 2
+  - 2018 | 2018-04-28 | Suphanburi | Uthai Thani | 3 | 0
+  - 2018 | 2018-05-05 | Uthai Thani | Police Tero | 1 | 2
+  - 2018 | 2018-05-13 | BG Pathum United | Uthai Thani | 2 | 0
+  - 2018 | 2018-05-19 | Uthai Thani | Bangkok United | 0 | 1
+  - 2018 | 2018-05-26 | Buriram United | Uthai Thani | 5 | 0
+  - 2018 | 2018-06-10 | Uthai Thani | Ratchaburi Mitr Phol | 0 | 1
+  - 2018 | 2018-06-17 | Muangthong United | Uthai Thani | 3 | 1
+  - 2018 | 2018-06-23 | Uthai Thani | Ubon UMT United | 0 | 2
+  - 2018 | 2018-06-30 | Uthai Thani | Samut Prakan City | 2 | 3
+  - 2018 | 2018-07-08 | Chainat Hornbill | Uthai Thani | 2 | 0
+  - 2018 | 2018-07-15 | Uthai Thani | Port | 3 | 2
+  - 2018 | 2018-07-22 | Prachuap | Uthai Thani | 1 | 1
+  - 2018 | 2018-07-29 | Uthai Thani | Nakhon Ratchasima | 1 | 0
+  - 2018 | 2018-08-08 | Chiangrai United | Uthai Thani | 1 | 1
+  - 2018 | 2018-09-05 | Uthai Thani | Navy | 1 | 5
+  - 2018 | 2018-09-08 | Chonburi | Uthai Thani | 2 | 1
+  - 2018 | 2018-09-12 | Uthai Thani | Suphanburi | 1 | 3
+  - 2018 | 2018-09-15 | Police Tero | Uthai Thani | 2 | 3
+  - 2018 | 2018-09-23 | Uthai Thani | BG Pathum United | 2 | 5
+  - 2018 | 2018-09-29 | Bangkok United | Uthai Thani | 6 | 2
+  - 2018 | 2018-10-03 | Uthai Thani | Buriram United | 2 | 4
+  - 2018 | 2018-10-07 | Sukhothai | Uthai Thani | 3 | 2
+  - 2019 | 2019-04-03 | Chiangrai United | Buriram United | 0 | 0
+  - 2019 | 2019-04-03 | Muangthong United | Chainat Hornbill | 0 | 3
+  - 2020/21 | 2020-07-05 | Nakhon Ratchasima | Ratchaburi Mitr Phol | 1 | 0
+  + 1996/97 | 1996-08-17 | Air Force United | Krung Thai Bank | 2 | 1
+  + 1996/97 | 1996-08-18 | RBAC | Port | 1 | 0
+  + 1996/97 | 1996-08-18 | TOT | BBCU | 0 | 1
+  + 1996/97 | 1996-09-18 | Air Force United | Thai Farmers Bank | 1 | 0
+  + 1996/97 | 1996-09-18 | RBAC | BBCU | 3 | 0
+  + 1996/97 | 1996-10-06 | Air Force United | Port | 4 | 3
+  + 1996/97 | 1996-10-06 | RBAC | Police Tero | 1 | 0
+  + 1996/97 | 1997-01-08 | BBCU | Krung Thai Bank | 2 | 0
+  + 1996/97 | 1997-01-09 | BBCU | Air Force United | 3 | 0
+  + 1996/97 | 1997-01-30 | RBAC | Rajvithi | 4 | 1
+  + 1996/97 | 1997-02-23 | RBAC | Thai Farmers Bank | 2 | 0
+  + 1996/97 | 1997-03-16 | Bangkok Bank | RBAC | 2 | 0
+  + 1999 | 1999-04-24 | Air Force United | Bangkok Bank | 0 | 0
+  + 1999 | 1999-04-24 | BBCU | Police Tero | 1 | 0
+  + 1999 | 1999-04-24 | RBAC | Port | 0 | 3
+  + 1999 | 1999-05-01 | Air Force United | Army United | 2 | 0
+  + 1999 | 1999-05-03 | Air Force United | Thai Farmers Bank | 0 | 1
+  + 1999 | 1999-05-08 | Army United | BBCU | 1 | 1
+  + 1999 | 1999-05-08 | Krung Thai Bank | Air Force United | 3 | 3
+  + 1999 | 1999-05-08 | RBAC | Bangkok Bank | 2 | 1
+  + 1999 | 1999-05-11 | Air Force United | BBCU | 5 | 2
+  + 1999 | 1999-05-11 | Super Power Samut Prakan | RBAC | 2 | 2
+  + 1999 | 1999-05-15 | Super Power Samut Prakan | Air Force United | 2 | 2
+  + 1999 | 1999-05-15 | TOT | RBAC | 0 | 0
+  + 1999 | 1999-05-18 | Air Force United | Port | 0 | 1
+  + 1999 | 1999-05-18 | BBCU | Super Power Samut Prakan | 1 | 0
+  + 1999 | 1999-05-18 | RBAC | Army United | 3 | 0
+  + 1999 | 1999-05-25 | BBCU | RBAC | 1 | 0
+  + 1999 | 1999-05-25 | Police Tero | Air Force United | 0 | 1
+  + 1999 | 1999-05-29 | Air Force United | RBAC | 3 | 2
+  + 1999 | 1999-05-29 | Thai Farmers Bank | BBCU | 2 | 3
+  + 1999 | 1999-06-01 | TOT | BBCU | 0 | 1
+  + 1999 | 1999-06-01 | Thai Farmers Bank | RBAC | 2 | 2
+  + 1999 | 1999-06-05 | Air Force United | Bangkok Bank of Commerce | 1 | 0
+  + 1999 | 1999-06-05 | Krung Thai Bank | RBAC | 2 | 0
+  + 1999 | 1999-06-05 | Port | BBCU | 1 | 0
+  + 1999 | 1999-06-08 | Bangkok Bank | BBCU | 2 | 0
+  + 1999 | 1999-06-08 | Bangkok Bank of Commerce | RBAC | 1 | 1
+  + 2000 | 2000-05-28 | Air Force United | Police Tero | 2 | 5
+  + 2000 | 2000-05-30 | Krung Thai Bank | RBAC | 2 | 0
+  + 2000 | 2000-05-30 | Navy | BBCU | 0 | 0
+  + 2000 | 2000-06-06 | Air Force United | BBCU | 2 | 1
+  + 2000 | 2000-06-06 | RBAC | TOT | 3 | 1
+  + 2000 | 2000-06-13 | Air Force United | Thai Farmers Bank | 2 | 1
+  + 2000 | 2000-06-13 | BBCU | Super Power Samut Prakan | 1 | 1
+  + 2000 | 2000-06-13 | RBAC | Port | 2 | 0
+  + 2000 | 2000-06-17 | Air Force United | Port | 0 | 0
+  + 2000 | 2000-06-17 | Bangkok Bank | BBCU | 1 | 0
+  + 2000 | 2000-06-17 | RBAC | Police Tero | 0 | 1
+  + 2000 | 2000-06-20 | Air Force United | RBAC | 1 | 1
+  + 2000 | 2000-06-20 | Police United | BBCU | 1 | 0
+  + 2000 | 2000-06-24 | BBCU | Police Tero | 0 | 1
+  + 2000 | 2000-06-24 | Krung Thai Bank | Air Force United | 1 | 3
+  + 2000 | 2000-06-24 | RBAC | Bangkok Bank | 1 | 1
+  + 2000 | 2000-06-27 | Air Force United | Navy | 0 | 1
+  + 2000 | 2000-06-27 | Port | BBCU | 0 | 0
+  + 2000 | 2000-06-27 | RBAC | Thai Farmers Bank | 3 | 5
+  + 2000 | 2000-07-01 | Air Force United | Police United | 5 | 1
+  + 2000 | 2000-07-01 | Krung Thai Bank | BBCU | 0 | 2
+  + 2000 | 2000-07-01 | RBAC | Super Power Samut Prakan | 1 | 0
+  + 2000 | 2000-07-04 | Air Force United | Bangkok Bank | 2 | 0
+  + 2000 | 2000-07-04 | BBCU | Thai Farmers Bank | 1 | 1
+  + 2000 | 2000-07-04 | RBAC | Navy | 2 | 1
+  + 2000 | 2000-07-08 | Super Power Samut Prakan | Air Force United | 0 | 1
+  + 2000 | 2000-07-08 | TOT | BBCU | 2 | 1
+  + 2000 | 2000-07-09 | RBAC | Police United | 0 | 3
+  + 2000 | 2000-07-11 | BBCU | RBAC | 0 | 5
+  + 2000 | 2000-07-11 | TOT | Air Force United | 0 | 3
+  + 2000 | 2000-07-22 | Air Force United | Super Power Samut Prakan | 2 | 0
+  + 2000 | 2000-07-22 | BBCU | TOT | 2 | 0
+  + 2000 | 2000-07-22 | Police United | RBAC | 2 | 2
+  + 2000 | 2000-07-25 | Bangkok Bank | Air Force United | 0 | 2
+  + 2000 | 2000-07-25 | Navy | RBAC | 0 | 1
+  + 2000 | 2000-07-25 | Thai Farmers Bank | BBCU | 2 | 0
+  + 2000 | 2000-07-28 | BBCU | Krung Thai Bank | 4 | 1
+  + 2000 | 2000-07-28 | Police United | Air Force United | 0 | 1
+  + 2000 | 2000-07-28 | Super Power Samut Prakan | RBAC | 2 | 2
+  + 2000 | 2000-08-01 | BBCU | Port | 2 | 3
+  + 2000 | 2000-08-01 | Navy | Air Force United | 1 | 2
+  + 2000 | 2000-08-01 | Thai Farmers Bank | RBAC | 2 | 0
+  + 2000 | 2000-08-05 | Air Force United | Krung Thai Bank | 3 | 0
+  + 2000 | 2000-08-05 | Bangkok Bank | RBAC | 0 | 0
+  + 2000 | 2000-08-05 | Police Tero | BBCU | 5 | 0
+  + 2000 | 2000-08-08 | BBCU | Police United | 1 | 0
+  + 2000 | 2000-08-08 | RBAC | Air Force United | 1 | 1
+  + 2000 | 2000-08-12 | BBCU | Bangkok Bank | 1 | 1
+  + 2000 | 2000-08-12 | Police Tero | RBAC | 0 | 0
+  + 2000 | 2000-08-12 | Port | Air Force United | 0 | 0
+  + 2000 | 2000-08-15 | Port | RBAC | 0 | 3
+  + 2000 | 2000-08-15 | Super Power Samut Prakan | BBCU | 1 | 1
+  + 2000 | 2000-08-15 | Thai Farmers Bank | Air Force United | 2 | 1
+  + 2000 | 2000-08-19 | Air Force United | TOT | 0 | 2
+  + 2000 | 2000-08-19 | RBAC | BBCU | 3 | 1
+  + 2000 | 2000-08-22 | BBCU | Air Force United | 0 | 0
+  + 2000 | 2000-08-22 | TOT | RBAC | 3 | 6
+  + 2000 | 2000-08-26 | BBCU | Navy | 2 | 2
+  + 2000 | 2000-08-26 | Police Tero | Air Force United | 2 | 1
+  + 2000 | 2000-08-26 | RBAC | Krung Thai Bank | 3 | 3
+  + 2001/02 | 2001-06-23 | Air Force United | RBAC | 3 | 0
+  + 2001/02 | 2001-06-24 | BBCU | Police United | 0 | 0
+  + 2001/02 | 2001-06-29 | Navy | BBCU | 3 | 1
+  + 2001/02 | 2001-06-30 | Super Power Samut Prakan | Air Force United | 0 | 0
+  + 2001/02 | 2001-07-02 | BBCU | Thailand Tobacco Monopoly | 1 | 1
+  + 2001/02 | 2001-07-05 | RBAC | Police Tero | 0 | 2
+  + 2001/02 | 2001-07-05 | Super Power Samut Prakan | BBCU | 1 | 1
+  + 2001/02 | 2001-07-07 | Port | Air Force United | 2 | 2
+  + 2001/02 | 2001-07-08 | BBCU | RBAC | 0 | 0
+  + 2001/02 | 2001-07-12 | Air Force United | BBCU | 5 | 1
+  + 2001/02 | 2001-07-13 | TOT | RBAC | 0 | 1
+  + 2001/02 | 2001-07-15 | BBCU | Krung Thai Bank | 1 | 2
+  + 2001/02 | 2001-07-15 | Police Tero | Air Force United | 4 | 0
+  + 2001/02 | 2001-07-16 | RBAC | Port | 0 | 0
+  + 2001/02 | 2001-07-20 | TOT | BBCU | 0 | 4
+  + 2001/02 | 2001-07-21 | Bangkok Bank | Air Force United | 0 | 0
+  + 2001/02 | 2001-07-22 | RBAC | Thailand Tobacco Monopoly | 2 | 3
+  + 2001/02 | 2001-07-23 | BBCU | Port | 1 | 0
+  + 2001/02 | 2001-07-26 | Bangkok Bank | BBCU | 2 | 2
+  + 2001/02 | 2001-07-27 | Navy | RBAC | 0 | 2
+  + 2001/02 | 2001-07-28 | Air Force United | Krung Thai Bank | 1 | 1
+  + 2001/02 | 2001-07-28 | Police Tero | BBCU | 2 | 1
+  + 2001/02 | 2001-08-02 | TOT | Air Force United | 0 | 2
+  + 2001/02 | 2001-08-03 | RBAC | Police United | 1 | 1
+  + 2001/02 | 2001-08-05 | Air Force United | Navy | 2 | 0
+  + 2001/02 | 2001-08-06 | RBAC | Bangkok Bank | 0 | 1
+  + 2001/02 | 2001-08-10 | Air Force United | Thailand Tobacco Monopoly | 2 | 1
+  + 2001/02 | 2001-08-11 | Super Power Samut Prakan | RBAC | 1 | 1
+  + 2001/02 | 2001-08-16 | Krung Thai Bank | RBAC | 2 | 0
+  + 2001/02 | 2001-08-18 | Police United | Air Force United | 1 | 2
+  + 2001/02 | 2001-10-26 | Port | BBCU | 1 | 1
+  + 2001/02 | 2001-11-10 | BBCU | Bangkok Bank | 0 | 0
+  + 2001/02 | 2001-11-10 | Port | RBAC | 1 | 1
+  + 2001/02 | 2001-11-11 | Navy | Air Force United | 1 | 1
+  + 2001/02 | 2001-11-16 | Air Force United | Super Power Samut Prakan | 0 | 2
+  + 2001/02 | 2001-11-24 | RBAC | Air Force United | 1 | 0
+  + 2001/02 | 2001-11-25 | Police United | BBCU | 0 | 3
+  + 2001/02 | 2001-11-29 | Police United | RBAC | 2 | 0
+  + 2001/02 | 2001-11-29 | Thailand Tobacco Monopoly | BBCU | 0 | 1
+  + 2001/02 | 2001-12-07 | Air Force United | Police United | 0 | 2
+  + 2001/02 | 2001-12-07 | Krung Thai Bank | BBCU | 1 | 1
+  + 2001/02 | 2001-12-08 | RBAC | Navy | 0 | 0
+  + 2001/02 | 2001-12-12 | Air Force United | Police Tero | 1 | 0
+  + 2001/02 | 2001-12-12 | RBAC | TOT | 0 | 0
+  + 2001/02 | 2001-12-15 | Air Force United | TOT | 0 | 0
+  + 2001/02 | 2001-12-15 | RBAC | BBCU | 0 | 1
+  + 2001/02 | 2001-12-22 | BBCU | Police Tero | 0 | 0
+  + 2001/02 | 2001-12-23 | Bangkok Bank | RBAC | 1 | 0
+  + 2001/02 | 2001-12-23 | Krung Thai Bank | Air Force United | 0 | 1
+  + 2001/02 | 2001-12-27 | Air Force United | Bangkok Bank | 0 | 1
+  + 2001/02 | 2001-12-27 | RBAC | Super Power Samut Prakan | 0 | 1
+  + 2001/02 | 2001-12-28 | BBCU | TOT | 2 | 2
+  + 2001/02 | 2002-01-04 | RBAC | Krung Thai Bank | 0 | 0
+  + 2001/02 | 2002-01-05 | BBCU | Air Force United | 0 | 0
+  + 2001/02 | 2002-01-13 | BBCU | Navy | 0 | 0
+  + 2001/02 | 2002-01-13 | Police Tero | RBAC | 4 | 0
+  + 2001/02 | 2002-01-13 | Thailand Tobacco Monopoly | Air Force United | 3 | 0
+  + 2001/02 | 2002-01-20 | Air Force United | Port | 1 | 1
+  + 2001/02 | 2002-01-20 | BBCU | Super Power Samut Prakan | 3 | 1
+  + 2001/02 | 2002-01-20 | Thailand Tobacco Monopoly | RBAC | 1 | 1
+  + 2002/03 | 2002-10-26 | BBCU | Thailand Tobacco Monopoly | 3 | 3
+  + 2002/03 | 2002-10-27 | Air Force United | Krung Thai Bank | 1 | 4
+  + 2002/03 | 2002-11-02 | BBCU | Port | 1 | 2
+  + 2002/03 | 2002-11-03 | Air Force United | Bangkok Christian College | 6 | 2
+  + 2002/03 | 2002-11-10 | Bangkok Bank | Air Force United | 2 | 2
+  + 2002/03 | 2002-11-12 | BBCU | Bangkok Christian College | 0 | 0
+  + 2002/03 | 2002-11-12 | Krung Thai Bank | Port | 1 | 1
+  + 2002/03 | 2002-11-17 | Air Force United | BBCU | 3 | 1
+  + 2002/03 | 2002-11-23 | Super Power Samut Prakan | Air Force United | 0 | 2
+  + 2002/03 | 2002-11-24 | Bangkok Bank | BBCU | 2 | 2
+  + 2002/03 | 2002-11-29 | Bangkok Christian College | Super Power Samut Prakan | 1 | 1
+  + 2002/03 | 2002-11-30 | Air Force United | Port | 3 | 0
+  + 2002/03 | 2002-11-30 | BBCU | TOT | 1 | 0
+  + 2002/03 | 2003-01-04 | BBCU | Police Tero | 1 | 0
+  + 2002/03 | 2003-01-05 | Air Force United | TOT | 1 | 0
+  + 2002/03 | 2003-01-11 | Krung Thai Bank | BBCU | 3 | 0
+  + 2002/03 | 2003-01-12 | Thailand Tobacco Monopoly | Air Force United | 1 | 0
+  + 2002/03 | 2003-01-18 | Air Force United | Police Tero | 0 | 4
+  + 2002/03 | 2003-01-18 | BBCU | Super Power Samut Prakan | 0 | 2
+  + 2002/03 | 2003-01-19 | Bangkok Christian College | Krung Thai Bank | 0 | 1
+  + 2002/03 | 2003-03-08 | Bangkok Christian College | BBCU | 2 | 5
+  + 2002/03 | 2003-03-09 | Air Force United | Bangkok Bank | 1 | 3
+  + 2002/03 | 2003-03-15 | Air Force United | Thailand Tobacco Monopoly | 0 | 4
+  + 2002/03 | 2003-03-16 | BBCU | Krung Thai Bank | 0 | 0
+  + 2002/03 | 2003-03-16 | Bangkok Christian College | Bangkok Bank | 0 | 1
+  + 2002/03 | 2003-03-22 | Port | Air Force United | 1 | 3
+  + 2002/03 | 2003-03-23 | TOT | BBCU | 2 | 2
+  + 2002/03 | 2003-03-30 | Police Tero | BBCU | 1 | 1
+  + 2002/03 | 2003-04-01 | TOT | Air Force United | 2 | 3
+  + 2002/03 | 2003-04-08 | BBCU | Air Force United | 1 | 0
+  + 2002/03 | 2003-04-20 | Super Power Samut Prakan | BBCU | 1 | 1
+  + 2002/03 | 2003-04-26 | Bangkok Christian College | Air Force United | 1 | 0
+  + 2002/03 | 2003-04-27 | Port | BBCU | 1 | 1
+  + 2002/03 | 2003-05-03 | Police Tero | Air Force United | 2 | 1
+  + 2002/03 | 2003-05-10 | Krung Thai Bank | Air Force United | 1 | 0
+  + 2002/03 | 2003-05-13 | Thailand Tobacco Monopoly | BBCU | 0 | 0
+  + 2002/03 | 2003-05-17 | Air Force United | Super Power Samut Prakan | 0 | 0
+  + 2002/03 | 2003-05-17 | BBCU | Bangkok Bank | 1 | 1
+  + 2002/03 | 2003-05-17 | Thailand Tobacco Monopoly | Bangkok Christian College | 2 | 0
+  + 2003/04 | 2003-12-28 | Air Force United | Navy | 1 | 1
+  + 2003/04 | 2003-12-28 | BBCU | Port | 0 | 1
+  + 2003/04 | 2004-01-03 | Bangkok United | BBCU | 2 | 1
+  + 2003/04 | 2004-01-04 | Port | Air Force United | 4 | 1
+  + 2003/04 | 2004-01-11 | Air Force United | BBCU | 1 | 0
+  + 2003/04 | 2004-01-18 | Bangkok Bank | Air Force United | 1 | 2
+  + 2003/04 | 2004-01-20 | BBCU | Navy | 1 | 2
+  + 2003/04 | 2004-01-31 | Bangkok Bank | BBCU | 1 | 1
+  + 2003/04 | 2004-02-01 | Super Power Samut Prakan | Air Force United | 5 | 1
+  + 2003/04 | 2004-02-27 | Bangkok United | Air Force United | 3 | 0
+  + 2003/04 | 2004-02-29 | BBCU | Police Tero | 3 | 4
+  + 2003/04 | 2004-03-06 | Krung Thai Bank | BBCU | 6 | 1
+  + 2003/04 | 2004-03-07 | Thailand Tobacco Monopoly | Air Force United | 0 | 0
+  + 2003/04 | 2004-03-12 | Air Force United | Police Tero | 0 | 0
+  + 2003/04 | 2004-03-14 | BBCU | Super Power Samut Prakan | 1 | 2
+  + 2003/04 | 2004-04-04 | BBCU | Thailand Tobacco Monopoly | 1 | 3
+  + 2003/04 | 2004-04-11 | Air Force United | Krung Thai Bank | 0 | 1
+  + 2003/04 | 2004-04-23 | Air Force United | Bangkok United | 1 | 3
+  + 2003/04 | 2004-04-25 | Police Tero | BBCU | 3 | 0
+  + 2003/04 | 2004-05-01 | Port | BBCU | 1 | 3
+  + 2003/04 | 2004-05-02 | Navy | Air Force United | 2 | 0
+  + 2003/04 | 2004-05-07 | Thailand Tobacco Monopoly | BBCU | 1 | 3
+  + 2003/04 | 2004-05-09 | Krung Thai Bank | Air Force United | 4 | 1
+  + 2003/04 | 2004-05-16 | BBCU | Air Force United | 0 | 1
+  + 2003/04 | 2004-05-21 | Air Force United | Bangkok Bank | 0 | 5
+  + 2003/04 | 2004-05-23 | Navy | BBCU | 1 | 0
+  + 2003/04 | 2004-06-12 | Air Force United | Thailand Tobacco Monopoly | 1 | 1
+  + 2003/04 | 2004-06-13 | BBCU | Krung Thai Bank | 2 | 2
+  + 2003/04 | 2004-06-19 | Police Tero | Air Force United | 4 | 2
+  + 2003/04 | 2004-06-19 | Super Power Samut Prakan | BBCU | 5 | 0
+  + 2003/04 | 2004-06-27 | Air Force United | Port | 1 | 0
+  + 2003/04 | 2004-06-27 | BBCU | Bangkok United | 1 | 2
+  + 2003/04 | 2004-07-03 | Air Force United | Super Power Samut Prakan | 1 | 4
+  + 2003/04 | 2004-07-03 | BBCU | Bangkok Bank | 0 | 3
+  + 2004/05 | 2004-12-03 | Port | Buriram United | 1 | 1
+  + 2006 | 2006-06-03 | Thailand Tobacco Monopoly | Super Power Samut Prakan | 0 | 0
+  + 2006 | 2006-06-17 | Krung Thai Bank | Thailand Tobacco Monopoly | 2 | 2
+  + 2010 | 2010-03-20 | Sisaket | Muangthong United | 1 | 2
+  + 2010 | 2010-03-28 | Army United | Sisaket | 2 | 2
+  + 2010 | 2010-04-03 | Sisaket | TOT | 1 | 1
+  + 2010 | 2010-04-10 | Navy | Sisaket | 4 | 3
+  + 2010 | 2010-04-18 | Chonburi | Sisaket | 3 | 1
+  + 2010 | 2010-04-25 | Sisaket | Police United | 2 | 4
+  + 2010 | 2010-05-02 | Port | Sisaket | 2 | 0
+  + 2010 | 2010-05-09 | Sisaket | Samut Songkhram | 1 | 1
+  + 2010 | 2010-05-16 | BG Pathum United | Sisaket | 3 | 1
+  + 2010 | 2010-06-06 | Sisaket | Super Power Samut Prakan | 0 | 0
+  + 2010 | 2010-06-13 | Buriram United | Sisaket | 1 | 0
+  + 2010 | 2010-06-20 | Sisaket | Police Tero | 1 | 0
+  + 2010 | 2010-06-27 | Thailand Tobacco Monopoly | Sisaket | 0 | 0
+  + 2010 | 2010-07-03 | Sisaket | Samut Prakan City | 1 | 1
+  + 2010 | 2010-07-14 | Bangkok United | Sisaket | 0 | 1
+  + 2010 | 2010-07-18 | Muangthong United | Sisaket | 6 | 0
+  + 2010 | 2010-07-24 | Sisaket | Army United | 0 | 1
+  + 2010 | 2010-07-28 | TOT | Sisaket | 3 | 2
+  + 2010 | 2010-08-07 | Sisaket | Navy | 4 | 1
+  + 2010 | 2010-08-14 | Sisaket | Chonburi | 0 | 1
+  + 2010 | 2010-08-18 | Police United | Sisaket | 0 | 1
+  + 2010 | 2010-08-22 | Sisaket | Port | 1 | 1
+  + 2010 | 2010-09-11 | Sisaket | BG Pathum United | 1 | 2
+  + 2010 | 2010-09-19 | Sisaket | Bangkok United | 1 | 1
+  + 2010 | 2010-09-25 | Super Power Samut Prakan | Sisaket | 6 | 3
+  + 2010 | 2010-10-02 | Police Tero | Sisaket | 2 | 3
+  + 2010 | 2010-10-10 | Samut Songkhram | Sisaket | 1 | 0
+  + 2010 | 2010-10-17 | Sisaket | Thailand Tobacco Monopoly | 4 | 0
+  + 2010 | 2010-10-20 | Sisaket | Buriram United | 0 | 3
+  + 2010 | 2010-10-24 | Samut Prakan City | Sisaket | 2 | 1
+  + 2011 | 2011-02-19 | Sisaket | Navy | 2 | 0
+  + 2011 | 2011-02-26 | Samut Songkhram | Sisaket | 2 | 1
+  + 2011 | 2011-03-13 | Sisaket | Sriracha | 1 | 1
+  + 2011 | 2011-03-19 | Army United | Sisaket | 1 | 1
+  + 2011 | 2011-03-27 | Chiangrai United | Sisaket | 1 | 0
+  + 2011 | 2011-04-02 | Sisaket | Police Tero | 0 | 3
+  + 2011 | 2011-04-06 | Police United | Sisaket | 2 | 2
+  + 2011 | 2011-04-10 | Sisaket | Khon Kaen | 2 | 0
+  + 2011 | 2011-04-17 | Chonburi | Sisaket | 5 | 0
+  + 2011 | 2011-04-24 | Sisaket | Samut Prakan City | 2 | 0
+  + 2011 | 2011-05-07 | Sisaket | BG Pathum United | 2 | 0
+  + 2011 | 2011-05-14 | Port | Sisaket | 0 | 0
+  + 2011 | 2011-05-21 | Sisaket | Super Power Samut Prakan | 2 | 2
+  + 2011 | 2011-05-28 | Sisaket | TOT | 2 | 0
+  + 2011 | 2011-06-04 | Army United | Samut Prakan City | 3 | 3
+  + 2011 | 2011-06-04 | Sisaket | Buriram United | 1 | 0
+  + 2011 | 2011-06-12 | Thailand Tobacco Monopoly | Sisaket | 2 | 2
+  + 2011 | 2011-06-26 | Muangthong United | Sisaket | 1 | 0
+  + 2011 | 2011-07-30 | Sisaket | Samut Songkhram | 2 | 0
+  + 2011 | 2011-08-06 | Sriracha | Sisaket | 1 | 1
+  + 2011 | 2011-08-13 | Sisaket | Army United | 2 | 1
+  + 2011 | 2011-08-21 | Sisaket | Chiangrai United | 0 | 0
+  + 2011 | 2011-09-10 | Police Tero | Sisaket | 0 | 1
+  + 2011 | 2011-09-18 | Sisaket | Police United | 1 | 1
+  + 2011 | 2011-09-24 | Khon Kaen | Sisaket | 1 | 1
+  + 2011 | 2011-10-08 | Navy | Sisaket | 2 | 0
+  + 2011 | 2011-10-22 | Samut Prakan City | Sisaket | 1 | 0
+  + 2011 | 2011-11-26 | Sisaket | Port | 0 | 1
+  + 2011 | 2011-12-03 | Police United | Muangthong United | 0 | 2
+  + 2011 | 2011-12-04 | Super Power Samut Prakan | Sisaket | 2 | 1
+  + 2011 | 2011-12-10 | TOT | Sisaket | 0 | 0
+  + 2011 | 2011-12-17 | TOT | Thailand Tobacco Monopoly | 2 | 3
+  + 2011 | 2011-12-18 | Sisaket | Muangthong United | 1 | 2
+  + 2011 | 2011-12-21 | Sisaket | Chonburi | 1 | 1
+  + 2011 | 2011-12-24 | Samut Prakan City | Army United | 1 | 0
+  + 2011 | 2011-12-25 | Buriram United | Sisaket | 2 | 1
+  + 2011 | 2011-12-31 | Buriram United | Muangthong United | 1 | 0
+  + 2011 | 2012-01-04 | TOT | Samut Songkhram | 1 | 0
+  + 2011 | 2012-01-07 | BG Pathum United | Sisaket | 2 | 0
+  + 2011 | 2012-01-14 | Sisaket | Thailand Tobacco Monopoly | 1 | 2
+  + 2012 | 2012-03-18 | BBCU | Sisaket | 1 | 0
+  + 2012 | 2012-03-24 | Sisaket | Super Power Samut Prakan | 2 | 1
+  + 2012 | 2012-03-28 | Army United | Sisaket | 1 | 0
+  + 2012 | 2012-04-01 | Sisaket | Songkhla United | 1 | 2
+  + 2012 | 2012-04-07 | Chonburi | Sisaket | 5 | 1
+  + 2012 | 2012-04-21 | Sisaket | Muangthong United | 1 | 1
+  + 2012 | 2012-04-29 | Samut Prakan City | Sisaket | 2 | 2
+  + 2012 | 2012-05-06 | Sisaket | Police United | 1 | 1
+  + 2012 | 2012-05-12 | Chiangrai United | Sisaket | 2 | 1
+  + 2012 | 2012-05-20 | Sisaket | Thailand Tobacco Monopoly | 2 | 1
+  + 2012 | 2012-05-26 | Samut Songkhram | Sisaket | 0 | 0
+  + 2012 | 2012-05-30 | Sisaket | Police Tero | 4 | 0
+  + 2012 | 2012-06-02 | Port | Sisaket | 0 | 1
+  + 2012 | 2012-06-13 | Sisaket | BG Pathum United | 1 | 0
+  + 2012 | 2012-07-07 | Chainat Hornbill | Sisaket | 1 | 1
+  + 2012 | 2012-07-15 | Sisaket | TOT | 1 | 1
+  + 2012 | 2012-07-22 | Sisaket | Buriram United | 1 | 1
+  + 2012 | 2012-07-25 | Buriram United | Sisaket | 2 | 2
+  + 2012 | 2012-07-29 | TOT | Sisaket | 3 | 1
+  + 2012 | 2012-08-04 | Sisaket | Chainat Hornbill | 3 | 3
+  + 2012 | 2012-08-08 | BG Pathum United | Sisaket | 0 | 0
+  + 2012 | 2012-08-11 | Sisaket | Port | 2 | 1
+  + 2012 | 2012-08-19 | Police Tero | Sisaket | 0 | 1
+  + 2012 | 2012-08-25 | Sisaket | Samut Songkhram | 2 | 1
+  + 2012 | 2012-09-02 | Sisaket | Army United | 1 | 1
+  + 2012 | 2012-09-09 | Thailand Tobacco Monopoly | Sisaket | 0 | 0
+  + 2012 | 2012-09-16 | Sisaket | Chiangrai United | 3 | 3
+  + 2012 | 2012-09-23 | Police United | Sisaket | 0 | 1
+  + 2012 | 2012-09-30 | Sisaket | Samut Prakan City | 0 | 1
+  + 2012 | 2012-10-06 | Muangthong United | Sisaket | 3 | 0
+  + 2012 | 2012-10-10 | Sisaket | Chonburi | 2 | 1
+  + 2012 | 2012-10-14 | Songkhla United | Sisaket | 1 | 1
+  + 2012 | 2012-10-21 | Super Power Samut Prakan | Sisaket | 2 | 1
+  + 2012 | 2012-10-28 | Sisaket | BBCU | 1 | 0
+  + 2014 | 2014-02-23 | Air Force United | TOT | 0 | 0
+  + 2014 | 2014-02-23 | Sisaket | Super Power Samut Prakan | 0 | 1
+  + 2014 | 2014-03-08 | Bangkok United | Sisaket | 1 | 2
+  + 2014 | 2014-03-09 | Police United | Air Force United | 5 | 1
+  + 2014 | 2014-03-15 | Chainat Hornbill | Sisaket | 1 | 1
+  + 2014 | 2014-03-15 | Police Tero | Buriram United | 3 | 2
+  + 2014 | 2014-03-16 | Air Force United | Songkhla United | 1 | 1
+  + 2014 | 2014-03-22 | TOT | Sisaket | 3 | 1
+  + 2014 | 2014-03-23 | Ratchaburi Mitr Phol | Air Force United | 2 | 0
+  + 2014 | 2014-03-26 | Air Force United | Police Tero | 0 | 0
+  + 2014 | 2014-03-26 | Sisaket | Police United | 1 | 0
+  + 2014 | 2014-03-30 | BG Pathum United | Air Force United | 2 | 0
+  + 2014 | 2014-03-30 | Songkhla United | Sisaket | 2 | 1
+  + 2014 | 2014-04-05 | Air Force United | PTT Rayong | 2 | 2
+  + 2014 | 2014-04-06 | Sisaket | Ratchaburi Mitr Phol | 0 | 0
+  + 2014 | 2014-04-09 | Chiangrai United | Air Force United | 2 | 0
+  + 2014 | 2014-04-09 | Police Tero | Sisaket | 2 | 1
+  + 2014 | 2014-04-19 | Air Force United | Samut Songkhram | 0 | 1
+  + 2014 | 2014-04-20 | Sisaket | BG Pathum United | 3 | 4
+  + 2014 | 2014-04-26 | Suphanburi | Air Force United | 1 | 0
+  + 2014 | 2014-04-27 | PTT Rayong | Sisaket | 2 | 4
+  + 2014 | 2014-05-04 | Air Force United | Buriram United | 0 | 2
+  + 2014 | 2014-05-04 | Sisaket | Chiangrai United | 0 | 1
+  + 2014 | 2014-05-11 | Chonburi | Air Force United | 2 | 0
+  + 2014 | 2014-05-11 | Sisaket | Samut Songkhram | 2 | 1
+  + 2014 | 2014-05-17 | Port | Air Force United | 1 | 2
+  + 2014 | 2014-05-17 | Sisaket | Suphanburi | 1 | 5
+  + 2014 | 2014-05-28 | Army United | Air Force United | 2 | 0
+  + 2014 | 2014-05-28 | Sisaket | Chonburi | 0 | 0
+  + 2014 | 2014-05-31 | Air Force United | Sisaket | 2 | 0
+  + 2014 | 2014-05-31 | TOT | Samut Songkhram | 1 | 2
+  + 2014 | 2014-06-04 | Buriram United | Sisaket | 2 | 0
+  + 2014 | 2014-06-04 | Muangthong United | Air Force United | 3 | 1
+  + 2014 | 2014-06-08 | Air Force United | Super Power Samut Prakan | 0 | 0
+  + 2014 | 2014-06-08 | Sisaket | Muangthong United | 1 | 1
+  + 2014 | 2014-06-15 | Air Force United | Bangkok United | 4 | 3
+  + 2014 | 2014-06-15 | Army United | Sisaket | 2 | 2
+  + 2014 | 2014-06-21 | Chainat Hornbill | Air Force United | 1 | 3
+  + 2014 | 2014-06-21 | Sisaket | Port | 0 | 1
+  + 2014 | 2014-06-25 | Super Power Samut Prakan | Sisaket | 0 | 1
+  + 2014 | 2014-06-25 | TOT | Air Force United | 2 | 1
+  + 2014 | 2014-06-28 | Air Force United | Police United | 1 | 1
+  + 2014 | 2014-06-29 | Sisaket | Bangkok United | 1 | 3
+  + 2014 | 2014-07-06 | Sisaket | Chainat Hornbill | 2 | 0
+  + 2014 | 2014-07-06 | Songkhla United | Air Force United | 1 | 1
+  + 2014 | 2014-07-13 | Air Force United | Ratchaburi Mitr Phol | 1 | 2
+  + 2014 | 2014-07-13 | Sisaket | TOT | 1 | 0
+  + 2014 | 2014-07-19 | Police United | Sisaket | 2 | 2
+  + 2014 | 2014-07-20 | Police Tero | Air Force United | 0 | 0
+  + 2014 | 2014-07-23 | Air Force United | BG Pathum United | 2 | 3
+  + 2014 | 2014-07-23 | Sisaket | Songkhla United | 3 | 2
+  + 2014 | 2014-07-26 | PTT Rayong | Air Force United | 1 | 1
+  + 2014 | 2014-07-26 | Ratchaburi Mitr Phol | Sisaket | 0 | 0
+  + 2014 | 2014-08-02 | Air Force United | Chiangrai United | 1 | 0
+  + 2014 | 2014-08-03 | Sisaket | Police Tero | 3 | 2
+  + 2014 | 2014-08-09 | BG Pathum United | Sisaket | 2 | 1
+  + 2014 | 2014-08-10 | Samut Songkhram | Air Force United | 4 | 0
+  + 2014 | 2014-08-13 | Air Force United | Suphanburi | 2 | 0
+  + 2014 | 2014-08-13 | Sisaket | PTT Rayong | 0 | 0
+  + 2014 | 2014-08-16 | Buriram United | Air Force United | 2 | 0
+  + 2014 | 2014-08-16 | Chiangrai United | Sisaket | 1 | 1
+  + 2014 | 2014-08-20 | Air Force United | Chonburi | 1 | 3
+  + 2014 | 2014-08-20 | Samut Songkhram | Sisaket | 0 | 1
+  + 2014 | 2014-08-23 | PTT Rayong | Chainat Hornbill | 2 | 0
+  + 2014 | 2014-08-24 | Air Force United | Port | 1 | 1
+  + 2014 | 2014-08-24 | Samut Songkhram | Super Power Samut Prakan | 0 | 2
+  + 2014 | 2014-08-24 | Suphanburi | Sisaket | 2 | 0
+  + 2014 | 2014-10-15 | Air Force United | Muangthong United | 0 | 1
+  + 2014 | 2014-10-15 | Sisaket | Buriram United | 1 | 3
+  + 2014 | 2014-10-19 | Air Force United | Army United | 1 | 1
+  + 2014 | 2014-10-19 | Chonburi | Sisaket | 2 | 1
+  + 2014 | 2014-10-22 | Sisaket | Air Force United | 5 | 4
+  + 2014 | 2014-10-26 | Muangthong United | Sisaket | 0 | 0
+  + 2014 | 2014-10-26 | Super Power Samut Prakan | Air Force United | 3 | 2
+  + 2014 | 2014-10-29 | Bangkok United | Air Force United | 3 | 0
+  + 2014 | 2014-10-29 | Sisaket | Army United | 4 | 2
+  + 2014 | 2014-11-02 | Air Force United | Chainat Hornbill | 0 | 0
+  + 2014 | 2014-11-02 | Port | Sisaket | 3 | 1
+  + 2015 | 2015-02-18 | Sisaket | Police Tero | 2 | 0
+  + 2015 | 2015-03-07 | Sisaket | Saraburi | 1 | 0
+  + 2015 | 2015-03-11 | Muangthong United | Sisaket | 1 | 0
+  + 2015 | 2015-03-14 | BG Pathum United | Sisaket | 3 | 2
+  + 2015 | 2015-03-22 | Buriram United | Sisaket | 1 | 0
+  + 2015 | 2015-04-04 | Sisaket | Port | 2 | 1
+  + 2015 | 2015-04-25 | Suphanburi | Sisaket | 2 | 1
+  + 2015 | 2015-04-29 | TOT | Sisaket | 1 | 0
+  + 2015 | 2015-05-03 | Sisaket | Chiangrai United | 1 | 0
+  + 2015 | 2015-05-09 | Chonburi | Sisaket | 1 | 1
+  + 2015 | 2015-06-21 | Sisaket | Navy | 2 | 4
+  + 2015 | 2015-06-27 | Bangkok United | Sisaket | 2 | 0
+  + 2015 | 2015-07-04 | Sisaket | Chainat Hornbill | 2 | 1
+  + 2015 | 2015-07-11 | Army United | Sisaket | 1 | 1
+  + 2015 | 2015-07-15 | Sisaket | Super Power Samut Prakan | 1 | 1
+  + 2015 | 2015-07-19 | Ratchaburi Mitr Phol | Sisaket | 5 | 1
+  + 2015 | 2015-07-25 | Sisaket | Nakhon Ratchasima | 1 | 0
+  + 2015 | 2015-08-02 | Police Tero | Sisaket | 1 | 1
+  + 2015 | 2015-08-09 | Sisaket | Buriram United | 0 | 1
+  + 2015 | 2015-08-15 | Saraburi | Sisaket | 0 | 0
+  + 2015 | 2015-08-19 | Sisaket | Muangthong United | 1 | 3
+  + 2015 | 2015-09-12 | Sisaket | Suphanburi | 2 | 5
+  + 2015 | 2015-09-20 | Sisaket | TOT | 1 | 0
+  + 2015 | 2015-09-26 | Chiangrai United | Sisaket | 3 | 0
+  + 2015 | 2015-10-17 | Sisaket | Chonburi | 1 | 1
+  + 2015 | 2015-10-24 | Navy | Sisaket | 3 | 2
+  + 2015 | 2015-10-28 | Sisaket | Bangkok United | 1 | 0
+  + 2015 | 2015-11-01 | Chainat Hornbill | Sisaket | 1 | 2
+  + 2015 | 2015-11-14 | Port | Sisaket | 3 | 1
+  + 2015 | 2015-11-25 | Sisaket | Army United | 0 | 0
+  + 2015 | 2015-11-28 | Super Power Samut Prakan | Sisaket | 0 | 0
+  + 2015 | 2015-12-06 | Sisaket | Ratchaburi Mitr Phol | 0 | 1
+  + 2015 | 2015-12-09 | Nakhon Ratchasima | Sisaket | 1 | 0
+  + 2015 | 2015-12-13 | Sisaket | BG Pathum United | 0 | 0
+  + 2016 | 2016-03-05 | Sisaket | Sukhothai | 2 | 0
+  + 2016 | 2016-03-09 | BBCU | Sisaket | 2 | 0
+  + 2016 | 2016-03-13 | Sisaket | Chainat Hornbill | 2 | 1
+  + 2016 | 2016-03-16 | Suphanburi | Sisaket | 1 | 0
+  + 2016 | 2016-03-30 | Super Power Samut Prakan | Sisaket | 1 | 1
+  + 2016 | 2016-04-03 | Sisaket | Army United | 2 | 0
+  + 2016 | 2016-04-23 | Muangthong United | Sisaket | 4 | 0
+  + 2016 | 2016-04-27 | Sisaket | Nakhon Ratchasima | 1 | 0
+  + 2016 | 2016-05-01 | Police Tero | Sisaket | 2 | 1
+  + 2016 | 2016-05-07 | Sisaket | Ratchaburi Mitr Phol | 1 | 1
+  + 2016 | 2016-05-11 | BG Pathum United | Sisaket | 3 | 1
+  + 2016 | 2016-05-14 | Sisaket | Navy | 1 | 1
+  + 2016 | 2016-05-22 | Bangkok United | Sisaket | 6 | 1
+  + 2016 | 2016-05-28 | Samut Prakan City | Sisaket | 0 | 5
+  + 2016 | 2016-06-11 | Sisaket | Chonburi | 1 | 0
+  + 2016 | 2016-06-18 | Chiangrai United | Sisaket | 3 | 1
+  + 2016 | 2016-06-22 | Sisaket | Buriram United | 2 | 2
+  + 2016 | 2016-06-25 | Sukhothai | Sisaket | 1 | 1
+  + 2016 | 2016-06-29 | Sisaket | BBCU | 0 | 0
+  + 2016 | 2016-07-03 | Chainat Hornbill | Sisaket | 1 | 0
+  + 2016 | 2016-07-09 | Sisaket | Super Power Samut Prakan | 5 | 1
+  + 2016 | 2016-07-16 | Army United | Sisaket | 1 | 1
+  + 2016 | 2016-07-20 | Sisaket | Muangthong United | 0 | 1
+  + 2016 | 2016-07-24 | Nakhon Ratchasima | Sisaket | 1 | 1
+  + 2016 | 2016-07-31 | Sisaket | Police Tero | 0 | 2
+  + 2016 | 2016-08-07 | Ratchaburi Mitr Phol | Sisaket | 4 | 0
+  + 2016 | 2016-08-13 | Sisaket | BG Pathum United | 3 | 3
+  + 2016 | 2016-08-20 | Navy | Sisaket | 2 | 0
+  + 2016 | 2016-09-11 | Sisaket | Bangkok United | 2 | 4
+  + 2016 | 2016-09-18 | Sisaket | Samut Prakan City | 4 | 0
+  + 2016 | 2016-09-25 | Chonburi | Sisaket | 4 | 2
+  + 2017 | 2017-02-11 | Sisaket | Ubon UMT United | 0 | 2
+  + 2017 | 2017-02-18 | Chiangrai United | Sisaket | 3 | 1
+  + 2017 | 2017-02-24 | BG Pathum United | Sisaket | 6 | 0
+  + 2017 | 2017-03-04 | Sisaket | Sukhothai | 3 | 1
+  + 2017 | 2017-03-08 | Police Tero | Sisaket | 1 | 0
+  + 2017 | 2017-03-12 | Sisaket | Chonburi | 1 | 2
+  + 2017 | 2017-04-03 | Samut Prakan City | Sisaket | 2 | 1
+  + 2017 | 2017-04-08 | Sisaket | Nakhon Ratchasima | 3 | 3
+  + 2017 | 2017-04-19 | Muangthong United | Sisaket | 3 | 0
+  + 2017 | 2017-04-22 | Sisaket | Super Power Samut Prakan | 1 | 0
+  + 2017 | 2017-04-29 | Buriram United | Sisaket | 3 | 0
+  + 2017 | 2017-05-03 | Ratchaburi Mitr Phol | Sisaket | 5 | 2
+  + 2017 | 2017-05-07 | Sisaket | Suphanburi | 2 | 2
+  + 2017 | 2017-05-13 | Bangkok United | Sisaket | 5 | 1
+  + 2017 | 2017-05-17 | Sisaket | Navy | 4 | 2
+  + 2017 | 2017-05-20 | Thai Honda | Sisaket | 2 | 3
+  + 2017 | 2017-05-27 | Sisaket | Port | 2 | 2
+  + 2017 | 2017-06-18 | Sisaket | Chiangrai United | 1 | 2
+  + 2017 | 2017-06-24 | Sisaket | BG Pathum United | 0 | 0
+  + 2017 | 2017-06-28 | Sukhothai | Sisaket | 2 | 1
+  + 2017 | 2017-07-02 | Sisaket | Police Tero | 2 | 1
+  + 2017 | 2017-07-05 | Chonburi | Sisaket | 1 | 0
+  + 2017 | 2017-07-09 | Sisaket | Samut Prakan City | 0 | 2
+  + 2017 | 2017-07-30 | Nakhon Ratchasima | Sisaket | 3 | 0
+  + 2017 | 2017-08-06 | Sisaket | Muangthong United | 2 | 2
+  + 2017 | 2017-09-10 | Super Power Samut Prakan | Sisaket | 1 | 3
+  + 2017 | 2017-09-16 | Sisaket | Buriram United | 1 | 5
+  + 2017 | 2017-09-20 | Sisaket | Ratchaburi Mitr Phol | 0 | 3
+  + 2017 | 2017-09-23 | Suphanburi | Sisaket | 4 | 1
+  + 2017 | 2017-10-14 | Sisaket | Bangkok United | 2 | 7
+  + 2017 | 2017-10-22 | Navy | Sisaket | 1 | 0
+  + 2017 | 2017-11-08 | Sisaket | Thai Honda | 2 | 5
+  + 2017 | 2017-11-11 | Port | Sisaket | 5 | 3
+  + 2017 | 2017-11-18 | Ubon UMT United | Sisaket | 2 | 1
+  + 2018 | 2018-02-10 | Air Force United | Sukhothai | 1 | 2
+  + 2018 | 2018-02-18 | Ratchaburi Mitr Phol | Air Force United | 1 | 0
+  + 2018 | 2018-02-23 | Air Force United | Muangthong United | 0 | 1
+  + 2018 | 2018-03-03 | Ubon UMT United | Air Force United | 1 | 0
+  + 2018 | 2018-03-10 | Samut Prakan City | Air Force United | 2 | 0
+  + 2018 | 2018-03-18 | Air Force United | Chainat Hornbill | 2 | 2
+  + 2018 | 2018-03-28 | Port | Air Force United | 3 | 1
+  + 2018 | 2018-03-31 | Air Force United | Prachuap | 1 | 3
+  + 2018 | 2018-04-08 | Muangthong United | Navy | 4 | 0
+  + 2018 | 2018-04-08 | Nakhon Ratchasima | Air Force United | 0 | 1
+  + 2018 | 2018-04-11 | Air Force United | Chiangrai United | 0 | 2
+  + 2018 | 2018-04-21 | Navy | Air Force United | 1 | 1
+  + 2018 | 2018-04-25 | Air Force United | Chonburi | 1 | 2
+  + 2018 | 2018-04-28 | Suphanburi | Air Force United | 3 | 0
+  + 2018 | 2018-05-05 | Air Force United | Police Tero | 1 | 2
+  + 2018 | 2018-05-13 | BG Pathum United | Air Force United | 2 | 0
+  + 2018 | 2018-05-19 | Air Force United | Bangkok United | 0 | 1
+  + 2018 | 2018-05-26 | Buriram United | Air Force United | 5 | 0
+  + 2018 | 2018-06-10 | Air Force United | Ratchaburi Mitr Phol | 0 | 1
+  + 2018 | 2018-06-17 | Muangthong United | Air Force United | 3 | 1
+  + 2018 | 2018-06-23 | Air Force United | Ubon UMT United | 0 | 2
+  + 2018 | 2018-06-30 | Air Force United | Samut Prakan City | 2 | 3
+  + 2018 | 2018-07-08 | Chainat Hornbill | Air Force United | 2 | 0
+  + 2018 | 2018-07-15 | Air Force United | Port | 3 | 2
+  + 2018 | 2018-07-22 | Prachuap | Air Force United | 1 | 1
+  + 2018 | 2018-07-29 | Air Force United | Nakhon Ratchasima | 1 | 0
+  + 2018 | 2018-08-04 | Chiangrai United | Air Force United | 1 | 1
+  + 2018 | 2018-09-05 | Air Force United | Navy | 1 | 5
+  + 2018 | 2018-09-08 | Chonburi | Air Force United | 2 | 1
+  + 2018 | 2018-09-12 | Air Force United | Suphanburi | 1 | 3
+  + 2018 | 2018-09-15 | Police Tero | Air Force United | 2 | 3
+  + 2018 | 2018-09-23 | Air Force United | BG Pathum United | 2 | 5
+  + 2018 | 2018-09-29 | Bangkok United | Air Force United | 6 | 2
+  + 2018 | 2018-10-03 | Air Force United | Buriram United | 2 | 4
+  + 2018 | 2018-10-07 | Sukhothai | Air Force United | 3 | 2
+  + 2019 | 2019-04-03 | Buriram United | Chiangrai United | 0 | 0
+  + 2019 | 2019-04-03 | Chainat Hornbill | Muangthong United | 3 | 0
+  + 2020/21 | 2021-02-10 | Nakhon Ratchasima | Ratchaburi Mitr Phol | 1 | 0
+
+== classificação: linhas que mudaram ==
+  1996/97 13º Thailand Tobacco Monopoly: situacao ''->'rebaixado'
+  1996/97 14º Super Power Samut Prakan: situacao ''->'rebaixado'
+  1996/97 15º Bangkok Bank of Commerce: situacao ''->'rebaixado'
+  1996/97 16º Rajvithi: situacao ''->'rebaixado'
+  1996/97 17º Krung Thai Bank: situacao ''->'rebaixado'
+  1996/97 18º Singha-Thamrongthai: gols_contra '111'->'101'; situacao ''->'rebaixado'
+  1996/97 2º RBAC: clube 'Bangkok Metropolitan Administration'->'RBAC'
+  1996/97 6º BBCU: clube 'Sinthana'->'BBCU'
+  1996/97 7º Air Force United: clube 'Uthai Thani'->'Air Force United'; gols_pro '60'->'48'; gols_contra '50'->'35'
+  1997 1º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  1997 11º Police United: situacao ''->'rebaixado'
+  1997 12º Navy: situacao ''->'rebaixado'
+  1997 2º BBCU: clube 'Sinthana'->'BBCU'
+  1997 7º RBAC: clube 'Bangkok Metropolitan Administration'->'RBAC'
+  1998 1º BBCU: clube 'Sinthana'->'BBCU'
+  1998 11º RBAC: clube 'Bangkok Metropolitan Administration'->'RBAC'
+  1998 2º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  1999 1º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  1999 11º Army United: situacao ''->'rebaixado'
+  1999 7º BBCU: clube 'Sinthana'->'BBCU'
+  1999 9º RBAC: clube 'Bangkok Metropolitan Administration'->'RBAC'
+  2000 11º BBCU: clube 'Sinthana'->'BBCU'
+  2000 2º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  2000 4º RBAC: clube 'Bangkok Metropolitan Administration'->'RBAC'
+  2001/02 10º Navy: situacao ''->'rebaixado'
+  2001/02 11º Police United: situacao ''->'rebaixado'
+  2001/02 12º RBAC: clube 'Rattana Bundit'->'RBAC'; situacao ''->'rebaixado'
+  2001/02 4º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  2001/02 5º BBCU: clube 'Sinthana'->'BBCU'
+  2002/03 5º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  2002/03 7º BBCU: clube 'Sinthana'->'BBCU'
+  2003/04 10º BBCU: clube 'Sinthana'->'BBCU'
+  2003/04 9º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  2008 16º Customs United: pontos '17'->'20'; ajuste_pontos '-3'->''
+  2010 14º Sisaket: clube 'Esan United'->'Sisaket'
+  2010 15º Bangkok United: situacao ''->'rebaixado'
+  2011 12º Sisaket: clube 'Esan United'->'Sisaket'
+  2012 6º Sisaket: clube 'Esan United'->'Sisaket'
+  2014 12º Sisaket: clube 'Sisaket United'->'Sisaket'
+  2014 19º Air Force United: clube 'Uthai Thani'->'Air Force United'
+  2015 13º Sisaket: clube 'Sisaket United'->'Sisaket'
+  2016 13º Sisaket: clube 'Sisaket United'->'Sisaket'
+  2017 17º Sisaket: clube 'Sisaket United'->'Sisaket'
+  2018 18º Air Force United: clube 'Uthai Thani'->'Air Force United'
+
+== varredura no pacote atual ==
+  clube com 2 jogos no dia: ('1997-01-23', 'Port')
+  clube com 2 jogos no dia: ('1997-01-23', 'Navy')

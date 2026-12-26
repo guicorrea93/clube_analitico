@@ -1,0 +1,196 @@
+resumo {'casados': 7350, 'placar igual': 7346, 'data só no tm': 1367, 'data dif 2': 40, 'data dif 0': 5865, 'data dif 1': 78}
+placar diferente 4 | mando invertido 3 | data com 2+ dias 40 | só no tm 0 | só no pacote 123
+1992: casamentos fracos [('Khimik Grodno', 'Neman Grodno', 0.67), ('Metallurg Molodechno', 'Molodechno', 0.64)]
+1993/94: casamentos fracos [('Dinamo 93 Minsk', 'Dinamo-93 Minsk', 0.93)]
+1994/95: sem página no transfermarkt
+1995: casamentos fracos [('Dinamo 93 Minsk', 'Dinamo-93 Minsk', 0.93), ('Ataka-Aura Minsk', 'Ataka Minsk', 0.81)]
+1996: casamentos fracos [('Dinamo 93 Minsk', 'Dinamo-93 Minsk', 0.93), ('Naftan-Devon Novopolotsk', 'Naftan Novopolotsk', 0.85), ('Ataka-Aura Minsk', 'Ataka Minsk', 0.81), ('Torpedo-Kadino Mogilev', 'Torpedo Mogilev', 0.81)]
+1997: casamentos fracos [('Dinamo 93 Minsk', 'Dinamo-93 Minsk', 0.93), ('Naftan-Devon Novopolotsk', 'Naftan Novopolotsk', 0.85), ('Torpedo-Kadino Mogilev', 'Torpedo Mogilev', 0.81)]
+1998: casamentos fracos [('Naftan-Devon Novopolotsk', 'Naftan Novopolotsk', 0.85), ('Torpedo-Kadino Mogilev', 'Torpedo Mogilev', 0.81)]
+1999: casamentos fracos [('Naftan-Devon Novopolotsk', 'Naftan Novopolotsk', 0.85), ('Torpedo-Kadino Mogilev', 'Torpedo Mogilev', 0.81), ('Neman-Belkard Grodno', 'Neman Grodno', 0.75), ('Svisloch-Krovlya Osipovichi', 'Osipovichi', 0.53)]
+2000: casamentos fracos [('Naftan-Devon Novopolotsk', 'Naftan Novopolotsk', 0.85), ('Torpedo-Kadino Mogilev', 'Torpedo Mogilev', 0.81), ('Neman-Belkard Grodno', 'Neman Grodno', 0.75)]
+2001: casamentos fracos [('FK Molodechno-2000', 'Molodechno', 0.78), ('Neman-Belkard Grodno', 'Neman Grodno', 0.75)]
+2002: casamentos fracos [('FK Molodechno-2000', 'Molodechno', 0.78), ('Lokomotiv Vitebsk', 'Vitebsk', 0.58)]
+2003: casamentos fracos [('FK Molodechno-2000', 'Molodechno', 0.78)]
+2004: casamentos fracos [('Lokomotiv Vitebsk', 'Vitebsk', 0.58)]
+2006: casamentos fracos [('Lokomotiv Vitebsk', 'Vitebsk', 0.58)]
+
+== placar diferente (pacote | tm)
+1992  Starye Dorogi x Rechitsa | pacote 2-0  | tm 0-0 1992-05-02 | obs: 
+2006 2006-05-28 Partizan Minsk x Neman Grodno | pacote 3-0  | tm 0-2 2006-05-28 | obs: 
+2006 2006-09-16 Neman Grodno x Partizan Minsk | pacote 2-0  | tm 0-3 2006-09-17 | obs: 
+2022 2022-11-12 Shakhtyor Soligorsk x Belshina Bobruisk | pacote awd awd | tm 4-1 2022-11-12 | obs: derrota para os dois (4-1 em campo): o Shakhtyor x Belshina da 30ª rodada de 2022 (4-1 em campo) virou derrota técnica p
+
+== mando invertido (pacote | tm)
+2012 2012-04-10 Gomel 0 - 0 Naftan Novopolotsk | tm 2012-04-10 Naftan Novopolotsk 0:0 FK Gomel
+2015 2015-05-10 BATE Borisov 1 - 0 Belshina Bobruisk | tm 2015-05-10 Belshina Bobruisk 0:1 BATE Borisov
+2015 2015-08-31 Belshina Bobruisk 0 - 1 BATE Borisov | tm 2015-08-31 BATE Borisov 1:0 Belshina Bobruisk
+
+== data diferente em 2 dias ou mais
+1997 Dynamo Brest x Dinamo-93 Minsk | pacote 1997-04-29 | tm 1997-04-24 (5 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Dnepr Mogilev x Vitebsk | pacote 1997-04-29 | tm 1997-04-24 (5 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Shakhtyor Soligorsk x Belshina Bobruisk | pacote 1997-04-29 | tm 1997-04-25 (4 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Torpedo Mogilev x Transmash Mogilev | pacote 1997-04-29 | tm 1997-04-25 (4 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Neman Grodno x Slavia Mozyr | pacote 1997-04-29 | tm 1997-04-25 (4 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Naftan Novopolotsk x Kommunalnik Slonim | pacote 1997-04-29 | tm 1997-04-25 (4 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Molodechno x Ataka Minsk | pacote 1997-04-29 | tm 1997-04-25 (4 dias) | fonte Wikipédia (matriz) + RSSSF
+1997 Torpedo Minsk x Dinamo Minsk | pacote 1997-04-29 | tm 1997-04-25 (4 dias) | fonte Wikipédia (matriz) + RSSSF
+1998 Dinamo Minsk x Vitebsk | pacote 1998-10-09 | tm 1998-10-21 (12 dias) | fonte Wikipédia (matriz) + RSSSF
+1998 Torpedo Mogilev x Dynamo Brest | pacote 1998-09-27 | tm 1998-06-14 (105 dias) | fonte Wikipédia (matriz) + RSSSF
+2005 Dinamo Minsk x Partizan Minsk | pacote 2005-07-30 | tm 2005-08-01 (2 dias) | fonte ogol
+2008 Mikashevichi x BATE Borisov | pacote 2008-08-24 | tm 2008-08-22 (2 dias) | fonte ogol
+2008 Savit Mogilev x BATE Borisov | pacote 2008-09-30 | tm 2008-11-12 (43 dias) | fonte ogol
+2008 Darida Minsk Raion x Mikashevichi | pacote 2008-10-12 | tm 2008-10-19 (7 dias) | fonte ogol
+2008 Dinamo Minsk x Savit Mogilev | pacote 2008-07-19 | tm 2008-07-16 (3 dias) | fonte ogol
+2014 Dinamo Minsk x BATE Borisov | pacote 2014-08-13 | tm 2014-08-03 (10 dias) | fonte ogol
+2016 Belshina Bobruisk x Minsk | pacote 2016-08-19 | tm 2016-08-21 (2 dias) | fonte ogol
+2016 Slutsk x Minsk | pacote 2016-10-28 | tm 2016-10-30 (2 dias) | fonte ogol
+2021 Slavia Mozyr x Smorgon | pacote 2021-04-04 | tm 2021-07-31 (118 dias) | fonte ogol
+2021 Shakhtyor Soligorsk x Smorgon | pacote 2021-04-11 | tm 2021-08-15 (126 dias) | fonte ogol
+2023 Gomel x Belshina Bobruisk | pacote 2023-06-03 | tm 2023-10-29 (148 dias) | fonte ogol
+2024 Arsenal Dzerzhinsk x Dinamo Minsk | pacote 2024-10-24 | tm 2024-06-01 (145 dias) | fonte ogol
+2025 Molodechno x Neman Grodno | pacote 2025-08-03 | tm 2025-09-10 (38 dias) | fonte ogol
+2025 Torpedo-BelAZ Zhodino x Gomel | pacote 2025-08-03 | tm 2025-10-29 (87 dias) | fonte ogol
+2025 Neman Grodno x Dinamo Minsk | pacote 2025-08-15 | tm 2025-10-29 (75 dias) | fonte ogol
+2025 Slutsk x Neman Grodno | pacote 2025-08-24 | tm 2025-10-15 (52 dias) | fonte ogol
+2025 Neman Grodno x Arsenal Dzerzhinsk | pacote 2025-08-29 | tm 2025-10-10 (42 dias) | fonte ogol
+2025 Slavia Mozyr x Smorgon | pacote 2025-10-03 | tm 2025-10-05 (2 dias) | fonte ogol
+2025 Isloch Minsk Raion x Slutsk | pacote 2025-10-03 | tm 2025-10-05 (2 dias) | fonte ogol
+2025 Neman Grodno x Naftan Novopolotsk | pacote 2025-10-17 | tm 2025-10-19 (2 dias) | fonte ogol
+2025 Maxline Vitebsk x Minsk | pacote 2025-10-17 | tm 2025-10-19 (2 dias) | fonte ogol
+2025 Slutsk x Molodechno | pacote 2025-10-17 | tm 2025-10-19 (2 dias) | fonte ogol
+2025 BATE Borisov x Torpedo-BelAZ Zhodino | pacote 2025-10-30 | tm 2025-10-25 (5 dias) | fonte ogol
+2025 Minsk x Smorgon | pacote 2025-10-29 | tm 2025-10-24 (5 dias) | fonte ogol
+2025 Torpedo-BelAZ Zhodino x Minsk | pacote 2025-10-31 | tm 2025-11-02 (2 dias) | fonte ogol
+2025 Dinamo Minsk x Slutsk | pacote 2025-10-31 | tm 2025-11-02 (2 dias) | fonte ogol
+2025 Neman Grodno x BATE Borisov | pacote 2025-10-31 | tm 2025-11-02 (2 dias) | fonte ogol
+2025 Isloch Minsk Raion x Smorgon | pacote 2025-11-07 | tm 2025-11-09 (2 dias) | fonte ogol
+2025 BATE Borisov x Slavia Mozyr | pacote 2025-11-07 | tm 2025-11-09 (2 dias) | fonte ogol
+2025 Vitebsk x Torpedo-BelAZ Zhodino | pacote 2025-11-07 | tm 2025-11-09 (2 dias) | fonte ogol
+
+== só no tm
+
+== só no pacote
+2002 2002-11-08 BATE Borisov 1 - 0 Neman Grodno Desempate 
+2004 2004-11-11 Vitebsk 1 - 4 Partizan Minsk Desempate 
+2013 2013-09-14 Belshina Bobruisk 2 - 1 Slavia Mozyr Grupo de rebaixamento 
+2013 2013-09-14 Minsk 4 - 0 Naftan Novopolotsk Grupo de rebaixamento 
+2013 2013-09-15 BATE Borisov 1 - 0 Neman Grodno Grupo do título 
+2013 2013-09-15 Dinamo Minsk 3 - 1 Gomel Grupo do título 
+2013 2013-09-15 Shakhtyor Soligorsk 1 - 0 Torpedo-BelAZ Zhodino Grupo do título 
+2013 2013-09-15 Dynamo Brest 0 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2013 2013-09-21 Shakhtyor Soligorsk 0 - 3 BATE Borisov Grupo do título 
+2013 2013-09-21 Torpedo-BelAZ Zhodino 2 - 1 Gomel Grupo do título 
+2013 2013-09-21 Naftan Novopolotsk 1 - 3 Dynamo Brest Grupo de rebaixamento 
+2013 2013-09-22 Neman Grodno 0 - 1 Dinamo Minsk Grupo do título 
+2013 2013-09-22 Belshina Bobruisk 3 - 1 Minsk Grupo de rebaixamento 
+2013 2013-09-22 Slavia Mozyr 2 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2013 2013-09-28 Dynamo Brest 0 - 1 Belshina Bobruisk Grupo de rebaixamento 
+2013 2013-09-28 Minsk 1 - 1 Slavia Mozyr Grupo de rebaixamento 
+2013 2013-09-29 BATE Borisov 0 - 1 Torpedo-BelAZ Zhodino Grupo do título 
+2013 2013-09-29 Dinamo Minsk 1 - 0 Shakhtyor Soligorsk Grupo do título 
+2013 2013-09-29 Dnepr Mogilev 0 - 2 Naftan Novopolotsk Grupo de rebaixamento 
+2013 2013-09-30 Gomel 0 - 1 Neman Grodno Grupo do título 
+2013 2013-10-05 BATE Borisov 2 - 1 Dinamo Minsk Grupo do título 
+2013 2013-10-05 Torpedo-BelAZ Zhodino 0 - 0 Neman Grodno Grupo do título 
+2013 2013-10-05 Slavia Mozyr 0 - 1 Naftan Novopolotsk Grupo de rebaixamento 
+2013 2013-10-06 Shakhtyor Soligorsk 1 - 2 Gomel Grupo do título 
+2013 2013-10-06 Belshina Bobruisk 1 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2013 2013-10-06 Minsk 3 - 1 Dynamo Brest Grupo de rebaixamento 
+2013 2013-10-19 Dnepr Mogilev 1 - 0 Minsk Grupo de rebaixamento 
+2013 2013-10-19 Dynamo Brest 3 - 1 Slavia Mozyr Grupo de rebaixamento 
+2013 2013-10-19 Naftan Novopolotsk 0 - 1 Belshina Bobruisk Grupo de rebaixamento 
+2013 2013-10-20 Dinamo Minsk 0 - 0 Torpedo-BelAZ Zhodino Grupo do título 
+2013 2013-10-20 Gomel 0 - 1 BATE Borisov Grupo do título 
+2013 2013-10-20 Neman Grodno 2 - 1 Shakhtyor Soligorsk Grupo do título 
+2013 2013-10-26 Gomel 1 - 4 Dinamo Minsk Grupo do título 
+2013 2013-10-26 Torpedo-BelAZ Zhodino 1 - 0 Shakhtyor Soligorsk Grupo do título 
+2013 2013-10-26 Dnepr Mogilev 3 - 0 Dynamo Brest Grupo de rebaixamento 
+2013 2013-10-27 Neman Grodno 1 - 0 BATE Borisov Grupo do título 
+2013 2013-10-27 Naftan Novopolotsk 2 - 1 Minsk Grupo de rebaixamento 
+2013 2013-10-27 Slavia Mozyr 0 - 1 Belshina Bobruisk Grupo de rebaixamento 
+2013 2013-11-02 Dinamo Minsk 1 - 2 Neman Grodno Grupo do título 
+2013 2013-11-02 Gomel 1 - 2 Torpedo-BelAZ Zhodino Grupo do título 
+2013 2013-11-02 Dynamo Brest 1 - 1 Naftan Novopolotsk Grupo de rebaixamento 
+2013 2013-11-03 BATE Borisov 2 - 2 Shakhtyor Soligorsk Grupo do título 
+2013 2013-11-03 Dnepr Mogilev 0 - 1 Slavia Mozyr Grupo de rebaixamento 
+2013 2013-11-03 Minsk 2 - 3 Belshina Bobruisk Grupo de rebaixamento 
+2013 2013-11-09 Shakhtyor Soligorsk 0 - 0 Dinamo Minsk Grupo do título 
+2013 2013-11-09 Torpedo-BelAZ Zhodino 1 - 3 BATE Borisov Grupo do título 
+2013 2013-11-09 Naftan Novopolotsk 1 - 0 Dnepr Mogilev Grupo de rebaixamento 
+2013 2013-11-10 Neman Grodno 1 - 2 Gomel Grupo do título 
+2013 2013-11-10 Belshina Bobruisk 0 - 4 Dynamo Brest Grupo de rebaixamento 
+2013 2013-11-10 Slavia Mozyr 1 - 2 Minsk Grupo de rebaixamento 
+2013 2013-11-23 Dnepr Mogilev 1 - 5 Belshina Bobruisk Grupo de rebaixamento 
+2013 2013-11-23 Dynamo Brest 1 - 0 Minsk Grupo de rebaixamento 
+2013 2013-11-23 Naftan Novopolotsk 2 - 1 Slavia Mozyr Grupo de rebaixamento 
+2013 2013-11-24 Dinamo Minsk 2 - 1 BATE Borisov Grupo do título 
+2013 2013-11-24 Gomel 1 - 3 Shakhtyor Soligorsk Grupo do título 
+2013 2013-11-24 Neman Grodno 3 - 0 Torpedo-BelAZ Zhodino Grupo do título 
+2013 2013-11-30 Belshina Bobruisk 1 - 0 Naftan Novopolotsk Grupo de rebaixamento 
+2013 2013-11-30 Minsk 1 - 0 Dnepr Mogilev Grupo de rebaixamento 
+2013 2013-11-30 Slavia Mozyr 0 - 1 Dynamo Brest Grupo de rebaixamento 
+2013 2013-12-01 BATE Borisov 2 - 0 Gomel Grupo do título 
+2013 2013-12-01 Shakhtyor Soligorsk 1 - 1 Neman Grodno Grupo do título 
+2013 2013-12-01 Torpedo-BelAZ Zhodino 0 - 1 Dinamo Minsk Grupo do título 
+2014 2014-09-13 BATE Borisov 1 - 1 Torpedo-BelAZ Zhodino Grupo do título 
+2014 2014-09-13 Minsk 1 - 1 Belshina Bobruisk Grupo de rebaixamento 
+2014 2014-09-13 Slutsk 1 - 0 Dynamo Brest Grupo de rebaixamento 
+2014 2014-09-14 Dinamo Minsk 1 - 4 Shakhtyor Soligorsk Grupo do título 
+2014 2014-09-14 Naftan Novopolotsk 5 - 1 Gomel Grupo do título 
+2014 2014-09-14 Neman Grodno 1 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2014 2014-09-20 Shakhtyor Soligorsk 2 - 0 Naftan Novopolotsk Grupo do título 
+2014 2014-09-20 Belshina Bobruisk 2 - 1 Slutsk Grupo de rebaixamento 
+2014 2014-09-20 Dnepr Mogilev 1 - 0 Dynamo Brest Grupo de rebaixamento 
+2014 2014-09-21 Torpedo-BelAZ Zhodino 2 - 1 Gomel Grupo do título 
+2014 2014-09-21 Neman Grodno 2 - 4 Minsk Grupo de rebaixamento 
+2014 2014-09-22 BATE Borisov 0 - 0 Dinamo Minsk Grupo do título 
+2014 2014-09-26 Naftan Novopolotsk 2 - 2 BATE Borisov Grupo do título 
+2014 2014-09-27 Dinamo Minsk 1 - 1 Torpedo-BelAZ Zhodino Grupo do título 
+2014 2014-09-27 Slutsk 0 - 0 Neman Grodno Grupo de rebaixamento 
+2014 2014-09-28 Gomel 0 - 1 Shakhtyor Soligorsk Grupo do título 
+2014 2014-09-28 Dynamo Brest 0 - 1 Belshina Bobruisk Grupo de rebaixamento 
+2014 2014-09-28 Minsk 2 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2014 2014-10-04 Torpedo-BelAZ Zhodino 0 - 2 Shakhtyor Soligorsk Grupo do título 
+2014 2014-10-04 Minsk 0 - 0 Slutsk Grupo de rebaixamento 
+2014 2014-10-04 Neman Grodno 0 - 1 Dynamo Brest Grupo de rebaixamento 
+2014 2014-10-05 Dinamo Minsk 2 - 0 Naftan Novopolotsk Grupo do título 
+2014 2014-10-05 Gomel 1 - 2 BATE Borisov Grupo do título 
+2014 2014-10-05 Dnepr Mogilev 1 - 2 Belshina Bobruisk Grupo de rebaixamento 
+2014 2014-10-16 Shakhtyor Soligorsk 1 - 4 BATE Borisov Grupo do título 
+2014 2014-10-18 Gomel 0 - 2 Dinamo Minsk Grupo do título 
+2014 2014-10-18 Dynamo Brest 1 - 2 Minsk Grupo de rebaixamento 
+2014 2014-10-19 Naftan Novopolotsk 1 - 5 Torpedo-BelAZ Zhodino Grupo do título 
+2014 2014-10-19 Belshina Bobruisk 1 - 3 Neman Grodno Grupo de rebaixamento 
+2014 2014-10-19 Slutsk 2 - 0 Dnepr Mogilev Grupo de rebaixamento 
+2014 2014-10-25 Belshina Bobruisk 1 - 2 Minsk Grupo de rebaixamento 
+2014 2014-10-25 Dynamo Brest 0 - 2 Slutsk Grupo de rebaixamento 
+2014 2014-10-26 Gomel 3 - 0 Naftan Novopolotsk Grupo do título 
+2014 2014-10-26 Dnepr Mogilev 1 - 1 Neman Grodno Grupo de rebaixamento 
+2014 2014-10-27 Shakhtyor Soligorsk 1 - 2 Dinamo Minsk Grupo do título 
+2014 2014-10-27 Torpedo-BelAZ Zhodino 2 - 2 BATE Borisov Grupo do título 
+2014 2014-11-01 Dinamo Minsk 1 - 2 BATE Borisov Grupo do título 
+2014 2014-11-01 Dynamo Brest 1 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2014 2014-11-01 Slutsk 3 - 1 Belshina Bobruisk Grupo de rebaixamento 
+2014 2014-11-02 Gomel 0 - 1 Torpedo-BelAZ Zhodino Grupo do título 
+2014 2014-11-02 Naftan Novopolotsk 0 - 0 Shakhtyor Soligorsk Grupo do título 
+2014 2014-11-02 Minsk 2 - 1 Neman Grodno Grupo de rebaixamento 
+2014 2014-11-08 Shakhtyor Soligorsk 3 - 0 Gomel Grupo do título 
+2014 2014-11-08 Belshina Bobruisk 2 - 1 Dynamo Brest Grupo de rebaixamento 
+2014 2014-11-08 Dnepr Mogilev 0 - 2 Minsk Grupo de rebaixamento 
+2014 2014-11-09 BATE Borisov 4 - 0 Naftan Novopolotsk Grupo do título 
+2014 2014-11-09 Torpedo-BelAZ Zhodino 2 - 1 Dinamo Minsk Grupo do título 
+2014 2014-11-09 Neman Grodno 2 - 0 Slutsk Grupo de rebaixamento 
+2014 2014-11-22 BATE Borisov 4 - 0 Gomel Grupo do título 
+2014 2014-11-22 Naftan Novopolotsk 1 - 1 Dinamo Minsk Grupo do título 
+2014 2014-11-22 Shakhtyor Soligorsk 0 - 0 Torpedo-BelAZ Zhodino Grupo do título 
+2014 2014-11-23 Belshina Bobruisk 1 - 1 Dnepr Mogilev Grupo de rebaixamento 
+2014 2014-11-23 Dynamo Brest 0 - 1 Neman Grodno Grupo de rebaixamento 
+2014 2014-11-23 Slutsk 1 - 2 Minsk Grupo de rebaixamento 
+2014 2014-11-29 Dnepr Mogilev 1 - 1 Slutsk Grupo de rebaixamento 
+2014 2014-11-29 Minsk 5 - 2 Dynamo Brest Grupo de rebaixamento 
+2014 2014-11-29 Neman Grodno 5 - 2 Belshina Bobruisk Grupo de rebaixamento 
+2014 2014-11-30 BATE Borisov 1 - 1 Shakhtyor Soligorsk Grupo do título 
+2014 2014-11-30 Dinamo Minsk 0 - 2 Gomel Grupo do título 
+2014 2014-11-30 Torpedo-BelAZ Zhodino 3 - 1 Naftan Novopolotsk Grupo do título 
+2020 2020-11-28 Slutsk 0 - 3 Smolevichi Liga awd

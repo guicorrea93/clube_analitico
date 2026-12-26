@@ -1,0 +1,14 @@
+######## mli-1: base ccb16f587^ (16/12) x atual; edições 57 / 57; jogos 4568 / 4568
+== por temporada (base -> atual), só o que muda
+  1998/99: sem_data: 18 -> 19
+== classificação final: edições com qualquer linha diferente
+  2016: posições ['CS Duguwolofila 10->12', 'USC Kita 11->10', 'AS Olympique de Messira 12->14', 'Centre Salif Keita 13->11', 'AS Nianan 14->16', 'Mamahira AC 15->13', 'US Bougouni 16->17', 'AS Police 17->15', 'AS Sabana 18->19', 'Débo Club 19->18']; números []; situação []; saíram []; entraram []
+  2019/20: posições ['AS Black Stars 12->15', 'AS Nianan 13->12', 'USFAS 14->16', 'Sonni AC 15->13', 'AS Olympique de Messira 16->17', 'AS Bamako 17->14', 'Centre Salif Keita 18->19', 'AS Avenir de Tombouctou 19->18', 'AS Sabana 20->22', 'AS Performance 21->20', 'US Bougouni 22->23', 'Mamahira AC 23->21']; números []; situação []; saíram []; entraram []
+  2021: posições ['AS Black Stars 12->13', 'AS Olympique de Messira 13->12', 'USFAS 16->17', 'US Bougouni 17->16', 'CS Duguwolofila 6->7', 'Yeelen Olympique 7->6', 'Lafia Club 8->9', 'AS Bakaridjan 9->8']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 31 / atual 31; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 1}
+  -- data_sumiu_SEM_entre (1)
+    1998/99 AS Baoulé x Djoliba AC r13->13 rsssf:mali99:143: '1999-05-02' -> '' | obs 'played later'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    clube com 2 jogos no mesmo dia: base 0 / atual 0

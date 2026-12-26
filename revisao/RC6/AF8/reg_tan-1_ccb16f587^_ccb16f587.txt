@@ -1,0 +1,22 @@
+######## tan-1: base ccb16f587^ (16/12) x atual; edições 62 / 62; jogos 5945 / 5945
+== por temporada (base -> atual), só o que muda
+  2005: sem_data: 10 -> 12
+== classificação final: edições com qualquer linha diferente
+  2000: posições ['CDA Dodoma 10->11', 'Bandari 11->12', 'Lipuli 12->14', 'Milambo 13->10', 'Arusha FC 14->13']; números []; situação []; saíram []; entraram []
+  2001: posições ['Kariakoo 10->12', 'Arusha FC 11->10', 'CDA Dodoma 12->14', 'Tukuyu Stars 13->11', 'Singida United 14->18', 'Toto Africans 15->13', 'Kahama United 16->19', 'Nazareth 17->15', 'Pamba 18->20', 'KJ44 Karume Rangers 19->16', 'Reli Morogoro 20->21', 'Maji Maji 21->17']; números []; situação []; saíram []; entraram []
+  2002: posições ['JKT Tanzania 10->9', 'Vijana 11->10', 'Arusha FC 12->13', 'Pallsons 13->12', 'Bandari 9->11']; números []; situação []; saíram []; entraram []
+  2003: posições ['Moro United 11->12', 'Maji Maji 12->14', 'Tukuyu Stars 14->11', 'Mmbanga 18->19', 'Nazareth 19->20', 'KJ977 Meru Warriors 20->22', 'Coastal Union 21->18', 'Polisi Mara 22->21']; números []; situação []; saíram []; entraram []
+  2004: posições ['Maji Maji 10->9', 'Mji Mpwapwa 14->16', 'Vijana 15->14', 'Tukuyu Stars 16->17', 'Bandari 17->15', 'JKT Tanzania 9->10']; números []; situação []; saíram []; entraram []
+  2007: posições ['Ruvu Shooting 10->8', 'Arusha FC 12->13', 'Pan African 13->9', 'Ashanti United 4->5', 'JKT Tanzania 5->4', 'Tanzania Prisons 8->10', 'Moro United 9->12']; números []; situação []; saíram []; entraram []
+== tabelas publicadas: base 52 / atual 52; diferentes 0
+== jogo a jogo base -> atual: {'data_sumiu_SEM_entre': 2, 'obs': 2}
+  -- data_sumiu_SEM_entre (2)
+    2005 Arusha FC x Transit Camp r-> rsssf:tanz05:411: '2005-09-02' -> '' | obs 'Sep 2-6, inferred'
+    2005 Tanzania Prisons x Arusha FC r-> rsssf:tanz05:513: '2005-10-15' -> '' | obs 'played later?'
+  -- obs (2)
+    2005 Arusha FC x Transit Camp: '' -> 'Sep 2-6, inferred'
+    2007/08 Simba x Coastal Union: 'decidido fora de campo; awarded 0-2; originally 2-1, Simba fielded suspended Uhuru Selemani 37]                         ' -> 'decidido fora de campo; awarded 0-2; originally 2-1, Simba fielded suspended players'
+== D-228 no atual: 0 com 'data entre' (0 sem data, 0 com dia dentro, 0 com dia FORA do intervalo)
+== varreduras no atual
+    jogo repetido: ('2001', '2001-05-04', 'Mtibwa Sugar', 'Nazareth') x2
+    clube com 2 jogos no mesmo dia: base 7 / atual 7

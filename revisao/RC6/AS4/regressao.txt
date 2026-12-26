@@ -1,0 +1,69 @@
+===== aus-1 (480d940d7 x atual) =====
+total jogos 6121 -> 8048; classificação 642 -> 643; edições 49 -> 49
+1979: rebaixados 0 -> 1
+1981: rebaixados 0 -> 1
+1983: sem_data 1 -> 0
+1984: sem_data 12 -> 0; rebaixados 0 -> 1
+1985: 3º South Melbourne -> Marconi Stallions; jogos 14 -> 278; gols 35 -> 757; sem_data 12 -> 0; rebaixados 0 -> 1
+1987: sem_data 30 -> 0
+1988: jogos 6 -> 188; gols 16 -> 501
+1989: jogos 6 -> 188; gols 11 -> 464
+1989/90: 3º South Melbourne -> Melbourne Knights; jogos 0 -> 188; gols 0 -> 513; rebaixados 0 -> 2
+1990/91: jogos 0 -> 188; gols 0 -> 508; sem_data 0 -> 1; rebaixados 0 -> 3
+1991/92: 3º Sydney Olympic -> South Melbourne; jogos 6 -> 188; gols 8 -> 430; sem_data 0 -> 1; rebaixados 0 -> 1
+1992/93: jogos 9 -> 191; gols 27 -> 554; sem_data 8 -> 1; rebaixados 0 -> 1
+1993/94: jogos 9 -> 191; gols 24 -> 515; rebaixados 0 -> 1
+1994/95: 3º Sydney United -> South Melbourne; jogos 9 -> 165; gols 25 -> 473; sem_data 0 -> 129
+1995/96: 3º Sydney Olympic -> Adelaide City; jogos 9 -> 207; gols 22 -> 599
+1996/97: sem_data 182 -> 0
+1997/98: 3º Adelaide City -> Marconi Stallions; jogos 182 -> 191; gols 517 -> 537; sem_data 182 -> 0
+1998/99: jogos 210 -> 219; gols 607 -> 625
+1999/00: sem_data 9 -> 4
+2000/01: 3º Perth Glory -> Sydney Olympic; jogos 244 -> 249; gols 797 -> 809; n_clas 15 -> 16; sem_data 0 -> 29
+2002/03: 3º Parramatta Power -> Adelaide City
+2007/08: 3º Sydney FC -> Brisbane Roar
+2009/10: 3º Gold Coast United -> Wellington Phoenix
+2010/11: 3º Adelaide United -> Gold Coast United
+2019/20: 3º Wellington Phoenix -> Western United de Melbourne
+2020/21: 3º Central Coast Mariners -> Adelaide United
+clubes novos: ['Eastern Pride']; sumidos: ['Falcons 2000']
+rebaixados sumidos: []
+rebaixados novos: [('1979', 'Sydney Olympic'), ('1981', 'Blacktown City'), ('1984', 'Parramatta FC'), ('1985', 'Penrith City'), ('1989/90', 'Blacktown City'), ('1989/90', 'West Adelaide'), ('1990/91', 'St George'), ('1990/91', 'Sunshine George Cross'), ('1990/91', 'Wollongong United'), ('1991/92', 'APIA Leichhardt'), ('1992/93', 'Preston Lions'), ('1993/94', 'Newcastle Breakers')]
+jogos (temporada+mandante+visitante+placar) que sumiram: 157; novos: 2084
+  sumiram por temporada: 1987 1, 1994/95 2, 1996/97 26, 1997/98 26, 1998/99 31, 1999/00 34, 2000/01 36, 2001/02 1
+  novos por temporada: 1985 264, 1987 1, 1988 182, 1989 182, 1989/90 188, 1990/91 188, 1991/92 182, 1992/93 182, 1993/94 182, 1994/95 158, 1995/96 198, 1996/97 26, 1997/98 35, 1998/99 40, 1999/00 34, 2000/01 41, 2001/02 1
+datas que existiam e sumiram (mesmo id e clubes): 2000/01 18
+datas mudadas (mesmo id e clubes): 1998/99 3, 1999/00 7, 2000/01 8, 2001/02 2, 2010/11 1, 2018/19 1, 2021/22 2, 2023/24 3
+varredura: clube x ele mesmo []; ano 0000 []; nome só dígitos set(); caractere quebrado set()
+jogo repetido (mesmo dia, mesmos clubes): []
+clube com 2 jogos no mesmo dia: 0 []
+vice em edição sem campeão (D-31): []
+
+===== uzb-1 (8f85e2e70 x atual) =====
+total jogos 7813 -> 7902; classificação 539 -> 539; edições 35 -> 35
+1995: sem_data 7 -> 8
+1996: jogos 237 -> 240; gols 770 -> 778; sem_data 0 -> 3
+1997: jogos 242 -> 306; gols 926 -> 1095; sem_data 62 -> 206
+1998: sem_data 0 -> 135
+1999: jogos 239 -> 240; gols 790 -> 791; sem_data 0 -> 1
+2000: jogos 370 -> 380; gols 1244 -> 1281; sem_data 180 -> 190
+2001: jogos 295 -> 306; gols 1003 -> 1044; sem_data 0 -> 12; rebaixados 4 -> 3
+2005: rebaixados 2 -> 0
+2011: gols 451 -> 452
+2012: gols 459 -> 460
+2017: rebaixados 2 -> 3
+2021: rebaixados 2 -> 3
+2022: rebaixados 2 -> 3
+2024: rebaixados 1 -> 2
+clubes novos: ['Chirchiq']; sumidos: []
+rebaixados sumidos: [('1995', 'Kimyogar Chirchiq'), ('2001', 'Surkhon Termez'), ('2004', 'Dinamo Samarqand'), ('2005', 'Shurtan Guzar'), ('2005', 'Sogdiana Jizzakh')]
+rebaixados novos: [('1995', 'Chirchiq'), ('2004', 'Surkhon Termez'), ('2017', "Mash'al Mubarek"), ('2021', "Mash'al Mubarek"), ('2022', 'Lokomotiv Tashkent'), ('2024', 'Olympic Tashkent')]
+jogos (temporada+mandante+visitante+placar) que sumiram: 134; novos: 223
+  sumiram por temporada: 1992 32, 1993 30, 1994 30, 1995 30, 2000 1, 2001 6, 2002 2, 2005 1, 2011 1, 2012 1
+  novos por temporada: 1992 32, 1993 30, 1994 30, 1995 30, 1996 3, 1997 64, 1999 1, 2000 11, 2001 17, 2002 2, 2005 1, 2011 1, 2012 1
+datas que existiam e sumiram (mesmo id e clubes): 1998 135
+datas mudadas (mesmo id e clubes): 2016 1, 2020 8, 2025 1
+varredura: clube x ele mesmo []; ano 0000 []; nome só dígitos set(); caractere quebrado set()
+jogo repetido (mesmo dia, mesmos clubes): []
+clube com 2 jogos no mesmo dia: 1 [('2001-11-07', 'Akademiya Tashkent')]
+vice em edição sem campeão (D-31): []

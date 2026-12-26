@@ -1,0 +1,21 @@
+  [à mão] cub-1 1997 - La Habana x Holguín vit_m | página: 'Ciudad         bt  Holguin'
+  [à mão] cub-1 2002/03 2002-11-16 Camagüey x La Habana vit_v | página: 'Camagüey        lt  Ciudad LH'
+  [à mão] cub-1 2002/03 2002-11-20 Cienfuegos x La Habana vit_m | página: 'Cienfuegos      bt  Ciudad LH'
+  [à mão] guy-1 2000/01 2000-10-05 Georgetown FC x Camptown vit_m | página: 'GFC             bt      Camptown'
+  [à mão] lca-1 2000 - Orion (Santa Lúcia) x Square United vit_v | página: 'Square United (Vieux Fort)      drw  bt    Orion (Gros Ilet)'
+  [à mão] lca-1 2000 - Roots Alley Ballers x Nyabinghi vit_m | página: 'Roots Alley Ballers (Vieux Fort)   bt      Niabinghi (Marchand)'
+  [à mão] atg-1 2009/10 2009-12-05 Smitty x All Saints United vit_v | página: 'Goldsmitty           lt  All Saints United'
+
+sur-1: 43 vit_m/vit_v; ok automático 40; à mão 0; mando do pacote diferente da ordem da página 0
+dom-1: 5 vit_m/vit_v; ok automático 5; à mão 0; mando do pacote diferente da ordem da página 0
+cub-1: 81 vit_m/vit_v; ok automático 77; à mão 3; mando do pacote diferente da ordem da página 0
+guy-1: 11 vit_m/vit_v; ok automático 10; à mão 1; mando do pacote diferente da ordem da página 0
+pur-1: 2 vit_m/vit_v; ok automático 2; à mão 0; mando do pacote diferente da ordem da página 0
+lca-1: 8 vit_m/vit_v; ok automático 6; à mão 2; mando do pacote diferente da ordem da página 0
+atg-1: 56 vit_m/vit_v; ok automático 55; à mão 1; mando do pacote diferente da ordem da página 0
+vin-1: 9 vit_m/vit_v; ok automático 9; à mão 0; mando do pacote diferente da ordem da página 0
+TOTAL 215; ok 204; problemas 4
+  PROBLEMA sur-1 2001/02 - HOB x SV Moengotapoe vit_m rsssf:suri01:272: sem bt/lt na linha: 'HOB               - SV Moengotapoe    HOB won' (viz: 'Round 26 | HOB               - SV Moengotapoe    HOB won | Inter Moengotapoe - DEGO              draw | Jai Hind          - Young Rhythm      draw')
+  PROBLEMA sur-1 2001/02 - Ricanaumoffo x Leo Victor vit_v rsssf:suri01:275: sem bt/lt na linha: 'Ricanaumoffo      - Leo Victor        Leo Victor won' (viz: "Jai Hind          - Young Rhythm      draw | Ricanaumoffo      - Leo Victor        Leo Victor won | Royal'95          - SNL               1-1 | Transvaal         - Nacional          Nacional won")
+  PROBLEMA sur-1 2001/02 - Transvaal de Paramaribo x FCS Nacional vit_v rsssf:suri01:277: sem bt/lt na linha: 'Transvaal         - Nacional          Nacional won' (viz: "Royal'95          - SNL               1-1 | Transvaal         - Nacional          Nacional won | Voorwaarts        - Robinhood         1-0 | ")
+  PROBLEMA cub-1 2002/03 2003-01-11 Sancti Spíritus x Provincia de La Habana vit_m rsssf:cuba03:438: a linha parece W.O. de verdade: 'Sancti Spíritus bt  Provincia LH     [awarded 3-0?]'
