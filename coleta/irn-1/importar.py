@@ -37,7 +37,7 @@ sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_irn import CIDADE_POR_ANO, CLUBES, clube  # noqa: E402
-from explicacoes import (AWD, DATA_EXTRA, GOLS_EXTRA, JOGO_CORRIGE, JOGOS_EXTRA, MANDO_RSSSF, PENALTIS,  # noqa: E402
+from explicacoes import (AWD, DATA_EXTRA, DATA_RSSSF, GOLS_EXTRA, JOGO_CORRIGE, JOGOS_EXTRA, MANDO_RSSSF, PENALTIS,  # noqa: E402
                          TABELA_RSSSF, ARTILHEIRO_EN)
 
 RAIZ = AQUI.parent.parent
@@ -184,6 +184,10 @@ def edicao(of: dict) -> dict:
         if m_r:   # mando trocado na RSSSF (pendência de fonte 2): os autores trocam de lado junto
             j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"], lados_trocados=True)
             j["obs"].append("corrigido: " + m_r)
+        d_r = DATA_RSSSF.get((fim, j["data"], j["mandante"], j["visitante"])) if j["fonte"] == "RSSSF" else None
+        if d_r:   # data herdada de outro cabeçalho (RC5-213); a ordem do id fica a de antes
+            j.update(data_ordem=j["data"], data=d_r[0], corrigido=True)
+            j["obs"].append("corrigido: " + d_r[1])
         if j["fonte"] != "ogol":
             continue
         c = JOGO_CORRIGE.get((fim, j["data"], j["mandante"], j["visitante"]))
@@ -526,7 +530,8 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else
                                      "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{fim}-{k:04d}"
             obs = list(j["obs"])

@@ -122,6 +122,15 @@ TABELA_RSSSF = {
 _MANDO = ("a RSSSF dá {m} x {v} nos dois turnos; a tabela de resultados da Wikipédia en ({p}) dá {v} {gv}-{gm} {m} neste jogo "
           "e o outro como a RSSSF: fica o mando da Wikipédia en, com o mesmo placar (pendência de fonte 2)")
 MANDO_RSSSF = {}
+# parecer da revisão de 26/12/2026 (RC5-213): na rodada 22 de 2004/05 (iran05) o jogo vem depois de "[date?]" e o leitor
+# herdava o 15/05 do cabeçalho anterior (os dois clubes jogaram outro jogo nesse dia, pela rodada 25). O transfermarkt
+# (data/coleta/irn-1/transfermarkt/2004.json: Pegah Gilan 1-1 Saba Battery, rodada 22) dá 05/03/2005, o dia principal da
+# rodada na RSSSF ([Mar 5]). Chave (fim, data lida, mandante, visitante) -> (data, motivo); a ordem (e o id) não muda
+DATA_RSSSF = {
+    (2005, "2005-05-15", "Damash Gilan", "Saba Battery"): (
+        "2005-03-05", "a RSSSF dá \"[date?]\" (o leitor herdava o 15/05 do jogo de cima, dia em que os dois jogaram a "
+                      "rodada 25); o transfermarkt dá 05/03/2005, o dia da rodada 22 na RSSSF (RC5-213)"),
+}
 for _fim, _d, _m, _v, _gm, _gv, _p in (
         (1999, "1998-09-18", "Esteghlal", "Sanat Naft", 1, 1, "1998–99 Azadegan League"),
         (1999, "1999-03-08", "Shahrdari Tabriz", "Pas Tehran", 0, 0, "1998–99 Azadegan League"),

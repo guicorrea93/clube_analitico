@@ -1359,7 +1359,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0216,2004/05,Liga,,28,2005-05-10,,Bargh Shiraz,Saba Battery,1,0,,,,,,,RSSSF,iran2005,,
 2005-0217,2004/05,Liga,,25,2005-05-13,,Esteghlal Ahvaz,Zob Ahan,1,2,,,,,,,RSSSF,iran2005,,
 2005-0218,2004/05,Liga,,22,2005-05-15,,Persepolis,Sepahan,1,2,,,,,,,RSSSF,iran2005,,
-2005-0219,2004/05,Liga,,22,2005-05-15,,Damash Gilan,Saba Battery,1,1,,,,,,,RSSSF,iran2005,,
+2005-0219,2004/05,Liga,,22,2005-03-05,,Damash Gilan,Saba Battery,1,1,,,,,,,RSSSF,iran2005,,"corrigido: a RSSSF dá ""[date?]"" (o leitor herdava o 15/05 do jogo de cima, dia em que os dois jogaram a rodada 25); o transfermarkt dá 05/03/2005, o dia da rodada 22 na RSSSF (RC5-213)"
 2005-0220,2004/05,Liga,,25,2005-05-15,,Saba Battery,Aboomoslem,0,0,,,,,,,RSSSF,iran2005,,
 2005-0221,2004/05,Liga,,25,2005-05-15,,Damash Gilan,Pas Tehran,2,2,,,,,,,RSSSF,iran2005,,
 2005-0222,2004/05,Liga,,26,2005-05-20,,Foolad,Esteghlal Ahvaz,2,0,,,,,,,RSSSF,iran2005,,
