@@ -296,3 +296,6 @@ RC5-294,BR6-N12,bra-ma-1,baixa,coleta-brasil
 RC5-295,BR6-N13,bra-ma-1,baixa,coleta-brasil
 RC5-296,BR6-N14,bra-ma-1,baixa,coleta-brasil
 RC5-297,BR6-N15,bra-pb-1,baixa,coleta-brasil
+RC5-298,T9-N01,gui-1,media,coleta-africa
+RC5-299,T9-N02,msr-1,baixa,banco-painel
+RC5-300,T9-N03,swe-1; tur-1; blz-1; col-2; tca-1; arg-1 e mais 27,baixa,banco-painel

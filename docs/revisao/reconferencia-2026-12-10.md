@@ -469,3 +469,14 @@ Abertos por dono: América do Sul 270, Brasil 173, Europa 140, banco e painel 11
 `achados.csv` em 26/12 (2): 3212 achados, 750 abertos (61 altos, 299 médios, 390 baixos), 1988 corrigidos, 474
 `nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 112, África 19, Oceania 18,
 Ásia 16, CONCACAF 6.
+
+## 22. Conferência de 82cbcee8 do agente 1 (26/12/2026)
+
+- **T9:** 30 ids: 26 corrigidos (RC5-214 a 217, BOT1-013, GUI1-018 e mais 20), 4 abertos (escudos de skn, grn, ber, tga).
+  Site = GitHub nas 161; as 41 recargas e as 30 subidas iguais ao pacote do commit indicado; nada fora da LIBERADAS no ar.
+  Novos: RC5-298 (médio, gui-1 2008/09, coleta África: jogos incompletos sem marca), RC5-299 e RC5-300 (baixos, painel).
+- Recados: 26/12 (3) ao agente 1 e 26/12 (2) à África. Scripts e provas: `revisao/RC6/T9/`.
+
+`achados.csv` em 26/12 (3): 3215 achados, 728 abertos (61 altos, 295 médios, 372 baixos), 2013 corrigidos, 474
+`nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 89, África 20, Oceania 18,
+Ásia 16, CONCACAF 6.
