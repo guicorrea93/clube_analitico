@@ -586,12 +586,6 @@ CAN;ON;Ontário;província
 CAN;QC;Quebec;província
 CAN;BC;Colúmbia Britânica;província
 CAN;AB;Alberta;província
-CAN;MB;Manitoba;província
-CAN;SK;Saskatchewan;província
-CAN;NB;Nova Brunswick;província
-CAN;NS;Nova Escócia;província
-CAN;PE;Ilha do Príncipe Eduardo;província
-CAN;NL;Terra Nova e Labrador;província
 PAN;1;Bocas del Toro;província
 PAN;2;Coclé;província
 PAN;3;Colón;província
@@ -602,7 +596,6 @@ PAN;7;Los Santos;província
 PAN;8;Panamá;província
 PAN;9;Veraguas;província
 PAN;10;Panamá Oeste;província
-PAN;KY;Guna Yala (Kuna Yala);comarca
 JAM;KSAFA;Kingston e St Andrew (KSAFA);associação regional
 JAM;SCC;Confederação Centro-Sul (Clarendon, Manchester, St Catherine e St Elizabeth);confederação
 JAM;ECC;Confederação Leste (Portland, St Ann, St Mary e St Thomas);confederação

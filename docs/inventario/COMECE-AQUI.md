@@ -306,7 +306,7 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 4 (CONCACAF), bloco 1: feito em 25/12/2026.** A revisão das dúvidas ainda não foi feita.
+**Etapa 4 (CONCACAF), bloco 1: feito em 25/12/2026.** No GitHub: c23692dd1. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-concacaf-bloco1.js`): as continentais e internacionais da CONCACAF, México,
   Estados Unidos, Canadá, Panamá e Costa Rica, Jamaica e Honduras, Curaçao com as Antilhas Holandesas (ANT, até 2010) e
   Haiti, na ordem do ranking da seção 3.1 de `coleta/comum-concacaf/COMECE-AQUI.md`. O bloco 2 fica com os outros 32
@@ -320,7 +320,13 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Total do inventário: 3.225 linhas, com 2.955 competições e 270 partes. Página da CONCACAF: 0,7 MB.
 - Decisões da junção, a conferência e as dúvidas das frentes em `duvidas.md`, "Etapa 4, CONCACAF, bloco 1".
 
-**Próximo passo:** a revisão das dúvidas do bloco 1; depois o bloco 2 da CONCACAF (Guatemala, El Salvador, Trinidad e Tobago,
+- **Revisão das dúvidas (25/12, revisor e aplicador por frente):** decisões em `concacaf-bloco1-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 1 da CONCACAF": total 2.942 competições e 273 partes; o bloco 1 ficou com 207
+  competições e 41 partes. Saíram as ligas amadoras do 4º nível dos EUA (a US Soccer só define três níveis), as copas
+  provinciais canadenses que só davam vaga no Challenge Trophy (amador desde 1963; ele, a Ontario Cup e a Province Cup ficam
+  até 1962) e um torneio centro-americano de convite.
+
+**Próximo passo:** o bloco 2 da CONCACAF (Guatemala, El Salvador, Trinidad e Tobago,
 Suriname, Nicarágua, República Dominicana, Guiana, as ilhas do Caribe e as 6 de fora da FIFA), com o mesmo desenho.
 
 **Etapa 3 (Oceania): feita em 25/12/2026.** No GitHub: 53631feef. A revisão das dúvidas está descrita abaixo.

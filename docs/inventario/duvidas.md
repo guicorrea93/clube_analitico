@@ -1476,6 +1476,37 @@ Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvida
 - **Formato:** as ligas de St. Louis com uf MO (Missouri) e o campeonato de Port-au-Prince com uf OU (departamento Ouest), em
   vez de códigos de cidade; a USISL com escopo nacional; a Terser Divishon intermitente; a Kopa Kòrsou com fim atual.
 
+### Revisão das dúvidas do bloco 1 da CONCACAF (25/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `concacaf-bloco1-decisoes.md`, nesta pasta. O inventário foi de 2.955 para 2.942 competições, com 273
+partes; o bloco 1 ficou com 207 competições e 41 partes (e uma linha MUNDO nova).
+- **Saíram:**
+  - nos EUA, a USL League Two, a NPSL e a UPSL (a US Soccer só define os três primeiros níveis; são amadoras, sem acesso, e
+    só dão vaga na U.S. Open Cup: a falta de acesso no país não muda a regra), a National Amateur Cup (só de amadores) e o
+    Supporters' Shield (troféu dos torcedores, não título da MLS);
+  - no Canadá, as 7 copas provinciais pequenas (só davam vaga no Challenge Trophy, amador desde 1963) e a CSL Second
+    Division (de reservas);
+  - o Torneo Grandes de Centroamérica (clubes convidados; a UNCAF só deu o aval), a Kopa Fedeprof de Curaçao, a 2ª e a 3ª
+    categorias de Port-au-Prince (de liga de cidade só entra a 1ª), o playoff hondurenho de 1928 (não oficial) e a liga de
+    Guna Yala (Panamá).
+- **Entraram:** no México, a Primera Ordinaria (acesso da Liga Mayor, 1931-1942), os 4 turnos da Liga Premier e a Copa
+  Promesas MX; no Panamá, as ligas de Chiriquí Occidente e de San Miguelito (lista oficial da FEPAFUT de 2021); a Copa Gran
+  Almirante Pedro Luis Brion (1979-1983, Curaçao x Venezuela, pais MUNDO).
+- **Cortes de período:** o Challenge Trophy, a Ontario Cup e a Province Cup só até 1962; a Canadian Soccer League (1998) só
+  até 2013 (desde 2014 é dissidente, fora da federação); a Kopa ABC termina em 2019; a Kopa Antiano em 2009.
+- **Mantidas:** os torneios com vagas por título ou posição, mesmo sem organizador conhecido (Campeonato Centroamericano de
+  1959-1961, organizado pela CCCF e pela NAFC; Copa Fraternidad; ABC Cup; North American Club Championship; Campeones Cup);
+  a CFU Club Championship e a Caribbean Cup separadas; as sub-regionais com escopo internacional; as 41 linhas da Jamaica
+  (as ligas de paróquia são o 4º e o 5º nível); a Premier A e a Premier B mexicanas no 3º nível; a Kopa Antiano à parte (os
+  pacotes cuw-1, aru-1 e bon-1 a deixam fora).
+- **Corrigidas:** 69 linhas.
+
+**Continuam abertas (detalhe em `concacaf-bloco1-decisoes.md`):** os torneios ABC de Rincon (2015 e 2017) e de Bonaire (2024),
+sem organizador (recomendação: fora); a Liga del Bajío e outras regionais mexicanas antes de 1943, e um campeonato nacional
+de reservas mexicano; as ligas provinciais canadenses antes de 1926; a Liga Provincial de Panamá de 1940 x a de Panamá Este;
+a Liga Intermedia de Honduras.
+
 ### Da conferência
 
 Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvidas decide; os já resolvidos na junção estão acima):
