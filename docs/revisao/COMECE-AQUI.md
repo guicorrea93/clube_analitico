@@ -97,8 +97,8 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (26/12/2026)
 
-- 3265 achados: 764 abertos (64 altos, 308 médios, 392 baixos), 2024 corrigidos, 477 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 89, Brasil 169, CONCACAF 6, África 20, Europa 140,
+- 3267 achados: 758 abertos (64 altos, 306 médios, 388 baixos), 2032 corrigidos, 477 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 83, Brasil 169, CONCACAF 6, África 20, Europa 140,
   América do Sul 270, Oceania 18, Ásia 52.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
@@ -162,7 +162,9 @@ Números de 03/12 (4ª rodada):
    6f89ec13 reconferidos; seção 21. 82cbcee8 do agente 1 conferido (seção 22).
    Ásia: ajustes de 25-26/12 nas 11 do site ou prontas reconferidos e 1ª revisão da qat-1 e da chn-1 1951-93 (seção 23;
    10 liberadas, chn-1 espera RC5-301 e D-249). Falta conferir: af0111b3c e 4bb9cb44b do Brasil.
-   Decisões até D-253, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
+   5a862453 do agente 1 conferido (seção 24; 178 no site; o Brasil subiu além do liberado, D-254: fica e a coleta
+   conserta RC5-269 primeiro).
+   Decisões até D-255, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

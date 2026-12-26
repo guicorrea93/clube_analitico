@@ -186,6 +186,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-251 (Ásia, uzb-1, 26/12):** hora de 2018 a 2026 do pfl.uz só onde o transfermarkt dá a mesma hora (D); sem hora nos outros, com nota; fora de 12:00-23:00, sempre sem hora.
 - **D-252 (Ásia, kor-1, 26/12):** rodada de 1984 a 2012 pelo calendário da Wikipédia ko (A); jogo adiado fica na rodada original; onde a ko não tem, fica como hoje.
 - **D-253 (Ásia, qat-1, 26/12):** artilheiro com o nome confirmado e o número de uma fonte só: fica o número da lista oficial (qsl.qa), ou o da soma quando ela cobre 95% ou mais dos gols (A); as outras fontes na observação.
+- **D-254 (Brasil, 26/12):** o agente 1 (5a862453) subiu ES, AP, DF, MS, RR, RO, RN, PB, MA e SE e recarregou SP, PA, SC e Série C pelo dfd9b513 sem a liberação da revisão (RC5-269 vice de SC 1931 no ar). Resposta: deixar no ar; a coleta Brasil conserta primeiro RC5-269 e as regressões, e o agente 1 recarrega quando a revisão liberar.
+- **D-255 (painel, 26/12):** a nota "data entre ..." (D-228) aparece na aba Jogos no lugar da data, nos jogos sem data; numa etapa própria do agente 1, conferida pela revisão depois.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3960,6 +3962,13 @@ Perguntas da coleta Ásia (recados de 25/12) e da revisão de 26/12 (AS6, AS7, A
 
 Provas completas: revisao/RC6/brutos/decisoes_AS6.md, decisoes_AS7.md, decisoes_AS9.md e decisoes_QAT1.md. Ids: RC5-305
 (D-249), RC5-306 (D-250), UZB1-020 (D-251), QAT1-010 (D-253).
+
+## Decisões novas (26/12/2026, site: Brasil fora da liberação e nota da D-228)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-254 | estaduais do Brasil | 10 estaduais subidos e SP, PA, SC e Série C recarregados (5a862453) sem a liberação da revisão: desfazer ou deixar? | deixar no ar e consertar rápido (**respondida 26/12**) |
+| D-255 | painel | Mostrar a nota "data entre ..." na aba Jogos, nos jogos sem data | sim, numa etapa própria (**respondida 26/12**) |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

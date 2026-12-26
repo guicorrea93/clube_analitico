@@ -499,3 +499,17 @@ Abertos por dono: América do Sul 270, Brasil 173, Europa 140, banco e painel 11
 `achados.csv` em 26/12 (4): 3265 achados, 764 abertos (64 altos, 308 médios, 392 baixos), 2024 corrigidos, 477
 `nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 89, Ásia 52, África 20,
 Oceania 18, CONCACAF 6.
+
+## 24. Conferência de 5a862453 do agente 1 e Brasil fora da liberação (26/12/2026)
+
+- **T10:** site = GitHub nas 178; as 53 recargas e subidas iguais ao pacote do commit (Ásia 10, Oceania 12, Brasil 31 pelo
+  dfd9b513); nada fora da LIBERADAS; nenhuma regressão desde 82cbcee8. 18 ids: 8 corrigidos, 10 abertos; novos RC5-335
+  (baixo, escudos da Ásia nova) e RC5-336 (médio, 3º com título dividido entre 3 ou mais).
+- **Fora da liberação:** o 5a862453 subiu ES, AP, DF, MS, RR, RO, RN, PB, MA e SE e recarregou SP, PA, SC e Série C, que
+  esperavam; no ar: RC5-269 (alto, SC 1931 vice), RC5-270, RC5-273, RC5-241, D-183, D-184, D-186 não aplicadas. D-254: fica
+  no ar e a coleta Brasil conserta primeiro. D-255: a nota "data entre" na aba Jogos (etapa própria).
+- Recados: 26/12 (5) e (6) ao agente 1, 26/12 (2) à coleta Brasil. Scripts: `revisao/RC6/T10/`.
+
+`achados.csv` em 26/12 (5): 3267 achados, 758 abertos (64 altos, 306 médios, 388 baixos), 2032 corrigidos, 477
+`nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 83, Ásia 52, África 20,
+Oceania 18, CONCACAF 6.

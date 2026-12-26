@@ -1,0 +1,8 @@
+bandeira com 2+ países: {'bandeiras/cz.png': {'Tchecoslováquia', 'Tchéquia'}}
+sem bandeira: ['Saint-Martin']
+código com ISO2 diferente do esperado: nenhum
+ISO2 repetido no BANDEIRA: {'cz': ['CZE', 'TCH']}
+au.png igual ao flagcdn 1fc19c0e59a71588
+my.png igual ao flagcdn 42fb1c832e2282bb
+th.png igual ao flagcdn 3f8d89e49397e7fe
+uz.png igual ao flagcdn 74a9b211ccd1a24f

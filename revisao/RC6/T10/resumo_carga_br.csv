@@ -1,0 +1,25 @@
+competicao,temporada,item,n,exemplo
+bra-al-1,1953,painel_tab_sobra,1,Ferroviário-AL (pos 1) no painel e fora da classificação do pacote
+bra-ba-1,1938,painel_tab_sobra,1,Botafogo-BA (pos 1) no painel e fora da classificação do pacote
+bra-ce-1,1992,painel_terceiro,1,pacote (3º da tabela) None | painel Guarani de Juazeiro
+bra-mg-1,1956,painel_terceiro,1,pacote (3º da tabela) None | painel Democrata-SL
+bra-pb-1,1975,painel_terceiro,1,pacote (3º da tabela) None | painel Auto Esporte
+bra-pi-1,1975,painel_terceiro,1,pacote (3º da tabela) None | painel Flamengo-PI
+bra-pr-1,1980,painel_terceiro,1,pacote (3º da tabela) None | painel Londrina
+bra-rj-1,1907,painel_terceiro,1,pacote (3º da tabela) None | painel Football and Athletic
+bra-rn-1,1921,painel_tab_sobra,1,ABC (pos 1) no painel e fora da classificação do pacote
+bra-rn-1,1925,painel_tab_sobra,1,ABC (pos 1) no painel e fora da classificação do pacote
+bra-rn-1,1926,painel_tab_sobra,1,ABC (pos 1) no painel e fora da classificação do pacote
+bra-rn-1,1920,painel_terceiro,1,pacote (3º da tabela) None | painel Atlético Potiguar
+bra-rs-1,1918,painel_tab_sobra,2,14 de Julho (pos 1) no painel e fora da classificação do pacote
+bra-se-1,1982,painel_terceiro,1,pacote (3º da tabela) None | painel Confiança
+bra-serie-c,1988,painel_acesso,1,pacote ['União São João'] | painel []
+bra-serie-c,1990,painel_acesso,1,pacote ['Atlético-GO'] | painel []
+bra-serie-c,1992,painel_acesso,1,pacote ['Tuna Luso'] | painel []
+bra-sp-1,1951,info_D38,1,XV de Jaú: jogou e está fora da classificação final do pacote; painel lista embaixo (D-38)
+bra-sp-1,1978,info_D38,1,Velo Clube: jogou e está fora da classificação final do pacote; painel lista embaixo (D-38)
+bra-sp-1,1979,info_D38,1,Santo André: jogou e está fora da classificação final do pacote; painel lista embaixo (D-38)
+bra-sp-1,1980,info_D38,1,Catanduvense: jogou e está fora da classificação final do pacote; painel lista embaixo (D-38)
+bra-sp-1,2002,info_D38,1,Francana: jogou e está fora da classificação final do pacote; painel lista embaixo (D-38)
+bra-sp-1,2003,info_D38,1,Atlético Sorocaba: jogou e está fora da classificação final do pacote; painel lista embaixo (D-38)
+bra-sp-2,1993,painel_terceiro,1,pacote (3º da tabela) Bandeirante-SP | painel None

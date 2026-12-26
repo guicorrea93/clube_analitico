@@ -1,0 +1,436 @@
+ref=5a862453 LIBERADAS=176 seletor=178 so_LIBERADAS=[] so_seletor=['bra-serie-a', 'bra-serie-b'] dados_82cbcee8=161 dados_ref=178 sairam=[] entraram=['aus-1', 'bra-ac-1', 'bra-ap-1', 'bra-df-1', 'bra-es-1', 'bra-ma-1', 'bra-ms-1', 'bra-pb-1', 'bra-pi-1', 'bra-rn-1', 'bra-ro-1', 'bra-rr-1', 'bra-se-1', 'bra-to-1', 'mas-1', 'tha-1', 'uzb-1'] fora_LIB=140
+index.html	igual-tirando-CRLF	1d2b1cf08093a8d1	
+aia-1.js	igual-tirando-CRLF	5655c94c644dda95	5655c94c644dda95	LIB SEL 82C
+alg-1.js	igual-tirando-CRLF	9b22f8b70dd2cf38	9b22f8b70dd2cf38	LIB SEL 82C
+ang-1.js	igual-tirando-CRLF	f37a6600a0b383ab	f37a6600a0b383ab	LIB SEL 82C
+arg-1.js	igual-tirando-CRLF	53aa30d66de2cbd0	53aa30d66de2cbd0	LIB SEL 82C
+arg-2.js	igual-tirando-CRLF	af3f9d2f55e6aa42	af3f9d2f55e6aa42	LIB SEL 82C
+arg-copa.js	igual-tirando-CRLF	46d17483823546a5	46d17483823546a5	LIB SEL 82C
+aru-1.js	igual-tirando-CRLF	f82af8a8020e8a4e	f82af8a8020e8a4e	LIB SEL 82C
+asa-1.js	igual-tirando-CRLF	287eda83c19212c6	287eda83c19212c6	LIB SEL 82C
+asa-2.js	igual-tirando-CRLF	e02dcb1b5b42ac65	e02dcb1b5b42ac65	LIB SEL 82C
+asa-copa.js	igual-tirando-CRLF	f21ccaca95651249	f21ccaca95651249	LIB SEL 82C
+atg-1.js	igual-tirando-CRLF	b9c07ef25973a91e	b9c07ef25973a91e	LIB SEL 82C
+aus-1.js	igual-tirando-CRLF	4579c34e8f944924	4579c34e8f944924	LIB SEL
+aut-1.js	igual-tirando-CRLF	32735d409100d4d3	32735d409100d4d3	LIB SEL 82C
+bah-1.js	igual-tirando-CRLF	0d2ca07ab71e116c	0d2ca07ab71e116c	LIB SEL 82C
+bel-1.js	igual-tirando-CRLF	bf12afaf34b5987f	bf12afaf34b5987f	LIB SEL 82C
+ber-1.js	igual-tirando-CRLF	c8c002177ac7d24e	c8c002177ac7d24e	LIB SEL 82C
+blz-1.js	igual-tirando-CRLF	ac8c8fb878d7d541	ac8c8fb878d7d541	LIB SEL 82C
+bol-1.js	igual-tirando-CRLF	f9f453d38d1bf63f	f9f453d38d1bf63f	LIB SEL 82C
+bon-1.js	igual-tirando-CRLF	dd3408cd6dd92a7b	dd3408cd6dd92a7b	LIB SEL 82C
+bot-1.js	igual-tirando-CRLF	7f331048409b15eb	7f331048409b15eb	LIB SEL 82C
+bra-ac-1.js	igual-tirando-CRLF	a6e9411793ade4c3	a6e9411793ade4c3	LIB SEL
+bra-al-1.js	igual-tirando-CRLF	f38dd897ea50dae7	f38dd897ea50dae7	LIB SEL 82C
+bra-am-1.js	igual-tirando-CRLF	deed7b8fd5c46477	deed7b8fd5c46477	LIB SEL 82C
+bra-ap-1.js	igual-tirando-CRLF	ca0a099c5e5757c4	ca0a099c5e5757c4	LIB SEL
+bra-ba-1.js	igual-tirando-CRLF	787d2363f99a6fe0	787d2363f99a6fe0	LIB SEL 82C
+bra-ce-1.js	igual-tirando-CRLF	23c8ca952c9925da	23c8ca952c9925da	LIB SEL 82C
+bra-copa-do-brasil.js	igual-tirando-CRLF	4bf69cf62fbb3185	4bf69cf62fbb3185	LIB SEL 82C
+bra-df-1.js	igual-tirando-CRLF	935416779e83b3ff	935416779e83b3ff	LIB SEL
+bra-es-1.js	igual-tirando-CRLF	fa4b5453ef97ffc5	fa4b5453ef97ffc5	LIB SEL
+bra-go-1.js	igual-tirando-CRLF	b9593a172c08687f	b9593a172c08687f	LIB SEL 82C
+bra-ma-1.js	igual-tirando-CRLF	69e313d3298611ed	69e313d3298611ed	LIB SEL
+bra-mg-1.js	igual-tirando-CRLF	1c88cc09521ebf1b	1c88cc09521ebf1b	LIB SEL 82C
+bra-ms-1.js	igual-tirando-CRLF	342e2f98e9d69093	342e2f98e9d69093	LIB SEL
+bra-mt-1.js	igual-tirando-CRLF	63af71dff025d6b3	63af71dff025d6b3	LIB SEL 82C
+bra-pa-1.js	igual-tirando-CRLF	ae6885b4e55f7fe2	ae6885b4e55f7fe2	LIB SEL 82C
+bra-pb-1.js	igual-tirando-CRLF	b41f7c3ee27ce863	b41f7c3ee27ce863	LIB SEL
+bra-pe-1.js	igual-tirando-CRLF	1f0f44226079470e	1f0f44226079470e	LIB SEL 82C
+bra-pi-1.js	igual-tirando-CRLF	fea7a617ceebfd5d	fea7a617ceebfd5d	LIB SEL
+bra-pr-1.js	igual-tirando-CRLF	7a96d3a7642de481	7a96d3a7642de481	LIB SEL 82C
+bra-rj-1.js	igual-tirando-CRLF	4dba42b6e6afda00	4dba42b6e6afda00	LIB SEL 82C
+bra-rn-1.js	igual-tirando-CRLF	1f87958f7955e856	1f87958f7955e856	LIB SEL
+bra-ro-1.js	igual-tirando-CRLF	06f8f77511218cec	06f8f77511218cec	LIB SEL
+bra-rr-1.js	igual-tirando-CRLF	e224a64f1bd22c04	e224a64f1bd22c04	LIB SEL
+bra-rs-1.js	igual-tirando-CRLF	e31900985935b151	e31900985935b151	LIB SEL 82C
+bra-sc-1.js	igual-tirando-CRLF	87d0d42a4d3bb225	87d0d42a4d3bb225	LIB SEL 82C
+bra-se-1.js	igual-tirando-CRLF	f7e22abaac53e13d	f7e22abaac53e13d	LIB SEL
+bra-serie-a.js	igual-tirando-CRLF	0571e8e174deb10b	0571e8e174deb10b	 SEL 82C
+bra-serie-b.js	igual-tirando-CRLF	a1dfdb1a73dbb5ea	a1dfdb1a73dbb5ea	 SEL 82C
+bra-serie-c.js	igual-tirando-CRLF	d90fbf0b80f4ab74	d90fbf0b80f4ab74	LIB SEL 82C
+bra-serie-d.js	igual-tirando-CRLF	e8dd71cd6f93570c	e8dd71cd6f93570c	LIB SEL 82C
+bra-sp-1.js	igual-tirando-CRLF	959e9ad910f06d4e	959e9ad910f06d4e	LIB SEL 82C
+bra-sp-2.js	igual-tirando-CRLF	7820165bf70e5dab	7820165bf70e5dab	LIB SEL 82C
+bra-to-1.js	igual-tirando-CRLF	c752b9f23e7cb76a	c752b9f23e7cb76a	LIB SEL
+brb-1.js	igual-tirando-CRLF	7a6e6660b2b39bdd	7a6e6660b2b39bdd	LIB SEL 82C
+can-1.js	igual-tirando-CRLF	60bbbae056e5e4cd	60bbbae056e5e4cd	LIB SEL 82C
+cay-1.js	igual-tirando-CRLF	12cf367e111868fc	12cf367e111868fc	LIB SEL 82C
+cgo-1.js	igual-tirando-CRLF	50ee9cf9127b58f8	50ee9cf9127b58f8	LIB SEL 82C
+chi-1.js	igual-tirando-CRLF	fface740680fb816	fface740680fb816	LIB SEL 82C
+chi-copa.js	igual-tirando-CRLF	10c1366cba3a8c55	10c1366cba3a8c55	LIB SEL 82C
+civ-1.js	igual-tirando-CRLF	cc586e1931ffa9d3	cc586e1931ffa9d3	LIB SEL 82C
+cmr-1.js	igual-tirando-CRLF	1db9dacea96d0939	1db9dacea96d0939	LIB SEL 82C
+cod-1.js	igual-tirando-CRLF	e241f4c411177872	e241f4c411177872	LIB SEL 82C
+cok-1.js	igual-tirando-CRLF	2a55c20c6cde263a	2a55c20c6cde263a	LIB SEL 82C
+cok-copa.js	igual-tirando-CRLF	8731f52847a558f7	8731f52847a558f7	LIB SEL 82C
+col-1.js	igual-tirando-CRLF	cc832959ffad5089	cc832959ffad5089	LIB SEL 82C
+col-2.js	igual-tirando-CRLF	180a4265998ba78e	180a4265998ba78e	LIB SEL 82C
+col-copa.js	igual-tirando-CRLF	08493d5b5eebed00	08493d5b5eebed00	LIB SEL 82C
+crc-1.js	igual-tirando-CRLF	ee8e4cc63d2b9394	ee8e4cc63d2b9394	LIB SEL 82C
+cro-1.js	igual-tirando-CRLF	922b6d21d5e29726	922b6d21d5e29726	LIB SEL 82C
+cub-1.js	igual-tirando-CRLF	9006d6dc18b479c8	9006d6dc18b479c8	LIB SEL 82C
+cuw-1.js	igual-tirando-CRLF	131015722b900a2f	131015722b900a2f	LIB SEL 82C
+cyp-1.js	igual-tirando-CRLF	3d3fb8fffe4e3fa9	3d3fb8fffe4e3fa9	LIB SEL 82C
+cze-1.js	igual-tirando-CRLF	aba999eeaa90e049	aba999eeaa90e049	LIB SEL 82C
+den-1.js	igual-tirando-CRLF	cffe00c23cee467c	cffe00c23cee467c	LIB SEL 82C
+dma-1.js	igual-tirando-CRLF	1a851ad62501a4cf	1a851ad62501a4cf	LIB SEL 82C
+dom-1.js	igual-tirando-CRLF	3dcb6315ba5c33b8	3dcb6315ba5c33b8	LIB SEL 82C
+ecu-1.js	igual-tirando-CRLF	c8246b015d726289	c8246b015d726289	LIB SEL 82C
+ecu-2.js	igual-tirando-CRLF	c03f767c44202deb	c03f767c44202deb	LIB SEL 82C
+ecu-copa.js	igual-tirando-CRLF	d3d669e3e143de28	d3d669e3e143de28	LIB SEL 82C
+egy-1.js	igual-tirando-CRLF	4eaf77d23506afb8	4eaf77d23506afb8	LIB SEL 82C
+eng-1.js	igual-tirando-CRLF	0181f9c7879e8595	0181f9c7879e8595	LIB SEL 82C
+esp-1.js	igual-tirando-CRLF	4a4c6a69b8bebc79	4a4c6a69b8bebc79	LIB SEL 82C
+fij-1.js	igual-tirando-CRLF	c3a5de183bc78aa5	c3a5de183bc78aa5	LIB SEL 82C
+fij-2.js	igual-tirando-CRLF	8ccbe044dc7888b0	8ccbe044dc7888b0	LIB SEL 82C
+fij-copa.js	igual-tirando-CRLF	aa3eeb80fcf9ab21	aa3eeb80fcf9ab21	LIB SEL 82C
+fra-1.js	igual-tirando-CRLF	3de2a97925a80a27	3de2a97925a80a27	LIB SEL 82C
+gdr-1.js	igual-tirando-CRLF	29fd8cb930772f0c	29fd8cb930772f0c	LIB SEL 82C
+ger-1.js	igual-tirando-CRLF	717109acd3ad006c	717109acd3ad006c	LIB SEL 82C
+gha-1.js	igual-tirando-CRLF	982df64325ea8ae3	982df64325ea8ae3	LIB SEL 82C
+glp-1.js	igual-tirando-CRLF	ef11ed2968e97191	ef11ed2968e97191	LIB SEL 82C
+gre-1.js	igual-tirando-CRLF	88445628f380246f	88445628f380246f	LIB SEL 82C
+grn-1.js	igual-tirando-CRLF	8b64d29242108255	8b64d29242108255	LIB SEL 82C
+gua-1.js	igual-tirando-CRLF	28598dd4a6b167a7	28598dd4a6b167a7	LIB SEL 82C
+guf-1.js	igual-tirando-CRLF	e6b22bba3d570f17	e6b22bba3d570f17	LIB SEL 82C
+gui-1.js	igual-tirando-CRLF	c0e4dbe463e5e3de	c0e4dbe463e5e3de	LIB SEL 82C
+guy-1.js	igual-tirando-CRLF	434f03f721e97f82	434f03f721e97f82	LIB SEL 82C
+hai-1.js	igual-tirando-CRLF	7983c400b62775bf	7983c400b62775bf	LIB SEL 82C
+hon-1.js	igual-tirando-CRLF	4147e9bad2d6b285	4147e9bad2d6b285	LIB SEL 82C
+hun-1.js	igual-tirando-CRLF	8a563334d3ccf426	8a563334d3ccf426	LIB SEL 82C
+irn-1.js	igual-tirando-CRLF	e213e68d9d3f4def	e213e68d9d3f4def	LIB SEL 82C
+ita-1.js	igual-tirando-CRLF	dc309d59d00f4c7a	dc309d59d00f4c7a	LIB SEL 82C
+jam-1.js	igual-tirando-CRLF	f40221d2b69c24e1	f40221d2b69c24e1	LIB SEL 82C
+jpn-1.js	igual-tirando-CRLF	4ffece4153b1deb4	4ffece4153b1deb4	LIB SEL 82C
+kir-1.js	igual-tirando-CRLF	7e4c180a910cdcfa	7e4c180a910cdcfa	LIB SEL 82C
+kor-1.js	igual-tirando-CRLF	e4eae3a40f311be9	e4eae3a40f311be9	LIB SEL 82C
+ksa-1.js	igual-tirando-CRLF	44d7e8a62bd4bfad	44d7e8a62bd4bfad	LIB SEL 82C
+lby-1.js	igual-tirando-CRLF	2c0dbbabe8f6dbc9	2c0dbbabe8f6dbc9	LIB SEL 82C
+lca-1.js	igual-tirando-CRLF	3e06ec77bcd5c742	3e06ec77bcd5c742	LIB SEL 82C
+mar-1.js	igual-tirando-CRLF	c8e4cde7e6ee612a	c8e4cde7e6ee612a	LIB SEL 82C
+mas-1.js	igual-tirando-CRLF	caeb936e20e23156	caeb936e20e23156	LIB SEL
+mex-1.js	igual-tirando-CRLF	734d0757ed36911d	734d0757ed36911d	LIB SEL 82C
+mli-1.js	igual-tirando-CRLF	b70d34dc6aedea37	b70d34dc6aedea37	LIB SEL 82C
+msr-1.js	igual-tirando-CRLF	abc11c69e186a9d3	abc11c69e186a9d3	LIB SEL 82C
+mtn-1.js	igual-tirando-CRLF	77377cea996c49d5	77377cea996c49d5	LIB SEL 82C
+mtq-1.js	igual-tirando-CRLF	537e32220f2a6753	537e32220f2a6753	LIB SEL 82C
+nca-1.js	igual-tirando-CRLF	6458bae7ab42f5da	6458bae7ab42f5da	LIB SEL 82C
+ncl-1.js	igual-tirando-CRLF	e25bede26e1572e5	e25bede26e1572e5	LIB SEL 82C
+ncl-copa.js	igual-tirando-CRLF	a405ac1a93d62eac	a405ac1a93d62eac	LIB SEL 82C
+ned-1.js	igual-tirando-CRLF	6e73b257b33139bc	6e73b257b33139bc	LIB SEL 82C
+nga-1.js	igual-tirando-CRLF	eaad2892690f6041	eaad2892690f6041	LIB SEL 82C
+nor-1.js	igual-tirando-CRLF	3491c38be08bad97	3491c38be08bad97	LIB SEL 82C
+nzl-1.js	igual-tirando-CRLF	f5622c21ce6b7b44	f5622c21ce6b7b44	LIB SEL 82C
+nzl-2.js	igual-tirando-CRLF	5e47637c9ab53442	5e47637c9ab53442	LIB SEL 82C
+nzl-copa.js	igual-tirando-CRLF	f346dc4d6eb427fe	f346dc4d6eb427fe	LIB SEL 82C
+pan-1.js	igual-tirando-CRLF	c21de79c9d11856e	c21de79c9d11856e	LIB SEL 82C
+par-1.js	igual-tirando-CRLF	c6b788e52f2749b5	c6b788e52f2749b5	LIB SEL 82C
+par-copa.js	igual-tirando-CRLF	f704ce6e12695db1	f704ce6e12695db1	LIB SEL 82C
+per-1.js	igual-tirando-CRLF	0fe4c578c5bce73f	0fe4c578c5bce73f	LIB SEL 82C
+png-1.js	igual-tirando-CRLF	080168f628fbb2f7	080168f628fbb2f7	LIB SEL 82C
+pol-1.js	igual-tirando-CRLF	770917926fbe30ac	770917926fbe30ac	LIB SEL 82C
+por-1.js	igual-tirando-CRLF	f84818e318edfb98	f84818e318edfb98	LIB SEL 82C
+pur-1.js	igual-tirando-CRLF	b5beb3a23b5535a3	b5beb3a23b5535a3	LIB SEL 82C
+qat-1.js	igual-tirando-CRLF	c5248b58b35dd834	c5248b58b35dd834	LIB SEL 82C
+rsa-1.js	igual-tirando-CRLF	1dd477c0e7ef869a	1dd477c0e7ef869a	LIB SEL 82C
+sam-1.js	igual-tirando-CRLF	b045eb579d838fe1	b045eb579d838fe1	LIB SEL 82C
+sam-2.js	igual-tirando-CRLF	6c8b20b256736e6b	6c8b20b256736e6b	LIB SEL 82C
+sam-copa.js	igual-tirando-CRLF	34e5e0c2fa32930e	34e5e0c2fa32930e	LIB SEL 82C
+sco-1.js	igual-tirando-CRLF	147f1462e3ee6a02	147f1462e3ee6a02	LIB SEL 82C
+sdn-1.js	igual-tirando-CRLF	c14fa4ba7548a0f5	c14fa4ba7548a0f5	LIB SEL 82C
+sen-1.js	igual-tirando-CRLF	e563e0b950db1994	e563e0b950db1994	LIB SEL 82C
+skn-1.js	igual-tirando-CRLF	1a2426364424b6ea	1a2426364424b6ea	LIB SEL 82C
+slv-1.js	igual-tirando-CRLF	aec7764b9473e2bc	aec7764b9473e2bc	LIB SEL 82C
+smn-1.js	igual-tirando-CRLF	c1cf6890fddb376c	c1cf6890fddb376c	LIB SEL 82C
+sol-1.js	igual-tirando-CRLF	c6af5bd2ad5f837b	c6af5bd2ad5f837b	LIB SEL 82C
+sol-copa.js	igual-tirando-CRLF	e76acbcefc13b6ae	e76acbcefc13b6ae	LIB SEL 82C
+sui-1.js	igual-tirando-CRLF	623868b93728f920	623868b93728f920	LIB SEL 82C
+sur-1.js	igual-tirando-CRLF	c321cafba528dde0	c321cafba528dde0	LIB SEL 82C
+swe-1.js	igual-tirando-CRLF	d59a4e368573b14a	d59a4e368573b14a	LIB SEL 82C
+sxm-1.js	igual-tirando-CRLF	17b4666772b7c17d	17b4666772b7c17d	LIB SEL 82C
+tah-1.js	igual-tirando-CRLF	bc73e17b3a6d378f	bc73e17b3a6d378f	LIB SEL 82C
+tah-2.js	igual-tirando-CRLF	61b2191e5cb2546b	61b2191e5cb2546b	LIB SEL 82C
+tah-copa.js	igual-tirando-CRLF	9cf8e5b350265221	9cf8e5b350265221	LIB SEL 82C
+tan-1.js	igual-tirando-CRLF	edd9c55abe7cf29f	edd9c55abe7cf29f	LIB SEL 82C
+tca-1.js	igual-tirando-CRLF	fdc58b0b0f1f8c73	fdc58b0b0f1f8c73	LIB SEL 82C
+tch-1.js	igual-tirando-CRLF	020c1cc109dba062	020c1cc109dba062	LIB SEL 82C
+tga-1.js	igual-tirando-CRLF	117a0479e77c6afc	117a0479e77c6afc	LIB SEL 82C
+tga-2.js	igual-tirando-CRLF	283ffa05a44a63d3	283ffa05a44a63d3	LIB SEL 82C
+tga-copa.js	igual-tirando-CRLF	b7d3c28d487b2784	b7d3c28d487b2784	LIB SEL 82C
+tha-1.js	igual-tirando-CRLF	dda812a84fb396fc	dda812a84fb396fc	LIB SEL
+tri-1.js	igual-tirando-CRLF	68ae99ab79bd8796	68ae99ab79bd8796	LIB SEL 82C
+tun-1.js	igual-tirando-CRLF	6016efff00096b8b	6016efff00096b8b	LIB SEL 82C
+tur-1.js	igual-tirando-CRLF	1ad60b0b0f179453	1ad60b0b0f179453	LIB SEL 82C
+tuv-1.js	igual-tirando-CRLF	7c26f87e9cf98549	7c26f87e9cf98549	LIB SEL 82C
+tuv-copa.js	igual-tirando-CRLF	7ba2ee93341b4891	7ba2ee93341b4891	LIB SEL 82C
+uae-1.js	igual-tirando-CRLF	776eec552464f9e6	776eec552464f9e6	LIB SEL 82C
+uru-1.js	igual-tirando-CRLF	22d373bc5cb1275b	22d373bc5cb1275b	LIB SEL 82C
+uru-2.js	igual-tirando-CRLF	6ed2c5620a99dedd	6ed2c5620a99dedd	LIB SEL 82C
+uru-copa.js	igual-tirando-CRLF	36c7a09e1d90c425	36c7a09e1d90c425	LIB SEL 82C
+usa-1.js	igual-tirando-CRLF	a7cec297e92c5d79	a7cec297e92c5d79	LIB SEL 82C
+uzb-1.js	igual-tirando-CRLF	52d3103c4991ede8	52d3103c4991ede8	LIB SEL
+van-1.js	igual-tirando-CRLF	aa19c70075dc8e74	aa19c70075dc8e74	LIB SEL 82C
+van-2.js	igual-tirando-CRLF	bbb9c5c4565dcbc9	bbb9c5c4565dcbc9	LIB SEL 82C
+ven-1.js	igual-tirando-CRLF	d4bcf3a0a5fdbf9d	d4bcf3a0a5fdbf9d	LIB SEL 82C
+ven-copa.js	igual-tirando-CRLF	580cbe8c8747df6f	580cbe8c8747df6f	LIB SEL 82C
+vgb-1.js	igual-tirando-CRLF	0dd4e65ef199e944	0dd4e65ef199e944	LIB SEL 82C
+vin-1.js	igual-tirando-CRLF	7872c2d0283ea72a	7872c2d0283ea72a	LIB SEL 82C
+vir-1.js	igual-tirando-CRLF	05a1fdc4ab94999c	05a1fdc4ab94999c	LIB SEL 82C
+zam-1.js	igual-tirando-CRLF	96ca7a8b403dbbc0	96ca7a8b403dbbc0	LIB SEL 82C
+bandeiras/ae.png	igual	112e445f0f71ab49	
+bandeiras/ag.png	igual	322f71d8b82a9d9f	
+bandeiras/ai.png	igual	49d3f349aa0d3056	
+bandeiras/ao.png	igual	2838742f98bd1af9	
+bandeiras/ar.png	igual	d681993e80a5e8ab	
+bandeiras/as.png	igual	c428f02630b30865	
+bandeiras/at.png	igual	39de956026ef23e6	
+bandeiras/au.png	igual	9747b755b6c131b5	
+bandeiras/aw.png	igual	f2b6c7201abcac8e	
+bandeiras/bb.png	igual	cb33565482ceba47	
+bandeiras/be.png	igual	2dd6b1a664db3041	
+bandeiras/bm.png	igual	6fc4c8e7bcc8f642	
+bandeiras/bo.png	igual	160a60e7f7f501a7	
+bandeiras/bq.png	igual	779b4015f3c9440d	
+bandeiras/br.png	igual	7e2cfee6e99b25e5	
+bandeiras/bs.png	igual	34181aaf5c8ce7b6	
+bandeiras/bw.png	igual	b51ddd0145de28bb	
+bandeiras/bz.png	igual	d1397caa6279077c	
+bandeiras/ca.png	igual	45b2b017c42f8923	
+bandeiras/cd.png	igual	cc4509cb068ebfb7	
+bandeiras/cg.png	igual	5dc589a0f7509339	
+bandeiras/ch.png	igual	d37399689f86c4f5	
+bandeiras/ci.png	igual	e477b5f5471dc1fa	
+bandeiras/ck.png	igual	20d1ba8ee31bf261	
+bandeiras/cl.png	igual	6d284d53a38402e3	
+bandeiras/cm.png	igual	167b16043c714827	
+bandeiras/co.png	igual	8b636c777e4920ba	
+bandeiras/cr.png	igual	ea322b2f6f8f9fae	
+bandeiras/cu.png	igual	75a6db80875a54f5	
+bandeiras/cw.png	igual	08b5c7ac6e5eb07d	
+bandeiras/cy.png	igual	afa1764a20650947	
+bandeiras/cz.png	igual	9c061227962a7974	
+bandeiras/dd.png	igual	24c2da587591fd4a	
+bandeiras/de.png	igual	3ace4edd4a7519e2	
+bandeiras/dk.png	igual	20ecfc9534b39e8e	
+bandeiras/dm.png	igual	73eb5e486e3462a1	
+bandeiras/do.png	igual	11bca9c20b960039	
+bandeiras/dz.png	igual	979f642fd2887d1e	
+bandeiras/ec.png	igual	82c704e99c99dc99	
+bandeiras/eg.png	igual	3fb44db77773075c	
+bandeiras/es.png	igual	6b30b0c14146c256	
+bandeiras/fj.png	igual	62f696c2a7213df4	
+bandeiras/fr.png	igual	22d3e4fcc4f98320	
+bandeiras/gb-eng.png	igual	3f1ec18398bcb48a	
+bandeiras/gb-sct.png	igual	dcdb47c58600f3ab	
+bandeiras/gd.png	igual	250ca04d595d7497	
+bandeiras/gf.png	igual	0e417fe25fa80c9c	
+bandeiras/gh.png	igual	9a8c8c889a9174c0	
+bandeiras/gn.png	igual	fbe3cee105168137	
+bandeiras/gp.png	igual	9c7a6c1cbd573f4a	
+bandeiras/gr.png	igual	46b935085dcf85e8	
+bandeiras/gt.png	igual	56a8d5dea00d040d	
+bandeiras/gy.png	igual	51be8d091e15f5e9	
+bandeiras/hn.png	igual	c8b47a6c19267574	
+bandeiras/hr.png	igual	47b6ce1b94ec3fd2	
+bandeiras/ht.png	igual	1a7bece948542d82	
+bandeiras/hu.png	igual	6495b000ef043689	
+bandeiras/ir.png	igual	c594b47220dfaeed	
+bandeiras/it.png	igual	294c8ed6f325bfe9	
+bandeiras/jm.png	igual	ef821f7835953a1b	
+bandeiras/jp.png	igual	f60d1867a4de531b	
+bandeiras/ki.png	igual	64734f347b86f581	
+bandeiras/kn.png	igual	51fb0d11c38d7fe4	
+bandeiras/kr.png	igual	c8b9299ed1bd30f2	
+bandeiras/ky.png	igual	4d568a0246fa8a95	
+bandeiras/lc.png	igual	93e1049a7f1a96ed	
+bandeiras/ly.png	igual	63782a349d937f81	
+bandeiras/ma.png	igual	4eee245038608e8d	
+bandeiras/ml.png	igual	4c0964ead5eb259b	
+bandeiras/mq.png	igual	1c87ac7e18ce03eb	
+bandeiras/mr.png	igual	cdc70fd59431425e	
+bandeiras/ms.png	igual	6573961aaab5e9e1	
+bandeiras/mx.png	igual	b9a844d09cb2ceaf	
+bandeiras/my.png	igual	291603141598ae0e	
+bandeiras/nc.png	igual	094979972f6f9cdf	
+bandeiras/ng.png	igual	376335623b423026	
+bandeiras/ni.png	igual	37bc3bdfe94b3618	
+bandeiras/nl.png	igual	1e398bf2ff04035a	
+bandeiras/no.png	igual	8c596e391be822fa	
+bandeiras/nz.png	igual	dbcdd3546163f1a4	
+bandeiras/pa.png	igual	0e913a07e2ffce36	
+bandeiras/pe.png	igual	6f2b8d7181c83b0e	
+bandeiras/pf.png	igual	a4da851a5f114c3f	
+bandeiras/pg.png	igual	5c0e6ba1ee70034f	
+bandeiras/pl.png	igual	92741249f79790af	
+bandeiras/pr.png	igual	bbb097a2bf727dd7	
+bandeiras/pt.png	igual	d7c5c0cf10a88e1d	
+bandeiras/py.png	igual	781ca0ccebc01b0c	
+bandeiras/qa.png	igual	acf201918495f406	
+bandeiras/sa.png	igual	3e7fd0039f3485a0	
+bandeiras/sb.png	igual	6fd7818f8b1377cd	
+bandeiras/sd.png	igual	33440586f6008c98	
+bandeiras/se.png	igual	ea7a0bbf42c99510	
+bandeiras/sn.png	igual	291b4d4fb81d125c	
+bandeiras/sr.png	igual	97299901f9a4f8f3	
+bandeiras/sv.png	igual	37d3982d102ad37b	
+bandeiras/sx.png	igual	08a90fc3a8c25219	
+bandeiras/tc.png	igual	a52b23ab0f716a7f	
+bandeiras/th.png	igual	44f5af8366975fde	
+bandeiras/tn.png	igual	74ef045541e607b2	
+bandeiras/to.png	igual	b876c6413210e971	
+bandeiras/tr.png	igual	194cf06e444feea8	
+bandeiras/tt.png	igual	d08be9717e9efec3	
+bandeiras/tv.png	igual	3a7b516ce960a7dc	
+bandeiras/tz.png	igual	1df605867c9f9b43	
+bandeiras/us.png	igual	1c03b89fd6286276	
+bandeiras/uy.png	igual	0a3f33b97de2ecfe	
+bandeiras/uz.png	igual	87925eaeeb239c34	
+bandeiras/vc.png	igual	fb2e4f33483110d8	
+bandeiras/ve.png	igual	ed101650c7b120b1	
+bandeiras/vg.png	igual	9a9a30e3c83ea369	
+bandeiras/vi.png	igual	a8ba41e3c353b506	
+bandeiras/vu.png	igual	be76a80c4c86ac19	
+bandeiras/ws.png	igual	86221484bd9c1741	
+bandeiras/za.png	igual	055a38bc48b953e6	
+bandeiras/zm.png	igual	d6371f0c8f10ccf6	
+fora-LIB/afg-1.js	fora-do-site http=200		
+fora-LIB/alb-1.js	fora-do-site http=200		
+fora-LIB/and-1.js	fora-do-site http=200		
+fora-LIB/arg-3.js	fora-do-site http=200		
+fora-LIB/arg-copa-campeonato.js	fora-do-site http=200		
+fora-LIB/arg-copa-liga.js	fora-do-site http=200		
+fora-LIB/arg-copa-superliga.js	fora-do-site http=200		
+fora-LIB/arg-supercopa.js	fora-do-site http=200		
+fora-LIB/arg-supercopa-internacional.js	fora-do-site http=200		
+fora-LIB/arg-trofeo-campeones.js	fora-do-site http=200		
+fora-LIB/arm-1.js	fora-do-site http=200		
+fora-LIB/aze-1.js	fora-do-site http=200		
+fora-LIB/ban-1.js	fora-do-site http=200		
+fora-LIB/bdi-1.js	fora-do-site http=200		
+fora-LIB/ben-1.js	fora-do-site http=200		
+fora-LIB/bfa-1.js	fora-do-site http=200		
+fora-LIB/bhr-1.js	fora-do-site http=200		
+fora-LIB/bhu-1.js	fora-do-site http=200		
+fora-LIB/bih-1.js	fora-do-site http=200		
+fora-LIB/blr-1.js	fora-do-site http=200		
+fora-LIB/bol-2.js	fora-do-site http=200		
+fora-LIB/bol-3.js	fora-do-site http=200		
+fora-LIB/bol-copa-liga.js	fora-do-site http=200		
+fora-LIB/bol-torneo-play-off.js	fora-do-site http=200		
+fora-LIB/bra-serie-a-artilheiros.js	fora-do-site http=200		
+fora-LIB/bru-1.js	fora-do-site http=200		
+fora-LIB/bul-1.js	fora-do-site http=200		
+fora-LIB/cam-1.js	fora-do-site http=200		
+fora-LIB/cha-1.js	fora-do-site http=200		
+fora-LIB/chi-2.js	fora-do-site http=200		
+fora-LIB/chi-3.js	fora-do-site http=200		
+fora-LIB/chi-copa-liga.js	fora-do-site http=200		
+fora-LIB/chi-supercopa.js	fora-do-site http=200		
+fora-LIB/chn-1.js	fora-do-site http=200		
+fora-LIB/col-3.js	fora-do-site http=200		
+fora-LIB/col-supercopa.js	fora-do-site http=200		
+fora-LIB/com-1.js	fora-do-site http=200		
+fora-LIB/cpv-1.js	fora-do-site http=200		
+fora-LIB/cta-1.js	fora-do-site http=200		
+fora-LIB/dji-1.js	fora-do-site http=200		
+fora-LIB/ecu-3.js	fora-do-site http=200		
+fora-LIB/ecu-supercopa.js	fora-do-site http=200		
+fora-LIB/eqg-1.js	fora-do-site http=200		
+fora-LIB/eri-1.js	fora-do-site http=200		
+fora-LIB/est-1.js	fora-do-site http=200		
+fora-LIB/eth-1.js	fora-do-site http=200		
+fora-LIB/fin-1.js	fora-do-site http=200		
+fora-LIB/fro-1.js	fora-do-site http=200		
+fora-LIB/gab-1.js	fora-do-site http=200		
+fora-LIB/gam-1.js	fora-do-site http=200		
+fora-LIB/geo-1.js	fora-do-site http=200		
+fora-LIB/gib-1.js	fora-do-site http=200		
+fora-LIB/gnb-1.js	fora-do-site http=200		
+fora-LIB/gum-1.js	fora-do-site http=200		
+fora-LIB/hkg-1.js	fora-do-site http=200		
+fora-LIB/idn-1.js	fora-do-site http=200		
+fora-LIB/ind-1.js	fora-do-site http=200		
+fora-LIB/irl-1.js	fora-do-site http=200		
+fora-LIB/irq-1.js	fora-do-site http=200		
+fora-LIB/isl-1.js	fora-do-site http=200		
+fora-LIB/isr-1.js	fora-do-site http=200		
+fora-LIB/jor-1.js	fora-do-site http=200		
+fora-LIB/kaz-1.js	fora-do-site http=200		
+fora-LIB/ken-1.js	fora-do-site http=200		
+fora-LIB/kgz-1.js	fora-do-site http=200		
+fora-LIB/kuw-1.js	fora-do-site http=200		
+fora-LIB/kvx-1.js	fora-do-site http=200		
+fora-LIB/lao-1.js	fora-do-site http=200		
+fora-LIB/lbr-1.js	fora-do-site http=200		
+fora-LIB/les-1.js	fora-do-site http=200		
+fora-LIB/lib-1.js	fora-do-site http=200		
+fora-LIB/ltu-1.js	fora-do-site http=200		
+fora-LIB/lux-1.js	fora-do-site http=200		
+fora-LIB/lva-1.js	fora-do-site http=200		
+fora-LIB/mac-1.js	fora-do-site http=200		
+fora-LIB/mad-1.js	fora-do-site http=200		
+fora-LIB/mda-1.js	fora-do-site http=200		
+fora-LIB/mdv-1.js	fora-do-site http=200		
+fora-LIB/mkd-1.js	fora-do-site http=200		
+fora-LIB/mlt-1.js	fora-do-site http=200		
+fora-LIB/mne-1.js	fora-do-site http=200		
+fora-LIB/mng-1.js	fora-do-site http=200		
+fora-LIB/moz-1.js	fora-do-site http=200		
+fora-LIB/mri-1.js	fora-do-site http=200		
+fora-LIB/mwi-1.js	fora-do-site http=200		
+fora-LIB/mya-1.js	fora-do-site http=200		
+fora-LIB/nam-1.js	fora-do-site http=200		
+fora-LIB/ncl-2.js	fora-do-site http=200		
+fora-LIB/nep-1.js	fora-do-site http=200		
+fora-LIB/nig-1.js	fora-do-site http=200		
+fora-LIB/nir-1.js	fora-do-site http=200		
+fora-LIB/nmi-1.js	fora-do-site http=200		
+fora-LIB/oma-1.js	fora-do-site http=200		
+fora-LIB/pak-1.js	fora-do-site http=200		
+fora-LIB/par-2.js	fora-do-site http=200		
+fora-LIB/par-3.js	fora-do-site http=200		
+fora-LIB/par-supercopa.js	fora-do-site http=200		
+fora-LIB/per-2.js	fora-do-site http=200		
+fora-LIB/per-3.js	fora-do-site http=200		
+fora-LIB/per-copa-bicentenario.js	fora-do-site http=200		
+fora-LIB/per-copa-liga.js	fora-do-site http=200		
+fora-LIB/per-supercopa.js	fora-do-site http=200		
+fora-LIB/per-torneo-inca.js	fora-do-site http=200		
+fora-LIB/phi-1.js	fora-do-site http=200		
+fora-LIB/ple-1.js	fora-do-site http=200		
+fora-LIB/prk-1.js	fora-do-site http=200		
+fora-LIB/rou-1.js	fora-do-site http=200		
+fora-LIB/rus-1.js	fora-do-site http=200		
+fora-LIB/rwa-1.js	fora-do-site http=200		
+fora-LIB/sey-1.js	fora-do-site http=200		
+fora-LIB/sgp-1.js	fora-do-site http=200		
+fora-LIB/sle-1.js	fora-do-site http=200		
+fora-LIB/smr-1.js	fora-do-site http=200		
+fora-LIB/som-1.js	fora-do-site http=200		
+fora-LIB/srb-1.js	fora-do-site http=200		
+fora-LIB/sri-1.js	fora-do-site http=200		
+fora-LIB/ssd-1.js	fora-do-site http=200		
+fora-LIB/stp-1.js	fora-do-site http=200		
+fora-LIB/svk-1.js	fora-do-site http=200		
+fora-LIB/svn-1.js	fora-do-site http=200		
+fora-LIB/swz-1.js	fora-do-site http=200		
+fora-LIB/syr-1.js	fora-do-site http=200		
+fora-LIB/tjk-1.js	fora-do-site http=200		
+fora-LIB/tkm-1.js	fora-do-site http=200		
+fora-LIB/tls-1.js	fora-do-site http=200		
+fora-LIB/tog-1.js	fora-do-site http=200		
+fora-LIB/tpe-1.js	fora-do-site http=200		
+fora-LIB/uga-1.js	fora-do-site http=200		
+fora-LIB/ukr-1.js	fora-do-site http=200		
+fora-LIB/urs-1.js	fora-do-site http=200		
+fora-LIB/uru-3.js	fora-do-site http=200		
+fora-LIB/uru-supercopa.js	fora-do-site http=200		
+fora-LIB/ven-2.js	fora-do-site http=200		
+fora-LIB/ven-3.js	fora-do-site http=200		
+fora-LIB/ven-supercopa.js	fora-do-site http=200		
+fora-LIB/vie-1.js	fora-do-site http=200		
+fora-LIB/wal-1.js	fora-do-site http=200		
+fora-LIB/yem-1.js	fora-do-site http=200		
+fora-LIB/yug-1.js	fora-do-site http=200		
+fora-LIB/zim-1.js	fora-do-site http=200		
