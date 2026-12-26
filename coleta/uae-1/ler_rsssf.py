@@ -47,6 +47,10 @@ TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d
 FORA_DA_LIGA = re.compile(r"(?i)\bcup\b|division\s*[12]|first division|second division|super cup|champions cup|"
                           r"federation|olympic|youth|reserve|friendl|crown prince|kings? cup|golden cup")
 
+# apóstrofo e aspas do cp1252 (bytes 0x91-0x94: ‘ ’ “ ”), que o latin-1 lê como caractere de controle,
+# na forma que a liga já usa (' e "): "Simba N'Diaye", "Ahmed Dia'a" (RC5-334)
+CP1252_ASPAS = str.maketrans({"\x91": "'", "\x92": "'", "\x93": '"', "\x94": '"'})
+
 
 def texto(fim: int) -> str:
     for nome in (f"uae{fim % 100:02d}.html", f"uae{fim}.html"):
@@ -54,6 +58,7 @@ def texto(fim: int) -> str:
         if arq.exists():
             b = arq.read_bytes()
             t = b.decode("utf-16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else b.decode("latin-1")
+            t = t.translate(CP1252_ASPAS)   # RC5-334
             return html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\r", "").replace("\t", "    ")
     return ""
 

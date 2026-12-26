@@ -590,6 +590,10 @@ def main() -> None:
                 autores_ed += 1
             for c in j["cartoes"]:
                 ca_l.append(dict(c, partida_id=pid))
+        if any(g.get("fonte") == "site oficial" for j in jogos for g in j["gols"]):   # RC5-330
+            msg = ("gols com autor do site oficial: o site não marca o gol de pênalti (só gol e gol contra), então nenhum "
+                   "pênalti fica marcado e o pênalti conta como gol normal (não há outra fonte por jogo baixada para marcar)")
+            ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], msg) if o)
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
@@ -605,12 +609,25 @@ def main() -> None:
                             por[g["jogador"]][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
                 wk = E.ARTILHEIRO_WIKI.get(fim)
                 meus = [p_ for p_, c in por.items() if sum(c.values()) == topo]
+                of = E.ARTILHEIRO_OFICIAL.get(fim)   # RC5-329 (D-75): site oficial + Wikipédia en que se conferem
+                x = next((p_ for p_ in por if _mesmo_jogador(of[0], p_)), None) if of else None
+                if of and x and wk and wk[1] == of[1] and _mesmo_jogador(wk[0], of[0]):
+                    ar_l.append({"temporada": tp, "jogador": x, "clube": por[x].most_common(1)[0][0], "gols": of[1],
+                                 "fonte": "site oficial da liga (Golden Boot) e Wikipédia en"})
+                    msg = (f"artilheiro: {x}, {of[1]} gols, pelo site oficial da liga (uaeproleague.ae, \"Golden Boot "
+                           f"Legends\") e pela Wikipédia en; a soma dos gols com autor ({autores_ed} de {gols_ed}) dá "
+                           f"{topo} a {' e '.join(meus)}" + (f" ({sum(por[x].values())} a ele)" if x not in meus else "")
+                           + f"; {of[2]}")
+                    r["obs"].append(msg)
+                    ed_l[-1]["observacao"] = "; ".join(o for o in (ed_l[-1]["observacao"], msg) if o)
+                    wk = None   # já conferido acima
+                else:
+                    for p_, c in por.items():
+                        if sum(c.values()) == topo:
+                            ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
+                                         "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
                 if wk and (wk[1] != topo or not any(_mesmo_jogador(wk[0], p_) for p_ in meus)):
                     msg = (f"artilheiro: a soma dos gols com autor dá {topo} a {' e '.join(meus)}; a ficha da Wikipédia en dá "
                            f"{wk[0]}, {wk[1]}" + (f" (a soma dá {sum(por[x].values())} a ele)" if (x := next(

@@ -39,14 +39,16 @@ oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo d
 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título
 (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF.
 Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na
-Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição). 1998/99: a tabela da RSSSF dá 58 gols
+Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição); em 2011/12, 2016/17, 2020/21, 2022/23 e 2025/26, o do site oficial da liga
+(notícia "Golden Boot Legends"), que confere com a Wikipédia en (D-75, `ARTILHEIRO_OFICIAL`). 1998/99: a tabela da RSSSF dá 58 gols
 contra ao Sharjah e não soma (657 pró, 655 contra); a classificação fica com os 60 dos jogos (`TABELA_RSSSF`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (só nas temporadas com a fase de liga completa); os
 placares do ogol contra os da RSSSF e os do site oficial (2008/09 em diante); o campeão e o vice em duas fontes. Gols com
 autor do site oficial só nos jogos em que a linha do tempo soma o placar (o lado pelo ícone do gol; o gol contra pelo clube
 do jogador); cartões só nos jogos em que todos têm o clube (lista de jogadores e substituições da página, ou o clube do
-jogador na temporada). O site não marca o gol de pênalti nem dá o público. Gols com autor do transfermarkt só nos jogos
+jogador na temporada). O site não marca o gol de pênalti nem dá o público: de 2018/19 em diante (autores do site) nenhum
+gol é de pênalti, o pênalti conta como gol normal. Gols com autor do transfermarkt só nos jogos
 em que somam o placar, lado a lado (o lado pelo placar depois de cada gol); os cartões do transfermarkt ficam fora (só
 tem os vermelhos).
 
@@ -350,10 +352,10 @@ tem os vermelhos).
 - Jogos: ogol.
 - site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 131, a 1 dia em 0 e a 2 ou 3 dias em 1 (o pacote fica com as suas).
 - transfermarkt (rodadas): autores dos gols em 127 jogos; 2 sem o jogo ou com outro placar; 3 em que os gols não somam o placar.
-- artilheiro: a soma dos gols com autor dá 19 a Asamoah Gyan; a ficha da Wikipédia en dá Asamoah Gyan, 22.
+- artilheiro: Asamoah Gyan, 22 gols, pelo site oficial da liga (uaeproleague.ae, "Golden Boot Legends") e pela Wikipédia en; a soma dos gols com autor (431 de 449) dá 19 a Asamoah Gyan; o transfermarkt dá 21.
 - site oficial: 132 placares iguais, 0 diferentes.
 - Diferenças: 2012-01-14 Al-Ain 4-1 Ajman: data do site oficial 2012-05-26 (o ogol e o site põem o Al-Ain em casa nos dois turnos (4-1 na 11ª rodada, 4-0 na 22ª; o site dá a data de 26/05/2012 aos dois); a matriz da Wikipédia en dá Ajman 1-4 Al-Ain; sem segunda fonte do mando, fica o do ogol).
-- Artilheiro: Asamoah Gyan (Al-Ain), 19.
+- Artilheiro: Asamoah Gyan (Al-Ain), 22.
 
 ### 2012/13
 
@@ -406,10 +408,10 @@ tem os vermelhos).
 - 3 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - site oficial (uaeproleague.ae): estádio em 0 jogos (antes de 2020/21 o site repete o estádio de cada clube em todos os jogos dele: fica sem); datas iguais às do pacote em 180, a 1 dia em 2 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
 - transfermarkt (rodadas): autores dos gols em 182 jogos.
-- artilheiro: a soma dos gols com autor dá 31 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 33.
+- artilheiro: Ali Mabkhout, 33 gols, pelo site oficial da liga (uaeproleague.ae, "Golden Boot Legends") e pela Wikipédia en; a soma dos gols com autor (571 de 571) dá 31 a Ali Mabkhout; o transfermarkt dá 31, como a soma (os autores de 2016/17 são os do transfermarkt).
 - site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
-- Artilheiro: Ali Mabkhout (Al-Jazira), 31.
+- Artilheiro: Ali Mabkhout (Al-Jazira), 33.
 
 ### 2017/18
 
@@ -450,10 +452,10 @@ tem os vermelhos).
 - Jogos: ogol.
 - site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
 - site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 173 (onde todos têm o clube).
-- artilheiro: a soma dos gols com autor dá 24 a Ali Mabkhout; a ficha da Wikipédia en dá Ali Mabkhout, 25.
+- artilheiro: Ali Mabkhout, 25 gols, pelo site oficial da liga (uaeproleague.ae, "Golden Boot Legends") e pela Wikipédia en; a soma dos gols com autor (564 de 567) dá 24 a Ali Mabkhout; o transfermarkt também dá 25.
 - site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 182 placares iguais, 0 diferentes.
-- Artilheiro: Ali Mabkhout (Al-Jazira), 24.
+- Artilheiro: Ali Mabkhout (Al-Jazira), 25.
 
 ### 2021/22
 
@@ -474,10 +476,10 @@ tem os vermelhos).
 - 1 data(s) do transfermarkt no lugar das do ogol (o dia seguinte nos jogos da noite ou a data da rodada seguinte).
 - site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 181, a 1 dia em 1 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
 - site oficial: linha do tempo em 182 jogos; gols com autor em 181 (onde a soma fecha com o placar) e cartões em 172 (onde todos têm o clube).
-- artilheiro: a soma dos gols com autor dá 27 a Ali Mabkhout e Laba Kodjo; a ficha da Wikipédia en dá Kodjo Laba, 28.
+- artilheiro: Laba Kodjo, 28 gols, pelo site oficial da liga (uaeproleague.ae, "Golden Boot Legends") e pela Wikipédia en; a soma dos gols com autor (548 de 551) dá 27 a Ali Mabkhout e Laba Kodjo; o transfermarkt também dá 28 a ele e 27 ao Ali Mabkhout.
 - site oficial: 182 placares iguais, 0 diferentes.
 - RSSSF: 181 placares iguais, 0 diferentes.
-- Artilheiro: Ali Mabkhout (Al-Jazira), 27; Laba Kodjo (Al-Ain), 27.
+- Artilheiro: Laba Kodjo (Al-Ain), 28.
 
 ### 2023/24
 
@@ -509,5 +511,6 @@ tem os vermelhos).
 - Jogos: ogol.
 - site oficial (uaeproleague.ae): estádio em 182 jogos; datas iguais às do pacote em 182, a 1 dia em 0 e a 2 ou 3 dias em 0 (o pacote fica com as suas).
 - site oficial: linha do tempo em 182 jogos; gols com autor em 182 (onde a soma fecha com o placar) e cartões em 171 (onde todos têm o clube).
+- artilheiro: Laba Kodjo, 25 gols, pelo site oficial da liga (uaeproleague.ae, "Golden Boot Legends") e pela Wikipédia en; a soma dos gols com autor (513 de 513) dá 25 a Laba Kodjo; o transfermarkt dá 23.
 - site oficial: 182 placares iguais, 0 diferentes.
 - Artilheiro: Laba Kodjo (Al-Ain), 25.

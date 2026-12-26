@@ -96,3 +96,17 @@ ARTILHEIRO_WIKI = {
     2021: ("Ali Mabkhout", 25), 2022: ("Kodjo Laba", 26), 2023: ("Kodjo Laba", 28), 2024: ("Omar Khribin", 19),
     2026: ("Kodjo Laba", 25),
 }
+
+# RC5-329 (revisão de 26/12/2026, D-75): nas 5 temporadas abaixo a soma dos gols com autor não confere com a Wikipédia en
+# (ou só a ficha da temporada tinha o número). 3ª fonte: o site oficial da liga, notícia "Golden Boot Legends: the strikers
+# who defined the ADNOC Pro League" (uaeproleague.ae, 08/2026; cópia em data/cache/uaepl-uae-1/noticia_golden_boot_legends.html),
+# que dá o artilheiro de cada temporada; e o transfermarkt (torschuetzenliste UAE1; cópias em data/cache/tm-uae-1/). O
+# artilheiro fica o do site oficial quando a Wikipédia en dá o mesmo nome e número (2 fontes que se conferem); os gols
+# dele na soma ficam na observação. Chave: ano em que a temporada termina -> (jogador, gols, o que as outras fontes dão).
+ARTILHEIRO_OFICIAL = {
+    2012: ("Asamoah Gyan", 22, "o transfermarkt dá 21"),
+    2017: ("Ali Mabkhout", 33, "o transfermarkt dá 31, como a soma (os autores de 2016/17 são os do transfermarkt)"),
+    2021: ("Ali Mabkhout", 25, "o transfermarkt também dá 25"),
+    2023: ("Kodjo Laba", 28, "o transfermarkt também dá 28 a ele e 27 ao Ali Mabkhout"),
+    2026: ("Kodjo Laba", 25, "o transfermarkt dá 23"),
+}

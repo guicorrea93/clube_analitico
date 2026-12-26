@@ -56,14 +56,16 @@ oficial quando a RSSSF dá a mesma (26 jogos de 2008/09). Rodada com intervalo d
 1994/95 (a tabela de 1987/88 fecha com 3) e 3 de 1995/96 em diante; bônus e punições em `ajuste_pontos`. Desempate do título
 (fase "Desempate do título", fora da tabela) em 1989/90, 1993/94 e 2005/06. Rebaixado: o marcado na tabela da RSSSF.
 Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, conferida com a ficha da temporada na
-Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição). 1998/99: a tabela da RSSSF dá 58 gols
+Wikipédia en (2008/09 em diante; a diferença vai para a observação da edição); em 2011/12, 2016/17, 2020/21, 2022/23 e 2025/26, o do site oficial da liga
+(notícia "Golden Boot Legends"), que confere com a Wikipédia en (D-75, `ARTILHEIRO_OFICIAL`). 1998/99: a tabela da RSSSF dá 58 gols
 contra ao Sharjah e não soma (657 pró, 655 contra); a classificação fica com os 60 dos jogos (`TABELA_RSSSF`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (só nas temporadas com a fase de liga completa); os
 placares do ogol contra os da RSSSF e os do site oficial (2008/09 em diante); o campeão e o vice em duas fontes. Gols com
 autor do site oficial só nos jogos em que a linha do tempo soma o placar (o lado pelo ícone do gol; o gol contra pelo clube
 do jogador); cartões só nos jogos em que todos têm o clube (lista de jogadores e substituições da página, ou o clube do
-jogador na temporada). O site não marca o gol de pênalti nem dá o público. Gols com autor do transfermarkt só nos jogos
+jogador na temporada). O site não marca o gol de pênalti nem dá o público: de 2018/19 em diante (autores do site) nenhum
+gol é de pênalti, o pênalti conta como gol normal. Gols com autor do transfermarkt só nos jogos
 em que somam o placar, lado a lado (o lado pelo placar depois de cada gol); os cartões do transfermarkt ficam fora (só
 tem os vermelhos).
 

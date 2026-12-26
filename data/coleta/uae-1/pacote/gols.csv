@@ -2117,7 +2117,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0092,Al-Shabab de Dubai,Ali Daei,75,,penalti,RSSSF
 2003-0092,Al-Nasr de Dubai,Walid Murad,6,,normal,RSSSF
 2003-0092,Al-Nasr de Dubai,Walid Murad,53,,normal,RSSSF
-2003-0092,Al-Nasr de Dubai,Simba NDiaye,43,,normal,RSSSF
+2003-0092,Al-Nasr de Dubai,Simba N'Diaye,43,,normal,RSSSF
 2003-0093,Al-Wahda de Abu Dhabi,Anthony Katoni,24,,normal,RSSSF
 2003-0093,Al-Wahda de Abu Dhabi,Anthony Katoni,46,,normal,RSSSF
 2003-0093,Al-Wahda de Abu Dhabi,Tawfiq Abdulrazzaq,31,,normal,RSSSF
@@ -2149,8 +2149,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0104,Al-Dhafra,Adel Matar,41,,normal,RSSSF
 2003-0104,Al-Dhafra,Dain Faye,71,,normal,RSSSF
 2003-0104,Al-Nasr de Dubai,Kazim Ali,17,,normal,RSSSF
-2003-0104,Al-Nasr de Dubai,Simba NDiaye,41,,normal,RSSSF
-2003-0104,Al-Nasr de Dubai,Simba NDiaye,67,,normal,RSSSF
+2003-0104,Al-Nasr de Dubai,Simba N'Diaye,41,,normal,RSSSF
+2003-0104,Al-Nasr de Dubai,Simba N'Diaye,67,,normal,RSSSF
 2003-0105,Al-Shaab,Mohammed Suroor,54,,normal,RSSSF
 2003-0105,Al-Shabab de Dubai,Ali Daei,73,,normal,RSSSF
 2003-0106,Shabab Al-Ahli,Javad Kazimyan,52,,normal,RSSSF
@@ -2692,7 +2692,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0065,Al-Shabab de Dubai,Giraldo,36,,normal,RSSSF
 2005-0065,Al-Shabab de Dubai,Eissa Obaid,73,,normal,RSSSF
 2005-0066,Sharjah,Paolo Anderson,12,,normal,RSSSF
-2005-0066,Sharjah,Simba NDiaye,45,,normal,RSSSF
+2005-0066,Sharjah,Simba N'Diaye,45,,normal,RSSSF
 2005-0066,Dubai CSC,Ali Hassan,50,,normal,RSSSF
 2005-0067,Al-Ain,Boubacar Sanogo,43,,penalti,RSSSF
 2005-0068,Shabab Al-Ahli,Ahmed Ali Shah Morad,74,,normal,RSSSF
@@ -2727,7 +2727,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0076,Al-Jazira,Mohamed Omar,35,,normal,RSSSF
 2005-0076,Al-Jazira,Mohamed Omar,69,,normal,RSSSF
 2005-0076,Al-Jazira,Mohamed Salem Al-Enazi,64,,normal,RSSSF
-2005-0076,Sharjah,Ahmed Diaa,1,,normal,RSSSF
+2005-0076,Sharjah,Ahmed Dia'a,1,,normal,RSSSF
 2005-0076,Sharjah,Rashed Abdullah,52,,normal,RSSSF
 2005-0076,Sharjah,Saeed Al-Kas,90,,normal,RSSSF
 2005-0076,Sharjah,Faysal Darwishe,90,,normal,RSSSF
@@ -2737,7 +2737,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0077,Al-Wahda de Abu Dhabi,Rashed Mahboub,89,,normal,RSSSF
 2005-0078,Sharjah,Saeed Al-Kas,2,,normal,RSSSF
 2005-0078,Sharjah,Saeed Al-Kas,63,,normal,RSSSF
-2005-0078,Sharjah,Ahmed Diaa,78,,normal,RSSSF
+2005-0078,Sharjah,Ahmed Dia'a,78,,normal,RSSSF
 2005-0078,Sharjah,Paolo Anderson,81,,normal,RSSSF
 2005-0078,Sharjah,Paolo Anderson,90,,normal,RSSSF
 2005-0078,Khor Fakkan,Ismail Kalaf,10,,normal,RSSSF
@@ -2752,7 +2752,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0082,Al-Wasl,Khaled Darwishe,26,,normal,RSSSF
 2005-0082,Al-Shabab de Dubai,Nasser Youssouf Fakhari,66,,normal,RSSSF
 2005-0083,Al-Dhafra,Romeo Cambo,30,,normal,RSSSF
-2005-0083,Al-Wahda de Abu Dhabi,Omar Al-Jalaa,34,,contra,RSSSF
+2005-0083,Al-Wahda de Abu Dhabi,Omar Al-Jala'a,34,,contra,RSSSF
 2005-0083,Al-Wahda de Abu Dhabi,Darko Metrovic,37,,normal,RSSSF
 2005-0083,Al-Wahda de Abu Dhabi,Darko Metrovic,45,,normal,RSSSF
 2005-0083,Al-Wahda de Abu Dhabi,Darko Metrovic,87,,normal,RSSSF
@@ -2872,8 +2872,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0118,Shabab Al-Ahli,Faysal Khalil,74,,normal,RSSSF
 2005-0118,Shabab Al-Ahli,Faysal Khalil,79,,normal,RSSSF
 2005-0118,Shabab Al-Ahli,Faysal Khalil,85,,normal,RSSSF
-2005-0119,Emirates Club,Maatouq Saeed,26,,normal,RSSSF
-2005-0119,Emirates Club,Maatouq Saeed,89,,normal,RSSSF
+2005-0119,Emirates Club,Ma'atouq Saeed,26,,normal,RSSSF
+2005-0119,Emirates Club,Ma'atouq Saeed,89,,normal,RSSSF
 2005-0119,Emirates Club,Omar Al-Najari,53,,normal,RSSSF
 2005-0119,Dubai CSC,Saeed Taresh,65,,normal,RSSSF
 2005-0120,Al-Dhafra,Romeo Cambo,66,,normal,RSSSF
@@ -2890,7 +2890,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0122,Khor Fakkan,Saeed Shiba,8,,normal,RSSSF
 2005-0122,Khor Fakkan,Tareq Bilal Abboud,50,,normal,RSSSF
 2005-0122,Khor Fakkan,Paul Onikachi,69,,normal,RSSSF
-2005-0123,Sharjah,Ahmed Diaa,32,,normal,RSSSF
+2005-0123,Sharjah,Ahmed Dia'a,32,,normal,RSSSF
 2005-0123,Sharjah,Paolo Anderson,53,,normal,RSSSF
 2005-0123,Sharjah,Paolo Anderson,63,,normal,RSSSF
 2005-0123,Sharjah,Paolo Anderson,90,,penalti,RSSSF
@@ -2966,7 +2966,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0146,Al-Ain,Gharib Hareb,10,,normal,RSSSF
 2005-0146,Al-Ain,Sbeit Khater,88,,normal,RSSSF
 2005-0147,Al-Wahda de Abu Dhabi,Haydar Alo-Ali,1,,normal,RSSSF
-2005-0147,Al-Wahda de Abu Dhabi,Abdulrahim Jumaa,90,,normal,RSSSF
+2005-0147,Al-Wahda de Abu Dhabi,Abdulrahim Juma'a,90,,normal,RSSSF
 2005-0148,Al-Wasl,Farhad Majidi,70,,normal,RSSSF
 2005-0149,Al-Ain,Shehab Ahmed,20,,normal,RSSSF
 2005-0149,Al-Ain,Adilson,71,,normal,RSSSF
@@ -3002,7 +3002,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0157,Sharjah,Rashed Abdullah,61,,normal,RSSSF
 2005-0157,Sharjah,Saeed Al-Kas,77,,normal,RSSSF
 2005-0157,Sharjah,Paolo Anderson,89,,penalti,RSSSF
-2005-0158,Al-Wahda de Abu Dhabi,Abdulsalam Jumaa,51,,normal,RSSSF
+2005-0158,Al-Wahda de Abu Dhabi,Abdulsalam Juma'a,51,,normal,RSSSF
 2005-0158,Al-Wahda de Abu Dhabi,Saleh Al-Manhali,53,,normal,RSSSF
 2005-0158,Al-Wahda de Abu Dhabi,Toni,57,,normal,RSSSF
 2005-0158,Al-Wahda de Abu Dhabi,Ismail Matar,79,,normal,RSSSF
