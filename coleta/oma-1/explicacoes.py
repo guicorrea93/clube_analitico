@@ -9,6 +9,8 @@
 - JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
   ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
   com a divergência.
+- MATRIZ_CORRIGE: placares da matriz de resultados da Wikipédia (2010/11, a única fonte dos jogos) corrigidos por outra
+  fonte, quando a tabela da RSSSF só fecha com eles: chave (temporada, mandante, visitante) -> {"gm", "gv", "motivo"}.
 - EXTRAS: jogos que a página não deixa ler (o desempate do título de 1994/95, com o placar do intervalo no meio e os
   autores em colunas; a decisão de 1975/76, só numa nota da lista de campeões): temporada -> [jogos].
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
@@ -56,6 +58,21 @@ JOGO_CORRIGE: dict = {
         "motivo": "o ogol dá Al-Rustaq 0-0 Bahla em 20/09/2025; o Sportradar (statshub, 3ª rodada) e o Planet Sport dão "
                   "Al-Rustaq 0-1 Bahla em 25/09/2025 (0-1 no intervalo), e a tabela da RSSSF (Bahla 12-4-10 39-32, Al-Rustaq "
                   "3-6-17 24-46) só fecha com a vitória do Bahla"},
+    ("2025/26", "2026-05-23", "Sohar", "Sur"): {
+        "mandante": "Sur", "visitante": "Sohar",
+        "motivo": "o ogol dá Sohar 3-3 Sur na 26ª rodada, com o mesmo mando do 1-1 da 13ª (08/02/2026); o transfermarkt "
+                  "(calendário OM1L, 26ª rodada) e o Soccerway dão Sur 3-3 Sohar em 23/05/2026: mando trocado no ogol "
+                  "(a tabela não muda)"},
+}
+MATRIZ_CORRIGE: dict = {
+    ("2010/11", "Al-Oruba de Sur", "Al-Tali'aa"): {
+        "gm": 0, "gv": 1,
+        "motivo": "a matriz da Wikipédia dá 3-2; o Soccerway dá Al-Oruba 0-1 Al-Tali'aa em 03/01/2011 (8ª rodada), e só com "
+                  "ele a tabela da RSSSF fecha (Al-Oruba 12-4-6 31-14, Al-Tali'aa 6-8-8 27-27)"},
+    ("2010/11", "Al-Oruba de Sur", "Ahli Sidab"): {
+        "gm": 0, "gv": 1,
+        "motivo": "a matriz da Wikipédia dá 2-1; o Soccerway dá Al-Oruba 0-1 Ahli Sidab em 11/02/2011 (13ª rodada), e só com "
+                  "ele a tabela da RSSSF fecha (Al-Oruba 12-4-6 31-14, Ahli Sidab 7-5-10 14-23)"},
 }
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
@@ -80,20 +97,19 @@ TABELA_RSSSF: dict = {
                "pontos); a Wikipédia dá 9-6-1; 6-9-1 fecharia os 16 jogos e os 27 pontos (a ordem da tabela, 3º atrás do "
                "Sur com 28), mas a tabela inteira também não fecha (59 a 62 vitórias para 56 a 58 derrotas, 249 gols pró "
                "e 247 contra): ficam os números da RSSSF, sem o ajuste de pontos (SEM_AJUSTE)",
-    "1999/00": "a 14ª rodada é \"[Mar 10-13]\": os jogos dela ficam em 10/03/2000, o primeiro dia; o Al-Nasr e o Sohar "
-               "aparecem com dois jogos nesse dia (o Al-Nasr 3-1 Sohar da 10ª rodada, adiado para 10/03, e os da 14ª, "
-               "jogados entre 10 e 13/03)",
-    "2010/11": "a matriz de resultados da Wikipédia (a única fonte dos jogos) não fecha a tabela da RSSSF em 3 clubes "
-               "(Al-Oruba de Sur 14-4-4 nos jogos e 12-4-6 na tabela, Ahli Sidab e Al-Tali'aa): uns dois ou três "
-               "placares errados na matriz, que a tabela da própria Wikipédia também não confirma; sem outra fonte dos "
-               "jogos, ficam os da matriz e a tabela da RSSSF; a tabela da Wikipédia dá ao Al-Nasr 5-7-10 (a RSSSF, 4-7-11, "
-               "que fecha com os 19 pontos)",
+    "1999/00": "a 14ª rodada é \"[Mar 10-13]\" e a 10ª \"[Jan 27,28]\": os jogos delas ficam sem data, com o intervalo "
+               "na observação (D-228); o Al-Nasr 3-1 Sohar da 10ª rodada, adiado, tem a data dele (10/03/2000)",
+    "2010/11": "os jogos são os da matriz de resultados da Wikipédia, com dois placares corrigidos pelo Soccerway "
+               "(Al-Oruba 0-1 Al-Tali'aa e Al-Oruba 0-1 Ahli Sidab; MATRIZ_CORRIGE): com eles a tabela da RSSSF fecha nos "
+               "12 clubes; o Soccerway dá outros 4 placares diferentes da matriz (Ahli Sidab 0-1 Oman Club, Al-Shabab 0-2 "
+               "Saham, Salalah 1-2 Al-Nasr, Saham 3-0 Oman Club), mas com eles a tabela deixa de fechar: fica a matriz; a "
+               "tabela da Wikipédia dá ao Al-Nasr 5-7-10 (a RSSSF, 4-7-11, que fecha com os 19 pontos e com os jogos)",
     "2018/19": "o calendário do ogol tem só 90 dos 182 jogos e 51 placares diferentes dos da RSSSF (16 invertidos); a "
                "RSSSF fecha a tabela final com os seus jogos: fica ela",
-    "2025/26": "só o ogol tem os jogos (a RSSSF só a tabela; a Wikipédia não tem o artigo): com o 7-1 do Al-Seeb sobre o "
-               "Ibri corrigido (JOGO_CORRIGE), a tabela da RSSSF ainda não fecha em 10 clubes (uma vitória a mais ou a "
-               "menos e 1 ou 2 gols cada um: uns 5 ou 6 placares invertidos no ogol, como o do Al-Seeb, que só uma "
-               "terceira fonte com os jogos pode apontar); ficam os placares do ogol e a tabela da RSSSF",
+    "2025/26": "os jogos são os do ogol (a RSSSF só tem a tabela; a Wikipédia não tem o artigo), com 2 placares "
+               "corrigidos (JOGO_CORRIGE), 5 mandos virados porque fecham a tabela da RSSSF e o mando do Sur 3-3 Sohar da "
+               "26ª rodada; o transfermarkt (os 182 jogos) e o Soccerway (106 jogos, rodadas 13 a 26) dão os mesmos pares "
+               "e placares em todos os jogos, também nos corrigidos e nos virados",
 }
 # linhas da tabela da RSSSF sem o ajuste de pontos (os números não fecham por erro da fonte, não por punição)
 SEM_AJUSTE: set = {("1997/98", "Al-Oruba de Sur")}

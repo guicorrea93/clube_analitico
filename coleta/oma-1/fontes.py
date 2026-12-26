@@ -2,7 +2,8 @@
 da lista de campeões da RSSSF ("1975/76", "1999/00", "2025/26").
 
 - rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (a copa, a supercopa, a Prime Cup, a
-  Professional Cup, a 1ª divisão e a repescagem ficam fora; ler_rsssf.py), com a data. Os desempates ficam em fases
+  Professional Cup, a 1ª divisão e a repescagem ficam fora; ler_rsssf.py), com a data; na rodada de vários dias, "entre"
+  leva o 1º e o último dia (D-228; a data fica a do 1º, só para a ordem). Os desempates ficam em fases
   próprias: "Championship Playoff" (2011/12 e 2012/13) na fase "Desempate do título", com os pênaltis; "Second Place
   Playoff" (1998/99) na fase "Desempate do 2º lugar". Os abandonados sem placar dado ("abd") ficam de fora;
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos), com as notas entre
@@ -85,7 +86,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico,
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
-                           perna=j.get("perna"), fase=fase,
+                           perna=j.get("perna"), fase=fase, entre=j.get("entre"),
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
     for j in saida:   # a rodada com a data repetida de outra (explicacoes.SEM_DATA_RODADA): sem a data

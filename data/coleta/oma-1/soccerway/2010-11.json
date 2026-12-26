@@ -1,0 +1,1042 @@
+[
+{
+"id": "tvqnSkH1",
+"data": "2010-12-24",
+"rodada": 6,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Salalah SC",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "nHqrTV1e",
+"data": "2010-12-24",
+"rodada": 6,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Al Suwaiq",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "04ksjg98",
+"data": "2010-12-29",
+"rodada": 7,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Al Orouba",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "KUsjR9W7",
+"data": "2010-12-29",
+"rodada": 7,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Al Ahli/Sedab",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "velokDOE",
+"data": "2010-12-29",
+"rodada": 7,
+"fase": "Liga",
+"m": "Saham",
+"v": "Al Shabab",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "phigmigR",
+"data": "2010-12-30",
+"rodada": 7,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Dhofar",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "YHmklXwL",
+"data": "2010-12-30",
+"rodada": 7,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Al Nasr",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "jZTLrB1r",
+"data": "2010-12-30",
+"rodada": 7,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "2HexskWf",
+"data": "2011-01-03",
+"rodada": 8,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Salalah SC",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "OWqouT07",
+"data": "2011-01-03",
+"rodada": 8,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Al Suwaiq",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "fe0u3WhE",
+"data": "2011-01-03",
+"rodada": 8,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Saham",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "YsiYsVGl",
+"data": "2011-01-03",
+"rodada": 8,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Al Talia",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "t8ftt9o1",
+"data": "2011-01-03",
+"rodada": 8,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Oman Club",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "xzlkvmGD",
+"data": "2011-01-03",
+"rodada": 8,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Muscat",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "2HH7dUVs",
+"data": "2011-01-07",
+"rodada": 9,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Al Ahli/Sedab",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "Yoaq2j8K",
+"data": "2011-01-07",
+"rodada": 9,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "08Vu1ANQ",
+"data": "2011-01-07",
+"rodada": 9,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Al Nasr",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "dvHBelol",
+"data": "2011-01-07",
+"rodada": 9,
+"fase": "Liga",
+"m": "Saham",
+"v": "Al Talia",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "EaqOf80f",
+"data": "2011-01-07",
+"rodada": 9,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Al Shabab",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "dOYSgSF0",
+"data": "2011-01-08",
+"rodada": 9,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Orouba",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "4lxyh6pD",
+"data": "2011-01-12",
+"rodada": 10,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Muscat",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "jVPTaI3J",
+"data": "2011-01-12",
+"rodada": 10,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Salalah SC",
+"gm": 2,
+"gv": 2
+},
+{
+"id": "ruyuiQaJ",
+"data": "2011-01-12",
+"rodada": 10,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Al Suwaiq",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "zFXWhnV6",
+"data": "2011-01-12",
+"rodada": 10,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Oman Club",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "KpGafdRt",
+"data": "2011-01-13",
+"rodada": 10,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Dhofar",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "25TXbxJP",
+"data": "2011-01-13",
+"rodada": 10,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Saham",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "bLWKifBa",
+"data": "2011-01-18",
+"rodada": 11,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "hrWOjEQ5",
+"data": "2011-01-18",
+"rodada": 11,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Al Nasr",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "GC98hzdg",
+"data": "2011-01-18",
+"rodada": 11,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Al Shabab",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "byF3gGtm",
+"data": "2011-01-18",
+"rodada": 11,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Saham",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "6ozTkYuC",
+"data": "2011-01-18",
+"rodada": 11,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Al Talia",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "lAPXlheI",
+"data": "2011-01-19",
+"rodada": 11,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Ahli/Sedab",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "QZn1XPPp",
+"data": "2011-01-22",
+"rodada": 1,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Al Orouba",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "0CRsfTHi",
+"data": "2011-01-23",
+"rodada": 1,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "MLSwe92o",
+"data": "2011-01-23",
+"rodada": 1,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Dhofar",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "ryHngmXc",
+"data": "2011-01-27",
+"rodada": 2,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Al Orouba",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "dvLjh7n4",
+"data": "2011-01-27",
+"rodada": 2,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Nasr",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "j1KfiR1A",
+"data": "2011-01-31",
+"rodada": 3,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Al Nahda",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "joxCk5WM",
+"data": "2011-02-03",
+"rodada": 12,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Al Talia",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "UyyGlPoT",
+"data": "2011-02-03",
+"rodada": 12,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Shabab",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "Y9s7joHG",
+"data": "2011-02-03",
+"rodada": 12,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Saham",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "jPrx8nni",
+"data": "2011-02-04",
+"rodada": 12,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Al Ahli/Sedab",
+"gm": 4,
+"gv": 0
+},
+{
+"id": "nHNspqfp",
+"data": "2011-02-04",
+"rodada": 12,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Oman Club",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "p2toq39j",
+"data": "2011-02-04",
+"rodada": 12,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Al Nasr",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "Wn292rGS",
+"data": "2011-02-11",
+"rodada": 13,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Dhofar",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "xtol5pW9",
+"data": "2011-02-11",
+"rodada": 13,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Al Ahli/Sedab",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "xQ253O0M",
+"data": "2011-02-11",
+"rodada": 13,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "K4zg44oG",
+"data": "2011-02-11",
+"rodada": 13,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Muscat",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "bknp6QG3",
+"data": "2011-02-11",
+"rodada": 13,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Salalah SC",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "UFst761c",
+"data": "2011-02-11",
+"rodada": 13,
+"fase": "Liga",
+"m": "Saham",
+"v": "Al Suwaiq",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "hb4xdtgd",
+"data": "2011-02-17",
+"rodada": 14,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Al Nasr",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "Yelyb2Oq",
+"data": "2011-02-17",
+"rodada": 14,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Salalah SC",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "AJGSKPVd",
+"data": "2011-02-17",
+"rodada": 14,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Talia",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "E75YdMwj",
+"data": "2011-02-17",
+"rodada": 14,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Saham",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "OMKWJqo3",
+"data": "2011-02-18",
+"rodada": 14,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Al Shabab",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "6oAyJ309",
+"data": "2011-02-18",
+"rodada": 14,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Oman Club",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "px9uINFF",
+"data": "2011-02-22",
+"rodada": 15,
+"fase": "Liga",
+"m": "Saham",
+"v": "Dhofar",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "EBDqHsVL",
+"data": "2011-02-24",
+"rodada": 15,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Al Orouba",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "dKzdG1pS",
+"data": "2011-02-24",
+"rodada": 15,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Al Suwaiq",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "8bGW9aNe",
+"data": "2011-02-25",
+"rodada": 15,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Al Ahli/Sedab",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "21DOBLhq",
+"data": "2011-02-25",
+"rodada": 15,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "EyHSAu8k",
+"data": "2011-02-25",
+"rodada": 15,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Muscat",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "6FLVWMU8",
+"data": "2011-03-02",
+"rodada": 16,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Saham",
+"gm": 2,
+"gv": 3
+},
+{
+"id": "SOMRX2F2",
+"data": "2011-03-02",
+"rodada": 16,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Al Nasr",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "nkFz9Jx2",
+"data": "2011-03-02",
+"rodada": 16,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Salalah SC",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "0xLZVtpF",
+"data": "2011-03-04",
+"rodada": 16,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Al Talia",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "EuPwV0aL",
+"data": "2011-03-05",
+"rodada": 16,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Oman Club",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "d4ErUKER",
+"data": "2011-03-06",
+"rodada": 16,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Al Suwaiq",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "2VOIPvNr",
+"data": "2011-03-10",
+"rodada": 17,
+"fase": "Liga",
+"m": "Saham",
+"v": "Al Ahli/Sedab",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "d6wMObxk",
+"data": "2011-03-11",
+"rodada": 17,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Al Shabab",
+"gm": 4,
+"gv": 0
+},
+{
+"id": "lprPpta8",
+"data": "2011-03-20",
+"rodada": 18,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Oman Club",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "ILRUMx71",
+"data": "2011-03-20",
+"rodada": 18,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Salalah SC",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "zcxQNIie",
+"data": "2011-03-20",
+"rodada": 18,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Muscat",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "WOVYLdM7",
+"data": "2011-03-20",
+"rodada": 18,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Saham",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "ro0cSXrs",
+"data": "2011-03-21",
+"rodada": 18,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Al Talia",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "SzsTq0EE",
+"data": "2011-03-21",
+"rodada": 18,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Suwaiq",
+"gm": 4,
+"gv": 0
+},
+{
+"id": "vwq9Nkr6",
+"data": "2011-04-01",
+"rodada": 19,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Al Nahda",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "Mya1Ribm",
+"data": "2011-04-01",
+"rodada": 19,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Al Orouba",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "dEg4OVSa",
+"data": "2011-04-01",
+"rodada": 19,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Dhofar",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "Gbb5QBDg",
+"data": "2011-04-01",
+"rodada": 19,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Al Shabab",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "ITsDM9cC",
+"data": "2011-04-01",
+"rodada": 19,
+"fase": "Liga",
+"m": "Saham",
+"v": "Al Nasr",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "n3nHLTCI",
+"data": "2011-04-01",
+"rodada": 19,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Al Ahli/Sedab",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "WGmCqX4P",
+"data": "2011-04-07",
+"rodada": 20,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Al Suwaiq",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "2avrvBSn",
+"data": "2011-04-07",
+"rodada": 20,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Muscat",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "tjwnwVsg",
+"data": "2011-04-07",
+"rodada": 20,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Oman Club",
+"gm": 1,
+"gv": 3
+},
+{
+"id": "QgoLKmSO",
+"data": "2011-04-07",
+"rodada": 20,
+"fase": "Liga",
+"m": "Al Orouba",
+"v": "Dhofar",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "8xuvuiDt",
+"data": "2011-04-07",
+"rodada": 20,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Salalah SC",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "M1fqxkca",
+"data": "2011-04-09",
+"rodada": 20,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Saham",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "4AHey9C5",
+"data": "2011-04-13",
+"rodada": 17,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Al Nahda",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "bXGazTRB",
+"data": "2011-04-13",
+"rodada": 17,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Dhofar",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "faA8Y6dO",
+"data": "2011-04-17",
+"rodada": 17,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Al Orouba",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "CzL3ZnsI",
+"data": "2011-04-17",
+"rodada": 17,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Muscat",
+"gm": 5,
+"gv": 1
+},
+{
+"id": "8tLxj8Rb",
+"data": "2011-04-22",
+"rodada": 21,
+"fase": "Liga",
+"m": "Al Suwaiq",
+"v": "Al Shabab",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "Yk9CXQBU",
+"data": "2011-04-22",
+"rodada": 21,
+"fase": "Liga",
+"m": "Dhofar",
+"v": "Al Nahda",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "Ae2ZjlCh",
+"data": "2011-04-22",
+"rodada": 21,
+"fase": "Liga",
+"m": "Muscat",
+"v": "Al Ahli/Sedab",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "SWCUiUdn",
+"data": "2011-04-22",
+"rodada": 21,
+"fase": "Liga",
+"m": "Oman Club",
+"v": "Al Talia",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "ltEQhAst",
+"data": "2011-04-22",
+"rodada": 21,
+"fase": "Liga",
+"m": "Saham",
+"v": "Al Orouba",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "23KtkSt5",
+"data": "2011-04-22",
+"rodada": 21,
+"fase": "Liga",
+"m": "Salalah SC",
+"v": "Al Nasr",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "tvy2nQQN",
+"data": "2011-04-30",
+"rodada": 22,
+"fase": "Liga",
+"m": "Al Ahli/Sedab",
+"v": "Dhofar",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "2mxbm6BH",
+"data": "2011-04-30",
+"rodada": 22,
+"fase": "Liga",
+"m": "Al Nahda",
+"v": "Al Orouba",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "CMRXt4lo",
+"data": "2011-04-30",
+"rodada": 22,
+"fase": "Liga",
+"m": "Al Nasr",
+"v": "Al Suwaiq",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "z1z6optU",
+"data": "2011-04-30",
+"rodada": 22,
+"fase": "Liga",
+"m": "Al Shabab",
+"v": "Muscat",
+"gm": 1,
+"gv": 3
+},
+{
+"id": "IqUO5mRo",
+"data": "2011-04-30",
+"rodada": 22,
+"fase": "Liga",
+"m": "Al Talia",
+"v": "Salalah SC",
+"gm": 3,
+"gv": 3
+},
+{
+"id": "pCsglndB",
+"data": "2011-04-30",
+"rodada": 22,
+"fase": "Liga",
+"m": "Saham",
+"v": "Oman Club",
+"gm": 3,
+"gv": 0
+}
+]

@@ -16,7 +16,10 @@ data de 1998/99 em diante, 4 rodadas em 1996/97; os autores em 1998/99, 1999/00,
 e 2008/09); ogol (competição "liga-oma", id 3360; jogos de 2016/17 em diante, `data/coleta/oma-1/ogol/` e
 `data/cache/ogol-oma-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2003/04 a 2016/17 e em
 2024/25, a matriz de resultados; os artigos dos clubes, em `data/coleta/oma-1/wikipedia/`); Sportytrader e Sportradar
-(dois jogos de 2025/26, `explicacoes.JOGO_CORRIGE`).
+(dois jogos de 2025/26, `explicacoes.JOGO_CORRIGE`). Pendências de fonte de 26/12/2026 (`coleta/oma-1/outras_fontes.py`):
+Soccerway (o feed da página de resultados, só as últimas rodadas: 104 jogos de 2010/11, 103 de 2011/12 e 106 de 2025/26,
+em `data/coleta/oma-1/soccerway/`) e transfermarkt (os 182 jogos de 2025/26, em `data/coleta/oma-1/transfermarkt/`);
+o jornal Oman Daily (a cidade do Al-Bashaer).
 
 **Clubes:** 40, todos de Omã. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club", com a cidade quando o nome é
 também de um clube de outro país (Al-Nasr de Salalah, Al-Ittihad de Salalah, Al-Oruba de Sur, Al-Wahda de Sur,
@@ -30,7 +33,11 @@ Nizwa = Nazwa.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora ("abd" com
 a "[replay]" depois, 2014/15). Jogos: a RSSSF (as rodadas, com a data); o ogol em 2025/26 e para conferir; a matriz da
-Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a data. O mando dos pares que a lista da RSSSF dá
+Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway nos jogos que ele
+tem (207 dos 264) e dois placares de 2010/11 corrigidos por ele (`explicacoes.MATRIZ_CORRIGE`: com eles a tabela da
+RSSSF fecha nos 12 clubes). D-228 (25/12/2026): os 15 jogos das rodadas de vários dias da RSSSF ("Round 12 [Feb 20,21]"
+de 1996/97; "[Jan 27,28]" e "Round 14 [Mar 10-13]" de 1999/00) ficam sem data, com "data entre ... (a página dá só o
+intervalo)" na observação; nenhuma outra fonte tem esses anos. O mando dos pares que a lista da RSSSF dá
 com o mesmo clube na frente: pela matriz da Wikipédia ou pelo ogol, quando eles têm o jogo. Os desempates (1994/95,
 2011/12, 2012/13 do título; 1998/99 do 2º lugar) e a decisão de 1975/76 em fases próprias. Correções com prova em
 `coleta/oma-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1985/86 em fases
@@ -40,7 +47,8 @@ autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia; em 2001/02, os jogos das rodadas 1 a 11 contra a
-tabela da 11ª rodada.
+tabela da 11ª rodada; em 2010/11 e 2011/12, a matriz contra o Soccerway; em 2025/26, os jogos do ogol contra o
+transfermarkt e o Soccerway (os mesmos pares e placares em todos).
 
 **Edições sem jogos:** 20 (1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1997/98).
 
@@ -83,7 +91,7 @@ tabela da 11ª rodada.
 | 2007/08 | 12 | 132 | 305 | 0 | RSSSF | Al-Oruba de Sur | Dhofar |
 | 2008/09 | 12 | 132 | 314 | 7 | RSSSF | Al-Nahda de Buraimi | Muscat |
 | 2009/10 | 12 | 132 | 297 | 0 | RSSSF | Al-Suwaiq | Dhofar |
-| 2010/11 | 12 | 132 | 295 | 0 | Wikipédia | Al-Suwaiq | Al-Oruba de Sur |
+| 2010/11 | 12 | 132 | 289 | 0 | Wikipédia | Al-Suwaiq | Al-Oruba de Sur |
 | 2011/12 | 12 | 133 | 317 | 0 | Wikipédia | Fanja | Al-Shabab de Barka |
 | 2012/13 | 14 | 183 | 429 | 0 | RSSSF | Al-Suwaiq | Fanja |
 | 2013/14 | 14 | 182 | 488 | 0 | RSSSF | Al-Nahda de Buraimi | Fanja |
@@ -223,6 +231,7 @@ tabela da 11ª rodada.
 - Jogos: RSSSF.
 - a RSSSF tem a tabela final e só 4 rodadas (12, 18, 19 e 22); a nota da tabela: "goal difference incorrect".
 - a RSSSF avisa que o saldo de gols da tabela está errado ("Note: goal difference incorrect": 317 gols pró e 310 contra); sem outra fonte, ficam os números dela; os 24 jogos das 4 rodadas não bastam para conferir.
+- 6 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 
 ### 1997/98
 
@@ -242,8 +251,9 @@ tabela da 11ª rodada.
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- a 14ª rodada é "[Mar 10-13]": os jogos dela ficam em 10/03/2000, o primeiro dia; o Al-Nasr e o Sohar aparecem com dois jogos nesse dia (o Al-Nasr 3-1 Sohar da 10ª rodada, adiado para 10/03, e os da 14ª, jogados entre 10 e 13/03).
+- a 14ª rodada é "[Mar 10-13]" e a 10ª "[Jan 27,28]": os jogos delas ficam sem data, com o intervalo na observação (D-228); o Al-Nasr 3-1 Sohar da 10ª rodada, adiado, tem a data dele (10/03/2000).
 - 5 par(es) com o mesmo mando nos dois jogos (Al-Nasr de Salalah x Fanja; Al-Oruba de Sur x Muscat; Fanja x Al-Seeb; Sohar x Al-Suwaiq; Sur x Muscat): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda).
+- 9 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 
 ### 2000/01
 
@@ -324,17 +334,23 @@ tabela da 11ª rodada.
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: Wikipédia.
-- a RSSSF só tem a tabela: os jogos são os da matriz de resultados da Wikipédia (sem a data); a nota da RSSSF "promoted side Al-Itihad were renamed Salalah" está errada: o Salalah é o antigo Al-Hilal (clubes_oma.py).
-- a matriz de resultados da Wikipédia (a única fonte dos jogos) não fecha a tabela da RSSSF em 3 clubes (Al-Oruba de Sur 14-4-4 nos jogos e 12-4-6 na tabela, Ahli Sidab e Al-Tali'aa): uns dois ou três placares errados na matriz, que a tabela da própria Wikipédia também não confirma; sem outra fonte dos jogos, ficam os da matriz e a tabela da RSSSF; a tabela da Wikipédia dá ao Al-Nasr 5-7-10 (a RSSSF, 4-7-11, que fecha com os 19 pontos).
-- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
-- Diferenças: tabela, Al-Oruba de Sur: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 4, 'derrotas': 6, 'gols_pro': 31, 'gols_contra': 14}, jogos {'jogos': 22, 'vitorias': 14, 'empates': 4, 'derrotas': 4, 'gols_pro': 36, 'gols_contra': 15}; tabela, Ahli Sidab: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 5, 'derrotas': 10, 'gols_pro': 14, 'gols_contra': 23}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 5, 'derrotas': 11, 'gols_pro': 14, 'gols_contra': 25}; tabela, Al-Tali'aa: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 8, 'derrotas': 8, 'gols_pro': 27, 'gols_contra': 27}, jogos {'jogos': 22, 'vitorias': 5, 'empates': 8, 'derrotas': 9, 'gols_pro': 28, 'gols_contra': 30}; tabela RSSSF x Wikipédia, Al-Nasr de Salalah: 22 4-7-11 17-33 x 22 5-7-10 17-33.
+- a RSSSF só tem a tabela: os jogos são os da matriz de resultados da Wikipédia (a data, do Soccerway, só nas últimas rodadas); a nota da RSSSF "promoted side Al-Itihad were renamed Salalah" está errada: o Salalah é o antigo Al-Hilal (clubes_oma.py).
+- os jogos são os da matriz de resultados da Wikipédia, com dois placares corrigidos pelo Soccerway (Al-Oruba 0-1 Al-Tali'aa e Al-Oruba 0-1 Ahli Sidab; MATRIZ_CORRIGE): com eles a tabela da RSSSF fecha nos 12 clubes; o Soccerway dá outros 4 placares diferentes da matriz (Ahli Sidab 0-1 Oman Club, Al-Shabab 0-2 Saham, Salalah 1-2 Al-Nasr, Saham 3-0 Oman Club), mas com eles a tabela deixa de fechar: fica a matriz; a tabela da Wikipédia dá ao Al-Nasr 5-7-10 (a RSSSF, 4-7-11, que fecha com os 19 pontos e com os jogos).
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos).
+- Al-Oruba de Sur 0-1 Ahli Sidab: corrigido: a matriz da Wikipédia dá 2-1; o Soccerway dá Al-Oruba 0-1 Ahli Sidab em 11/02/2011 (13ª rodada), e só com ele a tabela da RSSSF fecha (Al-Oruba 12-4-6 31-14, Ahli Sidab 7-5-10 14-23).
+- Al-Oruba de Sur 0-1 Al-Tali'aa: corrigido: a matriz da Wikipédia dá 3-2; o Soccerway dá Al-Oruba 0-1 Al-Tali'aa em 03/01/2011 (8ª rodada), e só com ele a tabela da RSSSF fecha (Al-Oruba 12-4-6 31-14, Al-Tali'aa 6-8-8 27-27).
+- data e rodada do Soccerway em 104 jogos (o feed só tem as últimas rodadas); os outros ficam sem a data; em 4 o Soccerway dá outro placar e fica o da matriz, que fecha a tabela da RSSSF.
+- Soccerway: 100 placares iguais, 4 diferentes.
+- Diferenças: 2011-03-20 Al-Shabab de Barka 0-1 Saham (Soccerway 0-2); 2011-03-20 Ahli Sidab 1-0 Oman Club (Soccerway 0-1); 2011-04-30 Saham 3-2 Oman Club (Soccerway 3-0); 2011-04-22 Salalah 3-0 Al-Nasr de Salalah (Soccerway 1-2); tabela RSSSF x Wikipédia, Al-Nasr de Salalah: 22 4-7-11 17-33 x 22 5-7-10 17-33.
 
 ### 2011/12
 
 - Formato: pontos corridos, 12 clubes, com desempate do título.
 - Jogos: Wikipédia.
-- a RSSSF só tem a tabela e o desempate do título (Fanja 3-3 Al-Shabab, 7-6 nos pênaltis): os jogos são os da matriz de resultados da Wikipédia (sem a data); depois da temporada a liga passou a 14 clubes e o Salalah e o Al-Musannah ficaram na 1ª divisão.
-- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
+- a RSSSF só tem a tabela e o desempate do título (Fanja 3-3 Al-Shabab, 7-6 nos pênaltis): os jogos são os da matriz de resultados da Wikipédia (a data, do Soccerway, só nas últimas rodadas); depois da temporada a liga passou a 14 clubes e o Salalah e o Al-Musannah ficaram na 1ª divisão.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos).
+- data e rodada do Soccerway em 103 jogos (o feed só tem as últimas rodadas); os outros ficam sem a data.
+- Soccerway: 103 placares iguais, 0 diferentes.
 
 ### 2012/13
 
@@ -449,12 +465,15 @@ tabela da 11ª rodada.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- só o ogol tem os jogos (a RSSSF só a tabela; a Wikipédia não tem o artigo): com o 7-1 do Al-Seeb sobre o Ibri corrigido (JOGO_CORRIGE), a tabela da RSSSF ainda não fecha em 10 clubes (uma vitória a mais ou a menos e 1 ou 2 gols cada um: uns 5 ou 6 placares invertidos no ogol, como o do Al-Seeb, que só uma terceira fonte com os jogos pode apontar); ficam os placares do ogol e a tabela da RSSSF.
+- os jogos são os do ogol (a RSSSF só tem a tabela; a Wikipédia não tem o artigo), com 2 placares corrigidos (JOGO_CORRIGE), 5 mandos virados porque fecham a tabela da RSSSF e o mando do Sur 3-3 Sohar da 26ª rodada; o transfermarkt (os 182 jogos) e o Soccerway (106 jogos, rodadas 13 a 26) dão os mesmos pares e placares em todos os jogos, também nos corrigidos e nos virados.
 - Al-Rustaq x Bahla (2025-09-20): corrigido: o ogol dá Al-Rustaq 0-0 Bahla em 20/09/2025; o Sportradar (statshub, 3ª rodada) e o Planet Sport dão Al-Rustaq 0-1 Bahla em 25/09/2025 (0-1 no intervalo), e a tabela da RSSSF (Bahla 12-4-10 39-32, Al-Rustaq 3-6-17 24-46) só fecha com a vitória do Bahla.
 - Ibri x Al-Seeb (2026-05-23): corrigido: o ogol dá "Ibri Club 7-1 Al-Seeb" na 26ª rodada; o Sportytrader dá "Al-Seeb vs Ibri", 7-1, em 23/05/2026 (o turno em Ibri foi o 1-0 do Ibri em 07/02/2026), e a tabela da RSSSF (Al-Seeb 59-14 e uma derrota; Ibri 27-52) só fecha com a vitória do Al-Seeb por 7-1: mando e placar invertidos no ogol.
+- Sohar x Sur (2026-05-23): corrigido: o ogol dá Sohar 3-3 Sur na 26ª rodada, com o mesmo mando do 1-1 da 13ª (08/02/2026); o transfermarkt (calendário OM1L, 26ª rodada) e o Soccerway dão Sur 3-3 Sohar em 23/05/2026: mando trocado no ogol (a tabela não muda).
 - Al-Khaburah x Dhofar (2026-05-23): o ogol repete o mando do par; fica Dhofar 2-1 Al-Khaburah, que fecha a tabela da RSSSF.
 - Al-Nasr de Salalah x Saham (2026-05-23): o ogol repete o mando do par; fica Saham 0-2 Al-Nasr de Salalah, que fecha a tabela da RSSSF.
 - Al-Shabab de Barka x Al-Nahda de Buraimi (2026-05-23): o ogol repete o mando do par; fica Al-Nahda de Buraimi 2-3 Al-Shabab de Barka, que fecha a tabela da RSSSF.
 - Bahla x Samail (2026-05-23): o ogol repete o mando do par; fica Samail 0-1 Bahla, que fecha a tabela da RSSSF.
 - Oman Club x Al-Rustaq (2026-05-23): o ogol repete o mando do par; fica Al-Rustaq 0-1 Oman Club, que fecha a tabela da RSSSF.
-- 1 par(es) com o mesmo mando nos dois jogos (Sohar x Sur): a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando certo de um deles (a tabela não muda).
+- transfermarkt: 182 placares iguais, 0 diferentes.
+- Soccerway: 106 placares iguais, 0 diferentes.
+- Diferenças: data, Al-Rustaq x Bahla: 2025-09-25 (transfermarkt 2025-09-20); data, Sur x Samail: 2025-09-25 (transfermarkt 2025-09-20); data, Al-Nahda de Buraimi x Saham: 2025-09-25 (transfermarkt 2025-09-20); data, Al-Shabab de Barka x Oman Club: 2025-09-26 (transfermarkt 2025-09-21); data, Dhofar x Al-Nasr de Salalah: 2025-09-26 (transfermarkt 2025-09-21); data, Ibri x Al-Khaburah: 2025-09-27 (transfermarkt 2025-09-22); data, Al-Seeb x Sohar: 2025-09-27 (transfermarkt 2025-09-22); data, Al-Nasr de Salalah x Ibri: 2025-10-29 (transfermarkt 2025-11-07); data, Oman Club x Al-Shabab de Barka: 2026-03-07 (transfermarkt 2026-03-06); data, Bahla x Samail: 2026-02-07 (Soccerway 2026-02-08).

@@ -33,7 +33,10 @@ data de 1998/99 em diante, 4 rodadas em 1996/97; os autores em 1998/99, 1999/00,
 e 2008/09); ogol (competição "liga-oma", id 3360; jogos de 2016/17 em diante, `data/coleta/oma-1/ogol/` e
 `data/cache/ogol-oma-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2003/04 a 2016/17 e em
 2024/25, a matriz de resultados; os artigos dos clubes, em `data/coleta/oma-1/wikipedia/`); Sportytrader e Sportradar
-(dois jogos de 2025/26, `explicacoes.JOGO_CORRIGE`).
+(dois jogos de 2025/26, `explicacoes.JOGO_CORRIGE`). Pendências de fonte de 26/12/2026 (`coleta/oma-1/outras_fontes.py`):
+Soccerway (o feed da página de resultados, só as últimas rodadas: 104 jogos de 2010/11, 103 de 2011/12 e 106 de 2025/26,
+em `data/coleta/oma-1/soccerway/`) e transfermarkt (os 182 jogos de 2025/26, em `data/coleta/oma-1/transfermarkt/`);
+o jornal Oman Daily (a cidade do Al-Bashaer).
 
 **Clubes:** {n_cl}, todos de Omã. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club", com a cidade quando o nome é
 também de um clube de outro país (Al-Nasr de Salalah, Al-Ittihad de Salalah, Al-Oruba de Sur, Al-Wahda de Sur,
@@ -47,7 +50,11 @@ Nizwa = Nazwa.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora ("abd" com
 a "[replay]" depois, 2014/15). Jogos: a RSSSF (as rodadas, com a data); o ogol em 2025/26 e para conferir; a matriz da
-Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), sem a data. O mando dos pares que a lista da RSSSF dá
+Wikipédia em 2010/11 e 2011/12 (sem jogos na RSSSF nem no ogol), com a data e a rodada do Soccerway nos jogos que ele
+tem (207 dos 264) e dois placares de 2010/11 corrigidos por ele (`explicacoes.MATRIZ_CORRIGE`: com eles a tabela da
+RSSSF fecha nos 12 clubes). D-228 (25/12/2026): os 15 jogos das rodadas de vários dias da RSSSF ("Round 12 [Feb 20,21]"
+de 1996/97; "[Jan 27,28]" e "Round 14 [Mar 10-13]" de 1999/00) ficam sem data, com "data entre ... (a página dá só o
+intervalo)" na observação; nenhuma outra fonte tem esses anos. O mando dos pares que a lista da RSSSF dá
 com o mesmo clube na frente: pela matriz da Wikipédia ou pelo ogol, quando eles têm o jogo. Os desempates (1994/95,
 2011/12, 2012/13 do título; 1998/99 do 2º lugar) e a decisão de 1975/76 em fases próprias. Correções com prova em
 `coleta/oma-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1985/86 em fases
@@ -57,7 +64,8 @@ autor.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia; em 2001/02, os jogos das rodadas 1 a 11 contra a
-tabela da 11ª rodada.
+tabela da 11ª rodada; em 2010/11 e 2011/12, a matriz contra o Soccerway; em 2025/26, os jogos do ogol contra o
+transfermarkt e o Soccerway (os mesmos pares e placares em todos).
 
 **Edições sem jogos:** {sem_jogos}.
 

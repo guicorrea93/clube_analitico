@@ -17,6 +17,9 @@ Cup, Copa da Federação, a 1ª divisão, que é o 2º nível, a repescagem "Pro
 O ano da data sem ano sai da janela da temporada (datas_rsssf.ano_na_temporada: setembro a dezembro no primeiro ano,
 janeiro a junho no segundo, julho e agosto pela virada da página); 2019/20 parou pela covid em março de 2020 e voltou em
 outubro de 2020 (PAUSA: as datas depois da nota da pausa ficam no segundo ano).
+Rodada de vários dias ("Round 12 [Feb 20,21]", "[Jan 27,28]", "Round 14 [Mar 10-13]"; 1996/97 e 1999/00): a data do jogo é
+o 1º dia (só para a ordem dos jogos) e "entre" guarda o 1º e o último dia (D-228, 25/12/2026: no pacote o jogo fica sem
+data, com a nota "data entre ..."; importar.d228).
 
 Uso como biblioteca: pagina(temporada) -> {"tabelas": [...], "jogos": [...], "cruzadas": []}; para ver:
 python coleta/oma-1/ler_rsssf.py <temporada>   (ex.: 1998/99)
@@ -32,7 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-asia"))
-from datas_rsssf import ano_na_temporada, mes_dia  # noqa: E402
+from datas_rsssf import MES_RX, MESES, ano_na_temporada, mes_dia  # noqa: E402
 from explicacoes import CONSERTA_TEXTO  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
@@ -104,6 +107,33 @@ class _Datas:
         return datetime.date(ano, mes, dia).isoformat()
 
 
+# "[Feb 20,21]", "[Mar 10-13]", "[Sep 30, Oct 1]": o 1º e o último dia (o ano de "[Sep 15, 2011]" não casa: 4 dígitos)
+INTERVALO = re.compile(rf"\[\s*{MES_RX}\.?\s+(\d{{1,2}})\s*(?:-|,|&|/)\s*(?:{MES_RX}\.?\s+)?(\d{{1,2}})\s*\]", re.I)
+
+
+def _intervalo(s: str, d1: str | None) -> tuple[str, str] | None:
+    """O 1º e o último dia da rodada de vários dias (D-228); d1 é a data já lida do 1º dia (o ano dela)."""
+    m = INTERVALO.search(s or "")
+    if not m or not d1:
+        return None
+    mes1 = MESES[m.group(1).lower()[:3]]
+    mes2 = MESES[m.group(3).lower()[:3]] if m.group(3) else mes1
+    ini = datetime.date.fromisoformat(d1)
+    if (ini.month, ini.day) != (mes1, int(m.group(2))):
+        return None
+    try:
+        fim = datetime.date(ini.year + (1 if mes2 < mes1 else 0), mes2, int(m.group(4)))
+    except ValueError:
+        return None
+    return (d1, fim.isoformat()) if fim > ini else None
+
+
+def entre(d1: str, d2: str) -> str:
+    """Texto da nota D-228: "data entre 20 e 21/02 (a página dá só o intervalo)"; "30/09 e 01/10" se o mês muda."""
+    dias = f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}" if d1[5:7] == d2[5:7] else f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
     """"[Hilal Hamid 44,88; Yasser Saeed 83]" -> ([(nome, minuto, tipo)...] do mandante, [...] do visitante); None quando
     não dá para separar os lados. Os lados vêm separados por ";" (às vezes por " - ")."""
@@ -148,6 +178,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     _data = _Datas(tp)
     tabelas, jogos = [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
+    entre_ = None   # o 1º e o último dia da rodada de vários dias (D-228)
     # só as páginas de 2009/10 em diante começam pelo índice das competições: nas outras, o primeiro título de outra
     # competição já corta a leitura (1983/84 e 1994/95 não têm jogos da liga, só os da copa)
     if tp < "2009/10":
@@ -185,7 +216,9 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             dado = re.search(r"awarded (\d+)\s*[-:]\s*(\d+)", txt)
             if dado:
                 orig = re.search(r"originally (\d+)\s*-\s*(\d+)", txt)
-                jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": _data(txt) or data,
+                d_txt = _data(txt)
+                jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d_txt or data,
+                              "entre": _intervalo(txt, d_txt) if d_txt else entre_,
                               "mandante": a.group(1).strip(), "visitante": a.group(2).strip(), "obs": txt.strip(" []"),
                               "linha": s, "autores": "", "gm": int(dado.group(1)), "gv": int(dado.group(2)), "awd": True,
                               "campo": (int(orig.group(1)), int(orig.group(2))) if orig else None})
@@ -198,7 +231,9 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         if j and any(sum(1 for w in n.split() if w[:1].islower()) >= 2 for n in (j.group(1), j.group(4))):
             j = None
         if j and not re.match(r"^\s*\d+\.", linha):
-            d = _data(j.group(5)) or data
+            d_linha = _data(j.group(5))
+            d = d_linha or data
+            e_ = _intervalo(j.group(5), d_linha) if d_linha else entre_
             aut, k = "", i
             while k < len(linhas) and not linhas[k].strip():
                 k += 1
@@ -216,7 +251,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             dado = re.search(r"(?i)awarded (\d+)\s*-\s*(\d+)", aut + " " + obs)
             if dado and (int(dado.group(1)), int(dado.group(2))) != (gm, gv):
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
-            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": j.group(1).strip(),
+            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "entre": e_, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
                           "gm": gm, "gv": gv, "awd": awd, "campo": campo})
             viu_liga = viu_liga or not fora
@@ -224,6 +259,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         d = _data(s)
         if d:
             data = d
+            entre_ = _intervalo(s, d)
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             # "[Feb 20]          suspended player]": o resto do motivo de um jogo dado, na coluna da direita
             if cab and not cab.startswith("[") and not cab.endswith("]"):
@@ -232,7 +268,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):
-            data = None
+            data = entre_ = None
             continue
         if s.startswith("["):
             continue
@@ -241,7 +277,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 and not s.startswith(("NB", "(", "*", "-", "=")) and (s[:1].isupper() or s[:1].isdigit())):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff|championship)", s):
-                data = None
+                data = entre_ = None
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at)", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:

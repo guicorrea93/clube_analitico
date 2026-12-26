@@ -9,12 +9,15 @@
   tabelas). A temporada é a da lista ("1975/76", "1999/00").
 - Jogos: da RSSSF (as rodadas, com a data, de 1998/99 em diante; 4 rodadas em 1996/97; fontes.rsssf_jogos); o ogol
   confere (de 2016/17 em diante) e dá os de 2025/26; sem jogos na RSSSF nem no ogol (2010/11 e 2011/12), a matriz de
-  resultados da Wikipédia, sem a data. Os desempates (1994/95, 2011/12 e 2012/13 do título; 1998/99 do 2º lugar) são
+  resultados da Wikipédia (dois placares de 2010/11 corrigidos pelo Soccerway, explicacoes.MATRIZ_CORRIGE), com a data e
+  a rodada do Soccerway nos jogos que ele tem (104 de 132 em 2010/11, 103 de 132 em 2011/12; outras_fontes.py). Rodada de
+  vários dias da RSSSF (1996/97 e 1999/00, 15 jogos): sem data, com o intervalo na observação (D-228, d228). Os desempates (1994/95, 2011/12 e 2012/13 do título; 1998/99 do 2º lugar) são
   fases próprias.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia; em 2001/02, os jogos das rodadas 1 a 11
-  contra a tabela da 11ª rodada da RSSSF (PARCIAL).
+  contra a tabela da 11ª rodada da RSSSF (PARCIAL); em 2025/26, os jogos contra o transfermarkt e o Soccerway (pares,
+  placares e datas; outras_fontes.py).
 
 Uso: python coleta/oma-1/importar.py [temporada ...]   (ex.: 1998/99 2011/12)
 """
@@ -31,10 +34,11 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
+import outras_fontes  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_oma import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, EXTRAS, JOGO_CORRIGE, SEM_AJUSTE, TABELA_RSSSF  # noqa: E402
+from explicacoes import AWD, AWD_SEM_GOLS, EXTRAS, JOGO_CORRIGE, MATRIZ_CORRIGE, SEM_AJUSTE, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -78,12 +82,12 @@ TEXTO_TEMPORADA = {
                "sem rebaixamento (\"no relegation this season\")",
     "2003/04": "o Rowi e o Al-Bustan se fundiram no meio da temporada e o time passou a se chamar Muscat (RSSSF: \"Rowi and "
                "Bustan merged to form Muscat during the season\"): fica o Muscat",
-    "2010/11": "a RSSSF só tem a tabela: os jogos são os da matriz de resultados da Wikipédia (sem a data); a nota da "
-               "RSSSF \"promoted side Al-Itihad were renamed Salalah\" está errada: o Salalah é o antigo Al-Hilal "
-               "(clubes_oma.py)",
+    "2010/11": "a RSSSF só tem a tabela: os jogos são os da matriz de resultados da Wikipédia (a data, do Soccerway, só "
+               "nas últimas rodadas); a nota da RSSSF \"promoted side Al-Itihad were renamed Salalah\" está errada: o "
+               "Salalah é o antigo Al-Hilal (clubes_oma.py)",
     "2011/12": "a RSSSF só tem a tabela e o desempate do título (Fanja 3-3 Al-Shabab, 7-6 nos pênaltis): os jogos são os "
-               "da matriz de resultados da Wikipédia (sem a data); depois da temporada a liga passou a 14 clubes e o "
-               "Salalah e o Al-Musannah ficaram na 1ª divisão",
+               "da matriz de resultados da Wikipédia (a data, do Soccerway, só nas últimas rodadas); depois da temporada "
+               "a liga passou a 14 clubes e o Salalah e o Al-Musannah ficaram na 1ª divisão",
     "2012/13": "Al-Suwaiq e Fanja empatados em 1º (50 pontos): desempate do título (Al-Suwaiq 3-1 Fanja)",
     "2019/20": "parada em março de 2020 pela covid e retomada em 23/10/2020 (rodadas 24 a 26); o Fanja desistiu depois "
                "da temporada (\"withdrew\", por motivos financeiros) e o Oman Club ficou na 1ª divisão",
@@ -234,10 +238,12 @@ def edicao(of: dict) -> dict:
     elif rj:   # os desempates (extra) entram depois, com a liga de qualquer fonte
         liga, r["fonte_jogos"] = list(rj), "RSSSF"
     elif F.wiki_resultados(tp):   # 2010/11 e 2011/12: nem a RSSSF nem o ogol têm os jogos
-        liga = [F._novo(m, v, gm, gv, None, "Wikipédia", "wikipedia:" + tp, obs=["da matriz de resultados da Wikipédia (sem a data)"])
+        liga = [F._novo(m, v, gm, gv, None, "Wikipédia", "wikipedia:" + tp, obs=["da matriz de resultados da Wikipédia"],
+                        ordem=("", 0))   # a ordem de antes (os ids não mudam com a data do Soccerway)
                 for (m, v), (gm, gv) in F.wiki_resultados(tp).items()]
         r["fonte_jogos"] = "Wikipédia"
-        r["obs"].append("jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data")
+        r["obs"].append("jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos)")
+        matriz_soccerway(tp, liga, r)
     else:
         liga = []
     for o in F.ogol_sem_placar(tp):   # "DA" (decisão administrativa) com o placar dado conhecido: entra como awd
@@ -452,6 +458,8 @@ def edicao(of: dict) -> dict:
         r["obs"].append(f"{len(repetidos)} par(es) com o mesmo mando nos dois jogos ({'; '.join(f'{a} x {b}' for a, b in repetidos)}): "
                         "a lista da fonte dá os dois jogos com o mesmo clube na frente e nenhuma outra fonte diz o mando "
                         "certo de um deles (a tabela não muda)")
+    conferir_outras(tp, liga, r)
+    d228(liga, r)
     liga += extra
     if extra and r["fonte_jogos"] == "nenhuma":   # só a decisão ou o desempate (1975/76, 1994/95)
         r["fonte_jogos"] = "RSSSF"
@@ -509,6 +517,78 @@ def edicao(of: dict) -> dict:
     r["fases"] = fases(liga, bool(tab) or any(j["fase"] == "Liga" for j in liga))
     r["formato"] = formato(tp, r)
     return r
+
+
+def matriz_soccerway(tp: str, liga: list[dict], r: dict) -> None:
+    """2010/11 e 2011/12 (os jogos da matriz da Wikipédia): os placares de explicacoes.MATRIZ_CORRIGE e, dos jogos que o
+    Soccerway tem (o mesmo par, um jogo só por mando), a data e a rodada. Onde o placar do Soccerway é outro e não está
+    no MATRIZ_CORRIGE, fica o da matriz (que fecha a tabela da RSSSF), com a nota."""
+    sw = {(x["m"], x["v"]): x for x in outras_fontes.jogos("soccerway", tp)}
+    n_data = n_dif = 0
+    for j in liga:
+        c = MATRIZ_CORRIGE.get((tp, j["mandante"], j["visitante"]))
+        if c:
+            j["obs"].append("corrigido: " + c["motivo"])
+            r["obs"].append(f"{j['mandante']} {c['gm']}-{c['gv']} {j['visitante']}: corrigido: " + c["motivo"])
+            j["gm"], j["gv"] = c["gm"], c["gv"]
+        x = sw.get((j["mandante"], j["visitante"]))
+        if not x:
+            continue
+        j["data"], j["rodada"] = x["data"], x["rodada"]
+        n_data += 1
+        if (x["gm"], x["gv"]) == (j["gm"], j["gv"]):
+            j["obs"].append("data e rodada do Soccerway (o mesmo placar)")
+        else:
+            n_dif += 1
+            j["obs"].append(f"data e rodada do Soccerway; o Soccerway dá {x['gm']}-{x['gv']}, mas fica o placar da matriz, "
+                            "que fecha a tabela da RSSSF")
+            r["difs"].append(f"{x['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (Soccerway {x['gm']}-{x['gv']})")
+    if n_data:
+        r["obs"].append(f"data e rodada do Soccerway em {n_data} jogos (o feed só tem as últimas rodadas); os outros ficam "
+                        "sem a data" + (f"; em {n_dif} o Soccerway dá outro placar e fica o da matriz, que fecha a tabela da "
+                                        "RSSSF" if n_dif else ""))
+        r["conf"]["Soccerway"] = (n_data - n_dif, n_dif)
+
+
+def conferir_outras(tp: str, liga: list[dict], r: dict) -> None:
+    """Os jogos do ogol (2025/26) contra o transfermarkt e o Soccerway: o mesmo par (com o mando), o placar e a data."""
+    if r["fonte_jogos"] != "ogol":
+        return
+    for fonte, nome in (("transfermarkt", "transfermarkt"), ("soccerway", "Soccerway")):
+        outro = {(x["m"], x["v"]): x for x in outras_fontes.jogos(fonte, tp)}
+        if not outro:
+            continue
+        ok = dif = 0
+        for j in liga:
+            x = outro.get((j["mandante"], j["visitante"]))
+            if not x:
+                continue
+            if (x["gm"], x["gv"]) != (j["gm"], j["gv"]):
+                dif += 1
+                r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} ({nome} {x['gm']}-{x['gv']})")
+                continue
+            ok += 1
+            if j.get("corrigido"):
+                j["obs"].append(f"confirmado pelo {nome} (o mesmo mando e o mesmo placar)")
+            if x["data"] and j["data"] and x["data"] != j["data"]:
+                r["difs"].append(f"data, {j['mandante']} x {j['visitante']}: {j['data']} ({nome} {x['data']})")
+        r["conf"][nome] = (ok, dif)
+
+
+def d228(liga: list[dict], r: dict) -> None:
+    """D-228 (25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 12 [Feb 20,21]" de 1996/97; "[Jan 27,28]" e
+    "Round 14 [Mar 10-13]" de 1999/00) fica sem data no pacote, com "data entre ... (a página dá só o intervalo)" na
+    observação. Nenhuma outra fonte tem esses anos (o ogol, o transfermarkt e o Soccerway começam depois). O 1º dia fica
+    só por dentro (ordem dos jogos: os ids não mudam)."""
+    n = 0
+    for j in liga:
+        if j.get("entre") and j["fonte"] == "RSSSF" and j["data"] == j["entre"][0]:
+            j["data_saida"] = None
+            j["obs"].append(F.ler_rsssf.entre(*j["entre"]))
+            n += 1
+    if n:
+        r["obs"].append(f"{n} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
+                        "(a página não dá o dia do jogo; D-228)")
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -649,7 +729,8 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"])
+                       + (j.get("ordem") or (j["data"] or "", j.get("rodada") or 0)))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -663,7 +744,8 @@ def main() -> None:
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                            + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": j["data_saida"] if "data_saida" in j else j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

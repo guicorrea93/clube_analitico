@@ -1,0 +1,1458 @@
+[
+{
+"data": "2025-08-16",
+"m": "Al-Nahda Club",
+"v": "Samail SC",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2025-08-16",
+"m": "Al-Shabab SC (Oman)",
+"v": "Ibri Club",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-08-17",
+"m": "Sur SC",
+"v": "Al-Nasr Club",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-08-17",
+"m": "Oman Club",
+"v": "Dhofar Club",
+"rodada": 1,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-08-18",
+"m": "Saham Club",
+"v": "Bahla Club",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-08-18",
+"m": "Al-Rustaq Club",
+"v": "Sohar SC",
+"rodada": 1,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2025-08-19",
+"m": "Al-Seeb Club",
+"v": "Al-Khaboura SC",
+"rodada": 1,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2025-09-13",
+"m": "Samail SC",
+"v": "Saham Club",
+"rodada": 2,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2025-09-13",
+"m": "Sohar SC",
+"v": "Dhofar Club",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-09-14",
+"m": "Al-Khaboura SC",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 2,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-09-14",
+"m": "Bahla Club",
+"v": "Sur SC",
+"rodada": 2,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-09-14",
+"m": "Ibri Club",
+"v": "Al-Nahda Club",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-14",
+"m": "Oman Club",
+"v": "Al-Seeb Club",
+"rodada": 2,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-09-14",
+"m": "Al-Nasr Club",
+"v": "Al-Rustaq Club",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-09-20",
+"m": "Sur SC",
+"v": "Samail SC",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-09-20",
+"m": "Al-Rustaq Club",
+"v": "Bahla Club",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-09-20",
+"m": "Al-Nahda Club",
+"v": "Saham Club",
+"rodada": 3,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-09-21",
+"m": "Dhofar Club",
+"v": "Al-Nasr Club",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-09-21",
+"m": "Al-Shabab SC (Oman)",
+"v": "Oman Club",
+"rodada": 3,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-09-22",
+"m": "Ibri Club",
+"v": "Al-Khaboura SC",
+"rodada": 3,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2025-09-22",
+"m": "Al-Seeb Club",
+"v": "Sohar SC",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-10-16",
+"m": "Oman Club",
+"v": "Ibri Club",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-10-16",
+"m": "Al-Khaboura SC",
+"v": "Al-Nahda Club",
+"rodada": 4,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2025-10-17",
+"m": "Bahla Club",
+"v": "Dhofar Club",
+"rodada": 4,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2025-10-17",
+"m": "Al-Nasr Club",
+"v": "Al-Seeb Club",
+"rodada": 4,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-10-17",
+"m": "Sohar SC",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-10-18",
+"m": "Saham Club",
+"v": "Sur SC",
+"rodada": 4,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2025-10-18",
+"m": "Samail SC",
+"v": "Al-Rustaq Club",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-10-29",
+"m": "Al-Nahda Club",
+"v": "Sur SC",
+"rodada": 5,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2025-10-29",
+"m": "Al-Khaboura SC",
+"v": "Oman Club",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2025-10-30",
+"m": "Dhofar Club",
+"v": "Samail SC",
+"rodada": 5,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-10-30",
+"m": "Ibri Club",
+"v": "Sohar SC",
+"rodada": 5,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2025-10-30",
+"m": "Al-Rustaq Club",
+"v": "Saham Club",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-12-22",
+"m": "Al-Shabab SC (Oman)",
+"v": "Al-Nasr Club",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2025-12-22",
+"m": "Al-Seeb Club",
+"v": "Bahla Club",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-11-06",
+"m": "Samail SC",
+"v": "Al-Seeb Club",
+"rodada": 6,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2025-11-06",
+"m": "Sohar SC",
+"v": "Al-Khaboura SC",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2025-11-07",
+"m": "Sur SC",
+"v": "Al-Rustaq Club",
+"rodada": 6,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2025-11-07",
+"m": "Al-Nasr Club",
+"v": "Ibri Club",
+"rodada": 6,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2025-11-07",
+"m": "Saham Club",
+"v": "Dhofar Club",
+"rodada": 6,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-01-21",
+"m": "Bahla Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-03-03",
+"m": "Oman Club",
+"v": "Al-Nahda Club",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-13",
+"m": "Al-Nahda Club",
+"v": "Al-Rustaq Club",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2025-12-13",
+"m": "Dhofar Club",
+"v": "Sur SC",
+"rodada": 7,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2025-12-13",
+"m": "Al-Khaboura SC",
+"v": "Al-Nasr Club",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-13",
+"m": "Al-Shabab SC (Oman)",
+"v": "Samail SC",
+"rodada": 7,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2025-12-14",
+"m": "Ibri Club",
+"v": "Bahla Club",
+"rodada": 7,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2025-12-14",
+"m": "Sohar SC",
+"v": "Oman Club",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-12-14",
+"m": "Al-Seeb Club",
+"v": "Saham Club",
+"rodada": 7,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2025-12-18",
+"m": "Bahla Club",
+"v": "Al-Khaboura SC",
+"rodada": 8,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2025-12-18",
+"m": "Sur SC",
+"v": "Al-Seeb Club",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2025-12-18",
+"m": "Al-Nasr Club",
+"v": "Oman Club",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-12-18",
+"m": "Al-Nahda Club",
+"v": "Sohar SC",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2025-12-18",
+"m": "Saham Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2025-12-19",
+"m": "Samail SC",
+"v": "Ibri Club",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2025-12-19",
+"m": "Al-Rustaq Club",
+"v": "Dhofar Club",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-06",
+"m": "Al-Khaboura SC",
+"v": "Samail SC",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-01-06",
+"m": "Sohar SC",
+"v": "Al-Nasr Club",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-01-07",
+"m": "Al-Shabab SC (Oman)",
+"v": "Sur SC",
+"rodada": 9,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-01-07",
+"m": "Ibri Club",
+"v": "Saham Club",
+"rodada": 9,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-01-07",
+"m": "Dhofar Club",
+"v": "Al-Nahda Club",
+"rodada": 9,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-01-07",
+"m": "Al-Seeb Club",
+"v": "Al-Rustaq Club",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-01-08",
+"m": "Oman Club",
+"v": "Bahla Club",
+"rodada": 9,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-01-15",
+"m": "Bahla Club",
+"v": "Sohar SC",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-01-16",
+"m": "Sur SC",
+"v": "Ibri Club",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-01-16",
+"m": "Samail SC",
+"v": "Oman Club",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-01-16",
+"m": "Al-Nahda Club",
+"v": "Al-Nasr Club",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-01-16",
+"m": "Al-Rustaq Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-01-16",
+"m": "Saham Club",
+"v": "Al-Khaboura SC",
+"rodada": 10,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2026-01-16",
+"m": "Dhofar Club",
+"v": "Al-Seeb Club",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-01-24",
+"m": "Al-Khaboura SC",
+"v": "Sur SC",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-01-24",
+"m": "Sohar SC",
+"v": "Samail SC",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-01-24",
+"m": "Al-Seeb Club",
+"v": "Al-Nahda Club",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-01-25",
+"m": "Al-Shabab SC (Oman)",
+"v": "Dhofar Club",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-01-25",
+"m": "Ibri Club",
+"v": "Al-Rustaq Club",
+"rodada": 11,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-01-25",
+"m": "Al-Nasr Club",
+"v": "Bahla Club",
+"rodada": 11,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2026-01-25",
+"m": "Oman Club",
+"v": "Saham Club",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-02-02",
+"m": "Dhofar Club",
+"v": "Ibri Club",
+"rodada": 12,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2026-02-02",
+"m": "Al-Nahda Club",
+"v": "Bahla Club",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-02-02",
+"m": "Al-Seeb Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 12,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2026-02-03",
+"m": "Samail SC",
+"v": "Al-Nasr Club",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-02-03",
+"m": "Sur SC",
+"v": "Oman Club",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-02-03",
+"m": "Al-Rustaq Club",
+"v": "Al-Khaboura SC",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-02-03",
+"m": "Saham Club",
+"v": "Sohar SC",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-02-07",
+"m": "Ibri Club",
+"v": "Al-Seeb Club",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-07",
+"m": "Al-Khaboura SC",
+"v": "Dhofar Club",
+"rodada": 13,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-02-07",
+"m": "Bahla Club",
+"v": "Samail SC",
+"rodada": 13,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2026-02-07",
+"m": "Oman Club",
+"v": "Al-Rustaq Club",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-02-08",
+"m": "Sohar SC",
+"v": "Sur SC",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-02-08",
+"m": "Al-Nasr Club",
+"v": "Saham Club",
+"rodada": 13,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-25",
+"m": "Al-Shabab SC (Oman)",
+"v": "Al-Nahda Club",
+"rodada": 13,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-02-15",
+"m": "Ibri Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 14,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-02-15",
+"m": "Al-Nasr Club",
+"v": "Sur SC",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-02-15",
+"m": "Al-Khaboura SC",
+"v": "Al-Seeb Club",
+"rodada": 14,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2026-02-16",
+"m": "Bahla Club",
+"v": "Saham Club",
+"rodada": 14,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2026-02-16",
+"m": "Sohar SC",
+"v": "Al-Rustaq Club",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-02-26",
+"m": "Dhofar Club",
+"v": "Oman Club",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-04-30",
+"m": "Samail SC",
+"v": "Al-Nahda Club",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-02-20",
+"m": "Al-Shabab SC (Oman)",
+"v": "Al-Khaboura SC",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2026-02-21",
+"m": "Al-Nahda Club",
+"v": "Ibri Club",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-02-21",
+"m": "Al-Rustaq Club",
+"v": "Al-Nasr Club",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-02-21",
+"m": "Al-Seeb Club",
+"v": "Oman Club",
+"rodada": 15,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2026-02-22",
+"m": "Dhofar Club",
+"v": "Sohar SC",
+"rodada": 15,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-02-22",
+"m": "Saham Club",
+"v": "Samail SC",
+"rodada": 15,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2026-02-22",
+"m": "Sur SC",
+"v": "Bahla Club",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-03-06",
+"m": "Al-Khaboura SC",
+"v": "Ibri Club",
+"rodada": 16,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2026-03-06",
+"m": "Samail SC",
+"v": "Sur SC",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-03-06",
+"m": "Oman Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 16,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2026-03-06",
+"m": "Sohar SC",
+"v": "Al-Seeb Club",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-03-07",
+"m": "Al-Nasr Club",
+"v": "Dhofar Club",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-03-07",
+"m": "Bahla Club",
+"v": "Al-Rustaq Club",
+"rodada": 16,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2026-03-07",
+"m": "Saham Club",
+"v": "Al-Nahda Club",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-03-11",
+"m": "Ibri Club",
+"v": "Oman Club",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-03-11",
+"m": "Sur SC",
+"v": "Saham Club",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-03-11",
+"m": "Al-Rustaq Club",
+"v": "Samail SC",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-03-11",
+"m": "Al-Shabab SC (Oman)",
+"v": "Sohar SC",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-03-12",
+"m": "Al-Seeb Club",
+"v": "Al-Nasr Club",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-03-12",
+"m": "Al-Nahda Club",
+"v": "Al-Khaboura SC",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-03-13",
+"m": "Dhofar Club",
+"v": "Bahla Club",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-03-16",
+"m": "Oman Club",
+"v": "Al-Khaboura SC",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-03-16",
+"m": "Saham Club",
+"v": "Al-Rustaq Club",
+"rodada": 18,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2026-03-16",
+"m": "Al-Nasr Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-03-17",
+"m": "Samail SC",
+"v": "Dhofar Club",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-03-17",
+"m": "Bahla Club",
+"v": "Al-Seeb Club",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-03-17",
+"m": "Sur SC",
+"v": "Al-Nahda Club",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-03-17",
+"m": "Sohar SC",
+"v": "Ibri Club",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-04-04",
+"m": "Dhofar Club",
+"v": "Saham Club",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-04-04",
+"m": "Ibri Club",
+"v": "Al-Nasr Club",
+"rodada": 19,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2026-04-04",
+"m": "Al-Shabab SC (Oman)",
+"v": "Bahla Club",
+"rodada": 19,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2026-04-05",
+"m": "Al-Seeb Club",
+"v": "Samail SC",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-04-05",
+"m": "Al-Khaboura SC",
+"v": "Sohar SC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-04-06",
+"m": "Al-Rustaq Club",
+"v": "Sur SC",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-04-06",
+"m": "Al-Nahda Club",
+"v": "Oman Club",
+"rodada": 19,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-04-10",
+"m": "Al-Nasr Club",
+"v": "Al-Khaboura SC",
+"rodada": 20,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-04-10",
+"m": "Samail SC",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 20,
+"gm": 0,
+"gv": 7
+},
+{
+"data": "2026-04-10",
+"m": "Saham Club",
+"v": "Al-Seeb Club",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-04-11",
+"m": "Bahla Club",
+"v": "Ibri Club",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-04-11",
+"m": "Al-Rustaq Club",
+"v": "Al-Nahda Club",
+"rodada": 20,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-04-12",
+"m": "Sur SC",
+"v": "Dhofar Club",
+"rodada": 20,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-04-12",
+"m": "Oman Club",
+"v": "Sohar SC",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-04-16",
+"m": "Dhofar Club",
+"v": "Al-Rustaq Club",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-04-16",
+"m": "Oman Club",
+"v": "Al-Nasr Club",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-04-17",
+"m": "Ibri Club",
+"v": "Samail SC",
+"rodada": 21,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2026-04-17",
+"m": "Sohar SC",
+"v": "Al-Nahda Club",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-04-18",
+"m": "Al-Khaboura SC",
+"v": "Bahla Club",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-04-18",
+"m": "Al-Seeb Club",
+"v": "Sur SC",
+"rodada": 21,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-04-30",
+"m": "Al-Shabab SC (Oman)",
+"v": "Saham Club",
+"rodada": 21,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2026-04-26",
+"m": "Saham Club",
+"v": "Ibri Club",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-04-26",
+"m": "Al-Nahda Club",
+"v": "Dhofar Club",
+"rodada": 22,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-04-26",
+"m": "Al-Rustaq Club",
+"v": "Al-Seeb Club",
+"rodada": 22,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2026-04-26",
+"m": "Samail SC",
+"v": "Al-Khaboura SC",
+"rodada": 22,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2026-04-27",
+"m": "Bahla Club",
+"v": "Oman Club",
+"rodada": 22,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-04-27",
+"m": "Al-Nasr Club",
+"v": "Sohar SC",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-05-08",
+"m": "Sur SC",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 22,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-05-02",
+"m": "Sohar SC",
+"v": "Bahla Club",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-05-02",
+"m": "Al-Seeb Club",
+"v": "Dhofar Club",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-05-03",
+"m": "Ibri Club",
+"v": "Sur SC",
+"rodada": 23,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2026-05-04",
+"m": "Al-Khaboura SC",
+"v": "Saham Club",
+"rodada": 23,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-05-04",
+"m": "Al-Nasr Club",
+"v": "Al-Nahda Club",
+"rodada": 23,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-05-04",
+"m": "Al-Shabab SC (Oman)",
+"v": "Al-Rustaq Club",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-05-05",
+"m": "Oman Club",
+"v": "Samail SC",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-05-12",
+"m": "Sur SC",
+"v": "Al-Khaboura SC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-05-12",
+"m": "Al-Rustaq Club",
+"v": "Ibri Club",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-05-13",
+"m": "Saham Club",
+"v": "Oman Club",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2026-05-13",
+"m": "Bahla Club",
+"v": "Al-Nasr Club",
+"rodada": 24,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2026-05-14",
+"m": "Dhofar Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-05-14",
+"m": "Samail SC",
+"v": "Sohar SC",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-05-14",
+"m": "Al-Nahda Club",
+"v": "Al-Seeb Club",
+"rodada": 24,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2026-05-18",
+"m": "Al-Khaboura SC",
+"v": "Al-Rustaq Club",
+"rodada": 25,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2026-05-18",
+"m": "Al-Nasr Club",
+"v": "Samail SC",
+"rodada": 25,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2026-05-18",
+"m": "Sohar SC",
+"v": "Saham Club",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2026-05-18",
+"m": "Al-Shabab SC (Oman)",
+"v": "Al-Seeb Club",
+"rodada": 25,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2026-05-18",
+"m": "Oman Club",
+"v": "Sur SC",
+"rodada": 25,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2026-05-18",
+"m": "Bahla Club",
+"v": "Al-Nahda Club",
+"rodada": 25,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-05-18",
+"m": "Ibri Club",
+"v": "Dhofar Club",
+"rodada": 25,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2026-05-23",
+"m": "Al-Seeb Club",
+"v": "Ibri Club",
+"rodada": 26,
+"gm": 7,
+"gv": 1
+},
+{
+"data": "2026-05-23",
+"m": "Dhofar Club",
+"v": "Al-Khaboura SC",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2026-05-23",
+"m": "Al-Rustaq Club",
+"v": "Oman Club",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-05-23",
+"m": "Sur SC",
+"v": "Sohar SC",
+"rodada": 26,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2026-05-23",
+"m": "Samail SC",
+"v": "Bahla Club",
+"rodada": 26,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2026-05-23",
+"m": "Al-Nahda Club",
+"v": "Al-Shabab SC (Oman)",
+"rodada": 26,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2026-05-23",
+"m": "Saham Club",
+"v": "Al-Nasr Club",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+}
+]

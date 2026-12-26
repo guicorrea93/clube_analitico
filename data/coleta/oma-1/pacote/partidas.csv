@@ -13,12 +13,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0010,1996/97,Liga,,19,,,Al-Bustan,Sohar,1,0,,,,,,,RSSSF,oman97,,
 199697-0011,1996/97,Liga,,19,,,Al-Seeb,Al-Suwaiq,0,0,,,,,,,RSSSF,oman97,,
 199697-0012,1996/97,Liga,,19,,,Al-Ittihad de Salalah,Al-Nasr de Salalah,1,0,,,,,,,RSSSF,oman97,,
-199697-0013,1996/97,Liga,,12,1997-02-20,,Al-Ittihad de Salalah,Muscat,3,0,,,,,,,RSSSF,oman97,,
-199697-0014,1996/97,Liga,,12,1997-02-20,,Fanja,Al-Seeb,0,0,,,,,,,RSSSF,oman97,,
-199697-0015,1996/97,Liga,,12,1997-02-20,,Oman Club,Sohar,5,0,,,,,,,RSSSF,oman97,,
-199697-0016,1996/97,Liga,,12,1997-02-20,,Sur,Al-Nasr de Salalah,2,0,,,,,,,RSSSF,oman97,,
-199697-0017,1996/97,Liga,,12,1997-02-20,,Al-Oruba de Sur,Al-Bustan,0,0,,,,,,,RSSSF,oman97,,
-199697-0018,1996/97,Liga,,12,1997-02-20,,Dhofar,Al-Suwaiq,1,1,,,,,,,RSSSF,oman97,,
+199697-0013,1996/97,Liga,,12,,,Al-Ittihad de Salalah,Muscat,3,0,,,,,,,RSSSF,oman97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0014,1996/97,Liga,,12,,,Fanja,Al-Seeb,0,0,,,,,,,RSSSF,oman97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0015,1996/97,Liga,,12,,,Oman Club,Sohar,5,0,,,,,,,RSSSF,oman97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0016,1996/97,Liga,,12,,,Sur,Al-Nasr de Salalah,2,0,,,,,,,RSSSF,oman97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0017,1996/97,Liga,,12,,,Al-Oruba de Sur,Al-Bustan,0,0,,,,,,,RSSSF,oman97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0018,1996/97,Liga,,12,,,Dhofar,Al-Suwaiq,1,1,,,,,,,RSSSF,oman97,,data entre 20 e 21/02 (a página dá só o intervalo)
 199697-0019,1996/97,Liga,,22,1997-05-01,,Dhofar,Muscat,3,0,,,,,,,RSSSF,oman97,"S.Faraj, H.Hmeid, Joseph",
 199697-0020,1996/97,Liga,,22,1997-05-01,,Al-Ittihad de Salalah,Sur,4,2,,,,,,,RSSSF,oman97,"A.Sieh (3), Abdullah; Y.Saleh, J.Shamil",
 199697-0021,1996/97,Liga,,22,1997-05-01,,Al-Suwaiq,Al-Oruba de Sur,3,2,,,,,,,RSSSF,oman97,,
@@ -161,10 +161,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0043,1999/00,Liga,,9,1999-12-31,,Al-Nasr de Salalah,Al-Suwaiq,0,0,,,,,,,RSSSF,oman00,,
 199900-0044,1999/00,Liga,,9,1999-12-31,,Bosher,Fanja,1,0,,,,,,,RSSSF,oman00,,
 199900-0045,1999/00,Liga,,9,1999-12-31,,Sur,Muscat,3,1,,,,,,,RSSSF,oman00,,
-199900-0046,1999/00,Liga,,10,2000-01-27,,Fanja,Al-Seeb,3,1,,,,,,,RSSSF,oman00,,
-199900-0047,1999/00,Liga,,10,2000-01-27,,Sur,Dhofar,1,0,,,,,,,RSSSF,oman00,,
-199900-0048,1999/00,Liga,,10,2000-01-27,,Al-Oruba de Sur,Muscat,2,0,,,,,,,RSSSF,oman00,,
-199900-0049,1999/00,Liga,,10,2000-01-27,,Bosher,Al-Suwaiq,4,0,,,,,,,RSSSF,oman00,,
+199900-0046,1999/00,Liga,,10,,,Fanja,Al-Seeb,3,1,,,,,,,RSSSF,oman00,,data entre 27 e 28/01 (a página dá só o intervalo)
+199900-0047,1999/00,Liga,,10,,,Sur,Dhofar,1,0,,,,,,,RSSSF,oman00,,data entre 27 e 28/01 (a página dá só o intervalo)
+199900-0048,1999/00,Liga,,10,,,Al-Oruba de Sur,Muscat,2,0,,,,,,,RSSSF,oman00,,data entre 27 e 28/01 (a página dá só o intervalo)
+199900-0049,1999/00,Liga,,10,,,Bosher,Al-Suwaiq,4,0,,,,,,,RSSSF,oman00,,data entre 27 e 28/01 (a página dá só o intervalo)
 199900-0050,1999/00,Liga,,11,2000-02-10,,Dhofar,Muscat,1,1,,,,,,,RSSSF,oman00,,
 199900-0051,1999/00,Liga,,11,2000-02-10,,Al-Suwaiq,Al-Seeb,0,2,,,,,,,RSSSF,oman00,,
 199900-0052,1999/00,Liga,,11,2000-02-10,,Al-Oruba de Sur,Al-Nasr de Salalah,2,2,,,,,,,RSSSF,oman00,,
@@ -181,11 +181,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0063,1999/00,Liga,,13,2000-03-04,,Al-Seeb,Al-Nasr de Salalah,2,1,,,,,,,RSSSF,oman00,,
 199900-0064,1999/00,Liga,,13,2000-03-04,,Muscat,Bosher,1,0,,,,,,,RSSSF,oman00,,
 199900-0065,1999/00,Liga,,10,2000-03-10,,Al-Nasr de Salalah,Sohar,3,1,,,,,,,RSSSF,oman00,,
-199900-0066,1999/00,Liga,,14,2000-03-10,,Bosher,Al-Oruba de Sur,1,3,,,,,,,RSSSF,oman00,,
-199900-0067,1999/00,Liga,,14,2000-03-10,,Al-Seeb,Sohar,4,2,,,,,,,RSSSF,oman00,,
-199900-0068,1999/00,Liga,,14,2000-03-10,,Fanja,Dhofar,1,1,,,,,,,RSSSF,oman00,,
-199900-0069,1999/00,Liga,,14,2000-03-10,,Sur,Al-Suwaiq,2,2,,,,,,,RSSSF,oman00,,
-199900-0070,1999/00,Liga,,14,2000-03-10,,Muscat,Al-Nasr de Salalah,1,0,,,,,,,RSSSF,oman00,,
+199900-0066,1999/00,Liga,,14,,,Bosher,Al-Oruba de Sur,1,3,,,,,,,RSSSF,oman00,,data entre 10 e 13/03 (a página dá só o intervalo)
+199900-0067,1999/00,Liga,,14,,,Al-Seeb,Sohar,4,2,,,,,,,RSSSF,oman00,,data entre 10 e 13/03 (a página dá só o intervalo)
+199900-0068,1999/00,Liga,,14,,,Fanja,Dhofar,1,1,,,,,,,RSSSF,oman00,,data entre 10 e 13/03 (a página dá só o intervalo)
+199900-0069,1999/00,Liga,,14,,,Sur,Al-Suwaiq,2,2,,,,,,,RSSSF,oman00,,data entre 10 e 13/03 (a página dá só o intervalo)
+199900-0070,1999/00,Liga,,14,,,Muscat,Al-Nasr de Salalah,1,0,,,,,,,RSSSF,oman00,,data entre 10 e 13/03 (a página dá só o intervalo)
 199900-0071,1999/00,Liga,,15,2000-03-24,,Dhofar,Al-Oruba de Sur,0,2,,,,,,,RSSSF,oman00,,
 199900-0072,1999/00,Liga,,15,2000-03-24,,Sohar,Fanja,3,5,,,,,,,RSSSF,oman00,,
 199900-0073,1999/00,Liga,,15,2000-03-24,,Al-Nasr de Salalah,Sur,2,1,,,,,,,RSSSF,oman00,,
@@ -1484,270 +1484,270 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0130,2009/10,Liga,,22,2010-05-07,,Muscat,Al-Oruba de Sur,0,2,,,,,,,RSSSF,oman2010,,
 200910-0131,2009/10,Liga,,22,2010-05-07,,Oman Club,Al-Tali'aa,0,2,,,,,,,RSSSF,oman2010,,
 200910-0132,2009/10,Liga,,22,2010-05-07,,Al-Nasr de Salalah,Al-Suwaiq,1,1,,,,,,,RSSSF,oman2010,,
-201011-0001,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Nasr de Salalah,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0002,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0003,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Shabab de Barka,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0004,2010/11,Liga,,,,,Al-Nahda de Buraimi,Ahli Sidab,4,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0005,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Suwaiq,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0006,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0007,2010/11,Liga,,,,,Al-Nahda de Buraimi,Dhofar,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0008,2010/11,Liga,,,,,Al-Nahda de Buraimi,Muscat,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0009,2010/11,Liga,,,,,Al-Nahda de Buraimi,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0010,2010/11,Liga,,,,,Al-Nahda de Buraimi,Saham,2,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0011,2010/11,Liga,,,,,Al-Nahda de Buraimi,Salalah,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0012,2010/11,Liga,,,,,Al-Nasr de Salalah,Al-Nahda de Buraimi,3,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0013,2010/11,Liga,,,,,Al-Nasr de Salalah,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0014,2010/11,Liga,,,,,Al-Nasr de Salalah,Al-Shabab de Barka,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0015,2010/11,Liga,,,,,Al-Nasr de Salalah,Ahli Sidab,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0016,2010/11,Liga,,,,,Al-Nasr de Salalah,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0017,2010/11,Liga,,,,,Al-Nasr de Salalah,Al-Tali'aa,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0018,2010/11,Liga,,,,,Al-Nasr de Salalah,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0019,2010/11,Liga,,,,,Al-Nasr de Salalah,Muscat,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0020,2010/11,Liga,,,,,Al-Nasr de Salalah,Oman Club,1,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0021,2010/11,Liga,,,,,Al-Nasr de Salalah,Saham,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0022,2010/11,Liga,,,,,Al-Nasr de Salalah,Salalah,2,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0023,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Nahda de Buraimi,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0024,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Nasr de Salalah,5,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0025,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Shabab de Barka,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0026,2010/11,Liga,,,,,Al-Oruba de Sur,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0027,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0028,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Tali'aa,3,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0029,2010/11,Liga,,,,,Al-Oruba de Sur,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0030,2010/11,Liga,,,,,Al-Oruba de Sur,Muscat,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0031,2010/11,Liga,,,,,Al-Oruba de Sur,Oman Club,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0032,2010/11,Liga,,,,,Al-Oruba de Sur,Saham,4,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0033,2010/11,Liga,,,,,Al-Oruba de Sur,Salalah,4,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0034,2010/11,Liga,,,,,Al-Shabab de Barka,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0035,2010/11,Liga,,,,,Al-Shabab de Barka,Al-Nasr de Salalah,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0036,2010/11,Liga,,,,,Al-Shabab de Barka,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0037,2010/11,Liga,,,,,Al-Shabab de Barka,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0038,2010/11,Liga,,,,,Al-Shabab de Barka,Al-Suwaiq,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0039,2010/11,Liga,,,,,Al-Shabab de Barka,Al-Tali'aa,4,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0040,2010/11,Liga,,,,,Al-Shabab de Barka,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0041,2010/11,Liga,,,,,Al-Shabab de Barka,Muscat,1,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0042,2010/11,Liga,,,,,Al-Shabab de Barka,Oman Club,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0043,2010/11,Liga,,,,,Al-Shabab de Barka,Saham,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0044,2010/11,Liga,,,,,Al-Shabab de Barka,Salalah,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0045,2010/11,Liga,,,,,Ahli Sidab,Al-Nahda de Buraimi,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0046,2010/11,Liga,,,,,Ahli Sidab,Al-Nasr de Salalah,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0047,2010/11,Liga,,,,,Ahli Sidab,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0048,2010/11,Liga,,,,,Ahli Sidab,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0049,2010/11,Liga,,,,,Ahli Sidab,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0050,2010/11,Liga,,,,,Ahli Sidab,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0051,2010/11,Liga,,,,,Ahli Sidab,Dhofar,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0052,2010/11,Liga,,,,,Ahli Sidab,Muscat,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0053,2010/11,Liga,,,,,Ahli Sidab,Oman Club,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0054,2010/11,Liga,,,,,Ahli Sidab,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0055,2010/11,Liga,,,,,Ahli Sidab,Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0056,2010/11,Liga,,,,,Al-Suwaiq,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0057,2010/11,Liga,,,,,Al-Suwaiq,Al-Nasr de Salalah,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0058,2010/11,Liga,,,,,Al-Suwaiq,Al-Oruba de Sur,2,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0059,2010/11,Liga,,,,,Al-Suwaiq,Al-Shabab de Barka,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0060,2010/11,Liga,,,,,Al-Suwaiq,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0061,2010/11,Liga,,,,,Al-Suwaiq,Al-Tali'aa,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0062,2010/11,Liga,,,,,Al-Suwaiq,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0063,2010/11,Liga,,,,,Al-Suwaiq,Muscat,5,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0064,2010/11,Liga,,,,,Al-Suwaiq,Oman Club,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0065,2010/11,Liga,,,,,Al-Suwaiq,Saham,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0066,2010/11,Liga,,,,,Al-Suwaiq,Salalah,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0067,2010/11,Liga,,,,,Al-Tali'aa,Al-Nahda de Buraimi,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0068,2010/11,Liga,,,,,Al-Tali'aa,Al-Nasr de Salalah,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0069,2010/11,Liga,,,,,Al-Tali'aa,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0070,2010/11,Liga,,,,,Al-Tali'aa,Al-Shabab de Barka,4,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0071,2010/11,Liga,,,,,Al-Tali'aa,Ahli Sidab,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0072,2010/11,Liga,,,,,Al-Tali'aa,Al-Suwaiq,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0073,2010/11,Liga,,,,,Al-Tali'aa,Dhofar,4,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0074,2010/11,Liga,,,,,Al-Tali'aa,Muscat,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0075,2010/11,Liga,,,,,Al-Tali'aa,Oman Club,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0076,2010/11,Liga,,,,,Al-Tali'aa,Saham,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0077,2010/11,Liga,,,,,Al-Tali'aa,Salalah,3,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0078,2010/11,Liga,,,,,Dhofar,Al-Nahda de Buraimi,0,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0079,2010/11,Liga,,,,,Dhofar,Al-Nasr de Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0080,2010/11,Liga,,,,,Dhofar,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0081,2010/11,Liga,,,,,Dhofar,Al-Shabab de Barka,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0082,2010/11,Liga,,,,,Dhofar,Ahli Sidab,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0083,2010/11,Liga,,,,,Dhofar,Al-Suwaiq,4,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0084,2010/11,Liga,,,,,Dhofar,Al-Tali'aa,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0085,2010/11,Liga,,,,,Dhofar,Muscat,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0086,2010/11,Liga,,,,,Dhofar,Oman Club,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0087,2010/11,Liga,,,,,Dhofar,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0088,2010/11,Liga,,,,,Dhofar,Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0089,2010/11,Liga,,,,,Muscat,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0090,2010/11,Liga,,,,,Muscat,Al-Nasr de Salalah,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0091,2010/11,Liga,,,,,Muscat,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0092,2010/11,Liga,,,,,Muscat,Al-Shabab de Barka,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0093,2010/11,Liga,,,,,Muscat,Ahli Sidab,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0094,2010/11,Liga,,,,,Muscat,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0095,2010/11,Liga,,,,,Muscat,Al-Tali'aa,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0096,2010/11,Liga,,,,,Muscat,Dhofar,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0097,2010/11,Liga,,,,,Muscat,Oman Club,1,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0098,2010/11,Liga,,,,,Muscat,Saham,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0099,2010/11,Liga,,,,,Muscat,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0100,2010/11,Liga,,,,,Oman Club,Al-Nahda de Buraimi,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0101,2010/11,Liga,,,,,Oman Club,Al-Nasr de Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0102,2010/11,Liga,,,,,Oman Club,Al-Oruba de Sur,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0103,2010/11,Liga,,,,,Oman Club,Al-Shabab de Barka,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0104,2010/11,Liga,,,,,Oman Club,Ahli Sidab,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0105,2010/11,Liga,,,,,Oman Club,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0106,2010/11,Liga,,,,,Oman Club,Al-Tali'aa,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0107,2010/11,Liga,,,,,Oman Club,Dhofar,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0108,2010/11,Liga,,,,,Oman Club,Muscat,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0109,2010/11,Liga,,,,,Oman Club,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0110,2010/11,Liga,,,,,Oman Club,Salalah,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0111,2010/11,Liga,,,,,Saham,Al-Nahda de Buraimi,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0112,2010/11,Liga,,,,,Saham,Al-Nasr de Salalah,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0113,2010/11,Liga,,,,,Saham,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0114,2010/11,Liga,,,,,Saham,Al-Shabab de Barka,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0115,2010/11,Liga,,,,,Saham,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0116,2010/11,Liga,,,,,Saham,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0117,2010/11,Liga,,,,,Saham,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0118,2010/11,Liga,,,,,Saham,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0119,2010/11,Liga,,,,,Saham,Muscat,0,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0120,2010/11,Liga,,,,,Saham,Oman Club,3,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0121,2010/11,Liga,,,,,Saham,Salalah,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0122,2010/11,Liga,,,,,Salalah,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0123,2010/11,Liga,,,,,Salalah,Al-Nasr de Salalah,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0124,2010/11,Liga,,,,,Salalah,Al-Oruba de Sur,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0125,2010/11,Liga,,,,,Salalah,Al-Shabab de Barka,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0126,2010/11,Liga,,,,,Salalah,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0127,2010/11,Liga,,,,,Salalah,Al-Suwaiq,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0128,2010/11,Liga,,,,,Salalah,Al-Tali'aa,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0129,2010/11,Liga,,,,,Salalah,Dhofar,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0130,2010/11,Liga,,,,,Salalah,Muscat,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0131,2010/11,Liga,,,,,Salalah,Oman Club,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201011-0132,2010/11,Liga,,,,,Salalah,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia (sem a data)
-201112-0001,2011/12,Liga,,,,,Al-Musannah,Al-Nahda de Buraimi,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0002,2011/12,Liga,,,,,Al-Musannah,Al-Oruba de Sur,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0003,2011/12,Liga,,,,,Al-Musannah,Al-Shabab de Barka,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0004,2011/12,Liga,,,,,Al-Musannah,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0005,2011/12,Liga,,,,,Al-Musannah,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0006,2011/12,Liga,,,,,Al-Musannah,Al-Tali'aa,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0007,2011/12,Liga,,,,,Al-Musannah,Dhofar,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0008,2011/12,Liga,,,,,Al-Musannah,Fanja,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0009,2011/12,Liga,,,,,Al-Musannah,Oman Club,3,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0010,2011/12,Liga,,,,,Al-Musannah,Salalah,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0011,2011/12,Liga,,,,,Al-Musannah,Sur,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0012,2011/12,Liga,,,,,Al-Nahda de Buraimi,Al-Musannah,4,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0013,2011/12,Liga,,,,,Al-Nahda de Buraimi,Al-Oruba de Sur,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0014,2011/12,Liga,,,,,Al-Nahda de Buraimi,Al-Shabab de Barka,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0015,2011/12,Liga,,,,,Al-Nahda de Buraimi,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0016,2011/12,Liga,,,,,Al-Nahda de Buraimi,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0017,2011/12,Liga,,,,,Al-Nahda de Buraimi,Al-Tali'aa,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0018,2011/12,Liga,,,,,Al-Nahda de Buraimi,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0019,2011/12,Liga,,,,,Al-Nahda de Buraimi,Fanja,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0020,2011/12,Liga,,,,,Al-Nahda de Buraimi,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0021,2011/12,Liga,,,,,Al-Nahda de Buraimi,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0022,2011/12,Liga,,,,,Al-Nahda de Buraimi,Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0023,2011/12,Liga,,,,,Al-Oruba de Sur,Al-Musannah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0024,2011/12,Liga,,,,,Al-Oruba de Sur,Al-Nahda de Buraimi,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0025,2011/12,Liga,,,,,Al-Oruba de Sur,Al-Shabab de Barka,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0026,2011/12,Liga,,,,,Al-Oruba de Sur,Ahli Sidab,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0027,2011/12,Liga,,,,,Al-Oruba de Sur,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0028,2011/12,Liga,,,,,Al-Oruba de Sur,Al-Tali'aa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0029,2011/12,Liga,,,,,Al-Oruba de Sur,Dhofar,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0030,2011/12,Liga,,,,,Al-Oruba de Sur,Fanja,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0031,2011/12,Liga,,,,,Al-Oruba de Sur,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0032,2011/12,Liga,,,,,Al-Oruba de Sur,Salalah,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0033,2011/12,Liga,,,,,Al-Oruba de Sur,Sur,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0034,2011/12,Liga,,,,,Al-Shabab de Barka,Al-Musannah,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0035,2011/12,Liga,,,,,Al-Shabab de Barka,Al-Nahda de Buraimi,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0036,2011/12,Liga,,,,,Al-Shabab de Barka,Al-Oruba de Sur,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0037,2011/12,Liga,,,,,Al-Shabab de Barka,Ahli Sidab,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0038,2011/12,Liga,,,,,Al-Shabab de Barka,Al-Suwaiq,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0039,2011/12,Liga,,,,,Al-Shabab de Barka,Al-Tali'aa,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0040,2011/12,Liga,,,,,Al-Shabab de Barka,Dhofar,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0041,2011/12,Liga,,,,,Al-Shabab de Barka,Fanja,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0042,2011/12,Liga,,,,,Al-Shabab de Barka,Oman Club,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0043,2011/12,Liga,,,,,Al-Shabab de Barka,Salalah,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0044,2011/12,Liga,,,,,Al-Shabab de Barka,Sur,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0045,2011/12,Liga,,,,,Ahli Sidab,Al-Musannah,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0046,2011/12,Liga,,,,,Ahli Sidab,Al-Nahda de Buraimi,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0047,2011/12,Liga,,,,,Ahli Sidab,Al-Oruba de Sur,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0048,2011/12,Liga,,,,,Ahli Sidab,Al-Shabab de Barka,3,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0049,2011/12,Liga,,,,,Ahli Sidab,Al-Suwaiq,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0050,2011/12,Liga,,,,,Ahli Sidab,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0051,2011/12,Liga,,,,,Ahli Sidab,Dhofar,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0052,2011/12,Liga,,,,,Ahli Sidab,Fanja,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0053,2011/12,Liga,,,,,Ahli Sidab,Oman Club,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0054,2011/12,Liga,,,,,Ahli Sidab,Salalah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0055,2011/12,Liga,,,,,Ahli Sidab,Sur,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0056,2011/12,Liga,,,,,Al-Suwaiq,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0057,2011/12,Liga,,,,,Al-Suwaiq,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0058,2011/12,Liga,,,,,Al-Suwaiq,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0059,2011/12,Liga,,,,,Al-Suwaiq,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0060,2011/12,Liga,,,,,Al-Suwaiq,Ahli Sidab,4,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0061,2011/12,Liga,,,,,Al-Suwaiq,Al-Tali'aa,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0062,2011/12,Liga,,,,,Al-Suwaiq,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0063,2011/12,Liga,,,,,Al-Suwaiq,Fanja,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0064,2011/12,Liga,,,,,Al-Suwaiq,Oman Club,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0065,2011/12,Liga,,,,,Al-Suwaiq,Salalah,4,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0066,2011/12,Liga,,,,,Al-Suwaiq,Sur,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0067,2011/12,Liga,,,,,Al-Tali'aa,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0068,2011/12,Liga,,,,,Al-Tali'aa,Al-Nahda de Buraimi,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0069,2011/12,Liga,,,,,Al-Tali'aa,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0070,2011/12,Liga,,,,,Al-Tali'aa,Al-Shabab de Barka,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0071,2011/12,Liga,,,,,Al-Tali'aa,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0072,2011/12,Liga,,,,,Al-Tali'aa,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0073,2011/12,Liga,,,,,Al-Tali'aa,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0074,2011/12,Liga,,,,,Al-Tali'aa,Fanja,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0075,2011/12,Liga,,,,,Al-Tali'aa,Oman Club,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0076,2011/12,Liga,,,,,Al-Tali'aa,Salalah,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0077,2011/12,Liga,,,,,Al-Tali'aa,Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0078,2011/12,Liga,,,,,Dhofar,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0079,2011/12,Liga,,,,,Dhofar,Al-Nahda de Buraimi,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0080,2011/12,Liga,,,,,Dhofar,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0081,2011/12,Liga,,,,,Dhofar,Al-Shabab de Barka,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0082,2011/12,Liga,,,,,Dhofar,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0083,2011/12,Liga,,,,,Dhofar,Al-Suwaiq,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0084,2011/12,Liga,,,,,Dhofar,Al-Tali'aa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0085,2011/12,Liga,,,,,Dhofar,Fanja,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0086,2011/12,Liga,,,,,Dhofar,Oman Club,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0087,2011/12,Liga,,,,,Dhofar,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0088,2011/12,Liga,,,,,Dhofar,Sur,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0089,2011/12,Liga,,,,,Fanja,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0090,2011/12,Liga,,,,,Fanja,Al-Nahda de Buraimi,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0091,2011/12,Liga,,,,,Fanja,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0092,2011/12,Liga,,,,,Fanja,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0093,2011/12,Liga,,,,,Fanja,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0094,2011/12,Liga,,,,,Fanja,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0095,2011/12,Liga,,,,,Fanja,Al-Tali'aa,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0096,2011/12,Liga,,,,,Fanja,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0097,2011/12,Liga,,,,,Fanja,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0098,2011/12,Liga,,,,,Fanja,Salalah,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0099,2011/12,Liga,,,,,Fanja,Sur,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0100,2011/12,Liga,,,,,Oman Club,Al-Musannah,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0101,2011/12,Liga,,,,,Oman Club,Al-Nahda de Buraimi,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0102,2011/12,Liga,,,,,Oman Club,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0103,2011/12,Liga,,,,,Oman Club,Al-Shabab de Barka,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0104,2011/12,Liga,,,,,Oman Club,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0105,2011/12,Liga,,,,,Oman Club,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0106,2011/12,Liga,,,,,Oman Club,Al-Tali'aa,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0107,2011/12,Liga,,,,,Oman Club,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0108,2011/12,Liga,,,,,Oman Club,Fanja,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0109,2011/12,Liga,,,,,Oman Club,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0110,2011/12,Liga,,,,,Oman Club,Sur,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0111,2011/12,Liga,,,,,Salalah,Al-Musannah,1,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0112,2011/12,Liga,,,,,Salalah,Al-Nahda de Buraimi,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0113,2011/12,Liga,,,,,Salalah,Al-Oruba de Sur,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0114,2011/12,Liga,,,,,Salalah,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0115,2011/12,Liga,,,,,Salalah,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0116,2011/12,Liga,,,,,Salalah,Al-Suwaiq,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0117,2011/12,Liga,,,,,Salalah,Al-Tali'aa,0,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0118,2011/12,Liga,,,,,Salalah,Dhofar,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0119,2011/12,Liga,,,,,Salalah,Fanja,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0120,2011/12,Liga,,,,,Salalah,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0121,2011/12,Liga,,,,,Salalah,Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0122,2011/12,Liga,,,,,Sur,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0123,2011/12,Liga,,,,,Sur,Al-Nahda de Buraimi,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0124,2011/12,Liga,,,,,Sur,Al-Oruba de Sur,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0125,2011/12,Liga,,,,,Sur,Al-Shabab de Barka,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0126,2011/12,Liga,,,,,Sur,Ahli Sidab,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0127,2011/12,Liga,,,,,Sur,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0128,2011/12,Liga,,,,,Sur,Al-Tali'aa,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0129,2011/12,Liga,,,,,Sur,Dhofar,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0130,2011/12,Liga,,,,,Sur,Fanja,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0131,2011/12,Liga,,,,,Sur,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201112-0132,2011/12,Liga,,,,,Sur,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
+201011-0001,2010/11,Liga,,14,2011-02-17,,Al-Nahda de Buraimi,Al-Nasr de Salalah,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0002,2010/11,Liga,,22,2011-04-30,,Al-Nahda de Buraimi,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0003,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Shabab de Barka,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0004,2010/11,Liga,,12,2011-02-04,,Al-Nahda de Buraimi,Ahli Sidab,4,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0005,2010/11,Liga,,8,2011-01-03,,Al-Nahda de Buraimi,Al-Suwaiq,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0006,2010/11,Liga,,,,,Al-Nahda de Buraimi,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0007,2010/11,Liga,,10,2011-01-13,,Al-Nahda de Buraimi,Dhofar,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0008,2010/11,Liga,,20,2011-04-07,,Al-Nahda de Buraimi,Muscat,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0009,2010/11,Liga,,,,,Al-Nahda de Buraimi,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0010,2010/11,Liga,,16,2011-03-02,,Al-Nahda de Buraimi,Saham,2,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0011,2010/11,Liga,,18,2011-03-20,,Al-Nahda de Buraimi,Salalah,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0012,2010/11,Liga,,3,2011-01-31,,Al-Nasr de Salalah,Al-Nahda de Buraimi,3,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0013,2010/11,Liga,,17,2011-04-17,,Al-Nasr de Salalah,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0014,2010/11,Liga,,,,,Al-Nasr de Salalah,Al-Shabab de Barka,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0015,2010/11,Liga,,15,2011-02-25,,Al-Nasr de Salalah,Ahli Sidab,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0016,2010/11,Liga,,22,2011-04-30,,Al-Nasr de Salalah,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0017,2010/11,Liga,,18,2011-03-21,,Al-Nasr de Salalah,Al-Tali'aa,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0018,2010/11,Liga,,13,2011-02-11,,Al-Nasr de Salalah,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0019,2010/11,Liga,,,,,Al-Nasr de Salalah,Muscat,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0020,2010/11,Liga,,20,2011-04-07,,Al-Nasr de Salalah,Oman Club,1,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0021,2010/11,Liga,,8,2011-01-03,,Al-Nasr de Salalah,Saham,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0022,2010/11,Liga,,10,2011-01-12,,Al-Nasr de Salalah,Salalah,2,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0023,2010/11,Liga,,11,2011-01-18,,Al-Oruba de Sur,Al-Nahda de Buraimi,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0024,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Nasr de Salalah,5,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0025,2010/11,Liga,,,,,Al-Oruba de Sur,Al-Shabab de Barka,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0026,2010/11,Liga,,13,2011-02-11,,Al-Oruba de Sur,Ahli Sidab,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,"da matriz de resultados da Wikipédia; corrigido: a matriz da Wikipédia dá 2-1; o Soccerway dá Al-Oruba 0-1 Ahli Sidab em 11/02/2011 (13ª rodada), e só com ele a tabela da RSSSF fecha (Al-Oruba 12-4-6 31-14, Ahli Sidab 7-5-10 14-23); data e rodada do Soccerway (o mesmo placar)"
+201011-0027,2010/11,Liga,,16,2011-03-06,,Al-Oruba de Sur,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0028,2010/11,Liga,,8,2011-01-03,,Al-Oruba de Sur,Al-Tali'aa,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,"da matriz de resultados da Wikipédia; corrigido: a matriz da Wikipédia dá 3-2; o Soccerway dá Al-Oruba 0-1 Al-Tali'aa em 03/01/2011 (8ª rodada), e só com ele a tabela da RSSSF fecha (Al-Oruba 12-4-6 31-14, Al-Tali'aa 6-8-8 27-27); data e rodada do Soccerway (o mesmo placar)"
+201011-0029,2010/11,Liga,,20,2011-04-07,,Al-Oruba de Sur,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0030,2010/11,Liga,,18,2011-03-20,,Al-Oruba de Sur,Muscat,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0031,2010/11,Liga,,12,2011-02-04,,Al-Oruba de Sur,Oman Club,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0032,2010/11,Liga,,10,2011-01-13,,Al-Oruba de Sur,Saham,4,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0033,2010/11,Liga,,14,2011-02-17,,Al-Oruba de Sur,Salalah,4,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0034,2010/11,Liga,,13,2011-02-11,,Al-Shabab de Barka,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0035,2010/11,Liga,,16,2011-03-02,,Al-Shabab de Barka,Al-Nasr de Salalah,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0036,2010/11,Liga,,15,2011-02-24,,Al-Shabab de Barka,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0037,2010/11,Liga,,,,,Al-Shabab de Barka,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0038,2010/11,Liga,,10,2011-01-12,,Al-Shabab de Barka,Al-Suwaiq,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0039,2010/11,Liga,,,,,Al-Shabab de Barka,Al-Tali'aa,4,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0040,2010/11,Liga,,1,2011-01-23,,Al-Shabab de Barka,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0041,2010/11,Liga,,22,2011-04-30,,Al-Shabab de Barka,Muscat,1,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0042,2010/11,Liga,,8,2011-01-03,,Al-Shabab de Barka,Oman Club,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0043,2010/11,Liga,,18,2011-03-20,,Al-Shabab de Barka,Saham,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,"da matriz de resultados da Wikipédia; data e rodada do Soccerway; o Soccerway dá 0-2, mas fica o placar da matriz, que fecha a tabela da RSSSF"
+201011-0044,2010/11,Liga,,20,2011-04-07,,Al-Shabab de Barka,Salalah,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0045,2010/11,Liga,,1,2011-01-23,,Ahli Sidab,Al-Nahda de Buraimi,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0046,2010/11,Liga,,,,,Ahli Sidab,Al-Nasr de Salalah,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0047,2010/11,Liga,,2,2011-01-27,,Ahli Sidab,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0048,2010/11,Liga,,14,2011-02-18,,Ahli Sidab,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0049,2010/11,Liga,,20,2011-04-07,,Ahli Sidab,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0050,2010/11,Liga,,16,2011-03-04,,Ahli Sidab,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0051,2010/11,Liga,,22,2011-04-30,,Ahli Sidab,Dhofar,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0052,2010/11,Liga,,10,2011-01-12,,Ahli Sidab,Muscat,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0053,2010/11,Liga,,18,2011-03-20,,Ahli Sidab,Oman Club,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,"da matriz de resultados da Wikipédia; data e rodada do Soccerway; o Soccerway dá 0-1, mas fica o placar da matriz, que fecha a tabela da RSSSF"
+201011-0054,2010/11,Liga,,,,,Ahli Sidab,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0055,2010/11,Liga,,8,2011-01-03,,Ahli Sidab,Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0056,2010/11,Liga,,19,2011-04-01,,Al-Suwaiq,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0057,2010/11,Liga,,11,2011-01-18,,Al-Suwaiq,Al-Nasr de Salalah,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0058,2010/11,Liga,,,,,Al-Suwaiq,Al-Oruba de Sur,2,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0059,2010/11,Liga,,21,2011-04-22,,Al-Suwaiq,Al-Shabab de Barka,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0060,2010/11,Liga,,9,2011-01-07,,Al-Suwaiq,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0061,2010/11,Liga,,12,2011-02-03,,Al-Suwaiq,Al-Tali'aa,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0062,2010/11,Liga,,7,2010-12-30,,Al-Suwaiq,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0063,2010/11,Liga,,17,2011-04-17,,Al-Suwaiq,Muscat,5,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0064,2010/11,Liga,,14,2011-02-18,,Al-Suwaiq,Oman Club,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0065,2010/11,Liga,,,,,Al-Suwaiq,Saham,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0066,2010/11,Liga,,,,,Al-Suwaiq,Salalah,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0067,2010/11,Liga,,15,2011-02-25,,Al-Tali'aa,Al-Nahda de Buraimi,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0068,2010/11,Liga,,7,2010-12-30,,Al-Tali'aa,Al-Nasr de Salalah,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0069,2010/11,Liga,,19,2011-04-01,,Al-Tali'aa,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0070,2010/11,Liga,,17,2011-03-11,,Al-Tali'aa,Al-Shabab de Barka,4,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0071,2010/11,Liga,,,,,Al-Tali'aa,Ahli Sidab,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0072,2010/11,Liga,,,,,Al-Tali'aa,Al-Suwaiq,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0073,2010/11,Liga,,,,,Al-Tali'aa,Dhofar,4,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0074,2010/11,Liga,,13,2011-02-11,,Al-Tali'aa,Muscat,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0075,2010/11,Liga,,10,2011-01-12,,Al-Tali'aa,Oman Club,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0076,2010/11,Liga,,20,2011-04-09,,Al-Tali'aa,Saham,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0077,2010/11,Liga,,22,2011-04-30,,Al-Tali'aa,Salalah,3,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0078,2010/11,Liga,,21,2011-04-22,,Dhofar,Al-Nahda de Buraimi,0,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0079,2010/11,Liga,,2,2011-01-27,,Dhofar,Al-Nasr de Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0080,2010/11,Liga,,9,2011-01-08,,Dhofar,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0081,2010/11,Liga,,12,2011-02-03,,Dhofar,Al-Shabab de Barka,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0082,2010/11,Liga,,11,2011-01-19,,Dhofar,Ahli Sidab,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0083,2010/11,Liga,,18,2011-03-21,,Dhofar,Al-Suwaiq,4,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0084,2010/11,Liga,,14,2011-02-17,,Dhofar,Al-Tali'aa,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0085,2010/11,Liga,,8,2011-01-03,,Dhofar,Muscat,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0086,2010/11,Liga,,16,2011-03-05,,Dhofar,Oman Club,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0087,2010/11,Liga,,,,,Dhofar,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0088,2010/11,Liga,,6,2010-12-24,,Dhofar,Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0089,2010/11,Liga,,9,2011-01-07,,Muscat,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0090,2010/11,Liga,,12,2011-02-04,,Muscat,Al-Nasr de Salalah,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0091,2010/11,Liga,,7,2010-12-29,,Muscat,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0092,2010/11,Liga,,11,2011-01-18,,Muscat,Al-Shabab de Barka,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0093,2010/11,Liga,,21,2011-04-22,,Muscat,Ahli Sidab,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0094,2010/11,Liga,,6,2010-12-24,,Muscat,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0095,2010/11,Liga,,,,,Muscat,Al-Tali'aa,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0096,2010/11,Liga,,19,2011-04-01,,Muscat,Dhofar,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0097,2010/11,Liga,,,,,Muscat,Oman Club,1,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0098,2010/11,Liga,,14,2011-02-17,,Muscat,Saham,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0099,2010/11,Liga,,16,2011-03-02,,Muscat,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0100,2010/11,Liga,,17,2011-04-13,,Oman Club,Al-Nahda de Buraimi,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0101,2010/11,Liga,,9,2011-01-07,,Oman Club,Al-Nasr de Salalah,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0102,2010/11,Liga,,1,2011-01-22,,Oman Club,Al-Oruba de Sur,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0103,2010/11,Liga,,19,2011-04-01,,Oman Club,Al-Shabab de Barka,1,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0104,2010/11,Liga,,7,2010-12-29,,Oman Club,Ahli Sidab,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0105,2010/11,Liga,,,,,Oman Club,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0106,2010/11,Liga,,21,2011-04-22,,Oman Club,Al-Tali'aa,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0107,2010/11,Liga,,,,,Oman Club,Dhofar,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0108,2010/11,Liga,,15,2011-02-25,,Oman Club,Muscat,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0109,2010/11,Liga,,11,2011-01-18,,Oman Club,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0110,2010/11,Liga,,13,2011-02-11,,Oman Club,Salalah,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0111,2010/11,Liga,,,,,Saham,Al-Nahda de Buraimi,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0112,2010/11,Liga,,19,2011-04-01,,Saham,Al-Nasr de Salalah,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0113,2010/11,Liga,,21,2011-04-22,,Saham,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0114,2010/11,Liga,,7,2010-12-29,,Saham,Al-Shabab de Barka,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0115,2010/11,Liga,,17,2011-03-10,,Saham,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0116,2010/11,Liga,,13,2011-02-11,,Saham,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0117,2010/11,Liga,,9,2011-01-07,,Saham,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0118,2010/11,Liga,,15,2011-02-22,,Saham,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0119,2010/11,Liga,,,,,Saham,Muscat,0,2,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0120,2010/11,Liga,,22,2011-04-30,,Saham,Oman Club,3,2,,,,,,,Wikipédia,wikipedia:2010/11,,"da matriz de resultados da Wikipédia; data e rodada do Soccerway; o Soccerway dá 3-0, mas fica o placar da matriz, que fecha a tabela da RSSSF"
+201011-0121,2010/11,Liga,,,,,Saham,Salalah,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0122,2010/11,Liga,,7,2010-12-30,,Salalah,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0123,2010/11,Liga,,21,2011-04-22,,Salalah,Al-Nasr de Salalah,3,0,,,,,,,Wikipédia,wikipedia:2010/11,,"da matriz de resultados da Wikipédia; data e rodada do Soccerway; o Soccerway dá 1-2, mas fica o placar da matriz, que fecha a tabela da RSSSF"
+201011-0124,2010/11,Liga,,,,,Salalah,Al-Oruba de Sur,2,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0125,2010/11,Liga,,9,2011-01-07,,Salalah,Al-Shabab de Barka,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0126,2010/11,Liga,,19,2011-04-01,,Salalah,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0127,2010/11,Liga,,15,2011-02-24,,Salalah,Al-Suwaiq,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0128,2010/11,Liga,,11,2011-01-18,,Salalah,Al-Tali'aa,3,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0129,2010/11,Liga,,17,2011-04-13,,Salalah,Dhofar,2,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201011-0130,2010/11,Liga,,,,,Salalah,Muscat,0,3,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0131,2010/11,Liga,,,,,Salalah,Oman Club,0,1,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia
+201011-0132,2010/11,Liga,,12,2011-02-03,,Salalah,Saham,1,0,,,,,,,Wikipédia,wikipedia:2010/11,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0001,2011/12,Liga,,,,,Al-Musannah,Al-Nahda de Buraimi,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0002,2011/12,Liga,,11,2012-02-10,,Al-Musannah,Al-Oruba de Sur,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0003,2011/12,Liga,,,,,Al-Musannah,Al-Shabab de Barka,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0004,2011/12,Liga,,12,2012-03-03,,Al-Musannah,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0005,2011/12,Liga,,14,2012-03-16,,Al-Musannah,Al-Suwaiq,0,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0006,2011/12,Liga,,9,2012-01-23,,Al-Musannah,Al-Tali'aa,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0007,2011/12,Liga,,7,2012-01-12,,Al-Musannah,Dhofar,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0008,2011/12,Liga,,,,,Al-Musannah,Fanja,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0009,2011/12,Liga,,17,2012-04-14,,Al-Musannah,Oman Club,3,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0010,2011/12,Liga,,21,2012-05-14,,Al-Musannah,Salalah,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0011,2011/12,Liga,,19,2012-04-27,,Al-Musannah,Sur,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0012,2011/12,Liga,,16,2012-03-29,,Al-Nahda de Buraimi,Al-Musannah,4,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0013,2011/12,Liga,,6,2012-01-05,,Al-Nahda de Buraimi,Al-Oruba de Sur,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0014,2011/12,Liga,,10,2012-01-27,,Al-Nahda de Buraimi,Al-Shabab de Barka,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0015,2011/12,Liga,,8,2012-01-19,,Al-Nahda de Buraimi,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0016,2011/12,Liga,,12,2012-03-02,,Al-Nahda de Buraimi,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0017,2011/12,Liga,,,,,Al-Nahda de Buraimi,Al-Tali'aa,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0018,2011/12,Liga,,20,2012-05-06,,Al-Nahda de Buraimi,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0019,2011/12,Liga,,14,2012-03-16,,Al-Nahda de Buraimi,Fanja,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0020,2011/12,Liga,,18,2012-04-10,,Al-Nahda de Buraimi,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0021,2011/12,Liga,,,,,Al-Nahda de Buraimi,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0022,2011/12,Liga,,11,2012-02-09,,Al-Nahda de Buraimi,Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0023,2011/12,Liga,,22,2012-05-18,,Al-Oruba de Sur,Al-Musannah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0024,2011/12,Liga,,17,2012-04-14,,Al-Oruba de Sur,Al-Nahda de Buraimi,4,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0025,2011/12,Liga,,8,2012-01-18,,Al-Oruba de Sur,Al-Shabab de Barka,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0026,2011/12,Liga,,18,2012-04-19,,Al-Oruba de Sur,Ahli Sidab,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0027,2011/12,Liga,,20,2012-05-04,,Al-Oruba de Sur,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0028,2011/12,Liga,,15,2012-03-26,,Al-Oruba de Sur,Al-Tali'aa,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0029,2011/12,Liga,,13,2012-03-10,,Al-Oruba de Sur,Dhofar,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0030,2011/12,Liga,,10,2012-01-27,,Al-Oruba de Sur,Fanja,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0031,2011/12,Liga,,,,,Al-Oruba de Sur,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0032,2011/12,Liga,,,,,Al-Oruba de Sur,Salalah,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0033,2011/12,Liga,,,,,Al-Oruba de Sur,Sur,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0034,2011/12,Liga,,13,2012-03-09,,Al-Shabab de Barka,Al-Musannah,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0035,2011/12,Liga,,21,2012-05-14,,Al-Shabab de Barka,Al-Nahda de Buraimi,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0036,2011/12,Liga,,19,2012-04-29,,Al-Shabab de Barka,Al-Oruba de Sur,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0037,2011/12,Liga,,9,2012-01-23,,Al-Shabab de Barka,Ahli Sidab,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0038,2011/12,Liga,,22,2012-05-18,,Al-Shabab de Barka,Al-Suwaiq,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0039,2011/12,Liga,,17,2012-04-14,,Al-Shabab de Barka,Al-Tali'aa,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0040,2011/12,Liga,,17,2012-04-06,,Al-Shabab de Barka,Dhofar,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0041,2011/12,Liga,,,,,Al-Shabab de Barka,Fanja,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0042,2011/12,Liga,,,,,Al-Shabab de Barka,Oman Club,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0043,2011/12,Liga,,7,2012-01-11,,Al-Shabab de Barka,Salalah,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0044,2011/12,Liga,,,,,Al-Shabab de Barka,Sur,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0045,2011/12,Liga,,,,,Ahli Sidab,Al-Musannah,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0046,2011/12,Liga,,19,2012-04-27,,Ahli Sidab,Al-Nahda de Buraimi,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0047,2011/12,Liga,,7,2012-01-11,,Ahli Sidab,Al-Oruba de Sur,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0048,2011/12,Liga,,20,2012-05-04,,Ahli Sidab,Al-Shabab de Barka,3,4,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0049,2011/12,Liga,,10,2012-01-27,,Ahli Sidab,Al-Suwaiq,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0050,2011/12,Liga,,,,,Ahli Sidab,Al-Tali'aa,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0051,2011/12,Liga,,,,,Ahli Sidab,Dhofar,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0052,2011/12,Liga,,22,2012-05-18,,Ahli Sidab,Fanja,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0053,2011/12,Liga,,13,2012-03-09,,Ahli Sidab,Oman Club,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0054,2011/12,Liga,,17,2012-04-14,,Ahli Sidab,Salalah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0055,2011/12,Liga,,15,2012-03-22,,Ahli Sidab,Sur,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0056,2011/12,Liga,,,,,Al-Suwaiq,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0057,2011/12,Liga,,,,,Al-Suwaiq,Al-Nahda de Buraimi,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0058,2011/12,Liga,,9,2012-01-23,,Al-Suwaiq,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0059,2011/12,Liga,,11,2012-02-09,,Al-Suwaiq,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0060,2011/12,Liga,,21,2012-05-14,,Al-Suwaiq,Ahli Sidab,4,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0061,2011/12,Liga,,7,2012-01-11,,Al-Suwaiq,Al-Tali'aa,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0062,2011/12,Liga,,,,,Al-Suwaiq,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0063,2011/12,Liga,,13,2012-03-10,,Al-Suwaiq,Fanja,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0064,2011/12,Liga,,15,2012-03-24,,Al-Suwaiq,Oman Club,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0065,2011/12,Liga,,19,2012-04-29,,Al-Suwaiq,Salalah,4,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0066,2011/12,Liga,,17,2012-04-15,,Al-Suwaiq,Sur,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0067,2011/12,Liga,,20,2012-05-03,,Al-Tali'aa,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0068,2011/12,Liga,,13,2012-03-09,,Al-Tali'aa,Al-Nahda de Buraimi,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0069,2011/12,Liga,,,,,Al-Tali'aa,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0070,2011/12,Liga,,6,2012-01-06,,Al-Tali'aa,Al-Shabab de Barka,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0071,2011/12,Liga,,16,2012-03-30,,Al-Tali'aa,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0072,2011/12,Liga,,18,2012-04-19,,Al-Tali'aa,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0073,2011/12,Liga,,22,2012-05-19,,Al-Tali'aa,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0074,2011/12,Liga,,8,2012-01-19,,Al-Tali'aa,Fanja,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0075,2011/12,Liga,,10,2012-01-28,,Al-Tali'aa,Oman Club,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0076,2011/12,Liga,,14,2012-03-16,,Al-Tali'aa,Salalah,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0077,2011/12,Liga,,,,,Al-Tali'aa,Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0078,2011/12,Liga,,18,2012-04-09,,Dhofar,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0079,2011/12,Liga,,9,2012-01-23,,Dhofar,Al-Nahda de Buraimi,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0080,2011/12,Liga,,,,,Dhofar,Al-Oruba de Sur,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0081,2011/12,Liga,,4,2012-03-22,,Dhofar,Al-Shabab de Barka,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0082,2011/12,Liga,,14,2012-03-17,,Dhofar,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0083,2011/12,Liga,,16,2012-03-29,,Dhofar,Al-Suwaiq,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0084,2011/12,Liga,,11,2012-02-09,,Dhofar,Al-Tali'aa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0085,2011/12,Liga,,6,2012-01-05,,Dhofar,Fanja,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0086,2011/12,Liga,,8,2012-01-19,,Dhofar,Oman Club,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0087,2011/12,Liga,,12,2012-03-03,,Dhofar,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0088,2011/12,Liga,,21,2012-05-14,,Dhofar,Sur,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0089,2011/12,Liga,,15,2012-03-25,,Fanja,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0090,2011/12,Liga,,,,,Fanja,Al-Nahda de Buraimi,3,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0091,2011/12,Liga,,21,2012-05-14,,Fanja,Al-Oruba de Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0092,2011/12,Liga,,12,2012-03-03,,Fanja,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0093,2011/12,Liga,,11,2012-02-10,,Fanja,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0094,2011/12,Liga,,,,,Fanja,Al-Suwaiq,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0095,2011/12,Liga,,19,2012-04-26,,Fanja,Al-Tali'aa,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0096,2011/12,Liga,,17,2012-04-14,,Fanja,Dhofar,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0097,2011/12,Liga,,,,,Fanja,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0098,2011/12,Liga,,9,2012-01-23,,Fanja,Salalah,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0099,2011/12,Liga,,7,2012-01-12,,Fanja,Sur,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0100,2011/12,Liga,,6,2012-01-05,,Oman Club,Al-Musannah,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0101,2011/12,Liga,,7,2012-01-12,,Oman Club,Al-Nahda de Buraimi,3,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0102,2011/12,Liga,,12,2012-03-03,,Oman Club,Al-Oruba de Sur,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0103,2011/12,Liga,,14,2012-03-17,,Oman Club,Al-Shabab de Barka,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0104,2011/12,Liga,,,,,Oman Club,Ahli Sidab,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0105,2011/12,Liga,,,,,Oman Club,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0106,2011/12,Liga,,21,2012-05-14,,Oman Club,Al-Tali'aa,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0107,2011/12,Liga,,19,2012-04-27,,Oman Club,Dhofar,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0108,2011/12,Liga,,16,2012-03-29,,Oman Club,Fanja,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0109,2011/12,Liga,,11,2012-02-09,,Oman Club,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0110,2011/12,Liga,,9,2012-01-23,,Oman Club,Sur,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0111,2011/12,Liga,,10,2012-01-27,,Salalah,Al-Musannah,1,5,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0112,2011/12,Liga,,15,2012-03-22,,Salalah,Al-Nahda de Buraimi,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0113,2011/12,Liga,,16,2012-03-30,,Salalah,Al-Oruba de Sur,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0114,2011/12,Liga,,18,2012-04-09,,Salalah,Al-Shabab de Barka,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0115,2011/12,Liga,,6,2012-01-05,,Salalah,Ahli Sidab,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0116,2011/12,Liga,,8,2012-01-19,,Salalah,Al-Suwaiq,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0117,2011/12,Liga,,,,,Salalah,Al-Tali'aa,0,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0118,2011/12,Liga,,,,,Salalah,Dhofar,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0119,2011/12,Liga,,20,2012-05-07,,Salalah,Fanja,2,3,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0120,2011/12,Liga,,22,2012-05-18,,Salalah,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0121,2011/12,Liga,,13,2012-03-09,,Salalah,Sur,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0122,2011/12,Liga,,8,2012-01-18,,Sur,Al-Musannah,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0123,2011/12,Liga,,22,2012-05-19,,Sur,Al-Nahda de Buraimi,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0124,2011/12,Liga,,14,2012-03-16,,Sur,Al-Oruba de Sur,0,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0125,2011/12,Liga,,16,2012-03-29,,Sur,Al-Shabab de Barka,1,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0126,2011/12,Liga,,,,,Sur,Ahli Sidab,2,2,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
+201112-0127,2011/12,Liga,,6,2012-01-06,,Sur,Al-Suwaiq,1,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0128,2011/12,Liga,,12,2012-03-02,,Sur,Al-Tali'aa,0,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0129,2011/12,Liga,,10,2012-01-27,,Sur,Dhofar,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0130,2011/12,Liga,,18,2012-04-20,,Sur,Fanja,0,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0131,2011/12,Liga,,20,2012-05-03,,Sur,Oman Club,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia; data e rodada do Soccerway (o mesmo placar)
+201112-0132,2011/12,Liga,,,,,Sur,Salalah,1,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia
 201112-0133,2011/12,Desempate do título,,,2012-05-21,,Fanja,Al-Shabab de Barka,3,3,7,6,,,,,RSSSF,oman2012,,com prorrogação; Fanja venceu nos pênaltis por 7-6
 201213-0001,2012/13,Liga,,1,2012-10-04,,Al-Musannah,Al-Oruba de Sur,0,1,,,,,,,RSSSF,oman2013,,
 201213-0002,2012/13,Liga,,1,2012-10-04,,Al-Tali'aa,Al-Nahda de Buraimi,0,1,,,,,,,RSSSF,oman2013,,
@@ -3918,7 +3918,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0012,2025/26,Liga,,2,2025-09-14,20:00,Al-Nasr de Salalah,Al-Rustaq,2,1,,,,,,,ogol,ogol:11167226,,
 202526-0013,2025/26,Liga,,2,2025-09-14,20:00,Oman Club,Al-Seeb,0,2,,,,,,,ogol,ogol:11167228,,
 202526-0014,2025/26,Liga,,2,2025-09-14,20:00,Ibri,Al-Nahda de Buraimi,0,0,,,,,,,ogol,ogol:11167230,,
-202526-0015,2025/26,Liga,,3,2025-09-25,17:25,Al-Rustaq,Bahla,0,1,,,,,,,ogol,ogol:11167235,,"corrigido: o ogol dá Al-Rustaq 0-0 Bahla em 20/09/2025; o Sportradar (statshub, 3ª rodada) e o Planet Sport dão Al-Rustaq 0-1 Bahla em 25/09/2025 (0-1 no intervalo), e a tabela da RSSSF (Bahla 12-4-10 39-32, Al-Rustaq 3-6-17 24-46) só fecha com a vitória do Bahla"
+202526-0015,2025/26,Liga,,3,2025-09-25,17:25,Al-Rustaq,Bahla,0,1,,,,,,,ogol,ogol:11167235,,"corrigido: o ogol dá Al-Rustaq 0-0 Bahla em 20/09/2025; o Sportradar (statshub, 3ª rodada) e o Planet Sport dão Al-Rustaq 0-1 Bahla em 25/09/2025 (0-1 no intervalo), e a tabela da RSSSF (Bahla 12-4-10 39-32, Al-Rustaq 3-6-17 24-46) só fecha com a vitória do Bahla; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar)"
 202526-0016,2025/26,Liga,,3,2025-09-25,17:15,Sur,Samail,0,0,,,,,,,ogol,ogol:11167231,,
 202526-0017,2025/26,Liga,,3,2025-09-25,19:45,Al-Nahda de Buraimi,Saham,1,0,,,,,,,ogol,ogol:11167233,,
 202526-0018,2025/26,Liga,,3,2025-09-26,17:15,Al-Shabab de Barka,Oman Club,0,1,,,,,,,ogol,ogol:11167232,,
@@ -4079,10 +4079,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0173,2025/26,Liga,,25,2026-05-18,19:20,Al-Nasr de Salalah,Samail,1,1,,,,,,,ogol,ogol:12222333,,
 202526-0174,2025/26,Liga,,25,2026-05-18,19:20,Oman Club,Sur,2,3,,,,,,,ogol,ogol:12222334,,
 202526-0175,2025/26,Liga,,25,2026-05-18,19:20,Al-Khaburah,Al-Rustaq,3,3,,,,,,,ogol,ogol:12222335,,
-202526-0176,2025/26,Liga,,26,2026-05-23,19:25,Al-Seeb,Ibri,7,1,,,,,,,ogol,ogol:12222336,,"corrigido: o ogol dá ""Ibri Club 7-1 Al-Seeb"" na 26ª rodada; o Sportytrader dá ""Al-Seeb vs Ibri"", 7-1, em 23/05/2026 (o turno em Ibri foi o 1-0 do Ibri em 07/02/2026), e a tabela da RSSSF (Al-Seeb 59-14 e uma derrota; Ibri 27-52) só fecha com a vitória do Al-Seeb por 7-1: mando e placar invertidos no ogol"
-202526-0177,2025/26,Liga,,26,2026-05-23,19:25,Al-Rustaq,Oman Club,0,1,,,,,,,ogol,ogol:12222337,,"mando virado: o ogol dá Oman Club 0-1 Al-Rustaq, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Al-Rustaq 0-1 Oman Club"
-202526-0178,2025/26,Liga,,26,2026-05-23,19:25,Samail,Bahla,0,1,,,,,,,ogol,ogol:12222338,,"mando virado: o ogol dá Bahla 0-1 Samail, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Samail 0-1 Bahla"
-202526-0179,2025/26,Liga,,26,2026-05-23,19:25,Dhofar,Al-Khaburah,2,1,,,,,,,ogol,ogol:12222339,,"mando virado: o ogol dá Al-Khaburah 2-1 Dhofar, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Dhofar 2-1 Al-Khaburah"
-202526-0180,2025/26,Liga,,26,2026-05-23,19:25,Al-Nahda de Buraimi,Al-Shabab de Barka,2,3,,,,,,,ogol,ogol:12222340,,"mando virado: o ogol dá Al-Shabab de Barka 2-3 Al-Nahda de Buraimi, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Al-Nahda de Buraimi 2-3 Al-Shabab de Barka"
-202526-0181,2025/26,Liga,,26,2026-05-23,19:25,Saham,Al-Nasr de Salalah,0,2,,,,,,,ogol,ogol:12222341,,"mando virado: o ogol dá Al-Nasr de Salalah 0-2 Saham, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Saham 0-2 Al-Nasr de Salalah"
-202526-0182,2025/26,Liga,,26,2026-05-23,19:25,Sohar,Sur,3,3,,,,,,,ogol,ogol:12222342,,
+202526-0176,2025/26,Liga,,26,2026-05-23,19:25,Al-Seeb,Ibri,7,1,,,,,,,ogol,ogol:12222336,,"corrigido: o ogol dá ""Ibri Club 7-1 Al-Seeb"" na 26ª rodada; o Sportytrader dá ""Al-Seeb vs Ibri"", 7-1, em 23/05/2026 (o turno em Ibri foi o 1-0 do Ibri em 07/02/2026), e a tabela da RSSSF (Al-Seeb 59-14 e uma derrota; Ibri 27-52) só fecha com a vitória do Al-Seeb por 7-1: mando e placar invertidos no ogol; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"
+202526-0177,2025/26,Liga,,26,2026-05-23,19:25,Al-Rustaq,Oman Club,0,1,,,,,,,ogol,ogol:12222337,,"mando virado: o ogol dá Oman Club 0-1 Al-Rustaq, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Al-Rustaq 0-1 Oman Club; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"
+202526-0178,2025/26,Liga,,26,2026-05-23,19:25,Samail,Bahla,0,1,,,,,,,ogol,ogol:12222338,,"mando virado: o ogol dá Bahla 0-1 Samail, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Samail 0-1 Bahla; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"
+202526-0179,2025/26,Liga,,26,2026-05-23,19:25,Dhofar,Al-Khaburah,2,1,,,,,,,ogol,ogol:12222339,,"mando virado: o ogol dá Al-Khaburah 2-1 Dhofar, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Dhofar 2-1 Al-Khaburah; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"
+202526-0180,2025/26,Liga,,26,2026-05-23,19:25,Al-Nahda de Buraimi,Al-Shabab de Barka,2,3,,,,,,,ogol,ogol:12222340,,"mando virado: o ogol dá Al-Shabab de Barka 2-3 Al-Nahda de Buraimi, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Al-Nahda de Buraimi 2-3 Al-Shabab de Barka; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"
+202526-0181,2025/26,Liga,,26,2026-05-23,19:25,Saham,Al-Nasr de Salalah,0,2,,,,,,,ogol,ogol:12222341,,"mando virado: o ogol dá Al-Nasr de Salalah 0-2 Saham, com o mesmo mando do outro jogo do par; a tabela da RSSSF fecha com Saham 0-2 Al-Nasr de Salalah; confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"
+202526-0182,2025/26,Liga,,26,2026-05-23,19:25,Sur,Sohar,3,3,,,,,,,ogol,ogol:12222342,,"corrigido: o ogol dá Sohar 3-3 Sur na 26ª rodada, com o mesmo mando do 1-1 da 13ª (08/02/2026); o transfermarkt (calendário OM1L, 26ª rodada) e o Soccerway dão Sur 3-3 Sohar em 23/05/2026: mando trocado no ogol (a tabela não muda); confirmado pelo transfermarkt (o mesmo mando e o mesmo placar); confirmado pelo Soccerway (o mesmo mando e o mesmo placar)"

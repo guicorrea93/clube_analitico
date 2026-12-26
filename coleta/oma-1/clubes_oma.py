@@ -39,6 +39,11 @@ das páginas da RSSSF e pela lista de campeões da RSSSF (rsssf/omanchamp.html):
   Seeb");
 - separados: Al-Bashaer ≠ Bosher (os dois jogam a copa de 2010/11; em 2022/23 a Wikipédia liga o "Al-Bashaeer" ao
   artigo do Bosher, mas a RSSSF e o ogol dão o Al-Bashaer).
+- a cidade do Al-Bashaer (pendência de fonte, 26/12/2026): o clube nasceu em 29/06/2002 da fusão do clube de Adam com o
+  de Manah, dois wilayats da Ad Dakhiliyah (Oman Daily, artigos 1207361, "Adam e Manah, e deles nasceu o Al-Bashaer em
+  2002", e 1215378, de 21/11/2026: a assembleia aprovou desfazer a fusão; o 1204137, de 07/06/2026, fala da reunião no
+  gabinete do wali de Adam e das instalações novas em Adam; cópias do Archive em data/cache/ident-oma-1/). Fica a
+  região Ad Dakhiliyah; a cidade fica vazia, porque o clube é dos dois wilayats e nenhuma fonte diz a sede.
 """
 from __future__ import annotations
 
@@ -49,7 +54,7 @@ import unicodedata
 CLUBES: dict[str, tuple[str, str, str]] = {
     "Ahli Sidab": ("Muscat", "Muscat", "OMA"),
     "Al-Adjaia": ("Muscat", "Muscat", "OMA"),
-    "Al-Bashaer de Omã": ("", "", "OMA"),
+    "Al-Bashaer de Omã": ("", "Ad Dakhiliyah", "OMA"),   # dos dois wilayats, Adam e Manah (docstring)
     "Al-Bustan": ("Muscat", "Muscat", "OMA"),
     "Al-Ittihad de Salalah": ("Salalah", "Dhofar", "OMA"),
     "Al-Khaburah": ("Al-Khaburah", "Al Batinah North", "OMA"),
