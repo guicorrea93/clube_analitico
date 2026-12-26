@@ -278,7 +278,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial (1935 a 1974), os anos sem disputa (1982/83, 1986/87, 1991/92, 2002, 2005, 2006, 2008 e 2020), 1997 (o Praia Cruz ganhou a liga de São Tomé, houve recurso do Vitória e o título não foi entregue), as ligas das ilhas, a Taça Nacional, a Supertaça e os torneios.
 - **Edições sem jogos** (13): 1975/76, 1976/77, 1977/78, 1978/79, 1980/81, 1985/86, 1987/88, 1989/90, 1990/91, 1992/93, 1993/94, 1994/95, 1996.
 - **Décadas com menos da metade dos gols com autor:** nenhuma.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -309,7 +309,7 @@ Código em `coleta/stp-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de São Tomé e Príncipe: a lista de campeões do artigo da liga em inglês ("São Tomé and Príncipe |
 
-- Fontes baixadas: `data/coleta/stp-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/stp-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/stp-1/pacote/`; relatório: `docs/coleta/stp-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

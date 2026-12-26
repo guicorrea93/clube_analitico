@@ -354,8 +354,8 @@ Gerado por `python coleta/bfa-1/importar.py`. Pacote em `data/coleta/bfa-1/pacot
 
 - US Comoé x Etoile Filante (15/5/2010) foi dado ao US Comoé por 2-0 (o 0-2 foi o do campo): ver CORRIGE. O Rail Club du Kadiogo, pior dos clubes de Ouagadougou (5º), perdeu o play-off da cidade ("USO promoted, RCK relegated"), que fica de fora.
 - corrigido — US Comoé x Étoile Filante de Ouagadougou (2010-05-15): jogo dado ao US Comoé por 2-0 ("apparently awarded; reported 0-2": o 0-2 é o do campo); a tabela conta o 2-0 nas linhas dos dois
-- W.O./pontos para o visitante — Sourou Sport AS Maya (2010-06-23): lt; by 1 goal
-- W.O./pontos para o mandante — ASFA-Yennenga Sama Sport (2010-06-23): bt; by 3 goals?
+- W.O./pontos para o visitante — Sourou Sport AS Maya (2010-06-23): lt; by 1 goal; data incerta
+- W.O./pontos para o mandante — ASFA-Yennenga Sama Sport (2010-06-23): bt; by 3 goals?; data incerta
 - decidido fora de campo — US Comoé 2-0 Étoile Filante de Ouagadougou (2010-05-15): apparently awarded; reported 0-2
 
 ### 2010/11

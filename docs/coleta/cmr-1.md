@@ -286,7 +286,7 @@ Gerado por `python coleta/cmr-1/importar.py`. Pacote em `data/coleta/cmr-1/pacot
 - tabela publicada x jogos — kam01:44: Dynamo Douala tabela [29, 8, 5, 16, 27, 30] jogos [28, 9, 5, 14, 25, 27] — a Wikipédia traz [29, 8, 5, 16, 25, 30]
 - tabela publicada x jogos — kam01:44: Girondins Ngaoundéré tabela [29, 2, 12, 15, 25, 33] jogos [29, 2, 12, 15, 17, 39] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - decidido fora de campo — Coton Sport Kumbo Strikers (s/d): Kumbo dns, claiming transportation problems; awarded 3-0
-- abandonado/suspenso, sem valer — Unisport du Haut-Nkam Union Douala (2001-02-28): both teams 1 point deducted for the abandonment
+- abandonado/suspenso, sem valer — Unisport du Haut-Nkam Union Douala (2001-02-28): both teams 1 point deducted for the abandonment; data incerta
 - decidido fora de campo — Mount Cameroon Unisport du Haut-Nkam (2001-06-03): originally 1-1; awarded 3-0 to Mt Cameroon as Unisport fielded ineligible player
 - W.O./pontos para o mandante — Racing Bafoussam Dynamo Douala (2001-08-06): bt; inferred
 - decidido fora de campo — Union Douala Dynamo Douala (2001-08-09): awarded 3-0 to Union, abandoned in 48' at 2-0

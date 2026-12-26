@@ -72,7 +72,8 @@ class Jogo:
     ano_fixo: bool = False     # a página escreve o ano ("[Oct 18, 2020]"): o acerta_anos não mexe
     gc_perdedor: int | None = None   # gols que a tabela conta contra o perdedor quando diferem do placar dado ao vencedor
     # (civ-1: "awarded 2-0 to the winners and 0-5 against the losers")
-    intervalo: tuple[int, int] | None = None   # (mês, dia) do último dia do intervalo da página (D-228); o 1º dia fica
+    intervalo: tuple[int, int] | str | None = None   # (mês, dia) do último dia do intervalo da página (D-228), ou
+    # "aprox" ("[ca. Feb 14?]", RC5-237) ou "depois" ("[played later]" debaixo de um dia, RC5-239); o 1º dia fica
     # em data (para acertar o ano e casar com o ogol); o acerta_anos põe "data entre ..." na nota e o 1º dia em data_iv
     data_iv: str | None = None   # o 1º dia do intervalo (D-228): o importar.py grava o jogo sem data se data ainda é ele
     data_iv_fim: str | None = None   # o último dia do intervalo (D-228; a data do ogol fora dele não entra)
@@ -88,12 +89,14 @@ class Jogo:
             for k, v in (("data_iv", None), ("data_iv_fim", None), ("iv_txt", "")):
                 object.__setattr__(self, k, v)
         elif iv and nome == "nota" and iv not in (valor or ""):
-            valor = f"{valor}; {iv}" if valor else iv
+            valor = junta_nota(valor, iv)
         object.__setattr__(self, nome, valor)
 
     def aceita_data(self, dia: str | None) -> bool:
         """A data de outra fonte (ogol, Soccerway) pode ir para o jogo: ele não é de um intervalo da página, ou ela cai
         dentro dele (D-228; fora dele, o jogo fica sem data)."""
+        if self.data_iv and self.iv_txt.startswith("depois de"):   # "[played later]": só depois do dia do cabeçalho
+            return bool(dia and dia[:10] > self.data_iv)
         return not self.data_iv or bool(dia and self.data_iv <= dia[:10] <= (self.data_iv_fim or ""))
 
 
@@ -200,7 +203,7 @@ _MES_RX = (r"(?:january|february|march|april|june|july|august|september|october|
 _DATA_NO_COMECO = re.compile(rf"^\s*(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?(?:\d{{1,2}}\s*(?:de\s+)?{_MES_RX}(?![a-z])|"
                              rf"{_MES_RX}\s*\d{{1,2}}\b)", re.I)
 _SEM_DATA = re.compile(r"^\[\s*(?:\?|date\s*\?|date unknown|unknown|no date|n/a)\s*\]$", re.I)
-_ROTULO_DATA = re.compile(r"^(?P<rot>[^\[\]]{1,70}?)\s*\[(?P<dentro>[^\]]*)\]\s*$")
+_ROTULO_DATA = re.compile(r"^(?P<rot>[^\[\]]{1,70}?)\s*\[(?P<dentro>[^\]]*)\]\s*[!*]{0,3}\s*$")   # ("[Jun 18] !!", RC5-236)
 
 
 def data_com_texto(l: str) -> tuple[int, int, int | None] | None:
@@ -314,6 +317,22 @@ def intervalo_datas(s: str) -> tuple[tuple[int, int, None], tuple[int, int], str
                 continue
             return (m1, d1, None), (m2, d2), m.group(0)
     return None
+
+
+def junta_nota(*partes: str) -> str:
+    """As partes da nota, com "; ", sem as vazias ("campo neutro; " + "data entre ..." não deixa "; ;", RC5-229)."""
+    return "; ".join(x.strip(" ;") for x in partes if x and x.strip(" ;"))
+
+
+def dia_incerto(s: str) -> bool:
+    """O dia vem marcado "?" na página: "Apr 2?", "Oct 14(?)", "Sep 23 ?" (D-246: fica o dia, com "data incerta")."""
+    return bool(re.search(rf"{_MES_RX}\s*\d{{1,2}}(?!\d)\s*(?:\?|\(\?\))|(?<![\d/])\d{{1,2}}\s*(?:\?|\(\?\))\s*{_MES_RX}",
+                          s, re.I))
+
+
+# cabeçalho de data aproximada: "[ca. Feb 14?]", "[c. Mar 3]", "[around Apr 9]" (RC5-237: sem data, "data aproximada")
+_DATA_APROX = re.compile(rf"^\[\s*(?:ca\.?|c\.|circa|approx(?:imately)?\.?|around|about)\s*({_MES_RX}\s*\d{{1,2}})(?!\d)"
+                         r"\s*(?:\?|\(\?\))?\s*\]$", re.I)
 
 
 def fim_intervalo(ini: str, fim: tuple[int, int]) -> date | None:
@@ -514,7 +533,9 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     ult_jogo: Jogo | None = None
     ult_l = -10
     nota_cab = ""   # resto do cabeçalho sem dia ("postponed due to ..."): nota dos jogos de baixo, até a próxima data
-    iv_fim: tuple[int, int] | None = None   # último dia do intervalo do cabeçalho em vigor ("[Aug 16-17]", D-228)
+    iv_fim: tuple[int, int] | str | None = None   # último dia do intervalo do cabeçalho em vigor ("[Aug 16-17]", D-228);
+    # "aprox" no cabeçalho aproximado ("[ca. Feb 14?]", RC5-237)
+    incerta_cab = False   # o dia do cabeçalho em vigor é marcado "?" na página (D-246)
     aberta: Jogo | None = None   # jogo com a nota em aberto ("[" sem "]"): o resto vem à direita das linhas de baixo
     anulado_pela_nota: list[Jogo] = []   # jogos marcados "anulado" pelo resto da nota que veio de baixo
 
@@ -539,11 +560,12 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     def data_cab(md: tuple[int, int, int | None], txt: str) -> str | None:
         """Data de cabeçalho (md, achada em txt); se txt é um intervalo que começa nela ("[Aug 16-17]"), o fim vai para
         iv_fim (D-228: o jogo fica sem data depois do acerta_anos, com "data entre ..." na nota)."""
-        nonlocal iv_fim, nota_cab
+        nonlocal iv_fim, nota_cab, incerta_cab
         iv = intervalo_datas(txt)
         iv_fim = iv[1] if iv and iv[0][:2] == md[:2] else None
         if iv_fim:
             nota_cab = ""   # (a nota de um cabeçalho sem dia de cima não passa para os jogos do intervalo)
+        incerta_cab = not iv_fim and dia_incerto(txt)   # "[Apr 2?]", "[Oct 14(?)]": o dia fica, "data incerta" (D-246)
         return fixa_data(md)
 
     for i, l in enumerate(linhas):
@@ -587,6 +609,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         # data (antes herdavam a de cima; RC5-083, TAN1-001). O rótulo sem colchete segue (pode ser título de seção).
         # ("Moved Matches [inferred, ...]" e, embaixo, "Group A" antes dos jogos: o título do grupo não conta)
         # (o jogo de baixo pode vir sem placar, "Air Force  -  Tikur Abay": eth-1)
+        if (ma := _DATA_APROX.match(s)) and (md := achar_data(ma.group(1))):   # "[ca. Feb 14?]" (RC5-237)
+            data = data_cab(md, ma.group(1))
+            iv_fim, incerta_cab, nota_cab = "aprox", False, ""
+            continue
         if (cabecalho_sem_dia(s) or _MATA_SEM_DATA.match(s)) and not _jogo(l) and \
                 (prox := next((x for x in linhas[i + 1:i + 5] if x.strip() and not _GRUPO.match(x.strip())), None)) \
                 and (_jogo(prox) or _SEM_PLACAR.match(prox)):
@@ -677,28 +703,59 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
-            ivj = None if j["data"] else iv_fim   # intervalo do cabeçalho em vigor (D-228)
+            ivj = None if j["data"] else iv_fim   # intervalo (ou "aprox") do cabeçalho em vigor (D-228, RC5-237)
+            incerta = bool(d and not j["data"] and incerta_cab)   # dia "?" do cabeçalho (D-246)
+            dia = lambda md: f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}"
+            # página em duas colunas: "Sabé  0-0 Séwé   awarded 0-5 against Stade but for Bingerville" é o meio da nota
+            # do jogo de cima ("Stade awd Bingerville [abandoned at 0-2 ...; match"), não nota deste jogo (civ-1): as
+            # regras de data da nota não valem para este ("Amazulu 4-2 Santos   replayed Nov 4]", RC5-235)
+            de_cima = bool(j["nota"] and "[" not in s and _aberta(aberta) and i - aberta.linha <= 3)
+            marca = j["nota"][:2] if so_vencedor(j["nota"]) else ""
+            nt = "" if de_cima or j["data"] else sem_marca(j["nota"]).strip()
+            com_marca = lambda resto: f"{marca}; {resto}" if marca and resto else (marca or resto)
+            ivn = intervalo_datas(nt) if nt else None
+            # nota que é um intervalo ("[Apr 12-13]"): o intervalo (D-228)
+            if ivn and nt.startswith(ivn[2]) and not re.sub(r"[\s,;.?()]", "", nt[len(ivn[2]):]):
+                d, ivj, incerta, j["nota"] = dia(ivn[0]), ivn[1], False, marca
             # nota que é só uma data ("[Apr 12]" depois do placar: o jogo refeito, o adiado) é a data do jogo; o ano sai do
-            # acerta_anos, com a edição inteira (TUN1-003); "[Apr 12-13]": o intervalo (D-228)
-            if not j["data"] and j["nota"] and _linha_de_data(j["nota"]) and _DATA_NO_COMECO.match(j["nota"]) and \
-                    (md := achar_data(j["nota"])):
-                ivj = iv[1] if (iv := intervalo_datas(j["nota"])) and iv[0][:2] == md[:2] else None
-                d, j["nota"] = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", ""
-            # "[played Mar 18]" / "[replayed on Apr 10]": a data do jogo é a da nota (a nota fica); "[played later]" /
-            # "[later]": não é a data de cima, o jogo fica sem data (CIV1-012)
-            elif not j["data"] and j["nota"] and \
-                    (mp := re.match(rf"^(?:re)?played\s+(?:on\s+)?({_MES_RX}\s*\d{{1,2}}(?!\d)(?:\s*,\s*\d{{4}})?)", j["nota"],
-                                    re.I)) and (md := achar_data(mp.group(1))):
-                d, ivj = f"{md[2] or ano:04d}-{md[0]:02d}-{md[1]:02d}{'!' if md[2] else ''}", None
-            elif not j["data"] and re.fullmatch(r"(?:played\s+)?later\s*\??\s*", j["nota"] or "", re.I):   # (não "later annulled")
-                d, ivj = None, None
+            # acerta_anos, com a edição inteira (TUN1-003); "[Oct 14(?)]": o dia, com "data incerta" (D-246); "(Fri,
+            # 13/12/96)": a data com o ano (rsa-1 1996/97)
+            elif nt and not ivn and ((_linha_de_data(nt) and _DATA_NO_COMECO.match(nt)) or
+                                     re.fullmatch(rf"{_MES_RX}\s*\d{{1,2}}\s*(?:\?|\(\?\))", nt, re.I) or
+                                     re.fullmatch(r"\(?\s*(?:(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*)?\d{1,2}/\d{1,2}/"
+                                                  r"\d{2,4}\s*\)?", nt, re.I)) and (md := achar_data(nt)):
+                d, ivj, incerta, j["nota"] = dia(md), None, dia_incerto(nt), marca
+            # nota que começa pela data: "[May 25; by 1 goal]" (RC5-238): a data do jogo, o resto fica na nota
+            elif nt and not ivn and (mc := re.match(rf"({_MES_RX}\s*\d{{1,2}}(?!\d)\s*(?:\?|\(\?\))?)\s*[;,]\s*(\S.*)$", nt,
+                                                    re.I)) and (md := achar_data(mc.group(1))):
+                d, ivj, incerta, j["nota"] = dia(md), None, dia_incerto(mc.group(1)), com_marca(mc.group(2))
+            # "[played Mar 18]" / "[replayed on Apr 10]" / "[replay June 14]": a data do jogo é a da nota (a nota fica)
+            # (CIV1-012, RC5-238)
+            # ("[replay Feb 9]" com o dia antes do cabeçalho é o rejogo do jogo daquele dia, não a data: fica a de cima)
+            elif nt and (mp := re.match(rf"^(?:re)?play(?:ed)?\s+(?:on\s+)?({_MES_RX}\s*\d{{1,2}}(?!\d)(?:\s*,\s*\d{{4}})?"
+                                        r"\s*(?:\?|\(\?\))?)", nt, re.I)) and (md := achar_data(mp.group(1))) and \
+                    not (re.match(r"(?i)replay\b", nt) and d and dia(md).rstrip("!") < d.rstrip("!")):
+                d, ivj, incerta = dia(md), None, dia_incerto(mp.group(1))
+            # "[played later]" / "[later]": não é a data de cima; com o dia ("played later (Sep 23?)"), o dia (D-246); sem
+            # ele, sem data, e o dia de outra fonte só depois do cabeçalho (RC5-239). ("later annulled" não é isso)
+            elif nt and re.match(r"(?:played\s+)?later\b(?!\s+annul)", nt, re.I):
+                if (ml := re.search(rf"\(\s*({_MES_RX}\s*\d{{1,2}}(?!\d)\s*(?:\?|\(\?\))?)\s*\)", nt, re.I)) and \
+                        (md := achar_data(ml.group(1))):
+                    d, ivj, incerta = dia(md), None, dia_incerto(ml.group(1))
+                else:
+                    ivj, incerta = ("depois" if d else None), False
             fixo = bool(d and d.endswith("!"))
             d = d.rstrip("!") if d else d
-            # página em duas colunas: "Sabé  0-0 Séwé   awarded 0-5 against Stade but for Bingerville" é o meio da nota
-            # do jogo de cima ("Stade awd Bingerville [abandoned at 0-2 ...; match"), não nota deste jogo (civ-1)
-            if j["nota"] and "[" not in s and _aberta(aberta) and i - aberta.linha <= 3:
+            if de_cima:
                 aberta.nota = f"{aberta.nota} {j['nota'].rstrip(']').strip()}".strip()
                 aberta.texto = f"{aberta.texto} {j['nota']}"
+                # "replayed Nov 4]" que fecha a nota do jogo de cima: a data do replay é a dele (RC5-235), se o placar da
+                # linha é o do replay (o jogo não ficou abandonado nem anulado: aí o replay tem a linha dele)
+                if (mp := re.search(rf"\breplay(?:ed)?\s+(?:on\s+)?({_MES_RX}\s*\d{{1,2}})(?!\d)", j["nota"], re.I)) and \
+                        (md := achar_data(mp.group(1))) and aberta.especial not in ("abd", "anulado") and \
+                        not re.search(r"annul|abd\b|n/p|not played", aberta.nota + " " + aberta.texto, re.I) and \
+                        not (aberta.data and dia(md).rstrip("!") < aberta.data):
+                    aberta.data, aberta.intervalo = dia(md).rstrip("!"), None
                 # o "anulado" vem com a nota: é do jogo de cima, não deste (ssd-1, zsoed2026:224)
                 # ("Red Berets 1-0 Thika United   Kangemi walked off; annulled]": anulado é o de cima, ken-1 e tan-1)
                 if j["especial"] == "anulado" and _anula_jogo(j["nota"]):
@@ -707,6 +764,8 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                         aberta.especial = "anulado"   # of decision" não anula o jogo, nga-1)
                         anulado_pela_nota.append(aberta)
                 j["nota"] = ""
+            if d and incerta and "data incerta" not in j["nota"]:   # (D-246)
+                j["nota"] = f"{j['nota']}; data incerta" if j["nota"] else "data incerta"
             if d and not ivj:
                 nota_cab = ""
             elif nota_cab:   # (depois da marca "bt"/"lt", que fica no começo)
@@ -807,11 +866,23 @@ def acerta_anos(jogos: list[Jogo], ano_inicio: int, ano_fim: int, inicio: tuple[
         # D-228: o jogo de um intervalo da página ("[Aug 16-17]") vai para o pacote sem data, com "data entre ..." no fim
         # da nota (na marca "bt"/"lt", depois dela); o 1º dia fica em data (casa com o ogol, que dá o dia quando tem, e
         # ordena os jogos) e em data_iv, e o importar.py não o grava (uma correção à mão da data, depois, vale)
+        # (o mesmo com o cabeçalho aproximado, "[ca. Feb 14?]": "data aproximada: ca. 14/02/2001 (a página)", RC5-237; e
+        # com o "[played later]" debaixo de um cabeçalho com dia: "depois de 04/06/2000", e o dia de outra fonte só
+        # depois dele, RC5-239)
         for x in jogos:
-            if x.intervalo and x.data and not x.iv_txt and (txt := texto_intervalo(x.data, x.intervalo)):
-                x.data_iv, x.data_iv_fim = x.data, fim_intervalo(x.data, x.intervalo).isoformat()
-                x.nota = f"{x.nota}; {txt}" if x.nota else txt   # ("bt" -> "bt; data entre ...")
-                x.iv_txt = txt
+            if x.intervalo and x.data and not x.iv_txt:
+                dd = f"{x.data[8:10]}/{x.data[5:7]}/{x.data[:4]}"
+                if x.intervalo == "aprox":
+                    txt, fim = f"data aproximada: ca. {dd} (a página)", x.data
+                elif x.intervalo == "depois":
+                    txt, fim = f"depois de {dd}", "9999-12-31"
+                else:
+                    b = fim_intervalo(x.data, x.intervalo)
+                    txt, fim = texto_intervalo(x.data, x.intervalo), (b.isoformat() if b else None)
+                if txt:
+                    x.data_iv, x.data_iv_fim = x.data, fim
+                    x.nota = junta_nota(x.nota, txt)   # ("bt" -> "bt; data entre ...")
+                    x.iv_txt = txt
             x.intervalo = None
 
 
@@ -1063,7 +1134,9 @@ def oficial(j: Jogo) -> None:
 def ordena_eliminados(resto: list[tuple]) -> list[tuple]:
     """Ordem dos clubes que vêm de outras tabelas (D-02, CIV1-019): pela fase alcançada e, na mesma fase, pelos pontos,
     saldo e gols pró; dentro de uma mesma tabela fica a ordem da página (o desempate dela: confronto direto, sorteio), e
-    as tabelas se intercalam. resto: (nível da fase, posição na tabela, pontos, saldo, gols pró, linha, tabela)."""
+    as tabelas se intercalam. Com tabelas de tamanhos diferentes na mesma fase (o número de jogos de cada uma), pontos,
+    saldo e gols pró por jogo (D-247, RC5-240). resto: (nível da fase, posição na tabela, pontos, saldo, gols pró, linha,
+    tabela)."""
     saida: list[tuple] = []
     for nivel in sorted({x[0] for x in resto}, reverse=True):
         filas: dict[int, list[tuple]] = {}
@@ -1071,8 +1144,16 @@ def ordena_eliminados(resto: list[tuple]) -> list[tuple]:
             if x[0] == nivel:
                 filas.setdefault(id(x[6]), []).append(x)
         filas_l = [sorted(v, key=lambda x: x[1]) for v in filas.values()]
+        jogos = {max((x[5].get("j") or 0 for x in f), default=0) for f in filas_l}
+        por_jogo = len(jogos) > 1 and 0 not in jogos
+
+        def chave(f, por_jogo=por_jogo):
+            x = f[0]
+            n = (x[5].get("j") or 0) if por_jogo else 0
+            num = (x[2] / n, x[3] / n, x[4] / n) if n else (x[2], x[3], x[4])
+            return (-num[0], -num[1], -num[2], x[1], x[5]["clube"])
         while any(filas_l):
-            f = min((f for f in filas_l if f), key=lambda f: (-f[0][2], -f[0][3], -f[0][4], f[0][1], f[0][5]["clube"]))
+            f = min((f for f in filas_l if f), key=chave)
             saida.append(f.pop(0))
     return saida
 

@@ -332,6 +332,7 @@ Gerado por `python coleta/cpv-1/importar.py`. Pacote em `data/coleta/cpv-1/pacot
 
 ### 2025
 
+- Vice: Boavista da Praia (a lista da RSSSF e a final da página: Boavista 0-0 GD Palmeira, 3-4 nos pênaltis); a Wikipédia en dá o Sporting da Praia ("3-4"): fica a RSSSF.
 - Placar diferente no ogol em 1 jogo (lista abaixo): fica o da RSSSF, que fecha com as tabelas dos grupos da página.
 - ogol: 35 jogos casados (edição 197237 do ogol, 35 jogos)
 - placar diferente no ogol — Botafogo de São Filipe x Paulense (2025-05-24): RSSSF 0-1, ogol 0-2; fica o da RSSSF

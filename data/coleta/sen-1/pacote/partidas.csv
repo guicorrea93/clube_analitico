@@ -349,7 +349,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0059,1992/93,Fase única,,10,,,SOTRAC,ASEC Ndiambour,2,0,,,,,,,RSSSF,rsssf:sene93:139,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
 1992-93-0060,1992/93,Fase única,,10,,,US Rail,SODEFITEX,0,0,,,,,,,RSSSF,rsssf:sene93:140,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
 1992-93-0061,1992/93,Fase única,,10,,,Casa Sports,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:141,,data entre 06/03/1993 e 07/03/1993 (a página dá só o intervalo)
-1992-93-0062,1992/93,Fase única,,10,1993-04-04,,ASC Jeanne d'Arc,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene93:143,,empate sem placar conhecido (a página diz só que foi empate)
+1992-93-0062,1992/93,Fase única,,10,1993-04-04,,ASC Jeanne d'Arc,Stade de Mbour,,,,,emp,,,,RSSSF,rsssf:sene93:143,,empate sem placar conhecido (a página diz só que foi empate); data incerta
 1992-93-0063,1992/93,Fase única,,13,1993-03-28,,Dial Diop SC,Port Autonome,,,,,n/p,,,,RSSSF,rsssf:sene93:172,,"jogo anulado (2-0); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
 1992-93-0064,1992/93,Fase única,,13,1993-03-28,,ASC Jeanne d'Arc,US Ouakam,5,1,,,,,,,RSSSF,rsssf:sene93:173,,
 1992-93-0065,1992/93,Fase única,,13,1993-03-28,,ASC Jaraaf,US Rail,0,0,,,,,,,RSSSF,rsssf:sene93:174,,
@@ -357,7 +357,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0067,1992/93,Fase única,,13,1993-03-28,,Sonacos,AS Douanes de Dakar,0,3,,,,,,,RSSSF,rsssf:sene93:176,,
 1992-93-0068,1992/93,Fase única,,13,1993-03-28,,ASC Mbosse,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene93:177,,
 1992-93-0069,1992/93,Fase única,,13,1993-03-28,,Casa Sports,Stade de Mbour,1,1,,,,,,,RSSSF,rsssf:sene93:178,,
-1992-93-0070,1992/93,Fase única,,13,1993-06-02,,SODEFITEX,ASEC Ndiambour,,,,,emp,,,,RSSSF,rsssf:sene93:180,,empate sem placar conhecido (a página diz só que foi empate)
+1992-93-0070,1992/93,Fase única,,13,1993-06-02,,SODEFITEX,ASEC Ndiambour,,,,,emp,,,,RSSSF,rsssf:sene93:180,,empate sem placar conhecido (a página diz só que foi empate); data incerta
 1992-93-0071,1992/93,Fase única,,14,,,ASC Jeanne d'Arc,SODEFITEX,0,0,,,,,,,RSSSF,rsssf:sene93:203,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
 1992-93-0072,1992/93,Fase única,,14,,,SOTRAC,ASC Mbosse,0,1,,,,,,,RSSSF,rsssf:sene93:204,,data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo)
 1992-93-0073,1992/93,Fase única,,14,,,Dial Diop SC,AS Douanes de Dakar,,,,,n/p,,,,RSSSF,rsssf:sene93:205,,"jogo anulado (1-0); data entre 10/04/1993 e 11/04/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. (""All matches that Dial Diop took part were annulled"")"
@@ -413,7 +413,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0123,1992/93,Fase única,,21,,,US Rail,ETICS de Mboro,0,0,,,,,,,RSSSF,rsssf:sene93:329,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
 1992-93-0124,1992/93,Fase única,,21,,,Sonacos,Casa Sports,2,0,,,,,,,RSSSF,rsssf:sene93:330,,data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
 1992-93-0125,1992/93,Fase única,,21,,,ASEC Ndiambour,ASC Jaraaf,,,,,vit_m,,,,RSSSF,rsssf:sene93:331,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu); also reported 0-2; data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
-1992-93-0126,1992/93,Fase única,,21,1993-06-27,,SODEFITEX,US Ouakam,,,,,vit_m,,,,RSSSF,rsssf:sene93:333,,vitória do SODEFITEX sem placar conhecido (a página diz só quem venceu)
+1992-93-0126,1992/93,Fase única,,21,1993-06-27,,SODEFITEX,US Ouakam,,,,,vit_m,,,,RSSSF,rsssf:sene93:333,,vitória do SODEFITEX sem placar conhecido (a página diz só quem venceu); data incerta
 1992-93-0127,1992/93,Fase única,,22,,,SOTRAC,SODEFITEX,2,1,,,,,,,RSSSF,rsssf:sene93:355,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
 1992-93-0128,1992/93,Fase única,,22,,,US Ouakam,US Rail,1,1,,,,,,,RSSSF,rsssf:sene93:356,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
 1992-93-0129,1992/93,Fase única,,22,,,ASC Jeanne d'Arc,Port Autonome,0,0,,,,,,,RSSSF,rsssf:sene93:357,,data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo)
@@ -616,7 +616,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0005,1996,Primeira fase,B,1,,,ASEC Ndiambour,US Ouakam,,,,,vit_m,,,,RSSSF,rsssf:sene96:51,,vitória do ASEC Ndiambour sem placar conhecido (a página diz só quem venceu)
 1996-0006,1996,Primeira fase,B,1,,,ASC Yeggo,ASC Jeanne d'Arc,,,,,vit_v,,,,RSSSF,rsssf:sene96:52,,vitória do ASC Jeanne d'Arc sem placar conhecido (a página diz só quem venceu)
 1996-0007,1996,Primeira fase,B,1,,,AS Douanes de Dakar,CSS Richard-Toll,,,,,vit_m,,,,RSSSF,rsssf:sene96:53,,vitória do AS Douanes de Dakar sem placar conhecido (a página diz só quem venceu)
-1996-0008,1996,Primeira fase,B,1,1996-02-14,,ETICS de Mboro,US Gorée,,,,,vit_m,,,,RSSSF,rsssf:sene96:55,,vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu)
+1996-0008,1996,Primeira fase,B,1,1996-02-14,,ETICS de Mboro,US Gorée,,,,,vit_m,,,,RSSSF,rsssf:sene96:55,,vitória do ETICS de Mboro sem placar conhecido (a página diz só quem venceu); data incerta
 1996-0009,1996,Primeira fase,A,2,,,Espoirs de Bignona,ASC La Linguère,1,1,,,,,,,RSSSF,rsssf:sene96:59,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
 1996-0010,1996,Primeira fase,A,2,,,AS Pikine,ASC Jaraaf,0,1,,,,,,,RSSSF,rsssf:sene96:60,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)
 1996-0011,1996,Primeira fase,A,2,,,ASFA,US Rail,1,0,,,,,,,RSSSF,rsssf:sene96:61,,data entre 10/02/1996 e 11/02/1996 (a página dá só o intervalo)

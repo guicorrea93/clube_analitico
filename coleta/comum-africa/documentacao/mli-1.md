@@ -62,7 +62,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 11 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 164 | 82% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 164 | 81% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1758 | 97% | 0% | 100% | 0% | 0% | 0% | 11% | 0.0 |
 | 2010s | 8 | 1298 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1348 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -318,7 +318,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial (o "Soudan" dos anos 1950), 1960 e 1964 (só numa fonte), 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
 - **Edições sem jogos** (33): 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1979, 1980, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2010/11, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -345,11 +345,11 @@ Código em `coleta/mli-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão do Mali, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional do Mali e grava o pacote em data/coleta/mli-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/mli-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mli-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/mli-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/mli-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/mli-1/pacote/`; relatório: `docs/coleta/mli-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

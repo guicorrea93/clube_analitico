@@ -36,8 +36,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0006,2010,Primeira fase,Insular,2,,,Once Esperanzas (Guiné Equatorial),Deportivo Unidad (Malabo),0,3,,,,,,,RSSSF,rsssf:eqguinea2010:42,,
 2010-0007,2010,Primeira fase,Insular,2,,,The Panther (Luba),Leones Vegetarianos,1,1,,,,,,,RSSSF,rsssf:eqguinea2010:43,,
 2010-0008,2010,Primeira fase,Insular,2,,,Real Equis Balompié (Malabo),Atlético Semu,0,3,,,,,,,RSSSF,rsssf:eqguinea2010:44,,
-2010-0009,2010,Primeira fase,Insular,14,2010-05-08,,Deportivo Unidad (Malabo),Once Esperanzas (Guiné Equatorial),1,1,,,,,,,RSSSF,rsssf:eqguinea2010:47,,
-2010-0010,2010,Primeira fase,Insular,14,2010-05-08,,Leones Vegetarianos,The Panther (Luba),1,0,,,,,,,RSSSF,rsssf:eqguinea2010:48,,
+2010-0009,2010,Primeira fase,Insular,14,2010-05-08,,Deportivo Unidad (Malabo),Once Esperanzas (Guiné Equatorial),1,1,,,,,,,RSSSF,rsssf:eqguinea2010:47,,data incerta
+2010-0010,2010,Primeira fase,Insular,14,2010-05-08,,Leones Vegetarianos,The Panther (Luba),1,0,,,,,,,RSSSF,rsssf:eqguinea2010:48,,data incerta
 2010-0011,2010,Fase final,,1,2010-07-13,,Sony de Elá Nguema,Águilas Verdes de Guadalupe,0,0,,,,,,,RSSSF,rsssf:eqguinea2010:58,,
 2010-0012,2010,Fase final,,1,2010-07-14,,Leones Vegetarianos,Deportivo Mongomo,0,3,,,,,,,RSSSF,rsssf:eqguinea2010:60,,
 2010-0013,2010,Fase final,,2,2010-07-16,,Leones Vegetarianos,Águilas Verdes de Guadalupe,1,1,,,,,,,RSSSF,rsssf:eqguinea2010:64,,
@@ -520,7 +520,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0003,2019/20,Fase única,Continental,1,2020-01-11,,Fundación Bata,15 de Agosto (Akonibe),4,1,,,,,,,RSSSF,rsssf:eqguinea2020:50,,
 2019-20-0004,2019/20,Fase única,Continental,1,2020-01-12,,Akonanguí FC,AD Mongomo,1,0,,,,,,,RSSSF,rsssf:eqguinea2020:52,,
 2019-20-0005,2019/20,Fase única,Continental,1,2020-01-12,,Inter Vesper,Dragón FC de Bata,0,3,,,,,,,RSSSF,rsssf:eqguinea2020:53,,
-2019-20-0006,2019/20,Fase única,Continental,1,2020-01-22,,Futuro Kings,Deportivo Niefang,4,1,,,,,,,RSSSF,rsssf:eqguinea2020:55,,
+2019-20-0006,2019/20,Fase única,Continental,1,2020-01-22,,Futuro Kings,Deportivo Niefang,4,1,,,,,,,RSSSF,rsssf:eqguinea2020:55,,data incerta
 2019-20-0007,2019/20,Fase única,Continental,2,2020-01-18,,Deportivo Niefang,Inter Vesper,1,0,,,,,,,RSSSF,rsssf:eqguinea2020:59,,
 2019-20-0008,2019/20,Fase única,Continental,2,2020-01-18,,Dragón FC de Bata,Inter Litoral (Guiné Equatorial),0,3,,,,,,,RSSSF,rsssf:eqguinea2020:60,,
 2019-20-0009,2019/20,Fase única,Continental,2,2020-01-18,,AD Mongomo,Deportivo Mongomo,0,1,,,,,,,RSSSF,rsssf:eqguinea2020:61,,
@@ -621,8 +621,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0104,2019/20,Fase única,Insular,7,2020-02-16,,Real Rebola,Ceiba FC (Guiné Equatorial),1,0,,,,,,,RSSSF,rsssf:eqguinea2020:256,,
 2019-20-0105,2019/20,Fase única,Insular,7,2020-02-16,,Santa Isabel FC (Guiné Equatorial),Cano Sport Academy,0,4,,,,,,,RSSSF,rsssf:eqguinea2020:257,,
 2019-20-0106,2019/20,Fase única,Insular,7,2020-02-16,,Leones Vegetarianos,Deportivo Unidad (Malabo),2,0,,,,,,,RSSSF,rsssf:eqguinea2020:258,,
-2019-20-0107,2019/20,Fase única,Insular,7,2020-02-26,,Atlético Semu,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2020:260,,
-2019-20-0108,2019/20,Fase única,Insular,7,2020-02-26,,Diablo Rojo de Niefang,UD Santa María (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2020:261,,
+2019-20-0107,2019/20,Fase única,Insular,7,2020-02-26,,Atlético Semu,Sony de Elá Nguema,1,1,,,,,,,RSSSF,rsssf:eqguinea2020:260,,data incerta
+2019-20-0108,2019/20,Fase única,Insular,7,2020-02-26,,Diablo Rojo de Niefang,UD Santa María (Guiné Equatorial),0,1,,,,,,,RSSSF,rsssf:eqguinea2020:261,,data incerta
 2019-20-0109,2019/20,Fase única,Insular,8,2020-02-22,,The Panther (Luba),Real Rebola,4,2,,,,,,,RSSSF,rsssf:eqguinea2020:265,,
 2019-20-0110,2019/20,Fase única,Insular,8,2020-02-22,,Deportivo Unidad (Malabo),Santa Isabel FC (Guiné Equatorial),4,2,,,,,,,RSSSF,rsssf:eqguinea2020:266,,
 2019-20-0111,2019/20,Fase única,Insular,8,2020-02-22,,Ceiba FC (Guiné Equatorial),Leones Vegetarianos,0,1,,,,,,,RSSSF,rsssf:eqguinea2020:267,,
@@ -978,7 +978,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0049,2023,Primeira fase,Insular,13,,,Deportivo Ebenezer,Leones Vegetarianos,0,2,,,,,,,RSSSF,rsssf:eqguinea2023:144,,
 2023-0050,2023,Primeira fase,Insular,13,,,Real Teka (Lampert),Deportivo Unidad (Malabo),1,3,,,,,,,RSSSF,rsssf:eqguinea2023:145,,
 2023-0051,2023,Primeira fase,Insular,13,,,Atlético Semu,Sony de Elá Nguema,1,0,,,,,,,RSSSF,rsssf:eqguinea2023:146,,
-2023-0052,2023,Primeira fase,Insular,14,2023-05-15,,Deportivo Unidad (Malabo),Atlético Semu,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2023:150,,vitória do Atlético Semu sem placar conhecido (a página diz só quem venceu)
+2023-0052,2023,Primeira fase,Insular,14,2023-05-15,,Deportivo Unidad (Malabo),Atlético Semu,,,,,vit_v,,,,RSSSF,rsssf:eqguinea2023:150,,vitória do Atlético Semu sem placar conhecido (a página diz só quem venceu); data incerta
 2023-0053,2023,Primeira fase,Insular,14,2023-05-16,,Leones Vegetarianos,The Panther (Luba),2,1,,,,,,,RSSSF,rsssf:eqguinea2023:152,,
 2023-0054,2023,Primeira fase,Insular,14,2023-05-16,,Cano Sport Academy,Real Teka (Lampert),5,0,,,,,,,RSSSF,rsssf:eqguinea2023:153,,
 2023-0055,2023,Primeira fase,Insular,14,2023-05-16,,Sony de Elá Nguema,Deportivo Ebenezer,1,0,,,,,,,RSSSF,rsssf:eqguinea2023:154,,
@@ -1212,7 +1212,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-24-0172,2023/24,Primeira fase,Continental,17,2024-04-06,,Deportivo Mongomo,Inter Litoral (Guiné Equatorial),0,0,,,,,,,RSSSF,rsssf:eqguinea2024:414,,
 2023-24-0173,2023/24,Primeira fase,Continental,17,2024-04-07,,15 de Agosto (Akonibe),Deportivo Evinayong,0,1,,,,,,,RSSSF,rsssf:eqguinea2024:416,,
 2023-24-0174,2023/24,Primeira fase,Continental,17,2024-04-07,,Estrella de Futuro (Guiné Equatorial),EDSA,0,0,,,,,,,RSSSF,rsssf:eqguinea2024:417,,
-2023-24-0175,2023/24,Primeira fase,Continental,17,2024-04-09,,Akonanguí FC,Dragón FC de Bata,4,3,,,,,,,RSSSF,rsssf:eqguinea2024:419,,
+2023-24-0175,2023/24,Primeira fase,Continental,17,2024-04-09,,Akonanguí FC,Dragón FC de Bata,4,3,,,,,,,RSSSF,rsssf:eqguinea2024:419,,data incerta
 2023-24-0176,2023/24,Primeira fase,Continental,18,2024-04-13,,Dragón FC de Bata,Bata City Sport,2,0,,,,,,,RSSSF,rsssf:eqguinea2024:423,,
 2023-24-0177,2023/24,Primeira fase,Continental,18,2024-04-13,,Inter Litoral (Guiné Equatorial),15 de Agosto (Akonibe),1,3,,,,,,,RSSSF,rsssf:eqguinea2024:424,,
 2023-24-0178,2023/24,Primeira fase,Continental,18,2024-04-14,,EDSA,Deportivo Mongomo,0,2,,,,,,,RSSSF,rsssf:eqguinea2024:426,,
@@ -1405,9 +1405,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0170,2024/25,Primeira fase,Continental,7,2025-01-18,,Akonanguí FC,Deportivo Evinayong,2,1,,,,,,,RSSSF,rsssf:eqguinea2025:398,,
 2024-25-0171,2024/25,Primeira fase,Continental,7,2025-01-18,,15 de Agosto (Akonibe),Akurenam FC,4,0,,,,,,,RSSSF,rsssf:eqguinea2025:399,,
 2024-25-0172,2024/25,Primeira fase,Continental,7,2025-01-19,,Fundación Bata,Bata City Sport,3,1,,,,,,,RSSSF,rsssf:eqguinea2025:401,,
-2024-25-0173,2024/25,Primeira fase,Continental,7,2025-01-22,,EDSA,Deportivo Mongomo,0,1,,,,,,,RSSSF,rsssf:eqguinea2025:403,,
-2024-25-0174,2024/25,Primeira fase,Continental,7,2025-01-22,,Inter Litoral (Guiné Equatorial),Real Bumudi (Guiné Equatorial),0,3,,,,,,,RSSSF,rsssf:eqguinea2025:404,,presumably awarded
-2024-25-0175,2024/25,Primeira fase,Continental,7,2025-01-22,,Dragón FC de Bata,Unión Vesper,0,2,,,,,,,RSSSF,rsssf:eqguinea2025:405,,
+2024-25-0173,2024/25,Primeira fase,Continental,7,2025-01-22,,EDSA,Deportivo Mongomo,0,1,,,,,,,RSSSF,rsssf:eqguinea2025:403,,data incerta
+2024-25-0174,2024/25,Primeira fase,Continental,7,2025-01-22,,Inter Litoral (Guiné Equatorial),Real Bumudi (Guiné Equatorial),0,3,,,,,,,RSSSF,rsssf:eqguinea2025:404,,presumably awarded; data incerta
+2024-25-0175,2024/25,Primeira fase,Continental,7,2025-01-22,,Dragón FC de Bata,Unión Vesper,0,2,,,,,,,RSSSF,rsssf:eqguinea2025:405,,data incerta
 2024-25-0176,2024/25,Primeira fase,Continental,8,2025-01-25,,Deportivo Evinayong,Real Bumudi (Guiné Equatorial),1,1,,,,,,,RSSSF,rsssf:eqguinea2025:409,,
 2024-25-0177,2024/25,Primeira fase,Continental,8,2025-01-25,,EDSA,Dragón FC de Bata,1,1,,,,,,,RSSSF,rsssf:eqguinea2025:410,,
 2024-25-0178,2024/25,Primeira fase,Continental,8,2025-01-25,,Bata City Sport,Akonanguí FC,0,1,,,,,,,RSSSF,rsssf:eqguinea2025:411,,

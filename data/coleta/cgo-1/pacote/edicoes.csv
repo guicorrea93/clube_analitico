@@ -1,13 +1,13 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empate,pontos_derrota,formato,campeao,vice,fontes,observacao
-1961,1961,1961,Championnat National,2,2,,,sem jogos (só o campeão e o vice),Diables Noirs,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
-1967,1967,1967,Championnat National,3,2,,,sem jogos (só o campeão e o vice),Etoile du Congo de Brazzaville,AC Léopards de Dolisie,,a RSSSF só traz o campeão e o vice
-1968,1968,1968,Championnat National,3,2,,,sem jogos (só o campeão e o vice),Patronage Sainte-Anne,Abeilles,,a RSSSF só traz o campeão e o vice
-1969,1969,1969,Championnat National,3,2,,,sem jogos (só o campeão e o vice),CARA,Abeilles,,a RSSSF só traz o campeão e o vice
-1970/71,1970,1971,Championnat National,3,2,,,sem jogos (só o campeão e o vice),V.Club Mokanda,CARA,,a RSSSF só traz o campeão e o vice
-1973,1973,1973,Championnat National,3,2,,,sem jogos (só o campeão e o vice),CARA,V.Club Mokanda,,a RSSSF só traz o campeão e o vice
-1975,1975,1975,Championnat National,3,2,,,sem jogos (só o campeão e o vice),CARA,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
-1976,1976,1976,Championnat National,3,2,,,mata-mata,Diables Noirs,V.Club Mokanda,RSSSF,
-1977/78,1977,1978,Championnat National,3,2,,,sem jogos (só o campeão e o vice),Etoile du Congo de Brazzaville,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
+1961,1961,1961,Championnat National,,2,,,sem jogos (só o campeão e o vice),Diables Noirs,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
+1967,1967,1967,Championnat National,,2,,,sem jogos (só o campeão e o vice),Etoile du Congo de Brazzaville,AC Léopards de Dolisie,,a RSSSF só traz o campeão e o vice
+1968,1968,1968,Championnat National,,2,,,sem jogos (só o campeão e o vice),Patronage Sainte-Anne,Abeilles,,a RSSSF só traz o campeão e o vice
+1969,1969,1969,Championnat National,,2,,,sem jogos (só o campeão e o vice),CARA,Abeilles,,a RSSSF só traz o campeão e o vice
+1970/71,1970,1971,Championnat National,,2,,,sem jogos (só o campeão e o vice),V.Club Mokanda,CARA,,a RSSSF só traz o campeão e o vice
+1973,1973,1973,Championnat National,,2,,,sem jogos (só o campeão e o vice),CARA,V.Club Mokanda,,a RSSSF só traz o campeão e o vice
+1975,1975,1975,Championnat National,,2,,,sem jogos (só o campeão e o vice),CARA,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
+1976,1976,1976,Championnat National,,2,,,mata-mata,Diables Noirs,V.Club Mokanda,RSSSF,
+1977/78,1977,1978,Championnat National,,2,,,sem jogos (só o campeão e o vice),Etoile du Congo de Brazzaville,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
 1979,1979,1979,Championnat National,13,2,,,sem jogos (só a classificação incompleta),Etoile du Congo de Brazzaville,CARA,,a RSSSF só traz a classificação final com os pontos
 1980,1980,1980,Championnat National,12,2,,,sem jogos (só a classificação incompleta),Etoile du Congo de Brazzaville,CARA,,a RSSSF só traz a classificação final com os pontos
 1981/82,1981,1982,Championnat National,13,2,,,sem jogos (só a classificação incompleta),CARA,AS Cheminots de Pointe-Noire,,a RSSSF só traz a classificação final com os pontos
@@ -21,12 +21,12 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 1989,1989,1989,Championnat National,12,2,,,jogos incompletos (só os resultados que a página traz),Etoile du Congo de Brazzaville,Inter Club de Brazzaville,RSSSF,a RSSSF só traz a classificação final com os pontos
 1990,1990,1990,Championnat National,12,2,,,sem jogos (só a classificação incompleta),Inter Club de Brazzaville,Patronage Sainte-Anne,,a RSSSF só traz a classificação final com os pontos
 1991,1991,1991,Championnat National,14,2,,,jogos incompletos (só os resultados que a página traz),Diables Noirs,Etoile du Congo de Brazzaville,RSSSF,a RSSSF só traz a classificação final com os pontos
-1994,1994,1994,Championnat National,0,3,,,temporada não terminada,,,,"abandonado na metade (guerra civil), sem campeão; a página traz depois um torneio de copa (""precise name and status not known"") com fase final: não é o campeonato e fica fora"
-1995,1995,1995,Championnat National,2,3,,,sem jogos (só o campeão e o vice),AS Cheminots de Pointe-Noire,Patronage Sainte-Anne,,a RSSSF só traz o campeão e o vice
-1996,1996,1996,Championnat National,2,3,,,sem jogos (só o campeão e o vice),Munisport,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
-1997,1997,1997,Championnat National,2,3,,,sem jogos (só o campeão e o vice),Munisport,Union Sport Mbingui,,a RSSSF só traz o campeão e o vice
-1998,1998,1998,Championnat National,2,3,,,pontos corridos,V.Club Mokanda,Etoile du Congo de Brazzaville,RSSSF,
-2000,2000,2000,Championnat National,3,3,,,jogos incompletos (só os resultados conhecidos),Etoile du Congo de Brazzaville,CS La Mancha,RSSSF,
+1994,1994,1994,Championnat National,,3,,,temporada não terminada,,,,"abandonado na metade (guerra civil), sem campeão; a página traz depois um torneio de copa (""precise name and status not known"") com fase final: não é o campeonato e fica fora"
+1995,1995,1995,Championnat National,,3,,,sem jogos (só o campeão e o vice),AS Cheminots de Pointe-Noire,Patronage Sainte-Anne,,a RSSSF só traz o campeão e o vice
+1996,1996,1996,Championnat National,,3,,,sem jogos (só o campeão e o vice),Munisport,AS Cheminots de Pointe-Noire,,a RSSSF só traz o campeão e o vice
+1997,1997,1997,Championnat National,,3,,,sem jogos (só o campeão e o vice),Munisport,Union Sport Mbingui,,a RSSSF só traz o campeão e o vice
+1998,1998,1998,Championnat National,,3,,,pontos corridos,V.Club Mokanda,Etoile du Congo de Brazzaville,RSSSF,
+2000,2000,2000,Championnat National,,3,,,jogos incompletos (só os resultados conhecidos),Etoile du Congo de Brazzaville,CS La Mancha,RSSSF,
 2001,2001,2001,Championnat National,9,3,,,pontos corridos + jogos de classificação + mata-mata,Etoile du Congo de Brazzaville,CS La Mancha,RSSSF,
 2002,2002,2002,Championnat National,15,3,,,4 grupos + jogos de classificação + mata-mata,AS Police de Brazzaville,Etoile du Congo de Brazzaville,RSSSF,
 2003,2003,2003,Championnat National,16,3,,,jogos incompletos (faltam 4 jogos dos grupos A e B),Saint Michel de Ouenzé,CS La Mancha,RSSSF,
@@ -44,11 +44,11 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,pontos_empat
 2015,2015,2015,Ligue 1,18,3,,,temporada não terminada,,,RSSSF; Soccerway,"abandonado, sem campeão"
 2016,2016,2016,Ligue 1,20,3,,,pontos corridos,AC Léopards de Dolisie,Diables Noirs,RSSSF; Soccerway,
 2017,2017,2017,Ligue 1,18,3,,,pontos corridos,AC Léopards de Dolisie,AS Otohô,RSSSF; Soccerway,
-2018,2018,2018,Ligue 1,16,3,,,pontos corridos,AS Otohô,CS La Mancha,RSSSF,
-2018/19,2018,2019,Ligue 1,14,3,,,pontos corridos,AS Otohô,Etoile du Congo de Brazzaville,RSSSF,
-2019/20,2019,2020,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF,
-2021,2021,2021,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF,
-2021/22,2021,2022,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF,
+2018,2018,2018,Ligue 1,16,3,,,pontos corridos,AS Otohô,CS La Mancha,RSSSF; Soccerway,
+2018/19,2018,2019,Ligue 1,14,3,,,pontos corridos,AS Otohô,Etoile du Congo de Brazzaville,RSSSF; Soccerway,
+2019/20,2019,2020,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF; Soccerway,
+2021,2021,2021,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF; Soccerway,
+2021/22,2021,2022,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF; Soccerway,
 2022/23,2022,2023,Ligue 1,14,3,,,pontos corridos,AS Otohô,Diables Noirs,RSSSF; Soccerway,
-2023/24,2023,2024,Ligue 1,14,3,,,pontos corridos,AC Léopards de Dolisie,AS Otohô,RSSSF,
+2023/24,2023,2024,Ligue 1,14,3,,,pontos corridos,AC Léopards de Dolisie,AS Otohô,RSSSF; Soccerway,
 2025,2025,2025,Ligue 1,21,3,,,temporada não terminada,,,RSSSF; Soccerway,"torneio ""ad hoc"" em duas zonas, organizado pela comissão ad hoc do ministério dos esportes; não reconhecido pela FECOFOOT, CAF e FIFA; abandonado, sem campeão"

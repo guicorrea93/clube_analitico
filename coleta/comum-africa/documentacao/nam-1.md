@@ -330,7 +330,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** as ligas regionais e o SWA Championship (1961 a 1980), a Central Football League (1985 a 1989), 1997, 2016/17, 2019/20 e 2021/22 (não disputados), a liga de transição de 2021, a 2026/27 (em andamento), os play-offs de acesso e rebaixamento (1990, 1991, 1992, 2013/14), as copas e a 2ª divisão.
 - **Edições sem jogos** (11): 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1995, 1996, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -361,7 +361,7 @@ Código em `coleta/nam-1/`:
 | `ver.py` | Ajuda da conferência do campeonato da Namíbia: mostra os jogos entre dois clubes numa edição, com a linha da |
 | `wiki_tabelas.py` | Wikipédia do campeonato da Namíbia (data/coleta/nam-1/wikipedia/): |
 
-- Fontes baixadas: `data/coleta/nam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/nam-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/nam-1/pacote/`; relatório: `docs/coleta/nam-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

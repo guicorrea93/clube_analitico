@@ -154,8 +154,8 @@ Gerado por `python coleta/nam-1/importar.py`. Pacote em `data/coleta/nam-1/pacot
 - A RSSSF dá 4 confrontos com o mesmo mando nos dois turnos (Blue Waters x Eleven Arrows, Civics x United Africa Tigers, Liverpool de Okahandja x Friends de Rehoboth e Liverpool de Okahandja x Life Fighters); sem 2ª fonte para dizer qual dos dois tem o mando trocado, fica como a página.
 - "Liverpool lost 0-3 at home (to Ramblers?)" fica de fora: a página não tem certeza do adversário.
 - jogos incompletos (164 dos 240 jogos com resultado; 23 sem placar)
-- W.O./pontos para o mandante — United Africa Tigers Friends de Rehoboth (2002-09-28): bt
-- W.O./pontos para o mandante — African Stars Life Fighters (2002-09-28): bt
+- W.O./pontos para o mandante — United Africa Tigers Friends de Rehoboth (2002-09-28): bt; data incerta
+- W.O./pontos para o mandante — African Stars Life Fighters (2002-09-28): bt; data incerta
 - abandonado/suspenso, sem valer — Ramblers de Windhoek Friends de Rehoboth (2002-10-18): abandoned at 1-0 in 2nd half due to light failure; will be replayed
 - W.O./pontos para o visitante — Ramblers de Windhoek Friends de Rehoboth (s/d): lt; jogo repetido (o primeiro foi suspenso)
 - não jogado — Liverpool de Okahandja Orlando Pirates de Windhoek (2002-11-03): match officials dns

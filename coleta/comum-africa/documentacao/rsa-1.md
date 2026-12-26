@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 196 | 0% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1519 | 46% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 1519 | 73% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2548 | 99% | 0% | 50% | 0% | 0% | 0% | 71% | 0.0 |
 | 2010s | 10 | 2402 | 100% | 0% | 100% | 0% | 0% | 0% | 13% | 0.0 |
 | 2020s | 6 | 1443 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
@@ -326,7 +326,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** as copas (Nedbank, MTN 8, Telkom/Carling Knockout), a 2ª divisão e os jogos de acesso.
 - **Edições sem jogos** (22): 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1989, 1990, 1991, 1994, 1995.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -357,11 +357,11 @@ Código em `coleta/rsa-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão sul-africana, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 1ª divisão sul-africana e grava o pacote em data/coleta/rsa-1/pacote/ e o relatório em docs/coleta/rsa-1.md. |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/rsa-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/rsa-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/rsa-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/rsa-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/rsa-1/pacote/`; relatório: `docs/coleta/rsa-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -462,7 +462,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** o campeonato territorial da era colonial (1936/37 a 1955/56), as ligas do Camarões anglófono (West Cameroon) até 1972, a Copa de Camarões e as outras copas, a Elite Two e os jogos de acesso.
 - **Edições sem jogos** (37): 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1981, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1988/89, 1989/90, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -491,11 +491,11 @@ Código em `coleta/cmr-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão camaronesa, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 1ª divisão camaronesa e grava o pacote em data/coleta/cmr-1/pacote/ e o relatório em docs/coleta/cmr-1.md. |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/cmr-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cmr-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/cmr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/cmr-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/cmr-1/pacote/`; relatório: `docs/coleta/cmr-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -472,7 +472,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0042,2001,Fase única,,6,2000-12-20,,Munadji 76,Ndzimba FC,1,1,,,,,,,RSSSF,rsssf:gab01:120,,
 2001-0043,2001,Fase única,,6,2000-12-20,,FC 105,Aigles de Bélinga,1,0,,,,,,,RSSSF,rsssf:gab01:121,,
 2001-0044,2001,Fase única,,6,2000-12-20,,Wongosport,TP Akwembé,1,0,,,,,,,RSSSF,rsssf:gab01:122,,
-2001-0045,2001,Fase única,,6,2000-12-20,,Mangasport,AS Scolaire,2,0,,,,,,,RSSSF,rsssf:gab01:124,,
+2001-0045,2001,Fase única,,6,,,Mangasport,AS Scolaire,2,0,,,,,,,RSSSF,rsssf:gab01:124,,data aproximada: ca. 01/02/2001 (a página)
 2001-0046,2001,Fase única,,6,2001-04-04,,AO Evizo,Cercle Mbéri Sportif,0,1,,,,,,,RSSSF,rsssf:gab01:126,,
 2001-0047,2001,Fase única,,6,2001-06-20,,Stade Mbombey,Pétrosport,2,3,,,,,,,RSSSF,rsssf:gab01:128,,
 2001-0048,2001,Fase única,,7,2000-12-24,,O'Mbilia Nzami,Stade Mbombey,1,0,,,,,,,RSSSF,rsssf:gab01:132,,
@@ -1467,7 +1467,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0102,2006/07,Fase única,,17,2007-06-13,,US Bitam,Cercle Mbéri Sportif,2,1,,,,,,,RSSSF,rsssf:gab07:217,,
 2006-07-0103,2006/07,Fase única,,17,2007-06-13,,Sogéa FC,Stade Mandji,0,1,,,,,,,RSSSF,rsssf:gab07:218,,
 2006-07-0104,2006/07,Fase única,,17,2007-06-13,,FC 105,Delta Téléstar,1,0,,,,,,,RSSSF,rsssf:gab07:219,,
-2006-07-0105,2006/07,Fase única,,17,2007-07-06,,Franceville FC,Mangasport,0,0,,,,,,,RSSSF,rsssf:gab07:221,,inferred
+2006-07-0105,2006/07,Fase única,,17,2007-07-06,,Franceville FC,Mangasport,0,0,,,,,,,RSSSF,rsssf:gab07:221,,inferred; data incerta
 2006-07-0106,2006/07,Fase única,,18,2007-06-16,,Sogéa FC,FC 105,1,0,,,,,,,RSSSF,rsssf:gab07:226,,
 2006-07-0107,2006/07,Fase única,,18,2007-06-17,,Franceville FC,Cercle Mbéri Sportif,3,1,,,,,,,RSSSF,rsssf:gab07:228,,
 2006-07-0108,2006/07,Fase única,,18,2007-06-17,,Stade Mandji,Missile FC,1,0,,,,,,,RSSSF,rsssf:gab07:229,,
@@ -1727,8 +1727,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0074,2008/09,Fase única,,12,2009-03-08,,Missile FC,Mangasport,1,0,,,,,,,RSSSF,rsssf:gab09:202,,
 2008-09-0075,2008/09,Fase única,,13,2009-03-14,,AS Pélican,US Oyem,1,1,,,,,,,RSSSF,rsssf:gab09:206,,
 2008-09-0076,2008/09,Fase única,,13,2009-03-25,,O'Mbilia Nzami,Stade Mandji,1,3,,,,,,,RSSSF,rsssf:gab09:209,,
-2008-09-0077,2008/09,Fase única,,13,2009-03-25,,FC 105,Delta Téléstar,1,1,,,,,,,RSSSF,rsssf:gab09:213,,
-2008-09-0078,2008/09,Fase única,,13,2009-03-25,,Missile FC,US Bitam,1,1,,,,,,,RSSSF,rsssf:gab09:214,,
+2008-09-0077,2008/09,Fase única,,13,2009-03-25,,FC 105,Delta Téléstar,1,1,,,,,,,RSSSF,rsssf:gab09:213,,data incerta
+2008-09-0078,2008/09,Fase única,,13,2009-03-25,,Missile FC,US Bitam,1,1,,,,,,,RSSSF,rsssf:gab09:214,,data incerta
 2008-09-0079,2008/09,Fase única,,13,2009-04-01,,AS Commerçants de Mounana,Sogéa FC,3,0,,,awd,,,,RSSSF,rsssf:gab09:216,Jonathan Mbou 65,"decidido fora de campo; awarded 3-0; originally 0-1, Sogéa fielded four foreign players"
 2008-09-0080,2008/09,Fase única,,13,2009-04-15,,Cercle Mbéri Sportif,Mangasport,0,2,,,,,,,RSSSF,rsssf:gab09:219,,
 2008-09-0081,2008/09,Fase única,,14,2009-03-28,,Delta Téléstar,Cercle Mbéri Sportif,0,2,,,,,,,RSSSF,rsssf:gab09:223,,
@@ -1840,7 +1840,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0053,2009/10,Fase única,,8,,,AS Commerçants de Mounana,Mangasport,1,4,,,,,,,RSSSF,rsssf:gab2010:132,,data entre 23/01/2010 e 24/01/2010 (a página dá só o intervalo)
 2009-10-0054,2009/10,Fase única,,8,,,Cercle Mbéri Sportif,Stade Mandji,3,3,,,,,,,RSSSF,rsssf:gab2010:133,,data entre 23/01/2010 e 24/01/2010 (a página dá só o intervalo)
 2009-10-0055,2009/10,Fase única,,8,,,Missile FC,AS Pélican,1,0,,,,,,,RSSSF,rsssf:gab2010:134,,data entre 23/01/2010 e 24/01/2010 (a página dá só o intervalo)
-2009-10-0056,2009/10,Fase única,,8,2010-02-10,,Delta Téléstar,Sogéa FC,2,2,,,,,,,RSSSF,rsssf:gab2010:136,,inferred
+2009-10-0056,2009/10,Fase única,,8,2010-02-10,,Delta Téléstar,Sogéa FC,2,2,,,,,,,RSSSF,rsssf:gab2010:136,,inferred; data incerta
 2009-10-0057,2009/10,Fase única,,9,2010-01-27,,Mangasport,US Bitam,2,0,,,,,,,RSSSF,rsssf:gab2010:140,,
 2009-10-0058,2009/10,Fase única,,9,2010-01-27,,O'Mbilia Nzami,AS Pélican,1,0,,,,,,,RSSSF,rsssf:gab2010:141,,
 2009-10-0059,2009/10,Fase única,,9,2010-01-27,,Missile FC,US Oyem,1,1,,,,,,,RSSSF,rsssf:gab2010:142,,
@@ -1861,7 +1861,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0074,2009/10,Fase única,,11,,,AS Commerçants de Mounana,AS Pélican,0,3,,,,,,,RSSSF,rsssf:gab2010:168,,data entre 12/02/2010 e 14/02/2010 (a página dá só o intervalo)
 2009-10-0075,2009/10,Fase única,,11,,,US Oyem,Stade Nynois,3,0,,,awd,,,,RSSSF,rsssf:gab2010:169,,decidido fora de campo; awarded 3-0; Stade Nynois dns; data entre 12/02/2010 e 14/02/2010 (a página dá só o intervalo)
 2009-10-0076,2009/10,Fase única,,11,2010-02-17,,Missile FC,Stade Mandji,0,1,,,,,,,RSSSF,rsssf:gab2010:171,,
-2009-10-0077,2009/10,Fase única,,11,2010-02-24,,Mangasport,Delta Téléstar,2,1,,,,,,,RSSSF,rsssf:gab2010:173,,inferred
+2009-10-0077,2009/10,Fase única,,11,2010-02-24,,Mangasport,Delta Téléstar,2,1,,,,,,,RSSSF,rsssf:gab2010:173,,inferred; data incerta
 2009-10-0078,2009/10,Fase única,,12,,,Cercle Mbéri Sportif,Sogéa FC,5,0,,,,,,,RSSSF,rsssf:gab2010:176,,data entre 19/02/2010 e 21/02/2010 (a página dá só o intervalo)
 2009-10-0079,2009/10,Fase única,,12,,,Delta Téléstar,Missile FC,2,3,,,,,,,RSSSF,rsssf:gab2010:177,,data entre 19/02/2010 e 21/02/2010 (a página dá só o intervalo)
 2009-10-0080,2009/10,Fase única,,12,,,AS Pélican,FC 105,1,1,,,,,,,RSSSF,rsssf:gab2010:178,,data entre 19/02/2010 e 21/02/2010 (a página dá só o intervalo)
@@ -1892,7 +1892,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0105,2009/10,Fase única,,16,,,US Bitam,AS Pélican,,,,,vit_m,,,,RSSSF,rsssf:gab2010:242,,vitória do US Bitam sem placar conhecido (a página diz só quem venceu); data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
 2009-10-0106,2009/10,Fase única,,16,,,Cercle Mbéri Sportif,Mangasport,1,4,,,,,,,RSSSF,rsssf:gab2010:244,,0-6?; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
 2009-10-0107,2009/10,Fase única,,16,,,Missile FC,Sogéa FC,,,,,vit_m,,,,RSSSF,rsssf:gab2010:245,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu); data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
-2009-10-0108,2009/10,Fase única,,17,2010-04-11,,Missile FC,Stade Nynois,,,,,vit_m,,,,RSSSF,rsssf:gab2010:250,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0108,2009/10,Fase única,,17,2010-04-11,,Missile FC,Stade Nynois,,,,,vit_m,,,,RSSSF,rsssf:gab2010:250,,vitória do Missile FC sem placar conhecido (a página diz só quem venceu); data incerta
 2009-10-0109,2009/10,Fase única,,17,2010-04-14,,Stade Mandji,Mangasport,0,0,,,,,,,RSSSF,rsssf:gab2010:253,,
 2009-10-0110,2009/10,Fase única,,17,2010-04-15,,O'Mbilia Nzami,Sogéa FC,3,1,,,,,,,RSSSF,rsssf:gab2010:255,,
 2009-10-0111,2009/10,Fase única,,17,2010-04-15,,Delta Téléstar,US Bitam,1,2,,,,,,,RSSSF,rsssf:gab2010:256,,

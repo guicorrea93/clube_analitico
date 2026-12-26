@@ -391,6 +391,6 @@ Gerado por `python coleta/cta-1/importar.py`. Pacote em `data/coleta/cta-1/pacot
 
 - A "Halfway Table" da página também fecha com os jogos das 11 primeiras rodadas.
 - 11 clubes (o AS CNSS saiu ou foi excluído antes de jogar: "withdrew or excluded"). Em 2025 não houve Championnat National (no lugar dele, a Coupe de l'Unité Nationale, uma copa, fica de fora); a Super Ligue nacional de 2025/26 (desde abril de 2026) fica para quando a RSSSF publicar a página (decisão do Guilherme)
-- decidido fora de campo — SOS Pius Njawe TP USCA (2024-12-05): awarded 3-0
+- decidido fora de campo — SOS Pius Njawe TP USCA (2024-12-05): awarded 3-0; data incerta
 - decidido fora de campo — AS Gbangré Red Star de Bangui (2025-04-12): awarded 0-3
 

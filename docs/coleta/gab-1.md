@@ -39,7 +39,7 @@ Gerado por `python coleta/gab-1/importar.py`. Pacote em `data/coleta/gab-1/pacot
 | 1998 | 15 | 47 (47) | 127 | 0 | 0 / 0 | FC 105 | jogos incompletos (só os resultados que a página traz) |
 | 1999 | 15 | 95 (95) | 213 | 0 | 0 / 0 | FC 105 | jogos incompletos (só os resultados que a página traz) |
 | 2000 | 15 | 74 (74) | 174 | 0 | 0 / 0 | Mangasport | jogos incompletos (só os resultados que a página traz) |
-| 2001 | 16 | 238 (240) | 614 | 1 | 0 / 2 | FC 105 | pontos corridos |
+| 2001 | 16 | 238 (240) | 614 | 0 | 0 / 2 | FC 105 | pontos corridos |
 | 2002 | 14 | 184 (185) | 424 | 0 | 0 / 1 | O'Mbilia Nzami | pontos corridos |
 | 2003 | 12 | 132 (132) | 270 | 0 | 1 / 0 | US Bitam | pontos corridos |
 | 2004 | 12 | 90 (90) | 208 | 0 | 1 / 0 | Mangasport | pontos corridos |
@@ -333,7 +333,7 @@ Gerado por `python coleta/gab-1/importar.py`. Pacote em `data/coleta/gab-1/pacot
 - W.O./pontos para o visitante — Stade Nynois Delta Téléstar (2010-03-26): lt; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
 - W.O./pontos para o mandante — US Bitam AS Pélican (2010-03-26): bt; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Missile FC Sogéa FC (2010-03-26): bt; data entre 26/03/2010 e 28/03/2010 (a página dá só o intervalo)
-- W.O./pontos para o mandante — Missile FC Stade Nynois (2010-04-11): bt
+- W.O./pontos para o mandante — Missile FC Stade Nynois (2010-04-11): bt; data incerta
 - W.O./pontos para o mandante — Delta Téléstar FC 105 (2010-04-25): bt
 - W.O./pontos para o mandante — Missile FC Cercle Mbéri Sportif (2010-04-26): bt
 - W.O./pontos para o mandante — O'Mbilia Nzami Delta Téléstar (2010-05-01): bt; data entre 01/05/2010 e 02/05/2010 (a página dá só o intervalo)

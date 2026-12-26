@@ -325,7 +325,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** o campeonato de antes da independência (1937 a 1957), os anos sem campeonato (1973 a 1977 e 1999), a copa, a supercopa e as divisões de baixo.
 - **Edições sem jogos** (27): 1965, 1966, 1967/68, 1970, 1971, 1972, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1987/88, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 2004.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1960s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -352,11 +352,11 @@ Código em `coleta/gui-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão da Guiné, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional da Guiné e grava o pacote em data/coleta/gui-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/gui-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/gui-1/wikipedia/en_<temporada>.txt). A |
 
-- Fontes baixadas: `data/coleta/gui-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/gui-1/` (uma pasta por fonte: `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/gui-1/pacote/`; relatório: `docs/coleta/gui-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

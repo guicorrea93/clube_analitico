@@ -400,7 +400,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a FA Cup e as outras copas, as ligas regionais da era colonial, a 2ª divisão e os jogos de acesso.
 - **Edições sem jogos** (39): 1958, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -428,11 +428,11 @@ Código em `coleta/gha-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão ganesa, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 1ª divisão ganesa e grava o pacote em data/coleta/gha-1/pacote/ e o relatório em docs/coleta/gha-1.md. |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/gha-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/gha-1/wikipedia/en_<temporada>.txt). A lista de campeões vem do artigo da liga (2ª fonte do campeão); a de artilheiros fica vazia. |
 
-- Fontes baixadas: `data/coleta/gha-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/gha-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/gha-1/pacote/`; relatório: `docs/coleta/gha-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

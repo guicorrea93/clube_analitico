@@ -340,7 +340,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 1941 a 1978 (campeão desconhecido, menos o 1976, que fica de fora por decisão), 1993 (sem competição), 2019, 2026/27 (em andamento), o play-off de acesso entre o penúltimo da 1ª divisão e o vice da 2ª ("Promotion/Relegation Playoff"), as copas (Seychelles Cup, Airtel Cup, President's Cup e as outras), o "Premier League Tournament" de 2025/26 e as divisões de baixo.
 - **Edições sem jogos** (17): 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1994, 1995, 1996.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -371,7 +371,7 @@ Código em `coleta/sey-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Seicheles (data/coleta/sey-1/wikipedia/). |
 
-- Fontes baixadas: `data/coleta/sey-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/sey-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/sey-1/pacote/`; relatório: `docs/coleta/sey-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

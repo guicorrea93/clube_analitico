@@ -291,7 +291,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2017/18
 
-- ogol: 156 jogos casados (edição 125155 do ogol, 169 jogos)
+- ogol: 158 jogos casados (edição 125155 do ogol, 169 jogos)
 - corrigido — FC Teïssir x FC Tevragh-Zeïne (2017-12-19): mando invertido: o site da FFRIM e o Maurifoot dão Teïssir 2-8 Tevragh-Zeïne em 19/12/2017, como o Soccerway (MTN1-011)
 - corrigido — Chemal FC x AS Garde Nationale (2018-02-24): mando invertido: o site da FFRIM e o FFRIM TV dão Chemal (Tidjikja) 2-0 Garde em 24/02/2018, como o Soccerway (MTN1-011)
 - corrigido — Chemal FC x ASAC Concorde (2018-04-14): mando invertido: o Concorde já era o mandante no 1º turno (20/11/2017); o Soccerway dá Chemal 1-0 Concorde em 14/04/2018 (MTN1-010)
@@ -305,7 +305,7 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 ### 2018/19
 
-- ogol: 176 jogos casados (edição 133550 do ogol, 182 jogos)
+- ogol: 179 jogos casados (edição 133550 do ogol, 182 jogos)
 - corrigido — AS Armée Nationale x ASC Police (2019-01-25): mando invertido: o Police já era o mandante no 1º turno (28/09/2018); o Soccerway dá Armée 1-2 Police em 27/01/2019 (MTN1-010)
 - corrigido — AS Garde Nationale x Nouakchott King's (2019-01-27): mando invertido: o King's já era o mandante no 1º turno (30/09/2018); o Soccerway dá Garde 1-1 King's em 27/01/2019 (MTN1-010)
 - corrigido — FC Tevragh-Zeïne x Chemal FC (2019-01-27): mando invertido: o Chemal já era o mandante no 1º turno (29/09/2018); o Soccerway dá Tevragh-Zeïne 2-2 Chemal em 27/01/2019 (MTN1-010)
@@ -327,8 +327,9 @@ Gerado por `python coleta/mtn-1/importar.py`. Pacote em `data/coleta/mtn-1/pacot
 
 - dois jogos adiados do FC Nouadhibou (rodadas 7 e 8) foram jogados em setembro de 2020, depois da parada da covid-19: as datas vão pelo CORRIGE (MTN1-007)
 - ogol: 168 jogos casados (edição 154160 do ogol, 182 jogos)
-- corrigido — JAHE El Mina x FC Nouadhibou (2020-09-15): jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway (MTN1-007)
-- corrigido — FC Sahel x FC Nouadhibou (2020-09-20): jogo adiado da rodada 8 ("[Sep 20]" depois dos jogos de 02 e 03/11/2019), jogado depois da parada da covid-19: 20/09/2020, como o Soccerway (MTN1-007)
+- corrigido — JAHE El Mina x FC Nouadhibou (2020-09-15): jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway e o calendário da FFRIM (MTN1-007, RC5-220)
+- corrigido — JAHE El Mina x ASC Police (2019-11-02): mando invertido: o calendário da FFRIM dá J.A.H.E. 0-0 Police em 02/11/2019 (J8), e o Police é o mandante no 2º turno (MTN1-010, RC5-220)
+- corrigido — FC Sahel x FC Nouadhibou (2020-09-20): jogo adiado da rodada 8 ("[Sep 20]" depois dos jogos de 02 e 03/11/2019), jogado depois da parada da covid-19: 20/09/2020, como o Soccerway e o calendário da FFRIM (MTN1-007, RC5-220)
 - data diferente no ogol — Chemal FC x FC Nouadhibou: RSSSF 2020-01-04, ogol 2019-12-31; fica a da RSSSF
 - data diferente no ogol — Kaédi FC x FC Nouadhibou: RSSSF 2020-02-15, ogol 2020-02-11; fica a da RSSSF
 - decidido fora de campo — FC Nouadhibou JAHE El Mina (2020-09-06): awarded 3-0; originally 3-1

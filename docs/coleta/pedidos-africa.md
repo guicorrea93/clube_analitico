@@ -3697,3 +3697,60 @@ Para o agente de revisão e o agente 1 (banco e painel). Ordem do Guilherme (25/
    2006/07.
 8. **Prontas para a 1ª revisão:** uga-1, moz-1, tog-1, nig-1, swz-1, bfa-1, cpv-1. A ken-1 ainda não: falta o ano dos
    jogos de set. a nov. de 2007 (2006/07), que vai com os consertos do parecer de 26/12. Seguem os lotes B, C e D.
+
+## Correção — parecer da revisão de 26/12 (RC5-220 a 240, CGO1-024, ZAM1-025, ZAM1-028) e regras D-245 a D-247 — 26/12/2026
+
+Para o agente de revisão e o agente 1 (banco e painel).
+
+1. **O que foi feito:**
+   - **Código comum (rsssf_africa.py), 48 ligas regeradas:**
+     - RC5-235 (rsa-1 1998/99): o "replayed Nov 4]" em duas colunas é do jogo de cima: Swallows 2-2 Cosmos em 04/11/1998
+       (o replay, com a nota do abandono); AmaZulu 4-2 Santos com "data entre 24/10/1998 e 25/10/1998". A regra das duas
+       colunas também tirou o 07/12 que o Dedza x Silver Strikers (mwi-1 2025) tinha ganho do "replayed Dec 7]" do
+       Mighty Wanderers x Ekhaya (fica 05/11/2025).
+     - RC5-236 (alg-1 1997/98): "Relegation Playoff Group B [Jun 18] !!" é lido: WA Boufarik 0-2 USM Blida em 18/06/1998.
+     - RC5-237 (nga-1 2001): "[ca. Feb 14?]" e "[ca. Feb 4]": os 5 jogos sem data, com "data aproximada: ca. 14/02/2001 (a
+       página)" (e ca. 04/02/2001); o "ca. Feb 4" deixa de ser lido como autor de gol do jogo de cima.
+     - RC5-238: a nota dá o dia: tan-1 2002 Simba x Polisi Morogoro 25/05/2002 ("[May 25; by 1 goal]"); nga-1 2000 Sharks x
+       Enyimba 14/06/2000 ("[replay June 14]"); tun-1 1998/99 os 5 com o dia e "data incerta" (D-246: "played later (Sep
+       23?)", "Oct 14(?)"); também nam-1 2003/04, alg-1 1998/99 ("[Feb 15, first postponed ...]"), eth-1 e ang-1. Os 6
+       de intervalo cru (bot-1 2000/01 2000-01-0077 a 0079 e os outros, rsa-1 2000/01 2000-01-0035, tan-1 2005 2005-0149) já
+       estão com o "data entre ..." no pacote do 541ed9fe (D-228): nada a fazer. Na rsa-1 1996/97, 415 jogos ganham a data
+       da nota "(Fri, 13/12/96)".
+     - RC5-239 (ang-1 2000): Bravos do Maqui x FC Cabinda sem data, "played later; depois de 04/06/2000" (o ogol dá
+       03/06, antes da rodada: não entra). A regra vale em todas: o dia do ogol num "played later" só depois da rodada.
+     - RC5-240 (D-247): com grupos de tamanhos diferentes, pontos, saldo e gols pró por jogo: alg-1 1963/64 ES Sétif 34º ->
+       7º; cod-1 2016/17 AS Dauphin Noir 15º -> 9º, DC Virunga 21º -> 20º; sdn-1 2025 Umm Mughad 17º -> 11º; e as outras
+       (posições em 22 ligas; nenhum campeão, vice ou rebaixado muda).
+     - D-246 (RC5-234): 450 jogos com o dia "?" da página ganham "data incerta" (cgo-1 15, zam-1 9, e as outras).
+     - RC5-229 (civ-1 1998): sem o "; " sobrando (o resto da nota depois do local, e `junta_nota` no comum).
+     - D-245: os 293 jogos com o dia do ogol ou do Soccerway dentro do intervalo ficam como estavam.
+   - **Ligas:**
+     - RC5-232 (zam-1): num_clubes vazio em 1969, 1970, 1974, 1977, 1983, 1988, 1989, 1990, 1992, 1996; 1978 = 14.
+     - RC5-233 (cgo-1): num_clubes vazio em 1961, 1967 a 1977/78, 1994 (era 0), 1995 a 1998 e 2000.
+     - RC5-234 (zam-1 1972): Mufulira Wanderers x Ndola United ("[Aug 12?]") sem data, com a nota (o Mufulira já joga
+       em 12/08). Na página, só esse jogo fica debaixo do "[Aug 12?]"; o City of Lusaka x Green Buffaloes é do "[Aug 12]".
+     - CGO1-024 (cgo-1): os 13 jogos com o mando invertido no Soccerway e os 94 com outra data ganham a nota ("o
+       Soccerway dá ..."; fica a RSSSF); o fonte_id ganha o "soccerway:<id>".
+     - ZAM1-025 (zam-1 2013): a nota "ordem da RSSSF" no Red Arrows e no Zanaco.
+     - ZAM1-028: a ficha (seção 8) não fala mais da ESPN, em nenhuma liga da África (nenhuma usa a ESPN); a seção 10 lista
+       as pastas de fonte que a liga tem.
+     - RC5-220 (mtn-1 2019/20): JAHE El Mina 0-0 ASC Police em 02/11/2019 (mando invertido, pelo calendário da FFRIM); a
+       FFRIM entra no motivo do MTN1-007. O Nouadhibou x Ksar segue com a nota.
+     - RC5-221 (mtn-1): os 5 pares com o mesmo mandante nos dois turnos ganham a nota (o que a FFRIM e o Soccerway dizem);
+       os jogos invertidos voltam a casar com o ogol (o jogo do ogol com o mando de antes, virado).
+   - **Achados no caminho (já corrigidos):**
+     - tog-1 2004/05 (decisão do Guilherme, 26/12): a classificação pela tabela final da 2ª fase: **vice Dynamic
+       Togolais** (era AC Semassi; a regra apontava a linha do título e valiam as poules da 1ª fase). Campeão igual (AS OTR).
+     - ken-1 2006/07: os jogos de set. a nov. de 2007 (a liga vai de set/2006 a nov/2007) saíam com o ano de 2006.
+     - nga-1 2001: os jogos de nov. e dez. de 2000 ("Round 1 (2000)") saíam com o ano de 2001.
+   - **RC5-230:** a "opção A" dos artilheiros da Líbia (lby-1, 24/12) é: ficam fora os de 2007/08 e 2009/10 (uma fonte
+     só ou divergentes).
+2. **Commit:** o deste recado (`África: parecer da revisão de 26/12 e regras D-245 a D-247`).
+3. **Teste de carga:** as 54 ligas juntas numa cópia do banco: OK.
+4. **Pedidos ao banco e ao painel:** recarregar as ligas que mudaram, depois da reconferência (o git do commit mostra a lista).
+5. **Decisões tomadas:** D-245 a D-247 (do Guilherme, 26/12); tog-1 2004/05 (do Guilherme, 26/12).
+6. **O que não deu:** nada do parecer (CIV1-013 e MTN1-011 em parte e SEN1-017 seguem com o motivo de 25/12).
+7. **Onde a revisão deve olhar primeiro:** tog-1 2004/05 (vice); rsa-1 1996/97 (415 datas novas); as posições pela D-247;
+   o "data incerta" (450 jogos).
+8. **Próximo:** os lotes B, C e D das pendências de fonte das ligas sem a 1ª revisão.

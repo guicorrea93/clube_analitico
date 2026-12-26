@@ -531,7 +531,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a Copa da Tunísia e as outras copas, a 2ª divisão e os jogos de promoção.
 - **Edições sem jogos** (54): 1911/12, 1912/13, 1919/20, 1920/21, 1921/22, 1922/23, 1923/24, 1924/25, 1925/26, 1926/27, 1927/28, 1928/29, 1929/30, 1930/31, 1932/33, 1934/35, 1935/36, 1936/37, 1937/38, 1941/42, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1950/51, 1951/52, 1953/54, 1954/55, 1955/56, 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1969/70, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1978/79, 1979/80, 1981/82, 1983/84, 1984/85, 1985/86.
 - **Décadas com menos da metade dos gols com autor:** 1900s, 1910s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1900s, 1910s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1900s, 1910s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -561,11 +561,11 @@ Código em `coleta/tun-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão tunisiana, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 1ª divisão tunisiana e grava o pacote em data/coleta/tun-1/pacote/ e o relatório em docs/coleta/tun-1.md. |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/tun-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/tun-1/wikipedia/en_<temporada>.txt) e a |
 
-- Fontes baixadas: `data/coleta/tun-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/tun-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/tun-1/pacote/`; relatório: `docs/coleta/tun-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

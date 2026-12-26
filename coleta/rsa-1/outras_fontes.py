@@ -1,4 +1,4 @@
-"""Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia).
+"""Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga).
 
 ogol (data/coleta/rsa-1/ogol/<id>.json): rodada e data quando a RSSSF não traz, conferência de placar e
 data, código e nome do clube no ogol (o nomes_fonte "ogol:" leva o agente 1 aos escudos).

@@ -4654,7 +4654,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0117,1996/97,Fase única,,15,,,Moghreb Tétouan,MC Oujda,0,0,,,,,,,RSSSF,rsssf:maro97:193,,
 1996-97-0118,1996/97,Fase única,,15,,,Wydad Casablanca,OC Khouribga,2,0,,,,,,,RSSSF,rsssf:maro97:194,,
 1996-97-0119,1996/97,Fase única,,15,,,JS Massira,Wydad Fès,1,1,,,,,,,RSSSF,rsssf:maro97:195,,Jan/Feb
-1996-97-0120,1996/97,Fase única,,15,,,Kawkab Marrakech,Raja Casablanca,0,0,,,,,,,RSSSF,rsssf:maro97:196,,Feb 16?
+1996-97-0120,1996/97,Fase única,,15,1997-02-16,,Kawkab Marrakech,Raja Casablanca,0,0,,,,,,,RSSSF,rsssf:maro97:196,,data incerta
 1996-97-0121,1996/97,Fase única,,16,1997-02-09,,CODM Meknès,AS Salé,1,1,,,,,,,RSSSF,rsssf:maro97:200,,
 1996-97-0122,1996/97,Fase única,,16,1997-02-09,,MC Oujda,Wydad Fès,1,0,,,,,,,RSSSF,rsssf:maro97:201,,
 1996-97-0123,1996/97,Fase única,,16,1997-02-09,,Hassania Agadir,DH El Jadida,1,0,,,,,,,RSSSF,rsssf:maro97:202,,
@@ -4670,21 +4670,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0133,1996/97,Fase única,,17,1997-02-23,,Wydad Fès,Wydad Casablanca,1,0,,,,,,,RSSSF,rsssf:maro97:215,,
 1996-97-0134,1996/97,Fase única,,17,1997-02-23,,JS Massira,Chabab Mohammédia,2,1,,,,,,,RSSSF,rsssf:maro97:216,,
 1996-97-0135,1996/97,Fase única,,17,1997-02-23,,RS Settat,Moghreb Tétouan,3,1,,,,,,,RSSSF,rsssf:maro97:217,,
-1996-97-0136,1996/97,Fase única,,17,1997-02-23,,Raja Casablanca,MC Oujda,4,0,,,,,,,RSSSF,rsssf:maro97:218,,Mar 12?
+1996-97-0136,1996/97,Fase única,,17,1997-03-12,,Raja Casablanca,MC Oujda,4,0,,,,,,,RSSSF,rsssf:maro97:218,,data incerta
 1996-97-0137,1996/97,Fase única,,18,1997-03-02,,Chabab Mohammédia,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro97:222,,
 1996-97-0138,1996/97,Fase única,,18,1997-03-02,,FAR Rabat,JS Massira,0,1,,,,,,,RSSSF,rsssf:maro97:223,,
 1996-97-0139,1996/97,Fase única,,18,1997-03-02,,CODM Meknès,US Sidi Kacem,2,1,,,,,,,RSSSF,rsssf:maro97:224,,
 1996-97-0140,1996/97,Fase única,,18,1997-03-02,,Kawkab Marrakech,DH El Jadida,0,1,,,,,,,RSSSF,rsssf:maro97:225,,
 1996-97-0141,1996/97,Fase única,,18,1997-03-02,,Moghreb Tétouan,AS Salé,0,2,,,,,,,RSSSF,rsssf:maro97:226,,
 1996-97-0142,1996/97,Fase única,,18,1997-03-02,,MC Oujda,RS Settat,1,0,,,,,,,RSSSF,rsssf:maro97:227,,
-1996-97-0143,1996/97,Fase única,,18,1997-03-02,,Hassania Agadir,OC Khouribga,1,1,,,,,,,RSSSF,rsssf:maro97:228,,Mar 12?
-1996-97-0144,1996/97,Fase única,,18,1997-03-02,,Raja Casablanca,Wydad Fès,1,1,,,,,,,RSSSF,rsssf:maro97:229,,Apr 16?
+1996-97-0143,1996/97,Fase única,,18,1997-03-12,,Hassania Agadir,OC Khouribga,1,1,,,,,,,RSSSF,rsssf:maro97:228,,data incerta
+1996-97-0144,1996/97,Fase única,,18,1997-04-16,,Raja Casablanca,Wydad Fès,1,1,,,,,,,RSSSF,rsssf:maro97:229,,data incerta
 1996-97-0145,1996/97,Fase única,,19,1997-03-09,,JS Massira,Hassania Agadir,1,0,,,,,,,RSSSF,rsssf:maro97:233,,
 1996-97-0146,1996/97,Fase única,,19,1997-03-09,,AS Salé,MC Oujda,3,1,,,,,,,RSSSF,rsssf:maro97:234,,
 1996-97-0147,1996/97,Fase única,,19,1997-03-09,,DH El Jadida,Moghreb Tétouan,0,0,,,,,,,RSSSF,rsssf:maro97:235,,
 1996-97-0148,1996/97,Fase única,,19,1997-03-09,,OC Khouribga,CODM Meknès,1,2,,,,,,,RSSSF,rsssf:maro97:236,,
-1996-97-0149,1996/97,Fase única,,19,1997-03-09,,Wydad Casablanca,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro97:237,,Mar 12?
-1996-97-0150,1996/97,Fase única,,19,1997-03-09,,US Sidi Kacem,Kawkab Marrakech,0,0,,,,,,,RSSSF,rsssf:maro97:238,,Mar 12?
+1996-97-0149,1996/97,Fase única,,19,1997-03-12,,Wydad Casablanca,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro97:237,,data incerta
+1996-97-0150,1996/97,Fase única,,19,1997-03-12,,US Sidi Kacem,Kawkab Marrakech,0,0,,,,,,,RSSSF,rsssf:maro97:238,,data incerta
 1996-97-0151,1996/97,Fase única,,19,1997-03-09,,Wydad Fès,Chabab Mohammédia,0,0,,,,,,,RSSSF,rsssf:maro97:239,,Apr/May
 1996-97-0152,1996/97,Fase única,,19,1997-03-09,,RS Settat,Raja Casablanca,2,0,,,,,,,RSSSF,rsssf:maro97:240,,"?, Apr/May"
 1996-97-0153,1996/97,Fase única,,20,1997-03-16,,FAR Rabat,Chabab Mohammédia,2,1,,,,,,,RSSSF,rsssf:maro97:244,,
@@ -4805,8 +4805,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0028,1997/98,Fase única,,4,1997-09-21,,IR Tanger,RS Settat,0,1,,,,,,,RSSSF,rsssf:maro98:67,,
 1997-98-0029,1997/98,Fase única,,4,1997-09-21,,Wydad Casablanca,Chabab Mohammédia,1,1,,,,,,,RSSSF,rsssf:maro98:68,,
 1997-98-0030,1997/98,Fase única,,4,1997-09-21,,OC Khouribga,Hassania Agadir,1,0,,,,,,,RSSSF,rsssf:maro98:69,,
-1997-98-0031,1997/98,Fase única,,4,,,JS Massira,FAR Rabat,0,0,,,,,,,RSSSF,rsssf:maro98:70,,played later
-1997-98-0032,1997/98,Fase única,,4,1997-09-21,,AS Salé,Raja Casablanca,1,5,,,,,,,RSSSF,rsssf:maro98:71,,played later] [0-5?
+1997-98-0031,1997/98,Fase única,,4,,,JS Massira,FAR Rabat,0,0,,,,,,,RSSSF,rsssf:maro98:70,,played later; depois de 21/09/1997
+1997-98-0032,1997/98,Fase única,,4,,,AS Salé,Raja Casablanca,1,5,,,,,,,RSSSF,rsssf:maro98:71,,played later] [0-5?; depois de 21/09/1997
 1997-98-0033,1997/98,Fase única,,5,1997-09-28,,FAR Rabat,Wydad Casablanca,2,0,,,,,,,RSSSF,rsssf:maro98:74,,
 1997-98-0034,1997/98,Fase única,,5,1997-09-28,,IR Tanger,AS Salé,0,1,,,,,,,RSSSF,rsssf:maro98:75,,
 1997-98-0035,1997/98,Fase única,,5,1997-09-28,,Raja Casablanca,Kawkab Marrakech,2,2,,,,,,,RSSSF,rsssf:maro98:76,,
@@ -4828,9 +4828,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0051,1997/98,Fase única,,7,1997-10-12,,Hassania Agadir,Chabab Mohammédia,3,3,,,,,,,RSSSF,rsssf:maro98:96,,
 1997-98-0052,1997/98,Fase única,,7,1997-10-12,,Wydad Fès,Wydad Casablanca,1,0,,,,,,,RSSSF,rsssf:maro98:97,,
 1997-98-0053,1997/98,Fase única,,7,1997-10-12,,DH El Jadida,JS Massira,1,1,,,,,,,RSSSF,rsssf:maro98:98,,
-1997-98-0054,1997/98,Fase única,,7,,,RS Settat,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro98:99,,played later
-1997-98-0055,1997/98,Fase única,,7,,,MC Oujda,OC Khouribga,2,3,,,,,,,RSSSF,rsssf:maro98:100,,played later
-1997-98-0056,1997/98,Fase única,,7,,,Raja Casablanca,CODM Meknès,0,0,,,,,,,RSSSF,rsssf:maro98:101,,played later
+1997-98-0054,1997/98,Fase única,,7,,,RS Settat,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro98:99,,played later; depois de 12/10/1997
+1997-98-0055,1997/98,Fase única,,7,,,MC Oujda,OC Khouribga,2,3,,,,,,,RSSSF,rsssf:maro98:100,,played later; depois de 12/10/1997
+1997-98-0056,1997/98,Fase única,,7,,,Raja Casablanca,CODM Meknès,0,0,,,,,,,RSSSF,rsssf:maro98:101,,played later; depois de 12/10/1997
 1997-98-0057,1997/98,Fase única,,8,1997-10-19,,Kawkab Marrakech,RS Settat,1,0,,,,,,,RSSSF,rsssf:maro98:104,,
 1997-98-0058,1997/98,Fase única,,8,1997-10-19,,FAR Rabat,Hassania Agadir,2,1,,,,,,,RSSSF,rsssf:maro98:105,,
 1997-98-0059,1997/98,Fase única,,8,1997-10-19,,Chabab Mohammédia,Wydad Fès,1,2,,,,,,,RSSSF,rsssf:maro98:106,,
@@ -4845,8 +4845,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0068,1997/98,Fase única,,9,1997-10-26,,MC Oujda,Wydad Casablanca,1,2,,,,,,,RSSSF,rsssf:maro98:117,,
 1997-98-0069,1997/98,Fase única,,9,1997-10-26,,IR Tanger,OC Khouribga,3,1,,,,,,,RSSSF,rsssf:maro98:118,,
 1997-98-0070,1997/98,Fase única,,9,1997-10-26,,AS Salé,CODM Meknès,1,1,,,,,,,RSSSF,rsssf:maro98:119,,
-1997-98-0071,1997/98,Fase única,,9,,,Wydad Fès,FAR Rabat,0,0,,,,,,,RSSSF,rsssf:maro98:120,,played later
-1997-98-0072,1997/98,Fase única,,9,1997-10-26,,Raja Casablanca,JS Massira,2,1,,,,,,,RSSSF,rsssf:maro98:121,,played later] [2-0?
+1997-98-0071,1997/98,Fase única,,9,,,Wydad Fès,FAR Rabat,0,0,,,,,,,RSSSF,rsssf:maro98:120,,played later; depois de 26/10/1997
+1997-98-0072,1997/98,Fase única,,9,,,Raja Casablanca,JS Massira,2,1,,,,,,,RSSSF,rsssf:maro98:121,,played later] [2-0?; depois de 26/10/1997
 1997-98-0073,1997/98,Fase única,,10,1997-11-02,,Hassania Agadir,Wydad Fès,2,0,,,,,,,RSSSF,rsssf:maro98:124,,
 1997-98-0074,1997/98,Fase única,,10,1997-11-02,,FAR Rabat,DH El Jadida,2,1,,,,,,,RSSSF,rsssf:maro98:125,,
 1997-98-0075,1997/98,Fase única,,10,1997-11-02,,Chabab Mohammédia,MC Oujda,1,1,,,,,,,RSSSF,rsssf:maro98:126,,
@@ -4862,7 +4862,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0085,1997/98,Fase única,,11,1997-11-09,,AS Salé,JS Massira,1,0,,,,,,,RSSSF,rsssf:maro98:138,,
 1997-98-0086,1997/98,Fase única,,11,1997-11-09,,MAS Fès,CODM Meknès,1,0,,,,,,,RSSSF,rsssf:maro98:139,,
 1997-98-0087,1997/98,Fase única,,11,1997-11-09,,RS Settat,Wydad Fès,0,1,,,,,,,RSSSF,rsssf:maro98:140,,
-1997-98-0088,1997/98,Fase única,,11,,,Raja Casablanca,Chabab Mohammédia,6,0,,,,,,,RSSSF,rsssf:maro98:141,,played later
+1997-98-0088,1997/98,Fase única,,11,,,Raja Casablanca,Chabab Mohammédia,6,0,,,,,,,RSSSF,rsssf:maro98:141,,played later; depois de 09/11/1997
 1997-98-0089,1997/98,Fase única,,12,1997-11-16,,Hassania Agadir,MC Oujda,1,3,,,,,,,RSSSF,rsssf:maro98:144,,
 1997-98-0090,1997/98,Fase única,,12,1997-11-16,,Wydad Fès,DH El Jadida,1,1,,,,,,,RSSSF,rsssf:maro98:145,,
 1997-98-0091,1997/98,Fase única,,12,1997-11-16,,Chabab Mohammédia,IR Tanger,1,0,,,,,,,RSSSF,rsssf:maro98:146,,
@@ -4870,7 +4870,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0093,1997/98,Fase única,,12,1997-11-16,,JS Massira,Kawkab Marrakech,0,2,,,,,,,RSSSF,rsssf:maro98:148,,
 1997-98-0094,1997/98,Fase única,,12,1997-11-16,,CODM Meknès,RS Settat,0,1,,,,,,,RSSSF,rsssf:maro98:149,,
 1997-98-0095,1997/98,Fase única,,12,1997-11-16,,OC Khouribga,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro98:150,,
-1997-98-0096,1997/98,Fase única,,12,1997-11-16,,FAR Rabat,Raja Casablanca,0,0,,,,,,,RSSSF,rsssf:maro98:151,,played later (Jan)
+1997-98-0096,1997/98,Fase única,,12,,,FAR Rabat,Raja Casablanca,0,0,,,,,,,RSSSF,rsssf:maro98:151,,played later (Jan); depois de 16/11/1997
 1997-98-0097,1997/98,Fase única,,13,1997-11-23,,CODM Meknès,OC Khouribga,1,0,,,,,,,RSSSF,rsssf:maro98:154,,
 1997-98-0098,1997/98,Fase única,,13,1997-11-23,,MAS Fès,JS Massira,2,1,,,,,,,RSSSF,rsssf:maro98:155,,
 1997-98-0099,1997/98,Fase única,,13,1997-11-23,,Kawkab Marrakech,Wydad Casablanca,1,0,,,,,,,RSSSF,rsssf:maro98:156,,
@@ -4878,7 +4878,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0101,1997/98,Fase única,,13,1997-11-23,,AS Salé,Chabab Mohammédia,2,1,,,,,,,RSSSF,rsssf:maro98:158,,
 1997-98-0102,1997/98,Fase única,,13,1997-11-23,,MC Oujda,Wydad Fès,0,0,,,,,,,RSSSF,rsssf:maro98:159,,
 1997-98-0103,1997/98,Fase única,,13,1997-11-23,,RS Settat,DH El Jadida,0,0,,,,,,,RSSSF,rsssf:maro98:160,,
-1997-98-0104,1997/98,Fase única,,13,1997-11-23,,IR Tanger,FAR Rabat,2,1,,,,,,,RSSSF,rsssf:maro98:161,,played later (Feb)
+1997-98-0104,1997/98,Fase única,,13,,,IR Tanger,FAR Rabat,2,1,,,,,,,RSSSF,rsssf:maro98:161,,played later (Feb); depois de 23/11/1997
 1997-98-0105,1997/98,Fase única,,14,1997-11-30,,AS Salé,FAR Rabat,1,0,,,,,,,RSSSF,rsssf:maro98:164,,
 1997-98-0106,1997/98,Fase única,,14,1997-11-30,,Hassania Agadir,IR Tanger,2,0,,,,,,,RSSSF,rsssf:maro98:165,,
 1997-98-0107,1997/98,Fase única,,14,1997-11-30,,Chabab Mohammédia,Kawkab Marrakech,0,1,,,,,,,RSSSF,rsssf:maro98:166,,
@@ -4886,7 +4886,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0109,1997/98,Fase única,,14,1997-11-30,,DH El Jadida,MC Oujda,0,0,,,,,,,RSSSF,rsssf:maro98:168,,
 1997-98-0110,1997/98,Fase única,,14,1997-11-30,,JS Massira,CODM Meknès,3,1,,,,,,,RSSSF,rsssf:maro98:169,,
 1997-98-0111,1997/98,Fase única,,14,1997-11-30,,Wydad Casablanca,MAS Fès,1,0,,,,,,,RSSSF,rsssf:maro98:170,,
-1997-98-0112,1997/98,Fase única,,14,1997-11-30,,Wydad Fès,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:171,,played later (Feb)
+1997-98-0112,1997/98,Fase única,,14,,,Wydad Fès,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:171,,played later (Feb); depois de 30/11/1997
 1997-98-0113,1997/98,Fase única,,15,1997-12-28,,OC Khouribga,JS Massira,2,1,,,,,,,RSSSF,rsssf:maro98:174,,
 1997-98-0114,1997/98,Fase única,,15,1997-12-28,,CODM Meknès,Wydad Casablanca,0,4,,,,,,,RSSSF,rsssf:maro98:175,,
 1997-98-0115,1997/98,Fase única,,15,1997-12-28,,MAS Fès,Chabab Mohammédia,1,2,,,,,,,RSSSF,rsssf:maro98:176,,
@@ -4894,7 +4894,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0117,1997/98,Fase única,,15,1997-12-28,,IR Tanger,Wydad Fès,0,0,,,,,,,RSSSF,rsssf:maro98:178,,
 1997-98-0118,1997/98,Fase única,,15,1997-12-28,,MC Oujda,RS Settat,2,0,,,,,,,RSSSF,rsssf:maro98:179,,
 1997-98-0119,1997/98,Fase única,,15,1997-12-28,,Raja Casablanca,DH El Jadida,1,2,,,,,,,RSSSF,rsssf:maro98:180,,
-1997-98-0120,1997/98,Fase única,,15,1997-12-28,,Kawkab Marrakech,FAR Rabat,0,1,,,,,,,RSSSF,rsssf:maro98:181,,played later (Mar)
+1997-98-0120,1997/98,Fase única,,15,,,Kawkab Marrakech,FAR Rabat,0,1,,,,,,,RSSSF,rsssf:maro98:181,,played later (Mar); depois de 28/12/1997
 1997-98-0121,1997/98,Fase única,,16,1998-01-04,,CODM Meknès,Chabab Mohammédia,0,1,,,,,,,RSSSF,rsssf:maro98:184,,
 1997-98-0122,1997/98,Fase única,,16,1998-01-04,,MAS Fès,FAR Rabat,1,2,,,,,,,RSSSF,rsssf:maro98:185,,
 1997-98-0123,1997/98,Fase única,,16,1998-01-04,,OC Khouribga,Wydad Casablanca,0,0,,,,,,,RSSSF,rsssf:maro98:186,,
@@ -4917,8 +4917,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0140,1997/98,Fase única,,18,1998-01-25,,CODM Meknès,Hassania Agadir,0,0,,,,,,,RSSSF,rsssf:maro98:207,,
 1997-98-0141,1997/98,Fase única,,18,1998-01-25,,JS Massira,Chabab Mohammédia,1,3,,,,,,,RSSSF,rsssf:maro98:208,,
 1997-98-0142,1997/98,Fase única,,18,1998-01-25,,Wydad Casablanca,RS Settat,1,0,,,,,,,RSSSF,rsssf:maro98:209,,
-1997-98-0143,1997/98,Fase única,,18,,,IR Tanger,Raja Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:210,,played later
-1997-98-0144,1997/98,Fase única,,18,,,OC Khouribga,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro98:211,,played later
+1997-98-0143,1997/98,Fase única,,18,,,IR Tanger,Raja Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:210,,played later; depois de 25/01/1998
+1997-98-0144,1997/98,Fase única,,18,,,OC Khouribga,FAR Rabat,1,1,,,,,,,RSSSF,rsssf:maro98:211,,played later; depois de 25/01/1998
 1997-98-0145,1997/98,Fase única,,19,1998-02-08,,Chabab Mohammédia,Wydad Casablanca,1,2,,,,,,,RSSSF,rsssf:maro98:214,,
 1997-98-0146,1997/98,Fase única,,19,1998-02-08,,FAR Rabat,JS Massira,1,0,,,,,,,RSSSF,rsssf:maro98:215,,
 1997-98-0147,1997/98,Fase única,,19,1998-02-08,,Hassania Agadir,OC Khouribga,2,0,,,,,,,RSSSF,rsssf:maro98:216,,
@@ -4958,15 +4958,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0181,1997/98,Fase única,,23,,,MC Oujda,JS Massira,0,1,,,,,,,RSSSF,rsssf:maro98:258,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
 1997-98-0182,1997/98,Fase única,,23,,,IR Tanger,CODM Meknès,2,1,,,,,,,RSSSF,rsssf:maro98:259,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
 1997-98-0183,1997/98,Fase única,,23,,,AS Salé,MAS Fès,1,1,,,,,,,RSSSF,rsssf:maro98:260,,data entre 13/03/1998 e 15/03/1998 (a página dá só o intervalo)
-1997-98-0184,1997/98,Fase única,,23,,,Raja Casablanca,OC Khouribga,2,1,,,,,,,RSSSF,rsssf:maro98:261,,played later
+1997-98-0184,1997/98,Fase única,,23,,,Raja Casablanca,OC Khouribga,2,1,,,,,,,RSSSF,rsssf:maro98:261,,played later; depois de 13/03/1998
 1997-98-0185,1997/98,Fase única,,24,,,MAS Fès,Kawkab Marrakech,2,0,,,,,,,RSSSF,rsssf:maro98:264,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
-1997-98-0186,1997/98,Fase única,,24,,,Hassania Agadir,RS Settat,1,1,,,,,,,RSSSF,rsssf:maro98:265,,played later
+1997-98-0186,1997/98,Fase única,,24,,,Hassania Agadir,RS Settat,1,1,,,,,,,RSSSF,rsssf:maro98:265,,played later; depois de 20/03/1998
 1997-98-0187,1997/98,Fase única,,24,,,Chabab Mohammédia,DH El Jadida,1,0,,,,,,,RSSSF,rsssf:maro98:266,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
 1997-98-0188,1997/98,Fase única,,24,,,Wydad Casablanca,MC Oujda,0,0,,,,,,,RSSSF,rsssf:maro98:267,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
 1997-98-0189,1997/98,Fase única,,24,,,OC Khouribga,IR Tanger,1,0,,,,,,,RSSSF,rsssf:maro98:268,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
 1997-98-0190,1997/98,Fase única,,24,,,CODM Meknès,AS Salé,2,1,,,,,,,RSSSF,rsssf:maro98:269,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
 1997-98-0191,1997/98,Fase única,,24,,,FAR Rabat,Wydad Fès,2,0,,,,,,,RSSSF,rsssf:maro98:270,,data entre 20/03/1998 e 22/03/1998 (a página dá só o intervalo)
-1997-98-0192,1997/98,Fase única,,24,,,JS Massira,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:271,,played later
+1997-98-0192,1997/98,Fase única,,24,,,JS Massira,Raja Casablanca,0,1,,,,,,,RSSSF,rsssf:maro98:271,,played later; depois de 20/03/1998
 1997-98-0193,1997/98,Fase única,,25,,,Raja Casablanca,Wydad Casablanca,1,1,,,,,,,RSSSF,rsssf:maro98:274,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
 1997-98-0194,1997/98,Fase única,,25,,,RS Settat,MAS Fès,2,0,,,,,,,RSSSF,rsssf:maro98:275,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)
 1997-98-0195,1997/98,Fase única,,25,,,AS Salé,OC Khouribga,1,1,,,,,,,RSSSF,rsssf:maro98:276,,data entre 27/03/1998 e 29/03/1998 (a página dá só o intervalo)

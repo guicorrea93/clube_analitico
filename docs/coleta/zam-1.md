@@ -130,6 +130,7 @@ Gerado por `python coleta/zam-1/importar.py`. Pacote em `data/coleta/zam-1/pacot
 ### 1972
 
 - jogos incompletos (só os resultados que a página traz)
+- corrigido — Mufulira Wanderers x Ndola United (s/d): "[Aug 12?]" faria o Mufulira Wanderers jogar duas vezes no dia: sem data (RC5-234)
 - W.O./pontos para o mandante — Green Buffaloes Kalulushi Modern Stars (1972-07-02): points awarded to Army; Kalulushi dns twice
 - W.O./pontos para o mandante — Kabwe Warriors Mufulira Blackpool (1972-08-26): points awarded to Warriors; Blackpool dns due to bus breaking down on the way
 - W.O./pontos para o mandante — Kabwe Warriors Roan United (1972-11-19): abandoned after 30'; awarded to Warriors

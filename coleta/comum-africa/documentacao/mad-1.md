@@ -446,7 +446,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 1956 e antes, 1957 a 1959, 1964 a 1966, 1976 e 1984 (sem campeonato), as ligas regionais, a Division 2 de 2019, a Ligue des Champions de 2020 em diante (o 2º nível), a Coupe de Madagascar, a Super Coupe e a 2026/27.
 - **Edições sem jogos** (33): 1960, 1961, 1962, 1963, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -477,7 +477,7 @@ Código em `coleta/mad-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Madagascar (data/coleta/mad-1/wikipedia/): a lista de campeões do artigo da liga em |
 
-- Fontes baixadas: `data/coleta/mad-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/mad-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/mad-1/pacote/`; relatório: `docs/coleta/mad-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

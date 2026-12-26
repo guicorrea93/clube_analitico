@@ -383,7 +383,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 1958 (era colonial), 1969, 1970, 1972, 1987 e 2007 (campeão desconhecido), 2013 (cancelada antes de começar), 2014/15 ("not held"), o Championnat National de 2021 a 2024 e as zonas dele, a Coupe de l'Unité Nationale de 2025, a Super Ligue 2025/26, as copas e a 2ª divisão.
 - **Edições sem jogos** (32): 1968, 1971, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1989, 1990, 1991, 1992, 1995, 1996, 1997, 1998, 2004, 2005, 2008, 2011, 2017/18, 2022/23, 2023/24.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -414,7 +414,7 @@ Código em `coleta/cta-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia da liga da República Centro-Africana: a lista de campeões (2ª fonte do campeão) e as tabelas dos artigos de |
 
-- Fontes baixadas: `data/coleta/cta-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/cta-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/cta-1/pacote/`; relatório: `docs/coleta/cta-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

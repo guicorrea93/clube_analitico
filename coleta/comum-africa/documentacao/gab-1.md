@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 ## 1. O que temos
 
 - **Edições:** 47, de 1977/78 a 2026; 7 sem jogos.
-- **Jogos:** 3588 (3516 com placar); **gols:** 8317; **gols com autor:** 79 (1%); **cartões:** 0.
+- **Jogos:** 3588 (3516 com placar); **gols:** 8317; **gols com autor:** 78 (1%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 47 edições; **tabelas publicadas guardadas para conferência:** 488 linhas.
 - **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
@@ -362,7 +362,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** o Championnat de l'Estuaire, 1976/77 ("cancelled"), 2021 e 2023/24 ("not held"), 2026/27 (em andamento), as ligas provinciais da fase final antiga, os play-offs de acesso contra a 2ª divisão, as copas, a supercopa e a 2ª divisão.
 - **Edições sem jogos** (7): 1984/85, 1985/86, 1986/87, 1989/90, 1990/91, 2010/11, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -393,7 +393,7 @@ Código em `coleta/gab-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/gab-1/wikipedia/en_<temporada>.txt), a |
 
-- Fontes baixadas: `data/coleta/gab-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/gab-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/gab-1/pacote/`; relatório: `docs/coleta/gab-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

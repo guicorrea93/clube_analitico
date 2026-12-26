@@ -90,6 +90,7 @@ def preparar(e: Edicao) -> dict:
                 jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
                 x.mandante, x.visitante, x.gm, x.gv = x.visitante, x.mandante, x.gv, x.gm
                 x.gm_of, x.gv_of, x.pen_m, x.pen_v = x.gv_of, x.gm_of, x.pen_v, x.pen_m
+                x.invertido = True   # (o casamento com o ogol procura o jogo do ogol com o mando de antes, RC5-221)
             if c.get("oficial", 0) is None:   # resultado dado que não valeu: fica o placar de campo
                 jg["j"].gm_of = jg["j"].gv_of = None
                 jg["j"].especial = jg["esp"] = ""

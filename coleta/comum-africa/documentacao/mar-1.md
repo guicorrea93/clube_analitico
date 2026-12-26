@@ -529,7 +529,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a "Ligue libre" (1946-1956, liga paralela dos clubes marroquinos, que nenhuma lista de títulos conta), a Coupe du Trône e as outras copas, a 2ª divisão e os jogos de promoção.
 - **Edições sem jogos** (41): 1915/16, 1917/18, 1918/19, 1919/20, 1920/21, 1921/22, 1923/24, 1925/26, 1926/27, 1927/28, 1942/43, 1949/50, 1950/51, 1951/52, 1952/53, 1953/54, 1954/55, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1991/92, 1992/93, 1993/94, 1994/95.
 - **Décadas com menos da metade dos gols com autor:** 1910s, 1920s, 1930s, 1940s, 1950s, 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1910s, 1920s, 1930s, 1940s, 1950s, 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1910s, 1920s, 1930s, 1940s, 1950s, 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -557,11 +557,11 @@ Código em `coleta/mar-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão marroquina, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 1ª divisão marroquina e grava o pacote em data/coleta/mar-1/pacote/ e o relatório em docs/coleta/mar-1.md. |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/mar-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mar-1/wikipedia/en_<temporada>.txt) e a |
 
-- Fontes baixadas: `data/coleta/mar-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/mar-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/mar-1/pacote/`; relatório: `docs/coleta/mar-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

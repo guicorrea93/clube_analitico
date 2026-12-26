@@ -4515,7 +4515,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0029,1997/98,Primeira fase,,4,1997-10-10,,Al-Ittihad de Alexandria,El-Minya,1,1,,,,,,,RSSSF,rsssf:egy98:72 ogol:11797674,,data entre 10/10/1997 e 12/10/1997 (a página dá só o intervalo)
 1997-98-0030,1997/98,Primeira fase,,4,1997-10-12,,Al-Mokawloon Al-Arab,Baladiyat El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy98:73 ogol:11797675,,data entre 10/10/1997 e 12/10/1997 (a página dá só o intervalo)
 1997-98-0031,1997/98,Primeira fase,,4,1997-11-05,,Ismaily,El-Mansoura,3,3,,,,,,,RSSSF,rsssf:egy98:74 ogol:11797676,,
-1997-98-0032,1997/98,Primeira fase,,4,1997-11-22,,Suez,Zamalek,0,1,,,,,,,RSSSF,rsssf:egy98:75 ogol:11797677,,played later
+1997-98-0032,1997/98,Primeira fase,,4,,,Suez,Zamalek,0,1,,,,,,,RSSSF,rsssf:egy98:75,,played later; depois de 10/10/1997
 1997-98-0033,1997/98,Primeira fase,,5,1997-10-17,,El-Qanah,Al-Ahly,1,0,,,,,,,RSSSF,rsssf:egy98:78 ogol:11797678,,data entre 17/10/1997 e 18/10/1997 (a página dá só o intervalo)
 1997-98-0034,1997/98,Primeira fase,,5,1997-10-17,,Al-Ittihad de Alexandria,Ismaily,2,2,,,,,,,RSSSF,rsssf:egy98:79 ogol:11797679,,data entre 17/10/1997 e 18/10/1997 (a página dá só o intervalo)
 1997-98-0035,1997/98,Primeira fase,,5,1997-10-17,,Baladiyat El-Mahalla,El-Shams,0,0,,,,,,,RSSSF,rsssf:egy98:80 ogol:11797680,,data entre 17/10/1997 e 18/10/1997 (a página dá só o intervalo)
@@ -4531,7 +4531,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0045,1997/98,Primeira fase,,6,1997-10-22,,Ghazl El-Suez,El-Qanah,0,0,,,,,,,RSSSF,rsssf:egy98:92 ogol:11797690,,data entre 22/10/1997 e 23/10/1997 (a página dá só o intervalo)
 1997-98-0046,1997/98,Primeira fase,,6,1997-10-23,,Baladiyat El-Mahalla,Al-Ahly,0,0,,,,,,,RSSSF,rsssf:egy98:93 ogol:11797691,,data entre 22/10/1997 e 23/10/1997 (a página dá só o intervalo)
 1997-98-0047,1997/98,Primeira fase,,6,1997-11-14,,Al-Mokawloon Al-Arab,El-Mansoura,1,0,,,,,,,RSSSF,rsssf:egy98:94 ogol:11797692,,
-1997-98-0048,1997/98,Primeira fase,,6,,,Zamalek,Ismaily,0,0,,,,,,,RSSSF,rsssf:egy98:95,,played later
+1997-98-0048,1997/98,Primeira fase,,6,,,Zamalek,Ismaily,0,0,,,,,,,RSSSF,rsssf:egy98:95,,played later; depois de 22/10/1997
 1997-98-0049,1997/98,Primeira fase,,7,1997-11-02,,Zamalek,Ghazl El-Mahalla,0,0,,,,,,,RSSSF,rsssf:egy98:98 ogol:11797700,,data entre 02/11/1997 e 04/11/1997 (a página dá só o intervalo)
 1997-98-0050,1997/98,Primeira fase,,7,1997-11-02,,Al-Ittihad de Alexandria,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy98:99 ogol:11797694,,data entre 02/11/1997 e 04/11/1997 (a página dá só o intervalo)
 1997-98-0051,1997/98,Primeira fase,,7,1997-11-02,,Baladiyat El-Mahalla,Ghazl El-Suez,3,1,,,,,,,RSSSF,rsssf:egy98:100 ogol:11797695,,data entre 02/11/1997 e 04/11/1997 (a página dá só o intervalo)
@@ -4626,7 +4626,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0140,1997/98,Primeira fase,,18,1998-03-20,,Suez,Al-Ittihad de Alexandria,1,0,,,,,,,RSSSF,rsssf:egy98:211 ogol:11797786,,
 1997-98-0141,1997/98,Primeira fase,,18,1998-03-20,,Al-Mokawloon Al-Arab,El-Qanah,1,1,,,,,,,RSSSF,rsssf:egy98:212 ogol:11797782,,
 1997-98-0142,1997/98,Primeira fase,,18,1998-03-20,,Ghazl El-Mahalla,Baladiyat El-Mahalla,1,0,,,,,,,RSSSF,rsssf:egy98:213 ogol:11797784,,
-1997-98-0143,1997/98,Primeira fase,,18,,,Dina Farms,Ismaily,3,0,,,,,,,RSSSF,rsssf:egy98:214,,played later
+1997-98-0143,1997/98,Primeira fase,,18,,,Dina Farms,Ismaily,3,0,,,,,,,RSSSF,rsssf:egy98:214,,played later; depois de 20/03/1998
 1997-98-0144,1997/98,Primeira fase,,18,1998-03-30,,Zamalek,Al-Masry,0,0,,,,,,,RSSSF,rsssf:egy98:215,,
 1997-98-0145,1997/98,Primeira fase,,19,1998-03-27,,Zamalek,Suez,2,0,,,,,,,RSSSF,rsssf:egy98:218 ogol:11797789,,data entre 27/03/1998 e 28/03/1998 (a página dá só o intervalo)
 1997-98-0146,1997/98,Primeira fase,,19,1998-03-27,,El-Mansoura,Ismaily,1,0,,,,,,,RSSSF,rsssf:egy98:219 ogol:11797790,,data entre 27/03/1998 e 28/03/1998 (a página dá só o intervalo)
@@ -5130,8 +5130,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0038,2000/01,Fase única,,6,2000-10-27,,El-Mansoura,Tersana,1,0,,,,,,,RSSSF,rsssf:egy01:121 ogol:11797135,,
 2000-01-0039,2000/01,Fase única,,6,2000-10-31,,Al-Ahly,Goldy,2,1,,,,,,,RSSSF,rsssf:egy01:124 ogol:11797140,,
 2000-01-0040,2000/01,Fase única,,6,2000-11-02,,Zamalek,El-Qanah,1,0,,,,,,,RSSSF,rsssf:egy01:127 ogol:11797141,,
-2000-01-0041,2000/01,Fase única,,6,2000-10-29,,Ismaily,Dina Farms,2,0,,,,,,,RSSSF,rsssf:egy01:130 ogol:11797139,,
-2000-01-0042,2000/01,Fase única,,6,2000-10-30,,Al-Mokawloon Al-Arab,Sohag,3,0,,,,,,,RSSSF,rsssf:egy01:133,,
+2000-01-0041,2000/01,Fase única,,6,2000-10-29,,Ismaily,Dina Farms,2,0,,,,,,,RSSSF,rsssf:egy01:130 ogol:11797139,,data incerta
+2000-01-0042,2000/01,Fase única,,6,2000-10-30,,Al-Mokawloon Al-Arab,Sohag,3,0,,,,,,,RSSSF,rsssf:egy01:133,,data incerta
 2000-01-0043,2000/01,Fase única,,7,2000-11-05,,Al-Masry,Al-Ittihad de Alexandria,2,0,,,,,,,RSSSF,rsssf:egy01:138 ogol:11797144,,
 2000-01-0044,2000/01,Fase única,,7,2000-11-05,,Tersana,El-Koroum,2,0,,,,,,,RSSSF,rsssf:egy01:140 ogol:11797143,,
 2000-01-0045,2000/01,Fase única,,7,2000-11-05,,Goldy,Ghazl El-Mahalla,1,0,,,,,,,RSSSF,rsssf:egy01:142 ogol:11797142,,
@@ -5306,7 +5306,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0032,2001/02,Fase única,,5,2001-10-19,,El-Qanah,El-Mansoura,2,1,,,,,,,RSSSF,rsssf:egy02:116 ogol:11796949,,
 2001-02-0033,2001/02,Fase única,,5,2001-10-20,,Al-Mokawloon Al-Arab,Goldy,4,1,,,,,,,RSSSF,rsssf:egy02:119 ogol:11796950,,
 2001-02-0034,2001/02,Fase única,,5,2001-10-20,,Al-Ittihad de Alexandria,Al-Masry,0,0,,,,,,,RSSSF,rsssf:egy02:121 ogol:11796951,,
-2001-02-0035,2001/02,Fase única,,5,2001-10-28,,Al-Ahly,Baladiyat El-Mahalla,2,0,,,,,,,RSSSF,rsssf:egy02:123,,
+2001-02-0035,2001/02,Fase única,,5,2001-10-28,,Al-Ahly,Baladiyat El-Mahalla,2,0,,,,,,,RSSSF,rsssf:egy02:123,,data incerta
 2001-02-0036,2001/02,Fase única,,6,2001-10-26,,Al-Masry,Al-Ahly,1,1,,,,,,,RSSSF,rsssf:egy02:128 ogol:11796954,,
 2001-02-0037,2001/02,Fase única,,6,2001-10-26,,Ismaily,Sohag,5,0,,,,,,,RSSSF,rsssf:egy02:130 ogol:11796955,,
 2001-02-0038,2001/02,Fase única,,6,2001-10-26,,Tersana,Al-Ittihad de Alexandria,2,1,,,,,,,RSSSF,rsssf:egy02:132 ogol:11796953,,
@@ -5340,7 +5340,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0066,2001/02,Fase única,,10,2001-11-30,,Sohag,Ghazl El-Suez,2,2,,,,,,,RSSSF,rsssf:egy02:199 ogol:11796983,,
 2001-02-0067,2001/02,Fase única,,10,2001-12-02,,Zamalek,El-Qanah,3,1,,,,,,,RSSSF,rsssf:egy02:202 ogol:11796984,,
 2001-02-0068,2001/02,Fase única,,10,2001-12-02,,Goldy,Baladiyat El-Mahalla,1,1,,,,,,,RSSSF,rsssf:egy02:204 ogol:11796985,,
-2001-02-0069,2001/02,Fase única,,10,2001-12-10,,El-Mansoura,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy02:207 ogol:11796986,,
+2001-02-0069,2001/02,Fase única,,10,2001-12-10,,El-Mansoura,Al-Mokawloon Al-Arab,1,1,,,,,,,RSSSF,rsssf:egy02:207 ogol:11796986,,data incerta
 2001-02-0070,2001/02,Fase única,,10,2002-02-16,,Ismaily,Al-Ahly,1,1,,,,,,,RSSSF,rsssf:egy02:210 ogol:11796987,,
 2001-02-0071,2001/02,Fase única,,11,2001-12-06,,Tersana,El-Mansoura,3,1,,,,,,,RSSSF,rsssf:egy02:215 ogol:11796988,,
 2001-02-0072,2001/02,Fase única,,11,2001-12-06,,Ghazl El-Suez,Al-Mokawloon Al-Arab,1,0,,,,,,,RSSSF,rsssf:egy02:217 ogol:11796989,,

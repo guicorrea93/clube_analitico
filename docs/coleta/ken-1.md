@@ -224,7 +224,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 ### 1993
 
 - jogos incompletos (só os resultados que a página traz)
-- W.O./pontos para o mandante — Bandari de Mombasa Eldoret FC (1993-04-03): bt
+- W.O./pontos para o mandante — Bandari de Mombasa Eldoret FC (1993-04-03): bt; data incerta
 
 ### 1994
 
@@ -529,7 +529,7 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 
 - corrigido — Coast Stars x Red Berets (2007-04-15): linha repetida: o Coast Stars 2-3 Red Berets de 15/04/2007 já está na linha 400; a tabela conta um jogo só (pesquisa de 25/12, A3)
 - corrigido — Sony Sugar x Coast Stars (2007-05-19): fica o 2-0 de campo do Sony: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
-- corrigido — Coast Stars x Nairobi City Stars (2006-10-07): fica o 1-1 de campo: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
+- corrigido — Coast Stars x Nairobi City Stars (2007-10-07): fica o 1-1 de campo: o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 ("KCB therefore remain at the top level"): vale o placar de campo, como na tabela da página (pesquisa de 25/12, A3)
 - jogos do Kangemi United anulados: desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - jogos do Mumias Sugar anulados: dissolvido em junho de 2007, com todos os resultados anulados ("disbanded; all results annulled")
 - jogos do AFC Leopards anulados: os jogos da liga paralela (KFF PL) não entram na liga unificada ("all matches from previous leagues are included in the standings, apart from those involving AFC Leopards and Shabana")
@@ -588,13 +588,13 @@ Gerado por `python coleta/ken-1/importar.py`. Pacote em `data/coleta/ken-1/pacot
 - anulado — Sony Sugar 1-0 Kangemi United (2007-08-18): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Chemelil Sugar 3-0 Kangemi United (2007-08-19): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
 - anulado — Kangemi United 1-2 Thika United (2007-08-25): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- anulado — Mathare United Kangemi United (2006-09-02): awarded 2-0; abandoned at 1-1, Kangemi walked off; annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- decidido fora de campo — Ulinzi Stars Coast Stars (2006-09-15): awarded 2-0; Coast Stars dns
-- anulado — Karuturi Sports 2-0 Kangemi United (2006-09-16): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- anulado — Kangemi United 1-2 Tusker FC (2006-09-30): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- anulado — Kangemi United KCB (2006-10-14): Kangemi dns; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
-- decidido fora de campo — Ulinzi Stars Mahakama (2006-11-03): awarded 0-2, stadium unavailable
-- decidido fora de campo — Thika United Coast Stars (2006-11-04): awarded 0-2, stadium unavailable
+- anulado — Mathare United Kangemi United (2007-09-02): awarded 2-0; abandoned at 1-1, Kangemi walked off; annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
+- decidido fora de campo — Ulinzi Stars Coast Stars (2007-09-15): awarded 2-0; Coast Stars dns
+- anulado — Karuturi Sports 2-0 Kangemi United (2007-09-16): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
+- anulado — Kangemi United 1-2 Tusker FC (2007-09-30): annulled; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
+- anulado — Kangemi United KCB (2007-10-14): Kangemi dns; desclassificado, com todos os resultados anulados ("disqualied; all results annulled")
+- decidido fora de campo — Ulinzi Stars Mahakama (2007-11-03): awarded 0-2, stadium unavailable
+- decidido fora de campo — Thika United Coast Stars (2007-11-04): awarded 0-2, stadium unavailable
 
 ### 2008
 

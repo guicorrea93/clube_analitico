@@ -112,13 +112,17 @@ def secao(ls: tuple[str, ...]) -> tuple[int, int | None]:
 ANO_UNICO: dict[str, int] = {}
 # (mês, dia) do começo da temporada, quando a 1ª rodada não diz
 INICIO_TEMPORADA: dict[str, tuple[int, int]] = {}
+# temporada rotulada com um ano só que começa no ano de antes ("Round 1 (2000)" na página de 2001): (ano de início, ano de fim)
+JANELA: dict[str, tuple[int, int]] = {"2001": (2000, 2001)}
 
 
 def _acerta_anos(jogos: list, e: Edicao) -> None:
     """Ano de cada data pela janela da temporada (rsssf_africa.acerta_anos: do começo da temporada até dezembro, o ano
     de início; antes, o de fim), com os jogos da edição inteira. ANO_UNICO: temporada de duas metades jogada inteira num
     ano só; INICIO_TEMPORADA: (mês, dia) do começo, quando a 1ª rodada não diz (retomada depois de parada longa)."""
-    if e.temporada in ANO_UNICO:
+    if e.temporada in JANELA:
+        rsssf_africa.acerta_anos(jogos, *JANELA[e.temporada])
+    elif e.temporada in ANO_UNICO:
         rsssf_africa.acerta_anos(jogos, ANO_UNICO[e.temporada], ANO_UNICO[e.temporada])
     else:
         rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada))

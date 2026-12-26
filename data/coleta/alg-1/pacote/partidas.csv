@@ -3265,7 +3265,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0088,1978/79,Fase única,,13,1978-12-15,,DNC Alger,USM El Harrach,0,4,,,,,,,RSSSF,rsssf:alg79:156,,
 1978-79-0089,1978/79,Fase única,,13,1978-12-15,,RC Kouba,ASM Oran,0,0,,,,,,,RSSSF,rsssf:alg79:157,,
 1978-79-0090,1978/79,Fase única,,13,1978-12-15,,MC Oran,CA Batna,0,1,,,,,,,RSSSF,rsssf:alg79:158,,
-1978-79-0091,1978/79,Fase única,,13,,,ES Sétif,NA Hussein Dey,1,2,,,,,,,RSSSF,rsssf:alg79:159,,Later
+1978-79-0091,1978/79,Fase única,,13,,,ES Sétif,NA Hussein Dey,1,2,,,,,,,RSSSF,rsssf:alg79:159,,Later; depois de 15/12/1978
 1978-79-0092,1978/79,Fase única,,14,1978-12-22,,MC Oran,JS Kabylie,1,0,,,,,,,RSSSF,rsssf:alg79:162,,
 1978-79-0093,1978/79,Fase única,,14,1978-12-22,,MC Alger,ASO Chlef,2,1,,,,,,,RSSSF,rsssf:alg79:163,,
 1978-79-0094,1978/79,Fase única,,14,1978-12-22,,USM Alger,CS Constantine,0,0,,,,,,,RSSSF,rsssf:alg79:164,,
@@ -3284,7 +3284,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0107,1978/79,Fase única,,16,1979-01-19,,DNC Alger,ASO Chlef,1,1,,,,,,,RSSSF,rsssf:alg79:181,,
 1978-79-0108,1978/79,Fase única,,16,1979-01-19,,ES Sétif,CS Constantine,1,1,,,,,,,RSSSF,rsssf:alg79:182,,
 1978-79-0109,1978/79,Fase única,,16,1979-01-19,,RC Kouba,CR Belouizdad,2,1,,,,,,,RSSSF,rsssf:alg79:183,,
-1978-79-0110,1978/79,Fase única,,16,1979-01-19,,CA Batna,USM El Harrach,0,3,,,awd,,,,RSSSF,rsssf:alg79:184,,"decidido fora de campo; Apr 20; awarded 0-3, originally 1-0"
+1978-79-0110,1978/79,Fase única,,16,1979-04-20,,CA Batna,USM El Harrach,0,3,,,awd,,,,RSSSF,rsssf:alg79:184,,"decidido fora de campo; awarded 0-3, originally 1-0"
 1978-79-0111,1978/79,Fase única,,16,1979-01-19,,ASM Oran,NA Hussein Dey,1,1,,,,,,,RSSSF,rsssf:alg79:185,,
 1978-79-0112,1978/79,Fase única,,16,1979-01-19,,MC Alger,MC Oran,1,0,,,,,,,RSSSF,rsssf:alg79:186,,
 1978-79-0113,1978/79,Fase única,,17,1979-01-26,,JS Kabylie,DNC Alger,4,1,,,,,,,RSSSF,rsssf:alg79:189,,
@@ -3320,8 +3320,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1978-79-0143,1978/79,Fase única,,21,1979-03-23,,MC Oran,CR Belouizdad,0,1,,,,,,,RSSSF,rsssf:alg79:227,,
 1978-79-0144,1978/79,Fase única,,21,1979-03-23,,JS Kabylie,ASM Oran,2,1,,,,,,,RSSSF,rsssf:alg79:228,,
 1978-79-0145,1978/79,Fase única,,21,1979-03-23,,CS Constantine,USM El Harrach,1,1,,,,,,,RSSSF,rsssf:alg79:229,,
-1978-79-0146,1978/79,Fase única,,21,,,ASO Chlef,NA Hussein Dey,2,1,,,,,,,RSSSF,rsssf:alg79:230,,Later
-1978-79-0147,1978/79,Fase única,,21,,,DNC Alger,ES Sétif,0,0,,,,,,,RSSSF,rsssf:alg79:231,,Later
+1978-79-0146,1978/79,Fase única,,21,,,ASO Chlef,NA Hussein Dey,2,1,,,,,,,RSSSF,rsssf:alg79:230,,Later; depois de 23/03/1979
+1978-79-0147,1978/79,Fase única,,21,,,DNC Alger,ES Sétif,0,0,,,,,,,RSSSF,rsssf:alg79:231,,Later; depois de 23/03/1979
 1978-79-0148,1978/79,Fase única,,22,1979-03-30,,ES Sétif,MC Oran,1,1,,,,,,,RSSSF,rsssf:alg79:234,,
 1978-79-0149,1978/79,Fase única,,22,1979-03-30,,NA Hussein Dey,JS Kabylie,1,2,,,,,,,RSSSF,rsssf:alg79:235,,
 1978-79-0150,1978/79,Fase única,,22,1979-03-30,,RC Kouba,DNC Alger,1,2,,,,,,,RSSSF,rsssf:alg79:236,,
@@ -4124,7 +4124,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-83-0069,1982/83,Fase única,,9,1982-11-26,,USM Bel-Abbès,WKF Collo,0,0,,,,,,,RSSSF,rsssf:alg83:131,,
 1982-83-0070,1982/83,Fase única,,9,1982-11-26,,GC Mascara,USM El Harrach,0,2,,,,,,,RSSSF,rsssf:alg83:132,,
 1982-83-0071,1982/83,Fase única,,9,1982-11-26,,WA Boufarik,JS Kabylie,0,0,,,,,,,RSSSF,rsssf:alg83:133,,
-1982-83-0072,1982/83,Fase única,,9,,,NA Hussein Dey,MC Alger,1,0,,,,,,,RSSSF,rsssf:alg83:134,,Later
+1982-83-0072,1982/83,Fase única,,9,,,NA Hussein Dey,MC Alger,1,0,,,,,,,RSSSF,rsssf:alg83:134,,Later; depois de 26/11/1982
 1982-83-0073,1982/83,Fase única,,10,1982-12-03,,USM Aïn Beïda,USM Alger,2,1,,,,,,,RSSSF,rsssf:alg83:137,,
 1982-83-0074,1982/83,Fase única,,10,1982-12-03,,MC Alger,USM Bel-Abbès,1,2,,,,,,,RSSSF,rsssf:alg83:138,,
 1982-83-0075,1982/83,Fase única,,10,1982-12-03,,ES Guelma,ES Sétif,1,1,,,,,,,RSSSF,rsssf:alg83:139,,
@@ -4219,15 +4219,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-83-0164,1982/83,Fase única,,21,1983-03-25,,MC Oran,WKF Collo,3,0,,,,,,,RSSSF,rsssf:alg83:251,,
 1982-83-0165,1982/83,Fase única,,21,1983-03-25,,USM Aïn Beïda,USM El Harrach,1,0,,,,,,,RSSSF,rsssf:alg83:252,,
 1982-83-0166,1982/83,Fase única,,21,1983-03-25,,WA Boufarik,ES Guelma,2,2,,,,,,,RSSSF,rsssf:alg83:253,,
-1982-83-0167,1982/83,Fase única,,21,,,JS Kabylie,CR Belouizdad,0,0,,,,,,,RSSSF,rsssf:alg83:254,,Later
+1982-83-0167,1982/83,Fase única,,21,,,JS Kabylie,CR Belouizdad,0,0,,,,,,,RSSSF,rsssf:alg83:254,,Later; depois de 25/03/1983
 1982-83-0168,1982/83,Fase única,,22,1983-04-08,,MC Alger,MC Oran,1,1,,,,,,,RSSSF,rsssf:alg83:257,,
 1982-83-0169,1982/83,Fase única,,22,1983-04-08,,CR Belouizdad,WA Boufarik,1,1,,,,,,,RSSSF,rsssf:alg83:258,,
 1982-83-0170,1982/83,Fase única,,22,1983-04-08,,USM El Harrach,USM Bel-Abbès,0,2,,,,,,,RSSSF,rsssf:alg83:259,,
 1982-83-0171,1982/83,Fase única,,22,1983-04-08,,ASM Oran,USM Alger,1,0,,,,,,,RSSSF,rsssf:alg83:260,,
 1982-83-0172,1982/83,Fase única,,22,1983-04-08,,WKF Collo,ES Sétif,1,0,,,,,,,RSSSF,rsssf:alg83:261,,
 1982-83-0173,1982/83,Fase única,,22,1983-04-08,,ES Guelma,RC Kouba,1,0,,,,,,,RSSSF,rsssf:alg83:262,,
-1982-83-0174,1982/83,Fase única,,22,,,USM Aïn Beïda,JS Kabylie,2,1,,,,,,,RSSSF,rsssf:alg83:263,,Later
-1982-83-0175,1982/83,Fase única,,22,,,GC Mascara,NA Hussein Dey,2,0,,,,,,,RSSSF,rsssf:alg83:264,,Later
+1982-83-0174,1982/83,Fase única,,22,,,USM Aïn Beïda,JS Kabylie,2,1,,,,,,,RSSSF,rsssf:alg83:263,,Later; depois de 08/04/1983
+1982-83-0175,1982/83,Fase única,,22,,,GC Mascara,NA Hussein Dey,2,0,,,,,,,RSSSF,rsssf:alg83:264,,Later; depois de 08/04/1983
 1982-83-0176,1982/83,Fase única,,23,1983-04-15,,JS Kabylie,USM El Harrach,3,0,,,,,,,RSSSF,rsssf:alg83:267,,
 1982-83-0177,1982/83,Fase única,,23,1983-04-15,,ES Sétif,MC Alger,5,1,,,,,,,RSSSF,rsssf:alg83:268,,
 1982-83-0178,1982/83,Fase única,,23,1983-04-15,,RC Kouba,CR Belouizdad,0,0,,,,,,,RSSSF,rsssf:alg83:269,,
@@ -4499,7 +4499,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-84-0205,1983/84,Fase única,,26,1984-04-20,,WKF Collo,ASO Chlef,1,0,,,,,,,RSSSF,rsssf:alg84:302,,
 1983-84-0206,1983/84,Fase única,,26,1984-04-20,,GC Mascara,MC Oran,1,1,,,,,,,RSSSF,rsssf:alg84:303,,
 1983-84-0207,1983/84,Fase única,,26,1984-04-20,,CR Belouizdad,MC Alger,1,1,,,,,,,RSSSF,rsssf:alg84:304,,
-1983-84-0208,1983/84,Fase única,,26,,,ES Guelma,JS Kabylie,0,1,,,,,,,RSSSF,rsssf:alg84:305,,Later
+1983-84-0208,1983/84,Fase única,,26,,,ES Guelma,JS Kabylie,0,1,,,,,,,RSSSF,rsssf:alg84:305,,Later; depois de 20/04/1984
 1983-84-0209,1983/84,Fase única,,27,1984-04-24,,CR Belouizdad,USM El Harrach,0,2,,,,,,,RSSSF,rsssf:alg84:308,,
 1983-84-0210,1983/84,Fase única,,27,1984-04-24,,MC Alger,ES Guelma,4,0,,,,,,,RSSSF,rsssf:alg84:309,,
 1983-84-0211,1983/84,Fase única,,27,1984-04-24,,WA Boufarik,JS Bordj Ménaïel,1,1,,,,,,,RSSSF,rsssf:alg84:310,,
@@ -6542,7 +6542,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1990-91-0085,1990/91,Fase única,,11,1990-11-15,,USM Bel-Abbès,JS Kabylie,1,0,,,,,,,RSSSF,rsssf:alg91:163 ogol:10710239,,
 1990-91-0086,1990/91,Fase única,,11,1990-11-15,,WA Tlemcen,AS Aïn M'lila,3,0,,,,,,,RSSSF,rsssf:alg91:164 ogol:10710240,,
 1990-91-0087,1990/91,Fase única,,11,1990-11-15,,RC Kouba,MC Alger,1,0,,,,,,,RSSSF,rsssf:alg91:165 ogol:10710241,,
-1990-91-0088,1990/91,Fase única,,11,1990-11-15,,USM Annaba,MO Constantine,0,0,,,,,,,RSSSF,rsssf:alg91:166 ogol:10710242,,played Later
+1990-91-0088,1990/91,Fase única,,11,,,USM Annaba,MO Constantine,0,0,,,,,,,RSSSF,rsssf:alg91:166 ogol:10710242,,played Later; depois de 15/11/1990
 1990-91-0089,1990/91,Fase única,,12,1990-11-20,,JS Kabylie,CS Constantine,4,1,,,,,,,RSSSF,rsssf:alg91:170 ogol:10710243,,
 1990-91-0090,1990/91,Fase única,,12,1990-11-23,,MC Alger,ASM Oran,4,0,,,,,,,RSSSF,rsssf:alg91:172 ogol:10710244,,
 1990-91-0091,1990/91,Fase única,,12,1990-11-23,,MC Oran,ES Sétif,4,1,,,,,,,RSSSF,rsssf:alg91:173 ogol:10710245,,
@@ -8099,7 +8099,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0203,1996/97,Fase única,,26,1997-04-24,,WA Mostaganem,JS Kabylie,6,0,,,,,,,RSSSF,rsssf:alg97:303 ogol:10689040,,
 1996-97-0204,1996/97,Fase única,,26,1997-04-24,,USM El Harrach,NA Hussein Dey,1,1,,,,,,,RSSSF,rsssf:alg97:304 ogol:10689041,,
 1996-97-0205,1996/97,Fase única,,26,1997-04-24,,MO Constantine,US Chaouia,1,1,,,,,,,RSSSF,rsssf:alg97:305 ogol:10689042,,
-1996-97-0206,1996/97,Fase única,,26,1997-04-24,,CA Batna,USM Alger,1,0,,,,,,,RSSSF,rsssf:alg97:306 ogol:10689043,,played later
+1996-97-0206,1996/97,Fase única,,26,,,CA Batna,USM Alger,1,0,,,,,,,RSSSF,rsssf:alg97:306 ogol:10689043,,played later; depois de 24/04/1997
 1996-97-0207,1996/97,Fase única,,26,1997-04-24,,AS Aïn M'lila,USM Aïn Beïda,2,1,,,,,,,RSSSF,rsssf:alg97:307 ogol:10689044,,
 1996-97-0208,1996/97,Fase única,,26,1997-05-12,,MC Alger,MC Oran,0,1,,,,,,,RSSSF,rsssf:alg97:309 ogol:10689045,,
 1996-97-0209,1996/97,Fase única,,27,1997-05-22,,CS Constantine,CA Batna,2,0,,,,,,,RSSSF,rsssf:alg97:312 ogol:10689046,,
@@ -8191,7 +8191,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0055,1997/98,Primeira fase,B,7,1998-03-30,,AS Aïn M'lila,USM Alger,1,1,,,,,,,RSSSF,rsssf:alg98:174 ogol:10688518,"Soualmia 43, Ghoul 45pen",
 1997-98-0056,1997/98,Primeira fase,B,7,1998-03-30,,WA Boufarik,MC Alger,0,1,,,,,,,RSSSF,rsssf:alg98:176 ogol:10688519,,
 1997-98-0057,1997/98,Primeira fase,A,8,1998-04-16,,CR Belouizdad,CA Batna,0,0,,,,,,,RSSSF,rsssf:alg98:181 ogol:10688520,,
-1997-98-0058,1997/98,Primeira fase,A,8,1998-04-16,,MO Constantine,CS Constantine,0,3,,,awd,,,,RSSSF,rsssf:alg98:182 ogol:10688521,,"decidido fora de campo; Apr 17; awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0"
+1997-98-0058,1997/98,Primeira fase,A,8,1998-04-17,,MO Constantine,CS Constantine,0,3,,,awd,,,,RSSSF,rsssf:alg98:182 ogol:10688521,,"decidido fora de campo; awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0"
 1997-98-0059,1997/98,Primeira fase,A,8,1998-04-16,,MC Oran,US Chaouia,5,2,,,,,,,RSSSF,rsssf:alg98:183 ogol:10688522,,
 1997-98-0060,1997/98,Primeira fase,A,8,1998-04-16,,USM El Harrach,WA Tlemcen,3,1,,,,,,,RSSSF,rsssf:alg98:185 ogol:10688523,,
 1997-98-0061,1997/98,Primeira fase,B,8,1998-04-16,,ES Mostaganem,USM Blida,4,1,,,,,,,RSSSF,rsssf:alg98:188 ogol:10688524,,
@@ -8246,7 +8246,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0110,1997/98,Primeira fase,B,14,1998-06-12,,USM Blida,JS Kabylie,,,,,abd,,,,RSSSF,rsssf:alg98:295 ogol:10688576,,decidido fora de campo; abandonado ou suspenso; não vale na tabela; awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'; data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
 1997-98-0111,1997/98,Primeira fase,B,14,1998-06-12,,ES Sétif,ES Mostaganem,1,0,,,,,,,RSSSF,rsssf:alg98:296 ogol:10688573,,data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
 1997-98-0112,1997/98,Primeira fase,B,14,1998-06-12,,USM Alger,AS Aïn M'lila,1,0,,,,,,,RSSSF,rsssf:alg98:298 ogol:10688574,,data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
-1997-98-0113,1997/98,Desempate do rebaixamento,,14,,,WA Boufarik,USM Blida,0,2,,,,,,,RSSSF,rsssf:alg98:335 ogol:10688579,,data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
+1997-98-0113,1997/98,Desempate do rebaixamento,,14,1998-06-18,,WA Boufarik,USM Blida,0,2,,,,,,,RSSSF,rsssf:alg98:335 ogol:10688579,,
 1997-98-0114,1997/98,Desempate do rebaixamento,,14,1998-06-22,,MO Constantine,USM Blida,2,0,,,,,,,RSSSF,rsssf:alg98:358 ogol:10688578,,
 1997-98-0115,1997/98,Jogos de classificação,,14,1998-06-22,,CS Constantine,JS Kabylie,,,,,n/p,,,,RSSSF,rsssf:alg98:354,,
 1997-98-0116,1997/98,Final,,14,1998-06-29,,USM El Harrach,USM Alger,3,2,,,,,,,RSSSF,rsssf:alg98:339 ogol:10688577,,
@@ -8277,7 +8277,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0025,1998/99,Primeira fase,B,2,1998-09-17,,RC Kouba,GC Mascara,1,0,,,,,,,RSSSF,rsssf:alg99:125 ogol:10687597,,
 1998-99-0026,1998/99,Primeira fase,B,2,1998-09-17,,SA Mohammadia,CR Belouizdad,0,1,,,,,,,RSSSF,rsssf:alg99:127 ogol:10687598,,
 1998-99-0027,1998/99,Primeira fase,B,2,1998-09-17,,USM Blida,WA Boufarik,3,1,,,,,,,RSSSF,rsssf:alg99:129 ogol:10687599,,
-1998-99-0028,1998/99,Primeira fase,B,2,1998-09-17,,ASM Oran,USM Alger,1,0,,,,,,,RSSSF,rsssf:alg99:131 ogol:10687600,,played later
+1998-99-0028,1998/99,Primeira fase,B,2,,,ASM Oran,USM Alger,1,0,,,,,,,RSSSF,rsssf:alg99:131 ogol:10687600,,played later; depois de 17/09/1998
 1998-99-0029,1998/99,Primeira fase,A,3,1998-09-24,,JSM Béjaïa,NA Hussein Dey,1,0,,,,,,,RSSSF,rsssf:alg99:136 ogol:10687601,,
 1998-99-0030,1998/99,Primeira fase,A,3,1998-09-24,,AS Aïn M'lila,CA Bordj Bou Arréridj,1,0,,,,,,,RSSSF,rsssf:alg99:138 ogol:10687602,,
 1998-99-0031,1998/99,Primeira fase,A,3,1998-09-24,,US Chaouia,USM Annaba,1,1,,,,,,,RSSSF,rsssf:alg99:140 ogol:10687603,,
@@ -8476,10 +8476,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0224,1998/99,Primeira fase,B,16,1999-01-28,,IRB Hadjout,WA Tlemcen,0,1,,,,,,,RSSSF,rsssf:alg99:550 ogol:10687796,,
 1998-99-0225,1998/99,Primeira fase,A,17,1999-02-01,,USM El Harrach,CA Bordj Bou Arréridj,3,1,,,,,,,RSSSF,rsssf:alg99:555 ogol:10687797,,
 1998-99-0226,1998/99,Primeira fase,A,17,1999-02-01,,AS Aïn M'lila,JSM Béjaïa,1,0,,,,,,,RSSSF,rsssf:alg99:556 ogol:10687798,,
-1998-99-0227,1998/99,Primeira fase,A,17,1999-02-01,,JS Kabylie,ES Sour El Ghozlane,6,0,,,,,,,RSSSF,rsssf:alg99:557 ogol:10687799,,"Feb 15, first postponed due to bad weather"
+1998-99-0227,1998/99,Primeira fase,A,17,1999-02-15,,JS Kabylie,ES Sour El Ghozlane,6,0,,,,,,,RSSSF,rsssf:alg99:557,,first postponed due to bad weather
 1998-99-0228,1998/99,Primeira fase,A,17,1999-02-01,,CA Batna,ES Sétif,3,0,,,awd,,,,RSSSF,rsssf:alg99:559 ogol:10687800,,"decidido fora de campo; postponed Feb 1 due to bad weather, apparently later awarded 3-0"
 1998-99-0229,1998/99,Primeira fase,A,17,1999-02-01,,JSM Tébessa,MO Constantine,2,3,,,,,,,RSSSF,rsssf:alg99:560 ogol:10687801,,
-1998-99-0230,1998/99,Primeira fase,A,17,1999-02-01,,CS Constantine,USM Annaba,3,0,,,,,,,RSSSF,rsssf:alg99:561 ogol:10687802,,"Feb 15, first postponed due to bad weather"
+1998-99-0230,1998/99,Primeira fase,A,17,1999-02-15,,CS Constantine,USM Annaba,3,0,,,,,,,RSSSF,rsssf:alg99:561,,first postponed due to bad weather
 1998-99-0231,1998/99,Primeira fase,A,17,1999-02-01,,US Chaouia,NA Hussein Dey,2,0,,,,,,,RSSSF,rsssf:alg99:563 ogol:10687803,,
 1998-99-0232,1998/99,Primeira fase,B,17,1999-01-31,,MC Oran,RC Kouba,1,0,,,,,,,RSSSF,rsssf:alg99:566 ogol:10687804,"Boukassassa 24, 30",
 1998-99-0233,1998/99,Primeira fase,B,17,1999-02-01,,WA Boufarik,MC Alger,0,2,,,,,,,RSSSF,rsssf:alg99:568 ogol:10687805,,
@@ -8488,7 +8488,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0236,1998/99,Primeira fase,B,17,1999-02-01,,USM Alger,SA Mohammadia,2,0,,,,,,,RSSSF,rsssf:alg99:573 ogol:10687808,,
 1998-99-0237,1998/99,Primeira fase,B,17,1999-02-01,,CR Belouizdad,ES Mostaganem,4,0,,,,,,,RSSSF,rsssf:alg99:575 ogol:10687809,,
 1998-99-0238,1998/99,Primeira fase,B,17,1999-02-01,,GC Mascara,IRB Hadjout,5,1,,,,,,,RSSSF,rsssf:alg99:577 ogol:10687810,,
-1998-99-0239,1998/99,Primeira fase,A,18,1999-02-04,,MO Constantine,CA Batna,0,0,,,,,,,RSSSF,rsssf:alg99:582 ogol:10687811,,"Feb 16, first postponed due to bad weather"
+1998-99-0239,1998/99,Primeira fase,A,18,1999-02-16,,MO Constantine,CA Batna,0,0,,,,,,,RSSSF,rsssf:alg99:582,,first postponed due to bad weather
 1998-99-0240,1998/99,Primeira fase,A,18,1999-02-04,,ES Sétif,JS Kabylie,2,1,,,,,,,RSSSF,rsssf:alg99:583 ogol:10687812,,
 1998-99-0241,1998/99,Primeira fase,A,18,1999-02-04,,NA Hussein Dey,AS Aïn M'lila,2,0,,,,,,,RSSSF,rsssf:alg99:585 ogol:10687813,,
 1998-99-0242,1998/99,Primeira fase,A,18,1999-02-04,,CA Bordj Bou Arréridj,US Chaouia,2,0,,,,,,,RSSSF,rsssf:alg99:587 ogol:10687814,,
@@ -8499,7 +8499,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0247,1998/99,Primeira fase,B,18,1999-02-04,,SA Mohammadia,ASM Oran,1,0,,,,,,,RSSSF,rsssf:alg99:598 ogol:10687819,,
 1998-99-0248,1998/99,Primeira fase,B,18,1999-02-04,,MC Alger,GC Mascara,2,0,,,,,,,RSSSF,rsssf:alg99:600 ogol:10687820,,
 1998-99-0249,1998/99,Primeira fase,B,18,1999-02-04,,WA Tlemcen,CR Belouizdad,3,1,,,,,,,RSSSF,rsssf:alg99:602 ogol:10687821,,
-1998-99-0250,1998/99,Primeira fase,B,18,1999-02-04,,USM Blida,MC Oran,1,0,,,,,,,RSSSF,rsssf:alg99:604 ogol:10687822,,"Feb 15, first postponed due to bad weather"
+1998-99-0250,1998/99,Primeira fase,B,18,1999-02-15,,USM Blida,MC Oran,1,0,,,,,,,RSSSF,rsssf:alg99:604,,first postponed due to bad weather
 1998-99-0251,1998/99,Primeira fase,B,18,1999-02-04,,ES Mostaganem,WA Boufarik,1,0,,,,,,,RSSSF,rsssf:alg99:606 ogol:10687823,,
 1998-99-0252,1998/99,Primeira fase,B,18,1999-02-05,,IRB Hadjout,JSM Tiaret,3,0,,,,,,,RSSSF,rsssf:alg99:609 ogol:10687824,,in Blida
 1998-99-0253,1998/99,Primeira fase,A,19,1999-02-11,,US Chaouia,JSM Béjaïa,1,1,,,,,,,RSSSF,rsssf:alg99:615 ogol:10687825,,
@@ -8724,7 +8724,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0107,1999/00,Fase única,,18,2000-05-18,,JS Kabylie,USM Annaba,1,1,,,,,,,RSSSF,rsssf:alg00:247 ogol:10686429,,
 1999-00-0108,1999/00,Fase única,,18,2000-05-18,,CR Belouizdad,MO Constantine,2,1,,,,,,,RSSSF,rsssf:alg00:248 ogol:10686430,,
 1999-00-0109,1999/00,Fase única,,19,2000-05-29,,CR Belouizdad,JSM Béjaïa,2,1,,,,,,,RSSSF,rsssf:alg00:251 ogol:10686431,,
-1999-00-0110,1999/00,Fase única,,19,2000-05-29,,MO Constantine,JS Kabylie,5,1,,,,,,,RSSSF,rsssf:alg00:252 ogol:10686432,,played later
+1999-00-0110,1999/00,Fase única,,19,,,MO Constantine,JS Kabylie,5,1,,,,,,,RSSSF,rsssf:alg00:252 ogol:10686432,,played later; depois de 29/05/2000
 1999-00-0111,1999/00,Fase única,,19,2000-05-29,,USM Annaba,MC Alger,1,1,,,,,,,RSSSF,rsssf:alg00:253 ogol:10686433,,
 1999-00-0112,1999/00,Fase única,,19,2000-05-29,,CA Batna,ES Sétif,4,1,,,,,,,RSSSF,rsssf:alg00:254 ogol:10686434,,
 1999-00-0113,1999/00,Fase única,,19,2000-05-29,,USM Blida,WA Tlemcen,1,1,,,,,,,RSSSF,rsssf:alg00:255 ogol:10686435,,
@@ -8735,11 +8735,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0118,1999/00,Fase única,,20,2000-06-01,,ES Sétif,USM Annaba,4,1,,,,,,,RSSSF,rsssf:alg00:262 ogol:10686440,,
 1999-00-0119,1999/00,Fase única,,20,2000-06-01,,MC Alger,MO Constantine,0,0,,,,,,,RSSSF,rsssf:alg00:263 ogol:10686441,,
 1999-00-0120,1999/00,Fase única,,20,2000-06-01,,JS Kabylie,CR Belouizdad,1,1,,,,,,,RSSSF,rsssf:alg00:264 ogol:10686442,,
-1999-00-0121,1999/00,Fase única,,21,2000-06-12,,JS Kabylie,JSM Béjaïa,1,0,,,,,,,RSSSF,rsssf:alg00:267 ogol:10686443,,played later
+1999-00-0121,1999/00,Fase única,,21,,,JS Kabylie,JSM Béjaïa,1,0,,,,,,,RSSSF,rsssf:alg00:267 ogol:10686443,,played later; depois de 12/06/2000
 1999-00-0122,1999/00,Fase única,,21,2000-06-12,,CR Belouizdad,MC Alger,2,1,,,,,,,RSSSF,rsssf:alg00:268 ogol:10686444,,
 1999-00-0123,1999/00,Fase única,,21,2000-06-12,,MO Constantine,ES Sétif,3,0,,,,,,,RSSSF,rsssf:alg00:269 ogol:10686445,,
 1999-00-0124,1999/00,Fase única,,21,2000-06-12,,USM Annaba,WA Tlemcen,1,1,,,,,,,RSSSF,rsssf:alg00:270 ogol:10686446,,
-1999-00-0125,1999/00,Fase única,,21,2000-06-12,,CA Batna,MC Oran,3,1,,,,,,,RSSSF,rsssf:alg00:271 ogol:10686447,,played later
+1999-00-0125,1999/00,Fase única,,21,,,CA Batna,MC Oran,3,1,,,,,,,RSSSF,rsssf:alg00:271 ogol:10686447,,played later; depois de 12/06/2000
 1999-00-0126,1999/00,Fase única,,21,2000-06-12,,USM Blida,USM Alger,2,1,,,,,,,RSSSF,rsssf:alg00:272 ogol:10686448,,
 1999-00-0127,1999/00,Fase única,,22,2000-06-12,,ES Sétif,CR Belouizdad,1,1,,,,,,,RSSSF,rsssf:alg00:275 ogol:10686449,,
 1999-00-0128,1999/00,Fase única,,22,2000-06-12,,MC Alger,JS Kabylie,1,1,,,,,,,RSSSF,rsssf:alg00:276 ogol:10686450,,

@@ -155,7 +155,11 @@ NUM_CLUBES: dict[str, int | None] = {
     "1965": 10,   # "number of participants reduced to 10"
     "1966": 12,   # "12 participants"
     "1967": None, "1968": None, "1971": None, "1973": None, "1976": None,
+    # (só o pódio ou o topo; a página não diz quantos jogaram: RC5-232)
+    "1969": None, "1970": None, "1974": None, "1977": None, "1983": None, "1988": None, "1989": None, "1990": None,
+    "1992": None, "1996": None,
     "1975": 14,   # "Kabwe Warriors finished 13th (of 14)"
+    "1978": 14,   # "Participants (14)" (RC5-232)
     "1980": 18,   # "the bottom 6 (of 18)"
     "1981": 12,   # "Super League (12 clubs)"
     "1982": 12,   # "12.City of Lusaka FC  22 ..." (o último da "Top Final Table", 22 jogos)

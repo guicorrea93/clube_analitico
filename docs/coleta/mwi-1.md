@@ -335,6 +335,5 @@ Gerado por `python coleta/mwi-1/importar.py`. Pacote em `data/coleta/mwi-1/pacot
 ### 2025
 
 - ogol: 240 jogos casados (edição 196413 do ogol, 240 jogos)
-- data diferente no ogol — Dedza Dynamos x Silver Strikers: RSSSF 2025-12-07, ogol 2025-11-05; fica a da RSSSF
 - abandonado/suspenso, sem valer — Mighty Wanderers Ekhaya (2025-11-05): abandoned at 0-0 in 52' due to heavy rain; replayed Dec 7
 

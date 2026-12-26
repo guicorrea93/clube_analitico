@@ -379,7 +379,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 2020 (não disputado, pela Covid-19), a liga da Rodésia e Niassalândia de 1961 (abortada), as ligas locais de antes de 1962, a South Zone Soccer League (a liga paralela do Highlanders, 1977), o Madison Trophy 1999 e a "Transitional Competition 1999/2000", os play-offs de acesso, as copas e as divisões de baixo.
 - **Edições sem jogos** (24): 1963, 1964, 1965, 1967, 1968, 1969, 1970, 1971, 1972, 1974, 1975, 1977, 1978, 1981, 1982, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1992, 1993.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -410,7 +410,7 @@ Código em `coleta/zim-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/zim-1/wikipedia/en_<temporada>.txt; de |
 
-- Fontes baixadas: `data/coleta/zim-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/zim-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/zim-1/pacote/`; relatório: `docs/coleta/zim-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

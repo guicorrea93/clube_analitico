@@ -1,4 +1,4 @@
-"""Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia).
+"""Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga).
 
 ogol (data/coleta/mtn-1/ogol/<id>.json): rodada e data quando a RSSSF não traz, conferência de placar e
 data, código e nome do clube no ogol (o nomes_fonte "ogol:" leva o agente 1 aos escudos).
@@ -88,6 +88,23 @@ def casar(e: Edicao, jogos: list[dict], fonte: list[dict], nome_m: str, nome_v: 
                  and (d is None or _dia(j["j"].data) is None or abs(_dia(j["j"].data) - d) <= 10)]
         if len(cands) == 1:
             ligado[cands[0]] = g
+            usado.add(cands[0])
+    # 3º passo: o jogo com o mando invertido à mão (explicacoes.CORRIGE "inverte", MTN1-010 e MTN1-011) e o da fonte com
+    # o mando de antes: o par trocado, o placar trocado, até 3 dias; a ligação leva o jogo da fonte já virado (RC5-221)
+    for g in fonte:
+        if any(x is g or x.get("_de") is g for x in ligado.values()):
+            continue
+        m, v = codigo.get(str(g[id_m])) or resolve(g[nome_m]), codigo.get(str(g[id_v])) or resolve(g[nome_v])
+        d, (gm, gv) = dia_fonte(g), gols_fonte(g)
+        if not m or not v or d is None:
+            continue
+        cands = [k for k, j in enumerate(jogos) if k not in usado and j["m"] == v and j["v"] == m and j["j"]
+                 and getattr(j["j"], "invertido", False) and _dia(j["j"].data) is not None
+                 and abs(_dia(j["j"].data) - d) <= 3 and (gm is None or (j["j"].gm, j["j"].gv) == (gv, gm))]
+        if len(cands) == 1:
+            ligado[cands[0]] = {**g, nome_m: g[nome_v], nome_v: g[nome_m], id_m: g[id_v], id_v: g[id_m],
+                                "gols_mandante": g.get("gols_visitante"), "gols_visitante": g.get("gols_mandante"),
+                                "_de": g}
             usado.add(cands[0])
     return ligado, codigo
 

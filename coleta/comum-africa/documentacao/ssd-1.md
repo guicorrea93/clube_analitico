@@ -246,7 +246,7 @@ ano_inicio da temporada (a 2025 começou em dezembro de 2024: ano 2024).
 - **Fora do pacote:** 2011/12, 2012 (só as ligas regionais e a copa), 2016 (cancelada antes de começar), 2020, 2021 e 2022 (sem campeonato nacional), a 2026/27 (em andamento), as ligas regionais, o "South Sudan Tournament 2013" (agosto e setembro), a South Sudan Cup, a Super Cup, a Independence Cup, a MTN Cup e a National League de 2026 (a 2ª divisão).
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -277,7 +277,7 @@ Código em `coleta/ssd-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato do Sudão do Sul (data/coleta/ssd-1/wikipedia/): |
 
-- Fontes baixadas: `data/coleta/ssd-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/ssd-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/ssd-1/pacote/`; relatório: `docs/coleta/ssd-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

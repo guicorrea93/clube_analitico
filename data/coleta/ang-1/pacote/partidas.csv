@@ -738,7 +738,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0055,2000,Fase única,,8,2000-05-28,,Sporting do Bié,Sagrada Esperança,,,,,awd,,,,RSSSF,rsssf:ango00:118 ogol:7372851,,decidido fora de campo; awarded 0-0 loss against both
 2000-0056,2000,Fase única,,8,2000-05-27,,ARA da Gabela,Benfica de Luanda,1,2,,,,,,,RSSSF,rsssf:ango00:119,,
 2000-0057,2000,Fase única,,9,2000-06-02,,ASA de Luanda,Atlético do Namibe,2,0,,,,,,,RSSSF,rsssf:ango00:122,,
-2000-0058,2000,Fase única,,9,2000-06-03,,Bravos do Maqui,FC Cabinda,2,1,,,,,,,RSSSF,rsssf:ango00:123 ogol:7372852,,played later
+2000-0058,2000,Fase única,,9,,,Bravos do Maqui,FC Cabinda,2,1,,,,,,,RSSSF,rsssf:ango00:123 ogol:7372852,,played later; depois de 04/06/2000
 2000-0059,2000,Fase única,,9,2000-06-04,,1º de Agosto,Petro de Luanda,0,0,,,,,,,RSSSF,rsssf:ango00:124 ogol:7372853,,
 2000-0060,2000,Fase única,,9,2000-06-04,,Académica do Lobito,Petro do Huambo,0,0,,,,,,,RSSSF,rsssf:ango00:125 ogol:7372854,,
 2000-0061,2000,Fase única,,9,2000-06-03,,Interclube,Sporting do Bié,3,1,,,,,,,RSSSF,rsssf:ango00:126,,
@@ -806,7 +806,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0123,2000,Fase única,,18,2000-08-29,,Sporting do Bié,Sporting de Cabinda,2,0,,,,,,,RSSSF,rsssf:ango00:233 ogol:7372911,,
 2000-0124,2000,Fase única,,18,2000-09-02,,Atlético do Namibe,Interclube,1,0,,,,,,,RSSSF,rsssf:ango00:235 ogol:7372912,,
 2000-0125,2000,Fase única,,18,2000-09-13,,Petro de Luanda,Benfica de Luanda,3,0,,,,,,,RSSSF,rsssf:ango00:236,,
-2000-0126,2000,Fase única,,18,2000-08-27,,Petro do Huambo,ARA da Gabela,3,0,,,awd,,,,RSSSF,rsssf:ango00:238 ogol:7372913,,"decidido fora de campo; Sep 13; awarded 3-0, ARA dns"
+2000-0126,2000,Fase única,,18,2000-09-13,,Petro do Huambo,ARA da Gabela,3,0,,,awd,,,,RSSSF,rsssf:ango00:238,,"decidido fora de campo; awarded 3-0, ARA dns"
 2000-0127,2000,Fase única,,19,2000-09-10,,Sporting de Cabinda,Bravos do Maqui,5,1,,,,,,,RSSSF,rsssf:ango00:241 ogol:7372914,,
 2000-0128,2000,Fase única,,19,2000-09-09,,1º de Agosto,ASA de Luanda,1,0,,,,,,,RSSSF,rsssf:ango00:243 ogol:7372915,,
 2000-0129,2000,Fase única,,19,2000-09-10,,Académica do Lobito,Atlético do Namibe,1,1,,,,,,,RSSSF,rsssf:ango00:245 ogol:7372916,,

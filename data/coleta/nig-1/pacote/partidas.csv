@@ -87,7 +87,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0024,2003,Primeira fase,A,3,2003-03-12,,Sahel SC,Akokana FC,2,0,,,,,,,RSSSF,rsssf:niger03:97,,
 2003-0025,2003,Primeira fase,A,3,2003-03-12,,Dan Gourmou FC,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger03:98,,
 2003-0026,2003,Primeira fase,B,3,,,Zumunta AC,Urana FC,4,0,,,,,,,RSSSF,rsssf:niger03:101,,data entre 01/03/2003 e 02/03/2003 (a página dá só o intervalo)
-2003-0027,2003,Primeira fase,B,3,,,Jangorzo FC,Alkali Nassara,,,,,wo,,,,RSSSF,rsssf:niger03:102,,W.O.: vitória do Jangorzo FC (a tabela conta a vitória sem gols); awarded to Jangorzo; originally 3-1;; data entre 01/03/2003 e 02/03/2003 (a página dá só o intervalo)
+2003-0027,2003,Primeira fase,B,3,,,Jangorzo FC,Alkali Nassara,,,,,wo,,,,RSSSF,rsssf:niger03:102,,W.O.: vitória do Jangorzo FC (a tabela conta a vitória sem gols); awarded to Jangorzo; originally 3-1; data entre 01/03/2003 e 02/03/2003 (a página dá só o intervalo)
 2003-0028,2003,Primeira fase,B,3,,,National Dendi,Aigle d'Agadez,,,,,wo,,,,RSSSF,rsssf:niger03:103,,W.O.: vitória do National Dendi (a tabela conta a vitória sem gols); bt Nassara 1 point deducted]; data entre 01/03/2003 e 02/03/2003 (a página dá só o intervalo)
 2003-0029,2003,Primeira fase,B,3,2003-03-04,,Olympic FC,US Gendarmerie Nationale,3,2,,,,,,,RSSSF,rsssf:niger03:105,,
 2003-0030,2003,Primeira fase,B,3,2003-03-12,,JS Ténéré,AS CBK,2,0,,,,,,,RSSSF,rsssf:niger03:107,,
@@ -523,7 +523,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0007,2008,Primeira fase,A,4,2008-04-16,,ASN Nigelec,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger08:66,,
 2008-0008,2008,Primeira fase,A,4,2008-04-27,,AS FAN,Zumunta AC,3,1,,,,,,,RSSSF,rsssf:niger08:68,,
 2008-0009,2008,Primeira fase,A,5,2008-04-19,,AS Douanes de Niamey,Zumunta AC,0,0,,,,,,,RSSSF,rsssf:niger08:73,,
-2008-0010,2008,Primeira fase,A,5,2008-05-14,,Olympic FC,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger08:75,,
+2008-0010,2008,Primeira fase,A,5,2008-05-14,,Olympic FC,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger08:75,,data incerta
 2008-0011,2008,Primeira fase,A,7,,,Zumunta AC,AS FAN,0,4,,,,,,,RSSSF,rsssf:niger08:79,,data entre 17/05/2008 e 18/05/2008 (a página dá só o intervalo)
 2008-0012,2008,Primeira fase,A,7,,,AS Douanes de Niamey,ASN Nigelec,0,1,,,,,,,RSSSF,rsssf:niger08:80,,data entre 17/05/2008 e 18/05/2008 (a página dá só o intervalo)
 2008-0013,2008,Primeira fase,A,6,2008-05-21,,AS FAN,Olympic FC,,,,,emp,,,,RSSSF,rsssf:niger08:84,,empate sem placar conhecido (a página diz só que foi empate)
@@ -543,7 +543,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0027,2008,Primeira fase,B,4,2008-04-23,,US Gendarmerie Nationale,Soniantcha FC,0,1,,,,,,,RSSSF,rsssf:niger08:134,,
 2008-0028,2008,Primeira fase,B,4,2008-04-27,,Sahel SC,AS GNN,0,0,,,,,,,RSSSF,rsssf:niger08:136,,
 2008-0029,2008,Primeira fase,B,5,2008-04-19,,Soniantcha FC,AS GNN,2,6,,,,,,,RSSSF,rsssf:niger08:141,,
-2008-0030,2008,Primeira fase,B,5,2008-05-14,,AS Police de Niamey,Sahel SC,1,0,,,,,,,RSSSF,rsssf:niger08:143,,
+2008-0030,2008,Primeira fase,B,5,2008-05-14,,AS Police de Niamey,Sahel SC,1,0,,,,,,,RSSSF,rsssf:niger08:143,,data incerta
 2008-0031,2008,Primeira fase,B,7,,,AS GNN,Sahel SC,0,1,,,,,,,RSSSF,rsssf:niger08:147,,data entre 17/05/2008 e 18/05/2008 (a página dá só o intervalo)
 2008-0032,2008,Primeira fase,B,7,,,Soniantcha FC,US Gendarmerie Nationale,0,1,,,,,,,RSSSF,rsssf:niger08:148,,data entre 17/05/2008 e 18/05/2008 (a página dá só o intervalo)
 2008-0033,2008,Primeira fase,B,6,2008-05-21,,Sahel SC,AS Police de Niamey,,,,,vit_m,,,,RSSSF,rsssf:niger08:152,,vitória do Sahel SC sem placar conhecido (a página diz só quem venceu)
@@ -563,13 +563,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0047,2008,Primeira fase,C,4,2008-04-12,,Lada FC,ASAF,0,0,,,,,,,RSSSF,rsssf:niger08:203,,
 2008-0048,2008,Primeira fase,C,4,2008-04-27,,Jangorzo FC,Espoir FC,1,1,,,,,,,RSSSF,rsssf:niger08:205,,
 2008-0049,2008,Primeira fase,C,5,2008-04-20,,Lada FC,Dan Baskoré,0,0,,,,,,,RSSSF,rsssf:niger08:210,,
-2008-0050,2008,Primeira fase,C,5,2008-05-14,,ASAF,Jangorzo FC,2,0,,,,,,,RSSSF,rsssf:niger08:212,,
+2008-0050,2008,Primeira fase,C,5,2008-05-14,,ASAF,Jangorzo FC,2,0,,,,,,,RSSSF,rsssf:niger08:212,,data incerta
 2008-0051,2008,Primeira fase,C,7,,,Jangorzo FC,Espoir FC,1,0,,,,,,,RSSSF,rsssf:niger08:216,,data entre 10/05/2008 e 11/05/2008 (a página dá só o intervalo)
 2008-0052,2008,Primeira fase,C,7,,,ASAF,Lada FC,1,0,,,,,,,RSSSF,rsssf:niger08:217,,data entre 10/05/2008 e 11/05/2008 (a página dá só o intervalo)
 2008-0053,2008,Primeira fase,C,6,,,Dan Baskoré,Lada FC,2,0,,,,,,,RSSSF,rsssf:niger08:221,,data entre 17/05/2008 e 18/05/2008 (a página dá só o intervalo)
 2008-0054,2008,Primeira fase,C,6,,,Jangorzo FC,ASAF,2,0,,,,,,,RSSSF,rsssf:niger08:222,,data entre 17/05/2008 e 18/05/2008 (a página dá só o intervalo)
 2008-0055,2008,Primeira fase,C,8,,,Espoir FC,Dan Baskoré,1,0,,,,,,,RSSSF,rsssf:niger08:227,,data entre 24/05/2008 e 25/05/2008 (a página dá só o intervalo)
-2008-0056,2008,Primeira fase,C,8,2008-06-04,,Lada FC,Jangorzo FC,,,,,vit_v,,,,RSSSF,rsssf:niger08:229,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
+2008-0056,2008,Primeira fase,C,8,2008-06-04,,Lada FC,Jangorzo FC,,,,,vit_v,,,,RSSSF,rsssf:niger08:229,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu); data incerta
 2008-0057,2008,Primeira fase,C,9,2008-06-01,,ASAF,Dan Baskoré,1,3,,,,,,,RSSSF,rsssf:niger08:233,,
 2008-0058,2008,Primeira fase,C,9,2008-06-01,,Lada FC,Espoir FC,2,4,,,,,,,RSSSF,rsssf:niger08:234,,
 2008-0059,2008,Primeira fase,C,10,2008-06-08,,Dan Baskoré,Jangorzo FC,0,1,,,,,,,RSSSF,rsssf:niger08:238,,
@@ -652,54 +652,54 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0022,2009,Primeira fase,C,3,2009-04-19,,Espoir FC,Niima FC,3,0,,,awd,,,,RSSSF,rsssf:niger09:139,,"decidido fora de campo; awarded 3-0, originally 1-1"
 2009-0023,2009,Primeira fase,D,3,2009-04-19,,Malbaza FC,Akokana FC,3,0,,,awd,,,,RSSSF,rsssf:niger09:142,,"decidido fora de campo; awarded 3-0, originally 0-1"
 2009-0024,2009,Primeira fase,D,3,2009-04-19,,Entente FC,Urana FC,0,0,,,,,,,RSSSF,rsssf:niger09:143,,
-2009-0025,2009,Primeira fase,A,4,2009-04-29,,AS GNN,Kandadji Sport,4,0,,,,,,,RSSSF,rsssf:niger09:148,,
-2009-0026,2009,Primeira fase,A,4,2009-04-29,,Sahel SC,AS Police de Niamey,4,2,,,,,,,RSSSF,rsssf:niger09:149,,
-2009-0027,2009,Primeira fase,B,4,2009-04-29,,ASN Nigelec,Soniantcha FC,3,0,,,,,,,RSSSF,rsssf:niger09:152,,
-2009-0028,2009,Primeira fase,B,4,2009-04-29,,AS Douanes de Niamey,Olympic FC,1,1,,,,,,,RSSSF,rsssf:niger09:153,,
-2009-0029,2009,Primeira fase,C,4,2009-04-29,,Jangorzo FC,Espoir FC,1,0,,,,,,,RSSSF,rsssf:niger09:156,,
-2009-0030,2009,Primeira fase,C,4,2009-04-29,,AS Madaoua,Niima FC,6,1,,,,,,,RSSSF,rsssf:niger09:157,,
-2009-0031,2009,Primeira fase,D,4,2009-04-29,,Malbaza FC,Entente FC,0,3,,,awd,,,,RSSSF,rsssf:niger09:160,,"decidido fora de campo; awarded 0-3, originally 1-0"
-2009-0032,2009,Primeira fase,D,4,2009-04-29,,Urana FC,Dan Gourmou FC,2,0,,,,,,,RSSSF,rsssf:niger09:161,,
-2009-0033,2009,Primeira fase,A,5,2009-05-02,,Kandadji Sport,Sahel SC,0,7,,,,,,,RSSSF,rsssf:niger09:166,,
-2009-0034,2009,Primeira fase,A,5,2009-05-02,,US Gendarmerie Nationale,AS GNN,1,3,,,,,,,RSSSF,rsssf:niger09:167,,
-2009-0035,2009,Primeira fase,B,5,2009-05-02,,Olympic FC,ASN Nigelec,0,0,,,,,,,RSSSF,rsssf:niger09:170,,
-2009-0036,2009,Primeira fase,B,5,2009-05-02,,AS Douanes de Niamey,AS FAN,0,2,,,,,,,RSSSF,rsssf:niger09:171,,
-2009-0037,2009,Primeira fase,C,5,2009-05-02,,Niima FC,ASAF,2,1,,,,,,,RSSSF,rsssf:niger09:174,,
-2009-0038,2009,Primeira fase,C,5,2009-05-02,,Espoir FC,AS Madaoua,0,2,,,,,,,RSSSF,rsssf:niger09:175,,
-2009-0039,2009,Primeira fase,D,5,2009-05-02,,Dan Gourmou FC,Malbaza FC,0,0,,,,,,,RSSSF,rsssf:niger09:178,,
-2009-0040,2009,Primeira fase,D,5,2009-05-02,,Entente FC,Akokana FC,0,0,,,,,,,RSSSF,rsssf:niger09:179,,
-2009-0041,2009,Primeira fase,A,6,2009-05-05,,Sahel SC,Kandadji Sport,3,0,,,,,,,RSSSF,rsssf:niger09:184,,
-2009-0042,2009,Primeira fase,A,6,2009-05-05,,AS GNN,US Gendarmerie Nationale,1,0,,,,,,,RSSSF,rsssf:niger09:185,,
-2009-0043,2009,Primeira fase,B,6,2009-05-05,,ASN Nigelec,Olympic FC,0,2,,,,,,,RSSSF,rsssf:niger09:188,,
-2009-0044,2009,Primeira fase,B,6,2009-05-05,,AS FAN,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger09:189,,
-2009-0045,2009,Primeira fase,C,6,2009-05-05,,AS Madaoua,Espoir FC,2,0,,,,,,,RSSSF,rsssf:niger09:192,,
-2009-0046,2009,Primeira fase,C,6,2009-05-05,,ASAF,Niima FC,3,0,,,awd,,,,RSSSF,rsssf:niger09:193,,"decidido fora de campo; awarded 3-0, forfait Niima"
-2009-0047,2009,Primeira fase,D,6,2009-05-05,,Malbaza FC,Dan Gourmou FC,0,0,,,,,,,RSSSF,rsssf:niger09:196,,
-2009-0048,2009,Primeira fase,D,6,2009-05-05,,Akokana FC,Entente FC,2,0,,,,,,,RSSSF,rsssf:niger09:197,,
-2009-0049,2009,Primeira fase,A,7,2009-05-09,,Kandadji Sport,AS GNN,0,0,,,,,,,RSSSF,rsssf:niger09:202,,
-2009-0050,2009,Primeira fase,A,7,2009-05-09,,AS Police de Niamey,Sahel SC,0,2,,,,,,,RSSSF,rsssf:niger09:203,,
-2009-0051,2009,Primeira fase,B,7,2009-05-09,,Soniantcha FC,ASN Nigelec,0,4,,,,,,,RSSSF,rsssf:niger09:206,,
-2009-0052,2009,Primeira fase,B,7,2009-05-09,,Olympic FC,AS Douanes de Niamey,0,4,,,,,,,RSSSF,rsssf:niger09:207,,
-2009-0053,2009,Primeira fase,C,7,2009-05-09,,Espoir FC,Jangorzo FC,1,1,,,,,,,RSSSF,rsssf:niger09:210,,
-2009-0054,2009,Primeira fase,C,7,2009-05-09,,Niima FC,AS Madaoua,2,1,,,,,,,RSSSF,rsssf:niger09:211,,
-2009-0055,2009,Primeira fase,D,7,2009-05-09,,Entente FC,Malbaza FC,1,0,,,,,,,RSSSF,rsssf:niger09:214,,
-2009-0056,2009,Primeira fase,D,7,2009-05-09,,Dan Gourmou FC,Urana FC,1,2,,,,,,,RSSSF,rsssf:niger09:215,,
-2009-0057,2009,Primeira fase,A,8,2009-05-16,,Kandadji Sport,US Gendarmerie Nationale,2,2,,,,,,,RSSSF,rsssf:niger09:220,,
-2009-0058,2009,Primeira fase,A,8,2009-05-16,,AS GNN,AS Police de Niamey,2,0,,,,,,,RSSSF,rsssf:niger09:221,,
-2009-0059,2009,Primeira fase,B,8,2009-05-16,,AS Douanes de Niamey,Soniantcha FC,3,0,,,,,,,RSSSF,rsssf:niger09:224,,
-2009-0060,2009,Primeira fase,B,8,2009-05-16,,Olympic FC,AS FAN,0,1,,,,,,,RSSSF,rsssf:niger09:225,,
-2009-0061,2009,Primeira fase,C,8,2009-05-16,,Niima FC,Espoir FC,2,1,,,,,,,RSSSF,rsssf:niger09:228,,
-2009-0062,2009,Primeira fase,C,8,2009-05-16,,Jangorzo FC,ASAF,2,1,,,,,,,RSSSF,rsssf:niger09:229,,
-2009-0063,2009,Primeira fase,D,8,2009-05-16,,Urana FC,Entente FC,3,0,,,,,,,RSSSF,rsssf:niger09:232,,
-2009-0064,2009,Primeira fase,D,8,2009-05-16,,Akokana FC,Malbaza FC,3,0,,,,,,,RSSSF,rsssf:niger09:233,,
-2009-0065,2009,Primeira fase,A,9,2009-05-20,,AS Police de Niamey,Kandadji Sport,5,0,,,,,,,RSSSF,rsssf:niger09:238,,
-2009-0066,2009,Primeira fase,A,9,2009-05-20,,Sahel SC,US Gendarmerie Nationale,0,0,,,,,,,RSSSF,rsssf:niger09:239,,
-2009-0067,2009,Primeira fase,B,9,2009-05-20,,Soniantcha FC,Olympic FC,1,6,,,,,,,RSSSF,rsssf:niger09:242,,
-2009-0068,2009,Primeira fase,B,9,2009-05-20,,ASN Nigelec,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger09:243,,
-2009-0069,2009,Primeira fase,C,9,2009-05-20,,ASAF,AS Madaoua,0,0,,,,,,,RSSSF,rsssf:niger09:246,,
-2009-0070,2009,Primeira fase,C,9,2009-05-20,,Jangorzo FC,Niima FC,2,0,,,,,,,RSSSF,rsssf:niger09:247,,
-2009-0071,2009,Primeira fase,D,9,2009-05-20,,Malbaza FC,Urana FC,2,2,,,,,,,RSSSF,rsssf:niger09:250,,
-2009-0072,2009,Primeira fase,D,9,2009-05-20,,Akokana FC,Dan Gourmou FC,2,0,,,,,,,RSSSF,rsssf:niger09:251,,
+2009-0025,2009,Primeira fase,A,4,2009-04-29,,AS GNN,Kandadji Sport,4,0,,,,,,,RSSSF,rsssf:niger09:148,,data incerta
+2009-0026,2009,Primeira fase,A,4,2009-04-29,,Sahel SC,AS Police de Niamey,4,2,,,,,,,RSSSF,rsssf:niger09:149,,data incerta
+2009-0027,2009,Primeira fase,B,4,2009-04-29,,ASN Nigelec,Soniantcha FC,3,0,,,,,,,RSSSF,rsssf:niger09:152,,data incerta
+2009-0028,2009,Primeira fase,B,4,2009-04-29,,AS Douanes de Niamey,Olympic FC,1,1,,,,,,,RSSSF,rsssf:niger09:153,,data incerta
+2009-0029,2009,Primeira fase,C,4,2009-04-29,,Jangorzo FC,Espoir FC,1,0,,,,,,,RSSSF,rsssf:niger09:156,,data incerta
+2009-0030,2009,Primeira fase,C,4,2009-04-29,,AS Madaoua,Niima FC,6,1,,,,,,,RSSSF,rsssf:niger09:157,,data incerta
+2009-0031,2009,Primeira fase,D,4,2009-04-29,,Malbaza FC,Entente FC,0,3,,,awd,,,,RSSSF,rsssf:niger09:160,,"decidido fora de campo; awarded 0-3, originally 1-0; data incerta"
+2009-0032,2009,Primeira fase,D,4,2009-04-29,,Urana FC,Dan Gourmou FC,2,0,,,,,,,RSSSF,rsssf:niger09:161,,data incerta
+2009-0033,2009,Primeira fase,A,5,2009-05-02,,Kandadji Sport,Sahel SC,0,7,,,,,,,RSSSF,rsssf:niger09:166,,data incerta
+2009-0034,2009,Primeira fase,A,5,2009-05-02,,US Gendarmerie Nationale,AS GNN,1,3,,,,,,,RSSSF,rsssf:niger09:167,,data incerta
+2009-0035,2009,Primeira fase,B,5,2009-05-02,,Olympic FC,ASN Nigelec,0,0,,,,,,,RSSSF,rsssf:niger09:170,,data incerta
+2009-0036,2009,Primeira fase,B,5,2009-05-02,,AS Douanes de Niamey,AS FAN,0,2,,,,,,,RSSSF,rsssf:niger09:171,,data incerta
+2009-0037,2009,Primeira fase,C,5,2009-05-02,,Niima FC,ASAF,2,1,,,,,,,RSSSF,rsssf:niger09:174,,data incerta
+2009-0038,2009,Primeira fase,C,5,2009-05-02,,Espoir FC,AS Madaoua,0,2,,,,,,,RSSSF,rsssf:niger09:175,,data incerta
+2009-0039,2009,Primeira fase,D,5,2009-05-02,,Dan Gourmou FC,Malbaza FC,0,0,,,,,,,RSSSF,rsssf:niger09:178,,data incerta
+2009-0040,2009,Primeira fase,D,5,2009-05-02,,Entente FC,Akokana FC,0,0,,,,,,,RSSSF,rsssf:niger09:179,,data incerta
+2009-0041,2009,Primeira fase,A,6,2009-05-05,,Sahel SC,Kandadji Sport,3,0,,,,,,,RSSSF,rsssf:niger09:184,,data incerta
+2009-0042,2009,Primeira fase,A,6,2009-05-05,,AS GNN,US Gendarmerie Nationale,1,0,,,,,,,RSSSF,rsssf:niger09:185,,data incerta
+2009-0043,2009,Primeira fase,B,6,2009-05-05,,ASN Nigelec,Olympic FC,0,2,,,,,,,RSSSF,rsssf:niger09:188,,data incerta
+2009-0044,2009,Primeira fase,B,6,2009-05-05,,AS FAN,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger09:189,,data incerta
+2009-0045,2009,Primeira fase,C,6,2009-05-05,,AS Madaoua,Espoir FC,2,0,,,,,,,RSSSF,rsssf:niger09:192,,data incerta
+2009-0046,2009,Primeira fase,C,6,2009-05-05,,ASAF,Niima FC,3,0,,,awd,,,,RSSSF,rsssf:niger09:193,,"decidido fora de campo; awarded 3-0, forfait Niima; data incerta"
+2009-0047,2009,Primeira fase,D,6,2009-05-05,,Malbaza FC,Dan Gourmou FC,0,0,,,,,,,RSSSF,rsssf:niger09:196,,data incerta
+2009-0048,2009,Primeira fase,D,6,2009-05-05,,Akokana FC,Entente FC,2,0,,,,,,,RSSSF,rsssf:niger09:197,,data incerta
+2009-0049,2009,Primeira fase,A,7,2009-05-09,,Kandadji Sport,AS GNN,0,0,,,,,,,RSSSF,rsssf:niger09:202,,data incerta
+2009-0050,2009,Primeira fase,A,7,2009-05-09,,AS Police de Niamey,Sahel SC,0,2,,,,,,,RSSSF,rsssf:niger09:203,,data incerta
+2009-0051,2009,Primeira fase,B,7,2009-05-09,,Soniantcha FC,ASN Nigelec,0,4,,,,,,,RSSSF,rsssf:niger09:206,,data incerta
+2009-0052,2009,Primeira fase,B,7,2009-05-09,,Olympic FC,AS Douanes de Niamey,0,4,,,,,,,RSSSF,rsssf:niger09:207,,data incerta
+2009-0053,2009,Primeira fase,C,7,2009-05-09,,Espoir FC,Jangorzo FC,1,1,,,,,,,RSSSF,rsssf:niger09:210,,data incerta
+2009-0054,2009,Primeira fase,C,7,2009-05-09,,Niima FC,AS Madaoua,2,1,,,,,,,RSSSF,rsssf:niger09:211,,data incerta
+2009-0055,2009,Primeira fase,D,7,2009-05-09,,Entente FC,Malbaza FC,1,0,,,,,,,RSSSF,rsssf:niger09:214,,data incerta
+2009-0056,2009,Primeira fase,D,7,2009-05-09,,Dan Gourmou FC,Urana FC,1,2,,,,,,,RSSSF,rsssf:niger09:215,,data incerta
+2009-0057,2009,Primeira fase,A,8,2009-05-16,,Kandadji Sport,US Gendarmerie Nationale,2,2,,,,,,,RSSSF,rsssf:niger09:220,,data incerta
+2009-0058,2009,Primeira fase,A,8,2009-05-16,,AS GNN,AS Police de Niamey,2,0,,,,,,,RSSSF,rsssf:niger09:221,,data incerta
+2009-0059,2009,Primeira fase,B,8,2009-05-16,,AS Douanes de Niamey,Soniantcha FC,3,0,,,,,,,RSSSF,rsssf:niger09:224,,data incerta
+2009-0060,2009,Primeira fase,B,8,2009-05-16,,Olympic FC,AS FAN,0,1,,,,,,,RSSSF,rsssf:niger09:225,,data incerta
+2009-0061,2009,Primeira fase,C,8,2009-05-16,,Niima FC,Espoir FC,2,1,,,,,,,RSSSF,rsssf:niger09:228,,data incerta
+2009-0062,2009,Primeira fase,C,8,2009-05-16,,Jangorzo FC,ASAF,2,1,,,,,,,RSSSF,rsssf:niger09:229,,data incerta
+2009-0063,2009,Primeira fase,D,8,2009-05-16,,Urana FC,Entente FC,3,0,,,,,,,RSSSF,rsssf:niger09:232,,data incerta
+2009-0064,2009,Primeira fase,D,8,2009-05-16,,Akokana FC,Malbaza FC,3,0,,,,,,,RSSSF,rsssf:niger09:233,,data incerta
+2009-0065,2009,Primeira fase,A,9,2009-05-20,,AS Police de Niamey,Kandadji Sport,5,0,,,,,,,RSSSF,rsssf:niger09:238,,data incerta
+2009-0066,2009,Primeira fase,A,9,2009-05-20,,Sahel SC,US Gendarmerie Nationale,0,0,,,,,,,RSSSF,rsssf:niger09:239,,data incerta
+2009-0067,2009,Primeira fase,B,9,2009-05-20,,Soniantcha FC,Olympic FC,1,6,,,,,,,RSSSF,rsssf:niger09:242,,data incerta
+2009-0068,2009,Primeira fase,B,9,2009-05-20,,ASN Nigelec,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger09:243,,data incerta
+2009-0069,2009,Primeira fase,C,9,2009-05-20,,ASAF,AS Madaoua,0,0,,,,,,,RSSSF,rsssf:niger09:246,,data incerta
+2009-0070,2009,Primeira fase,C,9,2009-05-20,,Jangorzo FC,Niima FC,2,0,,,,,,,RSSSF,rsssf:niger09:247,,data incerta
+2009-0071,2009,Primeira fase,D,9,2009-05-20,,Malbaza FC,Urana FC,2,2,,,,,,,RSSSF,rsssf:niger09:250,,data incerta
+2009-0072,2009,Primeira fase,D,9,2009-05-20,,Akokana FC,Dan Gourmou FC,2,0,,,,,,,RSSSF,rsssf:niger09:251,,data incerta
 2009-0073,2009,Primeira fase,A,10,,,Sahel SC,AS GNN,0,0,,,,,,,RSSSF,rsssf:niger09:256,,data entre 23/05/2009 e 24/05/2009 (a página dá só o intervalo)
 2009-0074,2009,Primeira fase,A,10,,,US Gendarmerie Nationale,AS Police de Niamey,1,0,,,,,,,RSSSF,rsssf:niger09:257,,data entre 23/05/2009 e 24/05/2009 (a página dá só o intervalo)
 2009-0075,2009,Primeira fase,B,10,,,Soniantcha FC,AS FAN,0,6,,,,,,,RSSSF,rsssf:niger09:260,,data entre 23/05/2009 e 24/05/2009 (a página dá só o intervalo)
@@ -726,10 +726,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0096,2009,Fase final,,3,2009-06-14,,Sahel SC,AS Madaoua,3,1,,,,,,,RSSSF,rsssf:niger09:331,,
 2009-0097,2009,Fase final,,3,2009-06-14,,AS FAN,Akokana FC,0,3,,,,,,,RSSSF,rsssf:niger09:332,,
 2009-0098,2009,Fase final,,3,2009-06-14,,AS GNN,Urana FC,4,0,,,,,,,RSSSF,rsssf:niger09:333,,
-2009-0099,2009,Fase final,,4,2009-06-21,,Akokana FC,AS Douanes de Niamey,,,,,vit_m,,,,RSSSF,rsssf:niger09:337,,vitória do Akokana FC sem placar conhecido (a página diz só quem venceu); by 3 goals?
-2009-0100,2009,Fase final,,4,2009-06-21,,Jangorzo FC,AS FAN,,,,,vit_m,,,,RSSSF,rsssf:niger09:338,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu)
-2009-0101,2009,Fase final,,4,2009-06-21,,Urana FC,Sahel SC,,,,,emp,,,,RSSSF,rsssf:niger09:339,,empate sem placar conhecido (a página diz só que foi empate)
-2009-0102,2009,Fase final,,4,2009-06-28,,AS Madaoua,AS GNN,,,,,vit_v,,,,RSSSF,rsssf:niger09:341,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu)
+2009-0099,2009,Fase final,,4,2009-06-21,,Akokana FC,AS Douanes de Niamey,,,,,vit_m,,,,RSSSF,rsssf:niger09:337,,vitória do Akokana FC sem placar conhecido (a página diz só quem venceu); by 3 goals?; data incerta
+2009-0100,2009,Fase final,,4,2009-06-21,,Jangorzo FC,AS FAN,,,,,vit_m,,,,RSSSF,rsssf:niger09:338,,vitória do Jangorzo FC sem placar conhecido (a página diz só quem venceu); data incerta
+2009-0101,2009,Fase final,,4,2009-06-21,,Urana FC,Sahel SC,,,,,emp,,,,RSSSF,rsssf:niger09:339,,empate sem placar conhecido (a página diz só que foi empate); data incerta
+2009-0102,2009,Fase final,,4,2009-06-28,,AS Madaoua,AS GNN,,,,,vit_v,,,,RSSSF,rsssf:niger09:341,,vitória do AS GNN sem placar conhecido (a página diz só quem venceu); data incerta
 2009-0103,2009,Fase final,,5,2009-06-24,,Akokana FC,Sahel SC,0,0,,,,,,,RSSSF,rsssf:niger09:344,,
 2009-0104,2009,Fase final,,5,2009-06-24,,AS Madaoua,AS FAN,0,3,,,,,,,RSSSF,rsssf:niger09:345,,
 2009-0105,2009,Fase final,,5,2009-06-24,,Jangorzo FC,AS GNN,0,0,,,,,,,RSSSF,rsssf:niger09:346,,
@@ -840,9 +840,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0058,2010/11,Fase única,,8,2011-01-19,,AS Douanes de Niamey,Jangorzo FC,1,2,,,,,,,RSSSF,rsssf:niger2011:146,,
 2010-11-0059,2010/11,Fase única,,8,2011-01-22,,Ader FC,Racing FC de Boukoki,1,3,,,,,,,RSSSF,rsssf:niger2011:148,,
 2010-11-0060,2010/11,Fase única,,8,2011-01-22,,Malbaza FC,US Gendarmerie Nationale,0,1,,,,,,,RSSSF,rsssf:niger2011:149,,anulação revogada: o resultado vale
-2010-11-0061,2010/11,Fase única,,8,2011-01-26,,Olympic FC,AS FAN,0,3,,,,,,,RSSSF,rsssf:niger2011:151,,
-2010-11-0062,2010/11,Fase única,,8,2011-01-29,,ASN Nigelec,Akokana FC,2,1,,,,,,,RSSSF,rsssf:niger2011:153,,
-2010-11-0063,2010/11,Fase única,,8,2011-01-30,,AS GNN,Urana FC,2,0,,,,,,,RSSSF,rsssf:niger2011:155,,
+2010-11-0061,2010/11,Fase única,,8,2011-01-26,,Olympic FC,AS FAN,0,3,,,,,,,RSSSF,rsssf:niger2011:151,,data incerta
+2010-11-0062,2010/11,Fase única,,8,2011-01-29,,ASN Nigelec,Akokana FC,2,1,,,,,,,RSSSF,rsssf:niger2011:153,,data incerta
+2010-11-0063,2010/11,Fase única,,8,2011-01-30,,AS GNN,Urana FC,2,0,,,,,,,RSSSF,rsssf:niger2011:155,,data incerta
 2010-11-0064,2010/11,Fase única,,8,,,Dan Kassawa FC,Sahel SC,1,0,,,,,,,RSSSF,rsssf:niger2011:157,,date (early Mar)?
 2010-11-0065,2010/11,Fase única,,9,2011-01-25,,Dan Kassawa FC,US Gendarmerie Nationale,1,1,,,,,,,RSSSF,rsssf:niger2011:161,,
 2010-11-0066,2010/11,Fase única,,9,2011-01-25,,AS GNN,Akokana FC,2,2,,,,,,,RSSSF,rsssf:niger2011:162,,
@@ -1240,7 +1240,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0018,2013/14,Fase única,,3,2013-12-22,,Zumunta AC,Akokana FC,2,3,,,,,,,RSSSF,rsssf:niger2014:73,,
 2013-14-0019,2013/14,Fase única,,3,2013-12-22,,ASN Nigelec,Urana FC,0,0,,,,,,,RSSSF,rsssf:niger2014:74,,
 2013-14-0020,2013/14,Fase única,,3,2014-01-15,,AS Douanes de Niamey,Sahel SC,0,0,,,,,,,RSSSF,rsssf:niger2014:76,,
-2013-14-0021,2013/14,Fase única,,3,2014-02-19,,Dan Kassawa FC,US Gendarmerie Nationale,1,1,,,,,,,RSSSF,rsssf:niger2014:78,,
+2013-14-0021,2013/14,Fase única,,3,2014-02-19,,Dan Kassawa FC,US Gendarmerie Nationale,1,1,,,,,,,RSSSF,rsssf:niger2014:78,,data incerta
 2013-14-0022,2013/14,Fase única,,4,2013-12-26,,ASN Nigelec,Akokana FC,1,0,,,,,,,RSSSF,rsssf:niger2014:82,,
 2013-14-0023,2013/14,Fase única,,4,2013-12-27,,Sahel SC,Zumunta AC,2,1,,,,,,,RSSSF,rsssf:niger2014:84,,
 2013-14-0024,2013/14,Fase única,,4,2013-12-28,,Olympic FC,Alkali Nassara,2,1,,,,,,,RSSSF,rsssf:niger2014:86,,
@@ -1267,7 +1267,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0045,2013/14,Fase única,,7,2014-01-19,,Alkali Nassara,Urana FC,0,4,,,,,,,RSSSF,rsssf:niger2014:124,,
 2013-14-0046,2013/14,Fase única,,7,2014-01-19,,Sahel SC,Espoir FC,1,1,,,,,,,RSSSF,rsssf:niger2014:125,,
 2013-14-0047,2013/14,Fase única,,7,2014-01-19,,Zumunta AC,AS Douanes de Niamey,2,2,,,,,,,RSSSF,rsssf:niger2014:126,,
-2013-14-0048,2013/14,Fase única,,7,2014-02-19,,AS GNN,ASN Nigelec,2,2,,,,,,,RSSSF,rsssf:niger2014:128,,
+2013-14-0048,2013/14,Fase única,,7,2014-02-19,,AS GNN,ASN Nigelec,2,2,,,,,,,RSSSF,rsssf:niger2014:128,,data incerta
 2013-14-0049,2013/14,Fase única,,7,,,Dan Kassawa FC,Akokana FC,0,2,,,,,,,RSSSF,rsssf:niger2014:130,,
 2013-14-0050,2013/14,Fase única,,8,2014-01-22,,Alkali Nassara,Akokana FC,1,3,,,,,,,RSSSF,rsssf:niger2014:134,,
 2013-14-0051,2013/14,Fase única,,8,2014-01-22,,AS Douanes de Niamey,Espoir FC,2,0,,,,,,,RSSSF,rsssf:niger2014:135,,
@@ -1282,13 +1282,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0060,2013/14,Fase única,,9,2014-02-01,,Olympic FC,Zumunta AC,1,0,,,,,,,RSSSF,rsssf:niger2014:152,,
 2013-14-0061,2013/14,Fase única,,9,2014-02-02,,AS Douanes de Niamey,AS GNN,1,1,,,,,,,RSSSF,rsssf:niger2014:154,,
 2013-14-0062,2013/14,Fase única,,9,2014-02-02,,US Gendarmerie Nationale,Alkali Nassara,3,1,,,,,,,RSSSF,rsssf:niger2014:155,,
-2013-14-0063,2013/14,Fase única,,9,2014-02-26,,Espoir FC,ASN Nigelec,1,1,,,,,,,RSSSF,rsssf:niger2014:157,,
+2013-14-0063,2013/14,Fase única,,9,2014-02-26,,Espoir FC,ASN Nigelec,1,1,,,,,,,RSSSF,rsssf:niger2014:157,,data incerta
 2013-14-0064,2013/14,Fase única,,10,2014-02-07,,US Gendarmerie Nationale,Akokana FC,1,1,,,,,,,RSSSF,rsssf:niger2014:161,,
 2013-14-0065,2013/14,Fase única,,10,2014-02-08,,Espoir FC,Olympic FC,0,1,,,,,,,RSSSF,rsssf:niger2014:163,,
 2013-14-0066,2013/14,Fase única,,10,2014-02-09,,Urana FC,Kandadji Sport,0,0,,,,,,,RSSSF,rsssf:niger2014:165,,
 2013-14-0067,2013/14,Fase única,,10,2014-02-09,,Zumunta AC,Dan Kassawa FC,5,0,,,,,,,RSSSF,rsssf:niger2014:166,,
 2013-14-0068,2013/14,Fase única,,10,2014-02-09,,Sahel SC,ASN Nigelec,0,2,,,,,,,RSSSF,rsssf:niger2014:167,,
-2013-14-0069,2013/14,Fase única,,10,2014-02-19,,AS Douanes de Niamey,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger2014:169,,
+2013-14-0069,2013/14,Fase única,,10,2014-02-19,,AS Douanes de Niamey,AS FAN,0,0,,,,,,,RSSSF,rsssf:niger2014:169,,data incerta
 2013-14-0070,2013/14,Fase única,,10,,,AS GNN,Alkali Nassara,2,0,,,,,,,RSSSF,rsssf:niger2014:171,,also reported 3-1
 2013-14-0071,2013/14,Fase única,,11,2014-02-12,,Akokana FC,Kandadji Sport,1,0,,,,,,,RSSSF,rsssf:niger2014:175,,
 2013-14-0072,2013/14,Fase única,,11,2014-02-15,,Sahel SC,US Gendarmerie Nationale,3,4,,,,,,,RSSSF,rsssf:niger2014:177,,
@@ -1303,7 +1303,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0081,2013/14,Fase única,,12,2014-02-23,,AS FAN,AS GNN,2,1,,,,,,,RSSSF,rsssf:niger2014:194,,
 2013-14-0082,2013/14,Fase única,,12,2014-02-23,,Zumunta AC,Urana FC,1,0,,,,,,,RSSSF,rsssf:niger2014:195,,
 2013-14-0083,2013/14,Fase única,,12,2014-02-23,,AS Douanes de Niamey,Olympic FC,0,2,,,,,,,RSSSF,rsssf:niger2014:196,,
-2013-14-0084,2013/14,Fase única,,12,2014-02-24,,ASN Nigelec,US Gendarmerie Nationale,1,0,,,,,,,RSSSF,rsssf:niger2014:198,,
+2013-14-0084,2013/14,Fase única,,12,2014-02-24,,ASN Nigelec,US Gendarmerie Nationale,1,0,,,,,,,RSSSF,rsssf:niger2014:198,,data incerta
 2013-14-0085,2013/14,Fase única,,13,2014-02-26,,US Gendarmerie Nationale,Urana FC,2,0,,,,,,,RSSSF,rsssf:niger2014:202,,
 2013-14-0086,2013/14,Fase única,,13,2014-02-28,,AS Douanes de Niamey,Dan Kassawa FC,0,2,,,,,,,RSSSF,rsssf:niger2014:204,,
 2013-14-0087,2013/14,Fase única,,13,2014-03-01,,Espoir FC,Zumunta AC,0,1,,,,,,,RSSSF,rsssf:niger2014:206,,
@@ -1333,7 +1333,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0111,2013/14,Fase única,,16,2014-03-30,,AS Douanes de Niamey,ASN Nigelec,0,1,,,,,,,RSSSF,rsssf:niger2014:264,,
 2013-14-0112,2013/14,Fase única,,16,2014-04-09,,Dan Kassawa FC,AS GNN,0,1,,,,,,,RSSSF,rsssf:niger2014:266,,
 2013-14-0113,2013/14,Fase única,,17,2014-03-18,,Akokana FC,US Gendarmerie Nationale,3,0,,,,,,,RSSSF,rsssf:niger2014:270,,
-2013-14-0114,2013/14,Fase única,,17,2014-04-02,,Kandadji Sport,Urana FC,0,1,,,,,,,RSSSF,rsssf:niger2014:272,,
+2013-14-0114,2013/14,Fase única,,17,2014-04-02,,Kandadji Sport,Urana FC,0,1,,,,,,,RSSSF,rsssf:niger2014:272,,data incerta
 2013-14-0115,2013/14,Fase única,,17,2014-04-04,,ASN Nigelec,Sahel SC,1,0,,,,,,,RSSSF,rsssf:niger2014:274,,
 2013-14-0116,2013/14,Fase única,,17,2014-04-05,,Olympic FC,Espoir FC,3,1,,,,,,,RSSSF,rsssf:niger2014:276,,
 2013-14-0117,2013/14,Fase única,,17,2014-04-05,,Dan Kassawa FC,Zumunta AC,1,1,,,,,,,RSSSF,rsssf:niger2014:277,,awarded to Dan Kassawa?
@@ -2136,10 +2136,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0186,2017/18,Fase única,,24,2018-06-23,,AS Police de Niamey,Akokana FC,2,1,,,,,,,RSSSF,rsssf:niger2018:399 ogol:6391612,,
 2017-18-0187,2017/18,Fase única,,24,2018-06-24,,Racing FC de Boukoki,US Gendarmerie Nationale,1,3,,,,,,,RSSSF,rsssf:niger2018:401 ogol:6391613,,
 2017-18-0188,2017/18,Fase única,,24,2018-06-24,,JS Tahoua FC,Entente FC,1,1,,,,,,,RSSSF,rsssf:niger2018:402 ogol:6391614,,
-2017-18-0189,2017/18,Fase única,,24,2018-06-25,,Espoir FC,AS GNN,2,2,,,,,,,RSSSF,rsssf:niger2018:404 ogol:6391615,,
-2017-18-0190,2017/18,Fase única,,24,2018-06-25,,AS Douanes de Niamey,AS SONIDEP,0,0,,,,,,,RSSSF,rsssf:niger2018:405 ogol:6391616,,
-2017-18-0191,2017/18,Fase única,,24,2018-06-25,,AS FAN,ASN Nigelec,1,2,,,,,,,RSSSF,rsssf:niger2018:406 ogol:6391617,,
-2017-18-0192,2017/18,Fase única,,24,2018-06-25,,Jangorzo FC,Sahel SC,0,1,,,,,,,RSSSF,rsssf:niger2018:407 ogol:6391618,,
+2017-18-0189,2017/18,Fase única,,24,2018-06-25,,Espoir FC,AS GNN,2,2,,,,,,,RSSSF,rsssf:niger2018:404 ogol:6391615,,data incerta
+2017-18-0190,2017/18,Fase única,,24,2018-06-25,,AS Douanes de Niamey,AS SONIDEP,0,0,,,,,,,RSSSF,rsssf:niger2018:405 ogol:6391616,,data incerta
+2017-18-0191,2017/18,Fase única,,24,2018-06-25,,AS FAN,ASN Nigelec,1,2,,,,,,,RSSSF,rsssf:niger2018:406 ogol:6391617,,data incerta
+2017-18-0192,2017/18,Fase única,,24,2018-06-25,,Jangorzo FC,Sahel SC,0,1,,,,,,,RSSSF,rsssf:niger2018:407 ogol:6391618,,data incerta
 2017-18-0193,2017/18,Fase única,,25,2018-06-27,,AS SONIDEP,Espoir FC,2,0,,,,,,,RSSSF,rsssf:niger2018:411 ogol:6391619,,
 2017-18-0194,2017/18,Fase única,,25,2018-06-27,,Entente FC,US Gendarmerie Nationale,0,2,,,,,,,RSSSF,rsssf:niger2018:412 ogol:6391620,,
 2017-18-0195,2017/18,Fase única,,25,2018-06-28,,JS Tahoua FC,Racing FC de Boukoki,1,1,,,,,,,RSSSF,rsssf:niger2018:414 ogol:6391621,,
@@ -2194,7 +2194,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0004,2018/19,Fase única,,1,2018-12-29,,AS Police de Niamey,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger2019:50 ogol:6951433,,
 2018-19-0005,2018/19,Fase única,,1,2018-12-30,,AS FAN,Racing FC de Boukoki,2,0,,,,,,,RSSSF,rsssf:niger2019:52 ogol:6951434,,
 2018-19-0006,2018/19,Fase única,,1,2018-12-30,,AS SONIDEP,Sahel SC,2,1,,,,,,,RSSSF,rsssf:niger2019:53 ogol:6951435,,
-2018-19-0007,2018/19,Fase única,,1,2019-01-23,,Urana FC,Akokana FC,0,0,,,,,,,RSSSF,rsssf:niger2019:55 ogol:6951436,,
+2018-19-0007,2018/19,Fase única,,1,2019-01-23,,Urana FC,Akokana FC,0,0,,,,,,,RSSSF,rsssf:niger2019:55 ogol:6951436,,data incerta
 2018-19-0008,2018/19,Fase única,,2,2018-12-31,,Jangorzo FC,JS Tahoua FC,0,1,,,,,,,RSSSF,rsssf:niger2019:59 ogol:6951437,,
 2018-19-0009,2018/19,Fase única,,2,2019-01-04,,AS FAN,AS GNN,1,2,,,,,,,RSSSF,rsssf:niger2019:61 ogol:6951438,,
 2018-19-0010,2018/19,Fase única,,2,2019-01-05,,Sahel SC,AS Douanes de Niamey,1,1,,,,,,,RSSSF,rsssf:niger2019:63 ogol:6951439,,
@@ -2215,7 +2215,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0025,2018/19,Fase única,,4,2019-01-20,,Urana FC,Espoir FC,1,1,,,,,,,RSSSF,rsssf:niger2019:94 ogol:6951454,,
 2018-19-0026,2018/19,Fase única,,4,2019-01-20,,Akokana FC,JS Tahoua FC,1,0,,,,,,,RSSSF,rsssf:niger2019:95 ogol:6951455,,
 2018-19-0027,2018/19,Fase única,,4,2019-01-20,,AS FAN,Sahel SC,0,0,,,,,,,RSSSF,rsssf:niger2019:96 ogol:6951456,,
-2018-19-0028,2018/19,Fase única,,4,2019-01-23,,AS Police de Niamey,US Gendarmerie Nationale,2,0,,,,,,,RSSSF,rsssf:niger2019:98 ogol:6951457,,
+2018-19-0028,2018/19,Fase única,,4,2019-01-23,,AS Police de Niamey,US Gendarmerie Nationale,2,0,,,,,,,RSSSF,rsssf:niger2019:98 ogol:6951457,,data incerta
 2018-19-0029,2018/19,Fase única,,5,2019-01-26,,Akokana FC,Espoir FC,1,1,,,,,,,RSSSF,rsssf:niger2019:102 ogol:6951458,,data entre 26/01/2019 e 27/01/2019 (a página dá só o intervalo)
 2018-19-0030,2018/19,Fase única,,5,2019-01-26,,Urana FC,JS Tahoua FC,3,0,,,,,,,RSSSF,rsssf:niger2019:103 ogol:6951459,,data entre 26/01/2019 e 27/01/2019 (a página dá só o intervalo)
 2018-19-0031,2018/19,Fase única,,5,2019-01-26,,Sahel SC,AS Police de Niamey,2,3,,,,,,,RSSSF,rsssf:niger2019:104 ogol:6951460,,data entre 26/01/2019 e 27/01/2019 (a página dá só o intervalo)
@@ -2549,13 +2549,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0039,2020/21,Fase única,,6,2020-11-27,,JS Ader,AS Police de Niamey,0,1,,,,,,,RSSSF,rsssf:niger2021:114 ogol:8674874,,
 2020-21-0040,2020/21,Fase única,,6,2020-11-28,,Sahel SC,Olympic FC,0,1,,,,,,,RSSSF,rsssf:niger2021:116 ogol:8674875,,
 2020-21-0041,2020/21,Fase única,,6,2020-12-09,,US Gendarmerie Nationale,AS GNN,2,1,,,,,,,RSSSF,rsssf:niger2021:118 ogol:8674876,,
-2020-21-0042,2020/21,Fase única,,6,2020-12-16,,AS SONIDEP,Racing FC de Boukoki,1,1,,,,,,,RSSSF,rsssf:niger2021:120 ogol:8674877,,
+2020-21-0042,2020/21,Fase única,,6,2020-12-16,,AS SONIDEP,Racing FC de Boukoki,1,1,,,,,,,RSSSF,rsssf:niger2021:120 ogol:8674877,,data incerta
 2020-21-0043,2020/21,Fase única,,7,2020-12-01,,Racing FC de Boukoki,AS GNN,0,1,,,,,,,RSSSF,rsssf:niger2021:124 ogol:8674878,,
 2020-21-0044,2020/21,Fase única,,7,2020-12-03,,AS Police de Niamey,Espoir FC,0,1,,,,,,,RSSSF,rsssf:niger2021:126 ogol:8674879,,
 2020-21-0045,2020/21,Fase única,,7,2020-12-03,,AS FAN,Jangorzo FC,0,1,,,,,,,RSSSF,rsssf:niger2021:127 ogol:8674880,,
 2020-21-0046,2020/21,Fase única,,7,2020-12-04,,ASN Nigelec,Urana FC,1,0,,,,,,,RSSSF,rsssf:niger2021:129 ogol:8674881,,
 2020-21-0047,2020/21,Fase única,,7,2020-12-04,,AS Douanes de Niamey,JS Ader,2,0,,,,,,,RSSSF,rsssf:niger2021:130 ogol:8674882,,
-2020-21-0048,2020/21,Fase única,,7,2021-01-17,,Sahel SC,AS SONIDEP,0,1,,,,,,,RSSSF,rsssf:niger2021:132 ogol:8674883,,
+2020-21-0048,2020/21,Fase única,,7,2021-01-17,,Sahel SC,AS SONIDEP,0,1,,,,,,,RSSSF,rsssf:niger2021:132 ogol:8674883,,data incerta
 2020-21-0049,2020/21,Fase única,,7,2021-02-03,,Olympic FC,US Gendarmerie Nationale,1,1,,,,,,,RSSSF,rsssf:niger2021:134 ogol:8674884,,
 2020-21-0050,2020/21,Fase única,,8,,,AS Douanes de Niamey,Urana FC,1,0,,,,,,,RSSSF,rsssf:niger2021:138 ogol:8674885,,data entre 07/12/2020 e 09/12/2020 (a página dá só o intervalo)
 2020-21-0051,2020/21,Fase única,,8,,,ASN Nigelec,JS Ader,4,0,,,,,,,RSSSF,rsssf:niger2021:139 ogol:8674886,,data entre 07/12/2020 e 09/12/2020 (a página dá só o intervalo)
@@ -2563,10 +2563,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-21-0053,2020/21,Fase única,,8,,,AS FAN,Espoir FC,3,0,,,,,,,RSSSF,rsssf:niger2021:141 ogol:8674888,,data entre 07/12/2020 e 09/12/2020 (a página dá só o intervalo)
 2020-21-0054,2020/21,Fase única,,8,2020-12-14,,US Gendarmerie Nationale,AS SONIDEP,2,1,,,,,,,RSSSF,rsssf:niger2021:143 ogol:8674889,,
 2020-21-0055,2020/21,Fase única,,8,2020-12-14,,Sahel SC,Racing FC de Boukoki,0,1,,,,,,,RSSSF,rsssf:niger2021:144 ogol:8674890,,
-2020-21-0056,2020/21,Fase única,,8,2020-12-16,,AS GNN,Olympic FC,1,0,,,,,,,RSSSF,rsssf:niger2021:146 ogol:8674891,,
-2020-21-0057,2020/21,Fase única,,9,2020-12-16,,Espoir FC,Urana FC,2,1,,,,,,,RSSSF,rsssf:niger2021:150 ogol:8674892,,
-2020-21-0058,2020/21,Fase única,,9,2020-12-19,,AS GNN,AS FAN,2,0,,,,,,,RSSSF,rsssf:niger2021:152 ogol:8674893,,
-2020-21-0059,2020/21,Fase única,,9,2020-12-19,,JS Ader,Racing FC de Boukoki,1,2,,,,,,,RSSSF,rsssf:niger2021:153 ogol:8674894,,
+2020-21-0056,2020/21,Fase única,,8,2020-12-16,,AS GNN,Olympic FC,1,0,,,,,,,RSSSF,rsssf:niger2021:146 ogol:8674891,,data incerta
+2020-21-0057,2020/21,Fase única,,9,2020-12-16,,Espoir FC,Urana FC,2,1,,,,,,,RSSSF,rsssf:niger2021:150 ogol:8674892,,data incerta
+2020-21-0058,2020/21,Fase única,,9,2020-12-19,,AS GNN,AS FAN,2,0,,,,,,,RSSSF,rsssf:niger2021:152 ogol:8674893,,data incerta
+2020-21-0059,2020/21,Fase única,,9,2020-12-19,,JS Ader,Racing FC de Boukoki,1,2,,,,,,,RSSSF,rsssf:niger2021:153 ogol:8674894,,data incerta
 2020-21-0060,2020/21,Fase única,,9,2020-12-20,,AS Police de Niamey,Sahel SC,1,3,,,,,,,RSSSF,rsssf:niger2021:155 ogol:8674895,,
 2020-21-0061,2020/21,Fase única,,9,2020-12-21,,Jangorzo FC,Olympic FC,0,0,,,,,,,RSSSF,rsssf:niger2021:157 ogol:8674896,,
 2020-21-0062,2020/21,Fase única,,9,2020-12-26,,AS SONIDEP,AS Douanes de Niamey,0,1,,,,,,,RSSSF,rsssf:niger2021:159 ogol:8674897,,
@@ -2851,7 +2851,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-22-0159,2021/22,Fase única,,23,2022-03-15,,AS GNN,JS Tahoua FC,2,1,,,,,,,RSSSF,rsssf:niger2022:367 ogol:8750207,,
 2021-22-0160,2021/22,Fase única,,23,2022-03-16,,Olympic FC,AS Police de Niamey,1,0,,,,,,,RSSSF,rsssf:niger2022:369 ogol:8750208,,
 2021-22-0161,2021/22,Fase única,,23,2022-05-15,,Urana FC,US Gendarmerie Nationale,1,0,,,,,,,RSSSF,rsssf:niger2022:371 ogol:8750209,,
-2021-22-0162,2021/22,Fase única,,24,2022-03-16,,Urana FC,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger2022:375 ogol:8750210,,
+2021-22-0162,2021/22,Fase única,,24,2022-03-16,,Urana FC,AS Douanes de Niamey,0,0,,,,,,,RSSSF,rsssf:niger2022:375 ogol:8750210,,data incerta
 2021-22-0163,2021/22,Fase única,,24,2022-05-18,,ASN Nigelec,JS Tahoua FC,0,0,,,,,,,RSSSF,rsssf:niger2022:377 ogol:8750211,,
 2021-22-0164,2021/22,Fase única,,24,2022-05-18,,Akokana FC,US Gendarmerie Nationale,2,0,,,,,,,RSSSF,rsssf:niger2022:378 ogol:8750212,,
 2021-22-0165,2021/22,Fase única,,24,2022-05-21,,Olympic FC,AS FAN,2,1,,,,,,,RSSSF,rsssf:niger2022:380 ogol:8750213,,

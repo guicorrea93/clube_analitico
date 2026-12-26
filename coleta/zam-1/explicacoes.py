@@ -26,6 +26,12 @@ _SEM_DATA_FINAL_81 = {"data": None, "nota": "rodada final (\"Final Round\"), sem
 _SW_2017 = {"data": "2017-12-02", "nota": "data do Soccerway (a RSSSF não dá a data da rodada 38)",
             "motivo": "rodada 38 sem data na RSSSF: data do Soccerway (02/12/2017, mesmos placares; ZAM1-021)"}
 CORRIGE: dict[tuple[str, str], dict] = {
+    # 1972 (RC5-234): "[Aug 12?]" e o Mufulira Wanderers já joga em 12/08 (1-5 Kabwe Warriors, l.214): sem data
+    ("1972", "zamb72:218"): {"data": None,
+                             "nota": "data incerta: a página dá \"[Aug 12?]\", e o Mufulira Wanderers já joga em 12/08 "
+                                     "(1-5 Kabwe Warriors)",
+                             "motivo": "\"[Aug 12?]\" faria o Mufulira Wanderers jogar duas vezes no dia: sem data "
+                                       "(RC5-234)"},
     ("1981", "zamb81:18"): _SEM_DATA_FINAL_81,
     ("1981", "zamb81:19"): _SEM_DATA_FINAL_81,
     # 2000, Week 5: o mesmo jogo duas vezes na rodada (9 jogos), o 2º com a grafia "Nchanga Ranches" (ZAM1-011)
@@ -88,6 +94,11 @@ OBS_SOCCERWAY: dict[tuple[str, str], str] = {
     ("2018", "zamb2018:715"): "data no Soccerway: 05/09/2018 (fica a da RSSSF)",
     ("2019", "zamb2019:487"): "data no Soccerway: 14/04/2019 (fica a da RSSSF)",
     ("2020/21", "zamb2021:797"): "no Soccerway o mandante é o Zesco United (fica o mando da RSSSF)",
+}
+# observação de uma linha da classificação final: (temporada, clube) -> nota
+NOTA_CLASS: dict[tuple[str, str], str] = {
+    ("2013", "Red Arrows"): "ordem da RSSSF: 4º com 47 pontos, acima do Zanaco (49), sem nota que explique (ZAM1-025)",
+    ("2013", "Zanaco"): "ordem da RSSSF: 5º com 49 pontos, abaixo do Red Arrows (47), sem nota que explique (ZAM1-025)",
 }
 EXPLICACOES: dict[str, list[str]] = {
     "2006": ["Nkwazi não fecha com a tabela por um gol (27-36 x 28-37); sem terceira fonte (o ogol não tem a liga), os "

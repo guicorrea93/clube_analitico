@@ -150,7 +150,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0115,1972,Fase única,,,1972-08-12,,Mufulira Wanderers,Kabwe Warriors,1,5,,,,,,,RSSSF,rsssf:zamb72:214,,
 1972-0116,1972,Fase única,,,1972-08-12,,Kitwe United,Roan United,2,1,,,,,,,RSSSF,rsssf:zamb72:215,,
 1972-0117,1972,Fase única,,,1972-08-12,,City of Lusaka,Green Buffaloes,3,3,,,,,,,RSSSF,rsssf:zamb72:216,,
-1972-0118,1972,Fase única,,,1972-08-12,,Mufulira Wanderers,Ndola United,2,2,,,,,,,RSSSF,rsssf:zamb72:218,,
+1972-0118,1972,Fase única,,,,,Mufulira Wanderers,Ndola United,2,2,,,,,,,RSSSF,rsssf:zamb72:218,,"data incerta: a página dá ""[Aug 12?]"", e o Mufulira Wanderers já joga em 12/08 (1-5 Kabwe Warriors)"
 1972-0119,1972,Fase única,,,1972-08-19,,Kalulushi Modern Stars,Ndola United,3,0,,,,,,,RSSSF,rsssf:zamb72:221,,
 1972-0120,1972,Fase única,,,1972-08-19,,Nkana,Butondo Western Tigers,7,2,,,,,,,RSSSF,rsssf:zamb72:222,,
 1972-0121,1972,Fase única,,,1972-08-19,,Mufulira Blackpool,Lusaka Tigers,3,2,,,,,,,RSSSF,rsssf:zamb72:223,,
@@ -191,7 +191,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-0002,1981,Fase única,,,,,Green Buffaloes,Ndola United,6,0,,,,,,,RSSSF,rsssf:zamb81:18,,"rodada final (""Final Round""), sem data na página"
 1981-0003,1981,Fase única,,,,,Nkana,Power Dynamos,3,1,,,,,,,RSSSF,rsssf:zamb81:19,,"rodada final (""Final Round""), sem data na página"
 1982-0001,1982,Fase única,,,1982-05-02,,Red Arrows,Kabwe Warriors,0,1,,,,,,,RSSSF,rsssf:zamb82:15,,
-1982-0002,1982,Fase única,,,1982-05-07,,Kabwe Warriors,Power Dynamos,2,1,,,,,,,RSSSF,rsssf:zamb82:17,,
+1982-0002,1982,Fase única,,,1982-05-07,,Kabwe Warriors,Power Dynamos,2,1,,,,,,,RSSSF,rsssf:zamb82:17,,data incerta
 1982-0003,1982,Fase única,,,,,Power Dynamos,Strike Rovers,1,1,,,,,,,RSSSF,rsssf:zamb82:19,,
 1982-0004,1982,Fase única,,,1982-12-12,,Power Dynamos,Nkana,1,1,,,,,,,RSSSF,rsssf:zamb82:21,,
 1997-0001,1997,Fase única,,,,,Indeni,Lusaka Dynamos,1,0,,,,,,,RSSSF,rsssf:zamb97:40,,
@@ -520,13 +520,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0172,2000,Fase única,,22,2000-08-12,,Power Dynamos,NAPSA Stars,3,1,,,,,,,RSSSF,rsssf:zamb00:367,,
 2000-0173,2000,Fase única,,22,2000-08-12,,Lusaka Tigers,Indeni,0,3,,,,,,,RSSSF,rsssf:zamb00:369,,
 2000-0174,2000,Fase única,,22,2000-08-12,,Nkwiza,Kabwe Warriors,0,1,,,,,,,RSSSF,rsssf:zamb00:370,,
-2000-0175,2000,Fase única,,23,2000-08-19,,Nkana,Zamsure,1,0,,,,,,,RSSSF,rsssf:zamb00:375,,
-2000-0176,2000,Fase única,,23,2000-08-19,,Kabwe Warriors,Mufulira Wanderers,0,1,,,,,,,RSSSF,rsssf:zamb00:377,,
-2000-0177,2000,Fase única,,23,2000-08-19,,Green Buffaloes,Railway Express,2,0,,,,,,,RSSSF,rsssf:zamb00:379,,
-2000-0178,2000,Fase única,,23,2000-08-19,,Lusaka Dynamos,Roan United,0,2,,,,,,,RSSSF,rsssf:zamb00:381,,
-2000-0179,2000,Fase única,,23,2000-08-19,,Konkola Blades,Nchanga Rangers,2,1,,,,,,,RSSSF,rsssf:zamb00:383,,
-2000-0180,2000,Fase única,,23,2000-08-19,,NAPSA Stars,Zanaco,0,2,,,,,,,RSSSF,rsssf:zamb00:384,,
-2000-0181,2000,Fase única,,23,2000-08-19,,Indeni,Power Dynamos,0,0,,,,,,,RSSSF,rsssf:zamb00:386,,
+2000-0175,2000,Fase única,,23,2000-08-19,,Nkana,Zamsure,1,0,,,,,,,RSSSF,rsssf:zamb00:375,,data incerta
+2000-0176,2000,Fase única,,23,2000-08-19,,Kabwe Warriors,Mufulira Wanderers,0,1,,,,,,,RSSSF,rsssf:zamb00:377,,data incerta
+2000-0177,2000,Fase única,,23,2000-08-19,,Green Buffaloes,Railway Express,2,0,,,,,,,RSSSF,rsssf:zamb00:379,,data incerta
+2000-0178,2000,Fase única,,23,2000-08-19,,Lusaka Dynamos,Roan United,0,2,,,,,,,RSSSF,rsssf:zamb00:381,,data incerta
+2000-0179,2000,Fase única,,23,2000-08-19,,Konkola Blades,Nchanga Rangers,2,1,,,,,,,RSSSF,rsssf:zamb00:383,,data incerta
+2000-0180,2000,Fase única,,23,2000-08-19,,NAPSA Stars,Zanaco,0,2,,,,,,,RSSSF,rsssf:zamb00:384,,data incerta
+2000-0181,2000,Fase única,,23,2000-08-19,,Indeni,Power Dynamos,0,0,,,,,,,RSSSF,rsssf:zamb00:386,,data incerta
 2000-0182,2000,Fase única,,23,2000-11-25,,Nkwiza,Lusaka Tigers,2,1,,,,,,,RSSSF,rsssf:zamb00:388,,
 2000-0183,2000,Fase única,,24,2000-08-27,,Lusaka Tigers,Kabwe Warriors,1,2,,,,,,,RSSSF,rsssf:zamb00:393,,
 2000-0184,2000,Fase única,,24,2000-08-27,,Nkana,Railway Express,2,0,,,,,,,RSSSF,rsssf:zamb00:395,,
@@ -687,7 +687,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0101,2001,Fase única,,12,2001-06-23,,Kabwe Warriors,Lusaka City Council,0,0,,,,,,,RSSSF,rsssf:zamb01:256,,
 2001-0102,2001,Fase única,,12,2001-06-23,,Nkana,Ndola United,1,1,,,,,,,RSSSF,rsssf:zamb01:257,,
 2001-0103,2001,Fase única,,12,2001-06-23,,Green Buffaloes,Konkola Blades,1,2,,,,,,,RSSSF,rsssf:zamb01:259,,
-2001-0104,2001,Fase única,,12,,,Lusaka Dynamos,Roan United,,,,,emp,,,,RSSSF,rsssf:zamb01:261,,empate sem placar conhecido (a página diz só que foi empate); played later?
+2001-0104,2001,Fase única,,12,,,Lusaka Dynamos,Roan United,,,,,emp,,,,RSSSF,rsssf:zamb01:261,,empate sem placar conhecido (a página diz só que foi empate); played later?; depois de 23/06/2001
 2001-0105,2001,Fase única,,14,2001-06-30,,Red Arrows,Mufulira Wanderers,1,4,,,,,,,RSSSF,rsssf:zamb01:264,,
 2001-0106,2001,Fase única,,14,2001-06-30,,Nchanga Rangers,Power Dynamos,1,0,,,,,,,RSSSF,rsssf:zamb01:265,,
 2001-0107,2001,Fase única,,14,2001-06-30,,Indeni,Zanaco,2,1,,,,,,,RSSSF,rsssf:zamb01:266,,also reported 2-0

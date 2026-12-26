@@ -753,11 +753,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0129,2002/03,Primeira fase,,14,2003-03-08,,Manzini Wanderers,Mhlambanyatsi Rovers,0,0,,,,,,,RSSSF,rsssf:swaz03:274,,
 2002-03-0130,2002/03,Primeira fase,,14,2003-03-08,,Royal Leopards,Mhlume United,3,2,,,,,,,RSSSF,rsssf:swaz03:275,,
 2002-03-0131,2002/03,Desempate do título,,,2003-04-01,,Manzini Wanderers,Mhlambanyatsi Rovers,1,0,,,,,,,RSSSF,rsssf:swaz03:310 ogol:4818166,,
-2003-04-0001,2003/04,Fase única,,1,2003-09-19,,Mhlambanyatsi Rovers,Manzini Wanderers,0,0,,,,,,,RSSSF,rsssf:swaz04:32,,
-2003-04-0002,2003/04,Fase única,,1,2003-09-19,,Mhlume United,Mbabane Highlanders,0,3,,,,,,,RSSSF,rsssf:swaz04:33,,
-2003-04-0003,2003/04,Fase única,,1,2003-09-19,,Hub Sundowns,Mbabane Swallows,0,1,,,,,,,RSSSF,rsssf:swaz04:35,,
-2003-04-0004,2003/04,Fase única,,1,2003-09-19,,Green Mamba,Umbelebele,1,1,,,,,,,RSSSF,rsssf:swaz04:37,,
-2003-04-0005,2003/04,Fase única,,1,2003-09-19,,Manzini Sundowns,Moneni Pirates,0,0,,,,,,,RSSSF,rsssf:swaz04:39,,
+2003-04-0001,2003/04,Fase única,,1,2003-09-19,,Mhlambanyatsi Rovers,Manzini Wanderers,0,0,,,,,,,RSSSF,rsssf:swaz04:32,,data incerta
+2003-04-0002,2003/04,Fase única,,1,2003-09-19,,Mhlume United,Mbabane Highlanders,0,3,,,,,,,RSSSF,rsssf:swaz04:33,,data incerta
+2003-04-0003,2003/04,Fase única,,1,2003-09-19,,Hub Sundowns,Mbabane Swallows,0,1,,,,,,,RSSSF,rsssf:swaz04:35,,data incerta
+2003-04-0004,2003/04,Fase única,,1,2003-09-19,,Green Mamba,Umbelebele,1,1,,,,,,,RSSSF,rsssf:swaz04:37,,data incerta
+2003-04-0005,2003/04,Fase única,,1,2003-09-19,,Manzini Sundowns,Moneni Pirates,0,0,,,,,,,RSSSF,rsssf:swaz04:39,,data incerta
 2003-04-0006,2003/04,Fase única,,1,2004-03-11,,Young Buffaloes,Simunye FC,3,1,,,,,,,RSSSF,rsssf:swaz04:41,,
 2003-04-0007,2003/04,Fase única,,2,2003-09-24,,Hub Sundowns,Green Mamba,1,1,,,,,,,RSSSF,rsssf:swaz04:47,,
 2003-04-0008,2003/04,Fase única,,2,2003-09-25,,Mbabane Swallows,Manzini Sundowns,2,1,,,,,,,RSSSF,rsssf:swaz04:50,,
@@ -765,17 +765,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0010,2003/04,Fase única,,2,2003-09-26,,Manzini Wanderers,Moneni Pirates,1,0,,,,,,,RSSSF,rsssf:swaz04:55,,
 2003-04-0011,2003/04,Fase única,,2,2003-09-26,,Mbabane Highlanders,Umbelebele,1,0,,,,,,,RSSSF,rsssf:swaz04:57,,
 2003-04-0012,2003/04,Fase única,,2,2004-02-11,,Simunye FC,Mhlume United,0,2,,,,,,,RSSSF,rsssf:swaz04:60,,
-2003-04-0013,2003/04,Fase única,,3,2003-10-25,,Mhlambanyatsi Rovers,Green Mamba,2,0,,,,,,,RSSSF,rsssf:swaz04:64,,
-2003-04-0014,2003/04,Fase única,,3,2003-10-25,,Manzini Wanderers,Manzini Sundowns,1,0,,,,,,,RSSSF,rsssf:swaz04:66,,
-2003-04-0015,2003/04,Fase única,,3,2003-10-25,,Mbabane Highlanders,Mbabane Swallows,4,1,,,,,,,RSSSF,rsssf:swaz04:68,,
-2003-04-0016,2003/04,Fase única,,3,2003-10-25,,Hub Sundowns,Umbelebele,3,1,,,,,,,RSSSF,rsssf:swaz04:70,,
-2003-04-0017,2003/04,Fase única,,3,2003-10-25,,Mhlume United,Young Buffaloes,0,2,,,,,,,RSSSF,rsssf:swaz04:72,,
+2003-04-0013,2003/04,Fase única,,3,2003-10-25,,Mhlambanyatsi Rovers,Green Mamba,2,0,,,,,,,RSSSF,rsssf:swaz04:64,,data incerta
+2003-04-0014,2003/04,Fase única,,3,2003-10-25,,Manzini Wanderers,Manzini Sundowns,1,0,,,,,,,RSSSF,rsssf:swaz04:66,,data incerta
+2003-04-0015,2003/04,Fase única,,3,2003-10-25,,Mbabane Highlanders,Mbabane Swallows,4,1,,,,,,,RSSSF,rsssf:swaz04:68,,data incerta
+2003-04-0016,2003/04,Fase única,,3,2003-10-25,,Hub Sundowns,Umbelebele,3,1,,,,,,,RSSSF,rsssf:swaz04:70,,data incerta
+2003-04-0017,2003/04,Fase única,,3,2003-10-25,,Mhlume United,Young Buffaloes,0,2,,,,,,,RSSSF,rsssf:swaz04:72,,data incerta
 2003-04-0018,2003/04,Fase única,,3,2004-03-31,,Moneni Pirates,Simunye FC,2,0,,,,,,,RSSSF,rsssf:swaz04:75,"?, Makhosi ‘Sdakwa’ Matimela 2-0",
-2003-04-0019,2003/04,Fase única,,4,2003-10-11,,Manzini Wanderers,Hub Sundowns,0,1,,,,,,,RSSSF,rsssf:swaz04:80,,
-2003-04-0020,2003/04,Fase única,,4,2003-10-11,,Mbabane Swallows,Young Buffaloes,0,0,,,,,,,RSSSF,rsssf:swaz04:82,,
-2003-04-0021,2003/04,Fase única,,4,2003-10-11,,Manzini Sundowns,Mhlambanyatsi Rovers,0,3,,,,,,,RSSSF,rsssf:swaz04:83,,
-2003-04-0022,2003/04,Fase única,,4,2003-10-11,,Umbelebele,Mhlume United,0,1,,,,,,,RSSSF,rsssf:swaz04:85,,
-2003-04-0023,2003/04,Fase única,,4,2003-10-11,,Mbabane Highlanders,Moneni Pirates,1,0,,,,,,,RSSSF,rsssf:swaz04:87,,
+2003-04-0019,2003/04,Fase única,,4,2003-10-11,,Manzini Wanderers,Hub Sundowns,0,1,,,,,,,RSSSF,rsssf:swaz04:80,,data incerta
+2003-04-0020,2003/04,Fase única,,4,2003-10-11,,Mbabane Swallows,Young Buffaloes,0,0,,,,,,,RSSSF,rsssf:swaz04:82,,data incerta
+2003-04-0021,2003/04,Fase única,,4,2003-10-11,,Manzini Sundowns,Mhlambanyatsi Rovers,0,3,,,,,,,RSSSF,rsssf:swaz04:83,,data incerta
+2003-04-0022,2003/04,Fase única,,4,2003-10-11,,Umbelebele,Mhlume United,0,1,,,,,,,RSSSF,rsssf:swaz04:85,,data incerta
+2003-04-0023,2003/04,Fase única,,4,2003-10-11,,Mbabane Highlanders,Moneni Pirates,1,0,,,,,,,RSSSF,rsssf:swaz04:87,,data incerta
 2003-04-0024,2003/04,Fase única,,4,2004-04-21,,Simunye FC,Green Mamba,2,2,,,,,,,RSSSF,rsssf:swaz04:90,,
 2003-04-0025,2003/04,Fase única,,5,2003-11-16,,Mbabane Highlanders,Green Mamba,0,3,,,,,,,RSSSF,rsssf:swaz04:95,,
 2003-04-0026,2003/04,Fase única,,5,2003-11-16,,Manzini Sundowns,Hub Sundowns,2,1,,,,,,,RSSSF,rsssf:swaz04:97,,
@@ -814,11 +814,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0059,2003/04,Fase única,,10,,,Mbabane Highlanders,Mhlambanyatsi Rovers,1,0,,,,,,,RSSSF,rsssf:swaz04:185,,
 2003-04-0060,2003/04,Fase única,,10,2004-03-26,,Simunye FC,Mbabane Swallows,1,1,,,,,,,RSSSF,rsssf:swaz04:188,,
 2003-04-0061,2003/04,Fase única,,10,2004-01-15,,Manzini Wanderers,Simunye FC,1,3,,,,,,,RSSSF,rsssf:swaz04:195,,
-2003-04-0062,2003/04,Fase única,,11,2004-01-18,,Mbabane Swallows,Green Mamba,2,3,,,,,,,RSSSF,rsssf:swaz04:199,,
-2003-04-0063,2003/04,Fase única,,11,2004-01-18,,Umbelebele,Mhlambanyatsi Rovers,1,2,,,,,,,RSSSF,rsssf:swaz04:201,,
-2003-04-0064,2003/04,Fase única,,11,2004-01-18,,Hub Sundowns,Mhlume United,3,2,,,,,,,RSSSF,rsssf:swaz04:203,,
-2003-04-0065,2003/04,Fase única,,11,2004-01-18,,Manzini Sundowns,Simunye FC,1,4,,,,,,,RSSSF,rsssf:swaz04:205,,
-2003-04-0066,2003/04,Fase única,,11,2004-01-18,,Young Buffaloes,Moneni Pirates,3,1,,,,,,,RSSSF,rsssf:swaz04:208,,
+2003-04-0062,2003/04,Fase única,,11,2004-01-18,,Mbabane Swallows,Green Mamba,2,3,,,,,,,RSSSF,rsssf:swaz04:199,,data incerta
+2003-04-0063,2003/04,Fase única,,11,2004-01-18,,Umbelebele,Mhlambanyatsi Rovers,1,2,,,,,,,RSSSF,rsssf:swaz04:201,,data incerta
+2003-04-0064,2003/04,Fase única,,11,2004-01-18,,Hub Sundowns,Mhlume United,3,2,,,,,,,RSSSF,rsssf:swaz04:203,,data incerta
+2003-04-0065,2003/04,Fase única,,11,2004-01-18,,Manzini Sundowns,Simunye FC,1,4,,,,,,,RSSSF,rsssf:swaz04:205,,data incerta
+2003-04-0066,2003/04,Fase única,,11,2004-01-18,,Young Buffaloes,Moneni Pirates,3,1,,,,,,,RSSSF,rsssf:swaz04:208,,data incerta
 2003-04-0067,2003/04,Fase única,,12,2004-01-25,,Manzini Sundowns,Hub Sundowns,2,3,,,,,,,RSSSF,rsssf:swaz04:211,,
 2003-04-0068,2003/04,Fase única,,12,2004-01-25,,Mbabane Highlanders,Green Mamba,0,1,,,,,,,RSSSF,rsssf:swaz04:212,,
 2003-04-0069,2003/04,Fase única,,12,2004-01-25,,Mbabane Swallows,Moneni Pirates,0,0,,,,,,,RSSSF,rsssf:swaz04:213,,
@@ -1254,7 +1254,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0095,2006/07,Fase única,,16,2007-02-25,,Mbabane Highlanders,Manzini Wanderers,0,0,,,,,,,RSSSF,rsssf:swaz07:286,,
 2006-07-0096,2006/07,Fase única,,16,2007-02-25,,Hub Sundowns,Manzini Sundowns,0,3,,,,,,,RSSSF,rsssf:swaz07:287,,
 2006-07-0097,2006/07,Fase única,,16,2007-02-25,,Young Buffaloes,Mhlambanyatsi Rovers,2,2,,,,,,,RSSSF,rsssf:swaz07:289,,
-2006-07-0098,2006/07,Fase única,,17,2007-03-09,,Mhlambanyatsi Rovers,Eleven Men in Flight,0,0,,,,,,,RSSSF,rsssf:swaz07:294,,
+2006-07-0098,2006/07,Fase única,,17,2007-03-09,,Mhlambanyatsi Rovers,Eleven Men in Flight,0,0,,,,,,,RSSSF,rsssf:swaz07:294,,data incerta
 2006-07-0099,2006/07,Fase única,,17,2007-03-10,,Young Buffaloes,Manzini Sundowns,2,2,,,,,,,RSSSF,rsssf:swaz07:296,,
 2006-07-0100,2006/07,Fase única,,17,2007-03-10,,Royal Leopards,Green Mamba,2,3,,,,,,,RSSSF,rsssf:swaz07:299,,
 2006-07-0101,2006/07,Fase única,,17,2007-03-10,,Manzini Wanderers,Mbabane Swallows,0,1,,,,,,,RSSSF,rsssf:swaz07:302,,
@@ -1404,7 +1404,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0110,2007/08,Fase única,,18,2008-04-16,,Green Mamba,Mbabane Highlanders,1,1,,,,,,,RSSSF,rsssf:swaz08:335,,
 2007-08-0111,2007/08,Fase única,,18,2008-04-17,,Mbabane Swallows,Manzini Sundowns,1,1,,,,,,,RSSSF,rsssf:swaz08:338,,
 2007-08-0112,2007/08,Fase única,,18,2008-04-30,,Royal Leopards,Young Buffaloes,1,1,,,,,,,RSSSF,rsssf:swaz08:341,,
-2007-08-0113,2007/08,Fase única,,19,2008-04-18,,Midas Mbabane City,Mhlambanyatsi Rovers,0,3,,,,,,,RSSSF,rsssf:swaz08:346,,
+2007-08-0113,2007/08,Fase única,,19,2008-04-18,,Midas Mbabane City,Mhlambanyatsi Rovers,0,3,,,,,,,RSSSF,rsssf:swaz08:346,,data incerta
 2007-08-0114,2007/08,Fase única,,19,2008-04-19,,Umbelebele,Ubombo Sugar,0,1,,,,,,,RSSSF,rsssf:swaz08:348,,
 2007-08-0115,2007/08,Fase única,,19,2008-04-19,,Mbabane Highlanders,Eleven Men in Flight,1,1,,,,,,,RSSSF,rsssf:swaz08:350,,
 2007-08-0116,2007/08,Fase única,,19,2008-04-19,,Young Buffaloes,Green Mamba,0,1,,,,,,,RSSSF,rsssf:swaz08:352,,
@@ -1591,7 +1591,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0028,2009/10,Fase única,,5,2009-09-26,,Eleven Men in Flight,Mbabane Highlanders,1,0,,,,,,,RSSSF,rsssf:swaz2010:136,,
 2009-10-0029,2009/10,Fase única,,5,2009-09-27,,Manzini Wanderers,Green Mamba,2,1,,,,,,,RSSSF,rsssf:swaz2010:139,,
 2009-10-0030,2009/10,Fase única,,5,2009-09-27,,Mbabane Swallows,Malanti Chiefs,0,1,,,,,,,RSSSF,rsssf:swaz2010:141,,
-2009-10-0031,2009/10,Fase única,,6,2009-10-01,,Royal Leopards,Eleven Men in Flight,1,1,,,,,,,RSSSF,rsssf:swaz2010:146,,
+2009-10-0031,2009/10,Fase única,,6,2009-10-01,,Royal Leopards,Eleven Men in Flight,1,1,,,,,,,RSSSF,rsssf:swaz2010:146,,data incerta
 2009-10-0032,2009/10,Fase única,,6,2009-10-03,,Green Mamba,Mbabane Swallows,2,1,,,,,,,RSSSF,rsssf:swaz2010:148,,
 2009-10-0033,2009/10,Fase única,,6,2009-10-03,,Hub Sundowns,Young Buffaloes,0,2,,,,,,,RSSSF,rsssf:swaz2010:150,,
 2009-10-0034,2009/10,Fase única,,6,2009-10-03,,Mbabane Highlanders,Umbelebele,0,1,,,,,,,RSSSF,rsssf:swaz2010:152,,
@@ -1623,7 +1623,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0060,2009/10,Fase única,,10,2009-11-15,,Royal Leopards,Green Mamba,2,1,,,,,,,RSSSF,rsssf:swaz2010:220,,
 2009-10-0061,2009/10,Fase única,,11,2009-11-21,,Royal Leopards,Mhlambanyatsi Rovers,1,2,,,,,,,RSSSF,rsssf:swaz2010:225,,
 2009-10-0062,2009/10,Fase única,,11,2009-11-22,,Manzini Wanderers,Mbabane Swallows,1,1,,,,,,,RSSSF,rsssf:swaz2010:228,,
-2009-10-0063,2009/10,Fase única,,11,2009-11-25,,Hub Sundowns,Malanti Chiefs,0,3,,,,,,,RSSSF,rsssf:swaz2010:231,,
+2009-10-0063,2009/10,Fase única,,11,2009-11-25,,Hub Sundowns,Malanti Chiefs,0,3,,,,,,,RSSSF,rsssf:swaz2010:231,,data incerta
 2009-10-0064,2009/10,Fase única,,11,2009-11-26,,Eleven Men in Flight,Young Buffaloes,1,2,,,,,,,RSSSF,rsssf:swaz2010:234,,
 2009-10-0065,2009/10,Fase única,,11,2009-12-02,,Mbabane Highlanders,Green Mamba,3,0,,,,,,,RSSSF,rsssf:swaz2010:237,,
 2009-10-0066,2009/10,Fase única,,11,2009-12-02,,Moneni Pirates,Umbelebele,0,1,,,,,,,RSSSF,rsssf:swaz2010:239,,
@@ -3006,7 +3006,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0138,2018/19,Fase única,,20,2019-03-06,,Manzini Wanderers,Royal Leopards,0,2,,,,,,,RSSSF,rsssf:swaz2019:263 ogol:6905731,,
 2018-19-0139,2018/19,Fase única,,20,2019-03-06,,Mbabane Highlanders,Mbabane Citizens,3,0,,,,,,,RSSSF,rsssf:swaz2019:264 ogol:6905732,,
 2018-19-0140,2018/19,Fase única,,20,2019-03-06,,Moneni Pirates,Malanti Chiefs,0,0,,,,,,,RSSSF,rsssf:swaz2019:265 ogol:6905733,,
-2018-19-0141,2018/19,Fase única,,20,2019-03-24,,Tambuti,Vovovo,0,0,,,,,,,RSSSF,rsssf:swaz2019:267,,jogo repetido (o primeiro foi suspenso)
+2018-19-0141,2018/19,Fase única,,20,2019-03-24,,Tambuti,Vovovo,0,0,,,,,,,RSSSF,rsssf:swaz2019:267,,data incerta; jogo repetido (o primeiro foi suspenso)
 2018-19-0142,2018/19,Fase única,,21,2019-03-27,,Mbabane Highlanders,Vovovo,1,1,,,,,,,RSSSF,rsssf:swaz2019:270 ogol:6905735,,
 2018-19-0143,2018/19,Fase única,,21,2019-03-27,,Royal Leopards,Green Mamba,0,2,,,,,,,RSSSF,rsssf:swaz2019:271 ogol:6905736,,
 2018-19-0144,2018/19,Fase única,,21,2019-03-27,,Manzini Sea Birds,Young Buffaloes,1,3,,,,,,,RSSSF,rsssf:swaz2019:272 ogol:6905737,,

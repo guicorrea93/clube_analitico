@@ -376,7 +376,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial, 1975, 1976, 1977 e 1988 ("no competition"), 2000 e 2000/01, a 2026/27 (em andamento), as copas, a 2ª e a 3ª divisões e os torneios regionais.
 - **Edições sem jogos** (28): 1969, 1970, 1971, 1972, 1973, 1974, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2010/11, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -407,7 +407,7 @@ Código em `coleta/ben-1/`:
 | `ver.py` | Ajuda da conferência do campeonato do Benin: mostra os jogos entre dois clubes numa edição, com a linha da página e o |
 | `wiki_tabelas.py` | Wikipédia do campeonato do Benin: as tabelas dos artigos de temporada (data/coleta/ben-1/wikipedia/en_<temporada>.txt; |
 
-- Fontes baixadas: `data/coleta/ben-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/ben-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/ben-1/pacote/`; relatório: `docs/coleta/ben-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

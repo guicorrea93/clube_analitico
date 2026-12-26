@@ -42,6 +42,9 @@ NIVEL_FASE = {"": 0, "Eliminatórias": 1, "Grupo do rebaixamento": 0, "Desempate
 FONTE_TITULO: dict[str, str] = {}
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
+# edições sem o número de clubes (RC5-233): só o pódio da lista de campeões ou poucos resultados
+SEM_NUM_CLUBES = {"1961", "1967", "1968", "1969", "1970/71", "1973", "1975", "1976", "1977/78", "1994", "1995", "1996",
+                  "1997", "1998", "2000"}
 
 # classificação montada com mais de uma tabela publicada, na ordem ("página:linha"); os clubes que faltam vêm depois, pela
 # fase alcançada e pelos pontos (D-02). 1ª fase em grupos + fase final: a fase final dá as primeiras posições
@@ -274,7 +277,9 @@ def sw_conferir(e: Edicao, p: dict, log: list[str]) -> dict[int, dict]:
         gm, gv = (g["gv"], g["gm"]) if inv else (g["gm"], g["gv"])
         dif = j["esp"] == "" and g["gm"] is not None and j["gm"] is not None and (gm, gv) != (j["gm"], j["gv"])
         sem_dia = not j["j"].data or bool(j["j"].data_iv)   # (o jogo de intervalo da página vai sem data, D-228)
-        if (sem_dia and g["data"]) or dif:
+        # (também o mando invertido e a data diferente, que vão para a observação do jogo: CGO1-024)
+        outra_data = bool(g["data"] and j["j"].data and not sem_dia and g["data"][:10] != j["j"].data)
+        if (sem_dia and g["data"]) or dif or inv or outra_data:
             saida[k] = {"id": g["id"], "data": g["data"], "gm": gm, "gv": gv, "invertido": inv,
                         "sem_data": sem_dia and bool(g["data"]), "dif": dif}
     if casados:
@@ -624,6 +629,10 @@ def gravar(eds: list[dict]) -> None:
                 elif (swc["gm"], swc["gv"]) != (gm, gv) and swc["gm"] is not None and gm is not None:
                     obs.append(f"o Soccerway dá {swc['gm']}-{swc['gv']}{' (e o mando ao outro clube)' if swc['invertido'] else ''}; "
                                "fica o placar da RSSSF (as tabelas fecham com ele)")
+                elif swc["invertido"]:   # (CGO1-024)
+                    obs.append("o Soccerway dá o mando ao outro clube; fica o da RSSSF")
+                if data and swc["data"] and swc["data"][:10] != data:   # (CGO1-024)
+                    obs.append(f"o Soccerway dá {swc['data'][8:10]}/{swc['data'][5:7]}/{swc['data'][:4]}; fica a data da RSSSF")
             go = og["ligado"].get(idx[id(j)])
             if go and base != "ogol":
                 fonte_id += f" ogol:{go['id']}"
@@ -689,7 +698,10 @@ def gravar(eds: list[dict]) -> None:
         pv, pe, pd = e.pontos
         sistema = f"pontos {pv}-{pe}-{pd} (vitória, empate, derrota)" if pd or pe != 1 else ""
         obs_ed = "; ".join(x for x in (e.cancelada, e.obs, SEM_VICE.get(e.temporada, ""), sistema) if x)
-        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, len(final) or len(d["clubes"]), e.pontos_vitoria,
+        # (edições só com o pódio da lista ou poucos resultados: a página não diz quantos jogaram, o número fica vazio, e não
+        # o de linhas da classificação, 2 ou 3; RC5-233, como a zam-1 no ZAM1-023)
+        n_clubes = None if e.temporada in SEM_NUM_CLUBES else len(final) or len(d["clubes"])
+        L["edicoes"].append([e.temporada, e.ano_inicio, e.ano_fim, e.nome_oficial, n_clubes, e.pontos_vitoria,
                              # empate e derrota só quando não são 1 e 0 (vazias valem 1 e 0)
                              *(e.pontos[1:] if e.pontos[1:] != (1, 0) else ("", "")),
                              formato_, d["campeao"] or "", vice,

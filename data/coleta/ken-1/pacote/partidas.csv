@@ -1029,7 +1029,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0220,1992,Fase única,,,1992-09-19,,Kisumu Telkom,Bata Bullets,1,0,,,,,,,RSSSF,rsssf:kenya92:544,,
 1992-0221,1992,Fase única,,,1992-09-19,,Re-Union,Bandari de Mombasa,0,0,,,,,,,RSSSF,rsssf:kenya92:546,,
 1992-0222,1992,Fase única,,,,,Gor Mahia,Maziwa,1,0,,,,,,,RSSSF,rsssf:kenya92:549,,(in March or April)
-1993-0001,1993,Fase única,,,1993-04-03,,Bandari de Mombasa,Eldoret FC,,,,,vit_m,,,,RSSSF,rsssf:kenya93:38,,vitória do Bandari de Mombasa sem placar conhecido (a página diz só quem venceu)
+1993-0001,1993,Fase única,,,1993-04-03,,Bandari de Mombasa,Eldoret FC,,,,,vit_m,,,,RSSSF,rsssf:kenya93:38,,vitória do Bandari de Mombasa sem placar conhecido (a página diz só quem venceu); data incerta
 1995-0001,1995,Fase única,,,1995-02-25,,Mumias Sugar,Bandari de Mombasa,2,1,,,,,,,RSSSF,rsssf:kenya95:32,,
 1995-0002,1995,Fase única,,,1995-02-25,,Shabana,Reli FC,0,1,,,,,,,RSSSF,rsssf:kenya95:35,,
 1995-0003,1995,Fase única,,,1995-02-26,,Shabana,Bandari de Mombasa,2,0,,,,,,,RSSSF,rsssf:kenya95:37,,
@@ -1038,11 +1038,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0006,1995,Fase única,,,1995-02-26,,Sony Sugar,Reli FC,2,2,,,,,,,RSSSF,rsssf:kenya95:42,,
 1995-0007,1995,Fase única,,,,,Gor Mahia,Shabana,2,0,,,,,,,RSSSF,rsssf:kenya95:65,,
 1995-0008,1995,Fase única,,,,,Gor Mahia,Scarlet,2,0,,,,,,,RSSSF,rsssf:kenya95:68,,
-1995-0009,1995,Fase única,,,1995-07-15,,Lake Warriors,Ulinzi Stars,1,1,,,,,,,RSSSF,rsssf:kenya95:71,,
-1995-0010,1995,Fase única,,,1995-09-01,,Alaskan FC,AFC Leopards,1,0,,,,,,,RSSSF,rsssf:kenya95:83,,
-1995-0011,1995,Fase única,,,1995-09-01,,Bandari de Mombasa,Brooke Bond,0,1,,,,,,,RSSSF,rsssf:kenya95:84,,
-1995-0012,1995,Fase única,,,1995-09-02,,Alaskan FC,Brooke Bond,1,0,,,,,,,RSSSF,rsssf:kenya95:86,,
-1995-0013,1995,Fase única,,,1995-09-02,,Bandari de Mombasa,AFC Leopards,0,2,,,,,,,RSSSF,rsssf:kenya95:87,,
+1995-0009,1995,Fase única,,,1995-07-15,,Lake Warriors,Ulinzi Stars,1,1,,,,,,,RSSSF,rsssf:kenya95:71,,data incerta
+1995-0010,1995,Fase única,,,1995-09-01,,Alaskan FC,AFC Leopards,1,0,,,,,,,RSSSF,rsssf:kenya95:83,,data incerta
+1995-0011,1995,Fase única,,,1995-09-01,,Bandari de Mombasa,Brooke Bond,0,1,,,,,,,RSSSF,rsssf:kenya95:84,,data incerta
+1995-0012,1995,Fase única,,,1995-09-02,,Alaskan FC,Brooke Bond,1,0,,,,,,,RSSSF,rsssf:kenya95:86,,data incerta
+1995-0013,1995,Fase única,,,1995-09-02,,Bandari de Mombasa,AFC Leopards,0,2,,,,,,,RSSSF,rsssf:kenya95:87,,data incerta
 1995-0014,1995,Fase única,,,,,Gor Mahia,AFC Leopards,1,0,,,,,,,RSSSF,rsssf:kenya95:91,,
 1997-0001,1997,Fase única,,,,,AFC Leopards,Gor Mahia,1,1,,,,,,,RSSSF,rsssf:kenya97:17,,also for Jamhuri Day Cup
 1997-0002,1997,Fase única,,,,,Gor Mahia,AFC Leopards,1,0,,,,,,,RSSSF,rsssf:kenya97:24,,also for Kenyatta Day Cup; data entre 19/10/1997 e 20/10/1997 (a página dá só o intervalo)
@@ -1208,7 +1208,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0142,1998,Fase única,,19,,,Ulinzi Stars,Mumias Sugar,0,0,,,,,,,RSSSF,rsssf:kenya98:253,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
 1998-0143,1998,Fase única,,19,,,Shabana,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya98:254,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
 1998-0144,1998,Fase única,,19,,,Green Berets,Eldoret KCC,0,1,,,,,,,RSSSF,rsssf:kenya98:255,,data entre 18/07/1998 e 19/07/1998 (a página dá só o intervalo)
-1998-0145,1998,Fase única,,19,,,Chemelil Sugar,Gor Mahia,0,1,,,,,,,RSSSF,rsssf:kenya98:256,,played later
+1998-0145,1998,Fase única,,19,,,Chemelil Sugar,Gor Mahia,0,1,,,,,,,RSSSF,rsssf:kenya98:256,,played later; depois de 18/07/1998
 1998-0146,1998,Fase única,,20,,,Eldoret FC,AFC Leopards,3,0,,,,,,,RSSSF,rsssf:kenya98:260,,data entre 25/07/1998 e 26/07/1998 (a página dá só o intervalo)
 1998-0147,1998,Fase única,,20,,,Sony Sugar,Gor Mahia,0,0,,,,,,,RSSSF,rsssf:kenya98:261,,data entre 25/07/1998 e 26/07/1998 (a página dá só o intervalo)
 1998-0148,1998,Fase única,,20,,,Chemelil Sugar,Utalii FC,1,0,,,,,,,RSSSF,rsssf:kenya98:262,,data entre 25/07/1998 e 26/07/1998 (a página dá só o intervalo)
@@ -1246,7 +1246,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0180,1998,Fase única,,,1998-09-12,,AFC Leopards,Mumias Sugar,,,,,n/p,,,,RSSSF,rsssf:kenya98:317,,"first awarded 2-0; not played due to temporary suspension Mumias; award revoked, to be replayed"
 1998-0181,1998,Fase única,,,1998-09-13,,AFC Leopards,Ulinzi Stars,2,0,,,,,,,RSSSF,rsssf:kenya98:320,,
 1998-0182,1998,Fase única,,,1998-09-13,,Utalii FC,Kisumu Telkom,1,0,,,,,,,RSSSF,rsssf:kenya98:321,,
-1998-0183,1998,Fase única,,,1998-09-13,,Re-Union,Eldoret FC,1,0,,,,,,,RSSSF,rsssf:kenya98:322,,Sep 14?
+1998-0183,1998,Fase única,,,1998-09-14,,Re-Union,Eldoret FC,1,0,,,,,,,RSSSF,rsssf:kenya98:322,,data incerta
 1998-0184,1998,Fase única,,,1998-09-13,,Eldoret KCC,Chemelil Sugar,0,1,,,,,,,RSSSF,rsssf:kenya98:323,,
 1998-0185,1998,Fase única,,,1998-09-19,,Utalii FC,Ulinzi Stars,0,0,,,,,,,RSSSF,rsssf:kenya98:326,,
 1998-0186,1998,Fase única,,,1998-09-19,,Reli FC,Kisumu Telkom,1,1,,,,,,,RSSSF,rsssf:kenya98:327,,
@@ -1401,7 +1401,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0067,1999,Fase única,,8,1999-03-27,,Red Berets,Brooke Bond,2,2,,,,,,,RSSSF,rsssf:kenya99:137,,
 1999-0068,1999,Fase única,,8,1999-03-27,,Gor Mahia,Ulinzi Stars,0,1,,,,,,,RSSSF,rsssf:kenya99:138,,
 1999-0069,1999,Fase única,,8,1999-03-27,,Shabana,Utalii FC,2,0,,,,,,,RSSSF,rsssf:kenya99:139,,
-1999-0070,1999,Fase única,,8,,,Eldoret KCC,Kisumu Telkom,4,0,,,,,,,RSSSF,rsssf:kenya99:140,,played later
+1999-0070,1999,Fase única,,8,,,Eldoret KCC,Kisumu Telkom,4,0,,,,,,,RSSSF,rsssf:kenya99:140,,played later; depois de 27/03/1999
 1999-0071,1999,Fase única,,8,1999-03-28,,Oserian,KCB,3,1,,,,,,,RSSSF,rsssf:kenya99:143,,
 1999-0072,1999,Fase única,,8,1999-03-28,,Eldoret FC,Kisumu All Stars,3,0,,,,,,,RSSSF,rsssf:kenya99:144,,
 1999-0073,1999,Fase única,,8,,,Oserian,Eldoret KCC,0,4,,,,,,,RSSSF,rsssf:kenya99:146,,
@@ -1558,7 +1558,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0224,1999,Fase única,,30,,,Brooke Bond,Eldoret KCC,0,2,,,,,,,RSSSF,rsssf:kenya99:452,,data entre 18/09/1999 e 19/09/1999 (a página dá só o intervalo)
 1999-0225,1999,Fase única,,30,,,Shabana,Oserian,,,,,vit_m,,,,RSSSF,rsssf:kenya99:453,,vitória do Shabana sem placar conhecido (a página diz só quem venceu); data entre 18/09/1999 e 19/09/1999 (a página dá só o intervalo)
 1999-0226,1999,Fase única,,30,,,Kisumu All Stars,Ulinzi Stars,0,2,,,,,,,RSSSF,rsssf:kenya99:455,,data entre 18/09/1999 e 19/09/1999 (a página dá só o intervalo)
-1999-0227,1999,Fase única,,30,,,Gor Mahia,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya99:457,,Sep 22?; data entre 18/09/1999 e 19/09/1999 (a página dá só o intervalo)
+1999-0227,1999,Fase única,,30,1999-09-22,,Gor Mahia,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya99:457,,data incerta
 1999-0228,1999,Fase única,,31,,,Utalii FC,Eldoret KCC,,,,,vit_v,,,,RSSSF,rsssf:kenya99:460,,vitória do Eldoret KCC sem placar conhecido (a página diz só quem venceu)
 1999-0229,1999,Fase única,,31,,,Shabana,Brooke Bond,2,1,,,,,,,RSSSF,rsssf:kenya99:462,,
 1999-0230,1999,Fase única,,31,,,Kisumu Telkom,Gor Mahia,1,3,,,,,,,RSSSF,rsssf:kenya99:463,,
@@ -1567,7 +1567,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0233,1999,Fase única,,31,,,Tusker FC,Coast Stars,1,1,,,,,,,RSSSF,rsssf:kenya99:470,,
 1999-0234,1999,Fase única,,31,,,Shabana,Kisumu Telkom,1,0,,,,,,,RSSSF,rsssf:kenya99:471,,
 1999-0235,1999,Fase única,,31,,,Utalii FC,Mumias Sugar,1,1,,,,,,,RSSSF,rsssf:kenya99:472,,
-1999-0236,1999,Fase única,,31,,,Ulinzi Stars,Tusker FC,1,0,,,,,,,RSSSF,rsssf:kenya99:473,,Sep 29?
+1999-0236,1999,Fase única,,31,1999-09-29,,Ulinzi Stars,Tusker FC,1,0,,,,,,,RSSSF,rsssf:kenya99:473,,data incerta
 1999-0237,1999,Fase única,,32,,,Shabana,Ulinzi Stars,3,1,,,,,,,RSSSF,rsssf:kenya99:476,,
 1999-0238,1999,Fase única,,32,,,Coast Stars,Tusker FC,1,0,,,,,,,RSSSF,rsssf:kenya99:477,,
 1999-0239,1999,Fase única,,32,,,Mumias Sugar,Chemelil Sugar,0,0,,,,,,,RSSSF,rsssf:kenya99:478,,
@@ -1657,7 +1657,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0022,2000,Primeira fase,B,,,,KCB,Nakuru Police,2,0,,,,,,,RSSSF,rsssf:kenya00:102,,data entre 16/04/2000 e 17/04/2000 (a página dá só o intervalo)
 2000-0023,2000,Primeira fase,A,,,,Chemelil Sugar,Sony Sugar,3,2,,,,,,,RSSSF,rsssf:kenya00:103,,data entre 16/04/2000 e 17/04/2000 (a página dá só o intervalo)
 2000-0024,2000,Primeira fase,A,,,,Eldoret KCC,Ulinzi Stars,1,0,,,,,,,RSSSF,rsssf:kenya00:104,,data entre 16/04/2000 e 17/04/2000 (a página dá só o intervalo)
-2000-0025,2000,Primeira fase,B,,2000-04-29,,Nzoia Sugar,AFC Leopards,2,0,,,,,,,RSSSF,rsssf:kenya00:107,,Apr 15?
+2000-0025,2000,Primeira fase,B,,2000-04-15,,Nzoia Sugar,AFC Leopards,2,0,,,,,,,RSSSF,rsssf:kenya00:107,,data incerta
 2000-0026,2000,Primeira fase,B,,2000-04-29,,KCB,Eldoret FC,,,,,awd,,,,RSSSF,rsssf:kenya00:109,,decidido fora de campo; awd 3-0
 2000-0027,2000,Primeira fase,B,,2000-04-30,,AFC Leopards,Coast Stars,2,0,,,,,,,RSSSF,rsssf:kenya00:111,end Apr,
 2000-0028,2000,Primeira fase,A,,2000-04-30,,Ulinzi Stars,Tusker FC,2,0,,,,,,,RSSSF,rsssf:kenya00:113,,
@@ -2831,7 +2831,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0065,2004/05,Primeira fase,B,6,2004-10-30,,Chemelil Sugar,Thika United,0,0,,,,,,,RSSSF,rsssf:kenya05:220,,
 2004-05-0066,2004/05,Primeira fase,B,6,2004-10-30,,Securicor,Red Berets,0,1,,,,,,,RSSSF,rsssf:kenya05:221,,
 2004-05-0067,2004/05,Primeira fase,B,,2004-10-31,,Sony Sugar,Thika United,0,0,,,,,,,RSSSF,rsssf:kenya05:223,,
-2004-05-0068,2004/05,Primeira fase,A,,2004-11-03,,Shabana,Kisumu Telkom,2,1,,,,,,,RSSSF,rsssf:kenya05:227,,inferred
+2004-05-0068,2004/05,Primeira fase,A,,2004-11-03,,Shabana,Kisumu Telkom,2,1,,,,,,,RSSSF,rsssf:kenya05:227,,inferred; data incerta
 2004-05-0069,2004/05,Primeira fase,A,,2004-11-06,,Kangemi United,AFC Leopards,0,0,,,,,,,RSSSF,rsssf:kenya05:231,,
 2004-05-0070,2004/05,Primeira fase,B,,2004-11-06,,Nairobi City Stars,Administration Police,2,2,,,,,,,RSSSF,rsssf:kenya05:233,,
 2004-05-0071,2004/05,Primeira fase,A,,2004-11-07,,Shabana,Nzoia Sugar,1,0,,,,,,,RSSSF,rsssf:kenya05:236,,
@@ -3533,7 +3533,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0144,2006/07,Fase única,,,2007-05-13,,Kangemi United,Karuturi Sports,,,,,n/p,,,,RSSSF,rsssf:kenya07:450,,"jogo anulado (0-1); annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
 2006-07-0145,2006/07,Fase única,,,2007-05-19,,Mumias Sugar,Nairobi City Stars,,,,,n/p,,,,RSSSF,rsssf:kenya07:453,,"jogo anulado (4-3); annulled; dissolvido em junho de 2007, com todos os resultados anulados (""disbanded; all results annulled"")"
 2006-07-0146,2006/07,Fase única,,,2007-05-19,,Mathare Youth,Mahakama,1,2,,,,,,,RSSSF,rsssf:kenya07:454,,
-2006-07-0147,2006/07,Fase única,,,2007-05-19,,Sony Sugar,Coast Stars,2,0,,,,,,,RSSSF,rsssf:kenya07:455,,"later awarded 0-2?; o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 (""KCB therefore remain at the top level""): vale o placar de campo, como na tabela da página"
+2006-07-0147,2006/07,Fase única,,,,,Sony Sugar,Coast Stars,2,0,,,,,,,RSSSF,rsssf:kenya07:455,,"later awarded 0-2?; depois de 19/05/2007; o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 (""KCB therefore remain at the top level""): vale o placar de campo, como na tabela da página"
 2006-07-0148,2006/07,Fase única,,,2007-05-19,,Red Berets,Homegrown,1,0,,,,,,,RSSSF,rsssf:kenya07:456,,
 2006-07-0149,2006/07,Fase única,,,2007-05-20,,Agro-Chemical,Nairobi City Stars,0,1,,,,,,,RSSSF,rsssf:kenya07:458,,
 2006-07-0150,2006/07,Fase única,,,2007-05-23,,Mathare United,KCB,1,0,,,,,,,RSSSF,rsssf:kenya07:461,,
@@ -3603,83 +3603,83 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0214,2006/07,Fase única,,,2007-08-25,,Ulinzi Stars,Mathare United,0,0,,,,,,,RSSSF,rsssf:kenya07:565,,
 2006-07-0215,2006/07,Fase única,,,2007-08-26,,Chemelil Sugar,Nairobi City Stars,0,0,,,,,,,RSSSF,rsssf:kenya07:567,,
 2006-07-0216,2006/07,Fase única,,,2007-08-26,,Coast Stars,KCB,3,1,,,,,,,RSSSF,rsssf:kenya07:568,,
-2006-07-0217,2006/07,Fase única,,,2006-09-01,,Coast Stars,Mathare Youth,1,2,,,,,,,RSSSF,rsssf:kenya07:571,,
-2006-07-0218,2006/07,Fase única,,,2006-09-01,,Mahakama,Nairobi City Stars,2,1,,,,,,,RSSSF,rsssf:kenya07:572,,
-2006-07-0219,2006/07,Fase única,,,2006-09-02,,Agro-Chemical,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:574,,
-2006-07-0220,2006/07,Fase única,,,2006-09-02,,Homegrown,Gor Mahia,0,0,,,,,,,RSSSF,rsssf:kenya07:575,,
-2006-07-0221,2006/07,Fase única,,,2006-09-02,,Mathare United,Kangemi United,,,,,n/p,,,,RSSSF,rsssf:kenya07:576,,"decidido fora de campo; jogo anulado; awarded 2-0; abandoned at 1-1, Kangemi walked off; annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
-2006-07-0222,2006/07,Fase única,,,2006-09-02,,Red Berets,Thika United,1,0,,,,,,,RSSSF,rsssf:kenya07:577,,
-2006-07-0223,2006/07,Fase única,,,2006-09-09,,Homegrown,Chemelil Sugar,1,2,,,,,,,RSSSF,rsssf:kenya07:580,,
-2006-07-0224,2006/07,Fase única,,,2006-09-09,,Gor Mahia,Mahakama,1,3,,,,,,,RSSSF,rsssf:kenya07:581,,
-2006-07-0225,2006/07,Fase única,,,2006-09-09,,Agro-Chemical,Red Berets,3,1,,,,,,,RSSSF,rsssf:kenya07:582,,
-2006-07-0226,2006/07,Fase única,,,2006-09-15,,Agro-Chemical,Homegrown,3,0,,,,,,,RSSSF,rsssf:kenya07:585,,
-2006-07-0227,2006/07,Fase única,,,2006-09-15,,KCB,Nairobi City Stars,2,1,,,,,,,RSSSF,rsssf:kenya07:586,,
-2006-07-0228,2006/07,Fase única,,,2006-09-15,,Ulinzi Stars,Coast Stars,2,0,,,awd,,,,RSSSF,rsssf:kenya07:587,,decidido fora de campo; awarded 2-0; Coast Stars dns
-2006-07-0229,2006/07,Fase única,,,2006-09-16,,Tusker FC,Mathare Youth,0,1,,,,,,,RSSSF,rsssf:kenya07:589,,
-2006-07-0230,2006/07,Fase única,,,2006-09-16,,Karuturi Sports,Kangemi United,,,,,n/p,,,,RSSSF,rsssf:kenya07:590,,"jogo anulado (2-0); annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
-2006-07-0231,2006/07,Fase única,,,2006-09-22,,Karuturi Sports,Gor Mahia,2,0,,,,,,,RSSSF,rsssf:kenya07:593,,
-2006-07-0232,2006/07,Fase única,,,2006-09-22,,Sony Sugar,KCB,0,0,,,,,,,RSSSF,rsssf:kenya07:594,,
-2006-07-0233,2006/07,Fase única,,,2006-09-22,,Tusker FC,Mahakama,1,0,,,,,,,RSSSF,rsssf:kenya07:595,,
-2006-07-0234,2006/07,Fase única,,,2006-09-22,,Ulinzi Stars,Mathare Youth,2,1,,,,,,,RSSSF,rsssf:kenya07:596,,
-2006-07-0235,2006/07,Fase única,,,2006-09-23,,Coast Stars,Chemelil Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:598,,
-2006-07-0236,2006/07,Fase única,,,2006-09-23,,Mathare United,Homegrown,1,2,,,,,,,RSSSF,rsssf:kenya07:599,,
-2006-07-0237,2006/07,Fase única,,,2006-09-29,,Agro-Chemical,Sony Sugar,0,0,,,,,,,RSSSF,rsssf:kenya07:602,,
-2006-07-0238,2006/07,Fase única,,,2006-09-29,,Gor Mahia,Ulinzi Stars,0,2,,,,,,,RSSSF,rsssf:kenya07:603,,
-2006-07-0239,2006/07,Fase única,,,2006-09-29,,KCB,Karuturi Sports,1,2,,,,,,,RSSSF,rsssf:kenya07:604,,
-2006-07-0240,2006/07,Fase única,,,2006-09-30,,Chemelil Sugar,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:606,,
-2006-07-0241,2006/07,Fase única,,,2006-09-30,,Homegrown,Red Berets,2,0,,,,,,,RSSSF,rsssf:kenya07:607,,
-2006-07-0242,2006/07,Fase única,,,2006-09-30,,Kangemi United,Tusker FC,,,,,n/p,,,,RSSSF,rsssf:kenya07:608,,"jogo anulado (1-2); annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
-2006-07-0243,2006/07,Fase única,,,2006-09-30,,Thika United,Mahakama,0,0,,,,,,,RSSSF,rsssf:kenya07:609,,
-2006-07-0244,2006/07,Fase única,,,2006-10-06,,Chemelil Sugar,Mathare United,1,0,,,,,,,RSSSF,rsssf:kenya07:612,,
-2006-07-0245,2006/07,Fase única,,,2006-10-06,,Mathare Youth,Karuturi Sports,2,0,,,,,,,RSSSF,rsssf:kenya07:613,,
-2006-07-0246,2006/07,Fase única,,,2006-10-06,,KCB,Red Berets,3,3,,,,,,,RSSSF,rsssf:kenya07:614,,
-2006-07-0247,2006/07,Fase única,,,2006-10-07,,Ulinzi Stars,Homegrown,0,0,,,,,,,RSSSF,rsssf:kenya07:616,,
-2006-07-0248,2006/07,Fase única,,,2006-10-07,,Coast Stars,Nairobi City Stars,1,1,,,,,,,RSSSF,rsssf:kenya07:617,,"later awarded 2-0?; o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 (""KCB therefore remain at the top level""): vale o placar de campo, como na tabela da página"
-2006-07-0249,2006/07,Fase única,,,2006-10-07,,Agro-Chemical,Mathare United,0,1,,,,,,,RSSSF,rsssf:kenya07:618,,
-2006-07-0250,2006/07,Fase única,,,2006-10-07,,Thika United,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:619,,
-2006-07-0251,2006/07,Fase única,,,2006-10-13,,Sony Sugar,Homegrown,2,1,,,,,,,RSSSF,rsssf:kenya07:622,,
-2006-07-0252,2006/07,Fase única,,,2006-10-13,,Mathare Youth,Gor Mahia,1,2,,,,,,,RSSSF,rsssf:kenya07:623,,
-2006-07-0253,2006/07,Fase única,,,2006-10-13,,Tusker FC,Coast Stars,3,1,,,,,,,RSSSF,rsssf:kenya07:624,,
-2006-07-0254,2006/07,Fase única,,,2006-10-13,,Ulinzi Stars,Nairobi City Stars,1,1,,,,,,,RSSSF,rsssf:kenya07:625,,
-2006-07-0255,2006/07,Fase única,,,2006-10-14,,Kangemi United,KCB,,,,,n/p,,,,RSSSF,rsssf:kenya07:627,,"jogo anulado; Kangemi dns; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
-2006-07-0256,2006/07,Fase única,,,2006-10-14,,Mahakama,Coast Stars,3,3,,,,,,,RSSSF,rsssf:kenya07:628,,
-2006-07-0257,2006/07,Fase única,,,2006-10-14,,Red Berets,Chemelil Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:629,,
-2006-07-0258,2006/07,Fase única,,,2006-10-20,,Mahakama,KCB,0,2,,,,,,,RSSSF,rsssf:kenya07:634,,
-2006-07-0259,2006/07,Fase única,,,2006-10-20,,Sony Sugar,Mathare Youth,3,0,,,,,,,RSSSF,rsssf:kenya07:635,,
-2006-07-0260,2006/07,Fase única,,,2006-10-20,,Chemelil Sugar,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:636,,
-2006-07-0261,2006/07,Fase única,,,2006-10-21,,Thika United,Homegrown,2,0,,,,,,,RSSSF,rsssf:kenya07:638,,
-2006-07-0262,2006/07,Fase única,,,2006-10-21,,Mathare United,Gor Mahia,2,0,,,,,,,RSSSF,rsssf:kenya07:639,,
-2006-07-0263,2006/07,Fase única,,,2006-10-21,,Chemelil Sugar,Karuturi Sports,0,2,,,,,,,RSSSF,rsssf:kenya07:640,,
-2006-07-0264,2006/07,Fase única,,,2006-10-27,,Red Berets,Coast Stars,2,2,,,,,,,RSSSF,rsssf:kenya07:643,,
-2006-07-0265,2006/07,Fase única,,,2006-10-27,,Karuturi Sports,Tusker FC,2,2,,,,,,,RSSSF,rsssf:kenya07:644,,
-2006-07-0266,2006/07,Fase única,,,2006-10-27,,Gor Mahia,Agro-Chemical,1,0,,,,,,,RSSSF,rsssf:kenya07:645,,
-2006-07-0267,2006/07,Fase única,,,2006-10-27,,Thika United,Sony Sugar,1,1,,,,,,,RSSSF,rsssf:kenya07:646,,
-2006-07-0268,2006/07,Fase única,,,2006-10-28,,Homegrown,Nairobi City Stars,1,1,,,,,,,RSSSF,rsssf:kenya07:648,,
-2006-07-0269,2006/07,Fase única,,,2006-10-28,,KCB,Agro-Chemical,0,0,,,,,,,RSSSF,rsssf:kenya07:649,,
-2006-07-0270,2006/07,Fase única,,,2006-10-28,,Mathare United,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:650,,
-2006-07-0271,2006/07,Fase única,,,2006-10-28,,Ulinzi Stars,Chemelil Sugar,4,2,,,,,,,RSSSF,rsssf:kenya07:651,,
-2006-07-0272,2006/07,Fase única,,,2006-11-03,,Gor Mahia,Tusker FC,0,3,,,,,,,RSSSF,rsssf:kenya07:654,,
-2006-07-0273,2006/07,Fase única,,,2006-11-03,,Ulinzi Stars,Mahakama,0,2,,,awd,,,,RSSSF,rsssf:kenya07:655,,"decidido fora de campo; awarded 0-2, stadium unavailable"
-2006-07-0274,2006/07,Fase única,,,2006-11-03,,Nairobi City Stars,Karuturi Sports,1,1,,,,,,,RSSSF,rsssf:kenya07:656,,
-2006-07-0275,2006/07,Fase única,,,2006-11-04,,Sony Sugar,Red Berets,2,1,,,,,,,RSSSF,rsssf:kenya07:658,,
-2006-07-0276,2006/07,Fase única,,,2006-11-04,,KCB,Mathare United,0,1,,,,,,,RSSSF,rsssf:kenya07:659,,
-2006-07-0277,2006/07,Fase única,,,2006-11-04,,Mathare Youth,Homegrown,0,1,,,,,,,RSSSF,rsssf:kenya07:660,,
-2006-07-0278,2006/07,Fase única,,,2006-11-04,,Thika United,Coast Stars,0,2,,,awd,,,,RSSSF,rsssf:kenya07:661,,"decidido fora de campo; awarded 0-2, stadium unavailable"
-2006-07-0279,2006/07,Fase única,,,2006-11-07,,Sony Sugar,Gor Mahia,3,0,,,,,,,RSSSF,rsssf:kenya07:664,,
-2006-07-0280,2006/07,Fase única,,,2006-11-10,,Mahakama,Karuturi Sports,2,1,,,,,,,RSSSF,rsssf:kenya07:667,,
-2006-07-0281,2006/07,Fase única,,,2006-11-10,,Mathare United,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:668,,
-2006-07-0282,2006/07,Fase única,,,2006-11-10,,Gor Mahia,Chemelil Sugar,0,0,,,,,,,RSSSF,rsssf:kenya07:669,,
-2006-07-0283,2006/07,Fase única,,,2006-11-11,,Agro-Chemical,Ulinzi Stars,3,0,,,,,,,RSSSF,rsssf:kenya07:671,,
-2006-07-0284,2006/07,Fase única,,,2006-11-11,,Red Berets,Mathare Youth,1,1,,,,,,,RSSSF,rsssf:kenya07:672,,
-2006-07-0285,2006/07,Fase única,,,2006-11-11,,Nairobi City Stars,Thika United,1,1,,,,,,,RSSSF,rsssf:kenya07:673,,
-2006-07-0286,2006/07,Fase única,,,2006-11-11,,KCB,Tusker FC,2,3,,,,,,,RSSSF,rsssf:kenya07:674,,
-2006-07-0287,2006/07,Fase única,,,2006-11-17,,Chemelil Sugar,Agro-Chemical,0,1,,,,,,,RSSSF,rsssf:kenya07:677,,
-2006-07-0288,2006/07,Fase única,,,2006-11-17,,Coast Stars,Sony Sugar,1,1,,,,,,,RSSSF,rsssf:kenya07:678,,
-2006-07-0289,2006/07,Fase única,,,2006-11-17,,Mahakama,Mathare Youth,1,2,,,,,,,RSSSF,rsssf:kenya07:679,,
-2006-07-0290,2006/07,Fase única,,,2006-11-17,,Red Berets,Tusker FC,0,1,,,,,,,RSSSF,rsssf:kenya07:680,,
-2006-07-0291,2006/07,Fase única,,,2006-11-17,,Karuturi Sports,Ulinzi Stars,2,0,,,,,,,RSSSF,rsssf:kenya07:681,,
-2006-07-0292,2006/07,Fase única,,,2006-11-17,,Thika United,KCB,1,0,,,,,,,RSSSF,rsssf:kenya07:682,,
-2006-07-0293,2006/07,Fase única,,,2006-11-17,,Nairobi City Stars,Gor Mahia,2,2,,,,,,,RSSSF,rsssf:kenya07:683,,
+2006-07-0217,2006/07,Fase única,,,2007-09-01,,Coast Stars,Mathare Youth,1,2,,,,,,,RSSSF,rsssf:kenya07:571,,
+2006-07-0218,2006/07,Fase única,,,2007-09-01,,Mahakama,Nairobi City Stars,2,1,,,,,,,RSSSF,rsssf:kenya07:572,,
+2006-07-0219,2006/07,Fase única,,,2007-09-02,,Agro-Chemical,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:574,,
+2006-07-0220,2006/07,Fase única,,,2007-09-02,,Homegrown,Gor Mahia,0,0,,,,,,,RSSSF,rsssf:kenya07:575,,
+2006-07-0221,2006/07,Fase única,,,2007-09-02,,Mathare United,Kangemi United,,,,,n/p,,,,RSSSF,rsssf:kenya07:576,,"decidido fora de campo; jogo anulado; awarded 2-0; abandoned at 1-1, Kangemi walked off; annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
+2006-07-0222,2006/07,Fase única,,,2007-09-02,,Red Berets,Thika United,1,0,,,,,,,RSSSF,rsssf:kenya07:577,,
+2006-07-0223,2006/07,Fase única,,,2007-09-09,,Homegrown,Chemelil Sugar,1,2,,,,,,,RSSSF,rsssf:kenya07:580,,
+2006-07-0224,2006/07,Fase única,,,2007-09-09,,Gor Mahia,Mahakama,1,3,,,,,,,RSSSF,rsssf:kenya07:581,,
+2006-07-0225,2006/07,Fase única,,,2007-09-09,,Agro-Chemical,Red Berets,3,1,,,,,,,RSSSF,rsssf:kenya07:582,,
+2006-07-0226,2006/07,Fase única,,,2007-09-15,,Agro-Chemical,Homegrown,3,0,,,,,,,RSSSF,rsssf:kenya07:585,,
+2006-07-0227,2006/07,Fase única,,,2007-09-15,,KCB,Nairobi City Stars,2,1,,,,,,,RSSSF,rsssf:kenya07:586,,
+2006-07-0228,2006/07,Fase única,,,2007-09-15,,Ulinzi Stars,Coast Stars,2,0,,,awd,,,,RSSSF,rsssf:kenya07:587,,decidido fora de campo; awarded 2-0; Coast Stars dns
+2006-07-0229,2006/07,Fase única,,,2007-09-16,,Tusker FC,Mathare Youth,0,1,,,,,,,RSSSF,rsssf:kenya07:589,,
+2006-07-0230,2006/07,Fase única,,,2007-09-16,,Karuturi Sports,Kangemi United,,,,,n/p,,,,RSSSF,rsssf:kenya07:590,,"jogo anulado (2-0); annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
+2006-07-0231,2006/07,Fase única,,,2007-09-22,,Karuturi Sports,Gor Mahia,2,0,,,,,,,RSSSF,rsssf:kenya07:593,,
+2006-07-0232,2006/07,Fase única,,,2007-09-22,,Sony Sugar,KCB,0,0,,,,,,,RSSSF,rsssf:kenya07:594,,
+2006-07-0233,2006/07,Fase única,,,2007-09-22,,Tusker FC,Mahakama,1,0,,,,,,,RSSSF,rsssf:kenya07:595,,
+2006-07-0234,2006/07,Fase única,,,2007-09-22,,Ulinzi Stars,Mathare Youth,2,1,,,,,,,RSSSF,rsssf:kenya07:596,,
+2006-07-0235,2006/07,Fase única,,,2007-09-23,,Coast Stars,Chemelil Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:598,,
+2006-07-0236,2006/07,Fase única,,,2007-09-23,,Mathare United,Homegrown,1,2,,,,,,,RSSSF,rsssf:kenya07:599,,
+2006-07-0237,2006/07,Fase única,,,2007-09-29,,Agro-Chemical,Sony Sugar,0,0,,,,,,,RSSSF,rsssf:kenya07:602,,
+2006-07-0238,2006/07,Fase única,,,2007-09-29,,Gor Mahia,Ulinzi Stars,0,2,,,,,,,RSSSF,rsssf:kenya07:603,,
+2006-07-0239,2006/07,Fase única,,,2007-09-29,,KCB,Karuturi Sports,1,2,,,,,,,RSSSF,rsssf:kenya07:604,,
+2006-07-0240,2006/07,Fase única,,,2007-09-30,,Chemelil Sugar,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:606,,
+2006-07-0241,2006/07,Fase única,,,2007-09-30,,Homegrown,Red Berets,2,0,,,,,,,RSSSF,rsssf:kenya07:607,,
+2006-07-0242,2006/07,Fase única,,,2007-09-30,,Kangemi United,Tusker FC,,,,,n/p,,,,RSSSF,rsssf:kenya07:608,,"jogo anulado (1-2); annulled; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
+2006-07-0243,2006/07,Fase única,,,2007-09-30,,Thika United,Mahakama,0,0,,,,,,,RSSSF,rsssf:kenya07:609,,
+2006-07-0244,2006/07,Fase única,,,2007-10-06,,Chemelil Sugar,Mathare United,1,0,,,,,,,RSSSF,rsssf:kenya07:612,,
+2006-07-0245,2006/07,Fase única,,,2007-10-06,,Mathare Youth,Karuturi Sports,2,0,,,,,,,RSSSF,rsssf:kenya07:613,,
+2006-07-0246,2006/07,Fase única,,,2007-10-06,,KCB,Red Berets,3,3,,,,,,,RSSSF,rsssf:kenya07:614,,
+2006-07-0247,2006/07,Fase única,,,2007-10-07,,Ulinzi Stars,Homegrown,0,0,,,,,,,RSSSF,rsssf:kenya07:616,,
+2006-07-0248,2006/07,Fase única,,,,,Coast Stars,Nairobi City Stars,1,1,,,,,,,RSSSF,rsssf:kenya07:617,,"later awarded 2-0?; depois de 07/10/2007; o tribunal da KFF (IDAT) deu o jogo ao Coast Stars em 23/01/2008, mas a FIFA derrubou a decisão em 28/02/2008 (""KCB therefore remain at the top level""): vale o placar de campo, como na tabela da página"
+2006-07-0249,2006/07,Fase única,,,2007-10-07,,Agro-Chemical,Mathare United,0,1,,,,,,,RSSSF,rsssf:kenya07:618,,
+2006-07-0250,2006/07,Fase única,,,2007-10-07,,Thika United,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:619,,
+2006-07-0251,2006/07,Fase única,,,2007-10-13,,Sony Sugar,Homegrown,2,1,,,,,,,RSSSF,rsssf:kenya07:622,,
+2006-07-0252,2006/07,Fase única,,,2007-10-13,,Mathare Youth,Gor Mahia,1,2,,,,,,,RSSSF,rsssf:kenya07:623,,
+2006-07-0253,2006/07,Fase única,,,2007-10-13,,Tusker FC,Coast Stars,3,1,,,,,,,RSSSF,rsssf:kenya07:624,,
+2006-07-0254,2006/07,Fase única,,,2007-10-13,,Ulinzi Stars,Nairobi City Stars,1,1,,,,,,,RSSSF,rsssf:kenya07:625,,
+2006-07-0255,2006/07,Fase única,,,2007-10-14,,Kangemi United,KCB,,,,,n/p,,,,RSSSF,rsssf:kenya07:627,,"jogo anulado; Kangemi dns; desclassificado, com todos os resultados anulados (""disqualied; all results annulled"")"
+2006-07-0256,2006/07,Fase única,,,2007-10-14,,Mahakama,Coast Stars,3,3,,,,,,,RSSSF,rsssf:kenya07:628,,
+2006-07-0257,2006/07,Fase única,,,2007-10-14,,Red Berets,Chemelil Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:629,,
+2006-07-0258,2006/07,Fase única,,,2007-10-20,,Mahakama,KCB,0,2,,,,,,,RSSSF,rsssf:kenya07:634,,
+2006-07-0259,2006/07,Fase única,,,2007-10-20,,Sony Sugar,Mathare Youth,3,0,,,,,,,RSSSF,rsssf:kenya07:635,,
+2006-07-0260,2006/07,Fase única,,,2007-10-20,,Chemelil Sugar,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:636,,
+2006-07-0261,2006/07,Fase única,,,2007-10-21,,Thika United,Homegrown,2,0,,,,,,,RSSSF,rsssf:kenya07:638,,
+2006-07-0262,2006/07,Fase única,,,2007-10-21,,Mathare United,Gor Mahia,2,0,,,,,,,RSSSF,rsssf:kenya07:639,,
+2006-07-0263,2006/07,Fase única,,,2007-10-21,,Chemelil Sugar,Karuturi Sports,0,2,,,,,,,RSSSF,rsssf:kenya07:640,,
+2006-07-0264,2006/07,Fase única,,,2007-10-27,,Red Berets,Coast Stars,2,2,,,,,,,RSSSF,rsssf:kenya07:643,,
+2006-07-0265,2006/07,Fase única,,,2007-10-27,,Karuturi Sports,Tusker FC,2,2,,,,,,,RSSSF,rsssf:kenya07:644,,
+2006-07-0266,2006/07,Fase única,,,2007-10-27,,Gor Mahia,Agro-Chemical,1,0,,,,,,,RSSSF,rsssf:kenya07:645,,
+2006-07-0267,2006/07,Fase única,,,2007-10-27,,Thika United,Sony Sugar,1,1,,,,,,,RSSSF,rsssf:kenya07:646,,
+2006-07-0268,2006/07,Fase única,,,2007-10-28,,Homegrown,Nairobi City Stars,1,1,,,,,,,RSSSF,rsssf:kenya07:648,,
+2006-07-0269,2006/07,Fase única,,,2007-10-28,,KCB,Agro-Chemical,0,0,,,,,,,RSSSF,rsssf:kenya07:649,,
+2006-07-0270,2006/07,Fase única,,,2007-10-28,,Mathare United,Sony Sugar,2,1,,,,,,,RSSSF,rsssf:kenya07:650,,
+2006-07-0271,2006/07,Fase única,,,2007-10-28,,Ulinzi Stars,Chemelil Sugar,4,2,,,,,,,RSSSF,rsssf:kenya07:651,,
+2006-07-0272,2006/07,Fase única,,,2007-11-03,,Gor Mahia,Tusker FC,0,3,,,,,,,RSSSF,rsssf:kenya07:654,,
+2006-07-0273,2006/07,Fase única,,,2007-11-03,,Ulinzi Stars,Mahakama,0,2,,,awd,,,,RSSSF,rsssf:kenya07:655,,"decidido fora de campo; awarded 0-2, stadium unavailable"
+2006-07-0274,2006/07,Fase única,,,2007-11-03,,Nairobi City Stars,Karuturi Sports,1,1,,,,,,,RSSSF,rsssf:kenya07:656,,
+2006-07-0275,2006/07,Fase única,,,2007-11-04,,Sony Sugar,Red Berets,2,1,,,,,,,RSSSF,rsssf:kenya07:658,,
+2006-07-0276,2006/07,Fase única,,,2007-11-04,,KCB,Mathare United,0,1,,,,,,,RSSSF,rsssf:kenya07:659,,
+2006-07-0277,2006/07,Fase única,,,2007-11-04,,Mathare Youth,Homegrown,0,1,,,,,,,RSSSF,rsssf:kenya07:660,,
+2006-07-0278,2006/07,Fase única,,,2007-11-04,,Thika United,Coast Stars,0,2,,,awd,,,,RSSSF,rsssf:kenya07:661,,"decidido fora de campo; awarded 0-2, stadium unavailable"
+2006-07-0279,2006/07,Fase única,,,2007-11-07,,Sony Sugar,Gor Mahia,3,0,,,,,,,RSSSF,rsssf:kenya07:664,,
+2006-07-0280,2006/07,Fase única,,,2007-11-10,,Mahakama,Karuturi Sports,2,1,,,,,,,RSSSF,rsssf:kenya07:667,,
+2006-07-0281,2006/07,Fase única,,,2007-11-10,,Mathare United,Tusker FC,0,0,,,,,,,RSSSF,rsssf:kenya07:668,,
+2006-07-0282,2006/07,Fase única,,,2007-11-10,,Gor Mahia,Chemelil Sugar,0,0,,,,,,,RSSSF,rsssf:kenya07:669,,
+2006-07-0283,2006/07,Fase única,,,2007-11-11,,Agro-Chemical,Ulinzi Stars,3,0,,,,,,,RSSSF,rsssf:kenya07:671,,
+2006-07-0284,2006/07,Fase única,,,2007-11-11,,Red Berets,Mathare Youth,1,1,,,,,,,RSSSF,rsssf:kenya07:672,,
+2006-07-0285,2006/07,Fase única,,,2007-11-11,,Nairobi City Stars,Thika United,1,1,,,,,,,RSSSF,rsssf:kenya07:673,,
+2006-07-0286,2006/07,Fase única,,,2007-11-11,,KCB,Tusker FC,2,3,,,,,,,RSSSF,rsssf:kenya07:674,,
+2006-07-0287,2006/07,Fase única,,,2007-11-17,,Chemelil Sugar,Agro-Chemical,0,1,,,,,,,RSSSF,rsssf:kenya07:677,,
+2006-07-0288,2006/07,Fase única,,,2007-11-17,,Coast Stars,Sony Sugar,1,1,,,,,,,RSSSF,rsssf:kenya07:678,,
+2006-07-0289,2006/07,Fase única,,,2007-11-17,,Mahakama,Mathare Youth,1,2,,,,,,,RSSSF,rsssf:kenya07:679,,
+2006-07-0290,2006/07,Fase única,,,2007-11-17,,Red Berets,Tusker FC,0,1,,,,,,,RSSSF,rsssf:kenya07:680,,
+2006-07-0291,2006/07,Fase única,,,2007-11-17,,Karuturi Sports,Ulinzi Stars,2,0,,,,,,,RSSSF,rsssf:kenya07:681,,
+2006-07-0292,2006/07,Fase única,,,2007-11-17,,Thika United,KCB,1,0,,,,,,,RSSSF,rsssf:kenya07:682,,
+2006-07-0293,2006/07,Fase única,,,2007-11-17,,Nairobi City Stars,Gor Mahia,2,2,,,,,,,RSSSF,rsssf:kenya07:683,,
 2008-0001,2008,Fase única,,1,2008-03-01,,Agro-Chemical,Sony Sugar,1,1,,,,,,,RSSSF,rsssf:kenya08:43,,
 2008-0002,2008,Fase única,,1,2008-03-01,,Chemelil Sugar,Western Stima,1,0,,,,,,,RSSSF,rsssf:kenya08:44,,
 2008-0003,2008,Fase única,,1,2008-03-01,,Gor Mahia,KCB,0,1,,,,,,,RSSSF,rsssf:kenya08:45,,

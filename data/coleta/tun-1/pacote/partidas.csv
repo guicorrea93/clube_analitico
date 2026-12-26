@@ -2929,8 +2929,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0157,1996/97,Fase única,,23,1997-05-04,,JS Kairouan,CA Bizertin,0,0,,,,,,,RSSSF,rsssf:tun97:234,,
 1996-97-0158,1996/97,Fase única,,23,1997-05-04,,Océan Club de Kerkennah,AS Marsa,0,1,,,,,,,RSSSF,rsssf:tun97:235,,
 1996-97-0159,1996/97,Fase única,,23,1997-05-07,,Olympique du Kef,Club Africain,1,1,,,,,,,RSSSF,rsssf:tun97:236,,
-1996-97-0160,1996/97,Fase única,,23,1997-05-04,,Espérance de Tunis,Stade Tunisien,2,1,,,,,,,RSSSF,rsssf:tun97:237,,May 8?
-1996-97-0161,1996/97,Fase única,,23,1997-05-04,,Étoile du Sahel,ES Zarzis,2,1,,,,,,,RSSSF,rsssf:tun97:238,,May 8?
+1996-97-0160,1996/97,Fase única,,23,1997-05-08,,Espérance de Tunis,Stade Tunisien,2,1,,,,,,,RSSSF,rsssf:tun97:237,,data incerta
+1996-97-0161,1996/97,Fase única,,23,1997-05-08,,Étoile du Sahel,ES Zarzis,2,1,,,,,,,RSSSF,rsssf:tun97:238,,data incerta
 1996-97-0162,1996/97,Fase única,,24,1997-05-11,,CS Sfaxien,Étoile du Sahel,1,2,,,,,,,RSSSF,rsssf:tun97:241,,
 1996-97-0163,1996/97,Fase única,,24,1997-05-11,,Club Africain,Olympique Béja,2,1,,,,,,,RSSSF,rsssf:tun97:242,,
 1996-97-0164,1996/97,Fase única,,24,1997-05-11,,Stade Tunisien,Océan Club de Kerkennah,1,0,,,,,,,RSSSF,rsssf:tun97:243,,
@@ -2972,7 +2972,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0018,1997/98,Fase única,,3,1997-09-07,,AS Marsa,CO Transports,1,1,,,,,,,RSSSF,rsssf:tun98:54,,
 1997-98-0019,1997/98,Fase única,,3,1997-09-10,,Club Africain,JS Kairouan,3,2,,,,,,,RSSSF,rsssf:tun98:55,,
 1997-98-0020,1997/98,Fase única,,3,1997-09-10,,Espérance de Tunis,Stade Tunisien,4,1,,,,,,,RSSSF,rsssf:tun98:56,,
-1997-98-0021,1997/98,Fase única,,3,1997-09-07,,Étoile du Sahel,CO Médenine,3,1,,,,,,,RSSSF,rsssf:tun98:57,,Sep 11?
+1997-98-0021,1997/98,Fase única,,3,1997-09-11,,Étoile du Sahel,CO Médenine,3,1,,,,,,,RSSSF,rsssf:tun98:57,,data incerta
 1997-98-0022,1997/98,Fase única,,4,1997-09-14,,Espérance de Tunis,Olympique Béja,3,1,,,,,,,RSSSF,rsssf:tun98:60,,
 1997-98-0023,1997/98,Fase única,,4,1997-09-14,,CO Transports,Club Africain,1,1,,,,,,,RSSSF,rsssf:tun98:61,,
 1997-98-0024,1997/98,Fase única,,4,1997-09-14,,CS Hammam-Lif,ES Zarzis,1,1,,,,,,,RSSSF,rsssf:tun98:62,,
@@ -3104,7 +3104,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0150,1997/98,Fase única,,22,1998-03-22,,CS Hammam-Lif,AS Marsa,2,2,,,,,,,RSSSF,rsssf:tun98:224,,
 1997-98-0151,1997/98,Fase única,,22,1998-03-22,,CA Bizertin,Olympique Béja,0,0,,,,,,,RSSSF,rsssf:tun98:225,,
 1997-98-0152,1997/98,Fase única,,22,1998-03-25,,CS Sfaxien,Olympique du Kef,3,0,,,,,,,RSSSF,rsssf:tun98:226,,
-1997-98-0153,1997/98,Fase única,,22,1998-03-22,,JS Kairouan,Étoile du Sahel,1,0,,,,,,,RSSSF,rsssf:tun98:227,,Mar 26?
+1997-98-0153,1997/98,Fase única,,22,1998-03-26,,JS Kairouan,Étoile du Sahel,1,0,,,,,,,RSSSF,rsssf:tun98:227,,data incerta
 1997-98-0154,1997/98,Fase única,,22,1998-03-22,,ES Zarzis,CO Médenine,0,0,,,,,,,RSSSF,rsssf:tun98:228,,
 1997-98-0155,1997/98,Fase única,,23,1998-03-29,,Espérance de Tunis,CA Bizertin,3,0,,,,,,,RSSSF,rsssf:tun98:231,,
 1997-98-0156,1997/98,Fase única,,23,1998-03-29,,CS Sfaxien,Club Africain,0,0,,,,,,,RSSSF,rsssf:tun98:232,,
@@ -3168,20 +3168,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0032,1998/99,Primeira fase,B,4,,,Club Africain,ES Zarzis,2,1,,,,,,,RSSSF,rsssf:tun99:85,,data entre 12/09/1998 e 13/09/1998 (a página dá só o intervalo)
 1998-99-0033,1998/99,Primeira fase,A,5,,,CO Transports,CA Bizertin,3,1,,,,,,,RSSSF,rsssf:tun99:89,,data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
 1998-99-0034,1998/99,Primeira fase,A,5,,,CO Médenine,Olympique Béja,0,2,,,,,,,RSSSF,rsssf:tun99:90,,data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
-1998-99-0035,1998/99,Primeira fase,A,5,,,Espérance de Tunis,US Monastir,3,1,,,,,,,RSSSF,rsssf:tun99:91,,played later (Sep 23?); data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
-1998-99-0036,1998/99,Primeira fase,A,5,,,Stade Tunisien,Étoile du Sahel,0,2,,,,,,,RSSSF,rsssf:tun99:92,,played later (Sep 23?); data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
+1998-99-0035,1998/99,Primeira fase,A,5,1998-09-23,,Espérance de Tunis,US Monastir,3,1,,,,,,,RSSSF,rsssf:tun99:91,,played later (Sep 23?); data incerta
+1998-99-0036,1998/99,Primeira fase,A,5,1998-09-23,,Stade Tunisien,Étoile du Sahel,0,2,,,,,,,RSSSF,rsssf:tun99:92,,played later (Sep 23?); data incerta
 1998-99-0037,1998/99,Primeira fase,B,5,,,AS Marsa,JS Kairouan,1,0,,,,,,,RSSSF,rsssf:tun99:94,,data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
 1998-99-0038,1998/99,Primeira fase,B,5,,,CS Hammam-Lif,Club Africain,0,2,,,,,,,RSSSF,rsssf:tun99:95,,data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
 1998-99-0039,1998/99,Primeira fase,B,5,,,ES Béni Khalled,Olympique du Kef,2,1,,,,,,,RSSSF,rsssf:tun99:96,,data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
-1998-99-0040,1998/99,Primeira fase,B,5,,,CS Sfaxien,ES Zarzis,2,2,,,,,,,RSSSF,rsssf:tun99:97,,played later (Sep 23?); data entre 19/09/1998 e 20/09/1998 (a página dá só o intervalo)
+1998-99-0040,1998/99,Primeira fase,B,5,1998-09-23,,CS Sfaxien,ES Zarzis,2,2,,,,,,,RSSSF,rsssf:tun99:97,,played later (Sep 23?); data incerta
 1998-99-0041,1998/99,Primeira fase,A,6,,,US Monastir,Stade Tunisien,3,2,,,,,,,RSSSF,rsssf:tun99:101,,data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
 1998-99-0042,1998/99,Primeira fase,A,6,,,CA Bizertin,CO Médenine,4,1,,,,,,,RSSSF,rsssf:tun99:102,,data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
-1998-99-0043,1998/99,Primeira fase,A,6,,,Étoile du Sahel,CO Transports,1,0,,,,,,,RSSSF,rsssf:tun99:103,,played later
-1998-99-0044,1998/99,Primeira fase,A,6,,,Olympique Béja,Espérance de Tunis,1,1,,,,,,,RSSSF,rsssf:tun99:104,,Oct 14(?); data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
+1998-99-0043,1998/99,Primeira fase,A,6,,,Étoile du Sahel,CO Transports,1,0,,,,,,,RSSSF,rsssf:tun99:103,,played later; depois de 10/10/1998
+1998-99-0044,1998/99,Primeira fase,A,6,1998-10-14,,Olympique Béja,Espérance de Tunis,1,1,,,,,,,RSSSF,rsssf:tun99:104,,data incerta
 1998-99-0045,1998/99,Primeira fase,B,6,,,JS Kairouan,CS Hammam-Lif,1,1,,,,,,,RSSSF,rsssf:tun99:106,,data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
 1998-99-0046,1998/99,Primeira fase,B,6,,,Olympique du Kef,AS Marsa,1,3,,,,,,,RSSSF,rsssf:tun99:107,,data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
 1998-99-0047,1998/99,Primeira fase,B,6,,,ES Zarzis,ES Béni Khalled,1,0,,,,,,,RSSSF,rsssf:tun99:108,,data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
-1998-99-0048,1998/99,Primeira fase,B,6,,,Club Africain,CS Sfaxien,2,2,,,,,,,RSSSF,rsssf:tun99:109,,Oct 14(?); data entre 10/10/1998 e 11/10/1998 (a página dá só o intervalo)
+1998-99-0048,1998/99,Primeira fase,B,6,1998-10-14,,Club Africain,CS Sfaxien,2,2,,,,,,,RSSSF,rsssf:tun99:109,,data incerta
 1998-99-0049,1998/99,Primeira fase,A,7,,,Espérance de Tunis,CO Médenine,4,0,,,,,,,RSSSF,rsssf:tun99:113,,data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)
 1998-99-0050,1998/99,Primeira fase,A,7,,,CO Transports,US Monastir,1,1,,,,,,,RSSSF,rsssf:tun99:114,,data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)
 1998-99-0051,1998/99,Primeira fase,A,7,,,Stade Tunisien,Olympique Béja,2,0,,,,,,,RSSSF,rsssf:tun99:115,,data entre 17/10/1998 e 18/10/1998 (a página dá só o intervalo)
@@ -3309,7 +3309,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0173,1998/99,Fase final,,2,1999-02-07,,ES Zarzis,CA Bizertin,0,1,,,,,,,RSSSF,rsssf:tun99:264,,
 1998-99-0174,1998/99,Fase final,,2,1999-02-07,,Club Africain,Étoile du Sahel,2,2,,,,,,,RSSSF,rsssf:tun99:265,,
 1998-99-0175,1998/99,Fase final,,2,1999-02-07,,AS Marsa,US Monastir,0,0,,,,,,,RSSSF,rsssf:tun99:266,,
-1998-99-0176,1998/99,Fase final,,2,,,CS Sfaxien,Espérance de Tunis,0,0,,,,,,,RSSSF,rsssf:tun99:267,,played later?
+1998-99-0176,1998/99,Fase final,,2,,,CS Sfaxien,Espérance de Tunis,0,0,,,,,,,RSSSF,rsssf:tun99:267,,played later?; depois de 07/02/1999
 1998-99-0177,1998/99,Fase final,,3,1999-02-14,,CA Bizertin,Club Africain,3,2,,,,,,,RSSSF,rsssf:tun99:270,,
 1998-99-0178,1998/99,Fase final,,3,1999-02-14,,Étoile du Sahel,AS Marsa,2,0,,,,,,,RSSSF,rsssf:tun99:271,,
 1998-99-0179,1998/99,Fase final,,3,1999-02-14,,CS Sfaxien,ES Zarzis,3,1,,,,,,,RSSSF,rsssf:tun99:272,,

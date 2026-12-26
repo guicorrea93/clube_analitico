@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 8790 (8551 com placar); **gols:** 18410; **gols com autor:** 2293 (12%); **cartões:** 0.
 - **Clubes:** 131; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 832 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional do Quênia de 1961 a 2025/26, como a lista de campeões da RSSSF (Kenyan National Football League, Super League, Premier League): 62 campeões, e 1961 e 1971 (abandonados) e 2021/22 (anulada) sem campeão. 1962 não teve campeonato. De 2002/03 a 2006/07 houve ligas paralelas; em 2003/04, a liga oficial e o torneio de 8 clubes que deu o título ao Ulinzi Stars.
 
 ## 2. Edições, fontes e regras
@@ -384,11 +384,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1977: Kenya Farmers Association -10
 - 1977: Luo Union -8
 - 1977: Mwenge -4
-- 1977: Kisumu Black Mamba -3
 - 1977: Imara FC -4
 - 1977: Nakuru Wanderers -4
 - 1977: Western Stars -3
 - 1977: Kenya Prisons -4
+- 1977: Kisumu Black Mamba -3
 - 1977: Black Mamba -2
 - 1977: Black Stars (1964) -4
 - 1980: AFC Leopards -17
@@ -632,7 +632,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 1962 (sem campeonato), a liga rebelde de 2003/04, a 2026/27 (em andamento), as copas e as divisões de baixo.
 - **Edições sem jogos** (19): 1961, 1963, 1964, 1965, 1966, 1969, 1971, 1972, 1974, 1976, 1981, 1982, 1986, 1988, 1989, 1990, 1991, 1994, 1996.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -642,7 +642,7 @@ ano_inicio da temporada.
 - Decisões do Guilherme (16/12, opção A nas duas): 1961, 1971 (abandonados) e 2021/22 (anulada; o Tusker em 1º) sem campeão; 2003/04 com a liga oficial (KFF/STC) e o torneio de 8 clubes (Ulinzi Stars campeão), sem a liga rebelde. Pela RSSSF: 1969 (Nakuru All Stars) e 2002/03 (Ulinzi, depois do título cassado do Nzoia).
 - A lista de campeões da Wikipédia en copia a da RSSSF (diverge em 1969 e 2021/22). Artilheiros só em 2008 (duas fontes, COD1-009); autores dos gols em parte dos jogos; cartões, nenhum.
 - Identidades confirmadas pela Wikipédia en (25/12): AFC Leopards = Abaluhya; Tusker FC = Kenya Breweries; Ushuru = KRA; Karuturi Sports = Sher Agencies = Vegpro; Wazito FC = o Muhoroni Youth de 2023/24 (o de 2012 a 2022 separado); Mount Kenya United = Nakumatt; Nairobi City Stars = World Hope = Kawangware; Eldoret FC = Rivatex. Re-Union = Luo United, e o Luo Union fica separado, com 1964 e 1975 (decisão do Guilherme, 26/12). Ainda a conferir: Kisumu Telkom = Kisumu Posta; o Eldorado de agosto de 1987 = Eldoret KCC. Nomes com a cidade ou o ano: Bandari de Mombasa, Caledonians de Nairobi, Black Stars (1964), Brazil (1965).
-- Pesquisa de 25/12 aplicada (A1, A3, B1, B2, B5, B8, B9, D1; A2, A4, B3, B4, B6, B7 como nota). Seguem abertos: 2005/06, onde Sony e Tusker não fecham e não há fonte; jogos que faltam de 1998 a 2000 e em 2002; 2001 com 8 linhas que não fecham (a tabela "based on known results" conta os 2 abandonados, que seguem sem valer). Dúvidas sem 3ª fonte: Coast Stars x Rivatex de 1999 (abandonado ou 2-1), Re-Union x Coast Stars de 2002 (1-2 ou 0-2), Mumias x Kangemi três vezes em 2004/05. 2006/07: os jogos de set. a nov. de 2007 saem com o ano de 2006 (falta ajuste por linha). 1999: Red Berets e Kisumu All Stars rebaixados pela página, ainda sem a situação.
+- Pesquisa de 25/12 aplicada (A1, A3, B1, B2, B5, B8, B9, D1; A2, A4, B3, B4, B6, B7 como nota). Seguem abertos: 2005/06, onde Sony e Tusker não fecham e não há fonte; jogos que faltam de 1998 a 2000 e em 2002; 2001 com 8 linhas que não fecham (a tabela "based on known results" conta os 2 abandonados, que seguem sem valer). Dúvidas sem 3ª fonte: Coast Stars x Rivatex de 1999 (abandonado ou 2-1), Re-Union x Coast Stars de 2002 (1-2 ou 0-2), Mumias x Kangemi três vezes em 2004/05. 2006/07: os jogos de set. a nov. de 2007 saem com o ano de 2006 (corrigido em 26/12: ANO_FIM_DA_LINHA no ler_rsssf.py). 1999: Red Berets e Kisumu All Stars rebaixados pela página, ainda sem a situação.
 
 ## 10. Arquivos e comandos
 
@@ -660,11 +660,11 @@ Código em `coleta/ken-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão do Quênia, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional do Quênia e grava o pacote em data/coleta/ken-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/ken-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/ken-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/ken-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/ken-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/ken-1/pacote/`; relatório: `docs/coleta/ken-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

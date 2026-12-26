@@ -331,7 +331,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - W.O./pontos para o mandante — Polisi Morogoro Bandari (2002-05-08): bt; by 1 goal; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Arusha FC Nazareth (2002-05-08): bt; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
 - W.O./pontos para o mandante — Mji Mpwapwa Kariakoo (2002-05-08): bt; by 1 goal; data entre 08/05/2002 e 11/05/2002 (a página dá só o intervalo)
-- W.O./pontos para o mandante — Simba Polisi Morogoro (2002-05-11): bt; May 25; by 1 goal; data entre 11/05/2002 e 14/05/2002 (a página dá só o intervalo)
+- W.O./pontos para o mandante — Simba Polisi Morogoro (2002-05-25): bt; by 1 goal
 - W.O./pontos para o mandante — Arusha FC Reli Morogoro (2002-06-01): bt; data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
 - W.O./pontos para o visitante — KJ44 Karume Rangers Vijana (2002-06-01): lt; data entre 01/06/2002 e 02/06/2002 (a página dá só o intervalo)
 - W.O./pontos para o mandante — KJ977 Meru Warriors CDA Dodoma (2002-06-07): bt; by 1 goal
@@ -416,7 +416,7 @@ Gerado por `python coleta/tan-1/importar.py`. Pacote em `data/coleta/tan-1/pacot
 - anulado — Reli Kigoma 1-0 KJ44 Karume Rangers (2004-05-31): annulled; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Moro United Pallsons (2004-06-13): o Pallsons desistiu em 3/6; a campanha foi anulada
 - anulado — Mji Mpwapwa Kariakoo (2004-06-16): o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
-- anulado — Reli Kigoma Bandari (2004-06-06): Reli dns; o Reli foi desclassificado em 5/7; a campanha foi anulada
+- anulado — Reli Kigoma Bandari (2004-06-06): Reli dns; data incerta; o Reli foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Mtibwa Sugar Pallsons (2004-06-19): o Pallsons desistiu em 3/6; a campanha foi anulada
 - anulado — Simba Kariakoo (2004-06-20): in Shinyanga; o Kariakoo foi desclassificado em 5/7; a campanha foi anulada
 - anulado — Tanzania Prisons Reli Kigoma (2004-06-30): o Reli foi desclassificado em 5/7; a campanha foi anulada

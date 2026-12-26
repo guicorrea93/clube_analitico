@@ -314,7 +314,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 1989, 1990, 1992 e 1993 (não disputados), a 2026/27 (em andamento), a Super Ligue (2017 a 2019), a Coupe du 27 Juin, a supercopa e a 2ª e a 3ª divisões.
 - **Edições sem jogos** (12): 1987, 1988, 1991, 1994, 1995, 1996, 1996/97, 1997/98, 1998/99, 1999/00, 2008/09, 2009/10.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -345,7 +345,7 @@ Código em `coleta/dji-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/dji-1/wikipedia/en_<temporada>.txt; de |
 
-- Fontes baixadas: `data/coleta/dji-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/dji-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/dji-1/pacote/`; relatório: `docs/coleta/dji-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3808 (3719 com placar); **gols:** 8152; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 362 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional do Níger (Championnat National, Ligue 1, Superligue) de 1966 a 2025/26, como a lista de campeões da RSSSF: 55 campeões e 2019/20 sem campeão (abandonada e anulada pela Covid-19). A era colonial (1952/53 a 1955/56) e os anos sem campeonato (1972, 1979, 1995 e 2002) ficam de fora. De 1966 a 1987 e em 1990, só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -396,7 +396,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial, 1960 a 1965 (nada conhecido), 1972, 1979 e 1995 ("no competition"), 2002 (cancelado por falta de dinheiro), 2026/27 (em andamento), a Coupe Nationale, a Super Coupe, as copas da liga de Niamey de 2001, a 2ª divisão, as ligas regionais e a repescagem com a 2ª divisão.
 - **Edições sem jogos** (28): 1966, 1967, 1968, 1969, 1970, 1971, 1973, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1994, 1999, 2000.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -427,7 +427,7 @@ Código em `coleta/nig-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/nig-1/wikipedia/en_<temporada>.txt: só de |
 
-- Fontes baixadas: `data/coleta/nig-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/nig-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/nig-1/pacote/`; relatório: `docs/coleta/nig-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

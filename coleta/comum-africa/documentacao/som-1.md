@@ -335,7 +335,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial (1933 a 1946/47) e a tutela da ONU (1950/51 a 1959/60); 1961-66, 1974/75 e 2008/09 (campeão desconhecido); 1991-93 e 1996-97 (não jogados); a 2026/27; os resultados soltos de 2002, de 2003 e do Feynuus em 2009/10; o amistoso do Elman de maio de 2006; as copas, a 2ª e a 3ª divisões, os torneios entre estados e regiões e as ligas de Puntland e de Jubbaland.
 - **Edições sem jogos** (33): 1967, 1968, 1969, 1970, 1971, 1971/72, 1972/73, 1973/74, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1994, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2007, 2009/10.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -366,7 +366,7 @@ Código em `coleta/som-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/som-1/wikipedia/en_<temporada>.txt; sem tabela |
 
-- Fontes baixadas: `data/coleta/som-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/som-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/som-1/pacote/`; relatório: `docs/coleta/som-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

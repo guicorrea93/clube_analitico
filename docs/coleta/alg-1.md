@@ -414,7 +414,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg79:26: USM Alger tabela [26, 7, 8, 11, 27, 38] jogos [26, 6, 9, 11, 27, 38] — a Wikipédia traz [26, 7, 8, 11, 30, 40]
 - tabela publicada x jogos — alg79:26: CA Batna tabela [26, 6, 9, 11, 18, 23] jogos [26, 7, 9, 10, 18, 21] — a Wikipédia traz [26, 6, 9, 11, 17, 30]
 - tabela publicada x jogos — alg79:26: CS Constantine tabela [26, 5, 10, 11, 21, 35] jogos [26, 5, 11, 10, 20, 35] — a Wikipédia traz [26, 5, 10, 11, 21, 32]
-- decidido fora de campo — CA Batna USM El Harrach (1979-01-19): Apr 20; awarded 0-3, originally 1-0
+- decidido fora de campo — CA Batna USM El Harrach (1979-04-20): awarded 0-3, originally 1-0
 
 ### 1979/80
 
@@ -766,10 +766,9 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 - tabela publicada x jogos — alg98:32: CR Belouizdad tabela [14, 5, 2, 7, 17, 19] jogos [14, 5, 2, 7, 18, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:44: JS Kabylie tabela [14, 6, 4, 4, 14, 11] jogos [13, 6, 4, 3, 14, 8] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg98:44: USM Blida tabela [14, 1, 9, 4, 9, 13] jogos [13, 0, 9, 4, 6, 13] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
-- data diferente no ogol — WA Boufarik x USM Blida: RSSSF 1998-06-11, ogol 1998-06-18; fica a da RSSSF
 - decidido fora de campo — CS Constantine MO Constantine (1998-01-01): CSC withdrew; awarded 0-3
 - decidido fora de campo — MC Oran CS Constantine (1998-01-08): awarded 0-3, because of ineligible players MCO Amrane and Ait Zeggache; orginally 2-0
-- decidido fora de campo — MO Constantine CS Constantine (1998-04-16): Apr 17; awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0
+- decidido fora de campo — MO Constantine CS Constantine (1998-04-17): awarded 0-3, because of ineligible players MOC Berrahou and Senouci originally 0-0
 - decidido fora de campo — US Chaouia CA Batna (1998-05-14): awarded 0-3 because of ineligible player USC, Allaoua Edhaoui, originally 1-0: Allaoua 80'
 - abandonado/suspenso, sem valer — USM El Harrach CS Constantine (1998-06-11): awarded 3-0, abandoned in 80' at 1-0; data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
 - abandonado/suspenso, sem valer — USM Blida JS Kabylie (1998-06-11): awarded 3-0 abandoned in 33' at 1-1: Zane 16'; Kherroubi 13'; data entre 11/06/1998 e 12/06/1998 (a página dá só o intervalo)
@@ -778,7 +777,7 @@ Gerado por `python coleta/alg-1/importar.py`. Pacote em `data/coleta/alg-1/pacot
 ### 1998/99
 
 - a lista de jogos da página não fecha com a tabela final da mesma página em alguns clubes (placar ou resultado trocado, jogo repetido ou faltando); o ogol (desde 1985/86) repete os placares da RSSSF e a tabela da Wikipédia quase sempre confirma a da RSSSF: nenhum placar foi mudado, a classificação é a tabela publicada e o relatório aponta o jogo provável
-- ogol: 354 jogos casados (edição 27420 do ogol, 365 jogos)
+- ogol: 350 jogos casados (edição 27420 do ogol, 365 jogos)
 - tabela publicada x jogos — alg99:28: JS Kabylie tabela [26, 16, 4, 6, 49, 17] jogos [26, 16, 4, 6, 49, 16] — a tabela da Wikipédia fecha com os jogos: erro de digitação da tabela da RSSSF (a classificação usa os números dos jogos)
 - tabela publicada x jogos — alg99:47: CR Belouizdad tabela [26, 16, 5, 5, 44, 22] jogos [26, 16, 5, 5, 44, 20] — a tabela da Wikipédia confirma a da RSSSF: algum placar do clube está diferente na fonte dos jogos
 - tabela publicada x jogos — alg99:47: WA Tlemcen tabela [25, 14, 5, 6, 37, 17] jogos [25, 14, 5, 6, 37, 18] — a Wikipédia traz [26, 15, 5, 6, 40, 17]

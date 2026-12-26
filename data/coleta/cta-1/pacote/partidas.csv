@@ -312,8 +312,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0042,2006,Fase única,,10,2006-06-02,,DFC8,Espérance du 5e Arrondissement,2,0,,,,,,,RSSSF,rsssf:cafr06:118,,
 2006-0043,2006,Fase única,,10,2006-06-03,,Anges de Fatima,TP USCA,3,0,,,,,,,RSSSF,rsssf:cafr06:120,,
 2006-0044,2006,Fase única,,10,2006-06-03,,AS Kpéténé Star,Castel Foot,1,0,,,,,,,RSSSF,rsssf:cafr06:121,,
-2006-0045,2006,Fase única,,10,2006-10-11,,Sporting Club de Bangui,ASCOM Bangui,5,0,,,,,,,RSSSF,rsssf:cafr06:123,,
-2006-0046,2006,Fase única,,10,2006-10-11,,Asset de Gobongo,Stade Centrafricain,1,2,,,,,,,RSSSF,rsssf:cafr06:124,,
+2006-0045,2006,Fase única,,10,2006-10-11,,Sporting Club de Bangui,ASCOM Bangui,5,0,,,,,,,RSSSF,rsssf:cafr06:123,,data incerta
+2006-0046,2006,Fase única,,10,2006-10-11,,Asset de Gobongo,Stade Centrafricain,1,2,,,,,,,RSSSF,rsssf:cafr06:124,,data incerta
 2006-0047,2006,Fase única,,11,2006-06-09,,ASCOM Bangui,Stade Centrafricain,0,1,,,,,,,RSSSF,rsssf:cafr06:128,,
 2006-0048,2006,Fase única,,11,2006-06-10,,AS Tempête Mocaf,DFC8,0,3,,,,,,,RSSSF,rsssf:cafr06:131,,
 2006-0049,2006,Fase única,,11,2006-06-10,,Castel Foot,Asset de Gobongo,2,2,,,,,,,RSSSF,rsssf:cafr06:132,,
@@ -600,7 +600,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0003,2019/20,Fase única,,1,2019-09-05,,AS Tempête Mocaf,Espérance du 5e Arrondissement,1,3,,,,,,,RSSSF,rsssf:cafr2020:53,,
 2019-20-0004,2019/20,Fase única,,1,2019-09-07,,Olympique Réal de Bangui,TP USCA,2,1,,,,,,,RSSSF,rsssf:cafr2020:55,,
 2019-20-0005,2019/20,Fase única,,1,2019-09-08,,Anges de Fatima,Castel Foot,3,1,,,,,,,RSSSF,rsssf:cafr2020:57,,
-2019-20-0006,2019/20,Fase única,,1,2019-09-09,,Red Star de Bangui,FC FDS (Bangui),1,0,,,,,,,RSSSF,rsssf:cafr2020:59,,
+2019-20-0006,2019/20,Fase única,,1,2019-09-09,,Red Star de Bangui,FC FDS (Bangui),1,0,,,,,,,RSSSF,rsssf:cafr2020:59,,data incerta
 2019-20-0007,2019/20,Fase única,,2,2019-09-27,,Espérance du 5e Arrondissement,FC FDS (Bangui),0,2,,,,,,,RSSSF,rsssf:cafr2020:63,,
 2019-20-0008,2019/20,Fase única,,2,2019-09-27,,Stade Centrafricain,Red Star de Bangui,1,3,,,,,,,RSSSF,rsssf:cafr2020:64,,
 2019-20-0009,2019/20,Fase única,,2,2019-09-29,,Olympique Réal de Bangui,DFC8,0,0,,,,,,,RSSSF,rsssf:cafr2020:66,,
@@ -642,7 +642,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0045,2019/20,Fase única,,16,2020-03-07,,Anges de Fatima,AS Tempête Mocaf,3,0,,,,,,,RSSSF,rsssf:cafr2020:188,,
 2019-20-0046,2019/20,Fase única,,17,2020-03-13,,AS Tempête Mocaf,FC FDS (Bangui),4,0,,,,,,,RSSSF,rsssf:cafr2020:212,,
 2019-20-0047,2019/20,Fase única,,17,2020-03-15,,Olympique Réal de Bangui,Espérance du 5e Arrondissement,2,0,,,,,,,RSSSF,rsssf:cafr2020:214,,
-2019-20-0048,2019/20,Fase única,,18,2020-03-16,,AS Tempête Mocaf,Olympique Réal de Bangui,2,0,,,,,,,RSSSF,rsssf:cafr2020:225,,
+2019-20-0048,2019/20,Fase única,,18,2020-03-16,,AS Tempête Mocaf,Olympique Réal de Bangui,2,0,,,,,,,RSSSF,rsssf:cafr2020:225,,data incerta
 2020-21-0001,2020/21,Primeira fase,B,1,2020-10-21,,Red Star de Bangui,RC3,5,3,,,,,,,RSSSF,rsssf:cafr2021:138,,
 2020-21-0002,2020/21,Primeira fase,B,1,2020-10-21,,DFC8,Espoir Club de Bégoua,5,2,,,,,,,RSSSF,rsssf:cafr2021:139,,also reported 5-1
 2020-21-0003,2020/21,Primeira fase,B,1,2020-10-22,,Stade Centrafricain,Réal Comboni,3,0,,,,,,,RSSSF,rsssf:cafr2021:141,,
@@ -940,10 +940,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-25-0008,2024/25,Fase única,,2,2024-11-16,,Stade Centrafricain,Olympique Réal de Bangui,0,3,,,,,,,RSSSF,rsssf:cafr2025:154,,
 2024-25-0009,2024/25,Fase única,,2,2024-11-17,,Red Star de Bangui,SOS Pius Njawe,1,1,,,,,,,RSSSF,rsssf:cafr2025:156,,
 2024-25-0010,2024/25,Fase única,,2,2024-11-17,,FC FDS (Bangui),Anges de Fatima,2,1,,,,,,,RSSSF,rsssf:cafr2025:157,,
-2024-25-0011,2024/25,Fase única,,3,2024-12-05,,SOS Pius Njawe,TP USCA,3,0,,,awd,,,,RSSSF,rsssf:cafr2025:162,,decidido fora de campo; awarded 3-0
+2024-25-0011,2024/25,Fase única,,3,2024-12-05,,SOS Pius Njawe,TP USCA,3,0,,,awd,,,,RSSSF,rsssf:cafr2025:162,,decidido fora de campo; awarded 3-0; data incerta
 2024-25-0012,2024/25,Fase única,,3,2024-12-06,,Olympique Réal de Bangui,Espérance du 5e Arrondissement,4,1,,,,,,,RSSSF,rsssf:cafr2025:164,,also reported 5-1
-2024-25-0013,2024/25,Fase única,,3,2024-12-07,,DFC8,FC FDS (Bangui),0,0,,,,,,,RSSSF,rsssf:cafr2025:166,,
-2024-25-0014,2024/25,Fase única,,3,2024-12-08,,Anges de Fatima,AS Gbangré,2,0,,,,,,,RSSSF,rsssf:cafr2025:168,,
+2024-25-0013,2024/25,Fase única,,3,2024-12-07,,DFC8,FC FDS (Bangui),0,0,,,,,,,RSSSF,rsssf:cafr2025:166,,data incerta
+2024-25-0014,2024/25,Fase única,,3,2024-12-08,,Anges de Fatima,AS Gbangré,2,0,,,,,,,RSSSF,rsssf:cafr2025:168,,data incerta
 2024-25-0015,2024/25,Fase única,,3,2024-12-08,,AS Tempête Mocaf,Stade Centrafricain,1,0,,,,,,,RSSSF,rsssf:cafr2025:170,,
 2024-25-0016,2024/25,Fase única,,4,2024-12-12,,Anges de Fatima,SOS Pius Njawe,1,1,,,,,,,RSSSF,rsssf:cafr2025:175,,
 2024-25-0017,2024/25,Fase única,,4,2024-12-13,,FC FDS (Bangui),AS Tempête Mocaf,0,3,,,,,,,RSSSF,rsssf:cafr2025:177,,

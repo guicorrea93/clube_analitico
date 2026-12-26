@@ -1748,7 +1748,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0046,2009/10,Fase única,,7,2010-02-13,,Rail Club du Kadiogo,AS Sonabel,1,1,,,,,,,RSSSF,rsssf:burkf2010:144,,
 2009-10-0047,2009/10,Fase única,,7,2010-02-13,,Bouloumpoukou FC,Sama Sport,2,0,,,,,,,RSSSF,rsssf:burkf2010:146,,
 2009-10-0048,2009/10,Fase única,,7,,,Bobo Sport,US Forces Armées,0,0,,,,,,,RSSSF,rsssf:burkf2010:149,,inferred
-2009-10-0049,2009/10,Fase única,,7,2010-05-26,,AS Maya,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf2010:151,,
+2009-10-0049,2009/10,Fase única,,7,2010-05-26,,AS Maya,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf2010:151,,data incerta
 2009-10-0050,2009/10,Fase única,,8,2010-02-17,,AS Sonabel,AS Maya,1,0,,,,,,,RSSSF,rsssf:burkf2010:155,,
 2009-10-0051,2009/10,Fase única,,8,2010-02-17,,US Yatenga,US Comoé,2,0,,,,,,,RSSSF,rsssf:burkf2010:157,,
 2009-10-0052,2009/10,Fase única,,8,2010-02-17,,RC Bobo-Dioulasso,Sourou Sport,1,0,,,,,,,RSSSF,rsssf:burkf2010:159,,
@@ -1782,7 +1782,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0080,2009/10,Fase única,,12,2010-03-13,,AS Koupèla,Bobo Sport,1,1,,,,,,,RSSSF,rsssf:burkf2010:224,,
 2009-10-0081,2009/10,Fase única,,12,2010-03-14,,AS Sonabel,Sourou Sport,1,0,,,,,,,RSSSF,rsssf:burkf2010:226,,
 2009-10-0082,2009/10,Fase única,,12,2010-03-14,,Rail Club du Kadiogo,Étoile Filante de Ouagadougou,0,0,,,,,,,RSSSF,rsssf:burkf2010:227,,
-2009-10-0083,2009/10,Fase única,,12,2010-03-17,,US Forces Armées,US Yatenga,7,1,,,,,,,RSSSF,rsssf:burkf2010:229,"Aziz Guelbeogo (4), Soumaila Kone (2), ?; Moutao Tanko Traore",
+2009-10-0083,2009/10,Fase única,,12,2010-03-17,,US Forces Armées,US Yatenga,7,1,,,,,,,RSSSF,rsssf:burkf2010:229,"Aziz Guelbeogo (4), Soumaila Kone (2), ?; Moutao Tanko Traore",data incerta
 2009-10-0084,2009/10,Fase única,,12,2010-06-02,,ASFA-Yennenga,US Comoé,4,1,,,,,,,RSSSF,rsssf:burkf2010:232,,
 2009-10-0085,2009/10,Fase única,,13,2010-03-20,,Étoile Filante de Ouagadougou,AS Maya,3,0,,,,,,,RSSSF,rsssf:burkf2010:236,,
 2009-10-0086,2009/10,Fase única,,13,2010-03-20,,Sourou Sport,Rail Club du Kadiogo,1,2,,,,,,,RSSSF,rsssf:burkf2010:238,,
@@ -1795,16 +1795,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0093,2009/10,Fase única,,14,,,AS Koupèla,Bouloumpoukou FC,0,0,,,,,,,RSSSF,rsssf:burkf2010:251,,data entre 10/04/2010 e 11/04/2010 (a página dá só o intervalo)
 2009-10-0094,2009/10,Fase única,,14,,,Étoile Filante de Ouagadougou,Bobo Sport,5,0,,,,,,,RSSSF,rsssf:burkf2010:252,,data entre 10/04/2010 e 11/04/2010 (a página dá só o intervalo)
 2009-10-0095,2009/10,Fase única,,14,,,US Yatenga,AS Sonabel,1,0,,,,,,,RSSSF,rsssf:burkf2010:253,,data entre 10/04/2010 e 11/04/2010 (a página dá só o intervalo)
-2009-10-0096,2009/10,Fase única,,14,2010-05-26,,US Comoé,Rail Club du Kadiogo,0,0,,,,,,,RSSSF,rsssf:burkf2010:255,,
+2009-10-0096,2009/10,Fase única,,14,2010-05-26,,US Comoé,Rail Club du Kadiogo,0,0,,,,,,,RSSSF,rsssf:burkf2010:255,,data incerta
 2009-10-0097,2009/10,Fase única,,14,2010-06-09,,RC Bobo-Dioulasso,ASFA-Yennenga,0,1,,,,,,,RSSSF,rsssf:burkf2010:257,,
-2009-10-0098,2009/10,Fase única,,14,2010-06-23,,Sourou Sport,AS Maya,,,,,vit_v,,,,RSSSF,rsssf:burkf2010:259,,vitória do AS Maya sem placar conhecido (a página diz só quem venceu); by 1 goal
+2009-10-0098,2009/10,Fase única,,14,2010-06-23,,Sourou Sport,AS Maya,,,,,vit_v,,,,RSSSF,rsssf:burkf2010:259,,vitória do AS Maya sem placar conhecido (a página diz só quem venceu); by 1 goal; data incerta
 2009-10-0099,2009/10,Fase única,,15,,,Bouloumpoukou FC,Étoile Filante de Ouagadougou,0,1,,,,,,,RSSSF,rsssf:burkf2010:263,,data entre 17/04/2010 e 18/04/2010 (a página dá só o intervalo)
 2009-10-0100,2009/10,Fase única,,15,,,Bobo Sport,Sourou Sport,3,0,,,,,,,RSSSF,rsssf:burkf2010:264,,data entre 17/04/2010 e 18/04/2010 (a página dá só o intervalo)
 2009-10-0101,2009/10,Fase única,,15,,,AS Maya,US Comoé,0,1,,,,,,,RSSSF,rsssf:burkf2010:265,,data entre 17/04/2010 e 18/04/2010 (a página dá só o intervalo)
 2009-10-0102,2009/10,Fase única,,15,,,AS Sonabel,RC Bobo-Dioulasso,0,0,,,,,,,RSSSF,rsssf:burkf2010:266,,data entre 17/04/2010 e 18/04/2010 (a página dá só o intervalo)
 2009-10-0103,2009/10,Fase única,,15,,,US Forces Armées,AS Koupèla,4,0,,,,,,,RSSSF,rsssf:burkf2010:267,,data entre 17/04/2010 e 18/04/2010 (a página dá só o intervalo)
 2009-10-0104,2009/10,Fase única,,15,2010-05-12,,Rail Club du Kadiogo,US Yatenga,2,1,,,,,,,RSSSF,rsssf:burkf2010:269,,
-2009-10-0105,2009/10,Fase única,,15,2010-06-23,,ASFA-Yennenga,Sama Sport,,,,,vit_m,,,,RSSSF,rsssf:burkf2010:271,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu); by 3 goals?
+2009-10-0105,2009/10,Fase única,,15,2010-06-23,,ASFA-Yennenga,Sama Sport,,,,,vit_m,,,,RSSSF,rsssf:burkf2010:271,,vitória do ASFA-Yennenga sem placar conhecido (a página diz só quem venceu); by 3 goals?; data incerta
 2009-10-0106,2009/10,Fase única,,16,,,US Forces Armées,ASFA-Yennenga,0,2,,,,,,,RSSSF,rsssf:burkf2010:274,,data entre 01/05/2010 e 02/05/2010 (a página dá só o intervalo)
 2009-10-0107,2009/10,Fase única,,16,,,US Comoé,Bobo Sport,1,0,,,,,,,RSSSF,rsssf:burkf2010:276,,data entre 01/05/2010 e 02/05/2010 (a página dá só o intervalo)
 2009-10-0108,2009/10,Fase única,,16,,,RC Bobo-Dioulasso,Rail Club du Kadiogo,2,1,,,,,,,RSSSF,rsssf:burkf2010:277,,data entre 01/05/2010 e 02/05/2010 (a página dá só o intervalo)
@@ -2293,7 +2293,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0173,2013,Fase única,,22,2013-07-20,,Jeunesse Club de Bobo-Dioulasso,US Forces Armées,0,1,,,,,,,RSSSF,rsssf:burkf2013:298,,
 2013-0174,2013,Fase única,,22,2013-07-20,,AS Sonabel,Bobo Sport,1,0,,,,,,,RSSSF,rsssf:burkf2013:299,,
 2013-0175,2013,Fase única,,22,2013-07-20,,RC Bobo-Dioulasso,Rail Club du Kadiogo,1,0,,,,,,,RSSSF,rsssf:burkf2013:300,,
-2013-0176,2013,Fase única,,22,2013-09-18,,ASFA-Yennenga,US Ouagadougou,3,0,,,,,,,RSSSF,rsssf:burkf2013:302,,
+2013-0176,2013,Fase única,,22,2013-09-18,,ASFA-Yennenga,US Ouagadougou,3,0,,,,,,,RSSSF,rsssf:burkf2013:302,,data incerta
 2013-0177,2013,Fase única,,23,2013-08-10,,ASFA-Yennenga,AS Maya,3,0,,,,,,,RSSSF,rsssf:burkf2013:306,,
 2013-0178,2013,Fase única,,23,2013-08-10,,US Comoé,AS Sonabel,0,1,,,,,,,RSSSF,rsssf:burkf2013:307,,
 2013-0179,2013,Fase única,,23,2013-08-10,,US Ouagadougou,Santos FC,0,0,,,,,,,RSSSF,rsssf:burkf2013:308,,
@@ -3214,7 +3214,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0134,2016/17,Fase única,,17,2017-04-08,,AS Police de Ouagadougou,Étoile Filante de Ouagadougou,0,2,,,,,,,RSSSF,rsssf:burkf2017:275 ogol:5379835,,
 2016-17-0135,2016/17,Fase única,,17,2017-04-08,,AS Sonabel,Majestic SC,2,0,,,,,,,RSSSF,rsssf:burkf2017:276 ogol:5379836,,
 2016-17-0136,2016/17,Fase única,,17,2017-04-26,,Rail Club du Kadiogo,ASFA-Yennenga,2,1,,,,,,,RSSSF,rsssf:burkf2017:278 ogol:5379837,,
-2016-17-0137,2016/17,Fase única,,17,2017-05-10,,US Ouagadougou,RC Bobo-Dioulasso,1,1,,,,,,,RSSSF,rsssf:burkf2017:280 ogol:5379833,,jogo repetido (o primeiro foi suspenso)
+2016-17-0137,2016/17,Fase única,,17,2017-05-10,,US Ouagadougou,RC Bobo-Dioulasso,1,1,,,,,,,RSSSF,rsssf:burkf2017:280 ogol:5379833,,data incerta; jogo repetido (o primeiro foi suspenso)
 2016-17-0138,2016/17,Fase única,,18,2017-04-14,,RC Bobo-Dioulasso,Bouloumpoukou FC,0,0,,,,,,,RSSSF,rsssf:burkf2017:284 ogol:5379839,,
 2016-17-0139,2016/17,Fase única,,18,2017-04-14,,US Forces Armées,US Ouagadougou,1,0,,,,,,,RSSSF,rsssf:burkf2017:285 ogol:5379838,,
 2016-17-0140,2016/17,Fase única,,18,2017-04-15,,Majestic SC,KOZAF,1,1,,,,,,,RSSSF,rsssf:burkf2017:287 ogol:5379841,,

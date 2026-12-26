@@ -4,13 +4,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-06-0003,2004/06,Fase única,,1,2004-09-03,,Sahafi Hotel,Feynuus,1,0,,,,,,,RSSSF,rsssf:soma04:38,,
 2004-06-0004,2004/06,Fase única,,1,2004-09-06,,Mogadishu City Club,Gasko,,,,,n/p,,,,RSSSF,rsssf:soma04:41,,"jogo anulado; GASCO withdrew; o GASCO desistiu antes do 1º jogo (""GASCO withdrew""; ""entered the second division 2005"")"
 2004-06-0005,2004/06,Fase única,,2,2004-09-06,,Mogadishu City Club,Elman,1,1,,,,,,,RSSSF,rsssf:soma04:45,,
-2004-06-0006,2004/06,Fase única,,2,2004-09-08,,Feynuus,Dekedda,1,1,,,,,,,RSSSF,rsssf:soma04:47,,
-2004-06-0007,2004/06,Fase única,,2,2004-09-09,,Super Shell,Sahafi Hotel,0,0,,,,,,,RSSSF,rsssf:soma04:49,,
+2004-06-0006,2004/06,Fase única,,2,2004-09-08,,Feynuus,Dekedda,1,1,,,,,,,RSSSF,rsssf:soma04:47,,data incerta
+2004-06-0007,2004/06,Fase única,,2,2004-09-09,,Super Shell,Sahafi Hotel,0,0,,,,,,,RSSSF,rsssf:soma04:49,,data incerta
 2004-06-0008,2004/06,Fase única,,3,,,Badbaado,Dekedda,0,1,,,,,,,RSSSF,rsssf:soma04:54,,data entre 10/09/2004 e 12/09/2004 (a página dá só o intervalo)
-2004-06-0009,2004/06,Fase única,,3,2004-09-13,,Super Shell,Elman,0,4,,,,,,,RSSSF,rsssf:soma04:56,,
-2004-06-0010,2004/06,Fase única,,3,2004-09-14,,Sahafi Hotel,Mogadishu City Club,1,1,,,,,,,RSSSF,rsssf:soma04:58,,
-2004-06-0011,2004/06,Fase única,,4,2004-09-17,,Dekedda,Mogadishu City Club,1,3,,,,,,,RSSSF,rsssf:soma04:63,,
-2004-06-0012,2004/06,Fase única,,4,2004-09-18,,Elman,Feynuus,0,1,,,,,,,RSSSF,rsssf:soma04:65,,
+2004-06-0009,2004/06,Fase única,,3,2004-09-13,,Super Shell,Elman,0,4,,,,,,,RSSSF,rsssf:soma04:56,,data incerta
+2004-06-0010,2004/06,Fase única,,3,2004-09-14,,Sahafi Hotel,Mogadishu City Club,1,1,,,,,,,RSSSF,rsssf:soma04:58,,data incerta
+2004-06-0011,2004/06,Fase única,,4,2004-09-17,,Dekedda,Mogadishu City Club,1,3,,,,,,,RSSSF,rsssf:soma04:63,,data incerta
+2004-06-0012,2004/06,Fase única,,4,2004-09-18,,Elman,Feynuus,0,1,,,,,,,RSSSF,rsssf:soma04:65,,data incerta
 2004-06-0013,2004/06,Fase única,,4,,,Sahafi Hotel,Badbaado,1,1,,,,,,,RSSSF,rsssf:soma04:67,,
 2004-06-0014,2004/06,Fase única,,5,2004-09-21,,Mogadishu City Club,Super Shell,3,2,,,,,,,RSSSF,rsssf:soma04:72,,
 2004-06-0015,2004/06,Fase única,,5,,,Feynuus,Badbaado,0,1,,,,,,,RSSSF,rsssf:soma04:74,,
@@ -37,7 +37,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-06-0036,2004/06,Fase única,,12,2006-11-01,,Badbaado,Feynuus,1,3,,,,,,,RSSSF,rsssf:soma04:172,,
 2004-06-0037,2004/06,Fase única,,12,2006-11-02,,Sahafi Hotel,Elman,0,0,,,,,,,RSSSF,rsssf:soma04:174,,
 2004-06-0038,2004/06,Fase única,,13,2006-11-03,,Mogadishu City Club,Feynuus,4,2,,,,,,,RSSSF,rsssf:soma04:179,,
-2004-06-0039,2004/06,Fase única,,13,2006-11-04,,Elman,Dekedda,1,1,,,,,,,RSSSF,rsssf:soma04:181,"Nov ?, 2006",
+2004-06-0039,2004/06,Fase única,,13,2006-11-04,,Elman,Dekedda,1,1,,,,,,,RSSSF,rsssf:soma04:181,"Nov ?, 2006",data incerta
 2011-0001,2011,Primeira fase,,1,2011-01-21,,Mogadishu City Club,Heegan,0,1,,,,,,,RSSSF,rsssf:soma2011:34,,
 2011-0002,2011,Primeira fase,,1,2011-01-24,,Elman,Savana,1,0,,,,,,,RSSSF,rsssf:soma2011:36,,
 2011-0003,2011,Primeira fase,,1,2011-01-25,,Sahafi Hotel,Horseed,4,0,,,,,,,RSSSF,rsssf:soma2011:38,,

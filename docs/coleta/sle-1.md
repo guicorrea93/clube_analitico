@@ -186,7 +186,7 @@ Gerado por `python coleta/sle-1/importar.py`. Pacote em `data/coleta/sle-1/pacot
 - W.O./pontos para o visitante — Golden Dragons FC Kallon (2007-06-30): lt
 - abandonado/suspenso, sem valer — Mighty Blackpool Ports Authority de Freetown (2007-07-01): abandoned at 0-1 due to heavy rain
 - W.O./pontos para o visitante — Diamond Stars Nepean Stars (2008-01-13): lt
-- W.O./pontos para o mandante — Wilberforce Strikers Diamond Stars (2008-02-02): bt
+- W.O./pontos para o mandante — Wilberforce Strikers Diamond Stars (2008-02-02): bt; data incerta
 - W.O./pontos para o visitante — Wilberforce Strikers East End Tigers (s/d): lt
 - decidido fora de campo — East End Lions East End Tigers (2008-03-22): Gem Stars dns; awarded  3-0
 - decidido fora de campo — Old Edwardians East End Tigers (2008-03-29): Gem Stars dns; awarded 3-0

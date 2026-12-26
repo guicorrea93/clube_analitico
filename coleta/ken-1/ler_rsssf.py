@@ -229,11 +229,21 @@ ANO_UNICO: dict[str, int] = {}
 INICIO_TEMPORADA: dict[str, tuple[int, int]] = {}
 
 
+# temporada que segue no ano de fim depois de agosto: da linha da página em diante, os jogos são todos do ano de fim (2006/07:
+# a liga vai de set/2006 a nov/2007; sem isso, setembro a novembro de 2007 saíam com 2006)
+ANO_FIM_DA_LINHA: dict[str, int] = {"2006/07": 570}
+
+
 def _acerta_anos(jogos: list, e: Edicao) -> None:
     """Ano de cada data pela janela da temporada (rsssf_africa.acerta_anos: do começo da temporada até dezembro, o ano
     de início; antes, o de fim), com os jogos da edição inteira. ANO_UNICO: temporada de duas metades jogada inteira num
     ano só; INICIO_TEMPORADA: (mês, dia) do começo, quando a 1ª rodada não diz (retomada depois de parada longa)."""
-    if e.temporada in ANO_UNICO:
+    if e.temporada in ANO_FIM_DA_LINHA:
+        corte = ANO_FIM_DA_LINHA[e.temporada]
+        rsssf_africa.acerta_anos([x for x in jogos if x.linha < corte], e.ano_inicio, e.ano_fim,
+                                 INICIO_TEMPORADA.get(e.temporada))
+        rsssf_africa.acerta_anos([x for x in jogos if x.linha >= corte], e.ano_fim, e.ano_fim)
+    elif e.temporada in ANO_UNICO:
         rsssf_africa.acerta_anos(jogos, ANO_UNICO[e.temporada], ANO_UNICO[e.temporada])
     else:
         rsssf_africa.acerta_anos(jogos, e.ano_inicio, e.ano_fim, INICIO_TEMPORADA.get(e.temporada))

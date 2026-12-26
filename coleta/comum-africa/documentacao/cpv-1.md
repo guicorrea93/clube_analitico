@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 992 (969 com placar); **gols:** 2530; **gols com autor:** 252 (10%); **cartões:** 0.
 - **Clubes:** 68; **artilheiros:** 14 edições com artilheiro (14 linhas, com empates).
 - **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 305 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional de Cabo Verde (a fase nacional, o torneio entre os campeões das ilhas) de 1976 a 2026, como a lista de campeões da RSSSF depois da independência e a federação: 45 campeões. A era colonial (1953 a 1974), 1975, 1978 (final não jogada), 1979, 1982, 1986 e 2020 e 2021 (canceladas) ficam de fora, e também os campeonatos das ilhas. Até 1998, só parte dos jogos (às vezes só a final).
 
 ## 2. Edições, fontes e regras
@@ -375,7 +375,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial e os títulos não oficiais de 1938/39 a 1950, 1975, 1979, 1982 e 1986 (sem disputa), 1978, 2020 e 2021 (canceladas sem jogos), 2026/27 (em andamento), os campeonatos das ilhas, a Taça Nacional, a Supertaça e os torneios.
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -406,7 +406,7 @@ Código em `coleta/cpv-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas dos artigos de temporada da Wikipédia em inglês (data/coleta/cpv-1/wikipedia/en_<temporada>.txt: "1999 Cape |
 
-- Fontes baixadas: `data/coleta/cpv-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/cpv-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/cpv-1/pacote/`; relatório: `docs/coleta/cpv-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

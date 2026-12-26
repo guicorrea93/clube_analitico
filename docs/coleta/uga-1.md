@@ -252,7 +252,7 @@ Gerado por `python coleta/uga-1/importar.py`. Pacote em `data/coleta/uga-1/pacot
 - linha lida como jogo e descartada (clube não reconhecido): oeg01:70 «[reported as x but KCC won or not played]»
 - linha lida como jogo e descartada (clube não reconhecido): oeg01:72 «[reported as x but KCC won or not played]»
 - W.O./pontos para o visitante — Uganda Police FC Express FC (2001-04-08): lt
-- abandonado/suspenso, sem valer — Horizon FC KCCA FC (2001-05-06): abd at 1-0 in 40' due to attacks against
+- abandonado/suspenso, sem valer — Horizon FC KCCA FC (2001-05-06): abd at 1-0 in 40' due to attacks against; data incerta
 - W.O./pontos para o visitante — Uganda Police FC KCCA FC (2001-05-23): lt
 - decidido fora de campo — Chicago FC Horizon FC (2001-08-17): awarded 2-0 to Chicago as Horizon appeared without uniforms
 - decidido fora de campo — Iganga Town Council Rock Stars (2001-09-22): abandoned at 2-0 in 65' after Rock Star left the pitch, awarded 2-0

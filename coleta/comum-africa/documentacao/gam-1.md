@@ -363,7 +363,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial, 1989/90 ("not held"), a 2026/27 (em andamento), a copa (GFA Cup, GFF Cup), a supercopa, a 2ª e a 3ª divisões, as ligas regionais e o play-off de acesso e rebaixamento.
 - **Edições sem jogos** (32): 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 2012.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -394,7 +394,7 @@ Código em `coleta/gam-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/gam-1/wikipedia/en_<temporada>.txt: 2003/04, |
 
-- Fontes baixadas: `data/coleta/gam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/gam-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/gam-1/pacote/`; relatório: `docs/coleta/gam-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

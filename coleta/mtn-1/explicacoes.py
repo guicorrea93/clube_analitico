@@ -35,10 +35,12 @@ CORRIGE: dict[tuple[str, str], dict] = {
     # rodadas 7 e 8, cujos outros jogos são de outubro e novembro de 2019): setembro de 2020, como o Soccerway
     ("2019/20", "maur2020:125"): {"data": "2020-09-15",
                                   "motivo": "jogo adiado da rodada 7 (\"[Sep 15]\" depois dos jogos de 23 e 24/10/2019), "
-                                            "jogado depois da parada da covid-19: 15/09/2020, como o Soccerway (MTN1-007)"},
+                                            "jogado depois da parada da covid-19: 15/09/2020, como o Soccerway e o calendário da "
+                                            "FFRIM (MTN1-007, RC5-220)"},
     ("2019/20", "maur2020:137"): {"data": "2020-09-20",
                                   "motivo": "jogo adiado da rodada 8 (\"[Sep 20]\" depois dos jogos de 02 e 03/11/2019), "
-                                            "jogado depois da parada da covid-19: 20/09/2020, como o Soccerway (MTN1-007)"},
+                                            "jogado depois da parada da covid-19: 20/09/2020, como o Soccerway e o calendário da "
+                                            "FFRIM (MTN1-007, RC5-220)"},
     # (MTN1-008) três fontes contra a RSSSF: ogol 2-2, Soccerway 2-2 (Round 27) e a tabela da Wikipédia fr 2024-2025
     # (Pompiers 31-30, Nzidane 31-42, um gol a mais para cada um que a tabela da RSSSF, 30-29 e 30-41)
     ("2024/25", "maur2025:410"): {"gm": 2, "gv": 2,
@@ -69,6 +71,11 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                   "motivo": "placar 2-0 (FFRIM TV \"AS POLICE 2-0 ASC KEDIA 23em journée\", Essirage e "
                                             "Soccerway); a RSSSF dá 2-1 (MTN1-011)"},
     # (MTN1-011) mando invertido, confirmado pela federação (calendário da FFRIM, no Wayback ou no ffrim.org, e o FFRIM TV)
+    # (RC5-220) 3ª fonte do MTN1-010: o calendário da FFRIM dá "J8 02/11/2019 J.A.H.E. 0 - 0 Police" (o Police é o
+    # mandante no 2º turno, 11/09/2020, pelo Soccerway e pela FFRIM)
+    ("2019/20", "maur2020:132"): {"inverte": True,
+                                  "motivo": "mando invertido: o calendário da FFRIM dá J.A.H.E. 0-0 Police em 02/11/2019 "
+                                            "(J8), e o Police é o mandante no 2º turno (MTN1-010, RC5-220)"},
     ("2015/16", "maur2016:167"): {"inverte": True,
                                   "motivo": "mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 3-0 Toujounine "
                                             "em 20/12/2015, como o Soccerway (MTN1-011)"},
@@ -87,11 +94,26 @@ CORRIGE: dict[tuple[str, str], dict] = {
 }
 # nota de jogo (vai para a observação da partida), sem mudar o jogo: (temporada, "página:linha") -> nota
 NOTA_JOGO: dict[tuple[str, str], str] = {
+    # (RC5-221) depois das inversões do MTN1-011, pares com o mesmo mandante nos dois turnos: a federação confirmou um
+    # dos dois jogos; o outro fica como a RSSSF, com a nota
+    ("2015/16", "maur2016:189"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Garde em casa neste (1º turno)",
+    ("2015/16", "maur2016:357"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Garde em casa no 1º turno; o "
+                                 "Soccerway dá o ASAC Concorde como mandante deste; sem 3ª fonte",
+    ("2015/16", "maur2016:167"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Garde em casa neste (1º turno), e "
+                                 "o Soccerway, nos dois",
+    ("2015/16", "maur2016:334"): "mesmo mandante nos dois turnos: o Soccerway também dá o Garde em casa nos dois",
+    ("2017/18", "maur2018:96"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Chemal em casa no 2º turno; este "
+                                "(1º turno) não foi conferido",
+    ("2017/18", "maur2018:271"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Chemal em casa neste (2º turno)",
+    ("2017/18", "maur2018:208"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Teïssir em casa neste (1º "
+                                 "turno), e o Soccerway, nos dois",
+    ("2017/18", "maur2018:384"): "mesmo mandante nos dois turnos: o Soccerway também dá o Teïssir em casa nos dois",
+    ("2017/18", "maur2018:218"): "mesmo mandante nos dois turnos: o Soccerway também dá o Concorde em casa nos dois",
+    ("2017/18", "maur2018:401"): "mesmo mandante nos dois turnos: o calendário da FFRIM dá o Concorde em casa neste (2º "
+                                 "turno), e o Soccerway, nos dois",
     # (MTN1-009) RSSSF e ogol 1-0; Soccerway 0-0 e a tabela da Wikipédia fr 2025-2026 só fecha com 0-0: duas contra duas
     ("2025/26", "maur2026:205"): "Soccerway e Wikipédia fr: 0-0 (fica o 1-0 da RSSSF e do ogol, sem 5ª fonte)",
     # (MTN1-010) mesmo mandante nos dois turnos; o Soccerway confirma o mando do 2º turno: o invertido deve ser o do 1º
-    ("2019/20", "maur2020:132"): "mando provavelmente invertido: o ASC Police é o mandante também no 2º turno (11/09/2020, "
-                                 "confirmado pelo Soccerway); sem 3ª fonte para este",
     ("2019/20", "maur2020:153"): "mando provavelmente invertido: o FC Nouadhibou é o mandante também no 2º turno "
                                  "(28/09/2020, confirmado pelo Soccerway); sem 3ª fonte para este",
 }

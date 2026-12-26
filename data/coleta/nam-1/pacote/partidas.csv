@@ -643,13 +643,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0016,2002/03,Fase única,,2,2002-09-15,,Young Ones de Windhoek,Civics,0,2,,,,,,,RSSSF,rsssf:nami03:52,,
 2002-03-0017,2002/03,Fase única,,3,,,Friends de Rehoboth,Young Ones de Windhoek,4,4,,,,,,,RSSSF,rsssf:nami03:55,,
 2002-03-0018,2002/03,Fase única,,3,,,Blue Waters,Eleven Arrows,4,0,,,,,,,RSSSF,rsssf:nami03:57,,
-2002-03-0019,2002/03,Fase única,,4,2002-09-25,,Orlando Pirates de Windhoek,Civics,1,1,,,,,,,RSSSF,rsssf:nami03:61,,
-2002-03-0020,2002/03,Fase única,,4,2002-09-25,,Young Ones de Windhoek,Black Africa,2,2,,,,,,,RSSSF,rsssf:nami03:62,,
-2002-03-0021,2002/03,Fase única,,4,2002-09-28,,United Africa Tigers,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami03:64,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu)
-2002-03-0022,2002/03,Fase única,,4,2002-09-28,,Blue Waters,Benfica de Tsumeb,6,3,,,,,,,RSSSF,rsssf:nami03:65,,
-2002-03-0023,2002/03,Fase única,,4,2002-09-28,,African Stars,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami03:69,,vitória do African Stars sem placar conhecido (a página diz só quem venceu)
-2002-03-0024,2002/03,Fase única,,5,2002-09-29,,Black Africa,Friends de Rehoboth,4,1,,,,,,,RSSSF,rsssf:nami03:72,,
-2002-03-0025,2002/03,Fase única,,5,2002-09-29,,Blue Waters,Oshakati City,2,1,,,,,,,RSSSF,rsssf:nami03:73,,
+2002-03-0019,2002/03,Fase única,,4,2002-09-25,,Orlando Pirates de Windhoek,Civics,1,1,,,,,,,RSSSF,rsssf:nami03:61,,data incerta
+2002-03-0020,2002/03,Fase única,,4,2002-09-25,,Young Ones de Windhoek,Black Africa,2,2,,,,,,,RSSSF,rsssf:nami03:62,,data incerta
+2002-03-0021,2002/03,Fase única,,4,2002-09-28,,United Africa Tigers,Friends de Rehoboth,,,,,vit_m,,,,RSSSF,rsssf:nami03:64,,vitória do United Africa Tigers sem placar conhecido (a página diz só quem venceu); data incerta
+2002-03-0022,2002/03,Fase única,,4,2002-09-28,,Blue Waters,Benfica de Tsumeb,6,3,,,,,,,RSSSF,rsssf:nami03:65,,data incerta
+2002-03-0023,2002/03,Fase única,,4,2002-09-28,,African Stars,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami03:69,,vitória do African Stars sem placar conhecido (a página diz só quem venceu); data incerta
+2002-03-0024,2002/03,Fase única,,5,2002-09-29,,Black Africa,Friends de Rehoboth,4,1,,,,,,,RSSSF,rsssf:nami03:72,,data incerta
+2002-03-0025,2002/03,Fase única,,5,2002-09-29,,Blue Waters,Oshakati City,2,1,,,,,,,RSSSF,rsssf:nami03:73,,data incerta
 2002-03-0026,2002/03,Fase única,,6,2002-10-04,,Civics,Liverpool de Okahandja,3,1,,,,,,,RSSSF,rsssf:nami03:83,,
 2002-03-0027,2002/03,Fase única,,6,2002-10-05,,Orlando Pirates de Windhoek,Chief Santos,2,3,,,,,,,RSSSF,rsssf:nami03:85,,
 2002-03-0028,2002/03,Fase única,,6,2002-10-05,,Oshakati City,Black Africa,1,4,,,,,,,RSSSF,rsssf:nami03:86,,
@@ -825,7 +825,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0032,2003/04,Fase única,,4,2003-10-19,,Orlando Pirates de Windhoek,Benfica de Tsumeb,1,1,,,,,,,RSSSF,rsssf:nami04:93,,
 2003-04-0033,2003/04,Fase única,,,,,Blue Waters,Friends de Rehoboth,4,1,,,,,,,RSSSF,rsssf:nami04:96,,"inferred, Oct 25; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)"
 2003-04-0034,2003/04,Fase única,,,2003-10-26,,Blue Waters,Orlando Pirates de Windhoek,1,0,,,,,,,RSSSF,rsssf:nami04:97,,
-2003-04-0035,2003/04,Fase única,,,,,Orlando Pirates de Windhoek,Eleven Arrows,5,1,,,,,,,RSSSF,rsssf:nami04:98,,Oct 25; 4-1; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
+2003-04-0035,2003/04,Fase única,,,2003-10-25,,Orlando Pirates de Windhoek,Eleven Arrows,5,1,,,,,,,RSSSF,rsssf:nami04:98,,4-1
 2003-04-0036,2003/04,Fase única,,,2003-10-26,,Eleven Arrows,Friends de Rehoboth,4,3,,,,,,,RSSSF,rsssf:nami04:99,,
 2003-04-0037,2003/04,Fase única,,,,,Civics,Life Fighters,,,,,vit_m,,,,RSSSF,rsssf:nami04:100,,vitória do Civics sem placar conhecido (a página diz só quem venceu); 1-0 or 2-1; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
 2003-04-0038,2003/04,Fase única,,,,,Civics,Ramblers de Windhoek,,,,,vit_m,,,,RSSSF,rsssf:nami04:101,,vitória do Civics sem placar conhecido (a página diz só quem venceu); 3-1 or 2-0; data entre 25/10/2003 e 26/10/2003 (a página dá só o intervalo)
@@ -1263,7 +1263,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0052,2005/06,Fase única,,9,2006-02-05,,African Stars,Eleven Arrows,2,0,,,,,,,RSSSF,rsssf:nami06:119,,
 2005-06-0053,2005/06,Fase única,,9,2006-02-05,,Oshakati City,Orlando Pirates de Windhoek,1,1,,,,,,,RSSSF,rsssf:nami06:120,,
 2005-06-0054,2005/06,Fase única,,9,2006-02-05,,Chief Santos,SK Windhoek,1,2,,,,,,,RSSSF,rsssf:nami06:121,,
-2005-06-0055,2005/06,Fase única,,9,2006-02-08,,Civics,United Africa Tigers,0,1,,,,,,,RSSSF,rsssf:nami06:123,,inferred
+2005-06-0055,2005/06,Fase única,,9,2006-02-08,,Civics,United Africa Tigers,0,1,,,,,,,RSSSF,rsssf:nami06:123,,inferred; data incerta
 2005-06-0056,2005/06,Fase única,,9,2006-02-19,,Touch & Go,Ramblers de Windhoek,1,7,,,,,,,RSSSF,rsssf:nami06:125,,
 2005-06-0057,2005/06,Fase única,,10,2006-02-10,,Orlando Pirates de Windhoek,Black Africa,0,5,,,,,,,RSSSF,rsssf:nami06:129,,
 2005-06-0058,2005/06,Fase única,,10,2006-02-11,,SK Windhoek,African Stars,1,1,,,,,,,RSSSF,rsssf:nami06:131,,
@@ -3133,7 +3133,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0136,2018/19,Fase única,,,2019-04-14,,Citizens de Windhoek,African Stars,0,3,,,,,,,RSSSF,rsssf:nami2019:335 ogol:6951350,,
 2018-19-0137,2018/19,Fase única,,,2019-04-17,,FC Ongos,African Stars,2,2,,,,,,,RSSSF,rsssf:nami2019:337 ogol:6951351,,
 2018-19-0138,2018/19,Fase única,,,2019-04-18,,Black Africa,United Africa Tigers,1,1,,,,,,,RSSSF,rsssf:nami2019:339 ogol:6951352,,
-2018-19-0139,2018/19,Fase única,,,2019-04-18,,Orlando Pirates de Windhoek,UNAM,1,2,,,,,,,RSSSF,rsssf:nami2019:341 ogol:6951353,,
+2018-19-0139,2018/19,Fase única,,,2019-04-18,,Orlando Pirates de Windhoek,UNAM,1,2,,,,,,,RSSSF,rsssf:nami2019:341 ogol:6951353,,data incerta
 2018-19-0140,2018/19,Fase única,,,2019-04-19,,African Stars,Young Brazilians,3,0,,,,,,,RSSSF,rsssf:nami2019:343 ogol:6951354,,
 2018-19-0141,2018/19,Fase única,,,2019-04-20,,FC Ongos,Eleven Arrows,2,1,,,,,,,RSSSF,rsssf:nami2019:345 ogol:6951355,,
 2018-19-0142,2018/19,Fase única,,,2019-04-20,,Life Fighters,Citizens de Windhoek,3,3,,,,,,,RSSSF,rsssf:nami2019:346 ogol:6951356,,also reported 2-2

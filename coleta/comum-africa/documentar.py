@@ -461,7 +461,8 @@ PENDENCIAS: dict[str, list[str]] = {
         "linhas que não fecham (a tabela \"based on known results\" conta os 2 abandonados, que seguem sem valer). "
         "Dúvidas sem 3ª fonte: Coast Stars x Rivatex de 1999 (abandonado ou 2-1), Re-Union x Coast Stars de 2002 (1-2 "
         "ou 0-2), Mumias x Kangemi três vezes em 2004/05. 2006/07: os jogos de set. a nov. de 2007 saem com o ano de "
-        "2006 (falta ajuste por linha). 1999: Red Berets e Kisumu All Stars rebaixados pela página, ainda sem a "
+        "2006 (corrigido em 26/12: ANO_FIM_DA_LINHA no ler_rsssf.py). 1999: Red Berets e Kisumu All Stars rebaixados pela "
+        "página, ainda sem a "
         "situação.",
     ],
     "uga-1": [
@@ -552,6 +553,9 @@ PENDENCIAS: dict[str, list[str]] = {
         "Wikipédias), 2001 rodadas 4/6/7, 2002 rodadas 16/20, gols do OC Agaza em 2004/05; tentar o Internet Archive "
         "(estava fora do ar em 25/12). Artilheiros de uma fonte só (2016/17, 2018/19 a 2021, 2024/25, 2025/26, 2004/05,"
         " 2006/07) esperam a 2ª fonte.",
+        "2004/05: a classificação pela tabela final da 2ª fase (AS OTR campeão, Dynamic Togolais vice; parecer da "
+        "revisão de 26/12, decisão do Guilherme): a regra TABELAS_CLASS apontava a linha do título (169), não a "
+        "da tabela (171), e valiam as poules da 1ª fase (vice AC Semassi).",
     ],
     "nig-1": [
         "1966 a 1987 e 1990 só com o campeão (não há página da RSSSF); de 1988 a 2000 só a tabela (1991; 1993, só o "
@@ -1568,7 +1572,7 @@ def ficha(slug: str, no_banco: set[str], commits: dict[str, str]) -> tuple[str, 
     sem_cart = [d for d in sorted(ed_dec) if por_dec.get(d) and cart_dec[d] == 0]
     out += [f"- **Edições sem jogos** ({len(sem_jogos)}): {', '.join(sem_jogos) or 'nenhuma'}.",
             f"- **Décadas com menos da metade dos gols com autor:** {', '.join(sem_aut) or 'nenhuma'}.",
-            f"- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): {', '.join(sem_cart) or 'nenhuma'}.",
+            f"- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): {', '.join(sem_cart) or 'nenhuma'}.",
             "- Árbitro e estatísticas de jogo: nenhuma fonte em lote.", ""]
 
     # ---- 9. pendências
@@ -1587,8 +1591,9 @@ def ficha(slug: str, no_banco: set[str], commits: dict[str, str]) -> tuple[str, 
     for a in arquivos:
         d = docstring(slug, a[:-3]).split("\n")[0]
         out.append(f"| `{a}` | {d} |")
-    out += ["", f"- Fontes baixadas: `data/coleta/{slug}/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); "
-            "cache da ESPN em `data/cache/espn-africa/`" + (f", do ogol em `data/cache/ogol-{slug}/`" if (RAIZ / "data" / "cache" / f"ogol-{slug}").exists() else "") + ".",
+    pastas = ", ".join(f"`{x.name}/`" for x in sorted((RAIZ / "data" / "coleta" / slug).iterdir()) if x.is_dir() and x.name != "pacote")
+    out += ["", f"- Fontes baixadas: `data/coleta/{slug}/` (uma pasta por fonte: {pastas})"
+            + (f"; cache do ogol em `data/cache/ogol-{slug}/`" if (RAIZ / "data" / "cache" / f"ogol-{slug}").exists() else "") + ".",
             f"- Pacote: `data/coleta/{slug}/pacote/`; relatório: `docs/coleta/{slug}.md`.",
             "- Refazer do zero (da raiz do clube_analitico, logs no scratchpad):", "", "```"]
     out += [f"python coleta/{slug}/{a}" for a in baixar]

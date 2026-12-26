@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5993 (5926 com placar); **gols:** 12988; **gols com autor:** 1454 (11%); **cartões:** 0.
 - **Clubes:** 137; **artilheiros:** 9 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 59 edições; **tabelas publicadas guardadas para conferência:** 836 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional de Uganda de 1968/69 a 2025/26, como a lista de campeões oficiais da RSSSF (National League, Super League, Premier League): 57 campeões, e 1972 e 1973 (anulados) sem campeão. Antes de 1968, a liga de Kampala e os títulos não oficiais de 1966 e 1967 ficam de fora. Em 2012/13 houve duas ligas: vale a oficial, da federação (FUFA Super League).
 
 ## 2. Edições, fontes e regras
@@ -405,7 +405,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** antes de 1968, a liga da Bell de 2012/13, a 2026/27 (em andamento), as copas e as divisões de baixo.
 - **Edições sem jogos** (21): 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1985, 1987, 1988, 1990, 1991, 1992, 1994, 1995, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -433,11 +433,11 @@ Código em `coleta/uga-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão de Uganda, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional de Uganda e grava o pacote em data/coleta/uga-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/uga-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/uga-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/uga-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/uga-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/uga-1/pacote/`; relatório: `docs/coleta/uga-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

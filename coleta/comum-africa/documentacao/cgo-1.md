@@ -73,8 +73,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Número de clubes:**
 
-- 1961: 2 clubes
-- 1967 a 1977/78: 3 clubes
+- 1961 a 1977/78:  clubes
 - 1979: 13 clubes
 - 1980: 12 clubes
 - 1981/82: 13 clubes
@@ -82,9 +81,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983 a 1984: 10 clubes
 - 1985 a 1990: 12 clubes
 - 1991: 14 clubes
-- 1994: 0 clubes
-- 1995 a 1998: 2 clubes
-- 2000: 3 clubes
+- 1994 a 2000:  clubes
 - 2001: 9 clubes
 - 2002: 15 clubes
 - 2003: 16 clubes
@@ -370,7 +367,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** o campeonato do Moyen-Congo (1953 e 1958) e o Stanley Pool (1923-50), de antes da independência; os anos sem campeonato (1962-66, 1972, 1974, 1992-93, 1999); as ligas regionais (a de Brazzaville, LIFOBRA, e as departamentais), a copa, a supercopa, as divisões de baixo e as repescagens.
 - **Edições sem jogos** (21): 1961, 1967, 1968, 1969, 1970/71, 1973, 1975, 1977/78, 1979, 1980, 1981/82, 1983, 1984, 1985, 1986, 1987, 1990, 1994, 1995, 1996, 1997.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -403,12 +400,12 @@ Código em `coleta/cgo-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão do Congo (Brazzaville), edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional do Congo (Brazzaville) e grava o pacote em data/coleta/cgo-1/pacote/ e o |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/cgo-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `soccerway.py` | Soccerway (2ª fonte dos jogos do Congo, 2011 a 2025): o feed de resultados embutido na página |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/cgo-1/wikipedia/en_<temporada>.txt). A |
 
-- Fontes baixadas: `data/coleta/cgo-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/cgo-1/` (uma pasta por fonte: `rsssf/`, `soccerway/`, `wikipedia/`).
 - Pacote: `data/coleta/cgo-1/pacote/`; relatório: `docs/coleta/cgo-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

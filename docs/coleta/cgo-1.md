@@ -229,14 +229,14 @@ Gerado por `python coleta/cgo-1/importar.py`. Pacote em `data/coleta/cgo-1/pacot
 ### 2007
 
 - anulado — AS Ponténégrine 3-0 Inter Club de Nkayi (2007-10-25): annulled
-- anulado — Pigeon Vert 3-1 Inter Club de Nkayi (2007-10-29): annulled
+- anulado — Pigeon Vert 3-1 Inter Club de Nkayi (2007-10-29): annulled; data incerta
 - anulado — AS Police de Brazzaville 3-0 Inter Club de Nkayi (2007-10-31): annulled; data entre 31/10/2007 e 01/11/2007 (a página dá só o intervalo)
 - anulado — V.Club Mokanda 2-2 Inter Club de Nkayi (2007-11-04): annulled
 - anulado — Club 57 3-1 Inter Club de Nkayi (2007-11-09): annulled
 - não jogado — Inter Club de Dolisie Inter Club de Nkayi (2007-11-12)
 - não jogado — Patronage Sainte-Anne Inter Club de Nkayi (2007-11-16)
 - anulado — CS La Mancha 1-0 ASDP d'Oyo (2007-10-26): annulled
-- anulado — CS La Mancha 2-0 AS Cheminots de Pointe-Noire (2007-10-29): annulled
+- anulado — CS La Mancha 2-0 AS Cheminots de Pointe-Noire (2007-10-29): annulled; data incerta
 - anulado — Diables Noirs 3-0 CS La Mancha (2007-11-01): annulled
 - não jogado — JS Bougainvillées CS La Mancha (2007-11-05)
 - não jogado — Ajax de Ouenzé CS La Mancha (2007-11-08)

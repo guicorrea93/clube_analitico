@@ -248,11 +248,11 @@ Registradas em `coleta/mtn-1/explicacoes.py`; cada uma também aparece no relat�
 - **maur06 · 161:** «(Nouakchott)10» → «(Nouakchott) 10»: ASC Mauritel na tabela do grupo B da 1ª fase: o nome colado no número de jogos ("(Nouakchott)10") não era lido como linha de tabela, e a tabela se partia
 - **maur04 · 18:** «24 (+18) 52 Champions (15-7-2-38-20)» → «24 15  7  2  38-20  52 Champions»: FC Ksar na tabela "on Oct 5": a campanha vem entre parênteses depois dos pontos (vitórias, empates, derrotas, gols pró e contra); vai para as colunas da tabela (sem a troca o "15-7" era lido como os gols)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 15)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 16)
 
 - **2004 · maur04:242:** [descartado] o SNIM 0-0 Mauritel de 02/07/2004 está duas vezes na página ("Moved Matches" da rodada 16, l.242, e rodada 18, l.257): fica o da rodada 18 (MTN1-006)
-- **2019/20 · maur2020:125:** [data = 2020-09-15] jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway (MTN1-007)
-- **2019/20 · maur2020:137:** [data = 2020-09-20] jogo adiado da rodada 8 ("[Sep 20]" depois dos jogos de 02 e 03/11/2019), jogado depois da parada da covid-19: 20/09/2020, como o Soccerway (MTN1-007)
+- **2019/20 · maur2020:125:** [data = 2020-09-15] jogo adiado da rodada 7 ("[Sep 15]" depois dos jogos de 23 e 24/10/2019), jogado depois da parada da covid-19: 15/09/2020, como o Soccerway e o calendário da FFRIM (MTN1-007, RC5-220)
+- **2019/20 · maur2020:137:** [data = 2020-09-20] jogo adiado da rodada 8 ("[Sep 20]" depois dos jogos de 02 e 03/11/2019), jogado depois da parada da covid-19: 20/09/2020, como o Soccerway e o calendário da FFRIM (MTN1-007, RC5-220)
 - **2024/25 · maur2025:410:** [gm = 2, gv = 2, obs = RSSSF 1-1; 2-2 no ogol, no Soccerway e na tabela da Wikipédia fr] placar 2-2 (ogol, Soccerway e a tabela da Wikipédia fr 2024-2025); a RSSSF dá 1-1 (MTN1-008)
 - **2009 · maur09:195:** [inverte = True] mando invertido: o Tevragh-Zeïne já era o mandante no 1º turno (18/04/2009); o Soccerway dá Chemal 1-0 Tevragh-Zeïne em 09/05/2009 (MTN1-010)
 - **2017/18 · maur2018:335:** [inverte = True] mando invertido: o Concorde já era o mandante no 1º turno (20/11/2017); o Soccerway dá Chemal 1-0 Concorde em 14/04/2018 (MTN1-010)
@@ -260,6 +260,7 @@ Registradas em `coleta/mtn-1/explicacoes.py`; cada uma também aparece no relat�
 - **2018/19 · maur2019:228:** [inverte = True] mando invertido: o King's já era o mandante no 1º turno (30/09/2018); o Soccerway dá Garde 1-1 King's em 27/01/2019 (MTN1-010)
 - **2018/19 · maur2019:229:** [inverte = True] mando invertido: o Chemal já era o mandante no 1º turno (29/09/2018); o Soccerway dá Tevragh-Zeïne 2-2 Chemal em 27/01/2019 (MTN1-010)
 - **2015/16 · maur2016:343:** [gm = 2, gv = 0, obs = RSSSF 2-1; 2-0 no Soccerway, no canal da federação (FFRIM TV) e no Essirage] placar 2-0 (FFRIM TV "AS POLICE 2-0 ASC KEDIA 23em journée", Essirage e Soccerway); a RSSSF dá 2-1 (MTN1-011)
+- **2019/20 · maur2020:132:** [inverte = True] mando invertido: o calendário da FFRIM dá J.A.H.E. 0-0 Police em 02/11/2019 (J8), e o Police é o mandante no 2º turno (MTN1-010, RC5-220)
 - **2015/16 · maur2016:167:** [inverte = True] mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 3-0 Toujounine em 20/12/2015, como o Soccerway (MTN1-011)
 - **2015/16 · maur2016:189:** [inverte = True] mando invertido: o calendário da FFRIM e o FFRIM TV dão Garde 2-1 Concorde em 03/01/2016, como o Soccerway (MTN1-011)
 - **2017/18 · maur2018:208:** [inverte = True] mando invertido: o site da FFRIM e o Maurifoot dão Teïssir 2-8 Tevragh-Zeïne em 19/12/2017, como o Soccerway (MTN1-011)
@@ -330,7 +331,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a fase por regiões de 1973/74 a 1975 (campeão desconhecido; talvez seleções regionais), os anos sem campeonato (1980, 1989, 1996, 1997), a 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
 - **Edições sem jogos** (20): 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1990, 1991, 1992, 1993, 1994, 1995, 1998, 1999.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -364,11 +365,11 @@ Código em `coleta/mtn-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão da Mauritânia, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional da Mauritânia e grava o pacote em data/coleta/mtn-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/mtn-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/mtn-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/mtn-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/mtn-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/mtn-1/pacote/`; relatório: `docs/coleta/mtn-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

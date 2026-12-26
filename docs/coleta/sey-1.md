@@ -280,7 +280,7 @@ Gerado por `python coleta/sey-1/importar.py`. Pacote em `data/coleta/sey-1/pacot
 - a tabela da página é "based on known results": faltam 7 jogos ("tba") e os 10 jogos do Plaisance no returno, dados 0-2 contra ele depois da exclusão ("indicated as byes for their opponents"), que a página não lista (sem o mando, ficam de fora); a classificação é a tabela da página
 - corrigido — Plaisance FC x Saint Michel United (2016-07-14): o Plaisance não compareceu (o 2º W.O., que o excluiu: "excluded after second failure to show"); a tabela conta o jogo como 0-2
 - decidido fora de campo — Saint Louis Suns United Foresters (2016-03-19): awarded 0-2; not played due to colour clash kits
-- W.O./pontos para o mandante — Saint Louis Suns United Saint John Bosco (2016-03-31): bt
+- W.O./pontos para o mandante — Saint Louis Suns United Saint John Bosco (2016-03-31): bt; data incerta
 - decidido fora de campo — Côte d'Or FC Plaisance FC (2016-07-09): awarded 2-0, Plaisance dns
 - decidido fora de campo — Plaisance FC Saint Michel United (2016-07-14)
 - decidido fora de campo — Light Stars Saint John Bosco (2016-11-25): awarded 2-0, St John Bosco dns

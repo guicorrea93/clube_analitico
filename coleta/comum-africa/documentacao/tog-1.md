@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 3833 (3805 com placar); **gols:** 7204; **gols com autor:** 5 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 356 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional do Togo (Championnat National de 1ère Division) de 1961 a 2025/26, como a lista de campeões da RSSSF: 55 campeões e 2000 sem campeão (a Super-Division não foi disputada). A era colonial (1934 a 1960), 1963 (sem dados) e os anos sem competição (1977, 1991, 1998, 2008, 2010 e 2015) ficam de fora. Jogos só de 2001 em diante; antes, tabelas, classificações incompletas ou só o campeão.
 
 ## 2. Edições, fontes e regras
@@ -258,7 +258,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2001 | Dynamic Togolais | Maranatha |
 | 2002 | AS OTR | Maranatha |
 | 2003/04 | Dynamic Togolais | Maranatha |
-| 2004/05 | AS OTR | AC Semassi |
+| 2004/05 | AS OTR | Dynamic Togolais |
 | 2005/06 | Maranatha | Etoile Filante de Lomé |
 | 2006/07 | ASKO Kara | US Masséda |
 | 2009 | Maranatha | ASKO Kara |
@@ -365,7 +365,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial, 1963, os anos sem competição, a 2026/27, as copas (Coupe du Togo, Coupe de l'Indépendance, Royals Cup e outras), as supercopas, os torneios de pré-temporada, a 2ª e a 3ª divisões.
 - **Edições sem jogos** (35): 1961, 1962, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1978, 1979, 1980, 1980/81, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1999.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -376,6 +376,7 @@ ano_inicio da temporada.
 - Artilheiros com duas fontes só em 2000 (Mohamed Dini, OC Agaza, 8) e 2013 (Saibou Badarou, AS OTR, 14) (COD1-009). Os outros anos ficam de fora: 2004/05 e 2006/07 não têm os gols; 2017/18 está só na RSSSF; 2011/12, 2016/17, 2021/22, 2022/23 e 2023/24 estão só na Wikipédia. Autores dos gols em 5 gols; cartões, nenhum.
 - Identidade a conferir: AS OTR = AS Douane (nota da RSSSF de 2016/17). AC Barracuda = AS Togo-Port ("AS Togo-Port were renamed AC Barracuda", 2023/24; o título de 2016/17 fica com o AC Barracuda). O Lomé 1 é separado do Etoile Filante, do Modèle e do Dynamic Togolais. O ASKO Kara e o ASC Kara são separados. Kakadlé = "Kakadl FC (Doufelgou)" e "Kakadi" no ogol. Nome com a cidade: Etoile Filante de Lomé (há o de Koutiala no mli-1). O ogol dá datas erradas: um ano depois em 15 jogos de 2017/18 e semanas antes em 39 de 2023/24. Ele também dá 0-0 em 13 jogos de 2024/25 que a RSSSF tem com outro placar.
 - 2011/12: jogos do Flashscore (240; decisão do Guilherme, 26/12/2026), classificação pela tabela da RSSSF. 11 das 16 linhas fecham; AS OTR, Gomido, AC Barracuda, Foadan e Okiti não fecham. Quatro placares (GGGOOKHp, vDrGH99O, 8juxB4iG, E1idcft0) explicariam as cinco, mas ficam como no Flashscore, com nota no jogo, até aparecer uma 3ª fonte (súmula ou jornal da época). Sem fonte: artilheiro 2011/12 (Placca Fessou, só nas Wikipédias), 2001 rodadas 4/6/7, 2002 rodadas 16/20, gols do OC Agaza em 2004/05; tentar o Internet Archive (estava fora do ar em 25/12). Artilheiros de uma fonte só (2016/17, 2018/19 a 2021, 2024/25, 2025/26, 2004/05, 2006/07) esperam a 2ª fonte.
+- 2004/05: a classificação pela tabela final da 2ª fase (AS OTR campeão, Dynamic Togolais vice; parecer da revisão de 26/12, decisão do Guilherme): a regra TABELAS_CLASS apontava a linha do título (169), não a da tabela (171), e valiam as poules da 1ª fase (vice AC Semassi).
 
 ## 10. Arquivos e comandos
 
@@ -398,7 +399,7 @@ Código em `coleta/tog-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/tog-1/wikipedia/en_<temporada>.txt: só |
 
-- Fontes baixadas: `data/coleta/tog-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/tog-1/` (uma pasta por fonte: `flashscore/`, `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/tog-1/pacote/`; relatório: `docs/coleta/tog-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

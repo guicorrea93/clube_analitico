@@ -294,7 +294,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial (1936 a 1950), os títulos regionais do GS Asmara de 1962/63 a 1973/74, 1994, 2015 e 2016 ("not played"), 2017 e 2018 ("not known"; a página erit2018 traz 3 jogos de competição e temporada incertas), 2020 a 2022, a 2026/27, o Central Region Championship de 2006, a Maekel League 2025/26, o play-off de qualificação de 2026, as copas (Eritrea Cup, Independence Cup, City Cup, Martyrs Cup) e a 2ª divisão.
 - **Edições sem jogos** (13): 1994/95, 1997/98, 1998/99, 1999/00, 2001/02, 2002/03, 2003/04, 2006, 2010, 2011, 2013, 2014, 2023.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -325,7 +325,7 @@ Código em `coleta/eri-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato da Eritreia: as listas de campeões dos artigos da liga (en "Eritrean Premier League", fr |
 
-- Fontes baixadas: `data/coleta/eri-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/eri-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/eri-1/pacote/`; relatório: `docs/coleta/eri-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

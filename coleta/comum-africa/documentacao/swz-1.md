@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 4454 (4403 com placar); **gols:** 10782; **gols com autor:** 2174 (20%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 9 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 435 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 541ed9fe4.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional de Essuatíni, a ex-Suazilândia (National Football League, Premier League, MTN Premier League), de 1971 a 2025/26, como a lista de campeões da RSSSF: 51 campeões. Ficam de fora 1969/70 (sem informação), 1973 e 1978-79 (campeão desconhecido) e 1998 (não houve campeonato: a troca de calendário). De 1971 a 1996 só o campeão ou a tabela final; jogos em 1997 e de 1999/00 em diante (os da 2011/12 pelo Soccerway).
 
 ## 2. Edições, fontes e regras
@@ -351,7 +351,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** 1969/70 ("no information available"), 1973 e 1978-79 (campeão "not known"), 1998 (não houve campeonato), 2026/27 (em andamento), as copas, a 2ª divisão (First Division), as ligas regionais e os play-offs de acesso ("Promotion/Relegation Playoff" de 2016/17, 2024/25 e 2025/26).
 - **Edições sem jogos** (22): 1971, 1972, 1974, 1975/76, 1977, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -384,7 +384,7 @@ Código em `coleta/swz-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/swz-1/wikipedia/en_<temporada>.txt, "Sports table"; |
 
-- Fontes baixadas: `data/coleta/swz-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/swz-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `soccerway/`, `wikipedia/`).
 - Pacote: `data/coleta/swz-1/pacote/`; relatório: `docs/coleta/swz-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

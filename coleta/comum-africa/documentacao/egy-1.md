@@ -407,7 +407,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** (pesquisa de 23/11/2026): o campeonato da U.I.S.S.E. (1912/13 a 1914), mata-mata entre clubes das colônias estrangeiras que a federação egípcia não reconhece; a Liga do Cairo (1922/23 a 1957/58) e as outras ligas regionais; a Copa do Egito, a Supercopa e a Copa da Liga.
 - **Edições sem jogos** (13): 1949/50, 1950/51, 1952/53, 1953/54, 1954/55, 1955/56, 1956/57, 1958/59, 1959/60, 1960/61, 1961/62, 1971/72, 1973/74.
 - **Décadas com menos da metade dos gols com autor:** 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1940s, 1950s, 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -439,7 +439,7 @@ Código em `coleta/egy-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/egy-1/wikipedia/en_<temporada>.txt). |
 
-- Fontes baixadas: `data/coleta/egy-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/egy-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/egy-1/pacote/`; relatório: `docs/coleta/egy-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

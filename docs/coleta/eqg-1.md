@@ -311,7 +311,7 @@ Gerado por `python coleta/eqg-1/importar.py`. Pacote em `data/coleta/eqg-1/pacot
 - W.O./pontos para o mandante — Real Teka (Lampert) Deportivo Ebenezer (s/d): bt
 - W.O./pontos para o mandante — Deportivo Ebenezer The Panther (Luba) (s/d): bt
 - W.O./pontos para o visitante — The Panther (Luba) Cano Sport Academy (s/d): lt
-- W.O./pontos para o visitante — Deportivo Unidad (Malabo) Atlético Semu (2023-05-15): lt
+- W.O./pontos para o visitante — Deportivo Unidad (Malabo) Atlético Semu (2023-05-15): lt; data incerta
 - não jogado — Futuro Kings Dragón FC de Bata (2023-02-18)
 - não jogado — Estrella de Futuro (Guiné Equatorial) Fundación Bata (2023-02-19)
 - não jogado — Akonanguí FC Estrella de Futuro (Guiné Equatorial) (2023-02-25)

@@ -352,7 +352,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0015,2007,Fase única,,20,2007-10-07,,Satellite FC de Conakry,Atlético Coléah,3,0,,,,,,,RSSSF,rsssf:guinea07:121,,
 2007-0016,2007,Fase única,,20,2007-10-07,,Soumba FC,CI Kamsar,1,1,,,,,,,RSSSF,rsssf:guinea07:122,,
 2007-0017,2007,Fase única,,21,2007-10-14,,Satellite FC de Conakry,Sifo FC,11,0,,,,,,,RSSSF,rsssf:guinea07:131,,
-2007-0018,2007,Fase única,,25,2007-10-27,,Horoya AC,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea07:137,,
+2007-0018,2007,Fase única,,25,2007-10-27,,Horoya AC,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea07:137,,data incerta
 2007-0019,2007,Fase única,,27,2007-10-28,,Ashanti GB,CI Kamsar,2,0,,,,,,,RSSSF,rsssf:guinea07:143,,
 2007-0020,2007,Fase única,,27,2007-10-28,,Milo FC de Kankan,CO Kakandé,1,1,,,,,,,RSSSF,rsssf:guinea07:144,,
 2007-0021,2007,Fase única,,27,2007-10-28,,Satellite FC de Conakry,ASFAG,2,0,,,,,,,RSSSF,rsssf:guinea07:145,,
@@ -388,8 +388,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0014,2008,Fase única,,8,,,ASM Sangarédi,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea08:95,,
 2008-0015,2008,Fase única,,8,,,Fello Star,Satellite FC de Conakry,2,2,,,,,,,RSSSF,rsssf:guinea08:96,,
 2008-0016,2008,Fase única,,8,,,Hafia FC,UC Kankan,1,1,,,,,,,RSSSF,rsssf:guinea08:97,,
-2008-0017,2008,Fase única,,9,2008-04-06,,Fello Star,Horoya AC,1,0,,,,,,,RSSSF,rsssf:guinea08:109,,
-2008-0018,2008,Fase única,,9,2008-04-06,,CO Kakandé,Satellite FC de Conakry,0,1,,,,,,,RSSSF,rsssf:guinea08:110,,
+2008-0017,2008,Fase única,,9,2008-04-06,,Fello Star,Horoya AC,1,0,,,,,,,RSSSF,rsssf:guinea08:109,,data incerta
+2008-0018,2008,Fase única,,9,2008-04-06,,CO Kakandé,Satellite FC de Conakry,0,1,,,,,,,RSSSF,rsssf:guinea08:110,,data incerta
 2008-0019,2008,Fase única,,10,2008-04-13,,UC Kankan,Fello Star,0,0,,,,,,,RSSSF,rsssf:guinea08:114,,
 2008-0020,2008,Fase única,,10,2008-04-13,,AS Baraka Djoma,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea08:115,,
 2008-0021,2008,Fase única,,10,2008-04-13,,Hafia FC,Horoya AC,2,0,,,,,,,RSSSF,rsssf:guinea08:116,,
@@ -401,11 +401,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0027,2008,Fase única,,11,,,AS Baraka Djoma,ASFAG,0,1,,,,,,,RSSSF,rsssf:guinea08:129,,
 2008-0028,2008,Fase única,,11,,,Satellite FC de Conakry,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea08:134,,
 2008-0029,2008,Fase única,,12,2008-04-06,,Ashanti GB,AS Baraka Djoma,0,2,,,,,,,RSSSF,rsssf:guinea08:149,,
-2008-0030,2008,Fase única,,12,2008-04-20,,Atlético Coléah,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea08:151,,
-2008-0031,2008,Fase única,,12,2008-04-20,,UC Kankan,Milo FC de Kankan,1,0,,,,,,,RSSSF,rsssf:guinea08:152,,
-2008-0032,2008,Fase única,,12,2008-04-20,,ASM Sangarédi,ASFAG,0,2,,,,,,,RSSSF,rsssf:guinea08:153,,
-2008-0033,2008,Fase única,,12,2008-04-20,,CI Kamsar,Horoya AC,1,0,,,,,,,RSSSF,rsssf:guinea08:154,,
-2008-0034,2008,Fase única,,12,2008-04-20,,AS Kaloum Star,Fello Star,,,,,n/p,,,,RSSSF,rsssf:guinea08:155,,"jogo anulado (0-0); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
+2008-0030,2008,Fase única,,12,2008-04-20,,Atlético Coléah,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea08:151,,data incerta
+2008-0031,2008,Fase única,,12,2008-04-20,,UC Kankan,Milo FC de Kankan,1,0,,,,,,,RSSSF,rsssf:guinea08:152,,data incerta
+2008-0032,2008,Fase única,,12,2008-04-20,,ASM Sangarédi,ASFAG,0,2,,,,,,,RSSSF,rsssf:guinea08:153,,data incerta
+2008-0033,2008,Fase única,,12,2008-04-20,,CI Kamsar,Horoya AC,1,0,,,,,,,RSSSF,rsssf:guinea08:154,,data incerta
+2008-0034,2008,Fase única,,12,2008-04-20,,AS Kaloum Star,Fello Star,,,,,n/p,,,,RSSSF,rsssf:guinea08:155,,"jogo anulado (0-0); data incerta; excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
 2008-0035,2008,Fase única,,12,2008-04-22,,CO Kakandé,Hafia FC,1,2,,,,,,,RSSSF,rsssf:guinea08:157,,
 2008-0036,2008,Fase única,,,,,AS Kaloum Star,Fello Star,,,,,n/p,,,,RSSSF,rsssf:guinea08:160,,"jogo anulado (2-2); excluído na 1ª rodada (""annulled; Kaloum excluded""; a tabela da rodada 2: ""excluded""; a copa também: ""AS Kaloum Star excluded"") e rebaixado; os 4 jogos dele que a página traz depois, marcados ""(?!)"" (dois com o Fello Star em dois dias), ficam anulados com os outros"
 2008-0037,2008,Fase única,,,,,ASFAG,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea08:161,,
@@ -693,7 +693,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0136,2009/10,Fase única,,20,2010-07-11,,AS Kaloum Star,Horoya AC,0,0,,,,,,,RSSSF,rsssf:guinea2010:334,,
 2009-10-0137,2009/10,Fase única,,20,2010-07-11,,ASFAG,AS Baraka Djoma,2,1,,,,,,,RSSSF,rsssf:guinea2010:335,,
 2009-10-0138,2009/10,Fase única,,20,,,Atlético Coléah,Hafia FC,,,,,vit_v,,,,RSSSF,rsssf:guinea2010:337,,vitória do Hafia FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0139,2009/10,Fase única,,20,2010-08-10,,Ashanti GB,Etoile de Guinée,1,0,,,,,,,RSSSF,rsssf:guinea2010:339,,
+2009-10-0139,2009/10,Fase única,,20,2010-08-10,,Ashanti GB,Etoile de Guinée,1,0,,,,,,,RSSSF,rsssf:guinea2010:339,,data incerta
 2009-10-0140,2009/10,Fase única,,20,2010-08-15,,Satellite FC de Conakry,ASM Sangarédi,2,2,,,,,,,RSSSF,rsssf:guinea2010:341,,
 2009-10-0141,2009/10,Fase única,,21,2010-06-11,,CI Kamsar,Espoir de Labé,0,1,,,,,,,RSSSF,rsssf:guinea2010:345,,
 2009-10-0142,2009/10,Fase única,,21,2010-07-04,,Etoile de Guinée,Atlético Coléah,0,4,,,,,,,RSSSF,rsssf:guinea2010:347,,
@@ -798,7 +798,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0059,2010/11,Fase única,,10,2011-04-17,,Espoir de Labé,AS Baté Nafadji,0,3,,,awd,,,,RSSSF,rsssf:guinea2011:163,,decidido fora de campo; awarded 0-3; originally 3-0
 2010-11-0060,2010/11,Fase única,,10,2011-04-17,,Sankaran FC,Etoile de Guinée,0,0,,,,,,,RSSSF,rsssf:guinea2011:164,,
 2010-11-0061,2010/11,Fase única,,11,2011-03-23,,Ashanti GB,Atlético Coléah,2,0,,,,,,,RSSSF,rsssf:guinea2011:168,,or 1-0?
-2010-11-0062,2010/11,Fase única,,11,2011-04-29,,Hafia FC,AS Baté Nafadji,1,0,,,,,,,RSSSF,rsssf:guinea2011:170,,
+2010-11-0062,2010/11,Fase única,,11,2011-04-29,,Hafia FC,AS Baté Nafadji,1,0,,,,,,,RSSSF,rsssf:guinea2011:170,,data incerta
 2010-11-0063,2010/11,Fase única,,11,2011-04-30,,Etoile de Guinée,Fello Star,0,1,,,,,,,RSSSF,rsssf:guinea2011:172,,
 2010-11-0064,2010/11,Fase única,,11,2011-04-30,,Sankaran FC,ASFAG,0,0,,,,,,,RSSSF,rsssf:guinea2011:173,,
 2010-11-0065,2010/11,Fase única,,11,2011-04-30,,Espoir de Labé,FC Séquence,2,0,,,,,,,RSSSF,rsssf:guinea2011:174,,
@@ -2018,7 +2018,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0116,2018/19,Fase única,,17,2019-04-08,,Ashanti GB,Fello Star,2,1,,,,,,,RSSSF,rsssf:guinea2019:263,,
 2018-19-0117,2018/19,Fase única,,17,2019-04-08,,Hafia FC,Satellite FC de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea2019:264,,
 2018-19-0118,2018/19,Fase única,,17,2019-04-24,,Horoya AC,Gangan FC,2,0,,,,,,,RSSSF,rsssf:guinea2019:266,,
-2018-19-0119,2018/19,Fase única,,17,2019-05-07,,ASFAG,FC Renaissance de Conakry,2,0,,,,,,,RSSSF,rsssf:guinea2019:268,,
+2018-19-0119,2018/19,Fase única,,17,2019-05-07,,ASFAG,FC Renaissance de Conakry,2,0,,,,,,,RSSSF,rsssf:guinea2019:268,,data incerta
 2018-19-0120,2018/19,Fase única,,18,2019-04-12,,Satellite FC de Conakry,Santoba FC,1,3,,,,,,,RSSSF,rsssf:guinea2019:272,,
 2018-19-0121,2018/19,Fase única,,18,2019-04-13,,Fello Star,ASFAG,1,1,,,,,,,RSSSF,rsssf:guinea2019:274,,
 2018-19-0122,2018/19,Fase única,,18,2019-04-14,,CI Kamsar,Hafia FC,0,1,,,,,,,RSSSF,rsssf:guinea2019:276,,
@@ -2039,7 +2039,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0137,2018/19,Fase única,,20,2019-05-02,,ASFAG,Satellite FC de Conakry,1,0,,,,,,,RSSSF,rsssf:guinea2019:305,,"data do Soccerway (a página: ""[dates?]"")"
 2018-19-0138,2018/19,Fase única,,20,2019-05-05,,Fello Star,Santoba FC,2,1,,,,,,,RSSSF,rsssf:guinea2019:307,,
 2018-19-0139,2018/19,Fase única,,20,2019-05-05,,Académie SOAR,Horoya AC,1,2,,,,,,,RSSSF,rsssf:guinea2019:308,,
-2018-19-0140,2018/19,Fase única,,20,2019-05-30,,Ashanti GB,FC Renaissance de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea2019:310,,
+2018-19-0140,2018/19,Fase única,,20,2019-05-30,,Ashanti GB,FC Renaissance de Conakry,0,0,,,,,,,RSSSF,rsssf:guinea2019:310,,data incerta
 2018-19-0141,2018/19,Fase única,,21,2019-04-30,,Santoba FC,Horoya AC,0,1,,,,,,,RSSSF,rsssf:guinea2019:314,,
 2018-19-0142,2018/19,Fase única,,21,2019-04-30,,Ashanti GB,Académie SOAR,2,0,,,,,,,RSSSF,rsssf:guinea2019:315,,
 2018-19-0143,2018/19,Fase única,,21,2019-05-04,,FC Renaissance de Conakry,Hafia FC,1,1,,,,,,,RSSSF,rsssf:guinea2019:317,,

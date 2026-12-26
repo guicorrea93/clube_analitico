@@ -455,7 +455,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a Copa da Argélia e as outras copas, a 2ª divisão e os jogos de acesso.
 - **Edições sem jogos** (0): nenhuma.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1980s, 1990s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -487,11 +487,11 @@ Código em `coleta/alg-1/`:
 | `explicacoes.py` | Correções e explicações da coleta da 1ª divisão argelina, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 1ª divisão argelina e grava o pacote em data/coleta/alg-1/pacote/ e o relatório em docs/coleta/alg-1.md. |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/alg-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/alg-1/wikipedia/en_<temporada>.txt) e a |
 
-- Fontes baixadas: `data/coleta/alg-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/alg-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/alg-1/pacote/`; relatório: `docs/coleta/alg-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

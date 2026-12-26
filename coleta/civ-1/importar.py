@@ -526,7 +526,7 @@ def gravar(eds: list[dict]) -> None:
                 for rx, est_, cid_ in LOCAIS.get(e.temporada, []):
                     if (ml := re.match(rf"^\[?{rx}[\])]?(.*)$", nota)):
                         est_nota, cid_nota = est_, cid_
-                        resto_ = ml.group(1).strip(" ]")
+                        resto_ = ml.group(1).strip(" ];")   # (sem o "; " que sobra antes do "data entre ...", RC5-229)
                         nota = "; ".join(o for o in (
                             "campo neutro" if CIDADE_EPOCA.get(e.temporada, {}).get(j["m"], CLUBES.get(j["m"], ("", ""))[0]) != cid_
                             else "",

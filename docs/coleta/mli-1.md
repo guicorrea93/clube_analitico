@@ -204,7 +204,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - jogos incompletos (parte sem placar ou sem resultado)
 - W.O./pontos para o mandante — AS Tata National AS Mandé (s/d): bt
 - W.O./pontos para o mandante — USFAS Djoliba AC (s/d): bt
-- W.O./pontos para o mandante — Djoliba AC AS Nianan (1999-05-30): bt; played later
+- W.O./pontos para o mandante — Djoliba AC AS Nianan (1999-05-30): bt; played later; depois de 30/05/1999
 
 ### 1999/00
 
@@ -296,7 +296,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - decidido fora de campo — Djoliba AC Débo Club (2005-03-11): awarded 0-1; originally 3-1; Djoliba fielded ineligible player
 - decidido fora de campo — Djoliba AC AS Nianan (2005-03-15): awarded 0-2; originally 3-2; Djoliba fielded ineligible player
 - abandonado/suspenso, sem valer — USFAS AS Commune II (2005-04-03): abandoned at 1-0 in 45' due to darkness
-- W.O./pontos para o visitante — Débo Club AS Sigui (2005-09-04)
+- W.O./pontos para o visitante — Débo Club AS Sigui (2005-09-04): data incerta
 - não jogado — AS Mandé AS Réal (2005-08-11): rained off
 - não jogado — Centre Salif Keita AS Bamako (2005-08-16): rained off
 
@@ -371,7 +371,7 @@ Gerado por `python coleta/mli-1/importar.py`. Pacote em `data/coleta/mli-1/pacot
 - decidido fora de campo — AS Sigui CS Duguwolofila (2009-12-20): awarded 2-0, originally 0-0
 - decidido fora de campo — AS Korofina Stade Malien (2010-03-16): awarded 0-2, originally 1-0
 - decidido fora de campo — AS Réal AS Bakaridjan (2010-03-28): derrota dada aos dois
-- decidido fora de campo — Onze Créateurs AS Korofina (2010-03-28): awarded 2-0, ASKO dns
+- decidido fora de campo — Onze Créateurs AS Korofina (2010-03-28): awarded 2-0, ASKO dns; data incerta
 - decidido fora de campo — Jeanne d'Arc FC AS Police (2010-03-29): derrota dada aos dois
 - decidido fora de campo — Stade Malien de Sikasso Centre Salif Keita (2010-03-29): derrota dada aos dois
 - decidido fora de campo — Stade Malien CS Duguwolofila (2010-03-30): derrota dada aos dois

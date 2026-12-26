@@ -310,7 +310,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - anulado — Dial Diop SC 0-1 ASC Jeanne d'Arc (1993-05-29): data entre 29/05/1993 e 30/05/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-1 ASC La Linguère (1993-06-05): data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour ASC Jaraaf (1993-06-05): bt; also reported 0-2; data entre 05/06/1993 e 06/06/1993 (a página dá só o intervalo)
-- vitória sem placar conhecido (a página diz só quem venceu) — SODEFITEX US Ouakam (1993-06-27): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — SODEFITEX US Ouakam (1993-06-27): bt; data incerta
 - anulado — Casa Sports 2-0 Dial Diop SC (1993-06-19): data entre 19/06/1993 e 20/06/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — Dial Diop SC 0-2 ETICS de Mboro (1993-07-03): data entre 03/07/1993 e 04/07/1993 (a página dá só o intervalo); desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
 - anulado — ASC Mbosse Dial Diop SC (s/d): lt; desclassificado depois de dois W.O. ("All matches that Dial Diop took part were annulled")
@@ -358,7 +358,7 @@ Gerado por `python coleta/sen-1/importar.py`. Pacote em `data/coleta/sen-1/pacot
 - vitória sem placar conhecido (a página diz só quem venceu) — ASEC Ndiambour US Ouakam (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC Yeggo ASC Jeanne d'Arc (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — AS Douanes de Dakar CSS Richard-Toll (s/d): bt
-- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Gorée (1996-02-14): bt
+- vitória sem placar conhecido (a página diz só quem venceu) — ETICS de Mboro US Gorée (1996-02-14): bt; data incerta
 - vitória sem placar conhecido (a página diz só quem venceu) — ASC La Linguère AS Pikine (s/d): bt
 - vitória sem placar conhecido (a página diz só quem venceu) — ASFA Sonacos (s/d): lt
 - vitória sem placar conhecido (a página diz só quem venceu) — US Rail Port Autonome (s/d): bt

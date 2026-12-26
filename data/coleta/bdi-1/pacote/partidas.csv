@@ -225,7 +225,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0058,2010,Fase única,,10,2010-04-07,,Muzinga,Flamengo de Ngagara,3,2,,,,,,,RSSSF,rsssf:buru2010:145,,
 2010-0059,2010,Fase única,,10,2010-04-11,,Delta Star de Gatumba,Wazee de Rumonge,1,3,,,,,,,RSSSF,rsssf:buru2010:147,,
 2010-0060,2010,Fase única,,10,,,Union Sporting de Bujumbura,Prince Louis,1,1,,,,,,,RSSSF,rsssf:buru2010:149,,
-2010-0061,2010,Fase única,,11,2010-03-31,,Delta Star de Gatumba,Prince Louis,1,2,,,,,,,RSSSF,rsssf:buru2010:153,,
+2010-0061,2010,Fase única,,11,2010-03-31,,Delta Star de Gatumba,Prince Louis,1,2,,,,,,,RSSSF,rsssf:buru2010:153,,data incerta
 2010-0062,2010,Fase única,,11,2010-04-06,,Espoir de Gatumba,Union Sporting de Bujumbura,1,1,,,,,,,RSSSF,rsssf:buru2010:155,,
 2010-0063,2010,Fase única,,11,2010-04-24,,Wazee de Rumonge,Inter Star,2,2,,,,,,,RSSSF,rsssf:buru2010:157,,
 2010-0064,2010,Fase única,,11,2010-04-24,,Athlético Olympique,Flamengo de Ngagara,3,0,,,,,,,RSSSF,rsssf:buru2010:158,,
@@ -243,7 +243,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0076,2010,Fase única,,13,2010-05-16,,Athlético Olympique,Vital'ô,2,3,,,,,,,RSSSF,rsssf:buru2010:180,,
 2010-0077,2010,Fase única,,13,2010-05-29,,Espoir de Gatumba,Union Sporting de Bujumbura,0,2,,,,,,,RSSSF,rsssf:buru2010:183,,
 2010-0078,2010,Fase única,,13,2010-05-29,,Wazee de Rumonge,Delta Star de Gatumba,1,1,,,,,,,RSSSF,rsssf:buru2010:184,,
-2010-0079,2010,Fase única,,14,2010-05-16,,Athlético Olympique,Académie Tchité,1,1,,,,,,,RSSSF,rsssf:buru2010:188,,
+2010-0079,2010,Fase única,,14,2010-05-16,,Athlético Olympique,Académie Tchité,1,1,,,,,,,RSSSF,rsssf:buru2010:188,,data incerta
 2010-0080,2010,Fase única,,14,2010-05-29,,Vital'ô,Inter Star,2,0,,,,,,,RSSSF,rsssf:buru2010:190,,
 2010-0081,2010,Fase única,,14,2010-06-12,,Prince Louis,Delta Star de Gatumba,1,1,,,,,,,RSSSF,rsssf:buru2010:192,,
 2010-0082,2010,Fase única,,14,2010-06-12,,LLB S4A,Espoir de Gatumba,7,2,,,,,,,RSSSF,rsssf:buru2010:193,,
@@ -620,7 +620,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0056,2012/13,Fase única,,9,2013-02-10,,Flamengo de Ngagara,Flambeau de l'Est,1,1,,,,,,,RSSSF,rsssf:buru2013:140,,
 2012-13-0057,2012/13,Fase única,,10,2013-02-20,,Vital'ô,Flamengo de Ngagara,4,0,,,,,,,RSSSF,rsssf:buru2013:144,,
 2012-13-0058,2012/13,Fase única,,10,2013-02-20,,LLB S4A,Muzinga,2,3,,,,,,,RSSSF,rsssf:buru2013:145,,
-2012-13-0059,2012/13,Fase única,,10,2013-03-02,,Inter Star,Académie Tchité,1,2,,,,,,,RSSSF,rsssf:buru2013:147,,
+2012-13-0059,2012/13,Fase única,,10,2013-03-02,,Inter Star,Académie Tchité,1,2,,,,,,,RSSSF,rsssf:buru2013:147,,data incerta
 2012-13-0060,2012/13,Fase única,,10,2013-03-02,,Le Messager de Ngozi,Espoir de Gatumba,0,0,,,,,,,RSSSF,rsssf:buru2013:149,,
 2012-13-0061,2012/13,Fase única,,10,2013-03-03,,Prince Louis,Flambeau de l'Est,0,1,,,,,,,RSSSF,rsssf:buru2013:151,,
 2012-13-0062,2012/13,Fase única,,11,2013-02-23,,Espoir de Gatumba,Inter Star,0,1,,,,,,,RSSSF,rsssf:buru2013:156,,
@@ -648,7 +648,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0084,2012/13,Fase única,,14,2013-05-25,,Flambeau de l'Est,Flamengo de Ngagara,2,1,,,,,,,RSSSF,rsssf:buru2013:202,,
 2012-13-0085,2012/13,Fase única,,14,2013-05-26,,Athlético Olympique,LLB S4A,1,3,,,,,,,RSSSF,rsssf:buru2013:204,,
 2012-13-0086,2012/13,Fase única,,14,2013-05-27,,Vital'ô,Espoir de Gatumba,4,0,,,,,,,RSSSF,rsssf:buru2013:206,,
-2012-13-0087,2012/13,Fase única,,14,2013-07-17,,Le Messager de Ngozi,Inter Star,2,2,,,,,,,RSSSF,rsssf:buru2013:208,,
+2012-13-0087,2012/13,Fase única,,14,2013-07-17,,Le Messager de Ngozi,Inter Star,2,2,,,,,,,RSSSF,rsssf:buru2013:208,,data incerta
 2012-13-0088,2012/13,Fase única,,15,2013-06-01,,Le Messager de Ngozi,Flamengo de Ngagara,1,0,,,,,,,RSSSF,rsssf:buru2013:212,,
 2012-13-0089,2012/13,Fase única,,15,2013-06-01,,Prince Louis,Inter Star,1,1,,,,,,,RSSSF,rsssf:buru2013:213,,
 2012-13-0090,2012/13,Fase única,,15,,,Flambeau de l'Est,Muzinga,3,0,,,,,,,RSSSF,rsssf:buru2013:215,,
@@ -1126,7 +1126,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0005,2015/16,Fase única,,1,2015-09-12,,Les Crocos de Rumonge,Athlético Olympique,1,1,,,,,,,RSSSF,rsssf:buru2016:48,,
 2015-16-0006,2015/16,Fase única,,1,2015-09-12,,Muzinga,Inter Star,1,2,,,,,,,RSSSF,rsssf:buru2016:49,,
 2015-16-0007,2015/16,Fase única,,1,2015-09-13,,Vital'ô,Flambeau de l'Est,2,0,,,awd,,,,RSSSF,rsssf:buru2016:51,,"decidido fora de campo; awarded 2-0, Flambeau de l Est forfeited"
-2015-16-0008,2015/16,Fase única,,1,2015-09-30,,Les Eléphants de Bubanza,Les Jeunes Athlétiques,0,0,,,,,,,RSSSF,rsssf:buru2016:53,,
+2015-16-0008,2015/16,Fase única,,1,2015-09-30,,Les Eléphants de Bubanza,Les Jeunes Athlétiques,0,0,,,,,,,RSSSF,rsssf:buru2016:53,,data incerta
 2015-16-0009,2015/16,Fase única,,2,2015-09-15,,Athlético Olympique,Muzinga,2,2,,,,,,,RSSSF,rsssf:buru2016:57,,
 2015-16-0010,2015/16,Fase única,,2,2015-09-16,,Vital'ô,Le Messager de Ngozi,2,1,,,,,,,RSSSF,rsssf:buru2016:59,,
 2015-16-0011,2015/16,Fase única,,2,2015-09-16,,Inter Star,Le Messager de Bujumbura,0,1,,,,,,,RSSSF,rsssf:buru2016:60,,
@@ -1767,7 +1767,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0165,2017/18,Fase única,,21,2018-03-07,,Bujumbura City,Aigle Noir de Makamba,1,1,,,,,,,RSSSF,rsssf:buru2018:335 ogol:6081740,,
 2017-18-0166,2017/18,Fase única,,21,2018-03-08,,Les Lierres,Ngozi City (Muremera),1,0,,,,,,,RSSSF,rsssf:buru2018:337 ogol:6081741,,
 2017-18-0167,2017/18,Fase única,,21,2018-03-08,,Inter Star,Les Jeunes Athlétiques,0,0,,,,,,,RSSSF,rsssf:buru2018:338 ogol:6081742,,
-2017-18-0168,2017/18,Fase única,,21,2018-04-18,,Flambeau de l'Est,Olympic Star de Muyinga,0,1,,,,,,,RSSSF,rsssf:buru2018:340 ogol:6081743,,
+2017-18-0168,2017/18,Fase única,,21,2018-04-18,,Flambeau de l'Est,Olympic Star de Muyinga,0,1,,,,,,,RSSSF,rsssf:buru2018:340 ogol:6081743,,data incerta
 2017-18-0169,2017/18,Fase única,,22,2018-03-13,,Le Messager de Bujumbura,Inter Star,1,0,,,,,,,RSSSF,rsssf:buru2018:344 ogol:6081744,,
 2017-18-0170,2017/18,Fase única,,22,2018-03-13,,Les Lierres,Vital'ô,0,0,,,,,,,RSSSF,rsssf:buru2018:345 ogol:6081745,,
 2017-18-0171,2017/18,Fase única,,22,2018-03-13,,Ngozi City (Muremera),LLB S4A,0,1,,,,,,,RSSSF,rsssf:buru2018:346 ogol:6081746,,
@@ -2095,7 +2095,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0013,2019/20,Fase única,,2,2019-08-18,,Musongati,Rukinzo,2,0,,,,,,,RSSSF,rsssf:buru2020:66 ogol:7948977,,
 2019-20-0014,2019/20,Fase única,,2,2019-08-18,,Les Lierres,LLB S4A,1,2,,,,,,,RSSSF,rsssf:buru2020:67 ogol:7948978,,
 2019-20-0015,2019/20,Fase única,,2,2019-10-09,,Vital'ô,Aigle Noir de Makamba,0,0,,,,,,,RSSSF,rsssf:buru2020:69 ogol:7948979,,
-2019-20-0016,2019/20,Fase única,,2,2019-11-06,,Kayanza United,Inter Star,2,1,,,,,,,RSSSF,rsssf:buru2020:71 ogol:7948980,,
+2019-20-0016,2019/20,Fase única,,2,2019-11-06,,Kayanza United,Inter Star,2,1,,,,,,,RSSSF,rsssf:buru2020:71 ogol:7948980,,data incerta
 2019-20-0017,2019/20,Fase única,,3,2019-08-25,,Bumamuru,Ngozi City (Muremera),4,0,,,,,,,RSSSF,rsssf:buru2020:75 ogol:7948981,,also reported 4-1
 2019-20-0018,2019/20,Fase única,,3,2019-08-25,,Flambeau du Centre,Inter Star,4,2,,,,,,,RSSSF,rsssf:buru2020:76 ogol:7948982,,
 2019-20-0019,2019/20,Fase única,,3,2019-08-25,,Athlético Olympique,BS Dynamik,1,2,,,,,,,RSSSF,rsssf:buru2020:77 ogol:7948983,,
@@ -2207,7 +2207,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0125,2019/20,Fase única,,16,2020-01-05,,Vital'ô,BS Dynamik,0,1,,,,,,,RSSSF,rsssf:buru2020:273 ogol:7949089,,
 2019-20-0126,2019/20,Fase única,,16,2020-01-05,,Musongati,Les Lierres,3,1,,,,,,,RSSSF,rsssf:buru2020:274 ogol:7949090,,
 2019-20-0127,2019/20,Fase única,,16,2020-01-05,,Le Messager de Ngozi,LLB S4A,0,1,,,,,,,RSSSF,rsssf:buru2020:275 ogol:7949091,,
-2019-20-0128,2019/20,Fase única,,16,2020-01-08,,Olympic Star de Muyinga,Inter Star,0,2,,,,,,,RSSSF,rsssf:buru2020:277 ogol:7949092,,
+2019-20-0128,2019/20,Fase única,,16,2020-01-08,,Olympic Star de Muyinga,Inter Star,0,2,,,,,,,RSSSF,rsssf:buru2020:277 ogol:7949092,,data incerta
 2019-20-0129,2019/20,Fase única,,17,2020-01-11,,Aigle Noir de Makamba,Kayanza United,2,1,,,,,,,RSSSF,rsssf:buru2020:281 ogol:7949093,,
 2019-20-0130,2019/20,Fase única,,17,2020-01-11,,Bujumbura City,Les Lierres,2,0,,,,,,,RSSSF,rsssf:buru2020:282 ogol:7949094,,
 2019-20-0131,2019/20,Fase única,,17,2020-01-11,,Ngozi City (Muremera),Olympic Star de Muyinga,0,2,,,,,,,RSSSF,rsssf:buru2020:283 ogol:7949095,,

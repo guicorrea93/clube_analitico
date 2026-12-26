@@ -259,7 +259,7 @@ ler_rsssf o troca por espaço ("d Or"): as regras aceitam os dois.
 - **Fora do pacote:** 1980/81 a 1984/85, 1986/87 a 1988/89, 1993/94, 1996/97, 1997/98, 1999/00 e 2002/03 (campeão "not known"), 2026/27 (em andamento), as ligas das ilhas, a Coupe des Comores, as copas das ilhas e os torneios.
 - **Edições sem jogos** (13): 1979/80, 1985/86, 1989/90, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1998/99, 2000/01, 2001/02, 2003/04, 2005.
 - **Décadas com menos da metade dos gols com autor:** 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -291,7 +291,7 @@ Código em `coleta/com-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas dos artigos de temporada da Wikipédia em inglês (data/coleta/com-1/wikipedia/en_<temporada>.txt: "2016 Comoros |
 
-- Fontes baixadas: `data/coleta/com-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/com-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/com-1/pacote/`; relatório: `docs/coleta/com-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

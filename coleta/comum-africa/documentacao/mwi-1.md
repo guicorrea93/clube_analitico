@@ -302,7 +302,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial (1948 a 1963/64), os regionais de Blantyre (1964/65 a 1966/67 e 1970 a 1982), a National Football League de 1967/68 e 1968/69, a liga de 1961, a 2026 (em andamento), os play-offs do rebaixamento contra os clubes das ligas regionais (1999/00, 2000/01, 2001/02), as copas e as ligas regionais (a 2ª divisão).
 - **Edições sem jogos** (15): 1983, 1984, 1985, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1995/96, 1996/97, 1997/98.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -333,7 +333,7 @@ Código em `coleta/mwi-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/mwi-1/wikipedia/en_<temporada>.txt: 1986 |
 
-- Fontes baixadas: `data/coleta/mwi-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/mwi-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/mwi-1/pacote/`; relatório: `docs/coleta/mwi-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

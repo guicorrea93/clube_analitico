@@ -58,7 +58,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1960s | 8 | 33 | 55% | 0% | 18% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 153 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 153 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 9 | 56% | 0% | 0% | 0% | 0% | 0% | 7% | 0.0 |
 | 1990s | 10 | 152 | 50% | 0% | 68% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2399 | 96% | 0% | 100% | 0% | 0% | 0% | 85% | 0.0 |
@@ -76,27 +76,23 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1964: 9 clubes
 - 1965: 10 clubes
 - 1966: 12 clubes
-- 1967 a 1968:  clubes
-- 1969: 1 clubes
-- 1970: 3 clubes
-- 1971:  clubes
+- 1967 a 1971:  clubes
 - 1972: 14 clubes
-- 1973:  clubes
-- 1974: 4 clubes
+- 1973 a 1974:  clubes
 - 1975: 14 clubes
-- 1976:  clubes
-- 1977 a 1978: 1 clubes
+- 1976 a 1977:  clubes
+- 1978: 14 clubes
 - 1979: 16 clubes
 - 1980: 18 clubes
 - 1981 a 1982: 12 clubes
-- 1983: 1 clubes
+- 1983:  clubes
 - 1984 a 1986: 12 clubes
 - 1987: 14 clubes
-- 1988 a 1990: 1 clubes
+- 1988 a 1990:  clubes
 - 1991: 14 clubes
-- 1992: 1 clubes
+- 1992:  clubes
 - 1993 a 1995: 16 clubes
-- 1996: 1 clubes
+- 1996:  clubes
 - 1997: 16 clubes
 - 1998: 15 clubes
 - 1999 a 2015: 16 clubes
@@ -298,8 +294,9 @@ Registradas em `coleta/zam-1/explicacoes.py`; cada uma também aparece no relat�
 - **zamb00 · 52:** «[Mar 13, ppd to May 6]» → «[May 6, ppd from Mar 13]»: rodada 2 adiada de 13/03 para 06/05
 - **zamb97 · 62:** «Final Round» → «Round 30»: a rodada final ("Final Round") da liga de 16 clubes é a 30ª
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 13)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
 
+- **1972 · zamb72:218:** [data = None, nota = data incerta: a página dá "[Aug 12?]", e o Mufulira Wanderers já joga em 12/08 (1-5 Kabwe Warriors)] "[Aug 12?]" faria o Mufulira Wanderers jogar duas vezes no dia: sem data (RC5-234)
 - **1981 · zamb81:18:** [data = None, nota = rodada final ("Final Round"), sem data na página] jogo da rodada final ("Final Round"), sem data na página: não herda o 02/08 do jogo de cima (ZAM1-009)
 - **1981 · zamb81:19:** [data = None, nota = rodada final ("Final Round"), sem data na página] jogo da rodada final ("Final Round"), sem data na página: não herda o 02/08 do jogo de cima (ZAM1-009)
 - **2000 · zamb00:104:** [descartado] linha repetida na rodada 5 ("Green Buffaloes 1-0 Nchanga Ranches", o mesmo jogo da linha 101): fica de fora (ZAM1-011)
@@ -363,7 +360,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a liga da Rodésia e Niassalândia de 1961 (interrompida), os campeonatos das federações regionais de antes de 1962, 2026/27 (em andamento), a copa, a supercopa e as divisões de baixo.
 - **Edições sem jogos** (21): 1969, 1970, 1974, 1977, 1978, 1979, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1998.
 - **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1980s, 1990s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1960s, 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -400,7 +397,7 @@ Código em `coleta/zam-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia em inglês (data/coleta/zam-1/wikipedia/en_<temporada>.txt). A |
 
-- Fontes baixadas: `data/coleta/zam-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/zam-1/` (uma pasta por fonte: `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/zam-1/pacote/`; relatório: `docs/coleta/zam-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

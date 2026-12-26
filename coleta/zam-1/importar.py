@@ -26,7 +26,7 @@ import wiki_tabelas  # noqa: E402
 from clubes_zam import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, NUM_CLUBES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
-from explicacoes import EXPLICACOES, OBS_SOCCERWAY  # noqa: E402
+from explicacoes import EXPLICACOES, NOTA_CLASS, OBS_SOCCERWAY  # noqa: E402
 from ler_rsssf import campeoes, parcial  # noqa: E402
 from rsssf_africa import chave, reposiciona_pelos_pontos, sem_marca, so_vencedor  # noqa: E402
 
@@ -520,7 +520,7 @@ def gravar(eds: list[dict]) -> None:
             soma_errada = "[soma]" in (r.get("obs") or "") and r["v"] is not None
             ajuste = None if soma_errada else r["ajuste"]
             nota = (f"V+E+D = {r['v'] + r['e'] + r['d']} na página ({r['j']} jogos): a linha fica como a página publica"
-                    if soma_errada else r.get("nota_pagina") or "")
+                    if soma_errada else r.get("nota_pagina") or NOTA_CLASS.get((e.temporada, r["clube"])) or "")
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],
                                              r["pts"], ajuste,
                                              SITUACAO_FIXA.get(e.temporada, {}).get(r["clube"],

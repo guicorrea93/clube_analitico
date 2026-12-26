@@ -8,7 +8,7 @@ Para o agente de coleta da África (países da CAF) que for continuar este traba
 
 Este arquivo diz o que já foi feito, como e de onde continuar.
 
-Última atualização: 25/12/2026 (fase 1 concluída; consertos da revisão e a D-228).
+Última atualização: 26/12/2026 (fase 1 concluída; parecer da revisão de 26/12; pendências de fonte por lotes).
 
 ## 1. Regras da casa (combinadas com o Guilherme)
 
@@ -453,6 +453,15 @@ Os números de gols, conferência e cobertura estão em `documentacao/README.md`
     x-fsign), a federação (FCF, FFRIM, FENIFOOT), a imprensa local (togofoot, Kawowo, Africa Press, Times of Eswatini, A
     Bola, Jornal Domingo, RFI) e o gioscore. Depois do lote A: o parecer da revisão de 26/12 (consertos do comum e das
     ligas revisadas) e os lotes B, C e D.
+13as. **Parecer da revisão de 26/12** (sobre o recado de 25/12: 176 corrigidos, nenhum alto aberto). No GitHub 4194eb40
+    (o lote A do 13ar). Feitos: o código comum da seção 4 (RC5-229, 235 a 240, D-245 a D-247; 48 ligas mudam, nenhum
+    campeão nem rebaixado); RC5-232 (zam-1 num_clubes das edições só com o pódio), RC5-233 (cgo-1), RC5-234 (D-246;
+    zam-1 1972 Mufulira x Ndola sem data), CGO1-024 (cgo-1: nota do mando e da data do Soccerway), ZAM1-025 (nota da
+    ordem de 2013), ZAM1-028 (a ficha sem a ESPN), RC5-220 e RC5-221 (mtn-1: o JAHE x Police de 2019/20 pela FFRIM, as
+    notas dos 5 pares e o ogol casado com o jogo invertido), RC5-230 (no recado). Achados no caminho: tog-1 2004/05 com
+    a 2ª fase (vice Dynamic Togolais; decisão do Guilherme), ken-1 2006/07 com set. a nov. de 2007 no ano certo, nga-1
+    2001 com nov. e dez. de 2000 ("Round 1 (2000)"), mwi-1 2025 Dedza x Silver Strikers em 05/11 (o "replayed Dec 7]" da
+    linha de cima). Recado no pedidos-africa.md.
 14. Pendências de cada liga: na lista `PENDENCIAS` do `documentar.py` (e no `documentacao/README.md`).
 
 ## 4. Código comum (`coleta/comum-africa/`)
@@ -545,6 +554,22 @@ diferença conferida na página. Nenhuma tabela publicada passou a divergir; dua
     mão guarda o "data entre ..." no fim (`Jogo.__setattr__`).
   Efeito em 25/12: 43 ligas, 5.436 jogos com o "data entre ...", 5.143 deles sem data e 293 com o dia do ogol ou do
   Soccerway (sempre dentro do intervalo); nenhuma tabela, classificação, campeão, vice ou rebaixado muda.
+- **Datas da nota do jogo e do cabeçalho (parecer da revisão de 26/12; D-245, D-246, D-247):**
+  - D-245: o dia do ogol (ou do Soccerway) dentro do intervalo fica, com o "data entre ..." (como já estava);
+  - D-246: dia marcado "?" na página ("[Apr 2?]", "Round 4 [Feb 28?]", "[Oct 14(?)]", a nota "[Mar 12?]") fica, com a nota
+    "data incerta" (`dia_incerto`; o estado `incerta_cab` do `ler()`);
+  - cabeçalho aproximado "[ca. Feb 14?]" (`_DATA_APROX`): sem data, "data aproximada: ca. 14/02/2001 (a página)" (RC5-237);
+  - nota do jogo que dá o dia: "[May 25; by 1 goal]" (o resto fica na nota), "[replay June 14]" (só se o dia vem depois do
+    cabeçalho: "[replay Jul 18]" debaixo de "[Aug 9]" é o rejogo do jogo daquele dia), "(Fri, 13/12/96)" (rsa-1 1996/97,
+    415 jogos), "[played later (Sep 23?)]" (RC5-238);
+  - "[played later]" debaixo de um cabeçalho com dia: sem data, "depois de 04/06/2000", e o dia de outra fonte só depois
+    dele (`Jogo.aceita_data`; RC5-239);
+  - nota em duas colunas: a regra de data da nota não vale para o jogo da linha onde ela termina ("Amazulu 4-2 Santos
+    replayed Nov 4]"); o "replayed Nov 4" dá o dia ao jogo de cima, se ele não ficou abandonado nem anulado (RC5-235);
+  - título com marca no fim ("Relegation Playoff Group B [Jun 18] !!", `_ROTULO_DATA`; RC5-236);
+  - `junta_nota`: a nota sem as partes vazias ("; ;", RC5-229);
+  - D-247 (`ordena_eliminados`): com tabelas de tamanhos diferentes na mesma fase, pontos, saldo e gols pró por jogo
+    (RC5-240).
 - **Não mudou** (fica na liga): o "Inter-Group Stage" da eth-1 (o comum trata "Inter-group" como a fase entre grupos, que
   vale nas outras ligas) e os `autores.py`, que são cópias por liga (stp-1 "June 45", eri-1 "(10)").
 

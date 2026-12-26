@@ -658,450 +658,450 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0086,1996/97,Fase única,,10,,,SuperSport United,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf97:144,,
 1996-97-0087,1996/97,Fase única,,10,,,Bush Bucks,Vaal Professionals,3,1,,,,,,,RSSSF,rsssf:zaf97:145,,
 1996-97-0088,1996/97,Fase única,,10,,,Mpumalanga Black Aces,Real Rovers,1,1,,,,,,,RSSSF,rsssf:zaf97:146,,
-1996-97-0089,1996/97,Fase única,,11,,,Hellenic,Michau Warriors,1,0,,,,,,,RSSSF,rsssf:zaf97:149,,"(Fri, 13/12/96)"
-1996-97-0090,1996/97,Fase única,,11,,,SuperSport United,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf97:150,,"(Fri, 13/12/96)"
-1996-97-0091,1996/97,Fase única,,11,,,Manning Rangers,Bloemfontein Celtic,3,2,,,,,,,RSSSF,rsssf:zaf97:151,,"(Fri, 13/12/96)"
-1996-97-0092,1996/97,Fase única,,11,,,Wits University,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf97:152,,"(Sat, 14/12/96)"
-1996-97-0093,1996/97,Fase única,,11,,,Real Rovers,Cape Town Spurs,0,2,,,,,,,RSSSF,rsssf:zaf97:153,,"(Sun, 15/12/96)"
-1996-97-0094,1996/97,Fase única,,11,,,Moroka Swallows,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf97:154,,"(Sun, 15/12/96)"
-1996-97-0095,1996/97,Fase única,,11,,,Mamelodi Sundowns,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf97:155,,"(Sun, 15/12/96)"
-1996-97-0096,1996/97,Fase única,,14,,,Hellenic,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf97:161,,"(Fri, 17/01/97)"
-1996-97-0097,1996/97,Fase única,,14,,,SuperSport United,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf97:162,,"(Fri, 17/01/97)"
-1996-97-0098,1996/97,Fase única,,14,,,Kaizer Chiefs,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf97:163,,"(Sat, 18/01/97)"
-1996-97-0099,1996/97,Fase única,,14,,,AmaZulu,Mpumalanga Black Aces,1,0,,,,,,,RSSSF,rsssf:zaf97:164,,"(Sun, 19/01/97)"
-1996-97-0100,1996/97,Fase única,,14,,,Bush Bucks,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf97:165,,"(Sun, 19/01/97)"
-1996-97-0101,1996/97,Fase única,,14,,,Bloemfontein Celtic,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf97:166,,"(Sun, 19/01/97)"
-1996-97-0102,1996/97,Fase única,,14,,,Jomo Cosmos,Vaal Professionals,3,2,,,,,,,RSSSF,rsssf:zaf97:167,,"(Sun, 19/01/97)"
-1996-97-0103,1996/97,Fase única,,14,,,Free State Stars,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:168,,"(Sun, 19/01/97)"
-1996-97-0104,1996/97,Fase única,,14,,,Michau Warriors,Moroka Swallows,1,2,,,,,,,RSSSF,rsssf:zaf97:169,,"(Sun, 19/01/97)"
-1996-97-0105,1996/97,Fase única,,16,,,Kaizer Chiefs,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf97:172,,"(Sat, 25/01/97)"
-1996-97-0106,1996/97,Fase única,,16,,,AmaZulu,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf97:173,,"(Sat, 25/01/97)"
-1996-97-0107,1996/97,Fase única,,16,,,Jomo Cosmos,Michau Warriors,0,1,,,,,,,RSSSF,rsssf:zaf97:174,,"(Sat, 26/01/97)"
-1996-97-0108,1996/97,Fase única,,16,,,Cape Town Spurs,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf97:175,,"(Sun, 25/01/97)"
-1996-97-0109,1996/97,Fase única,,16,,,Bush Bucks,Hellenic,3,1,,,,,,,RSSSF,rsssf:zaf97:176,,"(Sun, 26/01/97)"
-1996-97-0110,1996/97,Fase única,,16,,,Bloemfontein Celtic,SuperSport United,1,3,,,,,,,RSSSF,rsssf:zaf97:177,,"(Sun, 26/01/97)"
-1996-97-0111,1996/97,Fase única,,16,,,Real Rovers,Moroka Swallows,0,2,,,,,,,RSSSF,rsssf:zaf97:178,,"(Sun, 26/01/97)"
-1996-97-0112,1996/97,Fase única,,16,,,Vaal Professionals,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:179,,"(Sun, 26/01/97)"
-1996-97-0113,1996/97,Fase única,,16,,,Mpumalanga Black Aces,Mamelodi Sundowns,0,4,,,,,,,RSSSF,rsssf:zaf97:180,,"(Sun, 26/01/97)"
-1996-97-0114,1996/97,Fase única,,17,,,Hellenic,Mpumalanga Black Aces,2,1,,,,,,,RSSSF,rsssf:zaf97:183,,"(Fri, 31/01/97)"
-1996-97-0115,1996/97,Fase única,,17,,,Manning Rangers,Orlando Pirates,2,2,,,,,,,RSSSF,rsssf:zaf97:184,,"(Fri, 31/01/97)"
-1996-97-0116,1996/97,Fase única,,17,,,Wits University,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf97:185,,"(Fri, 31/01/97)"
-1996-97-0117,1996/97,Fase única,,17,,,SuperSport United,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf97:186,,"(Sat, 01/02/97)"
-1996-97-0118,1996/97,Fase única,,17,,,Moroka Swallows,Vaal Professionals,2,3,,,,,,,RSSSF,rsssf:zaf97:187,,"(Sat, 01/02/97)"
-1996-97-0119,1996/97,Fase única,,17,,,AmaZulu,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf97:188,,"(Sun, 02/02/97)"
-1996-97-0120,1996/97,Fase única,,17,,,Free State Stars,Jomo Cosmos,1,3,,,,,,,RSSSF,rsssf:zaf97:189,,"(Sun, 02/02/97)"
-1996-97-0121,1996/97,Fase única,,17,,,Mamelodi Sundowns,Cape Town Spurs,0,1,,,,,,,RSSSF,rsssf:zaf97:190,,"(Sun, 02/02/97)"
-1996-97-0122,1996/97,Fase única,,17,,,Michau Warriors,Bloemfontein Celtic,2,3,,,,,,,RSSSF,rsssf:zaf97:191,,"(Sun, 02/02/97)"
-1996-97-0123,1996/97,Fase única,,18,,,Hellenic,Cape Town Spurs,3,0,,,,,,,RSSSF,rsssf:zaf97:194,,"(Fri, 07/02/97)"
-1996-97-0124,1996/97,Fase única,,18,,,Wits University,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf97:195,,"(Fri, 07/02/97)"
-1996-97-0125,1996/97,Fase única,,18,,,SuperSport United,Mpumalanga Black Aces,4,0,,,,,,,RSSSF,rsssf:zaf97:196,,"(Fri, 07/02/97)"
-1996-97-0126,1996/97,Fase única,,18,,,Bush Bucks,Michau Warriors,4,2,,,,,,,RSSSF,rsssf:zaf97:197,,"(Sat, 08/02/97)"
-1996-97-0127,1996/97,Fase única,,18,,,Kaizer Chiefs,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf97:198,,"(Sat, 08/02/97)"
-1996-97-0128,1996/97,Fase única,,18,,,AmaZulu,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:199,,"(Sun, 09/02/97)"
-1996-97-0129,1996/97,Fase única,,18,,,Free State Stars,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf97:200,,"(Sun, 09/02/97)"
-1996-97-0130,1996/97,Fase única,,18,,,Mamelodi Sundowns,Real Rovers,2,2,,,,,,,RSSSF,rsssf:zaf97:201,,"(Sun, 09/02/97)"
-1996-97-0131,1996/97,Fase única,,18,,,Moroka Swallows,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf97:202,,"(Sun, 09/02/97)"
-1996-97-0132,1996/97,Fase única,,19,,,Manning Rangers,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf97:205,,"(Fri, 14/02/97)"
-1996-97-0133,1996/97,Fase única,,19,,,Cape Town Spurs,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf97:206,,"(Fri, 14/02/97)"
-1996-97-0134,1996/97,Fase única,,19,,,Jomo Cosmos,AmaZulu,3,1,,,,,,,RSSSF,rsssf:zaf97:207,,"(Sat, 15/02/97)"
-1996-97-0135,1996/97,Fase única,,19,,,Orlando Pirates,Wits University,3,1,,,,,,,RSSSF,rsssf:zaf97:208,,"(Sat, 15/02/97)"
-1996-97-0136,1996/97,Fase única,,19,,,Bush Bucks,Free State Stars,2,4,,,,,,,RSSSF,rsssf:zaf97:209,,"(Sun, 16/02/97)"
+1996-97-0089,1996/97,Fase única,,11,1996-12-13,,Hellenic,Michau Warriors,1,0,,,,,,,RSSSF,rsssf:zaf97:149,,
+1996-97-0090,1996/97,Fase única,,11,1996-12-13,,SuperSport United,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf97:150,,
+1996-97-0091,1996/97,Fase única,,11,1996-12-13,,Manning Rangers,Bloemfontein Celtic,3,2,,,,,,,RSSSF,rsssf:zaf97:151,,
+1996-97-0092,1996/97,Fase única,,11,1996-12-14,,Wits University,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf97:152,,
+1996-97-0093,1996/97,Fase única,,11,1996-12-15,,Real Rovers,Cape Town Spurs,0,2,,,,,,,RSSSF,rsssf:zaf97:153,,
+1996-97-0094,1996/97,Fase única,,11,1996-12-15,,Moroka Swallows,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf97:154,,
+1996-97-0095,1996/97,Fase única,,11,1996-12-15,,Mamelodi Sundowns,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf97:155,,
+1996-97-0096,1996/97,Fase única,,14,1997-01-17,,Hellenic,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf97:161,,
+1996-97-0097,1996/97,Fase única,,14,1997-01-17,,SuperSport United,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf97:162,,
+1996-97-0098,1996/97,Fase única,,14,1997-01-18,,Kaizer Chiefs,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf97:163,,
+1996-97-0099,1996/97,Fase única,,14,1997-01-19,,AmaZulu,Mpumalanga Black Aces,1,0,,,,,,,RSSSF,rsssf:zaf97:164,,
+1996-97-0100,1996/97,Fase única,,14,1997-01-19,,Bush Bucks,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf97:165,,
+1996-97-0101,1996/97,Fase única,,14,1997-01-19,,Bloemfontein Celtic,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf97:166,,
+1996-97-0102,1996/97,Fase única,,14,1997-01-19,,Jomo Cosmos,Vaal Professionals,3,2,,,,,,,RSSSF,rsssf:zaf97:167,,
+1996-97-0103,1996/97,Fase única,,14,1997-01-19,,Free State Stars,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:168,,
+1996-97-0104,1996/97,Fase única,,14,1997-01-19,,Michau Warriors,Moroka Swallows,1,2,,,,,,,RSSSF,rsssf:zaf97:169,,
+1996-97-0105,1996/97,Fase única,,16,1997-01-25,,Kaizer Chiefs,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf97:172,,
+1996-97-0106,1996/97,Fase única,,16,1997-01-25,,AmaZulu,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf97:173,,
+1996-97-0107,1996/97,Fase única,,16,1997-01-26,,Jomo Cosmos,Michau Warriors,0,1,,,,,,,RSSSF,rsssf:zaf97:174,,
+1996-97-0108,1996/97,Fase única,,16,1997-01-25,,Cape Town Spurs,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf97:175,,
+1996-97-0109,1996/97,Fase única,,16,1997-01-26,,Bush Bucks,Hellenic,3,1,,,,,,,RSSSF,rsssf:zaf97:176,,
+1996-97-0110,1996/97,Fase única,,16,1997-01-26,,Bloemfontein Celtic,SuperSport United,1,3,,,,,,,RSSSF,rsssf:zaf97:177,,
+1996-97-0111,1996/97,Fase única,,16,1997-01-26,,Real Rovers,Moroka Swallows,0,2,,,,,,,RSSSF,rsssf:zaf97:178,,
+1996-97-0112,1996/97,Fase única,,16,1997-01-26,,Vaal Professionals,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:179,,
+1996-97-0113,1996/97,Fase única,,16,1997-01-26,,Mpumalanga Black Aces,Mamelodi Sundowns,0,4,,,,,,,RSSSF,rsssf:zaf97:180,,
+1996-97-0114,1996/97,Fase única,,17,1997-01-31,,Hellenic,Mpumalanga Black Aces,2,1,,,,,,,RSSSF,rsssf:zaf97:183,,
+1996-97-0115,1996/97,Fase única,,17,1997-01-31,,Manning Rangers,Orlando Pirates,2,2,,,,,,,RSSSF,rsssf:zaf97:184,,
+1996-97-0116,1996/97,Fase única,,17,1997-01-31,,Wits University,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf97:185,,
+1996-97-0117,1996/97,Fase única,,17,1997-02-01,,SuperSport United,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf97:186,,
+1996-97-0118,1996/97,Fase única,,17,1997-02-01,,Moroka Swallows,Vaal Professionals,2,3,,,,,,,RSSSF,rsssf:zaf97:187,,
+1996-97-0119,1996/97,Fase única,,17,1997-02-02,,AmaZulu,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf97:188,,
+1996-97-0120,1996/97,Fase única,,17,1997-02-02,,Free State Stars,Jomo Cosmos,1,3,,,,,,,RSSSF,rsssf:zaf97:189,,
+1996-97-0121,1996/97,Fase única,,17,1997-02-02,,Mamelodi Sundowns,Cape Town Spurs,0,1,,,,,,,RSSSF,rsssf:zaf97:190,,
+1996-97-0122,1996/97,Fase única,,17,1997-02-02,,Michau Warriors,Bloemfontein Celtic,2,3,,,,,,,RSSSF,rsssf:zaf97:191,,
+1996-97-0123,1996/97,Fase única,,18,1997-02-07,,Hellenic,Cape Town Spurs,3,0,,,,,,,RSSSF,rsssf:zaf97:194,,
+1996-97-0124,1996/97,Fase única,,18,1997-02-07,,Wits University,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf97:195,,
+1996-97-0125,1996/97,Fase única,,18,1997-02-07,,SuperSport United,Mpumalanga Black Aces,4,0,,,,,,,RSSSF,rsssf:zaf97:196,,
+1996-97-0126,1996/97,Fase única,,18,1997-02-08,,Bush Bucks,Michau Warriors,4,2,,,,,,,RSSSF,rsssf:zaf97:197,,
+1996-97-0127,1996/97,Fase única,,18,1997-02-08,,Kaizer Chiefs,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf97:198,,
+1996-97-0128,1996/97,Fase única,,18,1997-02-09,,AmaZulu,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:199,,
+1996-97-0129,1996/97,Fase única,,18,1997-02-09,,Free State Stars,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf97:200,,
+1996-97-0130,1996/97,Fase única,,18,1997-02-09,,Mamelodi Sundowns,Real Rovers,2,2,,,,,,,RSSSF,rsssf:zaf97:201,,
+1996-97-0131,1996/97,Fase única,,18,1997-02-09,,Moroka Swallows,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf97:202,,
+1996-97-0132,1996/97,Fase única,,19,1997-02-14,,Manning Rangers,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf97:205,,
+1996-97-0133,1996/97,Fase única,,19,1997-02-14,,Cape Town Spurs,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf97:206,,
+1996-97-0134,1996/97,Fase única,,19,1997-02-15,,Jomo Cosmos,AmaZulu,3,1,,,,,,,RSSSF,rsssf:zaf97:207,,
+1996-97-0135,1996/97,Fase única,,19,1997-02-15,,Orlando Pirates,Wits University,3,1,,,,,,,RSSSF,rsssf:zaf97:208,,
+1996-97-0136,1996/97,Fase única,,19,1997-02-16,,Bush Bucks,Free State Stars,2,4,,,,,,,RSSSF,rsssf:zaf97:209,,
 1996-97-0137,1996/97,Fase única,,19,,,Bloemfontein Celtic,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf97:210,,"(Sun, 16/02/97) *"
-1996-97-0138,1996/97,Fase única,,19,,,Real Rovers,Hellenic,3,0,,,,,,,RSSSF,rsssf:zaf97:211,,"(Sun, 16/02/97)"
-1996-97-0139,1996/97,Fase única,,19,,,Vaal Professionals,Mamelodi Sundowns,3,2,,,,,,,RSSSF,rsssf:zaf97:212,,"(Sun, 16/02/97)"
-1996-97-0140,1996/97,Fase única,,19,,,Mpumalanga Black Aces,Michau Warriors,2,0,,,,,,,RSSSF,rsssf:zaf97:213,,"(Sun, 16/02/97)"
-1996-97-0141,1996/97,Fase única,,20,,,Hellenic,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf97:217,,"(Fri, 21/02/97)"
-1996-97-0142,1996/97,Fase única,,20,,,SuperSport United,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf97:218,,"(Fri, 21/02/97)"
-1996-97-0143,1996/97,Fase única,,20,,,Wits University,Manning Rangers,1,3,,,,,,,RSSSF,rsssf:zaf97:219,,"(Sat, 22/02/97)"
-1996-97-0144,1996/97,Fase única,,20,,,AmaZulu,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf97:220,,"(Sun, 23/02/97)"
-1996-97-0145,1996/97,Fase única,,20,,,Jomo Cosmos,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf97:221,,"(Sun, 23/02/97)"
-1996-97-0146,1996/97,Fase única,,20,,,Kaizer Chiefs,Bush Bucks,0,0,,,,,,,RSSSF,rsssf:zaf97:222,,"(Sun, 23/02/97)"
-1996-97-0147,1996/97,Fase única,,20,,,Free State Stars,Mpumalanga Black Aces,2,1,,,,,,,RSSSF,rsssf:zaf97:223,,"(Sun, 23/02/97)"
-1996-97-0148,1996/97,Fase única,,20,,,Mamelodi Sundowns,Orlando Pirates,1,0,,,,,,,RSSSF,rsssf:zaf97:224,,"(Sun, 23/02/97)"
-1996-97-0149,1996/97,Fase única,,20,,,Michau Warriors,Cape Town Spurs,1,2,,,,,,,RSSSF,rsssf:zaf97:225,,"(Sun, 23/02/97)"
-1996-97-0150,1996/97,Fase única,,21,,,Manning Rangers,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf97:228,,"(Fri, 28/02/97)"
-1996-97-0151,1996/97,Fase única,,21,,,Cape Town Spurs,Free State Stars,3,2,,,,,,,RSSSF,rsssf:zaf97:229,,"(Fri, 28/02/97)"
-1996-97-0152,1996/97,Fase única,,21,,,Moroka Swallows,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf97:230,,"(Sat, 01/03/97)"
-1996-97-0153,1996/97,Fase única,,21,,,Bush Bucks,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf97:231,,"(Sun, 02/03/97)"
-1996-97-0154,1996/97,Fase única,,21,,,Bloemfontein Celtic,AmaZulu,5,3,,,,,,,RSSSF,rsssf:zaf97:232,,"(Sun, 02/03/97)"
-1996-97-0155,1996/97,Fase única,,21,,,Orlando Pirates,Hellenic,0,3,,,,,,,RSSSF,rsssf:zaf97:233,,"(Sun, 02/03/97)"
-1996-97-0156,1996/97,Fase única,,21,,,Real Rovers,Michau Warriors,2,1,,,,,,,RSSSF,rsssf:zaf97:234,,"(Sun, 02/03/97)"
-1996-97-0157,1996/97,Fase única,,21,,,Vaal Professionals,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf97:235,,"(Sun, 02/03/97)"
-1996-97-0158,1996/97,Fase única,,21,,,Mpumalanga Black Aces,Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf97:236,,"(Sun, 02/03/97)"
-1996-97-0159,1996/97,Fase única,,22,,,Hellenic,Manning Rangers,2,0,,,,,,,RSSSF,rsssf:zaf97:239,,"(Fri, 07/03/97)"
-1996-97-0160,1996/97,Fase única,,22,,,Kaizer Chiefs,Cape Town Spurs,1,2,,,,,,,RSSSF,rsssf:zaf97:240,,"(Sat, 08/03/97)"
-1996-97-0161,1996/97,Fase única,,22,,,AmaZulu,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf97:241,,"(Sun, 09/03/97)"
-1996-97-0162,1996/97,Fase única,,22,,,Free State Stars,Real Rovers,3,0,,,,,,,RSSSF,rsssf:zaf97:242,,"(Sun, 09/03/97)"
-1996-97-0163,1996/97,Fase única,,22,,,Michau Warriors,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf97:243,,"(Sun, 09/03/97)"
-1996-97-0164,1996/97,Fase única,,23,,,Wits University,Mamelodi Sundowns,2,0,,,,,,,RSSSF,rsssf:zaf97:246,,"(Fri, 14/03/97)"
-1996-97-0165,1996/97,Fase única,,23,,,Orlando Pirates,Michau Warriors,2,1,,,,,,,RSSSF,rsssf:zaf97:247,,"(Sat, 15/03/97)"
-1996-97-0166,1996/97,Fase única,,23,,,Bush Bucks,AmaZulu,0,0,,,,,,,RSSSF,rsssf:zaf97:248,,"(Sun, 16/03/97)"
-1996-97-0167,1996/97,Fase única,,23,,,Real Rovers,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf97:249,,"(Sun, 16/03/97)"
-1996-97-0168,1996/97,Fase única,,23,,,Moroka Swallows,Hellenic,1,2,,,,,,,RSSSF,rsssf:zaf97:250,,"(Sun, 16/03/97)"
-1996-97-0169,1996/97,Fase única,,23,,,Vaal Professionals,Free State Stars,1,0,,,,,,,RSSSF,rsssf:zaf97:251,,"(Sun, 16/03/97)"
-1996-97-0170,1996/97,Fase única,,23,,,Mpumalanga Black Aces,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf97:252,,"(Sun, 16/03/97)"
-1996-97-0171,1996/97,Fase única,,23,,,Manning Rangers,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf97:253,,"(Sun, 16/03/97)"
-1996-97-0172,1996/97,Fase única,,23,,,Cape Town Spurs,Jomo Cosmos,1,3,,,,,,,RSSSF,rsssf:zaf97:254,,"(Mon, 17/03/97)"
-1996-97-0173,1996/97,Fase única,,24,,,Hellenic,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf97:257,,"(Fri, 21/03/97)"
-1996-97-0174,1996/97,Fase única,,24,,,SuperSport United,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf97:258,,"(Sat, 22/03/97)"
-1996-97-0175,1996/97,Fase única,,24,,,Kaizer Chiefs,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf97:259,,"(Sun, 23/03/97)"
-1996-97-0176,1996/97,Fase única,,24,,,AmaZulu,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf97:260,,"(Sun, 23/03/97)"
-1996-97-0177,1996/97,Fase única,,24,,,Bloemfontein Celtic,Cape Town Spurs,3,1,,,,,,,RSSSF,rsssf:zaf97:261,,"(Sun, 23/03/97)"
-1996-97-0178,1996/97,Fase única,,24,,,Michau Warriors,Manning Rangers,2,3,,,,,,,RSSSF,rsssf:zaf97:262,,"(Sun, 23/03/97)"
-1996-97-0179,1996/97,Fase única,,25,,,Manning Rangers,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf97:265,,"(Fri, 28/03/97)"
-1996-97-0180,1996/97,Fase única,,25,,,Vaal Professionals,AmaZulu,1,2,,,,,,,RSSSF,rsssf:zaf97:266,,"(Fri, 28/03/97)"
-1996-97-0181,1996/97,Fase única,,25,,,Wits University,Bush Bucks,0,1,,,,,,,RSSSF,rsssf:zaf97:267,,"(Fri, 28/03/97)"
+1996-97-0138,1996/97,Fase única,,19,1997-02-16,,Real Rovers,Hellenic,3,0,,,,,,,RSSSF,rsssf:zaf97:211,,
+1996-97-0139,1996/97,Fase única,,19,1997-02-16,,Vaal Professionals,Mamelodi Sundowns,3,2,,,,,,,RSSSF,rsssf:zaf97:212,,
+1996-97-0140,1996/97,Fase única,,19,1997-02-16,,Mpumalanga Black Aces,Michau Warriors,2,0,,,,,,,RSSSF,rsssf:zaf97:213,,
+1996-97-0141,1996/97,Fase única,,20,1997-02-21,,Hellenic,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf97:217,,
+1996-97-0142,1996/97,Fase única,,20,1997-02-21,,SuperSport United,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf97:218,,
+1996-97-0143,1996/97,Fase única,,20,1997-02-22,,Wits University,Manning Rangers,1,3,,,,,,,RSSSF,rsssf:zaf97:219,,
+1996-97-0144,1996/97,Fase única,,20,1997-02-23,,AmaZulu,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf97:220,,
+1996-97-0145,1996/97,Fase única,,20,1997-02-23,,Jomo Cosmos,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf97:221,,
+1996-97-0146,1996/97,Fase única,,20,1997-02-23,,Kaizer Chiefs,Bush Bucks,0,0,,,,,,,RSSSF,rsssf:zaf97:222,,
+1996-97-0147,1996/97,Fase única,,20,1997-02-23,,Free State Stars,Mpumalanga Black Aces,2,1,,,,,,,RSSSF,rsssf:zaf97:223,,
+1996-97-0148,1996/97,Fase única,,20,1997-02-23,,Mamelodi Sundowns,Orlando Pirates,1,0,,,,,,,RSSSF,rsssf:zaf97:224,,
+1996-97-0149,1996/97,Fase única,,20,1997-02-23,,Michau Warriors,Cape Town Spurs,1,2,,,,,,,RSSSF,rsssf:zaf97:225,,
+1996-97-0150,1996/97,Fase única,,21,1997-02-28,,Manning Rangers,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf97:228,,
+1996-97-0151,1996/97,Fase única,,21,1997-02-28,,Cape Town Spurs,Free State Stars,3,2,,,,,,,RSSSF,rsssf:zaf97:229,,
+1996-97-0152,1996/97,Fase única,,21,1997-03-01,,Moroka Swallows,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf97:230,,
+1996-97-0153,1996/97,Fase única,,21,1997-03-02,,Bush Bucks,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf97:231,,
+1996-97-0154,1996/97,Fase única,,21,1997-03-02,,Bloemfontein Celtic,AmaZulu,5,3,,,,,,,RSSSF,rsssf:zaf97:232,,
+1996-97-0155,1996/97,Fase única,,21,1997-03-02,,Orlando Pirates,Hellenic,0,3,,,,,,,RSSSF,rsssf:zaf97:233,,
+1996-97-0156,1996/97,Fase única,,21,1997-03-02,,Real Rovers,Michau Warriors,2,1,,,,,,,RSSSF,rsssf:zaf97:234,,
+1996-97-0157,1996/97,Fase única,,21,1997-03-02,,Vaal Professionals,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf97:235,,
+1996-97-0158,1996/97,Fase única,,21,1997-03-02,,Mpumalanga Black Aces,Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf97:236,,
+1996-97-0159,1996/97,Fase única,,22,1997-03-07,,Hellenic,Manning Rangers,2,0,,,,,,,RSSSF,rsssf:zaf97:239,,
+1996-97-0160,1996/97,Fase única,,22,1997-03-08,,Kaizer Chiefs,Cape Town Spurs,1,2,,,,,,,RSSSF,rsssf:zaf97:240,,
+1996-97-0161,1996/97,Fase única,,22,1997-03-09,,AmaZulu,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf97:241,,
+1996-97-0162,1996/97,Fase única,,22,1997-03-09,,Free State Stars,Real Rovers,3,0,,,,,,,RSSSF,rsssf:zaf97:242,,
+1996-97-0163,1996/97,Fase única,,22,1997-03-09,,Michau Warriors,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf97:243,,
+1996-97-0164,1996/97,Fase única,,23,1997-03-14,,Wits University,Mamelodi Sundowns,2,0,,,,,,,RSSSF,rsssf:zaf97:246,,
+1996-97-0165,1996/97,Fase única,,23,1997-03-15,,Orlando Pirates,Michau Warriors,2,1,,,,,,,RSSSF,rsssf:zaf97:247,,
+1996-97-0166,1996/97,Fase única,,23,1997-03-16,,Bush Bucks,AmaZulu,0,0,,,,,,,RSSSF,rsssf:zaf97:248,,
+1996-97-0167,1996/97,Fase única,,23,1997-03-16,,Real Rovers,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf97:249,,
+1996-97-0168,1996/97,Fase única,,23,1997-03-16,,Moroka Swallows,Hellenic,1,2,,,,,,,RSSSF,rsssf:zaf97:250,,
+1996-97-0169,1996/97,Fase única,,23,1997-03-16,,Vaal Professionals,Free State Stars,1,0,,,,,,,RSSSF,rsssf:zaf97:251,,
+1996-97-0170,1996/97,Fase única,,23,1997-03-16,,Mpumalanga Black Aces,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf97:252,,
+1996-97-0171,1996/97,Fase única,,23,1997-03-16,,Manning Rangers,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf97:253,,
+1996-97-0172,1996/97,Fase única,,23,1997-03-17,,Cape Town Spurs,Jomo Cosmos,1,3,,,,,,,RSSSF,rsssf:zaf97:254,,
+1996-97-0173,1996/97,Fase única,,24,1997-03-21,,Hellenic,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf97:257,,
+1996-97-0174,1996/97,Fase única,,24,1997-03-22,,SuperSport United,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf97:258,,
+1996-97-0175,1996/97,Fase única,,24,1997-03-23,,Kaizer Chiefs,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf97:259,,
+1996-97-0176,1996/97,Fase única,,24,1997-03-23,,AmaZulu,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf97:260,,
+1996-97-0177,1996/97,Fase única,,24,1997-03-23,,Bloemfontein Celtic,Cape Town Spurs,3,1,,,,,,,RSSSF,rsssf:zaf97:261,,
+1996-97-0178,1996/97,Fase única,,24,1997-03-23,,Michau Warriors,Manning Rangers,2,3,,,,,,,RSSSF,rsssf:zaf97:262,,
+1996-97-0179,1996/97,Fase única,,25,1997-03-28,,Manning Rangers,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf97:265,,
+1996-97-0180,1996/97,Fase única,,25,1997-03-28,,Vaal Professionals,AmaZulu,1,2,,,,,,,RSSSF,rsssf:zaf97:266,,
+1996-97-0181,1996/97,Fase única,,25,1997-03-28,,Wits University,Bush Bucks,0,1,,,,,,,RSSSF,rsssf:zaf97:267,,
 1996-97-0182,1996/97,Fase única,,25,,,Mamelodi Sundowns,Bloemfontein Celtic,1,1,,,,,,,RSSSF,rsssf:zaf97:268,,
-1996-97-0183,1996/97,Fase única,,25,,,Orlando Pirates,Real Rovers,3,0,,,,,,,RSSSF,rsssf:zaf97:269,,"(Fri, 28/03/97)"
-1996-97-0184,1996/97,Fase única,,25,,,SuperSport United,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf97:270,,"(Fri, 28/03/97)"
-1996-97-0185,1996/97,Fase única,,25,,,Moroka Swallows,Mpumalanga Black Aces,0,2,,,,,,,RSSSF,rsssf:zaf97:271,,"(Fri, 28/03/97)"
-1996-97-0186,1996/97,Fase única,,25,,,Hellenic,Jomo Cosmos,1,0,,,,,,,RSSSF,rsssf:zaf97:272,,"(Fri, 28/03/97)"
-1996-97-0187,1996/97,Fase única,,25,,,Michau Warriors,Free State Stars,3,0,,,,,,,RSSSF,rsssf:zaf97:273,,"(Fri, 28/03/97)"
-1996-97-0188,1996/97,Fase única,,26,,,Michau Warriors,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf97:276,,"(Mon, 31/03/97)"
-1996-97-0189,1996/97,Fase única,,26,,,Mpumalanga Black Aces,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf97:277,,"(Mon, 31/03/97)"
-1996-97-0190,1996/97,Fase única,,26,,,AmaZulu,Hellenic,0,1,,,,,,,RSSSF,rsssf:zaf97:278,,"(Mon, 31/03/97)"
-1996-97-0191,1996/97,Fase única,,26,,,Bush Bucks,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf97:279,,"(Mon, 31/03/97)"
-1996-97-0192,1996/97,Fase única,,26,,,Bloemfontein Celtic,Vaal Professionals,3,0,,,,,,,RSSSF,rsssf:zaf97:280,,"(Mon, 31/03/97)"
-1996-97-0193,1996/97,Fase única,,26,,,Kaizer Chiefs,Manning Rangers,3,2,,,,,,,RSSSF,rsssf:zaf97:281,,"(Mon, 31/03/97)"
-1996-97-0194,1996/97,Fase única,,26,,,Jomo Cosmos,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf97:282,,"(Mon, 31/03/97)"
-1996-97-0195,1996/97,Fase única,,26,,,Free State Stars,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf97:283,,"(Mon, 31/03/97)"
-1996-97-0196,1996/97,Fase única,,26,,,SuperSport United,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf97:284,,"(Mon, 31/03/97)"
-1996-97-0197,1996/97,Fase única,,27,,,Hellenic,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf97:287,,"(Fri, 11/04/97)"
-1996-97-0198,1996/97,Fase única,,27,,,Manning Rangers,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf97:288,,"(Fri, 11/04/97)"
-1996-97-0199,1996/97,Fase única,,27,,,Wits University,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf97:289,,"(Fri, 11/04/97)"
-1996-97-0200,1996/97,Fase única,,27,,,Moroka Swallows,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf97:290,,"(Sat, 12/04/97)"
-1996-97-0201,1996/97,Fase única,,27,,,Orlando Pirates,Bloemfontein Celtic,1,1,,,,,,,RSSSF,rsssf:zaf97:291,,"(Sun, 13/04/97)"
-1996-97-0202,1996/97,Fase única,,27,,,Real Rovers,Mpumalanga Black Aces,3,3,,,,,,,RSSSF,rsssf:zaf97:292,,"(Sun, 13/04/97)"
-1996-97-0203,1996/97,Fase única,,27,,,Cape Town Spurs,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf97:293,,"(Sun, 13/04/97)"
-1996-97-0204,1996/97,Fase única,,27,,,Mamelodi Sundowns,Michau Warriors,0,0,,,,,,,RSSSF,rsssf:zaf97:294,,"(Sun, 13/04/97)"
-1996-97-0205,1996/97,Fase única,,27,,,Vaal Professionals,Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf97:295,,"(Sun, 13/04/97)"
-1996-97-0206,1996/97,Fase única,,28,,,Cape Town Spurs,Real Rovers,0,2,,,,,,,RSSSF,rsssf:zaf97:298,,"(Fri, 18/04/97)"
-1996-97-0207,1996/97,Fase única,,28,,,AmaZulu,SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf97:299,,"(Sat, 19/04/97)"
-1996-97-0208,1996/97,Fase única,,28,,,Kaizer Chiefs,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf97:300,,"(Sat, 19/04/97)"
-1996-97-0209,1996/97,Fase única,,28,,,Bush Bucks,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf97:301,,"(Sun, 20/04/97)"
-1996-97-0210,1996/97,Fase única,,28,,,Bloemfontein Celtic,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:302,,"(Sun, 20/04/97)"
-1996-97-0211,1996/97,Fase única,,28,,,Jomo Cosmos,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf97:303,,"(Sun, 20/04/97)"
-1996-97-0212,1996/97,Fase única,,28,,,Free State Stars,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf97:304,,"(Sun, 20/04/97)"
-1996-97-0213,1996/97,Fase única,,28,,,Michau Warriors,Hellenic,2,1,,,,,,,RSSSF,rsssf:zaf97:305,,"(Sun, 20/04/97)"
-1996-97-0214,1996/97,Fase única,,28,,,Mpumalanga Black Aces,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf97:306,,"(Sun, 20/04/97)"
-1996-97-0215,1996/97,Fase única,,33,,,Hellenic,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf97:309,,"(Fri, 23/05/97)"
-1996-97-0216,1996/97,Fase única,,33,,,Manning Rangers,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf97:310,,"(Fri, 23/05/97)"
-1996-97-0217,1996/97,Fase única,,33,,,Wits University,Cape Town Spurs,0,1,,,,,,,RSSSF,rsssf:zaf97:311,,"(Fri, 23/05/97)"
-1996-97-0218,1996/97,Fase única,,33,,,SuperSport United,Bloemfontein Celtic,1,3,,,,,,,RSSSF,rsssf:zaf97:312,,"(Sat, 24/05/97)"
-1996-97-0219,1996/97,Fase única,,33,,,Moroka Swallows,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf97:313,,"(Sun, 25/05/97)"
-1996-97-0220,1996/97,Fase única,,,,,Manning Rangers,Bush Bucks,1,0,,,,,,,RSSSF,rsssf:zaf97:316,,"(Wed, 28/05/97)"
-1996-97-0221,1996/97,Fase única,,,,,Cape Town Spurs,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf97:317,,"(Wed, 28/05/97)"
-1996-97-0222,1996/97,Fase única,,,,,Mpumalanga Black Aces,Hellenic,1,7,,,,,,,RSSSF,rsssf:zaf97:318,,"(Wed, 28/05/97)"
-1996-97-0223,1996/97,Fase única,,,,,Cape Town Spurs,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf97:320,,"(Sun, 01/06/97)"
-1996-97-0224,1996/97,Fase única,,,,,Bush Bucks,Mpumalanga Black Aces,3,2,,,,,,,RSSSF,rsssf:zaf97:321,,"(Sun, 01/06/97)"
-1996-97-0225,1996/97,Fase única,,,,,Free State Stars,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf97:322,,"(Sun, 01/06/07)"
-1996-97-0226,1996/97,Fase única,,,,,Mamelodi Sundowns,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf97:323,,"(Sun, 01/06/97)"
-1997-98-0001,1997/98,Fase única,,1,,,Wits University,Jomo Cosmos,0,2,,,,,,,RSSSF,rsssf:zaf98:36,,"(Fri, 01/08/97)"
-1997-98-0002,1997/98,Fase única,,1,,,Santos (África do Sul),Orlando Pirates,1,3,,,,,,,RSSSF,rsssf:zaf98:37,,"(Fri, 01/08/97)"
-1997-98-0003,1997/98,Fase única,,1,,,African Wanderers,Kaizer Chiefs,3,3,,,,,,,RSSSF,rsssf:zaf98:38,,"(Sat, 02/08/97)"
-1997-98-0004,1997/98,Fase única,,1,,,Cape Town Spurs,Manning Rangers,0,3,,,,,,,RSSSF,rsssf:zaf98:39,,"(Sun, 03/08/97)"
-1997-98-0005,1997/98,Fase única,,1,,,AmaZulu,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf98:40,,"(Sun, 03/08/97)"
-1997-98-0006,1997/98,Fase única,,1,,,Free State Stars,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf98:41,,"(Sun, 03/08/97)"
-1997-98-0007,1997/98,Fase única,,1,,,SuperSport United,Real Rovers,3,1,,,,,,,RSSSF,rsssf:zaf98:42,,"(Sun, 03/08/97)"
-1997-98-0008,1997/98,Fase única,,1,,,Vaal Professionals,Moroka Swallows,0,0,,,,,,,RSSSF,rsssf:zaf98:43,,"(Sun, 03/08/97)"
-1997-98-0009,1997/98,Fase única,,1,,,Mamelodi Sundowns,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf98:44,,"(Sun, 03/08/97)"
-1997-98-0010,1997/98,Fase única,,2,,,Wits University,African Wanderers,2,0,,,,,,,RSSSF,rsssf:zaf98:47,,"(Fri, 08/08/97)"
-1997-98-0011,1997/98,Fase única,,2,,,SuperSport United,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf98:48,,"(Fri, 08/08/97)"
-1997-98-0012,1997/98,Fase única,,2,,,Orlando Pirates,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf98:49,,"(Sat, 09/08/97)"
-1997-98-0013,1997/98,Fase única,,2,,,Hellenic,Santos (África do Sul),5,0,,,,,,,RSSSF,rsssf:zaf98:50,,"(Sat, 09/08/97)"
-1997-98-0014,1997/98,Fase única,,2,,,Cape Town Spurs,Kaizer Chiefs,3,1,,,,,,,RSSSF,rsssf:zaf98:51,,"(Sun, 10/08/97)"
-1997-98-0015,1997/98,Fase única,,2,,,Real Rovers,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:52,,"(Sun, 10/08/97)"
-1997-98-0016,1997/98,Fase única,,2,,,Bloemfontein Celtic,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf98:53,,"(Sun, 10/08/97)"
-1997-98-0017,1997/98,Fase única,,2,,,Bush Bucks,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:54,,"(Sun, 10/08/97)"
-1997-98-0018,1997/98,Fase única,,2,,,Jomo Cosmos,Free State Stars,1,0,,,,,,,RSSSF,rsssf:zaf98:55,,"(Sun, 10/08/97)"
-1997-98-0019,1997/98,Fase única,,3,,,Cape Town Spurs,SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf98:58,,"(Tue, 19/08/97)"
-1997-98-0020,1997/98,Fase única,,3,,,AmaZulu,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf98:59,,"(Tue, 19/08/97)"
-1997-98-0021,1997/98,Fase única,,3,,,Mamelodi Sundowns,African Wanderers,1,1,,,,,,,RSSSF,rsssf:zaf98:60,,"(Tue, 19/08/97)"
-1997-98-0022,1997/98,Fase única,,3,,,Moroka Swallows,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:61,,"(Tue, 19/08/97)"
-1997-98-0023,1997/98,Fase única,,3,,,Bush Bucks,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf98:62,,"(Tue, 19/08/97)"
-1997-98-0024,1997/98,Fase única,,3,,,Free State Stars,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf98:63,,"(Tue, 19/08/97)"
-1997-98-0025,1997/98,Fase única,,3,,,Wits University,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:64,,"(Wed, 20/08/97)"
-1997-98-0026,1997/98,Fase única,,3,,,Jomo Cosmos,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf98:65,,"(Wed, 20/08/97)"
-1997-98-0027,1997/98,Fase única,,3,,,Santos (África do Sul),Manning Rangers,0,3,,,,,,,RSSSF,rsssf:zaf98:66,,"(Wed, 20/08/97)"
-1997-98-0028,1997/98,Fase única,,4,,,Hellenic,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:69,,"(Wed, 06/08/97)"
-1997-98-0029,1997/98,Fase única,,4,,,Manning Rangers,Jomo Cosmos,3,1,,,,,,,RSSSF,rsssf:zaf98:70,,"(Sat, 23/08/97)"
-1997-98-0030,1997/98,Fase única,,4,,,Kaizer Chiefs,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:71,,"(Sun, 24/08/97)"
-1997-98-0031,1997/98,Fase única,,4,,,Mamelodi Sundowns,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf98:72,,"(Sun, 24/08/97)"
-1997-98-0032,1997/98,Fase única,,4,,,Moroka Swallows,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf98:73,,"(Sun, 24/08/97)"
-1997-98-0033,1997/98,Fase única,,4,,,African Wanderers,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf98:74,,"(Sun, 24/08/97)"
-1997-98-0034,1997/98,Fase única,,4,,,Free State Stars,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:75,,"(Sun, 24/08/97)"
-1997-98-0035,1997/98,Fase única,,4,,,Vaal Professionals,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:76,,"(Sun, 24/08/97)"
-1997-98-0036,1997/98,Fase única,,4,,,Real Rovers,Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf98:77,,"(Sun, 24/08/97)"
-1997-98-0037,1997/98,Fase única,,5,,,Manning Rangers,Orlando Pirates,3,2,,,,,,,RSSSF,rsssf:zaf98:80,,"(Wed, 27/08/97)"
-1997-98-0038,1997/98,Fase única,,5,,,Vaal Professionals,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:81,,"(Wed, 27/08/97)"
-1997-98-0039,1997/98,Fase única,,5,,,Hellenic,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:82,,"(Fri, 05/09/97)"
-1997-98-0040,1997/98,Fase única,,5,,,SuperSport United,Bloemfontein Celtic,3,0,,,,,,,RSSSF,rsssf:zaf98:83,,"(Fri, 05/09/97)"
-1997-98-0041,1997/98,Fase única,,5,,,Kaizer Chiefs,Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf98:84,,"(Sat, 06/09/97)"
-1997-98-0042,1997/98,Fase única,,5,,,African Wanderers,Cape Town Spurs,0,2,,,,,,,RSSSF,rsssf:zaf98:85,,"(Sun, 07/09/97)"
-1997-98-0043,1997/98,Fase única,,5,,,Moroka Swallows,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:86,,"(Sun, 07/09/97)"
-1997-98-0044,1997/98,Fase única,,5,,,Free State Stars,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf98:87,,"(Sun, 07/09/97)"
-1997-98-0045,1997/98,Fase única,,5,,,Real Rovers,Santos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf98:88,,"(Sun, 07/09/97)"
-1997-98-0046,1997/98,Fase única,,6,,,Hellenic,African Wanderers,2,1,,,,,,,RSSSF,rsssf:zaf98:91,,"(Fri, 19/09/97)"
-1997-98-0047,1997/98,Fase única,,6,,,Wits University,Manning Rangers,2,0,,,,,,,RSSSF,rsssf:zaf98:92,,"(Fri, 19/09/97)"
-1997-98-0048,1997/98,Fase única,,6,,,Mamelodi Sundowns,Free State Stars,3,2,,,,,,,RSSSF,rsssf:zaf98:93,,"(Sat, 20/09/97)"
-1997-98-0049,1997/98,Fase única,,6,,,Santos (África do Sul),Vaal Professionals,2,2,,,,,,,RSSSF,rsssf:zaf98:94,,"(Sun, 21/09/97)"
-1997-98-0050,1997/98,Fase única,,6,,,Bloemfontein Celtic,Cape Town Spurs,2,0,,,,,,,RSSSF,rsssf:zaf98:95,,"(Sun, 21/09/97)"
-1997-98-0051,1997/98,Fase única,,6,,,AmaZulu,SuperSport United,3,0,,,,,,,RSSSF,rsssf:zaf98:96,,"(Sun, 21/09/97)"
-1997-98-0052,1997/98,Fase única,,6,,,Bush Bucks,Moroka Swallows,3,0,,,,,,,RSSSF,rsssf:zaf98:97,,"(Sun, 21/09/97)"
-1997-98-0053,1997/98,Fase única,,6,,,Orlando Pirates,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:98,,"(Wed, 01/10/97)"
+1996-97-0183,1996/97,Fase única,,25,1997-03-28,,Orlando Pirates,Real Rovers,3,0,,,,,,,RSSSF,rsssf:zaf97:269,,
+1996-97-0184,1996/97,Fase única,,25,1997-03-28,,SuperSport United,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf97:270,,
+1996-97-0185,1996/97,Fase única,,25,1997-03-28,,Moroka Swallows,Mpumalanga Black Aces,0,2,,,,,,,RSSSF,rsssf:zaf97:271,,
+1996-97-0186,1996/97,Fase única,,25,1997-03-28,,Hellenic,Jomo Cosmos,1,0,,,,,,,RSSSF,rsssf:zaf97:272,,
+1996-97-0187,1996/97,Fase única,,25,1997-03-28,,Michau Warriors,Free State Stars,3,0,,,,,,,RSSSF,rsssf:zaf97:273,,
+1996-97-0188,1996/97,Fase única,,26,1997-03-31,,Michau Warriors,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf97:276,,
+1996-97-0189,1996/97,Fase única,,26,1997-03-31,,Mpumalanga Black Aces,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf97:277,,
+1996-97-0190,1996/97,Fase única,,26,1997-03-31,,AmaZulu,Hellenic,0,1,,,,,,,RSSSF,rsssf:zaf97:278,,
+1996-97-0191,1996/97,Fase única,,26,1997-03-31,,Bush Bucks,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf97:279,,
+1996-97-0192,1996/97,Fase única,,26,1997-03-31,,Bloemfontein Celtic,Vaal Professionals,3,0,,,,,,,RSSSF,rsssf:zaf97:280,,
+1996-97-0193,1996/97,Fase única,,26,1997-03-31,,Kaizer Chiefs,Manning Rangers,3,2,,,,,,,RSSSF,rsssf:zaf97:281,,
+1996-97-0194,1996/97,Fase única,,26,1997-03-31,,Jomo Cosmos,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf97:282,,
+1996-97-0195,1996/97,Fase única,,26,1997-03-31,,Free State Stars,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf97:283,,
+1996-97-0196,1996/97,Fase única,,26,1997-03-31,,SuperSport United,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf97:284,,
+1996-97-0197,1996/97,Fase única,,27,1997-04-11,,Hellenic,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf97:287,,
+1996-97-0198,1996/97,Fase única,,27,1997-04-11,,Manning Rangers,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf97:288,,
+1996-97-0199,1996/97,Fase única,,27,1997-04-11,,Wits University,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf97:289,,
+1996-97-0200,1996/97,Fase única,,27,1997-04-12,,Moroka Swallows,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf97:290,,
+1996-97-0201,1996/97,Fase única,,27,1997-04-13,,Orlando Pirates,Bloemfontein Celtic,1,1,,,,,,,RSSSF,rsssf:zaf97:291,,
+1996-97-0202,1996/97,Fase única,,27,1997-04-13,,Real Rovers,Mpumalanga Black Aces,3,3,,,,,,,RSSSF,rsssf:zaf97:292,,
+1996-97-0203,1996/97,Fase única,,27,1997-04-13,,Cape Town Spurs,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf97:293,,
+1996-97-0204,1996/97,Fase única,,27,1997-04-13,,Mamelodi Sundowns,Michau Warriors,0,0,,,,,,,RSSSF,rsssf:zaf97:294,,
+1996-97-0205,1996/97,Fase única,,27,1997-04-13,,Vaal Professionals,Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf97:295,,
+1996-97-0206,1996/97,Fase única,,28,1997-04-18,,Cape Town Spurs,Real Rovers,0,2,,,,,,,RSSSF,rsssf:zaf97:298,,
+1996-97-0207,1996/97,Fase única,,28,1997-04-19,,AmaZulu,SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf97:299,,
+1996-97-0208,1996/97,Fase única,,28,1997-04-19,,Kaizer Chiefs,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf97:300,,
+1996-97-0209,1996/97,Fase única,,28,1997-04-20,,Bush Bucks,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf97:301,,
+1996-97-0210,1996/97,Fase única,,28,1997-04-20,,Bloemfontein Celtic,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf97:302,,
+1996-97-0211,1996/97,Fase única,,28,1997-04-20,,Jomo Cosmos,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf97:303,,
+1996-97-0212,1996/97,Fase única,,28,1997-04-20,,Free State Stars,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf97:304,,
+1996-97-0213,1996/97,Fase única,,28,1997-04-20,,Michau Warriors,Hellenic,2,1,,,,,,,RSSSF,rsssf:zaf97:305,,
+1996-97-0214,1996/97,Fase única,,28,1997-04-20,,Mpumalanga Black Aces,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf97:306,,
+1996-97-0215,1996/97,Fase única,,33,1997-05-23,,Hellenic,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf97:309,,
+1996-97-0216,1996/97,Fase única,,33,1997-05-23,,Manning Rangers,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf97:310,,
+1996-97-0217,1996/97,Fase única,,33,1997-05-23,,Wits University,Cape Town Spurs,0,1,,,,,,,RSSSF,rsssf:zaf97:311,,
+1996-97-0218,1996/97,Fase única,,33,1997-05-24,,SuperSport United,Bloemfontein Celtic,1,3,,,,,,,RSSSF,rsssf:zaf97:312,,
+1996-97-0219,1996/97,Fase única,,33,1997-05-25,,Moroka Swallows,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf97:313,,
+1996-97-0220,1996/97,Fase única,,,1997-05-28,,Manning Rangers,Bush Bucks,1,0,,,,,,,RSSSF,rsssf:zaf97:316,,
+1996-97-0221,1996/97,Fase única,,,1997-05-28,,Cape Town Spurs,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf97:317,,
+1996-97-0222,1996/97,Fase única,,,1997-05-28,,Mpumalanga Black Aces,Hellenic,1,7,,,,,,,RSSSF,rsssf:zaf97:318,,
+1996-97-0223,1996/97,Fase única,,,1997-06-01,,Cape Town Spurs,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf97:320,,
+1996-97-0224,1996/97,Fase única,,,1997-06-01,,Bush Bucks,Mpumalanga Black Aces,3,2,,,,,,,RSSSF,rsssf:zaf97:321,,
+1996-97-0225,1996/97,Fase única,,,2007-06-01,,Free State Stars,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf97:322,,
+1996-97-0226,1996/97,Fase única,,,1997-06-01,,Mamelodi Sundowns,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf97:323,,
+1997-98-0001,1997/98,Fase única,,1,1997-08-01,,Wits University,Jomo Cosmos,0,2,,,,,,,RSSSF,rsssf:zaf98:36,,
+1997-98-0002,1997/98,Fase única,,1,1997-08-01,,Santos (África do Sul),Orlando Pirates,1,3,,,,,,,RSSSF,rsssf:zaf98:37,,
+1997-98-0003,1997/98,Fase única,,1,1997-08-02,,African Wanderers,Kaizer Chiefs,3,3,,,,,,,RSSSF,rsssf:zaf98:38,,
+1997-98-0004,1997/98,Fase única,,1,1997-08-03,,Cape Town Spurs,Manning Rangers,0,3,,,,,,,RSSSF,rsssf:zaf98:39,,
+1997-98-0005,1997/98,Fase única,,1,1997-08-03,,AmaZulu,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf98:40,,
+1997-98-0006,1997/98,Fase única,,1,1997-08-03,,Free State Stars,Bloemfontein Celtic,0,2,,,,,,,RSSSF,rsssf:zaf98:41,,
+1997-98-0007,1997/98,Fase única,,1,1997-08-03,,SuperSport United,Real Rovers,3,1,,,,,,,RSSSF,rsssf:zaf98:42,,
+1997-98-0008,1997/98,Fase única,,1,1997-08-03,,Vaal Professionals,Moroka Swallows,0,0,,,,,,,RSSSF,rsssf:zaf98:43,,
+1997-98-0009,1997/98,Fase única,,1,1997-08-03,,Mamelodi Sundowns,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf98:44,,
+1997-98-0010,1997/98,Fase única,,2,1997-08-08,,Wits University,African Wanderers,2,0,,,,,,,RSSSF,rsssf:zaf98:47,,
+1997-98-0011,1997/98,Fase única,,2,1997-08-08,,SuperSport United,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf98:48,,
+1997-98-0012,1997/98,Fase única,,2,1997-08-09,,Orlando Pirates,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf98:49,,
+1997-98-0013,1997/98,Fase única,,2,1997-08-09,,Hellenic,Santos (África do Sul),5,0,,,,,,,RSSSF,rsssf:zaf98:50,,
+1997-98-0014,1997/98,Fase única,,2,1997-08-10,,Cape Town Spurs,Kaizer Chiefs,3,1,,,,,,,RSSSF,rsssf:zaf98:51,,
+1997-98-0015,1997/98,Fase única,,2,1997-08-10,,Real Rovers,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:52,,
+1997-98-0016,1997/98,Fase única,,2,1997-08-10,,Bloemfontein Celtic,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf98:53,,
+1997-98-0017,1997/98,Fase única,,2,1997-08-10,,Bush Bucks,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:54,,
+1997-98-0018,1997/98,Fase única,,2,1997-08-10,,Jomo Cosmos,Free State Stars,1,0,,,,,,,RSSSF,rsssf:zaf98:55,,
+1997-98-0019,1997/98,Fase única,,3,1997-08-19,,Cape Town Spurs,SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf98:58,,
+1997-98-0020,1997/98,Fase única,,3,1997-08-19,,AmaZulu,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf98:59,,
+1997-98-0021,1997/98,Fase única,,3,1997-08-19,,Mamelodi Sundowns,African Wanderers,1,1,,,,,,,RSSSF,rsssf:zaf98:60,,
+1997-98-0022,1997/98,Fase única,,3,1997-08-19,,Moroka Swallows,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:61,,
+1997-98-0023,1997/98,Fase única,,3,1997-08-19,,Bush Bucks,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf98:62,,
+1997-98-0024,1997/98,Fase única,,3,1997-08-19,,Free State Stars,Orlando Pirates,0,1,,,,,,,RSSSF,rsssf:zaf98:63,,
+1997-98-0025,1997/98,Fase única,,3,1997-08-20,,Wits University,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:64,,
+1997-98-0026,1997/98,Fase única,,3,1997-08-20,,Jomo Cosmos,Real Rovers,0,0,,,,,,,RSSSF,rsssf:zaf98:65,,
+1997-98-0027,1997/98,Fase única,,3,1997-08-20,,Santos (África do Sul),Manning Rangers,0,3,,,,,,,RSSSF,rsssf:zaf98:66,,
+1997-98-0028,1997/98,Fase única,,4,1997-08-06,,Hellenic,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:69,,
+1997-98-0029,1997/98,Fase única,,4,1997-08-23,,Manning Rangers,Jomo Cosmos,3,1,,,,,,,RSSSF,rsssf:zaf98:70,,
+1997-98-0030,1997/98,Fase única,,4,1997-08-24,,Kaizer Chiefs,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:71,,
+1997-98-0031,1997/98,Fase única,,4,1997-08-24,,Mamelodi Sundowns,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf98:72,,
+1997-98-0032,1997/98,Fase única,,4,1997-08-24,,Moroka Swallows,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf98:73,,
+1997-98-0033,1997/98,Fase única,,4,1997-08-24,,African Wanderers,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf98:74,,
+1997-98-0034,1997/98,Fase única,,4,1997-08-24,,Free State Stars,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:75,,
+1997-98-0035,1997/98,Fase única,,4,1997-08-24,,Vaal Professionals,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:76,,
+1997-98-0036,1997/98,Fase única,,4,1997-08-24,,Real Rovers,Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf98:77,,
+1997-98-0037,1997/98,Fase única,,5,1997-08-27,,Manning Rangers,Orlando Pirates,3,2,,,,,,,RSSSF,rsssf:zaf98:80,,
+1997-98-0038,1997/98,Fase única,,5,1997-08-27,,Vaal Professionals,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:81,,
+1997-98-0039,1997/98,Fase única,,5,1997-09-05,,Hellenic,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:82,,
+1997-98-0040,1997/98,Fase única,,5,1997-09-05,,SuperSport United,Bloemfontein Celtic,3,0,,,,,,,RSSSF,rsssf:zaf98:83,,
+1997-98-0041,1997/98,Fase única,,5,1997-09-06,,Kaizer Chiefs,Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf98:84,,
+1997-98-0042,1997/98,Fase única,,5,1997-09-07,,African Wanderers,Cape Town Spurs,0,2,,,,,,,RSSSF,rsssf:zaf98:85,,
+1997-98-0043,1997/98,Fase única,,5,1997-09-07,,Moroka Swallows,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:86,,
+1997-98-0044,1997/98,Fase única,,5,1997-09-07,,Free State Stars,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf98:87,,
+1997-98-0045,1997/98,Fase única,,5,1997-09-07,,Real Rovers,Santos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf98:88,,
+1997-98-0046,1997/98,Fase única,,6,1997-09-19,,Hellenic,African Wanderers,2,1,,,,,,,RSSSF,rsssf:zaf98:91,,
+1997-98-0047,1997/98,Fase única,,6,1997-09-19,,Wits University,Manning Rangers,2,0,,,,,,,RSSSF,rsssf:zaf98:92,,
+1997-98-0048,1997/98,Fase única,,6,1997-09-20,,Mamelodi Sundowns,Free State Stars,3,2,,,,,,,RSSSF,rsssf:zaf98:93,,
+1997-98-0049,1997/98,Fase única,,6,1997-09-21,,Santos (África do Sul),Vaal Professionals,2,2,,,,,,,RSSSF,rsssf:zaf98:94,,
+1997-98-0050,1997/98,Fase única,,6,1997-09-21,,Bloemfontein Celtic,Cape Town Spurs,2,0,,,,,,,RSSSF,rsssf:zaf98:95,,
+1997-98-0051,1997/98,Fase única,,6,1997-09-21,,AmaZulu,SuperSport United,3,0,,,,,,,RSSSF,rsssf:zaf98:96,,
+1997-98-0052,1997/98,Fase única,,6,1997-09-21,,Bush Bucks,Moroka Swallows,3,0,,,,,,,RSSSF,rsssf:zaf98:97,,
+1997-98-0053,1997/98,Fase única,,6,1997-10-01,,Orlando Pirates,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:98,,
 1997-98-0054,1997/98,Fase única,,6,,,Jomo Cosmos,Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf98:99,,(played later)
-1997-98-0055,1997/98,Fase única,,7,,,African Wanderers,Bloemfontein Celtic,3,2,,,,,,,RSSSF,rsssf:zaf98:102,,"(Wed, 24/09/97)"
-1997-98-0056,1997/98,Fase única,,7,,,SuperSport United,Bush Bucks,0,1,,,,,,,RSSSF,rsssf:zaf98:103,,"(Wed, 24/09/97)"
-1997-98-0057,1997/98,Fase única,,7,,,Free State Stars,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf98:104,,"(Wed, 24/09/97)"
-1997-98-0058,1997/98,Fase única,,7,,,Moroka Swallows,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:105,,"(Wed, 24/09/97)"
-1997-98-0059,1997/98,Fase única,,7,,,Santos (África do Sul),Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf98:106,,"(Wed, 24/09/97)"
-1997-98-0060,1997/98,Fase única,,7,,,Manning Rangers,Mamelodi Sundowns,2,1,,,,,,,RSSSF,rsssf:zaf98:107,,"(Wed, 24/09/97)"
-1997-98-0061,1997/98,Fase única,,7,,,Real Rovers,Wits University,0,2,,,,,,,RSSSF,rsssf:zaf98:108,,"(Wed, 24/09/97)"
-1997-98-0062,1997/98,Fase única,,7,,,Cape Town Spurs,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf98:109,,"(Thu, 25/09/97)"
-1997-98-0063,1997/98,Fase única,,7,,,Vaal Professionals,Orlando Pirates,1,2,,,,,,,RSSSF,rsssf:zaf98:110,,"(Wed, 22/10/97)"
-1997-98-0064,1997/98,Fase única,,8,,,Santos (África do Sul),Wits University,0,0,,,,,,,RSSSF,rsssf:zaf98:113,,"(Fri, 03/10/97)"
-1997-98-0065,1997/98,Fase única,,8,,,SuperSport United,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf98:114,,"(Fri, 03/10/97)"
-1997-98-0066,1997/98,Fase única,,8,,,Orlando Pirates,African Wanderers,4,3,,,,,,,RSSSF,rsssf:zaf98:115,,"(Sat, 04/10/97)"
-1997-98-0067,1997/98,Fase única,,8,,,AmaZulu,Free State Stars,0,1,,,,,,,RSSSF,rsssf:zaf98:116,,"(Sun, 05/10/97)"
-1997-98-0068,1997/98,Fase única,,8,,,Bloemfontein Celtic,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf98:117,,"(Sun, 05/10/97)"
-1997-98-0069,1997/98,Fase única,,8,,,Bush Bucks,Hellenic,4,3,,,,,,,RSSSF,rsssf:zaf98:118,,"(Sun, 05/10/97)"
-1997-98-0070,1997/98,Fase única,,8,,,Real Rovers,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:119,,"(Sun, 05/10/97)"
-1997-98-0071,1997/98,Fase única,,8,,,Jomo Cosmos,Mamelodi Sundowns,0,3,,,,,,,RSSSF,rsssf:zaf98:120,,"(Sun, 05/10/97)"
-1997-98-0072,1997/98,Fase única,,8,,,Moroka Swallows,Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf98:121,,"(Sun, 05/10/97)"
-1997-98-0073,1997/98,Fase única,,9,,,SuperSport United,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf98:124,,"(Sat, 11/10/97)"
-1997-98-0074,1997/98,Fase única,,9,,,Cape Town Spurs,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:125,,"(Wed, 24/10/97)"
-1997-98-0075,1997/98,Fase única,,9,,,Bloemfontein Celtic,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf98:126,,"(Sun, 12/10/97)"
-1997-98-0076,1997/98,Fase única,,9,,,Bush Bucks,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:127,,"(Sun, 12/10/97)"
-1997-98-0077,1997/98,Fase única,,9,,,Moroka Swallows,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:128,,"(Sun, 12/10/97)"
-1997-98-0078,1997/98,Fase única,,9,,,Vaal Professionals,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf98:129,,"(Sun, 12/10/97)"
-1997-98-0079,1997/98,Fase única,,9,,,African Wanderers,Jomo Cosmos,3,2,,,,,,,RSSSF,rsssf:zaf98:130,,"(Sun, 12/10/97)"
-1997-98-0080,1997/98,Fase única,,9,,,Kaizer Chiefs,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:131,,"(Wed, 29/10/97)"
+1997-98-0055,1997/98,Fase única,,7,1997-09-24,,African Wanderers,Bloemfontein Celtic,3,2,,,,,,,RSSSF,rsssf:zaf98:102,,
+1997-98-0056,1997/98,Fase única,,7,1997-09-24,,SuperSport United,Bush Bucks,0,1,,,,,,,RSSSF,rsssf:zaf98:103,,
+1997-98-0057,1997/98,Fase única,,7,1997-09-24,,Free State Stars,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf98:104,,
+1997-98-0058,1997/98,Fase única,,7,1997-09-24,,Moroka Swallows,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:105,,
+1997-98-0059,1997/98,Fase única,,7,1997-09-24,,Santos (África do Sul),Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf98:106,,
+1997-98-0060,1997/98,Fase única,,7,1997-09-24,,Manning Rangers,Mamelodi Sundowns,2,1,,,,,,,RSSSF,rsssf:zaf98:107,,
+1997-98-0061,1997/98,Fase única,,7,1997-09-24,,Real Rovers,Wits University,0,2,,,,,,,RSSSF,rsssf:zaf98:108,,
+1997-98-0062,1997/98,Fase única,,7,1997-09-25,,Cape Town Spurs,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf98:109,,
+1997-98-0063,1997/98,Fase única,,7,1997-10-22,,Vaal Professionals,Orlando Pirates,1,2,,,,,,,RSSSF,rsssf:zaf98:110,,
+1997-98-0064,1997/98,Fase única,,8,1997-10-03,,Santos (África do Sul),Wits University,0,0,,,,,,,RSSSF,rsssf:zaf98:113,,
+1997-98-0065,1997/98,Fase única,,8,1997-10-03,,SuperSport United,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf98:114,,
+1997-98-0066,1997/98,Fase única,,8,1997-10-04,,Orlando Pirates,African Wanderers,4,3,,,,,,,RSSSF,rsssf:zaf98:115,,
+1997-98-0067,1997/98,Fase única,,8,1997-10-05,,AmaZulu,Free State Stars,0,1,,,,,,,RSSSF,rsssf:zaf98:116,,
+1997-98-0068,1997/98,Fase única,,8,1997-10-05,,Bloemfontein Celtic,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf98:117,,
+1997-98-0069,1997/98,Fase única,,8,1997-10-05,,Bush Bucks,Hellenic,4,3,,,,,,,RSSSF,rsssf:zaf98:118,,
+1997-98-0070,1997/98,Fase única,,8,1997-10-05,,Real Rovers,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:119,,
+1997-98-0071,1997/98,Fase única,,8,1997-10-05,,Jomo Cosmos,Mamelodi Sundowns,0,3,,,,,,,RSSSF,rsssf:zaf98:120,,
+1997-98-0072,1997/98,Fase única,,8,1997-10-05,,Moroka Swallows,Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf98:121,,
+1997-98-0073,1997/98,Fase única,,9,1997-10-11,,SuperSport United,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf98:124,,
+1997-98-0074,1997/98,Fase única,,9,1997-10-24,,Cape Town Spurs,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:125,,
+1997-98-0075,1997/98,Fase única,,9,1997-10-12,,Bloemfontein Celtic,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf98:126,,
+1997-98-0076,1997/98,Fase única,,9,1997-10-12,,Bush Bucks,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:127,,
+1997-98-0077,1997/98,Fase única,,9,1997-10-12,,Moroka Swallows,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:128,,
+1997-98-0078,1997/98,Fase única,,9,1997-10-12,,Vaal Professionals,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf98:129,,
+1997-98-0079,1997/98,Fase única,,9,1997-10-12,,African Wanderers,Jomo Cosmos,3,2,,,,,,,RSSSF,rsssf:zaf98:130,,
+1997-98-0080,1997/98,Fase única,,9,1997-10-29,,Kaizer Chiefs,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:131,,
 1997-98-0081,1997/98,Fase única,,9,,,AmaZulu,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:132,,"(played later, 0-0?)"
-1997-98-0082,1997/98,Fase única,,10,,,Jomo Cosmos,Bush Bucks,0,1,,,,,,,RSSSF,rsssf:zaf98:135,,"(Wed, 15/10/97)"
-1997-98-0083,1997/98,Fase única,,10,,,Wits University,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:136,,"(Wed, 15/10/97)"
-1997-98-0084,1997/98,Fase única,,10,,,Hellenic,Moroka Swallows,2,0,,,,,,,RSSSF,rsssf:zaf98:137,,"(Wed, 15/10/97)"
-1997-98-0085,1997/98,Fase única,,10,,,Free State Stars,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf98:138,,"(Wed, 15/10/97)"
+1997-98-0082,1997/98,Fase única,,10,1997-10-15,,Jomo Cosmos,Bush Bucks,0,1,,,,,,,RSSSF,rsssf:zaf98:135,,
+1997-98-0083,1997/98,Fase única,,10,1997-10-15,,Wits University,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:136,,
+1997-98-0084,1997/98,Fase única,,10,1997-10-15,,Hellenic,Moroka Swallows,2,0,,,,,,,RSSSF,rsssf:zaf98:137,,
+1997-98-0085,1997/98,Fase única,,10,1997-10-15,,Free State Stars,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf98:138,,
 1997-98-0086,1997/98,Fase única,,10,,,Manning Rangers,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf98:139,,(played later)
-1997-98-0087,1997/98,Fase única,,10,,,Real Rovers,African Wanderers,1,1,,,,,,,RSSSF,rsssf:zaf98:140,,"(Thu, 16/10/97)"
-1997-98-0088,1997/98,Fase única,,10,,,Santos (África do Sul),AmaZulu,1,2,,,,,,,RSSSF,rsssf:zaf98:141,,"(Thu, 16/10/97)"
-1997-98-0089,1997/98,Fase única,,10,,,Orlando Pirates,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf98:142,,"(Thu, 16/10/97)"
-1997-98-0090,1997/98,Fase única,,10,,,Mamelodi Sundowns,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf98:143,,"(Thu, 16/10/97)"
-1997-98-0091,1997/98,Fase única,,11,,,Wits University,AmaZulu,3,2,,,,,,,RSSSF,rsssf:zaf98:146,,"(Fri, 24/10/97)"
-1997-98-0092,1997/98,Fase única,,11,,,Hellenic,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf98:147,,"(Fri, 24/10/97)"
-1997-98-0093,1997/98,Fase única,,11,,,Manning Rangers,Moroka Swallows,1,2,,,,,,,RSSSF,rsssf:zaf98:148,,"(Fri, 24/10/97)"
-1997-98-0094,1997/98,Fase única,,11,,,Real Rovers,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:149,,"(Sun, 26/10/97)"
-1997-98-0095,1997/98,Fase única,,11,,,Vaal Professionals,African Wanderers,1,0,,,,,,,RSSSF,rsssf:zaf98:150,,"(Sun, 26/10/97)"
-1997-98-0096,1997/98,Fase única,,11,,,Mamelodi Sundowns,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf98:151,,"(Sun, 26/10/97)"
-1997-98-0097,1997/98,Fase única,,11,,,Free State Stars,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf98:152,,"(Sun, 26/10/97)"
-1997-98-0098,1997/98,Fase única,,11,,,Bush Bucks,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf98:153,,"(Wed, 29/10/97)"
+1997-98-0087,1997/98,Fase única,,10,1997-10-16,,Real Rovers,African Wanderers,1,1,,,,,,,RSSSF,rsssf:zaf98:140,,
+1997-98-0088,1997/98,Fase única,,10,1997-10-16,,Santos (África do Sul),AmaZulu,1,2,,,,,,,RSSSF,rsssf:zaf98:141,,
+1997-98-0089,1997/98,Fase única,,10,1997-10-16,,Orlando Pirates,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf98:142,,
+1997-98-0090,1997/98,Fase única,,10,1997-10-16,,Mamelodi Sundowns,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf98:143,,
+1997-98-0091,1997/98,Fase única,,11,1997-10-24,,Wits University,AmaZulu,3,2,,,,,,,RSSSF,rsssf:zaf98:146,,
+1997-98-0092,1997/98,Fase única,,11,1997-10-24,,Hellenic,Cape Town Spurs,2,1,,,,,,,RSSSF,rsssf:zaf98:147,,
+1997-98-0093,1997/98,Fase única,,11,1997-10-24,,Manning Rangers,Moroka Swallows,1,2,,,,,,,RSSSF,rsssf:zaf98:148,,
+1997-98-0094,1997/98,Fase única,,11,1997-10-26,,Real Rovers,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:149,,
+1997-98-0095,1997/98,Fase única,,11,1997-10-26,,Vaal Professionals,African Wanderers,1,0,,,,,,,RSSSF,rsssf:zaf98:150,,
+1997-98-0096,1997/98,Fase única,,11,1997-10-26,,Mamelodi Sundowns,Bloemfontein Celtic,1,0,,,,,,,RSSSF,rsssf:zaf98:151,,
+1997-98-0097,1997/98,Fase única,,11,1997-10-26,,Free State Stars,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf98:152,,
+1997-98-0098,1997/98,Fase única,,11,1997-10-29,,Bush Bucks,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf98:153,,
 1997-98-0099,1997/98,Fase única,,11,,,Santos (África do Sul),Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:154,,(played later)
-1997-98-0100,1997/98,Fase única,,12,,,SuperSport United,Santos (África do Sul),1,2,,,,,,,RSSSF,rsssf:zaf98:157,,"(Fri, 31/10/97)"
-1997-98-0101,1997/98,Fase única,,12,,,African Wanderers,AmaZulu,0,3,,,,,,,RSSSF,rsssf:zaf98:158,,"(Sat, 01/11/97)"
-1997-98-0102,1997/98,Fase única,,12,,,Bloemfontein Celtic,Bush Bucks,2,0,,,,,,,RSSSF,rsssf:zaf98:159,,"(Sun, 02/11/97)"
-1997-98-0103,1997/98,Fase única,,12,,,Cape Town Spurs,Jomo Cosmos,4,0,,,,,,,RSSSF,rsssf:zaf98:160,,"(Sun, 02/11/97)"
-1997-98-0104,1997/98,Fase única,,12,,,Real Rovers,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:161,,"(Sun, 02/11/97)"
-1997-98-0105,1997/98,Fase única,,12,,,Vaal Professionals,Mamelodi Sundowns,2,1,,,,,,,RSSSF,rsssf:zaf98:162,,"(Wed, 05/11/97)"
-1997-98-0106,1997/98,Fase única,,12,,,Wits University,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf98:163,,"(Thu, 06/11/97)"
+1997-98-0100,1997/98,Fase única,,12,1997-10-31,,SuperSport United,Santos (África do Sul),1,2,,,,,,,RSSSF,rsssf:zaf98:157,,
+1997-98-0101,1997/98,Fase única,,12,1997-11-01,,African Wanderers,AmaZulu,0,3,,,,,,,RSSSF,rsssf:zaf98:158,,
+1997-98-0102,1997/98,Fase única,,12,1997-11-02,,Bloemfontein Celtic,Bush Bucks,2,0,,,,,,,RSSSF,rsssf:zaf98:159,,
+1997-98-0103,1997/98,Fase única,,12,1997-11-02,,Cape Town Spurs,Jomo Cosmos,4,0,,,,,,,RSSSF,rsssf:zaf98:160,,
+1997-98-0104,1997/98,Fase única,,12,1997-11-02,,Real Rovers,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:161,,
+1997-98-0105,1997/98,Fase única,,12,1997-11-05,,Vaal Professionals,Mamelodi Sundowns,2,1,,,,,,,RSSSF,rsssf:zaf98:162,,
+1997-98-0106,1997/98,Fase única,,12,1997-11-06,,Wits University,Kaizer Chiefs,0,2,,,,,,,RSSSF,rsssf:zaf98:163,,
 1997-98-0107,1997/98,Fase única,,12,,,Manning Rangers,Free State Stars,1,2,,,,,,,RSSSF,rsssf:zaf98:164,,(played later)
 1997-98-0108,1997/98,Fase única,,12,,,Moroka Swallows,Orlando Pirates,1,2,,,,,,,RSSSF,rsssf:zaf98:165,,(played later)
-1997-98-0109,1997/98,Fase única,,13,,,Manning Rangers,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:168,,"(Fri, 07/11/97)"
-1997-98-0110,1997/98,Fase única,,13,,,Hellenic,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:169,,"(Fri, 07/11/97)"
-1997-98-0111,1997/98,Fase única,,13,,,African Wanderers,Moroka Swallows,2,2,,,,,,,RSSSF,rsssf:zaf98:170,,"(Sun, 09/11/97)"
-1997-98-0112,1997/98,Fase única,,13,,,Real Rovers,Bloemfontein Celtic,3,1,,,,,,,RSSSF,rsssf:zaf98:171,,"(Sun, 09/11/97)"
-1997-98-0113,1997/98,Fase única,,13,,,Free State Stars,Bush Bucks,1,0,,,,,,,RSSSF,rsssf:zaf98:172,,"(Sun, 09/11/97)"
-1997-98-0114,1997/98,Fase única,,13,,,SuperSport United,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:173,,"(Sun, 09/11/97)"
-1997-98-0115,1997/98,Fase única,,13,,,Mamelodi Sundowns,Santos (África do Sul),5,0,,,,,,,RSSSF,rsssf:zaf98:174,,"(Sun, 09/11/97)"
-1997-98-0116,1997/98,Fase única,,13,,,Vaal Professionals,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:175,,"(Sun, 09/11/97)"
+1997-98-0109,1997/98,Fase única,,13,1997-11-07,,Manning Rangers,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:168,,
+1997-98-0110,1997/98,Fase única,,13,1997-11-07,,Hellenic,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:169,,
+1997-98-0111,1997/98,Fase única,,13,1997-11-09,,African Wanderers,Moroka Swallows,2,2,,,,,,,RSSSF,rsssf:zaf98:170,,
+1997-98-0112,1997/98,Fase única,,13,1997-11-09,,Real Rovers,Bloemfontein Celtic,3,1,,,,,,,RSSSF,rsssf:zaf98:171,,
+1997-98-0113,1997/98,Fase única,,13,1997-11-09,,Free State Stars,Bush Bucks,1,0,,,,,,,RSSSF,rsssf:zaf98:172,,
+1997-98-0114,1997/98,Fase única,,13,1997-11-09,,SuperSport United,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:173,,
+1997-98-0115,1997/98,Fase única,,13,1997-11-09,,Mamelodi Sundowns,Santos (África do Sul),5,0,,,,,,,RSSSF,rsssf:zaf98:174,,
+1997-98-0116,1997/98,Fase única,,13,1997-11-09,,Vaal Professionals,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:175,,
 1997-98-0117,1997/98,Fase única,,13,,,Orlando Pirates,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf98:176,,(played later)
-1997-98-0118,1997/98,Fase única,,14,,,Cape Town Spurs,Orlando Pirates,2,1,,,,,,,RSSSF,rsssf:zaf98:179,,"(Wed, 12/11/97)"
-1997-98-0119,1997/98,Fase única,,14,,,Bloemfontein Celtic,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf98:180,,"(Wed, 12/11/97)"
-1997-98-0120,1997/98,Fase única,,14,,,SuperSport United,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf98:181,,"(Wed, 12/11/97)"
-1997-98-0121,1997/98,Fase única,,14,,,Real Rovers,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:182,,"(Wed, 12/11/97)"
-1997-98-0122,1997/98,Fase única,,14,,,Mamelodi Sundowns,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf98:183,,"(Wed, 12/11/97)"
+1997-98-0118,1997/98,Fase única,,14,1997-11-12,,Cape Town Spurs,Orlando Pirates,2,1,,,,,,,RSSSF,rsssf:zaf98:179,,
+1997-98-0119,1997/98,Fase única,,14,1997-11-12,,Bloemfontein Celtic,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf98:180,,
+1997-98-0120,1997/98,Fase única,,14,1997-11-12,,SuperSport United,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf98:181,,
+1997-98-0121,1997/98,Fase única,,14,1997-11-12,,Real Rovers,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:182,,
+1997-98-0122,1997/98,Fase única,,14,1997-11-12,,Mamelodi Sundowns,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf98:183,,
 1997-98-0123,1997/98,Fase única,,14,,,African Wanderers,Bush Bucks,2,4,,,,,,,RSSSF,rsssf:zaf98:184,,(played later)
-1997-98-0124,1997/98,Fase única,,14,,,Vaal Professionals,Free State Stars,3,0,,,,,,,RSSSF,rsssf:zaf98:185,,"(Thu, 13/11/97)"
-1997-98-0125,1997/98,Fase única,,14,,,AmaZulu,Jomo Cosmos,2,2,,,,,,,RSSSF,rsssf:zaf98:186,,"(Thu, 13/11/97)"
-1997-98-0126,1997/98,Fase única,,14,,,Kaizer Chiefs,Hellenic,2,2,,,,,,,RSSSF,rsssf:zaf98:187,,"(Sat, 02/05/98)"
-1997-98-0127,1997/98,Fase única,,15,,,Santos (África do Sul),Cape Town Spurs,3,2,,,,,,,RSSSF,rsssf:zaf98:190,,"(Sun, 16/11/97)"
+1997-98-0124,1997/98,Fase única,,14,1997-11-13,,Vaal Professionals,Free State Stars,3,0,,,,,,,RSSSF,rsssf:zaf98:185,,
+1997-98-0125,1997/98,Fase única,,14,1997-11-13,,AmaZulu,Jomo Cosmos,2,2,,,,,,,RSSSF,rsssf:zaf98:186,,
+1997-98-0126,1997/98,Fase única,,14,1998-05-02,,Kaizer Chiefs,Hellenic,2,2,,,,,,,RSSSF,rsssf:zaf98:187,,
+1997-98-0127,1997/98,Fase única,,15,1997-11-16,,Santos (África do Sul),Cape Town Spurs,3,2,,,,,,,RSSSF,rsssf:zaf98:190,,
 1997-98-0128,1997/98,Fase única,,15,,,Manning Rangers,African Wanderers,2,1,,,,,,,RSSSF,rsssf:zaf98:191,,(played later)
 1997-98-0129,1997/98,Fase única,,15,,,Bush Bucks,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:192,,(played later)
-1997-98-0130,1997/98,Fase única,,15,,,Jomo Cosmos,Bloemfontein Celtic,3,1,,,,,,,RSSSF,rsssf:zaf98:193,,"(Sun, 16/11/97)"
+1997-98-0130,1997/98,Fase única,,15,1997-11-16,,Jomo Cosmos,Bloemfontein Celtic,3,1,,,,,,,RSSSF,rsssf:zaf98:193,,
 1997-98-0131,1997/98,Fase única,,15,,,Mamelodi Sundowns,Kaizer Chiefs,0,0,,,,,,,RSSSF,rsssf:zaf98:194,,(played later)
-1997-98-0132,1997/98,Fase única,,15,,,Moroka Swallows,Wits University,0,3,,,,,,,RSSSF,rsssf:zaf98:195,,"(Sun, 16/11/97)"
-1997-98-0133,1997/98,Fase única,,15,,,Free State Stars,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:196,,"(Sun, 16/11/97)"
+1997-98-0132,1997/98,Fase única,,15,1997-11-16,,Moroka Swallows,Wits University,0,3,,,,,,,RSSSF,rsssf:zaf98:195,,
+1997-98-0133,1997/98,Fase única,,15,1997-11-16,,Free State Stars,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:196,,
 1997-98-0134,1997/98,Fase única,,15,,,Orlando Pirates,SuperSport United,0,1,,,,,,,RSSSF,rsssf:zaf98:197,,(played later)
-1997-98-0135,1997/98,Fase única,,15,,,Hellenic,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf98:198,,"(Mon, 17/11/97)"
-1997-98-0136,1997/98,Fase única,,16,,,Hellenic,Manning Rangers,3,1,,,,,,,RSSSF,rsssf:zaf98:201,,"(Thu, 20/11/97)"
-1997-98-0137,1997/98,Fase única,,16,,,Wits University,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf98:202,,"(Fri, 21/11/97)"
-1997-98-0138,1997/98,Fase única,,16,,,Kaizer Chiefs,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:203,,"(Sat, 22/11/97)"
-1997-98-0139,1997/98,Fase única,,16,,,Bush Bucks,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:204,,"(Sun, 23/11/97)"
-1997-98-0140,1997/98,Fase única,,16,,,Free State Stars,African Wanderers,1,0,,,,,,,RSSSF,rsssf:zaf98:205,,"(Sun, 23/11/97)"
-1997-98-0141,1997/98,Fase única,,16,,,AmaZulu,Bloemfontein Celtic,0,1,,,,,,,RSSSF,rsssf:zaf98:206,,"(Sun, 23/11/97)"
-1997-98-0142,1997/98,Fase única,,16,,,Santos (África do Sul),Moroka Swallows,0,2,,,,,,,RSSSF,rsssf:zaf98:207,,"(Sun, 23/11/97)"
-1997-98-0143,1997/98,Fase única,,16,,,Mamelodi Sundowns,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf98:208,,"(Sun, 23/11/97)"
-1997-98-0144,1997/98,Fase única,,16,,,Jomo Cosmos,SuperSport United,0,3,,,,,,,RSSSF,rsssf:zaf98:209,,"(Sun, 23/11/97)"
-1997-98-0145,1997/98,Fase única,,17,,,SuperSport United,Manning Rangers,4,4,,,,,,,RSSSF,rsssf:zaf98:212,,"(Fri, 28/11/97)"
-1997-98-0146,1997/98,Fase única,,17,,,Cape Town Spurs,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf98:213,,"(Fri, 28/11/97)"
-1997-98-0147,1997/98,Fase única,,17,,,African Wanderers,Santos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf98:214,,"(Fri, 28/11/97)"
-1997-98-0148,1997/98,Fase única,,17,,,Bloemfontein Celtic,Hellenic,2,1,,,,,,,RSSSF,rsssf:zaf98:215,,"(Sun, 30/11/97)"
-1997-98-0149,1997/98,Fase única,,17,,,Bush Bucks,Wits University,1,1,,,,,,,RSSSF,rsssf:zaf98:216,,"(Sun, 30/11/97)"
-1997-98-0150,1997/98,Fase única,,17,,,Jomo Cosmos,Orlando Pirates,2,0,,,,,,,RSSSF,rsssf:zaf98:217,,"(Sun, 30/11/97)"
-1997-98-0151,1997/98,Fase única,,17,,,Moroka Swallows,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:218,,"(Sun, 30/11/97)"
-1997-98-0152,1997/98,Fase única,,17,,,AmaZulu,Mamelodi Sundowns,1,3,,,,,,,RSSSF,rsssf:zaf98:219,,"(Sun, 07/12/97)"
-1997-98-0153,1997/98,Fase única,,17,,,Kaizer Chiefs,Vaal Professionals,3,1,,,,,,,RSSSF,rsssf:zaf98:220,,"(Wed, 01/04/98)"
-1997-98-0154,1997/98,Fase única,,18,,,SuperSport United,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf98:223,,"(Fri, 12/12/97)"
-1997-98-0155,1997/98,Fase única,,18,,,Cape Town Spurs,Hellenic,3,0,,,,,,,RSSSF,rsssf:zaf98:224,,"(Fri, 12/12/97)"
-1997-98-0156,1997/98,Fase única,,18,,,Jomo Cosmos,Santos (África do Sul),2,1,,,,,,,RSSSF,rsssf:zaf98:225,,"(Sat, 13/12/97)"
-1997-98-0157,1997/98,Fase única,,18,,,African Wanderers,Vaal Professionals,2,2,,,,,,,RSSSF,rsssf:zaf98:226,,"(Sat, 13/12/97)"
-1997-98-0158,1997/98,Fase única,,18,,,AmaZulu,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf98:227,,"(Sun, 14/12/97)"
-1997-98-0159,1997/98,Fase única,,18,,,Bloemfontein Celtic,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf98:228,,"(Sun, 14/12/97)"
-1997-98-0160,1997/98,Fase única,,18,,,Moroka Swallows,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf98:229,,"(Sun, 14/12/97)"
+1997-98-0135,1997/98,Fase única,,15,1997-11-17,,Hellenic,Vaal Professionals,2,0,,,,,,,RSSSF,rsssf:zaf98:198,,
+1997-98-0136,1997/98,Fase única,,16,1997-11-20,,Hellenic,Manning Rangers,3,1,,,,,,,RSSSF,rsssf:zaf98:201,,
+1997-98-0137,1997/98,Fase única,,16,1997-11-21,,Wits University,Vaal Professionals,1,0,,,,,,,RSSSF,rsssf:zaf98:202,,
+1997-98-0138,1997/98,Fase única,,16,1997-11-22,,Kaizer Chiefs,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:203,,
+1997-98-0139,1997/98,Fase única,,16,1997-11-23,,Bush Bucks,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:204,,
+1997-98-0140,1997/98,Fase única,,16,1997-11-23,,Free State Stars,African Wanderers,1,0,,,,,,,RSSSF,rsssf:zaf98:205,,
+1997-98-0141,1997/98,Fase única,,16,1997-11-23,,AmaZulu,Bloemfontein Celtic,0,1,,,,,,,RSSSF,rsssf:zaf98:206,,
+1997-98-0142,1997/98,Fase única,,16,1997-11-23,,Santos (África do Sul),Moroka Swallows,0,2,,,,,,,RSSSF,rsssf:zaf98:207,,
+1997-98-0143,1997/98,Fase única,,16,1997-11-23,,Mamelodi Sundowns,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf98:208,,
+1997-98-0144,1997/98,Fase única,,16,1997-11-23,,Jomo Cosmos,SuperSport United,0,3,,,,,,,RSSSF,rsssf:zaf98:209,,
+1997-98-0145,1997/98,Fase única,,17,1997-11-28,,SuperSport United,Manning Rangers,4,4,,,,,,,RSSSF,rsssf:zaf98:212,,
+1997-98-0146,1997/98,Fase única,,17,1997-11-28,,Cape Town Spurs,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf98:213,,
+1997-98-0147,1997/98,Fase única,,17,1997-11-28,,African Wanderers,Santos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf98:214,,
+1997-98-0148,1997/98,Fase única,,17,1997-11-30,,Bloemfontein Celtic,Hellenic,2,1,,,,,,,RSSSF,rsssf:zaf98:215,,
+1997-98-0149,1997/98,Fase única,,17,1997-11-30,,Bush Bucks,Wits University,1,1,,,,,,,RSSSF,rsssf:zaf98:216,,
+1997-98-0150,1997/98,Fase única,,17,1997-11-30,,Jomo Cosmos,Orlando Pirates,2,0,,,,,,,RSSSF,rsssf:zaf98:217,,
+1997-98-0151,1997/98,Fase única,,17,1997-11-30,,Moroka Swallows,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:218,,
+1997-98-0152,1997/98,Fase única,,17,1997-12-07,,AmaZulu,Mamelodi Sundowns,1,3,,,,,,,RSSSF,rsssf:zaf98:219,,
+1997-98-0153,1997/98,Fase única,,17,1998-04-01,,Kaizer Chiefs,Vaal Professionals,3,1,,,,,,,RSSSF,rsssf:zaf98:220,,
+1997-98-0154,1997/98,Fase única,,18,1997-12-12,,SuperSport United,Free State Stars,2,1,,,,,,,RSSSF,rsssf:zaf98:223,,
+1997-98-0155,1997/98,Fase única,,18,1997-12-12,,Cape Town Spurs,Hellenic,3,0,,,,,,,RSSSF,rsssf:zaf98:224,,
+1997-98-0156,1997/98,Fase única,,18,1997-12-13,,Jomo Cosmos,Santos (África do Sul),2,1,,,,,,,RSSSF,rsssf:zaf98:225,,
+1997-98-0157,1997/98,Fase única,,18,1997-12-13,,African Wanderers,Vaal Professionals,2,2,,,,,,,RSSSF,rsssf:zaf98:226,,
+1997-98-0158,1997/98,Fase única,,18,1997-12-14,,AmaZulu,Wits University,1,0,,,,,,,RSSSF,rsssf:zaf98:227,,
+1997-98-0159,1997/98,Fase única,,18,1997-12-14,,Bloemfontein Celtic,Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf98:228,,
+1997-98-0160,1997/98,Fase única,,18,1997-12-14,,Moroka Swallows,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf98:229,,
 1997-98-0161,1997/98,Fase única,,18,,,Kaizer Chiefs,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:230,,(played later)
-1997-98-0162,1997/98,Fase única,,18,,,Orlando Pirates,Bush Bucks,5,2,,,,,,,RSSSF,rsssf:zaf98:231,,"(Wed, 01/04/98)"
-1997-98-0163,1997/98,Fase única,,19,,,Hellenic,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:234,,"(Fri, 19/12/97)"
-1997-98-0164,1997/98,Fase única,,19,,,Wits University,Real Rovers,2,0,,,,,,,RSSSF,rsssf:zaf98:235,,"(Fri, 19/12/97)"
-1997-98-0165,1997/98,Fase única,,19,,,Jomo Cosmos,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf98:236,,"(Sat, 20/12/97)"
+1997-98-0162,1997/98,Fase única,,18,1998-04-01,,Orlando Pirates,Bush Bucks,5,2,,,,,,,RSSSF,rsssf:zaf98:231,,
+1997-98-0163,1997/98,Fase única,,19,1997-12-19,,Hellenic,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:234,,
+1997-98-0164,1997/98,Fase única,,19,1997-12-19,,Wits University,Real Rovers,2,0,,,,,,,RSSSF,rsssf:zaf98:235,,
+1997-98-0165,1997/98,Fase única,,19,1997-12-20,,Jomo Cosmos,Moroka Swallows,2,1,,,,,,,RSSSF,rsssf:zaf98:236,,
 1997-98-0166,1997/98,Fase única,,19,,,AmaZulu,Cape Town Spurs,0,0,,,,,,,RSSSF,rsssf:zaf98:237,,"(Tue, 13/ 1/98)"
-1997-98-0167,1997/98,Fase única,,19,,,Bloemfontein Celtic,African Wanderers,3,0,,,,,,,RSSSF,rsssf:zaf98:238,,"(Sun, 21/12/97)"
+1997-98-0167,1997/98,Fase única,,19,1997-12-21,,Bloemfontein Celtic,African Wanderers,3,0,,,,,,,RSSSF,rsssf:zaf98:238,,
 1997-98-0168,1997/98,Fase única,,19,,,Bush Bucks,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf98:239,,(played later)
-1997-98-0169,1997/98,Fase única,,19,,,Mamelodi Sundowns,Manning Rangers,2,1,,,,,,,RSSSF,rsssf:zaf98:240,,"(Sun, 21/12/97)"
+1997-98-0169,1997/98,Fase única,,19,1997-12-21,,Mamelodi Sundowns,Manning Rangers,2,1,,,,,,,RSSSF,rsssf:zaf98:240,,
 1997-98-0170,1997/98,Fase única,,19,,,Kaizer Chiefs,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:241,,(played later)
 1997-98-0171,1997/98,Fase única,,19,,,Orlando Pirates,Vaal Professionals,2,1,,,,,,,RSSSF,rsssf:zaf98:242,,(played later)
-1997-98-0172,1997/98,Fase única,,20,,,Manning Rangers,Bush Bucks,0,0,,,,,,,RSSSF,rsssf:zaf98:245,,"(Fri, 09/01/98)"
-1997-98-0173,1997/98,Fase única,,20,,,Hellenic,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:246,,"(Fri, 09/01/98)"
-1997-98-0174,1997/98,Fase única,,20,,,African Wanderers,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf98:247,,"(Sat, 10/01/98)"
-1997-98-0175,1997/98,Fase única,,20,,,Kaizer Chiefs,Cape Town Spurs,2,4,,,,,,,RSSSF,rsssf:zaf98:248,,"(Sat, 10/01/98)"
-1997-98-0176,1997/98,Fase única,,20,,,AmaZulu,Real Rovers,3,1,,,,,,,RSSSF,rsssf:zaf98:249,,"(Sat, 10/01/98)"
-1997-98-0177,1997/98,Fase única,,20,,,Vaal Professionals,Bloemfontein Celtic,0,3,,,,,,,RSSSF,rsssf:zaf98:250,,"(Sun, 11/01/98)"
-1997-98-0178,1997/98,Fase única,,20,,,Free State Stars,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf98:251,,"(Sat, 10/01/98)"
-1997-98-0179,1997/98,Fase única,,20,,,Moroka Swallows,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf98:252,,"(Sun, 11/01/98)"
-1997-98-0180,1997/98,Fase única,,20,,,Mamelodi Sundowns,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:253,,"(Sun, 11/01/98)"
-1997-98-0181,1997/98,Fase única,,21,,,Cape Town Spurs,Moroka Swallows,4,1,,,,,,,RSSSF,rsssf:zaf98:256,,"(Fri, 16/01/98)"
-1997-98-0182,1997/98,Fase única,,21,,,SuperSport United,African Wanderers,0,0,,,,,,,RSSSF,rsssf:zaf98:257,,"(Fri, 16/01/98)"
-1997-98-0183,1997/98,Fase única,,21,,,Wits University,Mamelodi Sundowns,2,4,,,,,,,RSSSF,rsssf:zaf98:258,,"(Fri, 16/01/98)"
-1997-98-0184,1997/98,Fase única,,21,,,Orlando Pirates,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:259,,"(Sat, 17/01/98)"
-1997-98-0185,1997/98,Fase única,,21,,,AmaZulu,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf98:260,,"(Sun, 18/01/98)"
-1997-98-0186,1997/98,Fase única,,21,,,Bush Bucks,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:261,,"(Sun, 18/01/98)"
-1997-98-0187,1997/98,Fase única,,21,,,Jomo Cosmos,Manning Rangers,1,0,,,,,,,RSSSF,rsssf:zaf98:262,,"(Sun, 18/01/98)"
-1997-98-0188,1997/98,Fase única,,21,,,Santos (África do Sul),Free State Stars,4,1,,,,,,,RSSSF,rsssf:zaf98:263,,"(Mon, 19/01/98)"
-1997-98-0189,1997/98,Fase única,,21,,,Bloemfontein Celtic,Kaizer Chiefs,2,0,,,,,,,RSSSF,rsssf:zaf98:264,,"(Wed, 29/04/98)"
-1997-98-0190,1997/98,Fase única,,22,,,Cape Town Spurs,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:267,,"(Fri, 23/01/98)"
-1997-98-0191,1997/98,Fase única,,22,,,African Wanderers,Manning Rangers,4,2,,,,,,,RSSSF,rsssf:zaf98:268,,"(Sat, 24/01/98)"
-1997-98-0192,1997/98,Fase única,,22,,,Wits University,Moroka Swallows,3,0,,,,,,,RSSSF,rsssf:zaf98:269,,"(Sat, 24/01/98)"
-1997-98-0193,1997/98,Fase única,,22,,,Kaizer Chiefs,Mamelodi Sundowns,2,0,,,,,,,RSSSF,rsssf:zaf98:270,,"(Sun, 25/01/98)"
-1997-98-0194,1997/98,Fase única,,22,,,AmaZulu,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf98:271,,"(Sun, 25/01/98)"
-1997-98-0195,1997/98,Fase única,,22,,,Bloemfontein Celtic,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:272,,"(Sun, 25/01/98)"
-1997-98-0196,1997/98,Fase única,,22,,,Vaal Professionals,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:273,,"(Sun, 25/01/98)"
-1997-98-0197,1997/98,Fase única,,22,,,SuperSport United,Orlando Pirates,0,2,,,,,,,RSSSF,rsssf:zaf98:274,,"(Sun, 25/01/98)"
-1997-98-0198,1997/98,Fase única,,22,,,Real Rovers,Free State Stars,1,3,,,,,,,RSSSF,rsssf:zaf98:275,,"(Sun, 25/01/98)"
-1997-98-0199,1997/98,Fase única,,23,,,Wits University,Free State Stars,2,2,,,,,,,RSSSF,rsssf:zaf98:278,,"(Fri, 30/01/98)"
-1997-98-0200,1997/98,Fase única,,23,,,Orlando Pirates,Manning Rangers,4,0,,,,,,,RSSSF,rsssf:zaf98:279,,"(Sat, 31/01/98)"
-1997-98-0201,1997/98,Fase única,,23,,,Cape Town Spurs,African Wanderers,3,0,,,,,,,RSSSF,rsssf:zaf98:280,,"(Sun, 01/02/98)"
-1997-98-0202,1997/98,Fase única,,23,,,Jomo Cosmos,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf98:281,,"(Sun, 01/02/98)"
-1997-98-0203,1997/98,Fase única,,23,,,Mamelodi Sundowns,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf98:282,,"(Sun, 01/02/98)"
-1997-98-0204,1997/98,Fase única,,23,,,AmaZulu,Moroka Swallows,1,2,,,,,,,RSSSF,rsssf:zaf98:283,,"(Sun, 01/02/98)"
-1997-98-0205,1997/98,Fase única,,23,,,Bush Bucks,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:284,,"(Sun, 01/02/98)"
-1997-98-0206,1997/98,Fase única,,23,,,Bloemfontein Celtic,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf98:285,,"(Sun, 01/02/98)"
-1997-98-0207,1997/98,Fase única,,23,,,Santos (África do Sul),Real Rovers,1,3,,,,,,,RSSSF,rsssf:zaf98:286,,"(Mon, 02/02/98)"
-1997-98-0208,1997/98,Fase única,,24,,,SuperSport United,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf98:289,,"(Fri, 06/02/98)"
-1997-98-0209,1997/98,Fase única,,24,,,Cape Town Spurs,Bloemfontein Celtic,3,1,,,,,,,RSSSF,rsssf:zaf98:290,,"(Fri, 06/02/98)"
-1997-98-0210,1997/98,Fase única,,24,,,Manning Rangers,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf98:291,,"(Fri, 06/02/98)"
-1997-98-0211,1997/98,Fase única,,24,,,Moroka Swallows,Bush Bucks,3,0,,,,,,,RSSSF,rsssf:zaf98:292,,"(Sat, 07/02/98)"
-1997-98-0212,1997/98,Fase única,,24,,,African Wanderers,Hellenic,2,3,,,,,,,RSSSF,rsssf:zaf98:293,,"(Sun, 08/02/98)"
-1997-98-0213,1997/98,Fase única,,24,,,Vaal Professionals,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:294,,"(Sun, 08/02/98)"
-1997-98-0214,1997/98,Fase única,,24,,,Free State Stars,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:295,,"(Thu, 12/03/98)"
+1997-98-0172,1997/98,Fase única,,20,1998-01-09,,Manning Rangers,Bush Bucks,0,0,,,,,,,RSSSF,rsssf:zaf98:245,,
+1997-98-0173,1997/98,Fase única,,20,1998-01-09,,Hellenic,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:246,,
+1997-98-0174,1997/98,Fase única,,20,1998-01-10,,African Wanderers,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf98:247,,
+1997-98-0175,1997/98,Fase única,,20,1998-01-10,,Kaizer Chiefs,Cape Town Spurs,2,4,,,,,,,RSSSF,rsssf:zaf98:248,,
+1997-98-0176,1997/98,Fase única,,20,1998-01-10,,AmaZulu,Real Rovers,3,1,,,,,,,RSSSF,rsssf:zaf98:249,,
+1997-98-0177,1997/98,Fase única,,20,1998-01-11,,Vaal Professionals,Bloemfontein Celtic,0,3,,,,,,,RSSSF,rsssf:zaf98:250,,
+1997-98-0178,1997/98,Fase única,,20,1998-01-10,,Free State Stars,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf98:251,,
+1997-98-0179,1997/98,Fase única,,20,1998-01-11,,Moroka Swallows,SuperSport United,1,0,,,,,,,RSSSF,rsssf:zaf98:252,,
+1997-98-0180,1997/98,Fase única,,20,1998-01-11,,Mamelodi Sundowns,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:253,,
+1997-98-0181,1997/98,Fase única,,21,1998-01-16,,Cape Town Spurs,Moroka Swallows,4,1,,,,,,,RSSSF,rsssf:zaf98:256,,
+1997-98-0182,1997/98,Fase única,,21,1998-01-16,,SuperSport United,African Wanderers,0,0,,,,,,,RSSSF,rsssf:zaf98:257,,
+1997-98-0183,1997/98,Fase única,,21,1998-01-16,,Wits University,Mamelodi Sundowns,2,4,,,,,,,RSSSF,rsssf:zaf98:258,,
+1997-98-0184,1997/98,Fase única,,21,1998-01-17,,Orlando Pirates,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:259,,
+1997-98-0185,1997/98,Fase única,,21,1998-01-18,,AmaZulu,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf98:260,,
+1997-98-0186,1997/98,Fase única,,21,1998-01-18,,Bush Bucks,Real Rovers,2,1,,,,,,,RSSSF,rsssf:zaf98:261,,
+1997-98-0187,1997/98,Fase única,,21,1998-01-18,,Jomo Cosmos,Manning Rangers,1,0,,,,,,,RSSSF,rsssf:zaf98:262,,
+1997-98-0188,1997/98,Fase única,,21,1998-01-19,,Santos (África do Sul),Free State Stars,4,1,,,,,,,RSSSF,rsssf:zaf98:263,,
+1997-98-0189,1997/98,Fase única,,21,1998-04-29,,Bloemfontein Celtic,Kaizer Chiefs,2,0,,,,,,,RSSSF,rsssf:zaf98:264,,
+1997-98-0190,1997/98,Fase única,,22,1998-01-23,,Cape Town Spurs,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:267,,
+1997-98-0191,1997/98,Fase única,,22,1998-01-24,,African Wanderers,Manning Rangers,4,2,,,,,,,RSSSF,rsssf:zaf98:268,,
+1997-98-0192,1997/98,Fase única,,22,1998-01-24,,Wits University,Moroka Swallows,3,0,,,,,,,RSSSF,rsssf:zaf98:269,,
+1997-98-0193,1997/98,Fase única,,22,1998-01-25,,Kaizer Chiefs,Mamelodi Sundowns,2,0,,,,,,,RSSSF,rsssf:zaf98:270,,
+1997-98-0194,1997/98,Fase única,,22,1998-01-25,,AmaZulu,Bush Bucks,2,1,,,,,,,RSSSF,rsssf:zaf98:271,,
+1997-98-0195,1997/98,Fase única,,22,1998-01-25,,Bloemfontein Celtic,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:272,,
+1997-98-0196,1997/98,Fase única,,22,1998-01-25,,Vaal Professionals,Hellenic,2,0,,,,,,,RSSSF,rsssf:zaf98:273,,
+1997-98-0197,1997/98,Fase única,,22,1998-01-25,,SuperSport United,Orlando Pirates,0,2,,,,,,,RSSSF,rsssf:zaf98:274,,
+1997-98-0198,1997/98,Fase única,,22,1998-01-25,,Real Rovers,Free State Stars,1,3,,,,,,,RSSSF,rsssf:zaf98:275,,
+1997-98-0199,1997/98,Fase única,,23,1998-01-30,,Wits University,Free State Stars,2,2,,,,,,,RSSSF,rsssf:zaf98:278,,
+1997-98-0200,1997/98,Fase única,,23,1998-01-31,,Orlando Pirates,Manning Rangers,4,0,,,,,,,RSSSF,rsssf:zaf98:279,,
+1997-98-0201,1997/98,Fase única,,23,1998-02-01,,Cape Town Spurs,African Wanderers,3,0,,,,,,,RSSSF,rsssf:zaf98:280,,
+1997-98-0202,1997/98,Fase única,,23,1998-02-01,,Jomo Cosmos,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf98:281,,
+1997-98-0203,1997/98,Fase única,,23,1998-02-01,,Mamelodi Sundowns,Hellenic,1,0,,,,,,,RSSSF,rsssf:zaf98:282,,
+1997-98-0204,1997/98,Fase única,,23,1998-02-01,,AmaZulu,Moroka Swallows,1,2,,,,,,,RSSSF,rsssf:zaf98:283,,
+1997-98-0205,1997/98,Fase única,,23,1998-02-01,,Bush Bucks,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:284,,
+1997-98-0206,1997/98,Fase única,,23,1998-02-01,,Bloemfontein Celtic,SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf98:285,,
+1997-98-0207,1997/98,Fase única,,23,1998-02-02,,Santos (África do Sul),Real Rovers,1,3,,,,,,,RSSSF,rsssf:zaf98:286,,
+1997-98-0208,1997/98,Fase única,,24,1998-02-06,,SuperSport United,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf98:289,,
+1997-98-0209,1997/98,Fase única,,24,1998-02-06,,Cape Town Spurs,Bloemfontein Celtic,3,1,,,,,,,RSSSF,rsssf:zaf98:290,,
+1997-98-0210,1997/98,Fase única,,24,1998-02-06,,Manning Rangers,Wits University,2,0,,,,,,,RSSSF,rsssf:zaf98:291,,
+1997-98-0211,1997/98,Fase única,,24,1998-02-07,,Moroka Swallows,Bush Bucks,3,0,,,,,,,RSSSF,rsssf:zaf98:292,,
+1997-98-0212,1997/98,Fase única,,24,1998-02-08,,African Wanderers,Hellenic,2,3,,,,,,,RSSSF,rsssf:zaf98:293,,
+1997-98-0213,1997/98,Fase única,,24,1998-02-08,,Vaal Professionals,Santos (África do Sul),2,0,,,,,,,RSSSF,rsssf:zaf98:294,,
+1997-98-0214,1997/98,Fase única,,24,1998-03-12,,Free State Stars,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:295,,
 1997-98-0215,1997/98,Fase única,,24,,,Real Rovers,Orlando Pirates,2,1,,,,,,,RSSSF,rsssf:zaf98:296,,(played earlier or later)
 1997-98-0216,1997/98,Fase única,,24,,,Kaizer Chiefs,Jomo Cosmos,1,0,,,,,,,RSSSF,rsssf:zaf98:297,,(played earlier)
-1997-98-0217,1997/98,Fase única,,25,,,Manning Rangers,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:300,,"(Fri, 13/02/98)"
-1997-98-0218,1997/98,Fase única,,25,,,SuperSport United,Real Rovers,0,2,,,,,,,RSSSF,rsssf:zaf98:301,,"(Fri, 13/02/98)"
-1997-98-0219,1997/98,Fase única,,25,,,Kaizer Chiefs,African Wanderers,2,2,,,,,,,RSSSF,rsssf:zaf98:302,,"(Fri, 13/02/98)"
-1997-98-0220,1997/98,Fase única,,25,,,Hellenic,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:303,,"(Fri, 13/02/98)"
-1997-98-0221,1997/98,Fase única,,25,,,Moroka Swallows,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf98:304,,"(Sat, 14/02/98)"
-1997-98-0222,1997/98,Fase única,,25,,,Bloemfontein Celtic,Free State Stars,0,1,,,,,,,RSSSF,rsssf:zaf98:305,,"(Sun, 15/02/98)"
-1997-98-0223,1997/98,Fase única,,25,,,Orlando Pirates,Santos (África do Sul),3,3,,,,,,,RSSSF,rsssf:zaf98:306,,"(Wed, 04/03/98)"
-1997-98-0224,1997/98,Fase única,,25,,,Jomo Cosmos,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf98:307,,"(Wed, 25/03/98)"
-1997-98-0225,1997/98,Fase única,,25,,,Bush Bucks,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:308,,"(Wed, 29/04/98)"
-1997-98-0226,1997/98,Fase única,,26,,,Hellenic,Real Rovers,1,1,,,,,,,RSSSF,rsssf:zaf98:311,,"(Fri, 20/02/98)"
-1997-98-0227,1997/98,Fase única,,26,,,Free State Stars,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf98:312,,"(Sat, 21/02/98)"
-1997-98-0228,1997/98,Fase única,,26,,,Bush Bucks,Bloemfontein Celtic,1,1,,,,,,,RSSSF,rsssf:zaf98:313,,"(Sun, 22/02/98)"
-1997-98-0229,1997/98,Fase única,,26,,,AmaZulu,African Wanderers,0,6,,,,,,,RSSSF,rsssf:zaf98:314,,"(Sun, 22/02/98)"
-1997-98-0230,1997/98,Fase única,,26,,,Santos (África do Sul),SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf98:315,,"(Mon, 23/02/98)"
-1997-98-0231,1997/98,Fase única,,26,,,Mamelodi Sundowns,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf98:316,,"(Wed, 04/03/98)"
-1997-98-0232,1997/98,Fase única,,26,,,Orlando Pirates,Moroka Swallows,2,0,,,,,,,RSSSF,rsssf:zaf98:317,,"(Thu, 10/03/98)"
-1997-98-0233,1997/98,Fase única,,26,,,Jomo Cosmos,Cape Town Spurs,2,0,,,,,,,RSSSF,rsssf:zaf98:318,,"(Wed, 11/03/98)"
+1997-98-0217,1997/98,Fase única,,25,1998-02-13,,Manning Rangers,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:300,,
+1997-98-0218,1997/98,Fase única,,25,1998-02-13,,SuperSport United,Real Rovers,0,2,,,,,,,RSSSF,rsssf:zaf98:301,,
+1997-98-0219,1997/98,Fase única,,25,1998-02-13,,Kaizer Chiefs,African Wanderers,2,2,,,,,,,RSSSF,rsssf:zaf98:302,,
+1997-98-0220,1997/98,Fase única,,25,1998-02-13,,Hellenic,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:303,,
+1997-98-0221,1997/98,Fase única,,25,1998-02-14,,Moroka Swallows,Vaal Professionals,0,0,,,,,,,RSSSF,rsssf:zaf98:304,,
+1997-98-0222,1997/98,Fase única,,25,1998-02-15,,Bloemfontein Celtic,Free State Stars,0,1,,,,,,,RSSSF,rsssf:zaf98:305,,
+1997-98-0223,1997/98,Fase única,,25,1998-03-04,,Orlando Pirates,Santos (África do Sul),3,3,,,,,,,RSSSF,rsssf:zaf98:306,,
+1997-98-0224,1997/98,Fase única,,25,1998-03-25,,Jomo Cosmos,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf98:307,,
+1997-98-0225,1997/98,Fase única,,25,1998-04-29,,Bush Bucks,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf98:308,,
+1997-98-0226,1997/98,Fase única,,26,1998-02-20,,Hellenic,Real Rovers,1,1,,,,,,,RSSSF,rsssf:zaf98:311,,
+1997-98-0227,1997/98,Fase única,,26,1998-02-21,,Free State Stars,Manning Rangers,0,1,,,,,,,RSSSF,rsssf:zaf98:312,,
+1997-98-0228,1997/98,Fase única,,26,1998-02-22,,Bush Bucks,Bloemfontein Celtic,1,1,,,,,,,RSSSF,rsssf:zaf98:313,,
+1997-98-0229,1997/98,Fase única,,26,1998-02-22,,AmaZulu,African Wanderers,0,6,,,,,,,RSSSF,rsssf:zaf98:314,,
+1997-98-0230,1997/98,Fase única,,26,1998-02-23,,Santos (África do Sul),SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf98:315,,
+1997-98-0231,1997/98,Fase única,,26,1998-03-04,,Mamelodi Sundowns,Vaal Professionals,1,1,,,,,,,RSSSF,rsssf:zaf98:316,,
+1997-98-0232,1997/98,Fase única,,26,1998-03-10,,Orlando Pirates,Moroka Swallows,2,0,,,,,,,RSSSF,rsssf:zaf98:317,,
+1997-98-0233,1997/98,Fase única,,26,1998-03-11,,Jomo Cosmos,Cape Town Spurs,2,0,,,,,,,RSSSF,rsssf:zaf98:318,,
 1997-98-0234,1997/98,Fase única,,26,,,Kaizer Chiefs,Wits University,1,1,,,,,,,RSSSF,rsssf:zaf98:319,,"(Wed, 11/03/98 (?))"
-1997-98-0235,1997/98,Fase única,,27,,,SuperSport United,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:322,,"(Fri, 27/02/98)"
-1997-98-0236,1997/98,Fase única,,27,,,Hellenic,Wits University,1,2,,,,,,,RSSSF,rsssf:zaf98:323,,"(Fri, 27/02/98)"
-1997-98-0237,1997/98,Fase única,,27,,,Vaal Professionals,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf98:324,,"(Sat, 28/02/98)"
-1997-98-0238,1997/98,Fase única,,27,,,Manning Rangers,Santos (África do Sul),3,4,,,,,,,RSSSF,rsssf:zaf98:325,,"(Sun, 01/03/98)"
-1997-98-0239,1997/98,Fase única,,27,,,Bloemfontein Celtic,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf98:326,,"(Sun, 01/03/98)"
-1997-98-0240,1997/98,Fase única,,27,,,Kaizer Chiefs,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:327,,"(Wed, 04/03/98)"
-1997-98-0241,1997/98,Fase única,,27,,,Orlando Pirates,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:328,,"(Wed, 18/03/98)"
-1997-98-0242,1997/98,Fase única,,27,,,Real Rovers,Jomo Cosmos,1,0,,,,,,,RSSSF,rsssf:zaf98:329,,"(Wed, 18/03/98)"
-1997-98-0243,1997/98,Fase única,,27,,,African Wanderers,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf98:330,,"(Wed, 25/03/98)"
-1997-98-0244,1997/98,Fase única,,28,,,Manning Rangers,Hellenic,3,2,,,,,,,RSSSF,rsssf:zaf98:333,,"(Fri, 06/03/98)"
-1997-98-0245,1997/98,Fase única,,28,,,SuperSport United,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf98:334,,"(Fri, 06/03/98)"
-1997-98-0246,1997/98,Fase única,,28,,,Kaizer Chiefs,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:335,,"(Sat, 07/03/98)"
-1997-98-0247,1997/98,Fase única,,28,,,Moroka Swallows,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:336,,"(Sat, 07/03/98)"
-1997-98-0248,1997/98,Fase única,,28,,,Cape Town Spurs,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf98:337,,"(Sun, 08/03/98)"
+1997-98-0235,1997/98,Fase única,,27,1998-02-27,,SuperSport United,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:322,,
+1997-98-0236,1997/98,Fase única,,27,1998-02-27,,Hellenic,Wits University,1,2,,,,,,,RSSSF,rsssf:zaf98:323,,
+1997-98-0237,1997/98,Fase única,,27,1998-02-28,,Vaal Professionals,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf98:324,,
+1997-98-0238,1997/98,Fase única,,27,1998-03-01,,Manning Rangers,Santos (África do Sul),3,4,,,,,,,RSSSF,rsssf:zaf98:325,,
+1997-98-0239,1997/98,Fase única,,27,1998-03-01,,Bloemfontein Celtic,Moroka Swallows,1,1,,,,,,,RSSSF,rsssf:zaf98:326,,
+1997-98-0240,1997/98,Fase única,,27,1998-03-04,,Kaizer Chiefs,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:327,,
+1997-98-0241,1997/98,Fase única,,27,1998-03-18,,Orlando Pirates,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:328,,
+1997-98-0242,1997/98,Fase única,,27,1998-03-18,,Real Rovers,Jomo Cosmos,1,0,,,,,,,RSSSF,rsssf:zaf98:329,,
+1997-98-0243,1997/98,Fase única,,27,1998-03-25,,African Wanderers,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf98:330,,
+1997-98-0244,1997/98,Fase única,,28,1998-03-06,,Manning Rangers,Hellenic,3,2,,,,,,,RSSSF,rsssf:zaf98:333,,
+1997-98-0245,1997/98,Fase única,,28,1998-03-06,,SuperSport United,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf98:334,,
+1997-98-0246,1997/98,Fase única,,28,1998-03-07,,Kaizer Chiefs,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:335,,
+1997-98-0247,1997/98,Fase única,,28,1998-03-07,,Moroka Swallows,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:336,,
+1997-98-0248,1997/98,Fase única,,28,1998-03-08,,Cape Town Spurs,Bush Bucks,1,1,,,,,,,RSSSF,rsssf:zaf98:337,,
 1997-98-0249,1997/98,Fase única,,28,,,Vaal Professionals,Wits University,2,2,,,,,,,RSSSF,rsssf:zaf98:338,,"(Sun, 08/03/98 (?))"
-1997-98-0250,1997/98,Fase única,,28,,,African Wanderers,Free State Stars,2,2,,,,,,,RSSSF,rsssf:zaf98:339,,"(Sun, 08/03/98)"
-1997-98-0251,1997/98,Fase única,,28,,,Bloemfontein Celtic,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:340,,"(Sun, 08/03/98)"
+1997-98-0250,1997/98,Fase única,,28,1998-03-08,,African Wanderers,Free State Stars,2,2,,,,,,,RSSSF,rsssf:zaf98:339,,
+1997-98-0251,1997/98,Fase única,,28,1998-03-08,,Bloemfontein Celtic,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf98:340,,
 1997-98-0252,1997/98,Fase única,,28,,,Real Rovers,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf98:341,,(played earlier or later)
-1997-98-0253,1997/98,Fase única,,29,,,Mamelodi Sundowns,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf98:344,,"(Wed, 18/03/98)"
-1997-98-0254,1997/98,Fase única,,29,,,Wits University,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf98:345,,"(Fri, 20/03/98)"
-1997-98-0255,1997/98,Fase única,,29,,,Santos (África do Sul),Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:346,,"(Fri, 20/03/98)"
-1997-98-0256,1997/98,Fase única,,29,,,Orlando Pirates,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:347,,"(Sat, 21/03/98)"
-1997-98-0257,1997/98,Fase única,,29,,,Hellenic,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf98:348,,"(Sun, 22/03/98)"
-1997-98-0258,1997/98,Fase única,,29,,,Jomo Cosmos,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf98:349,,"(Sun, 22/03/98)"
-1997-98-0259,1997/98,Fase única,,29,,,Bush Bucks,African Wanderers,1,0,,,,,,,RSSSF,rsssf:zaf98:350,,"(Sun, 22/03/98)"
-1997-98-0260,1997/98,Fase única,,29,,,Free State Stars,Vaal Professionals,3,0,,,,,,,RSSSF,rsssf:zaf98:351,,"(Sun, 22/03/98)"
+1997-98-0253,1997/98,Fase única,,29,1998-03-18,,Mamelodi Sundowns,Moroka Swallows,1,0,,,,,,,RSSSF,rsssf:zaf98:344,,
+1997-98-0254,1997/98,Fase única,,29,1998-03-20,,Wits University,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf98:345,,
+1997-98-0255,1997/98,Fase única,,29,1998-03-20,,Santos (África do Sul),Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:346,,
+1997-98-0256,1997/98,Fase única,,29,1998-03-21,,Orlando Pirates,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:347,,
+1997-98-0257,1997/98,Fase única,,29,1998-03-22,,Hellenic,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf98:348,,
+1997-98-0258,1997/98,Fase única,,29,1998-03-22,,Jomo Cosmos,AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf98:349,,
+1997-98-0259,1997/98,Fase única,,29,1998-03-22,,Bush Bucks,African Wanderers,1,0,,,,,,,RSSSF,rsssf:zaf98:350,,
+1997-98-0260,1997/98,Fase única,,29,1998-03-22,,Free State Stars,Vaal Professionals,3,0,,,,,,,RSSSF,rsssf:zaf98:351,,
 1997-98-0261,1997/98,Fase única,,29,,,Manning Rangers,Real Rovers,5,1,,,,,,,RSSSF,rsssf:zaf98:352,,(played earlier)
-1997-98-0262,1997/98,Fase única,,30,,,Kaizer Chiefs,SuperSport United,0,2,,,,,,,RSSSF,rsssf:zaf98:355,,"(Sat, 04/04/98)"
-1997-98-0263,1997/98,Fase única,,30,,,Wits University,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf98:356,,"(Sat, 04/04/98)"
-1997-98-0264,1997/98,Fase única,,30,,,Cape Town Spurs,Vaal Professionals,3,2,,,,,,,RSSSF,rsssf:zaf98:357,,"(Sun, 05/04/98)"
-1997-98-0265,1997/98,Fase única,,30,,,Jomo Cosmos,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf98:358,,"(Sun, 05/04/98)"
-1997-98-0266,1997/98,Fase única,,30,,,Bush Bucks,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:359,,"(Sun, 05/04/98)"
-1997-98-0267,1997/98,Fase única,,30,,,Bloemfontein Celtic,Real Rovers,3,0,,,,,,,RSSSF,rsssf:zaf98:360,,"(Sun, 05/04/98)"
-1997-98-0268,1997/98,Fase única,,30,,,Moroka Swallows,African Wanderers,2,0,,,,,,,RSSSF,rsssf:zaf98:361,,"(Sun, 05/04/98)"
+1997-98-0262,1997/98,Fase única,,30,1998-04-04,,Kaizer Chiefs,SuperSport United,0,2,,,,,,,RSSSF,rsssf:zaf98:355,,
+1997-98-0263,1997/98,Fase única,,30,1998-04-04,,Wits University,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf98:356,,
+1997-98-0264,1997/98,Fase única,,30,1998-04-05,,Cape Town Spurs,Vaal Professionals,3,2,,,,,,,RSSSF,rsssf:zaf98:357,,
+1997-98-0265,1997/98,Fase única,,30,1998-04-05,,Jomo Cosmos,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf98:358,,
+1997-98-0266,1997/98,Fase única,,30,1998-04-05,,Bush Bucks,Free State Stars,0,0,,,,,,,RSSSF,rsssf:zaf98:359,,
+1997-98-0267,1997/98,Fase única,,30,1998-04-05,,Bloemfontein Celtic,Real Rovers,3,0,,,,,,,RSSSF,rsssf:zaf98:360,,
+1997-98-0268,1997/98,Fase única,,30,1998-04-05,,Moroka Swallows,African Wanderers,2,0,,,,,,,RSSSF,rsssf:zaf98:361,,
 1997-98-0269,1997/98,Fase única,,30,,,AmaZulu,Manning Rangers,1,1,,,,,,,RSSSF,rsssf:zaf98:362,,(played earlier)
-1997-98-0270,1997/98,Fase única,,30,,,Santos (África do Sul),Mamelodi Sundowns,0,2,,,,,,,RSSSF,rsssf:zaf98:363,,"(Wed, 06/05/98)"
-1997-98-0271,1997/98,Fase única,,31,,,AmaZulu,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:366,,"(Wed, 08/04/98)"
-1997-98-0272,1997/98,Fase única,,31,,,African Wanderers,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf98:367,,"(Thu, 09/04/98)"
-1997-98-0273,1997/98,Fase única,,31,,,Cape Town Spurs,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf98:368,,"(Thu, 09/04/98)"
-1997-98-0274,1997/98,Fase única,,31,,,Bloemfontein Celtic,Orlando Pirates,0,3,,,,,,,RSSSF,rsssf:zaf98:369,,"(Fri, 10/04/98)"
-1997-98-0275,1997/98,Fase única,,31,,,Bush Bucks,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf98:370,,"(Fri, 10/04/98)"
-1997-98-0276,1997/98,Fase única,,31,,,SuperSport United,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf98:371,,"(Fri, 10/04/98)"
-1997-98-0277,1997/98,Fase única,,31,,,Vaal Professionals,Manning Rangers,1,2,,,,,,,RSSSF,rsssf:zaf98:372,,"(Sat, 11/04/98)"
-1997-98-0278,1997/98,Fase única,,31,,,Moroka Swallows,Hellenic,1,2,,,,,,,RSSSF,rsssf:zaf98:373,,"(Sat, 11/04/98)"
+1997-98-0270,1997/98,Fase única,,30,1998-05-06,,Santos (África do Sul),Mamelodi Sundowns,0,2,,,,,,,RSSSF,rsssf:zaf98:363,,
+1997-98-0271,1997/98,Fase única,,31,1998-04-08,,AmaZulu,Santos (África do Sul),1,0,,,,,,,RSSSF,rsssf:zaf98:366,,
+1997-98-0272,1997/98,Fase única,,31,1998-04-09,,African Wanderers,Real Rovers,1,0,,,,,,,RSSSF,rsssf:zaf98:367,,
+1997-98-0273,1997/98,Fase única,,31,1998-04-09,,Cape Town Spurs,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf98:368,,
+1997-98-0274,1997/98,Fase única,,31,1998-04-10,,Bloemfontein Celtic,Orlando Pirates,0,3,,,,,,,RSSSF,rsssf:zaf98:369,,
+1997-98-0275,1997/98,Fase única,,31,1998-04-10,,Bush Bucks,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf98:370,,
+1997-98-0276,1997/98,Fase única,,31,1998-04-10,,SuperSport United,Mamelodi Sundowns,1,2,,,,,,,RSSSF,rsssf:zaf98:371,,
+1997-98-0277,1997/98,Fase única,,31,1998-04-11,,Vaal Professionals,Manning Rangers,1,2,,,,,,,RSSSF,rsssf:zaf98:372,,
+1997-98-0278,1997/98,Fase única,,31,1998-04-11,,Moroka Swallows,Hellenic,1,2,,,,,,,RSSSF,rsssf:zaf98:373,,
 1997-98-0279,1997/98,Fase única,,31,,,Kaizer Chiefs,Free State Stars,2,0,,,,,,,RSSSF,rsssf:zaf98:374,,(played later)
-1997-98-0280,1997/98,Fase única,,32,,,Santos (África do Sul),Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf98:377,,"(Sun, 12/04/98)"
-1997-98-0281,1997/98,Fase única,,32,,,African Wanderers,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:378,,"(Sun, 12/04/98)"
-1997-98-0282,1997/98,Fase única,,32,,,Hellenic,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf98:379,,"(Mon, 13/04/98)"
-1997-98-0283,1997/98,Fase única,,32,,,AmaZulu,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:380,,"(Mon, 13/04/98)"
-1997-98-0284,1997/98,Fase única,,32,,,Free State Stars,Moroka Swallows,3,0,,,,,,,RSSSF,rsssf:zaf98:381,,"(Mon, 13/04/98)"
-1997-98-0285,1997/98,Fase única,,32,,,Mamelodi Sundowns,Cape Town Spurs,0,1,,,,,,,RSSSF,rsssf:zaf98:382,,"(Mon, 13/04/98)"
-1997-98-0286,1997/98,Fase única,,32,,,Real Rovers,Vaal Professionals,2,2,,,,,,,RSSSF,rsssf:zaf98:383,,"(Mon, 13/04/98)"
-1997-98-0287,1997/98,Fase única,,32,,,Wits University,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:384,,"(Tue, 14/04/98)"
-1997-98-0288,1997/98,Fase única,,32,,,Manning Rangers,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:385,,"(Sun, 19/04/98)"
+1997-98-0280,1997/98,Fase única,,32,1998-04-12,,Santos (África do Sul),Bush Bucks,1,2,,,,,,,RSSSF,rsssf:zaf98:377,,
+1997-98-0281,1997/98,Fase única,,32,1998-04-12,,African Wanderers,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:378,,
+1997-98-0282,1997/98,Fase única,,32,1998-04-13,,Hellenic,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf98:379,,
+1997-98-0283,1997/98,Fase única,,32,1998-04-13,,AmaZulu,Orlando Pirates,1,1,,,,,,,RSSSF,rsssf:zaf98:380,,
+1997-98-0284,1997/98,Fase única,,32,1998-04-13,,Free State Stars,Moroka Swallows,3,0,,,,,,,RSSSF,rsssf:zaf98:381,,
+1997-98-0285,1997/98,Fase única,,32,1998-04-13,,Mamelodi Sundowns,Cape Town Spurs,0,1,,,,,,,RSSSF,rsssf:zaf98:382,,
+1997-98-0286,1997/98,Fase única,,32,1998-04-13,,Real Rovers,Vaal Professionals,2,2,,,,,,,RSSSF,rsssf:zaf98:383,,
+1997-98-0287,1997/98,Fase única,,32,1998-04-14,,Wits University,Bloemfontein Celtic,2,0,,,,,,,RSSSF,rsssf:zaf98:384,,
+1997-98-0288,1997/98,Fase única,,32,1998-04-19,,Manning Rangers,Kaizer Chiefs,1,1,,,,,,,RSSSF,rsssf:zaf98:385,,
 1997-98-0289,1997/98,Fase única,,33,,,Vaal Professionals,SuperSport United,2,1,,,,,,,RSSSF,rsssf:zaf98:388,,(played earlier)
 1997-98-0290,1997/98,Fase única,,33,,,Manning Rangers,Bloemfontein Celtic,2,1,,,,,,,RSSSF,rsssf:zaf98:389,,(played earlier)
-1997-98-0291,1997/98,Fase única,,33,,,Hellenic,Bush Bucks,2,0,,,,,,,RSSSF,rsssf:zaf98:390,,"(Wed, 18/03/98)"
-1997-98-0292,1997/98,Fase única,,33,,,Mamelodi Sundowns,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:391,,"(Wed, 01/04/98)"
-1997-98-0293,1997/98,Fase única,,33,,,Wits University,Santos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf98:392,,"(Sat, 18/04/98)"
-1997-98-0294,1997/98,Fase única,,33,,,Cape Town Spurs,Real Rovers,0,2,,,,,,,RSSSF,rsssf:zaf98:393,,"(Fri, 24/04/98)"
-1997-98-0295,1997/98,Fase única,,33,,,Kaizer Chiefs,Moroka Swallows,2,0,,,,,,,RSSSF,rsssf:zaf98:394,,"(Sat, 25/04/98)"
-1997-98-0296,1997/98,Fase única,,33,,,Free State Stars,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:395,,"(Sun, 26/04/98)"
-1997-98-0297,1997/98,Fase única,,33,,,African Wanderers,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf98:396,,"(Sun, 26/04/98)"
-1997-98-0298,1997/98,Fase única,,34,,,Manning Rangers,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf98:399,,"(Tue, 10/03/98)"
-1997-98-0299,1997/98,Fase única,,34,,,Wits University,Bush Bucks,3,2,,,,,,,RSSSF,rsssf:zaf98:400,,"(Fri, 08/05/98)"
-1997-98-0300,1997/98,Fase única,,34,,,Hellenic,Bloemfontein Celtic,5,1,,,,,,,RSSSF,rsssf:zaf98:401,,"(Fri, 08/05/98)"
-1997-98-0301,1997/98,Fase única,,34,,,Orlando Pirates,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:402,,"(Sat, 09/05/98)"
-1997-98-0302,1997/98,Fase única,,34,,,Free State Stars,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:403,,"(Sat, 09/05/98)"
-1997-98-0303,1997/98,Fase única,,34,,,Santos (África do Sul),African Wanderers,2,1,,,,,,,RSSSF,rsssf:zaf98:404,,"(Wed, 13/05/98)"
-1997-98-0304,1997/98,Fase única,,34,,,Real Rovers,Moroka Swallows,0,1,,,,,,,RSSSF,rsssf:zaf98:405,,"(Wed, 13/05/98)"
-1997-98-0305,1997/98,Fase única,,34,,,Vaal Professionals,Kaizer Chiefs,2,4,,,,,,,RSSSF,rsssf:zaf98:406,,"(Wed, 13/05/98)"
-1997-98-0306,1997/98,Fase única,,34,,,Mamelodi Sundowns,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:407,,"(Wed, 13/05/98)"
+1997-98-0291,1997/98,Fase única,,33,1998-03-18,,Hellenic,Bush Bucks,2,0,,,,,,,RSSSF,rsssf:zaf98:390,,
+1997-98-0292,1997/98,Fase única,,33,1998-04-01,,Mamelodi Sundowns,Jomo Cosmos,0,0,,,,,,,RSSSF,rsssf:zaf98:391,,
+1997-98-0293,1997/98,Fase única,,33,1998-04-18,,Wits University,Santos (África do Sul),0,1,,,,,,,RSSSF,rsssf:zaf98:392,,
+1997-98-0294,1997/98,Fase única,,33,1998-04-24,,Cape Town Spurs,Real Rovers,0,2,,,,,,,RSSSF,rsssf:zaf98:393,,
+1997-98-0295,1997/98,Fase única,,33,1998-04-25,,Kaizer Chiefs,Moroka Swallows,2,0,,,,,,,RSSSF,rsssf:zaf98:394,,
+1997-98-0296,1997/98,Fase única,,33,1998-04-26,,Free State Stars,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:395,,
+1997-98-0297,1997/98,Fase única,,33,1998-04-26,,African Wanderers,Orlando Pirates,0,0,,,,,,,RSSSF,rsssf:zaf98:396,,
+1997-98-0298,1997/98,Fase única,,34,1998-03-10,,Manning Rangers,SuperSport United,2,2,,,,,,,RSSSF,rsssf:zaf98:399,,
+1997-98-0299,1997/98,Fase única,,34,1998-05-08,,Wits University,Bush Bucks,3,2,,,,,,,RSSSF,rsssf:zaf98:400,,
+1997-98-0300,1997/98,Fase única,,34,1998-05-08,,Hellenic,Bloemfontein Celtic,5,1,,,,,,,RSSSF,rsssf:zaf98:401,,
+1997-98-0301,1997/98,Fase única,,34,1998-05-09,,Orlando Pirates,Jomo Cosmos,0,1,,,,,,,RSSSF,rsssf:zaf98:402,,
+1997-98-0302,1997/98,Fase única,,34,1998-05-09,,Free State Stars,Cape Town Spurs,1,1,,,,,,,RSSSF,rsssf:zaf98:403,,
+1997-98-0303,1997/98,Fase única,,34,1998-05-13,,Santos (África do Sul),African Wanderers,2,1,,,,,,,RSSSF,rsssf:zaf98:404,,
+1997-98-0304,1997/98,Fase única,,34,1998-05-13,,Real Rovers,Moroka Swallows,0,1,,,,,,,RSSSF,rsssf:zaf98:405,,
+1997-98-0305,1997/98,Fase única,,34,1998-05-13,,Vaal Professionals,Kaizer Chiefs,2,4,,,,,,,RSSSF,rsssf:zaf98:406,,
+1997-98-0306,1997/98,Fase única,,34,1998-05-13,,Mamelodi Sundowns,AmaZulu,1,0,,,,,,,RSSSF,rsssf:zaf98:407,,
 1998-99-0001,1998/99,Fase única,,1,,,AmaZulu,Bush Bucks,0,0,,,,,,,RSSSF,rsssf:zaf99:37,,data entre 31/07/1998 e 02/08/1998 (a página dá só o intervalo)
 1998-99-0002,1998/99,Fase única,,1,,,Cape Town Spurs,Mamelodi Sundowns,1,1,,,,,,,RSSSF,rsssf:zaf99:38,,data entre 31/07/1998 e 02/08/1998 (a página dá só o intervalo)
 1998-99-0003,1998/99,Fase única,,1,,,Dynamos (África do Sul),Kaizer Chiefs,0,1,,,,,,,RSSSF,rsssf:zaf99:39,,data entre 31/07/1998 e 02/08/1998 (a página dá só o intervalo)
@@ -1186,8 +1186,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0082,1998/99,Fase única,,10,,,Seven Stars,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf99:136,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
 1998-99-0083,1998/99,Fase única,,10,,,Mamelodi Sundowns,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf99:137,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
 1998-99-0084,1998/99,Fase única,,10,,,Orlando Pirates,Bloemfontein Celtic,3,0,,,,,,,RSSSF,rsssf:zaf99:138,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
-1998-99-0085,1998/99,Fase única,,10,,,Moroka Swallows,Jomo Cosmos,2,2,,,,,,,RSSSF,rsssf:zaf99:139,,abandoned at 0-2 in 78' due to lightning; replayed Nov 4; data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
-1998-99-0086,1998/99,Fase única,,10,1998-11-04,,AmaZulu,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf99:140,,
+1998-99-0085,1998/99,Fase única,,10,1998-11-04,,Moroka Swallows,Jomo Cosmos,2,2,,,,,,,RSSSF,rsssf:zaf99:139,,abandoned at 0-2 in 78' due to lightning; replayed Nov 4
+1998-99-0086,1998/99,Fase única,,10,,,AmaZulu,Santos (África do Sul),4,2,,,,,,,RSSSF,rsssf:zaf99:140,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
 1998-99-0087,1998/99,Fase única,,10,,,Vaal Professionals,Kaizer Chiefs,3,3,,,,,,,RSSSF,rsssf:zaf99:141,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
 1998-99-0088,1998/99,Fase única,,10,,,Cape Town Spurs,Free State Stars,1,1,,,,,,,RSSSF,rsssf:zaf99:142,,data entre 24/10/1998 e 25/10/1998 (a página dá só o intervalo)
 1998-99-0089,1998/99,Fase única,,10,1998-11-18,,Dynamos (África do Sul),SuperSport United,1,1,,,,,,,RSSSF,rsssf:zaf99:143,,
@@ -1325,7 +1325,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0221,1998/99,Fase única,,25,,,Jomo Cosmos,Moroka Swallows,0,1,,,,,,,RSSSF,rsssf:zaf99:305,,data entre 19/02/1999 e 21/02/1999 (a página dá só o intervalo)
 1998-99-0222,1998/99,Fase única,,25,1999-02-24,,Santos (África do Sul),AmaZulu,1,1,,,,,,,RSSSF,rsssf:zaf99:306,,
 1998-99-0223,1998/99,Fase única,,25,1999-03-10,,Kaizer Chiefs,Vaal Professionals,3,1,,,,,,,RSSSF,rsssf:zaf99:307,,
-1998-99-0224,1998/99,Fase única,,25,,,Hellenic,Mamelodi Sundowns,0,2,,,,,,,RSSSF,rsssf:zaf99:308,,played later
+1998-99-0224,1998/99,Fase única,,25,,,Hellenic,Mamelodi Sundowns,0,2,,,,,,,RSSSF,rsssf:zaf99:308,,played later; depois de 19/02/1999
 1998-99-0225,1998/99,Fase única,,25,1999-04-04,,Bloemfontein Celtic,Orlando Pirates,0,2,,,,,,,RSSSF,rsssf:zaf99:309,,
 1998-99-0226,1998/99,Fase única,,26,1999-03-03,,Orlando Pirates,Wits University,0,0,,,,,,,RSSSF,rsssf:zaf99:312,,
 1998-99-0227,1998/99,Fase única,,26,1999-03-03,,Dynamos (África do Sul),Mamelodi Sundowns,0,1,,,,,,,RSSSF,rsssf:zaf99:313,,
@@ -2089,8 +2089,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0064,2001/02,Fase única,,,2001-10-09,,Orlando Pirates,Santos (África do Sul),2,3,,,,,,,RSSSF,rsssf:zaf02:140,,
 2001-02-0065,2001/02,Fase única,,,2001-10-10,,Jomo Cosmos,Black Leopards,1,1,,,,,,,RSSSF,rsssf:zaf02:142,,
 2001-02-0066,2001/02,Fase única,,,2001-10-10,,Ria Stars,Kaizer Chiefs,1,2,,,,,,,RSSSF,rsssf:zaf02:143,,
-2001-02-0067,2001/02,Fase única,,,2001-10-13,,Moroka Swallows,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf02:146,,
-2001-02-0068,2001/02,Fase única,,,2001-10-13,,Manning Rangers,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf02:147,,
+2001-02-0067,2001/02,Fase única,,,2001-10-13,,Moroka Swallows,Wits University,2,1,,,,,,,RSSSF,rsssf:zaf02:146,,data incerta
+2001-02-0068,2001/02,Fase única,,,2001-10-13,,Manning Rangers,AmaZulu,2,1,,,,,,,RSSSF,rsssf:zaf02:147,,data incerta
 2001-02-0069,2001/02,Fase única,,,2001-10-14,,Bush Bucks,Hellenic,0,0,,,,,,,RSSSF,rsssf:zaf02:150,,
 2001-02-0070,2001/02,Fase única,,,2001-10-14,,Ria Stars,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf02:151,,
 2001-02-0071,2001/02,Fase única,,,2001-10-14,,SuperSport United,Santos (África do Sul),1,1,,,,,,,RSSSF,rsssf:zaf02:152,,
@@ -2226,7 +2226,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0201,2001/02,Fase única,,,2002-02-12,,Kaizer Chiefs,Jomo Cosmos,0,2,,,,,,,RSSSF,rsssf:zaf02:370,,
 2001-02-0202,2001/02,Fase única,,,2002-02-13,,Cape Town Spurs,Wits University,0,1,,,,,,,RSSSF,rsssf:zaf02:372,,
 2001-02-0203,2001/02,Fase única,,,2002-02-13,,Mamelodi Sundowns,Bush Bucks,4,1,,,,,,,RSSSF,rsssf:zaf02:373,,
-2001-02-0204,2001/02,Fase única,,,2002-02-16,,Manning Rangers,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf02:376,,
+2001-02-0204,2001/02,Fase única,,,2002-02-16,,Manning Rangers,SuperSport United,0,0,,,,,,,RSSSF,rsssf:zaf02:376,,data incerta
 2001-02-0205,2001/02,Fase única,,,2002-02-17,,Cape Town Spurs,Golden Arrows,1,1,,,,,,,RSSSF,rsssf:zaf02:378,,
 2001-02-0206,2001/02,Fase única,,,2002-02-17,,Black Leopards,Mamelodi Sundowns,0,0,,,,,,,RSSSF,rsssf:zaf02:379,,
 2001-02-0207,2001/02,Fase única,,,2002-02-17,,Tembisa Classic,Jomo Cosmos,1,1,,,,,,,RSSSF,rsssf:zaf02:380,,
@@ -2281,7 +2281,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0256,2001/02,Fase única,,,2002-03-21,,Moroka Swallows,Cape Town Spurs,4,0,,,,,,,RSSSF,rsssf:zaf02:454,,
 2001-02-0257,2001/02,Fase única,,,2002-03-23,,Tembisa Classic,Ria Stars,1,1,,,,,,,RSSSF,rsssf:zaf02:456,,
 2001-02-0258,2001/02,Fase única,,,2002-03-24,,SuperSport United,Mamelodi Sundowns,4,1,,,,,,,RSSSF,rsssf:zaf02:458,,
-2001-02-0259,2001/02,Fase única,,,2002-03-26,,Manning Rangers,Golden Arrows,1,3,,,,,,,RSSSF,rsssf:zaf02:461,,
+2001-02-0259,2001/02,Fase única,,,2002-03-26,,Manning Rangers,Golden Arrows,1,3,,,,,,,RSSSF,rsssf:zaf02:461,,data incerta
 2001-02-0260,2001/02,Fase única,,,2002-03-27,,Hellenic,Mamelodi Sundowns,3,0,,,,,,,RSSSF,rsssf:zaf02:463,,
 2001-02-0261,2001/02,Fase única,,,2002-03-27,,Moroka Swallows,Kaizer Chiefs,1,5,,,,,,,RSSSF,rsssf:zaf02:464,,
 2001-02-0262,2001/02,Fase única,,,2002-03-27,,Santos (África do Sul),Wits University,1,0,,,,,,,RSSSF,rsssf:zaf02:465,,

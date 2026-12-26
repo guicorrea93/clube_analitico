@@ -12,9 +12,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0001,2004,Fase única,,,2004-03-14,,Kigali City FC,Rayon Sports,3,2,,,,,,,RSSSF,rsssf:rwan04:35,,
 2004-0002,2004,Fase única,,1,2004-03-28,,APR FC,Rayon Sports,1,1,,,,,,,RSSSF,rsssf:rwan04:38,,
 2004-0003,2004,Fase única,,2,2004-04-04,,Kiyovu Sports,Rayon Sports,2,0,,,,,,,RSSSF,rsssf:rwan04:41,,also reported 1-0
-2004-0004,2004,Fase única,,3,2004-02-20,,La Jeunesse de Kigali,Léopard FC de Kigali,2,1,,,,,,,RSSSF,rsssf:rwan04:45,,
-2004-0005,2004,Fase única,,3,2004-02-20,,Gicumbi FC,Renaissance de Kigali,2,0,,,,,,,RSSSF,rsssf:rwan04:46,,
-2004-0006,2004,Fase única,,3,2004-02-20,,Rayon Sports,Marines FC,,,,,vit_m,,,,RSSSF,rsssf:rwan04:49,,vitória do Rayon Sports sem placar conhecido (a página diz só quem venceu); Marines did not score
+2004-0004,2004,Fase única,,3,2004-02-20,,La Jeunesse de Kigali,Léopard FC de Kigali,2,1,,,,,,,RSSSF,rsssf:rwan04:45,,data incerta
+2004-0005,2004,Fase única,,3,2004-02-20,,Gicumbi FC,Renaissance de Kigali,2,0,,,,,,,RSSSF,rsssf:rwan04:46,,data incerta
+2004-0006,2004,Fase única,,3,2004-02-20,,Rayon Sports,Marines FC,,,,,vit_m,,,,RSSSF,rsssf:rwan04:49,,vitória do Rayon Sports sem placar conhecido (a página diz só quem venceu); Marines did not score; data incerta
 2004-0007,2004,Fase única,,3,,,Kiyovu Sports,APR FC,4,1,,,,,,,RSSSF,rsssf:rwan04:51,,also reported 4-0
 2004-0008,2004,Fase única,,6,2004-04-18,,Kiyovu Sports,Mukura Victory Sports,,,,,vit_m,,,,RSSSF,rsssf:rwan04:61,,vitória do Kiyovu Sports sem placar conhecido (a página diz só quem venceu)
 2004-0009,2004,Fase única,,7,,,Kigali City FC,Renaissance de Kigali,3,0,,,,,,,RSSSF,rsssf:rwan04:66,,
@@ -276,8 +276,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0003,2006,Fase única,,1,2006-01-07,,Gicumbi FC,Kibuye FC,0,0,,,,,,,RSSSF,rsssf:rwan06:42,,
 2006-0004,2006,Fase única,,1,2006-01-07,,Marines FC,Kiyovu Sports,0,1,,,,,,,RSSSF,rsssf:rwan06:43,,
 2006-0005,2006,Fase única,,1,2006-01-26,,APR FC,ATRACO FC,0,1,,,,,,,RSSSF,rsssf:rwan06:45,,
-2006-0006,2006,Fase única,,1,2006-04-19,,Mukura Victory Sports,Etincelles FC,4,1,,,,,,,RSSSF,rsssf:rwan06:47,,
-2006-0007,2006,Fase única,,1,2006-04-19,,Flash FC de Gitarama,La Jeunesse de Kigali,1,2,,,,,,,RSSSF,rsssf:rwan06:48,,
+2006-0006,2006,Fase única,,1,2006-04-19,,Mukura Victory Sports,Etincelles FC,4,1,,,,,,,RSSSF,rsssf:rwan06:47,,data incerta
+2006-0007,2006,Fase única,,1,2006-04-19,,Flash FC de Gitarama,La Jeunesse de Kigali,1,2,,,,,,,RSSSF,rsssf:rwan06:48,,data incerta
 2006-0008,2006,Fase única,,2,2006-01-14,,Police FC (Ruanda),Kiyovu Sports,0,1,,,,,,,RSSSF,rsssf:rwan06:52,,
 2006-0009,2006,Fase única,,2,2006-01-15,,Etincelles FC,AS Kigali,0,1,,,,,,,RSSSF,rsssf:rwan06:54,,also reported 1-1
 2006-0010,2006,Fase única,,2,2006-01-15,,Rayon Sports,Mukura Victory Sports,3,1,,,,,,,RSSSF,rsssf:rwan06:55,,
@@ -326,7 +326,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0053,2006,Fase única,,8,2006-02-26,,La Jeunesse de Kigali,Etincelles FC,0,1,,,,,,,RSSSF,rsssf:rwan06:122,,
 2006-0054,2006,Fase única,,8,2006-02-26,,Mukura Victory Sports,KIST,1,1,,,,,,,RSSSF,rsssf:rwan06:123,,
 2006-0055,2006,Fase única,,8,2006-04-16,,Police FC (Ruanda),APR FC,0,1,,,,,,,RSSSF,rsssf:rwan06:125,,
-2006-0056,2006,Fase única,,8,2006-04-18,,Kibuye FC,Rayon Sports,0,0,,,,,,,RSSSF,rsssf:rwan06:127,,
+2006-0056,2006,Fase única,,8,2006-04-18,,Kibuye FC,Rayon Sports,0,0,,,,,,,RSSSF,rsssf:rwan06:127,,data incerta
 2006-0057,2006,Fase única,,9,2006-03-04,,Police FC (Ruanda),La Jeunesse de Kigali,1,0,,,,,,,RSSSF,rsssf:rwan06:131,,
 2006-0058,2006,Fase única,,9,2006-03-04,,AS Kigali,ATRACO FC,1,3,,,,,,,RSSSF,rsssf:rwan06:132,,
 2006-0059,2006,Fase única,,9,2006-03-04,,Kibuye FC,KIST,2,1,,,,,,,RSSSF,rsssf:rwan06:133,,
@@ -346,7 +346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0073,2006,Fase única,,11,2006-03-25,,La Jeunesse de Kigali,Mukura Victory Sports,1,1,,,,,,,RSSSF,rsssf:rwan06:156,,
 2006-0074,2006,Fase única,,11,,,Marines FC,Police FC (Ruanda),1,3,,,,,,,RSSSF,rsssf:rwan06:158,,data entre 25/03/2006 e 26/03/2006 (a página dá só o intervalo)
 2006-0075,2006,Fase única,,11,,,Gicumbi FC,Flash FC de Gitarama,3,1,,,,,,,RSSSF,rsssf:rwan06:159,,data entre 25/03/2006 e 26/03/2006 (a página dá só o intervalo)
-2006-0076,2006,Fase única,,11,2006-04-18,,APR FC,KIST,4,1,,,,,,,RSSSF,rsssf:rwan06:161,,
+2006-0076,2006,Fase única,,11,2006-04-18,,APR FC,KIST,4,1,,,,,,,RSSSF,rsssf:rwan06:161,,data incerta
 2006-0077,2006,Fase única,,11,2006-04-23,,Rayon Sports,AS Kigali,1,2,,,,,,,RSSSF,rsssf:rwan06:163,,
 2006-0078,2006,Fase única,,12,2006-04-01,,Kibuye FC,Kiyovu Sports,1,1,,,,,,,RSSSF,rsssf:rwan06:167,,also reported 0-0
 2006-0079,2006,Fase única,,12,2006-04-01,,ATRACO FC,La Jeunesse de Kigali,1,1,,,,,,,RSSSF,rsssf:rwan06:168,,
@@ -355,7 +355,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0082,2006,Fase única,,12,2006-04-01,,Etincelles FC,KIST,0,1,,,,,,,RSSSF,rsssf:rwan06:171,,
 2006-0083,2006,Fase única,,12,2006-04-23,,Gicumbi FC,APR FC,0,3,,,,,,,RSSSF,rsssf:rwan06:173,,
 2006-0084,2006,Fase única,,12,,,Flash FC de Gitarama,Rayon Sports,0,4,,,,,,,RSSSF,rsssf:rwan06:175,,
-2006-0085,2006,Fase única,,13,2006-04-19,,AS Kigali,Gicumbi FC,3,0,,,,,,,RSSSF,rsssf:rwan06:179,,
+2006-0085,2006,Fase única,,13,2006-04-19,,AS Kigali,Gicumbi FC,3,0,,,,,,,RSSSF,rsssf:rwan06:179,,data incerta
 2006-0086,2006,Fase única,,13,2006-04-20,,KIST,Flash FC de Gitarama,0,0,,,,,,,RSSSF,rsssf:rwan06:181,,
 2006-0087,2006,Fase única,,13,2006-04-20,,Kibuye FC,Etincelles FC,1,1,,,,,,,RSSSF,rsssf:rwan06:182,,
 2006-0088,2006,Fase única,,13,2006-05-06,,Rayon Sports,Police FC (Ruanda),2,0,,,,,,,RSSSF,rsssf:rwan06:184,,
@@ -426,7 +426,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0153,2006,Fase única,,22,2006-07-16,,Rayon Sports,Etincelles FC,2,1,,,,,,,RSSSF,rsssf:rwan06:308,,
 2006-0154,2006,Fase única,,22,2006-07-16,,Flash FC de Gitarama,Mukura Victory Sports,1,3,,,,,,,RSSSF,rsssf:rwan06:309,,
 2006-0155,2006,Fase única,,22,2006-07-16,,Gicumbi FC,Kiyovu Sports,1,3,,,,,,,RSSSF,rsssf:rwan06:310,,
-2006-0156,2006,Fase única,,22,2006-09-12,,La Jeunesse de Kigali,Police FC (Ruanda),0,3,,,,,,,RSSSF,rsssf:rwan06:312,,
+2006-0156,2006,Fase única,,22,2006-09-12,,La Jeunesse de Kigali,Police FC (Ruanda),0,3,,,,,,,RSSSF,rsssf:rwan06:312,,data incerta
 2006-0157,2006,Fase única,,23,2006-07-21,,ATRACO FC,KIST,1,0,,,,,,,RSSSF,rsssf:rwan06:316,,
 2006-0158,2006,Fase única,,23,2006-07-22,,APR FC,AS Kigali,1,0,,,,,,,RSSSF,rsssf:rwan06:318,,
 2006-0159,2006,Fase única,,23,2006-07-22,,Marines FC,Rayon Sports,0,0,,,,,,,RSSSF,rsssf:rwan06:319,,
@@ -440,14 +440,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0167,2006,Fase única,,24,2006-09-12,,ATRACO FC,Kibuye FC,2,0,,,,,,,RSSSF,rsssf:rwan06:334,,
 2006-0168,2006,Fase única,,24,,,Mukura Victory Sports,La Jeunesse de Kigali,1,1,,,,,,,RSSSF,rsssf:rwan06:336,,
 2006-0169,2006,Fase única,,24,2006-10-17,,KIST,APR FC,0,5,,,,,,,RSSSF,rsssf:rwan06:338,,
-2006-0170,2006,Fase única,,24,2006-10-23,,AS Kigali,Rayon Sports,0,0,,,,,,,RSSSF,rsssf:rwan06:340,,
+2006-0170,2006,Fase única,,24,2006-10-23,,AS Kigali,Rayon Sports,0,0,,,,,,,RSSSF,rsssf:rwan06:340,,data incerta
 2006-0171,2006,Fase única,,25,2006-09-16,,Mukura Victory Sports,Police FC (Ruanda),2,0,,,,,,,RSSSF,rsssf:rwan06:344,,
 2006-0172,2006,Fase única,,25,2006-09-16,,Rayon Sports,Flash FC de Gitarama,3,0,,,,,,,RSSSF,rsssf:rwan06:345,,
 2006-0173,2006,Fase única,,25,2006-09-17,,APR FC,Gicumbi FC,0,1,,,,,,,RSSSF,rsssf:rwan06:347,,
 2006-0174,2006,Fase única,,25,2006-09-30,,KIST,Etincelles FC,2,0,,,,,,,RSSSF,rsssf:rwan06:349,,also reported 1-0
 2006-0175,2006,Fase única,,25,2006-10-04,,La Jeunesse de Kigali,ATRACO FC,0,1,,,,,,,RSSSF,rsssf:rwan06:351,,
-2006-0176,2006,Fase única,,25,2006-10-14,,Marines FC,AS Kigali,2,0,,,,,,,RSSSF,rsssf:rwan06:353,,also reported 0-2
-2006-0177,2006,Fase única,,25,2006-10-15,,Kiyovu Sports,Kibuye FC,1,1,,,,,,,RSSSF,rsssf:rwan06:355,,
+2006-0176,2006,Fase única,,25,2006-10-14,,Marines FC,AS Kigali,2,0,,,,,,,RSSSF,rsssf:rwan06:353,,also reported 0-2; data incerta
+2006-0177,2006,Fase única,,25,2006-10-15,,Kiyovu Sports,Kibuye FC,1,1,,,,,,,RSSSF,rsssf:rwan06:355,,data incerta
 2006-0178,2006,Fase única,,26,2006-10-26,,Marines FC,La Jeunesse de Kigali,0,4,,,,,,,RSSSF,rsssf:rwan06:359,,
 2006-0179,2006,Fase única,,26,2006-10-27,,Police FC (Ruanda),Rayon Sports,0,4,,,,,,,RSSSF,rsssf:rwan06:361,,
 2006-0180,2006,Fase única,,26,2006-10-28,,Gicumbi FC,AS Kigali,0,0,,,,,,,RSSSF,rsssf:rwan06:363,,
@@ -882,8 +882,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0110,2008/09,Fase única,,19,2009-05-02,,Electrogaz,Kiyovu Sports,0,1,,,,,,,RSSSF,rsssf:rwan09:262,,
 2008-09-0111,2008/09,Fase única,,19,2009-05-02,,Rayon Sports,Marines FC,2,3,,,,,,,RSSSF,rsssf:rwan09:263,,
 2008-09-0112,2008/09,Fase única,,19,2009-05-03,,APR FC,Police FC (Ruanda),7,1,,,,,,,RSSSF,rsssf:rwan09:265,,
-2008-09-0113,2008/09,Fase única,,19,2009-05-16,,Mukura Victory Sports,Kibuye FC,0,2,,,,,,,RSSSF,rsssf:rwan09:267,,
-2008-09-0114,2008/09,Fase única,,19,2009-05-16,,La Jeunesse de Kigali,Amagaju FC,3,1,,,,,,,RSSSF,rsssf:rwan09:268,,
+2008-09-0113,2008/09,Fase única,,19,2009-05-16,,Mukura Victory Sports,Kibuye FC,0,2,,,,,,,RSSSF,rsssf:rwan09:267,,data incerta
+2008-09-0114,2008/09,Fase única,,19,2009-05-16,,La Jeunesse de Kigali,Amagaju FC,3,1,,,,,,,RSSSF,rsssf:rwan09:268,,data incerta
 2008-09-0115,2008/09,Fase única,,20,2009-05-09,,APR FC,Kiyovu Sports,3,1,,,,,,,RSSSF,rsssf:rwan09:272,,
 2008-09-0116,2008/09,Fase única,,20,2009-05-09,,La Jeunesse de Kigali,Mukura Victory Sports,0,2,,,,,,,RSSSF,rsssf:rwan09:274,,
 2008-09-0117,2008/09,Fase única,,20,2009-05-09,,Marines FC,Electrogaz,2,0,,,,,,,RSSSF,rsssf:rwan09:276,,
@@ -1588,7 +1588,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0053,2014/15,Fase única,,8,2014-11-23,,Amagaju FC,Police FC (Ruanda),1,1,,,,,,,RSSSF,rsssf:rwan2015:125 ogol:4374060,,
 2014-15-0054,2014/15,Fase única,,8,2014-11-23,,Musanze FC,AS Kigali,0,1,,,,,,,RSSSF,rsssf:rwan2015:126 ogol:4374061,,
 2014-15-0055,2014/15,Fase única,,8,2014-11-23,,Etincelles FC,Sunrise FC (Ruanda),1,1,,,,,,,RSSSF,rsssf:rwan2015:127 ogol:4374062,,
-2014-15-0056,2014/15,Fase única,,8,2014-12-10,,Espoir FC de Rusizi,Gicumbi FC,0,0,,,,,,,RSSSF,rsssf:rwan2015:129 ogol:4374063,,
+2014-15-0056,2014/15,Fase única,,8,2014-12-10,,Espoir FC de Rusizi,Gicumbi FC,0,0,,,,,,,RSSSF,rsssf:rwan2015:129 ogol:4374063,,data incerta
 2014-15-0057,2014/15,Fase única,,9,2014-11-29,,APR FC,Gicumbi FC,0,1,,,,,,,RSSSF,rsssf:rwan2015:133 ogol:4374064,,
 2014-15-0058,2014/15,Fase única,,9,2014-11-29,,Kiyovu Sports,Espoir FC de Rusizi,0,1,,,,,,,RSSSF,rsssf:rwan2015:134 ogol:4374065,,
 2014-15-0059,2014/15,Fase única,,9,2014-11-30,,AS Kigali,Etincelles FC,3,1,,,,,,,RSSSF,rsssf:rwan2015:136 ogol:4374066,,

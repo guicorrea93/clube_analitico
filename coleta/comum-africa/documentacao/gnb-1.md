@@ -345,7 +345,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial, 1999 e 2001 (sem competição), 2026/27 (em andamento), a Taça Nacional, a Supertaça, a 2ª e a 3ª divisões, os campeonatos provinciais e os torneios.
 - **Edições sem jogos** (2): 1998, 2009/10.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -375,7 +375,7 @@ Código em `coleta/gnb-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato da Guiné-Bissau (data/coleta/gnb-1/wikipedia/): a lista de campeões do artigo da liga em |
 
-- Fontes baixadas: `data/coleta/gnb-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/gnb-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/gnb-1/pacote/`; relatório: `docs/coleta/gnb-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

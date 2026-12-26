@@ -162,7 +162,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0053,2001,Fase única,,11,2001-02-25,,Olympique de Moka,AS Port-Louis 2000,5,3,,,,,,,RSSSF,rsssf:mauri01:218,,
 2001-0054,2001,Fase única,,11,2001-02-25,,AS Quatre-Bornes,Pamplemousses SC,1,2,,,,,,,RSSSF,rsssf:mauri01:219,,
 2001-0055,2001,Fase única,,11,2001-02-25,,Grand Port United,Curepipe Starlight SC,2,1,,,,,,,RSSSF,rsssf:mauri01:220,,
-2001-0056,2001,Fase única,,11,2001-02-25,,AS Rivière du Rempart,Maurice Espoir,1,0,,,,,,,RSSSF,rsssf:mauri01:221,,Mar 4?
+2001-0056,2001,Fase única,,11,2001-03-04,,AS Rivière du Rempart,Maurice Espoir,1,0,,,,,,,RSSSF,rsssf:mauri01:221,,data incerta
 2001-0057,2001,Fase única,,12,2001-03-31,,Faucon Flacq SC,Grand Port United,3,1,,,,,,,RSSSF,rsssf:mauri01:226,,
 2001-0058,2001,Fase única,,12,2001-04-01,,Black River FC,Pamplemousses SC,1,4,,,,,,,RSSSF,rsssf:mauri01:228,,
 2001-0059,2001,Fase única,,12,2001-04-01,,AS Port-Louis 2000,AS Quatre-Bornes,1,2,,,,,,,RSSSF,rsssf:mauri01:229,,
@@ -243,10 +243,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0023,2002,Fase única,,4,2002-04-21,,AS Quatre-Bornes,Grand Port United,1,4,,,,,,,RSSSF,rsssf:mauri02:70,,
 2002-0024,2002,Fase única,,4,2002-04-21,,Savanne SC,AS Vacoas-Phoenix,3,2,,,,,,,RSSSF,rsssf:mauri02:71,,
 2002-0025,2002,Fase única,,4,2002-05-05,,Curepipe Starlight SC,Olympique de Moka,1,0,,,,,,,RSSSF,rsssf:mauri02:73,,
-2002-0026,2002,Fase única,,5,2002-04-27,,AS Port-Louis 2000,Savanne SC,5,0,,,,,,,RSSSF,rsssf:mauri02:77,,
-2002-0027,2002,Fase única,,5,2002-04-27,,Maurice Espoir,AS Quatre-Bornes,1,2,,,,,,,RSSSF,rsssf:mauri02:78,,
-2002-0028,2002,Fase única,,5,2002-04-27,,Curepipe Starlight SC,Faucon Flacq SC,0,2,,,,,,,RSSSF,rsssf:mauri02:79,,
-2002-0029,2002,Fase única,,5,2002-04-27,,Olympique de Moka,Grand Port United,2,1,,,,,,,RSSSF,rsssf:mauri02:80,,
+2002-0026,2002,Fase única,,5,2002-04-27,,AS Port-Louis 2000,Savanne SC,5,0,,,,,,,RSSSF,rsssf:mauri02:77,,data incerta
+2002-0027,2002,Fase única,,5,2002-04-27,,Maurice Espoir,AS Quatre-Bornes,1,2,,,,,,,RSSSF,rsssf:mauri02:78,,data incerta
+2002-0028,2002,Fase única,,5,2002-04-27,,Curepipe Starlight SC,Faucon Flacq SC,0,2,,,,,,,RSSSF,rsssf:mauri02:79,,data incerta
+2002-0029,2002,Fase única,,5,2002-04-27,,Olympique de Moka,Grand Port United,2,1,,,,,,,RSSSF,rsssf:mauri02:80,,data incerta
 2002-0030,2002,Fase única,,5,2002-05-08,,US Beau-Bassin/Rose Hill,Pamplemousses SC,7,3,,,,,,,RSSSF,rsssf:mauri02:82,,
 2002-0031,2002,Fase única,,5,2002-05-08,,AS Vacoas-Phoenix,AS Rivière du Rempart,1,4,,,,,,,RSSSF,rsssf:mauri02:83,,
 2002-0032,2002,Fase única,,6,2002-05-05,,Savanne SC,AS Quatre-Bornes,2,1,,,,,,,RSSSF,rsssf:mauri02:87,,

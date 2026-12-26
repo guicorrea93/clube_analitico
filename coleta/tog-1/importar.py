@@ -51,7 +51,7 @@ TOPS: dict[str, list] = {}
 # posição no grupo e pelos pontos. 1ª fase em grupos + fase final: a fase final dá as primeiras posições
 TABELAS_CLASS: dict[str, list[str]] = {
     # 2004/05: a "Second Stage" (os 8 classificados) e depois os outros das quatro poules da 1ª fase
-    "2004/05": ["togo05:169"],
+    "2004/05": ["togo05:171"],   # (a tabela começa na linha 171; com 169 ela não era achada e valiam as poules)
 }
 # tabelas que fecham a classificação, depois dos clubes que só jogaram a 1ª fase
 TABELAS_FIM: dict[str, list[str]] = {}

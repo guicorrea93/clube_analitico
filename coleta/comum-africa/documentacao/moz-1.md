@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-africa/documentar.py` a partir do pacote `data/c
 - **Jogos:** 5164 (5127 com placar); **gols:** 10403; **gols com autor:** 91 (1%); **cartões:** 0.
 - **Clubes:** 89; **artilheiros:** 17 edições com artilheiro (17 linhas, com empates).
 - **Classificação final:** 49 edições; **tabelas publicadas guardadas para conferência:** 533 linhas.
-- **No banco:** ainda não; **último commit do pacote:** ccb16f587.
+- **No banco:** ainda não; **último commit do pacote:** 4194eb400.
 - **Observação da competição:** Campeonato nacional de Moçambique (Campeonato Nacional, Liga Moçambicana, Moçambola) de 1976 a 2026, como a lista de campeões da RSSSF: 49 campeões. A era colonial (1955 a 1974), a mini-liga não oficial de 1998 e 2020 (cancelado antes da 1ª rodada) ficam de fora. Até 1999, a fase de zonas e a fase final (sem os campeonatos provinciais).
 
 ## 2. Edições, fontes e regras
@@ -347,7 +347,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** a era colonial, 1975 (sem campeonato), 1998, 2020, os campeonatos provinciais, o torneio de classificação de 1999/00 (as séries que davam 6 vagas na liga de 12), a Taça Nacional, a Supertaça e a 2ª divisão.
 - **Edições sem jogos** (2): 1986, 1993.
 - **Décadas com menos da metade dos gols com autor:** 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1970s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -375,11 +375,11 @@ Código em `coleta/moz-1/`:
 | `explicacoes.py` | Correções e explicações da coleta do campeonato nacional de Moçambique, edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes do campeonato nacional de Moçambique e grava o pacote em data/coleta/moz-1/pacote/ e o relatório em |
 | `ler_rsssf.py` | Lê os jogos de cada edição: trechos das páginas da RSSSF (data/coleta/moz-1/rsssf/) com o leitor comum (rsssf_africa), |
-| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga egípcia). |
+| `outras_fontes.py` | Casa os jogos da RSSSF com o ogol (copiado de coleta/chi-1/outras_fontes.py, sem a ESPN, que não tem a liga). |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Tabelas finais dos artigos de temporada da Wikipédia (data/coleta/moz-1/wikipedia/en_<temporada>.txt; sem ele, o |
 
-- Fontes baixadas: `data/coleta/moz-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/moz-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/moz-1/pacote/`; relatório: `docs/coleta/moz-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 

@@ -344,7 +344,7 @@ Gerado por `python coleta/egy-1/importar.py`. Pacote em `data/coleta/egy-1/pacot
 
 ### 1997/98
 
-- ogol: 213 jogos casados (edição 37345 do ogol, 240 jogos)
+- ogol: 212 jogos casados (edição 37345 do ogol, 240 jogos)
 - data diferente no ogol — Zamalek x Al-Mokawloon Al-Arab: RSSSF 1998-04-24, ogol 1998-04-28; fica a da RSSSF
 - placar diferente no ogol — El-Minya x Al-Mokawloon Al-Arab (1998-05-15): RSSSF 1-1, ogol 2-1; fica o da RSSSF
 - placar diferente no ogol — Aswan x Ismaily (1998-06-09): RSSSF 3-1, ogol 3-0; fica o da RSSSF

@@ -350,7 +350,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0006,2002/03,Fase única,,1,2002-10-06,,Dwangwa United,Mighty Tigers,1,1,,,,,,,RSSSF,rsssf:malaw03:46,,2-0?
 2002-03-0007,2002/03,Fase única,,1,2002-10-06,,Blue Eagles de Lilongwe,Mzuzu University,5,0,,,,,,,RSSSF,rsssf:malaw03:47,,aka Mzuni
 2002-03-0008,2002/03,Fase única,,1,2002-10-16,,Nyasa Big Bullets,ESCOM United,5,0,,,,,,,RSSSF,rsssf:malaw03:54,,
-2002-03-0009,2002/03,Fase única,,1,2002-10-16,,Dwangwa United,Michiru Castles,3,0,,,,,,,RSSSF,rsssf:malaw03:56,,"inferred, possibly 2-0"
+2002-03-0009,2002/03,Fase única,,1,2002-10-16,,Dwangwa United,Michiru Castles,3,0,,,,,,,RSSSF,rsssf:malaw03:56,,"inferred, possibly 2-0; data incerta"
 2002-03-0010,2002/03,Fase única,,2,2002-10-19,,Silver Strikers,Dwangwa United,2,0,,,,,,,RSSSF,rsssf:malaw03:60,,
 2002-03-0011,2002/03,Fase única,,2,2002-10-19,,Nyasa Big Bullets,CIVO United,3,1,,,,,,,RSSSF,rsssf:malaw03:61,,
 2002-03-0012,2002/03,Fase única,,2,2002-10-19,,MDC United,Nchalo United,3,1,,,,,,,RSSSF,rsssf:malaw03:62,,
@@ -407,7 +407,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0063,2002/03,Fase única,,,2002-12-08,,MDC United,Michiru Castles,3,1,,,,,,,RSSSF,rsssf:malaw03:151,,
 2002-03-0064,2002/03,Fase única,,,2002-12-08,,Nyasa Big Bullets,Mighty Tigers,3,1,,,,,,,RSSSF,rsssf:malaw03:152,,
 2002-03-0065,2002/03,Fase única,,,2002-12-08,,Blue Eagles de Lilongwe,University FC de Blantyre,3,1,,,,,,,RSSSF,rsssf:malaw03:153,,
-2002-03-0066,2002/03,Fase única,,,2002-12-11,,MDC United,Mighty Tigers,1,3,,,,,,,RSSSF,rsssf:malaw03:156,,
+2002-03-0066,2002/03,Fase única,,,2002-12-11,,MDC United,Mighty Tigers,1,3,,,,,,,RSSSF,rsssf:malaw03:156,,data incerta
 2002-03-0067,2002/03,Fase única,,,2002-12-14,,Mzuzu University,Mighty Wanderers,1,4,,,,,,,RSSSF,rsssf:malaw03:159,,
 2002-03-0068,2002/03,Fase única,,,2002-12-15,,Moyale Barracks,Mighty Wanderers,0,1,,,,,,,RSSSF,rsssf:malaw03:162,,
 2002-03-0069,2002/03,Fase única,,,2002-12-15,,Nyasa Big Bullets,Michiru Castles,2,1,,,,,,,RSSSF,rsssf:malaw03:163,,
@@ -427,7 +427,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0083,2002/03,Fase única,,,2003-01-05,,Mighty Wanderers,Red Lions de Zomba,3,2,,,,,,,RSSSF,rsssf:malaw03:188,,
 2002-03-0084,2002/03,Fase única,,,2003-01-05,,Blue Eagles de Lilongwe,Nyasa Big Bullets,0,0,,,,,,,RSSSF,rsssf:malaw03:189,,
 2002-03-0085,2002/03,Fase única,,,2003-01-05,,Silver Strikers,Moyale Barracks,5,1,,,,,,,RSSSF,rsssf:malaw03:190,,
-2002-03-0086,2002/03,Fase única,,,2003-01-11,,CIVO United,Mzuzu University,2,0,,,,,,,RSSSF,rsssf:malaw03:193,,
+2002-03-0086,2002/03,Fase única,,,2003-01-11,,CIVO United,Mzuzu University,2,0,,,,,,,RSSSF,rsssf:malaw03:193,,data incerta
 2002-03-0087,2002/03,Fase única,,,2003-01-11,,Red Lions de Zomba,Moyale Barracks,2,0,,,,,,,RSSSF,rsssf:malaw03:195,,
 2002-03-0088,2002/03,Fase única,,,2003-01-11,,Silver Strikers,MDC United,1,3,,,,,,,RSSSF,rsssf:malaw03:196,,
 2002-03-0089,2002/03,Fase única,,,2003-01-11,,Blue Eagles de Lilongwe,Michiru Castles,4,1,,,,,,,RSSSF,rsssf:malaw03:197,,
@@ -440,8 +440,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0096,2002/03,Fase única,,,2003-03-15,,Nchalo United,Blue Eagles de Lilongwe,1,0,,,,,,,RSSSF,rsssf:malaw03:234,,
 2002-03-0097,2002/03,Fase única,,,2003-03-16,,Nchalo United,Chilomoni Rangers,6,2,,,,,,,RSSSF,rsssf:malaw03:236,,
 2002-03-0098,2002/03,Fase única,,,2003-03-16,,Mighty Wanderers,Michiru Castles,3,0,,,,,,,RSSSF,rsssf:malaw03:237,,
-2002-03-0099,2002/03,Fase única,,,2003-04-12,,Blue Eagles de Lilongwe,Silver Strikers,4,0,,,,,,,RSSSF,rsssf:malaw03:244,,
-2002-03-0100,2002/03,Fase única,,,2003-04-20,,CIVO United,Michiru Castles,3,1,,,,,,,RSSSF,rsssf:malaw03:246,,
+2002-03-0099,2002/03,Fase única,,,2003-04-12,,Blue Eagles de Lilongwe,Silver Strikers,4,0,,,,,,,RSSSF,rsssf:malaw03:244,,data incerta
+2002-03-0100,2002/03,Fase única,,,2003-04-20,,CIVO United,Michiru Castles,3,1,,,,,,,RSSSF,rsssf:malaw03:246,,data incerta
 2002-03-0101,2002/03,Fase única,,,2003-04-26,,Nchalo United,Nyasa Big Bullets,,,,,abd,,,,RSSSF,rsssf:malaw03:248,,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 41'
 2002-03-0102,2002/03,Fase única,,,2003-05-24,,CIVO United,Red Lions de Zomba,1,2,,,,,,,RSSSF,rsssf:malaw03:256,,
 2002-03-0103,2002/03,Fase única,,,2003-05-25,,Silver Strikers,Red Lions de Zomba,2,1,,,,,,,RSSSF,rsssf:malaw03:258,,
@@ -651,8 +651,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0092,2005/06,Fase única,,,2005-09-11,,Cobbe Barracks,KRADD Eagles,2,0,,,,,,,RSSSF,rsssf:malaw05:297,,
 2005-06-0093,2005/06,Fase única,,,,,CIVO United,Red Lions de Zomba,1,1,,,,,,,RSSSF,rsssf:malaw05:300,,
 2005-06-0094,2005/06,Fase única,,,2005-09-18,,CIVO United,Red Lions de Zomba,1,1,,,,,,,RSSSF,rsssf:malaw05:303,,
-2005-06-0095,2005/06,Fase única,,,2005-09-18,,Dwangwa United,ESCOM United,0,1,,,,,,,RSSSF,rsssf:malaw05:306,,
-2005-06-0096,2005/06,Fase única,,,2005-09-24,,Nyasa Big Bullets,Mighty Wanderers,1,0,,,,,,,RSSSF,rsssf:malaw05:309,,
+2005-06-0095,2005/06,Fase única,,,2005-09-18,,Dwangwa United,ESCOM United,0,1,,,,,,,RSSSF,rsssf:malaw05:306,,data incerta
+2005-06-0096,2005/06,Fase única,,,2005-09-24,,Nyasa Big Bullets,Mighty Wanderers,1,0,,,,,,,RSSSF,rsssf:malaw05:309,,data incerta
 2005-06-0097,2005/06,Fase única,,,2005-11-05,,Nyasa Big Bullets,Blue Eagles de Lilongwe,0,0,,,,,,,RSSSF,rsssf:malaw05:313,,
 2005-06-0098,2005/06,Fase única,,,2005-11-05,,Cobbe Barracks,Silver Strikers,0,2,,,,,,,RSSSF,rsssf:malaw05:314,,
 2005-06-0099,2005/06,Fase única,,,2005-11-06,,ESCOM United,Red Lions de Zomba,2,1,,,,,,,RSSSF,rsssf:malaw05:317,,
@@ -770,7 +770,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0093,2006,Fase única,,11,2006-07-15,,Dwangwa United,Mighty Wanderers,,,,,vit_v,,,,RSSSF,rsssf:malaw06:187,,vitória do Mighty Wanderers sem placar conhecido (a página diz só quem venceu)
 2006-0094,2006,Fase única,,11,2006-07-16,,Silver Strikers,Red Lions de Zomba,,,,,emp,,,,RSSSF,rsssf:malaw06:189,,empate sem placar conhecido (a página diz só que foi empate)
 2006-0095,2006,Fase única,,11,2006-07-16,,Nyasa Big Bullets,Sammy's United,0,0,,,,,,,RSSSF,rsssf:malaw06:190,,also reported 1-1
-2006-0096,2006,Fase única,,11,2006-07-29,,ESCOM United,Sammy's United,1,1,,,,,,,RSSSF,rsssf:malaw06:193,,
+2006-0096,2006,Fase única,,11,2006-07-29,,ESCOM United,Sammy's United,1,1,,,,,,,RSSSF,rsssf:malaw06:193,,data incerta
 2006-0097,2006,Fase única,,12,2006-08-05,,Mighty Wanderers,Nyasa Big Bullets,1,0,,,,,,,RSSSF,rsssf:malaw06:198,,
 2006-0098,2006,Fase única,,12,2006-08-05,,Silver Strikers,Eagle Beaks,2,0,,,,,,,RSSSF,rsssf:malaw06:199,,
 2006-0099,2006,Fase única,,12,2006-08-06,,Mighty Wanderers,Nchalo United,3,1,,,,,,,RSSSF,rsssf:malaw06:202,,
@@ -4833,7 +4833,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0175,2025,Fase única,,,2025-11-02,,Moyale Barracks,Songwe Border United,1,0,,,,,,,RSSSF,rsssf:malaw2025:345 ogol:12647811,,
 2025-0176,2025,Fase única,,,2025-11-05,,Civil Service United de Lilongwe,Chitipa United,0,1,,,,,,,RSSSF,rsssf:malaw2025:348 ogol:12647813,,
 2025-0177,2025,Fase única,,,2025-11-05,,Mighty Wanderers,Ekhaya,,,,,abd,,,,RSSSF,rsssf:malaw2025:349,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 52' due to heavy rain; replayed Dec 7
-2025-0178,2025,Fase única,,,2025-12-07,,Dedza Dynamos,Silver Strikers,0,0,,,,,,,RSSSF,rsssf:malaw2025:350 ogol:12647812,,
+2025-0178,2025,Fase única,,,2025-11-05,,Dedza Dynamos,Silver Strikers,0,0,,,,,,,RSSSF,rsssf:malaw2025:350 ogol:12647812,,
 2025-0179,2025,Fase única,,,2025-11-06,,Blue Eagles de Lilongwe,Nyasa Big Bullets,0,0,,,,,,,RSSSF,rsssf:malaw2025:352 ogol:12647815,,
 2025-0180,2025,Fase única,,,2025-11-06,,Songwe Border United,Creck Sporting,1,1,,,,,,,RSSSF,rsssf:malaw2025:353 ogol:12647814,,
 2025-0181,2025,Fase única,,,2025-11-08,,Mzuzu City Hammers,Moyale Barracks,2,2,,,,,,,RSSSF,rsssf:malaw2025:356 ogol:12647817,,

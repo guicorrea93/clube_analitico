@@ -293,7 +293,7 @@ Gerado por `python coleta/cod-1/importar.py`. Pacote em `data/coleta/cod-1/pacot
 - decidido fora de campo — OC Bukavu Dawa AS Saint-Luc (2003-10-01): awarded 3-0; St Luc did not show
 - decidido fora de campo — FC Saint-Eloi Lupopo AS Saint-Luc (2003-10-26): awarded 3-0, St Luc suspended
 - decidido fora de campo — TS Malekesa AS Vita Club (2003-10-12): awarded 0-3; originally 0-1; Malekesa fielded ineligible player (Bakongolia)
-- decidido fora de campo — AS Saint-Luc SC Cilu (2003-10-19): awarded 0-3
+- decidido fora de campo — AS Saint-Luc SC Cilu (2003-10-19): awarded 0-3; data incerta
 - decidido fora de campo — AS Saint-Luc AS Vita Club (2003-11-09): awarded 0-3
 - W.O./pontos para o mandante — FC Saint-Eloi Lupopo TS Malekesa (2003-11-14): bt; awarded?
 - W.O./pontos para o mandante — AS Saint-Luc TS Malekesa (2003-11-16): bt; awarded?

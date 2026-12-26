@@ -386,7 +386,7 @@ ano_inicio da temporada.
 - **Fora do pacote:** os anos sem competição (1940, 1941, 1943, 1952, 1956, 1960, 1969 e 1970), 2000, 2021/22 e a 2026/27 (em andamento); os play-offs de acesso entre clubes da 1ª e da 2ª divisão (1997/98, 2004/05, 2005/06 e 2014/15, como na moz-1); as copas, a 2ª divisão, o campeonato de Rodrigues e as ligas regionais.
 - **Edições sem jogos** (55): 1935, 1936, 1937, 1938, 1939, 1942, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1953, 1954, 1955, 1957, 1958, 1959, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1971, 1972, 1973, 1974, 1975, 1976, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1994/95, 1995/96, 1996/97, 2011, 2011/12.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
+- **Décadas sem cartões** (nenhuma fonte da África traz cartões em lote; ZAM1-028): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
 ## 9. Pendências e próximos passos
@@ -417,7 +417,7 @@ Código em `coleta/mri-1/`:
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
 | `wiki_tabelas.py` | Wikipédia do campeonato de Maurício: as tabelas finais dos artigos de temporada (data/coleta/mri-1/wikipedia/ |
 
-- Fontes baixadas: `data/coleta/mri-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-africa/`.
+- Fontes baixadas: `data/coleta/mri-1/` (uma pasta por fonte: `ogol/`, `rsssf/`, `wikipedia/`).
 - Pacote: `data/coleta/mri-1/pacote/`; relatório: `docs/coleta/mri-1.md`.
 - Refazer do zero (da raiz do clube_analitico, logs no scratchpad):
 
