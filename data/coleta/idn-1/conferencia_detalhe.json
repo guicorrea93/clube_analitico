@@ -458,18 +458,23 @@
 "temporada": "2010/11",
 "difs": [],
 "obs": [
-"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+"a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia em inglês (195) e os 15 que ela não tem, pelo site da PT Liga Indonesia (o placar igual ao da matriz em indonésio); a data de todos é a do site; os 210 fecham a tabela da RSSSF nos 15 clubes",
+"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), com a data do site da PT Liga Indonesia (liga-indonesia.co.id, cópia do Internet Archive); 15 jogo(s) que a matriz em inglês não tem, pelo site (o placar confere com a matriz da Wikipédia em indonésio)"
 ],
-"conf": {},
-"fonte_jogos": "Wikipédia",
-"formato": "pontos corridos, 15 clubes (jogos incompletos)"
+"conf": {
+"Wikipédia": [
+194,
+0
+]
+},
+"fonte_jogos": "Wikipédia + site da liga",
+"formato": "pontos corridos, 15 clubes"
 },
 {
 "temporada": "2011/12",
 "difs": [
+"2012-06-25 Persela Lamongan 6-1 Gresik United (Wikipédia 6-2)",
 "tabela, Persiwa Wamena: RSSSF {'jogos': 34, 'vitorias': 19, 'empates': 4, 'derrotas': 11, 'gols_pro': 59, 'gols_contra': 41}, jogos {'jogos': 34, 'vitorias': 19, 'empates': 4, 'derrotas': 11, 'gols_pro': 60, 'gols_contra': 42}",
-"tabela, Persela Lamongan: RSSSF {'jogos': 34, 'vitorias': 15, 'empates': 11, 'derrotas': 8, 'gols_pro': 58, 'gols_contra': 42}, jogos {'jogos': 34, 'vitorias': 15, 'empates': 11, 'derrotas': 8, 'gols_pro': 58, 'gols_contra': 43}",
-"tabela, Gresik United: RSSSF {'jogos': 34, 'vitorias': 11, 'empates': 5, 'derrotas': 18, 'gols_pro': 35, 'gols_contra': 69}, jogos {'jogos': 34, 'vitorias': 11, 'empates': 5, 'derrotas': 18, 'gols_pro': 36, 'gols_contra': 69}",
 "tabela, PSAP Sigli: RSSSF {'jogos': 34, 'vitorias': 6, 'empates': 9, 'derrotas': 19, 'gols_pro': 32, 'gols_contra': 65}, jogos {'jogos': 34, 'vitorias': 6, 'empates': 9, 'derrotas': 19, 'gols_pro': 33, 'gols_contra': 66}",
 "tabela RSSSF x Wikipédia, Persiwa Wamena: 34 19-4-11 59-41 x 34 19-4-11 60-42",
 "tabela RSSSF x Wikipédia, Persela Lamongan: 34 15-11-8 58-42 x 34 15-11-8 58-43",
@@ -478,11 +483,17 @@
 ],
 "obs": [
 "dualismo de 2011 a 2013: a ISL (esta, a que a RSSSF conta como 1ª divisão, com o Sriwijaya campeão) correu ao lado da LPI (Liga Prima Indonesia, reconhecida pela PSSI na época), que teve o Semen Padang como campeão e o Persebaya 1927 como vice; a LPI fica fora do pacote",
-"a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, igual à tabela da Wikipédia, que dá 1 gol a mais a favor e contra ao Persiwa Wamena e ao PSAP Sigli, 1 a mais contra ao Persela Lamongan e 1 a mais a favor ao Gresik United do que a tabela da RSSSF; a classificação é a da RSSSF",
-"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data"
+"a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, com a data do site da PT Liga Indonesia (a mesma do transfermarkt nos 306); Persela Lamongan x Gresik United fica com o 6-1 do site, que fecha a tabela da RSSSF (a matriz e o transfermarkt dão 6-2); a matriz, o site e o transfermarkt dão Persiwa Wamena 4-1 e 0-0 com o PSAP Sigli, e a tabela da RSSSF tem 1 gol a menos a favor e contra nos dois (59-41 e 32-65): fica o placar das três fontes, e a classificação é a da RSSSF",
+"Persela Lamongan x Gresik United: placar do site da PT Liga Indonesia (6-1; a matriz da Wikipédia dá 6-2, o transfermarkt 6-2), que fecha a tabela da RSSSF",
+"jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), com a data do site da PT Liga Indonesia (liga-indonesia.co.id, cópia do Internet Archive), a mesma do transfermarkt em 306 jogos"
 ],
-"conf": {},
-"fonte_jogos": "Wikipédia",
+"conf": {
+"Wikipédia": [
+305,
+1
+]
+},
+"fonte_jogos": "Wikipédia + site da liga",
 "formato": "pontos corridos, 18 clubes"
 },
 {

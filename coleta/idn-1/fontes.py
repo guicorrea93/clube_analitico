@@ -10,7 +10,10 @@ a da lista de campeões da RSSSF ("1979/80", "1990/92", "2007", "2023/24"). Cóp
 - ogol(tp): jogos do calendário do ogol (2008/09, 2009/10 e de 2017 em diante; só a liga; sem os sem placar, como os
   "ANU" anulados de 2020); a edição do ogol pelo rótulo do seletor, com OGOL_ROTULO onde o rótulo não é a temporada;
   a hora vai para a da cidade do mandante (hora_ogol), menos em SEM_HORA_OGOL;
-- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+- wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py);
+  wiki_resultados_id(tp): a matriz do artigo em indonésio (2010/11);
+- site_liga(tp), tm_calendario(tp): os jogos do site da PT Liga Indonesia (data, placar, número do jogo) e o calendário do
+  transfermarkt (data, rodada), gravados pelo site_liga.py (2010/11 e 2011/12; o transfermarkt só 2011/12).
 """
 from __future__ import annotations
 
@@ -262,3 +265,30 @@ def wiki_tabela(tp: str) -> list[dict]:
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return wiki.resultados(tp)
+
+
+def wiki_resultados_id(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
+    return wiki.resultados_id(tp)
+
+
+def site_liga(tp: str) -> dict[tuple[str, str], dict]:
+    """(mandante, visitante) -> {"np", "data", "gm", "gv"} do site da PT Liga Indonesia (site_liga.py; 2010/11 e
+    2011/12)."""
+    arq = DADOS / "site_liga" / f"{tp.replace('/', '-')}.json"
+    if not arq.exists():
+        return {}
+    saida = {}
+    for x in json.loads(arq.read_text(encoding="utf-8")):
+        k = (_c(x["m"], tp), _c(x["v"], tp))
+        assert k not in saida, (tp, k)
+        saida[k] = x
+    return saida
+
+
+def tm_calendario(tp: str) -> dict[tuple[str, str], dict]:
+    """(mandante, visitante) -> {"data", "gm", "gv", "rodada"} do calendário do transfermarkt (site_liga.py; 2011/12)."""
+    s = {"2011/12": 2011}.get(tp)
+    arq = DADOS / "transfermarkt" / f"calendario_{s}.json"
+    if not s or not arq.exists():
+        return {}
+    return {(_c(x["m"], tp), _c(x["v"], tp)): x for x in json.loads(arq.read_text(encoding="utf-8"))}

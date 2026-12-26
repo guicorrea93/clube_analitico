@@ -3,7 +3,8 @@
 - CONSERTA_TEXTO: erros de digitação e trechos fora do lugar da página da RSSSF, corrigidos antes da leitura (no texto
   da página, antes de ler_rsssf._formatos): chave (temporada, nº) -> (texto da página, texto corrigido, motivo).
 - OGOL_CORRIGE: clubes com o nome errado no calendário do ogol: chave (temporada, nome no ogol) -> {"clube", "motivo"}.
-- AWD: jogos decididos fora de campo: chave (temporada, mandante, visitante) -> {"gm", "gv", "campo", "motivo"}.
+- AWD: jogos decididos fora de campo: chave (temporada, mandante, visitante) -> {"gm", "gv", "campo", "motivo"} (nos jogos
+  do ogol e, em 2010/11 e 2011/12, nos da matriz da Wikipédia: importar.pelo_site).
 - JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
   ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
@@ -61,7 +62,13 @@ CONSERTA_TEXTO: dict = {
                      "a tabela do grupo Barat (oeste) do \"Final-8\" vem com o título \"Group B\""),
 }
 OGOL_CORRIGE: dict = {}
-AWD: dict = {}
+AWD: dict = {
+    ("2010/11", "PSPS Pekanbaru", "Persiwa Wamena"): {
+        "gm": 0, "gv": 3, "campo": None,
+        "motivo": "jogo não realizado, dado ao Persiwa por 3-0 (nota da matriz da Wikipédia em inglês: \"awarded to Persiwa "
+                  "by a score of 3-0 after PSPS were unable to conduct the match\"; o site da PT Liga Indonesia dá 0-3, "
+                  "em 11/04/2011)"},
+}
 JOGO_CORRIGE: dict = {}
 AWD_SEM_GOLS: set = set()
 SEM_DATA_RODADA: dict = {}
@@ -87,9 +94,14 @@ TABELA_RSSSF: dict = {
                "não tem a matriz); ficam os jogos e a tabela da RSSSF",
     "2008/09": "o ogol dá outros placares em 17 jogos, quase todos das duas últimas rodadas (junho de 2009); a RSSSF e a matriz "
                "da Wikipédia batem nos 306 jogos e fecham a tabela: ficam os da RSSSF",
-    "2011/12": "a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, igual à tabela da Wikipédia, que dá 1 gol a "
-               "mais a favor e contra ao Persiwa Wamena e ao PSAP Sigli, 1 a mais contra ao Persela Lamongan e 1 a mais a "
-               "favor ao Gresik United do que a tabela da RSSSF; a classificação é a da RSSSF",
+    "2011/12": "a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, com a data do site da PT Liga Indonesia (a "
+               "mesma do transfermarkt nos 306); Persela Lamongan x Gresik United fica com o 6-1 do site, que fecha a tabela "
+               "da RSSSF (a matriz e o transfermarkt dão 6-2); a matriz, o site e o transfermarkt dão Persiwa Wamena 4-1 e "
+               "0-0 com o PSAP Sigli, e a tabela da RSSSF tem 1 gol a menos a favor e contra nos dois (59-41 e 32-65): "
+               "fica o placar das três fontes, e a classificação é a da RSSSF",
+    "2010/11": "a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia em inglês (195) e os 15 que ela não tem, "
+               "pelo site da PT Liga Indonesia (o placar igual ao da matriz em indonésio); a data de todos é a do site; os "
+               "210 fecham a tabela da RSSSF nos 15 clubes",
     "2016": "a matriz da Wikipédia dá Persela 3-3 Semen Padang (08/10/2016) e Perseru 2-0 Persiba Balikpapan (06/12/2016); a "
             "RSSSF dá 0-0 e 3-0, que fecham a tabela dela: ficam os da RSSSF",
     "2017": "a tabela da Wikipédia dá 2 gols a mais ao Persija, 2 a mais contra o Persib e 1 a menos contra o Semen Padang do que "

@@ -1,0 +1,2450 @@
+[
+{
+"data": "2011-12-01",
+"m": "Persija Jakarta",
+"v": "Deltras FC",
+"gm": 1,
+"gv": 0,
+"rodada": 1
+},
+{
+"data": "2011-12-01",
+"m": "Persipura Jayapura",
+"v": "Persiba Balikpapan",
+"gm": 3,
+"gv": 3,
+"rodada": 1
+},
+{
+"data": "2011-12-01",
+"m": "Persiwa Wamena",
+"v": "Gresik United FC",
+"gm": 4,
+"gv": 2,
+"rodada": 1
+},
+{
+"data": "2011-12-01",
+"m": "PSPS Pekanbaru",
+"v": "Persidafon Dafonsoro",
+"gm": 4,
+"gv": 1,
+"rodada": 1
+},
+{
+"data": "2011-12-03",
+"m": "Pelita Jaya Karawang",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 3,
+"rodada": 1
+},
+{
+"data": "2011-12-03",
+"m": "PERSIB Bandung",
+"v": "Persiram Raja Ampat",
+"gm": 3,
+"gv": 2,
+"rodada": 1
+},
+{
+"data": "2011-12-04",
+"m": "PSAP Sigli",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 2,
+"rodada": 1
+},
+{
+"data": "2011-12-04",
+"m": "PSMS Medan",
+"v": "PS Mitra Kukar",
+"gm": 1,
+"gv": 1,
+"rodada": 1
+},
+{
+"data": "2011-12-06",
+"m": "Arema Indonesia",
+"v": "Persela Lamongan",
+"gm": 0,
+"gv": 1,
+"rodada": 1
+},
+{
+"data": "2011-12-05",
+"m": "Persija Jakarta",
+"v": "Persidafon Dafonsoro",
+"gm": 0,
+"gv": 0,
+"rodada": 2
+},
+{
+"data": "2011-12-05",
+"m": "PSPS Pekanbaru",
+"v": "Deltras FC",
+"gm": 0,
+"gv": 1,
+"rodada": 2
+},
+{
+"data": "2011-12-05",
+"m": "Persipura Jayapura",
+"v": "Gresik United FC",
+"gm": 3,
+"gv": 1,
+"rodada": 2
+},
+{
+"data": "2011-12-05",
+"m": "Persiwa Wamena",
+"v": "Persiba Balikpapan",
+"gm": 2,
+"gv": 0,
+"rodada": 2
+},
+{
+"data": "2011-12-07",
+"m": "Pelita Jaya Karawang",
+"v": "Persiram Raja Ampat",
+"gm": 2,
+"gv": 1,
+"rodada": 2
+},
+{
+"data": "2011-12-07",
+"m": "PERSIB Bandung",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 0,
+"rodada": 2
+},
+{
+"data": "2011-12-08",
+"m": "PSAP Sigli",
+"v": "PS Mitra Kukar",
+"gm": 2,
+"gv": 3,
+"rodada": 2
+},
+{
+"data": "2011-12-08",
+"m": "PSMS Medan",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 0,
+"rodada": 2
+},
+{
+"data": "2011-12-10",
+"m": "Gresik United FC",
+"v": "Persela Lamongan",
+"gm": 3,
+"gv": 2,
+"rodada": 2
+},
+{
+"data": "2011-12-10",
+"m": "Persiba Balikpapan",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 1,
+"rodada": 3
+},
+{
+"data": "2011-12-11",
+"m": "Sriwijaya FC",
+"v": "PSPS Pekanbaru",
+"gm": 2,
+"gv": 1,
+"rodada": 3
+},
+{
+"data": "2011-12-11",
+"m": "Persiram Raja Ampat",
+"v": "Persija Jakarta",
+"gm": 0,
+"gv": 6,
+"rodada": 3
+},
+{
+"data": "2011-12-12",
+"m": "Persidafon Dafonsoro",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 1,
+"rodada": 3
+},
+{
+"data": "2011-12-12",
+"m": "Deltras FC",
+"v": "PERSIB Bandung",
+"gm": 0,
+"gv": 0,
+"rodada": 3
+},
+{
+"data": "2011-12-13",
+"m": "PS Mitra Kukar",
+"v": "Persiwa Wamena",
+"gm": 6,
+"gv": 1,
+"rodada": 3
+},
+{
+"data": "2011-12-13",
+"m": "Persisam Putra Samarinda",
+"v": "Persipura Jayapura",
+"gm": 3,
+"gv": 1,
+"rodada": 3
+},
+{
+"data": "2011-12-14",
+"m": "Persiba Balikpapan",
+"v": "Persela Lamongan",
+"gm": 0,
+"gv": 0,
+"rodada": 3
+},
+{
+"data": "2011-12-15",
+"m": "Persiram Raja Ampat",
+"v": "PSPS Pekanbaru",
+"gm": 1,
+"gv": 2,
+"rodada": 3
+},
+{
+"data": "2011-12-17",
+"m": "Persidafon Dafonsoro",
+"v": "PERSIB Bandung",
+"gm": 2,
+"gv": 2,
+"rodada": 4
+},
+{
+"data": "2011-12-17",
+"m": "PS Mitra Kukar",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 2,
+"rodada": 4
+},
+{
+"data": "2011-12-17",
+"m": "Gresik United FC",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 0,
+"rodada": 4
+},
+{
+"data": "2011-12-18",
+"m": "Persisam Putra Samarinda",
+"v": "Persiwa Wamena",
+"gm": 2,
+"gv": 0,
+"rodada": 4
+},
+{
+"data": "2011-12-18",
+"m": "Sriwijaya FC",
+"v": "Persija Jakarta",
+"gm": 2,
+"gv": 1,
+"rodada": 4
+},
+{
+"data": "2011-12-19",
+"m": "Deltras FC",
+"v": "Pelita Jaya Karawang",
+"gm": 2,
+"gv": 0,
+"rodada": 4
+},
+{
+"data": "2012-01-03",
+"m": "PSPS Pekanbaru",
+"v": "Persisam Putra Samarinda",
+"gm": 2,
+"gv": 1,
+"rodada": 4
+},
+{
+"data": "2012-01-04",
+"m": "Persela Lamongan",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 1,
+"rodada": 4
+},
+{
+"data": "2012-01-04",
+"m": "Arema Indonesia",
+"v": "Persiram Raja Ampat",
+"gm": 2,
+"gv": 2,
+"rodada": 4
+},
+{
+"data": "2012-01-05",
+"m": "PERSIB Bandung",
+"v": "PSAP Sigli",
+"gm": 1,
+"gv": 1,
+"rodada": 5
+},
+{
+"data": "2012-01-05",
+"m": "Persipura Jayapura",
+"v": "Persidafon Dafonsoro",
+"gm": 3,
+"gv": 1,
+"rodada": 5
+},
+{
+"data": "2012-01-05",
+"m": "Pelita Jaya Karawang",
+"v": "PSMS Medan",
+"gm": 2,
+"gv": 2,
+"rodada": 5
+},
+{
+"data": "2012-01-05",
+"m": "Persiwa Wamena",
+"v": "Deltras FC",
+"gm": 2,
+"gv": 1,
+"rodada": 5
+},
+{
+"data": "2012-01-06",
+"m": "Persiba Balikpapan",
+"v": "Gresik United FC",
+"gm": 4,
+"gv": 2,
+"rodada": 5
+},
+{
+"data": "2012-01-07",
+"m": "PSPS Pekanbaru",
+"v": "PS Mitra Kukar",
+"gm": 3,
+"gv": 1,
+"rodada": 5
+},
+{
+"data": "2012-01-08",
+"m": "Persela Lamongan",
+"v": "Persiram Raja Ampat",
+"gm": 5,
+"gv": 1,
+"rodada": 5
+},
+{
+"data": "2012-01-08",
+"m": "Arema Indonesia",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 5,
+"rodada": 5
+},
+{
+"data": "2012-01-09",
+"m": "Persiwa Wamena",
+"v": "Persidafon Dafonsoro",
+"gm": 3,
+"gv": 0,
+"rodada": 5
+},
+{
+"data": "2012-01-09",
+"m": "Persipura Jayapura",
+"v": "Deltras FC",
+"gm": 2,
+"gv": 1,
+"rodada": 6
+},
+{
+"data": "2012-01-09",
+"m": "Pelita Jaya Karawang",
+"v": "PSAP Sigli",
+"gm": 5,
+"gv": 2,
+"rodada": 6
+},
+{
+"data": "2012-01-09",
+"m": "PERSIB Bandung",
+"v": "PSMS Medan",
+"gm": 3,
+"gv": 1,
+"rodada": 6
+},
+{
+"data": "2012-01-12",
+"m": "Sriwijaya FC",
+"v": "Gresik United FC",
+"gm": 3,
+"gv": 0,
+"rodada": 6
+},
+{
+"data": "2012-01-13",
+"m": "Persisam Putra Samarinda",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 4,
+"rodada": 6
+},
+{
+"data": "2012-01-13",
+"m": "Persidafon Dafonsoro",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 1,
+"rodada": 6
+},
+{
+"data": "2012-01-14",
+"m": "Deltras FC",
+"v": "Persela Lamongan",
+"gm": 1,
+"gv": 0,
+"rodada": 6
+},
+{
+"data": "2012-01-14",
+"m": "PS Mitra Kukar",
+"v": "PERSIB Bandung",
+"gm": 3,
+"gv": 0,
+"rodada": 6
+},
+{
+"data": "2012-01-15",
+"m": "PSPS Pekanbaru",
+"v": "Persija Jakarta",
+"gm": 0,
+"gv": 2,
+"rodada": 6
+},
+{
+"data": "2012-01-15",
+"m": "PSMS Medan",
+"v": "Persiwa Wamena",
+"gm": 1,
+"gv": 1,
+"rodada": 7
+},
+{
+"data": "2012-01-15",
+"m": "PSAP Sigli",
+"v": "Persipura Jayapura",
+"gm": 0,
+"gv": 1,
+"rodada": 7
+},
+{
+"data": "2012-01-15",
+"m": "Sriwijaya FC",
+"v": "Persiba Balikpapan",
+"gm": 5,
+"gv": 1,
+"rodada": 7
+},
+{
+"data": "2012-01-16",
+"m": "Persiram Raja Ampat",
+"v": "Gresik United FC",
+"gm": 1,
+"gv": 1,
+"rodada": 7
+},
+{
+"data": "2012-01-17",
+"m": "Persisam Putra Samarinda",
+"v": "PERSIB Bandung",
+"gm": 2,
+"gv": 1,
+"rodada": 7
+},
+{
+"data": "2012-01-17",
+"m": "PS Mitra Kukar",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 0,
+"rodada": 7
+},
+{
+"data": "2012-01-18",
+"m": "Persidafon Dafonsoro",
+"v": "Persela Lamongan",
+"gm": 4,
+"gv": 5,
+"rodada": 7
+},
+{
+"data": "2012-01-18",
+"m": "PSAP Sigli",
+"v": "Persiwa Wamena",
+"gm": 0,
+"gv": 0,
+"rodada": 7
+},
+{
+"data": "2012-01-18",
+"m": "Deltras FC",
+"v": "Arema Indonesia",
+"gm": 3,
+"gv": 3,
+"rodada": 7
+},
+{
+"data": "2012-01-18",
+"m": "PSMS Medan",
+"v": "Persipura Jayapura",
+"gm": 0,
+"gv": 0,
+"rodada": 8
+},
+{
+"data": "2012-01-21",
+"m": "Gresik United FC",
+"v": "PS Mitra Kukar",
+"gm": 1,
+"gv": 2,
+"rodada": 8
+},
+{
+"data": "2012-01-21",
+"m": "Persiba Balikpapan",
+"v": "Persisam Putra Samarinda",
+"gm": 3,
+"gv": 2,
+"rodada": 8
+},
+{
+"data": "2012-01-22",
+"m": "Persela Lamongan",
+"v": "PSAP Sigli",
+"gm": 2,
+"gv": 0,
+"rodada": 8
+},
+{
+"data": "2012-01-22",
+"m": "Arema Indonesia",
+"v": "PSMS Medan",
+"gm": 2,
+"gv": 1,
+"rodada": 8
+},
+{
+"data": "2012-01-23",
+"m": "Pelita Jaya Karawang",
+"v": "Persija Jakarta",
+"gm": 0,
+"gv": 2,
+"rodada": 8
+},
+{
+"data": "2012-01-24",
+"m": "Persiwa Wamena",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 0,
+"rodada": 8
+},
+{
+"data": "2012-01-24",
+"m": "Persipura Jayapura",
+"v": "Persiram Raja Ampat",
+"gm": 3,
+"gv": 1,
+"rodada": 8
+},
+{
+"data": "2012-01-24",
+"m": "PERSIB Bandung",
+"v": "PSPS Pekanbaru",
+"gm": 2,
+"gv": 1,
+"rodada": 8
+},
+{
+"data": "2012-01-25",
+"m": "Persiba Balikpapan",
+"v": "PS Mitra Kukar",
+"gm": 3,
+"gv": 1,
+"rodada": 9
+},
+{
+"data": "2012-01-26",
+"m": "Persidafon Dafonsoro",
+"v": "Deltras FC",
+"gm": 2,
+"gv": 1,
+"rodada": 9
+},
+{
+"data": "2012-01-26",
+"m": "Gresik United FC",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 1,
+"rodada": 9
+},
+{
+"data": "2012-01-28",
+"m": "Persipura Jayapura",
+"v": "Sriwijaya FC",
+"gm": 2,
+"gv": 1,
+"rodada": 9
+},
+{
+"data": "2012-01-28",
+"m": "Persiwa Wamena",
+"v": "Persiram Raja Ampat",
+"gm": 3,
+"gv": 0,
+"rodada": 9
+},
+{
+"data": "2012-01-28",
+"m": "Pelita Jaya Karawang",
+"v": "PSPS Pekanbaru",
+"gm": 4,
+"gv": 1,
+"rodada": 9
+},
+{
+"data": "2012-01-28",
+"m": "Arema Indonesia",
+"v": "PSAP Sigli",
+"gm": 0,
+"gv": 0,
+"rodada": 9
+},
+{
+"data": "2012-01-29",
+"m": "PERSIB Bandung",
+"v": "Persija Jakarta",
+"gm": 1,
+"gv": 0,
+"rodada": 9
+},
+{
+"data": "2012-02-01",
+"m": "Persisam Putra Samarinda",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 0,
+"rodada": 9
+},
+{
+"data": "2012-02-02",
+"m": "PSAP Sigli",
+"v": "Persiba Balikpapan",
+"gm": 1,
+"gv": 1,
+"rodada": 10
+},
+{
+"data": "2012-02-02",
+"m": "PS Mitra Kukar",
+"v": "Persela Lamongan",
+"gm": 2,
+"gv": 0,
+"rodada": 10
+},
+{
+"data": "2012-02-02",
+"m": "PSMS Medan",
+"v": "Gresik United FC",
+"gm": 0,
+"gv": 1,
+"rodada": 10
+},
+{
+"data": "2012-02-03",
+"m": "Persija Jakarta",
+"v": "Persiwa Wamena",
+"gm": 1,
+"gv": 2,
+"rodada": 10
+},
+{
+"data": "2012-02-03",
+"m": "PSPS Pekanbaru",
+"v": "Persipura Jayapura",
+"gm": 2,
+"gv": 2,
+"rodada": 10
+},
+{
+"data": "2012-02-04",
+"m": "Persiram Raja Ampat",
+"v": "Deltras FC",
+"gm": 3,
+"gv": 1,
+"rodada": 10
+},
+{
+"data": "2012-02-04",
+"m": "Sriwijaya FC",
+"v": "Persidafon Dafonsoro",
+"gm": 5,
+"gv": 0,
+"rodada": 10
+},
+{
+"data": "2012-02-05",
+"m": "Pelita Jaya Karawang",
+"v": "PERSIB Bandung",
+"gm": 1,
+"gv": 3,
+"rodada": 10
+},
+{
+"data": "2012-02-05",
+"m": "PS Mitra Kukar",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 2,
+"rodada": 10
+},
+{
+"data": "2012-02-06",
+"m": "PSAP Sigli",
+"v": "Gresik United FC",
+"gm": 1,
+"gv": 0,
+"rodada": 11
+},
+{
+"data": "2012-02-06",
+"m": "Persisam Putra Samarinda",
+"v": "Persela Lamongan",
+"gm": 0,
+"gv": 1,
+"rodada": 11
+},
+{
+"data": "2012-02-06",
+"m": "PSMS Medan",
+"v": "Persiba Balikpapan",
+"gm": 4,
+"gv": 1,
+"rodada": 11
+},
+{
+"data": "2012-02-07",
+"m": "Persija Jakarta",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 0,
+"rodada": 11
+},
+{
+"data": "2012-02-07",
+"m": "PSPS Pekanbaru",
+"v": "Persiwa Wamena",
+"gm": 2,
+"gv": 0,
+"rodada": 11
+},
+{
+"data": "2012-02-08",
+"m": "Sriwijaya FC",
+"v": "Deltras FC",
+"gm": 3,
+"gv": 1,
+"rodada": 11
+},
+{
+"data": "2012-02-09",
+"m": "Persiram Raja Ampat",
+"v": "Persidafon Dafonsoro",
+"gm": 5,
+"gv": 2,
+"rodada": 11
+},
+{
+"data": "2012-02-11",
+"m": "PSAP Sigli",
+"v": "PSMS Medan",
+"gm": 2,
+"gv": 1,
+"rodada": 11
+},
+{
+"data": "2012-02-14",
+"m": "Gresik United FC",
+"v": "Deltras FC",
+"gm": 2,
+"gv": 1,
+"rodada": 11
+},
+{
+"data": "2012-02-14",
+"m": "Persiba Balikpapan",
+"v": "Persidafon Dafonsoro",
+"gm": 1,
+"gv": 2,
+"rodada": 12
+},
+{
+"data": "2012-02-15",
+"m": "Persela Lamongan",
+"v": "Persija Jakarta",
+"gm": 2,
+"gv": 2,
+"rodada": 12
+},
+{
+"data": "2012-02-16",
+"m": "PSMS Medan",
+"v": "Persiram Raja Ampat",
+"gm": 1,
+"gv": 0,
+"rodada": 12
+},
+{
+"data": "2012-02-16",
+"m": "PSAP Sigli",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 1,
+"rodada": 12
+},
+{
+"data": "2012-02-16",
+"m": "Arema Indonesia",
+"v": "PSPS Pekanbaru",
+"gm": 2,
+"gv": 0,
+"rodada": 12
+},
+{
+"data": "2012-02-17",
+"m": "Persisam Putra Samarinda",
+"v": "PS Mitra Kukar",
+"gm": 1,
+"gv": 2,
+"rodada": 12
+},
+{
+"data": "2012-02-18",
+"m": "Gresik United FC",
+"v": "Persidafon Dafonsoro",
+"gm": 3,
+"gv": 2,
+"rodada": 12
+},
+{
+"data": "2012-02-18",
+"m": "Persiba Balikpapan",
+"v": "Deltras FC",
+"gm": 4,
+"gv": 1,
+"rodada": 12
+},
+{
+"data": "2012-02-19",
+"m": "Persela Lamongan",
+"v": "PSPS Pekanbaru",
+"gm": 3,
+"gv": 1,
+"rodada": 12
+},
+{
+"data": "2012-02-19",
+"m": "Arema Indonesia",
+"v": "Persija Jakarta",
+"gm": 1,
+"gv": 1,
+"rodada": 13
+},
+{
+"data": "2012-02-20",
+"m": "PSMS Medan",
+"v": "Sriwijaya FC",
+"gm": 0,
+"gv": 0,
+"rodada": 13
+},
+{
+"data": "2012-02-20",
+"m": "PSAP Sigli",
+"v": "Persiram Raja Ampat",
+"gm": 0,
+"gv": 0,
+"rodada": 13
+},
+{
+"data": "2012-02-23",
+"m": "Persiwa Wamena",
+"v": "PERSIB Bandung",
+"gm": 3,
+"gv": 0,
+"rodada": 13
+},
+{
+"data": "2012-02-26",
+"m": "Persija Jakarta",
+"v": "Persisam Putra Samarinda",
+"gm": 0,
+"gv": 0,
+"rodada": 13
+},
+{
+"data": "2012-02-27",
+"m": "Persipura Jayapura",
+"v": "PERSIB Bandung",
+"gm": 4,
+"gv": 0,
+"rodada": 13
+},
+{
+"data": "2012-02-28",
+"m": "Persela Lamongan",
+"v": "PSMS Medan",
+"gm": 2,
+"gv": 1,
+"rodada": 13
+},
+{
+"data": "2012-02-28",
+"m": "Persiwa Wamena",
+"v": "Pelita Jaya Karawang",
+"gm": 4,
+"gv": 2,
+"rodada": 13
+},
+{
+"data": "2012-03-01",
+"m": "Persija Jakarta",
+"v": "PS Mitra Kukar",
+"gm": 1,
+"gv": 1,
+"rodada": 13
+},
+{
+"data": "2012-03-03",
+"m": "Persidafon Dafonsoro",
+"v": "PSAP Sigli",
+"gm": 4,
+"gv": 2,
+"rodada": 14
+},
+{
+"data": "2012-03-03",
+"m": "Persipura Jayapura",
+"v": "Pelita Jaya Karawang",
+"gm": 2,
+"gv": 1,
+"rodada": 14
+},
+{
+"data": "2012-03-03",
+"m": "Sriwijaya FC",
+"v": "Persisam Putra Samarinda",
+"gm": 3,
+"gv": 1,
+"rodada": 14
+},
+{
+"data": "2012-03-03",
+"m": "Deltras FC",
+"v": "PSMS Medan",
+"gm": 0,
+"gv": 1,
+"rodada": 14
+},
+{
+"data": "2012-03-04",
+"m": "Persija Jakarta",
+"v": "Persiba Balikpapan",
+"gm": 4,
+"gv": 0,
+"rodada": 14
+},
+{
+"data": "2012-03-06",
+"m": "PSPS Pekanbaru",
+"v": "Gresik United FC",
+"gm": 3,
+"gv": 0,
+"rodada": 14
+},
+{
+"data": "2012-03-07",
+"m": "Persidafon Dafonsoro",
+"v": "PSMS Medan",
+"gm": 4,
+"gv": 1,
+"rodada": 14
+},
+{
+"data": "2012-03-07",
+"m": "Deltras FC",
+"v": "PSAP Sigli",
+"gm": 2,
+"gv": 1,
+"rodada": 14
+},
+{
+"data": "2012-03-08",
+"m": "Sriwijaya FC",
+"v": "PS Mitra Kukar",
+"gm": 4,
+"gv": 3,
+"rodada": 14
+},
+{
+"data": "2012-03-10",
+"m": "PSPS Pekanbaru",
+"v": "Persiba Balikpapan",
+"gm": 0,
+"gv": 0,
+"rodada": 15
+},
+{
+"data": "2012-03-10",
+"m": "Persiram Raja Ampat",
+"v": "Persisam Putra Samarinda",
+"gm": 0,
+"gv": 0,
+"rodada": 15
+},
+{
+"data": "2012-03-11",
+"m": "PERSIB Bandung",
+"v": "Persela Lamongan",
+"gm": 1,
+"gv": 1,
+"rodada": 15
+},
+{
+"data": "2012-03-11",
+"m": "Pelita Jaya Karawang",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 1,
+"rodada": 15
+},
+{
+"data": "2012-03-12",
+"m": "Persipura Jayapura",
+"v": "Persiwa Wamena",
+"gm": 1,
+"gv": 1,
+"rodada": 15
+},
+{
+"data": "2012-03-13",
+"m": "Persija Jakarta",
+"v": "Gresik United FC",
+"gm": 2,
+"gv": 0,
+"rodada": 15
+},
+{
+"data": "2012-03-14",
+"m": "Pelita Jaya Karawang",
+"v": "Persela Lamongan",
+"gm": 1,
+"gv": 0,
+"rodada": 15
+},
+{
+"data": "2012-03-15",
+"m": "PERSIB Bandung",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 0,
+"rodada": 15
+},
+{
+"data": "2012-03-17",
+"m": "PS Mitra Kukar",
+"v": "Deltras FC",
+"gm": 1,
+"gv": 0,
+"rodada": 15
+},
+{
+"data": "2012-03-17",
+"m": "Sriwijaya FC",
+"v": "Persiram Raja Ampat",
+"gm": 1,
+"gv": 0,
+"rodada": 16
+},
+{
+"data": "2012-03-18",
+"m": "Persisam Putra Samarinda",
+"v": "Persidafon Dafonsoro",
+"gm": 3,
+"gv": 0,
+"rodada": 16
+},
+{
+"data": "2012-03-18",
+"m": "Persiba Balikpapan",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 1,
+"rodada": 16
+},
+{
+"data": "2012-03-19",
+"m": "Gresik United FC",
+"v": "PERSIB Bandung",
+"gm": 2,
+"gv": 0,
+"rodada": 16
+},
+{
+"data": "2012-03-21",
+"m": "PS Mitra Kukar",
+"v": "Persidafon Dafonsoro",
+"gm": 0,
+"gv": 1,
+"rodada": 16
+},
+{
+"data": "2012-03-22",
+"m": "Persisam Putra Samarinda",
+"v": "Deltras FC",
+"gm": 1,
+"gv": 1,
+"rodada": 16
+},
+{
+"data": "2012-03-24",
+"m": "Gresik United FC",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 6,
+"rodada": 16
+},
+{
+"data": "2012-03-24",
+"m": "Persiba Balikpapan",
+"v": "PERSIB Bandung",
+"gm": 2,
+"gv": 1,
+"rodada": 16
+},
+{
+"data": "2012-03-25",
+"m": "Persela Lamongan",
+"v": "Persiwa Wamena",
+"gm": 2,
+"gv": 2,
+"rodada": 16
+},
+{
+"data": "2012-03-25",
+"m": "PSAP Sigli",
+"v": "Persija Jakarta",
+"gm": 1,
+"gv": 0,
+"rodada": 17
+},
+{
+"data": "2012-03-25",
+"m": "Arema Indonesia",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 2,
+"rodada": 17
+},
+{
+"data": "2012-03-27",
+"m": "Persiram Raja Ampat",
+"v": "PS Mitra Kukar",
+"gm": 2,
+"gv": 1,
+"rodada": 17
+},
+{
+"data": "2012-03-27",
+"m": "PSMS Medan",
+"v": "PSPS Pekanbaru",
+"gm": 3,
+"gv": 1,
+"rodada": 17
+},
+{
+"data": "2012-03-28",
+"m": "Persela Lamongan",
+"v": "Persipura Jayapura",
+"gm": 0,
+"gv": 0,
+"rodada": 17
+},
+{
+"data": "2012-03-29",
+"m": "Arema Indonesia",
+"v": "Persiwa Wamena",
+"gm": 2,
+"gv": 1,
+"rodada": 17
+},
+{
+"data": "2012-03-30",
+"m": "Persiram Raja Ampat",
+"v": "Persiba Balikpapan",
+"gm": 1,
+"gv": 0,
+"rodada": 17
+},
+{
+"data": "2012-03-30",
+"m": "PSMS Medan",
+"v": "Persija Jakarta",
+"gm": 3,
+"gv": 3,
+"rodada": 17
+},
+{
+"data": "2012-03-30",
+"m": "PSAP Sigli",
+"v": "PSPS Pekanbaru",
+"gm": 3,
+"gv": 2,
+"rodada": 17
+},
+{
+"data": "2012-04-09",
+"m": "Persiram Raja Ampat",
+"v": "Persela Lamongan",
+"gm": 2,
+"gv": 2,
+"rodada": 18
+},
+{
+"data": "2012-04-09",
+"m": "Persidafon Dafonsoro",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 1,
+"rodada": 18
+},
+{
+"data": "2012-04-09",
+"m": "PSPS Pekanbaru",
+"v": "PSMS Medan",
+"gm": 1,
+"gv": 1,
+"rodada": 18
+},
+{
+"data": "2012-04-11",
+"m": "PERSIB Bandung",
+"v": "Gresik United FC",
+"gm": 1,
+"gv": 0,
+"rodada": 18
+},
+{
+"data": "2012-04-12",
+"m": "Pelita Jaya Karawang",
+"v": "Persiba Balikpapan",
+"gm": 1,
+"gv": 3,
+"rodada": 18
+},
+{
+"data": "2012-04-13",
+"m": "Persipura Jayapura",
+"v": "Persela Lamongan",
+"gm": 2,
+"gv": 1,
+"rodada": 18
+},
+{
+"data": "2012-04-13",
+"m": "Deltras FC",
+"v": "Sriwijaya FC",
+"gm": 0,
+"gv": 1,
+"rodada": 18
+},
+{
+"data": "2012-04-13",
+"m": "Persiwa Wamena",
+"v": "Arema Indonesia",
+"gm": 1,
+"gv": 0,
+"rodada": 18
+},
+{
+"data": "2012-04-14",
+"m": "Persija Jakarta",
+"v": "PSMS Medan",
+"gm": 1,
+"gv": 0,
+"rodada": 18
+},
+{
+"data": "2012-04-14",
+"m": "PSPS Pekanbaru",
+"v": "PSAP Sigli",
+"gm": 3,
+"gv": 0,
+"rodada": 19
+},
+{
+"data": "2012-04-14",
+"m": "Persisam Putra Samarinda",
+"v": "Persiram Raja Ampat",
+"gm": 2,
+"gv": 2,
+"rodada": 19
+},
+{
+"data": "2012-04-15",
+"m": "Pelita Jaya Karawang",
+"v": "Gresik United FC",
+"gm": 4,
+"gv": 0,
+"rodada": 19
+},
+{
+"data": "2012-04-15",
+"m": "PERSIB Bandung",
+"v": "Persiba Balikpapan",
+"gm": 2,
+"gv": 3,
+"rodada": 19
+},
+{
+"data": "2012-04-17",
+"m": "PS Mitra Kukar",
+"v": "Persiram Raja Ampat",
+"gm": 2,
+"gv": 1,
+"rodada": 19
+},
+{
+"data": "2012-04-17",
+"m": "Persiwa Wamena",
+"v": "Persela Lamongan",
+"gm": 1,
+"gv": 0,
+"rodada": 19
+},
+{
+"data": "2012-04-17",
+"m": "Persipura Jayapura",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 1,
+"rodada": 19
+},
+{
+"data": "2012-04-18",
+"m": "Persisam Putra Samarinda",
+"v": "Sriwijaya FC",
+"gm": 0,
+"gv": 1,
+"rodada": 19
+},
+{
+"data": "2012-04-18",
+"m": "Persija Jakarta",
+"v": "PSAP Sigli",
+"gm": 5,
+"gv": 1,
+"rodada": 19
+},
+{
+"data": "2012-04-19",
+"m": "PSMS Medan",
+"v": "Deltras FC",
+"gm": 1,
+"gv": 3,
+"rodada": 20
+},
+{
+"data": "2012-04-21",
+"m": "Persiba Balikpapan",
+"v": "PSPS Pekanbaru",
+"gm": 4,
+"gv": 1,
+"rodada": 20
+},
+{
+"data": "2012-04-21",
+"m": "Persela Lamongan",
+"v": "PERSIB Bandung",
+"gm": 3,
+"gv": 1,
+"rodada": 20
+},
+{
+"data": "2012-04-21",
+"m": "Persiram Raja Ampat",
+"v": "Arema Indonesia",
+"gm": 1,
+"gv": 0,
+"rodada": 20
+},
+{
+"data": "2012-04-22",
+"m": "Gresik United FC",
+"v": "Persija Jakarta",
+"gm": 2,
+"gv": 0,
+"rodada": 20
+},
+{
+"data": "2012-04-22",
+"m": "PS Mitra Kukar",
+"v": "Sriwijaya FC",
+"gm": 0,
+"gv": 1,
+"rodada": 20
+},
+{
+"data": "2012-04-23",
+"m": "PSMS Medan",
+"v": "Persidafon Dafonsoro",
+"gm": 1,
+"gv": 0,
+"rodada": 20
+},
+{
+"data": "2012-04-23",
+"m": "PSAP Sigli",
+"v": "Deltras FC",
+"gm": 0,
+"gv": 1,
+"rodada": 20
+},
+{
+"data": "2012-04-24",
+"m": "Persela Lamongan",
+"v": "Pelita Jaya Karawang",
+"gm": 2,
+"gv": 2,
+"rodada": 20
+},
+{
+"data": "2012-04-24",
+"m": "Persiwa Wamena",
+"v": "Persipura Jayapura",
+"gm": 0,
+"gv": 1,
+"rodada": 21
+},
+{
+"data": "2012-04-25",
+"m": "Arema Indonesia",
+"v": "PERSIB Bandung",
+"gm": 2,
+"gv": 1,
+"rodada": 21
+},
+{
+"data": "2012-04-26",
+"m": "Gresik United FC",
+"v": "PSPS Pekanbaru",
+"gm": 0,
+"gv": 1,
+"rodada": 21
+},
+{
+"data": "2012-04-27",
+"m": "Persiba Balikpapan",
+"v": "Persija Jakarta",
+"gm": 2,
+"gv": 2,
+"rodada": 21
+},
+{
+"data": "2012-04-27",
+"m": "PSAP Sigli",
+"v": "Persidafon Dafonsoro",
+"gm": 2,
+"gv": 1,
+"rodada": 21
+},
+{
+"data": "2012-04-28",
+"m": "Sriwijaya FC",
+"v": "PSMS Medan",
+"gm": 2,
+"gv": 0,
+"rodada": 21
+},
+{
+"data": "2012-04-28",
+"m": "Arema Indonesia",
+"v": "Pelita Jaya Karawang",
+"gm": 3,
+"gv": 2,
+"rodada": 21
+},
+{
+"data": "2012-04-29",
+"m": "PERSIB Bandung",
+"v": "Persipura Jayapura",
+"gm": 0,
+"gv": 1,
+"rodada": 21
+},
+{
+"data": "2012-04-29",
+"m": "PS Mitra Kukar",
+"v": "Persisam Putra Samarinda",
+"gm": 0,
+"gv": 1,
+"rodada": 21
+},
+{
+"data": "2012-04-30",
+"m": "Gresik United FC",
+"v": "Persiram Raja Ampat",
+"gm": 1,
+"gv": 0,
+"rodada": 22
+},
+{
+"data": "2012-05-02",
+"m": "Persija Jakarta",
+"v": "Persela Lamongan",
+"gm": 1,
+"gv": 1,
+"rodada": 22
+},
+{
+"data": "2012-05-02",
+"m": "PSPS Pekanbaru",
+"v": "Arema Indonesia",
+"gm": 1,
+"gv": 0,
+"rodada": 22
+},
+{
+"data": "2012-05-03",
+"m": "Pelita Jaya Karawang",
+"v": "Persipura Jayapura",
+"gm": 3,
+"gv": 2,
+"rodada": 22
+},
+{
+"data": "2012-05-04",
+"m": "Persiba Balikpapan",
+"v": "PSMS Medan",
+"gm": 3,
+"gv": 1,
+"rodada": 22
+},
+{
+"data": "2012-05-04",
+"m": "Persidafon Dafonsoro",
+"v": "Gresik United FC",
+"gm": 3,
+"gv": 0,
+"rodada": 22
+},
+{
+"data": "2012-05-05",
+"m": "PERSIB Bandung",
+"v": "Persiwa Wamena",
+"gm": 3,
+"gv": 0,
+"rodada": 22
+},
+{
+"data": "2012-05-05",
+"m": "Deltras FC",
+"v": "PS Mitra Kukar",
+"gm": 0,
+"gv": 0,
+"rodada": 22
+},
+{
+"data": "2012-05-06",
+"m": "Persija Jakarta",
+"v": "Arema Indonesia",
+"gm": 1,
+"gv": 0,
+"rodada": 22
+},
+{
+"data": "2012-05-06",
+"m": "Sriwijaya FC",
+"v": "PSAP Sigli",
+"gm": 3,
+"gv": 1,
+"rodada": 23
+},
+{
+"data": "2012-05-07",
+"m": "PSPS Pekanbaru",
+"v": "Persela Lamongan",
+"gm": 0,
+"gv": 2,
+"rodada": 23
+},
+{
+"data": "2012-05-08",
+"m": "Persidafon Dafonsoro",
+"v": "Persiram Raja Ampat",
+"gm": 6,
+"gv": 0,
+"rodada": 23
+},
+{
+"data": "2012-05-08",
+"m": "Gresik United FC",
+"v": "PSMS Medan",
+"gm": 2,
+"gv": 2,
+"rodada": 23
+},
+{
+"data": "2012-05-09",
+"m": "Pelita Jaya Karawang",
+"v": "Persiwa Wamena",
+"gm": 2,
+"gv": 1,
+"rodada": 23
+},
+{
+"data": "2012-05-11",
+"m": "Persela Lamongan",
+"v": "PS Mitra Kukar",
+"gm": 2,
+"gv": 1,
+"rodada": 23
+},
+{
+"data": "2012-05-12",
+"m": "Persiba Balikpapan",
+"v": "PSAP Sigli",
+"gm": 1,
+"gv": 1,
+"rodada": 23
+},
+{
+"data": "2012-05-12",
+"m": "Arema Indonesia",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 0,
+"rodada": 23
+},
+{
+"data": "2012-05-13",
+"m": "Persiwa Wamena",
+"v": "PSPS Pekanbaru",
+"gm": 3,
+"gv": 0,
+"rodada": 23
+},
+{
+"data": "2012-05-13",
+"m": "Persipura Jayapura",
+"v": "Persija Jakarta",
+"gm": 0,
+"gv": 1,
+"rodada": 24
+},
+{
+"data": "2012-05-13",
+"m": "PERSIB Bandung",
+"v": "Pelita Jaya Karawang",
+"gm": 3,
+"gv": 2,
+"rodada": 24
+},
+{
+"data": "2012-05-14",
+"m": "Persidafon Dafonsoro",
+"v": "Sriwijaya FC",
+"gm": 2,
+"gv": 2,
+"rodada": 24
+},
+{
+"data": "2012-05-15",
+"m": "Persela Lamongan",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 0,
+"rodada": 24
+},
+{
+"data": "2012-05-16",
+"m": "Gresik United FC",
+"v": "PSAP Sigli",
+"gm": 1,
+"gv": 0,
+"rodada": 24
+},
+{
+"data": "2012-05-16",
+"m": "Persiwa Wamena",
+"v": "Persija Jakarta",
+"gm": 4,
+"gv": 1,
+"rodada": 24
+},
+{
+"data": "2012-05-17",
+"m": "Persiram Raja Ampat",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 2,
+"rodada": 24
+},
+{
+"data": "2012-05-17",
+"m": "Arema Indonesia",
+"v": "PS Mitra Kukar",
+"gm": 5,
+"gv": 3,
+"rodada": 24
+},
+{
+"data": "2012-05-18",
+"m": "Persidafon Dafonsoro",
+"v": "Persiba Balikpapan",
+"gm": 2,
+"gv": 2,
+"rodada": 24
+},
+{
+"data": "2012-05-18",
+"m": "Persipura Jayapura",
+"v": "PSPS Pekanbaru",
+"gm": 2,
+"gv": 1,
+"rodada": 25
+},
+{
+"data": "2012-05-19",
+"m": "Deltras FC",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 3,
+"rodada": 25
+},
+{
+"data": "2012-05-20",
+"m": "PSMS Medan",
+"v": "Persela Lamongan",
+"gm": 4,
+"gv": 3,
+"rodada": 25
+},
+{
+"data": "2012-05-21",
+"m": "Sriwijaya FC",
+"v": "Persiwa Wamena",
+"gm": 3,
+"gv": 2,
+"rodada": 25
+},
+{
+"data": "2012-05-21",
+"m": "PSAP Sigli",
+"v": "Arema Indonesia",
+"gm": 1,
+"gv": 1,
+"rodada": 25
+},
+{
+"data": "2012-05-22",
+"m": "Persija Jakarta",
+"v": "Pelita Jaya Karawang",
+"gm": 2,
+"gv": 1,
+"rodada": 25
+},
+{
+"data": "2012-05-23",
+"m": "PSPS Pekanbaru",
+"v": "PERSIB Bandung",
+"gm": 0,
+"gv": 0,
+"rodada": 25
+},
+{
+"data": "2012-05-23",
+"m": "Deltras FC",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 1,
+"rodada": 25
+},
+{
+"data": "2012-05-24",
+"m": "Persisam Putra Samarinda",
+"v": "Persiba Balikpapan",
+"gm": 0,
+"gv": 1,
+"rodada": 25
+},
+{
+"data": "2012-05-25",
+"m": "PS Mitra Kukar",
+"v": "Gresik United FC",
+"gm": 4,
+"gv": 1,
+"rodada": 26
+},
+{
+"data": "2012-05-25",
+"m": "PSAP Sigli",
+"v": "Persela Lamongan",
+"gm": 0,
+"gv": 0,
+"rodada": 26
+},
+{
+"data": "2012-05-26",
+"m": "Deltras FC",
+"v": "Persiwa Wamena",
+"gm": 1,
+"gv": 2,
+"rodada": 26
+},
+{
+"data": "2012-05-26",
+"m": "PSPS Pekanbaru",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 1,
+"rodada": 26
+},
+{
+"data": "2012-05-26",
+"m": "PSMS Medan",
+"v": "Arema Indonesia",
+"gm": 1,
+"gv": 1,
+"rodada": 26
+},
+{
+"data": "2012-05-27",
+"m": "Persija Jakarta",
+"v": "PERSIB Bandung",
+"gm": 2,
+"gv": 2,
+"rodada": 26
+},
+{
+"data": "2012-05-27",
+"m": "Sriwijaya FC",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 0,
+"rodada": 26
+},
+{
+"data": "2012-05-28",
+"m": "PS Mitra Kukar",
+"v": "Persiba Balikpapan",
+"gm": 0,
+"gv": 0,
+"rodada": 26
+},
+{
+"data": "2012-05-29",
+"m": "Persisam Putra Samarinda",
+"v": "Gresik United FC",
+"gm": 4,
+"gv": 0,
+"rodada": 26
+},
+{
+"data": "2012-05-30",
+"m": "Persiram Raja Ampat",
+"v": "PSMS Medan",
+"gm": 3,
+"gv": 0,
+"rodada": 27
+},
+{
+"data": "2012-05-31",
+"m": "Persela Lamongan",
+"v": "Deltras FC",
+"gm": 1,
+"gv": 1,
+"rodada": 27
+},
+{
+"data": "2012-05-31",
+"m": "Arema Indonesia",
+"v": "Persidafon Dafonsoro",
+"gm": 4,
+"gv": 0,
+"rodada": 27
+},
+{
+"data": "2012-06-01",
+"m": "Persiba Balikpapan",
+"v": "Sriwijaya FC",
+"gm": 2,
+"gv": 3,
+"rodada": 27
+},
+{
+"data": "2012-06-02",
+"m": "PERSIB Bandung",
+"v": "PS Mitra Kukar",
+"gm": 5,
+"gv": 0,
+"rodada": 27
+},
+{
+"data": "2012-06-02",
+"m": "Pelita Jaya Karawang",
+"v": "Persisam Putra Samarinda",
+"gm": 3,
+"gv": 0,
+"rodada": 27
+},
+{
+"data": "2012-06-03",
+"m": "Persipura Jayapura",
+"v": "PSMS Medan",
+"gm": 5,
+"gv": 0,
+"rodada": 27
+},
+{
+"data": "2012-06-03",
+"m": "Persiwa Wamena",
+"v": "PSAP Sigli",
+"gm": 4,
+"gv": 1,
+"rodada": 27
+},
+{
+"data": "2012-06-03",
+"m": "Deltras FC",
+"v": "Persidafon Dafonsoro",
+"gm": 0,
+"gv": 1,
+"rodada": 27
+},
+{
+"data": "2012-06-04",
+"m": "Persiba Balikpapan",
+"v": "Persiram Raja Ampat",
+"gm": 5,
+"gv": 1,
+"rodada": 28
+},
+{
+"data": "2012-06-05",
+"m": "Pelita Jaya Karawang",
+"v": "PS Mitra Kukar",
+"gm": 4,
+"gv": 0,
+"rodada": 28
+},
+{
+"data": "2012-06-06",
+"m": "PERSIB Bandung",
+"v": "Persisam Putra Samarinda",
+"gm": 0,
+"gv": 0,
+"rodada": 28
+},
+{
+"data": "2012-06-07",
+"m": "Persipura Jayapura",
+"v": "PSAP Sigli",
+"gm": 7,
+"gv": 1,
+"rodada": 28
+},
+{
+"data": "2012-06-07",
+"m": "Deltras FC",
+"v": "Persiram Raja Ampat",
+"gm": 2,
+"gv": 2,
+"rodada": 28
+},
+{
+"data": "2012-06-07",
+"m": "Persiwa Wamena",
+"v": "PSMS Medan",
+"gm": 3,
+"gv": 1,
+"rodada": 28
+},
+{
+"data": "2012-06-08",
+"m": "Persela Lamongan",
+"v": "Persidafon Dafonsoro",
+"gm": 2,
+"gv": 1,
+"rodada": 28
+},
+{
+"data": "2012-06-09",
+"m": "PS Mitra Kukar",
+"v": "PSPS Pekanbaru",
+"gm": 3,
+"gv": 1,
+"rodada": 28
+},
+{
+"data": "2012-06-10",
+"m": "Gresik United FC",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 5,
+"rodada": 28
+},
+{
+"data": "2012-06-10",
+"m": "Persisam Putra Samarinda",
+"v": "Persija Jakarta",
+"gm": 1,
+"gv": 1,
+"rodada": 29
+},
+{
+"data": "2012-06-11",
+"m": "Persiram Raja Ampat",
+"v": "PSAP Sigli",
+"gm": 4,
+"gv": 1,
+"rodada": 29
+},
+{
+"data": "2012-06-12",
+"m": "Persidafon Dafonsoro",
+"v": "Persiwa Wamena",
+"gm": 0,
+"gv": 3,
+"rodada": 29
+},
+{
+"data": "2012-06-12",
+"m": "Arema Indonesia",
+"v": "Deltras FC",
+"gm": 3,
+"gv": 1,
+"rodada": 29
+},
+{
+"data": "2012-06-13",
+"m": "Gresik United FC",
+"v": "Persiba Balikpapan",
+"gm": 0,
+"gv": 2,
+"rodada": 29
+},
+{
+"data": "2012-06-14",
+"m": "Persisam Putra Samarinda",
+"v": "PSPS Pekanbaru",
+"gm": 2,
+"gv": 1,
+"rodada": 29
+},
+{
+"data": "2012-06-15",
+"m": "Persiram Raja Ampat",
+"v": "Persipura Jayapura",
+"gm": 0,
+"gv": 0,
+"rodada": 29
+},
+{
+"data": "2012-06-16",
+"m": "PS Mitra Kukar",
+"v": "Persija Jakarta",
+"gm": 3,
+"gv": 0,
+"rodada": 29
+},
+{
+"data": "2012-06-16",
+"m": "Sriwijaya FC",
+"v": "Arema Indonesia",
+"gm": 2,
+"gv": 1,
+"rodada": 29
+},
+{
+"data": "2012-06-17",
+"m": "Deltras FC",
+"v": "Persiba Balikpapan",
+"gm": 2,
+"gv": 0,
+"rodada": 30
+},
+{
+"data": "2012-06-17",
+"m": "PSMS Medan",
+"v": "PERSIB Bandung",
+"gm": 3,
+"gv": 2,
+"rodada": 30
+},
+{
+"data": "2012-06-18",
+"m": "PSAP Sigli",
+"v": "Pelita Jaya Karawang",
+"gm": 0,
+"gv": 2,
+"rodada": 30
+},
+{
+"data": "2012-06-19",
+"m": "Persiram Raja Ampat",
+"v": "Persiwa Wamena",
+"gm": 2,
+"gv": 1,
+"rodada": 30
+},
+{
+"data": "2012-06-19",
+"m": "Persija Jakarta",
+"v": "PSPS Pekanbaru",
+"gm": 4,
+"gv": 0,
+"rodada": 30
+},
+{
+"data": "2012-06-20",
+"m": "Persidafon Dafonsoro",
+"v": "PS Mitra Kukar",
+"gm": 2,
+"gv": 1,
+"rodada": 30
+},
+{
+"data": "2012-06-20",
+"m": "Persipura Jayapura",
+"v": "Persisam Putra Samarinda",
+"gm": 3,
+"gv": 1,
+"rodada": 30
+},
+{
+"data": "2012-06-20",
+"m": "Sriwijaya FC",
+"v": "Persela Lamongan",
+"gm": 3,
+"gv": 0,
+"rodada": 30
+},
+{
+"data": "2012-06-21",
+"m": "Deltras FC",
+"v": "Gresik United FC",
+"gm": 1,
+"gv": 1,
+"rodada": 30
+},
+{
+"data": "2012-06-22",
+"m": "PSAP Sigli",
+"v": "PERSIB Bandung",
+"gm": 3,
+"gv": 0,
+"rodada": 31
+},
+{
+"data": "2012-06-23",
+"m": "Persidafon Dafonsoro",
+"v": "Persisam Putra Samarinda",
+"gm": 2,
+"gv": 1,
+"rodada": 31
+},
+{
+"data": "2012-06-23",
+"m": "Persiwa Wamena",
+"v": "PS Mitra Kukar",
+"gm": 3,
+"gv": 1,
+"rodada": 31
+},
+{
+"data": "2012-06-23",
+"m": "PSMS Medan",
+"v": "Pelita Jaya Karawang",
+"gm": 1,
+"gv": 2,
+"rodada": 31
+},
+{
+"data": "2012-06-24",
+"m": "Persija Jakarta",
+"v": "Sriwijaya FC",
+"gm": 3,
+"gv": 0,
+"rodada": 31
+},
+{
+"data": "2012-06-24",
+"m": "PSPS Pekanbaru",
+"v": "Persiram Raja Ampat",
+"gm": 2,
+"gv": 1,
+"rodada": 31
+},
+{
+"data": "2012-06-24",
+"m": "Arema Indonesia",
+"v": "Persiba Balikpapan",
+"gm": 3,
+"gv": 1,
+"rodada": 31
+},
+{
+"data": "2012-06-25",
+"m": "Persela Lamongan",
+"v": "Gresik United FC",
+"gm": 6,
+"gv": 2,
+"rodada": 31
+},
+{
+"data": "2012-06-26",
+"m": "PERSIB Bandung",
+"v": "Deltras FC",
+"gm": 3,
+"gv": 1,
+"rodada": 31
+},
+{
+"data": "2012-06-27",
+"m": "Persipura Jayapura",
+"v": "PS Mitra Kukar",
+"gm": 4,
+"gv": 2,
+"rodada": 32
+},
+{
+"data": "2012-06-27",
+"m": "Pelita Jaya Karawang",
+"v": "Persidafon Dafonsoro",
+"gm": 1,
+"gv": 1,
+"rodada": 32
+},
+{
+"data": "2012-06-27",
+"m": "Persiwa Wamena",
+"v": "Persisam Putra Samarinda",
+"gm": 1,
+"gv": 0,
+"rodada": 32
+},
+{
+"data": "2012-06-28",
+"m": "PSPS Pekanbaru",
+"v": "Sriwijaya FC",
+"gm": 1,
+"gv": 0,
+"rodada": 32
+},
+{
+"data": "2012-06-28",
+"m": "PSMS Medan",
+"v": "PSAP Sigli",
+"gm": 2,
+"gv": 1,
+"rodada": 32
+},
+{
+"data": "2012-06-29",
+"m": "Persela Lamongan",
+"v": "Persiba Balikpapan",
+"gm": 2,
+"gv": 1,
+"rodada": 32
+},
+{
+"data": "2012-06-30",
+"m": "Persija Jakarta",
+"v": "Persiram Raja Ampat",
+"gm": 1,
+"gv": 2,
+"rodada": 32
+},
+{
+"data": "2012-06-30",
+"m": "Arema Indonesia",
+"v": "Gresik United FC",
+"gm": 0,
+"gv": 0,
+"rodada": 32
+},
+{
+"data": "2012-07-01",
+"m": "Pelita Jaya Karawang",
+"v": "Deltras FC",
+"gm": 3,
+"gv": 0,
+"rodada": 32
+},
+{
+"data": "2012-07-02",
+"m": "PERSIB Bandung",
+"v": "Persidafon Dafonsoro",
+"gm": 3,
+"gv": 2,
+"rodada": 33
+},
+{
+"data": "2012-07-03",
+"m": "Persiba Balikpapan",
+"v": "Persipura Jayapura",
+"gm": 1,
+"gv": 2,
+"rodada": 33
+},
+{
+"data": "2012-07-04",
+"m": "Gresik United FC",
+"v": "Persiwa Wamena",
+"gm": 1,
+"gv": 0,
+"rodada": 33
+},
+{
+"data": "2012-07-05",
+"m": "Persiram Raja Ampat",
+"v": "PERSIB Bandung",
+"gm": 1,
+"gv": 2,
+"rodada": 33
+},
+{
+"data": "2012-07-05",
+"m": "Sriwijaya FC",
+"v": "Pelita Jaya Karawang",
+"gm": 2,
+"gv": 1,
+"rodada": 33
+},
+{
+"data": "2012-07-06",
+"m": "Persidafon Dafonsoro",
+"v": "PSPS Pekanbaru",
+"gm": 2,
+"gv": 1,
+"rodada": 33
+},
+{
+"data": "2012-07-06",
+"m": "Deltras FC",
+"v": "Persija Jakarta",
+"gm": 1,
+"gv": 0,
+"rodada": 33
+},
+{
+"data": "2012-07-07",
+"m": "PS Mitra Kukar",
+"v": "PSMS Medan",
+"gm": 3,
+"gv": 1,
+"rodada": 33
+},
+{
+"data": "2012-07-08",
+"m": "Persisam Putra Samarinda",
+"v": "PSAP Sigli",
+"gm": 3,
+"gv": 1,
+"rodada": 33
+},
+{
+"data": "2012-07-11",
+"m": "Persidafon Dafonsoro",
+"v": "Persija Jakarta",
+"gm": 3,
+"gv": 1,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Persiram Raja Ampat",
+"v": "Pelita Jaya Karawang",
+"gm": 2,
+"gv": 1,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "PS Mitra Kukar",
+"v": "PSAP Sigli",
+"gm": 3,
+"gv": 1,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Deltras FC",
+"v": "PSPS Pekanbaru",
+"gm": 1,
+"gv": 0,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Persisam Putra Samarinda",
+"v": "PSMS Medan",
+"gm": 4,
+"gv": 2,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Sriwijaya FC",
+"v": "PERSIB Bandung",
+"gm": 1,
+"gv": 0,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Gresik United FC",
+"v": "Persipura Jayapura",
+"gm": 2,
+"gv": 1,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Persiba Balikpapan",
+"v": "Persiwa Wamena",
+"gm": 3,
+"gv": 1,
+"rodada": 34
+},
+{
+"data": "2012-07-11",
+"m": "Persela Lamongan",
+"v": "Arema Indonesia",
+"gm": 3,
+"gv": 1,
+"rodada": 34
+}
+]

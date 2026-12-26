@@ -1,0 +1,1682 @@
+[
+{
+"np": 3,
+"data": "2010-09-26",
+"m": "SEMEN PADANG",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 4,
+"data": "2010-09-26",
+"m": "PELITA JAYA",
+"v": "PERSIWA",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 5,
+"data": "2010-09-26",
+"m": "PSPS",
+"v": "PERSIJA",
+"gm": 2,
+"gv": 2
+},
+{
+"np": 6,
+"data": "2010-09-28",
+"m": "PERSELA",
+"v": "PERSIB",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 7,
+"data": "2010-09-29",
+"m": "PERSISAM",
+"v": "AREMA INDONESIA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 9,
+"data": "2010-09-29",
+"m": "DELTRAS",
+"v": "SRIWIJAYA FC",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 10,
+"data": "2010-09-29",
+"m": "PERSIJAP",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 12,
+"data": "2010-09-30",
+"m": "SEMEN PADANG",
+"v": "PERSIWA",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 13,
+"data": "2010-09-30",
+"m": "PELITA JAYA",
+"v": "PERSIPURA",
+"gm": 0,
+"gv": 5
+},
+{
+"np": 14,
+"data": "2010-10-02",
+"m": "BONTANG FC",
+"v": "AREMA INDONESIA",
+"gm": 0,
+"gv": 5
+},
+{
+"np": 15,
+"data": "2010-10-02",
+"m": "DELTRAS",
+"v": "PERSIB",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 16,
+"data": "2010-10-02",
+"m": "PERSELA",
+"v": "SRIWIJAYA FC",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 19,
+"data": "2010-10-06",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PELITA JAYA",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 22,
+"data": "2010-11-23",
+"m": "PERSIBA BALIKPAPAN",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 24,
+"data": "2010-10-16",
+"m": "PSPS",
+"v": "DELTRAS",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 25,
+"data": "2010-10-16",
+"m": "PERSIJA",
+"v": "PERSELA",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 26,
+"data": "2010-10-16",
+"m": "PERSIB",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 5,
+"gv": 1
+},
+{
+"np": 28,
+"data": "2010-10-17",
+"m": "PERSIPURA",
+"v": "PERSISAM",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 29,
+"data": "2010-10-17",
+"m": "PERSIWA",
+"v": "BONTANG FC",
+"gm": 4,
+"gv": 2
+},
+{
+"np": 31,
+"data": "2010-10-19",
+"m": "PSPS",
+"v": "PERSELA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 32,
+"data": "2010-10-19",
+"m": "PERSIJA",
+"v": "DELTRAS",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 33,
+"data": "2010-10-20",
+"m": "AREMA INDONESIA",
+"v": "PERSIJAP",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 34,
+"data": "2010-10-20",
+"m": "PERSIPURA",
+"v": "BONTANG FC",
+"gm": 8,
+"gv": 1
+},
+{
+"np": 35,
+"data": "2010-10-20",
+"m": "PERSIWA",
+"v": "PERSISAM",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 36,
+"data": "2010-10-21",
+"m": "SRIWIJAYA FC",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 38,
+"data": "2010-10-23",
+"m": "SEMEN PADANG",
+"v": "PSPS",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 39,
+"data": "2010-10-23",
+"m": "PELITA JAYA",
+"v": "PERSIJA",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 40,
+"data": "2010-10-24",
+"m": "PERSIJAP",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 3
+},
+{
+"np": 43,
+"data": "2010-10-24",
+"m": "PERSELA",
+"v": "AREMA INDONESIA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 44,
+"data": "2010-10-26",
+"m": "SEMEN PADANG",
+"v": "PERSIJA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 45,
+"data": "2010-10-26",
+"m": "PELITA JAYA",
+"v": "PSPS",
+"gm": 2,
+"gv": 3
+},
+{
+"np": 46,
+"data": "2010-10-27",
+"m": "PERSIJAP",
+"v": "PERSIWA",
+"gm": 3,
+"gv": 2
+},
+{
+"np": 48,
+"data": "2010-10-27",
+"m": "DELTRAS",
+"v": "AREMA INDONESIA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 51,
+"data": "2010-10-28",
+"m": "PERSIBA BALIKPAPAN",
+"v": "BONTANG FC",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 52,
+"data": "2010-10-30",
+"m": "PSPS",
+"v": "SRIWIJAYA FC",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 53,
+"data": "2010-10-30",
+"m": "PERSIJA",
+"v": "PERSIB",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 54,
+"data": "2010-10-31",
+"m": "AREMA INDONESIA",
+"v": "SEMEN PADANG",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 56,
+"data": "2010-10-31",
+"m": "PERSIPURA",
+"v": "DELTRAS",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 57,
+"data": "2010-10-31",
+"m": "PERSIWA",
+"v": "PERSELA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 59,
+"data": "2010-10-31",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSISAM",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 60,
+"data": "2010-11-02",
+"m": "PSPS",
+"v": "PERSIB",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 61,
+"data": "2010-11-03",
+"m": "PERSIJA",
+"v": "SRIWIJAYA FC",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 62,
+"data": "2010-11-03",
+"m": "AREMA INDONESIA",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 63,
+"data": "2010-11-03",
+"m": "PERSIPURA",
+"v": "PERSELA",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 64,
+"data": "2010-11-03",
+"m": "PERSIWA",
+"v": "DELTRAS",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 67,
+"data": "2010-11-07",
+"m": "PERSELA",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 68,
+"data": "2010-11-10",
+"m": "PERSIJAP",
+"v": "PERSISAM",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 70,
+"data": "2010-11-13",
+"m": "DELTRAS",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 72,
+"data": "2010-11-14",
+"m": "PERSIJAP",
+"v": "BONTANG FC",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 74,
+"data": "2010-11-20",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSIWA",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 76,
+"data": "2011-01-12",
+"m": "SRIWIJAYA FC",
+"v": "PERSIB",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 77,
+"data": "2011-02-10",
+"m": "PERSISAM",
+"v": "PSPS",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 78,
+"data": "2011-02-10",
+"m": "BONTANG FC",
+"v": "PERSIJA",
+"gm": 1,
+"gv": 3
+},
+{
+"np": 79,
+"data": "2011-01-25",
+"m": "PERSIPURA",
+"v": "PERSIWA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 81,
+"data": "2011-02-16",
+"m": "SRIWIJAYA FC",
+"v": "PERSIJAP",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 83,
+"data": "2011-02-13",
+"m": "BONTANG FC",
+"v": "PSPS",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 84,
+"data": "2011-01-05",
+"m": "SEMEN PADANG",
+"v": "DELTRAS",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 85,
+"data": "2011-01-05",
+"m": "PELITA JAYA",
+"v": "PERSELA",
+"gm": 2,
+"gv": 2
+},
+{
+"np": 86,
+"data": "2011-02-13",
+"m": "PERSISAM",
+"v": "PERSIJA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 89,
+"data": "2011-02-13",
+"m": "PERSIB",
+"v": "PERSIJAP",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 90,
+"data": "2011-01-08",
+"m": "SEMEN PADANG",
+"v": "PERSELA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 91,
+"data": "2011-01-08",
+"m": "PELITA JAYA",
+"v": "DELTRAS",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 93,
+"data": "2011-01-09",
+"m": "PERSIJA",
+"v": "AREMA INDONESIA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 94,
+"data": "2011-02-12",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 95,
+"data": "2011-01-12",
+"m": "PSPS",
+"v": "AREMA INDONESIA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 97,
+"data": "2011-01-12",
+"m": "DELTRAS",
+"v": "PERSIJAP",
+"gm": 5,
+"gv": 3
+},
+{
+"np": 99,
+"data": "2011-01-13",
+"m": "SEMEN PADANG",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 101,
+"data": "2011-01-15",
+"m": "PERSELA",
+"v": "PERSIJAP",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 104,
+"data": "2011-01-16",
+"m": "PERSISAM",
+"v": "SRIWIJAYA FC",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 105,
+"data": "2011-01-16",
+"m": "BONTANG FC",
+"v": "PERSIB",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 106,
+"data": "2011-01-17",
+"m": "PERSIPURA",
+"v": "PSPS",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 107,
+"data": "2011-01-17",
+"m": "PERSIWA",
+"v": "PERSIJA",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 108,
+"data": "2011-01-19",
+"m": "AREMA INDONESIA",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 110,
+"data": "2011-01-19",
+"m": "BONTANG FC",
+"v": "SRIWIJAYA FC",
+"gm": 2,
+"gv": 3
+},
+{
+"np": 111,
+"data": "2011-01-19",
+"m": "PERSIJAP",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 113,
+"data": "2011-01-20",
+"m": "PERSISAM",
+"v": "PERSIB",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 114,
+"data": "2011-01-20",
+"m": "PERSIPURA",
+"v": "PERSIJA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 115,
+"data": "2011-01-20",
+"m": "PERSIWA",
+"v": "PSPS",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 116,
+"data": "2011-01-22",
+"m": "PERSIJAP",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 119,
+"data": "2011-01-23",
+"m": "PERSIB",
+"v": "AREMA INDONESIA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 120,
+"data": "2011-01-23",
+"m": "PERSISAM",
+"v": "BONTANG FC",
+"gm": 1,
+"gv": 2
+},
+{
+"np": 123,
+"data": "2011-01-26",
+"m": "SRIWIJAYA FC",
+"v": "AREMA INDONESIA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 125,
+"data": "2011-01-26",
+"m": "PSPS",
+"v": "PERSIJAP",
+"gm": 5,
+"gv": 0
+},
+{
+"np": 126,
+"data": "2011-01-27",
+"m": "SEMEN PADANG",
+"v": "PERSISAM",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 127,
+"data": "2011-01-27",
+"m": "PELITA JAYA",
+"v": "BONTANG FC",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 128,
+"data": "2011-01-29",
+"m": "DELTRAS",
+"v": "PERSELA",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 130,
+"data": "2011-01-29",
+"m": "PERSIJA",
+"v": "PERSIJAP",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 131,
+"data": "2011-01-30",
+"m": "PERSIPURA",
+"v": "SRIWIJAYA FC",
+"gm": 3,
+"gv": 2
+},
+{
+"np": 132,
+"data": "2011-01-30",
+"m": "PERSIWA",
+"v": "PERSIB",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 133,
+"data": "2011-01-30",
+"m": "SEMEN PADANG",
+"v": "BONTANG FC",
+"gm": 2,
+"gv": 2
+},
+{
+"np": 134,
+"data": "2011-01-30",
+"m": "PELITA JAYA",
+"v": "PERSISAM",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 135,
+"data": "2011-02-02",
+"m": "PERSIPURA",
+"v": "PERSIB",
+"gm": 5,
+"gv": 1
+},
+{
+"np": 136,
+"data": "2011-02-02",
+"m": "PERSIWA",
+"v": "SRIWIJAYA FC",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 138,
+"data": "2011-02-02",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSIJA",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 139,
+"data": "2011-02-03",
+"m": "PERSISAM",
+"v": "DELTRAS",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 140,
+"data": "2011-02-03",
+"m": "BONTANG FC",
+"v": "PERSELA",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 142,
+"data": "2011-02-05",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PSPS",
+"gm": 3,
+"gv": 2
+},
+{
+"np": 143,
+"data": "2011-02-06",
+"m": "PERSISAM",
+"v": "PERSELA",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 144,
+"data": "2011-02-06",
+"m": "BONTANG FC",
+"v": "DELTRAS",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 145,
+"data": "2011-02-06",
+"m": "AREMA INDONESIA",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 147,
+"data": "2011-02-06",
+"m": "SRIWIJAYA FC",
+"v": "SEMEN PADANG",
+"gm": 5,
+"gv": 0
+},
+{
+"np": 148,
+"data": "2011-02-06",
+"m": "PERSIB",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 150,
+"data": "2011-02-09",
+"m": "SRIWIJAYA FC",
+"v": "PELITA JAYA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 151,
+"data": "2011-02-09",
+"m": "PERSIB",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 152,
+"data": "2011-02-10",
+"m": "AREMA INDONESIA",
+"v": "PERSIWA",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 154,
+"data": "2011-03-05",
+"m": "SEMEN PADANG",
+"v": "PERSIB",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 155,
+"data": "2011-03-05",
+"m": "PELITA JAYA",
+"v": "SRIWIJAYA FC",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 156,
+"data": "2011-03-06",
+"m": "PERSELA",
+"v": "BONTANG FC",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 157,
+"data": "2011-03-06",
+"m": "DELTRAS",
+"v": "PERSISAM",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 158,
+"data": "2011-03-07",
+"m": "PERSIPURA",
+"v": "AREMA INDONESIA",
+"gm": 6,
+"gv": 1
+},
+{
+"np": 159,
+"data": "2011-03-07",
+"m": "PERSIWA",
+"v": "PERSIJAP",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 160,
+"data": "2011-03-08",
+"m": "SEMEN PADANG",
+"v": "SRIWIJAYA FC",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 161,
+"data": "2011-03-09",
+"m": "PERSELA",
+"v": "PERSISAM",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 162,
+"data": "2011-03-10",
+"m": "PERSIWA",
+"v": "AREMA INDONESIA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 163,
+"data": "2011-03-10",
+"m": "PERSIPURA",
+"v": "PERSIJAP",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 164,
+"data": "2011-03-12",
+"m": "DELTRAS",
+"v": "BONTANG FC",
+"gm": 3,
+"gv": 2
+},
+{
+"np": 165,
+"data": "2011-03-12",
+"m": "PELITA JAYA",
+"v": "PERSIB",
+"gm": 1,
+"gv": 2
+},
+{
+"np": 166,
+"data": "2011-03-13",
+"m": "PERSIJA",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 5,
+"gv": 1
+},
+{
+"np": 167,
+"data": "2011-03-13",
+"m": "PERSISAM",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 168,
+"data": "2011-03-18",
+"m": "PERSIB",
+"v": "PERSIJA",
+"gm": 2,
+"gv": 3
+},
+{
+"np": 169,
+"data": "2011-03-19",
+"m": "BONTANG FC",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 170,
+"data": "2011-03-19",
+"m": "PSPS",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 2,
+"gv": 2
+},
+{
+"np": 171,
+"data": "2011-03-20",
+"m": "PERSISAM",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 172,
+"data": "2011-03-20",
+"m": "SRIWIJAYA FC",
+"v": "PERSIWA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 173,
+"data": "2011-03-22",
+"m": "PERSIJAP",
+"v": "PERSIJA",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 174,
+"data": "2011-03-23",
+"m": "SRIWIJAYA FC",
+"v": "PERSIPURA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 175,
+"data": "2011-03-23",
+"m": "PERSIBA BALIKPAPAN",
+"v": "AREMA INDONESIA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 176,
+"data": "2011-03-24",
+"m": "PERSIB",
+"v": "PERSIWA",
+"gm": 5,
+"gv": 2
+},
+{
+"np": 177,
+"data": "2011-03-26",
+"m": "PERSIJAP",
+"v": "PSPS",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 178,
+"data": "2011-03-26",
+"m": "BONTANG FC",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 2
+},
+{
+"np": 179,
+"data": "2011-03-27",
+"m": "PERSIB",
+"v": "PERSIPURA",
+"gm": 2,
+"gv": 2
+},
+{
+"np": 180,
+"data": "2011-03-27",
+"m": "AREMA INDONESIA",
+"v": "SRIWIJAYA FC",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 181,
+"data": "2011-03-30",
+"m": "SEMEN PADANG",
+"v": "PERSIJAP",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 182,
+"data": "2011-04-01",
+"m": "AREMA INDONESIA",
+"v": "PERSIB",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 183,
+"data": "2011-04-02",
+"m": "PERSELA",
+"v": "DELTRAS",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 184,
+"data": "2011-04-02",
+"m": "BONTANG FC",
+"v": "PERSISAM",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 185,
+"data": "2011-03-31",
+"m": "PERSIJA",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 186,
+"data": "2011-04-03",
+"m": "PELITA JAYA",
+"v": "PERSIJAP",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 187,
+"data": "2011-04-06",
+"m": "PERSIJA",
+"v": "PERSIWA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 188,
+"data": "2011-04-07",
+"m": "PERSIJAP",
+"v": "DELTRAS",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 189,
+"data": "2011-04-08",
+"m": "PSPS",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 2
+},
+{
+"np": 190,
+"data": "2011-04-09",
+"m": "SRIWIJAYA FC",
+"v": "PERSISAM",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 191,
+"data": "2011-04-09",
+"m": "PERSIB",
+"v": "BONTANG FC",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 192,
+"data": "2011-04-10",
+"m": "PERSIJAP",
+"v": "PERSELA",
+"gm": 0,
+"gv": 2
+},
+{
+"np": 193,
+"data": "2011-04-10",
+"m": "AREMA INDONESIA",
+"v": "PERSIJA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 194,
+"data": "2011-04-11",
+"m": "PSPS",
+"v": "PERSIWA",
+"gm": 0,
+"gv": 3
+},
+{
+"np": 195,
+"data": "2011-04-12",
+"m": "DELTRAS",
+"v": "SEMEN PADANG",
+"gm": 0,
+"gv": 3
+},
+{
+"np": 196,
+"data": "2011-04-13",
+"m": "PERSIB",
+"v": "PERSISAM",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 197,
+"data": "2011-04-13",
+"m": "PERSELA",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 198,
+"data": "2011-04-15",
+"m": "AREMA INDONESIA",
+"v": "PSPS",
+"gm": 4,
+"gv": 2
+},
+{
+"np": 199,
+"data": "2011-04-15",
+"m": "PERSIWA",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 200,
+"data": "2011-04-16",
+"m": "SRIWIJAYA FC",
+"v": "BONTANG FC",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 201,
+"data": "2011-04-16",
+"m": "DELTRAS",
+"v": "PELITA JAYA",
+"gm": 0,
+"gv": 2
+},
+{
+"np": 202,
+"data": "2011-04-17",
+"m": "PERSELA",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 203,
+"data": "2011-04-17",
+"m": "PERSISAM",
+"v": "PERSIJAP",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 204,
+"data": "2011-04-18",
+"m": "PERSIPURA",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 3,
+"gv": 1
+},
+{
+"np": 205,
+"data": "2011-04-18",
+"m": "PERSIB",
+"v": "PSPS",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 206,
+"data": "2011-05-16",
+"m": "PERSIWA",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 207,
+"data": "2011-04-22",
+"m": "PERSIB",
+"v": "SRIWIJAYA FC",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 208,
+"data": "2011-04-23",
+"m": "BONTANG FC",
+"v": "PERSIJAP",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 209,
+"data": "2011-04-23",
+"m": "PERSIJA",
+"v": "PERSISAM",
+"gm": 7,
+"gv": 2
+},
+{
+"np": 210,
+"data": "2011-04-24",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSELA",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 211,
+"data": "2011-04-24",
+"m": "PELITA JAYA",
+"v": "AREMA INDONESIA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 212,
+"data": "2011-04-27",
+"m": "PSPS",
+"v": "PERSISAM",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 213,
+"data": "2011-04-27",
+"m": "PERSIJA",
+"v": "BONTANG FC",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 214,
+"data": "2011-04-28",
+"m": "SEMEN PADANG",
+"v": "AREMA INDONESIA",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 215,
+"data": "2011-04-30",
+"m": "PERSIBA BALIKPAPAN",
+"v": "DELTRAS",
+"gm": 4,
+"gv": 0
+},
+{
+"np": 216,
+"data": "2011-04-30",
+"m": "PERSELA",
+"v": "PERSIWA",
+"gm": 5,
+"gv": 1
+},
+{
+"np": 217,
+"data": "2011-05-01",
+"m": "PSPS",
+"v": "BONTANG FC",
+"gm": 6,
+"gv": 2
+},
+{
+"np": 218,
+"data": "2011-06-02",
+"m": "PERSIJA",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 219,
+"data": "2011-05-05",
+"m": "BONTANG FC",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 3,
+"gv": 5
+},
+{
+"np": 220,
+"data": "2011-05-07",
+"m": "DELTRAS",
+"v": "PERSIWA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 221,
+"data": "2011-05-07",
+"m": "PERSIJAP",
+"v": "PERSIB",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 222,
+"data": "2011-05-08",
+"m": "PERSISAM",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 4,
+"gv": 1
+},
+{
+"np": 223,
+"data": "2011-05-01",
+"m": "PELITA JAYA",
+"v": "SEMEN PADANG",
+"gm": 2,
+"gv": 2
+},
+{
+"np": 224,
+"data": "2011-05-28",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSIB",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 225,
+"data": "2011-05-28",
+"m": "PSPS",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 226,
+"data": "2011-05-29",
+"m": "AREMA INDONESIA",
+"v": "DELTRAS",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 227,
+"data": "2011-05-29",
+"m": "SRIWIJAYA FC",
+"v": "PERSIJA",
+"gm": 3,
+"gv": 3
+},
+{
+"np": 228,
+"data": "2011-05-31",
+"m": "PERSELA",
+"v": "PERSIPURA",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 229,
+"data": "2011-06-01",
+"m": "SRIWIJAYA FC",
+"v": "PSPS",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 230,
+"data": "2011-06-04",
+"m": "AREMA INDONESIA",
+"v": "PERSELA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 231,
+"data": "2011-06-04",
+"m": "DELTRAS",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 232,
+"data": "2011-06-05",
+"m": "PERSIBA BALIKPAPAN",
+"v": "SRIWIJAYA FC",
+"gm": 0,
+"gv": 1
+},
+{
+"np": 233,
+"data": "2011-06-05",
+"m": "PERSIJA",
+"v": "PELITA JAYA",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 234,
+"data": "2011-05-08",
+"m": "PSPS",
+"v": "SEMEN PADANG",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 235,
+"data": "2011-06-07",
+"m": "BONTANG FC",
+"v": "PERSIWA",
+"gm": 3,
+"gv": 3
+},
+{
+"np": 236,
+"data": "2011-06-08",
+"m": "PERSISAM",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 2
+},
+{
+"np": 237,
+"data": "2011-06-08",
+"m": "PERSIJAP",
+"v": "AREMA INDONESIA",
+"gm": 2,
+"gv": 3
+},
+{
+"np": 238,
+"data": "2011-06-09",
+"m": "PERSELA",
+"v": "PERSIJA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 239,
+"data": "2011-06-09",
+"m": "DELTRAS",
+"v": "PSPS",
+"gm": 4,
+"gv": 3
+},
+{
+"np": 240,
+"data": "2011-06-09",
+"m": "SEMEN PADANG",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 241,
+"data": "2011-06-11",
+"m": "PERSISAM",
+"v": "PERSIWA",
+"gm": 5,
+"gv": 2
+},
+{
+"np": 242,
+"data": "2011-06-11",
+"m": "PERSIJAP",
+"v": "SRIWIJAYA FC",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 243,
+"data": "2011-06-11",
+"m": "BONTANG FC",
+"v": "PERSIPURA",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 244,
+"data": "2011-06-12",
+"m": "DELTRAS",
+"v": "PERSIJA",
+"gm": 1,
+"gv": 2
+},
+{
+"np": 245,
+"data": "2011-06-12",
+"m": "PERSELA",
+"v": "PSPS",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 246,
+"data": "2011-06-12",
+"m": "PELITA JAYA",
+"v": "PERSIBA BALIKPAPAN",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 247,
+"data": "2011-06-15",
+"m": "AREMA INDONESIA",
+"v": "PERSISAM",
+"gm": 2,
+"gv": 0
+},
+{
+"np": 248,
+"data": "2011-06-16",
+"m": "SRIWIJAYA FC",
+"v": "DELTRAS",
+"gm": 1,
+"gv": 0
+},
+{
+"np": 249,
+"data": "2011-06-16",
+"m": "PERSIB",
+"v": "PERSELA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 250,
+"data": "2011-06-16",
+"m": "PERSIPURA",
+"v": "PELITA JAYA",
+"gm": 2,
+"gv": 1
+},
+{
+"np": 251,
+"data": "2011-06-16",
+"m": "PERSIWA",
+"v": "SEMEN PADANG",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 252,
+"data": "2011-06-19",
+"m": "PERSIBA BALIKPAPAN",
+"v": "PERSIJAP",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 253,
+"data": "2011-06-19",
+"m": "PERSIJA",
+"v": "PSPS",
+"gm": 3,
+"gv": 0
+},
+{
+"np": 254,
+"data": "2011-06-19",
+"m": "PERSIPURA",
+"v": "SEMEN PADANG",
+"gm": 1,
+"gv": 1
+},
+{
+"np": 255,
+"data": "2011-06-19",
+"m": "PERSIWA",
+"v": "PELITA JAYA",
+"gm": 3,
+"gv": 3
+},
+{
+"np": 256,
+"data": "2011-06-19",
+"m": "AREMA INDONESIA",
+"v": "BONTANG FC",
+"gm": 8,
+"gv": 0
+},
+{
+"np": 257,
+"data": "2011-06-19",
+"m": "SRIWIJAYA FC",
+"v": "PERSELA",
+"gm": 0,
+"gv": 0
+},
+{
+"np": 258,
+"data": "2011-06-19",
+"m": "PERSIB",
+"v": "DELTRAS",
+"gm": 4,
+"gv": 0
+}
+]

@@ -19,7 +19,11 @@ Cahaya Kita; 2010/11 e 2011/12 só com a tabela; várias Galatamas só com a tab
 "liga-indonesia", id 629: jogos em 2008/09, 2009/10 e de 2017 em diante, `data/coleta/idn-1/ogol/` e
 `data/cache/ogol-idn-1/`); Wikipédia em inglês (artigos das temporadas, com as tabelas dos grupos e, em 1979/80, 2004, de
 2008/09 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/idn-1/wikipedia/clubes/`, e os da
-Wikipédia em indonésio para três clubes da Galatama).
+Wikipédia em indonésio para três clubes da Galatama); o site da PT Liga Indonesia (liga-indonesia.co.id, fora do ar,
+pelas cópias do Internet Archive de 14/07/2011 e 11/07/2012: a página "HASIL PERTANDINGAN" com todos os jogos de 2010/11
+e de 2011/12, com a data e o placar; `coleta/idn-1/site_liga.py`, `data/coleta/idn-1/site_liga/`); o transfermarkt
+(calendário de 2011/12, com a data e a rodada, `data/coleta/idn-1/transfermarkt/`); a matriz de resultados de 2010/11 da
+Wikipédia em indonésio (confere os 15 jogos que faltam na matriz em inglês).
 
 **Clubes:** 101, todos da Indonésia. Nome do artigo do clube na Wikipédia em inglês, sem "F.C." e sem o patrocinador
 ("Persib Bandung", "PSM Makassar", "Arema", "Bali United"); os da Galatama como a RSSSF. Identidade pela regra D-29 a,
@@ -39,7 +43,13 @@ título; decisão do Guilherme de 24/12/2026) ≠ Persegres Gresik; Persiba Bant
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora (o
 complemento, "[remaining 35']", entra com o placar final); anulado fica de fora. Temporadas de tabela única: os jogos da
 RSSSF (o ogol confere; o ogol é a base onde a RSSSF tem menos jogos, 2009/10 e 2019); 2010/11 e 2011/12 com os jogos da
-matriz da Wikipédia, sem a data. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela
+matriz da Wikipédia e a data do site da PT Liga Indonesia (pendências de fonte, 26/12/2026): em 2011/12 a data é a mesma
+do transfermarkt nos 306 jogos, que dá também a rodada, e o Persela x Gresik United fica com o 6-1 do site, que fecha a
+tabela da RSSSF (a matriz e o transfermarkt dão 6-2); em 2010/11 entram os 15 jogos que faltavam, pelo site (o placar
+confere com a matriz da Wikipédia em indonésio): os 210 fecham a tabela da RSSSF nos 15 clubes; o PSPS x Persiwa (0-3) é
+o jogo dado (`awd`) da nota da Wikipédia. D-228 (data com intervalo na página, 25/12/2026): procurada em 26/12/2026 nas
+páginas da RSSSF da liga, nenhum jogo sob cabeçalho de vários dias (o "Playoffs [Mar 16-Apr 9]" de 1998/99 é o título da
+fase, cada jogo tem a sua data); o site da liga, o transfermarkt e o ogol dão um dia só. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela
 de confrontos completando as rodadas (1998/99). Correções com prova em `coleta/idn-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a final, o 3º lugar e as semifinais e depois cada
 fase, da última para a primeira, pela posição no grupo e pelos pontos (os números somam as tabelas das fases de grupos).
@@ -53,7 +63,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 **Edições sem jogos:** 9 (1982/83, 1984, 1985, 1986/87, 1987/88, 1988/89, 1990, 1992/93, 1997/98).
 
-**Resumo:** 8893 jogos, 6637 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 8908 jogos, 6637 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -85,8 +95,8 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 | 2007 | 36 | 627 | 1459 | 33 | RSSSF | Sriwijaya | PSMS Medan |
 | 2008/09 | 18 | 306 | 814 | 807 | RSSSF | Persipura Jayapura | Persiwa Wamena |
 | 2009/10 | 18 | 306 | 813 | 473 | ogol | Arema | Persipura Jayapura |
-| 2010/11 | 15 | 195 | 568 | 0 | Wikipédia | Persipura Jayapura | Arema |
-| 2011/12 | 18 | 306 | 918 | 0 | Wikipédia | Sriwijaya | Persipura Jayapura |
+| 2010/11 | 15 | 210 | 612 | 0 | Wikipédia + site da liga | Persipura Jayapura | Arema |
+| 2011/12 | 18 | 306 | 917 | 0 | Wikipédia + site da liga | Sriwijaya | Persipura Jayapura |
 | 2013 | 18 | 306 | 898 | 0 | RSSSF | Persipura Jayapura | Arema |
 | 2014 | 22 | 247 | 676 | 4 | RSSSF | Persib Bandung | Persipura Jayapura |
 | 2015 | 18 | 19 | 58 | 0 | RSSSF | — | — |
@@ -369,18 +379,22 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 ### 2010/11
 
-- Formato: pontos corridos, 15 clubes (jogos incompletos).
-- Jogos: Wikipédia.
-- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
+- Formato: pontos corridos, 15 clubes.
+- Jogos: Wikipédia + site da liga.
+- a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia em inglês (195) e os 15 que ela não tem, pelo site da PT Liga Indonesia (o placar igual ao da matriz em indonésio); a data de todos é a do site; os 210 fecham a tabela da RSSSF nos 15 clubes.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), com a data do site da PT Liga Indonesia (liga-indonesia.co.id, cópia do Internet Archive); 15 jogo(s) que a matriz em inglês não tem, pelo site (o placar confere com a matriz da Wikipédia em indonésio).
+- Wikipédia: 194 placares iguais, 0 diferentes.
 
 ### 2011/12
 
 - Formato: pontos corridos, 18 clubes.
-- Jogos: Wikipédia.
+- Jogos: Wikipédia + site da liga.
 - dualismo de 2011 a 2013: a ISL (esta, a que a RSSSF conta como 1ª divisão, com o Sriwijaya campeão) correu ao lado da LPI (Liga Prima Indonesia, reconhecida pela PSSI na época), que teve o Semen Padang como campeão e o Persebaya 1927 como vice; a LPI fica fora do pacote.
-- a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, igual à tabela da Wikipédia, que dá 1 gol a mais a favor e contra ao Persiwa Wamena e ao PSAP Sigli, 1 a mais contra ao Persela Lamongan e 1 a mais a favor ao Gresik United do que a tabela da RSSSF; a classificação é a da RSSSF.
-- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
-- Diferenças: tabela, Persiwa Wamena: RSSSF {'jogos': 34, 'vitorias': 19, 'empates': 4, 'derrotas': 11, 'gols_pro': 59, 'gols_contra': 41}, jogos {'jogos': 34, 'vitorias': 19, 'empates': 4, 'derrotas': 11, 'gols_pro': 60, 'gols_contra': 42}; tabela, Persela Lamongan: RSSSF {'jogos': 34, 'vitorias': 15, 'empates': 11, 'derrotas': 8, 'gols_pro': 58, 'gols_contra': 42}, jogos {'jogos': 34, 'vitorias': 15, 'empates': 11, 'derrotas': 8, 'gols_pro': 58, 'gols_contra': 43}; tabela, Gresik United: RSSSF {'jogos': 34, 'vitorias': 11, 'empates': 5, 'derrotas': 18, 'gols_pro': 35, 'gols_contra': 69}, jogos {'jogos': 34, 'vitorias': 11, 'empates': 5, 'derrotas': 18, 'gols_pro': 36, 'gols_contra': 69}; tabela, PSAP Sigli: RSSSF {'jogos': 34, 'vitorias': 6, 'empates': 9, 'derrotas': 19, 'gols_pro': 32, 'gols_contra': 65}, jogos {'jogos': 34, 'vitorias': 6, 'empates': 9, 'derrotas': 19, 'gols_pro': 33, 'gols_contra': 66}; tabela RSSSF x Wikipédia, Persiwa Wamena: 34 19-4-11 59-41 x 34 19-4-11 60-42; tabela RSSSF x Wikipédia, Persela Lamongan: 34 15-11-8 58-42 x 34 15-11-8 58-43; tabela RSSSF x Wikipédia, Gresik United: 34 11-5-18 35-69 x 34 11-5-18 36-69; tabela RSSSF x Wikipédia, PSAP Sigli: 34 6-9-19 32-65 x 34 6-9-19 33-66.
+- a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, com a data do site da PT Liga Indonesia (a mesma do transfermarkt nos 306); Persela Lamongan x Gresik United fica com o 6-1 do site, que fecha a tabela da RSSSF (a matriz e o transfermarkt dão 6-2); a matriz, o site e o transfermarkt dão Persiwa Wamena 4-1 e 0-0 com o PSAP Sigli, e a tabela da RSSSF tem 1 gol a menos a favor e contra nos dois (59-41 e 32-65): fica o placar das três fontes, e a classificação é a da RSSSF.
+- Persela Lamongan x Gresik United: placar do site da PT Liga Indonesia (6-1; a matriz da Wikipédia dá 6-2, o transfermarkt 6-2), que fecha a tabela da RSSSF.
+- jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), com a data do site da PT Liga Indonesia (liga-indonesia.co.id, cópia do Internet Archive), a mesma do transfermarkt em 306 jogos.
+- Wikipédia: 305 placares iguais, 1 diferentes.
+- Diferenças: 2012-06-25 Persela Lamongan 6-1 Gresik United (Wikipédia 6-2); tabela, Persiwa Wamena: RSSSF {'jogos': 34, 'vitorias': 19, 'empates': 4, 'derrotas': 11, 'gols_pro': 59, 'gols_contra': 41}, jogos {'jogos': 34, 'vitorias': 19, 'empates': 4, 'derrotas': 11, 'gols_pro': 60, 'gols_contra': 42}; tabela, PSAP Sigli: RSSSF {'jogos': 34, 'vitorias': 6, 'empates': 9, 'derrotas': 19, 'gols_pro': 32, 'gols_contra': 65}, jogos {'jogos': 34, 'vitorias': 6, 'empates': 9, 'derrotas': 19, 'gols_pro': 33, 'gols_contra': 66}; tabela RSSSF x Wikipédia, Persiwa Wamena: 34 19-4-11 59-41 x 34 19-4-11 60-42; tabela RSSSF x Wikipédia, Persela Lamongan: 34 15-11-8 58-42 x 34 15-11-8 58-43; tabela RSSSF x Wikipédia, Gresik United: 34 11-5-18 35-69 x 34 11-5-18 36-69; tabela RSSSF x Wikipédia, PSAP Sigli: 34 6-9-19 32-65 x 34 6-9-19 33-66.
 
 ### 2013
 

@@ -9,10 +9,15 @@
   vice: a lista da RSSSF (campeoes.py). A temporada é a da lista ("1979/80", "1980/82", "2007").
 - Temporadas de tabela única (edicoes.TRECHO): os jogos da RSSSF (as datas e, na Galatama 1990/92, os autores); o ogol
   confere (2008/09, 2009/10 e de 2017 em diante); 2010/11 e 2011/12 sem jogos na RSSSF nem no ogol: os da matriz de
-  resultados da Wikipédia, sem a data; 1980/82 só com os 34 jogos do Cahaya Kita (a RSSSF não tem os outros); a Galatama
+  resultados da Wikipédia, com a data do site da PT Liga Indonesia (site_liga.py, cópias do Internet Archive; em 2011/12
+  a mesma do transfermarkt, com a rodada) e, em 2010/11, os 15 jogos que faltam na matriz em inglês pelo site (o placar
+  conferido com a matriz em indonésio; pelo_site, 26/12/2026); 1980/82 só com os 34 jogos do Cahaya Kita (a RSSSF não tem os outros); a Galatama
   de 1982/83, 1984, 1985, 1986/87, 1987/88, 1988/89, 1990 e 1992/93 só com a tabela final.
 - Temporadas em fases (parte2.FASES): 1983/84, 1993/94, 1994/95 a 2002, 2005 a 2007, 2014 e 2023/24, pela RSSSF.
 - Classificação: a tabela final da RSSSF, com o campeão em cima (nas em fases: parte2.classificacao).
+- D-228 (25/12/2026, data com intervalo na página): procurada em 26/12/2026 nas páginas da RSSSF da liga (os trechos de
+  edicoes.TRECHO e de parte2.FASES): nenhum jogo sob cabeçalho de vários dias (o único, "Playoffs [Mar 16-Apr 9]" de
+  1998/99, é o título da fase, e cada jogo tem a sua data logo abaixo); o site da liga e o transfermarkt dão um dia só.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -52,6 +57,8 @@ SO_PONTOS: dict = {}
 PARTICIPANTES: dict = {}
 TABELA_WIKI: set = set()
 SEM_JOGOS_RSSSF: set = set()
+# a data dos jogos pelo site da PT Liga Indonesia (pelo_site; pendências de fonte, 26/12/2026)
+SITE_LIGA = {"2010/11", "2011/12"}
 TEXTO_TEMPORADA = {
     "1979/80": "primeira edição da Galatama, a liga semiprofissional de clubes (a Perserikatan, das seleções das cidades, "
                "corria em paralelo até 1994); o BBSA Tama desistiu depois do primeiro turno (fica na tabela com os 13 "
@@ -245,6 +252,8 @@ def edicao(of: dict) -> dict:
         r["obs"].append("jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data")
     else:
         liga = []
+    if tp in SITE_LIGA and r["fonte_jogos"] == "Wikipédia":
+        pelo_site(tp, liga, r, tab, pv)
     for o in F.ogol_sem_placar(tp):   # "DA" (decisão administrativa) com o placar dado conhecido: entra como awd
         d = AWD.get((tp, o["mandante"], o["visitante"]))
         if d and o["resultado"] == "DA" and not any((j["mandante"], j["visitante"]) == (o["mandante"], o["visitante"])
@@ -490,6 +499,78 @@ def edicao(of: dict) -> dict:
     return r
 
 
+def pelo_site(tp: str, liga: list[dict], r: dict, tab: list[dict], pv: int | None) -> None:
+    """2010/11 e 2011/12 (SITE_LIGA): os jogos da matriz da Wikipédia ganham a data do site da PT Liga Indonesia
+    (F.site_liga; em 2011/12 a mesma do transfermarkt nos 306 jogos, que dá também a rodada); os jogos que a matriz em
+    inglês não tem entram pelo site, se a matriz em indonésio dá o mesmo placar (2010/11: 15); onde o site e a matriz
+    dão placares diferentes, fica o que fecha a tabela da RSSSF. A ordem dos jogos que já existiam fica a da matriz
+    (`_ordem`, para os ids não mudarem); os novos vão para o fim, na ordem do site."""
+    site, tm, wid = F.site_liga(tp), F.tm_calendario(tp), F.wiki_resultados_id(tp)
+    if not site:
+        return
+    tab0 = {x["clube"]: x for x in tab if x.get("v") is not None and x.get("gp") is not None and x["jogos"]}
+
+    def erros() -> int:
+        calc = tabela(liga, pv)
+        return sum(abs(calc[c][k] - x[q]) for c, x in tab0.items()
+                   for k, q in (("gols_pro", "gp"), ("gols_contra", "gc"), ("vitorias", "v"), ("empates", "e")))
+
+    igual_tm = 0
+    for k, j in enumerate(liga, 1):
+        j["_ordem"] = k
+        x = site.get((j["mandante"], j["visitante"]))
+        if not x:
+            continue
+        t = tm.get((j["mandante"], j["visitante"]))
+        j["data"], j["fonte"] = x["data"], "Wikipédia + site da liga (data)"
+        j["obs"] = [o for o in j["obs"] if not o.startswith("da matriz de resultados da Wikipédia")]
+        nota = "da matriz de resultados da Wikipédia; a data do site da PT Liga Indonesia (jogo nº " + str(x["np"]) + ")"
+        if t and t["data"] == x["data"]:
+            nota += ", a mesma do transfermarkt (com a rodada)"
+            j["rodada"] = t["rodada"]
+            igual_tm += 1
+        j["obs"].insert(0, nota)
+        if (x["gm"], x["gv"]) != (j["gm"], j["gv"]) and tab0 and pv:
+            antes, base = (j["gm"], j["gv"]), erros()
+            j["gm"], j["gv"] = x["gm"], x["gv"]
+            outros = [f"a matriz da Wikipédia dá {antes[0]}-{antes[1]}"] + \
+                ([f"o transfermarkt {t['gm']}-{t['gv']}"] if t else [])
+            if erros() < base:
+                j["obs"].append(f"placar do site da PT Liga Indonesia ({x['gm']}-{x['gv']}), que fecha a tabela da RSSSF ("
+                                + ", ".join(outros) + ")")
+                r["obs"].append(f"{j['mandante']} x {j['visitante']}: placar do site da PT Liga Indonesia "
+                                f"({x['gm']}-{x['gv']}; {', '.join(outros)}), que fecha a tabela da RSSSF")
+            else:
+                j["gm"], j["gv"] = antes
+                j["obs"].append(f"o site da PT Liga Indonesia dá {x['gm']}-{x['gv']}")
+    tem = {(j["mandante"], j["visitante"]) for j in liga}
+    novos = 0
+    for (m, v), x in sorted(site.items(), key=lambda it: it[1]["np"]):
+        if (m, v) in tem:
+            continue
+        if wid.get((m, v)) != (x["gm"], x["gv"]):
+            r["difs"].append(f"site da liga, {m} {x['gm']}-{x['gv']} {v} ({x['data']}): a matriz em indonésio dá "
+                             f"{wid.get((m, v))}; não entra")
+            continue
+        novos += 1
+        liga.append(F._novo(m, v, x["gm"], x["gv"], x["data"], "site da liga", f"liga-indonesia.co.id:{tp}:{x['np']}",
+                            _ordem=len(liga) + 1,
+                            obs=[f"a matriz da Wikipédia em inglês não tem o jogo: do site da PT Liga Indonesia (jogo nº "
+                                 f"{x['np']}), o mesmo placar da matriz da Wikipédia em indonésio"]))
+    for j in liga:   # decidido fora de campo (explicacoes.AWD)
+        d = AWD.get((tp, j["mandante"], j["visitante"]))
+        if d and (d["gm"], d["gv"]) == (j["gm"], j["gv"]):
+            j.update(awd=True, campo=d.get("campo"))
+            j["obs"].append(d["motivo"])
+    r["obs"] = [o for o in r["obs"] if not o.startswith("jogos da matriz de resultados da Wikipédia")]
+    r["fonte_jogos"] = "Wikipédia + site da liga"
+    r["obs"].append("jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), com a data do site da "
+                    "PT Liga Indonesia (liga-indonesia.co.id, cópia do Internet Archive)" +
+                    (f", a mesma do transfermarkt em {igual_tm} jogos" if igual_tm else "") +
+                    (f"; {novos} jogo(s) que a matriz em inglês não tem, pelo site (o placar confere com a matriz da "
+                     "Wikipédia em indonésio)" if novos else ""))
+
+
 def autores(j: dict) -> tuple[list[dict], str]:
     if not j["gm"] and not j["gv"]:   # 0-0: o colchete só tem a temperatura ou o pênalti perdido
         return [], ""
@@ -626,7 +707,9 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        # (_ordem: 2010/11 e 2011/12, a ordem da matriz da Wikipédia, para os ids não mudarem com as datas do site)
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("_ordem", 0), j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

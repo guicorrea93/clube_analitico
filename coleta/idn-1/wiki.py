@@ -7,7 +7,8 @@
   ou dos "team1=", "team2="... do primeiro "sports table" do artigo com todos os clubes (2024/25 e 2025/26 não têm a
   tabela no artigo);
 - resultados(tp): {(mandante, visitante): (gm, gv)} da primeira matriz "sports results" (1979/80, 2004, 2008/09 a 2014,
-  2016 e de 2017 em diante; parcial em 2015 e 2020).
+  2016 e de 2017 em diante; parcial em 2015 e 2020);
+- resultados_id(tp): a matriz do artigo em indonésio (ARTIGO_ID, id_<temporada>_isl.txt; só 2010/11, completa).
 
 Uso: python coleta/idn-1/wiki.py <temporada>
 """
@@ -150,6 +151,34 @@ def resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     for a, c, gm, gv in re.findall(r"\|\s*match_([^\s_=|]+)_([^\s_=|]+)\s*=\s*(\d+)\s*[–-]\s*(\d+)", b):
         if a in nomes and c in nomes:
             saida[(nomes[a][0], nomes[c][0])] = (int(gm), int(gv))
+    return saida
+
+
+# a matriz de resultados do artigo em indonésio (o modelo antigo "{{fb r header ...}}", "{{fb r team |t=...}}" e uma
+# célula "{{fb r |gf=..|ga=..}}" por adversário, na ordem do cabeçalho; "r=null" na diagonal): 2010/11, que confere os
+# 15 jogos que faltam na matriz do artigo em inglês (pendências de fonte, 26/12/2026)
+ARTIGO_ID = {"2010/11": "id_2010-11_isl"}
+
+
+def resultados_id(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
+    arq = PASTA / f"{ARTIGO_ID.get(tp, '-')}.txt"
+    if not arq.exists():
+        return {}
+    t = arq.read_text(encoding="utf-8")
+    i = t.find("{{fb r header")
+    cab = re.search(r"\{\{fb r header\s*\|nt=\d+\s*\|([^}]*)\}\}", t[i:]) if i >= 0 else None
+    if not cab:
+        return {}
+    times = [x.strip() for x in cab.group(1).split("|")]
+    saida = {}
+    for bloco in re.split(r"\{\{fb r team\s*\|t=", t[i:])[1:]:
+        mand = bloco.split("|")[0].split("}")[0].strip()
+        cel = re.findall(r"\{\{fb r\s*\|([^}]*)\}\}", bloco)[:len(times)]
+        assert "null" in cel[times.index(mand)], (tp, mand)   # a diagonal no lugar do clube: a ordem é a do cabeçalho
+        for k, c in enumerate(cel):
+            g = re.search(r"gf=\s*(\d+)\s*\|\s*ga=\s*(\d+)", c)
+            if g:
+                saida[(clube(mand, tp), clube(times[k], tp))] = (int(g.group(1)), int(g.group(2)))
     return saida
 
 

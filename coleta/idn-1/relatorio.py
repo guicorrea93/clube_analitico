@@ -37,7 +37,11 @@ Cahaya Kita; 2010/11 e 2011/12 só com a tabela; várias Galatamas só com a tab
 "liga-indonesia", id 629: jogos em 2008/09, 2009/10 e de 2017 em diante, `data/coleta/idn-1/ogol/` e
 `data/cache/ogol-idn-1/`); Wikipédia em inglês (artigos das temporadas, com as tabelas dos grupos e, em 1979/80, 2004, de
 2008/09 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/idn-1/wikipedia/clubes/`, e os da
-Wikipédia em indonésio para três clubes da Galatama).
+Wikipédia em indonésio para três clubes da Galatama); o site da PT Liga Indonesia (liga-indonesia.co.id, fora do ar,
+pelas cópias do Internet Archive de 14/07/2011 e 11/07/2012: a página "HASIL PERTANDINGAN" com todos os jogos de 2010/11
+e de 2011/12, com a data e o placar; `coleta/idn-1/site_liga.py`, `data/coleta/idn-1/site_liga/`); o transfermarkt
+(calendário de 2011/12, com a data e a rodada, `data/coleta/idn-1/transfermarkt/`); a matriz de resultados de 2010/11 da
+Wikipédia em indonésio (confere os 15 jogos que faltam na matriz em inglês).
 
 **Clubes:** {n_cl}, todos da Indonésia. Nome do artigo do clube na Wikipédia em inglês, sem "F.C." e sem o patrocinador
 ("Persib Bandung", "PSM Makassar", "Arema", "Bali United"); os da Galatama como a RSSSF. Identidade pela regra D-29 a,
@@ -57,7 +61,13 @@ título; decisão do Guilherme de 24/12/2026) ≠ Persegres Gresik; Persiba Bant
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora (o
 complemento, "[remaining 35']", entra com o placar final); anulado fica de fora. Temporadas de tabela única: os jogos da
 RSSSF (o ogol confere; o ogol é a base onde a RSSSF tem menos jogos, 2009/10 e 2019); 2010/11 e 2011/12 com os jogos da
-matriz da Wikipédia, sem a data. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela
+matriz da Wikipédia e a data do site da PT Liga Indonesia (pendências de fonte, 26/12/2026): em 2011/12 a data é a mesma
+do transfermarkt nos 306 jogos, que dá também a rodada, e o Persela x Gresik United fica com o 6-1 do site, que fecha a
+tabela da RSSSF (a matriz e o transfermarkt dão 6-2); em 2010/11 entram os 15 jogos que faltavam, pelo site (o placar
+confere com a matriz da Wikipédia em indonésio): os 210 fecham a tabela da RSSSF nos 15 clubes; o PSPS x Persiwa (0-3) é
+o jogo dado (`awd`) da nota da Wikipédia. D-228 (data com intervalo na página, 25/12/2026): procurada em 26/12/2026 nas
+páginas da RSSSF da liga, nenhum jogo sob cabeçalho de vários dias (o "Playoffs [Mar 16-Apr 9]" de 1998/99 é o título da
+fase, cada jogo tem a sua data); o site da liga, o transfermarkt e o ogol dão um dia só. Temporadas em fases: as fases da página da RSSSF (`coleta/idn-1/parte2.py`), com a tabela
 de confrontos completando as rodadas (1998/99). Correções com prova em `coleta/idn-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a final, o 3º lugar e as semifinais e depois cada
 fase, da última para a primeira, pela posição no grupo e pelos pontos (os números somam as tabelas das fases de grupos).
