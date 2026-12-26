@@ -401,6 +401,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
          "Flamengo 1-1 Vera Cruz (06/10): o Vera Cruz abandonou o jogo e a vitória foi dada ao Flamengo (a tabela da página "
          "conta a vitória): vitória sem gols, como o W.O., com o placar de campo na nota"),
     ]),
+    # 2003: o "Genus Rondoniense 0-3 Ji-Paraná" solto depois da última rodada do Grupo A é o Genus 0-3 CFA de 20/04 (Bola
+    # n@ Área: "Gênus 0x3 CFA", 20/04/2003; a tabela da página dá 8 jogos ao CFA, e o Ji-Paraná não é do grupo): BRRO1-004
+    ("ro2003.htm", [(r"(?m)^Genus Rondoniense[ \t]+0-3[ \t]+Ji-Paraná[ \t]*$", "[Apr 20]\nGenus Rondoniense  0-3  CFA",
+                     "o jogo solto do Grupo A é Genus 0-3 CFA, 20/04 (Bola n@ Área e a tabela da página)")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

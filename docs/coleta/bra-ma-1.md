@@ -430,6 +430,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo do Futebol Nacional incluído (Fase final): Sampaio Corrêa 1-0 Moto Club (1975-08-13) — triangular final: a página não o traz
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vitória do Mar
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Ferroviário-MA 2-1 Sampaio Corrêa
 
 ### 1976
 
@@ -476,6 +477,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Ajax — clube que o ogol não tem; entra só pela RSSSF
 - Expressinho — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Expressinho)
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
+- datas_corrigidas.csv: Imperatriz x Ajax-MA achado pelo confronto e o placar (data no pacote nenhuma, na linha 1980-09-21) -> 1980-09-03
+- datas_corrigidas.csv: Ajax-MA x Imperatriz achado pelo confronto e o placar (data no pacote nenhuma, na linha 1980-09-21) -> 1980-09-13
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: Imperatriz x Ajax-MA 1980-09-21 -> 1980-09-03, Futebol Nacional (dois jogos do confronto no mesmo dia))
 
 ### 1981

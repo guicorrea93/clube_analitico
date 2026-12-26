@@ -921,9 +921,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,6,Rio Branco-PR,17,1,6,0,1,5,0,9,meio
 1979,Primeira fase,6,Apucarana,18,1,6,0,1,5,2,16,rebaixamento
 1979,Primeira fase,7,Colorado-PR,1,14,7,7,0,0,15,2,meio
-1979,Primeira fase,7,Grêmio Maringá,2,11,7,5,1,1,12,4,meio
-1979,Primeira fase,7,Coritiba,3,11,7,4,3,0,17,5,meio
-1979,Primeira fase,7,Athletico-PR,4,10,7,4,2,1,15,4,meio
+1979,Primeira fase,7,Athletico-PR,2,11,7,5,1,1,14,2,meio
+1979,Primeira fase,7,Grêmio Maringá,3,11,7,5,1,1,12,4,meio
+1979,Primeira fase,7,Coritiba,4,11,7,4,3,0,17,5,meio
 1979,Primeira fase,7,Toledo FC,5,8,7,3,2,2,8,6,meio
 1979,Primeira fase,7,Guarapuava,6,8,7,3,2,2,6,7,meio
 1979,Primeira fase,7,Londrina,7,7,6,3,1,2,10,6,meio
@@ -931,8 +931,8 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,7,União Bandeirante,9,7,6,3,1,2,5,4,meio
 1979,Primeira fase,7,Iguaçu,10,7,7,3,1,3,5,6,meio
 1979,Primeira fase,7,Palmeiras de Pato Branco,11,7,7,2,3,2,7,5,meio
-1979,Primeira fase,7,Umuarama,12,5,6,2,1,3,7,9,meio
-1979,Primeira fase,7,Agroceres,13,5,7,2,1,4,7,20,meio
+1979,Primeira fase,7,Agroceres,12,5,7,2,1,4,7,20,meio
+1979,Primeira fase,7,Umuarama,13,4,6,2,0,4,5,8,meio
 1979,Primeira fase,7,Operário-PR,14,4,7,2,0,5,4,8,meio
 1979,Primeira fase,7,9 de Julho,15,3,7,1,1,5,7,12,meio
 1979,Primeira fase,7,Rio Branco-PR,16,3,7,1,1,5,1,9,meio
@@ -940,16 +940,16 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,7,Centenário,18,2,7,0,2,5,3,10,rebaixamento
 1979,Primeira fase,8,Colorado-PR,1,16,8,8,0,0,16,2,meio
 1979,Primeira fase,8,Coritiba,2,13,8,5,3,0,18,5,meio
-1979,Primeira fase,8,Grêmio Maringá,3,11,8,5,1,2,12,5,meio
-1979,Primeira fase,8,Athletico-PR,4,11,8,4,3,1,15,4,meio
+1979,Primeira fase,8,Athletico-PR,3,12,8,5,2,1,14,2,meio
+1979,Primeira fase,8,Grêmio Maringá,4,11,8,5,1,2,12,5,meio
 1979,Primeira fase,8,Toledo FC,5,10,8,4,2,2,10,6,meio
 1979,Primeira fase,8,Londrina,6,9,7,4,1,2,12,7,meio
 1979,Primeira fase,8,Matsubara,7,8,7,3,2,2,10,9,meio
 1979,Primeira fase,8,União Bandeirante,8,8,7,3,2,2,6,5,meio
 1979,Primeira fase,8,Iguaçu,9,8,8,3,2,3,5,6,meio
 1979,Primeira fase,8,Guarapuava,10,8,8,3,2,3,6,8,meio
-1979,Primeira fase,8,Umuarama,11,7,7,3,1,3,8,9,meio
-1979,Primeira fase,8,Palmeiras de Pato Branco,12,7,8,2,3,3,8,7,meio
+1979,Primeira fase,8,Palmeiras de Pato Branco,11,7,8,2,3,3,8,7,meio
+1979,Primeira fase,8,Umuarama,12,6,7,3,0,4,6,8,meio
 1979,Primeira fase,8,9 de Julho,13,5,8,2,1,5,10,14,meio
 1979,Primeira fase,8,Agroceres,14,5,8,2,1,5,9,23,meio
 1979,Primeira fase,8,Operário-PR,15,4,8,2,0,6,5,10,meio
@@ -959,14 +959,14 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,9,Colorado-PR,1,18,9,9,0,0,18,3,meio
 1979,Primeira fase,9,Coritiba,2,15,9,6,3,0,22,5,meio
 1979,Primeira fase,9,Grêmio Maringá,3,13,9,6,1,2,14,5,meio
-1979,Primeira fase,9,Toledo FC,4,12,9,5,2,2,13,7,meio
-1979,Primeira fase,9,Athletico-PR,5,11,8,4,3,1,15,4,meio
+1979,Primeira fase,9,Athletico-PR,4,12,8,5,2,1,14,2,meio
+1979,Primeira fase,9,Toledo FC,5,12,9,5,2,2,13,7,meio
 1979,Primeira fase,9,Londrina,6,10,8,4,2,2,12,7,meio
 1979,Primeira fase,9,Matsubara,7,10,8,4,2,2,14,10,meio
 1979,Primeira fase,9,União Bandeirante,8,10,8,4,2,2,7,5,meio
-1979,Primeira fase,9,Umuarama,9,8,8,3,2,3,9,10,meio
-1979,Primeira fase,9,Iguaçu,10,8,9,3,2,4,6,8,meio
-1979,Primeira fase,9,Guarapuava,11,8,9,3,2,4,7,11,meio
+1979,Primeira fase,9,Iguaçu,9,8,9,3,2,4,6,8,meio
+1979,Primeira fase,9,Guarapuava,10,8,9,3,2,4,7,11,meio
+1979,Primeira fase,9,Umuarama,11,7,8,3,1,4,7,9,meio
 1979,Primeira fase,9,Palmeiras de Pato Branco,12,7,9,2,3,4,8,8,meio
 1979,Primeira fase,9,9 de Julho,13,6,9,2,2,5,10,14,meio
 1979,Primeira fase,9,Agroceres,14,5,8,2,1,5,9,23,meio
@@ -978,14 +978,14 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,10,Coritiba,2,17,10,7,3,0,24,5,meio
 1979,Primeira fase,10,Grêmio Maringá,3,14,10,6,2,2,14,5,meio
 1979,Primeira fase,10,Toledo FC,4,13,10,5,3,2,13,7,meio
-1979,Primeira fase,10,União Bandeirante,5,12,9,5,2,2,11,5,meio
-1979,Primeira fase,10,Matsubara,6,12,9,5,2,2,15,10,meio
-1979,Primeira fase,10,Athletico-PR,7,11,9,4,3,2,15,6,meio
+1979,Primeira fase,10,Athletico-PR,5,12,9,5,2,2,14,4,meio
+1979,Primeira fase,10,União Bandeirante,6,12,9,5,2,2,11,5,meio
+1979,Primeira fase,10,Matsubara,7,12,9,5,2,2,15,10,meio
 1979,Primeira fase,10,Londrina,8,11,9,4,3,2,12,7,meio
 1979,Primeira fase,10,Palmeiras de Pato Branco,9,9,10,3,3,4,10,8,meio
-1979,Primeira fase,10,Umuarama,10,8,9,3,2,4,9,11,meio
-1979,Primeira fase,10,Iguaçu,11,8,10,3,2,5,6,9,meio
-1979,Primeira fase,10,Guarapuava,12,8,10,3,2,5,7,12,meio
+1979,Primeira fase,10,Iguaçu,10,8,10,3,2,5,6,9,meio
+1979,Primeira fase,10,Guarapuava,11,8,10,3,2,5,7,12,meio
+1979,Primeira fase,10,Umuarama,12,7,9,3,1,5,7,10,meio
 1979,Primeira fase,10,Agroceres,13,7,9,3,1,5,10,23,meio
 1979,Primeira fase,10,Operário-PR,14,6,10,3,0,7,7,14,meio
 1979,Primeira fase,10,9 de Julho,15,6,10,2,2,6,10,18,meio
@@ -997,13 +997,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,11,Grêmio Maringá,3,15,11,6,3,2,15,6,meio
 1979,Primeira fase,11,Toledo FC,4,15,11,6,3,2,14,7,meio
 1979,Primeira fase,11,União Bandeirante,5,14,10,6,2,2,14,5,meio
-1979,Primeira fase,11,Matsubara,6,13,10,5,3,2,15,10,meio
-1979,Primeira fase,11,Athletico-PR,7,12,10,4,4,2,16,7,meio
+1979,Primeira fase,11,Athletico-PR,6,13,10,5,3,2,15,5,meio
+1979,Primeira fase,11,Matsubara,7,13,10,5,3,2,15,10,meio
 1979,Primeira fase,11,Londrina,8,11,10,4,3,3,12,10,meio
 1979,Primeira fase,11,Iguaçu,9,10,11,4,2,5,7,9,meio
 1979,Primeira fase,11,Palmeiras de Pato Branco,10,9,11,3,3,5,10,9,meio
-1979,Primeira fase,11,Umuarama,11,9,10,3,3,4,9,11,meio
-1979,Primeira fase,11,Guarapuava,12,9,11,3,3,5,7,12,meio
+1979,Primeira fase,11,Guarapuava,11,9,11,3,3,5,7,12,meio
+1979,Primeira fase,11,Umuarama,12,8,10,3,2,5,7,10,meio
 1979,Primeira fase,11,Operário-PR,13,7,11,3,1,7,7,14,meio
 1979,Primeira fase,11,Agroceres,14,7,10,3,1,6,10,24,meio
 1979,Primeira fase,11,9 de Julho,15,6,11,2,2,7,10,20,meio
@@ -1015,14 +1015,14 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,12,Grêmio Maringá,3,17,12,7,3,2,18,6,meio
 1979,Primeira fase,12,União Bandeirante,4,16,11,7,2,2,15,5,meio
 1979,Primeira fase,12,Toledo FC,5,15,12,6,3,3,14,8,meio
-1979,Primeira fase,12,Matsubara,6,14,11,5,4,2,17,12,meio
-1979,Primeira fase,12,Athletico-PR,7,13,11,4,5,2,18,9,meio
+1979,Primeira fase,12,Athletico-PR,6,14,11,5,4,2,17,7,meio
+1979,Primeira fase,12,Matsubara,7,14,11,5,4,2,17,12,meio
 1979,Primeira fase,12,Londrina,8,12,11,4,4,3,13,11,meio
 1979,Primeira fase,12,Iguaçu,9,11,12,4,3,5,7,9,meio
 1979,Primeira fase,12,Palmeiras de Pato Branco,10,10,12,3,4,5,10,9,meio
 1979,Primeira fase,12,Guarapuava,11,10,12,3,4,5,8,13,meio
 1979,Primeira fase,12,Operário-PR,12,9,12,4,1,7,8,14,meio
-1979,Primeira fase,12,Umuarama,13,9,11,3,3,5,9,14,meio
+1979,Primeira fase,12,Umuarama,13,8,11,3,2,6,7,13,meio
 1979,Primeira fase,12,Agroceres,14,8,11,3,2,6,10,24,meio
 1979,Primeira fase,12,Centenário,15,8,12,2,4,6,7,16,meio
 1979,Primeira fase,12,9 de Julho,16,7,12,2,3,7,10,20,meio
@@ -1032,13 +1032,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,13,Coritiba,2,20,13,7,6,0,25,6,meio
 1979,Primeira fase,13,Grêmio Maringá,3,17,12,7,3,2,18,6,meio
 1979,Primeira fase,13,União Bandeirante,4,17,12,7,3,2,16,6,meio
-1979,Primeira fase,13,Matsubara,5,16,12,6,4,2,18,12,meio
-1979,Primeira fase,13,Toledo FC,6,15,13,6,3,4,15,10,meio
-1979,Primeira fase,13,Athletico-PR,7,15,12,5,5,2,20,10,meio
+1979,Primeira fase,13,Athletico-PR,5,16,12,6,4,2,19,8,meio
+1979,Primeira fase,13,Matsubara,6,16,12,6,4,2,18,12,meio
+1979,Primeira fase,13,Toledo FC,7,15,13,6,3,4,15,10,meio
 1979,Primeira fase,13,Londrina,8,14,12,5,4,3,18,11,meio
 1979,Primeira fase,13,Operário-PR,9,11,13,5,1,7,11,14,meio
-1979,Primeira fase,13,Umuarama,10,11,12,4,3,5,10,14,meio
-1979,Primeira fase,13,Iguaçu,11,11,13,4,3,6,7,14,meio
+1979,Primeira fase,13,Iguaçu,10,11,13,4,3,6,7,14,meio
+1979,Primeira fase,13,Umuarama,11,10,12,4,2,6,8,13,meio
 1979,Primeira fase,13,Palmeiras de Pato Branco,12,10,13,3,4,6,10,10,meio
 1979,Primeira fase,13,Guarapuava,13,10,13,3,4,6,9,17,meio
 1979,Primeira fase,13,Agroceres,14,8,12,3,2,7,10,25,meio
@@ -1050,12 +1050,12 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,14,Coritiba,2,21,14,7,7,0,26,7,meio
 1979,Primeira fase,14,Grêmio Maringá,3,19,13,8,3,2,21,6,meio
 1979,Primeira fase,14,União Bandeirante,4,17,13,7,3,3,17,8,meio
-1979,Primeira fase,14,Matsubara,5,17,13,6,5,2,19,13,meio
-1979,Primeira fase,14,Toledo FC,6,16,14,6,4,4,16,11,meio
-1979,Primeira fase,14,Athletico-PR,7,16,13,5,6,2,21,11,meio
+1979,Primeira fase,14,Athletico-PR,5,17,13,6,5,2,20,9,meio
+1979,Primeira fase,14,Matsubara,6,17,13,6,5,2,19,13,meio
+1979,Primeira fase,14,Toledo FC,7,16,14,6,4,4,16,11,meio
 1979,Primeira fase,14,Londrina,8,15,13,5,5,3,19,12,meio
-1979,Primeira fase,14,Umuarama,9,13,13,5,3,5,14,16,meio
-1979,Primeira fase,14,Operário-PR,10,12,14,5,2,7,12,15,meio
+1979,Primeira fase,14,Operário-PR,9,12,14,5,2,7,12,15,meio
+1979,Primeira fase,14,Umuarama,10,12,13,5,2,6,12,15,meio
 1979,Primeira fase,14,Palmeiras de Pato Branco,11,12,14,4,4,6,11,10,meio
 1979,Primeira fase,14,Iguaçu,12,11,14,4,3,7,9,18,meio
 1979,Primeira fase,14,Centenário,13,10,13,3,4,6,9,17,meio
@@ -1068,13 +1068,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,15,Coritiba,2,23,15,8,7,0,27,7,meio
 1979,Primeira fase,15,Grêmio Maringá,3,21,14,9,3,2,24,7,meio
 1979,Primeira fase,15,União Bandeirante,4,19,14,8,3,3,18,8,meio
-1979,Primeira fase,15,Matsubara,5,19,14,7,5,2,24,14,meio
-1979,Primeira fase,15,Athletico-PR,6,18,14,6,6,2,28,11,meio
+1979,Primeira fase,15,Athletico-PR,5,19,14,7,5,2,27,9,meio
+1979,Primeira fase,15,Matsubara,6,19,14,7,5,2,24,14,meio
 1979,Primeira fase,15,Toledo FC,7,16,15,6,4,5,16,12,meio
 1979,Primeira fase,15,Londrina,8,15,14,5,5,4,19,13,meio
 1979,Primeira fase,15,Palmeiras de Pato Branco,9,14,15,5,4,6,12,10,meio
-1979,Primeira fase,15,Umuarama,10,13,14,5,3,6,14,17,meio
-1979,Primeira fase,15,Operário-PR,11,13,15,5,3,7,12,15,meio
+1979,Primeira fase,15,Operário-PR,10,13,15,5,3,7,12,15,meio
+1979,Primeira fase,15,Umuarama,11,12,14,5,2,7,12,16,meio
 1979,Primeira fase,15,Iguaçu,12,11,15,4,3,8,9,19,meio
 1979,Primeira fase,15,Guarapuava,13,10,15,3,4,8,10,25,meio
 1979,Primeira fase,15,Centenário,14,10,14,3,4,7,9,24,meio
@@ -1085,15 +1085,15 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,16,Colorado-PR,1,26,16,13,0,3,31,8,meio
 1979,Primeira fase,16,Coritiba,2,25,16,9,7,0,28,7,meio
 1979,Primeira fase,16,Grêmio Maringá,3,23,15,10,3,2,26,7,meio
-1979,Primeira fase,16,Matsubara,4,21,15,8,5,2,28,15,meio
-1979,Primeira fase,16,União Bandeirante,5,20,15,8,4,3,19,9,meio
-1979,Primeira fase,16,Athletico-PR,6,20,15,7,6,2,30,12,meio
+1979,Primeira fase,16,Athletico-PR,4,21,15,8,5,2,29,10,meio
+1979,Primeira fase,16,Matsubara,5,21,15,8,5,2,28,15,meio
+1979,Primeira fase,16,União Bandeirante,6,20,15,8,4,3,19,9,meio
 1979,Primeira fase,16,Londrina,7,17,15,6,5,4,21,14,meio
 1979,Primeira fase,16,Toledo FC,8,17,16,6,5,5,18,14,meio
 1979,Primeira fase,16,Palmeiras de Pato Branco,9,14,16,5,4,7,13,14,meio
-1979,Primeira fase,16,Umuarama,10,13,15,5,3,7,15,19,meio
-1979,Primeira fase,16,Operário-PR,11,13,16,5,3,8,13,17,meio
-1979,Primeira fase,16,Iguaçu,12,13,16,5,3,8,10,19,meio
+1979,Primeira fase,16,Operário-PR,10,13,16,5,3,8,13,17,meio
+1979,Primeira fase,16,Iguaçu,11,13,16,5,3,8,10,19,meio
+1979,Primeira fase,16,Umuarama,12,12,15,5,2,8,13,18,meio
 1979,Primeira fase,16,Guarapuava,13,11,16,3,5,8,11,26,meio
 1979,Primeira fase,16,Apucarana,14,10,16,4,2,10,8,24,meio
 1979,Primeira fase,16,Agroceres,15,10,15,3,4,8,12,29,meio
@@ -1104,14 +1104,14 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,17,Grêmio Maringá,2,25,16,11,3,2,28,7,meio
 1979,Primeira fase,17,Coritiba,3,25,16,9,7,0,28,7,meio
 1979,Primeira fase,17,Matsubara,4,23,16,9,5,2,32,17,meio
-1979,Primeira fase,17,União Bandeirante,5,20,16,8,4,4,19,11,meio
-1979,Primeira fase,17,Athletico-PR,6,20,16,7,6,3,30,13,meio
+1979,Primeira fase,17,Athletico-PR,5,21,16,8,5,3,29,11,meio
+1979,Primeira fase,17,União Bandeirante,6,20,16,8,4,4,19,11,meio
 1979,Primeira fase,17,Londrina,7,17,16,6,5,5,23,18,meio
 1979,Primeira fase,17,Toledo FC,8,17,16,6,5,5,18,14,meio
 1979,Primeira fase,17,Palmeiras de Pato Branco,9,14,16,5,4,7,13,14,meio
 1979,Primeira fase,17,Operário-PR,10,13,16,5,3,8,13,17,meio
-1979,Primeira fase,17,Umuarama,11,13,16,5,3,8,15,20,meio
-1979,Primeira fase,17,Iguaçu,12,13,16,5,3,8,10,19,meio
+1979,Primeira fase,17,Iguaçu,11,13,16,5,3,8,10,19,meio
+1979,Primeira fase,17,Umuarama,12,12,16,5,2,9,13,19,meio
 1979,Primeira fase,17,Agroceres,13,12,16,4,4,8,13,29,meio
 1979,Primeira fase,17,Centenário,14,12,16,4,4,8,10,26,meio
 1979,Primeira fase,17,Guarapuava,15,11,16,3,5,8,11,26,meio
@@ -1122,13 +1122,13 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1979,Primeira fase,18,Grêmio Maringá,2,26,17,11,4,2,29,8,meio
 1979,Primeira fase,18,Coritiba,3,25,17,9,7,1,28,8,meio
 1979,Primeira fase,18,Matsubara,4,24,17,9,6,2,33,18,meio
-1979,Primeira fase,18,Athletico-PR,5,21,17,7,7,3,30,13,meio
+1979,Primeira fase,18,Athletico-PR,5,22,17,8,6,3,29,11,meio
 1979,Primeira fase,18,União Bandeirante,6,20,17,8,4,5,19,12,meio
 1979,Primeira fase,18,Londrina,7,19,17,7,5,5,24,18,meio
 1979,Primeira fase,18,Toledo FC,8,17,17,6,5,6,18,15,meio
 1979,Primeira fase,18,Operário-PR,9,15,17,6,3,8,16,17,meio
-1979,Primeira fase,18,Umuarama,10,15,17,6,3,8,16,20,meio
-1979,Primeira fase,18,Palmeiras de Pato Branco,11,15,17,5,5,7,14,15,meio
+1979,Primeira fase,18,Palmeiras de Pato Branco,10,15,17,5,5,7,14,15,meio
+1979,Primeira fase,18,Umuarama,11,14,17,6,2,9,14,19,meio
 1979,Primeira fase,18,Centenário,12,14,17,5,4,8,11,26,meio
 1979,Primeira fase,18,Iguaçu,13,13,17,5,3,9,10,21,meio
 1979,Primeira fase,18,Guarapuava,14,13,17,4,5,8,13,26,meio

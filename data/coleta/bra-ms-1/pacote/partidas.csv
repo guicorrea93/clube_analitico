@@ -232,7 +232,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-0030,1983,1º Turno - Fase final,,,1983-09-11,,Corumbaense,Taveirópolis,2,1,,,,,,,RSSSF Brasil,,,
 1983-0031,1983,1º Turno - Fase final,,,1983-09-11,,Comercial-MS,Operário-MS,1,0,,,,,,,RSSSF Brasil,,,
 1983-0032,1983,1º Turno - Fase final,,,1983-09-15,,Comercial-MS,Corumbaense,1,0,,,,,,,RSSSF Brasil,,,
-1983-0033,1983,1º Turno - Fase final,,,1983-09-15,,Taveirópolis,Operário-MS,0,5,,,,,,,RSSSF Brasil,,,
+1983-0033,1983,1º Turno - Fase final,,,,,Taveirópolis,Operário-MS,0,5,,,,,,,RSSSF Brasil,,,
 1983-0034,1983,2º Turno,,,1983-09-18,,EC Aquidauana,Corumbaense,1,1,,,,,,,RSSSF Brasil,,,
 1983-0035,1983,2º Turno,,,1983-09-18,,Operário-MS,Taveirópolis,3,2,,,,,,,RSSSF Brasil,,,
 1983-0036,1983,2º Turno,,,1983-09-21,,Corumbaense,Operário-MS,0,0,,,,,,,RSSSF Brasil,,,
@@ -1484,7 +1484,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0060,2004,Fase única,,12,2004-05-23,,CENE,Águia Negra,6,1,,,,,,,RSSSF Brasil,,,
 2004-0061,2004,Fase única,,13,2004-05-29,,Comercial-MS,Pantanal,1,2,,,,,,,RSSSF Brasil,,,
 2004-0062,2004,Fase única,,13,2004-05-29,,Coxim,Operário-MS,3,4,,,,,,,RSSSF Brasil,,,
-2004-0063,2004,Fase única,,13,2004-05-30,,União-MS,CENE,0,2,,,,,,,RSSSF Brasil,,,
+2004-0063,2004,Fase única,,13,2004-05-30,,União-MS,CENE,0,2,,,,,,,RSSSF Brasil,,,abandoned at 24' after 5 União players were sent off
 2004-0064,2004,Fase única,,13,2004-05-30,,Águia Negra,URSO Mundo Novo,2,0,,,,,,,RSSSF Brasil,,,
 2004-0065,2004,Fase única,,13,2004-05-30,,Taveirópolis,SERC,0,0,,,,,,,RSSSF Brasil,,,
 2004-0066,2004,Fase única,,14,2004-06-02,,CENE,Taveirópolis,3,1,,,,,,,RSSSF Brasil,,,
@@ -1632,7 +1632,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0062,2006,Primeira fase,,13,2006-04-23,,URSO Mundo Novo,Pantanal,1,2,,,,,,,RSSSF Brasil,,,
 2006-0063,2006,Primeira fase,,13,2006-04-23,,7 de Setembro-MS,CENE,0,2,,,,,,,RSSSF Brasil,,,
 2006-0064,2006,Primeira fase,,13,2006-04-23,,Operário-MS,Rio Verde-MS,2,1,,,,,,,RSSSF Brasil,,,
-2006-0065,2006,Primeira fase,,13,2006-04-23,,Coxim,Maracaju,9,0,,,,,,,RSSSF Brasil,,,
+2006-0065,2006,Primeira fase,,13,2006-04-23,,Coxim,Maracaju,9,0,,,,,,,RSSSF Brasil,,,"abandoned at 81', due to lack of players from Maracajú"
 2006-0066,2006,Primeira fase,,14,2006-04-29,,Maracaju,Operário-MS,1,2,,,,,,,RSSSF Brasil,,,
 2006-0067,2006,Primeira fase,,14,2006-04-30,,SERC,CENE,1,0,,,,,,,RSSSF Brasil,,,
 2006-0068,2006,Primeira fase,,14,2006-04-30,,Rio Verde-MS,URSO Mundo Novo,3,0,,,,,,,RSSSF Brasil,,,

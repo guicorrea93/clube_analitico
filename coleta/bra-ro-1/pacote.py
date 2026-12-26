@@ -22,6 +22,18 @@ from rsssf_ro1 import rsssf
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
+# artilheiro de uma fonte só (D-75; revisão de 23/12): temporada -> o que a lista dá; a edição fica sem artilheiro, com a nota
+ARTILHEIRO_FORA: dict[str, str] = {
+    "1986": "a lista da RSSSF (rotops.htm) dá Santos (São Domingos), 9 gols; o Futebol Nacional, o Bola n@ Área e o Campeões "
+            "do Futebol não dão artilheiro",
+}
+# artilheiro conferido em duas fontes, dado à mão (D-75): temporada -> [(jogador, clube, gols, fonte)] (BRRO1-005, BRRO1-008)
+ARTILHEIRO_MANUAL: dict[str, list[tuple[str, str, int, str]]] = {
+    "1992": [("Ademir", "Ji-Paraná", 16, "RSSSF (rotops.htm: \"Ademir[zinho?]\"), Futebol Nacional e Bola n@ Área (\"Ademir\")")],
+    "1994": [("Fabinho", "SE Ariquemes", 12, "Futebol Nacional e Bola n@ Área; a RSSSF (rotops.htm) dá \"Fábio [Fabinho?]\"")],
+    "2023": [("Léo Mineiro", "Real Ariquemes", 4, "Futebol Nacional e Bola n@ Área; a contagem dos gols com autor dá 3 (e "
+              "também Rennã, William Amendoim e Luan Viana, com 3)")],
+}
 
 def _ano_fim(ano, ps) -> int:
     """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
@@ -174,7 +186,14 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
-        if lista:
+        if str(ano) in ARTILHEIRO_FORA:
+            nota = f"sem artilheiro: {ARTILHEIRO_FORA[str(ano)]} (D-75)"
+            if nota not in OBS_EDICAO.get(str(ano), []):
+                OBS_EDICAO.setdefault(str(ano), []).append(nota)
+        elif str(ano) in ARTILHEIRO_MANUAL:
+            for jog, clube_art, n, fonte_art in ARTILHEIRO_MANUAL[str(ano)]:
+                linhas_art.append([str(ano), jog, clube_art, n, fonte_art])
+        elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (rotops.htm)"])
         elif ib["artilheiros"]:
@@ -194,7 +213,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                         linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
         # artilheiro com nota de outra fonte: temporada -> nota (até 25/12 aqui estavam as notas do Baiano de 1928 e
         # 1953, copiadas por engano)
-        NOTA_ARTILHEIRO: dict[str, str] = {}
+        NOTA_ARTILHEIRO: dict[str, str] = {"2025": "o Futebol Nacional (resumo) dá Ariel com 11 gols"}   # BRRO1-005
         for r in linhas_art:
             if r[0] == str(ano) and str(ano) in NOTA_ARTILHEIRO and NOTA_ARTILHEIRO[str(ano)] not in r[4]:
                 r[4] += "; " + NOTA_ARTILHEIRO[str(ano)]

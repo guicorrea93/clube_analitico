@@ -61,9 +61,9 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1958,0,,0,0,0,0,campeão ? (RSSSF: Ríver Atlético Clube; Wikipédia: River)
 1959,0,,0,0,0,0,campeão ? (RSSSF: Ríver Atlético Clube; Wikipédia: River)
 1960,51,,3,0,242,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
-1961,60,,3,0,193,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
+1961,60,,1,2,179,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
 1962,48,,3,0,152,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
-1963,59,,0,3,179,3,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
+1963,59,,0,3,177,3,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
 1964,58,,5,1,169,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 1965,57,,3,2,169,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 1966,0,,0,0,0,0,campeão ? (RSSSF: Piauí Esporte Clube; Wikipédia: Piauí)
@@ -71,7 +71,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1968,0,,0,0,0,0,campeão ? (RSSSF: Piauí Esporte Clube; Wikipédia: Piauí)
 1969,0,,0,0,0,0,campeão ? (RSSSF: Piauí Esporte Clube; Wikipédia: Piauí)
 1970,41,,3,0,151,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
-1971,39,,4,1,131,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+1971,39,,5,0,131,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
 1972,0,,0,0,0,0,campeão ? (RSSSF: Sociedade Esportiva Tiradentes; Wikipédia: SE Tiradentes)
 1973,48,,2,1,117,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
 1974,59,,3,2,160,0,campeão Tiradentes-PI (RSSSF: Sociedade Esportiva Tiradentes; Wikipédia: SE Tiradentes); divergências explicadas no relatório
@@ -81,26 +81,26 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1978,25,,0,0,66,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
 1979,0,,0,0,0,0,campeão ? (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
 1980,70,,0,0,215,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
-1981,69,,4,1,186,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
+1981,69,,5,0,186,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
 1982,0,,0,0,0,0,campeão ? (RSSSF: Sociedade Esportiva Tiradentes; Wikipédia: SE Tiradentes)
-1983,117,,5,2,332,0,campeão Auto Esporte-PI (RSSSF: Auto Esporte Clube; Wikipédia: Auto Esporte); divergências explicadas no relatório
-1984,95,,6,1,278,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+1983,117,,5,2,326,0,campeão Auto Esporte-PI (RSSSF: Auto Esporte Clube; Wikipédia: Auto Esporte); divergências explicadas no relatório
+1984,95,,7,0,278,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
 1985,0,,0,0,0,0,campeão ? (RSSSF: Piauí Esporte Clube; Wikipédia: Piauí)
-1986,67,,1,4,170,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+1986,67,,5,0,165,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
 1987,70,,4,0,135,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
-1988,77,,6,0,159,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
+1988,78,,6,0,159,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo)
 1989,54,,3,0,123,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
-1990,61,,2,3,134,0,campeão Tiradentes-PI (RSSSF: Sociedade Esportiva Tiradentes; Wikipédia: SE Tiradentes); divergências explicadas no relatório
+1990,61,,4,1,134,0,campeão Tiradentes-PI (RSSSF: Sociedade Esportiva Tiradentes; Wikipédia: SE Tiradentes); divergências explicadas no relatório
 1991,146,,2,0,299,0,campeão Picos (RSSSF: Sociedade Esportiva Picos; Wikipédia: Picos)
 1992,0,,0,0,0,0,campeão ? (RSSSF: 4 de Julho Esporte Clube; Wikipédia: 4 de Julho)
 1993,0,,0,0,0,0,campeão ? (RSSSF: 4 de Julho Esporte Clube; Wikipédia: 4 de Julho)
 1994,0,,0,0,0,0,campeão ? (RSSSF: Sociedade Esportiva Picos; Wikipédia: Picos)
-1995,109,,8,1,272,0,campeão Corisabbá (RSSSF: Associação Atlética Cori-Sabbá; Wikipédia: Cori-Sabbá); divergências explicadas no relatório
+1995,109,,9,0,272,0,campeão Corisabbá (RSSSF: Associação Atlética Cori-Sabbá; Wikipédia: Cori-Sabbá)
 1996,54,,2,0,131,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
 1997,68,,2,0,171,0,campeão Picos (RSSSF: Sociedade Esportiva Picos; Wikipédia: Picos)
 1998,51,,2,2,149,0,campeão Picos (RSSSF: Sociedade Esportiva Picos; Wikipédia: Picos); divergências explicadas no relatório
 1999,59,,4,2,194,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
-2000,96,95,5,1,300,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
+2000,95,95,5,1,297,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
 2001,57,57,0,3,182,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
 2002,71,71,1,1,200,170,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River); divergências explicadas no relatório
 2003,91,90,0,2,267,216,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
@@ -108,8 +108,8 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2005,70,70,2,1,185,37,campeão Parnaíba (RSSSF: Parnahyba Sport Club; Wikipédia: Parnahyba); divergências explicadas no relatório
 2006,70,70,4,0,155,21,campeão Parnaíba (RSSSF: Parnahyba Sport Club; Wikipédia: Parnahyba)
 2007,62,62,2,0,157,0,campeão River-PI (RSSSF: Ríver Atlético Clube; Wikipédia: River)
-2008,62,62,2,0,156,0,campeão Barras (RSSSF: Barras Futebol Club; Wikipédia: Barras)
-2009,100,100,6,1,293,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
+2008,62,62,0,2,157,0,campeão Barras (RSSSF: Barras Futebol Club; Wikipédia: Barras); divergências explicadas no relatório
+2009,100,100,6,1,291,0,campeão Flamengo-PI (RSSSF: Esporte Clube Flamengo; Wikipédia: Flamengo); divergências explicadas no relatório
 2010,84,84,2,1,224,183,campeão Comercial-PI (RSSSF: Comercial Atlético Clube; Wikipédia: Comercial); divergências explicadas no relatório
 2011,86,86,3,0,223,0,campeão 4 de Julho (RSSSF: 4 de Julho Esporte Clube; Wikipédia: 4 de Julho)
 2012,62,62,2,0,174,0,campeão Parnaíba (RSSSF: Parnahyba Sport Club; Wikipédia: Parnahyba)

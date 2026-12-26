@@ -11166,7 +11166,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0045,1999,1º Turno,,5,1999-03-28,,Olaria,Bangu,1,4,,,,,,,RSSSF Brasil,ogol:3472415,,
 1999-0046,1999,1º Turno,,6,1999-03-31,,Fluminense,Itaperuna,5,0,,,,,,,RSSSF Brasil,ogol:3472413,,
 1999-0047,1999,1º Turno,,6,1999-03-31,,Madureira,Vasco,0,2,,,,,,,RSSSF Brasil,ogol:3472412,,
-1999-0048,1999,1º Turno,,6,1999-03-31,,Olaria,Botafogo,1,0,,,abd,,,,RSSSF Brasil,ogol:3472411,,abandoned at 1-0 in 77' due to light failure; apparently finished or awarded 1-0
+1999-0048,1999,1º Turno,,6,1999-03-31,,Olaria,Botafogo,1,0,,,awd,,,,RSSSF Brasil,ogol:3472411,,abandoned at 1-0 in 77' due to light failure; apparently finished or awarded 1-0
 1999-0049,1999,1º Turno,,6,1999-03-31,,Bangu,Americano-RJ,2,2,,,,,,,RSSSF Brasil,ogol:3472410,,
 1999-0050,1999,1º Turno,,6,1999-04-01,,Flamengo,Friburguense,3,1,,,,,,,RSSSF Brasil,ogol:3472409,,
 1999-0051,1999,1º Turno,,7,1999-04-03,,Botafogo,Bangu,2,1,,,,,,,RSSSF Brasil,ogol:3472407,,

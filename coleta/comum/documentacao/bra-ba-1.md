@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 82; **artilheiros:** 60 temporadas com artilheiro (68 linhas, com empates).
 - **Classificação final:** 118 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1825 linhas.
-- **No banco (`db/futebol.db`):** sim (122 edições, 8610 jogos).
+- **No banco (`db/futebol.db`):** sim (122 edições, 8635 jogos).
 - **Observação da competição:** 1ª divisão da Bahia, de 1905 a 2026. Títulos divididos em 1938 (Bahia e Botafogo) e 1999 (Bahia e Vitória). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

@@ -1254,6 +1254,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1980
 
+- jogo anulado ou cancelado fica de fora: ABB 3-1 Galicia (1980-06-04) [anulado pela FBF]
+- jogo anulado ou cancelado fica de fora: Fluminense 2-0 ABB (1980-06-18) [suspenso por falta de energia no inicio do 2º tempo, foi anulado e jogado de novo no dia 16/07]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): ABB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galicia

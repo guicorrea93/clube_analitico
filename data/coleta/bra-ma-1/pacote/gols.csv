@@ -221,7 +221,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0027,Vitória do Mar,Ronaldo,,,normal,RSSSF
 1994-0031,Sampaio Corrêa,Neto,,,normal,RSSSF
 1994-0031,Sampaio Corrêa,Neto,,,normal,RSSSF
-1994-0031,Tupan,Adão/PEN,,,normal,RSSSF
+1994-0031,Tupan,Adão,,,penalti,RSSSF
 1994-0032,Caxiense,Marcos Piauí,,,normal,RSSSF
 1994-0032,Imperatriz,Sidney,,,normal,RSSSF
 1994-0032,Imperatriz,Sidney,,,normal,RSSSF
@@ -240,7 +240,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0038,Moto Club,Ismael,,,normal,RSSSF
 1994-0038,Moto Club,Ismael,,,normal,RSSSF
 1994-0038,Moto Club,Hiltinho,,,normal,RSSSF
-1994-0040,Sampaio Corrêa,Júlio César/PEN,,,normal,RSSSF
+1994-0040,Sampaio Corrêa,Júlio César,,,penalti,RSSSF
 1994-0043,Maranhão,Jackson,,,normal,RSSSF
 1994-0043,Maranhão,Jackson,,,normal,RSSSF
 1994-0043,Maranhão,Carlinhos,,,normal,RSSSF
@@ -263,7 +263,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0056,Maranhão,Chita,,,normal,RSSSF
 1994-0058,Moto Club,Essinho,,,normal,RSSSF
 1994-0058,Moto Club,Palhinha,,,normal,RSSSF
-1994-0058,Sampaio Corrêa,Mael/PEN,,,normal,RSSSF
+1994-0058,Sampaio Corrêa,Mael,,,penalti,RSSSF
 1994-0061,Moto Club,Palhinha,,,normal,RSSSF
 1994-0061,Moto Club,Essinho,,,normal,RSSSF
 1994-0066,Moto Club,Essinho,,,normal,RSSSF
@@ -330,7 +330,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0025,Moto Club,Leco,,,normal,RSSSF
 2002-0026,Maranhão,Cl�udio,,,normal,RSSSF
 2002-0026,Sampaio Corrêa,Liminha,,,normal,RSSSF
-2002-0028,Maranhão,Magno/PEN,,,normal,RSSSF
+2002-0028,Maranhão,Magno,,,penalti,RSSSF
 2002-0031,Viana,Cl�udio,,,normal,RSSSF
 2002-0031,Viana,Mendes,,,normal,RSSSF
 2002-0031,São Bento-MA,Cosme,,,normal,RSSSF
@@ -341,7 +341,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0033,Maranhão,Cl�udio Andr�,,,normal,RSSSF
 2002-0033,Maranhão,Humberto,,,normal,RSSSF
 2002-0033,Maranhão,Nando,,,normal,RSSSF
-2002-0033,Lago Verde,Danilo/PEN,,,normal,RSSSF
+2002-0033,Lago Verde,Danilo,,,penalti,RSSSF
 2002-0033,Lago Verde,Jaldo,,,normal,RSSSF
 2002-0034,Moto Club,Leandro,,,normal,RSSSF
 2002-0034,Moto Club,Jean Maranhense,,,normal,RSSSF
@@ -391,30 +391,30 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0079,Santa Inês,Jorge,,,normal,RSSSF
 2002-0079,Santa Inês,Iata,,,normal,RSSSF
 2002-0079,Santa Inês,Iata,,,normal,RSSSF
-2002-0081,Sampaio Corrêa,F�bio Della Pasqua/PEN,,,normal,RSSSF
+2002-0081,Sampaio Corrêa,F�bio Della Pasqua,,,penalti,RSSSF
 2002-0081,Sampaio Corrêa,Vanvan,,,normal,RSSSF
 2002-0081,Maranhão,Andr�,,,normal,RSSSF
 2002-0081,Maranhão,Magno,,,normal,RSSSF
-2002-0081,Maranhão,Mael/PEN,,,normal,RSSSF
+2002-0081,Maranhão,Mael,,,penalti,RSSSF
 2002-0082,Santa Inês,Iata,,,normal,RSSSF
 2002-0082,Lago Verde,Carlinhos,,,normal,RSSSF
 2002-0082,Lago Verde,Marrudo,,,normal,RSSSF
 2002-0083,Moto Club,Jean Carioca,,,normal,RSSSF
 2002-0083,Caxiense,Jonas,,,normal,RSSSF
 2002-0083,Caxiense,Guar�,,,normal,RSSSF
-2002-0084,Viana,Jean Marcelo/PEN,,,normal,RSSSF
-2002-0084,São Bento-MA,Chita/PEN,,,normal,RSSSF
+2002-0084,Viana,Jean Marcelo,,,penalti,RSSSF
+2002-0084,São Bento-MA,Chita,,,penalti,RSSSF
 2002-0085,Sampaio Corrêa,Gilson,,,normal,RSSSF
 2002-0085,Sampaio Corrêa,Z� Augusto,,,normal,RSSSF
 2002-0085,Lago Verde,Mi�do,,,normal,RSSSF
-2002-0086,Maranhão,Z� Raimundo/PEN,,,normal,RSSSF
-2002-0086,Viana,Mendes/PEN,,,normal,RSSSF
-2002-0087,São Bento-MA,Chita/PEN,,,normal,RSSSF
+2002-0086,Maranhão,Z� Raimundo,,,penalti,RSSSF
+2002-0086,Viana,Mendes,,,penalti,RSSSF
+2002-0087,São Bento-MA,Chita,,,penalti,RSSSF
 2002-0087,Caxiense,Edicarlos,,,normal,RSSSF
 2002-0091,Maranhão,Celso,,,normal,RSSSF
 2002-0091,Maranhão,Magno,,,normal,RSSSF
 2002-0091,Maranhão,Anderson,,,normal,RSSSF
-2002-0091,Santa Inês,Hilderlando/PEN,,,normal,RSSSF
+2002-0091,Santa Inês,Hilderlando,,,penalti,RSSSF
 2002-0092,Moto Club,Andr� Ramos,,,normal,RSSSF
 2002-0096,Maranhão,Mael,,,normal,RSSSF
 2002-0096,Maranhão,Pelezinho,,,normal,RSSSF
@@ -439,7 +439,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0109,São Bento-MA,Geraldo,,,normal,RSSSF
 2002-0109,São Bento-MA,Cosme,,,normal,RSSSF
 2002-0109,São Bento-MA,Rocha,,,normal,RSSSF
-2002-0109,Sampaio Corrêa,F�bio Roque/PEN,,,normal,RSSSF
+2002-0109,Sampaio Corrêa,F�bio Roque,,,penalti,RSSSF
 2002-0110,Maranhão,Mael,,,normal,RSSSF
 2002-0111,São Bento-MA,Cosme,,,normal,RSSSF
 2002-0112,Sampaio Corrêa,Gilson,,,normal,RSSSF
@@ -447,7 +447,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0113,Viana,Heraldo,,,normal,RSSSF
 2002-0113,Caxiense,Lu�s Carlos Guerreiro,,,normal,RSSSF
 2002-0114,Moto Club,Claydivan,,,normal,RSSSF
-2002-0114,Moto Club,Leandro/PEN,,,normal,RSSSF
+2002-0114,Moto Club,Leandro,,,penalti,RSSSF
 2002-0114,Lago Verde,C�cero,,,normal,RSSSF
 2002-0114,Lago Verde,Carlinhos,,,normal,RSSSF
 2002-0114,Lago Verde,Carlinhos,,,normal,RSSSF
@@ -478,7 +478,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0128,Santa Inês,Kelson,,,normal,RSSSF
 2002-0128,Sampaio Corrêa,Gilson,,,normal,RSSSF
 2002-0129,Maranhão,Nando,,,normal,RSSSF
-2002-0129,Maranhão,Magno/PEN,,,normal,RSSSF
+2002-0129,Maranhão,Magno,,,penalti,RSSSF
 2002-0129,Moto Club,Leandro,,,normal,RSSSF
 2002-0129,Moto Club,Leandro,,,normal,RSSSF
 2002-0129,Moto Club,Leco,,,normal,RSSSF
@@ -488,7 +488,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0131,Sampaio Corrêa,Silva,,,normal,RSSSF
 2002-0131,Santa Inês,Jean,,,normal,RSSSF
 2002-0131,Santa Inês,Piza,,,normal,RSSSF
-2002-0131,Santa Inês,Kelson/PEN,,,normal,RSSSF
+2002-0131,Santa Inês,Kelson,,,penalti,RSSSF
 2002-0132,Moto Club,Leandro,,,normal,RSSSF
 2002-0132,Moto Club,Leandro,,,normal,RSSSF
 2002-0132,Moto Club,Leco,,,normal,RSSSF
@@ -518,13 +518,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0011,Moto Club,Leco,52,,normal,RSSSF
 2003-0012,Moto Club,Marlon,63,,normal,RSSSF
 2003-0012,Moto Club,Magno,68,,normal,RSSSF
-2003-0013,Lago Verde,Carlinhos/PEN,,,normal,RSSSF
+2003-0013,Lago Verde,Carlinhos,,,penalti,RSSSF
 2003-0013,Sampaio Corrêa,Vanvan,11,,normal,RSSSF
-2003-0013,Sampaio Corrêa,Gilson/PEN,,,normal,RSSSF
+2003-0013,Sampaio Corrêa,Gilson,,,penalti,RSSSF
 2003-0013,Sampaio Corrêa,Cacá,,,normal,RSSSF
 2003-0013,Sampaio Corrêa,Juruna,,,normal,RSSSF
 2003-0014,Moto Club,Lúcio,31,,normal,RSSSF
-2003-0014,Lago Verde,Carlinhos/PEN,6,,normal,RSSSF
+2003-0014,Lago Verde,Carlinhos,6,,penalti,RSSSF
 2003-0015,Sampaio Corrêa,Gilson,7,,normal,RSSSF
 2003-0015,Sampaio Corrêa,Zé Augusto,19,,normal,RSSSF
 2003-0017,Moto Club,Tupã,25,,normal,RSSSF
@@ -548,7 +548,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0025,São Bento-MA,Enilson,41,,normal,RSSSF
 2003-0025,Viana,Serginho,52,,normal,RSSSF
 2003-0026,Caxiense,Daniel,,,normal,RSSSF
-2003-0026,Caxiense,Broas/PEN,,,normal,RSSSF
+2003-0026,Caxiense,Broas,,,penalti,RSSSF
 2003-0026,Chapadinha,Roberto Barros,,,normal,RSSSF
 2003-0026,Chapadinha,Edinho,,,normal,RSSSF
 2003-0026,Chapadinha,Toinho Cortês,,,normal,RSSSF
@@ -601,7 +601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0041,Falcão,Catê,83,,penalti,RSSSF
 2003-0041,Imperatriz,Barrô,4,,normal,RSSSF
 2003-0044,Moto Club,Marcos Gaúcho,19,,normal,RSSSF
-2003-0044,Chapadinha,Edinho/PEN,,,normal,RSSSF
+2003-0044,Chapadinha,Edinho,,,penalti,RSSSF
 2003-0045,São Bento-MA,Hilton,10,,normal,RSSSF
 2003-0045,São Bento-MA,,32,,normal,RSSSF
 2003-0045,Maranhão,Mazinho,6,,normal,RSSSF
@@ -632,7 +632,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0054,Moto Club,Marcos Gaúcho,,,normal,RSSSF
 2003-0054,Moto Club,Giba,,,normal,RSSSF
 2003-0055,Moto Club,Alex Santana,17,,normal,RSSSF
-2003-0056,Lago Verde,Jean Maranhense/PEN,,,normal,RSSSF
+2003-0056,Lago Verde,Jean Maranhense,,,penalti,RSSSF
 2003-0056,Sampaio Corrêa,Zé Augusto,,,normal,RSSSF
 2003-0056,Sampaio Corrêa,Zé Augusto,,,normal,RSSSF
 2003-0056,Sampaio Corrêa,Vanvan,,,normal,RSSSF
@@ -660,7 +660,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0063,Lago Verde,Kelson,62,,normal,RSSSF
 2003-0063,Maranhão,Dilton,7,,normal,RSSSF
 2003-0063,Maranhão,Carlinhos Coroatá,80,,normal,RSSSF
-2003-0064,Moto Club,Tupan/PEN,72,,normal,RSSSF
+2003-0064,Moto Club,Tupan,72,,penalti,RSSSF
 2003-0064,Sampaio Corrêa,Gilson,26,,normal,RSSSF
 2003-0064,Sampaio Corrêa,Gilson,27,,normal,RSSSF
 2003-0064,Sampaio Corrêa,Zé Augusto,90,,normal,RSSSF
@@ -725,7 +725,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0088,Santa Inês,Iata,54,,normal,RSSSF
 2003-0088,Santa Inês,Piza,89,,normal,RSSSF
 2003-0088,Bacabal,Jader,47,,normal,RSSSF
-2003-0089,Falcão,Catê/PEN,,,normal,RSSSF
+2003-0089,Falcão,Catê,,,penalti,RSSSF
 2003-0089,Falcão,Galván,,,normal,RSSSF
 2003-0089,Lago Verde,David,,,normal,RSSSF
 2003-0089,Lago Verde,Kelson,,,normal,RSSSF

@@ -1,7 +1,6 @@
 temporada,jogador,clube,gols,fonte
 1984,Cícero,Atlético Roraima,12,RSSSF (rrtops.htm)
 1986,Téo,Náutico-RR,6,RSSSF (rrtops.htm)
-1995,Souza,Atlético Roraima,7,RSSSF (rrtops.htm)
 1996,Totó,GAS,9,RSSSF (rrtops.htm)
 1997,Émerson,Baré,6,RSSSF (rrtops.htm)
 1998,Jamaica,Atlético Roraima,10,RSSSF (rrtops.htm)
@@ -36,9 +35,8 @@ temporada,jogador,clube,gols,fonte
 2020,Robemar,GAS,3,RSSSF (rrtops.htm)
 2021,Edinho Canutama,GAS,6,contagem dos gols com autor
 2021,Max,Náutico-RR,6,contagem dos gols com autor
-2022,Branco,Rio Negro-RR,5,contagem dos gols com autor
-2022,Rian,São Raimundo-RR,5,contagem dos gols com autor
-2022,Randerson Fininho,São Raimundo-RR,5,contagem dos gols com autor
+2022,Rian,São Raimundo-RR,5,"contagem dos gols com autor e Futebol Nacional (resumo: ""Rian, Fininho (São Raimundo)""); a contagem também dá Branco (Rio Negro), 5, que o Futebol Nacional não dá"
+2022,Randerson Fininho,São Raimundo-RR,5,"contagem dos gols com autor e Futebol Nacional (resumo: ""Rian, Fininho (São Raimundo)""); a contagem também dá Branco (Rio Negro), 5, que o Futebol Nacional não dá"
 2023,Blaise Tsague,Real-RR,10,contagem dos gols com autor
 2024,Raylson,GAS,8,contagem dos gols com autor
 2024,Kanter,São Raimundo-RR,8,contagem dos gols com autor

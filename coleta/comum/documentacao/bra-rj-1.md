@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2559 linhas.
-- **No banco (`db/futebol.db`):** sim (129 edições, 14074 jogos).
+- **No banco (`db/futebol.db`):** sim (129 edições, 14088 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
 ## 2. Fontes e regras

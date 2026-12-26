@@ -365,6 +365,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      "os jogos do campeão, sem data e sem título de fase, depois de \"Iniciado em Outubro de 1974.\"")]),
     ("rr1997.htm", [(_turnos_1997, None, "os dois turnos de 1997, com a semifinal e a final de cada um, e a final do campeonato")]),
     ("rr1998.htm", [(_data_por_extenso, None, "data \"March 27th:\" sozinha na linha")]),
+    # 2005: "Rio Negro 5-1 GAS (also reported 6-1)": a nota entre parênteses sumia; vai para a observação (o placar fica
+    # 5-1: a página dá os autores dos 6 gols do 5-1; o Futebol Nacional e o Bola n@ Área dão 6-1: BRRR1-003)
+    ("rr2005.htm", [(r"(?m)^(Rio Negro[ \t]+5-1[ \t]+GAS)[ \t]+\(also reported 6-1\)[ \t]*$", r"\1  [also reported 6-1]",
+                     "a nota \"also reported 6-1\" vai para a observação")]),
     ("rr2023.htm", [(r"^Baré 3-0 Atlético Roraima[ \t]*$", "Real 3-0 Atlético Roraima",
                      "o mandante é o Real (a tabela da página dá 5 jogos ao Real e 4 ao Baré; Futebol Nacional e ogol: Real "
                      "3-0 Roraima; o autor do 1º gol, Rai, é do Real na lista de artilheiros da página)")]),
@@ -401,7 +405,11 @@ _ACENTOS_PERDIDOS = {"Prorroga\ufffd\ufffdo": "Prorrogação", "prorroga\ufffd\u
                          ("Na?lson", "Naílson"), ("Rog?rio", "Rogério"), ("Alu?zio", "Aluízio"), ("F?bio", "Fábio"),
                          ("M?rcio", "Márcio"), ("R?bson", "Róbson"), ("Sass?", "Sassá"), ("crit?rio", "critério"),
                          ("est?o", "estão"), ("campe?es", "campeões"), ("campe?o", "campeão"), ("n?o", "não"),
-                         ("s?o", "são"), ("par?nteses", "parênteses"))}}
+                         ("s?o", "são"), ("par?nteses", "parênteses"),
+                         # autores de 2005 (BRRR1-005): Macalé, Tomáz e Ronei como no Futebol Nacional; Tói e Marinélson, a
+                         # única grafia com uma letra acentuada ("Le?s", de 2006, fica: Leás, Leís ou Leôs)
+                         ("Macal?", "Macalé"), ("Tom?z", "Tomáz"), ("R?nei", "Ronei"), ("T?i", "Tói"),
+                         ("Marin?lson", "Marinélson"))}}
 
 
 def _acentos(t: str) -> str:

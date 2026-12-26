@@ -1373,7 +1373,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0024,1994,Primeira fase,Grupo A,,1994-04-03,,São José-MT,Tangará,3,2,,,,,,,RSSSF Brasil,,,
 1994-0025,1994,Primeira fase,Grupo A,,1994-04-03,,União de Vera,Mixto,0,1,,,,,,,RSSSF Brasil,,,
 1994-0026,1994,Primeira fase,Grupo A,,1994-04-03,,CEOV Operário,Sinop,2,0,,,,,,,RSSSF Brasil,,,
-1994-0027,1994,Primeira fase,Grupo A,,1994-04-07,,Sorriso EC,São José-MT,1,1,,,,,,,RSSSF Brasil,,,
+1994-0027,1994,Primeira fase,Grupo A,,1994-04-07,,Sorriso EC,São José-MT,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sorriso EC; pontos dados fora de campo; placar de campo 1-1; pontos dados ao Sorriso
 1994-0028,1994,Primeira fase,Grupo A,,1994-04-07,,Sinop,União de Vera,3,0,,,,,,,RSSSF Brasil,,,
 1994-0029,1994,Primeira fase,Grupo A,,1994-04-10,,União de Vera,Tangará,0,1,,,,,,,RSSSF Brasil,,,
 1994-0030,1994,Primeira fase,Grupo A,,1994-04-10,,Mixto,Sorriso EC,2,0,,,,,,,RSSSF Brasil,,,
@@ -3332,7 +3332,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0045,2014,Final,,,2014-03-30,15:00,Cuiabá,Luverdense,1,0,,,,,,,RSSSF Brasil,ogol:3478431,,
 2014-0046,2014,Final,,,2014-04-06,15:00,Luverdense,Cuiabá,0,1,,,,,,,RSSSF Brasil,ogol:3478432,,
 2015-0001,2015,Primeira fase,Grupo A,1,2015-02-01,18:00,Mixto,CEOV Operário,0,3,,,,,,,RSSSF Brasil,ogol:4296300,,
-2015-0002,2015,Primeira fase,Grupo A,1,2015-02-01,18:00,Luverdense,Sinop,1,1,,,,,,,RSSSF Brasil,ogol:4296301,,
+2015-0002,2015,Primeira fase,Grupo A,1,2015-02-01,18:00,Luverdense,Sinop,1,1,,,,,,,RSSSF Brasil,ogol:4296301,,Sinop perdeu os pontos da partida e mais 3 pontos por escalar 3 jogadores irregulares
 2015-0003,2015,Primeira fase,Grupo A,2,2015-02-04,17:00,Chapada,Mixto,2,1,,,,,,,RSSSF Brasil,ogol:4296303,,
 2015-0004,2015,Primeira fase,Grupo A,2,2015-02-04,22:00,CEOV Operário,Luverdense,1,0,,,,,,,RSSSF Brasil,ogol:4296302,,
 2015-0005,2015,Primeira fase,Grupo A,3,2015-02-08,17:00,Mixto,Sinop,1,2,,,,,,,RSSSF Brasil,ogol:4296305,,
@@ -3352,13 +3352,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0019,2015,Primeira fase,Grupo A,10,2015-03-15,16:00,CEOV Operário,Mixto,0,2,,,,,,,RSSSF Brasil,ogol:4296318,,
 2015-0020,2015,Primeira fase,Grupo A,10,2015-03-15,18:00,Sinop,Luverdense,1,0,,,,,,,RSSSF Brasil,ogol:4296319,,
 2015-0021,2015,Primeira fase,Grupo B,1,2015-02-01,16:00,Cuiabá,Dom Bosco-MT,1,0,,,,,,,RSSSF Brasil,ogol:4296360,,
-2015-0022,2015,Primeira fase,Grupo B,1,2015-02-01,19:00,Rondonópolis,União-MT,2,3,,,,,,,RSSSF Brasil,ogol:4296361,,
-2015-0023,2015,Primeira fase,Grupo B,2,2015-02-04,21:10,Cacerense,Rondonópolis,2,2,,,,,,,RSSSF Brasil,ogol:4296363,,
-2015-0024,2015,Primeira fase,Grupo B,2,2015-02-04,21:10,União-MT,Cuiabá,0,1,,,,,,,RSSSF Brasil,ogol:4296362,,
-2015-0025,2015,Primeira fase,Grupo B,3,2015-02-07,20:00,União-MT,Cacerense,1,1,,,,,,,RSSSF Brasil,ogol:4296365,,
+2015-0022,2015,Primeira fase,Grupo B,1,2015-02-01,19:00,Rondonópolis,União-MT,2,3,,,,,,,RSSSF Brasil,ogol:4296361,,União perdeu os pontos da partida e mais 3 pontos por escalar 10 jogadores irregulares
+2015-0023,2015,Primeira fase,Grupo B,2,2015-02-04,21:10,Cacerense,Rondonópolis,2,2,,,,,,,RSSSF Brasil,ogol:4296363,,O Cacerense perdeu os pontos da partida e mais 3 pontos por escalar 3 jogadores irregulares.
+2015-0024,2015,Primeira fase,Grupo B,2,2015-02-04,21:10,União-MT,Cuiabá,0,1,,,,,,,RSSSF Brasil,ogol:4296362,,União perdeu 3 pontos por escalar 3 jogadores irregulares
+2015-0025,2015,Primeira fase,Grupo B,3,2015-02-07,20:00,União-MT,Cacerense,1,1,,,,,,,RSSSF Brasil,ogol:4296365,,O Cacerense perdeu os pontos da partida e mais 3 pontos por escalar 3 jogadores irregulares. O União perdeu os pontos da partida e mais 3 pontos por escalar 3 jogadores irregulares
 2015-0026,2015,Primeira fase,Grupo B,3,2015-02-08,20:00,Rondonópolis,Dom Bosco-MT,2,0,,,,,,,RSSSF Brasil,ogol:4296364,,
 2015-0027,2015,Primeira fase,Grupo B,4,2015-02-11,20:00,Cuiabá,Cacerense,4,0,,,,,,,RSSSF Brasil,ogol:4296366,,
-2015-0028,2015,Primeira fase,Grupo B,4,2015-02-11,23:00,Dom Bosco-MT,União-MT,2,1,,,,,,,RSSSF Brasil,ogol:4296367,,
+2015-0028,2015,Primeira fase,Grupo B,4,2015-02-11,23:00,Dom Bosco-MT,União-MT,2,1,,,,,,,RSSSF Brasil,ogol:4296367,,O União perdeu 3 pontos por escalar 3 jogadores irregulares
 2015-0029,2015,Primeira fase,Grupo B,5,2015-02-14,17:30,Cuiabá,Rondonópolis,0,0,,,,,,,RSSSF Brasil,ogol:4296369,,
 2015-0030,2015,Primeira fase,Grupo B,5,2015-02-19,21:10,Cacerense,Dom Bosco-MT,0,1,,,,,,,RSSSF Brasil,ogol:4296368,,
 2015-0031,2015,Primeira fase,Grupo B,6,2015-02-22,18:00,Cacerense,União-MT,3,1,,,,,,,RSSSF Brasil,ogol:4296371,,

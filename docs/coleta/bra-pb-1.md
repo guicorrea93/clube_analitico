@@ -79,7 +79,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1977 | RSSSF | 12 | 103 (0) | 269 | 0 | 5 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 6 | 45 (0) | 129 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1979 | RSSSF | 10 | 125 (0) | 368 | 0 | 8 / 2 | Campinense | RSSSF (classificação geral publicada) |
-| 1980 | RSSSF | 9 | 99 (0) | 236 | 0 | 5 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 9 | 99 (0) | 237 | 0 | 7 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 9 | 146 (0) | 422 | 0 | 5 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 10 | 175 (0) | 483 | 0 | 3 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 10 | 223 (0) | 657 | 0 | 1 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -148,6 +148,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1923
 
+- jogo anulado ou cancelado fica de fora: América 0-1 Cabo Branco (1923-11-11) [cancelled: interrompido aos 17 minutos por briga]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabo Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sanhauá
 - Cabo Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabo Branco)
@@ -329,6 +330,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palmeiras
 - Felipeia — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Felipeia)
 - Palmeiras — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Palmeiras-PB)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Sport-PB None-None Treze
 
 ### 1942
 
@@ -796,10 +798,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1980
 
-- tabela publicada x jogos — 1º Turno - Fase final / -: Botafogo-PB tabela [6, 3, 2, 1, 7, 4] jogos [6, 2, 3, 1, 6, 4] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno - Fase final / -: Treze tabela [6, 1, 3, 2, 6, 4] jogos [6, 1, 4, 1, 6, 3] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [31, 13, 12, 6, 41, 25] jogos [31, 12, 13, 6, 40, 25] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Treze tabela [22, 12, 6, 4, 45, 13] jogos [22, 12, 7, 3, 45, 12] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 

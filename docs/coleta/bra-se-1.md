@@ -293,6 +293,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 2 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Pirambu None-None Paulistano-SE
 
 ### 1948
 
@@ -435,6 +436,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Riachuelo-SE None-None ADM
 
 ### 1954
 
@@ -591,6 +593,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Itabaiana 4-1 Vasco-SE
 
 ### 1961
 
@@ -602,6 +605,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Paulistano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Paulistano-SE)
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
+- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Propriá None-None Santa Cruz-SE
 
 ### 1962
 
@@ -1299,7 +1303,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Confiança tabela [24, 18, 1, 5, 45, 23] jogos [24, 18, 1, 5, 45, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: São Domingos-SE tabela [18, 6, 5, 7, 25, 27] jogos [18, 6, 5, 7, 24, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Boca Júnior-SE tabela [18, 1, 2, 15, 14, 42] jogos [18, 1, 2, 15, 14, 43] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- placar corrigido pelo ogol — Itabaiana x Confiança (2008-05-01): RSSSF 1-1, ogol 0-3; fica o do ogol, que fecha com a tabela publicada
 - Fase final: Confiança +2 ponto(s) (tabela da página: 14 pontos com 4 V e 0 E; punição ou bônus)
 - Fase final: Sergipe +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; punição ou bônus)
 

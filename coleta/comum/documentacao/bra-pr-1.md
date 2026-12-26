@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 14560; **gols:** 41680; **gols com autor:** 2496 (6%); **cartões:** 0.
+- **Jogos:** 14560; **gols:** 41677; **gols com autor:** 2496 (6%); **cartões:** 0.
 - **Clubes:** 144; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3105 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 14505 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 14560 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
 
 ## 2. Fontes e regras

@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 38; **artilheiros:** 37 temporadas com artilheiro (44 linhas, com empates).
 - **Classificação final:** 56 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 546 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (98 edições, 1764 jogos).
 - **Observação da competição:** 1ª divisão do Acre, de 1919 a 2026. 1919-1988: era amadora (1919 e 1920, o Campeonato Riobranquense; a Liga Acriana de Esportes Terrestres até 1946 e a Federação Acriana de Desportos depois); profissional desde 1989. Em 1962, duas edições: o último campeonato do Território e o primeiro do Estado. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras

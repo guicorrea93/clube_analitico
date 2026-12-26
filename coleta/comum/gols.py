@@ -58,14 +58,18 @@ def _lado(texto: str) -> list[dict] | None:
         contra = False
         if mo := re.search(r"\s*/\s*o\.?g\.?(?=[\s\d']|$)", parte, re.I):
             parte, contra = (parte[:mo.start()] + " " + parte[mo.end():]).strip(), True
+        # ... e o pênalti ("Nando/PEN", "Esquerdinha [pen]", Piauiense 2002-2004): também era gol normal (BRPI1-013)
+        penal = False
+        if mpn := re.search(r"\s*(?:/\s*pen|\[\s*pen\s*\])(?=[\s\d']|$)", parte, re.I):
+            parte, penal = (parte[:mpn.start()] + " " + parte[mpn.end():]).strip(), True
         # minuto desconhecido ("Bararu ?p", "Zé Rebite ??", "?'", "??p", "Azevedo ?f"): o "?" ia para o nome; sozinho, o
         # autor é desconhecido e fica vazio (revisão de 23/12, item 9)
         if mq := re.match(r"^(?P<nome>.*?)(?:^|\s+)\?+'?\s*(?P<marca>og|pen|pk|p|f|c)?$", parte, re.I):
             nome, marca = mq["nome"].strip(), (mq["marca"] or "").lower()
             if len(nome) > 40:
                 return None
-            tipo = ("contra" if contra or marca == "og" else "penalti" if marca.startswith("p") else "falta" if marca == "f"
-                    else "normal")
+            tipo = ("contra" if contra or marca == "og" else "penalti" if penal or marca.startswith("p") else "falta"
+                    if marca == "f" else "normal")
             gols.append({"jogador": nome, "minuto": None, "acrescimo": None, "tipo": tipo})
             ultimo_nome = nome or None
             continue
@@ -79,9 +83,9 @@ def _lado(texto: str) -> list[dict] | None:
             return None
         ultimo_nome = nome
         novos = _minutos(resto, nome)
-        if contra:
+        if contra or penal:
             for g in novos:
-                g["tipo"] = "contra"
+                g["tipo"] = "contra" if contra else "penalti"
         gols += novos
     return gols
 

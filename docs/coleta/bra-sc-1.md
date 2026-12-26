@@ -93,7 +93,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 138 (0) | 400 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 12 | 138 (0) | 398 | 0 | 3 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 66 (66) | 218 | 181 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,7 +101,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 134 (134) | 478 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 12 | 134 (134) | 479 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 2 / 2 | Avaí | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 2 / 2 | Chapecoense | RSSSF (classificação geral publicada) |
@@ -363,6 +363,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1951
 
+- jogo anulado ou cancelado fica de fora: Avaí 0-3 Hercílio Luz (1952-05-25) [cancelled]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Aliados
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cruzeiro
@@ -1751,10 +1752,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2000
 
-- tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [11, 6, 2, 3, 23, 16] jogos [11, 5, 2, 4, 23, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Fraiburgo tabela [11, 3, 2, 6, 11, 16] jogos [11, 4, 2, 5, 13, 16] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Marcílio Dias tabela [22, 12, 5, 5, 45, 29] jogos [22, 11, 5, 6, 45, 31] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Fraiburgo tabela [22, 9, 5, 8, 27, 31] jogos [22, 10, 5, 7, 29, 31] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
@@ -1968,12 +1965,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- tabela publicada x jogos — Segunda fase / -: Avaí tabela [11, 7, 3, 1, 31, 9] jogos [11, 7, 3, 1, 30, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 20] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (0-3 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Figueirense tabela [24, 15, 4, 5, 60, 34] jogos [24, 15, 4, 5, 61, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Criciúma tabela [24, 15, 6, 3, 56, 30] jogos [24, 15, 6, 3, 56, 31] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Avaí tabela [22, 14, 4, 4, 60, 20] jogos [22, 14, 4, 4, 59, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Hermann Aichinger tabela [22, 6, 7, 9, 30, 38] jogos [22, 6, 7, 9, 30, 36] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Hermann Aichinger tabela [22, 6, 7, 9, 30, 38] jogos [22, 6, 7, 9, 30, 37] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (0-3 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - mando invertido no ogol — RSSSF Marcílio Dias 1-5 Criciúma, ogol Criciúma 5-1 Marcílio Dias (2008-02-27); fica a RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
 - Primeira fase: Juventus Jaraguá -3 ponto(s) (tabela da página: 6 pontos com 2 V e 3 E; punição ou bônus)

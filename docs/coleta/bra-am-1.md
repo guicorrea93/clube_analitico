@@ -761,7 +761,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2007
 
 - mando invertido no ogol — RSSSF Nacional-AM 4-3 São Raimundo, ogol São Raimundo 3-4 Nacional-AM (2007-05-11); fica a RSSSF
-- placar corrigido pelo ogol — Princesa x Rio Negro-AM (2007-05-10): RSSSF 0-1, ogol 1-0; fica o do ogol, que fecha com a tabela publicada
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Nacional-AM
 
 ### 2008

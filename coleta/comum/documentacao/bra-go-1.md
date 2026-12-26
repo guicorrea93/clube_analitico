@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 83, de 1944 a 2026; sem nenhum jogo: 1946, 1950, 1951, 1960, 1963, 1965, 1966.
-- **Jogos:** 8759; **gols:** 22555; **gols com autor:** 2965 (13%); **cartões:** 0.
+- **Jogos:** 8759; **gols:** 22549; **gols com autor:** 2965 (13%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 82 temporadas com artilheiro (89 linhas, com empates).
 - **Classificação final:** 76 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1863 linhas.
-- **No banco (`db/futebol.db`):** sim (83 edições, 8745 jogos).
+- **No banco (`db/futebol.db`):** sim (83 edições, 8759 jogos).
 - **Observação da competição:** 1ª divisão de Goiás, de 1944 a 2026 (1944-1962: era amadora, o campeonato de Goiânia que a FGF conta como Goiano). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

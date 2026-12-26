@@ -75,7 +75,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1991 | RSSSF | 12 | 138 (0) | 294 | 0 | 4 / 2 | Dom Bosco-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1994 | RSSSF | 14 | 124 (0) | 270 | 0 | 1 / 4 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 14 | 124 (0) | 268 | 0 | 1 / 4 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 10 | 99 (0) | 241 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 67 (0) | 160 | 0 | 3 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -392,6 +392,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1976
 
 - tabela publicada x jogos — Primeira fase / Chave Norte: União-MT tabela [4, 4, 0, 0, 9, 3] jogos [4, 4, 0, 0, 8, 2] — há jogo do clube sem conferência no ogol
+- jogo anulado ou cancelado fica de fora: Comercial 4-1 Uniao (1976-08-20) [jogo valido pelo 1. Turno; anulado a pedido do Comercial. Operario, campeao 76.]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Comercial de Poconé
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mixto
@@ -596,14 +597,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Primeira fase / Grupo A: CEOV Operário tabela [12, 7, 1, 4, 20, 9] jogos [13, 7, 2, 4, 21, 10] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — Primeira fase / Grupo A: Mixto tabela [12, 6, 3, 3, 15, 11] jogos [13, 6, 4, 3, 16, 12] — a tabela conta 12 jogos e as fontes trazem 13
-- tabela publicada x jogos — Primeira fase / Grupo A: Sorriso EC tabela [12, 6, 2, 4, 18, 13] jogos [12, 5, 3, 4, 18, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / Grupo A: São José-MT tabela [12, 5, 3, 4, 13, 11] jogos [12, 5, 4, 3, 13, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / Grupo A: Sorriso EC tabela [12, 6, 2, 4, 18, 13] jogos [12, 6, 2, 4, 17, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / Grupo A: São José-MT tabela [12, 5, 3, 4, 13, 11] jogos [12, 5, 3, 4, 12, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Mixto tabela [8, 3, 2, 3, 7, 8] jogos [9, 3, 2, 4, 7, 10] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Segunda fase / -: Dom Bosco-MT tabela [8, 2, 4, 2, 7, 6] jogos [9, 3, 4, 2, 9, 6] — a tabela conta 8 jogos e as fontes trazem 9
 - tabela publicada x jogos — Fase final / -: CEOV Operário tabela [25, 16, 5, 4, 47, 21] jogos [25, 15, 6, 4, 47, 21] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Sorriso EC tabela [22, 12, 5, 5, 34, 22] jogos [22, 11, 6, 5, 34, 22] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Sorriso EC tabela [22, 12, 5, 5, 34, 22] jogos [22, 12, 5, 5, 33, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Mixto tabela [22, 9, 5, 8, 23, 22] jogos [22, 9, 6, 7, 23, 22] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: São José-MT tabela [12, 5, 3, 4, 13, 11] jogos [12, 5, 4, 3, 13, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: São José-MT tabela [12, 5, 3, 4, 13, 11] jogos [12, 5, 3, 4, 12, 10] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cáceres
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio Jaciara

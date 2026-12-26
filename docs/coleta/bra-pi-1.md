@@ -13,7 +13,9 @@ só com campeão e vice (as 42 das ligas e 28 da Federação, com 1982, só 3 jo
 22/12/2026 e as páginas vieram do Internet Archive, `rsssfbrasil/origem.json`, iguais às do site); ogol (calendário de cada edição e o código
 de cada clube; jogos de 2000 a 2026; 2025 só nele); Futebol Nacional (futebolnacional.com.br; D-60) em 1950 (sem
 página) e em 1978, 1980 e 2022 (a página tem menos de 90% dos jogos dele), as datas que faltam e o resumo da competição
-(campeão e vice); Wikipédia em português (artigo "Campeonato Piauiense de Futebol": campeão e vice).
+(campeão e vice); Wikipédia em português (artigo "Campeonato Piauiense de Futebol": campeão, vice e a lista de
+artilheiros, a 2ª fonte da lista da RSSSF: só fica o artilheiro que as duas dão, D-75); Campeões do Futebol e Bola n@
+Área (vices e placares que a revisão conferiu).
 
 **Regras:** placar diferente entre RSSSF e ogol fica com a versão que fecha com a tabela publicada pela RSSSF; sem tabela,
 fica a da RSSSF. Os gols da prorrogação entram no placar (o dos 90 minutos fica na observação). W.O. conta como vitória
@@ -84,9 +86,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1958 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1959 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1960 | RSSSF | 10 | 51 (0) | 242 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 1961 | RSSSF | 10 | 60 (0) | 193 | 0 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 10 | 60 (0) | 179 | 0 | 1 / 2 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 7 | 48 (0) | 152 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 1963 | RSSSF | 7 | 59 (0) | 179 | 3 | 0 / 3 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 7 | 59 (0) | 177 | 3 | 0 / 3 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 7 | 58 (0) | 169 | 0 | 5 / 1 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1965 | RSSSF | 7 | 57 (0) | 169 | 0 | 3 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -94,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1970 | RSSSF | 8 | 41 (0) | 151 | 0 | 3 / 0 | Flamengo-PI | RSSSF (classificação geral publicada) |
-| 1971 | RSSSF | 6 | 39 (0) | 131 | 0 | 4 / 1 | Flamengo-PI | RSSSF (classificação geral publicada) |
+| 1971 | RSSSF | 6 | 39 (0) | 131 | 0 | 5 / 0 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1973 | RSSSF | 6 | 48 (0) | 117 | 0 | 2 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 6 | 59 (0) | 160 | 0 | 3 / 2 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -104,26 +106,26 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1978 | RSSSF | 10 | 25 (0) | 66 | 0 | 0 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1980 | RSSSF | 8 | 70 (0) | 215 | 0 | 0 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 8 | 69 (0) | 186 | 0 | 4 / 1 | River-PI | RSSSF (classificação geral publicada) |
+| 1981 | RSSSF | 8 | 69 (0) | 186 | 0 | 5 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 8 | 117 (0) | 332 | 0 | 5 / 2 | Auto Esporte-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 8 | 95 (0) | 278 | 0 | 6 / 1 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 117 (0) | 326 | 0 | 5 / 2 | Auto Esporte-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 8 | 95 (0) | 278 | 0 | 7 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1986 | RSSSF | 8 | 67 (0) | 170 | 0 | 1 / 4 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 8 | 67 (0) | 165 | 0 | 5 / 0 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 8 | 70 (0) | 135 | 0 | 4 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 6 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 78 (0) | 159 | 0 | 6 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 54 (0) | 123 | 0 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 10 | 61 (0) | 134 | 0 | 2 / 3 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 10 | 61 (0) | 134 | 0 | 4 / 1 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 12 | 146 (0) | 299 | 0 | 2 / 0 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1995 | RSSSF | 10 | 109 (0) | 272 | 0 | 8 / 1 | Corisabbá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 10 | 109 (0) | 272 | 0 | 9 / 0 | Corisabbá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 7 | 54 (0) | 131 | 0 | 2 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 8 | 68 (0) | 171 | 0 | 2 / 0 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 9 | 51 (0) | 149 | 0 | 2 / 2 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 9 | 59 (0) | 194 | 0 | 4 / 2 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 10 | 96 (95) | 300 | 0 | 5 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 10 | 95 (95) | 297 | 0 | 5 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 7 | 57 (57) | 182 | 0 | 0 / 3 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 71 (71) | 200 | 170 | 1 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 91 (90) | 267 | 216 | 0 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -131,8 +133,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 185 | 37 | 2 / 1 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 70 (70) | 155 | 21 | 4 / 0 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 2 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 8 | 62 (62) | 156 | 0 | 2 / 0 | Barras | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 12 | 100 (100) | 293 | 0 | 6 / 1 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 0 / 2 | Barras | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 12 | 100 (100) | 291 | 0 | 6 / 1 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 9 | 84 (84) | 224 | 183 | 2 / 1 | Comercial-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 9 | 86 (86) | 223 | 0 | 3 / 0 | 4 de Julho | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 8 | 62 (62) | 174 | 0 | 2 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
@@ -405,9 +407,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1961
 
-- classificação geral da página: Botafogo-PI +2 ponto(s) no total (8 pontos com 2 V e 2 E)
-- classificação geral da página: Rio Negro-PI +2 ponto(s) no total (5 pontos com 1 V e 1 E)
-- classificação geral da página: Caiçara -2 ponto(s) no total (4 pontos com 2 V e 2 E)
+- tabela publicada x jogos — Primeira fase / -: River-PI tabela [9, 8, 0, 1, 31, 8] jogos [9, 7, 0, 2, 26, 5] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Botafogo-PI tabela [9, 2, 2, 5, 10, 20] jogos [9, 3, 2, 4, 7, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Rio Negro-PI tabela [9, 1, 1, 7, 6, 26] jogos [9, 2, 1, 6, 5, 21] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Caiçara tabela [9, 2, 2, 5, 13, 16] jogos [9, 1, 2, 6, 8, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Botafogo-PI tabela [9, 2, 2, 5, 10, 20] jogos [9, 3, 2, 4, 7, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Rio Negro-PI tabela [9, 1, 1, 7, 6, 26] jogos [9, 2, 1, 6, 5, 21] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Caiçara tabela [9, 2, 2, 5, 13, 16] jogos [9, 1, 2, 6, 8, 15] — há jogo do clube sem conferência no ogol
+- Fase final: Botafogo-PI com 8 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Rio Negro-PI com 5 pontos na classificação geral (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase final: Caiçara com 4 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1962
 
@@ -415,15 +424,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1963
 
-- tabela publicada x jogos — Primeira fase / -: Flamengo-PI tabela [12, 5, 2, 5, 15, 12] jogos [12, 4, 3, 5, 15, 12] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [12, 3, 3, 6, 18, 19] jogos [14, 4, 5, 5, 22, 22] — a tabela conta 12 jogos e as fontes trazem 14
+- tabela publicada x jogos — Primeira fase / -: Flamengo-PI tabela [12, 5, 2, 5, 15, 12] jogos [12, 5, 2, 5, 14, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Comercial-PI tabela [12, 3, 3, 6, 18, 19] jogos [14, 4, 4, 6, 21, 21] — a tabela conta 12 jogos e as fontes trazem 14
 - tabela publicada x jogos — Primeira fase / -: Auto Esporte-PI tabela [12, 3, 3, 6, 13, 15] jogos [14, 3, 4, 7, 16, 19] — a tabela conta 12 jogos e as fontes trazem 14
 - tabela publicada x jogos — Segunda fase / -: River-PI tabela [4, 3, 1, 0, 15, 5] jogos [5, 3, 1, 1, 18, 9] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — Segunda fase / -: Flamengo-PI tabela [4, 1, 2, 1, 6, 6] jogos [5, 2, 2, 1, 9, 7] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — Fase final / -: River-PI tabela [19, 13, 5, 1, 49, 14] jogos [20, 13, 5, 2, 52, 18] — a tabela conta 19 jogos e as fontes trazem 20
-- tabela publicada x jogos — Fase final / -: Flamengo-PI tabela [16, 6, 4, 6, 21, 18] jogos [17, 6, 5, 6, 24, 19] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — Fase final / -: Comercial-PI tabela [16, 4, 4, 8, 24, 30] jogos [17, 4, 6, 7, 26, 32] — a tabela conta 16 jogos e as fontes trazem 17
+- tabela publicada x jogos — Fase final / -: Flamengo-PI tabela [16, 6, 4, 6, 21, 18] jogos [17, 7, 4, 6, 23, 18] — a tabela conta 16 jogos e as fontes trazem 17
+- tabela publicada x jogos — Fase final / -: Comercial-PI tabela [16, 4, 4, 8, 24, 30] jogos [17, 4, 5, 8, 25, 31] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase final / -: Auto Esporte-PI tabela [13, 3, 3, 7, 14, 17] jogos [16, 4, 4, 8, 21, 25] — a tabela conta 13 jogos e as fontes trazem 16
+- jogo anulado ou cancelado fica de fora: Comercial 2-0 Ríver (1963-07-28) [cancelled]
+- jogo anulado ou cancelado fica de fora: Flamengo 2-0 Piauí (1963-07-29) [cancelled]
 
 ### 1964
 
@@ -440,6 +451,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Flamengo-PI tabela [17, 10, 4, 3, 43, 20] jogos [20, 12, 4, 4, 48, 24] — a tabela conta 17 jogos e as fontes trazem 20
 - tabela publicada x jogos — Fase final / -: River-PI tabela [16, 11, 3, 2, 30, 11] jogos [19, 12, 3, 4, 34, 16] — a tabela conta 16 jogos e as fontes trazem 19
 - Fase final: River-PI com 26 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
+- Final: River-PI +1 ponto(s) (AJUSTE_MANUAL)
 
 ### 1966
 
@@ -463,8 +475,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1971
 
-- tabela publicada x jogos — Primeira fase / -: Flamengo-PI tabela [5, 4, 1, 0, 15, 2] jogos [6, 5, 1, 0, 18, 4] — a tabela conta 5 jogos e as fontes trazem 6
-- tabela publicada x jogos — Primeira fase / -: River-PI tabela [5, 4, 1, 0, 13, 4] jogos [6, 4, 1, 1, 15, 7] — a tabela conta 5 jogos e as fontes trazem 6
+- sem ocorrências
 
 ### 1972
 
@@ -478,6 +489,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Piauí 0-0 Parnaíba
 - vencedor da final pelos jogos (Tiradentes-PI) diferente do campeão oficial (River-PI); fica o oficial
 - 2º Turno: Flamengo-PI com 6 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
+- artilheiro só da RSSSF, fora (D-75): César (River) 8; a Wikipédia dá batistinha
 
 ### 1974
 
@@ -517,8 +529,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1981
 
-- tabela publicada x jogos — 1º Turno / -: Piauí tabela [7, 5, 1, 1, 18, 5] jogos [8, 5, 1, 2, 18, 6] — a tabela conta 7 jogos e as fontes trazem 8
-- tabela publicada x jogos — 1º Turno / -: River-PI tabela [7, 2, 5, 0, 11, 7] jogos [8, 3, 5, 0, 12, 7] — a tabela conta 7 jogos e as fontes trazem 8
+- sem ocorrências
 
 ### 1982
 
@@ -527,27 +538,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1983
 
 - tabela publicada x jogos — 3º Turno / -: Piauí tabela [7, 6, 1, 0, 13, 6] jogos [7, 6, 1, 0, 14, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [7, 3, 2, 2, 9, 7] jogos [7, 2, 3, 2, 9, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Auto Esporte-PI tabela [7, 3, 1, 3, 11, 8] jogos [7, 2, 2, 3, 13, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [7, 3, 2, 2, 9, 7] jogos [7, 3, 2, 2, 9, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Parnaíba tabela [7, 3, 1, 3, 11, 11] jogos [7, 2, 2, 3, 9, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Caiçara tabela [7, 0, 1, 6, 4, 12] jogos [7, 0, 3, 4, 8, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Comercial-PI tabela [7, 0, 1, 6, 5, 20] jogos [7, 0, 2, 5, 5, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [29, 14, 8, 7, 42, 29] jogos [29, 13, 9, 7, 42, 31] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Auto Esporte-PI tabela [30, 15, 5, 10, 52, 34] jogos [30, 14, 6, 10, 54, 37] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [29, 14, 8, 7, 42, 29] jogos [29, 14, 8, 7, 42, 30] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: River-PI tabela [30, 13, 7, 10, 51, 45] jogos [30, 13, 7, 10, 48, 40] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Piauí tabela [26, 12, 8, 6, 39, 33] jogos [26, 12, 8, 6, 40, 33] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Parnaíba tabela [21, 6, 7, 8, 26, 28] jogos [21, 5, 8, 8, 24, 28] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Caiçara tabela [21, 2, 6, 13, 18, 36] jogos [21, 2, 8, 11, 22, 38] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Comercial-PI tabela [26, 1, 5, 20, 24, 73] jogos [26, 1, 6, 19, 24, 71] — há jogo do clube sem conferência no ogol
 - Fase final: Tiradentes-PI +2 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
 - Fase final: Piauí +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
 
 ### 1984
 
-- tabela publicada x jogos — 2º Turno / -: Flamengo-PI tabela [7, 5, 1, 1, 10, 4] jogos [9, 6, 2, 1, 13, 6] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Tiradentes-PI tabela [7, 3, 0, 4, 14, 13] jogos [9, 3, 1, 5, 16, 16] — a tabela conta 7 jogos e as fontes trazem 9
-- 2º Turno - Fase final: Flamengo-PI +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
-- 2º Turno - Fase final: Auto Esporte-PI +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
+- Fase final: Flamengo-PI +1 ponto(s) (tabela da página: 6 pontos com 2 V e 1 E; punição ou bônus)
+- Fase final: Auto Esporte-PI +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
 
 ### 1985
 
@@ -555,26 +560,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1986
 
-- tabela publicada x jogos — 1º Turno / -: Piauí tabela [7, 2, 3, 2, 6, 8] jogos [7, 3, 3, 1, 10, 8] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Auto Esporte-PI tabela [7, 2, 0, 5, 8, 20] jogos [7, 1, 0, 6, 8, 24] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Parnaíba tabela [7, 3, 2, 2, 6, 4] jogos [7, 2, 3, 2, 6, 5] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Comercial-PI tabela [7, 0, 4, 3, 6, 11] jogos [7, 0, 5, 2, 7, 11] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno - Final / -: Piauí tabela [17, 7, 7, 3, 27, 19] jogos [17, 8, 7, 2, 31, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno - Final / -: Parnaíba tabela [15, 4, 3, 8, 8, 14] jogos [15, 3, 4, 8, 8, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno - Final / -: Auto Esporte-PI tabela [14, 4, 1, 9, 15, 33] jogos [14, 3, 1, 10, 15, 37] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno - Final / -: Comercial-PI tabela [14, 1, 4, 9, 11, 23] jogos [14, 1, 5, 8, 12, 23] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Piauí tabela [19, 7, 8, 4, 28, 23] jogos [19, 8, 8, 3, 32, 23] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Parnaíba tabela [15, 4, 3, 8, 8, 14] jogos [15, 3, 4, 8, 8, 15] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Auto Esporte-PI tabela [14, 4, 1, 9, 15, 33] jogos [14, 3, 1, 10, 15, 37] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Comercial-PI tabela [14, 1, 4, 9, 11, 23] jogos [14, 1, 5, 8, 12, 23] — há jogo do clube sem conferência no ogol
+- sem ocorrências
 
 ### 1987
 
-- sem ocorrências
+- artilheiro só da RSSSF, fora (D-75): Gena (Comercial) 8; a Wikipédia dá catita
+- artilheiro só da RSSSF, fora (D-75): Sima (Ríver) 8; a Wikipédia dá catita
 
 ### 1988
 
 - vencedor da final pelos jogos (4 de Julho) diferente do campeão oficial (Flamengo-PI); fica o oficial
+- Fase final: Flamengo-PI +1 ponto(s) (AJUSTE_MANUAL)
 
 ### 1989
 
@@ -582,16 +578,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1990
 
-- tabela publicada x jogos — 1º Turno / Grupo A: Auto Esporte-PI tabela [4, 2, 2, 0, 7, 4] jogos [5, 2, 3, 0, 7, 4] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — 1º Turno / Grupo A: River-PI tabela [4, 1, 1, 2, 6, 6] jogos [5, 1, 2, 2, 6, 6] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — 1º Turno / Grupo B: Caiçara tabela [4, 2, 1, 1, 4, 3] jogos [5, 2, 2, 1, 4, 3] — a tabela conta 4 jogos e as fontes trazem 5
-- tabela publicada x jogos — 1º Turno / Grupo B: Piauí tabela [4, 0, 1, 3, 1, 8] jogos [5, 0, 2, 3, 1, 8] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — Fase final / -: Tiradentes-PI tabela [19, 10, 6, 3, 16, 10] jogos [19, 10, 6, 3, 18, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Caiçara tabela [17, 4, 8, 5, 16, 19] jogos [18, 4, 9, 5, 16, 19] — a tabela conta 17 jogos e as fontes trazem 18
-- tabela publicada x jogos — Fase final / -: Auto Esporte-PI tabela [15, 7, 7, 1, 32, 17] jogos [16, 7, 8, 1, 32, 17] — a tabela conta 15 jogos e as fontes trazem 16
 - tabela publicada x jogos — Fase final / -: 4 de Julho tabela [13, 5, 4, 4, 14, 7] jogos [13, 5, 4, 4, 14, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: River-PI tabela [9, 2, 5, 2, 10, 7] jogos [10, 2, 6, 2, 10, 7] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Piauí tabela [9, 1, 2, 6, 4, 24] jogos [10, 1, 3, 6, 4, 24] — a tabela conta 9 jogos e as fontes trazem 10
 - Fase final: Tiradentes-PI com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 - Fase final: 4 de Julho com 15 pontos na classificação geral (+1), mas a linha não fecha com os jogos lidos: sem ajuste
 
@@ -613,8 +601,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
-- tabela publicada x jogos — 4º Turno - Semifinal / -: Caiçara tabela [2, 1, 0, 1, 2, 2] jogos [4, 3, 0, 1, 7, 4] — a tabela conta 2 jogos e as fontes trazem 4
-- campeão pela lista oficial, Corisabbá; o 1º pela soma dos jogos da última fase é Caiçara (desempate, jogo extra ou pontos tirados fora de campo)
+- Fase final: Corisabbá +2 ponto(s) (AJUSTE_MANUAL)
+- Fase final: Caiçara +1 ponto(s) (AJUSTE_MANUAL)
+- Fase final: Parnaíba +1 ponto(s) (AJUSTE_MANUAL)
 
 ### 1996
 
@@ -641,11 +630,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2000
 
+- tabela publicada x jogos — 2º Turno / Grupo B: Corisabbá tabela [9, 3, 3, 3, 15, 18] jogos [8, 2, 3, 3, 12, 18] — a tabela conta 9 jogos e as fontes trazem 8
+- tabela publicada x jogos — 2º Turno / Grupo B: Paysandu-PI tabela [9, 3, 1, 5, 11, 17] jogos [8, 3, 1, 4, 11, 14] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — 2º Turno / Grupo B: Parnaíba tabela [7, 2, 4, 1, 14, 10] jogos [8, 2, 4, 2, 14, 13] — a tabela conta 7 jogos e as fontes trazem 8
 - tabela publicada x jogos — 2º Turno / Grupo B: Picos tabela [7, 1, 4, 2, 13, 15] jogos [8, 2, 4, 2, 16, 15] — a tabela conta 7 jogos e as fontes trazem 8
-- jogo só no ogol, incluído em 2. Turno - First Phase / Group B: Parnaíba 0-3 Picos (2000-05-22)
-- só na RSSSF (não achado no ogol): Paysandu-PI 0-3 Corisabbá (None)
-- 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Paysandu-PI 0-3 Corisabbá
 
 ### 2001
 
@@ -705,20 +693,25 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
+- tabela publicada x jogos — Primeira fase / -: 4 de Julho tabela [14, 6, 4, 4, 27, 17] jogos [14, 6, 4, 4, 28, 17] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Piauí tabela [14, 1, 2, 11, 10, 33] jogos [14, 1, 2, 11, 10, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: 4 de Julho tabela [16, 6, 4, 6, 27, 19] jogos [16, 6, 4, 6, 28, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Piauí tabela [14, 1, 2, 11, 10, 33] jogos [14, 1, 2, 11, 10, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF River-PI 0-0 Caiçara, ogol Caiçara 0-0 River-PI (2008-03-29); fica a RSSSF
 - mando invertido no ogol — RSSSF Caiçara 1-2 River-PI, ogol River-PI 2-1 Caiçara (2008-05-14); fica a RSSSF
 - placar diferente no ogol — 4 de Julho x Piauí (2008-04-20): RSSSF 1-0, ogol 2-0; fica o da RSSSF
+- 1 placares corrigidos (placares_corrigidos.csv, ogol, Bola n@ Área e Campeões do Futebol (BRPI1-011; a página não dá os autores))
 
 ### 2009
 
-- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Flamengo-PI tabela [12, 6, 1, 5, 21, 11] jogos [24, 15, 3, 6, 42, 22] — a tabela conta 12 jogos e as fontes trazem 24
+- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Flamengo-PI tabela [12, 6, 1, 5, 21, 11] jogos [24, 15, 3, 6, 41, 21] — a tabela conta 12 jogos e as fontes trazem 24
 - tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Picos tabela [12, 9, 2, 1, 27, 10] jogos [18, 10, 4, 4, 35, 19] — a tabela conta 12 jogos e as fontes trazem 18
-- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Comercial-PI tabela [12, 8, 3, 1, 20, 14] jogos [16, 8, 3, 5, 24, 24] — a tabela conta 12 jogos e as fontes trazem 16
+- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Comercial-PI tabela [12, 8, 3, 1, 20, 14] jogos [16, 8, 4, 4, 25, 23] — a tabela conta 12 jogos e as fontes trazem 16
 - tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Barras tabela [12, 6, 5, 1, 20, 12] jogos [18, 8, 7, 3, 29, 20] — a tabela conta 12 jogos e as fontes trazem 18
 - tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: 4 de Julho tabela [12, 7, 0, 5, 34, 19] jogos [24, 12, 4, 8, 58, 32] — a tabela conta 12 jogos e as fontes trazem 24
-- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Parnaíba tabela [12, 5, 4, 3, 19, 20] jogos [16, 6, 4, 6, 22, 31] — a tabela conta 12 jogos e as fontes trazem 16
+- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Parnaíba tabela [12, 5, 4, 3, 19, 20] jogos [16, 6, 4, 6, 21, 30] — a tabela conta 12 jogos e as fontes trazem 16
 - tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: River-PI tabela [12, 4, 5, 3, 15, 15] jogos [16, 6, 6, 4, 23, 17] — a tabela conta 12 jogos e as fontes trazem 16
-- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Oeiras AC tabela [12, 4, 2, 6, 19, 22] jogos [18, 6, 3, 9, 25, 32] — a tabela conta 12 jogos e as fontes trazem 18
+- tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Oeiras AC tabela [12, 4, 2, 6, 19, 22] jogos [18, 5, 4, 9, 24, 33] — a tabela conta 12 jogos e as fontes trazem 18
 - tabela publicada x jogos — *** FLAMENGO win Second Stage; no Final needed / -: Princesa do Sul tabela [12, 2, 5, 5, 7, 18] jogos [14, 2, 5, 7, 8, 28] — a tabela conta 12 jogos e as fontes trazem 14
 - mando invertido no ogol — RSSSF Picos 1-2 Oeiras AC, ogol Oeiras AC 2-1 Picos (2009-03-01); fica a RSSSF
 - mando invertido no ogol — RSSSF Oeiras AC 1-2 Picos, ogol Picos 2-1 Oeiras AC (2009-03-22); fica a RSSSF
@@ -731,6 +724,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — 4 de Julho x Caiçara (2009-05-17): RSSSF 4-1, ogol 2-0; fica o da RSSSF
 - placar diferente no ogol — Comercial-PI x Oeiras AC (2009-05-24): RSSSF 1-3, ogol 2-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: 4 de Julho x Flamengo-PI, ogol 2009-04-15); fica a do ogol
+- 2 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (BRPI1-011; a página não dá os autores))
 
 ### 2010
 

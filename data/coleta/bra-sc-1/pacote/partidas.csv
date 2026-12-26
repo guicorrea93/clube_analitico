@@ -1319,7 +1319,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0122,1971,2º Turno,,,1971-08-29,,Hercílio Luz,América-SC,1,0,,,,,,,RSSSF Brasil,,,
 1971-0123,1971,2º Turno,,,1971-08-29,,Juventus de Rio do Sul,Próspera,1,1,,,,,,,RSSSF Brasil,,,
 1971-0124,1971,2º Turno,,,1971-08-29,,Blumenau,Almirante Barroso,2,0,,,,,,,RSSSF Brasil,,,
-1971-0125,1971,2º Turno,,,1971-08-29,,Caxias-SC,Paysandu-SC,0,0,,,,,,,RSSSF Brasil,,,
+1971-0125,1971,2º Turno,,,1971-08-29,,Caxias-SC,Paysandu-SC,0,0,,,,,,,RSSSF Brasil,,,o Paysandu perdeu os pontos da partida
 1971-0126,1971,2º Turno,,,1971-09-05,,América-SC,Avaí,4,1,,,,,,,RSSSF Brasil,,,
 1971-0127,1971,2º Turno,,,1971-09-05,,Próspera,Caxias-SC,1,1,,,,,,,RSSSF Brasil,,,
 1971-0128,1971,2º Turno,,,1971-09-05,,Blumenau,Paysandu-SC,0,0,,,,,,,RSSSF Brasil,,,
@@ -3738,7 +3738,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0020,1982,1º Turno,,7,,,Rio do Sul,Blumenau,1,0,,,,,,,RSSSF Brasil,,,
 1982-0021,1982,1º Turno,,7,,,Internacional-SC,Paysandu-SC,2,2,,,,,,,RSSSF Brasil,,,
 1982-0022,1982,1º Turno,,7,,,Chapecoense,Avaí,0,3,,,,,,,RSSSF Brasil,,,
-1982-0023,1982,1º Turno,,7,,,Figueirense,Joaçaba EC,1,2,,,,,,,RSSSF Brasil,,,
+1982-0023,1982,1º Turno,,7,,,Figueirense,Joaçaba EC,1,2,,,,,,,RSSSF Brasil,,,confirmar data
 1982-0024,1982,1º Turno,,8,,,Rio do Sul,Figueirense,1,2,,,,,,,RSSSF Brasil,,,
 1982-0025,1982,1º Turno,,8,,,Marcílio Dias,Joaçaba EC,2,0,,,,,,,RSSSF Brasil,,,
 1982-0026,1982,1º Turno,,8,,,Avaí,Carlos Renaux,0,0,,,,,,,RSSSF Brasil,,,
@@ -7814,7 +7814,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0013,2000,Primeira fase,,3,2000-03-18,,Tubarão FC,Figueirense,1,2,,,,,,,RSSSF Brasil,,,
 2000-0014,2000,Primeira fase,,3,2000-03-19,,Avaí,Joinville,1,1,,,,,,,RSSSF Brasil,,,
 2000-0015,2000,Primeira fase,,3,2000-03-19,,Brusque,Criciúma,0,0,,,,,,,RSSSF Brasil,,,
-2000-0016,2000,Primeira fase,,3,2000-03-19,,Marcílio Dias,Fraiburgo,1,2,,,,,,,RSSSF Brasil,,,
+2000-0016,2000,Primeira fase,,3,2000-03-19,,Marcílio Dias,Fraiburgo,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 1-2)
 2000-0017,2000,Primeira fase,,3,2000-03-19,,Atlético Alto Vale,Chapecoense,3,2,,,,,,,RSSSF Brasil,,,
 2000-0018,2000,Primeira fase,,3,2000-03-19,,Avaí/Kindermann,Lages,0,0,,,,,,,RSSSF Brasil,,,
 2000-0019,2000,Primeira fase,,4,2000-03-22,,Criciúma,Marcílio Dias,4,0,,,,,,,RSSSF Brasil,,,
@@ -8770,7 +8770,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0091,2008,Segunda fase,,5,2008-03-15,,Figueirense,Brusque,6,4,,,,,,,RSSSF Brasil,ogol:558569,,
 2008-0092,2008,Segunda fase,,5,2008-03-15,,Joinville,Criciúma,2,2,,,,,,,RSSSF Brasil,ogol:558568,,
 2008-0093,2008,Segunda fase,,5,2008-03-16,,Juventus Jaraguá,Atlético Tubarão,2,5,,,,,,,RSSSF Brasil,ogol:558570,,
-2008-0094,2008,Segunda fase,,5,2008-03-16,,Hermann Aichinger,Avaí,0,2,,,,,,,RSSSF Brasil,ogol:558571,,
+2008-0094,2008,Segunda fase,,5,2008-03-16,,Hermann Aichinger,Avaí,0,3,,,awd,,,,RSSSF Brasil,ogol:558571,,resultado 0-3 dado no tribunal (o jogo terminou 0-2)
 2008-0095,2008,Segunda fase,,5,2008-03-16,,Metropolitano,Marcílio Dias,1,0,,,,,,,RSSSF Brasil,ogol:558572,,
 2008-0096,2008,Segunda fase,,5,2008-03-16,,Chapecoense,Guarani-SC,6,1,,,,,,,RSSSF Brasil,ogol:558573,,
 2008-0097,2008,Segunda fase,,6,2008-03-22,,Avaí,Juventus Jaraguá,5,0,,,,,,,RSSSF Brasil,ogol:558574,,
@@ -9108,9 +9108,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0093,2011,Semifinal,,,2011-04-24,16:00,Chapecoense,Joinville,2,1,,,,,,,RSSSF Brasil,ogol:1673693,,
 2011-0094,2011,Semifinal,,,2011-04-24,18:30,Figueirense,Avaí,0,2,,,,,,,RSSSF Brasil,ogol:1673694,,
 2011-0095,2011,Fase final,,,2011-02-27,17:00,Figueirense,Criciúma,0,1,,,,,,,RSSSF Brasil,ogol:1637691,,
-2011-0096,2011,Fase final,,,2011-05-01,16:00,Chapecoense,Avaí,2,2,,,,,,,RSSSF Brasil,ogol:1675705,,
+2011-0096,2011,Fase final,,,2011-05-01,16:00,Chapecoense,Avaí,2,2,,,,,,,RSSSF Brasil,ogol:1675705,,Chapecoense win due to better campaign/A Chapecoense venceu devido à melhor campanha.
 2011-0097,2011,Fase final,,,2011-05-08,16:00,Criciúma,Chapecoense,1,0,,,,,,,RSSSF Brasil,ogol:1685614,,
-2011-0098,2011,Fase final,,,2011-05-15,16:00,Chapecoense,Criciúma,1,0,,,,,,,RSSSF Brasil,ogol:1685615,,
+2011-0098,2011,Fase final,,,2011-05-15,16:00,Chapecoense,Criciúma,1,0,,,,,,,RSSSF Brasil,ogol:1685615,,Chapecoense win due to better campaign/A Chapecoense venceu devido à melhor campanha.
 2012-0001,2012,Primeira fase,,1,2012-01-21,17:00,Hermann Aichinger,Criciúma,4,3,,,,,,,RSSSF Brasil,ogol:2140769,,
 2012-0002,2012,Primeira fase,,1,2012-01-21,19:30,Figueirense,Marcílio Dias,5,0,,,,,,,RSSSF Brasil,ogol:2140773,,
 2012-0003,2012,Primeira fase,,1,2012-01-22,17:00,Chapecoense,Avaí,1,0,,,,,,,RSSSF Brasil,ogol:2140770,,
@@ -9476,11 +9476,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0082,2015,Segunda fase,,9,2015-04-12,16:00,Joinville,Figueirense,3,1,,,,,,,RSSSF Brasil,ogol:4385414,,
 2015-0083,2015,Segunda fase,,9,2015-04-12,16:00,Internacional-SC,Chapecoense,2,1,,,,,,,RSSSF Brasil,ogol:4385415,,
 2015-0084,2015,Segunda fase,,9,2015-04-12,18:30,Criciúma,Metropolitano,1,0,,,,,,,RSSSF Brasil,ogol:4385413,,
-2015-0085,2015,Segunda fase,,10,2015-04-18,16:00,Metropolitano,Joinville,0,0,,,,,,,RSSSF Brasil,ogol:4385418,,
+2015-0085,2015,Segunda fase,,10,2015-04-18,16:00,Metropolitano,Joinville,0,0,,,,,,,RSSSF Brasil,ogol:4385418,,Joiville perdeu 4 pontos nesta partida. Decisão foi homologada no dia 15/07/2015 pelo STJD.
 2015-0086,2015,Segunda fase,,10,2015-04-19,16:00,Chapecoense,Criciúma,1,0,,,,,,,RSSSF Brasil,ogol:4385416,,
 2015-0087,2015,Segunda fase,,10,2015-04-19,16:00,Figueirense,Internacional-SC,2,0,,,,,,,RSSSF Brasil,ogol:4385417,,
 2015-0088,2015,Final,,,2015-04-26,16:00,Figueirense,Joinville,0,0,,,,,,,RSSSF Brasil,ogol:4439018,,
-2015-0089,2015,Final,,,2015-05-03,16:00,Joinville,Figueirense,0,0,,,,,,,RSSSF Brasil,ogol:4439019,,
+2015-0089,2015,Final,,,2015-05-03,16:00,Joinville,Figueirense,0,0,,,,,,,RSSSF Brasil,ogol:4439019,,O título ficou sub-júdice até o dia 15/07/2015. Tudo em função da possível perda de 4 pontos pelo Joinville no jogo do dia 18/04 contra o Metropolitano por ter escalado o jogador André Diego irregularmente. A decisão final acabou sendo desfavorável ao Joinville que perdeu a vantagem dos dois empates na final e consequentemente o título.
 2016-0001,2016,Primeira fase,,1,2016-01-30,17:00,Chapecoense,Internacional-SC,2,1,,,,,,,RSSSF Brasil,ogol:4825042,,"att 3,772"
 2016-0002,2016,Primeira fase,,1,2016-01-30,19:30,Guarani-SC,Joinville,0,1,,,,,,,RSSSF Brasil,ogol:4825043,,att 617
 2016-0003,2016,Primeira fase,,1,2016-01-31,17:00,Metropolitano,Camboriú,1,0,,,,,,,RSSSF Brasil,ogol:4825046,,att 496

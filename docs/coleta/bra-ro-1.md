@@ -81,7 +81,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2000 | RSSSF | 11 | 56 (0) | 206 | 0 | 2 / 0 | Guajará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 8 | 38 (0) | 108 | 0 | 2 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF | 6 | 44 (0) | 128 | 0 | 2 / 0 | CFA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 9 | 38 (2) | 137 | 88 | 1 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 9 | 38 (2) | 137 | 88 | 2 / 0 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -253,6 +253,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Ferroviário-RO tabela [14, 7, 4, 3, 19, 6] jogos [15, 7, 4, 4, 20, 8] — a tabela conta 14 jogos e as fontes trazem 15
 - jogo anulado ou cancelado fica de fora: Rondônia 3-0 Vasco da Gama (1976-06-24) [annulled: o Rondônia escalou Cristóvão de forma irregular]
 - classificação geral da página: EC Rondônia -1 ponto(s) no total (1 pontos com 0 V e 2 E)
+- Fase final: EC Rondônia sem o ajuste de -1 (a classificação final da página dá 1 ponto com 0 V e 2 E, sem nota e sem 2ª fonte)
 
 ### 1977
 
@@ -392,7 +393,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2003
 
-- tabela publicada x jogos — Primeira fase / Grupo A: CFA tabela [8, 7, 1, 0, 39, 10] jogos [7, 6, 1, 0, 36, 10] — a tabela conta 8 jogos e as fontes trazem 7
 - só na RSSSF (não achado no ogol): Guajará 1-0 Cruzeiro-RO (2003-03-30)
 - só na RSSSF (não achado no ogol): CFA 4-1 Shallon (2003-03-30)
 - só na RSSSF (não achado no ogol): Genus 2-2 Shallon (2003-04-02)
@@ -412,7 +412,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Cruzeiro-RO 0-6 CFA (2003-05-13)
 - só na RSSSF (não achado no ogol): CFA 3-1 Genus (2003-05-17)
 - só na RSSSF (não achado no ogol): Shallon 2-1 Guajará (2003-05-17)
-- só na RSSSF (não achado no ogol): Genus 0-3 Ji-Paraná (2003-05-17)
+- só na RSSSF (não achado no ogol): Genus 0-3 CFA (2003-04-20)
 - só na RSSSF (não achado no ogol): União Cacoalense 3-1 Vilhena (2003-03-29)
 - só na RSSSF (não achado no ogol): Ji-Paraná 3-0 Pinheiros-RO (2003-03-30)
 - só na RSSSF (não achado no ogol): Vilhena 1-0 Ji-Paraná (2003-04-06)
@@ -429,7 +429,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Ji-Paraná 3-3 CFA (2003-06-01)
 - só na RSSSF (não achado no ogol): União Cacoalense 5-1 Guajará (2003-06-01)
 - só na RSSSF (não achado no ogol): CFA 1-1 Ji-Paraná (2003-06-06)
-- Primeira fase / Grupo A: CFA com 19 pontos na classificação geral (-3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Primeira fase / Grupo A: CFA -3 ponto(s) (tabela da página: 19 pontos com 7 V e 1 E; punição ou bônus)
 
 ### 2004
 
@@ -462,6 +462,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Vilhena x União Cacoalense (2008-04-06): RSSSF 3-0, ogol 2-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Genus 3-2 União Cacoalense: RSSSF 2008-05-08, ogol 2008-05-15; fica a da RSSSF
 - Primeira fase: União Cacoalense +2 ponto(s) (tabela da página: 11 pontos com 1 V e 6 E; punição ou bônus)
+- Primeira fase: União Cacoalense sem o ajuste de +2 (a tabela da página dá 11 pontos com 1 V e 6 E (são 9); o Bola n@ Área dá 9 pontos (14 J, 1-6-7), sem bônus)
 
 ### 2009
 

@@ -1289,6 +1289,12 @@ SEM_VICE: dict[str, str] = {
     "1985": "vice indefinido: só a Wikipédia dá (Baré); a página da RSSSF e o Futebol Nacional não dão",
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+# ajuste de pontos que a tabela da página dá sem nota e que outra fonte desmente (erro de conta da página: Pts que não fecham
+# com V e E): temporada -> {clube: motivo}; o ajuste sai (RC5-258, revisão de 23/12)
+SEM_AJUSTE: dict[str, dict[str, str]] = {
+    "2009": {"Atlético Roraima": "a classificação geral da página dá 22 pontos com 7 V e 2 E (são 23); o Bola n@ Área dá 23 "
+                                 "pontos (10 J, 7-2-1), sem punição"},
+}
 OBS_EDICAO: dict[str, list[str]] = {
     **{a: [f"jogos do Futebol Nacional (D-60): {m}"] for a, m in __import__("edicoes").FUTEBOL_NACIONAL.items()},
     "1946": ["campeonato organizado pelos clubes, antes da federação (1948): o Futebol Nacional o chama de \"não oficial\" e "
@@ -1547,6 +1553,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for k in [k for k in ajustes_fase if nome(k[1]) in SEM_AJUSTE.get(str(ano), {})]:   # erro de conta da página (RC5-258)
+        log.append(f"{ano}: {k[0]}: {nome(k[1])} sem o ajuste de {ajustes_fase.pop(k):+d} ({SEM_AJUSTE[str(ano)][nome(k[1])]})")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

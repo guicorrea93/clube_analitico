@@ -370,6 +370,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF São Raimundo-RR 3-0 Atlético Roraima, ogol Atlético Roraima 0-3 São Raimundo-RR (2009-05-16); fica a RSSSF
 - placar diferente no ogol — Atlético Roraima x Rio Negro-RR (2009-03-28): RSSSF 6-0, ogol 3-0; fica o da RSSSF
 - classificação geral da página: Atlético Roraima -1 ponto(s) no total (22 pontos com 7 V e 2 E)
+- Fase final: Atlético Roraima sem o ajuste de -1 (a classificação geral da página dá 22 pontos com 7 V e 2 E (são 23); o Bola n@ Área dá 23 pontos (10 J, 7-2-1), sem punição)
 
 ### 2010
 

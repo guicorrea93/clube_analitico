@@ -85,7 +85,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 4 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 148 (0) | 317 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 205 (0) | 433 | 0 | 0 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 206 (0) | 433 | 0 | 0 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -165,8 +165,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1927
 
-- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [6, 5, 1, 0, 20, 1] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Uruguai tabela [6, 0, 2, 4, 5, 14] jogos [6, 0, 3, 3, 5, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: CRB tabela [6, 6, 0, 0, 20, 1] jogos [6, 5, 0, 1, 20, 1] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Uruguai tabela [6, 0, 2, 4, 5, 14] jogos [6, 1, 2, 3, 5, 14] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA
@@ -181,6 +181,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Tiradentes — clube que o ogol não tem; entra só pela RSSSF
 - Uruguai — clube que o ogol não tem; entra só pela RSSSF
 - Vera Cruz — clube que o ogol não tem; entra só pela RSSSF
+- campeão pela lista oficial, CRB; o 1º pela soma dos jogos da última fase é CSA (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1928
 
@@ -1004,6 +1005,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Coruripe tabela [8, 3, 1, 4, 15, 15] jogos [8, 3, 1, 4, 13, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Santa Rita tabela [8, 1, 3, 4, 15, 20] jogos [16, 4, 3, 9, 27, 41] — a tabela conta 8 jogos e as fontes trazem 16
 - 1 jogos do Penedense ficam de fora: o Penedense foi expulso pela FAF e todos os seus jogos foram anulados (nota [1] da página da RSSSF)
+- jogo anulado ou cancelado fica de fora: Penedense 1-1 CRB (2008-01-12) [Cancelled]
+- jogo anulado ou cancelado fica de fora: Ipanema 0-0 Penedense (2008-01-16) [Cancelled]
+- jogo anulado ou cancelado fica de fora: Corinthians 2-1 Penedense (2008-01-27) [Cancelled]
+- jogo anulado ou cancelado fica de fora: CRB 2-0 Penedense (2008-01-30) [Cancelled]
+- jogo anulado ou cancelado fica de fora: Penedense 2-1 Ipanema (2008-02-07) [Cancelled]
+- jogo anulado ou cancelado fica de fora: ASA 1-1 Penedense (2008-02-10) [Cancelled]
+- jogo anulado ou cancelado fica de fora: Penedense 1-3 Corinthians (2008-02-17) [Cancelled]
+- jogo anulado ou cancelado fica de fora: Santa Rita 2-1 Penedense (2008-03-13) [Cancelled]
+- jogo anulado ou cancelado fica de fora: Coruripe 2-1 Penedense (2008-03-16) [Cancelled]
 - jogo do ogol tirado junto com o da RSSSF: Penedense 1-1 CRB (2008-01-12)
 - jogo do ogol tirado junto com o da RSSSF: Ipanema 0-0 Penedense (2008-01-16)
 - jogo do ogol tirado junto com o da RSSSF: Penedense 0-0 ASA (2008-01-20)

@@ -38,7 +38,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,6,Flamengo-RO,12,2,4,6,11,26,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,7,Cruzeiro-RO,7,2,1,4,7,18,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,8,Vasco da Gama-RO,10,2,1,7,14,25,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1976,9,EC Rondônia,6,0,2,4,8,19,1,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1976,9,EC Rondônia,6,0,2,4,8,19,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,1,Flamengo-RO,5,5,0,0,13,3,10,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,2,Ferroviário-RO,5,2,2,1,6,2,6,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1982,3,Ypiranga-RO,4,2,0,2,6,8,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -186,9 +186,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,5,Genus,10,2,3,5,9,20,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,6,Vilhena,10,1,0,9,8,24,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,1,União Cacoalense,10,6,2,2,23,10,20,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2003,2,CFA,11,6,4,1,43,18,22,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2003,3,Ji-Paraná,9,5,2,2,15,7,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2003,4,Guajará,10,5,1,4,19,21,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2003,2,CFA,12,7,4,1,46,18,22,-3,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2003,3,Guajará,10,5,1,4,19,21,16,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2003,4,Ji-Paraná,8,4,2,2,12,7,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,5,Cruzeiro-RO,8,3,1,4,9,20,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,6,Genus,8,2,1,5,12,16,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2003,7,Vilhena,6,2,1,3,4,8,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -230,7 +230,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,5,Genus,14,6,1,7,28,25,19,0,,RSSSF (classificação geral publicada),
 2008,6,Ariquemes,14,2,7,5,12,18,13,0,,RSSSF (classificação geral publicada),
 2008,7,Pimentense,14,2,6,6,11,25,12,0,,RSSSF (classificação geral publicada),
-2008,8,União Cacoalense,14,1,6,7,11,21,11,2,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2008,8,União Cacoalense,14,1,6,7,11,21,9,0,rebaixado,RSSSF (classificação geral publicada),
 2009,1,Vilhena,18,13,3,2,44,16,42,0,campeao,RSSSF (classificação geral publicada),
 2009,2,Genus,18,8,6,4,42,27,30,0,vice,RSSSF (classificação geral publicada),
 2009,3,Ariquemes,16,8,2,6,40,31,26,0,,RSSSF (classificação geral publicada),

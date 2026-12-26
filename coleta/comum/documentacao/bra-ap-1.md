@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 26; **artilheiros:** 34 temporadas com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 temporadas; **rodada a rodada:** 20 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 530 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (81 edições, 1376 jogos).
 - **Observação da competição:** 1ª divisão do Amapá, de 1944 a 2026. 1944-1990: era amadora; profissional desde 1991. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras

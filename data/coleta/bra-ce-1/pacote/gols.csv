@@ -134,8 +134,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0027,Atlético Cearense,Edinho,,,normal,RSSSF
 2002-0028,Maranguape,Nozinho,,,normal,RSSSF
 2002-0029,Boa Viagem,Dindô,,,normal,RSSSF
-2002-0029,Boa Viagem,Damião/PEN,,,normal,RSSSF
-2002-0029,Ferroviário-CE,Possi/PEN,,,normal,RSSSF
+2002-0029,Boa Viagem,Damião,,,penalti,RSSSF
+2002-0029,Ferroviário-CE,Possi,,,penalti,RSSSF
 2002-0030,Maranguape,Leilson,,,normal,RSSSF
 2002-0031,Tiradentes-CE,Diego,,,normal,RSSSF
 2002-0031,Tiradentes-CE,Anderson,,,normal,RSSSF
@@ -208,7 +208,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0051,Itapajé,Cristiano,,,normal,RSSSF
 2002-0051,Boa Viagem,Rogério,,,normal,RSSSF
 2002-0052,Ferroviário-CE,Guedinho,,,normal,RSSSF
-2002-0053,Atlético Cearense,Cabé/PEN,,,normal,RSSSF
+2002-0053,Atlético Cearense,Cabé,,,penalti,RSSSF
 2002-0053,Itapajé,Narcísio,,,normal,RSSSF
 2002-0054,Boa Viagem,Gildázio,,,normal,RSSSF
 2002-0054,Boa Viagem,Dindô,,,normal,RSSSF
@@ -217,7 +217,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0055,Limoeiro,Wilsinho,,,normal,RSSSF
 2002-0056,Ferroviário-CE,Édio,,,normal,RSSSF
 2002-0056,Ferroviário-CE,Danilo,,,normal,RSSSF
-2002-0056,Ferroviário-CE,Guedinho/PEN,,,normal,RSSSF
+2002-0056,Ferroviário-CE,Guedinho,,,penalti,RSSSF
 2002-0056,Tiradentes-CE,Alex,,,normal,RSSSF
 2002-0057,Limoeiro,Paulinho Limoeiro,,,normal,RSSSF
 2002-0057,Limoeiro,Paulinho Limoeiro,,,normal,RSSSF
@@ -225,8 +225,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0057,Fortaleza,Clodoaldo,,,normal,RSSSF
 2002-0057,Fortaleza,Sinval,,,normal,RSSSF
 2002-0057,Fortaleza,Mazinho Loyola,,,normal,RSSSF
-2002-0058,Ceará,Vágner Mancini/PEN,,,normal,RSSSF
-2002-0058,Ferroviário-CE,João Marcelo/PEN,,,normal,RSSSF
+2002-0058,Ceará,Vágner Mancini,,,penalti,RSSSF
+2002-0058,Ferroviário-CE,João Marcelo,,,penalti,RSSSF
 2002-0059,Boa Viagem,Damião,,,normal,RSSSF
 2002-0059,Boa Viagem,Dindô,,,normal,RSSSF
 2002-0059,Boa Viagem,Thompson,,,normal,RSSSF
@@ -265,7 +265,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0067,Guarany,Paulinho,,,normal,RSSSF
 2002-0067,Guarany,Paulinho,,,normal,RSSSF
 2002-0067,Guarany,Juninho,,,normal,RSSSF
-2002-0068,Itapajé,Gladstone/PEN,,,normal,RSSSF
+2002-0068,Itapajé,Gladstone,,,penalti,RSSSF
 2002-0068,Itapajé,Stênio,,,normal,RSSSF
 2002-0068,Ceará,Lica,,,normal,RSSSF
 2002-0069,Limoeiro,Jaerdes,,,normal,RSSSF
@@ -274,7 +274,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0070,Maranguape,Nozinho,,,normal,RSSSF
 2002-0070,Tiradentes-CE,Eli,,,normal,RSSSF
 2002-0070,Tiradentes-CE,Alex,,,normal,RSSSF
-2002-0071,Fortaleza,Sinval/PEN,,,normal,RSSSF
+2002-0071,Fortaleza,Sinval,,,penalti,RSSSF
 2002-0071,Boa Viagem,Rogério,,,normal,RSSSF
 2002-0072,Ferroviário-CE,Guedinho,,,normal,RSSSF
 2002-0072,Ferroviário-CE,João Marcelo,,,normal,RSSSF
@@ -298,10 +298,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0080,Fortaleza,Clodoaldo,,,normal,RSSSF
 2002-0080,Fortaleza,Mazinho Loyola,,,normal,RSSSF
 2002-0080,Fortaleza,Júnior Alves,,,normal,RSSSF
-2002-0080,Fortaleza,Sinval/PEN,,,normal,RSSSF
+2002-0080,Fortaleza,Sinval,,,penalti,RSSSF
 2002-0080,Atlético Cearense,Da Silva,,,normal,RSSSF
 2002-0080,Atlético Cearense,Lourenço,,,normal,RSSSF
-2002-0080,Atlético Cearense,Sacolé/PEN,,,normal,RSSSF
+2002-0080,Atlético Cearense,Sacolé,,,penalti,RSSSF
 2002-0080,Atlético Cearense,Vágner,,,normal,RSSSF
 2002-0082,Ceará,Iarley,,,normal,RSSSF
 2002-0082,Limoeiro,Paulinho Limoeiro,,,normal,RSSSF
@@ -327,7 +327,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0087,Atlético Cearense,Júnior Alves,,,normal,RSSSF
 2002-0087,Atlético Cearense,Celso,,,normal,RSSSF
 2002-0088,Ceará,Arlindo Maracanã,,,normal,RSSSF
-2002-0088,Fortaleza,Sinval/PEN,,,normal,RSSSF
+2002-0088,Fortaleza,Sinval,,,penalti,RSSSF
 2002-0089,Itapajé,Cristiano Ramos,,,normal,RSSSF
 2002-0089,Itapajé,Cristiano Pinheiro,,,normal,RSSSF
 2002-0089,Maranguape,Adailton,,,normal,RSSSF
@@ -345,7 +345,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0092,Maranguape,Sérgio,,,normal,RSSSF
 2002-0092,Maranguape,Nildo,,,normal,RSSSF
 2002-0092,Maranguape,Adailton,,,normal,RSSSF
-2002-0093,Ceará,Vágner Mancini/PEN,,,normal,RSSSF
+2002-0093,Ceará,Vágner Mancini,,,penalti,RSSSF
 2002-0093,Ceará,Iarley,,,normal,RSSSF
 2002-0093,Ceará,David,,,normal,RSSSF
 2002-0093,Ceará,David,,,normal,RSSSF
@@ -369,18 +369,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0098,Atlético Cearense,Sacolé,,,normal,RSSSF
 2002-0098,Atlético Cearense,Sacolé,,,normal,RSSSF
 2002-0098,Itapajé,Narcísio,,,normal,RSSSF
-2002-0099,Boa Viagem,Damião/PEN,,,normal,RSSSF
+2002-0099,Boa Viagem,Damião,,,penalti,RSSSF
 2002-0099,Boa Viagem,Nilsinho,,,normal,RSSSF
 2002-0099,Ceará,Souza,,,normal,RSSSF
-2002-0099,Ceará,Valdir Papel/PEN,,,normal,RSSSF
+2002-0099,Ceará,Valdir Papel,,,penalti,RSSSF
 2002-0100,Maranguape,Leilson,,,normal,RSSSF
 2002-0100,Maranguape,Nildo,,,normal,RSSSF
 2002-0100,Limoeiro,Beto Quixeré,,,normal,RSSSF
 2002-0101,Guarany,Paulinho,,,normal,RSSSF
 2002-0101,Guarany,Sissi,,,normal,RSSSF
 2002-0101,Guarany,Zé Sales,,,normal,RSSSF
-2002-0101,Tiradentes-CE,Eli Goiano/PEN,,,normal,RSSSF
-2002-0101,Tiradentes-CE,Eli Goiano/PEN,,,normal,RSSSF
+2002-0101,Tiradentes-CE,Eli Goiano,,,penalti,RSSSF
+2002-0101,Tiradentes-CE,Eli Goiano,,,penalti,RSSSF
 2002-0101,Tiradentes-CE,Carlos Henrique,,,normal,RSSSF
 2002-0102,Ceará,Jajá,,,normal,RSSSF
 2002-0102,Ceará,Mota,,,normal,RSSSF
@@ -405,8 +405,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0109,Fortaleza,Sinval,,,normal,RSSSF
 2002-0109,Fortaleza,Reginaldo,,,normal,RSSSF
 2002-0109,Maranguape,Leilson,,,normal,RSSSF
-2002-0109,Maranguape,Adailton/PEN,,,normal,RSSSF
-2002-0109,Maranguape,Berim/PEN,,,normal,RSSSF
+2002-0109,Maranguape,Adailton,,,penalti,RSSSF
+2002-0109,Maranguape,Berim,,,penalti,RSSSF
 2002-0110,Boa Viagem,Thompson,,,normal,RSSSF
 2002-0110,Boa Viagem,Thompson,,,normal,RSSSF
 2002-0111,Ceará,David,,,normal,RSSSF
@@ -476,7 +476,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0132,Maranguape,Sérgio,,,normal,RSSSF
 2002-0132,Maranguape,Odair,,,normal,RSSSF
 2002-0133,Ferroviário-CE,João Marcelo,,,normal,RSSSF
-2002-0133,Fortaleza,Clodoaldo/PEN,,,normal,RSSSF
+2002-0133,Fortaleza,Clodoaldo,,,penalti,RSSSF
 2002-0134,Boa Viagem,Gildásio,,,normal,RSSSF
 2002-0134,Ceará,França,,,normal,RSSSF
 2002-0134,Ceará,Iarley,,,normal,RSSSF
@@ -486,7 +486,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0135,Ferroviário-CE,Guedinho,,,normal,RSSSF
 2002-0136,Fortaleza,Clodoaldo,,,normal,RSSSF
 2002-0136,Fortaleza,Clodoaldo,,,normal,RSSSF
-2002-0136,Fortaleza,Vinícius/PEN,,,normal,RSSSF
+2002-0136,Fortaleza,Vinícius,,,penalti,RSSSF
 2002-0136,Maranguape,Gilson Maratá,,,normal,RSSSF
 2002-0136,Maranguape,Sérgio,,,normal,RSSSF
 2002-0136,Maranguape,Sérgio,,,normal,RSSSF
@@ -524,7 +524,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0145,Maranguape,Gilson Maratá,,,normal,RSSSF
 2002-0147,Ferroviário-CE,Guedinho,,,normal,RSSSF
 2002-0147,Fortaleza,Edmilson,,,normal,RSSSF
-2002-0147,Fortaleza,Sinval/PEN,,,normal,RSSSF
+2002-0147,Fortaleza,Sinval,,,penalti,RSSSF
 2002-0148,Fortaleza,Sinval/PEN,,,normal,RSSSF
 2002-0148,Fortaleza,Sinval/PEN,,,normal,RSSSF
 2002-0148,Fortaleza,Clodoaldo,,,normal,RSSSF

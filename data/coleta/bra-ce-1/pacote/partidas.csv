@@ -58,7 +58,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1923-0020,1923,Primeira fase,,,1923-08-12,,Ceará,Flamengo-CE,2,0,,,,,,,RSSSF Brasil,,,
 1923-0021,1923,Primeira fase,,,1923-08-15,,América-CE,Fortaleza,1,3,,,,,,,RSSSF Brasil,,,
 1923-0022,1923,Primeira fase,,,1923-08-19,,Humaytá,Guarany de Fortaleza,1,4,,,,,,,RSSSF Brasil,,,
-1923-0023,1923,Primeira fase,,,1923-08-26,,Cutuba,Botafogo-CE,5,2,,,,,,,RSSSF Brasil,,,
+1923-0023,1923,Primeira fase,,,1923-08-26,,Cutuba,Botafogo-CE,5,2,,,,,,,RSSSF Brasil,,,Após este jogo o Botafogo abandonou a competição
 1923-0024,1923,Primeira fase,,,1923-09-02,,Flamengo-CE,América-CE,2,3,,,,,,,RSSSF Brasil,,,
 1923-0025,1923,Primeira fase,,,1923-09-23,,Guarany de Fortaleza,Flamengo-CE,5,0,,,,,,,RSSSF Brasil,,,
 1923-0026,1923,Segunda fase,,,1923-10-14,,Ceará,Fortaleza,0,1,,,,,,,RSSSF Brasil,,,"Concluded on Oct 21, 1923"
@@ -7655,7 +7655,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0135,2012,Semifinal,,,2012-04-28,16:20,Fortaleza,Horizonte,1,0,,,,,,,RSSSF Brasil,ogol:2216749,,
 2012-0136,2012,Semifinal,,,2012-04-29,16:00,Ceará,Tiradentes-CE,4,0,,,,,,,RSSSF Brasil,ogol:2216748,,
 2012-0137,2012,Final,,,2012-05-06,16:00,Fortaleza,Ceará,0,0,,,,,,,RSSSF Brasil,ogol:2224684,,
-2012-0138,2012,Final,,,2012-05-13,16:00,Ceará,Fortaleza,1,1,,,,,,,RSSSF Brasil,ogol:2224685,,
+2012-0138,2012,Final,,,2012-05-13,16:00,Ceará,Fortaleza,1,1,,,,,,,RSSSF Brasil,ogol:2224685,,Ceará won due to better campaign
 2013-0001,2013,Primeira fase,,1,2013-01-05,17:00,Ferroviário-CE,Crato,1,0,,,,,,,RSSSF Brasil,ogol:2646741,,
 2013-0002,2013,Primeira fase,,1,2013-01-05,17:00,São Benedito,Horizonte,0,1,,,,,,,RSSSF Brasil,ogol:2646742,,
 2013-0003,2013,Primeira fase,,1,2013-01-06,17:00,Guarani de Juazeiro,Icasa,1,0,,,,,,,RSSSF Brasil,ogol:2646744,,

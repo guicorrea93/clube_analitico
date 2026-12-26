@@ -22,6 +22,19 @@ from rsssf_rr1 import rsssf
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
+# artilheiro de uma fonte só (D-75; revisão de 23/12): temporada -> o que a lista dá; a edição fica sem artilheiro, com a nota
+ARTILHEIRO_FORA: dict[str, str] = {
+    "1995": "a lista da RSSSF (rrtops.htm) dá Souza, 7 gols; o Futebol Nacional, o Bola n@ Área e o Campeões do Futebol não "
+            "dão artilheiro",
+}
+# artilheiro conferido em duas fontes, dado à mão (D-75): temporada -> [(jogador, clube, gols, fonte)]
+ARTILHEIRO_MANUAL: dict[str, list[tuple[str, str, int, str]]] = {
+    # BRRR1-002: a contagem dos gols com autor dá Branco (Rio Negro), Rian e Randerson Fininho com 5; o Futebol Nacional,
+    # só os dois do São Raimundo
+    "2022": [(j, "São Raimundo-RR", 5, "contagem dos gols com autor e Futebol Nacional (resumo: \"Rian, Fininho (São "
+              "Raimundo)\"); a contagem também dá Branco (Rio Negro), 5, que o Futebol Nacional não dá")
+             for j in ("Rian", "Randerson Fininho")],
+}
 
 def _ano_fim(ano, ps) -> int:
     """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
@@ -89,8 +102,11 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         "regiao": "RR", "confederacao": "CONMEBOL",
         # (até a revisão de 23/12, item 9, a observação era a do Potiguar, copiada)
         "observacao": "1ª divisão de Roraima, de 1946 a 2026 (sem 1947, 1959, 1966 e 1973, campeão desconhecido ou não disputado; 1957 e "
+
                       "1958, não concluído e não realizado; 1971, cancelado pelo TJD; e 1972, campeão incerto). Edições sem página da "
+
                       "RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.",
+
         "rotulo_painel": "Roraimense", "menu_painel": "Roraimense", "do_painel": "do Roraimense", "o_painel": "o Roraimense"},
         ensure_ascii=False, indent=1), encoding="utf-8")
     # ------------------------------------------------------------------ partidas, gols, fases, edições
@@ -174,7 +190,14 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
-        if lista:
+        if str(ano) in ARTILHEIRO_FORA:
+            nota = f"sem artilheiro: {ARTILHEIRO_FORA[str(ano)]} (D-75)"
+            if nota not in OBS_EDICAO.get(str(ano), []):
+                OBS_EDICAO.setdefault(str(ano), []).append(nota)
+        elif str(ano) in ARTILHEIRO_MANUAL:
+            for jog, clube_art, n, fonte_art in ARTILHEIRO_MANUAL[str(ano)]:
+                linhas_art.append([str(ano), jog, clube_art, n, fonte_art])
+        elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (rrtops.htm)"])
         elif ib["artilheiros"]:

@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 88, de 1936 a 2026; sem nenhum jogo: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993.
-- **Jogos:** 4027; **gols:** 10981; **gols com autor:** 2283 (21%); **cartões:** 0.
+- **Jogos:** 4027; **gols:** 10979; **gols com autor:** 2283 (21%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 67 temporadas com artilheiro (81 linhas, com empates).
 - **Classificação final:** 62 temporadas; **rodada a rodada:** 13 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1072 linhas.
-- **No banco (`db/futebol.db`):** sim (88 edições, 4019 jogos).
+- **No banco (`db/futebol.db`):** sim (88 edições, 4027 jogos).
 - **Observação da competição:** 1ª divisão de Mato Grosso, de 1936 a 2026 (não houve campeonato em 1939, 1940 e 1946). De 1936 a 1978 o estado ainda não estava dividido (os clubes de Campo Grande jogam aqui). 1944 não teve campeão. Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

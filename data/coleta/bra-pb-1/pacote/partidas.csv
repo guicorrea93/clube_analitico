@@ -24,10 +24,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0010,1928,Fase única,,,1928-05-27,,América (João Pessoa),Cabo Branco,1,1,,,,,,,RSSSF Brasil,,,
 1928-0011,1928,Fase única,,,1928-06-17,,Cabo Branco,Palmeiras-PB,0,3,,,,,,,RSSSF Brasil,,,
 1928-0012,1928,Fase única,,,1928-07-03,,Palmeiras-PB,América (João Pessoa),2,2,,,,,,,RSSSF Brasil,,,
-1928-0013,1928,Fase única,,,1928-07-08,,Pitaguares,Cabo Branco,2,4,,,,,,,RSSSF Brasil,,[unknown date],
-1928-0014,1928,Fase única,,,1928-07-08,,América (João Pessoa),Pitaguares,0,0,,,,,,,RSSSF Brasil,,,
-1928-0015,1928,Fase única,,,1928-08-12,,Pitaguares,Palmeiras-PB,2,4,,,,,,,RSSSF Brasil,,,
-1928-0016,1928,Fase única,,,1928-08-19,,Cabo Branco,América (João Pessoa),3,0,,,,,,,RSSSF Brasil,,,
+1928-0013,1928,Fase única,,,1928-07-08,,Pitaguares,Cabo Branco,2,4,,,,,,,RSSSF Brasil,,,
+1928-0014,1928,Fase única,,,1928-08-12,,Pitaguares,Palmeiras-PB,2,4,,,,,,,RSSSF Brasil,,,
+1928-0015,1928,Fase única,,,1928-08-19,,Cabo Branco,América (João Pessoa),3,0,,,,,,,RSSSF Brasil,,,
+1928-0016,1928,Fase única,,,,,América (João Pessoa),Pitaguares,0,0,,,,,,,RSSSF Brasil,,,
 1929-0001,1929,Fase única,,,1929-04-07,,Pitaguares,Tibiri (Santa Rita),4,0,,,,,,,Futebol Nacional,,,
 1929-0002,1929,Fase única,,,1929-04-14,,Palmeiras-PB,Vasco da Gama-PB,4,0,,,,,,,Futebol Nacional,,,
 1929-0003,1929,Fase única,,,1929-04-21,,Cabo Branco,Vasco da Gama-PB,4,0,,,,,,,Futebol Nacional,,,
@@ -113,7 +113,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1932-0033,1932,Fase única,,,1932-11-06,,Santa Cruz (João Pessoa),Pitaguares,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
 1932-0034,1932,Fase única,,,1932-11-27,,Internacional (João Pessoa),Cabo Branco,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
 1932-0035,1932,Fase única,,,1932-12-04,,Cabo Branco,Santa Cruz (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1932-0036,1932,Fase única,,,1932-12-18,,Internacional (João Pessoa),Pitaguares,,,,,awd,,,,RSSSF Brasil,,[unknown date],"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1932-0036,1932,Fase única,,,1932-12-18,,Internacional (João Pessoa),Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1932-0037,1932,Fase única,,,1933-01-08,,Vencedor,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,[cancelled matches],"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1933-0001,1933,Fase única,,,1933-04-09,,Palmeiras-PB,Vencedor,1,0,,,,,,,RSSSF Brasil,,,
 1933-0002,1933,Fase única,,,1933-04-23,,Cabo Branco,Vasco da Gama-PB,5,1,,,,,,,RSSSF Brasil,,,
@@ -154,10 +154,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-0037,1933,Fase única,,,1933-10-29,,Internacional (João Pessoa),Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco
 1933-0038,1933,Fase única,,,1933-11-12,,Sol Levante,Cabo Branco,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
 1933-0039,1933,Fase única,,,1933-11-19,,Pitaguares,Palmeiras-PB,0,1,,,,,,,RSSSF Brasil,,,
-1933-0040,1933,Fase única,,,1933-12-03,,Cabo Branco,Pitaguares,1,1,,,,,,,RSSSF Brasil,,[unknown date],
-1933-0041,1933,Fase única,,,1933-12-03,,Sol Levante,Vencedor,,,,,awd,,,,RSSSF Brasil,,[cancelled],"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1933-0042,1933,Fase única,,,1933-12-17,,Cabo Branco,Palmeiras-PB,2,2,,,,,,,RSSSF Brasil,,,
-1933-0043,1933,Fase única,,,1933-12-24,,Palmeiras-PB,Cabo Branco,3,4,,,,,,,RSSSF Brasil,,"[1] Cabo Branco lost the points for fielding Arnaldo von Sohsten, who was in irregular match condition. [1] O Cabo Branco perdeu os pontos desta partida pela inclusão irregular do atleta Arnaldo von Sohsten.",
+1933-0040,1933,Fase única,,,1933-12-03,,Cabo Branco,Pitaguares,1,1,,,,,,,RSSSF Brasil,,,
+1933-0041,1933,Fase única,,,1933-12-17,,Cabo Branco,Palmeiras-PB,2,2,,,,,,,RSSSF Brasil,,,
+1933-0042,1933,Fase única,,,1933-12-24,,Palmeiras-PB,Cabo Branco,3,4,,,,,,,RSSSF Brasil,,"[1] Cabo Branco lost the points for fielding Arnaldo von Sohsten, who was in irregular match condition. [1] O Cabo Branco perdeu os pontos desta partida pela inclusão irregular do atleta Arnaldo von Sohsten.",
+1933-0043,1933,Fase única,,,,,Sol Levante,Vencedor,,,,,awd,,,,RSSSF Brasil,,[cancelled],"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1934-0001,1934,Fase única,,,1934-04-22,,Sport-PB,Botafogo-PB,1,5,,,,,,,RSSSF Brasil,,,
 1934-0002,1934,Fase única,,,1934-04-29,,Cabo Branco,Sol Levante,1,1,,,,,,,RSSSF Brasil,,,
 1934-0003,1934,Fase única,,,1934-05-06,,Pitaguares,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
@@ -379,8 +379,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1941-0011,1941,1º Turno,,,1941-06-29,,Sport-PB,Felipeia,1,9,,,,,,,RSSSF Brasil,,,
 1941-0012,1941,1º Turno,,,1941-07-06,,Botafogo-PB,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Botafogo-PB; Treze gave away the points of the match
 1941-0013,1941,1º Turno,,,1941-07-06,,Felipeia,Palmeiras-PB,4,4,,,,,,,RSSSF Brasil,,,
-1941-0014,1941,1º Turno,,,1941-07-13,,Auto Esporte,Treze,,,,,awd,,,,RSSSF Brasil,,[unknown date],W.O.: vitória do Auto Esporte; Treze gave away the points of the match
-1941-0015,1941,1º Turno,,,1941-07-13,,Sport-PB,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport-PB
+1941-0014,1941,1º Turno,,,1941-07-13,,Auto Esporte,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Treze gave away the points of the match
+1941-0015,1941,1º Turno,,,,,Sport-PB,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport-PB
 1941-0016,1941,2º Turno,,,1941-07-27,,Sport-PB,Palmeiras-PB,2,5,,,,,,,RSSSF Brasil,,,
 1941-0017,1941,2º Turno,,,1941-08-10,,Treze,Felipeia,1,0,,,,,,,RSSSF Brasil,,,
 1941-0018,1941,2º Turno,,,1941-08-10,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,[1] Botafogo did not attend the match and was expelled of the league thereafter.,W.O.: vitória do Auto Esporte
@@ -421,7 +421,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1943-0006,1943,1º Turno,,3,1943-07-25,,Felipeia,Astréa,2,3,,,,,,,RSSSF Brasil,,,
 1943-0007,1943,2º Turno,,,1943-08-01,,Palmeiras-PB,19 de Março,5,6,,,,,,,RSSSF Brasil,,,
 1943-0008,1943,2º Turno,,,1943-08-08,,Astréa,Felipeia,3,0,,,,,,,RSSSF Brasil,,,
-1943-0009,1943,2º Turno,,,1943-08-22,,Felipeia,Palmeiras-PB,5,1,,,,,,,RSSSF Brasil,,[unknown dates],
+1943-0009,1943,2º Turno,,,1943-08-22,,Felipeia,Palmeiras-PB,5,1,,,,,,,RSSSF Brasil,,,
 1944-0001,1944,1º Turno,,,1944-04-23,,Palmeiras-PB,Industrial,1,5,,,,,,,RSSSF Brasil,,,
 1944-0002,1944,1º Turno,,,1944-05-07,,Botafogo-PB,Treze,2,1,,,,,,,RSSSF Brasil,,,
 1944-0003,1944,1º Turno,,,1944-05-14,,19 de Março,Industrial,6,1,,,,,,,RSSSF Brasil,,,
@@ -739,8 +739,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1958-0032,1958,2º Turno,,4,1958-11-16,,Estrela do Mar-PB,Auto Esporte,1,1,,,,,,,RSSSF Brasil,,,
 1958-0033,1958,2º Turno,,4,1958-11-23,,Santos-PB,Íbis-PB,0,2,,,,,,,RSSSF Brasil,,,
 1958-0034,1958,2º Turno,,5,1958-11-30,,Oitizeiro,Auto Esporte,2,3,,,,,,,RSSSF Brasil,,,
-1958-0035,1958,2º Turno,,5,1958-12-07,,Íbis-PB,Estrela do Mar-PB,2,1,,,,,,,RSSSF Brasil,,[unknown date],
-1958-0036,1958,2º Turno,,5,1958-12-07,,Comerciários,Santos-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Comerciários (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1958-0035,1958,2º Turno,,5,1958-12-07,,Íbis-PB,Estrela do Mar-PB,2,1,,,,,,,RSSSF Brasil,,,
+1958-0036,1958,2º Turno,,5,,,Comerciários,Santos-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Comerciários (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1958-0037,1958,Desempate do 2º turno,,,1958-12-21,,Auto Esporte,Íbis-PB,3,1,,,,,,,RSSSF Brasil,,,
 1959-0001,1959,1º Turno,,,1959-06-06,,Auto Esporte,Comerciários,7,2,,,,,,,RSSSF Brasil,,,
 1959-0002,1959,1º Turno,,,1959-06-07,,Red Cross,Íbis-PB,1,1,,,,,,,RSSSF Brasil,,,
@@ -2321,7 +2321,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-0037,1980,1º Turno - Fase final,,1,1980-08-20,,Campinense,Botafogo-PB,3,2,,,,,,,RSSSF Brasil,,,
 1980-0038,1980,1º Turno - Fase final,,1,1980-08-20,,Nacional-PB,Treze,1,0,,,,,,,RSSSF Brasil,,,
 1980-0039,1980,1º Turno - Fase final,,2,1980-08-24,,Campinense,Nacional-PB,1,0,,,,,,,RSSSF Brasil,,,
-1980-0040,1980,1º Turno - Fase final,,2,1980-08-24,,Botafogo-PB,Treze,0,0,,,,,,,RSSSF Brasil,,,
+1980-0040,1980,1º Turno - Fase final,,2,1980-08-24,,Botafogo-PB,Treze,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 0-0)
 1980-0041,1980,1º Turno - Fase final,,3,1980-08-28,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
 1980-0042,1980,1º Turno - Fase final,,3,1980-08-28,,Nacional-PB,Botafogo-PB,0,0,,,,,,,RSSSF Brasil,,,
 1980-0043,1980,1º Turno - Fase final,,4,1980-08-31,,Botafogo-PB,Campinense,1,0,,,,,,,RSSSF Brasil,,,
@@ -2494,7 +2494,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-0111,1981,3º Turno,,5,1981-10-04,,Campinense,Auto Esporte,2,0,,,,,,,RSSSF Brasil,,,
 1981-0112,1981,3º Turno,,5,1981-10-04,,Guarabira EC,Nacional de Cabedelo,2,1,,,,,,,RSSSF Brasil,,,
 1981-0113,1981,3º Turno,,4,1981-10-07,,Campinense,Santos-PB,2,0,,,,,,,RSSSF Brasil,,,
-1981-0114,1981,3º Turno,,6,1981-10-11,,Auto Esporte,Nacional de Cabedelo,2,3,,,,,,,RSSSF Brasil,,,
+1981-0114,1981,3º Turno,,6,1981-10-11,,Auto Esporte,Nacional de Cabedelo,2,3,,,,,,,RSSSF Brasil,,,"note: Nacional/C's players started feigning injuries after a penalty was awarded to Auto. The score was kept, but the points were reversed"
 1981-0115,1981,3º Turno,,6,1981-10-11,,Santa Cruz-PB,Nacional-PB,1,5,,,,,,,RSSSF Brasil,,,
 1981-0116,1981,3º Turno,,6,1981-10-11,,Treze,Botafogo-PB,1,0,,,,,,,RSSSF Brasil,,,
 1981-0117,1981,3º Turno,,6,1981-10-11,,Guarabira EC,Campinense,0,2,,,,,,,RSSSF Brasil,,,
@@ -4673,7 +4673,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0219,1994,3º Turno - Segunda fase,,7,1994-10-16,,Esporte de Patos,Sousa,1,1,,,,,,,RSSSF Brasil,,,
 1994-0220,1994,3º Turno - Segunda fase,,7,1994-10-19,,Botafogo-PB,Atlético-PB,3,1,,,,,,,RSSSF Brasil,,,
 1994-0221,1994,3º Turno - Final,,,1994-10-20,,Nacional-PB,Sousa,2,0,,,,,,,RSSSF Brasil,,,
-1994-0222,1994,3º Turno - Final,,,1994-10-23,,Sousa,Nacional-PB,2,0,,,,,,,RSSSF Brasil,,,
+1994-0222,1994,3º Turno - Final,,,1994-10-23,,Sousa,Nacional-PB,2,0,,,,,,,RSSSF Brasil,,,Sousa won due to better campaign?
 1994-0223,1994,3º Turno - Final,,1,1994-11-03,,Atlético-PB,Sousa,0,1,,,,,,,RSSSF Brasil,,,
 1994-0224,1994,3º Turno - Final,,1,1994-11-03,,Nacional-PB,Botafogo-PB,1,2,,,,,,,RSSSF Brasil,,,
 1994-0225,1994,3º Turno - Final,,2,1994-11-06,,Sousa,Nacional-PB,3,0,,,,,,,RSSSF Brasil,,,
@@ -4817,7 +4817,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0129,1995,2º Turno,,10,1995-07-02,,Auto Esporte,Santa Cruz-PB,1,2,,,,,,,RSSSF Brasil,,,
 1995-0130,1995,2º Turno,,10,1995-07-02,,Campinense,Vila Branca,0,0,,,,,,,RSSSF Brasil,,,
 1995-0131,1995,2º Turno,,10,1995-07-02,,Sousa,Atlético-PB,3,1,,,,,,,RSSSF Brasil,,,
-1995-0132,1995,2º Turno,,10,1995-07-02,,Nacional-PB,Sociedade,1,0,,,abd,,,,RSSSF Brasil,,,awarded 1-0 since Sociedade abandoned the match
+1995-0132,1995,2º Turno,,10,1995-07-02,,Nacional-PB,Sociedade,1,0,,,awd,,,,RSSSF Brasil,,,awarded 1-0 since Sociedade abandoned the match
 1995-0133,1995,2º Turno - Fase final,,1,1995-07-09,,Botafogo-PB,Nacional-PB,0,1,,,,,,,RSSSF Brasil,,,
 1995-0134,1995,2º Turno - Fase final,,1,1995-07-09,,Esporte de Patos,Santa Cruz-PB,0,1,,,,,,,RSSSF Brasil,,,
 1995-0135,1995,2º Turno - Fase final,,2,1995-07-12,,Santa Cruz-PB,Botafogo-PB,3,2,,,,,,,RSSSF Brasil,,,

@@ -417,6 +417,25 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("pi2018.htm", [(r"\[Apr 07\}", "[Apr 07]", "data \"[Apr 07}\" com chave no lugar do colchete")]),
     # 1995: "Caiçra" (letra faltando) num jogo
     ("pi1995.htm", [(r"\bCaiçra\b", "Caiçara", "\"Caiçra\": o Caiçara, com uma letra faltando")]),
+    # 1971: o jogo-desempate do 1º turno ("Tie-breaking match:", Flamengo 3-2 Ríver) ficava dentro da fase de pontos
+    # corridos, e a tabela dela não conferia (BRPI1-007, revisão de 23/12; plano de coleta 2.2)
+    ("pi1971.htm", [(r"(?m)^[ \t]*Tie-breaking match:[ \t]*$", "FIRST STAGE - TIEBREAK:",
+                     "o jogo-desempate do 1º turno é uma fase à parte")]),
+    # 1991: a "Second Phase" de cada turno é mata-mata (semifinais e a final em dois jogos, decidida nos pênaltis): a final
+    # do 1º turno (River x Flamengo, 28/07 e 04/08) ficava junto com as semifinais (BRPI1-007)
+    ("pi1991.htm", [(r"(?m)^([1-2])\. Turno - Second Phase[ \t]*$", r"\1. Turno - Semifinals", "a 2ª fase do turno é a semifinal"),
+                    (r"(?m)^(\[Jul 28, 1991\]\s*\nRiver[ \t]+0-0[ \t]+Flamengo)", r"1. Turno - Final\n\n\1",
+                     "a final do 1º turno (dois jogos) depois das semifinais"),
+                    (r"(?m)^(\[Nov 20, 1991\]\s*\nFlamengo[ \t]+0-0[ \t]+Picos)", r"2. Turno - Final\n\n\1",
+                     "a final do 2º turno (dois jogos) depois das semifinais")]),
+    # 1990: os dois jogos suspensos no intervalo (falta de luz) e refeitos em 10/04 ("[replay]") contavam como empates
+    # (BRPI1-006): ficam "abd", sem gols, e vale o replay
+    ("pi1990.htm", [(r"(?m)^(\S[^\n]*?)[ \t]+0-0[ \t]+(\S[^\n]*?)[ \t]+(\[suspended at half-time due to problems in the "
+                     r"illumination system\])", r"\1  abd  \2  \3", "jogo suspenso no intervalo e refeito: \"abd\", sem gols")]),
+    # 2000: a linha "Paysandu 0-3 Cori-Sabbá" repetida na 4ª rodada do 2º turno (o mesmo jogo da 2ª rodada, 16/05); o jogo
+    # que falta ali é Parnaíba 0-3 Picos, 22/05 (Futebol Nacional e ogol: BRPI1-010)
+    ("pi2000.htm", [(r"(?m)^(4\. round \(16, 17 and 21/May\)[ \t]*\n)Paysandu[ \t]+0-3[ \t]+Cori-Sabbá[ \t]*$",
+                     r"\1Parnaíba        0-3  Picos", "o jogo repetido da página no lugar do Parnaíba 0-3 Picos (FN e ogol)")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
@@ -567,6 +586,20 @@ FASE_ANO: dict[str, dict[str, str]] = {
     "2018": {"Taça Estado do Piauí": "1º Turno", "Taça Cidade de Teresina": "2º Turno"},
     # 2005: as semifinais e a final do 2º turno vêm depois da "Overall Table" (que fechava os turnos)
     "2005": {"Semi-finals": "2º Turno - Semifinal", "Finals": "2º Turno - Final"},
+    # 1971: o jogo-desempate do 1º turno (BRPI1-007)
+    "1971": {"FIRST STAGE - TIEBREAK": "Primeira fase - Desempate"},
+    # 1984: em cada turno, a decisão da 2ª fase entre os vencedores dos dois grupos ("Second Phase Playoff") e a decisão do
+    # turno entre os vencedores da 1ª e da 2ª fase ("Playoff": Auto Esporte x River em três jogos; Flamengo x Tiradentes);
+    # estavam dentro das fases de pontos corridos (BRPI1-007). A "Final Phase" do 2º turno é o quadrangular final do
+    # campeonato (os vencedores dos turnos e das fases, com os pontos de bônus)
+    "1984": {"1. Turno - Second Phase Playoff": "1º Turno - Semifinal", "1. Turno - Playoff": "1º Turno - Final",
+             "2. Turno - Second Phase Playoff": "2º Turno - Semifinal", "2. Turno - Playoff": "2º Turno - Final",
+             "2. Turno - Final Phase": "Fase final"},
+    # 1995: a decisão do campeonato (o triangular dos vencedores dos turnos, com os pontos de bônus, e a final) vinha com o
+    # título "4. Turno - ..." e ficava dentro do 4º turno (BRPI1-008: os bônus da tabela dela não entravam)
+    "1995": {"4. Turno - Semifinal Phase": "Fase final", "4. Turno - FINAL": "Final"},
+    # 2026: "Second Stage - Semifinals" e "Third Stage - Final" (o "Second Stage" era lido como 2º turno: BRPI1-012)
+    "2026": {"First Stage": "Primeira fase", "Second Stage - Semifinals": "Semifinal", "Third Stage - Final": "Final"},
 }
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo

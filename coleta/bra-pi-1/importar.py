@@ -863,7 +863,8 @@ FASES_PT = [
     (r"^(2º|2o\.?|segundo)\s*turno\s*-\s*2nd phase", "2º Turno - 2ª fase"),
     (r"^(1º|1o\.?|1ª|primeiro)\s*turno", "1º Turno"), (r"^(2º|2o\.?|segundo)\s*turno", "2º Turno"),
     (r"^phase 1$", "Primeira fase"), (r"^phase 2$", "Segunda fase"), (r"^phase 3$", "Terceira fase"),
-    (r"^repescagem", "Repescagem"), (r"relegation", "Torneio de rebaixamento"),
+    (r"^repescagem", "Repescagem"), (r"^relegation tie-?break", "Desempate do rebaixamento"),   # 1964 (BRPI1-007)
+    (r"relegation", "Torneio de rebaixamento"),
     # Mineiro: torneio de classificação (1958-1973), a liga depois dele ("LEAGUE"), "1st Stage" / "2nd Stage" (1951, 1995-2000)
     (r"^qualif\w* stage tiebreak", "Fase classificatória - Desempate"), (r"^qualif", "Fase classificatória"),
     (r"^league$", "Primeira fase"), (r"^1st stage", "Primeira fase"), (r"^2nd stage", "Segunda fase"),
@@ -925,7 +926,7 @@ def fase_turno(n: str, resto: str) -> str:
     """Fase de dentro de um turno (rsssf_pi1._turno_nos_titulos: "2. Turno - Semifinals") -> "2º Turno - Semifinal"."""
     r = resto.lower()
     for padrao, sufixo in ((r"semi", " - Semifinal"), (r"quart|quarter", " - Quartas de final"),
-                           (r"tie-?break|desempate|decis.o do grupo", " - Desempate"),
+                           (r"tie-?break|desempate|decis.o do grupo|play-?off match", " - Desempate"),   # "Play-off match" (1981, BRPI1-007)
                            (r"^(first|1st|primeira|1\.?\s*[ºª]?\s*(fase|etapa|phase))", ""),
                            (r"^(second|2nd|segunda|2\.?\s*[ºª]?\s*(fase|etapa|phase))", " - Segunda fase"),
                            (r"quadrangular|triangular|pentagonal|final phase|fase final", " - Fase final"),
@@ -1285,7 +1286,7 @@ PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
     "1949": ("rs:Botafogo", "13253"), "1951": ("13253", "rs:Botafogo"), "1952": ("13253", "rs:Sírio-Brasileiro"),
     "1953": ("13253", "rs:Botafogo"), "1954": ("13253", "rs:Botafogo"), "1956": ("13253", "rs:Botafogo"),
     "1957": ("rs:Botafogo", "13253"), "1958": ("13253", "rs:Botafogo"), "1959": ("13253", "rs:Botafogo"),
-    "1966": ("3394", "3244"), "1967": ("3394", "13253"), "1968": ("3394", "3244"), "1969": ("3394", ""),
+    "1966": ("3394", "3244"), "1967": ("3394", "13253"), "1968": ("3394", "3244"), "1969": ("3394", "13253"),   # 1969 vice: D-177 A
     "1972": ("3492", "3244"), "1979": ("3244", "3394"), "1982": ("3492", "13253"), "1985": ("3394", "3244"),
     "1992": ("3082", "62016"), "1993": ("3082", "3244"), "1994": ("3395", "3244"),
 }
@@ -1307,6 +1308,15 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {}
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
 NO_FIM: dict[str, dict[str, str]] = {}
+# bônus da página que punicoes.das_tabelas não pega (a fase final sem tabela publicada): temporada -> {(fase, clube): pontos}
+# (BRPI1-008, revisão de 23/12)
+AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {
+    "1965": {("Final", "River-PI"): 1},   # "(Ríver has a bonus point for winning 2 stages)" (e "Finalists (+1 bp)")
+    "1988": {("Fase final", "Flamengo-PI"): 1},   # "[Flamengo won one bonus point due to had won two Turnos]"
+    # "X. Turno - Y gains a bonus point for the Championship Decision" (um por turno ganho) e a tabela da decisão com "[+2]",
+    # "[+1]" e "[+1]": as três linhas diferem, e punicoes.das_tabelas toma isso por outra regra de pontos
+    "1995": {("Fase final", "Corisabbá"): 2, ("Fase final", "Caiçara"): 1, ("Fase final", "Parnaíba"): 1},
+}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {
     "1975": "título dividido entre River e Tiradentes (as três listas); a Wikipédia põe o Flamengo, 3º do triangular, de vice",
@@ -1327,7 +1337,8 @@ OBS_EDICAO: dict[str, list[str]] = {
              "com 12 jogos de um torneio de Artístico, Automóvel Clube, Botafogo e Terríveis (sem Flamengo nem River; Gazeta de "
              "Teresina), que parece outro torneio: os jogos não entram", "vice indefinido: nenhuma fonte dá o vice"],
     **{a: ["vice indefinido: nenhuma fonte dá o vice"] for a in ("1945", "1947")},
-    "1969": ["vice indefinido: o Futebol Nacional dá o River; a Wikipédia lista River, Flamengo e Comercial (quadrangular final)"],
+    "1969": ["vice: River (D-177 A): Futebol Nacional, Bola n@ Área e Campeões do Futebol; a Wikipédia lista River, Flamengo e "
+             "Comercial (quadrangular final), sem apontar o vice"],
     "1975": ["título dividido entre River e Tiradentes (as três listas): empatados no triangular final, o desempate não foi "
              "marcado e os dois foram declarados campeões; sem vice (D-07)"],
     "1982": ["o Futebol Nacional tem 3 jogos (completude de 55%): só pódio, decisão do Guilherme"],
@@ -1359,6 +1370,9 @@ for _t in __import__("edicoes").LIGAS_TEMPORADAS:   # as ligas de cidade, sempre
     _nl, _cid = __import__("edicoes").NOMES_LIGAS[_t[5:]]
     OBS_EDICAO.setdefault(_t, []).insert(0, f"campeonato da liga de {_cid} ({_t[5:]}, {_nl}), antes da Federação (1941): "
                                             f"uma edição por liga (escopo de 22/12/2026); campeão pelas três listas")
+for _t in __import__("edicoes").TEMPORADAS:   # a era amadora, sempre na frente (BRPI1-017; Wikipédia pt: "O profissionalismo
+    if int(_t[:4]) <= 1962:                       # no futebol piauiense foi implantado em 1963")
+        OBS_EDICAO.setdefault(_t, []).insert(0, "era amadora (o profissionalismo começa em 1963)")
 
 def _sem_cidade(n: str) -> str:
     """"Grêmio Foot-ball Porto Alegrense (Porto Alegre)" -> "Grêmio Foot-ball Porto Alegrense"."""
@@ -1658,6 +1672,11 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for (fase, clube), v in AJUSTE_MANUAL.get(str(ano), {}).items():   # bônus da página sem tabela publicada
+        c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
+        if c:
+            ajustes_fase[(fase, c)] = ajustes_fase.get((fase, c), 0) + v
+            log.append(f"{ano}: {fase}: {clube} {v:+d} ponto(s) (AJUSTE_MANUAL)")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

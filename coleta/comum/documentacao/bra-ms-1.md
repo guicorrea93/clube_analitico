@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 48, de 1979 a 2026; sem nenhum jogo: 1984, 1986, 1989, 1990, 1991, 1992, 1993.
-- **Jogos:** 3520; **gols:** 9860; **gols com autor:** 2435 (25%); **cartões:** 0.
+- **Jogos:** 3520; **gols:** 9860; **gols com autor:** 2434 (25%); **cartões:** 0.
 - **Clubes:** 66; **artilheiros:** 45 temporadas com artilheiro (49 linhas, com empates).
 - **Classificação final:** 41 temporadas; **rodada a rodada:** 16 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 770 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (48 edições, 3520 jogos).
 - **Observação da competição:** 1ª divisão de Mato Grosso do Sul, de 1979 (a divisão do estado; antes, os clubes jogavam o Mato-Grossense) a 2026. Edições sem jogos em nenhuma fonte entram só com campeão e vice.
 
 ## 2. Fontes e regras

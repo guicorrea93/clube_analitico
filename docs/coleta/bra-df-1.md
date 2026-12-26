@@ -442,6 +442,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: Sobradinho tabela [14, 1, 3, 10, 3, 24] jogos [14, 1, 4, 9, 3, 24] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Planaltina tabela [14, 3, 4, 7, 7, 15] jogos [14, 3, 4, 7, 8, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Ceilândia tabela [14, 1, 5, 8, 9, 19] jogos [14, 1, 5, 8, 9, 20] — há jogo do clube sem conferência no ogol
+- jogo anulado ou cancelado fica de fora: Ceilândia 0-0 Brasília (1988-03-23) [cancelled?]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guará
 - Guará — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guará)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Tiradentes-DF

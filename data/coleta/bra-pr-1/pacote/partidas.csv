@@ -2749,7 +2749,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1960-0316,1960,Final,,,1961-04-09,,Mandaguari,Coritiba,1,1,,,,,,,RSSSF Brasil,,[Miltinho],
 1960-0317,1960,Final,,,1961-04-12,,Coritiba,Mandaguari,4,0,,,,,,,RSSSF Brasil,,,
 1961-0001,1961,Fase única,ZONA SUL - 1º,,1961-03-06,,Athletico-PR,Água Verde,3,2,,,,,,,RSSSF Brasil,,,
-1961-0002,1961,Fase única,ZONA SUL - 1º,,1961-04-15,,Palestra Itália,Iraty,1,0,,,,,,,RSSSF Brasil,,,
+1961-0002,1961,Fase única,ZONA SUL - 1º,,1961-04-15,,Palestra Itália,Iraty,1,0,,,,,,,RSSSF Brasil,,,Iraty ganhou os pontos da partida
 1961-0003,1961,Fase única,ZONA SUL - 1º,,1961-04-15,,Bloco Morgenau,Rio Branco-PR,1,2,,,,,,,RSSSF Brasil,,,
 1961-0004,1961,Fase única,ZONA SUL - 1º,,1961-04-16,,Água Verde,Coritiba,0,1,,,,,,,RSSSF Brasil,,,
 1961-0005,1961,Fase única,ZONA SUL - 1º,,1961-04-16,,Britânia,Seleto,1,1,,,,,,,RSSSF Brasil,,,
@@ -3082,7 +3082,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0332,1961,Fase única,ZONA SUL - FINAL,,1961-09-07,,Araucaria/SAP,Guarani (Bandeirantes),1,2,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-09-07)
 1961-0333,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Cambé,Comercial-PR,1,2,,,,,,,RSSSF Brasil,,,
 1961-0334,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Apucarana,Londrina,2,1,,,,,,,RSSSF Brasil,,,
-1961-0335,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Arapongas FC,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,
+1961-0335,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Arapongas FC,Nacional-PR,2,1,,,,,,,RSSSF Brasil,,,Arapongas perdeu os pontos - jogador irregular
 1961-0336,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Astorga,Nova Esperança,1,1,,,,,,,RSSSF Brasil,,,
 1961-0337,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Independente-PR,Paranavaí,1,2,,,,,,,RSSSF Brasil,,,
 1961-0338,1961,Fase única,ZONA SUL - FINAL,,1961-09-10,,Tavorense,Ribeirão Claro,2,1,,,,,,,RSSSF Brasil,,,ano da data da página trocado (1962-10-09)
@@ -3160,7 +3160,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0410,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Operário (Cambará),VII de Setembro,3,1,,,,,,,RSSSF Brasil,,,
 1961-0411,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Araucaria/SAP,Ribeirão Claro,2,0,,,,,,,RSSSF Brasil,,,
 1961-0412,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Jacarezinho,Tavorense,6,1,,,,,,,RSSSF Brasil,,,
-1961-0413,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Cambaraense,Pindorama-PR,4,4,,,,,,,RSSSF Brasil,,,
+1961-0413,1961,Fase única,ZONA SUL - FINAL,,1961-11-15,,Cambaraense,Pindorama-PR,4,4,,,,,,,RSSSF Brasil,,,Pindorama ganhou os pontos do jogo
 1961-0414,1961,Fase única,ZONA SUL - FINAL,,1961-11-26,,Coritiba,Operário-PR,0,2,,,,,,,RSSSF Brasil,,,
 1961-0415,1961,Fase única,ZONA SUL - FINAL,,1961-12-03,,Operário-PR,Coritiba,1,1,,,,,,,RSSSF Brasil,,,
 1961-0416,1961,Fase única,ZONA SUL - FINAL,,1961-12-10,,Coritiba,Operário-PR,3,0,,,,,,,RSSSF Brasil,,,
@@ -7211,7 +7211,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0051,1979,Primeira fase,,6,1979-03-25,,Apucarana,Colorado-PR,0,4,,,,,,,RSSSF Brasil,,,
 1979-0052,1979,Primeira fase,,6,1979-03-25,,União Bandeirante,Agroceres,1,1,,,,,,,RSSSF Brasil,,,
 1979-0053,1979,Primeira fase,,6,1979-03-25,,Iguaçu,Matsubara,1,0,,,,,,,RSSSF Brasil,,,
-1979-0054,1979,Primeira fase,,7,1979-03-28,,Athletico-PR,Umuarama,2,2,,,,,,,RSSSF Brasil,,,
+1979-0054,1979,Primeira fase,,7,1979-03-28,,Athletico-PR,Umuarama,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 2-2)
 1979-0055,1979,Primeira fase,,7,1979-03-29,,Rio Branco-PR,União Bandeirante,1,0,,,,,,,RSSSF Brasil,,,
 1979-0056,1979,Primeira fase,,7,1979-03-29,,Agroceres,Coritiba,1,6,,,,,,,RSSSF Brasil,,,
 1979-0057,1979,Primeira fase,,7,1979-03-29,,Apucarana,Iguaçu,1,0,,,,,,,RSSSF Brasil,,,
@@ -14186,7 +14186,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0079,2021,Final,,1,2021-10-06,15:20,Londrina,FC Cascavel,1,1,,,,,,,RSSSF Brasil,ogol:8212174,[ 7-Victor Daniel Cristalino Rodrigues 13' 1T;  10-João Pedro Heinen Silva 49' 2T],
 2021-0080,2021,Final,,2,2021-10-13,15:20,FC Cascavel,Londrina,1,1,5,6,,,,,RSSSF Brasil,ogol:8212175,[ 4-Willian Da Silva Gomes Dos Santos 49' 1T;  7-Victor Daniel Cristalino Rodrigues 25' 2T],
 2022-0001,2022,Primeira fase,,1,2022-01-22,16:00,Coritiba,Cianorte,1,0,,,,,,,RSSSF Brasil,ogol:8419491,,
-2022-0002,2022,Primeira fase,,1,2022-01-22,19:00,FC Cascavel,Rio Branco-PR,3,0,,,,,,,RSSSF Brasil,ogol:8419494,,
+2022-0002,2022,Primeira fase,,1,2022-01-22,19:00,FC Cascavel,Rio Branco-PR,3,0,,,,,,,RSSSF Brasil,ogol:8419494,,WO
 2022-0003,2022,Primeira fase,,1,2022-01-23,11:00,São Joseense,Azuriz Futebol,0,0,,,,,,,RSSSF Brasil,ogol:8419492,,
 2022-0004,2022,Primeira fase,,1,2022-01-23,16:00,Londrina,Maringá,2,1,,,,,,,RSSSF Brasil,ogol:8419493,,
 2022-0005,2022,Primeira fase,,1,2022-01-23,16:00,Athletico-PR,Paraná,1,0,,,,,,,RSSSF Brasil,ogol:8419496,,

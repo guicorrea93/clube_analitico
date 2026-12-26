@@ -1,10 +1,10 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
-1927,1,CRB,6,5,1,0,20,1,11,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1927,1,CRB,6,5,0,1,20,1,10,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1927,2,CSA,6,5,0,1,35,3,10,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1927,3,Vera Cruz-AL,6,4,0,2,13,14,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1927,4,Tiradentes-AL,6,2,1,3,4,23,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1927,5,Barroso,6,2,0,4,3,13,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1927,6,Uruguai,6,0,3,3,5,14,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1927,6,Uruguai,6,1,2,3,5,14,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1927,7,Flamengo-AL,6,0,1,5,5,17,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1938,1,CRB,12,10,1,1,37,10,21,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1938,2,CSA,12,7,2,3,33,19,16,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

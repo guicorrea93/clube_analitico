@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 75; **artilheiros:** 58 temporadas com artilheiro (66 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 32 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 916 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (71 edições, 4103 jogos).
 - **Observação da competição:** 1ª divisão do Distrito Federal, de 1959 a 2026. Em 1964, 1965 e 1966 houve um campeonato amador e um profissional: o amador é a edição "<ano> Amador", só com campeão e vice. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras

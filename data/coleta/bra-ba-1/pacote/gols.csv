@@ -772,11 +772,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0006,Itabuna-BA,Nem,33,,normal,RSSSF
 2009-0006,Bahia,Patrício,79,,normal,RSSSF
 2009-0007,Feirense,Marcos Neves,4,,normal,RSSSF
-2009-0007,Feirense,Ricardinho/PEN,52,,normal,RSSSF
-2009-0007,Feirense,Ricardinho/PEN,90,4,normal,RSSSF
+2009-0007,Feirense,Ricardinho,52,,penalti,RSSSF
+2009-0007,Feirense,Ricardinho,90,4,normal,RSSSF
 2009-0007,Camaçari,Júlio César,15,,normal,RSSSF
 2009-0008,Poções,Buiú,14,,normal,RSSSF
-2009-0008,Poções,Luiz Henrique/PEN,42,,normal,RSSSF
+2009-0008,Poções,Luiz Henrique,42,,penalti,RSSSF
 2009-0008,Poções,Aldo,62,,normal,RSSSF
 2009-0008,Itabuna-BA,Neto Berola,11,,normal,RSSSF
 2009-0008,Itabuna-BA,Neto Berola,38,,normal,RSSSF
@@ -787,7 +787,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0010,Atlético-BA,Robert,77,,normal,RSSSF
 2009-0010,Atlético-BA,Caçapa,90,3,normal,RSSSF
 2009-0010,Fluminense-BA,Crio,16,,normal,RSSSF
-2009-0010,Fluminense-BA,Harley/PEN,37,,normal,RSSSF
+2009-0010,Fluminense-BA,Harley,37,,penalti,RSSSF
 2009-0010,Fluminense-BA,Dudu,41,,normal,RSSSF
 2009-0012,Bahia,Elton,35,,normal,RSSSF
 2009-0012,Bahia,Helton Luiz,43,,normal,RSSSF
@@ -806,17 +806,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0017,Vitória,Bida,52,,normal,RSSSF
 2009-0017,Vitória,Apodi,90,1,normal,RSSSF
 2009-0018,Vitória,Bida,13,,normal,RSSSF
-2009-0018,Vitória,Washington/PEN,17,,normal,RSSSF
-2009-0018,Vitória,Washington/PEN,50,,normal,RSSSF
-2009-0018,Vitória,Washington/PEN,28,,normal,RSSSF
-2009-0018,Vitória,Washington/PEN,45,1,normal,RSSSF
-2009-0018,Vitória,Washington/PEN,59,,normal,RSSSF
+2009-0018,Vitória,Washington,17,,penalti,RSSSF
+2009-0018,Vitória,Washington,50,,normal,RSSSF
+2009-0018,Vitória,Washington,28,,normal,RSSSF
+2009-0018,Vitória,Washington,45,1,normal,RSSSF
+2009-0018,Vitória,Washington,59,,normal,RSSSF
 2009-0018,Vitória,André Luis,36,,normal,RSSSF
-2009-0019,Camaçari,Stefan/PEN,68,,normal,RSSSF
+2009-0019,Camaçari,Stefan,68,,penalti,RSSSF
 2009-0019,Bahia,Reinaldo,30,,normal,RSSSF
 2009-0019,Bahia,Nem,39,,normal,RSSSF
 2009-0019,Bahia,Ananias,74,,normal,RSSSF
-2009-0020,Atlético-BA,Amilton Junior/PEN,64,,normal,RSSSF
+2009-0020,Atlético-BA,Amilton Junior,64,,penalti,RSSSF
 2009-0020,Atlético-BA,Diego Higino,85,,normal,RSSSF
 2009-0021,Feirense,Ricardinho,9,,normal,RSSSF
 2009-0021,Feirense,Marcos Neves,85,,normal,RSSSF
@@ -1085,15 +1085,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0018,Madre de Deus,Jhulliam,71,,normal,RSSSF
 2010-0018,Ipitanga,Netinho,43,,normal,RSSSF
 2010-0020,Camaçari,Sylvestre,41,,normal,RSSSF
-2010-0020,Camaçari,Murilo/PEN,73,,normal,RSSSF
+2010-0020,Camaçari,Murilo,73,,penalti,RSSSF
 2010-0020,Colo Colo-BA,Flávio Luiz,78,,normal,RSSSF
 2010-0021,Vitória da Conquista,Diogo,5,,normal,RSSSF
 2010-0022,Bahia de Feira,Renato Tilão,15,,normal,RSSSF
 2010-0022,Bahia de Feira,Edson,66,,normal,RSSSF
 2010-0022,Bahia de Feira,João Neto,86,,normal,RSSSF
 2010-0024,Feirense,Germínio,88,,normal,RSSSF
-2010-0024,Atlético-BA,Roberto/PEN,32,,normal,RSSSF
-2010-0024,Atlético-BA,Roberto/PEN,76,,normal,RSSSF
+2010-0024,Atlético-BA,Roberto,32,,penalti,RSSSF
+2010-0024,Atlético-BA,Roberto,76,,normal,RSSSF
 2010-0025,Feirense,Ricardinho,3,,normal,RSSSF
 2010-0025,Feirense,Tom,73,,normal,RSSSF
 2010-0025,Feirense,Sandro,82,,normal,RSSSF
@@ -1111,8 +1111,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0028,Camaçari,Murilo,20,,normal,RSSSF
 2010-0028,Camaçari,Diego,44,,normal,RSSSF
 2010-0029,Vitória da Conquista,Carlinhos Baiano,90,,normal,RSSSF
-2010-0030,Ipitanga,Sassá/PEN,26,,normal,RSSSF
-2010-0030,Ipitanga,Sassá/PEN,72,,normal,RSSSF
+2010-0030,Ipitanga,Sassá,26,,penalti,RSSSF
+2010-0030,Ipitanga,Sassá,72,,normal,RSSSF
 2010-0030,Atlético-BA,Elcimar,23,,normal,RSSSF
 2010-0031,Colo Colo-BA,Fredson,22,,normal,RSSSF
 2010-0031,Colo Colo-BA,Gil,88,,normal,RSSSF
@@ -1132,7 +1132,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0033,Vitória da Conquista,Sílvio,59,,normal,RSSSF
 2010-0033,Vitória da Conquista,Alesandro,83,,normal,RSSSF
 2010-0034,Bahia de Feira,Wescley,26,,normal,RSSSF
-2010-0034,Ipitanga,Sassá/PEN,44,,normal,RSSSF
+2010-0034,Ipitanga,Sassá,44,,penalti,RSSSF
 2010-0035,Vitória,Wallace,69,,normal,RSSSF
 2010-0036,Atlético-BA,Amilton Junior,41,,normal,RSSSF
 2010-0036,Atlético-BA,Robert,47,,normal,RSSSF
@@ -1144,10 +1144,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0038,Madre de Deus,Roque,48,,normal,RSSSF
 2010-0038,Madre de Deus,Thiago Dias,69,,normal,RSSSF
 2010-0038,Madre de Deus,Josean,76,,normal,RSSSF
-2010-0038,Itabuna-BA,Nem/PEN,35,,normal,RSSSF
-2010-0038,Itabuna-BA,Nem/PEN,83,,normal,RSSSF
+2010-0038,Itabuna-BA,Nem,35,,penalti,RSSSF
+2010-0038,Itabuna-BA,Nem,83,,normal,RSSSF
 2010-0040,Bahia de Feira,João Neto,51,,normal,RSSSF
-2010-0042,Bahia,Rodrigo Grahl/PEN,14,,normal,RSSSF
+2010-0042,Bahia,Rodrigo Grahl,14,,penalti,RSSSF
 2010-0042,Bahia,Marcone,88,,normal,RSSSF
 2010-0043,Vitória,Ueliton,45,,normal,RSSSF
 2010-0043,Vitória,Ramon Menezes,55,,penalti,RSSSF
@@ -1184,11 +1184,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0055,Vitória da Conquista,Roni,40,,normal,RSSSF
 2010-0055,Vitória da Conquista,Brawn,67,,normal,RSSSF
 2010-0056,Itabuna-BA,José Alex,45,,normal,RSSSF
-2010-0056,Colo Colo-BA,Gil/PEN,43,,normal,RSSSF
+2010-0056,Colo Colo-BA,Gil,43,,penalti,RSSSF
 2010-0056,Colo Colo-BA,Douglas,47,,normal,RSSSF
 2010-0057,Camaçari,Sylvestre,14,,normal,RSSSF
 2010-0057,Camaçari,Sylvestre,31,,normal,RSSSF
-2010-0057,Camaçari,Murilo/PEN,84,,normal,RSSSF
+2010-0057,Camaçari,Murilo,84,,penalti,RSSSF
 2010-0057,Bahia de Feira,Wescley,93,,normal,RSSSF
 2010-0058,Atlético-BA,Elcimar,61,,normal,RSSSF
 2010-0059,Ipitanga,Sassá,37,,normal,RSSSF
@@ -1199,7 +1199,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0060,Bahia,Alison,18,,normal,RSSSF
 2010-0060,Bahia,Abedi,56,,normal,RSSSF
 2010-0060,Vitória,Schwenk,27,,normal,RSSSF
-2010-0061,Vitória,Ramon Menezes/PEN,61,,normal,RSSSF
+2010-0061,Vitória,Ramon Menezes,61,,penalti,RSSSF
 2010-0062,Atlético-BA,Elcimar,66,,normal,RSSSF
 2010-0063,Feirense,Jamaica,70,,normal,RSSSF
 2010-0064,Colo Colo-BA,Celson,42,,normal,RSSSF
@@ -1220,7 +1220,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0068,Vitória,José Junior,55,,normal,RSSSF
 2010-0068,Vitória,José Junior,79,,normal,RSSSF
 2010-0068,Vitória,Ueliton,90,,normal,RSSSF
-2010-0070,Ipitanga,Sassá/PEN,14,,normal,RSSSF
+2010-0070,Ipitanga,Sassá,14,,penalti,RSSSF
 2010-0070,Vitória da Conquista,Léo,10,,contra,RSSSF
 2010-0070,Vitória da Conquista,Nildo Bode,77,,normal,RSSSF
 2010-0071,Madre de Deus,Ederson,39,,normal,RSSSF
@@ -1238,10 +1238,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0076,Vitória,José Júnior,27,,normal,RSSSF
 2010-0076,Vitória,José Júnior,67,,normal,RSSSF
 2010-0077,Atlético-BA,Elcimar,9,,normal,RSSSF
-2010-0077,Bahia de Feira,João Neto/PEN,60,,normal,RSSSF
+2010-0077,Bahia de Feira,João Neto,60,,penalti,RSSSF
 2010-0078,Vitória,José Júnior,61,,normal,RSSSF
 2010-0078,Vitória,Egídio,81,,normal,RSSSF
-2010-0078,Vitória,Viáfara/PEN,89,,normal,RSSSF
+2010-0078,Vitória,Viáfara,89,,penalti,RSSSF
 2010-0079,Bahia de Feira,Neto,49,,normal,RSSSF
 2010-0079,Bahia de Feira,Bruninho,82,,normal,RSSSF
 2010-0080,Vitória,Wallace,87,,normal,RSSSF
@@ -1251,7 +1251,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0083,Vitória,Ramon,6,,normal,RSSSF
 2010-0083,Vitória,Júnior,18,,normal,RSSSF
 2010-0083,Vitória,Ueliton,26,,normal,RSSSF
-2010-0083,Bahia de Feira,João Neto/PEN,3,,normal,RSSSF
+2010-0083,Bahia de Feira,João Neto,3,,penalti,RSSSF
 2010-0084,Vitória da Conquista,Éder Caetité,4,,normal,RSSSF
 2010-0084,Vitória da Conquista,Éder Caetité,55,,normal,RSSSF
 2010-0084,Vitória da Conquista,Roni,48,,normal,RSSSF
@@ -1273,18 +1273,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0090,Bahia,Maurício,79,,normal,RSSSF
 2010-0092,Bahia,Mateus,23,,normal,RSSSF
 2010-0092,Bahia,Marins,60,,contra,RSSSF
-2010-0092,Bahia,Rodrigo Gral/PEN,65,,normal,RSSSF
+2010-0092,Bahia,Rodrigo Gral,65,,penalti,RSSSF
 2010-0092,Camaçari,Éder,41,,normal,RSSSF
 2010-0092,Camaçari,Sylvestre,67,,normal,RSSSF
 2010-0092,Camaçari,Diego,84,,normal,RSSSF
 2010-0093,Camaçari,Eder,45,,normal,RSSSF
 2010-0094,Fluminense-BA,Jô,71,,normal,RSSSF
 2010-0094,Bahia,rafael,30,,normal,RSSSF
-2010-0094,Bahia,Edílson/PEN,32,,normal,RSSSF
+2010-0094,Bahia,Edílson,32,,penalti,RSSSF
 2010-0095,Camaçari,Kleuber,3,,normal,RSSSF
 2010-0095,Camaçari,Totinga,19,,normal,RSSSF
 2010-0095,Camaçari,Diego,85,,normal,RSSSF
-2010-0095,Fluminense-BA,Ermínio/PEN,5,,normal,RSSSF
+2010-0095,Fluminense-BA,Ermínio,5,,penalti,RSSSF
 2010-0095,Fluminense-BA,Sóstenes,41,,normal,RSSSF
 2010-0096,Bahia,Lima,14,,normal,RSSSF
 2010-0096,Bahia,Ananias,77,,normal,RSSSF
@@ -1304,21 +1304,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0102,Colo Colo-BA,Fredson,90,,normal,RSSSF
 2010-0103,Madre de Deus,Felipe Paulista,74,,normal,RSSSF
 2010-0103,Ipitanga,Sassá,37,,normal,RSSSF
-2010-0103,Ipitanga,Léo Baiano/PEN,45,,normal,RSSSF
+2010-0103,Ipitanga,Léo Baiano,45,,penalti,RSSSF
 2010-0104,Itabuna-BA,Wagner Patrício,1,,normal,RSSSF
 2010-0104,Itabuna-BA,Wagner Patrício,6,,normal,RSSSF
 2010-0104,Itabuna-BA,Wagner Alegrete,24,,normal,RSSSF
 2010-0104,Itabuna-BA,Lei,77,,normal,RSSSF
-2010-0105,Colo Colo-BA,Gil/PEN,22,,normal,RSSSF
-2010-0105,Colo Colo-BA,Gil/PEN,63,,normal,RSSSF
+2010-0105,Colo Colo-BA,Gil,22,,penalti,RSSSF
+2010-0105,Colo Colo-BA,Gil,63,,normal,RSSSF
 2010-0105,Colo Colo-BA,Emílio,37,,normal,RSSSF
 2010-0105,Madre de Deus,Róbson,12,,normal,RSSSF
-2010-0105,Madre de Deus,Felipe Paulista/PEN,48,,normal,RSSSF
+2010-0105,Madre de Deus,Felipe Paulista,48,,penalti,RSSSF
 2010-0106,Itabuna-BA,Nem,17,,normal,RSSSF
 2010-0106,Itabuna-BA,Rondinelli,40,,normal,RSSSF
 2010-0106,Itabuna-BA,Vagner,62,,normal,RSSSF
 2010-0107,Madre de Deus,Róbson,18,,normal,RSSSF
-2010-0108,Ipitanga,Sassá/PEN,71,,normal,RSSSF
+2010-0108,Ipitanga,Sassá,71,,penalti,RSSSF
 2010-0108,Ipitanga,Lucas,84,,normal,RSSSF
 2010-0108,Ipitanga,Sassá,88,,normal,RSSSF
 2010-0108,Colo Colo-BA,Celson,61,,normal,RSSSF
@@ -1364,15 +1364,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0013,Atlético-BA,Danilo Galvão,73,,normal,RSSSF
 2012-0014,Bahia,Fahel,11,,normal,RSSSF
 2012-0014,Bahia,Lulinha,45,,normal,RSSSF
-2012-0015,Fluminense-BA,Allan Dellon/PEN,85,,normal,RSSSF
+2012-0015,Fluminense-BA,Allan Dellon,85,,penalti,RSSSF
 2012-0015,Serrano-BA,Ciel,20,,normal,RSSSF
 2012-0017,Bahia de Feira,Tiago Granja,9,,normal,RSSSF
 2012-0017,Bahia de Feira,João Neto,18,,normal,RSSSF
 2012-0017,Bahia de Feira,Carlinhos,24,,normal,RSSSF
 2012-0017,Bahia de Feira,Carlinhos,45,,normal,RSSSF
-2012-0018,Vitória,Neto Baiano/PEN,8,,normal,RSSSF
-2012-0018,Vitória,Neto Baiano/PEN,82,,normal,RSSSF
-2012-0018,Vitória,Neto Baiano/PEN,90,4,normal,RSSSF
+2012-0018,Vitória,Neto Baiano,8,,penalti,RSSSF
+2012-0018,Vitória,Neto Baiano,82,,normal,RSSSF
+2012-0018,Vitória,Neto Baiano,90,4,normal,RSSSF
 2012-0018,Vitória,Maurício Pantera/GC,34,,normal,RSSSF
 2012-0018,Vitória,Léo,63,,normal,RSSSF
 2012-0019,Camaçari,Júnio,26,,normal,RSSSF
@@ -1390,7 +1390,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0025,Bahia,Souza,14,,normal,RSSSF
 2012-0025,Bahia,Souza,81,,normal,RSSSF
 2012-0025,Bahia,Lulinha,86,,normal,RSSSF
-2012-0025,Feirense,Titi/PEN,21,,normal,RSSSF
+2012-0025,Feirense,Titi,21,,penalti,RSSSF
 2012-0025,Feirense,Jaiminho,71,,normal,RSSSF
 2012-0026,Atlético-BA,Robert,26,,normal,RSSSF
 2012-0026,Atlético-BA,Diego/GC,71,,normal,RSSSF
@@ -1402,25 +1402,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0028,Serrano-BA,Márcio Baiano,76,,normal,RSSSF
 2012-0029,Camaçari,Júlio Tuchê,53,,normal,RSSSF
 2012-0029,Bahia de Feira,Rômulo,42,,normal,RSSSF
-2012-0029,Bahia de Feira,Raylan/PEN,83,,normal,RSSSF
+2012-0029,Bahia de Feira,Raylan,83,,penalti,RSSSF
 2012-0030,Fluminense-BA,Fabinho,23,,normal,RSSSF
 2012-0030,Vitória,Neto Baiano,10,,normal,RSSSF
 2012-0031,Vitória,Dinei,33,,normal,RSSSF
-2012-0031,Vitória,Neto Baiano/PEN,35,,normal,RSSSF
+2012-0031,Vitória,Neto Baiano,35,,penalti,RSSSF
 2012-0031,Vitória,Uellinton,45,,normal,RSSSF
 2012-0031,Vitória,Artur Maia,90,2,normal,RSSSF
 2012-0032,Vitória da Conquista,Carlinhos,18,,normal,RSSSF
 2012-0032,Vitória da Conquista,Gil,22,,normal,RSSSF
 2012-0032,Vitória da Conquista,Roni,87,,normal,RSSSF
 2012-0033,Feirense,Valdo,89,,normal,RSSSF
-2012-0033,Juazeiro,Nino Guerreiro/PEN,51,,normal,RSSSF
+2012-0033,Juazeiro,Nino Guerreiro,51,,penalti,RSSSF
 2012-0034,Serrano-BA,Rubens,59,,normal,RSSSF
 2012-0034,Atlético-BA,Deon,67,,normal,RSSSF
 2012-0035,Juazeirense,da Silva,85,,normal,RSSSF
 2012-0035,Camaçari,Pedro Henrique,74,,normal,RSSSF
-2012-0037,Bahia,Souza/PEN,44,,normal,RSSSF
+2012-0037,Bahia,Souza,44,,penalti,RSSSF
 2012-0037,Bahia,Gabriel,48,,normal,RSSSF
-2012-0038,Bahia de Feira,João Neto/PEN,12,,normal,RSSSF
+2012-0038,Bahia de Feira,João Neto,12,,penalti,RSSSF
 2012-0038,Bahia de Feira,Jonathan,62,,normal,RSSSF
 2012-0039,Feirense,Valdo,11,,normal,RSSSF
 2012-0039,Feirense,Ananias,16,,normal,RSSSF
@@ -1432,7 +1432,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0044,Vitória da Conquista,Éder Caetité,90,4,normal,RSSSF
 2012-0046,Bahia de Feira,Carlinhos,15,,normal,RSSSF
 2012-0047,Feirense,Ermínio,19,,normal,RSSSF
-2012-0048,Camaçari,Gilbertinho/PEN,64,,normal,RSSSF
+2012-0048,Camaçari,Gilbertinho,64,,penalti,RSSSF
 2012-0049,Vitória,Neto Baiano,2,,normal,RSSSF
 2012-0049,Vitória,Neto Baiano,41,,normal,RSSSF
 2012-0049,Vitória,Lúcio Flávio,60,,normal,RSSSF
@@ -1462,13 +1462,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0062,Itabuna-BA,Wagner,27,,normal,RSSSF
 2012-0062,Itabuna-BA,Wagner,40,,normal,RSSSF
 2012-0062,Itabuna-BA,Wagner,50,,normal,RSSSF
-2012-0063,Feirense,Titi/PEN,50,,normal,RSSSF
+2012-0063,Feirense,Titi,50,,penalti,RSSSF
 2012-0063,Feirense,Danilo Cruz,77,,normal,RSSSF
 2012-0064,Vitória da Conquista,Carlinhos,14,,normal,RSSSF
 2012-0064,Juazeiro,Stefan,34,,normal,RSSSF
 2012-0065,Vitória,Michel,4,,normal,RSSSF
-2012-0065,Vitória,Marquinhos/PEN,15,,normal,RSSSF
-2012-0065,Vitória,Marquinhos/PEN,18,,normal,RSSSF
+2012-0065,Vitória,Marquinhos,15,,penalti,RSSSF
+2012-0065,Vitória,Marquinhos,18,,normal,RSSSF
 2012-0066,Bahia,Tite,44,,normal,RSSSF
 2012-0066,Bahia,Ciro,50,,normal,RSSSF
 2012-0066,Bahia,Júnior,55,,normal,RSSSF
@@ -1487,7 +1487,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0068,Camaçari,Gilbertinho,2,,normal,RSSSF
 2012-0069,Atlético-BA,Robert,24,,normal,RSSSF
 2012-0069,Atlético-BA,Robert,64,,normal,RSSSF
-2012-0069,Juazeirense,Clodoaldo/PEN,39,,normal,RSSSF
+2012-0069,Juazeirense,Clodoaldo,39,,penalti,RSSSF
 2012-0070,Itabuna-BA,Felipe,75,,normal,RSSSF
 2012-0070,Itabuna-BA,Guga,90,4,normal,RSSSF
 2012-0070,Fluminense-BA,Ivan Brasão,26,,normal,RSSSF
@@ -1531,7 +1531,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0084,Vitória,Neto Baiano,40,,normal,RSSSF
 2012-0084,Vitória,Gabriel Paulista,49,,normal,RSSSF
 2012-0084,Vitória,Mineiro,66,,normal,RSSSF
-2012-0086,Juazeirense,Augusto/PEN,28,,normal,RSSSF
+2012-0086,Juazeirense,Augusto,28,,penalti,RSSSF
 2012-0088,Itabuna-BA,Fernando,32,,normal,RSSSF
 2012-0088,Itabuna-BA,Fernando,89,,normal,RSSSF
 2012-0088,Feirense,Paulinho,7,,normal,RSSSF
@@ -1567,16 +1567,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0101,Vitória da Conquista,Roni,63,,normal,RSSSF
 2012-0102,Bahia de Feira,Rômulo,25,,normal,RSSSF
 2012-0102,Bahia de Feira,Rômulo,28,,normal,RSSSF
-2012-0104,Itabuna-BA,Fernando/PEN,48,,normal,RSSSF
+2012-0104,Itabuna-BA,Fernando,48,,penalti,RSSSF
 2012-0104,Atlético-BA,Lucas/GC,89,,normal,RSSSF
 2012-0105,Juazeirense,Augusto,3,,normal,RSSSF
 2012-0107,Camaçari,Uiliams,15,,normal,RSSSF
 2012-0108,Bahia,Souza,39,,normal,RSSSF
 2012-0109,Bahia,Ciro,4,,normal,RSSSF
 2012-0109,Bahia,Ciro,16,,normal,RSSSF
-2012-0109,Bahia,Coleho/PEN,20,,normal,RSSSF
+2012-0109,Bahia,Coleho,20,,penalti,RSSSF
 2012-0109,Serrano-BA,Rodrigo,40,,normal,RSSSF
-2012-0109,Serrano-BA,Felipe Adão/PEN,83,,normal,RSSSF
+2012-0109,Serrano-BA,Felipe Adão,83,,penalti,RSSSF
 2012-0110,Juazeiro,Stefan,60,,normal,RSSSF
 2012-0110,Juazeiro,Dinho/GC,72,,normal,RSSSF
 2012-0110,Camaçari,Junior,12,,normal,RSSSF
@@ -1599,7 +1599,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0118,Feirense,Danilo Cruz,25,,normal,RSSSF
 2012-0119,Bahia de Feira,Jackson,37,,normal,RSSSF
 2012-0119,Bahia de Feira,Carlinhos,87,,normal,RSSSF
-2012-0119,Itabuna-BA,Fernando/PEN,44,,normal,RSSSF
+2012-0119,Itabuna-BA,Fernando,44,,penalti,RSSSF
 2012-0120,Juazeirense,Márcio,90,,normal,RSSSF
 2012-0120,Bahia,Gabriel,18,,normal,RSSSF
 2012-0121,Bahia,Rafael Donato,15,,normal,RSSSF
@@ -1614,7 +1614,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0125,Fluminense-BA,Ivan Brasão,80,,normal,RSSSF
 2012-0125,Camaçari,Miller,19,,normal,RSSSF
 2012-0126,Vitória,Marquinhos,54,,normal,RSSSF
-2012-0126,Vitória,Neto Baiano/PEN,84,,normal,RSSSF
+2012-0126,Vitória,Neto Baiano,84,,penalti,RSSSF
 2012-0127,Atlético-BA,Elcimar,84,,normal,RSSSF
 2012-0127,Bahia,Júnior,10,,normal,RSSSF
 2012-0127,Bahia,Júnior,57,,normal,RSSSF
@@ -2139,7 +2139,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0010,Feirense,Mateus Carioca,84,,normal,RSSSF
 2016-0011,Galícia,Guilherme,47,,normal,RSSSF
 2016-0011,Galícia,Léo Breno,67,,normal,RSSSF
-2016-0012,Jacobina,Vitinho/PEN,34,,normal,RSSSF
+2016-0012,Jacobina,Vitinho,34,,penalti,RSSSF
 2016-0012,Jacobina,Caíque,69,,normal,RSSSF
 2016-0013,Fluminense-BA,Fausto,71,,normal,RSSSF
 2016-0014,Bahia de Feira,Lourival,12,,normal,RSSSF
@@ -2151,13 +2151,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0016,Juazeirense,Wanderson,5,,normal,RSSSF
 2016-0016,Juazeirense,Nino Guerreiro,74,,normal,RSSSF
 2016-0016,Juazeirense,Nino Guerreiro,82,,normal,RSSSF
-2016-0017,Colo Colo-BA,Luis André/PEN,85,,normal,RSSSF
+2016-0017,Colo Colo-BA,Luis André,85,,penalti,RSSSF
 2016-0017,Colo Colo-BA,Eliezio,89,,normal,RSSSF
 2016-0017,Bahia,Luisinho,36,,normal,RSSSF
 2016-0017,Bahia,Róbson,50,,normal,RSSSF
 2016-0017,Bahia,Róbson,90,2,normal,RSSSF
 2016-0018,Vitória,Ramon,1,,normal,RSSSF
-2016-0018,Vitória,Diego Renan/PEN,27,,normal,RSSSF
+2016-0018,Vitória,Diego Renan,27,,penalti,RSSSF
 2016-0018,Vitória,Nickson,82,,normal,RSSSF
 2016-0018,Jacobina,João Neto,36,,normal,RSSSF
 2016-0019,Flamengo de Guanambi,Josy,43,,normal,RSSSF
@@ -2178,9 +2178,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0023,Fluminense-BA,Fernando Sobral,53,,normal,RSSSF
 2016-0024,Flamengo de Guanambi,Josy,28,,normal,RSSSF
 2016-0024,Flamengo de Guanambi,Josy,50,,normal,RSSSF
-2016-0024,Fluminense-BA,Alyson/PEN,90,5,normal,RSSSF
+2016-0024,Fluminense-BA,Alyson,90,5,penalti,RSSSF
 2016-0025,Vitória,Robert,8,,normal,RSSSF
-2016-0025,Vitória,Diego Renan/PEN,67,,normal,RSSSF
+2016-0025,Vitória,Diego Renan,67,,penalti,RSSSF
 2016-0026,Bahia,Edigar Junio,63,,normal,RSSSF
 2016-0026,Bahia,Zé Roberto,90,2,normal,RSSSF
 2016-0027,Galícia,Chiquinho,33,,normal,RSSSF

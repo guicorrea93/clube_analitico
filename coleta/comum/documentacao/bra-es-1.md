@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 91; **artilheiros:** 51 temporadas com artilheiro (62 linhas, com empates).
 - **Classificação final:** 83 temporadas; **rodada a rodada:** 37 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1267 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (110 edições, 5527 jogos).
 - **Observação da competição:** 1ª divisão do Espírito Santo, de 1917 a 2026. 1917-1929: a Taça Cidade de Vitória (só clubes da capital), que a federação reconhece como estadual; 1930-1961: o campeão da capital (em 1930, 1936, 1944 e 1950-1953, a Taça Estadual, contra o campeão do Sul); campeonato único desde 1962. Edições sem jogos (ou com 1-2 jogos) em todas as fontes entram só com campeão e vice.
 
 ## 2. Fontes e regras

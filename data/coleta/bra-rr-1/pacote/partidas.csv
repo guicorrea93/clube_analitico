@@ -128,22 +128,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0036,1986,2º Turno,,2,1986-08-13,,River-RR,GAS,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do River-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1986-0037,1986,2º Turno,,3,1986-10-15,,Progresso-RR,São Raimundo-RR,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do São Raimundo-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1986-0038,1986,2º Turno,,3,1986-10-22,,Atlético Roraima,GAS,3,1,,,,,,,RSSSF Brasil,,,
-1986-0039,1986,2º Turno,,3,1986-10-22,,Baré,River-RR,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1986-0040,1986,2º Turno,,3,1986-10-22,,Rio Negro-RR,Náutico-RR,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1986-0041,1986,2º Turno,,4,1986-10-24,,Progresso-RR,River-RR,1,0,,,,,,,RSSSF Brasil,,,
-1986-0042,1986,2º Turno,,4,1986-10-26,,São Raimundo-RR,Náutico-RR,0,0,,,,,,,RSSSF Brasil,,,
-1986-0043,1986,2º Turno,,4,1986-10-29,,Baré,GAS,,,,,awd,,,,RSSSF Brasil,,[unknown date],"placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1986-0044,1986,2º Turno,,4,1986-10-29,,Rio Negro-RR,Atlético Roraima,3,2,,,,,,,RSSSF Brasil,,,
-1986-0045,1986,2º Turno,,5,1986-11-05,,GAS,Rio Negro-RR,1,0,,,,,,,RSSSF Brasil,,,
-1986-0046,1986,2º Turno,,5,1986-11-07,,Progresso-RR,Baré,2,3,,,,,,,RSSSF Brasil,,,
-1986-0047,1986,2º Turno,,5,1986-11-09,,Náutico-RR,Atlético Roraima,,,,,awd,,,,RSSSF Brasil,,[unknown date],"placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1986-0048,1986,2º Turno,,5,1986-11-09,,São Raimundo-RR,River-RR,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1986-0049,1986,2º Turno,,6,1986-11-12,,Baré,São Raimundo-RR,2,0,,,,,,,RSSSF Brasil,,,
-1986-0050,1986,2º Turno,,6,1986-11-16,,Progresso-RR,Atlético Roraima,1,5,,,,,,,RSSSF Brasil,,,
-1986-0051,1986,2º Turno,,6,1986-11-19,,GAS,Náutico-RR,0,0,,,,,,,RSSSF Brasil,,[unknown date],
-1986-0052,1986,2º Turno,,6,1986-11-19,,River-RR,Rio Negro-RR,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1986-0053,1986,2º Turno,,7,1986-11-26,,Náutico-RR,River-RR,1,1,,,,,,,RSSSF Brasil,,,match ended at 77' due to both clubes having fewer than 7 players on the pitch
-1986-0054,1986,2º Turno,,7,1986-12-03,,Atlético Roraima,Baré,2,2,,,,,,,RSSSF Brasil,,,
+1986-0039,1986,2º Turno,,4,1986-10-24,,Progresso-RR,River-RR,1,0,,,,,,,RSSSF Brasil,,,
+1986-0040,1986,2º Turno,,4,1986-10-26,,São Raimundo-RR,Náutico-RR,0,0,,,,,,,RSSSF Brasil,,,
+1986-0041,1986,2º Turno,,4,1986-10-29,,Baré,GAS,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1986-0042,1986,2º Turno,,5,1986-11-05,,GAS,Rio Negro-RR,1,0,,,,,,,RSSSF Brasil,,,
+1986-0043,1986,2º Turno,,5,1986-11-07,,Progresso-RR,Baré,2,3,,,,,,,RSSSF Brasil,,,
+1986-0044,1986,2º Turno,,5,1986-11-09,,Náutico-RR,Atlético Roraima,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1986-0045,1986,2º Turno,,6,1986-11-12,,Baré,São Raimundo-RR,2,0,,,,,,,RSSSF Brasil,,,
+1986-0046,1986,2º Turno,,6,1986-11-16,,Progresso-RR,Atlético Roraima,1,5,,,,,,,RSSSF Brasil,,,
+1986-0047,1986,2º Turno,,6,1986-11-19,,GAS,Náutico-RR,0,0,,,,,,,RSSSF Brasil,,,
+1986-0048,1986,2º Turno,,7,1986-11-26,,Náutico-RR,River-RR,1,1,,,,,,,RSSSF Brasil,,,match ended at 77' due to both clubes having fewer than 7 players on the pitch
+1986-0049,1986,2º Turno,,7,1986-12-03,,Atlético Roraima,Baré,2,2,,,,,,,RSSSF Brasil,,,
+1986-0050,1986,2º Turno,,3,,,Baré,River-RR,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1986-0051,1986,2º Turno,,3,,,Rio Negro-RR,Náutico-RR,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1986-0052,1986,2º Turno,,4,,,Rio Negro-RR,Atlético Roraima,3,2,,,,,,,RSSSF Brasil,,,
+1986-0053,1986,2º Turno,,5,,,São Raimundo-RR,River-RR,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1986-0054,1986,2º Turno,,6,,,River-RR,Rio Negro-RR,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
 1995-0001,1995,1º Turno,,,1995-05-28,,Baré,Progresso-RR,4,0,,,,,,,RSSSF Brasil,,,
 1995-0002,1995,1º Turno,,,1995-06-04,,Atlético Roraima,Progresso-RR,0,0,,,,,,,RSSSF Brasil,,,
 1995-0003,1995,1º Turno,,,1995-06-11,,Baré,Atlético Roraima,1,1,,,,,,,RSSSF Brasil,,,
@@ -437,7 +437,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0030,2005,2º Turno,Grupo A,1,2005-05-07,,River-RR,GAS,3,1,,,,,,,RSSSF Brasil,,,
 2005-0031,2005,2º Turno,Grupo A,2,2005-05-21,,Atlético Roraima,GAS,10,0,,,,,,,RSSSF Brasil,,,
 2005-0032,2005,2º Turno,Grupo A,2,2005-05-21,,River-RR,Rio Negro-RR,1,1,,,,,,,RSSSF Brasil,,,
-2005-0033,2005,2º Turno,Grupo A,3,2005-06-04,,Rio Negro-RR,GAS,5,1,,,,,,,RSSSF Brasil,,,
+2005-0033,2005,2º Turno,Grupo A,3,2005-06-04,,Rio Negro-RR,GAS,5,1,,,,,,,RSSSF Brasil,,,also reported 6-1
 2005-0034,2005,2º Turno,Grupo A,3,2005-06-04,,River-RR,Atlético Roraima,1,2,,,,,,,RSSSF Brasil,,,
 2005-0035,2005,2º Turno,Grupo B,1,2005-05-14,,São Raimundo-RR,Progresso-RR,3,3,,,,,,,RSSSF Brasil,,,
 2005-0036,2005,2º Turno,Grupo B,1,2005-05-14,,Náutico-RR,Baré,2,7,,,,,,,RSSSF Brasil,,,
@@ -648,7 +648,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0019,2013,2º Turno,,5,2013-05-25,19:00,São Raimundo-RR,Náutico-RR,5,0,,,,,,,RSSSF Brasil,ogol:2810340,,
 2013-0020,2013,2º Turno,,5,2013-05-25,20:50,Baré,Atlético Roraima,0,1,,,,,,,RSSSF Brasil,ogol:2810341,,
 2013-0021,2013,Final,,,2013-05-29,19:00,São Raimundo-RR,Náutico-RR,0,0,4,5,,,,,RSSSF Brasil,ogol:2820451,,Náutico campeão roraimense
-2014-0001,2014,1º Turno,,1,2014-03-15,18:30,Rio Negro-RR,GAS,2,0,,,,,,,RSSSF Brasil,ogol:3520963,,
+2014-0001,2014,1º Turno,,1,2014-03-15,18:30,Rio Negro-RR,GAS,2,0,,,,,,,RSSSF Brasil,ogol:3520963,,Rio Negro perdeu os pontos da partida por escalar jogador irregular
 2014-0002,2014,1º Turno,,1,2014-03-15,20:20,Atlético Roraima,Baré,0,4,,,,,,,RSSSF Brasil,ogol:3520964,,
 2014-0003,2014,1º Turno,,2,2014-03-19,20:30,Baré,Rio Negro-RR,6,0,,,,,,,RSSSF Brasil,ogol:3520966,,
 2014-0004,2014,1º Turno,,2,2014-03-19,22:20,Náutico-RR,São Raimundo-RR,1,1,,,,,,,RSSSF Brasil,ogol:3520965,,
@@ -733,7 +733,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0004,2018,1º Turno,Grupo A,2,2018-03-09,,Real-RR,Baré,3,3,,,,,,,RSSSF Brasil,ogol:6030208,,
 2018-0005,2018,1º Turno,Grupo A,3,2018-03-13,,Real-RR,GAS,0,1,,,,,,,RSSSF Brasil,ogol:6030209,,
 2018-0006,2018,1º Turno,Grupo A,3,2018-03-16,,Baré,Atlético Roraima,0,1,,,,,,,RSSSF Brasil,ogol:6030210,,
-2018-0007,2018,1º Turno,Grupo B,1,2018-03-01,,Progresso-RR,Náutico-RR,0,2,,,,,,,RSSSF Brasil,ogol:6030211,,
+2018-0007,2018,1º Turno,Grupo B,1,2018-03-01,,Progresso-RR,Náutico-RR,0,2,,,,,,,RSSSF Brasil,ogol:6030211,,Jogo encerrado no 1º tempo por falta de jogadores do Progresso
 2018-0008,2018,1º Turno,Grupo B,1,2018-03-02,,São Raimundo-RR,Rio Negro-RR,5,0,,,,,,,RSSSF Brasil,ogol:6030212,,
 2018-0009,2018,1º Turno,Grupo B,2,2018-03-06,,Rio Negro-RR,Náutico-RR,0,2,,,,,,,RSSSF Brasil,ogol:6030213,,
 2018-0010,2018,1º Turno,Grupo B,2,2018-03-09,,São Raimundo-RR,Progresso-RR,5,1,,,,,,,RSSSF Brasil,ogol:6030214,,
@@ -792,7 +792,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0007,2020,1º Turno,,4,2020-03-17,19:00,Atlético Roraima,GAS,0,3,,,,,,,RSSSF Brasil,ogol:7350269,,
 2020-0008,2020,1º Turno,,5,2020-12-05,18:30,Rio Negro-RR,Baré,0,0,,,,,,,RSSSF Brasil,ogol:7350271,,
 2020-0009,2020,1º Turno,,5,2020-12-19,19:00,Atlético Roraima,São Raimundo-RR,1,1,,,,,,,RSSSF Brasil,ogol:7350272,,
-2020-0010,2020,1º Turno,,4,2020-12-21,17:30,São Raimundo-RR,Baré,2,0,,,,,,,RSSSF Brasil,ogol:7350270,,
+2020-0010,2020,1º Turno,,4,2020-12-21,17:30,São Raimundo-RR,Baré,2,0,,,,,,,RSSSF Brasil,ogol:7350270,,Baré abandonou a partida do dia 17/03 aos 1min em protesto contra a FRF por não paralisar a competição por causa do coronavírus. Foi absolvido pelo TJD em outubro. O São Raimundo recorreu. Por fim foi definida uma nova data.
 2020-0011,2020,1º Turno - Final,,,2020-12-23,16:30,GAS,São Raimundo-RR,1,4,,,,,,,RSSSF Brasil,ogol:7815528,,
 2020-0012,2020,2º Turno,,1,2020-11-20,18:30,Baré,Rio Negro-RR,2,2,,,,,,,RSSSF Brasil,ogol:7350273,,
 2020-0013,2020,2º Turno,,1,2020-11-20,20:00,GAS,Atlético Roraima,2,1,,,,,,,RSSSF Brasil,ogol:7350275,,

@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 55; **artilheiros:** 46 temporadas com artilheiro (53 linhas, com empates).
 - **Classificação final:** 79 temporadas; **rodada a rodada:** 28 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1750 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (103 edições, 7186 jogos).
 - **Observação da competição:** 1ª divisão de Sergipe, de 1918 a 2026 (sem 1919, 1925, 1926, 1930, 1931 e 1938, não disputados). Título dividido em 1982 (Itabaiana e Sergipe). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -36,7 +36,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1910s | 9 | 100% | 0% | 0% | 0% | 0% | 0% | 36% | 0.0 |
 | 1940s | 305 | 100% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 562 | 100% | 0% | 56% | 0% | 0% | 0% | 1% | 0.0 |
-| 1960s | 356 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 356 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 1080 | 92% | 0% | 1% | 0% | 0% | 0% | 8% | 0.0 |
 | 1980s | 1103 | 100% | 0% | 19% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1376 | 99% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |

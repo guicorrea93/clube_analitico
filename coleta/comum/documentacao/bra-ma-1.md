@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 69; **artilheiros:** 93 temporadas com artilheiro (109 linhas, com empates).
 - **Classificação final:** 67 temporadas; **rodada a rodada:** 13 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1602 linhas.
-- **No banco (`db/futebol.db`):** não.
+- **No banco (`db/futebol.db`):** sim (105 edições, 4599 jogos).
 - **Observação da competição:** 1ª divisão do Maranhão, de 1918 a 2026 (sem 1929, 1936 e 1939, não disputados, e 1931, suspenso). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras

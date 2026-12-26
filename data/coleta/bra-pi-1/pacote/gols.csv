@@ -214,7 +214,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0001,Comercial-PI,Piau,,,normal,RSSSF
 2002-0001,Comercial-PI,Piau,,,normal,RSSSF
 2002-0002,Caiçara,Antônio Carlos,,,normal,RSSSF
-2002-0002,Flamengo-PI,Garrinchinha/PEN,,,normal,RSSSF
+2002-0002,Flamengo-PI,Garrinchinha,,,penalti,RSSSF
 2002-0002,Flamengo-PI,Edgar,,,normal,RSSSF
 2002-0002,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
 2002-0002,Flamengo-PI,Fábio Júnior,,,normal,RSSSF
@@ -224,7 +224,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0004,Piauí,Washington,,,normal,RSSSF
 2002-0004,Piauí,Ínha,,,normal,RSSSF
 2002-0004,Piauí,Zé Ribas,,,normal,RSSSF
-2002-0004,4 de Julho,Nando/PEN,,,normal,RSSSF
+2002-0004,4 de Julho,Nando,,,penalti,RSSSF
 2002-0005,River-PI,Alcimar,,,normal,RSSSF
 2002-0005,Oeiras AC,Osmarildo,,,normal,RSSSF
 2002-0005,Oeiras AC,Dero,,,normal,RSSSF
@@ -248,7 +248,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0011,Parnaíba,Everaldo,,,normal,RSSSF
 2002-0011,4 de Julho,Nando,,,normal,RSSSF
 2002-0013,Piauí,Zé Ribas,,,normal,RSSSF
-2002-0013,Piauí,Ínha/PEN,,,normal,RSSSF
+2002-0013,Piauí,Ínha,,,penalti,RSSSF
 2002-0013,Piauí,Luiz Henrique,,,normal,RSSSF
 2002-0013,Flamengo-PI,Vaguinho,,,normal,RSSSF
 2002-0014,Caiçara,Antônio Carlos,,,normal,RSSSF
@@ -335,9 +335,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0046,Piauí,Inha,,,normal,RSSSF
 2002-0046,Flamengo-PI,Niel,,,normal,RSSSF
 2002-0046,Flamengo-PI,Bambam,,,normal,RSSSF
-2002-0047,4 de Julho,Nando/PEN,,,normal,RSSSF
+2002-0047,4 de Julho,Nando,,,penalti,RSSSF
 2002-0047,River-PI,Lira,,,normal,RSSSF
-2002-0047,River-PI,Esquerdinha/PEN,,,normal,RSSSF
+2002-0047,River-PI,Esquerdinha,,,penalti,RSSSF
 2002-0049,Flamengo-PI,Jó,,,normal,RSSSF
 2002-0050,Picos,Osmarildo,,,normal,RSSSF
 2002-0050,Oeiras AC,Bone,,,normal,RSSSF
@@ -417,7 +417,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0018,Comercial-PI,Perivaldo,,,normal,RSSSF
 2003-0019,Parnaíba,Marreco,,,normal,RSSSF
 2003-0019,Parnaíba,Laênio,,,normal,RSSSF
-2003-0019,Flamengo-PI,Sílvio/PEN,,,normal,RSSSF
+2003-0019,Flamengo-PI,Sílvio,,,penalti,RSSSF
 2003-0019,Flamengo-PI,Inha,,,normal,RSSSF
 2003-0019,Flamengo-PI,Henrique,,,normal,RSSSF
 2003-0020,Caiçara,Júnior Baliza,,,normal,RSSSF
@@ -437,7 +437,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0025,Corisabbá,Helder,,,normal,RSSSF
 2003-0025,Caiçara,Cleurésio,,,normal,RSSSF
 2003-0027,River-PI,Flávio Baiano,33,,normal,RSSSF
-2003-0027,River-PI,Maradona/PEN,85,,normal,RSSSF
+2003-0027,River-PI,Maradona,85,,penalti,RSSSF
 2003-0027,Flamengo-PI,Inha,10,,normal,RSSSF
 2003-0027,Flamengo-PI,Sílvio,62,,normal,RSSSF
 2003-0028,Comercial-PI,Marcelo,,,normal,RSSSF
@@ -479,21 +479,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0050,River-PI,Maradona,,,normal,RSSSF
 2003-0050,River-PI,Flávio Baiano,,,normal,RSSSF
 2003-0050,Piauí,Neném,,,normal,RSSSF
-2003-0050,Piauí,Marcelo/PEN,,,normal,RSSSF
+2003-0050,Piauí,Marcelo,,,penalti,RSSSF
 2003-0050,Piauí,Oclésio,,,normal,RSSSF
 2003-0051,Flamengo-PI,Ivair,46,,contra,RSSSF
 2003-0052,Flamengo-PI,Eliomar,74,,normal,RSSSF
 2003-0052,Flamengo-PI,Mardônio,77,,normal,RSSSF
 2003-0052,River-PI,Maradona,76,,normal,RSSSF
 2003-0053,River-PI,Robson Carioca,,,normal,RSSSF
-2003-0053,River-PI,Maradona/PEN,,,normal,RSSSF
+2003-0053,River-PI,Maradona,,,penalti,RSSSF
 2003-0053,River-PI,Jessuí,,,normal,RSSSF
 2003-0053,Caiçara,Paulinho,,,normal,RSSSF
 2003-0054,Parnaíba,Gil Bala,,,normal,RSSSF
 2003-0055,Flamengo-PI,Biro-Biro,,,normal,RSSSF
 2003-0055,Flamengo-PI,Henrique,,,normal,RSSSF
 2003-0055,Flamengo-PI,Mauricio,,,contra,RSSSF
-2003-0055,Comercial-PI,Berimbau/PEN,,,normal,RSSSF
+2003-0055,Comercial-PI,Berimbau,,,penalti,RSSSF
 2003-0057,Piauí,Marcelo,,,normal,RSSSF
 2003-0057,Piauí,Antônio Carlos,,,normal,RSSSF
 2003-0057,Flamengo-PI,Sílvio,,,normal,RSSSF
@@ -526,7 +526,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0070,Flamengo-PI,Henrique,,,normal,RSSSF
 2003-0070,Flamengo-PI,Sílvio,,,normal,RSSSF
 2003-0070,Parnaíba,Totonho,,,normal,RSSSF
-2003-0070,Parnaíba,Marreco/PEN,,,normal,RSSSF
+2003-0070,Parnaíba,Marreco,,,penalti,RSSSF
 2003-0071,Parnaíba,Danilo,,,normal,RSSSF
 2003-0073,River-PI,Ditinho,,,normal,RSSSF
 2003-0073,River-PI,Bispo,,,normal,RSSSF
@@ -708,7 +708,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0053,Comercial-PI,Macedo,,,normal,RSSSF
 2004-0053,Oeiras AC,Nevada,,,normal,RSSSF
 2004-0054,River-PI,Evair,15,,normal,RSSSF
-2004-0055,4 de Julho,Esquerdinha [pen],,,normal,RSSSF
+2004-0055,4 de Julho,Esquerdinha,,,penalti,RSSSF
 2004-0056,Caiçara,Silvan,,,normal,RSSSF
 2004-0056,Caiçara,Silvan,,,normal,RSSSF
 2004-0057,Piauí,Zé Rodrigues,,,normal,RSSSF

@@ -3926,3 +3926,82 @@ points") e PI 1973 (o Flamengo 1-0 Tiradentes, "Flamengo lost the points"; a dat
 novo: iguais. Teste de carga: OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois); o Carioca rodado de novo depois da última mudança no `futebol_nacional.py`: igual.
 
 **Agente 1:** recarregar SE, DF, MS, RN, PB, CE e PI (depois da reconferência).
+
+## Parecer da revisão de 23/12 (13 estaduais): médios e baixos, lote 3 (RR, RO e PI) — 26/12/2026
+
+Ordem do Guilherme de 25/12, 2º item, lote 3: Roraimense, Rondoniense e Piauiense, com as decisões D-177 e D-189, e os
+três RC5 abertos desses estados (RC5-257, 258 e 267). Nenhuma mudança de campeão; os vices novos vêm de decisões D-.
+
+**Piauiense (`bra-pi-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRPI1-001, 003, 004, 009 | feitos antes (reconferência) | |
+| BRPI1-005 | feito | resultado fora de campo na nota entre parênteses (leitor comum: a nota sumia com o nome do visitante): 1961 Caiçara x Rio Negro e Ríver x Botafogo e 1963 Comercial x Flamengo ("points awarded to"), vitória sem gols, com o placar de campo na nota (o -2/+2 das tabelas de 1961 sai, os jogos agora fecham); 1983 Auto Esporte x Caiçara 1-0 e Caiçara x Flamengo 0-1, 1986 Piauí x Auto Esporte 0-1 e Parnahyba x Comercial 1-0 ("(awd 1-0)": o resultado do tribunal, com o de campo na nota); 1995 River x Paysandu "awd" 1-0 (era "abd"); 1973 já era W.O. desde o lote 2 |
+| BRPI1-006 | feito | 1990: Auto Esporte x River e Piauí x Caiçara de 07-08/04 (suspensos no intervalo, refeitos em 10/04) ficam "abd", sem gols |
+| BRPI1-007 | feito | 1964 "Desempate do rebaixamento" (e 1965, que a página chama igual); 1971 "Primeira fase - Desempate"; 1981 "1º Turno - Desempate"; 1991 a "Second Phase" de cada turno é mata-mata: "Semifinal" e "Final" (River x Flamengo e Flamengo x Picos, dois jogos); 1984: o "Second Phase Playoff" (vencedores dos dois grupos) é a "Semifinal" do turno, o "Playoff" (vencedor da 1ª fase x vencedor da 2ª: Auto Esporte x River em três jogos, Flamengo x Tiradentes) é a "Final" do turno, e a "Final Phase" do 2º turno é a "Fase final" do campeonato (o quadrangular com os bônus) |
+| BRPI1-008 | feito | 1965 River +1 na final, 1988 Flamengo +1 na fase final e 1995 Corisabbá +2, Caiçara +1 e Parnaíba +1 na decisão do campeonato (que agora sai como "Fase final" e "Final", fora do 4º turno; `AJUSTE_MANUAL`). Os outros já estavam |
+| BRPI1-010 | feito | 2000: a linha repetida "Paysandu 0-3 Cori-Sabbá" da 4ª rodada vira Parnaíba 0-3 Picos (22/05, Futebol Nacional e ogol) |
+| BRPI1-011 | em parte | 2008 4 de Julho 2-0 Piauí e 2009 Parnaíba 1-0 Flamengo (ogol e Bola; `placares_corrigidos.csv`). Fica 2003 River 3-3 Flamengo: a página dá os autores dos seis gols (um "?") |
+| BRPI1-012 | feito | 2026: "Primeira fase", "Semifinal" e "Final" |
+| BRPI1-013 | feito | o n/p de 13/11/1988 (Flamengo x Parnaíba, o ônibus do Parnaíba) entra como jogo próprio (leitor comum: "[Nov 13] A n/p B" com a data na frente); "Esquerdinha [pen]" (2004) e os "/PEN" de 2002-2003 (11 gols) são pênaltis (leitor comum de autores) |
+| BRPI1-014 | feito | as 79 temporadas da lista da RSSSF conferidas com a tabela de artilheiros da Wikipédia pt (a que a coleta já baixa, `wikipedia/pt_lista.txt`): 76 batem; ficam os que as duas dão (D-75), com a fonte das duas. Saem 1973 César e 1987 Gena e Sima (a Wikipédia só dá Batistinha, 9, e Catita); 1961 Écio fica com a nota de que a Wikipédia dá 14 gols (a RSSSF, 12). 2024 Felipe Pará 6 não é erro: a página de 2024 dá "Topscorer(s): Felipe Pará (River) 6 goals" e a Wikipédia também; a fonte agora diz as duas |
+| BRPI1-015 | D-177 A | vice 1969 River, com a nota das três fontes; 1950, 2009, 2015 e 2016 ficam |
+| BRPI1-016 | não é erro | o Campeões do Futebol também não tem as datas: a página de 1962 traz os 11 jogos sob "DATAS INDISPONÍVEIS"; o 25/11 do parecer é a data do jogo de cima, que a leitura da revisão herdou (`data/cache/revisao/BRPI1/www.campeoesdofutebol.com.br_piauiense_1962.html_993a615b.html`) |
+| BRPI1-017 | feito | "era amadora (o profissionalismo começa em 1963)" nas edições até 1962 e na observação da competição |
+| BRPI1-018 | não feito | é o RC5-014 (a ordem dos eliminados pela campanha toda, D-02), no código comum da classificação; fica para o lote 5 |
+| RC5-267 | feito | 2009 Comercial 2-2 Oeiras (ogol e Bola: 2-1 nos 90 minutos e 0-1 na prorrogação) |
+
+**Roraimense (`bra-rr-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRRR1-001, 004 | feitos antes (reconferência) | |
+| BRRR1-002 | feito | 2022 só Rian e Randerson Fininho, 5 (a contagem e o Futebol Nacional); sai Branco. Também 1995 Souza, 7: só a lista da RSSSF (o Futebol Nacional, o Bola e o Campeões do Futebol não dão artilheiro), fica sem artilheiro com a nota (D-75; a revisão não o listou) |
+| BRRR1-003 | não feito | fica 5-1: a página dá os autores dos seis gols do 5-1 (Alex, Joabe 2, Rob, Evandro; Tói). A nota "also reported 6-1" agora vai para a observação do jogo |
+| BRRR1-005 | em parte | sai o "Toinho;unknown dates" (1986; leitor comum: "[unknown dates]" é data desconhecida, não autor); Macalé, Tomáz e Ronei como o Futebol Nacional; Tói e Marinélson, a única grafia com uma letra acentuada. Fica "Le�s" (2006: Leás, Leís ou Leôs, sem fonte) |
+| BRRR1-006 | feito (lote 1) | `ano_fim` 1971 e 1979 desde af0111b3c |
+| BRRR1-007 | não feito | como o BRDF1-013: rótulo das tabelas pela posição na página, no leitor comum (lote 5) |
+| RC5-258 | feito | 2009 Atlético Roraima sem o -1 (23 pontos; a classificação geral da página dá 22 com 7 V e 2 E; o Bola dá 23) |
+
+Também em 1986: os cinco jogos sob "[unknown dates]" do 2º turno ficam sem data (herdavam a data do jogo de cima).
+
+**Rondoniense (`bra-ro-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRRO1-001, 002, 003 | feitos antes (reconferência) | |
+| BRRO1-004 | feito | 2003 Genus 0-3 CFA em 20/04 (Bola; a tabela da página dá 8 jogos ao CFA); sai o Genus 0-3 Ji-Paraná |
+| BRRO1-005 | feito | 2023 Léo Mineiro 4 (Futebol Nacional e Bola; saem os quatro com 3 da contagem); 2025 Ariel 10 com a nota de que o Futebol Nacional dá 11; 1986 sem artilheiro (só a lista da RSSSF; D-75) |
+| BRRO1-006 | D-189 A | vice 1996 Cruzeiro, agora com a nota das três listas que dão o Ariquemes |
+| BRRO1-007 | feito | 1967 sem vice, com a nota de que o Futebol Nacional e o Bola dão o Ypiranga, de outra liga |
+| BRRO1-008 | feito | artilheiros 1992 Ademir e 1994 Fabinho (Futebol Nacional e Bola) |
+| BRRO1-009 | feito (lote 1) | `ano_fim` 1976, 1984 e 1985 desde af0111b3c |
+| BRRO1-010 | não feito | como o BRRR1-007 (lote 5) |
+| RC5-257 | feito | 2008 União Cacoalense sem o +2 (9 pontos, como o Bola; a tabela da página dá 11 com 1 V e 6 E) e 1976 EC Rondônia sem o -1 (sem nota e sem 2ª fonte); 2018 Guajará fica com o -6 da tabela da 1ª fase, com a nota da página ("O Guajará perdeu 3 pontos neste partida"): não há 2ª fonte para os outros 3 |
+
+**Achados novos (para o Guilherme e a revisão)**
+
+- PI 2016, final do 2º turno, Altos 3-1 River: a nota da página (que agora aparece na observação) diz que o River ganhou no
+  TJD-PI os pontos da partida (Vitor Bafana irregular no Altos) e que a FFP homologou o título do River por ter ganho os dois
+  turnos. O jogo fica 3-1, sem W.O.: como W.O. (D-15), o vice de 2016 pode mudar. Pergunta ao Guilherme: A) W.O. do River
+  (vitória sem gols, com o placar de campo na nota), mantendo o vice Altos pela regra das fontes; B) fica como está, com a
+  nota.
+- O rótulo "punição de pontos (Wikipédia)" da observação de `classificacao_final.csv` vem da tabela da página, não da
+  Wikipédia, nos 27 estaduais e nas Séries C e D: troca no lote 5 (mexe no texto de todos os pacotes).
+
+**Leitor comum (vale nos 27):** a nota entre parênteses no fim do jogo que dá o resultado fora de campo era jogada fora
+com o nome do visitante. Agora "(awd 1-0)" é o resultado do tribunal e "(points awarded to X)" / "(awd to X)" a vitória
+sem gols de X (D-15), com o placar de campo na nota; as outras notas que mexem no resultado vão para a observação sem mudar
+o placar (a de prorrogação fica como era). Também: "A abd B [... awarded 1-0]" é "awd"; "A n/p B [points awarded to X]" é
+W.O. de X; "[Nov 13] A n/p B", com a data na frente, é jogo (virava nota do jogo de cima); "[unknown date(s)]" é data
+desconhecida (os jogos de baixo herdavam a data do jogo de cima); o pênalti escrito no nome do autor ("Nando/PEN",
+"Esquerdinha [pen]") é pênalti. Efeito fora do lote, conferido jogo a jogo: W.O. em AL 1927, AM 2007, GO 1953 e 2000, MT
+1994, PB 1980 e 1995, PR 1979, RJ 1999, SC 2000 e 2008, SE 2008, A2 1986 e PA 1988 (os três jogos do boicote do Paysandu na
+fase final, "points awarded to", que nem entravam), PA 2006; o n/p de AL 1988; jogos que ficam sem data por "[unknown
+date(s)]" em GO 1958 e 1964, MA 1975, MS 1983, PA 1970, 1981, 1982 e 1993, PB 1928, 1933, 1941 e 1958, SE 1947, 1953, 1960
+e 1961. Nenhum campeão ou vice muda.
+
+**Mudam:** PI, RR e RO (acima) e, pelo leitor comum, AL, AM, GO, MA, MS, MT, PA, PB, PR, RJ, SC, SE e a A2 (bra-sp-2). Os outros (AC, AP, BA, CE, DF, ES, MG, PE, RN, RS, SP, TO), as Séries C e D e a Copa do Brasil rodados de novo: iguais. Teste de carga: OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois).
+
+**Agente 1:** recarregar PI, RR, RO, AL, AM, GO, MA, MS, MT, PA, PB, PR, RJ, SC, SE e bra-sp-2 (depois da reconferência).

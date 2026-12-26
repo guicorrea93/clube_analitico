@@ -1323,7 +1323,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2006,Fase preliminar,5,Pedreira-PA,8,5,5,1,2,2,5,8,meio
 2006,Fase preliminar,5,Izabelense,9,1,5,0,1,4,4,10,meio
 2006,Fase preliminar,5,Tiradentes-PA,10,1,5,0,1,4,1,11,meio
-2006,Fase preliminar,6,Castanhal,1,14,6,4,2,0,15,7,meio
+2006,Fase preliminar,6,Castanhal,1,16,6,5,1,0,14,5,meio
 2006,Fase preliminar,6,Águia,2,13,6,4,1,1,10,7,meio
 2006,Fase preliminar,6,Ananindeua,3,12,6,4,0,2,11,8,meio
 2006,Fase preliminar,6,Sport Belém,4,9,6,3,0,3,5,5,meio
@@ -1331,9 +1331,9 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2006,Fase preliminar,6,Tuna Luso,6,8,6,2,2,2,10,6,meio
 2006,Fase preliminar,6,Pedreira-PA,7,8,6,2,2,2,6,8,meio
 2006,Fase preliminar,6,Vênus-PA,8,6,6,1,3,2,10,10,meio
-2006,Fase preliminar,6,Tiradentes-PA,9,2,6,0,2,4,3,13,meio
-2006,Fase preliminar,6,Izabelense,10,1,6,0,1,5,6,13,meio
-2006,Fase preliminar,7,Castanhal,1,17,7,5,2,0,18,7,meio
+2006,Fase preliminar,6,Izabelense,9,1,6,0,1,5,6,13,meio
+2006,Fase preliminar,6,Tiradentes-PA,10,1,6,0,1,5,1,12,meio
+2006,Fase preliminar,7,Castanhal,1,19,7,6,1,0,17,5,meio
 2006,Fase preliminar,7,Ananindeua,2,15,7,5,0,2,13,8,meio
 2006,Fase preliminar,7,Águia,3,13,7,4,1,2,10,9,meio
 2006,Fase preliminar,7,Bragantino-PA,4,12,7,3,3,1,6,4,meio
@@ -1341,19 +1341,19 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2006,Fase preliminar,7,Sport Belém,6,9,7,3,0,4,6,7,meio
 2006,Fase preliminar,7,Vênus-PA,7,9,7,2,3,2,14,12,meio
 2006,Fase preliminar,7,Tuna Luso,8,8,7,2,2,3,10,9,meio
-2006,Fase preliminar,7,Tiradentes-PA,9,2,7,0,2,5,5,17,meio
-2006,Fase preliminar,7,Izabelense,10,1,7,0,1,6,7,15,meio
-2006,Fase preliminar,8,Ananindeua,1,18,8,6,0,2,15,9,meio
-2006,Fase preliminar,8,Castanhal,2,18,8,5,3,0,20,9,meio
+2006,Fase preliminar,7,Izabelense,9,1,7,0,1,6,7,15,meio
+2006,Fase preliminar,7,Tiradentes-PA,10,1,7,0,1,6,3,16,meio
+2006,Fase preliminar,8,Castanhal,1,20,8,6,2,0,19,7,meio
+2006,Fase preliminar,8,Ananindeua,2,18,8,6,0,2,15,9,meio
 2006,Fase preliminar,8,Águia,3,16,8,5,1,2,12,9,meio
 2006,Fase preliminar,8,Bragantino-PA,4,12,8,3,3,2,6,6,meio
 2006,Fase preliminar,8,Pedreira-PA,5,12,8,3,3,2,8,9,meio
 2006,Fase preliminar,8,Sport Belém,6,10,8,3,1,4,8,9,meio
 2006,Fase preliminar,8,Vênus-PA,7,10,8,2,4,2,17,15,meio
 2006,Fase preliminar,8,Tuna Luso,8,9,8,2,3,3,13,12,meio
-2006,Fase preliminar,8,Tiradentes-PA,9,3,8,0,3,5,5,17,meio
+2006,Fase preliminar,8,Tiradentes-PA,9,2,8,0,2,6,3,16,meio
 2006,Fase preliminar,8,Izabelense,10,1,8,0,1,7,8,17,meio
-2006,Fase preliminar,9,Castanhal,1,21,9,6,3,0,22,10,meio
+2006,Fase preliminar,9,Castanhal,1,23,9,7,2,0,21,8,meio
 2006,Fase preliminar,9,Ananindeua,2,18,9,6,0,3,16,11,meio
 2006,Fase preliminar,9,Águia,3,17,9,5,2,2,13,10,meio
 2006,Fase preliminar,9,Vênus-PA,4,13,9,3,4,2,21,17,meio
@@ -1361,7 +1361,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2006,Fase preliminar,9,Tuna Luso,6,12,9,3,3,3,15,13,meio
 2006,Fase preliminar,9,Bragantino-PA,7,12,9,3,3,3,7,8,meio
 2006,Fase preliminar,9,Sport Belém,8,10,9,3,1,5,10,13,meio
-2006,Fase preliminar,9,Tiradentes-PA,9,4,9,0,4,5,7,19,meio
+2006,Fase preliminar,9,Tiradentes-PA,9,3,9,0,3,6,5,18,meio
 2006,Fase preliminar,9,Izabelense,10,2,9,0,2,7,10,19,meio
 2007,Fase preliminar,1,Águia,1,3,1,1,0,0,2,0,meio
 2007,Fase preliminar,1,São Raimundo-PA,2,3,1,1,0,0,1,0,meio

@@ -397,6 +397,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Macapá tabela [9, 2, 3, 4, 10, 18] jogos [9, 2, 2, 5, 10, 19] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Santos-AP tabela [9, 2, 2, 5, 15, 26] jogos [9, 2, 2, 5, 14, 26] — há jogo do clube sem conferência no ogol
 - jogo anulado fica de fora (1): Macapá 1-1 Santos — Macapá 1-1 Santos de 12/05/2008, cancelado (Futebol Nacional, como o Ypiranga 0-0 Santos que a página dá como anulado): a 1ª fase é em turno único e a página traz outro Macapá x Santos (5-2, 20/06); a tabela da página conta 9 jogos de cada clube
+- jogo anulado ou cancelado fica de fora: Ypiranga 0-0 Santos (2008-05-08) [annulled]
 
 ### 2009
 

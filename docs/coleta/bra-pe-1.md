@@ -1435,6 +1435,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — 3º Turno / -: Central tabela [6, 3, 2, 1, 7, 5] jogos [7, 3, 3, 1, 9, 7] — a tabela conta 6 jogos e as fontes trazem 7
 - tabela publicada x jogos — Fase final / -: Santa Cruz tabela [29, 14, 9, 6, 45, 23] jogos [29, 14, 9, 6, 46, 24] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Central tabela [27, 14, 8, 5, 38, 22] jogos [27, 14, 8, 5, 39, 23] — há jogo do clube sem conferência no ogol
+- jogo anulado ou cancelado fica de fora: América 2-0 Íbis (1986-01-26) [cancelled]
+- jogo anulado ou cancelado fica de fora: Santo Amaro 2-3 América (1986-01-29) [cancelled]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético Caruaru
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Central
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Náutico

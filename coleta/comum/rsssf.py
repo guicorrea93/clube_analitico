@@ -324,6 +324,41 @@ def pen_aet(l: str) -> str:
     return m["ini"] + lead + resto.rstrip() + "  [" + "; ".join(saida) + "]"
 
 
+# resultado fora de campo numa nota entre parênteses no fim do jogo ("Caiçara  5-1  Rio Negro  (points awarded to Rio Negro
+# in Sep 13; ...)", "Auto Esporte  3-3  Caiçara  (awd 1-0)", Piauiense 1961-1986; revisão de 23/12, BRPI1-005): o
+# limpar_nome tirava a nota do nome do visitante e o placar de campo valia. "(awd 1-0)" vira o resultado do tribunal
+# (mandante-visitante) e "(points awarded to X)" / "(awd to X)", a vitória sem gols de X (D-15), com o placar de campo na
+# nota; as outras notas que mexem no resultado ("(annulled)", "(Ceará won due to better campaign)", "(awd 1-0, decision
+# revoked)") vão para a nota, sem mudar o placar
+_JOGO_PARENTESES = re.compile(r"^(?P<ini>[ \t]*(?:\[[^\]\n]*\][ \t]*)?)(?P<m>[^\[\s(][^\[\n(]*?)[ \t]+(?P<gm>\d{1,2})[ \t]*-[ \t]*"
+                              r"(?P<gv>\d{1,2})[ \t]+(?P<v>[^\[\s(][^\[\n(]*?)[ \t]+\((?P<n>[^()\n]*)\)[ \t]*$")
+_TRIBUNAL_PARENTESES = re.compile(r"(?i)^(?:awd\s+(?P<a>\d+)\s*-\s*(?P<b>\d+)|awd\s+to\s+(?P<x>[^;,]+?)|"
+                                  r"points?\s+(?:were\s+)?awarded\s+to\s+(?P<y>[^;,]+?)(?:\s+in\s+[A-Z][a-z]{2}\s+\d{1,2})?)"
+                                  r"\s*(?:[;,]\s*(?P<resto>.*))?$")
+
+
+def tribunal_parenteses(l: str) -> str:
+    m = _JOGO_PARENTESES.match(l)
+    if not m or not (MEXE_NO_RESULTADO.search(m["n"]) or _TRIBUNAL_PARENTESES.match(m["n"].strip())):
+        return l
+    mandante, visitante, nota = m["m"].strip(), m["v"].strip(), re.sub(r"\s+", " ", m["n"]).strip()
+    if not (nome_valido(limpar_nome(mandante)) and nome_valido(limpar_nome(visitante))):
+        return l   # linha de tabela ("2-Goiás  3  1  0  2  5- 5  4  (+2 bonus points)") ou dois jogos lado a lado
+    campo = f"{m['gm']}-{m['gv']}"
+    mt = _TRIBUNAL_PARENTESES.match(nota)
+    if mt and not re.search(r"(?i)revoked|\?", nota):
+        resto = f"; {mt['resto'].strip()}" if mt["resto"] else ""
+        if mt["a"] is not None:
+            return f"{m['ini']}{mandante}  awd  {visitante}  [awarded {mt['a']}-{mt['b']}, originally {campo}{resto}]"
+        venc = _lado((mt["x"] or mt["y"]).strip(), limpar_nome(mandante), limpar_nome(visitante))
+        if venc:
+            return (f"{m['ini']}{mandante}  awd  {visitante}  [W.O.: victory awarded to {venc}; pontos dados fora de campo; "
+                    f"placar de campo {campo}; {nota}]")
+    if re.search(r"(?i)\baet\b|a\.e\.t|extra time|normal time|prorroga", nota):
+        return l   # a prorrogação (cada leitor soma a dele; "(normal time 1-1; aet 1-0)" no 2-1 do Goiano 1993 já está no placar)
+    return f"{m['ini']}{mandante}  {campo}  {visitante}  [{nota}]"
+
+
 def resultado_sem_placar(t: str) -> str:
     saida = []
     t = re.sub(r"(?im)^([ \t]*)Tie-?Break(?:ing)? Match[ \t]*:[ \t]*(\S[^\n]*\d[ \t]*-[ \t]*\d[^\n]*)$", r"\1Tie-Breaking Match\n\1\2", t)
@@ -332,6 +367,7 @@ def resultado_sem_placar(t: str) -> str:
         # "Flamengo  1-1  Parnaíba [Pro 2-0]" (Piauiense, Acreano, Amazonense): os gols da prorrogação, como o "[aet 2-0]"
         # (BRPI1-003: 3-1, como o Bola n@ Área e o ogol)
         l = re.sub(r"\[Pro\.?[ \t]+(\d+)[ \t]*-[ \t]*(\d+)\]", r"[aet \1-\2]", l)
+        l = tribunal_parenteses(l)
         # os pênaltis na linha de baixo do jogo ("FC Cascavel  1-1  Londrina" / "P.K.: 5-6  [autores]", Paranaense 2021): vão
         # para a nota do jogo
         mp = re.match(r"^[ \t]*P\.?\s?K\.?[ \t]*:?[ \t]*(\d+)[ \t]*-[ \t]*(\d+)[ \t]*(.*)$", l, re.I) or \
@@ -661,7 +697,8 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             tab = None   # acabou a tabela
         if s.lower().startswith("about this document"):
             break
-        if re.match(r"^\s*\[(unknown|\?+|date unknown|data desconhecida)\]\s*$", s, re.I):   # data desconhecida
+        # data desconhecida (também "[unknown dates]", que virava autor do jogo de cima: "Toinho;unknown dates", RR 1986, BRRR1-005)
+        if re.match(r"^\s*\[(unknown(?: dates?)?|\?+|dates? unknown|data desconhecida|datas desconhecidas)\]\s*$", s, re.I):
             data, data2, ultimo, ficha, intervalo = None, None, None, False, None
             continue
         if ler_data(bruta):   # linha só com a data
@@ -675,8 +712,9 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             ultimo = None
             continue
         # data na mesma linha do jogo: "[16 Oct] Moto Club  2-2  Santa Cruz" (1994), "[Nov 04, 12]  A  1-1  1-1  B" (1989)
-        # (também o W.O. e o resultado sem placar: "[Mar 27] Gama  awd  Planaltina", Brasiliense 1988; o jogo sumia)
-        md = re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*(?:\d\s*-\s*\d|\s(?:awd|emp|dns|wo|wo-\d|\d-wo)\s).*)$", bruta, re.I) \
+        # (também o W.O. e o resultado sem placar: "[Mar 27] Gama  awd  Planaltina", Brasiliense 1988; o jogo sumia; e o não
+        # disputado, "[Nov 13] Flamengo n/p Parnaíba  [The bus ...]", Piauiense 1988, que virava nota do jogo de cima: BRPI1-013)
+        md = re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*(?:\d\s*-\s*\d|\s(?:awd|emp|dns|wo|wo-\d|\d-wo|n/p|abd)\s).*)$", bruta, re.I) \
             if RESULTADO_SEM_PLACAR else re.match(r"^\s*(?P<d>\[[^\]]{3,22}\])\s+(?P<resto>\S.*\d\s*-\s*\d.*)$", bruta)
         if md and ler_data(md["d"]):
             bruta, ficha = " " + md["resto"], False
@@ -748,6 +786,14 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             ultimo = Jogo(fase, grupo, rodada, data, limpar_nome(me["m"]), vis_e, None, None,
                           nota_e, especial=me["tipo"].lower(), linha=n)
             aplicar_tribunal(ultimo)
+            if ultimo.especial == "abd" and ultimo.gm is not None and re.search(r"(?i)awarded\s+\d+-\d+", ultimo.nota):
+                ultimo.especial = "awd"   # "River  abd  Paysandu  [abandoned at 3-3, awarded 1-0]": vale o do tribunal (BRPI1-005)
+            if ultimo.especial == "n/p" and (mp := PONTOS_DADOS.search(ultimo.nota)) and \
+                    (venc := _lado(mp["x"].strip(), ultimo.mandante, ultimo.visitante)):
+                # "[Nov 3] Paysandu n/p Remo  [points awarded to Remo]" (Paraense 1988, o boicote da fase final): os pontos
+                # foram dados, é W.O. (D-15)
+                ultimo.especial = "awd"
+                ultimo.nota = f"W.O.: victory awarded to {venc}; {ultimo.nota}"
             if ultimo.gm is None and re.fullmatch(r"\d-wo|wo-\d", ultimo.especial):   # "0-WO": W.O. a favor do visitante
                 # vitória sem gols, com o vencedor na nota (D-15 e D-59; antes, o placar de 3-0 da tabela publicada). O
                 # algarismo é o placar do lado dele: "0-WO" e "WO-0" dão a vitória ao lado do WO, mas "1-WO" e "WO-1" ao do

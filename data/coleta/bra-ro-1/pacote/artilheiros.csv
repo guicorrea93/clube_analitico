@@ -1,10 +1,9 @@
 temporada,jogador,clube,gols,fonte
 1975,Fiapo,Flamengo-RO,15,RSSSF (rotops.htm)
 1976,Faztudo,Moto Clube-RO,16,RSSSF (rotops.htm)
-1986,Santos,São Domingos-RO,9,RSSSF (rotops.htm)
 1991,Itamar,Ji-Paraná,8,RSSSF (rotops.htm)
-1992,Ademir[zinho?],Ji-Paraná,16,RSSSF (rotops.htm)
-1994,Fábio [Fabinho?],SE Ariquemes,12,RSSSF (rotops.htm)
+1992,Ademir,Ji-Paraná,16,"RSSSF (rotops.htm: ""Ademir[zinho?]""), Futebol Nacional e Bola n@ Área (""Ademir"")"
+1994,Fabinho,SE Ariquemes,12,"Futebol Nacional e Bola n@ Área; a RSSSF (rotops.htm) dá ""Fábio [Fabinho?]"""
 1997,Rogerinho,Vila Nova (Ji-Paraná),7,RSSSF (rotops.htm)
 1999,Sidney,Genus,7,RSSSF (rotops.htm)
 2000,Juliano César,Genus,15,RSSSF (rotops.htm)
@@ -37,11 +36,8 @@ temporada,jogador,clube,gols,fonte
 2020,Ariel,Gazin Porto Velho EC,5,RSSSF (rotops.htm)
 2021,Wilker,Ji-Paraná,4,contagem dos gols com autor
 2021,Douglas,União Cacoalense,4,contagem dos gols com autor
-2023,Léo Mineiro,Real Ariquemes,3,contagem dos gols com autor
-2023,Rennã,Gazin Porto Velho EC,3,contagem dos gols com autor
-2023,William Amendoim,Gazin Porto Velho EC,3,contagem dos gols com autor
-2023,Luan Viana,Ji-Paraná,3,contagem dos gols com autor
+2023,Léo Mineiro,Real Ariquemes,4,"Futebol Nacional e Bola n@ Área; a contagem dos gols com autor dá 3 (e também Rennã, William Amendoim e Luan Viana, com 3)"
 2024,Luan Viana,Gazin Porto Velho EC,7,contagem dos gols com autor
 2024,Marcos Goiano,Gazin Porto Velho EC,7,contagem dos gols com autor
-2025,Ariel,Genus,10,contagem dos gols com autor
+2025,Ariel,Genus,10,contagem dos gols com autor; o Futebol Nacional (resumo) dá Ariel com 11 gols
 2026,Mano,Guaporé,9,contagem dos gols com autor

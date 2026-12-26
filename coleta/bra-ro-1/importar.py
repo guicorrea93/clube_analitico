@@ -1365,8 +1365,22 @@ SEM_VICE: dict[str, str] = {
     "1955": "só a tabela da página da RSSSF dá um 2º (Moto Clube e Ypiranga empatados em pontos, com jogos a menos); a "
             "Wikipédia não dá o vice e o Futebol Nacional não tem a edição: vice indefinido (regra das duas das três fontes)",
 }
+# ajuste de pontos que a tabela da página dá sem nota e que outra fonte desmente (erro de conta da página: Pts que não fecham
+# com V e E): temporada -> {clube: motivo}; o ajuste sai (RC5-257, revisão de 23/12)
+SEM_AJUSTE: dict[str, dict[str, str]] = {
+    "2008": {"União Cacoalense": "a tabela da página dá 11 pontos com 1 V e 6 E (são 9); o Bola n@ Área dá 9 pontos (14 J, "
+                                 "1-6-7), sem bônus"},
+    "1976": {"EC Rondônia": "a classificação final da página dá 1 ponto com 0 V e 2 E, sem nota e sem 2ª fonte"},
+}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
+    "1996": ["vice: Cruzeiro (D-189 A), pela classificação final da página da RSSSF (2º, 11 pontos; o Ji-Paraná venceu os dois "
+             "turnos e não houve final) e pela Wikipédia; o Futebol Nacional (\"Ariquemes AC\"), o Bola n@ Área (\"Ariquemes\") "
+             "e o Campeões do Futebol (\"SE Ariquemes\") dão o Ariquemes, 4º na página"],
+    "1967": ["sem vice: o Futebol Nacional (resumo) e o Bola n@ Área dão o Ypiranga, mas o Futebol Nacional dá o América, de "
+             "Guajará-Mirim, de campeão, de outra liga: as duas fontes não falam do mesmo campeonato (BRRO1-007)"],
+    "2018": ["Guajará com 6 pontos a menos na 1ª fase pela tabela da página; a página diz \"O Guajará perdeu 3 pontos neste "
+             "partida\" no Genus 1-3 Guajará de 12/02 (sem 2ª fonte para os outros 3; RC5-257)"],
     "1986": ["a página da RSSSF diz que não houve estadual em 1986 e traz o campeonato de Porto Velho, que ela "
              "e a Wikipédia contam como o de 1986; o Futebol Nacional tem a edição, sem campeão"],
     "1987": ["campeão só o Ferroviário (decisão do Guilherme, 22/12/2026): a lista da RSSSF dá também o São Paulo, de "
@@ -1611,6 +1625,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for k in [k for k in ajustes_fase if nome(k[1]) in SEM_AJUSTE.get(str(ano), {})]:   # erro de conta da página (RC5-257)
+        log.append(f"{ano}: {k[0]}: {nome(k[1])} sem o ajuste de {ajustes_fase.pop(k):+d} ({SEM_AJUSTE[str(ano)][nome(k[1])]})")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

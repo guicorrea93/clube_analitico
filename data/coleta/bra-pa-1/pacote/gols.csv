@@ -30,10 +30,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1979-0065,Paysandu,Lupercínio,49,,normal,RSSSF
 1980-0071,Paysandu,Marcos,14,,normal,RSSSF
 1980-0071,Paysandu,Lupercínio,63,,normal,RSSSF
-1983-0065,Remo,unknown date,,,normal,RSSSF
-1988-0084,Remo,Nov,3,,normal,RSSSF
-1988-0086,Remo,Nov,17,,normal,RSSSF
-1993-0061,Remo,unknown date,,,normal,RSSSF
 1999-0001,Remo,Mael,14,,normal,RSSSF
 1999-0001,Remo,Mael,79,,normal,RSSSF
 1999-0001,Remo,Mael,88,,normal,RSSSF
@@ -524,12 +520,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0022,Sport Belém,Marituba,47,,normal,RSSSF
 2004-0022,Sport Belém,,,,penalti,RSSSF
 2004-0022,Sport Belém,Waldir,57,,normal,RSSSF
-2004-0023,Bragantino-PA,M rcio Roberto/PEN,,,normal,RSSSF
+2004-0023,Bragantino-PA,M rcio Roberto,,,penalti,RSSSF
 2004-0023,Carajás,Soares,22,,penalti,RSSSF
 2004-0025,Castanhal,Toni,7,,normal,RSSSF
 2004-0026,Castanhal,Toni,88,,penalti,RSSSF
 2004-0026,Bragantino-PA,M rcio Roberto,9,,normal,RSSSF
-2004-0027,Sport Belém,Waldir/PEN,,,normal,RSSSF
+2004-0027,Sport Belém,Waldir,,,penalti,RSSSF
 2004-0027,São Raimundo-PA,Torror,,,normal,RSSSF
 2004-0027,São Raimundo-PA,Torror,,,normal,RSSSF
 2004-0027,São Raimundo-PA,Erick,,,normal,RSSSF
@@ -541,7 +537,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0029,Pedreira-PA,Marcelo Moraes,,,normal,RSSSF
 2004-0029,Pedreira-PA,Biro,,,normal,RSSSF
 2004-0029,Tiradentes-PA,Tinho,,,normal,RSSSF
-2004-0030,Vila Rica,Sinval/PEN,,,normal,RSSSF
+2004-0030,Vila Rica,Sinval,,,penalti,RSSSF
 2004-0030,Vila Rica,Rico,,,normal,RSSSF
 2004-0030,Vênus-PA,Ednilson Meio-Quilo,,,normal,RSSSF
 2004-0034,São Raimundo-PA,,,,normal,RSSSF

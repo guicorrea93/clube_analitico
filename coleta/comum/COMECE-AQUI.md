@@ -9,8 +9,9 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 2: SE, DF e MS, e os novos da reconferência,
-RC5-283 a 292; seção 6, "Médios e baixos, lote 2"). Antes: 26/12/2026 (lote 1: RN, PB e MA). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
+Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 3: RR, RO e PI, com a D-177 e a D-189; seção
+6, "Médios e baixos, lote 3"). Antes: 26/12/2026 (lote 2: SE, DF e MS, e os novos da reconferência, RC5-283 a 292).
+Antes: 26/12/2026 (lote 1: RN, PB e MA). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
 pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; os 17 altos; seção 6, "Rebaixados pelo texto da página",
 "Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação", "Vice e linhas que o
 leitor engolia" e "Outros"). Antes: 23/12/2026 (Potiguar, `bra-rn-1`; RC5-100; D-67; CL4-022 e amistosos do Catarinense; RC5-009; Paraibano, `bra-pb-1`; Maranhense, `bra-ma-1`; Sergipano, `bra-se-1`; Sul-Mato-Grossense, `bra-ms-1`; Brasiliense, `bra-df-1`; Roraimense, `bra-rr-1`; Rondoniense, `bra-ro-1`; Acreano, `bra-ac-1`; Piauiense, `bra-pi-1`; Tocantinense, `bra-to-1`; Amapaense, `bra-ap-1`; Capixaba, `bra-es-1`; páginas do Internet Archive conferidas com o site; revisão de 23/12, itens 1 e 4 (linhas não lidas, pênaltis e
@@ -1264,6 +1265,41 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Decisões aplicadas:** D-186 A (SE vices 1962-1967 e 1983 pelo campeoesdofutebol.com.br como 2ª fonte); D-188 A (MS
   1986 Comercial, com a nota das duas listas). D-187 (DF: Dom Pedro = Real Brasília) fica para o lote 5, com a D-192: as
   duas mexem no cadastro comum e nas Séries C e D e na Copa do Brasil, que estão no site.
+
+**Médios e baixos, lote 3: RR, RO e PI (26/12)**
+- **Resultado fora de campo na nota entre parênteses (leitor comum, `rsssf.tribunal_parenteses`):** o `limpar_nome` tirava
+  a nota "(...)" do nome do visitante e o placar de campo valia. "(awd 1-0)" vira o resultado do tribunal (awd, mandante-
+  visitante, o de campo na nota); "(points awarded to X)" e "(awd to X)", vitória sem gols de X (D-15). As outras notas que
+  mexem no resultado vão para a nota sem mudar o placar; a de prorrogação fica como era (cada leitor soma a dele: o "(normal
+  time 1-1; aet 1-0)" do Goiano 1993 já está no 2-1). Mudam PI 1961-1986, AL 1927, AM 2007, GO 1953 e 2000, MT 1994, PB
+  1980, PR 1979, SC 2000 e 2008.
+- **"A abd B [... awarded 1-0]" é "awd"** (vale o do tribunal): PI 1995, PB 1995, RJ 1999, SE 2008, SP A2 1986. E "A n/p B
+  [points awarded to X]" é W.O. de X (PA 1988, o boicote do Paysandu na fase final).
+- **"[Nov 13] A n/p B" e "[...] A abd B"** com a data na frente viram jogo (o n/p virava nota do jogo de cima: PI 1988; AL
+  1988).
+- **"[unknown date]" e "[unknown dates]"** são data desconhecida: os jogos de baixo ficam sem data (antes herdavam a do jogo
+  de cima, e o "[unknown dates]" virava autor: "Toinho;unknown dates", RR 1986). Mudam RR 1986, GO 1958 e 1964, MA 1975, MS
+  1983, PB 1928-1958, SE 1947-1961.
+- **Pênalti escrito no nome do autor ("Nando/PEN", "Esquerdinha [pen]"):** tipo pênalti (`gols._lado`; PI 2002-2004).
+- **Artilheiros do PI conferidos com a Wikipédia (D-75):** `pacote.artilheiros_wiki` lê a tabela "Artilheiros" de
+  `wikipedia/pt_lista.txt`; da lista da RSSSF só fica quem as duas dão (76 de 79 temporadas), com nota quando os gols
+  diferem. RR e RO: `ARTILHEIRO_FORA` (só uma fonte: RR 1995, RO 1986) e `ARTILHEIRO_MANUAL` (duas fontes: RR 2022, RO
+  1992, 1994 e 2023), no `pacote.py`.
+- **Ajuste de pontos que é erro de conta da página (`SEM_AJUSTE` no `importar.py` de RR e RO):** o ajuste que
+  `punicoes.das_tabelas` tira de uma linha com Pts que não fecham com V e E sai quando outra fonte o desmente ou não há nota
+  nem 2ª fonte (RR 2009, RO 2008 e 1976).
+- **Bônus sem tabela que a regra comum pegue (`AJUSTE_MANUAL` no PI):** 1965, 1988 e 1995 (a tabela da decisão de 1995 tem
+  as três linhas com bônus, e `das_tabelas` toma isso por outra regra de pontos).
+- **Fases:** PI 1964 e 1965 "Desempate do rebaixamento", 1971 "Primeira fase - Desempate", 1981 "1º Turno - Desempate"
+  ("Play-off match"), 1984 e 1991 semifinal e final de cada turno, 1995 a decisão do campeonato fora do 4º turno, 2026
+  "Semifinal" e "Final" (`FASE_ANO` e correções de página em `rsssf_pi1.py`).
+- **Era amadora do PI:** até 1962 (o profissionalismo começa em 1963, pela Wikipédia), como no Acreano.
+- **Decisões aplicadas:** D-177 A (PI vice 1969 River); D-189 A (RO vice 1996 Cruzeiro, com a nota das três listas).
+- **Não é erro:** BRPI1-016 (as datas de 1962: o Campeões do Futebol diz "DATAS INDISPONÍVEIS").
+- **Para o lote 5 (código comum):** a ordem dos eliminados pela campanha (RC5-014, BRPI1-018); o rótulo das tabelas pela
+  posição na página (BRRR1-007, BRRO1-010, com BRDF1-013 e BRMS1-007); o rótulo "punição de pontos (Wikipédia)" da
+  observação de `classificacao_final.csv`, que vem da tabela da página, em todos os pacotes.
+- **Pergunta ao Guilherme:** PI 2016, final do 2º turno (o River ganhou os pontos no TJD-PI): W.O. ou fica como está.
 
 ## 7. Decisões do Guilherme já tomadas
 

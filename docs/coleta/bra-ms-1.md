@@ -24,7 +24,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 8 | 68 (0) | 191 | 0 | 3 / 2 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 5 | 32 (0) | 91 | 0 | 5 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
 | 1982 | RSSSF | 7 | 56 (0) | 163 | 0 | 4 / 0 | Comercial-MS | RSSSF (classificação geral publicada) |
-| 1983 | RSSSF | 7 | 81 (0) | 182 | 5 | 4 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
+| 1983 | RSSSF | 7 | 81 (0) | 182 | 4 | 4 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
 | 1984 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 2 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |

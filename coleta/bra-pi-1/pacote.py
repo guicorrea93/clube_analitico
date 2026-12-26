@@ -7,6 +7,7 @@ import csv
 import json
 import re
 import sqlite3
+import unicodedata
 from collections import Counter, defaultdict
 
 import clubes_pi1
@@ -89,8 +90,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         "regiao": "PI", "confederacao": "CONMEBOL",
         "observacao": "1ª divisão do Piauí. De 1916 a 1940, os campeonatos das ligas de Parnaíba e de Teresina, uma "
                       "edição por liga (\"1918 LSP\", \"1918 DPET\"), só com o campeão; a Federação começa em "
-                      "1941. Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com "
-                      "campeão e vice.",
+                      "1941. 1916-1962: era amadora (o profissionalismo começa em 1963, pela Wikipédia). Edições sem "
+                      "página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.",
         "rotulo_painel": "Piauiense", "menu_painel": "Piauiense", "do_painel": "do Piauiense", "o_painel": "o Piauiense"},
         ensure_ascii=False, indent=1), encoding="utf-8")
     # ------------------------------------------------------------------ partidas, gols, fases, edições
@@ -99,6 +100,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     nomes_fonte: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
     usados: set[str] = set()
     artilheiros_rsssf = artilheiros()
+    artilheiros_wk = artilheiros_wiki()
     # rebaixados pela marca "Relegated", pela regra e pelos nomes escritos no texto da página, e o rebaixamento
     # cancelado (revisão de 23/12, item 2; coleta/comum/rebaixamento.py)
     import rebaixamento
@@ -174,9 +176,18 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
+        wiki = artilheiros_wk.get(str(ano), {})
         if lista:
+            # só o artilheiro que a Wikipédia também dá (D-75: duas fontes que se conferem; BRPI1-014); gols diferentes, com nota
             for jog, clube_txt, n in lista:
-                linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (pitops.htm)"])
+                k = _chave_jogador(jog)
+                if k not in wiki:
+                    log.append(f"{ano}: artilheiro só da RSSSF, fora (D-75): {jog} ({clube_txt}) {n}"
+                               + (f"; a Wikipédia dá {', '.join(wiki)}" if wiki else "; a Wikipédia não dá o ano"))
+                    continue
+                fonte = "RSSSF (pitops.htm) e Wikipédia pt (lista de artilheiros)" + (
+                    f"; a Wikipédia dá {wiki[k]} gols" if wiki[k] != n else "")
+                linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, fonte])
         elif ib["artilheiros"]:
             for jog, clube_txt, n in ib["artilheiros"]:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "Wikipédia (infobox da edição)"])
@@ -191,7 +202,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                 topo = max(cont.values())
                 for (jog, c), n in cont.items():
                     if n == topo:
-                        linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor"])
+                        linhas_art.append([str(ano), jog, nome(c), n, "contagem dos gols com autor" + (
+                            " e Wikipédia pt (lista de artilheiros)" if wiki.get(_chave_jogador(jog)) == n else "")])
         # artilheiro diferente no Futebol Nacional: fica a RSSSF, que a lista da Wikipédia confirma (BRABA1-005)
         NOTA_ARTILHEIRO: dict[str, str] = {}   # (no Baiano, 1928 e 1953)
         for r in linhas_art:
@@ -379,6 +391,40 @@ def artilheiros() -> dict[str, list[tuple[str, str, int]]]:
                 if (j, c, int(mj.group(3))) not in saida.get(ano, []):
                     saida.setdefault(ano, []).append((j, c, int(mj.group(3))))
             pendentes = []
+    return saida
+
+
+def _chave_jogador(j: str) -> str:
+    return unicodedata.normalize("NFKD", j).encode("ascii", "ignore").decode().lower().strip()
+
+
+def artilheiros_wiki() -> dict[str, dict[str, int]]:
+    """A tabela "Artilheiros" do artigo da Wikipédia pt (pt_lista.txt, 1948-2026): temporada -> {jogador (sem acento, em
+    minúsculas): gols}. É a 2ª fonte da lista da RSSSF (D-75; BRPI1-014, revisão de 23/12). A célula com "rowspan=2" (dois
+    artilheiros com os mesmos gols) vale para a linha de baixo."""
+    f = PASTA_DADOS / "wikipedia" / "pt_lista.txt"
+    if not f.exists():
+        return {}
+    t = f.read_text(encoding="utf-8")
+    t = t[t.find("== Artilheiros =="):]
+    t = t[:t.find("\n== ", 5)]
+
+    def limpa(c: str) -> str:
+        c = re.sub(r"<ref.*?(?:</ref>|/>)", "", c)
+        c = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", c)
+        return re.sub(r"<small>.*?</small>|\{\{[^}]*\}\}|'{2,}|^rowspan=\d+\|", "", c).strip()
+    saida: dict[str, dict[str, int]] = {}
+    ano = gols = None
+    for bloco in re.split(r"\n\|-+[^\n]*\n", t)[1:]:
+        cel = [limpa(c) for c in bloco.strip().lstrip("|").split("\n|")]
+        if cel and re.fullmatch(r"\d{4}", cel[0]):
+            ano, cel = cel[0], cel[1:]
+            g = next((c for c in reversed(cel) if re.fullmatch(r"\d+", c)), None)
+            gols = int(g) if g else None
+        if ano and cel and gols is not None:   # a linha de baixo do rowspan: o jogador (e o clube); ano e gols de cima
+            for j in cel[0].split("\n"):
+                if j.strip():
+                    saida.setdefault(ano, {})[_chave_jogador(j)] = gols
     return saida
 
 

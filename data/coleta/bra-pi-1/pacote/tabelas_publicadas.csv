@@ -453,10 +453,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1984,2º Turno - Segunda fase,Grupo B,2,Comercial,Comercial-PI,3,2,0,1,5,6,4,https://rsssfbrasil.com/tablesfq/pi1984.htm
 1984,2º Turno - Segunda fase,Grupo B,3,Caiçara,Caiçara,3,1,0,2,4,6,2,https://rsssfbrasil.com/tablesfq/pi1984.htm
 1984,2º Turno - Segunda fase,Grupo B,4,Parnaíba,Parnaíba,3,0,0,3,1,7,0,https://rsssfbrasil.com/tablesfq/pi1984.htm
-1984,2º Turno - Fase final,,1,Flamengo,Flamengo-PI,3,2,1,0,4,2,6,https://rsssfbrasil.com/tablesfq/pi1984.htm
-1984,2º Turno - Fase final,,2,Tiradentes,Tiradentes-PI,3,2,1,0,4,2,5,https://rsssfbrasil.com/tablesfq/pi1984.htm
-1984,2º Turno - Fase final,,3,Auto Esporte,Auto Esporte-PI,3,1,0,2,3,2,3,https://rsssfbrasil.com/tablesfq/pi1984.htm
-1984,2º Turno - Fase final,,4,River,River-PI,3,0,0,3,0,5,0,https://rsssfbrasil.com/tablesfq/pi1984.htm
+1984,Fase final,,1,Flamengo,Flamengo-PI,3,2,1,0,4,2,6,https://rsssfbrasil.com/tablesfq/pi1984.htm
+1984,Fase final,,2,Tiradentes,Tiradentes-PI,3,2,1,0,4,2,5,https://rsssfbrasil.com/tablesfq/pi1984.htm
+1984,Fase final,,3,Auto Esporte,Auto Esporte-PI,3,1,0,2,3,2,3,https://rsssfbrasil.com/tablesfq/pi1984.htm
+1984,Fase final,,4,River,River-PI,3,0,0,3,0,5,0,https://rsssfbrasil.com/tablesfq/pi1984.htm
 1986,1º Turno,,1,Caiçara,Caiçara,7,5,2,0,16,7,12,https://rsssfbrasil.com/tablesfq/pi1986.htm
 1986,1º Turno,,2,Flamengo,Flamengo-PI,7,4,3,0,17,6,11,https://rsssfbrasil.com/tablesfq/pi1986.htm
 1986,1º Turno,,3,Tiradentes,Tiradentes-PI,7,3,3,1,8,4,9,https://rsssfbrasil.com/tablesfq/pi1986.htm
@@ -654,9 +654,9 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,4º Turno,Grupo B,3,Tiradentes,Tiradentes-PI,4,2,0,2,4,4,6,https://rsssfbrasil.com/tablesfq/pi1995.htm
 1995,4º Turno,Grupo B,4,Comercial,Comercial-PI,4,1,1,2,2,4,4,https://rsssfbrasil.com/tablesfq/pi1995.htm
 1995,4º Turno,Grupo B,5,Cori-Sabbá,Corisabbá,4,0,2,2,2,6,2,https://rsssfbrasil.com/tablesfq/pi1995.htm
-1995,4º Turno - Semifinal,,1,Cori-Sabbá,Corisabbá,2,2,0,0,3,0,8,https://rsssfbrasil.com/tablesfq/pi1995.htm
-1995,4º Turno - Semifinal,,2,Caiçara,Caiçara,2,1,0,1,2,2,4,https://rsssfbrasil.com/tablesfq/pi1995.htm
-1995,4º Turno - Semifinal,,3,Parnaíba,Parnaíba,2,0,0,2,1,4,1,https://rsssfbrasil.com/tablesfq/pi1995.htm
+1995,Fase final,,1,Cori-Sabbá,Corisabbá,2,2,0,0,3,0,8,https://rsssfbrasil.com/tablesfq/pi1995.htm
+1995,Fase final,,2,Caiçara,Caiçara,2,1,0,1,2,2,4,https://rsssfbrasil.com/tablesfq/pi1995.htm
+1995,Fase final,,3,Parnaíba,Parnaíba,2,0,0,2,1,4,1,https://rsssfbrasil.com/tablesfq/pi1995.htm
 1996,1º Turno,,1,Cori-Sabbá,Corisabbá,6,5,1,0,9,3,16,https://rsssfbrasil.com/tablesfq/pi1996.htm
 1996,1º Turno,,2,Paysandu,Paysandu-PI,6,4,1,1,11,8,13,https://rsssfbrasil.com/tablesfq/pi1996.htm
 1996,1º Turno,,3,Picos,Picos,6,3,1,2,10,7,10,https://rsssfbrasil.com/tablesfq/pi1996.htm
@@ -1164,9 +1164,9 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2026,Primeira fase,,6,Teresina,Teresina EC,7,2,2,3,5,7,8,https://rsssfbrasil.com/tablesfq/pi2026.htm
 2026,Primeira fase,,7,Corisabbá,Corisabbá,7,1,2,4,6,13,5,https://rsssfbrasil.com/tablesfq/pi2026.htm
 2026,Primeira fase,,8,Parnahyba,Parnaíba,7,0,3,4,5,12,3,https://rsssfbrasil.com/tablesfq/pi2026.htm
-2026,2º Turno - Semifinal,,1,Atlético Piauiense,Atlético Piauiense,2,2,0,0,4,1,6,https://rsssfbrasil.com/tablesfq/pi2026.htm
-2026,2º Turno - Semifinal,,2,Altos,Altos,2,0,0,2,1,4,0,https://rsssfbrasil.com/tablesfq/pi2026.htm
-2026,2º Turno - Semifinal,,1,Piauí,Piauí,2,2,0,0,4,1,6,https://rsssfbrasil.com/tablesfq/pi2026.htm
-2026,2º Turno - Semifinal,,2,Fluminense,Fluminense-PI,2,0,0,2,1,4,0,https://rsssfbrasil.com/tablesfq/pi2026.htm
-2026,Terceira fase,,1,Piauí,Piauí,2,1,1,0,1,0,4,https://rsssfbrasil.com/tablesfq/pi2026.htm
-2026,Terceira fase,,2,Atlético Piauiense,Atlético Piauiense,2,0,1,1,0,1,1,https://rsssfbrasil.com/tablesfq/pi2026.htm
+2026,Semifinal,,1,Atlético Piauiense,Atlético Piauiense,2,2,0,0,4,1,6,https://rsssfbrasil.com/tablesfq/pi2026.htm
+2026,Semifinal,,2,Altos,Altos,2,0,0,2,1,4,0,https://rsssfbrasil.com/tablesfq/pi2026.htm
+2026,Semifinal,,1,Piauí,Piauí,2,2,0,0,4,1,6,https://rsssfbrasil.com/tablesfq/pi2026.htm
+2026,Semifinal,,2,Fluminense,Fluminense-PI,2,0,0,2,1,4,0,https://rsssfbrasil.com/tablesfq/pi2026.htm
+2026,Final,,1,Piauí,Piauí,2,1,1,0,1,0,4,https://rsssfbrasil.com/tablesfq/pi2026.htm
+2026,Final,,2,Atlético Piauiense,Atlético Piauiense,2,0,1,1,0,1,1,https://rsssfbrasil.com/tablesfq/pi2026.htm
