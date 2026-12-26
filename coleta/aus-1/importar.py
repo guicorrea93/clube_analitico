@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+import html
 import json
 import re
 import sys
@@ -43,7 +44,8 @@ import ozfootball  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_aus import CLUBES, clube  # noqa: E402
 from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, DATA_OGOL_FICA, FASE_SEM_TITULO, JOGO_CORRIGE,  # noqa: E402
-                         NOTA_DATAS, NOTA_MATRIZ, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF, DATA_INCERTA)
+                         NOTA_DATAS, NOTA_MATRIZ, OZ_GOLS_COPIADOS, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF,
+                         DATA_INCERTA)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -224,6 +226,33 @@ def _min_espn(s: str) -> tuple[int | None, int | None]:
     return (int(m.group(1)), int(m.group(2)) if m.group(2) else None) if m else (None, None)
 
 
+def cartoes_sem_repeticao(cart: list[dict]) -> tuple[list[dict], int]:
+    """RC5-313 (revisão de 26/12/2026): o feed da ESPN repete às vezes o mesmo lance 2 ou 3 vezes, às vezes com 1 minuto de
+    diferença. Do mesmo jogador e cor, o cartão a até 1 minuto do que ficou antes é cópia; e no máximo 1 vermelho por jogador
+    (fica o primeiro). O 2º amarelo do mesmo lance continua: quando o jogador fica com 1 amarelo e 1 vermelho a até 1 minuto
+    um do outro e o feed tinha 2 amarelos nesse lance, os 2 amarelos ficam (é como a ESPN dá o 2º amarelo: amarelo e
+    vermelho no mesmo minuto; o 1º amarelo no mesmo minuto também). Devolve (cartões, quantos saíram), na ordem do feed."""
+    total = lambda c: (c["minuto"] or 0) + (c["acrescimo"] or 0)
+    por = defaultdict(list)
+    for i, c in enumerate(cart):
+        por[(c["clube"], c["jogador"])].append(i)
+    fica = set()
+    for ixs in por.values():
+        mantidos, copias = {}, defaultdict(list)   # cor -> [índices que ficam]; índice que ficou -> cópias dele
+        for i in sorted(ixs, key=lambda i: (total(cart[i]), i)):
+            cor = cart[i]["cor"]
+            ult = mantidos.get(cor, [])
+            if ult and (cor == "vermelho" or abs(total(cart[i]) - total(cart[ult[-1]])) <= 1):
+                copias[ult[-1]].append(i)
+                continue
+            mantidos.setdefault(cor, []).append(i)
+        am, ve = mantidos.get("amarelo", []), mantidos.get("vermelho", [])
+        if len(am) == 1 and len(ve) == 1 and copias[am[0]] and abs(total(cart[am[0]]) - total(cart[ve[0]])) <= 1:
+            am = am + copias[am[0]][:1]
+        fica |= set(am) | set(ve)
+    return [c for i, c in enumerate(cart) if i in fica], len(cart) - len(fica)
+
+
 def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
     """Estádio, cartões, público e hora da ESPN (baixar_espn.py; pendências de fonte de 25/12/2026), de 2005/06 em
     diante. Os nomes da ESPN vão para os do pacote por votos (mesmo placar, a data local do jogo a até 1 dia da do
@@ -282,7 +311,8 @@ def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
             if not l["jogadores"] or l["lado"] not in lados or not l["jogadores"][0]:
                 continue
             mi, ac = _min_espn(l["minuto"])
-            nome = re.sub(r"\s+", " ", l["jogadores"][0]).strip(" .,'")
+            # RC5-314: a entidade HTML do feed ("D&apos;Apuzzo") e o traço no início ("- Fabio")
+            nome = re.sub(r"^-\s*", "", re.sub(r"\s+", " ", html.unescape(l["jogadores"][0])).strip(" .,")).strip(" .,'")
             if l["gol"]:
                 gols.append({"clube": lados[l["lado"]], "jogador": nome, "minuto": mi, "acrescimo": ac, "fonte": "ESPN",
                              "tipo": "contra" if l["contra"] else "penalti" if l["penalti"] else "normal"})
@@ -298,11 +328,17 @@ def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
             j["gols"] = gols
             j["gols_texto"] = ""
             n["gols"] += 1
+        cart, tirados = cartoes_sem_repeticao(cart)
+        if tirados:
+            n["cartoes_repetidos"] += tirados
+            n["jogos_repetidos"] += 1
         if cart:
             j["cartoes"] = cart
             n["cartoes"] += len(cart)
             n["jogos_cartoes"] += 1
-        if e.get("estadio"):
+        if e.get("estadio") and e["estadio"].strip().upper() in ("TBC", "TBA", "TBD"):   # RC5-314: "a definir"
+            n["estadio_tbc"] += 1
+        elif e.get("estadio"):
             j["estadio"] = e["estadio"]
             n["estadio"] += 1
         if j.get("publico") is None and e.get("publico"):
@@ -328,6 +364,9 @@ def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
     r["espn"] = dict(n)
     partes = [f"estádio em {n['estadio']} jogo(s)" if n["estadio"] else "",
               f"{n['cartoes']} cartões em {n['jogos_cartoes']} jogo(s)" if n["cartoes"] else "",
+              f"sem {n['cartoes_repetidos']} cartão(ões) repetido(s) do feed em {n['jogos_repetidos']} jogo(s) (o mesmo "
+              "jogador, cor e minuto a até 1; RC5-313)" if n["cartoes_repetidos"] else "",
+              f"estádio \"TBC\" (a definir) da ESPN deixado de lado em {n['estadio_tbc']} jogo(s)" if n["estadio_tbc"] else "",
               f"público em mais {n['publico']}" if n["publico"] else "", f"autores em mais {n['gols']}" if n["gols"] else "",
               f"hora em {n['hora_nova']} jogo(s) que não tinham" if n["hora_nova"] else ""]
     if any(partes):
@@ -475,9 +514,33 @@ def gols_oz(j: dict) -> list[dict]:
     a, b = ozfootball.gols(j.get("gols_m") or ""), ozfootball.gols(j.get("gols_v") or "")
     if a is None or b is None or j["gm"] is None or (len(a), len(b)) != (j["gm"], j["gv"]) or not (a or b):
         return []
+    # RC5-312: a linha de gols repetida do adversário (o mesmo jogador e minuto nos dois lados); o lado copiado fica sem
+    # autor e sem minuto (explicacoes.OZ_GOLS_COPIADOS diz qual é, pela escalação da página)
+    dois = {(n, mi) for n, mi, _ in a} & {(n, mi) for n, mi, _ in b}
+    copiado = None
+    if dois:
+        c = next((v for k, v in OZ_GOLS_COPIADOS.items() if k[1:] == (j.get("data"), j["mandante"], j["visitante"])), None)
+        if c is None:
+            raise SystemExit(f"{j.get('data')} {j['mandante']} x {j['visitante']}: o mesmo autor e minuto nos dois lados no "
+                             f"ozfootball ({sorted(dois)}); diga em explicacoes.OZ_GOLS_COPIADOS qual lado é a cópia")
+        copiado = c[0]
+        nota = (f"o ozfootball repete a linha de gols do adversário no {copiado} ("
+                + ", ".join(f"{n} {mi}" for n, mi in sorted(dois, key=lambda x: x[1] or 0))
+                + f"): no {copiado} fica(m) sem autor e sem minuto ({c[1]})")
+        if nota not in j["obs"]:
+            j["obs"].append(nota)
     gols = []
     for clube_, lista_ in ((j["mandante"], a), (j["visitante"], b)):
         for nome, mi, tipo in lista_:
+            if clube_ == copiado and (nome, mi) in dois:
+                gols.append({"clube": clube_, "jogador": "", "minuto": None, "acrescimo": None, "tipo": "normal",
+                             "fonte": "ozfootball"})
+                continue
+            if mi == 0:   # RC5-314: "McFadden 0" (199394, Wollongong 3-1 Heidelberg): o minuto 0 não existe; fica vazio
+                nota = f"o ozfootball dá o minuto 0 no gol de {nome}: fica sem minuto"
+                if nota not in j["obs"]:
+                    j["obs"].append(nota)
+                mi = None
             gols.append({"clube": clube_, "jogador": nome, "minuto": min(mi, 90) if mi is not None and j["fase"] == "Liga"
                          else (mi if mi is None or mi <= 120 else 120), "acrescimo": (mi - 90) if mi and mi > 90 and j["fase"] == "Liga"
                          else None, "tipo": tipo, "fonte": "ozfootball"})

@@ -80,8 +80,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1984-0033,Preston Lions,Opasinis,8,,normal,ozfootball
 1984-0034,South Melbourne,Egan,78,,normal,ozfootball
 1984-0034,South Melbourne,Yzendoorn,89,,normal,ozfootball
-1984-0034,Footscray JUST,Egan,78,,normal,ozfootball
-1984-0034,Footscray JUST,Yzendoorn,89,,normal,ozfootball
+1984-0034,Footscray JUST,,,,normal,ozfootball
+1984-0034,Footscray JUST,,,,normal,ozfootball
 1984-0035,Adelaide City,Mullen,59,,normal,ozfootball
 1984-0036,West Adelaide,Papadopoulos,44,,normal,ozfootball
 1984-0036,West Adelaide,Stamatelopoulos,48,,normal,ozfootball
@@ -4032,7 +4032,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199293-0065,Eastern Pride,McMullen,81,,normal,ozfootball
 199293-0065,Parramatta FC,Reda,8,,normal,ozfootball
 199293-0065,Parramatta FC,Gomez,76,,normal,ozfootball
-199293-0065,Parramatta FC,McMullen,81,,normal,ozfootball
+199293-0065,Parramatta FC,,,,normal,ozfootball
 199293-0067,Preston Lions,Najdoski,13,,normal,ozfootball
 199293-0067,Preston Lions,Najdoski,36,,normal,ozfootball
 199293-0067,Heidelberg United,Gnjidic,30,,normal,ozfootball
@@ -4520,7 +4520,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199394-0034,Sydney Olympic,Trajanovski,6,,normal,ozfootball
 199394-0034,Sydney Olympic,Tome,65,,normal,ozfootball
 199394-0034,Sydney Olympic,Milosevic,73,,normal,ozfootball
-199394-0036,Wollongong Wolves,McFadden,0,,normal,ozfootball
+199394-0036,Wollongong Wolves,McFadden,,,normal,ozfootball
 199394-0036,Wollongong Wolves,Lloyd,17,,normal,ozfootball
 199394-0036,Wollongong Wolves,Lloyd,34,,normal,ozfootball
 199394-0036,Heidelberg United,Michalakopoulos,63,,normal,ozfootball
@@ -4913,7 +4913,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199394-0178,Eastern Pride,Armstrong,16,,normal,ozfootball
 199394-0178,Eastern Pride,Markovski,24,,normal,ozfootball
 199394-0178,Eastern Pride,Markovski,32,,normal,ozfootball
-199394-0178,Eastern Pride,Vanis,75,,normal,ozfootball
+199394-0178,Eastern Pride,,,,normal,ozfootball
 199394-0179,Brisbane Strikers,Wright,46,,normal,ozfootball
 199394-0180,Sydney Olympic,Bernal,90,3,penalti,ozfootball
 199394-0182,West Adelaide,Blair,22,,normal,ozfootball

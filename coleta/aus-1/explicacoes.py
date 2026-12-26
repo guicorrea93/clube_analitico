@@ -64,6 +64,18 @@ CONSERTA_OZ = {
                      "o ozfootball escreve \"1 - `\" no Newcastle Breakers x Parramatta Eagles de 18/02/1994; com 1-1 as linhas dos "
                      "dois na tabela da RSSSF fecham (Breakers 30-47, Parramatta 27-29)"),
 }
+# RC5-312 (revisão de 26/12/2026): o ozfootball repete no lado de um clube a linha de gols do adversário (o mesmo jogador e
+# minuto nos dois lados). Chave (temporada, data, mandante, visitante) -> (clube do lado copiado, prova). Os gols repetidos
+# no lado copiado ficam sem autor e sem minuto (a contagem do lado é a do placar); o jogador está na escalação do outro clube.
+OZ_GOLS_COPIADOS = {
+    ("1984", "1984-03-18", "South Melbourne", "Footscray JUST"):
+        ("Footscray JUST", "Charlie Egan e John Yzendoorn estão na escalação do South Melbourne; no Footscray JUST a página "
+                           "repete também o técnico do South Melbourne (Len McKendry)"),
+    ("1992/93", "1992-12-06", "Eastern Pride", "Parramatta FC"):
+        ("Parramatta FC", "Gary McMullen está na escalação do Morwell Falcons (Eastern Pride)"),
+    ("1993/94", "1994-03-27", "Melbourne Knights", "Eastern Pride"):
+        ("Eastern Pride", "Vlado Vanis está na escalação do Melbourne Knights"),
+}
 _LIONS = ("o ogol põe o \"Brisbane Roar\" na NSL de {t}, mas o Roar só nasceu em 2004 (A-League); a tabela da RSSSF tem o "
           "Brisbane Lions (o Queensland Lions de hoje, que segue existindo à parte do Roar)")
 _FURY = ("o ogol põe o \"North Queensland Thunder\" na A-League de {t}; quem jogou foi o North Queensland Fury (2009-2011, "

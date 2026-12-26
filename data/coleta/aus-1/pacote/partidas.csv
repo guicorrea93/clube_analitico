@@ -1480,7 +1480,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0031,1984,Liga,,3,1984-03-18,,Sydney United,Sydney Olympic,1,3,,,,,,7255,ozfootball,ozfootball:1984,,
 1984-0032,1984,Liga,,3,1984-03-18,,Melbourne Knights,Brisbane Lions,2,2,,,,,,2650,ozfootball,ozfootball:1984,,
 1984-0033,1984,Liga,,3,1984-03-18,,Preston Lions,Heidelberg United,1,0,,,,,,4500,ozfootball,ozfootball:1984,,
-1984-0034,1984,Liga,,3,1984-03-18,,South Melbourne,Footscray JUST,2,2,,,,,,4500,ozfootball,ozfootball:1984,,
+1984-0034,1984,Liga,,3,1984-03-18,,South Melbourne,Footscray JUST,2,2,,,,,,4500,ozfootball,ozfootball:1984,,"o ozfootball repete a linha de gols do adversário no Footscray JUST (Egan 78, Yzendoorn 89): no Footscray JUST fica(m) sem autor e sem minuto (Charlie Egan e John Yzendoorn estão na escalação do South Melbourne; no Footscray JUST a página repete também o técnico do South Melbourne (Len McKendry))"
 1984-0035,1984,Liga,,3,1984-03-18,,Sunshine George Cross,Adelaide City,0,1,,,,,,2500,ozfootball,ozfootball:1984,,
 1984-0036,1984,Liga,,3,1984-03-18,,West Adelaide,Green Gully,3,1,,,,,,2200,ozfootball,ozfootball:1984,,
 1984-0037,1984,Liga,,4,1984-03-24,,APIA Leichhardt,Blacktown City,2,1,,,,,,1250,ozfootball,ozfootball:1984,,
@@ -3109,7 +3109,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199293-0062,1992/93,Liga,,9,1992-11-29,,Sydney Olympic,Wollongong Wolves,2,1,,,,,,2192,ozfootball,ozfootball:9293,,
 199293-0063,1992/93,Liga,,9,1992-11-29,,Adelaide City,Preston Lions,2,1,,,,,,3200,ozfootball,ozfootball:9293,,
 199293-0064,1992/93,Liga,,10,1992-12-04,,Wollongong Wolves,Marconi Stallions,2,1,,,,,,1684,ozfootball,ozfootball:9293,,
-199293-0065,1992/93,Liga,,10,1992-12-06,,Eastern Pride,Parramatta FC,2,3,,,,,,1801,ozfootball,ozfootball:9293,,
+199293-0065,1992/93,Liga,,10,1992-12-06,,Eastern Pride,Parramatta FC,2,3,,,,,,1801,ozfootball,ozfootball:9293,,o ozfootball repete a linha de gols do adversário no Parramatta FC (McMullen 81): no Parramatta FC fica(m) sem autor e sem minuto (Gary McMullen está na escalação do Morwell Falcons (Eastern Pride))
 199293-0066,1992/93,Liga,,10,1992-12-06,,South Melbourne,Melbourne Knights,1,1,,,,,,7000,ozfootball,ozfootball:9293,,
 199293-0067,1992/93,Liga,,10,1992-12-06,,Preston Lions,Heidelberg United,2,2,,,,,,3786,ozfootball,ozfootball:9293,,
 199293-0068,1992/93,Liga,,10,1992-12-06,,Sydney United,Brisbane Strikers,3,0,,,,,,2128,ozfootball,ozfootball:9293,,
@@ -3271,7 +3271,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199394-0033,1993/94,Liga,,2,1993-11-24,,South Melbourne,West Adelaide,2,0,,,,,,3500,ozfootball,ozfootball:9394,,
 199394-0034,1993/94,Liga,,4,1993-11-24,,Adelaide City,Sydney Olympic,3,3,,,,,,3286,ozfootball,ozfootball:9394,,
 199394-0035,1993/94,Liga,,7,1993-11-26,,Newcastle Breakers,Eastern Pride,0,0,,,,,,3724,ozfootball,ozfootball:9394,,
-199394-0036,1993/94,Liga,,7,1993-11-26,,Wollongong Wolves,Heidelberg United,3,1,,,,,,2019,ozfootball,ozfootball:9394,,
+199394-0036,1993/94,Liga,,7,1993-11-26,,Wollongong Wolves,Heidelberg United,3,1,,,,,,2019,ozfootball,ozfootball:9394,,o ozfootball dá o minuto 0 no gol de McFadden: fica sem minuto
 199394-0037,1993/94,Liga,,7,1993-11-27,,Brisbane Strikers,Sydney United,0,1,,,,,,3300,ozfootball,ozfootball:9394,,
 199394-0038,1993/94,Liga,,7,1993-11-28,,Brunswick Zebras,Parramatta FC,0,1,,,,,,1000,ozfootball,ozfootball:9394,,
 199394-0039,1993/94,Liga,,7,1993-11-28,,South Melbourne,Adelaide City,3,0,,,,,,6000,ozfootball,ozfootball:9394,,
@@ -3413,7 +3413,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199394-0175,1993/94,Liga,,25,1994-03-20,,Sydney United,Adelaide City,3,1,,,,,,4105,ozfootball,ozfootball:9394,,
 199394-0176,1993/94,Liga,,26,1994-03-27,,Marconi Stallions,Adelaide City,1,1,,,,,,3717,ozfootball,ozfootball:9394,,
 199394-0177,1993/94,Liga,,26,1994-03-27,,Heidelberg United,Parramatta FC,0,3,,,,,,350,ozfootball,ozfootball:9394,,
-199394-0178,1993/94,Liga,,26,1994-03-27,,Melbourne Knights,Eastern Pride,3,4,,,,,,4000,ozfootball,ozfootball:9394,,
+199394-0178,1993/94,Liga,,26,1994-03-27,,Melbourne Knights,Eastern Pride,3,4,,,,,,4000,ozfootball,ozfootball:9394,,o ozfootball repete a linha de gols do adversário no Eastern Pride (Vanis 75): no Eastern Pride fica(m) sem autor e sem minuto (Vlado Vanis está na escalação do Melbourne Knights)
 199394-0179,1993/94,Liga,,26,1994-03-27,,Brisbane Strikers,Newcastle Breakers,1,0,,,,,,1316,ozfootball,ozfootball:9394,,
 199394-0180,1993/94,Liga,,26,1994-03-27,,Sydney Olympic,Brunswick Zebras,1,0,,,,,,4100,ozfootball,ozfootball:9394,,
 199394-0181,1993/94,Liga,,26,1994-03-27,,Wollongong Wolves,South Melbourne,0,0,,,,,,2274,ozfootball,ozfootball:9394,,
@@ -6489,7 +6489,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201314-0087,2013/14,Liga,,18,2014-02-07,19:30,Western Sydney Wanderers,Brisbane Roar,1,1,,,,Pirtek Stadium,,16401,ogol,ogol:2870479,,
 201314-0088,2013/14,Liga,,18,2014-02-08,17:30,Central Coast Mariners,Melbourne Victory,1,3,,,,Central Coast Stadium,,9138,ogol,ogol:2870480,,
 201314-0089,2013/14,Liga,,18,2014-02-08,19:45,Sydney FC,Adelaide United,0,3,,,,Sydney Football Stadium,,13335,ogol,ogol:2870481,,
-201314-0090,2013/14,Liga,,18,2014-02-09,15:00,Melbourne City,Perth Glory,2,1,,,,TBC,,7218,ogol,ogol:2870482,,
+201314-0090,2013/14,Liga,,18,2014-02-09,15:00,Melbourne City,Perth Glory,2,1,,,,,,7218,ogol,ogol:2870482,,
 201314-0091,2013/14,Liga,,18,2014-02-09,17:00,Newcastle Jets,Wellington Phoenix,2,3,,,,Energy Australia Stadium,,10406,ogol,ogol:2870483,,
 201314-0092,2013/14,Liga,,19,2014-02-14,19:00,Adelaide United,Central Coast Mariners,2,0,,,,Coopers Stadium,,6980,ogol,ogol:2870484,,
 201314-0093,2013/14,Liga,,19,2014-02-15,17:30,Sydney FC,Perth Glory,2,1,,,,Allianz Stadium,,11160,ogol,ogol:2870485,,
