@@ -93,6 +93,25 @@ AWD: dict = {
                                                                  "do APIA sem os gols"},
 }
 # jogos do ogol com placar, mando ou data errados (chave: temporada, data no ogol, mandante, visitante)
+# D-246 (26/12/2026): jogos da RSSSF com o dia marcado "?" ("[Mar 7?]", os adiados de 1999/00 e 2000/01). Fica o dia
+# da página, com a nota; onde o ozfootball (página da rodada, "Played (dd/mm/aaaa)", mesmo par e placar) dá o dia, fica
+# o dele. Chave (temporada, data lida, mandante, visitante) -> (dia do ozfootball ou None)
+DATA_INCERTA = {
+    ("1999/00", "2000-03-01", "Marconi Stallions", "Parramatta Power"): "2000-03-01",
+    ("2000/01", "2001-03-07", "Wollongong Wolves", "Northern Spirit"): "2001-02-27",
+    ("2000/01", "2001-03-14", "Brisbane Strikers", "South Melbourne"): "2001-03-04",
+    ("2000/01", "2001-03-21", "Adelaide City", "Wollongong Wolves"): "2001-03-25",
+    ("2000/01", "2001-04-18", "Eastern Pride", "Wollongong Wolves"): None,
+}
+# parecer da revisão de 26/12 (RC5-222), 1994/95: a página da rodada do ozfootball só dá os dias da rodada, mas o
+# comentário do jogo diz o dia (D-245: o dia de outra fonte dentro do intervalo fica, com a nota). Chave (temporada,
+# mandante, visitante) -> (dia, o comentário)
+DIA_COMENTARIO = {
+    ("1994/95", "Sydney United", "Adelaide City"): ("1994-10-30", "\"This was the televised game on Sunday\" (domingo, "
+                                                    "30/10)"),
+    ("1994/95", "Wollongong Wolves", "Sydney Olympic"): ("1995-01-13", "\"Friday the 13th was a very good day for the "
+                                                         "Wolves\" (sexta, 13/01)"),
+}
 JOGO_CORRIGE: dict = {
     # AUS1-004: o ogol grava "0000-00-00"; o ozfootball (Results de 1983, rodada 20) dá 30/09/1983
     ("1983", "0000-00-00", "St George", "APIA Leichhardt"): {"data": "1983-09-30", "motivo": "o ogol não tem a data; a do "
@@ -124,6 +143,10 @@ DATA_OGOL_FICA = {
 # jogos da RSSSF (fase final e temporadas sem o ogol) com dado errado: chave (temporada, data na RSSSF, mandante,
 # visitante) -> os campos que mudam e o motivo
 RSSSF_CORRIGE = {
+    # parecer da revisão de 26/12 (AUS1-004): a RSSSF não dá a data; o ozfootball (Playoff.html de 1999/00) dá "1st leg
+    # Played (21/05/2000) Brandon Park"
+    ("1999/00", None, "Wollongong Wolves", "Perth Glory"): {"data": "2000-05-21", "motivo": "a RSSSF não dá a data; o "
+                                                         "ozfootball dá 21/05/2000 (1st leg, Brandon Park)"},
     # AUS1-011: o ogol e a Wikipédia en dão 05/05/2019
     ("2018/19", "2019-05-04", "Adelaide United", "Melbourne City"): {"data": "2019-05-05", "motivo": "a RSSSF dá 04/05/2019; o "
                                                                     "ogol e a Wikipédia en dão 05/05/2019"},

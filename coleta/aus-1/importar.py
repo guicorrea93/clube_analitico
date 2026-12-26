@@ -43,7 +43,7 @@ import ozfootball  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_aus import CLUBES, clube  # noqa: E402
 from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, DATA_OGOL_FICA, FASE_SEM_TITULO, JOGO_CORRIGE,  # noqa: E402
-                         NOTA_DATAS, NOTA_MATRIZ, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF)
+                         NOTA_DATAS, NOTA_MATRIZ, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF, DATA_INCERTA)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -87,7 +87,7 @@ OZ_JOGOS = {"1984", "1985", "1986", "1987", "1988", "1989", "1989/90", "1990/91"
 OZ_FINAIS = {"1986", "1989/90", "1990/91"}
 # rodadas do ozfootball (datas e mandos dos jogos da RSSSF; AUS1-004, AUS1-031, AUS1-032)
 OZ_RODADAS = {"1996/97", "1997/98", "1998/99", "1999/00", "2000/01", "2001/02", "2002/03", "2003/04"}   # 2002/03 e 2003/04: só os autores e o público (25/12/2026)
-MANDO_OZ = {"1998/99", "2000/01", "2001/02"}   # temporadas em turno e returno em que o par repetido é erro de mando
+MANDO_OZ = {"1998/99", "1999/00", "2000/01", "2001/02"}   # temporadas em turno e returno em que o par repetido é erro de mando
 AVISO_OZ = ("jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha "
             "com a da RSSSF")
 # hora (AUS1-013): o ogol dá a hora de Brasília (America/Sao_Paulo, com o horário de verão de cada ano; 2.000 dos jogos de
@@ -429,6 +429,12 @@ def casar(a: list[dict], b: list[dict]) -> dict[int, dict]:
     return saida
 
 
+def sem_dia(o: str) -> bool:
+    """A nota da D-228 sem o dia (o jogo fica sem data); com "; dia do ..." / "; dia pelo ..." o dia de outra fonte fica
+    (D-245, 26/12/2026)."""
+    return o.startswith("data entre ") and "; dia " not in o
+
+
 def casar_oz(a: list[dict], b: list[dict]) -> dict[int, tuple[dict, bool]]:
     """id(jogo de a) -> (jogo de b, invertido): o jogo do ozfootball do mesmo par (em qualquer mando) e com o mesmo placar
     (o invertido com o placar invertido), com a data mais perto; o do mesmo mando primeiro."""
@@ -543,12 +549,15 @@ def rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
         x, inv = idx.get(id(j), (None, False))
         if j.get("dias"):
             d1, d2 = j["dias"][0], j["dias"][-1]
-            faixa = f"{d1[8:]}/{d1[5:7]} a {d2[8:]}/{d2[5:7]}" if len(j["dias"]) > 2 else f"{d1[8:]} e {d2[8:]}/{d2[5:7]}"
             if x and x["data"] in j["dias"]:
-                if x["data"] != j["data"]:
-                    j["obs"].append(f"dia do ozfootball (a RSSSF dá a rodada de {faixa})")
-                    j["data"] = x["data"]
-                    dias += 1
+                # D-245 (26/12/2026): o dia do ozfootball dentro do intervalo fica, com a nota do intervalo. Os casos novos
+                # do parecer de 26/12 (o jogo dado e o cabeçalho que atravessa o mês) ficam na ordem do 1º dia, para os
+                # ids de 25/12 não mudarem
+                if j.get("awd") or d1[5:7] != d2[5:7]:
+                    j["data_ordem"] = j["data"]
+                j["obs"].append(f"data entre {ozfootball.entre(d1, d2)} (a página dá só o intervalo; dia do ozfootball)")
+                j["data"] = x["data"]
+                dias += 1
             else:   # D-228 (25/12/2026): sem data no pacote; o 1º dia fica só por dentro (ordem e casamentos)
                 j["obs"].append(f"data entre {ozfootball.entre(d1, d2)} (a página dá só o intervalo"
                                 + (f"; o ozfootball dá {x['data'][8:]}/{x['data'][5:7]}/{x['data'][:4]}, fora desses dias" if x else "")
@@ -574,7 +583,7 @@ def rodadas_oz(tp: str, jogos: list[dict], r: dict) -> None:
             continue
         n_ida = sum(1 for y in rs if y["fase"] == "Liga" and (y["mandante"], y["visitante"]) == (j["mandante"], j["visitante"]))
         n_volta = sum(1 for y in rs if y["fase"] == "Liga" and (y["mandante"], y["visitante"]) == (j["visitante"], j["mandante"]))
-        if n_ida > 1 and n_volta == 0:   # o par com o mesmo mandante nos dois turnos: o ozfootball dá o outro mando
+        if n_ida > n_volta + 1:   # o par com o mesmo mandante nos dois turnos (ou 3 de 4): o ozfootball dá o outro mando
             j["obs"].append(f"mando do ozfootball ({j['visitante']} {j['gv']}-{j['gm']} {j['mandante']}): a RSSSF dá o mesmo "
                             "mandante nos dois jogos do par")
             j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"], corrigido=True)
@@ -644,8 +653,19 @@ def edicao(of: dict) -> dict:
     for j in rj:   # correções com prova nos jogos da RSSSF (explicacoes.RSSSF_CORRIGE)
         c = RSSSF_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:
+            if "data" in c:   # a ordem (e o id) segue a da RSSSF (AUS1-004: o jogo sem data vinha antes)
+                j["data_ordem"] = j["data"] or ""
             j.update({k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}, corrigido=True)
             j["obs"].append("corrigido: " + c["motivo"])
+        if (tp, j["data"], j["mandante"], j["visitante"]) in DATA_INCERTA:   # D-246: o dia com "?" na página
+            dz = DATA_INCERTA[(tp, j["data"], j["mandante"], j["visitante"])]
+            nota = f"data incerta (a página: {j['data'][8:]}/{j['data'][5:7]}?"
+            if dz and dz != j["data"]:
+                nota += f"; dia do ozfootball, {dz[8:]}/{dz[5:7]}/{dz[:4]})"
+                j.update(data_ordem=j["data"], data=dz)
+            else:
+                nota += "; o ozfootball confirma o dia)" if dz else ")"
+            j["obs"].append(nota)
     pt = [j for j in rj if j["fase"] == "Grupo do título"]
     if 0 < len(pt) <= 2:   # 1984 e 1985: o "Championship Playoff" é a final nacional, em ida e volta
         for j in pt:
@@ -744,7 +764,7 @@ def edicao(of: dict) -> dict:
                                         + "; ".join(r["obs_oz"]) if r["obs_oz"] else ""))
             for j in liga:
                 j["gols"] = gols_oz(j)
-            n1 = sum(1 for j in liga if any(o.startswith("data entre ") for o in j["obs"]))
+            n1 = sum(1 for j in liga if any(sem_dia(o) for o in j["obs"]))
             if n1:   # 1994/95: a página da rodada só dá os dias da rodada
                 r["obs"].append(f"{n1} jogo(s) da rodada de vários dias do ozfootball ficam sem data, com o intervalo na "
                                 "observação (a página não dá o dia do jogo; D-228)")
@@ -1172,7 +1192,8 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (j["fase"] != "Liga", j["data"] or "", ORDEM_FASE[j["fase"]], j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (j["fase"] != "Liga", (j["data_ordem"] if "data_ordem" in j else j["data"]) or "", ORDEM_FASE[j["fase"]],
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -1190,7 +1211,7 @@ def main() -> None:
                 obs.append("decidido fora de campo, sem gols (D-15)" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo"
                                                                         if j.get("campo") else ""))
             # D-228: o jogo da rodada de vários dias fica sem data (o 1º dia só serviu à ordem e aos casamentos)
-            data = "" if any(o.startswith("data entre ") for o in obs) else j["data"]
+            data = "" if any(sem_dia(o) for o in obs) else j["data"]
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],

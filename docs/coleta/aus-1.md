@@ -52,7 +52,7 @@ a local da cidade do mandante: a do ogol (de Brasília, convertida) de 2009/10 e
 pacote não tem hora (2005/06 a 2008/09, a fase final, alguns jogos), a da ESPN quando bate, a até 5 minutos, com a do ogol
 ou, sem ela, com a do transfermarkt (fica a hora marcada da outra fonte); sem as duas, fica vazia.
 **D-228:** o jogo da rodada de vários dias, sem o dia em nenhuma fonte, fica sem data, com "data entre X e Y (a página dá
-só o intervalo)" na observação: 161 jogos (1994/95 129, 1999/00 3, 2000/01 29). O 1º dia fica só por dentro do código (ordem e casamento
+só o intervalo)" na observação: 181 jogos (1994/95 127, 1999/00 3, 2000/01 51). O 1º dia fica só por dentro do código (ordem e casamento
 com as outras fontes).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
@@ -302,7 +302,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - Jogos: ozfootball.
 - 4 pontos por vitória; o empate ia para os pênaltis: 2 pontos para quem vencia e 1 para quem perdia (RSSSF aushist e aus95, Wikipédia en); os empates da tabela são os jogos decididos nos pênaltis.
 - jogos da fase regular do ozfootball (arquivo de John Punshon e Greg Stock; D-124): a tabela refeita deles fecha com a da RSSSF.
-- 129 jogo(s) da rodada de vários dias do ozfootball ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
+- 127 jogo(s) da rodada de vários dias do ozfootball ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Parramatta FC, Brunswick Zebras (Melbourne SC) e Heidelberg United foram excluídos da liga depois da temporada (Wikipédia en 1995-96: "Parramatta Eagles, Melbourne SC and Heidelberg United were excluded from the national league").
 - Artilheiro: Mark Viduka (Melbourne Knights), 18.
 
@@ -351,8 +351,9 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - Formato: pontos corridos, 16 clubes, e fase final (Grand Final).
 - Jogos: RSSSF.
 - 10 data(s) do ozfootball, que a RSSSF não tem (D-124).
-- 16 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
+- 21 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
 - 3 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
+- 6 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
 - autores do ozfootball (páginas das rodadas e da fase final) em 266 jogo(s), onde a lista de gols de cada lado soma o placar.
 - público do ozfootball (páginas das rodadas) em 273 jogo(s) que a RSSSF não tem.
 - os Newcastle Breakers foram desfeitos: a Soccer Australia cassou a licença (Wikipédia en Newcastle Jets); o Newcastle United de 2000/01 é outro clube (D-126 a).
@@ -363,8 +364,8 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - Formato: pontos corridos, 16 clubes, e fase final (Grand Final).
 - Jogos: RSSSF.
 - O Carlton desistiu depois da rodada 8; a RSSSF dá todos os jogos do Carlton como 3-0 para o adversário ("all matches vs Carlton awarded 3-0 to opponents") e tira o Carlton da tabela; os jogos ficam como "awd".
-- 93 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
-- 29 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
+- 175 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
+- 51 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (sem o dia no ozfootball; D-228).
 - 7 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
 - autores do ozfootball (páginas das rodadas e da fase final) em 196 jogo(s), onde a lista de gols de cada lado soma o placar.
 - público do ozfootball (páginas das rodadas) em 208 jogo(s) que a RSSSF não tem.
@@ -376,7 +377,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 
 - Formato: pontos corridos, 13 clubes, e fase final (Grand Final).
 - Jogos: RSSSF.
-- 4 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
+- 6 jogo(s) com o dia do ozfootball dentro da rodada de vários dias da RSSSF.
 - 1 mando(s) invertido(s) pelo ozfootball (o par tinha o mesmo mandante nos dois turnos).
 - autores do ozfootball (páginas das rodadas e da fase final) em 151 jogo(s), onde a lista de gols de cada lado soma o placar.
 - público do ozfootball (páginas das rodadas) em 158 jogo(s) que a RSSSF não tem.

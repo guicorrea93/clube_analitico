@@ -35,7 +35,7 @@ import ler_rsssf  # noqa: E402
 import ozfootball  # noqa: E402
 import wiki  # noqa: E402
 from clubes_aus import clube  # noqa: E402
-from explicacoes import OGOL_CORRIGE  # noqa: E402
+from explicacoes import DIA_COMENTARIO, OGOL_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "aus-1"
 # fase final: (expressão sobre o título da seção, fase)
@@ -208,12 +208,19 @@ def oz_jogos(tp: str) -> list[dict]:
         if tp == "1984" and "Newcastle KB United" in (m, v):
             obs.append("o time jogou como Newcastle KB United (o Adamstown Rosebud assumiu depois da rodada 7; ozfootball)")
             m, v = ("Newcastle Rosebud United" if c == "Newcastle KB United" else c for c in (m, v))
-        if o.get("nota_data"):   # 1994/95: a rodada de vários dias sem o dia do jogo
+        dc = DIA_COMENTARIO.get((tp, m, v))
+        d0 = o["data"]
+        if o.get("nota_data") and dc:   # o comentário do jogo dá o dia (RC5-222; D-245)
+            o = dict(o, data=dc[0])
+            obs.append(o["nota_data"][:-1] + f"; dia pelo comentário da página: {dc[1]})")
+        elif o.get("nota_data"):   # 1994/95: a rodada de vários dias sem o dia do jogo
             obs.append(o["nota_data"])
         fase = "Liga" if o["secao"].startswith("Round") else next((f for rx, f in FASE_OZ if re.search(rx, o["secao"])), None)
         saida.append(_novo(m, v, o["gm"], o["gv"], o["data"], "ozfootball", f"ozfootball:{ozfootball.pasta(tp)}", pm=o["pm"],
                            pv=o["pv"], prorrogacao=o["prorrogacao"], publico=o["publico"], rodada=o["rodada"], fase=fase or "?",
                            secao=o["secao"], obs=obs, obs_fonte=o["notas"], gols_m=o["gols_m"], gols_v=o["gols_v"]))
+        if d0 != o["data"]:   # a ordem (e o id) do jogo segue a do 1º dia livre da rodada
+            saida[-1]["data_ordem"] = d0
     return saida
 
 

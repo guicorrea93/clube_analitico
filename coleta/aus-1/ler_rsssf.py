@@ -210,9 +210,22 @@ def _data(s: str, tp: str) -> str | None:
 DIAS = re.compile(r"\[\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*([,-])\s*(\d{1,2})\s*\]", re.I)
 
 
+DIAS_MESES = re.compile(r"\[\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*([,-])\s*"
+                        r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\s*\]", re.I)
+
+
 def _dias(s: str, tp: str) -> list[str]:
-    """Os dias de um cabeçalho de vários dias: "[Oct 14,15]" -> [14/10, 15/10]; "[Dec 22-24]" -> [22, 23, 24/12]. A RSSSF
-    não diz em qual deles foi cada jogo; o leitor punha todos no 1º dia (AUS1-032, herdado de RC5-129)."""
+    """Os dias de um cabeçalho de vários dias: "[Oct 14,15]" -> [14/10, 15/10]; "[Dec 22-24]" -> [22, 23, 24/12];
+    "[Mar 30-Apr 1]" -> [30/03, 31/03, 01/04] (atravessa o mês; parecer da revisão de 26/12, AUS1-032). A RSSSF não diz
+    em qual deles foi cada jogo; o leitor punha todos no 1º dia (AUS1-032, herdado de RC5-129)."""
+    m2 = DIAS_MESES.search(s)
+    if m2:
+        a = datetime.date(ano_da_data(MESES[m2.group(1).lower()[:3]], tp), MESES[m2.group(1).lower()[:3]], int(m2.group(2)))
+        b = datetime.date(ano_da_data(MESES[m2.group(4).lower()[:3]], tp), MESES[m2.group(4).lower()[:3]], int(m2.group(5)))
+        if not 0 < (b - a).days <= 3:
+            return []
+        todos = [(a + datetime.timedelta(n)).isoformat() for n in range((b - a).days + 1)]
+        return todos if m2.group(3) == "-" else [todos[0], todos[-1]]
     m = DIAS.search(s)
     if not m:
         return []
@@ -350,7 +363,9 @@ def pagina(fim: str) -> dict:
             dado = re.search(r"awarded (\d+)-(\d+)", txt)
             campo = re.search(r"(?:originally|abandoned at) (\d+)-(\d+)", txt)
             if dado:
-                jogos.append({"secao": secao, "bloco": bloco, "etapa": etapa, "fora": fora, "data": _data(txt, fim) or data, "mandante": a.group(1).strip(),
+                # o jogo dado no cabeçalho de vários dias leva os dias, como os outros (2000/01, o Carlton; AUS1-032)
+                jogos.append({"secao": secao, "bloco": bloco, "etapa": etapa, "fora": fora, "data": _data(txt, fim) or data,
+                              "dias": dias if not _data(txt, fim) else [], "mandante": a.group(1).strip(),
                               "visitante": a.group(2).strip(), "obs": txt.strip(" []"), "linha": s, "autores": "",
                               "gm": int(dado.group(1)), "gv": int(dado.group(2)), "awd": True,
                               "campo": (int(campo.group(1)), int(campo.group(2))) if campo else None})
