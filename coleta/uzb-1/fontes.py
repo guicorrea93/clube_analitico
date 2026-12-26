@@ -17,7 +17,9 @@ ano ("1992").
 - tm_gols(tp): as rodadas do transfermarkt com os lances de gol (baixar_tm_gols.py, transfermarkt/gols_<ano - 1>.json;
   pendências de fonte de 25/12/2026);
 - pfl(tp): os jogos do site da liga, pfl.uz (baixar_pfl.py, pfl/<ano>.json; 2016 e 2018 a 2026), com estádio, público,
-  hora de início em UTC e os lances (gols e cartões).
+  hora de início em UTC e os lances (gols e cartões);
+- tm_hora(tp): a hora de início do calendário do transfermarkt, em UTC, por par de clubes (extrair_tm_hora.py,
+  transfermarkt/hora_<ano - 1>.json; 2018 a 2026): a conferência da hora do site da liga (D-251).
 """
 from __future__ import annotations
 
@@ -212,4 +214,20 @@ def tm_datas(tp: str) -> dict[tuple[str, str], list[str]]:
         if t["m"] not in NOMES_TM or t["v"] not in NOMES_TM:
             raise SystemExit(f"clube do transfermarkt sem nome: {t['m']!r} x {t['v']!r} ({tp}; acrescente em clubes_uzb.NOMES_TM)")
         saida.setdefault((NOMES_TM[t["m"]], NOMES_TM[t["v"]]), []).append(t["data"])
+    return saida
+
+
+def tm_hora(tp: str) -> dict[tuple[str, str], list[dict]]:
+    """{(mandante, visitante): [{"data", "utc", "gm", "gv"}]} do calendário do transfermarkt com a hora (saison_id = ano -
+    1; extrair_tm_hora.py). "data" é o dia na Europa Central, "utc" a hora de início em UTC ("2021-03-09T13:30")."""
+    arq = DADOS / "transfermarkt" / f"hora_{int(tp[:4]) - 1}.json"
+    if not arq.exists():
+        return {}
+    saida: dict[tuple[str, str], list[dict]] = {}
+    for t in json.loads(arq.read_text(encoding="utf-8")):
+        if not t["utc"]:
+            continue
+        if t["m"] not in NOMES_TM or t["v"] not in NOMES_TM:
+            raise SystemExit(f"clube do transfermarkt sem nome: {t['m']!r} x {t['v']!r} ({tp}; acrescente em clubes_uzb.NOMES_TM)")
+        saida.setdefault((NOMES_TM[t["m"]], NOMES_TM[t["v"]]), []).append(t)
     return saida

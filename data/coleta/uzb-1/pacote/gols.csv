@@ -11519,7 +11519,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0003,Qizilqum,Azamat Allaniyozov,34,,normal,transfermarkt
 2017-0003,Pakhtakor,Stanislav Andreev,55,,normal,transfermarkt
 2017-0003,Pakhtakor,Jamshid Iskanderov,74,,penalti,transfermarkt
-2017-0003,Pakhtakor,Jamshid Iskanderov,74,,penalti,transfermarkt
+2017-0003,Pakhtakor,Jamshid Iskanderov,,,penalti,transfermarkt
 2017-0004,Nasaf,Bakhrom Abdurakhimov,6,,normal,transfermarkt
 2017-0004,Nasaf,Dragan Ceran,76,,normal,transfermarkt
 2017-0004,Kokand 1912,Bakhodir Akramov,89,,normal,transfermarkt
@@ -13215,7 +13215,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0137,Qizilqum,Oybek Qilichev,45,,penalti,site da liga (pfl.uz)
 2020-0137,Lokomotiv Tashkent,Temurxuja Abduxoliqov,78,,normal,site da liga (pfl.uz)
 2020-0138,Pakhtakor,Eren Derdiyok,41,,normal,site da liga (pfl.uz)
-2020-0138,Pakhtakor,Dragan Cheran,43,,normal,site da liga (pfl.uz)
+2020-0138,Pakhtakor,Asror Gafurov,43,,contra,site da liga (pfl.uz)
 2020-0138,Pakhtakor,Akromjon Komilov,45,1,normal,site da liga (pfl.uz)
 2020-0138,Pakhtakor,Igor Sergeev,53,,normal,site da liga (pfl.uz)
 2020-0138,Pakhtakor,Jaloliddin Masharipov,60,,normal,site da liga (pfl.uz)

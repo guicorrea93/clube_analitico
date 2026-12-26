@@ -22,6 +22,11 @@
 - ARTILHEIRO: artilheiros pela lista da RSSSF conferida com a Wikipédia ru (D-75), no lugar da soma dos gols com autor;
   SEM_ARTILHEIRO: temporadas em que a soma não fecha com nenhuma lista (fica sem).
 - NOME_GOL: grafias do mesmo jogador juntadas nos gols: chave (temporada, clube, nome na RSSSF) -> nome.
+- GOL_CORRIGE: gols das fontes novas (site da liga, transfermarkt) corrigidos com prova: chave (temporada, mandante,
+  visitante, jogador na fonte, minuto, nº do gol dele naquele minuto) -> {campos que mudam ("jogador", "tipo",
+  "minuto"), "motivo"}.
+- SEGUNDA_FONTE: artilheiros pela soma dos gols com autor conferidos com a Wikipédia (D-75, RC5-316): temporada ->
+  [(nome na soma, nome no pacote, gols, a 2ª fonte)]; a montagem para se a soma der outro jogador ou outro número.
 
 Os casos marcados com UZB1-0xx vêm da 1ª revisão de 16/12/2026 (docs/revisao/uzb-1.md), corrigidos em 24/12/2026.
 """
@@ -137,6 +142,12 @@ RSSSF_JOGO = {
         "motivo": "a RSSSF põe o Nurafshon 0-3 Neftchi dado (rodada 29) em 28/10, o mesmo dia do Neftchi 3-1 Politotdel "
                   "(rodada 24, jogado depois): o Neftchi teria dois jogos no dia; o dia do jogo dado não é conhecido (a "
                   "Wikipédia ru não tem as datas de 1995)"},
+    # RC5-319: o Academia com dois jogos em 07/11/2001
+    ("2001", "Akademiya Tashkent", "Pakhtakor"): {
+        "data": None, "manter_ordem": True,
+        "motivo": "jogo adiado da rodada 26 [Sep 11] (RSSSF oez01: \"Pakhtakor ppd Academia\"), que a página põe na rodada "
+                  "33 [Nov 7], com o Bukhoro 0-2 Academia no mesmo dia; a lista de jogos da Wikipédia ru 2001 dá o Bukhara "
+                  "0:2 Akademiya em 07/11 e não tem este jogo: fica sem data (a página põe os dois em 07/11)"},
     # UZB1-016: a Wikipédia ru dá outro placar; a RSSSF tem jogos e tabela coerentes: fica a RSSSF até uma 3ª fonte
     ("1994", "Pakhtakor", "Neftchi Fergana"): {
         "motivo": "a matriz e a tabela da Wikipédia ru dão 1:1 (Neftchi 21-9-0); fica o 2-0 da RSSSF, com o qual os jogos "
@@ -174,8 +185,8 @@ TABELA_RSSSF = {
                         "na tabela, um jogo dado contado com os gols); o Nurafshon 0-3 Neftchi dado (rodada 29) fica sem "
                         "data (RSSSF_JOGO); os jogos com \"[?]\" na página ficam sem data",
     "2001": "\"Surkhon +:- Semurg\" (vitória dada sem placar) fica 3-0; " + _SEM_GOLS + "; o Academia tem dois jogos na "
-            "rodada 33 (Academia 2-1 Pakhtakor e Bukhoro 0-2 Academia), os dois com a data dela, 07/11 (um deles é jogo "
-            "adiado, sem a data na RSSSF)",
+            "rodada 33 [Nov 7] (Academia 2-1 Pakhtakor e Bukhoro 0-2 Academia): o Bukhoro x Academia fica em 07/11 (a "
+            "Wikipédia ru dá o mesmo dia) e o Academia x Pakhtakor, adiado da rodada 26, sem data (RSSSF_JOGO)",
     "2005": "a tabela da RSSSF tem 1 gol de diferença para Traktor, Navbahor, To'palang e Lokomotiv em relação aos jogos "
             "da própria RSSSF (a matriz de resultados da Wikipédia ru tem os mesmos jogos; fica a lista de jogos)",
 }
@@ -286,7 +297,24 @@ ARTILHEIRO = {
     "2004": [("Shuhrat Mirxoldirshoyev", "Navbahor Namangan", 31, "RSSSF oez04 e Wikipédia ru 2004 (31 gols; D-75); a soma "
                                                                   "dos gols com autor dá 29")],
     "2005": [("Anvar Soliyev", "Pakhtakor", 29, "RSSSF oez05 e Wikipédia ru 2005 (29 gols; D-75)")],
+    # RC5-316: a soma dos gols com autor (transfermarkt) dá 26; as Wikipédias ru e en dão 27
+    "2017": [("Marat Bikmaev", "Lokomotiv Tashkent", 27, "Wikipédia ru e en 2017 (27 gols; D-75); a soma dos gols "
+                                                         "com autor (transfermarkt) dá 26")],
     "2024": [("Dragan Ćeran", "Pakhtakor", 13, "RSSSF oez2024 e Wikipédia ru 2024 (13 gols; D-75)")],
+}
+# RC5-316 (D-75): a 2ª fonte dos artilheiros pela soma dos gols com autor (Wikipédia ru e en, artigo da temporada); RC5-318:
+# uma grafia só por jogador nos artilheiros (a da Wikipédia en: Dragan Ćeran, Igor Sergeyev)
+SEGUNDA_FONTE = {
+    "2009": [("Rivaldo", "Rivaldo", 20, "Wikipédia ru e en 2009 (20 gols; D-75)")],
+    "2010": [("Nosir Otakuziev", "Nosir Otakuziev", 13, "Wikipédia ru e en 2010 (13 gols; D-75)"),
+             ("Alisher Kholikov", "Alisher Kholikov", 13, "Wikipédia ru e en 2010 (13 gols; D-75)")],
+    "2013": [("Oleksandr Pyshchur", "Oleksandr Pyshchur", 19, "Wikipédia ru e en 2013 (19 gols; D-75)")],
+    "2014": [("Artur Gevorkyan", "Artur Gevorkyan", 18, "Wikipédia ru 2014 (18 gols; D-75; a en não dá o artilheiro)")],
+    "2015": [("Igor Sergeev", "Igor Sergeyev", 24, "Wikipédia ru 2015 (24 gols; D-75); a Wikipédia en dá 23")],
+    "2019": [("Dragan Cheran", "Dragan Ćeran", 23, "Wikipédia ru e en 2019 (23 gols; D-75)")],
+    "2020": [("Dragan Cheran", "Dragan Ćeran", 20, "Wikipédia ru e en 2020 (20 gols; D-75), com o gol contra do 2020-0138 "
+                                                  "(GOL_CORRIGE)")],
+    "2021": [("Dragan Cheran", "Dragan Ćeran", 16, "Wikipédia ru e en 2021 (16 gols; D-75)")],
 }
 # pendências de fonte de 25/12/2026: temporadas em que a soma dos gols com autor (transfermarkt e site da liga) não fecha
 # com nenhuma lista de artilheiros: fica sem artilheiro
@@ -299,3 +327,17 @@ SEM_ARTILHEIRO = {
 # UZB1-013: a RSSSF escreve "Soliyev" em 13 gols do Pakhtakor de 2005 e "Anvar Soliyev" em 16; 13 + 16 = 29, o total do
 # artilheiro na RSSSF e na Wikipédia ru
 NOME_GOL = {("2005", "Pakhtakor", "Soliyev"): "Anvar Soliyev"}
+# RC5-315 e RC5-317
+GOL_CORRIGE = {
+    ("2020", "Surkhon Termez", "Pakhtakor", "Dragan Cheran", 43, 1): {
+        "jogador": "Asror Gafurov", "tipo": "contra",
+        "motivo": "o 2º gol (43') do Surkhon 0-6 Pakhtakor, que o site da liga dá ao Dragan Cheran, é gol contra do Asror "
+                  "Gafurov (grafia do site nos lances), do Surkhon: notícia do próprio site de 22/12/2020 (\"Dragan Cheran hisobiga yozilgan ikkinchi "
+                  "gol ... avtogol deb topildi\"; \"Asror G‘ofurov, 43 avtogol (0:2)\"; "
+                  "https://web.archive.org/web/20221005223851/https://pfl.uz/uzb/news/detail/12881, cópia em "
+                  "data/coleta/uzb-1/pfl/noticia_12881.txt), citada pela Wikipédia en 2020 (Ćeran com 20 gols)"},
+    ("2017", "Pakhtakor", "Qizilqum", "Jamshid Iskanderov", 74, 2): {
+        "minuto": None,
+        "motivo": "o transfermarkt dá os dois gols de pênalti do Jamshid Iskanderov (2-1 e 3-1) no mesmo minuto (74'): o 2º "
+                  "fica sem minuto"},
+}

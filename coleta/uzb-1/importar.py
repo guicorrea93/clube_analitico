@@ -14,9 +14,11 @@
   mudam).
 - Fontes novas (pendências de fonte de 25/12/2026; fontes_novas): o site da liga (pfl.uz, 2016 e 2018 a 2026: estádio,
   público, cartões, hora local e autores) e as rodadas do transfermarkt (2007 a 2026: autores), só nos jogos com o
-  mesmo placar e quando os gols somam o placar lado a lado. Os autores da RSSSF ficam. A hora do site não entra (a
-  conferência com as páginas de temporada dos clubes na Wikipédia en, conferir_hora.py, dá ~85% iguais; o Guilherme
-  decide, UZB1-020).
+  mesmo placar e quando os gols somam o placar lado a lado. Os autores da RSSSF ficam. A hora do site só onde o
+  calendário do transfermarkt dá a mesma (D-251, 26/12/2026; hora_do_site, extrair_tm_hora.py); nos outros, sem hora,
+  com a nota. Cartão repetido no site (mesmo jogador, cor e minuto) entra uma vez só (RC5-317); gols corrigidos com
+  prova em explicacoes.GOL_CORRIGE (RC5-315, RC5-317); estádio "Markaziy. Qarshi" do site vira "Markaziy (Qarshi)"
+  (RC5-318).
 - Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a do grupo do título (1º a 6º) e a do grupo
   do rebaixamento (7º a 12º). Rebaixado: "Relegated" na tabela; "Relegation Playoff" só quando o clube não está na
   edição seguinte; os casos fora da regra (readmitidos, licença negada, desistências) em explicacoes.SITUACAO.
@@ -42,9 +44,9 @@ import fontes as F  # noqa: E402
 import wiki_ru  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_uzb import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, MATRIZ_RU, NOME_GOL, NOTA_CLUBE,  # noqa: E402
-                         NOTA_EDICAO, OBS_LINHA, PUNICAO, RSSSF_JOGO, SEM_ARTILHEIRO, SITUACAO, TABELA_CORRIGE,
-                         TABELA_RSSSF)
+from explicacoes import (ARTILHEIRO, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, GOL_CORRIGE, JOGO_CORRIGE, MATRIZ_RU,  # noqa: E402
+                         NOME_GOL, NOTA_CLUBE, NOTA_EDICAO, OBS_LINHA, PUNICAO, RSSSF_JOGO, SEGUNDA_FONTE, SEM_ARTILHEIRO,
+                         SITUACAO, TABELA_CORRIGE, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -180,6 +182,8 @@ def edicao(of: dict) -> dict:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data'] or 'sem data'}): "
                             + ("corrigido: " if muda else "divergência: ") + c["motivo"])
+            if c.get("manter_ordem"):   # a data antiga só para a ordem dos jogos (os ids não mudam; RC5-319)
+                j["data_ordem"] = j["data"]
             j.update(muda)
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
     extra = [j for j in rj if j["fase"] != "Liga"]
@@ -387,6 +391,21 @@ def edicao(of: dict) -> dict:
                 g["jogador"] = NOME_GOL.get((tp, g["clube"], g["jogador"]), g["jogador"])
     # site da liga e transfermarkt: estádio, público, hora, cartões e os autores que faltam (pendências de 25/12/2026)
     fontes_novas(tp, liga, r)
+    # gols das fontes novas corrigidos com prova (explicacoes.GOL_CORRIGE; RC5-315 e RC5-317)
+    usados_gc = set()
+    for j in liga:
+        vistos = Counter()
+        for g in j["gols"]:
+            vistos[(g["jogador"], g["minuto"])] += 1
+            k = (tp, j["mandante"], j["visitante"], g["jogador"], g["minuto"], vistos[(g["jogador"], g["minuto"])])
+            c = GOL_CORRIGE.get(k)
+            if c:
+                g.update({x: v for x, v in c.items() if x in ("jogador", "tipo", "minuto")})
+                j["obs"].append("gol corrigido: " + c["motivo"])
+                usados_gc.add(k)
+    for k in GOL_CORRIGE:
+        if k[0] == tp and k not in usados_gc:
+            raise SystemExit(f"GOL_CORRIGE sem o gol no pacote: {k}")
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -433,7 +452,8 @@ def autores(j: dict) -> tuple[list[dict], str]:
 
 TM_TIPO = {"Goal": "normal", "Penalty goal": "penalti", "Own goal": "contra", "Own-goal": "contra"}
 PFL_GOL = {1: "normal", 2: "penalti", 8: "contra"}   # tipos do site da liga (baixar_pfl.py)
-PFL_CARTAO = {4: "amarelo", 5: "vermelho", 7: "vermelho"}   # 7 = segundo amarelo (expulsão), como na K League
+PFL_CARTAO = {4: "amarelo", 5: "vermelho", 7: "vermelho"}   # 7 = segundo amarelo (expulsão), como na K League: o
+# amarelo de antes fica e o 7 vira o vermelho; quando o site dá também o 5 no mesmo minuto, fica um vermelho só (RC5-317)
 FUSO = 5   # Uzbequistão: UTC+5 o ano todo desde 1992 (sem horário de verão)
 
 
@@ -462,10 +482,71 @@ def _votos(ext: list[dict], liga: list[dict]) -> dict[str, str]:
     return mapa
 
 
+def hora_do_site(tp: str, jogos: list[dict], r: dict) -> None:
+    """D-251 (26/12/2026): a hora de início do site da liga (pfl.uz, em UTC; 2018 a 2026) só onde o calendário do
+    transfermarkt (extrair_tm_hora.py) dá a mesma, ao minuto; nos outros jogos com hora no site, sem hora, com a nota;
+    fora de 12:00-23:00 em Tashkent (a hora de lançamento do resultado no site, 2020 e 2018), sempre sem hora e sem nota.
+    Aqui entram também os jogos do site ainda sem resultado lançado (0-0 sem nenhum lance, 2018 e 2020), que têm a hora
+    marcada: os nomes do site são ligados aos do pacote por votos do mesmo dia (sem o placar), e o jogo tem de ser o único
+    do par no dia, no site e no pacote. Como na conferência da revisão (revisao/RC6/AS7/hora_pfl_tm.py), o jogo do
+    transfermarkt tem o mesmo dia e o mesmo placar do pacote."""
+    tmh = F.tm_hora(tp)
+    pf = []
+    for p in F.pfl(tp):
+        if p["inicio_utc"]:
+            h = datetime.fromisoformat(p["inicio_utc"].replace("Z", "+00:00")) + timedelta(hours=FUSO)
+            pf.append(dict(p, data=h.date().isoformat(), hora=h.strftime("%H:%M"), utc=p["inicio_utc"][:16]))
+    if not pf or not tmh:
+        return
+    votos = defaultdict(Counter)
+    for p in pf:
+        for j in jogos:
+            if p["data"] == j["data"]:
+                votos[p["m"]][j["mandante"]] += 1
+                votos[p["v"]][j["visitante"]] += 1
+    mapa = {k: c.most_common(1)[0][0] for k, c in votos.items() if c.most_common(1)[0][1] >= 3}
+    if len(set(mapa.values())) != len(mapa):
+        raise SystemExit(f"{tp}: dois nomes do site da liga para o mesmo clube: {mapa}")
+    por_dia = defaultdict(list)
+    for p in pf:
+        if p["m"] in mapa and p["v"] in mapa:
+            por_dia[(mapa[p["m"]], mapa[p["v"]], p["data"])].append(p)
+    no_pacote = Counter((j["mandante"], j["visitante"], j["data"]) for j in jogos)
+    n = Counter()
+    for j in jogos:
+        chave = (j["mandante"], j["visitante"], j["data"])
+        ps = por_dia.get(chave, [])
+        if len(ps) != 1 or no_pacote[chave] != 1:
+            continue
+        p = ps[0]
+        if not 12 <= int(p["hora"][:2]) <= 23:
+            n["fora"] += 1
+            continue
+        ts = [t for t in tmh.get((j["mandante"], j["visitante"]), []) if (t["gm"], t["gv"]) == (j["gm"], j["gv"])
+              and _perto(j, t, 1)]
+        if any(t["utc"] == p["utc"] and t["data"] == j["data"] for t in ts):
+            j["hora"] = p["hora"]
+            n["igual"] += 1
+        elif ts:
+            t = min(ts, key=lambda t: t["data"] != j["data"])
+            th = datetime.fromisoformat(t["utc"]) + timedelta(hours=FUSO)
+            quando = f"{th:%H:%M}" if th.date().isoformat() == j["data"] else f"{th:%d/%m} às {th:%H:%M}"
+            j["obs"].append(f"hora: o site da liga e o transfermarkt discordam (site {p['hora']}, transfermarkt {quando}, hora "
+                            "de Tashkent; D-251)")
+            n["dif"] += 1
+        else:
+            j["obs"].append(f"hora: o transfermarkt não tem a hora do jogo para conferir a do site da liga ({p['hora']}, hora de "
+                            "Tashkent; D-251)")
+            n["sem"] += 1
+    r["obs"].append(f"hora de início pelo site da liga (pfl.uz) em {n['igual']} jogos, onde o transfermarkt dá a mesma (D-251); "
+                    f"sem hora em {n['dif']} em que os dois discordam, em {n['sem']} sem a hora do transfermarkt para conferir"
+                    + (f" e em {n['fora']} com a hora do site fora de 12:00-23:00 (hora de lançamento do resultado)" if n["fora"] else ""))
+
+
 def fontes_novas(tp: str, liga: list[dict], r: dict) -> None:
     """Pendências de fonte de 25/12/2026. 1) Site da liga (pfl.uz, baixar_pfl.py; 2016 e 2018 a 2026): no jogo casado
     (mesmo par, data até 7 dias) e com o mesmo placar, entram o estádio, o público (quando o pacote não tem), os cartões
-    e os autores (a hora do site não: UZB1-020, falta a decisão do Guilherme), quando o jogo ainda não tem e os gols do site
+    e os autores (a hora do site vai em hora_do_site, D-251), quando o jogo ainda não tem e os gols do site
     somam o placar lado a lado (gol contra: o site põe o clube do jogador; no pacote vai o clube que ganhou o gol).
     2) Transfermarkt (baixar_tm_gols.py; 2007 a 2026): os autores dos jogos que ainda ficam sem, só quando o placar é o
     do pacote e os gols contam o placar passo a passo até o placar final (como no ksa-1). Os autores da RSSSF ficam."""
@@ -482,7 +563,7 @@ def fontes_novas(tp: str, liga: list[dict], r: dict) -> None:
     mapa = _votos(pf, jogos) if pf else {}
     ext = [dict(p, mandante=mapa[p["m"]], visitante=mapa[p["v"]]) for p in pf if p["m"] in mapa and p["v"] in mapa]
     idx = casar(jogos, ext)
-    ok = dif = outra_data = hora = est = pub = cart = 0
+    ok = dif = outra_data = mesmo_dia = est = pub = cart = repetidos = 0
     cand = defaultdict(dict)   # id(jogo) -> {"pfl": gols, "tm": gols}: os autores de cada fonte que fecham com o placar
     for j in jogos:
         p = idx.get(id(j))
@@ -493,18 +574,24 @@ def fontes_novas(tp: str, liga: list[dict], r: dict) -> None:
             r["difs_fontes"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (site da liga {p['gm']}-{p['gv']})")
             continue
         ok += 1
-        if p["data"] == j["data"]:   # a hora do site fica fora até o Guilherme decidir (ver conferir_hora.py)
-            hora += 1
+        if p["data"] == j["data"]:
+            mesmo_dia += 1
         else:
             outra_data += 1
-        if p["estadio"]:
-            j["estadio"], est = p["estadio"], est + 1
+        if p["estadio"]:   # "Markaziy. Qarshi" (estádio. cidade, grafia do site) -> "Markaziy (Qarshi)" (RC5-318)
+            j["estadio"], est = re.sub(r"^(.+?)\. +(.+)$", r"\1 (\2)", p["estadio"].strip()), est + 1
         if p["publico"] and not j["publico"]:
             j["publico"], pub = p["publico"], pub + 1
         lados = (j["mandante"], j["visitante"])
         for l in p["lances"]:
             if l["tipo"] in PFL_CARTAO and l["lado"] and l["jogador"]:
                 mi, ac = _minuto(l["minuto"], l["acrescimo"])
+                # RC5-317: o mesmo cartão duas vezes no site (o lance repetido, ou o 2º amarelo, tipo 7, e o vermelho,
+                # tipo 5, no mesmo minuto): fica um (jogo, jogador, cor, minuto)
+                if any((x["jogador"], x["cor"], x["minuto"], x["acrescimo"]) == (l["jogador"], PFL_CARTAO[l["tipo"]], mi, ac)
+                       for x in j["cartoes"]):
+                    repetidos += 1
+                    continue
                 j["cartoes"].append({"clube": lados["mv".index(l["lado"])], "jogador": l["jogador"], "minuto": mi, "acrescimo": ac,
                                      "cor": PFL_CARTAO[l["tipo"]], "fonte": "site da liga (pfl.uz)"})
                 cart += 1
@@ -592,9 +679,12 @@ def fontes_novas(tp: str, liga: list[dict], r: dict) -> None:
                             "pelos jogos em que as duas fontes têm os gols")
     if pf:
         r["conf"]["site da liga"] = (ok, dif)
-        r["obs"].append(f"site da liga (pfl.uz): {ok} jogos com o mesmo placar ({dif} com outro); mesmo dia em {hora} (em {outra_data} o site dá "
-                        f"outro dia; a hora do site fica fora: UZB1-020), estádio em {est}, público em {pub}, {cart} "
-                        f"cartões e os autores de {com['pfl']} jogos")
+        r["obs"].append(f"site da liga (pfl.uz): {ok} jogos com o mesmo placar ({dif} com outro); mesmo dia em "
+                        f"{mesmo_dia} (em {outra_data} o site dá outro dia), estádio em {est}, "
+                        f"público em {pub}, {cart} cartões"
+                        + (f" ({repetidos} repetido(s) no site fora: o mesmo jogador, cor e minuto)" if repetidos else "")
+                        + f" e os autores de {com['pfl']} jogos")
+        hora_do_site(tp, jogos, r)
     if tm:
         r["conf"]["transfermarkt"] = (ok_tm, dif_tm)
         if com["tm"]:
@@ -791,10 +881,15 @@ def main() -> None:
                         por[g["jogador"]][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                achados = [(p_, c.most_common(1)[0][0]) for p_, c in por.items() if sum(c.values()) == topo]
+                # a 2ª fonte (D-75, RC5-316) e a grafia do pacote (RC5-318): a soma tem de dar o jogador e o número dela
+                seg = {n: (exib, g, f) for n, exib, g, f in SEGUNDA_FONTE.get(tp, [])}
+                if seg and (set(seg) != {p_ for p_, _ in achados} or any(g != topo for _, g, _ in seg.values())):
+                    raise SystemExit(f"{tp}: a soma dá {achados} com {topo} gols; SEGUNDA_FONTE dá {seg}")
+                for p_, c_ in achados:
+                    exib, _, f = seg.get(p_, (p_, None, ""))
+                    ar_l.append({"temporada": tp, "jogador": exib, "clube": c_, "gols": topo,
+                                 "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})" + (f" e {f}" if f else "")})
         n_liga = sum(1 for j in jogos if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

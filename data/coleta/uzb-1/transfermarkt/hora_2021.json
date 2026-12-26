@@ -1,0 +1,1822 @@
+[
+{
+"data": "2022-03-02",
+"hora": "14:30",
+"utc": "2022-03-02T13:30",
+"m": "Neftchi Fergana",
+"v": "FC Kokand 1912",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-02",
+"hora": "14:30",
+"utc": "2022-03-02T13:30",
+"m": "FC Olympic",
+"v": "Surkhon Termiz",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-03",
+"hora": "14:30",
+"utc": "2022-03-03T13:30",
+"m": "Bunyodkor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-03",
+"hora": "14:30",
+"utc": "2022-03-03T13:30",
+"m": "Dinamo Samarqand",
+"v": "Pakhtakor Tashkent",
+"rodada": 1,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-03-03",
+"hora": "14:30",
+"utc": "2022-03-03T13:30",
+"m": "Navbahor Namangan",
+"v": "Nasaf Qarshi",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-04",
+"hora": "14:30",
+"utc": "2022-03-04T13:30",
+"m": "FC Qizilqum ",
+"v": "Lokomotiv Tashkent",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-03-04",
+"hora": "14:30",
+"utc": "2022-03-04T13:30",
+"m": "Metallurg Bekabad",
+"v": "FC AGMK Olmaliq",
+"rodada": 1,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-09",
+"hora": "14:30",
+"utc": "2022-03-09T13:30",
+"m": "Nasaf Qarshi",
+"v": "Metallurg Bekabad",
+"rodada": 2,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-03-09",
+"hora": "14:30",
+"utc": "2022-03-09T13:30",
+"m": "FC Kokand 1912",
+"v": "FC Olympic",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-10",
+"hora": "14:30",
+"utc": "2022-03-10T13:30",
+"m": "Surkhon Termiz",
+"v": "Navbahor Namangan",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-03-10",
+"hora": "14:30",
+"utc": "2022-03-10T13:30",
+"m": "FC Qizilqum ",
+"v": "Bunyodkor Tashkent",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-03-10",
+"hora": "14:30",
+"utc": "2022-03-10T13:30",
+"m": "Pakhtakor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-11",
+"hora": "14:30",
+"utc": "2022-03-11T13:30",
+"m": "Sogdiana Jizzakh",
+"v": "Dinamo Samarqand",
+"rodada": 2,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-11",
+"hora": "14:30",
+"utc": "2022-03-11T13:30",
+"m": "Lokomotiv Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-03-16",
+"hora": "14:30",
+"utc": "2022-03-16T13:30",
+"m": "Metallurg Bekabad",
+"v": "Surkhon Termiz",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-16",
+"hora": "14:30",
+"utc": "2022-03-16T13:30",
+"m": "FC Olympic",
+"v": "Pakhtakor Tashkent",
+"rodada": 3,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-03-17",
+"hora": "14:30",
+"utc": "2022-03-17T13:30",
+"m": "Dinamo Samarqand",
+"v": "FC Qizilqum ",
+"rodada": 3,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-03-17",
+"hora": "14:30",
+"utc": "2022-03-17T13:30",
+"m": "Navbahor Namangan",
+"v": "FC Kokand 1912",
+"rodada": 3,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-03-18",
+"hora": "14:30",
+"utc": "2022-03-18T13:30",
+"m": "Bunyodkor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-03-18",
+"hora": "14:30",
+"utc": "2022-03-18T13:30",
+"m": "Neftchi Fergana",
+"v": "Sogdiana Jizzakh",
+"rodada": 3,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-06-26",
+"hora": "17:00",
+"utc": "2022-06-26T15:00",
+"m": "FC AGMK Olmaliq",
+"v": "Nasaf Qarshi",
+"rodada": 3,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-03-31",
+"hora": "14:30",
+"utc": "2022-03-31T12:30",
+"m": "FC Kokand 1912",
+"v": "Metallurg Bekabad",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-03-31",
+"hora": "15:00",
+"utc": "2022-03-31T13:00",
+"m": "Bunyodkor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 4,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-04-01",
+"hora": "14:30",
+"utc": "2022-04-01T12:30",
+"m": "Surkhon Termiz",
+"v": "FC AGMK Olmaliq",
+"rodada": 4,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-04-01",
+"hora": "14:30",
+"utc": "2022-04-01T12:30",
+"m": "FC Qizilqum ",
+"v": "Neftchi Fergana",
+"rodada": 4,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-04-01",
+"hora": "15:00",
+"utc": "2022-04-01T13:00",
+"m": "Pakhtakor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 4,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-04-02",
+"hora": "14:30",
+"utc": "2022-04-02T12:30",
+"m": "Lokomotiv Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 4,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-04-02",
+"hora": "14:30",
+"utc": "2022-04-02T12:30",
+"m": "Sogdiana Jizzakh",
+"v": "FC Olympic",
+"rodada": 4,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-04-25",
+"hora": "15:20",
+"utc": "2022-04-25T13:20",
+"m": "Neftchi Fergana",
+"v": "Bunyodkor Tashkent",
+"rodada": 5,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-04-25",
+"hora": "15:30",
+"utc": "2022-04-25T13:30",
+"m": "Dinamo Samarqand",
+"v": "Lokomotiv Tashkent",
+"rodada": 5,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-04-26",
+"hora": "14:00",
+"utc": "2022-04-26T12:00",
+"m": "FC Olympic",
+"v": "FC Qizilqum ",
+"rodada": 5,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-04-26",
+"hora": "15:15",
+"utc": "2022-04-26T13:15",
+"m": "Navbahor Namangan",
+"v": "Sogdiana Jizzakh",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-04-27",
+"hora": "15:30",
+"utc": "2022-04-27T13:30",
+"m": "FC AGMK Olmaliq",
+"v": "FC Kokand 1912",
+"rodada": 5,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-07-04",
+"hora": "16:00",
+"utc": "2022-07-04T14:00",
+"m": "Metallurg Bekabad",
+"v": "Pakhtakor Tashkent",
+"rodada": 5,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-07-04",
+"hora": "17:00",
+"utc": "2022-07-04T15:00",
+"m": "Nasaf Qarshi",
+"v": "Surkhon Termiz",
+"rodada": 5,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-04-30",
+"hora": "14:00",
+"utc": "2022-04-30T12:00",
+"m": "Bunyodkor Tashkent",
+"v": "FC Olympic",
+"rodada": 6,
+"gm": 1,
+"gv": 5
+},
+{
+"data": "2022-04-30",
+"hora": "15:40",
+"utc": "2022-04-30T13:40",
+"m": "Dinamo Samarqand",
+"v": "Neftchi Fergana",
+"rodada": 6,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-01",
+"hora": "15:30",
+"utc": "2022-05-01T13:30",
+"m": "FC Qizilqum ",
+"v": "Navbahor Namangan",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-01",
+"hora": "15:30",
+"utc": "2022-05-01T13:30",
+"m": "Lokomotiv Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-01",
+"hora": "15:35",
+"utc": "2022-05-01T13:35",
+"m": "Sogdiana Jizzakh",
+"v": "Metallurg Bekabad",
+"rodada": 6,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-02",
+"hora": "15:30",
+"utc": "2022-05-02T13:30",
+"m": "Pakhtakor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 6,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-02",
+"hora": "15:30",
+"utc": "2022-05-02T13:30",
+"m": "FC Kokand 1912",
+"v": "Nasaf Qarshi",
+"rodada": 6,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-05-05",
+"hora": "15:00",
+"utc": "2022-05-05T13:00",
+"m": "Neftchi Fergana",
+"v": "Lokomotiv Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-05-05",
+"hora": "15:30",
+"utc": "2022-05-05T13:30",
+"m": "FC Olympic",
+"v": "Dinamo Samarqand",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-06",
+"hora": "15:00",
+"utc": "2022-05-06T13:00",
+"m": "Surkhon Termiz",
+"v": "FC Kokand 1912",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-05-06",
+"hora": "15:00",
+"utc": "2022-05-06T13:00",
+"m": "Metallurg Bekabad",
+"v": "FC Qizilqum ",
+"rodada": 7,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-06",
+"hora": "15:00",
+"utc": "2022-05-06T13:00",
+"m": "Navbahor Namangan",
+"v": "Bunyodkor Tashkent",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-07",
+"hora": "15:00",
+"utc": "2022-05-07T13:00",
+"m": "Nasaf Qarshi",
+"v": "Pakhtakor Tashkent",
+"rodada": 7,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-07",
+"hora": "15:00",
+"utc": "2022-05-07T13:00",
+"m": "FC AGMK Olmaliq",
+"v": "Sogdiana Jizzakh",
+"rodada": 7,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2022-05-10",
+"hora": "15:00",
+"utc": "2022-05-10T13:00",
+"m": "Bunyodkor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 8,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-10",
+"hora": "16:00",
+"utc": "2022-05-10T14:00",
+"m": "Neftchi Fergana",
+"v": "FC Olympic",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-11",
+"hora": "15:00",
+"utc": "2022-05-11T13:00",
+"m": "Dinamo Samarqand",
+"v": "Navbahor Namangan",
+"rodada": 8,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-05-11",
+"hora": "16:00",
+"utc": "2022-05-11T14:00",
+"m": "FC Qizilqum ",
+"v": "FC AGMK Olmaliq",
+"rodada": 8,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2022-05-11",
+"hora": "16:00",
+"utc": "2022-05-11T14:00",
+"m": "Lokomotiv Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-12",
+"hora": "16:00",
+"utc": "2022-05-12T14:00",
+"m": "Pakhtakor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-05-12",
+"hora": "16:00",
+"utc": "2022-05-12T14:00",
+"m": "Sogdiana Jizzakh",
+"v": "Nasaf Qarshi",
+"rodada": 8,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-16",
+"hora": "16:00",
+"utc": "2022-05-16T14:00",
+"m": "FC AGMK Olmaliq",
+"v": "Bunyodkor Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-16",
+"hora": "16:00",
+"utc": "2022-05-16T14:00",
+"m": "FC Olympic",
+"v": "Lokomotiv Tashkent",
+"rodada": 9,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-05-17",
+"hora": "16:00",
+"utc": "2022-05-17T14:00",
+"m": "Nasaf Qarshi",
+"v": "FC Qizilqum ",
+"rodada": 9,
+"gm": 5,
+"gv": 0
+},
+{
+"data": "2022-05-17",
+"hora": "16:00",
+"utc": "2022-05-17T14:00",
+"m": "Navbahor Namangan",
+"v": "Neftchi Fergana",
+"rodada": 9,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-05-17",
+"hora": "16:00",
+"utc": "2022-05-17T14:00",
+"m": "Metallurg Bekabad",
+"v": "Dinamo Samarqand",
+"rodada": 9,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-05-18",
+"hora": "13:45",
+"utc": "2022-05-18T11:45",
+"m": "FC Kokand 1912",
+"v": "Pakhtakor Tashkent",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-18",
+"hora": "13:45",
+"utc": "2022-05-18T11:45",
+"m": "Surkhon Termiz",
+"v": "Sogdiana Jizzakh",
+"rodada": 9,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2022-05-22",
+"hora": "15:00",
+"utc": "2022-05-22T13:00",
+"m": "Neftchi Fergana",
+"v": "Metallurg Bekabad",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-05-23",
+"hora": "16:00",
+"utc": "2022-05-23T14:00",
+"m": "Lokomotiv Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 10,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-05-23",
+"hora": "16:00",
+"utc": "2022-05-23T14:00",
+"m": "FC Qizilqum ",
+"v": "Surkhon Termiz",
+"rodada": 10,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-23",
+"hora": "16:00",
+"utc": "2022-05-23T14:00",
+"m": "Dinamo Samarqand",
+"v": "FC AGMK Olmaliq",
+"rodada": 10,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-05-24",
+"hora": "16:00",
+"utc": "2022-05-24T14:00",
+"m": "Sogdiana Jizzakh",
+"v": "FC Kokand 1912",
+"rodada": 10,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-05-24",
+"hora": "16:00",
+"utc": "2022-05-24T14:00",
+"m": "Bunyodkor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 10,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2022-07-05",
+"hora": "17:00",
+"utc": "2022-07-05T15:00",
+"m": "FC Olympic",
+"v": "Navbahor Namangan",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-05-27",
+"hora": "16:00",
+"utc": "2022-05-27T14:00",
+"m": "Navbahor Namangan",
+"v": "Lokomotiv Tashkent",
+"rodada": 11,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-05-27",
+"hora": "16:00",
+"utc": "2022-05-27T14:00",
+"m": "FC AGMK Olmaliq",
+"v": "Neftchi Fergana",
+"rodada": 11,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-05-28",
+"hora": "16:00",
+"utc": "2022-05-28T14:00",
+"m": "FC Kokand 1912",
+"v": "FC Qizilqum ",
+"rodada": 11,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-05-29",
+"hora": "16:00",
+"utc": "2022-05-29T14:00",
+"m": "Surkhon Termiz",
+"v": "Bunyodkor Tashkent",
+"rodada": 11,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-06-26",
+"hora": "16:00",
+"utc": "2022-06-26T14:00",
+"m": "Metallurg Bekabad",
+"v": "FC Olympic",
+"rodada": 11,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-08-06",
+"hora": "16:00",
+"utc": "2022-08-06T14:00",
+"m": "Sogdiana Jizzakh",
+"v": "Pakhtakor Tashkent",
+"rodada": 11,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-08-07",
+"hora": "16:00",
+"utc": "2022-08-07T14:00",
+"m": "Dinamo Samarqand",
+"v": "Nasaf Qarshi",
+"rodada": 11,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2022-06-17",
+"hora": "17:00",
+"utc": "2022-06-17T15:00",
+"m": "Lokomotiv Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-06-18",
+"hora": "17:00",
+"utc": "2022-06-18T15:00",
+"m": "Dinamo Samarqand",
+"v": "Surkhon Termiz",
+"rodada": 12,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-06-21",
+"hora": "17:00",
+"utc": "2022-06-21T15:00",
+"m": "Bunyodkor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-06-21",
+"hora": "17:00",
+"utc": "2022-06-21T15:00",
+"m": "Navbahor Namangan",
+"v": "Metallurg Bekabad",
+"rodada": 12,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-06-22",
+"hora": "17:00",
+"utc": "2022-06-22T15:00",
+"m": "Neftchi Fergana",
+"v": "Nasaf Qarshi",
+"rodada": 12,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-06-22",
+"hora": "17:00",
+"utc": "2022-06-22T15:00",
+"m": "FC Olympic",
+"v": "FC AGMK Olmaliq",
+"rodada": 12,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-06-23",
+"hora": "17:00",
+"utc": "2022-06-23T15:00",
+"m": "FC Qizilqum ",
+"v": "Pakhtakor Tashkent",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-06-28",
+"hora": "17:00",
+"utc": "2022-06-28T15:00",
+"m": "FC Kokand 1912",
+"v": "Dinamo Samarqand",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-06-29",
+"hora": "16:00",
+"utc": "2022-06-29T14:00",
+"m": "Surkhon Termiz",
+"v": "Neftchi Fergana",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-06-29",
+"hora": "17:00",
+"utc": "2022-06-29T15:00",
+"m": "Pakhtakor Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 13,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2022-06-30",
+"hora": "16:00",
+"utc": "2022-06-30T14:00",
+"m": "Metallurg Bekabad",
+"v": "Lokomotiv Tashkent",
+"rodada": 13,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-06-30",
+"hora": "17:00",
+"utc": "2022-06-30T15:00",
+"m": "Nasaf Qarshi",
+"v": "FC Olympic",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-07-01",
+"hora": "17:00",
+"utc": "2022-07-01T15:00",
+"m": "FC AGMK Olmaliq",
+"v": "Navbahor Namangan",
+"rodada": 13,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-07-05",
+"hora": "16:00",
+"utc": "2022-07-05T14:00",
+"m": "Sogdiana Jizzakh",
+"v": "FC Qizilqum ",
+"rodada": 13,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2022-08-01",
+"hora": "15:00",
+"utc": "2022-08-01T13:00",
+"m": "Surkhon Termiz",
+"v": "FC Olympic",
+"rodada": 14,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2022-08-01",
+"hora": "17:00",
+"utc": "2022-08-01T15:00",
+"m": "Pakhtakor Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 14,
+"gm": 3,
+"gv": 2
+},
+{
+"data": "2022-08-01",
+"hora": "17:00",
+"utc": "2022-08-01T15:00",
+"m": "Sogdiana Jizzakh",
+"v": "Bunyodkor Tashkent",
+"rodada": 14,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-08-02",
+"hora": "16:00",
+"utc": "2022-08-02T14:00",
+"m": "FC Kokand 1912",
+"v": "Neftchi Fergana",
+"rodada": 14,
+"gm": 3,
+"gv": 3
+},
+{
+"data": "2022-08-02",
+"hora": "17:00",
+"utc": "2022-08-02T15:00",
+"m": "Nasaf Qarshi",
+"v": "Navbahor Namangan",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-08-03",
+"hora": "16:00",
+"utc": "2022-08-03T14:00",
+"m": "FC AGMK Olmaliq",
+"v": "Metallurg Bekabad",
+"rodada": 14,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-08-03",
+"hora": "17:00",
+"utc": "2022-08-03T15:00",
+"m": "Lokomotiv Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-08-10",
+"hora": "16:00",
+"utc": "2022-08-10T14:00",
+"m": "FC AGMK Olmaliq",
+"v": "Lokomotiv Tashkent",
+"rodada": 15,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-08-10",
+"hora": "17:00",
+"utc": "2022-08-10T15:00",
+"m": "Bunyodkor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-08-11",
+"hora": "16:00",
+"utc": "2022-08-11T14:00",
+"m": "Dinamo Samarqand",
+"v": "Sogdiana Jizzakh",
+"rodada": 15,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-08-11",
+"hora": "16:00",
+"utc": "2022-08-11T14:00",
+"m": "FC Olympic",
+"v": "FC Kokand 1912",
+"rodada": 15,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-08-11",
+"hora": "17:00",
+"utc": "2022-08-11T15:00",
+"m": "Navbahor Namangan",
+"v": "Surkhon Termiz",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-08-12",
+"hora": "16:00",
+"utc": "2022-08-12T14:00",
+"m": "Neftchi Fergana",
+"v": "Pakhtakor Tashkent",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-08-12",
+"hora": "16:00",
+"utc": "2022-08-12T14:00",
+"m": "Metallurg Bekabad",
+"v": "Nasaf Qarshi",
+"rodada": 15,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-08-16",
+"hora": "16:00",
+"utc": "2022-08-16T14:00",
+"m": "FC Kokand 1912",
+"v": "Navbahor Namangan",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-08-16",
+"hora": "17:00",
+"utc": "2022-08-16T15:00",
+"m": "Lokomotiv Tashkent",
+"v": "Bunyodkor Tashkent",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-08-17",
+"hora": "16:00",
+"utc": "2022-08-17T14:00",
+"m": "Pakhtakor Tashkent",
+"v": "FC Olympic",
+"rodada": 16,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-08-17",
+"hora": "17:00",
+"utc": "2022-08-17T15:00",
+"m": "Nasaf Qarshi",
+"v": "FC AGMK Olmaliq",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-08-18",
+"hora": "16:00",
+"utc": "2022-08-18T14:00",
+"m": "Surkhon Termiz",
+"v": "Metallurg Bekabad",
+"rodada": 16,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-08-18",
+"hora": "17:00",
+"utc": "2022-08-18T15:00",
+"m": "FC Qizilqum ",
+"v": "Dinamo Samarqand",
+"rodada": 16,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2022-09-13",
+"hora": "14:00",
+"utc": "2022-09-13T12:00",
+"m": "Sogdiana Jizzakh",
+"v": "Neftchi Fergana",
+"rodada": 16,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-08-28",
+"hora": "14:00",
+"utc": "2022-08-28T12:00",
+"m": "Dinamo Samarqand",
+"v": "Bunyodkor Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-08-28",
+"hora": "14:00",
+"utc": "2022-08-28T12:00",
+"m": "Navbahor Namangan",
+"v": "Pakhtakor Tashkent",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-08-29",
+"hora": "14:00",
+"utc": "2022-08-29T12:00",
+"m": "Nasaf Qarshi",
+"v": "Lokomotiv Tashkent",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-08-29",
+"hora": "14:00",
+"utc": "2022-08-29T12:00",
+"m": "Neftchi Fergana",
+"v": "FC Qizilqum ",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-08-29",
+"hora": "14:00",
+"utc": "2022-08-29T12:00",
+"m": "FC Olympic",
+"v": "Sogdiana Jizzakh",
+"rodada": 17,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-08-29",
+"hora": "14:00",
+"utc": "2022-08-29T12:00",
+"m": "FC AGMK Olmaliq",
+"v": "Surkhon Termiz",
+"rodada": 17,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-08-30",
+"hora": "14:00",
+"utc": "2022-08-30T12:00",
+"m": "Metallurg Bekabad",
+"v": "FC Kokand 1912",
+"rodada": 17,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-09-08",
+"hora": "14:00",
+"utc": "2022-09-08T12:00",
+"m": "FC Qizilqum ",
+"v": "FC Olympic",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-08",
+"hora": "14:00",
+"utc": "2022-09-08T12:00",
+"m": "Bunyodkor Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 18,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-09-09",
+"hora": "14:00",
+"utc": "2022-09-09T12:00",
+"m": "FC Kokand 1912",
+"v": "FC AGMK Olmaliq",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-09-09",
+"hora": "14:00",
+"utc": "2022-09-09T12:00",
+"m": "Pakhtakor Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 18,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-10",
+"hora": "14:00",
+"utc": "2022-09-10T12:00",
+"m": "Sogdiana Jizzakh",
+"v": "Navbahor Namangan",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-09-10",
+"hora": "14:00",
+"utc": "2022-09-10T12:00",
+"m": "Surkhon Termiz",
+"v": "Nasaf Qarshi",
+"rodada": 18,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-09-10",
+"hora": "14:00",
+"utc": "2022-09-10T12:00",
+"m": "Lokomotiv Tashkent",
+"v": "Dinamo Samarqand",
+"rodada": 18,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-09-15",
+"hora": "14:00",
+"utc": "2022-09-15T12:00",
+"m": "FC AGMK Olmaliq",
+"v": "Pakhtakor Tashkent",
+"rodada": 19,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-09-15",
+"hora": "14:00",
+"utc": "2022-09-15T12:00",
+"m": "FC Olympic",
+"v": "Bunyodkor Tashkent",
+"rodada": 19,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-09-16",
+"hora": "14:00",
+"utc": "2022-09-16T12:00",
+"m": "Nasaf Qarshi",
+"v": "FC Kokand 1912",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-16",
+"hora": "14:00",
+"utc": "2022-09-16T12:00",
+"m": "Navbahor Namangan",
+"v": "FC Qizilqum ",
+"rodada": 19,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-09-17",
+"hora": "14:00",
+"utc": "2022-09-17T12:00",
+"m": "Surkhon Termiz",
+"v": "Lokomotiv Tashkent",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-18",
+"hora": "14:00",
+"utc": "2022-09-18T12:00",
+"m": "Neftchi Fergana",
+"v": "Dinamo Samarqand",
+"rodada": 19,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2022-09-18",
+"hora": "14:00",
+"utc": "2022-09-18T12:00",
+"m": "Metallurg Bekabad",
+"v": "Sogdiana Jizzakh",
+"rodada": 19,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-09-29",
+"hora": "15:30",
+"utc": "2022-09-29T13:30",
+"m": "FC Qizilqum ",
+"v": "Metallurg Bekabad",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-09-30",
+"hora": "15:30",
+"utc": "2022-09-30T13:30",
+"m": "Sogdiana Jizzakh",
+"v": "FC AGMK Olmaliq",
+"rodada": 20,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-10-01",
+"hora": "14:30",
+"utc": "2022-10-01T12:30",
+"m": "Bunyodkor Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 20,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-10-02",
+"hora": "13:00",
+"utc": "2022-10-02T11:00",
+"m": "Dinamo Samarqand",
+"v": "FC Olympic",
+"rodada": 20,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-02",
+"hora": "14:00",
+"utc": "2022-10-02T12:00",
+"m": "Pakhtakor Tashkent",
+"v": "Nasaf Qarshi",
+"rodada": 20,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-10-03",
+"hora": "14:30",
+"utc": "2022-10-03T12:30",
+"m": "FC Kokand 1912",
+"v": "Surkhon Termiz",
+"rodada": 20,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2022-10-03",
+"hora": "15:30",
+"utc": "2022-10-03T13:30",
+"m": "Lokomotiv Tashkent",
+"v": "Neftchi Fergana",
+"rodada": 20,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-10-07",
+"hora": "14:30",
+"utc": "2022-10-07T12:30",
+"m": "Metallurg Bekabad",
+"v": "Bunyodkor Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-08",
+"hora": "14:00",
+"utc": "2022-10-08T12:00",
+"m": "FC Kokand 1912",
+"v": "Lokomotiv Tashkent",
+"rodada": 21,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2022-10-08",
+"hora": "15:00",
+"utc": "2022-10-08T13:00",
+"m": "FC AGMK Olmaliq",
+"v": "FC Qizilqum ",
+"rodada": 21,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-10-08",
+"hora": "15:00",
+"utc": "2022-10-08T13:00",
+"m": "FC Olympic",
+"v": "Neftchi Fergana",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-09",
+"hora": "13:00",
+"utc": "2022-10-09T11:00",
+"m": "Surkhon Termiz",
+"v": "Pakhtakor Tashkent",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-09",
+"hora": "14:00",
+"utc": "2022-10-09T12:00",
+"m": "Navbahor Namangan",
+"v": "Dinamo Samarqand",
+"rodada": 21,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-10-09",
+"hora": "15:00",
+"utc": "2022-10-09T13:00",
+"m": "Nasaf Qarshi",
+"v": "Sogdiana Jizzakh",
+"rodada": 21,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-17",
+"hora": "14:00",
+"utc": "2022-10-17T12:00",
+"m": "Dinamo Samarqand",
+"v": "Metallurg Bekabad",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-10-17",
+"hora": "14:00",
+"utc": "2022-10-17T12:00",
+"m": "Lokomotiv Tashkent",
+"v": "FC Olympic",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-18",
+"hora": "14:00",
+"utc": "2022-10-18T12:00",
+"m": "Neftchi Fergana",
+"v": "Navbahor Namangan",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-18",
+"hora": "14:00",
+"utc": "2022-10-18T12:00",
+"m": "Pakhtakor Tashkent",
+"v": "FC Kokand 1912",
+"rodada": 22,
+"gm": 5,
+"gv": 2
+},
+{
+"data": "2022-10-18",
+"hora": "14:00",
+"utc": "2022-10-18T12:00",
+"m": "Sogdiana Jizzakh",
+"v": "Surkhon Termiz",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-10-19",
+"hora": "15:30",
+"utc": "2022-10-19T13:30",
+"m": "FC Qizilqum ",
+"v": "Nasaf Qarshi",
+"rodada": 22,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2022-10-19",
+"hora": "15:30",
+"utc": "2022-10-19T13:30",
+"m": "Bunyodkor Tashkent",
+"v": "FC AGMK Olmaliq",
+"rodada": 22,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-10-24",
+"hora": "14:00",
+"utc": "2022-10-24T12:00",
+"m": "Pakhtakor Tashkent",
+"v": "Lokomotiv Tashkent",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-10-24",
+"hora": "14:00",
+"utc": "2022-10-24T12:00",
+"m": "Surkhon Termiz",
+"v": "FC Qizilqum ",
+"rodada": 23,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-10-25",
+"hora": "14:00",
+"utc": "2022-10-25T12:00",
+"m": "Navbahor Namangan",
+"v": "FC Olympic",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-25",
+"hora": "14:00",
+"utc": "2022-10-25T12:00",
+"m": "Metallurg Bekabad",
+"v": "Neftchi Fergana",
+"rodada": 23,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-10-26",
+"hora": "14:00",
+"utc": "2022-10-26T12:00",
+"m": "Nasaf Qarshi",
+"v": "Bunyodkor Tashkent",
+"rodada": 23,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-10-26",
+"hora": "15:30",
+"utc": "2022-10-26T13:30",
+"m": "FC Kokand 1912",
+"v": "Sogdiana Jizzakh",
+"rodada": 23,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-10-26",
+"hora": "15:30",
+"utc": "2022-10-26T13:30",
+"m": "FC AGMK Olmaliq",
+"v": "Dinamo Samarqand",
+"rodada": 23,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2022-11-02",
+"hora": "14:30",
+"utc": "2022-11-02T13:30",
+"m": "FC Olympic",
+"v": "Metallurg Bekabad",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-11-02",
+"hora": "14:30",
+"utc": "2022-11-02T13:30",
+"m": "FC Qizilqum ",
+"v": "FC Kokand 1912",
+"rodada": 24,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2022-11-02",
+"hora": "14:30",
+"utc": "2022-11-02T13:30",
+"m": "Neftchi Fergana",
+"v": "FC AGMK Olmaliq",
+"rodada": 24,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2022-11-02",
+"hora": "14:30",
+"utc": "2022-11-02T13:30",
+"m": "Pakhtakor Tashkent",
+"v": "Sogdiana Jizzakh",
+"rodada": 24,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-11-03",
+"hora": "13:00",
+"utc": "2022-11-03T12:00",
+"m": "Bunyodkor Tashkent",
+"v": "Surkhon Termiz",
+"rodada": 24,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-11-03",
+"hora": "13:00",
+"utc": "2022-11-03T12:00",
+"m": "Nasaf Qarshi",
+"v": "Dinamo Samarqand",
+"rodada": 24,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2022-11-03",
+"hora": "14:30",
+"utc": "2022-11-03T13:30",
+"m": "Lokomotiv Tashkent",
+"v": "Navbahor Namangan",
+"rodada": 24,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-11-07",
+"hora": "10:00",
+"utc": "2022-11-07T09:00",
+"m": "Surkhon Termiz",
+"v": "Dinamo Samarqand",
+"rodada": 25,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2022-11-07",
+"hora": "12:15",
+"utc": "2022-11-07T11:15",
+"m": "FC Kokand 1912",
+"v": "Bunyodkor Tashkent",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-11-07",
+"hora": "12:15",
+"utc": "2022-11-07T11:15",
+"m": "FC AGMK Olmaliq",
+"v": "FC Olympic",
+"rodada": 25,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2022-11-07",
+"hora": "12:15",
+"utc": "2022-11-07T11:15",
+"m": "Sogdiana Jizzakh",
+"v": "Lokomotiv Tashkent",
+"rodada": 25,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2022-11-07",
+"hora": "14:30",
+"utc": "2022-11-07T13:30",
+"m": "Pakhtakor Tashkent",
+"v": "FC Qizilqum ",
+"rodada": 25,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2022-11-07",
+"hora": "14:30",
+"utc": "2022-11-07T13:30",
+"m": "Nasaf Qarshi",
+"v": "Neftchi Fergana",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-11-07",
+"hora": "14:30",
+"utc": "2022-11-07T13:30",
+"m": "Metallurg Bekabad",
+"v": "Navbahor Namangan",
+"rodada": 25,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "FC Qizilqum ",
+"v": "Sogdiana Jizzakh",
+"rodada": 26,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "Bunyodkor Tashkent",
+"v": "Pakhtakor Tashkent",
+"rodada": 26,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "Neftchi Fergana",
+"v": "Surkhon Termiz",
+"rodada": 26,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "FC Olympic",
+"v": "Nasaf Qarshi",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "Navbahor Namangan",
+"v": "FC AGMK Olmaliq",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "Lokomotiv Tashkent",
+"v": "Metallurg Bekabad",
+"rodada": 26,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2022-11-12",
+"hora": "13:00",
+"utc": "2022-11-12T12:00",
+"m": "Dinamo Samarqand",
+"v": "FC Kokand 1912",
+"rodada": 26,
+"gm": 2,
+"gv": 0
+}
+]

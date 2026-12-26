@@ -55,8 +55,10 @@ dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994,
 "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a
 marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF
 conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024, e em 2003 a lista de artilheiros da RSSSF
-(`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); nas outras, a soma dos gols com autor quando ao
-menos 95% dos gols têm autor.
+(`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); em 2017 as Wikipédias ru e
+en (Bikmaev, 27; a soma do transfermarkt dá 26; RC5-316); nas outras, a soma dos gols com autor quando ao menos 95% dos
+gols têm autor, com a Wikipédia ru/en como 2ª fonte em 2009, 2010, 2013, 2014, 2015, 2019, 2020 e 2021
+(explicacoes.SEGUNDA_FONTE; uma grafia só por jogador: Dragan Ćeran, Igor Sergeyev; RC5-318).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (em 1992, 1994 e 1995 com os jogos dados sem gols, como
 a RSSSF conta; em 2018, a da primeira fase); a tabela da RSSSF contra a da Wikipédia; os placares do ogol contra os da
@@ -64,15 +66,18 @@ RSSSF e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 0 (). **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1,
 2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2), os 224 das
-rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
+rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995, o jogo dado Nurafshon 0-3 Neftchi e o
+Academia 2-1 Pakhtakor de 2001, adiado, que a página põe no dia de outro jogo do Academia: RC5-319).
 
-**Hora:** nenhuma. A do ogol não é a hora local (a diferença para a Wikipédia ru muda por temporada; UZB1-020) e saiu
-por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida. O site da liga (pfl.uz) tem
-a hora de início (UTC, de 2018 em diante), mas a conferência com as páginas de temporada do Bunyodkor e do Pakhtakor na
-Wikipédia en (`coleta/uzb-1/conferir_hora.py`, 25/12/2026) dá só cerca de 85% de horas iguais, e o site tem horas de
-lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
+**Hora:** 1408 jogos, de 2018 a 2026, pela hora de início do site da liga (pfl.uz, em UTC, passada para a de Tashkent,
+UTC+5), só onde o calendário do transfermarkt dá a mesma hora (D-251, 26/12/2026; `coleta/uzb-1/extrair_tm_hora.py`,
+`data/coleta/uzb-1/transfermarkt/hora_<ano - 1>.json`; a conferência da revisão é `revisao/RC6/AS7/hora_pfl_tm.py`). Nos
+outros jogos com hora no site, sem hora, com a nota "hora: o site da liga e o transfermarkt discordam" (ou "o
+transfermarkt não tem a hora do jogo", nos da segunda fase de 2018, que a página dele não tem); com a hora do site fora
+de 12:00-23:00 (a de lançamento do resultado, 2020), sempre sem hora. A do ogol não é a hora local (UZB1-020) e saiu por
+decisão do Guilherme de 24/12/2026.
 
-**Resumo:** 7902 jogos, 16264 gols com autor (RSSSF 10030, transfermarkt 4746, site da liga (pfl.uz) 1488); 6108 cartões (site da liga); estádio em 1531 jogos.
+**Resumo:** 7902 jogos, 16264 gols com autor (RSSSF 10030, transfermarkt 4746, site da liga (pfl.uz) 1488); 6095 cartões (site da liga); estádio em 1531 jogos.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -185,7 +190,7 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: RSSSF e Wikipédia ru.
-- "Surkhon +:- Semurg" (vitória dada sem placar) fica 3-0; a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols; o Academia tem dois jogos na rodada 33 (Academia 2-1 Pakhtakor e Bukhoro 0-2 Academia), os dois com a data dela, 07/11 (um deles é jogo adiado, sem a data na RSSSF).
+- "Surkhon +:- Semurg" (vitória dada sem placar) fica 3-0; a tabela da RSSSF conta os jogos dados (W.O., "awarded") sem os gols: o pacote fica com o placar dado (3-0) e a conferência da tabela conta esses jogos sem gols; o Academia tem dois jogos na rodada 33 [Nov 7] (Academia 2-1 Pakhtakor e Bukhoro 0-2 Academia): o Bukhoro x Academia fica em 07/11 (a Wikipédia ru dá o mesmo dia) e o Academia x Pakhtakor, adiado da rodada 26, sem data (RSSSF_JOGO).
 - página da RSSSF corrigida: "Zarafshon 0.2 Pakhtakor" vira "Zarafshon 0-2 Pakhtakor" (a RSSSF (oez01, rodada 17) escreve o placar com ponto ("0.2"); com 0-2 a tabela da RSSSF fecha para os dois clubes).
 - página da RSSSF corrigida: "Semurg 0-2 Nawbahor / Traktor ???" vira "Traktor ???" (a RSSSF repete na rodada 2 o "Semurg 0-2 Nawbahor" da rodada 1 (a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt): um Angren 0:2 Navbahor só; o outro jogo do par é Navbahor 6:1 Angren, na rodada 36): a linha repetida sai).
 - página da RSSSF corrigida: "Pakhtakor 3-1 Nawbahor" vira "Traktor 3-1 Nawbahor" (rodada 10: a RSSSF dá "Pakhtakor 3-1 Nawbahor", mas o Pakhtakor tem o "Turon ppd Pakhtakor" na mesma rodada e o Pakhtakor 2-1 Nawbahor na 34, e o Traktor não joga na rodada 10; a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Traktor 3:1 Navbahor).
@@ -193,6 +198,7 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - página da RSSSF corrigida: "Zarafshon 3-2 Kimyogar" vira "Zarafshon 2-3 Kimyogar" (rodada 26: a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Zarafshon 2:3 Kimyogar, e a tabela da RSSSF fecha com 2-3 para os dois).
 - página da RSSSF corrigida: "Dustlik 3-2 Turon" vira "Turon 4-3 Dustlik" (rodada 26: a RSSSF dá "Dustlik 3-2 Turon", o 2º Dustlik x Turon em casa (o 1º é o 4-1 da rodada 12); a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Orol 4:3 Dustlik, e com ele a tabela da RSSSF fecha para os dois).
 - página da RSSSF corrigida: "Zarafshon 0-3 Nasaf" vira "Zarafshon 1-3 Nasaf" (rodada 6: a matriz de resultados da Wikipédia ru (D-136; revisao/UZB1/caso2001.txt) tem Zarafshon 1:3 Nasaf (o Nasaf 3:0 Zarafshon é o do returno); com 1-3 a tabela da RSSSF fecha para o Zarafshon).
+- Akademiya Tashkent x Pakhtakor (2001-11-07): corrigido: jogo adiado da rodada 26 [Sep 11] (RSSSF oez01: "Pakhtakor ppd Academia"), que a página põe na rodada 33 [Nov 7], com o Bukhoro 0-2 Academia no mesmo dia; a lista de jogos da Wikipédia ru 2001 dá o Bukhara 0:2 Akademiya em 07/11 e não tem este jogo: fica sem data (a página põe os dois em 07/11).
 - 12 jogo(s) da matriz de resultados da Wikipédia ru, sem data (a RSSSF não tem; D-136): com eles e os jogos trocados corrigidos (CONSERTA_TEXTO) a tabela dos jogos fecha com a da RSSSF em 17 dos 18 clubes; o Nasaf fica com 80-45 (a RSSSF dá 82-47; a matriz da Wikipédia ru também dá 80-45).
 - Diferenças: tabela, Nasaf: RSSSF {'jogos': 34, 'vitorias': 22, 'empates': 5, 'derrotas': 7, 'gols_pro': 82, 'gols_contra': 47}, jogos {'jogos': 34, 'vitorias': 22, 'empates': 5, 'derrotas': 7, 'gols_pro': 80, 'gols_contra': 45}.
 
@@ -337,7 +343,7 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - transfermarkt: 239 placares iguais, 1 diferentes.
 - Diferenças: 2015-09-12 Kokand 1912 2-1 Mash'al Mubarek (transfermarkt 2-2).
-- Artilheiro: Igor Sergeev (Pakhtakor), 24.
+- Artilheiro: Igor Sergeyev (Pakhtakor), 24.
 
 ### 2016
 
@@ -364,7 +370,7 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - autores dos gols de 219 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 233 placares iguais, 0 diferentes.
 - transfermarkt: 233 placares iguais, 0 diferentes.
-- Artilheiro: Marat Bikmaev (Lokomotiv Tashkent), 26.
+- Artilheiro: Marat Bikmaev (Lokomotiv Tashkent), 27.
 
 ### 2018
 
@@ -374,7 +380,8 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - OKMK x Nasaf: placar da RSSSF (o ogol dá 2-1).
 - 24 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - 15 gol(s) com o nome do jogador na grafia da fonte principal da temporada (transfermarkt), pelos jogos em que as duas fontes têm os gols.
-- site da liga (pfl.uz): 16 jogos com o mesmo placar (0 com outro); mesmo dia em 16 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 16, público em 5, 61 cartões e os autores de 13 jogos.
+- site da liga (pfl.uz): 16 jogos com o mesmo placar (0 com outro); mesmo dia em 16 (em 0 o site dá outro dia), estádio em 16, público em 5, 61 cartões e os autores de 13 jogos.
+- hora de início pelo site da liga (pfl.uz) em 119 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 9 em que os dois discordam, em 6 sem a hora do transfermarkt para conferir e em 1 com a hora do site fora de 12:00-23:00 (hora de lançamento do resultado).
 - autores dos gols de 106 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 132 placares iguais, 0 diferentes.
 - site da liga: 16 placares iguais, 0 diferentes.
@@ -392,13 +399,14 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - Bunyodkor x Bukhara: placar da RSSSF (o ogol dá 2-1).
 - Andijon x Qizilqum: placar da RSSSF (o ogol dá 0-0).
 - 8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
-- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 179 (em 3 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 182, público em 182, 711 cartões e os autores de 166 jogos.
+- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 179 (em 3 o site dá outro dia), estádio em 182, público em 182, 711 cartões e os autores de 166 jogos.
+- hora de início pelo site da liga (pfl.uz) em 152 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 27 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - Diferenças: 2019-05-10 Sogdiana Jizzakh 2-1 Andijon (Wikipédia 2-2).
-- Artilheiro: Dragan Cheran (Pakhtakor), 23.
+- Artilheiro: Dragan Ćeran (Pakhtakor), 23.
 
 ### 2020
 
@@ -406,33 +414,36 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - Jogos: ogol.
 - 115 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - 46 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols.
-- site da liga (pfl.uz): 143 jogos com o mesmo placar (8 com outro); mesmo dia em 142 (em 1 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 143, público em 55, 575 cartões e os autores de 130 jogos.
+- site da liga (pfl.uz): 143 jogos com o mesmo placar (8 com outro); mesmo dia em 142 (em 1 o site dá outro dia), estádio em 143, público em 55, 572 cartões (3 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 130 jogos.
+- hora de início pelo site da liga (pfl.uz) em 121 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 10 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir e em 38 com a hora do site fora de 12:00-23:00 (hora de lançamento do resultado).
 - autores dos gols de 36 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - site da liga: 143 placares iguais, 8 diferentes.
 - transfermarkt: 182 placares iguais, 0 diferentes.
 - Diferenças: 2020-03-14 Mash'al Mubarek 1-1 Qizilqum (Wikipédia 1-2); 2020-08-22 Metallurg Bekabad 1-2 Qizilqum (site da liga 1-1); 2020-08-26 Mash'al Mubarek 1-0 Bukhara (site da liga 0-0); 2020-08-29 Metallurg Bekabad 2-1 Mash'al Mubarek (site da liga 2-0); 2020-09-11 Bukhara 2-2 Kokand 1912 (site da liga 2-1); 2020-09-16 Kokand 1912 0-2 Metallurg Bekabad (site da liga 0-1); 2020-09-20 Bukhara 1-3 Lokomotiv Tashkent (site da liga 2-2); 2020-09-22 Bunyodkor 2-3 OKMK (site da liga 2-2); 2020-10-02 Nasaf 4-1 Mash'al Mubarek (site da liga 4-0).
-- Artilheiro: Dragan Cheran (Pakhtakor), 21.
+- Artilheiro: Dragan Ćeran (Pakhtakor), 20.
 
 ### 2021
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 10 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols.
-- site da liga (pfl.uz): 175 jogos com o mesmo placar (0 com outro); mesmo dia em 174 (em 1 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 173, público em 133, 837 cartões e os autores de 156 jogos.
+- site da liga (pfl.uz): 175 jogos com o mesmo placar (0 com outro); mesmo dia em 174 (em 1 o site dá outro dia), estádio em 173, público em 133, 832 cartões (5 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 156 jogos.
+- hora de início pelo site da liga (pfl.uz) em 150 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 24 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - autores dos gols de 7 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 175 placares iguais, 0 diferentes.
 - transfermarkt: 182 placares iguais, 0 diferentes.
-- Artilheiro: Dragan Cheran (Pakhtakor), 16.
+- Artilheiro: Dragan Ćeran (Pakhtakor), 16.
 
 ### 2022
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
-- site da liga (pfl.uz): 181 jogos com o mesmo placar (0 com outro); mesmo dia em 178 (em 3 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 177, público em 0, 795 cartões e os autores de 1 jogos.
+- site da liga (pfl.uz): 181 jogos com o mesmo placar (0 com outro); mesmo dia em 178 (em 3 o site dá outro dia), estádio em 177, público em 0, 791 cartões (4 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 1 jogos.
+- hora de início pelo site da liga (pfl.uz) em 118 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 60 em que os dois discordam, em 1 sem a hora do transfermarkt para conferir.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 181 placares iguais, 0 diferentes.
@@ -445,7 +456,8 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - Formato: pontos corridos, 14 clubes.
 - Jogos: ogol.
 - 1 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
-- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 180, público em 0, 773 cartões e os autores de 1 jogos.
+- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia), estádio em 180, público em 0, 772 cartões (1 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 1 jogos.
+- hora de início pelo site da liga (pfl.uz) em 119 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 63 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -459,7 +471,8 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
 - 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - 53 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
-- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 182, público em 91, 714 cartões e os autores de 85 jogos.
+- site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia), estádio em 182, público em 91, 714 cartões e os autores de 85 jogos.
+- hora de início pelo site da liga (pfl.uz) em 169 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 13 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - RSSSF: 181 placares iguais, 0 diferentes.
 - Wikipédia: 157 placares iguais, 0 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -472,7 +485,8 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - Jogos: ogol.
 - 7 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - 2 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
-- site da liga (pfl.uz): 240 jogos com o mesmo placar (0 com outro); mesmo dia em 240 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 240, público em 0, 804 cartões e os autores de 1 jogos.
+- site da liga (pfl.uz): 240 jogos com o mesmo placar (0 com outro); mesmo dia em 240 (em 0 o site dá outro dia), estádio em 240, público em 0, 804 cartões e os autores de 1 jogos.
+- hora de início pelo site da liga (pfl.uz) em 221 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 19 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 239 placares iguais, 1 diferentes.
 - site da liga: 240 placares iguais, 0 diferentes.
@@ -485,7 +499,8 @@ lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
-- site da liga (pfl.uz): 239 jogos com o mesmo placar (0 com outro); mesmo dia em 239 (em 0 o site dá outro dia; a hora do site fica fora: UZB1-020), estádio em 238, público em 0, 838 cartões e os autores de 0 jogos.
+- site da liga (pfl.uz): 239 jogos com o mesmo placar (0 com outro); mesmo dia em 239 (em 0 o site dá outro dia), estádio em 238, público em 0, 838 cartões e os autores de 0 jogos.
+- hora de início pelo site da liga (pfl.uz) em 239 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 0 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - RSSSF: 239 placares iguais, 0 diferentes.
 - Wikipédia: 236 placares iguais, 4 diferentes.
 - site da liga: 239 placares iguais, 0 diferentes.

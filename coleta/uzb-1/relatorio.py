@@ -72,8 +72,10 @@ dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994,
 "Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a
 marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF
 conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024, e em 2003 a lista de artilheiros da RSSSF
-(`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); nas outras, a soma dos gols com autor quando ao
-menos 95% dos gols têm autor.
+(`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); em 2017 as Wikipédias ru e
+en (Bikmaev, 27; a soma do transfermarkt dá 26; RC5-316); nas outras, a soma dos gols com autor quando ao menos 95% dos
+gols têm autor, com a Wikipédia ru/en como 2ª fonte em 2009, 2010, 2013, 2014, 2015, 2019, 2020 e 2021
+(explicacoes.SEGUNDA_FONTE; uma grafia só por jogador: Dragan Ćeran, Igor Sergeyev; RC5-318).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (em 1992, 1994 e 1995 com os jogos dados sem gols, como
 a RSSSF conta; em 2018, a da primeira fase); a tabela da RSSSF contra a da Wikipédia; os placares do ogol contra os da
@@ -81,13 +83,16 @@ RSSSF e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** {sem_jogos}. **Jogos sem data:** os 90 da matriz da Wikipédia ru (1996 3, 1997 64, 1999 1,
 2000 10, 2001 12: os 11 que a RSSSF não tinha e o que ocupa o lugar da linha repetida da rodada 2), os {n_intervalo} das
-rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995 e o jogo dado Nurafshon 0-3 Neftchi).
+rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995, o jogo dado Nurafshon 0-3 Neftchi e o
+Academia 2-1 Pakhtakor de 2001, adiado, que a página põe no dia de outro jogo do Academia: RC5-319).
 
-**Hora:** nenhuma. A do ogol não é a hora local (a diferença para a Wikipédia ru muda por temporada; UZB1-020) e saiu
-por decisão do Guilherme de 24/12/2026; volta quando houver fonte com a hora local conferida. O site da liga (pfl.uz) tem
-a hora de início (UTC, de 2018 em diante), mas a conferência com as páginas de temporada do Bunyodkor e do Pakhtakor na
-Wikipédia en (`coleta/uzb-1/conferir_hora.py`, 25/12/2026) dá só cerca de 85% de horas iguais, e o site tem horas de
-lançamento ("00:16") em 2020: fica fora até o Guilherme decidir.
+**Hora:** {n_h} jogos, de 2018 a 2026, pela hora de início do site da liga (pfl.uz, em UTC, passada para a de Tashkent,
+UTC+5), só onde o calendário do transfermarkt dá a mesma hora (D-251, 26/12/2026; `coleta/uzb-1/extrair_tm_hora.py`,
+`data/coleta/uzb-1/transfermarkt/hora_<ano - 1>.json`; a conferência da revisão é `revisao/RC6/AS7/hora_pfl_tm.py`). Nos
+outros jogos com hora no site, sem hora, com a nota "hora: o site da liga e o transfermarkt discordam" (ou "o
+transfermarkt não tem a hora do jogo", nos da segunda fase de 2018, que a página dele não tem); com a hora do site fora
+de 12:00-23:00 (a de lançamento do resultado, 2020), sempre sem hora. A do ogol não é a hora local (UZB1-020) e saiu por
+decisão do Guilherme de 24/12/2026.
 
 **Resumo:** {n_j} jogos, {n_g} gols com autor ({por_fonte}); {n_c} cartões (site da liga); estádio em {n_e} jogos.
 """
