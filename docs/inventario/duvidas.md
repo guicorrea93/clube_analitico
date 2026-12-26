@@ -1855,3 +1855,49 @@ Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvida
 - ARU: faltam o organizador da Koningin Juliana Beker (1949-1973) e da Koningin Wilhelmina Wisselbeker (1947-1948) e as últimas edições da A.V.B. Wisseltrofee (https://www.rsssf.org/tablesa/arubacuphist.html)
 - BON: o pacote bon-1 usa o código BOE, e este arquivo usa BON, como manda o formato. Não achei divisões de baixo (A-Klasse e B-Klasse são citadas na coleta, sem anos). A Day Cup (2022-2024) e o Torneo 60 Aña FFB 2020 (aniversário) ficaram fora (https://www.rsssf.org/tablesb/bonaire2023.html)
 - Fora do ar: https://www.rsssf.org/tablesg/guyfrchamp.html (erro 404: endereço errado, a página certa é tablesf/frguychamp.html, e usei a cópia que o projeto já tem).
+
+### Revisão das dúvidas do bloco 2 da CONCACAF (26/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `concacaf-bloco2-decisoes.md`, nesta pasta. O inventário foi de 3.271 para 3.243 competições, com 315
+partes; o bloco 2 ficou com 296 competições e 42 partes, e a CONCACAF inteira com 508 competições e 83 partes.
+- **Saíram:**
+  - por serem base (sub-23 para baixo, mesmo com acesso): a Tercera División de Guatemala (sub-20 desde 2022), o torneio
+    de reservas de El Salvador (juvenil) e a Segunda División de Expansión dominicana (sub-23);
+  - por serem amadoras sem acesso: o Inter-District amador de Belize, a Mid-South League e a Belmopan Second Division (a
+    Premier League of Belize é de franquias) e as Ligas Provinciales de Cuba;
+  - em Trinidad, a 2ª divisão e as 4 copas da liga de Port of Spain (de liga de cidade só entra a 1ª, como em
+    Port-au-Prince), o President's Cup de 1965-1972 e a Trinidad and Tobago Premier Soccer League (liga rival, que o
+    pacote tri-1 não conta);
+  - no Suriname, a liga da federação rival N.G.V.B., a Koningin Wilhelminabeker (copa militar da guerra) e a Competitie
+    Pontbuiten Voetbal Bond (repetida da de Wanica; a subdivisão SUR PON saiu junto);
+  - a Governor's Cup das Bermudas (só times militares) e a Digicel Cup de Cayman (repetida da CIFA President's Cup);
+  - o Waggy T Super Knockout de Granada (de promotor) e 5 copas de Barbados: o Championship Cup de 2026 (repetida da FA
+    Cup, que volta a ficar ativa) e 4 com nome de patrocinador e sem critério de vaga (Guinness Super 8, Carib/Multi-Choice,
+    Milisport e Capellisport);
+  - a Coupe Radio Caraïbes (edição única) e a liga, a copa e a Rencontre des Champions de Saint-Barthélemy (comitê
+    próprio, fora da CONCACAF e da FIFA, sem acesso a outra liga, como a KTFF; a subdivisão SMN BL saiu junto).
+- **Entraram:** a SVB Eerste Divisie como 2º nível do Suriname desde 2024 (a linha antiga virou SVB Hoofdklasse,
+  1923-2023); a CIFA Vice President's Cup de Cayman; a Heineken Challenge Cup de 2012 das Ilhas Virgens Britânicas.
+- **Partes novas:** a SVB Hoofdklasse na Suriname Major League e a SLFA President's Cup na SLFA First Division (o título de
+  2015); as duas já contadas nos pacotes sur-1 e lca-1.
+- **Renomeadas:** a Tercera División de Nicaragua virou Campeonato Nacional de Segunda División (3º nível); a Island League
+  de Belize, San Pedro Football Association First Division; a Bermuda Second Division, BFU Division Three (1967/68); o
+  Trophée du Conseil Général da Martinica, Trophée Yvon Lutbert (supercopa ativa).
+- **Níveis:** as ligas distritais de Belize vão ao 2º nível e ficam só de 1998 a 2003, quando davam acesso; a Belize City
+  First Division fica só até 1978, quando era o topo, e não é a mesma liga da BDFA; as ligas regionais de São Vicente, de
+  Bequia e de Mustique e a de Carriacou vão ao 3º nível; os distritos de Santa Lúcia vão ao 1º (sem liga nacional desde
+  2024); as lidbonden do Suriname vão ao 5º, abaixo do Lidbondentoernooi; a N1 League de Névis fica no 1º, como liga de
+  ilha paralela.
+- **Mantidas:** as copas da Cidade da Guatemala de 1904 a 1917 (abertas aos clubes que havia, sem convite); a Copa LDF
+  dominicana separada da Copa Dominicana (outro organizador); a FA Cup e a SuperCup das Ilhas Virgens Britânicas
+  separadas; NBIC Championship, Carib League, Coupe La Protectrice e Kopa MCB com o nome do patrocinador, por ser o único
+  conhecido; a Ligue de Saint-Martin no país SMN, com divisão 1.
+- **Cortes de período e datas:** a Primera División de Guatemala começa em 1950; o "Liga Mayor A" da Liga Nacional vale de
+  1977 a meados dos anos 1990; a Grand Bahama Football League termina em 2006; a Première Division da Martinica em
+  2015/16.
+- **Ficaram ABERTA (2):**
+  - Belize: a A-League de 2004/05 e a B-League de 2004/05 e 2005/06 (não listadas). Não se sabe se davam acesso à liga
+    nacional; se uma fonte mostrar acesso depois de 2003, as ligas distritais se estendem até lá;
+  - Trinidad: a Constantine Cup (1974-1977). A RSSSF só dá os vencedores, sem organizador nem clubes; a recomendação é
+    tirá-la se a próxima busca não achar fonte.

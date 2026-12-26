@@ -306,7 +306,8 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 4 (CONCACAF), bloco 2: feito em 26/12/2026.** Falta a revisão das dúvidas.
+**Etapa 4 (CONCACAF), bloco 2: feito em 26/12/2026.** No GitHub: 1282a4e00. A revisão das dúvidas está descrita no fim
+deste bloco. Com ela, a CONCACAF fica fechada.
 - Frentes (workflow `docs/inventario/workflow-concacaf-bloco2.js`, 7 buscas e 1 conferência): Guatemala e El Salvador;
   Nicarágua e Belize; República Dominicana, Cuba e Porto Rico; Trinidad e Tobago, Guiana e Suriname; Caribe norte
   (Bermudas, Bahamas, Ilhas Cayman, Turks e Caicos, as duas Ilhas Virgens, Anguilla e Montserrat); Caribe leste (Antígua e
@@ -319,11 +320,21 @@ contas e acusa erro de JavaScript e rolagem lateral.
   (pais CONCACAF), quase todas das Antilhas Francesas e de São Martinho. As 32 ligas principais ganharam o slug do pacote.
 - Total do inventário: 3.584 linhas, com 3.271 competições e 313 partes. A CONCACAF inteira tem 536 competições e 81
   partes; a página dela tem 1,6 MB.
-- Decisões da junção, a conferência e as 130 dúvidas (das frentes e da conferência) em `duvidas.md`, "Etapa 4, CONCACAF,
+- Decisões da junção, a conferência e as dúvidas (das frentes e da conferência) em `duvidas.md`, "Etapa 4, CONCACAF,
   bloco 2".
+- **Revisão das dúvidas (26/12, revisor e aplicador por frente; script gerado do bloco 1):** decisões em
+  `concacaf-bloco2-decisoes.md`, resumo em `duvidas.md`, "Revisão das dúvidas do bloco 2 da CONCACAF". Total: 3.243
+  competições e 315 partes; o bloco 2 ficou com 296 competições e 42 partes, e a CONCACAF inteira com 508 competições e 83
+  partes (página de 1,6 MB). Saíram as ligas com limite de idade (Tercera de Guatemala, reservas de El Salvador, Segunda
+  de Expansión dominicana), as amadoras sem acesso de Belize e de Cuba, a 2ª divisão e as copas da liga de Port of Spain,
+  as federações rivais (TTPSL, N.G.V.B.), as copas de promotor ou patrocinador sem critério de vaga (Barbados, Granada,
+  Radio Caraïbes) e Saint-Barthélemy (fora da CONCACAF e da FIFA). Partes novas: SVB Hoofdklasse na Suriname Major League
+  e SLFA President's Cup na SLFA First Division. Subdivisões SUR PON e SMN BL saíram. Ficaram 2 ABERTA (A-League e
+  B-League de Belize de 2004-2006; Constantine Cup de Trinidad).
 
-**Próximo passo:** a revisão das dúvidas do bloco 2 (um revisor e um aplicador por frente, como no bloco 1); depois, a
-Ásia (AFC).
+**Próximo passo:** a Ásia (AFC), etapa 5: montar as frentes pelo ranking da seção 3 de
+`coleta/comum-asia/COMECE-AQUI.md`, como na CONCACAF; depois, a África (CAF), com o recado das Éliminatoires da zona
+Océan Indien.
 
 **Etapa 4 (CONCACAF), bloco 1: feito em 25/12/2026.** No GitHub: c23692dd1. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-concacaf-bloco1.js`): as continentais e internacionais da CONCACAF, México,

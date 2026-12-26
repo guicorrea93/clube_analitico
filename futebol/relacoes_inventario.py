@@ -635,6 +635,18 @@ PARTES = {"BRA": [
      "Campeonato dos clubes de fora de Fort-de-France que, de 1923 a 1945, mandava o seu campeão à final da Martinica; é "
      "fase classificatória do título, que a RSSSF e o pacote mtq-1 contam só pela final.", False),
 ],
+    # revisão das dúvidas do bloco 2 (26/12/2026)
+    "SUR": [
+    ("", "SVB Hoofdklasse", "Suriname Major League",
+     "Liga da S.V.B. que foi o topo do Suriname de 1923/24 a 2023, antes da Suriname Major League; sem unificação formal, "
+     "mas o pacote sur-1 conta os títulos dela no mesmo campeonato, como a RSSSF (desde 2024 a SVB Eerste Divisie segue "
+     "no 2º nível, em linha própria).", True),
+],
+    "LCA": [
+    ("", "SLFA President's Cup", "SLFA First Division",
+     "Torneio aberto aos 2 primeiros de 19 distritos cuja edição de 2015 foi o título nacional (RSSSF e o pacote lca-1); "
+     "as de 2016 e 2018 não deram título.", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
