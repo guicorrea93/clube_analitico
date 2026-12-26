@@ -306,6 +306,25 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 4 (CONCACAF), bloco 2: feito em 26/12/2026.** Falta a revisão das dúvidas.
+- Frentes (workflow `docs/inventario/workflow-concacaf-bloco2.js`, 7 buscas e 1 conferência): Guatemala e El Salvador;
+  Nicarágua e Belize; República Dominicana, Cuba e Porto Rico; Trinidad e Tobago, Guiana e Suriname; Caribe norte
+  (Bermudas, Bahamas, Ilhas Cayman, Turks e Caicos, as duas Ilhas Virgens, Anguilla e Montserrat); Caribe leste (Antígua e
+  Barbuda, São Cristóvão e Névis, Dominica, Santa Lúcia, São Vicente e Granadinas, Granada e Barbados); as ilhas francesas
+  e holandesas (Guiana Francesa, Guadalupe, Martinica, Saint-Martin, Sint Maarten, Aruba e Bonaire).
+- 7 arquivos: `gua-slv`, `nca-blz`, `dom-cub-pur`, `tri-guy-sur`, `caribe-norte`, `caribe-leste` e `caribe-fra-ned` (369
+  linhas). Por país (competições / partes): GUA 12/5, SLV 11/7, NCA 7/2, BLZ 20/3, DOM 6/2, CUB 5/0, PUR 6/6, TRI 40/3, GUY
+  16/4, SUR 34/0, BER 26/0, BAH 5/3, CAY 9/0, TCA 3/0, VIR 4/2, VGB 10/0, AIA 4/1, MSR 1/0, ATG 7/0, SKN 9/0, DMA 10/0, LCA
+  7/0, VIN 8/0, GRN 10/0, BRB 13/0, GUF 5/0, GLP 5/0, MTQ 8/2, SMN 7/0, SXM 4/0, ARU 7/0, BON 4/0; e 6 internacionais novas
+  (pais CONCACAF), quase todas das Antilhas Francesas e de São Martinho. As 32 ligas principais ganharam o slug do pacote.
+- Total do inventário: 3.584 linhas, com 3.271 competições e 313 partes. A CONCACAF inteira tem 536 competições e 81
+  partes; a página dela tem 1,6 MB.
+- Decisões da junção, a conferência e as 130 dúvidas (das frentes e da conferência) em `duvidas.md`, "Etapa 4, CONCACAF,
+  bloco 2".
+
+**Próximo passo:** a revisão das dúvidas do bloco 2 (um revisor e um aplicador por frente, como no bloco 1); depois, a
+Ásia (AFC).
+
 **Etapa 4 (CONCACAF), bloco 1: feito em 25/12/2026.** No GitHub: c23692dd1. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-concacaf-bloco1.js`): as continentais e internacionais da CONCACAF, México,
   Estados Unidos, Canadá, Panamá e Costa Rica, Jamaica e Honduras, Curaçao com as Antilhas Holandesas (ANT, até 2010) e
@@ -325,9 +344,6 @@ contas e acusa erro de JavaScript e rolagem lateral.
   competições e 41 partes. Saíram as ligas amadoras do 4º nível dos EUA (a US Soccer só define três níveis), as copas
   provinciais canadenses que só davam vaga no Challenge Trophy (amador desde 1963; ele, a Ontario Cup e a Province Cup ficam
   até 1962) e um torneio centro-americano de convite.
-
-**Próximo passo:** o bloco 2 da CONCACAF (Guatemala, El Salvador, Trinidad e Tobago,
-Suriname, Nicarágua, República Dominicana, Guiana, as ilhas do Caribe e as 6 de fora da FIFA), com o mesmo desenho.
 
 **Etapa 3 (Oceania): feita em 25/12/2026.** No GitHub: 53631feef. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-ofc.js`, 7 buscas e 1 conferência): as continentais da OFC, Nova Zelândia,

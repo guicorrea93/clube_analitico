@@ -540,6 +540,101 @@ PARTES = {"BRA": [
      "Campeonato nacional de 1932-33 a 1971, entre os campeões das ligas regionais (FHF); sem unificação oficial com a liga "
      "nacional de 1987-88, mas a RSSSF a põe sob Championnat National e o pacote hai-1 junta as duas.", True),
 ],
+    # CONCACAF, bloco 2 (26/12/2026): antecessoras que os pacotes contam e fases classificatórias do título
+    "SLV": [
+    ("", "Campeonato de la Zona Central", "Primera División de Fútbol Profesional de El Salvador",
+     "Campeonato da zona central que, de 1926 a 1946, mandava o seu campeão ao campeonato nacional entre os campeões das "
+     "zonas; é fase classificatória do título que a RSSSF e o pacote slv-1 contam (os títulos só da zona não contam).", False),
+    ("", "Campeonato de la Zona Occidental", "Primera División de Fútbol Profesional de El Salvador",
+     "Campeonato da zona ocidental que, de 1926 a 1946, mandava o seu campeão ao campeonato nacional entre os campeões das "
+     "zonas; é fase classificatória do título que a RSSSF e o pacote slv-1 contam.", False),
+    ("", "Campeonato de la Zona Oriental", "Primera División de Fútbol Profesional de El Salvador",
+     "Campeonato da zona oriental que, de 1926 a 1946, mandava o seu campeão ao campeonato nacional entre os campeões das "
+     "zonas; é fase classificatória do título que a RSSSF e o pacote slv-1 contam.", False),
+],
+    "BLZ": [
+    ("", "FFB Top League", "Premier League of Belize",
+     "Torneio da FFB em 2021-22, no lugar da Premier League of Belize, suspensa nessa temporada; a RSSSF e o pacote blz-1 "
+     "contam os dois títulos (Opening 2021 e Closing 2022) como da liga nacional.", True),
+],
+    "DOM": [
+    ("", "Liga Mayor", "Liga Dominicana de Fútbol",
+     "1º nível da FEDOFUTBOL de 2001-02 a 2014, antes da LDF; sem unificação oficial, a RSSSF e o pacote dom-1 contam os "
+     "títulos dela no mesmo campeonato.", True),
+    ("", "Campeonato Nacional de Fútbol", "Liga Dominicana de Fútbol",
+     "Campeonato nacional da FEDOFUTBOL; os títulos de 1970 a 2000-01, de 2005 e de 2006, quando era o 1º nível, estão na "
+     "lista da RSSSF e no pacote dom-1 como do mesmo campeonato.", True),
+],
+    "PUR": [
+    ("", "Torneo Nacional Superior", "Liga Puerto Rico Pro",
+     "Liga oficial da FPF de 1911 a 2001-02; a RSSSF e o pacote pur-1 contam os títulos dela no mesmo campeonato.", True),
+    ("", "Campeonato Nacional de Fútbol", "Liga Puerto Rico Pro",
+     "Campeonato da FPF de 2005 a 2007 (em 2006 e 2007, a fase final da LMFN, que a FPF reconhecia); a RSSSF e o pacote "
+     "pur-1 contam esses títulos no mesmo campeonato.", True),
+    ("", "Puerto Rico Soccer League", "Liga Puerto Rico Pro",
+     "Liga profissional reconhecida pela FPF; os títulos de 2008 a 2011 e de 2016 estão na lista da RSSSF e no pacote pur-1 "
+     "como do mesmo campeonato.", True),
+    ("", "Liga Nacional de Fútbol de Puerto Rico", "Liga Puerto Rico Pro",
+     "Liga da FPF; os títulos de 2012 a 2015, quando era o 1º nível (anos sem PRSL), estão na lista da RSSSF e no pacote "
+     "pur-1 como do mesmo campeonato.", True),
+],
+    "TRI": [
+    ("POS", "Port of Spain Football League", "TT Premier Football League",
+     "Liga da TAFA em Port of Spain, tida como o campeonato do país de 1908 a 1973; sem unificação oficial, a RSSSF e o "
+     "pacote tri-1 contam os títulos dela no mesmo campeonato.", True, ""),
+    ("", "National League", "TT Premier Football League",
+     "Liga nacional amadora da TTFA, o topo de 1974 a 1995; a RSSSF e o pacote tri-1 contam os títulos dela no mesmo "
+     "campeonato.", True),
+    ("", "Semi-Professional League", "TT Premier Football League",
+     "Topo nacional de 1996 a 1998 (de 1999 a 2001, a liga de acesso); a RSSSF e o pacote tri-1 contam os títulos de 1996 a "
+     "1998 no mesmo campeonato.", True),
+],
+    "GUY": [
+    ("", "Champions of Champions", "GFF Elite League",
+     "Torneio entre os campeões das ligas regionais, o título nacional até 1992; a RSSSF e o pacote guy-1 contam os títulos "
+     "dele no mesmo campeonato.", True),
+    ("", "Carib League", "GFF Elite League",
+     "Campeonato nacional de clubes de 1994-95 a 1997; a RSSSF e o pacote guy-1 contam os títulos dele no mesmo "
+     "campeonato.", True),
+    ("", "NBIC Championship", "GFF Elite League",
+     "Torneio nacional de 1998-99 entre os melhores das ligas regionais; a RSSSF e o pacote guy-1 contam o título de 1998 "
+     "no mesmo campeonato.", True),
+    ("", "GFF National Super League", "GFF Elite League",
+     "Liga nacional da GFF de 2000 a 2013-14, antes da Elite League; a RSSSF e o pacote guy-1 contam os títulos dela no "
+     "mesmo campeonato.", True),
+],
+    "BAH": [
+    ("NP", "New Providence Football League", "BFA Senior League",
+     "Liga da ilha de New Providence: de 1990-91 a 2007, a fase classificatória da final nacional da BFA, e em 2008-09 "
+     "renomeada BFA Senior League (RSSSF); os títulos da ilha de 1954 a 1990 não estão no pacote bah-1.", False, ""),
+    ("GBA", "Grand Bahama Football League", "BFA Senior League",
+     "Liga da ilha de Grand Bahama que, de 1991-92 a 2007, mandava o seu campeão à final nacional da BFA contra o de New "
+     "Providence; é fase classificatória do título que a RSSSF e o pacote bah-1 contam.", False, ""),
+    ("ABA", "Abaco Football League", "BFA Senior League",
+     "Liga da ilha de Abaco cujo campeão foi ao campeonato nacional da BFA em 2005-06 (RSSSF); fase classificatória do "
+     "título nacional nessa época.", False, ""),
+],
+    "VIR": [
+    ("STX", "St. Croix Soccer League", "U.S. Virgin Islands Premier League",
+     "Liga da ilha de Saint Croix que, desde 1997-98, manda os 2 primeiros ao quadrangular final da USVISA, que dá o título "
+     "nacional; é fase classificatória do título (o pacote vir-1 conta só a fase final).", False, ""),
+    ("STT", "St. Thomas and St. John Soccer League", "U.S. Virgin Islands Premier League",
+     "Liga das ilhas de Saint Thomas e Saint John que, desde 1997-98, manda os 2 primeiros ao quadrangular final da USVISA, "
+     "que dá o título nacional; é fase classificatória do título (o pacote vir-1 conta só a fase final).", False, ""),
+],
+    "AIA": [
+    ("", "AFL Champions League", "AFA Senior Male League",
+     "Playoff pós-temporada dos 5 primeiros da liga da AFA; em 2020 e 2022 decidiu o título nacional, que o pacote aia-1 "
+     "conta como fase da temporada.", True),
+],
+    "MTQ": [
+    ("FDF", "Championnat de la Ville", "Régional 1",
+     "Campeonato dos clubes de Fort-de-France: de 1919 a 1922 foi o próprio título da Martinica e, de 1923 a 1945, a fase "
+     "classificatória da final da ilha; a RSSSF e o pacote mtq-1 contam esses títulos no mesmo campeonato.", True, ""),
+    ("", "Championnat de la Commune", "Régional 1",
+     "Campeonato dos clubes de fora de Fort-de-France que, de 1923 a 1945, mandava o seu campeão à final da Martinica; é "
+     "fase classificatória do título, que a RSSSF e o pacote mtq-1 contam só pela final.", False),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
@@ -555,4 +650,6 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                         ("", "Torneo Clausura (Liga de Expansión MX)"): "Liga de Expansión MX"},
                 "USA": {("", "Soccer Bowl"): "North American Soccer League (1968-1984)"},
                 "HON": {("", "Torneo Apertura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras",
-                        ("", "Torneo Clausura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras"}}
+                        ("", "Torneo Clausura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras"},
+                "SLV": {("", "Torneo Apertura de la Segunda División de El Salvador"): "Segunda División de El Salvador",
+                        ("", "Torneo Clausura de la Segunda División de El Salvador"): "Segunda División de El Salvador"}}
