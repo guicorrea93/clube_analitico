@@ -2756,3 +2756,34 @@ Mesmo recado da revisão de 25/12 (ajuste do que já existe = liberado). Lote 2 
 **Ao agente 1:** recarregar `tha-1`, `ksa-1`, `mas-1`, `aus-1`, `uzb-1` e `chn-1` depois da reconferência da revisão (atenção aos 14 ids da fase final de 1984 da `aus-1`); `qat-1` (no banco, sem a 1ª revisão) depois da 1ª revisão.
 
 **Prontas para a 1ª revisão:** `qat-1`, `irq-1`, `jor-1` e `vie-1` (ajustes de fonte e D-228 feitos).
+
+## Parecer da revisão de 26/12 — 26/12/2026
+
+Parecer da revisão de 26/12 sobre os recados de 25/12 (109 ids reconferidos: 93 corrigidos, 11 abertos, 5 não-é-erro; nenhum alto aberto) e as regras novas D-245, D-246 e D-247. Commits (no GitHub, push pelo hash): `ad8f8620` (aus-1), `68f1a4f5` (mas-1), `2792ee37` (irn-1), `a7661e6c` (ksa-1), `442788e3` (tha-1), `084313d3` (qat-1). Nenhum campeão, vice, título ou classificação mudou; nenhum id mudou de jogo.
+
+**Feitos:**
+- **RC5-219** (tha-1, pacote no disco x commit): as pendências de fonte da `tha-1` entraram no GitHub em 25/12 (`d4660592`, lote 1), com a D-228 (`8f938ad0`) e hoje a nota da D-245 (`442788e3`): o disco e o commit são iguais. A revisão confere pelo commit.
+- **MAS1-018:** os 4 mandos invertidos pelo arquivo dimos (09/08/1997 Kelantan 0-1 Brunei, 02/09/1997 Perak 2-1 Selangor, 04/04/1998 Olympic 2000 0-0 Brunei, 09/05/1998 Negeri Sembilan 1-1 Brunei), com nota; os autores da RSSSF trocam de lado junto (Perak 2-1 Selangor: Repasi 64, 75; Bakiri 14). `explicacoes.JOGO_CORRIGE`.
+- **AUS1-004:** a ida da semifinal maior de 1999/00, Wollongong 1-0 Perth, com 21/05/2000 (ozfootball, Playoff.html: "1st leg Played (21/05/2000) Brandon Park"); `explicacoes.RSSSF_CORRIGE`.
+- **AUS1-032:** o leitor lê o cabeçalho que atravessa o mês ("[Mar 30-Apr 1]", `ler_rsssf._dias`): rodada 25 de 2000/01 com o dia do ozfootball (30/03, 31/03 e 01/04) em 6 jogos; o Perth x Carlton (não jogado, dado) sem data. Os jogos dados ao adversário passam a ter os dias do cabeçalho: os 7 do Carlton das rodadas 2 a 8 com o dia do ozfootball (6) e o Football Kingz x Carlton sem data (o ozfootball dá 24/11, fora de [Nov 25,26]); e os 21 jogos dados que não foram jogados ("not played; awarded", rodadas 9 a 30) ficam sem data, com "data entre ...". Os ids não mudam (a ordem segue o 1º dia).
+- **UZB1-009:** já feito no lote 2 (`75e72a94`): a rodada 27 de 1997, "[Sep 30, Oct 1]", com os 9 jogos sem data e "data entre 30/09 e 01/10".
+- **UZB1-006:** já feito no lote 2 (`75e72a94`): 2017-0240 Lokomotiv 3-2 Bunyodkor em 25/11/2017 (RSSSF e Wikipédia en do Bunyodkor), com a nota de que o transfermarkt dá 26/11.
+- **THA1-021** (2025/26): já feito no lote 1 (`d4660592`): Guilherme Bissoli 23 (soma dos autores do transfermarkt e lista da Wikipédia th; a en dá o mesmo).
+- **RC5-223** (aus-1 1999/00): os 6 mandos invertidos pelas páginas de rodada do ozfootball (5 pares com o mesmo mandante nos dois jogos e o South Melbourne x Carlton, 3 de 4 em casa): 1999/00 entrou no `MANDO_OZ`, e a regra agora vira o jogo quando um clube tem mais de um jogo em casa a mais que o outro no par.
+- **RC5-222** (aus-1 1994/95): Sydney United x Adelaide City em 30/10/1994 e Wollongong 4-1 Sydney Olympic em 13/01/1995, pelo comentário da página, com a nota "data entre ... (a página dá só o intervalo; dia pelo comentário da página: ...)" (`explicacoes.DIA_COMENTARIO`).
+- **MAS1-022** (2011 e 2012): no lote 2 (`9169cfba`) as duas temporadas entraram com os 364 jogos das matrizes da Wikipédia en e ms, que fecham a tabela da RSSSF nos 14 clubes (D-98): a nota de "sem jogos" não cabe mais. A decisão de 24/12 (opção A: a fonte única que não fecha fica fora) continua valendo: o Soccerway sozinho de 2011 e o transfermarkt sozinho de 2012 não entraram como fonte dos jogos.
+- **RC5-213** (irn-1 2004/05): Damash Gilan 1-1 Saba Battery em 05/03/2005 (transfermarkt, rodada 22; o "[date?]" da RSSSF herdava o 15/05), com nota; `explicacoes.DATA_RSSSF`. O id não muda.
+
+**Não é erro (com a prova):**
+- **RC5-218** (mas-1, 7 horas): em 6 dos 7 jogos o calendário do ogol guardado (data/coleta/mas-1/ogol/, igual desde `f3bef587`) não tem hora, e o pacote de `f3bef587` também não tinha (ex.: 2009-0057 Perlis x Perak, 2017-0024 Selangor x Felda United, colunas de hora vazias). O 7º, 2016 Johor Darul Ta'zim x Sarawak, tinha 20:00 de Brasília, que dá 07:00 do dia seguinte na Malásia: sai pela regra da MAS1-016, e agora o jogo tem a nota "sem hora: a do ogol (20:00 de Brasília) cai no dia seguinte na Malásia".
+
+**Regras novas:**
+- **D-245:** a nota passou a "data entre X e Y (a página dá só o intervalo; dia do <fonte>)" na `ksa-1` (78 jogos de 1999/00, dia do ogol), na `aus-1` (209 com o dia do ozfootball e 2 pelo comentário da página) e na `tha-1` (o replay de 2003/04, dia do Soccerway). As outras ligas revisadas não usam o dia de outra fonte no intervalo.
+- **D-246:** "data incerta (a página: 01/03?)" na `aus-1` (5 jogos adiados de 1999/00 e 2000/01; em 3 fica o dia do ozfootball, que dá outro dia; em 1 o ozfootball confirma) e na `qat-1` (Al-Ahli 4-2 Al-Rayyan de 02/01/2001). Procurei os dias com "?" nas páginas da RSSSF das 14 ligas ajustadas: os outros são de outras divisões e copas, ou o jogo vem do ogol com o dia dele (ksa-1 2001/02).
+- **D-247:** não feita ainda. O modelo `parte2.py` (irq-1, jor-1, vie-1 e 15 ligas do multiagente) ordena os eliminados de cada fase pela posição no grupo e depois pelos pontos crus (a opção C, que a D-247 recusou): vai mudar para pontos por jogo num bloco de regras comuns, depois do lote 3 das pendências de fonte (5 dessas ligas estão nele agora). Muda a ordem do 3º em diante; campeão e vice não.
+
+**Testes:** remontei as 6 ligas; nenhum campeão, vice ou classificação mudou e os ids ficaram iguais; teste de carga OK (`aus-1` 8.384 jogos, `mas-1` 4.427, `irn-1` 6.756, `ksa-1` 5.968, `tha-1` 5.867, `qat-1` 3.606). Varredura: "mesmo mando repetido" caiu de 893 para 889 (`aus-1`) e de 88 para 84 (`mas-1`); nenhum aviso novo.
+
+**Ao agente 1:** recarregar `aus-1`, `mas-1`, `irn-1`, `ksa-1` e `tha-1` depois da reconferência; `qat-1` depois da 1ª revisão.
+
+**Prontas para a 1ª revisão:** `qat-1` (lote 1, D-228, D-245 e D-246 feitos) e `chn-1` de 1951 a 1993 (lote 2; o vice de 1953 espera o Guilherme). `irq-1`, `jor-1` e `vie-1` saem da lista do recado de 25/12 até a D-247 entrar.

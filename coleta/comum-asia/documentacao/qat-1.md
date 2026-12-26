@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3606 (3606 com placar); **gols:** 11201; **gols com autor:** 8732 (78%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 44 edições com artilheiro (51 linhas, com empates).
 - **Classificação final:** 62 edições; **tabelas publicadas guardadas para conferência:** 370 linhas.
-- **No banco:** sim; **último commit do pacote:** adb8f2ac.
+- **No banco:** sim; **último commit do pacote:** 084313d3.
 - **Observação da competição:** Qatar League (1963/64 em diante; não oficial até 1971/72) e Qatar Stars League (2009/10 em diante)
 
 ## 2. Edições, fontes e regras

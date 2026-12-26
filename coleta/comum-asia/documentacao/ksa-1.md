@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17193; **gols com autor:** 15474 (90%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 27 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** f6627102.
+- **No banco:** sim; **último commit do pacote:** a7661e6c.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -158,7 +158,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1974/75: Al-Ansar de Medina: +2 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 1975/76: temporada abandonada no meio (lista oficial: cancelada); jogos e tabela até a parada, sem campeão
 - 1997/98: 107 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)
-- 1999/00: 78 jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228); 19 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228); Al-Wehda de Meca: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
+- 1999/00: 78 jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228 e D-245); 19 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228); Al-Wehda de Meca: -1 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2000/01: Al-Hilal: -3 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2010/11: Al-Taawoun: -3 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Wehda de Meca: -3 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2016/17: Al-Ittihad: -3 ponto(s) na tabela da RSSSF (punição ou bônus)

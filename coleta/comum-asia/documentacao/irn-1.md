@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 6756 (6755 com placar); **gols:** 14960; **gols com autor:** 13465 (90%); **cartões:** 0.
 - **Clubes:** 108; **artilheiros:** 21 edições com artilheiro (23 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 737 linhas.
-- **No banco:** sim; **último commit do pacote:** 9c51ea6b.
+- **No banco:** sim; **último commit do pacote:** 2792ee37.
 - **Observação da competição:** Local League (1970/71-1971/72), Takht Jamshid Cup (1973/74-1978/79), Qods League (1989/90), Azadegan League (1991/92-2000/01) e Iran Pro League (Persian Gulf Pro League; 2001/02 em diante)
 
 ## 2. Edições, fontes e regras
@@ -278,6 +278,10 @@ Registradas em `coleta/irn-1/explicacoes.py`; cada uma também aparece no relat�
 - **2020 · Naft Tehran:** [clube = Naft Masjed Soleyman] o ogol põe o Naft Tehran (código 46162) em 2019/20 e 2020/21, mas o Naft Tehran foi desfeito em outubro de 2018 (Wikipédia, "Naft Tehran F.C."); quem jogou foi o Naft Masjed Soleyman (Wikipédia, "Naft Masjed Soleyman F.C.": Pro League de 2018/19 a 2022/23; RSSSF: "Naft MS" nos jogos e na tabela)
 - **2021 · Naft Tehran:** [clube = Naft Masjed Soleyman] o ogol põe o Naft Tehran (código 46162) em 2019/20 e 2020/21, mas o Naft Tehran foi desfeito em outubro de 2018 (Wikipédia, "Naft Tehran F.C."); quem jogou foi o Naft Masjed Soleyman (Wikipédia, "Naft Masjed Soleyman F.C.": Pro League de 2018/19 a 2022/23; RSSSF: "Naft MS" nos jogos e na tabela)
 
+### Datas que a página da RSSSF não tem (com a fonte) (`DATA_RSSSF`, 1)
+
+- **2005 · 2005-05-15 · Damash Gilan · Saba Battery:** a RSSSF dá "[date?]" (o leitor herdava o 15/05 do jogo de cima, dia em que os dois jogaram a rodada 25); o transfermarkt dá 05/03/2005, o dia da rodada 22 na RSSSF (RC5-213)
+
 ### Identidade dos clubes
 
 Regras em `coleta/irn-1/clubes_irn.py` (docstring abaixo; os nomes de cada fonte estão na coluna `nomes_fonte` do clubes.csv).
@@ -344,8 +348,7 @@ sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/irn-1.md`):
 
-- IRN1-007 (baixa) E nome de clube — 1989/90; 1999/00; 1971/72: 'Sha. Sari' é abreviação (Shahin? Shahrdari? de Sari); o clube de Noshahr escreve-se 'Irsotter' (ایرسوتر); '(anos 1970)' é descrição, não nome. | SUGESTÃO: identificar 'Sha. Sari' pela tabela da Qods League 1989/90 na Wi
-- RC5-120 (media) E identidade de clube — 1970/71; 1971/72: A base da junção (Wikipédia fa: 'fundado em 1953') é o ano do Pas Tehran: o artigo fa do Pas Hamedan está na categoria 'clubes fundados em 2007'; a Wikipédia en: 'PAS Hamedan was formed on June 9, 2007, as a result of th
+- RC5-213 (baixa) C data (leitor da RSSSF: '[date?]') — 2004/05: RSSSF iran05, Round 22: o jogo vem depois de '[date?]' ('[May 15] Perspolis 1-2 Sepahan / [date?] Pegah 1-1 Saba'): o leitor ignorou o '[date?]' e herdou o 15/05 do cabeçalho anterior; o transfermarkt que a coleta já tem
 
 ## 10. Arquivos e comandos
 
