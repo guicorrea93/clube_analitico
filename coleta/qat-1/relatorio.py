@@ -56,16 +56,22 @@ RSSSF até 2007/08 e do ogol de 2008/09 em diante; o ogol e a RSSSF são casados
 e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova em `coleta/qat-1/explicacoes.py`. Jogos de
 desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em
 fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até
-1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor
-do desempate). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
+1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF, o perdedor
+do desempate e o perdedor da repescagem contra a 2ª divisão ("NB: ... relegated" da página; só o Al-Markhiya em 2023/24). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
 adiado, fica a do ogol). Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]",
 "Round 1 [Dec 31, Jan 1]"; 1996/97, 1998/99 e 1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)"
-na observação ({n_d228} jogos; nenhuma outra fonte tem o dia desses jogos). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
-que ganhou o gol). Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das temporadas, conferido
-com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols com autor (ao menos
-95% dos gols com autor; o publicado diferente na observação); de 2008/09 em diante a lista oficial do qsl.qa (a soma do
-transfermarkt diferente na observação); 2006/07 e 2007/08 sem artilheiro. Hora: a do Catar (o ogol dá a de Brasília;
-conferida com o transfermarkt, 95% iguais em UTC; em 2010/11 a do qsl.qa nos jogos com a data dele).
+na observação ({n_d228} jogos; nenhuma outra fonte tem o dia desses jogos); o jogo "[later]" de 1999/00 fica sem data,
+com "data desconhecida (a página: later, ...)". Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
+que ganhou o gol). Autores da RSSSF: a grafia do mesmo jogador no mesmo
+clube vira uma só (`explicacoes.NOMES_JOGADOR`, revisão de 26/12/2026), o apelido entre aspas fica entre parênteses e, em
+1996/97, entram os autores sem minuto. Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das
+temporadas, conferido com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols
+com autor (ao menos 95% dos gols com autor; o publicado diferente na observação; 2005/06 sem artilheiro pela D-75: a soma
+e a Wikipédia não se conferem); de 2008/09 em diante a lista oficial do qsl.qa (a soma do transfermarkt e a Wikipédia
+diferentes na observação; D-253); 2006/07 e 2007/08 sem artilheiro. Hora: a do Catar (o ogol dá a de Brasília;
+conferida com o transfermarkt, 95% iguais em UTC); em 2010/11 e 2011/12 a hora e o estádio do qsl.qa nos jogos com a
+mesma data e o mesmo placar (a hora da noite sem o "PM" ganha 12 h); nas rodadas 1 e 2 de 2009/10 (Ramadã, jogos às 21:00
+e 23:00) a do qsl.qa onde o ogol troca a hora dos jogos do dia.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (temporadas com os jogos todos); os placares do ogol
 contra os da RSSSF; o campeão em duas fontes.
@@ -77,8 +83,7 @@ artilheiro; sem cartões (o transfermarkt só tem os vermelhos; ficam fora).
 
 **Faltam (sem fonte):** os jogos de 1963/64 a 1995/96 (só 1979/80 com o desempate do título) e de 1997/98, e 1996/97
 com 4 rodadas (nem a Wikipédia en ou ar, nem o ogol, o transfermarkt ou o qsl.qa têm os jogos; o qsl.qa começa em
-2008/09); o mando dos confrontos repetidos da RSSSF (2001/02 a 2006/07) e o gol a mais do Al-Sadd x Al-Khor de 2003/04
-(nenhuma outra fonte tem os jogos); autores dos gols de 2006/07 a 2010/11 (o transfermarkt começa em 2011/12; o "Match
+2008/09); o mando dos confrontos repetidos da RSSSF (2001/02 a 2006/07; nenhuma outra fonte tem os jogos); autores dos gols de 2006/07 a 2010/11 (o transfermarkt começa em 2011/12; o "Match
 Summary" do qsl.qa é um PDF por jogo, não baixado).
 """
 

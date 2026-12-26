@@ -56,9 +56,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995/96,2,Al-Rayyan,16,11,2,3,28,11,35,,,RSSSF,
 1995/96,3,Al-Wakrah,16,11,2,3,29,17,35,,,RSSSF,
 1995/96,4,Al-Sadd,16,9,7,0,24,9,34,,,RSSSF,
-1995/96,5,Al-Gharafa,16,4,4,7,22,21,16,,,RSSSF,
-1995/96,6,Al-Ahli de Doha,16,4,2,9,15,27,14,,,RSSSF,
-1995/96,7,Al-Khor,16,3,2,11,15,27,12,1,,RSSSF,
+1995/96,5,Al-Gharafa,16,4,4,7,22,21,16,,,RSSSF,"a tabela da RSSSF (qat96, a única com a temporada) tem 71 dos 72 jogos: dá 16 jogos ao Al-Gharafa (4-4-7) e ao Al-Ahli de Doha (4-2-9), que somam 15 (falta um jogo Al-Ittihad x Al-Ahli)"
+1995/96,6,Al-Ahli de Doha,16,4,2,9,15,27,14,,,RSSSF,"a tabela da RSSSF (qat96, a única com a temporada) tem 71 dos 72 jogos: dá 16 jogos ao Al-Gharafa (4-4-7) e ao Al-Ahli de Doha (4-2-9), que somam 15 (falta um jogo Al-Ittihad x Al-Ahli)"
+1995/96,7,Al-Khor,16,3,2,11,15,27,12,1,,RSSSF,"a tabela da RSSSF (qat96) dá ao Al-Taawon 12 pontos com 3-2-11 (11 pelas vitórias e empates): erro da tabela ou bônus, sem outra fonte"
 1995/96,8,Qatar SC,16,3,2,11,19,33,11,,,RSSSF,
 1995/96,9,Al-Shamal,16,2,2,12,14,37,8,,,RSSSF,
 1996/97,1,Al-Arabi de Doha,16,10,4,2,28,13,34,,campeao,RSSSF,
@@ -371,7 +371,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,8,Qatar SC,22,7,4,11,39,47,25,,,RSSSF,
 2023/24,9,Al-Shamal,22,6,7,9,28,37,25,,,RSSSF,
 2023/24,10,Al-Ahli de Doha,22,7,2,13,37,58,23,,,RSSSF,
-2023/24,11,Al-Markhiya,22,5,3,14,20,50,18,,,RSSSF,
+2023/24,11,Al-Markhiya,22,5,3,14,20,50,18,,rebaixado,RSSSF,"perdeu o playoff contra o Al-Shahania (2ª divisão), 1-3 em 05/05/2024 (RSSSF)"
 2023/24,12,Muaither,22,3,5,14,34,57,14,,rebaixado,RSSSF,
 2024/25,1,Al-Sadd,22,17,1,4,62,23,52,,campeao,RSSSF,
 2024/25,2,Al-Duhail,22,16,2,4,51,20,50,,,RSSSF,

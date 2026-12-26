@@ -9,7 +9,9 @@
 - ogol(fim): jogos do calendário do ogol (2008/09 em diante; só a fase de liga, R1, R2...; sem os jogos sem placar),
   com a hora passada para a do Catar (hora_local, comum-asia/ogol.py);
 - qsl_jogos(fim) e qsl_arquivo(fim): o site da liga (qsl.qa, baixar_qsl.py; pendência de fonte de 25/12/2026): os jogos
-  de 2010/11 e 2011/12 (data e hora local de cada jogo) e, de 2008/09 em diante, o campeão, a tabela e os artilheiros;
+  de 2010/11 e 2011/12 (data, hora local e estádio de cada jogo; a hora da noite sem o "PM" ganha 12 h) e, de 2008/09 em
+  diante, o campeão, a tabela e os artilheiros;
+- rsssf_playoff(fim): o rebaixado na repescagem contra a 2ª divisão ("NB: ... relegated" da página; QAT1-001);
 - tm_jogos(fim) e tm_gols(fim): o transfermarkt (baixar_tm_gols.py, 2011/12 em diante): o calendário e os autores dos
   gols de cada jogo (pendência de fonte de 25/12/2026).
 """
@@ -84,7 +86,27 @@ def rsssf_jogos(fim: int) -> list[dict]:
                            prorrogacao=bool(re.search(r"(?i)aet|asdet|extra", j["obs"])), publico=publico,
                            rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
                            obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
-                           wo=j.get("wo", False), campo=j.get("campo"), entre=j.get("entre")))
+                           wo=j.get("wo", False), campo=j.get("campo"), entre=j.get("entre"), later=j.get("later")))
+    return saida
+
+
+def rsssf_playoff(fim: int) -> list[dict]:
+    """A repescagem contra a 2ª divisão (QAT1-001): da linha "NB: Shahaniya promoted, Markheya relegated" da seção da
+    repescagem, com o jogo dela -> [{"caiu", "subiu", "gm", "gv", "data", "mandante", "visitante"}] (só 2023/24 tem
+    rebaixado assim; nas outras a página dá "both remain at former level")."""
+    p = ler_rsssf.pagina(fim)
+    saida = []
+    for n in p["notas"]:
+        m = re.match(r"NB:\s*([A-Za-z'. -]+?)\s+promoted,\s*([A-Za-z'. -]+?)\s+relegated\s*$", n["texto"])
+        if not (m and n["fora"] and re.search(r"(?i)promotion/relegation playoff|relegation playoff", n["secao"])):
+            continue
+        subiu, caiu = _c(m.group(1), fim), _c(m.group(2), fim)
+        jogo = [j for j in p["jogos"] if j["fora"] and j["secao"] == n["secao"]
+                and {_c(j["mandante"], fim), _c(j["visitante"], fim)} == {subiu, caiu}]
+        if len(jogo) == 1:
+            j = jogo[0]
+            saida.append({"caiu": caiu, "subiu": subiu, "mandante": _c(j["mandante"], fim), "visitante": _c(j["visitante"], fim),
+                          "gm": j["gm"], "gv": j["gv"], "data": j["data"]})
     return saida
 
 
@@ -147,7 +169,13 @@ def qsl_jogos(fim: int) -> list[dict]:
     for x in json.loads(arq.read_text(encoding="utf-8")):
         if "play-off match" in x["rodada"].lower():
             continue
-        saida.append(dict(x, mandante=_c(x["mandante"], fim), visitante=_c(x["visitante"], fim)))
+        hora = x["hora"]
+        if hora and int(hora[:2]) < 12:   # "08:15", "06:15", "11:00": o site dá a hora da noite sem o "PM" (QAT1-011)
+            hora = f"{int(hora[:2]) + 12}:{hora[3:]}"
+        est = x.get("estadio") or None
+        if est and not est.endswith("Stadium"):   # "Jassim Bin Hamad" -> "Jassim Bin Hamad Stadium" ("Al Khor Stadium")
+            est += " Stadium"
+        saida.append(dict(x, mandante=_c(x["mandante"], fim), visitante=_c(x["visitante"], fim), hora=hora, estadio=est))
     return saida
 
 

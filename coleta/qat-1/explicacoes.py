@@ -6,9 +6,10 @@
   {"clube": clube certo, "motivo": a prova}.
 - AWD: jogos decididos fora de campo: chave (ano em que a temporada termina, mandante, visitante) -> {"gm", "gv" (o
   placar dado), "campo" (o de campo, quando o ogol tem outro), "motivo"}.
-- JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (ano em que a temporada termina, data no ogol,
-  mandante e visitante no ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a
-  mudar, só a observação com a divergência.
+- JOGO_CORRIGE: jogos do ogol com placar, mando, data ou hora errados: chave (ano em que a temporada termina, data no
+  ogol, mandante e visitante no ogol) -> {"mandante", "visitante", "gm", "gv", "data", "hora" (os que mudam), "motivo"};
+  "data_ordem" guarda a data antiga só para a ordem dos jogos (o partida_id não muda); sem campo a mudar, só a observação
+  com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por ano em que a temporada termina.
 - DATA_QSL: temporadas em que a data (e a hora) de cada jogo vem do site da liga (qsl.qa), com o motivo.
 - ARTILHEIRO_PUBLICADO: o artilheiro publicado pela RSSSF, nas temporadas até 2001/02 sem a soma dos gols com autor
@@ -16,6 +17,10 @@
   (importar.artilheiro); o publicado diferente fica na observação (ARTILHEIRO_DIFERENTE).
 
 D-228 (25/12/2026) não está aqui: a regra vale para todo jogo da RSSSF em rodada de vários dias (importar.d228).
+
+Revisão de 26/12/2026 (QAT1): NOMES_JOGADOR (as grafias da RSSSF do mesmo jogador no mesmo clube, QAT1-005),
+SEM_ARTILHEIRO (QAT1-004), ARTILHEIRO_IGUAL (QAT1-003), OBS_CLASSIFICACAO (QAT1-013); o rebaixado no playoff contra a
+2ª divisão sai da linha "NB: X promoted, Y relegated" da página (fontes.rsssf_playoff, QAT1-001).
 """
 from __future__ import annotations
 
@@ -68,17 +73,37 @@ JOGO_CORRIGE = {
         "data": "2011-09-24",
         "motivo": "o ogol dá 25/09/2011; o transfermarkt e o qsl.qa (Week 2, 24/09/11 20:30) dão 24/09/2011 (o dia seguinte "
                   "nos jogos da noite)"},
+    # revisão de 26/12/2026, QAT1-008: o ogol dá o Al-Sailiya mandante nos dois jogos do par; o qsl.qa (arquivo 2009/2010,
+    # Week 8: "Al Kharaitiyat 1 - 1 Al Sailiya", 23/11/2009; Week 19: "Al Sailiya 0 - 0 Al Kharaitiyat", 20/02/2010) e a
+    # matriz da Wikipédia en (match_KHA_SAI=1–1, match_SAI_KHA=0–0) dão o Al-Kharaitiyat mandante no 1-1; a RSSSF
+    # (qat2010) dá o contrário nos dois ("Siliya 1-1 Khritiyat" em 23/11, "Khritiyat 0-0 Siliya" em 20/02)
+    (2010, "2009-11-23", "Al-Sailiya", "Al-Kharaitiyat"): {
+        "mandante": "Al-Kharaitiyat", "visitante": "Al-Sailiya",
+        "motivo": "o ogol dá o Al-Sailiya mandante nos dois jogos do par (23/11/2009 e 20/02/2010); o site da liga (qsl.qa, "
+                  "arquivo 2009/2010, Week 8: Al Kharaitiyat 1 - 1 Al Sailiya) e " + _WIKI.format(t="2009–10") + " (KHA_SAI "
+                  "1–1, SAI_KHA 0–0) dão o Al-Kharaitiyat mandante no 1-1; a RSSSF (qat2010) dá o mando ao contrário nos dois "
+                  "jogos"},
+    # QAT1-011: as 23:00 de 2009/10 (Ramadã: o qsl.qa dá jogos às 21:00 e às 23:00 nas rodadas 1 e 2); onde o ogol e o
+    # qsl.qa trocam a hora dos jogos do mesmo dia, fica a do site da liga (o transfermarkt não tem 2009/10)
+    **{(2010, d, m, v): {"hora": h, "motivo": f"o ogol dá {o}; o site da liga (qsl.qa, arquivo 2009/2010, {w}) dá {h}"}
+       for d, m, v, o, h, w in (
+           ("2009-09-12", "Al-Gharafa", "Al-Khor", "21:00", "23:00", "Week 1"),
+           ("2009-09-18", "Al-Khor", "Al-Sailiya", "21:00", "23:00", "Week 2"),
+           ("2009-09-18", "Al-Sadd", "Al-Ahli de Doha", "23:00", "21:00", "Week 2"),
+           ("2009-09-19", "Al-Kharaitiyat", "Al-Rayyan", "21:00", "23:00", "Week 2"),
+           ("2009-09-19", "Qatar SC", "Al-Arabi de Doha", "23:00", "21:00", "Week 2"))},
+    # QAT1-009: jogo adiado da 1ª rodada; o ogol dá a data da rodada
+    (2011, "2010-09-15", "Al-Ahli de Doha", "Al-Gharafa"): {
+        "data": "2010-11-14", "hora": "17:30", "data_ordem": "2010-09-15",
+        "motivo": "jogo adiado da rodada 1: o ogol dá 15/09/2010, a data da rodada; o site da liga (qsl.qa, arquivo "
+                  "2010/2011, Week 1: 2010-11-14 17:30 Al Ahli 1-7 Al Gharafa) e o transfermarkt (gesamtspielplan QSL 2010: "
+                  "Sun 14/11/10 Al-Ahli SC 1:7 Al-Gharafa) dão 14/11/2010"},
     (2017, "2016-11-04", "Umm Salal", "Al-Kharaitiyat"): {
         "mandante": "Al-Kharaitiyat", "visitante": "Umm Salal", "gm": 0, "gv": 2, "data": "2016-11-03",
         "motivo": "o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá "
                   "Al-Kharaitiyat 0-2 Umm Salal em 03/11/2016"},
 }
-TABELA_RSSSF = {
-    2004: "Os jogos da RSSSF dão ao Al-Sadd 1 gol marcado a mais (39) e ao Al-Khor 1 gol sofrido a mais (26) do que a tabela "
-          "da RSSSF e a da Wikipédia en (38 e 25): deve ser um dos dois Al-Sadd x Al-Khor (2-0 em 17/10/2003, com os "
-          "autores, e 3-0 em 05/02/2004, sem eles; a RSSSF dá o Al-Sadd mandante nos dois). Sem outra fonte com os jogos, "
-          "ficam os da RSSSF.",
-}
+TABELA_RSSSF: dict = {}   # 2003/04 (o awd no jogo errado) saiu com a QAT1-002
 
 DATA_QSL = {
     2011: "o ogol dá quase sempre uma data só para a rodada inteira (13 das 22 rodadas com todos os jogos no mesmo dia; o "
@@ -136,18 +161,160 @@ ARTILHEIRO_PUBLICADO: dict = {
     "1999/00": (_R, [("Mohammed Salem Al-Enazi", "Al-Rayyan", 14)], _W + "; igual à página da temporada (qat00) e à soma "
                 "dos gols com autor (14)"),
     "2000/01": (_R, [("Mamoun Diop", "Al-Wakrah", 14)], _W + "; igual à página da temporada (qat01); a soma dos gols com "
-                "autor (90% dos gols) dá o Franck Sitora com 12 e o Diop com 11"),
+                "autor (90% dos gols) dá o Diop com 13 e o Franck Sitora com 12"),
     "2001/02": (_R, [("Rashid Amran", "Al-Gharafa", 16)], _W + " (Rachid Amrane); a soma dos gols com autor (93% dos gols) "
-                "dá o Omran Rachid com 9"),
+                "dá o mesmo jogador com 16 (Rachid Omran, em cinco grafias na RSSSF)"),
 }
 # o publicado que difere do que fica (até 2005/06 fica a soma dos gols com autor, com ao menos 95% dos gols com autor;
 # de 2008/09 em diante fica a lista oficial do qsl.qa, e a Wikipédia diferente vai aqui)
 ARTILHEIRO_DIFERENTE: dict = {
-    "2002/03": "a lista da RSSSF (qattops.html) e a Wikipédia en dão o Rachid Rouki (Al-Khor) com 15; na soma ele tem 10 "
-               "(222 dos 226 gols com autor): a lista deve contar outro torneio (o \"Combined Tournament\" da 1ª e da 2ª "
-               "divisão)",
-    "2004/05": "a Wikipédia en dá o Sonny Anderson com 20 (na soma, 24)",
-    "2005/06": "a Wikipédia en dá o Carlos Tenorio (Al-Sadd) com 21 (na soma, 16)",
-    "2011/12": "a Wikipédia en dá o Adriano com 18",
-    "2012/13": "a Wikipédia en dá o Sebastián Soria com 19",
+    "2004/05": "a Wikipédia en dá o Sonny Anderson com 20 (na soma, 24); D-253: fica o número da soma (ao menos 95% dos gols "
+               "com autor)",
+    "2011/12": "a Wikipédia en dá o Adriano com 18; D-253: fica o número da lista oficial (qsl.qa)",
+    "2012/13": "a Wikipédia en dá o Sebastián Soria com 19; D-253: fica o número da lista oficial (qsl.qa)",
+    "2021/22": "a Wikipédia en dá o Michael Olunga com 25 (artigo atualizado em 02/03/2022, antes do fim); D-253: fica o "
+               "número da lista oficial (qsl.qa)",
+}
+
+# Revisão de 26/12/2026, QAT1-005: a RSSSF escreve o mesmo jogador de vários jeitos (qat97 a qat06); nos autores dos gols
+# da RSSSF, a grafia do mesmo jogador no mesmo clube vira uma só (a mais frequente, ou a da lista de artilheiros da
+# RSSSF). Só os pares de revisao/QAT1/variantes_nomes.txt que são claramente o mesmo jogador (uma letra, a ordem do nome
+# e sobrenome do mesmo jogador ou o "Al-"/"El-"); ficam separados os nomes diferentes (Abdulaziz Karim x Hatim, Fahad x
+# Saad x Sahan x Fehaid Al-Shammari, Ahmed x Mohamed Alaaeldin, Mohamed Yasser x Nasser, Hussain x Hassan Al-Murri,
+# Fahad Al-Kawari x Al-Kaabi, Soud x Masoud Ghanem, Makai x Bakari Kouni, Hisham Zahed x Zayed, Saad Sattam x Sattam
+# Al-Shemmari) e a RSSSF x o transfermarkt, de 2011/12 em diante (Meshal x Meshaal Abdullah, Othman Al-Assas x El Assas,
+# Ali Mejbel x Majbel Fartous, Abdullah Al-Breik x Abdulla Al-Berik, Mohamed Salem Al-Mal): 6 a 10 anos depois, sem
+# prova de que é o mesmo. Chave (clube, grafia) -> nome.
+_GRAFIAS = {
+    "Al-Ahli de Doha": {
+        "Meshal Abdullah": ["Meshal Abdulla", "Meshel Abdullah", "Meshal Abdulllah"],
+        "Abdullah Jassem": ["Abdulla Jasem", "Abdullah Jasem"],
+        "Youssouf Mounif": ["Youssef Mounif"],
+        "Rachid El-Daouodi": ["Rachid Al-Daouodi", "Rachid Daouodi"],
+        "Younes Ali": ["Youses Ali"],
+        "Albouri Lah": ["Albouki Lah"],
+        "Ahmed Rahmeh": ["Ahmed Rahme"],
+    },
+    "Al-Arabi de Doha": {
+        "Sayyed Bashir": ["Sayyed Al-Bashir", "Sayed Bashir", "Sayyed A-Bashir", "Sayed Al-Baseeir", "Sayed Al-Basheer",
+                          "Sayedna Al-Basheer"],
+        "Messad Farhan": ["Massad Farhan", "Musad Farhan", "Massaad Farhan"],
+        "Mubarak Mustafa": ["Mubarak Mustapha"],
+        "Abdulaziz Karim": ["Abdulaziz Kareem"],
+        "Naser Kameel": ["Naser Kamil"],
+        "Mohamed Salem Al-Mal": ["Mohammed S. Al-Mal"],
+        "Mohamed Al-Nassiri": ["Mohamed Al-Nasseri", "Mohammed El Nasiri"],
+        "Salman Essa": ["Salman Eissa"],
+        "Mohammed Armoumin": ["Mohammed Armoumen"],
+        "Fabien Sipot": ["Fabian Sipot"],
+    },
+    "Al-Gharafa": {
+        "Ala'a Hubail": ["Alaa Hubail"],
+        "Rachid Omran": ["Omran Rachid", "Imran Rachid", "Rashid Omran", "Rasheed Omran"],
+        "Osvaldo Martinez": ["Ozvaldo Martinez"],
+        "Osvaldo": ["Ozvaldo"],
+        "Kaba Diawara": ["Kapa Diawara"],
+        "Mustafa Adam": ["Mustapha Adam", "Mustafa Adem", "Musatafa Adam", "Mostafa Adem"],
+        "Fahad Al-Shemmari": ["Fahad Al-Shummeri"],
+        "Fehaid Al-Shemmari": ["Fehaid Al-Shummeri"],
+        "Saad Al-Shammari": ["Saad Al-Shummeri"],
+        "Mujib Hamed": ["Moujib Hamed", "Mujeeb Hamed"],
+        "Adel Jadooa": ["Adel Jadoua"],
+        "Imad Mohamed": ["Emad Mohammed", "Emad Mohamed"],
+        "Elgato": ["Elato"],
+        "Djamel Belmadi": ["Djamal Belmadi"],
+        "Bilal Mohamed": ["Bilal Mohammed"],
+    },
+    "Al-Khor": {
+        "Rachid Rouki": ["Rachid Roki", "Rashid Rouki", "Rachid Roky", "Rachid Rouky"],
+        "Hussein Al-Meri": ["Hussain Al-Merri", "Hussain Al-Murri"],
+        "Abdullah Hassan": ["Abdulla Hassan"],
+        "Hadi Al-Merri": ["Hadi Al-Murri"],
+        "Qusai Munir": ["Qusai Mounir"],
+        "Nabil Anwar": ["Nabil M. Anwar"],
+        "Walid Mohyeddine": ["Walid Muhyeddin", "Walid Muhiddin", "Walid Muhiddine"],
+        "Christiano": ["Christano"],
+        "Rinaldo": ["Rimaldo"],
+        "Ali Juma": ["Ali Jumaa"],
+        "Mohamed Sayyed Adnan": ["Mohammed Sayyed Adnan"],
+    },
+    "Al-Rayyan": {
+        "Walid Jassem": ["Walid Jasem"],
+        "Ali Benarbia": ["Ali Benarabia"],
+        "Hussein Ali": ["Hussain Ali"],
+        "Gilson Souza": ["Gilson Sousa"],
+        "Ali Al-Meri": ["Ali Al-Merri", "Ali Al-Murri"],
+        "Fahad Al-Shemmari": ["Fahad Al-Shummeri"],
+        "Sahan Al-Shemmari": ["Sahan Al-Shummari"],
+        "Abdulrahman Al-Kawari": ["Abdulrahman Al-Kowari"],
+        "Alouma Bika": ["Alou Mabika"],
+        "Ali Rahma": ["Ali Rhama"],
+    },
+    "Al-Sadd": {
+        "Khalfan Ibrahim": ["Khalfan ibrahim"],
+        "Carlos Tenorio": ["Carlos Tenerio"],
+        "Abdulqader Keita": ["Abdelkader Keita", "Abdulkader Keita", "Abdelgader Keita", "Abbdulqader Keita"],
+        "Abdullah Kouni": ["Abdulla Koni", "Abdullah Kooni", "Abdullah Koni"],
+        "John Ottaka": ["John Otaka"],
+        "Fahad Al-Kowari": ["Fahad Al-Kawari"],
+        "Joseph Ogu": ["Joseph Oku"],
+        "Mohamed Gholam": ["Mohammed Ghulam"],
+        "Youssef Chippo": ["Youssouf Chippo"],
+        "Bouchaib El-Mbarki": ["El-Mbarki Boshib", "El-Mbarki Bochoaib", "Boushaib Lembarki", "Bushaib El-Mbarki",
+                               "Bou-Shouaib Mbarki", "Bu-Shieb El-Mbarki"],
+        "Abdulnasser Al-Obaidly": ["Abdulnasser Al-Obaydli"],
+    },
+    "Al-Shamal": {
+        "Doaij Nasser": ["Duaij Nasser"],
+        "Hashem Redha": ["Hashim Redha"],
+        "Qadar Moussa": ["Qadr Moussa"],
+    },
+    "Al-Wakrah": {
+        "Mirghani Al-Zein": ["Meerghani Al-Zein", "Al-Mirghani Al-Zein"],
+        "Mamoun Diop": ["Ma'amoun Diop"],
+        "Ali Qassem": ["Ali Qassim", "Ali Qasseem"],
+        "Soumah Osman": ["Soman Osman", "Sonah Osman", "Somah Osman", "Soumah Othman"],
+        "Yousef Ashmi": ["Yousef Ashami"],
+        "Hussein Al-Meri": ["Hussein Ali Al-Meri"],
+        "Ibrahim Salmeen": ["Ibrahim Salmin"],
+        "Jassem Al-Tamimi": ["Jasem Al-Tamimi"],
+        "Jassem Saleh": ["Jasem Saleh"],
+        "Ahmed Moussa": ["Ahmed Moosa"],
+        "Ali Mejbel Fartous": ["Ali Fartoos", "Ali M. Fatoos"],
+    },
+    "Qatar SC": {
+        "Sebastián Soria": ["Sebastián Súria", "Sebastian Suria"],
+        "Imad Ali Al-Housni": ["Imad Ali Al-Husni"],
+        "Yasser Nazmi": ["Yaser Nazmi"],
+        "Jasem Al-Buainain": ["Jasem Abu Al-Ainain"],
+        "Hossein Ammouta": ["Hossein Amouta"],
+        "Moammar Abdulrabb": ["Moammar Abdurrabb", "Muammar Abdulrab", "Moammar Abdul-Rabb"],
+        "Meshal Mubarak": ["Meshel Mubarak"],
+        "Juma Moosa": ["Juma Mousa"],
+        "Abdullah Ali": ["Abdulla Ali"],
+        "Abdullah Al-Hamad": ["Abdulla Al-Hamad"],
+        "Radhi Shnaishil": ["Radhi Shenaishil", "Radhi Shnaishel", "Radhi Shneishel"],
+    },
+}
+NOMES_JOGADOR: dict = {(c, g): nome for c, d in _GRAFIAS.items() for nome, gs in d.items() for g in gs}
+# QAT1-006: o apelido entre aspas fica entre parênteses ("Jose Carlos Pedro \x93Kalou\x94" e 'Jose Carlos Pedro "Kalou"'
+# da RSSSF, qat05; "\x91Calo\x92 Carlos Pedro Silva Morais", qat04); ver importar.nome_jogador
+
+# QAT1-004: sem artilheiro (D-75: duas fontes que se conferem, nome e número); a soma e a Wikipédia vão na observação
+SEM_ARTILHEIRO = {
+    "2005/06": "a Wikipédia en (2005–06 Qatar Stars League) dá o Carlos Tenorio (Al-Sadd) com 21 (na soma, 19)",
+}
+# QAT1-003: a soma dos gols com autor confere com a lista publicada (vai na fonte da linha do artilheiro)
+ARTILHEIRO_IGUAL = {
+    "2002/03": "igual à lista da RSSSF (qattops.html: Rachid Rouki, Al-Khor, 15) e à Wikipédia en (2002–03 Qatar Stars "
+               "League: Rachid Rokki, 15)",
+}
+# QAT1-013: observação de linhas da classificação, chave (ano em que a temporada termina, clube)
+_T96 = ("a tabela da RSSSF (qat96, a única com a temporada) tem 71 dos 72 jogos: dá 16 jogos ao Al-Gharafa (4-4-7) e ao "
+        "Al-Ahli de Doha (4-2-9), que somam 15 (falta um jogo Al-Ittihad x Al-Ahli)")
+OBS_CLASSIFICACAO = {
+    (1996, "Al-Gharafa"): _T96,
+    (1996, "Al-Ahli de Doha"): _T96,
+    (1996, "Al-Khor"): "a tabela da RSSSF (qat96) dá ao Al-Taawon 12 pontos com 3-2-11 (11 pelas vitórias e empates): "
+                       "erro da tabela ou bônus, sem outra fonte",
 }

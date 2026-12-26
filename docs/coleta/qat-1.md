@@ -37,29 +37,34 @@ RSSSF até 2007/08 e do ogol de 2008/09 em diante; o ogol e a RSSSF são casados
 e a data da RSSSF quando a do ogol é a do dia seguinte. Correções com prova em `coleta/qat-1/explicacoes.py`. Jogos de
 desempate: o do título de 1979/80 (Al-Sadd 1-0 Al-Arabi) e o do rebaixamento de 2010/11 (Al-Ahli 1-0 Al-Siliya), em
 fases próprias. Classificação: a tabela da RSSSF, com o campeão em cima. Pontos por vitória tirados da tabela: 2 até
-1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF (e o perdedor
-do desempate). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
+1991/92 e 3 de 1995/96 em diante; diferenças em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF, o perdedor
+do desempate e o perdedor da repescagem contra a 2ª divisão ("NB: ... relegated" da página; só o Al-Markhiya em 2023/24). Datas de 2010/11: as do qsl.qa (o ogol dá a data da rodada; com mais de 3 dias de diferença, jogo
 adiado, fica a do ogol). Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]",
 "Round 1 [Dec 31, Jan 1]"; 1996/97, 1998/99 e 1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)"
-na observação (76 jogos; nenhuma outra fonte tem o dia desses jogos). Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
-que ganhou o gol). Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das temporadas, conferido
-com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols com autor (ao menos
-95% dos gols com autor; o publicado diferente na observação); de 2008/09 em diante a lista oficial do qsl.qa (a soma do
-transfermarkt diferente na observação); 2006/07 e 2007/08 sem artilheiro. Hora: a do Catar (o ogol dá a de Brasília;
-conferida com o transfermarkt, 95% iguais em UTC; em 2010/11 a do qsl.qa nos jogos com a data dele).
+na observação (76 jogos; nenhuma outra fonte tem o dia desses jogos); o jogo "[later]" de 1999/00 fica sem data,
+com "data desconhecida (a página: later, ...)". Autores dos gols do transfermarkt só onde somam o placar, lado a lado (gol contra com o clube
+que ganhou o gol). Autores da RSSSF: a grafia do mesmo jogador no mesmo
+clube vira uma só (`explicacoes.NOMES_JOGADOR`, revisão de 26/12/2026), o apelido entre aspas fica entre parênteses e, em
+1996/97, entram os autores sem minuto. Artilheiro: até 2001/02 o publicado pela RSSSF (`qattops.html` e páginas das
+temporadas, conferido com a Wikipédia en; sem 1973/74, 1976/77, 1977/78 e 1979/80); de 2002/03 a 2005/06 a soma dos gols
+com autor (ao menos 95% dos gols com autor; o publicado diferente na observação; 2005/06 sem artilheiro pela D-75: a soma
+e a Wikipédia não se conferem); de 2008/09 em diante a lista oficial do qsl.qa (a soma do transfermarkt e a Wikipédia
+diferentes na observação; D-253); 2006/07 e 2007/08 sem artilheiro. Hora: a do Catar (o ogol dá a de Brasília;
+conferida com o transfermarkt, 95% iguais em UTC); em 2010/11 e 2011/12 a hora e o estádio do qsl.qa nos jogos com a
+mesma data e o mesmo placar (a hora da noite sem o "PM" ganha 12 h); nas rodadas 1 e 2 de 2009/10 (Ramadã, jogos às 21:00
+e 23:00) a do qsl.qa onde o ogol troca a hora dos jogos do dia.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (temporadas com os jogos todos); os placares do ogol
 contra os da RSSSF; o campeão em duas fontes.
 
 **Edições sem jogos:** 32 (1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1975/76, 1976/77, 1977/78, 1978/79, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1997/98).
 
-**Resumo:** 3606 jogos, 8732 gols com autor (1950 da RSSSF, 6782 do transfermarkt), 44 temporadas com
+**Resumo:** 3606 jogos, 8751 gols com autor (1969 da RSSSF, 6782 do transfermarkt), 43 temporadas com
 artilheiro; sem cartões (o transfermarkt só tem os vermelhos; ficam fora).
 
 **Faltam (sem fonte):** os jogos de 1963/64 a 1995/96 (só 1979/80 com o desempate do título) e de 1997/98, e 1996/97
 com 4 rodadas (nem a Wikipédia en ou ar, nem o ogol, o transfermarkt ou o qsl.qa têm os jogos; o qsl.qa começa em
-2008/09); o mando dos confrontos repetidos da RSSSF (2001/02 a 2006/07) e o gol a mais do Al-Sadd x Al-Khor de 2003/04
-(nenhuma outra fonte tem os jogos); autores dos gols de 2006/07 a 2010/11 (o transfermarkt começa em 2011/12; o "Match
+2008/09); o mando dos confrontos repetidos da RSSSF (2001/02 a 2006/07; nenhuma outra fonte tem os jogos); autores dos gols de 2006/07 a 2010/11 (o transfermarkt começa em 2011/12; o "Match
 Summary" do qsl.qa é um PDF por jogo, não baixado).
 
 | Temporada | Oficial | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
@@ -96,14 +101,14 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 | 1993/94 | sim |  | 0 | 0 | 0 | nenhuma | Al-Arabi de Doha | Al-Rayyan |
 | 1994/95 | sim |  | 0 | 0 | 0 | nenhuma | Al-Rayyan | — |
 | 1995/96 | sim | 9 | 0 | 0 | 0 | nenhuma | Al-Arabi de Doha | Al-Rayyan |
-| 1996/97 | sim | 9 | 17 | 42 | 16 | RSSSF | Al-Arabi de Doha | Al-Rayyan |
+| 1996/97 | sim | 9 | 17 | 42 | 33 | RSSSF | Al-Arabi de Doha | Al-Rayyan |
 | 1997/98 | sim | 9 | 0 | 0 | 0 | nenhuma | Al-Gharafa | Al-Rayyan |
 | 1998/99 | sim | 9 | 72 | 226 | 0 | RSSSF | Al-Wakrah | Al-Gharafa |
 | 1999/00 | sim | 9 | 72 | 209 | 174 | RSSSF | Al-Sadd | Al-Rayyan |
 | 2000/01 | sim | 9 | 72 | 228 | 205 | RSSSF | Al-Wakrah | Al-Arabi de Doha |
 | 2001/02 | sim | 9 | 72 | 244 | 228 | RSSSF | Al-Gharafa | Qatar SC |
 | 2002/03 | sim | 10 | 90 | 226 | 222 | RSSSF | Qatar SC | Al-Sadd |
-| 2003/04 | sim | 10 | 90 | 318 | 310 | RSSSF | Al-Sadd | Qatar SC |
+| 2003/04 | sim | 10 | 90 | 317 | 312 | RSSSF | Al-Sadd | Qatar SC |
 | 2004/05 | sim | 10 | 135 | 429 | 416 | RSSSF | Al-Gharafa | Al-Rayyan |
 | 2005/06 | sim | 10 | 135 | 384 | 379 | RSSSF | Al-Sadd | Qatar SC |
 | 2006/07 | sim | 10 | 135 | 367 | 0 | RSSSF | Al-Sadd | Al-Gharafa |
@@ -356,15 +361,13 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 10 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
 - Qatar SC: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
-- Artilheiro: Fabrice Akwa (Qatar SC), 12.
+- Artilheiro: Rachid Rouki (Al-Khor), 15.
 
 ### 2003/04
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Os jogos da RSSSF dão ao Al-Sadd 1 gol marcado a mais (39) e ao Al-Khor 1 gol sofrido a mais (26) do que a tabela da RSSSF e a da Wikipédia en (38 e 25): deve ser um dos dois Al-Sadd x Al-Khor (2-0 em 17/10/2003, com os autores, e 3-0 em 05/02/2004, sem eles; a RSSSF dá o Al-Sadd mandante nos dois). Sem outra fonte com os jogos, ficam os da RSSSF.
 - a RSSSF repete o mandante em 16 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
-- Diferenças: tabela, Al-Sadd: RSSSF {'jogos': 18, 'vitorias': 13, 'empates': 3, 'derrotas': 2, 'gols_pro': 38, 'gols_contra': 10}, jogos {'jogos': 18, 'vitorias': 13, 'empates': 3, 'derrotas': 2, 'gols_pro': 39, 'gols_contra': 10}; tabela, Al-Khor: RSSSF {'jogos': 18, 'vitorias': 6, 'empates': 6, 'derrotas': 6, 'gols_pro': 30, 'gols_contra': 25}, jogos {'jogos': 18, 'vitorias': 6, 'empates': 6, 'derrotas': 6, 'gols_pro': 30, 'gols_contra': 26}.
 - Artilheiro: Gabriel Batistuta (Al-Arabi de Doha), 25.
 
 ### 2004/05
@@ -379,7 +382,6 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 - Formato: pontos corridos, 10 clubes, 27 rodadas (três turnos).
 - Jogos: RSSSF.
 - a RSSSF repete o mandante em 1 confronto(s) (mais jogos em casa do que os turnos permitem): o mando desses jogos não é confiável.
-- Artilheiro: Sebastián Súria (Qatar SC), 19; Younes Mahmoud (Al-Khor), 19.
 
 ### 2006/07
 
@@ -404,19 +406,28 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Al-Gharafa x Al-Khor (2009-09-12): corrigido: o ogol dá 21:00; o site da liga (qsl.qa, arquivo 2009/2010, Week 1) dá 23:00.
+- Al-Khor x Al-Sailiya (2009-09-18): corrigido: o ogol dá 21:00; o site da liga (qsl.qa, arquivo 2009/2010, Week 2) dá 23:00.
+- Al-Sadd x Al-Ahli de Doha (2009-09-18): corrigido: o ogol dá 23:00; o site da liga (qsl.qa, arquivo 2009/2010, Week 2) dá 21:00.
+- Al-Kharaitiyat x Al-Rayyan (2009-09-19): corrigido: o ogol dá 21:00; o site da liga (qsl.qa, arquivo 2009/2010, Week 2) dá 23:00.
+- Qatar SC x Al-Arabi de Doha (2009-09-19): corrigido: o ogol dá 23:00; o site da liga (qsl.qa, arquivo 2009/2010, Week 2) dá 21:00.
 - Al-Kharaitiyat x Al-Sadd (2009-09-25): corrigido: o ogol dá o Al-Kharaitiyat mandante; a RSSSF (qat2010) e a tabela de resultados da Wikipédia en (2009–10 Qatar Stars League) dão Al-Sadd 1-1 Al-Kharaitiyat (o Al-Kharaitiyat 0-2 Al-Sadd é o do returno).
+- Al-Sailiya x Al-Kharaitiyat (2009-11-23): corrigido: o ogol dá o Al-Sailiya mandante nos dois jogos do par (23/11/2009 e 20/02/2010); o site da liga (qsl.qa, arquivo 2009/2010, Week 8: Al Kharaitiyat 1 - 1 Al Sailiya) e a tabela de resultados da Wikipédia en (2009–10 Qatar Stars League) (KHA_SAI 1–1, SAI_KHA 0–0) dão o Al-Kharaitiyat mandante no 1-1; a RSSSF (qat2010) dá o mando ao contrário nos dois jogos.
 - Al-Wakrah x Qatar SC: placar da RSSSF (o ogol dá 1-1).
 - Al-Sailiya x Umm Salal: placar da RSSSF (o ogol dá 0-2).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- RSSSF: 130 placares iguais, 0 diferentes.
+- RSSSF: 129 placares iguais, 2 diferentes.
+- Diferenças: 2009-11-23 Al-Kharaitiyat 1-1 Al-Sailiya (RSSSF 0-0); 2010-02-20 Al-Sailiya 0-0 Al-Kharaitiyat (RSSSF 1-1).
 - Artilheiro: Evraldo De Pereira (Cabore) (Al-Arabi de Doha), 21; Younus Mahmoud Khalaf (Al-Gharafa), 21.
 
 ### 2010/11
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
+- Al-Ahli de Doha x Al-Gharafa (2010-09-15): corrigido: jogo adiado da rodada 1: o ogol dá 15/09/2010, a data da rodada; o site da liga (qsl.qa, arquivo 2010/2011, Week 1: 2010-11-14 17:30 Al Ahli 1-7 Al Gharafa) e o transfermarkt (gesamtspielplan QSL 2010: Sun 14/11/10 Al-Ahli SC 1:7 Al-Gharafa) dão 14/11/2010.
 - Al-Khor x Qatar SC (2010-09-20): corrigido: o ogol dá 2-5; a tabela de resultados da Wikipédia en (2010–11 Qatar Stars League) dá 3-5, e com ele o Al-Khor e o Qatar SC fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada).
-- 61 datas do site da liga (qsl.qa) no lugar das do ogol; o ogol dá quase sempre uma data só para a rodada inteira (13 das 22 rodadas com todos os jogos no mesmo dia; o Al-Sadd x Al-Sailiya da rodada 13 no mesmo dia de dois jogos dos dois clubes na rodada 12); o site da liga (qsl.qa, arquivo da temporada 2010/2011, rodada a rodada) dá a data e a hora de cada jogo, com os 133 placares e mandos iguais aos do pacote. Entra a data do qsl.qa até 3 dias da do ogol (a mesma semana); com mais (jogo adiado), ou quando o qsl.qa põe o mesmo clube em dois jogos no mesmo dia, fica a do ogol, com a do qsl.qa na observação. Conferência em 2011/12 (já corrigida a data do Qatar SC x El Jaish): das 132 datas do qsl.qa, 128 iguais às do ogol e do transfermarkt; as outras 4 são de jogos adiados ou remarcados (o Al-Sadd 4-1 Al-Arabi de 16/01/2012 e o Al-Duhail 0-1 Al-Sadd de 20/11/2011, confirmados pela Wikipédia en, "2011–12 Al Sadd SC season", com a ficha do Soccerway, aparecem no qsl.qa em 23/10 e 29/11/2011; o Al-Wakrah x Al-Kharaitiyat e o Al-Rayyan x Al-Gharafa da rodada 7, em 28 e 29/11); em 2011/12 o qsl.qa ainda dá o Al-Ahli mandante contra o Al-Arabi (12/01/2012; o ogol, o transfermarkt e a Wikipédia dão o Al-Arabi) e Al-Ahli 0-1 El Jaish (09/03/2012; o ogol, o transfermarkt e a tabela da RSSSF dão 0-2); ficam as do ogol: Al-Ahli de Doha x Al-Gharafa (ogol 2010-09-15, qsl.qa 2010-11-14); Al-Rayyan x Al-Sadd (ogol 2011-02-05, qsl.qa 2011-03-02); Qatar SC x Al-Khor (ogol 2011-02-13, qsl.qa 2011-03-13); Al-Ahli de Doha x Al-Sadd (ogol 2011-03-05, qsl.qa 2011-03-02); Al-Ahli de Doha x Al-Wakrah (ogol 2011-03-23, qsl.qa 2011-03-27).
+- 61 datas do site da liga (qsl.qa) no lugar das do ogol; o ogol dá quase sempre uma data só para a rodada inteira (13 das 22 rodadas com todos os jogos no mesmo dia; o Al-Sadd x Al-Sailiya da rodada 13 no mesmo dia de dois jogos dos dois clubes na rodada 12); o site da liga (qsl.qa, arquivo da temporada 2010/2011, rodada a rodada) dá a data e a hora de cada jogo, com os 133 placares e mandos iguais aos do pacote. Entra a data do qsl.qa até 3 dias da do ogol (a mesma semana); com mais (jogo adiado), ou quando o qsl.qa põe o mesmo clube em dois jogos no mesmo dia, fica a do ogol, com a do qsl.qa na observação. Conferência em 2011/12 (já corrigida a data do Qatar SC x El Jaish): das 132 datas do qsl.qa, 128 iguais às do ogol e do transfermarkt; as outras 4 são de jogos adiados ou remarcados (o Al-Sadd 4-1 Al-Arabi de 16/01/2012 e o Al-Duhail 0-1 Al-Sadd de 20/11/2011, confirmados pela Wikipédia en, "2011–12 Al Sadd SC season", com a ficha do Soccerway, aparecem no qsl.qa em 23/10 e 29/11/2011; o Al-Wakrah x Al-Kharaitiyat e o Al-Rayyan x Al-Gharafa da rodada 7, em 28 e 29/11); em 2011/12 o qsl.qa ainda dá o Al-Ahli mandante contra o Al-Arabi (12/01/2012; o ogol, o transfermarkt e a Wikipédia dão o Al-Arabi) e Al-Ahli 0-1 El Jaish (09/03/2012; o ogol, o transfermarkt e a tabela da RSSSF dão 0-2); ficam as do ogol: Al-Rayyan x Al-Sadd (ogol 2011-02-05, qsl.qa 2011-03-02); Qatar SC x Al-Khor (ogol 2011-02-13, qsl.qa 2011-03-13); Al-Ahli de Doha x Al-Sadd (ogol 2011-03-05, qsl.qa 2011-03-02); Al-Ahli de Doha x Al-Wakrah (ogol 2011-03-23, qsl.qa 2011-03-27).
+- hora e estádio do site da liga (qsl.qa) em 129 jogos (com a mesma data e o mesmo placar; em 5 a hora do ogol era outra).
 - Al-Ahli de Doha e Al-Sailiya empataram em pontos no fim da tabela e jogaram o desempate do rebaixamento (Al-Ahli de Doha 1-0 Al-Sailiya); o Al-Sailiya caiu.
 - Artilheiro: Younus Mahmoud Khalaf (Al-Gharafa), 15.
 
@@ -427,6 +438,7 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 - Qatar SC x El Jaish (2011-09-25): corrigido: o ogol dá 25/09/2011; o transfermarkt e o qsl.qa (Week 2, 24/09/11 20:30) dão 24/09/2011 (o dia seguinte nos jogos da noite).
 - Umm Salal x Al-Ahli de Doha (2011-10-30): corrigido: o ogol dá Umm Salal 1-3 Al-Ahli (rodada 6) e Umm Salal 3-0 Al-Ahli (rodada 17), o Umm Salal mandante nos dois; o transfermarkt (gesamtspielplan 2011), o qsl.qa (Week 6, Al Ahli 3 - 1 Umm Salal, 30/10/2011) e a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) (AHL_UMM 3–1) dão o Al-Ahli mandante.
 - Al-Gharafa x Al-Wakrah (2012-02-18): corrigido: o ogol dá 3-1; a tabela de resultados da Wikipédia en (2011–12 Qatar Stars League) dá 2-1, e com ele o Al-Gharafa e o Al-Wakrah fecham com a tabela da RSSSF (a RSSSF não tem os jogos desta temporada).
+- hora e estádio do site da liga (qsl.qa) em 126 jogos (com a mesma data e o mesmo placar; em 10 a hora do ogol era outra).
 - autores dos gols do transfermarkt (rodadas): 132 dos 132 jogos casados com os gols somando o placar.
 - Artilheiro: Adriano (El Jaish), 19.
 
@@ -528,6 +540,7 @@ Summary" do qsl.qa é um PDF por jogo, não baixado).
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
 - autores dos gols do transfermarkt (rodadas): 131 dos 132 jogos casados com os gols somando o placar.
+- o Al-Markhiya perdeu a repescagem contra o Al-Shahania (2ª divisão; Al-Markhiya 1-3 Al-Shahania) e caiu.
 - RSSSF: 132 placares iguais, 0 diferentes.
 - Artilheiro: Akram Afif (Al-Sadd), 26.
 

@@ -8,7 +8,8 @@ copas (Emir/Amir Cup, Crown Prince Cup, Sheikh Jassem/Qassim Cup, Golden Four, o
 2003/04, a 2ª divisão, a repescagem), que vão para `fora`. A leitura é por linha, como no Irã (coleta/irn-1/ler_rsssf.py):
 - título de seção: linha sem placar na coluna 0 ("Round 1", "Final Table:", "Prince Cup 2010"); "Arabi bye" e os
   resultados sem placar da 2ª divisão ("Maitheer   bt  Mseimeer") não são título;
-- data: "[Oct 24]" ou no fim da linha do jogo ("... [Mar 1]"); intervalo ("Round 1 [Dec 31, Jan 1]", "[Dec 2,3]"): a
+- data: "[Oct 24]" ou no fim da linha do jogo ("... [Mar 1]"); "[later]" (1999/00): o jogo de baixo fica com a data de
+  cima só por dentro (ordem dos jogos) e "later" = essa data (QAT1-007: sem data no pacote); intervalo ("Round 1 [Dec 31, Jan 1]", "[Dec 2,3]"): a
   data é a do 1º dia (ordem dos jogos) e "entre" guarda o 1º e o último (D-228, 25/12/2026: o jogo fica sem data no
   pacote, com a nota "data entre ...");
 - jogo: "Mandante   2-1  Visitante"; ida e volta numa linha só: "Al Wakra  3-2 1-1 Al Sadd";
@@ -65,6 +66,10 @@ def texto(fim: int) -> str:
             t = b.decode("utf-16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else b.decode("latin-1")
             t = html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\r", "").replace("\t", "    ")
             t = t.replace("\x96", "-")   # travessão do Windows
+            # aspas e apóstrofo do cp1252 (QAT1-006): o apelido entre aspas simples ("\x91Calo\x92 Carlos ...") fica entre
+            # aspas duplas, como o "\x93Kalou\x94"; o apóstrofo ("Ala\x92a Hubail") vira "'"
+            t = re.sub(r"\x91([^\x91\x92\n]{1,30})\x92", r'"\1"', t)
+            t = t.replace("\x92", "'").replace("\x91", "'").replace("\x93", '"').replace("\x94", '"')
             t = re.sub(r"(?m)^(\s*\[[^\]\n]*)\}\s*$", r"\1]", t)   # "[... att: 50}" (2000/01): fecha com "]"
             for (ano, _), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
                 if ano == fim:
@@ -164,8 +169,9 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
 def pagina(fim: int) -> dict:
     _VIROU[0] = False
     linhas = texto(fim).split("\n")
-    tabelas, jogos = [], []
+    tabelas, jogos, notas = [], [], []
     secao, data, fora, viu_liga = "", None, False, False
+    later = None   # "[later]": o jogo vem depois da data de cima, dia desconhecido (QAT1-007)
     entre_ = None   # o 1º e o último dia quando a data da rodada é um intervalo (D-228)
     etapa = ""   # a etapa dos anos de mata-mata ("Region A (Kerman)", "Final Group Stage", "Group Stage")
     bloco = ""   # o título acima das rodadas e das pernas ("First Stage", "Championship Playoff", "Fifth Place Playoff")
@@ -212,7 +218,11 @@ def pagina(fim: int) -> dict:
             txt = a.group(3)
             k = i
             while "]" not in txt and k < len(linhas) and k < i + 3:
-                txt += " " + re.sub(r"^.*?\s{3,}", "", linhas[k].strip()) if re.search(r"\s{3,}\S", linhas[k]) else " " + linhas[k].strip()
+                jk = JOGO.match(linhas[k])
+                if jk:   # a continuação divide a linha do jogo de baixo ("Arabi  1-3 Siliya   used suspended player]", QAT1-014)
+                    txt += " " + jk.group(7).strip()
+                else:
+                    txt += " " + re.sub(r"^.*?\s{3,}", "", linhas[k].strip()) if re.search(r"\s{3,}\S", linhas[k]) else " " + linhas[k].strip()
                 k += 1
             dado = re.search(r"awarded (\d+)-(\d+)", txt)
             campo = re.search(r"(?:originally|abandoned at) (\d+)-(\d+)", txt)
@@ -246,7 +256,7 @@ def pagina(fim: int) -> dict:
                     aut += " " + linhas[k].strip()
                 i = k + 1
             base = {"secao": secao, "bloco": bloco, "etapa": etapa, "fora": fora, "data": d, "entre": e_, "mandante": j.group(1).strip(), "visitante": j.group(6).strip(),
-                    "obs": j.group(7).strip(), "linha": s}
+                    "obs": j.group(7).strip(), "linha": s, "later": None if d_linha else later}
             if j.group(4) is not None:   # ida e volta na mesma linha
                 jogos.append(dict(base, gm=int(j.group(2)), gv=int(j.group(3)), autores="", perna=1))
                 jogos.append(dict(base, mandante=base["visitante"], visitante=base["mandante"], gm=int(j.group(5)),
@@ -257,7 +267,7 @@ def pagina(fim: int) -> dict:
             continue
         d = _data(s, fim)
         if d:
-            data = d
+            data, later = d, None
             entre_ = _intervalo(s, fim)
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
@@ -266,7 +276,13 @@ def pagina(fim: int) -> dict:
                     fora = True
             continue
         if re.match(r"(?i)^\[\s*date\s*(\?|unknown)", s):   # "[date?]" (2001/02): o jogo abaixo não tem data
-            data = entre_ = None
+            data = entre_ = later = None
+            continue
+        if re.match(r"(?i)^\[\s*later\s*\]$", s):   # "[later]" (1999/00): depois da data de cima, dia desconhecido
+            later = data
+            continue
+        if s.startswith("NB"):   # "NB: Shahaniya promoted, Markheya relegated" (repescagem; fontes.rsssf_playoff)
+            notas.append({"secao": secao, "fora": fora, "texto": s})
             continue
         if s.startswith("["):
             continue
@@ -275,7 +291,7 @@ def pagina(fim: int) -> dict:
                 and not s.startswith(("NB", "(", "*", "-", "=")) and (s[:1].isupper() or s[:1].isdigit())):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|third place|semi|quarter|final\b|first leg|second leg|playoff)", s):
-                data = entre_ = None   # seção nova sem data não herda a da anterior (KSA1-002)
+                data = entre_ = later = None   # seção nova sem data não herda a da anterior (KSA1-002)
             if re.match(r"(?i)^(region [a-d]|final (group )?stage|group stage|qualifying stage|regional stage)", s):
                 etapa = s
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|group \d|group [ab]\b)", s):
@@ -284,7 +300,7 @@ def pagina(fim: int) -> dict:
                 fora = True
             elif re.match(r"(?i)^(round|playoff|semi|final|championship|regular|group|qatar stars league|league|table)", s):
                 fora = fora and not re.match(r"(?i)^(qatar stars league|regular)", s)
-    return {"tabelas": tabelas, "jogos": jogos}
+    return {"tabelas": tabelas, "jogos": jogos, "notas": notas}
 
 
 if __name__ == "__main__":
