@@ -983,3 +983,63 @@ porque espera a coleta. As outras esperam a revisão.
 - hai-1 2015, o "—" com a dica;
 - bra-serie-c 1992, a dica de 1994;
 - tah-2 2009/10, a dica de 2011/12.
+
+## Agente 1 (26/12/2026): conferência de a52259da (RC5-214 a 217) e recargas/subidas liberadas em 26/12
+
+**Consertos:**
+- **RC5-215:** um só jeito de escrever a posição no JS (`posDe`): vazia vira "fora da classificação final (posição
+  desconhecida)". Vale para a dica do quadradinho em História > Participações, a dica da trajetória e a Estreia e
+  Última participação do resumo do clube. Também a Melhor e a Pior campanha e o "colocado" dos cartões do resumo da
+  edição deixam de escrever "nullº" (ficam sem a posição). Conferido no navegador: 189 telas (participações, resumo,
+  campanhas, classificação e participantes das 46 linhas sem posição), nenhum "nullº", "undefined" ou "NaN".
+  Exemplos: Xilotepelt (nca-1) "Estreia 1988 · fora da classificação final (posição desconhecida)"; Producers (sur-1)
+  na estreia e na última.
+- **RC5-217:** a carga não olha mais a nota "posição desconhecida": a posição fica vazia só quando o pacote vem vazio
+  (`futebol/carregar_pacotes.py`). Os pacotes de e0e2d069 já trazem vazia a do rebaixado. sur-1 1971: de 1º a 9º, na
+  ordem do pacote (Coronie Boys 4º, M.V.V. 6º, P.V.V. 7º, Jai Hind 8º, Leo Victor 9º). No banco ficam 46 linhas sem
+  posição, nas 11 ligas da lista (atg-1 2, ber-1 7, bon-1 3, dma-1 2, grn-1 1, guf-1 1, lca-1 2, mex-1 2, nca-1 1,
+  skn-1 2, sur-1 23); a crc-1 não tem mais.
+- **RC5-214:** a dica usa o rótulo da edição da própria competição no ano olhado (hai-1 2020/21 Ouverture: "em 2024";
+  arg-2 1986/87: "em 1985"; hai-1 1988/89: "em 1990"). Sem edição naquele ano, fica como antes (aaaa/aa na liga de
+  temporada cruzada). Com a mesma conta do `revisao/RC6/T8/dica_ano.py` nas 161: 14.016 dicas, nenhuma fora do rótulo.
+- **RC5-216:** quando duas edições têm o mesmo ano e nome, o seletor leva a etiqueta da edição: "1974 (1) · Campeonato
+  Sudanês (Shield)" e "1974 (2) · ...".
+- **BOT1-013:** a carga passa a usar o nome que o pacote da própria competição dá ao seu país (antes só trocava o país
+  criado só com o código). No banco, BOT = "Botsuana". Foi o único país com nome diferente entre pacote e banco.
+- **GUI1-018 e bandeiras:** bandeiras de flagcdn.com (320 px, como as do acervo) para Guiné e para os outros países
+  novos, e para os que já estavam no site sem bandeira: República Dominicana, Guiana, Porto Rico, Nicarágua, Líbia,
+  Tonga, Samoa Americana, Tuvalu e Kiribati. São 36 ao todo. Bonaire, Guadalupe, Guiana Francesa e Martinica vêm com a
+  bandeira própria. **Saint-Martin fica sem bandeira**: a do flagcdn é a da França.
+- **msr-1:** o gerador quebrava (divisão por zero), porque nenhum clube tem mais de 1 jogo numa edição. O mínimo de
+  jogos de uma campanha nas curiosidades passou a ter piso 1.
+
+**Recargas e subidas**, todas pelo commit indicado (`carregar_head.py` com `REF`), todas "-> OK":
+- **CONCACAF, e0e2d069:**
+  - recarregadas: crc-1, sur-1, pan-1, usa-1, pur-1, hai-1, mex-1, jam-1, tri-1, cuw-1, hon-1, dom-1, guy-1 e nca-1;
+  - novas na LIBERADAS: aia-1, aru-1, atg-1, bah-1, ber-1, blz-1, bon-1, brb-1, cay-1, cub-1, dma-1, glp-1, grn-1,
+    guf-1, lca-1, msr-1, mtq-1, skn-1, smn-1, sxm-1, tca-1, vgb-1, vin-1 e vir-1.
+  - O recado fala em "20 novas", mas a lista tem 24. Subi as 24 da lista. A msr-1 está igual desde cfdf9236.
+- **Oceania, fcad2ea4:** nzl-1, nzl-2, nzl-copa, tga-1, fij-1, fij-2, cok-1, tah-1, tah-2, tah-copa, ncl-1 e van-2.
+  - No main, nzl-1, tah-1, tah-2 e tah-copa já têm um commit mais novo (6f89ec133, ajustes de 25/12): **não
+    carregado**.
+  - O disco também não foi carregado. A ncl-2 segue fora (D-227).
+- **África, pacote do main (541ed9fe4; gha-1 e ang-1 em ccb16f587):**
+  - recarregadas: civ-1, lby-1, egy-1, mar-1, alg-1, tun-1, rsa-1, nga-1, gha-1, cmr-1, tan-1, ang-1, cod-1, sdn-1 e
+    mli-1;
+  - novas na LIBERADAS: sen-1, mtn-1, cgo-1, zam-1, gui-1 e bot-1.
+- **Fora, como pedido:** a Ásia (tha-1, mas-1, aus-1, uzb-1, chn-1 esperam a conferência; qat-1, irq-1, jor-1, vie-1
+  esperam a 1ª revisão; a qat-1 do site não foi recarregada), a Europa nova e a ncl-2.
+
+**161 competições no site** (131 + 30).
+
+**O que mudou no painel:**
+- dados das 41 recarregadas, menos usa-1, jam-1, cuw-1, hon-1 e cok-1, que saíram iguais;
+- as 30 novas;
+- só a bandeira: asa-1, asa-2, asa-copa, kir-1, tga-2, tga-copa, tuv-1 e tuv-copa;
+- o index.html, com os consertos acima.
+
+**Teste:** testar_telas com 1.529 telas, 0 erro:
+- todas as abas das 71 carregadas (41 recarregadas e 30 novas);
+- duas telas de cada uma das outras 90.
+
+Mais as 189 telas da conferência de texto do RC5-215.

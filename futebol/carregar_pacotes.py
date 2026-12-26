@@ -126,6 +126,8 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
                 nome, conf = paises[codigo]
                 b.execute("UPDATE pais SET nome = ?, confederacao = coalesce(confederacao, ?) WHERE pais_id = ? AND nome = codigo",
                           (nome, conf, r[0]))
+            if codigo == comp.get("pais") and comp.get("pais_nome"):   # o país da própria competição: vale o nome do pacote
+                b.execute("UPDATE pais SET nome = ? WHERE pais_id = ? AND nome <> ?", (comp["pais_nome"], r[0], comp["pais_nome"]))   # BOT1-013
             return r[0]
         nome, conf = paises.get(codigo, (codigo, None))
         return b.execute("INSERT INTO pais (nome, codigo, confederacao) VALUES (?,?,?)", (nome, codigo, conf)).lastrowid
@@ -234,12 +236,12 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
                    r.get("fonte") or None))
 
     # ---- classificações, tabelas publicadas e artilheiros
-    # posição vazia: rebaixado fora da classificação parcial (D-38/D-134). O pacote que ainda numera essa linha (última
-    # posição + 1) traz a nota "posição desconhecida": a posição fica vazia também (RC5-193)
+    # posição vazia: rebaixado fora da classificação parcial (D-38/D-134, RC5-193). Só a que o pacote traz vazia: a nota
+    # "posição desconhecida" de quem não caiu mantém o número, que é a ordem da tabela (RC5-217)
     for r in ler(pasta, "classificacao_final.csv"):
         b.execute("INSERT INTO classificacao_final VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                   (ed[r["temporada"]], cl(r["clube"]),
-                   None if (r.get("observacao") or "").startswith("posição desconhecida") else num(r["posicao"]), num(r.get("jogos")), num(r.get("vitorias")), num(r.get("empates")),
+                   num(r["posicao"]), num(r.get("jogos")), num(r.get("vitorias")), num(r.get("empates")),
                    num(r.get("derrotas")), num(r.get("gols_pro")), num(r.get("gols_contra")), num(r.get("pontos")), num(r.get("ajuste_pontos")),
                    r.get("situacao") or None, r.get("fonte") or None, r.get("observacao") or None))
     # edição só com campeão e vice (sem classificação no pacote, ex.: Cearense 1916-1938): campeão em 1º e vice em 2º,

@@ -97,7 +97,12 @@ POR_POS = lambda r: (r[1] is None, r[1] or 0)
 BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PAR": "py", "PER": "pe", "ECU": "ec", "BOL": "bo", "VEN": "ve",
             "ENG": "gb-eng", "SCO": "gb-sct", "WAL": "gb-wls", "NIR": "gb-nir", "ESP": "es", "ITA": "it", "GER": "de", "FRA": "fr",
             "POR": "pt", "NED": "nl", "BEL": "be", "TUR": "tr", "MEX": "mx", "USA": "us", "EGY": "eg", "NZL": "nz", "JPN": "jp", "GDR": "dd", "MAR": "ma", "TAH": "pf", "CAN": "ca", "ALG": "dz", "HON": "hn", "KOR": "kr", "CRC": "cr", "TUN": "tn", "NCL": "nc", "RSA": "za", "FIJ": "fj", "GUA": "gt", "NGA": "ng", "GRE": "gr", "GHA": "gh", "PNG": "pg", "SLV": "sv", "KSA": "sa", "PAN": "pa", "CZE": "cz", "SOL": "sb", "CMR": "cm", "TCH": "cz", "NOR": "no", "TAN": "tz", "ANG": "ao", "DEN": "dk", "POL": "pl", "CYP": "cy", "SUI": "ch", "VAN": "vu", "JAM": "jm", "COD": "cd", "CUW": "cw", "SDN": "sd", "HAI": "ht", "COK": "ck", "TRI": "tt", "MLI": "ml", "IRN": "ir", "AUT": "at", "SAM": "ws", "SUR": "sr", "UAE": "ae",
-            "CRO": "hr", "CIV": "ci", "QAT": "qa", "HUN": "hu", "SWE": "se", "CUB": "cu", "ROU": "ro", "UKR": "ua", "AUS": "au", "UZB": "uz", "SEN": "sn"}
+            "CRO": "hr", "CIV": "ci", "QAT": "qa", "HUN": "hu", "SWE": "se", "CUB": "cu", "ROU": "ro", "UKR": "ua", "AUS": "au", "UZB": "uz", "SEN": "sn",
+            # flagcdn.com/w320 (26/12): CONCACAF e CAF novas e as que faltavam (GUI1-018); Saint-Martin fica sem (lá é a da França)
+            "AIA": "ai", "ARU": "aw", "ATG": "ag", "BAH": "bs", "BER": "bm", "BLZ": "bz", "BOE": "bq", "BRB": "bb", "CAY": "ky", "DMA": "dm",
+            "GLP": "gp", "GRN": "gd", "GUF": "gf", "LCA": "lc", "MSR": "ms", "MTQ": "mq", "SKN": "kn", "SXM": "sx", "TCA": "tc", "VGB": "vg",
+            "VIN": "vc", "VIR": "vi", "MTN": "mr", "CGO": "cg", "ZAM": "zm", "GUI": "gn", "BOT": "bw", "DOM": "do", "GUY": "gy", "PUR": "pr",
+            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -134,7 +139,10 @@ def catalogo(dados: dict) -> list[dict]:
 
 # pacotes que o Guilherme liberou para o painel (pacote em andamento fica no banco, mas não aparece no seletor)
 LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "arg-1", "eng-1", "esp-1", "uru-1", "ita-1", "chi-1", "col-1", "ger-1", "par-1", "per-1", "ecu-1", "bra-sp-2", "bol-1", "por-1", "ned-1", "ven-1", "fra-1", "sco-1", "bra-rj-1", "egy-1", "nzl-1", "bel-1", "tur-1", "usa-1", "gdr-1", "uru-copa", "par-copa", "ecu-copa", "col-copa", "arg-copa", "hon-1", "tah-1", "ncl-1", "mex-1", "jpn-1", "mar-1", "alg-1", "crc-1", "tun-1", "chi-copa", "rsa-1", "fij-1", "gua-1", "ven-copa", "kor-1", "nga-1", "gre-1", "gha-1", "png-1", "ksa-1", "slv-1", "pan-1", "cze-1", "bra-mg-1", "cmr-1", "sol-1", "tch-1", "bra-rs-1", "bra-pr-1", "bra-ce-1", "nor-1", "tan-1", "can-1", "ang-1", "bra-go-1", "bra-sc-1", "pol-1", "den-1", "cyp-1", "bra-ba-1", "bra-pe-1", "bra-al-1", "arg-2", "bra-pa-1", "van-1", "jam-1", "sui-1", "cod-1", "bra-mt-1", "col-2", "cuw-1", "sdn-1", "hai-1", "cok-1", "tri-1", "mli-1", "irn-1", "bra-am-1", "aut-1", "sam-1", "sur-1", "ecu-2", "uru-2", "uae-1", "cro-1", "civ-1", "asa-1", "qat-1", "tga-1", "hun-1", "dom-1", "lby-1", "guy-1", "swe-1", "pur-1", "nca-1",
-             "nzl-2", "nzl-copa", "tuv-1", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-copa", "fij-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2", "kir-1"}   # Oceania (recado da revisão de 24/12)
+             "nzl-2", "nzl-copa", "tuv-1", "sol-copa", "fij-copa", "ncl-copa", "tah-copa", "cok-copa", "sam-copa", "asa-copa", "tga-copa", "tuv-copa", "fij-2", "tah-2", "van-2", "sam-2", "asa-2", "tga-2", "kir-1",   # Oceania (recado da revisão de 24/12)
+             "aia-1", "aru-1", "atg-1", "bah-1", "ber-1", "blz-1", "bon-1", "brb-1", "cay-1", "cub-1", "dma-1", "glp-1", "grn-1",   # CONCACAF
+             "guf-1", "lca-1", "msr-1", "mtq-1", "skn-1", "smn-1", "sxm-1", "tca-1", "vgb-1", "vin-1", "vir-1",   # (revisão de 26/12)
+             "sen-1", "mtn-1", "cgo-1", "zam-1", "gui-1", "bot-1"}   # África (revisão de 26/12)
 
 
 def competicoes_dos_pacotes() -> None:
@@ -547,7 +555,7 @@ def curiosidades(con: sqlite3.Connection, ed: list[dict], edp: list[dict], part:
                 "pts": pontos(i, jj, vv, ee), "ap": pontos(i, jj, vv, ee) / (edp[i]["pv"] * jj)}
 
     maior = max(max(xs) for xs in j.values())   # mais jogos de um clube numa edição (na Série D, menos de 30)
-    min_camp, min_def = min(20, maior // 2), min(30, maior)
+    min_camp, min_def = max(1, min(20, maior // 2)), min(30, maior)   # piso 1: a msr-1 tem 1 jogo por clube no máximo
     camps = [campanha(c, i) for c in j for i in range(len(edp)) if j[c][i] >= min_camp]
     anos_tit = defaultdict(list)
     for x in ed:
@@ -1739,6 +1747,9 @@ const seguir = (svg, x) => { const r = svg.parentElement, vb = svg.viewBox && sv
   r.scrollLeft = x * svg.clientWidth / vb.width - r.clientWidth * 0.55; };
 // ano para mostrar: a temporada quando ela cruza o ano ("1992/93"); nas contas (décadas, eixos) vale o número
 const anoT = x => x.t || x.ano;
+// posição de um clube numa edição; vazia = rebaixado fora da tabela parcial (RC5-193, RC5-215)
+const SEM_POS = 'fora da classificação final (posição desconhecida)';
+const posDe = (q, n, rot = '') => q == null ? SEM_POS : q + 'º ' + rot + 'de ' + n;
 // o mesmo a partir só do ano de início (cartões que guardam o ano): a temporada da edição daquele ano (ES-014)
 const tDoAno = a => { const e = EDP.find(x => x.ano === a); return e ? anoT(e) : a; };
 // inicial do torneio quando o ano tem mais de uma edição (PN4-011): "2024 A" e "2024 C"; o menor começo que separa os nomes
@@ -1918,7 +1929,7 @@ document.addEventListener('click', ev => {
       const cel = Array.from({ length: N }, (_, i) => {
         if (!onde.has(i)) return '<i></i>';
         const e = EDP[i], m = medalha(i, c);
-        return '<i class="on' + (m ? ' m-' + m : '') + '" data-dica="' + esc('<b>' + anoT(e) + (e.comp ? ' · ' + e.comp : '') + '</b><br>' + c + ': ' + onde.get(i) + 'º de ' + e.n + (m ? ' · ' + MEDALHA[m] : '')) + '"></i>';
+        return '<i class="on' + (m ? ' m-' + m : '') + '" data-dica="' + esc('<b>' + anoT(e) + (e.comp ? ' · ' + e.comp : '') + '</b><br>' + c + ': ' + posDe(onde.get(i), e.n) + (m ? ' · ' + MEDALHA[m] : '')) + '"></i>';
       }).join('');
       return '<div class="pt-linha"><div class="clube">' + (ESCUDOS[c] ? '<img loading="lazy" decoding="async" class="escudo" alt="" src="' + ESCUDOS[c] + '" style="--c1:' + c1 + '">'
         : '<span class="bola" style="background:linear-gradient(90deg,' + c1 + ' 0 55%,' + c2 + ' 55%)"></span>') + '<span>' + esc(c) + '</span></div>' +
@@ -2357,8 +2368,11 @@ function corridaPosicoes(id, medalhas) {
   const MEDIA = EDS.reduce((a, e) => a + e.g, 0) / EDS.reduce((a, e) => a + e.j, 0);
   // lista por década, da mais nova para a mais antiga
   const dec10 = {}; EDS.forEach(e => (dec10[Math.floor(e.ano / 10) * 10] = dec10[Math.floor(e.ano / 10) * 10] || []).push(e));
+  // duas edições com o mesmo ano e nome (sdn-1 1974 (1) e (2)): o rótulo leva a etiqueta da edição (RC5-216)
+  const rotSel = e => anoT(e) + ' · ' + e.nome, nSel = {}; EDS.forEach(e => nSel[rotSel(e)] = (nSel[rotSel(e)] || 0) + 1);
   sel.innerHTML = Object.keys(dec10).sort((a, b) => b - a).map(d => '<optgroup label="Anos ' + d + '">' +
-    dec10[d].slice().reverse().map(e => '<option value="' + e.id + '">' + anoT(e) + ' · ' + esc(e.nome) + '</option>').join('') + '</optgroup>').join('');
+    dec10[d].slice().reverse().map(e => '<option value="' + e.id + '">' + anoT(e) + (nSel[rotSel(e)] > 1 && EDP[IDX[e.id]].comp ? ' ' + esc(EDP[IDX[e.id]].comp) : '') +
+      ' · ' + esc(e.nome) + '</option>').join('') + '</optgroup>').join('');
   let atual = EDS[EDS.length - 1].id, todos = false;
   const dec = x => x.toFixed(2).replace('.', ',');
   const kpi = (v, rot, sub) => '<div class="kpi"><b>' + v + '</b><span>' + rot + '</span><small>' + sub + '</small></div>';
@@ -2471,7 +2485,10 @@ function corridaPosicoes(id, medalhas) {
     ].join('') + '</div>';
     // texto inteiro e, no celular, curto: '↓ caiu da Série A' vira '↓ Série A'; 'já estava' e 'ficou' viram '='
     const dois = (longo, curto) => '<span class="longo">' + longo + '</span><span class="curto">' + curto + '</span>';
-    const rotA = a => (e.t || '').includes('/') ? a + '/' + String(a + 1).slice(2) : a;   // 2011 -> 2011/12 na liga de temporada cruzada
+    // o ano olhado no formato da edição da competição naquele ano (hai-1 2024 Spécial: '2024'; RC5-214); sem edição
+    // naquele ano, no formato da edição aberta (2011 -> 2011/12 na liga de temporada cruzada)
+    const rotAno = {}; EDS.forEach(x => { if (!(x.ano in rotAno)) rotAno[x.ano] = String(anoT(x)).split(' ')[0]; });
+    const rotA = a => rotAno[a] || ((e.t || '').includes('/') ? a + '/' + String(a + 1).slice(2) : a);
     const seta = (de, x) => { const v = de ? x.veio : x.foi, a = rotA(de ? x.aV : x.aF);
       return !de && x.semAc ? '<span class="mv" title="jogou a ' + NV(v) + ' em ' + a + '; a fonte não dá acesso nesta edição">' + NV(v) + '</span>'
       : v === -1 ? '<span class="mv fora" title="em ' + a + ' só tem jogos não disputados (W.O., não realizados)">—</span>'   // RC5-199
@@ -2522,7 +2539,7 @@ function corridaPosicoes(id, medalhas) {
     const casa = J.length ? lado('m') : null, fora = J.length ? lado('v') : null;
     const ladoCard = (rot, x, onde) => cartao(rot, um(x.c, x.pts, 'pontos ' + onde + ' em ' + x.j + ' jogos'),
       '<b>' + esc(nE(x.c)) + '</b> · ' + x.v + ' V · ' + x.e + ' E · ' + x.d + ' D · ' + pct(x.ap) + ' de aproveitamento');
-    const colocado = r => e.sc && e.mata ? '' : ' · ' + r[1] + 'º colocado';   // copa sem campeão: sem "1º colocado" (ARGCOPA-002)
+    const colocado = r => (e.sc && e.mata) || r[1] == null ? '' : ' · ' + r[1] + 'º colocado';   // copa sem campeão: sem "1º colocado" (ARGCOPA-002)
     const cards = [
       ataque && cartao('Melhor ataque', um(ataque[0], ataque[6], 'gols em ' + ataque[2] + ' jogos'), '<b>' + esc(nE(ataque[0])) + '</b>' + colocado(ataque)),
       defesa && cartao('Melhor defesa', um(defesa[0], defesa[7], 'gols sofridos em ' + defesa[2] + ' jogos'), '<b>' + esc(nE(defesa[0])) + '</b> · ' + dec(defesa[7] / defesa[2]) + ' por jogo'),
@@ -2715,7 +2732,7 @@ function corridaPosicoes(id, medalhas) {
     svg += '<path class="cl-traj" d="' + d + '" stroke="' + corDe(c) + '"/>';
     for (const [i, q, J, V, E, D] of cq) { const m = medalha(i, c);
       svg += '<circle class="cl-ponto ' + (m || '') + '" cx="' + X(i) + '" cy="' + Y(q) + '" r="' + (m ? 6 : 4) + '" style="--c:' + corDe(c) + '" data-dica="' +
-        esc('<b>' + nomeEd(i) + '</b><br>' + q + 'º de ' + nCl(EDS[i]) + (m ? ' · ' + MED[m] : '') + '<br>' + V + ' V · ' + E + ' E · ' + D + ' D') + '"/>'; }
+        esc('<b>' + nomeEd(i) + '</b><br>' + posDe(q, nCl(EDS[i])) + (m ? ' · ' + MED[m] : '') + '<br>' + V + ' V · ' + E + ' E · ' + D + ' D') + '"/>'; }
     const traj = document.getElementById('cl-traj');
     traj.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="cl-traj-svg" role="img" aria-label="Posição final em cada edição">' + svg + '</svg>';
     traj.scrollLeft = traj.scrollWidth;   // no celular rola de lado: começa nas edições mais novas
@@ -2738,11 +2755,11 @@ function corridaPosicoes(id, medalhas) {
     const placar = j => '<div class="cu-jogo">' + escP(j[5] ? c : j[2]) + '<b>' + (j[5] ? j[3] + ' × ' + j[4] : j[4] + ' × ' + j[3]) + '</b>' + escP(j[5] ? j[2] : c) + '</div>';
     const art = (ARTC[c] || [])[0], primeira = cs[0], ultima = cs[cs.length - 1];
     const cards = [
-      cartao('Estreia', um(c, anoT(EDS[primeira[0]]), nomeEd(primeira[0]).split(' · ')[1] || CONF.curto), primeira[1] + 'º colocado de ' + nCl(EDS[primeira[0]])),
-      cartao('Última participação', um(c, anoT(EDS[ultima[0]]), EDP[ultima[0]].comp || CONF.curto), ultima[1] + 'º colocado de ' + nCl(EDS[ultima[0]])),
+      cartao('Estreia', um(c, anoT(EDS[primeira[0]]), nomeEd(primeira[0]).split(' · ')[1] || CONF.curto), posDe(primeira[1], nCl(EDS[primeira[0]]), 'colocado ')),
+      cartao('Última participação', um(c, anoT(EDS[ultima[0]]), EDP[ultima[0]].comp || CONF.curto), posDe(ultima[1], nCl(EDS[ultima[0]]), 'colocado ')),
       cartao('Mais temporadas seguidas', um(c, seq[0], 'temporadas sem faltar'), 'de ' + anosC[seq[1]] + ' a ' + anosC[seq[2]]),
-      bom && cartao('Melhor campanha', um(c, pct(ap(bom)), 'de aproveitamento'), nomeEd(bom[0]) + ' · ' + bom[1] + 'º · ' + bom[3] + ' V · ' + bom[4] + ' E · ' + bom[5] + ' D'),
-      ruim && cartao('Pior campanha', um(c, pct(ap(ruim)), 'de aproveitamento'), nomeEd(ruim[0]) + ' · ' + ruim[1] + 'º · ' + ruim[3] + ' V · ' + ruim[4] + ' E · ' + ruim[5] + ' D'),
+      bom && cartao('Melhor campanha', um(c, pct(ap(bom)), 'de aproveitamento'), nomeEd(bom[0]) + ' · ' + (bom[1] == null ? '' : bom[1] + 'º · ') + bom[3] + ' V · ' + bom[4] + ' E · ' + bom[5] + ' D'),
+      ruim && cartao('Pior campanha', um(c, pct(ap(ruim)), 'de aproveitamento'), nomeEd(ruim[0]) + ' · ' + (ruim[1] == null ? '' : ruim[1] + 'º · ') + ruim[3] + ' V · ' + ruim[4] + ' E · ' + ruim[5] + ' D'),
       cartao('Mais gols numa edição', um(c, gols[6], 'gols em ' + gols[2] + ' jogos'), nomeEd(gols[0])),
       js.length && cartao('Maior goleada aplicada', placar(aplicada), '<b>' + esc(c) + '</b> × <b>' + esc(aplicada[2]) + '</b> · ' + (aplicada[5] ? 'em casa' : 'fora') + ' · ' + EDS[aplicada[0]].ano),
       js.length && cartao('Maior goleada sofrida', placar(sofrida), '<b>' + esc(c) + '</b> × <b>' + esc(sofrida[2]) + '</b> · ' + (sofrida[5] ? 'em casa' : 'fora') + ' · ' + EDS[sofrida[0]].ano),
