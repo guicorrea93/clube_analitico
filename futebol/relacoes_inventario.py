@@ -647,6 +647,31 @@ PARTES = {"BRA": [
      "Torneio aberto aos 2 primeiros de 19 distritos cuja edição de 2015 foi o título nacional (RSSSF e o pacote lca-1); "
      "as de 2016 e 2018 não deram título.", True),
 ],
+    # AFC, bloco 1 (26/12/2026): antecessoras que os pacotes contam no campeonato nacional
+    "KSA": [
+    ("", "His Majesty's League", "Saudi Pro League",
+     "Campeonato nacional da era amadora (1957/58 a 1973/74), fase final em Riad entre os campeões das regiões; a SAFF "
+     "reclassificou essas edições como títulos de liga em 2025 (antes contavam como King's Cup), e o pacote ksa-1 as conta.", True),
+    ("", "Saudi Categorization League", "Saudi Pro League",
+     "Edição única de 1974/75, entre os 16 melhores das ligas regionais, que formou a liga nacional de 1975/76; a SAFF conta "
+     "o título como campeonato saudita (lista oficial de 2025), e o pacote ksa-1 também.", True),
+],
+    "JPN": [
+    ("", "Japan Soccer League", "J1 League",
+     "Liga de clubes de empresa que foi o topo do Japão de 1965 a 1991/92, antes da J.League; sem unificação oficial, mas a "
+     "RSSSF e a Wikipédia põem os campeões dela na lista japonesa, e o pacote jpn-1 os conta.", True),
+],
+    "IRN": [
+    ("", "Local League", "Persian Gulf Pro League",
+     "Primeira liga nacional de clubes do Irã (1970/71 e 1971/72), com fase regional e final em Teerã; a RSSSF e a "
+     "Wikipédia contam os títulos no campeonato iraniano, e o pacote irn-1 também.", True),
+    ("", "Takht Jamshid Cup", "Persian Gulf Pro League",
+     "Liga nacional da federação de 1973/74 a 1977/78 (a de 1978/79 parou na revolução); a RSSSF, a Wikipédia e o pacote "
+     "irn-1 contam os títulos no campeonato iraniano.", True),
+    ("", "Qods League", "Persian Gulf Pro League",
+     "Liga nacional de clubes de uma temporada só (1989/90); a RSSSF, a Wikipédia e o pacote irn-1 contam o título no "
+     "campeonato iraniano.", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
@@ -664,4 +689,9 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                 "HON": {("", "Torneo Apertura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras",
                         ("", "Torneo Clausura de la Liga de Ascenso de Honduras"): "Liga Nacional de Ascenso de Honduras"},
                 "SLV": {("", "Torneo Apertura de la Segunda División de El Salvador"): "Segunda División de El Salvador",
-                        ("", "Torneo Clausura de la Segunda División de El Salvador"): "Segunda División de El Salvador"}}
+                        ("", "Torneo Clausura de la Segunda División de El Salvador"): "Segunda División de El Salvador"},
+                # AFC, bloco 1 (26/12/2026)
+                "KOR": {("", "National Semi-professional Football League spring season"): "National Semi-professional Football League",
+                        ("", "National Semi-professional Football League autumn season"): "National Semi-professional Football League",
+                        ("", "Korea National League championship playoff"): "Korea National League",
+                        ("", "K5 League Championship"): "K5 League"}}

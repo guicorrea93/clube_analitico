@@ -677,3 +677,16 @@ GRN;10;Carriacou e Petite Martinique;ilha
 VIN;BEQ;Bequia;ilha
 VIN;MUS;Mustique;ilha
 MTQ;FDF;Fort-de-France;cidade
+KSA;WES;Região Ocidental (Hejaz: Jidá, Meca, Medina, Taif);região
+KSA;CEN;Região Central (Najd: Riad);região
+KSA;04;Província Oriental;província
+JPN;01;Hokkaido;prefeitura
+JPN;THK;Tohoku;região
+JPN;KNT;Kanto;região
+JPN;HSE;Hokushinetsu;região
+JPN;TKI;Tokai;região
+JPN;KNS;Kansai;região
+JPN;CGK;Chugoku;região
+JPN;SKK;Shikoku;região
+JPN;KYS;Kyushu;região
+IRN;23;Teerã;província

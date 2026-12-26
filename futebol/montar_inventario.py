@@ -71,7 +71,19 @@ PAISES = {"MUNDO": "Mundo (globais e intercontinentais)", "CONMEBOL": "América 
           "MSR": "Montserrat", "BLZ": "Belize", "ARU": "Aruba", "DMA": "Dominica", "CAY": "Ilhas Cayman",
           "TCA": "Turks e Caicos", "VIR": "Ilhas Virgens Americanas", "BAH": "Bahamas",
           "VGB": "Ilhas Virgens Britânicas", "AIA": "Anguila", "GUF": "Guiana Francesa", "GLP": "Guadalupe",
-          "MTQ": "Martinica", "SXM": "Sint Maarten", "SMN": "Saint-Martin", "BON": "Bonaire"}
+          "MTQ": "Martinica", "SXM": "Sint Maarten", "SMN": "Saint-Martin", "BON": "Bonaire",
+          # AFC, pelo ranking de clubes da AFC de 25/11/2026 (coleta/comum-asia/COMECE-AQUI.md, 3); as Marianas do Norte
+          # (membro associado, sem ranking) no fim
+          "AFC": "Ásia (continentais e internacionais)",
+          "KSA": "Arábia Saudita", "JPN": "Japão", "KOR": "Coreia do Sul", "UAE": "Emirados Árabes Unidos", "IRN": "Irã",
+          "QAT": "Catar", "THA": "Tailândia", "MAS": "Malásia", "AUS": "Austrália", "UZB": "Uzbequistão", "CHN": "China",
+          "IRQ": "Iraque", "JOR": "Jordânia", "VIE": "Vietnã", "SGP": "Singapura", "IDN": "Indonésia", "CAM": "Camboja",
+          "OMA": "Omã", "KUW": "Kuwait", "BHR": "Bahrein", "TKM": "Turcomenistão", "HKG": "Hong Kong", "LIB": "Líbano",
+          "IND": "Índia", "KGZ": "Quirguistão", "TJK": "Tajiquistão", "BAN": "Bangladesh", "PHI": "Filipinas",
+          "TPE": "Taipé Chinesa", "SYR": "Síria", "MYA": "Mianmar", "MNG": "Mongólia", "BHU": "Butão",
+          "PRK": "Coreia do Norte", "MDV": "Maldivas", "PLE": "Palestina", "BRU": "Brunei", "LAO": "Laos", "MAC": "Macau",
+          "AFG": "Afeganistão", "NEP": "Nepal", "TLS": "Timor-Leste", "SRI": "Sri Lanka", "YEM": "Iêmen",
+          "PAK": "Paquistão", "GUM": "Guam", "NMI": "Ilhas Marianas do Norte"}
 # a preposição do título ("Províncias da Argentina", "Estados do Brasil", "Distritos de Portugal"); o padrão é "do"
 PREPOSICAO = {"ARG": "da", "COL": "da", "VEN": "da", "BOL": "da",
               "ENG": "da", "ITA": "da", "ESP": "da", "GER": "da", "GDR": "da", "FRA": "da", "BEL": "da", "HOL": "da",
@@ -89,13 +101,18 @@ PREPOSICAO = {"ARG": "da", "COL": "da", "VEN": "da", "BOL": "da",
               "LCA": "de", "ATG": "de", "VIN": "de", "GRN": "de", "BER": "das", "BRB": "de", "MSR": "de",
               "BLZ": "de", "ARU": "de", "DMA": "da", "CAY": "das", "TCA": "de", "VIR": "das", "BAH": "das",
               "VGB": "das", "AIA": "de", "GUF": "da", "GLP": "de", "MTQ": "da", "SXM": "de", "SMN": "de",
-              "BON": "de"}
+              "BON": "de",
+              "KSA": "da", "KOR": "da", "UAE": "dos", "THA": "da", "MAS": "da", "AUS": "da", "CHN": "da", "JOR": "da",
+              "SGP": "de", "IDN": "da", "OMA": "de", "HKG": "de", "IND": "da", "BAN": "de", "PHI": "das", "TPE": "de",
+              "SYR": "da", "MYA": "de", "MNG": "da", "PRK": "da", "MDV": "das", "PLE": "da", "BRU": "de", "MAC": "de",
+              "TLS": "de", "GUM": "de", "NMI": "das"}
 CONFEDERACAO = {"MUNDO": "MUNDO", "CONMEBOL": "CONMEBOL", "BRA": "CONMEBOL", "ARG": "CONMEBOL", "COL": "CONMEBOL",
                 "URU": "CONMEBOL", "ECU": "CONMEBOL", "PAR": "CONMEBOL", "VEN": "CONMEBOL", "CHI": "CONMEBOL",
                 "PER": "CONMEBOL", "BOL": "CONMEBOL",
                 **{p: "UEFA" for p in ("UEFA", "ENG", "ITA", "ESP", "GER", "GDR", "SAA", "FRA", "POR", "BEL", "NED", "TUR", "GRE", "CZE", "TCH", "POL", "NOR", "DEN", "CYP", "SUI", "AUT", "HUN", "CRO", "SWE", "SCO", "ROU", "UKR", "AZE", "ISR", "SVN", "SVK", "BUL", "SRB", "YUG", "RUS", "URS", "ISL", "IRL", "ARM", "LVA", "BIH", "KVX", "FIN", "KAZ", "LIE", "MDA", "FRO", "ALB", "MKD", "BLR", "LTU", "GIB", "AND", "MLT", "EST", "GEO", "NIR", "LUX", "MNE", "WAL", "SMR")},
                 **{p: "OFC" for p in ("OFC", "NZL", "SOL", "FIJ", "NCL", "TAH", "VAN", "PNG", "COK", "SAM", "ASA", "TGA", "TUV", "KIR")},
-                **{p: "CONCACAF" for p in ("CONCACAF", "MEX", "USA", "CAN", "PAN", "CRC", "JAM", "HON", "CUW", "ANT", "HAI", "GUA", "SLV", "TRI", "SUR", "NCA", "DOM", "GUY", "SKN", "PUR", "CUB", "LCA", "ATG", "VIN", "GRN", "BER", "BRB", "MSR", "BLZ", "ARU", "DMA", "CAY", "TCA", "VIR", "BAH", "VGB", "AIA", "GUF", "GLP", "MTQ", "SXM", "SMN", "BON")}}
+                **{p: "CONCACAF" for p in ("CONCACAF", "MEX", "USA", "CAN", "PAN", "CRC", "JAM", "HON", "CUW", "ANT", "HAI", "GUA", "SLV", "TRI", "SUR", "NCA", "DOM", "GUY", "SKN", "PUR", "CUB", "LCA", "ATG", "VIN", "GRN", "BER", "BRB", "MSR", "BLZ", "ARU", "DMA", "CAY", "TCA", "VIR", "BAH", "VGB", "AIA", "GUF", "GLP", "MTQ", "SXM", "SMN", "BON")},
+                **{p: "AFC" for p in ("AFC", "KSA", "JPN", "KOR", "UAE", "IRN", "QAT", "THA", "MAS", "AUS", "UZB", "CHN", "IRQ", "JOR", "VIE", "SGP", "IDN", "CAM", "OMA", "KUW", "BHR", "TKM", "HKG", "LIB", "IND", "KGZ", "TJK", "BAN", "PHI", "TPE", "SYR", "MYA", "MNG", "BHU", "PRK", "MDV", "PLE", "BRU", "LAO", "MAC", "AFG", "NEP", "TLS", "SRI", "YEM", "PAK", "GUM", "NMI")}}
 CONF_NOME = {"MUNDO": "Mundo", "CONMEBOL": "CONMEBOL (América do Sul)", "UEFA": "UEFA (Europa)", "CONCACAF": "CONCACAF (Américas do Norte e Central, Caribe)",
              "AFC": "AFC (Ásia)", "CAF": "CAF (África)", "OFC": "OFC (Oceania)"}
 ESCOPOS = ["global", "intercontinental", "continental", "internacional", "nacional", "regional", "estadual", "local"]

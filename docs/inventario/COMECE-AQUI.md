@@ -306,6 +306,27 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** Falta a revisão das dúvidas.
+- Frentes (workflow `docs/inventario/workflow-afc-bloco1.js`, 7 buscas e 1 conferência): as continentais e internacionais
+  da AFC (com as árabes da UAFA, pais MUNDO); Arábia Saudita; Japão; Coreia do Sul; Emirados e Catar; Irã; Tailândia e
+  Malásia, na ordem do ranking de clubes da AFC (seção 3 de `coleta/comum-asia/COMECE-AQUI.md`). O bloco 2 começa pela
+  Austrália (da AFC desde 2006; a NSL e a A-League, com os clubes neozelandeses, ficam lá), o Uzbequistão, a China, o
+  Iraque e os seguintes; o bloco 3 fica com o resto do ranking.
+- Regras próprias: o nome sempre em escrita latina (o oficial em inglês da federação ou da liga, sem patrocinador; o
+  original na observação); nos países de liga profissional, as amadoras soltas da pirâmide ficam de fora, mas as ligas de
+  empresa que foram o topo de fato (a Japan Soccer League) entram; Israel (AFC até 1974) e Cazaquistão (1994-2002) ficam
+  nos brutos da Europa, e só as competições asiáticas que eles jogaram entram aqui.
+- 7 arquivos: `afc`, `ksa`, `jpn`, `kor`, `uae-qat`, `irn` e `tha-mas` (153 linhas). Por país (competições / partes): AFC
+  18/0, MUNDO 3/0 (as árabes), Arábia Saudita 13/2, Japão 24/2, Coreia do Sul 21/6, Emirados 9/0, Catar 10/0, Irã 12/3,
+  Tailândia 17/0, Malásia 13/0. As 8 ligas principais ganharam o slug do pacote.
+- O montador ganhou os 47 países da AFC e a página `inventario-afc.html` (0,4 MB). Total do inventário: 3.711 linhas, com
+  3.383 competições e 328 partes.
+- Decisões da junção, a conferência e as 103 dúvidas (79 das frentes, 13 da conferência e 11 de formato) em `duvidas.md`,
+  "Etapa 5, AFC, bloco 1".
+
+**Próximo passo:** a revisão das dúvidas do bloco 1 da AFC (um revisor e um aplicador por frente, como na CONCACAF);
+depois, o bloco 2 da AFC; depois, a África (CAF), com o recado das Éliminatoires da zona Océan Indien.
+
 **Etapa 4 (CONCACAF), bloco 2: feito em 26/12/2026.** No GitHub: 1282a4e00. A revisão das dúvidas está descrita no fim
 deste bloco. Com ela, a CONCACAF fica fechada.
 - Frentes (workflow `docs/inventario/workflow-concacaf-bloco2.js`, 7 buscas e 1 conferência): Guatemala e El Salvador;
@@ -332,9 +353,6 @@ deste bloco. Com ela, a CONCACAF fica fechada.
   e SLFA President's Cup na SLFA First Division. Subdivisões SUR PON e SMN BL saíram. Ficaram 2 ABERTA (A-League e
   B-League de Belize de 2004-2006; Constantine Cup de Trinidad).
 
-**Próximo passo:** a Ásia (AFC), etapa 5: montar as frentes pelo ranking da seção 3 de
-`coleta/comum-asia/COMECE-AQUI.md`, como na CONCACAF; depois, a África (CAF), com o recado das Éliminatoires da zona
-Océan Indien.
 
 **Etapa 4 (CONCACAF), bloco 1: feito em 25/12/2026.** No GitHub: c23692dd1. A revisão das dúvidas está descrita abaixo.
 - Frentes (workflow `docs/inventario/workflow-concacaf-bloco1.js`): as continentais e internacionais da CONCACAF, México,
