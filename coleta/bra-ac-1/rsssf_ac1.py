@@ -426,6 +426,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      "a decisão de 29/09 sobre o jogo de 21/07 (pontos dados ao Independência): nota, não jogo"),
                     (r"(?m)^(Independência[ \t]+1-0[ \t]+Atlético[ \t]*)$", r"[unknown]\n\1",
                      "Independência 1-0 Atlético, sem data na página (pegava a de 10/11)")]),
+    # 2003: o jogo-desempate do 1º turno ("Tie-breaking match", Rio Branco 1-0 Vasco da Gama) ficava dentro da fase de
+    # pontos corridos (BRAC1-006; como o de 2001)
+    ("ac2003.htm", [(r"(?m)^[ 	]*Tie-breaking match[ 	]*$", "First Stage tie-breaking match",
+                     "o jogo-desempate do 1º turno é uma fase à parte")]),
 ]
 # a tabela de cada fase ("Final Table", "Final Table (First Stage)", 1996-1997) não é uma fase nova: vira "Table"
 for _t in TEMPORADAS:
@@ -444,14 +448,17 @@ _ACENTOS_PERDIDOS = {n.replace("?", "\ufffd"): c for n, c in (
     ("Associa??o", "Associação"), ("N?UAS", "NÁUAS"), ("N?uas", "Náuas"), ("Nau?s", "Náuas"), ("PL?CIDO", "PLÁCIDO"),
     ("Pl?cido", "Plácido"), ("S?O", "SÃO"), ("S?o", "São"), ("Tarauac?", "Tarauacá"), ("S?rie", "Série"),
     ("Ta?a", "Taça"), ("Trof?u", "Troféu"), ("campe?o", "campeão"), ("n?o", "não"), ("h?", "há"), ("jogar?", "jogará"),
-    # os nomes dos jogadores (só os de grafia sem dúvida; "Piti?", "Tat?", "Bab?", "Van?lson", "Valcl?cio", "M?ssimo",
-    # "W?nderson" e "Juscel?neo" ficam como estão até a página do site)
+    # os nomes dos jogadores (só os de grafia sem dúvida; "Tat?", "Bab?", "Valcl?cio" e "W?nderson" ficam como estão: Tatá
+    # ou Tatu, Babá ou Babu, Valclécio ou Valclício, Wánderson ou Wênderson, sem fonte; BRAC1-012)
     ("C?sar", "César"), ("Rog?rio", "Rogério"), ("L?o", "Léo"), ("?ndio", "Índio"), ("M?rcio", "Márcio"), ("Br?s", "Brás"),
     ("Andr?", "André"), ("Josu?", "Josué"), ("Eg?dio", "Egídio"), ("V?tor", "Vítor"), ("Estev?o", "Estevão"),
     ("Mois?s", "Moisés"), ("Jo?o", "João"), ("Ara?jo", "Araújo"), ("M?ximo", "Máximo"), ("J?ferson", "Jéferson"),
     ("Cabe?a", "Cabeça"), ("Cabe??o", "Cabeção"), ("Marc?o", "Marcão"), ("Ga?cho", "Gaúcho"), ("Evil?sio", "Evilásio"),
     ("Na?lson", "Naílson"), ("Zez?", "Zezé"), ("Ded?", "Dedé"), ("Ra?", "Raí"), ("A?lton", "Aílton"), ("Fabr?cio", "Fabrício"),
     ("Magalh?es", "Magalhães"), ("Nen?m", "Neném"), ("Euz?bio", "Euzébio"),
+    # 2004-2006 (BRAC1-012): Pitiú como a Wikipédia (lista de artilheiros); Vanílson, Mássimo e Juscelíneo, a única letra
+    # acentuada que cabe
+    ("Piti?", "Pitiú"), ("Van?lson", "Vanílson"), ("M?ssimo", "Mássimo"), ("Juscel?neo", "Juscelíneo"),
     )}
 _PALAVRA_PERDIDA = re.compile(r"(?<![\w�])(" + "|".join(re.escape(k) for k in sorted(_ACENTOS_PERDIDOS, key=len, reverse=True))
                               + r")(?![\w�])")
@@ -569,6 +576,11 @@ FASE_ANO: dict[str, dict[str, str]] = {
     "1984": {"3. Turno": "Terceira fase"},
     # 1996: dois turnos, cada um com a sua final, e o hexagonal final ("THIRD STAGE"), que dá o campeão
     "1996": {"3. Turno": "Fase final"},
+    # 2003: o desempate do 1º turno (BRAC1-006)
+    "2003": {"First Stage": "Primeira fase", "First Stage tie-breaking match": "Primeira fase - Desempate",
+             "Second Stage": "Segunda fase"},
+    # 2023: a 1ª fase em dois grupos e o hexagonal final (BRAC1-013, como 2022 e 2024)
+    "2023": {"First Stage - First Phase": "Primeira fase", "Second Stage - Second Phase": "Fase final"},
     # 2005: a decisão em três jogos entre os vencedores dos turnos ("Final Stage")
     "2005": {"Final Stage": "Final"},
     # 2014 e 2015: a 1ª fase, as semifinais e a final

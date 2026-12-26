@@ -1305,6 +1305,12 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
 NO_FIM: dict[str, dict[str, str]] = {}
+# punição da página que punicoes.das_tabelas não pega: temporada -> {(fase, clube): pontos} (BRAC1-003)
+AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {
+    # "[1] Six points deducted and a fine of 5,000 reais [...] for fielding an irregular player against Independência
+    # [May 5]": a linha da 1ª fase (4 pontos) fica fora da ordem da tabela e a regra comum a toma por erro da página
+    "2004": {("Primeira fase", "Atlético-AC"): -6},
+}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {
 }
@@ -1318,8 +1324,9 @@ OBS_EDICAO: dict[str, list[str]] = {
     "1946": ["vice o América: a Wikipédia e a tabela final da página da RSSSF; o Futebol Nacional dá o Fortaleza (com um "
              "Fortaleza 1-1 Vila Ivonete que a página dá sem placar, \"empate ou vitória do Fortaleza\", e fica de fora)"],
     "1951": ["o 2º turno foi cancelado depois de 2 jogos (preparação da seleção acreana): os jogos não disputados entram como "
-             "\"n/p\"; vice o Independência (a Wikipédia e a página); o Futebol Nacional divide o vice entre o Boulevard e o "
-             "Independência"],
+             "\"n/p\"; vice o Independência (D-179 A: a Wikipédia e a página); o Futebol Nacional divide o vice entre o "
+             "Boulevard e o Independência; o Campeões do Futebol (revista da federação) e o Na Marca da Cal (\"O América ficou "
+             "na segunda posição\") dão o América"],
     "1957": ["campeão o Rio Branco: a revista oficial da federação, que a RSSSF, a Wikipédia e o Futebol Nacional seguem; os "
              "jornais da época (\"O Liberal\") davam o título ao Independência, com o jogo final de 24/11 (Independência 0-0 "
              "Rio Branco), que entra; o Rio Branco 1-0 Independência de 21/07 foi anulado e os pontos dados ao Independência"],
@@ -1544,6 +1551,11 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for (fase, clube), v in AJUSTE_MANUAL.get(str(ano), {}).items():   # punição da página que a regra comum não pega
+        c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
+        if c:
+            ajustes_fase[(fase, c)] = ajustes_fase.get((fase, c), 0) + v
+            log.append(f"{ano}: {fase}: {clube} {v:+d} ponto(s) (AJUSTE_MANUAL)")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

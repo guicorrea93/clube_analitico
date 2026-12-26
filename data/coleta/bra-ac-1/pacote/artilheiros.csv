@@ -1,6 +1,4 @@
 temporada,jogador,clube,gols,fonte
-1989,Ivo,Juventus-AC,4,RSSSF (actops.htm)
-1990,Gilmar,Juventus-AC,4,RSSSF (actops.htm)
 1991,Paulinho,Atlético-AC,10,RSSSF (actops.htm)
 1992,Siqueira,Rio Branco-AC,4,RSSSF (actops.htm)
 1992,Paulo Henrique,Rio Branco-AC,4,RSSSF (actops.htm)
@@ -13,9 +11,7 @@ temporada,jogador,clube,gols,fonte
 1999,Rosier,Vasco da Gama-AC,8,RSSSF (actops.htm)
 1999,Pitiú,Independência,8,RSSSF (actops.htm)
 1999,Edilsinho,Rio Branco-AC,8,RSSSF (actops.htm)
-2000,Marcelo,Rio Branco-AC,6,RSSSF (actops.htm)
 2001,Maradona,Rio Branco-AC,8,RSSSF (actops.htm)
-2002,Tangará,Rio Branco-AC,7,RSSSF (actops.htm)
 2003,Juliano César,Rio Branco-AC,13,RSSSF (actops.htm)
 2004,Juliano César,Rio Branco-AC,16,RSSSF (actops.htm)
 2005,Juliano César,Rio Branco-AC,19,RSSSF (actops.htm)
@@ -27,18 +23,19 @@ temporada,jogador,clube,gols,fonte
 2008,Marcelo Brás,Rio Branco-AC,9,RSSSF (actops.htm)
 2009,Josa,Atlético-AC,10,RSSSF (actops.htm)
 2009,Aílton,Vasco da Gama-AC,10,RSSSF (actops.htm)
-2010,Juliano César,Rio Branco-AC,12,RSSSF (actops.htm)
-2011,Nílton Goiano,Plácido de Castro,12,RSSSF (actops.htm)
+2010,Juliano César,Rio Branco-AC,14,Bola n@ Área e Campeões do Futebol (revista da federação); a RSSSF (actops.htm) dá 12
+2011,Jô,Juventus-AC,11,"Bola n@ Área e Campeões do Futebol (revista da federação); a RSSSF (actops.htm) dá só Nílton Goiano, com 12"
+2011,Nílton Goiano,Plácido de Castro,11,"Bola n@ Área e Campeões do Futebol (revista da federação); a RSSSF (actops.htm) dá só Nílton Goiano, com 12"
 2012,Eduardo,Andirá-AC,13,RSSSF (actops.htm)
 2013,Juliano César,Rio Branco-AC,16,RSSSF (actops.htm)
-2014,Gustavo,Vasco da Gama-AC,10,RSSSF (actops.htm)
+2014,Gustavo,Vasco da Gama-AC,9,Bola n@ Área e Campeões do Futebol (revista da federação); a RSSSF (actops.htm) dá 10
 2015,Alexandre Matão,Rio Branco-AC,14,RSSSF (actops.htm)
 2016,Tonho Cabañas,Galvez EC,11,RSSSF (actops.htm)
-2017,Marcelo Brás,Plácido de Castro,10,RSSSF (actops.htm)
+2017,Marcelo Brás,Plácido de Castro,11,Bola n@ Área e Campeões do Futebol (revista da federação); a RSSSF (actops.htm) dá 10
 2018,Ciel,Galvez EC,9,RSSSF (actops.htm)
 2019,Adriano,Galvez EC,9,RSSSF (actops.htm)
-2020,Ciel,Atlético-AC,10,RSSSF (actops.htm)
-2021,Digão,Atlético-AC,7,RSSSF (actops.htm)
+2020,Ciel,Atlético-AC,10,"RSSSF (actops.htm) e Bola n@ Área; o Campeões do Futebol dá Ciel e Daniego, 9"
+2021,Digão,Atlético-AC,7,"RSSSF (actops.htm) e Bola n@ Área; o Campeões do Futebol dá Gabriel Moraes e Rodrigo Silva Lima, 7"
 2022,Fabinho,SC Humaitá,7,RSSSF (actops.htm)
 2023,Pedro Henrique,Galvez EC,11,RSSSF (actops.htm)
 2024,Daniego,Vasco da Gama-AC,8,contagem dos gols com autor

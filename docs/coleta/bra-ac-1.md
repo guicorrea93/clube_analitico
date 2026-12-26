@@ -106,7 +106,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 6 | 33 (33) | 103 | 103 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 8 | 34 (34) | 115 | 79 | 5 / 0 | ADESG | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 7 | 42 (42) | 135 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
+| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 1 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 51 (26) | 205 | 152 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 51 (50) | 192 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 8 | 62 (62) | 207 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
@@ -453,6 +453,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Atlético-AC tabela [6, 2, 1, 3, 11, 12] jogos [6, 2, 1, 3, 12, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - Primeira fase: Atlético-AC com 4 pontos na tabela (-6), fora da ordem da tabela (erro da página?): sem ajuste
 - Primeira fase: Juventus-AC com 13 pontos na tabela (+3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Primeira fase: Atlético-AC -6 ponto(s) (AJUSTE_MANUAL)
 
 ### 2005
 
@@ -468,11 +469,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
+- tabela publicada x jogos — Segunda fase / -: Náuas tabela [5, 3, 0, 2, 10, 7] jogos [5, 2, 0, 3, 9, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Plácido de Castro tabela [5, 0, 1, 4, 4, 9] jogos [5, 1, 1, 3, 5, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Náuas tabela [13, 6, 2, 5, 27, 25] jogos [13, 5, 2, 6, 26, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Plácido de Castro tabela [13, 5, 2, 6, 19, 18] jogos [13, 6, 2, 5, 20, 17] — há jogo do clube sem conferência no ogol
 - mando invertido no ogol — RSSSF Plácido de Castro 1-1 ADESG, ogol ADESG 1-1 Plácido de Castro (2008-06-01); fica a RSSSF
 - mando invertido no ogol — RSSSF Independência 4-1 ADESG, ogol ADESG 1-4 Independência (2008-06-08); fica a RSSSF
 - mando invertido no ogol — RSSSF Rio Branco-AC 2-1 Plácido de Castro, ogol Plácido de Castro 1-2 Rio Branco-AC (2008-06-08); fica a RSSSF
 - mando invertido no ogol — RSSSF Juventus-AC 3-1 Plácido de Castro, ogol Plácido de Castro 1-3 Juventus-AC (2008-06-12); fica a RSSSF
 - placar diferente no ogol — Náuas x Plácido de Castro (2008-05-25): RSSSF 1-0, ogol 0-1; fica o da RSSSF
+- 1 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (BRAC1-009; a página não dá os autores))
 
 ### 2009
 
@@ -549,11 +555,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2022
 
 - jogos do Futebol Nacional (40): a página do Futebol Nacional tem 25 dos 40 jogos do Futebol Nacional (D-60)
-- vice pela Wikipédia: São Francisco FC-AC (São Francisco: Wikipédia e Futebol Nacional; o 2º pela soma dos jogos é o ADESG)
 
 ### 2023
 
-- jogo só no ogol, incluído em First Stage - First Phase / Group B: Atlético-AC 3-4 São Francisco FC-AC (2023-03-29)
+- jogo só no ogol, incluído em Primeira fase / Group B: Atlético-AC 3-4 São Francisco FC-AC (2023-03-29)
 
 ### 2024
 

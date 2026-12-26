@@ -68,8 +68,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0010,Propriá,Afonso,,,normal,RSSSF
 1971-0010,Propriá,Afonso,,,normal,RSSSF
 1971-0011,Confiança,Arlindo,,,normal,RSSSF
-1971-0011,Propriá,Afonso (2),,,normal,RSSSF
-1971-0011,Propriá,Afonso (2),85,,normal,RSSSF
+1971-0011,Propriá,Afonso,,,normal,RSSSF
+1971-0011,Propriá,Afonso,85,,normal,RSSSF
 1971-0012,Estanciano,Gaiacol,40,,normal,RSSSF
 1971-0012,Lagarto EC,Carlos,68,,normal,RSSSF
 1971-0012,Lagarto EC,Carlos,79,,normal,RSSSF
@@ -199,8 +199,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1971-0060,Itabaiana,Bené,19,,normal,RSSSF
 1971-0060,Itabaiana,Bené,88,,penalti,RSSSF
 1971-0060,Itabaiana,Edmilson,,,normal,RSSSF
-1971-0060,Itabaiana,Tatica (2),,,normal,RSSSF
-1971-0060,Itabaiana,Tatica (2),83,,normal,RSSSF
+1971-0060,Itabaiana,Tatica,,,normal,RSSSF
+1971-0060,Itabaiana,Tatica,83,,normal,RSSSF
 1971-0060,Itabaiana,Tiquinho,70,,normal,RSSSF
 1971-0060,Itabaiana,Tiquinho,75,,normal,RSSSF
 1971-0060,Itabaiana,Horácio,78,,normal,RSSSF

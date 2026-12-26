@@ -4005,3 +4005,79 @@ e 1961. Nenhum campeão ou vice muda.
 **Mudam:** PI, RR e RO (acima) e, pelo leitor comum, AL, AM, GO, MA, MS, MT, PA, PB, PR, RJ, SC, SE e a A2 (bra-sp-2). Os outros (AC, AP, BA, CE, DF, ES, MG, PE, RN, RS, SP, TO), as Séries C e D e a Copa do Brasil rodados de novo: iguais. Teste de carga: OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois).
 
 **Agente 1:** recarregar PI, RR, RO, AL, AM, GO, MA, MS, MT, PA, PB, PR, RJ, SC, SE e bra-sp-2 (depois da reconferência).
+
+## Parecer da revisão de 23/12 (13 estaduais): médios e baixos, lote 4 (AC, ES, TO e AP) — 26/12/2026
+
+Ordem do Guilherme de 25/12, 2º item, lote 4: Acreano, Capixaba, Tocantinense e Amapaense, com as decisões D-179, D-190,
+D-191, D-193 e D-194, e os RC5 abertos desses estados (RC5-261 a 266 e 268). Nenhuma mudança de campeão; os vices novos
+vêm da D-194.
+
+**Acreano (`bra-ac-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRAC1-001, 004, 005 | feitos antes (reconferência) | |
+| BRAC1-003 | feito | 2004 Atlético -6 na 1ª fase (11 pontos; `AJUSTE_MANUAL`: a regra comum tomava a linha por erro da página, "fora da ordem da tabela") |
+| BRAC1-006 | feito | 2003: Rio Branco 1-0 Vasco da Gama em "Primeira fase - Desempate" |
+| BRAC1-007 | não feito | é o RC5-014 (a ordem dos eliminados pela campanha, D-02), no código comum: lote 5 |
+| BRAC1-008 | feito | pelas duas listas (Bola n@ Área e Campeões do Futebol): 2010 Juliano César 14, 2011 Jô e Nílton Goiano 11, 2014 Gustavo 9, 2017 Marcelo Brás 11; 2020 Ciel e 2021 Digão com a fonte RSSSF e Bola; sem artilheiro (D-75, a RSSSF contra o Campeões do Futebol, com as duas versões na observação): 1989, 1990, 2000 e 2002 |
+| BRAC1-009 | feito | 2008 Náuas 0-1 Plácido de Castro (ogol e Bola) |
+| BRAC1-010 | D-179 A | vice 1951 Independência, agora com a nota do América (Campeões do Futebol e Na Marca da Cal) |
+| BRAC1-012 | em parte | "Pitiú" como a Wikipédia; "Vanílson", "Mássimo" e "Juscelíneo", a única letra acentuada que cabe; "Gessé" e "João Paulo" (2022, o texto do Futebol Nacional com o acento quebrado: leitor do FN); sem o "(2)" no nome (RC5-265). Ficam "Bab�", "Tat�", "Valcl�cio" e "W�nderson": Babá ou Babu, Tatá ou Tatu, Valclécio ou Valclício, Wánderson ou Wênderson, sem fonte |
+| BRAC1-013 | feito | 2022-2024: "Primeira fase" (os dois grupos) e "Fase final" (o hexagonal); o pacote não tem a fase "Hexagonal final" |
+| RC5-265 | feito | "Josa(2) ?, 80" e "Andremedes (2) ?p, ?p": os gols do jogador, sem o "(2)" no nome (leitor comum de autores) |
+
+**Capixaba (`bra-es-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRES1-001, 002 | feitos antes | |
+| BRES1-003 | D-190 A | o "Santos" de 1942 é o Santos de Aribiri, com a nota (a lista da página diz "Santos Futebol Clube (Vitória)"); o "Santos de Vitória" sai do pacote |
+| BRES1-004 | não feito | a tabela da própria página fecha com 3-1 e 3-0 (Estrela do Norte); o Futebol Nacional e o Bola dão 2-1 e 3-1; falta a 3ª fonte |
+| BRES1-005 | feito | 8 jogos de 2005, 2009 e 2013 pelo Futebol Nacional e o Bola (o ogol também, nos de 2009 e 2013); a semifinal Aracruz 4-2 Real Noroeste de 2013 volta a 06/05 (a página, o FN e o Bola; só o ogol dá 07/05, que o lote de 25/12 tinha posto) |
+| BRES1-006 | feito | nota de 1982 e 1983: datas da página, clubes com dois jogos no mesmo dia, sem 2ª fonte |
+| BRES1-007 | feito | 2013 David Dener com a nota de que o Futebol Nacional dá 9 gols; 2014 só Geraldo (com a nota dos 12 do FN); sai Madison (só a RSSSF) |
+| BRES1-008 | feito | "Marco Antônio og (2)" é gol contra (2); "Marcelo Cabeção)" sem o parêntese; "Willian pen" é pênalti (leitor comum de autores). Fica "Aor?" (1980, a letra perdida na página) |
+| BRES1-009 | não feito | nome de época ("Sport Linharense" em 2016): o pacote tem um nome por clube; para o agente 1, como o BRSE1-012 |
+| RC5-262 | feito | 1998: os 3 jogos de "Scores missing" sem data; os 4 jogos de "April 25th and 26th" sem data, com a nota "data entre 25/04 e 26/04" (D-228; o FN de 1998 não está baixado) |
+| RC5-263 | feito | 1998: os 4 jogos da rodada 6 em 18/03 (a data vem antes do título "Round 6:") |
+| RC5-264 | feito | 2024: as semifinais em 23/03 e 30/03 (a página escreve "Apr"; o ogol) e o RBVN 2-1 Vitória em 31/03 (ogol); a final volta à fase "Final" |
+| RC5-268 | em parte | "Roniê" e "Yomísio" como o Futebol Nacional; "Élcio", a única letra que cabe. Ficam "G�", "F�", "Big�", "Ronni�", "Fai�li", "W�ldon", "Zar�" e "Mo�ses": a página perdeu a letra e não há fonte |
+| D-191 | A | os "Comercial" de 1991 e 2000 como a RSSSF: nada muda |
+
+**Tocantinense (`bra-to-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRTO1-001, 007 | feitos antes | |
+| BRTO1-002 | D-192 A: lote 5 | junto com a D-187: mexe no cadastro comum e na Série C, que está no site |
+| BRTO1-003 | não feito | a tabela da própria página fecha com o 0-2 (Intercap 18-33); o Futebol Nacional e o Bola dão 1-2; falta a 3ª fonte |
+| BRTO1-004 | feito | 2003: Interporto 6º e Tocantins 7º (a classificação geral da página só vale quando segue a fase alcançada, D-02) |
+| BRTO1-005 | feito | 2020 Thiago Accioli e Afonso, 5 (Futebol Nacional; o Bola dá Thiago); 2023 Everson Bilau e Tony Love, 5 (FN e Bola) |
+| BRTO1-006 | não feito | a cidade "Paraíso do Tocantins" do 3293 é do cadastro comum e da Série C: lote 5 |
+| D-193 | A | um União só: nada muda |
+
+**Amapaense (`bra-ap-1`)**
+
+| id | situação | como está no pacote |
+|---|---|---|
+| BRAP1-001, 004, 009 | feitos antes | |
+| BRAP1-002 | feito | 2008 Independente 2-0 Macapá, Santos 3-1 São Paulo e São Paulo 1-1 Macapá (FN, Bola e a tabela da página) |
+| BRAP1-003 | feito | 2005: as finais em 10/08 e 17/08 (Bola; a página dá 10/07 e 17/07, com dois jogos do Amapá e do São José em 10/07) |
+| BRAP1-005 | feito | 12 jogos de 2005-2022 pelo FN e o Bola (`datas_corrigidas.csv`, novo). O Trem 0-0 Ypiranga de 2011 não casou pelo placar: fica |
+| BRAP1-006 | D-194 A | vices 1945 Macapá (Panair), 1952 Macapá, 1960 Trem, 1964 e 1965 Independente, 1969 Ypiranga, 1974 Guarany, 1979 Trem, 1981 Independente, 1982 e 1989 Amapá, com a nota |
+| BRAP1-007 | feito | nota de 2021: a semifinal refeita depois da final e as semifinais canceladas com o Independente |
+| BRAP1-008 | feito | 1975 Antúsio 12, com a nota de que o Futebol Nacional dá 11 |
+| BRAP1-011 | não feito | 1975 São José 1-1 Trem (26/10) só no Futebol Nacional: o Amapaense não tem o `JOGOS_DO_FN` do Capixaba; lote 5 |
+| RC5-261 | feito | 1973: os 5 jogos de "JOGOS QUE FALTAM OS RESULTADOS" sem data |
+| RC5-266 | feito | 1995 Amapá -5 e -4 pontos (a punição na coluna entre J e V; o leitor de tabela perdia o sinal) |
+
+**Leitor comum (vale nos 27):** autores com "(n)" colado e minutos com "?" ("Josa(2) ?, 80", "Andremedes (2) ?p, ?p"),
+com "og" ou "pen" solto depois do nome ("Marco Antônio og (2)", "Willian pen") e com o parêntese solto no fim; e o
+texto com o acento quebrado nas notas e nos autores do Futebol Nacional ("GessÃ©", "devido Ã s chuvas"). Efeito fora do
+lote: só nomes de autores e notas, sem mudar jogo, placar, campeão ou vice: AL 2005 e 2009, MA 2007, RN 1994, RO 1984 e
+2023 (Léo Mineiro), RR 1986, SC 1970 e 1984 (notas do FN), SE 1971.
+
+**Mudam:** AC, ES, TO e AP (acima) e, só nos autores e nas notas, AL, MA, RN, RO, RR, SC e SE. Os outros, a A2, as Séries C e D e a Copa do Brasil rodados de novo: iguais. Teste de carga: OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois).
+
+**Agente 1:** recarregar AC, ES, TO, AP, AL, MA, RN, RO, RR, SC e SE (depois da reconferência).

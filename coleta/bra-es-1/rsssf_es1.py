@@ -534,8 +534,17 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("es1997.htm", [(r"(?m)^[ \t]*(?:First|Second) Legs?[ \t]*(\[[^\]\n]+\])[ \t]*$", r"\1", "a data da ida e da volta")]),
     # 1998: as datas por extenso sozinhas na linha ("March 8th:"; "April 25th and 26th:", dois dias: vale o 1º, e o
     # Futebol Nacional dá a data de cada jogo)
-    ("es1998.htm", [(r"(?mi)^[ \t]*(april)[ \t]+(\d{1,2})th and \d{1,2}th:[ \t]*$", r"\1 \2th:", "dois dias na mesma data"),
-                    (_data_por_extenso, None, "data \"March 8th:\" sozinha na linha")]),
+    # (revisão de 23/12, RC5-262 e 263): "April 25th and 26th:" é intervalo (D-228: sem data, com a nota "data entre ..."; o
+    # Futebol Nacional dá a data de cada jogo); "[Mar 18]" vem antes do título "Round 6:" (a rodada sem data não herdava a
+    # de cima e os 4 jogos ficavam sem data); os 3 jogos de "Scores missing:", depois da tabela, não têm data
+    ("es1998.htm", [(r"(?mi)^[ \t]*april[ \t]+(\d{1,2})th and (\d{1,2})th:[ \t]*$", r"[Apr \1-\2]", "dois dias: intervalo (D-228)"),
+                    (_data_por_extenso, None, "data \"March 8th:\" sozinha na linha"),
+                    (r"(?m)^(\[[A-Z][a-z]{2} \d{1,2}\])[ \t]*\n(Round \d+:)[ \t]*$", r"\2\n\1", "a data antes do título da rodada"),
+                    (r"(?m)^(Scores missing:)[ \t]*$", r"\1\n[unknown]", "os jogos sem placar, depois da tabela, sem data")]),
+    # 2024: a página foi atualizada em 31/03/2024 e as semifinais saem em "Apr 23" e "Apr 30" (o ogol: 23/03 e 30/03; RC5-264):
+    # com as datas depois da final, a final (só no ogol) ia para a fase "Semifinal"
+    ("es2024.htm", [(r"(SEMIFINAIS[ \t]*\n\[)Apr 23\]", r"\1Mar 23]", "a 1ª semifinal em 23/03 (ogol)"),
+                    (r"\[Apr 30\]([ \t]*\nRio Branco 2-1 Porto Vitória)", r"[Mar 30]\1", "a 2ª semifinal em 30/03 (ogol)")]),
     # 2000: as finais do 2º turno com as datas entre parênteses ("Final (25/June and 2/July)")
     ("es2000.htm", [(r"(?m)^[ \t]*Final \(25/June and 2/July\)[ \t]*$", "Final [Jun 25 and Jul 2]", "as datas da final do 2º turno"),
                     (r"(?m)^[ \t]*(NB: Desportiva and Serra qualified on overall record)[ \t]*$", r"(\1)", "frase, não fase")]),
@@ -608,8 +617,10 @@ _ACENTOS_PERDIDOS = {n.replace("?", "\ufffd"): c for n, c in (
     ("Maril?ndia", "Marilândia"), ("Itagua?u", "Itaguaçu"), ("Jetib?", "Jetibá"), ("Gua?u?", "Guaçuí"), ("S?rie", "Série"),
     ("j?", "já"), ("est?", "está"), ("n?o", "não"), ("inscri??es", "inscrições"), ("substitu?das", "substituídas"),
     ("Por?m", "Porém"), ("tamb?m", "também"), ("est?dio", "estádio"), ("?s", "às"), ("?ltimos", "últimos"),
-    # os nomes dos jogadores (só os de grafia sem dúvida; "G?", "F?", "Big?", "Roni?", "Ronni?", "Fai?li", "T?o", "Zar?",
-    # "D?nio", "Bor?ato", "Jo?zinho", "W?ldon", "Yom?sio", "?ldio", "?lcio" e "Mo?ses" ficam como estão)
+    # os nomes dos jogadores (só os de grafia sem dúvida; "G?", "F?", "Big?", "Ronni?", "Fai?li", "T?o", "Zar?", "D?nio",
+    # "Bor?ato", "W?ldon", "?ldio" e "Mo?ses" ficam como estão; Roniê e Yomísio como o Futebol Nacional, Élcio a única
+    # letra que cabe: RC5-268)
+    ("Roni?", "Roniê"), ("Yom?sio", "Yomísio"), ("?lcio", "Élcio"),
     ("Andr?", "André"), ("F?bio", "Fábio"), ("Vin?cius", "Vinícius"), ("Fl?vio", "Flávio"), ("Edm?lson", "Edmílson"),
     ("Val?rio", "Valério"), ("L?o", "Léo"), ("C?sar", "César"), ("Ab?lio", "Abílio"), ("Alem?o", "Alemão"),
     ("Adm?lson", "Admílson"), ("Fabr?cio", "Fabrício"), ("Jo?ozinho", "Joãozinho"), ("Lu?s", "Luís"), ("M?rcio", "Márcio"),

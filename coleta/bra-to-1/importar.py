@@ -1194,9 +1194,15 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         topo = list(linhas)[:2]
         # a ordem das linhas é a ordem da tabela; só quando ela começa pelo campeão e pelo vice da final (2013: a "Final
         # Standings" é a soma dos pontos, com o Juazeirense em 1º)
-        if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
+        # ... e só quando respeita a fase alcançada (D-02; BRTO1-004: em 2003 a da página põe o Tocantins, só da 1ª fase,
+        # acima do Interporto, que jogou a 2ª)
+        respeita = all(alcance[a] >= alcance[b] for a, b in zip(list(linhas), list(linhas)[1:]))
+        if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co) \
+                and respeita:
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
+        elif not respeita:
+            log.append(f"{ano}: a classificação geral da página não segue a fase alcançada (D-02): fica a calculada")
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
     if fim:

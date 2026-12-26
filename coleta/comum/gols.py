@@ -45,6 +45,7 @@ def _minutos(resto: str, nome: str) -> list[dict]:
 def _lado(texto: str) -> list[dict] | None:
     gols: list[dict] = []
     ultimo_nome = None
+    faltam = 0   # gols do "(n)" ainda sem minuto ("Andremedes (2) ?p, ?p")
     for parte in re.split(r",|\s+e\s+|\s+and\s+|\s+&\s+", texto):
         parte = parte.strip().strip(".")
         if not parte:
@@ -56,16 +57,28 @@ def _lado(texto: str) -> list[dict] | None:
             continue
         # gol contra escrito no nome ("Acrinelson/OG"): era gravado como gol normal (revisão de 23/12, item 9)
         contra = False
-        if mo := re.search(r"\s*/\s*o\.?g\.?(?=[\s\d']|$)", parte, re.I):
+        # (também o "og" solto depois do nome: "Marco Antônio og (2)", Capixaba 2012, BRES1-008)
+        if mo := re.search(r"\s*/\s*o\.?g\.?(?=[\s\d']|$)|\s+og(?=\s*(?:\(\s*\d\s*\))?\s*$)", parte, re.I):
             parte, contra = (parte[:mo.start()] + " " + parte[mo.end():]).strip(), True
+        # parêntese solto no fim do nome ("Marcelo Cabeção)", Capixaba 2003)
+        if parte.endswith(")") and parte.count(")") > parte.count("("):
+            parte = parte[:-1].strip()
         # ... e o pênalti ("Nando/PEN", "Esquerdinha [pen]", Piauiense 2002-2004): também era gol normal (BRPI1-013)
         penal = False
-        if mpn := re.search(r"\s*(?:/\s*pen|\[\s*pen\s*\])(?=[\s\d']|$)", parte, re.I):
+        if mpn := re.search(r"\s*(?:/\s*pen|\[\s*pen\s*\])(?=[\s\d']|$)|\s+pen\.?$", parte, re.I):   # e "Willian pen"
             parte, penal = (parte[:mpn.start()] + " " + parte[mpn.end():]).strip(), True
         # minuto desconhecido ("Bararu ?p", "Zé Rebite ??", "?'", "??p", "Azevedo ?f"): o "?" ia para o nome; sozinho, o
         # autor é desconhecido e fica vazio (revisão de 23/12, item 9)
         if mq := re.match(r"^(?P<nome>.*?)(?:^|\s+)\?+'?\s*(?P<marca>og|pen|pk|p|f|c)?$", parte, re.I):
             nome, marca = mq["nome"].strip(), (mq["marca"] or "").lower()
+            # "Josa(2) ?, 80" (Acreano 2009, RC5-265): o "(2)" diz quantos gols, os minutos vêm depois; sai do nome. O "?" sozinho
+            # logo depois ("Andremedes (2) ?p, ?p", Futebol Nacional 1950) é o outro gol dele
+            if mn := re.search(r"\s*\(\s*(\d)\s*\)$", nome):
+                nome, faltam = nome[:mn.start()].strip(), int(mn[1]) - 1
+            elif not nome and faltam > 0 and ultimo_nome:
+                nome, faltam = ultimo_nome, faltam - 1
+            else:
+                faltam = 0
             if len(nome) > 40:
                 return None
             tipo = ("contra" if contra or marca == "og" else "penalti" if penal or marca.startswith("p") else "falta"

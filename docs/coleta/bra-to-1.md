@@ -34,7 +34,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2000 | RSSSF | 6 | 37 (0) | 92 | 0 | 2 / 0 | Palmas | RSSSF (classificação geral publicada) |
 | 2001 | RSSSF | 9 | 44 (0) | 124 | 0 | 1 / 1 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF | 10 | 102 (0) | 351 | 0 | 1 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF | 10 | 52 (0) | 182 | 0 | 3 / 0 | Palmas | RSSSF (classificação geral publicada) |
+| 2003 | RSSSF | 10 | 52 (0) | 182 | 0 | 3 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 10 | 59 (0) | 175 | 157 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 10 | 104 (0) | 338 | 235 | 1 / 1 | Colinas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 11 | 75 (0) | 226 | 0 | 0 / 3 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -113,11 +113,11 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2003
 
-- sem ocorrências
+- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
 
 ### 2004
 
-- sem ocorrências
+- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
 
 ### 2005
 
@@ -168,7 +168,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2014
 
-- sem ocorrências
+- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
 
 ### 2015
 
@@ -177,6 +177,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2016
 
+- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
 - "as duas últimas são rebaixad" na página, mas Tocantinópolis joga a edição seguinte: não marcado
 - rebaixados pela regra escrita na página (os últimos da classificação final): Palmas
 
@@ -204,6 +205,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - datas_corrigidas.csv: Paraíso x Sparta-TO achado pelo confronto e o placar (data no pacote 2018-05-30, na linha 2018-05-12) -> 2018-05-30
 - datas_corrigidas.csv: Araguaína x Paraíso achado pelo confronto e o placar (data no pacote 2018-06-05, na linha 2018-05-19) -> 2018-06-05
 - 5 datas corrigidas (datas_corrigidas.csv; ex.: Interporto x Paraíso 2018-05-02 -> 2018-05-09, página da RSSSF e Futebol Nacional (W.O., 09/05/2018); o ogol dá 02/05, o dia do Tocantinópolis 1-1 Interporto)
+- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
 - rebaixados pela regra escrita na página (os últimos da classificação final): Paraíso
 
 ### 2019
@@ -212,6 +214,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2020
 
+- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
 - rebaixados pela regra escrita na página (os últimos da classificação final): Atlético Cerrado, Sparta-TO
 
 ### 2021

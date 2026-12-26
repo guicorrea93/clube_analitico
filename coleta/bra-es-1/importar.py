@@ -259,8 +259,11 @@ NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     **_anos("rs:Comercial de Alegre", "Comercial Atlético Clube (Alegre): participantes de 1991, 1994, 1997 e 1999",
             range(1991, 2000), "Comercial"),
     **_anos("rs:Comercial de Muqui", "\"Comercial (Muqui)\": participantes de 2000", (2000,), "Comercial"),
-    # "Santos" de 1942: o Santos Futebol Clube de Vitória; de 1970 a 1993, o de Barra de São Francisco (participantes)
-    **_anos("rs:Santos de Vitória", "SANTOS FUTEBOL CLUBE (VITÓRIA): participantes de 1942", (1942,), "Santos"),
+    # "Santos" de 1942: o Santos de Aribiri (D-190 A: o Futebol Nacional de 1942 dá "Santos de Aribiri", com o mesmo código
+    # de clube do de 1963 e 1964; a lista de participantes da página diz "SANTOS FUTEBOL CLUBE (VITÓRIA)"); de 1970 a 1993,
+    # o de Barra de São Francisco (participantes)
+    **_anos("rs:Santos de Aribiri", "D-190 A: o Futebol Nacional de 1942 dá \"Santos de Aribiri\" (o mesmo clube de 1963 e "
+            "1964); a página diz \"SANTOS FUTEBOL CLUBE (VITÓRIA)\"", (1942,), "Santos"),
     **_anos("rs:Santos de Barra de São Francisco", "Santos Futebol Clube (Barra de São Francisco): participantes de 1970, "
             "1977 e 1979", range(1970, 1994), "Santos"),
     # "Capixaba" em 1997: o Sport Club Capixaba, de Guaçuí (participantes), o Capixaba Sport Club do ogol (43253, de Guaçuí,
@@ -1461,6 +1464,13 @@ OBS_EDICAO: dict[str, list[str]] = {
     "2014": ["o Aracruz desistiu depois da divulgação da tabela e foi rebaixado: os 18 W.O. dele (Futebol Nacional) ficam "
              "de fora, como na página da RSSSF, que traz a tabela de 9 clubes (decisão do Guilherme, 22/12/2026)"],
 }
+# D-190 e as datas de 1982 e 1983 sem 2ª fonte (BRES1-003, BRES1-006, revisão de 23/12)
+OBS_EDICAO.setdefault("1942", []).append("o \"Santos\" é o Santos de Aribiri (D-190 A): o Futebol Nacional dá \"Santos de "
+                                         "Aribiri\", com o mesmo clube de 1963 e 1964; a lista de participantes da página "
+                                         "diz \"Santos Futebol Clube (Vitória)\"")
+for _a, _dias in (("1982", "22/07"), ("1983", "15/05, 29/05, 19/06 e 07/08")):
+    OBS_EDICAO.setdefault(_a, []).append(f"datas da página da RSSSF, com clubes em dois jogos no mesmo dia ({_dias}); sem 2ª "
+                                         "fonte (o Futebol Nacional tem 3 jogos de 1982 e nenhum de 1983)")
 for _a, _m in __import__("edicoes").FUTEBOL_NACIONAL.items():
     OBS_EDICAO.setdefault(_a, []).append(f"jogos do Futebol Nacional (D-60): {_m}")
 

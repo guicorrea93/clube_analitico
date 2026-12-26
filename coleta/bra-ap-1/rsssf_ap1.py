@@ -359,6 +359,13 @@ _PRIMEIRO: list[tuple[str, list]] = [
 
 # correções de cada página do Amapaense (as listas da mesma página se somam)
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1973: os jogos de "JOGOS QUE FALTAM OS RESULTADOS", depois do último jogo, não têm data (herdavam o 18/11 de cima:
+    # RC5-261)
+    ("ap1973.htm", [(r"(?m)^(JOGOS QUE FALTAM OS RESULTADOS)[ \t]*$", r"\1\n[unknown]", "os jogos sem placar, sem data")]),
+    # 1995: "5.Amapá 8 0 1 7 3-22 -4 +" e "+ - lost 5 points for using an ineligible player": o leitor de tabela perdia o
+    # sinal de "-4" (o ajuste saía +3); a punição vai na coluna entre J e V (RC5-266)
+    ("ap1995.htm", [(r"(?m)^([ \t]*5\.Amapá[ \t]+8)([ \t]+0[ \t]+1[ \t]+7[ \t]+3-22[ \t]+-4)", r"\1  -5\2",
+                     "punição de 5 pontos do Amapá na coluna entre J e V")]),
     # 1998 e 1999: os dois turnos se chamam "First Phase" e "Second Phase" (cada um com a sua final): viram "First Stage" e
     # "Second Stage", que o leitor dos turnos (ANOS_TURNOS) entende; 1998: o desempate do grupo B do 1º turno
     *[(f"ap{_a}.htm", [(r"(?m)^[ \t]*(First|Second) Phase[ \t]*$", r"\1 Stage", "o turno escrito \"First Phase\"")])

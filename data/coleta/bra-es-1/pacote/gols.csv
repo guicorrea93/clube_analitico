@@ -682,7 +682,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0021,CTE Colatina,Edinho,,,normal,RSSSF
 2003-0022,São Mateus,Tarcísio,,,normal,RSSSF
 2003-0022,São Mateus,Ronicley,,,normal,RSSSF
-2003-0022,São Mateus,Marcelo Cabeção),,,normal,RSSSF
+2003-0022,São Mateus,Marcelo Cabeção,,,normal,RSSSF
 2003-0022,Tupy-ES,Erivan,,,normal,RSSSF
 2003-0023,Vitória-ES,Marcos Roberto,,,normal,RSSSF
 2003-0023,Vitória-ES,Marcos Roberto,,,normal,RSSSF
@@ -1060,7 +1060,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0060,Serra,Preto,,,normal,RSSSF
 2004-0061,Serra,Amaral,,,normal,RSSSF
 2004-0061,Serra,Amaral,,,normal,RSSSF
-2004-0062,Estrela do Norte,Yom�sio,,,normal,RSSSF
+2004-0062,Estrela do Norte,Yomísio,,,normal,RSSSF
 2004-0062,Estrela do Norte,Kanu,,,normal,RSSSF
 2004-0062,Estrela do Norte,Quirino,,,normal,RSSSF
 2004-0062,Estrela do Norte,Leandro Tatu,,,normal,RSSSF
@@ -1179,19 +1179,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0032,Serra,Índio,,,normal,RSSSF
 2005-0032,Serra,Índio,,,normal,RSSSF
 2005-0032,Serra,Betinho,,,normal,RSSSF
-2005-0033,CTE Colatina,Rogerinho,,,normal,RSSSF
-2005-0033,CTE Colatina,Rogerinho,,,normal,RSSSF
-2005-0033,CTE Colatina,Oliveira,,,normal,RSSSF
-2005-0034,São Mateus,Niemar,,,normal,RSSSF
-2005-0034,São Mateus,Rigoberto,,,normal,RSSSF
-2005-0035,Cachoeiro,Vitinho,,,normal,RSSSF
-2005-0035,Cachoeiro,Vitinho,,,normal,RSSSF
-2005-0035,Jaguaré,Kalil,,,normal,RSSSF
-2005-0035,Jaguaré,Kalil,,,normal,RSSSF
-2005-0035,Jaguaré,André Biquinho,,,normal,RSSSF
-2005-0036,Estrela do Norte,Vinícius,,,normal,RSSSF
-2005-0036,Estrela do Norte,Edu,,,normal,RSSSF
-2005-0036,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0033,Estrela do Norte,Vinícius,,,normal,RSSSF
+2005-0033,Estrela do Norte,Edu,,,normal,RSSSF
+2005-0033,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0034,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0034,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0034,CTE Colatina,Oliveira,,,normal,RSSSF
+2005-0035,São Mateus,Niemar,,,normal,RSSSF
+2005-0035,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0036,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0036,Cachoeiro,Vitinho,,,normal,RSSSF
+2005-0036,Jaguaré,Kalil,,,normal,RSSSF
+2005-0036,Jaguaré,Kalil,,,normal,RSSSF
+2005-0036,Jaguaré,André Biquinho,,,normal,RSSSF
 2005-0037,CTE Colatina,Rincón,,,normal,RSSSF
 2005-0037,CTE Colatina,Rogerinho,,,normal,RSSSF
 2005-0037,CTE Colatina,Oliveira,,,normal,RSSSF
@@ -1204,7 +1204,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0039,Vitória-ES,Hércules,,,normal,RSSSF
 2005-0039,Vitória-ES,Edivaldo,,,normal,RSSSF
 2005-0039,Vitória-ES,Helinho,,,normal,RSSSF
-2005-0040,Cachoeiro,�lcio,,,normal,RSSSF
+2005-0040,Cachoeiro,Élcio,,,normal,RSSSF
 2005-0040,Cachoeiro,Vitinho,,,normal,RSSSF
 2005-0040,Estrela do Norte,Quirino,,,normal,RSSSF
 2005-0040,Estrela do Norte,Martins,,,normal,RSSSF
@@ -1233,10 +1233,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0046,Vilavelhense,Dinho,,,normal,RSSSF
 2005-0047,Jaguaré,André Biquinho,,,normal,RSSSF
 2005-0047,São Mateus,Rigoberto,,,normal,RSSSF
-2005-0047,São Mateus,Roni�,,,normal,RSSSF
-2005-0049,São Mateus,Eduardo,,,normal,RSSSF
-2005-0049,São Mateus,Ronni�,,,normal,RSSSF
-2005-0049,Vitória-ES,Edvaldo,,,normal,RSSSF
+2005-0047,São Mateus,Roniê,,,normal,RSSSF
+2005-0050,São Mateus,Eduardo,,,normal,RSSSF
+2005-0050,São Mateus,Ronni�,,,normal,RSSSF
+2005-0050,Vitória-ES,Edvaldo,,,normal,RSSSF
 2005-0052,Estrela do Norte,Estevão,,,normal,RSSSF
 2005-0052,CTE Colatina,Franklin,,,normal,RSSSF
 2005-0053,São Mateus,Ferreira,,,normal,RSSSF
@@ -1271,8 +1271,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0061,Serra,Betinho,,,normal,RSSSF
 2005-0061,Serra,Tiago,,,normal,RSSSF
 2005-0061,São Mateus,Giuliano,,,normal,RSSSF
-2005-0061,São Mateus,Roni�,,,normal,RSSSF
-2005-0061,São Mateus,Roni�,,,normal,RSSSF
+2005-0061,São Mateus,Roniê,,,normal,RSSSF
+2005-0061,São Mateus,Roniê,,,normal,RSSSF
 2005-0061,São Mateus,Marquinhos,,,normal,RSSSF
 2005-0062,CTE Colatina,Rincón,,,normal,RSSSF
 2005-0062,CTE Colatina,Augusto,,,normal,RSSSF
@@ -2181,8 +2181,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2012-0040,Conilon,Paulinho Pimentel,,,normal,RSSSF
 2012-0041,Aracruz,Euller,,,normal,RSSSF
 2012-0041,Aracruz,Maicon,,,normal,RSSSF
-2012-0041,Colatina SE,Marco Antônio og,,,normal,RSSSF
-2012-0041,Colatina SE,Marco Antônio og,,,normal,RSSSF
+2012-0041,Colatina SE,Marco Antônio,,,contra,RSSSF
+2012-0041,Colatina SE,Marco Antônio,,,contra,RSSSF
 2012-0042,São Mateus,Marcelo Pelé,,,normal,RSSSF
 2012-0042,São Mateus,Diego Higino,,,normal,RSSSF
 2012-0042,Linhares FC,Zé Augusto,,,normal,RSSSF
@@ -2384,13 +2384,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0009,Real Noroeste,Pedrinho,,,normal,RSSSF
 2013-0010,Estrela do Norte,Marcelo Pelé,,,normal,RSSSF
 2013-0010,Estrela do Norte,Fernando Paulista,,,normal,RSSSF
-2013-0011,Rio Branco-ES,Faioli,,,normal,RSSSF
-2013-0011,Estrela do Norte,Eduardo,,,normal,RSSSF
-2013-0012,Real Noroeste,Cristian,,,normal,RSSSF
-2013-0012,Conilon,Pavão,,,normal,RSSSF
-2013-0012,Conilon,Ramires,,,normal,RSSSF
-2013-0012,Conilon,Flávio,,,normal,RSSSF
-2013-0012,Conilon,Jeffinho,,,normal,RSSSF
+2013-0011,Real Noroeste,Cristian,,,normal,RSSSF
+2013-0011,Conilon,Pavão,,,normal,RSSSF
+2013-0011,Conilon,Ramires,,,normal,RSSSF
+2013-0011,Conilon,Flávio,,,normal,RSSSF
+2013-0011,Conilon,Jeffinho,,,normal,RSSSF
+2013-0012,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0012,Estrela do Norte,Eduardo,,,normal,RSSSF
 2013-0013,Linhares FC,Tarlyson,,,normal,RSSSF
 2013-0014,Aracruz,Madison,,,normal,RSSSF
 2013-0014,Vitória-ES,Jean Santiago,,,normal,RSSSF
@@ -2517,16 +2517,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0059,Desportiva-ES,David Dener,,,normal,RSSSF
 2013-0059,Desportiva-ES,Evandro,,,normal,RSSSF
 2013-0059,Linhares FC,Diego Brum,,,normal,RSSSF
-2013-0060,Aracruz,Bombom,,,normal,RSSSF
-2013-0061,Rio Branco-ES,Guga,,,normal,RSSSF
-2013-0061,Rio Branco-ES,Faioli,,,normal,RSSSF
-2013-0061,Rio Branco-ES,Hítalo,,,normal,RSSSF
-2013-0061,Rio Branco-ES,Hítalo,,,normal,RSSSF
-2013-0062,Desportiva-ES,David Dener,,,normal,RSSSF
-2013-0063,Real Noroeste,Willy,,,normal,RSSSF
-2013-0063,Real Noroeste,Willy,,,normal,RSSSF
-2013-0063,Real Noroeste,Bruno Alves,,,normal,RSSSF
-2013-0063,Linhares FC,Arthur,,,normal,RSSSF
+2013-0060,Rio Branco-ES,Guga,,,normal,RSSSF
+2013-0060,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0060,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0060,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0061,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0062,Real Noroeste,Willy,,,normal,RSSSF
+2013-0062,Real Noroeste,Willy,,,normal,RSSSF
+2013-0062,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0062,Linhares FC,Arthur,,,normal,RSSSF
+2013-0063,Aracruz,Bombom,,,normal,RSSSF
 2013-0064,São Mateus,Jean,,,normal,RSSSF
 2013-0064,Estrela do Norte,Rincón,,,normal,RSSSF
 2013-0065,Espírito Santo FC,Dieguinho,,,normal,RSSSF
@@ -2605,7 +2605,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0087,Conilon,Ramires,,,normal,RSSSF
 2013-0087,Conilon,Pavão,,,normal,RSSSF
 2013-0088,Linhares FC,Léo Dias,,,normal,RSSSF
-2013-0088,Linhares FC,Willian pen,,,normal,RSSSF
+2013-0088,Linhares FC,Willian,,,penalti,RSSSF
 2013-0089,Real Noroeste,Washington,,,normal,RSSSF
 2013-0089,Real Noroeste,Jadyr Balotelli,,,normal,RSSSF
 2013-0089,Real Noroeste,Jadyr Balotelli,,,normal,RSSSF

@@ -406,7 +406,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0005,Caicó,Márcio,,,normal,RSSSF
 1994-0005,Caicó,Chico Bala,,,normal,RSSSF
 1994-0007,Alecrim,Rocha,,,normal,RSSSF
-1994-0007,Alecrim,China/GK pen,,,normal,RSSSF
+1994-0007,Alecrim,China/GK,,,penalti,RSSSF
 1994-0008,ABC,Renílson,,,normal,RSSSF
 1994-0008,ABC,Renílson,,,normal,RSSSF
 1994-0008,ABC,Bidinha,,,normal,RSSSF
@@ -626,7 +626,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1994-0107,América-RN,Bebeto,,,normal,RSSSF
 1994-0107,América-RN,Bebeto,,,normal,RSSSF
 1994-0107,América-RN,Alcino,,,normal,RSSSF
-1994-0107,América-RN,Marquinhos og,,,normal,RSSSF
+1994-0107,América-RN,Marquinhos,,,contra,RSSSF
 1994-0109,Areia Branca,Netinho,,,normal,RSSSF
 1994-0110,ABC,Zezito,,,normal,RSSSF
 1994-0114,Vênus-RN,Roberto,,,normal,RSSSF

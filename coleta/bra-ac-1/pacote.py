@@ -22,6 +22,26 @@ from rsssf_ac1 import rsssf
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
+# artilheiro de uma fonte só ou de fontes que se desmentem (D-75; revisão de 23/12): temporada -> motivo; e o
+# conferido em duas fontes, dado à mão: temporada -> [(jogador, clube, gols, fonte)]
+ARTILHEIRO_FORA: dict[str, str] = {
+    # BRAC1-008: a lista da RSSSF contra a do Campeões do Futebol (revista da federação); o Bola n@ Área não dá o ano
+    "1989": "a lista da RSSSF (actops.htm) dá Ivo (Juventus), 4 gols; o Campeões do Futebol dá Nilson do Carmo e Carlos César, 4",
+    "1990": "a lista da RSSSF (actops.htm) dá Gilmar (Juventus), 4 gols; o Campeões do Futebol dá Artur Duarte, 6",
+    "2000": "a lista da RSSSF (actops.htm) dá Marcelo (Rio Branco), 6 gols; o Campeões do Futebol dá Ricardo Tavares, 8",
+    "2002": "a lista da RSSSF (actops.htm) dá Tangará (Rio Branco), 7 gols; o Campeões do Futebol dá Palmiro, 8",
+}
+_DUAS = "Bola n@ Área e Campeões do Futebol (revista da federação)"
+ARTILHEIRO_MANUAL: dict[str, list[tuple[str, str, int, str]]] = {
+    "2010": [("Juliano César", "Rio Branco-AC", 14, f"{_DUAS}; a RSSSF (actops.htm) dá 12")],
+    "2011": [(j, c, 11, f"{_DUAS}; a RSSSF (actops.htm) dá só Nílton Goiano, com 12")
+             for j, c in (("Jô", "Juventus-AC"), ("Nílton Goiano", "Plácido de Castro"))],
+    "2014": [("Gustavo", "Vasco da Gama-AC", 9, f"{_DUAS}; a RSSSF (actops.htm) dá 10")],
+    "2017": [("Marcelo Brás", "Plácido de Castro", 11, f"{_DUAS}; a RSSSF (actops.htm) dá 10")],
+    "2020": [("Ciel", "Atlético-AC", 10, "RSSSF (actops.htm) e Bola n@ Área; o Campeões do Futebol dá Ciel e Daniego, 9")],
+    "2021": [("Digão", "Atlético-AC", 7, "RSSSF (actops.htm) e Bola n@ Área; o Campeões do Futebol dá Gabriel Moraes e "
+              "Rodrigo Silva Lima, 7")],
+}
 
 def _ano_fim(ano, ps) -> int:
     """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
@@ -176,7 +196,14 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
-        if lista:
+        if str(ano) in ARTILHEIRO_FORA:
+            nota = f"sem artilheiro: {ARTILHEIRO_FORA[str(ano)]} (D-75)"
+            if nota not in OBS_EDICAO.get(str(ano), []):
+                OBS_EDICAO.setdefault(str(ano), []).append(nota)
+        elif str(ano) in ARTILHEIRO_MANUAL:
+            for jog, clube_art, n, fonte_art in ARTILHEIRO_MANUAL[str(ano)]:
+                linhas_art.append([str(ano), jog, clube_art, n, fonte_art])
+        elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (actops.htm)"])
         elif ib["artilheiros"]:

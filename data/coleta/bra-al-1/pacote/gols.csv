@@ -293,7 +293,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0034,ASA,Baiano,,,normal,RSSSF
 2005-0035,Dimensão Saúde,Serginho,,,normal,RSSSF
 2005-0035,Dimensão Saúde,Miguel,,,normal,RSSSF
-2005-0035,Dimensão Saúde,Rodrigo),,,normal,RSSSF
+2005-0035,Dimensão Saúde,Rodrigo,,,normal,RSSSF
 2005-0035,Murici,Wilson,,,normal,RSSSF
 2005-0035,Murici,Sócrates,,,normal,RSSSF
 2005-0035,Murici,Sócrates,,,normal,RSSSF
@@ -1486,8 +1486,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0006,Capelense-AL,Iure,85,,normal,RSSSF
 2009-0006,CSA,Kemps,72,,normal,RSSSF
 2009-0007,ASA,Vitor,61,,contra,RSSSF
-2009-0007,ASA,Alex Pedroso(2),,,normal,RSSSF
-2009-0007,ASA,Alex Pedroso(2),87,,normal,RSSSF
+2009-0007,ASA,Alex Pedroso,,,normal,RSSSF
+2009-0007,ASA,Alex Pedroso,87,,normal,RSSSF
 2009-0008,CRB,Jhonnatan,86,,normal,RSSSF
 2009-0008,CSE,Denilson,73,,normal,RSSSF
 2009-0009,Corinthians-AL,Tozin,61,,normal,RSSSF
@@ -1680,12 +1680,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0089,ASA,Didira,,,normal,RSSSF
 2009-0090,Capelense-AL,Diogo,,,normal,RSSSF
 2009-0090,Capelense-AL,Joab,,,normal,RSSSF
-2009-0090,Capelense-AL,Marcelo Fumaça(2),,,normal,RSSSF
-2009-0090,Capelense-AL,,,,normal,RSSSF
+2009-0090,Capelense-AL,Marcelo Fumaça,,,normal,RSSSF
+2009-0090,Capelense-AL,Marcelo Fumaça,,,normal,RSSSF
 2009-0090,Igaci,Rincón,,,normal,RSSSF
 2009-0090,Igaci,Palinha,,,normal,RSSSF
-2009-0090,Igaci,Maranhão(2),,,normal,RSSSF
-2009-0090,Igaci,,,,normal,RSSSF
+2009-0090,Igaci,Maranhão,,,normal,RSSSF
+2009-0090,Igaci,Maranhão,,,normal,RSSSF
 2009-0091,CSA,Camilo,6,,normal,RSSSF
 2009-0091,CSA,Camilo,84,,normal,RSSSF
 2009-0091,CSA,Fagner,82,,normal,RSSSF

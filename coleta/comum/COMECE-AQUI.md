@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 3: RR, RO e PI, com a D-177 e a D-189; seção
-6, "Médios e baixos, lote 3"). Antes: 26/12/2026 (lote 2: SE, DF e MS, e os novos da reconferência, RC5-283 a 292).
+Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
+D-193 e D-194; seção 6, "Médios e baixos, lote 4"). Antes: 26/12/2026 (lote 3: RR, RO e PI, com a D-177 e a D-189). Antes: 26/12/2026 (lote 2: SE, DF e MS, e os novos da reconferência, RC5-283 a 292).
 Antes: 26/12/2026 (lote 1: RN, PB e MA). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
 pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; os 17 altos; seção 6, "Rebaixados pelo texto da página",
 "Punições e bônus pelas tabelas publicadas", "Datas", "Junção com o ogol", "Fases e classificação", "Vice e linhas que o
@@ -1300,6 +1300,27 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   posição na página (BRRR1-007, BRRO1-010, com BRDF1-013 e BRMS1-007); o rótulo "punição de pontos (Wikipédia)" da
   observação de `classificacao_final.csv`, que vem da tabela da página, em todos os pacotes.
 - **Pergunta ao Guilherme:** PI 2016, final do 2º turno (o River ganhou os pontos no TJD-PI): W.O. ou fica como está.
+
+**Médios e baixos, lote 4: AC, ES, TO e AP (26/12)**
+- **Autores (leitor comum, `gols._lado`):** o "(n)" colado ao nome com o minuto "?" ("Josa(2) ?, 80") sai do nome, e o "?"
+  sozinho logo depois ("Andremedes (2) ?p, ?p") é o outro gol dele; "og" e "pen" soltos depois do nome ("Marco Antônio og
+  (2)", "Willian pen") são gol contra e pênalti; o parêntese solto no fim ("Marcelo Cabeção)") sai.
+- **Acento quebrado do Futebol Nacional (`futebol_nacional._sem_mojibake`):** notas e autores com UTF-8 lido como Latin-1
+  ("GessÃ©", "devido Ã s chuvas") voltam ao certo.
+- **Letras perdidas nas páginas (`_ACENTOS_PERDIDOS`):** só com fonte (Pitiú pela Wikipédia; Roniê e Yomísio pelo FN) ou
+  com uma única letra que cabe (Vanílson, Mássimo, Juscelíneo, Élcio). Os de grafia em dúvida ficam como estão.
+- **Artilheiros (D-75):** `ARTILHEIRO_FORA` e `ARTILHEIRO_MANUAL` também no AC, ES, TO e AP; o mesmo jogador com outros gols
+  noutra fonte fica, com a nota (`NOTA_ARTILHEIRO`: ES 2013, AP 1975).
+- **Classificação geral publicada do TO:** só vale quando segue a fase alcançada (D-02; 2003).
+- **Datas:** ES 1998 (intervalo "April 25th and 26th" pela D-228; a data antes do título da rodada; "Scores missing" sem
+  data), ES 2024 (a página escreve "Apr" por "Mar"; a final volta à fase "Final"), AP 1973 (jogos sem resultado sem data);
+  `datas_corrigidas.csv` de duas fontes no ES (8) e no AP (12 + as finais de 2005, novo). Placares de duas fontes: AC 2008,
+  AP 2008 (novo `placares_corrigidos.csv`).
+- **Punições:** AC 2004 (`AJUSTE_MANUAL`, novo no AC), AP 1995 (a punição na coluna entre J e V).
+- **Decisões aplicadas:** D-179 A (AC 1951, nota), D-190 A (ES 1942: Santos de Aribiri), D-191 A e D-193 A (nada muda),
+  D-194 A (AP: 11 vices pela Wikipédia e pelo Bola).
+- **Para o lote 5:** D-192 (Intercap da Série C) e a cidade do Paraíso (3293), ambos no cadastro comum e na Série C; o jogo
+  de 1975 do AP só no FN (falta o `JOGOS_DO_FN` no AP); RC5-014 (BRAC1-007).
 
 ## 7. Decisões do Guilherme já tomadas
 

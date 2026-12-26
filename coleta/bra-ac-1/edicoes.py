@@ -57,7 +57,10 @@ FUTEBOL_NACIONAL: dict[str, str] = {
 }
 # título da fase na página do Futebol Nacional -> nome da fase, por temporada (onde a leitura geral não acerta)
 FASES_FN: dict[str, dict[str, str]] = {
-    "2024": {"Decisão do Rebaixamento": "Torneio de rebaixamento"},
+    # 2022 e 2024: a 1ª fase em dois grupos e o hexagonal final, que dá o campeão (Wikipédia; o Futebol Nacional chama de
+    # "1º Turno" e "2º Turno": BRAC1-013)
+    "2022": {"1º Turno": "Primeira fase", "2º Turno": "Fase final"},
+    "2024": {"1º Turno": "Primeira fase", "2º Turno": "Fase final", "Decisão do Rebaixamento": "Torneio de rebaixamento"},
     "2025": {"2ª Fase - Semifinal": "Semifinal", "3ª Fase - Final": "Final"},
 }
 

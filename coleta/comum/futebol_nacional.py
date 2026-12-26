@@ -243,6 +243,23 @@ def tirados(pasta_dados: Path, temporada: str) -> list[str]:
             for j in info(pasta_dados, temporada)["jogos"] if CANCELADO.search(j.get("nota") or "")]
 
 
+# acento quebrado (UTF-8 lido como Latin-1) na nota de alguns jogos do Futebol Nacional ("GessÃ©", "JoÃ£o Paulo", "devido
+# Ã s chuvas", Acreano 2022; BRAC1-012)
+_MOJIBAKE = {"Ã©": "é", "Ã£": "ã", "Ã¡": "á", "Ã­": "í", "Ã³": "ó", "Ãº": "ú", "Ã§": "ç", "Ãª": "ê", "Ã´": "ô", "Ã¢": "â",
+             "Ãµ": "õ", "Ã‰": "É", "Ã ": "à", "Ã ": "à"}   # o "à" é "Ã" + espaço sem quebra
+
+
+def _sem_mojibake(t: str) -> str:
+    if "Ã" not in t:
+        return t
+    try:
+        return t.encode("latin-1").decode("utf-8")
+    except UnicodeError:
+        for errado, certo in _MOJIBAKE.items():
+            t = t.replace(errado, certo)
+        return t
+
+
 def jogos(pasta_dados: Path, temporada: str, fases: dict[str, str] | None = None) -> list[rsssf.Jogo]:
     """Jogos da edição no formato da RSSSF. `fases`: título da página -> nome da fase, para os anos em que a leitura
     geral não basta (edicoes.FASES_FN de cada estadual)."""
@@ -282,7 +299,7 @@ def jogos(pasta_dados: Path, temporada: str, fases: dict[str, str] | None = None
         # autores: "[Amaro | Mesquita, Mozart (2)]" (mandante | visitante) -> o ";" da RSSSF (coleta/comum/gols.py)
         gols = autores[0].replace("|", ";") if len(autores) == 1 else ""
         saida.append(rsssf.Jogo(fase, grupo, None, data, j["mandante"].strip(), j["visitante"].strip(), gm, gv,
-                                nota=" ".join(notas), gols=gols, especial=especial,
+                                nota=_sem_mojibake(" ".join(notas)), gols=_sem_mojibake(gols), especial=especial,
                                 linha=n))
         rotulos.append(grupo)
     _grupos(saida, rotulos)

@@ -259,7 +259,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Americano-ES tabela [12, 5, 1, 6, 29, 32] jogos [3, 1, 0, 2, 7, 10] — a tabela conta 12 jogos e as fontes trazem 3
 - tabela publicada x jogos — 2º Turno / -: Leopoldina Railway tabela [8, 3, 1, 4, 25, 24] jogos [1, 1, 0, 0, 4, 1] — a tabela conta 8 jogos e as fontes trazem 1
 - tabela publicada x jogos — 2º Turno / -: América-ES tabela [8, 2, 0, 6, 19, 28] jogos [1, 0, 0, 1, 1, 4] — a tabela conta 8 jogos e as fontes trazem 1
-- tabela publicada x jogos — 2º Turno / -: Santos de Vitória tabela [8, 1, 2, 5, 15, 31] jogos [1, 0, 0, 1, 1, 4] — a tabela conta 8 jogos e as fontes trazem 1
+- tabela publicada x jogos — 2º Turno / -: Santos de Aribiri tabela [8, 1, 2, 5, 15, 31] jogos [1, 0, 0, 1, 1, 4] — a tabela conta 8 jogos e as fontes trazem 1
 - tabela publicada x jogos — 2º Turno / -: Santo Antônio-ES tabela [8, 1, 0, 7, 16, 32] jogos [1, 0, 0, 1, 2, 5] — a tabela conta 8 jogos e as fontes trazem 1
 - campeão pela lista oficial, Rio Branco-ES; o 1º pela soma dos jogos da última fase é Vitória-ES (desempate, jogo extra ou pontos tirados fora de campo)
 
@@ -663,6 +663,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jaguaré
 - Jaguaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jaguaré)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Estrela do Norte x Vitória-ES 2005-04-10 -> 2005-04-09, Futebol Nacional e Bola n@ Área; o ogol não tem o jogo (BRES1-005))
 
 ### 2006
 
@@ -690,6 +691,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-ES tabela [18, 8, 7, 3, 36, 22] jogos [18, 8, 7, 3, 35, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Rio Branco-ES tabela [22, 10, 8, 4, 43, 28] jogos [22, 10, 8, 4, 42, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - placar corrigido pelo ogol — Colatinense x Serra (2009-02-14): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Rio Bananal x São Mateus 2009-02-20 -> 2009-02-19, Futebol Nacional, Bola n@ Área e ogol (BRES1-005))
 - Primeira fase: GEL -6 ponto(s) (tabela da página: 14 pontos com 6 V e 2 E; punição ou bônus)
 
 ### 2010
@@ -712,7 +714,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - mando invertido no ogol — RSSSF Espírito Santo FC 0-0 Real Noroeste, ogol Real Noroeste 0-0 Espírito Santo FC (2013-03-20); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Real Noroeste 2-0 Aracruz: RSSSF 2013-05-01, ogol 2013-05-06; fica a da RSSSF
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Aracruz x Real Noroeste 2013-05-06 -> 2013-05-07, ogol (07/05/2013); a página dá 06/05, o mesmo dia da 1ª semifinal (Real Noroeste 2-0 Aracruz))
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Real Noroeste x Conilon 2013-02-07 -> 2013-02-06, Futebol Nacional, Bola n@ Área e ogol (BRES1-005))
 
 ### 2014
 
@@ -775,13 +777,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2024
 
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória-ES 0-1 Rio Branco de Venda Nova: RSSSF 2024-04-23, ogol 2024-03-23; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Branco-ES 2-1 Porto Vitória: RSSSF 2024-04-30, ogol 2024-03-30; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Rio Branco de Venda Nova 2-1 Vitória-ES: RSSSF 2024-04-30, ogol 2024-03-31; fica a da RSSSF
-- jogo só no ogol, incluído em SEMIFINAIS: Rio Branco de Venda Nova 1-2 Rio Branco-ES (2024-04-07)
-- jogo só no ogol, incluído em SEMIFINAIS: Rio Branco-ES 0-1 Rio Branco de Venda Nova (2024-04-13)
+- jogo só no ogol, incluído em Final: Rio Branco de Venda Nova 1-2 Rio Branco-ES (2024-04-07)
+- jogo só no ogol, incluído em Final: Rio Branco-ES 0-1 Rio Branco de Venda Nova (2024-04-13)
 - datas_corrigidas.csv: Vitória-ES x Serra achado pelo confronto e o placar (data no pacote 2024-01-23, na linha 2024-01-20) -> 2024-01-23
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Vitória-ES x Serra 2024-01-20 -> 2024-01-23, ogol (23/01/2024, 2ª rodada); a página dá 20/01, o dia do Vitória 2-0 Estrela do Norte da 1ª rodada)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Vitória-ES x Serra 2024-01-20 -> 2024-01-23, ogol (23/01/2024, 2ª rodada); a página dá 20/01, o dia do Vitória 2-0 Estrela do Norte da 1ª rodada)
 
 ### 2025
 

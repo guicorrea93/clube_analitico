@@ -1280,6 +1280,12 @@ PODIO_SEM_JOGOS: dict[str, tuple[str, str]] = {
     "1977": ("rs:Guarany", "3096"), "1978": ("15303", "rs:Guarany"), "1986": ("3096", "3498"), "1987": ("3096", "3498"),
     "1988": ("3096", "3288"),
 }
+# D-194 A (BRAP1-006): o Bola n@ Área é a 2ª fonte do vice da Wikipédia nas edições só com pódio
+_VICE_D194 = {"1945": ("15303", "Panair (o Macapá)"), "1952": ("15303", "Macapá"), "1960": ("3498", "Trem"),
+              "1969": ("3539", "Ypiranga"), "1979": ("3498", "Trem"), "1981": ("3288", "Independente"),
+              "1982": ("3096", "Amapá"), "1989": ("3096", "Amapá")}
+for _a, (_c, _n) in _VICE_D194.items():
+    PODIO_SEM_JOGOS[_a] = (PODIO_SEM_JOGOS[_a][0], _c)
 
 def codigo_podio(c: str) -> str:
     return clubes_ap1.sem_ogol(c[3:], inteiro=True) if c.startswith("rs:") else c
@@ -1291,6 +1297,10 @@ VICE_PELA_WIKI: dict[str, str] = {
 }
 VICE_PELA_TABELA: dict[str, str] = {}
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
+    # D-194 A (BRAP1-006): a Wikipédia e o Bola n@ Área (a página da RSSSF não tem a final)
+    "1964": ("Independente-AP", "D-194 A: Wikipédia e Bola n@ Área"),
+    "1965": ("Independente-AP", "D-194 A: Wikipédia e Bola n@ Área"),
+    "1974": ("Guarany-AP", "D-194 A: Wikipédia e Bola n@ Área (o Guarany é também o 2º da tabela parcial da página)"),
 }
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
@@ -1298,7 +1308,6 @@ NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {
     "1962": "nenhuma das listas dá o vice (a Wikipédia: \"desconhecido\"; o Futebol Nacional não o dá)",
-    **{a: "só a Wikipédia dá o vice (o Futebol Nacional não o dá; sem página da RSSSF com a final)" for a in ("1964", "1965", "1974")},
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {
@@ -1316,8 +1325,15 @@ OBS_EDICAO: dict[str, list[str]] = {
     "2012": ["campeão o Oratório, decidido no STJD em dezembro (as três listas); a página da RSSSF parou em julho"],
     "2015": ["campeão o Santos (a final da página da RSSSF, Trem 0-1 Santos e 3-4 nos pênaltis, a lista de campeões da RSSSF, "
              "a Wikipédia e o Futebol Nacional); a última linha da página diz \"Trem are champions\", por erro"],
-    "2021": ["campeão o Trem pelas três listas; o Futebol Nacional ainda anota \"sub-judice\""],
+    "2021": ["campeão o Trem pelas três listas; o Futebol Nacional ainda anota \"sub-judice\"",
+             "a semifinal Santos x Ypiranga (24 e 28/10) foi jogada depois da final (21 e 24/09): as semifinais Santos x "
+             "Independente de 14 e 17/09 foram canceladas (o Futebol Nacional: \"Independente posteriormente perdeu os pontos "
+             "novamente e foi eliminado\"); o ogol e o Bola n@ Área trazem as semifinais com o Independente (BRAP1-007)"],
 }
+for _a, _n in {**{a: n for a, (_c, n) in _VICE_D194.items()}, "1964": "Independente", "1965": "Independente",
+               "1974": "Guarany"}.items():
+    OBS_EDICAO.setdefault(_a, []).append(f"vice: {_n}, pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não "
+                                         "dá o vice")
 for _a, _n, _m, _c in (("1963", 6, 19, "42,3"), ("1977", 4, 8, "49,7"), ("1988", 4, 5, "47,6"), ("1989", 3, 7, "43,7")):
     OBS_EDICAO.setdefault(_a, []).append(f"o Futebol Nacional tem {_n} jogos com placar, de {_m} registrados (completude de "
                                          f"{_c}%), sem a final: só campeão e vice (decisão do Guilherme, 22/12/2026)")

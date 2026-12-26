@@ -88,7 +88,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF | 6 | 32 (0) | 110 | 84 | 2 / 1 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 6 | 34 (0) | 121 | 0 | 2 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF | 6 | 34 (0) | 106 | 0 | 3 / 0 | Trem | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF | 10 | 48 (0) | 138 | 0 | 0 / 2 | Cristal | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF | 10 | 48 (0) | 138 | 0 | 2 / 0 | Cristal | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF | 11 | 46 (0) | 140 | 107 | 5 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 5 | 20 (0) | 61 | 32 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF | 10 | 53 (0) | 120 | 0 | 4 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -189,11 +189,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1964
 
 - jogos do Futebol Nacional (20): a RSSSF Brasil não tem a página; o Futebol Nacional tem 17 jogos com placar, de 20 registrados
+- vice de VICES_MANUAIS (Independente-AP) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1965
 
 - jogos do Futebol Nacional (23): a RSSSF Brasil só traz 2 jogos na página; o Futebol Nacional tem 16 com placar, de 23 registrados (D-60)
 - campeão pela lista oficial, Santana; o 1º pela soma dos jogos da última fase é Macapá (desempate, jogo extra ou pontos tirados fora de campo)
+- vice de VICES_MANUAIS (Independente-AP) não está nos jogos; ninguém leva "vice" na classificação
 
 ### 1966
 
@@ -328,7 +330,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1995
 
 - Fase final: Independente-AP +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; punição ou bônus)
-- classificação geral da página: Amapá +3 ponto(s) no total (4 pontos com 0 V e 1 E)
+- classificação geral da página: Amapá -5 ponto(s) no total (-4 pontos com 0 V e 1 E)
 
 ### 1997
 
@@ -377,27 +379,23 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — Segunda fase / -: Amapá tabela [11, 6, 3, 2, 23, 15] jogos [12, 6, 3, 3, 23, 16] — a tabela conta 11 jogos e as fontes trazem 12
 - tabela publicada x jogos — Segunda fase / -: São José-AP tabela [11, 5, 4, 2, 23, 18] jogos [12, 6, 4, 2, 24, 18] — a tabela conta 11 jogos e as fontes trazem 12
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: São José-AP x Ypiranga-AP 2005-06-19 -> 2005-06-18, Futebol Nacional e Bola n@ Área (BRAP1-005))
 
 ### 2006
 
-- sem ocorrências
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: São José-AP x Cristal 2006-03-22 -> 2006-03-23, Futebol Nacional e Bola n@ Área (BRAP1-005))
 
 ### 2007
 
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Trem x Santos-AP 2007-07-09 -> 2007-07-07, Futebol Nacional e Bola n@ Área (BRAP1-005))
 - rebaixamento cancelado (página da RSSSF): ninguém cai (as marcas "Relegated" de Santos-AP, São Paulo-AP saem)
 
 ### 2008
 
-- tabela publicada x jogos — Primeira fase / -: Independente-AP tabela [9, 2, 5, 2, 9, 9] jogos [9, 2, 5, 2, 8, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: São Paulo-AP tabela [9, 2, 3, 4, 14, 18] jogos [9, 3, 2, 4, 16, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Macapá tabela [9, 2, 3, 4, 10, 18] jogos [9, 2, 2, 5, 10, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Santos-AP tabela [9, 2, 2, 5, 15, 26] jogos [9, 2, 2, 5, 14, 26] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Independente-AP tabela [9, 2, 5, 2, 9, 9] jogos [9, 2, 5, 2, 8, 9] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: São Paulo-AP tabela [9, 2, 3, 4, 14, 18] jogos [9, 3, 2, 4, 16, 17] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Macapá tabela [9, 2, 3, 4, 10, 18] jogos [9, 2, 2, 5, 10, 19] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Santos-AP tabela [9, 2, 2, 5, 15, 26] jogos [9, 2, 2, 5, 14, 26] — há jogo do clube sem conferência no ogol
 - jogo anulado fica de fora (1): Macapá 1-1 Santos — Macapá 1-1 Santos de 12/05/2008, cancelado (Futebol Nacional, como o Ypiranga 0-0 Santos que a página dá como anulado): a 1ª fase é em turno único e a página traz outro Macapá x Santos (5-2, 20/06); a tabela da página conta 9 jogos de cada clube
 - jogo anulado ou cancelado fica de fora: Ypiranga 0-0 Santos (2008-05-08) [annulled]
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: São José-AP x Cristal 2008-04-24 -> 2008-04-21, Futebol Nacional e Bola n@ Área (BRAP1-005))
+- 3 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e Bola n@ Área; com os três, as linhas da tabela da página que não fechavam fecham (BRAP1-002; a página não dá os autores))
 
 ### 2009
 
@@ -424,6 +422,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - mando invertido no ogol — RSSSF Santos-AP 2-0 Macapá, ogol Macapá 0-2 Santos-AP (2013-10-11); fica a RSSSF
 - mando invertido no ogol — RSSSF Macapá 2-2 Santos-AP, ogol Santos-AP 2-2 Macapá (2013-10-13); fica a RSSSF
 - placar diferente no ogol — Independente-AP x Macapá (2013-09-28): RSSSF 1-2, ogol 1-1; fica o da RSSSF
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Santos-AP x Macapá 2013-10-11 -> 2013-10-10, Futebol Nacional e Bola n@ Área (BRAP1-005))
 
 ### 2014
 
@@ -469,7 +468,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2022
 
-- sem ocorrências
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Macapá x Trem 2022-05-06 -> 2022-05-05, Futebol Nacional e Bola n@ Área (BRAP1-005))
 
 ### 2023
 

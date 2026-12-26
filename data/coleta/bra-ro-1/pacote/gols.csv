@@ -37,8 +37,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1984-0026,Ypiranga-RO,Gino,40,,normal,RSSSF
 1984-0026,Ypiranga-RO,Dóris,81,,contra,RSSSF
 1984-0026,Ypiranga-RO,Said,,,normal,RSSSF
-1984-0026,Moto Clube-RO,Edu (2),,,normal,RSSSF
-1984-0026,Moto Clube-RO,Edu (2),43,,normal,RSSSF
+1984-0026,Moto Clube-RO,Edu,,,normal,RSSSF
+1984-0026,Moto Clube-RO,Edu,43,,normal,RSSSF
 1984-0027,Rio Branco-RO,Carlindo,45,1,normal,RSSSF
 1984-0027,Ypiranga-RO,Pedro,28,,penalti,RSSSF
 1984-0027,Ypiranga-RO,Gílson,78,,normal,RSSSF
@@ -1697,7 +1697,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0029,Gazin Porto Velho EC,Rennã,82,,normal,RSSSF
 2023-0031,Gazin Porto Velho EC,Maurício Leal,90,3,normal,RSSSF
 2023-0032,Real Ariquemes,Allysson,70,,normal,RSSSF
-2023-0032,Real Ariquemes,LÃ©o Mineiro,90,3,normal,RSSSF
+2023-0032,Real Ariquemes,Léo Mineiro,90,3,normal,RSSSF
 2023-0033,Ji-Paraná,Vitinho,79,,normal,RSSSF
 2023-0034,Real Ariquemes,Kemerson,21,,contra,RSSSF
 2023-0034,Real Ariquemes,Lucas Lempê,90,1,normal,RSSSF

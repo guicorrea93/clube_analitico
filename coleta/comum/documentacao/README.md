@@ -32,11 +32,11 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Brasiliense | 71 (1959–2026) | 4103 | 3886 | 0 | 75 | 125 / 35 | sim (71 edições, 4103 jogos) | 4 | [bra-df-1](bra-df-1.md) |
 | Campeonato Roraimense | 73 (1946–2026) | 1011 | 1803 | 0 | 15 | 78 / 10 | sim (73 edições, 1011 jogos) | 5 | [bra-rr-1](bra-rr-1.md) |
 | Campeonato Rondoniense | 82 (1945–2026) | 2106 | 2004 | 0 | 67 | 106 / 27 | sim (82 edições, 2106 jogos) | 5 | [bra-ro-1](bra-ro-1.md) |
-| Campeonato Acreano | 98 (1919–2026) | 1764 | 2452 | 0 | 38 | 87 / 9 | sim (98 edições, 1764 jogos) | 5 | [bra-ac-1](bra-ac-1.md) |
+| Campeonato Acreano | 98 (1919–2026) | 1764 | 2452 | 0 | 38 | 85 / 11 | sim (98 edições, 1764 jogos) | 5 | [bra-ac-1](bra-ac-1.md) |
 | Campeonato Piauiense | 128 (1916 LSP–2026) | 3658 | 2287 | 0 | 39 | 184 / 34 | sim (128 edições, 3658 jogos) | 5 | [bra-pi-1](bra-pi-1.md) |
 | Campeonato Tocantinense | 34 (1993–2026) | 1874 | 1818 | 0 | 31 | 80 / 10 | sim (34 edições, 1874 jogos) | 5 | [bra-to-1](bra-to-1.md) |
-| Campeonato Amapaense | 81 (1944–2026) | 1376 | 1434 | 0 | 26 | 96 / 13 | sim (81 edições, 1376 jogos) | 5 | [bra-ap-1](bra-ap-1.md) |
-| Campeonato Capixaba | 110 (1917–2026) | 5527 | 3335 | 0 | 91 | 120 / 56 | sim (110 edições, 5527 jogos) | 5 | [bra-es-1](bra-es-1.md) |
+| Campeonato Amapaense | 81 (1944–2026) | 1376 | 1434 | 0 | 26 | 98 / 11 | sim (81 edições, 1376 jogos) | 5 | [bra-ap-1](bra-ap-1.md) |
+| Campeonato Capixaba | 110 (1917–2026) | 5527 | 3335 | 0 | 90 | 120 / 56 | sim (110 edições, 5527 jogos) | 5 | [bra-es-1](bra-es-1.md) |
 
 Fora das fichas: `bra-serie-a-artilheiros` (artilheiros oficiais da Série A, 1937-2025, pedido do agente 1; `coleta/bra-serie-a-artilheiros/montar.py`, relatório `docs/coleta/bra-serie-a-artilheiros.md`). A Série A e a Série B são do agente 1 (`serie_b/`).
 

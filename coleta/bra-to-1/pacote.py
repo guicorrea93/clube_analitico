@@ -22,6 +22,16 @@ from rsssf_to1 import rsssf
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
+# artilheiro de uma fonte só ou de fontes que se desmentem (D-75; revisão de 23/12): temporada -> motivo; e o
+# conferido em duas fontes, dado à mão: temporada -> [(jogador, clube, gols, fonte)]
+ARTILHEIRO_FORA: dict[str, str] = {}
+ARTILHEIRO_MANUAL: dict[str, list[tuple[str, str, int, str]]] = {
+    # BRTO1-005
+    "2020": [(j, c, 5, "Futebol Nacional (resumo: \"Thiago Accioli (Palmas), Afonso (Interporto) 5 gols\") e Bola n@ Área "
+              "(Thiago, 5); a contagem dos gols com autor dá Afonso 6") for j, c in (("Thiago Accioli", "Palmas"), ("Afonso", "Interporto"))],
+    "2023": [(j, c, 5, "Futebol Nacional e Bola n@ Área (\"Everson Bilau (Tocantinópolis), Tony Love (Capital)\")")
+             for j, c in (("Everson Bilau", "Tocantinópolis"), ("Tony Love", "Capital FC"))],
+}
 
 def _ano_fim(ano, ps) -> int:
     """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
@@ -173,7 +183,14 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
-        if lista:
+        if str(ano) in ARTILHEIRO_FORA:
+            nota = f"sem artilheiro: {ARTILHEIRO_FORA[str(ano)]} (D-75)"
+            if nota not in OBS_EDICAO.get(str(ano), []):
+                OBS_EDICAO.setdefault(str(ano), []).append(nota)
+        elif str(ano) in ARTILHEIRO_MANUAL:
+            for jog, clube_art, n, fonte_art in ARTILHEIRO_MANUAL[str(ano)]:
+                linhas_art.append([str(ano), jog, clube_art, n, fonte_art])
+        elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (totops.htm)"])
         elif ib["artilheiros"]:
