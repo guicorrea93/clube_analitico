@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 70, de 1956/57 a 2025/26; 42 sem jogos.
-- **Jogos:** 2816 (2816 com placar); **gols:** 8160; **gols com autor:** 306 (4%); **cartões:** 0.
+- **Edições:** 70, de 1956/57 a 2025/26; 41 sem jogos.
+- **Jogos:** 2875 (2875 com placar); **gols:** 8345; **gols com autor:** 306 (4%); **cartões:** 0.
 - **Clubes:** 25; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 375 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 58ef8dc0.
+- **No banco:** ainda não; **último commit do pacote:** 8e36434a.
 - **Observação da competição:** liga nacional desde 1956/57 (Bahraini Premier League; liga de classificação em 2002 e 2008/09; First Division League de 2009/10 a 2016/17); de 1956/57 a 1982/83 e em vários anos dos 80 e 90 só os campeões
 
 ## 2. Edições, fontes e regras
@@ -21,20 +21,20 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Edições:** 70. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1956/57 a 2025/26, as 70 edições da lista de campeões da RSSSF, "Number of Titles (70, since 1957)", a mesma contagem da Wikipédia e do ogol; 2026/27, em andamento, fica de fora). A temporada é a da lista, com dois anos (a RSSSF usa o ano final: 1957 é a 1956/57; a liga de classificação de fevereiro a maio de 2002 é a 2001/02). Campeão: a lista da RSSSF (`bahchamp.html`). Títulos: Al-Muharraq 36, Al-Riffa 14, Bahrain Club 5, Al-Ahli de Manama 5, Al-Hidd 2, Al-Khaldiya 2, Al-Nasr (Bahrein) 1, Al-Najma de Manama 1, Al-Hala 1, East Riffa 1, Busaiteen 1, Malkiya 1.
 
-**Fontes:** RSSSF (`data/coleta/bhr-1/rsssf/`, pasta `tablesb/`: as 34 páginas de temporada que a lista de campeões liga, com a tabela e as rodadas com as datas; autores só em 2003/04 e 2005/06); ogol (competição "liga-barenita", id 821, jogos em 2009/10, 2012/13, 2013/14 e de 2015/16 em diante, `data/coleta/bhr-1/ogol/` e `data/cache/ogol-bhr-1/`); Wikipédia em inglês (artigos das temporadas: tabela de 1983/84 em diante e a matriz de resultados em 2009/10, 2011/12, 2019/20 e de 2022/23 em diante; os artigos dos clubes, em `data/coleta/bhr-1/wikipedia/clubes/`) e em árabe (os artigos do Al-Najma, do Al-Shabab e do Al-Ittihad, em `wikipedia/clubes_ar/`).
+**Fontes:** RSSSF (`data/coleta/bhr-1/rsssf/`, pasta `tablesb/`: as 34 páginas de temporada que a lista de campeões liga, com a tabela e as rodadas com as datas; autores só em 2003/04 e 2005/06); ogol (competição "liga-barenita", id 821, jogos em 2009/10, 2012/13, 2013/14 e de 2015/16 em diante, `data/coleta/bhr-1/ogol/` e `data/cache/ogol-bhr-1/`); Wikipédia em inglês (artigos das temporadas: tabela de 1983/84 em diante e a matriz de resultados em 2009/10, 2011/12, 2019/20 e de 2022/23 em diante; os artigos dos clubes, em `data/coleta/bhr-1/wikipedia/clubes/`) e em árabe (os artigos do Al-Najma, do Al-Shabab e do Al-Ittihad, em `wikipedia/clubes_ar/`). Pendências de fonte de 26/12/2026: Soccerway (`coleta/bhr-1/soccerway.py`, cache `data/cache/sw-bhr-1/`): os 55 jogos de 2010/11 (fecham a tabela da RSSSF nos 8 clubes), a data de 85 jogos de 2011/12 e 2 jogos que a matriz não tem, e a data do jogo de 2025/26 que o ogol copiou; kooora (notícia de 11/02/2012, `data/cache/kooora-bhr-1/`): os outros 2 jogos de 2011/12, que passa a ter os 90 e fecha a tabela da RSSSF nos 10 clubes.
 
 **Clubes:** 25, todos do Bahrein. Nome na grafia da Wikipédia em inglês, sem "SC"/"Club" (menos Bahrain Club e Manama Club), com a cidade quando o nome já é de um clube de outro país (Al-Ahli de Manama, Al-Najma de Manama, Al-Shabab de Manama, Al-Ittihad de Manama, Al-Qadisiya de Manama, Al-Ittifaq de Maqaba, Al-Tadamun de Buri) e com o país quando nem a cidade se sabe (Al-Nasr (Bahrein), o campeão de 1958/59; Al-Khaleej (Bahrein), de 1988/89). Identidade pela regra D-29 a (motivos no `coleta/bhr-1/clubes_bhr.py`): Al-Riffa = West Riffa (troca de nome em 2001; a RSSSF: "Riffa (includes West Riffa)"); Bahrain Club = Bahrain (+ Al-Khaleej em 2002); Al-Hidd = Al-Sahel (fusão de 2002 do Qalali e do Hidd, rebatizada Al-Hadd em 2006/07; o clube guarda a fundação do Hidd, 1945); Al-Najma de Manama = Al-Hilal (1996-2001) = Al-Wehda (1977-1996) = Al-Arabi, o campeão de 1974/75 (a linhagem do artigo em árabe do Al-Najma, com a fonte do jornal Al-Ayam, e do artigo da liga na Wikipédia em inglês, "Al-Arabi (Al-Najma SC now)"; o "Al-Arabi" da fusão do Al-Ittifaq de 2002 é outro, o de Daraz, de 1984; confirmado pelas conquistas do Al-Najma no Al-Ayam); separados: Al-Qadisiya de Manama, Qalali, Jidhafs (no Al-Shabab de 2001), Al-Ittifaq de Maqaba e Al-Tadamun de Buri (fusões de 2002), East Riffa.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora; jogos anulados (2010/11: o Al-Shabab e o Malkiya, que desistiram) ficam de fora. Jogos: a RSSSF; o ogol em 2025/26 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF fecha com ele; a matriz da Wikipédia em 2011/12 (sem a data). O mando: o da lista da RSSSF (quase todos os jogos no Estádio Nacional; a lista às vezes põe o mesmo clube na frente nos dois jogos do par); onde a matriz da Wikipédia tem os dois jogos do par, o mando sai dela. Correções com prova em `coleta/bhr-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 1999/00, o mata-mata e depois cada fase. Pontos por vitória tirados da tabela (2 até 1994/95, 3 de 1995/96 em diante). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (nenhuma temporada). Hora (só em 2025/26): a do Bahrein (o ogol dá a de Brasília; conferida com o Soccerway, 96 de 96 iguais em UTC).
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora; jogos anulados (2010/11: o Al-Shabab e o Malkiya, que desistiram) ficam de fora. Jogos: a RSSSF; o ogol em 2025/26 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF fecha com ele; a matriz da Wikipédia em 2011/12 (com o Soccerway e o kooora); o Soccerway em 2010/11. O mando: o da lista da RSSSF (quase todos os jogos no Estádio Nacional; a lista às vezes põe o mesmo clube na frente nos dois jogos do par); onde a matriz da Wikipédia tem os dois jogos do par, o mando sai dela. Correções com prova em `coleta/bhr-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 1999/00, o mata-mata e depois cada fase. Pontos por vitória tirados da tabela (2 até 1994/95, 3 de 1995/96 em diante). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (nenhuma temporada). Hora (só em 2025/26): a do Bahrein (o ogol dá a de Brasília; conferida com o Soccerway, 96 de 96 iguais em UTC). Data (D-228, 25/12/2026): o jogo de um cabeçalho com vários dias ("Round 2 [Dec 2-4]") fica sem data, com "data entre 2 e 4/12 (a página dá só o intervalo)" na observação: 82 jogos, todos de 1998/99 (os outros cabeçalhos de vários dias das páginas são de copas).
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 25.
+- **Edições em que todas as tabelas fecham com os jogos:** 27.
 - **Edições com alguma tabela divergente** (0; motivo no relatório, na edição): nenhuma.
-- **Edições sem tabela para conferir** (45): 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2000/01, 2010/11, 2011/12.
-- **Edições com menos jogos que o esperado:** 1994/95 (6 de 90), 2000/01 (66 de 132), 2011/12 (86 de 90).
+- **Edições sem tabela para conferir** (43): 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1994/95, 1995/96, 1996/97, 1997/98, 2000/01.
+- **Edições com menos jogos que o esperado:** 1994/95 (6 de 90), 2000/01 (66 de 132).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -48,7 +48,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 198 | 56% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1104 | 100% | 0% | 100% | 0% | 0% | 0% | 9% | 0.0 |
-| 2010s | 10 | 806 | 89% | 0% | 89% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 865 | 100% | 0% | 89% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 708 | 100% | 19% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -117,9 +117,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2006/07 a 2007/08: pontos corridos, 12 clubes
 - 2008/09: pontos corridos, 19 clubes
 - 2009/10: pontos corridos, 10 clubes
-- 2010/11: pontos corridos, 8 clubes (sem jogos: só a tabela final)
-- 2011/12: pontos corridos, 10 clubes (jogos incompletos)
-- 2012/13 a 2021/22: pontos corridos, 10 clubes
+- 2010/11: pontos corridos, 8 clubes
+- 2011/12 a 2021/22: pontos corridos, 10 clubes
 - 2022/23 a 2025/26: pontos corridos, 12 clubes
 
 **Fases e grupos de cada edição com mais de uma fase:**
@@ -137,14 +136,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988/89: a RSSSF só tem a tabela do meio do turno (9 rodadas, "Table at half-way stage") e o campeão ("Champions at end of season: Bahrain"); a classificação final só tem o campeão
 - 1994/95: a RSSSF tem a tabela final e só 6 resultados soltos ("Known results", sem a data)
 - 1995/96: a RSSSF e a Wikipédia só têm o quadrangular final ("Championship Playoff", 4 clubes, sem os jogos); a primeira fase não é conhecida; classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos
-- 1998/99: a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada ("Round 2 [Dec 2-4]"), que fica na observação do jogo
+- 1998/99: a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada ("Round 2 [Dec 2-4]"): pela D-228, o jogo fica sem a data, com "data entre ..." na observação
 - 1999/00: depois da 1ª fase a RSSSF diz que o Al-Hilal não caiu e o Qalali também subiu: 12 clubes em dois grupos; a tabela da 1ª fase da RSSSF dá 11 pontos ao Qalali com 2 vitórias, 4 empates e 4 derrotas (seriam 10; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "1 bonus point?"; fica o número da RSSSF, sem explicação; Qalali: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); correção na página da RSSSF: Championship Playoff, grupo A, 6ª rodada: o jogo abandonado aos 77 minutos com 0-2 conta na tabela da RSSSF com esse placar (Muharraq 6 jogos, 4-2-0, 15-8; East Riffa 6 jogos, 3-1-2, 11-8; sem ele os dois ficam com 5 jogos e 2 gols a menos): o resultado foi mantido
 - 2000/01: a RSSSF só tem os jogos do 1º turno (11 rodadas); Malkiya: -3 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2001/02: liga de classificação de fevereiro a maio de 2002, turno único com 18 clubes, depois das fusões de clubes da reforma de 2001/02 (RSSSF: "top-10 will build Premier Division 2002/03, bottom-8 will form First Division 2002/03"); Al-Muharraq e Al-Ahli empataram nos pontos (46): título do Muharraq pelo saldo
 - 2007/08: a RSSSF dá 56 pontos ao Al-Muharraq com 16 vitórias, 4 empates e 2 derrotas (seriam 52; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "+4?"; fica o número da RSSSF, sem explicação (o título não muda: o 2º tem 42); Al-Muharraq: +4 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2009/10: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2010/11: o Al-Shabab e o Malkiya desistiram e os jogos deles foram anulados (RSSSF: "withdrew, results annulled"): ficam fora da tabela; sem os jogos (nenhuma fonte tem)
-- 2011/12: a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos (faltam Al-Hidd x Manama Club, Al-Hidd x Al-Ahli de Manama, Al-Hala x Al-Ahli de Manama e Al-Hala x East Riffa). Pela tabela da RSSSF os quatro seriam 1-0, 0-0, 3-1 e 0-1, mas o Al-Hala não fecha (faltariam 1 gol pró e 1 contra) e o Busaiteen tem nos 86 jogos 1 gol pró e 1 contra a mais que na tabela: há ao menos um placar da matriz diferente do da RSSSF, e os quatro jogos ficam de fora (a tabela da Wikipédia também difere da da RSSSF em 3 clubes); jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data
+- 2010/11: o Al-Shabab e o Malkiya desistiram e os jogos deles foram anulados (RSSSF: "withdrew, results annulled"): ficam fora da tabela e dos jogos; os jogos são os do Soccerway (a RSSSF só tem a tabela), com a data e a rodada dele; o Soccerway (e a tabela da Wikipédia, copiada dele) tem Al-Hala 1-0 Al-Najma de Manama em 24/05/2011 (14ª rodada), que a tabela da RSSSF não conta (13 jogos para os dois; sem ele os 8 clubes fecham, com ele o Al-Hala e o Al-Najma não fecham): fica de fora; jogos do Soccerway (55; a RSSSF só tem a tabela); 11 jogo(s) do Al-Shabab e do Malkiya (anulados) ficam de fora
+- 2011/12: a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos. Os 4 que faltam: Al-Hidd 0-0 Al-Ahli de Manama e Al-Hala 1-2 East Riffa (Soccerway, 17/03/2012), Al-Hala 3-1 Al-Ahli de Manama e Al-Hidd 1-0 Manama Club (kooora, 11/02/2012, abertura da 10ª rodada). East Riffa x Busaiteen fica 0-0 (Soccerway; a matriz dá 1-1). Com os 90 jogos, a tabela da RSSSF fecha nos 10 clubes. A data vem do Soccerway (o mesmo par e placar); jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos); East Riffa x Busaiteen: placar do Soccerway (0-0, 13/02/2012, com o Busaiteen na frente; a matriz da Wikipédia dá East Riffa 1-1 Busaiteen): com o 0-0 a tabela da RSSSF fecha no East Riffa e no Busaiteen (com o 1-1, os dois têm 1 gol pró e 1 contra a mais); o mando é o da matriz, que tem os dois jogos do par (o outro, Busaiteen 2-2 East Riffa, 02/12/2011, também no Soccerway); 4 jogo(s) que a matriz da Wikipédia não tem: Al-Hidd 0-0 Al-Ahli de Manama (Soccerway); Al-Hala 1-2 East Riffa (Soccerway); Al-Hala 3-1 Al-Ahli de Manama (kooora); Al-Hidd 1-0 Manama Club (kooora); 85 data(s) do Soccerway nos jogos da matriz (o mesmo par e placar)
 - 2012/13: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Al-Najma de Manama: -3 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2013/14: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2015/16: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -157,7 +156,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022/23: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 9 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
 - 2023/24: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2024/25: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2025/26: Al-Khaldiya x Al-Najma de Manama (2025-10-05): corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data não é conhecida
+- 2025/26: Al-Khaldiya x Al-Najma de Manama (2025-10-05): corrigido: o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data do ogol não serve; Al-Khaldiya x Al-Najma de Manama: data e hora do Soccerway (2026-01-09, 16:25)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -272,12 +271,12 @@ Registradas em `coleta/bhr-1/explicacoes.py`; cada uma também aparece no relat�
 ### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 3)
 
 - **1999/00:** a tabela da 1ª fase da RSSSF dá 11 pontos ao Qalali com 2 vitórias, 4 empates e 4 derrotas (seriam 10; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "1 bonus point?"; fica o número da RSSSF, sem explicação
-- **2011/12:** a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos (faltam Al-Hidd x Manama Club, Al-Hidd x Al-Ahli de Manama, Al-Hala x Al-Ahli de Manama e Al-Hala x East Riffa). Pela tabela da RSSSF os quatro seriam 1-0, 0-0, 3-1 e 0-1, mas o Al-Hala não fecha (faltariam 1 gol pró e 1 contra) e o Busaiteen tem nos 86 jogos 1 gol pró e 1 contra a mais que na tabela: há ao menos um placar da matriz diferente do da RSSSF, e os quatro jogos ficam de fora (a tabela da Wikipédia também difere da da RSSSF em 3 clubes)
+- **2011/12:** a RSSSF só tem a tabela; a matriz de resultados da Wikipédia tem 86 dos 90 jogos. Os 4 que faltam: Al-Hidd 0-0 Al-Ahli de Manama e Al-Hala 1-2 East Riffa (Soccerway, 17/03/2012), Al-Hala 3-1 Al-Ahli de Manama e Al-Hidd 1-0 Manama Club (kooora, 11/02/2012, abertura da 10ª rodada). East Riffa x Busaiteen fica 0-0 (Soccerway; a matriz dá 1-1). Com os 90 jogos, a tabela da RSSSF fecha nos 10 clubes. A data vem do Soccerway (o mesmo par e placar)
 - **2007/08:** a RSSSF dá 56 pontos ao Al-Muharraq com 16 vitórias, 4 empates e 2 derrotas (seriam 52; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "+4?"; fica o número da RSSSF, sem explicação (o título não muda: o 2º tem 42)
 
 ### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 1)
 
-- **2025/26 · 2025-10-05 · Al-Khaldiya · Al-Najma de Manama:** [gm = 3, gv = 0, data = None] o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data não é conhecida
+- **2025/26 · 2025-10-05 · Al-Khaldiya · Al-Najma de Manama:** [gm = 3, gv = 0, data = None] o ogol põe o jogo da 11ª rodada (os outros dessa rodada são de 8 a 10/01/2026) em 05/10/2025, às 13:00 e com 1-3, o dia, a hora e o placar do Al-Khaldiya 1-3 Malkiya da 4ª rodada (cópia); a matriz de resultados da Wikipédia dá 3-0, que fecha a tabela da RSSSF; a data do ogol não serve
 
 ### Identidade dos clubes
 
@@ -330,24 +329,26 @@ pelas tabelas dos artigos das temporadas:
   2020) ≠ os outros; Al-Nasr (Bahrein), o campeão de 1958/59, fica como o clube de hoje que a RSSSF e a Wikipédia ligam
   ("Al-Nasr Cultural and Sports Club"), separado do Al-Najma (o artigo em árabe diz que um Al-Nasr de 1958 se fundiu ao
   Al-Wehda daquele tempo no Al-Fajr, mas não liga o título a ele).
+- pendências de fonte de 26/12/2026 (cidade e identidade do Al-Nasr e do Al-Khaleej): a busca da Wikipédia em árabe
+  (API de busca: "نادي النصر البحرين", "نادي الخليج البحرين") não acha artigo dos dois; a busca na web (kooora, notícias
+  em árabe e inglês) não achou a cidade nem o destino dos dois. Nada muda. As grafias do Soccerway ("Malkia", "Al Shabbab") entraram nas regras.
 ```
 
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** a Amir Cup / King's Cup, a FA Cup, a Crown Prince Cup, a Super Cup, a Federation Cup, a Elite Cup, a 2ª divisão, a repescagem ("Promotion/Relegation Playoff", "Playoff Against Ninth Place") e a liga de empresas; o torneio de 1931 (Muharraq) e o de 1951 (BAPCO), com a Força Aérea e empresas, que a RSSSF não conta; 2026/27.
-- **Edições sem jogos:** 42 (1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1996/97, 1997/98, 2010/11).
-- **Edições sem jogos** (42): 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1996/97, 1997/98, 2010/11.
+- **Edições sem jogos:** 41 (1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1996/97, 1997/98).
+- **Edições sem jogos** (41): 1956/57, 1957/58, 1958/59, 1959/60, 1960/61, 1961/62, 1962/63, 1963/64, 1964/65, 1965/66, 1966/67, 1967/68, 1968/69, 1969/70, 1970/71, 1971/72, 1972/73, 1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1979/80, 1980/81, 1981/82, 1982/83, 1983/84, 1984/85, 1985/86, 1986/87, 1987/88, 1988/89, 1989/90, 1990/91, 1991/92, 1992/93, 1993/94, 1995/96, 1996/97, 1997/98.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
 
 ## 9. Pendências e próximos passos
 
-- 2011/12: faltam 4 dos 90 jogos (Al-Hidd x Manama Club, Al-Hidd x Al-Ahli, Al-Hala x Al-Ahli, Al-Hala x East Riffa), porque a RSSSF só tem a tabela e a matriz da Wikipédia tem um placar que não fecha; o kooora ou o goalzz da época resolveriam.
-- 2000/01 só tem o 1º turno (66 de 132 jogos) e 1994/95 só 6 resultados; 1983/84, 1984/85, 1988/89, 1995/96, 1997/98 e 2010/11 não têm jogos; os arquivos do jornal Al-Ayam/Akhbar Al-Khaleej ou o kooora poderiam completar.
-- Sem cidade conhecida: Al-Nasr (Bahrein), campeão de 1958/59, e Al-Khaleej (Bahrein), de 1988/89; o kooora ou a lista de clubes do Ministério da Juventude e Esportes do Bahrein dariam a cidade.
-- Pontos sem explicação na RSSSF: Qalali com +1 na 1ª fase de 1999/00 e Al-Muharraq com +4 em 2007/08 (a Wikipédia copia com '?'); a imprensa da época explicaria.
-- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Al-Nasr (Bahrein); Al-Khaleej (Bahrein).
+- 2000/01 só tem o 1º turno (66 de 132 jogos) e 1994/95 só 6 resultados; 1983/84, 1984/85, 1988/89, 1995/96 e 1997/98 não têm jogos; o Soccerway começa em 2002 e o goalzz/kooora antigo não está no Web Archive; os arquivos do jornal Al-Ayam/Akhbar Al-Khaleej poderiam completar.
+- Sem cidade conhecida: Al-Nasr (Bahrein), campeão de 1958/59, e Al-Khaleej (Bahrein), de 1988/89; o kooora ou a lista de clubes do Ministério da Juventude e Esportes do Bahrein dariam a cidade (a busca na Wikipédia ar e na web de 26/12/2026 não achou).
+- Pontos sem explicação na RSSSF: Qalali com +1 na 1ª fase de 1999/00 e Al-Muharraq com +4 em 2007/08 (a Wikipédia copia com '?'; o Soccerway de 2007/08 não tem a tabela na página); a imprensa da época explicaria.
+- Identidade sem fonte depois da pesquisa de 24/12 e 26/12/2026 (onde se procurou está na docstring do clubes_bhr.py): Al-Nasr (Bahrein); Al-Khaleej (Bahrein).
 
 ## 10. Arquivos e comandos
 
@@ -366,6 +367,7 @@ Código em `coleta/bhr-1/`:
 | `ler_rsssf.py` | Lê as páginas da RSSSF da liga do Bahrein (data/coleta/bhr-1/rsssf/, pasta tablesb/ da RSSSF; a temporada de cada |
 | `parte2.py` | Temporadas da liga do Bahrein em fases, pela página da RSSSF. Cópia do coleta/vie-1/parte2.py (o mesmo mecanismo, |
 | `relatorio.py` | Escreve o relatório da coleta (docs/coleta/bhr-1.md) a partir do pacote e de data/coleta/bhr-1/conferencia_detalhe.json. |
+| `soccerway.py` | Soccerway (pendências de fonte, 26/12/2026): os jogos da página de resultados |
 | `wiki.py` | Tabela final e matriz de resultados dos artigos de temporada da Wikipédia em inglês |
 
 - Fontes baixadas: `data/coleta/bhr-1/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-asia/`, do ogol em `data/cache/ogol-bhr-1/`.

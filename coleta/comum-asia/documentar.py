@@ -282,102 +282,120 @@ PENDENCIAS: dict[str, list[str]] = {
         "2017 em diante. Fonte que resolveria: os relatórios da VPF (vpf.vn) ou da imprensa (bongdaplus, vnexpress).",
     ],
     "sgp-1": [
-        "1975 a 1978, 1980, 1981, 1987, 1988 e 1990 ficaram só com o campeão (e o vice da Wikipédia de 1975 a 1981), e "
-        "1993 e 1995 só com os primeiros colocados; as tabelas finais estão no Straits Times (NewspaperSG, "
-        "eresources.nlb.gov.sg), citado pela Wikipédia, e no fórum GIFFA.",
+        "1975, 1977, 1978, 1980, 1981, 1988 e 1990 seguem só com o campeão (e o vice, quando há). Há tabelas do GIFFA "
+        "para esses anos (em data/coleta/sgp-1/giffa/tabelas.json), mas não fecham. 1975: GP 419 x GC 425. 1977: 23 "
+        "empates, V 79 x D 78, um clube com os pontos errados. 1978: GP 351 x GC 345. 1980: GP 334 x GC 330. 1981: a "
+        "tabela não é a final. 1990: o SAFSA com 15 jogos em 14, V 46 x D 47. 1988 fecha, mas traz um vice novo (espera o "
+        "Guilherme). O Straits Times no NewspaperSG resolveria; ele barra a leitura automática.",
         "2003: o Singapore Armed Forces x Tampines Rovers adiado (\"p-p\", 13/08) não tem placar na RSSSF (pela tabela, "
-        "1-3); 2005: o Home United 3-2 Balestier Khalsa (31/05) é 3-3 nas tabelas da RSSSF e da Wikipédia; o Straits "
-        "Times da época resolveria os dois.",
-        "Autores dos gols só de 2002 a 2009 (cheios em 2002 a 2005 e em 2008) e na final de 1996; sem cartões; os autores "
-        "de 2010 em diante estariam nos boletins do site da liga (spl.sg) ou no Soccerway/transfermarkt.",
-        "2011 com as datas do ogol (a RSSSF não tem os jogos), que às vezes grava o dia seguinte nos jogos da noite; o "
-        "transfermarkt (comum-asia/transfermarkt.py) daria as datas certas.",
-        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
-        "Lion City Sailors (Home United, Police FC) x Police SA (campeão de 1985); Tanjong Pagar United (Tiong Bahru "
-        "United) x Tiong Bahru CSC (campeão de 1983 e 1987); Balestier Khalsa (Balestier Central) x Balestier United "
-        "(1989-1995).",
+        "1-3). O transfermarkt só tem a 1ª rodada de 2003 e a Wikipédia não tem a matriz. O Straits Times de agosto a "
+        "outubro de 2003 (NewspaperSG, que barra a leitura automática) resolveria.",
+        "Faltam autores em: 2007 (271 de 619; o transfermarkt da saison 2006 não tem o 'Course of play'); 2013 e 2014 na "
+        "2ª fase (o transfermarkt só tem a fase regular); 1996 a 2001 (o transfermarkt não tem; a RSSSF só tem parte de "
+        "1999); 2003 e 2004, onde faltam 12 gols cada. Sem cartões: o transfermarkt só mostra os vermelhos. Os boletins "
+        "da spl.sg (Web Archive) dariam os cartões e o resto.",
     ],
     "idn-1": [
-        "Galatama: a RSSSF só tem a tabela final de 1982/83, 1984, 1985, 1986/87, 1987/88, 1988/89, 1990 e 1992/93; de "
-        "1980/82 tem só os 34 jogos do Cahaya Kita; de 1983/84, só os participantes dos grupos e o mata-mata. Resolveriam "
-        "os jornais da época (Pikiran Rakyat, Kompas) ou um anuário da PSSI.",
+        "Galatama: a RSSSF só tem a tabela final de 1982/83, 1984, 1985, 1986/87, 1987/88, 1988/89, 1990 e 1992/93. De "
+        "1980/82 tem só os 34 jogos do Cahaya Kita; de 1983/84, só os participantes dos grupos e o mata-mata. A Wikipédia "
+        "em indonésio só tem tabelas: as dos grupos de 1983/84 (da monografia de Erik Destiawan, 2010) não fecham no "
+        "Wilayah Barat e no Grupo A, e a monografia não tem resultados. Resolveriam os jornais da época (Pikiran Rakyat, "
+        "Kompas) ou um anuário da PSSI.",
         "Liga Indonesia: sem os jogos das primeiras fases de 1993/94, 1995/96, 1996/97 e 1997/98 (só as tabelas dos "
-        "grupos). Resolveriam a Wikipédia em indonésio ou o arquivo da PT Liga Indonesia.",
-        "ISL 2010/11 e 2011/12 sem as datas, e 2010/11 com 195 dos 210 jogos: a RSSSF só tem a tabela, o ogol não tem os "
-        "jogos e os que entraram vêm da matriz da Wikipédia. Resolveriam o transfermarkt ou o worldfootball.",
-        "1999/00: 10 clubes com 1 gol de diferença entre os jogos e a tabela da RSSSF (igual à da Wikipédia); os mandos "
-        "repetidos de 1990/92 e de 1994/95 e as datas duplicadas de 24/02/1991 e 29/11/1998 também precisam de uma "
-        "terceira fonte (imprensa da época).",
+        "grupos). A Wikipédia em indonésio (artigos Divisi Utama), o transfermarkt (saisons vazias) e o ogol não têm os "
+        "jogos; o site da PT Liga Indonesia no Internet Archive só tem de 2008 em diante. Resolveriam os jornais da época "
+        "(Kompas, Pikiran Rakyat) ou o arquivo da PT Liga Indonesia.",
+        "1999/00: 10 clubes com 1 gol de diferença entre os jogos e a tabela da RSSSF. A tabela é igual nas Wikipédias em "
+        "inglês e em indonésio, nenhuma das duas tem os jogos, e só a RSSSF tem a lista. Os mandos repetidos de 1990/92 e "
+        "de 1994/95 e as datas duplicadas de 24/02/1991 e 29/11/1998 também precisam de uma terceira fonte (imprensa da "
+        "época).",
     ],
     "cam-1": [
-        "1982 a 1999 e 2002 só com o campeão: nenhuma fonte acessível tem vice, tabela ou jogos (a RSSSF diz \"1966-82 not "
-        "known\" e só lista os campeões); resolveria o arquivo da federação (FFC) ou jornais cambojanos da época (Réalités "
-        "Cambodgiennes, Cambodge Soir).",
-        "2005 a 2008 com jogos e tabelas parciais (30, 22, 24 e 75 jogos; 2005 só o topo da tabela, 2006 só a tabela da "
-        "4ª rodada de 9, 2007 só jogos, saldo e pontos; 2008 com os gols de jogos sem placar faltando) e 2000 sem os "
-        "jogos da primeira fase; resolveriam os arquivos do Cambodge Soir, do Phnom Penh Post e do nationalradio.com "
-        "citados pela RSSSF.",
+        "1982 a 1999 e 2002 só com o campeão: nenhuma fonte acessível tem vice, tabela ou jogos. A RSSSF diz \"1966-82 not "
+        "known\" e só lista os campeões; as Wikipédias en e km e o globalsportsarchive (campeões só desde 2007) também não "
+        "ajudam (pesquisa de 26/12/2026). Resolveria o arquivo da federação (FFC) ou jornais cambojanos da época "
+        "(Réalités Cambodgiennes, Cambodge Soir).",
+        "2005 a 2008 com jogos e tabelas parciais (30, 22, 24 e 75 jogos): 2005 só com o topo da tabela; 2006 só com a "
+        "tabela da 4ª rodada de 9; 2007 só com jogos, saldo e pontos; 2008 sem os gols dos jogos sem placar. 2000 está "
+        "sem os jogos da primeira fase. Em 26/12/2026 não deram nada: as colunas do nationalradio.com no Web Archive (só "
+        "prosa), o globalsportsarchive (2006 a 2008 sem jogos) e o Soccerway (começa em 2010). Resolveriam os arquivos do "
+        "Cambodge Soir ou do Phnom Penh Post (o site bloqueia, 403).",
         "Mando não confiável em 2008 e 2009 (RSSSF) e em 2011 (ogol): o mesmo mandante nos dois turnos em 20, 33 e 20 "
-        "pares; em 2014 o ogol inverte o mando de 31 jogos (fica o da RSSSF); resolveria uma matriz de resultados "
-        "(Soccerway ou os boletins da FFC).",
-        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
-        "Kampong Cham (2019) x Kampong Cham Province (campeão de 1988); Chhlam Samuth x Wat Phnom (ex-Spark).",
+        "pares. O globalsportsarchive de 2009 copia a RSSSF; o Soccerway e o globalsportsarchive de 2011 dão o mesmo "
+        "mando do ogol (conferido em 26/12/2026, coleta/cam-1/conferir_sw_gsa.py). Em 2014 o ogol, o Soccerway e o "
+        "globalsportsarchive invertem o mando de 22 a 32 jogos; fica o da RSSSF, que só repete 1 par (eles repetem 7 a "
+        "9). Resolveriam os boletins da FFC ou uma matriz de resultados de fonte independente.",
+        "Identidade sem fonte depois das pesquisas de 24/12 e 26/12/2026 (onde se procurou está na docstring do "
+        "clubes_cam.py): Kampong Cham (2019) x Kampong Cham Province (campeão de 1988), juntos como \"a confirmar\".",
     ],
     "oma-1": [
-        "2025/26: só o ogol tem os jogos. Dois jogos foram corrigidos pelo Sportytrader e pelo Sportradar, e 5 mandos "
-        "foram virados por inferência, pela tabela da RSSSF. Uma fonte com o calendário completo (Sportradar statshub ou "
-        "o site da OFA) confirmaria esses jogos e o par Sohar x Sur, que tem o mesmo mando nos dois jogos.",
-        "2010/11: os jogos vêm só da matriz da Wikipédia, que não fecha a tabela da RSSSF em 3 clubes (Al-Oruba de Sur, "
-        "Ahli Sidab, Al-Tali'aa). Uma terceira fonte com os jogos (goalzz/soccerway arquivados) resolveria.",
-        "De 1998/99 a 2002/03 ficam 32 pares com o mesmo mando nos dois jogos (19 em 2002/03), e não há matriz nem ogol "
-        "nessas temporadas. 2001/02 tem só 58 dos 90 jogos e a tabela final só dos 3 primeiros. Faltaria uma fonte da "
-        "época (jornais omanenses, Times of Oman).",
+        "2025/26: as datas de 10 jogos divergem entre as fontes e ficam as do ogol. Rodada 3: o ogol dá 25 a 27/09/2025 e "
+        "o Sportradar também dá 25/09 para Al-Rustaq x Bahla; o transfermarkt dá 20 a 22/09. Al-Nasr x Ibri: 29/10 no "
+        "ogol, 07/11 no transfermarkt. Oman Club x Al-Shabab: 07/03 no ogol e no Soccerway, 06/03 no transfermarkt. Bahla "
+        "x Samail: 07/02 no ogol, 08/02 no Soccerway. Falta uma terceira fonte (site da OFA) para essas datas.",
+        "De 1998/99 a 2002/03 ficam 32 pares com o mesmo mando nos dois jogos (19 em 2002/03). Não há matriz nem ogol "
+        "nessas temporadas, e o Soccerway e o transfermarkt começam depois. 2001/02 tem só 58 dos 90 jogos, e a tabela "
+        "final só dos 3 primeiros. Faltaria uma fonte da época: jornais omanenses (Times of Oman, Oman Daily) ou o "
+        "arquivo do Kooora.",
         "As 15 temporadas sem página na RSSSF (1975/76 a 1982/83, 1984/85, 1986/87, 1988/89 a 1990/91, 1992/93 e 1993/94) "
-        "têm só o campeão. As tabelas de 1987/88, 1991/92, 1995/96 e 1997/98 não têm jogos, e a de 1997/98 tem erro na "
-        "linha do Al-Oruba. Faltaria o arquivo da Oman Football Association.",
-        "Falta a cidade do Al-Bashaer. (Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa confirmados em 24/12: jornal "
-        "Al-Jazirah de 2006, site da federação e Oman Daily; docstring do clubes_oma.py.)",
+        "têm só o campeão. As tabelas de 1987/88, 1991/92, 1995/96 e 1997/98 não têm jogos. A de 1997/98 tem erro na "
+        "linha do Al-Oruba (a Wikipédia en e a ar dão 9-6-1, que também não fecha). Faltaria o arquivo da Oman Football "
+        "Association.",
+        "Falta a cidade (a sede) do Al-Bashaer. Ele é a fusão de 2002 dos clubes de Adam e de Manah, e a região Ad "
+        "Dakhiliyah já está no pacote (Oman Daily). A assembleia aprovou desfazer a fusão em 21/11/2026: se ela sair, a "
+        "identidade dos clubes novos terá de ser vista. (Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa confirmados "
+        "em 24/12: jornal Al-Jazirah de 2006, site da federação e Oman Daily; docstring do clubes_oma.py.)",
     ],
     "kuw-1": [
         "Sem jogos (só a tabela final): 1961/62 a 1982/83, 1992/93, 1994/95 e 1997/98 e as primeiras fases de 1991/92, "
-        "1993/94, 1995/96 e 1996/97. A RSSSF e a Wikipédia não têm os jogos e o ogol só tem de 2004/05 em diante; "
-        "resolveria um arquivo de jornal kuwaitiano (Al-Qabas, Al-Anba, Al-Rai) ou o site da federação (KFA).",
-        "1995/96: da segunda fase a RSSSF só tem 12 dos 30 jogos (rodadas 7 a 10, sem data, com os autores abreviados); "
-        "1999/2000: a 14ª rodada do grupo do rebaixamento repete a 7ª; 2001/02: falta 1 gol do Al-Sahel nos jogos (a "
-        "tabela dá 15, os jogos 14). Uma terceira fonte com os jogos (goalzz.com, citada pela RSSSF, ou o arquivo da KFA) "
-        "resolveria.",
-        "Mandos repetidos sem segunda fonte (o par com os dois jogos com o mesmo mando na lista da RSSSF) em 1998/99, "
-        "1999/2000, 2000/01, 2018/19 e no grupo do rebaixamento de 2022/23; o ogol só cobre de 2004/05 em diante e, em "
-        "2018/19 e 2022/23, só parte da temporada.",
-        "Autores dos gols só de 1999/2000 a 2005/06 (quase nenhum em 2002/03); sem cartões. A RSSSF não tem os de outras "
-        "temporadas e o ogol não os mostra no calendário; as fichas de jogo do ogol (de 2004/05 em diante) ou o "
-        "kooora.com resolveriam.",
+        "1993/94, 1995/96 e 1996/97. A RSSSF e a Wikipédia (en e ar) não têm os jogos. O ogol e o Soccerway começam em "
+        "2004/05. Do goalzz e do kooora o Web Archive só guardou a tabela final desses anos. O transfermarkt não tem a "
+        "liga. Resolveria um arquivo de jornal kuwaitiano (Al-Qabas, Al-Anba, Al-Rai) ou o arquivo da federação (KFA).",
+        "1995/96: da segunda fase a RSSSF só tem 12 dos 30 jogos (rodadas 7 a 10, sem data, com os autores abreviados). "
+        "1999/2000: a 14ª rodada do grupo do rebaixamento repete a 7ª. 2001/02: falta 1 gol do Al-Sahel num dos dois "
+        "jogos com o Al-Qadsia (0-2 em 29/10 ou 4-0 em 19/12; a tabela do goalzz e do kooora confirma o gol que falta). "
+        "Do goalzz e do kooora o Web Archive só guardou a tabela final dessas temporadas, não o calendário. Resolveria o "
+        "arquivo da KFA ou um jornal kuwaitiano.",
+        "Mandos repetidos sem segunda fonte (o par com os dois jogos com o mesmo mando na lista da RSSSF) em 1998/99 (3 "
+        "pares), 1999/2000 (9 pares, 4 deles da rodada 14 repetida) e 2000/01 (2 pares). O ogol e o Soccerway só cobrem "
+        "de 2004/05 em diante, e o calendário do goalzz e do kooora desses anos não foi guardado no Web Archive.",
+        "Autores dos gols só de 1999/2000 a 2005/06 (2002/03 com 22 dos 156 gols, 18 deles do goalzz arquivado); sem "
+        "cartões. A RSSSF não tem os de outras temporadas, as fichas do ogol vêm sem os gols e o transfermarkt não tem a "
+        "liga. O calendário arquivado do kooora (data/cache/goalzz-kuw-1/k*_sch_*.html; leitor kooora.jogos) tem os "
+        "autores de 2006/07 (55 de 56 jogos completos), 2007/08 (72 de 72), 2008/09 (52 jogos, até 15/02/2009) e 2009/10 "
+        "(64 de 80, até 25/04/2010), e os cartões em 2009/10. Mas os nomes estão em árabe. Pelo id do jogador, só 40% a "
+        "60% ganham o nome latino do goalzz, e há id com nome diferente (8378: \"Fahad Al-hamad\" no goalzz, \"Fahad "
+        "Al-Fahad\" na RSSSF). A decidir com o Guilherme: aceitar nomes em árabe (nenhuma liga tem hoje) ou esperar uma "
+        "fonte em letras latinas.",
     ],
     "bhr-1": [
-        "2011/12: faltam 4 dos 90 jogos (Al-Hidd x Manama Club, Al-Hidd x Al-Ahli, Al-Hala x Al-Ahli, Al-Hala x East "
-        "Riffa), porque a RSSSF só tem a tabela e a matriz da Wikipédia tem um placar que não fecha; o kooora ou o goalzz "
-        "da época resolveriam.",
-        "2000/01 só tem o 1º turno (66 de 132 jogos) e 1994/95 só 6 resultados; 1983/84, 1984/85, 1988/89, 1995/96, "
-        "1997/98 e 2010/11 não têm jogos; os arquivos do jornal Al-Ayam/Akhbar Al-Khaleej ou o kooora poderiam completar.",
+        "2000/01 só tem o 1º turno (66 de 132 jogos) e 1994/95 só 6 resultados; 1983/84, 1984/85, 1988/89, 1995/96 e "
+        "1997/98 não têm jogos; o Soccerway começa em 2002 e o goalzz/kooora antigo não está no Web Archive; os arquivos "
+        "do jornal Al-Ayam/Akhbar Al-Khaleej poderiam completar.",
         "Sem cidade conhecida: Al-Nasr (Bahrein), campeão de 1958/59, e Al-Khaleej (Bahrein), de 1988/89; o kooora ou a "
-        "lista de clubes do Ministério da Juventude e Esportes do Bahrein dariam a cidade.",
+        "lista de clubes do Ministério da Juventude e Esportes do Bahrein dariam a cidade (a busca na Wikipédia ar e na "
+        "web de 26/12/2026 não achou).",
         "Pontos sem explicação na RSSSF: Qalali com +1 na 1ª fase de 1999/00 e Al-Muharraq com +4 em 2007/08 (a Wikipédia "
-        "copia com '?'); a imprensa da época explicaria.",
-        "Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "
-        "Al-Nasr (Bahrein); Al-Khaleej (Bahrein).",
+        "copia com '?'; o Soccerway de 2007/08 não tem a tabela na página); a imprensa da época explicaria.",
+        "Identidade sem fonte depois da pesquisa de 24/12 e 26/12/2026 (onde se procurou está na docstring do "
+        "clubes_bhr.py): Al-Nasr (Bahrein); Al-Khaleej (Bahrein).",
     ],
     "tkm-1": [
         "Faltam jogos em 1995, 2000 e 2001 (só há a tabela final), em 1996 (4 de 127), 1997/98 (80, sem a tabela final), "
-        "1998/99 (52 de 144) e em 2002, 2004, 2006 e 2008 (143/144, 121/180, 80/112, 85/110). O ogol não tem jogos antes "
-        "de 2012; resolveriam as fontes russas (footballfacts.ru, KLISF, ru.wikipedia, 'Чемпионат Туркменистана по "
-        "футболу') ou a imprensa turcomena da época.",
+        "1998/99 (52 de 144) e em 2002, 2004, 2006 e 2008 (143/144, 121/180, 80/112, 85/110). Procurados em 26/12/2026, "
+        "sem achar os jogos: ogol (nada antes de 2012), Wikipédia ru (só tabelas; os confrontos de 1997/98 e 1998/99 são "
+        "cópia da RSSSF), KLISF (fora do ar), footballfacts (sem a liga), transfermarkt (sem a liga) e Soccerway (só "
+        "desde 2010). Resolveria a imprensa turcomena da época.",
         "1992: a tabela de confrontos dá 3 gols a menos ao Nebitçi do que a tabela final (três casas com 1 gol a menos, "
-        "sem saber quais); 2003: um dos três Asudalyk x Şagadam com o Asudalyk em casa deve ter o mando trocado. "
-        "Resolveria um jornal da época ou o KLISF.",
-        "Sem cartões em nenhuma temporada e sem autores de 2008 a 2024 (a RSSSF não os dá; o ogol só tem os placares). As "
-        "fichas de jogo do ogol ou do site da federação resolveriam.",
-        "1997/98: a tabela final de 28 rodadas não existe (RSSSF: 'Final table unavailable'; a da Wikipédia não fecha); "
-        "ficou a de 20 rodadas.",
+        "sem saber quais). A tabela da Wikipédia ru (93-12) é a soma dos confrontos, sem fonte, e não decide. 2003: um "
+        "dos três Asudalyk x Şagadam com o Asudalyk em casa deve ter o mando trocado. Resolveria um jornal da época ou o "
+        "KLISF (fora do ar em 26/12/2026).",
+        "Sem cartões em nenhuma temporada e sem autores de 2008 a 2024. A RSSSF não os dá. As fichas do ogol vêm sem "
+        "autores e sem cartões (amostra de 18 fichas, de 2012 a 2024, em 26/12/2026). O transfermarkt não tem a liga. O "
+        "Soccerway só dá o placar. Resolveria o site da federação ou a imprensa turcomena, jogo a jogo.",
+        "1997/98: a tabela final de 28 rodadas existe no Sport-Express de 20/08/1998 (data/cache/se-tkm-1/) e fecha com "
+        "uma correção (Şagadam 1-2-25). Ela dá o Dagdan em 2º e o Nisa em 3º. Espera a decisão do Guilherme: trocar a "
+        "tabela de 20 rodadas da RSSSF por esta muda o vice.",
     ],
     "hkg-1": [
         "Os jogos de 1908/09 a 1994/95 não existem nas fontes acessíveis. Só há as tabelas, o campeão e os jogos de "
