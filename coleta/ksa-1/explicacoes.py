@@ -100,6 +100,25 @@ for _fim, _fase, _m, _v, _d in ((1993, "Semifinal", "Al-Ittihad", "Al-Hilal", "1
     DATA_RSSSF[(_fim, _fase, _m, _v)] = {
         "data": _d, "motivo": f"a página sau{str(_fim)[2:]} não dá a data; a Wikipédia en ({_fim - 1}–{str(_fim)[2:]} Saudi "
                               f"Premier League) dá {_d[8:]}/{_d[5:7]}/{_fim}"}
+# RC5-331 (revisão de 26/12/2026): nos 4 jogos abaixo a Wikipédia ar dá outro dia, e nenhuma das duas cita fonte. 3ª fonte
+# procurada: o kooora (cópia do Internet Archive em data/coleta/ksa-1/kooora/; só a final de cada ano) dá 23/07/1993 (sexta),
+# como a ar, e 20/04/1994 (quarta) para a final de 1993/94, que não bate com nenhuma das duas; o Goal Arabia ("قصة 4
+# مباريات نهائية للدوري السعودي بين الهلال والشباب") dá a final de 1992/93 na quarta 28/07/1993, como a en. Sem dia que
+# duas fontes independentes confirmem sozinhas, fica a data da en, com as outras na nota (a ordem dos jogos e os ids não mudam).
+_KOOORA_93 = "web.archive.org/web/20160304111622/http://www.kooora.com/?c=5416&stage=4"
+_KOOORA_94 = "web.archive.org/web/20170509003209/http://www.kooora.com/?c=5415"
+for _chave, _nota in (
+        ((1993, "Final", "Al-Shabab", "Al-Hilal"),
+         f"; o Goal Arabia também dá 28/07/1993 (quarta); a Wikipédia ar (الدوري السعودي الممتاز 1992–93) e o kooora "
+         f"({_KOOORA_93}) dão 23/07/1993 (sexta); nenhuma cita fonte para o dia (RC5-331)"),
+        ((1994, "Semifinal", "Al-Hilal", "Al-Nassr"),
+         "; a Wikipédia ar (الدوري السعودي الممتاز 1993–94) dá 22/04/1994; nenhuma das duas cita fonte para o dia (RC5-331)"),
+        ((1994, "Semifinal", "Al-Riyadh", "Al-Shabab"),
+         "; a Wikipédia ar (الدوري السعودي الممتاز 1993–94) dá 23/04/1994; nenhuma das duas cita fonte para o dia (RC5-331)"),
+        ((1994, "Final", "Al-Nassr", "Al-Riyadh"),
+         f"; a Wikipédia ar (الدوري السعودي الممتاز 1993–94) dá 30/04/1994 e o kooora ({_KOOORA_94}), 20/04/1994; "
+         f"nenhuma cita fonte para o dia (RC5-331)")):
+    DATA_RSSSF[_chave]["motivo"] += _nota
 # 2001/02: a página sau02 põe os dois jogos do Al-Nassr em 10/04/2002 (KSA1-005); a Wikipédia en (2001–02 Saudi Premier
 # League, "Championship playoff") dá cada um noutro dia, com o mesmo placar e o mesmo mando
 DATA_RSSSF[(2002, "Primeira fase", "Al-Nassr", "Al-Ahli de Jeddah")] = {

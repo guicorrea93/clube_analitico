@@ -2699,7 +2699,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0037,Al-Hilal,Hussain Al-Ali,67,,normal,RSSSF
 2003-0037,Al-Ettifaq,Ali Al-Matrood,55,,normal,RSSSF
 2003-0038,Al-Shabab,Naji Majrashi,81,,normal,RSSSF
-2003-0038,Al-Shabab,Abdulaziz Al-Saaran,90,,normal,RSSSF
+2003-0038,Al-Shabab,Abdulaziz Al-Sa'aran,90,,normal,RSSSF
 2003-0038,Al-Nassr,Saleh Al-Dawood,31,,normal,RSSSF
 2003-0038,Al-Nassr,Julio César Baldivieso,45,,normal,RSSSF
 2003-0039,Al-Qadsiah de Khobar,Edilton Pereira,2,,normal,RSSSF
@@ -2710,7 +2710,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0040,Al-Ahli de Jeddah,Walid Al-Jizani,45,,normal,RSSSF
 2003-0040,Al-Ahli de Jeddah,Mohamed Barakat,65,,normal,RSSSF
 2003-0040,Al-Najma de Unaizah,Isaac Kowaki,78,,penalti,RSSSF
-2003-0041,Al-Shoulla,Nawaf Al-Daajani,61,,normal,RSSSF
+2003-0041,Al-Shoulla,Nawaf Al-Da'ajani,61,,normal,RSSSF
 2003-0041,Al-Hilal,Khaled Aziz,6,,normal,RSSSF
 2003-0041,Al-Hilal,Khaled Aziz,43,,normal,RSSSF
 2003-0041,Al-Hilal,Anderson De Paulo Sabinho,41,,normal,RSSSF
@@ -2826,7 +2826,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0075,Al-Nassr,Carlos Tenorio,85,,normal,RSSSF
 2003-0075,Al-Nassr,Naser Al-Helwi,70,,normal,RSSSF
 2003-0077,Al-Raed,Ahmed Ghanem,8,,normal,RSSSF
-2003-0077,Al-Raed,Modi NGay,72,,normal,RSSSF
+2003-0077,Al-Raed,Modi N'Gay,72,,normal,RSSSF
 2003-0077,Al-Raed,Khaled Al-Enazi,90,,normal,RSSSF
 2003-0078,Al-Nassr,Abdulaziz Al-Janoubi,21,,normal,RSSSF
 2003-0078,Al-Nassr,Carlos Tenorio,35,,normal,RSSSF
@@ -2841,7 +2841,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0081,Al-Ahli de Jeddah,Abdullah Al-Waked,39,,normal,RSSSF
 2003-0081,Al-Ahli de Jeddah,Ali Al-Abedli,88,,normal,RSSSF
 2003-0082,Al-Ahli de Jeddah,Talal Al-Meshal,79,,normal,RSSSF
-2003-0083,Al-Qadsiah de Khobar,Saeed Al-Wadaani,12,,normal,RSSSF
+2003-0083,Al-Qadsiah de Khobar,Saeed Al-Wada'ani,12,,normal,RSSSF
 2003-0083,Al-Ittihad,Kleberson,44,,normal,RSSSF
 2003-0083,Al-Ittihad,Mohamed Noor,45,,normal,RSSSF
 2003-0083,Al-Ittihad,Mohamed Noor,46,,normal,RSSSF
@@ -2861,7 +2861,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0088,Al-Shoulla,Sultan Al-Jalwi,23,,normal,RSSSF
 2003-0088,Al-Shoulla,Claudio Núñez,49,,normal,RSSSF
 2003-0088,Al-Raed,Mohammed Al-Sallal,39,,normal,RSSSF
-2003-0088,Al-Raed,Modi NGay,72,,normal,RSSSF
+2003-0088,Al-Raed,Modi N'Gay,72,,normal,RSSSF
 2003-0089,Al-Nassr,Carlos Tenorio,66,,normal,RSSSF
 2003-0090,Al-Qadsiah de Khobar,Marcos Sabinho,7,,normal,RSSSF
 2003-0090,Al-Qadsiah de Khobar,Marcos Sabinho,39,,normal,RSSSF
@@ -3173,7 +3173,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0090,Al-Shoulla,Sultan Al-Nafisa,79,,normal,RSSSF
 2004-0091,Al-Khaleej de Saihat,Hussein Turki,65,,normal,RSSSF
 2004-0091,Al-Khaleej de Saihat,Carlos Jackson,70,,normal,RSSSF
-2004-0091,Al-Nassr,Nashaat Akram,61,,normal,RSSSF
+2004-0091,Al-Nassr,Nasha'at Akram,61,,normal,RSSSF
 2004-0091,Al-Nassr,Bandar Tamim,80,,normal,RSSSF
 2004-0091,Al-Nassr,Bandar Tamim,84,,normal,RSSSF
 2004-0092,Al-Shabab,Landomar,35,,normal,RSSSF
@@ -3257,8 +3257,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0134,Al-Shabab,Richard Minga,84,,normal,RSSSF
 2004-0134,Al-Ahli de Jeddah,Carlos Ruggiero,26,,normal,RSSSF
 2004-0135,Al-Shabab,Manja,81,,normal,RSSSF
-2005-0001,Al-Ansar de Medina,Diaa Haroun,40,,normal,RSSSF
-2005-0001,Al-Ansar de Medina,Diaa Haroun,83,,normal,RSSSF
+2005-0001,Al-Ansar de Medina,Dia'a Haroun,40,,normal,RSSSF
+2005-0001,Al-Ansar de Medina,Dia'a Haroun,83,,normal,RSSSF
 2005-0001,Al-Ansar de Medina,Silvio Costa,48,,normal,RSSSF
 2005-0001,Al-Shabab,Hassan Maaz Falatah,1,,normal,RSSSF
 2005-0001,Al-Shabab,Mansour Al-Dossari,23,,normal,RSSSF
@@ -3485,7 +3485,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0081,Al-Shabab,Godwin Attram,50,,normal,RSSSF
 2005-0081,Al-Shabab,Godwin Attram,66,,normal,RSSSF
 2005-0081,Al-Riyadh,Faysal Abdulaziz,22,,normal,RSSSF
-2005-0082,Al-Wehda de Meca,Alaa Al-Kawkabi,1,,normal,RSSSF
+2005-0082,Al-Wehda de Meca,Ala'a Al-Kawkabi,1,,normal,RSSSF
 2005-0082,Al-Ansar de Medina,Silvio Costa,38,,penalti,RSSSF
 2005-0083,Al-Tai,Hassan Sebiyani,56,,normal,RSSSF
 2005-0084,Al-Hilal,Mohamed Al-Shalhoub,14,,normal,RSSSF
@@ -3499,7 +3499,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0085,Al-Ittihad,Marzouq Al-Otaybi,64,,normal,RSSSF
 2005-0086,Al-Riyadh,Imad Ali Al-Housni,30,,normal,RSSSF
 2005-0086,Al-Wehda de Meca,Patrick Abonga,5,,normal,RSSSF
-2005-0086,Al-Wehda de Meca,Alaa Al-Kowaykabi,56,,normal,RSSSF
+2005-0086,Al-Wehda de Meca,Ala'a Al-Kowaykabi,56,,normal,RSSSF
 2005-0087,Al-Shabab,Richard Minga,9,,normal,RSSSF
 2005-0087,Al-Shabab,Naji Majrashi,90,,normal,RSSSF
 2005-0088,Al-Nassr,Saad Al-Harithi,36,,normal,RSSSF
@@ -3518,7 +3518,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0090,Al-Ettifaq,Abdulrahman Al-Qahtani,58,,normal,RSSSF
 2005-0090,Al-Ettifaq,Yusri Al-Basha,74,,normal,RSSSF
 2005-0091,Al-Qadsiah de Khobar,Yasser al-Qahtani,18,,normal,RSSSF
-2005-0091,Al-Qadsiah de Khobar,Jose Augusto Kleber,66,,normal,RSSSF
+2005-0091,Al-Qadsiah de Khobar,"Jose Augusto ""Kleber""",66,,normal,RSSSF
 2005-0091,Ohod,Khaled Al-Alyani,72,,normal,RSSSF
 2005-0095,Al-Ittihad,Sergio Herrera,9,,normal,RSSSF
 2005-0095,Al-Ittihad,Ricardo Sergio,46,,normal,RSSSF
@@ -3528,7 +3528,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0102,Al-Qadsiah de Khobar,Saleh Al-Sarhani,19,,normal,RSSSF
 2005-0102,Al-Qadsiah de Khobar,Mustapha Allawi,84,,penalti,RSSSF
 2005-0102,Al-Qadsiah de Khobar,Mustapha Allawi,90,,penalti,RSSSF
-2005-0102,Al-Ittihad,Saeed Al-Wadaani,26,,normal,RSSSF
+2005-0102,Al-Ittihad,Saeed Al-Wada'ani,26,,normal,RSSSF
 2005-0102,Al-Ittihad,Ricardo Sergio,76,,normal,RSSSF
 2005-0103,Al-Riyadh,Imad Ali Al-Housni,5,,normal,RSSSF
 2005-0103,Al-Ittihad,Ricardo Sergio,27,,normal,RSSSF
@@ -3537,7 +3537,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0103,Al-Ittihad,Sergio Herrera,52,,normal,RSSSF
 2005-0104,Al-Qadsiah de Khobar,Abdou Hekmi,57,,normal,RSSSF
 2005-0104,Al-Ettifaq,Abdulrahman Al-Qahtani,58,,normal,RSSSF
-2005-0105,Al-Hilal,Marcelo Tavarez Camacho,67,,normal,RSSSF
+2005-0105,Al-Hilal,"Marcelo Tavarez ""Camacho""",67,,normal,RSSSF
 2005-0105,Al-Wehda de Meca,Suleyman Amido,81,,normal,RSSSF
 2005-0106,Al-Tai,Fahad Al-Otaybi,77,,normal,RSSSF
 2005-0106,Al-Ahli de Jeddah,Jose Roggeiro Parreira,63,,normal,RSSSF
@@ -3556,7 +3556,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0110,Al-Ittihad,Khaled Al-Shamrani,40,,normal,RSSSF
 2005-0110,Al-Wehda de Meca,Mulai Kazade,50,,normal,RSSSF
 2005-0110,Al-Wehda de Meca,Mulai Kazade,90,,normal,RSSSF
-2005-0110,Al-Wehda de Meca,Alaa Al-Kowaykabi,90,,normal,RSSSF
+2005-0110,Al-Wehda de Meca,Ala'a Al-Kowaykabi,90,,normal,RSSSF
 2005-0111,Al-Nassr,Saad Al-Harithi,18,,normal,RSSSF
 2005-0111,Al-Hilal,Paulo Da Silva,11,,normal,RSSSF
 2005-0112,Ohod,Ayman Al-Sayyed,39,,normal,RSSSF
@@ -3567,13 +3567,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0113,Al-Ansar de Medina,Youssouf Al-Harbi,56,,normal,RSSSF
 2005-0113,Al-Ansar de Medina,Silvio Costa,65,,normal,RSSSF
 2005-0113,Al-Tai,Hamad Ji,2,,normal,RSSSF
-2005-0113,Al-Tai,Modi NGay,76,,normal,RSSSF
+2005-0113,Al-Tai,Modi N'Gay,76,,normal,RSSSF
 2005-0114,Al-Ahli de Jeddah,Jose Roggeiro Parreira,71,,normal,RSSSF
 2005-0114,Al-Ahli de Jeddah,Lucio Flavio Dos Santos,85,,normal,RSSSF
-2005-0115,Al-Wehda de Meca,Alaa Al-Kowaykabi,60,,normal,RSSSF
-2005-0115,Al-Wehda de Meca,Alaa Al-Kowaykabi,65,,normal,RSSSF
-2005-0115,Al-Wehda de Meca,Alaa Al-Kowaykabi,70,,normal,RSSSF
-2005-0115,Al-Wehda de Meca,Alaa Al-Kowaykabi,80,,normal,RSSSF
+2005-0115,Al-Wehda de Meca,Ala'a Al-Kowaykabi,60,,normal,RSSSF
+2005-0115,Al-Wehda de Meca,Ala'a Al-Kowaykabi,65,,normal,RSSSF
+2005-0115,Al-Wehda de Meca,Ala'a Al-Kowaykabi,70,,normal,RSSSF
+2005-0115,Al-Wehda de Meca,Ala'a Al-Kowaykabi,80,,normal,RSSSF
 2005-0115,Al-Wehda de Meca,Kamel Falatah,71,,normal,RSSSF
 2005-0116,Al-Riyadh,Imad Ali Al-Housni,38,,normal,RSSSF
 2005-0116,Al-Riyadh,Khalifa Ayel,71,,normal,RSSSF
@@ -3688,7 +3688,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0018,Al-Ahli de Jeddah,Jose Roggeiro Parreira,43,,normal,RSSSF
 2006-0018,Al-Shabab,Hussein Maaz,70,,normal,RSSSF
 2006-0018,Al-Shabab,George Preciado,90,,normal,RSSSF
-2006-0019,Al-Hilal,Marcelo Tavarez Camacho,3,,normal,RSSSF
+2006-0019,Al-Hilal,"Marcelo Tavarez ""Camacho""",3,,normal,RSSSF
 2006-0019,Al-Hilal,Yasser Al-Qahtani,26,,penalti,RSSSF
 2006-0020,Al-Qadsiah de Khobar,Mohamed Qassas,38,,normal,RSSSF
 2006-0020,Al-Qadsiah de Khobar,Mohamed Qassas,71,,normal,RSSSF
@@ -3721,7 +3721,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0032,Al-Hazem,Ali Al-Matroud,88,,normal,RSSSF
 2006-0033,Al-Wehda de Meca,Alaa Al-Kowaykabi,13,,normal,RSSSF
 2006-0033,Al-Hilal,Gilson Santos Da Silva,34,,normal,RSSSF
-2006-0033,Al-Hilal,Marcelo Tavarez Camacho,71,,normal,RSSSF
+2006-0033,Al-Hilal,"Marcelo Tavarez ""Camacho""",71,,normal,RSSSF
 2006-0034,Al-Ansar de Medina,Silvio Costa,19,,normal,RSSSF
 2006-0034,Al-Ansar de Medina,Silvio Costa,70,,normal,RSSSF
 2006-0034,Al-Ansar de Medina,Flavio Mandigo,61,,normal,RSSSF
@@ -3737,8 +3737,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0036,Al-Ettifaq,Majed Abdulwahed,90,,normal,RSSSF
 2006-0036,Abha,Merjeh Al-Yami,62,,normal,RSSSF
 2006-0036,Abha,Alex,77,,penalti,RSSSF
-2006-0038,Al-Hilal,Marcelo Tavarez Camacho,19,,normal,RSSSF
-2006-0038,Al-Hilal,Marcelo Tavarez Camacho,89,,normal,RSSSF
+2006-0038,Al-Hilal,"Marcelo Tavarez ""Camacho""",19,,normal,RSSSF
+2006-0038,Al-Hilal,"Marcelo Tavarez ""Camacho""",89,,normal,RSSSF
 2006-0038,Al-Hilal,Yasser Al-Qahtani,46,,normal,RSSSF
 2006-0038,Al-Hilal,Yasser Al-Qahtani,57,,normal,RSSSF
 2006-0038,Al-Ahli de Jeddah,Abdulhaqq Al-Arrif,79,,penalti,RSSSF
@@ -3800,10 +3800,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0060,Al-Hilal,Gilson Santos Da Silva,58,,normal,RSSSF
 2006-0060,Al-Hilal,Mohamed Al-Shalhoub,7,,normal,RSSSF
 2006-0060,Al-Hilal,Yasser Al-Qahtani,57,,normal,RSSSF
-2006-0060,Al-Hilal,Marcelo Tavarez Camacho,89,,normal,RSSSF
+2006-0060,Al-Hilal,"Marcelo Tavarez ""Camacho""",89,,normal,RSSSF
 2006-0062,Al-Wehda de Meca,Nasser Al-Shamrani,71,,normal,RSSSF
 2006-0063,Al-Hilal,Ahmed Khalil,19,,normal,RSSSF
-2006-0063,Al-Hilal,Marcelo Tavarez Camacho,26,,normal,RSSSF
+2006-0063,Al-Hilal,"Marcelo Tavarez ""Camacho""",26,,normal,RSSSF
 2006-0063,Al-Hazem,Mesfer Al-Bishi,53,,normal,RSSSF
 2006-0063,Al-Hazem,Salaheddine Aqqal,70,,normal,RSSSF
 2006-0064,Al-Shabab,Hussein Maaz,43,,normal,RSSSF
@@ -3822,7 +3822,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0069,Al-Ahli de Jeddah,Malek Maaz,57,,normal,RSSSF
 2006-0069,Al-Ahli de Jeddah,Moatazz Moussa,86,,normal,RSSSF
 2006-0070,Al-Hilal,Omar Al-Ghamdi,9,,normal,RSSSF
-2006-0070,Al-Hilal,Marcelo Tavarez Camacho,76,,normal,RSSSF
+2006-0070,Al-Hilal,"Marcelo Tavarez ""Camacho""",76,,normal,RSSSF
 2006-0070,Al-Hilal,Abdullah Al-Jamman,90,,penalti,RSSSF
 2006-0070,Al-Ansar de Medina,Hani Al-Ahmadi,8,,normal,RSSSF
 2006-0071,Al-Ittihad,Mohamed Noor,49,,normal,RSSSF
@@ -3912,8 +3912,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0101,Al-Ahli de Jeddah,Dejan Popovich,54,,normal,RSSSF
 2006-0101,Al-Ahli de Jeddah,Malek Maaz,76,,normal,RSSSF
 2006-0101,Al-Hilal,Mohamed Al-Anbar,28,,normal,RSSSF
-2006-0101,Al-Hilal,Marcelo Tavarez Camacho,31,,normal,RSSSF
-2006-0101,Al-Hilal,Marcelo Tavarez Camacho,45,,normal,RSSSF
+2006-0101,Al-Hilal,"Marcelo Tavarez ""Camacho""",31,,normal,RSSSF
+2006-0101,Al-Hilal,"Marcelo Tavarez ""Camacho""",45,,normal,RSSSF
 2006-0102,Al-Hazem,Mesfer Al-Bishi,36,,normal,RSSSF
 2006-0102,Al-Hazem,Salaheddine Aqqal,71,,normal,RSSSF
 2006-0103,Al-Shabab,Nasser Al-Shamrani,25,,normal,RSSSF
