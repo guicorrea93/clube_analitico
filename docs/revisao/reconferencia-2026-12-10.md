@@ -451,3 +451,21 @@ Europa 48, CONCACAF 29, Oceania 10.
 `achados.csv` em 26/12: 3155 achados, 745 abertos (77 altos, 296 médios, 372 baixos), 1939 corrigidos, 471 `nao-e-erro`.
 Abertos por dono: América do Sul 270, Brasil 173, Europa 140, banco e painel 112, África 19,
 Ásia 16, Oceania 9, CONCACAF 6.
+
+## 21. Brasil e Oceania: reconferências de 26/12/2026
+
+- **Brasil (BR6 a BR10):** os 173 abertos contra o pacote de dfd9b513, com regressão contra cbd8bd23: 49 corrigidos,
+  121 abertos, 3 `nao-e-erro`. Os 17 altos estão corrigidos; os 7 vices mudados pela coleta estão certos (D-248). Alto
+  novo: RC5-269 (bra-sc-1 1931, vice Atlético no lugar do Caxias-SC). Decisões não aplicadas: D-177, D-183 a D-187,
+  D-190, D-192, D-194 (D-179, D-188 e D-189 em parte). Regressões de datas, jogos sumidos (PA 2012, PE 2000), punições
+  (a nota "punição de pontos (Wikipédia)" em todos) e artilheiros do DF 1971-75: RC5-241 a 244 e RC5-254 a 297.
+  Liberados: recarga de RJ, MG, RS, PR, BA, PE, CE, GO, AL, MT, AM, Série D, Copa, A2 e subida de PI, AC e TO (pelo
+  dfd9b513). Esperam: SP, PA, SC, Série C, ES, AP, DF, MS, RR, RO, RN, PB, MA e SE. O af0111b3c (26/12) chegou depois.
+- **Oceania (OC9):** ajustes de fonte de 6f89ec13 (autores da FTF no Taiti, artilheiros da nzl-1): nenhum campeão, vice
+  ou jogo mudado; novos RC5-245 a 253 (3 médios); recarga de tah-1, tah-2, tah-copa e nzl-1 liberada.
+- **Decisão:** D-248 (26/12, confirmada pelo Guilherme).
+- Recados: três seções de 26/12 (2) em `recado-rc6-2026-12-15.md`. Roteiro: `revisao/RC6/brutos/brief-br-reconf-26-12.md`.
+
+`achados.csv` em 26/12 (2): 3212 achados, 750 abertos (61 altos, 299 médios, 390 baixos), 1988 corrigidos, 474
+`nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 112, África 19, Oceania 18,
+Ásia 16, CONCACAF 6.

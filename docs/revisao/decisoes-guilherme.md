@@ -180,6 +180,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-229 (nzl-copa, dada à coleta em 25/12):** NZLC-016 fica "wo" (vencedor sem placar oficial).
 - **D-230 a D-247 (Europa lote 1 e regras comuns, respondidas em 26/12):** recomendação em todas (D-230: refundação = outro clube
   na Europa; D-245: o dia do ogol/Soccerway dentro do intervalo fica, com nota; D-246: dia com "?" fica, com nota; D-247: D-02 por pontos por jogo).
+- **D-248 (Brasil, 26/12):** os 7 vices mudados pela coleta (SE 1982, CE 1992, PR 1980, MA 1980, MA 1927, MA 1928, RN 2002) confirmados.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3920,6 +3921,24 @@ recomendação.**
 - **Opções:** A) entre os que pararam na mesma fase, pontos por jogo (depois saldo e gols pró por jogo); B) pontos crus, como está; C) a posição dentro do grupo primeiro (todos os 2ºs, depois os 3ºs...), depois pontos por jogo.
 - **Recomendação:** A. É a regra mais simples que trata os grupos de tamanhos diferentes com justiça; onde a federação publica uma ordem, a tabela publicada vale (D-74).
 - **Ids:** RC5-240 (AF8-N06).
+
+## Decisões novas (26/12/2026, Brasil: vices mudados pela coleta)
+
+A coleta Brasil (b1516f86, dfd9b513) pediu ao Guilherme para confirmar os vices que mudou pelas regras já decididas. A revisão
+(BR6, BR9) conferiu cada um na fonte. **Respondida em 26/12: confirmados.**
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-248 | estaduais (SE, CE, PR, MA, RN) | Os 7 vices mudados: SE 1982, CE 1992 e PR 1980 sem vice (título dividido, D-07); MA 1980 Maranhão; MA 1927 Sampaio Corrêa; MA 1928 Luso Brasileiro; RN 2002 Coríntians | confirmados (**respondida 26/12**) |
+
+#### D-248 (Brasil) Vices mudados pela coleta Brasil em 25/12
+- **SE 1982:** título dividido, sem vice (D-07; RC5-005/006, BRSE1-003); o FN e o campeoesdofutebol não dão vice.
+- **CE 1992:** sem vice; a página: "Em março de 1993, a FCF resolveu proclamar os 4 clubes campeões"; o Guarani de Juazeiro é o 5º.
+- **PR 1980:** sem vice; a página: "Ato Presidencial declarando os dois clubes campeões... Campeões: Cascavel e Colorado".
+- **MA 1980:** Maranhão (BRMA1-001): FINAL STAGE e Final standings da página, FN, campeoesdofutebol e Bola.
+- **MA 1927 Sampaio Corrêa e 1928 Luso Brasileiro** (BRMA1-007): as linhas "(AMEA)" do resumo do FN, com a Wikipédia, dão as duas fontes.
+- **RN 2002:** Coríntians (BRRN1-001): a página traz a final Coríntians x América.
+- **Fora desta decisão:** o vice de SC 1931 mudado na parte 7 (b1516f86) está ERRADO (RC5-269): a página diz que o Atlético foi suspenso e o 2º lugar ficou com o Caxias.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

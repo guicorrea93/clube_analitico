@@ -1,0 +1,39 @@
+bra-ms-1 1995 Segunda fase {'Grupo A': 6, 'Grupo B': 4} 
+   pacote: [('Pontaporanense', '31/22'), ('Taveirópolis', '29/22'), ('Marítimos', '26/22'), ('Ubiratan', '9/10'), ('Paranaibense', '7/8'), ('Comercial-MS', '8/8'), ('Operário de Dourados', '7/10')] 
+   ppj:    ['Pontaporanense', 'Taveirópolis', 'Marítimos', 'Comercial-MS', 'Ubiratan', 'Paranaibense', 'Operário de Dourados']
+bra-ms-1 1998 Primeira fase {'Grupo A': 6, 'Grupo B': 5, 'Grupo C': 7, 'Grupo D': 3} 
+   pacote: [('Rio Pardo-MS', '15/10'), ('SE Nova Andradina', '15/12'), ('Comercial (Jardim)', '8/8'), ('Costa Rica 1998', '7/8'), ('Maracaju', '7/12'), ('ARBA', '5/12'), ('Pantanal', '5/8'), ('Moreninhas', '0/10')] 
+   ppj:    ['Rio Pardo-MS', 'SE Nova Andradina', 'Comercial (Jardim)', 'Costa Rica 1998', 'Pantanal', 'Maracaju', 'ARBA', 'Moreninhas']
+bra-ms-1 1998 Segunda fase {'Grupo A': 5, 'Grupo B': 4, 'Grupo C': 4} 
+   pacote: [('Botafogo (Aquidauana)', '27/16'), ('União-MS', '27/16'), ('Ponta Porã', '24/20'), ('Marítimos', '17/16'), ('Independente (Sidrolândia)', '22/15'), ('Taveirópolis', '19/15'), ('Corumbaense', '13/14')] 
+   ppj:    ['Botafogo (Aquidauana)', 'União-MS', 'Independente (Sidrolândia)', 'Taveirópolis', 'Ponta Porã', 'Marítimos', 'Corumbaense']
+bra-ms-1 2000 Fase classificatória {'Grupo A': 5, 'Grupo B': 6, 'Grupo C': 6} 
+   pacote: [('CENE', '12/10'), ('Taveirópolis', '11/8'), ('Mundo Novo EC', '10/9'), ('Operário-MS', '9/8'), ('Pantanal', '9/10'), ('Riachuelo (Corumbá)', '7/9'), ('Maracaju', '6/10'), ('União-MS', '5/8'), ('SE Nova Andradina', '4/9')] 
+   ppj:    ['Taveirópolis', 'CENE', 'Operário-MS', 'Mundo Novo EC', 'Pantanal', 'Riachuelo (Corumbá)', 'União-MS', 'Maracaju', 'SE Nova Andradina']
+bra-ms-1 2001 Fase classificatória {'Grupo A': 5, 'Grupo B': 6, 'Grupo C': 5} 
+   pacote: [('Mundo Novo EC', '12/10'), ('Pantanal', '10/8'), ('Maracaju', '10/10'), ('Riachuelo (Corumbá)', '9/8'), ('Misto', '8/8'), ('Moreninhas', '4/8'), ('SE Nova Andradina', '4/10'), ('União-MS', '2/8')] 
+   ppj:    ['Pantanal', 'Mundo Novo EC', 'Riachuelo (Corumbá)', 'Maracaju', 'Misto', 'Moreninhas', 'SE Nova Andradina', 'União-MS']
+bra-ms-1 2003 Primeira fase {'Grupo A': 5, 'Grupo B': 5, 'Grupo C': 4} 
+   pacote: [('Ivinhema AC', '6/8'), ('Paranaibense', '5/6')] 
+   ppj:    ['Paranaibense', 'Ivinhema AC']
+bra-ms-1 2008 Primeira fase {'Grupo A': 9, 'Grupo B': 7} 
+   pacote: [('Maracaju', '18/16'), ('Pantanal', '15/16'), ('7 de Setembro-MS', '12/16'), ('Aquidauanense', '9/16'), ('Rio Verde-MS', '9/12'), ('Coxim', '5/12')] 
+   ppj:    ['Maracaju', 'Pantanal', '7 de Setembro-MS', 'Rio Verde-MS', 'Aquidauanense', 'Coxim']
+bra-ro-1 1984 Primeira fase {'Grupo A': 8, 'Grupo B': 2, 'Grupo C': 4} 
+   pacote: [('Ypiranga (JP)', '2/3'), ('Corinthians (Cacoal)', '1/1'), ('Guajará', '1/2'), ('Operário FC-RO', '1/2'), ('Pérola do Mamoré', '1/2'), ('Grêmio (Pimenta Bueno)', '0/1'), ('GESA', '0/3')] 
+   ppj:    ['Corinthians (Cacoal)', 'Ypiranga (JP)', 'Guajará', 'Operário FC-RO', 'Pérola do Mamoré', 'Grêmio (Pimenta Bueno)', 'GESA']
+bra-ro-1 1992 2º Turno {'Grupo Azul': 6, 'Grupo Branco': 5} 
+   pacote: [('União Cacoalense', '22/22'), ('Pinheiros-RO', '17/20'), ('Colorado (Pimenta Bueno)', '16/20'), ('SE Ariquemes', '15/16'), ('Industrial (Ouro Preto)', '14/16'), ('Operário-RO', '11/20'), ('Santos (Jaru)', '10/16')] 
+   ppj:    ['União Cacoalense', 'SE Ariquemes', 'Industrial (Ouro Preto)', 'Pinheiros-RO', 'Colorado (Pimenta Bueno)', 'Santos (Jaru)', 'Operário-RO']
+bra-ro-1 1993 2º Turno - Segunda fase {'Grupo Principal': 5, 'Grupo Repescagem': 4} 
+   pacote: [('Ji-Paraná', '28/24'), ('Ouro Preto', '24/26'), ('Pimentense', '23/20'), ('Grêmio (Espigão do Oeste)', '20/20'), ('Cacoal EC', '19/20'), ('Vilhena', '18/18'), ('Jaru FC', '11/18')] 
+   ppj:    ['Ji-Paraná', 'Pimentense', 'Grêmio (Espigão do Oeste)', 'Vilhena', 'Cacoal EC', 'Ouro Preto', 'Jaru FC']
+bra-ro-1 2000 Primeira fase {'Grupo 1': 6, 'Grupo 2': 5} 
+   pacote: [('SE Ariquemes', '16/10'), ('Cruzeiro-RO', '11/10'), ('Vilhena', '10/8'), ('Porto Velho FC', '10/10'), ('Ajax (Vilhena)', '7/8'), ('Grêmio (Espigão do Oeste)', '6/8'), ('Shallon', '4/10')] 
+   ppj:    ['SE Ariquemes', 'Vilhena', 'Cruzeiro-RO', 'Porto Velho FC', 'Ajax (Vilhena)', 'Grêmio (Espigão do Oeste)', 'Shallon']
+bra-ro-1 2003 Primeira fase {'Grupo A': 5, 'Grupo B': 4} 
+   pacote: [('Cruzeiro-RO', '10/8'), ('Genus', '7/8'), ('Vilhena', '7/6'), ('Shallon', '5/8'), ('Pinheiros-RO', '3/6')] 
+   ppj:    ['Cruzeiro-RO', 'Vilhena', 'Genus', 'Shallon', 'Pinheiros-RO']
+bra-ro-1 2020 Primeira fase {'Grupo A': 5, 'Grupo B': 6} 
+   pacote: [('Vilhenense', '14/8'), ('Genus', '10/8'), ('Pimentense', '6/9'), ('Guaporé', '5/9'), ('Barcelona-RO', '5/8'), ('Rondoniense', '4/7'), ('Guajará', '4/7')] 
+   ppj:    ['Vilhenense', 'Genus', 'Pimentense', 'Barcelona-RO', 'Rondoniense', 'Guajará', 'Guaporé']

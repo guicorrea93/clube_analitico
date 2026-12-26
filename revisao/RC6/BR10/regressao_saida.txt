@@ -1,0 +1,297 @@
+====================================================================================================
+bra-serie-c
+-- edicoes: 39 -> 39 linhas; saem 0, entram 0
+-- partidas: 8703 -> 8703 linhas; saem 4, entram 4
+   ~ 1992-0116 Segunda fase | Fluminense-BA 1x0 Rio Pardo-ES | {'data': ('1992-05-11', '1992-05-10')}
+   ~ 1992-0122 Final | Tuna Luso 3x1 Fluminense-BA | {'data': ('1992-06-13', '1992-06-14')}
+   ~ 2014-0090 Primeira fase | Treze 3x0 Salgueiro | {'gols_texto': ("[og]  Ricardo 9' (1ºT), Rafael Nascimento 41' (1ºT), Tessio 42' (1ºT) Table:", '')}
+   ~ 2020-0204 Segunda fase | Remo 0x1 Londrina | {'gols_texto': ("[og] Gilberto Alemão 42' (2ºT) Final GRUPO E", '')}
+-- classificacao_final: 1494 -> 1494 linhas; saem 0, entram 0
+-- gols: 6051 -> 6055 linhas; saem 3, entram 7
+   - 1 {'partida_id': '1999-0172', 'clube': 'América-SP', 'jogador': '?', 'minuto': '', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   - 1 {'partida_id': '2003-0207', 'clube': 'Campinense', 'jogador': '?', 'minuto': '', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   - 1 {'partida_id': '2006-0020', 'clube': 'América-RJ', 'jogador': '?', 'minuto': '', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '1999-0172', 'clube': 'América-SP', 'jogador': '', 'minuto': '', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2003-0207', 'clube': 'Campinense', 'jogador': '', 'minuto': '', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2006-0020', 'clube': 'América-RJ', 'jogador': '', 'minuto': '', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2014-0090', 'clube': 'Treze', 'jogador': 'Rafael Nascimento', 'minuto': '41', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2014-0090', 'clube': 'Treze', 'jogador': 'Ricardo', 'minuto': '9', 'acrescimo': '', 'tipo': 'contra', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2014-0090', 'clube': 'Treze', 'jogador': 'Tessio', 'minuto': '42', 'acrescimo': '', 'tipo': 'normal', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2020-0204', 'clube': 'Londrina', 'jogador': 'Gilberto Alemão', 'minuto': '87', 'acrescimo': '', 'tipo': 'contra', 'fonte': 'RSSSF'}
+-- artilheiros: 46 -> 46 linhas; saem 0, entram 0
+-- fases: 160 -> 160 linhas; saem 0, entram 0
+-- clubes: 379 -> 379 linhas; saem 0, entram 0
+-- tabelas_publicadas: 2117 -> 1963 linhas; saem 154, entram 0
+   - tabela ('1992', 'Primeira fase', 'Grupo 1') 5 linhas
+   - tabela ('1992', 'Primeira fase', 'Grupo 2') 5 linhas
+   - tabela ('1992', 'Primeira fase', 'Grupo 3') 5 linhas
+   - tabela ('1992', 'Primeira fase', 'Grupo 4') 4 linhas
+   - tabela ('1992', 'Primeira fase', 'Grupo 5') 4 linhas
+   - tabela ('1992', 'Primeira fase', 'Grupo 6') 4 linhas
+   - tabela ('1992', 'Primeira fase', 'Grupo 7') 4 linhas
+   - tabela ('1997', 'Fase final', '') 4 linhas
+   - tabela ('2008', 'Fase final', '') 8 linhas
+   - tabela ('2010', 'Primeira fase', 'Grupo A') 5 linhas
+   - tabela ('2010', 'Primeira fase', 'Grupo B') 5 linhas
+   - tabela ('2010', 'Primeira fase', 'Grupo C') 5 linhas
+   - tabela ('2010', 'Primeira fase', 'Grupo D') 5 linhas
+   - tabela ('2011', 'Primeira fase', 'Grupo A') 5 linhas
+   - tabela ('2011', 'Primeira fase', 'Grupo B') 5 linhas
+   - tabela ('2011', 'Primeira fase', 'Grupo C') 5 linhas
+   - tabela ('2011', 'Primeira fase', 'Grupo D') 5 linhas
+   - tabela ('2012', 'Primeira fase', 'Grupo A') 10 linhas
+   - tabela ('2012', 'Primeira fase', 'Grupo B') 10 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A') 11 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo B') 10 linhas
+   - tabela ('2014', 'Primeira fase', 'Grupo A') 10 linhas
+   - tabela ('2014', 'Primeira fase', 'Grupo B') 10 linhas
+   - tabela ('2015', 'Primeira fase', 'Grupo B') 10 linhas
+   linhas que saem SEM cópia igual que fica (mesma temporada+fase): 0
+-- conferencia: 39 -> 39 linhas; saem 10, entram 10
+   - 1 {'temporada': '1992', 'jogos': '122', 'jogos_esperados': '122', 'tabelas_conferidas': '10', 'tabelas_divergentes': '6', 'gols': '254', 'gols_com_autor': '25', 'observacao': 'campeão Tuna Luso (RSSSF: Tuna Luso Brasileira; Wikipédia: Tuna Luso); divergências explicadas no relatório'}
+   - 1 {'temporada': '1997', 'jogos': '260', 'jogos_esperados': '259', 'tabelas_conferidas': '17', 'tabelas_divergentes': '2', 'gols': '634', 'gols_com_autor': '0', 'observacao': 'campeão Sampaio Corrêa (RSSSF: Sampaio Corrêa Futebol Clube; Wikipédia: Sampaio Corrêa); divergências explicadas no relatório'}
+   - 1 {'temporada': '2008', 'jogos': '386', 'jogos_esperados': '386', 'tabelas_conferidas': '28', 'tabelas_divergentes': '2', 'gols': '1065', 'gols_com_autor': '0', 'observacao': 'campeão Atlético-GO (RSSSF: Atlético Clube Goianiense; Wikipédia: Atlético Goianiense); divergências explicadas no relatório'}
+   - 1 {'temporada': '2010', 'jogos': '94', 'jogos_esperados': '94', 'tabelas_conferidas': '7', 'tabelas_divergentes': '2', 'gols': '208', 'gols_com_autor': '208', 'observacao': 'campeão ABC (RSSSF: ABC Futebol Clube; Wikipédia: ABC); divergências explicadas no relatório'}
+   - 1 {'temporada': '2011', 'jogos': '106', 'jogos_esperados': '106', 'tabelas_conferidas': '8', 'tabelas_divergentes': '2', 'gols': '289', 'gols_com_autor': '0', 'observacao': 'campeão Joinville (RSSSF: Joinville Esporte Clube; Wikipédia: Joinville); divergências explicadas no relatório'}
+   - 1 {'temporada': '2012', 'jogos': '194', 'jogos_esperados': '194', 'tabelas_conferidas': '5', 'tabelas_divergentes': '0', 'gols': '493', 'gols_com_autor': '2', 'observacao': 'campeão Oeste (RSSSF: Oeste Futebol Clube; Wikipédia: Osasco Sporting)'}
+   - 1 {'temporada': '2013', 'jogos': '214', 'jogos_esperados': '214', 'tabelas_conferidas': '4', 'tabelas_divergentes': '0', 'gols': '514', 'gols_com_autor': '459', 'observacao': 'campeão Santa Cruz (RSSSF: Santa Cruz Futebol Clube; Wikipédia: Santa Cruz)'}
+   - 1 {'temporada': '2014', 'jogos': '194', 'jogos_esperados': '194', 'tabelas_conferidas': '5', 'tabelas_divergentes': '0', 'gols': '424', 'gols_com_autor': '421', 'observacao': 'campeão Macaé (RSSSF: Macaé Esporte Futebol Clube; Wikipédia: Macaé)'}
+   - 1 {'temporada': '2015', 'jogos': '194', 'jogos_esperados': '194', 'tabelas_conferidas': '5', 'tabelas_divergentes': '0', 'gols': '461', 'gols_com_autor': '461', 'observacao': 'campeão Vila Nova-GO (RSSSF: Vila Nova Futebol Clube; Wikipédia: Vila Nova)'}
+   - 1 {'temporada': '2020', 'jogos': '206', 'jogos_esperados': '206', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '498', 'gols_com_autor': '497', 'observacao': 'campeão Vila Nova-GO (RSSSF: Vila Nova Futebol Clube; Wikipédia: Vila Nova)'}
+   + 1 {'temporada': '1992', 'jogos': '122', 'jogos_esperados': '122', 'tabelas_conferidas': '5', 'tabelas_divergentes': '4', 'gols': '254', 'gols_com_autor': '25', 'observacao': 'campeão Tuna Luso (RSSSF: Tuna Luso Brasileira; Wikipédia: Tuna Luso); divergências explicadas no relatório'}
+   + 1 {'temporada': '1997', 'jogos': '260', 'jogos_esperados': '259', 'tabelas_conferidas': '16', 'tabelas_divergentes': '2', 'gols': '634', 'gols_com_autor': '0', 'observacao': 'campeão Sampaio Corrêa (RSSSF: Sampaio Corrêa Futebol Clube; Wikipédia: Sampaio Corrêa); divergências explicadas no relatório'}
+   + 1 {'temporada': '2008', 'jogos': '386', 'jogos_esperados': '386', 'tabelas_conferidas': '27', 'tabelas_divergentes': '2', 'gols': '1065', 'gols_com_autor': '0', 'observacao': 'campeão Atlético-GO (RSSSF: Atlético Clube Goianiense; Wikipédia: Atlético Goianiense); divergências explicadas no relatório'}
+   + 1 {'temporada': '2010', 'jogos': '94', 'jogos_esperados': '94', 'tabelas_conferidas': '4', 'tabelas_divergentes': '1', 'gols': '208', 'gols_com_autor': '208', 'observacao': 'campeão ABC (RSSSF: ABC Futebol Clube; Wikipédia: ABC); divergências explicadas no relatório'}
+   + 1 {'temporada': '2011', 'jogos': '106', 'jogos_esperados': '106', 'tabelas_conferidas': '5', 'tabelas_divergentes': '1', 'gols': '289', 'gols_com_autor': '0', 'observacao': 'campeão Joinville (RSSSF: Joinville Esporte Clube; Wikipédia: Joinville); divergências explicadas no relatório'}
+   + 1 {'temporada': '2012', 'jogos': '194', 'jogos_esperados': '194', 'tabelas_conferidas': '3', 'tabelas_divergentes': '0', 'gols': '493', 'gols_com_autor': '2', 'observacao': 'campeão Oeste (RSSSF: Oeste Futebol Clube; Wikipédia: Osasco Sporting)'}
+   + 1 {'temporada': '2013', 'jogos': '214', 'jogos_esperados': '214', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '514', 'gols_com_autor': '459', 'observacao': 'campeão Santa Cruz (RSSSF: Santa Cruz Futebol Clube; Wikipédia: Santa Cruz)'}
+   + 1 {'temporada': '2014', 'jogos': '194', 'jogos_esperados': '194', 'tabelas_conferidas': '3', 'tabelas_divergentes': '0', 'gols': '424', 'gols_com_autor': '424', 'observacao': 'campeão Macaé (RSSSF: Macaé Esporte Futebol Clube; Wikipédia: Macaé)'}
+   + 1 {'temporada': '2015', 'jogos': '194', 'jogos_esperados': '194', 'tabelas_conferidas': '4', 'tabelas_divergentes': '0', 'gols': '461', 'gols_com_autor': '461', 'observacao': 'campeão Vila Nova-GO (RSSSF: Vila Nova Futebol Clube; Wikipédia: Vila Nova)'}
+   + 1 {'temporada': '2020', 'jogos': '206', 'jogos_esperados': '206', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '498', 'gols_com_autor': '498', 'observacao': 'campeão Vila Nova-GO (RSSSF: Vila Nova Futebol Clube; Wikipédia: Vila Nova)'}
+-- cartoes: 0 -> 0 linhas; saem 0, entram 0
+-- resumo por edição (antes -> depois), só onde muda
+   2014 {'gols_autor': (421, 424)}
+   2020 {'gols_autor': (497, 498)}
+-- varreduras no pacote atual
+   clube com 2 jogos no mesmo dia: agora 3 antes 3 novos: []
+   gols com '?' ou '/OG' no nome: 0 []
+   datas fora da janela: []
+====================================================================================================
+bra-serie-d
+-- edicoes: 18 -> 18 linhas; saem 0, entram 0
+-- partidas: 6032 -> 6032 linhas; saem 0, entram 0
+-- classificacao_final: 1040 -> 1040 linhas; saem 0, entram 0
+-- gols: 11255 -> 11255 linhas; saem 0, entram 0
+-- artilheiros: 23 -> 23 linhas; saem 0, entram 0
+-- fases: 107 -> 107 linhas; saem 0, entram 0
+-- clubes: 333 -> 333 linhas; saem 0, entram 0
+-- tabelas_publicadas: 1541 -> 1467 linhas; saem 78, entram 4
+   - tabela ('2009', 'Primeira fase', 'Grupo 10') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 2') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 3') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 4') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 5') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 6') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 7') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 8') 4 linhas
+   - tabela ('2009', 'Primeira fase', 'Grupo 9') 4 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A1') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A2') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A3') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A4') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A5') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A6') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A7') 5 linhas
+   - tabela ('2013', 'Primeira fase', 'Grupo A8') 5 linhas
+   - tabela ('2015', 'Segunda fase', 'Grupo B4') 1 linhas
+   - tabela ('2015', 'Segunda fase', 'Grupo B5') 1 linhas
+   linhas que saem SEM cópia igual que fica (mesma temporada+fase): 2
+      {'temporada': '2015', 'fase': 'Segunda fase', 'grupo': 'Grupo B4', 'posicao': '2', 'nome_fonte': 'º Rio Branco - ES', 'clube': 'Rio Branco-ES', 'jogos': '2', 'vitorias': '0', 'empates': '1', 'derrotas': '1', 'gols_pro': '1', 'gols_contra': '2', 'pontos': '1', 'fonte': 'https://rsssfbrasil.com/tablesae/br2015l4.htm'}
+      {'temporada': '2015', 'fase': 'Segunda fase', 'grupo': 'Grupo B5', 'posicao': '2', 'nome_fonte': 'º Central - PE', 'clube': 'Central', 'jogos': '2', 'vitorias': '0', 'empates': '0', 'derrotas': '2', 'gols_pro': '1', 'gols_contra': '6', 'pontos': '0', 'fonte': 'https://rsssfbrasil.com/tablesae/br2015l4.htm'}
+   +  {'temporada': '2015', 'fase': 'Primeira fase', 'grupo': 'Grupo A5', 'posicao': '1', 'nome_fonte': 'º Caldense - MG', 'clube': 'Caldense', 'jogos': '2', 'vitorias': '1', 'empates': '1', 'derrotas': '0', 'gols_pro': '2', 'gols_contra': '1', 'pontos': '4', 'fonte': 'https://rsssfbrasil.com/tablesae/br2015l4.htm'}
+   +  {'temporada': '2015', 'fase': 'Primeira fase', 'grupo': 'Grupo A5', 'posicao': '2', 'nome_fonte': 'º Rio Branco - ES', 'clube': 'Rio Branco-ES', 'jogos': '2', 'vitorias': '0', 'empates': '1', 'derrotas': '1', 'gols_pro': '1', 'gols_contra': '2', 'pontos': '1', 'fonte': 'https://rsssfbrasil.com/tablesae/br2015l4.htm'}
+   +  {'temporada': '2015', 'fase': 'Oitavas de final', 'grupo': '', 'posicao': '1', 'nome_fonte': 'º Lajeadense - RS', 'clube': 'Lajeadense', 'jogos': '2', 'vitorias': '2', 'empates': '0', 'derrotas': '0', 'gols_pro': '6', 'gols_contra': '1', 'pontos': '6', 'fonte': 'https://rsssfbrasil.com/tablesae/br2015l4.htm'}
+   +  {'temporada': '2015', 'fase': 'Oitavas de final', 'grupo': '', 'posicao': '2', 'nome_fonte': 'º Central - PE', 'clube': 'Central', 'jogos': '2', 'vitorias': '0', 'empates': '0', 'derrotas': '2', 'gols_pro': '1', 'gols_contra': '6', 'pontos': '0', 'fonte': 'https://rsssfbrasil.com/tablesae/br2015l4.htm'}
+-- conferencia: 18 -> 18 linhas; saem 2, entram 2
+   - 1 {'temporada': '2009', 'jogos': '158', 'jogos_esperados': '158', 'tabelas_conferidas': '18', 'tabelas_divergentes': '3', 'gols': '418', 'gols_com_autor': '383', 'observacao': 'campeão São Raimundo-PA (RSSSF: São Raimundo Esporte Clube; Wikipédia: São Raimundo-PA); divergências explicadas no relatório'}
+   - 1 {'temporada': '2013', 'jogos': '190', 'jogos_esperados': '190', 'tabelas_conferidas': '17', 'tabelas_divergentes': '0', 'gols': '475', 'gols_com_autor': '469', 'observacao': 'campeão Botafogo-PB (RSSSF: Botafogo Futebol Clube; Wikipédia: Botafogo-PB)'}
+   + 1 {'temporada': '2009', 'jogos': '158', 'jogos_esperados': '158', 'tabelas_conferidas': '9', 'tabelas_divergentes': '3', 'gols': '418', 'gols_com_autor': '383', 'observacao': 'campeão São Raimundo-PA (RSSSF: São Raimundo Esporte Clube; Wikipédia: São Raimundo-PA); divergências explicadas no relatório'}
+   + 1 {'temporada': '2013', 'jogos': '190', 'jogos_esperados': '190', 'tabelas_conferidas': '9', 'tabelas_divergentes': '0', 'gols': '475', 'gols_com_autor': '469', 'observacao': 'campeão Botafogo-PB (RSSSF: Botafogo Futebol Clube; Wikipédia: Botafogo-PB)'}
+-- cartoes: 0 -> 0 linhas; saem 0, entram 0
+-- resumo por edição (antes -> depois), só onde muda
+-- varreduras no pacote atual
+   clube com 2 jogos no mesmo dia: agora 0 antes 0 novos: []
+   gols com '?' ou '/OG' no nome: 0 []
+   datas fora da janela: []
+====================================================================================================
+bra-copa-do-brasil
+-- edicoes: 38 -> 38 linhas; saem 0, entram 0
+-- partidas: 4165 -> 4165 linhas; saem 63, entram 63
+   ~ 1994-0049 Quartas de final | Grêmio 1x0 Vitória | {'observacao': ('', 'data entre 05/06 e 12/06 (a página dá só o intervalo)')}
+   ~ 1994-0051 Quartas de final | Ceará 1x0 Internacional | {'observacao': ('', 'data entre 05/06 e 12/06 (a página dá só o intervalo)')}
+   ~ 1994-0052 Quartas de final | Vitória 0x1 Grêmio | {'observacao': ('', 'data entre 05/06 e 12/06 (a página dá só o intervalo)')}
+   ~ 1994-0053 Quartas de final | Internacional 2x1 Ceará | {'observacao': ('', 'data entre 05/06 e 12/06 (a página dá só o intervalo)')}
+   ~ 1994-0055 Quartas de final | Vasco 3x1 Atlético-MG | {'observacao': ('', 'data entre 05/06 e 12/06 (a página dá só o intervalo)')}
+   ~ 1994-0056 Quartas de final | Atlético-MG 3x4 Vasco | {'observacao': ('', 'data entre 05/06 e 12/06 (a página dá só o intervalo)')}
+   ~ 1999-0002 Primeira fase | Paysandu 2x3 Botafogo | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0003 Primeira fase | Ubiratan 0x1 Corinthians | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0004 Primeira fase | Ji-Paraná 2x4 Vasco | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0005 Primeira fase | São Raimundo 1x2 Palmeiras | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0006 Primeira fase | Flamengo-PI 0x1 Vitória | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0007 Primeira fase | Porto-PE 0x1 América-MG | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0008 Primeira fase | Linhares EC 0x3 Atlético-MG | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0009 Primeira fase | Sinop 0x1 Santos | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0010 Primeira fase | CSA 0x4 São Paulo | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0011 Primeira fase | Botafogo 2x2 Paysandu | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0012 Primeira fase | Sergipe 2x0 Ponte Preta | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0013 Primeira fase | Independência 3x1 Atlético Roraima | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0014 Primeira fase | Corinthians 6x2 Ubiratan | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0015 Primeira fase | Palmeiras 3x1 São Raimundo | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0016 Primeira fase | Ypiranga-AP 3x0 Picos | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0017 Primeira fase | Vila Nova-GO 2x1 Ceará | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0018 Primeira fase | Ponte Preta 5x2 Sergipe | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0019 Primeira fase | Interporto 1x3 Gama | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0020 Primeira fase | América-MG 2x0 Porto-PE | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0021 Primeira fase | Treze 2x3 Santa Cruz | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0022 Primeira fase | Botafogo-SP 1x0 Bahia | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0023 Primeira fase | CRB 1x1 América-RN | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0024 Primeira fase | Vitória 5x2 Flamengo-PI | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0025 Primeira fase | Moto Club 3x2 Goiás | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0026 Primeira fase | Botafogo-PB 3x3 Flamengo | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0027 Primeira fase | Comercial-MS 0x1 Criciúma | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0028 Primeira fase | Atlético Roraima 1x1 Independência | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0029 Primeira fase | ABC 1x2 Grêmio | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0030 Primeira fase | Lagartense 0x1 Fluminense | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0031 Primeira fase | Fortaleza 1x3 Coritiba | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0032 Primeira fase | Camaçari 2x0 Paraná | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0033 Primeira fase | Goiás 4x0 Moto Club | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0034 Primeira fase | Sampaio Corrêa 1x3 Athletico-PR | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0035 Primeira fase | Remo 1x1 Guarani | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0036 Primeira fase | Picos 0x1 Ypiranga-AP | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0037 Primeira fase | Rio Branco-ES 1x1 Portuguesa | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0038 Primeira fase | Caxias 3x2 Cruzeiro | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0039 Primeira fase | Ceará 0x0 Vila Nova-GO | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0040 Primeira fase | Guará 1x5 Juventude | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0041 Primeira fase | Figueirense 1x2 Avaí | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0042 Primeira fase | Villa Nova-MG 1x1 Internacional | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0043 Primeira fase | América-RN 2x1 CRB | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0044 Primeira fase | Nacional-AM 0x2 Sport | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0045 Primeira fase | Criciúma 3x1 Comercial-MS | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0046 Primeira fase | Cruzeiro 5x0 Caxias | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0047 Primeira fase | Flamengo 2x1 Botafogo-PB | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0048 Primeira fase | Santa Cruz 2x4 Treze | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0049 Primeira fase | Fluminense 2x1 Lagartense | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0050 Primeira fase | Avaí 0x0 Figueirense | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0051 Primeira fase | Bahia 5x0 Botafogo-SP | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0052 Primeira fase | Guarani 3x1 Remo | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0053 Primeira fase | Paraná 2x1 Camaçari | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0054 Primeira fase | Internacional 4x1 Villa Nova-MG | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0055 Primeira fase | Santos 6x0 Sinop | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0056 Primeira fase | Portuguesa 4x0 Rio Branco-ES | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 1999-0057 Primeira fase | Grêmio 3x3 ABC | {'observacao': ('', 'data entre 03/02 e 10/03 (a página dá só o intervalo)')}
+   ~ 2023-0114 Quartas de final | Athletico-PR 0x2 Flamengo | {'gols_texto': ("[og] Erick 45' (1ºT), Gabriel Barbosa 45+2' (2ºT) Semi Finais", '')}
+-- classificacao_final: 2552 -> 2552 linhas; saem 0, entram 0
+-- gols: 6006 -> 6008 linhas; saem 0, entram 2
+   + 1 {'partida_id': '2023-0114', 'clube': 'Flamengo', 'jogador': 'Erick', 'minuto': '45', 'acrescimo': '', 'tipo': 'contra', 'fonte': 'RSSSF'}
+   + 1 {'partida_id': '2023-0114', 'clube': 'Flamengo', 'jogador': 'Gabriel Barbosa', 'minuto': '90', 'acrescimo': '2', 'tipo': 'normal', 'fonte': 'RSSSF'}
+-- artilheiros: 63 -> 63 linhas; saem 0, entram 0
+-- fases: 247 -> 247 linhas; saem 0, entram 0
+-- clubes: 416 -> 416 linhas; saem 0, entram 0
+-- tabelas_publicadas: 154 -> 154 linhas; saem 0, entram 0
+-- conferencia: 38 -> 38 linhas; saem 1, entram 1
+   - 1 {'temporada': '2023', 'jogos': '122', 'jogos_esperados': '122', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '304', 'gols_com_autor': '291', 'observacao': 'campeão São Paulo (RSSSF: São Paulo           1-0 1-1 Flamengo; Wikipédia: São Paulo)'}
+   + 1 {'temporada': '2023', 'jogos': '122', 'jogos_esperados': '122', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '304', 'gols_com_autor': '293', 'observacao': 'campeão São Paulo (RSSSF: São Paulo           1-0 1-1 Flamengo; Wikipédia: São Paulo)'}
+-- cartoes: 0 -> 0 linhas; saem 0, entram 0
+-- resumo por edição (antes -> depois), só onde muda
+   2023 {'gols_autor': (291, 293)}
+-- varreduras no pacote atual
+   clube com 2 jogos no mesmo dia: agora 0 antes 0 novos: []
+   gols com '?' ou '/OG' no nome: 0 []
+   datas fora da janela: []
+====================================================================================================
+bra-sp-2
+-- edicoes: 80 -> 80 linhas; saem 0, entram 0
+-- partidas: 9214 -> 9214 linhas; saem 25, entram 25
+   ~ 1999-0066 Primeira fase | Santo André 2x1 Paulista | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0067 Primeira fase | Noroeste 2x2 São Caetano | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0068 Primeira fase | Bragantino 2x1 Juventus-SP | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0069 Primeira fase | Sãocarlense 1x2 Ponte Preta | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0125 Primeira fase | Francana 2x0 XV de Piracicaba | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0126 Primeira fase | Botafogo-SP 3x1 Corinthians Prudente | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0127 Primeira fase | Mirassol 1x3 América-SP | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 1999-0128 Primeira fase | Paraguaçuense 1x1 Comercial-RP | {'observacao': ('', 'data entre 31/03 e 04/04 (a página dá só o intervalo)')}
+   ~ 2024-0016 Primeira fase | Ferroviária-SP 2x1 Juventus-SP | {'observacao': ('Partida suspensa aos 39 minutos do primeiro tempo devido as fortes chuvas e ventos e o campo de jogo alagado. A disputa foi reiniciada no dia 21 de janeiro, a partir das 10h. Round 3', 'Partida suspensa aos 39 minutos do primeiro tempo devido as fortes')}
+   ~ 2024-0017 Primeira fase | Primavera-SP 1x2 São José-SP | {'rodada': ('', '3')}
+   ~ 2024-0018 Primeira fase | Monte Azul 1x2 Portuguesa Santista | {'rodada': ('', '3')}
+   ~ 2024-0019 Primeira fase | Rio Claro 0x3 Noroeste | {'rodada': ('', '3')}
+   ~ 2024-0020 Primeira fase | Juventus-SP 1x0 Velo Clube | {'rodada': ('', '3')}
+   ~ 2024-0021 Primeira fase | Capivariano 1x1 Taubaté | {'rodada': ('', '3')}
+   ~ 2024-0022 Primeira fase | Ferroviária-SP 1x1 São Bento | {'rodada': ('', '3')}
+   ~ 2024-0023 Primeira fase | Linense 2x0 Comercial-RP | {'rodada': ('', '3')}
+   ~ 2024-0024 Primeira fase | XV de Piracicaba 0x1 Oeste | {'rodada': ('', '3')}
+   ~ 2025-0041 Primeira fase | Juventus-SP 4x3 Ferroviária-SP | {'rodada': ('5', '6')}
+   ~ 2025-0042 Primeira fase | Primavera-SP 3x1 Rio Claro | {'rodada': ('5', '6')}
+   ~ 2025-0043 Primeira fase | Ituano 1x1 São José-SP | {'rodada': ('5', '6')}
+   ~ 2025-0044 Primeira fase | CA Votuporanguense 2x1 Capivariano | {'rodada': ('5', '6')}
+   ~ 2025-0045 Primeira fase | Linense 2x0 Portuguesa Santista | {'rodada': ('5', '6')}
+   ~ 2025-0046 Primeira fase | Oeste 0x3 Grêmio Prudente | {'rodada': ('5', '6')}
+   ~ 2025-0047 Primeira fase | Taubaté 0x1 São Bento | {'rodada': ('5', '6')}
+   ~ 2025-0048 Primeira fase | XV de Piracicaba 1x0 Santo André | {'rodada': ('5', '6')}
+-- classificacao_final: 1998 -> 1998 linhas; saem 0, entram 0
+-- gols: 4563 -> 4563 linhas; saem 0, entram 0
+-- artilheiros: 71 -> 71 linhas; saem 0, entram 0
+-- fases: 171 -> 171 linhas; saem 0, entram 0
+-- clubes: 184 -> 184 linhas; saem 0, entram 0
+-- tabelas_publicadas: 2409 -> 2217 linhas; saem 192, entram 0
+   - tabela ('1997', 'Fase final', '') 4 linhas
+   - tabela ('1999', 'Primeira fase', 'Grupo 1') 8 linhas
+   - tabela ('1999', 'Primeira fase', 'Grupo 2') 8 linhas
+   - tabela ('1999', 'Semifinal', 'Grupo 3') 4 linhas
+   - tabela ('1999', 'Semifinal', 'Grupo 4') 4 linhas
+   - tabela ('1999', 'Torneio de rebaixamento', '') 4 linhas
+   - tabela ('2000', 'Primeira fase', 'Grupo 2') 4 linhas
+   - tabela ('2000', 'Primeira fase', 'Grupo 3') 4 linhas
+   - tabela ('2000', 'Primeira fase', 'Grupo 4') 4 linhas
+   - tabela ('2001', 'Fase única', '') 16 linhas
+   - tabela ('2002', 'Primeira fase', '') 16 linhas
+   - tabela ('2003', 'Primeira fase', 'Grupo 1') 8 linhas
+   - tabela ('2003', 'Primeira fase', 'Grupo 2') 8 linhas
+   - tabela ('2008', 'Primeira fase', '') 20 linhas
+   - tabela ('2008', 'Segunda fase', 'Grupo 2') 4 linhas
+   - tabela ('2009', 'Primeira fase', '') 20 linhas
+   - tabela ('2010', 'Primeira fase', '') 20 linhas
+   - tabela ('2010', 'Segunda fase', 'Grupo 2') 4 linhas
+   - tabela ('2010', 'Segunda fase', 'Grupo 3') 4 linhas
+   - tabela ('2011', 'Primeira fase', 'Grupo 1') 10 linhas
+   - tabela ('2011', 'Primeira fase', 'Grupo 2') 10 linhas
+   - tabela ('2011', 'Segunda fase', 'Grupo 3') 4 linhas
+   - tabela ('2011', 'Segunda fase', 'Grupo 4') 4 linhas
+   linhas que saem SEM cópia igual que fica (mesma temporada+fase): 0
+-- conferencia: 80 -> 80 linhas; saem 10, entram 10
+   - 1 {'temporada': '1997', 'jogos': '188', 'jogos_esperados': '', 'tabelas_conferidas': '2', 'tabelas_divergentes': '2', 'gols': '578', 'gols_com_autor': '0', 'observacao': 'campeão Matonense (RSSSF: Sociedade Esportiva Matonense (Matão); Wikipédia: -); divergências explicadas no relatório'}
+   - 1 {'temporada': '1999', 'jogos': '214', 'jogos_esperados': '214', 'tabelas_conferidas': '8', 'tabelas_divergentes': '2', 'gols': '630', 'gols_com_autor': '0', 'observacao': 'campeão América-SP (RSSSF: América Futebol Clube (São José do Rio Preto); Wikipédia: -); divergências explicadas no relatório'}
+   - 1 {'temporada': '2000', 'jogos': '188', 'jogos_esperados': '188', 'tabelas_conferidas': '10', 'tabelas_divergentes': '0', 'gols': '528', 'gols_com_autor': '0', 'observacao': 'campeão São Caetano (RSSSF: Associação Desportiva São Caetano (São Caetano do Sul); Wikipédia: -)'}
+   - 1 {'temporada': '2001', 'jogos': '240', 'jogos_esperados': '240', 'tabelas_conferidas': '0', 'tabelas_divergentes': '2', 'gols': '774', 'gols_com_autor': '0', 'observacao': 'campeão Paulista (RSSSF: Paulista Futebol Clube (Jundiaí); Wikipédia: -); divergências explicadas no relatório'}
+   - 1 {'temporada': '2002', 'jogos': '126', 'jogos_esperados': '126', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '401', 'gols_com_autor': '0', 'observacao': 'campeão Marília (RSSSF: Marília Atlético Clube (Marília); Wikipédia: -)'}
+   - 1 {'temporada': '2003', 'jogos': '118', 'jogos_esperados': '118', 'tabelas_conferidas': '4', 'tabelas_divergentes': '0', 'gols': '345', 'gols_com_autor': '0', 'observacao': 'campeão Oeste (RSSSF: Oeste Futebol Clube (Itápolis); Wikipédia: -)'}
+   - 1 {'temporada': '2008', 'jogos': '216', 'jogos_esperados': '216', 'tabelas_conferidas': '5', 'tabelas_divergentes': '2', 'gols': '613', 'gols_com_autor': '0', 'observacao': 'campeão Santo André (RSSSF: Esporte Clube Santo André (Santo André); Wikipédia: -); divergências explicadas no relatório'}
+   - 1 {'temporada': '2009', 'jogos': '216', 'jogos_esperados': '216', 'tabelas_conferidas': '6', 'tabelas_divergentes': '0', 'gols': '577', 'gols_com_autor': '0', 'observacao': 'campeão Monte Azul (RSSSF: Atlético Monte Azul (Monte Azul Paulista); Wikipédia: -)'}
+   - 1 {'temporada': '2010', 'jogos': '214', 'jogos_esperados': '214', 'tabelas_conferidas': '7', 'tabelas_divergentes': '0', 'gols': '644', 'gols_com_autor': '0', 'observacao': 'campeão Linense (RSSSF: Clube Atlético Linense (Lins); Wikipédia: -)'}
+   - 1 {'temporada': '2011', 'jogos': '205', 'jogos_esperados': '205', 'tabelas_conferidas': '9', 'tabelas_divergentes': '0', 'gols': '566', 'gols_com_autor': '0', 'observacao': 'campeão XV de Piracicaba (RSSSF: Esporte Clube XV de Novembro (Piracicaba); Wikipédia: -)'}
+   + 1 {'temporada': '1997', 'jogos': '188', 'jogos_esperados': '', 'tabelas_conferidas': '1', 'tabelas_divergentes': '2', 'gols': '578', 'gols_com_autor': '0', 'observacao': 'campeão Matonense (RSSSF: Sociedade Esportiva Matonense (Matão); Wikipédia: -); divergências explicadas no relatório'}
+   + 1 {'temporada': '1999', 'jogos': '214', 'jogos_esperados': '214', 'tabelas_conferidas': '4', 'tabelas_divergentes': '1', 'gols': '630', 'gols_com_autor': '0', 'observacao': 'campeão América-SP (RSSSF: América Futebol Clube (São José do Rio Preto); Wikipédia: -); divergências explicadas no relatório'}
+   + 1 {'temporada': '2000', 'jogos': '188', 'jogos_esperados': '188', 'tabelas_conferidas': '7', 'tabelas_divergentes': '0', 'gols': '528', 'gols_com_autor': '0', 'observacao': 'campeão São Caetano (RSSSF: Associação Desportiva São Caetano (São Caetano do Sul); Wikipédia: -)'}
+   + 1 {'temporada': '2001', 'jogos': '240', 'jogos_esperados': '240', 'tabelas_conferidas': '0', 'tabelas_divergentes': '1', 'gols': '774', 'gols_com_autor': '0', 'observacao': 'campeão Paulista (RSSSF: Paulista Futebol Clube (Jundiaí); Wikipédia: -); divergências explicadas no relatório'}
+   + 1 {'temporada': '2002', 'jogos': '126', 'jogos_esperados': '126', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '401', 'gols_com_autor': '0', 'observacao': 'campeão Marília (RSSSF: Marília Atlético Clube (Marília); Wikipédia: -)'}
+   + 1 {'temporada': '2003', 'jogos': '118', 'jogos_esperados': '118', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '345', 'gols_com_autor': '0', 'observacao': 'campeão Oeste (RSSSF: Oeste Futebol Clube (Itápolis); Wikipédia: -)'}
+   + 1 {'temporada': '2008', 'jogos': '216', 'jogos_esperados': '216', 'tabelas_conferidas': '3', 'tabelas_divergentes': '2', 'gols': '613', 'gols_com_autor': '0', 'observacao': 'campeão Santo André (RSSSF: Esporte Clube Santo André (Santo André); Wikipédia: -); divergências explicadas no relatório'}
+   + 1 {'temporada': '2009', 'jogos': '216', 'jogos_esperados': '216', 'tabelas_conferidas': '5', 'tabelas_divergentes': '0', 'gols': '577', 'gols_com_autor': '0', 'observacao': 'campeão Monte Azul (RSSSF: Atlético Monte Azul (Monte Azul Paulista); Wikipédia: -)'}
+   + 1 {'temporada': '2010', 'jogos': '214', 'jogos_esperados': '214', 'tabelas_conferidas': '4', 'tabelas_divergentes': '0', 'gols': '644', 'gols_com_autor': '0', 'observacao': 'campeão Linense (RSSSF: Clube Atlético Linense (Lins); Wikipédia: -)'}
+   + 1 {'temporada': '2011', 'jogos': '205', 'jogos_esperados': '205', 'tabelas_conferidas': '5', 'tabelas_divergentes': '0', 'gols': '566', 'gols_com_autor': '0', 'observacao': 'campeão XV de Piracicaba (RSSSF: Esporte Clube XV de Novembro (Piracicaba); Wikipédia: -)'}
+-- cartoes: 0 -> 0 linhas; saem 0, entram 0
+-- classificacao_rodada: 6792 -> 6792 linhas; saem 0, entram 0
+-- resumo por edição (antes -> depois), só onde muda
+-- varreduras no pacote atual
+   clube com 2 jogos no mesmo dia: agora 16 antes 16 novos: []
+   gols com '?' ou '/OG' no nome: 0 []
+   datas fora da janela: []

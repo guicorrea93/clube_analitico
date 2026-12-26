@@ -1,0 +1,241 @@
+
+##################### bra-pi-1
+edições: 128 -> 128
+  1917 LSP observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Campeões do Futebol diz que não houve campeonato em 1917 (D-176)'
+  1919 LSP observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Campeões do Futebol não tem o campeonato da LSP de 1919 (D-176)'
+  1922 LSP observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) não têm o campeonato da LSP de 1922 (D-176)'
+  1926 LPET observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Parnahyba campeão (D-176)'
+  1928 LPET observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Parnahyba campeão (D-176)'
+  1928 LPST observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Artístico campeão (D-176)'
+  1929 LPET observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Internacional campeão (D-176)'
+  1929 LPST observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Tiradentes campeão (D-176)'
+  1930 LPET observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Internacional campeão (D-176)'
+  1930 LPST observacao mudou: +'; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) dão o Tiradentes campeão (D-176)'
+classificação:
+  1961 ajustes: {} -> {'Botafogo-PI': '2', 'Caiçara': '-2', 'Rio Negro-PI': '2'}
+  1961 ordem: [(7, 'Caiçara', 'Botafogo-PI'), (8, 'Botafogo-PI', 'Caiçara')]
+  1964 ajustes: {} -> {'Flamengo-PI': '1'}
+  1973 ajustes: {} -> {'Flamengo-PI': '-2'}
+  1983 ajustes: {} -> {'Tiradentes-PI': '2', 'Piauí': '1'}
+  1984 ajustes: {} -> {'Flamengo-PI': '1', 'Auto Esporte-PI': '1'}
+  1988 ordem: [(8, 'Tiradentes-PI', 'Comercial-PI'), (9, 'Comercial-PI', 'Tiradentes-PI')]
+  2002 ajustes: {} -> {'Comercial-PI': '-1'}
+  2013 ajustes: {} -> {'Barras': '-6'}
+  2013 ordem: [(7, 'Barras', 'Picos'), (8, 'Picos', 'Barras')]
+  2014 ordem: [(5, 'Barras', 'Corisabbá'), (6, 'Corisabbá', '4 de Julho'), (7, '4 de Julho', 'Barras')]
+  2015 pódio: ['River-PI', 'Flamengo-PI', 'Caiçara'] -> ['River-PI', 'Flamengo-PI', 'Parnaíba']
+  2016 rebaixados: [] -> ['Caiçara', 'Corisabbá']
+  2016 ajustes: {} -> {'Altos': '-3'}
+  2020 rebaixados: [] -> ['Piauí', 'Timon-PI']
+  2023 rebaixados: [] -> ['Comercial-PI', 'Ferroviário-PI']
+  2024 rebaixados: [] -> ['Corisabbá', 'Picos']
+  2026 rebaixados: [] -> ['Parnaíba']
+partidas: 3649 -> 3658
+  1973 jogos/gols/sem-data: [47, 118, 1] -> [48, 118, 2]
+  1976 jogos/gols/sem-data: [64, 202, 0] -> [64, 205, 0]
+  1988 jogos/gols/sem-data: [70, 159, 0] -> [77, 159, 0]
+  1989 jogos/gols/sem-data: [53, 123, 0] -> [54, 123, 0]
+  2005 jogos/gols/sem-data: [70, 189, 0] -> [70, 185, 0]
+  2009 jogos/gols/sem-data: [100, 292, 0] -> [100, 293, 0]
+  2010 jogos/gols/sem-data: [84, 222, 0] -> [84, 224, 0]
+  2013 jogos/gols/sem-data: [62, 180, 0] -> [62, 181, 0]
+  2014 jogos/gols/sem-data: [64, 179, 0] -> [64, 182, 0]
+  2015 jogos/gols/sem-data: [36, 71, 0] -> [36, 75, 0]
+  MUDOU 1973 River-PI x Tiradentes-PI [1973-08-22]: penaltis_mandante:''->'3'; penaltis_visitante:''->'2'
+  ENTROU 1973 River-PI x Tiradentes-PI ('', 'Final', '', '', '', '', 'awd')
+  MUDOU 1976 Flamengo-PI x Parnaíba [1976-03-10]: gols_mandante:'1'->'3'
+  MUDOU 1976 Piauí x Comercial-PI [1976-06-30]: gols_visitante:'1'->'2'
+  MUDOU 1984 Tiradentes-PI x River-PI [1984-08-29]: penaltis_mandante:''->'1'; penaltis_visitante:''->'3'
+  ENTROU 1988 4 de Julho x Caiçara ('1988-05-08', '1º Turno', '', '', '', '', 'awd')
+  ENTROU 1988 Auto Esporte-PI x Flamengo-PI ('1988-05-21', '1º Turno', '', '', '', '', 'awd')
+  ENTROU 1988 Caiçara x Parnaíba ('1988-05-22', '1º Turno', '', '', '', '', 'awd')
+  ENTROU 1988 Comercial-PI x Paysandu-PI ('1988-05-08', '1º Turno', '', '', '', '', 'awd')
+  ENTROU 1988 Paysandu-PI x 4 de Julho ('1988-05-22', '1º Turno', '', '', '', '', 'awd')
+  ENTROU 1988 Paysandu-PI x Parnaíba ('1988-11-06', '3º Turno', '', '', '', '', 'awd')
+  ENTROU 1988 River-PI x Flamengo-PI ('1988-11-06', '3º Turno', '', '', '', '', 'awd')
+  ENTROU 1989 River-PI x Auto Esporte-PI ('1989-05-30', '1º Turno', '0', '0', '', '', '')
+  MUDOU 1990 Tiradentes-PI x 4 de Julho [1990-04-22]: penaltis_mandante:''->'5'; penaltis_visitante:''->'3'
+  MUDOU 1991 Parnaíba x Picos [1991-11-17]: penaltis_mandante:''->'2'; penaltis_visitante:''->'3'
+  MUDOU 1991 River-PI x Flamengo-PI [1991-08-04]: penaltis_mandante:''->'4'; penaltis_visitante:''->'1'
+  MUDOU 1997 4 de Julho x Flamengo-PI [1997-08-17]: penaltis_mandante:''->'4'; penaltis_visitante:''->'2'
+  MUDOU 1997 River-PI x Picos [1997-08-17]: penaltis_mandante:''->'3'; penaltis_visitante:''->'5'
+  MUDOU 1999 4 de Julho x Picos [1999-05-29]: penaltis_mandante:''->'4'; penaltis_visitante:''->'2'
+  MUDOU 2001 Flamengo-PI x Picos [2001-04-29]: data:'2001-04-29'->'2001-04-21'
+  MUDOU 2005 River-PI x Comercial-PI [2005-05-04]: gols_mandante:'7'->'4'; gols_visitante:'3'->'2'
+  MUDOU 2006 4 de Julho x Parnaíba [2006-11-22]: data:'2006-11-22'->'2006-11-26'
+  MUDOU 2006 Parnaíba x River-PI [2006-11-06]: fase:'2º Turno'->'2º Turno - Final'
+  MUDOU 2006 River-PI x Parnaíba [2006-11-03]: fase:'2º Turno'->'2º Turno - Final'
+  MUDOU 2009 Comercial-PI x Oeiras AC [2009-05-24]: gols_visitante:'2'->'3'
+  MUDOU 2010 Barras x 4 de Julho [2010-04-08]: data:'2010-04-08'->'2010-04-04'
+  MUDOU 2010 Barras x Picos [2010-04-04]: data:'2010-04-04'->'2010-03-31'
+  MUDOU 2010 Comercial-PI x Parnaíba [2010-04-08]: data:'2010-04-08'->'2010-04-04'
+  MUDOU 2010 Corisabbá x Parnaíba [2010-04-04]: data:'2010-04-04'->'2010-03-31'
+  MUDOU 2010 Flamengo-PI x Corisabbá [2010-04-08]: data:'2010-04-08'->'2010-04-04'
+  MUDOU 2010 Flamengo-PI x Picos [2010-05-30]: gols_mandante:'2'->'4'
+  MUDOU 2010 Piauí x Flamengo-PI [2010-04-04]: data:'2010-04-04'->'2010-03-31'
+  MUDOU 2010 Picos x Piauí [2010-04-08]: data:'2010-04-08'->'2010-04-04'
+  MUDOU 2010 River-PI x Comercial-PI [2010-04-04]: data:'2010-04-04'->'2010-03-31'
+  MUDOU 2013 Parnaíba x Flamengo-PI [2013-05-05]: gols_mandante:'3'->'4'
+  MUDOU 2014 4 de Julho x Flamengo-PI [2014-05-03]: gols_mandante:'0'->'1'
+  MUDOU 2014 Barras x Piauí [2014-03-15]: gols_visitante:'1'->'3'
+  MUDOU 2015 Caiçara x Parnaíba [2015-04-19]: gols_visitante:'0'->'2'
+  MUDOU 2015 Flamengo-PI x Parnaíba [2015-05-27]: gols_mandante:'1'->'2'; gols_visitante:'1'->'2'
+  MUDOU 2023 4 de Julho x Ferroviário-PI [2023-03-08]: data:'2023-03-08'->'2023-03-18'
+  MUDOU 2023 Parnaíba x Ferroviário-PI [2023-03-01]: data:'2023-03-01'->'2023-03-15'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2264, {'normal': 2126, 'penalti': 92, 'contra': 26, 'falta': 20}, 0, 10) -> (2287, {'normal': 2138, 'penalti': 97, 'contra': 31, 'falta': 21}, 4, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 1 (novos desde cbd8bd23: [])
+
+##################### bra-ac-1
+edições: 98 -> 98
+  1919 oficial: '' -> 'não'
+  1919 observacao: 'era amadora (o profissionalismo começa em 1989); Campeonato Riobranquense: o Futebol Nacional diz que não é considerado competição oficial; a RSSSF e ' -> 'edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títulos desde 1947 (D-178); era amadora (o profissionalismo começa em 1989); Campeonato Riobranquense: o Futebol Nacional diz que não é considerado c'
+  1920 oficial: '' -> 'não'
+  1920 observacao: 'era amadora (o profissionalismo começa em 1989); Campeonato Riobranquense: o Futebol Nacional diz que não é considerado competição oficial; a RSSSF e ' -> 'edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títulos desde 1947 (D-178); era amadora (o profissionalismo começa em 1989); Campeonato Riobranquense: o Futebol Nacional diz que não é considerado c'
+  1921 oficial: '' -> 'não'
+  1921 observacao: 'era amadora (o profissionalismo começa em 1989)' -> 'edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títulos desde 1947 (D-178); era amadora (o profissionalismo começa em 1989)'
+  1928 oficial: '' -> 'não'
+  1928 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1930 oficial: '' -> 'não'
+  1930 observacao: 'era amadora (o profissionalismo começa em 1989); campeão o A.A. Militar e vice a A.A. Acreana ("Pipiras"): a lista da RSSSF, a página (os dois empatad' -> 'edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títulos desde 1947 (D-178); era amadora (o profissionalismo começa em 1989); campeão o A.A. Militar e vice a A.A. Acreana ("Pipiras"): a lista da RSS'
+  1935 oficial: '' -> 'não'
+  1935 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1936 oficial: '' -> 'não'
+  1936 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1937 oficial: '' -> 'não'
+  1937 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1938 oficial: '' -> 'não'
+  1938 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1939 oficial: '' -> 'não'
+  1939 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1940 oficial: '' -> 'não'
+  1940 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional ' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional não o dão); edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federa'
+  1941 oficial: '' -> 'não'
+  1941 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional ' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional não o dão); edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federa'
+  1942 oficial: '' -> 'não'
+  1942 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títu'
+  1943 oficial: '' -> 'não'
+  1943 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional ' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional não o dão); edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federa'
+  1944 oficial: '' -> 'não'
+  1944 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional ' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional não o dão); edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federa'
+  1945 oficial: '' -> 'não'
+  1945 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional ' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice indefinido (a Wikipédia e o Futebol Nacional não o dão); edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federa'
+  1946 oficial: '' -> 'não'
+  1946 observacao: 'era amadora (o profissionalismo começa em 1989); vice o América: a Wikipédia e a tabela final da página da RSSSF; o Futebol Nacional dá o Fortaleza (c' -> 'edição não oficial, sem título: antes da Federação Acreana de Desportos (1947); a federação conta os títulos desde 1947 (D-178); era amadora (o profissionalismo começa em 1989); vice o América: a Wikipédia e a tabela final da página da RSSSF; o Futeb'
+classificação:
+  1995 ajustes: {} -> {'Juventus-AC': '2', 'Atlético-AC': '2'}
+  2010 ajustes: {} -> {'Plácido de Castro': '-6'}
+  2015 rebaixados: [] -> ['Náuas']
+  2016 rebaixados: [] -> ['Amax']
+  2018 rebaixados: [] -> ['São Francisco FC-AC']
+  2019 rebaixados: [] -> ['Náuas', 'São Francisco FC-AC']
+  2024 rebaixados: [] -> ['Andirá-AC', 'Atlético-AC', 'Náuas']
+  2026 rebaixados: [] -> ['ADESG', 'São Francisco FC-AC']
+partidas: 1764 -> 1764
+  MUDOU 1996 Juventus-AC x Rio Branco-AC [1996-07-07]: penaltis_mandante:''->'4'; penaltis_visitante:''->'3'
+  MUDOU 1997 Rio Branco-AC x Independência [1997-08-22]: data:'1997-08-22'->'1997-08-24'
+  MUDOU 2006 Rio Branco-AC x ADESG [2006-04-23]: penaltis_mandante:''->'7'; penaltis_visitante:''->'8'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2395, {'normal': 2254, 'contra': 24, 'penalti': 99, 'falta': 18}, 0, 49) -> (2452, {'normal': 2299, 'contra': 31, 'penalti': 104, 'falta': 18}, 18, 30)
+  artilheiro SAIU ('1973', 'Duda', '1')
+  artilheiro SAIU ('1973', 'Fernandinho', '1')
+  artilheiro SAIU ('1973', 'Zezinho', '1')
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde cbd8bd23: [])
+
+##################### bra-es-1
+edições: 110 -> 110
+classificação:
+  1977 ajustes: {} -> {'Desportiva-ES': '1'}
+  1978 ajustes: {} -> {'Rio Branco-ES': '1', 'Desportiva-ES': '1'}
+  1979 ajustes: {} -> {'Desportiva-ES': '1', 'Vitória-ES': '1'}
+  1986 ajustes: {} -> {'Desportiva-ES': '1', 'Guarapari': '1'}
+  1988 rebaixados: [] -> ['São Mateus']
+  1995 ajustes: {} -> {'Desportiva-ES': '1', 'Alfredo Chaves': '1'}
+  1996 rebaixados: ['Mimosense', 'Vitória-ES'] -> []
+  1998 ordem: [(8, 'Desportiva-ES', 'Comercial de Alegre'), (9, 'Comercial de Alegre', 'Desportiva-ES')]
+  2008 rebaixados: ['Pinheiros-ES'] -> ['CTE Colatina', 'Pinheiros-ES']
+  2009 ajustes: {} -> {'GEL': '-6'}
+  2010 ajustes: {} -> {'Jaguaré': '-3'}
+  2011 ajustes: {} -> {'Aracruz': '-6'}
+  2012 ajustes: {} -> {'Linhares FC': '-6'}
+  2014 ajustes: {} -> {'Conilon': '-2'}
+  2015 ajustes: {} -> {'São Mateus': '-6'}
+  2016 ajustes: {} -> {'Desportiva-ES': '-4'}
+  2018 rebaixados: [] -> ['Doze', 'São Mateus']
+  2025 rebaixados: [] -> ['Jaguaré', 'Nova Venécia FC']
+  2026 rebaixados: [] -> ['Capixaba', 'Rio Branco de Venda Nova']
+partidas: 5519 -> 5527
+  1988 jogos/gols/sem-data: [50, 113, 0] -> [52, 113, 0]
+  1998 jogos/gols/sem-data: [116, 267, 0] -> [122, 267, 4]
+  ENTROU 1988 Guarapari x Santo Antônio-ES ('1988-05-08', 'Primeira fase', '', '', '', '', 'emp')
+  ENTROU 1988 São Mateus x Colatina ('1988-05-08', 'Primeira fase', '', '', '', '', 'emp')
+  ENTROU 1998 Estrela do Norte x Comercial de Alegre ('1998-05-10', '2º Turno', '', '', '', '', 'awd')
+  ENTROU 1998 Estrela do Norte x Rio Branco de Venda Nova ('1998-04-05', '1º Turno', '', '', '', '', 'emp')
+  MUDOU 1998 Estrela do Norte x São Mateus [1998-03-18]: data:'1998-03-18'->''
+  ENTROU 1998 Estrela do Norte x Vitória-ES ('1998-05-06', '2º Turno', '', '', '', '', 'awd')
+  MUDOU 1998 Linhares EC x Aracruz [1998-03-18]: data:'1998-03-18'->''
+  ENTROU 1998 Mimosense x Comercial de Alegre ('1998-04-05', '1º Turno', '', '', '', '', 'emp')
+  MUDOU 1998 Rio Branco de Venda Nova x Mimosense [1998-03-18]: data:'1998-03-18'->''
+  ENTROU 1998 Rio Branco-ES x Comercial de Alegre ('1998-04-05', '1º Turno', '', '', '', '', 'awd')
+  ENTROU 1998 Rio Branco-ES x Linhares EC ('1998-04-25', '2º Turno', '', '', '', '', 'awd')
+  MUDOU 1998 Vitória-ES x Desportiva-ES [1998-03-18]: data:'1998-03-18'->''
+  MUDOU 2008 Jaguaré x Rio Branco-ES [2008-03-05]: data:'2008-03-05'->'2008-03-19'
+  MUDOU 2013 Real Noroeste x Aracruz [2013-05-06]: data:'2013-05-06'->'2013-05-01'
+  MUDOU 2014 Desportiva-ES x Vitória-ES [2014-03-26]: data:'2014-03-26'->'2014-02-22'
+  MUDOU 2022 Real Noroeste x Desportiva-ES [2022-02-09]: data:'2022-02-09'->'2022-02-02'
+  MUDOU 2024 Jaguaré x Porto Vitória [2024-01-20]: data:'2024-01-20'->'2024-01-23'
+  MUDOU 2024 Rio Branco de Venda Nova x Rio Branco-ES [2024-04-07]: fase:'Final'->'Semifinal'
+  MUDOU 2024 Rio Branco de Venda Nova x Vitória-ES [2024-03-31]: data:'2024-03-31'->'2024-04-30'
+  MUDOU 2024 Rio Branco-ES x Porto Vitória [2024-03-30]: data:'2024-03-30'->'2024-04-30'
+  MUDOU 2024 Rio Branco-ES x Rio Branco de Venda Nova [2024-04-13]: fase:'Final'->'Semifinal'
+  MUDOU 2024 Vitória-ES x Rio Branco de Venda Nova [2024-03-23]: data:'2024-03-23'->'2024-04-23'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (3335, {'normal': 3315, 'penalti': 11, 'contra': 8, 'falta': 1}, 0, 43) -> (3335, {'normal': 3291, 'penalti': 11, 'contra': 32, 'falta': 1}, 1, 17)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 28 (novos desde cbd8bd23: [('1998-04-05', 'Rio Branco de Venda Nova'), ('1998-04-05', 'Estrela do Norte'), ('1998-04-05', 'Rio Branco-ES'), ('1998-04-05', 'Comercial de Alegre')])
+
+##################### bra-to-1
+edições: 34 -> 34
+classificação:
+  2006 ajustes: {} -> {'Intercap': '-1'}
+  2008 ajustes: {} -> {'Alvorada-TO': '-6', 'Interporto': '-6'}
+  2009 rebaixados: [] -> ['Ipiranga-TO', 'Juventude-TO', 'Kaburé', 'Tocantins-TO']
+  2010 ajustes: {} -> {'Palmas': '-3'}
+  2016 rebaixados: [] -> ['Palmas']
+  2018 rebaixados: [] -> ['Paraíso']
+  2020 rebaixados: [] -> ['Atlético Cerrado', 'Sparta-TO']
+  2023 ajustes: {} -> {'Tocantins Miracema': '-3', 'União Atlético': '-4', 'Interporto': '-3'}
+  2023 ordem: [(5, 'União Atlético', 'Gurupi'), (6, 'Gurupi', 'União Atlético')]
+  2026 rebaixados: [] -> ['Guaraí', 'Palmas']
+partidas: 1874 -> 1874
+  MUDOU 2012 Gurupi x Palmas [2012-03-06]: data:'2012-03-06'->'2012-03-24'
+  MUDOU 2013 Interporto x Gurupi [2013-04-17]: data:'2013-04-17'->'2013-04-21'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1818, {'normal': 1680, 'penalti': 112, 'contra': 16, 'falta': 10}, 0, 6) -> (1818, {'normal': 1676, 'contra': 19, 'penalti': 113, 'falta': 10}, 2, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde cbd8bd23: [])
+
+##################### bra-ap-1
+edições: 81 -> 81
+classificação:
+  1973 ordem: [(7, 'Independente-AP', 'Trem'), (8, 'Trem', 'Independente-AP')]
+  1992 ajustes: {} -> {'Ypiranga-AP': '1'}
+  1993 ajustes: {} -> {'São José-AP': '1'}
+  1994 ajustes: {} -> {'Ypiranga-AP': '1'}
+  1995 ajustes: {} -> {'Independente-AP': '1', 'Amapá': '3'}
+  1998 ajustes: {} -> {'São Paulo-AP': '-3'}
+  1998 ordem: [(4, 'São Paulo-AP', 'Independente-AP'), (5, 'Independente-AP', 'Santos-AP'), (6, 'Santos-AP', 'São Paulo-AP')]
+  2002 ajustes: {} -> {'Ypiranga-AP': '2', 'Independente-AP': '2', 'Cristal': '1', 'São Paulo-AP': '1', 'Aliança-AP': '1'}
+  2007 rebaixados: ['Santos-AP', 'São Paulo-AP'] -> []
+  2024 rebaixados: [] -> ['Macapá', 'São Paulo-AP']
+  2026 rebaixados: [] -> ['Cristal', 'Macapá']
+partidas: 1371 -> 1376
+  1973 jogos/gols/sem-data: [30, 113, 0] -> [35, 113, 0]
+  ENTROU 1973 Amapá x Treze de Setembro ('1973-11-18', 'Primeira fase', '', '', '', '', 'awd')
+  ENTROU 1973 Macapá x Guarany-AP ('1973-11-18', 'Primeira fase', '', '', '', '', 'awd')
+  ENTROU 1973 São José-AP x Trem ('1973-11-18', 'Primeira fase', '', '', '', '', 'awd')
+  ENTROU 1973 Trem x Independente-AP ('1973-11-18', 'Primeira fase', '', '', '', '', 'awd')
+  ENTROU 1973 Ypiranga-AP x Independente-AP ('1973-11-18', 'Primeira fase', '', '', '', '', 'awd')
+  MUDOU 2014 Santana x Macapá [2014-03-12]: data:'2014-03-12'->'2014-04-12'
+  MUDOU 2016 Santos-AP x Macapá [2016-08-26]: data:'2016-08-26'->'2016-08-22'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1434, {'normal': 1314, 'contra': 26, 'penalti': 65, 'falta': 29}, 0, 18) -> (1434, {'normal': 1309, 'contra': 26, 'penalti': 69, 'falta': 30}, 11, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 6 (novos desde cbd8bd23: [('1973-11-18', 'Ypiranga-AP'), ('1973-11-18', 'Guarany-AP'), ('1973-11-18', 'Trem'), ('1973-11-18', 'Independente-AP')])

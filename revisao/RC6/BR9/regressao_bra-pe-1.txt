@@ -1,0 +1,51 @@
+### bra-pe-1: edições 112 -> 112
+  ED 1983 formato: '2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos' -> '2 grupos + mata-mata + 2 grupos + mata-mata + pontos corridos + mata-mata + pontos corridos'
+  CL 1936 3º: ['América-PE'] -> ['Náutico']
+  SIT 2019 América-PE: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2019 Flamengo-PE: '' -> 'rebaixado' (pos 10; obs 'punição de pontos (Wikipédia)')
+  SIT 2023 Belo Jardim: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 2023 Caruaru City: '' -> 'rebaixado' (pos 13; obs '')
+  SIT 2023 Íbis: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 2026 Jaguar: '' -> 'rebaixado' (pos 8; obs '')
+  RESUMO classificação: pódio mudou 1º 0, 2º 0, 3º 1; linhas com posição mudada 9; situações de rebaixado mudadas 6; ajustes mudados 5
+  AJ 1942 Great Western: ajuste 0 -> -1 (pontos 10; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 Sete de Setembro-PE: ajuste 0 -> -2 (pontos 4; obs 'punição de pontos (Wikipédia)')
+  AJ 1995 Destilaria: ajuste 0 -> -5 (pontos 20; obs 'punição de pontos (Wikipédia)')
+  AJ 2004 Sport: ajuste 0 -> -3 (pontos 31; obs 'punição de pontos (Wikipédia)')
+  AJ 2019 Flamengo-PE: ajuste 0 -> -13 (pontos -5; obs 'punição de pontos (Wikipédia)')
+  JOGOS: 9314 -> 9329
+  JOGO MUDOU (pen): 1983 [Fase final] 1983-12-18 Santa Cruz 1-1 Náutico  =>  1983 [Fase final] 1983-12-18 Santa Cruz 1-1 Náutico (pen 6-5)  | obs ''
+  JOGO MUDOU (data): 1986 [2º Turno/Grupo B] 1986-04-20 América-PE 2-1 Íbis  =>  1986 [2º Turno/Grupo B] 1986-04-23 América-PE 2-1 Íbis  | obs ''
+  JOGO MUDOU (pen): 1986 [3º Turno] 1986-08-06 Central 2-2 Santa Cruz  =>  1986 [3º Turno] 1986-08-06 Central 2-2 Santa Cruz (pen 4-5)  | obs ''
+  JOGO MUDOU (data): 2000 [Primeira fase] 2000-03-09 Santo Amaro-PE 3-2 Sport  =>  2000 [Primeira fase] 2000-03-01 Santo Amaro-PE 3-2 Sport  | obs ''
+  JOGO MUDOU (data): 2000 [Segunda fase] 2000-04-05 Santo Amaro-PE 2-2 Náutico  =>  2000 [Segunda fase] 2000-04-09 Santo Amaro-PE 2-2 Náutico  | obs ''
+  JOGO SAIU: 2000 [Segunda fase] 2000-04-23 Ferroviário Serra Talhada 0-3 Vitória das Tabocas
+  JOGO MUDOU (data): 2000 [Segunda fase] 2000-04-30 Ferroviário Serra Talhada 0-3 Santa Cruz  =>  2000 [Segunda fase] 2000-04-22 Ferroviário Serra Talhada 0-3 Santa Cruz  | obs ''
+  JOGO MUDOU (data): 2003 [Segunda fase] 2003-03-30 Itacuruba 3-3 Náutico  =>  2003 [Segunda fase] 2003-04-06 Itacuruba 3-3 Náutico  | obs ''
+  JOGO MUDOU (data): 2003 [Segunda fase] 2003-03-31 Sport 2-1 Santa Cruz  =>  2003 [Segunda fase] 2003-04-06 Sport 2-1 Santa Cruz  | obs ''
+  JOGO MUDOU (data+mando+placar): 2003 [Terceira fase] 2003-06-25 Santa Cruz 0-1 Náutico  =>  2003 [Terceira fase] 2003-06-24 Náutico 1-0 Santa Cruz  | obs ''
+  JOGO MUDOU (data+mando+placar): 2003 [Terceira fase] 2003-07-16 Náutico 1-0 Santa Cruz  =>  2003 [Terceira fase] 2003-07-15 Santa Cruz 0-1 Náutico  | obs ''
+  JOGO MUDOU (pen): 2016 [Semifinal] 2016-04-24 Salgueiro 1-0 Sport  =>  2016 [Semifinal] 2016-04-24 Salgueiro 1-0 Sport (pen 4-5)  | obs ''
+  JOGO MUDOU (data+pen): 2022 [Quartas de final] 2022-04-07 Sport 2-2 Salgueiro  =>  2022 [Quartas de final] 2022-04-06 Sport 2-2 Salgueiro (pen 2-4)  | obs ''
+  JOGO MUDOU (pen): 2022 [Semifinal] 2022-04-02 Náutico 0-0 Santa Cruz  =>  2022 [Semifinal] 2022-04-02 Náutico 0-0 Santa Cruz (pen 4-3)  | obs ''
+  JOGO MUDOU (pen): 2022 [Final] 2022-04-30 Retrô FC 0-1 Náutico  =>  2022 [Final] 2022-04-30 Retrô FC 0-1 Náutico (pen 2-4)  | obs ''
+  JOGO ENTROU: 1926 [Fase única] 1926-12-19 CS Pernambucano - Flamengo Recife {awd} | obs 'W.O.: vitória do CS Pernambucano'
+  JOGO ENTROU: 1926 [Fase única] 1926-12-26 Sport - Flamengo Recife {awd} | obs 'W.O.: vitória do Sport'
+  JOGO ENTROU: 1929 [Fase única] 1930-01-26 Náutico 0-1 Torre | obs ''
+  JOGO ENTROU: 1935 [Fase única] 1935-11-17 Sport - Flamengo Recife {awd} | obs 'W.O.: vitória do Sport'
+  JOGO ENTROU: 1936 [Fase única] 1936-10-24 Náutico - Flamengo Recife {awd} | obs 'W.O.: vitória do Náutico'
+  JOGO ENTROU: 1938 [Fase preliminar] 1938-04-13 Náutico - Flamengo Recife {awd} | obs 'W.O.: vitória do Náutico'
+  JOGO ENTROU: 1938 [Fase preliminar] 1938-05-08 Santa Cruz - Flamengo Recife {awd} | obs 'W.O.: vitória do Santa Cruz'
+  JOGO ENTROU: 1938 [Fase preliminar] 1938-06-29 Great Western - Flamengo Recife {awd} | obs 'W.O.: vitória do Great Western'
+  JOGO ENTROU: 1944 [3º Turno] 1944-12-28 Santa Cruz - Flamengo Recife {awd} | obs 'W.O.: vitória do Santa Cruz'
+  JOGO ENTROU: 1944 [3º Turno] 1945-01-07 Náutico - Flamengo Recife {awd} | obs 'W.O.: vitória do Náutico'
+  JOGO ENTROU: 1944 [3º Turno] 1945-01-11 Sport - Flamengo Recife {awd} | obs 'W.O.: vitória do Sport'
+  JOGO ENTROU: 1947 [1º Turno] 1947-11-09 Santa Cruz - Flamengo Recife {awd} | obs 'W.O.: vitória do Santa Cruz'
+  JOGO ENTROU: 1949 [1º Turno] 1949-06-23 Great Western - Flamengo Recife {awd} | obs 'W.O.: vitória do Great Western'
+  JOGO ENTROU: 1983 [1º Turno - Final] 1983-08-14 Náutico 1-1 Sport (pen 4-5) | obs ''
+  JOGO ENTROU: 1985 [1º Turno - Desempate/Grupo B] 1985-05-12 Ferroviário do Recife 0-1 Íbis {awd} | obs 'resultado 0-1 dado no tribunal; placar de campo 5-1; prel. Sport x Central'
+  JOGO ENTROU: 1989 [1º Turno] 1989-02-22 Central - Sete de Setembro-PE {awd} | obs 'W.O.: vitória do Sete de Setembro-PE'
+  RESUMO jogos: {'pen': 5, 'data': 6, 'saiu': 1, 'data+mando+placar': 2, 'data+pen': 1, 'entrou': 16}
+  VARR clube 2 jogos no dia NOVO: Santa Cruz 2000-04-22: 2000 [Segunda fase] 2000-04-22 Santa Cruz 7-1 Íbis ; 2000 [Segunda fase] 2000-04-22 Ferroviário Serra Talhada 0-3 Santa Cruz
+  RESUMO varredura: clube-dia com 2+ jogos 17 -> 18 (novos 1)
+  RESUMO datas vazias: 5 -> 5

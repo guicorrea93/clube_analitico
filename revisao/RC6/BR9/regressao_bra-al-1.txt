@@ -1,0 +1,125 @@
+### bra-al-1: edições 105 -> 105
+  ED 1987 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'pontos corridos + mata-mata'
+  CL 1940 3º: ['Santa Cruz-AL'] -> ['Vasco da Gama-AL']
+  CL 1988 3º: ['CSE'] -> ['ASA']
+  SIT 2006 Bom Jesus-AL: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 2018 CSE: '' -> 'rebaixado' (pos 8; obs '')
+  SIT 2018 Santa Rita: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2019 Dimensão Saúde: '' -> 'rebaixado' (pos 8; obs '')
+  SIT 2026 CSE: '' -> 'rebaixado' (pos 8; obs '')
+  RESUMO classificação: pódio mudou 1º 0, 2º 0, 3º 2; linhas com posição mudada 7; situações de rebaixado mudadas 5; ajustes mudados 13
+  AJ 1980 CRB: ajuste 0 -> 2 (pontos 59; obs 'punição de pontos (Wikipédia)')
+  AJ 1980 CSA: ajuste 0 -> 4 (pontos 54; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 CRB: ajuste 0 -> 2 (pontos 59; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 CSA: ajuste 0 -> 1 (pontos 42; obs 'punição de pontos (Wikipédia)')
+  AJ 1984 CRB: ajuste 0 -> 1 (pontos 15; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 CRB: ajuste 0 -> 1 (pontos 39; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 CSA: ajuste 0 -> 1 (pontos 36; obs 'punição de pontos (Wikipédia)')
+  AJ 1988 ASA: ajuste 0 -> 2 (pontos 63; obs 'punição de pontos (Wikipédia)')
+  AJ 1995 CRB: ajuste 0 -> 5 (pontos 135; obs 'punição de pontos (Wikipédia)')
+  AJ 1995 CSA: ajuste 0 -> 2 (pontos 95; obs 'punição de pontos (Wikipédia)')
+  AJ 2004 Capela: ajuste 0 -> -1 (pontos 4; obs 'punição de pontos (Wikipédia)')
+  AJ 2011 Ipanema-AL: ajuste 0 -> -3 (pontos 7; obs 'punição de pontos (Wikipédia)')
+  AJ 2022 Jaciobá: ajuste 0 -> -3 (pontos 1; obs 'punição de pontos (Wikipédia)')
+  JOGOS: 3920 -> 3927
+  JOGO MUDOU (placar): 1983 [Final] 1983-09-07 CRB 1-1 CSA  =>  1983 [Final] 1983-09-07 CRB 4-2 CSA  | obs 'aet 3-1; 90 minutos: 1-1; prorrogação: 3-1'
+  JOGO MUDOU (data): 1997 [1º Turno] 1997-03-26 Comercial-AL 0-0 ASA  =>  1997 [1º Turno] 1997-03-09 Comercial-AL 0-0 ASA  | obs ''
+  JOGO MUDOU (data): 1997 [1º Turno - Final] sem-data CRB 0-1 CSA  =>  1997 [1º Turno - Final] 1997-06-14 CRB 0-1 CSA  | obs ''
+  JOGO MUDOU (data): 1997 [1º Turno - Final] sem-data CSA 1-1 CRB  =>  1997 [1º Turno - Final] 1997-06-18 CSA 1-1 CRB  | obs ''
+  JOGO SAIU: 1997 [2º Turno - Semifinal] 1997-05-28 CRB 1-0 ASA
+  JOGO MUDOU (data): 1997 [2º Turno - Semifinal] 1997-05-28 Comercial-AL 2-0 ASA  =>  1997 [2º Turno - Semifinal] 1997-06-01 Comercial-AL 2-0 ASA  | obs ''
+  JOGO MUDOU (data): 1997 [2º Turno - Semifinal] 1997-06-14 CRB 1-0 CSA  =>  1997 [2º Turno - Semifinal] 1997-05-28 CRB 1-0 CSA  | obs ''
+  JOGO MUDOU (data): 1997 [2º Turno - Semifinal] 1997-06-18 CSA 1-2 CRB  =>  1997 [2º Turno - Semifinal] 1997-06-02 CSA 1-2 CRB  | obs ''
+  JOGO MUDOU (data+mando): 1998 [Final] sem-data CSA 2-2 CRB  =>  1998 [Final] 1998-06-21 CRB 2-2 CSA  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-05-25 ASA 0-1 CSE  =>  1999 [Semifinal] 1999-05-30 ASA 0-1 CSE  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-05-25 Sporting FC 1-0 Jaciobá  =>  1999 [Semifinal] 1999-05-30 Sporting FC 1-0 Jaciobá  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-05-25 Corinthians-AL 1-2 Miguelense  =>  1999 [Semifinal] 1999-05-30 Corinthians-AL 1-2 Miguelense  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-05-25 Murici 0-0 Capela  =>  1999 [Semifinal] 1999-05-30 Murici 0-0 Capela  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-05-25 CRB 3-3 Zumbi  =>  1999 [Semifinal] 1999-05-30 CRB 3-3 Zumbi  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-05-25 Comercial-AL 1-3 CSA  =>  1999 [Semifinal] 1999-05-30 Comercial-AL 1-3 CSA  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-07-01 Miguelense 2-0 CSE  =>  1999 [Semifinal] 1999-07-10 Miguelense 2-0 CSE  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-07-01 Capela 1-1 Comercial-AL  =>  1999 [Semifinal] 1999-07-10 Capela 1-1 Comercial-AL  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-07-01 Jaciobá 1-1 Corinthians-AL  =>  1999 [Semifinal] 1999-07-10 Jaciobá 1-1 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-07-01 Sporting FC 1-1 Zumbi  =>  1999 [Semifinal] 1999-07-10 Sporting FC 1-1 Zumbi  | obs ''
+  JOGO MUDOU (data): 1999 [Semifinal] 1999-07-01 CSA 0-0 CRB  =>  1999 [Semifinal] 1999-07-10 CSA 0-0 CRB  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-04-18 Murici 2-0 Corinthians-AL  =>  2001 [Primeira fase] 2001-04-22 Murici 2-0 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-04-18 ASA 2-1 Miguelense  =>  2001 [Primeira fase] 2001-04-22 ASA 2-1 Miguelense  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-04-18 Penedense 0-0 CRB  =>  2001 [Primeira fase] 2001-04-22 Penedense 0-0 CRB  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-04-18 Capela 0-4 Murici  =>  2001 [Primeira fase] 2001-04-29 Capela 0-4 Murici  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-04-18 CRB 0-1 ASA  =>  2001 [Primeira fase] 2001-04-29 CRB 0-1 ASA  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-09 Capela 2-0 Penedense  =>  2001 [Primeira fase] 2001-05-13 Capela 2-0 Penedense  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-09 Murici 0-1 ASA  =>  2001 [Primeira fase] 2001-05-13 Murici 0-1 ASA  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-09 Miguelense 2-1 CRB  =>  2001 [Primeira fase] 2001-05-13 Miguelense 2-1 CRB  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Miguelense 3-1 Penedense  =>  2001 [Primeira fase] 2001-06-03 Miguelense 3-1 Penedense  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Capela 1-1 Corinthians-AL  =>  2001 [Primeira fase] 2001-06-03 Capela 1-1 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Murici 1-3 CRB  =>  2001 [Primeira fase] 2001-06-03 Murici 1-3 CRB  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Corinthians-AL 2-1 Murici  =>  2001 [Primeira fase] 2001-06-10 Corinthians-AL 2-1 Murici  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Miguelense 1-1 ASA  =>  2001 [Primeira fase] 2001-06-10 Miguelense 1-1 ASA  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 CRB 1-3 Penedense  =>  2001 [Primeira fase] 2001-06-10 CRB 1-3 Penedense  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Murici 1-0 Capela  =>  2001 [Primeira fase] 2001-06-17 Murici 1-0 Capela  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 ASA 1-0 CRB  =>  2001 [Primeira fase] 2001-06-17 ASA 1-0 CRB  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 CSA 1-1 Miguelense  =>  2001 [Primeira fase] 2001-06-17 CSA 1-1 Miguelense  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Penedense 1-0 Murici  =>  2001 [Primeira fase] 2001-06-24 Penedense 1-0 Murici  | obs ''
+  JOGO MUDOU (data): 2001 [Primeira fase] 2001-05-27 Capela 2-1 Miguelense  =>  2001 [Primeira fase] 2001-06-24 Capela 2-1 Miguelense  | obs ''
+  JOGO MUDOU (data): 2001 [Segunda fase] 2001-05-27 Corinthians-AL 1-0 ASA  =>  2001 [Segunda fase] 2001-06-28 Corinthians-AL 1-0 ASA  | obs ''
+  JOGO MUDOU (data): 2001 [Segunda fase] 2001-05-27 Penedense 1-1 Corinthians-AL  =>  2001 [Segunda fase] 2001-07-01 Penedense 1-1 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 2001 [Segunda fase] 2001-05-28 Penedense 1-0 CSA  =>  2001 [Segunda fase] 2001-07-08 Penedense 1-0 CSA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-12 CSE 1-5 ASA  =>  2003 [Primeira fase] 2003-02-16 CSE 1-5 ASA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-12 Murici 2-1 CSA  =>  2003 [Primeira fase] 2003-02-16 Murici 2-1 CSA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-12 Corinthians-AL 2-2 Bom Jesus-AL  =>  2003 [Primeira fase] 2003-02-16 Corinthians-AL 2-2 Bom Jesus-AL  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-12 Capela 1-2 CRB  =>  2003 [Primeira fase] 2003-02-16 Capela 1-2 CRB  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-14 CSE 1-0 Murici  =>  2003 [Primeira fase] 2003-02-09 CSE 1-0 Murici  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-14 Corinthians-AL 2-0 ASA  =>  2003 [Primeira fase] 2003-02-09 Corinthians-AL 2-0 ASA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-14 CSA 1-0 CRB  =>  2003 [Primeira fase] 2003-02-09 CSA 1-0 CRB  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-02-14 Capela 0-0 Bom Jesus-AL  =>  2003 [Primeira fase] 2003-02-09 Capela 0-0 Bom Jesus-AL  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 CSE 1-1 Bom Jesus-AL  =>  2003 [Primeira fase] 2003-02-23 CSE 1-1 Bom Jesus-AL  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 CRB 4-2 Murici  =>  2003 [Primeira fase] 2003-02-23 CRB 4-2 Murici  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 Capela 1-0 Corinthians-AL  =>  2003 [Primeira fase] 2003-02-23 Capela 1-0 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 ASA 3-0 CSA  =>  2003 [Primeira fase] 2003-02-23 ASA 3-0 CSA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 Corinthians-AL 2-0 CSE  =>  2003 [Primeira fase] 2003-03-06 Corinthians-AL 2-0 CSE  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 Murici 0-0 Capela  =>  2003 [Primeira fase] 2003-03-06 Murici 0-0 Capela  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 CRB 0-1 ASA  =>  2003 [Primeira fase] 2003-03-06 CRB 0-1 ASA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 Bom Jesus-AL 2-0 CSA  =>  2003 [Primeira fase] 2003-03-06 Bom Jesus-AL 2-0 CSA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 Murici 4-0 CSE  =>  2003 [Primeira fase] 2003-03-09 Murici 4-0 CSE  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 ASA 1-1 Corinthians-AL  =>  2003 [Primeira fase] 2003-03-09 ASA 1-1 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 CRB 4-2 CSA  =>  2003 [Primeira fase] 2003-03-09 CRB 4-2 CSA  | obs ''
+  JOGO MUDOU (data): 2003 [Primeira fase] 2003-03-01 Bom Jesus-AL 1-0 Capela  =>  2003 [Primeira fase] 2003-03-09 Bom Jesus-AL 1-0 Capela  | obs ''
+  JOGO MUDOU (data): 2004 [Final] 2004-05-15 Corinthians-AL 2-0 Coruripe  =>  2004 [Final] 2004-05-09 Corinthians-AL 2-0 Coruripe  | obs ''
+  JOGO MUDOU (data): 2008 [1º Turno - Final] 2008-03-02 ASA 1-2 Corinthians-AL  =>  2008 [1º Turno - Final] 2008-02-27 ASA 1-2 Corinthians-AL  | obs ''
+  JOGO MUDOU (data): 2008 [1º Turno - Final] 2008-03-09 Corinthians-AL 0-3 ASA  =>  2008 [1º Turno - Final] 2008-03-03 Corinthians-AL 0-3 ASA  | obs ''
+  JOGO MUDOU (data): 2008 [2º Turno - Semifinal] 2008-04-16 CRB 1-1 ASA  =>  2008 [2º Turno - Semifinal] 2008-04-09 CRB 1-1 ASA  | obs ''
+  JOGO MUDOU (data): 2008 [2º Turno - Semifinal] 2008-04-16 Coruripe 1-2 CSA  =>  2008 [2º Turno - Semifinal] 2008-04-09 Coruripe 1-2 CSA  | obs ''
+  JOGO MUDOU (data): 2008 [2º Turno - Final] 2008-04-23 CSA 3-0 ASA  =>  2008 [2º Turno - Final] 2008-04-16 CSA 3-0 ASA  | obs ''
+  JOGO MUDOU (data): 2008 [2º Turno - Final] 2008-04-27 ASA 1-2 CSA  =>  2008 [2º Turno - Final] 2008-04-20 ASA 1-2 CSA  | obs ''
+  JOGO MUDOU (data): 2009 [1º Turno] 2009-01-14 Corinthians-AL 2-1 Ipanema-AL  =>  2009 [1º Turno] 2009-01-18 Corinthians-AL 2-1 Ipanema-AL  | obs ''
+  JOGO MUDOU (data): 2009 [2º Turno] 2009-04-03 CSA 1-2 CRB  =>  2009 [2º Turno] 2009-04-11 CSA 1-2 CRB  | obs 'ano da data da página trocado (2008-04-11)'
+  JOGO MUDOU (data): 2009 [2º Turno - Final] 2009-05-24 ASA 2-2 Coruripe  =>  2009 [2º Turno - Final] 2009-05-17 ASA 2-2 Coruripe  | obs 'ano da data da página trocado (2008-05-17)'
+  JOGO MUDOU (pen): 2012 [1º Turno - Final] 2012-03-03 CRB 2-2 ASA  =>  2012 [1º Turno - Final] 2012-03-03 CRB 2-2 ASA (pen 4-2)  | obs ''
+  JOGO MUDOU (data): 2013 [Semifinal] 2013-04-03 CEO 1-2 ASA  =>  2013 [Semifinal] 2013-03-17 CEO 1-2 ASA  | obs ''
+  JOGO MUDOU (placar): 2013 [Semifinal] 2013-05-04 CRB 1-1 CEO  =>  2013 [Semifinal] 2013-05-04 CRB 2-1 CEO  | obs 'aet 1-0; 90 minutos: 1-1; prorrogação: 1-0'
+  JOGO MUDOU (placar): 2013 [Semifinal] 2013-05-05 CSA 0-1 ASA  =>  2013 [Semifinal] 2013-05-05 CSA 1-1 ASA  | obs 'aet 1-0; 90 minutos: 0-1; prorrogação: 1-0'
+  JOGO MUDOU (pen): 2013 [Final] 2013-05-18 CRB 0-1 CSA  =>  2013 [Final] 2013-05-18 CRB 0-1 CSA (pen 4-3)  | obs 'aet 0-0'
+  JOGO MUDOU (data): 2015 [Semifinal] 2015-04-17 ASA 2-0 Murici  =>  2015 [Semifinal] 2015-03-08 ASA 2-0 Murici  | obs ''
+  JOGO MUDOU (data): 2016 [Primeira fase] 2016-02-28 Ipanema-AL 0-2 CSA  =>  2016 [Primeira fase] 2016-02-24 Ipanema-AL 0-2 CSA  | obs ''
+  JOGO MUDOU (data): 2016 [Primeira fase] 2016-03-06 ASA 3-1 Penedense  =>  2016 [Primeira fase] 2016-03-02 ASA 3-1 Penedense  | obs ''
+  JOGO MUDOU (data): 2017 [Primeira fase] 2017-03-19 CSA 3-0 Coruripe  =>  2017 [Primeira fase] 2017-03-15 CSA 3-0 Coruripe  | obs ''
+  JOGO MUDOU (data): 2017 [Quarta fase] 2017-05-04 ASA 3-0 Murici  =>  2017 [Quarta fase] 2017-04-29 ASA 3-0 Murici  | obs ''
+  JOGO MUDOU (pen): 2025 [Semifinal] 2025-02-22 CSA 1-0 ASA  =>  2025 [Semifinal] 2025-02-22 CSA 1-0 ASA (pen 2-3)  | obs 'Robinho'
+  JOGO ENTROU: 1927 [Fase única] 1927-09-11 CRB - Flamengo-AL {awd} | obs 'W.O.: vitória do CRB'
+  JOGO ENTROU: 1927 [Fase única] 1927-09-11 Tiradentes-AL - Flamengo-AL {awd} | obs 'W.O.: vitória do Tiradentes-AL'
+  JOGO ENTROU: 1940 [2º Turno] sem-data Barroso 0-2 Nordeste {awd} | obs 'resultado 0-2 dado no tribunal; W.O.'
+  JOGO ENTROU: 1973 [3º Turno] sem-data CSA 1-0 CRB | obs ''
+  JOGO ENTROU: 1983 [Fase final] 1983-08-31 CSA - ASA {awd} | obs 'placar desconhecido: vitória do CSA (a página diz só quem venceu; conta como vitória sem gols, como o W.O.'
+  JOGO ENTROU: 1987 [1º Turno - Final] 1987-04-30 ASA 1-1 CSE (pen 4-5) | obs 'aet 0-0; 1. Turno - CSE Campeão'
+  JOGO ENTROU: 1987 [2º Turno - Final] 1987-07-01 ASA 0-0 CRB (pen 3-4) | obs 'aet 0-0; 2. Turno - CRB Campeão'
+  JOGO ENTROU: 1988 [Fase final] 1988-11-27 São Domingos - CSE {awd} | obs 'W.O.: vitória do São Domingos'
+  RESUMO jogos: {'placar': 3, 'data': 75, 'saiu': 1, 'data+mando': 1, 'pen': 3, 'entrou': 8}
+  VARR clube 2 jogos no dia NOVO: ASA 2008-04-20: 2008 [2º Turno - Semifinal] 2008-04-20 ASA 2-2 CRB ; 2008 [2º Turno - Final] 2008-04-20 ASA 1-2 CSA
+  VARR clube 2 jogos no dia NOVO: CRB 1927-09-11: 1927 [Fase única] 1927-09-11 CRB 6-0 Barroso ; 1927 [Fase única] 1927-09-11 CRB - Flamengo-AL {awd}
+  VARR clube 2 jogos no dia NOVO: CSA 2008-04-20: 2008 [2º Turno - Semifinal] 2008-04-20 CSA 1-1 Coruripe ; 2008 [2º Turno - Final] 2008-04-20 ASA 1-2 CSA
+  VARR clube 2 jogos no dia NOVO: Corinthians-AL 2004-05-09: 2004 [Final] 2004-05-09 Coruripe 3-2 Corinthians-AL ; 2004 [Final] 2004-05-09 Corinthians-AL 2-0 Coruripe
+  VARR clube 2 jogos no dia NOVO: Coruripe 2004-05-09: 2004 [Final] 2004-05-09 Coruripe 3-2 Corinthians-AL ; 2004 [Final] 2004-05-09 Corinthians-AL 2-0 Coruripe
+  VARR clube 2 jogos no dia NOVO: Flamengo-AL 1927-09-11: 1927 [Fase única] 1927-09-11 CRB - Flamengo-AL {awd} ; 1927 [Fase única] 1927-09-11 Tiradentes-AL - Flamengo-AL {awd}
+  VARR par repetido no dia NOVO: 2004 2004-05-09 ['Corinthians-AL', 'Coruripe'] x2
+  RESUMO varredura: clube-dia com 2+ jogos 63 -> 30 (novos 6)
+  RESUMO datas vazias: 274 -> 273

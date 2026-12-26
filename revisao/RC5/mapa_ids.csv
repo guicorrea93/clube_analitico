@@ -239,3 +239,60 @@ RC5-237,AF8-N03,nga-1,baixa,coleta-africa
 RC5-238,AF8-N04,tan-1; nga-1; tun-1,baixa,coleta-africa
 RC5-239,AF8-N05,ang-1,baixa,coleta-africa
 RC5-240,AF8-N06,alg-1; cod-1; sdn-1; gha-1; tan-1,baixa,coleta-africa
+RC5-241,BR10-N01,bra-serie-c,media,coleta-brasil
+RC5-242,BR10-N02,bra-serie-d,baixa,coleta-brasil
+RC5-243,BR10-N03,bra-copa-do-brasil,baixa,coleta-brasil
+RC5-244,BR10-N04,bra-copa-do-brasil,baixa,coleta-brasil
+RC5-245,OC9-N01,tah-1,media,coleta-oceania
+RC5-246,OC9-N02,"varias (tah-1, tah-2)",media,coleta-oceania
+RC5-247,OC9-N03,tah-1,media,coleta-oceania
+RC5-248,OC9-N04,"varias (tah-1, tah-2, tah-copa)",baixa,coleta-oceania
+RC5-249,OC9-N05,"varias (tah-1, tah-2, tah-copa)",baixa,coleta-oceania
+RC5-250,OC9-N06,tah-1,baixa,coleta-oceania
+RC5-251,OC9-N07,"varias (tah-1, tah-copa)",baixa,coleta-oceania
+RC5-252,OC9-N08,nzl-1,baixa,coleta-oceania
+RC5-253,OC9-N09,"varias (tah-1, tah-2)",baixa,coleta-oceania
+RC5-254,BR7-N01,bra-df-1,media,coleta-brasil
+RC5-255,BR7-N02,bra-df-1,media,coleta-brasil
+RC5-256,BR7-N03,bra-ms-1,media,coleta-brasil
+RC5-257,BR7-N04,bra-ro-1,baixa,coleta-brasil
+RC5-258,BR7-N05,bra-rr-1,baixa,coleta-brasil
+RC5-259,BR7-N06,bra-df-1,baixa,coleta-brasil
+RC5-260,BR7-N07,bra-ms-1,baixa,coleta-brasil
+RC5-261,BR8-N01,bra-ap-1,media,coleta-brasil
+RC5-262,BR8-N02,bra-es-1,media,coleta-brasil
+RC5-263,BR8-N03,bra-es-1,media,coleta-brasil
+RC5-264,BR8-N04,bra-es-1,media,coleta-brasil
+RC5-265,BR8-N05,bra-ac-1,baixa,coleta-brasil
+RC5-266,BR8-N06,bra-ap-1,baixa,coleta-brasil
+RC5-267,BR8-N07,bra-pi-1,baixa,coleta-brasil
+RC5-268,BR8-N08,bra-es-1,baixa,coleta-brasil
+RC5-269,BR9-N01,bra-sc-1,alta,coleta-brasil
+RC5-270,BR9-N02,bra-sp-1,media,coleta-brasil
+RC5-271,BR9-N03,bra-sp-1,baixa,coleta-brasil
+RC5-272,BR9-N04,bra-am-1,media,coleta-brasil
+RC5-273,BR9-N05,bra-pa-1,media,coleta-brasil
+RC5-274,BR9-N06,bra-pe-1,media,coleta-brasil
+RC5-275,BR9-N07,bra-sp-1,media,coleta-brasil
+RC5-276,BR9-N08,bra-rj-1,baixa,coleta-brasil
+RC5-277,BR9-N09,bra-rs-1,baixa,coleta-brasil
+RC5-278,BR9-N10,bra-ba-1,baixa,coleta-brasil
+RC5-279,BR9-N11,bra-al-1,baixa,coleta-brasil
+RC5-280,BR9-N12,bra-mg-1,baixa,coleta-brasil
+RC5-281,BR9-N13,bra-sc-1,media,coleta-brasil
+RC5-282,BR9-N14,bra-rj-1,baixa,coleta-brasil
+RC5-283,BR6-N01,bra-se-1,media,coleta-brasil
+RC5-284,BR6-N02,bra-pb-1,media,coleta-brasil
+RC5-285,BR6-N03,bra-rn-1,media,coleta-brasil
+RC5-286,BR6-N04,bra-rn-1,media,coleta-brasil
+RC5-287,BR6-N05,bra-se-1,media,coleta-brasil
+RC5-288,BR6-N06,bra-se-1,media,coleta-brasil
+RC5-289,BR6-N07,bra-rn-1,media,coleta-brasil
+RC5-290,BR6-N08,bra-pb-1,baixa,coleta-brasil
+RC5-291,BR6-N09,bra-rn-1,baixa,coleta-brasil
+RC5-292,BR6-N10,bra-se-1,baixa,coleta-brasil
+RC5-293,BR6-N11,bra-pb-1,baixa,coleta-brasil
+RC5-294,BR6-N12,bra-ma-1,baixa,coleta-brasil
+RC5-295,BR6-N13,bra-ma-1,baixa,coleta-brasil
+RC5-296,BR6-N14,bra-ma-1,baixa,coleta-brasil
+RC5-297,BR6-N15,bra-pb-1,baixa,coleta-brasil

@@ -1,0 +1,203 @@
+tah-1 conferidos na pagina 835
+tah-1 data FTF != pacote 18
+tah-1 gols >95 min em liga 5
+tah-1 gols FTF 4316
+tah-1 gols com acrescimo na FTF (perdido) 73
+tah-1 jogos com gols FTF 835
+tah-1 jogos com gols fora da ordem do minuto 461
+tah-1 jogos com |ftf: e 0-0 15
+tah-1 orientacao igual 826
+tah-1 orientacao invertido 8
+tah-2 conferidos na pagina 860
+tah-2 gols >95 min em liga 3
+tah-2 gols FTF 4442
+tah-2 gols com acrescimo na FTF (perdido) 21
+tah-2 jogos com gols FTF 860
+tah-2 orientacao igual 855
+tah-copa conferidos na pagina 186
+tah-copa gols FTF 967
+tah-copa gols com acrescimo na FTF (perdido) 17
+tah-copa jogos com gols FTF 186
+tah-copa jogos com gols fora da ordem do minuto 93
+tah-copa jogos com |ftf: e 0-0 1
+tah-copa orientacao igual 184
+tah-copa orientacao invertido 2
+achados: 11
+   ('tah-1', '2018/19', '2019-02-02', 'AS Tefana', 'AS Tiare Tahiti', "gols != resumo FTF 8067: m=[('alvinjtehau', 88), ('alvinjtehau', 88)] v=[('hiriaguilloux', 80), ('virituatiaiho', 72)] ftf1=[('alvinjtehau', 88), ('alvinjtehau', 88), ('virituatiaiho', 72)] ftf2=[('hiriaguilloux', 80), ('tevairoatehuritaua', 9)]")
+   ('tah-1', '2018/19', '2019-02-02', 'AS Tefana', 'AS Tiare Tahiti', 'placar negativo na cronologia FTF 8067')
+   ('tah-2', '2016/17', '2016-10-01', 'AS Papenoo', 'AS Aorai', "gols != resumo FTF 3947: m=[] v=[('josueiotuaahlo', 37), ('miltonjean', 24), ('romainclaudealainhervecourtade', 64), ('valdanokohumoetini', 46)] ftf1=[('miltonjean', 24)] ftf2=[('josueiotuaahlo', 6), ('josueiotuaahlo', 37), ('romainclaudealainhervecourtade', 64), ('valdanokohumoetini', 46)]")
+   ('tah-2', '2016/17', '2016-10-01', 'AS Papenoo', 'AS Aorai', 'placar negativo na cronologia FTF 3947')
+   ('tah-2', '2019/20', '2020-01-31', 'AS Tefana B', 'AS Papara', "gols != resumo FTF 10342: m=[('takaischmit', 21), ('tauariiani', 55), ('teviaraijordan', 47)] v=[('noahtautugabrielaussillous', 15)] ftf1=[('noahtautugabrielaussillous', 15), ('takaischmit', 21), ('tauariiani', 55), ('teviaraijordan', 47)] ftf2=[]")
+   ('tah-2', '2019/20', '2020-03-07', 'AS Mataiea', 'AS Papara', "gols != resumo FTF 10577: m=[('alexistcheou', 66), ('amaiteraidoom', 16), ('amaiteraidoom', 24), ('amaiteraidoom', 43), ('amaiteraidoom', 57), ('amaiteraidoom', 60), ('amaiteraidoom', 90), ('heimoanazaveroni', 73), ('marcelpaariotare', 71), ('tamatoabarrystamtauihara', 30)] v=[('amaiteraidoom', 16), ('tiniraufaua', 91)] ftf1=[('alexistcheou', 66), ('amaiteraidoom', 16), ('amaiteraidoom', 16), ('amaiteraidoom', 24), ('amaiteraidoom', 43), ('amaiteraidoom', 57), ('amaiteraidoom', 60), ('amaiteraidoom', 90), ('heimoanazaveroni', 73), ('marcelpaariotare', 71), ('tamatoabarrystamtauihara', 30)] ftf2=[('frederictakamoana', 9), ('tiniraufaua', 91)]")
+   ('tah-2', '2019/20', '2020-03-07', 'AS Mataiea', 'AS Papara', 'placar negativo na cronologia FTF 10577')
+   ('tah-2', '2022/23', '2023-05-12', 'AS Mataiea', 'AS Vénus B', "gols != resumo FTF 14717: m=[('bryanmatoariiaravabernardino', 90), ('tunuipihaatae', 25), ('tunuipihaatae', 29), ('tunuipihaatae', 35), ('tunuipihaatae', 35), ('tunuipihaatae', 47), ('tunuipihaatae', 49)] v=[('marcelpaariotare', 19)] ftf1=[('bryanmatoariiaravabernardino', 90), ('marcelpaariotare', 19), ('tunuipihaatae', 25), ('tunuipihaatae', 29), ('tunuipihaatae', 35), ('tunuipihaatae', 35), ('tunuipihaatae', 47), ('tunuipihaatae', 49)] ftf2=[('raiteakennymaihi', 7)]")
+   ('tah-2', '2022/23', '2023-05-12', 'AS Mataiea', 'AS Vénus B', 'placar negativo na cronologia FTF 14717')
+   ('tah-2', '2025/26', '2025-12-12', 'AS Arue', 'AS Tefana B', "gols != resumo FTF 20514: m=[('juliendeclercq', 42), ('raimanaariitemarii', 73), ('tamateavahitete', 79)] v=[] ftf1=[('raimanaariitemarii', 73), ('tamateavahitete', 79)] ftf2=[('juliendeclercq', 42), ('tangihiahauata', 38)]")
+   ('tah-2', '2025/26', '2025-12-12', 'AS Arue', 'AS Tefana B', 'placar negativo na cronologia FTF 20514')
+== pares FTF -> pacote tah-1
+    AORAI -> {'AS Aorai': 6}
+    ARUE -> {'AS Arue': 22}
+    AS AORAI -> {'AS Aorai': 22}
+    AS ARUE -> {'AS Arue': 36}
+    AS CENTRAL -> {'Central Sport': 67}
+    AS CENTRAL SPORT -> {'Central Sport': 75}
+    AS DRAGON -> {'AS Dragon': 141}
+    AS EXCELSIOR -> {'AS Excelsior': 41}
+    AS J.T -> {'AS Jeunes Tahitiens': 12}
+    AS JEUNES TAHITIENS -> {'AS Jeunes Tahitiens': 32}
+    AS JT -> {'AS Jeunes Tahitiens': 26}
+    AS MANU URA -> {'AS Manu-Ura': 99}
+    AS MATAIEA -> {'AS Mataiea': 32}
+    AS MIRA -> {'AS Mira': 24}
+    AS OLYMPIC MAHINA -> {'AS Olympic Mahina': 13}
+    AS OM -> {'AS Olympic Mahina': 12}
+    AS PAPENOO -> {'AS Papenoo': 10}
+    AS PIRAE -> {'AS Pirae': 143}
+    AS PUEU -> {'AS Taravao AC': 79}
+    AS PUNARUU -> {'AS Tamarii Punaruu': 23}
+    AS T.TAHITI -> {'AS Tiare Tahiti': 25}
+    AS TAC -> {'AS Taravao AC': 14}
+    AS TAIARAPU FC -> {'AS Taiarapu': 91}
+    AS TAMARII PUNARUU -> {'AS Tamarii Punaruu': 65}
+    AS TAMARII TEMANAVA -> {'AS Tamarii Temanava': 37}
+    AS TEFANA -> {'AS Tefana': 143}
+    AS TIARE TAHITI -> {'AS Tiare Tahiti': 43}
+    AS VENUS -> {'AS Vénus': 144}
+    CENTRAL -> {'Central Sport': 23}
+    DRAGON -> {'AS Dragon': 23}
+    MANU URA -> {'AS Manu-Ura': 27}
+    OM -> {'AS Olympic Mahina': 22}
+    PIRAE -> {'AS Pirae': 22}
+    TAIARAPU FC -> {'AS Taiarapu': 31}
+    TEFANA -> {'AS Tefana': 22}
+    VENUS -> {'AS Vénus': 21}
+== pares FTF -> pacote tah-2
+    AORAI -> {'AS Aorai': 19}
+    ARUE -> {'AS Arue': 36}
+    AS ARUE -> {'AS Arue': 102}
+    AS CENTRAL 2 -> {'Central Sport B': 5}
+    AS CENTRAL SPORT 2 -> {'Central Sport B': 47}
+    AS DRAGON 2 -> {'AS Dragon B': 36}
+    AS EXCELSIOR -> {'AS Excelsior': 107}
+    AS EXCELSIOR 2 -> {'AS Excelsior B': 15}
+    AS EXCLESIOR -> {'AS Excelsior': 15}
+    AS HITIA'A FC -> {'AS Hitiaa': 16}
+    AS JEUNES TAHITIENS -> {'AS Jeunes Tahitiens': 35}
+    AS JT -> {'AS Jeunes Tahitiens': 21}
+    AS MANU URA -> {'AS Manu-Ura': 66}
+    AS MANU URA 2 -> {'AS Manu-Ura B': 16}
+    AS MATAIEA -> {'AS Mataiea': 64}
+    AS MATAIEA 2 -> {'AS Mataiea B': 15}
+    AS MIRA -> {'AS Mira': 13}
+    AS OL.MAHINA -> {'AS Olympic Mahina': 38}
+    AS OLYMPIC DE MAHINA 2 -> {'AS Olympic Mahina B': 18}
+    AS OLYMPIC MAHINA -> {'AS Olympic Mahina': 1}
+    AS OM -> {'AS Olympic Mahina': 20}
+    AS OM 2 -> {'AS Olympic Mahina B': 15}
+    AS PAPARA -> {'AS Papara': 16}
+    AS PAPARA FC -> {'AS Papara': 30}
+    AS PAPENOO -> {'AS Papenoo': 107}
+    AS PAPENOO FC -> {'AS Papenoo': 40}
+    AS PIRAE 2 -> {'AS Pirae B': 15}
+    AS PUEU -> {'AS Taravao AC': 22}
+    AS PUNARUU -> {'AS Tamarii Punaruu': 52}
+    AS TAC -> {'AS Taravao AC': 21}
+    AS TAIARAPU FC -> {'AS Taiarapu': 19}
+    AS TAIARAPU FC 2 -> {'AS Taiarapu B': 30}
+    AS TAIARAPU FC B -> {'AS Taiarapu B': 20}
+    AS TAMARII PUNARUU -> {'AS Tamarii Punaruu': 24}
+    AS TAMARII PUNARUU 2 -> {'AS Tamarii Punaruu B': 74}
+    AS TEFANA -> {'AS Tefana B': 35}
+    AS TEFANA 2 -> {'AS Tefana B': 95}
+    AS TEFANA B -> {'AS Tefana B': 20}
+    AS TEMANAVA -> {'AS Tamarii Temanava': 19}
+    AS TFC -> {'AS Taiarapu': 27}
+    AS VAIETE -> {'AS Vaiete': 57}
+    AS VENUS 2 -> {'AS Vénus B': 81}
+    EXCELSIOR -> {'AS Excelsior': 17}
+    JT -> {'AS Jeunes Tahitiens': 41}
+    PAPENOO -> {'AS Papenoo': 13}
+    TAIARAPU FC -> {'AS Taiarapu B': 18}
+    TAIARAPU FC B -> {'AS Taiarapu B': 20}
+    TAMARII PUNARUU -> {'AS Tamarii Punaruu': 17}
+    TEFANA -> {'AS Tefana B': 20}
+    TEFANA B -> {'AS Tefana B': 22}
+    VAIETE -> {'AS Vaiete': 18}
+== pares FTF -> pacote tah-copa
+    AS AORAI -> {'AS Aorai': 4}
+    AS ARUE -> {'AS Arue': 12}
+    AS CENTRAL -> {'Central Sport': 16}
+    AS CENTRAL SPORT -> {'Central Sport': 4}
+    AS DRAGON -> {'AS Dragon': 27}
+    AS EXCELSIOR -> {'AS Excelsior': 9}
+    AS HITIA'A -> {'AS Hitiaa': 1}
+    AS J.T -> {'AS Jeunes Tahitiens': 4}
+    AS JEUNES TAHITIENS -> {'AS Jeunes Tahitiens': 2}
+    AS JEUNESSE MARQUISIENNE -> {'AS Jeunesse Marquisienne': 4}
+    AS JT -> {'AS Jeunes Tahitiens': 7}
+    AS MAHITOA -> {'AS Mahitoa': 1}
+    AS MANU URA -> {'AS Manu-Ura': 15}
+    AS MATAIEA -> {'AS Mataiea': 7}
+    AS MIRA -> {'AS Mira': 12}
+    AS O.M -> {'AS Olympic Mahina': 4}
+    AS OL. MAHINA -> {'AS Olympic Mahina': 2}
+    AS OLYMPIC MAHINA -> {'AS Olympic Mahina': 1}
+    AS OM -> {'AS Olympic Mahina': 5}
+    AS PAPARA -> {'AS Papara': 2}
+    AS PAPARA FC -> {'AS Papara': 2}
+    AS PAPENOO -> {'AS Papenoo': 9}
+    AS PIRAE -> {'AS Pirae': 27}
+    AS PUEU -> {'AS Taravao AC': 11}
+    AS PUNARUU -> {'AS Tamarii Punaruu': 5}
+    AS SAINT ETIENNE -> {'AS Saint-Étienne (Ua Pou)': 1}
+    AS SAMINE -> {'AS Samine': 5}
+    AS T. ANANI -> {'AS Tiare Anani': 1}
+    AS T. TAHITI -> {'AS Tiare Tahiti': 1}
+    AS T.ANANI -> {'AS Tiare Anani': 4}
+    AS T.F.C -> {'AS Taiarapu': 7}
+    AS T.HINANO -> {'AS Tiare Hinano': 12}
+    AS T.PUNARUU -> {'AS Tamarii Punaruu': 9}
+    AS T.TAHITI -> {'AS Tiare Tahiti': 4}
+    AS T.TAPUHUTE -> {'AS Tapuhute': 5}
+    AS T.TEMANAVA -> {'AS Tamarii Temanava': 5}
+    AS TAC -> {'AS Taravao AC': 2}
+    AS TAIARAPU FC -> {'AS Taiarapu': 7}
+    AS TAMARII PUNARUU -> {'AS Tamarii Punaruu': 5}
+    AS TAMARII TAPUHUTE -> {'AS Tapuhute': 1}
+    AS TAMARII TEMANAVA -> {'AS Tamarii Temanava': 6}
+    AS TAPUHUTE -> {'AS Tapuhute': 2}
+    AS TEAM FAEHIRI -> {'Team Faehiri': 3}
+    AS TEARAA -> {'AS Tearaa': 1}
+    AS TEFANA -> {'AS Tefana': 24}
+    AS TEMANAVA -> {'AS Tamarii Temanava': 8}
+    AS TEVA FC -> {'AS Teva FC': 2}
+    AS TFC -> {'AS Taiarapu': 3}
+    AS TIARE ANANI -> {'AS Tiare Anani': 2}
+    AS TIARE HINANO -> {'AS Tiare Hinano': 5}
+    AS TIARE TAHITI -> {'AS Tiare Tahiti': 9}
+    AS TOHIE'A -> {'AS Tohiea': 8}
+    AS TOHIE'A FC -> {'AS Tohiea': 1}
+    AS TOHIE'A FOOTBALL CLUB -> {'AS Tohiea': 1}
+    AS VAIETE -> {'AS Vaiete': 2}
+    AS VENUS -> {'AS Vénus': 30}
+    TEAM MATO -> {'Team Mato': 2}
+    TEAM TERAPU -> {'Team Terapu': 1}
+== datas diferentes (pacote x FTF)
+   ('tah-1', '2016/17', '2017-02-16', 'AS Pirae', 'AS Vénus', '4152', '2017-02-15', 'igual')
+   ('tah-1', '2017/18', '2017-10-15', 'AS Taiarapu', 'AS Vénus', '5654', '2017-10-14', 'igual')
+   ('tah-1', '2017/18', '2018-02-03', 'AS Taiarapu', 'AS Pirae', '6133', '2018-02-02', 'igual')
+   ('tah-1', '2019/20', '2019-09-27', 'AS Vénus', 'AS Olympic Mahina', '9558', '2019-09-28', 'igual')
+   ('tah-1', '2020/21', '2020-10-16', 'AS Jeunes Tahitiens', 'AS Taravao AC', '11250', '2020-10-17', 'igual')
+   ('tah-1', '2020/21', '2020-10-17', 'AS Olympic Mahina', 'Central Sport', '11249', '2020-10-18', 'igual')
+   ('tah-1', '2020/21', '2020-10-17', 'AS Mataiea', 'AS Dragon', '11251', '2020-10-20', 'igual')
+   ('tah-1', '2021/22', '2021-07-08', 'AS Vénus', 'AS Tefana', '13355', '2022-07-08', 'igual')
+   ('tah-1', '2021/22', '2021-07-08', 'AS Excelsior', 'AS Tamarii Punaruu', '13357', '2022-07-08', 'igual')
+   ('tah-1', '2021/22', '2021-07-09', 'AS Tiare Tahiti', 'AS Dragon', '13358', '2022-07-09', 'igual')
+   ('tah-1', '2021/22', '2021-07-09', 'AS Mataiea', 'AS Tamarii Temanava', '13359', '2022-07-09', 'igual')
+   ('tah-1', '2021/22', '2021-07-09', 'AS Pirae', 'AS Taravao AC', '13360', '2022-07-09', 'igual')
+   ('tah-1', '2021/22', '2021-07-15', 'AS Tefana', 'Central Sport', '13361', '2022-07-15', 'igual')
+   ('tah-1', '2021/22', '2021-07-15', 'AS Pirae', 'AS Dragon', '13362', '2022-07-15', 'igual')
+   ('tah-1', '2021/22', '2021-07-16', 'AS Tamarii Temanava', 'AS Taravao AC', '13363', '2022-07-16', 'igual')
+   ('tah-1', '2021/22', '2021-07-16', 'AS Mataiea', 'AS Excelsior', '13366', '2022-07-16', 'igual')
+   ('tah-1', '2022/23', '2022-11-20', 'AS Tamarii Temanava', 'AS Tefana', '13861', '2022-11-19', 'igual')
+   ('tah-1', '2024/25', '2024-09-21', 'AS Manu-Ura', 'AS Mira', '17524', '2024-12-21', 'invertido')

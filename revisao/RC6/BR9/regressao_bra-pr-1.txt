@@ -1,0 +1,169 @@
+### bra-pr-1: edições 113 -> 113
+  ED 1960 formato: '2 grupos' -> '2 grupos + mata-mata'
+  ED 1980 vice: 'Londrina' -> ''
+  ED 1992 formato: 'pontos corridos + mata-mata' -> 'pontos corridos + 2 grupos + pontos corridos + mata-mata'
+  CL 1923 3º: ['Água Verde'] -> ['Coritiba']
+  SIT 1980 Londrina: 'vice' -> '' (pos 3; obs '')
+  SIT 1985 Pato Branco: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 1992 Comercial-PR: '' -> 'rebaixado' (pos 20; obs '')
+  SIT 1994 Iguaçu: '' -> 'rebaixado' (pos 20; obs '')
+  SIT 1994 Operário-PR: '' -> 'rebaixado' (pos 18; obs '')
+  SIT 1995 Apucarana: '' -> 'rebaixado' (pos 20; obs '')
+  SIT 2022 União Beltrão: '' -> 'rebaixado' (pos 11; obs '')
+  SIT 2023 Foz do Iguaçu: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 2023 Rio Branco-PR: '' -> 'rebaixado' (pos 11; obs '')
+  RESUMO classificação: pódio mudou 1º 0, 2º 0, 3º 1; linhas com posição mudada 63; situações de rebaixado mudadas 8; ajustes mudados 45
+  AJ 1956 Ferroviário-PR: ajuste 0 -> -1 (pontos 20; obs 'punição de pontos (Wikipédia)')
+  AJ 1956 Monte Alegre: ajuste 0 -> 1 (pontos 36; obs 'punição de pontos (Wikipédia)')
+  AJ 1963 Cambará: ajuste 0 -> 1 (pontos 28; obs 'punição de pontos (Wikipédia)')
+  AJ 1963 Platinense: ajuste 0 -> -1 (pontos 22; obs 'punição de pontos (Wikipédia)')
+  AJ 1972 Colorado-PR: ajuste 0 -> -1 (pontos 57; obs 'punição de pontos (Wikipédia)')
+  AJ 1972 Coritiba: ajuste 0 -> -1 (pontos 71; obs 'punição de pontos (Wikipédia)')
+  AJ 1976 Colorado-PR: ajuste 0 -> 1 (pontos 53; obs 'punição de pontos (Wikipédia)')
+  AJ 1976 Coritiba: ajuste 0 -> 2 (pontos 59; obs 'punição de pontos (Wikipédia)')
+  AJ 1979 Colorado-PR: ajuste 0 -> 2 (pontos 70; obs 'punição de pontos (Wikipédia)')
+  AJ 1979 Coritiba: ajuste 0 -> 1 (pontos 69; obs 'punição de pontos (Wikipédia)')
+  AJ 1979 Matsubara: ajuste 0 -> 2 (pontos 53; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 Athletico-PR: ajuste 0 -> 1 (pontos 51; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 Colorado-PR: ajuste 0 -> 1 (pontos 42; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 Coritiba: ajuste 0 -> 1 (pontos 49; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 Londrina: ajuste 0 -> 1 (pontos 44; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 Cascavel: ajuste 0 -> -2 (pontos 36; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 Coritiba: ajuste 0 -> 1 (pontos 41; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 Pinheiros-PR: ajuste 0 -> 1 (pontos 47; obs 'punição de pontos (Wikipédia)')
+  AJ 1987 Athletico-PR: ajuste 0 -> 1 (pontos 41; obs 'punição de pontos (Wikipédia)')
+  AJ 1987 Pinheiros-PR: ajuste 0 -> 1 (pontos 39; obs 'punição de pontos (Wikipédia)')
+  AJ 1988 Apucarana: ajuste 0 -> 1 (pontos 22; obs 'punição de pontos (Wikipédia)')
+  AJ 1988 Pato Branco: ajuste 0 -> -1 (pontos 19; obs 'punição de pontos (Wikipédia)')
+  AJ 1990 Coritiba: ajuste 0 -> 2 (pontos 49; obs 'punição de pontos (Wikipédia)')
+  AJ 1990 Grêmio Maringá: ajuste 0 -> 1 (pontos 31; obs 'punição de pontos (Wikipédia)')
+  AJ 1992 Athletico-PR: ajuste 0 -> 1 (pontos 40; obs 'punição de pontos (Wikipédia)')
+  AJ 1992 Coritiba: ajuste 0 -> 1 (pontos 34; obs 'punição de pontos (Wikipédia)')
+  AJ 1992 Pato Branco: ajuste 0 -> -5 (pontos 11; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Cascavel: ajuste 0 -> 1 (pontos 30; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Coritiba: ajuste 0 -> 1 (pontos 29; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Goioerê: ajuste 0 -> -1 (pontos 24; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Matsubara: ajuste 0 -> 1 (pontos 33; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Paranavaí: ajuste 0 -> -5 (pontos 20; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Paraná: ajuste 0 -> 1 (pontos 50; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Athletico-PR: ajuste 0 -> 2 (pontos 61; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Coritiba: ajuste 0 -> 1 (pontos 59; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Iguaçu: ajuste 0 -> -5 (pontos 16; obs 'punição de pontos (Wikipédia)')
+  AJ 1998 Athletico-PR: ajuste 0 -> 2 (pontos 77; obs 'punição de pontos (Wikipédia)')
+  AJ 2000 Francisco Beltrão: ajuste 0 -> -3 (pontos 4; obs 'punição de pontos (Wikipédia)')
+  AJ 2000 Londrina: ajuste 0 -> -1 (pontos 15; obs 'punição de pontos (Wikipédia)')
+  AJ 2009 Athletico-PR: ajuste 0 -> 2 (pontos 47; obs 'punição de pontos (Wikipédia)')
+  AJ 2009 Coritiba: ajuste 0 -> 1 (pontos 39; obs 'punição de pontos (Wikipédia)')
+  AJ 2010 Athletico-PR: ajuste 0 -> 1 (pontos 42; obs 'punição de pontos (Wikipédia)')
+  AJ 2010 Coritiba: ajuste 0 -> 2 (pontos 51; obs 'punição de pontos (Wikipédia)')
+  AJ 2016 Londrina: ajuste 0 -> -6 (pontos 16; obs 'punição de pontos (Wikipédia)')
+  AJ 2017 J.Malucelli: ajuste 0 -> -16 (pontos 3; obs 'punição de pontos (Wikipédia)')
+  JOGOS: 14505 -> 14560
+  JOGO MUDOU (data): 1932 [Fase única] 1932-01-15 Athletico-PR 2-2 Britânia  =>  1932 [Fase única] 1933-01-15 Athletico-PR 2-2 Britânia  | obs ''
+  JOGO MUDOU (data): 1932 [Fase única] 1932-01-22 Coritiba 6-2 Ferroviário-PR  =>  1932 [Fase única] 1933-01-22 Coritiba 6-2 Ferroviário-PR  | obs ''
+  JOGO MUDOU (data): 1932 [Fase única] 1932-01-29 Palestra Itália 2-2 Britânia  =>  1932 [Fase única] 1933-01-29 Palestra Itália 2-2 Britânia  | obs ''
+  JOGO MUDOU (data): 1932 [Fase única] 1932-02-05 Coritiba 5-2 Athletico-PR  =>  1932 [Fase única] 1933-02-05 Coritiba 5-2 Athletico-PR  | obs ''
+  JOGO MUDOU (data): 1932 [Fase única] 1932-02-12 Palestra Itália 9-1 Ferroviário-PR  =>  1932 [Fase única] 1933-02-12 Palestra Itália 9-1 Ferroviário-PR  | obs ''
+  JOGO MUDOU (data): 1932 [Fase única] 1932-02-19 Ferroviário-PR 5-3 Athletico-PR  =>  1932 [Fase única] 1933-02-19 Ferroviário-PR 5-3 Athletico-PR  | obs ''
+  JOGO MUDOU (pen): 1978 [Final] 1978-12-17 Coritiba 0-0 Athletico-PR  =>  1978 [Final] 1978-12-17 Coritiba 0-0 Athletico-PR (pen 4-1)  | obs ''
+  JOGO MUDOU (placar): 1979 [Segunda fase] 1979-07-25 Toledo FC 2-2 Operário-PR  =>  1979 [Segunda fase] 1979-07-25 Toledo FC 4-2 Operário-PR  | obs 'aet 2-0; 90 minutos: 2-2; prorrogação: 2-0'
+  JOGO MUDOU (pen): 1981 [Desempate da vaga] 1981-07-01 Cascavel 0-0 Grêmio Maringá  =>  1981 [Desempate da vaga] 1981-07-01 Cascavel 0-0 Grêmio Maringá (pen 5-6)  | obs ''
+  JOGO MUDOU (pen): 1983 [Fase final] 1983-11-13 União Bandeirante 0-1 Pinheiros-PR  =>  1983 [Fase final] 1983-11-13 União Bandeirante 0-1 Pinheiros-PR (pen 5-4)  | obs 'aet 0-0'
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-11 Operário-PR 2-3 Paraná  =>  1992 [Segunda fase/GRUPO A] 1992-10-11 Operário-PR 2-3 Paraná  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-11 Londrina 1-0 Cascavel  =>  1992 [Segunda fase/GRUPO A] 1992-10-11 Londrina 1-0 Cascavel  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-18 Paraná 4-2 Cascavel  =>  1992 [Segunda fase/GRUPO A] 1992-10-18 Paraná 4-2 Cascavel  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-18 Operário-PR 0-0 Londrina  =>  1992 [Segunda fase/GRUPO A] 1992-10-18 Operário-PR 0-0 Londrina  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-25 Londrina 2-1 Paraná  =>  1992 [Segunda fase/GRUPO A] 1992-10-25 Londrina 2-1 Paraná  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-25 Cascavel 0-1 Operário-PR  =>  1992 [Segunda fase/GRUPO A] 1992-10-25 Cascavel 0-1 Operário-PR  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-10-31 Paraná 1-0 Operário-PR  =>  1992 [Segunda fase/GRUPO A] 1992-10-31 Paraná 1-0 Operário-PR  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-11-01 Cascavel 1-0 Londrina  =>  1992 [Segunda fase/GRUPO A] 1992-11-01 Cascavel 1-0 Londrina  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-11-08 Cascavel 1-4 Paraná  =>  1992 [Segunda fase/GRUPO A] 1992-11-08 Cascavel 1-4 Paraná  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-11-08 Londrina 3-1 Operário-PR  =>  1992 [Segunda fase/GRUPO A] 1992-11-08 Londrina 3-1 Operário-PR  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-11-14 Paraná 2-1 Londrina  =>  1992 [Segunda fase/GRUPO A] 1992-11-14 Paraná 2-1 Londrina  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno] 1992-11-15 Operário-PR 1-0 Cascavel  =>  1992 [Segunda fase/GRUPO A] 1992-11-15 Operário-PR 1-0 Cascavel  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-11 União Bandeirante 0-0 Athletico-PR  =>  1992 [Segunda fase/GRUPO B] 1992-10-11 União Bandeirante 0-0 Athletico-PR  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-11 Matsubara 2-0 Coritiba  =>  1992 [Segunda fase/GRUPO B] 1992-10-11 Matsubara 2-0 Coritiba  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-18 Coritiba 1-0 Athletico-PR  =>  1992 [Segunda fase/GRUPO B] 1992-10-18 Coritiba 1-0 Athletico-PR  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-18 Matsubara 1-2 União Bandeirante  =>  1992 [Segunda fase/GRUPO B] 1992-10-18 Matsubara 1-2 União Bandeirante  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-25 Athletico-PR 1-0 Matsubara  =>  1992 [Segunda fase/GRUPO B] 1992-10-25 Athletico-PR 1-0 Matsubara  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-25 Coritiba 0-1 União Bandeirante  =>  1992 [Segunda fase/GRUPO B] 1992-10-25 Coritiba 0-1 União Bandeirante  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-10-30 Athletico-PR 2-0 União Bandeirante  =>  1992 [Segunda fase/GRUPO B] 1992-10-30 Athletico-PR 2-0 União Bandeirante  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-11-01 Coritiba 4-3 Matsubara  =>  1992 [Segunda fase/GRUPO B] 1992-11-01 Coritiba 4-3 Matsubara  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-11-08 Athletico-PR 2-1 Coritiba  =>  1992 [Segunda fase/GRUPO B] 1992-11-08 Athletico-PR 2-1 Coritiba  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-11-08 União Bandeirante 1-0 Matsubara  =>  1992 [Segunda fase/GRUPO B] 1992-11-08 União Bandeirante 1-0 Matsubara  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-11-15 União Bandeirante 3-2 Coritiba  =>  1992 [Segunda fase/GRUPO B] 1992-11-15 União Bandeirante 3-2 Coritiba  | obs ''
+  JOGO MUDOU (fase): 1992 [2º Turno/GRUPO B] 1992-11-15 Matsubara 2-3 Athletico-PR  =>  1992 [Segunda fase/GRUPO B] 1992-11-15 Matsubara 2-3 Athletico-PR  | obs ''
+  JOGO MUDOU (pen): 1992 [Semifinal] 1992-11-28 Athletico-PR 2-0 Londrina  =>  1992 [Semifinal] 1992-11-28 Athletico-PR 2-0 Londrina (pen 3-4)  | obs ''
+  JOGO MUDOU (pen): 1992 [Semifinal] 1992-11-29 Paraná 1-0 União Bandeirante  =>  1992 [Semifinal] 1992-11-29 Paraná 1-0 União Bandeirante (pen 3-5)  | obs ''
+  JOGO MUDOU (data): 2001 [Final] 2001-05-27 Athletico-PR 2-2 Paraná  =>  2001 [Final] 2001-06-03 Athletico-PR 2-2 Paraná  | obs ''
+  JOGO MUDOU (data): 2001 [Final] 2001-06-03 Athletico-PR 1-1 Paraná  =>  2001 [Final] 2001-05-27 Athletico-PR 1-1 Paraná  | obs ''
+  JOGO MUDOU (pen): 2006 [Semifinal] 2006-03-29 ADAP 3-2 Coritiba  =>  2006 [Semifinal] 2006-03-29 ADAP 3-2 Coritiba (pen 4-2)  | obs ''
+  JOGO MUDOU (data): 2011 [Segunda fase] 2011-05-30 Rio Branco-PR 1-3 Athletico-PR  =>  2011 [Segunda fase] 2011-05-01 Rio Branco-PR 1-3 Athletico-PR  | obs ''
+  JOGO MUDOU (pen): 2012 [Fase final] 2012-05-06 Arapongas 1-0 Cianorte  =>  2012 [Fase final] 2012-05-06 Arapongas 1-0 Cianorte (pen 5-4)  | obs ''
+  JOGO MUDOU (pen): 2012 [Fase final] 2012-05-13 Coritiba 0-0 Athletico-PR  =>  2012 [Fase final] 2012-05-13 Coritiba 0-0 Athletico-PR (pen 5-4)  | obs ''
+  JOGO MUDOU (pen): 2016 [Quartas de final] 2016-04-09 J.Malucelli 0-3 PSTC  =>  2016 [Quartas de final] 2016-04-09 J.Malucelli 0-3 PSTC (pen 3-4)  | obs ''
+  JOGO MUDOU (pen): 2016 [Semifinal] 2016-04-24 Paraná 1-0 Athletico-PR  =>  2016 [Semifinal] 2016-04-24 Paraná 1-0 Athletico-PR (pen 2-4)  | obs ''
+  JOGO MUDOU (data): 2018 [2º Turno - Final] 2018-03-29 Athletico-PR 1-0 Londrina  =>  2018 [2º Turno - Final] 2018-03-28 Athletico-PR 1-0 Londrina  | obs 'Atlético campeão da 2ª Taça (2º Turno'
+  JOGO MUDOU (pen): 2021 [Segunda fase] 2021-05-20 Operário-PR 1-0 Azuriz Futebol  =>  2021 [Segunda fase] 2021-05-20 Operário-PR 1-0 Azuriz Futebol (pen 4-3)  | obs ''
+  JOGO MUDOU (pen): 2021 [Final] 2021-10-13 FC Cascavel 1-1 Londrina  =>  2021 [Final] 2021-10-13 FC Cascavel 1-1 Londrina (pen 5-6)  | obs ''
+  JOGO MUDOU (pen): 2022 [Quartas de final] 2022-03-20 Athletico-PR 2-1 Londrina  =>  2022 [Quartas de final] 2022-03-20 Athletico-PR 2-1 Londrina (pen 4-2)  | obs ''
+  JOGO MUDOU (pen): 2025 [Quartas de final] 2025-03-09 Operário-PR 1-1 São Joseense  =>  2025 [Quartas de final] 2025-03-09 Operário-PR 1-1 São Joseense (pen 6-5)  | obs ''
+  JOGO MUDOU (pen): 2025 [Final] 2025-03-29 Operário-PR 1-1 Maringá  =>  2025 [Final] 2025-03-29 Operário-PR 1-1 Maringá (pen 5-4)  | obs ''
+  JOGO ENTROU: 1915 [1º Turno] 1915-05-30 Coritiba 1-1 Rio Branco-PR | obs 'Local: Campo do Prado, Curitiba/PR, Brasil'
+  JOGO ENTROU: 1916 [1º Turno/APSA] 1916-04-16 Água Verde 1-1 Rio Branco-PR | obs 'Arbitragem: João Evangelista Belfort Duarte'
+  JOGO ENTROU: 1916 [1º Turno/APSA] 1916-07-30 Palmeiras-PR 0-0 Paraná SC | obs '** Primeira partida em que o Reco-Reco utiliza o seu novo nome: Palmeiras'
+  JOGO ENTROU: 1923 [1º Turno] 1923-05-27 Coritiba 2-0 Água Verde | obs '** Partida Não Terminou'
+  JOGO ENTROU: 1923 [1º Turno] 1923-11-18 Coritiba - Universal-PR {awd} | obs 'W.O.: vitória do Coritiba; pontos dados fora de campo (o Universal jogou com 3 atletas que haviam atuado na preliminar que era oficial.  "); placar de campo 2-3'
+  JOGO ENTROU: 1929 [1º Turno] 1929-08-11 Paranaense 0-10 Coritiba | obs 'o Paranaense abandonou o campeonato'
+  JOGO ENTROU: 1929 [1º Turno] 1929-09-08 Aquidaban-PR 1-10 Coritiba | obs 'o Aquidaban abandonou o campeonato'
+  JOGO ENTROU: 1932 [Fase única] 1932-08-28 Ferroviário-PR 1-2 Palestra Itália | obs 'stopped at 1-1; final minutes played on Sep 4'
+  JOGO ENTROU: 1932 [Fase única] 1932-11-27 Britânia 1-6 Coritiba | obs ''
+  JOGO ENTROU: 1932 [Fase única] 1932-12-04 Athletico-PR 0-2 Palestra Itália | obs ''
+  JOGO ENTROU: 1932 [Fase única] 1933-01-01 Ferroviário-PR - Britânia {awd} | obs 'W.O.: vitória do Ferroviário-PR'
+  JOGO ENTROU: 1932 [Fase única] 1933-01-08 Palestra Itália 3-2 Coritiba | obs ''
+  JOGO ENTROU: 1936 [Final] 1937-01-17 Operário-PR - Guarani-PR {emp} | obs 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols'
+  JOGO ENTROU: 1938 [Semifinal] 1939-04-30 Operário-PR - Rio Branco-PR {awd} | obs 'W.O.'
+  JOGO ENTROU: 1951 [2º Turno] 1951-10-14 Monte Alegre - Coritiba {awd} | obs 'W.O.'
+  JOGO ENTROU: 1959 [Fase única] 1959-05-31 Operário-PR 3-4 Caramuru | obs 'Alex, Arnaldo e Miguel; Braguinha (2), Gildo e Negro; Munhoz da Rocha - Ponta Grossa'
+  JOGO ENTROU: 1959 [Fase única] 1959-06-07 Coritiba 4-2 Athletico-PR | obs "Ronald 45', Duílio 54, Almir 66' e 84'; Taíco 46', Banhe 65'; Belfort Duarte - Curitiba"
+  JOGO ENTROU: 1959 [Fase única] 1959-06-07 Guarani-PR 2-1 Ferroviário-PR | obs 'Nivaldinho (2); Adilson; Paula Xavier - Ponta Grossa'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-05 Mandaguari 1-1 Nacional-PR | obs "Cacá 9'; Walter 25'; Est. João Paulino - Mandaguari"
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-05 Comercial-PR 2-0 Astorga | obs 'Silvinho e Julien; Est. José Andrade Vieira - Cornélio Procópio'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-05 Londrina 9-0 Gera | obs 'Armandinho (2), Alaôr (3), Gino/OG, Paulinho e Melado; Est. Vitorino Gonçalves Dias - Londrina'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-05 Arapongas FC 2-1 Portuguesa Londrinense | obs 'Est. Municipal - Arapongas'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-12 Comercial-PR 2-0 Gera | obs 'Est. José Andrade Vieira - Cornélio Procópio'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-25 Gera - Nacional-PR {awd} | obs 'W.O.: vitória do Nacional-PR; pontos dados fora de campo (o Gera usou jogador irregular); placar de campo 2-2; Est. Vitorino Gonçalves Dias - Londrina'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-26 Londrina 1-0 Portuguesa Londrinense | obs 'Est. Vitorino Gonçalves Dias - Londrina'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-26 Arapongas FC 1-0 Comercial-PR | obs "Est. Municipal - Arapongas      Jorge 46'"
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-07-26 Mandaguari 1-0 Astorga | obs 'Est. João Paulino - Mandaguari'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-08-02 Comercial-PR 0-0 Nacional-PR | obs 'Est. José Andrade Vieira - Cornélio Procópio'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-08-16 Mandaguari 2-0 Londrina | obs 'Est. João Paulino - Mandaguari'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-08-16 Portuguesa Londrinense 2-1 Comercial-PR | obs 'Est. Vitorino Gonçalves Dias - Londrina'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-08-30 Mandaguari 3-2 Nacional-PR | obs 'Cacá (2) e Jacaré; Juarci (2'
+  JOGO ENTROU: 1959 [Fase final/Northern Group] 1959-08-30 Londrina 3-2 Gera | obs 'Paulinho (2) e Alaor; Paulinho e Cortês/OG'
+  JOGO ENTROU: 1960 [Fase regional] 1961-01-29 Londrina - Nacional-PR {awd} | obs 'W.O.: vitória do Nacional-PR; pontos dados fora de campo; placar de campo 2-2'
+  JOGO ENTROU: 1960 [Final] 1961-04-02 Coritiba 2-0 Mandaguari | obs ''
+  JOGO ENTROU: 1960 [Final] 1961-04-09 Mandaguari 1-1 Coritiba | obs ''
+  JOGO ENTROU: 1960 [Final] 1961-04-12 Coritiba 4-0 Mandaguari | obs ''
+  JOGO ENTROU: 1961 [Fase única/ZONA SUL - FINAL] 1961-06-25 Nacional-PR 0-3 Mandaguari | obs 'resultado a confirmar, diz a página'
+  JOGO ENTROU: 1962 [Fase única/ZONA NORTE - 1º Turno] 1963-05-20 Paranavaí - Nova Esperança {awd} | obs 'W.O.: vitória do Nova Esperança; pontos dados fora de campo (o Paranavaí usou jogador irregular); placar de campo 1-0'
+  JOGO ENTROU: 1962 [Fase única/ZONA NORTE - FINAL] 1963-03-13 Londrina 2-1 Apucarana | obs 'jogo em Curitiba'
+  JOGO ENTROU: 1962 [Fase única/ZONA NORTE VELHO - 1º Turno] 1962-06-24 Araucária - Pindorama-PR {awd} | obs 'W.O.: vitória do Araucária; pontos dados fora de campo (o Pindorama usou jogadores irregulares); placar de campo 0-0'
+  JOGO ENTROU: 1963 [2º Turno/Norte Novo] 1963-10-27 Comercial-PR - Arapongas FC {awd} | obs 'W.O.: vitória do Arapongas FC; pontos dados fora de campo; placar de campo 0-0'
+  JOGO ENTROU: 1963 [2º Turno/Norte Novo] 1963-11-03 Independente-PR - Comercial-PR {awd} | obs 'W.O.: vitória do Independente-PR; pontos dados fora de campo; placar de campo 0-0'
+  JOGO ENTROU: 1963 [2º Turno/Norte Novo] 1963-11-10 Mandaguari - Comercial-PR {awd} | obs 'W.O.: vitória do Mandaguari; pontos dados fora de campo; placar de campo 0-0'
+  JOGO ENTROU: 1964 [Primeira fase] 1964-06-27 Palestra Itália - Primavera-PR {awd} | obs 'W.O.: vitória do Primavera-PR; pontos dados fora de campo; placar de campo 2-2'
+  JOGO ENTROU: 1964 [Primeira fase] 1964-07-12 Iraty - Caramuru {awd} | obs 'W.O.: vitória do Caramuru; pontos dados fora de campo; placar de campo 2-1'
+  JOGO ENTROU: 1964 [Primeira fase] 1964-08-09 Água Verde - Seleto {awd} | obs 'W.O.: vitória do Água Verde; pontos dados fora de campo; placar de campo 1-2'
+  JOGO ENTROU: 1964 [2º Turno] 1964-09-13 Jandaia - Mandaguari {awd} | obs 'W.O.: vitória do Mandaguari; pontos dados fora de campo; placar de campo 1-0; ano da data da página trocado (1965-09-13)'
+  JOGO ENTROU: 1964 [2º Turno] 1964-09-13 Comercial-PR 1-5 Cambé | obs 'o Comercial abandonou o campeonato; ano da data da página trocado (1965-09-13)'
+  JOGO ENTROU: 1971 [1º Turno] 1971-02-07 Paranavaí 2-3 Jandaia | obs ''
+  JOGO ENTROU: 1973 [2º Turno] sem-data Rio Branco-PR - Colorado-PR {awd} | obs 'W.O.: vitória do Rio Branco-PR'
+  JOGO ENTROU: 1973 [2º Turno] sem-data Pontagrossense - Colorado-PR {awd} | obs 'W.O.: vitória do Pontagrossense'
+  JOGO ENTROU: 1973 [2º Turno] sem-data Colorado-PR - Pinheiros-PR {awd} | obs 'W.O.: vitória do Pinheiros-PR'
+  JOGO ENTROU: 1973 [2º Turno] sem-data Iguaçu - Rio Branco-PR {awd} | obs 'W.O.: vitória do Iguaçu'
+  JOGO ENTROU: 1992 [2º Turno] 1992-10-04 Grêmio Maringá 3-1 Toledo FC | obs ''
+  JOGO ENTROU: 2000 [Primeira fase] 2000-04-05 Operário-PR 1-1 Batel | obs 'for Coritiba,'
+  RESUMO jogos: {'data': 10, 'pen': 15, 'placar': 1, 'fase': 24, 'entrou': 55}
+  RESUMO varredura: clube-dia com 2+ jogos 33 -> 33 (novos 0)
+  RESUMO datas vazias: 59 -> 63

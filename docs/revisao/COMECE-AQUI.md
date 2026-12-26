@@ -95,11 +95,11 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (23/12/2026)
+## 4. Números do `achados.csv` (26/12/2026)
 
-- 3155 achados: 745 abertos (77 altos, 296 médios, 372 baixos), 1939 corrigidos, 471 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 112, Brasil 173, CONCACAF 6, África 19, Europa 140,
-  América do Sul 270, Oceania 9, Ásia 16.
+- 3212 achados: 750 abertos (61 altos, 299 médios, 390 baixos), 1988 corrigidos, 474 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 112, Brasil 169, CONCACAF 6, África 19, Europa 140,
+  América do Sul 270, Oceania 18, Ásia 16.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -158,7 +158,9 @@ Números de 03/12 (4ª rodada):
    25-26/12: Ásia, África, CONCACAF, Oceania e agente 1 reconferidos; 1ª revisão da Europa, lote 1 (as 9 da antiga URSS;
    lotes 2 a 4 esperam a coleta Europa dizer que os ajustes terminaram); seção 20. Ordem para receber recados: agente 1
    sempre; Europa e África; Ásia; Brasil; América do Sul; CONCACAF e Oceania. Liga em 1ª revisão fica congelada.
-   Decisões até D-247, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
+   26/12 (2): Brasil (173 ids; RC5-269 alto novo; recarga de 14 e subida de PI, AC, TO pelo dfd9b513) e Oceania
+   6f89ec13 reconferidos; seção 21. Falta conferir: af0111b3c do Brasil, 82cbcee8 do agente 1, ajustes da Ásia de 25/12.
+   Decisões até D-248, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

@@ -1,0 +1,85 @@
+### bra-ce-1: edições 112 -> 112
+  ED 1992 vice: 'Guarani de Juazeiro' -> ''
+  CL 1945 3º: ['Fortaleza'] -> ['Flamengo-CE']
+  SIT 1992 Guarani de Juazeiro: 'vice' -> '' (pos 5; obs '')
+  SIT 2014 Crato: '' -> 'rebaixado' (pos 11; obs '')
+  SIT 2014 Ferroviário-CE: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2014 Tiradentes-CE: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 2019 Guarani de Juazeiro: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 2019 Iguatu: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2022 Crato: '' -> 'rebaixado' (pos 10; obs '')
+  RESUMO classificação: pódio mudou 1º 0, 2º 0, 3º 1; linhas com posição mudada 12; situações de rebaixado mudadas 6; ajustes mudados 13
+  AJ 1992 Fortaleza: ajuste 0 -> -5 (pontos 40; obs 'punição de pontos (Wikipédia)')
+  AJ 1992 Quixadá: ajuste 0 -> -5 (pontos 14; obs 'punição de pontos (Wikipédia)')
+  AJ 1994 América-CE: ajuste 0 -> -1 (pontos 7; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Ceará: ajuste 0 -> 4 (pontos 108; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Ferroviário-CE: ajuste 0 -> 1 (pontos 75; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Fortaleza: ajuste 0 -> 1 (pontos 87; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Portuguesa-CE: ajuste 0 -> -5 (pontos 27; obs 'punição de pontos (Wikipédia)')
+  AJ 2012 Crateús: ajuste 0 -> -13 (pontos 13; obs 'punição de pontos (Wikipédia)')
+  AJ 2013 Ferroviário-CE: ajuste 0 -> 1 (pontos 39; obs 'punição de pontos (Wikipédia)')
+  AJ 2013 Horizonte: ajuste 0 -> 2 (pontos 55; obs 'punição de pontos (Wikipédia)')
+  AJ 2014 Fortaleza: ajuste 0 -> 2 (pontos 68; obs 'punição de pontos (Wikipédia)')
+  AJ 2014 Guarani de Juazeiro: ajuste 0 -> 1 (pontos 32; obs 'punição de pontos (Wikipédia)')
+  AJ 2018 Horizonte: ajuste 0 -> -1 (pontos 10; obs 'punição de pontos (Wikipédia)')
+  JOGOS: 8596 -> 8603
+  JOGO MUDOU (placar+especial): 1920 [Segunda fase] 1920-11-07 Bangu-CE 0-1 Guarany de Fortaleza  =>  1920 [Segunda fase] 1920-11-07 Bangu-CE - Guarany de Fortaleza {awd}  | obs 'placar desconhecido: vitória do Guarany de Fortaleza (a página diz só quem venceu; conta como vitória sem gols, como o W.O.'
+  JOGO MUDOU (pen): 1978 [Segunda fase] 1978-10-29 Fortaleza 0-0 Ferroviário-CE  =>  1978 [Segunda fase] 1978-10-29 Fortaleza 0-0 Ferroviário-CE (pen 5-4)  | obs ''
+  JOGO MUDOU (pen): 1991 [2º Turno - Fase final] 1991-07-24 Ferroviário-CE 0-0 Icasa  =>  1991 [2º Turno - Fase final] 1991-07-24 Ferroviário-CE 0-0 Icasa (pen 2-3)  | obs ''
+  JOGO MUDOU (pen): 1991 [4º Turno - Fase final] 1991-11-20 Tiradentes-CE 0-0 Icasa  =>  1991 [4º Turno - Fase final] 1991-11-20 Tiradentes-CE 0-0 Icasa (pen 4-5)  | obs ''
+  JOGO MUDOU (pen): 1991 [4º Turno - Fase final] 1991-12-01 Fortaleza 1-0 Icasa  =>  1991 [4º Turno - Fase final] 1991-12-01 Fortaleza 1-0 Icasa (pen 6-5)  | obs ''
+  JOGO MUDOU (data): 1994 [Primeira fase] 1994-11-13 Guarany 1-0 Icasa  =>  1994 [Primeira fase] 1994-08-14 Guarany 1-0 Icasa  | obs ''
+  JOGO SAIU: 1994 [Fase final] 1994-07-24 Ferroviário-CE 5-0 Fortaleza
+  JOGO MUDOU (data): 1994 [Fase final] 1994-09-01 Ferroviário-CE 5-0 Itapipoca  =>  1994 [Fase final] 1994-07-24 Ferroviário-CE 5-0 Itapipoca  | obs ''
+  JOGO MUDOU (pen): 1996 [Turnos - Segunda fase] 1996-03-24 Ferroviário-CE 0-0 Ceará  =>  1996 [Turnos - Segunda fase] 1996-03-24 Ferroviário-CE 0-0 Ceará (pen 7-8)  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Ceará 5-0 Calouros do Ar  =>  1998 [1º Turno - Semifinal] 1998-03-01 Ceará 5-0 Calouros do Ar  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Fortaleza 0-3 Ferroviário-CE  =>  1998 [1º Turno - Semifinal] 1998-03-01 Fortaleza 0-3 Ferroviário-CE  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Icasa 4-0 EC Limoeiro  =>  1998 [1º Turno - Semifinal] 1998-03-01 Icasa 4-0 EC Limoeiro  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Ceará 1-2 Calouros do Ar  =>  1998 [1º Turno - Semifinal] 1998-03-08 Ceará 1-2 Calouros do Ar  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Ferroviário-CE 2-2 Fortaleza  =>  1998 [1º Turno - Semifinal] 1998-03-08 Ferroviário-CE 2-2 Fortaleza  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data EC Limoeiro 0-0 Icasa  =>  1998 [1º Turno - Semifinal] 1998-03-08 EC Limoeiro 0-0 Icasa  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Ferroviário-CE 4-0 Fortaleza  =>  1998 [1º Turno - Semifinal] 1998-03-15 Ferroviário-CE 4-0 Fortaleza  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data Ceará 2-0 Calouros do Ar  =>  1998 [1º Turno - Semifinal] 1998-03-15 Ceará 2-0 Calouros do Ar  | obs ''
+  JOGO MUDOU (data): 1998 [1º Turno - Semifinal] sem-data EC Limoeiro 2-1 Icasa  =>  1998 [1º Turno - Semifinal] 1998-03-15 EC Limoeiro 2-1 Icasa  | obs ''
+  JOGO SAIU: 2002 [Segunda fase] 2002-04-12 Boa Viagem 2-0 Maranguape
+  JOGO MUDOU (data): 2002 [Segunda fase] 2002-04-12 Fortaleza 0-1 Ceará  =>  2002 [Segunda fase] 2002-05-12 Fortaleza 0-1 Ceará  | obs ''
+  JOGO MUDOU (data): 2004 [Primeira fase] 2004-03-04 Atlético Cearense 4-1 Quixadá  =>  2004 [Primeira fase] 2004-03-17 Atlético Cearense 4-1 Quixadá  | obs ''
+  JOGO MUDOU (data): 2004 [Primeira fase] 2004-03-17 Atlético Cearense 1-0 Maranguape  =>  2004 [Primeira fase] 2004-03-04 Atlético Cearense 1-0 Maranguape  | obs ''
+  JOGO MUDOU (data): 2006 [Primeira fase] 2006-01-19 Fortaleza 1-0 Atlético Cearense  =>  2006 [Primeira fase] 2006-01-25 Fortaleza 1-0 Atlético Cearense  | obs ''
+  JOGO MUDOU (data): 2006 [Primeira fase] 2006-01-19 Itapipoca 0-1 Limoeiro  =>  2006 [Primeira fase] 2006-01-25 Itapipoca 0-1 Limoeiro  | obs ''
+  JOGO MUDOU (data): 2006 [Primeira fase] 2006-01-19 Ceará 3-2 Quixadá  =>  2006 [Primeira fase] 2006-01-26 Ceará 3-2 Quixadá  | obs ''
+  JOGO MUDOU (data): 2006 [Primeira fase] 2006-03-01 Atlético Cearense 0-2 Guarany  =>  2006 [Primeira fase] 2006-03-08 Atlético Cearense 0-2 Guarany  | obs ''
+  JOGO MUDOU (data): 2006 [Primeira fase] 2006-03-01 Ferroviário-CE 4-4 Maranguape  =>  2006 [Primeira fase] 2006-03-08 Ferroviário-CE 4-4 Maranguape  | obs ''
+  JOGO MUDOU (data): 2006 [Primeira fase] 2006-03-01 Fortaleza 6-0 Limoeiro  =>  2006 [Primeira fase] 2006-03-09 Fortaleza 6-0 Limoeiro  | obs ''
+  JOGO MUDOU (placar): 2007 [Semifinal] 2007-04-22 Fortaleza 0-0 Itapipoca  =>  2007 [Semifinal] 2007-04-22 Fortaleza 1-0 Itapipoca  | obs 'aet 1-0; 90 minutos: 0-0; prorrogação: 1-0'
+  JOGO MUDOU (pen): 2008 [Semifinal] 2008-02-11 Horizonte 1-3 Fortaleza  =>  2008 [Semifinal] 2008-02-11 Horizonte 1-3 Fortaleza (pen 1-3)  | obs 'aet 1-1; 90 minutos: 0-2; prorrogação: 1-1'
+  JOGO MUDOU (pen): 2008 [Fase final] 2008-04-27 Fortaleza 0-1 Horizonte  =>  2008 [Fase final] 2008-04-27 Fortaleza 0-1 Horizonte (pen 5-4)  | obs 'aet 0-0'
+  JOGO MUDOU (pen): 2010 [Semifinal] 2010-02-20 Guarany 2-2 Horizonte  =>  2010 [Semifinal] 2010-02-20 Guarany 2-2 Horizonte (pen 5-4)  | obs ''
+  JOGO MUDOU (pen): 2010 [Fase final] 2010-02-28 Fortaleza 4-4 Guarany  =>  2010 [Fase final] 2010-02-28 Fortaleza 4-4 Guarany (pen 5-4)  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-03-31 Guarany 1-2 Horizonte  =>  2011 [Primeira fase] 2011-03-27 Guarany 1-2 Horizonte  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-04-27 Quixadá 1-0 Icasa  =>  2011 [Primeira fase] 2011-04-21 Quixadá 1-0 Icasa  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-04-28 Fortaleza 0-1 Crato  =>  2011 [Primeira fase] 2011-04-20 Fortaleza 0-1 Crato  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-04-28 Limoeiro 0-0 Guarany  =>  2011 [Primeira fase] 2011-04-20 Limoeiro 0-0 Guarany  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-05-01 Limoeiro 3-3 Tiradentes-CE  =>  2011 [Primeira fase] 2011-04-24 Limoeiro 3-3 Tiradentes-CE  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-05-01 Itapipoca 2-0 Guarani de Juazeiro  =>  2011 [Primeira fase] 2011-04-24 Itapipoca 2-0 Guarani de Juazeiro  | obs ''
+  JOGO MUDOU (data): 2011 [Primeira fase] 2011-05-01 Crato 3-1 Quixadá  =>  2011 [Primeira fase] 2011-04-24 Crato 3-1 Quixadá  | obs ''
+  JOGO MUDOU (data): 2012 [Primeira fase] 2012-03-10 Tiradentes-CE 3-0 Icasa  =>  2012 [Primeira fase] 2012-04-10 Tiradentes-CE 3-0 Icasa  | obs ''
+  JOGO MUDOU (data): 2012 [Primeira fase] 2012-03-11 Crateús 2-1 Crato  =>  2012 [Primeira fase] 2012-04-11 Crateús 2-1 Crato  | obs ''
+  JOGO MUDOU (data): 2012 [Primeira fase] 2012-03-11 Guarani de Juazeiro 2-3 Fortaleza  =>  2012 [Primeira fase] 2012-04-11 Guarani de Juazeiro 2-3 Fortaleza  | obs ''
+  JOGO MUDOU (data): 2012 [Primeira fase] 2012-03-11 Itapipoca 0-0 Guarany  =>  2012 [Primeira fase] 2012-04-11 Itapipoca 0-0 Guarany  | obs ''
+  JOGO MUDOU (data): 2012 [Primeira fase] 2012-03-11 Horizonte 4-1 Trairiense  =>  2012 [Primeira fase] 2012-04-11 Horizonte 4-1 Trairiense  | obs ''
+  JOGO MUDOU (data): 2012 [Primeira fase] 2012-03-11 Ceará 1-0 Ferroviário-CE  =>  2012 [Primeira fase] 2012-04-11 Ceará 1-0 Ferroviário-CE  | obs ''
+  JOGO MUDOU (data): 2017 [Primeira fase] 2017-02-08 Tiradentes-CE 1-2 Horizonte  =>  2017 [Primeira fase] 2017-02-04 Tiradentes-CE 1-2 Horizonte  | obs ''
+  JOGO ENTROU: 1923 [Primeira fase] 1923-06-10 Botafogo-CE - Guarany de Fortaleza {awd} | obs 'W.O.: vitória do Guarany de Fortaleza; Guarany(F) won the points'
+  JOGO ENTROU: 1939 [2º Turno] 1939-10-26 Maguari 5-2 Tramways | obs 'realizado para substituir o do dia 08/10/39'
+  JOGO ENTROU: 1939 [2º Turno] 1939-12-04 Ceará 6-1 Tramways | obs 'realizado para substituir o do dia 24/09/39'
+  JOGO ENTROU: 1942 [Fase única] 1942-07-12 Maguari - Penarol-CE {awd} | obs 'W.O.: vitória do Maguari'
+  JOGO ENTROU: 1945 [1º Turno] 1945-08-05 Flamengo-CE - Luso {awd} | obs 'W.O.: vitória do Flamengo-CE'
+  JOGO ENTROU: 1945 [2º Turno] 1946-01-27 Ferroviário-CE - Fortaleza {awd} | obs 'W.O.: vitória do Ferroviário-CE'
+  JOGO ENTROU: 1996 [Turnos - Segunda fase] 1996-03-24 Itapipoca 3-1 América-R (pen 3-5) | obs ''
+  JOGO ENTROU: 1996 [Turnos - Segunda fase] 1996-03-24 Fortaleza 5-1 Guarani de Juazeiro | obs ''
+  JOGO ENTROU: 1999 [1º Turno - Final] 1999-02-28 Ceará 1-0 Fortaleza (pen 3-2) | obs ''
+  RESUMO jogos: {'placar+especial': 1, 'pen': 9, 'data': 34, 'saiu': 2, 'placar': 1, 'entrou': 9}
+  VARR clube 2 jogos no dia NOVO: Ferroviário-CE 1946-01-27: 1945 [2º Turno] 1946-01-27 Ferroviário-CE 1-0 Luso ; 1945 [2º Turno] 1946-01-27 Ferroviário-CE - Fortaleza {awd}
+  RESUMO varredura: clube-dia com 2+ jogos 3 -> 2 (novos 1)
+  RESUMO datas vazias: 137 -> 128

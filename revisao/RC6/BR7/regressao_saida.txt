@@ -1,0 +1,206 @@
+====================================================================================================
+bra-df-1
+edições 71 -> 71; jogos 4090 -> 4103; gols.csv 3879 -> 3886; artilheiros 71 -> 67; tabelas_publicadas 1115 -> 916; clubes 75 -> 75
+  1970: jogos: 62 -> 63 | ordem da classificação mudou: 7º Piloto->Coenge; 8º Coenge->Piloto
+  1973: jogos: 78 -> 84 | ordem da classificação mudou: 4º Unidos de Sobradinho->Jaguar-DF; 5º Humaitá (Guará)->Unidos de Sobradinho; 6º Jaguar-DF->Humaitá (Guará)
+  1974: jogos: 30 -> 31 | ordem da classificação mudou: 5º Unidos de Sobradinho->Relações Exteriores; 6º Luziânia->Unidos de Sobradinho; 7º Relações Exteriores->Luziânia | obs: '' -> 'classificação pela "CLASSIFICAÇÃO FINAL" da página: a federação reverteu os pontos do CEUB (débito) e dos jogos do Unidos de Sobradinho (desistiu) e deu aos adversários os do Luziânia (abandonou); os jogos ficam com o placar de campo (BRDF1-002)'
+  1975: jogos: 57 -> 58 | ordem da classificação mudou: 5º CEUB->Canarinho; 6º Canarinho->CEUB
+  1988: jogos: 113 -> 115 | pontos mudaram: Guará 30->32; Gama 28->30
+  1997: sem_data: 6 -> 0
+  1998: ajuste: '' -> 'Gama1,Guará1' | pontos mudaram: Gama 54->55; Guará 43->44
+  2002: ajuste: '' -> 'Candango EC-2' | pontos mudaram: Candango EC 64->62
+  2004: ajuste: '' -> 'Sobradinho3' | ordem da classificação mudou: 6º Unaí EC->Sobradinho; 7º Luziânia->Unaí EC; 8º Sobradinho->Luziânia
+  2006: jogos: 51 -> 52 | gols: 151 -> 154 | pontos mudaram: Luziânia 21->24
+  2007: ajuste: '' -> 'Luziânia-3' | pontos mudaram: Luziânia 10->7
+  2014: jogos: 79 -> 80 | gols: 169 -> 174 | pontos mudaram: Brasília 30->33
+  2015: gols: 146 -> 143
+  2016: rebaix: '' -> 'Cruzeiro-DF,SESP Brasília'
+  2022: rebaix: '' -> 'Luziânia,Unaí EC'
+  2026: rebaix: '' -> 'ARUC,Brasília'
+  chaves de jogo que saíram: 35; entraram: 48
+    ENTROU 1970 1970-11-08 Coenge - Grêmio Brasiliense pen - esp=awd [1º Turno]
+    ENTROU 1973 1973-12-16 Jaguar-DF - Humaitá (Guará) pen - esp=awd [2º Turno]
+    ENTROU 1973 1974-01-13 CEUB - Carioca-DF pen - esp=awd [2º Turno]
+    ENTROU 1973 1974-01-20 Jaguar-DF - Carioca-DF pen - esp=awd [2º Turno]
+    ENTROU 1973 1974-01-26 América (Sobradinho) - Carioca-DF pen - esp=awd [2º Turno]
+    ENTROU 1973 1974-02-02 Atlético (Brazlândia) - Carioca-DF pen - esp=awd [2º Turno]
+    ENTROU 1973 1974-02-02 CEUB - Luziânia pen - esp=awd [2º Turno]
+    ENTROU 1974 1974-08-18 Unidos de Sobradinho - Luziânia pen - esp=awd [1º Turno]
+    ENTROU 1975 1975-10-04 Canarinho - Humaitá (Guará) pen - esp=awd [1º Turno]
+    MUDOU 1987 Brasília x Ceilândia: 1987-03-29 0-0 (-)  [1º Turno - Desempate] -> 1987-03-29 0-0 (4-3)  [1º Turno - Desempate]  (pm,pv)
+    ENTROU 1988 1988-03-27 Gama - Planaltina pen - esp=awd [1º Turno]
+    ENTROU 1988 1988-03-27 Guará - Ceilândia pen - esp=awd [1º Turno]
+    MUDOU 1989 Gama x Brasília: 1989-03-05 0-0 (-)  [1º Turno] -> 1989-03-05 0-0 (5-6)  [1º Turno]  (pm,pv)
+    MUDOU 1989 Taguatinga x Ceilândia: 1989-03-05 0-0 (-)  [1º Turno] -> 1989-03-05 0-0 (6-7)  [1º Turno]  (pm,pv)
+    MUDOU 1989 Brasília x Tiradentes-DF: 1989-03-26 1-1 (-)  [1º Turno] -> 1989-03-26 1-1 (5-4)  [1º Turno]  (pm,pv)
+    MUDOU 1989 Tiradentes-DF x Taguatinga: 1989-04-02 1-1 (-)  [1º Turno] -> 1989-04-02 1-1 (3-4)  [1º Turno]  (pm,pv)
+    MUDOU 1989 Ceilândia x Brasília: 1989-04-16 2-2 (-)  [1º Turno] -> 1989-04-16 2-2 (4-3)  [1º Turno]  (pm,pv)
+    MUDOU 1989 Ceilândia x Tiradentes-DF: 1989-05-07 0-0 (-)  [2º Turno] -> 1989-05-07 0-0 (1-4)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Planaltina x Gama: 1989-05-07 1-1 (-)  [2º Turno] -> 1989-05-07 1-1 (2-3)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Guará x Ceilândia: 1989-05-17 2-2 (-)  [2º Turno] -> 1989-05-17 2-2 (3-0)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Tiradentes-DF x Brasília: 1989-05-17 0-0 (-)  [2º Turno] -> 1989-05-17 0-0 (3-4)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Gama x Guará: 1989-05-21 1-1 (-)  [2º Turno] -> 1989-05-21 1-1 (2-3)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Taguatinga x Tiradentes-DF: 1989-05-21 0-0 (-)  [2º Turno] -> 1989-05-21 0-0 (5-3)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Guará x Taguatinga: 1989-05-24 1-1 (-)  [2º Turno] -> 1989-05-24 1-1 (3-4)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Brasília x Ceilândia: 1989-05-28 0-0 (-)  [2º Turno] -> 1989-05-28 0-0 (4-3)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Gama x Taguatinga: 1989-05-28 0-0 (-)  [2º Turno] -> 1989-05-28 0-0 (3-4)  [2º Turno]  (pm,pv)
+    MUDOU 1989 Guará x Brasília: 1989-06-11 1-1 (-)  [3º Turno] -> 1989-06-11 1-1 (4-5)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Tiradentes-DF x Gama: 1989-06-14 2-2 (-)  [3º Turno] -> 1989-06-14 2-2 (4-3)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Gama x Ceilândia: 1989-06-18 1-1 (-)  [3º Turno] -> 1989-06-18 1-1 (4-3)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Planaltina x Brasília: 1989-06-18 0-0 (-)  [3º Turno] -> 1989-06-18 0-0 (1-3)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Brasília x Gama: 1989-06-25 1-1 (-)  [3º Turno] -> 1989-06-25 1-1 (6-5)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Sobradinho x Tiradentes-DF: 1989-06-25 0-0 (-)  [3º Turno] -> 1989-06-25 0-0 (5-4)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Taguatinga x Guará: 1989-06-25 1-1 (-)  [3º Turno] -> 1989-06-25 1-1 (7-6)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Sobradinho x Planaltina: 1989-07-02 1-1 (-)  [3º Turno] -> 1989-07-02 1-1 (3-0)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Tiradentes-DF x Ceilândia: 1989-07-02 0-0 (-)  [3º Turno] -> 1989-07-02 0-0 (9-10)  [3º Turno]  (pm,pv)
+    MUDOU 1989 Sobradinho x Gama: 1989-07-09 2-2 (-)  [3º Turno] -> 1989-07-09 2-2 (8-7)  [3º Turno]  (pm,pv)
+    MUDOU 1997 Botafogo Sobradinho x Gama:  1-1 (-)  [Semifinal] -> 1997-07-13 1-1 (-)  [Semifinal]  (data)
+    MUDOU 1997 Planaltina x Brasília:  1-2 (-)  [Semifinal] -> 1997-07-13 1-2 (-)  [Semifinal]  (data)
+    MUDOU 1997 Brasília x Planaltina:  1-2 (-)  [Semifinal] -> 1997-07-20 1-2 (-)  [Semifinal]  (data)
+    MUDOU 1997 Gama x Botafogo Sobradinho:  3-0 (-)  [Semifinal] -> 1997-07-20 3-0 (-)  [Semifinal]  (data)
+    MUDOU 1997 Gama x Brasília:  2-0 (-)  [Final] -> 1997-07-27 2-0 (-)  [Final]  (data)
+    MUDOU 1997 Brasília x Gama:  0-2 (-)  [Final] -> 1997-08-03 0-2 (-)  [Final]  (data)
+    ENTROU 2006 2006-03-05 Ceilândia 1-2 Luziânia pen - esp= [Fase final]
+    MUDOU 2011 Brasília x Brasiliense: 2011-02-09 0-4 (-)  [Primeira fase] -> 2011-02-05 0-4 (-)  [Primeira fase]  (data)
+    MUDOU 2011 Candango EC x Botafogo-DF: 2011-02-09 1-1 (-)  [Primeira fase] -> 2011-02-05 1-1 (-)  [Primeira fase]  (data)
+    MUDOU 2012 Gama x Formosa: 2012-03-25 0-0 (-)  [1º Turno - Disputa do 5º lugar] -> 2012-03-25 0-0 (4-5)  [1º Turno - Disputa do 5º lugar]  (pm,pv)
+    ENTROU 2014 2014-03-13 Brasília 3-2 Formosa pen - esp= [Primeira fase]
+    MUDOU 2015 Ceilândia x Unaí EC: 2015-01-25 3-0 (-)  [Primeira fase] -> 2015-01-25 - (-) awd [Primeira fase]  (gm,gv,esp)
+  clubes novos: []; sumidos: []
+  artilheiros saíram: [('1971', 'Dinarte', 'CEUB', '8'), ('1972', 'Celino', 'Serviço Gráfico', '8'), ('1973', 'Humberto', 'Relações Exteriores', '12'), ('1975', 'Lucas', 'CEUB', '11')]
+  artilheiros entraram: []
+  tipos de gol: Counter({'normal': 3691, 'penalti': 116, 'contra': 62, 'falta': 10}) -> Counter({'normal': 3696, 'penalti': 115, 'contra': 65, 'falta': 10})
+  varredura: clube x ele mesmo 0; jogo repetido mesmo dia 0 []; clube 2 jogos no dia 0 (antes 0); NOVOS: []
+  vice sem campeão: []; ano 0000: []; nomes ruins: []; autores suspeitos: ['Aderbal -', 'Paulinho -', 'Wander -']
+====================================================================================================
+bra-ms-1
+edições 48 -> 48; jogos 3515 -> 3520; gols.csv 2432 -> 2435; artilheiros 49 -> 49; tabelas_publicadas 989 -> 770; clubes 66 -> 66
+  1981: ajuste: '' -> 'Operário-MS1,Comercial-MS1' | pontos mudaram: Operário-MS 29->30; Comercial-MS 21->22
+  1982: ajuste: '' -> 'Operário-MS1,Corumbaense1' | pontos mudaram: Operário-MS 26->27; Corumbaense 22->23
+  1983: ajuste: '' -> 'Operário-MS1' | pontos mudaram: Operário-MS 49->50
+  1988: terceiro: 'Comercial-MS' -> 'Douradense' | jogos: 85 -> 90 | gols: 148 -> 150 | sem_data: 6 -> 9 | ordem da classificação mudou: 3º Comercial-MS->Douradense; 4º Douradense->Comercial-MS
+  1996: ajuste: '' -> 'Operário de Dourados-1' | pontos mudaram: Operário de Dourados 3->2
+  1997: sem_data: 2 -> 0
+  2000: terceiro: 'Paranaibense' -> 'Corinthians (Bataguassu)' | ordem da classificação mudou: 3º Paranaibense->Corinthians (Bataguassu); 4º Corinthians (Bataguassu)->Paranaibense
+  2001: ajuste: '' -> 'Moreninhas-3' | pontos mudaram: Moreninhas 7->4
+  2002: ajuste: '' -> 'Ponta Porã-1,Moreninhas1' | pontos mudaram: Ponta Porã 23->22; Moreninhas 5->6
+  2003: ajuste: '' -> 'Pantanal-3' | pontos mudaram: Pantanal 13->10
+  2007: ajuste: '' -> 'Coxim-6' | ordem da classificação mudou: 5º Coxim->Corumbaense; 6º Corumbaense->Coxim
+  2008: ajuste: '' -> 'Misto2' | pontos mudaram: Misto 46->48
+  2011: terceiro: 'Naviraiense' -> 'Comercial-MS' | ordem da classificação mudou: 3º Naviraiense->Comercial-MS; 4º Comercial-MS->Naviraiense; 5º Ivinhema->Maracaju; 6º Maracaju->Águia Negra; 7º Águia Negra->Ivinhema
+  2015: rebaix: '' -> 'CENE,Ubiratan'
+  2018: ajuste: '' -> 'Costa Rica EC-13' | ordem da classificação mudou: 9º Costa Rica EC->Operário de Dourados; 10º Operário de Dourados->Costa Rica EC
+  2019: rebaix: '' -> 'Novoperário,Operário de Dourados,URSO Mundo Novo,União-MS'
+  2020: rebaix: '' -> 'Nova Andradina,Pontaporanense'
+  2021: ajuste: '' -> 'Costa Rica EC-3' | pontos mudaram: Costa Rica EC 45->42
+  2023: rebaix: '' -> 'Comercial-MS,Operário de Dourados'
+  2024: rebaix: '' -> 'Novoperário,Náutico-MS'
+  2026: rebaix: '' -> 'Costa Rica EC,Águia Negra'
+  chaves de jogo que saíram: 8; entraram: 13
+    ENTROU 1988  Comercial (Ponta Porã) - Douradense pen - esp=emp [2º Turno]
+    ENTROU 1988  Corumbaense - Comercial (Ponta Porã) pen - esp=emp [1º Turno]
+    ENTROU 1988  EC Aquidauana - Taveirópolis pen - esp=emp [1º Turno]
+    ENTROU 1988 1988-05-05 Corumbaense - Douradense pen - esp=awd [1º Turno]
+    MUDOU 1988 Operário-MS x Comercial-MS: 1988-07-03 0-0 (-)  [2º Turno] -> 1988-07-03 0-0 (-)  [Semifinal]  (fase)
+    ENTROU 1988 1988-07-03 Ubiratan 2-0 Douradense pen - esp= [Semifinal]
+    MUDOU 1997 Operário-MS x Comercial-MS:  2-0 (-)  [Final] -> 1997-07-06 2-0 (-)  [Final]  (data)
+    MUDOU 1997 Operário-MS x Comercial-MS:  0-0 (-)  [Final] -> 1997-07-13 0-0 (-)  [Final]  (data)
+    MUDOU 2017 Operário-MS x União-MS: 2017-01-28 4-0 (-)  [Primeira fase] -> 2017-02-01 4-0 (-)  [Primeira fase]  (data)
+    MUDOU 2017 Operário-MS x 7 de Setembro-MS: 2017-05-03 2-1 (-)  [Disputa do 3º lugar] -> 2017-05-02 2-1 (-)  [Disputa do 3º lugar]  (data)
+    MUDOU 2018 Corumbaense x Águia Negra: 2018-03-08 1-2 (-)  [Primeira fase] -> 2018-03-03 1-2 (-)  [Primeira fase]  (data)
+    MUDOU 2021 Novoperário x Dourados AC: 2021-03-06 0-3 (-)  [Primeira fase] -> 2021-02-06 0-3 (-)  [Primeira fase]  (data)
+    MUDOU 2021 Três Lagoas-MS x Comercial-MS: 2021-03-26 3-4 (-)  [Primeira fase] -> 2021-04-08 3-4 (-)  [Primeira fase]  (data)
+  clubes novos: []; sumidos: []
+  artilheiros saíram: []
+  artilheiros entraram: []
+  tipos de gol: Counter({'normal': 2313, 'penalti': 97, 'contra': 14, 'falta': 8}) -> Counter({'normal': 2312, 'penalti': 99, 'contra': 16, 'falta': 8})
+  varredura: clube x ele mesmo 0; jogo repetido mesmo dia 0 []; clube 2 jogos no dia 1 (antes 1); NOVOS: []
+  vice sem campeão: []; ano 0000: []; nomes ruins: []; autores suspeitos: []
+====================================================================================================
+bra-rr-1
+edições 73 -> 73; jogos 1000 -> 1011; gols.csv 1792 -> 1803; artilheiros 56 -> 47; tabelas_publicadas 471 -> 423; clubes 15 -> 15
+  1986: jogos: 43 -> 54 | sem_data: 0 -> 2 | ordem da classificação mudou: 7º GAS->São Raimundo-RR; 8º São Raimundo-RR->GAS
+  1998: ajuste: '' -> 'São Raimundo-RR1' | pontos mudaram: São Raimundo-RR 14->15
+  1999: ajuste: '' -> 'Rio Negro-RR1' | pontos mudaram: Rio Negro-RR 21->22
+  2005: gols: 214 -> 216
+  2009: ajuste: '' -> 'Atlético Roraima-1' | pontos mudaram: Atlético Roraima 23->22
+  2014: ajuste: '' -> 'Rio Negro-RR-3' | ordem da classificação mudou: 4º Rio Negro-RR->Atlético Roraima; 5º Atlético Roraima->Rio Negro-RR
+  2026: rebaix: '' -> 'Atlético Roraima'
+  chaves de jogo que saíram: 7; entraram: 18
+    ENTROU 1986  Progresso-RR - GAS pen - esp=emp [1º Turno]
+    ENTROU 1986  River-RR - Náutico-RR pen - esp=emp [1º Turno]
+    ENTROU 1986 1986-08-08 São Raimundo-RR - Atlético Roraima pen - esp=emp [2º Turno]
+    ENTROU 1986 1986-08-13 River-RR - GAS pen - esp=awd [2º Turno]
+    ENTROU 1986 1986-10-15 Progresso-RR - São Raimundo-RR pen - esp=awd [2º Turno]
+    ENTROU 1986 1986-10-22 Baré - River-RR pen - esp=awd [2º Turno]
+    ENTROU 1986 1986-10-22 Rio Negro-RR - Náutico-RR pen - esp=awd [2º Turno]
+    ENTROU 1986 1986-10-29 Baré - GAS pen - esp=awd [2º Turno]
+    ENTROU 1986 1986-11-09 Náutico-RR - Atlético Roraima pen - esp=awd [2º Turno]
+    ENTROU 1986 1986-11-09 São Raimundo-RR - River-RR pen - esp=emp [2º Turno]
+    ENTROU 1986 1986-11-19 River-RR - Rio Negro-RR pen - esp=emp [2º Turno]
+    MUDOU 2005 Atlético Roraima x Baré: 2005-06-18 3-3 (-)  [2º Turno - Final] -> 2005-06-18 4-4 (3-1)  [2º Turno - Final]  (gm,gv,pm,pv)
+    MUDOU 2005 São Raimundo-RR x Atlético Roraima: 2005-06-25 1-1 (-)  [Fase final] -> 2005-06-25 1-1 (4-3)  [Fase final]  (pm,pv)
+    MUDOU 2008 Progresso-RR x Atlético Roraima: 2008-05-31 2-2 (-)  [1º Turno - Final] -> 2008-05-31 2-2 (5-4)  [1º Turno - Final]  (pm,pv)
+    MUDOU 2023 São Raimundo-RR x Rio Negro-RR: 2023-04-22 3-0 (-)  [2º Turno] -> 2023-04-25 3-0 (-)  [2º Turno]  (data)
+    MUDOU 2023 Atlético Roraima x São Raimundo-RR: 2023-04-16 0-0 (-)  [2º Turno] -> 2023-04-28 0-0 (-)  [2º Turno]  (data)
+    MUDOU 2023 São Raimundo-RR x GAS: 2023-05-10 3-0 (-)  [2º Turno] -> 2023-05-02 3-0 (-)  [2º Turno]  (data)
+    MUDOU 2023 GAS x Progresso-RR: 2023-05-16 4-0 (-)  [2º Turno] -> 2023-05-10 4-0 (-)  [2º Turno]  (data)
+  clubes novos: []; sumidos: []
+  artilheiros saíram: [('1953', 'Aderaldo', 'Atlético Roraima', '5'), ('1953', 'Chico', 'Baré', '5'), ('1953', 'Walter', 'Atlético Roraima', '5'), ('1954', 'Caveira', 'Baré', '5'), ('1970', 'Augusto', 'Baré', '1'), ('1970', 'Nelson', 'GAS', '1'), ('1970', 'Roberto', 'Baré', '1'), ('1977', 'Palhetinha', 'São Raimundo-RR', '1'), ('1978', 'Dias', 'Atlético Roraima', '4')]
+  artilheiros entraram: []
+  tipos de gol: Counter({'normal': 1654, 'penalti': 103, 'contra': 23, 'falta': 12}) -> Counter({'normal': 1665, 'penalti': 103, 'contra': 23, 'falta': 12})
+  varredura: clube x ele mesmo 0; jogo repetido mesmo dia 0 []; clube 2 jogos no dia 0 (antes 1); NOVOS: []
+  vice sem campeão: []; ano 0000: []; nomes ruins: []; autores suspeitos: ['Le�s', 'Macal�', 'Marin�lson', 'R�nei', 'Tom�z', 'T�i']
+====================================================================================================
+bra-ro-1
+edições 82 -> 82; jogos 2097 -> 2106; gols.csv 1997 -> 2004; artilheiros 46 -> 46; tabelas_publicadas 757 -> 672; clubes 67 -> 67
+  1976: ajuste: '' -> 'EC Rondônia-1' | pontos mudaram: EC Rondônia 2->1
+  1992: jogos: 109 -> 112 | ordem da classificação mudou: 7º SE Ariquemes->Colorado (Pimenta Bueno); 8º Colorado (Pimenta Bueno)->SE Ariquemes; 10º Santos (Jaru)->Operário-RO; 11º Operário-RO->Santos (Jaru)
+  1993: jogos: 106 -> 107 | pontos mudaram: Pimentense 21->23
+  1994: jogos: 53 -> 54 | ajuste: '' -> 'SE Ariquemes1,Flamengo-RO1' | pontos mudaram: SE Ariquemes 20->21; Flamengo-RO 20->23
+  1995: jogos: 53 -> 54 | pontos mudaram: SE Ariquemes 26->29
+  1996: jogos: 18 -> 20 | ordem da classificação mudou: 4º União Cacoalense->Ariquemes AC; 5º Ariquemes AC->União Cacoalense
+  2007: gols: 152 -> 155
+  2008: ajuste: '' -> 'União Cacoalense2' | pontos mudaram: União Cacoalense 9->11
+  2013: ajuste: '' -> 'Ariquemes-3' | pontos mudaram: Ariquemes 22->19
+  2016: ajuste: '' -> 'Ji-Paraná-3' | ordem da classificação mudou: 4º Ji-Paraná->Guajará; 5º Guajará->Ji-Paraná
+  2018: jogos: 62 -> 63 | ajuste: '' -> 'Guajará-6' | pontos mudaram: Vilhenense 25->26; Guajará 22->17
+  2022: terceiro: 'Gazin Porto Velho EC' -> 'Genus' | rebaix: '' -> 'Pimentense' | ajuste: '' -> 'Gazin Porto Velho EC-6' | ordem da classificação mudou: 3º Gazin Porto Velho EC->Genus; 4º Genus->Gazin Porto Velho EC
+  2023: rebaix: '' -> 'Rondoniense'
+  chaves de jogo que saíram: 21; entraram: 30
+    MUDOU 1991 Flamengo-RO x Pinheiros-RO: 1991-10-03 1-0 (-)  [Segunda fase] -> 1991-10-13 1-0 (-)  [Segunda fase]  (data)
+    ENTROU 1992 1992-10-25 Operário-RO - Pinheiros-RO pen - esp=awd [2º Turno]
+    ENTROU 1992 1992-11-01 Colorado (Pimenta Bueno) - Operário-RO pen - esp=awd [2º Turno]
+    ENTROU 1992 1992-11-01 União Cacoalense - Pinheiros-RO pen - esp=awd [2º Turno]
+    MUDOU 1992 Ji-Paraná x Flamengo-RO: 1992-11-15 2-1 (-)  [2º Turno - Segunda fase] -> 1992-11-15 2-1 (5-4)  [2º Turno - Segunda fase]  (pm,pv)
+    ENTROU 1993 1993-10-03 Pimentense - Vilhena pen - esp=awd [2º Turno - Segunda fase]
+    ENTROU 1994 1994-12-04 Flamengo-RO - Pimentense pen - esp=awd [Fase final]
+    ENTROU 1995 1995-12-16 SE Ariquemes - Jaru FC pen - esp=awd [Fase final]
+    ENTROU 1996 1996-07-21 Ariquemes AC - União Cacoalense pen - esp=awd [Segunda fase]
+    ENTROU 1996 1996-08-04 Ariquemes AC - Grêmio (Espigão do Oeste) pen - esp=awd [Segunda fase]
+    MUDOU 1999 Genus x Pinheiros-RO: 1999-10-14 1-1 (-)  [Semifinal] -> 1999-10-17 1-1 (-)  [Semifinal]  (data)
+    MUDOU 1999 Pinheiros-RO x Ji-Paraná: 1999-08-01 1-1 (-)  [Final] -> 1999-10-31 1-1 (-)  [Final]  (data)
+    MUDOU 2007 Ulbra-RO x Vilhena: 2007-04-20 2-1 (-)  [Semifinal] -> 2007-05-20 2-1 (-)  [Semifinal]  (data)
+    MUDOU 2007 Ulbra-RO x Jaruense: 2007-06-03 3-2 (-)  [Final] -> 2007-06-03 5-3 (-)  [Final]  (gm,gv)
+    MUDOU 2008 Genus x União Cacoalense: 2008-05-15 3-2 (-)  [Primeira fase] -> 2008-05-08 3-2 (-)  [Primeira fase]  (data)
+    MUDOU 2011 Ariquemes x Espigão: 2011-07-03 1-0 (-)  [Final] -> 2011-07-03 1-0 (5-6)  [Final]  (pm,pv)
+    MUDOU 2012 Vilhena x Ji-Paraná: 2012-05-31 3-1 (-)  [Semifinal] -> 2012-05-31 3-1 (3-4)  [Semifinal]  (pm,pv)
+    MUDOU 2018 Vilhena x Genus: 2018-04-22 1-2 (-)  [Segunda fase] -> 2018-04-14 1-2 (-)  [Segunda fase]  (data)
+    MUDOU 2018 Real Ariquemes x Vilhenense: 2018-04-29 2-0 (-)  [Segunda fase] -> 2018-04-18 2-0 (-)  [Segunda fase]  (data)
+    ENTROU 2018 2018-04-28 Guajará 0-0 Vilhenense pen - esp= [Segunda fase]
+    MUDOU 2020 Guajará x Genus: 2020-03-18 - (-) awd [Primeira fase] -> 2020-03-22 - (-) awd [Primeira fase]  (data)
+    MUDOU 2020 União Cacoalense x Pimentense: 2020-03-18 - (-) awd [Primeira fase] -> 2020-03-22 - (-) awd [Primeira fase]  (data)
+    MUDOU 2020 Guaporé x União Cacoalense: 2020-03-22 - (-) awd [Primeira fase] -> 2020-03-28 - (-) awd [Primeira fase]  (data)
+    MUDOU 2020 Pimentense x Ji-Paraná: 2020-03-21 - (-) awd [Primeira fase] -> 2020-03-29 - (-) awd [Primeira fase]  (data)
+    MUDOU 2020 Barcelona-RO x União Cacoalense: 2020-03-29 - (-) awd [Primeira fase] -> 2020-04-05 - (-) awd [Primeira fase]  (data)
+    MUDOU 2020 Ji-Paraná x Guaporé: 2020-03-29 - (-) awd [Primeira fase] -> 2020-04-05 - (-) awd [Primeira fase]  (data)
+    MUDOU 2020 Rondoniense x Genus: 2020-03-29 - (-) awd [Primeira fase] -> 2020-04-05 - (-) awd [Primeira fase]  (data)
+    MUDOU 2021 Real Ariquemes x Guaporé: 2021-05-19 1-0 (-)  [Semifinal] -> 2021-05-19 1-0 (4-3)  [Semifinal]  (pm,pv)
+    MUDOU 2021 União Cacoalense x Gazin Porto Velho EC: 2021-05-27 2-1 (-)  [Semifinal] -> 2021-05-27 2-1 (6-5)  [Semifinal]  (pm,pv)
+    MUDOU 2021 Gazin Porto Velho EC x Real Ariquemes: 2021-07-14 1-1 (-)  [Final] -> 2021-07-14 1-1 (5-3)  [Final]  (pm,pv)
+  clubes novos: []; sumidos: []
+  artilheiros saíram: []
+  artilheiros entraram: []
+  tipos de gol: Counter({'normal': 1874, 'penalti': 78, 'contra': 23, 'falta': 22}) -> Counter({'normal': 1875, 'penalti': 78, 'contra': 29, 'falta': 22})
+  varredura: clube x ele mesmo 0; jogo repetido mesmo dia 0 []; clube 2 jogos no dia 1 (antes 1); NOVOS: []
+  vice sem campeão: []; ano 0000: []; nomes ruins: []; autores suspeitos: []

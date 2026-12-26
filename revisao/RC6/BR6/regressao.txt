@@ -1,0 +1,777 @@
+====================================================================================================
+bra-rn-1
+edições 107 -> 107; jogos 5725 -> 5739; linhas classif 730 -> 731
+  1920 vice: 'Atlético Potiguar' -> ''
+  1920 co_campeao: '' -> 'ABC'
+  1920 observacao: ''
+        -> 'título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista da RSSSF e o Futebol Nacional dão só o América'
+  1921 co_campeao: '' -> 'ABC'
+  1921 observacao: 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice dividido entre ABC e América (RSSSF e Futebol Nacional)'
+        -> 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre o Centro Esportivo Natalense (Atlético Potiguar) e o ABC (D-180, D-07): Bola n@ Área, Campeões do Futebol e Wikipédia en; a lista da RSSSF e o Futebol Nacional dão só o Centro (e o vice dividido entre ABC e América)'
+  1926 vice: 'ABC' -> ''
+  1926 co_campeao: '' -> 'ABC'
+  1926 observacao: 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia'
+        -> 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre América e ABC (D-180, D-07): Campeões do Futebol e Wikipédia en ("tie for champion"); a lista da RSSSF e o Futebol Nacional dão o América campeão e o ABC vice'
+  1933 num_clubes: '4' -> '5'
+  1993 formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata + pontos corridos + mata-mata'
+  1998 vice: 'Baraúnas' -> 'América-RN'
+  1998 observacao: ''
+        -> 'vice: o América, 2º da fase decisiva (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o Baraúnas'
+  1999 formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata'
+  2000 vice: 'América-RN' -> 'São Gonçalo-RN'
+  2000 observacao: ''
+        -> 'vice: o São Gonçalo, 2º do quadrangular final do 2º turno (o ABC ganhou os dois turnos; D-181, D-56c); a lista da RSSSF e o Futebol Nacional dão o América'
+  2001 formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata'
+  2002 vice: 'ABC' -> 'Coríntians-RN'
+  2003 formato: 'pontos corridos + 2 grupos + pontos corridos' -> 'pontos corridos + mata-mata + 2 grupos + mata-mata'
+  2008 formato: '2 grupos + mata-mata + pontos corridos' -> '2 grupos + mata-mata + pontos corridos + mata-mata'
+  1920 situacao: [('ABC', '', 'campeao'), ('Atlético Potiguar', 'vice', '')]
+  1933 top3: ['ABC', 'América-RN', 'Baixa Verde'] -> ['ABC', 'América-RN', 'Sport Club Natal']
+  1933 clubes na classif: sairam [] entraram ['Sport Club Natal']
+  1943 ajustes: {} -> {'Atlético Potiguar': '-4'}
+  1944 ajustes: {} -> {'Alecrim': '2'}
+  1950 ajustes: {} -> {'ABC': '1'}
+  1956 ajustes: {} -> {'Grêmio Natalense': '2'}
+  1988 ajustes: {} -> {'Riachuelo-RN': '-5'}
+  1990 ajustes: {} -> {'ABC': '-1'}
+  1997 ajustes: {} -> {'ABC': '2'}
+  1998 top3: ['ABC', 'Baraúnas', 'América-RN'] -> ['ABC', 'América-RN', 'Baraúnas']
+  1998 situacao: [('Baraúnas', 'vice', ''), ('América-RN', '', 'vice')]
+  2000 top3: ['ABC', 'América-RN', 'São Gonçalo-RN'] -> ['ABC', 'São Gonçalo-RN', 'América-RN']
+  2000 situacao: [('América-RN', 'vice', ''), ('São Gonçalo-RN', '', 'vice')]
+  2002 top3: ['América-RN', 'ABC', 'Coríntians-RN'] -> ['América-RN', 'Coríntians-RN', 'São Gonçalo-RN']
+  2002 ajustes: {} -> {'Coríntians-RN': '3', 'São Gonçalo-RN': '2'}
+  2002 situacao: [('ABC', 'vice', ''), ('Coríntians-RN', '', 'vice')]
+  2007 ajustes: {} -> {'ABC': '1', 'Baraúnas': '-1', 'São Gonçalo-RN': '-6'}
+  2008 ajustes: {} -> {'ASSU': '-6'}
+  2014 rebaixados: [] -> ['ASSU']
+  2024 ajustes: {} -> {'Baraúnas': '-6'}
+  2026 rebaixados: [] -> ['Globo FC']
+  -- jogos por temporada (nº jogos, gols, sem data) que mudaram:
+   1928: (13, 84, 0) -> (15, 84, 0)
+   1930: (13, 66, 0) -> (14, 66, 0)
+   1931: (7, 40, 0) -> (8, 40, 0)
+   1933: (10, 62, 0) -> (12, 62, 0)
+   1947: (44, 176, 2) -> (45, 176, 2)
+   1949: (25, 84, 0) -> (27, 84, 0)
+   1950: (46, 166, 0) -> (49, 166, 0)
+   1952: (28, 99, 0) -> (29, 99, 0)
+   1983: (122, 349, 0) -> (123, 349, 0)
+   1987: (79, 148, 0) -> (80, 148, 0)
+   1990: (42, 92, 1) -> (44, 92, 0)
+   1999: (73, 239, 13) -> (73, 239, 0)
+   2000: (116, 322, 6) -> (116, 322, 0)
+   2001: (96, 282, 0) -> (95, 279, 0)
+   2002: (94, 271, 0) -> (94, 270, 0)
+   2006: (84, 230, 0) -> (83, 224, 1)
+   2012: (101, 242, 0) -> (100, 239, 0)
+  -- jogos que sairam / entraram (confronto+placar, data ignorada):
+   SAIU  1964 1964-09-06 2º Turno | Alecrim 0-0 ABC | 
+   SAIU  1966 1967-03-19 Desempate | ABC 0-0 Alecrim | 0-0 a.e.t., 2-1 p.k.
+   SAIU  1966 1966-11-21 Desempate | Atlético Potiguar 0-0 Riachuelo-RN | 0-0 a.e.t., 2-3 p.k.
+   SAIU  1971 1971-08-01 Desempate | Força e Luz-RN 1-1 América-RN | 1-1 a.e.t., 4-5 p.k.
+   SAIU  1980 1980-11-30 3º Turno - Desempate | América-RN 0-0 ABC | 0-0 a.e.t., 4-2 p.k.
+   SAIU  1982 1982-11-21 3º Turno - Semifinal | América-RN 2-2 ABC | 0-0 a.e.t., 1-2 p.k.
+   SAIU  1982 1982-08-15 1º Turno | América-RN 0-0 Alecrim | 
+   SAIU  1986 1986-05-17 2º Turno - Segunda fase | Alecrim 0-0 ABC | 
+   SAIU  1989 1989-07-17 2º Turno - Segunda fase | ABC 0-0 América-RN | 
+   SAIU  1989 1989-06-07 1º Turno - Final | América-RN 0-0 Potiguar | 0-0 a.e.t., 5-4 p.k.
+   SAIU  2001 2001-05-30 Primeira fase | ABC 1-2 Coríntians-RN | 
+   SAIU  2002 2002-06-05 Semifinal | São Gonçalo-RN 1-1 Coríntians-RN | 
+   SAIU  2006 2006-03-08 Primeira fase | São Gonçalo-RN 2-3 Alecrim | 
+   SAIU  2006 2006-02-15 Primeira fase | São Gonçalo-RN 3-1 Macau | 
+   SAIU  2008 2008-02-15 Semifinal | ASSU 1-1 Santa Cruz-RN | 
+   SAIU  2012 2012-04-15 Semifinal | ABC 1-2 América-RN | 
+   ENTROU 1928 1929-02-06 Fase única | Alecrim -/n/p Paissandu | 
+   ENTROU 1928 1929-02-06 Fase única | Santa Cruz Esporte e Cultura -/n/p Alecrim | 
+   ENTROU 1930 1930-08-10 2º Turno | Sport Club Natal -/awd Santa Cruz Esporte e Cultura | W.O.: vitória do Sport Club Natal
+   ENTROU 1931 1931-07-20 1º Turno | ABC -/awd Santa Cruz Esporte e Cultura | W.O.: vitória do ABC
+   ENTROU 1933 1933-10-08 1º Turno | ABC -/awd Sport Club Natal | W.O.: vitória do ABC
+   ENTROU 1933 1933-10-17 1º Turno | Sport Club Natal -/awd CS Força e Luz | W.O.: vitória do Sport Club Natal
+   ENTROU 1947 1947-12-28 2º Turno | Atlético Potiguar -/awd Alecrim | W.O.: vitória do Atlético Potiguar; The match was not played and the points were awarded t
+   ENTROU 1949 1949-12-01 Fase única | Atlético Potiguar -/awd Riachuelo-RN | W.O.: vitória do Atlético Potiguar
+   ENTROU 1949 1949-11-20 Fase única | Potiguar de Parnamirim -/awd Riachuelo-RN | W.O.: vitória do Potiguar de Parnamirim
+   ENTROU 1950 1950-08-13 1º Turno | ABC -/awd Potiguar de Parnamirim | W.O.: vitória do ABC
+   ENTROU 1950 1950-09-14 1º Turno | Alecrim -/awd Potiguar de Parnamirim | W.O.: vitória do Alecrim
+   ENTROU 1950 1950-08-27 1º Turno | América-RN -/awd Potiguar de Parnamirim | W.O.: vitória do América-RN
+   ENTROU 1952 1952-11-23 2º Turno | Atlético Potiguar -/awd Alecrim | W.O.: vitória do Alecrim; O Atlético comunicou desistência do campeonato com 48 horas de a
+   ENTROU 1964 1964-08-09 Fase final | Alecrim 0-0 p2-1 ABC | aet 0-0
+   ENTROU 1966 1967-03-19 Desempate | ABC 0-0 p2-1 Alecrim | 
+   ENTROU 1966 1966-11-21 Desempate | Atlético Potiguar 0-0 p2-3 Riachuelo-RN | 
+   ENTROU 1971 1971-08-01 Desempate | Força e Luz-RN 1-1 p4-5 América-RN | 
+   ENTROU 1980 1980-11-30 3º Turno - Desempate | América-RN 0-0 p4-2 ABC | 
+   ENTROU 1982 1982-11-21 3º Turno - Semifinal | América-RN 2-2 p2-1 ABC | 
+   ENTROU 1982 1982-09-07 1º Turno - Final | América-RN 0-0 p5-4 Alecrim | 
+   ENTROU 1983 1983-11-03 3º Turno | Riachuelo-RN -/awd Potyguar Seridoense | W.O.: vitória do Riachuelo-RN
+   ENTROU 1986 1986-05-28 2º Turno - Final | Alecrim 0-0 p1-3 ABC | 
+   ENTROU 1987 1987-07-22 2º Turno - Final | Baraúnas -/awd ABC | W.O.: vitória do Baraúnas
+   ENTROU 1989 1989-08-23 3º Turno - Desempate | ABC 0-0 p2-4 América-RN | 
+   ENTROU 1989 1989-06-07 1º Turno - Final | América-RN 0-0 p5-4 Potiguar | 
+   ENTROU 1990 1990-05-11 3º Turno | Alecrim -/awd Potiguar | W.O.: vitória do Alecrim
+   ENTROU 1990 1990-05-03 3º Turno | América-RN -/awd Potiguar | W.O.: vitória do América-RN
+   ENTROU 2002 2002-06-05 Semifinal | São Gonçalo-RN 0-1 Coríntians-RN | 
+   ENTROU 2006 2006-02-12 Primeira fase | São Gonçalo-RN 3-0 Macau | América; att: preliminary of Alecrim
+   ENTROU 2008 2008-02-15 1º Turno - Semifinal | ASSU 1-1 p7-8 Santa Cruz-RN | 
+  -- datas mudadas (confronto+placar iguais):
+   total 94
+   1964 Alecrim 0-0 ABC: ['1964-08-09', '1964-09-06', '1965-01-31'] -> ['1964-09-06', '1965-01-31']
+   1982 América-RN 0-0 Alecrim: ['1982-08-15', '1982-09-07', '1982-12-01'] -> ['1982-08-15', '1982-12-01']
+   1986 Alecrim 0-0 ABC: ['1986-05-17', '1986-05-28', '1986-08-17'] -> ['1986-05-17', '1986-08-17']
+   1989 ABC 0-0 América-RN: ['1989-07-17', '1989-08-21', '1989-08-23'] -> ['1989-07-17', '1989-08-21']
+   1990 Alecrim 0-0 ABC: [''] -> ['1990-05-03']
+   1990 Baraúnas 0-1 América-RN: ['1990-05-09'] -> ['1990-05-11']
+   1999 ABC 0-1 América-RN: [''] -> ['1999-07-01']
+   1999 ABC 0-3 América-RN: [''] -> ['1999-06-17']
+   1999 ABC 1-0 América-RN: [''] -> ['1999-07-04']
+   1999 ABC 1-3 América-RN: [''] -> ['1999-04-21']
+   1999 ABC 2-3 América-RN: [''] -> ['1999-06-24']
+   1999 ABC 3-3 América-RN: [''] -> ['1999-04-18']
+   1999 América-RN 0-0 ABC: [''] -> ['1999-06-27']
+   1999 América-RN 0-2 ABC: ['', ''] -> ['1999-04-25', '1999-06-20']
+   1999 Baraúnas 0-3 ABC: [''] -> ['1999-06-06']
+   1999 Baraúnas 3-2 América-RN: [''] -> ['1999-03-28']
+   1999 Pauferrense 1-4 ABC: [''] -> ['1999-03-28']
+   1999 Pauferrense 2-2 América-RN: [''] -> ['1999-06-06']
+   2000 ABC 1-1 Coríntians-RN: [''] -> ['2000-04-19']
+   2000 Alecrim 2-1 América-RN: [''] -> ['2000-04-19']
+   2000 América-RN 2-1 Alecrim: [''] -> ['2000-04-16']
+   2000 Coríntians-RN 1-1 ABC: ['', '2000-06-22'] -> ['2000-04-16', '2000-06-22']
+   2000 Potiguar 1-1 São Gonçalo-RN: [''] -> ['2000-04-16']
+   2000 São Gonçalo-RN 4-0 Potiguar: [''] -> ['2000-04-19']
+   2001 ABC 1-2 Coríntians-RN: ['2001-05-30', '2002-05-09'] -> ['2001-05-09']
+   2001 América-RN 0-1 Coríntians-RN: ['2002-06-24'] -> ['2001-06-24']
+   2001 América-RN 3-0 Coríntians-RN: ['2002-06-17'] -> ['2001-06-17']
+   2001 Coríntians-RN 1-0 América-RN: ['2002-06-20', '2002-06-27'] -> ['2001-06-20', '2001-06-27']
+   2001 Coríntians-RN 2-1 ABC: ['2002-05-13'] -> ['2001-05-13']
+   2006 ABC 0-1 São Gonçalo-RN: ['2006-02-12'] -> ['2006-02-05']
+   2006 ABC 1-1 Macau: ['2006-02-05'] -> ['2006-01-28']
+   2006 ABC 1-2 Potiguar de Parnamirim: ['2006-03-19'] -> ['2006-03-12']
+   2006 ABC 1-2 Potiguar: ['2006-03-15'] -> ['2006-03-10']
+   2006 ABC 2-2 ASSU: ['2006-06-18'] -> ['2006-03-15']
+   2006 ABC 5-1 Coríntians-RN: ['2006-03-08'] -> ['2006-03-02']
+   2006 ASSU 1-0 Alecrim: ['2006-02-05'] -> ['2006-01-29']
+   2006 ASSU 1-3 Baraúnas: ['2006-02-12'] -> ['2006-02-05']
+   2006 ASSU 2-0 Potiguar de Parnamirim: ['2006-02-19'] -> ['2006-02-12']
+   2006 ASSU 2-2 Coríntians-RN: ['2006-03-15'] -> ['2006-03-08']
+   2006 ASSU 3-2 Potiguar: ['2006-02-15'] -> ['2006-02-08']
+   2006 Alecrim 0-1 América-RN: ['2006-06-12'] -> ['2006-03-15']
+   2006 Alecrim 0-1 Santa Cruz-RN: ['2006-02-08'] -> ['2006-02-05']
+   2006 Alecrim 1-0 Potiguar: ['2006-02-19'] -> ['2006-02-15']
+   2006 Alecrim 2-1 Macau: ['2006-03-18'] -> ['2006-03-12']
+   2006 Alecrim 2-1 Potyguar Seridoense: ['2006-03-05'] -> ['2006-02-22']
+   2006 Alecrim 3-2 São Gonçalo-RN: ['2006-03-02'] -> ['']
+   2006 América-RN 0-0 São Gonçalo-RN: ['2006-03-15'] -> ['2006-03-08']
+   2006 América-RN 0-3 ABC: ['2006-03-05'] -> ['2006-02-20']
+   2006 América-RN 1-1 Baraúnas: ['2006-03-06', '2006-03-26'] -> ['2006-02-22', '2006-03-26']
+   2006 América-RN 2-0 Santa Cruz-RN: ['2006-02-22'] -> ['2006-02-15']
+   2006 Baraúnas 1-1 ABC: ['2006-02-15'] -> ['2006-02-08']
+   2006 Baraúnas 2-0 São Gonçalo-RN: ['2006-03-05'] -> ['2006-02-20']
+   2006 Baraúnas 3-0 Macau: ['2006-02-22'] -> ['2006-02-15']
+   2006 Baraúnas 4-1 Alecrim: ['2006-03-12'] -> ['2006-03-08']
+   2006 Baraúnas 6-2 Coríntians-RN: ['2006-02-05'] -> ['2006-01-29']
+   2006 Coríntians-RN 1-1 Alecrim: ['2006-02-15'] -> ['2006-02-08']
+   2006 Coríntians-RN 1-2 América-RN: ['2006-03-26'] -> ['2006-03-12']
+   2006 Coríntians-RN 2-1 Potiguar de Parnamirim: ['2006-02-22'] -> ['2006-02-15']
+   2006 Coríntians-RN 2-1 Potiguar: ['2006-03-05'] -> ['2006-02-20']
+   2006 Coríntians-RN 2-3 São Gonçalo-RN: ['2006-02-08'] -> ['2006-02-01']
+   2006 Macau 0-2 América-RN: ['2006-02-15'] -> ['2006-02-08']
+   2006 Macau 1-1 Santa Cruz-RN: ['2006-02-08'] -> ['2006-02-01']
+   2006 Macau 3-0 Potyguar Seridoense: ['2006-03-01'] -> ['2006-02-18']
+   2006 Potiguar 1-0 América-RN: ['2006-02-08'] -> ['2006-02-01']
+   2006 Potiguar 1-0 Macau: ['2006-02-12'] -> ['2006-02-05']
+   2006 Potiguar 4-0 Potyguar Seridoense: ['2006-06-07'] -> ['2006-03-12']
+   2006 Potiguar 4-2 Santa Cruz-RN: ['2006-03-08'] -> ['2006-03-01']
+   2006 Potiguar de Parnamirim 1-2 Baraúnas: ['2006-02-05'] -> ['2006-02-01']
+   2006 Potiguar de Parnamirim 1-2 Macau: ['2006-03-12'] -> ['2006-03-08']
+   2006 Potiguar de Parnamirim 2-0 Potyguar Seridoense: ['2006-02-12'] -> ['2006-02-08']
+   2006 Potiguar de Parnamirim 3-0 Alecrim: ['2006-03-02'] -> ['2006-02-20']
+   2006 Potyguar Seridoense 0-0 ASSU: ['2006-02-08'] -> ['2006-02-01']
+   2006 Potyguar Seridoense 1-2 ABC: ['2006-02-19'] -> ['2006-02-12']
+   2006 Potyguar Seridoense 1-3 Coríntians-RN: ['2006-02-12'] -> ['2006-02-05']
+   2006 Potyguar Seridoense 1-4 Santa Cruz-RN: ['2006-03-15'] -> ['2006-03-08']
+   2006 Santa Cruz-RN 0-0 São Gonçalo-RN: ['2006-02-12'] -> ['2006-02-08']
+   2006 Santa Cruz-RN 1-1 Potiguar de Parnamirim: ['2006-02-05'] -> ['2006-01-29']
+   2006 Santa Cruz-RN 1-2 ASSU: ['2006-03-05'] -> ['2006-02-20']
+   2006 Santa Cruz-RN 3-2 Baraúnas: ['2006-03-19'] -> ['2006-03-12']
+   2006 Santa Cruz-RN 3-2 Coríntians-RN: ['2006-02-18'] -> ['2006-02-12']
+   2006 Santa Cruz-RN 3-3 Potiguar: ['2006-06-15'] -> ['2006-03-15']
+   2006 São Gonçalo-RN 0-0 ASSU: ['2006-03-18'] -> ['2006-03-12']
+   2006 São Gonçalo-RN 1-1 Baraúnas: ['2006-03-30'] -> ['2006-03-15']
+   2006 São Gonçalo-RN 1-1 Potyguar Seridoense: ['2006-02-20'] -> ['2006-02-15']
+   2006 São Gonçalo-RN 1-2 Potiguar de Parnamirim: ['2006-03-09'] -> ['2006-02-22']
+   2006 São Gonçalo-RN 2-2 Potiguar: ['2006-02-01'] -> ['2006-01-29']
+   2007 Coríntians-RN 1-0 ABC: ['2007-03-20'] -> ['2007-03-28']
+   2007 Macau 0-0 Baraúnas: ['2007-03-20'] -> ['2007-03-28']
+   2007 Potiguar 0-0 ASSU: ['2007-03-20'] -> ['2007-03-28']
+   2007 Potiguar de Parnamirim 1-5 América-RN: ['2007-03-20'] -> ['2007-03-28']
+   2011 Baraúnas 1-0 Coríntians-RN: ['2011-03-09'] -> ['2011-03-03']
+   2012 América-RN 1-2 ABC: ['2012-04-29'] -> ['2012-04-15']
+   2013 Palmeira do Potengi 0-1 Santa Cruz-RN: ['2013-01-30'] -> ['2013-02-06']
+   2017 Baraúnas 3-1 Globo FC: ['2017-04-12'] -> ['2017-04-13']
+  -- fases mudadas (confronto+placar iguais, por temporada):
+   1930: ('Fase única',) -> ('1º Turno',) x8
+   1930: ('Fase única',) -> ('2º Turno',) x2
+   1930: ('Fase única',) -> ('Fase final',) x3
+   1964: ('2º Turno', 'Fase final', 'Fase final') -> ('2º Turno', 'Fase final') x1
+   1982: ('1º Turno', '1º Turno - Final', '3º Turno - Final') -> ('1º Turno', '3º Turno - Final') x1
+   1986: ('2º Turno - Final', '2º Turno - Segunda fase', 'Final') -> ('2º Turno - Segunda fase', 'Final') x1
+   1989: ('2º Turno - Segunda fase', '3º Turno - Desempate', '3º Turno - Segunda fase') -> ('2º Turno - Segunda fase', '3º Turno - Segunda fase') x1
+   1991: ('1º Turno', '2º Turno - Final') -> ('1º Turno', 'Final') x1
+   1991: ('1º Turno - Segunda fase', '2º Turno - Final') -> ('1º Turno - Segunda fase', 'Final') x1
+   1993: ('3º Turno - Final',) -> ('Final',) x1
+   1993: ('Final',) -> ('1º Turno - Final',) x1
+   1993: ('Final',) -> ('2º Turno - Final',) x1
+   1993: ('Final',) -> ('3º Turno - Final',) x2
+   1993: ('Final', 'Final') -> ('1º Turno - Final', '2º Turno - Final') x1
+   1994: ('1º Turno - Final', '2º Turno - Final') -> ('1º Turno - Final', 'Final') x1
+   1994: ('2º Turno - Final',) -> ('Final',) x1
+   1994: ('Final',) -> ('1º Turno - Final',) x2
+   1994: ('Final',) -> ('2º Turno - Final',) x2
+   1996: ('2º Turno', '2º Turno - Final') -> ('2º Turno', 'Final') x1
+   1996: ('2º Turno - Final',) -> ('Final',) x1
+   1999: ('Final',) -> ('1º Turno - Final',) x2
+   1999: ('Final',) -> ('2º Turno - Final',) x2
+   1999: ('Final', 'Final') -> ('1º Turno - Final', '2º Turno - Final') x1
+   1999: ('Primeira fase',) -> ('1º Turno',) x28
+   1999: ('Segunda fase',) -> ('2º Turno',) x28
+   1999: ('Semifinal',) -> ('1º Turno - Semifinal',) x4
+   1999: ('Semifinal',) -> ('2º Turno - Semifinal',) x4
+   2001: ('Final',) -> ('2º Turno - Final',) x1
+   2001: ('Final', 'Final') -> ('2º Turno - Final', 'Final') x1
+   2001: ('Primeira fase',) -> ('1º Turno',) x45
+   2001: ('Primeira fase',) -> ('1º Turno - Final',) x1
+   2001: ('Primeira fase', 'Primeira fase') -> ('1º Turno - Final',) x1
+   2001: ('Segunda fase',) -> ('2º Turno',) x44
+   2002: ('Segunda fase', 'Segunda fase') -> ('Segunda fase', 'Semifinal') x1
+   2003: ('Fase final',) -> ('1º Turno - Final',) x1
+   2003: ('Fase final',) -> ('2º Turno - Final',) x1
+   2003: ('Fase final',) -> ('Final',) x2
+   2003: ('Primeira fase',) -> ('1º Turno',) x20
+   2003: ('Segunda fase',) -> ('2º Turno',) x20
+   2003: ('Semifinal',) -> ('1º Turno - Semifinal',) x2
+   2003: ('Semifinal',) -> ('2º Turno - Semifinal',) x2
+   2006: ('Primeira fase',) -> ('Segunda fase',) x1
+   2008: ('Fase final',) -> ('1º Turno - Final',) x2
+   2008: ('Fase final',) -> ('2º Turno - Final',) x2
+   2008: ('Fase final',) -> ('Final',) x2
+   2008: ('Primeira fase',) -> ('1º Turno',) x30
+   2008: ('Primeira fase',) -> ('2º Turno',) x35
+   2008: ('Primeira fase', 'Semifinal') -> ('1º Turno - Semifinal', '2º Turno') x1
+   2008: ('Semifinal',) -> ('1º Turno - Semifinal',) x3
+   2008: ('Semifinal',) -> ('2º Turno - Semifinal',) x4
+   2009: ('2º Turno',) -> ('2º Turno - Final',) x1
+   2013: ('Final',) -> ('Segunda fase',) x1
+  clubes: sairam [] entraram []
+  -- varreduras no pacote atual:
+   clube com 2 jogos no mesmo dia: base 45, atual 31; novos 10, resolvidos 24
+     NOVO 1929-02-06 Alecrim: Fase única Santa Cruz Esporte e Cultura -/n/p Alecrim ; Fase única Alecrim -/n/p Paissandu
+     NOVO 1947-12-28 Atlético Potiguar: 2º Turno Atlético Potiguar 2-2 Juventus-RN ; 2º Turno Atlético Potiguar -/awd Alecrim
+     NOVO 2006-03-08 ASSU: Primeira fase ASSU 2-2 Coríntians-RN ; Primeira fase Macau 1-2 ASSU
+     NOVO 2006-03-08 Macau: Primeira fase Potiguar de Parnamirim 1-2 Macau ; Primeira fase Macau 1-2 ASSU
+     NOVO 2006-03-10 ABC: Primeira fase Santa Cruz-RN 0-3 ABC ; Primeira fase ABC 1-2 Potiguar
+     NOVO 2006-03-12 ASSU: Primeira fase ASSU 0-0 América-RN ; Primeira fase São Gonçalo-RN 0-0 ASSU
+     NOVO 2006-03-12 América-RN: Primeira fase ASSU 0-0 América-RN ; Primeira fase Coríntians-RN 1-2 América-RN
+     NOVO 2006-03-12 Coríntians-RN: Primeira fase Macau 0-0 Coríntians-RN ; Primeira fase Coríntians-RN 1-2 América-RN
+     NOVO 2006-03-12 Potiguar: Primeira fase Potiguar 4-0 Potyguar Seridoense ; Primeira fase Potiguar 2-0 Potiguar de Parnamirim
+     NOVO 2006-03-12 Potyguar Seridoense: Primeira fase Potyguar Seridoense 0-4 Baraúnas ; Primeira fase Potiguar 4-0 Potyguar Seridoense
+   REPETIDO 1997-06-29 ['ABC', 'América-RN'] x2
+   REPETIDO 2018-03-18 ['América-RN', 'Santa Cruz de Natal'] x2
+  artilheiros: sairam []
+               entraram []
+====================================================================================================
+bra-pb-1
+edições 104 -> 104; jogos 7779 -> 7844; linhas classif 846 -> 846
+  1932 vice: 'Pitaguares' -> 'Internacional (João Pessoa)'
+  1932 top3: ['Cabo Branco', 'Pitaguares', 'Internacional (João Pessoa)'] -> ['Cabo Branco', 'Internacional (João Pessoa)', 'Pitaguares']
+  1932 situacao: [('Internacional (João Pessoa)', '', 'vice'), ('Pitaguares', 'vice', '')]
+  1955 top3: ['Botafogo-PB', 'Auto Esporte', 'União-PB'] -> ['Botafogo-PB', 'Auto Esporte', 'Oitizeiro']
+  1958 top3: ['Auto Esporte', 'Estrela do Mar-PB', 'Oitizeiro'] -> ['Auto Esporte', 'Estrela do Mar-PB', 'Comerciários']
+  1990 ajustes: {} -> {'Auto Esporte': '1', 'Nacional-PB': '1'}
+  1991 ajustes: {} -> {'Nacional-PB': '1', 'Auto Esporte': '1'}
+  1993 ajustes: {} -> {'Socremo': '-10'}
+  1994 ajustes: {} -> {'Sousa': '1'}
+  1995 ajustes: {} -> {'Sousa': '1'}
+  1996 ajustes: {} -> {'Guarabira EC': '-5'}
+  2016 ajustes: {} -> {'Santa Cruz-PB': '-1'}
+  2017 rebaixados: [] -> ['Internacional-PB', 'Serra Branca-PB']
+  2018 rebaixados: [] -> ['Auto Esporte', 'Desportiva Guarabira']
+  2021 rebaixados: [] -> ['Perilima']
+  2026 rebaixados: [] -> ['Confiança-PB', 'Pombal EC']
+  -- jogos por temporada (nº jogos, gols, sem data) que mudaram:
+   1923: (9, 23, 1) -> (10, 23, 1)
+   1931: (19, 68, 0) -> (26, 68, 0)
+   1932: (12, 15, 0) -> (37, 15, 0)
+   1933: (41, 116, 0) -> (43, 116, 0)
+   1934: (5, 20, 0) -> (14, 20, 0)
+   1935: (8, 23, 0) -> (22, 23, 0)
+   1942: (18, 79, 2) -> (18, 79, 0)
+   1947: (32, 155, 0) -> (34, 155, 0)
+   1955: (17, 74, 0) -> (19, 74, 0)
+   1956: (29, 109, 5) -> (30, 109, 0)
+   1958: (36, 130, 0) -> (37, 130, 0)
+   1973: (60, 163, 2) -> (61, 163, 3)
+   1983: (223, 657, 3) -> (223, 657, 0)
+  -- jogos que sairam / entraram (confronto+placar, data ignorada):
+   SAIU  2002 2002-04-24 Fase classificatória | Santa Cruz-PB 0-0/abd Auto Esporte | abandoned at 3-3 due to lack of illumination
+   SAIU  2024 2024-04-13 Final | Botafogo-PB 1-1 Sousa | 
+   ENTROU 1923 1923-10-07 Fase única | Cabo Branco -/emp Brasil FC-PB | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1931 1931-09-06 Fase única | Internacional (João Pessoa) -/awd Pitaguares | placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri
+   ENTROU 1931 1931-11-29 Desempate do 2º lugar | Internacional (João Pessoa) -/awd Santa Cruz (João Pessoa) | placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; 
+   ENTROU 1931 1931-11-18 Fase única | Palmeiras-PB -/awd Pitaguares | W.O.: vitória do Pitaguares; Palmeiras entregou os pontos.
+   ENTROU 1931 1931-09-07 Fase única | Palmeiras-PB -/awd Vasco da Gama-PB | placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como 
+   ENTROU 1931 1931-11-22 Desempate do 2º lugar | Pitaguares -/awd Santa Cruz (João Pessoa) | placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; con
+   ENTROU 1931 1931-09-27 Fase única | Pitaguares -/emp Vasco da Gama-PB | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1931 1931-10-24 Fase única | Santa Cruz (João Pessoa) -/awd Pitaguares | placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; con
+   ENTROU 1932 1932-07-24 Fase única | Cabo Branco -/awd Internacional (João Pessoa) | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-04-24 Fase única | Cabo Branco -/awd Palmeiras-PB | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-10-09 Fase única | Cabo Branco -/awd Pitaguares | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-12-04 Fase única | Cabo Branco -/awd Santa Cruz (João Pessoa) | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-08-14 Fase única | Cabo Branco -/awd Vencedor | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-11-27 Fase única | Internacional (João Pessoa) -/emp Cabo Branco | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1932 1932-08-21 Fase única | Internacional (João Pessoa) -/awd Palmeiras-PB | placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; 
+   ENTROU 1932 1932-12-18 Fase única | Internacional (João Pessoa) -/awd Pitaguares | placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; 
+   ENTROU 1932 1932-05-08 Fase única | Internacional (João Pessoa) -/awd Vasco da Gama-PB | placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; 
+   ENTROU 1932 1932-05-29 Fase única | Miramar-PB -/awd Cabo Branco | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-06-26 Fase única | Miramar-PB -/awd Palmeiras-PB | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1932 1932-07-31 Fase única | Miramar-PB -/awd Vencedor | placar desconhecido: vitória do Vencedor (a página diz só quem venceu; conta como vitória 
+   ENTROU 1932 1932-09-11 Fase única | Palmeiras-PB -/awd Cabo Branco | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-10-30 Fase única | Palmeiras-PB -/awd Vencedor | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1932 1932-08-07 Fase única | Pitaguares -/emp Internacional (João Pessoa) | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1932 1932-04-17 Fase única | Pitaguares -/awd Miramar-PB | placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri
+   ENTROU 1932 1932-07-24 Fase única | Pitaguares -/emp Santa Cruz (João Pessoa) | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1932 1932-07-10 Fase única | Santa Cruz (João Pessoa) -/awd Internacional (João Pessoa) | placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; 
+   ENTROU 1932 1932-11-06 Fase única | Santa Cruz (João Pessoa) -/emp Pitaguares | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1932 1932-05-22 Fase única | Santa Cruz (João Pessoa) -/emp Vencedor | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1932 1932-07-17 Fase única | Vasco da Gama-PB -/awd Miramar-PB | placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como 
+   ENTROU 1932 1933-01-08 Fase única | Vencedor -/awd Cabo Branco | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1932 1932-07-17 Fase única | Vencedor -/awd Palmeiras-PB | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1932 1932-08-28 Fase única | Vencedor -/awd Pitaguares | placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri
+   ENTROU 1932 1932-09-18 Fase única | Vencedor -/awd Santa Cruz (João Pessoa) | placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; con
+   ENTROU 1933 1933-11-12 Fase única | Sol Levante -/emp Cabo Branco | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1933 1933-12-03 Fase única | Sol Levante -/awd Vencedor | placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór
+   ENTROU 1934 1934-05-20 Fase única | Botafogo-PB -/emp Cabo Branco | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1934 1934-08-19 Fase única | Botafogo-PB -/awd Pitaguares | W.O.: vitória do Pitaguares; Pitaguares won the points as Botafogo fielded an irregular pl
+   ENTROU 1934 1934-06-17 Fase única | Botafogo-PB -/awd Sol Levante | placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór
+   ENTROU 1934 1934-07-29 Fase única | Botafogo-PB -/awd Sport-PB | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1934 1934-07-15 Fase única | Cabo Branco -/awd Pitaguares | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1934 1934-05-06 Fase única | Pitaguares -/awd Botafogo-PB | placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri
+   ENTROU 1934 1934-07-01 Fase única | Pitaguares -/emp Sport-PB | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1934 1934-08-28 Fase única | Sol Levante -/awd Botafogo-PB | W.O.: vitória do Sol Levante; Sol Levante probably won the points
+   ENTROU 1934 1934-06-10 Fase única | Sport-PB -/awd Cabo Branco | placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-07-28 Fase única | Botafogo-PB -/awd Felipeia | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-07-07 Fase única | Botafogo-PB -/awd Palmeiras-PB | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-08-25 Fase única | Botafogo-PB -/awd Pitaguares | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-08-11 Fase única | Felipeia -/awd Botafogo-PB | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-05-26 Fase única | Felipeia -/awd Sol Levante | placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-06-02 Fase única | Internacional (João Pessoa) -/emp Botafogo-PB | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1935 1935-07-21 Fase única | Palmeiras-PB -/awd Felipeia | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1935 1935-06-09 Fase única | Palmeiras-PB -/awd Pitaguares | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1935 1935-05-12 Fase única | Palmeiras-PB -/awd Sol Levante | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1935 1935-09-29 Fase única | Pitaguares -/awd Felipeia | placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri
+   ENTROU 1935 1935-10-13 Fase única | Pitaguares -/awd Palmeiras-PB | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1935 1935-06-30 Fase única | Sol Levante -/awd Botafogo-PB | placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór
+   ENTROU 1935 1935-08-18 Fase única | Sol Levante -/awd Palmeiras-PB | placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó
+   ENTROU 1935 1935-09-15 Fase única | Sol Levante -/awd Pitaguares | placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór
+   ENTROU 1947 1948-02-29 2º Turno | Botafogo-PB -/awd Central-PB | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1947 1947-12-07 1º Turno | Ipiranga-PB -/emp Auto Esporte | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1955 1955-09-30 1º Turno | Botafogo-PB -/awd União-PB | placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitór
+   ENTROU 1955 1955-10-07 1º Turno | Oitizeiro -/awd Santos-PB | placar desconhecido: vitória do Oitizeiro (a página diz só quem venceu; conta como vitória
+   ENTROU 1956 1956-09-15 2º Turno | Santos-PB -/awd Vasco da Gama-PB | placar desconhecido: vitória do Santos-PB (a página diz só quem venceu; conta como vitória
+   ENTROU 1958 1958-12-07 2º Turno | Comerciários -/awd Santos-PB | placar desconhecido: vitória do Comerciários (a página diz só quem venceu; conta como vitó
+   ENTROU 1973 - 2º Turno | Santos-PB -/awd Guarabira EC | W.O.: vitória do Santos-PB
+   ENTROU 2002 2002-03-31 Fase classificatória | Santa Cruz-PB -/abd Auto Esporte | abandoned at 3-3 due to lack of illumination in the stadium
+   ENTROU 2024 2024-04-13 Final | Botafogo-PB 1-1 p3-4 Sousa | 
+  -- datas mudadas (confronto+placar iguais):
+   total 30
+   1941 Felipeia 2-5 Treze: ['1941-11-25'] -> ['1941-11-23']
+   1942 Astréa -/awd Treze: ['', ''] -> ['1942-09-06', '1942-09-07']
+   1948 Auto Esporte 1-0 Botafogo-PB: ['1948-01-23'] -> ['1949-01-23']
+   1948 Botafogo-PB 1-0 Auto Esporte: ['1948-02-06'] -> ['1949-02-06']
+   1948 Botafogo-PB 4-2 Auto Esporte: ['1948-01-30'] -> ['1949-01-30']
+   1956 Auto Esporte -/awd Botafogo-PB: [''] -> ['1957-03-24']
+   1956 Auto Esporte 0-0 Santos-PB: [''] -> ['1957-03-10']
+   1956 Auto Esporte 2-1 Botafogo-PB: [''] -> ['1957-03-09']
+   1956 Botafogo-PB 1-2 Auto Esporte: [''] -> ['1957-03-02']
+   1956 Santos-PB -/awd Auto Esporte: [''] -> ['1957-03-10']
+   1963 Campinense 2-0 Treze: ['1964-02-02'] -> ['1963-02-02']
+   1963 Campinense 2-2 Treze: ['1964-02-06'] -> ['1963-02-06']
+   1963 Treze 1-1 Campinense: ['1964-01-30'] -> ['1963-01-30']
+   1964 Campinense 2-1 Treze: ['1965-05-08'] -> ['1965-02-08']
+   1968 Treze 1-1 Botafogo-PB: ['1968-08-05'] -> ['1968-08-04']
+   1983 Campinense 1-2 Treze: ['', '1983-08-28'] -> ['1983-08-28', '1983-12-18']
+   1983 Treze 0-0 Campinense: ['', '1983-12-04'] -> ['1983-12-04', '1983-12-08']
+   1983 Treze 2-0 Campinense: [''] -> ['1983-12-11']
+   2002 Santa Cruz-PB 0-0 Auto Esporte: ['2002-03-31'] -> ['2002-04-24']
+   2004 Atlético-PB 1-2 Campinense: ['2004-03-28'] -> ['2004-04-01']
+   2004 Botafogo-PB 0-1 Treze: ['2004-03-28', '2004-06-09'] -> ['2004-04-01', '2004-06-09']
+   2007 Botafogo-PB 1-2 Esporte de Patos: ['2007-02-18'] -> ['2007-02-25']
+   2007 Desportiva Guarabira 1-4 Campinense: ['2007-02-18'] -> ['2007-02-25']
+   2007 Nacional-PB 0-0 Sousa: ['2007-02-18'] -> ['2007-02-25']
+   2007 Perilima 1-2 Atlético-PB: ['2007-02-18'] -> ['2007-02-25']
+   2007 Treze 2-1 Auto Esporte: ['2007-02-18'] -> ['2007-02-25']
+   2014 Auto Esporte 1-2 CSP: ['2014-01-25'] -> ['2014-02-12']
+   2016 Campinense 1-0 CSP: ['2016-05-26'] -> ['2016-05-22']
+   2016 Serra Branca-PB 2-2 Treze: ['2016-02-11'] -> ['2016-01-11']
+   2017 Internacional-PB 1-1 Treze: ['2017-04-10'] -> ['2017-03-09']
+  -- fases mudadas (confronto+placar iguais, por temporada):
+  clubes: sairam [] entraram []
+  -- varreduras no pacote atual:
+   clube com 2 jogos no mesmo dia: base 33, atual 33; novos 3, resolvidos 3
+     NOVO 1932-08-07 Internacional (João Pessoa): Fase única Pitaguares -/emp Internacional (João Pessoa) ; Fase única Internacional (João Pessoa) -/awd Miramar-PB
+     NOVO 1957-03-10 Auto Esporte: Desempate do 2º turno Auto Esporte 0-0 Santos-PB ; Desempate do 2º turno Santos-PB -/awd Auto Esporte
+     NOVO 1957-03-10 Santos-PB: Desempate do 2º turno Auto Esporte 0-0 Santos-PB ; Desempate do 2º turno Santos-PB -/awd Auto Esporte
+   REPETIDO 1929-07-21 ['Palmeiras-PB', 'Vasco da Gama-PB'] x3
+   REPETIDO 1957-03-10 ['Auto Esporte', 'Santos-PB'] x2
+   REPETIDO 1986-04-20 ['Campinense', 'Esporte de Patos'] x2
+   REPETIDO 1986-04-23 ['Nacional-PB', 'Santos-PB'] x2
+  competicao.observacao: '1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.'
+     -> '1ª divisão da Paraíba, de 1919 a 2026 (sem 1922, Torneio Centenário da Independência; 1930, abandonado pela Revolução; 1951, não realizado; e 1985, não concluído). Título dividido em 1975 (Treze, Campinense e Botafogo). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.'
+  artilheiros: sairam []
+               entraram []
+====================================================================================================
+bra-ma-1
+edições 105 -> 105; jogos 4580 -> 4599; linhas classif 577 -> 577
+  1921 formato: 'pontos corridos + mata-mata' -> 'pontos corridos'
+  1927 vice: '' -> 'Sampaio Corrêa'
+  1927 observacao: 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Sampaio Corrêa)'
+        -> 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice pela Wikipédia e pelo Futebol Nacional (linha "1927 (AMEA)"; a "1927 (FMS)" não foi concluída)'
+  1928 vice: '' -> 'Luso Brasileiro-MA'
+  1928 observacao: 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice indefinido: só a Wikipédia dá (Luso Brasileiro)'
+        -> 'edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; vice pela Wikipédia e pelo Futebol Nacional (linha "1928 (AMEA)")'
+  1977 formato: '2 grupos + mata-mata + 2 grupos + mata-mata + 2 grupos + mata-mata + 2 grupos + mata-mata' -> '2 grupos + mata-mata + 2 grupos + mata-mata + 2 grupos + mata-mata + 2 grupos + mata-mata + pontos corridos'
+  1980 vice: 'Moto Club' -> 'Maranhão'
+  1980 formato: '2 grupos + pontos corridos + 2 grupos + mata-mata + 2 grupos + pontos corridos' -> '2 grupos + pontos corridos + 2 grupos + mata-mata + 2 grupos + mata-mata + pontos corridos'
+  1977 top3: ['Moto Club', 'Bacabal', 'Sampaio Corrêa'] -> ['Moto Club', 'Bacabal', 'Maranhão']
+  1978 ajustes: {} -> {'Sampaio Corrêa': '1'}
+  1979 ajustes: {} -> {'Maranhão': '1', 'Sampaio Corrêa': '2'}
+  1980 top3: ['Sampaio Corrêa', 'Moto Club', 'Maranhão'] -> ['Sampaio Corrêa', 'Maranhão', 'Moto Club']
+  1980 situacao: [('Moto Club', 'vice', ''), ('Maranhão', '', 'vice')]
+  1981 ajustes: {} -> {'Moto Club': '4', 'Maranhão': '2'}
+  1982 ajustes: {} -> {'Moto Club': '2', 'Maranhão': '1', 'Tocantins-MA': '2'}
+  1984 ajustes: {} -> {'Sampaio Corrêa': '1', 'Moto Club': '1'}
+  1986 ajustes: {} -> {'Sampaio Corrêa': '2', 'Tupan': '1'}
+  1988 ajustes: {} -> {'Imperatriz': '1', 'Maranhão': '1', 'Tocantins-MA': '-10'}
+  1989 ajustes: {} -> {'Maranhão': '1', 'Sampaio Corrêa': '1', 'Caxiense': '1'}
+  1990 ajustes: {} -> {'Sampaio Corrêa': '2'}
+  1991 ajustes: {} -> {'Sampaio Corrêa': '1', 'Bacabal': '1'}
+  1992 ajustes: {} -> {'Sampaio Corrêa': '-1', 'Maranhão': '1', 'Pinheiro-MA': '-6'}
+  1995 ajustes: {} -> {'Coroatá': '1', 'Sampaio Corrêa': '-3'}
+  1996 ajustes: {} -> {'Americano-MA': '-5'}
+  1998 ajustes: {} -> {'Sampaio Corrêa': '2', 'Bacabal': '2', 'Moto Club': '2'}
+  1999 ajustes: {} -> {'Sampaio Corrêa': '2', 'Moto Club': '1'}
+  2000 ajustes: {} -> {'Sampaio Corrêa': '1'}
+  2003 ajustes: {} -> {'Imperatriz': '2'}
+  2008 ajustes: {} -> {'Sampaio Corrêa': '-1'}
+  2012 ajustes: {} -> {'Cordino': '-6', 'São José-MA': '-3', 'Moto Club': '-6', 'Sabiá': '-3'}
+  2018 rebaixados: [] -> ['Bacabal']
+  2020 rebaixados: [] -> ['Cordino', 'Maranhão']
+  2022 rebaixados: [] -> ['Juventude-MA', 'Tuntum']
+  2024 rebaixados: [] -> ['Chapadinha', 'Cordino']
+  2024 ajustes: {} -> {'Tuntum': '-6'}
+  2026 rebaixados: [] -> ['ITZ Sport', 'Tuntum']
+  -- jogos por temporada (nº jogos, gols, sem data) que mudaram:
+   1921: (4, 16, 0) -> (6, 16, 0)
+   1972: (34, 79, 2) -> (35, 82, 3)
+   1973: (34, 79, 31) -> (35, 82, 32)
+   1979: (37, 106, 0) -> (37, 108, 0)
+   1982: (100, 305, 0) -> (101, 305, 0)
+   1988: (70, 157, 0) -> (77, 159, 3)
+   1989: (125, 331, 125) -> (126, 331, 126)
+   1993: (164, 390, 0) -> (167, 390, 0)
+   1994: (71, 186, 0) -> (73, 186, 0)
+   1997: (19, 42, 3) -> (19, 42, 0)
+   1998: (115, 337, 0) -> (116, 337, 1)
+   2009: (67, 176, 0) -> (66, 173, 0)
+   2010: (72, 206, 0) -> (72, 203, 0)
+   2016: (51, 157, 0) -> (52, 157, 0)
+  -- jogos que sairam / entraram (confronto+placar, data ignorada):
+   SAIU  1979 1979-07-01 1º Turno | Maranhão 1-1 Sampaio Corrêa | 
+   SAIU  2009 2009-02-19 Primeira fase | Moto Club 1-2 São José-MA | 
+   SAIU  2010 2010-10-07 Fase única | Nacional-MA 3-0 Bacabal | 
+   ENTROU 1921 1921-10-23 Segunda fase | Vasco da Gama-MA -/awd Fênix-MA | W.O.: vitória do Fênix-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 2
+   ENTROU 1921 1921-10-30 Segunda fase | Vasco da Gama-MA -/awd Luso Brasileiro-MA | W.O.: vitória do Luso Brasileiro-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pa
+   ENTROU 1972 - 1º Turno | Sampaio Corrêa 3-0 Maranhão | 
+   ENTROU 1973 - Primeira fase | Sampaio Corrêa 3-0 Maranhão | 
+   ENTROU 1979 1979-09-12 3º Turno - Final | Maranhão 2-2 p3-2 Sampaio Corrêa | aet 1-1; 90 minutos: 1-1; prorrogação: 1-1
+   ENTROU 1982 1982-11-17 3º Turno | Moto Club -/awd Tocantins-MA | W.O.: vitória do Moto Club
+   ENTROU 1988 1988-08-07 2º Turno | Americano-MA -/awd Sampaio Corrêa | W.O.: vitória do Sampaio Corrêa
+   ENTROU 1988 - 1º Turno | Americano-MA -/emp Sampaio Corrêa | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1988 1988-03-23 1º Turno | Expressinho -/emp Tupan | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1988 1988-03-26 1º Turno | Lago Verde -/emp Vitória do Mar | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1988 - 1º Turno | Moto Club 1-1 Imperatriz | 
+   ENTROU 1988 1988-05-18 1º Turno | Moto Club -/awd Vitória do Mar | placar desconhecido: vitória do Moto Club (a página diz só quem venceu; conta como vitória
+   ENTROU 1988 - 1º Turno | Sampaio Corrêa 0-0 Maranhão | 
+   ENTROU 1989 - 1º Turno | Caxiense -/awd Vitória do Mar | W.O.: vitória do Caxiense
+   ENTROU 1993 1993-08-07 2º Turno | Americano-MA -/awd Pinheiro-MA | W.O.: vitória do Americano-MA
+   ENTROU 1993 1993-07-11 2º Turno | Duque de Caxias-MA -/awd Pinheiro-MA | W.O.: vitória do Duque de Caxias-MA
+   ENTROU 1993 1993-09-19 2º Turno - Fase final | Moto Club -/awd Caxiense | W.O.: vitória do Moto Club
+   ENTROU 1994 1994-11-20 2º Turno | Maranhão -/awd Imperatriz | W.O.: vitória do Maranhão
+   ENTROU 1994 1994-10-12 1º Turno - Segunda fase | Moto Club -/awd Bacabal | W.O.: vitória do Moto Club
+   ENTROU 1998 - Primeira fase | Ferroviário-MA -/awd Imperatriz | placar desconhecido: vitória do Ferroviário-MA (a página diz só quem venceu; conta como vi
+   ENTROU 2010 2010-10-07 Fase única | Nacional-MA -/awd Bacabal | W.O.: vitória do Nacional-MA; O Bacabal não compareceu e perdeu 6 pontos (3 pela derrota e
+   ENTROU 2016 2016-01-24 Primeira fase | Luminense -/awd Cordino | W.O.: vitória do Cordino
+  -- datas mudadas (confronto+placar iguais):
+   total 22
+   1979 Maranhão 1-1 Sampaio Corrêa: ['1979-07-01', '1979-09-12'] -> ['1979-07-01']
+   1997 Moto Club 1-0 Sampaio Corrêa: ['', '1997-10-15'] -> ['1997-10-15', '1997-12-07']
+   1997 Sampaio Corrêa 2-0 Moto Club: [''] -> ['1997-12-14']
+   1997 Sampaio Corrêa 2-1 Moto Club: [''] -> ['1997-12-10']
+   2000 Açailândia 0-3 Sampaio Corrêa: ['2000-04-02'] -> ['2000-04-24']
+   2000 Sampaio Corrêa 5-1 Lago Verde: ['2000-06-05'] -> ['2000-06-16']
+   2001 Sampaio Corrêa 2-0 São Bento-MA: ['2001-03-31'] -> ['2001-05-31']
+   2002 Moto Club 2-1 Santa Inês: ['2002-08-01'] -> ['2002-07-17']
+   2002 Moto Club 4-2 Santa Inês: ['2002-08-07'] -> ['2002-08-01']
+   2002 Tocantins-MA 2-0 Expressinho: ['2002-03-13'] -> ['2002-04-13']
+   2004 Viana 2-1 Caxiense: ['2004-04-01'] -> ['2004-05-01']
+   2005 Imperatriz 1-1 Sampaio Corrêa: ['2005-01-05'] -> ['2005-05-05']
+   2008 Imperatriz 2-3 São José-MA: ['2008-09-21'] -> ['2008-09-28']
+   2008 Itinga 0-1 Sampaio Corrêa: ['2008-09-21'] -> ['2008-09-28']
+   2008 Luminense 2-1 Chapadinha: ['2008-07-17'] -> ['2008-06-17']
+   2008 Moto Club 1-1 Maranhão: ['2008-09-21'] -> ['2008-09-28']
+   2008 Moto Club 1-2 Sampaio Corrêa: ['2008-08-14'] -> ['2008-08-28']
+   2008 Nacional-MA 1-0 Bacabal: ['2008-09-21'] -> ['2008-09-28']
+   2008 Sampaio Corrêa 1-2 Moto Club: ['2008-08-28', '2008-11-23'] -> ['2008-08-14', '2008-11-23']
+   2009 Moto Club 1-2 São José-MA: ['2009-02-19', '2009-04-24'] -> ['2009-03-05']
+   2013 Cordino 1-3 Bacabal: ['2013-04-12'] -> ['2013-04-07']
+   2013 Sampaio Corrêa 2-1 São José-MA: ['2013-04-12'] -> ['2013-04-07']
+  -- fases mudadas (confronto+placar iguais, por temporada):
+   1977: ('2º Turno',) -> ('2º Turno - Desempate',) x1
+   1977: ('3º Turno - Final', '4º Turno') -> ('3º Turno - Final', 'Fase final') x1
+   1977: ('4º Turno',) -> ('5º Turno',) x22
+   1977: ('4º Turno',) -> ('Fase final',) x11
+   1977: ('4º Turno', '4º Turno') -> ('4º Turno', '5º Turno') x3
+   1977: ('4º Turno', '4º Turno') -> ('5º Turno', 'Fase final') x3
+   1979: ('1º Turno', '3º Turno - Final') -> ('1º Turno',) x1
+   1980: ('1º Turno', '3º Turno - Final') -> ('1º Turno', 'Fase final') x1
+   1980: ('3º Turno - Final',) -> ('Fase final',) x2
+   2009: ('Primeira fase', 'Primeira fase') -> ('Primeira fase',) x1
+  clubes: sairam [] entraram []
+  -- varreduras no pacote atual:
+   DATA FORA 1982 1981-11-23 Tocantins-MA x Expressinho
+   clube com 2 jogos no mesmo dia: base 13, atual 9; novos 1, resolvidos 5
+     NOVO 2008-09-28 Imperatriz: Segunda fase Chapadinha 1-1 Imperatriz ; Segunda fase Imperatriz 2-3 São José-MA
+  competicao.observacao: '1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.'
+     -> '1ª divisão do Maranhão, de 1918 a 2026 (sem 1929, 1936 e 1939, não disputados, e 1931, suspenso). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.'
+  artilheiros: sairam []
+               entraram []
+====================================================================================================
+bra-se-1
+edições 103 -> 103; jogos 7119 -> 7186; linhas classif 804 -> 806
+  1946 num_clubes: '11' -> '13'
+  1951 formato: '3 grupos' -> '3 grupos + mata-mata'
+  1954 formato: '3 grupos' -> '3 grupos + mata-mata + pontos corridos'
+  1956 formato: '5 grupos' -> '5 grupos + mata-mata'
+  1982 vice: 'Confiança' -> ''
+  1946 clubes na classif: sairam [] entraram ['Laranjeiras AC', 'Socialista']
+  1960 top3: ['Santa Cruz-SE', 'Sergipe', 'Propriá'] -> ['Santa Cruz-SE', 'Sergipe', 'Confiança']
+  1975 ajustes: {} -> {'Confiança': '-1'}
+  1980 ajustes: {} -> {'Itabaiana': '1', 'Estanciano': '1'}
+  1981 ajustes: {} -> {'Itabaiana': '4'}
+  1982 situacao: [('Confiança', 'vice', '')]
+  1990 ajustes: {} -> {'Estanciano': '-5'}
+  1991 ajustes: {} -> {'Sergipe': '4', 'Confiança': '2'}
+  1992 ajustes: {} -> {'Sergipe': '4', 'Confiança': '2'}
+  1993 ajustes: {} -> {'Sergipe': '4', 'Vasco-SE': '2'}
+  1994 ajustes: {} -> {'Sergipe': '4', 'Confiança': '2'}
+  1997 ajustes: {} -> {'Vasco-SE': '3'}
+  1998 ajustes: {} -> {'Vasco-SE': '1'}
+  2000 ajustes: {} -> {'Coritiba-SE': '1'}
+  2005 ajustes: {} -> {'Maruinense': '-3'}
+  2007 ajustes: {} -> {'América-SE': '1', 'Confiança': '2'}
+  2008 ajustes: {} -> {'Confiança': '2', 'Sergipe': '1'}
+  2009 ajustes: {} -> {'Itabaiana': '-1', 'Olímpico-SE': '-6'}
+  2010 ajustes: {} -> {'Sergipe': '-3', 'Guarany-SE': '-3', 'Sete de Junho': '-3', 'Riachuelo-SE': '-3'}
+  2012 ajustes: {} -> {'São Domingos-SE': '-3'}
+  2015 ajustes: {} -> {'Coritiba-SE': '3'}
+  2016 rebaixados: [] -> ['Guarany-SE', 'Socorrense-SE']
+  2018 rebaixados: [] -> ['Amadense', 'Socorrense-SE']
+  2019 rebaixados: [] -> ['Guarany-SE', 'Olímpico-SE']
+  2022 rebaixados: [] -> ['Boca Júnior-SE', 'Maruinense']
+  2025 rebaixados: ['Barra-SE'] -> ['AD Carmópolis', 'Barra-SE']
+  2026 rebaixados: [] -> ['Desportiva Aracaju', 'Dorense']
+  -- jogos por temporada (nº jogos, gols, sem data) que mudaram:
+   1943: (33, 162, 0) -> (34, 162, 0)
+   1944: (32, 152, 0) -> (33, 152, 0)
+   1945: (45, 201, 5) -> (50, 201, 0)
+   1946: (36, 171, 1) -> (44, 171, 0)
+   1947: (41, 186, 0) -> (42, 186, 0)
+   1948: (50, 244, 3) -> (50, 244, 0)
+   1949: (48, 204, 1) -> (52, 204, 0)
+   1950: (28, 121, 3) -> (28, 121, 0)
+   1951: (59, 250, 2) -> (62, 262, 0)
+   1952: (54, 215, 2) -> (59, 215, 0)
+   1953: (68, 241, 2) -> (74, 241, 0)
+   1954: (38, 132, 5) -> (64, 132, 0)
+   1956: (63, 216, 5) -> (64, 216, 0)
+   1957: (59, 189, 1) -> (60, 189, 0)
+   1958: (50, 159, 3) -> (50, 159, 0)
+   1960: (86, 306, 0) -> (87, 306, 0)
+   1982: (136, 287, 9) -> (136, 287, 0)
+   1987: (127, 227, 0) -> (129, 229, 0)
+   1991: (119, 242, 4) -> (119, 242, 0)
+   1992: (110, 258, 3) -> (111, 258, 0)
+   1997: (175, 430, 0) -> (175, 430, 4)
+   2017: (88, 241, 0) -> (89, 242, 0)
+  -- jogos que sairam / entraram (confronto+placar, data ignorada):
+   SAIU  2011 2011-04-04 Fase final | São Domingos-SE 1-1 River Plate-SE | 
+   ENTROU 1943 1943-07-25 Fase regional | Palestra-SE -/awd Pirambu | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1944 1944-07-08 Fase regional | Pirambu -/awd Vasco-SE | placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória 
+   ENTROU 1945 1945-09-16 Fase regional | Ipiranga (Maruim) -/awd Laranjeiras AC | placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como
+   ENTROU 1945 1945-08-26 Fase regional | Ipiranga (Maruim) -/awd Riachuelo-SE | placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como
+   ENTROU 1945 1945-08-12 Fase regional | Laranjeiras AC -/awd Ipiranga (Maruim) | placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como
+   ENTROU 1945 1945-09-02 Fase regional | Riachuelo-SE -/awd Laranjeiras AC | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1945 1945-08-12 Fase regional | Riachuelo-SE -/awd Socialista | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1946 1946-11-03 Fase regional | América-SE -/awd Propriá | placar desconhecido: vitória do América-SE (a página diz só quem venceu; conta como vitóri
+   ENTROU 1946 1946-10-20 Fase regional | Ipiranga (Maruim) -/awd Socialista | placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como
+   ENTROU 1946 1946-11-10 Fase regional | Laranjeiras AC -/awd Riachuelo-SE | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1946 1946-11-03 Fase regional | Riachuelo-SE -/emp Socialista | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1946 1946-12-01 Fase regional | Rio Branco-SE -/awd Ipiranga (Maruim) | placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como
+   ENTROU 1946 1946-10-20 Fase regional | Rio Branco-SE -/emp Propriá | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1946 1946-11-10 Fase regional | Socialista -/awd Ipiranga (Maruim) | placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como
+   ENTROU 1946 1946-11-24 Fase regional | Socialista -/awd Riachuelo-SE | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1947 1947-05-11 Fase regional | Pirambu -/awd Paulistano-SE | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1949 1949-09-18 Fase regional | Palestra-SE -/emp Paulistano-SE | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1949 1949-11-20 Fase regional | Palestra-SE -/awd Sergipe | placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória s
+   ENTROU 1949 1949-11-20 Fase regional | Paulistano-SE -/awd Vasco-SE | placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória 
+   ENTROU 1949 1949-09-18 Fase regional | Sergipe -/awd Atlântico-SE | placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória s
+   ENTROU 1951 1951-11-25 Final | Confiança 2-2 Passagem | 
+   ENTROU 1951 1951-12-09 Final | Passagem -/awd Confiança | W.O.: vitória do Confiança; Passagem gave away the points of the third match
+   ENTROU 1951 1951-12-02 Final | Passagem 1-7 Confiança | 
+   ENTROU 1952 1952-04-26 Fase regional | Confiança -/emp Palestra-SE | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1952 1952-04-27 Fase regional | Cotinguiba -/awd Sergipe | placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitóri
+   ENTROU 1952 1952-05-03 Fase regional | Paulistano-SE -/emp Pirambu | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1952 1952-05-25 Fase regional | Pirambu -/awd Atlético-SE | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1952 1953-03-15 Fase regional | Riachuelo-SE -/emp Passagem | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1953 1953-11-15 Fase regional | ADM -/awd Riachuelo-SE | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1953 1953-09-13 Fase regional | Itabaiana -/emp ADM | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols; an
+   ENTROU 1953 1953-02-14 Fase regional | Passagem -/awd Riachuelo-SE | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1953 1953-10-25 Fase regional | Propriá -/awd Passagem | placar desconhecido: vitória do Propriá (a página diz só quem venceu; conta como vitória s
+   ENTROU 1953 1953-09-13 Fase regional | Riachuelo-SE -/awd ADM | placar desconhecido: vitória do ADM (a página diz só quem venceu; conta como vitória sem g
+   ENTROU 1953 1953-11-08 Fase regional | Riachuelo-SE -/awd Itabaiana | placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitó
+   ENTROU 1954 1954-10-31 Fase final | Atlético-SE -/awd Confiança | placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória
+   ENTROU 1954 1954-10-23 Fase final | Atlético-SE -/awd Cotinguiba | placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitóri
+   ENTROU 1954 1954-11-20 Fase final | Atlético-SE -/emp Palestra-SE | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1954 1954-08-01 Fase regional | Atlético-SE -/awd Paulistano-SE | placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vit
+   ENTROU 1954 1954-10-10 Fase final | Atlético-SE -/awd Pirambu | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-07-17 Fase regional | Atlético-SE -/awd Sergipe | placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-09-26 Fase final | Confiança -/awd Cotinguiba | placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória
+   ENTROU 1954 1954-10-16 Fase final | Confiança -/awd Palestra-SE | placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória
+   ENTROU 1954 1954-08-22 Semifinal | Confiança -/awd Paulistano-SE | placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vit
+   ENTROU 1954 1955-02-06 Fase regional | Confiança -/emp Paulistano-SE | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1954 1954-09-18 Fase final | Confiança -/awd Pirambu | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-09-11 Fase final | Cotinguiba -/awd Palestra-SE | placar desconhecido: vitória do Palestra-SE (a página diz só quem venceu; conta como vitór
+   ENTROU 1954 1954-11-28 Fase final | Cotinguiba -/awd Paulistano-SE | placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitóri
+   ENTROU 1954 1954-07-25 Fase regional | Palestra-SE -/awd Sergipe | placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-09-25 Fase final | Paulistano-SE -/awd Palestra-SE | placar desconhecido: vitória do Palestra-SE (a página diz só quem venceu; conta como vitór
+   ENTROU 1954 1954-09-12 Fase final | Paulistano-SE -/emp Sergipe | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1954 1954-11-06 Fase final | Pirambu -/awd Paulistano-SE | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-10-24 Fase final | Pirambu -/awd Sergipe | placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-12-05 Fase final | Sergipe -/awd Atlético-SE | placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória s
+   ENTROU 1954 1954-11-27 Fase final | Sergipe -/emp Confiança | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1954 1954-09-05 Fase final | Sergipe -/awd Paulistano-SE | placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vit
+   ENTROU 1954 1954-09-19 Fase final | Vasco-SE -/awd Atlético-SE | placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória 
+   ENTROU 1954 1954-07-18 Fase regional | Vasco-SE -/awd Cotinguiba | placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória 
+   ENTROU 1954 1954-10-30 Fase final | Vasco-SE -/awd Palestra-SE | placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória 
+   ENTROU 1954 1954-10-17 Fase final | Vasco-SE -/emp Paulistano-SE | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1954 1954-10-09 Fase final | Vasco-SE -/awd Sergipe | placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória s
+   ENTROU 1956 1957-02-17 Fase regional | Santa Cruz-SE -/awd América-SE | placar desconhecido: vitória do Santa Cruz-SE (a página diz só quem venceu; conta como vit
+   ENTROU 1957 1957-05-26 Fase regional | Palestra-SE -/emp Sergipe | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 1960 1960-12-04 2º Turno | Confiança -/awd Vasco-SE | placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória
+   ENTROU 1987 1987-06-07 2º Turno | Lagarto EC 1-0 Estanciano | Jogo suspenso por falta de energia elétrica
+   ENTROU 1987 1987-05-17 1º Turno - Final | Vasco-SE 0-1 Itabaiana | jogo encerrado aos 18 do segundo tempo pois o Vasco ficou sem número legal de jogadores
+   ENTROU 1992 1992-08-15 2º Turno | Amadense -/emp Maruinense | placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+   ENTROU 2011 2011-04-04 Fase final | São Domingos-SE 1-1 p4-5 River Plate-SE | 
+   ENTROU 2017 2017-02-18 Primeira fase | Itabaiana 1-0 Boca Júnior-SE | 
+  -- datas mudadas (confronto+placar iguais):
+   total 74
+   1945 Ipiranga (Maruim) 3-2 Riachuelo-SE: [''] -> ['1945-11-04']
+   1945 Ipiranga (Maruim) 4-1 Riachuelo-SE: [''] -> ['1945-10-21']
+   1945 Riachuelo-SE 2-0 Ipiranga (Maruim): [''] -> ['1945-10-28']
+   1945 Sergipe 6-1 Vasco-SE: [''] -> ['1945-10-07']
+   1945 Vasco-SE 0-1 Sergipe: [''] -> ['1945-10-14']
+   1946 Ipiranga (Maruim) 6-1 Rio Branco-SE: [''] -> ['1946-12-08']
+   1948 Ipiranga (Maruim) 2-1 Rio Branco-SE: [''] -> ['1949-05-15']
+   1948 Ipiranga (Maruim) 3-2 Rio Branco-SE: [''] -> ['1949-05-08']
+   1948 Rio Branco-SE 1-1 Ipiranga (Maruim): [''] -> ['1949-05-01']
+   1949 Ipiranga (Maruim) 2-5 Passagem: [''] -> ['1950-03-05']
+   1950 Passagem 4-4 Riachuelo-SE: [''] -> ['1950-02-18']
+   1950 Passagem 5-1 Paulistano-SE: ['1950-03-11'] -> ['1951-03-11']
+   1950 Passagem 5-1 Riachuelo-SE: [''] -> ['1950-02-25']
+   1950 Paulistano-SE 1-3 Passagem: ['1950-03-04'] -> ['1951-03-04']
+   1950 Riachuelo-SE 2-1 Passagem: [''] -> ['1950-02-11']
+   1951 Ipiranga (Maruim) 2-4 Passagem: [''] -> ['1951-11-11']
+   1951 Passagem 5-1 Ipiranga (Maruim): [''] -> ['1951-11-04']
+   1952 Cotinguiba 3-2 Passagem: ['1952-04-12'] -> ['1953-04-12']
+   1952 Cotinguiba 4-1 Passagem: ['1952-05-03'] -> ['1953-05-03']
+   1952 Passagem 2-0 Riachuelo-SE: [''] -> ['1953-03-29']
+   1952 Passagem 2-1 Riachuelo-SE: [''] -> ['1953-03-22']
+   1953 Riachuelo-SE 3-2 Passagem: ['1954-01-31'] -> ['1953-01-31']
+   1953 Sergipe 0-1 Vasco-SE: [''] -> ['1954-01-24']
+   1953 Vasco-SE 0-0 Riachuelo-SE: ['1954-03-21'] -> ['1953-03-21']
+   1953 Vasco-SE 1-0 Riachuelo-SE: ['1954-03-28'] -> ['1953-03-28']
+   1953 Vasco-SE 2-0 Sergipe: [''] -> ['1954-01-31']
+   1953 Vasco-SE 3-2 Riachuelo-SE: ['1954-03-14'] -> ['1953-03-14']
+   1954 Confiança 1-0 Passagem: ['1955-03-27'] -> ['1954-03-27']
+   1954 Confiança 1-0 Paulistano-SE: [''] -> ['1955-01-30']
+   1954 Passagem 1-4 Confiança: ['1955-03-13'] -> ['1954-03-13']
+   1954 Passagem 2-1 Riachuelo-SE: [''] -> ['1954-02-20']
+   1954 Passagem 3-1 Riachuelo-SE: [''] -> ['1954-03-06']
+   1954 Paulistano-SE 1-1 Confiança: [''] -> ['1955-01-23']
+   1954 Riachuelo-SE 1-1 Passagem: [''] -> ['1954-02-27']
+   1956 América-SE 2-0 Santa Cruz-SE: [''] -> ['1957-02-03']
+   1956 Paulistano-SE 2-1 Sergipe: [''] -> ['1956-12-16']
+   1956 Santa Cruz-SE 1-0 América-SE: [''] -> ['1957-02-24']
+   1956 Sergipe 1-3 Paulistano-SE: [''] -> ['1957-02-03']
+   1956 Sergipe 2-1 Paulistano-SE: [''] -> ['1957-01-27']
+   1957 Propriá 0-2 Santa Cruz-SE: [''] -> ['1958-01-05']
+   1958 Confiança 1-0 Paulistano-SE: [''] -> ['1959-01-18']
+   1958 Paulistano-SE 1-2 Confiança: [''] -> ['1959-01-25']
+   1958 Paulistano-SE 2-1 Confiança: [''] -> ['1959-01-04']
+   1982 Confiança 0-0 Sergipe: [''] -> ['1982-06-27']
+   1982 Confiança 2-1 Sergipe: [''] -> ['1982-06-19']
+   1982 Itabaiana 1-0 Sergipe: ['', '', '1982-05-09'] -> ['1982-05-09', '1982-09-08', '1982-11-10']
+   1982 Sergipe 0-0 Itabaiana: ['', ''] -> ['1982-09-05', '1982-11-07']
+   1982 Sergipe 1-2 Itabaiana: ['', '1982-07-25'] -> ['1982-07-25', '1982-09-12']
+   1982 Sergipe 2-0 Confiança: [''] -> ['1982-06-16']
+   1982 Sergipe 3-0 Itabaiana: [''] -> ['1982-11-13']
+   1991 Confiança 0-1 Sergipe: [''] -> ['1991-12-01']
+   1991 Confiança 1-1 Sergipe: [''] -> ['1991-11-17']
+   1991 Sergipe 1-0 Confiança: [''] -> ['1991-12-08']
+   1991 Sergipe 2-1 Confiança: ['', '1991-09-29'] -> ['1991-09-29', '1991-11-24']
+   1992 Confiança 1-1 Sergipe: ['', '1992-10-07'] -> ['1992-07-05', '1992-10-07']
+   1992 Sergipe 0-0 Confiança: [''] -> ['1992-07-01']
+   1992 Sergipe 0-1 Confiança: ['', '1992-05-24'] -> ['1992-05-24', '1992-07-08']
+   1997 Confiança 4-1 Olímpico-SE: ['1997-03-16'] -> ['']
+   1997 Itabaiana 2-0 Pirambu: ['1997-03-16'] -> ['']
+   1997 Maruinense 1-1 Sergipe: ['1997-03-16', '1997-08-16'] -> ['', '1997-08-16']
+   1997 Vasco-SE 1-1 Guarany-SE: ['1997-03-16'] -> ['']
+   2006 Amadense 1-1 Riachuelo-SE: ['2006-04-09'] -> ['2006-04-13']
+   2006 Boca Júnior-SE 2-1 Itabaiana: ['2006-04-09'] -> ['2006-04-13']
+   2006 Guarany-SE 3-1 Lagartense: ['2006-04-09'] -> ['2006-04-13']
+   2006 Pirambu 0-1 Confiança: ['2006-04-09'] -> ['2006-04-13']
+   2006 Sergipe 4-2 Olímpico-SE: ['2006-04-09'] -> ['2006-04-13']
+   2009 Itabaiana 2-3 Confiança: ['2009-04-30'] -> ['2009-04-26']
+   2009 Sergipe 4-1 Sete de Junho: ['2009-04-30'] -> ['2009-04-26']
+   2011 Guarany-SE 1-0 América-SE: ['2011-04-30'] -> ['2011-03-30']
+   2011 São Domingos-SE 1-1 River Plate-SE: ['2011-04-04', '2011-06-05'] -> ['2011-06-05']
+   2015 Boquinhense 1-0 Boca Júnior-SE: ['2015-03-21'] -> ['2015-03-22']
+   2017 Confiança 3-1 Amadense: ['2017-04-14'] -> ['2017-03-02']
+   2017 Itabaiana 1-0 Boca Júnior-SE: ['2017-03-08'] -> ['2017-02-18', '2017-03-08']
+   2017 Sergipe 2-0 Frei Paulistano: ['2017-04-06'] -> ['2017-03-05']
+  -- fases mudadas (confronto+placar iguais, por temporada):
+   1954: ('Fase regional',) -> ('Fase final',) x8
+   1956: ('Fase regional',) -> ('Final',) x3
+   2011: ('Fase final', 'Fase final') -> ('Fase final',) x1
+   2016: ('Final', 'Primeira fase') -> ('Final', 'Segunda fase') x1
+   2016: ('Primeira fase',) -> ('Segunda fase',) x27
+   2016: ('Primeira fase', 'Primeira fase') -> ('Primeira fase', 'Segunda fase') x2
+   2017: ('Primeira fase',) -> ('Primeira fase', 'Segunda fase') x1
+   2018: ('Primeira fase',) -> ('Segunda fase',) x15
+  clubes: sairam [] entraram []
+  -- varreduras no pacote atual:
+   clube com 2 jogos no mesmo dia: base 27, atual 12; novos 1, resolvidos 16
+     NOVO 1953-09-13 ADM: Fase regional Itabaiana -/emp ADM ; Fase regional Riachuelo-SE -/awd ADM
+  competicao.observacao: '1ª divisão do Rio Grande do Norte, de 1919 a 2026 (sem 1918, não terminado, e 1942, cancelado pela guerra). Título dividido em 1925 (Alecrim e ABC). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.'
+     -> '1ª divisão de Sergipe, de 1918 a 2026 (sem 1919, 1925, 1926, 1930, 1931 e 1938, não disputados). Título dividido em 1982 (Itabaiana e Sergipe). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.'
+  artilheiros: sairam []
+               entraram []

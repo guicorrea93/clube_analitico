@@ -1,0 +1,162 @@
+### bra-sc-1: edições 102 -> 102
+  ED 1931 vice: 'Caxias-SC' -> 'Atlético Catarinense de Florianópolis'
+  ED 1936 num_clubes: '9' -> '5'
+  ED 1936 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'pontos corridos'
+  ED 1937 num_clubes: '6' -> '7'
+  ED 1938 num_clubes: '2' -> '4'
+  ED 1942 num_clubes: '4' -> '7'
+  ED 1951 num_clubes: '8' -> '10'
+  ED 1952 num_clubes: '2' -> '10'
+  ED 1953 num_clubes: '5' -> '10'
+  CL 1931 2º: ['Caxias-SC'] -> ['Atlético Catarinense de Florianópolis']
+  CL 1931 3º: ['Atlético Catarinense de Florianópolis'] -> ['Caxias-SC']
+  SIT 1931 Atlético Catarinense de Florianópolis: '' -> 'vice' (pos 2; obs '')
+  SIT 1931 Caxias-SC: 'vice' -> '' (pos 3; obs '')
+  CL 1936 3º: ['Pery Ferroviário'] -> ['Atlético Catarinense de Florianópolis']
+  CL 1936 clube saiu: América/MAF
+  CL 1936 clube entrou: Avaí
+  CL 1936 clube saiu: Caxias-SC
+  CL 1936 clube saiu: Pery Ferroviário
+  CL 1936 clube saiu: São Luiz-SC
+  CL 1936 clube saiu: Ypiranga-SC
+  CL 1937 clube entrou: Atlético Catarinense de Florianópolis
+  CL 1938 3º: [] -> ['Avaí']
+  CL 1938 clube entrou: Avaí
+  CL 1938 clube entrou: Caxias-SC
+  CL 1942 clube entrou: Barriga Verde
+  CL 1942 clube entrou: Blumenau
+  CL 1942 clube entrou: Pery Ferroviário
+  CL 1951 3º: ['Estivadores'] -> ['Olímpico-SC']
+  CL 1951 clube entrou: Criciúma
+  CL 1951 clube entrou: Ipiranga-SC
+  CL 1952 3º: [] -> ['Grêmio-SC']
+  CL 1952 clube entrou: Aliados
+  CL 1952 clube entrou: Avaí
+  CL 1952 clube entrou: Dom Pedro II
+  CL 1952 clube entrou: Duque de Caxias-SC
+  CL 1952 clube entrou: Estivadores
+  CL 1952 clube entrou: Grêmio-SC
+  CL 1952 clube entrou: Hercílio Luz
+  CL 1952 clube entrou: Ipiranga-SC
+  CL 1953 3º: ['Avaí'] -> ['Baependi']
+  CL 1953 clube entrou: Aliados
+  CL 1953 clube entrou: Baependi
+  CL 1953 clube entrou: Cruzeiro-SC
+  CL 1953 clube entrou: Estivadores
+  CL 1953 clube entrou: Hercílio Luz
+  SIT 1985 Blumenau: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 1985 Juventus de Rio do Sul: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 1985 Paysandu-SC: '' -> 'rebaixado' (pos 13; obs '')
+  SIT 1986 Figueirense: '' -> 'rebaixado' (pos 7; obs '')
+  SIT 1988 Internacional-SC: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 1990 Caçadorense: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 2016 Camboriú: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2018 Concórdia: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 2018 Internacional-SC: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2019 Hercílio Luz: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 2019 Metropolitano: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2023 Atlético Catarinense: '' -> 'rebaixado' (pos 12; obs '')
+  SIT 2023 Camboriú: '' -> 'rebaixado' (pos 11; obs '')
+  SIT 2026 Carlos Renaux: '' -> 'rebaixado' (pos 8; obs '')
+  SIT 2026 Figueirense: '' -> 'rebaixado' (pos 9; obs '')
+  SIT 2026 Joinville: '' -> 'rebaixado' (pos 11; obs '')
+  RESUMO classificação: pódio mudou 1º 0, 2º 1, 3º 6; linhas com posição mudada 24; situações de rebaixado mudadas 16; ajustes mudados 22
+  AJ 1977 Joinville: ajuste 0 -> 1 (pontos 55; obs 'punição de pontos (Wikipédia)')
+  AJ 1978 Joinville: ajuste 0 -> 1 (pontos 49; obs 'punição de pontos (Wikipédia)')
+  AJ 1991 Avaí: ajuste 0 -> 1 (pontos 53; obs 'punição de pontos (Wikipédia)')
+  AJ 1991 Blumenau: ajuste 0 -> 1 (pontos 51; obs 'punição de pontos (Wikipédia)')
+  AJ 1991 Brusque: ajuste 0 -> 1 (pontos 52; obs 'punição de pontos (Wikipédia)')
+  AJ 1991 Figueirense: ajuste 0 -> 1 (pontos 41; obs 'punição de pontos (Wikipédia)')
+  AJ 1991 Joinville: ajuste 0 -> 1 (pontos 46; obs 'punição de pontos (Wikipédia)')
+  AJ 1991 Juventus Jaraguá: ajuste 0 -> 1 (pontos 53; obs 'punição de pontos (Wikipédia)')
+  AJ 1994 Criciúma: ajuste 0 -> 1 (pontos 54; obs 'punição de pontos (Wikipédia)')
+  AJ 1998 Avaí: ajuste 0 -> 2 (pontos 47; obs 'punição de pontos (Wikipédia)')
+  AJ 2001 Criciúma: ajuste 0 -> 1 (pontos 45; obs 'punição de pontos (Wikipédia)')
+  AJ 2001 Tubarão FC: ajuste 0 -> 1 (pontos 71; obs 'punição de pontos (Wikipédia)')
+  AJ 2007 Próspera: ajuste 0 -> -12 (pontos 7; obs 'punição de pontos (Wikipédia)')
+  AJ 2008 Guarani-SC: ajuste 0 -> -1 (pontos 20; obs 'punição de pontos (Wikipédia)')
+  AJ 2008 Juventus Jaraguá: ajuste 0 -> -3 (pontos 16; obs 'punição de pontos (Wikipédia)')
+  AJ 2009 Avaí: ajuste 0 -> 1 (pontos 49; obs 'punição de pontos (Wikipédia)')
+  AJ 2009 Criciúma: ajuste 0 -> 1 (pontos 29; obs 'punição de pontos (Wikipédia)')
+  AJ 2011 Imbituba: ajuste 0 -> -4 (pontos 11; obs 'punição de pontos (Wikipédia)')
+  AJ 2015 Avaí: ajuste 0 -> -6 (pontos 11; obs 'punição de pontos (Wikipédia)')
+  AJ 2015 Joinville: ajuste 0 -> -4 (pontos 32; obs 'punição de pontos (Wikipédia)')
+  AJ 2015 Marcílio Dias: ajuste 0 -> -6 (pontos 8; obs 'punição de pontos (Wikipédia)')
+  AJ 2021 Hercílio Luz: ajuste 0 -> -3 (pontos 9; obs 'punição de pontos (Wikipédia)')
+  JOGOS: 10324 -> 10376
+  JOGO MUDOU (fase): 1931 [Fase única] 1931-12-20 Blumenau 1-2 Atlético Catarinense de Florianópolis  =>  1931 [Semifinal] 1931-12-20 Blumenau 1-2 Atlético Catarinense de Florianópolis  | obs ''
+  JOGO MUDOU (fase): 1931 [Fase única] 1932-01-17 Lauro Müller 3-2 Caxias-SC  =>  1931 [Semifinal] 1932-01-17 Lauro Müller 3-2 Caxias-SC  | obs ''
+  JOGO MUDOU (data): 1936 [1º Turno] sem-data Figueirense 6-2 Atlético Catarinense de Florianópolis  =>  1936 [1º Turno] 1936-07-05 Figueirense 6-2 Atlético Catarinense de Florianópolis  | obs ''
+  JOGO SAIU: 1936 [2º Turno - Final] 1936-10-04 Caxias-SC - São Luiz-SC {awd}
+  JOGO SAIU: 1936 [Fase final] 1936-11-27 Pery Ferroviário 5-0 América/MAF
+  JOGO SAIU: 1936 [Fase final] 1937-01-17 Ypiranga-SC 4-3 Pery Ferroviário
+  JOGO MUDOU (fase): 1938 [Fase única] 1939-04-16 CIP 2-0 Atlético-SC  =>  1938 [Final] 1939-04-16 CIP 2-0 Atlético-SC  | obs ''
+  JOGO MUDOU (placar): 1951 [Segunda fase] 1952-05-04 Aliados 2-2 Cruzeiro-SC  =>  1951 [Segunda fase] 1952-05-04 Aliados 3-5 Cruzeiro-SC  | obs 'aet 1-3; 90 minutos: 2-2; prorrogação: 1-3'
+  JOGO MUDOU (fase): 1952 [Fase única] 1953-04-12 Carlos Renaux 2-4 América-SC  =>  1952 [Final] 1953-04-12 Carlos Renaux 2-4 América-SC  | obs ''
+  JOGO MUDOU (fase): 1952 [Fase única] 1953-04-19 América-SC 2-2 Carlos Renaux  =>  1952 [Final] 1953-04-19 América-SC 2-2 Carlos Renaux  | obs ''
+  JOGO MUDOU (placar): 1953 [Quartas de final] 1953-11-15 Grêmio-SC 3-0 Avaí  =>  1953 [Quartas de final] 1953-11-15 Grêmio-SC 4-2 Avaí  | obs 'aet 1-2; 90 minutos: 3-0; prorrogação: 1-2'
+  JOGO MUDOU (data): 1963 [Fase única] 1963-11-27 Caxias-SC 3-2 Figueirense  =>  1963 [Fase única] sem-data Caxias-SC 3-2 Figueirense  | obs ''
+  JOGO MUDOU (data): 1963 [Fase única] 1963-11-27 Avaí 6-0 Paysandu-SC  =>  1963 [Fase única] sem-data Avaí 6-0 Paysandu-SC  | obs ''
+  JOGO MUDOU (pen): 1991 [Segunda fase - Desempate] 1991-05-30 Figueirense 1-1 Araranguá  =>  1991 [Segunda fase - Desempate] 1991-05-30 Figueirense 1-1 Araranguá (pen 6-7)  | obs ''
+  JOGO MUDOU (data): 1997 [Segunda fase] sem-data Tubarão FC 1-0 Chapecoense  =>  1997 [Segunda fase] 1997-05-25 Tubarão FC 1-0 Chapecoense  | obs 'aet'
+  JOGO MUDOU (placar): 2008 [Final] 2008-05-04 Criciúma 3-1 Figueirense  =>  2008 [Final] 2008-05-04 Criciúma 3-2 Figueirense  | obs 'aet 0-1; 90 minutos: 3-1; prorrogação: 0-1'
+  JOGO MUDOU (placar): 2009 [Final] 2009-05-03 Avaí 3-1 Chapecoense  =>  2009 [Final] 2009-05-03 Avaí 6-1 Chapecoense  | obs 'aet 3-0; 90 minutos: 3-1; prorrogação: 3-0'
+  JOGO ENTROU: 1931 [Final] 1932-01-24 Lauro Müller - Atlético Catarinense de Florianópolis {awd} | obs 'W.O.: vitória do Lauro Müller'
+  JOGO ENTROU: 1936 [1º Turno] 1936-07-26 Figueirense 6-1 Avaí | obs 'árbitro: Procópio Ouriques, gols de  Chocolate (4), Paraná e Antenor (Figueirense) e Magrinho (Avaí)'
+  JOGO ENTROU: 1936 [2º Turno] 1936-10-25 Avaí 2-4 Figueirense | obs 'gols de Ivo, Calico [Av; , Medeiros,  Pacheco, Calico de pênalti [Av; e Chocolate'
+  JOGO ENTROU: 1937 [Fase regional] sem-data Figueirense 6-1 Atlético Catarinense de Florianópolis | obs ''
+  JOGO ENTROU: 1937 [Fase regional] sem-data Atlético Catarinense de Florianópolis 2-2 Figueirense | obs ''
+  JOGO ENTROU: 1938 [Fase preliminar] 1939-02-05 CIP 4-0 Avaí | obs ''
+  JOGO ENTROU: 1938 [Fase preliminar] 1939-03-05 Avaí 3-2 CIP | obs ''
+  JOGO ENTROU: 1938 [Fase preliminar] 1939-03-12 Avaí 2-3 CIP | obs ''
+  JOGO ENTROU: 1938 [Fase preliminar] sem-data Atlético-SC 6-1 Caxias-SC | obs ''
+  JOGO ENTROU: 1938 [Fase preliminar] sem-data Caxias-SC 2-1 Atlético-SC | obs ''
+  JOGO ENTROU: 1938 [Fase preliminar] sem-data Atlético-SC 3-0 Caxias-SC | obs ''
+  JOGO ENTROU: 1942 [Primeira fase] 1942-09-13 Hercílio Luz 4-1 Barriga Verde | obs ''
+  JOGO ENTROU: 1942 [Primeira fase] 1942-09-13 América-SC 5-1 Pery Ferroviário | obs ''
+  JOGO ENTROU: 1942 [Primeira fase] 1942-09-13 Brusquense 4-1 Blumenau | obs ''
+  JOGO ENTROU: 1951 [Quartas de final] 1952-04-27 Ipiranga-SC 0-2 América-SC | obs ''
+  JOGO ENTROU: 1951 [Quartas de final] 1952-04-27 Criciúma 0-1 Hercílio Luz {awd} | obs 'resultado 0-1 dado no tribunal; TJD: Comerciário 3-1 Hercílio Luz no campo'
+  JOGO ENTROU: 1951 [Quartas de final] 1952-05-04 América-SC 6-0 Ipiranga-SC | obs ''
+  JOGO ENTROU: 1951 [Quartas de final] 1952-05-04 Hercílio Luz 2-0 Criciúma | obs ''
+  JOGO ENTROU: 1951 [Quartas de final] 1952-05-11 Cruzeiro-SC 3-2 Olímpico-SC | obs ''
+  JOGO ENTROU: 1951 [Quartas de final] 1952-05-18 Olímpico-SC 4-2 Cruzeiro-SC | obs 'aet 1-0; 90 minutos: 3-2; prorrogação: 1-0'
+  JOGO ENTROU: 1952 [Fase preliminar] 1953-03-01 Grêmio-SC 0-0 Hercílio Luz | obs ''
+  JOGO ENTROU: 1952 [Fase preliminar] 1953-03-01 Dom Pedro II 1-8 América-SC | obs ''
+  JOGO ENTROU: 1952 [Fase preliminar] 1953-03-08 Hercílio Luz 0-2 Grêmio-SC | obs ''
+  JOGO ENTROU: 1952 [Fase preliminar] 1953-03-08 América-SC 6-5 Dom Pedro II | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-03-01 Duque de Caxias-SC 0-1 Aliados | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-03-01 Carlos Renaux 2-1 Estivadores | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-03-15 Grêmio-SC 3-1 Avaí | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-03-15 Ipiranga-SC 1-0 América-SC | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-05-08 Aliados 2-2 Duque de Caxias-SC | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-05-08 Estivadores 0-2 Carlos Renaux | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-05-21 Avaí 1-2 Grêmio-SC | obs ''
+  JOGO ENTROU: 1952 [Quartas de final] 1953-05-21 América-SC 9-0 Ipiranga-SC | obs 'aet 1-0; 90 minutos: 8-0; prorrogação: 1-0'
+  JOGO ENTROU: 1952 [Semifinal] 1953-03-15 Carlos Renaux 5-2 Aliados | obs ''
+  JOGO ENTROU: 1952 [Semifinal] 1953-03-22 Aliados 1-3 Carlos Renaux | obs ''
+  JOGO ENTROU: 1952 [Semifinal] 1953-03-28 Grêmio-SC 2-3 América-SC | obs ''
+  JOGO ENTROU: 1952 [Semifinal] 1953-04-05 América-SC 1-0 Grêmio-SC | obs ''
+  JOGO ENTROU: 1953 [Fase preliminar] sem-data Cruzeiro-SC 1-1 Aliados | obs ''
+  JOGO ENTROU: 1953 [Fase preliminar] sem-data Aliados 2-3 Cruzeiro-SC | obs ''
+  JOGO ENTROU: 1953 [Quartas de final] sem-data Baependi 3-3 Estivadores | obs ''
+  JOGO ENTROU: 1953 [Quartas de final] sem-data Hercílio Luz 2-1 América-SC | obs ''
+  JOGO ENTROU: 1953 [Quartas de final] sem-data Cruzeiro-SC 1-7 Carlos Renaux | obs ''
+  JOGO ENTROU: 1953 [Quartas de final] sem-data Estivadores 2-3 Baependi | obs ''
+  JOGO ENTROU: 1953 [Quartas de final] sem-data América-SC 2-0 Hercílio Luz | obs 'aet 1-0; 90 minutos: 1-0; prorrogação: 1-0'
+  JOGO ENTROU: 1953 [Quartas de final] sem-data Carlos Renaux - Cruzeiro-SC {awd} | obs 'W.O.: vitória do Carlos Renaux'
+  JOGO ENTROU: 1953 [Semifinal] sem-data Carlos Renaux 6-2 Baependi | obs ''
+  JOGO ENTROU: 1953 [Semifinal] sem-data Baependi 0-2 Carlos Renaux | obs ''
+  JOGO ENTROU: 1973 [3º Turno] 1973-09-30 América-SC - Hercílio Luz {awd} | obs 'W.O.: vitória do América-SC'
+  JOGO ENTROU: 1973 [3º Turno] 1973-11-04 Internacional-SC - Hercílio Luz {awd} | obs 'W.O.: vitória do Internacional-SC'
+  JOGO ENTROU: 1992 [Segunda fase] 1992-11-26 Chapecoense 3-3 Brusque | obs ''
+  JOGO ENTROU: 1992 [Segunda fase] 1992-11-26 Marcílio Dias 3-1 Araranguá | obs ''
+  JOGO ENTROU: 1992 [Segunda fase] 1992-11-26 Internacional-SC 3-1 Joinville | obs ''
+  JOGO ENTROU: 1992 [Segunda fase] 1992-11-29 Brusque 2-0 Chapecoense | obs ''
+  JOGO ENTROU: 1992 [Segunda fase] 1992-11-29 Araranguá 0-1 Marcílio Dias | obs ''
+  JOGO ENTROU: 1992 [Segunda fase] 1992-11-29 Joinville 3-2 Internacional-SC | obs ''
+  JOGO ENTROU: 1999 [Fase final] 1999-07-25 Figueirense 2-1 Avaí | obs 'intervalo 0-0; prorrogação 0-0'
+  RESUMO jogos: {'fase': 5, 'data': 4, 'saiu': 3, 'placar': 4, 'pen': 1, 'entrou': 55}
+  CLUBES novos: ['Barriga Verde', 'Dom Pedro II']; sumidos: ['América/MAF', 'São Luiz-SC']
+  RESUMO varredura: clube-dia com 2+ jogos 9 -> 9 (novos 0)
+  RESUMO datas vazias: 179 -> 194

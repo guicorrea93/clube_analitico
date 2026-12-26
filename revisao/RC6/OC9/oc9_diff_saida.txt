@@ -1,0 +1,63 @@
+===== tah-1
+edicoes.csv igual
+partidas.csv DIFERENTE: linhas 2648 -> 2648 cab igual
+   colunas mudadas {'fonte_id': 850}
+   ex fonte_id ('2015-16-0001', 'rsssf:tahiti2016:56', 'rsssf:tahiti2016:56|ftf:2283')
+   fonte_id fora do padrão: 0
+classificacao_final.csv igual
+clubes.csv igual
+fases.csv igual
+tabelas_publicadas.csv igual
+artilheiros.csv igual
+cartoes.csv igual
+conferencia.csv DIFERENTE: linhas 80 -> 80 cab igual
+   colunas mudadas {'gols_com_autor': 10}
+   ex gols_com_autor ('2015/16', '0', '133')
+gols.csv DIFERENTE: linhas 113 -> 4429 cab igual
+   sumiram 0 novas 4316
+   fontes novas Counter({'FTF': 4316})
+===== tah-2
+edicoes.csv igual
+partidas.csv igual
+classificacao_final.csv igual
+clubes.csv igual
+fases.csv igual
+tabelas_publicadas.csv igual
+artilheiros.csv igual
+cartoes.csv igual
+conferencia.csv DIFERENTE: linhas 32 -> 32 cab igual
+   colunas mudadas {'gols_com_autor': 11}
+   ex gols_com_autor ('2015/16', '0', '450')
+gols.csv DIFERENTE: linhas 170 -> 4612 cab igual
+   sumiram 0 novas 4442
+   fontes novas Counter({'FTF': 4442})
+===== tah-copa
+edicoes.csv igual
+partidas.csv DIFERENTE: linhas 613 -> 613 cab igual
+   colunas mudadas {'fonte_id': 187}
+   ex fonte_id ('2017-0001', 'rsssf:tahiti2017:515', 'rsssf:tahiti2017:515|ftf:4398')
+   fonte_id fora do padrão: 0
+classificacao_final.csv igual
+clubes.csv igual
+fases.csv igual
+tabelas_publicadas.csv igual
+artilheiros.csv igual
+cartoes.csv igual
+conferencia.csv DIFERENTE: linhas 83 -> 83 cab igual
+   colunas mudadas {'gols_com_autor': 9}
+   ex gols_com_autor ('2016/17', '0', '88')
+gols.csv DIFERENTE: linhas 1 -> 968 cab igual
+   sumiram 0 novas 967
+   fontes novas Counter({'FTF': 967})
+===== nzl-1
+edicoes.csv igual
+partidas.csv igual
+classificacao_final.csv igual
+clubes.csv igual
+fases.csv igual
+tabelas_publicadas.csv igual
+artilheiros.csv DIFERENTE: linhas 1 -> 2 cab igual
+   tamanho mudou!
+cartoes.csv igual
+conferencia.csv igual
+gols.csv igual

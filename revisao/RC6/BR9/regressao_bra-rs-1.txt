@@ -1,0 +1,105 @@
+### bra-rs-1: edições 107 -> 107
+  ED 1931 num_clubes: '11' -> '12'
+  ED 1936 num_clubes: '9' -> '11'
+  ED 1936 formato: 'pontos corridos + mata-mata' -> '2 grupos + mata-mata'
+  ED 1939 num_clubes: '10' -> '12'
+  ED 1939 formato: '2 grupos + mata-mata + pontos corridos' -> '2 grupos + mata-mata'
+  ED 2008 formato: '2 grupos + pontos corridos + mata-mata' -> '2 grupos + mata-mata'
+  CL 1931 clube entrou: Vitoriense
+  CL 1936 clube entrou: Farroupilha
+  CL 1936 clube entrou: SC Rio Branco-RS
+  CL 1939 clube entrou: Novo Hamburgo
+  CL 1939 clube entrou: SC Rio Branco-RS
+  SIT 1968 Riograndense: '' -> 'rebaixado' (pos 19; obs '')
+  SIT 1981 São Gabriel: '' -> 'rebaixado' (pos 10; obs '')
+  SIT 1989 Inter de Santa Maria: '' -> 'rebaixado' (pos 13; obs '')
+  SIT 2019 Avenida: '' -> 'rebaixado' (pos 11; obs '')
+  SIT 2019 Veranópolis: '' -> 'rebaixado' (pos 12; obs '')
+  RESUMO classificação: pódio mudou 1º 0, 2º 0, 3º 0; linhas com posição mudada 39; situações de rebaixado mudadas 5; ajustes mudados 31
+  AJ 1976 Farroupilha: ajuste 0 -> -1 (pontos 8; obs 'punição de pontos (Wikipédia)')
+  AJ 1976 Ferro Carril: ajuste 0 -> -1 (pontos 12; obs 'punição de pontos (Wikipédia)')
+  AJ 1976 Guarany de Bagé: ajuste 0 -> -1 (pontos 27; obs 'punição de pontos (Wikipédia)')
+  AJ 1980 Grêmio: ajuste 0 -> 1 (pontos 66; obs 'punição de pontos (Wikipédia)')
+  AJ 1980 Internacional: ajuste 0 -> 1 (pontos 57; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 Internacional: ajuste 0 -> 1 (pontos 51; obs 'punição de pontos (Wikipédia)')
+  AJ 1983 São Paulo-RS: ajuste 0 -> 2 (pontos 40; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 Grêmio: ajuste 0 -> 1 (pontos 52; obs 'punição de pontos (Wikipédia)')
+  AJ 1986 Internacional: ajuste 0 -> 1 (pontos 50; obs 'punição de pontos (Wikipédia)')
+  AJ 1987 Caxias: ajuste 0 -> 1 (pontos 48; obs 'punição de pontos (Wikipédia)')
+  AJ 1987 Internacional: ajuste 0 -> 1 (pontos 67; obs 'punição de pontos (Wikipédia)')
+  AJ 1988 Grêmio: ajuste 0 -> 2 (pontos 43; obs 'punição de pontos (Wikipédia)')
+  AJ 1989 Passo Fundo: ajuste 0 -> -1 (pontos 23; obs 'punição de pontos (Wikipédia)')
+  AJ 1990 Grêmio: ajuste 0 -> 1 (pontos 46; obs 'punição de pontos (Wikipédia)')
+  AJ 1993 Lajeadense: ajuste 0 -> -5 (pontos 39; obs 'punição de pontos (Wikipédia)')
+  AJ 1996 Brasil de Pelotas: ajuste 0 -> 1 (pontos 39; obs 'punição de pontos (Wikipédia)')
+  AJ 1996 Passo Fundo: ajuste 0 -> 1 (pontos 34; obs 'punição de pontos (Wikipédia)')
+  AJ 1996 Veranópolis: ajuste 0 -> -1 (pontos 13; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 15 de Novembro: ajuste 0 -> 1 (pontos 31; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Caxias: ajuste 0 -> 1 (pontos 30; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Esportivo-RS: ajuste 0 -> -1 (pontos 7; obs 'punição de pontos (Wikipédia)')
+  AJ 1997 Guarani V. Aires: ajuste 0 -> 1 (pontos 52; obs 'punição de pontos (Wikipédia)')
+  AJ 1999 Caxias: ajuste 0 -> 1 (pontos 30; obs 'punição de pontos (Wikipédia)')
+  AJ 1999 Santo Ângelo: ajuste 0 -> 1 (pontos 23; obs 'punição de pontos (Wikipédia)')
+  AJ 2003 Palmeirense: ajuste 0 -> -2 (pontos 19; obs 'punição de pontos (Wikipédia)')
+  AJ 2003 São Luiz: ajuste 0 -> -1 (pontos 17; obs 'punição de pontos (Wikipédia)')
+  AJ 2004 São Gabriel: ajuste 0 -> 1 (pontos 42; obs 'punição de pontos (Wikipédia)')
+  AJ 2008 Inter de Santa Maria: ajuste 0 -> -3 (pontos 29; obs 'punição de pontos (Wikipédia)')
+  AJ 2012 Cruzeiro-RS: ajuste 0 -> -6 (pontos 14; obs 'punição de pontos (Wikipédia)')
+  AJ 2014 Esportivo-RS: ajuste 0 -> -3 (pontos 13; obs 'punição de pontos (Wikipédia)')
+  AJ 2021 Internacional: ajuste 0 -> 1 (pontos 28; obs 'punição de pontos (Wikipédia)')
+  JOGOS: 12869 -> 12887
+  JOGO MUDOU (fase): 1935 [Final] 1935-10-06 Grêmio Santanense 4-0 Operário de Uruguaiana  =>  1935 [Fase final] 1935-10-06 Grêmio Santanense 4-0 Operário de Uruguaiana  | obs ''
+  JOGO MUDOU (fase): 1936 [Fase regional] sem-data Riograndense 5-2 Guarany (Cachoeira do Sul)  =>  1936 [Fase regional/Zona Serra] sem-data Riograndense 5-2 Guarany (Cachoeira do Sul)  | obs ''
+  JOGO MUDOU (fase): 1936 [Fase regional] sem-data Cruzeiro PF 3-2 Riograndense (Cruz Alta)  =>  1936 [Fase regional/Zona Serra] sem-data Cruzeiro PF 3-2 Riograndense (Cruz Alta)  | obs ''
+  JOGO MUDOU (fase): 1936 [Fase regional] sem-data Cruzeiro PF 2-3 Riograndense  =>  1936 [Fase regional/Zona Serra] sem-data Cruzeiro PF 2-3 Riograndense  | obs ''
+  JOGO MUDOU (placar): 1938 [Final] 1938-01-24 Guarany de Bagé 1-1 FC Riograndense  =>  1938 [Final] 1938-01-24 Guarany de Bagé 2-1 FC Riograndense  | obs 'prorrogação: Guarany 1-0; gol: Rubilar aos 3 minutos; 90 minutos: 1-1; prorrogação: 1-0'
+  JOGO MUDOU (fase): 1939 [Semifinal] 1940-01-14 Grêmio Santanense 4-4 FC Riograndense  =>  1939 [Final] 1940-01-14 Grêmio Santanense 4-4 FC Riograndense  | obs ''
+  JOGO MUDOU (fase): 1939 [Semifinal] 1940-01-21 FC Riograndense 3-1 Grêmio Santanense  =>  1939 [Final] 1940-01-21 FC Riograndense 3-1 Grêmio Santanense  | obs ''
+  JOGO MUDOU (fase): 1939 [Semifinal] 1940-01-28 FC Riograndense 0-0 Grêmio Santanense  =>  1939 [Final] 1940-01-28 FC Riograndense 0-0 Grêmio Santanense  | obs ''
+  JOGO MUDOU (pen): 1983 [2º Turno] 1983-10-09 São Paulo-RS 0-0 Grêmio  =>  1983 [2º Turno] 1983-10-09 São Paulo-RS 0-0 Grêmio (pen 7-6)  | obs ''
+  JOGO MUDOU (data): 1987 [Primeira fase] 1987-02-21 Grêmio 2-1 Lajeadense  =>  1987 [Primeira fase] 1987-02-06 Grêmio 2-1 Lajeadense  | obs ''
+  JOGO MUDOU (data): 1987 [Segunda fase] 1987-05-26 Inter de Santa Maria 1-1 Pelotas  =>  1987 [Segunda fase] 1987-05-20 Inter de Santa Maria 1-1 Pelotas  | obs 'placar da RSSSF 0-0 corrigido pelo ogol (fecha com a tabela publicada)'
+  JOGO MUDOU (pen): 1988 [Semifinal] 1988-03-20 Caxias 1-1 Juventude  =>  1988 [Semifinal] 1988-03-20 Caxias 1-1 Juventude (pen 4-3)  | obs ''
+  JOGO MUDOU (data): 1989 [Segunda fase] 1989-04-06 Internacional 3-0 São Paulo-RS  =>  1989 [Segunda fase] 1989-04-13 Internacional 3-0 São Paulo-RS  | obs ''
+  JOGO MUDOU (data): 1993 [Fase final] 1993-06-11 Grêmio 3-1 Grêmio Santanense  =>  1993 [Fase final] 1993-07-11 Grêmio 3-1 Grêmio Santanense  | obs ''
+  JOGO MUDOU (fase): 1995 [Primeira fase] 1995-04-15 Ypiranga-RS 1-0 Internacional  =>  1995 [Fase final] 1995-04-15 Ypiranga-RS 1-0 Internacional  | obs ''
+  JOGO MUDOU (fase+data): 1995 [Fase final] 1995-07-19 Ypiranga-RS 1-0 Internacional  =>  1995 [Primeira fase] 1995-04-12 Ypiranga-RS 1-0 Internacional  | obs ''
+  JOGO MUDOU (data): 1997 [Semifinal] 1997-06-18 Brasil de Pelotas 1-1 Grêmio  =>  1997 [Semifinal] 1997-06-19 Brasil de Pelotas 1-1 Grêmio  | obs ''
+  JOGO MUDOU (data): 1997 [Semifinal] 1997-06-23 Internacional 5-0 Veranópolis  =>  1997 [Semifinal] 1997-06-21 Internacional 5-0 Veranópolis  | obs 'Internacional win 2-0 in extra time; 90 minutos: 3-0; prorrogação: 2-0'
+  JOGO MUDOU (pen): 2007 [Segunda fase] 2007-04-07 Canoas 0-0 Caxias  =>  2007 [Segunda fase] 2007-04-07 Canoas 0-0 Caxias (pen 2-4)  | obs ''
+  JOGO MUDOU (data): 2007 [Semifinal] 2007-04-15 Juventude 1-2 Veranópolis  =>  2007 [Semifinal] 2007-04-22 Juventude 1-2 Veranópolis  | obs ''
+  JOGO MUDOU (fase): 2008 [Quartas de final] 2008-04-13 Caxias 0-1 Internacional  =>  2008 [Semifinal] 2008-04-13 Caxias 0-1 Internacional  | obs ''
+  JOGO MUDOU (fase): 2008 [Quartas de final] 2008-04-15 Juventude 0-1 Inter de Santa Maria  =>  2008 [Semifinal] 2008-04-15 Juventude 0-1 Inter de Santa Maria  | obs ''
+  JOGO MUDOU (fase): 2008 [Quartas de final] 2008-04-20 Internacional 2-1 Caxias  =>  2008 [Semifinal] 2008-04-20 Internacional 2-1 Caxias  | obs ''
+  JOGO MUDOU (fase): 2008 [Quartas de final] 2008-04-20 Inter de Santa Maria 2-4 Juventude  =>  2008 [Semifinal] 2008-04-20 Inter de Santa Maria 2-4 Juventude  | obs ''
+  JOGO MUDOU (data): 2009 [2º Turno/Grupo 1] 2009-03-22 Veranópolis 3-1 Brasil de Pelotas  =>  2009 [2º Turno/Grupo 1] 2009-03-24 Veranópolis 3-1 Brasil de Pelotas  | obs ''
+  JOGO MUDOU (data): 2009 [2º Turno/Grupo 1] 2009-03-22 Esportivo-RS 2-6 Internacional  =>  2009 [2º Turno/Grupo 1] 2009-03-25 Esportivo-RS 2-6 Internacional  | obs ''
+  JOGO MUDOU (pen): 2010 [2º Turno - Quartas de final] 2010-04-07 Caxias 2-2 Ypiranga-RS  =>  2010 [2º Turno - Quartas de final] 2010-04-07 Caxias 2-2 Ypiranga-RS (pen 1-3)  | obs ''
+  JOGO MUDOU (pen): 2010 [2º Turno - Quartas de final] 2010-04-07 Novo Hamburgo 3-3 Internacional  =>  2010 [2º Turno - Quartas de final] 2010-04-07 Novo Hamburgo 3-3 Internacional (pen 4-5)  | obs ''
+  JOGO MUDOU (pen): 2010 [2º Turno - Quartas de final] 2010-04-08 São José-RS 0-0 Inter de Santa Maria  =>  2010 [2º Turno - Quartas de final] 2010-04-08 São José-RS 0-0 Inter de Santa Maria (pen 1-3)  | obs ''
+  JOGO MUDOU (pen): 2010 [2º Turno - Semifinal] 2010-04-11 São José-RS 1-1 Pelotas  =>  2010 [2º Turno - Semifinal] 2010-04-11 São José-RS 1-1 Pelotas (pen 2-4)  | obs ''
+  JOGO MUDOU (pen): 2011 [2º Turno - Final] 2011-05-01 Internacional 1-1 Grêmio  =>  2011 [2º Turno - Final] 2011-05-01 Internacional 1-1 Grêmio (pen 4-2)  | obs ''
+  JOGO MUDOU (pen): 2012 [1º Turno - Semifinal] 2012-02-26 Caxias 1-1 Grêmio  =>  2012 [1º Turno - Semifinal] 2012-02-26 Caxias 1-1 Grêmio (pen 5-4)  | obs ''
+  JOGO MUDOU (pen): 2012 [1º Turno - Final] 2012-02-29 Novo Hamburgo 1-1 Caxias  =>  2012 [1º Turno - Final] 2012-02-29 Novo Hamburgo 1-1 Caxias (pen 2-3)  | obs ''
+  JOGO MUDOU (pen): 2016 [Primeira fase] 2016-02-03 São José-RS 0-0 Internacional  =>  2016 [Primeira fase] 2016-02-03 São José-RS 0-0 Internacional (pen 2-3)  | obs ''
+  JOGO ENTROU: 1931 [Fase regional/Zona Litoral] sem-data São Paulo-RS 5-0 Vitoriense | obs 'Santa Vitória do Palmar'
+  JOGO ENTROU: 1935 [Semifinal] 1935-10-17 Farroupilha 3-2 Novo Hamburgo | obs ''
+  JOGO ENTROU: 1935 [Fase final] 1935-10-20 Grêmio 3-1 Farroupilha | obs ''
+  JOGO ENTROU: 1935 [Fase final] 1935-10-24 Grêmio 0-3 Farroupilha | obs ''
+  JOGO ENTROU: 1935 [Fase final] 1935-10-27 Grêmio 1-2 Farroupilha | obs ''
+  JOGO ENTROU: 1936 [Fase regional/Zona Litoral] sem-data Rio Grande 2-1 Farroupilha | obs ''
+  JOGO ENTROU: 1936 [Fase regional/Zona Litoral] sem-data Rio Grande 2-1 Farroupilha | obs ''
+  JOGO ENTROU: 1936 [Fase regional/Zona Litoral] sem-data Farroupilha 1-0 Rio Grande | obs ''
+  JOGO ENTROU: 1936 [Fase regional/Zona Litoral] sem-data Rio Grande 7-0 SC Rio Branco-RS | obs 'Sta. Vitória do Palmar'
+  JOGO ENTROU: 1939 [Fase regional/Zona Litoral] sem-data FC Riograndense 7-0 SC Rio Branco-RS | obs 'Sta. Vitoria do Palmar'
+  JOGO ENTROU: 1939 [Semifinal] 1940-01-07 FC Riograndense - Novo Hamburgo {awd} | obs 'W.O.: vitória do FC Riograndense'
+  JOGO ENTROU: 1962 [1º Turno] 1962-06-10 Flamengo-RS 1-0 Novo Hamburgo | obs ''
+  JOGO ENTROU: 1962 [1º Turno] sem-data Cruzeiro-RS 1-0 Brasil de Pelotas | obs ''
+  JOGO ENTROU: 1962 [1º Turno] sem-data Guarany de Bagé 1-0 Pelotas | obs ''
+  JOGO ENTROU: 1963 [2º Turno] 1963-10-27 Aimoré 1-0 Flamengo-RS | obs ''
+  JOGO ENTROU: 1964 [2º Turno] 1964-08-08 Cruzeiro-RS 0-1 Flamengo-RS | obs ''
+  JOGO ENTROU: 1964 [2º Turno] 1964-08-08 Brasil de Pelotas 3-1 Rio Grande | obs ''
+  JOGO ENTROU: 1974 [Primeira fase] 1974-06-02 Armour 2-1 Inter de Santa Maria | obs ''
+  RESUMO jogos: {'fase': 12, 'placar': 1, 'pen': 11, 'data': 9, 'fase+data': 1, 'entrou': 18}
+  RESUMO varredura: clube-dia com 2+ jogos 37 -> 37 (novos 0)
+  RESUMO datas vazias: 99 -> 107

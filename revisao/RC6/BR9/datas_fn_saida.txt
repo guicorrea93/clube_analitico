@@ -1,0 +1,60 @@
+bra-sp-1: {'PIOROU': 16, 'MELHOROU': 17}
+bra-rj-1: {'sem FN': 1, 'MELHOROU': 19, 'PIOROU': 2, 'nenhuma': 1}
+bra-mg-1: {'sem FN': 21, 'nenhuma': 8, 'MELHOROU': 34, 'PIOROU': 2}
+bra-pr-1: {'sem FN': 10}
+bra-rs-1: {'MELHOROU': 7, 'nenhuma': 2, 'PIOROU': 1, 'sem FN': 1}
+bra-ce-1: {'sem FN': 9, 'MELHOROU': 25}
+bra-go-1: {'MELHOROU': 5}
+bra-sc-1: {'sem FN': 2, 'nenhuma': 2}
+bra-ba-1: {'sem FN': 6, 'MELHOROU': 85, 'nenhuma': 4, 'PIOROU': 6}
+bra-pe-1: {'MELHOROU': 4, 'sem FN': 5}
+bra-al-1: {'sem FN': 74, 'MELHOROU': 1}
+bra-pa-1: {'sem FN': 2, 'MELHOROU': 1}
+bra-mt-1: {'sem FN': 19}
+bra-am-1: {'sem FN': 49, 'nenhuma': 1}
+
+bra-sp-1 1969 [1º Turno] Santos 2-1 América-SP: 1969-03-19 -> 1969-04-19; FN ['1969-03-19']  PIOROU
+bra-sp-1 1988 [2º Turno] Portuguesa 1-0 XV de Piracicaba: 1988-06-02 -> 1988-05-18; FN ['1988-06-02', '1989-04-05']  PIOROU
+bra-sp-1 1994 [1º Turno] Palmeiras 1-1 Rio Branco-SP: 1994-03-15 -> 1994-01-23; FN ['1994-03-15']  PIOROU
+bra-sp-1 1995 [1º Turno] Portuguesa 0-0 Juventus-SP: 1995-02-15 -> 1995-02-08; FN ['1995-02-15']  PIOROU
+bra-sp-1 1995 [1º Turno] Corinthians 0-0 Santos: 1995-03-15 -> 1995-02-05; FN ['1995-03-15']  PIOROU
+bra-sp-1 1995 [1º Turno] Ponte Preta 3-2 Juventus-SP: 1995-03-15 -> 1995-02-12; FN ['1995-03-15']  PIOROU
+bra-sp-1 1995 [1º Turno] União São João 1-2 Portuguesa: 1995-03-15 -> 1995-02-18; FN ['1995-02-12', '1995-03-15', '1995-06-11']  PIOROU
+bra-sp-1 1995 [1º Turno] Palmeiras 2-2 Rio Branco-SP: 1995-03-16 -> 1995-03-09; FN ['1995-03-16']  PIOROU
+bra-sp-1 1995 [1º Turno] Ponte Preta 2-2 São Paulo: 1995-03-29 -> 1995-03-04; FN ['1995-03-29']  PIOROU
+bra-sp-1 1995 [1º Turno] União São João 4-2 Palmeiras: 1995-03-30 -> 1995-03-23; FN ['1995-03-30']  PIOROU
+bra-sp-1 1995 [1º Turno] Ferroviária-SP 1-2 Ponte Preta: 1995-04-12 -> 1995-02-19; FN ['1995-04-12']  PIOROU
+bra-sp-1 1995 [1º Turno] São Paulo 2-2 XV de Piracicaba: 1995-04-12 -> 1995-03-08; FN ['1995-04-12']  PIOROU
+bra-sp-1 1998 [Primeira fase] Portuguesa Santista 2-1 Juventus-SP: 1998-02-11 -> sem-data; FN ['1998-02-11']  PIOROU
+bra-sp-1 1998 [Semifinal] Palmeiras 1-2 São Paulo: 1998-04-19 -> 1998-04-18; FN ['1998-04-19']  PIOROU
+bra-sp-1 2004 [Primeira fase] Juventus-SP 0-3 Ponte Preta: 2004-02-11 -> 2004-02-01; FN ['2004-02-11']  PIOROU
+bra-sp-1 2014 [Primeira fase] Ponte Preta 1-3 Ituano: 2014-02-12 -> 2014-01-19; FN ['2014-02-12']  PIOROU
+bra-rj-1 1998 [Primeira fase] Vasco 1-0 Bangu: 1998-01-18 -> 1998-04-01; FN ['1998-01-18', '1998-05-14', '1999-04-25']  PIOROU
+bra-rj-1 1998 [Primeira fase] Vasco 5-0 Americano-RJ: 1998-02-01 -> 1998-03-18; FN ['1998-02-01']  PIOROU
+bra-rj-1 1998 [Segunda fase] Vasco 2-0 Madureira: 1998-04-30 -> 1998-05-13; FN ['1998-04-29', '1999-03-31']  nenhuma
+bra-mg-1 1921 [Primeira fase] Atlético-MG 1-1 América-MG: 1921-11-20 -> 1921-12-20; FN ['1922-10-08']  nenhuma
+bra-mg-1 1933 [Fase única] América-MG 4-1 Retiro: 1934-01-21 -> 1933-12-10; FN ['1934-01-21']  PIOROU
+bra-mg-1 1941 [Fase única] Siderúrgica 4-1 América-MG: 1941-11-01 -> 1942-01-04; FN ['1941-06-29', '1941-11-01']  PIOROU
+bra-mg-1 1984 [1º Turno] Democrata-GV 1-1 Uberaba: 1984-08-01 -> 1984-08-05; FN ['1984-06-16', '1984-07-29', '1985-07-21', '1985-08-07', '1985-11-07']  nenhuma
+bra-mg-1 1984 [1º Turno] Nacional Uberaba 2-0 Villa Nova-MG: 1984-08-01 -> 1984-08-05; FN ['1984-07-29']  nenhuma
+bra-mg-1 1984 [1º Turno] Tupi 1-1 Uberlândia: 1984-08-01 -> 1984-08-05; FN ['1984-07-29', '1985-07-14', '1985-09-29']  nenhuma
+bra-mg-1 1984 [1º Turno] Cruzeiro 1-0 Valeriodoce: 1984-08-01 -> 1984-08-05; FN ['1984-07-29', '1984-11-28']  nenhuma
+bra-mg-1 1984 [1º Turno] Alfenense 1-3 Democrata-SL: 1984-08-01 -> 1984-08-05; FN ['1984-07-29']  nenhuma
+bra-mg-1 1984 [1º Turno] Caldense 0-0 América-MG: 1984-08-01 -> 1984-08-05; FN ['1984-07-29']  nenhuma
+bra-mg-1 1985 [Primeira fase] Tupi 0-0 América-MG: 1985-08-15 -> 1985-08-01; FN ['1985-09-01', '1985-11-03']  nenhuma
+bra-rs-1 1987 [Segunda fase] Inter de Santa Maria 1-1 Pelotas: 1987-05-26 -> 1987-05-20; FN ['1988-05-28']  nenhuma
+bra-rs-1 1995 [Primeira fase] Ypiranga-RS 1-0 Internacional: 1995-04-15 -> 1995-04-12; FN ['1995-04-15', '1995-07-21']  PIOROU
+bra-rs-1 2009 [2º Turno] Esportivo-RS 2-6 Internacional: 2009-03-22 -> 2009-03-25; FN ['2009-03-24']  nenhuma
+bra-sc-1 1963 [Fase única] Caxias-SC 3-2 Figueirense: 1963-11-27 -> sem-data; FN ['1963-12-01']  nenhuma
+bra-sc-1 1963 [Fase única] Avaí 6-0 Paysandu-SC: 1963-11-27 -> sem-data; FN ['1963-12-01']  nenhuma
+bra-ba-1 1997 [Primeira fase] São Francisco 1996 0-0 Poções: 1997-01-26 -> sem-data; FN ['1997-02-02']  nenhuma
+bra-ba-1 1997 [Primeira fase] São Francisco 1996 2-1 Ypiranga-BA: 1997-02-16 -> sem-data; FN ['1997-02-23']  nenhuma
+bra-ba-1 1997 [Semifinal] Juazeiro 1-1 Bahia: 1997-05-29 -> 1997-05-28; FN ['1997-05-29']  PIOROU
+bra-ba-1 1997 [Semifinal] Poções 0-4 Vitória: 1997-05-29 -> 1997-05-28; FN ['1997-05-29']  PIOROU
+bra-ba-1 1997 [Semifinal] Bahia 4-2 Juazeiro: 1997-06-01 -> 1997-05-31; FN ['1997-06-01']  PIOROU
+bra-ba-1 1997 [Semifinal] Vitória 2-1 Poções: 1997-06-02 -> 1997-05-31; FN ['1997-06-02']  PIOROU
+bra-ba-1 1999 [Semifinal] Bahia 1-1 Camaçari: 1999-05-15 -> 1999-03-15; FN ['1999-05-15']  PIOROU
+bra-ba-1 1999 [Semifinal] Vitória 1-0 Poções: 1999-05-16 -> 1999-03-15; FN ['1999-05-16']  PIOROU
+bra-ba-1 2007 [Primeira fase] Itabuna-BA 0-2 Juazeiro: 2007-03-14 -> 2007-04-01; FN ['2007-03-31']  nenhuma
+bra-ba-1 2007 [Primeira fase] Atlético-BA 2-3 Vitória: 2007-03-18 -> 2007-03-28; FN ['2007-02-22', '2007-03-29']  nenhuma
+bra-am-1 2008 [1º Turno] Rio Negro-AM 1-3 América-AM: 2008-03-14 -> 2008-03-09; FN ['2008-03-13']  nenhuma
