@@ -9,6 +9,7 @@
 - JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante e visitante no
   ogol) -> {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}; sem campo a mudar, só a observação
   com a divergência.
+- PLACAR_CORRIGE: placares da lista da RSSSF trocados pelo que fecha a tabela, com uma 2ª fonte (o transfermarkt).
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
 - CAMPEAO: o campeão da lista da RSSSF trocado: temporada -> (campeão, motivo).
@@ -51,6 +52,16 @@ AWD: dict = {
                   "18-22, Tanjong Pagar 14-33); a da RSSSF, o 0-1 (16-22 e 14-31)"},
 }
 JOGO_CORRIGE: dict = {}
+# placares da lista da RSSSF trocados pelo que fecha a tabela (com uma 2ª fonte): (temporada, mandante, visitante,
+# data) -> {"gm", "gv", "motivo"}
+PLACAR_CORRIGE: dict = {
+    ("2005", "Lion City Sailors", "Balestier Khalsa", "2005-05-31"): {
+        "gm": 3, "gv": 3,
+        "motivo": "a lista da RSSSF dá 3-2 (com 5 autores: Peres De Oliveira, Indra Sahdan Daud e Egmar Goncalves - Azhar "
+                  "Jamil e Kengne Ludovick); o transfermarkt (rodada 12, 31/05/2005) dá 3-3, e a tabela da RSSSF e a da "
+                  "Wikipédia contam o 3-3 (pendência de fonte de 26/12/2026): fica 3-3, sem os autores (falta um gol do "
+                  "Balestier)"},
+}
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
@@ -77,7 +88,7 @@ VICE: dict = {
                                    "Football League\", com o Straits Times de 05/11/1981, \"Police's loss is F.Park's "
                                    "gain\")"),
     "1993": ("Tanjong Pagar United", "a RSSSF dá só os dois primeiros (\"Top Final Table\": Geylang International, Tiong "
-                                     "Bahru)"),
+                                     "Bahru), como a tabela do Straits Times de 27/12/1993 no fórum GIFFA"),
     "1995": ("Singapore FA", "a seleção de Singapura (\"Singapore Lions\"), 1ª da tabela da RSSSF e fora da disputa do "
                              "título: fica em 2º, atrás do campeão; o 2º com direito ao título foi o Tiong Bahru (o "
                              "Tanjong Pagar United), 3º da tabela"),
@@ -109,10 +120,12 @@ TABELA_RSSSF: dict = {
             "com os gols do 0-3 (Geylang 18-22, Tanjong Pagar 14-33) e a tabela publicada, com os da RSSSF (16-22 e 14-31)",
     "2005": "os jogos da RSSSF dão o Home United (o Lion City Sailors) 3-2 Balestier Khalsa (31/05, com os 5 autores) e a "
             "tabela dela conta esse jogo como empate por 3-3 (o Home United com 14-4-9 e 62-44 na tabela e 15-3-9 e 62-43 "
-            "nos jogos; o Balestier com 10-6-11 e 45-52 na tabela e 10-5-12 e 44-52 nos jogos); a tabela da Wikipédia é "
-            "igual à da RSSSF; sem outra fonte (o ogol não tem os jogos de 2005), ficam o jogo e a tabela da RSSSF",
+            "nos jogos; o Balestier com 10-6-11 e 45-52 na tabela e 10-5-12 e 44-52 nos jogos), como a da Wikipédia; o "
+            "transfermarkt (26/12/2026) dá 3-3: fica 3-3 (explicacoes.PLACAR_CORRIGE), e os jogos fecham a tabela",
     "2003": "o Singapore Armed Forces (o Warriors) x Tampines Rovers da 19ª rodada foi adiado (\"p-p\", 13/08) e a RSSSF "
-            "não dá o placar do jogo remarcado: ficam 197 dos 198 jogos (pela tabela da RSSSF, foi 1-3, a confirmar)",
+            "não dá o placar do jogo remarcado: ficam 197 dos 198 jogos (pela tabela da RSSSF, foi 1-3, a confirmar; em "
+            "26/12/2026 sem fonte: o transfermarkt só tem a 1ª rodada de 2003, a Wikipédia não tem a matriz e o "
+            "NewspaperSG barra a leitura automática)",
     "2008": "o ogol dá outro placar em 5 jogos (Tampines Rovers x Home United e Balestier Khalsa x Gombak United em 27/02, "
             "Geylang United x Home United em 01/07, Gombak United x Tampines Rovers em 29/08, Gombak United x Young Lions "
             "em 18/09): ficam os da RSSSF, que fecham a tabela dela e a da Wikipédia",
@@ -121,8 +134,13 @@ TABELA_RSSSF: dict = {
     "2010": "o ogol dá outro placar em 4 jogos (Hougang United x Singapore Armed Forces em 08/06, Woodlands Wellington x "
             "Albirex Niigata (S) em 15/07, Singapore Armed Forces x Hougang United em 02/09, Singapore Armed Forces 5-2 "
             "Young Lions em 07/10, 0-1 no ogol): ficam os da RSSSF, que fecham a tabela dela e a da Wikipédia",
-    "2011": "a RSSSF só tem a tabela: os 198 jogos são do ogol (as datas do ogol, que às vezes grava o dia seguinte nos jogos "
-            "da noite) e fecham a tabela da RSSSF sem nenhuma diferença; a matriz da Wikipédia tem só dois dos três turnos",
+    "2011": "a RSSSF só tem a tabela: os 198 jogos são do ogol e fecham a tabela da RSSSF sem nenhuma diferença; a matriz da "
+            "Wikipédia tem só dois dos três turnos; as datas do ogol (que às vezes grava o dia seguinte nos jogos da noite) "
+            "conferidas com o transfermarkt em 26/12/2026: as 198 iguais",
+    "2020/transfermarkt": "o transfermarkt dá outro placar em 3 jogos da 11ª rodada (17/11/2020): Albirex Niigata (S) "
+                          "0-2 Balestier Khalsa, Hougang United 3-0 Lion City Sailors e Young Lions 1-0 Tampines Rovers; "
+                          "ficam os da RSSSF (2-0, 1-3 e 1-3), iguais aos do ogol e da matriz da Wikipédia, e esses jogos "
+                          "ficam sem os autores do transfermarkt",
     "2018": "o ogol dá Warriors 0-3 DPMM (15/09) e Balestier Khalsa 2-2 DPMM (29/09); a RSSSF, 1-2 e 0-0, que fecham a "
             "tabela dela e a da Wikipédia: fica a RSSSF",
     "2025/26": "o ogol repete o Albirex Niigata (S) 3-0 Young Lions de 16/05 e não tem o Albirex Niigata (S) 1-0 Young Lions "

@@ -11,6 +11,9 @@
 - ogol(tp): jogos do calendário do ogol (de 2008 em diante; só a liga; sem os sem placar), com a hora passada para a
   de Singapura (hora_local, comum-asia/ogol.py);
 - wiki_tabela(tp), wiki_resultados(tp): a tabela e a matriz de resultados do artigo da temporada na Wikipédia (wiki.py).
+
+As fontes das pendências de 26/12/2026 (as tabelas do fórum GIFFA e as páginas de rodada do transfermarkt) ficam no
+extras.py e no tm_rodadas.py.
 """
 from __future__ import annotations
 

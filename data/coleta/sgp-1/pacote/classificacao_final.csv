@@ -1,4 +1,14 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
+1976,1,Geylang International,18,15,1,2,76,30,31,,campeao,GIFFA (com o campeão da lista em cima),
+1976,2,Farrer Park United,18,13,2,3,47,29,28,,,GIFFA (com o campeão da lista em cima),
+1976,3,Tampines Rovers,18,10,5,3,48,27,25,,,GIFFA (com o campeão da lista em cima),
+1976,4,Toa Payoh United,18,9,4,5,58,33,22,,,GIFFA (com o campeão da lista em cima),
+1976,5,Warriors,18,10,2,6,36,22,22,,,GIFFA (com o campeão da lista em cima),
+1976,6,Ponggol,18,5,6,7,40,53,16,,,GIFFA (com o campeão da lista em cima),
+1976,7,Queenstown United,18,5,3,10,39,49,13,,,GIFFA (com o campeão da lista em cima),
+1976,8,Changi CSC,18,6,1,11,33,60,13,,,GIFFA (com o campeão da lista em cima),
+1976,9,Jalan Besar,18,1,4,13,30,52,6,,,GIFFA (com o campeão da lista em cima),
+1976,10,Jurong FC,18,1,2,15,24,76,4,,,GIFFA (com o campeão da lista em cima),
 1979,1,Tampines Rovers,18,15,2,1,45,16,32,,campeao,RSSSF (com o campeão da lista em cima),
 1979,2,Geylang International,18,10,4,4,43,30,24,,,RSSSF (com o campeão da lista em cima),
 1979,3,Toa Payoh United,18,10,2,6,34,23,22,,,RSSSF (com o campeão da lista em cima),
@@ -59,6 +69,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1986,8,Toa Payoh United,18,5,1,12,18,38,16,,,RSSSF (com o campeão da lista em cima),
 1986,9,Geylang International,18,3,5,10,8,24,14,,rebaixado,RSSSF (com o campeão da lista em cima),
 1986,10,Farrer Park Dynamos,18,0,3,15,11,60,3,,rebaixado,RSSSF (com o campeão da lista em cima),
+1987,1,Tanjong Pagar United,9,5,3,1,14,5,18,,campeao,GIFFA (com o campeão da lista em cima),
+1987,2,Lion City Sailors,9,5,2,2,17,7,17,,,GIFFA (com o campeão da lista em cima),
+1987,3,Pioneer Arsenal,9,5,2,2,13,6,17,,,GIFFA (com o campeão da lista em cima),
+1987,4,Warriors,9,5,2,2,16,12,17,,,GIFFA (com o campeão da lista em cima),
+1987,5,Tampines Rovers,9,4,2,3,16,11,14,,,GIFFA (com o campeão da lista em cima),
+1987,6,Changi CSC,9,3,3,3,9,11,12,,,GIFFA (com o campeão da lista em cima),
+1987,7,Farrer Park United,9,3,0,6,18,22,9,,,GIFFA (com o campeão da lista em cima),
+1987,8,Toa Payoh United,9,1,4,4,6,11,7,,,GIFFA (com o campeão da lista em cima),
+1987,9,Kaki Bukit SC,9,1,4,4,8,16,7,,,GIFFA (com o campeão da lista em cima),
+1987,10,Ayer Rajah Wanderers,9,1,2,6,6,22,5,,,GIFFA (com o campeão da lista em cima),
 1989,1,Geylang International,12,8,3,1,25,10,19,,campeao,RSSSF (com o campeão da lista em cima),
 1989,2,Jurong FC,12,7,3,2,24,12,17,,,RSSSF (com o campeão da lista em cima),
 1989,3,Balestier Khalsa,12,7,2,3,25,21,16,,,RSSSF (com o campeão da lista em cima),
@@ -82,8 +102,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,6,Tyrwhitt Soccerites,14,4,1,9,15,33,9,,,RSSSF (com o campeão da lista em cima),
 1992,7,Gombak United,14,3,2,9,15,33,8,,,RSSSF (com o campeão da lista em cima),
 1992,8,Warriors,14,3,1,10,15,27,7,,,RSSSF (com o campeão da lista em cima),
-1993,1,Geylang International,,,,,,,,,campeao,RSSSF (com o campeão da lista em cima),"a RSSSF dá só a ordem dos primeiros, sem os números"
-1993,2,Tanjong Pagar United,,,,,,,,,,RSSSF (com o campeão da lista em cima),"a RSSSF dá só a ordem dos primeiros, sem os números"
+1993,1,Geylang International,14,13,1,0,41,4,27,,campeao,GIFFA (com o campeão da lista em cima),
+1993,2,Tanjong Pagar United,14,9,4,1,33,11,22,,,GIFFA (com o campeão da lista em cima),
+1993,3,Tyrwhitt Soccerites,14,8,1,5,30,27,17,,,GIFFA (com o campeão da lista em cima),
+1993,4,Warriors,14,5,1,8,24,23,11,,,GIFFA (com o campeão da lista em cima),
+1993,5,Gibraltar Crescent,14,4,2,8,19,30,10,,,GIFFA (com o campeão da lista em cima),
+1993,6,Jurong FC,14,4,1,9,21,36,9,,,GIFFA (com o campeão da lista em cima),
+1993,7,Lion City Sailors,14,3,3,8,11,29,9,,,GIFFA (com o campeão da lista em cima),
+1993,8,Balestier Khalsa,14,3,1,10,25,44,7,,,GIFFA (com o campeão da lista em cima),
 1994,1,Perth Kangaroos,18,17,1,0,75,8,35,,campeao,RSSSF (com o campeão da lista em cima),
 1994,2,Darwin Cubs,18,13,2,3,56,14,28,,,RSSSF (com o campeão da lista em cima),
 1994,3,Geylang International,18,11,2,5,32,28,24,,,RSSSF (com o campeão da lista em cima),
@@ -94,9 +120,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,8,Tyrwhitt Soccerites,18,3,3,12,24,45,9,,,RSSSF (com o campeão da lista em cima),
 1994,9,Balestier Khalsa,18,3,2,13,17,46,8,,,RSSSF (com o campeão da lista em cima),
 1994,10,Jurong FC,18,2,1,15,23,69,5,,,RSSSF (com o campeão da lista em cima),
-1995,1,Geylang International,,,,,,,,,campeao,RSSSF (com o campeão da lista em cima),"a RSSSF dá só a ordem dos primeiros, sem os números"
-1995,2,Singapore FA,,,,,,,,,,RSSSF (com o campeão da lista em cima),"a seleção de Singapura (""Singapore Lions""), 1ª da tabela da RSSSF, fora da disputa do título"
-1995,3,Tanjong Pagar United,,,,,,,,,,RSSSF (com o campeão da lista em cima),"a RSSSF dá só a ordem dos primeiros, sem os números"
+1995,1,Geylang International,14,7,4,3,23,18,25,,campeao,GIFFA (com o campeão da lista em cima),
+1995,2,Singapore FA,14,13,1,0,68,4,40,,,GIFFA (com o campeão da lista em cima),"a seleção de Singapura (""Singapore Lions""), 1ª da tabela da RSSSF, fora da disputa do título"
+1995,3,Tanjong Pagar United,14,6,4,4,20,18,22,,,GIFFA (com o campeão da lista em cima),
+1995,4,Gibraltar Crescent,14,6,3,5,22,28,21,,,GIFFA (com o campeão da lista em cima),
+1995,5,Warriors,14,5,2,7,17,32,17,,,GIFFA (com o campeão da lista em cima),
+1995,6,Balestier Khalsa,14,2,5,7,10,27,11,,,GIFFA (com o campeão da lista em cima),
+1995,7,Lion City Sailors,14,2,4,8,16,28,10,,,GIFFA (com o campeão da lista em cima),
+1995,8,Tampines Rovers,14,2,3,9,11,32,9,,,GIFFA (com o campeão da lista em cima),
 1996,1,Geylang International,28,15,4,9,47,30,49,,campeao,RSSSF (a soma das tabelas das duas séries; o 1º e o 2º pela final),campeão (venceu a final)
 1996,2,Warriors,28,14,8,6,59,39,50,,,RSSSF (a soma das tabelas das duas séries; o 1º e o 2º pela final),vice (perdeu a final)
 1996,3,Balestier Khalsa,28,14,6,8,47,37,48,,,RSSSF (a soma das tabelas das duas séries; o 1º e o 2º pela final),

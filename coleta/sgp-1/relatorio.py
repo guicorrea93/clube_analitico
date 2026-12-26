@@ -30,22 +30,42 @@ Guilherme de 23/12/2026. Vice: a tabela; nos anos sem a tabela, a Wikipédia (19
 sem ligação com os de hoje), as copas (President Cup, FA Cup, Singapore Cup, League Cup, Pools Cup, Charity/Community
 Shield), as divisões de baixo (NFL/SFL, Prime League, Island Wide League) e a 2026/27 (em andamento).
 
-**O que há por período:** 1975 a 1978, 1980, 1981, 1987, 1988 e 1990 só com o campeão (e o vice, quando há); 1979,
-1982 a 1986, 1989, 1991, 1992 e 1994 com a tabela final da RSSSF (1994 também com os 18 jogos do Perth Kangaroos); 1993
-e 1995 só com a ordem dos primeiros; de 1996 a 2025/26, a tabela e todos os jogos, com a data e a rodada (2011 pelo
-ogol, porque a RSSSF só tem a tabela); 1996 em duas séries e final; 2013 e 2014 com a segunda fase em dois grupos de
-pontos acumulados.
+**O que há por período:** 1975, 1977, 1978, 1980, 1981, 1988 e 1990 só com o campeão (e o vice, quando há); 1979,
+1982 a 1986, 1989, 1991, 1992 e 1994 com a tabela final da RSSSF (1994 também com os 18 jogos do Perth Kangaroos); 1976,
+1993 e 1995 com a tabela final do fórum GIFFA, e 1987 com a tabela da primeira fase (GIFFA); de 1996 a 2025/26, a
+tabela e todos os jogos, com a data e a rodada (2011 pelo ogol, porque a RSSSF só tem a tabela); 1996 em duas séries e
+final; 2013 e 2014 com a segunda fase em dois grupos de pontos acumulados.
 
 **Fontes:** RSSSF (`data/coleta/sgp-1/rsssf/`, pasta `tabless/`: uma página por temporada, de autores diferentes; os
 autores dos gols de 1996 e de 2002 a 2009, cheios de 2002 a 2005 e em 2008); ogol (competição "liga-singapura", jogos
 de 2008 em diante, `data/coleta/sgp-1/ogol/` e `data/cache/ogol-sgp-1/`); Wikipédia em inglês (os artigos da liga, das
 temporadas de 1996 em diante, com a tabela e, em parte, a matriz de resultados, e os dos clubes, em
-`data/coleta/sgp-1/wikipedia/`).
+`data/coleta/sgp-1/wikipedia/`); fórum GIFFA (giffas.proboards.com, as tabelas que ele reconstrói com o Straits Times;
+transcritas em `data/coleta/sgp-1/giffa/tabelas.json`, só as que fecham entram); transfermarkt (páginas de rodada,
+`coleta/sgp-1/tm_rodadas.py`, `data/coleta/sgp-1/transfermarkt/`: os autores dos gols da temporada 2006 em diante, o
+público, a conferência dos placares e das datas de 2011).
+
+**Pendências de fonte de 26/12/2026:** tabelas de 1976, 1987 (primeira fase), 1993 e 1995 pelo GIFFA (fecham: vitórias
+= derrotas, gols pró = contra, pontos certos, o campeão e o vice do pacote em cima); 1975, 1977, 1978, 1980, 1981, 1988
+e 1990 ficam sem a tabela (o motivo de cada uma no `giffa/tabelas.json`: gols que não fecham, tabela não final, ou um
+vice novo em 1988, que espera o Guilherme); 2005, Home United x Balestier Khalsa (31/05) 3-3 pelo transfermarkt, como as
+tabelas da RSSSF e da Wikipédia (a lista da RSSSF dava 3-2); autores dos gols pelo transfermarkt nos jogos sem autores
+(só quando os gols somam o placar, lado a lado), com o público onde faltava; 2011, as 198 datas do ogol conferidas com
+o transfermarkt (todas iguais); identidade Lion City Sailors = Police SA, Tanjong Pagar United = Tiong Bahru CSC e
+Balestier Khalsa = Balestier United confirmada pela lista de datas de fundação da RSSSF (`singfound.html`). Ficam: o
+placar do Singapore Armed Forces x Tampines Rovers adiado de 2003 (o transfermarkt só tem a 1ª rodada de 2003 e o
+NewspaperSG barra a leitura automática) e os cartões.
+
+**D-228 (25/12/2026):** nenhum jogo com intervalo de datas. As páginas da RSSSF da liga dão um dia por cabeçalho
+("Round 1 [Apr 11]", "[Jul 10]"); os cabeçalhos de vários dias ("[Jun 28,29]", "Quarterfinals [Aug 14-20]",
+"[Oct 26,27]") são todos de copas (FA Cup, League Cup, Singapore Cup), fora do pacote; o ogol e o transfermarkt dão um
+dia por jogo.
 
 **Clubes:** {n_cl}. Nome sem o patrocinador, o último da 1ª divisão. Identidade pela regra D-29 a, pelos artigos dos
 clubes e pela lista de campeões da RSSSF (motivos no `coleta/sgp-1/clubes_sgp.py`): Warriors = Singapore Armed Forces =
-SAFSA; Geylang International = Geylang United; Lion City Sailors = Home United = Police = Police SA (a confirmar: a
-RSSSF conta o título de 1985 do Police SA à parte); Tanjong Pagar United = Tiong Bahru United = Tiong Bahru CSC; Balestier
+SAFSA; Geylang International = Geylang United; Lion City Sailors = Home United = Police = Police SA (a lista de campeões
+da RSSSF conta o título de 1985 do Police SA à parte, mas a lista de datas de fundação dela e a Wikipédia ligam os dois;
+confirmado em 26/12/2026); Tanjong Pagar United = Tiong Bahru United = Tiong Bahru CSC; Balestier
 Khalsa = Balestier Central = Balestier United (a fusão de 2002/03 com o Clementi Khalsa ficou com a história do
 Balestier); Hougang United = Sengkang Punggol = Sengkang Marine = Marine Castle United (o Paya Lebar Punggol, que se fundiu
 a ele em 2006, é outro); Gombak United = Redhill Rangers; Jurong FC = Jurong Town; a seleção de 1995 (Singapore Lions) =
@@ -60,14 +80,17 @@ ao perdedor), com os pênaltis no jogo e o ponto a mais em `ajuste_pontos`. Corr
 `coleta/sgp-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; 1996, o campeão e o vice
 pela final e os outros pela soma das duas séries; 2013 e 2014, as tabelas finais dos dois grupos da segunda fase. Pontos
 por vitória tirados da tabela (2 até 1980 e na FAS Premier League; 3 de 1981 a 1987 e desde 1996). Rebaixado: o
-marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, de uma fonte só (os
+nomes da RSSSF e do transfermarkt não se casam; de 2010 em diante, os do transfermarkt são os da Wikipédia onde ela os
+dá).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
-da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
+da RSSSF contra os do ogol, os do transfermarkt e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** {sem_jogos}.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** {n_j} jogos, {n_g} gols com autor ({n_g_tm} do transfermarkt), {n_pub} jogos com público; sem cartões (o
+transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos).
 """
 
 
@@ -84,6 +107,8 @@ def main() -> None:
     sem = [e["temporada"] for e in ed if not por[e["temporada"]]]
     tit = Counter(e["campeao"] for e in ed if e["campeao"])
     out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols),
+                            n_g_tm=sum(1 for g in gols if g["fonte"] == "transfermarkt"),
+                            n_pub=sum(1 for p in part if p["publico"]),
                             titulos=", ".join(f"{c} {n}" for c, n in tit.most_common()),
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",
            "| Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |", "|---|---|---|---|---|---|---|---|"]

@@ -1,4 +1,14 @@
 temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,fonte
+1976,Liga,,1,Geylang Internationals,Geylang International,18,15,1,2,76,30,31,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,2,Farrer Park United,Farrer Park United,18,13,2,3,47,29,28,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,3,Tampines Rovers,Tampines Rovers,18,10,5,3,48,27,25,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,4,Toa Payoh United,Toa Payoh United,18,9,4,5,58,33,22,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,5,SAFSA,Warriors,18,10,2,6,36,22,22,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,6,Ponggol Constituency,Ponggol,18,5,6,7,40,53,16,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,7,Queenstown United,Queenstown United,18,5,3,10,39,49,13,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,8,Changi Constituency,Changi CSC,18,6,1,11,33,60,13,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,9,Jalan Besar,Jalan Besar,18,1,4,13,30,52,6,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
+1976,Liga,,10,Jurong Town,Jurong FC,18,1,2,15,24,76,4,"GIFFA (giffas.proboards.com/post/96543: Division One (""I found the final tables online""; o Geylang c)"
 1979,Liga,,1,Tampines Rovers,Tampines Rovers,18,15,2,1,45,16,32,RSSSF (sing79: Final Table:)
 1979,Liga,,2,Geylang International,Geylang International,18,10,4,4,43,30,24,RSSSF (sing79: Final Table:)
 1979,Liga,,3,Toa Payoh United,Toa Payoh United,18,10,2,6,34,23,22,RSSSF (sing79: Final Table:)
@@ -59,6 +69,16 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1986,Liga,,8,Toa Payoh United,Toa Payoh United,18,5,1,12,18,38,16,RSSSF (sing86: Final Table:)
 1986,Liga,,9,Geylang International,Geylang International,18,3,5,10,8,24,14,RSSSF (sing86: Final Table:)
 1986,Liga,,10,Farrer Park Dynamos,Farrer Park Dynamos,18,0,3,15,11,60,3,RSSSF (sing86: Final Table:)
+1987,Liga,,1,Tiong Bahru CSC,Tanjong Pagar United,9,5,3,1,14,5,18,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,2,Police SA,Lion City Sailors,9,5,2,2,17,7,17,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,3,Pioneer Arsenal,Pioneer Arsenal,9,5,2,2,13,6,17,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,4,Singapore Armed Forces SA,Warriors,9,5,2,2,16,12,17,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,5,Tampines Rovers,Tampines Rovers,9,4,2,3,16,11,14,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,6,Changi CSC,Changi CSC,9,3,3,3,9,11,12,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,7,Farrer Park United,Farrer Park United,9,3,0,6,18,22,9,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,8,Toa Payoh United,Toa Payoh United,9,1,4,4,6,11,7,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,9,Kaki Bukit,Kaki Bukit SC,9,1,4,4,8,16,7,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
+1987,Liga,,10,Ayer Rajah Wanderers,Ayer Rajah Wanderers,9,1,2,6,6,22,5,"GIFFA (giffas.proboards.com/post/96678: Division One, primeira fase (turno único), as at 23/02/1987 )"
 1989,Liga,,1,Geylang International,Geylang International,12,8,3,1,25,10,19,RSSSF (sing89: Final Table:)
 1989,Liga,,2,Jurong Town,Jurong FC,12,7,3,2,24,12,17,RSSSF (sing89: Final Table:)
 1989,Liga,,3,Balestier United,Balestier Khalsa,12,7,2,3,25,21,16,RSSSF (sing89: Final Table:)
@@ -82,8 +102,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1992,Liga,,6,Tyrwhitt Soccerites,Tyrwhitt Soccerites,14,4,1,9,15,33,9,RSSSF (sing92: Final Table:)
 1992,Liga,,7,Redhill Rangers,Gombak United,14,3,2,9,15,33,8,RSSSF (sing92: Final Table:)
 1992,Liga,,8,Singapore Armed Forces SA,Warriors,14,3,1,10,15,27,7,RSSSF (sing92: Final Table:)
-1993,Liga,,1,Geylang International,Geylang International,,,,,,,,RSSSF (sing93: Top Final Table)
-1993,Liga,,2,Tiong Bahru,Tanjong Pagar United,,,,,,,,RSSSF (sing93: Top Final Table)
+1993,Liga,,1,Geylang International,Geylang International,14,13,1,0,41,4,27,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,2,Tiong Bahru CSC,Tanjong Pagar United,14,9,4,1,33,11,22,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,3,Tyrwhitt Soccerites,Tyrwhitt Soccerites,14,8,1,5,30,27,17,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,4,SAFSA,Warriors,14,5,1,8,24,23,11,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,5,Gibraltar Crescent,Gibraltar Crescent,14,4,2,8,19,30,10,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,6,Jurong Town,Jurong FC,14,4,1,9,21,36,9,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,7,Police SA,Lion City Sailors,14,3,3,8,11,29,9,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
+1993,Liga,,8,Balestier United,Balestier Khalsa,14,3,1,10,25,44,7,GIFFA (giffas.proboards.com/post/96608: The final table as published in the Straits Times on 27/12/1)
 1994,Liga,,1,Perth Kangaroos,Perth Kangaroos,18,17,1,0,75,8,35,RSSSF (sing94: Final Table:)
 1994,Liga,,2,Darwin Cubs,Darwin Cubs,18,13,2,3,56,14,28,RSSSF (sing94: Final Table:)
 1994,Liga,,3,Geylang International,Geylang International,18,11,2,5,32,28,24,RSSSF (sing94: Final Table:)
@@ -94,9 +120,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1994,Liga,,8,Tyrwhitt S.,Tyrwhitt Soccerites,18,3,3,12,24,45,9,RSSSF (sing94: Final Table:)
 1994,Liga,,9,Balestier United,Balestier Khalsa,18,3,2,13,17,46,8,RSSSF (sing94: Final Table:)
 1994,Liga,,10,Jurong Town,Jurong FC,18,2,1,15,23,69,5,RSSSF (sing94: Final Table:)
-1995,Liga,,1,Singapore Lions,Singapore FA,,,,,,,,RSSSF (sing95: Top Final Table)
-1995,Liga,,2,Geylang International,Geylang International,,,,,,,,RSSSF (sing95: Top Final Table)
-1995,Liga,,3,Tiong Bahru,Tanjong Pagar United,,,,,,,,RSSSF (sing95: Top Final Table)
+1995,Liga,,1,Singapore,Singapore FA,14,13,1,0,68,4,40,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,2,Geylang International,Geylang International,14,7,4,3,23,18,25,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,3,Tiong Bahru,Tanjong Pagar United,14,6,4,4,20,18,22,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,4,Gibraltar Crescent,Gibraltar Crescent,14,6,3,5,22,28,21,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,5,Singapore Armed Forces SA,Warriors,14,5,2,7,17,32,17,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,6,Balestier United,Balestier Khalsa,14,2,5,7,10,27,11,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,7,Police SA,Lion City Sailors,14,2,4,8,16,28,10,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
+1995,Liga,,8,Tampines Rovers,Tampines Rovers,14,2,3,9,11,32,9,"GIFFA (giffas.proboards.com/post/96633: Table as at 30/09/1995 (Straits Times), com os 14 jogos de t)"
 1996,Primeira série,,1,Geylang United,Geylang International,14,9,1,4,27,14,28,RSSSF (sing96: Tiger Beer Series)
 1996,Primeira série,,2,Woodlands Wellington,Woodlands Wellington,14,8,2,4,25,20,26,RSSSF (sing96: Tiger Beer Series)
 1996,Primeira série,,3,Balestier Central,Balestier Khalsa,14,7,3,4,22,18,24,RSSSF (sing96: Tiger Beer Series)

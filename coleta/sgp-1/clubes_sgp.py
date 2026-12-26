@@ -20,9 +20,10 @@ de campeões da RSSSF (rsssf/singchamp.html) e pelas notas das páginas da RSSSF
   - Lion City Sailors = Home United (1997-2019) = Police (1996) = Police SA, a Police Sports Association (1982-1995):
     o artigo ("Founded in 1945 as the Police Sports Association, the side was renamed Police FC ahead of the inaugural
     1996 S.League"; o título de 1985 contado como dele); a RSSSF diz "Police were renamed Home United for 1997" e o
-    clube foi comprado pela Sea em 14/02/2020 e trocou o nome (parte 3 da regra: o mesmo clube). A confirmar: a lista
+    clube foi comprado pela Sea em 14/02/2020 e trocou o nome (parte 3 da regra: o mesmo clube). A dúvida: a lista
     da RSSSF conta o título de 1985 à parte ("Police SA") e o artigo da NFL diz que a Police SA amadora "remained after
-    the professional club, Home United, was formed" (há uma Police SA na SFL de hoje);
+    the professional club, Home United, was formed" (há uma Police SA na SFL de hoje). Confirmado em 26/12/2026 (ver
+    abaixo);
   - Tanjong Pagar United = Tiong Bahru United (1996-1997) = Tiong Bahru CSC (1982-1995): o artigo ("founded 1974 as
     Tiong Bahru Constituency Sports Club", os títulos de 1983 e 1987 contados como dele) e a RSSSF ("Tiong Bahru United
     changed name to Tanjong Pagar United", "[aka Tiong Bahru]");
@@ -41,9 +42,22 @@ de campeões da RSSSF (rsssf/singchamp.html) e pelas notas das páginas da RSSSF
     Toa Payoh (1985); Tyrwhitt Soccerites = Tyrwhitt (o atual Singapore Xin Hua Sports Club);
   - a seleção de Singapura de 1995 ("Singapore Lions", "i.e. Singapore national team") é o Singapore FA da coleta da
     Malásia (o mesmo time representativo da federação; o artigo "Singapore Lions" redireciona para o "Singapore FA");
+- confirmação de 26/12/2026 (pendência de fonte; a pesquisa de 24/12 está em data/cache/ident-sgp-1/), sem mudança:
+  a lista de datas de fundação da RSSSF (rsssf.org/tabless/singfound.html, Hans Schöggl, 19/03/2025; cópia em
+  data/cache/ident-sgp-1/rsssf_singfound.html) põe os três na linha dos clubes atuais: "1945 Lion City Sailors (Bishan)
+  [founded as Police FC; called Home United 1996-2020]" (1945 é o ano da Police Sports Association), "1975 Tanjong
+  Pagar United FC [founded as Tiong Bahru Constituency SC]" e "1898 Balestier Khalsa FC [founded as Fathul Karib, 1975
+  ---> Balestier United RC, 1996 ---> Balestier Central FC, 2002 merged with Clementi Khalsa FC]". A tabela de títulos
+  da lista da Wikipédia ("List of Singapore's football leagues winners") conta igual: "Police SA / Home United / Lion
+  City Sailors FC" com o título de 1985, "Tiong Bahru CSC / Tiong Bahru United / Tanjong Pagar United" com 1983 e 1987
+  e "Fathul Karib / Balestier United (Balestier Khalsa)". Os clubes amadores que ficaram com os nomes antigos depois de
+  1996 (Police SA, Tiong Bahru, Balestier United, nas notas da Wikipédia) são outros clubes, das divisões de baixo;
 - separados: Sembawang Rangers (1996, "formed as merger between two NFL sides, Gibraltar Crescent and Sembawang Sports
   Club", fundado em 1996) ≠ Gibraltar Crescent (1991-1995) ≠ Sembawang SC (1982); Farrer Park United ≠ Farrer Park
   Dynamos; Changi CSC ≠ Changi United.
+- das tabelas do fórum GIFFA (26/12/2026; extras.giffa_tabela): "Changi Constituency" = Changi CSC (CSC = Constituency
+  Sports Club); "Ponggol Constituency" (1976) = Ponggol; Queenstown United, Jalan Besar e Pioneer Arsenal, clubes
+  novos (só nas tabelas de 1976 e 1987).
 
 País: o do clube; os convidados de fora entram com o país deles, como a RSSSF e os artigos os tratam ("Etoile FC
 ('France')", "a South Korean professional football club based in Yishun, Singapore", "a professional association
@@ -80,6 +94,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Harimau Muda A": ("Kuala Lumpur", "Kuala Lumpur", "MAS"),
     "Harimau Muda B": ("Pasir Gudang", "Johor", "MAS"),
     "Hougang United": SGP,
+    "Jalan Besar": SGP,
     "Jubilee SA": SGP,
     "Jurong FC": SGP,
     "Kaki Bukit SC": SGP,
@@ -87,7 +102,9 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Lion City Sailors": SGP,
     "Paya Lebar Punggol": SGP,
     "Perth Kangaroos": ("Perth", "Austrália Ocidental", "AUS"),
+    "Pioneer Arsenal": SGP,
     "Ponggol": SGP,
+    "Queenstown United": SGP,
     "Sembawang Rangers": SGP,
     "Sembawang SC": SGP,
     "Sinchi": ("Singapura", "Singapura", "CHN"),
@@ -113,7 +130,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^balestier (khalsa|central|united)$", "Balestier Khalsa"),
     (r"^beijing (guoan( talent)?|g singapore)( singapore)?$", "Beijing Guoan Talent"),
     (r"^cairnhill$", "Cairnhill"),
-    (r"^changi$", "Changi CSC"),   # "Changi CSC" (o "CSC" sai na chave)
+    (r"^changi( constituency)?$", "Changi CSC"),   # "Changi CSC" (o "CSC" sai na chave); "Changi Constituency" (GIFFA)
     (r"^changi united$", "Changi United"),
     (r"^clementi khalsa$", "Clementi Khalsa"),
     (r"^(brunei )?dpmm$|^duli pengiran muda mahkota$", "DPMM"),
@@ -128,6 +145,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^harimau muda( a)?$", "Harimau Muda A"),   # "Harimau Muda" na Wikipédia de 2012
     (r"^harimau muda b$", "Harimau Muda B"),
     (r"^(hougang (united|utd)|sengkang (marine|punggol)|marine castle( united)?|marine club)$", "Hougang United"),
+    (r"^jalan besar$", "Jalan Besar"),
     (r"^jubilee$", "Jubilee SA"),
     (r"^jurong( town)?$", "Jurong FC"),
     (r"^kaki bukit$", "Kaki Bukit SC"),
@@ -135,7 +153,9 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(lion city sailors|home united|police|police sports association)$", "Lion City Sailors"),
     (r"^paya lebar punggol$", "Paya Lebar Punggol"),
     (r"^perth kangaroos$", "Perth Kangaroos"),
-    (r"^ponggol$", "Ponggol"),
+    (r"^pioneer arsenal$", "Pioneer Arsenal"),
+    (r"^ponggol( constituency)?$", "Ponggol"),   # "Ponggol Constituency" (GIFFA, 1976)
+    (r"^queenstown united$", "Queenstown United"),
     (r"^sembawang rangers$", "Sembawang Rangers"),
     (r"^sembawang$", "Sembawang SC"),
     (r"^sinchi( tv)?$", "Sinchi"),

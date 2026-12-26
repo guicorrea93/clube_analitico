@@ -14,12 +14,12 @@
 "temporada": "1976",
 "difs": [],
 "obs": [
-"a RSSSF não tem a página da temporada: só o campeão (lista da RSSSF) e o vice (Wikipédia)",
+"a RSSSF não tem a página da temporada: o campeão pela lista da RSSSF e a tabela final pelo fórum GIFFA (giffas.proboards.com/post/96543, a fonte da Wikipédia; fecha: 75 vitórias e 75 derrotas, 431 gols pró e contra, 2 pontos por vitória), com o vice da Wikipédia (Farrer Park United) em 2º; sem os jogos",
 "vice: a lista da RSSSF só tem o campeão; o vice pela Wikipédia (\"Singapore National Football League\", com o GIFFA e o Straits Times de 15/03/1977)"
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos (sem a tabela: só o campeão)"
+"formato": "pontos corridos, 10 clubes (sem jogos: só a tabela final)"
 },
 {
 "temporada": "1977",
@@ -121,11 +121,11 @@
 "temporada": "1987",
 "difs": [],
 "obs": [
-"só o campeão: a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma \"Table in June\" de 3 rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: sem vice"
+"a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma \"Table in June\" de 3 rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: sem vice. A classificação é a tabela da primeira fase (os 9 jogos de cada clube, Straits Times de 24/02/1987) pelo fórum GIFFA (giffas.proboards.com/post/96678; fecha: 33 vitórias e 33 derrotas, 123 gols pró e contra, 3 pontos por vitória), com o Tiong Bahru (o Tanjong Pagar United) em 1º; sem os jogos do mata-mata"
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos (sem a tabela: só o campeão)"
+"formato": "turno único, 10 clubes (a tabela da primeira fase, sem os jogos), e mata-mata dos 8 primeiros"
 },
 {
 "temporada": "1988",
@@ -177,12 +177,12 @@
 "temporada": "1993",
 "difs": [],
 "obs": [
-"a RSSSF dá só os dois primeiros (\"Top Final Table\")",
-"vice: a RSSSF dá só os dois primeiros (\"Top Final Table\": Geylang International, Tiong Bahru)"
+"a RSSSF dá só os dois primeiros (\"Top Final Table\"); a tabela final é a do Straits Times de 27/12/1993 pelo fórum GIFFA (giffas.proboards.com/post/96608; fecha: 49 vitórias e 49 derrotas, 204 gols pró e contra, 2 pontos por vitória), com os mesmos dois primeiros; sem os jogos",
+"vice: a RSSSF dá só os dois primeiros (\"Top Final Table\": Geylang International, Tiong Bahru), como a tabela do Straits Times de 27/12/1993 no fórum GIFFA"
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos (só os 2 primeiros, sem os números)"
+"formato": "pontos corridos, 8 clubes (sem jogos: só a tabela final)"
 },
 {
 "temporada": "1994",
@@ -199,13 +199,13 @@
 "temporada": "1995",
 "difs": [],
 "obs": [
-"9 participantes; a RSSSF dá só os três primeiros (Singapore Lions, Geylang International, Tiong Bahru) e a lista dos outros (Police, SAFSA, Tampines Rovers, Balestier United, Gibraltar Crescent e Darwin Cubs, que desistiu perto do fim); a seleção de Singapura jogou como Singapore Lions, fora da disputa do título (\"not entitled to the league's prize\"), e terminou em 1º; o campeão foi o Geylang International, 2º colocado (Wikipédia, \"FAS Premier League\"); a lista da RSSSF dá o título às Singapore Lions",
+"9 participantes; a RSSSF dá só os três primeiros (Singapore Lions, Geylang International, Tiong Bahru) e a lista dos outros (Police, SAFSA, Tampines Rovers, Balestier United, Gibraltar Crescent e Darwin Cubs, que desistiu perto do fim); a seleção de Singapura jogou como Singapore Lions, fora da disputa do título (\"not entitled to the league's prize\"), e terminou em 1º; o campeão foi o Geylang International, 2º colocado (Wikipédia, \"FAS Premier League\"); a lista da RSSSF dá o título às Singapore Lions. A tabela é a do Straits Times de 30/09/1995 pelo fórum GIFFA (giffas.proboards.com/post/96633): os 8 que terminaram com os 14 jogos (fecha: 43 vitórias e 43 derrotas, 187 gols pró e contra, 3 pontos por vitória; o post diz \"três jogos por fazer\", mas todos têm os 14 e o Straits Times do dia seguinte dá a liga como encerrada), na mesma ordem da RSSSF; o Darwin Cubs, que desistiu em agosto, fora da tabela; sem os jogos",
 "campeão: decisão do Guilherme (23/12/2026): a lista da RSSSF dá o título às Singapore Lions (a seleção de Singapura, 1ª da tabela), mas a seleção não podia ser campeã pelo regulamento (\"not entitled to the league's prize if they won the league\") e o título ficou com o Geylang International, 2º colocado (Wikipédia, \"FAS Premier League\", com o Straits Times de 11/03 e 02/10/1995)",
 "vice: a seleção de Singapura (\"Singapore Lions\"), 1ª da tabela da RSSSF e fora da disputa do título: fica em 2º, atrás do campeão; o 2º com direito ao título foi o Tiong Bahru (o Tanjong Pagar United), 3º da tabela"
 ],
 "conf": {},
 "fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 9 clubes (só os 3 primeiros, sem os números)"
+"formato": "pontos corridos, 9 clubes (a tabela dos 8 que terminaram, sem os jogos: o Darwin Cubs desistiu)"
 },
 {
 "temporada": "1996",
@@ -305,11 +305,16 @@
 "difs": [],
 "obs": [
 "empate decidido nos pênaltis (só em 2003): 2 pontos ao vencedor e 1 ao perdedor (RSSSF: \"draws won on penalties yield 2 points\"); o ponto a mais de cada disputa ganha fica em ajuste_pontos",
-"o Singapore Armed Forces (o Warriors) x Tampines Rovers da 19ª rodada foi adiado (\"p-p\", 13/08) e a RSSSF não dá o placar do jogo remarcado: ficam 197 dos 198 jogos (pela tabela da RSSSF, foi 1-3, a confirmar)"
+"o Singapore Armed Forces (o Warriors) x Tampines Rovers da 19ª rodada foi adiado (\"p-p\", 13/08) e a RSSSF não dá o placar do jogo remarcado: ficam 197 dos 198 jogos (pela tabela da RSSSF, foi 1-3, a confirmar; em 26/12/2026 sem fonte: o transfermarkt só tem a 1ª rodada de 2003, a Wikipédia não tem a matriz e o NewspaperSG barra a leitura automática)",
+"autores dos gols de 0 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2002; 0 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "tabela da Wikipédia": [
 12,
+0
+],
+"transfermarkt": [
+0,
 0
 ]
 },
@@ -319,10 +324,16 @@
 {
 "temporada": "2004",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols de 0 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2003; 135 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
+],
 "conf": {
 "tabela da Wikipédia": [
 10,
+0
+],
+"transfermarkt": [
+135,
 0
 ]
 },
@@ -331,17 +342,20 @@
 },
 {
 "temporada": "2005",
-"difs": [
-"tabela, Lion City Sailors: RSSSF {'jogos': 27, 'vitorias': 14, 'empates': 4, 'derrotas': 9, 'gols_pro': 62, 'gols_contra': 44}, jogos {'jogos': 27, 'vitorias': 15, 'empates': 3, 'derrotas': 9, 'gols_pro': 62, 'gols_contra': 43}",
-"tabela, Balestier Khalsa: RSSSF {'jogos': 27, 'vitorias': 10, 'empates': 6, 'derrotas': 11, 'gols_pro': 45, 'gols_contra': 52}, jogos {'jogos': 27, 'vitorias': 10, 'empates': 5, 'derrotas': 12, 'gols_pro': 44, 'gols_contra': 52}"
-],
+"difs": [],
 "obs": [
-"os jogos da RSSSF dão o Home United (o Lion City Sailors) 3-2 Balestier Khalsa (31/05, com os 5 autores) e a tabela dela conta esse jogo como empate por 3-3 (o Home United com 14-4-9 e 62-44 na tabela e 15-3-9 e 62-43 nos jogos; o Balestier com 10-6-11 e 45-52 na tabela e 10-5-12 e 44-52 nos jogos); a tabela da Wikipédia é igual à da RSSSF; sem outra fonte (o ogol não tem os jogos de 2005), ficam o jogo e a tabela da RSSSF",
-"Sinchi: -3 pontos (RSSSF: \"3 points deducted for gross misconduct\")"
+"os jogos da RSSSF dão o Home United (o Lion City Sailors) 3-2 Balestier Khalsa (31/05, com os 5 autores) e a tabela dela conta esse jogo como empate por 3-3 (o Home United com 14-4-9 e 62-44 na tabela e 15-3-9 e 62-43 nos jogos; o Balestier com 10-6-11 e 45-52 na tabela e 10-5-12 e 44-52 nos jogos), como a da Wikipédia; o transfermarkt (26/12/2026) dá 3-3: fica 3-3 (explicacoes.PLACAR_CORRIGE), e os jogos fecham a tabela",
+"Lion City Sailors x Balestier Khalsa (2005-05-31): 3-3; a lista da RSSSF dá 3-2 (com 5 autores: Peres De Oliveira, Indra Sahdan Daud e Egmar Goncalves - Azhar Jamil e Kengne Ludovick); o transfermarkt (rodada 12, 31/05/2005) dá 3-3, e a tabela da RSSSF e a da Wikipédia contam o 3-3 (pendência de fonte de 26/12/2026): fica 3-3, sem os autores (falta um gol do Balestier)",
+"Sinchi: -3 pontos (RSSSF: \"3 points deducted for gross misconduct\")",
+"autores dos gols de 0 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2004; 135 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "tabela da Wikipédia": [
 10,
+0
+],
+"transfermarkt": [
+135,
 0
 ]
 },
@@ -351,10 +365,16 @@
 {
 "temporada": "2006",
 "difs": [],
-"obs": [],
+"obs": [
+"autores dos gols de 51 jogos e público de 52 pelo transfermarkt (páginas de rodada, saison_id 2005; 165 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
+],
 "conf": {
 "tabela da Wikipédia": [
 11,
+0
+],
+"transfermarkt": [
+165,
 0
 ]
 },
@@ -365,11 +385,16 @@
 "temporada": "2007",
 "difs": [],
 "obs": [
-"Woodlands Wellington: -6 pontos (RSSSF: \"6 points deducted for abandoning match on Sep 5\" (o Woodlands Wellington x Tampines Rovers, dado 0-2))"
+"Woodlands Wellington: -6 pontos (RSSSF: \"6 points deducted for abandoning match on Sep 5\" (o Woodlands Wellington x Tampines Rovers, dado 0-2))",
+"autores dos gols de 1 jogos e público de 1 pelo transfermarkt (páginas de rodada, saison_id 2006; 198 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "tabela da Wikipédia": [
 12,
+0
+],
+"transfermarkt": [
+198,
 0
 ]
 },
@@ -387,7 +412,8 @@
 ],
 "obs": [
 "o ogol dá outro placar em 5 jogos (Tampines Rovers x Home United e Balestier Khalsa x Gombak United em 27/02, Geylang United x Home United em 01/07, Gombak United x Tampines Rovers em 29/08, Gombak United x Young Lions em 18/09): ficam os da RSSSF, que fecham a tabela dela e a da Wikipédia",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 0 jogos e público de 1 pelo transfermarkt (páginas de rodada, saison_id 2007; 198 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -396,6 +422,10 @@
 ],
 "tabela da Wikipédia": [
 12,
+0
+],
+"transfermarkt": [
+198,
 0
 ]
 },
@@ -410,7 +440,8 @@
 "obs": [
 "o DPMM foi excluído depois que a FIFA suspendeu o Brunei (30/09/2009) e os jogos dele foram anulados (RSSSF: \"excluded; all matches annulled\"; campanha até a exclusão: 28 jogos, 14-8-6, 43-35, 50 pontos): fica fora da tabela",
 "o ogol dá Singapore Armed Forces 1-1 Albirex Niigata (S) (23/09) e a RSSSF 2-1, que fecha a tabela dela e a da Wikipédia: fica a RSSSF",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 114 jogos e público de 123 pelo transfermarkt (páginas de rodada, saison_id 2008; 165 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -419,6 +450,10 @@
 ],
 "tabela da Wikipédia": [
 11,
+0
+],
+"transfermarkt": [
+165,
 0
 ]
 },
@@ -437,7 +472,8 @@
 "o ogol dá outro placar em 4 jogos (Hougang United x Singapore Armed Forces em 08/06, Woodlands Wellington x Albirex Niigata (S) em 15/07, Singapore Armed Forces x Hougang United em 02/09, Singapore Armed Forces 5-2 Young Lions em 07/10, 0-1 no ogol): ficam os da RSSSF, que fecham a tabela dela e a da Wikipédia",
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
 "Young Lions: -5 pontos (RSSSF: \"5 points deducted because of incidents in their match on Sep 7\" (o Young Lions 1-1 Beijing Guoan Talent, abandonado aos 88 minutos))",
-"Beijing Guoan Talent: -5 pontos (RSSSF: \"5 points deducted because of incidents in their match on Sep 7\" (o Young Lions 1-1 Beijing Guoan Talent, abandonado aos 88 minutos))"
+"Beijing Guoan Talent: -5 pontos (RSSSF: \"5 points deducted because of incidents in their match on Sep 7\" (o Young Lions 1-1 Beijing Guoan Talent, abandonado aos 88 minutos))",
+"autores dos gols de 180 jogos e público de 196 pelo transfermarkt (páginas de rodada, saison_id 2009; 198 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -446,6 +482,10 @@
 ],
 "tabela da Wikipédia": [
 12,
+0
+],
+"transfermarkt": [
+198,
 0
 ]
 },
@@ -456,14 +496,24 @@
 "temporada": "2011",
 "difs": [],
 "obs": [
-"a RSSSF só tem a tabela: os 198 jogos são do ogol (as datas do ogol, que às vezes grava o dia seguinte nos jogos da noite) e fecham a tabela da RSSSF sem nenhuma diferença; a matriz da Wikipédia tem só dois dos três turnos",
+"a RSSSF só tem a tabela: os 198 jogos são do ogol e fecham a tabela da RSSSF sem nenhuma diferença; a matriz da Wikipédia tem só dois dos três turnos; as datas do ogol (que às vezes grava o dia seguinte nos jogos da noite) conferidas com o transfermarkt em 26/12/2026: as 198 iguais",
 "jogos pelo ogol (a RSSSF só tem a tabela), conferidos com a tabela da RSSSF",
 "Étoile FC: -5 pontos (Wikipédia: \"deducted five points each for gross misconduct and bringing the game into disrepute which led to their match on 23 May 2011 being called off before kick-off\" (o jogo com o Hougang United))",
-"Hougang United: -5 pontos (Wikipédia: \"deducted five points each for gross misconduct and bringing the game into disrepute which led to their match on 23 May 2011 being called off before kick-off\" (o jogo com o Étoile FC))"
+"Hougang United: -5 pontos (Wikipédia: \"deducted five points each for gross misconduct and bringing the game into disrepute which led to their match on 23 May 2011 being called off before kick-off\" (o jogo com o Étoile FC))",
+"datas conferidas com o transfermarkt (pendência de fonte de 26/12/2026): 198 dos 198 jogos com a mesma data nas duas fontes",
+"autores dos gols de 192 jogos e público de 198 pelo transfermarkt (páginas de rodada, saison_id 2010; 198 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "tabela da Wikipédia": [
 12,
+0
+],
+"datas do transfermarkt": [
+198,
+0
+],
+"transfermarkt": [
+198,
 0
 ]
 },
@@ -474,7 +524,8 @@
 "temporada": "2012",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 142 jogos e público de 93 pelo transfermarkt (páginas de rodada, saison_id 2011; 156 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -488,6 +539,10 @@
 "tabela da Wikipédia": [
 13,
 0
+],
+"transfermarkt": [
+156,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -497,11 +552,16 @@
 "temporada": "2013",
 "difs": [],
 "obs": [
-"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
+"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo",
+"autores dos gols de 118 jogos e público de 8 pelo transfermarkt (páginas de rodada, saison_id 2012; 132 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
 144,
+0
+],
+"transfermarkt": [
+132,
 0
 ]
 },
@@ -512,11 +572,16 @@
 "temporada": "2014",
 "difs": [],
 "obs": [
-"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo"
+"classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo",
+"autores dos gols de 128 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2013; 132 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
 162,
+0
+],
+"transfermarkt": [
+132,
 0
 ]
 },
@@ -527,7 +592,8 @@
 "temporada": "2015",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 126 jogos e público de 2 pelo transfermarkt (páginas de rodada, saison_id 2014; 135 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -536,6 +602,10 @@
 ],
 "tabela da Wikipédia": [
 10,
+0
+],
+"transfermarkt": [
+135,
 0
 ]
 },
@@ -549,7 +619,8 @@
 ],
 "obs": [
 "a tabela da Wikipédia dá ao Hougang United 35 gols pró; a da RSSSF, 33, que fecha com os jogos",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 104 jogos e público de 2 pelo transfermarkt (páginas de rodada, saison_id 2015; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -559,6 +630,10 @@
 "tabela da Wikipédia": [
 8,
 1
+],
+"transfermarkt": [
+108,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -568,7 +643,8 @@
 "temporada": "2017",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 103 jogos e público de 75 pelo transfermarkt (páginas de rodada, saison_id 2016; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -577,6 +653,10 @@
 ],
 "tabela da Wikipédia": [
 9,
+0
+],
+"transfermarkt": [
+108,
 0
 ]
 },
@@ -591,7 +671,8 @@
 ],
 "obs": [
 "o ogol dá Warriors 0-3 DPMM (15/09) e Balestier Khalsa 2-2 DPMM (29/09); a RSSSF, 1-2 e 0-0, que fecham a tabela dela e a da Wikipédia: fica a RSSSF",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 105 jogos e público de 2 pelo transfermarkt (páginas de rodada, saison_id 2017; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -600,6 +681,10 @@
 ],
 "tabela da Wikipédia": [
 9,
+0
+],
+"transfermarkt": [
+108,
 0
 ]
 },
@@ -610,7 +695,8 @@
 "temporada": "2019",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 103 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2018; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -620,6 +706,10 @@
 "tabela da Wikipédia": [
 9,
 0
+],
+"transfermarkt": [
+108,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -627,11 +717,17 @@
 },
 {
 "temporada": "2020",
-"difs": [],
+"difs": [
+"2020-11-17 Albirex Niigata (S) 2-0 Balestier Khalsa (transfermarkt 0-2)",
+"2020-11-17 Hougang United 1-3 Lion City Sailors (transfermarkt 3-0)",
+"2020-11-17 Young Lions 1-3 Tampines Rovers (transfermarkt 1-0)"
+],
 "obs": [
 "turno e returno com 8 clubes (a pandemia de covid-19); o DPMM desistiu em 26/10/2020 e o único jogo dele foi anulado (RSSSF: \"withdrew on Oct 26; result annulled\"): fica fora da tabela",
 "a tabela da RSSSF conta o Tanjong Pagar United 0-1 Geylang International (04/11) com o placar de campo; o jogo foi dado 0-3 ao Geylang (a matriz e a tabela da Wikipédia, com a nota da liga): a classificação fica com os gols do 0-3 (Geylang 18-22, Tanjong Pagar 14-33) e a tabela publicada, com os da RSSSF (16-22 e 14-31)",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"o transfermarkt dá outro placar em 3 jogos da 11ª rodada (17/11/2020): Albirex Niigata (S) 0-2 Balestier Khalsa, Hougang United 3-0 Lion City Sailors e Young Lions 1-0 Tampines Rovers; ficam os da RSSSF (2-0, 1-3 e 1-3), iguais aos do ogol e da matriz da Wikipédia, e esses jogos ficam sem os autores do transfermarkt",
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 51 jogos e público de 5 pelo transfermarkt (páginas de rodada, saison_id 2019; 53 placares iguais, 3 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -645,6 +741,10 @@
 "tabela da Wikipédia": [
 8,
 0
+],
+"transfermarkt": [
+53,
+3
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -654,7 +754,8 @@
 "temporada": "2021",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 82 jogos e público de 14 pelo transfermarkt (páginas de rodada, saison_id 2020; 84 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -663,6 +764,10 @@
 ],
 "tabela da Wikipédia": [
 8,
+0
+],
+"transfermarkt": [
+84,
 0
 ]
 },
@@ -673,7 +778,8 @@
 "temporada": "2022",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 110 jogos e público de 10 pelo transfermarkt (páginas de rodada, saison_id 2021; 112 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -682,6 +788,10 @@
 ],
 "tabela da Wikipédia": [
 8,
+0
+],
+"transfermarkt": [
+112,
 0
 ]
 },
@@ -692,7 +802,8 @@
 "temporada": "2023",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 108 jogos e público de 3 pelo transfermarkt (páginas de rodada, saison_id 2022; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -701,6 +812,10 @@
 ],
 "tabela da Wikipédia": [
 9,
+0
+],
+"transfermarkt": [
+108,
 0
 ]
 },
@@ -712,7 +827,8 @@
 "difs": [],
 "obs": [
 "temporada de transição para o calendário de agosto a maio (10/05/2024 a 25/05/2025), em quatro turnos",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 140 jogos e público de 1 pelo transfermarkt (páginas de rodada, saison_id 2024; 144 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -721,6 +837,10 @@
 ],
 "tabela da Wikipédia": [
 9,
+0
+],
+"transfermarkt": [
+144,
 0
 ]
 },
@@ -734,7 +854,8 @@
 ],
 "obs": [
 "o ogol repete o Albirex Niigata (S) 3-0 Young Lions de 16/05 e não tem o Albirex Niigata (S) 1-0 Young Lions de 04/05 (a RSSSF tem os dois, e a tabela dela e a da Wikipédia fecham com eles); o Hougang United 2-0 Young Lions de 30/01 foi dado 0-3 por escalação irregular (Gloire Amanda; a RSSSF, \"awarded 0-3\", e a Wikipédia)",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"autores dos gols de 81 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2025; 84 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)"
 ],
 "conf": {
 "ogol": [
@@ -743,6 +864,10 @@
 ],
 "tabela da Wikipédia": [
 8,
+0
+],
+"transfermarkt": [
+84,
 0
 ]
 },

@@ -6,13 +6,19 @@
   de baixo e a 2026/27, em andamento). Campeão: a lista da RSSSF (campeoes.py), com o Geylang International em 1995
   (explicacoes.CAMPEAO); vice: a tabela, ou a Wikipédia nos anos sem a tabela (explicacoes.VICE). A temporada é a da
   lista ("2003", "2024/25").
-- Por período: 1975 a 1981, 1987, 1988 e 1990 só com o campeão (e o vice, quando há); 1979, 1982 a 1986, 1989, 1991,
-  1992 e 1994 com a tabela final da RSSSF (1994 com os 18 jogos do Perth Kangaroos); 1993 e 1995 só com os primeiros
-  colocados (SO_ORDEM); 1996 em duas séries e final e 2013 e 2014 com a segunda fase de pontos acumulados (parte2.py);
-  1997 a 2025/26 em pontos corridos, com todos os jogos.
+- Por período: 1975, 1977, 1978, 1980, 1981, 1988 e 1990 só com o campeão (e o vice, quando há); 1979, 1982 a 1986,
+  1989, 1991, 1992 e 1994 com a tabela final da RSSSF (1994 com os 18 jogos do Perth Kangaroos); 1976, 1993 e 1995 com
+  a tabela do fórum GIFFA e 1987 com a da primeira fase (extras.giffa_tabela, 26/12/2026); 1996 em duas séries e final
+  e 2013 e 2014 com a segunda fase de pontos acumulados (parte2.py); 1997 a 2025/26 em pontos corridos, com todos os
+  jogos.
+- Pendências de fonte de 26/12/2026 (extras.py): os autores dos gols e o público pelas páginas de rodada do
+  transfermarkt (tm_rodadas.py), só nos jogos sem autores e com os gols somando o placar; as datas de 2011 conferidas
+  com o transfermarkt; 2005, o Home United x Balestier Khalsa 3-3 (explicacoes.PLACAR_CORRIGE).
+- D-228 (25/12/2026): sem caso. Os cabeçalhos de vários dias das páginas da RSSSF ("[Jun 28,29]", "Quarterfinals
+  [Aug 14-20]") são todos de copas, fora do pacote; a liga tem um dia por cabeçalho.
 - Jogos: da RSSSF (as rodadas, com a data, de 1996 em diante; fontes.rsssf_jogos); o ogol confere (de 2008 em diante);
   2011 (a RSSSF só tem a tabela): os jogos do ogol, conferidos com a tabela da RSSSF.
-- Classificação: a tabela final da RSSSF, com o campeão em cima.
+- Classificação: a tabela final da RSSSF (ou a do GIFFA), com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -30,11 +36,13 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import extras as E  # noqa: E402
 import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_sgp import CLUBES, PAISES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, PUNICAO, TABELA_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (AWD, AWD_SEM_GOLS, JOGO_CORRIGE, PLACAR_CORRIGE, PUNICAO, TABELA_CORRIGE, TABELA_RSSSF,  # noqa: E402
+                         VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -48,12 +56,15 @@ PONTOS_VITORIA: dict[str, int] = {}
 SO_CAMPEAO = {"1975", "1987"}
 # tabelas da Wikipédia que não servem
 SEM_WIKI: set = set()
-# só os primeiros colocados, sem os números (1993: "Top Final Table", os dois primeiros; 1995: os três primeiros e a
-# lista dos outros participantes): temporada -> [nomes na ordem da RSSSF]
-SO_ORDEM = {"1993": ["Geylang International", "Tiong Bahru"],
-            "1995": ["Singapore Lions", "Geylang International", "Tiong Bahru"]}
+# só os primeiros colocados, sem os números: temporada -> [nomes na ordem da RSSSF]. Vazio desde 26/12/2026: 1993
+# ("Top Final Table", os dois primeiros) e 1995 (os três primeiros) têm a tabela do GIFFA (extras.giffa_tabela), com a
+# mesma ordem da RSSSF
+SO_ORDEM: dict = {}
 # os participantes de cada temporada só com os primeiros (SO_ORDEM), para o formato
-PARTICIPANTES_N = {"1995": 9}
+PARTICIPANTES_N: dict = {}
+# o formato que a tabela não mostra
+FORMATO = {"1987": "turno único, 10 clubes (a tabela da primeira fase, sem os jogos), e mata-mata dos 8 primeiros",
+           "1995": "pontos corridos, 9 clubes (a tabela dos 8 que terminaram, sem os jogos: o Darwin Cubs desistiu)"}
 PARTICIPANTES: dict = {}
 TABELA_WIKI: set = set()
 # páginas da RSSSF sem jogos da liga
@@ -62,7 +73,9 @@ TEXTO_TEMPORADA = {
     "1975": "a primeira temporada da National Football League (a FAS reorganizou os 118 clubes da liga em três divisões, "
             "\"NB: in 1975 the Football League was revamped from 118 clubs to 30\"); a RSSSF tem só a tabela depois da 3ª "
             "rodada e 7 jogos, e o campeão; o vice pela Wikipédia",
-    "1976": "a RSSSF não tem a página da temporada: só o campeão (lista da RSSSF) e o vice (Wikipédia)",
+    "1976": "a RSSSF não tem a página da temporada: o campeão pela lista da RSSSF e a tabela final pelo fórum GIFFA "
+            "(giffas.proboards.com/post/96543, a fonte da Wikipédia; fecha: 75 vitórias e 75 derrotas, 431 gols pró e "
+            "contra, 2 pontos por vitória), com o vice da Wikipédia (Farrer Park United) em 2º; sem os jogos",
     "1977": "a RSSSF não tem a página da temporada: só o campeão (lista da RSSSF) e o vice (Wikipédia)",
     "1978": "a RSSSF não tem a página da temporada: só o campeão (lista da RSSSF) e o vice (Wikipédia)",
     "1980": "só o campeão e o vice: a página sing80 da RSSSF dá como campeão da Division 1 o Singapore Air-Transport "
@@ -71,21 +84,29 @@ TEXTO_TEMPORADA = {
             "18/08/1980, \"Rovers are NFL champions again\")",
     "1981": "a RSSSF não tem a página da temporada: só o campeão (lista da RSSSF) e o vice (Wikipédia); a NFL passou a dar 3 "
             "pontos por vitória (Wikipédia, Straits Times de 25/03/1981)",
-    "1987": "só o campeão: a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 "
-            "Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma \"Table in June\" de 3 "
-            "rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio "
-            "artigo: sem vice",
+    "1987": "a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers "
+            "(Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma \"Table in June\" de 3 rodadas, que não é a "
+            "da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: sem vice. A "
+            "classificação é a tabela da primeira fase (os 9 jogos de cada clube, Straits Times de 24/02/1987) pelo fórum "
+            "GIFFA (giffas.proboards.com/post/96678; fecha: 33 vitórias e 33 derrotas, 123 gols pró e contra, 3 pontos "
+            "por vitória), com o Tiong Bahru (o Tanjong Pagar United) em 1º; sem os jogos do mata-mata",
     "1988": "a primeira FAS Premier League (semiprofissional, 8 clubes); a RSSSF não tem a página da temporada: só o "
             "campeão",
     "1990": "a RSSSF não tem a página da temporada: só o campeão",
-    "1993": "a RSSSF dá só os dois primeiros (\"Top Final Table\")",
+    "1993": "a RSSSF dá só os dois primeiros (\"Top Final Table\"); a tabela final é a do Straits Times de 27/12/1993 pelo "
+            "fórum GIFFA (giffas.proboards.com/post/96608; fecha: 49 vitórias e 49 derrotas, 204 gols pró e contra, 2 "
+            "pontos por vitória), com os mesmos dois primeiros; sem os jogos",
     "1994": "a RSSSF tem a tabela e só os 18 jogos do Perth Kangaroos (\"Results Perth Kangaroos\"); o Perth Kangaroos e o "
             "Darwin Cubs eram convidados da Austrália",
     "1995": "9 participantes; a RSSSF dá só os três primeiros (Singapore Lions, Geylang International, Tiong Bahru) e a lista "
             "dos outros (Police, SAFSA, Tampines Rovers, Balestier United, Gibraltar Crescent e Darwin Cubs, que desistiu "
             "perto do fim); a seleção de Singapura jogou como Singapore Lions, fora da disputa do título (\"not entitled "
             "to the league's prize\"), e terminou em 1º; o campeão foi o Geylang International, 2º colocado (Wikipédia, "
-            "\"FAS Premier League\"); a lista da RSSSF dá o título às Singapore Lions",
+            "\"FAS Premier League\"); a lista da RSSSF dá o título às Singapore Lions. A tabela é a do Straits Times de "
+            "30/09/1995 pelo fórum GIFFA (giffas.proboards.com/post/96633): os 8 que terminaram com os 14 jogos (fecha: 43 "
+            "vitórias e 43 derrotas, 187 gols pró e contra, 3 pontos por vitória; o post diz \"três jogos por fazer\", mas "
+            "todos têm os 14 e o Straits Times do dia seguinte dá a liga como encerrada), na mesma ordem da RSSSF; o "
+            "Darwin Cubs, que desistiu em agosto, fora da tabela; sem os jogos",
     "1996": "a primeira S.League, profissional",
     "2003": "empate decidido nos pênaltis (só em 2003): 2 pontos ao vencedor e 1 ao perdedor (RSSSF: \"draws won on "
             "penalties yield 2 points\"); o ponto a mais de cada disputa ganha fica em ajuste_pontos",
@@ -155,6 +176,10 @@ def edicao(of: dict) -> dict:
     if tp in SO_ORDEM:
         tab = [{"pos": k, "nome": n, "clube": clube(n, tp), "jogos": None, "v": None, "e": None, "d": None, "gp": None,
                 "gc": None, "pontos": None, "obs": "", "secao": "Top Final Table"} for k, n in enumerate(SO_ORDEM[tp], 1)]
+    if not tab:   # sem a tabela da RSSSF: a do fórum GIFFA, quando fecha (extras.giffa_tabela; 26/12/2026)
+        tab = E.giffa_tabela(tp)
+        if tab:
+            r["fonte_tabela"] = "GIFFA"
     # a tabela publicada fica como a RSSSF dá; a classificação e a conferência com os números corrigidos
     # (explicacoes.TABELA_CORRIGE: o jogo dado que a RSSSF não marca)
     r["tab_pub"] = tab
@@ -166,6 +191,12 @@ def edicao(of: dict) -> dict:
     rj = F.rsssf_jogos(tp) if tp not in SEM_JOGOS_RSSSF and tp not in SO_CAMPEAO else []
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
+    for j in rj:   # o placar da lista da RSSSF que não fecha a tabela, com a 2ª fonte (explicacoes.PLACAR_CORRIGE)
+        c = PLACAR_CORRIGE.get((tp, j["mandante"], j["visitante"], j["data"]))
+        if c:
+            j["obs"].append(f"placar corrigido ({j['gm']}-{j['gv']} na lista da RSSSF): " + c["motivo"])
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): {c['gm']}-{c['gv']}; " + c["motivo"])
+            j.update(gm=c["gm"], gv=c["gv"], corrigido=True)
     og = F.ogol(tp)
     # correções com prova (explicacoes.py), antes de casar o ogol com a RSSSF (o mando trocado não casaria)
     for j in og:
@@ -363,7 +394,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     publicadas = [(("Liga", ""), x) for x in r.get("tab_pub", tab)]
     pub = [{"fase": f, "grupo": g, "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
             "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
-            "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": f"RSSSF ({arq}: {x['secao'][:40]})"}
+            "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": x.get("fonte_pub") or f"RSSSF ({arq}: {x['secao'][:40]})"}
            for (f, g), x in publicadas]
     obs_linha = {}
     if tp == "1995":
@@ -407,6 +438,8 @@ def fases(jogos: list, tem: bool) -> list[tuple]:
 
 
 def formato(tp: str, r: dict) -> str:
+    if tp in FORMATO:
+        return FORMATO[tp]
     if not r["n"]:
         return "pontos corridos (sem a tabela: só o campeão)"
     if tp in SO_ORDEM:
@@ -449,6 +482,9 @@ def main() -> None:
     res = [parte2.edicao_series(o, sys.modules[__name__]) if o["temporada"] in parte2.SERIES else
            parte2.edicao_acumulada(o, sys.modules[__name__]) if o["temporada"] in parte2.ACUMULADAS else edicao(o)
            for o in oficiais if not so or o["temporada"] in so]
+    for r in res:   # pendências de fonte de 26/12/2026: datas de 2011, autores e público do transfermarkt (extras.py)
+        E.datas_tm(r["tp"], r["jogos"], r)
+        E.autores(r["tp"], r["jogos"], r)
     for r in res:
         if r["of"].get("campeao_motivo"):
             r["obs"].append("campeão: " + r["of"]["campeao_motivo"])
@@ -474,7 +510,9 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        # data_ordem: a data da fonte de antes da troca (2011: a do ogol), para a ordem e os ids não mudarem
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -507,7 +545,9 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        # artilheiro: só com uma fonte de autores na temporada (os nomes da RSSSF e do transfermarkt não se casam)
+        fontes_aut = {g["fonte"] for j in jogos for g in j["gols"]}
+        if gols_ed and autores_ed >= 0.95 * gols_ed and len(fontes_aut) == 1:
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -518,7 +558,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}" +
+                                               ("" if fontes_aut == {"RSSSF"} else f"; {min(fontes_aut)}") + ")"})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
