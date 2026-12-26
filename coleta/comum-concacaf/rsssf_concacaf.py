@@ -72,6 +72,60 @@ class Jogo:
     intervalo: str = ""        # "data entre ... (a página dá só o intervalo)" do jogo sem data (também nos "bt"/"lt": RC5-156)
     gm_of: int | None = None   # placar oficial quando difere do jogado (tribunal: "Awarded 2-0", "won the points (0-1)")
     gv_of: int | None = None
+    nota_bt: str = ""          # nota da página num "A bt B [0-1?]" ("[0-1?]", "(4-1?)"): a nota fica "bt" (RC5-227, RC5-231)
+
+
+def linha_so_vencedor(a: str, marca: str, b: str, nota: str) -> str:
+    """"A bt B [0-1?]", "A lt B (0-4?)": a linha que o leitor comum lê como vitória sem placar ("w-l"/"l-w" com a nota "[bt]"/
+    "[lt]"). A nota da página (o placar provável, "[by 2 goals]") vai depois de "bt; a página: " e o leitor comum a guarda
+    em Jogo.nota_bt, que o importar.py cita na observação (RC5-227, RC5-231). Nota que continua na linha de baixo ("[reported
+    3-1 in Oct 2011 but" + "apparently not valid for league]") fica aberta, para o leitor comum juntar."""
+    wl = "w-l" if marca == "bt" else "l-w"
+    pag = (nota or "").strip()
+    if (mp := re.search(r"\s+(\(\s*\d[^()]*\))\s*$", b)):   # "Acros (4-1?)": o placar provável entre parênteses (RC5-231)
+        b, pag = b[:mp.start()], " ".join(v for v in (mp.group(1), pag) if v)
+    if not pag:
+        return f"{a}  {wl}  {b}  [{marca}]"
+    return f"{a}  {wl}  {b}  [{marca}; a página: {pag}{']' if pag.count('[') <= pag.count(']') else ''}"
+
+
+_LIMITE_OBS = re.compile(r"data entre (?P<a>\d\d/\d\d/\d{4}) e (?P<b>\d\d/\d\d/\d{4}) \(a página dá só o intervalo|"
+                         r"jogado (?P<q>até|antes de) (?P<c>\d\d/\d\d/\d{4}) \(a página|"
+                         r"(?P<mes>[a-zç]+) de (?P<ano>\d{4}) \(a página dá só o mês|"
+                         r"teria 2 jogos no dia")
+
+
+def dia_de_fonte(data: str | None, dia: str | None, fonte: str, obs: list[str]) -> str | None:
+    """Data do jogo quando a página não dá o dia e outra fonte (ogol, ESPN) dá: com o intervalo da página na observação
+    ("data entre ...", "jogado até ...", "<mês> de <ano> ..."), o dia da fonte fica só se cair dentro dele, e a nota ganha
+    "; dia do <fonte>" (D-245, 26/12); fora do intervalo, sem data. Sem intervalo na observação, fica o dia da fonte."""
+    if data or not dia:
+        return data
+    f = lambda s: f"{s[6:10]}-{s[3:5]}-{s[:2]}"
+    for k, o in enumerate(obs):
+        if not o or not (m := _LIMITE_OBS.search(o)):
+            continue
+        if m.group(0) == "teria 2 jogos no dia":
+            return None
+        if m.group("a"):
+            dentro = f(m.group("a")) <= dia <= f(m.group("b"))
+        elif m.group("c"):
+            dentro = dia < f(m.group("c")) if m.group("q") == "antes de" else dia <= f(m.group("c"))
+        else:
+            dentro = m.group("mes") in _NOME_MES and dia[:7] == f"{m.group('ano')}-{_NOME_MES.index(m.group('mes')) + 1:02d}"
+        if not dentro:
+            return None
+        fim = o.find(")", m.end())
+        obs[k] = o[:fim] + f"; dia do {fonte}" + o[fim:] if fim >= 0 else o + f" (dia do {fonte})"
+        return dia
+    return dia
+
+
+def so_vencedor_obs(venc: str, x: "Jogo") -> str:
+    """A observação do "A bt B": sem placar, com a nota da página quando ela traz uma (RC5-227, RC5-231)."""
+    if x.nota_bt:
+        return f"vitória do {venc} sem placar conhecido (a página diz só quem venceu, com a nota \"{x.nota_bt}\")"
+    return f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)"
 
 
 @dataclass
@@ -344,6 +398,17 @@ def data_incerta(s: str) -> bool:
                re.match(r"^\s*dates?\s*(\?|unknown)", c, re.I) for c in re.findall(r"\[([^\]]*)\]?", s))
 
 
+def data_interrogada(s: str) -> tuple[int, int, int | None] | None:
+    """(mês, dia, ano ou None) do dia com interrogação no começo de s ou de um colchete dele ("[Apr 2?]", "Round 18 [Oct 28?]",
+    "Oct 28?"): a página não tem certeza, mas é a melhor informação que existe; o jogo fica com o dia e a nota "data incerta"
+    (D-246, 26/12). Intervalo ("[Nov 26-30?]") e só o mês ("[June ?]") não."""
+    for c in [s.strip()] + re.findall(r"\[([^\]]*)\]?", s):
+        m = _DATA_INICIO.match(c)
+        if m and _com_mes(m) and c[m.end():].lstrip().startswith("?") and (md := achar_data(m.group(1))):
+            return md
+    return None
+
+
 def _data_com_local(s: str) -> bool:
     """Colchete só com data e lugar: "[Oct 25, Stadion Ergilio Hato, Willemstad]" (não é linha de autores)."""
     m = re.match(r"^\[\s*([^\],;]*)[,;]\s*([^\]]*)\]?\s*$", s.strip())
@@ -589,6 +654,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
 
     pular: set[int] = set()   # linhas de continuação dos autores, já juntadas à linha de cima
     iv_txt = ""   # intervalo de datas do título em vigor ("Round 11 [Nov 26-30]"): vai para a nota dos jogos sem data
+    inc = None    # (data, nota) do título com dia incerto em vigor ("Round 18 [Oct 28?]"): os jogos de baixo ficam com o dia (D-246)
+
+    def texto_incerta(dia: str | None) -> str:
+        return f"data incerta (a página: {dia[8:10]}/{dia[5:7]}?)" if dia else ""
 
     def texto_intervalo(iv) -> str:
         a, b = fixa_data((iv[0], iv[1], None)), fixa_data((iv[2], iv[3], None))
@@ -681,6 +750,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             md = achar_data(resto)
             data = fixa_data(md) if md else None
             iv_txt = texto_intervalo(iv) if not md and (iv := intervalo(resto)) else ""
+            inc = None
+            if not md and not iv_txt and (mq := data_interrogada(resto)):   # "Round 18 [Oct 28?]" (D-246)
+                data = fixa_data(mq)
+                inc = (data, texto_incerta(data)) if data else None
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if (mm := _SO_MES.match(s)) and (mes0 := _mes(mm.group("m1") or mm.group("m2"))):
@@ -696,28 +769,41 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 (md := achar_data(mu.group(2))):
             # "[until Feb 9]": a página dá só o limite; os jogos de baixo ficam sem data, com o limite na observação (RC5-185)
             ate = fixa_data(md)
-            data, iv_txt = None, (f"jogado até {ate[8:10]}/{ate[5:7]}/{ate[:4]} (a página: \"[{mu.group(1)} {mu.group(2)}]\")"
+            # ("before Apr 18" é antes de 18/04, não até: RC5-228)
+            quando = "antes de" if mu.group(1).lower() == "before" else "até"
+            data, iv_txt = None, (f"jogado {quando} {ate[8:10]}/{ate[5:7]}/{ate[:4]} (a página: \"[{mu.group(1)} {mu.group(2)}]\")"
                                   if ate else "")
             continue
         if _linha_de_data(s):
             md = achar_data(s)
             data = fixa_data(md) if md else data
             iv_txt = "" if md else iv_txt
+            inc = None if md else inc
             continue
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
-            if not j["data"] and j["nota"] and data_incerta(f"[{j['nota']}]"):
-                d = None   # "Joe Public  2-1 Petrotrin  [Apr 10?]": data incerta, o jogo fica sem data (RC5-059)
+            txt_inc = ""
+            if not j["data"] and j["nota"] and (mq := data_interrogada(j["nota"])) and (dq := fixa_data(mq)):
+                # "Joe Public  2-1 Petrotrin  [Apr 10?]": data incerta, o jogo fica com o dia e a nota (D-246; era sem data, RC5-059)
+                d, txt_inc = dq, texto_incerta(dq)
+                j["nota"] = re.sub(r"^\s*" + re.escape(_DATA_INICIO.match(j["nota"]).group(1)) + r"\s*\?\s*[,;]?\s*", "", j["nota"]) \
+                    if _DATA_INICIO.match(j["nota"]) else j["nota"]
+            elif not j["data"] and j["nota"] and data_incerta(f"[{j['nota']}]"):
+                d = None   # "[date?]", intervalo: o jogo fica sem data (RC5-059)
             elif not j["data"] and j["nota"] and _DATA_INICIO.match(j["nota"]) and (md := data_do_titulo(f"[{j['nota']}]")):
                 # data do jogo no fim da linha ("Olimpia  2-2 Independiente  [Aug 27]": adiado): vale só para ele
                 d = fixa_data(md)
                 j["nota"] = re.sub(r"^\s*" + re.escape(_DATA_INICIO.match(j["nota"]).group(1)) + r"\s*[,;]?\s*", "", j["nota"])
+            elif not j["data"] and inc and d == inc[0]:
+                txt_inc = inc[1]   # o dia herdado do título com "?" ("[Aug 18?]"; D-246)
             txt_iv = ""
             if d is None and not j["data"]:
                 # sem data, com intervalo: o do próprio jogo ("[Nov 26-30]" ao lado) ou o do título em vigor (ATG1-013)
                 ivj = intervalo(f"[{j['nota']}]") if j["nota"] else None
                 txt_iv = texto_intervalo(ivj) if ivj else iv_txt
+            elif txt_inc and d:
+                txt_iv = txt_inc   # dia incerto (D-246): a nota vai pelo mesmo caminho da do intervalo
             ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s, intervalo=txt_iv)
             if s.rfind("[") > s.rfind("]"):
@@ -752,6 +838,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                     pular.update(inteiras)
                     for k, esq in cortes.items():
                         linhas[k] = esq
+            if (mb := re.match(r"^(bt|lt);\s*a página:\s*(\S.*)$", ult_jogo.nota or "", re.S)):
+                # "[bt; a página: [0-1?]]" de linha_so_vencedor: a nota fica "bt" e a da página vai à parte (RC5-227, RC5-231)
+                pag = mb.group(2).strip()
+                ult_jogo.nota, ult_jogo.nota_bt = mb.group(1), pag + "]" * max(0, pag.count("[") - pag.count("]"))
             # a nota do intervalo vai depois da nota da página já juntada (RC5-153); na marca "bt"/"lt" do leitor da liga ela
             # fica só no campo intervalo, que o importar.py junta à observação (os importar.py testam x.nota in ("bt", "lt"))
             if txt_iv and ult_jogo.nota.strip() not in ("bt", "lt"):
@@ -764,9 +854,16 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if len(s) < 100 and (md := data_do_titulo(s)):
             data = fixa_data(md)
             iv_txt = ""
+            inc = None
+        elif len(s) < 100 and not intervalo(s) and (mq := data_interrogada(s)):
+            # "[Oct 28?]", "Second Leg [Mar 3?]": os jogos de baixo ficam com o dia e a nota "data incerta" (D-246)
+            data = fixa_data(mq)
+            iv_txt = ""
+            inc = (data, texto_incerta(data)) if data else None
         elif len(s) < 100 and (data_incerta(s) or intervalo(s)):
             data = None
             iv_txt = texto_intervalo(iv) if (iv := intervalo(s)) else ""
+            inc = None
         elif fase in _MATA_MATA and re.match(r"^((First|Second|Third|1st|2nd|3rd)\.?\s+legs?|(Second |Third )?replay)\b", s, re.I):
             # "Second Leg" sem data no mata-mata: o jogo não herda a data da ida (GUA1-005)
             data = None
@@ -779,7 +876,31 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     for j in jogos:
         oficial(j)
     _continuados(jogos)
-    return [j for j in jogos if j.especial != "duplicado"], tabelas
+    jogos = [j for j in jogos if j.especial != "duplicado"]
+    _incerta_dois_no_dia(jogos)
+    return jogos, tabelas
+
+
+_INCERTA = re.compile(r"data incerta \(a página: (\d\d)/(\d\d)\?\)")
+
+
+def _incerta_dois_no_dia(jogos: list[Jogo]) -> None:
+    """Dia incerto (D-246) que põe um clube em 2 jogos no mesmo dia: o jogo fica sem data, com o dia na nota."""
+    dias: dict[tuple[str, str], int] = {}
+    for j in jogos:
+        if j.data:
+            for c in (j.mandante, j.visitante):
+                dias[(chave(c), j.data)] = dias.get((chave(c), j.data), 0) + 1
+    for j in jogos:
+        campo = "intervalo" if j.nota.strip() in ("bt", "lt") else "nota"
+        txt = getattr(j, campo)
+        if not j.data or not (m := _INCERTA.search(txt)):
+            continue
+        dois = next((c for c in (j.mandante, j.visitante) if dias.get((chave(c), j.data), 0) > 1), None)
+        if dois:
+            novo = f"data provável {m.group(1)}/{m.group(2)}/{j.data[:4]} (a página põe \"?\"; sem data: o {dois} teria 2 jogos no dia)"
+            setattr(j, campo, txt.replace(m.group(0), novo))
+            j.data = None
 
 
 def _continuados(jogos: list[Jogo]) -> None:

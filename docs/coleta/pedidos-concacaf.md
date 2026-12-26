@@ -2920,3 +2920,69 @@ Commit: `Coleta CONCACAF: reconferência de 25/12 (RC5-184 a RC5-208, posição 
 - Ligas prontas para a 1ª revisão: nenhuma nova (as 41 já tiveram a 1ª revisão).
 
 Ao terminar a reconferência, o revisor fecha os ids no `docs/revisao/achados.csv`.
+
+## Parecer da revisão de 26/12 (RC5-227, RC5-228, RC5-231 e as regras D-245 a D-247) — 26/12/2026
+
+Ordem: o parecer de 26/12 sobre o e0e2d069 (25 corrigidos, 3 abertos sem 3ª fonte, nenhuma regressão). Só ajustes do
+que já existe; nenhum campeonato novo.
+
+### 1. Ids feitos
+
+- **RC5-227** (nota da página perdida nos "bt"/"lt"): o leitor de cada liga passa a nota junto (`rsssf_concacaf.linha_so_vencedor`,
+  nos 29 leitores com "bt"/"lt"); o leitor comum a guarda em `Jogo.nota_bt` e a observação fica "vitória do X sem placar
+  conhecido (a página diz só quem venceu, com a nota "[0-1?]")" (`so_vencedor_obs`). Os 26 do parecer e mais 49 da mesma
+  regra (cay-1 2007/08 "[0-4?]", bah-1 2009/10 "[5-0 or 6-1]", smn-1 e sxm-1 "[by 3 goals]", "[inferred]" etc.): 75 jogos.
+  Sem gols e sem mudar o vit_m/vit_v (o cub-1 2002/03 "[awarded 3-0?]" segue vit_m). Nota que continua na linha de baixo
+  fica inteira (dma-1 2011/12: "[reported 3-1 in Oct 2011 but apparently not valid for league]").
+- **RC5-228** (vin-1 2017): "[before Apr 18]" vira "jogado antes de 18/04/2017"; "until/till/by" seguem "jogado até".
+- **RC5-231** (blz-1 1998/99, 3 jogos; glp-1 2002/03, 1): o placar provável entre parênteses ("(4-1?)", "(1-0 or 2-0)")
+  sai do nome do visitante e vai para a nota; os 4 viram vit_m/vit_v com a nota (W.O. 98 -> 94; vit 430 -> 434).
+- **BRB1-013** (2011-0086): fica como está, como o revisor aceitou.
+
+### 2. Regras comuns novas
+
+- **D-246** (dia com "?"): o dia fica, com "data incerta (a página: 28/10?)" (`data_interrogada` no leitor comum: na
+  linha do jogo, no título "Round 18 [Oct 28?]" e na linha só de data "[Aug 18?]"). Se o dia põe um clube em 2 jogos no
+  mesmo dia, o jogo fica sem data, com "data provável 18/08/1999 (a página põe "?"; sem data: o X teria 2 jogos no dia)"
+  (`_incerta_dois_no_dia`). 455 jogos ganham o dia, em 35 ligas (cay-1 74, mtq-1 54, cub-1 35, jam-1 34, cuw-1 26...);
+  18 ficam sem data (aru-1 1999, onde o "[Aug 18?]" e o "[Sep 18?]" valem para várias rodadas). Saíram as regras de liga
+  que davam "data provável" sem data (vin-1 2013/14 replay; dma-1 e brb-1 ficam só para o que o comum não lê). pan-1
+  1997/98 Nacional x Ejecutivo "[Oct 8?]", na rodada "[Oct 3-5]": fica 08/10/1997 com a nota (era sem data, com o intervalo).
+- **D-245** (dia de fonte independente no intervalo): `dia_de_fonte` nos 41 importar.py. O dia do ogol ou da ESPN só
+  entra num jogo com "data entre ...", "jogado até/antes de ..." ou "<mês> de <ano>" se cair dentro, com "; dia do ogol"
+  na nota; fora, sem data. Hoje não pega nenhum jogo da CONCACAF (nenhum jogo com intervalo tem dia no ogol ou na ESPN).
+- **D-247** (D-02 por pontos por jogo): no `classificacao_comum.d02`, quem parou na mesma fase vai por pontos por jogo,
+  depois saldo e gols pró por jogo. 131 posições em 55 edições de 11 ligas (mex-1 17 edições, usa-1 9, gua-1 5, hai-1 4,
+  pan-1 4, hon-1 3, nca-1 3, crc-1 2, tca-1 2, cub-1 1, jam-1 1). Nenhum campeão nem vice muda. Atenção do revisor: a
+  regra vale para todo eliminado na mesma fase, não só para grupos de tamanhos diferentes; no mex-1 e no usa-1 a diferença
+  de jogos vem do mata-mata (ex.: mex-1 2023 Apertura, Pumas 21 j 32 pts passa o Atlético de San Luis 22 j 33 pts; usa-1
+  2020, temporada com jogos diferentes por clube). Na cub-1 2005/06 o Cienfuegos passaria o Santiago de Cuba, que a lista
+  de campeões põe em 3º: o Santiago volta ao 3º com a nota "3º lugar pela lista de campeões".
+
+### 3. Achado meu, consertado
+
+- A linha de jogo "Academy  n/p  Cayman Athletics" (cay-1 2007/08) virava o nome do grupo das duas tabelas da edição
+  (o "[bt]" curto de antes zerava o grupo por acaso). O filtro de nome de grupo das tabelas agora recusa linha com "n/p",
+  "w-l" e "l-w" (21 leitores). As tabelas ficam como no e0e2d069.
+
+### 4. Abertos
+
+- BRB1-022, BLZ1-007 e BLZ1-009: sem 3ª fonte.
+- Do agente 1: SKN1-013, BER1-023, GRN1-023, NCA1-008, NCA1-010.
+- Avisos do ogol nas edições "sem jogos" (D-78/D-139): seguem sem ordem de importar.
+
+### 5. Números e testes
+
+- As 41 reimportadas, sem erro. `testar_carga.py` OK nas 41 (sem trava, nenhum clube fora da classificação; os 18 avisos
+  do ogol de sempre).
+- Jogos 138.237 (iguais); com data 129.841 -> 130.296; vit_m/vit_v 430 -> 434; W.O. 98 -> 94; "data incerta" 0 -> 455;
+  "data entre" 2.927 -> 2.926 (o pan-1 acima); observação com a nota da página no "bt" 0 -> 79.
+- Ligas com o pacote mudado: 38 (todas menos can-1, msr-1 e vir-1).
+
+### 6. Para o agente 1
+
+- Recarregar as 38 depois da reconferência, pelo commit deste recado.
+
+### 7. Para o revisor
+
+- Conferir o D-247 no mex-1 e no usa-1 (a diferença de jogos vem do mata-mata) e os 18 sem data da aru-1 1999.

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3226 (3207 com placar); **gols:** 9896; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 319 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga da Ligue de Football de la Guyane (criada em 1962), a Division d'Honneur até 2016/17 e a Régional 1 desde 2017/18, de 1962/63 a 2024/25: uma edição por título da lista de campeões da RSSSF (61 títulos) e 2020/21 e 2021/22, abandonados sem campeão. Pontos corridos (2021/22 e 2022/23 em dois grupos; 2022/23 com o playoff do título). Pontuação de 4 por vitória, 2 por empate e 1 por derrota de 1996/97 em diante (3-2-1 em 1992/93). Até 1995/96 quase só o campeão (e algumas tabelas finais); jogos de 1996/97 em diante (sem 2000/01, 2001/02, 2019/20 e 2020/21; os de 2024/25 do ogol). Ficam de fora os títulos de antes da liga, as copas, as divisões de baixo e a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -471,10 +471,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades: AS Javouhey = ASJ Mana = AOJ Mana = "AO Javouhey de Mana" (ogol) = "Mana" (D-219 A; o "AOJ Mana" deixou de ser clube à parte, e a grafia "Jahouvey" fica nos nomes da fonte); US Saint-Élie = AS Saint-Elie. Ficam separados: AS Sinnamary (1985/86) do US Sinnamary, AS Oyapock do FC Oyapock, KC Kourou do SC Kouroucien e do Kourou FC, Mana SMA, FC Charvein, AS Matoury, AC Macouria e FC Montsinery.
 - Rebaixados: US Macouria em 2001/02, no fim, sem posição (frguy02); o Olympique de Cayenne de 2010/11 e 2011/12 fica rebaixado, com a nota de que jogou a seguinte. 2002/03: o "drw" Kouroucien x Cosma Foot entra como empate sem placar conhecido.
 - Ficam fora os 5 títulos de antes de 1962, as copas, a Promotion d'Honneur/Régional 2 e 3, a repescagem e a 2025/26, que não está na RSSSF. Escudos: o ogol tem a liga (competição 1738, edição /edicao/liga-da-guiana-francesa-2026-27/222067), mas às vezes devolve a página de outra competição no mesmo endereço; conferir o <title> antes de usar. 67 temporadas baixadas (data/cache/ogol-guf-1/), 28 clubes com nome no ogol.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/guf-1.md`):
-
-- RC5-196 (baixa) C datas (intervalo, decisão de 23/12) — 2002/03 a 2023/24 (60 linhas de data nas páginas; 110 jogos com placar): frguy04 "Round 11 [Jan 17,18]", frguy03 "Round 22 [May 24,25]", frguy05 "Round 5 [Nov 27,28]": a decisão do Guilherme de 23/12 (docs/coleta/pedidos-concacaf.md, Pendências da revisão, item 1) manda, nas 41 ligas, deixar 
 
 ## 10. Arquivos e comandos
 

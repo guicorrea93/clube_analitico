@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3991 (3975 com placar); **gols:** 9165; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 58; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 87 edições; **tabelas publicadas guardadas para conferência:** 392 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Campeonato de Guadalupe (Ligue Guadeloupéenne de Football) de 1937 a 2025/26: a Division d'Honneur e, de 2017/18 em diante, a Régional 1, uma edição por título da lista de campeões da RSSSF (86 títulos; 1945/46 e 1958/59 com o campeão desconhecido; 1938 não foi disputado). Até 1943 as ligas de Grande-Terre e de Basse-Terre e uma final; 1944/45 em dois grupos e uma final; de 1946/47 em diante, liga única, com grupos e playoff de 2020/21 a 2022/23. Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota de 1987/88 em diante (antes, as páginas só dão a de 1946/47, 2-1-0, e a de 1953/54, 3-2-1). 1996/97 foi a liga conjunta das Antilhas, com a Martinica: o campeão de Guadalupe é o Etoile, o clube de Guadalupe mais bem colocado (3º). Até 1998/99 quase só o campeão; de 1999/00 em diante os jogos das páginas da RSSSF (2019/20, 2020/21, 2024/25 e 2025/26 só com a tabela). A Ligue des Antilles, as copas e as divisões de baixo ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 213 | 49% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1673 | 81% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1673 | 82% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1639 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 448 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 

@@ -146,7 +146,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
     def _so_vencedor(l):
         m = re.match(r"^([A-Za-z][^\[]*?\S)\s+(bt|lt)\s+(\S[^\[]*?\S)\s*(\[.*)?$", l)
         if m:
-            return f"{m.group(1)}  {'w-l' if m.group(2) == 'bt' else 'l-w'}  {m.group(3)}  [{m.group(2)}]"
+            return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), m.group(4))   # a nota da página vai junto (RC5-227)
         m = re.match(r"^([A-Za-z][^\[]*?\S)\s+-\s+(\S[^\[]*?\S)\s{2,}(\S.*?) won\s*$", l)
         if m and m.group(3) in (m.group(1), m.group(2)):
             bt = m.group(3) == m.group(1)

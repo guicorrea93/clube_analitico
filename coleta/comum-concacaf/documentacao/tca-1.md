@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 886 (855 com placar); **gols:** 4103; **gols com autor:** 21 (1%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 195 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga de Turks e Caicos (a 1ª divisão, jogada em Providenciales: Western Union FL, MFL League e Super4s, WIV Provo Premier League e Provo Premier League) de 1999 a 2025/26, uma edição por título da lista de campeões da RSSSF (27 títulos; 2020/21 não teve campeonato). 2001 é a Micro Soccer League (jogos de menos de 30 minutos, com mata-mata) e 2002 o Men's Summer Tournament (grupos e mata-mata). De 2019/20 em diante Apertura, Clausura e a final da PPL, com um campeão por temporada. 2007/08 só com a tabela final.
 
 ## 2. Edições, fontes e regras
@@ -56,7 +56,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 1 | 12 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 290 | 94% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 290 | 95% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 346 | 99% | 0% | 75% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 238 | 100% | 0% | 81% | 0% | 0% | 0% | 1% | 0.0 |
 

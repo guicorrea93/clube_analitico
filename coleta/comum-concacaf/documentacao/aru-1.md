@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2485 (2414 com placar); **gols:** 8715; **gols com autor:** 801 (9%); **cartões:** 0.
 - **Clubes:** 49; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 88 edições; **tabelas publicadas guardadas para conferência:** 642 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga da A.V.B. (Arubaanse Voetbal Bond) de 1930/31 (o Escudo Rodger) a 2025/26 (a Division di Honor), uma edição por título da lista de campeões da RSSSF (87 títulos, com o vice; 1944 com o campeão desconhecido), e 1933/34 e 2019/20, abandonados sem campeão. De 1960 a 1985 o campeão e o vice iam para a Kopa Antiano das Antilhas Holandesas; até 1974 pontos corridos, depois fase regular e playoffs. Até 2002 muitos anos só com o campeão, só com a tabela ou com parte dos jogos; de 2003/04 em diante os jogos das páginas da RSSSF. A LIPROF de 1990 (liga dissidente) e o Torneo AVB 2021 ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -52,14 +52,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1930s | 5 | 42 | 88% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 5 | 42 | 93% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 10 | 23 | 91% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 36 | 97% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 56 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 9 | 23 | 100% | 0% | 52% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 84 | 100% | 0% | 61% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 99 | 42% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 799 | 86% | 0% | 90% | 0% | 0% | 0% | 23% | 0.0 |
+| 1990s | 10 | 99 | 49% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 799 | 87% | 0% | 90% | 0% | 0% | 0% | 23% | 0.0 |
 | 2010s | 10 | 890 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 5 | 433 | 100% | 0% | 99% | 0% | 0% | 0% | 10% | 0.0 |
 
@@ -573,10 +573,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades decididas sem fonte que as ligue: Lasalle = La Salle (1964/65); o Arsenal de 1947-1953/54 (entrou no R.C.A.) separado do SV Arsenal de 1990-91; Jong San Nicolas e FC San Nicolas separados do San Nicolas Juniors; o Independiente Porto Caravel (fusão de 2018/19) separado do Independiente Caravel; "Estrellas" (2008/09) = Estrella. Homônimos renomeados pela D-35 (ARU1-003): "Riverplate (Aruba)", "Sportboys (Aruba)" e "Pan Am (Aruba)".
 - Rebaixados pela linha de corte (CORTE_REBAIXA) e pelas páginas (REBAIXADOS_OUTRAS_FONTES, NAO_REBAIXADOS). O corte marcou também 1949 La Fama e 2006/07 Juventud Tanki Leendert, que o revisor não listou: vale ele confirmar. 2005/06: Sportboys e Estudiantes, 9º e 10º, rebaixados pela página da temporada seguinte (aruba07, "Second Level 2006/07, Division Uno", tem os dois; RC5-184); a de 2005/06 não fala em rebaixamento. A edição 2000 acaba em 2001 (final em março de 2001).
 - Ficam fora a LIPROF de 1990 (liga dissidente; jogos parciais em aruba90.html#liprof), o Torneo AVB 2021, o futebol da refinaria de Lago e a repescagem com a 2ª divisão. O ogol tem só a Division di Honor 2026/27 (/edicao/aruban-division-di-honor-2026-27/227247), em andamento: sem escudos pelo ogol (a página dessa edição traz o menu de temporadas da liga alemã).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/aru-1.md`):
-
-- RC5-184 (alta) B rebaixados — 2005/06: A página da temporada seguinte (aruba07, 'Second Level 2006/07', 'Division Uno', Table) tem os dois na 2ª divisão de 2006/07: '2.SV Estudiantes 17 13 2 2 45-22 41' e '4.SV Sportboys 17 7 4 6 28-25 25' (e o Estudiantes so
 
 ## 10. Arquivos e comandos
 

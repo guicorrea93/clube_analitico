@@ -130,7 +130,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
             return f"{m.group(1)}  drw  {m.group(3)}  [{venc.strip()} on pen{f' {pk.group(1)}-{pk.group(2)}' if pk else ''} /{m.group(2)}]"
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
-        return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
+        return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), nota)   # a nota da página vai junto (RC5-227)
     ls = [_so_vencedor(l) for l in ls]
     # Cuba 1999/00 a 2002/03: empates decididos nos pênaltis, a tabela dá "vencidos/perdidos" nos pênaltis ("11  1/ 1  1"): a
     # coluna de empates vira a soma (a pontuação vai em edicoes.pontos_fora)
@@ -412,7 +412,7 @@ def tabelas_texto(pagina: str, ini: int, fim: int) -> list[rsssf_concacaf.Tabela
                     grupo = re.sub(r"\s*:$", "", st)
                     # "Final Table:", "Halfway Table:", "First Round Table:" não são nome de grupo (os jogos herdavam o
                     # "grupo" Final Table quando a fase tem duas tabelas; vinha do hon-1); nem nota ("[date?]", "for the ...")
-                    if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw|-)\s", grupo):
+                    if re.search(r"\bTables?\b", grupo, re.I) or re.match(r"^[\[a-z]", grupo) or grupo.endswith(".") or re.search(r"[\],;]|\s(bt|lt|drw|-|n/p|w-l|l-w)\s", grupo):
                         grupo = ""
             continue
         nums = [int(x) for x in m.group(2).split()]
@@ -457,7 +457,8 @@ def _rodada_e_data(ls, ini: int, jogos: list, e: Edicao) -> None:
     - jogo sem rodada na página (SEM_RODADA) ou de uma fase de mata-mata aberta depois do último "Round N" (2003: "Third
       Place Match [Jun 1]" herdava a rodada 10): fica sem rodada;
     - jogo sem data cujo cabeçalho de data tem "?" ("[Mar 14?]", "Round 2 [Jan 22?]"): continua sem data, com a data provável
-      na nota."""
+      na nota. Desde a D-246 (26/12) o leitor comum já dá o dia com a nota "data incerta"; aqui sobram os cabeçalhos que ele
+      não lê."""
     pg = jogos[0].texto.split(":")[0] if jogos else ""
     titulo_fase = lambda s: any(re.search(rx, s, re.I) for rx, _ in FASES)
     for x in jogos:
@@ -471,7 +472,7 @@ def _rodada_e_data(ls, ini: int, jogos: list, e: Edicao) -> None:
                 if titulo_fase(s):
                     x.rodada = None
                     break
-        if x.data is None and not x.intervalo and "data entre" not in (x.nota or ""):
+        if x.data is None and not x.intervalo and "data entre" not in (x.nota or "") and "data provável" not in (x.nota or ""):
             for k in range(x.linha - 1, ini - 1, -1):
                 s = ls[k].strip()
                 if not (s.startswith("[") or re.match(r"^Round\b.*\[", s)):

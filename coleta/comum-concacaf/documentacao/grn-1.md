@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1642 (1602 com placar); **gols:** 5197; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 247 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão de Granada (Premier League / Premier Division) de 1962 a 2025, uma edição por título da lista de campeões da RSSSF (30 títulos), e as 5 edições sem campeão que têm página (2004, 2009, 2010, 2016 e 2019/20). Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -306,11 +306,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades: sem os nomes de patrocinador; SAFL = St. Andrew's Football League (o campeão de 1999 da lista); GBSS = Grenada Boys Secondary School. Homônimos com o país (D-35): "Honved (Granada)" (pelo Honvéd da hun-1) e "Hard Rock (Granada)" (pelo Hardrock FC da zim-1).
 - Aberto: GRN1-023 (banco e painel: a bandeira de Granada e os escudos; na carga, o Honved (Granada) e o Hard Rock (Granada) não podem herdar escudo de outro país).
 - Fora a GFA Club Championship de 2020 e 2026 (em andamento). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-grn-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/grn-1.md`):
-
-- RC5-188 (baixa) B classificação (ordem da tabela) — 1999: grenada99 'Final Table': ' 7.Sunshine Flour Happy Hill 16 7 3 6 25-26 24' e ' 8.Capital Bank Hurricane 17 7 3 7 24-23 24' (tabelas_publicadas.csv do pacote igual). O importar.py refaz a ordem da tabela única por pontos, 
-- RC5-192 (baixa) A edição (num_clubes) — 2019/20: grenada2020 'Table at abandonment' com 8 clubes (Paradise ... SAB Spartans) | SUGESTÃO: num_clubes 8; fonte: https://www.rsssf.org/tablesg/grenada2020.html ; mexer em: coleta/grn-1/importar.py (num_clubes pela classifica
 
 ## 10. Arquivos e comandos
 

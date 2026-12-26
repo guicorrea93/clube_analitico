@@ -258,8 +258,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,8,Holguín,32,10,9,13,22,23,41,2,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,9,Sancti Spíritus,32,8,11,13,23,31,39,4,,RSSSF (cuba03 + jogos da fase final),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,10,Provincia de La Habana,31,9,3,19,25,60,30,0,,RSSSF (cuba03 + jogos da fase final),
-2002/03,11,Matanzas,14,4,3,7,15,26,16,1,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
-2002/03,12,Guantánamo,13,2,7,4,11,15,15,2,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,11,Guantánamo,13,2,7,4,11,15,15,2,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
+2002/03,12,Matanzas,14,4,3,7,15,26,16,1,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,13,Las Tunas,14,2,6,6,11,17,14,2,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,14,Santiago de Cuba,13,2,4,7,11,17,11,1,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
 2002/03,15,Industriales (1999),13,1,3,9,7,27,8,2,,RSSSF (cuba03),pontos dos pênaltis nos empates (o ajuste é a diferença para 3 por vitória e 1 por empate; HON1-005)
@@ -298,7 +298,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004/05,16,Isla de la Juventud,14,0,2,12,7,29,2,0,,calculada (soma dos jogos: o clube não está na tabela publicada),
 2005/06,1,Holguín,26,12,7,7,27,21,43,0,campeao,RSSSF (cuba05 + jogos da fase final),
 2005/06,2,La Habana,26,13,8,5,42,23,47,0,vice,RSSSF (cuba05 + jogos da fase final),
-2005/06,3,Santiago de Cuba,26,11,8,7,34,20,41,0,,RSSSF (cuba05 + jogos da fase final),
+2005/06,3,Santiago de Cuba,26,11,8,7,34,20,41,0,,RSSSF (cuba05 + jogos da fase final),3º lugar pela lista de campeões da RSSSF (cubachamp.html)
 2005/06,4,Cienfuegos,25,11,8,6,30,17,41,0,,RSSSF (cuba05 + jogos da fase final),
 2005/06,5,Granma,25,10,9,6,27,21,39,0,,RSSSF (cuba05 + jogos da fase final),
 2005/06,6,Matanzas,26,9,8,9,27,29,35,0,,RSSSF (cuba05 + jogos da fase final),

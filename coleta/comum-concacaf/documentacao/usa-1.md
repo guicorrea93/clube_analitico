@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 8710 (8690 com placar); **gols:** 24865; **gols com autor:** 22417 (90%); **cartões:** 30214.
 - **Clubes:** 135; **artilheiros:** 30 edições com artilheiro (37 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 981 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão dos EUA, uma edição por título, como a lista "Division I" da RSSSF: ASL I (1921/22-1932/33, só tabelas), as duas ligas de 1967 (United Soccer Association e NPSL), NASL (1968-1984, só tabelas) e MLS (1996-2025; campeão = MLS Cup). Sem 1ª divisão de 1985 a 1995. Clubes do Canadá com país CAN.
 
 ## 2. Edições, fontes e regras
@@ -430,10 +430,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - 2004: falta um DC United x New York Red Bulls (a ESPN não tem; a RSSSF só tem as tabelas).
 - Temporada 2026 da MLS: entra depois da final (18/12/2026).
 - Identidades a conferir pela revisão: Philadelphia Field Club de 1921/22 = Bethlehem Steel; os dois New York Giants da ASL (New York Soccer Club e New York Giants); os clubes da NASL separados dos da MLS com o mesmo nome.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/usa-1.md`):
-
-- RC5-204 (baixa) C datas ('cancelled' no título da rodada) — 2001: RSSSF usa01 l.281: 'Round 27 [Sep 12 - cancelled after terrorist attacks Sep 11]' e l.287 'Round 28 [cancelled after terrorist attacks Sep 11]' + '[Sep 15]'. A regra nova do código comum ('not played'/'cancelled' no títu
 
 ## 10. Arquivos e comandos
 

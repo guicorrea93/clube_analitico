@@ -391,7 +391,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-70-0054,1969/70,Primeira fase,,7,1970-05-03,,Jong Colombia,S.U.B.T.,2,2,,,,,,,RSSSF,rsssf:nedant70:318,,
 1969-70-0055,1969/70,Primeira fase,,7,1970-05-04,,Wacker,Veendam de Willemstad,4,1,,,,,,,RSSSF,rsssf:nedant70:320,,Veendam started the match with 8 players and were only complete after 20 minutes with the score at 1-0
 1969-70-0056,1969/70,Primeira fase,,7,1970-05-06,,Sithoc,Scherpenheuvel,1,3,,,,,,,RSSSF,rsssf:nedant70:322,,
-1969-70-0057,1969/70,Primeira fase,,7,,,Veendam de Willemstad,S.U.B.T.,1,3,,,,,,,RSSSF,rsssf:nedant70:324,,date of replay (cf. Apr 22) unconfirmed
+1969-70-0057,1969/70,Primeira fase,,7,1969-09-16,,Veendam de Willemstad,S.U.B.T.,1,3,,,,,,,RSSSF,rsssf:nedant70:324,,date of replay (cf. Apr 22) unconfirmed; data incerta (a página: 16/09?)
 1969-70-0058,1969/70,Grupo do rebaixamento,,7,1971-05-19,,Sithoc,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant70:369,,
 1969-70-0059,1969/70,Grupo do rebaixamento,,7,1971-05-24,,Wacker,Country Club Wacao,3,1,,,,,,,RSSSF,rsssf:nedant70:371,,
 1969-70-0060,1969/70,Grupo do rebaixamento,,7,1971-06-02,,Sithoc,Wacker,2,2,,,,,,,RSSSF,rsssf:nedant70:373,,
@@ -446,8 +446,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0026,2000,Fase única,,3,2000-07-26,,Hubentut Fortuna,S.U.B.T.,1,0,,,,,,,RSSSF,rsssf:nedant00:113,,
 2000-0027,2000,Fase única,,3,2000-07-26,,Undeba,Victory Boys,4,2,,,,,,,RSSSF,rsssf:nedant00:114,,
 2000-0028,2000,Fase única,,3,2000-07-30,,Centro Barber,Undeba,1,1,,,,,,,RSSSF,rsssf:nedant00:117,,
-2000-0029,2000,Fase única,,3,,,Centro Dominguito,Victory Boys,2,0,,,,,,,RSSSF,rsssf:nedant00:120,,
-2000-0030,2000,Fase única,,3,,,Jong Holland,Santa Cruz de Curaçao,2,0,,,,,,,RSSSF,rsssf:nedant00:121,,
+2000-0029,2000,Fase única,,3,2000-08-06,,Centro Dominguito,Victory Boys,2,0,,,,,,,RSSSF,rsssf:nedant00:120,,data incerta (a página: 06/08?)
+2000-0030,2000,Fase única,,3,2000-08-06,,Jong Holland,Santa Cruz de Curaçao,2,0,,,,,,,RSSSF,rsssf:nedant00:121,,data incerta (a página: 06/08?)
 2000-0031,2000,Fase única,,3,2000-08-09,,Undeba,S.U.B.T.,5,1,,,,,,,RSSSF,rsssf:nedant00:124,,
 2000-0032,2000,Fase única,,3,2000-08-12,,Sithoc,Hubentut Fortuna,2,0,,,,,,,RSSSF,rsssf:nedant00:126,,
 2000-0033,2000,Fase única,,3,2000-08-20,,Centro Dominguito,Undeba,3,3,,,,,,,RSSSF,rsssf:nedant00:134,,
@@ -461,17 +461,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0041,2000,Fase única,,3,2000-09-06,,Undeba,Centro Barber,2,1,,,,,,,RSSSF,rsssf:nedant00:151,,
 2000-0042,2000,Fase única,,3,2000-09-06,,Jong Holland,Victory Boys,1,0,,,,,,,RSSSF,rsssf:nedant00:152,,
 2000-0043,2000,Fase única,,3,2000-09-10,,S.U.B.T.,Undeba,0,1,,,,,,,RSSSF,rsssf:nedant00:155,,
-2000-0044,2000,Fase única,,3,,,Jong Colombia,Santa Cruz de Curaçao,1,0,,,,,,,RSSSF,rsssf:nedant00:158,,
-2000-0045,2000,Fase única,,3,,,Sithoc,Centro Barber,2,1,,,,,,,RSSSF,rsssf:nedant00:159,,
+2000-0044,2000,Fase única,,3,2000-09-13,,Jong Colombia,Santa Cruz de Curaçao,1,0,,,,,,,RSSSF,rsssf:nedant00:158,,data incerta (a página: 13/09?)
+2000-0045,2000,Fase única,,3,2000-09-13,,Sithoc,Centro Barber,2,1,,,,,,,RSSSF,rsssf:nedant00:159,,data incerta (a página: 13/09?)
 2000-0046,2000,Fase única,,3,2000-09-22,,Undeba,Hubentut Fortuna,0,0,,,,,,,RSSSF,rsssf:nedant00:164,,
-2000-0047,2000,Fase única,,3,,,Centro Dominguito,Victory Boys,4,1,,,,,,,RSSSF,rsssf:nedant00:167,,
-2000-0048,2000,Fase única,,3,,,Centro Dominguito,Hubentut Fortuna,0,0,,,,,,,RSSSF,rsssf:nedant00:169,,
-2000-0049,2000,Fase única,,3,,,Centro Barber,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant00:170,,
+2000-0047,2000,Fase única,,3,,,Centro Dominguito,Victory Boys,4,1,,,,,,,RSSSF,rsssf:nedant00:167,,"data provável 24/09/2000 (a página põe ""?""; sem data: o Centro Dominguito teria 2 jogos no dia)"
+2000-0048,2000,Fase única,,3,,,Centro Dominguito,Hubentut Fortuna,0,0,,,,,,,RSSSF,rsssf:nedant00:169,,"data provável 24/09/2000 (a página põe ""?""; sem data: o Centro Dominguito teria 2 jogos no dia)"
+2000-0049,2000,Fase única,,3,2000-09-24,,Centro Barber,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant00:170,,data incerta (a página: 24/09?)
 2000-0050,2000,Fase única,,3,2000-09-29,,Undeba,Jong Colombia,0,1,,,,,,,RSSSF,rsssf:nedant00:173,,
 2000-0051,2000,Fase única,,3,2000-09-29,,Sithoc,Victory Boys,1,1,,,,,,,RSSSF,rsssf:nedant00:174,,
 2000-0052,2000,Fase única,,3,2000-10-04,,Undeba,Jong Holland,1,0,,,,,,,RSSSF,rsssf:nedant00:181,,
-2000-0053,2000,Fase única,,3,,,Victory Boys,S.U.B.T.,2,1,,,,,,,RSSSF,rsssf:nedant00:184,,
-2000-0054,2000,Fase única,,3,,,Santa Cruz de Curaçao,Centro Dominguito,0,1,,,,,,,RSSSF,rsssf:nedant00:185,,
+2000-0053,2000,Fase única,,3,2000-10-07,,Victory Boys,S.U.B.T.,2,1,,,,,,,RSSSF,rsssf:nedant00:184,,data incerta (a página: 07/10?)
+2000-0054,2000,Fase única,,3,2000-10-07,,Santa Cruz de Curaçao,Centro Dominguito,0,1,,,,,,,RSSSF,rsssf:nedant00:185,,data incerta (a página: 07/10?)
 2000-0055,2000,Fase única,,3,2000-10-08,,Centro Barber,Hubentut Fortuna,2,0,,,,,,,RSSSF,rsssf:nedant00:188,,
 2000-0056,2000,Fase única,,3,2000-10-08,,Undeba,Sithoc,0,1,,,,,,,RSSSF,rsssf:nedant00:189,,
 2000-0057,2000,Fase única,,3,2000-10-08,,Jong Holland,Jong Colombia,1,0,,,,,,,RSSSF,rsssf:nedant00:191,,
@@ -489,8 +489,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0009,2001/02,Primeira fase,,2,,,Sithoc,Victory Boys,1,1,,,,,,,RSSSF,rsssf:nedant02:81,,outubro de 2001 (a página dá só o mês)
 2001-02-0010,2001/02,Primeira fase,,2,2001-10-21,,Jong Holland,S.U.B.T.,,,,,abd,,,,RSSSF,rsssf:nedant02:83,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0
 2001-02-0011,2001/02,Primeira fase,,2,2001-11-05,,Jong Holland,S.U.B.T.,2,1,,,,,,,RSSSF,rsssf:nedant02:85,,jogo repetido (o primeiro foi suspenso)
-2001-02-0012,2001/02,Primeira fase,,3,,,Centro Barber,Hubentut Fortuna,4,0,,,,,,,RSSSF,rsssf:nedant02:89,,
-2001-02-0013,2001/02,Primeira fase,,3,,,Jong Holland,Centro Dominguito,2,1,,,,,,,RSSSF,rsssf:nedant02:91,,
+2001-02-0012,2001/02,Primeira fase,,3,2001-10-24,,Centro Barber,Hubentut Fortuna,4,0,,,,,,,RSSSF,rsssf:nedant02:89,,data incerta (a página: 24/10?)
+2001-02-0013,2001/02,Primeira fase,,3,2001-10-31,,Jong Holland,Centro Dominguito,2,1,,,,,,,RSSSF,rsssf:nedant02:91,,data incerta (a página: 31/10?)
 2001-02-0014,2001/02,Primeira fase,,3,,,S.U.B.T.,Victory Boys,1,0,,,,,,,RSSSF,rsssf:nedant02:93,,novembro de 2001 (a página dá só o mês)
 2001-02-0015,2001/02,Primeira fase,,3,,,Santa Cruz de Curaçao,Sithoc,0,1,,,,,,,RSSSF,rsssf:nedant02:95,,inferred; novembro de 2001 (a página dá só o mês)
 2001-02-0016,2001/02,Primeira fase,,3,,,Undeba,Jong Colombia,1,1,,,,,,,RSSSF,rsssf:nedant02:96,,novembro de 2001 (a página dá só o mês)
@@ -514,14 +514,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0034,2001/02,Primeira fase,,7,2001-12-16,,S.U.B.T.,Santa Cruz de Curaçao,2,2,,,,,,,RSSSF,rsssf:nedant02:137,,
 2001-02-0035,2001/02,Primeira fase,,7,2001-12-19,,Santa Cruz de Curaçao,Victory Boys,2,1,,,,,,,RSSSF,rsssf:nedant02:140,,
 2001-02-0036,2001/02,Primeira fase,,7,2001-12-20,,Sithoc,Centro Dominguito,2,0,,,,,,,RSSSF,rsssf:nedant02:142,,
-2001-02-0037,2001/02,Primeira fase,,7,,,S.U.B.T.,Jong Colombia,0,1,,,,,,,RSSSF,rsssf:nedant02:144,,
-2001-02-0038,2001/02,Primeira fase,,7,,,Sithoc,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant02:147,,
-2001-02-0039,2001/02,Primeira fase,,7,,,Jong Colombia,Centro Dominguito,0,1,,,,,,,RSSSF,rsssf:nedant02:148,,
-2001-02-0040,2001/02,Primeira fase,,7,,,Santa Cruz de Curaçao,Hubentut Fortuna,1,0,,,,,,,RSSSF,rsssf:nedant02:149,,
-2001-02-0041,2001/02,Primeira fase,,7,,,Undeba,Victory Boys,0,1,,,,,,,RSSSF,rsssf:nedant02:150,,
+2001-02-0037,2001/02,Primeira fase,,7,2001-12-21,,S.U.B.T.,Jong Colombia,0,1,,,,,,,RSSSF,rsssf:nedant02:144,,data incerta (a página: 21/12?)
+2001-02-0038,2001/02,Primeira fase,,7,2002-01-06,,Sithoc,Jong Holland,2,0,,,,,,,RSSSF,rsssf:nedant02:147,,data incerta (a página: 06/01?)
+2001-02-0039,2001/02,Primeira fase,,7,2002-01-06,,Jong Colombia,Centro Dominguito,0,1,,,,,,,RSSSF,rsssf:nedant02:148,,data incerta (a página: 06/01?)
+2001-02-0040,2001/02,Primeira fase,,7,2002-01-06,,Santa Cruz de Curaçao,Hubentut Fortuna,1,0,,,,,,,RSSSF,rsssf:nedant02:149,,data incerta (a página: 06/01?)
+2001-02-0041,2001/02,Primeira fase,,7,2002-01-06,,Undeba,Victory Boys,0,1,,,,,,,RSSSF,rsssf:nedant02:150,,data incerta (a página: 06/01?)
 2001-02-0042,2001/02,Primeira fase,,7,2002-01-09,,Hubentut Fortuna,S.U.B.T.,0,1,,,,,,,RSSSF,rsssf:nedant02:153,,
 2001-02-0043,2001/02,Primeira fase,,7,2002-01-11,,Centro Dominguito,Centro Barber,2,2,,,,,,,RSSSF,rsssf:nedant02:155,,
-2001-02-0044,2001/02,Primeira fase,,7,,,Sithoc,Undeba,2,1,,,,,,,RSSSF,rsssf:nedant02:157,,inferred
+2001-02-0044,2001/02,Primeira fase,,7,2002-01-12,,Sithoc,Undeba,2,1,,,,,,,RSSSF,rsssf:nedant02:157,,inferred; data incerta (a página: 12/01?)
 2001-02-0045,2001/02,Primeira fase,,10,2002-01-20,,Sithoc,Hubentut Fortuna,1,1,,,,,,,RSSSF,rsssf:nedant02:160,,
 2001-02-0046,2001/02,Primeira fase,,10,2002-01-20,,Santa Cruz de Curaçao,S.U.B.T.,3,2,,,,,,,RSSSF,rsssf:nedant02:161,,
 2001-02-0047,2001/02,Primeira fase,,10,2002-01-20,,Centro Barber,Victory Boys,2,1,,,,,,,RSSSF,rsssf:nedant02:162,,
@@ -536,10 +536,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0056,2001/02,Primeira fase,,11,2002-02-17,,Victory Boys,Undeba,0,0,,,,,,,RSSSF,rsssf:nedant02:175,,
 2001-02-0057,2001/02,Primeira fase,,12,2002-02-20,,Jong Colombia,Victory Boys,2,0,,,,,,,RSSSF,rsssf:nedant02:179,,
 2001-02-0058,2001/02,Primeira fase,,12,2002-02-22,,Undeba,Sithoc,2,0,,,,,,,RSSSF,rsssf:nedant02:181,,
-2001-02-0059,2001/02,Primeira fase,,12,,,Centro Dominguito,Jong Holland,1,0,,,,,,,RSSSF,rsssf:nedant02:183,,
-2001-02-0060,2001/02,Primeira fase,,12,,,S.U.B.T.,Hubentut Fortuna,1,0,,,,,,,RSSSF,rsssf:nedant02:184,,
+2001-02-0059,2001/02,Primeira fase,,12,2002-02-24,,Centro Dominguito,Jong Holland,1,0,,,,,,,RSSSF,rsssf:nedant02:183,,data incerta (a página: 24/02?)
+2001-02-0060,2001/02,Primeira fase,,12,2002-02-24,,S.U.B.T.,Hubentut Fortuna,1,0,,,,,,,RSSSF,rsssf:nedant02:184,,data incerta (a página: 24/02?)
 2001-02-0061,2001/02,Primeira fase,,12,2002-02-27,,Centro Barber,Santa Cruz de Curaçao,4,0,,,,,,,RSSSF,rsssf:nedant02:186,,
-2001-02-0062,2001/02,Primeira fase,,13,,,Jong Holland,Hubentut Fortuna,4,0,,,,,,,RSSSF,rsssf:nedant02:190,,
+2001-02-0062,2001/02,Primeira fase,,13,2002-03-01,,Jong Holland,Hubentut Fortuna,4,0,,,,,,,RSSSF,rsssf:nedant02:190,,data incerta (a página: 01/03?)
 2001-02-0063,2001/02,Primeira fase,,13,2002-03-03,,S.U.B.T.,Undeba,0,0,,,,,,,RSSSF,rsssf:nedant02:192,,
 2001-02-0064,2001/02,Primeira fase,,13,2002-03-03,,Centro Barber,Centro Dominguito,4,2,,,,,,,RSSSF,rsssf:nedant02:193,,
 2001-02-0065,2001/02,Primeira fase,,13,2002-03-03,,Sithoc,Victory Boys,4,0,,,,,,,RSSSF,rsssf:nedant02:194,,
@@ -550,7 +550,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0070,2001/02,Primeira fase,,14,2002-03-09,,Hubentut Fortuna,Centro Barber,0,5,,,,,,,RSSSF,rsssf:nedant02:203,,
 2001-02-0071,2001/02,Primeira fase,,14,2002-03-09,,Jong Colombia,Undeba,1,1,,,,,,,RSSSF,rsssf:nedant02:204,,
 2001-02-0072,2001/02,Primeira fase,,15,2002-03-13,,Victory Boys,Centro Dominguito,2,0,,,,,,,RSSSF,rsssf:nedant02:208,,
-2001-02-0073,2001/02,Primeira fase,,15,,,Jong Colombia,Jong Holland,1,0,,,,,,,RSSSF,rsssf:nedant02:210,,
+2001-02-0073,2001/02,Primeira fase,,15,2002-03-15,,Jong Colombia,Jong Holland,1,0,,,,,,,RSSSF,rsssf:nedant02:210,,data incerta (a página: 15/03?)
 2001-02-0074,2001/02,Primeira fase,,15,2002-03-17,,Hubentut Fortuna,Santa Cruz de Curaçao,1,3,,,,,,,RSSSF,rsssf:nedant02:212,,
 2001-02-0075,2001/02,Primeira fase,,15,2002-03-17,,S.U.B.T.,Sithoc,1,0,,,,,,,RSSSF,rsssf:nedant02:213,,
 2001-02-0076,2001/02,Primeira fase,,15,2002-03-17,,Centro Barber,Undeba,0,0,,,,,,,RSSSF,rsssf:nedant02:214,,
@@ -579,7 +579,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0099,2001/02,Segunda fase,,3,2002-05-03,,Centro Barber,Sithoc,0,0,,,,,,,RSSSF,rsssf:nedant02:300,,
 2001-02-0100,2001/02,Segunda fase,,3,2002-05-05,,Jong Holland,Jong Colombia,1,0,,,,,,,RSSSF,rsssf:nedant02:302,,
 2001-02-0101,2001/02,Segunda fase,,4,2002-05-09,,Jong Colombia,Sithoc,0,0,,,,,,,RSSSF,rsssf:nedant02:306,,
-2001-02-0102,2001/02,Segunda fase,,4,,,S.U.B.T.,Jong Holland,0,3,,,,,,,RSSSF,rsssf:nedant02:308,,
+2001-02-0102,2001/02,Segunda fase,,4,2002-05-10,,S.U.B.T.,Jong Holland,0,3,,,,,,,RSSSF,rsssf:nedant02:308,,data incerta (a página: 10/05?)
 2001-02-0103,2001/02,Segunda fase,,4,2002-05-15,,Undeba,Centro Barber,2,4,,,,,,,RSSSF,rsssf:nedant02:310,,
 2001-02-0104,2001/02,Segunda fase,,5,2002-05-16,,S.U.B.T.,Sithoc,3,0,,,,,,,RSSSF,rsssf:nedant02:314,,
 2001-02-0105,2001/02,Segunda fase,,5,2002-05-19,,Centro Barber,Jong Colombia,5,0,,,,,,,RSSSF,rsssf:nedant02:316,,
@@ -655,7 +655,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0062,2002/03,Primeira fase,,13,2003-02-12,,Inter Willemstad,Centro Barber,0,1,,,,,,,RSSSF,rsssf:nedant03:176,,
 2002-03-0063,2002/03,Primeira fase,,13,2003-02-15,,S.U.B.T.,Victory Boys,1,1,,,,,,,RSSSF,rsssf:nedant03:178,,
 2002-03-0064,2002/03,Primeira fase,,13,2003-02-19,,Sithoc,Centro Dominguito,2,0,,,,,,,RSSSF,rsssf:nedant03:180,,
-2002-03-0065,2002/03,Primeira fase,,13,,,Santa Cruz de Curaçao,Undeba,1,1,,,,,,,RSSSF,rsssf:nedant03:182,,
+2002-03-0065,2002/03,Primeira fase,,13,2003-02-20,,Santa Cruz de Curaçao,Undeba,1,1,,,,,,,RSSSF,rsssf:nedant03:182,,data incerta (a página: 20/02?)
 2002-03-0066,2002/03,Primeira fase,,14,2003-03-09,,Victory Boys,Centro Barber,1,0,,,,,,,RSSSF,rsssf:nedant03:186,,
 2002-03-0067,2002/03,Primeira fase,,14,2003-03-09,,S.U.B.T.,Santa Cruz de Curaçao,1,0,,,,,,,RSSSF,rsssf:nedant03:187,,
 2002-03-0068,2002/03,Primeira fase,,14,2003-03-12,,Inter Willemstad,Jong Colombia,0,3,,,,,,,RSSSF,rsssf:nedant03:189,,
@@ -678,7 +678,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0085,2002/03,Primeira fase,,17,2003-04-23,,S.U.B.T.,Undeba,0,1,,,,,,,RSSSF,rsssf:nedant03:227,,
 2002-03-0086,2002/03,Primeira fase,,18,2003-04-13,,Jong Holland,Santa Cruz de Curaçao,1,1,,,,,,,RSSSF,rsssf:nedant03:231,,
 2002-03-0087,2002/03,Primeira fase,,18,2003-04-16,,Inter Willemstad,Centro Dominguito,2,0,,,,,,,RSSSF,rsssf:nedant03:233,,
-2002-03-0088,2002/03,Primeira fase,,18,,,Undeba,Victory Boys,2,2,,,,,,,RSSSF,rsssf:nedant03:235,,
+2002-03-0088,2002/03,Primeira fase,,18,2003-04-19,,Undeba,Victory Boys,2,2,,,,,,,RSSSF,rsssf:nedant03:235,,data incerta (a página: 19/04?)
 2002-03-0089,2002/03,Primeira fase,,18,2003-04-25,,Sithoc,Jong Colombia,1,0,,,,,,,RSSSF,rsssf:nedant03:237,,
 2002-03-0090,2002/03,Primeira fase,,18,2003-04-27,,Centro Barber,S.U.B.T.,1,0,,,,,,,RSSSF,rsssf:nedant03:239,,
 2002-03-0091,2002/03,Segunda fase,,1,2003-05-04,,Centro Barber,Sithoc,3,0,,,,,,,RSSSF,rsssf:nedant03:274,,
@@ -699,7 +699,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0106,2002/03,Fase final,,1,2003-06-08,,Centro Barber,Undeba,2,0,,,,,,,RSSSF,rsssf:nedant03:335,,
 2002-03-0107,2002/03,Fase final,,1,2003-06-11,,Sithoc,Jong Colombia,0,1,,,,,,,RSSSF,rsssf:nedant03:337,,
 2002-03-0108,2002/03,Fase final,,2,2003-06-15,,Centro Barber,Sithoc,2,0,,,,,,,RSSSF,rsssf:nedant03:341,,
-2002-03-0109,2002/03,Fase final,,3,,,Sithoc,Undeba,2,0,,,,,,,RSSSF,rsssf:nedant03:347,,
+2002-03-0109,2002/03,Fase final,,3,2003-06-22,,Sithoc,Undeba,2,0,,,,,,,RSSSF,rsssf:nedant03:347,,data incerta (a página: 22/06?)
 2002-03-0110,2002/03,Fase final,,3,2003-06-25,,Centro Barber,Jong Colombia,1,2,,,,,,,RSSSF,rsssf:nedant03:349,,
 2002-03-0111,2002/03,Final,,,2003-06-29,,Centro Barber,Jong Colombia,1,0,,,,,,,RSSSF,rsssf:nedant03:359,,
 2003-04-0001,2003/04,Primeira fase,,1,2003-10-17,,Centro Barber,Victory Boys,0,0,,,,,,,RSSSF,rsssf:nedant04:72,,
@@ -786,7 +786,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0082,2003/04,Primeira fase,,17,2004-04-03,,Jong Holland,S.U.B.T.,0,2,,,,,,,RSSSF,rsssf:nedant04:250,,
 2003-04-0083,2003/04,Primeira fase,,17,2004-04-04,,Jong Colombia,Undeba,0,1,,,,,,,RSSSF,rsssf:nedant04:252,,
 2003-04-0084,2003/04,Primeira fase,,17,2004-04-04,,Sithoc,Victory Boys,1,1,,,,,,,RSSSF,rsssf:nedant04:253,,
-2003-04-0085,2003/04,Primeira fase,,18,,,Jong Holland,Inter Willemstad,0,0,,,,,,,RSSSF,rsssf:nedant04:258,,inferred
+2003-04-0085,2003/04,Primeira fase,,18,,,Jong Holland,Inter Willemstad,0,0,,,,,,,RSSSF,rsssf:nedant04:258,,"inferred; data provável 02/04/2004 (a página põe ""?""; sem data: o Inter teria 2 jogos no dia)"
 2003-04-0086,2003/04,Primeira fase,,18,2004-04-16,,Centro Barber,Jong Colombia,4,1,,,,,,,RSSSF,rsssf:nedant04:262,,
 2003-04-0087,2003/04,Primeira fase,,18,2004-04-18,,Undeba,Sithoc,0,1,,,,,,,RSSSF,rsssf:nedant04:265,,inferred
 2003-04-0088,2003/04,Primeira fase,,18,2004-04-21,,Victory Boys,Centro Barber,3,4,,,,,,,RSSSF,rsssf:nedant04:267,,
@@ -1035,8 +1035,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0036,2006/07,Primeira fase,,8,2007-01-17,,Centro Barber,Vesta,2,1,,,,,,,RSSSF,rsssf:nedant07:155,,
 2006-07-0037,2006/07,Primeira fase,,8,2007-01-18,,Hubentut Fortuna,Jong Colombia,4,1,,,,,,,RSSSF,rsssf:nedant07:157,,
 2006-07-0038,2006/07,Primeira fase,,8,2007-01-20,,Jong Holland,Sithoc,1,0,,,,,,,RSSSF,rsssf:nedant07:159,,inferred
-2006-07-0039,2006/07,Primeira fase,,8,,,S.U.B.T.,Undeba,0,7,,,,,,,RSSSF,rsssf:nedant07:161,,
-2006-07-0040,2006/07,Primeira fase,,8,,,Victory Boys,Centro Dominguito,0,0,,,,,,,RSSSF,rsssf:nedant07:162,,inferred
+2006-07-0039,2006/07,Primeira fase,,8,2007-01-21,,S.U.B.T.,Undeba,0,7,,,,,,,RSSSF,rsssf:nedant07:161,,data incerta (a página: 21/01?)
+2006-07-0040,2006/07,Primeira fase,,8,2007-01-21,,Victory Boys,Centro Dominguito,0,0,,,,,,,RSSSF,rsssf:nedant07:162,,inferred; data incerta (a página: 21/01?)
 2006-07-0041,2006/07,Primeira fase,,9,2007-01-24,,Jong Colombia,Vesta,1,0,,,,,,,RSSSF,rsssf:nedant07:166,,
 2006-07-0042,2006/07,Primeira fase,,9,2007-01-25,,Centro Dominguito,S.U.B.T.,4,0,,,,,,,RSSSF,rsssf:nedant07:168,,
 2006-07-0043,2006/07,Primeira fase,,9,2007-01-26,,Hubentut Fortuna,Jong Holland,4,1,,,,,,,RSSSF,rsssf:nedant07:170,,

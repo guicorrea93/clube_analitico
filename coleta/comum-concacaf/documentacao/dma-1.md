@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1345 (1303 com placar); **gols:** 5048; **gols com autor:** 1 (0%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 61 edições; **tabelas publicadas guardadas para conferência:** 312 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga nacional de Dominica (Division I até 1987; Premier League depois) de 1958 a 2026, uma edição por título da lista de campeões da RSSSF (59 títulos; 1985 dividido entre Kensborough United e Harlem Bombers), e 1975, 2017/18 e 2021, abandonados sem campeão. Até 2011/12 quase só o campeão, a tabela ou os jogos conhecidos; de 2012/13 em diante os jogos rodada a rodada das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -55,11 +55,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1950s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1960s | 9 | 127 | 80% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 147 | 51% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 7 | 37 | 84% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 147 | 56% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 7 | 37 | 89% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 2 | 50% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 11 | 74 | 82% | 0% | 35% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 8 | 442 | 98% | 0% | 64% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 11 | 74 | 86% | 0% | 35% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 8 | 442 | 99% | 0% | 64% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 516 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -418,7 +418,7 @@ Registradas em `coleta/dma-1/explicacoes.py`; cada uma também aparece no relat�
 - **2016/17:** o Kensbro foi suspenso depois de três W.O. seguidos e perdeu os outros jogos por W.O. ("awarded 3-0"); Pointe Michel x Bombers (7/1) não foi jogado ("postponed due to colour clash uniforms") e depois foi dado ao Pointe Michel
 - **2017/18:** campeonato abandonado depois de 4 rodadas (os estragos do furacão Maria): a classificação é a tabela da página; o "[C]" da tabela marca o campeão anterior (Dublanc), não um título
 - **2018/19:** a tabela final não fecha com os jogos em 9 clubes, todos nos gols dos "bt"/"lt" (a página diz só quem venceu; a tabela conta os gols, que não se sabem); os dois empates sem placar ("Exodus drw Wacky Rollers" e "South East drw Bath Estate") entram como empate sem placar conhecido (contam o empate, sem gols; revisão de 24/12, DMA1-002)
-- **2018/19:** 4 jogos com a data com interrogação na página ("[Sep 2?]", "[Sep 16?]", "[Sep 22?]", "[Sep 29?]") ficam sem data (a data incerta não vale, RC5-059), com a data provável na observação; o ogol dá as mesmas datas (DMA1-007)
+- **2018/19:** 4 jogos com a data com interrogação na página ("[Sep 2?]", "[Sep 16?]", "[Sep 22?]", "[Sep 29?]") ficam com o dia e a nota "data incerta" (D-246, 26/12; antes ficavam sem data, RC5-059); o ogol dá as mesmas datas (DMA1-007)
 - **2018/19:** Wacky Rollers x Bath Estate não foi jogado ("presumably not refixtured"): os dois ficam com 17 jogos; Soca Strikers x Harlem United (16/2) foi abandonado com 2-1 e completado em 28/3 (fica o placar final, 2-1)
 - **2020:** a página "2019/20" ("Premier League 2020", de janeiro a outubro de 2020, com a parada da covid-19); aqui "2020", como a lista
 - **2021:** campeonato abandonado (lista: "abandoned"): a classificação é a tabela da parada ("Table at abandonment"); o "[C]" da tabela marca o campeão anterior (Sagicor South East), não o de 2021
@@ -493,12 +493,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades decididas em 24/12: Bottlers Saint Joseph (1987-88) e Starrin and Sons St. Joseph (2009/10) = Kubuli All Stars, com a observação (D-215 A). A confirmar: Guinness Stars x Blue Stars (a Mackeson de 1986 tem um 'Guinness Blue Stars'); Superwoods United (Dublanc, vice de 1999) x Dublanc FC; JD Rocks x Black Rocks; o 'Portsmouth' de 1978 x Portsmouth Bombers. Ficaram fora a 2022 ('not held', só a Patrick John's Cup), 1980 (fora da lista), a 2010/11 (até haver 2ª fonte do título do Bombers; D-216 A), as copas e as divisões de baixo.
 - 2012/13: o mando vem do ogol (22 jogos trocados, com a observação). Aberto (parte do DMA1-011): Aicons x Wacky Rollers de 23/09/2012, que o ogol põe em 02/09: não casa com segurança e fica a ordem da página. Nas outras edições com jogos, o mando é nominal (a ordem da página).
 - ogol: a liga está em /competicao/liga-dominica/2630 (a edição de 2026 é /edicao/liga-dominica-2026/212927), com rótulos de ano deslocados ('1964-65', '1980-81') e edições soltas ('premier-league-2014-2015', 'premier-league-2020', 'dominica-premier-league-2012'): só para os escudos, baixado pelo baixar_ogol.py (46 temporadas, 1964/65 a 2025, em data/cache/ogol-dma-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/dma-1.md`):
-
-- RC5-189 (baixa) B classificação (ordem da tabela) — 1972: domi72: 5.Halcyon (Goodwill) e 6.Paragons (Roseau) (tabelas_publicadas.csv do pacote igual); o importar.py reordena por pontos e saldo com o gol em branco valendo 0 (linhas 235/246) | SUGESTÃO: 5 Halcyon e 6 Paragons, na
-- RC5-190 (baixa) C jogos (repetido) — 2016/17: domi2017:197 e :203 (fonte_id do pacote): '[Jan 7] Pointe Michel n/p Bombers [postponed due to colour clash uniforms]' e '[Feb 12] Pointe Michel awd Bombers [awarded 3-0; Bombers dns]': é o mesmo jogo, adiado e depois da
-- RC5-191 (baixa) C jogos (mando) — 2012/13: o ogol do cache (data/cache/ogol-dma-1/65759.json) também tem 23 pares com o mesmo mando duas vezes (ex.: Wacky Rollers em casa contra o Aicons em 02/09/2012 e 20/03/2013; revisao/RC6/CC15/mando_ogol_saida.txt), e a Domi
 
 ## 10. Arquivos e comandos
 

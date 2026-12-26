@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1259 (1242 com placar); **gols:** 4696; **gols com autor:** 379 (8%); **cartões:** 0.
 - **Clubes:** 15; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 318 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga da B.V.B. (Bonairiaanse Voetbal Bond; F.F.B., Federashon di Futbòl Bonairiano, desde 1988) de 1960/61 a 2024/25, uma edição por título oficial da lista de campeões da RSSSF (51 títulos, com o vice desde 1967/68), e 2019/20, abandonado sem campeão (covid-19). Até 2012 muitos anos só com o campeão (e o vice), só com a tabela ou com parte dos jogos; de 1967 a 2010 a liga está nas páginas das Antilhas Holandesas; de 2003/04 em diante (menos 2004/05 e 2012) os jogos da RSSSF, rodada a rodada. Ficam de fora os três torneios de transição (2000/01, 2002/03 e 2005/06), a liga dissidente da FDF de 2008 e a 2025/26, suspensa sem campeão.
 
 ## 2. Edições, fontes e regras
@@ -53,11 +53,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1960s | 8 | 19 | 74% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 8 | 14 | 71% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 8 | 19 | 89% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 8 | 14 | 79% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 8 | 3 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 6 | 321 | 92% | 0% | 90% | 0% | 0% | 0% | 35% | 0.0 |
+| 2000s | 6 | 321 | 93% | 0% | 90% | 0% | 0% | 0% | 35% | 0.0 |
 | 2010s | 9 | 627 | 99% | 0% | 77% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 274 | 100% | 0% | 99% | 0% | 0% | 0% | 1% | 0.0 |
 

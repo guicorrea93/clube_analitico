@@ -1069,12 +1069,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0094,2000/01,Apertura,,16,2000-12-03,,Cartaginés,Santos de Guápiles,2,1,,,,,,,RSSSF,rsssf:cos01:188,,
 2000-01-0095,2000/01,Apertura,,16,2000-12-03,,Carmelita,Municipal Puntarenas,1,1,,,,,,,RSSSF,rsssf:cos01:189,,
 2000-01-0096,2000/01,Apertura,,16,2000-12-21,,San Carlos,Alajuelense,1,1,,,,,,,RSSSF,rsssf:cos01:191,,
-2000-01-0097,2000/01,Apertura,,17,,,Alajuelense,Santa Bárbara,2,0,,,,,,,RSSSF,rsssf:cos01:194,,
-2000-01-0098,2000/01,Apertura,,17,,,Osa,Saprissa,1,3,,,,,,,RSSSF,rsssf:cos01:195,,
-2000-01-0099,2000/01,Apertura,,17,,,Herediano,Cartaginés,2,0,,,,,,,RSSSF,rsssf:cos01:196,,
-2000-01-0100,2000/01,Apertura,,17,,,Santos de Guápiles,Carmelita,0,3,,,,,,,RSSSF,rsssf:cos01:197,,
-2000-01-0101,2000/01,Apertura,,17,,,Municipal Puntarenas,San Carlos,0,0,,,,,,,RSSSF,rsssf:cos01:198,,
-2000-01-0102,2000/01,Apertura,,17,,,Pérez Zeledón,Limonense,1,2,,,,,,,RSSSF,rsssf:cos01:199,,
+2000-01-0097,2000/01,Apertura,,17,2000-12-06,,Alajuelense,Santa Bárbara,2,0,,,,,,,RSSSF,rsssf:cos01:194,,data incerta (a página: 06/12?)
+2000-01-0098,2000/01,Apertura,,17,2000-12-06,,Osa,Saprissa,1,3,,,,,,,RSSSF,rsssf:cos01:195,,data incerta (a página: 06/12?)
+2000-01-0099,2000/01,Apertura,,17,2000-12-06,,Herediano,Cartaginés,2,0,,,,,,,RSSSF,rsssf:cos01:196,,data incerta (a página: 06/12?)
+2000-01-0100,2000/01,Apertura,,17,2000-12-06,,Santos de Guápiles,Carmelita,0,3,,,,,,,RSSSF,rsssf:cos01:197,,data incerta (a página: 06/12?)
+2000-01-0101,2000/01,Apertura,,17,2000-12-06,,Municipal Puntarenas,San Carlos,0,0,,,,,,,RSSSF,rsssf:cos01:198,,data incerta (a página: 06/12?)
+2000-01-0102,2000/01,Apertura,,17,2000-12-06,,Pérez Zeledón,Limonense,1,2,,,,,,,RSSSF,rsssf:cos01:199,,data incerta (a página: 06/12?)
 2000-01-0103,2000/01,Apertura,,18,2000-12-10,,Santos de Guápiles,Alajuelense,1,2,,,,,,,RSSSF,rsssf:cos01:202,,
 2000-01-0104,2000/01,Apertura,,18,2000-12-10,,San Carlos,Osa,3,1,,,,,,,RSSSF,rsssf:cos01:203,,
 2000-01-0105,2000/01,Apertura,,18,2000-12-10,,Municipal Puntarenas,Herediano,1,2,,,,,,,RSSSF,rsssf:cos01:204,,
@@ -1651,11 +1651,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0179,2002/03,Clausura,,8,,,Santos de Guápiles,San Carlos,0,0,,,,,,,RSSSF,rsssf:cos03:343,,
 2002-03-0180,2002/03,Clausura,,8,,,Osa,Municipal Liberia,1,0,,,,,,,RSSSF,rsssf:cos03:344,,
 2002-03-0181,2002/03,Clausura,,9,,,Alajuelense,Municipal Liberia,3,1,,,,,,,RSSSF,rsssf:cos03:348,,
-2002-03-0182,2002/03,Clausura,,9,,,Carmelita,Cartaginés,1,4,,,,,,,RSSSF,rsssf:cos03:350,,
-2002-03-0183,2002/03,Clausura,,9,,,Pérez Zeledón,Herediano,2,0,,,,,,,RSSSF,rsssf:cos03:351,,
-2002-03-0184,2002/03,Clausura,,9,,,San Carlos,Saprissa,0,1,,,,,,,RSSSF,rsssf:cos03:352,,
-2002-03-0185,2002/03,Clausura,,9,,,Santa Bárbara,Osa,2,1,,,,,,,RSSSF,rsssf:cos03:353,,
-2002-03-0186,2002/03,Clausura,,9,,,Guanacasteca,Santos de Guápiles,1,1,,,,,,,RSSSF,rsssf:cos03:354,,
+2002-03-0182,2002/03,Clausura,,9,2003-03-23,,Carmelita,Cartaginés,1,4,,,,,,,RSSSF,rsssf:cos03:350,,data incerta (a página: 23/03?)
+2002-03-0183,2002/03,Clausura,,9,2003-03-23,,Pérez Zeledón,Herediano,2,0,,,,,,,RSSSF,rsssf:cos03:351,,data incerta (a página: 23/03?)
+2002-03-0184,2002/03,Clausura,,9,2003-03-23,,San Carlos,Saprissa,0,1,,,,,,,RSSSF,rsssf:cos03:352,,data incerta (a página: 23/03?)
+2002-03-0185,2002/03,Clausura,,9,2003-03-23,,Santa Bárbara,Osa,2,1,,,,,,,RSSSF,rsssf:cos03:353,,data incerta (a página: 23/03?)
+2002-03-0186,2002/03,Clausura,,9,2003-03-23,,Guanacasteca,Santos de Guápiles,1,1,,,,,,,RSSSF,rsssf:cos03:354,,data incerta (a página: 23/03?)
 2002-03-0187,2002/03,Clausura,,10,,,Saprissa,Guanacasteca,2,2,,,,,,,RSSSF,rsssf:cos03:357,,
 2002-03-0188,2002/03,Clausura,,10,,,Herediano,San Carlos,0,1,,,,,,,RSSSF,rsssf:cos03:358,,
 2002-03-0189,2002/03,Clausura,,10,,,Alajuelense,Osa,3,1,,,,,,,RSSSF,rsssf:cos03:359,,
@@ -1754,7 +1754,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0018,2003/04,Apertura,,3,2003-08-31,,Carmelita,San Carlos,2,0,,,,,,,RSSSF,rsssf:cos04:62,,
 2003-04-0019,2003/04,Apertura,,4,2003-09-03,,Herediano,Municipal Liberia,2,1,,,,,,,RSSSF,rsssf:cos04:66,,
 2003-04-0020,2003/04,Apertura,,4,2003-09-06,,San Carlos,Santa Bárbara,1,1,,,,,,,RSSSF,rsssf:cos04:68,,
-2003-04-0021,2003/04,Apertura,,4,,,Ramonense,Carmelita,3,0,,,,,,,RSSSF,rsssf:cos04:69,,Sep 7?
+2003-04-0021,2003/04,Apertura,,4,2003-09-07,,Ramonense,Carmelita,3,0,,,,,,,RSSSF,rsssf:cos04:69,,data incerta (a página: 07/09?)
 2003-04-0022,2003/04,Apertura,,4,2003-09-07,,Guanacasteca,Pérez Zeledón,1,2,,,,,,,RSSSF,rsssf:cos04:71,,
 2003-04-0023,2003/04,Apertura,,4,2003-09-17,,Saprissa,Santos de Guápiles,2,1,,,,,,,RSSSF,rsssf:cos04:73,,
 2003-04-0024,2003/04,Apertura,,4,2003-09-17,,Alajuelense,Cartaginés,3,0,,,awd,,,,RSSSF,rsssf:cos04:74,,decidido fora de campo; awarded 3-0; abandoned at 1-1 in 34'
@@ -1799,7 +1799,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0063,2003/04,Apertura,,11,2003-10-26,,Guanacasteca,Santa Bárbara,0,0,,,,,,,RSSSF,rsssf:cos04:142,,
 2003-04-0064,2003/04,Apertura,,11,2003-10-26,,Saprissa,Ramonense,2,0,,,,,,,RSSSF,rsssf:cos04:143,,
 2003-04-0065,2003/04,Apertura,,11,2003-11-05,,Cartaginés,Municipal Liberia,2,1,,,,,,,RSSSF,rsssf:cos04:145,,
-2003-04-0066,2003/04,Apertura,,11,,,Herediano,San Carlos,1,0,,,,,,,RSSSF,rsssf:cos04:147,,
+2003-04-0066,2003/04,Apertura,,11,,,Herediano,San Carlos,1,0,,,,,,,RSSSF,rsssf:cos04:147,,"data provável 03/12/2003 (a página põe ""?""; sem data: o Herediano teria 2 jogos no dia)"
 2003-04-0067,2003/04,Apertura,,12,2003-11-02,,Cartaginés,Santos de Guápiles,0,0,,,,,,,RSSSF,rsssf:cos04:151,,
 2003-04-0068,2003/04,Apertura,,12,2003-11-02,,Guanacasteca,Municipal Liberia,1,0,,,,,,,RSSSF,rsssf:cos04:152,,
 2003-04-0069,2003/04,Apertura,,12,2003-11-02,,Herediano,Ramonense,1,1,,,,,,,RSSSF,rsssf:cos04:153,,
@@ -1816,8 +1816,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0080,2003/04,Apertura,,14,,,Ramonense,Pérez Zeledón,1,0,,,,,,,RSSSF,rsssf:cos04:172,,data entre 15/11/2003 e 16/11/2003 (a página dá só o intervalo)
 2003-04-0081,2003/04,Apertura,,14,,,Saprissa,Municipal Liberia,5,1,,,,,,,RSSSF,rsssf:cos04:173,,data entre 15/11/2003 e 16/11/2003 (a página dá só o intervalo)
 2003-04-0082,2003/04,Apertura,,14,,,San Carlos,Carmelita,0,2,,,,,,,RSSSF,rsssf:cos04:174,,data entre 15/11/2003 e 16/11/2003 (a página dá só o intervalo)
-2003-04-0083,2003/04,Apertura,,14,,,Alajuelense,Santos de Guápiles,1,1,,,,,,,RSSSF,rsssf:cos04:176,later,
-2003-04-0084,2003/04,Apertura,,14,,,Herediano,Santa Bárbara,0,1,,,,,,,RSSSF,rsssf:cos04:178,,
+2003-04-0083,2003/04,Apertura,,14,2003-12-03,,Alajuelense,Santos de Guápiles,1,1,,,,,,,RSSSF,rsssf:cos04:176,later,data incerta (a página: 03/12?)
+2003-04-0084,2003/04,Apertura,,14,,,Herediano,Santa Bárbara,0,1,,,,,,,RSSSF,rsssf:cos04:178,,"data provável 03/12/2003 (a página põe ""?""; sem data: o Herediano teria 2 jogos no dia)"
 2003-04-0085,2003/04,Apertura,,15,,,Santa Bárbara,San Carlos,1,2,,,,,,,RSSSF,rsssf:cos04:182,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
 2003-04-0086,2003/04,Apertura,,15,,,Carmelita,Ramonense,4,1,,,,,,,RSSSF,rsssf:cos04:183,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
 2003-04-0087,2003/04,Apertura,,15,,,Pérez Zeledón,Guanacasteca,0,1,,,,,,,RSSSF,rsssf:cos04:184,,data entre 22/11/2003 e 23/11/2003 (a página dá só o intervalo)
@@ -1841,12 +1841,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0105,2003/04,Apertura,,18,,,Saprissa,Alajuelense,4,1,,,,,,,RSSSF,rsssf:cos04:211,,data entre 06/12/2003 e 07/12/2003 (a página dá só o intervalo)
 2003-04-0106,2003/04,Apertura,,18,,,Carmelita,Municipal Liberia,2,2,,,,,,,RSSSF,rsssf:cos04:212,,data entre 06/12/2003 e 07/12/2003 (a página dá só o intervalo)
 2003-04-0107,2003/04,Apertura,,18,,,Herediano,Guanacasteca,2,0,,,,,,,RSSSF,rsssf:cos04:213,,data entre 06/12/2003 e 07/12/2003 (a página dá só o intervalo)
-2003-04-0108,2003/04,Apertura,,19,,,Guanacasteca,San Carlos,1,1,,,,,,,RSSSF,rsssf:cos04:216,,
-2003-04-0109,2003/04,Apertura,,19,,,Municipal Liberia,Santa Bárbara,1,0,,,,,,,RSSSF,rsssf:cos04:217,,
-2003-04-0110,2003/04,Apertura,,19,,,Cartaginés,Ramonense,0,1,,,,,,,RSSSF,rsssf:cos04:218,,
-2003-04-0111,2003/04,Apertura,,19,,,Alajuelense,Herediano,1,1,,,,,,,RSSSF,rsssf:cos04:219,,
-2003-04-0112,2003/04,Apertura,,19,,,Santos de Guápiles,Carmelita,0,0,,,,,,,RSSSF,rsssf:cos04:220,,
-2003-04-0113,2003/04,Apertura,,19,,,Pérez Zeledón,Saprissa,1,2,,,,,,,RSSSF,rsssf:cos04:221,,
+2003-04-0108,2003/04,Apertura,,19,2003-12-10,,Guanacasteca,San Carlos,1,1,,,,,,,RSSSF,rsssf:cos04:216,,data incerta (a página: 10/12?)
+2003-04-0109,2003/04,Apertura,,19,2003-12-10,,Municipal Liberia,Santa Bárbara,1,0,,,,,,,RSSSF,rsssf:cos04:217,,data incerta (a página: 10/12?)
+2003-04-0110,2003/04,Apertura,,19,2003-12-10,,Cartaginés,Ramonense,0,1,,,,,,,RSSSF,rsssf:cos04:218,,data incerta (a página: 10/12?)
+2003-04-0111,2003/04,Apertura,,19,2003-12-10,,Alajuelense,Herediano,1,1,,,,,,,RSSSF,rsssf:cos04:219,,data incerta (a página: 10/12?)
+2003-04-0112,2003/04,Apertura,,19,2003-12-10,,Santos de Guápiles,Carmelita,0,0,,,,,,,RSSSF,rsssf:cos04:220,,data incerta (a página: 10/12?)
+2003-04-0113,2003/04,Apertura,,19,2003-12-10,,Pérez Zeledón,Saprissa,1,2,,,,,,,RSSSF,rsssf:cos04:221,,data incerta (a página: 10/12?)
 2003-04-0114,2003/04,Apertura,,20,,,Municipal Liberia,Pérez Zeledón,2,1,,,,,,,RSSSF,rsssf:cos04:225,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
 2003-04-0115,2003/04,Apertura,,20,,,Santa Bárbara,Santos de Guápiles,2,2,,,,,,,RSSSF,rsssf:cos04:226,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)
 2003-04-0116,2003/04,Apertura,,20,,,Ramonense,Guanacasteca,3,0,,,,,,,RSSSF,rsssf:cos04:227,,data entre 13/12/2003 e 14/12/2003 (a página dá só o intervalo)

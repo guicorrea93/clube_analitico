@@ -65,27 +65,27 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0017,2009/10,Fase única,,5,2009-12-20,,Bears FC,United FC,6,1,,,,,,,RSSSF,rsssf:bahama2010:79,,
 2009-10-0018,2009/10,Fase única,,5,2009-12-20,,Cavalier FC,University of the Bahamas FC,1,0,,,,,,,RSSSF,rsssf:bahama2010:80,,
 2009-10-0019,2009/10,Fase única,,5,2010-01-03,,Sharks FC,FC Nassau,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:82,,vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0020,2009/10,Fase única,,5,2010-01-03,,Lyford Cay FC,Baha Juniors FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:83,,vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0020,2009/10,Fase única,,5,2010-01-03,,Lyford Cay FC,Baha Juniors FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:83,,"vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu, com a nota ""[5-0 or 6-1]"")"
 2009-10-0021,2009/10,Fase única,,5,2010-01-06,,FC Nassau,Dynamos FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:101,,vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0022,2009/10,Fase única,,5,2010-01-10,,Baha Juniors FC,Cavalier FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:103,,vitória do Baha Juniors FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0022,2009/10,Fase única,,5,2010-01-10,,Baha Juniors FC,Cavalier FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:103,,"vitória do Baha Juniors FC sem placar conhecido (a página diz só quem venceu, com a nota ""[2-1 or 1-0]"")"
 2009-10-0023,2009/10,Fase única,,5,2010-01-10,,University of the Bahamas FC,Sharks FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:104,,vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0024,2009/10,Fase única,,5,2010-01-13,,United FC,Lyford Cay FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:106,,vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0024,2009/10,Fase única,,5,2010-01-13,,United FC,Lyford Cay FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:106,,"vitória do Lyford Cay FC sem placar conhecido (a página diz só quem venceu, com a nota ""[2-4 or 1-3]"")"
 2009-10-0025,2009/10,Fase única,,5,2010-01-17,,United FC,Cavalier FC,,,,,emp,,,,RSSSF,rsssf:bahama2010:109,,empate sem placar conhecido (a página diz só drw); 3-3 or 4-4
 2009-10-0026,2009/10,Fase única,,5,2010-01-17,,Dynamos FC,University of the Bahamas FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:110,,vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)
 2009-10-0027,2009/10,Fase única,,5,2010-01-20,,Bears FC,Cavalier FC,8,0,,,,,,,RSSSF,rsssf:bahama2010:113,,
 2009-10-0028,2009/10,Fase única,,5,2010-01-24,,Lyford Cay FC,Bears FC,1,1,,,,,,,RSSSF,rsssf:bahama2010:116,,
 2009-10-0029,2009/10,Fase única,,5,2010-01-24,,University of the Bahamas FC,FC Nassau,2,3,,,,,,,RSSSF,rsssf:bahama2010:117,,
-2009-10-0030,2009/10,Fase única,,5,2010-01-27,,Sharks FC,Baha Juniors FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:134,,vitória do Sharks FC sem placar conhecido (a página diz só quem venceu)
-2009-10-0031,2009/10,Fase única,,5,2010-02-03,,Baha Juniors FC,Dynamos FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:137,,vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0030,2009/10,Fase única,,5,2010-01-27,,Sharks FC,Baha Juniors FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:134,,"vitória do Sharks FC sem placar conhecido (a página diz só quem venceu, com a nota ""[1-0, 2-0, 3-0 or 4-0]"")"
+2009-10-0031,2009/10,Fase única,,5,2010-02-03,,Baha Juniors FC,Dynamos FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:137,,"vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu, com a nota ""[0-6, 0-5, 0-4 or 0-3]"")"
 2009-10-0032,2009/10,Fase única,,5,2010-02-10,,Cavalier FC,Lyford Cay FC,1,1,,,,,,,RSSSF,rsssf:bahama2010:139,,
-2009-10-0033,2009/10,Fase única,,5,2010-02-14,,FC Nassau,Baha Juniors FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:142,,vitória do FC Nassau sem placar conhecido (a página diz só quem venceu)
-2009-10-0034,2009/10,Fase única,,5,2010-02-14,,Sharks FC,Bears FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:143,,vitória do Bears FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0033,2009/10,Fase única,,5,2010-02-14,,FC Nassau,Baha Juniors FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:142,,"vitória do FC Nassau sem placar conhecido (a página diz só quem venceu, com a nota ""[5-0, 4-0, 3-0 or 2-0]"")"
+2009-10-0034,2009/10,Fase única,,5,2010-02-14,,Sharks FC,Bears FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:143,,"vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota ""[3-12, 2-12, 1-12 or 0-12]"")"
 2009-10-0035,2009/10,Fase única,,5,2010-02-17,,Dynamos FC,Lyford Cay FC,0,1,,,,,,,RSSSF,rsssf:bahama2010:149,,
 2009-10-0036,2009/10,Fase única,,5,2010-02-24,,United FC,University of the Bahamas FC,1,1,,,,,,,RSSSF,rsssf:bahama2010:151,,
 2009-10-0037,2009/10,Fase única,,5,2010-02-28,,Cavalier FC,Sharks FC,3,0,,,awd,,,,RSSSF,rsssf:bahama2010:153,,decidido fora de campo; awarded 3-0
-2009-10-0038,2009/10,Fase única,,5,2010-02-28,,Bears FC,FC Nassau,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:154,,vitória do Bears FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0038,2009/10,Fase única,,5,2010-02-28,,Bears FC,FC Nassau,,,,,vit_m,,,,RSSSF,rsssf:bahama2010:154,,"vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota ""[8-0, 8-1, 8-2 or 8-3]"")"
 2009-10-0039,2009/10,Fase única,,5,2010-03-10,,University of the Bahamas FC,Baha Juniors FC,4,2,,,,,,,RSSSF,rsssf:bahama2010:157,,
-2009-10-0040,2009/10,Fase única,,5,2010-03-14,,Dynamos FC,Bears FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:159,,vitória do Bears FC sem placar conhecido (a página diz só quem venceu)
+2009-10-0040,2009/10,Fase única,,5,2010-03-14,,Dynamos FC,Bears FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2010:159,,"vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota ""[0-5, 1-5, 2-5 or 3-5]"")"
 2009-10-0041,2009/10,Fase única,,5,2010-03-14,,Sharks FC,Lyford Cay FC,0,3,,,awd,,,,RSSSF,rsssf:bahama2010:160,,decidido fora de campo; awarded 0-3
 2009-10-0042,2009/10,Fase única,,5,,,Sharks FC,United FC,0,3,,,awd,,,,RSSSF,rsssf:bahama2010:184,,decidido fora de campo; awarded 0-3
 2009-10-0043,2009/10,Fase única,,5,,,Sharks FC,Dynamos FC,0,3,,,awd,,,,RSSSF,rsssf:bahama2010:185,,decidido fora de campo; awarded 0-3
@@ -321,8 +321,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0092,2013/14,Fase única,,,2014-04-27,,Lyford Cay FC,University of the Bahamas FC,3,1,,,,,,,RSSSF,rsssf:bahama2014:226,,
 2013-14-0093,2013/14,Fase única,,,2014-04-27,,United FC,Boca FC (Bahamas),3,0,,,,,,,RSSSF,rsssf:bahama2014:227,,
 2013-14-0094,2013/14,Fase única,,,2014-04-27,,Dynamos FC,Bears FC,4,3,,,,,,,RSSSF,rsssf:bahama2014:228,,
-2013-14-0095,2013/14,Fase única,,,,,University of the Bahamas FC,Dynamos FC,3,1,,,,,,,RSSSF,rsssf:bahama2014:230,,
-2013-14-0096,2013/14,Fase única,,,,,United FC,Bears FC,1,0,,,,,,,RSSSF,rsssf:bahama2014:231,,
+2013-14-0095,2013/14,Fase única,,,2014-05-04,,University of the Bahamas FC,Dynamos FC,3,1,,,,,,,RSSSF,rsssf:bahama2014:230,,data incerta (a página: 04/05?)
+2013-14-0096,2013/14,Fase única,,,2014-05-04,,United FC,Bears FC,1,0,,,,,,,RSSSF,rsssf:bahama2014:231,,data incerta (a página: 04/05?)
 2014-15-0001,2014/15,Fase única,A,,2014-10-22,,University of the Bahamas FC,Lyford Cay FC,0,3,,,,,,,RSSSF,rsssf:bahama2015:38,,
 2014-15-0002,2014/15,Fase única,A,,2014-10-26,,IM Cubs,Cavalier FC,4,1,,,,,,,RSSSF,rsssf:bahama2015:40,,
 2014-15-0003,2014/15,Fase única,A,,2014-11-02,,Breezes Eagles,University of the Bahamas FC,0,9,,,,,,,RSSSF,rsssf:bahama2015:42,,
@@ -373,8 +373,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0006,2016/17,Primeira fase,A,,2016-11-27,,Bears FC,United FC,1,0,,,,,,,RSSSF,rsssf:bahama2017:51,,
 2016-17-0007,2016/17,Primeira fase,A,,2016-12-11,,Dynamos FC,Breezes Eagles,4,0,,,,,,,RSSSF,rsssf:bahama2017:53,,
 2016-17-0008,2016/17,Primeira fase,A,,2016-12-14,,Bears FC,Cavalier FC,3,0,,,,,,,RSSSF,rsssf:bahama2017:55,,
-2016-17-0009,2016/17,Primeira fase,A,,2017-01-08,,Breezes Eagles,Bears FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2017:68,,vitória do Bears FC sem placar conhecido (a página diz só quem venceu)
-2016-17-0010,2016/17,Primeira fase,A,,2017-01-08,,United FC,Dynamos FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2017:69,,vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu)
+2016-17-0009,2016/17,Primeira fase,A,,2017-01-08,,Breezes Eagles,Bears FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2017:68,,"vitória do Bears FC sem placar conhecido (a página diz só quem venceu, com a nota ""[1-2 or 1-3]"")"
+2016-17-0010,2016/17,Primeira fase,A,,2017-01-08,,United FC,Dynamos FC,,,,,vit_v,,,,RSSSF,rsssf:bahama2017:69,,"vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu, com a nota ""[1-3 or 1-4]"")"
 2016-17-0011,2016/17,Primeira fase,B,,2016-11-09,,Future Stars (Bahamas),Lyford Cay FC,2,5,,,,,,,RSSSF,rsssf:bahama2017:100,,
 2016-17-0012,2016/17,Primeira fase,B,,2016-11-13,,University of the Bahamas FC,Western Warriors SC,1,2,,,,,,,RSSSF,rsssf:bahama2017:102,,
 2016-17-0013,2016/17,Primeira fase,B,,2016-11-20,,Lyford Cay FC,Baha Juniors FC,1,0,,,,,,,RSSSF,rsssf:bahama2017:104,,
@@ -385,10 +385,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0018,2016/17,Primeira fase,B,,2016-12-11,,University of the Bahamas FC,Baha Juniors FC,,,,,emp,,,,RSSSF,rsssf:bahama2017:113,,empate sem placar conhecido (a página diz só drw)
 2016-17-0019,2016/17,Primeira fase,B,,2016-12-18,,Baha Juniors FC,Future Stars (Bahamas),1,3,,,,,,,RSSSF,rsssf:bahama2017:115,,possibly 0-3?
 2016-17-0020,2016/17,Primeira fase,B,,2016-12-18,,Lyford Cay FC,University of the Bahamas FC,1,1,,,,,,,RSSSF,rsssf:bahama2017:116,,
-2016-17-0021,2016/17,Fase final,Championship Division,,2017-02-05,,Western Warriors SC,Bears FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2017:159,,vitória do Western Warriors SC sem placar conhecido (a página diz só quem venceu)
+2016-17-0021,2016/17,Fase final,Championship Division,,2017-02-05,,Western Warriors SC,Bears FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2017:159,,"vitória do Western Warriors SC sem placar conhecido (a página diz só quem venceu, com a nota ""[by 1 goal]"")"
 2016-17-0022,2016/17,Fase final,Championship Division,,,,Dynamos FC,Bears FC,,,,,emp,,,,RSSSF,rsssf:bahama2017:161,,"empate sem placar conhecido (a página diz só drw); jogado até 09/02/2017 (a página: ""[until Feb 9]"")"
-2016-17-0023,2016/17,Fase final,Championship Division,,,,United FC,Lyford Cay FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2017:162,,"vitória do United FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: ""[until Feb 9]"")"
-2016-17-0024,2016/17,Fase final,Championship Division,,,,Dynamos FC,Lyford Cay FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2017:163,,"vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu); jogado até 09/02/2017 (a página: ""[until Feb 9]"")"
+2016-17-0023,2016/17,Fase final,Championship Division,,,,United FC,Lyford Cay FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2017:162,,"vitória do United FC sem placar conhecido (a página diz só quem venceu, com a nota ""[by 1 goal]""); jogado até 09/02/2017 (a página: ""[until Feb 9]"")"
+2016-17-0024,2016/17,Fase final,Championship Division,,,,Dynamos FC,Lyford Cay FC,,,,,vit_m,,,,RSSSF,rsssf:bahama2017:163,,"vitória do Dynamos FC sem placar conhecido (a página diz só quem venceu, com a nota ""[by 4 goals]""); jogado até 09/02/2017 (a página: ""[until Feb 9]"")"
 2016-17-0025,2016/17,Fase final,Championship Division,,2017-03-12,,Western Warriors SC,United FC,1,0,,,,,,,RSSSF,rsssf:bahama2017:179,,
 2017-18-0001,2017/18,Fase única,,,2017-10-29,,Lyford Cay FC,Cavalier FC,8,1,,,,,,,RSSSF,rsssf:bahama2018:39,,
 2017-18-0002,2017/18,Fase única,,,2017-10-29,,Western Warriors SC,Kickers FC,,,,,n/p,,,,RSSSF,rsssf:bahama2018:40,,jogo anulado (10-1); annulled

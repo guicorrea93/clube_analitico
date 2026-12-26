@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3 (3 com placar); **gols:** 14; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 7; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 8 edições; **tabelas publicadas guardadas para conferência:** 9 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** cfdf9236b.
 - **Observação da competição:** 1ª divisão de Montserrat, uma edição por título conhecido da lista de campeões da RSSSF (8 títulos de 1974 a 2016), e 1996/97, abandonado depois da erupção do vulcão Soufrière Hills. Só 2000 e 2001 têm a tabela final; os outros anos quase só o campeão.
 
 ## 2. Edições, fontes e regras

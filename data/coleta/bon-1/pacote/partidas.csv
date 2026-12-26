@@ -6,16 +6,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-69-0005,1968/69,Fase única,,,,,S.U.N.T.,Vitesse (Bonaire),,,,,abd,,,,RSSSF,rsssf:aruba68:376,,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 due to darkness
 1968-69-0006,1968/69,Fase única,,,1969-01-26,,Real Rincon,Vitesse (Bonaire),1,6,,,,,,,RSSSF,rsssf:aruba68:378,,
 1968-69-0007,1968/69,Fase única,,,,,S.U.N.T.,Vitesse (Bonaire),1,1,,,,,,,RSSSF,rsssf:aruba68:380,,replay or homologation abandoned match?; jogo repetido (o primeiro foi suspenso)
-1968-69-0008,1968/69,Fase única,,,,,Estrellas,S.U.N.T.,4,0,,,,,,,RSSSF,rsssf:aruba68:382,,
+1968-69-0008,1968/69,Fase única,,,1969-02-02,,Estrellas,S.U.N.T.,4,0,,,,,,,RSSSF,rsssf:aruba68:382,,data incerta (a página: 02/02?)
 1968-69-0009,1968/69,Fase única,,,1969-02-09,,Real Rincon,Vitesse (Bonaire),0,2,,,,,,,RSSSF,rsssf:aruba68:384,,
 1968-69-0010,1968/69,Fase única,,,1969-02-23,,Vitesse (Bonaire),S.U.N.T.,1,0,,,,,,,RSSSF,rsssf:aruba68:386,,
 1968-69-0011,1968/69,Fase única,,,1969-03-02,,Estrellas,Vitesse (Bonaire),1,0,,,,,,,RSSSF,rsssf:aruba68:388,,
 1968-69-0012,1968/69,Fase única,,,1969-03-16,,Real Rincon,Estrellas,1,0,,,,,,,RSSSF,rsssf:aruba68:390,,
 1968-69-0013,1968/69,Fase única,,,1969-03-23,,S.U.N.T.,Real Rincon,1,6,,,,,,,RSSSF,rsssf:aruba68:392,,
-1968-69-0014,1968/69,Fase única,,,,,Vitesse (Bonaire),S.U.N.T.,4,2,,,,,,,RSSSF,rsssf:aruba68:394,,
+1968-69-0014,1968/69,Fase única,,,1969-04-06,,Vitesse (Bonaire),S.U.N.T.,4,2,,,,,,,RSSSF,rsssf:aruba68:394,,data incerta (a página: 06/04?)
 1968-69-0015,1968/69,Fase única,,,1969-04-13,,Real Rincon,Estrellas,2,1,,,,,,,RSSSF,rsssf:aruba68:396,,
 1968-69-0016,1968/69,Fase única,,,1969-04-20,,S.U.N.T.,Real Rincon,3,3,,,,,,,RSSSF,rsssf:aruba68:398,,
-1968-69-0017,1968/69,Fase única,,,,,Estrellas,Vitesse (Bonaire),1,1,,,,,,,RSSSF,rsssf:aruba68:400,,
+1968-69-0017,1968/69,Fase única,,,1969-04-27,,Estrellas,Vitesse (Bonaire),1,1,,,,,,,RSSSF,rsssf:aruba68:400,,data incerta (a página: 27/04?)
 1968-69-0018,1968/69,Fase única,,,1969-05-04,,Estrellas,S.U.N.T.,3,1,,,,,,,RSSSF,rsssf:aruba68:402,,
 1968-69-0019,1968/69,Fase única,,,1969-05-11,,Real Rincon,Vitesse (Bonaire),0,1,,,,,,,RSSSF,rsssf:aruba68:404,,
 1976-0001,1976,Primeira fase,,,1976-03-14,,Estrellas,Vespo,1,0,,,,,,,RSSSF,rsssf:nedant76:187,,
@@ -28,7 +28,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-0005,1977,Fase final,,,1977-10-30,,Juventus (Bonaire),Real Rincon,1,1,,,,,,,RSSSF,rsssf:nedant77:309,,
 1977-0006,1977,Fase final (repetição),,,1977-11-06,,Estrellas,Real Rincon,2,2,,,,,,,RSSSF,rsssf:nedant77:320,,
 1977-0007,1977,Fase final (repetição),,,1977-11-13,,Juventus (Bonaire),Estrellas,2,2,,,,,,,RSSSF,rsssf:nedant77:322,,
-1977-0008,1977,Fase final (repetição),,,,,Real Rincon,Juventus (Bonaire),,,,,emp,,,,RSSSF,rsssf:nedant77:324,,empate sem placar conhecido (a página diz só drw)
+1977-0008,1977,Fase final (repetição),,,1977-11-20,,Real Rincon,Juventus (Bonaire),,,,,emp,,,,RSSSF,rsssf:nedant77:324,,empate sem placar conhecido (a página diz só drw); data incerta (a página: 20/11?)
 1977-0009,1977,Fase final (2ª repetição),,,1977-12-02,,Real Rincon,Estrellas,2,1,,,,,,,RSSSF,rsssf:nedant77:338,,
 1977-0010,1977,Fase final (2ª repetição),,,1977-12-03,,Real Rincon,Juventus (Bonaire),0,2,,,,,,,RSSSF,rsssf:nedant77:340,,
 1977-0011,1977,Fase final (2ª repetição),,,1977-12-04,,Juventus (Bonaire),Estrellas,1,0,,,,,,,RSSSF,rsssf:nedant77:342,,
@@ -68,7 +68,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0024,2003/04,Primeira fase,,8,2003-12-14,,Juventus (Bonaire),Atlétiko Tera Corá,1,0,,,,,,,RSSSF,rsssf:nedant04:404,,
 2003-04-0025,2003/04,Primeira fase,,9,2003-12-17,,Atlétiko Tera Corá,Real Rincon,1,2,,,,,,,RSSSF,rsssf:nedant04:409,,
 2003-04-0026,2003/04,Primeira fase,,9,2003-12-19,,Uruguay (Bonaire),Vitesse (Bonaire),2,0,,,,,,,RSSSF,rsssf:nedant04:411,,
-2003-04-0027,2003/04,Primeira fase,,9,,,Vespo,Estrellas,1,2,,,,,,,RSSSF,rsssf:nedant04:413,,
+2003-04-0027,2003/04,Primeira fase,,9,2003-12-21,,Vespo,Estrellas,1,2,,,,,,,RSSSF,rsssf:nedant04:413,,data incerta (a página: 21/12?)
 2003-04-0028,2003/04,Primeira fase,,10,2004-01-07,,Vitesse (Bonaire),Real Rincon,0,4,,,,,,,RSSSF,rsssf:nedant04:418,,
 2003-04-0029,2003/04,Primeira fase,,10,2004-01-09,,Vespo,Atlétiko Tera Corá,1,2,,,,,,,RSSSF,rsssf:nedant04:420,,
 2003-04-0030,2003/04,Primeira fase,,10,2004-01-11,,Juventus (Bonaire),Uruguay (Bonaire),2,6,,,,,,,RSSSF,rsssf:nedant04:422,,
@@ -101,14 +101,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0002,2004/05,Primeira fase,,,,,Estrellas,Atlétiko Tera Corá,1,0,,,,,,,RSSSF,rsssf:nedant05:434,,
 2004-05-0003,2004/05,Primeira fase,,,2005-04-01,,Vespo,Vitesse (Bonaire),1,1,,,,,,,RSSSF,rsssf:nedant05:437,,
 2004-05-0004,2004/05,Primeira fase,,,,,Juventus (Bonaire),Real Rincon,2,1,,,,,,,RSSSF,rsssf:nedant05:439,,
-2004-05-0005,2004/05,Primeira fase,,,,,Uruguay (Bonaire),Atlétiko Tera Corá,1,1,,,,,,,RSSSF,rsssf:nedant05:441,,
+2004-05-0005,2004/05,Primeira fase,,,2005-04-04,,Uruguay (Bonaire),Atlétiko Tera Corá,1,1,,,,,,,RSSSF,rsssf:nedant05:441,,data incerta (a página: 04/04?)
 2004-05-0006,2004/05,Primeira fase,,,,,Real Rincon,Uruguay (Bonaire),3,0,,,,,,,RSSSF,rsssf:nedant05:444,,
 2004-05-0007,2004/05,Primeira fase,,,,,Real Rincon,Vespo,2,0,,,,,,,RSSSF,rsssf:nedant05:449,,
 2004-05-0008,2004/05,Primeira fase,,,,,Juventus (Bonaire),Atlétiko Tera Corá,0,0,,,,,,,RSSSF,rsssf:nedant05:450,,
 2004-05-0009,2004/05,Primeira fase,,,2005-05-11,,Juventus (Bonaire),Vitesse (Bonaire),5,0,,,,,,,RSSSF,rsssf:nedant05:455,,
 2004-05-0010,2004/05,Primeira fase,,,,,Uruguay (Bonaire),Vespo,1,1,,,,,,,RSSSF,rsssf:nedant05:460,,
 2004-05-0011,2004/05,Primeira fase,,,,,Real Rincon,Atlétiko Tera Corá,3,2,,,,,,,RSSSF,rsssf:nedant05:461,,
-2004-05-0012,2004/05,Primeira fase,,,,,Juventus (Bonaire),Uruguay (Bonaire),2,0,,,,,,,RSSSF,rsssf:nedant05:465,,
+2004-05-0012,2004/05,Primeira fase,,,2005-06-08,,Juventus (Bonaire),Uruguay (Bonaire),2,0,,,,,,,RSSSF,rsssf:nedant05:465,,data incerta (a página: 08/06?)
 2004-05-0013,2004/05,Fase final,,,2005-08-05,,Estrellas,Real Rincon,2,1,,,,,,,RSSSF,rsssf:nedant05:486,,
 2004-05-0014,2004/05,Fase final,,,,,Estrellas,Juventus (Bonaire),1,0,,,,,,,RSSSF,rsssf:nedant05:488,,
 2004-05-0015,2004/05,Fase final,,,2005-08-14,,Estrellas,Vitesse (Bonaire),4,0,,,,,,,RSSSF,rsssf:nedant05:490,,
@@ -231,7 +231,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0037,2007/08,Primeira fase,,10,2008-06-09,,Estrellas,Vitesse (Bonaire),6,2,,,,,,,RSSSF,rsssf:nedant08:677,,
 2007-08-0038,2007/08,Primeira fase,,10,2008-06-11,,Real Rincon,Uruguay (Bonaire),2,0,,,,,,,RSSSF,rsssf:nedant08:681,,
 2007-08-0039,2007/08,Primeira fase,,10,2008-06-12,,Atlétiko Tera Corá,Vespo,2,1,,,,,,,RSSSF,rsssf:nedant08:684,,
-2007-08-0040,2007/08,Primeira fase,,10,,,Atlétiko Flamingo,Juventus (Bonaire),0,1,,,,,,,RSSSF,rsssf:nedant08:687,,
+2007-08-0040,2007/08,Primeira fase,,10,2008-06-13,,Atlétiko Flamingo,Juventus (Bonaire),0,1,,,,,,,RSSSF,rsssf:nedant08:687,,data incerta (a página: 13/06?)
 2007-08-0041,2007/08,Primeira fase,,11,2008-06-18,,Uruguay (Bonaire),Atlétiko Tera Corá,4,3,,,,,,,RSSSF,rsssf:nedant08:692,,result stood: the 0-3 award of Jul 29 was revoked on Aug 8
 2007-08-0042,2007/08,Primeira fase,,11,2008-06-19,,Vitesse (Bonaire),Real Rincon,0,4,,,,,,,RSSSF,rsssf:nedant08:696,,
 2007-08-0043,2007/08,Primeira fase,,11,2008-06-20,,Vespo,Atlétiko Flamingo,1,0,,,,,,,RSSSF,rsssf:nedant08:699,,

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4461 (4433 com placar); **gols:** 12299; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 65; **artilheiros:** 4 edições com artilheiro (5 linhas, com empates).
 - **Classificação final:** 105 edições; **tabelas publicadas guardadas para conferência:** 458 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão de Martinica (departamento francês de ultramar; Ligue de Football de la Martinique), de 1919 à Régional 1 de 2025/26, uma edição por linha da lista de campeões da RSSSF (105 títulos; 1934 anulado; 1983 e 1986/87 com o campeão desconhecido). De 1923 a 1945 o título saía em geral da final entre o campeão de Fort-de-France e o do resto da ilha; de 1946 a 1950/51, três grupos e um playoff; desde 1951/52 a Division d'Honneur em liga única (Régional 1 desde 2017/18). 1996/97 é a liga das Antilhas, com 6 clubes de Guadalupe. Pontos 3-2-1 (vitória, empate, derrota) até 2008/09, menos 1996/97 a 2001/02, e 4-2-1 desde 2009/10. Até 1998/99 quase tudo só com o campeão, só com a tabela (muitas só com os pontos) ou com os resultados conhecidos; de 1999/00 em diante as rodadas das páginas da RSSSF. A Ligue des Antilles e as copas ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -68,8 +68,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 15 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 275 | 60% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1804 | 73% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 10 | 1638 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1804 | 76% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 1638 | 98% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 388 | 98% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.

@@ -81,7 +81,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0015,2000/01,Fase única,,,,,Netrockers,Beacon FC,1,0,,,,,,,RSSSF,rsssf:guyana01:311,,
 2000-01-0016,2000/01,Fase única,,,,,Topp XX,Western Tigers (Guiana),1,0,,,,,,,RSSSF,rsssf:guyana01:312,,
 2000-01-0017,2000/01,Fase única,,,2000-08-04,,Santos (Guiana),Camptown,1,1,,,,,,,RSSSF,rsssf:guyana01:315,,
-2000-01-0018,2000/01,Fase única,,,,,Fruta Conquerors,Georgetown FC,4,0,,,,,,,RSSSF,rsssf:guyana01:317,,
+2000-01-0018,2000/01,Fase única,,,2000-08-05,,Fruta Conquerors,Georgetown FC,4,0,,,,,,,RSSSF,rsssf:guyana01:317,,data incerta (a página: 05/08?)
 2000-01-0019,2000/01,Fase única,,,2000-08-07,,Camptown,Uitvlugt,3,2,,,,,,,RSSSF,rsssf:guyana01:319,,
 2000-01-0020,2000/01,Fase única,,,2000-08-09,,Fruta Conquerors,Topp XX,4,1,,,,,,,RSSSF,rsssf:guyana01:323,,
 2000-01-0021,2000/01,Fase única,,,2000-08-09,,Beacon FC,Uitvlugt,1,2,,,,,,,RSSSF,rsssf:guyana01:324,,
@@ -131,7 +131,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0065,2000/01,Fase única,,,2000-10-14,,Paradise,Milerock,2,1,,,,,,,RSSSF,rsssf:guyana01:399,,
 2000-01-0066,2000/01,Fase única,,,2000-10-16,,Fruta Conquerors,Uitvlugt,3,2,,,,,,,RSSSF,rsssf:guyana01:401,,
 2000-01-0067,2000/01,Fase única,,,2000-10-16,,Beacon FC,Camptown,2,1,,,,,,,RSSSF,rsssf:guyana01:402,,
-2000-01-0068,2000/01,Fase única,,,2000-10-18,,Camptown,Paradise,,,,,vit_m,,,,RSSSF,rsssf:guyana01:404,,vitória do Camptown sem placar conhecido (a página diz só quem venceu)
+2000-01-0068,2000/01,Fase única,,,2000-10-18,,Camptown,Paradise,,,,,vit_m,,,,RSSSF,rsssf:guyana01:404,,"vitória do Camptown sem placar conhecido (a página diz só quem venceu, com a nota ""[?]"")"
 2000-01-0069,2000/01,Fase única,,,2000-10-21,,Netrockers,Western Tigers (Guiana),,,,,abd,,,,RSSSF,rsssf:guyana01:406,,abandonado ou suspenso; não vale na tabela; abd at 4-0 in 88'; W.T. walked off
 2000-01-0070,2000/01,Fase única,,,2000-10-22,,Fruta Conquerors,Santos (Guiana),2,1,,,,,,,RSSSF,rsssf:guyana01:408,,
 2000-01-0071,2000/01,Fase única,,,2000-10-22,,Georgetown FC,Paradise,3,2,,,,,,,RSSSF,rsssf:guyana01:409,,

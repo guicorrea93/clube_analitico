@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 345 (323 com placar); **gols:** 1591; **gols com autor:** 1 (0%); **cartões:** 0.
 - **Clubes:** 24; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 14 edições; **tabelas publicadas guardadas para conferência:** 97 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga do lado holandês de São Martinho (S.M.S.A., depois SXMFF) de 1975/76 a 2025/26, uma edição por título da lista de campeões da RSSSF (14 títulos; 2002 e 2005 com "(?)"), mais a SMSF League de 2001, disputada, com o campeão desconhecido. Muitos anos sem campeão conhecido (1977 a 2000, 2003-04, 2008-10) ou sem liga (2011 a 2014, 2017/18 e 2019/20) ficam de fora. Até 2015 quase só o campeão; de 2016/17 em diante os jogos das páginas da RSSSF (2018/19 e 2022/23 com parte dos jogos, 2025/26 só com as tabelas). Copas e os torneios da ilha inteira (Division Excellence, SXM Elite) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -51,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 1 | 3 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 5 | 0 | — | — | — | — | — | — | — | — |
-| 2010s | 3 | 123 | 89% | 0% | 38% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 3 | 123 | 90% | 0% | 38% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 219 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.

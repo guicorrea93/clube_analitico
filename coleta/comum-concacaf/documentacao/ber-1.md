@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2337 (2310 com placar); **gols:** 8257; **gols com autor:** 1008 (12%); **cartões:** 0.
 - **Clubes:** 32; **artilheiros:** 8 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 63 edições; **tabelas publicadas guardadas para conferência:** 370 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga unificada de Bermudas (Bermuda Football Union, depois Premier Division) de 1963/64 a 2025/26, uma edição por título da lista de campeões da RSSSF (62 títulos, com o vice), e 2020/21, abandonado sem campeão. As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -48,8 +48,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1960s | 7 | 17 | 65% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 37 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 7 | 17 | 100% | 0% | 6% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 37 | 8% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 269 | 15% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 596 | 91% | 0% | 100% | 0% | 0% | 0% | 36% | 0.0 |
@@ -339,10 +339,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades pela lista: PHC Zebras = Pembroke Hamilton Club; Somerset Trojans = Somerset Cricket Club = West End Rovers de 1963/64 (D-211 A); North Village Community Club = Red Devils = Rams; Boulevard Blazers = Boulevard Community Club; Devonshire Cougars = Devonshire Recreation Club / Devonshire RC (D-212 A); St. George's Colts = o "St George's Cricket Club" vice de 1969/70; Devonshire Colts e Cougars separados.
 - Artilheiros em 8 edições (11 linhas), onde a RSSSF e a Wikipédia en se conferem (D-75). Aberto: BER1-023 (banco e painel: país BER, bandeira e escudos). Na próxima carga, o West End Rovers e o Devonshire Recreation Club saem do banco.
 - As ligas separadas de antes de 1963 (B.F.A., B.F.C., B.F.L.) ficam para depois, como competições próprias (as páginas já estão em data/coleta/ber-1/rsssf/). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-ber-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ber-1.md`):
-
-- RC5-195 (baixa) C observação — 2020/21: berm2021 l.124-127: 'PHC Zebras 3-1 North Village Rams' e, na linha de baixo, '[not played]', que é o cabeçalho dos jogos seguintes sem placar (Saint George's Colts - Somerset Eagles, X'roads Warriors - Robin Hood): o 3-
 
 ## 10. Arquivos e comandos
 

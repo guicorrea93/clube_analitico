@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 4869 (4741 com placar); **gols:** 16448; **gols com autor:** 1472 (9%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 86 edições; **tabelas publicadas guardadas para conferência:** 594 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** A liga da federação oficial (S.V.B., filiada à FIFA), de 1923/24 a 2025/26, como a lista de campeões da RSSSF (83 títulos). Ficam fora as tentativas anteriores (1914/15 a 1921), os títulos da R.K.S.C. (1922 e 1923) e as ligas das federações rivais (K.V.B./N.G.V.B. 1924-1955, U.V.V. 1932/33).
 
 ## 2. Edições, fontes e regras
@@ -58,9 +58,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1920s | 5 | 98 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1930s | 8 | 179 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 4 | 25 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1950s | 10 | 217 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1950s | 10 | 217 | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 335 | 87% | 0% | 16% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 9 | 333 | 94% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 9 | 333 | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 196 | 99% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 9 | 523 | 2% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 9 | 1384 | 72% | 0% | 100% | 0% | 0% | 0% | 22% | 0.0 |
@@ -518,12 +518,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Nas edições com parte dos jogos, a Top Final Table dá também as posições das linhas sem números (1964, 1965, 1968, 1971, 1980/81, 1981/82; RC5-157). Rebaixados: 1960 sem o M.V.V. (campeonato anulado, "no relegation took place"); 2023 com S.N.L., Slee Junior e Santos ("effectively relegated").
 - Ficam fora os torneios entre os primeiros depois da liga (Sterrentoernooi, Vierhoekstoernooi): fase 4.
 - A ESPN não cobre a liga.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sur-1.md`):
-
-- RC5-201 (media) C jogo de outra competição (regressão do drw) — 1991/92: RSSSF suri91 l.32-39: 'Promoted: Boxel, Santos' e, depois da tabela da liga, '<b>Cup Tournament 1992</b> / Known result [Feb 9, 1992] / Robinhood drw Santos [7-8 pen] / Winners: P.V.V.': é jogo da copa, e o Santos (promo
-- RC5-206 (baixa) F formato da edição sem campeão — jam-1 1978/79; tri-1 1971; sur-1 1941/42, 1955; cuw-1 1923/24, 1939, 1946: a observação dessas edições diz que não há campeão; o texto novo do formato (cfdf9236, item 6) é o das edições com só o campeão | SUGESTÃO: formato 'sem campeão (só a nota)' (ou 'sem título') quando sem_campeao; fonte: a
-- RC5-207 (baixa) B nota do rebaixado perdida — 1955/56: o recado (seção 1) diz que a nota da lista REBAIXADOS_OUTRAS_FONTES 'vai também quando a marca já existia'; coleta/sur-1/explicacoes.py l.123 ainda tem a entrada ('1955/56', 'Billiton') | SUGESTÃO: voltar a nota (nas trê
 
 ## 10. Arquivos e comandos
 

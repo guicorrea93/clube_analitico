@@ -26,6 +26,7 @@ from explicacoes import (CORRIGE, ELIMINADOS_TABELA, EXPLICACOES, EXTRAS, NAO_RE
                          NUM_GRUPOS, REBAIXADOS_OUTRAS_FONTES)
 from ler_rsssf import VICES_PAGINA, campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
+import rsssf_concacaf  # noqa: E402
 import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
@@ -337,7 +338,7 @@ def gravar(eds: list[dict]) -> None:
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
                     esp = "awd"
                 elif _so_vencedor(x):   # "A bt B": a página diz só quem venceu (como no sur-1)
-                    obs.append(f"vitória do {venc} sem placar conhecido (a página diz só quem venceu)")
+                    obs.append(rsssf_concacaf.so_vencedor_obs(venc, x))   # com a nota da página, se houver (RC5-227)
                     esp = "vit_m" if j["esp"] == "wo_m" else "vit_v"   # vitória sem placar, não W.O. (LCA1-007, VIN1-009; painel desde eec35fa2)
                     if x.intervalo:   # a data de um intervalo, que o leitor comum guarda à parte nos "bt"/"lt" (RC5-153, RC5-156)
                         obs.append(x.intervalo)
@@ -395,13 +396,13 @@ def gravar(eds: list[dict]) -> None:
             if go:
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
-                data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                data = rsssf_concacaf.dia_de_fonte(data, go["data"] if go["data"][:4] != "0000" else None, "ogol", obs)   # D-245
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"
                 loc = outras_fontes._local(ge)
                 hora = loc.strftime("%H:%M") if loc.strftime("%H:%M") != "21:00" or ge["data_hora"][11:16] != "00:00" else None
-                data = data or loc.date().isoformat()
+                data = rsssf_concacaf.dia_de_fonte(data, loc.date().isoformat(), "ESPN", obs)   # D-245
                 estadio = ge.get("estadio") or estadio
                 cidade = ge.get("cidade") or cidade
                 publico = publico or (ge.get("publico") or None)

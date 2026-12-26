@@ -71,12 +71,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0030,1999/00,Primeira fase,,6,,,Parham FC,Aston Villa (Antígua),0,0,,,,,,,RSSSF,rsssf:antig00:107,,
 1999-00-0031,1999/00,Primeira fase,,7,1999-10-17,,Empire,Liberta Black Hawks,3,0,,,,,,,RSSSF,rsssf:antig00:112,,
 1999-00-0032,1999/00,Primeira fase,,7,1999-10-17,,English Harbour,Aston Villa (Antígua),2,1,,,,,,,RSSSF,rsssf:antig00:113,?; home/away not sure,
-1999-00-0033,1999/00,Primeira fase,,7,1999-10-17,,Lion Hill Spliff,Old Road,,,,,vit_v,,,,RSSSF,rsssf:antig00:115,,vitória do Old Road sem placar conhecido (a página diz só quem venceu)
+1999-00-0033,1999/00,Primeira fase,,7,1999-10-17,,Lion Hill Spliff,Old Road,,,,,vit_v,,,,RSSSF,rsssf:antig00:115,,"vitória do Old Road sem placar conhecido (a página diz só quem venceu, com a nota ""[?]"")"
 1999-00-0034,1999/00,Primeira fase,,7,1999-10-17,,SAP,Jennings United,0,1,,,,,,,RSSSF,rsssf:antig00:116,,
 1999-00-0035,1999/00,Primeira fase,,7,1999-10-17,,Bassa,Parham FC,,,,,vit_v,,,,RSSSF,rsssf:antig00:117,,vitória do Parham FC sem placar conhecido (a página diz só quem venceu)
 1999-00-0036,1999/00,Primeira fase,,8,,,Parham FC,Old Road,1,1,,,,,,,RSSSF,rsssf:antig00:121,,played later
 1999-00-0037,1999/00,Primeira fase,,8,,,Bassa,SAP,1,3,,,,,,,RSSSF,rsssf:antig00:122,home/away not sure,
-1999-00-0038,1999/00,Primeira fase,,8,,,Aston Villa (Antígua),Lion Hill Spliff,,,,,vit_v,,,,RSSSF,rsssf:antig00:124,,vitória do Lion Hill Spliff sem placar conhecido (a página diz só quem venceu)
+1999-00-0038,1999/00,Primeira fase,,8,,,Aston Villa (Antígua),Lion Hill Spliff,,,,,vit_v,,,,RSSSF,rsssf:antig00:124,,"vitória do Lion Hill Spliff sem placar conhecido (a página diz só quem venceu, com a nota ""[?]"")"
 1999-00-0039,1999/00,Primeira fase,,8,,,Empire,English Harbour,,,,,emp,,,,RSSSF,rsssf:antig00:125,,empate sem placar conhecido (a página diz só drw)
 1999-00-0040,1999/00,Primeira fase,,8,,,Liberta Black Hawks,Jennings United,,,,,emp,,,,RSSSF,rsssf:antig00:126,,empate sem placar conhecido (a página diz só drw)
 1999-00-0041,1999/00,Primeira fase,,9,,,SAP,Aston Villa (Antígua),2,0,,,,,,,RSSSF,rsssf:antig00:131,,
@@ -141,7 +141,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0026,2000/01,Fase única,,5,,,Old Road,Aston Villa (Antígua),4,3,,,,,,,RSSSF,rsssf:antig01:94,,
 2000-01-0027,2000/01,Fase única,,5,,,Jennings United,SAP,1,1,,,,,,,RSSSF,rsssf:antig01:95,,
 2000-01-0028,2000/01,Fase única,,5,,,Parham FC,Bassa,2,1,,,,,,,RSSSF,rsssf:antig01:96,,
-2000-01-0029,2000/01,Fase única,,5,,,English Harbour,Empire,,,,,vit_v,,,,RSSSF,rsssf:antig01:97,,vitória do Empire sem placar conhecido (a página diz só quem venceu)
+2000-01-0029,2000/01,Fase única,,5,,,English Harbour,Empire,,,,,vit_v,,,,RSSSF,rsssf:antig01:97,,"vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
 2000-01-0030,2000/01,Fase única,,5,,,Future Stars,Lion Hill Spliff,2,2,,,,,,,RSSSF,rsssf:antig01:98,,
 2000-01-0031,2000/01,Fase única,,6,2000-10-15,,Empire,Parham FC,2,0,,,,,,,RSSSF,rsssf:antig01:102,,
 2000-01-0032,2000/01,Fase única,,6,2000-10-15,,SAP,Old Road,5,2,,,,,,,RSSSF,rsssf:antig01:103,,
@@ -189,7 +189,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0074,2000/01,Fase única,,13,,,Empire,Bullets,1,0,,,,,,,RSSSF,rsssf:antig01:165,,data entre 16/12/2000 e 18/12/2000 (a página dá só o intervalo)
 2000-01-0075,2000/01,Fase única,,13,,,Aston Villa (Antígua),Bassa,6,3,,,,,,,RSSSF,rsssf:antig01:166,,data entre 16/12/2000 e 18/12/2000 (a página dá só o intervalo)
 2000-01-0076,2000/01,Fase única,,13,,,Police (Antígua),SAP,1,2,,,,,,,RSSSF,rsssf:antig01:167,,data entre 16/12/2000 e 18/12/2000 (a página dá só o intervalo)
-2000-01-0077,2000/01,Fase única,,13,,,English Harbour,Lion Hill Spliff,,,,,vit_m,,,,RSSSF,rsssf:antig01:168,,vitória do English Harbour sem placar conhecido (a página diz só quem venceu); data entre 16/12/2000 e 18/12/2000 (a página dá só o intervalo)
+2000-01-0077,2000/01,Fase única,,13,,,English Harbour,Lion Hill Spliff,,,,,vit_m,,,,RSSSF,rsssf:antig01:168,,"vitória do English Harbour sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]""); data entre 16/12/2000 e 18/12/2000 (a página dá só o intervalo)"
 2000-01-0078,2000/01,Fase única,,14,,,Aston Villa (Antígua),English Harbour,2,1,,,,,,,RSSSF,rsssf:antig01:173,,
 2000-01-0079,2000/01,Fase única,,14,,,Bullets,Future Stars,0,3,,,,,,,RSSSF,rsssf:antig01:174,,
 2000-01-0080,2000/01,Fase única,,14,,,Empire,Old Road,3,1,,,,,,,RSSSF,rsssf:antig01:175,,
@@ -201,8 +201,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0086,2000/01,Fase única,,16,2001-01-07,,SAP,Parham FC,3,2,,,,,,,RSSSF,rsssf:antig01:191,,
 2000-01-0087,2000/01,Fase única,,16,2001-01-07,,Bassa,English Harbour,1,0,,,,,,,RSSSF,rsssf:antig01:192,,
 2000-01-0088,2000/01,Fase única,,16,2001-01-07,,Empire,Future Stars,5,1,,,,,,,RSSSF,rsssf:antig01:193,,
-2000-01-0089,2000/01,Fase única,,16,2001-01-07,,Bullets,Lion Hill Spliff,,,,,vit_m,,,,RSSSF,rsssf:antig01:194,,vitória do Bullets sem placar conhecido (a página diz só quem venceu)
-2000-01-0090,2000/01,Fase única,,17,,,Empire,Parham FC,,,,,vit_m,,,,RSSSF,rsssf:antig01:203,,vitória do Empire sem placar conhecido (a página diz só quem venceu); data entre 12/01/2001 e 15/01/2001 (a página dá só o intervalo)
+2000-01-0089,2000/01,Fase única,,16,2001-01-07,,Bullets,Lion Hill Spliff,,,,,vit_m,,,,RSSSF,rsssf:antig01:194,,"vitória do Bullets sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
+2000-01-0090,2000/01,Fase única,,17,,,Empire,Parham FC,,,,,vit_m,,,,RSSSF,rsssf:antig01:203,,"vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]""); data entre 12/01/2001 e 15/01/2001 (a página dá só o intervalo)"
 2000-01-0091,2000/01,Fase única,,17,,,SAP,Old Road,0,1,,,,,,,RSSSF,rsssf:antig01:204,,data entre 12/01/2001 e 15/01/2001 (a página dá só o intervalo)
 2000-01-0092,2000/01,Fase única,,18,,,Bullets,Old Road,2,2,,,,,,,RSSSF,rsssf:antig01:207,,data entre 19/01/2001 e 22/01/2001 (a página dá só o intervalo)
 2000-01-0093,2000/01,Fase única,,18,,,Empire,Aston Villa (Antígua),2,1,,,,,,,RSSSF,rsssf:antig01:208,,data entre 19/01/2001 e 22/01/2001 (a página dá só o intervalo)
@@ -245,7 +245,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0021,2001/02,Fase única,,4,,,Freemansville,SAP,1,1,,,,,,,RSSSF,rsssf:antig02:60,,
 2001-02-0022,2001/02,Fase única,,4,,,Old Road,Jennings United,4,1,,,,,,,RSSSF,rsssf:antig02:61,,
 2001-02-0023,2001/02,Fase única,,4,,,Bassa,Future Stars,1,0,,,,,,,RSSSF,rsssf:antig02:62,,
-2001-02-0024,2001/02,Fase única,,4,,,English Harbour,Bullets,0,1,,,,,,,RSSSF,rsssf:antig02:64,,
+2001-02-0024,2001/02,Fase única,,4,2001-10-20,,English Harbour,Bullets,0,1,,,,,,,RSSSF,rsssf:antig02:64,,data incerta (a página: 20/10?)
 2001-02-0025,2001/02,Fase única,,5,,,English Harbour,Parham FC,2,3,,,,,,,RSSSF,rsssf:antig02:67,,
 2001-02-0026,2001/02,Fase única,,5,,,Freemansville,Old Road,,,,,vit_m,,,,RSSSF,rsssf:antig02:68,,vitória do Freemansville sem placar conhecido (a página diz só quem venceu)
 2001-02-0027,2001/02,Fase única,,5,,,Hoppers,Aston Villa (Antígua),4,5,,,,,,,RSSSF,rsssf:antig02:69,,
@@ -281,7 +281,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0057,2001/02,Fase única,,12,,,English Harbour,Bullets,3,0,,,,,,,RSSSF,rsssf:antig02:122,,novembro de 2001 (a página dá só o mês)
 2001-02-0058,2001/02,Fase única,,12,,,Old Road,Jennings United,4,1,,,,,,,RSSSF,rsssf:antig02:123,,novembro de 2001 (a página dá só o mês)
 2001-02-0059,2001/02,Fase única,,13,,,Bullets,Jennings United,6,0,,,,,,,RSSSF,rsssf:antig02:128,,
-2001-02-0060,2001/02,Fase única,,13,,,Bassa,Empire,,,,,vit_v,,,,RSSSF,rsssf:antig02:132,,vitória do Empire sem placar conhecido (a página diz só quem venceu)
+2001-02-0060,2001/02,Fase única,,13,,,Bassa,Empire,,,,,vit_v,,,,RSSSF,rsssf:antig02:132,,"vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
 2001-02-0061,2001/02,Fase única,,14,,,Empire,Aston Villa (Antígua),5,0,,,,,,,RSSSF,rsssf:antig02:135,,
 2001-02-0062,2001/02,Fase única,,14,,,English Harbour,SAP,4,1,,,,,,,RSSSF,rsssf:antig02:136,,
 2001-02-0063,2001/02,Fase única,,15,,,English Harbour,Hoppers,2,1,,,,,,,RSSSF,rsssf:antig02:140,,
@@ -308,7 +308,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0084,2001/02,Fase única,,,2002-01-23,,Hoppers,Future Stars,4,0,,,,,,,RSSSF,rsssf:antig02:186,,
 2001-02-0085,2001/02,Fase única,,,2002-01-24,,Aston Villa (Antígua),Bullets,,,,,vit_m,,,,RSSSF,rsssf:antig02:188,,vitória do Aston Villa (Antígua) sem placar conhecido (a página diz só quem venceu)
 2001-02-0086,2001/02,Fase única,,,2002-01-28,,Aston Villa (Antígua),Future Stars,1,0,,,,,,,RSSSF,rsssf:antig02:190,,
-2001-02-0087,2001/02,Fase única,,,,,Bullets,Parham FC,,,,,vit_v,,,,RSSSF,rsssf:antig02:193,,vitória do Parham FC sem placar conhecido (a página diz só quem venceu)
+2001-02-0087,2001/02,Fase única,,,,,Bullets,Parham FC,,,,,vit_v,,,,RSSSF,rsssf:antig02:193,,"vitória do Parham FC sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
 2001-02-0088,2001/02,Fase única,,,2002-02-02,,Freemansville,Empire,3,2,,,,,,,RSSSF,rsssf:antig02:195,,
 2001-02-0089,2001/02,Fase única,,,2002-02-02,,Future Stars,Bullets,8,2,,,,,,,RSSSF,rsssf:antig02:196,,
 2001-02-0090,2001/02,Fase única,,,2002-02-03,,Parham FC,Hoppers,1,2,,,,,,,RSSSF,rsssf:antig02:199,,
@@ -367,7 +367,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0052,2002/03,Fase única,,11,2002-12-14,,Aston Villa (Antígua),Lion Hill Spliff,2,2,,,,,,,RSSSF,rsssf:antig03:140,,
 2002-03-0053,2002/03,Fase única,,11,2002-12-15,,Bassa,SAP,2,0,,,,,,,RSSSF,rsssf:antig03:142,,
 2002-03-0054,2002/03,Fase única,,11,2002-12-15,,Parham FC,Empire,3,1,,,,,,,RSSSF,rsssf:antig03:143,,
-2002-03-0055,2002/03,Fase única,,11,,,Liberta Black Hawks,English Harbour,,,,,vit_v,,,,RSSSF,rsssf:antig03:145,,vitória do English Harbour sem placar conhecido (a página diz só quem venceu); data entre 14/12/2002 e 15/12/2002 (a página dá só o intervalo)
+2002-03-0055,2002/03,Fase única,,11,,,Liberta Black Hawks,English Harbour,,,,,vit_v,,,,RSSSF,rsssf:antig03:145,,"vitória do English Harbour sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]""); data entre 14/12/2002 e 15/12/2002 (a página dá só o intervalo)"
 2002-03-0056,2002/03,Fase única,,12,2002-12-20,,Bassa,Aston Villa (Antígua),,,,,emp,,,,RSSSF,rsssf:antig03:149,,empate sem placar conhecido (a página diz só drw)
 2002-03-0057,2002/03,Fase única,,12,2002-12-21,,Lion Hill Spliff,English Harbour,2,3,,,,,,,RSSSF,rsssf:antig03:151,,
 2002-03-0058,2002/03,Fase única,,12,2002-12-21,,Empire,Freemansville,1,3,,,,,,,RSSSF,rsssf:antig03:152,,
@@ -388,7 +388,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0073,2002/03,Fase única,,15,2003-01-12,,Bassa,Empire,5,1,,,,,,,RSSSF,rsssf:antig03:183,,
 2002-03-0074,2002/03,Fase única,,15,2003-01-12,,English Harbour,Aston Villa (Antígua),4,1,,,,,,,RSSSF,rsssf:antig03:184,,
 2002-03-0075,2002/03,Fase única,,15,2003-01-21,,Lion Hill Spliff,Parham FC,1,2,,,,,,,RSSSF,rsssf:antig03:186,,
-2002-03-0076,2002/03,Fase única,,16,,,Parham FC,Freemansville,1,1,,,,,,,RSSSF,rsssf:antig03:190,,inferred
+2002-03-0076,2002/03,Fase única,,16,2003-01-17,,Parham FC,Freemansville,1,1,,,,,,,RSSSF,rsssf:antig03:190,,inferred; data incerta (a página: 17/01?)
 2002-03-0077,2002/03,Fase única,,16,2003-01-18,,Bassa,Liberta Black Hawks,9,1,,,,,,,RSSSF,rsssf:antig03:192,,
 2002-03-0078,2002/03,Fase única,,16,2003-01-19,,English Harbour,SAP,0,2,,,,,,,RSSSF,rsssf:antig03:194,,
 2002-03-0079,2002/03,Fase única,,16,2003-01-19,,Hoppers,Lion Hill Spliff,4,1,,,,,,,RSSSF,rsssf:antig03:195,,
@@ -402,7 +402,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0087,2002/03,Fase única,,18,2003-02-01,,Bassa,Freemansville,1,0,,,,,,,RSSSF,rsssf:antig03:211,,
 2002-03-0088,2002/03,Fase única,,18,2003-02-02,,Lion Hill Spliff,SAP,2,10,,,,,,,RSSSF,rsssf:antig03:213,,
 2002-03-0089,2002/03,Fase única,,18,2003-02-02,,English Harbour,Hoppers,1,4,,,,,,,RSSSF,rsssf:antig03:214,,
-2002-03-0090,2002/03,Fase única,,18,,,Aston Villa (Antígua),Parham FC,1,1,,,,,,,RSSSF,rsssf:antig03:216,,
+2002-03-0090,2002/03,Fase única,,18,2003-02-03,,Aston Villa (Antígua),Parham FC,1,1,,,,,,,RSSSF,rsssf:antig03:216,,data incerta (a página: 03/02?)
 2003-04-0001,2003/04,Fase única,,1,2003-10-11,,Hoppers,Old Road,1,2,,,,,,,RSSSF,rsssf:antig04:29,,
 2003-04-0002,2003/04,Fase única,,1,2003-10-11,,Parham FC,Police (Antígua),2,0,,,,,,,RSSSF,rsssf:antig04:31,,
 2003-04-0003,2003/04,Fase única,,1,2003-11-25,,English Harbour,Empire,0,1,,,,,,,RSSSF,rsssf:antig04:34,,
@@ -445,7 +445,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0040,2003/04,Fase única,,10,2004-01-01,,Bassa,Parham FC,1,1,,,,,,,RSSSF,rsssf:antig04:148,,
 2003-04-0041,2003/04,Fase única,,11,2003-12-27,,Hoppers,Empire,0,0,,,,,,,RSSSF,rsssf:antig04:153,,
 2003-04-0042,2003/04,Fase única,,11,2003-12-27,,Old Road,SAP,0,0,,,,,,,RSSSF,rsssf:antig04:154,,
-2003-04-0043,2003/04,Fase única,,11,2004-01-07,,Police (Antígua),Bassa,,,,,vit_v,,,,RSSSF,rsssf:antig04:156,,vitória do Bassa sem placar conhecido (a página diz só quem venceu)
+2003-04-0043,2003/04,Fase única,,11,2004-01-07,,Police (Antígua),Bassa,,,,,vit_v,,,,RSSSF,rsssf:antig04:156,,"vitória do Bassa sem placar conhecido (a página diz só quem venceu, com a nota ""[Police scored 1 goal but lost]"")"
 2003-04-0044,2003/04,Fase única,,11,2004-01-14,,English Harbour,Parham FC,2,2,,,,,,,RSSSF,rsssf:antig04:158,,
 2003-04-0045,2003/04,Fase única,,12,2004-01-03,,Old Road,Bassa,0,1,,,,,,,RSSSF,rsssf:antig04:162,,
 2003-04-0046,2003/04,Fase única,,12,2004-01-03,,Hoppers,SAP,2,4,,,,,,,RSSSF,rsssf:antig04:164,,
@@ -595,10 +595,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0050,2005/06,Fase única,,10,2005-11-13,,Wadadli,SAP,1,2,,,,,,,RSSSF,rsssf:antig06:183,,
 2005-06-0051,2005/06,Fase única,,10,2005-11-13,,Hoppers,Liberta Black Hawks,1,1,,,,,,,RSSSF,rsssf:antig06:185,,
 2005-06-0052,2005/06,Fase única,,10,2005-11-16,,Parham FC,Wadadli,0,0,,,,,,,RSSSF,rsssf:antig06:189,,
-2005-06-0053,2005/06,Fase única,,11,2005-11-19,,Aston Villa (Antígua),Empire,,,,,vit_m,,,,RSSSF,rsssf:antig06:193,,vitória do Aston Villa (Antígua) sem placar conhecido (a página diz só quem venceu)
+2005-06-0053,2005/06,Fase única,,11,2005-11-19,,Aston Villa (Antígua),Empire,,,,,vit_m,,,,RSSSF,rsssf:antig06:193,,"vitória do Aston Villa (Antígua) sem placar conhecido (a página diz só quem venceu, com a nota ""[by 2 goals]"")"
 2005-06-0054,2005/06,Fase única,,11,2005-11-19,,Old Road,Bassa,1,5,,,,,,,RSSSF,rsssf:antig06:194,,inferred
 2005-06-0055,2005/06,Fase única,,11,2005-11-20,,Parham FC,SAP,0,0,,,,,,,RSSSF,rsssf:antig06:196,,
-2005-06-0056,2005/06,Fase única,,11,2005-11-20,,Hoppers,Wadadli,,,,,vit_m,,,,RSSSF,rsssf:antig06:197,,vitória do Hoppers sem placar conhecido (a página diz só quem venceu)
+2005-06-0056,2005/06,Fase única,,11,2005-11-20,,Hoppers,Wadadli,,,,,vit_m,,,,RSSSF,rsssf:antig06:197,,"vitória do Hoppers sem placar conhecido (a página diz só quem venceu, com a nota ""[by 2 goals]"")"
 2005-06-0057,2005/06,Fase única,,11,,,West Ham (Antígua),Liberta Black Hawks,1,2,,,,,,,RSSSF,rsssf:antig06:199,,
 2005-06-0058,2005/06,Fase única,,11,2005-11-23,,Empire,West Ham (Antígua),6,2,,,,,,,RSSSF,rsssf:antig06:202,,
 2005-06-0059,2005/06,Fase única,,11,2005-11-25,,Aston Villa (Antígua),Hoppers,0,0,,,,,,,RSSSF,rsssf:antig06:207,,inferred
@@ -616,7 +616,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0071,2005/06,Fase única,,11,2005-12-09,,Hoppers,Old Road,3,0,,,,,,,RSSSF,rsssf:antig06:240,,
 2005-06-0072,2005/06,Fase única,,11,2005-12-09,,Bassa,SAP,2,2,,,,,,,RSSSF,rsssf:antig06:242,,
 2005-06-0073,2005/06,Fase única,,11,,,Wadadli,Liberta Black Hawks,1,0,,,,,,,RSSSF,rsssf:antig06:245,,
-2005-06-0074,2005/06,Fase única,,11,,,Empire,Wadadli,,,,,vit_m,,,,RSSSF,rsssf:antig06:246,,vitória do Empire sem placar conhecido (a página diz só quem venceu)
+2005-06-0074,2005/06,Fase única,,11,,,Empire,Wadadli,,,,,vit_m,,,,RSSSF,rsssf:antig06:246,,"vitória do Empire sem placar conhecido (a página diz só quem venceu, com a nota ""[by 2 goals]"")"
 2005-06-0075,2005/06,Fase única,,11,,,West Ham (Antígua),Parham FC,,,,,vit_v,,,,RSSSF,rsssf:antig06:247,,vitória do Parham FC sem placar conhecido (a página diz só quem venceu)
 2005-06-0076,2005/06,Fase única,,11,2005-12-14,,Old Road,Parham FC,0,0,,,,,,,RSSSF,rsssf:antig06:250,,
 2005-06-0077,2005/06,Fase única,,11,2005-12-16,,Wadadli,West Ham (Antígua),3,0,,,,,,,RSSSF,rsssf:antig06:253,,
@@ -625,7 +625,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0080,2005/06,Fase única,,11,2005-12-26,,SAP,Old Road,1,1,,,,,,,RSSSF,rsssf:antig06:261,,
 2005-06-0081,2005/06,Fase única,,11,2005-12-26,,Hoppers,Bassa,2,3,,,,,,,RSSSF,rsssf:antig06:263,,
 2005-06-0082,2005/06,Fase única,,11,2005-12-28,,Liberta Black Hawks,Parham FC,1,0,,,,,,,RSSSF,rsssf:antig06:268,,
-2005-06-0083,2005/06,Fase única,,11,2005-12-30,,West Ham (Antígua),Old Road,,,,,vit_v,,,,RSSSF,rsssf:antig06:272,,vitória do Old Road sem placar conhecido (a página diz só quem venceu)
+2005-06-0083,2005/06,Fase única,,11,2005-12-30,,West Ham (Antígua),Old Road,,,,,vit_v,,,,RSSSF,rsssf:antig06:272,,"vitória do Old Road sem placar conhecido (a página diz só quem venceu, com a nota ""[by 4 goals?]"")"
 2005-06-0084,2005/06,Fase única,,11,2005-12-31,,Wadadli,Aston Villa (Antígua),1,1,,,,,,,RSSSF,rsssf:antig06:274,,
 2005-06-0085,2005/06,Fase única,,11,2005-12-31,,Liberta Black Hawks,SAP,1,4,,,,,,,RSSSF,rsssf:antig06:276,,
 2005-06-0086,2005/06,Fase única,,11,2006-01-01,,Hoppers,Empire,2,1,,,,,,,RSSSF,rsssf:antig06:280,,
@@ -645,7 +645,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0009,2006/07,Fase única,,2,2006-10-08,,Bassa,Parham FC,2,1,,,,,,,RSSSF,rsssf:antig07:48,,
 2006-07-0010,2006/07,Fase única,,2,2006-10-08,,Aston Villa (Antígua),Sea View Farm,1,0,,,,,,,RSSSF,rsssf:antig07:49,,
 2006-07-0011,2006/07,Fase única,,3,2006-10-13,,Sea View Farm,Liberta Black Hawks,0,2,,,,,,,RSSSF,rsssf:antig07:53,,
-2006-07-0012,2006/07,Fase única,,3,,,Freemansville,Empire,1,1,,,,,,,RSSSF,rsssf:antig07:55,,
+2006-07-0012,2006/07,Fase única,,3,2006-10-14,,Freemansville,Empire,1,1,,,,,,,RSSSF,rsssf:antig07:55,,data incerta (a página: 14/10?)
 2006-07-0013,2006/07,Fase única,,3,2006-10-15,,Bassa,Hoppers,0,0,,,,,,,RSSSF,rsssf:antig07:57,,
 2006-07-0014,2006/07,Fase única,,3,2006-10-15,,Parham FC,SAP,2,2,,,,,,,RSSSF,rsssf:antig07:58,,
 2006-07-0015,2006/07,Fase única,,3,2006-12-06,,Old Road,Aston Villa (Antígua),2,2,,,,,,,RSSSF,rsssf:antig07:60,,

@@ -255,7 +255,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0022,2011,Fase única,,6,2011-07-24,,VSADC,Lancers,5,2,,,,,,,RSSSF,rsssf:stlucia2012:61,,
 2011-0023,2011,Fase única,,6,2011-07-24,,Challengers,Northern United (Santa Lúcia),1,1,,,,,,,RSSSF,rsssf:stlucia2012:62,,
 2011-0024,2011,Fase única,,7,2011-08-14,,Big Players,Challengers,4,0,,,,,,,RSSSF,rsssf:stlucia2012:78,,
-2011-0025,2011,Fase única,,8,,,Northern United (Santa Lúcia),Big Players,0,1,,,,,,,RSSSF,rsssf:stlucia2012:85,,
+2011-0025,2011,Fase única,,8,2011-08-18,,Northern United (Santa Lúcia),Big Players,0,1,,,,,,,RSSSF,rsssf:stlucia2012:85,,data incerta (a página: 18/08?)
 2011-0026,2011,Fase única,,9,,,Big Players,Square United,0,1,,,,,,,RSSSF,rsssf:stlucia2012:93,,
 2011-0027,2011,Fase única,,10,,,Big Players,Lancers,2,0,,,,,,,RSSSF,rsssf:stlucia2012:96,,
 2011-0028,2011,Fase única,,,2011-09-11,,Pakis,Big Players,,,,,vit_m,,,,RSSSF,rsssf:stlucia2012:100,,vitória do Pakis sem placar conhecido (a página diz só quem venceu)
@@ -271,8 +271,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0038,2011,Fase única,,14,2011-10-23,,Rovers United,Northern United (Santa Lúcia),2,1,,,,,,,RSSSF,rsssf:stlucia2012:143,,
 2012-0001,2012,Fase única,,1,2012-04-01,,Square United,Aux Lyons United,0,4,,,,,,,RSSSF,rsssf:stlucia2012b:32,,
 2012-0002,2012,Fase única,,1,2012-04-01,,VSADC,Big Players,1,1,,,,,,,RSSSF,rsssf:stlucia2012b:33,,
-2012-0003,2012,Fase única,,1,,,Square United,Challengers,1,1,,,,,,,RSSSF,rsssf:stlucia2012b:38,,
-2012-0004,2012,Fase única,,1,,,Northern United (Santa Lúcia),VSADC,2,2,,,,,,,RSSSF,rsssf:stlucia2012b:39,,
+2012-0003,2012,Fase única,,1,2012-04-14,,Square United,Challengers,1,1,,,,,,,RSSSF,rsssf:stlucia2012b:38,,data incerta (a página: 14/04?)
+2012-0004,2012,Fase única,,1,2012-04-14,,Northern United (Santa Lúcia),VSADC,2,2,,,,,,,RSSSF,rsssf:stlucia2012b:39,,data incerta (a página: 14/04?)
 2012-0005,2012,Fase única,,1,2012-06-17,,Northern United (Santa Lúcia),NYAH,6,1,,,,,,,RSSSF,rsssf:stlucia2012b:42,,
 2012-0006,2012,Fase única,,1,2012-06-17,,Big Players,Pakis,2,1,,,,,,,RSSSF,rsssf:stlucia2012b:43,,
 2012-0007,2012,Fase única,,1,2012-06-17,,VSADC,Challengers,0,1,,,,,,,RSSSF,rsssf:stlucia2012b:44,,

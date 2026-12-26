@@ -36,21 +36,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0009,2010/11,Fase única,,3,,,Orléans Attackers,FC Concordia,1,1,,,,,,,RSSSF,rsssf:frant2011:1400,,
 2010-11-0010,2010/11,Fase única,,4,2011-02-11,,Orléans Attackers,United Stars,1,2,,,,,,,RSSSF,rsssf:frant2011:1405,,
 2010-11-0011,2010/11,Fase única,,4,2011-02-12,,Junior Stars,Juventus de Saint-Martin,6,0,,,,,,,RSSSF,rsssf:frant2011:1407,,
-2010-11-0012,2010/11,Fase única,,4,,,FC Marigot,FC Concordia,,,,,vit_m,,,,RSSSF,rsssf:frant2011:1409,,vitória do FC Marigot sem placar conhecido (a página diz só quem venceu)
+2010-11-0012,2010/11,Fase única,,4,,,FC Marigot,FC Concordia,,,,,vit_m,,,,RSSSF,rsssf:frant2011:1409,,"vitória do FC Marigot sem placar conhecido (a página diz só quem venceu, com a nota ""[by 3 goals]"")"
 2010-11-0013,2010/11,Fase única,,5,2011-02-18,,FC Marigot,United Stars,3,3,,,,,,,RSSSF,rsssf:frant2011:1414,,
 2010-11-0014,2010/11,Fase única,,5,2011-02-19,,FC Concordia,Juventus de Saint-Martin,2,3,,,,,,,RSSSF,rsssf:frant2011:1416,,
 2010-11-0015,2010/11,Fase única,,5,2011-02-20,,Saint-Louis Stars,Junior Stars,0,8,,,,,,,RSSSF,rsssf:frant2011:1418,,
 2010-11-0016,2010/11,Fase única,,6,2011-02-25,,Junior Stars,FC Marigot,4,3,,,,,,,RSSSF,rsssf:frant2011:1423,,
 2010-11-0017,2010/11,Fase única,,6,2011-02-26,,Saint-Louis Stars,United Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1425,,
 2010-11-0018,2010/11,Fase única,,6,2011-02-27,,Orléans Attackers,Juventus de Saint-Martin,0,1,,,,,,,RSSSF,rsssf:frant2011:1427,,
-2010-11-0019,2010/11,Fase única,,7,2011-03-18,,Junior Stars,FC Concordia,,,,,vit_m,,,,RSSSF,rsssf:frant2011:1431,,vitória do Junior Stars sem placar conhecido (a página diz só quem venceu)
-2010-11-0020,2010/11,Fase única,,7,2011-03-18,,Saint-Louis Stars,Orléans Attackers,,,,,vit_v,,,,RSSSF,rsssf:frant2011:1432,,vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu)
-2010-11-0021,2010/11,Fase única,,7,2011-03-18,,FC Marigot,Juventus de Saint-Martin,,,,,vit_v,,,,RSSSF,rsssf:frant2011:1433,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
+2010-11-0019,2010/11,Fase única,,7,2011-03-18,,Junior Stars,FC Concordia,,,,,vit_m,,,,RSSSF,rsssf:frant2011:1431,,"vitória do Junior Stars sem placar conhecido (a página diz só quem venceu, com a nota ""[by 6 goals]"")"
+2010-11-0020,2010/11,Fase única,,7,2011-03-18,,Saint-Louis Stars,Orléans Attackers,,,,,vit_v,,,,RSSSF,rsssf:frant2011:1432,,"vitória do Orléans Attackers sem placar conhecido (a página diz só quem venceu, com a nota ""[by 3 goals]"")"
+2010-11-0021,2010/11,Fase única,,7,2011-03-18,,FC Marigot,Juventus de Saint-Martin,,,,,vit_v,,,,RSSSF,rsssf:frant2011:1433,,"vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu, com a nota ""[by 1 goal]"")"
 2010-11-0022,2010/11,Fase única,,8,,,FC Concordia,FC Marigot,1,6,,,,,,,RSSSF,rsssf:frant2011:1437,,
 2010-11-0023,2010/11,Fase única,,8,,,Juventus de Saint-Martin,Junior Stars,2,2,,,,,,,RSSSF,rsssf:frant2011:1438,,
 2010-11-0024,2010/11,Fase única,,8,,,United Stars,Orléans Attackers,0,3,,,,,,,RSSSF,rsssf:frant2011:1439,,
 2010-11-0025,2010/11,Fase única,,9,2011-04-08,,Saint-Louis Stars,FC Concordia,,,,,vit_v,,,,RSSSF,rsssf:frant2011:1444,,vitória do FC Concordia sem placar conhecido (a página diz só quem venceu)
-2010-11-0026,2010/11,Fase única,,9,2011-04-09,,Juventus de Saint-Martin,United Stars,,,,,vit_m,,,,RSSSF,rsssf:frant2011:1446,,vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu)
+2010-11-0026,2010/11,Fase única,,9,2011-04-09,,Juventus de Saint-Martin,United Stars,,,,,vit_m,,,,RSSSF,rsssf:frant2011:1446,,"vitória do Juventus de Saint-Martin sem placar conhecido (a página diz só quem venceu, com a nota ""[by 3 goals]"")"
 2010-11-0027,2010/11,Fase única,,9,2011-04-10,,Orléans Attackers,FC Marigot,,,,,emp,,,,RSSSF,rsssf:frant2011:1448,,empate sem placar conhecido (a página diz só drw)
 2010-11-0028,2010/11,Fase única,,10,2011-04-15,,Orléans Attackers,FC Concordia,4,1,,,,,,,RSSSF,rsssf:frant2011:1453,,
 2010-11-0029,2010/11,Fase única,,10,2011-04-17,,United Stars,Junior Stars,0,1,,,,,,,RSSSF,rsssf:frant2011:1455,,

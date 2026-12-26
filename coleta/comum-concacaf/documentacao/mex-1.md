@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 26598 (26529 com placar); **gols:** 76512; **gols com autor:** 72145 (94%); **cartões:** 42825.
 - **Clubes:** 92; **artilheiros:** 150 edições com artilheiro (183 linhas, com empates).
 - **Classificação final:** 158 edições; **tabelas publicadas guardadas para conferência:** 2586 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão mexicana de 1902/03 ao Clausura 2026, uma edição por título: era amadora (Primera Fuerza e Liga Mayor do Distrito Federal, 1902/03-1942/43; 1920/21 e 1921/22 com duas ligas), profissional (1943/44-1995/96, com os torneios curtos México 70, Prode 85 e México 86), Invierno e Verano (1996-2002) e Apertura e Clausura (2002 em diante). O Clausura 2020 (pandemia) e a temporada 1930/31 (cancelada) não têm campeão.
 
 ## 2. Edições, fontes e regras

@@ -281,7 +281,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0049,2005/06,Primeira fase,,16,,,Cayon Rockets,Conaree,0,6,,,,,,,RSSSF,rsssf:stkitts06:170,,
 2005-06-0050,2005/06,Primeira fase,,17,2006-03-18,,Newtown United,Conaree,0,0,,,,,,,RSSSF,rsssf:stkitts06:175,,
 2005-06-0051,2005/06,Primeira fase,,17,2006-03-19,,Garden Hotspurs,Village Superstars,1,1,,,,,,,RSSSF,rsssf:stkitts06:177,,
-2005-06-0052,2005/06,Primeira fase,,17,,,St. Peter's,Cayon Rockets,0,2,,,,,,,RSSSF,rsssf:stkitts06:179,,
+2005-06-0052,2005/06,Primeira fase,,17,2006-03-30,,St. Peter's,Cayon Rockets,0,2,,,,,,,RSSSF,rsssf:stkitts06:179,,data incerta (a página: 30/03?)
 2005-06-0053,2005/06,Primeira fase,,18,2006-03-22,,Conaree,Village Superstars,3,2,,,,,,,RSSSF,rsssf:stkitts06:184,,
 2005-06-0054,2005/06,Primeira fase,,18,2006-03-22,,St. Paul's United,Newtown United,1,1,,,,,,,RSSSF,rsssf:stkitts06:185,,
 2005-06-0055,2005/06,Primeira fase,,18,2006-03-23,,Cayon Rockets,Garden Hotspurs,0,3,,,,,,,RSSSF,rsssf:stkitts06:187,,presumably awarded
@@ -561,7 +561,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0010,2009/10,Primeira fase,,2,2009-11-13,,Village Superstars,Garden Hotspurs,1,2,,,,,,,RSSSF,rsssf:stkitts2010:77,,
 2009-10-0011,2009/10,Primeira fase,,3,2009-11-14,,St. Peter's,Clarence Fitzroy Bryant College,5,1,,,,,,,RSSSF,rsssf:stkitts2010:82,"Aiden Nurse 4. 43, 46, 68pen, Kester Briggs 66; Alanje Rogers 39pen",
 2009-10-0012,2009/10,Primeira fase,,3,2009-11-14,,Newtown United,Mantab,3,0,,,,,,,RSSSF,rsssf:stkitts2010:84,,
-2009-10-0013,2009/10,Primeira fase,,3,,,Challengers United,Garden Hotspurs,3,2,,,,,,,RSSSF,rsssf:stkitts2010:87,,
+2009-10-0013,2009/10,Primeira fase,,3,2009-11-19,,Challengers United,Garden Hotspurs,3,2,,,,,,,RSSSF,rsssf:stkitts2010:87,,data incerta (a página: 19/11?)
 2009-10-0014,2009/10,Primeira fase,,3,2009-11-21,,St. Paul's United,Washington Archibald High School,6,1,,,,,,,RSSSF,rsssf:stkitts2010:91,,
 2009-10-0015,2009/10,Primeira fase,,3,2009-11-21,,Village Superstars,Conaree,2,1,,,,,,,RSSSF,rsssf:stkitts2010:94,,
 2009-10-0016,2009/10,Primeira fase,,4,2009-11-22,,Clarence Fitzroy Bryant College,Challengers United,1,0,,,,,,,RSSSF,rsssf:stkitts2010:99,,
@@ -846,7 +846,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0072,2012/13,Primeira fase,,15,2013-07-01,,Garden Hotspurs,St. Peter's,3,0,,,,,,,RSSSF,rsssf:stkitts2013:200,,
 2012-13-0073,2012/13,Primeira fase,,15,2013-07-02,,Saddlers United,Village Superstars,0,3,,,,,,,RSSSF,rsssf:stkitts2013:202,,
 2012-13-0074,2012/13,Primeira fase,,15,2013-07-03,,Newtown United,Cayon Rockets,2,1,,,,,,,RSSSF,rsssf:stkitts2013:204,,
-2012-13-0075,2012/13,Primeira fase,,15,,,St. Paul's United,St. Thomas Trinity Strikers,4,0,,,,,,,RSSSF,rsssf:stkitts2013:206,,
+2012-13-0075,2012/13,Primeira fase,,15,2013-07-10,,St. Paul's United,St. Thomas Trinity Strikers,4,0,,,,,,,RSSSF,rsssf:stkitts2013:206,,data incerta (a página: 10/07?)
 2012-13-0076,2012/13,Primeira fase,,16,2013-07-06,,Conaree,St. Thomas Trinity Strikers,3,0,,,,,,,RSSSF,rsssf:stkitts2013:210,,
 2012-13-0077,2012/13,Primeira fase,,16,2013-07-06,,Village Superstars,Garden Hotspurs,0,1,,,,,,,RSSSF,rsssf:stkitts2013:211,,
 2012-13-0078,2012/13,Primeira fase,,16,2013-07-07,,Mantab,Saddlers United,2,2,,,,,,,RSSSF,rsssf:stkitts2013:213,,
@@ -960,8 +960,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0088,2013/14,Primeira fase,,18,2014-03-16,,Saddlers United,St. Thomas Trinity Strikers,0,0,,,,,,,RSSSF,rsssf:stkitts2014:223,,
 2013-14-0089,2013/14,Primeira fase,,18,2014-03-16,,Garden Hotspurs,Newtown United,1,1,,,,,,,RSSSF,rsssf:stkitts2014:224,,
 2013-14-0090,2013/14,Primeira fase,,18,2014-03-18,,St. Peter's,Challengers United,4,0,,,,,,,RSSSF,rsssf:stkitts2014:226,,
-2013-14-0091,2013/14,Primeira fase,,19,,,St. Peter's,St. Paul's United,0,0,,,,,,,RSSSF,rsssf:stkitts2014:230,,
-2013-14-0092,2013/14,Primeira fase,,19,,,Newtown United,Mantab,3,0,,,,,,,RSSSF,rsssf:stkitts2014:231,,
+2013-14-0091,2013/14,Primeira fase,,19,2014-03-27,,St. Peter's,St. Paul's United,0,0,,,,,,,RSSSF,rsssf:stkitts2014:230,,data incerta (a página: 27/03?)
+2013-14-0092,2013/14,Primeira fase,,19,2014-03-27,,Newtown United,Mantab,3,0,,,,,,,RSSSF,rsssf:stkitts2014:231,,data incerta (a página: 27/03?)
 2013-14-0093,2013/14,Primeira fase,,19,2014-03-29,,Saddlers United,Challengers United,3,0,,,,,,,RSSSF,rsssf:stkitts2014:233,,
 2013-14-0094,2013/14,Primeira fase,,19,2014-03-29,,Garden Hotspurs,Conaree,2,0,,,,,,,RSSSF,rsssf:stkitts2014:234,,
 2013-14-0095,2013/14,Primeira fase,,19,2014-04-08,,Village Superstars,St. Thomas Trinity Strikers,1,0,,,,,,,RSSSF,rsssf:stkitts2014:236,,

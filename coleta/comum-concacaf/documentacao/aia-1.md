@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 653 (652 com placar); **gols:** 2898; **gols com autor:** 12 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 128 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga nacional de Anguila (AFA; League, AFA League Competition, National Football League, Premier League e AFA Football League) de 1997/98 a 2026, uma edição por título da lista de campeões da RSSSF (26 títulos), e 2019, abandonada sem campeão. 1999/00 não foi disputada (furacão Lenny). Até 2011/12 quase só o campeão e o topo da tabela; de 2012/13 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -54,8 +54,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 2 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 9 | 36 | 75% | 0% | 36% | 0% | 0% | 0% | 6% | 0.0 |
-| 2010s | 9 | 135 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 9 | 36 | 83% | 0% | 36% | 0% | 0% | 0% | 6% | 0.0 |
+| 2010s | 9 | 135 | 98% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 482 | 100% | 0% | 83% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.

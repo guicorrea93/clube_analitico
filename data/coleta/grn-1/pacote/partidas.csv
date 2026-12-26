@@ -45,7 +45,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0005,2000,Fase única,,2,,,GBSS,Paradise FC,3,2,,,,,,,RSSSF,rsssf:grenada00:32,,
 2000-0006,2000,Fase única,,2,,,St. John's Sports,Queens Park Rangers,3,1,,,,,,,RSSSF,rsssf:grenada00:33,,
 2000-0007,2000,Fase única,,2,,,Hard Rock (Granada),SAFL,1,1,,,,,,,RSSSF,rsssf:grenada00:34,,
-2002-0001,2002,Fase única,,1,,,Morne Jaloux,GBSS,3,0,,,,,,,RSSSF,rsssf:grenada02:16,,
+2002-0001,2002,Fase única,,1,2002-06-08,,Morne Jaloux,GBSS,3,0,,,,,,,RSSSF,rsssf:grenada02:16,,data incerta (a página: 08/06?)
 2002-0002,2002,Fase única,,1,,,Queens Park Rangers,Fontenoy United,3,1,,,,,,,RSSSF,rsssf:grenada02:18,,
 2002-0003,2002,Fase única,,1,,,Paradise FC,Springs,2,0,,,,,,,RSSSF,rsssf:grenada02:19,,
 2002-0004,2002,Fase única,,1,,,Eagles Super Strikers,Carenage FC,2,2,,,,,,,RSSSF,rsssf:grenada02:20,,
@@ -105,7 +105,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0053,2003,Fase única,,13,,,SAFL,Morne Jaloux,1,4,,,,,,,RSSSF,rsssf:grenada03:145,,
 2003-0054,2003,Fase única,,13,,,Hurricanes FC,Hard Rock (Granada),4,1,,,,,,,RSSSF,rsssf:grenada03:146,,
 2003-0055,2003,Fase única,,13,,,Fontenoy United,GBSS,2,0,,,,,,,RSSSF,rsssf:grenada03:147,,
-2003-0056,2003,Fase única,,13,,,Springs,Queens Park Rangers,0,1,,,,,,,RSSSF,rsssf:grenada03:149,,
+2003-0056,2003,Fase única,,13,,,Springs,Queens Park Rangers,0,1,,,,,,,RSSSF,rsssf:grenada03:149,,"data provável 26/10/2003 (a página põe ""?""; sem data: o QPR teria 2 jogos no dia)"
 2003-0057,2003,Fase única,,14,,,Hard Rock (Granada),Fontenoy United,0,3,,,,,,,RSSSF,rsssf:grenada03:152,,
 2003-0058,2003,Fase única,,14,,,GBSS,SAFL,4,2,,,,,,,RSSSF,rsssf:grenada03:153,,
 2003-0059,2003,Fase única,,14,,,Queens Park Rangers,Carenage FC,4,1,,,,,,,RSSSF,rsssf:grenada03:154,,
@@ -114,8 +114,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0062,2003,Fase única,,15,2003-10-05,,Hurricanes FC,Queens Park Rangers,2,1,,,,,,,RSSSF,rsssf:grenada03:160,,
 2003-0063,2003,Fase única,,15,2003-10-05,,SAFL,Springs,1,1,,,,,,,RSSSF,rsssf:grenada03:161,,
 2003-0064,2003,Fase única,,15,2003-10-05,,Morne Jaloux,Fontenoy United,1,4,,,,,,,RSSSF,rsssf:grenada03:162,,
-2003-0065,2003,Fase única,,15,,,Hard Rock (Granada),Carenage FC,5,0,,,,,,,RSSSF,rsssf:grenada03:164,,5-1?
-2003-0066,2003,Fase única,,15,,,GBSS,Paradise FC,1,3,,,,,,,RSSSF,rsssf:grenada03:166,,
+2003-0065,2003,Fase única,,15,2003-10-06,,Hard Rock (Granada),Carenage FC,5,0,,,,,,,RSSSF,rsssf:grenada03:164,,5-1?; data incerta (a página: 06/10?)
+2003-0066,2003,Fase única,,15,2003-10-28,,GBSS,Paradise FC,1,3,,,,,,,RSSSF,rsssf:grenada03:166,,data incerta (a página: 28/10?)
 2003-0067,2003,Fase única,,16,,,Springs,GBSS,2,2,,,,,,,RSSSF,rsssf:grenada03:170,,
 2003-0068,2003,Fase única,,16,,,Carenage FC,Morne Jaloux,1,4,,,,,,,RSSSF,rsssf:grenada03:171,,2-4?
 2003-0069,2003,Fase única,,16,,,Fontenoy United,Hurricanes FC,1,2,,,,,,,RSSSF,rsssf:grenada03:172,,
@@ -636,7 +636,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0007,2012,Fase única,,2,2012-06-16,,Police (Granada),Fontenoy United,3,4,,,,,,,RSSSF,rsssf:grenada2012:51,,
 2012-0008,2012,Fase única,,2,2012-06-17,,Eagles Super Strikers,Hard Rock (Granada),3,1,,,,,,,RSSSF,rsssf:grenada2012:53,,
 2012-0009,2012,Fase única,,2,2012-06-17,,Queens Park Rangers,Chantimelle FC,1,1,,,,,,,RSSSF,rsssf:grenada2012:54,,
-2012-0010,2012,Fase única,,2,,,Paradise FC,GBSS,4,0,,,,,,,RSSSF,rsssf:grenada2012:56,,"sem data: a página põe ""[Jul 4?]"" e o ogol dá 17/06/2012 (as fontes divergem; GRN1-021)"
+2012-0010,2012,Fase única,,2,2012-07-04,,Paradise FC,GBSS,4,0,,,,,,,RSSSF,rsssf:grenada2012:56,,"data incerta (a página: 04/07?); sem data: a página põe ""[Jul 4?]"" e o ogol dá 17/06/2012 (as fontes divergem; GRN1-021)"
 2012-0011,2012,Fase única,,3,2012-06-23,,GBSS,Police (Granada),3,0,,,,,,,RSSSF,rsssf:grenada2012:60,,
 2012-0012,2012,Fase única,,3,2012-06-23,,Hard Rock (Granada),Paradise FC,3,1,,,,,,,RSSSF,rsssf:grenada2012:61,,
 2012-0013,2012,Fase única,,3,2012-06-24,,Eagles Super Strikers,Queens Park Rangers,0,1,,,,,,,RSSSF,rsssf:grenada2012:63,,

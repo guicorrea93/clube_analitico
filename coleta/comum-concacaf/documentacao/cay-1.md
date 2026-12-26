@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3170 (3025 com placar); **gols:** 11954; **gols com autor:** 409 (3%); **cartões:** 0.
 - **Clubes:** 75; **artilheiros:** 12 edições com artilheiro (13 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 727 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga nacional da CIFA de 1970/71 a 2025/26 (Soccer League, Division One, National League Division One, Foster's League, CIFA Premier League), uma edição por título da lista de campeões da RSSSF (55 títulos; 1982/83 não houve liga), com os playoffs de campeonato como fases. Até 2007/08 quase sempre só parte dos jogos (fonte de jornal); de 2008/09 em diante os jogos completos (os de 2011/12 do ogol), menos 2022, 2022/23 e 2024/25.
 
 ## 2. Edições, fontes e regras
@@ -53,10 +53,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1970s | 10 | 542 | 67% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 9 | 321 | 93% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 456 | 80% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 662 | 70% | 0% | 60% | 0% | 0% | 0% | 19% | 0.0 |
+| 1970s | 10 | 542 | 71% | 0% | 70% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 9 | 321 | 95% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 456 | 84% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 662 | 72% | 0% | 60% | 0% | 0% | 0% | 19% | 0.0 |
 | 2010s | 10 | 837 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 352 | 97% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -483,10 +483,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Identidades presumidas ou separadas por falta de fonte: Bodden Town Nissan = Nissan United; PC East End = East End United; o Commodity Strikers (1978/79) separado do Strikers FC; o Cable & Wireless (1971/72) separado do Cable & Wireless Exiles (1978/79); o Barclays, o Barclays Eagles e o West Bay Eagles à parte.
 - Ficaram fora: as copas, a 2ª divisão, as ligas de Cayman Brac e das comunidades, a CIFA Master League 2006 e a 2026/27 (entra depois do fim da temporada). Não há hora, estádio nem cartões; os gols com autor são só de 2007/08 a 2009/10. Artilheiros em 12 temporadas, de 2000/01 a 2025/26 (13 linhas), onde a RSSSF e a Wikipédia en se conferem (CAY1-008, D-75); o de 2002/03 vai com o clube da página (FC International).
 - Rebaixados: Roma United 2008/09 e Cayman Athletic SC 2016/17 sem a marca (NAO_REBAIXADOS); East End 1991/92, Sunset 2000/01 e Future 2023/24 ficam rebaixados, com a nota de que jogaram a edição seguinte. 1989/90: Boca Juniors 7º e Nissan United 8º pelo desempate.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cay-1.md`):
-
-- RC5-197 (baixa) C datas (intervalo, decisão de 23/12) — 1971/72: cayman72 (linhas 117, 127 e 137 do HTML) dá os dois dias; na mesma página o "[Sep 4,5]" já vem com "data entre" (The Aliens 0-6 West Bay Lions). O CONSERTA_TEXTO da liga troca as três linhas por "[date unknown]" (motivo:
 
 ## 10. Arquivos e comandos
 

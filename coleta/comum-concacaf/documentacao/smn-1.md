@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 310 (285 com placar); **gols:** 1150; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 22; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 54 edições; **tabelas publicadas guardadas para conferência:** 108 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Liga do lado francês da ilha de São Martinho (Saint-Martin; Première Division, depois "Ligue") de 1970 a 2024/25, uma edição por título da lista de campeões da RSSSF (52 títulos de 1970/71 a 2024/25), mais 1970 (campeão desconhecido) e 2018/19 (interrompida, com o Junior Stars campeão declarado: D-225). 2017/18 (furacões Irma e Maria) e 2019/20 não foram disputadas. A liga de Saint-Barthélemy, a outra ilha da coletividade, é outra e fica de fora. Até 2008/09 quase só o campeão; de 1999/00 em diante as tabelas e parte dos jogos das páginas da RSSSF (completos em 2013/14, 2015/16, 2016/17 e na fase regular de 2020/21).
 
 ## 2. Edições, fontes e regras

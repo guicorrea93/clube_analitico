@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1228 (1225 com placar); **gols:** 5413; **gols com autor:** 223 (4%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 90 edições; **tabelas publicadas guardadas para conferência:** 238 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão de Porto Rico de 1911 ao Apertura 2026, uma edição por título da linha oficial da lista de campeões da RSSSF (88 títulos) e as de 1982 e 1990, que a lista não tem (futbolboricua e Wikipédia en; 90 edições): Torneo Nacional Superior (1911 a 2001/02; até 1997/98 só o campeão), Campeonato Nacional (2005 a 2007), Puerto Rico Soccer League e Liga Nacional (2008 a 2016) e Liga Puerto Rico (2018/19 em diante, com Apertura e Clausura de 2022 em diante). Fica de fora a Liga Mayor dissidente (1997 a 2005).
 
 ## 2. Edições, fontes e regras
@@ -491,10 +491,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A Liga Mayor de Fútbol (1997 a 2005, dissidente) fica de fora (escopo A); pode virar competição própria.
 - Identidades pelas tabelas: Atléticos Fraigcomar = Fraigcomar, separado dos Atléticos de Río Piedras; dois Leones (Ponce e Maunabo); Roosevelt, Guayama e Don Bosco dos títulos antigos = os clubes de mesmo nome de 1998 em diante.
 - A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-pur-1/).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/pur-1.md`):
-
-- RC5-205 (baixa) C datas ('inferred' no título da rodada) — 2005: RSSSF p-rico05 l.177: 'Round 1 [Oct 23; inferred]'; a mesma marca em jogo ('[Apr 16, inferred]', hai-1 2003) fica com a data | SUGESTÃO: data 23/10/2005 com 'data deduzida pela página (inferred)' na observação, ou sem da
 
 ## 10. Arquivos e comandos
 

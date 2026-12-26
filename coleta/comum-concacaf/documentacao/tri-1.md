@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2578 (2564 com placar); **gols:** 8303; **gols com autor:** 264 (3%); **cartões:** 0.
 - **Clubes:** 60; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 112 edições; **tabelas publicadas guardadas para conferência:** 335 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Port of Spain Football League (1908-1973), National League (1974-1995), Semi-Professional League (1996-1998) e Professional League / TT Premier League (1999-2025/26), como a contagem de títulos da RSSSF (112). Ficam fora a Tobago League, a Second League e as ligas locais.
 
 ## 2. Edições, fontes e regras
@@ -64,7 +64,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 132 | 84% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 132 | 85% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1041 | 98% | 0% | 100% | 0% | 0% | 0% | 8% | 0.0 |
 | 2010s | 10 | 899 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 4 | 506 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |

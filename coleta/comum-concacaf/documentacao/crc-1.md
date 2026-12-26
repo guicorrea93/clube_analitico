@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 7063 (7059 com placar); **gols:** 19004; **gols com autor:** 2995 (16%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 123 edições; **tabelas publicadas guardadas para conferência:** 1333 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão da Costa Rica de 1921 ao Clausura 2026, uma edição por título, como a contagem oficial da UNAFUT (lista da RSSSF): um campeão por ano até 2006/07 (1961 com duas entidades rivais; 1954 e 1956 sem campeonato), Apertura e Clausura de 2007/08 em diante. Até 1995/96 quase só tabelas.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 974 | 69% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 12 | 2185 | 85% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
+| 2000s | 12 | 2185 | 86% | 22% | 95% | 18% | 1% | 0% | 25% | 0.0 |
 | 2010s | 20 | 2250 | 100% | 98% | 94% | 88% | 32% | 0% | 25% | 0.0 |
 | 2020s | 13 | 1654 | 100% | 100% | 95% | 100% | 100% | 0% | 0% | 0.0 |
 
@@ -528,10 +528,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Erros de um resultado na própria página em 1998/99 e 2000/01; derrota para os dois clubes em 2002/03 (San Carlos x Herediano); um jogo faltando em 2003/04: explicados no relatório.
 - Teste de carga travado pela D-35 (Orión x Orion): fica "Orión" aqui (a liga mais antiga), e o pacote da lca-1 já usa "Orion (Santa Lúcia)"; mas o banco ainda tem o "Orion" antigo da lca-1. A trava some com a recarga da lca-1 (sem ela, a carga da crc-1 dá OK).
 - 1988/89: o bônus do Saprissa ("[1,0]", "bonus for winning 9-match stages") leva o motivo da página (MOTIVO_AJUSTE).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/crc-1.md`):
-
-- RC5-202 (media) A pódio / B ordem da classificação — 1988/89: RSSSF cos88 l.19-43: Regular Stage 'Final Standings': 1-6 Saprissa, Herediano, Alajuelense, Cartaginés, Municipal Puntarenas, Limón Northern 'Hexagonal'; 7.Uruguay de Coronado 36 ... 29; 8.San Carlos 36 ... 29; 9.AD Guan
 
 ## 10. Arquivos e comandos
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 919 (884 com placar); **gols:** 4124; **gols com autor:** 122 (3%); **cartões:** 0.
 - **Clubes:** 29; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 27 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Títulos nacionais das Bahamas da lista de campeões da RSSSF (26, de 1991/92 a 2025/26) e 2020, abandonado sem campeão. De 1991/92 a 2002/03 o título saía de uma final entre os campeões da liga de New Providence (Nassau) e da de Grand Bahama: a edição é só essa final (o jogo em 5 anos; nos outros, só o campeão). De 2008/09 em diante a BFA Senior League, a liga nacional que nasceu da fusão das duas, com os jogos das páginas da RSSSF (2009/10, 2015/16 e 2016/17 com parte dos jogos).
 
 ## 2. Edições, fontes e regras
@@ -303,10 +303,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - A tabela final de 2013/14 não fecha com os jogos: depois de 23/03/2014 faltam uns 4 jogos, há 2 sem resultado ('unk') e o abandonado COB x Lyford Cay FC não tem destino. A classificação é a tabela final da página, ordenada por pontos por jogo.
 - Identidades das notas da RSSSF: Bears FC = IM Bears = Beck's Bears = Tropigas; United FC = JS Johnson United = Britam United ('apparently'); University of the Bahamas FC = College of the Bahamas = UB Mingoes; Lyford Cay FC = Westside SC-Renegades; Western Warriors SC = Western Warriors Titans. Ficam separados por falta de fonte: Future Titans FC (2020) e Future Stars, IM Cubs e Bears, Caledonia FC e os Caledonia da NPFL.
 - Ficam de fora: as 5 temporadas sem final nacional (2001/02, 2003/04, 2005, 2005/06 e 2007), que têm a tabela e os jogos da NPFL (escopo B); a Grand Bahama FL; a NPFL antiga; a liga de Abaco; e 2026/27, em andamento. A ESPN não cobre a liga. O ogol tem 1991/92 a 2023 (/competicao/liga-bahamas/589), baixado só para os escudos (data/cache/ogol-bah-1/); o Caledonia Celtic do ogol (2008/09) é o Caledonia FC (BAH1-002: os 12 jogos têm as mesmas datas, adversários e placares; a regra vale só em 2008 e 2009, e os Caledonia da NPFL continuam separados).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bah-1.md`):
-
-- RC5-185 (baixa) C jogos (data/intervalo) — 2016/17: bahama2017 l.152-157: 'Inferred Results: [Feb 5] Western Warriors bt Bears ... [until Feb 9] Dynamos drw Bears': a página dá o jogo até 09/02/2017; o código comum põe o intervalo dos bt/lt na observação, mas o '[until ..
 
 ## 10. Arquivos e comandos
 

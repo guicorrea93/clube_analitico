@@ -25,6 +25,7 @@ from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, NAO_REBAIXADOS, VICES_OUTRAS_FONTES  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 import classificacao_comum  # noqa: E402
+import rsssf_concacaf  # noqa: E402
 import nomes_ogol  # noqa: E402
 from rsssf_concacaf import chave  # noqa: E402
 
@@ -335,13 +336,13 @@ def gravar(eds: list[dict]) -> None:
             if go:
                 fonte_id += f" ogol:{go['id']}"
                 rodada = rodada or go.get("rodada")
-                data = data or (go["data"] if go["data"][:4] != "0000" else None)
+                data = rsssf_concacaf.dia_de_fonte(data, go["data"] if go["data"][:4] != "0000" else None, "ogol", obs)   # D-245
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"
                 loc = outras_fontes._local(ge)
                 hora = loc.strftime("%H:%M") if loc.strftime("%H:%M") != "21:00" or ge["data_hora"][11:16] != "00:00" else None
-                data = data or loc.date().isoformat()
+                data = rsssf_concacaf.dia_de_fonte(data, loc.date().isoformat(), "ESPN", obs)   # D-245
                 estadio = ge.get("estadio") or estadio
                 cidade = ge.get("cidade") or cidade
                 publico = publico or (ge.get("publico") or None)

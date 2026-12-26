@@ -102,7 +102,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
         nota = m.group(4) or ""
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
-        return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
+        return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), nota)   # a nota da página vai junto (RC5-227)
     ls = [_so_vencedor(l) for l in ls]
     # Guiana: data só com o mês e "?" ("[Oct ?]", "[Jul/Aug?]", "[date ?]"): a data não é conhecida, e os jogos de baixo não
     # herdam a de cima

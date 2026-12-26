@@ -116,7 +116,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
         nota = m.group(4) or ""
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
-        return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
+        return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), nota)   # a nota da página vai junto (RC5-227)
     ls = [_so_vencedor(l) for l in ls]
     # Cuba 1999/00 a 2002/03: empates decididos nos pênaltis, a tabela dá "vencidos/perdidos" nos pênaltis ("11  1/ 1  1"): a
     # coluna de empates vira a soma (a pontuação vai em edicoes.pontos_fora)

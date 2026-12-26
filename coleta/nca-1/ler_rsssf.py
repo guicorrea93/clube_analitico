@@ -97,7 +97,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
         nota = m.group(4) or ""
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
-        return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
+        return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), nota)   # a nota da página vai junto (RC5-227)
     ls = [_so_vencedor(l) for l in ls]
     # a página de 2011/12 está em UTF-16: cada letra vem com um caractere nulo
     ls = [l.replace("\x00", "") for l in ls]

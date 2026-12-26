@@ -14,9 +14,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0011,2006/07,Fase única,,11,2007-02-17,,Attackers (Anguila),Kicks United,3,4,,,,,,,RSSSF,rsssf:anguilla07:47,,
 2007-08-0001,2007/08,Fase única,,,2007-10-27,,Doc's United,Spartans International,3,1,,,,,,,RSSSF,rsssf:anguilla08:15,,
 2007-08-0002,2007/08,Fase única,,,2007-10-28,,Kicks United,ALHCS Spartans,10,0,,,,,,,RSSSF,rsssf:anguilla08:17,,
-2007-08-0003,2007/08,Fase única,,,,,Roaring Lions,Kicks United,1,0,,,,,,,RSSSF,rsssf:anguilla08:19,,
+2007-08-0003,2007/08,Fase única,,,2007-11-07,,Roaring Lions,Kicks United,1,0,,,,,,,RSSSF,rsssf:anguilla08:19,,data incerta (a página: 07/11?)
 2007-08-0004,2007/08,Fase única,,,2007-11-18,,Attackers (Anguila),Kicks United,4,0,,,,,,,RSSSF,rsssf:anguilla08:21,,
-2007-08-0005,2007/08,Fase única,,,,,Roaring Lions,ALHCS Spartans,12,0,,,,,,,RSSSF,rsssf:anguilla08:23,,
+2007-08-0005,2007/08,Fase única,,,2007-11-24,,Roaring Lions,ALHCS Spartans,12,0,,,,,,,RSSSF,rsssf:anguilla08:23,,data incerta (a página: 24/11?)
 2007-08-0006,2007/08,Fase única,,,2007-11-24,,Attackers (Anguila),Doc's United,12,2,,,,,,,RSSSF,rsssf:anguilla08:25,,
 2007-08-0007,2007/08,Fase única,,,2007-12-01,,Attackers (Anguila),Roaring Lions,5,2,,,,,,,RSSSF,rsssf:anguilla08:27,,
 2007-08-0008,2007/08,Fase única,,,2007-12-08,,Doc's United,Spartans International,1,2,,,,,,,RSSSF,rsssf:anguilla08:30,,
@@ -30,7 +30,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0002,2008/09,Fase única,,1,2008-10-19,,Doc's United,Attackers (Anguila),0,2,,,,,,,RSSSF,rsssf:anguilla09:16,,
 2008-09-0003,2008/09,Fase única,,,2008-11-24,,ALHCS Spartans,Spartans International,1,2,,,,,,,RSSSF,rsssf:anguilla09:19,,
 2008-09-0004,2008/09,Fase única,,,2008-11-24,,Roaring Lions,Attackers (Anguila),0,2,,,,,,,RSSSF,rsssf:anguilla09:20,,
-2008-09-0005,2008/09,Fase única,,,,,ALHCS Spartans,Strikers FC,1,0,,,,,,,RSSSF,rsssf:anguilla09:23,,
+2008-09-0005,2008/09,Fase única,,,2008-12-06,,ALHCS Spartans,Strikers FC,1,0,,,,,,,RSSSF,rsssf:anguilla09:23,,data incerta (a página: 06/12?)
 2008-09-0006,2008/09,Fase única,,,2008-12-07,,Attackers (Anguila),Kicks United,0,1,,,,,,,RSSSF,rsssf:anguilla09:25,,
 2008-09-0007,2008/09,Fase única,,,2009-03-22,,Attackers (Anguila),Strikers FC,6,1,,,,,,,RSSSF,rsssf:anguilla09:28,,
 2009-10-0001,2009/10,Fase única,,,2010-02-14,,Attackers (Anguila),Roaring Lions,4,2,,,,,,,RSSSF,rsssf:anguilla2010:15,,
@@ -165,7 +165,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0020,2018,Fase única,,5,2018-04-28,,Uprising,ALHCS Spartans,2,1,,,,,,,RSSSF,rsssf:anguilla2018:80,,
 2018-0021,2018,Fase única,,6,2018-04-21,,Doc's United,Uprising,1,2,,,,,,,RSSSF,rsssf:anguilla2018:84,,
 2018-0022,2018,Fase única,,6,2018-04-21,,Roaring Lions,ALHCS Spartans,6,0,,,,,,,RSSSF,rsssf:anguilla2018:85,,
-2018-0023,2018,Fase única,,6,,,Diamond FC,Salsa Ballers,0,0,,,,,,,RSSSF,rsssf:anguilla2018:87,,
+2018-0023,2018,Fase única,,6,2018-04-22,,Diamond FC,Salsa Ballers,0,0,,,,,,,RSSSF,rsssf:anguilla2018:87,,data incerta (a página: 22/04?)
 2018-0024,2018,Fase única,,6,2018-04-29,,Enforcers,Kicks United,0,1,,,,,,,RSSSF,rsssf:anguilla2018:89,,
 2018-0025,2018,Fase única,,7,2018-05-06,,Salsa Ballers,Uprising,4,0,,,,,,,RSSSF,rsssf:anguilla2018:93,,
 2018-0026,2018,Fase única,,7,2018-05-20,,Roaring Lions,Kicks United,0,1,,,,,,,RSSSF,rsssf:anguilla2018:95,,

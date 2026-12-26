@@ -6,7 +6,7 @@ fase final e os clubes chegaram a fases diferentes:
 - depois, por fase alcançada (nivel de cada importar.py);
 - dentro da mesma fase: quem não passou da fase de liga fica na ordem da tabela da liga (a publicada, com punições);
   numa fase final em liga (quadrangular, hexagonal), a ordem da tabela dessa fase; eliminados no mata-mata, pelos pontos
-  da campanha toda, saldo e gols pró;
+  por jogo da campanha toda, saldo e gols pró por jogo (D-247);
 - números = soma de todos os jogos da edição (a tabela da fase de liga não tem os jogos do mata-mata); o ajuste de pontos
   publicado (punição, bônus) continua.
 Edição em que todos os clubes ficaram na mesma fase (liga sem fase final): nada muda.
@@ -14,6 +14,7 @@ Edição em que todos os clubes ficaram na mesma fase (liga sem fase final): nad
 from __future__ import annotations
 
 import re
+from fractions import Fraction
 
 import rsssf_concacaf
 
@@ -769,7 +770,10 @@ def d02(linhas: list[dict], nivel: dict, calc: dict, campeao: str | None, vice: 
         elif c in ordem_fase:
             dentro = (ordem_fase[c],)
         else:
-            dentro = (-(r.get("pts") or 0), -((r.get("gp") or 0) - (r.get("gc") or 0)), -(r.get("gp") or 0), ordem0[c])
+            # pontos por jogo, depois saldo e gols pró por jogo: quem parou na mesma fase pode ter jogado grupos de tamanhos
+            # diferentes (D-247, 26/12)
+            pj = lambda v: Fraction(v or 0, r["j"]) if r.get("j") else Fraction(0)
+            dentro = (-pj(r.get("pts")), -pj((r.get("gp") or 0) - (r.get("gc") or 0)), -pj(r.get("gp")), ordem0[c])
         return (-n, c not in terceiro) + dentro
 
     novas = sorted(linhas, key=chave)

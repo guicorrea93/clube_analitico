@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 537 (519 com placar); **gols:** 1699; **gols com autor:** 155 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 26 edições; **tabelas publicadas guardadas para conferência:** 109 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão de Santa Lúcia de 1997 a 2023, uma edição por título da lista de campeões da RSSSF (25 títulos; 2014 não houve) e o campeonato de 2020, abandonado sem campeão: Premier League, Gold Division, National Football Championship e SLFA First Division (2015: a President's Cup). Ficam de fora os campeões de 1980 a 1988, que a lista não sabe se eram nacionais, e a Semi-Professional League de 2024 em diante, das seleções dos distritos.
 
 ## 2. Edições, fontes e regras
@@ -52,7 +52,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 3 | 5 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 221 | 38% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
-| 2010s | 9 | 177 | 97% | 0% | 78% | 0% | 0% | 0% | 16% | 0.0 |
+| 2010s | 9 | 177 | 98% | 0% | 78% | 0% | 0% | 0% | 16% | 0.0 |
 | 2020s | 4 | 134 | 100% | 0% | 66% | 0% | 0% | 0% | 13% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na CONCACAF: nenhuma fonte em lote tem.
@@ -343,10 +343,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Ficam de fora os campeões de 1980 a 1988 (a lista não sabe se eram nacionais) e a Semi-Professional League de 2024 em diante (seleções dos distritos). A ESPN não cobre a liga; o ogol só para os escudos (data/cache/ogol-lca-1/).
 - Os 8 "bt"/"lt" de 2000, 2003/04 e 2011 entram com o código de vitória sem placar ("vit_m"/"vit_v", do painel desde 24/12; LCA1-007), com a observação "vitória do X sem placar conhecido". O ogol do cache tem 1 jogo de 2007/08 (temporada 2007, 92717.json), sem ordem de importar.
 - O "Orion (Santa Lúcia)" do pacote só chega ao banco com a recarga da lca-1; até lá, o "Orion" antigo trava o teste de carga da crc-1 (D-35). 2016: Ciceron Seagulls e Rovers United entram rebaixados no fim, sem posição. 2000: a ida "drw" do Square United x Orion entra como empate sem placar conhecido (EXTRAS).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/lca-1.md`):
-
-- LCA1-007 (baixa) C jogos — 2000; 2003/04; 2011: RSSSF stlucia00 (linhas 36, 40, 41), stlucia03 (36, 77), stlucia2012 (92, 120, 133): bt/lt = venceu/perdeu, placar não conhecido, não W.O. É o CIV1-014/CGO1-021 herdado | SUGESTÃO: um código próprio de "vitória sem placa
 
 ## 10. Arquivos e comandos
 

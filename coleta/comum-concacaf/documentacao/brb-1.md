@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2251 (2228 com placar); **gols:** 7662; **gols com autor:** 1963 (26%); **cartões:** 0.
 - **Clubes:** 51; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 67 edições; **tabelas publicadas guardadas para conferência:** 302 linhas.
-- **No banco:** ainda não; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão de Barbados (Premier League / Premier Division) de 1937/38 a 2026, uma edição por título da lista de campeões da RSSSF (66 títulos), e 2020, abandonado sem campeão. Até 1997 quase só o campeão; de 1998 em diante os jogos das páginas da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -53,8 +53,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 8 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 8 | 18 | 72% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 767 | 94% | 0% | 80% | 0% | 0% | 0% | 61% | 0.0 |
+| 1990s | 8 | 18 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 767 | 95% | 0% | 80% | 0% | 0% | 0% | 61% | 0.0 |
 | 2010s | 10 | 946 | 100% | 0% | 99% | 0% | 0% | 0% | 14% | 0.0 |
 | 2020s | 5 | 445 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -371,9 +371,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/brb-1.md`):
 
-- BRB1-013 (baixa) D autores — 2001 a 2011: Causas: 'own goal'/'og' derruba o jogo inteiro (ex.: 2004-0011 'Ryan Lucas 3, 36, 88, own goal 49'; 2007-0032; 2011-0003); o formato de 2001 'Nome N' = N gols (2001-0001 'Kirk Cox 4'); minuto escrito como placar ('3-1');
 - BRB1-022 (baixa) B rebaixados — 2003: A página de 2003 não diz quem caiu na 1ª (só 'Promoted: Beverley Hills and Eden Stars' na Division One); não achei 2ª fonte, e a regra é não marcar pela ausência | SUGESTÃO: deixar como está até achar fonte (Nation ou Ad
-- RC5-194 (baixa) A num_clubes — 1964: barb64 l.11-20 dá 10 clubes (Notre Dame ... Lodge School) | SUGESTÃO: num_clubes 10 na edição 1964; fonte: https://www.rsssf.org/tablesb/barb64.html ; mexer em: coleta/brb-1/importar.py (num_clubes das edições com tabela
 
 ## 10. Arquivos e comandos
 

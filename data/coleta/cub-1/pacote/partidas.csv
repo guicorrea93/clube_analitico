@@ -508,7 +508,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0176,1999/00,Final,,,2000-02-06,,La Habana,Pinar del Río,1,2,,,,,,,RSSSF,rsssf:cuba00:446,"Manuel Bobadilla 69; Yomber Aguado 21, Carlos Torres 89 kick-off by Diego Maradona",
 2000-01-0001,2000/01,Primeira fase,B,,,,Villa Clara,Cienfuegos,3,0,,,,,,,RSSSF,rsssf:cuba01:16,,
 2000-01-0002,2000/01,Primeira fase,B,,,,Cienfuegos,Villa Clara,2,1,,,,,,,RSSSF,rsssf:cuba01:17,,
-2000-01-0003,2000/01,Primeira fase,A,,,,La Habana,Pinar del Río,,,,,vit_m,,,,RSSSF,rsssf:cuba01:18,,vitória do La Habana sem placar conhecido (a página diz só quem venceu)
+2000-01-0003,2000/01,Primeira fase,A,,,,La Habana,Pinar del Río,,,,,vit_m,,,,RSSSF,rsssf:cuba01:18,,"vitória do La Habana sem placar conhecido (a página diz só quem venceu, com a nota ""[in 2nd half of elimination phase]"")"
 2000-01-0004,2000/01,Primeira fase,A,13,,,Pinar del Río,Isla de la Juventud,1,0,,,,,,,RSSSF,rsssf:cuba01:21,,
 2000-01-0005,2000/01,Primeira fase,B,13,,,Villa Clara,Matanzas,6,1,,,,,,,RSSSF,rsssf:cuba01:22,,
 2000-01-0006,2000/01,Primeira fase,D,13,,,Santiago de Cuba,Guantánamo,5,0,,,,,,,RSSSF,rsssf:cuba01:23,,
@@ -533,11 +533,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0025,2000/01,Segunda fase,,2,,,Pinar del Río,Holguín,1,0,,,,,,,RSSSF,rsssf:cuba01:103,,
 2000-01-0026,2000/01,Segunda fase,,2,,,Ciego de Ávila,Villa Clara,0,0,5,6,,,,,RSSSF,rsssf:cuba01:104,,5-6 pen
 2000-01-0027,2000/01,Segunda fase,,2,,,Cienfuegos,Sancti Spíritus,1,2,,,,,,,RSSSF,rsssf:cuba01:105,,
-2000-01-0028,2000/01,Segunda fase,,3,2000-11-08,,Ciego de Ávila,Pinar del Río,,,,,vit_v,,,,RSSSF,rsssf:cuba01:108,,vitória do Pinar del Río sem placar conhecido (a página diz só quem venceu)
-2000-01-0029,2000/01,Segunda fase,,3,2000-11-08,,Sancti Spíritus,La Habana,,,,,vit_m,,,,RSSSF,rsssf:cuba01:109,,vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu)
+2000-01-0028,2000/01,Segunda fase,,3,2000-11-08,,Ciego de Ávila,Pinar del Río,,,,,vit_v,,,,RSSSF,rsssf:cuba01:108,,"vitória do Pinar del Río sem placar conhecido (a página diz só quem venceu, com a nota ""[by 1 goal]"")"
+2000-01-0029,2000/01,Segunda fase,,3,2000-11-08,,Sancti Spíritus,La Habana,,,,,vit_m,,,,RSSSF,rsssf:cuba01:109,,"vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu, com a nota ""[CHA did not score; by at least 2 goals]"")"
 2000-01-0030,2000/01,Segunda fase,,3,2000-11-08,,Holguín,Camagüey,0,0,,,,,,,RSSSF,rsssf:cuba01:110,,Camagüey on pen
-2000-01-0031,2000/01,Segunda fase,,3,2000-11-08,,Santiago de Cuba,Industriales (1999),,,,,vit_m,,,,RSSSF,rsssf:cuba01:111,,vitória do Santiago de Cuba sem placar conhecido (a página diz só quem venceu)
-2000-01-0032,2000/01,Segunda fase,,3,2000-11-08,,Cienfuegos,Villa Clara,,,,,vit_m,,,,RSSSF,rsssf:cuba01:112,,vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu)
+2000-01-0031,2000/01,Segunda fase,,3,2000-11-08,,Santiago de Cuba,Industriales (1999),,,,,vit_m,,,,RSSSF,rsssf:cuba01:111,,"vitória do Santiago de Cuba sem placar conhecido (a página diz só quem venceu, com a nota ""[4-0?]"")"
+2000-01-0032,2000/01,Segunda fase,,3,2000-11-08,,Cienfuegos,Villa Clara,,,,,vit_m,,,,RSSSF,rsssf:cuba01:112,,"vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu, com a nota ""[1-0?]"")"
 2000-01-0033,2000/01,Segunda fase,,4,,,Ciego de Ávila,La Habana,0,1,,,,,,,RSSSF,rsssf:cuba01:115,,
 2000-01-0034,2000/01,Segunda fase,,4,,,Santiago de Cuba,Camagüey,1,1,3,2,,,,,RSSSF,rsssf:cuba01:116,,3-2 pen
 2000-01-0035,2000/01,Segunda fase,,4,,,Pinar del Río,Sancti Spíritus,2,1,,,,,,,RSSSF,rsssf:cuba01:117,,
@@ -654,7 +654,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0031,2001/02,Primeira fase,,4,2001-09-12,,Sancti Spíritus,Granma,,,,,wo,,,,RSSSF,rsssf:cuba02:83,,"W.O.: vitória do Sancti Spíritus (a tabela conta a vitória sem gols); awarded to SSP, GRM showed late; jogo interzonal"
 2001-02-0032,2001/02,Primeira fase,,4,2001-09-12,,Guantánamo,Las Tunas,0,2,,,,,,,RSSSF,rsssf:cuba02:84,,jogo interzonal
 2001-02-0033,2001/02,Primeira fase,,5,2001-09-15,,Pinar del Río,Cienfuegos,3,0,,,,,,,RSSSF,rsssf:cuba02:87,,played in Oct; jogo repetido (o primeiro foi suspenso); jogo interzonal
-2001-02-0034,2001/02,Primeira fase,,5,2001-09-15,,La Habana,Industriales (1999),,,,,vit_v,,,,RSSSF,rsssf:cuba02:88,,vitória do Industriales (1999) sem placar conhecido (a página diz só quem venceu); jogo interzonal
+2001-02-0034,2001/02,Primeira fase,,5,2001-09-15,,La Habana,Industriales (1999),,,,,vit_v,,,,RSSSF,rsssf:cuba02:88,,"vitória do Industriales (1999) sem placar conhecido (a página diz só quem venceu, com a nota ""[0-1?]""); jogo interzonal"
 2001-02-0035,2001/02,Primeira fase,,5,2001-09-15,,Provincia de La Habana,Villa Clara,1,3,,,,,,,RSSSF,rsssf:cuba02:89,,jogo interzonal
 2001-02-0036,2001/02,Primeira fase,,5,2001-09-15,,Isla de la Juventud,Matanzas,0,2,,,,,,,RSSSF,rsssf:cuba02:90,,jogo interzonal
 2001-02-0037,2001/02,Primeira fase,,5,2001-09-15,,Ciego de Ávila,Holguín,1,0,,,,,,,RSSSF,rsssf:cuba02:91,,0-1?; jogo interzonal
@@ -669,7 +669,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0046,2001/02,Primeira fase,,6,2001-09-19,,Santiago de Cuba,Las Tunas,1,1,,,,,,,RSSSF,rsssf:cuba02:102,,SCU on pen; jogo interzonal
 2001-02-0047,2001/02,Primeira fase,,6,2001-09-19,,Guantánamo,Camagüey,0,0,,,,,,,RSSSF,rsssf:cuba02:103,,CAM on pen; jogo interzonal
 2001-02-0048,2001/02,Primeira fase,,6,2001-09-19,,Holguín,Sancti Spíritus,0,1,,,,,,,RSSSF,rsssf:cuba02:104,,jogo interzonal
-2001-02-0049,2001/02,Primeira fase,,7,2001-09-22,,Cienfuegos,La Habana,,,,,vit_v,,,,RSSSF,rsssf:cuba02:107,,vitória do La Habana sem placar conhecido (a página diz só quem venceu); jogo interzonal
+2001-02-0049,2001/02,Primeira fase,,7,2001-09-22,,Cienfuegos,La Habana,,,,,vit_v,,,,RSSSF,rsssf:cuba02:107,,"vitória do La Habana sem placar conhecido (a página diz só quem venceu, com a nota ""[later]""); jogo interzonal"
 2001-02-0050,2001/02,Primeira fase,,7,2001-09-22,,Matanzas,Provincia de La Habana,1,0,,,,,,,RSSSF,rsssf:cuba02:108,,jogo interzonal
 2001-02-0051,2001/02,Primeira fase,,7,2001-09-22,,Villa Clara,Pinar del Río,2,0,,,,,,,RSSSF,rsssf:cuba02:109,,jogo interzonal
 2001-02-0052,2001/02,Primeira fase,,7,2001-09-22,,Industriales (1999),Isla de la Juventud,2,0,,,,,,,RSSSF,rsssf:cuba02:110,,jogo interzonal
@@ -752,16 +752,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0129,2001/02,Fase final,,4,2001-11-11,,La Habana,Ciego de Ávila,1,1,,,,,,,RSSSF,rsssf:cuba02:262,,CAV on pen
 2001-02-0130,2001/02,Fase final,,4,2001-11-11,,Santiago de Cuba,Cienfuegos,2,1,,,,,,,RSSSF,rsssf:cuba02:263,,
 2001-02-0131,2001/02,Fase final,,4,2001-11-11,,Villa Clara,Industriales (1999),2,0,,,,,,,RSSSF,rsssf:cuba02:264,,
-2001-02-0132,2001/02,Fase final,,5,,,Villa Clara,La Habana,2,0,,,,,,,RSSSF,rsssf:cuba02:267,,
-2001-02-0133,2001/02,Fase final,,5,,,Industriales (1999),Pinar del Río,1,1,,,,,,,RSSSF,rsssf:cuba02:268,,PRI on pen (?)
-2001-02-0134,2001/02,Fase final,,5,,,Holguín,Sancti Spíritus,1,0,,,,,,,RSSSF,rsssf:cuba02:269,,
-2001-02-0135,2001/02,Fase final,,5,,,Granma,Santiago de Cuba,1,0,,,,,,,RSSSF,rsssf:cuba02:270,,
-2001-02-0136,2001/02,Fase final,,5,,,Ciego de Ávila,Cienfuegos,2,0,,,,,,,RSSSF,rsssf:cuba02:271,,
-2001-02-0137,2001/02,Fase final,,6,,,Villa Clara,Pinar del Río,2,0,,,,,,,RSSSF,rsssf:cuba02:274,,
-2001-02-0138,2001/02,Fase final,,6,,,La Habana,Industriales (1999),1,0,,,,,,,RSSSF,rsssf:cuba02:275,,
-2001-02-0139,2001/02,Fase final,,6,,,Santiago de Cuba,Granma,1,1,,,,,,,RSSSF,rsssf:cuba02:276,,GRM on pen
-2001-02-0140,2001/02,Fase final,,6,,,Sancti Spíritus,Cienfuegos,0,0,,,,,,,RSSSF,rsssf:cuba02:277,,CFG on pen
-2001-02-0141,2001/02,Fase final,,6,,,Ciego de Ávila,Holguín,1,0,,,,,,,RSSSF,rsssf:cuba02:278,,
+2001-02-0132,2001/02,Fase final,,5,2001-11-14,,Villa Clara,La Habana,2,0,,,,,,,RSSSF,rsssf:cuba02:267,,data incerta (a página: 14/11?)
+2001-02-0133,2001/02,Fase final,,5,2001-11-14,,Industriales (1999),Pinar del Río,1,1,,,,,,,RSSSF,rsssf:cuba02:268,,PRI on pen (?); data incerta (a página: 14/11?)
+2001-02-0134,2001/02,Fase final,,5,2001-11-14,,Holguín,Sancti Spíritus,1,0,,,,,,,RSSSF,rsssf:cuba02:269,,data incerta (a página: 14/11?)
+2001-02-0135,2001/02,Fase final,,5,2001-11-14,,Granma,Santiago de Cuba,1,0,,,,,,,RSSSF,rsssf:cuba02:270,,data incerta (a página: 14/11?)
+2001-02-0136,2001/02,Fase final,,5,2001-11-14,,Ciego de Ávila,Cienfuegos,2,0,,,,,,,RSSSF,rsssf:cuba02:271,,data incerta (a página: 14/11?)
+2001-02-0137,2001/02,Fase final,,6,2001-11-18,,Villa Clara,Pinar del Río,2,0,,,,,,,RSSSF,rsssf:cuba02:274,,data incerta (a página: 18/11?)
+2001-02-0138,2001/02,Fase final,,6,2001-11-18,,La Habana,Industriales (1999),1,0,,,,,,,RSSSF,rsssf:cuba02:275,,data incerta (a página: 18/11?)
+2001-02-0139,2001/02,Fase final,,6,2001-11-18,,Santiago de Cuba,Granma,1,1,,,,,,,RSSSF,rsssf:cuba02:276,,GRM on pen; data incerta (a página: 18/11?)
+2001-02-0140,2001/02,Fase final,,6,2001-11-18,,Sancti Spíritus,Cienfuegos,0,0,,,,,,,RSSSF,rsssf:cuba02:277,,CFG on pen; data incerta (a página: 18/11?)
+2001-02-0141,2001/02,Fase final,,6,2001-11-18,,Ciego de Ávila,Holguín,1,0,,,,,,,RSSSF,rsssf:cuba02:278,,data incerta (a página: 18/11?)
 2001-02-0142,2001/02,Fase final,,7,2001-11-21,,Villa Clara,Holguín,2,1,,,,,,,RSSSF,rsssf:cuba02:281,,
 2001-02-0143,2001/02,Fase final,,7,2001-11-21,,Granma,Ciego de Ávila,3,2,,,,,,,RSSSF,rsssf:cuba02:282,,
 2001-02-0144,2001/02,Fase final,,7,2001-11-21,,La Habana,Pinar del Río,1,1,,,,,,,RSSSF,rsssf:cuba02:283,,CHA on pen
@@ -777,11 +777,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0154,2001/02,Fase final,,9,,,Industriales (1999),Granma,2,0,,,,,,,RSSSF,rsssf:cuba02:297,,
 2001-02-0155,2001/02,Fase final,,9,,,La Habana,Holguín,0,0,0,3,,,,,RSSSF,rsssf:cuba02:298,,0-3 pen
 2001-02-0156,2001/02,Fase final,,9,,,Sancti Spíritus,Ciego de Ávila,0,0,,,,,,,RSSSF,rsssf:cuba02:299,,SSP on pen
-2001-02-0157,2001/02,Fase final,,10,,,Pinar del Río,Holguín,3,2,,,,,,,RSSSF,rsssf:cuba02:302,,
-2001-02-0158,2001/02,Fase final,,10,,,La Habana,Cienfuegos,3,0,,,,,,,RSSSF,rsssf:cuba02:303,,
-2001-02-0159,2001/02,Fase final,,10,,,Santiago de Cuba,Industriales (1999),3,0,,,,,,,RSSSF,rsssf:cuba02:304,,
-2001-02-0160,2001/02,Fase final,,10,,,Villa Clara,Granma,2,0,,,,,,,RSSSF,rsssf:cuba02:305,,
-2001-02-0161,2001/02,Fase final,,10,,,Ciego de Ávila,Sancti Spíritus,1,0,,,,,,,RSSSF,rsssf:cuba02:306,,
+2001-02-0157,2001/02,Fase final,,10,2001-12-02,,Pinar del Río,Holguín,3,2,,,,,,,RSSSF,rsssf:cuba02:302,,data incerta (a página: 02/12?)
+2001-02-0158,2001/02,Fase final,,10,2001-12-02,,La Habana,Cienfuegos,3,0,,,,,,,RSSSF,rsssf:cuba02:303,,data incerta (a página: 02/12?)
+2001-02-0159,2001/02,Fase final,,10,2001-12-02,,Santiago de Cuba,Industriales (1999),3,0,,,,,,,RSSSF,rsssf:cuba02:304,,data incerta (a página: 02/12?)
+2001-02-0160,2001/02,Fase final,,10,2001-12-02,,Villa Clara,Granma,2,0,,,,,,,RSSSF,rsssf:cuba02:305,,data incerta (a página: 02/12?)
+2001-02-0161,2001/02,Fase final,,10,2001-12-02,,Ciego de Ávila,Sancti Spíritus,1,0,,,,,,,RSSSF,rsssf:cuba02:306,,data incerta (a página: 02/12?)
 2001-02-0162,2001/02,Fase final,,11,2002-02-06,,Villa Clara,Sancti Spíritus,2,0,,,,,,,RSSSF,rsssf:cuba02:309,,
 2001-02-0163,2001/02,Fase final,,11,2002-02-06,,La Habana,Santiago de Cuba,1,1,3,4,,,,,RSSSF,rsssf:cuba02:310,,3-4 pen
 2001-02-0164,2001/02,Fase final,,11,2002-02-06,,Industriales (1999),Ciego de Ávila,2,1,,,,,,,RSSSF,rsssf:cuba02:311,,
@@ -845,7 +845,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0013,2002/03,Primeira fase,C,2,2002-08-07,,Las Tunas,Ciego de Ávila,2,2,2,3,,,,,RSSSF,rsssf:cuba03:62,,2-3 pen
 2002-03-0014,2002/03,Primeira fase,C,2,2002-08-07,,Camagüey,Sancti Spíritus,1,1,2,1,,,,,RSSSF,rsssf:cuba03:63,,2-1 pen
 2002-03-0015,2002/03,Primeira fase,A,2,2002-08-07,,Pinar del Río,Isla de la Juventud,4,0,,,,,,,RSSSF,rsssf:cuba03:64,,played later; inferred
-2002-03-0016,2002/03,Primeira fase,D,2,,,Granma,Holguín,1,2,,,,,,,RSSSF,rsssf:cuba03:65,,Aug 9?
+2002-03-0016,2002/03,Primeira fase,D,2,2002-08-09,,Granma,Holguín,1,2,,,,,,,RSSSF,rsssf:cuba03:65,,data incerta (a página: 09/08?)
 2002-03-0017,2002/03,Primeira fase,B,3,2002-08-10,,Villa Clara,Industriales (1999),1,0,,,,,,,RSSSF,rsssf:cuba03:68,,
 2002-03-0018,2002/03,Primeira fase,D,3,2002-08-10,,Holguín,Guantánamo,3,0,,,,,,,RSSSF,rsssf:cuba03:69,,
 2002-03-0019,2002/03,Primeira fase,C,3,2002-08-10,,Ciego de Ávila,Sancti Spíritus,1,0,,,,,,,RSSSF,rsssf:cuba03:70,,
@@ -976,19 +976,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0144,2002/03,Fase final,,9,2002-10-30,,Granma,Villa Clara,2,2,3,5,,,,,RSSSF,rsssf:cuba03:340,,3-5 pen
 2002-03-0145,2002/03,Fase final,,9,2002-10-30,,Holguín,Cienfuegos,0,2,,,,,,,RSSSF,rsssf:cuba03:341,,
 2002-03-0146,2002/03,Fase final,,9,2002-10-30,,Camagüey,Ciego de Ávila,0,3,,,,,,,RSSSF,rsssf:cuba03:342,,
-2002-03-0147,2002/03,Fase final,,10,,,Sancti Spíritus,Pinar del Río,,,,,emp,,,,RSSSF,rsssf:cuba03:345,,empate sem placar conhecido (a página diz só drw); 5-6 pen
-2002-03-0148,2002/03,Fase final,,10,,,Holguín,Villa Clara,0,1,,,,,,,RSSSF,rsssf:cuba03:346,,
-2002-03-0149,2002/03,Fase final,,10,,,Provincia de La Habana,La Habana,1,2,,,,,,,RSSSF,rsssf:cuba03:347,,
-2002-03-0150,2002/03,Fase final,,10,,,Cienfuegos,Granma,1,2,,,,,,,RSSSF,rsssf:cuba03:348,,
-2002-03-0151,2002/03,Fase final,,10,,,Ciego de Ávila,Camagüey,,,,,vit_v,,,,RSSSF,rsssf:cuba03:349,,vitória do Camagüey sem placar conhecido (a página diz só quem venceu)
+2002-03-0147,2002/03,Fase final,,10,2002-11-02,,Sancti Spíritus,Pinar del Río,,,,,emp,,,,RSSSF,rsssf:cuba03:345,,empate sem placar conhecido (a página diz só drw); 5-6 pen; data incerta (a página: 02/11?)
+2002-03-0148,2002/03,Fase final,,10,2002-11-02,,Holguín,Villa Clara,0,1,,,,,,,RSSSF,rsssf:cuba03:346,,data incerta (a página: 02/11?)
+2002-03-0149,2002/03,Fase final,,10,2002-11-02,,Provincia de La Habana,La Habana,1,2,,,,,,,RSSSF,rsssf:cuba03:347,,data incerta (a página: 02/11?)
+2002-03-0150,2002/03,Fase final,,10,2002-11-02,,Cienfuegos,Granma,1,2,,,,,,,RSSSF,rsssf:cuba03:348,,data incerta (a página: 02/11?)
+2002-03-0151,2002/03,Fase final,,10,2002-11-02,,Ciego de Ávila,Camagüey,,,,,vit_v,,,,RSSSF,rsssf:cuba03:349,,vitória do Camagüey sem placar conhecido (a página diz só quem venceu); data incerta (a página: 02/11?)
 2002-03-0152,2002/03,Fase final,,11,2002-11-06,,Granma,Pinar del Río,,,,,vit_m,,,,RSSSF,rsssf:cuba03:352,,vitória do Granma sem placar conhecido (a página diz só quem venceu)
 2002-03-0153,2002/03,Fase final,,11,2002-11-06,,Holguín,La Habana,,,,,emp,,,,RSSSF,rsssf:cuba03:353,,empate sem placar conhecido (a página diz só drw); HOL on pen
 2002-03-0154,2002/03,Fase final,,11,2002-11-06,,Camagüey,Villa Clara,,,,,emp,,,,RSSSF,rsssf:cuba03:354,,empate sem placar conhecido (a página diz só drw); CMG on pen
 2002-03-0155,2002/03,Fase final,,11,2002-11-06,,Ciego de Ávila,Cienfuegos,,,,,vit_m,,,,RSSSF,rsssf:cuba03:355,,vitória do Ciego de Ávila sem placar conhecido (a página diz só quem venceu)
-2002-03-0156,2002/03,Fase final,,12,,,Ciego de Ávila,Villa Clara,0,0,,,,,,,RSSSF,rsssf:cuba03:360,,CAV on pen
-2002-03-0157,2002/03,Fase final,,12,,,Camagüey,Cienfuegos,1,2,,,,,,,RSSSF,rsssf:cuba03:361,,
-2002-03-0158,2002/03,Fase final,,12,,,La Habana,Granma,2,0,,,,,,,RSSSF,rsssf:cuba03:362,,
-2002-03-0159,2002/03,Fase final,,12,,,Pinar del Río,Holguín,0,3,,,awd,,,,RSSSF,rsssf:cuba03:363,,decidido fora de campo; awarded 0-3
+2002-03-0156,2002/03,Fase final,,12,2002-11-09,,Ciego de Ávila,Villa Clara,0,0,,,,,,,RSSSF,rsssf:cuba03:360,,CAV on pen; data incerta (a página: 09/11?)
+2002-03-0157,2002/03,Fase final,,12,2002-11-09,,Camagüey,Cienfuegos,1,2,,,,,,,RSSSF,rsssf:cuba03:361,,data incerta (a página: 09/11?)
+2002-03-0158,2002/03,Fase final,,12,2002-11-09,,La Habana,Granma,2,0,,,,,,,RSSSF,rsssf:cuba03:362,,data incerta (a página: 09/11?)
+2002-03-0159,2002/03,Fase final,,12,2002-11-09,,Pinar del Río,Holguín,0,3,,,awd,,,,RSSSF,rsssf:cuba03:363,,decidido fora de campo; awarded 0-3; data incerta (a página: 09/11?)
 2002-03-0160,2002/03,Fase final,,13,2002-11-13,,La Habana,Ciego de Ávila,1,0,,,,,,,RSSSF,rsssf:cuba03:368,,
 2002-03-0161,2002/03,Fase final,,13,2002-11-13,,Pinar del Río,Camagüey,3,1,,,,,,,RSSSF,rsssf:cuba03:369,,
 2002-03-0162,2002/03,Fase final,,13,2002-11-13,,Sancti Spíritus,Holguín,2,3,,,,,,,RSSSF,rsssf:cuba03:370,,
@@ -1009,13 +1009,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0177,2002/03,Fase final,,17,2002-12-14,,Granma,Camagüey,1,1,0,3,,,,,RSSSF,rsssf:cuba03:403,,0-3 pen
 2002-03-0178,2002/03,Fase final,,17,2002-12-14,,Holguín,Ciego de Ávila,1,0,,,,,,,RSSSF,rsssf:cuba03:404,,
 2002-03-0179,2002/03,Fase final,,17,2002-12-14,,Sancti Spíritus,Cienfuegos,0,1,,,,,,,RSSSF,rsssf:cuba03:405,,
-2002-03-0180,2002/03,Fase final,,18,,,Villa Clara,Sancti Spíritus,2,1,,,,,,,RSSSF,rsssf:cuba03:410,,
-2002-03-0181,2002/03,Fase final,,18,,,Holguín,Camagüey,0,0,2,4,,,,,RSSSF,rsssf:cuba03:411,,2-4 pen
-2002-03-0182,2002/03,Fase final,,18,,,Granma,Ciego de Ávila,1,1,2,4,,,,,RSSSF,rsssf:cuba03:412,,2-4 pen
-2002-03-0183,2002/03,Fase final,,18,,,Provincia de La Habana,Cienfuegos,1,0,,,,,,,RSSSF,rsssf:cuba03:413,,
+2002-03-0180,2002/03,Fase final,,18,2002-12-17,,Villa Clara,Sancti Spíritus,2,1,,,,,,,RSSSF,rsssf:cuba03:410,,data incerta (a página: 17/12?)
+2002-03-0181,2002/03,Fase final,,18,2002-12-17,,Holguín,Camagüey,0,0,2,4,,,,,RSSSF,rsssf:cuba03:411,,2-4 pen; data incerta (a página: 17/12?)
+2002-03-0182,2002/03,Fase final,,18,2002-12-17,,Granma,Ciego de Ávila,1,1,2,4,,,,,RSSSF,rsssf:cuba03:412,,2-4 pen; data incerta (a página: 17/12?)
+2002-03-0183,2002/03,Fase final,,18,2002-12-17,,Provincia de La Habana,Cienfuegos,1,0,,,,,,,RSSSF,rsssf:cuba03:413,,data incerta (a página: 17/12?)
 2002-03-0184,2002/03,Fase final,,19,2002-12-21,,La Habana,Sancti Spíritus,,,,,emp,,,,RSSSF,rsssf:cuba03:418,,empate sem placar conhecido (a página diz só drw); SSP on pen
 2002-03-0185,2002/03,Fase final,,19,2002-12-21,,Pinar del Río,Provincia de La Habana,,,,,vit_m,,,,RSSSF,rsssf:cuba03:419,,vitória do Pinar del Río sem placar conhecido (a página diz só quem venceu)
-2002-03-0186,2002/03,Fase final,,19,2002-12-21,,Villa Clara,Granma,,,,,vit_m,,,,RSSSF,rsssf:cuba03:420,,vitória do Villa Clara sem placar conhecido (a página diz só quem venceu)
+2002-03-0186,2002/03,Fase final,,19,2002-12-21,,Villa Clara,Granma,,,,,vit_m,,,,RSSSF,rsssf:cuba03:420,,"vitória do Villa Clara sem placar conhecido (a página diz só quem venceu, com a nota ""[Villa Clara scored at least 3 goals]"")"
 2002-03-0187,2002/03,Fase final,,19,2002-12-21,,Cienfuegos,Holguín,,,,,vit_m,,,,RSSSF,rsssf:cuba03:421,,vitória do Cienfuegos sem placar conhecido (a página diz só quem venceu)
 2002-03-0188,2002/03,Fase final,,20,2003-01-08,,Pinar del Río,Sancti Spíritus,2,0,,,,,,,RSSSF,rsssf:cuba03:426,,
 2002-03-0189,2002/03,Fase final,,20,2003-01-08,,Villa Clara,Holguín,2,0,,,,,,,RSSSF,rsssf:cuba03:427,,
@@ -1025,7 +1025,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0193,2002/03,Fase final,,1,2003-01-11,,La Habana,Holguín,1,0,,,,,,,RSSSF,rsssf:cuba03:435,,
 2002-03-0194,2002/03,Fase final,,1,2003-01-11,,Villa Clara,Camagüey,0,1,,,,,,,RSSSF,rsssf:cuba03:436,,
 2002-03-0195,2002/03,Fase final,,1,2003-01-11,,Cienfuegos,Ciego de Ávila,2,1,,,,,,,RSSSF,rsssf:cuba03:437,,
-2002-03-0196,2002/03,Fase final,,1,2003-01-11,,Sancti Spíritus,Provincia de La Habana,,,,,vit_m,,,,RSSSF,rsssf:cuba03:438,,vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu)
+2002-03-0196,2002/03,Fase final,,1,2003-01-11,,Sancti Spíritus,Provincia de La Habana,,,,,vit_m,,,,RSSSF,rsssf:cuba03:438,,"vitória do Sancti Spíritus sem placar conhecido (a página diz só quem venceu, com a nota ""[awarded 3-0?]"")"
 2002-03-0197,2002/03,Semifinal,,,2003-01-15,,Cienfuegos,Villa Clara,0,2,,,,,,,RSSSF,rsssf:cuba03:477,,
 2002-03-0198,2002/03,Semifinal,,,2003-01-15,,La Habana,Pinar del Río,1,0,,,,,,,RSSSF,rsssf:cuba03:479,,
 2002-03-0199,2002/03,Semifinal,,,2003-01-18,,Villa Clara,Cienfuegos,2,1,,,,,,,RSSSF,rsssf:cuba03:483,,
@@ -1245,7 +1245,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0021,2004/05,Primeira fase,C,3,,,Camagüey,Azucareros (2004),1,0,,,,,,,RSSSF,rsssf:cuba04:85,,data entre 07/08/2004 e 08/08/2004 (a página dá só o intervalo)
 2004-05-0022,2004/05,Primeira fase,D,3,,,Granma,Santiago de Cuba,1,0,,,,,,,RSSSF,rsssf:cuba04:87,,data entre 07/08/2004 e 08/08/2004 (a página dá só o intervalo)
 2004-05-0023,2004/05,Primeira fase,D,3,,,Holguín,Las Tunas,3,2,,,,,,,RSSSF,rsssf:cuba04:89,,data entre 07/08/2004 e 08/08/2004 (a página dá só o intervalo)
-2004-05-0024,2004/05,Primeira fase,B,3,,,Matanzas,Cienfuegos,0,1,,,,,,,RSSSF,rsssf:cuba04:93,,
+2004-05-0024,2004/05,Primeira fase,B,3,2004-08-09,,Matanzas,Cienfuegos,0,1,,,,,,,RSSSF,rsssf:cuba04:93,,data incerta (a página: 09/08?)
 2004-05-0025,2004/05,Primeira fase,,4,2004-08-11,,Cienfuegos,Pinar del Río,0,0,,,,,,,RSSSF,rsssf:cuba04:96,,jogo interzonal
 2004-05-0026,2004/05,Primeira fase,,4,2004-08-11,,Villa Clara,Provincia de La Habana,4,1,,,,,,,RSSSF,rsssf:cuba04:97,,jogo interzonal
 2004-05-0027,2004/05,Primeira fase,,4,2004-08-11,,Industriales (1999),La Habana,1,0,,,,,,,RSSSF,rsssf:cuba04:99,,jogo interzonal
@@ -1427,7 +1427,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0203,2004/05,Semifinal,,,2005-01-20,,Holguín,Pinar del Río,0,0,,,,Banes,,,RSSSF,rsssf:cuba04:596,,at Banes
 2004-05-0204,2004/05,Semifinal,,,2005-01-23,,Villa Clara,Las Tunas,1,2,,,,Zulueta,,,RSSSF,rsssf:cuba04:600,,at Zulueta
 2004-05-0205,2004/05,Semifinal,,,2005-01-24,,Pinar del Río,Holguín,2,1,,,,San Cristóbal,,,RSSSF,rsssf:cuba04:603,,at San Cristóbal
-2004-05-0206,2004/05,Disputa do 3º lugar,,,,,Las Tunas,Holguín,3,0,,,,Manatí,,,RSSSF,rsssf:cuba04:609,,at Manatí
+2004-05-0206,2004/05,Disputa do 3º lugar,,,2005-01-26,,Las Tunas,Holguín,3,0,,,,Manatí,,,RSSSF,rsssf:cuba04:609,,at Manatí; data incerta (a página: 26/01?)
 2004-05-0207,2004/05,Disputa do 3º lugar,,,2005-01-30,,Holguín,Las Tunas,3,1,,,,,,,RSSSF,rsssf:cuba04:613,,aet] [at Banes
 2004-05-0208,2004/05,Final,,,2005-01-26,,Pinar del Río,Villa Clara,1,0,,,,San Cristóbal,,,RSSSF,rsssf:cuba04:619,,at San Cristóbal
 2004-05-0209,2004/05,Final,,,2005-01-30,,Villa Clara,Pinar del Río,3,0,,,,Zulueta,,,RSSSF,rsssf:cuba04:623,"Yoel Fajardo 2, 29, Maikel Galindo 53 VCL: Molina; Márquez, Silvio Pedro, Gómez, Manzano; Yánez, Pereira",at Zulueta
@@ -1492,8 +1492,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0059,2005/06,Fase final,,3,2005-10-29,,Holguín,Provincia de La Habana,2,0,,,,,,,RSSSF,rsssf:cuba05:293,,
 2005-06-0060,2005/06,Fase final,,3,2005-10-29,,Cienfuegos,Camagüey,5,0,,,,,,,RSSSF,rsssf:cuba05:295,,
 2005-06-0061,2005/06,Fase final,,3,2005-10-29,,Sancti Spíritus,Guantánamo,2,1,,,,,,,RSSSF,rsssf:cuba05:297,,
-2005-06-0062,2005/06,Fase final,,3,,,Granma,Matanzas,0,0,,,,,,,RSSSF,rsssf:cuba05:300,,
-2005-06-0063,2005/06,Fase final,,3,,,Santiago de Cuba,La Habana,3,1,,,,,,,RSSSF,rsssf:cuba05:301,,
+2005-06-0062,2005/06,Fase final,,3,2006-01-04,,Granma,Matanzas,0,0,,,,,,,RSSSF,rsssf:cuba05:300,,data incerta (a página: 04/01?)
+2005-06-0063,2005/06,Fase final,,3,2006-01-04,,Santiago de Cuba,La Habana,3,1,,,,,,,RSSSF,rsssf:cuba05:301,,data incerta (a página: 04/01?)
 2005-06-0064,2005/06,Fase final,,4,2005-11-05,,Cienfuegos,Granma,1,2,,,,,,,RSSSF,rsssf:cuba05:305,,
 2005-06-0065,2005/06,Fase final,,4,2005-11-05,,Camagüey,Santiago de Cuba,1,0,,,,,,,RSSSF,rsssf:cuba05:307,,
 2005-06-0066,2005/06,Fase final,,4,2005-11-05,,Sancti Spíritus,Holguín,2,2,,,,,,,RSSSF,rsssf:cuba05:309,,
@@ -1752,7 +1752,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0021,2007/08,Primeira fase,,3,2007-09-09,,Granma,Provincia de La Habana,1,2,,,,,,,RSSSF,rsssf:cuba08:104,,
 2007-08-0022,2007/08,Primeira fase,,3,2007-09-09,,Sancti Spíritus,Cienfuegos,1,2,,,,,,,RSSSF,rsssf:cuba08:106,,
 2007-08-0023,2007/08,Primeira fase,,3,2007-09-09,,Isla de la Juventud,Santiago de Cuba,1,1,,,,,,,RSSSF,rsssf:cuba08:108,,
-2007-08-0024,2007/08,Primeira fase,,3,,,Pinar del Río,Guantánamo,0,0,,,,,,,RSSSF,rsssf:cuba08:111,,
+2007-08-0024,2007/08,Primeira fase,,3,2007-12-05,,Pinar del Río,Guantánamo,0,0,,,,,,,RSSSF,rsssf:cuba08:111,,data incerta (a página: 05/12?)
 2007-08-0025,2007/08,Primeira fase,,4,2007-09-12,,Granma,La Habana,2,2,,,,,,,RSSSF,rsssf:cuba08:114,,
 2007-08-0026,2007/08,Primeira fase,,4,2007-09-12,,Isla de la Juventud,Guantánamo,1,2,,,,,,,RSSSF,rsssf:cuba08:117,,
 2007-08-0027,2007/08,Primeira fase,,4,2007-09-12,,Industriales (1999),Las Tunas,0,3,,,,,,,RSSSF,rsssf:cuba08:119,,
@@ -1792,7 +1792,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0061,2007/08,Primeira fase,,8,2007-10-06,,Sancti Spíritus,Isla de la Juventud,3,1,,,,,,,RSSSF,rsssf:cuba08:200,,
 2007-08-0062,2007/08,Primeira fase,,8,2007-10-06,,Industriales (1999),Granma,4,3,,,,,,,RSSSF,rsssf:cuba08:203,,
 2007-08-0063,2007/08,Primeira fase,,8,2007-10-07,,Matanzas,Holguín,3,1,,,,,,,RSSSF,rsssf:cuba08:207,,
-2007-08-0064,2007/08,Primeira fase,,8,,,Camagüey,La Habana,3,3,,,,,,,RSSSF,rsssf:cuba08:210,,
+2007-08-0064,2007/08,Primeira fase,,8,2007-11-07,,Camagüey,La Habana,3,3,,,,,,,RSSSF,rsssf:cuba08:210,,data incerta (a página: 07/11?)
 2007-08-0065,2007/08,Primeira fase,,9,2007-10-10,,Matanzas,Granma,0,1,,,,,,,RSSSF,rsssf:cuba08:216,,
 2007-08-0066,2007/08,Primeira fase,,9,2007-10-10,,Industriales (1999),Holguín,1,3,,,,,,,RSSSF,rsssf:cuba08:218,,
 2007-08-0067,2007/08,Primeira fase,,9,2007-10-10,,Sancti Spíritus,Pinar del Río,0,2,,,,,,,RSSSF,rsssf:cuba08:220,,

@@ -101,10 +101,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0068,1998/99,Primeira fase,,14,1998-12-13,,Juventus (Belize),Verdes FC,4,2,,,,,,,RSSSF,rsssf:belize99:174,,
 1998-99-0069,1998/99,Primeira fase,,14,1998-12-13,,San Pedro Dolphins,Southern United (Belize),5,1,,,,,,,RSSSF,rsssf:belize99:175,,
 1998-99-0070,1998/99,Primeira fase,,14,1998-12-13,,Acros,Griga United,1,1,,,,,,,RSSSF,rsssf:belize99:176,,
-1998-99-0071,1998/99,Primeira fase,,15,,,Juventus (Belize),Acros,,,,,wo,,,,RSSSF,rsssf:belize99:179,,W.O.: vitória do Juventus (Belize) (a tabela conta a vitória sem gols); bt (4-1?)
-1998-99-0072,1998/99,Primeira fase,,15,,,Kulture Yabra,San Pedro Dolphins,,,,,wo,,,,RSSSF,rsssf:belize99:180,,W.O.: vitória do San Pedro Dolphins (a tabela conta a vitória sem gols); lt (0-4?)
+1998-99-0071,1998/99,Primeira fase,,15,,,Juventus (Belize),Acros,,,,,vit_m,,,,RSSSF,rsssf:belize99:179,,"vitória do Juventus (Belize) sem placar conhecido (a página diz só quem venceu, com a nota ""(4-1?)"")"
+1998-99-0072,1998/99,Primeira fase,,15,,,Kulture Yabra,San Pedro Dolphins,,,,,vit_v,,,,RSSSF,rsssf:belize99:180,,"vitória do San Pedro Dolphins sem placar conhecido (a página diz só quem venceu, com a nota ""(0-4?)"")"
 1998-99-0073,1998/99,Primeira fase,,15,,,Southern United (Belize),Juventud Benqueña,,,,,emp,,,,RSSSF,rsssf:belize99:181,,empate sem placar conhecido (a página diz só drw); (0-0?)
-1998-99-0074,1998/99,Primeira fase,,15,,,Verdes FC,Sagitún,,,,,wo,,,,RSSSF,rsssf:belize99:182,,W.O.: vitória do Sagitún (a tabela conta a vitória sem gols); lt (1-4?)
+1998-99-0074,1998/99,Primeira fase,,15,,,Verdes FC,Sagitún,,,,,vit_v,,,,RSSSF,rsssf:belize99:182,,"vitória do Sagitún sem placar conhecido (a página diz só quem venceu, com a nota ""(1-4?)"")"
 1998-99-0075,1998/99,Primeira fase,,15,,,Griga United,Belmopan Bandits,,,,,vit_m,,,,RSSSF,rsssf:belize99:183,,vitória do Griga United sem placar conhecido (a página diz só quem venceu)
 1998-99-0076,1998/99,Primeira fase,,16,,,Sagitún,San Pedro Dolphins,1,0,,,,,,,RSSSF,rsssf:belize99:186,,
 1998-99-0077,1998/99,Primeira fase,,16,,,Belmopan Bandits,Kulture Yabra,2,1,,,,,,,RSSSF,rsssf:belize99:187,,
@@ -341,30 +341,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0082,2000/01,Primeira fase,,14,,,Sagitún,Acros,4,1,,,,,,,RSSSF,rsssf:belize01:143,,
 2000-01-0083,2000/01,Primeira fase,,14,,,Kulture Yabra,Verdes FC,2,0,,,,,,,RSSSF,rsssf:belize01:144,,
 2000-01-0084,2000/01,Primeira fase,,14,,,Juventud Benqueña,Lazio (Belize),1,3,,,,,,,RSSSF,rsssf:belize01:145,,
-2000-01-0085,2000/01,Primeira fase,,15,,,Acros,Griga United,0,0,,,,,,,RSSSF,rsssf:belize01:148,,
-2000-01-0086,2000/01,Primeira fase,,15,,,Verdes FC,Metro Stars,1,1,,,,,,,RSSSF,rsssf:belize01:149,,
-2000-01-0087,2000/01,Primeira fase,,15,,,Lazio (Belize),San Pedro Dolphins,8,0,,,,,,,RSSSF,rsssf:belize01:150,,
-2000-01-0088,2000/01,Primeira fase,,15,,,San Pedro Sea Hawks,Sagitún,0,1,,,,,,,RSSSF,rsssf:belize01:151,,
-2000-01-0089,2000/01,Primeira fase,,15,,,Belmopan Bandits,Juventud Benqueña,7,0,,,,,,,RSSSF,rsssf:belize01:152,,
-2000-01-0090,2000/01,Primeira fase,,15,,,Kulture Yabra,Juventus (Belize),0,3,,,,,,,RSSSF,rsssf:belize01:153,,
+2000-01-0085,2000/01,Primeira fase,,15,2001-02-18,,Acros,Griga United,0,0,,,,,,,RSSSF,rsssf:belize01:148,,data incerta (a página: 18/02?)
+2000-01-0086,2000/01,Primeira fase,,15,2001-02-18,,Verdes FC,Metro Stars,1,1,,,,,,,RSSSF,rsssf:belize01:149,,data incerta (a página: 18/02?)
+2000-01-0087,2000/01,Primeira fase,,15,2001-02-18,,Lazio (Belize),San Pedro Dolphins,8,0,,,,,,,RSSSF,rsssf:belize01:150,,data incerta (a página: 18/02?)
+2000-01-0088,2000/01,Primeira fase,,15,2001-02-18,,San Pedro Sea Hawks,Sagitún,0,1,,,,,,,RSSSF,rsssf:belize01:151,,data incerta (a página: 18/02?)
+2000-01-0089,2000/01,Primeira fase,,15,2001-02-18,,Belmopan Bandits,Juventud Benqueña,7,0,,,,,,,RSSSF,rsssf:belize01:152,,data incerta (a página: 18/02?)
+2000-01-0090,2000/01,Primeira fase,,15,2001-02-18,,Kulture Yabra,Juventus (Belize),0,3,,,,,,,RSSSF,rsssf:belize01:153,,data incerta (a página: 18/02?)
 2000-01-0091,2000/01,Primeira fase,,16,2001-02-25,,Juventus (Belize),Verdes FC,1,2,,,,,,,RSSSF,rsssf:belize01:156,,
 2000-01-0092,2000/01,Primeira fase,,16,2001-02-25,,Sagitún,Kulture Yabra,0,1,,,,,,,RSSSF,rsssf:belize01:157,,
 2000-01-0093,2000/01,Primeira fase,,16,2001-02-25,,Belmopan Bandits,San Pedro Dolphins,2,0,,,,,,,RSSSF,rsssf:belize01:158,,
 2000-01-0094,2000/01,Primeira fase,,16,2001-02-25,,Lazio (Belize),Metro Stars,1,1,,,,,,,RSSSF,rsssf:belize01:159,,
 2000-01-0095,2000/01,Primeira fase,,16,2001-02-25,,Juventud Benqueña,Acros,2,2,,,,,,,RSSSF,rsssf:belize01:160,,
 2000-01-0096,2000/01,Primeira fase,,16,2001-02-25,,Griga United,San Pedro Sea Hawks,1,0,,,,,,,RSSSF,rsssf:belize01:161,,
-2000-01-0097,2000/01,Primeira fase,,17,,,Verdes FC,Lazio (Belize),6,1,,,,,,,RSSSF,rsssf:belize01:164,,
-2000-01-0098,2000/01,Primeira fase,,17,,,Belmopan Bandits,Metro Stars,1,1,,,,,,,RSSSF,rsssf:belize01:165,,
-2000-01-0099,2000/01,Primeira fase,,17,,,Kulture Yabra,Griga United,3,1,,,,,,,RSSSF,rsssf:belize01:166,,
-2000-01-0100,2000/01,Primeira fase,,17,,,Juventus (Belize),Sagitún,0,0,,,,,,,RSSSF,rsssf:belize01:167,,
-2000-01-0101,2000/01,Primeira fase,,17,,,Acros,San Pedro Dolphins,2,0,,,,,,,RSSSF,rsssf:belize01:168,,
-2000-01-0102,2000/01,Primeira fase,,17,,,San Pedro Sea Hawks,Juventud Benqueña,1,0,,,,,,,RSSSF,rsssf:belize01:169,,
-2000-01-0103,2000/01,Primeira fase,,18,,,Sagitún,Verdes FC,1,0,,,,,,,RSSSF,rsssf:belize01:172,,
-2000-01-0104,2000/01,Primeira fase,,18,,,Juventud Benqueña,Kulture Yabra,4,4,,,,,,,RSSSF,rsssf:belize01:173,,
-2000-01-0105,2000/01,Primeira fase,,18,,,Lazio (Belize),Belmopan Bandits,0,0,,,,,,,RSSSF,rsssf:belize01:174,,
-2000-01-0106,2000/01,Primeira fase,,18,,,Griga United,Juventus (Belize),1,1,,,,,,,RSSSF,rsssf:belize01:175,,
-2000-01-0107,2000/01,Primeira fase,,18,,,San Pedro Sea Hawks,San Pedro Dolphins,5,0,,,,,,,RSSSF,rsssf:belize01:176,,
-2000-01-0108,2000/01,Primeira fase,,18,,,Metro Stars,Acros,2,0,,,,,,,RSSSF,rsssf:belize01:177,,
+2000-01-0097,2000/01,Primeira fase,,17,2001-03-04,,Verdes FC,Lazio (Belize),6,1,,,,,,,RSSSF,rsssf:belize01:164,,data incerta (a página: 04/03?)
+2000-01-0098,2000/01,Primeira fase,,17,2001-03-04,,Belmopan Bandits,Metro Stars,1,1,,,,,,,RSSSF,rsssf:belize01:165,,data incerta (a página: 04/03?)
+2000-01-0099,2000/01,Primeira fase,,17,2001-03-04,,Kulture Yabra,Griga United,3,1,,,,,,,RSSSF,rsssf:belize01:166,,data incerta (a página: 04/03?)
+2000-01-0100,2000/01,Primeira fase,,17,2001-03-04,,Juventus (Belize),Sagitún,0,0,,,,,,,RSSSF,rsssf:belize01:167,,data incerta (a página: 04/03?)
+2000-01-0101,2000/01,Primeira fase,,17,2001-03-04,,Acros,San Pedro Dolphins,2,0,,,,,,,RSSSF,rsssf:belize01:168,,data incerta (a página: 04/03?)
+2000-01-0102,2000/01,Primeira fase,,17,2001-03-04,,San Pedro Sea Hawks,Juventud Benqueña,1,0,,,,,,,RSSSF,rsssf:belize01:169,,data incerta (a página: 04/03?)
+2000-01-0103,2000/01,Primeira fase,,18,2001-03-10,,Sagitún,Verdes FC,1,0,,,,,,,RSSSF,rsssf:belize01:172,,data incerta (a página: 10/03?)
+2000-01-0104,2000/01,Primeira fase,,18,2001-03-10,,Juventud Benqueña,Kulture Yabra,4,4,,,,,,,RSSSF,rsssf:belize01:173,,data incerta (a página: 10/03?)
+2000-01-0105,2000/01,Primeira fase,,18,2001-03-10,,Lazio (Belize),Belmopan Bandits,0,0,,,,,,,RSSSF,rsssf:belize01:174,,data incerta (a página: 10/03?)
+2000-01-0106,2000/01,Primeira fase,,18,2001-03-10,,Griga United,Juventus (Belize),1,1,,,,,,,RSSSF,rsssf:belize01:175,,data incerta (a página: 10/03?)
+2000-01-0107,2000/01,Primeira fase,,18,2001-03-10,,San Pedro Sea Hawks,San Pedro Dolphins,5,0,,,,,,,RSSSF,rsssf:belize01:176,,data incerta (a página: 10/03?)
+2000-01-0108,2000/01,Primeira fase,,18,2001-03-10,,Metro Stars,Acros,2,0,,,,,,,RSSSF,rsssf:belize01:177,,data incerta (a página: 10/03?)
 2000-01-0109,2000/01,Primeira fase,,19,2001-03-17,,Acros,Lazio (Belize),1,0,,,,,,,RSSSF,rsssf:belize01:180,,
 2000-01-0110,2000/01,Primeira fase,,19,2001-03-17,,Sagitún,Griga United,1,0,,,,,,,RSSSF,rsssf:belize01:181,,
 2000-01-0111,2000/01,Primeira fase,,19,2001-03-17,,Verdes FC,Belmopan Bandits,1,1,,,,,,,RSSSF,rsssf:belize01:182,,
@@ -407,9 +407,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0148,2000/01,Fase final,,6,2001-05-18,,Belmopan Bandits,Metro Stars,0,1,,,,,,,RSSSF,rsssf:belize01:286,,
 2000-01-0149,2000/01,Fase final,,6,2001-05-18,,Sagitún,Juventus (Belize),5,1,,,,,,,RSSSF,rsssf:belize01:287,,
 2000-01-0150,2000/01,Fase final,,6,2001-05-18,,Kulture Yabra,Verdes FC,2,1,,,,,,,RSSSF,rsssf:belize01:288,,asdet
-2000-01-0151,2000/01,Fase final,,7,,,Metro Stars,Kulture Yabra,0,0,1,0,,,,,RSSSF,rsssf:belize01:291,,"asdet, 1-0 pen"
-2000-01-0152,2000/01,Fase final,,7,,,Juventus (Belize),Belmopan Bandits,3,1,,,,,,,RSSSF,rsssf:belize01:292,,
-2000-01-0153,2000/01,Fase final,,7,,,Verdes FC,Sagitún,3,1,,,,,,,RSSSF,rsssf:belize01:293,,
+2000-01-0151,2000/01,Fase final,,7,2001-06-10,,Metro Stars,Kulture Yabra,0,0,1,0,,,,,RSSSF,rsssf:belize01:291,,"asdet, 1-0 pen; data incerta (a página: 10/06?)"
+2000-01-0152,2000/01,Fase final,,7,2001-06-10,,Juventus (Belize),Belmopan Bandits,3,1,,,,,,,RSSSF,rsssf:belize01:292,,data incerta (a página: 10/06?)
+2000-01-0153,2000/01,Fase final,,7,2001-06-10,,Verdes FC,Sagitún,3,1,,,,,,,RSSSF,rsssf:belize01:293,,data incerta (a página: 10/06?)
 2000-01-0154,2000/01,Fase final,,8,2001-06-17,,Verdes FC,Juventus (Belize),3,2,,,,,,,RSSSF,rsssf:belize01:296,,
 2000-01-0155,2000/01,Fase final,,8,2001-06-17,,Metro Stars,Sagitún,1,0,,,,,,,RSSSF,rsssf:belize01:297,,asdet
 2000-01-0156,2000/01,Fase final,,8,2001-06-17,,Belmopan Bandits,Kulture Yabra,1,0,,,,,,,RSSSF,rsssf:belize01:298,,

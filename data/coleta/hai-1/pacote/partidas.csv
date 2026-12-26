@@ -327,7 +327,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-ouverture-0037,2003 Ouverture,Primeira fase,,5,2003-03-01,,Valencia de Léogâne,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:99,,annulled; originally 0-1 but Cavaly fielded ineligible players
 2003-ouverture-0038,2003 Ouverture,Primeira fase,,5,2003-03-01,,Don Bosco,Carioca,1,0,,,,,,,RSSSF,rsssf:haiti03:100,,
 2003-ouverture-0039,2003 Ouverture,Primeira fase,,5,2003-03-01,,Racing des Gonaïves,Zénith,2,0,,,,,,,RSSSF,rsssf:haiti03:101,,
-2003-ouverture-0040,2003 Ouverture,Primeira fase,,5,,,FICA,AS Capoise,0,2,,,,,,,RSSSF,rsssf:haiti03:103,,
+2003-ouverture-0040,2003 Ouverture,Primeira fase,,5,2003-03-03,,FICA,AS Capoise,0,2,,,,,,,RSSSF,rsssf:haiti03:103,,data incerta (a página: 03/03?)
 2003-ouverture-0041,2003 Ouverture,Primeira fase,,5,2003-05-17,,Valencia de Léogâne,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:105,,"eventually win for Cavaly, presumably by 0-1"
 2003-ouverture-0042,2003 Ouverture,Primeira fase,,6,2003-03-07,,Violette,Don Bosco,1,0,,,,,,,RSSSF,rsssf:haiti03:110,,
 2003-ouverture-0043,2003 Ouverture,Primeira fase,,6,2003-03-09,,Zénith,Cavaly,0,1,,,,,,,RSSSF,rsssf:haiti03:112,,
@@ -371,13 +371,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-ouverture-0081,2003 Ouverture,Primeira fase,,10,2003-04-30,,Aigle Noir,Racing des Gonaïves,2,0,,,,,,,RSSSF,rsssf:haiti03:173,,"inferred, also reported 1-0"
 2003-ouverture-0082,2003 Ouverture,Primeira fase,,10,2003-04-30,,Baltimore,Racing Club Haïtien,2,0,,,,,,,RSSSF,rsssf:haiti03:174,,
 2003-ouverture-0083,2003 Ouverture,Primeira fase,,10,2003-05-20,,AS Capoise,Cavaly,,,,,n/p,,,,RSSSF,rsssf:haiti03:176,,"eventually win for Capoise, presumably by 3-0 award"
-2003-ouverture-0084,2003 Ouverture,Primeira fase,,11,,,Violette,Tempête,1,1,,,,,,,RSSSF,rsssf:haiti03:180,,
-2003-ouverture-0085,2003 Ouverture,Primeira fase,,11,,,Victory,Carioca,0,1,,,,,,,RSSSF,rsssf:haiti03:181,,
-2003-ouverture-0086,2003 Ouverture,Primeira fase,,11,,,FICA,Don Bosco,0,0,,,,,,,RSSSF,rsssf:haiti03:182,,
-2003-ouverture-0087,2003 Ouverture,Primeira fase,,11,,,Roulado,Racing des Gonaïves,0,2,,,,,,,RSSSF,rsssf:haiti03:183,,
-2003-ouverture-0088,2003 Ouverture,Primeira fase,,11,,,Valencia de Léogâne,Aigle Noir,0,1,,,,,,,RSSSF,rsssf:haiti03:184,,
-2003-ouverture-0089,2003 Ouverture,Primeira fase,,11,,,AS Capoise,Zénith,1,0,,,,,,,RSSSF,rsssf:haiti03:185,,
-2003-ouverture-0090,2003 Ouverture,Primeira fase,,11,,,Baltimore,AS Carrefour,0,0,,,,,,,RSSSF,rsssf:haiti03:186,,
+2003-ouverture-0084,2003 Ouverture,Primeira fase,,11,2003-04-15,,Violette,Tempête,1,1,,,,,,,RSSSF,rsssf:haiti03:180,,data incerta (a página: 15/04?)
+2003-ouverture-0085,2003 Ouverture,Primeira fase,,11,2003-04-15,,Victory,Carioca,0,1,,,,,,,RSSSF,rsssf:haiti03:181,,data incerta (a página: 15/04?)
+2003-ouverture-0086,2003 Ouverture,Primeira fase,,11,2003-04-15,,FICA,Don Bosco,0,0,,,,,,,RSSSF,rsssf:haiti03:182,,data incerta (a página: 15/04?)
+2003-ouverture-0087,2003 Ouverture,Primeira fase,,11,2003-04-15,,Roulado,Racing des Gonaïves,0,2,,,,,,,RSSSF,rsssf:haiti03:183,,data incerta (a página: 15/04?)
+2003-ouverture-0088,2003 Ouverture,Primeira fase,,11,2003-04-15,,Valencia de Léogâne,Aigle Noir,0,1,,,,,,,RSSSF,rsssf:haiti03:184,,data incerta (a página: 15/04?)
+2003-ouverture-0089,2003 Ouverture,Primeira fase,,11,2003-04-15,,AS Capoise,Zénith,1,0,,,,,,,RSSSF,rsssf:haiti03:185,,data incerta (a página: 15/04?)
+2003-ouverture-0090,2003 Ouverture,Primeira fase,,11,2003-04-15,,Baltimore,AS Carrefour,0,0,,,,,,,RSSSF,rsssf:haiti03:186,,data incerta (a página: 15/04?)
 2003-ouverture-0091,2003 Ouverture,Primeira fase,,11,2003-04-16,,Racing Club Haïtien,Cavaly,2,3,,,,,,,RSSSF,rsssf:haiti03:188,,
 2003-ouverture-0092,2003 Ouverture,Primeira fase,,12,,,Don Bosco,Valencia de Léogâne,2,1,,,,,,,RSSSF,rsssf:haiti03:191,,
 2003-ouverture-0093,2003 Ouverture,Primeira fase,,12,,,Aigle Noir,FICA,1,0,,,,,,,RSSSF,rsssf:haiti03:192,,
@@ -492,7 +492,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-cloture-0077,2003 Clôture,Fase única,,10,2003-10-26,,Racing Club Haïtien,Baltimore,1,0,,,,,,,RSSSF,rsssf:haiti03:417,,
 2003-cloture-0078,2003 Clôture,Fase única,,10,2003-10-26,,Cavaly,AS Capoise,3,0,,,,,,,RSSSF,rsssf:haiti03:418,,
 2003-cloture-0079,2003 Clôture,Fase única,,10,2003-10-26,,Zénith,Carioca,0,0,,,,,,,RSSSF,rsssf:haiti03:419,,
-2003-cloture-0080,2003 Clôture,Fase única,,10,,,Violette,FICA,2,1,,,,,,,RSSSF,rsssf:haiti03:421,,
+2003-cloture-0080,2003 Clôture,Fase única,,10,2003-12-07,,Violette,FICA,2,1,,,,,,,RSSSF,rsssf:haiti03:421,,data incerta (a página: 07/12?)
 2003-cloture-0081,2003 Clôture,Fase única,,11,2003-11-01,,Don Bosco,FICA,2,2,,,,,,,RSSSF,rsssf:haiti03:425,,
 2003-cloture-0082,2003 Clôture,Fase única,,11,2003-11-02,,Tempête,Violette,0,0,,,,,,,RSSSF,rsssf:haiti03:427,,
 2003-cloture-0083,2003 Clôture,Fase única,,11,2003-11-02,,Racing des Gonaïves,Roulado,0,1,,,,,,,RSSSF,rsssf:haiti03:428,,
@@ -1026,9 +1026,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-troisieme-phase-0010,2005/06 Troisième phase,Fase única,,2,2006-08-26,,Tempête,Zénith,1,2,,,,,,,RSSSF,rsssf:haiti06:568,,
 2005-06-troisieme-phase-0011,2005/06 Troisième phase,Fase única,,2,2006-08-26,,Aigle Noir,Racing des Gonaïves,0,2,,,,,,,RSSSF,rsssf:haiti06:569,,
 2005-06-troisieme-phase-0012,2005/06 Troisième phase,Fase única,,2,2006-08-27,,Dynamite,Victory,0,1,,,,,,,RSSSF,rsssf:haiti06:571,,
-2005-06-troisieme-phase-0013,2005/06 Troisième phase,Fase única,,2,,,US Frères,Baltimore,2,2,,,,,,,RSSSF,rsssf:haiti06:573,,
-2005-06-troisieme-phase-0014,2005/06 Troisième phase,Fase única,,2,,,AS Mirebalais,Cavaly,2,0,,,,,,,RSSSF,rsssf:haiti06:574,,
-2005-06-troisieme-phase-0015,2005/06 Troisième phase,Fase única,,2,,,Don Bosco,AS Carrefour,1,0,,,,,,,RSSSF,rsssf:haiti06:575,,
+2005-06-troisieme-phase-0013,2005/06 Troisième phase,Fase única,,2,2006-08-27,,US Frères,Baltimore,2,2,,,,,,,RSSSF,rsssf:haiti06:573,,data incerta (a página: 27/08?)
+2005-06-troisieme-phase-0014,2005/06 Troisième phase,Fase única,,2,2006-08-27,,AS Mirebalais,Cavaly,2,0,,,,,,,RSSSF,rsssf:haiti06:574,,data incerta (a página: 27/08?)
+2005-06-troisieme-phase-0015,2005/06 Troisième phase,Fase única,,2,2006-08-27,,Don Bosco,AS Carrefour,1,0,,,,,,,RSSSF,rsssf:haiti06:575,,data incerta (a página: 27/08?)
 2005-06-troisieme-phase-0016,2005/06 Troisième phase,Fase única,,2,2006-09-06,,AS Capoise,Racing Club Haïtien,1,0,,,,,,,RSSSF,rsssf:haiti06:577,,
 2005-06-troisieme-phase-0017,2005/06 Troisième phase,Fase única,,2,2006-09-07,,Roulado,Violette,2,1,,,,,,,RSSSF,rsssf:haiti06:579,,
 2005-06-troisieme-phase-0018,2005/06 Troisième phase,Fase única,,3,2006-09-01,,Racing Club Haïtien,Tempête,0,0,,,,,,,RSSSF,rsssf:haiti06:583,,
@@ -1352,7 +1352,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-fermeture-0093,2007 Fermeture,Fase única,,13,2007-11-04,,AS Grand-Goâve,Cavaly,1,2,,,,,,,RSSSF,rsssf:haiti07:467,,
 2007-fermeture-0094,2007 Fermeture,Fase única,,13,2007-11-04,,Racing Club Haïtien,AS Rive Artibonitienne,4,0,,,,,,,RSSSF,rsssf:haiti07:468,,
 2007-fermeture-0095,2007 Fermeture,Fase única,,13,2007-11-05,,Victory,AS Capoise,1,0,,,,,,,RSSSF,rsssf:haiti07:470,,
-2007-fermeture-0096,2007 Fermeture,Fase única,,13,,,AS Carrefour,Baltimore,1,0,,,,,,,RSSSF,rsssf:haiti07:472,,
+2007-fermeture-0096,2007 Fermeture,Fase única,,13,2007-11-16,,AS Carrefour,Baltimore,1,0,,,,,,,RSSSF,rsssf:haiti07:472,,data incerta (a página: 16/11?)
 2007-fermeture-0097,2007 Fermeture,Fase única,,1,2007-11-07,,Aigle Noir,Tempête,0,1,,,,,,,RSSSF,rsssf:haiti07:476,,
 2007-fermeture-0098,2007 Fermeture,Fase única,,1,2007-11-08,,Violette,Racing Club Haïtien,0,0,,,,,,,RSSSF,rsssf:haiti07:478,,
 2007-fermeture-0099,2007 Fermeture,Fase única,,1,2007-11-08,,AS Capoise,AS Mirebalais,1,1,,,,,,,RSSSF,rsssf:haiti07:479,,
@@ -1360,7 +1360,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-fermeture-0101,2007 Fermeture,Fase única,,1,2007-11-08,,AS Rive Artibonitienne,Don Bosco,1,2,,,,,,,RSSSF,rsssf:haiti07:481,,
 2007-fermeture-0102,2007 Fermeture,Fase única,,1,2007-11-08,,Cavaly,AS Carrefour,1,1,,,,,,,RSSSF,rsssf:haiti07:482,,
 2007-fermeture-0103,2007 Fermeture,Fase única,,1,2007-11-08,,Racing des Gonaïves,Victory,0,0,,,,,,,RSSSF,rsssf:haiti07:484,,
-2007-fermeture-0104,2007 Fermeture,Fase única,,1,,,Baltimore,AS Grand-Goâve,10,0,,,,,,,RSSSF,rsssf:haiti07:486,,
+2007-fermeture-0104,2007 Fermeture,Fase única,,1,2007-11-18,,Baltimore,AS Grand-Goâve,10,0,,,,,,,RSSSF,rsssf:haiti07:486,,data incerta (a página: 18/11?)
 2007-fermeture-0105,2007 Fermeture,Fase única,,14,2007-11-20,,Violette,Tempête,1,0,,,,,,,RSSSF,rsssf:haiti07:490,,
 2007-fermeture-0106,2007 Fermeture,Fase única,,14,2007-11-21,,Cavaly,Victory,1,0,,,,,,,RSSSF,rsssf:haiti07:492,,
 2007-fermeture-0107,2007 Fermeture,Fase única,,14,2007-11-21,,AS Capoise,AS Carrefour,1,1,,,,,,,RSSSF,rsssf:haiti07:494,,

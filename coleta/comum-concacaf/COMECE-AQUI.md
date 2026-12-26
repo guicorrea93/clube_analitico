@@ -232,7 +232,8 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    296d91d0. A lista "Depois, junto com a próxima liga" do parecer também está feita (15/12; ids na última seção de
    `docs/coleta/pedidos-concacaf.md`): MEX1-004, USA1-008, USA1-010, RC5-058, CAN1-007, PAN1-008, GUA1-005, SLV1-005,
    HON1-005, RC5-059, RC5-064, RC5-068 a RC5-071. Espera a reconferência do revisor.
-9. **Regras novas do leitor comum (15/12):** data com "?" ("[Apr 2?]", "[date?]", "[dates unknown]") deixa o jogo sem data;
+9. **Regras novas do leitor comum (15/12):** data com "?" ("[Apr 2?]", "[date?]", "[dates unknown]") deixa o jogo sem data
+   (desde 26/12, pela D-246, o dia com "?" fica, com a nota "data incerta": item 13);
    data depois do lugar no colchete ("[Estadio Cuscatlán (San Salvador), Jun 22]") vale; "Second Leg" sem data no mata-mata
    não herda a da ida; linha de nota logo abaixo do jogo ("[NB: ...]", "[red card: ...]", "[Mar 16]  fighting; ...") não
    vira autor, e a data dela vale para os jogos de baixo. Na D-02, a soma dos jogos a mais parte dos pontos da tabela
@@ -299,7 +300,19 @@ Os slugs das que faltam seguem o código FIFA (`<pais>-1`); conferir no banco an
    sur-1 (RC5-201, RC5-207), crc-1 (`ORDEM_FINAL`, RC5-202), guf-1 e cay-1 (D-228, RC5-196/197), skn-1 (nome, RC5-187;
    obs de 2001/02), grn-1 e dma-1 (ordem da página, RC5-188/189; num_clubes, RC5-192), dma-1 (RC5-190, RC5-191 com
    `MANDO_FIXO`), brb-1 (RC5-194, BRB1-013 em parte), pan-1 (RC5-203), pur-1 (RC5-205), hai-1 (o RC5-161 agora pelo
-   comum). Recado no fim de `docs/coleta/pedidos-concacaf.md`.
+   comum). Recado no fim de `docs/coleta/pedidos-concacaf.md`. No GitHub e0e2d069 (25/12). Reconferido pelo revisor em
+   26/12: 25 corrigidos, 3 abertos sem 3ª fonte (BRB1-022, BLZ1-007, BLZ1-009), nenhuma regressão; a CONCACAF ficou com 6
+   abertos e nenhum alto, e as 20 ligas novas podem subir (pedido ao agente 1).
+13. **Parecer de 26/12 (RC5-227, RC5-228, RC5-231 e as regras comuns D-245 a D-247):** "A bt B [0-1?]" e "A bt B (4-1?)"
+   guardam a nota da página (`rsssf_concacaf.linha_so_vencedor` nos 29 leitores com "bt"/"lt", `Jogo.nota_bt`,
+   `so_vencedor_obs` nos importar.py; RC5-227, 75 jogos; RC5-231, os 4 que eram W.O. viram `vit_m`/`vit_v`); "[before Apr
+   18]" é "jogado antes de" (RC5-228); dia com "?" fica com a nota "data incerta (a página: 28/10?)" e, se põe um clube em
+   2 jogos no dia, fica sem data com "data provável ..." (`data_interrogada`, `_incerta_dois_no_dia`; D-246: 455 jogos
+   ganham o dia, 18 seguem sem data); o dia do ogol/ESPN num jogo com intervalo só fica se cair dentro dele, com "; dia do
+   ogol" na nota (`dia_de_fonte` nos 41 importar.py; D-245: hoje nenhum jogo); no `d02`, eliminados na mesma fase por
+   pontos por jogo, saldo e gols pró por jogo (D-247: 131 posições em 55 edições de 11 ligas; nenhum campeão nem vice).
+   Linha de jogo com "n/p"/"w-l"/"l-w" não vira nome de grupo da tabela (21 leitores; a cay-1 2007/08 pegava "Academy n/p
+   Cayman Athletics"). Recado no fim de `docs/coleta/pedidos-concacaf.md`.
 
 ## 4. Código comum (`coleta/comum-concacaf/`)
 
@@ -727,6 +740,11 @@ Mudanças no leitor comum (`rsssf_concacaf.py`) em 23/11, antes de qualquer liga
 - **D-228 (25/12, `docs/revisao/decisoes-guilherme.md`):** jogo com intervalo de datas na página ("[Nov 1-2]", "[Apr 9-11]")
   fica sem data, com "data entre ... (a página dá só o intervalo)", em todas as coletas. É a regra que o leitor comum já
   usa; em 25/12 saíram as duas exceções de liga que a apagavam (guf-1, RC5-196; cay-1 1971/72, RC5-197).
+- **D-245 a D-247 (26/12, regras comuns):** D-245: no intervalo (D-228), o dia de uma fonte independente (ogol, ESPN)
+  que cai dentro dele fica, com "(a página dá só o intervalo; dia do ogol)"; fora dele, sem data (`dia_de_fonte`). D-246:
+  dia marcado "?" fica, com "data incerta (a página: 28/10?)"; se o dia põe um clube em 2 jogos, sem data (a RC5-059
+  deixava todos sem data). D-247: no D-02, quem parou na mesma fase vai por pontos por jogo, depois saldo e gols pró
+  por jogo.
 
   Identidades e nomes novos (24/12):
   - skn-1: em 1978, Del Monte Rovers = Rovers FC e Sun Island Chelsea = Chelsea; clube novo Soho (Electrofab Soho, de Sandy Point);

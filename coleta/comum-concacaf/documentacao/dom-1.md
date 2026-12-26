@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 1625 (1605 com placar); **gols:** 4405; **gols com autor:** 397 (9%); **cartões:** 0.
 - **Clubes:** 52; **artilheiros:** 10 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 204 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão da República Dominicana de 1970 a 2025/26, uma edição por título, como a lista de campeões da RSSSF: o Campeonato Nacional de 1970 a 2000/01 (só o campeão; anos sem campeão conhecido sem edição), a Liga Mayor de 2001/02 a 2014 (e o Campeonato Nacional em 2005 e 2006, sem Liga Mayor) e a Liga Dominicana de Fútbol de 2015 a 2025/26.
 
 ## 2. Edições, fontes e regras
@@ -52,7 +52,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 9 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 8 | 208 | 86% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
+| 2000s | 8 | 208 | 87% | 0% | 93% | 0% | 0% | 0% | 41% | 0.0 |
 | 2010s | 9 | 796 | 100% | 0% | 95% | 0% | 0% | 0% | 6% | 0.0 |
 | 2020s | 6 | 621 | 100% | 0% | 94% | 0% | 0% | 0% | 1% | 0.0 |
 

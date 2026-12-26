@@ -122,7 +122,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-72-0049,1971/72,Fase única,,11,,,Hadsphaltic Eagles,Saprissa (Ilhas Cayman),1,2,,,,,,,RSSSF,rsssf:cayman72:183,,data entre 26/02/1972 e 27/02/1972 (a página dá só o intervalo)
 1971-72-0050,1971/72,Fase única,,11,,,Cable & Wireless (Ilhas Cayman),West Bay Lions,0,3,,,,,,,RSSSF,rsssf:cayman72:184,,data entre 26/02/1972 e 27/02/1972 (a página dá só o intervalo)
 1971-72-0051,1971/72,Fase única,,11,,,Police (Ilhas Cayman),By-Rite Stars,1,5,,,,,,,RSSSF,rsssf:cayman72:185,,data entre 26/02/1972 e 27/02/1972 (a página dá só o intervalo)
-1971-72-0052,1971/72,Fase única,,11,,,The Cosmos,Scotia,1,1,,,,,,,RSSSF,rsssf:cayman72:187,,
+1971-72-0052,1971/72,Fase única,,11,1972-03-01,,The Cosmos,Scotia,1,1,,,,,,,RSSSF,rsssf:cayman72:187,,data incerta (a página: 01/03?)
 1971-72-0053,1971/72,Fase única,,12,1972-03-04,,Police (Ilhas Cayman),Cable & Wireless (Ilhas Cayman),7,1,,,,,,,RSSSF,rsssf:cayman72:192,,
 1971-72-0054,1971/72,Fase única,,12,1972-03-04,,The Cosmos,Hadsphaltic Eagles,2,4,,,,,,,RSSSF,rsssf:cayman72:193,,
 1971-72-0055,1971/72,Fase única,,12,1972-03-05,,Scotia,West Bay Lions,7,2,,,,,,,RSSSF,rsssf:cayman72:195,,
@@ -143,10 +143,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-72-0070,1971/72,Fase única,,16,1972-04-01,,Hadsphaltic Eagles,Cable & Wireless (Ilhas Cayman),4,0,,,awd,,,,RSSSF,rsssf:cayman72:229,,decidido fora de campo; awarded 4-0
 1971-72-0071,1971/72,Fase única,,16,1972-04-02,,West Bay Lions,Police (Ilhas Cayman),1,1,,,,,,,RSSSF,rsssf:cayman72:231,,
 1971-72-0072,1971/72,Fase única,,16,1972-04-02,,By-Rite Stars,Saprissa (Ilhas Cayman),1,3,,,,,,,RSSSF,rsssf:cayman72:232,,
-1971-72-0073,1971/72,Fase única,,17,,,The Cosmos,Police (Ilhas Cayman),0,1,,,,,,,RSSSF,rsssf:cayman72:237,,
-1971-72-0074,1971/72,Fase única,,17,,,Saprissa (Ilhas Cayman),Scotia,5,2,,,,,,,RSSSF,rsssf:cayman72:238,,
-1971-72-0075,1971/72,Fase única,,17,,,West Bay Lions,Hadsphaltic Eagles,1,2,,,,,,,RSSSF,rsssf:cayman72:240,,
-1971-72-0076,1971/72,Fase única,,17,,,The Aliens,By-Rite Stars,1,4,,,,,,,RSSSF,rsssf:cayman72:241,,
+1971-72-0073,1971/72,Fase única,,17,1972-04-08,,The Cosmos,Police (Ilhas Cayman),0,1,,,,,,,RSSSF,rsssf:cayman72:237,,data incerta (a página: 08/04?)
+1971-72-0074,1971/72,Fase única,,17,1972-04-08,,Saprissa (Ilhas Cayman),Scotia,5,2,,,,,,,RSSSF,rsssf:cayman72:238,,data incerta (a página: 08/04?)
+1971-72-0075,1971/72,Fase única,,17,1972-04-09,,West Bay Lions,Hadsphaltic Eagles,1,2,,,,,,,RSSSF,rsssf:cayman72:240,,data incerta (a página: 09/04?)
+1971-72-0076,1971/72,Fase única,,17,1972-04-09,,The Aliens,By-Rite Stars,1,4,,,,,,,RSSSF,rsssf:cayman72:241,,data incerta (a página: 09/04?)
 1971-72-0077,1971/72,Fase única,,18,1972-04-22,,Police (Ilhas Cayman),Saprissa (Ilhas Cayman),2,4,,,,,,,RSSSF,rsssf:cayman72:246,,
 1971-72-0078,1971/72,Fase única,,18,1972-04-22,,Cable & Wireless (Ilhas Cayman),The Cosmos,2,4,,,,,,,RSSSF,rsssf:cayman72:247,,
 1971-72-0079,1971/72,Fase única,,18,1972-04-23,,The Aliens,Hadsphaltic Eagles,1,5,,,,,,,RSSSF,rsssf:cayman72:249,,
@@ -213,7 +213,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-74-0002,1973/74,Fase única,,1,1973-09-01,,West Bay Lions,West Bay Lions B,9,0,,,,,,,RSSSF,rsssf:cayman74:36,,
 1973-74-0003,1973/74,Fase única,,1,1973-09-02,,By-Rite Stars,By-Rite Stars B,7,0,,,,,,,RSSSF,rsssf:cayman74:38,,
 1973-74-0004,1973/74,Fase única,,1,1973-09-02,,Hadsphaltic Eagles,Police (Ilhas Cayman),1,3,,,,,,,RSSSF,rsssf:cayman74:39,,
-1973-74-0005,1973/74,Fase única,,1,,,Juventus (Ilhas Cayman),Saprissa (Ilhas Cayman),0,2,,,,,,,RSSSF,rsssf:cayman74:42,,replay or remaining 10'; jogo repetido (o primeiro foi suspenso)
+1973-74-0005,1973/74,Fase única,,1,1973-09-05,,Juventus (Ilhas Cayman),Saprissa (Ilhas Cayman),0,2,,,,,,,RSSSF,rsssf:cayman74:42,,replay or remaining 10'; data incerta (a página: 05/09?); jogo repetido (o primeiro foi suspenso)
 1973-74-0006,1973/74,Fase única,,2,1973-09-08,,Police (Ilhas Cayman),By-Rite Stars B,8,2,,,,,,,RSSSF,rsssf:cayman74:46,,
 1973-74-0007,1973/74,Fase única,,2,1973-09-08,,Hadsphaltic Eagles,Saprissa (Ilhas Cayman),2,1,,,,,,,RSSSF,rsssf:cayman74:47,,
 1973-74-0008,1973/74,Fase única,,2,1973-09-09,,Scotia,West Bay Lions,1,0,,,,,,,RSSSF,rsssf:cayman74:49,,
@@ -233,7 +233,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-74-0022,1973/74,Fase única,,5,1973-09-30,,Juventus (Ilhas Cayman),West Bay Lions,2,1,,,,,,,RSSSF,rsssf:cayman74:75,,
 1973-74-0023,1973/74,Fase única,,5,1973-09-30,,Saprissa (Ilhas Cayman),By-Rite Stars,0,4,,,,,,,RSSSF,rsssf:cayman74:76,,
 1973-74-0024,1973/74,Fase única,,5,1973-12-01,,East End United,Hadsphaltic Eagles,2,3,,,,,,,RSSSF,rsssf:cayman74:78,,
-1973-74-0025,1973/74,Fase única,,5,,,By-Rite Stars B,Scotia,1,3,,,,,,,RSSSF,rsssf:cayman74:80,,
+1973-74-0025,1973/74,Fase única,,5,1973-12-02,,By-Rite Stars B,Scotia,1,3,,,,,,,RSSSF,rsssf:cayman74:80,,data incerta (a página: 02/12?)
 1973-74-0026,1973/74,Fase única,,6,1973-10-06,,Police (Ilhas Cayman),Scotia,3,0,,,,,,,RSSSF,rsssf:cayman74:84,,
 1973-74-0027,1973/74,Fase única,,6,1973-11-11,,By-Rite Stars,Juventus (Ilhas Cayman),4,0,,,,,,,RSSSF,rsssf:cayman74:86,,
 1973-74-0028,1973/74,Fase única,,6,1973-11-24,,By-Rite Stars B,East End United,3,0,,,,,,,RSSSF,rsssf:cayman74:88,,
@@ -299,21 +299,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-74-0088,1973/74,Fase única,,18,1974-03-23,,East End United,West Bay Lions B,2,6,,,,,,,RSSSF,rsssf:cayman74:228,,inferred
 1973-74-0089,1973/74,Fase única,,18,1974-04-06,,Juventus (Ilhas Cayman),Police (Ilhas Cayman),0,4,,,awd,,,,RSSSF,rsssf:cayman74:230,,"decidido fora de campo; awarded 0-4, Juventus forfeited"
 1973-74-0090,1973/74,Fase única,,18,,,West Bay Lions,Saprissa (Ilhas Cayman),0,4,,,awd,,,,RSSSF,rsssf:cayman74:232,,"decidido fora de campo; awarded 0-4, Lions A forfeited"
-1974-75-0001,1974/75,Fase única,,1,,,Saprissa (Ilhas Cayman),By-Rite Stars,0,3,,,,,,,RSSSF,rsssf:cayman75:18,,
-1974-75-0002,1974/75,Fase única,,1,,,McAlpine,Barclays (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman75:19,,
-1974-75-0003,1974/75,Fase única,,1,,,Celtic (Ilhas Cayman),Police (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman75:20,,
-1974-75-0004,1974/75,Fase única,,1,,,West Bay Lions,Juventus (Ilhas Cayman),,,,,n/p,,,,RSSSF,rsssf:cayman75:21,,Juventus retired
+1974-75-0001,1974/75,Fase única,,1,1974-09-21,,Saprissa (Ilhas Cayman),By-Rite Stars,0,3,,,,,,,RSSSF,rsssf:cayman75:18,,data incerta (a página: 21/09?)
+1974-75-0002,1974/75,Fase única,,1,1974-09-21,,McAlpine,Barclays (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman75:19,,data incerta (a página: 21/09?)
+1974-75-0003,1974/75,Fase única,,1,1974-09-21,,Celtic (Ilhas Cayman),Police (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman75:20,,data incerta (a página: 21/09?)
+1974-75-0004,1974/75,Fase única,,1,1974-09-21,,West Bay Lions,Juventus (Ilhas Cayman),,,,,n/p,,,,RSSSF,rsssf:cayman75:21,,Juventus retired; data incerta (a página: 21/09?)
 1974-75-0005,1974/75,Fase única,,1,1974-09-28,,Celtic (Ilhas Cayman),West Bay Lions,5,6,,,,,,,RSSSF,rsssf:cayman75:24,,
 1974-75-0006,1974/75,Fase única,,1,1974-09-28,,Barclays (Ilhas Cayman),Police (Ilhas Cayman),4,2,,,,,,,RSSSF,rsssf:cayman75:25,,
 1974-75-0007,1974/75,Fase única,,1,1974-09-28,,McAlpine,Saprissa (Ilhas Cayman),5,2,,,,,,,RSSSF,rsssf:cayman75:26,,
-1974-75-0008,1974/75,Fase única,,1,,,Saprissa (Ilhas Cayman),Barclays (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman75:29,,
-1974-75-0009,1974/75,Fase única,,1,,,McAlpine,West Bay Lions,1,0,,,,,,,RSSSF,rsssf:cayman75:30,,
-1974-75-0010,1974/75,Fase única,,1,,,Police (Ilhas Cayman),Ajax (Ilhas Cayman),,,,,vit_m,,,,RSSSF,rsssf:cayman75:31,,vitória do Police (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu)
-1974-75-0011,1974/75,Fase única,,1,,,Celtic (Ilhas Cayman),By-Rite Stars,0,4,,,,,,,RSSSF,rsssf:cayman75:32,,
-1974-75-0012,1974/75,Fase única,,1,,,By-Rite Stars,Police (Ilhas Cayman),7,1,,,,,,,RSSSF,rsssf:cayman75:35,,
-1974-75-0013,1974/75,Fase única,,1,,,McAlpine,Ajax (Ilhas Cayman),8,0,,,,,,,RSSSF,rsssf:cayman75:36,,
-1974-75-0014,1974/75,Fase única,,1,,,Saprissa (Ilhas Cayman),West Bay Lions,2,2,,,,,,,RSSSF,rsssf:cayman75:37,,
-1974-75-0015,1974/75,Fase única,,1,,,Barclays (Ilhas Cayman),Celtic (Ilhas Cayman),6,0,,,,,,,RSSSF,rsssf:cayman75:38,,
+1974-75-0008,1974/75,Fase única,,1,1974-10-05,,Saprissa (Ilhas Cayman),Barclays (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman75:29,,data incerta (a página: 05/10?)
+1974-75-0009,1974/75,Fase única,,1,1974-10-05,,McAlpine,West Bay Lions,1,0,,,,,,,RSSSF,rsssf:cayman75:30,,data incerta (a página: 05/10?)
+1974-75-0010,1974/75,Fase única,,1,1974-10-05,,Police (Ilhas Cayman),Ajax (Ilhas Cayman),,,,,vit_m,,,,RSSSF,rsssf:cayman75:31,,vitória do Police (Ilhas Cayman) sem placar conhecido (a página diz só quem venceu); data incerta (a página: 05/10?)
+1974-75-0011,1974/75,Fase única,,1,1974-10-05,,Celtic (Ilhas Cayman),By-Rite Stars,0,4,,,,,,,RSSSF,rsssf:cayman75:32,,data incerta (a página: 05/10?)
+1974-75-0012,1974/75,Fase única,,1,1974-10-12,,By-Rite Stars,Police (Ilhas Cayman),7,1,,,,,,,RSSSF,rsssf:cayman75:35,,data incerta (a página: 12/10?)
+1974-75-0013,1974/75,Fase única,,1,1974-10-12,,McAlpine,Ajax (Ilhas Cayman),8,0,,,,,,,RSSSF,rsssf:cayman75:36,,data incerta (a página: 12/10?)
+1974-75-0014,1974/75,Fase única,,1,1974-10-12,,Saprissa (Ilhas Cayman),West Bay Lions,2,2,,,,,,,RSSSF,rsssf:cayman75:37,,data incerta (a página: 12/10?)
+1974-75-0015,1974/75,Fase única,,1,1974-10-12,,Barclays (Ilhas Cayman),Celtic (Ilhas Cayman),6,0,,,,,,,RSSSF,rsssf:cayman75:38,,data incerta (a página: 12/10?)
 1974-75-0016,1974/75,Fase única,,1,1974-10-20,,Barclays (Ilhas Cayman),Ajax (Ilhas Cayman),2,0,,,,,,,RSSSF,rsssf:cayman75:45,,
 1974-75-0017,1974/75,Fase única,,1,1974-11-02,,By-Rite Stars,Barclays (Ilhas Cayman),3,0,,,,,,,RSSSF,rsssf:cayman75:48,,
 1974-75-0018,1974/75,Fase única,,1,1974-11-02,,Ajax (Ilhas Cayman),Saprissa (Ilhas Cayman),0,6,,,,,,,RSSSF,rsssf:cayman75:49,,
@@ -392,9 +392,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-77-0034,1976/77,Fase única,,3,1977-01-22,,West Indian FC,MOM Rangers,8,1,,,,,,,RSSSF,rsssf:cayman77:98,,
 1976-77-0035,1976/77,Fase única,,3,1977-01-23,,C.I. High School,West Bay Lions,1,5,,,,,,,RSSSF,rsssf:cayman77:100,,
 1976-77-0036,1976/77,Fase única,,3,1977-02-05,,Innkeepers,Saprissa (Ilhas Cayman),1,1,,,,,,,RSSSF,rsssf:cayman77:103,,
-1976-77-0037,1976/77,Fase única,,3,,,Innkeepers,Cayman National Bank,1,2,,,,,,,RSSSF,rsssf:cayman77:106,,
-1976-77-0038,1976/77,Fase única,,3,,,West Bay Lions,Saprissa (Ilhas Cayman),2,1,,,,,,,RSSSF,rsssf:cayman77:107,,
-1976-77-0039,1976/77,Fase única,,3,,,West Indian FC,MOM Rangers,5,2,,,,,,,RSSSF,rsssf:cayman77:109,,
+1976-77-0037,1976/77,Fase única,,3,1977-02-20,,Innkeepers,Cayman National Bank,1,2,,,,,,,RSSSF,rsssf:cayman77:106,,data incerta (a página: 20/02?)
+1976-77-0038,1976/77,Fase única,,3,1977-02-20,,West Bay Lions,Saprissa (Ilhas Cayman),2,1,,,,,,,RSSSF,rsssf:cayman77:107,,data incerta (a página: 20/02?)
+1976-77-0039,1976/77,Fase única,,3,1977-02-20,,West Indian FC,MOM Rangers,5,2,,,,,,,RSSSF,rsssf:cayman77:109,,data incerta (a página: 20/02?)
 1976-77-0040,1976/77,Fase única,,3,,,West Indian FC,Saprissa (Ilhas Cayman),7,0,,,,,,,RSSSF,rsssf:cayman77:125,,data entre 26/02/1977 e 27/02/1977 (a página dá só o intervalo)
 1976-77-0041,1976/77,Fase única,,3,,,Cayman National Bank,Pearls,13,0,,,,,,,RSSSF,rsssf:cayman77:126,,data entre 26/02/1977 e 27/02/1977 (a página dá só o intervalo)
 1976-77-0042,1976/77,Fase única,,3,,,Innkeepers,C.I. High School,5,0,,,,,,,RSSSF,rsssf:cayman77:127,,data entre 26/02/1977 e 27/02/1977 (a página dá só o intervalo)
@@ -454,10 +454,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-78-0048,1977/78,Fase única,,4,,,Woods United,Pearls,6,1,,,,,,,RSSSF,rsssf:cayman78:163,,data entre 18/03/1978 e 19/03/1978 (a página dá só o intervalo)
 1977-78-0049,1977/78,Fase única,,4,,,West Bay Lions,Innkeepers,4,1,,,,,,,RSSSF,rsssf:cayman78:164,,data entre 18/03/1978 e 19/03/1978 (a página dá só o intervalo)
 1977-78-0050,1977/78,Fase única,,4,1978-04-28,,Cayman National Bank,West Bay Lions,3,1,,,,,,,RSSSF,rsssf:cayman78:175,,
-1977-78-0051,1977/78,Fase única,,4,,,West Bay Lions,Woods United,1,2,,,,,,,RSSSF,rsssf:cayman78:178,,
-1977-78-0052,1977/78,Fase única,,4,,,Cayman National Bank,Pearls,7,0,,,,,,,RSSSF,rsssf:cayman78:179,,
-1977-78-0053,1977/78,Fase única,,4,,,NETFA,Innkeepers,5,4,,,,,,,RSSSF,rsssf:cayman78:180,,
-1977-78-0054,1977/78,Fase única,,4,,,C.I. High School,East End United,4,4,,,,,,,RSSSF,rsssf:cayman78:181,,
+1977-78-0051,1977/78,Fase única,,4,1978-05-07,,West Bay Lions,Woods United,1,2,,,,,,,RSSSF,rsssf:cayman78:178,,data incerta (a página: 07/05?)
+1977-78-0052,1977/78,Fase única,,4,1978-05-07,,Cayman National Bank,Pearls,7,0,,,,,,,RSSSF,rsssf:cayman78:179,,data incerta (a página: 07/05?)
+1977-78-0053,1977/78,Fase única,,4,1978-05-07,,NETFA,Innkeepers,5,4,,,,,,,RSSSF,rsssf:cayman78:180,,data incerta (a página: 07/05?)
+1977-78-0054,1977/78,Fase única,,4,1978-05-07,,C.I. High School,East End United,4,4,,,,,,,RSSSF,rsssf:cayman78:181,,data incerta (a página: 07/05?)
 1978-79-0001,1978/79,Primeira fase,,,1978-09-24,,West Bay Lions,Cayman Turtle Farm,2,5,,,,,,,RSSSF,rsssf:cayman79:21,,
 1978-79-0002,1978/79,Primeira fase,,,1978-09-24,,Leeds United (Ilhas Cayman),Cable & Wireless Exiles,2,1,,,,,,,RSSSF,rsssf:cayman79:23,,
 1978-79-0003,1978/79,Primeira fase,,,1978-10-07,,Pearls,Innkeepers,1,3,,,,,,,RSSSF,rsssf:cayman79:32,,
@@ -581,7 +581,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-82-0014,1981/82,Fase única,,,1981-11-15,,Celtic (Ilhas Cayman),Sunset FC,0,1,,,,,,,RSSSF,rsssf:cayman82:47,,
 1981-82-0015,1981/82,Fase única,,,1981-11-21,,East End United,Barclays Eagles,2,1,,,,,,,RSSSF,rsssf:cayman82:50,,
 1981-82-0016,1981/82,Fase única,,,1981-11-22,,McAlpine,Bodden Town FC,8,1,,,,,,,RSSSF,rsssf:cayman82:52,,
-1981-82-0017,1981/82,Fase única,,,,,Cayman National Bank,Celtic (Ilhas Cayman),7,0,,,,,,,RSSSF,rsssf:cayman82:74,,
+1981-82-0017,1981/82,Fase única,,,1981-11-28,,Cayman National Bank,Celtic (Ilhas Cayman),7,0,,,,,,,RSSSF,rsssf:cayman82:74,,data incerta (a página: 28/11?)
 1981-82-0018,1981/82,Fase única,,,1981-11-29,,Barclays Eagles,Scholars International,,,,,abd,,,,RSSSF,rsssf:cayman82:76,,abandonado ou suspenso; não vale na tabela; abandoned due to protests Barclays
 1981-82-0019,1981/82,Fase única,,,1981-12-05,,West Bay Eagles,Bodden Town FC,1,0,,,,,,,RSSSF,rsssf:cayman82:82,,
 1981-82-0020,1981/82,Fase única,,,1981-12-06,,McAlpine,East End United,3,0,,,,,,,RSSSF,rsssf:cayman82:85,,
@@ -615,9 +615,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-84-0020,1983/84,Fase única,,,,,McAlpine,Sunset FC,2,1,,,,,,,RSSSF,rsssf:cayman84:85,,
 1983-84-0021,1983/84,Fase única,,,,,House of Dreads,Innkeepers,,,,,abd,,,,RSSSF,rsssf:cayman84:86,,abandonado ou suspenso; não vale na tabela; abandoned at 2-3
 1983-84-0022,1983/84,Fase única,,,1984-05-02,,Innkeepers,McAlpine,0,3,,,,,,,RSSSF,rsssf:cayman84:89,,
-1983-84-0023,1983/84,Fase única,,,,,Cayman National Bank,C.I. High School,5,4,,,,,,,RSSSF,rsssf:cayman84:91,,
-1983-84-0024,1983/84,Fase única,,,,,Celtic (Ilhas Cayman),Sunset FC,4,1,,,,,,,RSSSF,rsssf:cayman84:92,,
-1983-84-0025,1983/84,Fase única,,,,,Strikers FC (Ilhas Cayman),Scholars International,2,2,,,,,,,RSSSF,rsssf:cayman84:93,,
+1983-84-0023,1983/84,Fase única,,,1984-05-11,,Cayman National Bank,C.I. High School,5,4,,,,,,,RSSSF,rsssf:cayman84:91,,data incerta (a página: 11/05?)
+1983-84-0024,1983/84,Fase única,,,1984-05-11,,Celtic (Ilhas Cayman),Sunset FC,4,1,,,,,,,RSSSF,rsssf:cayman84:92,,data incerta (a página: 11/05?)
+1983-84-0025,1983/84,Fase única,,,1984-05-11,,Strikers FC (Ilhas Cayman),Scholars International,2,2,,,,,,,RSSSF,rsssf:cayman84:93,,data incerta (a página: 11/05?)
 1984-85-0001,1984/85,Fase única,,,1984-10-27,,Strikers FC (Ilhas Cayman),C.I. High School,2,1,,,,,,,RSSSF,rsssf:cayman85:19,,
 1984-85-0002,1984/85,Fase única,,,1984-10-28,,Ramoon's Rangers,Innkeepers,1,0,,,,,,,RSSSF,rsssf:cayman85:21,,
 1984-85-0003,1984/85,Fase única,,,1984-10-28,,Cayman National Bank,Honduras (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman85:22,,
@@ -691,19 +691,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-86-0019,1985/86,Fase única,,,1985-12-08,,Fosters FC,Traffic United,3,2,,,,,,,RSSSF,rsssf:cayman86:66,,
 1985-86-0020,1985/86,Fase única,,,1985-12-08,,Innkeepers,Cayprod,2,0,,,,,,,RSSSF,rsssf:cayman86:67,,
 1985-86-0021,1985/86,Fase única,,,1985-12-08,,Sunset FC,Celtic (Ilhas Cayman),3,0,,,,,,,RSSSF,rsssf:cayman86:68,,
-1985-86-0022,1985/86,Fase única,,,,,Sunset FC,Cayman National Bank,1,1,,,,,,,RSSSF,rsssf:cayman86:70,,
+1985-86-0022,1985/86,Fase única,,,1986-01-01,,Sunset FC,Cayman National Bank,1,1,,,,,,,RSSSF,rsssf:cayman86:70,,data incerta (a página: 01/01?)
 1985-86-0023,1985/86,Fase única,,,1986-01-08,,Ramoon's Rangers,Traffic United,7,0,,,,,,,RSSSF,rsssf:cayman86:72,,
 1985-86-0024,1985/86,Fase única,,,1986-01-11,,Scholars International,Innkeepers,6,0,,,,,,,RSSSF,rsssf:cayman86:92,,
 1985-86-0025,1985/86,Fase única,,,1986-01-12,,Strikers FC (Ilhas Cayman),Celtic (Ilhas Cayman),6,1,,,,,,,RSSSF,rsssf:cayman86:94,,
 1985-86-0026,1985/86,Fase única,,,1986-01-12,,Sunset FC,Hadsphaltic Eagles,3,0,,,,,,,RSSSF,rsssf:cayman86:95,,
-1985-86-0027,1985/86,Fase única,,,,,East End United,Cayprod,4,1,,,,,,,RSSSF,rsssf:cayman86:99,,
+1985-86-0027,1985/86,Fase única,,,1986-01-18,,East End United,Cayprod,4,1,,,,,,,RSSSF,rsssf:cayman86:99,,data incerta (a página: 18/01?)
 1985-86-0028,1985/86,Fase única,,,1986-01-20,,Fosters FC,McAlpine,1,3,,,,,,,RSSSF,rsssf:cayman86:101,,
 1985-86-0029,1985/86,Fase única,,,1986-01-24,,Hadsphaltic Eagles,Cayman National Bank,1,6,,,,,,,RSSSF,rsssf:cayman86:104,,
 1985-86-0030,1985/86,Fase única,,,1986-01-25,,Sunset FC,Ramoon's Rangers,1,0,,,,,,,RSSSF,rsssf:cayman86:106,,
 1985-86-0031,1985/86,Fase única,,,,,Sunset FC,McAlpine,1,0,,,,,,,RSSSF,rsssf:cayman86:108,,
-1985-86-0032,1985/86,Fase única,,,,,Nissan United,Cayprod,1,1,,,,,,,RSSSF,rsssf:cayman86:111,,
-1985-86-0033,1985/86,Fase única,,,,,Scholars International,East End United,,,,,abd,,,,RSSSF,rsssf:cayman86:112,,abandonado ou suspenso; não vale na tabela; abandoned due to light failure
-1985-86-0034,1985/86,Fase única,,,,,Strikers FC (Ilhas Cayman),Traffic United,9,0,,,,,,,RSSSF,rsssf:cayman86:115,,
+1985-86-0032,1985/86,Fase única,,,1986-01-31,,Nissan United,Cayprod,1,1,,,,,,,RSSSF,rsssf:cayman86:111,,data incerta (a página: 31/01?)
+1985-86-0033,1985/86,Fase única,,,1986-01-31,,Scholars International,East End United,,,,,abd,,,,RSSSF,rsssf:cayman86:112,,abandonado ou suspenso; não vale na tabela; abandoned due to light failure; data incerta (a página: 31/01?)
+1985-86-0034,1985/86,Fase única,,,1986-02-02,,Strikers FC (Ilhas Cayman),Traffic United,9,0,,,,,,,RSSSF,rsssf:cayman86:115,,data incerta (a página: 02/02?)
 1985-86-0035,1985/86,Fase única,,,1986-02-09,,East End United,McAlpine,0,1,,,,,,,RSSSF,rsssf:cayman86:118,,
 1985-86-0036,1985/86,Fase única,,,1986-02-19,,Ramoon's Rangers,Nissan United,2,0,,,,,,,RSSSF,rsssf:cayman86:121,,
 1985-86-0037,1985/86,Fase única,,,1986-02-20,,McAlpine,Strikers FC (Ilhas Cayman),2,1,,,,,,,RSSSF,rsssf:cayman86:123,,
@@ -902,10 +902,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0015,1991/92,Fase única,,,1992-01-04,,Nissan United,Cayman National Bank,3,0,,,,,,,RSSSF,rsssf:cayman92:55,,
 1991-92-0016,1991/92,Fase única,,,1992-01-05,,Yobbo Rangers,Scholars International,4,3,,,,,,,RSSSF,rsssf:cayman92:58,,
 1991-92-0017,1991/92,Fase única,,,1992-01-05,,Strikers FC (Ilhas Cayman),Boca Juniors (Ilhas Cayman),2,2,,,,,,,RSSSF,rsssf:cayman92:59,,
-1991-92-0018,1991/92,Fase única,,,,,Strikers FC (Ilhas Cayman),Nissan United,3,1,,,,,,,RSSSF,rsssf:cayman92:62,,
-1991-92-0019,1991/92,Fase única,,,,,Scholars International,Cayman National Bank,2,1,,,,,,,RSSSF,rsssf:cayman92:63,,
-1991-92-0020,1991/92,Fase única,,,,,Boca Juniors (Ilhas Cayman),East End United,5,0,,,,,,,RSSSF,rsssf:cayman92:64,,
-1991-92-0021,1991/92,Fase única,,,,,Hurlstone FC,Yobbo Rangers,0,1,,,,,,,RSSSF,rsssf:cayman92:65,,
+1991-92-0018,1991/92,Fase única,,,1992-01-06,,Strikers FC (Ilhas Cayman),Nissan United,3,1,,,,,,,RSSSF,rsssf:cayman92:62,,data incerta (a página: 06/01?)
+1991-92-0019,1991/92,Fase única,,,1992-01-06,,Scholars International,Cayman National Bank,2,1,,,,,,,RSSSF,rsssf:cayman92:63,,data incerta (a página: 06/01?)
+1991-92-0020,1991/92,Fase única,,,1992-01-06,,Boca Juniors (Ilhas Cayman),East End United,5,0,,,,,,,RSSSF,rsssf:cayman92:64,,data incerta (a página: 06/01?)
+1991-92-0021,1991/92,Fase única,,,1992-01-06,,Hurlstone FC,Yobbo Rangers,0,1,,,,,,,RSSSF,rsssf:cayman92:65,,data incerta (a página: 06/01?)
 1991-92-0022,1991/92,Fase única,,,1992-01-11,,Yobbo Rangers,East End United,4,0,,,,,,,RSSSF,rsssf:cayman92:68,,
 1991-92-0023,1991/92,Fase única,,,1992-01-11,,Nissan United,Boca Juniors (Ilhas Cayman),2,3,,,,,,,RSSSF,rsssf:cayman92:69,,
 1991-92-0024,1991/92,Fase única,,,1992-01-12,,Cayman National Bank,Hurlstone FC,0,1,,,,,,,RSSSF,rsssf:cayman92:71,,
@@ -918,10 +918,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-92-0031,1991/92,Fase única,,,1992-01-25,,Scholars International,Cayman National Bank,2,1,,,,,,,RSSSF,rsssf:cayman92:95,,
 1991-92-0032,1991/92,Fase única,,,1992-02-26,,Boca Juniors (Ilhas Cayman),East End United,5,0,,,,,,,RSSSF,rsssf:cayman92:97,,
 1991-92-0033,1991/92,Fase única,,,1992-02-26,,Hurlstone FC,Yobbo Rangers,0,1,,,,,,,RSSSF,rsssf:cayman92:98,,
-1991-92-0034,1991/92,Fase única,,,,,Boca Juniors (Ilhas Cayman),Cayman National Bank,2,0,,,,,,,RSSSF,rsssf:cayman92:101,,
-1991-92-0035,1991/92,Fase única,,,,,Hurlstone FC,Nissan United,0,2,,,,,,,RSSSF,rsssf:cayman92:102,,
-1991-92-0036,1991/92,Fase única,,,,,East End United,Scholars International,0,4,,,,,,,RSSSF,rsssf:cayman92:103,,
-1991-92-0037,1991/92,Fase única,,,,,Strikers FC (Ilhas Cayman),Yobbo Rangers,1,0,,,,,,,RSSSF,rsssf:cayman92:104,,
+1991-92-0034,1991/92,Fase única,,,1992-02-02,,Boca Juniors (Ilhas Cayman),Cayman National Bank,2,0,,,,,,,RSSSF,rsssf:cayman92:101,,data incerta (a página: 02/02?)
+1991-92-0035,1991/92,Fase única,,,1992-02-02,,Hurlstone FC,Nissan United,0,2,,,,,,,RSSSF,rsssf:cayman92:102,,data incerta (a página: 02/02?)
+1991-92-0036,1991/92,Fase única,,,1992-02-02,,East End United,Scholars International,0,4,,,,,,,RSSSF,rsssf:cayman92:103,,data incerta (a página: 02/02?)
+1991-92-0037,1991/92,Fase única,,,1992-02-02,,Strikers FC (Ilhas Cayman),Yobbo Rangers,1,0,,,,,,,RSSSF,rsssf:cayman92:104,,data incerta (a página: 02/02?)
 1991-92-0038,1991/92,Fase única,,,1992-02-07,,East End United,Nissan United,1,2,,,,,,,RSSSF,rsssf:cayman92:107,,
 1991-92-0039,1991/92,Fase única,,,1992-02-07,,Cayman National Bank,Yobbo Rangers,3,1,,,,,,,RSSSF,rsssf:cayman92:108,,
 1991-92-0040,1991/92,Fase única,,,1992-02-15,,Cayman National Bank,East End United,1,0,,,,,,,RSSSF,rsssf:cayman92:114,,
@@ -1063,15 +1063,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0050,1994/95,Fase única,,,1995-02-05,,Strikers FC (Ilhas Cayman),Sunset FC,0,1,,,,,,,RSSSF,rsssf:cayman95:127,,
 1995-96-0001,1995/96,Fase única,,1,1995-09-23,,West Bay United,FC International,3,2,,,,,,,RSSSF,rsssf:cayman96:28,,
 1995-96-0002,1995/96,Fase única,,1,1995-09-23,,Yobbo Rangers,Scholars International,2,2,,,,,,,RSSSF,rsssf:cayman96:29,,
-1995-96-0003,1995/96,Fase única,,1,,,Cayman National Bank,Strikers FC (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman96:31,,
-1995-96-0004,1995/96,Fase única,,1,,,Sunset FC,Police (Ilhas Cayman),5,2,,,,,,,RSSSF,rsssf:cayman96:32,,
+1995-96-0003,1995/96,Fase única,,1,1995-09-25,,Cayman National Bank,Strikers FC (Ilhas Cayman),3,1,,,,,,,RSSSF,rsssf:cayman96:31,,data incerta (a página: 25/09?)
+1995-96-0004,1995/96,Fase única,,1,1995-09-25,,Sunset FC,Police (Ilhas Cayman),5,2,,,,,,,RSSSF,rsssf:cayman96:32,,data incerta (a página: 25/09?)
 1995-96-0005,1995/96,Fase única,,2,1995-09-30,,West Bay United,Sunset FC,3,1,,,,,,,RSSSF,rsssf:cayman96:36,,
 1995-96-0006,1995/96,Fase única,,2,1995-09-30,,Cayman National Bank,FC International,2,7,,,,,,,RSSSF,rsssf:cayman96:37,,
 1995-96-0007,1995/96,Fase única,,2,1995-10-01,,Police (Ilhas Cayman),Yobbo Rangers,0,4,,,,,,,RSSSF,rsssf:cayman96:39,,
 1995-96-0008,1995/96,Fase única,,2,1995-10-01,,Scholars International,Strikers FC (Ilhas Cayman),2,1,,,,,,,RSSSF,rsssf:cayman96:40,,
 1995-96-0009,1995/96,Fase única,,2,1995-10-07,,Yobbo Rangers,Sunset FC,1,0,,,,,,,RSSSF,rsssf:cayman96:43,,
 1995-96-0010,1995/96,Fase única,,2,1995-10-07,,Cayman National Bank,Police (Ilhas Cayman),7,0,,,,,,,RSSSF,rsssf:cayman96:44,,
-1995-96-0011,1995/96,Fase única,,2,,,West Bay United,Cayman National Bank,5,4,,,,,,,RSSSF,rsssf:cayman96:47,,
+1995-96-0011,1995/96,Fase única,,2,1995-10-30,,West Bay United,Cayman National Bank,5,4,,,,,,,RSSSF,rsssf:cayman96:47,,data incerta (a página: 30/10?)
 1995-96-0012,1995/96,Fase única,,2,,,Cayman National Bank,Yobbo Rangers,2,1,,,,,,,RSSSF,rsssf:cayman96:50,,
 1995-96-0013,1995/96,Fase única,,2,,,Yobbo Rangers,FC International,1,1,,,,,,,RSSSF,rsssf:cayman96:51,,
 1995-96-0014,1995/96,Fase única,,2,1995-11-04,,FC International,Police (Ilhas Cayman),4,1,,,,,,,RSSSF,rsssf:cayman96:54,,
@@ -1086,7 +1086,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-96-0023,1995/96,Fase única,,2,1995-11-25,,Scholars International,Police (Ilhas Cayman),8,0,,,,,,,RSSSF,rsssf:cayman96:72,,
 1995-96-0024,1995/96,Fase única,,2,1995-11-26,,Yobbo Rangers,Cayman National Bank,2,1,,,,,,,RSSSF,rsssf:cayman96:74,,
 1995-96-0025,1995/96,Fase única,,2,1995-11-26,,West Bay United,Sunset FC,4,2,,,,,,,RSSSF,rsssf:cayman96:75,,
-1995-96-0026,1995/96,Fase única,,2,,,Strikers FC (Ilhas Cayman),FC International,1,1,,,,,,,RSSSF,rsssf:cayman96:77,,
+1995-96-0026,1995/96,Fase única,,2,1995-11-30,,Strikers FC (Ilhas Cayman),FC International,1,1,,,,,,,RSSSF,rsssf:cayman96:77,,data incerta (a página: 30/11?)
 1995-96-0027,1995/96,Fase única,,2,1995-12-02,,Cayman National Bank,Sunset FC,1,1,,,,,,,RSSSF,rsssf:cayman96:80,,
 1995-96-0028,1995/96,Fase única,,2,1995-12-02,,Strikers FC (Ilhas Cayman),FC International,1,1,,,,,,,RSSSF,rsssf:cayman96:81,,
 1995-96-0029,1995/96,Fase única,,2,1995-12-03,,Scholars International,West Bay United,3,0,,,,,,,RSSSF,rsssf:cayman96:83,,
@@ -1150,7 +1150,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0028,1996/97,Fase única,,3,1997-01-05,,Cayman National Bank,Bodden Town FC,0,1,,,,,,,RSSSF,rsssf:cayman97:126,,
 1996-97-0029,1996/97,Fase única,,3,1997-01-07,,George Town SC,East End United,3,2,,,,,,,RSSSF,rsssf:cayman97:128,,
 1996-97-0030,1996/97,Fase única,,3,1997-01-12,,George Town SC,Scholars International,5,0,,,,,,,RSSSF,rsssf:cayman97:131,,
-1996-97-0031,1996/97,Fase única,,3,,,Scholars International,East End United,4,0,,,,,,,RSSSF,rsssf:cayman97:148,,
+1996-97-0031,1996/97,Fase única,,3,1997-01-31,,Scholars International,East End United,4,0,,,,,,,RSSSF,rsssf:cayman97:148,,data incerta (a página: 31/01?)
 1996-97-0032,1996/97,Fase única,,3,1997-02-02,,George Town SC,FC International,7,1,,,,,,,RSSSF,rsssf:cayman97:150,,
 1996-97-0033,1996/97,Fase única,,3,1997-02-02,,West Bay United,Cayman National Bank,6,0,,,,,,,RSSSF,rsssf:cayman97:151,,
 1996-97-0034,1996/97,Fase única,,3,1997-02-09,,Scholars International,FC International,6,2,,,,,,,RSSSF,rsssf:cayman97:154,,
@@ -1161,7 +1161,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0039,1996/97,Fase única,,3,1997-03-09,,Bodden Town FC,West Bay United,4,1,,,,,,,RSSSF,rsssf:cayman97:178,,
 1996-97-0040,1996/97,Fase única,,3,1997-03-16,,George Town SC,Scholars International,6,1,,,,,,,RSSSF,rsssf:cayman97:181,,
 1997-98-0001,1997/98,Fase única,,1,1997-09-21,,George Town SC,Naya Sporting,4,1,,,,,,,RSSSF,rsssf:cayman98:33,,
-1997-98-0002,1997/98,Fase única,,1,,,Bodden Town FC,FC International,1,1,,,,,,,RSSSF,rsssf:cayman98:35,,Bodden on pen
+1997-98-0002,1997/98,Fase única,,1,1997-09-24,,Bodden Town FC,FC International,1,1,,,,,,,RSSSF,rsssf:cayman98:35,,Bodden on pen; data incerta (a página: 24/09?)
 1997-98-0003,1997/98,Fase única,,1,,,East End United,Sunset FC,2,1,,,,,,,RSSSF,rsssf:cayman98:37,,
 1997-98-0004,1997/98,Fase única,,1,1997-09-30,,Cayman National Bank,Scholars International,3,8,,,,,,,RSSSF,rsssf:cayman98:39,,
 1997-98-0005,1997/98,Fase única,,2,,,Scholars International,East End United,1,0,,,,,,,RSSSF,rsssf:cayman98:42,,
@@ -1176,8 +1176,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0014,1997/98,Fase única,,4,1997-10-11,,Naya Sporting,Scholars International,0,3,,,,,,,RSSSF,rsssf:cayman98:58,,
 1997-98-0015,1997/98,Fase única,,4,1997-10-12,,Cayman National Bank,East End United,3,2,,,,,,,RSSSF,rsssf:cayman98:60,,
 1997-98-0016,1997/98,Fase única,,4,1997-10-12,,Bodden Town FC,George Town SC,3,2,,,,,,,RSSSF,rsssf:cayman98:61,,
-1997-98-0017,1997/98,Fase única,,4,,,FC International,Cayman National Bank,4,2,,,,,,,RSSSF,rsssf:cayman98:78,,
-1997-98-0018,1997/98,Fase única,,4,,,George Town SC,East End United,8,0,,,,,,,RSSSF,rsssf:cayman98:79,,
+1997-98-0017,1997/98,Fase única,,4,1997-11-15,,FC International,Cayman National Bank,4,2,,,,,,,RSSSF,rsssf:cayman98:78,,data incerta (a página: 15/11?)
+1997-98-0018,1997/98,Fase única,,4,1997-11-15,,George Town SC,East End United,8,0,,,,,,,RSSSF,rsssf:cayman98:79,,data incerta (a página: 15/11?)
 1997-98-0019,1997/98,Fase única,,4,1997-11-16,,Scholars International,Sunset FC,2,0,,,,,,,RSSSF,rsssf:cayman98:81,,
 1997-98-0020,1997/98,Fase única,,4,1997-11-16,,Bodden Town FC,Naya Sporting,4,2,,,,,,,RSSSF,rsssf:cayman98:82,,
 1997-98-0021,1997/98,Fase única,,4,1997-11-22,,Cayman National Bank,Scholars International,1,3,,,,,,,RSSSF,rsssf:cayman98:85,,
@@ -1196,7 +1196,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-0034,1997/98,Fase única,,4,1997-12-13,,FC International,Sunset FC,2,7,,,,,,,RSSSF,rsssf:cayman98:109,,
 1997-98-0035,1997/98,Fase única,,4,1997-12-14,,East End United,Cayman National Bank,1,1,,,,,,,RSSSF,rsssf:cayman98:111,,CNB on pen
 1997-98-0036,1997/98,Fase única,,4,1997-12-14,,Bodden Town FC,George Town SC,2,2,,,,,,,RSSSF,rsssf:cayman98:112,,George Town on pen
-1997-98-0037,1997/98,Fase única,,4,,,Bodden Town FC,FC International,1,1,5,4,,,,,RSSSF,rsssf:cayman98:115,,5-4 pen
+1997-98-0037,1997/98,Fase única,,4,1998-01-04,,Bodden Town FC,FC International,1,1,5,4,,,,,RSSSF,rsssf:cayman98:115,,5-4 pen; data incerta (a página: 04/01?)
 1997-98-0038,1997/98,Fase única,,4,,,George Town SC,FC International,4,3,,,,,,,RSSSF,rsssf:cayman98:132,,data entre 17/01/1998 e 18/01/1998 (a página dá só o intervalo)
 1997-98-0039,1997/98,Fase única,,4,,,Scholars International,East End United,5,0,,,,,,,RSSSF,rsssf:cayman98:133,,data entre 17/01/1998 e 18/01/1998 (a página dá só o intervalo)
 1997-98-0040,1997/98,Fase única,,4,,,Sunset FC,Naya Sporting,0,0,,,,,,,RSSSF,rsssf:cayman98:134,,Sunset on pen; data entre 17/01/1998 e 18/01/1998 (a página dá só o intervalo)
@@ -1209,7 +1209,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0005,1998/99,Fase única,,2,1998-10-03,,Naya Sporting,George Town SC,1,3,,,,,,,RSSSF,rsssf:cayman99:39,,
 1998-99-0006,1998/99,Fase única,,2,1998-10-03,,Sunset FC,Soweto United,1,3,,,,,,,RSSSF,rsssf:cayman99:40,,
 1998-99-0007,1998/99,Fase única,,2,1998-10-04,,Bodden Town FC,FC International,4,0,,,,,,,RSSSF,rsssf:cayman99:42,,
-1998-99-0008,1998/99,Fase única,,2,,,Cayman National Bank,Scholars International,1,2,,,,,,,RSSSF,rsssf:cayman99:44,,
+1998-99-0008,1998/99,Fase única,,2,1998-10-06,,Cayman National Bank,Scholars International,1,2,,,,,,,RSSSF,rsssf:cayman99:44,,data incerta (a página: 06/10?)
 1998-99-0009,1998/99,Fase única,,3,1998-10-10,,Naya Sporting,Cayman National Bank,1,4,,,,,,,RSSSF,rsssf:cayman99:48,,
 1998-99-0010,1998/99,Fase única,,3,1998-10-10,,Sunset FC,George Town SC,1,3,,,,,,,RSSSF,rsssf:cayman99:49,,
 1998-99-0011,1998/99,Fase única,,3,1998-10-11,,Soweto United,FC International,3,5,,,,,,,RSSSF,rsssf:cayman99:51,,
@@ -1217,9 +1217,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0013,1998/99,Fase única,,4,1998-10-17,,Naya Sporting,Scholars International,1,4,,,,,,,RSSSF,rsssf:cayman99:57,,
 1998-99-0014,1998/99,Fase única,,4,1998-10-17,,Sunset FC,FC International,2,3,,,,,,,RSSSF,rsssf:cayman99:58,,
 1998-99-0015,1998/99,Fase única,,4,1998-10-18,,George Town SC,Bodden Town FC,4,0,,,,,,,RSSSF,rsssf:cayman99:60,,
-1998-99-0016,1998/99,Fase única,,4,,,Cayman National Bank,Soweto United,3,2,,,,,,,RSSSF,rsssf:cayman99:62,,
+1998-99-0016,1998/99,Fase única,,4,1998-10-20,,Cayman National Bank,Soweto United,3,2,,,,,,,RSSSF,rsssf:cayman99:62,,data incerta (a página: 20/10?)
 1998-99-0017,1998/99,Fase única,,5,1998-11-04,,Bodden Town FC,Sunset FC,,,,,emp,,,,RSSSF,rsssf:cayman99:66,,empate sem placar conhecido (a página diz só drw); Bodden Town on pen
-1998-99-0018,1998/99,Fase única,,5,,,FC International,Scholars International,,,,,emp,,,,RSSSF,rsssf:cayman99:68,,empate sem placar conhecido (a página diz só drw); FC International on pen
+1998-99-0018,1998/99,Fase única,,5,1998-12-01,,FC International,Scholars International,,,,,emp,,,,RSSSF,rsssf:cayman99:68,,empate sem placar conhecido (a página diz só drw); FC International on pen; data incerta (a página: 01/12?)
 1998-99-0019,1998/99,Fase única,,5,1998-12-03,,Cayman National Bank,George Town SC,3,2,,,,,,,RSSSF,rsssf:cayman99:70,,
 1998-99-0020,1998/99,Fase única,,5,1998-12-16,,Soweto United,Naya Sporting,,,,,emp,,,,RSSSF,rsssf:cayman99:72,,empate sem placar conhecido (a página diz só drw); Soweto on pen
 1998-99-0021,1998/99,Fase única,,6,1998-11-08,,Bodden Town FC,Naya Sporting,1,0,,,,,,,RSSSF,rsssf:cayman99:76,,
@@ -1245,7 +1245,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0041,1998/99,Fase única,,11,,,FC International,Sunset FC,1,2,,,,,,,RSSSF,rsssf:cayman99:118,,data entre 05/12/1998 e 06/12/1998 (a página dá só o intervalo)
 1998-99-0042,1998/99,Fase única,,11,,,Scholars International,Naya Sporting,3,2,,,,,,,RSSSF,rsssf:cayman99:119,,data entre 05/12/1998 e 06/12/1998 (a página dá só o intervalo)
 1998-99-0043,1998/99,Fase única,,11,1998-12-06,,Bodden Town FC,George Town SC,2,5,,,,,,,RSSSF,rsssf:cayman99:121,,
-1998-99-0044,1998/99,Fase única,,11,,,Cayman National Bank,Soweto United,2,2,,,,,,,RSSSF,rsssf:cayman99:123,,CNB on pen
+1998-99-0044,1998/99,Fase única,,11,1998-12-09,,Cayman National Bank,Soweto United,2,2,,,,,,,RSSSF,rsssf:cayman99:123,,CNB on pen; data incerta (a página: 09/12?)
 1998-99-0045,1998/99,Fase única,,12,1998-12-11,,Naya Sporting,Soweto United,1,2,,,,,,,RSSSF,rsssf:cayman99:127,,
 1998-99-0046,1998/99,Fase única,,12,1998-12-11,,George Town SC,Cayman National Bank,5,0,,,,,,,RSSSF,rsssf:cayman99:128,,
 1998-99-0047,1998/99,Fase única,,12,1998-12-12,,Scholars International,FC International,2,0,,,,,,,RSSSF,rsssf:cayman99:130,,
@@ -1445,8 +1445,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0007,2002/03,Primeira fase,,,,,Western Union FC,Bodden Town FC,3,2,,,,,,,RSSSF,rsssf:cayman03:23,,
 2002-03-0008,2002/03,Primeira fase,,,,,Sunset FC,FC International,4,2,,,,,,,RSSSF,rsssf:cayman03:24,,
 2002-03-0009,2002/03,Primeira fase,,,,,Sunset FC,Bodden Town FC,4,3,,,,,,,RSSSF,rsssf:cayman03:25,,
-2002-03-0010,2002/03,Semifinal,,,,,George Town SC,Scholars International,1,3,,,,,,,RSSSF,rsssf:cayman03:56,,
-2002-03-0011,2002/03,Semifinal,,,,,Sunset FC,Western Union FC,2,1,,,,,,,RSSSF,rsssf:cayman03:57,,
+2002-03-0010,2002/03,Semifinal,,,2003-03-30,,George Town SC,Scholars International,1,3,,,,,,,RSSSF,rsssf:cayman03:56,,data incerta (a página: 30/03?)
+2002-03-0011,2002/03,Semifinal,,,2003-03-30,,Sunset FC,Western Union FC,2,1,,,,,,,RSSSF,rsssf:cayman03:57,,data incerta (a página: 30/03?)
 2002-03-0012,2002/03,Semifinal,,,2003-04-06,,Scholars International,George Town SC,3,1,,,,,,,RSSSF,rsssf:cayman03:60,,
 2002-03-0013,2002/03,Semifinal,,,2003-04-06,,Western Union FC,Sunset FC,1,0,,,,,,,RSSSF,rsssf:cayman03:61,,asdet] [? - Sunset qualified
 2002-03-0014,2002/03,Final,,,2003-04-13,,Scholars International,Sunset FC,3,1,,,,,,,RSSSF,rsssf:cayman03:64,,
@@ -1539,7 +1539,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0004,2005/06,Primeira fase,,,2006-01-23,,George Town SC,Latinos FC,1,1,,,,,,,RSSSF,rsssf:cayman06:41,,
 2005-06-0005,2005/06,Primeira fase,,,2006-01-23,,FC International,Sunset FC,4,2,,,,,,,RSSSF,rsssf:cayman06:42,,
 2005-06-0006,2005/06,Primeira fase,,,2006-01-23,,North Side SC,Bodden Town FC,3,1,,,,,,,RSSSF,rsssf:cayman06:43,,
-2005-06-0007,2005/06,Primeira fase,,,,,Future SC,FC International,3,0,,,,,,,RSSSF,rsssf:cayman06:47,,
+2005-06-0007,2005/06,Primeira fase,,,2006-01-25,,Future SC,FC International,3,0,,,,,,,RSSSF,rsssf:cayman06:47,,data incerta (a página: 25/01?)
 2005-06-0008,2005/06,Primeira fase,,,,,Bodden Town FC,Latinos FC,1,5,,,,,,,RSSSF,rsssf:cayman06:50,,data entre 28/01/2006 e 29/01/2006 (a página dá só o intervalo)
 2005-06-0009,2005/06,Primeira fase,,,,,FC International,Western Union FC,0,0,,,,,,,RSSSF,rsssf:cayman06:51,,data entre 28/01/2006 e 29/01/2006 (a página dá só o intervalo)
 2005-06-0010,2005/06,Primeira fase,,,,,Academy SC,Future SC,1,2,,,,,,,RSSSF,rsssf:cayman06:52,,inferred; data entre 28/01/2006 e 29/01/2006 (a página dá só o intervalo)
@@ -1574,7 +1574,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0039,2005/06,Primeira fase,,,2006-03-12,,Western Union FC,Tigers FC,1,0,,,,,,,RSSSF,rsssf:cayman06:99,,
 2005-06-0040,2005/06,Primeira fase,,,2006-03-12,,Bodden Town FC,Scholars International,0,4,,,,,,,RSSSF,rsssf:cayman06:100,,
 2005-06-0041,2005/06,Primeira fase,,,2006-03-12,,Academy SC,Latinos FC,1,1,,,,,,,RSSSF,rsssf:cayman06:101,,
-2005-06-0042,2005/06,Primeira fase,,,,,Western Union FC,Future SC,1,2,,,,,,,RSSSF,rsssf:cayman06:104,,
+2005-06-0042,2005/06,Primeira fase,,,2006-03-18,,Western Union FC,Future SC,1,2,,,,,,,RSSSF,rsssf:cayman06:104,,data incerta (a página: 18/03?)
 2005-06-0043,2005/06,Primeira fase,,,2006-03-25,,Future SC,Latinos FC,0,1,,,,,,,RSSSF,rsssf:cayman06:107,,
 2005-06-0044,2005/06,Primeira fase,,,2006-03-25,,FC International,Bodden Town FC,1,2,,,,,,,RSSSF,rsssf:cayman06:108,,
 2005-06-0045,2005/06,Primeira fase,,,2006-03-26,,Sunset FC,George Town SC,0,2,,,,,,,RSSSF,rsssf:cayman06:110,,
@@ -1628,9 +1628,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0024,2006/07,Primeira fase,,1,2006-11-01,,Roma United,Tigers FC,0,2,,,,,,,RSSSF,rsssf:cayman07:51,,
 2006-07-0025,2006/07,Primeira fase,,1,2006-11-03,,Scholars International,Elite SC,1,2,,,,,,,RSSSF,rsssf:cayman07:53,,
 2006-07-0026,2006/07,Primeira fase,,1,,,George Town SC,Western Union FC,,,,,n/p,,,,RSSSF,rsssf:cayman07:56,,jogo anulado (1-1); annulled
-2006-07-0027,2006/07,Primeira fase,,1,,,North Side SC,Western Union FC,,,,,n/p,,,,RSSSF,rsssf:cayman07:59,,jogo anulado (1-1); annulled
-2006-07-0028,2006/07,Primeira fase,,1,,,Tigers FC,Scholars International,0,4,,,,,,,RSSSF,rsssf:cayman07:60,,
-2006-07-0029,2006/07,Primeira fase,,1,,,George Town SC,FC International,9,0,,,,,,,RSSSF,rsssf:cayman07:61,,
+2006-07-0027,2006/07,Primeira fase,,1,2006-11-11,,North Side SC,Western Union FC,,,,,n/p,,,,RSSSF,rsssf:cayman07:59,,jogo anulado (1-1); annulled; data incerta (a página: 11/11?)
+2006-07-0028,2006/07,Primeira fase,,1,2006-11-11,,Tigers FC,Scholars International,0,4,,,,,,,RSSSF,rsssf:cayman07:60,,data incerta (a página: 11/11?)
+2006-07-0029,2006/07,Primeira fase,,1,2006-11-11,,George Town SC,FC International,9,0,,,,,,,RSSSF,rsssf:cayman07:61,,data incerta (a página: 11/11?)
 2006-07-0030,2006/07,Primeira fase,,1,2006-11-12,,East End United,Future SC,1,3,,,,,,,RSSSF,rsssf:cayman07:63,,
 2006-07-0031,2006/07,Primeira fase,,1,,,Scholars International,FC International,18,1,,,,,,,RSSSF,rsssf:cayman07:66,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
 2006-07-0032,2006/07,Primeira fase,,1,,,Tigers FC,George Town SC,1,2,,,,,,,RSSSF,rsssf:cayman07:67,,data entre 18/11/2006 e 19/11/2006 (a página dá só o intervalo)
@@ -1699,17 +1699,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0095,2006/07,Primeira fase,,1,2007-04-01,,Academy SC,Elite SC,2,2,,,,,,,RSSSF,rsssf:cayman07:214,,
 2006-07-0096,2006/07,Primeira fase,,1,2007-04-01,,Tigers FC,George Town SC,1,3,,,,,,,RSSSF,rsssf:cayman07:215,,
 2006-07-0097,2006/07,Primeira fase,,1,2007-04-01,,Latinos FC,Scholars International,1,1,,,,,,,RSSSF,rsssf:cayman07:216,,
-2006-07-0098,2006/07,Primeira fase,,1,,,Elite SC,Tigers FC,3,1,,,,,,,RSSSF,rsssf:cayman07:254,,
+2006-07-0098,2006/07,Primeira fase,,1,2007-04-21,,Elite SC,Tigers FC,3,1,,,,,,,RSSSF,rsssf:cayman07:254,,data incerta (a página: 21/04?)
 2006-07-0099,2006/07,Semifinal,,,,,East End United,Latinos FC,1,1,,,,,,,RSSSF,rsssf:cayman07:262,,data entre 21/04/2007 e 22/04/2007 (a página dá só o intervalo)
 2006-07-0100,2006/07,Semifinal,,,,,George Town SC,Scholars International,0,3,,,,,,,RSSSF,rsssf:cayman07:263,,data entre 21/04/2007 e 22/04/2007 (a página dá só o intervalo)
-2006-07-0101,2006/07,Semifinal,,,,,Scholars International,George Town SC,1,1,,,,,,,RSSSF,rsssf:cayman07:266,,
-2006-07-0102,2006/07,Semifinal,,,,,Latinos FC,East End United,4,0,,,,,,,RSSSF,rsssf:cayman07:267,,
+2006-07-0101,2006/07,Semifinal,,,2007-04-24,,Scholars International,George Town SC,1,1,,,,,,,RSSSF,rsssf:cayman07:266,,data incerta (a página: 24/04?)
+2006-07-0102,2006/07,Semifinal,,,2007-04-24,,Latinos FC,East End United,4,0,,,,,,,RSSSF,rsssf:cayman07:267,,data incerta (a página: 24/04?)
 2006-07-0103,2006/07,Final,,,2007-04-29,,Scholars International,Latinos FC,2,2,6,5,,,,,RSSSF,rsssf:cayman07:270,,"aet, 6-5 pen"
 2007-08-0001,2007/08,Fase única,,,2007-11-03,,Tigers FC,Academy SC,1,0,,,,,,,RSSSF,rsssf:cayman08:39,,
 2007-08-0002,2007/08,Fase única,,,2007-11-03,,Latinos FC,Elite SC,6,1,,,,,,,RSSSF,rsssf:cayman08:41,,
 2007-08-0003,2007/08,Fase única,,,2007-11-04,,Scholars International,Cayman Athletic SC,,,,,n/p,,,,RSSSF,rsssf:cayman08:45,,
 2007-08-0004,2007/08,Fase única,,,2007-11-04,,Sunset FC,Bodden Town FC,1,0,,,,,,,RSSSF,rsssf:cayman08:46,,
-2007-08-0005,2007/08,Fase única,,,2007-11-04,,East End United,Roma United,,,,,vit_m,,,,RSSSF,rsssf:cayman08:48,,vitória do East End United sem placar conhecido (a página diz só quem venceu)
+2007-08-0005,2007/08,Fase única,,,2007-11-04,,East End United,Roma United,,,,,vit_m,,,,RSSSF,rsssf:cayman08:48,,"vitória do East End United sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
 2007-08-0006,2007/08,Fase única,,,2007-11-04,,George Town SC,Future SC,4,0,,,,,,,RSSSF,rsssf:cayman08:49,,
 2007-08-0007,2007/08,Fase única,,,2007-11-07,,Bodden Town FC,Tigers FC,1,3,,,,,,,RSSSF,rsssf:cayman08:53,,
 2007-08-0008,2007/08,Fase única,,,2007-11-07,,Academy SC,Cayman Athletic SC,,,,,n/p,,,,RSSSF,rsssf:cayman08:55,,
@@ -1727,10 +1727,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0020,2007/08,Fase única,,,2007-11-21,,Academy SC,George Town SC,3,0,,,,,,,RSSSF,rsssf:cayman08:91,,inferred
 2007-08-0021,2007/08,Fase única,,,2007-11-24,,Latinos FC,Academy SC,4,4,,,,,,,RSSSF,rsssf:cayman08:94,,inferred
 2007-08-0022,2007/08,Fase única,,,2007-11-25,,George Town SC,Bodden Town FC,1,0,,,,,,,RSSSF,rsssf:cayman08:96,,inferred
-2007-08-0023,2007/08,Fase única,,,2007-11-25,,Scholars International,Tigers FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:97,,vitória do Scholars International sem placar conhecido (a página diz só quem venceu)
+2007-08-0023,2007/08,Fase única,,,2007-11-25,,Scholars International,Tigers FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:97,,"vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
 2007-08-0024,2007/08,Fase única,,,2007-11-25,,Sunset FC,Future SC,0,0,,,,,,,RSSSF,rsssf:cayman08:98,,inferred
 2007-08-0025,2007/08,Fase única,,,2007-11-25,,Elite SC,East End United,0,0,,,,,,,RSSSF,rsssf:cayman08:99,,inferred
-2007-08-0026,2007/08,Fase única,,,2007-11-28,,Scholars International,Roma United,,,,,vit_m,,,,RSSSF,rsssf:cayman08:102,,vitória do Scholars International sem placar conhecido (a página diz só quem venceu)
+2007-08-0026,2007/08,Fase única,,,2007-11-28,,Scholars International,Roma United,,,,,vit_m,,,,RSSSF,rsssf:cayman08:102,,"vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota ""[inferred]"")"
 2007-08-0027,2007/08,Fase única,,,2007-12-01,,Roma United,Future SC,,,,,n/p,,,,RSSSF,rsssf:cayman08:105,Munice Menns 71,jogo anulado (1-0); apparently annulled and replayed Feb 17
 2007-08-0028,2007/08,Fase única,,,2007-12-05,,Roma United,Latinos FC,,,,,emp,,,,RSSSF,rsssf:cayman08:109,,empate sem placar conhecido (a página diz só drw); inferred
 2007-08-0029,2007/08,Fase única,,,2007-12-08,,George Town SC,Sunset FC,1,1,,,,,,,RSSSF,rsssf:cayman08:112,,
@@ -1759,8 +1759,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0052,2007/08,Fase única,,,2008-02-17,,Scholars International,Elite SC,1,0,,,,,,,RSSSF,rsssf:cayman08:190,,
 2007-08-0053,2007/08,Fase única,,,2008-02-17,,Future SC,Roma United,1,1,,,,,,,RSSSF,rsssf:cayman08:191,,
 2007-08-0054,2007/08,Fase única,,,2008-02-17,,Latinos FC,George Town SC,3,2,,,,,,,RSSSF,rsssf:cayman08:193,,
-2007-08-0055,2007/08,Fase única,,,,,Tigers FC,George Town SC,2,0,,,,,,,RSSSF,rsssf:cayman08:198,,
-2007-08-0056,2007/08,Fase única,,,2008-02-20,,Bodden Town FC,Latinos FC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:218,,vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)
+2007-08-0055,2007/08,Fase única,,,2008-02-19,,Tigers FC,George Town SC,2,0,,,,,,,RSSSF,rsssf:cayman08:198,,data incerta (a página: 19/02?)
+2007-08-0056,2007/08,Fase única,,,2008-02-20,,Bodden Town FC,Latinos FC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:218,,"vitória do Latinos FC sem placar conhecido (a página diz só quem venceu, com a nota ""[0-4?]"")"
 2007-08-0057,2007/08,Fase única,,,2008-02-20,,Roma United,Academy SC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:219,,vitória do Roma United sem placar conhecido (a página diz só quem venceu)
 2007-08-0058,2007/08,Fase única,,,2008-02-23,,Elite SC,Academy SC,1,3,,,,,,,RSSSF,rsssf:cayman08:222,,
 2007-08-0059,2007/08,Fase única,,,2008-02-23,,Future SC,Sunset FC,4,2,,,,,,,RSSSF,rsssf:cayman08:223,,
@@ -1771,7 +1771,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0064,2007/08,Fase única,,,2008-03-09,,Elite SC,Scholars International,0,6,,,,,,,RSSSF,rsssf:cayman08:239,,
 2007-08-0065,2007/08,Fase única,,,2008-03-16,,Academy SC,Bodden Town FC,0,0,,,,,,,RSSSF,rsssf:cayman08:244,,inferred
 2007-08-0066,2007/08,Fase única,,,2008-04-02,,Future SC,George Town SC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:247,,vitória do George Town SC sem placar conhecido (a página diz só quem venceu)
-2007-08-0067,2007/08,Fase única,,,2008-04-02,,Scholars International,Bodden Town FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:248,,vitória do Scholars International sem placar conhecido (a página diz só quem venceu)
+2007-08-0067,2007/08,Fase única,,,2008-04-02,,Scholars International,Bodden Town FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:248,,"vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota ""[9-1?]"")"
 2007-08-0068,2007/08,Fase única,,,2008-04-05,,Roma United,Tigers FC,2,1,,,,,,,RSSSF,rsssf:cayman08:251,,
 2007-08-0069,2007/08,Fase única,,,2008-04-06,,Future SC,Academy SC,2,0,,,,,,,RSSSF,rsssf:cayman08:253,,
 2007-08-0070,2007/08,Fase única,,,2008-04-06,,Bodden Town FC,Elite SC,2,4,,,,,,,RSSSF,rsssf:cayman08:255,,
@@ -1790,16 +1790,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0083,2007/08,Fase única,,,2008-04-22,,Sunset FC,Roma United,,,,,vit_v,,,,RSSSF,rsssf:cayman08:313,,vitória do Roma United sem placar conhecido (a página diz só quem venceu)
 2007-08-0084,2007/08,Fase única,,,2008-04-22,,East End United,Bodden Town FC,,,,,emp,,,,RSSSF,rsssf:cayman08:314,,empate sem placar conhecido (a página diz só drw)
 2007-08-0085,2007/08,Fase única,,,2008-04-23,,Latinos FC,Tigers FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:316,,vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)
-2007-08-0086,2007/08,Fase única,,,2008-04-26,,Elite SC,Future SC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:320,,vitória do Future SC sem placar conhecido (a página diz só quem venceu)
+2007-08-0086,2007/08,Fase única,,,2008-04-26,,Elite SC,Future SC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:320,,"vitória do Future SC sem placar conhecido (a página diz só quem venceu, com a nota ""[1-2 or 0-2]"")"
 2007-08-0087,2007/08,Fase única,,,2008-04-27,,Bodden Town FC,Roma United,,,,,emp,,,,RSSSF,rsssf:cayman08:322,,empate sem placar conhecido (a página diz só drw)
 2007-08-0088,2007/08,Fase única,,,2008-04-27,,George Town SC,Academy SC,3,0,,,,,,,RSSSF,rsssf:cayman08:323,,inferred
 2007-08-0089,2007/08,Fase única,,,2008-04-27,,Latinos FC,East End United,,,,,vit_m,,,,RSSSF,rsssf:cayman08:324,,vitória do Latinos FC sem placar conhecido (a página diz só quem venceu)
-2007-08-0090,2007/08,Fase única,,,2008-04-29,,Scholars International,Future SC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:327,,vitória do Scholars International sem placar conhecido (a página diz só quem venceu)
-2007-08-0091,2007/08,Fase única,,,2008-04-29,,George Town SC,Tigers FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:328,,vitória do George Town SC sem placar conhecido (a página diz só quem venceu)
+2007-08-0090,2007/08,Fase única,,,2008-04-29,,Scholars International,Future SC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:327,,"vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota ""[3-0 or 4-0]"")"
+2007-08-0091,2007/08,Fase única,,,2008-04-29,,George Town SC,Tigers FC,,,,,vit_m,,,,RSSSF,rsssf:cayman08:328,,"vitória do George Town SC sem placar conhecido (a página diz só quem venceu, com a nota ""[by 1 goal]"")"
 2007-08-0092,2007/08,Fase única,,,2008-04-30,,East End United,Sunset FC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:330,,vitória do Sunset FC sem placar conhecido (a página diz só quem venceu)
 2007-08-0093,2007/08,Fase única,,,2008-04-30,,Roma United,Elite SC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:331,,vitória do Elite SC sem placar conhecido (a página diz só quem venceu)
 2007-08-0094,2007/08,Fase única,,,2008-05-03,,Bodden Town FC,Academy SC,0,3,,,,,,,RSSSF,rsssf:cayman08:334,,inferred
-2007-08-0095,2007/08,Fase única,,,2008-05-04,,East End United,Scholars International,,,,,vit_v,,,,RSSSF,rsssf:cayman08:336,,vitória do Scholars International sem placar conhecido (a página diz só quem venceu)
+2007-08-0095,2007/08,Fase única,,,2008-05-04,,East End United,Scholars International,,,,,vit_v,,,,RSSSF,rsssf:cayman08:336,,"vitória do Scholars International sem placar conhecido (a página diz só quem venceu, com a nota ""[0-3 or 0-2]"")"
 2007-08-0096,2007/08,Fase única,,,2008-05-04,,Latinos FC,Sunset FC,,,,,vit_v,,,,RSSSF,rsssf:cayman08:337,,vitória do Sunset FC sem placar conhecido (a página diz só quem venceu)
 2007-08-0097,2007/08,Fase única,,,2008-05-07,,Tigers FC,East End United,,,,,vit_m,,,,RSSSF,rsssf:cayman08:341,,vitória do Tigers FC sem placar conhecido (a página diz só quem venceu)
 2007-08-0098,2007/08,Fase única,,,2008-05-07,,Roma United,George Town SC,,,,,emp,,,,RSSSF,rsssf:cayman08:342,,empate sem placar conhecido (a página diz só drw)
@@ -1822,7 +1822,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0009,2008/09,Fase única,,3,2008-11-02,,Sunset FC,George Town SC,3,2,,,,,,,RSSSF,rsssf:cayman09:45,,
 2008-09-0010,2008/09,Fase única,,3,2008-11-02,,Roma United,Elite SC,1,2,,,,,,,RSSSF,rsssf:cayman09:48,,
 2008-09-0011,2008/09,Fase única,,3,2008-11-02,,Scholars International,Latinos FC,0,1,,,,,,,RSSSF,rsssf:cayman09:50,,
-2008-09-0012,2008/09,Fase única,,3,,,Future SC,Tigers FC,3,1,,,,,,,RSSSF,rsssf:cayman09:53,,
+2008-09-0012,2008/09,Fase única,,3,2008-11-09,,Future SC,Tigers FC,3,1,,,,,,,RSSSF,rsssf:cayman09:53,,data incerta (a página: 09/11?)
 2008-09-0013,2008/09,Fase única,,4,2008-11-23,,Roma United,Scholars International,0,0,,,,,,,RSSSF,rsssf:cayman09:56,,
 2008-09-0014,2008/09,Fase única,,4,2008-11-23,,George Town SC,Elite SC,2,3,,,,,,,RSSSF,rsssf:cayman09:57,,
 2008-09-0015,2008/09,Fase única,,4,2008-11-23,,Tigers FC,Sunset FC,1,1,,,,,,,RSSSF,rsssf:cayman09:60,,
@@ -1887,9 +1887,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0074,2008/09,Fase única,,18,2009-04-19,,Latinos FC,Roma United,2,0,,,,,,,RSSSF,rsssf:cayman09:217,,
 2008-09-0075,2008/09,Fase única,,18,2009-04-19,,Sunset FC,Elite SC,3,0,,,,,,,RSSSF,rsssf:cayman09:219,,
 2008-09-0076,2008/09,Fase única,,18,2009-04-19,,Future SC,George Town SC,0,2,,,,,,,RSSSF,rsssf:cayman09:221,,
-2008-09-0077,2008/09,Fase única,,21,,,Sunset FC,Roma United,2,4,,,,,,,RSSSF,rsssf:cayman09:226,,
-2008-09-0078,2008/09,Fase única,,21,,,Latinos FC,Future SC,1,1,,,,,,,RSSSF,rsssf:cayman09:227,,
-2008-09-0079,2008/09,Fase única,,21,,,Elite SC,Scholars International,0,5,,,,,,,RSSSF,rsssf:cayman09:229,,
+2008-09-0077,2008/09,Fase única,,21,2009-04-16,,Sunset FC,Roma United,2,4,,,,,,,RSSSF,rsssf:cayman09:226,,data incerta (a página: 16/04?)
+2008-09-0078,2008/09,Fase única,,21,2009-04-16,,Latinos FC,Future SC,1,1,,,,,,,RSSSF,rsssf:cayman09:227,,data incerta (a página: 16/04?)
+2008-09-0079,2008/09,Fase única,,21,2009-04-21,,Elite SC,Scholars International,0,5,,,,,,,RSSSF,rsssf:cayman09:229,,data incerta (a página: 21/04?)
 2008-09-0080,2008/09,Fase única,,21,2009-04-22,,Tigers FC,George Town SC,1,1,,,,,,,RSSSF,rsssf:cayman09:231,,
 2008-09-0081,2008/09,Fase única,,19,2009-04-26,,Latinos FC,Sunset FC,3,1,,,,,,,RSSSF,rsssf:cayman09:235,,
 2008-09-0082,2008/09,Fase única,,19,2009-04-26,,Future SC,Tigers FC,2,2,,,,,,,RSSSF,rsssf:cayman09:236,,
@@ -2047,7 +2047,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0065,2010/11,Fase única,,17,2011-03-22,,Elite SC,Scholars International,1,4,,,,,,,RSSSF,rsssf:cayman2011:137,,
 2010-11-0066,2010/11,Fase única,,17,2011-03-22,,East End United,Tigers FC,3,7,,,,,,,RSSSF,rsssf:cayman2011:138,,
 2010-11-0067,2010/11,Fase única,,17,2011-03-23,,Future SC,George Town SC,3,4,,,,,,,RSSSF,rsssf:cayman2011:140,,
-2010-11-0068,2010/11,Fase única,,17,,,Roma United,Bodden Town FC,3,2,,,,,,,RSSSF,rsssf:cayman2011:142,,
+2010-11-0068,2010/11,Fase única,,17,2011-03-30,,Roma United,Bodden Town FC,3,2,,,,,,,RSSSF,rsssf:cayman2011:142,,data incerta (a página: 30/03?)
 2010-11-0069,2010/11,Fase única,,18,2011-03-27,,Future SC,Elite SC,1,0,,,,,,,RSSSF,rsssf:cayman2011:145,,
 2010-11-0070,2010/11,Fase única,,18,2011-03-27,,Tigers FC,Bodden Town FC,0,3,,,,,,,RSSSF,rsssf:cayman2011:146,,
 2010-11-0071,2010/11,Fase única,,18,2011-03-27,,George Town SC,Roma United,1,2,,,,,,,RSSSF,rsssf:cayman2011:147,,
@@ -2055,7 +2055,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0073,2010/11,Fase única,,19,2011-04-10,,Future SC,Tigers FC,1,3,,,,,,,RSSSF,rsssf:cayman2011:152,,
 2010-11-0074,2010/11,Fase única,,19,2011-04-10,,George Town SC,Scholars International,1,0,,,,,,,RSSSF,rsssf:cayman2011:153,,
 2010-11-0075,2010/11,Fase única,,19,2011-04-10,,East End United,Bodden Town FC,0,2,,,,,,,RSSSF,rsssf:cayman2011:154,,
-2010-11-0076,2010/11,Fase única,,19,,,Elite SC,Roma United,0,1,,,,,,,RSSSF,rsssf:cayman2011:156,,
+2010-11-0076,2010/11,Fase única,,19,2011-04-17,,Elite SC,Roma United,0,1,,,,,,,RSSSF,rsssf:cayman2011:156,,data incerta (a página: 17/04?)
 2010-11-0077,2010/11,Fase única,,20,2011-04-25,,Future SC,Bodden Town FC,0,3,,,,,,,RSSSF,rsssf:cayman2011:159,,
 2010-11-0078,2010/11,Fase única,,20,2011-04-25,,Scholars International,Roma United,2,1,,,,,,,RSSSF,rsssf:cayman2011:160,,
 2010-11-0079,2010/11,Fase única,,20,2011-04-25,,Elite SC,Tigers FC,8,4,,,,,,,RSSSF,rsssf:cayman2011:161,,
@@ -2623,7 +2623,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0052,2017/18,Fase única,,9,2018-01-28,,North Side SC,Roma United,1,4,,,,,,,RSSSF,rsssf:cayman2018:142,,
 2017-18-0053,2017/18,Fase única,,9,2018-01-28,,East End United,Bodden Town FC,0,2,,,,,,,RSSSF,rsssf:cayman2018:143,,
 2017-18-0054,2017/18,Fase única,,9,2018-01-28,,George Town SC,Sunset FC,2,3,,,,,,,RSSSF,rsssf:cayman2018:144,,
-2017-18-0055,2017/18,Fase única,,9,,,Cayman Brac FC,Bodden Town FC,0,3,,,,,,,RSSSF,rsssf:cayman2018:148,,
+2017-18-0055,2017/18,Fase única,,9,2018-02-09,,Cayman Brac FC,Bodden Town FC,0,3,,,,,,,RSSSF,rsssf:cayman2018:148,,data incerta (a página: 09/02?)
 2017-18-0056,2017/18,Fase única,,10,2018-02-17,,Tigers FC,Roma United,0,6,,,,,,,RSSSF,rsssf:cayman2018:152,,
 2017-18-0057,2017/18,Fase única,,10,2018-02-17,,Sunset FC,Latinos FC,1,1,,,,,,,RSSSF,rsssf:cayman2018:153,,
 2017-18-0058,2017/18,Fase única,,10,2018-02-17,,Scholars International,North Side SC,6,1,,,,,,,RSSSF,rsssf:cayman2018:154,,

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 3758 (3607 com placar); **gols:** 8676; **gols com autor:** 3460 (40%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 40 edições com artilheiro (47 linhas, com empates).
 - **Classificação final:** 107 edições; **tabelas publicadas guardadas para conferência:** 478 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Campeonato Nacional de Fútbol de Cuba de 1912 a 2025, uma edição por título, como a lista de campeões da RSSSF (107 títulos): clubes até 1977 (quase só o campeão) e seleções das províncias de 1978 em diante. O Campeonato Cubano Profesional (1948 a 1956), liga paralela, fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 42 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 92 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 231 | 64% | 0% | 90% | 0% | 0% | 0% | 11% | 0.0 |
-| 2000s | 10 | 1992 | 90% | 0% | 96% | 0% | 0% | 0% | 67% | 0.0 |
+| 2000s | 10 | 1992 | 92% | 0% | 96% | 0% | 0% | 0% | 67% | 0.0 |
 | 2010s | 9 | 883 | 99% | 0% | 97% | 1% | 0% | 0% | 15% | 0.0 |
 | 2020s | 3 | 376 | 100% | 0% | 98% | 0% | 0% | 0% | 20% | 0.0 |
 
@@ -471,8 +471,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2002/03: Ciego de Ávila +4
 - 2002/03: Holguín +2
 - 2002/03: Sancti Spíritus +4
-- 2002/03: Matanzas +1
 - 2002/03: Guantánamo +2
+- 2002/03: Matanzas +1
 - 2002/03: Las Tunas +2
 - 2002/03: Santiago de Cuba +1
 - 2002/03: Industriales (1999) +2

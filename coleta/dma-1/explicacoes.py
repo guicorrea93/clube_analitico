@@ -197,7 +197,7 @@ EXPLICACOES: dict[str, list[str]] = {
                 "\"South East drw Bath Estate\") entram como empate sem placar conhecido (contam o empate, sem gols; revisão de "
                 "24/12, DMA1-002)",
                 "4 jogos com a data com interrogação na página (\"[Sep 2?]\", \"[Sep 16?]\", \"[Sep 22?]\", \"[Sep 29?]\") ficam "
-                "sem data (a data incerta não vale, RC5-059), com a data provável na observação; o ogol dá as mesmas datas "
+                "com o dia e a nota \"data incerta\" (D-246, 26/12; antes ficavam sem data, RC5-059); o ogol dá as mesmas datas "
                 "(DMA1-007)",
                 "Wacky Rollers x Bath Estate não foi jogado (\"presumably not refixtured\"): os dois ficam com 17 jogos; Soca "
                 "Strikers x Harlem United (16/2) foi abandonado com 2-1 e completado em 28/3 (fica o placar final, 2-1)"],

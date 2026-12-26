@@ -6,47 +6,47 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72145 | 42825 | 92 | 119 / 30 | sim | cfdf9236b | 0 | [mex-1](mex-1.md) |
-| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8710 | 22417 | 30214 | 135 | 28 / 0 | sim | cfdf9236b | 1 | [usa-1](usa-1.md) |
-| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | sim | cfdf9236b | 1 | [crc-1](crc-1.md) |
-| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2585 | 0 | 54 | 48 / 4 | sim | cfdf9236b | 0 | [hon-1](hon-1.md) |
+| Campeonato Mexicano | 158 (1902/03–2026 Clausura) | 2 | 26598 | 72145 | 42825 | 92 | 119 / 30 | sim | e0e2d069f | 0 | [mex-1](mex-1.md) |
+| Campeonato Norte-Americano | 63 (1921/22–2025) | 35 | 8710 | 22417 | 30214 | 135 | 28 / 0 | sim | e0e2d069f | 0 | [usa-1](usa-1.md) |
+| Campeonato Costarriquenho | 123 (1921–2026 Clausura) | 74 | 7063 | 2995 | 0 | 57 | 40 / 4 | sim | e0e2d069f | 0 | [crc-1](crc-1.md) |
+| Campeonato Hondurenho | 89 (1965/66–2026 Clausura) | 35 | 5389 | 2585 | 0 | 54 | 48 / 4 | sim | e0e2d069f | 0 | [hon-1](hon-1.md) |
 | Campeonato Guatemalteco | 101 (1942/43–2026 Clausura) | 48 | 6799 | 3003 | 0 | 72 | 48 / 3 | sim | cfdf9236b | 0 | [gua-1](gua-1.md) |
 | Campeonato Salvadorenho | 111 (1926–2026 Clausura) | 52 | 6026 | 2796 | 0 | 73 | 51 / 1 | sim | cfdf9236b | 0 | [slv-1](slv-1.md) |
-| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1665 | 0 | 34 | 44 / 3 | sim | cfdf9236b | 1 | [pan-1](pan-1.md) |
+| Campeonato Panamenho | 66 (1988–2026 Clausura) | 15 | 4519 | 1665 | 0 | 34 | 44 / 3 | sim | e0e2d069f | 0 | [pan-1](pan-1.md) |
 | Campeonato Canadense | 15 (1983–2026) | 0 | 922 | 3 | 0 | 28 | 7 / 0 | sim | cfdf9236b | 0 | [can-1](can-1.md) |
-| Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5673 | 2503 | 0 | 55 | 19 / 8 | sim | cfdf9236b | 0 | [jam-1](jam-1.md) |
-| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2909 | 964 | 0 | 50 | 22 / 5 | sim | cfdf9236b | 0 | [cuw-1](cuw-1.md) |
-| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 995 | 0 | 53 | 32 / 2 | sim | cfdf9236b | 1 | [hai-1](hai-1.md) |
-| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2578 | 264 | 0 | 60 | 18 / 3 | sim | cfdf9236b | 0 | [tri-1](tri-1.md) |
-| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4869 | 1472 | 0 | 102 | 29 / 2 | sim | cfdf9236b | 3 | [sur-1](sur-1.md) |
-| Campeonato Nicaraguense | 95 (1933–2026 Apertura) | 46 | 4776 | 3389 | 0 | 48 | 38 / 0 | sim | cfdf9236b | 0 | [nca-1](nca-1.md) |
-| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1625 | 397 | 0 | 52 | 17 / 0 | sim | cfdf9236b | 0 | [dom-1](dom-1.md) |
-| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1039 | 472 | 0 | 44 | 11 / 0 | sim | cfdf9236b | 0 | [guy-1](guy-1.md) |
-| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 22 | 2329 | 970 | 0 | 34 | 17 / 0 | sim | cfdf9236b | 2 | [skn-1](skn-1.md) |
-| Campeonato Porto-Riquenho | 90 (1911–2026 Apertura) | 65 | 1228 | 223 | 0 | 78 | 21 / 1 | sim | cfdf9236b | 1 | [pur-1](pur-1.md) |
-| Campeonato Cubano | 107 (1912–2025) | 68 | 3758 | 3460 | 0 | 55 | 27 / 0 | sim | cfdf9236b | 0 | [cub-1](cub-1.md) |
-| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 537 | 155 | 0 | 52 | 5 / 0 | sim | cfdf9236b | 1 | [lca-1](lca-1.md) |
-| Campeonato Antiguano | 53 (1961–2025/26) | 26 | 2433 | 1367 | 0 | 46 | 20 / 2 | sim | cfdf9236b | 0 | [atg-1](atg-1.md) |
-| Campeonato Vicentino | 18 (1961–2026) | 2 | 839 | 229 | 0 | 35 | 7 / 0 | sim | cfdf9236b | 1 | [vin-1](vin-1.md) |
-| Campeonato Granadino | 35 (1962–2025) | 9 | 1642 | 0 | 0 | 35 | 16 / 1 | não | cfdf9236b | 2 | [grn-1](grn-1.md) |
-| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2337 | 1008 | 0 | 32 | 23 / 5 | não | cfdf9236b | 1 | [ber-1](ber-1.md) |
-| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2251 | 1963 | 0 | 51 | 22 / 0 | não | cfdf9236b | 3 | [brb-1](brb-1.md) |
-| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | não | cfdf9236b | 0 | [msr-1](msr-1.md) |
-| Campeonato Belizenho | 55 (1991–2026 Apertura) | 4 | 2909 | 2097 | 0 | 61 | 42 / 3 | não | cfdf9236b | 2 | [blz-1](blz-1.md) |
-| Campeonato Arubano | 89 (1930/31–2025/26) | 45 | 2485 | 801 | 0 | 49 | 25 / 0 | não | cfdf9236b | 1 | [aru-1](aru-1.md) |
-| Campeonato Dominiquense | 62 (1958–2026) | 21 | 1345 | 1 | 0 | 50 | 12 / 1 | não | cfdf9236b | 3 | [dma-1](dma-1.md) |
-| Campeonato Caimanês | 55 (1970/71–2025/26) | 1 | 3170 | 409 | 0 | 75 | 19 / 2 | não | cfdf9236b | 1 | [cay-1](cay-1.md) |
-| Campeonato Turco-Caicense | 27 (1999–2025/26) | 1 | 886 | 21 | 0 | 45 | 23 / 1 | não | cfdf9236b | 0 | [tca-1](tca-1.md) |
-| Campeonato Virginense Americano | 19 (1997/98–2025) | 1 | 150 | 74 | 0 | 18 | 3 / 0 | não | cfdf9236b | 0 | [vir-1](vir-1.md) |
-| Campeonato Bahamense | 27 (1991/92–2025/26) | 6 | 919 | 122 | 0 | 29 | 11 / 1 | não | cfdf9236b | 1 | [bah-1](bah-1.md) |
-| Campeonato das Ilhas Virgens Britânicas | 16 (2009/10–2025/26) | 0 | 1035 | 618 | 0 | 18 | 11 / 0 | não | cfdf9236b | 0 | [vgb-1](vgb-1.md) |
-| Campeonato Anguilano | 27 (1997/98–2026) | 9 | 653 | 12 | 0 | 22 | 11 / 0 | não | cfdf9236b | 0 | [aia-1](aia-1.md) |
-| Campeonato Franco-Guianense | 63 (1962/63–2024/25) | 37 | 3226 | 0 | 0 | 45 | 18 / 3 | não | cfdf9236b | 1 | [guf-1](guf-1.md) |
-| Campeonato Guadalupense | 88 (1937–2025/26) | 62 | 3991 | 0 | 0 | 58 | 18 / 2 | não | cfdf9236b | 0 | [glp-1](glp-1.md) |
-| Campeonato Martinicano | 108 (1919–2025/26) | 42 | 4461 | 0 | 0 | 65 | 18 / 2 | não | cfdf9236b | 0 | [mtq-1](mtq-1.md) |
-| Campeonato de Sint Maarten | 15 (1975/76–2025/26) | 7 | 345 | 1 | 0 | 24 | 5 / 0 | não | cfdf9236b | 0 | [sxm-1](sxm-1.md) |
-| Campeonato de Saint-Martin | 54 (1970–2024/25) | 40 | 310 | 0 | 0 | 22 | 4 / 1 | não | cfdf9236b | 0 | [smn-1](smn-1.md) |
-| Campeonato Bonairiano | 52 (1960/61–2024/25) | 28 | 1259 | 379 | 0 | 15 | 16 / 0 | não | cfdf9236b | 0 | [bon-1](bon-1.md) |
+| Campeonato Jamaicano | 52 (1973/74–2025/26) | 17 | 5673 | 2503 | 0 | 55 | 19 / 8 | sim | e0e2d069f | 0 | [jam-1](jam-1.md) |
+| Campeonato de Curaçao | 96 (1921–2025/26) | 60 | 2909 | 964 | 0 | 50 | 22 / 5 | sim | e0e2d069f | 0 | [cuw-1](cuw-1.md) |
+| Campeonato Haitiano | 70 (1932/33–2025/26 Clôture) | 29 | 4241 | 995 | 0 | 53 | 32 / 2 | sim | e0e2d069f | 0 | [hai-1](hai-1.md) |
+| Campeonato de Trinidad e Tobago | 113 (1908–2025/26) | 90 | 2578 | 264 | 0 | 60 | 18 / 3 | sim | e0e2d069f | 0 | [tri-1](tri-1.md) |
+| Campeonato Surinamês | 89 (1923/24–2025/26) | 8 | 4869 | 1472 | 0 | 102 | 29 / 2 | sim | e0e2d069f | 0 | [sur-1](sur-1.md) |
+| Campeonato Nicaraguense | 95 (1933–2026 Apertura) | 46 | 4776 | 3389 | 0 | 48 | 38 / 0 | sim | e0e2d069f | 0 | [nca-1](nca-1.md) |
+| Campeonato Dominicano | 48 (1970–2025/26) | 29 | 1625 | 397 | 0 | 52 | 17 / 0 | sim | e0e2d069f | 0 | [dom-1](dom-1.md) |
+| Campeonato Guianense | 22 (1977/78–2025) | 4 | 1039 | 472 | 0 | 44 | 11 / 0 | sim | e0e2d069f | 0 | [guy-1](guy-1.md) |
+| Campeonato São-Cristovense | 50 (1951/52–2025/26) | 22 | 2329 | 970 | 0 | 34 | 17 / 0 | sim | e0e2d069f | 0 | [skn-1](skn-1.md) |
+| Campeonato Porto-Riquenho | 90 (1911–2026 Apertura) | 65 | 1228 | 223 | 0 | 78 | 21 / 1 | sim | e0e2d069f | 0 | [pur-1](pur-1.md) |
+| Campeonato Cubano | 107 (1912–2025) | 68 | 3758 | 3460 | 0 | 55 | 27 / 0 | sim | e0e2d069f | 0 | [cub-1](cub-1.md) |
+| Campeonato Santa-Lucense | 26 (1997–2023) | 5 | 537 | 155 | 0 | 52 | 5 / 0 | sim | e0e2d069f | 0 | [lca-1](lca-1.md) |
+| Campeonato Antiguano | 53 (1961–2025/26) | 26 | 2433 | 1367 | 0 | 46 | 20 / 2 | sim | e0e2d069f | 0 | [atg-1](atg-1.md) |
+| Campeonato Vicentino | 18 (1961–2026) | 2 | 839 | 229 | 0 | 35 | 7 / 0 | sim | e0e2d069f | 1 | [vin-1](vin-1.md) |
+| Campeonato Granadino | 35 (1962–2025) | 9 | 1642 | 0 | 0 | 35 | 16 / 1 | sim | e0e2d069f | 0 | [grn-1](grn-1.md) |
+| Campeonato Bermudense | 63 (1963/64–2025/26) | 29 | 2337 | 1008 | 0 | 32 | 23 / 5 | sim | e0e2d069f | 0 | [ber-1](ber-1.md) |
+| Campeonato Barbadiano | 67 (1937/38–2026) | 38 | 2251 | 1963 | 0 | 51 | 22 / 0 | sim | e0e2d069f | 1 | [brb-1](brb-1.md) |
+| Campeonato Montserratense | 9 (1974–2016) | 7 | 3 | 0 | 0 | 7 | 0 / 0 | sim | cfdf9236b | 0 | [msr-1](msr-1.md) |
+| Campeonato Belizenho | 55 (1991–2026 Apertura) | 4 | 2909 | 2097 | 0 | 61 | 42 / 3 | sim | e0e2d069f | 2 | [blz-1](blz-1.md) |
+| Campeonato Arubano | 89 (1930/31–2025/26) | 45 | 2485 | 801 | 0 | 49 | 25 / 0 | sim | e0e2d069f | 0 | [aru-1](aru-1.md) |
+| Campeonato Dominiquense | 62 (1958–2026) | 21 | 1345 | 1 | 0 | 50 | 12 / 1 | sim | e0e2d069f | 0 | [dma-1](dma-1.md) |
+| Campeonato Caimanês | 55 (1970/71–2025/26) | 1 | 3170 | 409 | 0 | 75 | 19 / 2 | sim | e0e2d069f | 0 | [cay-1](cay-1.md) |
+| Campeonato Turco-Caicense | 27 (1999–2025/26) | 1 | 886 | 21 | 0 | 45 | 23 / 1 | sim | e0e2d069f | 0 | [tca-1](tca-1.md) |
+| Campeonato Virginense Americano | 19 (1997/98–2025) | 1 | 150 | 74 | 0 | 18 | 3 / 0 | sim | e0e2d069f | 0 | [vir-1](vir-1.md) |
+| Campeonato Bahamense | 27 (1991/92–2025/26) | 6 | 919 | 122 | 0 | 29 | 11 / 1 | sim | e0e2d069f | 0 | [bah-1](bah-1.md) |
+| Campeonato das Ilhas Virgens Britânicas | 16 (2009/10–2025/26) | 0 | 1035 | 618 | 0 | 18 | 11 / 0 | sim | e0e2d069f | 0 | [vgb-1](vgb-1.md) |
+| Campeonato Anguilano | 27 (1997/98–2026) | 9 | 653 | 12 | 0 | 22 | 11 / 0 | sim | e0e2d069f | 0 | [aia-1](aia-1.md) |
+| Campeonato Franco-Guianense | 63 (1962/63–2024/25) | 37 | 3226 | 0 | 0 | 45 | 18 / 3 | sim | e0e2d069f | 0 | [guf-1](guf-1.md) |
+| Campeonato Guadalupense | 88 (1937–2025/26) | 62 | 3991 | 0 | 0 | 58 | 18 / 2 | sim | e0e2d069f | 0 | [glp-1](glp-1.md) |
+| Campeonato Martinicano | 108 (1919–2025/26) | 42 | 4461 | 0 | 0 | 65 | 18 / 2 | sim | e0e2d069f | 0 | [mtq-1](mtq-1.md) |
+| Campeonato de Sint Maarten | 15 (1975/76–2025/26) | 7 | 345 | 1 | 0 | 24 | 5 / 0 | sim | e0e2d069f | 0 | [sxm-1](sxm-1.md) |
+| Campeonato de Saint-Martin | 54 (1970–2024/25) | 40 | 310 | 0 | 0 | 22 | 4 / 1 | sim | e0e2d069f | 0 | [smn-1](smn-1.md) |
+| Campeonato Bonairiano | 52 (1960/61–2024/25) | 28 | 1259 | 379 | 0 | 15 | 16 / 0 | sim | e0e2d069f | 0 | [bon-1](bon-1.md) |
 
 ## Pendências de todas as competições
 

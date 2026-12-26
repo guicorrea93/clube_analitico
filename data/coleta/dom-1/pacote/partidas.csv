@@ -23,7 +23,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0022,2005,Primeira fase,,5,2005-10-02,,Don Bosco Jarabacoa,Moca FC B,3,1,,,,,,,RSSSF,rsssf:domrep06:79,,
 2005-0023,2005,Primeira fase,,5,2005-10-02,,Puerto Plata,Mao,1,0,,,,,,,RSSSF,rsssf:domrep06:80,,
 2005-0024,2005,Primeira fase,,5,2005-10-02,,Domingo Savio,Salcedo,,,,,emp,,,,RSSSF,rsssf:domrep06:81,,empate sem placar conhecido (a página diz só drw)
-2005-0025,2005,Primeira fase,,5,,,Mao,Domingo Savio,2,1,,,,,,,RSSSF,rsssf:domrep06:85,,
+2005-0025,2005,Primeira fase,,5,2005-10-05,,Mao,Domingo Savio,2,1,,,,,,,RSSSF,rsssf:domrep06:85,,data incerta (a página: 05/10?)
 2005-0026,2005,Primeira fase,,6,2005-10-09,,Don Bosco Jarabacoa,Domingo Savio,4,1,,,,,,,RSSSF,rsssf:domrep06:88,,
 2005-0027,2005,Primeira fase,,6,2005-10-09,,Moca FC B,Castillo,2,2,,,,,,,RSSSF,rsssf:domrep06:89,,
 2005-0028,2005,Primeira fase,,6,2005-10-09,,Flamingo de Mendoza,UCE,2,0,,,,,,,RSSSF,rsssf:domrep06:90,,
@@ -114,7 +114,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0029,2007,Fase única,,8,2007-06-24,,San Cristóbal FC (República Dominicana),Barcelona Atlético,1,2,,,,,,,RSSSF,rsssf:domrep07a:91,,
 2007-0030,2007,Fase única,,8,2007-06-24,,Don Bosco Jarabacoa,Montellano,1,0,,,,,,,RSSSF,rsssf:domrep07a:93,,
 2007-0031,2007,Fase única,,8,2007-06-24,,Moca FC,La Romana,2,0,,,,,,,RSSSF,rsssf:domrep07a:95,,
-2007-0032,2007,Fase única,,8,,,Casa de España,Atlético Pantoja,,,,,vit_m,,,,RSSSF,rsssf:domrep07a:98,,vitória do Casa de España sem placar conhecido (a página diz só quem venceu)
+2007-0032,2007,Fase única,,8,2007-07-04,,Casa de España,Atlético Pantoja,,,,,vit_m,,,,RSSSF,rsssf:domrep07a:98,,vitória do Casa de España sem placar conhecido (a página diz só quem venceu); data incerta (a página: 04/07?)
 2007-0033,2007,Fase única,,9,2007-07-01,,Atlético Pantoja,Don Bosco Jarabacoa,1,0,,,,,,,RSSSF,rsssf:domrep07a:101,,in San Cristóbal
 2007-0034,2007,Fase única,,9,2007-07-01,,Montellano,San Cristóbal FC (República Dominicana),1,3,,,,,,,RSSSF,rsssf:domrep07a:103,,
 2007-0035,2007,Fase única,,9,2007-07-01,,Barcelona Atlético,Moca FC,2,1,,,,,,,RSSSF,rsssf:domrep07a:105,,

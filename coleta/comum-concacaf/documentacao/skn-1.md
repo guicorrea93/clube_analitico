@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 2329 (2308 com placar); **gols:** 7305; **gols com autor:** 970 (13%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 336 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** 1ª divisão de São Cristóvão e Névis (a liga de São Cristóvão, da SKNFA) de 1951/52 a 2025/26, uma edição por título, como a lista de campeões da RSSSF (50 títulos): até 1998 quase só o campeão (os anos sem campeão conhecido sem edição); de 1999 em diante a temporada com a fase final e a final em dois ou três jogos. A liga regional de Névis fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -53,7 +53,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 5 | 33 | 97% | 0% | 0% | 0% | 0% | 0% | 62% | 0.0 |
 | 1980s | 7 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 6 | 33% | 0% | 17% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 609 | 97% | 0% | 47% | 0% | 0% | 0% | 34% | 0.0 |
+| 2000s | 10 | 609 | 98% | 0% | 47% | 0% | 0% | 0% | 34% | 0.0 |
 | 2010s | 9 | 1088 | 100% | 0% | 88% | 0% | 0% | 0% | 9% | 0.0 |
 | 2020s | 5 | 593 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -391,11 +391,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Aberto: SKN1-013 (banco e painel: bandeira e escudos da SKN). Na próxima carga, o SPD United sai do banco (o teste de carga avisa "1 clubes ... apagados").
 - A ESPN e o ogol não cobrem a liga (sem escudos pelo ogol).
 - A 2026/27 (stkitts2027.html) entra depois da final.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/skn-1.md`):
-
-- RC5-186 (media) B classificação (linha sem posição) — 2001/02: A linha só existe porque o comum põe no fim o rebaixado da frase "Relegated: Blackburns FC and St. Peter's FC" (stkitts02 l.78), pela linha_sem_posicao; o NAO_REBAIXADOS tirou a marca, mas deixou a linha. Sem a marca, na
-- RC5-187 (baixa) A nome oficial — 2019/20 a 2025/26: As páginas da RSSSF de 2019/20 a 2026/27 têm o título "SKNFA Digicel Super League <ano>" (stkitts2020, 2021, 2023, 2024, 2025, 2026 e 2027, l.14). A SKNFA (sknfa.com) chama a liga 19 de "Premier League" desde 2015, então
 
 ## 10. Arquivos e comandos
 

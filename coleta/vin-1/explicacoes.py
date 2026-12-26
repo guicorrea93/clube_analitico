@@ -130,9 +130,7 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2013/14", "stvin2014:143"): {"gm": 0, "gv": 3, "esp": "",
                                    "obs_extra": "placar do Searchlight (21/01/2014); a página diz só que o Avenues United venceu",
                                    "motivo": "placar do Searchlight de 21/01/2014 (a página dá só o vencedor)"},
-    # 2013/14: o replay "[Jan 12?]" fica sem data (data com interrogação, regra comum), com a data provável na observação
-    ("2013/14", "stvin2014:116"): {"obs_extra": "data provável 12/01/2014 (a página dá \"[Jan 12?]\")",
-                                   "motivo": "data com interrogação na página (VIN1-011)"},
+    # 2013/14: o replay "[Jan 12?]" (VIN1-011): desde a D-246 (26/12) o leitor comum dá o dia com a nota "data incerta"
     # 1998/99: "Semifinals (?)" (VIN1-012)
     **{("1998/99", f"stvin98:{n}"): {"obs_extra": "a página chama a fase de \"Semifinals (?)\" (não tem certeza)",
                                      "motivo": "fase com interrogação na página"} for n in (15, 16)},

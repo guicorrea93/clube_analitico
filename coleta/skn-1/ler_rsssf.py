@@ -123,7 +123,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
         nota = m.group(4) or ""
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
-        return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
+        return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), nota)   # a nota da página vai junto (RC5-227)
     ls = [_so_vencedor(l) for l in ls]
     # São Cristóvão e Névis: "St Paul's U.", "St Peter's" no começo da linha: o leitor não pega o jogo com o apóstrofo (o
     # nome fica "St Pauls", "St Peters", que a regra do clube aceita); "U." no fim do nome vira "United"

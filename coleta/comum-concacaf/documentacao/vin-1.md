@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 839 (821 com placar); **gols:** 3030; **gols com autor:** 229 (8%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 18 edições; **tabelas publicadas guardadas para conferência:** 201 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** Campeonato nacional de clubes de São Vicente e Granadinas (Premier Division) de 1961 a 2026, uma edição por título (16 títulos: a lista de campeões da RSSSF, com 2003/04 e 2004/05 pela imprensa da época e sem a 2005/06, que é a liga de 2004/05), e os campeonatos de 2007/08 e 2020/21, abandonados sem campeão. Os campeonatos regionais da mesma lista ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -192,7 +192,7 @@ Registradas em `coleta/vin-1/explicacoes.py`; cada uma também aparece no relat�
 - **stvin2025 · 72:** «Hope International       SV United fielded ineligible» → «Hope International»: o fim da nota do jogo de cima
 - **stvin2025 · 73:** «[Jan 10]                                             player]» → «[Jan 10]»: o fim da nota do jogo de cima
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 20)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 19)
 
 - **2004/05 · stvin03:145:** [descartado] jogo repetido na grade do 1º turno (stvin06), que fica com a data desta lista (D-143)
 - **2004/05 · stvin03:147:** [descartado] jogo repetido na grade do 1º turno (stvin06), que fica com a data desta lista (D-143)
@@ -211,7 +211,6 @@ Registradas em `coleta/vin-1/explicacoes.py`; cada uma também aparece no relat�
 - **2004/05 · stvin03:175:** [obs_extra = mando não informado (a página dá só a lista dos jogos do System 3)] lista dos jogos do System 3: mando não informado
 - **2004/05 · stvin03:159:** [obs_extra = mando não informado (a página dá só a lista dos jogos do System 3); jogo do 1º turno (a grade da stvin06 dá "F" para os dois: não tinha sido jogado na metade do campeonato)] jogo adiado do 1º turno; mando não informado
 - **2013/14 · stvin2014:143:** [vale o placar de campo, gm = 0, gv = 3, obs_extra = placar do Searchlight (21/01/2014); a página diz só que o Avenues United venceu] placar do Searchlight de 21/01/2014 (a página dá só o vencedor)
-- **2013/14 · stvin2014:116:** [obs_extra = data provável 12/01/2014 (a página dá "[Jan 12?]")] data com interrogação na página (VIN1-011)
 - **1998/99 · stvin98:15:** [obs_extra = a página chama a fase de "Semifinals (?)" (não tem certeza)] fase com interrogação na página
 - **1998/99 · stvin98:16:** [obs_extra = a página chama a fase de "Semifinals (?)" (não tem certeza)] fase com interrogação na página
 
@@ -397,7 +396,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/vin-1.md`):
 
-- VIN1-009 (baixa) C W.O. que são vitórias sem placar — 2013/14; 2018/19: A página escreve "bt"/"lt" (venceu/perdeu, placar não conhecido), não W.O.: é o CIV1-014/LCA1-007 herdado. O de 2014 tem placar no Searchlight (0-3, VIN1-004). Dois têm o placar provável na página ("[2-1?]" e "[2-4?]"). 
+- RC5-228 (baixa) C observação ('before' lido como 'até') — 2017: stvin2017 l.67 e l.110: '[date unknown; before Apr 18; inferred from standings for Apr 19]': 'before Apr 18' é antes de 18/04 (até 17/04), não 'até 18/04'; no '[until Feb 9]' da bah-1 o 'até' está certo; a citação da pág
 
 ## 10. Arquivos e comandos
 

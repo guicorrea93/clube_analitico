@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-concacaf/documentar.py` a partir do pacote `data
 - **Jogos:** 5673 (5650 com placar); **gols:** 13353; **gols com autor:** 2503 (19%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 51 edições; **tabelas publicadas guardadas para conferência:** 451 linhas.
-- **No banco:** sim; **último commit do pacote:** cfdf9236b.
+- **No banco:** sim; **último commit do pacote:** e0e2d069f.
 - **Observação da competição:** National League (hoje Jamaica Premier League) de 1973/74 a 2025/26, uma edição por temporada, como a lista da RSSSF (50 títulos; 1978/79 e 2019/20 abandonadas, sem campeão). Até 1996/97 só as finais (quando a página tem) ou só o campeão e o vice. O All-Island Championship (1933/34 e 1951/52) fica fora.
 
 ## 2. Edições, fontes e regras
@@ -55,8 +55,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1970s | 7 | 3 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 9 | 6 | 33% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 415 | 78% | 0% | 92% | 0% | 0% | 0% | 1% | 0.0 |
-| 2000s | 10 | 1991 | 98% | 0% | 98% | 1% | 0% | 0% | 53% | 0.0 |
+| 1990s | 10 | 415 | 83% | 0% | 92% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 1991 | 99% | 0% | 98% | 1% | 0% | 0% | 53% | 0.0 |
 | 2010s | 10 | 2100 | 100% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1158 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
 

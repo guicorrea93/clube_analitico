@@ -121,7 +121,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
         nota = m.group(4) or ""
         if re.search(r"forfeit|dns|did not show|w/o", nota, re.I):
             return f"{m.group(1)}  {wl}  {m.group(3)}  {nota}"
-        return f"{m.group(1)}  {wl}  {m.group(3)}  [{m.group(2)}]"
+        return rsssf_concacaf.linha_so_vencedor(m.group(1), m.group(2), m.group(3), nota)   # a nota da página vai junto (RC5-227)
     ls = [_so_vencedor(l) for l in ls]
     # "Parham  drw  Liberta" (1999/00 a 2002/03, "[*i] w/o goals rd i"): empate sem placar conhecido (ATG1-006). Vira
     # "0-0" com a nota "[drw]", para o leitor comum pegar o jogo; ler() tira o placar e marca o jogo "emp" (como a civ-1)

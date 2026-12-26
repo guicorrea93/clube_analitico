@@ -74,11 +74,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1952-0027,1952,Fase única,,,1952-04-29,,Empire (Barbados),Harrison College,5,2,,,,,,,RSSSF,rsssf:barb52:91,,
 1952-0028,1952,Fase única,,,1952-04-29,,Carlton (Barbados),Spartan,0,4,,,,,,,RSSSF,rsssf:barb52:92,,
 1952-0029,1952,Fase única,,,1952-05-10,,Carlton (Barbados),Empire (Barbados),2,2,,,,,,,RSSSF,rsssf:barb52:95,,
-1999-0001,1999,Fase única,,,,,Pinelands,Youth Milan,,,,,vit_m,,,,RSSSF,rsssf:barb99:31,,"vitória do Pinelands sem placar conhecido (a página diz só quem venceu); data provável 14/03/1999 (a página põe ""?"")"
-1999-0002,1999,Fase única,,,,,Notre Dame SC,Benfica (Barbados),3,0,,,,,,,RSSSF,rsssf:barb99:33,,"data provável 21/03/1999 (a página põe ""?"")"
-1999-0003,1999,Fase única,,,,,Pinelands,Brittons Hill,2,2,4,2,,,,,RSSSF,rsssf:barb99:34,,"4-2 pen; data provável 21/03/1999 (a página põe ""?"")"
-1999-0004,1999,Fase única,,,,,Notre Dame SC,Empire (Barbados),2,0,,,,,,,RSSSF,rsssf:barb99:37,,"data provável 18/04/1999 (a página põe ""?"")"
-1999-0005,1999,Fase única,,,,,Brittons Hill,Paradise (Barbados),,,,,emp,,,,RSSSF,rsssf:barb99:38,,"empate sem placar conhecido; decidido nos pênaltis: venceu o Britton's Hill (5-4) (a página diz só quem venceu: ""bt"" com ""on pen""); data provável 18/04/1999 (a página põe ""?"")"
+1999-0001,1999,Fase única,,,1999-03-14,,Pinelands,Youth Milan,,,,,vit_m,,,,RSSSF,rsssf:barb99:31,,vitória do Pinelands sem placar conhecido (a página diz só quem venceu); data incerta (a página: 14/03?)
+1999-0002,1999,Fase única,,,1999-03-21,,Notre Dame SC,Benfica (Barbados),3,0,,,,,,,RSSSF,rsssf:barb99:33,,data incerta (a página: 21/03?)
+1999-0003,1999,Fase única,,,1999-03-21,,Pinelands,Brittons Hill,2,2,4,2,,,,,RSSSF,rsssf:barb99:34,,4-2 pen; data incerta (a página: 21/03?)
+1999-0004,1999,Fase única,,,1999-04-18,,Notre Dame SC,Empire (Barbados),2,0,,,,,,,RSSSF,rsssf:barb99:37,,data incerta (a página: 18/04?)
+1999-0005,1999,Fase única,,,1999-04-18,,Brittons Hill,Paradise (Barbados),,,,,emp,,,,RSSSF,rsssf:barb99:38,,empate sem placar conhecido (a página diz só drw); Britton's Hill on pen 5-4 /bt; data incerta (a página: 18/04?)
 1999-0006,1999,Fase única,,,1999-05-02,,Clarke's Hill,Paradise (Barbados),1,0,,,,,,,RSSSF,rsssf:barb99:41,,
 1999-0007,1999,Fase única,,,1999-05-02,,Pinelands,Benfica (Barbados),2,1,,,,,,,RSSSF,rsssf:barb99:42,,
 1999-0008,1999,Fase única,,,1999-05-16,,Benfica (Barbados),Paradise (Barbados),2,1,,,,,,,RSSSF,rsssf:barb99:57,,
@@ -96,10 +96,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0002,2000,Fase única,,1,,,Pride of Gall Hill,Benfica (Barbados),1,0,,,,,,,RSSSF,rsssf:barb00:27,,
 2000-0003,2000,Fase única,,1,,,Notre Dame SC,Brittons Hill,,,,,vit_m,,,,RSSSF,rsssf:barb00:28,,vitória do Notre Dame SC sem placar conhecido (a página diz só quem venceu)
 2000-0004,2000,Fase única,,1,,,Pinelands,Youth Milan,,,,,vit_v,,,,RSSSF,rsssf:barb00:29,,vitória do Youth Milan sem placar conhecido (a página diz só quem venceu)
-2000-0005,2000,Fase única,,2,,,Paradise (Barbados),Youth Milan,0,0,5,4,,,,,RSSSF,rsssf:barb00:32,,"5-4 on pen; data provável 22/01/2000 (a página põe ""?"")"
-2000-0006,2000,Fase única,,2,,,Notre Dame SC,Pinelands,4,2,,,,,,,RSSSF,rsssf:barb00:33,,"data provável 22/01/2000 (a página põe ""?"")"
-2000-0007,2000,Fase única,,2,,,Pride of Gall Hill,Brittons Hill,1,0,,,,,,,RSSSF,rsssf:barb00:34,,"data provável 22/01/2000 (a página põe ""?"")"
-2000-0008,2000,Fase única,,2,,,Spooners Hill,Benfica (Barbados),0,1,,,,,,,RSSSF,rsssf:barb00:35,,"data provável 22/01/2000 (a página põe ""?"")"
+2000-0005,2000,Fase única,,2,2000-01-22,,Paradise (Barbados),Youth Milan,0,0,5,4,,,,,RSSSF,rsssf:barb00:32,,5-4 on pen; data incerta (a página: 22/01?)
+2000-0006,2000,Fase única,,2,2000-01-22,,Notre Dame SC,Pinelands,4,2,,,,,,,RSSSF,rsssf:barb00:33,,data incerta (a página: 22/01?)
+2000-0007,2000,Fase única,,2,2000-01-22,,Pride of Gall Hill,Brittons Hill,1,0,,,,,,,RSSSF,rsssf:barb00:34,,data incerta (a página: 22/01?)
+2000-0008,2000,Fase única,,2,2000-01-22,,Spooners Hill,Benfica (Barbados),0,1,,,,,,,RSSSF,rsssf:barb00:35,,data incerta (a página: 22/01?)
 2000-0009,2000,Fase única,,3,2000-01-30,,Brittons Hill,Benfica (Barbados),3,1,,,,,,,RSSSF,rsssf:barb00:38,,
 2000-0010,2000,Fase única,,3,2000-01-30,,Spooners Hill,Youth Milan,1,1,5,4,,,,,RSSSF,rsssf:barb00:39,,5-4 on pen
 2000-0011,2000,Fase única,,3,2000-01-30,,Pride of Gall Hill,Pinelands,1,0,,,,,,,RSSSF,rsssf:barb00:40,,
@@ -231,7 +231,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0010,2003,Primeira fase,Zone A,2,2003-01-25,,St. John Sonnets,Silver Sands,2,4,,,,,,,RSSSF,rsssf:barb03:59,,
 2003-0011,2003,Primeira fase,Zone B,2,2003-01-28,,Pride of Gall Hill,Youth Milan,1,1,,,,,,,RSSSF,rsssf:barb03:63,,
 2003-0012,2003,Primeira fase,Zone A,2,2003-01-28,,Brittons Hill,Notre Dame SC,0,4,,,,,,,RSSSF,rsssf:barb03:65,,
-2003-0013,2003,Primeira fase,Zone B,2,,,Barbados Defence Force,Ellerton,1,1,,,,,,,RSSSF,rsssf:barb03:68,,"data provável 09/02/2003 (a página põe ""?"")"
+2003-0013,2003,Primeira fase,Zone B,2,,,Barbados Defence Force,Ellerton,1,1,,,,,,,RSSSF,rsssf:barb03:68,,"data provável 09/02/2003 (a página põe ""?""; sem data: o Ellerton teria 2 jogos no dia)"
 2003-0014,2003,Primeira fase,Zone A,3,2003-02-01,,Notre Dame SC,St. John Sonnets,0,0,,,,,,,RSSSF,rsssf:barb03:73,,
 2003-0015,2003,Primeira fase,Zone B,3,2003-02-01,,Ellerton,Haynesville United,2,3,,,,,,,RSSSF,rsssf:barb03:74,,
 2003-0016,2003,Primeira fase,Zone A,3,2003-02-02,,Paradise (Barbados),Brittons Hill,3,1,,,,,,,RSSSF,rsssf:barb03:78,,
@@ -326,8 +326,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0042,2004,Fase única,,,2004-05-09,,Eden Stars,Silver Sands,3,0,,,,,,,RSSSF,rsssf:barb04:123,,
 2004-0043,2004,Fase única,,,2004-05-09,,Barbados Defence Force,Youth Milan,2,1,,,,,,,RSSSF,rsssf:barb04:124,,
 2004-0044,2004,Fase única,,,2004-05-09,,Paradise (Barbados),Haynesville United,4,0,,,,,,,RSSSF,rsssf:barb04:125,,
-2004-0045,2004,Fase única,,,,,Notre Dame SC,Youth Milan,4,0,,,,,,,RSSSF,rsssf:barb04:128,,"data provável 14/05/2004 (a página põe ""?"")"
-2004-0046,2004,Fase única,,,,,Haynesville United,Pride of Gall Hill,2,1,,,,,,,RSSSF,rsssf:barb04:129,,"data provável 14/05/2004 (a página põe ""?"")"
+2004-0045,2004,Fase única,,,2004-05-14,,Notre Dame SC,Youth Milan,4,0,,,,,,,RSSSF,rsssf:barb04:128,,data incerta (a página: 14/05?)
+2004-0046,2004,Fase única,,,2004-05-14,,Haynesville United,Pride of Gall Hill,2,1,,,,,,,RSSSF,rsssf:barb04:129,,data incerta (a página: 14/05?)
 2004-0047,2004,Fase única,,,,,St. John Sonnets,Notre Dame SC,1,1,,,,,,,RSSSF,rsssf:barb04:135,,
 2004-0048,2004,Fase única,,,,,Ivy Rovers,Barbados Defence Force,2,1,,,,,,,RSSSF,rsssf:barb04:136,,
 2004-0049,2004,Fase única,,,,,Ellerton,Youth Milan,2,1,,,,,,,RSSSF,rsssf:barb04:137,,
