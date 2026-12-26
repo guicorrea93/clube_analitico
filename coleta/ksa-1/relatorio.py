@@ -94,8 +94,8 @@ def main() -> None:
     n_tm = sum(x.get("tm") or 0 for x in det.values())
     n_gtm = sum(1 for g in gols if g["fonte"] == "transfermarkt")
     n_d228 = sum(1 for p in part if "data entre " in p["observacao"] and not p["data"])
-    ogol_d228 = [p for p in part if "dia do ogol (a RSSSF dá a rodada entre " in p["observacao"]]
-    n_outro = sum(1 for p in ogol_d228 if int(p["data"][8:]) != int(re.search(r"rodada entre (\d+)", p["observacao"]).group(1)))
+    ogol_d228 = [p for p in part if "(a página dá só o intervalo; dia do ogol)" in p["observacao"]]
+    n_outro = sum(1 for p in ogol_d228 if int(p["data"][8:]) != int(re.search(r"data entre (\d+)", p["observacao"]).group(1)))
     out = [CABECALHO.format(n_ed=len(ed), n_cl=len(clubes), n_j=len(part), n_g=len(gols), n_c=len(cart), n_tm=n_tm, n_gtm=n_gtm,
                             n_d228=n_d228, n_d228_ogol=len(ogol_d228), n_d228_outro=n_outro,
                             sem_jogos=f"{len(sem)} ({', '.join(sem)})").strip(), "",

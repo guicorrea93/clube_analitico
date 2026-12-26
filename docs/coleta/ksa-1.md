@@ -379,7 +379,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
-- 78 jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228).
+- 78 jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228 e D-245).
 - 19 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Al-Wehda de Meca: -1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Al-Tai: -1 ponto(s) na tabela da RSSSF (punição ou bônus).

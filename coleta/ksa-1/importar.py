@@ -218,7 +218,7 @@ def d228(jogos: list[dict], liga_o: list[dict], r: dict) -> None:
                   and x["data"]), None)
         if o and d1 <= o["data"] <= d2:
             j["data_saida"] = o["data"]
-            j["obs"].append("dia do ogol (a RSSSF dá a rodada " + nota[len("data "):].split(" (")[0] + ")")
+            j["obs"].append(nota[:-1] + "; dia do ogol)")   # D-245 (26/12/2026): o dia do ogol fica, com a nota do intervalo
             n_og += 1
         else:
             j["data_saida"] = None
@@ -227,7 +227,7 @@ def d228(jogos: list[dict], liga_o: list[dict], r: dict) -> None:
             j["obs"].append(nota)
             n_sem += 1
     if n_og:
-        r["obs"].append(f"{n_og} jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228)")
+        r["obs"].append(f"{n_og} jogo(s) da rodada de vários dias da RSSSF com o dia do ogol (D-228 e D-245)")
     if n_sem:
         r["obs"].append(f"{n_sem} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
                         "(a página não dá o dia do jogo; D-228)")
