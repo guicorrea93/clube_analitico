@@ -1084,3 +1084,69 @@ Mais as 189 telas da conferência de texto do RC5-215.
 **Teste:** testar_telas com 1.121 telas, 0 erro:
 - todas as abas das 45 que mudaram (28 recarregadas e 17 novas);
 - duas telas de cada uma das outras 133.
+
+## Agente 1 (26/12/2026): 6º recado da revisão (RC5-336, 335, 094, 299, 300, CHN1-018 e sobras)
+
+**Consertos:**
+- **RC5-336:** com título dividido, só há 3º quando são 2 campeões e nenhum vice (1-1-3). Com 3 ou mais campeões, ou
+  com vice, o clube seguinte já não é o 3º. Vale no gerador (ED.terceiro) e no Pódio (index.html). Nos Destaques
+  da edição, o co-campeão aparece como "campeão" no lugar de "3º colocado" (CE 1992: "Icasa · campeão").
+  - O 3º mudou em 4 edições das 178:
+    - CE 1992 Guarani de Juazeiro e PB 1975 Auto Esporte, os dois do achado;
+    - **BA 1999 Juazeiro e SP 1973 Corinthians**, que a mesma regra pega: 2 campeões e o vice decidido, então o vice
+      ocupa o 3º lugar e o seguinte é o 4º. **Confiram se é isso que vocês querem.**
+  - O RN 1920 segue com o Atlético Potiguar em 3º.
+- **RC5-094:**
+  - A nota de edição não oficial passa pela limpeza das outras notas (era ela que trazia o "(D-178)" do AC e o "(D-176)"
+    do PI).
+  - "decisão do Guilherme" entra nos ids da revisão.
+  - Uma limpeza só de ids (`sem_ids`) vale no fim para toda nota (ED e EDS) e para a dica do jogo sem placar. Ela tira o
+    trecho com o id, dentro ou fora de parênteses, e não tira as fontes (ex.: "(a RSSSF dá o Colón...)" fica).
+  - Nas 178: **0 textos com "D-nn", id de achado, "decisão do Guilherme" ou "revisão"** (antes 313: 121 notas e 58
+    dicas de W.O.).
+  - Parênteses: 237 dicas de jogo sem placar já estavam no ar com o parêntese aberto. É o texto do banco, que vem
+    assim do pacote (ex.: bra-al-1 1983 "placar desconhecido: vitória do CSA (a página diz só quem venceu; ...como o
+    W.O."). É da coleta.
+- **RC5-299:** "Maior goleada fora de casa" só com vitória do visitante. Sem nenhuma, o cartão sai (msr-1).
+- **RC5-300:** quando o ano olhado tem duas edições com rótulos diferentes, a dica mostra só o ano (swe-1 1923
+  "em 1924"; col-2 2020 "em 2021").
+- **CHN1-018:** CHN ligado ao cn.png do acervo. A bandeira entra no site quando a chn-1 subir.
+- **RC5-335, escudos pelo ogol:**
+  - O `baixar_escudos.py` não lia os calendários novos da Ásia e da Oceania, porque o nome do arquivo traz o número da
+    edição no ogol ("calendario_101973_..."), não o ano. Agora lê o ano no título da página. Também lê
+    "calendario_2011-12_...", que fazia o script parar.
+  - Clubes com escudo:
+    - tha-1: 0 → 44 de 54;
+    - aus-1: 0 → 32 de 55;
+    - uzb-1: 0 → 22 de 42;
+    - mas-1: 1 → 30 de 42.
+  - A mesma busca deu escudo a 367 clubes de outras 32 ligas do site, a maioria do Caribe: mtq-1 41, brb-1 29, guf-1
+    28, glp-1 26, grn-1 25, ber-1 20, bra-se-1 19, bra-ma-1 16, blz-1 16, cay-1 16, dma-1 16, gdr-1 15, tca-1 15,
+    bah-1 14, sxm-1 13, vgb-1 13, bon-1 10, tch-1 9, smn-1 8, e 1 a 3 em arg-1, arg-2, arg-copa, ger-1, hun-1, jpn-1,
+    nga-1, nzl-1, nzl-copa, tah-1, tah-2, tah-copa e vin-1.
+  - Conferi as folhas de todos e tirei três errados (agora em ERRADOS): Sportivo Acassuso (veio o do Club Atlético San
+    Isidro), Amical Club (o do Stade Lamentinois) e AS Taravao AC (o do AS Pueu).
+
+**Sobras:**
+- **NZL1-005 e BRAPR1-011:** a busca do ogol quase não achou nada (nzl-1 47 → 48 de 102, tah-1 15 → 16, bra-pr-1
+  igual). Fica pendente: precisa de outra fonte.
+- **SP-028:**
+  - Para mostrar "Red Bull Brasil" de 2015 a 2019, o painel precisa de nome de época, que ele ainda não tem (usa sempre
+    o nome do cadastro). É recurso novo, para uma etapa própria.
+  - Os nomes trocados em clube_nome (União Bandeirante, Internacional-SP) só servem para casar nomes na carga e não
+    aparecem na tela.
+- **BRAMG1-009** (nomes "13 De Maio" e outros, cidade de Hellênico-MG e Ipanema) **e BRC-001** (nota do Igaci 2025):
+  vêm do pacote da coleta. Ficam para a coleta.
+- **A2-029:** pela RECONF de 26/12, o que faltava saiu: o pódio de 1993 já não tem o 3º e as posições repetidas são o
+  formato pedido. Nada a fazer.
+
+**Teste:** testar_telas com 1.716 telas, 0 erro:
+- todas as abas das 80 que mudaram;
+- duas telas de cada uma das outras 98.
+
+Conferido no navegador:
+- os pódios de CE 1992, PB 1975 e SP 1973;
+- os Destaques de CE 1992 e PB 1975;
+- msr-1 sem a goleada fora;
+- as dicas de swe-1 1923 e col-2 2020;
+- as notas de AC 1921 e ES 1956.

@@ -102,7 +102,7 @@ BANDEIRA = {"BRA": "br", "ARG": "ar", "URU": "uy", "CHI": "cl", "COL": "co", "PA
             "AIA": "ai", "ARU": "aw", "ATG": "ag", "BAH": "bs", "BER": "bm", "BLZ": "bz", "BOE": "bq", "BRB": "bb", "CAY": "ky", "DMA": "dm",
             "GLP": "gp", "GRN": "gd", "GUF": "gf", "LCA": "lc", "MSR": "ms", "MTQ": "mq", "SKN": "kn", "SXM": "sx", "TCA": "tc", "VGB": "vg",
             "VIN": "vc", "VIR": "vi", "MTN": "mr", "CGO": "cg", "ZAM": "zm", "GUI": "gn", "BOT": "bw", "DOM": "do", "GUY": "gy", "PUR": "pr",
-            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my"}
+            "NCA": "ni", "LBY": "ly", "TGA": "to", "ASA": "as", "TUV": "tv", "KIR": "ki", "THA": "th", "MAS": "my", "CHN": "cn"}
 CONTINENTE = {"CONMEBOL": "América do Sul", "UEFA": "Europa", "CONCACAF": "América do Norte e Central", "CAF": "África",
               "AFC": "Ásia", "OFC": "Oceania"}
 GRUPO = {"liga": "Ligas", "copa": "Copas", "estadual": "Estaduais"}
@@ -535,7 +535,8 @@ def curiosidades(con: sqlite3.Connection, ed: list[dict], edp: list[dict], part:
     _, (fa, fb), fr = max(((max(r[0], r[2]) / sum(r), k, r) for k, r in h2h.items() if sum(r) >= limiar), key=lambda t: t[0])
     jogos = {
         "goleada": goleada,
-        "fora": jogo(max(partidas, key=lambda x: (x[4] - x[3], x[4], -x[0]))),
+        # só com vitória do visitante (msr-1: 3 jogos, nenhuma; RC5-299)
+        "fora": jogo(max(partidas, key=lambda x: (x[4] - x[3], x[4], -x[0]))) if any(x[4] > x[3] for x in partidas) else None,
         "mais_gols": jogo(min(partidas, key=lambda x: (-(x[3] + x[4]), x[0]))),
         "empates": [jogo(x) for x in sorted(empates) if x[3] == maior_empate],
         "confrontos": [{"a": a, "b": b, "va": r[0], "e": r[1], "vb": r[2]} for (a, b), r in sorted(h2h.items()) if sum(r) == mais_jogado],
@@ -1129,7 +1130,7 @@ FATO_DA_LINHA = re.compile(r"exclu[íi]d|retirou|retirad|desist|fundiu|anulad|li
                            r"perdeu \d+ ponto|reeleit|expuls|abandon|desfiliad|suspens|n[ãa]o compareceu|w\.o\.", re.I)
 COLETA_NA_LINHA = re.compile(r"^(parou em|alcançou|campanha n|soma d|tabela somada|os jogos da matriz|fase nacional entre|play-off europeu: pontos|"
                              r"só na classificação|sem classificação|não há classificação|números d)|pacote", re.I)   # anotação da coleta, não fato
-ID_DA_REVISAO = re.compile(r"\bD-\d+\b|\b[A-Z][A-Z0-9]+-\d{3}\b|\b[Aa]chado\b|revis[ãa]o d[ae] \d")
+ID_DA_REVISAO = re.compile(r"\bD-\d+\b|\b[A-Z][A-Z0-9]+-\d{3}\b|\b[Aa]chado\b|revis[ãa]o d[ae] \d|(?i:decis[ãa]o do guilherme)")
 
 
 def _partes(x: str) -> list[str]:
@@ -1166,9 +1167,28 @@ def nota_da_edicao(obs: str | None) -> str:
     return texto[0].upper() + texto[1:] + "."
 
 
+def sem_ids(x: str | None) -> str | None:
+    """Tira de um texto da tela só os ids e as decisões da revisão (D-49, BRARJ1-010, "decisão do Guilherme"), e não as
+    fontes: vale para as notas montadas fora de nota_da_edicao() ("Sem campeão: ...") e para a dica do jogo sem placar
+    (RC5-094). Sai o pedaço entre ";" que cita o id, dentro ou fora de parênteses (e o parêntese, se esvazia)."""
+    if not x or not ID_DA_REVISAO.search(x):
+        return x
+    x = re.sub(r"(?i)(decis[ãa]o do guilherme)\s*\([^()]*\)", lambda m: m.group(1), x)   # "(22/12/2026)" dentro de outro parêntese
+
+    def limpa_par(m: re.Match) -> str:
+        dentro = [y.strip() for y in m.group(1).split(";") if y.strip() and not ID_DA_REVISAO.search(y)]
+        return " (" + "; ".join(dentro) + ")" if dentro else ""
+
+    while (y := re.sub(r"\s*\(([^()]*)\)", limpa_par, x)) != x:
+        x = y
+    ponto = "." if x.rstrip().endswith(".") else ""
+    texto = "; ".join(p.strip() for p in _partes(x) if p.strip() and not ID_DA_REVISAO.search(p)).rstrip(".")
+    return texto + ponto if texto else ""
+
+
 def nota_nao_oficial(obs: str | None) -> str:
     """Aviso da edição não oficial (D-10): a observação do pacote já começa por "edição não oficial: ..."."""
-    t = (obs or "").strip()
+    t = nota_da_edicao(obs).rstrip(".")   # sem as fontes e os ids da revisão (D-178, "decisão do Guilherme": RC5-094)
     return (t[0].upper() + t[1:] if t.lower().startswith("edição não oficial") else "Edição não oficial: " + (t or "não conta título")).rstrip(".") + "."
 
 
@@ -1206,9 +1226,10 @@ def campeoes(con: sqlite3.Connection) -> list[dict]:
         elif obs and not e["nota"] and not cos:   # campeão sem vice (Polônia 1951, Uruguai 1947): a nota da edição diz por quê (D-31 b)
             e["nota"] = obs.strip()[0].upper() + obs.strip()[1:].rstrip(".") + "."
         resto = [x for x in tabela.get(ed, []) if x not in cos]   # quem vem depois dos co-campeões sobe
-        if cos:   # título dividido (D-07): vice só o oficial; 3º = o primeiro da tabela depois dos campeões e do vice (SCO1-006)
+        if cos:   # título dividido (D-07): vice só o oficial; 3º = o primeiro da tabela depois dos campeões (SCO1-006), e só
+            # com 2 campeões e sem vice (1-1-3); com 3 ou mais campeões, ou com vice, o seguinte já não é o 3º (RC5-336)
             depois = [x for x in resto if x not in (c, v)]
-            if resto and resto[0] == c and depois and (ed, posicao[ed, depois[0]]) not in empatada:
+            if len(cos) == 1 and not v and resto and resto[0] == c and depois and (ed, posicao[ed, depois[0]]) not in empatada:
                 e["terceiro"] = nome(depois[0])
         elif v and len(resto) >= 3 and resto[0] == c and resto[2] != v and (ed, posicao[ed, resto[2]]) not in empatada:   # 3º só com vice e com o campeão em 1º na tabela (Polônia 1951: o Ruch, 6º)
             e["terceiro"] = nome(resto[2])
@@ -2260,7 +2281,7 @@ function corridaPosicoes(id, medalhas) {
     const cards = [
       cartao('Maior goleada', jogo(g), nomeJogo(g) + (g.tb.length ? '<br>também por ' + Math.abs(g.gm - g.gv) + ' gols: ' +
         g.tb.map(j => esc(j.m) + ' ' + j.gm + ' × ' + j.gv + ' ' + esc(j.v) + ' (' + j.ano + ')').join(', ') : '')),
-      cartao('Maior goleada fora de casa', jogo(JG.fora), nomeJogo(JG.fora)),
+      JG.fora && cartao('Maior goleada fora de casa', jogo(JG.fora), nomeJogo(JG.fora)),
       cartao('Jogo com mais gols', jogo(JG.mais_gols), nomeJogo(JG.mais_gols) + ' · <b>' + (JG.mais_gols.gm + JG.mais_gols.gv) + ' gols</b>'),
       cartao('Empate com mais gols', jogo(JG.empates[0]), JG.empates.map(nomeJogo).join('<br>')),
       JG.confrontos[0].va + JG.confrontos[0].e + JG.confrontos[0].vb > 1 && cartao('Confronto mais repetido', '<div class="cu-um"><b>' + fmtN(JG.confrontos[0].va + JG.confrontos[0].e + JG.confrontos[0].vb) + '</b><span>jogos entre os mesmos dois clubes</span></div>' +
@@ -2408,7 +2429,7 @@ function corridaPosicoes(id, medalhas) {
     const cos = (e.co || []).map(n => tp.find(r => r[0] === n)).filter(Boolean), co = cos.length > 0, resto = tp.filter(r => !cos.includes(r)), med = new Map(resto.slice(0, 3).map((r, k) => [r[0], k + 1]));
     for (const r of cos) med.set(r[0], 1);
     // vice só o oficial (e.cov); sem ele, o degrau 2 fica vazio e o próximo da tabela é o 3º (D-07, SCO1-006)
-    const coV = co && e.cov ? ach(e.cov) : null, co3 = co ? resto.slice(1).find(r => r[0] !== e.cov) : null;
+    const coV = co && e.cov ? ach(e.cov) : null, co3 = co && cos.length === 1 && !e.cov ? resto.slice(1).find(r => r[0] !== e.cov) : null;   // 3º só no 1-1-3 (RC5-336)
     if (co) { med.clear(); for (const r of cos) med.set(r[0], 1); if (resto[0]) med.set(resto[0][0], 1); if (coV) med.set(coV[0], 2); if (co3) med.set(co3[0], 3); }
     // 3º dividido (A2 1993: 14 clubes em 3º): ninguém no degrau 3 (A2-029)
     const t3div = tp[2] && tp[2][1] != null && tp.filter(r => r[1] === tp[2][1]).length > 1;
@@ -2490,7 +2511,9 @@ function corridaPosicoes(id, medalhas) {
     const dois = (longo, curto) => '<span class="longo">' + longo + '</span><span class="curto">' + curto + '</span>';
     // o ano olhado no formato da edição da competição naquele ano (hai-1 2024 Spécial: '2024'; RC5-214); sem edição
     // naquele ano, no formato da edição aberta (2011 -> 2011/12 na liga de temporada cruzada)
-    const rotAno = {}; EDS.forEach(x => { if (!(x.ano in rotAno)) rotAno[x.ano] = String(anoT(x)).split(' ')[0]; });
+    // ano com duas edições de rótulos diferentes (swe-1 1924 e 1924/25, col-2 2021-I e 2021-II): só o ano (RC5-300)
+    const rotAno = {}; EDS.forEach(x => { const r = String(anoT(x)).split(' ')[0];
+      rotAno[x.ano] = !(x.ano in rotAno) || rotAno[x.ano] === r ? r : String(x.ano); });
     const rotA = a => rotAno[a] || ((e.t || '').includes('/') ? a + '/' + String(a + 1).slice(2) : a);
     const seta = (de, x) => { const v = de ? x.veio : x.foi, a = rotA(de ? x.aV : x.aF);
       return !de && x.semAc ? '<span class="mv" title="jogou a ' + NV(v) + ' em ' + a + '; a fonte não dá acesso nesta edição">' + NV(v) + '</span>'
@@ -2542,7 +2565,8 @@ function corridaPosicoes(id, medalhas) {
     const casa = J.length ? lado('m') : null, fora = J.length ? lado('v') : null;
     const ladoCard = (rot, x, onde) => cartao(rot, um(x.c, x.pts, 'pontos ' + onde + ' em ' + x.j + ' jogos'),
       '<b>' + esc(nE(x.c)) + '</b> · ' + x.v + ' V · ' + x.e + ' E · ' + x.d + ' D · ' + pct(x.ap) + ' de aproveitamento');
-    const colocado = r => (e.sc && e.mata) || r[1] == null ? '' : ' · ' + r[1] + 'º colocado';   // copa sem campeão: sem "1º colocado" (ARGCOPA-002)
+    const iR = IDX[e.id], dividido = ED[iR] && (ED[iR].co || []).length;   // título dividido: o co-campeão é "campeão", não "3º colocado" (RC5-336)
+    const colocado = r => (e.sc && e.mata) || r[1] == null ? '' : dividido && medalha(iR, r[0]) === 'ouro' ? ' · campeão' : ' · ' + r[1] + 'º colocado';   // copa sem campeão: sem "1º colocado" (ARGCOPA-002)
     const cards = [
       ataque && cartao('Melhor ataque', um(ataque[0], ataque[6], 'gols em ' + ataque[2] + ' jogos'), '<b>' + esc(nE(ataque[0])) + '</b>' + colocado(ataque)),
       defesa && cartao('Melhor defesa', um(defesa[0], defesa[7], 'gols sofridos em ' + defesa[2] + ' jogos'), '<b>' + esc(nE(defesa[0])) + '</b> · ' + dec(defesa[7] / defesa[2]) + ' por jogo'),
@@ -3389,6 +3413,12 @@ def calcular(slug: str) -> dict:
         con.close()
     if len(eds) != len(edp) or len(det) != len(edp):   # o painel liga ED, EDP e EDS pelo índice (PN4-001: medalhas deslocadas)
         raise SystemExit(f"{slug}: ED {len(eds)}, EDP {len(edp)} e EDS {len(det)} edições; deviam ser iguais")
+    for x in eds + det:   # ids da revisão fora da tela (RC5-094)
+        if x.get("nota"):
+            x["nota"] = sem_ids(x["nota"])
+        for r in x.get("sp") or []:
+            if len(r) > 4 and r[4]:
+                r[4] = sem_ids(r[4])
     tx, conf = textos(slug, eds, edp, part, jogos, total_gols, det, artc)
     # quanto dos gols de cada clube tem autor registrado (o cartão "Maior artilheiro" só aparece com 80% ou mais)
     artcob = {c: round(sum(n for _, n, *_ in todos_art.get(c, [])) / max(1, sum(cjv["gp"].get(c, []))), 2) for c in part}

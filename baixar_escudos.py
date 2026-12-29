@@ -45,6 +45,9 @@ OGOL_IMG = "https://cdn-img.staticzz.com/img/"
 # escudo achado que não é do clube na época em que jogou (revisão CL-023): o --ogol não volta a pô-lo
 # escudo de outro clube que a busca automática (--ogol) achava: fica sem escudo (melhor que o errado) até achar o próprio
 ERRADOS = {"Espírito Santo FC",            # era "Rive A.C.": escudo do Gálatas/Rive, nomes posteriores (CL-023)
+           "Sportivo Acassuso",            # ogol: escudo do Club Atlético San Isidro (26/12)
+           "Amical Club",                  # ogol: escudo do Stade Lamentinois (26/12)
+           "AS Taravao AC",                # ogol: escudo do AS Pueu (26/12)
            "Sanjoanense",                  # a de SP, com o da AD Sanjoanense de Portugal (CL4-030)
            "Universidad",                  # Honduras, com o do UCR da Costa Rica (CL4-031)
            "São Caetano EC",               # escudo do São Caetano futsal (CL4-034)
@@ -494,6 +497,18 @@ def competicoes(f: Path, r: dict, comps: dict[str, set]) -> None:
     comps.setdefault(r["clube"], set()).update({slug, "bra"} if slug.startswith("bra-") else {slug})
 
 
+def ano_calendario(f: str) -> int | None:
+    """Ano do calendário do ogol: no nome ("calendario_2011_...", "calendario_2011-12_...": o ano de início) ou, quando o
+    nome traz o número da edição no ogol ("calendario_101973_101973_p1.html", Ásia e Oceania), no título da página
+    ("Calendário Liga Tailândia 2016 :: ...")."""
+    tok = Path(f).name.split("_")[1]
+    if re.fullmatch(r"\d{4}(-\d{2,4})?", tok):
+        return int(tok[:4])
+    with open(f, encoding="utf-8", errors="ignore") as h:
+        m = re.search(r"<title>[^<]*?((?:18|19|20)\d\d)(?!\d)", h.read(20000))
+    return int(m.group(1)) if m else None
+
+
 def descobrir_ogol() -> None:
     """Escudo do ogol para os clubes dos pacotes de coleta que não têm escudo (nem página na lista à mão)."""
     import csv
@@ -514,7 +529,9 @@ def descobrir_ogol() -> None:
     arquivos = lidos("ogol", varrer("ogol*", 0, "calendario_", ".html"), imgs_ogol)
     com_pasta = {pasta(f) for f in arquivos}
     for f, pares in arquivos.items():
-        ano = int(Path(f).name.split("_")[1])
+        ano = ano_calendario(f)
+        if ano is None:
+            continue
         for nome_o, img in pares:
             donos = {c for a1, a2, c in ogol.get(nome_o, []) if a1 <= ano <= a2 and da_competicao(pasta(f), comps.get(c, set()), com_pasta)}
             if len(donos) == 1:
