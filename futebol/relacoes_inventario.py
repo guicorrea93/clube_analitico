@@ -762,6 +762,29 @@ PARTES = {"BRA": [
      "Campeonato da era amadora da DPR Korea FA. O pacote prk-1 e a RSSSF contam os campeões dele de 1985 a 2009 no "
      "campeonato norte-coreano. 1984 e as edições anteriores ficam de fora.", True),
 ],
+    # CAF, bloco 1 (29/12/2026): antecessoras que os pacotes contam no campeonato nacional
+    "MAR": [
+    ("", "Championnat du Maroc (LMFA)", "Botola Pro",
+     "É o campeonato do Marrocos da era colonial (USFSA/FMSA de 1915/16 a 1921/22 e LMFA até 1954/55), cujos 39 "
+     "títulos a FRMF conta no palmarès desde 1916 (porta-voz da FRMF, TelQuel 20/05/2015), como a RSSSF e o pacote "
+     "mar-1.", True),
+],
+    "TUN": [
+    ("", "Championnat de Tunisie (LTFA)", "Ligue Professionnelle 1",
+     "É o campeonato da Tunísia da LTFA (1921/22 a 1954/55), cujos títulos entram na contagem oficial usada no país (o"
+     " 34º título do Espérance em 2024/25 só fecha com o de 1941/42), na RSSSF, na Wikipédia e no pacote tun-1.", True),
+    ("", "Championnat de Tunisie (USFSA)", "Ligue Professionnelle 1",
+     "É o campeonato da Tunísia do comitê da USFSA (1907 a 1920/21), que a Wikipédia e o pacote tun-1 contam como os "
+     "primeiros títulos do campeonato tunisiano (a RSSSF conta só desde 1921).", True),
+],
+    "RSA": [
+    ("", "National Soccer League", "South African Premiership",
+     "É o campeonato sul-africano de 1985 a 1995: a RSSSF (55 títulos desde 1971), a imprensa e o pacote rsa-1 contam "
+     "os títulos da NSL na mesma linha da PSL (decisão do Guilherme de 24/11).", True),
+    ("", "National Professional Soccer League", "South African Premiership",
+     "É o campeonato sul-africano de 1971 a 1984: a RSSSF, a imprensa e o pacote rsa-1 contam os títulos da NPSL na "
+     "mesma linha da NSL e da PSL (decisão do Guilherme de 24/11).", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai

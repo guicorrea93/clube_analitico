@@ -306,6 +306,28 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** Falta a revisão das dúvidas.
+- Frentes (workflow `docs/inventario/workflow-caf-bloco1.js`, 8 buscas e 1 conferência): as continentais e internacionais
+  da CAF (com as regionais e as da era colonial: Championnat e Coupe d'Afrique du Nord, Coupe de l'A.O.F. e da A.E.F.);
+  Egito e Sudão; Marrocos; Argélia e Tunísia; África do Sul; Tanzânia e Zanzibar; Angola e RD Congo; Mali, Costa do
+  Marfim e Nigéria, na ordem do ranking de 5 anos da CAF (seção 3 de `coleta/comum-africa/COMECE-AQUI.md`). O bloco 2
+  fica com as posições 13 a 27 (Líbia a Essuatíni) e o bloco 3 com as 28 a 54 (Burkina Faso a Seicheles).
+- Regras próprias: na África a pirâmide da federação entra mesmo amadora; na era colonial, os campeonatos da colônia
+  entram no país de hoje (as ligas regionais francesas, os provinciais portugueses), e os que juntavam países de hoje vão
+  com pais CAF; Zanzibar (ZAN) entra; Reunião e Mayotte ficam de fora; as ligas do apartheid entram como linhas
+  próprias, com a nota de que o pacote rsa-1 não as conta (decisão de 24/11 da coleta).
+- 8 arquivos: `caf`, `egy-sdn`, `mar`, `alg-tun`, `rsa`, `tan-zan`, `ang-cod` e `oeste` (249 linhas). Por país
+  (competições / partes): CAF 22/0, Egito 15/0, Sudão 8/0, Marrocos 12/1, Argélia 27/0, Tunísia 19/2, África do Sul
+  38/2, Tanzânia 11/0, Zanzibar 4/0, Angola 27/0, RD Congo 25/0, Mali 16/0, Costa do Marfim 10/0, Nigéria 10/0. As 12
+  ligas principais ganharam o slug do pacote.
+- O montador ganhou os 54 países da CAF e Zanzibar e a página `inventario-caf.html` (0,6 MB). Total do inventário: 4.404
+  linhas, com 4.047 competições e 357 partes.
+- Decisões da junção, a conferência e as 122 dúvidas (105 das frentes, 10 da conferência e 7 de formato) em `duvidas.md`,
+  "Etapa 6, CAF, bloco 1".
+
+**Próximo passo:** a revisão das dúvidas do bloco 1 da CAF (um revisor e um aplicador por frente, como na AFC); depois, o
+bloco 2 da CAF.
+
 **Etapa 5 (AFC) FECHADA em 29/12/2026.** Os 47 países e as continentais, em 3 blocos com revisão: 557 competições e 37
 partes (página `inventario-afc.html`, 1,7 MB). Total do inventário: 3.803 competições e 352 partes.
 
@@ -331,10 +353,6 @@ bloco.
   (Líbano, Butão, Iêmen), a Nepal Super League (franquias de empresa) e as ligas sem acesso; a Brunei Premier League virou
   parte da Brunei Super League (só 2002-2011); as ligas principais de Bangladesh e de Mianmar ganharam os nomes novos.
   Nenhuma ABERTA.
-
-**Próximo passo:** a etapa 6, a África (CAF), em blocos pelo ranking (seção 3 de `coleta/comum-africa/COMECE-AQUI.md`),
-como na Ásia, com o recado das Éliminatoires da zona Océan Indien. O montador ainda não tem os países da CAF: acrescente-os
-em `PAISES`, `PREPOSICAO` e `CONFEDERACAO` de `futebol/montar_inventario.py`, como foi feito com a AFC.
 
 **Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** No GitHub: c0beac43f (a revisão: a1f46fbb6). A revisão das dúvidas está descrita no fim deste
 bloco.

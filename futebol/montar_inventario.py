@@ -83,7 +83,20 @@ PAISES = {"MUNDO": "Mundo (globais e intercontinentais)", "CONMEBOL": "América 
           "TPE": "Taipé Chinesa", "SYR": "Síria", "MYA": "Mianmar", "MNG": "Mongólia", "BHU": "Butão",
           "PRK": "Coreia do Norte", "MDV": "Maldivas", "PLE": "Palestina", "BRU": "Brunei", "LAO": "Laos", "MAC": "Macau",
           "AFG": "Afeganistão", "NEP": "Nepal", "TLS": "Timor-Leste", "SRI": "Sri Lanka", "YEM": "Iêmen",
-          "PAK": "Paquistão", "GUM": "Guam", "NMI": "Ilhas Marianas do Norte"}
+          "PAK": "Paquistão", "GUM": "Guam", "NMI": "Ilhas Marianas do Norte",
+          # CAF, pelo ranking de 5 anos da CAF 2026-27, com o ranking FIFA de 18/11/2026 nos empates e nos sem ponto
+          # (coleta/comum-africa/COMECE-AQUI.md, 3); Zanzibar (membro associado) logo depois da Tanzânia
+          "CAF": "África (continentais e internacionais)",
+          "EGY": "Egito", "MAR": "Marrocos", "ALG": "Argélia", "RSA": "África do Sul", "TAN": "Tanzânia",
+          "ZAN": "Zanzibar", "TUN": "Tunísia", "ANG": "Angola", "COD": "RD Congo", "SDN": "Sudão", "MLI": "Mali",
+          "CIV": "Costa do Marfim", "NGA": "Nigéria", "LBY": "Líbia", "CGO": "Congo", "ZAM": "Zâmbia", "GHA": "Gana",
+          "GUI": "Guiné", "MTN": "Mauritânia", "BOT": "Botsuana", "SEN": "Senegal", "CMR": "Camarões", "KEN": "Quênia",
+          "UGA": "Uganda", "MOZ": "Moçambique", "TOG": "Togo", "NIG": "Níger", "SWZ": "Essuatíni", "BFA": "Burkina Faso",
+          "CPV": "Cabo Verde", "BEN": "Benin", "GAB": "Gabão", "COM": "Comores", "GAM": "Gâmbia",
+          "EQG": "Guiné Equatorial", "MAD": "Madagascar", "GNB": "Guiné-Bissau", "RWA": "Ruanda", "ZIM": "Zimbábue",
+          "NAM": "Namíbia", "MWI": "Malawi", "SLE": "Serra Leoa", "BDI": "Burundi", "LBR": "Libéria", "ETH": "Etiópia",
+          "LES": "Lesoto", "CTA": "República Centro-Africana", "SSD": "Sudão do Sul", "MRI": "Maurício", "CHA": "Chade",
+          "ERI": "Eritreia", "STP": "São Tomé e Príncipe", "DJI": "Djibuti", "SOM": "Somália", "SEY": "Seicheles"}
 # a preposição do título ("Províncias da Argentina", "Estados do Brasil", "Distritos de Portugal"); o padrão é "do"
 PREPOSICAO = {"ARG": "da", "COL": "da", "VEN": "da", "BOL": "da",
               "ENG": "da", "ITA": "da", "ESP": "da", "GER": "da", "GDR": "da", "FRA": "da", "BEL": "da", "HOL": "da",
@@ -105,14 +118,20 @@ PREPOSICAO = {"ARG": "da", "COL": "da", "VEN": "da", "BOL": "da",
               "KSA": "da", "KOR": "da", "UAE": "dos", "THA": "da", "MAS": "da", "AUS": "da", "CHN": "da", "JOR": "da",
               "SGP": "de", "IDN": "da", "OMA": "de", "HKG": "de", "IND": "da", "BAN": "de", "PHI": "das", "TPE": "de",
               "SYR": "da", "MYA": "de", "MNG": "da", "PRK": "da", "MDV": "das", "PLE": "da", "BRU": "de", "MAC": "de",
-              "TLS": "de", "GUM": "de", "NMI": "das"}
+              "TLS": "de", "GUM": "de", "NMI": "das",
+              "MAR": "de", "ALG": "da", "RSA": "da", "TAN": "da", "ZAN": "de", "TUN": "da", "ANG": "de", "COD": "da",
+              "CIV": "da", "NGA": "da", "LBY": "da", "ZAM": "da", "GHA": "de", "GUI": "da", "MTN": "da", "BOT": "de",
+              "CMR": "de", "UGA": "de", "MOZ": "de", "SWZ": "de", "BFA": "de", "CPV": "de", "COM": "das", "GAM": "da",
+              "EQG": "da", "MAD": "de", "GNB": "da", "RWA": "de", "NAM": "da", "SLE": "de", "LBR": "da", "ETH": "da",
+              "CTA": "da", "MRI": "de", "ERI": "da", "STP": "de", "DJI": "de", "SOM": "da", "SEY": "das"}
 CONFEDERACAO = {"MUNDO": "MUNDO", "CONMEBOL": "CONMEBOL", "BRA": "CONMEBOL", "ARG": "CONMEBOL", "COL": "CONMEBOL",
                 "URU": "CONMEBOL", "ECU": "CONMEBOL", "PAR": "CONMEBOL", "VEN": "CONMEBOL", "CHI": "CONMEBOL",
                 "PER": "CONMEBOL", "BOL": "CONMEBOL",
                 **{p: "UEFA" for p in ("UEFA", "ENG", "ITA", "ESP", "GER", "GDR", "SAA", "FRA", "POR", "BEL", "NED", "TUR", "GRE", "CZE", "TCH", "POL", "NOR", "DEN", "CYP", "SUI", "AUT", "HUN", "CRO", "SWE", "SCO", "ROU", "UKR", "AZE", "ISR", "SVN", "SVK", "BUL", "SRB", "YUG", "RUS", "URS", "ISL", "IRL", "ARM", "LVA", "BIH", "KVX", "FIN", "KAZ", "LIE", "MDA", "FRO", "ALB", "MKD", "BLR", "LTU", "GIB", "AND", "MLT", "EST", "GEO", "NIR", "LUX", "MNE", "WAL", "SMR")},
                 **{p: "OFC" for p in ("OFC", "NZL", "SOL", "FIJ", "NCL", "TAH", "VAN", "PNG", "COK", "SAM", "ASA", "TGA", "TUV", "KIR")},
                 **{p: "CONCACAF" for p in ("CONCACAF", "MEX", "USA", "CAN", "PAN", "CRC", "JAM", "HON", "CUW", "ANT", "HAI", "GUA", "SLV", "TRI", "SUR", "NCA", "DOM", "GUY", "SKN", "PUR", "CUB", "LCA", "ATG", "VIN", "GRN", "BER", "BRB", "MSR", "BLZ", "ARU", "DMA", "CAY", "TCA", "VIR", "BAH", "VGB", "AIA", "GUF", "GLP", "MTQ", "SXM", "SMN", "BON")},
-                **{p: "AFC" for p in ("AFC", "KSA", "JPN", "KOR", "UAE", "IRN", "QAT", "THA", "MAS", "AUS", "UZB", "CHN", "IRQ", "JOR", "VIE", "SGP", "IDN", "CAM", "OMA", "KUW", "BHR", "TKM", "HKG", "LIB", "IND", "KGZ", "TJK", "BAN", "PHI", "TPE", "SYR", "MYA", "MNG", "BHU", "PRK", "MDV", "PLE", "BRU", "LAO", "MAC", "AFG", "NEP", "TLS", "SRI", "YEM", "PAK", "GUM", "NMI")}}
+                **{p: "AFC" for p in ("AFC", "KSA", "JPN", "KOR", "UAE", "IRN", "QAT", "THA", "MAS", "AUS", "UZB", "CHN", "IRQ", "JOR", "VIE", "SGP", "IDN", "CAM", "OMA", "KUW", "BHR", "TKM", "HKG", "LIB", "IND", "KGZ", "TJK", "BAN", "PHI", "TPE", "SYR", "MYA", "MNG", "BHU", "PRK", "MDV", "PLE", "BRU", "LAO", "MAC", "AFG", "NEP", "TLS", "SRI", "YEM", "PAK", "GUM", "NMI")},
+                **{p: "CAF" for p in ("CAF", "EGY", "MAR", "ALG", "RSA", "TAN", "ZAN", "TUN", "ANG", "COD", "SDN", "MLI", "CIV", "NGA", "LBY", "CGO", "ZAM", "GHA", "GUI", "MTN", "BOT", "SEN", "CMR", "KEN", "UGA", "MOZ", "TOG", "NIG", "SWZ", "BFA", "CPV", "BEN", "GAB", "COM", "GAM", "EQG", "MAD", "GNB", "RWA", "ZIM", "NAM", "MWI", "SLE", "BDI", "LBR", "ETH", "LES", "CTA", "SSD", "MRI", "CHA", "ERI", "STP", "DJI", "SOM", "SEY")}}
 CONF_NOME = {"MUNDO": "Mundo", "CONMEBOL": "CONMEBOL (América do Sul)", "UEFA": "UEFA (Europa)", "CONCACAF": "CONCACAF (Américas do Norte e Central, Caribe)",
              "AFC": "AFC (Ásia)", "CAF": "CAF (África)", "OFC": "OFC (Oceania)"}
 ESCOPOS = ["global", "intercontinental", "continental", "internacional", "nacional", "regional", "estadual", "local"]

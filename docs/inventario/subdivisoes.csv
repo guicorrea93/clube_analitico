@@ -722,3 +722,80 @@ BRU;BM;Brunei-Muara;distrito
 BRU;BE;Belait;distrito
 BRU;TU;Tutong;distrito
 BRU;TE;Temburong;distrito
+EGY;C;Cairo;governorado
+EGY;ALX;Alexandria;governorado
+EGY;CANAL;Zona do Canal de Suez;zona
+EGY;BAHARY;Zona Bahary;zona
+SDN;KH;Cartum;estado
+ALG;LAFA;Liga de Argel;liga
+ALG;LOFA;Liga de Orã;liga
+ALG;LCFA;Liga de Constantine;liga
+ALG;LRALG;Liga Regional de Argel;região
+ALG;LRBLI;Liga Regional de Blida;região
+ALG;LRORA;Liga Regional de Orã;região
+ALG;LRSAI;Liga Regional de Saïda;região
+ALG;LRBEC;Liga Regional de Béchar;região
+ALG;LRCON;Liga Regional de Constantine;região
+ALG;LRANN;Liga Regional de Annaba;região
+ALG;LRBAT;Liga Regional de Batna;região
+ALG;LROUA;Liga Regional de Ouargla;região
+TUN;LRTUN;Liga Regional de Túnis;região
+TUN;LRNAB;Liga Regional de Nabeul;região
+TUN;LRSOU;Liga Regional de Sousse;região
+TUN;LRMON;Liga Regional de Monastir;região
+TUN;LRBIZ;Liga Regional de Bizerte;região
+TUN;LRSFA;Liga Regional de Sfax;região
+TUN;LRGAB;Liga Regional de Gabès;região
+TUN;LRKAI;Liga Regional de Kairouan;região
+TUN;LRSBZ;Liga Regional de Sidi Bouzid;região
+TUN;LRKEF;Liga Regional de Le Kef;região
+TUN;LRMED;Liga Regional de Médenine;região
+TUN;LRGAF;Liga Regional de Gafsa;região
+RSA;WPR;Western Province;província
+RSA;TVL;Transvaal;província
+RSA;KZN;Natal;província
+RSA;GRW;Griqualand West;província
+RSA;BOR;Border;província
+RSA;FS;Estado Livre de Orange;província
+RSA;EPR;Eastern Province;província
+TAN;02;Dar es Salaam;região
+ANG;LUA;Luanda;província
+ANG;BGU;Benguela;província
+ANG;BGO;Bengo;província
+ANG;BIE;Bié;província
+ANG;CAB;Cabinda;província
+ANG;CCU;Cuando Cubango;província
+ANG;CNO;Cuanza Norte;província
+ANG;CUS;Cuanza Sul;província
+ANG;CNN;Cunene;província
+ANG;HUA;Huambo;província
+ANG;HUI;Huíla;província
+ANG;LNO;Lunda Norte;província
+ANG;LSU;Lunda Sul;província
+ANG;MAL;Malanje;província
+ANG;MOX;Moxico;província
+ANG;NAM;Namibe;província
+ANG;UIG;Uíge;província
+ANG;ZAI;Zaire;província
+COD;KN;Kinshasa;província
+COD;KA;Katanga;província
+COD;BC;Kongo Central;província
+COD;BN;Bandundu;província
+COD;EQ;Équateur;província
+COD;KW;Kasaï Ocidental;província
+COD;KE;Kasaï Oriental;província
+COD;MA;Maniema;província
+COD;NK;Kivu do Norte;província
+COD;SK;Kivu do Sul;província
+COD;OR;Província Oriental;província
+MLI;BKO;Distrito de Bamako;distrito
+MLI;1;Kayes;região
+MLI;2;Koulikoro;região
+MLI;3;Sikasso;região
+MLI;4;Ségou;região
+MLI;5;Mopti;região
+MLI;6;Tombouctou;região
+MLI;7;Gao;região
+MLI;8;Kidal;região
+CIV;AB;Distrito de Abidjan;distrito
+NGA;LA;Lagos;estado
