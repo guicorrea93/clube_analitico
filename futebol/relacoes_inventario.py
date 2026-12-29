@@ -705,6 +705,60 @@ PARTES = {"BRA": [
      "Liga semiprofissional da PSSI de 1979/80 a 1993/94; o pacote idn-1 e a RSSSF a contam como o mesmo campeonato "
      "indonésio (a Perserikatan, que corria em paralelo, fica de fora da contagem).", True),
 ],
+    # AFC, bloco 3 (29/12/2026): antecessoras que os pacotes contam no campeonato nacional
+    "IND": [
+    ("", "National Football League", "Indian Super League",
+     "Liga nacional da AIFF de 1996/97 a 2006/07, a primeira liga do país. Não houve unificação oficial, mas o pacote "
+     "ind-1 conta as 11 edições dela no Campeonato Indiano.", True),
+],
+    "BAN": [
+    ("DHA", "Dhaka Premier Division League", "Bangladesh Premier League",
+     "Liga de Dhaka que foi o 1º nível do país de 1993 a 2004-05. A contagem oficial de 69 títulos e o pacote ban-1 "
+     "somam essas edições ao campeonato bengali.", True, ""),
+],
+    "PAK": [
+    ("", "National Football Championship", "Pakistan Premier League",
+     "Campeonato nacional em sede única de 1948 a 2003, antes da liga. O pacote pak-1 conta as 49 edições da RSSSF "
+     "como parte 2 do Campeonato Paquistanês, inclusive as 4 que a PFF não reconhece. Não há unificação oficial da "
+     "PFF.", True),
+],
+    "AFG": [
+    ("", "Afghan Premier League", "Afghanistan Champions League",
+     "Liga de franquias da AFF de 2012 a 2020, antecessora da Champions League. O pacote afg-1 e a lista da RSSSF "
+     "contam as 9 edições dela no campeonato afegão.", True),
+],
+    "MYA": [
+    ("", "Myanmar Premier League", "Myanmar National League",
+     "Liga dos clubes de Yangon que foi o 1º nível de 1995/96 a 2008/09, antes da MNL. O pacote mya-1 e a RSSSF a "
+     "contam como o mesmo Campeonato Birmanês.", True),
+],
+    "BRU": [
+    ("", "Brunei National Championship", "Brunei Super League",
+     "Playoff entre os campeões dos quatro distritos, da BAFA, de 1984 a 1993, que dava o título do país. O pacote "
+     "bru-1 e a RSSSF contam os campeões dele no Campeonato Bruneano.", True),
+],
+    "TPE": [
+    ("", "Enterprise Football League", "Taiwan Football Premier League",
+     "National Football League e depois Enterprise Football League, da CTFA, o topo de 1983 a 2008. O pacote tpe-1 e a"
+     " lista de campeões da RSSSF a contam como o mesmo campeonato. Não há unificação oficial.", True),
+    ("", "Intercity Football League", "Taiwan Football Premier League",
+     "Liga da CTFA que foi o topo de 2009 a 2015/16 (City A-League e National Urban League), antes da TFPL. O pacote "
+     "tpe-1 e a RSSSF contam essas edições no campeonato. As de 2007 e 2008, jogadas ao lado da Enterprise, ficam de "
+     "fora.", True),
+],
+    "MNG": [
+    ("", "Mongolian National Championship", "Mongolian National Premier League",
+     "Campeonato nacional em mata-mata de 1955 a 1995, antes da MFF League. O pacote mng-1 e a RSSSF contam os "
+     "campeões dele no mesmo campeonato mongol.", True),
+],
+    "PRK": [
+    ("", "Highest Class Football League", "DPR Korea Premier Football League",
+     "Liga de pontos corridos da DPR Korea FA de 2010 a 2017, antes da Premier Football League. O pacote prk-1 e a "
+     "RSSSF a contam como o mesmo campeonato norte-coreano.", True),
+    ("", "Technical Innovation Contest", "DPR Korea Premier Football League",
+     "Campeonato da era amadora da DPR Korea FA. O pacote prk-1 e a RSSSF contam os campeões dele de 1985 a 2009 no "
+     "campeonato norte-coreano. 1984 e as edições anteriores ficam de fora.", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai

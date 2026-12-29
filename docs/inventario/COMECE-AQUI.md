@@ -306,7 +306,25 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** No GitHub: c0beac43f. A revisão das dúvidas está descrita no fim deste
+**Etapa 5 (AFC), bloco 3: feito em 29/12/2026.** Falta a revisão das dúvidas. Com ela, a Ásia fica fechada.
+- Frentes (workflow `docs/inventario/workflow-afc-bloco3.js`, 7 buscas e 1 conferência), os 25 países das posições 23 em
+  diante: Índia; Bangladesh e Paquistão; Butão, Maldivas, Nepal e Sri Lanka; Quirguistão, Tajiquistão e Afeganistão
+  (com a regra da era soviética); Líbano, Síria, Palestina e Iêmen; Filipinas, Mianmar, Brunei, Laos e Timor-Leste;
+  Taipé Chinesa, Mongólia, Coreia do Norte, Macau, Guam e Marianas do Norte.
+- 7 arquivos: `ind`, `ban-pak`, `sul-asia`, `asia-central`, `oriente-medio`, `sudeste` e `leste` (248 linhas). Por país
+  (competições / partes): Índia 16/2, Bangladesh 15/1, Paquistão 6/1, Butão 9/0, Maldivas 12/0, Nepal 9/0, Sri Lanka 10/0,
+  Quirguistão 7/0, Tajiquistão 8/0, Afeganistão 6/1, Líbano 10/0, Síria 9/0, Palestina 16/0, Iêmen 13/0, Filipinas 14/0,
+  Mianmar 10/1, Brunei 10/1, Laos 4/0, Timor-Leste 14/0, Taipé Chinesa 7/2, Mongólia 9/1, Coreia do Norte 7/2, Macau 6/0,
+  Guam 6/0, Marianas do Norte 2/0. As 25 ligas principais ganharam o slug do pacote (na Palestina, ver a dúvida).
+- Total do inventário: 4.171 linhas, com 3.820 competições e 351 partes. A AFC tem os 47 países, com 574 competições e 36
+  partes; a página dela tem 1,7 MB.
+- Decisões da junção, a conferência e as 136 dúvidas (110 das frentes, 14 da conferência e 12 de formato) em
+  `duvidas.md`, "Etapa 5, AFC, bloco 3".
+
+**Próximo passo:** a revisão das dúvidas do bloco 3 da AFC (um revisor e um aplicador por frente, como nos blocos 1 e 2);
+depois, a África (CAF), com o recado das Éliminatoires da zona Océan Indien.
+
+**Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** No GitHub: c0beac43f (a revisão: a1f46fbb6). A revisão das dúvidas está descrita no fim deste
 bloco.
 - Frentes (workflow `docs/inventario/workflow-afc-bloco2.js`, 7 buscas e 1 conferência), as posições 9 a 22 do ranking:
   Austrália; China e Hong Kong; Uzbequistão e Turcomenistão; Iraque e Jordânia; Vietnã e Camboja; Singapura e Indonésia;
@@ -330,9 +348,6 @@ bloco.
   Uzbequistão, Turcomenistão, Hong Kong), as ligas sem acesso da capital australiana e do Território do Norte, a liga de
   Xangai (de estrangeiros, regra 4) e torneios de convite ou comemorativos; as 14 ligas das viloyats viraram uma linha
   regional. Ficou 1 ABERTA (início da Northern Championship da Tasmânia).
-
-**Próximo passo:** o bloco 3 (recado: em Brunei, não listar a Borneo Cup nem a Sultan of Selangor Cup); depois, a África (CAF), com o recado
-das Éliminatoires da zona Océan Indien.
 
 **Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** No GitHub: 203ca9fed (a revisão: f9f1b40a7). A revisão das dúvidas está descrita no fim deste
 bloco.
