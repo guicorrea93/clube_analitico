@@ -28,6 +28,7 @@ import clubes_sp2  # noqa: E402
 import gols as gols_rsssf  # noqa: E402
 import rsssf_sp2  # noqa: E402
 import wiki  # noqa: E402
+import datas_corrigidas  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from observacao import penaltis_nomeados, separar_notas  # noqa: E402
 from rsssf_sp2 import rsssf  # noqa: E402
@@ -1038,6 +1039,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     if len({p.fase for p in partidas}) == 1 and not any(p.grupo for p in partidas):
         for x in [*partidas, *tabelas]:
             x.fase = "Fase única"
+    datas_corrigidas.nota_do_intervalo(partidas)   # o dia do ogol dentro do intervalo da página (D-245)
     # autores: só quando fecham com o placar
     for p in partidas:
         if p.gols and p.gm is not None and len(p.gols) != p.gm + p.gv:

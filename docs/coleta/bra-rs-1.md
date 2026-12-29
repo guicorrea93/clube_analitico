@@ -1488,6 +1488,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1979
 
 - jogos do Futebol Nacional (499): a página do Futebol Nacional tem 437 dos 499 jogos do Futebol Nacional (falta o Torneio de Descenso)
+- 9 datas corrigidas (datas_corrigidas.csv; ex.: Brasil de Pelotas x Bagé 1979-04-01 -> 1979-04-04, página do Futebol Nacional (a rodada do meio da semana em 04/04); o Futebol Nacional põe duas rodadas em 01/04 (RC5-143))
 
 ### 1980
 

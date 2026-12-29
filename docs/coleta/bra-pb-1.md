@@ -1258,6 +1258,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 4 jogos, com o Futebol Nacional dando a do ogol (ex.: Campinense x Botafogo-PB, ogol 2016-02-10); fica a do ogol
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Serra Branca-PB 2-2 Treze: RSSSF 2016-01-11, ogol 2016-02-11; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Campinense 1-0 CSP: RSSSF 2016-05-22, ogol 2016-05-26; fica a da RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Serra Branca-PB x Treze 2016-01-11 -> 2016-02-11, ogol e Futebol Nacional ("Paraíba 2-2 Treze"); a página escreve "[Jan 11]" na rodada 4, entre a 3 (06/02) e a 5 (20/02) (RC5-293))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Campinense
 - Primeira fase: Santa Cruz-PB -1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
 

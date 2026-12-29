@@ -30,6 +30,7 @@ import gols as gols_rsssf  # noqa: E402
 import rsssf_sp1  # noqa: E402
 import futebol_nacional  # noqa: E402
 import punicoes  # noqa: E402
+import datas_corrigidas  # noqa: E402
 import wiki  # noqa: E402
 from edicoes import ANOS, NOME_OFICIAL, NOME_PADRAO, PACOTE, PASTA_DADOS, RELATORIO, SLUG  # noqa: E402
 from observacao import penaltis_nomeados, separar_notas  # noqa: E402
@@ -263,7 +264,7 @@ JOGO_CORRIGIDO: dict[tuple[str, str, str, str], tuple[dict, str]] = {
     ("1981", "1981-06-18", "XV de Jaú", "São Paulo"): ({"placar": (1, 1)}, "FN e ogol (QS-012)"),
     # (a página dá 4-2 em 09/03; desde a revisão de 23/12, item 6, a data do ogol não passa por cima da da página sem 3ª
     # fonte, e a chave é a data da página)
-    ("1995", "1995-03-09", "Santos", "Ponte Preta"): ({"placar": (4, 1), "data": "1995-03-20"}, "FN e ogol (QS-012)"),
+    ("1995", "1995-03-20", "Santos", "Ponte Preta"): ({"placar": (4, 1)}, "FN e ogol (QS-012; a data de 20/03 vem do \"postponed to Mar 20\" da página)"),
     ("1999", "1999-01-31", "Rio Branco-SP", "São José-SP"): ({"placar": (2, 1)}, "FN e ogol (QS-012)"),
     # clube com 2 jogos no mesmo dia: o Futebol Nacional dá o outro jogo nesse dia e este noutro, com o mesmo placar (SP-021)
     **{(t, d, m, v): ({"data": nova}, f"o {c} jogava outro jogo em {d}; data do Futebol Nacional (SP-021)")
@@ -1318,6 +1319,9 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         log.append(f"{ano}: {n} jogos da fase \"{de}\" passam para \"{para}\" (FASE_ANO/FASE_JOGO)")
     jogos_extra(ano, partidas, log)
     fpf_sp1.aplicar(ano, partidas, nome, log)   # data oficial 2007+; fase e grupo de 2024-2026 (QS-008, SP-008)
+    # datas por jogo com a fonte (data/coleta/bra-sp-1/datas_corrigidas.csv): o ogol e o Futebol Nacional contra a página
+    # (RC5-275); e a nota do intervalo de datas com o dia de outra fonte (D-245)
+    datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # autores: só quando fecham com o placar
     for p in partidas:
         if p.gols and p.gm is not None and len(p.gols) != p.gm + p.gv:

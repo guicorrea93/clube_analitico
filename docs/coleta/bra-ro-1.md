@@ -429,6 +429,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): União Cacoalense 5-1 Guajará (2003-06-01)
 - só na RSSSF (não achado no ogol): CFA 1-1 Ji-Paraná (2003-06-06)
 - Primeira fase / Grupo A: CFA -3 ponto(s) (tabela da página: 19 pontos com 7 V e 1 E; punição ou bônus)
+- Primeira fase: CFA sem o ajuste de -3 (a tabela do Grupo A da página dá 19 pontos com 7 V e 1 E (são 22); o Bola n@ Área dá 22 no grupo)
 
 ### 2004
 

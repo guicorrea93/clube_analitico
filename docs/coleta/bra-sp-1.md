@@ -1432,6 +1432,7 @@ como na RSSSF.
 - tabela publicada x jogos — 2º Turno / Grupo B: Paulista tabela [26, 7, 4, 15, 25, 40] jogos [26, 7, 4, 15, 26, 42] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 2-1 América-SP: RSSSF 1969-04-19, ogol 1969-03-19; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Corinthians 2-2 Portuguesa (1969-06-08)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Santos x América-SP 1969-04-19 -> 1969-03-19, ogol e Futebol Nacional; a página escreve "19/Mar?" (RC5-275))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santos
 
 ### 1970
@@ -1685,6 +1686,7 @@ como na RSSSF.
 - 10 jogos do Bandeirante ficam de fora: perdeu a vaga na 1ª divisão e todos os jogos dele foram cancelados (nota da página; FN "Cancelado"; o ogol não os tem; achado SP-014)
 - placar diferente no ogol — Guarani x Corinthians (1988-07-31): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa 1-0 XV de Piracicaba: RSSSF 1988-05-18, ogol 1988-06-02; fica a da RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Portuguesa x XV de Piracicaba 1988-05-18 -> 1988-06-02, ogol e Futebol Nacional (a data de antes da parte 5; RC5-275))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Corinthians
 
 ### 1989
@@ -1750,33 +1752,24 @@ como na RSSSF.
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 1-1 Ferroviária-SP: RSSSF 1994-02-23, ogol 1994-03-04; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — GE Novorizontino 1-0 Santos: RSSSF 1994-02-27, ogol 1994-03-17; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 3-1 América-SP: RSSSF 1994-03-02, ogol 1994-03-10; fica a da RSSSF
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Palmeiras x Rio Branco-SP 1994-01-23 -> 1994-03-15, ogol e Futebol Nacional (a data de antes da parte 5; RC5-275))
 - Mogi Mirim tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1995: não caiu (SP-015)
 
 ### 1995
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): XV de Novembro
 - XV de Novembro — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (XV de Piracicaba)
-- placar diferente no ogol, num jogo a mais de 7 dias — Santos x Ponte Preta (RSSSF 4-2, ogol 4-1, 1995-03-20); fica o da RSSSF
+- placar diferente no ogol — Santos x Ponte Preta (1995-03-20): RSSSF 4-2, ogol 4-1; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa 2-1 Palmeiras: RSSSF 1995-01-19, ogol 1995-01-29; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araçatuba 0-3 São Paulo: RSSSF 1995-01-19, ogol 1995-01-29; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians 0-0 Santos: RSSSF 1995-02-05, ogol 1995-03-15; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Portuguesa 0-0 Juventus-SP: RSSSF 1995-02-08, ogol 1995-02-15; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 3-2 Juventus-SP: RSSSF 1995-02-12, ogol 1995-03-15; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União São João 1-2 Portuguesa: RSSSF 1995-02-18, ogol 1995-03-15; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ferroviária-SP 1-2 Ponte Preta: RSSSF 1995-02-19, ogol 1995-04-12; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Ponte Preta 2-2 São Paulo: RSSSF 1995-03-04, ogol 1995-03-29; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — São Paulo 2-2 XV de Piracicaba: RSSSF 1995-03-08, ogol 1995-04-12; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Palmeiras 2-2 Rio Branco-SP: RSSSF 1995-03-09, ogol 1995-03-16; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santos 4-2 Ponte Preta: RSSSF 1995-03-09, ogol 1995-03-20; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União São João 4-2 Palmeiras: RSSSF 1995-03-23, ogol 1995-03-30; fica a da RSSSF
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase:: União São João 1-1 Santos (1995-07-15)
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase:: Portuguesa 0-1 Corinthians (1995-07-15)
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase: / Group 1: São Paulo 0-1 Palmeiras (1995-07-16)
 - jogo só no ogol, incluído em Schedule of Championship of São Paulo 1995 - Final Fase: / Group 1: Mogi Mirim 1-0 Guarani (1995-07-16)
 - jogo só no ogol, incluído em FINAL: Palmeiras 1-2 Corinthians (1995-08-06)
-- placar corrigido — Santos 4-2 -> 4-1 Ponte Preta (1995-03-09): FN e ogol (QS-012)
-- data corrigida — Santos 4-1 Ponte Preta: 1995-03-09 -> 1995-03-20: FN e ogol (QS-012)
+- placar corrigido — Santos 4-2 -> 4-1 Ponte Preta (1995-03-20): FN e ogol (QS-012; a data de 20/03 vem do "postponed to Mar 20" da página)
 - classificação geral da página: Portuguesa +1 ponto(s) no total (10 pontos com 3 V e 0 E)
+- observação ainda em inglês: placar 4-2 da RSSSF trocado por 4-1: FN e ogol (QS-012; a data de 20/03 vem do "postponed to Mar 20" da página)
 
 ### 1996
 
@@ -1816,6 +1809,7 @@ como na RSSSF.
 - só na RSSSF (não achado no ogol): Inter de Limeira 5-3 Juventus-SP (1998-04-19)
 - só na RSSSF (não achado no ogol): Portuguesa Santista 1-0 Araçatuba (1998-04-19)
 - 12 jogos da fase "Final" passam para "Torneio de rebaixamento" (FASE_ANO/FASE_JOGO)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Portuguesa Santista x Juventus-SP  -> 1998-02-11, ogol e Futebol Nacional (a data de antes da parte 5; RC5-275))
 - Araçatuba tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1999: não caiu (SP-015)
 - Inter de Limeira tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1999: não caiu (SP-015)
 - Portuguesa Santista tem a marca de rebaixado na RSSSF, mas jogou a 1ª divisão em 1999: não caiu (SP-015)
@@ -1884,6 +1878,7 @@ como na RSSSF.
 - placar diferente no ogol — Paulista x Ponte Preta (2004-03-20): RSSSF 2-2, ogol 4-3; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Juventus-SP 0-3 Ponte Preta: RSSSF 2004-02-01, ogol 2004-02-11; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Juventus-SP None-None Ponte Preta (2004-01-31)
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Juventus-SP x Ponte Preta 2004-02-01 -> 2004-02-11, ogol e Futebol Nacional (a data de antes da parte 5; RC5-275))
 - Primeira fase / Grupo 2: Oeste com 2 pontos na tabela (-8), fora da ordem da tabela (erro da página?): sem ajuste
 
 ### 2005
@@ -1991,6 +1986,7 @@ como na RSSSF.
 - placar corrigido — XV de Piracicaba 1-2 -> 1-3 São Paulo (2014-02-26): FN, ogol e FPF (jogo 103); os 3 autores do São Paulo já estão na página (QS-012)
 - data da FPF (oficial) em 5 jogos (QS-008): Paulista x Penapolense 2014-02-09 -> 2014-02-11; São Bernardo x Atlético Sorocaba 2014-02-09 -> 2014-02-11; Santos x Comercial-RP 2014-02-09 -> 2014-02-11; Osasco Audax x Penapolense 2014-03-09 -> 2014-03-11; Portuguesa x Bragantino 2014-03-09 -> 2014-03-12
 - 1 jogos da FPF sem par no pacote (ex.: Ponte Preta x Ituano SAF, 12/02/2014, fase 1         )
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Ponte Preta x Ituano 2014-01-19 -> 2014-02-12, ogol e Futebol Nacional (a data de antes da parte 5; RC5-275))
 
 ### 2015
 

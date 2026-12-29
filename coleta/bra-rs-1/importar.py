@@ -1429,7 +1429,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
     # campeão: vencedor da final; conferido com a RSSSF e a Wikipédia (final empatada sem pênaltis: vale a lista oficial)
     # datas por jogo com a fonte (data/coleta/<slug>/datas_corrigidas.csv): os confrontos com dois jogos no mesmo dia, pelo
     # Futebol Nacional (BRARJ1-007)
-    if not fn:   # nos anos do Futebol Nacional, não: as linhas do csv são da página da RSSSF (D-67)
+    # (1979: as linhas do csv são sobre o Futebol Nacional, que põe duas rodadas em 01/04; RC5-143)
+    if not fn or str(ano) in ("1979",):   # nos anos do Futebol Nacional, não: as linhas do csv são da página da RSSSF (D-67)
         datas_corrigidas.aplicar(PASTA_DADOS, ano, partidas, nome, log)
     # o que ainda ficou sem data (a RSSSF não data e o ogol não tem): a data do Futebol Nacional, pelos clubes e pelo
     # placar; depois do csv, que tem a fonte de cada jogo (BRARS1-005)

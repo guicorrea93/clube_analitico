@@ -381,6 +381,9 @@ def resultado_sem_placar(t: str) -> str:
                 l = mp[3]
         l = re.sub(r"(?<=\s)W0-0(?=\s)", "WO-0", l)   # "CRB  W0-0  Flamengo": zero no lugar do O (BA, AL, MT, RO...; RC5-147)
         l = re.sub(r"(?<=\s)0-W0(?=\s)", "0-WO", l)
+        # "Cambará  W-0  Santa Mariana" (Paranaense 1963, RC5-144; como o "0-W" do Roraimense): o W é o vencedor
+        l = re.sub(r"(?<=\s)W-(\d)(?=\s)", r"WO-\1", l)
+        l = re.sub(r"(?<=\s)(\d)-W(?=\s)", r"\1-WO", l)
         l = re.sub(r"(?<=\s)WO\s*x\s*0(?=\s)", "WO-0", l, flags=re.I)   # "JAGUAR WO x 0 HUMAITÁ" (DF, BRDF1-001)
         l = re.sub(r"(?<=\s)0\s*x\s*WO(?=\s)", "0-WO", l, flags=re.I)
         # "ABC WO POTIGUAR", "BARAUNAS WO ABC*", "Galícia WO no Ypiranga" (Potiguar 1950, 1987 e 1990; Baiano 1964): o da
@@ -607,10 +610,15 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
 
     intervalo = None   # "data entre ..." do intervalo de datas da página (D-228), para os jogos de baixo sem data
     intervalo_da_linha: dict[int, str] = {}
+    incerta = None   # "data incerta (a página: ...)" do dia marcado com "?" ou "or" (D-246), para os jogos de baixo
+    incerta_da_linha: dict[int, str] = {}
 
     def ler_data(txt: str) -> bool:
         """Aplica a data de "[Sep 12]", "[Nov 04, 12]" (ida e volta), "[09 Outubro]", "[16 Oct]" ou "[xx Oct]"."""
-        nonlocal data, data2, ano_data, mes_ant, iniciou, virou, intervalo, voltou
+        nonlocal data, data2, ano_data, mes_ant, iniciou, virou, intervalo, voltou, incerta
+        # "[1934, Jan 21]" (o ano antes do mês, Mineiro 1933; RC5-280): vira "[Jan 21, 1934]"
+        if (ma_ := re.match(r"^\s*\[\s*(\d{4})\s*,\s*([A-Za-z]{3}[a-z]*\.?\s*\d{1,2})\s*\]\s*$", txt)):
+            txt = f"[{ma_[2]}, {ma_[1]}]"
         # intervalo de datas ("[Feb 5-7]", "[Mar 31-Apr 2]"): o jogo fica sem data, com "data entre ..." (D-228, 25/12: a
         # regra de todas as coletas; antes, "[Mar 31-Apr 2]" e "[Feb 3-Mar 10]" davam o 1º dia)
         if (mi := INTERVALO.match(txt)) and MESES.get(mi["m1"].lower()):
@@ -620,7 +628,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                 ano_data, virou = ano_escrito(int(mi["ano"]), ano, ano_data), False
             elif mes_ant >= 10 and m1 <= 3 and not virou:
                 ano_data, virou = ano_data + 1, True
-            mes_ant, iniciou, data, data2 = m2, True, None, None
+            mes_ant, iniciou, data, data2, incerta = m2, True, None, None, None
             intervalo = (f"data entre {int(mi['d1']):02d}/{m1:02d} e {int(mi['d2']):02d}/{m2:02d} (a página dá só o "
                          f"intervalo)")
             return True
@@ -641,7 +649,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             if not (1 <= d_ <= 31 and 1 <= m_ <= 12):
                 return False
             ano_data = ano_escrito(a_, ano, ano_data)
-            mes_ant, iniciou, data2, virou, intervalo = m_, True, None, False, None
+            mes_ant, iniciou, data2, virou, intervalo, incerta = m_, True, None, False, None, None
             data = f"{ano_data:04d}-{m_:02d}-{d_:02d}"
             return True
         else:
@@ -676,7 +684,10 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             ano_data, voltou = ano_data - 1, True
         mes_ant, iniciou, intervalo = mes, True, None
         data = f"{ano_data:04d}-{mes:02d}-{int(dia):02d}" if dia.isdigit() and 1 <= int(dia) <= 31 else None   # "[Mar 77]": não é dia
-        data2 = None
+        data2, incerta = None, None
+        # dia marcado como incerto ("[Oct 28?]", "[Jun 23 or 25?]", Maranhense 1981): fica o 1º dia, com a nota (D-246)
+        if data and re.search(r"\?|\s(?:or|ou)\s", txt):
+            incerta = f"data incerta (a página: {txt.strip().strip('[]').strip()})"
         if dia2 and 1 <= int(dia2) <= 31:
             mes2 = MESES.get((mes2_txt or m["mes"]).lower()[:3], mes)
             data2 = f"{ano_data + (1 if mes2 < mes - 4 else 0):04d}-{mes2:02d}-{int(dia2):02d}"
@@ -688,6 +699,8 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             continue
         if intervalo:
             intervalo_da_linha[n] = intervalo
+        if incerta:
+            incerta_da_linha[n] = incerta
         if re.match(r"^(first|second|third)\s+leg\s*\(|^jogo\s+(de\s+)?(ida|volta)\b|^(1st|2nd)\s+leg\s*\(", s, re.I):
             ficha = True   # ficha técnica: os placares abaixo repetem o confronto já lido
             continue
@@ -698,7 +711,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if s.lower().startswith("about this document"):
             break
         # data desconhecida (também "[unknown dates]", que virava autor do jogo de cima: "Toinho;unknown dates", RR 1986, BRRR1-005)
-        if re.match(r"^\s*\[(unknown(?: dates?)?|\?+|dates? unknown|data desconhecida|datas desconhecidas)\]\s*$", s, re.I):
+        if re.match(r"^\s*\[(unknown(?: dates?)?|\?+|dates? unknow(?:n|ed)|data desconhecida|datas desconhecidas)\]\s*$", s, re.I):
             data, data2, ultimo, ficha, intervalo = None, None, None, False, None
             continue
         if ler_data(bruta):   # linha só com a data
@@ -896,8 +909,20 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             tabelas.append(tab)
     for j in jogos:
         conferir_data(j, ano)
-        if j.data is None and (iv := intervalo_da_linha.get(j.linha)):
+        # (não quando a linha do jogo traz o dia dele, "CSA(AL) 0-4 São Paulo(SP) [Feb 18]": o leitor da Copa o lê da nota;
+        # RC5-243, Copa de 1999)
+        if j.data is None and (iv := intervalo_da_linha.get(j.linha)) and \
+                not re.search(r"\d\s+\S.*\[\s*(?:" + MES_EN + r")\s+\d{1,2}\b", linhas[j.linha] if j.linha < len(linhas) else "", re.I):
             j.nota = "; ".join(x for x in (j.nota, iv) if x)
+        if j.data and (inc := incerta_da_linha.get(j.linha)):
+            j.nota = "; ".join(x for x in (j.nota, inc) if x)
+        # "Corinthians 0-0 Santos  [postponed to Mar 15]" (Paulista 1995): o jogo, com o placar, é o do dia do adiamento; antes
+        # ficava com a data da rodada (RC5-275; o Futebol Nacional dá o dia do adiamento)
+        if j.data and (mp := re.search(r"(?i)\bpostponed\s+to\s+(" + MES_EN + r")[a-z]*\.?\s+(\d{1,2})\b", j.nota or "")):
+            mes_a, dia_a = MESES.get(mp[1].lower()[:3]), int(mp[2])
+            if mes_a and 1 <= dia_a <= 31:
+                a_ = int(j.data[:4]) + (1 if mes_a < int(j.data[5:7]) - 6 else 0)
+                j.data = f"{a_:04d}-{mes_a:02d}-{dia_a:02d}"
     # a mesma tabela duas vezes na fase (a página a repete antes e depois dos jogos, Sul-Mato-Grossense 1980-1988 e 2011):
     # fica a primeira (revisão de 23/12, item 9: tabelas_publicadas.csv repetia tabelas em 6 a 20 temporadas por estadual)
     # ... e a tabela cujas linhas já estão todas noutra tabela da fase (a página corta a tabela e depois a repete inteira:

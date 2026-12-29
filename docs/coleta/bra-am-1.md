@@ -897,22 +897,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2020
 
-- tabela publicada x jogos — Segunda fase / Grupo A: Amazonas tabela [3, 1, 1, 1, 2, 5] jogos [3, 1, 0, 2, 2, 5] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / Grupo A: Amazonas tabela [3, 1, 1, 1, 2, 5] jogos [3, 1, 0, 2, 2, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Princesa do Solimões
 - Princesa do Solimões — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Princesa)
-- ano errado na data do ogol — Amazonas 2-1 Nacional-AM: RSSSF 2020-02-15, ogol 2021-02-15; fica a da RSSSF
-- ano errado na data do ogol — Fast-AM 3-0 Iranduba: RSSSF 2020-02-17, ogol 2021-02-17; fica a da RSSSF
-- ano errado na data do ogol — Penarol-AM 0-0 Nacional-AM: RSSSF 2020-02-19, ogol 2021-02-19; fica a da RSSSF
-- ano errado na data do ogol — Manaus FC 1-0 Amazonas: RSSSF 2020-02-21, ogol 2021-02-21; fica a da RSSSF
-- ano errado na data do ogol — Iranduba 2-4 São Raimundo: RSSSF 2020-02-21, ogol 2021-02-21; fica a da RSSSF
-- ano errado na data do ogol — Penarol-AM 3-0 Amazonas: RSSSF 2020-02-23, ogol 2021-02-23; fica a da RSSSF
-- ano errado na data do ogol — Nacional-AM 0-1 Manaus FC: RSSSF 2020-02-23, ogol 2021-02-23; fica a da RSSSF
-- ano errado na data do ogol — São Raimundo 1-0 Fast-AM: RSSSF 2020-02-24, ogol 2021-02-24; fica a da RSSSF
-- ano errado na data do ogol — Manaus FC 2-0 Penarol-AM: RSSSF 2020-02-25, ogol 2021-02-25; fica a da RSSSF
-- ano errado na data do ogol — Manaus FC 2-0 Fast-AM: RSSSF 2020-02-27, ogol 2021-02-27; fica a da RSSSF
-- ano errado na data do ogol — São Raimundo 0-1 Penarol-AM: RSSSF 2020-02-27, ogol 2021-02-27; fica a da RSSSF
-- ano errado na data do ogol — Manaus FC 1-1 Penarol-AM: RSSSF 2020-03-01, ogol 2021-03-01; fica a da RSSSF
-- ano errado na data do ogol — São Raimundo 0-1 Fast-AM: RSSSF 2020-03-01, ogol 2021-03-01; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Manaus FC 3-0 São Raimundo (2020-01-21)
 - só na RSSSF (não achado no ogol): Fast-AM 1-2 Amazonas (2020-01-22)
 - só na RSSSF (não achado no ogol): Princesa 0-1 Penarol-AM (2020-01-22)

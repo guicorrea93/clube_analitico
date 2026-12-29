@@ -91,10 +91,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1921-0002,1921,Fase única,,,1921-07-03,,Paysandu,Remo,2,1,,,,,,,RSSSF Brasil,,,
 1921-0003,1921,Fase única,,,1921-08-21,,Paysandu,Brasil-PA,3,0,,,,,,,RSSSF Brasil,,,
 1921-0004,1921,Fase única,,,1921-09-07,,Paysandu,Luso Brasileiro,2,1,,,,,,,RSSSF Brasil,,,
-1921-0005,1921,Fase única,,,1921-10-16,,Paysandu,Panther,15,0,,,,,,,RSSSF Brasil,,,
-1921-0006,1921,Fase única,,,1921-10-30,,Paysandu,União Sportiva,1,0,,,,,,,RSSSF Brasil,,,
-1921-0007,1921,Fase única,,,1921-11-11,,Paysandu,Remo,2,2,,,,,,,RSSSF Brasil,,,
-1921-0008,1921,Fase única,,,1921-11-27,,Paysandu,Brasil-PA,4,1,,,,,,,RSSSF Brasil,,,
+1921-0005,1921,Fase única,,,1921-10-16,,Paysandu,Panther,15,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Oct 16?)
+1921-0006,1921,Fase única,,,1921-10-30,,Paysandu,União Sportiva,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Oct 30?)
+1921-0007,1921,Fase única,,,1921-11-11,,Paysandu,Remo,2,2,,,,,,,RSSSF Brasil,,,data incerta (a página: Nov 11?)
+1921-0008,1921,Fase única,,,1921-11-27,,Paysandu,Brasil-PA,4,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Nov 27?)
 1921-0009,1921,Fase única,,,1922-01-01,,Paysandu,União Sportiva,3,0,,,,,,,RSSSF Brasil,,,
 1922-0001,1922,Fase única,,,1922-06-11,,Paysandu,Panther,17,0,,,,,,,RSSSF Brasil,,,
 1922-0002,1922,Fase única,,,1922-07-16,,Paysandu,Guarany-PA,6,1,,,,,,,RSSSF Brasil,,,
@@ -374,8 +374,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0002,1972,Primeira fase,,,1972-03-12,,Sport Belém,Tuna Luso,1,0,,,,,,,RSSSF Brasil,,,
 1972-0003,1972,Primeira fase,,,1972-03-15,,Combatentes,Paysandu,3,2,,,,,,,RSSSF Brasil,,,
 1972-0004,1972,Primeira fase,,,1972-03-15,,Júlio César,Remo,1,5,,,,,,,RSSSF Brasil,,,
-1972-0005,1972,Primeira fase,,,1972-03-19,,Remo,Sporting-PA,2,1,,,,,,,RSSSF Brasil,,,
-1972-0006,1972,Primeira fase,,,1972-03-19,,Sport Belém,Júlio César,1,1,,,,,,,RSSSF Brasil,,,
+1972-0005,1972,Primeira fase,,,1972-03-19,,Remo,Sporting-PA,2,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Mar 19?)
+1972-0006,1972,Primeira fase,,,1972-03-19,,Sport Belém,Júlio César,1,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Mar 19?)
 1972-0007,1972,Primeira fase,,,1972-03-23,,Sporting-PA,Sport Belém,2,0,,,,,,,RSSSF Brasil,,,
 1972-0008,1972,Primeira fase,,,1972-03-23,,Tuna Luso,Paysandu,0,0,,,,,,,RSSSF Brasil,,,
 1972-0009,1972,Primeira fase,,,1972-03-27,,Tuna Luso,Combatentes,2,0,,,,,,,RSSSF Brasil,,,
@@ -403,8 +403,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0031,1972,Segunda fase,,,1972-05-20,,Tuna Luso,Combatentes,3,0,,,,,,,RSSSF Brasil,,,
 1972-0032,1972,Segunda fase,,,1972-05-24,,Paysandu,Combatentes,1,0,,,,,,,RSSSF Brasil,,,
 1972-0033,1972,Segunda fase,,,1972-05-24,,Remo,Júlio César,1,0,,,,,,,RSSSF Brasil,,,
-1972-0034,1972,Segunda fase,,,1972-05-27,,Paysandu,Sporting-PA,1,0,,,,,,,RSSSF Brasil,,,
-1972-0035,1972,Segunda fase,,,1972-05-27,,Remo,Sport Belém,1,0,,,,,,,RSSSF Brasil,,,
+1972-0034,1972,Segunda fase,,,1972-05-27,,Paysandu,Sporting-PA,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 27?)
+1972-0035,1972,Segunda fase,,,1972-05-27,,Remo,Sport Belém,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 27?)
 1972-0036,1972,Segunda fase,,,1972-06-01,,Júlio César,Combatentes,1,0,,,,,,,RSSSF Brasil,,,
 1972-0037,1972,Segunda fase,,,1972-06-01,,Remo,Tuna Luso,0,0,,,,,,,RSSSF Brasil,,,
 1972-0038,1972,Segunda fase,,,1972-06-04,,Paysandu,Sport Belém,2,0,,,,,,,RSSSF Brasil,,,

@@ -1576,56 +1576,56 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0101,Auto Esporte,Gilmar,80,,normal,RSSSF
 2015-0102,Campinense,Felipe Alves,1,,normal,RSSSF
 2015-0102,Campinense,Luiz Fernando,31,,normal,RSSSF
-2016-0001,Serra Branca-PB,França,75,,normal,RSSSF
-2016-0001,Serra Branca-PB,França,88,,penalti,RSSSF
-2016-0001,Treze,André Lima,70,,normal,RSSSF
-2016-0001,Treze,Lúcio Curió,90,3,penalti,RSSSF
-2016-0002,Auto Esporte,Buiú,46,,normal,RSSSF
-2016-0002,Auto Esporte,Ricardinho,68,,normal,RSSSF
-2016-0002,Atlético-PB,Átila,34,,normal,RSSSF
-2016-0004,Campinense,Joécio,51,,normal,RSSSF
-2016-0004,Campinense,Rodrigão,87,,normal,RSSSF
-2016-0004,CSP,Fábio,90,2,normal,RSSSF
-2016-0005,Esporte de Patos,Deda,37,,normal,RSSSF
-2016-0005,Sousa,Rodrigo Poty,80,,normal,RSSSF
-2016-0006,Treze,Júnior Xuxa,21,,normal,RSSSF
-2016-0006,Sousa,Danilo,17,,normal,RSSSF
-2016-0006,Sousa,Edson,56,,normal,RSSSF
-2016-0006,Sousa,Manu,81,,normal,RSSSF
-2016-0007,Campinense,Rodrigão,15,,normal,RSSSF
-2016-0007,Campinense,Jussimar,81,,normal,RSSSF
-2016-0008,CSP,Hytalo,7,,normal,RSSSF
-2016-0008,CSP,Luiz Paulo,50,,normal,RSSSF
-2016-0008,CSP,Bruno Paraíba,70,,penalti,RSSSF
-2016-0009,Serra Branca-PB,Xinho,23,,normal,RSSSF
-2016-0010,Botafogo-PB,Magno Alves,22,,normal,RSSSF
-2016-0010,Botafogo-PB,Warley,89,,normal,RSSSF
-2016-0010,Botafogo-PB,Daniel Cruz,90,2,normal,RSSSF
-2016-0011,Campinense,Thiago Sala,9,,normal,RSSSF
-2016-0011,Campinense,Roger Gaúcho,24,,normal,RSSSF
-2016-0011,Campinense,Jussimar,71,,normal,RSSSF
-2016-0011,Campinense,Pitbull,90,6,normal,RSSSF
-2016-0012,CSP,Bruno Paraíba,30,,normal,RSSSF
-2016-0012,CSP,Carioca,77,,normal,RSSSF
-2016-0012,CSP,Henrique,86,,normal,RSSSF
-2016-0013,Sousa,Manu,45,2,normal,RSSSF
-2016-0013,Botafogo-PB,Jó Boy,67,,normal,RSSSF
-2016-0013,Botafogo-PB,Gedeil,69,,normal,RSSSF
-2016-0014,Santa Cruz-PB,Clovis,34,,normal,RSSSF
-2016-0014,Santa Cruz-PB,Klebinho,43,,normal,RSSSF
-2016-0014,Esporte de Patos,Eduardo,63,,normal,RSSSF
-2016-0014,Esporte de Patos,Juninho,73,,normal,RSSSF
-2016-0015,Treze,Larramendi,5,,normal,RSSSF
-2016-0015,Treze,Lucio,9,,normal,RSSSF
-2016-0015,Treze,Júnior Xuxa,49,,normal,RSSSF
-2016-0015,Treze,Diego Neves,70,,normal,RSSSF
-2016-0016,Campinense,Roger Gaúcho,5,,normal,RSSSF
-2016-0016,Botafogo-PB,Jó Boy,48,,normal,RSSSF
-2016-0017,Santa Cruz-PB,Thiago,30,,normal,RSSSF
-2016-0018,Auto Esporte,Guilherme,49,,normal,RSSSF
-2016-0018,Auto Esporte,Janderson,57,,normal,RSSSF
-2016-0018,Auto Esporte,Buiú,79,,normal,RSSSF
-2016-0018,Esporte de Patos,Pedro Neto,88,,normal,RSSSF
+2016-0001,Auto Esporte,Buiú,46,,normal,RSSSF
+2016-0001,Auto Esporte,Ricardinho,68,,normal,RSSSF
+2016-0001,Atlético-PB,Átila,34,,normal,RSSSF
+2016-0003,Campinense,Joécio,51,,normal,RSSSF
+2016-0003,Campinense,Rodrigão,87,,normal,RSSSF
+2016-0003,CSP,Fábio,90,2,normal,RSSSF
+2016-0004,Esporte de Patos,Deda,37,,normal,RSSSF
+2016-0004,Sousa,Rodrigo Poty,80,,normal,RSSSF
+2016-0005,Treze,Júnior Xuxa,21,,normal,RSSSF
+2016-0005,Sousa,Danilo,17,,normal,RSSSF
+2016-0005,Sousa,Edson,56,,normal,RSSSF
+2016-0005,Sousa,Manu,81,,normal,RSSSF
+2016-0006,Campinense,Rodrigão,15,,normal,RSSSF
+2016-0006,Campinense,Jussimar,81,,normal,RSSSF
+2016-0007,CSP,Hytalo,7,,normal,RSSSF
+2016-0007,CSP,Luiz Paulo,50,,normal,RSSSF
+2016-0007,CSP,Bruno Paraíba,70,,penalti,RSSSF
+2016-0008,Serra Branca-PB,Xinho,23,,normal,RSSSF
+2016-0009,Botafogo-PB,Magno Alves,22,,normal,RSSSF
+2016-0009,Botafogo-PB,Warley,89,,normal,RSSSF
+2016-0009,Botafogo-PB,Daniel Cruz,90,2,normal,RSSSF
+2016-0010,Campinense,Thiago Sala,9,,normal,RSSSF
+2016-0010,Campinense,Roger Gaúcho,24,,normal,RSSSF
+2016-0010,Campinense,Jussimar,71,,normal,RSSSF
+2016-0010,Campinense,Pitbull,90,6,normal,RSSSF
+2016-0011,CSP,Bruno Paraíba,30,,normal,RSSSF
+2016-0011,CSP,Carioca,77,,normal,RSSSF
+2016-0011,CSP,Henrique,86,,normal,RSSSF
+2016-0012,Sousa,Manu,45,2,normal,RSSSF
+2016-0012,Botafogo-PB,Jó Boy,67,,normal,RSSSF
+2016-0012,Botafogo-PB,Gedeil,69,,normal,RSSSF
+2016-0013,Santa Cruz-PB,Clovis,34,,normal,RSSSF
+2016-0013,Santa Cruz-PB,Klebinho,43,,normal,RSSSF
+2016-0013,Esporte de Patos,Eduardo,63,,normal,RSSSF
+2016-0013,Esporte de Patos,Juninho,73,,normal,RSSSF
+2016-0014,Treze,Larramendi,5,,normal,RSSSF
+2016-0014,Treze,Lucio,9,,normal,RSSSF
+2016-0014,Treze,Júnior Xuxa,49,,normal,RSSSF
+2016-0014,Treze,Diego Neves,70,,normal,RSSSF
+2016-0015,Campinense,Roger Gaúcho,5,,normal,RSSSF
+2016-0015,Botafogo-PB,Jó Boy,48,,normal,RSSSF
+2016-0016,Santa Cruz-PB,Thiago,30,,normal,RSSSF
+2016-0017,Auto Esporte,Guilherme,49,,normal,RSSSF
+2016-0017,Auto Esporte,Janderson,57,,normal,RSSSF
+2016-0017,Auto Esporte,Buiú,79,,normal,RSSSF
+2016-0017,Esporte de Patos,Pedro Neto,88,,normal,RSSSF
+2016-0018,Serra Branca-PB,França,75,,normal,RSSSF
+2016-0018,Serra Branca-PB,França,88,,penalti,RSSSF
+2016-0018,Treze,André Lima,70,,normal,RSSSF
+2016-0018,Treze,Lúcio Curió,90,3,penalti,RSSSF
 2016-0019,Sousa,Manu,89,,normal,RSSSF
 2016-0019,CSP,Leandro,76,,normal,RSSSF
 2016-0020,Santa Cruz-PB,Caio,90,2,normal,RSSSF

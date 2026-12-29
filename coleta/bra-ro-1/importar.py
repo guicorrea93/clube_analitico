@@ -1371,6 +1371,8 @@ SEM_AJUSTE: dict[str, dict[str, str]] = {
     "2008": {"União Cacoalense": "a tabela da página dá 11 pontos com 1 V e 6 E (são 9); o Bola n@ Área dá 9 pontos (14 J, "
                                  "1-6-7), sem bônus"},
     "1976": {"EC Rondônia": "a classificação final da página dá 1 ponto com 0 V e 2 E, sem nota e sem 2ª fonte"},
+    # RC5-367 (revisão de 29/12): com o Genus 0-3 CFA do BRRO1-004, a linha do CFA (7 V e 1 E) fecha com 22, e a tabela dá 19
+    "2003": {"CFA": "a tabela do Grupo A da página dá 19 pontos com 7 V e 1 E (são 22); o Bola n@ Área dá 22 no grupo"},
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 OBS_EDICAO: dict[str, list[str]] = {

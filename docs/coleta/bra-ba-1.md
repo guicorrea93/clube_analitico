@@ -66,14 +66,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 7 | 68 (0) | 211 | 0 | 5 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 7 | 63 (0) | 215 | 0 | 2 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 7 | 64 (0) | 215 | 0 | 4 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1954 | RSSSF | 6 | 34 (0) | 85 | 9 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF | 7 | 45 (0) | 143 | 0 | 4 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF | 7 | 46 (0) | 150 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF | 7 | 65 (0) | 223 | 0 | 5 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1958 | RSSSF | 7 | 65 (0) | 195 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1959 | RSSSF | 8 | 87 (0) | 261 | 3 | 3 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 9 | 73 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 9 | 75 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 | RSSSF | 9 | 32 (0) | 78 | 11 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 9 | 43 (0) | 115 | 33 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -739,10 +739,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1953
 
-- tabela publicada x jogos — 2º Turno / -: Ypiranga-BA tabela [6, 2, 3, 1, 7, 8] jogos [5, 1, 3, 1, 7, 8] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Guarany-BA tabela [6, 0, 2, 4, 6, 13] jogos [5, 0, 2, 3, 6, 13] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — Final / -: Ypiranga-BA tabela [18, 9, 4, 5, 30, 24] jogos [17, 8, 4, 5, 30, 24] — a tabela conta 18 jogos e as fontes trazem 17
-- tabela publicada x jogos — Final / -: Guarany-BA tabela [18, 0, 5, 13, 15, 44] jogos [17, 0, 5, 12, 15, 44] — a tabela conta 18 jogos e as fontes trazem 17
 - 1 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
@@ -830,10 +826,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1960
 
-- tabela publicada x jogos — 1º Turno / -: Bahia tabela [8, 6, 1, 1, 28, 10] jogos [7, 5, 1, 1, 27, 10] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Botafogo-BA tabela [8, 3, 2, 3, 11, 12] jogos [7, 2, 2, 3, 10, 12] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Final / -: Bahia tabela [19, 16, 1, 2, 58, 17] jogos [18, 15, 1, 2, 57, 17] — a tabela conta 19 jogos e as fontes trazem 18
-- tabela publicada x jogos — Final / -: Botafogo-BA tabela [16, 5, 4, 7, 22, 29] jogos [15, 4, 4, 7, 21, 29] — a tabela conta 16 jogos e as fontes trazem 15
+- tabela publicada x jogos — 1º Turno / -: Bahia tabela [8, 6, 1, 1, 28, 10] jogos [8, 6, 1, 1, 27, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Botafogo-BA tabela [8, 3, 2, 3, 11, 12] jogos [8, 3, 2, 3, 10, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: Bahia tabela [19, 16, 1, 2, 58, 17] jogos [19, 16, 1, 2, 57, 17] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Final / -: Botafogo-BA tabela [16, 5, 4, 7, 22, 29] jogos [16, 5, 4, 7, 21, 29] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Bahia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Galícia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Guarany
@@ -1604,7 +1600,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em First Phase: São Francisco-BA 2-1 Ypiranga-BA (1997-02-23)
 - só na RSSSF (não achado no ogol): São Francisco 1996 0-0 Poções (None)
 - só na RSSSF (não achado no ogol): São Francisco 1996 2-1 Ypiranga-BA (None)
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Jequié x Itabuna-BA 1997-04-21 -> 1997-04-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
+- 5 datas corrigidas (datas_corrigidas.csv; ex.: Jequié x Itabuna-BA 1997-04-21 -> 1997-04-24, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - classificação geral da página: São Francisco 1996 -5 ponto(s) no total (6 pontos com 3 V e 2 E)
 
 ### 1998
@@ -1634,6 +1630,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Bahia 1-1 Camaçari: RSSSF 1999-03-15, ogol 1999-05-15; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vitória 1-0 Poções: RSSSF 1999-03-15, ogol 1999-05-16; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Vitória None-None Bahia (1999-06-13)
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Bahia x Camaçari 1999-03-15 -> 1999-05-15, ogol e Futebol Nacional; a página escreve "[Mar 15]" entre "[May 9]" e "[May 23]" (RC5-278))
 
 ### 2000
 

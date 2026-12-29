@@ -449,6 +449,9 @@ def _am2020(t: str) -> str:
         t = t[:i] + t[j:]
         k = t.find("SECOND CHAMPIONSHIP:")
         t = t[:k] + t[k:].replace("FIRST STAGE:", "Qualifying Stage:")   # (um título por grupo)
+        # ... e é de 2021 ("a new short championship in 2021"; o ogol também): a 1ª data dele com o ano (RC5-272: os 13
+        # jogos ficavam em fev-mar de 2020, nos dias do 1º turno)
+        t = t[:k] + re.sub(r"\[Feb 15\]", "[Feb 15, 2021]", t[k:], count=1)
     return t
 
 

@@ -39,7 +39,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1932 | RSSSF | 9 | 26 (0) | 151 | 0 | 2 / 0 | Palestra Itália | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF | 6 | 21 (0) | 81 | 0 | 1 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 7 | 33 (0) | 98 | 0 | 0 / 1 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 14 | 33 (0) | 143 | 0 | 0 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 14 | 35 (0) | 143 | 0 | 0 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 11 | 48 (0) | 168 | 0 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 11 | 49 (0) | 194 | 0 | 2 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -67,7 +67,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1960 | RSSSF | 25 | 317 (0) | 1081 | 6 | 1 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 | RSSSF | 37 | 435 (0) | 1446 | 0 | 2 / 9 | Comercial-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 38 | 444 (0) | 1588 | 0 | 3 / 8 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 35 | 393 (0) | 1347 | 0 | 3 / 5 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 35 | 395 (0) | 1347 | 0 | 4 / 4 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 36 | 365 (0) | 1175 | 0 | 3 / 6 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 30 | 431 (2) | 1411 | 0 | 0 / 7 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF | 12 | 132 (0) | 360 | 0 | 1 / 0 | Ferroviário-PR | RSSSF (classificação geral publicada) |
@@ -1122,8 +1122,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1963
 
-- tabela publicada x jogos — 2º Turno / Norte Velho: Cambará tabela [10, 9, 0, 1, 20, 7] jogos [8, 7, 0, 1, 20, 7] — a tabela conta 10 jogos e as fontes trazem 8
-- tabela publicada x jogos — 2º Turno / Norte Velho: Santa Mariana tabela [9, 4, 1, 4, 14, 9] jogos [7, 4, 1, 2, 14, 9] — a tabela conta 9 jogos e as fontes trazem 7
 - tabela publicada x jogos — 1º Turno / Norte Novo: Paranavaí tabela [9, 2, 4, 3, 12, 15] jogos [10, 2, 4, 4, 12, 19] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — 2º Turno / Norte Novo: Arapongas FC tabela [10, 5, 3, 2, 19, 9] jogos [10, 6, 2, 2, 19, 9] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / Norte Novo: Independente-PR tabela [10, 2, 4, 4, 12, 19] jogos [10, 3, 3, 4, 12, 19] — há jogo do clube sem conferência no ogol

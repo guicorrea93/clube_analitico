@@ -122,7 +122,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1994 | RSSSF + ogol | 12 | 79 (79) | 179 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 170 (169) | 447 | 5 | 6 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 12 | 113 (112) | 293 | 1 | 1 / 3 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 12 | 112 (112) | 288 | 1 | 2 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 12 | 85 (56) | 219 | 0 | 0 / 3 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 13 | 112 (92) | 290 | 3 | 2 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 14 | 153 (113) | 454 | 3 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -2425,8 +2425,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 
 ### 1997
 
-- tabela publicada x jogos — 1º Turno / -: Botafogo tabela [11, 11, 0, 0, 29, 8] jogos [12, 12, 0, 0, 33, 9] — a tabela conta 11 jogos e as fontes trazem 12
-- tabela publicada x jogos — 1º Turno / -: Fluminense tabela [11, 4, 3, 4, 13, 13] jogos [12, 4, 3, 5, 14, 17] — a tabela conta 11 jogos e as fontes trazem 12
 - tabela publicada x jogos — Terceira fase / -: Vasco tabela [5, 3, 2, 0, 10, 3] jogos [5, 3, 2, 0, 9, 3] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / -: Americano-RJ tabela [5, 2, 2, 1, 5, 4] jogos [5, 2, 2, 1, 4, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / -: Flamengo tabela [5, 1, 1, 3, 2, 5] jogos [5, 1, 1, 3, 2, 3] — há jogo do clube sem conferência no ogol
@@ -2434,6 +2432,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - tabela publicada x jogos — Final / -: Vasco tabela [2, 1, 0, 1, 1, 1] jogos [3, 1, 0, 2, 1, 2] — a tabela conta 2 jogos e as fontes trazem 3
 - mando invertido no ogol — RSSSF América-RJ 1-1 Olaria, ogol Olaria 1-1 América-RJ (1997-01-11); fica a RSSSF
 - mando invertido no ogol — RSSSF Madureira 1-2 Vasco, ogol Vasco 2-1 Madureira (1997-01-15); fica a RSSSF
+- mando invertido no ogol — RSSSF Fluminense 1-4 Botafogo, ogol Botafogo 4-1 Fluminense (1997-02-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 1-0 Fluminense, ogol Fluminense 0-1 Bangu (1997-03-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Botafogo 2-2 Flamengo, ogol Flamengo 2-2 Botafogo (1997-04-06); fica a RSSSF
 - mando invertido no ogol — RSSSF Bangu 3-0 Volta Redonda, ogol Volta Redonda 0-3 Bangu (1997-04-20); fica a RSSSF
@@ -2442,14 +2441,12 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - mando invertido no ogol — RSSSF Flamengo 0-2 Fluminense, ogol Fluminense 2-0 Flamengo (1997-05-17); fica a RSSSF
 - mando invertido no ogol — RSSSF Americano-RJ 0-1 Botafogo, ogol Botafogo 1-0 Americano-RJ (1997-05-18); fica a RSSSF
 - mando invertido no ogol — RSSSF Fluminense 2-1 Botafogo, ogol Botafogo 1-2 Fluminense (1997-07-02); fica a RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 25 jogos, com o Futebol Nacional dando a do ogol (ex.: Fluminense x Itaperuna, ogol 1997-02-07); fica a do ogol
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Volta Redonda 2-1 Madureira: RSSSF 1997-04-27, ogol 1997-04-23; fica a da RSSSF
-- jogo só no ogol, incluído em First Stage - First Phase: Botafogo 4-1 Fluminense (1997-02-23)
-- só na RSSSF (não achado no ogol): Fluminense 1-4 Botafogo (1997-02-02)
 - só na RSSSF (não achado no ogol): Americano-RJ 1-0 Flamengo (1997-05-14)
 - só na RSSSF (não achado no ogol): Flamengo 1-0 Vasco (1997-07-02)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Vasco x Flamengo (1997-05-18)
 - W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: Flamengo x Americano (1997-06-01)
+- datas_corrigidas.csv: Volta Redonda x Flamengo achado pelo confronto e o placar (data no pacote 1997-04-22, na linha 1997-04-23) -> 1997-04-22
 - datas_corrigidas.csv: Volta Redonda x Madureira achado pelo confronto e o placar (data no pacote 1997-04-27, na linha 1997-04-23) -> 1997-04-27
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Americano-RJ x Flamengo 1997-05-14 -> 1997-07-01, RSSSF ("rescheduled to Jul 1; Flamengo didn't play") e Futebol Nacional (01/07); BRARJ1-010)
 - 2 placares corrigidos (placares_corrigidos.csv, RSSSF e Futebol Nacional ("rescheduled to Jul 1; Flamengo didn't play"; D-59 A, BRARJ1-010))
@@ -2472,18 +2469,14 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - Olaria — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Olaria)
 - Volta Redonda — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Volta Redonda)
 - placar diferente no ogol — Madureira x Friburguense (1998-04-08): RSSSF 2-1, ogol 1-2; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 8 jogos, com o Futebol Nacional dando a do ogol (ex.: Friburguense x Vasco, ogol 1998-04-07); fica a do ogol
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vasco 5-0 Americano-RJ: RSSSF 1998-03-18, ogol 1998-02-01; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vasco 1-0 Bangu: RSSSF 1998-04-01, ogol 1998-01-18; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Botafogo 1-1 Fluminense: RSSSF 1998-04-01, ogol 1998-04-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Vasco 2-0 Madureira: RSSSF 1998-05-13, ogol 1998-04-30; fica a da RSSSF
-- só na RSSSF (não achado no ogol): Madureira 0-0 Friburguense (1998-01-25)
+- só na RSSSF (não achado no ogol): Madureira 0-0 Friburguense (1998-01-24)
 - só na RSSSF (não achado no ogol): América-RJ 1-0 Itaperuna (1998-01-25)
 - só na RSSSF (não achado no ogol): Olaria 0-0 Volta Redonda (1998-01-25)
 - só na RSSSF (não achado no ogol): Volta Redonda 0-1 América-RJ (1998-01-28)
 - só na RSSSF (não achado no ogol): Friburguense 0-0 Olaria (1998-01-28)
 - só na RSSSF (não achado no ogol): Itaperuna 0-1 Madureira (1998-01-28)
-- só na RSSSF (não achado no ogol): Madureira 3-1 América-RJ (1998-02-01)
+- só na RSSSF (não achado no ogol): Madureira 3-1 América-RJ (1998-01-31)
 - só na RSSSF (não achado no ogol): Olaria 3-1 Itaperuna (1998-02-01)
 - só na RSSSF (não achado no ogol): Friburguense 2-1 Volta Redonda (1998-02-01)
 - só na RSSSF (não achado no ogol): Madureira 0-1 Volta Redonda (1998-02-04)
@@ -2496,7 +2489,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - só na RSSSF (não achado no ogol): Volta Redonda 2-1 Olaria (1998-02-12)
 - só na RSSSF (não achado no ogol): Itaperuna 1-1 América-RJ (1998-02-12)
 - só na RSSSF (não achado no ogol): Madureira 4-0 Itaperuna (1998-02-14)
-- só na RSSSF (não achado no ogol): América-RJ 2-0 Volta Redonda (1998-02-14)
+- só na RSSSF (não achado no ogol): América-RJ 2-0 Volta Redonda (1998-02-15)
 - só na RSSSF (não achado no ogol): Olaria 3-3 Friburguense (1998-02-14)
 - só na RSSSF (não achado no ogol): América-RJ 1-1 Madureira (1998-02-18)
 - só na RSSSF (não achado no ogol): Volta Redonda 1-0 Friburguense (1998-02-18)

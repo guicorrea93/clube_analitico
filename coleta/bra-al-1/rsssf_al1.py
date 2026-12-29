@@ -448,6 +448,9 @@ def _al1984(t: str) -> str:
 
 
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1927: os dois W.O. contra o Flamengo vêm depois de uma linha em branco, sem data (herdavam o 11/09 do CRB 6-0
+    # Barroso; RC5-279)
+    ("al1927.htm", [(r"(?m)^(CRB[ \t]+WO-0[ \t]+Flamengo[ \t]*)$", r"[unknown]\n\1", "os W.O. contra o Flamengo, sem data")]),
     # 1988: a frase do bônus da fase final ("ASA and CSA entered with two bonus points each due to had won Primeiro / and
     # Segundo Turnos respectively.") era engolida pelos autores do jogo de cima; desde a revisão de 23/12, item 8, ela vem
     # sozinha e tem cara de "X won Y": vai entre parênteses, como nota, e sem o "won" (que o leitor toma por resultado)

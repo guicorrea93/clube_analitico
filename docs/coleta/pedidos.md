@@ -4099,3 +4099,34 @@ posições acima). Os outros rodados de novo: iguais. Teste de carga: OK nas 27.
 
 **Agente 1:** recarregar SC, SP, PA, Série C, AL, AM, BA, GO, MG, PE, PR, RN e RS (depois da reconferência). O RC5-269
 muda o vice de SC 1931 (Caxias-SC, como estava antes de dfd9b513).
+
+## Parecer da revisão de 26/12 (Brasil): datas (parte A do resto) — 29/12/2026
+
+Resto do recado de 26/12, parte A: as datas (regressões e baixos) e as regras D-245 e D-246.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| D-245 | feito | leitor comum (`datas_corrigidas.nota_do_intervalo`, chamada pelo `aplicar` de cada estado; também na A2): o jogo do intervalo de datas com o dia do ogol fica com o dia e a nota "data entre ... (a página dá só o intervalo; dia do ogol)"; fora do intervalo, "dia do ogol, fora do intervalo que a página dá (...)". SP, PE, A2 e Copa |
+| D-246 | feito | leitor comum: o dia marcado como incerto ("[Oct 28?]", "[Jun 23 or 25?]") fica com o 1º dia e a nota "data incerta (a página: ...)" |
+| RC5-243 (Copa 1999) | feito | sem a nota de intervalo quando a linha do jogo traz o dia ("[Feb 18]", "[Feb 3; Feb 18]"): os 56 jogos |
+| RC5-244 (Copa 1994) | feito | as quartas com a nota da D-245; os 3 fora do intervalo com "dia do ogol, fora do intervalo que a página dá (05/06 a 12/06)" |
+| RC5-272 (AM 2020) | feito | o 2º campeonato (fase de grupos, semifinais, 3º lugar e final) em fev-mar de 2021, como o ogol ("a new short championship in 2021") |
+| RC5-275 (SP) | feito | leitor comum: "[postponed to Mar 15]" ao lado do jogo dá a data dele (os 9 de 1995); os outros 7 (1969, 1988, 1994, 1998 dois, 2004, 2014) pelo ogol e o FN (`datas_corrigidas.csv`, novo no SP). O código do ogol do Portuguesa Santista 2-1 Juventus de 1998 segue no jogo do torneio de rebaixamento (a data está certa) |
+| RC5-276 (RJ 1997-1998) | feito | a data entre colchetes no fim da linha ("Vasco 1-0 Bangu [Jan 18]") é o dia do jogo (21 jogos; o Botafogo 4-1 Fluminense que vinha só do ogol junta com o da página) |
+| RC5-277 (RS 1995) | feito | Primeira fase Ypiranga 1-0 Inter em 15/04 (FN) e a Fase final em 19/07 (página) |
+| RC5-278 (BA 1997, 1999) | feito | 1999 15 e 16/05; 1997 29/05, 01/06 e 02/06 (ogol e FN) |
+| RC5-279 (AL) | feito | 2004 a ida da final sem data ("[May 59]"; o ogol dá 09/05, o dia que a página dá à volta), a volta em 09/05; 2008 as voltas das semifinais em 13/04 (página); 1927 os dois W.O. sem data |
+| RC5-280 (MG 1933) | feito | América-MG 4-1 Retiro em 21/01/1934 (leitor comum: "[1934, Jan 21]") |
+| RC5-293 (PB 2016) | feito | Serra Branca 2-2 Treze em 11/02 (ogol e FN) |
+| RC5-296 (MA 1981) | feito | a nota "data incerta (a página: Jun 23 or 25?)" nos jogos dessas rodadas (D-246) |
+| RC5-143 (RS 1979) | feito | os 9 jogos em 04 e 05/04 (página; o ogol também no 05/04), por cima do FN, que põe duas rodadas em 01/04 |
+| RC5-360 (RN 1950, parecer de 29/12) | feito | ABC +1 no 2º turno (20 pontos, Santa Cruz 19, como a página), com a nota: o União não aceitou jogar de novo e o ABC ganhou os pontos do 2-2 de 30/11 |
+| RC5-367 (RO 2003, parecer de 29/12) | feito | CFA sem o -3 (25 pontos; a linha da página, 7 V e 1 E, fecha com 22 no grupo, como o Bola) |
+| RC5-144 (PR 1963) | feito | "[date unknowed]" é data desconhecida: o 2º Guarani 1-3 Cambará fica sem data; e "W-0" é W.O. (leitor comum): entram os dois Cambará W-0 Santa Mariana (a tabela do returno dá 10 jogos ao Cambará: os dois blocos são jogos) |
+
+Pelo "W-0" do leitor comum entram também W.O. que sumiam: BA 1953 Ypiranga x Guarany, BA 1960 Bahia e Botafogo x
+Fluminense de Feira, PR 1935 Nacional x Ferroviário e x Britânia (a classificação de 1935 muda do 7º ao 10º).
+
+**Mudam:** RN, RO, SP, RJ, RS, BA, PR, AL, AM, MG, PB, MA, PE, A2 e Copa. Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar RN, RO, SP, RJ, RS, BA, PR, AL, AM, MG, PB, MA, PE, A2 e Copa (depois da reconferência).

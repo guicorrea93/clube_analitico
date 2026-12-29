@@ -1330,8 +1330,14 @@ SEM_VICE: dict[str, str] = {}
 AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {
     # RC5-289: "8.Palmeira 7 3 1 3 9-11 -2 [2]" e "[2] Had 12 points deducted for fielding an underage player" (1º turno)
     "2021": {("Primeira fase", "Palmeira do Potengi"): -12},
+    # RC5-360 (revisão de 29/12): "O União de Parnamirim não aceitou jogar novamente e o ABC ganhou os pontos do jogo" (o 2-2
+    # de 30/11): +1 (a vitória no lugar do empate); a tabela da página: ABC 20, Santa Cruz 19
+    "1950": {("2º Turno", "ABC"): 1},
 }
 OBS_EDICAO: dict[str, list[str]] = {
+    "1950": ["o ABC 2-2 União de Parnamirim de 30/11 foi anulado pela federação, que marcou outro jogo; o União não aceitou "
+             "jogar e o ABC ganhou os pontos do jogo (+1), ficando à frente do Santa Cruz (página da RSSSF: ABC 20, Santa "
+             "Cruz 19); o placar de campo fica"],
     "1920": ["título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista "
              "da RSSSF e o Futebol Nacional dão só o América"],
     "1921": ["título dividido entre o Centro Esportivo Natalense (Atlético Potiguar) e o ABC (D-180, D-07): Bola n@ Área, "

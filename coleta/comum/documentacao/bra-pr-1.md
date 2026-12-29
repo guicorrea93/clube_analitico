@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 14560; **gols:** 41677; **gols com autor:** 2496 (6%); **cartões:** 0.
+- **Jogos:** 14564; **gols:** 41677; **gols com autor:** 2496 (6%); **cartões:** 0.
 - **Clubes:** 144; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3105 linhas.
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 195 tabelas fecham com os jogos e 190 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 196 tabelas fecham com os jogos e 189 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1925, 1926, 1927, 1929, 1931, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2024, 2026.
 - Temporadas sem tabela para conferir: 1917, 1924, 1930, 1935, 1955, 1970, 1980, 1994, 1996.
 - Temporadas com menos jogos do que o ogol: 2014 (92 de 94).
@@ -35,10 +35,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 |---|---|---|---|---|---|---|---|---|---|
 | 1910s | 179 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1920s | 326 | 98% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 1930s | 367 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1930s | 369 | 95% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1940s | 462 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 1098 | 100% | 0% | 10% | 0% | 0% | 0% | 2% | 0.0 |
-| 1960s | 3004 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 3006 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 2071 | 99% | 0% | 57% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 2049 | 100% | 0% | 28% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2326 | 99% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1019 | 100% | 98% | 92% | 0% | 0% | 0% | 84% | 0.0 |
 | 2020s | 534 | 100% | 100% | 84% | 30% | 15% | 0% | 12% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13788; Futebol Nacional: 746; ogol: 26.
+**Fonte de cada jogo:** RSSSF Brasil: 13792; Futebol Nacional: 746; ogol: 26.
 
 ## 5. Formato ao longo do tempo
 

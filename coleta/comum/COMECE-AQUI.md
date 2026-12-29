@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
+Última atualização: 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
+seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
 D-193 e D-194; seção 6, "Médios e baixos, lote 4"). Antes: 26/12/2026 (lote 3: RR, RO e PI, com a D-177 e a D-189). Antes: 26/12/2026 (lote 2: SE, DF e MS, e os novos da reconferência, RC5-283 a 292).
 Antes: 26/12/2026 (lote 1: RN, PB e MA). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
@@ -1332,6 +1333,18 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **PA 2012 (RC5-273):** dois jogos do São Raimundo que a página escreve como São Francisco (correção da página).
 - **Série C 1992 (RC5-241):** a final de volta em 13/06 (`datas_corrigidas.csv`).
 - **Falta do recado de 26/12:** RC5-242 a 244, 254 a 256, 259, 260, 271, 272, 274 a 282, 293 a 297, D-245 a D-247 (lote 5).
+
+**Datas do recado de 26/12 (parte A, 29/12)**
+- **D-245 (`datas_corrigidas.nota_do_intervalo`):** o jogo do intervalo com o dia do ogol fica com o dia e a nota "(a página
+  dá só o intervalo; dia do ogol)"; fora do intervalo, a nota diz isso. Roda dentro do `aplicar` (e na A2, à parte).
+- **D-246 (leitor comum):** "[Oct 28?]", "[Jun 23 or 25?]": o 1º dia, com a nota "data incerta (a página: ...)".
+- **Leitor comum:** "[postponed to Mar 15]" dá a data do jogo (SP 1995); "[1934, Jan 21]" (ano antes do mês); "[date
+  unknowed]" é data desconhecida; "W-0" e "0-W" são W.O. (PR 1963 e 1935, BA 1953 e 1960); a nota de intervalo não vale
+  quando a linha do jogo traz o dia (Copa 1999).
+- **Por estado:** SP passou a usar `datas_corrigidas.csv` (ogol + FN, RC5-275); RJ 1997-1998 a data do fim da linha é o dia
+  do jogo (`rsssf_rj1.ler`); AM 2020 o 2º campeonato em 2021; RS 1979 `datas_corrigidas` também no ano do FN.
+- **Parecer de 29/12:** RN 1950 ABC +1 (`AJUSTE_MANUAL`, RC5-360) e RO 2003 CFA sem o -3 (`SEM_AJUSTE`, RC5-367). D-256:
+  PI 2016 fica o 3-1 de campo, com a nota do TJD-PI.
 
 ## 7. Decisões do Guilherme já tomadas
 

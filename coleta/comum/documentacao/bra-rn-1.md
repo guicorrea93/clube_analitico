@@ -210,6 +210,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1943: sem artilheiro: a lista da RSSSF dá Piolho (Santa Cruz), 8 gols; o Futebol Nacional dá Wilson (Atlético), 18 (D-75, sem 3ª fonte)
 - 1945: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página
 - 1946: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
+- 1950: o ABC 2-2 União de Parnamirim de 30/11 foi anulado pela federação, que marcou outro jogo; o União não aceitou jogar e o ABC ganhou os pontos do jogo (+1), ficando à frente do Santa Cruz (página da RSSSF: ABC 20, Santa Cruz 19); o placar de campo fica
 - 1952: sem artilheiro: a lista da RSSSF dá Gilvandro (América), 13 gols; o Futebol Nacional dá Gilvan (América), 8 (D-75, sem 3ª fonte)
 - 1955: sem artilheiro: a lista da RSSSF dá Macau (ABC), 12 gols; o Futebol Nacional dá Saquinho (América), 14 (D-75, sem 3ª fonte)
 - 1956: vice: o ABC, 2º na tabela da página e na lista da RSSSF; o Futebol Nacional dá o vice dividido entre ABC e Riachuelo, e a Bola n@ Área e o Campeões do Futebol dão o Riachuelo (BRRN1-012)
@@ -241,6 +242,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Punições em pontos:**
 
 - 1943: Atlético Potiguar -4
+- 1950: ABC 1
 - 1956: Grêmio Natalense 2
 - 1988: Riachuelo-RN -5
 - 1997: ABC 2
@@ -271,6 +273,7 @@ Registradas nos módulos de `coleta/bra-rn-1/`; cada uma também aparece no rela
 
 ### Observações das edições (`importar.OBS_EDICAO`)
 
+- **1950:** o ABC 2-2 União de Parnamirim de 30/11 foi anulado pela federação, que marcou outro jogo; o União não aceitou jogar e o ABC ganhou os pontos do jogo (+1), ficando à frente do Santa Cruz (página da RSSSF: ABC 20, Santa Cruz 19); o placar de campo fica
 - **1920:** título dividido entre América e ABC (D-180, D-07): Wikipédia en e as listas que dão o ABC 57 títulos; a lista da RSSSF e o Futebol Nacional dão só o América
 - **1921:** título dividido entre o Centro Esportivo Natalense (Atlético Potiguar) e o ABC (D-180, D-07): Bola n@ Área, Campeões do Futebol e Wikipédia en; a lista da RSSSF e o Futebol Nacional dão só o Centro (e o vice dividido entre ABC e América)
 - **1926:** título dividido entre América e ABC (D-180, D-07): Campeões do Futebol e Wikipédia en ("tie for champion"); a lista da RSSSF e o Futebol Nacional dão o América campeão e o ABC vice
@@ -293,6 +296,7 @@ Registradas nos módulos de `coleta/bra-rn-1/`; cada uma também aparece no rela
 ### Punições em pontos (`importar.AJUSTE_MANUAL`)
 
 - **2021:** ('Primeira fase', 'Palmeira do Potengi') → -12
+- **1950:** ('2º Turno', 'ABC') → 1
 
 ### Nomes da página casados à mão com o clube (todas as temporadas) (`importar.NOME_CODIGO`)
 

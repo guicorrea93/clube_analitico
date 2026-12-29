@@ -21,7 +21,27 @@ def ler(pasta: Path) -> list[dict]:
     return list(csv.DictReader(open(f, encoding="utf-8"))) if f.exists() else []
 
 
+_NOTA_INTERVALO = re.compile(r"data entre (\d{2})/(\d{2}) e (\d{2})/(\d{2}) \(a página dá só o intervalo\)")
+
+
+def nota_do_intervalo(partidas: list) -> None:
+    """Jogo do intervalo de datas da página (D-228) que ganhou o dia de outra fonte (o ogol, o Futebol Nacional): fica o
+    dia, com a nota "(a página dá só o intervalo; dia do ogol)" (D-245, 26/12); o dia fora do intervalo diz isso (RC5-244:
+    Copa de 1994, "[ Jun 5 - Jun 12 ]" e o ogol em 04, 14 e 19/06)."""
+    for p in partidas:
+        m = _NOTA_INTERVALO.search(getattr(p, "obs", "") or "")
+        if not m or not p.data:
+            continue
+        fonte = "do ogol" if "ogol" in (getattr(p, "fonte_id", "") or "") else "de outra fonte"
+        d1, d2, dj = (int(m[2]), int(m[1])), (int(m[4]), int(m[3])), (int(p.data[5:7]), int(p.data[8:10]))
+        dentro = d1 <= dj <= d2 if d1 <= d2 else (dj >= d1 or dj <= d2)   # "[Dec 28-Jan 3]": vira o ano
+        novo = (f"data entre {m[1]}/{m[2]} e {m[3]}/{m[4]} (a página dá só o intervalo; dia {fonte})" if dentro else
+                f"dia {fonte}, fora do intervalo que a página dá ({m[1]}/{m[2]} a {m[3]}/{m[4]})")
+        p.obs = p.obs.replace(m[0], novo)
+
+
 def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
+    nota_do_intervalo(partidas)
     linhas = [r for r in ler(pasta) if r["temporada"] == str(ano)]
     if not linhas:
         return

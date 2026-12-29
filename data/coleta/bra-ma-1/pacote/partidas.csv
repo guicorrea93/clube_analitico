@@ -686,13 +686,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-0001,1981,Fase preliminar,,,1981-06-21,,Tocantins-MA,Maranhão,1,2,,,,,,,RSSSF Brasil,,,
 1981-0002,1981,Fase preliminar,,,1981-06-21,,Sampaio Corrêa,Lago Verde,1,0,,,,,,,RSSSF Brasil,,,
 1981-0003,1981,Fase preliminar,,,1981-06-23,,Imperatriz,Maranhão,0,0,,,,,,,RSSSF Brasil,,,
-1981-0004,1981,Fase preliminar,,,1981-06-23,,Moto Club,Vitória do Mar,7,0,,,,,,,RSSSF Brasil,,,
-1981-0005,1981,Fase preliminar,,,1981-06-23,,Expressinho,Tocantins-MA,0,0,,,,,,,RSSSF Brasil,,,
+1981-0004,1981,Fase preliminar,,,1981-06-23,,Moto Club,Vitória do Mar,7,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Jun 23 or 25?)
+1981-0005,1981,Fase preliminar,,,1981-06-23,,Expressinho,Tocantins-MA,0,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Jun 23 or 25?)
 1981-0006,1981,Fase preliminar,,,1981-06-27,,Imperatriz,Expressinho,0,0,,,,,,,RSSSF Brasil,,,
-1981-0007,1981,Fase preliminar,,,1981-06-27,,Moto Club,São José (São Luís),2,1,,,,,,,RSSSF Brasil,,,
-1981-0008,1981,Fase preliminar,,,1981-06-27,,Maranhão,Lago Verde,1,0,,,,,,,RSSSF Brasil,,,
+1981-0007,1981,Fase preliminar,,,1981-06-27,,Moto Club,São José (São Luís),2,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Jun 27 or 28?)
+1981-0008,1981,Fase preliminar,,,1981-06-27,,Maranhão,Lago Verde,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Jun 27 or 28?)
 1981-0009,1981,Fase preliminar,,,1981-07-01,,Maranhão,Vitória do Mar,1,0,,,,,,,RSSSF Brasil,,,
-1981-0010,1981,Fase preliminar,,,1981-07-01,,Sampaio Corrêa,São José (São Luís),4,3,,,,,,,RSSSF Brasil,,,
+1981-0010,1981,Fase preliminar,,,1981-07-01,,Sampaio Corrêa,São José (São Luís),4,3,,,,,,,RSSSF Brasil,,,data incerta (a página: Jul 1 or 7?)
 1981-0011,1981,Fase preliminar,,,1981-07-02,,Tocantins-MA,Lago Verde,2,1,,,,,,,RSSSF Brasil,,,2-0?
 1981-0012,1981,Fase preliminar,,,1981-07-04,,Imperatriz,Lago Verde,2,0,,,,,,,RSSSF Brasil,,,
 1981-0013,1981,Fase preliminar,,,1981-07-05,,Maranhão,São José (São Luís),3,1,,,,,,,RSSSF Brasil,,,
@@ -715,17 +715,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-0030,1981,Fase preliminar,,,1981-07-25,,Tocantins-MA,Moto Club,1,0,,,,,,,RSSSF Brasil,,,
 1981-0031,1981,Fase preliminar,,,1981-07-26,,São José (São Luís),Expressinho,0,2,,,,,,,RSSSF Brasil,,,
 1981-0032,1981,Fase preliminar,,,1981-07-26,,Sampaio Corrêa,Maranhão,1,4,,,,,,,RSSSF Brasil,,,
-1981-0033,1981,Fase preliminar,,,1981-07-26,,Imperatriz,Vitória do Mar,5,1,,,,,,,RSSSF Brasil,,,
+1981-0033,1981,Fase preliminar,,,1981-07-26,,Imperatriz,Vitória do Mar,5,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Jul 26 or 28?)
 1981-0034,1981,Fase preliminar,,,1981-07-30,,Tocantins-MA,Vitória do Mar,0,4,,,,,,,RSSSF Brasil,,,
 1981-0035,1981,Fase preliminar,,,1981-08-02,,Vitória do Mar,Expressinho,1,4,,,,,,,RSSSF Brasil,,,
 1981-0036,1981,Fase preliminar,,,1981-08-02,,Imperatriz,Tocantins-MA,0,0,,,,,,,RSSSF Brasil,,,
 1981-0037,1981,1º Turno,,,1981-08-02,,Maranhão,São José (São Luís),1,0,,,,,,,RSSSF Brasil,,,
-1981-0038,1981,1º Turno,,,1981-08-05,,Moto Club,Vitória do Mar,1,0,,,,,,,RSSSF Brasil,,,
-1981-0039,1981,1º Turno,,,1981-08-05,,Imperatriz,São José (São Luís),1,0,,,,,,,RSSSF Brasil,,,
-1981-0040,1981,1º Turno,,,1981-08-05,,Maranhão,Lago Verde,2,1,,,,,,,RSSSF Brasil,,,
+1981-0038,1981,1º Turno,,,1981-08-05,,Moto Club,Vitória do Mar,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Aug 5 or 6?)
+1981-0039,1981,1º Turno,,,1981-08-05,,Imperatriz,São José (São Luís),1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Aug 5 or 6?)
+1981-0040,1981,1º Turno,,,1981-08-05,,Maranhão,Lago Verde,2,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Aug 5 or 6?)
 1981-0041,1981,1º Turno,,,1981-08-08,,Tocantins-MA,São José (São Luís),3,0,,,,,,,RSSSF Brasil,,,
 1981-0042,1981,1º Turno,,,1981-08-08,,Maranhão,Expressinho,1,0,,,,,,,RSSSF Brasil,,,
-1981-0043,1981,1º Turno,,,1981-08-08,,Moto Club,Lago Verde,5,0,,,,,,,RSSSF Brasil,,,
+1981-0043,1981,1º Turno,,,1981-08-08,,Moto Club,Lago Verde,5,0,,,,,,,RSSSF Brasil,,,data incerta (a página: Aug 8 or 9?)
 1981-0044,1981,1º Turno,,,1981-08-12,,Tocantins-MA,Maranhão,0,1,,,,,,,RSSSF Brasil,,,
 1981-0045,1981,1º Turno,,,1981-08-13,,Sampaio Corrêa,Expressinho,1,1,,,,,,,RSSSF Brasil,,,
 1981-0046,1981,1º Turno,,,1981-08-13,,Vitória do Mar,São José (São Luís),2,2,,,,,,,RSSSF Brasil,,,
@@ -741,13 +741,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1981-0056,1981,1º Turno,,,1981-08-30,,Imperatriz,Vitória do Mar,3,1,,,,,,,RSSSF Brasil,,,
 1981-0057,1981,1º Turno,,,1981-08-30,,Sampaio Corrêa,Lago Verde,0,0,,,,,,,RSSSF Brasil,,,
 1981-0058,1981,1º Turno,,,1981-08-30,,Moto Club,São José (São Luís),1,0,,,,,,,RSSSF Brasil,,,
-1981-0059,1981,1º Turno,,,1981-09-01,,Tocantins-MA,Vitória do Mar,2,1,,,,,,,RSSSF Brasil,,,
+1981-0059,1981,1º Turno,,,1981-09-01,,Tocantins-MA,Vitória do Mar,2,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Sep 1 or 2?)
 1981-0060,1981,1º Turno,,,1981-09-02,,Expressinho,Lago Verde,2,0,,,,,,,RSSSF Brasil,,,
 1981-0061,1981,1º Turno,,,1981-09-02,,Sampaio Corrêa,São José (São Luís),6,1,,,,,,,RSSSF Brasil,,,
 1981-0062,1981,1º Turno,,,1981-09-05,,Expressinho,Imperatriz,0,0,,,,,,,RSSSF Brasil,,,
 1981-0063,1981,1º Turno,,,1981-09-06,,Maranhão,Moto Club,0,0,,,,,,,RSSSF Brasil,,,
 1981-0064,1981,1º Turno,,,1981-09-08,,Sampaio Corrêa,Imperatriz,1,0,,,,,,,RSSSF Brasil,,,
-1981-0065,1981,1º Turno,,,1981-09-09,,Expressinho,Tocantins-MA,1,1,,,,,,,RSSSF Brasil,,,
+1981-0065,1981,1º Turno,,,1981-09-09,,Expressinho,Tocantins-MA,1,1,,,,,,,RSSSF Brasil,,,data incerta (a página: Sep 9 or Oct 6?)
 1981-0066,1981,1º Turno,,,1981-09-13,,Sampaio Corrêa,Tocantins-MA,2,1,,,,,,,RSSSF Brasil,,,
 1981-0067,1981,1º Turno,,,1981-09-16,,Maranhão,Sampaio Corrêa,1,0,,,,,,,RSSSF Brasil,,,
 1981-0068,1981,1º Turno,,,1981-09-17,,Vitória do Mar,Lago Verde,0,0,,,,,,,RSSSF Brasil,,,

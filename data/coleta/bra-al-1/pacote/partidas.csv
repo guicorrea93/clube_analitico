@@ -640,10 +640,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0004,1984,1º Turno,,,1984-04-29,,Penedense,CRB,0,2,,,,,,,RSSSF Brasil,,,
 1984-0005,1984,1º Turno,,,1984-05-02,,CRB,Capelense-AL,5,0,,,,,,,RSSSF Brasil,,,
 1984-0006,1984,1º Turno,,,1984-05-02,,Ferroviário-AL,Penedense,3,2,,,,,,,RSSSF Brasil,,,
-1984-0007,1984,1º Turno,,,1984-05-06,,CRB,São Domingos,1,0,,,,,,,RSSSF Brasil,,,
-1984-0008,1984,1º Turno,,,1984-05-06,,CSE,Ferroviário-AL,1,0,,,,,,,RSSSF Brasil,,,
-1984-0009,1984,1º Turno,,,1984-05-06,,ASA,CSA,1,0,,,,,,,RSSSF Brasil,,,
-1984-0010,1984,1º Turno,,,1984-05-06,,Penedense,Capelense-AL,1,0,,,,,,,RSSSF Brasil,,,
+1984-0007,1984,1º Turno,,,1984-05-06,,CRB,São Domingos,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 6?)
+1984-0008,1984,1º Turno,,,1984-05-06,,CSE,Ferroviário-AL,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 6?)
+1984-0009,1984,1º Turno,,,1984-05-06,,ASA,CSA,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 6?)
+1984-0010,1984,1º Turno,,,1984-05-06,,Penedense,Capelense-AL,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 6?)
 1984-0011,1984,1º Turno,,,1984-05-09,,São Domingos,CSE,0,1,,,,,,,RSSSF Brasil,,,
 1984-0012,1984,1º Turno,,,1984-05-09,,CSA,Penedense,3,0,,,,,,,RSSSF Brasil,,,
 1984-0013,1984,1º Turno,,,1984-05-12,,Penedense,ASA,0,2,,,,,,,RSSSF Brasil,,,
@@ -658,9 +658,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0022,1984,1º Turno,,,1984-05-19,,Capelense-AL,CSA,0,1,,,,,,,RSSSF Brasil,,,
 1984-0023,1984,1º Turno,,,1984-05-23,,ASA,Capelense-AL,1,1,,,,,,,RSSSF Brasil,,,
 1984-0024,1984,1º Turno,,,1984-05-23,,CSA,CSE,1,0,,,,,,,RSSSF Brasil,,,
-1984-0025,1984,1º Turno,,,1984-05-26,,CRB,CSA,0,0,,,,,,,RSSSF Brasil,,,
-1984-0026,1984,1º Turno,,,1984-05-26,,Penedense,São Domingos,1,0,,,,,,,RSSSF Brasil,,,
-1984-0027,1984,1º Turno,,,1984-05-26,,Capelense-AL,Ferroviário-AL,1,1,,,,,,,RSSSF Brasil,,,
+1984-0025,1984,1º Turno,,,1984-05-26,,CRB,CSA,0,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 26?)
+1984-0026,1984,1º Turno,,,1984-05-26,,Penedense,São Domingos,1,0,,,,,,,RSSSF Brasil,,,data incerta (a página: May 26?)
+1984-0027,1984,1º Turno,,,1984-05-26,,Capelense-AL,Ferroviário-AL,1,1,,,,,,,RSSSF Brasil,,,data incerta (a página: May 26?)
 1984-0028,1984,Fase final,,1,1984-05-30,,CSA,CSE,2,0,,,,,,,RSSSF Brasil,,,
 1984-0029,1984,Fase final,,1,1984-05-30,,CRB,ASA,0,2,,,,,,,RSSSF Brasil,,,
 1984-0030,1984,Fase final,,2,1984-06-05,,CSA,ASA,2,1,,,,,,,RSSSF Brasil,,,
@@ -2254,8 +2254,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0070,2004,Segunda fase,,,2004-05-02,,Coruripe,CRB,3,2,,,,,,,RSSSF Brasil,ogol:8626525,,
 2004-0071,2004,Primeira fase - Final,,,2004-03-14,,Corinthians-AL,CRB,2,1,,,,,,,RSSSF Brasil,ogol:8626518,,
 2004-0072,2004,Primeira fase - Final,,,2004-03-18,,CRB,Corinthians-AL,0,1,,,,,,,RSSSF Brasil,ogol:8626519,,
-2004-0073,2004,Final,,,2004-05-09,,Coruripe,Corinthians-AL,3,2,,,,,,,RSSSF Brasil,ogol:8626516,,
-2004-0074,2004,Final,,,2004-05-09,,Corinthians-AL,Coruripe,2,0,,,,,,,RSSSF Brasil,ogol:8626517,,
+2004-0073,2004,Final,,,2004-05-09,,Corinthians-AL,Coruripe,2,0,,,,,,,RSSSF Brasil,ogol:8626517,,
+2004-0074,2004,Final,,,,,Coruripe,Corinthians-AL,3,2,,,,,,,RSSSF Brasil,ogol:8626516,,
 2005-0001,2005,Primeira fase,,1,2005-01-29,15:15,Murici,Coruripe,2,1,,,,,,,RSSSF Brasil,ogol:8622102,,
 2005-0002,2005,Primeira fase,,1,2005-01-30,15:15,Bom Jesus-AL,CRB,3,1,,,,,,,RSSSF Brasil,ogol:8622105,,
 2005-0003,2005,Primeira fase,,1,2005-01-30,15:15,Penedense,Dimensão Saúde,2,0,,,,,,,RSSSF Brasil,ogol:8622103,,
@@ -2745,8 +2745,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0077,2008,2º Turno,,10,2008-04-13,,Santa Rita,Ipanema-AL,1,2,,,,,,,RSSSF Brasil,ogol:543199,,
 2008-0078,2008,2º Turno - Semifinal,,,2008-04-09,,CRB,ASA,1,1,,,,,,,RSSSF Brasil,ogol:543200,,
 2008-0079,2008,2º Turno - Semifinal,,,2008-04-09,,Coruripe,CSA,1,2,,,,,,,RSSSF Brasil,ogol:543201,,
-2008-0080,2008,2º Turno - Semifinal,,,2008-04-20,,ASA,CRB,2,2,,,,,,,RSSSF Brasil,ogol:543202,,
-2008-0081,2008,2º Turno - Semifinal,,,2008-04-20,,CSA,Coruripe,1,1,,,,,,,RSSSF Brasil,ogol:543203,"[Ricardo Miranda, Ivan]",
+2008-0080,2008,2º Turno - Semifinal,,,2008-04-13,,ASA,CRB,2,2,,,,,,,RSSSF Brasil,ogol:543202,,
+2008-0081,2008,2º Turno - Semifinal,,,2008-04-13,,CSA,Coruripe,1,1,,,,,,,RSSSF Brasil,ogol:543203,"[Ricardo Miranda, Ivan]",
 2008-0082,2008,2º Turno - Final,,,2008-04-16,,CSA,ASA,3,0,,,,,,,RSSSF Brasil,ogol:543204,,
 2008-0083,2008,2º Turno - Final,,,2008-04-20,,ASA,CSA,1,2,,,,,,,RSSSF Brasil,ogol:543205,,
 2008-0084,2008,Final,,,2008-05-01,,ASA,CSA,1,2,,,,,,,RSSSF Brasil,ogol:543206,,

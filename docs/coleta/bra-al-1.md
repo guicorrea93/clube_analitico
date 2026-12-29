@@ -913,7 +913,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Corinthians-AL 2-0 Coruripe: RSSSF 2004-05-09, ogol 2004-05-15; fica a da RSSSF
 - só na RSSSF (não achado no ogol): ASA 1-2 Coruripe (2004-04-21)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 ASA (2004-04-25)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: CRB x ASA 2004-04-18 -> 2004-04-17, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: CRB x ASA 2004-04-18 -> 2004-04-17, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - Primeira fase: Coruripe com 16 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Coruripe win Second Stage: Coruripe com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 - Coruripe win Second Stage: Capela com 4 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
@@ -1042,7 +1042,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Murici 1-1 Igaci (2008-02-10)
 - só na RSSSF (não achado no ogol): CSA 2-1 Corinthians-AL (2008-03-13)
 - só na RSSSF (não achado no ogol): Coruripe 2-1 Ipanema-AL (2008-03-13)
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Igaci x ASA 2008-02-24 -> 2008-02-23, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
+- 3 datas corrigidas (datas_corrigidas.csv; ex.: Igaci x ASA 2008-02-24 -> 2008-02-23, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - Fase única: CSA com 34 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 2009

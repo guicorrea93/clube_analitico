@@ -32,7 +32,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1917 | RSSSF + ogol | 5 | 20 (20) | 36 | 17 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
 | 1918 | RSSSF + ogol | 5 | 17 (17) | 50 | 39 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1919 | RSSSF + ogol | 4 | 12 (11) | 39 | 8 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 78 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF + ogol | 12 | 48 (42) | 180 | 97 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF + ogol | 7 | 43 (43) | 129 | 62 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1923 | RSSSF + ogol | 7 | 19 (21) | 70 | 24 | 0 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -46,7 +46,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 253 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 261 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF + ogol | 6 | 30 (30) | 141 | 129 | 1 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
 | 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -191,7 +191,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo anulado ou cancelado fica de fora: Yale 6-0 Alves Nogueira (1920-07-25) [annulled]
 - jogo anulado ou cancelado fica de fora: Luzitano 3-2 Alves Nogueira (1920-09-19) [annulled]
 - 1 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Guarany 3-2 Ipanema (13/03/1921)
-- data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Atlético-MG x Sete de Setembro-MG, ogol 1921-01-09); fica a do ogol
 - campeão pela lista oficial, América-MG; o 1º pela soma dos jogos da última fase é Sete de Setembro-MG (desempate, jogo extra ou pontos tirados fora de campo)
 
 ### 1921
@@ -435,7 +434,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Retiro na Fase única sempre na mesma ordem) — ogol Retiro 1-3 Atlético-MG (1933-06-25)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Cruzeiro x Atlético-MG na Fase única sempre na mesma ordem) — ogol Atlético-MG 2-3 Cruzeiro (1933-10-22)
 - placar diferente no ogol — Retiro x América-MG (1933-07-02): RSSSF 3-2, ogol 3-0; fica o da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 4-1 Retiro: RSSSF 1933-12-10, ogol 1934-01-21; fica a da RSSSF
 - só na RSSSF (não achado no ogol): Tupynambás None-None Atlético-MG (1933-10-29)
 - só na RSSSF (não achado no ogol): Tupi None-None Retiro (1933-11-12)
 - só na RSSSF (não achado no ogol): Sport-MG None-None América-MG (1933-11-19)

@@ -390,6 +390,15 @@ def ler(temporada: str):
         x.grupo = _grupo_limpo(x.grupo)
     for j in jogos:   # "- Mangueira": traço que sobra da data em algumas linhas
         j.mandante, j.visitante = j.mandante.lstrip("-– ").strip(), j.visitante.lstrip("-– ").strip()
+    # 1997 e 1998: a data entre colchetes no fim da linha ("Vasco 1-0 Bangu  [Jan 18]", sob "Round 6 [Apr 1]") é o dia do
+    # jogo, fora da rodada (o Futebol Nacional dá 18/01/1998; RC5-276): vale ela, e sai da nota
+    if ano_de(temporada) in (1997, 1998):
+        for j in jogos:
+            if j.data and (md := re.fullmatch(r"\s*(" + rsssf.MES_EN + r")[a-z]*\.?\s+(\d{1,2})\s*", j.nota or "", re.I)):
+                mes, dia = rsssf.MESES.get(md[1].lower()[:3]), int(md[2])
+                if mes and 1 <= dia <= 31:
+                    j.data = f"{int(j.data[:4]) + (1 if mes < int(j.data[5:7]) - 6 else -1 if mes > int(j.data[5:7]) + 6 else 0):04d}-{mes:02d}-{dia:02d}"
+                    j.nota = ""
     jogos = sem_sumulas(jogos)
     _grupos_pelas_tabelas(jogos, tabelas)
     return jogos, tabelas

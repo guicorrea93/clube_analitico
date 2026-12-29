@@ -292,6 +292,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - RIACHUELO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
 - 2º Turno: União de Parnamirim com 13 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
 - 2º Turno: ABC com 20 pontos na classificação geral (+1), sem desconto nem bônus escrito na página: sem ajuste
+- 2º Turno: ABC +1 ponto(s) (AJUSTE_MANUAL)
 
 ### 1951
 

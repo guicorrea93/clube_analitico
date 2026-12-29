@@ -231,7 +231,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1994: SE Ariquemes 1
 - 1994: Flamengo-RO 1
-- 2003: CFA -3
 - 2013: Ariquemes -3
 - 2016: Ji-Paraná -3
 - 2018: Guajará -6
