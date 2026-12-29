@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 4996 (43%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 79 edições; **tabelas publicadas guardadas para conferência:** 413 linhas.
-- **No banco:** sim; **último commit do pacote:** 222315857.
+- **No banco:** sim; **último commit do pacote:** 16520fc98.
 - **Observação da competição:** 1ª divisão do Taiti (Polinésia Francesa) de 1948 a 2025/26, uma edição por título, como na lista de campeões da RSSSF: Division d'Honneur, Division Fédérale (2003/04) e Ligue 1 (2008/09). A maioria das edições até 1998 tem só o campeão; jogos em 1968 (parte), 1969-1971 e de 1998/99 em diante (parte até 2004/05; 2011/12 só com as tabelas). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota na maior parte dos anos recentes; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 2 | 0 | — | — | — | — | — | — | — | — |
 | 1950s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1960s | 10 | 47 | 89% | 0% | 89% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 112 | 89% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 112 | 88% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 11 | 24 | 33% | 0% | 75% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 798 | 77% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
@@ -430,10 +430,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/tah-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
 
 - **tahiti71 · 159:** ({'especial': 'anulado', 'gols_texto': ''}, 'resultado não homologado por erro do árbitro; o jogo foi repetido (0-6)')
-- **tahiti71 · 161:** ({'data': '1971-07-03', 'nota': 'replay; jogado em 3 ou 4/07 (RSSSF)'}, 'data do replay na linha de cima ("[Jul 3 or 4]"); antes ficava com a do jogo anulado')
 - **tahiti2022 · 99:** ({'especial': 'derrota_ambos'}, 'a federação deu derrota aos dois clubes ("awarded 0-0 loss to both"); em campo, 3-0')
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
@@ -476,9 +475,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-1.md`):
 
-- RC5-245 (media) G autores (ligação FTF errada) — 2024/25: A página 17524 é o jogo de 21/12/2024, AS MIRA 8-0 AS MANU URA (rodada 10), não o de 21/09. O jogo de 21/09 é o 17478 (AS MANU URA 0-8 AS MIRA), cuja cronologia não fecha (um gol com placar '0 - 0'), por isso ficou fora 
-- RC5-247 (media) C datas (ano errado) — 2020/21; 2021/22: RSSSF tahiti2022 '[Jul 8]', '[Jul 9]', '[Jul 15]', '[Jul 16]' no fim da temporada e tahiti2021 '[Jul 2]', '[Jul 3]': o leitor põe julho no ano de início. As páginas da FTF ligadas agora dão 2022-07-08 a 2022-07-16 (13355
-- RC5-250 (baixa) G autores (falta, não declarada) — 2016/17 a 2023/24: clubes_copa.clube('AS OLYMPIC DE MAHINA'|'U17'|'TAHITI U19', ano) devolve None (testado), então casar() descarta. Os outros não ligados são legítimos: 3 jogos 'awd' e 16 da FTF sem jogo do pacote na mesma data (2019/20 a
+- RC5-385 (baixa) C datas (intervalo 'D or D' fora da D-228) — tah-1 1971 e 2003/04; nzl-1 2005/06; tah-copa 2003; van-2 2017/18: RSSSF nz06 l.311 '[Apr 15 or 16]', tahiti71 l.160 '[Jul 3 or 4]', tahiti03 l.420 '[Mar 20 or 21]', tahiti04 l.89 '[Nov 15 or 16]', vanuatu2018 l.149 '[Mar 2,3?]' (texto de rsssf_oce.texto): o jogo foi num dos dois dias; 
 
 ## 10. Arquivos e comandos
 

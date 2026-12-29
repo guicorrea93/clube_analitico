@@ -45,7 +45,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0026,Central Sport,Stéphane Colombani,,,penalti,RSSSF
 2007-08-0034,AS Pirae,Jérémy Dubois,,,normal,RSSSF
 2007-08-0034,AS Pirae,Axel Williams,,,normal,RSSSF
-2007-08-0037,AS Manu-Ura,Hiashi Kake,,,normal,RSSSF
+2007-08-0037,AS Manu-Ura,Hiashi Kaké,,,normal,RSSSF
 2007-08-0037,AS Manu-Ura,Billy Mataitai,,,penalti,RSSSF
 2007-08-0054,AS Tamarii Temanava,Daly Watha,7,,normal,RSSSF
 2007-08-0054,AS Tamarii Temanava,Alexis Pittomaa,76,,normal,RSSSF
@@ -636,7 +636,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0092,AS Pirae,Sandro Manu Tau,78,,normal,FTF
 2016-17-0092,AS Pirae,Raimana Li Fung Kuee,88,,normal,FTF
 2016-17-0093,AS Vénus,Roonui Tehau,10,,normal,FTF
-2016-17-0093,AS Vénus,Jean Claude Paraue,46,,normal,FTF
+2016-17-0093,AS Vénus,Jean-Claude Paraue,46,,normal,FTF
 2016-17-0093,AS Vénus,Mauarii Tehina,67,,normal,FTF
 2016-17-0093,AS Olympic Mahina,Julien Vaiagina,63,,normal,FTF
 2016-17-0094,AS Manu-Ura,Francois Mu,83,,normal,FTF
@@ -1496,8 +1496,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-18-0116,AS Vénus,Fabien Teikimoeava Ah Lo,78,,normal,FTF
 2017-18-0116,AS Vénus,Teaonui Tehau,82,,normal,FTF
 2017-18-0116,AS Vénus,Mauarii Tehina,86,,normal,FTF
-2017-18-0116,AS Vénus,Jean Claude Paraue,86,,normal,FTF
-2017-18-0116,AS Vénus,Jean Claude Paraue,87,,normal,FTF
+2017-18-0116,AS Vénus,Jean-Claude Paraue,86,,normal,FTF
+2017-18-0116,AS Vénus,Jean-Claude Paraue,87,,normal,FTF
 2017-18-0117,AS Pirae,Sandro Manu Tau,23,,normal,FTF
 2017-18-0117,AS Pirae,Sandro Manu Tau,71,,normal,FTF
 2017-18-0117,AS Tefana,Viritua Tiaiho,40,,normal,FTF
@@ -3620,7 +3620,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-23-0008,AS Vénus,Tauhiti Keck,19,,normal,FTF
 2022-23-0008,AS Vénus,Teaonui Tehau,40,,normal,FTF
 2022-23-0008,AS Vénus,Tauhiti Keck,53,,normal,FTF
-2022-23-0008,AS Vénus,Jean Claude Paraue,59,,normal,FTF
+2022-23-0008,AS Vénus,Jean-Claude Paraue,59,,normal,FTF
 2022-23-0008,AS Vénus,Roonui Tehau,69,,normal,FTF
 2022-23-0008,AS Vénus,Teaonui Tehau,84,,normal,FTF
 2022-23-0008,AS Vénus,Teaonui Tehau,90,1,normal,FTF

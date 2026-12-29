@@ -120,7 +120,8 @@ EDICOES: list[dict] = [
 CORRIGE: dict[tuple[str, int], tuple[dict, str]] = {
     ("tonga2014", 58): ({"rodada": None}, "\"Other known result\": um resultado sem rodada nem data na RSSSF"),
 }
-DATA_2013 = "data: 26 ou 27/10/2013 (RSSSF: \"Round 5 [Oct 26/27]\")"
+# 2013/14: "Round 5 [Oct 26/27]", o intervalo (D-228; o texto da D-228 desde a revisão de 29/12/2026, RC5-385)
+DATA_2013 = "data entre 26 e 27/10 (a página dá só o intervalo)"
 # clubes que só a 2ª divisão tem (nome de exibição -> vila); os outros vêm da tga-1 e da tga-copa
 NOVOS: dict[str, str] = {
     "Nukuleka": "Nukuleka", "Hakautapu": "", "Tokomololo": "", "Maamaloa Boys": "", "Matalangifualu": "", "Ahonohou": "",

@@ -2026,3 +2026,50 @@ Ordem do Guilherme (29/12), parte 2 (RC5-209, 210, 224, 225, 226). Regra: interv
 6. **Ainda não feito:** nada dos 5 ids. Seguem sem fonte nova: NZL1-004, NZLC-005, FIJC-002, NZL2-009.
 7. **Ids corrigidos (para a revisão reconferir):** RC5-209, RC5-210, RC5-224, RC5-225, RC5-226.
 8. **Próxima:** a revisão reconfere as partes 1 e 2. A fase 4 só com o aviso do Guilherme.
+
+## Parecer de 29/12: RC5-252 e RC5-383 a 387 — 29/12/2026
+
+Ordem do Guilherme (29/12): o parecer da revisão sobre as partes 1 (22231585) e 2 (16520fc9) da revisão de 26/12.
+
+1. **O que foi feito:**
+   - **RC5-252 (nzl-1 1996/97):** o motivo de 29/12 estava errado: a Wikipédia tem a página ("1996–97 National Summer
+     Soccer League"; o título que o `baixar_wikipedia.py` não tentava). Cópia em `data/coleta/nzl-1/wikipedia/1996-97.wiki`.
+     A lista dela, a da RSSSF (nz97) e a soma dos autores da fase de liga dão Tim Stevens, North Shore United, 14: entra
+     no artilheiros.csv (D-75), como 2000. A página também confirma o campeão (Waitakere City) na conferência.
+   - **RC5-383 (tah-2):** a ficha desativada da FTF ("Ne Pas Utilisé", "Teiki Ne Pas Utilisé", "Paul Ne Pas Utilisé")
+     não é nome: os 4 gols (páginas 3953, 3976, 3990, 3994) ficam sem autor (jogador vazio, como nas outras ligas).
+   - **RC5-384 (tah-1, tah-2, tah-copa):** a unificação roda nas três, com a mesma referência: os nomes da RSSSF dos três
+     pacotes, comparados sem acento, hífen e espaço; com duas grafias na RSSSF, a mais usada. Mudaram: "Jean-Claude Chang
+     Koei Chang" (tah-2 12 gols, tah-copa 3), "Maire Nui Teata" (tah-2, 7 da FTF), "Jean-Claude Paraue" (tah-1 4,
+     tah-copa 1; a RSSSF tem "Jean-Claude Paraue", AS Vénus 2008/09, o mesmo clube dos gols da FTF de 2016 a 2023) e
+     "Hiashi Kaké" (tah-1, 1 gol que a RSSSF escreve "Kake"; nos outros 2, "Kaké").
+   - **RC5-385 (o "or"):** o leitor comum (`rsssf_oce.intervalo()`) lê o "or" como intervalo (D-228), e saiu o ramo que
+     dava "data: X ou Y (RSSSF)". nzl-1 2005-06-0089 fica sem data, com "data entre 15 e 16/04"; tah-1 1971-0053 (replay)
+     sem data, com "data entre 3 e 4/07" (saiu a correção à mão de 03/12, que dava 03/07); tah-copa 2003-0021, tah-1
+     2003-04-0028 e van-2 2017/18 (3 jogos) com o texto da D-228. Iguais e não pedidos: tga-2 2013/14 (7 jogos, "Round 5
+     [Oct 26/27]") e tah-2 2007/08 (24 jogos, "Round 14 [Feb 15-17]" e outras 3 rodadas) tinham textos próprios ("data:
+     26 ou 27/10/2013 (RSSSF: ...)", "data: entre 15 e 17/02 (RSSSF: ...)"); agora o da D-228. nzl-2 2002-0363 ("[May 11
+     or 12]") ganha a rodada 7 e a nota.
+   - **RC5-386 (por extenso):** "between ... and ..." e "Played ... to ..." (com o mês repetido) no leitor comum. nzl-copa
+     2002 (a "Round 3" da página, 4ª fase do pacote): os 16 jogos da rodada (a página tem 16, não 18) com "data entre 17 e
+     19/05"; fij-1 2006-0094 com "data entre 18/09 e 04/10" (antes "data desconhecida").
+   - **RC5-387 (ncl-copa 1999-0007):** a nota do W.O. não apaga mais a do intervalo ("data entre 4 e 5/09").
+   - **Achado meu (nzl-2):** o `datas_rsssf.py` lia a página da temporada inteira, com a seção da Chatham Cup. Com a nota
+     nova do intervalo, os jogos da copa de 2002 passavam a casar com os da liga. Olhando isso: 5 jogos das ligas regionais
+     já tinham a data ou a rodada de um jogo da copa (as linhas de origem estão dentro da seção da copa): 2000-0056 e
+     2001-0016 perdem a data e a rodada (não há o jogo da liga na página), 2000-0448 perde a rodada e a nota, 2000-0479
+     passa à rodada 20 de 12/08/2000 (nz00, linha 2169) e 2002-0061 à rodada 13 de 29/06/2002 (nz02, linha 810). Agora a
+     nzl-2 lê a página sem a seção da copa (`rsssf_oce.secao_chatham()`, o mesmo recorte que a nzl-copa usa).
+   - **ncl-2 2008/09-0016:** o "between Jan 24 and Feb 21?" vira "data entre 24/01 e 21/02" (a ncl-2 não está no site,
+     D-227).
+2. **Regras novas de 29/12:** D-258 (intervalo da rodada e dia da semana de cada jogo): nenhum jogo da Oceania com o dia da
+   semana na linha ou na data de cima. D-259 (suspenso e completado depois: um jogo, com a data do início e a nota):
+   não aplicada, esperando ordem, porque junta dois jogos em um (muda o número de jogos). Candidatos: tah-1 2007-08-0030
+   ("remaining 19'"), 2009-10-0068 ("remaining 22'"), 2014-15-0060 ("remaining 33'"); sam-1 2017-0056 ("remaining 20'")
+   e 2017-0057 ("second half"); fij-copa 2020-0013 (já é um jogo só, mas com a data do 2º tempo, 05/12; pela D-259, 28/11).
+3. **Ligas que mudaram:** nzl-1, nzl-2, nzl-copa, tga-2, fij-1, tah-1, tah-2, tah-copa, ncl-2, ncl-copa, van-2.
+4. **Testes de carga:** OK nos dois testes nas 11 (os avisos de mata-mata da tah-copa, 12, e da nzl-copa são os de antes).
+5. **Nada muda campeão, vice ou títulos.** Número de jogos e de gols igual em todas.
+6. **Ainda não feito:** seguem sem fonte nova NZL1-004, NZL2-009, NZLC-005, FIJC-002; a D-259 espera ordem.
+7. **Ids corrigidos (para a revisão reconferir):** RC5-252, RC5-383, RC5-384, RC5-385, RC5-386, RC5-387.
+8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.

@@ -13,6 +13,7 @@ Uso (pelos baixadores): resumir(calendário .html, destino .json) baixa o que fa
 """
 from __future__ import annotations
 
+import csv
 import html
 import json
 import re
@@ -116,7 +117,10 @@ def _parte(p: str) -> str:
 def nome(jog: str) -> str:
     """"Heiarii HUAATUA" -> "Heiarii Huaatua"; "Punua Teriihaoa-hanere TETUAITEROI" -> "Punua Teriihaoa-Hanere Tetuaiteroi";
     sem o "(j)" da FTF ("Alvin (j) TEHAU" -> "Alvin Tehau", como na RSSSF) e com o hífen junto ("Rainui Alexis TZE - YU" ->
-    "Rainui Alexis Tze-Yu") (revisão de 26/12/2026, RC5-249)."""
+    "Rainui Alexis Tze-Yu") (revisão de 26/12/2026, RC5-249). A ficha desativada da FTF ("Ne Pas Utilisé", "Teiki Ne Pas
+    Utilisé") não é nome: o gol fica sem autor, "" (revisão de 29/12/2026, RC5-383)."""
+    if re.search(r"\bne\s+pas\s+utilis", _chave(jog)):
+        return ""
     jog = re.sub(r"\s*-\s*", "-", re.sub(r"\(\s*j\s*\)", " ", jog, flags=re.I)).strip("- ")
     return " ".join("-".join(_parte(p) for p in w.split("-")) for w in jog.split())
 
@@ -127,17 +131,33 @@ def _chave(n: str) -> str:
     return " ".join(s.lower().replace("-", " ").split())
 
 
-def unificar(linhas: list[list], i_jog: int, i_fonte: int) -> int:
-    """Uma grafia só por jogador no pacote: o nome da FTF que, sem acento e sem hífen, é igual a um da RSSSF (ou de outra
-    fonte) fica com a grafia dela ("Stephane Gelima" -> "Stéphane Gélima"; "Jean Claude Chang Koei Chang" ->
-    "Jean-Claude Chang Koei Chang") (RC5-249). Devolve quantas linhas mudaram."""
-    ref = {}
+TAITI = ("tah-1", "tah-2", "tah-copa")
+
+
+def unificar(linhas: list[list], i_jog: int, i_fonte: int, slug: str = "") -> int:
+    """Uma grafia só por jogador: o nome que, sem acento, sem hífen e sem espaço, é igual a um da RSSSF (ou de outra fonte
+    que não a FTF) fica com a grafia dela ("Stephane Gelima" -> "Stéphane Gélima"; "Jean Claude Chang Koei Chang" ->
+    "Jean-Claude Chang Koei Chang"; "Mairenui Teata" -> "Maire Nui Teata") (RC5-249). Revisão de 29/12/2026 (RC5-384): a
+    referência é a mesma nas três ligas do Taiti (os nomes da RSSSF dos outros pacotes de TAITI entram também, pelo gols.csv,
+    que só a FTF muda), e com duas grafias na RSSSF ("Hiashi Kake" 1, "Hiashi Kaké" 2) fica a mais usada (no empate, a de
+    mais acentos e hífens). Devolve quantas linhas mudaram."""
+    from collections import Counter, defaultdict
+    conta: dict[str, Counter] = defaultdict(Counter)
     for r in linhas:
-        if r[i_fonte] != "FTF":
-            ref.setdefault(_chave(r[i_jog]), r[i_jog])
+        if r[i_fonte] != "FTF" and r[i_jog]:
+            conta[_chave(r[i_jog]).replace(" ", "")][r[i_jog]] += 1
+    for s in TAITI if slug in TAITI else ():
+        arq = RAIZ / "data" / "coleta" / s / "pacote" / "gols.csv"
+        if s == slug or not arq.exists():
+            continue
+        with open(arq, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["fonte"] != "FTF" and r["jogador"]:
+                    conta[_chave(r["jogador"]).replace(" ", "")][r["jogador"]] += 1
+    ref = {k: max(c, key=lambda n: (c[n], sum(not x.isascii() or x == "-" for x in n), n)) for k, c in conta.items()}
     n = 0
     for r in linhas:
-        if r[i_fonte] == "FTF" and (o := ref.get(_chave(r[i_jog]))) and o != r[i_jog]:
+        if r[i_jog] and (o := ref.get(_chave(r[i_jog]).replace(" ", ""))) and o != r[i_jog]:
             r[i_jog], n = o, n + 1
     return n
 

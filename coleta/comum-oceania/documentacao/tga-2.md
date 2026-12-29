@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 61 (57 com placar); **gols:** 228; **gols com autor:** 6 (3%); **cartões:** 0.
 - **Clubes:** 35; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 5 edições; **tabelas publicadas guardadas para conferência:** 33 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** 2º nível da TFA Major League (clubes de Tongatapu), com o nome de cada ano: First Division (2009, 2010/11), Division 1 (2013/14), Division I (2019) e Division II (2021, 2023). Só os anos com acesso documentado e com o campeão ou com jogos: 6 edições, quase todas com parte dos jogos (2013/14 sem campeão). Os segundos times dos clubes da 1ª divisão são clubes à parte ("Longoteme B").
 
 ## 2. Edições, fontes e regras
@@ -196,11 +196,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 2º nível de Tongatapu nos anos com acesso documentado: 2009, 2010/11, 2013/14 (sem campeão, D-31, só as tabelas parciais de 26/10), 2019, 2021 e 2023 (só a final, pela federação).
 - Identidades a confirmar: "Warlords" (2013/14) = Ngele'ia; "Houmakelikao Steelers" e "Houmakelikao Zion" (2019) separados do Houmakelikao; os "B" de 2010/11 (Kolofo'ou, Manuka, Longoteme, Ha'amoko), postos porque o 1º time jogava a Premier.
 - A tabela de 2019 só traz o saldo e não fecha.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tga-2.md`):
-
-- TGA2-001 (media) C W.O. (bt/lt) na final — 2021: RSSSF tonga2021 (linhas 354-362): "Longolongo lt Ha'amoko", "Marist lt Nukuhetulu", "Final [Dec 18] Nukuhetulu bt Ha'amoko": jogos disputados com placar desconhecido, não W.O. (os W.O. da mesma página vêm escritos "awd" 
-- TGA2-002 (baixa) E cidades que faltam — 2019; 2021: RSSSF tonga2019 (linhas 125-136, tabela de participantes): "Fua'amotu - Fua'amotu - Tatakamotonga - Tongatapu"; "Longolongo - Nuku'alofa (City) - Kolomotu'a". O Ahonohou e os dois Houmakelikao ficam sem vila na própria p
 
 ## 10. Arquivos e comandos
 

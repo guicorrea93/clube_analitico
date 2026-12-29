@@ -356,18 +356,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0075,2007/08,Fase única,,13,2008-02-03,,AS Papara,AS Vaiari Nui,0,3,,,awd,,,,RSSSF,rsssf:tahiti08:732,,"placar em campo 3-2; RSSSF: awarded 0-3, originally 3-2"
 2007-08-0076,2007/08,Fase única,,13,2008-02-03,,AS Vaiete,AS Vaiotaha,12,0,,,,,,,RSSSF,rsssf:tahiti08:733,,
 2007-08-0077,2007/08,Fase única,,13,2008-02-03,,AS Olympic Mahina,AS Hitiaa,7,1,,,,,,,RSSSF,rsssf:tahiti08:734,,
-2007-08-0078,2007/08,Fase única,,14,,,AS Vénus,AS Vaiete,0,0,,,,,,,RSSSF,rsssf:tahiti08:737,,"data: entre 15 e 17/02 (RSSSF: ""Feb 15-17"")"
-2007-08-0079,2007/08,Fase única,,14,,,AS Excelsior,AS Tamarii Punaruu,1,1,,,,,,,RSSSF,rsssf:tahiti08:738,,"data: entre 15 e 17/02 (RSSSF: ""Feb 15-17"")"
-2007-08-0080,2007/08,Fase única,,14,,,AS Vaiari Nui,AS Roniu,1,3,,,,,,,RSSSF,rsssf:tahiti08:739,,"data: entre 15 e 17/02 (RSSSF: ""Feb 15-17"")"
-2007-08-0081,2007/08,Fase única,,14,,,AS Vairao,AS Papara,0,1,,,,,,,RSSSF,rsssf:tahiti08:740,,"data: entre 15 e 17/02 (RSSSF: ""Feb 15-17"")"
-2007-08-0082,2007/08,Fase única,,14,,,AS Vaiotaha,AS Hitiaa,3,2,,,,,,,RSSSF,rsssf:tahiti08:741,,"data: entre 15 e 17/02 (RSSSF: ""Feb 15-17"")"
-2007-08-0083,2007/08,Fase única,,14,,,AS Papenoo,AS Olympic Mahina,2,1,,,,,,,RSSSF,rsssf:tahiti08:742,,"data: entre 15 e 17/02 (RSSSF: ""Feb 15-17"")"
-2007-08-0084,2007/08,Fase única,,15,,,AS Tamarii Punaruu,AS Vaiari Nui,5,0,,,,,,,RSSSF,rsssf:tahiti08:745,,"data: entre 22 e 24/02 (RSSSF: ""Feb 22-24"")"
-2007-08-0085,2007/08,Fase única,,15,,,AS Olympic Mahina,AS Excelsior,1,1,,,,,,,RSSSF,rsssf:tahiti08:746,,"data: entre 22 e 24/02 (RSSSF: ""Feb 22-24"")"
-2007-08-0086,2007/08,Fase única,,15,,,AS Vaiete,AS Papenoo,4,1,,,,,,,RSSSF,rsssf:tahiti08:747,,"data: entre 22 e 24/02 (RSSSF: ""Feb 22-24"")"
-2007-08-0087,2007/08,Fase única,,15,,,AS Hitiaa,AS Vénus,0,5,,,,,,,RSSSF,rsssf:tahiti08:748,,"data: entre 22 e 24/02 (RSSSF: ""Feb 22-24"")"
-2007-08-0088,2007/08,Fase única,,15,,,AS Vairao,AS Vaiotaha,6,0,,,,,,,RSSSF,rsssf:tahiti08:749,,"data: entre 22 e 24/02 (RSSSF: ""Feb 22-24"")"
-2007-08-0089,2007/08,Fase única,,15,,,AS Roniu,AS Papara,1,2,,,,,,,RSSSF,rsssf:tahiti08:750,,"data: entre 22 e 24/02 (RSSSF: ""Feb 22-24"")"
+2007-08-0078,2007/08,Fase única,,14,,,AS Vénus,AS Vaiete,0,0,,,,,,,RSSSF,rsssf:tahiti08:737,,data entre 15 e 17/02 (a página dá só o intervalo)
+2007-08-0079,2007/08,Fase única,,14,,,AS Excelsior,AS Tamarii Punaruu,1,1,,,,,,,RSSSF,rsssf:tahiti08:738,,data entre 15 e 17/02 (a página dá só o intervalo)
+2007-08-0080,2007/08,Fase única,,14,,,AS Vaiari Nui,AS Roniu,1,3,,,,,,,RSSSF,rsssf:tahiti08:739,,data entre 15 e 17/02 (a página dá só o intervalo)
+2007-08-0081,2007/08,Fase única,,14,,,AS Vairao,AS Papara,0,1,,,,,,,RSSSF,rsssf:tahiti08:740,,data entre 15 e 17/02 (a página dá só o intervalo)
+2007-08-0082,2007/08,Fase única,,14,,,AS Vaiotaha,AS Hitiaa,3,2,,,,,,,RSSSF,rsssf:tahiti08:741,,data entre 15 e 17/02 (a página dá só o intervalo)
+2007-08-0083,2007/08,Fase única,,14,,,AS Papenoo,AS Olympic Mahina,2,1,,,,,,,RSSSF,rsssf:tahiti08:742,,data entre 15 e 17/02 (a página dá só o intervalo)
+2007-08-0084,2007/08,Fase única,,15,,,AS Tamarii Punaruu,AS Vaiari Nui,5,0,,,,,,,RSSSF,rsssf:tahiti08:745,,data entre 22 e 24/02 (a página dá só o intervalo)
+2007-08-0085,2007/08,Fase única,,15,,,AS Olympic Mahina,AS Excelsior,1,1,,,,,,,RSSSF,rsssf:tahiti08:746,,data entre 22 e 24/02 (a página dá só o intervalo)
+2007-08-0086,2007/08,Fase única,,15,,,AS Vaiete,AS Papenoo,4,1,,,,,,,RSSSF,rsssf:tahiti08:747,,data entre 22 e 24/02 (a página dá só o intervalo)
+2007-08-0087,2007/08,Fase única,,15,,,AS Hitiaa,AS Vénus,0,5,,,,,,,RSSSF,rsssf:tahiti08:748,,data entre 22 e 24/02 (a página dá só o intervalo)
+2007-08-0088,2007/08,Fase única,,15,,,AS Vairao,AS Vaiotaha,6,0,,,,,,,RSSSF,rsssf:tahiti08:749,,data entre 22 e 24/02 (a página dá só o intervalo)
+2007-08-0089,2007/08,Fase única,,15,,,AS Roniu,AS Papara,1,2,,,,,,,RSSSF,rsssf:tahiti08:750,,data entre 22 e 24/02 (a página dá só o intervalo)
 2007-08-0090,2007/08,Fase única,,16,2008-02-29,,AS Excelsior,AS Vaiete,1,0,,,,,,,RSSSF,rsssf:tahiti08:754,,
 2007-08-0091,2007/08,Fase única,,16,2008-03-02,,AS Vaiari Nui,AS Olympic Mahina,1,7,,,,,,,RSSSF,rsssf:tahiti08:756,,
 2007-08-0092,2007/08,Fase única,,16,2008-03-02,,AS Papara,AS Tamarii Punaruu,2,2,,,,,,,RSSSF,rsssf:tahiti08:757,,
@@ -380,18 +380,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0099,2007/08,Fase única,,17,2008-03-16,,AS Hitiaa,AS Excelsior,1,17,,,,,,,RSSSF,rsssf:tahiti08:769,,
 2007-08-0100,2007/08,Fase única,,17,2008-03-16,,AS Roniu,AS Vaiotaha,1,0,,,,,,,RSSSF,rsssf:tahiti08:770,,
 2007-08-0101,2007/08,Fase única,,17,2008-03-16,,AS Olympic Mahina,AS Papara,2,0,,,,,,,RSSSF,rsssf:tahiti08:771,,
-2007-08-0102,2007/08,Fase única,,18,,,AS Excelsior,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti08:774,,"data: entre 27 e 30/03 (RSSSF: ""Mar 27-30"")"
-2007-08-0103,2007/08,Fase única,,18,,,AS Roniu,AS Tamarii Punaruu,2,1,,,,,,,RSSSF,rsssf:tahiti08:775,,"data: entre 27 e 30/03 (RSSSF: ""Mar 27-30"")"
-2007-08-0104,2007/08,Fase única,,18,,,AS Vaiari Nui,AS Hitiaa,7,3,,,,,,,RSSSF,rsssf:tahiti08:776,,"data: entre 27 e 30/03 (RSSSF: ""Mar 27-30"")"
-2007-08-0105,2007/08,Fase única,,18,,,AS Papara,AS Vaiete,3,6,,,,,,,RSSSF,rsssf:tahiti08:777,,"data: entre 27 e 30/03 (RSSSF: ""Mar 27-30"")"
-2007-08-0106,2007/08,Fase única,,18,,,AS Vairao,AS Olympic Mahina,3,1,,,,,,,RSSSF,rsssf:tahiti08:778,,"data: entre 27 e 30/03 (RSSSF: ""Mar 27-30"")"
-2007-08-0107,2007/08,Fase única,,18,,,AS Vaiotaha,AS Papenoo,2,3,,,,,,,RSSSF,rsssf:tahiti08:779,,"data: entre 27 e 30/03 (RSSSF: ""Mar 27-30"")"
-2007-08-0108,2007/08,Fase única,,19,,,AS Tamarii Punaruu,AS Hitiaa,10,0,,,,,,,RSSSF,rsssf:tahiti08:782,,"data: entre 11 e 14/04 (RSSSF: ""Apr 11-14"")"
-2007-08-0109,2007/08,Fase única,,19,,,AS Excelsior,AS Papara,6,1,,,,,,,RSSSF,rsssf:tahiti08:783,,"data: entre 11 e 14/04 (RSSSF: ""Apr 11-14"")"
-2007-08-0110,2007/08,Fase única,,19,,,AS Vénus,AS Roniu,5,0,,,,,,,RSSSF,rsssf:tahiti08:784,,"data: entre 11 e 14/04 (RSSSF: ""Apr 11-14"")"
-2007-08-0111,2007/08,Fase única,,19,,,AS Vairao,AS Papenoo,1,0,,,,,,,RSSSF,rsssf:tahiti08:785,,"data: entre 11 e 14/04 (RSSSF: ""Apr 11-14"")"
-2007-08-0112,2007/08,Fase única,,19,,,AS Vaiete,AS Olympic Mahina,3,2,,,,,,,RSSSF,rsssf:tahiti08:786,,"data: entre 11 e 14/04 (RSSSF: ""Apr 11-14"")"
-2007-08-0113,2007/08,Fase única,,19,,,AS Vaiari Nui,AS Vaiotaha,1,1,,,,,,,RSSSF,rsssf:tahiti08:787,,"data: entre 11 e 14/04 (RSSSF: ""Apr 11-14"")"
+2007-08-0102,2007/08,Fase única,,18,,,AS Excelsior,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti08:774,,data entre 27 e 30/03 (a página dá só o intervalo)
+2007-08-0103,2007/08,Fase única,,18,,,AS Roniu,AS Tamarii Punaruu,2,1,,,,,,,RSSSF,rsssf:tahiti08:775,,data entre 27 e 30/03 (a página dá só o intervalo)
+2007-08-0104,2007/08,Fase única,,18,,,AS Vaiari Nui,AS Hitiaa,7,3,,,,,,,RSSSF,rsssf:tahiti08:776,,data entre 27 e 30/03 (a página dá só o intervalo)
+2007-08-0105,2007/08,Fase única,,18,,,AS Papara,AS Vaiete,3,6,,,,,,,RSSSF,rsssf:tahiti08:777,,data entre 27 e 30/03 (a página dá só o intervalo)
+2007-08-0106,2007/08,Fase única,,18,,,AS Vairao,AS Olympic Mahina,3,1,,,,,,,RSSSF,rsssf:tahiti08:778,,data entre 27 e 30/03 (a página dá só o intervalo)
+2007-08-0107,2007/08,Fase única,,18,,,AS Vaiotaha,AS Papenoo,2,3,,,,,,,RSSSF,rsssf:tahiti08:779,,data entre 27 e 30/03 (a página dá só o intervalo)
+2007-08-0108,2007/08,Fase única,,19,,,AS Tamarii Punaruu,AS Hitiaa,10,0,,,,,,,RSSSF,rsssf:tahiti08:782,,data entre 11 e 14/04 (a página dá só o intervalo)
+2007-08-0109,2007/08,Fase única,,19,,,AS Excelsior,AS Papara,6,1,,,,,,,RSSSF,rsssf:tahiti08:783,,data entre 11 e 14/04 (a página dá só o intervalo)
+2007-08-0110,2007/08,Fase única,,19,,,AS Vénus,AS Roniu,5,0,,,,,,,RSSSF,rsssf:tahiti08:784,,data entre 11 e 14/04 (a página dá só o intervalo)
+2007-08-0111,2007/08,Fase única,,19,,,AS Vairao,AS Papenoo,1,0,,,,,,,RSSSF,rsssf:tahiti08:785,,data entre 11 e 14/04 (a página dá só o intervalo)
+2007-08-0112,2007/08,Fase única,,19,,,AS Vaiete,AS Olympic Mahina,3,2,,,,,,,RSSSF,rsssf:tahiti08:786,,data entre 11 e 14/04 (a página dá só o intervalo)
+2007-08-0113,2007/08,Fase única,,19,,,AS Vaiari Nui,AS Vaiotaha,1,1,,,,,,,RSSSF,rsssf:tahiti08:787,,data entre 11 e 14/04 (a página dá só o intervalo)
 2007-08-0114,2007/08,Fase única,,20,2008-04-24,,AS Roniu,AS Olympic Mahina,2,1,,,,,,,RSSSF,rsssf:tahiti08:791,,
 2007-08-0115,2007/08,Fase única,,20,2008-04-27,,AS Vaiotaha,AS Tamarii Punaruu,0,4,,,,,,,RSSSF,rsssf:tahiti08:793,,
 2007-08-0116,2007/08,Fase única,,20,2008-04-27,,AS Vairao,AS Vaiete,,,,,abd,,,,RSSSF,rsssf:tahiti08:794,,abandonado; não vale na tabela; RSSSF: abandoned at 0-0 in 2nd half

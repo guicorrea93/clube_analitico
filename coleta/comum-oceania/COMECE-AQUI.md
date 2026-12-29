@@ -449,7 +449,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    artilheiros fora (1996/97 só com a RSSSF, T Stevens 14; 2026: a Wikipédia dá 12 na tabela e 10 na caixa). Números
    de 25/12 corrigidos (RC5-253: 4316 e 4442). Agora: tah-1 4884 gols FTF (927 jogos), tah-2 4411 (855), tah-copa 967
    (186). Os resumos `ftf/gols_*.json` refeitos só pelo cache. Carga OK nas 4.
-56. **Revisão de 26/12, parte 2: as datas da D-228 (ordem do Guilherme, 29/12).** No GitHub (hash a pôr).
+56. **Revisão de 26/12, parte 2: as datas da D-228 (ordem do Guilherme, 29/12).** No GitHub (16520fc9).
    `rsssf_oce.intervalo()`: também 3 dias ou mais ("Jul 6/7/8") e o que atravessa o mês ("Jun 28-Jul 5", "Sep 30, Oct
    1": "data entre 28/06 e 05/07"); `_linha_de_data` não aceita mais esses como data; "Round 7? [Mar 25, 26]".
    `intervalo_colchete()` para os leitores das copas (ncl-copa, fij-copa, tah-copa: RC5-226). `data_ogol()`: o ogol só
@@ -459,6 +459,19 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    data, com a nota; RC5-224, 162 jogos; com o dia da RSSSF vale ele); com os dois intervalos, só o da Wikipédia.
    RC5-209 (2009 5ª fase), RC5-210 (nzl-copa 2007; 62 jogos das ligas), RC5-225 (nzl-2 2001-0219 com a rodada 14 e a
    nota). Carga OK nas 14.
+57. **Parecer de 29/12 (RC5-252, RC5-383 a 387; ordem do Guilherme, 29/12).** No GitHub (HASH57).
+   nzl-1 1996/97: Tim Stevens 14 entra (RSSSF nz97 + Wikipédia "1996–97 National Summer Soccer League", agora em
+   `data/coleta/nzl-1/wikipedia/1996-97.wiki`, + a soma dos autores; D-75); a Wikipédia confirma o campeão. FTF:
+   `nome()` dá "" à ficha desativada "Ne Pas Utilisé" (tah-2, 4 gols sem autor); `unificar(..., slug)` com a mesma
+   referência nas três ligas do Taiti (a RSSSF dos outros pacotes de TAITI, sem acento, hífen e espaço; com duas
+   grafias na RSSSF, a mais usada) e chamado também na tah-copa. `rsssf_oce.intervalo()`: "or", "to", "Played ...",
+   "between ... and ..." e o mês repetido ("May 17 to May 19"); saiu o ramo "data: X ou Y (RSSSF)"; "[date unknown,
+   between Sep 18 and Oct 4]" e a linha "Played May 17 to May 19." (nz02) viram intervalo. tah-1: saiu a correção à mão
+   do replay de 1971 (o leitor lê o "[Jul 3 or 4]"); tga-2 2013/14 e tah-2 2007/08 com o texto da D-228; ncl-copa: a
+   nota do W.O. não apaga mais a do intervalo. `rsssf_oce.secao_chatham()` (da nzl-copa) e a nzl-2 (`datas_rsssf.py`)
+   lê a página sem a Chatham Cup: 5 jogos das ligas regionais de 2000-2002 tinham a data/rodada de um jogo da copa.
+   Regras novas D-258 (dia da semana) e D-259 (suspenso e completado): D-258 sem caso na Oceania; D-259 com 6
+   candidatos (seção do pedidos-oceania), esperando ordem (muda o número de jogos). Carga OK nas 11.
 
 ### Decisões do Guilherme (23/11)
 

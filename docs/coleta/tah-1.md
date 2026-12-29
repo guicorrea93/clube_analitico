@@ -14,12 +14,11 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 - **RSSSF** (`data/coleta/tah-1/rsssf/`, `baixar_rsssf.py`): lista de campeões e páginas por temporada (1968-1971, 1985, 1998/99 em diante).
 - **Wikipédia em inglês** (`data/coleta/tah-1/wikipedia/`, `baixar_wikipedia.py`): segunda fonte do campeão (lista da página "Tahiti Ligue 1", que copia uma versão antiga da RSSSF).
 - **ogol** (`data/coleta/tah-1/ogol/`, cache em `data/cache/ogol-tah-1/`, `baixar_ogol.py`): jogos de 2012/13 e 2013/14 (playoff), 2021/22 e 2023/24; nas outras edições só o campeão.
-- **FTF** (`data/coleta/tah-1/ftf/`, `baixar_ftf.py`; páginas dos jogos em `data/cache/ftf-tah/`, `ftf_jogos.py`): os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da página do jogo fecha com o placar e com o resumo dos autores de cada time no topo da página; o jogo é casado pelo par de clubes e o placar (revisão de 25/12/2026). No jogo casado, o mando e a data seguem a FTF (a organizadora), com os da RSSSF na observação (revisão de 26/12/2026, RC5-251).
+- **FTF** (`data/coleta/tah-1/ftf/`, `baixar_ftf.py`; páginas dos jogos em `data/cache/ftf-tah/`, `ftf_jogos.py`): os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da página do jogo fecha com o placar e com o resumo dos autores de cada time no topo da página; o jogo é casado pelo par de clubes e o placar (revisão de 25/12/2026). No jogo casado, o mando e a data seguem a FTF (a organizadora), com os da RSSSF na observação (revisão de 26/12/2026, RC5-251). Uma grafia só por jogador nas três ligas do Taiti (a da RSSSF, sem olhar acento, hífen e espaço) e o gol da ficha desativada da FTF ("Ne Pas Utilisé") sem autor (revisão de 29/12/2026, RC5-383 e RC5-384).
 
 ## Correções e decisões
 
 - `tahiti71 / 159`: resultado não homologado por erro do árbitro; o jogo foi repetido (0-6).
-- `tahiti71 / 161`: data do replay na linha de cima ("[Jul 3 or 4]"); antes ficava com a do jogo anulado.
 - `tahiti2022 / 99`: a federação deu derrota aos dois clubes ("awarded 0-0 loss to both"); em campo, 3-0.
 - Jogos anulados e repetidos: a página lista os dois; o anulado entra como não disputado (`n/p`), com o placar na observação.
 

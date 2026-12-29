@@ -153,7 +153,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1971-0050,1971,Fase única,,13,1971-06-12,,AS Arue,Central Sport,1,2,,,,,,,RSSSF,rsssf:tahiti71:156,,
 1971-0051,1971,Fase única,,13,1971-06-13,,AS Fei Pi,AS Jeunes Tahitiens,1,2,,,,,,,RSSSF,rsssf:tahiti71:158,,abandoned at 1-2 at half-time; result stood
 1971-0052,1971,Fase única,,13,1971-06-13,,AS Manu-Ura,AS Tamarii Punaruu,,,,,n/p,,,,RSSSF,rsssf:tahiti71:159,,jogo anulado (0-2) e jogado de novo; corrigido: resultado não homologado por erro do árbitro; o jogo foi repetido (0-6)
-1971-0053,1971,Fase única,,13,1971-07-03,,AS Manu-Ura,AS Tamarii Punaruu,0,6,,,,,,,RSSSF,rsssf:tahiti71:161,,"replay; jogado em 3 ou 4/07 (RSSSF); corrigido: data do replay na linha de cima (""[Jul 3 or 4]""); antes ficava com a do jogo anulado"
+1971-0053,1971,Fase única,,13,,,AS Manu-Ura,AS Tamarii Punaruu,0,6,,,,,,,RSSSF,rsssf:tahiti71:161,,replay; data entre 3 e 4/07 (a página dá só o intervalo)
 1971-0054,1971,Fase única,,14,,,AS Vaiete,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti71:164,,data entre 26 e 27/06 (a página dá só o intervalo)
 1971-0055,1971,Fase única,,14,,,AS Manu-Ura,AS Arue,0,1,,,,,,,RSSSF,rsssf:tahiti71:165,,data entre 26 e 27/06 (a página dá só o intervalo)
 1971-0056,1971,Fase única,,14,,,AS Fei Pi,AS Vénus,1,1,,,,,,,RSSSF,rsssf:tahiti71:166,,data entre 26 e 27/06 (a página dá só o intervalo)
@@ -341,7 +341,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0025,2003/04,Fase regular,,7,2003-10-26,,AS Tamarii Faa'a,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti04:86,,data aproximada (RSSSF)
 2003-04-0026,2003/04,Fase regular,,7,2003-10-26,,AS Tefana,AS Manu-Ura,0,0,,,,,,,RSSSF,rsssf:tahiti04:87,,data aproximada (RSSSF)
 2003-04-0027,2003/04,Fase regular,,7,2003-10-26,,AS PTT,AS Dragon,2,2,,,,,,,RSSSF,rsssf:tahiti04:88,,data aproximada (RSSSF)
-2003-04-0028,2003/04,Fase regular,,7,,,AS Vénus,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti04:90,,data: 15 ou 16/11 (RSSSF)
+2003-04-0028,2003/04,Fase regular,,7,,,AS Vénus,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti04:90,,data entre 15 e 16/11 (a página dá só o intervalo)
 2003-04-0029,2003/04,Fase regular,,8,,,AS Dragon,AS Arue,7,1,,,,,,,RSSSF,rsssf:tahiti04:94,,
 2003-04-0030,2003/04,Fase regular,,8,,,AS Vénus,AS PTT,1,0,,,,,,,RSSSF,rsssf:tahiti04:95,,
 2003-04-0031,2003/04,Fase regular,,8,,,AS Manu-Ura,AS Tamarii Faa'a,3,0,,,,,,,RSSSF,rsssf:tahiti04:96,,

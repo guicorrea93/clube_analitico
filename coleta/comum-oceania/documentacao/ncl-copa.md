@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 549 (527 com placar); **gols:** 2242; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 112; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** ea6b1c5a1.
+- **No banco:** sim; **último commit do pacote:** 16520fc98.
 - **Observação da competição:** A copa nacional da Nova Caledônia, desde 1954, aberta a todos os clubes (o campeão vai à 7ª fase da Copa da França). Não houve em 1955 nem em 2024; 2021 parou nas quartas (covid). De 1954 a 1998, só as finais; de 1999 em diante, a fase nacional (as eliminatórias das províncias ficam de fora).
 
 ## 2. Edições, fontes e regras
@@ -319,7 +319,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-copa.md`):
 
-- RC5-226 (baixa) C datas (D-228 não aplicada nas copas: jogo sem data e sem a nota do intervalo) — ncl-copa 1999, 2002/03, 2004/05; fij-copa 2001; tah-copa 2003, 2004: RSSSF newcal99 l.190 e 200, newcal03 l.330, newcal05 l.348, fiji01 l.303, tahiti03 l.393, tahiti04 l.293 (texto de rsssf_oce.texto); D-228 | SUGESTÃO: a nota 'data entre X e Y/MM (a página dá só o intervalo)' nesses jogo
+- RC5-387 (baixa) C datas (W.O. debaixo do intervalo, sem a nota) — 1999: RSSSF newcal99 l.190 '1/8 Final [Sep 4,5]' e l.197 'USP Cuaden [Maré] (forfeited)  awd  AS Magenta Nouméa'; D-228 | SUGESTÃO: acrescentar 'data entre 4 e 5/09 (a página dá só o intervalo)' na nota do 1999-0007; fonte: ht
 
 ## 10. Arquivos e comandos
 

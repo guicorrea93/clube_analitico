@@ -222,8 +222,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0016,AS Tamarii Punaruu,Richard Gueleme,1,,normal,FTF
 2015-16-0016,AS Tamarii Punaruu,Richard Gueleme,4,,normal,FTF
 2015-16-0016,AS Tamarii Punaruu,Leonard Tupea,14,,normal,FTF
-2015-16-0016,AS Tamarii Punaruu,Mairenui Teata,33,,normal,FTF
-2015-16-0016,AS Tamarii Punaruu,Mairenui Teata,43,,normal,FTF
+2015-16-0016,AS Tamarii Punaruu,Maire Nui Teata,33,,normal,FTF
+2015-16-0016,AS Tamarii Punaruu,Maire Nui Teata,43,,normal,FTF
 2015-16-0016,AS Taiarapu B,Tavita David Pouira,59,,normal,FTF
 2015-16-0016,AS Tamarii Punaruu,Richard Gueleme,68,,normal,FTF
 2015-16-0016,AS Taiarapu B,Teiki Kohumoetini,85,,normal,FTF
@@ -300,7 +300,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0031,AS Papenoo,Vairua Ratia,85,,normal,FTF
 2015-16-0033,AS Tamarii Punaruu,Youpo Ng Kwai Susi,44,,normal,FTF
 2015-16-0033,AS Excelsior,Stellio Kokauani,46,,normal,FTF
-2015-16-0033,AS Tamarii Punaruu,Mairenui Teata,70,,normal,FTF
+2015-16-0033,AS Tamarii Punaruu,Maire Nui Teata,70,,normal,FTF
 2015-16-0033,AS Tamarii Punaruu,Ryan Scallamera,89,,normal,FTF
 2015-16-0034,AS Tefana B,Nuihau Mihuraa,12,,normal,FTF
 2015-16-0034,AS Tefana B,Nuihau Mihuraa,51,,normal,FTF
@@ -390,7 +390,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0056,AS Olympic Mahina,Bruno Teikiotiu,18,,normal,FTF
 2015-16-0056,AS Olympic Mahina,Ricky Tetuaroa,26,,normal,FTF
 2015-16-0056,AS Olympic Mahina,Romano Tetuaroa,29,,normal,FTF
-2015-16-0056,AS Tamarii Punaruu,Mairenui Teata,41,,normal,FTF
+2015-16-0056,AS Tamarii Punaruu,Maire Nui Teata,41,,normal,FTF
 2015-16-0056,AS Olympic Mahina,Ricky Tetuaroa,50,,normal,FTF
 2015-16-0056,AS Olympic Mahina,Ricky Tetuaroa,59,,normal,FTF
 2015-16-0056,AS Olympic Mahina,Ricky Tetuaroa,60,,normal,FTF
@@ -419,9 +419,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-16-0066,AS Arue,Gervais Chan Kat,49,,normal,FTF
 2015-16-0066,AS Arue,Gervais Chan Kat,65,,normal,FTF
 2015-16-0066,AS Arue,Kevin Mare,90,,normal,FTF
-2015-16-0067,AS Tamarii Punaruu,Mairenui Teata,3,,normal,FTF
+2015-16-0067,AS Tamarii Punaruu,Maire Nui Teata,3,,normal,FTF
 2015-16-0067,AS Papenoo,Harold Chan,15,,normal,FTF
-2015-16-0067,AS Tamarii Punaruu,Mairenui Teata,16,,normal,FTF
+2015-16-0067,AS Tamarii Punaruu,Maire Nui Teata,16,,normal,FTF
 2015-16-0067,AS Papenoo,Alberic Teurua,19,,normal,FTF
 2015-16-0067,AS Papenoo,Alberic Teurua,32,,normal,FTF
 2015-16-0067,AS Papenoo,Heinere Arnold Iriti,42,,normal,FTF
@@ -659,7 +659,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0010,AS Tefana B,Thibault Pito,39,,normal,FTF
 2016-17-0010,AS Tefana B,Kealii Wong,44,,normal,FTF
 2016-17-0010,AS Excelsior,Glen Maui Garbutt,61,,normal,FTF
-2016-17-0010,AS Tefana B,Jean Claude Chang Koei Chang,67,,normal,FTF
+2016-17-0010,AS Tefana B,Jean-Claude Chang Koei Chang,67,,normal,FTF
 2016-17-0010,AS Tefana B,Farearii Kevin Taneroo Tuteina,69,,normal,FTF
 2016-17-0010,AS Tefana B,Kealii Wong,88,,normal,FTF
 2016-17-0011,AS Jeunes Tahitiens,Robert Chonvant,23,,normal,FTF
@@ -683,7 +683,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0015,AS Tefana B,Thibault Pito,30,,normal,FTF
 2016-17-0015,AS Papenoo,Milton Jean,34,,normal,FTF
 2016-17-0015,AS Tefana B,David Chang Koei Chang,58,,normal,FTF
-2016-17-0015,AS Tefana B,Teiki Ne Pas Utilisé,71,,normal,FTF
+2016-17-0015,AS Tefana B,,71,,normal,FTF
 2016-17-0015,AS Tefana B,Tauatua Lucas,85,,normal,FTF
 2016-17-0015,AS Papenoo,Milton Jean,88,,normal,FTF
 2016-17-0016,AS Aorai,Josue Iotua Ah Lo,25,,normal,FTF
@@ -755,11 +755,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0036,AS Tamarii Punaruu,Tahuhuterani Daphnis Tirao,31,,contra,FTF
 2016-17-0036,AS Tamarii Punaruu,Bryan Puraga,41,,contra,FTF
 2016-17-0037,AS Tefana B,Kealii Wong,13,,normal,FTF
-2016-17-0037,AS Excelsior,Mairenui Teata,40,,normal,FTF
+2016-17-0037,AS Excelsior,Maire Nui Teata,40,,normal,FTF
 2016-17-0037,AS Tefana B,Kealii Wong,51,,normal,FTF
 2016-17-0037,AS Tefana B,Thibault Pito,59,,normal,FTF
 2016-17-0037,AS Tefana B,Kealii Wong,64,,normal,FTF
-2016-17-0037,AS Tefana B,Teiki Ne Pas Utilisé,67,,normal,FTF
+2016-17-0037,AS Tefana B,,67,,normal,FTF
 2016-17-0037,AS Excelsior,Varii Huuti,75,,normal,FTF
 2016-17-0038,AS Jeunes Tahitiens,Hiro Labaste,12,,normal,FTF
 2016-17-0038,AS Jeunes Tahitiens,Robert Chonvant,20,,normal,FTF
@@ -807,7 +807,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0046,AS Vaiete,Antoine Vanaga Tane Tave,71,,normal,FTF
 2016-17-0047,AS Tefana B,David Chang Koei Chang,7,,normal,FTF
 2016-17-0047,AS Tefana B,Farearii Kevin Taneroo Tuteina,26,,normal,FTF
-2016-17-0047,AS Tefana B,Jean Claude Chang Koei Chang,48,,normal,FTF
+2016-17-0047,AS Tefana B,Jean-Claude Chang Koei Chang,48,,normal,FTF
 2016-17-0047,AS Aorai,Christophe Gendron,74,,normal,FTF
 2016-17-0047,AS Aorai,Andre Teikihakaupoko,87,,normal,FTF
 2016-17-0047,AS Tefana B,David Chang Koei Chang,89,,normal,FTF
@@ -821,7 +821,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0050,AS Tamarii Punaruu,Stevens Hiriga,57,,contra,FTF
 2016-17-0050,AS Tefana B,Jess Horoi,88,,normal,FTF
 2016-17-0051,AS Vaiete,Mihirai Vernaudon,28,,normal,FTF
-2016-17-0051,AS Aorai,Ne Pas Utilisé,54,,normal,FTF
+2016-17-0051,AS Aorai,,54,,normal,FTF
 2016-17-0051,AS Aorai,Josue Iotua Ah Lo,55,,normal,FTF
 2016-17-0051,AS Vaiete,Heitapu Hunter,87,,normal,FTF
 2016-17-0052,AS Jeunes Tahitiens,Robert Chonvant,20,,normal,FTF
@@ -835,7 +835,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0053,AS Taiarapu B,Raimana Tetuanui,59,,normal,FTF
 2016-17-0053,AS Taiarapu B,Nicolas Vallar,66,,contra,FTF
 2016-17-0053,AS Tefana B,Raimana Teheiura,78,,normal,FTF
-2016-17-0053,AS Tefana B,Jean Claude Chang Koei Chang,81,,normal,FTF
+2016-17-0053,AS Tefana B,Jean-Claude Chang Koei Chang,81,,normal,FTF
 2016-17-0053,AS Tefana B,Teddy O'connor,87,,normal,FTF
 2016-17-0054,AS Aorai,Guy Maihota,16,,normal,FTF
 2016-17-0054,AS Excelsior,Leon Taharia Chan,58,,normal,FTF
@@ -845,7 +845,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0056,AS Vaiete,Teiki Tanata,27,,normal,FTF
 2016-17-0056,AS Vaiete,Teiki Tanata,31,,normal,FTF
 2016-17-0056,AS Vaiete,Antoine Vanaga Tane Tave,37,,normal,FTF
-2016-17-0056,AS Vaiete,Paul Ne Pas Utilisé,38,,normal,FTF
+2016-17-0056,AS Vaiete,,38,,normal,FTF
 2016-17-0056,AS Papenoo,Heinui Teuira,65,,normal,FTF
 2016-17-0056,AS Papenoo,Monoihere Ratia,72,,normal,FTF
 2016-17-0056,AS Vaiete,Teiki Tanata,73,,normal,FTF
@@ -872,9 +872,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-17-0060,AS Taiarapu B,Wallen Teiri,68,,normal,FTF
 2016-17-0060,AS Taiarapu B,Steeve Horoi,81,,normal,FTF
 2016-17-0060,AS Taiarapu B,Wallen Teiri,87,,normal,FTF
-2016-17-0061,AS Tefana B,Jean Claude Chang Koei Chang,10,,normal,FTF
+2016-17-0061,AS Tefana B,Jean-Claude Chang Koei Chang,10,,normal,FTF
 2016-17-0061,AS Jeunes Tahitiens,Robert Chonvant,28,,normal,FTF
-2016-17-0061,AS Tefana B,Jean Claude Chang Koei Chang,30,,normal,FTF
+2016-17-0061,AS Tefana B,Jean-Claude Chang Koei Chang,30,,normal,FTF
 2016-17-0061,AS Jeunes Tahitiens,Fredy Fenuaura Teriitetoofa,56,,normal,FTF
 2016-17-0061,AS Jeunes Tahitiens,Hiro Labaste,82,,normal,FTF
 2016-17-0062,AS Excelsior,Matatini Willey Tauru,33,,normal,FTF
@@ -4466,7 +4466,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0013,AS Arue,Reihia Thunot,52,,normal,FTF
 2025-26-0014,AS Tamarii Punaruu B,Moana Taero,13,,normal,FTF
 2025-26-0014,AS Tefana B,Rainui Alexis Tze-Yu,18,,normal,FTF
-2025-26-0014,AS Tefana B,Jean Claude Chang Koei Chang,60,,normal,FTF
+2025-26-0014,AS Tefana B,Jean-Claude Chang Koei Chang,60,,normal,FTF
 2025-26-0014,AS Tefana B,Tikanui Richmond--Ceran Jerusalemy,72,,normal,FTF
 2025-26-0014,AS Tamarii Punaruu B,Michael Demortier,78,,normal,FTF
 2025-26-0014,AS Tefana B,Stephane Faatiarau,87,,normal,FTF
@@ -4548,13 +4548,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-26-0031,AS Tamarii Punaruu B,Esdras Jamet,75,,normal,FTF
 2025-26-0032,AS Tefana B,Axel Katramados,10,,normal,FTF
 2025-26-0032,AS Tefana B,Kanoa Teunaohema Barsinas,13,,normal,FTF
-2025-26-0032,AS Tefana B,Jean Claude Chang Koei Chang,20,,normal,FTF
-2025-26-0032,AS Tefana B,Jean Claude Chang Koei Chang,24,,normal,FTF
+2025-26-0032,AS Tefana B,Jean-Claude Chang Koei Chang,20,,normal,FTF
+2025-26-0032,AS Tefana B,Jean-Claude Chang Koei Chang,24,,normal,FTF
 2025-26-0032,AS Tefana B,Hoturoa Aurelien Souche,30,,normal,FTF
-2025-26-0032,AS Tefana B,Jean Claude Chang Koei Chang,66,,normal,FTF
-2025-26-0032,AS Tefana B,Jean Claude Chang Koei Chang,72,,normal,FTF
-2025-26-0032,AS Tefana B,Jean Claude Chang Koei Chang,81,,normal,FTF
-2025-26-0032,AS Tefana B,Jean Claude Chang Koei Chang,88,,normal,FTF
+2025-26-0032,AS Tefana B,Jean-Claude Chang Koei Chang,66,,normal,FTF
+2025-26-0032,AS Tefana B,Jean-Claude Chang Koei Chang,72,,normal,FTF
+2025-26-0032,AS Tefana B,Jean-Claude Chang Koei Chang,81,,normal,FTF
+2025-26-0032,AS Tefana B,Jean-Claude Chang Koei Chang,88,,normal,FTF
 2025-26-0033,AS Arue,Tauarii Augustin Seino,25,,normal,FTF
 2025-26-0033,AS Excelsior,Teikiukumoana Robert Ah Sam,44,,normal,FTF
 2025-26-0034,AS Tefana B,Hoturoa Aurelien Souche,35,,normal,FTF

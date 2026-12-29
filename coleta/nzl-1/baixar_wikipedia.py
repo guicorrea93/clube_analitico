@@ -19,7 +19,8 @@ DEST = AQUI.parent.parent / "data" / "coleta" / "nzl-1" / "wikipedia"
 # títulos alternativos tentados quando o primeiro não existe
 OUTROS = {
     "1996": ["1996 New Zealand Summer Soccer League", "1996 New Zealand National Soccer League"],
-    "1996-97": ["1996–97 New Zealand Summer Soccer League", "1996–97 New Zealand National Soccer League"],
+    "1996-97": ["1996–97 New Zealand Summer Soccer League", "1996–97 New Zealand National Soccer League",
+                "1996–97 National Summer Soccer League"],   # o título que existe (revisão de 29/12/2026, RC5-252)
     "1997-98": ["1997–98 New Zealand Summer Soccer League", "1997–98 New Zealand National Soccer League"],
     **{f"{a}-{(a + 1) % 100:02d}": [f"{a}–{(a + 1) % 100:02d} New Zealand Football Championship",
                                      f"{a}–{(a + 1) % 100:02d} Premiership (New Zealand)",

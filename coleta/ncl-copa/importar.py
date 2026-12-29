@@ -123,7 +123,8 @@ def resolver(j: L.Jogo) -> None:
         if c.get("vencedor"):
             j.vencedor = j.mandante if c["vencedor"] == "m" else j.visitante
         if c.get("obs"):
-            j.obs = [c["obs"]] + [o for o in j.obs if o.startswith("adiado")]
+            # a nota da data (adiado; o intervalo da D-228: revisão de 29/12/2026, RC5-387) fica
+            j.obs = [o for o in j.obs if o.startswith(("adiado", "data entre"))] + [c["obs"]]
     elif resto:
         assert resto in TRADUZ, (j.ano, j.nome_m, j.nome_v, resto)
         j.obs.append(TRADUZ[resto])

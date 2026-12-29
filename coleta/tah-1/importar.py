@@ -362,8 +362,8 @@ def gravar(eds: list[dict]) -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade", "publico",
                           "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
-    # uma grafia só por jogador: o nome da FTF igual a um da RSSSF sem acento e sem hífen fica com o da RSSSF (RC5-249)
-    print("nomes da FTF com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6))
+    # uma grafia só por jogador nas três ligas do Taiti: a da RSSSF, sem olhar acento, hífen e espaço (RC5-249, RC5-384)
+    print("nomes da FTF com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6, "tah-1"))
     _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro", "gols_contra",
@@ -417,7 +417,9 @@ def relatorio(eds: list[dict]) -> None:
            "os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da "
            "página do jogo fecha com o placar e com o resumo dos autores de cada time no topo da página; o jogo é casado pelo par "
            "de clubes e o placar (revisão de 25/12/2026). No jogo casado, o mando e a data seguem a FTF (a organizadora), com os "
-           "da RSSSF na observação (revisão de 26/12/2026, RC5-251).", "",
+           "da RSSSF na observação (revisão de 26/12/2026, RC5-251). Uma grafia só por jogador nas três ligas do Taiti (a "
+           "da RSSSF, sem olhar acento, hífen e espaço) e o gol da ficha desativada da FTF (\"Ne Pas Utilisé\") sem autor "
+           "(revisão de 29/12/2026, RC5-383 e RC5-384).", "",
            "## Correções e decisões", ""]
     for k, (a, b, m) in ex.CONSERTA_TEXTO.items():
         out.append(f"- `{k[0]}`, linha {k[1]}: \"{a}\" -> \"{b}\": {m}.")

@@ -192,9 +192,12 @@ def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
     só serve para acompanhar o ano da página (revisão de 24/12/2026, RC5-167; de 25/12, RC5-210).
 
     Revisão de 26/12/2026 (RC5-209, RC5-210, RC5-225): também mais de dois dias ("Jul 6/7/8": do 1º ao último) e o intervalo
-    que atravessa o mês ("Jun 28-Jul 5", "Jan 31- Feb 1", "Sep 30, Oct 1", "Jun 30/Jul 1" -> "data entre 28/06 e 05/07")."""
-    s = s.strip()
-    sep = r"\s*(?:[-–/&,]|and)\s*"
+    que atravessa o mês ("Jun 28-Jul 5", "Jan 31- Feb 1", "Sep 30, Oct 1", "Jun 30/Jul 1" -> "data entre 28/06 e 05/07").
+
+    Revisão de 29/12/2026 (RC5-385, RC5-386): também "or" e "to" e o texto por extenso ("Apr 15 or 16", "Played May 17 to
+    May 19", "between Sep 18 and Oct 4"); antes o "or" virava a nota "data: 15 ou 16/04 (RSSSF)", fora da D-228."""
+    s = re.sub(r"^(?:played\s+)?(?:between\s+)?", "", s.strip(), flags=re.I)
+    sep = r"\s*(?:[-–/&,]|\band\b|\bor\b|\bto\b)\s*"
     mi = re.fullmatch(r"([A-Za-z]{3,9})\.?\s+(\d{1,2})((?:" + sep + r"\d{1,2})+)\s*\??", s)
     if mi and _mes(mi.group(1)):
         dias = [int(mi.group(2))] + [int(x) for x in re.findall(r"\d{1,2}", mi.group(3))]
@@ -203,6 +206,9 @@ def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
             return (mes, dias[0], None), f"data entre {dias[0]} e {dias[-1]}/{mes:02d} (a página dá só o intervalo)"
         return None
     mi = re.fullmatch(r"([A-Za-z]{3,9})\.?\s+(\d{1,2})" + sep + r"([A-Za-z]{3,9})\.?\s+(\d{1,2})\s*\??", s)
+    if mi and (m1 := _mes(mi.group(1))) and m1 == _mes(mi.group(3)) and int(mi.group(2)) < int(mi.group(4)) <= 31:
+        d1, d2 = int(mi.group(2)), int(mi.group(4))   # o mês repetido: "May 17 to May 19"
+        return (m1, d1, None), f"data entre {d1} e {d2}/{m1:02d} (a página dá só o intervalo)"
     if mi and (m1 := _mes(mi.group(1))) and (m2 := _mes(mi.group(3))) and m2 == m1 % 12 + 1 and \
             int(mi.group(2)) <= 31 and int(mi.group(4)) <= 31:
         d1, d2 = int(mi.group(2)), int(mi.group(4))
@@ -210,7 +216,8 @@ def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
     return None
 
 
-_INTERV_INICIO = re.compile(r"^[A-Za-z]{3,9}\.?\s+\d{1,2}(?:\s*(?:[-–/&,]|and)\s*(?:[A-Za-z]{3,9}\.?\s+)?\d{1,2}\b)+\s*\??")
+_INTERV_INICIO = re.compile(r"^(?:played\s+)?(?:between\s+)?[A-Za-z]{3,9}\.?\s+\d{1,2}"
+                            r"(?:\s*(?:[-–/&,]|\band\b|\bor\b|\bto\b)\s*(?:[A-Za-z]{3,9}\.?\s+)?\d{1,2}\b)+\s*\??", re.I)
 
 
 def intervalo_colchete(s: str) -> tuple[tuple[int, int, None], str] | None:
@@ -251,8 +258,9 @@ def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, st
     (tipo, data, nota, continuação):
     - "data": "[Jun 8, replay]", "[Feb 15 - postponed from Feb 1]", "[Sep 22? (postponed from Sep 11)]": vale a data
       ("?" logo depois do dia = aproximada, tipo "aprox"); o texto vai para a nota do jogo de baixo;
-    - "zera": "[Nov 15 or 16]", "[May ?]", "[Oct/Nov ?]", "[date unknown, ...]", "[tba]", "[postponed from Jun 7]": o jogo
+    - "zera": "[May ?]", "[Oct/Nov ?]", "[date unknown, ...]", "[tba]", "[postponed from Jun 7]": o jogo
       de baixo fica sem data, com a nota;
+    - "intervalo": "[Apr 9-11]", "[Nov 15 or 16]" (D-228): sem data, com o intervalo na nota;
     - "[Feb 26]          unplayable pitch]": a data, e o resto é a continuação da nota do jogo de cima."""
     s = s.strip()
     if not s.startswith("["):
@@ -274,8 +282,9 @@ def _data_com_texto(s: str) -> tuple[str, tuple[int, int, int | None] | None, st
     # intervalo: "[Apr 9-11]", "[Nov 1-2]", "[May 7/8]": sem data, com o intervalo na nota (D-228; RC5-167, RC5-210, TAHC-001)
     if (mi := intervalo(dentro)):
         return "intervalo", mi[0], mi[1], ""
-    if (m := re.fullmatch(r"(" + _MES_DIA + r")\s+or\s+(\d{1,2})", dentro)) and (md := achar_data(m.group(1))):
-        return "zera", None, f"data: {md[1]} ou {m.group(2)}/{md[0]:02d} (RSSSF)", ""
+    # "[date unknown, between Sep 18 and Oct 4]": o intervalo por extenso (revisão de 29/12/2026, RC5-386)
+    if (mb := re.search(r"\bbetween\s+\S.*$", dentro, re.I)) and (mi := intervalo(mb.group(0))):
+        return "intervalo", mi[0], mi[1], ""
     if (re.fullmatch(r"[A-Za-z]{3,9}(?:/[A-Za-z]{3,9})?\s*\?", dentro) and _mes(dentro.split("/")[0].rstrip(" ?"))) or \
             re.match(r"(date unknown|tba\b|postponed from)", dentro, re.I):
         return "zera", None, f"data desconhecida (RSSSF: \"{dentro}\")", ""
@@ -629,6 +638,11 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             data_obs, nota_uma = ("data aproximada (RSSSF)" if md and re.search(r"\d\s*\?", resto) else ""), ""
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
+        if re.match(r"^played\s", s, re.I) and not _jogo(l) and (mi := intervalo(s.rstrip(". "))):
+            # "Played May 17 to May 19." embaixo da rodada (nz02): sem data, com a nota (D-228; revisão de 29/12/2026, RC5-386)
+            fixa_data(mi[0])
+            data, data_obs, nota_uma = None, mi[1], ""
+            continue
         if _linha_de_data(s):
             md = achar_data(s)
             data = fixa_data(md) if md else data
@@ -800,3 +814,22 @@ def classificacao_minima(pacote: Path) -> int:
         w.writerow(cab)
         w.writerows(todas)
     return sum(len(v) for v in novas.values())
+
+
+def secao_chatham(ls: list[str]) -> tuple[int, int] | None:
+    """(início, fim) da seção da Chatham Cup numa página de temporada da Nova Zelândia (nzYY.html): do último título "Chatham
+    Cup" até o título da próxima competição ou o rodapé. A nzl-copa lê só ela; a nzl-2 (datas_rsssf.py) a deixa de fora
+    (revisão de 29/12/2026: os jogos da copa, sem data e com a nota do intervalo, casavam com os da liga)."""
+    ini = [k for k, l in enumerate(ls) if re.match(r"^\s*(New Zealand\s+)?Chatham Cup", l)]   # 2000, 2004: "New Zealand Chatham Cup"
+    if not ini:
+        return None
+    trecho = ls[ini[-1]:]
+    # a seção acaba no título da próxima competição ("Air New Zealand Tournament", "Northern League") ou no rodapé
+    fim = next((k for k, l in enumerate(trecho) if k and (re.search(r"About this document|^\s*\d{4}\.\s*$|list of champions", l)
+                or re.match(r"^(?!Chatham)[A-Z][\w' &/().-]*(Tournament|League|Trophy|Shield|Cup|Championship|Trophies|LEAGUES|"
+                            r"Level|Division|Zone|Leagues)(\s+\d{4})?\s*$", l)
+                or re.match(r"^New Zealand\s", l)
+                or re.match(r"^(Final Tables?:|(Division|Premier Division|Premier League) (One|Two|Three|\d)\b)", l)
+                or re.match(r"^\d{4}\s+(?!Chatham)[A-Z].*(Championship|Trophy|League|Tournament)", l))),
+               len(trecho))
+    return ini[-1], ini[-1] + fim

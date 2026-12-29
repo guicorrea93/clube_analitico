@@ -324,10 +324,10 @@ def linhas(pagina: str) -> tuple[str, ...]:
     # "[date?]" / "[dates?]": data desconhecida (o leitor comum tomava pelos autores do jogo de cima)
     ls = [re.sub(r"^\[dates?\s*\?\]$", "[date unknown]", l.strip()) if re.match(r"^\s*\[dates?\s*\?\]\s*$", l) else l for l in ls]
     # rodada com intervalo de datas ("Round 14 [Feb 15-17]"): o leitor comum dava o 1º dia a todos os jogos; sai a data e o
-    # intervalo vai para a observação (FAIXA)
+    # intervalo vai para a observação (FAIXA), com o texto da D-228 (revisão de 29/12/2026, RC5-385)
     for k, l in enumerate(ls):
         if (m := re.match(r"^(Round \d+)\s*\[([A-Z][a-z]{2}) (\d{1,2})-(\d{1,2})\]\s*$", l)):
-            FAIXA[(pagina, k + 1)] = f"data: entre {m[3]} e {m[4]}/{rsssf_oce.MESES[m[2].lower()]:02d} (RSSSF: \"{m[2]} {m[3]}-{m[4]}\")"
+            FAIXA[(pagina, k + 1)] = rsssf_oce.intervalo(f"{m[2]} {m[3]}-{m[4]}")[1]
             ls[k] = m[1]
     return tuple(ls)
 
@@ -901,8 +901,8 @@ def gravar(eds: list[dict]) -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
-    # uma grafia só por jogador: o nome da FTF igual a um da RSSSF sem acento e sem hífen fica com o da RSSSF (RC5-249)
-    print("nomes da FTF com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6))
+    # uma grafia só por jogador nas três ligas do Taiti: a da RSSSF, sem olhar acento, hífen e espaço (RC5-249, RC5-384)
+    print("nomes da FTF com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6, "tah-2"))
     _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
@@ -1001,7 +1001,10 @@ def relatorio(eds: list[dict], clubes_l: list) -> None:
            "- **FTF** (`data/coleta/tah-2/ftf/`, `baixar_ftf.py`; `ftf.py` lê): o calendário oficial de 2015/16 a 2025/26 (data, "
            "estádio, placar, W.O.), o play-in, o play-down e as barragens; o \"Classement\" da FTF é a tabela oficial (de "
            "2017/18 em diante). Os autores dos gols (com o minuto) vêm da página de cada jogo da FTF (`ftf_jogos.py`, cache em "
-           "`data/cache/ftf-tah/`, resumo em `ftf/gols_*.json`), quando a cronologia fecha com o placar (revisão de 25/12/2026).",
+           "`data/cache/ftf-tah/`, resumo em `ftf/gols_*.json`), quando a cronologia fecha com o placar e com o resumo dos "
+           "autores da página (revisão de 25/12/2026); uma grafia só por jogador nas três ligas do Taiti (a da RSSSF, sem olhar "
+           "acento, hífen e espaço) e o gol da ficha desativada da FTF (\"Ne Pas Utilisé\") sem autor (revisão de 29/12/2026, "
+           "RC5-383 e RC5-384).",
            "- **Wikipédia** (`data/coleta/tah-2/wikipedia/liga.wiki`, \"Tahiti Ligue 2\"): só para conferir; a lista de campeões "
            "mistura os de Mooréa (Temanava, Tiare Tahiti) com os de Tahiti.", "",
            "## Decisões", "", "Do escopo (aprovado pelo Guilherme em 23/12/2026, a recomendação da pesquisa):", "",

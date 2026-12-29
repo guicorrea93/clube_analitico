@@ -131,19 +131,10 @@ def ler_rsssf(ano: int, pagina: Path | None = None):
     if not p.exists():
         return []
     ls = rsssf_oce.texto(p)
-    ini = [k for k, l in enumerate(ls) if re.match(r"^\s*(New Zealand\s+)?Chatham Cup", l)]   # 2000, 2004: "New Zealand Chatham Cup"
-    if not ini:
+    sc = rsssf_oce.secao_chatham(ls)
+    if sc is None:
         return []
-    trecho = list(ls[ini[-1]:])
-    # a seção acaba no título da próxima competição ("Air New Zealand Tournament", "Northern League") ou no rodapé
-    fim = next((k for k, l in enumerate(trecho) if k and (re.search(r"About this document|^\s*\d{4}\.\s*$|list of champions", l)
-                or re.match(r"^(?!Chatham)[A-Z][\w' &/().-]*(Tournament|League|Trophy|Shield|Cup|Championship|Trophies|LEAGUES|"
-                            r"Level|Division|Zone|Leagues)(\s+\d{4})?\s*$", l)
-                or re.match(r"^New Zealand\s", l)
-                or re.match(r"^(Final Tables?:|(Division|Premier Division|Premier League) (One|Two|Three|\d)\b)", l)
-                or re.match(r"^\d{4}\s+(?!Chatham)[A-Z].*(Championship|Trophy|League|Tournament)", l))),
-               len(trecho))
-    trecho = trecho[:fim]
+    ini, trecho = [sc[0]], list(ls[sc[0]:sc[1]])
     regiao, rodada, ctx = "", "", {}
     # Dois formatos de página (revisão de 24/12/2026, RC5-166 e NZLC-017):
     # - a região dentro da rodada ("Round 5" e logo "Northern:", "Central:", "Southern:"; 1979, 1986, 1989, 1996): a rodada

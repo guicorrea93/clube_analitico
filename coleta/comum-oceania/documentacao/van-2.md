@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1067 (1059 com placar); **gols:** 3386; **gols com autor:** 107 (3%); **cartões:** 0.
 - **Clubes:** 20; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 17 edições; **tabelas publicadas guardadas para conferência:** 149 linhas.
-- **No banco:** sim; **último commit do pacote:** 54b4adaf9.
+- **No banco:** sim; **último commit do pacote:** fcad2ea49.
 - **Observação da competição:** 2º nível de Vanuatu, que nunca teve 2ª divisão nacional: a 1ª divisão da liga de Port Vila (PVFA Lik - Premia Divisen; Super League desde 2024/25), que classifica para o campeonato nacional (National Soccer League, VFF Champions League: a van-1), de 2009/10 a 2025/26, uma edição por título da lista de campeões da RSSSF. Campeão o da temporada regular; o Top-4 de 2016 a 2019/20, que dava a vaga na Liga dos Campeões da OFC, é uma fase à parte, fora da tabela. As outras ligas das associações (Luganville e províncias) não têm fonte e ficam de fora; as edições de 1975 a 2009, quando a liga de Port Vila era a 1ª divisão de fato, ficam para depois.
 
 ## 2. Edições, fontes e regras
@@ -219,10 +219,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - A 1ª liga de Port Vila (Premia Divisen; Super League desde 2024/25) como 2º nível, 2009/10-2025/26 (17 edições); o Top-4 de 2016-2019/20 como fase à parte; as edições de 1975-2009 ficam para a fase 4.
 - 2009/10 com 27 dos 55 jogos e 2011/12 só com a tabela (limite da RSSSF).
 - Siaraga Port Vila separado do Siaraga de Luganville (van-1): confirmar; sem segunda fonte do campeão (o ogol 1748 não foi baixado; a Wikipédia tem títulos trocados).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/van-2.md`):
-
-- RC5-212 (baixa) C datas / conferência (efeito do VAN2-004) — 2018/19: ogol (data/coleta/van-2/ogol/2018-19.json): rodada 13 Tupuji Imere 4-1 Ifira Black Bird em 23/03/2019 (jogo 6893650) e rodada 14 em 30/03; RSSSF vanuatu2019 linhas 166-167 '[Mar 30]' no jogo da rodada 13; a tabela da RSS
 
 ## 10. Arquivos e comandos
 

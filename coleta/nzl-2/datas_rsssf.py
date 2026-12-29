@@ -68,7 +68,12 @@ def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
         cache[nome] = melhor if nota >= 0.9 else None
         return cache[nome]
 
-    js, _ = rsssf_oce.ler(rsssf_oce.texto(pag), ano)
+    ls = rsssf_oce.texto(pag)
+    if (sc := rsssf_oce.secao_chatham(ls)):
+        # sem a seção da Chatham Cup (as linhas ficam em branco, para a numeração não mudar): o jogo da copa, sem data e com
+        # a nota do intervalo ("Played May 17 to May 19", nz02), casava com o da liga (revisão de 29/12/2026)
+        ls[sc[0]:sc[1]] = [""] * (sc[1] - sc[0])
+    js, _ = rsssf_oce.ler(ls, ano)
     n = 0
     for j in js:
         # o jogo debaixo de um intervalo ("Round 3 [Mar 25-26]") fica sem data, com a rodada e a nota (D-228, 25/12/2026)

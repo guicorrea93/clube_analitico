@@ -11,7 +11,7 @@ Gerado por `python coleta/tah-2/importar.py`. Pacote em `data/coleta/tah-2/pacot
 ## Fontes
 
 - **RSSSF** (`data/coleta/tah-2/rsssf/`, cópias das páginas da tah-1 e a tahiti65 baixada na pesquisa): tabelas e jogos da 2ª divisão no fim de cada página de temporada; as barragens e os playoffs mistos na seção da 1ª divisão.
-- **FTF** (`data/coleta/tah-2/ftf/`, `baixar_ftf.py`; `ftf.py` lê): o calendário oficial de 2015/16 a 2025/26 (data, estádio, placar, W.O.), o play-in, o play-down e as barragens; o "Classement" da FTF é a tabela oficial (de 2017/18 em diante). Os autores dos gols (com o minuto) vêm da página de cada jogo da FTF (`ftf_jogos.py`, cache em `data/cache/ftf-tah/`, resumo em `ftf/gols_*.json`), quando a cronologia fecha com o placar (revisão de 25/12/2026).
+- **FTF** (`data/coleta/tah-2/ftf/`, `baixar_ftf.py`; `ftf.py` lê): o calendário oficial de 2015/16 a 2025/26 (data, estádio, placar, W.O.), o play-in, o play-down e as barragens; o "Classement" da FTF é a tabela oficial (de 2017/18 em diante). Os autores dos gols (com o minuto) vêm da página de cada jogo da FTF (`ftf_jogos.py`, cache em `data/cache/ftf-tah/`, resumo em `ftf/gols_*.json`), quando a cronologia fecha com o placar e com o resumo dos autores da página (revisão de 25/12/2026); uma grafia só por jogador nas três ligas do Taiti (a da RSSSF, sem olhar acento, hífen e espaço) e o gol da ficha desativada da FTF ("Ne Pas Utilisé") sem autor (revisão de 29/12/2026, RC5-383 e RC5-384).
 - **Wikipédia** (`data/coleta/tah-2/wikipedia/liga.wiki`, "Tahiti Ligue 2"): só para conferir; a lista de campeões mistura os de Mooréa (Temanava, Tiare Tahiti) com os de Tahiti.
 
 ## Decisões

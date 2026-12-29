@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 8360 (8294 com placar); **gols:** 36706; **gols com autor:** 4934 (13%); **cartões:** 0.
 - **Clubes:** 662; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** fcad2ea49.
+- **No banco:** sim; **último commit do pacote:** 16520fc98.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 com dois campeões (taça dividida, D-162).
 
 ## 2. Edições, fontes e regras
@@ -705,9 +705,7 @@ Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-copa.md`):
 
 - NZLC-005 (media) C jogos (vencedor que não bate com a fase seguinte) — 1979; 1987; 1989; 2000; 1964; 1972; 1999: RSSSF nz79: "Porirua City 1-13 Victoria University"; RSSSF nz87: "Massey University bt Red Sox" (o UNZS dá 1-2) | SUGESTÃO: 1979-0012 mandante "Porirua City" (clube à parte); 1987-0056 vitória do Massey sem placar conhec
-- RC5-209 (media) C datas (data herdada da rodada anterior; regressão do NZLC-014) — 1998; 2009: RSSSF nz09 (texto de rsssf_oce.texto, linhas 203 'Round Two [May 16-23]', 304 'Round Four [Jun 13-20]', 322 'Round Five [Jun 28-Jul 5]') e nz98 (linha 430 'Quarter-finals [Jul 18/19]'). Causa: em rsssf_oce.ler(), o _DATA
-- RC5-210 (baixa) C datas (fim de semana '[May 7/8]' gravado como o 1º dia, sem nota) — 1999-2009; 2014 (e as ligas): RSSSF nz05 '[May 7/8]', nz07 '[Jun 30/Jul 1]', nz09 'Round One [Apr 25,26]': o jogo foi num dos dois dias; D-228 (jogo com intervalo de datas = sem data + 'data entre ...', em todas as coletas) | SUGESTÃO: tratar '[Mon D
-- RC5-224 (baixa) C datas (intervalo da Wikipédia vira o 2º dia, sem nota; D-228) — 2008; 2012; 2013; 2014: Wikipédia en (data/coleta/nzl-copa/wikipedia/2012.wiki l.653 'date = 23/24 June'; 2014.wiki l.411 '10/11 May 2014') e RSSSF nz2012 l.183 '[Jun 23/24]': o jogo foi num dos dois dias; D-228 (intervalo = sem data + 'data en
+- RC5-386 (baixa) C datas (intervalo escrito por extenso, sem a nota da D-228) — nzl-copa 2002; fij-1 2006: RSSSF nz02 l.528-530 ('Round 3' / '-------' / 'Played May 17 to May 19.') e fiji06 l.275 ('[date unknown, between Sep 18 and Oct 4]'): a página dá o intervalo; D-228 | SUGESTÃO: a nota 'data entre 17 e 19/05 (a página dá
 
 ## 10. Arquivos e comandos
 

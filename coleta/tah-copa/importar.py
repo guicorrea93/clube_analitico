@@ -364,6 +364,8 @@ def main() -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
+    # uma grafia só por jogador nas três ligas do Taiti: a da RSSSF, sem olhar acento, hífen e espaço (RC5-249, RC5-384)
+    print("nomes com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6, SLUG))
     _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
@@ -436,7 +438,8 @@ def relatorio(resumo: list, sem_res: list[str], difs: list[str], n_clubes: int, 
             "- Autores dos gols até 2015/16 (só em algumas finais, no `gols_texto`); de 2016/17 a 2024/25 vêm da página de cada "
             "jogo da FTF (`coleta/comum-oceania/ftf_jogos.py`; resumo em `data/coleta/tah-copa/ftf/gols_*.json`), só onde a "
             "cronologia fecha com o placar e com o resumo dos autores da página; no jogo casado, o mando e a data seguem a FTF, "
-            "com os da RSSSF na observação (RC5-251); cartões e público.", ""]
+            "com os da RSSSF na observação (RC5-251), e uma grafia só por jogador nas três ligas do Taiti (RC5-384); cartões e "
+            "público.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

@@ -800,7 +800,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0013,2008/09,Promotion d'Honneur,PH Nord,3,2008-11-22,,Entente Gélima,AO Népoui,3,1,,,,,,,RSSSF,rsssf:newcal09:734,,
 2008-09-0014,2008/09,Promotion d'Honneur,PH Nord,3,2008-11-22,,US Gélima,SC Ponérihouen,4,6,,,,,,,RSSSF,rsssf:newcal09:735,,
 2008-09-0015,2008/09,Promotion d'Honneur,PH Nord,3,2008-11-22,,SC Xwasu,RC Poindimié,1,1,,,,,,,RSSSF,rsssf:newcal09:736,,
-2008-09-0016,2008/09,Promotion d'Honneur,PH Nord,3,,,ACB Poya,FC Koh,,,,,vit_m,,,,RSSSF,rsssf:newcal09:738,,"vitória do ACB Poya sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [possibly awarded]; data desconhecida (RSSSF: ""between Jan 24 and Feb 21?"")"
+2008-09-0016,2008/09,Promotion d'Honneur,PH Nord,3,,,ACB Poya,FC Koh,,,,,vit_m,,,,RSSSF,rsssf:newcal09:738,,vitória do ACB Poya sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [possibly awarded]; data entre 24/01 e 21/02 (a página dá só o intervalo)
 2008-09-0017,2008/09,Promotion d'Honneur,PH Nord,4,2008-11-29,,ES Houaïlou,FC Koh,0,3,,,,,,,RSSSF,rsssf:newcal09:743,,
 2008-09-0018,2008/09,Promotion d'Honneur,PH Nord,4,2008-11-29,,AO Népoui,ACB Poya,1,1,,,,,,,RSSSF,rsssf:newcal09:744,,
 2008-09-0019,2008/09,Promotion d'Honneur,PH Nord,4,2008-11-29,,AS Grand Nord,ASL Nickel Népoui,17,1,,,,,,,RSSSF,rsssf:newcal09:745,,

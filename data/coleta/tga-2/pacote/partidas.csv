@@ -9,14 +9,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0006,2010/11,Fase regular,,6,2010-12-18,,Navutoka,Veitongo,0,2,,,,,,,RSSSF,rsssf:tonga2011:140,,
 2010-11-0007,2010/11,Disputa do 3º lugar,,,2011-04-09,,Folaha,Navutoka,2,0,,,,,,,RSSSF,rsssf:tonga2011:145,,
 2010-11-0008,2010/11,Final,,,2011-04-09,,Veitongo,Popua,1,0,,,,,,,RSSSF,rsssf:tonga2011:148,,na prorrogação
-2013-14-0001,2013/14,Fase de grupos,A,5,,,Ngele'ia,Halafuoleva,2,0,,,,,,,RSSSF,rsssf:tonga2014:52,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
-2013-14-0002,2013/14,Fase de grupos,A,5,,,Tokomololo,Fasi moe Afi,4,0,,,,,,,RSSSF,rsssf:tonga2014:53,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
-2013-14-0003,2013/14,Fase de grupos,A,5,,,Kolomotu'a,Nukuleka,2,0,,,,,,,RSSSF,rsssf:tonga2014:54,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
-2013-14-0004,2013/14,Fase de grupos,A,5,,,Maamaloa Boys,Popua,2,6,,,,,,,RSSSF,rsssf:tonga2014:55,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0001,2013/14,Fase de grupos,A,5,,,Ngele'ia,Halafuoleva,2,0,,,,,,,RSSSF,rsssf:tonga2014:52,,data entre 26 e 27/10 (a página dá só o intervalo)
+2013-14-0002,2013/14,Fase de grupos,A,5,,,Tokomololo,Fasi moe Afi,4,0,,,,,,,RSSSF,rsssf:tonga2014:53,,data entre 26 e 27/10 (a página dá só o intervalo)
+2013-14-0003,2013/14,Fase de grupos,A,5,,,Kolomotu'a,Nukuleka,2,0,,,,,,,RSSSF,rsssf:tonga2014:54,,data entre 26 e 27/10 (a página dá só o intervalo)
+2013-14-0004,2013/14,Fase de grupos,A,5,,,Maamaloa Boys,Popua,2,6,,,,,,,RSSSF,rsssf:tonga2014:55,,data entre 26 e 27/10 (a página dá só o intervalo)
 2013-14-0005,2013/14,Fase de grupos,A,,,,Nukuleka,Maamaloa Boys,,,,,emp,,,,RSSSF,rsssf:tonga2014:58,,"empate sem placar conhecido (a RSSSF diz só que foi empate); sem rodada nem data na RSSSF (""Other known result"")"
-2013-14-0006,2013/14,Fase de grupos,B,5,,,Matalangifualu,Folaha,2,3,,,,,,,RSSSF,rsssf:tonga2014:74,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
-2013-14-0007,2013/14,Fase de grupos,B,5,,,Longoteme,Longolongo,3,1,,,,,,,RSSSF,rsssf:tonga2014:75,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
-2013-14-0008,2013/14,Fase de grupos,B,5,,,Lapaha,Manuka,0,5,,,,,,,RSSSF,rsssf:tonga2014:76,,"data: 26 ou 27/10/2013 (RSSSF: ""Round 5 [Oct 26/27]"")"
+2013-14-0006,2013/14,Fase de grupos,B,5,,,Matalangifualu,Folaha,2,3,,,,,,,RSSSF,rsssf:tonga2014:74,,data entre 26 e 27/10 (a página dá só o intervalo)
+2013-14-0007,2013/14,Fase de grupos,B,5,,,Longoteme,Longolongo,3,1,,,,,,,RSSSF,rsssf:tonga2014:75,,data entre 26 e 27/10 (a página dá só o intervalo)
+2013-14-0008,2013/14,Fase de grupos,B,5,,,Lapaha,Manuka,0,5,,,,,,,RSSSF,rsssf:tonga2014:76,,data entre 26 e 27/10 (a página dá só o intervalo)
 2019-0001,2019,Quartas de final,,,,,Houmakelikao Steelers,Houmakelikao Zion,3,1,,,,,,,RSSSF,rsssf:tonga2019:156,,
 2019-0002,2019,Quartas de final,,,,,Nukuhetulu,Longolongo,6,1,,,,,,,RSSSF,rsssf:tonga2019:157,,
 2019-0003,2019,Quartas de final,,,,,Longoteme B,Kolomotu'a,1,0,,,,,,,RSSSF,rsssf:tonga2019:158,,
