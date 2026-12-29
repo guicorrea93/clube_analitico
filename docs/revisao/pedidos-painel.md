@@ -1239,3 +1239,17 @@ Conferido no navegador:
 - duas telas de cada uma das outras 127.
 
 A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou.
+
+## Agente 1 (29/12/2026): recarga da Oceania pelo 16520fc98 (3º recado da revisão de 29/12)
+
+- **Recarregadas pelo 16520fc98:** nzl-1, nzl-2, nzl-copa, tga-1, fij-1, fij-copa, cok-1, tah-1, tah-2, tah-copa,
+  ncl-1, ncl-copa, sam-1, sol-1 e png-1. O pacote da tah-2 está em 222315857, que vem antes. Todas "-> OK", nenhum
+  clube novo.
+- Nada do painel usa o `partida_id` do pacote. Os 75 ids da nzl-copa que mudaram não afetam nada, porque a carga
+  refaz a competição inteira.
+- **No painel:**
+  - Nenhum campeão, vice ou 3º mudou.
+  - Mudaram os jogos (EDS) das 15.
+  - Mudaram os artilheiros (ARTC) de tah-1, tah-2, tah-copa, png-1 e sol-1, e as curiosidades de tah-1 e tah-copa.
+- **Fora:** asa-1, van-1 e van-2 (não mudaram) e a ncl-2 (D-227).
+- **Teste:** testar_telas com 611 telas, 0 erro (todas as abas das 15 e duas de cada uma das outras 163).
