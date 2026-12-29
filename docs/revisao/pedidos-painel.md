@@ -1168,3 +1168,74 @@ Conferido no navegador:
 - Mudaram os dados das 69 competições com jogo sem data e o index.html. Nenhuma recarga.
 - **Teste:** testar_telas com 1.529 telas, 0 erro (todas as abas das 69 que mudaram e duas de cada uma das outras
   109).
+
+## Agente 1 (29/12/2026): recargas da Ásia e do Brasil liberadas em 29/12 e os achados da conferência de 6691e064/e01a5777
+
+**Recargas**, todas pelo commit (`carregar_head.py` com `REF`), todas "-> OK" e sem clube novo:
+- **Ásia:** qat-1 3d0db7663, ksa-1 494ec3636, uae-1 0f77fe8f9, aus-1 8a0cad34d, uzb-1 7951df409, tha-1 10d57db5e, irn-1
+  435fed5b6, mas-1 a13bc84eb e kor-1 bf9fb8f96. Cada um é o último commit do pacote no main. A chn-1 espera (RC5-337 a
+  339).
+- **Brasil, pelo 6121ddd97:** bra-sc-1, sp-1, pa-1, al-1, am-1, ba-1, go-1, mg-1, pe-1, pr-1, rs-1, rj-1, ce-1, mt-1, pb-1,
+  ma-1, se-1, df-1, ms-1, pi-1, rr-1, ac-1, es-1, to-1, ap-1, bra-sp-2 e bra-serie-c.
+  - O main já tem um commit mais novo em vários desses pacotes (a8310fbb2): **não carregado**.
+  - bra-rn-1 e bra-ro-1 ficam como estão (RC5-360, RC5-367).
+  - Nada do painel usa o `partida_id` do pacote: a carga refaz a competição inteira.
+- **Fora:** a Oceania 16520fc9 (recado da coleta, que espera a revisão), a chn-1, bra-rn-1, bra-ro-1 e a Europa nova.
+
+**Campeão, vice e 3º que mudaram no ar** (todos do Brasil, pelo 6121ddd97; nenhum campeão mudou):
+- **SC 1931:** vice Atlético Catarinense → Caxias-SC, e 3º Caxias-SC → Brasil de Tijucas (RC5-269).
+- **PA 2012:** 3º São Francisco-PA → Tuna Luso (RC5-273).
+- **SP 2008:** 3º Guaratinguetá → São Paulo (RC5-270).
+- **AC 2024:** 3º Rio Branco-AC → Vasco da Gama-AC.
+- **PB:**
+  - 1976: vice Treze → Desportiva Borborema, e 3º Auto Esporte → Treze;
+  - 1989: vice Botafogo-PB → Nacional-PB, e 3º → Botafogo-PB;
+  - 2001: vice Atlético-PB e 3º Botafogo-PB (antes vazios).
+- **PI:**
+  - 1969: vice River-PI (antes vazio);
+  - 1984: 3º River-PI → Auto Esporte-PI;
+  - 1995: 3º 4 de Julho → Parnaíba.
+- **SE:**
+  - 3º em 1947 (Sergipe → Vasco-SE) e 1949 (Confiança → Sergipe);
+  - vices novos em 1962-1967 e 1983, com o 3º de 1983 (Itabaiana).
+- **AP:** vices novos em 1945, 1952, 1960, 1964, 1965, 1969, 1974, 1979, 1981, 1982 e 1989, e 3º em 1964, 1965 e 1974.
+- **MA:** vices novos em 1941, 1944, 1946 e 1955.
+
+**Consertos:**
+- **RC5-372 e RC5-373:** escudos em ERRADOS (arquivos apagados de data/escudos e do painel):
+  - Pride of Gall Hill e Beverley Hills;
+  - os dois duvidosos: US Riveraine (logotipo de vela e remo) e Inter Nassau FC U-17 ("Seventeen FC");
+  - IBI.
+- **RC5-374:** pelo critério de época (CL-023), saíram os escudos de depois de 1990 do Chemie Leipzig, do Motor Suhl, do
+  Stahl Eisenhüttenstadt, do Fortschritt Bischofswerda e do VSS Košice (que vale para a hun-1 e a tch-1). Se o
+  Guilherme preferir manter a linhagem, voltam.
+- **RC5-376:** sem pontuação na fonte (EDS.pv vazio), a edição fica sem os cartões "Melhor mandante" e "Melhor
+  visitante".
+  - O `testar_telas.py` agora também acusa "NaN", "undefined", "nullº" e "null colocado" no texto e nas dicas da aba
+    aberta.
+- **RC5-377:** `melhor()` com lista vazia dá null. A bon-1 1977 abre a aba Jogos sem erro (a defesa não tinha ninguém
+  com metade dos jogos).
+- **RC5-378:**
+  - `sem_ids` trata parêntese dentro de parêntese e não põe espaço novo antes de "(". RJ 1925 volta a ter "(WO-0: América
+    não compareceu devido a morte de seu presidente (em acidente de trem))"; irn-1 2025/26 "data(s)"; tga-2 2013
+    "Warlord(s)".
+  - O mesmo espaço vinha da `nota_da_edicao`: aus-1 "ponto(s)", "jogo(s)".
+- **RC5-379:**
+  - A nota de edição não oficial usa só a `sem_ids`, sem a regra de fonte. Voltam os fatos de AC 1930 ("campeão o A.A.
+    Militar e vice a A.A. Acreana...; o Futebol Nacional dá a ordem inversa"), AC 1928 e 1935-1945 ("edição sem jogos em
+    nenhuma fonte"), AC 1919/1920 e ven-1 2015.
+  - tch-1 1948 volta a "(RSSF: \"fall championship; not official\")" inteiro.
+  - Minúscula depois de "Edição não oficial:" quando a nota começa por palavra comum ("campeão", "campeonato", "liga"...).
+- **RC5-381:** com título dividido, o vice oficial aparece como "vice" nos Destaques (SP 1973: "Palmeiras · vice").
+- **RC5-382:** o intervalo termina na 2ª data, inclusive no formato "entre 1 e 2/04" (brb-1 2004: "Sem data: entre
+  10/04 e 02/05/2004", sem o "e mando desconhecidos"). Nas 7.149 notas do banco, todas casam a regra.
+- **Para as coletas, sem mudança minha:** RC5-375 (cro-1, clubes.csv da coleta Europa) e RC5-380 (261 observações com
+  parêntese aberto, coleta Brasil).
+
+**Teste:** testar_telas com 1.268 telas, 0 erro (agora acusa também texto quebrado):
+- todas as abas das 51 que mudaram;
+- as 43 edições sem pontuação com jogos (RC5-376);
+- bon-1 1977 Jogos e Resumo;
+- duas telas de cada uma das outras 127.
+
+A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou.

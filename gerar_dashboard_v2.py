@@ -715,7 +715,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
     # o intervalo na dica do jogo (D-228, D-255)
     data_entre = {pid: "Sem data: entre " + m.group(1).strip() for pid, obs in con.execute(
         "SELECT partida_id, observacao FROM f.partida WHERE data IS NULL AND gols_mandante IS NOT NULL AND observacao LIKE '%data entre %'")
-        if (m := re.search(r"data entre ([^;()]+)", obs))}
+        if (m := re.search(r"data entre (\d\d?(?:/\d\d?)?(?:/\d{2,4})? e \d\d?/\d\d?(?:/\d{2,4})?)", obs) or re.search(r"data entre ([^;()]+)", obs))}   # até a 2ª data: "1 e 2/04", sem o "e mando desconhecidos" (RC5-382)
     # jogos sem placar (W.O., tribunal sem gols, não disputados, abandonados): só na aba Jogos, fora de todas as contas (D-36)
     sem_placar = defaultdict(list)   # edição -> [grupo, mandante, visitante, resultado especial, observação, subgrupo]
     for eid, fid, rod, grupo, m, v, esp, obs in con.execute(
@@ -1159,11 +1159,11 @@ def nota_da_edicao(obs: str | None) -> str:
     fora = lambda x: FONTE_NA_NOTA.search(x) or ID_DA_REVISAO.search(x)
 
     def limpa_par(m: re.Match) -> str:
-        dentro = [y.strip() for y in m.group(1).split(";") if y.strip() and not fora(y)]
-        return " (" + "; ".join(dentro) + ")" if dentro else ""
+        dentro = [y.strip() for y in m.group(2).split(";") if y.strip() and not fora(y)]
+        return m.group(1) + "(" + "; ".join(dentro) + ")" if dentro else ""   # o espaço de antes como veio: "ponto(s)" (RC5-378)
 
     x = obs or ""
-    while (y := re.sub(r"\s*\(([^()]*)\)", limpa_par, x)) != x:   # o parêntese que fica sai igual: para na 2ª volta
+    while (y := re.sub(r"(\s*)\(([^()]*)\)", limpa_par, x)) != x:   # o parêntese que fica sai igual: para na 2ª volta
         x = y
     sem_coluna = lambda x: " ".join(f for f in re.split(r"(?<=\.)\s+", re.sub(r"\s*\([^)]*ajuste_pontos[^)]*\)", "", x))
                                     if "ajuste_pontos" not in f)
@@ -1177,17 +1177,29 @@ def nota_da_edicao(obs: str | None) -> str:
 def sem_ids(x: str | None) -> str | None:
     """Tira de um texto da tela só os ids e as decisões da revisão (D-49, BRARJ1-010, "decisão do Guilherme"), e não as
     fontes: vale para as notas montadas fora de nota_da_edicao() ("Sem campeão: ...") e para a dica do jogo sem placar
-    (RC5-094). Sai o pedaço entre ";" que cita o id, dentro ou fora de parênteses (e o parêntese, se esvazia)."""
+    (RC5-094). Sai o pedaço entre ";" que cita o id, dentro ou fora de parênteses (e o parêntese, se esvazia), também
+    em parêntese dentro de parêntese (RJ 1925: "(WO-0: ... (em acidente de trem); D-59 A, BRARJ1-010)" perde só o id); o
+    resto do texto fica como veio, sem espaço novo antes de "(" ("data(s)": RC5-378)."""
     if not x or not ID_DA_REVISAO.search(x):
         return x
-    x = re.sub(r"(?i)(decis[ãa]o do guilherme)\s*\([^()]*\)", lambda m: m.group(1), x)   # "(22/12/2026)" dentro de outro parêntese
 
-    def limpa_par(m: re.Match) -> str:
-        dentro = [y.strip() for y in m.group(1).split(";") if y.strip() and not ID_DA_REVISAO.search(y)]
-        return " (" + "; ".join(dentro) + ")" if dentro else ""
+    def limpa(t: str) -> str:   # cada parêntese, de dentro para fora: tira os pedaços com id
+        out, i = "", 0
+        while i < len(t):
+            if t[i] != "(":
+                out, i = out + t[i], i + 1
+                continue
+            nivel, j = 0, i
+            while j < len(t) and (nivel := nivel + (t[j] == "(") - (t[j] == ")")) > 0:
+                j += 1
+            if j >= len(t):   # parêntese sem fecho: fica o resto como está
+                return out + t[i:]
+            dentro = [p.strip() for p in _partes(limpa(t[i + 1:j])) if p.strip() and not ID_DA_REVISAO.search(p)]
+            out = out + "(" + "; ".join(dentro) + ")" if dentro else out.rstrip()
+            i = j + 1
+        return out
 
-    while (y := re.sub(r"\s*\(([^()]*)\)", limpa_par, x)) != x:
-        x = y
+    x = limpa(x)
     ponto = "." if x.rstrip().endswith(".") else ""
     texto = "; ".join(p.strip() for p in _partes(x) if p.strip() and not ID_DA_REVISAO.search(p)).rstrip(".")
     return texto + ponto if texto else ""
@@ -1195,8 +1207,17 @@ def sem_ids(x: str | None) -> str | None:
 
 def nota_nao_oficial(obs: str | None) -> str:
     """Aviso da edição não oficial (D-10): a observação do pacote já começa por "edição não oficial: ..."."""
-    t = nota_da_edicao(obs).rstrip(".")   # sem as fontes e os ids da revisão (D-178, "decisão do Guilherme": RC5-094)
-    return (t[0].upper() + t[1:] if t.lower().startswith("edição não oficial") else "Edição não oficial: " + (t or "não conta título")).rstrip(".") + "."
+    t = (sem_ids((obs or "").strip()) or "").rstrip(".")   # só sem os ids da revisão: as fontes são o fato aqui (RC5-094, RC5-379)
+    if t.lower().startswith("edição não oficial"):
+        return (t[0].upper() + t[1:]).rstrip(".") + "."
+    if t.split(" ")[0] in MINUSCULA_DEPOIS:   # "Edição não oficial: campeão pelas três listas", não "...: Campeão" (RC5-379)
+        t = t[0].lower() + t[1:]
+    return ("Edição não oficial: " + (t or "não conta título")).rstrip(".") + "."
+
+
+# primeira palavra da observação que vira minúscula depois de "Edição não oficial: " (nome próprio fica como está)
+MINUSCULA_DEPOIS = {"Campeão", "Campeonato", "Liga", "Edição", "Torneio", "Disputa", "Sem", "Só", "Era", "Jogos", "Vice",
+                    "Os", "As", "O", "A", "Não", "Título", "Competição"}
 
 
 def campeoes(con: sqlite3.Connection) -> list[dict]:
@@ -2479,7 +2500,7 @@ function corridaPosicoes(id, medalhas) {
   const cartao = (rot, corpo, det) => '<div class="cu-card"><span class="cu-rot">' + rot + '</span>' + corpo + '<small>' + det + '</small></div>';
   const um = (c, num, txt) => '<div class="cu-um">' + (c ? escP(c) : '') + '<b>' + num + '</b><span>' + txt + '</span></div>';
   const pct = x => (100 * x).toFixed(1).replace('.', ',') + '%';
-  const melhor = (t, f) => t.reduce((a, r) => f(r) > f(a) ? r : a);   // primeiro na classificação vence o empate
+  const melhor = (t, f) => t.length ? t.reduce((a, r) => f(r) > f(a) ? r : a) : null;   // primeiro na classificação vence o empate; lista vazia (bon-1 1977, a defesa sem ninguém com metade dos jogos: RC5-377) dá null
   const TIPO = { liga: 'pontos corridos', grupo: 'grupos', grupos: 'grupos', mata_mata: 'mata-mata' };
   const SERIE = { ida_volta: 'ida e volta', jogo_unico: 'jogo único', pontos_corridos: 'turno e returno', grupos: '' };
   // ---- Participantes: estreantes, veteranos, de onde cada clube chegou e para onde foi
@@ -2569,11 +2590,11 @@ function corridaPosicoes(id, medalhas) {
       let k = -1; c.forEach((x, i) => { if (x[0] < mx / 2) return;
         if (k < 0 || pt(x) / x[0] > pt(c[k]) / c[k][0] || (pt(x) / x[0] === pt(c[k]) / c[k][0] && pt(x) > pt(c[k]))) k = i; });
       const x = c[k]; return { c: t[k][0], j: x[0], v: x[1], e: x[2], d: x[0] - x[1] - x[2], pts: pt(x), ap: pt(x) / (e.pv * x[0]) }; };
-    const casa = J.length ? lado('m') : null, fora = J.length ? lado('v') : null;
+    const casa = J.length && e.pv ? lado('m') : null, fora = J.length && e.pv ? lado('v') : null;   // sem pontuação na fonte, sem os cartões de pontos (RC5-376)
     const ladoCard = (rot, x, onde) => cartao(rot, um(x.c, x.pts, 'pontos ' + onde + ' em ' + x.j + ' jogos'),
       '<b>' + esc(nE(x.c)) + '</b> · ' + x.v + ' V · ' + x.e + ' E · ' + x.d + ' D · ' + pct(x.ap) + ' de aproveitamento');
     const iR = IDX[e.id], dividido = ED[iR] && (ED[iR].co || []).length;   // título dividido: o co-campeão é "campeão", não "3º colocado" (RC5-336)
-    const colocado = r => (e.sc && e.mata) || r[1] == null ? '' : dividido && medalha(iR, r[0]) === 'ouro' ? ' · campeão' : ' · ' + r[1] + 'º colocado';   // copa sem campeão: sem "1º colocado" (ARGCOPA-002)
+    const colocado = r => (e.sc && e.mata) || r[1] == null ? '' : dividido && medalha(iR, r[0]) === 'ouro' ? ' · campeão' : dividido && medalha(iR, r[0]) === 'prata' ? ' · vice' : ' · ' + r[1] + 'º colocado';   // o vice oficial (SP 1973 Palmeiras: RC5-381)   // copa sem campeão: sem "1º colocado" (ARGCOPA-002)
     const cards = [
       ataque && cartao('Melhor ataque', um(ataque[0], ataque[6], 'gols em ' + ataque[2] + ' jogos'), '<b>' + esc(nE(ataque[0])) + '</b>' + colocado(ataque)),
       defesa && cartao('Melhor defesa', um(defesa[0], defesa[7], 'gols sofridos em ' + defesa[2] + ' jogos'), '<b>' + esc(nE(defesa[0])) + '</b> · ' + dec(defesa[7] / defesa[2]) + ' por jogo'),

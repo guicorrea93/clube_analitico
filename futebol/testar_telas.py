@@ -20,6 +20,9 @@ ROTAS = ["historia/" + s for s in ("corrida", "podio", "participacoes", "jogos",
 ROTAS += ["campeonato/" + s for s in ("resumo", "classificacao", "participantes", "jogos", "duelo", "corrida", "artilharia")]
 ROTAS += ["clube/" + s for s in ("resumo", "campanhas", "confrontos", "jogos", "artilharia")]
 LEVES = ["historia/corrida", "campeonato/resumo"]
+TEXTO_RUIM = r"""() => { const a = document.querySelector('.aba:not([hidden])'); if (!a) return '';
+  const t = a.innerText + ' ' + [...a.querySelectorAll('[data-dica], [title]')].map(x => (x.dataset.dica || '') + ' ' + (x.title || '')).join(' ');
+  const m = t.match(/.{0,40}(\bNaN\b|\bundefined\b|nullº|\bnull\b colocado).{0,20}/); return m ? m[0] : ''; }"""
 ESPERA = 1500   # ms depois do load: deixa os gráficos e as corridas desenharem
 
 
@@ -44,6 +47,10 @@ async def testar(casos: list[tuple[str, str]], n: int) -> list[str]:
                     await pag.wait_for_timeout(ESPERA)
                     if not await pag.evaluate("document.querySelector('.aba:not([hidden])') !== null"):
                         erros.append("nenhuma aba na tela")
+                    # texto quebrado na tela ou nas dicas: "NaN%", "undefined", "nullº" (RC5-215, RC5-376)
+                    ruim = await pag.evaluate(TEXTO_RUIM)
+                    if ruim:
+                        erros.append("texto quebrado: " + ruim)
                 except Exception as e:   # tempo esgotado, página que não abriu
                     erros.append(type(e).__name__ + ": " + str(e).splitlines()[0])
                 if erros:
