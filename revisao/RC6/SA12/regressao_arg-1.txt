@@ -1,0 +1,212 @@
+===== arg-1: 06582ab0 x c91955e24; edições 197 -> 197; clubes 173 -> 173
+  total jogos: 43691 -> 43698
+  total gols: 121786 -> 121807
+  total sem_data: 55 -> 55
+  total ncls: 3782 -> 3782
+  gols com autor: 37014 -> 37013; artilheiros: 233 -> 230
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1894: jogos: 31 -> 36; gols: 92 -> 112
+  1981 Metropolitano: jogos: 305 -> 306; gols: 785 -> 787
+  1981 Nacional: jogos: 209 -> 210; gols: 520 -> 521
+  1989/90: gols: 802 -> 801
+  1990/91: gols: 806 -> 805
+-- jogos: saíram 0, entraram 7, mando trocado 0
+  ENTROU: 1894 | Fase única | 1894-08-15 Saint Andrew's 3-2 Flores Athletic [rsssf:arg1894:102]
+  ENTROU: 1894 | Fase única | 1894-08-29 Saint Andrew's 0-7 Lobos Athletic [rsssf:arg1894:109]
+  ENTROU: 1894 | Fase única | 1894-09-08 Saint Andrew's 0-2 Lomas Athletic [rsssf:arg1894:113]
+  ENTROU: 1894 | Fase única | 1894-04-29 Saint Andrew's 4-0 Retiro Athletic [rsssf:arg1894:41]
+  ENTROU: 1894 | Fase única | 1894-05-25 Saint Andrew's 0-2 Rosario Athletic [rsssf:arg1894:63]
+  ENTROU: 1981 Metropolitano | Fase única | 1981-07-09 Talleres 0-2 awd Argentinos Juniors [rsssf:arg81:369]
+  ENTROU: 1981 Nacional | Primeira fase | 1981-10-11 Instituto 0-1 awd San Lorenzo [rsssf:arg81:784]
+-- placares mudados: 4
+  PLACAR: 1988/89 | Fase única | 1988-11-27 Newell's Old Boys - awd Rosario Central [rsssf:arg89:261]  era 0-0  pen - -> pen -
+  PLACAR: 1989/90 | Fase única | 1990-05-20 Rosario Central - awd Newell's Old Boys [rsssf:arg90:635 ogol:1715223]  era 1-0  pen - -> pen -
+  PLACAR: 1990/91 | Apertura | 1990-12-14 Boca Juniors - awd San Lorenzo [rsssf:arg91:451 ogol:2844373]  era 0-1  pen - -> pen -
+  PLACAR: 1997/98 Apertura | Fase única | 1997-12-21 San Lorenzo - awd Huracán [rsssf:arg98:325 ogol:728744]  era 0-0 awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 216 em 37 edições
+  1909 (1): 1909-11-11->1909-09-05 Estudiantes de Buenos Aires x River Plate
+  1910 (2): 1910-10-23->1910-08-07 Argentino de Quilmes x River Plate; 1910-08-21->1910-08-07 Porteño x Quilmes
+  1917 (1): 1917-12-09->1917-07-01 Estudiantes de Buenos Aires x Independiente
+  1918 (2): 1918-11-01->1918-09-18 Argentino de Quilmes x Sportivo Barracas; 1918-11-03->1918-05-30 Estudiantil Porteño x Sportivo Barracas
+  1921 Amateurs (3): 1921-07-03->1921-04-03 Independiente x Racing Club; 1921-05-26->1921-04-03 Sportivo Buenos Aires x Atlanta; 1921-07-03->1921-04-03 Tigre x Quilmes
+  1921 Asociación (1): 1921-12-25->1921-06-05 Colegiales x Del Plata
+  1922 Amateurs (1): 1923-10-13->1923-04-22 San Lorenzo x Racing Club
+  1924 Amateurs (2): 1924-10-26->1924-09-14 Platense x Barracas Central; 1924-11-09->1924-07-13 Sportivo Buenos Aires x Vélez Sarsfield
+  1925 Amateurs (2): 1925-11-29->1925-07-05 Ferro Carril Oeste x Quilmes; 1925-12-06->1925-06-14 Vélez Sarsfield x Almagro
+  1925 Asociación (3): 1925-11-15->1925-06-21 Argentino de Quilmes x Nueva Chicago; 1925-06-29->1925-09-20 Colegiales x Nueva Chicago; 1926-01-03->1925-06-07 El Porvenir x Chacarita Juniors
+  1926 Amateurs (3): 1926-12-26->1926-12-12 Atlanta x Independiente; 1926-04-25->1926-04-11 Estudiantes x Liberal Argentino; 1926-04-25->1926-04-11 Estudiantes de Buenos Aires x Tigre
+  1927 (3): 1928-01-08->1927-07-31 Barracas Central x Independiente; 1927-12-25->1927-05-08 Estudiantil Porteño x Platense; 1927-12-25->1927-05-08 Excursionistas x Vélez Sarsfield
+  1928 (112): 1929-06-17->1928-06-17 Almagro x Barracas Central; 1929-07-29->1928-07-29 Almagro x Huracán; 1929-07-22->1928-07-22 Almagro x Vélez Sarsfield; 1929-07-29->1928-07-29 Argentino de Lomas x Boca Juniors; 1929-06-24->1928-06-24 Argentino de Lomas x Excursionistas; 1929-06-10->1928-06-10 Argentino de Lomas x Gimnasia La Plata; 1929-07-15->1928-07-15 Argentino de Lomas x Quilmes; 1929-06-24->1928-06-24 Argentino de Quilmes x Almagro; 1929-07-29->1928-07-29 Argentino de Quilmes x Chacarita Juniors; 1929-06-10->1928-06-10 Argentino de Quilmes x Sportivo Buenos Aires; 1929-06-10->1928-06-10 Argentino del Sud x Chacarita Juniors; 1929-07-29->1928-07-29 Argentino del Sud x Ferro Carril Oeste; 1929-06-24->1928-06-24 Argentino del Sud x Lanús; 1929-07-01->1928-07-01 Argentinos Juniors x Argentino del Sud; 1929-03-24->1928-12-30 Argentinos Juniors x Excursionistas ...
+  1930 (49): 1931-04-20->1930-04-20 Almagro x Lanús; 1931-04-13->1930-04-13 Argentino de Lomas x Honor y Patria; 1931-04-27->1930-04-27 Argentino de Lomas x Huracán; 1930-12-28->1930-12-14 Argentino de Lomas x Independiente; 1931-04-13->1930-04-13 Argentino de Quilmes x Sportivo Barracas; 1931-04-13->1930-04-13 Argentino del Sud x Almagro; 1931-04-20->1930-04-20 Argentinos Juniors x Banfield; 1931-04-20->1930-04-20 Atlanta x Platense; 1930-12-28->1930-12-14 Banfield x Ferro Carril Oeste; 1931-04-27->1930-04-27 Banfield x Quilmes; 1931-04-13->1930-04-13 Banfield x Tigre; 1931-04-20->1930-04-20 Barracas Central x Chacarita Juniors; 1931-04-05->1930-12-07 Barracas Central x Ferro Carril Oeste; 1931-04-13->1930-04-13 Boca Juniors x Quilmes; 1931-04-27->1930-04-27 Boca Juniors x Racing Club ...
+  1932 Asociación (1): 1932-08-30->1932-05-29 Barracas Central x Colegiales
+  1978 Metropolitano (1): 1978-08-07->1978-08-06 Platense x Chacarita Juniors
+  1978 Nacional (1): 1978-12-04->1978-12-03 Newell's Old Boys x Atlético Ledesma
+  1982 Metropolitano (2): 1983-01-25->1983-01-22 Argentinos Juniors x Nueva Chicago; 1983-02-11->1983-01-29 Estudiantes x Vélez Sarsfield
+  1984 Metropolitano (1): 1984-11-28->1984-11-03 Chacarita Juniors x Boca Juniors
+  1984 Nacional (1): 1984-04-14->1984-04-07 Atlético Tucumán x Belgrano
+  1986/87 (1): 1987-04-29->1987-04-13 Unión x Talleres
+  1987/88 (1): 1988-04-07->1988-03-05 Unión x Newell's Old Boys
+  1989/90 (2): 1990-03-14->1989-10-22 Argentinos Juniors x Boca Juniors; 1989-10-24->1989-09-10 Instituto x Deportivo Mandiyú
+  1990/91 (1): 1990-12-11->1990-11-04 Vélez Sarsfield x San Lorenzo
+  1991/92 Clausura (1): 1992-06-24->1992-06-06 Quilmes x Ferro Carril Oeste
+  1992/93 Apertura (2): 1993-04-29->1992-12-20 Argentinos Juniors x River Plate; 1992-12-13->1992-12-12 Newell's Old Boys x Lanús
+  1993/94 Apertura (1): 1993-10-17->1993-10-16 Belgrano x Huracán
+  1996/97 Apertura (1): 1996-12-20->1996-11-13 Huracán de Corrientes x River Plate
+  1998/99 Apertura (1): 1998-08-26->1998-08-23 Independiente x Racing Club
+  1999/00 Apertura (2): 2000-02-24->1999-11-19 Chacarita Juniors x Vélez Sarsfield; 1999-12-08->1999-10-17 Instituto x Rosario Central
+  1999/00 Clausura (3): 2000-07-05->2000-06-24 Chacarita Juniors x Gimnasia de Jujuy; 2000-06-03->2000-05-27 Newell's Old Boys x Boca Juniors; 2000-07-05->2000-06-24 Racing Club x River Plate
+  2000/01 Apertura (1): 2000-10-06->2000-09-08 Racing Club x Argentinos Juniors
+  2014 (1): 2014-09-25->2014-09-14 Boca Juniors x Racing Club
+  2015 (2): 2015-04-25->2015-03-30 Arsenal de Sarandí x Aldosivi; 2015-09-30->2015-08-30 Godoy Cruz x Racing Club
+  2016/17 (2): 2017-06-01->2017-05-07 Arsenal de Sarandí x Olimpo; 2017-04-19->2017-04-08 Racing Club x Tigre
+  2017/18 (1): 2018-05-10->2018-04-07 Colón x Vélez Sarsfield
+  2018/19 (1): 2018-11-18->2018-09-22 Defensa y Justicia x Estudiantes
+-- partida_id: só no base 0, só no atual 7, mesmo id com outro jogo 146
+  ID 1894-0005: 1894 Flores Athletic x Saint Andrew's -> 1894 Saint Andrew's x Retiro Athletic
+  ID 1894-0006: 1894 Rosario Athletic x Buenos Aires and Rosario Railway -> 1894 Flores Athletic x Saint Andrew's
+  ID 1894-0007: 1894 Retiro Athletic x Lomas Athletic -> 1894 Rosario Athletic x Buenos Aires and Rosario Railway
+  ID 1894-0008: 1894 Buenos Aires and Rosario Railway x Saint Andrew's -> 1894 Retiro Athletic x Lomas Athletic
+  ID 1894-0009: 1894 Lomas Athletic x Lobos Athletic -> 1894 Buenos Aires and Rosario Railway x Saint Andrew's
+  ID 1894-0010: 1894 Lomas Athletic x Flores Athletic -> 1894 Lomas Athletic x Lobos Athletic
+  ID 1894-0011: 1894 Flores Athletic x Rosario Athletic -> 1894 Lomas Athletic x Flores Athletic
+  ID 1894-0012: 1894 Lobos Athletic x Saint Andrew's -> 1894 Flores Athletic x Rosario Athletic
+  ID 1894-0013: 1894 Retiro Athletic x Buenos Aires and Rosario Railway -> 1894 Lobos Athletic x Saint Andrew's
+  ID 1894-0014: 1894 Buenos Aires and Rosario Railway x Flores Athletic -> 1894 Retiro Athletic x Buenos Aires and Rosario Railway
+  ID 1894-0015: 1894 Buenos Aires and Rosario Railway x Lobos Athletic -> 1894 Saint Andrew's x Rosario Athletic
+  ID 1894-0016: 1894 Rosario Athletic x Lomas Athletic -> 1894 Buenos Aires and Rosario Railway x Flores Athletic
+  ID 1894-0017: 1894 Flores Athletic x Lobos Athletic -> 1894 Buenos Aires and Rosario Railway x Lobos Athletic
+  ID 1894-0018: 1894 Retiro Athletic x Saint Andrew's -> 1894 Rosario Athletic x Lomas Athletic
+  ID 1894-0019: 1894 Rosario Athletic x Retiro Athletic -> 1894 Flores Athletic x Lobos Athletic
+  ID 1894-0020: 1894 Flores Athletic x Retiro Athletic -> 1894 Retiro Athletic x Saint Andrew's
+  ID 1894-0021: 1894 Lomas Athletic x Rosario Athletic -> 1894 Rosario Athletic x Retiro Athletic
+  ID 1894-0022: 1894 Lobos Athletic x Rosario Athletic -> 1894 Flores Athletic x Retiro Athletic
+  ID 1894-0023: 1894 Lomas Athletic x Retiro Athletic -> 1894 Lomas Athletic x Rosario Athletic
+  ID 1894-0024: 1894 Rosario Athletic x Saint Andrew's -> 1894 Lobos Athletic x Rosario Athletic
+  ID 1894-0025: 1894 Lobos Athletic x Lomas Athletic -> 1894 Lomas Athletic x Retiro Athletic
+  ID 1894-0026: 1894 Lomas Athletic x Saint Andrew's -> 1894 Rosario Athletic x Saint Andrew's
+  ID 1894-0027: 1894 Retiro Athletic x Lobos Athletic -> 1894 Lobos Athletic x Lomas Athletic
+  ID 1894-0028: 1894 Flores Athletic x Lomas Athletic -> 1894 Lomas Athletic x Saint Andrew's
+  ID 1894-0029: 1894 Rosario Athletic x Flores Athletic -> 1894 Retiro Athletic x Lobos Athletic
+  ID 1894-0030: 1894 Lobos Athletic x Flores Athletic -> 1894 Saint Andrew's x Flores Athletic
+  ID 1894-0031: 1894 Retiro Athletic x Rosario Athletic -> 1894 Flores Athletic x Lomas Athletic
+  ID 1981-metropolitano-0251: 1981 Metropolitano Unión x San Lorenzo -> 1981 Metropolitano Talleres x Argentinos Juniors
+  ID 1981-metropolitano-0252: 1981 Metropolitano Argentinos Juniors x Boca Juniors -> 1981 Metropolitano Unión x San Lorenzo
+  ID 1981-metropolitano-0253: 1981 Metropolitano Colón x Racing Club -> 1981 Metropolitano Argentinos Juniors x Boca Juniors
+  ID 1981-metropolitano-0254: 1981 Metropolitano Estudiantes x Talleres -> 1981 Metropolitano Colón x Racing Club
+  ID 1981-metropolitano-0255: 1981 Metropolitano Ferro Carril Oeste x Rosario Central -> 1981 Metropolitano Estudiantes x Talleres
+  ID 1981-metropolitano-0256: 1981 Metropolitano Independiente x Sarmiento -> 1981 Metropolitano Ferro Carril Oeste x Rosario Central
+  ID 1981-metropolitano-0257: 1981 Metropolitano Instituto x San Lorenzo -> 1981 Metropolitano Independiente x Sarmiento
+  ID 1981-metropolitano-0258: 1981 Metropolitano Newell's Old Boys x Unión -> 1981 Metropolitano Instituto x San Lorenzo
+  ID 1981-metropolitano-0259: 1981 Metropolitano River Plate x Platense -> 1981 Metropolitano Newell's Old Boys x Unión
+  ID 1981-metropolitano-0260: 1981 Metropolitano Vélez Sarsfield x Huracán -> 1981 Metropolitano River Plate x Platense
+  ID 1981-metropolitano-0261: 1981 Metropolitano Boca Juniors x Estudiantes -> 1981 Metropolitano Vélez Sarsfield x Huracán
+  ID 1981-metropolitano-0262: 1981 Metropolitano Huracán x Argentinos Juniors -> 1981 Metropolitano Boca Juniors x Estudiantes
+  ID 1981-metropolitano-0263: 1981 Metropolitano Platense x Vélez Sarsfield -> 1981 Metropolitano Huracán x Argentinos Juniors
+  ID 1981-metropolitano-0264: 1981 Metropolitano Racing Club x Ferro Carril Oeste -> 1981 Metropolitano Platense x Vélez Sarsfield
+  ID 1981-metropolitano-0265: 1981 Metropolitano Rosario Central x Instituto -> 1981 Metropolitano Racing Club x Ferro Carril Oeste
+  ID 1981-metropolitano-0266: 1981 Metropolitano San Lorenzo x Newell's Old Boys -> 1981 Metropolitano Rosario Central x Instituto
+  ID 1981-metropolitano-0267: 1981 Metropolitano Sarmiento x River Plate -> 1981 Metropolitano San Lorenzo x Newell's Old Boys
+  ID 1981-metropolitano-0268: 1981 Metropolitano Talleres x Colón -> 1981 Metropolitano Sarmiento x River Plate
+  ID 1981-metropolitano-0269: 1981 Metropolitano Unión x Independiente -> 1981 Metropolitano Talleres x Colón
+  ID 1981-metropolitano-0270: 1981 Metropolitano Argentinos Juniors x Platense -> 1981 Metropolitano Unión x Independiente
+  ID 1981-metropolitano-0271: 1981 Metropolitano Colón x Boca Juniors -> 1981 Metropolitano Argentinos Juniors x Platense
+  ID 1981-metropolitano-0272: 1981 Metropolitano Estudiantes x Huracán -> 1981 Metropolitano Colón x Boca Juniors
+  ID 1981-metropolitano-0273: 1981 Metropolitano Ferro Carril Oeste x Talleres -> 1981 Metropolitano Estudiantes x Huracán
+  ID 1981-metropolitano-0274: 1981 Metropolitano Independiente x San Lorenzo -> 1981 Metropolitano Ferro Carril Oeste x Talleres
+  ID 1981-metropolitano-0275: 1981 Metropolitano Instituto x Newell's Old Boys -> 1981 Metropolitano Independiente x San Lorenzo
+  ID 1981-metropolitano-0276: 1981 Metropolitano River Plate x Unión -> 1981 Metropolitano Instituto x Newell's Old Boys
+  ID 1981-metropolitano-0277: 1981 Metropolitano Rosario Central x Racing Club -> 1981 Metropolitano River Plate x Unión
+  ID 1981-metropolitano-0278: 1981 Metropolitano Vélez Sarsfield x Sarmiento -> 1981 Metropolitano Rosario Central x Racing Club
+  ID 1981-metropolitano-0279: 1981 Metropolitano Boca Juniors x Ferro Carril Oeste -> 1981 Metropolitano Vélez Sarsfield x Sarmiento
+  ID 1981-metropolitano-0280: 1981 Metropolitano Huracán x Colón -> 1981 Metropolitano Boca Juniors x Ferro Carril Oeste
+  ID 1981-metropolitano-0281: 1981 Metropolitano Newell's Old Boys x Independiente -> 1981 Metropolitano Huracán x Colón
+  ID 1981-metropolitano-0282: 1981 Metropolitano Platense x Estudiantes -> 1981 Metropolitano Newell's Old Boys x Independiente
+  ID 1981-metropolitano-0283: 1981 Metropolitano Racing Club x Instituto -> 1981 Metropolitano Platense x Estudiantes
+  ... mais 86
+  ids só no base: 
+  ids só no atual: 1894-0032, 1894-0033, 1894-0034, 1894-0035, 1894-0036, 1981-metropolitano-0306, 1981-nacional-0210
+-- clube com 2+ jogos no mesmo dia: base 93, atual 92, NOVOS 0
+-- varreduras no atual: 785
+  data fora da temporada: 1915 | Fase única | 1916-01-02 Racing Club 6-0 Defensores de Belgrano [rsssf:arg15:493]
+  data fora da temporada: 1915 | Desempate do título | 1916-01-06 Racing Club 1-0 San Isidro [rsssf:arg15:550]
+  data fora da temporada: 1919 Asociación | Fase única | 1920-01-04 Boca Juniors 4-0 Almagro [rsssf:arg19:264]
+  data fora da temporada: 1919 Asociación | Fase única | 1920-01-04 Huracán 1-0 Estudiantes [rsssf:arg19:272]
+  data fora da temporada: 1919 Amateurs | Fase única | 1920-01-03 Vélez Sarsfield - wo Sportivo Barracas [rsssf:arg19:368]
+  data fora da temporada: 1920 Asociación | Fase única | 1921-01-02 Banfield - wo Estudiantes [rsssf:arg20:715]
+  data fora da temporada: 1920 Asociación | Fase única | 1921-01-02 Boca Juniors 2-0 Sportivo Barracas [rsssf:arg20:717]
+  data fora da temporada: 1920 Asociación | Fase única | 1921-01-02 Huracán - wo Porteño [rsssf:arg20:718]
+  data fora da temporada: 1920 Asociación | Fase única | 1921-01-09 Banfield 0-2 Boca Juniors [rsssf:arg20:722]
+  data fora da temporada: 1920 Asociación | Fase única | 1921-01-09 Porteño - wo Sportivo Barracas [rsssf:arg20:723]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-02 Racing Club 2-0 Barracas Central [rsssf:arg20:439]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-02 River Plate 3-0 Ferro Carril Oeste [rsssf:arg20:440]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-02 San Isidro - wo Defensores de Belgrano [rsssf:arg20:441]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-02 Sportivo Buenos Aires - wo Independiente [rsssf:arg20:443]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-02 Vélez Sarsfield 3-1 Almagro [rsssf:arg20:445]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Quilmes 0-2 River Plate [rsssf:arg20:448]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Almagro 0-1 Racing Club [rsssf:arg20:449]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Estudiantil Porteño - wo Defensores de Belgrano [rsssf:arg20:463]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Lanús - wo Estudiantes de Buenos Aires [rsssf:arg20:464]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Quilmes - wo Sportivo Buenos Aires [rsssf:arg20:465]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Almagro - wo Platense [rsssf:arg20:466]
+  data fora da temporada: 1920 Amateurs | Fase única | 1921-01-09 Almagro - wo Sportivo Buenos Aires [rsssf:arg20:467]
+  data fora da temporada: 1921 Asociación | Fase única | 1922-01-08 Huracán 2-0 Boca Juniors [rsssf:arg21:306]
+  data fora da temporada: 1921 Amateurs | Fase única | 1922-01-06 Platense 0-0 Atlanta [rsssf:arg21:1174]
+  data fora da temporada: 1921 Amateurs | Fase única | 1922-01-06 River Plate 2-0 Gimnasia La Plata [rsssf:arg21:1175]
+  data fora da temporada: 1921 Amateurs | Fase única | 1922-01-08 River Plate 2-0 Banfield [rsssf:arg21:1181]
+  data fora da temporada: 1921 Amateurs | Fase única | 1922-01-08 Gimnasia La Plata 2-0 Vélez Sarsfield [rsssf:arg21:1183]
+  data fora da temporada: 1922 Asociación | Fase única | 1923-01-14 Del Plata - wo Progresista [rsssf:arg22:331]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Platense 1-1 Sportivo Buenos Aires [rsssf:arg22:1005]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Quilmes 0-3 Racing Club [rsssf:arg22:1006]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Independiente 2-0 Banfield [rsssf:arg22:1008]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Tigre 0-0 San Lorenzo [rsssf:arg22:1010]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Ferro Carril Oeste 0-2 River Plate [rsssf:arg22:1011]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Estudiantes de Buenos Aires 0-0 Estudiantil Porteño [rsssf:arg22:1013]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Defensores de Belgrano 0-0 Barracas Central [rsssf:arg22:1014]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Gimnasia La Plata 1-0 Vélez Sarsfield [rsssf:arg22:1015]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Palermo 0-0 Atlanta [rsssf:arg22:1017]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-04 Almagro 1-2 Lanús [rsssf:arg22:1018]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Barracas Central 1-0 Estudiantes de Buenos Aires [rsssf:arg22:1024]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Almagro 0-3 Independiente [rsssf:arg22:1025]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Palermo 1-1 Quilmes [rsssf:arg22:1027]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Ferro Carril Oeste 0-1 Defensores de Belgrano [rsssf:arg22:1028]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 San Lorenzo 2-1 Sportivo Buenos Aires [rsssf:arg22:1029]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Racing Club 0-2 Estudiantil Porteño [rsssf:arg22:1030]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Platense 0-0 River Plate [rsssf:arg22:1032]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Banfield 0-3 Gimnasia La Plata [rsssf:arg22:1033]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Tigre 2-0 Atlanta [rsssf:arg22:1035]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-11 Lanús 3-0 San Isidro [rsssf:arg22:1036]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 San Lorenzo 3-1 Gimnasia La Plata [rsssf:arg22:1042]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Estudiantil Porteño 1-0 Platense [rsssf:arg22:1044]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Independiente 3-0 Quilmes [rsssf:arg22:1045]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Tigre 1-1 Vélez Sarsfield [rsssf:arg22:1046]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Sportivo Buenos Aires 0-2 Racing Club [rsssf:arg22:1047]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Banfield 3-1 Palermo [rsssf:arg22:1049]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 River Plate 2-0 Estudiantes de Buenos Aires [rsssf:arg22:1050]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Barracas Central 3-0 San Isidro [rsssf:arg22:1052]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-18 Atlanta 0-2 Ferro Carril Oeste [rsssf:arg22:1053]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Ferro Carril Oeste 1-0 Almagro [rsssf:arg22:1058]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 San Isidro 0-2 Estudiantil Porteño [rsssf:arg22:1059]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Palermo 1-1 Lanús [rsssf:arg22:1060]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Defensores de Belgrano 3-0 Sportivo Buenos Aires [rsssf:arg22:1062]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Barracas Central 1-0 Quilmes [rsssf:arg22:1063]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Vélez Sarsfield 1-1 Estudiantes de Buenos Aires [rsssf:arg22:1064]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Racing Club 2-0 Atlanta [rsssf:arg22:1065]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 Platense 2-1 Banfield [rsssf:arg22:1067]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-25 River Plate - abd San Lorenzo [rsssf:arg22:1068]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Independiente 1-0 Atlanta [rsssf:arg22:1073]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Palermo 1-0 Barracas Central [rsssf:arg22:1075]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Estudiantil Porteño 0-1 Vélez Sarsfield [rsssf:arg22:1076]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Sportivo Buenos Aires 0-1 River Plate [rsssf:arg22:1077]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Lanús 1-1 Ferro Carril Oeste [rsssf:arg22:1079]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Defensores de Belgrano 1-2 San Lorenzo [rsssf:arg22:1080]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Quilmes 2-7 Almagro [rsssf:arg22:1081]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-03-29 Estudiantes de Buenos Aires 0-3 Tigre [rsssf:arg22:1082]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-04-01 Lanús 2-0 Vélez Sarsfield [rsssf:arg22:1087]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-04-01 Independiente 4-0 Estudiantes de Buenos Aires [rsssf:arg22:1089]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-04-01 Quilmes 0-4 San Isidro [rsssf:arg22:1091]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-04-01 Estudiantil Porteño - abd River Plate [rsssf:arg22:1092]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-04-01 Ferro Carril Oeste - abd Sportivo Buenos Aires [rsssf:arg22:1093]
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-04-08 Ferro Carril Oeste 4-1 Quilmes [rsssf:arg22:1098]

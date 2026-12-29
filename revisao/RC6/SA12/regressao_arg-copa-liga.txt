@@ -1,0 +1,83 @@
+===== arg-copa-liga: 06582ab0 x e9465198d; edições 5 -> 5; clubes 34 -> 32
+  total jogos: 919 -> 919
+  total gols: 2159 -> 2159
+  total sem_data: 0 -> 0
+  total ncls: 134 -> 134
+  gols com autor: 0 -> 0; artilheiros: 0 -> 0
+  clube SUMIU: San Martín de San Juan
+  clube SUMIU: San Martín de Tucumán
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 0
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 49 em 2 edições
+  2020 (47): 2022-12-13->2020-12-13 Aldosivi x Lanús; 2022-12-29->2020-12-29 Aldosivi x Rosario Central; 2022-01-04->2021-01-04 Aldosivi x Unión; 2021-12-14->2020-12-14 Atlético Tucumán x Banfield; 2022-01-05->2021-01-05 Atlético Tucumán x Colón; 2021-12-29->2020-12-29 Atlético Tucumán x San Lorenzo; 2022-01-17->2021-01-17 Banfield x Boca Juniors; 2021-12-21->2020-12-21 Banfield x Gimnasia La Plata; 2022-01-10->2021-01-10 Banfield x San Lorenzo; 2022-12-14->2020-12-14 Central Córdoba de Santiago del Estero x Godoy Cruz; 2022-01-03->2021-01-03 Central Córdoba de Santiago del Estero x Racing Club; 2022-12-21->2020-12-21 Central Córdoba de Santiago del Estero x Vélez Sarsfield; 2021-12-28->2020-12-28 Colón x Banfield; 2021-12-12->2020-12-12 Colón x Gimnasia La Plata; 2022-01-10->2021-01-10 Colón x Talleres ...
+  2021 (2): 2021-03-21->2021-03-22 Arsenal de Sarandí x Platense; 2021-03-21->2021-03-22 Racing Club x Argentinos Juniors
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 61
+  ID 2020-0073: 2020 Rosario Central x Defensa y Justicia -> 2020 Vélez Sarsfield x Racing Club
+  ID 2020-0074: 2020 Patronato x Lanús -> 2020 Newell's Old Boys x Estudiantes
+  ID 2020-0075: 2020 Newell's Old Boys x Vélez Sarsfield -> 2020 Unión x Defensa y Justicia
+  ID 2020-0076: 2020 Central Córdoba de Santiago del Estero x Racing Club -> 2020 Aldosivi x Lanús
+  ID 2020-0077: 2020 Aldosivi x Unión -> 2020 Rosario Central x Patronato
+  ID 2020-0078: 2020 Godoy Cruz x Estudiantes -> 2020 Central Córdoba de Santiago del Estero x Godoy Cruz
+  ID 2020-0079: 2020 Unión x Patronato -> 2020 Patronato x Aldosivi
+  ID 2020-0080: 2020 Lanús x Rosario Central -> 2020 Godoy Cruz x Newell's Old Boys
+  ID 2020-0081: 2020 Vélez Sarsfield x Godoy Cruz -> 2020 Lanús x Defensa y Justicia
+  ID 2020-0082: 2020 Racing Club x Newell's Old Boys -> 2020 Estudiantes x Racing Club
+  ID 2020-0083: 2020 Estudiantes x Central Córdoba de Santiago del Estero -> 2020 Rosario Central x Unión
+  ID 2020-0084: 2020 Defensa y Justicia x Aldosivi -> 2020 Central Córdoba de Santiago del Estero x Vélez Sarsfield
+  ID 2020-0085: 2020 Vélez Sarsfield x Racing Club -> 2020 Defensa y Justicia x Patronato
+  ID 2020-0086: 2020 Newell's Old Boys x Estudiantes -> 2020 Racing Club x Godoy Cruz
+  ID 2020-0087: 2020 Unión x Defensa y Justicia -> 2020 Newell's Old Boys x Central Córdoba de Santiago del Estero
+  ID 2020-0088: 2020 Aldosivi x Lanús -> 2020 Vélez Sarsfield x Estudiantes
+  ID 2020-0089: 2020 Rosario Central x Patronato -> 2020 Aldosivi x Rosario Central
+  ID 2020-0090: 2020 Central Córdoba de Santiago del Estero x Godoy Cruz -> 2020 Unión x Lanús
+  ID 2020-0091: 2020 Patronato x Aldosivi -> 2020 Rosario Central x Defensa y Justicia
+  ID 2020-0092: 2020 Godoy Cruz x Newell's Old Boys -> 2020 Patronato x Lanús
+  ID 2020-0093: 2020 Lanús x Defensa y Justicia -> 2020 Newell's Old Boys x Vélez Sarsfield
+  ID 2020-0094: 2020 Estudiantes x Racing Club -> 2020 Central Córdoba de Santiago del Estero x Racing Club
+  ID 2020-0095: 2020 Rosario Central x Unión -> 2020 Aldosivi x Unión
+  ID 2020-0096: 2020 Central Córdoba de Santiago del Estero x Vélez Sarsfield -> 2020 Godoy Cruz x Estudiantes
+  ID 2020-0097: 2020 Defensa y Justicia x Patronato -> 2020 Unión x Patronato
+  ID 2020-0098: 2020 Racing Club x Godoy Cruz -> 2020 Lanús x Rosario Central
+  ID 2020-0099: 2020 Newell's Old Boys x Central Córdoba de Santiago del Estero -> 2020 Vélez Sarsfield x Godoy Cruz
+  ID 2020-0100: 2020 Vélez Sarsfield x Estudiantes -> 2020 Racing Club x Newell's Old Boys
+  ID 2020-0101: 2020 Aldosivi x Rosario Central -> 2020 Estudiantes x Central Córdoba de Santiago del Estero
+  ID 2020-0102: 2020 Unión x Lanús -> 2020 Defensa y Justicia x Aldosivi
+  ID 2020-0105: 2020 River Plate x Argentinos Juniors -> 2020 Colón x Gimnasia La Plata
+  ID 2020-0106: 2020 Huracán x Independiente -> 2020 San Lorenzo x Talleres
+  ID 2020-0107: 2020 Arsenal de Sarandí x Argentinos Juniors -> 2020 River Plate x Argentinos Juniors
+  ID 2020-0108: 2020 Independiente x Boca Juniors -> 2020 Huracán x Independiente
+  ID 2020-0109: 2020 Huracán x River Plate -> 2020 Atlético Tucumán x Banfield
+  ID 2020-0110: 2020 Boca Juniors x Huracán -> 2020 Arsenal de Sarandí x Argentinos Juniors
+  ID 2020-0111: 2020 River Plate x Arsenal de Sarandí -> 2020 San Lorenzo x Colón
+  ID 2020-0112: 2020 Argentinos Juniors x Independiente -> 2020 Talleres x Atlético Tucumán
+  ID 2020-0113: 2020 Boca Juniors x River Plate -> 2020 Independiente x Boca Juniors
+  ID 2020-0114: 2020 Independiente x Arsenal de Sarandí -> 2020 Huracán x River Plate
+  ID 2020-0115: 2020 Huracán x Argentinos Juniors -> 2020 Banfield x Gimnasia La Plata
+  ID 2020-0116: 2020 River Plate x Independiente -> 2020 Boca Juniors x Huracán
+  ID 2020-0117: 2020 Argentinos Juniors x Boca Juniors -> 2020 River Plate x Arsenal de Sarandí
+  ID 2020-0118: 2020 Arsenal de Sarandí x Huracán -> 2020 Argentinos Juniors x Independiente
+  ID 2020-0119: 2020 Colón x Gimnasia La Plata -> 2020 Colón x Banfield
+  ID 2020-0120: 2020 San Lorenzo x Talleres -> 2020 Gimnasia La Plata x Talleres
+  ID 2020-0121: 2020 Atlético Tucumán x Banfield -> 2020 Atlético Tucumán x San Lorenzo
+  ID 2020-0122: 2020 San Lorenzo x Colón -> 2020 Boca Juniors x River Plate
+  ID 2020-0123: 2020 Talleres x Atlético Tucumán -> 2020 Independiente x Arsenal de Sarandí
+  ID 2020-0124: 2020 Banfield x Gimnasia La Plata -> 2020 San Lorenzo x Gimnasia La Plata
+  ID 2020-0125: 2020 Colón x Banfield -> 2020 Talleres x Banfield
+  ID 2020-0126: 2020 Gimnasia La Plata x Talleres -> 2020 Huracán x Argentinos Juniors
+  ID 2020-0127: 2020 Atlético Tucumán x San Lorenzo -> 2020 Atlético Tucumán x Colón
+  ID 2020-0128: 2020 San Lorenzo x Gimnasia La Plata -> 2020 River Plate x Independiente
+  ID 2020-0129: 2020 Talleres x Banfield -> 2020 Argentinos Juniors x Boca Juniors
+  ID 2020-0130: 2020 Atlético Tucumán x Colón -> 2020 Arsenal de Sarandí x Huracán
+  ID 2021-0073: 2021 Arsenal de Sarandí x Platense -> 2021 Boca Juniors x Talleres
+  ID 2021-0074: 2021 Boca Juniors x Talleres -> 2021 Colón x Rosario Central
+  ID 2021-0075: 2021 Colón x Rosario Central -> 2021 San Lorenzo x Aldosivi
+  ID 2021-0076: 2021 San Lorenzo x Aldosivi -> 2021 Sarmiento x Defensa y Justicia
+  ... mais 1
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras no atual: 0

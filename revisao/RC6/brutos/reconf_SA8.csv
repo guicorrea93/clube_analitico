@@ -1,0 +1,44 @@
+id,situacao_nova,nota
+RC5-133,corrigido,pacote 9b13dd49: 1968 Desempate do título Sporting Cristal 2-1 Juan Aurich e Desempate do rebaixamento Centro Iqueño 1-0 Mariscal Sucre em 1969-01-15 (peru68 'Championship/Relegation playoff [Jan 15]'); as cópias de 1968-01-15 saíram (184 jogos); banco/site: falta recarga
+PERTI-001,corrigido,"pacote: 2014 Cienciano 16º, 7 pts, ajuste_pontos -4; San Simón 15º 9 pts (RSSSF peru2014 '7 [-4]'); banco/site: falta recarga"
+PERTI-002,corrigido,"pacote: final 21/05/2014 Alianza Lima 3-3 Universidad San Martín, pên. 5-3, observação 'com prorrogação'; banco/site: falta recarga"
+PERTI-003,corrigido,pacote: nenhum autor com '_' no per-torneo-inca nem na per-1 (eram 14 e 65); banco/site: falta recarga
+PERTI-004,corrigido,"pacote per-3: 2007 'Sport Pizarro' virou 'Sporting Pizarro' (Tumbes; nomes_fonte rsssf:Sport Pizarro:2007), mesmo cadastro de 2012 e do per-torneo-inca 2011; banco/site: falta recarga"
+PERCL-001,nao-e-erro,"prova nova: Líbero, cobertura ao vivo de 06/10/2026 (libero.pe/futbol-peruano/2026/10/06/sport-boys-vs-alianza-atletico-en-vivo-...-162060) dá o jogo em 06/10, como a RSSSF e a Wikipédia es; só a en dá 05/10. Pacote fica 06/10 com nota na edição; no ar: não"
+PERCL-002,corrigido,"pacote: 168 de 168 gols com autor (166 da Wikipédia en jogo a jogo, 2 da es na final); artilheiro fica fora com nota (en dá 4 a Camacho e López, a es/Flashscore 3: não se conferem, D-75); D-75 aplicada: sim; banco/site: falta recarga"
+PERCL-003,corrigido,"pacote: 2º gol da final aos 117 (Wikipédia es + El Peruano, 3ª fonte), nota na edição com a divergência da en (114); mando Alianza Atlético x Cristal mantido, campo neutro (Mansiche) na observação; banco/site: falta recarga"
+PERCB-001,corrigido,"pacote: artilheiro 2021 Yorleys Mena, César Vallejo, 3 (RSSSF + Wikipédia es); D-75 aplicada: sim; banco/site: falta recarga"
+PER2-001,corrigido,"pacote: 1995 com 12 linhas: Guardia Republicana 1º campeão 51, Deportivo Zúñiga 2º vice 50, Cochahuayco 10º sem pontos, Municipal Chorrillos e Mixto Estudiantil rebaixados; num_clubes 12; vice pela sugestão da revisão (ok de 25/12); banco/site: falta recarga"
+PER2-002,corrigido,"pacote: 1933 com 18 linhas (peru33 'Table Absoluta'): Unión Carbone 1º campeão 48, Sportivo Melgar 2º vice 43, ordem pelo Total com bônus, Santa Catalina, Obrero Chorrillos e Juventud Chorrillos rebaixados; pv 3 (3-2-1); ressalva baixa: o bônus fracionário (10.50, 11...) não está em nenhuma observação; banco/site: falta recarga"
+PER2-003,corrigido,"pacote: 1930 com 20 linhas: Alianza Frigorífico campeão 36, Alianza Cóndor vice 30, Teniente Ruiz, Alianza Chorrillos e Peruvian Boys rebaixados; num_clubes 20; banco/site: falta recarga"
+PER2-004,corrigido,"pacote: 1997 com 14 linhas (Meteor 10º) e San Agustín, Unión Supe, Defensor Lima e Ciclista Lima rebaixados; banco/site: falta recarga"
+PER2-005,corrigido,"pacote: pontos_vitoria 2 em 1993 e 1994; ajuste 0 em 23 das 24 linhas (fica Bella Esperanza 1994 4-11-7 = 19 x 20 da tabela, +1 com nota: é a tabela da página); banco/site: falta recarga"
+PER2-006,corrigido,"pacote: os 20 W.O. de 2012 com 0-3/3-0 (mais 2 que faltavam, 16/09); Pacífico 18j 36 campeão, Deportivo Coopsol 18j 35 vice, Los Caimanes 33, Sport Áncash 31 (-4); vice pela sugestão (ok de 25/12); banco/site: falta recarga"
+PER2-007,corrigido,"pacote: 2011 Sport Áncash 37 pts, ajuste -16, 4º; Deportivo Coopsol 47 vice; Alianza Unicachi 3º; banco/site: falta recarga"
+PER2-008,corrigido,"pacote: ajuste_pontos das tabelas publicadas em todas as edições da lista: 2007 Huaral -2; 2012 Áncash -4, Bolognesi -4, Torino -10, Unicachi -6 (e Acosvinchos -8, '[-8]'); 2013 Sport Boys, Áncash, Cristiana -4; 2016 Serrato -4, Sport Boys -12, Torino -6; 2017 Hualgayoc -2, Cienciano -4, Salinas -4, Caimanes -6, La Bocana -14 (14º), Áncash -2; 2024 Binacional -12 (e Municipal -3, San Marcos -3, ADA Jaén -1, Moquegua -2, todos '[-n]' na peru2024); 2025 Mannucci -2; 2026 Binacional -1; banco/site: falta recarga"
+PER2-009,corrigido,"pacote: 2008 Ayacucho 2º vice, 27 jogos, 50 pts (uma linha); Sport Águila 3º; os 10 jogos de antes da venda seguem com o Olímpico Somos Perú na lista de jogos; D-206 aplicada: sim; banco/site: falta recarga"
+PER2-010,corrigido,"pacote: 2001 com 16 linhas; Hijos de Yurimaguas 16º e Olímpico Somos Perú 13º, 30 jogos cada; 'Deportivo Yurimaguas' e 'Olímpico San Luis' saíram dos clubes; banco/site: falta recarga"
+PER2-011,corrigido,"pacote: um cadastro só, Hijos de Yurimaguas (per-1 1992, per-2 1993-1997, vice 1994 e 1996, 3º 1997); 'Deportivo Yurimaguas' saiu da per-1 e da per-2; D-207 aplicada: sim; banco/site: falta recarga"
+PER2-012,corrigido,"pacote: 2011 Torino x Acosvinchos, 2013 Cristiana x Sport Áncash e 2024 Binacional x Municipal 'awd' sem placar, nota 'derrota dada aos dois'; campanhas com J+1 e D+1 e pontos iguais à tabela (Acosvinchos 2011 8-3-15 27). Ressalva baixa: os gols contra não fecham com a tabela (2011 Torino 19-36 e Acosvinchos 28-43, tabela 39 e 46; 2013 Áncash 18-59 e Cristiana 8-65, tabela 56 e 62): não muda ordem; banco/site: falta recarga"
+PER2-013,corrigido,"pacote: rebaixado 1998 Deportivo Zúñiga, 2007 Alfonso Ugarte, 2008 UTC (10º) e 2026 FC San Marcos (mais 7 de outros anos pelas linhas 'Relegated'/'-.' da RSSSF); banco/site: falta recarga"
+PER2-014,corrigido,pacote: 1998 Deportivo Zúñiga 10 jogos (era 11); 2011 Coronel Bolognesi 26 (era 27): desempate do rebaixamento fora da campanha; banco/site: falta recarga
+PER2-015,corrigido,pacote: 2025 'Desempate do 2º lugar' com 09/11 César Vallejo 0-1 Deportivo Moquegua e 16/11 Moquegua 3-2 Vallejo; 'Disputa do 3º lugar' Vallejo x Unión Comercio; Final Moquegua x Cajamarca com 2 jogos; banco/site: falta recarga
+PER2-016,corrigido,pacote: 2011 rodada 24 Universidad San Marcos 1-5 Universitario de América (2011-0114); San Marcos 26 jogos; banco/site: falta recarga
+PER2-017,corrigido,"pacote: 'UCV Moquegua' saiu (per-2 2024 e per-3 2023 viraram Deportivo Moquegua, um cadastro); banco/site: falta recarga"
+PER2-018,corrigido,pacote: tabelas_publicadas 2024 'Univ. Cesar vallejo Moquegua' -> Deportivo Moquegua (SOUTH 8º e Grupo do rebaixamento 2º); conferência de 2024 sem a linha do César Vallejo; banco/site: falta recarga
+PER2-019,corrigido,pacote: Carlos Stein 0-3 Juan Pablo II (awd) em 2024-04-09 (transfermarkt); banco/site: falta recarga
+PER2-020,corrigido,"pacote: 29/08/2010 Deportivo Coopsol 1-1 Cobresol (mando trocado, transfermarkt); banco/site: falta recarga"
+PER2-021,corrigido,"pacote: vices 1920 Unión Miraflores, 1928 Unión Estrella, 1929 Intelectual Raymondi (cadastros novos); vices pela sugestão da revisão (ok de 25/12); banco/site: falta recarga"
+PER2-022,corrigido,"pacote: artilheiros só 2004 e 2005 Juan Luna 18 (Olímpico Somos Perú, Wikipédia es + contagem RSSSF); 2000 e 2006 saíram; D-75 aplicada: sim; banco/site: falta recarga"
+PER2-023,corrigido,"pacote: nenhum autor com '?', ' or ' ou '45 +' no gols.csv da per-2; banco/site: falta recarga"
+PER3-001,corrigido,pacote per-3: campeão 2018 'Pirata FC' (Molinos El Pirata saiu; 2016 e 2018 com o mesmo cadastro da per-1/per-2); banco/site: falta recarga
+PER3-002,corrigido,"pacote: 2019 ADT 2-0 Deportivo Municipal Agomarca (sem W.O.); volta Carlos Stein 3-0 Miguel Grau (Abancay) awd, 'placar em campo 2-0' na observação; banco/site: falta recarga"
+PER3-003,corrigido,"pacote: 2026 JMA x Corazón de León (06/09 e 01/10) 'awd' sem placar; Corazón de León 16j 2V 7 pts, JMA 16j 0V 1 pt = tabela (gols contra 34 e 41, tabela 40 e 47: ressalva baixa, como PER2-012); banco/site: falta recarga"
+PER3-004,corrigido,pacote: 2026 Corazón de León (36º) e José María Arguedas (37º) rebaixados; banco/site: falta recarga
+PER3-005,corrigido,pacote: 2010 idas das semifinais em 08/12 e ida da final em 15/12 (Wikipédia es); nenhum clube com 2 jogos em 12/12; banco/site: falta recarga
+PER3-006,corrigido,"pacote: 2025 +14 W.O. do Rauker FC (awd 0-3/3-0, sem data, rsssf:peru2025:1657); Rauker 16 jogos; banco/site: falta recarga"
+PER3-007,corrigido,"pacote: um cadastro, Sporting Pizarro (Tumbes), em 2007 e 2012; banco/site: falta recarga"
+PER3-008,corrigido,"pacote: um cadastro, Cristal Tumbes (2014 e 2015), com 3ª fonte citada em clubes_per3.py (Wikipédia en 'Cristal Tumbes' e La República 11/12/2024 com a campanha de 2015); banco/site: falta recarga"
+PER3-009,corrigido,"pacote: Repescagem 2015-2018, Dezesseis avos 2019 e 2022-2024 e as fases de 2021 como mata_mata; só 'Fase final' e 'Liguilla nacional' ficam liga; banco/site: falta recarga"
+PER3-010,corrigido,pacote: 2021 ADT 3-0 Unión Juventud (Peru) awd sem pênaltis; '0-0' e '5-6p' na observação; banco/site: falta recarga
+PER3-011,aberto,"a coleta deixou aberto: falta 3ª fonte; pacote igual (RSSSF, nota _PER3_011 em explicacoes.py). Motivo verdadeiro: busca de ~5 min só achou a RSSSF e espelhos da Wikipédia (wiki.riteme.site, doc.surf); no ar: não"

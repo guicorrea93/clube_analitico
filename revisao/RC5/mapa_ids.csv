@@ -386,3 +386,37 @@ RC5-384,OC10-N02,"varias (tah-1, tah-2, tah-copa)",baixa,coleta-oceania
 RC5-385,OC11-N01,tah-1,baixa,coleta-oceania
 RC5-386,OC11-N02,nzl-copa,baixa,coleta-oceania
 RC5-387,OC11-N03,ncl-copa,baixa,coleta-oceania
+RC5-388,SA7-N01,chi-copa,media,coleta-sulamerica
+RC5-389,SA7-N02,chi-2,media,coleta-sulamerica
+RC5-390,SA7-N03,chi-2,baixa,coleta-sulamerica
+RC5-391,SA7-N04,chi-2,baixa,coleta-sulamerica
+RC5-392,SA7-N05,chi-2,baixa,coleta-sulamerica
+RC5-393,SA7-N06,chi-copa,baixa,coleta-sulamerica
+RC5-394,SA7-N07,chi-supercopa,baixa,coleta-sulamerica
+RC5-395,SA8-N01,per-1,media,coleta-sulamerica
+RC5-396,SA8-N02,per-1,media,coleta-sulamerica
+RC5-397,SA8-N03,per-1,baixa,coleta-sulamerica
+RC5-398,SA8-N04,per-2,baixa,coleta-sulamerica
+RC5-399,SA9-N01,ven-copa,media,coleta-sulamerica
+RC5-400,SA9-N02,ven-copa,media,coleta-sulamerica
+RC5-401,SA9-N03,ven-3,media,coleta-sulamerica
+RC5-402,SA9-N04,ven-3,baixa,coleta-sulamerica
+RC5-403,SA9-N05,ven-2,baixa,coleta-sulamerica
+RC5-404,SA10-N01,par-2,media,coleta-sulamerica
+RC5-405,SA10-N02,par-1,media,coleta-sulamerica
+RC5-406,SA10-N03,bol-1,baixa,coleta-sulamerica
+RC5-407,SA10-N04,bol-1; par-1; par-2; par-3,media,coleta-sulamerica
+RC5-408,SA10-N05,bol-2,media,coleta-sulamerica
+RC5-409,SA10-N06,bol-2; par-1; par-2; par-3; bol-3; bol-copa-liga,baixa,coleta-sulamerica
+RC5-410,SA11-N01,col-1,media,coleta-sulamerica
+RC5-411,SA11-N02,col-1,media,coleta-sulamerica
+RC5-412,SA11-N03,col-1,baixa,coleta-sulamerica
+RC5-413,SA11-N04,ecu-1,media,coleta-sulamerica
+RC5-414,SA11-N05,col-2,media,coleta-sulamerica
+RC5-415,SA11-N06,col-2,baixa,coleta-sulamerica
+RC5-416,SA12-N01,uru-3,media,coleta-sulamerica
+RC5-417,SA12-N02,arg-2,alta,coleta-sulamerica
+RC5-418,SA12-N03,arg-2,media,coleta-sulamerica
+RC5-419,SA12-N04,arg-copa,baixa,coleta-sulamerica
+RC5-420,SA12-N05,uru-3,baixa,coleta-sulamerica
+RC5-421,SA12-N06,arg-2,baixa,coleta-sulamerica

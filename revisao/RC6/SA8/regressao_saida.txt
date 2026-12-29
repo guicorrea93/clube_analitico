@@ -1,0 +1,616 @@
+============================== per-1
+ED 1968 formato: 'desempate + pontos corridos + desempate' -> 'pontos corridos + desempate'
+ED 1984 num_clubes: '15' -> '14'
+ED 1984 formato: '4 grupos + pontos corridos + mata-mata' -> '4 grupos + pontos corridos'
+ED 1986 num_clubes: '18' -> '21'
+ED 1986 formato: '3 grupos + pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + 3 grupos + pontos corridos + mata-mata'
+ED 1989 num_clubes: '14' -> '16'
+ED 1989 formato: '2 grupos + 3 grupos + pontos corridos + mata-mata' -> '2 grupos + 3 grupos + mata-mata + pontos corridos + mata-mata'
+ED 1990 num_clubes: '13' -> '18'
+ED 1990 formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata'
+ED 1991 formato: 'mata-mata + pontos corridos + 2 grupos' -> 'mata-mata + pontos corridos + mata-mata + 2 grupos'
+CL 1984 linhas 15 -> 14
+CL 1984 Atlético Chalaco: some (4 )
+CL 1984 CNI: posicao 5->3; pontos 36->34; jogos 28->26
+CL 1984 Coronel Bolognesi: posicao 3->8; pontos 28->26; jogos 27->26
+CL 1985 Alianza Lima: posicao 3->4
+CL 1985 Los Espartanos: posicao 6->3
+CL 1985 Unión Huaral: situacao rebaixado->
+CL 1986 linhas 18 -> 21
+CL 1986 Alfonso Ugarte: novo (19 )
+CL 1986 Los Espartanos: novo (20 rebaixado)
+CL 1986 Unión Huaral: novo (21 )
+CL 1989 linhas 14 -> 16
+CL 1989 Defensor Lima: novo (15 )
+CL 1989 Universitario: novo (12 )
+CL 1990 linhas 13 -> 18
+CL 1990 ADT: novo (18 )
+CL 1990 Deportivo Hospital: novo (16 )
+CL 1990 Deportivo Junín: novo (14 rebaixado)
+CL 1990 Sport Pacífico: novo (15 )
+CL 1990 Unión Tarapoto: novo (17 )
+CL 1992 Deportivo Yurimaguas: some (16 rebaixado)
+CL 1992 Hijos de Yurimaguas: novo (16 rebaixado)
+JOGOS 1968: 186 -> 184
+JOGOS 1975: 323 -> 322
+JOGOS 1984: 186 -> 185
+JOGOS 1986: 106 -> 122
+JOGOS 1988: 421 -> 423
+JOGOS 1989: 148 -> 168
+JOGOS 1990: 70 -> 85
+JOGOS 1991: 28 -> 30
+ids só base 4; só atual 55; mudou de jogo 452; perdeu data 29; ganhou 10; data trocada 311; placar 3; especial 5
+pares (temporada, clubes) com menos jogos no atual: 19
+   SUMIU? 1968 Centro Iqueño x Mariscal Sucre 4 -> 3
+   SUMIU? 1968 Juan Aurich x Sporting Cristal 4 -> 3
+   SUMIU? 1975 Atlético Grau x Universitario 3 -> 2
+   SUMIU? 1984 Atlético Chalaco x Coronel Bolognesi 1 -> 0
+   SUMIU? 1992 Defensor Lima x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x Unión Minas 2 -> 0
+   SUMIU? 1992 Cienciano x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x Melgar 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x Sporting Cristal 2 -> 0
+   SUMIU? 1992 Deportivo Municipal x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Alianza Lima x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x León de Huánuco 2 -> 0
+   SUMIU? 1992 Deportivo San Agustín x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Alianza Atlético x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x Sport Boys 2 -> 0
+   SUMIU? 1992 CNI x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x Universitario 2 -> 0
+   SUMIU? 1992 Carlos Mannucci x Deportivo Yurimaguas 2 -> 0
+   SUMIU? 1992 Deportivo Yurimaguas x UTC 2 -> 0
+   MUDOU_JOGO: 1968-0001 1968-01-15 Desempate do rebaixamento Centro Iqueño 1-0 Mariscal Sucre   =>  1968-0001 1968-06-15 Primeira fase Mariscal Sucre 1-2 Octavio Espinosa 
+   MUDOU_JOGO: 1968-0002 1969-01-15 Desempate do rebaixamento Centro Iqueño 1-0 Mariscal Sucre   =>  1968-0002 1968-06-15 Primeira fase Sporting Cristal 0-0 Defensor Lima 
+   MUDOU_JOGO: 1968-0003 1968-06-15 Primeira fase Mariscal Sucre 1-2 Octavio Espinosa   =>  1968-0003 1968-06-15 Primeira fase Defensor Arica 3-3 Alianza Lima 
+   MUDOU_JOGO: 1968-0004 1968-06-15 Primeira fase Sporting Cristal 0-0 Defensor Lima   =>  1968-0004 1968-06-16 Primeira fase Universitario 0-0 Carlos Mannucci 
+   MUDOU_JOGO: 1968-0005 1968-06-15 Primeira fase Defensor Arica 3-3 Alianza Lima   =>  1968-0005 1968-06-16 Primeira fase Atlético Grau 2-0 KDT Nacional 
+   MUDOU_JOGO: 1968-0006 1968-06-16 Primeira fase Universitario 0-0 Carlos Mannucci   =>  1968-0006 1968-06-16 Primeira fase Porvenir Miraflores 4-2 Centro Iqueño 
+   MUDOU_JOGO: 1968-0007 1968-06-16 Primeira fase Atlético Grau 2-0 KDT Nacional   =>  1968-0007 1968-06-16 Primeira fase Juan Aurich 1-1 Sport Boys 
+   MUDOU_JOGO: 1968-0008 1968-06-16 Primeira fase Porvenir Miraflores 4-2 Centro Iqueño   =>  1968-0008 1968-06-22 Primeira fase Centro Iqueño 1-3 Atlético Grau 
+   MUDOU_JOGO: 1968-0009 1968-06-16 Primeira fase Juan Aurich 1-1 Sport Boys   =>  1968-0009 1968-06-22 Primeira fase Porvenir Miraflores 2-3 Juan Aurich 
+   MUDOU_JOGO: 1968-0010 1968-06-22 Primeira fase Centro Iqueño 1-3 Atlético Grau   =>  1968-0010 1968-06-22 Primeira fase Mariscal Sucre 1-2 Defensor Arica 
+   MUDOU_JOGO: 1968-0011 1968-06-22 Primeira fase Porvenir Miraflores 2-3 Juan Aurich   =>  1968-0011 1968-06-22 Primeira fase Sport Boys 2-1 KDT Nacional 
+   MUDOU_JOGO: 1968-0012 1968-06-22 Primeira fase Mariscal Sucre 1-2 Defensor Arica   =>  1968-0012 1968-06-23 Primeira fase Carlos Mannucci 1-1 Defensor Lima 
+   MUDOU_JOGO: 1968-0013 1968-06-22 Primeira fase Sport Boys 2-1 KDT Nacional   =>  1968-0013 1968-06-23 Primeira fase Octavio Espinosa 2-1 Sporting Cristal 
+   MUDOU_JOGO: 1968-0014 1968-06-23 Primeira fase Carlos Mannucci 1-1 Defensor Lima   =>  1968-0014 1968-06-23 Primeira fase Universitario 0-2 Alianza Lima 
+   MUDOU_JOGO: 1968-0015 1968-06-23 Primeira fase Octavio Espinosa 2-1 Sporting Cristal   =>  1968-0015 1968-06-29 Primeira fase Defensor Lima 3-0 Centro Iqueño 
+   MUDOU_JOGO: 1968-0016 1968-06-23 Primeira fase Universitario 0-2 Alianza Lima   =>  1968-0016 1968-06-29 Primeira fase KDT Nacional 0-0 Carlos Mannucci 
+   MUDOU_JOGO: 1968-0017 1968-06-29 Primeira fase Defensor Lima 3-0 Centro Iqueño   =>  1968-0017 1968-06-29 Primeira fase Universitario 5-0 Mariscal Sucre 
+   MUDOU_JOGO: 1968-0018 1968-06-29 Primeira fase KDT Nacional 0-0 Carlos Mannucci   =>  1968-0018 1968-06-30 Primeira fase Atlético Grau 3-3 Alianza Lima 
+   MUDOU_JOGO: 1968-0019 1968-06-29 Primeira fase Universitario 5-0 Mariscal Sucre   =>  1968-0019 1968-06-30 Primeira fase Juan Aurich 3-0 Defensor Arica 
+   MUDOU_JOGO: 1968-0020 1968-06-30 Primeira fase Atlético Grau 3-3 Alianza Lima   =>  1968-0020 1968-06-30 Primeira fase Porvenir Miraflores 1-0 Sporting Cristal 
+   MUDOU_JOGO: 1968-0021 1968-06-30 Primeira fase Juan Aurich 3-0 Defensor Arica   =>  1968-0021 1968-06-30 Primeira fase Sport Boys 0-2 Octavio Espinosa 
+   MUDOU_JOGO: 1968-0022 1968-06-30 Primeira fase Porvenir Miraflores 1-0 Sporting Cristal   =>  1968-0022 1968-07-06 Primeira fase KDT Nacional 3-1 Defensor Arica 
+   MUDOU_JOGO: 1968-0023 1968-06-30 Primeira fase Sport Boys 0-2 Octavio Espinosa   =>  1968-0023 1968-07-06 Primeira fase Mariscal Sucre 0-3 Juan Aurich 
+   MUDOU_JOGO: 1968-0024 1968-07-06 Primeira fase KDT Nacional 3-1 Defensor Arica   =>  1968-0024 1968-07-06 Primeira fase Sport Boys 0-0 Defensor Lima 
+   MUDOU_JOGO: 1968-0025 1968-07-06 Primeira fase Mariscal Sucre 0-3 Juan Aurich   =>  1968-0025 1968-07-07 Primeira fase Sporting Cristal 0-0 Alianza Lima 
+   ... +427
+   PERDEU_DATA: 1940-0017 1940-06-29 Fase única Sport Boys 1-3 Alianza Lima   =>  1940-0017  Fase única Sport Boys 1-3 Alianza Lima 
+   PERDEU_DATA: 1940-0018 1940-06-29 Fase única Universitario 1-1 Atlético Chalaco   =>  1940-0018  Fase única Universitario 1-1 Atlético Chalaco 
+   PERDEU_DATA: 1940-0019 1940-06-29 Fase única Mariscal Sucre 2-0 Ciclista Lima   =>  1940-0019  Fase única Mariscal Sucre 2-0 Ciclista Lima 
+   PERDEU_DATA: 1940-0020 1940-06-29 Fase única Deportivo Municipal 3-2 Sporting Tabaco   =>  1940-0020  Fase única Deportivo Municipal 3-2 Sporting Tabaco 
+   PERDEU_DATA: 1940-0041 1940-08-24 Fase única Alianza Lima 3-2 Sport Boys   =>  1940-0041  Fase única Alianza Lima 3-2 Sport Boys 
+   PERDEU_DATA: 1940-0042 1940-08-24 Fase única Atlético Chalaco 2-1 Universitario   =>  1940-0042  Fase única Atlético Chalaco 2-1 Universitario 
+   PERDEU_DATA: 1940-0043 1940-08-24 Fase única Ciclista Lima 6-4 Mariscal Sucre   =>  1940-0043  Fase única Ciclista Lima 6-4 Mariscal Sucre 
+   PERDEU_DATA: 1940-0044 1940-08-24 Fase única Sporting Tabaco 2-1 Deportivo Municipal   =>  1940-0044  Fase única Sporting Tabaco 2-1 Deportivo Municipal 
+   PERDEU_DATA: 1988-0406 1989-01-08 Fase final Sporting Cristal 0-1 Alianza Atlético   =>  1988-0406  Fase final Deportivo Cañaña 2-1 Defensor ANDA 
+   PERDEU_DATA: 1988-0407 1989-01-08 Fase final Universitario 0-0 Octavio Espinosa   =>  1988-0407  Fase final Deportivo Cañaña 1-0 Alfonso Ugarte 
+   PERDEU_DATA: 1989-0148 1989-05-17 Final Sporting Cristal 2-0 Alianza Atlético   =>  1989-0148  Quartas de final do Plácido Galindo Universitario 2-0 Cienciano 
+   PERDEU_DATA: 1990-0063 1991-01-20 Regional II Universitario 2-0 Sport Boys   =>  1990-0063  Octogonal do Regional Melgar 2-0 Alianza Lima 
+   PERDEU_DATA: 1990-0064 1991-01-20 Regional II Alianza Lima 0-1 Alianza Atlético   =>  1990-0064  Octogonal do Regional Alianza Lima 3-1 Melgar 
+   PERDEU_DATA: 1990-0065 1991-01-23 Regional II Universitario 0-1 Alianza Lima   =>  1990-0065  Octogonal do Regional Deportivo Junín 1-0 Universitario 
+   PERDEU_DATA: 1990-0066 1991-01-23 Regional II Sport Boys 2-0 Alianza Atlético   =>  1990-0066  Octogonal do Regional Universitario 6-1 Deportivo Junín 
+   PERDEU_DATA: 1990-0067 1991-01-27 Regional II Universitario 4-0 Alianza Atlético   =>  1990-0067  Octogonal do Regional Deportivo Hospital 1-1 Unión Huaral 
+   PERDEU_DATA: 1990-0068 1991-01-27 Regional II Alianza Lima 3-1 Sport Boys   =>  1990-0068  Octogonal do Regional Unión Huaral 5-1 Deportivo Hospital 
+   PERDEU_DATA: 1990-0069 1991-01-30 Final do Regional II Universitario 1-0 Alianza Lima   =>  1990-0069  Octogonal do Regional Sport Boys 0-0 Sport Pacífico 
+   PERDEU_DATA: 1991-0013 1991-08-18 Regional Sport Boys 3-0 Melgar   =>  1991-0013  Quartas de final do Regional II Universitario 4-1 Alianza Atlético 
+   PERDEU_DATA: 1991-0014 1991-08-18 Regional Sporting Cristal 1-0 Universitario   =>  1991-0014  Quartas de final do Regional II Melgar 3-1 Sporting Cristal 
+   PERDEU_DATA: 1991-0015 1991-08-21 Regional Sport Boys 1-1 Universitario   =>  1991-0015  Quartas de final do Regional II Sporting Cristal 5-0 Melgar 
+   PERDEU_DATA: 1991-0016 1991-08-21 Regional Sporting Cristal 1-1 Melgar   =>  1991-0016  Quartas de final do Regional II Sport Boys 1-0 León de Huánuco 
+   PERDEU_DATA: 1991-0017 1991-08-25 Regional Universitario 1-1 Melgar   =>  1991-0017  Quartas de final do Regional II León de Huánuco 2-3 Sport Boys 
+   PERDEU_DATA: 1991-0018 1991-08-25 Regional Sporting Cristal 0-0 Sport Boys   =>  1991-0018  Quartas de final do Regional II CNI 1-1 Defensor Lima 
+   PERDEU_DATA: 1991-0019 1991-08-29 Regional Sporting Cristal 1-0 Sport Boys   =>  1991-0019  Quartas de final do Regional II Defensor Lima 2-1 CNI 
+   ... +4
+   DATA: 1968-0001 1968-01-15 Desempate do rebaixamento Centro Iqueño 1-0 Mariscal Sucre   =>  1968-0001 1968-06-15 Primeira fase Mariscal Sucre 1-2 Octavio Espinosa 
+   DATA: 1968-0002 1969-01-15 Desempate do rebaixamento Centro Iqueño 1-0 Mariscal Sucre   =>  1968-0002 1968-06-15 Primeira fase Sporting Cristal 0-0 Defensor Lima 
+   DATA: 1968-0004 1968-06-15 Primeira fase Sporting Cristal 0-0 Defensor Lima   =>  1968-0004 1968-06-16 Primeira fase Universitario 0-0 Carlos Mannucci 
+   DATA: 1968-0005 1968-06-15 Primeira fase Defensor Arica 3-3 Alianza Lima   =>  1968-0005 1968-06-16 Primeira fase Atlético Grau 2-0 KDT Nacional 
+   DATA: 1968-0008 1968-06-16 Primeira fase Porvenir Miraflores 4-2 Centro Iqueño   =>  1968-0008 1968-06-22 Primeira fase Centro Iqueño 1-3 Atlético Grau 
+   DATA: 1968-0009 1968-06-16 Primeira fase Juan Aurich 1-1 Sport Boys   =>  1968-0009 1968-06-22 Primeira fase Porvenir Miraflores 2-3 Juan Aurich 
+   DATA: 1968-0012 1968-06-22 Primeira fase Mariscal Sucre 1-2 Defensor Arica   =>  1968-0012 1968-06-23 Primeira fase Carlos Mannucci 1-1 Defensor Lima 
+   DATA: 1968-0013 1968-06-22 Primeira fase Sport Boys 2-1 KDT Nacional   =>  1968-0013 1968-06-23 Primeira fase Octavio Espinosa 2-1 Sporting Cristal 
+   DATA: 1968-0015 1968-06-23 Primeira fase Octavio Espinosa 2-1 Sporting Cristal   =>  1968-0015 1968-06-29 Primeira fase Defensor Lima 3-0 Centro Iqueño 
+   DATA: 1968-0016 1968-06-23 Primeira fase Universitario 0-2 Alianza Lima   =>  1968-0016 1968-06-29 Primeira fase KDT Nacional 0-0 Carlos Mannucci 
+   DATA: 1968-0018 1968-06-29 Primeira fase KDT Nacional 0-0 Carlos Mannucci   =>  1968-0018 1968-06-30 Primeira fase Atlético Grau 3-3 Alianza Lima 
+   DATA: 1968-0019 1968-06-29 Primeira fase Universitario 5-0 Mariscal Sucre   =>  1968-0019 1968-06-30 Primeira fase Juan Aurich 3-0 Defensor Arica 
+   DATA: 1968-0022 1968-06-30 Primeira fase Porvenir Miraflores 1-0 Sporting Cristal   =>  1968-0022 1968-07-06 Primeira fase KDT Nacional 3-1 Defensor Arica 
+   DATA: 1968-0023 1968-06-30 Primeira fase Sport Boys 0-2 Octavio Espinosa   =>  1968-0023 1968-07-06 Primeira fase Mariscal Sucre 0-3 Juan Aurich 
+   DATA: 1968-0025 1968-07-06 Primeira fase Mariscal Sucre 0-3 Juan Aurich   =>  1968-0025 1968-07-07 Primeira fase Sporting Cristal 0-0 Alianza Lima 
+   DATA: 1968-0026 1968-07-06 Primeira fase Sport Boys 0-0 Defensor Lima   =>  1968-0026 1968-07-07 Primeira fase Universitario 4-3 Atlético Grau 
+   DATA: 1968-0029 1968-07-07 Primeira fase Octavio Espinosa 3-1 Porvenir Miraflores   =>  1968-0029 1968-07-20 Primeira fase Sport Boys 2-4 Mariscal Sucre 
+   DATA: 1968-0030 1968-07-07 Primeira fase Carlos Mannucci 1-1 Centro Iqueño   =>  1968-0030 1968-07-21 Primeira fase Atlético Grau 0-1 Defensor Lima 
+   DATA: 1968-0031 1968-07-20 Primeira fase Sport Boys 2-4 Mariscal Sucre   =>  1968-0031 1968-07-21 Primeira fase Alianza Lima 1-2 Carlos Mannucci 
+   DATA: 1968-0036 1968-07-21 Primeira fase Defensor Arica 1-1 Octavio Espinosa   =>  1968-0036 1968-08-03 Primeira fase Sporting Cristal 3-0 Centro Iqueño 
+   DATA: 1968-0037 1968-07-21 Primeira fase Juan Aurich 1-2 Sporting Cristal   =>  1968-0037 1968-08-03 Primeira fase KDT Nacional 1-2 Juan Aurich 
+   DATA: 1968-0039 1968-08-03 Primeira fase KDT Nacional 1-2 Juan Aurich   =>  1968-0039 1968-08-04 Primeira fase Carlos Mannucci 1-0 Mariscal Sucre 
+   DATA: 1968-0040 1968-08-03 Primeira fase Porvenir Miraflores 2-0 Defensor Arica   =>  1968-0040 1968-08-04 Primeira fase Octavio Espinosa 1-0 Universitario 
+   DATA: 1968-0043 1968-08-04 Primeira fase Sport Boys 4-2 Atlético Grau   =>  1968-0043 1968-08-10 Primeira fase Mariscal Sucre 0-4 Alianza Lima 
+   DATA: 1968-0044 1968-08-04 Primeira fase Defensor Lima 0-2 Alianza Lima   =>  1968-0044 1968-08-10 Primeira fase KDT Nacional 1-0 Universitario 
+   ... +286
+   PLACAR: 1981-0238 1981-12-06 Primeira fase Alfonso Ugarte 1-0 Sporting Cristal   =>  1981-0238 1981-12-06 Primeira fase Alfonso Ugarte - Sporting Cristal awd
+   PLACAR: 1981-0259 1981-12-27 Primeira fase Alfonso Ugarte 1-1 Atlético Torino   =>  1981-0259 1981-12-27 Primeira fase Alfonso Ugarte - Atlético Torino awd
+   PLACAR: 1991-0008  Quartas de final do Regional II Sporting Cristal 5-0 Melgar   =>  1991-0008 1991-08-21 Regional Sporting Cristal 1-1 Melgar 
+   ESPECIAL: 1981-0238 1981-12-06 Primeira fase Alfonso Ugarte 1-0 Sporting Cristal   =>  1981-0238 1981-12-06 Primeira fase Alfonso Ugarte - Sporting Cristal awd
+   ESPECIAL: 1981-0259 1981-12-27 Primeira fase Alfonso Ugarte 1-1 Atlético Torino   =>  1981-0259 1981-12-27 Primeira fase Alfonso Ugarte - Atlético Torino awd
+   ESPECIAL: 1986-0047 1986-12-21 Primeira fase Hungaritos Agustinos - Defensor ANDA n/p  =>  1986-0047 1986-11-23 Primeira fase Melgar 3-0 Unión Minas 
+   ESPECIAL: 1986-0059 1987-01-18 Primeira fase Melgar 0-2 Hungaritos Agustinos   =>  1986-0059 1986-12-21 Primeira fase Hungaritos Agustinos - Defensor ANDA n/p
+   ESPECIAL: 1991-0028  Regional II Unión Minas - FBC Aurora awd  =>  1991-0028  Regional II Carlos Mannucci 3-0 Sport Pacífico 
+   SO_BASE 1968-0185 1968-01-15 Desempate do título Sporting Cristal 2-1 Juan Aurich 
+   SO_BASE 1968-0186 1969-01-15 Desempate do título Sporting Cristal 2-1 Juan Aurich 
+   SO_BASE 1975-0323 1976-02-28 Fase final Alianza Lima 1-2 Juan Aurich 
+   SO_BASE 1984-0186  Semifinal Coronel Bolognesi 2-1 Atlético Chalaco 
+   SO_ATUAL 1986-0107 1987-02-04 Fase final Sporting Cristal 4-0 UTC 
+   SO_ATUAL 1986-0108 1987-02-04 Fase final Alianza Lima 1-0 Deportivo San Agustín 
+   SO_ATUAL 1986-0109 1987-02-08 Fase final Alianza Lima 2-0 Deportivo Municipal 
+   SO_ATUAL 1986-0110 1987-02-08 Fase final Sport Boys 1-0 Sporting Cristal 
+   SO_ATUAL 1986-0111 1987-02-08 Fase final Deportivo San Agustín 2-0 UTC 
+   SO_ATUAL 1986-0112 1987-02-11 Fase final Deportivo Municipal 3-0 Sporting Cristal 
+   SO_ATUAL 1986-0113 1987-02-11 Fase final Deportivo San Agustín 2-0 Sport Boys 
+   SO_ATUAL 1986-0114 1987-02-11 Fase final Alianza Lima 1-1 UTC 
+   SO_ATUAL 1986-0115 1987-02-15 Fase final Deportivo San Agustín 2-1 Deportivo Municipal 
+   SO_ATUAL 1986-0116 1987-02-15 Fase final Sport Boys 4-2 UTC 
+   SO_ATUAL 1986-0117 1987-02-15 Fase final Alianza Lima 3-0 Sporting Cristal 
+   SO_ATUAL 1986-0118 1986-10-26 Quartas de final Alianza Lima 0-0 Hungaritos Agustinos 
+   SO_ATUAL 1986-0119 1986-10-26 Quartas de final Deportivo San Agustín 3-0 Deportivo Pucallpa 
+   SO_ATUAL 1986-0120 1986-10-26 Quartas de final Deportivo Municipal 0-0 Melgar 
+   SO_ATUAL 1986-0121 1986-10-26 Quartas de final UTC 0-0 Sporting Cristal 
+clube 2 jogos no mesmo dia: base 3, atual 3, novos 0 []
+gols base 23573 atual 23570; com '_' no atual: 0
+clubes saíram: ['Deportivo Yurimaguas']
+clubes entraram: ['Hijos de Yurimaguas']
+============================== per-2
+ED 1920 vice: '' -> 'Unión Miraflores'
+ED 1928 vice: '' -> 'Unión Estrella'
+ED 1929 vice: '' -> 'Intelectual Raymondi'
+ED 1930 vice: '' -> 'Alianza Cóndor'
+ED 1930 num_clubes: '' -> '20'
+ED 1933 num_clubes: '1' -> '18'
+ED 1933 pontos_vitoria: '2' -> '3'
+ED 1993 pontos_vitoria: '3' -> '2'
+ED 1994 vice: 'Deportivo Yurimaguas' -> 'Hijos de Yurimaguas'
+ED 1994 pontos_vitoria: '3' -> '2'
+ED 1995 vice: 'Deportivo Yurimaguas' -> 'Deportivo Zúñiga'
+ED 1995 num_clubes: '7' -> '12'
+ED 1996 vice: 'Deportivo Yurimaguas' -> 'Hijos de Yurimaguas'
+ED 1997 num_clubes: '9' -> '14'
+ED 1999 formato: '2 grupos' -> 'pontos corridos + desempate'
+ED 2001 num_clubes: '18' -> '16'
+ED 2008 vice: 'Sport Águila' -> 'Ayacucho'
+ED 2008 num_clubes: '11' -> '10'
+ED 2011 vice: 'Sport Áncash' -> 'Deportivo Coopsol'
+ED 2012 vice: 'Los Caimanes' -> 'Deportivo Coopsol'
+ED 2018 formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata'
+ED 2024 formato: '2 grupos + pontos corridos + mata-mata' -> '2 grupos + pontos corridos + 2 grupos + mata-mata'
+ED 2025 formato: '2 grupos + pontos corridos + mata-mata + desempate' -> '2 grupos + pontos corridos + mata-mata + 2 grupos + mata-mata + desempate'
+ED 2026 formato: '2 grupos + pontos corridos + mata-mata' -> '2 grupos + 3 grupos + mata-mata'
+CL 1930 linhas 0 -> 20
+CL 1930 Alianza Chorrillos: novo (19 rebaixado)
+CL 1930 Alianza Cóndor: novo (2 vice)
+CL 1930 Alianza Frigorífico: novo (1 campeao)
+CL 1930 Atlético Lusitania: novo (10 )
+CL 1930 Federico Fernandini: novo (3 )
+CL 1930 Intelectual Raymondi: novo (11 )
+CL 1930 Jesús M. Salazar: novo (14 )
+CL 1930 Jorge Chávez: novo (6 )
+CL 1930 José Olaya: novo (15 )
+CL 1930 Juventud Perú: novo (8 )
+CL 1930 Miguel Grau (Lima): novo (13 )
+CL 1930 Peruvian Boys: novo (20 rebaixado)
+CL 1930 Santa Catalina: novo (12 )
+CL 1930 Sport Inca: novo (5 )
+CL 1930 Sportivo Uruguay: novo (4 )
+CL 1930 Teniente Ruiz: novo (18 rebaixado)
+CL 1930 Unión Carbone: novo (16 )
+CL 1930 Unión Estrella: novo (7 )
+CL 1930 Unión FC: novo (17 )
+CL 1930 Unión Lazo: novo (9 )
+CL 1933 linhas 1 -> 18
+CL 1933 Alianza Cóndor: novo (9 )
+CL 1933 Intelectual Raymondi: novo (5 )
+CL 1933 Juventud Chorrillos: novo (18 rebaixado)
+CL 1933 Juventud Gloria: novo (3 )
+CL 1933 Juventud Perú: novo (15 )
+CL 1933 Juventud Soledad: novo (11 )
+CL 1933 Miguel Grau (Lima): novo (12 )
+CL 1933 Obrero Chorrillos: novo (17 rebaixado)
+CL 1933 Peruvian Boys: novo (14 )
+CL 1933 Porvenir Miraflores: novo (7 )
+CL 1933 Santa Catalina: novo (16 rebaixado)
+CL 1933 Sport Huascar: novo (10 )
+CL 1933 Sport Inca: novo (4 )
+CL 1933 Sportivo Melgar: posicao 1->2; situacao ->vice; pontos 54->43; ajuste_pontos 28->0
+CL 1933 Sportivo Uruguay: novo (6 )
+CL 1933 Unión América: novo (13 )
+CL 1933 Unión Carbone: novo (1 campeao)
+CL 1933 Unión Lazo: novo (8 )
+CL 1983 Lawn Tennis: situacao ->rebaixado
+CL 1993 Deportivo Yurimaguas: some (8 )
+CL 1993 Hijos de Yurimaguas: novo (8 )
+CL 1994 Deportivo Yurimaguas: some (2 vice)
+CL 1994 Hijos de Yurimaguas: novo (2 vice)
+CL 1995 linhas 7 -> 12
+CL 1995 Alcides Vigo: posicao 3->5
+CL 1995 América Cochahuayco: novo (10 )
+CL 1995 Deportivo Yurimaguas: some (2 vice)
+CL 1995 Deportivo Zúñiga: novo (2 vice)
+CL 1995 Guardia Republicana: novo (1 campeao)
+CL 1995 Hijos de Yurimaguas: novo (4 )
+CL 1995 Lawn Tennis: posicao 1->3
+CL 1995 Mixto Estudiantil: novo (12 rebaixado)
+CL 1995 Municipal Chorrillos: novo (11 rebaixado)
+CL 1996 Deportivo Yurimaguas: some (2 vice)
+CL 1996 Hijos de Yurimaguas: novo (2 vice)
+CL 1997 linhas 9 -> 14
+CL 1997 Ciclista Lima: novo (14 rebaixado)
+CL 1997 Defensor Lima: novo (13 rebaixado)
+CL 1997 Deportivo San Agustín: novo (11 rebaixado)
+CL 1997 Deportivo Yurimaguas: some (3 )
+CL 1997 Hijos de Yurimaguas: novo (3 )
+CL 1997 Meteor Sport Club: novo (10 )
+CL 1997 Unión Supe: novo (12 rebaixado)
+CL 1998 Deportivo Zúñiga: situacao ->rebaixado; pontos 9->8; jogos 11->10
+CL 2001 linhas 18 -> 16
+CL 2001 Deportivo Yurimaguas: some (18 )
+CL 2001 Olímpico San Luis: some (17 )
+CL 2007 Alfonso Ugarte: situacao ->rebaixado
+CL 2008 linhas 11 -> 10
+CL 2008 Ayacucho: posicao 7->2; situacao ->vice; pontos 32->50; jogos 17->27
+CL 2008 Hijos de Acosvinchos: posicao 3->4
+CL 2008 Olímpico Somos Perú: some (10 )
+CL 2008 Sport Águila: posicao 2->3; situacao vice->
+CL 2008 UTC: posicao 11->10; situacao ->rebaixado
+CL 2011 Alianza Unicachi: posicao 4->3
+CL 2011 Deportivo Coopsol: posicao 3->2; situacao ->vice
+CL 2011 Sport Áncash: posicao 2->4; situacao vice->; pontos 53->37; ajuste_pontos 0->-16
+CL 2012 Deportivo Coopsol: posicao 4->2; situacao ->vice; pontos 26->35; jogos 15->18
+CL 2012 Los Caimanes: posicao 2->3; situacao vice->; pontos 27->33; jogos 16->18
+CL 2012 Sport Áncash: posicao 3->4; pontos 26->31; ajuste_pontos 0->-4; jogos 15->18
+CL 2013 Sportivo Huracán: situacao ->rebaixado
+CL 2014 Alfonso Ugarte: situacao ->rebaixado
+CL 2014 Defensor San Alejandro: situacao ->rebaixado
+CL 2014 Pacífico FC: situacao ->rebaixado
+CL 2018 Deportivo Hualgayoc: situacao ->rebaixado
+CL 2019 Sport Victoria: situacao ->rebaixado
+CL 2024 Deportivo Moquegua: novo (14 )
+CL 2024 Deportivo Municipal: posicao 8->12; situacao ->rebaixado; pontos 26->20; ajuste_pontos 0->-3
+CL 2024 UCV Moquegua: some (15 )
+CL 2026 FC San Marcos: situacao ->rebaixado
+JOGOS 1999: 132 -> 133
+JOGOS 2012: 88 -> 90
+JOGOS 2025: 169 -> 170
+ids só base 0; só atual 4; mudou de jogo 160; perdeu data 13; ganhou 0; data trocada 120; placar 24; especial 8
+pares (temporada, clubes) com menos jogos no atual: 16
+   SUMIU? 2001 Deportivo Municipal x Deportivo Yurimaguas 1 -> 0
+   SUMIU? 2001 Olímpico San Luis x Unión Huaral 1 -> 0
+   SUMIU? 2001 América Cochahuayco x Olímpico San Luis 1 -> 0
+   SUMIU? 2001 Olímpico San Luis x Virgen de Chapi 1 -> 0
+   SUMIU? 2001 Guardia Republicana x Olímpico San Luis 1 -> 0
+   SUMIU? 2001 Deportivo Coopsol x Olímpico San Luis 1 -> 0
+   SUMIU? 2011 Universidad San Marcos 1 -> 0
+   SUMIU? 2024 Comerciantes FC x UCV Moquegua 2 -> 0
+   SUMIU? 2024 Deportivo Municipal x UCV Moquegua 2 -> 0
+   SUMIU? 2024 Santos FC (Peru) x UCV Moquegua 2 -> 0
+   SUMIU? 2024 UCV Moquegua x Universidad San Martín 4 -> 0
+   SUMIU? 2024 Binacional x UCV Moquegua 4 -> 0
+   SUMIU? 2024 Ayacucho x UCV Moquegua 2 -> 0
+   SUMIU? 2024 Academia Cantolao x UCV Moquegua 2 -> 0
+   SUMIU? 2024 Deportivo Coopsol x UCV Moquegua 2 -> 0
+   SUMIU? 2024 Carlos Stein x UCV Moquegua 2 -> 0
+   MUDOU_JOGO: 2001-0006 2001-05-05 Primeira fase Deportivo Yurimaguas 1-2 Deportivo Municipal   =>  2001-0006 2001-05-05 Primeira fase Hijos de Yurimaguas 1-2 Deportivo Municipal 
+   MUDOU_JOGO: 2001-0096 2001-08-05 Primeira fase Unión Huaral 1-1 Olímpico San Luis   =>  2001-0096 2001-08-05 Primeira fase Unión Huaral 1-1 Olímpico Somos Perú 
+   MUDOU_JOGO: 2001-0115 2001-08-25 Primeira fase Olímpico San Luis 2-2 América Cochahuayco   =>  2001-0115 2001-08-25 Primeira fase Olímpico Somos Perú 2-2 América Cochahuayco 
+   MUDOU_JOGO: 2001-0123 2001-09-01 Primeira fase Olímpico San Luis 3-1 Virgen de Chapi   =>  2001-0123 2001-09-01 Primeira fase Olímpico Somos Perú 3-1 Virgen de Chapi 
+   MUDOU_JOGO: 2001-0129 2001-09-08 Primeira fase Olímpico San Luis 1-3 Guardia Republicana   =>  2001-0129 2001-09-08 Primeira fase Olímpico Somos Perú 1-3 Guardia Republicana 
+   MUDOU_JOGO: 2001-0149 2001-09-22 Primeira fase Deportivo Coopsol 1-2 Olímpico San Luis   =>  2001-0149 2001-09-22 Primeira fase Deportivo Coopsol 1-2 Olímpico Somos Perú 
+   MUDOU_JOGO: 2011-0114  Primeira fase Universidad San Marcos 1-5 Universidad San Marcos   =>  2011-0114  Primeira fase Universidad San Marcos 1-5 Universitario de América 
+   MUDOU_JOGO: 2018-0211 2018-11-01 Quartas de final Juan Aurich 3-1 Unión Huaral   =>  2018-0211 2018-11-25 Disputa do 3º lugar Juan Aurich 2-1 Cienciano 
+   MUDOU_JOGO: 2018-0212 2018-11-01 Quartas de final Atlético Grau 1-1 Carlos Mannucci   =>  2018-0212 2018-12-02 Disputa do 3º lugar Cienciano 3-1 Juan Aurich 
+   MUDOU_JOGO: 2018-0213 2018-11-01 Quartas de final Alianza Atlético 1-1 Cienciano   =>  2018-0213 2018-11-01 Quartas de final Juan Aurich 3-1 Unión Huaral 
+   MUDOU_JOGO: 2018-0214 2018-11-04 Quartas de final Unión Huaral 2-1 Juan Aurich   =>  2018-0214 2018-11-01 Quartas de final Atlético Grau 1-1 Carlos Mannucci 
+   MUDOU_JOGO: 2018-0215 2018-11-04 Quartas de final Carlos Mannucci 5-2 Atlético Grau   =>  2018-0215 2018-11-01 Quartas de final Alianza Atlético 1-1 Cienciano 
+   MUDOU_JOGO: 2018-0216 2018-11-04 Quartas de final Cienciano 3-0 Alianza Atlético   =>  2018-0216 2018-11-04 Quartas de final Unión Huaral 2-1 Juan Aurich 
+   MUDOU_JOGO: 2018-0217 2018-11-11 Semifinal Juan Aurich 3-1 César Vallejo   =>  2018-0217 2018-11-04 Quartas de final Carlos Mannucci 5-2 Atlético Grau 
+   MUDOU_JOGO: 2018-0218 2018-11-11 Semifinal Cienciano 2-0 Carlos Mannucci   =>  2018-0218 2018-11-04 Quartas de final Cienciano 3-0 Alianza Atlético 
+   MUDOU_JOGO: 2018-0221 2018-11-25 Final Carlos Mannucci 1-1 César Vallejo   =>  2018-0221 2018-11-18 Semifinal César Vallejo 2-0 Juan Aurich 
+   MUDOU_JOGO: 2018-0222 2018-12-02 Final César Vallejo 3-1 Carlos Mannucci   =>  2018-0222 2018-11-18 Semifinal Carlos Mannucci 5-2 Cienciano 
+   MUDOU_JOGO: 2018-0223 2018-11-25 Desempate do 2º lugar Juan Aurich 2-1 Cienciano   =>  2018-0223 2018-11-25 Final Carlos Mannucci 1-1 César Vallejo 
+   MUDOU_JOGO: 2018-0224 2018-12-02 Desempate do 2º lugar Cienciano 3-1 Juan Aurich   =>  2018-0224 2018-12-02 Final César Vallejo 3-1 Carlos Mannucci 
+   MUDOU_JOGO: 2024-0002 2024-04-07 Primeira fase Comerciantes FC 2-2 UCV Moquegua   =>  2024-0002 2024-04-07 Primeira fase Comerciantes FC 2-2 Deportivo Moquegua 
+   MUDOU_JOGO: 2024-0008 2024-04-14 Primeira fase UCV Moquegua 2-0 Deportivo Municipal   =>  2024-0008 2024-04-14 Primeira fase Deportivo Moquegua 2-0 Deportivo Municipal 
+   MUDOU_JOGO: 2024-0013 2024-04-20 Primeira fase Santos FC (Peru) 1-0 UCV Moquegua   =>  2024-0013 2024-04-20 Primeira fase Santos FC (Peru) 1-0 Deportivo Moquegua 
+   MUDOU_JOGO: 2024-0019 2024-04-28 Primeira fase UCV Moquegua 1-1 Universidad San Martín   =>  2024-0019 2024-04-28 Primeira fase Deportivo Moquegua 1-1 Universidad San Martín 
+   MUDOU_JOGO: 2024-0027 2024-05-05 Primeira fase Binacional 2-0 UCV Moquegua   =>  2024-0027 2024-05-05 Primeira fase Binacional 2-0 Deportivo Moquegua 
+   MUDOU_JOGO: 2024-0036 2024-05-14 Primeira fase UCV Moquegua 0-1 Ayacucho   =>  2024-0036 2024-05-14 Primeira fase Deportivo Moquegua 0-1 Ayacucho 
+   ... +135
+   PERDEU_DATA: 2013-0106 2013-08-10 Fase única Defensor San Alejandro 7-3 Deportivo Coopsol   =>  2013-0106  Fase única Defensor San Alejandro 7-3 Deportivo Coopsol 
+   PERDEU_DATA: 2013-0107 2013-08-10 Fase única Deportivo Municipal 2-3 Atlético Torino   =>  2013-0107  Fase única Deportivo Municipal 2-3 Atlético Torino 
+   PERDEU_DATA: 2013-0108 2013-08-10 Fase única Sport Victoria 0-1 Los Caimanes   =>  2013-0108  Fase única Sport Victoria 0-1 Los Caimanes 
+   PERDEU_DATA: 2013-0109 2013-08-10 Fase única Alianza Universidad 2-1 Alfonso Ugarte   =>  2013-0109  Fase única Alianza Universidad 2-1 Alfonso Ugarte 
+   PERDEU_DATA: 2013-0110 2013-08-10 Fase única Sportivo Huracán 2-1 Atlético Minero   =>  2013-0110  Fase única Sportivo Huracán 2-1 Atlético Minero 
+   PERDEU_DATA: 2013-0111 2013-08-10 Fase única Sport Áncash 1-2 Walter Ormeño   =>  2013-0111  Fase única Sport Áncash 1-2 Walter Ormeño 
+   PERDEU_DATA: 2013-0112 2013-08-10 Fase única Alianza Cristiana 0-3 Sport Boys awd  =>  2013-0112  Fase única Alianza Cristiana 0-3 Sport Boys awd
+   PERDEU_DATA: 2022-0097 2022-07-23 Clausura Juan Aurich 0-1 Santos FC (Peru)   =>  2022-0097  Clausura Juan Aurich 0-1 Santos FC (Peru) 
+   PERDEU_DATA: 2022-0098 2022-07-23 Clausura Cusco FC 3-0 Sport Chavelines awd  =>  2022-0098  Clausura Cusco FC 3-0 Sport Chavelines awd
+   PERDEU_DATA: 2022-0099 2022-07-23 Clausura Unión Huaral 1-1 Deportivo Coopsol   =>  2022-0099  Clausura Unión Huaral 1-1 Deportivo Coopsol 
+   PERDEU_DATA: 2022-0100 2022-07-23 Clausura Comerciantes Unidos 2-1 Deportivo Llacuabamba   =>  2022-0100  Clausura Comerciantes Unidos 2-1 Deportivo Llacuabamba 
+   PERDEU_DATA: 2022-0101 2022-07-23 Clausura Alianza Universidad 2-2 Los Chankas   =>  2022-0101  Clausura Alianza Universidad 2-2 Los Chankas 
+   PERDEU_DATA: 2022-0102 2022-07-23 Clausura Unión Comercio 4-1 Pirata FC   =>  2022-0102  Clausura Unión Comercio 4-1 Pirata FC 
+   DATA: 2018-0211 2018-11-01 Quartas de final Juan Aurich 3-1 Unión Huaral   =>  2018-0211 2018-11-25 Disputa do 3º lugar Juan Aurich 2-1 Cienciano 
+   DATA: 2018-0212 2018-11-01 Quartas de final Atlético Grau 1-1 Carlos Mannucci   =>  2018-0212 2018-12-02 Disputa do 3º lugar Cienciano 3-1 Juan Aurich 
+   DATA: 2018-0214 2018-11-04 Quartas de final Unión Huaral 2-1 Juan Aurich   =>  2018-0214 2018-11-01 Quartas de final Atlético Grau 1-1 Carlos Mannucci 
+   DATA: 2018-0215 2018-11-04 Quartas de final Carlos Mannucci 5-2 Atlético Grau   =>  2018-0215 2018-11-01 Quartas de final Alianza Atlético 1-1 Cienciano 
+   DATA: 2018-0217 2018-11-11 Semifinal Juan Aurich 3-1 César Vallejo   =>  2018-0217 2018-11-04 Quartas de final Carlos Mannucci 5-2 Atlético Grau 
+   DATA: 2018-0218 2018-11-11 Semifinal Cienciano 2-0 Carlos Mannucci   =>  2018-0218 2018-11-04 Quartas de final Cienciano 3-0 Alianza Atlético 
+   DATA: 2018-0219 2018-11-18 Semifinal César Vallejo 2-0 Juan Aurich   =>  2018-0219 2018-11-11 Semifinal Juan Aurich 3-1 César Vallejo 
+   DATA: 2018-0220 2018-11-18 Semifinal Carlos Mannucci 5-2 Cienciano   =>  2018-0220 2018-11-11 Semifinal Cienciano 2-0 Carlos Mannucci 
+   DATA: 2018-0221 2018-11-25 Final Carlos Mannucci 1-1 César Vallejo   =>  2018-0221 2018-11-18 Semifinal César Vallejo 2-0 Juan Aurich 
+   DATA: 2018-0222 2018-12-02 Final César Vallejo 3-1 Carlos Mannucci   =>  2018-0222 2018-11-18 Semifinal Carlos Mannucci 5-2 Cienciano 
+   DATA: 2024-0006 2024-06-25 Primeira fase Carlos Stein 0-3 Juan Pablo II awd  =>  2024-0006 2024-04-09 Primeira fase Carlos Stein 0-3 Juan Pablo II awd
+   DATA: 2025-0100 2025-07-19 Grupo do rebaixamento Universidad San Martín 0-0 Deportivo Coopsol   =>  2025-0100 2025-07-21 Grupo do rebaixamento Pirata FC 4-1 Deportivo Llacuabamba 
+   DATA: 2025-0101 2025-07-20 Grupo do rebaixamento Bentín Tacna Heroica 2-2 Deportivo Moquegua   =>  2025-0101 2025-07-27 Grupo do rebaixamento Deportivo Llacuabamba 4-1 Universidad San Martín 
+   DATA: 2025-0102 2025-07-20 Grupo do rebaixamento Unión Comercio 2-0 Comerciantes FC   =>  2025-0102 2025-07-27 Grupo do rebaixamento Academia Cantolao 2-1 Pirata FC 
+   DATA: 2025-0103 2025-07-20 Grupo do rebaixamento ADA Jaén 0-0 FC San Marcos   =>  2025-0103 2025-08-02 Grupo do rebaixamento Deportivo Coopsol 1-0 Deportivo Llacuabamba 
+   DATA: 2025-0104 2025-07-21 Grupo do rebaixamento Pirata FC 4-1 Deportivo Llacuabamba   =>  2025-0104 2025-08-03 Grupo do rebaixamento Universidad San Martín 0-1 Academia Cantolao 
+   DATA: 2025-0105 2025-07-26 Grupo do rebaixamento FC Cajamarca 1-2 Bentín Tacna Heroica   =>  2025-0105 2025-08-08 Grupo do rebaixamento Academia Cantolao 0-0 Deportivo Coopsol 
+   DATA: 2025-0106 2025-07-26 Grupo do rebaixamento Comerciantes FC 1-1 ADA Jaén   =>  2025-0106 2025-08-11 Grupo do rebaixamento Pirata FC 1-2 Universidad San Martín 
+   DATA: 2025-0107 2025-07-26 Grupo do rebaixamento Santos FC (Peru) 0-2 Unión Comercio   =>  2025-0107 2025-08-15 Grupo do rebaixamento Deportivo Llacuabamba 4-3 Academia Cantolao 
+   DATA: 2025-0108 2025-07-27 Grupo do rebaixamento Deportivo Llacuabamba 4-1 Universidad San Martín   =>  2025-0108 2025-08-17 Grupo do rebaixamento Deportivo Coopsol 0-0 Pirata FC 
+   DATA: 2025-0109 2025-07-27 Grupo do rebaixamento Academia Cantolao 2-1 Pirata FC   =>  2025-0109 2025-08-24 Grupo do rebaixamento Deportivo Coopsol 2-4 Universidad San Martín 
+   DATA: 2025-0110 2025-07-27 Grupo do rebaixamento Carlos Mannucci 1-0 César Vallejo   =>  2025-0110 2025-08-24 Grupo do rebaixamento Deportivo Llacuabamba 2-1 Pirata FC 
+   DATA: 2025-0111 2025-08-01 Grupo do rebaixamento FC San Marcos 1-0 Comerciantes FC   =>  2025-0111 2025-08-31 Grupo do rebaixamento Universidad San Martín 2-1 Deportivo Llacuabamba 
+   DATA: 2025-0112 2025-08-02 Grupo do rebaixamento Bentín Tacna Heroica 1-0 Carlos Mannucci   =>  2025-0112 2025-09-01 Grupo do rebaixamento Pirata FC 3-1 Academia Cantolao 
+   DATA: 2025-0113 2025-08-02 Grupo do rebaixamento Deportivo Moquegua 2-0 FC Cajamarca   =>  2025-0113 2025-09-06 Grupo do rebaixamento Deportivo Llacuabamba 2-0 Deportivo Coopsol 
+   ... +95
+   PLACAR: 2011-0013  Primeira fase Atlético Torino 0-3 Hijos de Acosvinchos awd  =>  2011-0013  Primeira fase Atlético Torino - Hijos de Acosvinchos awd
+   PLACAR: 2012-0025 2012-06-09 Fase única Hijos de Acosvinchos - Deportivo Coopsol awd  =>  2012-0025 2012-06-09 Fase única Hijos de Acosvinchos 0-3 Deportivo Coopsol awd
+   PLACAR: 2012-0030 2012-06-17 Fase única Alianza Unicachi - Hijos de Acosvinchos awd  =>  2012-0030 2012-06-17 Fase única Alianza Unicachi 3-0 Hijos de Acosvinchos awd
+   PLACAR: 2012-0035 2012-06-24 Fase única Hijos de Acosvinchos - Sport Áncash awd  =>  2012-0035 2012-06-24 Fase única Hijos de Acosvinchos 0-3 Sport Áncash awd
+   PLACAR: 2012-0040 2012-07-01 Fase única Coronel Bolognesi - Hijos de Acosvinchos awd  =>  2012-0040 2012-07-01 Fase única Coronel Bolognesi 3-0 Hijos de Acosvinchos awd
+   PLACAR: 2012-0045 2012-07-08 Fase única Hijos de Acosvinchos - Pacífico FC awd  =>  2012-0045 2012-07-08 Fase única Hijos de Acosvinchos 0-3 Pacífico FC awd
+   PLACAR: 2012-0049 2012-07-15 Fase única Alianza Unicachi - Coronel Bolognesi awd  =>  2012-0049 2012-07-15 Fase única Alianza Unicachi 0-3 Coronel Bolognesi awd
+   PLACAR: 2012-0050 2012-07-15 Fase única Hijos de Acosvinchos - Alianza Universidad awd  =>  2012-0050 2012-07-15 Fase única Hijos de Acosvinchos 0-3 Alianza Universidad awd
+   PLACAR: 2012-0054 2012-07-22 Fase única Pacífico FC - Alianza Unicachi awd  =>  2012-0054 2012-07-22 Fase única Pacífico FC 3-0 Alianza Unicachi awd
+   PLACAR: 2012-0055 2012-07-22 Fase única Los Caimanes - Hijos de Acosvinchos awd  =>  2012-0055 2012-07-22 Fase única Los Caimanes 3-0 Hijos de Acosvinchos awd
+   PLACAR: 2012-0059 2012-08-05 Fase única Alianza Unicachi - Alianza Universidad awd  =>  2012-0059 2012-08-05 Fase única Alianza Unicachi 0-3 Alianza Universidad awd
+   PLACAR: 2012-0060 2012-08-05 Fase única Hijos de Acosvinchos - Atlético Torino awd  =>  2012-0060 2012-08-05 Fase única Hijos de Acosvinchos 0-3 Atlético Torino awd
+   PLACAR: 2012-0064 2012-08-29 Fase única Atlético Minero - Hijos de Acosvinchos awd  =>  2012-0064 2012-08-29 Fase única Atlético Minero 3-0 Hijos de Acosvinchos awd
+   PLACAR: 2012-0065 2012-08-29 Fase única Los Caimanes - Alianza Unicachi awd  =>  2012-0065 2012-08-29 Fase única Los Caimanes 3-0 Alianza Unicachi awd
+   PLACAR: 2012-0069 2012-08-19 Fase única Deportivo Coopsol - Hijos de Acosvinchos awd  =>  2012-0069 2012-08-19 Fase única Deportivo Coopsol 3-0 Hijos de Acosvinchos awd
+   PLACAR: 2012-0070 2012-08-19 Fase única Alianza Unicachi - Atlético Torino awd  =>  2012-0070 2012-08-19 Fase única Alianza Unicachi 0-3 Atlético Torino awd
+   PLACAR: 2012-0079 2012-09-02 Fase única Alianza Unicachi - Deportivo Coopsol awd  =>  2012-0079 2012-09-02 Fase única Alianza Unicachi 0-3 Deportivo Coopsol awd
+   PLACAR: 2012-0080 2012-09-02 Fase única Sport Áncash - Hijos de Acosvinchos awd  =>  2012-0080 2012-09-02 Fase única Sport Áncash 3-0 Hijos de Acosvinchos awd
+   PLACAR: 2012-0084 2012-09-09 Fase única Alianza Unicachi - Atlético Minero awd  =>  2012-0084 2012-09-09 Fase única Alianza Unicachi 0-3 Atlético Minero awd
+   PLACAR: 2012-0085 2012-09-09 Fase única Hijos de Acosvinchos - Coronel Bolognesi awd  =>  2012-0085 2012-09-09 Fase única Hijos de Acosvinchos 0-3 Coronel Bolognesi awd
+   PLACAR: 2013-0147 2013-09-15 Fase única Alianza Cristiana 0-3 Sport Áncash awd  =>  2013-0147 2013-09-15 Fase única Alianza Cristiana - Sport Áncash awd
+   PLACAR: 2018-0219 2018-11-18 Semifinal César Vallejo 2-0 Juan Aurich   =>  2018-0219 2018-11-11 Semifinal Juan Aurich 3-1 César Vallejo 
+   PLACAR: 2018-0220 2018-11-18 Semifinal Carlos Mannucci 5-2 Cienciano   =>  2018-0220 2018-11-11 Semifinal Cienciano 2-0 Carlos Mannucci 
+   PLACAR: 2024-0107 2024-07-15 Primeira fase Binacional 0-3 Deportivo Municipal awd  =>  2024-0107 2024-07-15 Primeira fase Binacional - Deportivo Municipal awd
+   ESPECIAL: 2026-0146 2026-09-25 Liguillas Comerciantes FC 0-1 Sport Huancayo (reservas)   =>  2026-0146 2026-09-27 Grupo do rebaixamento César Vallejo 3-0 FC San Marcos awd
+   ESPECIAL: 2026-0150 2026-09-27 Liguillas Unión Comercio 2-0 Pirata FC   =>  2026-0150 2026-10-12 Grupo do rebaixamento FC San Marcos 0-3 CNI awd
+   ESPECIAL: 2026-0152 2026-09-27 Liguillas César Vallejo 3-0 FC San Marcos awd  =>  2026-0152 2026-10-17 Grupo do rebaixamento Santos FC (Peru) 1-1 Academia Cantolao 
+   ESPECIAL: 2026-0154 2026-10-06 Liguillas Unión Minas 4-1 Unión Comercio   =>  2026-0154 2026-10-26 Grupo do rebaixamento FC San Marcos 0-3 César Vallejo awd
+   ESPECIAL: 2026-0156 2026-10-07 Liguillas Deportivo Llacuabamba 4-0 Comerciantes FC   =>  2026-0156 2026-10-31 Grupo do rebaixamento CNI 3-0 FC San Marcos awd
+   ESPECIAL: 2026-0168 2026-10-12 Liguillas FC San Marcos 0-3 CNI awd  =>  2026-0168 2026-10-08 Liguillas Bentín Tacna Heroica 0-0 Carlos Mannucci 
+   ESPECIAL: 2026-0184 2026-10-26 Liguillas FC San Marcos 0-3 César Vallejo awd  =>  2026-0184 2026-10-25 Liguillas Universidad San Martín 1-2 Carlos Mannucci 
+   ESPECIAL: 2026-0192 2026-10-31 Liguillas CNI 3-0 FC San Marcos awd  =>  2026-0192 2026-10-31 Liguillas Ayacucho 3-2 Pirata FC 
+   SO_ATUAL 1999-0133 1999-12-18 Desempate da promoção (contra a 1ª divisão) América Cochahuayco 2-2 Deportivo Pesquero 
+   SO_ATUAL 2012-0089 2012-09-16 Fase única Sport Áncash 3-0 Alianza Unicachi awd
+   SO_ATUAL 2012-0090 2012-09-16 Fase única Pacífico FC 3-0 Hijos de Acosvinchos awd
+   SO_ATUAL 2025-0170 2025-11-16 Desempate do 2º lugar Deportivo Moquegua 3-2 César Vallejo 
+clube 2 jogos no mesmo dia: base 0, atual 0, novos 0 []
+gols base 2484 atual 2484; com '_' no atual: 0
+   ART saiu ('2000', 'Jerry Tamashiro', '', '12')
+   ART saiu ('2004', 'Juan Luna', '', '18')
+   ART saiu ('2005', 'Juan Luna', '', '18')
+   ART saiu ('2006', 'Wilkin Cavero', '', '16')
+   ART entrou ('2004', 'Juan Luna', 'Olímpico Somos Perú', '18')
+   ART entrou ('2005', 'Juan Luna', 'Olímpico Somos Perú', '18')
+clubes saíram: ['Deportivo Yurimaguas', 'Olímpico San Luis', 'UCV Moquegua']
+clubes entraram: ['Alianza Cóndor', 'Atlético Lusitania', 'Deportivo Pesquero', 'Federico Fernandini', 'Intelectual Raymondi', 'Jesús M. Salazar', 'José Olaya', 'Juventud Chorrillos', 'Juventud Gloria', 'Juventud Perú', 'Juventud Soledad', 'Miguel Grau (Lima)', 'Municipal Chorrillos', 'Obrero Chorrillos', 'Peruvian Boys', 'Sport Inca', 'Unión Estrella', 'Unión FC', 'Unión Lazo', 'Unión Supe']
+============================== per-3
+ED 2012 formato: 'mata-mata + pontos corridos + mata-mata' -> 'mata-mata'
+ED 2015 formato: 'pontos corridos + mata-mata' -> 'mata-mata'
+ED 2016 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'mata-mata + pontos corridos'
+ED 2017 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'mata-mata + pontos corridos'
+ED 2018 campeao: 'Molinos El Pirata' -> 'Pirata FC'
+ED 2018 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'mata-mata + pontos corridos'
+ED 2019 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'mata-mata + pontos corridos'
+ED 2021 formato: 'pontos corridos + mata-mata' -> 'mata-mata + pontos corridos + mata-mata'
+ED 2022 formato: 'pontos corridos + mata-mata + pontos corridos' -> 'mata-mata + pontos corridos'
+ED 2023 formato: 'pontos corridos + mata-mata' -> 'mata-mata'
+ED 2024 formato: 'pontos corridos + mata-mata' -> 'mata-mata'
+CL 2007 Sport Pizarro: some (13 )
+CL 2007 Sporting Pizarro: novo (13 )
+CL 2014 Cristal Tumbes: novo (8 )
+CL 2014 Sporting Cristal de Tumbes: some (8 )
+CL 2015 Cristal Tumbes: novo (4 )
+CL 2015 Deportivo Cristal (Tumbes): some (4 )
+CL 2016 Molinos El Pirata: some (19 )
+CL 2016 Pirata FC: novo (19 )
+CL 2018 Molinos El Pirata: some (1 campeao)
+CL 2018 Pirata FC: novo (1 campeao)
+CL 2023 Deportivo Moquegua: novo (4 )
+CL 2023 UCV Moquegua: some (4 )
+CL 2025 Deportivo Municipal: situacao ->rebaixado
+CL 2025 Juventud Santo Domingo: posicao 33->34; situacao rebaixado->
+CL 2026 Corazón de León: posicao 34->36; situacao ->rebaixado; pontos 10->7
+CL 2026 José María Arguedas: situacao ->rebaixado; pontos 4->1
+JOGOS 2025: 356 -> 370
+JOGOS 2026: 367 -> 368
+ids só base 0; só atual 15; mudou de jogo 140; perdeu data 14; ganhou 0; data trocada 67; placar 6; especial 19
+pares (temporada, clubes) com menos jogos no atual: 16
+   SUMIU? 2007 Sport Pizarro x Sport Vallejo 2 -> 0
+   SUMIU? 2014 Sport Chavelines x Sporting Cristal de Tumbes 2 -> 0
+   SUMIU? 2014 Defensor La Bocana x Sporting Cristal de Tumbes 2 -> 0
+   SUMIU? 2015 Deportivo Cristal (Tumbes) x Deportivo Hualgayoc 2 -> 0
+   SUMIU? 2015 Deportivo Cristal (Tumbes) x Sport Áncash 2 -> 0
+   SUMIU? 2015 Academia Cantolao x Deportivo Cristal (Tumbes) 2 -> 0
+   SUMIU? 2016 Molinos El Pirata x Racing Club de Huamachuco 2 -> 0
+   SUMIU? 2018 Defensor Laure Sur x Molinos El Pirata 2 -> 0
+   SUMIU? 2018 Credicoop San Cristóbal x Molinos El Pirata 2 -> 0
+   SUMIU? 2018 Molinos El Pirata x Santos FC (Peru) 1 -> 0
+   SUMIU? 2018 Alianza Universidad x Molinos El Pirata 1 -> 0
+   SUMIU? 2018 Molinos El Pirata x UD Ascensión 1 -> 0
+   SUMIU? 2023 AD Tahuishco x UCV Moquegua 2 -> 0
+   SUMIU? 2023 Miguel Grau (Abancay) x UCV Moquegua 2 -> 0
+   SUMIU? 2023 Ecosem Pasco x UCV Moquegua 1 -> 0
+   SUMIU? 2023 ADA Jaén x UCV Moquegua 1 -> 0
+   MUDOU_JOGO: 2007-0003 2007-11-04 Oitavas de final Sport Pizarro 2-2 Sport Vallejo   =>  2007-0003 2007-11-04 Oitavas de final Sporting Pizarro 2-2 Sport Vallejo 
+   MUDOU_JOGO: 2007-0004 2007-11-10 Oitavas de final Sport Vallejo 1-0 Sport Pizarro   =>  2007-0004 2007-11-10 Oitavas de final Sport Vallejo 1-0 Sporting Pizarro 
+   MUDOU_JOGO: 2014-0003 2014-11-02 Oitavas de final Sport Chavelines 2-0 Sporting Cristal de Tumbes   =>  2014-0003 2014-11-02 Oitavas de final Sport Chavelines 2-0 Cristal Tumbes 
+   MUDOU_JOGO: 2014-0004 2014-11-09 Oitavas de final Sporting Cristal de Tumbes 4-1 Sport Chavelines   =>  2014-0004 2014-11-09 Oitavas de final Cristal Tumbes 4-1 Sport Chavelines 
+   MUDOU_JOGO: 2014-0017 2014-11-16 Quartas de final Defensor La Bocana 2-0 Sporting Cristal de Tumbes   =>  2014-0017 2014-11-16 Quartas de final Defensor La Bocana 2-0 Cristal Tumbes 
+   MUDOU_JOGO: 2014-0018 2014-11-23 Quartas de final Sporting Cristal de Tumbes 1-2 Defensor La Bocana   =>  2014-0018 2014-11-23 Quartas de final Cristal Tumbes 1-2 Defensor La Bocana 
+   MUDOU_JOGO: 2015-0021 2015-11-09 Oitavas de final Deportivo Hualgayoc 2-0 Deportivo Cristal (Tumbes)   =>  2015-0021 2015-11-09 Oitavas de final Deportivo Hualgayoc 2-0 Cristal Tumbes 
+   MUDOU_JOGO: 2015-0022 2015-11-15 Oitavas de final Deportivo Cristal (Tumbes) 5-1 Deportivo Hualgayoc   =>  2015-0022 2015-11-15 Oitavas de final Cristal Tumbes 5-1 Deportivo Hualgayoc 
+   MUDOU_JOGO: 2015-0037 2015-11-22 Quartas de final Sport Áncash 1-1 Deportivo Cristal (Tumbes)   =>  2015-0037 2015-11-22 Quartas de final Sport Áncash 1-1 Cristal Tumbes 
+   MUDOU_JOGO: 2015-0038 2015-11-29 Quartas de final Deportivo Cristal (Tumbes) 3-1 Sport Áncash   =>  2015-0038 2015-11-29 Quartas de final Cristal Tumbes 3-1 Sport Áncash 
+   MUDOU_JOGO: 2015-0043 2015-12-05 Semifinal Academia Cantolao 2-1 Deportivo Cristal (Tumbes)   =>  2015-0043 2015-12-05 Semifinal Academia Cantolao 2-1 Cristal Tumbes 
+   MUDOU_JOGO: 2015-0044 2015-12-08 Semifinal Deportivo Cristal (Tumbes) 2-2 Academia Cantolao   =>  2015-0044 2015-12-08 Semifinal Cristal Tumbes 2-2 Academia Cantolao 
+   MUDOU_JOGO: 2016-0005 2016-10-16 Repescagem Racing Club de Huamachuco 4-0 Molinos El Pirata   =>  2016-0005 2016-10-16 Repescagem Racing Club de Huamachuco 4-0 Pirata FC 
+   MUDOU_JOGO: 2016-0006 2016-10-23 Repescagem Molinos El Pirata 3-0 Racing Club de Huamachuco   =>  2016-0006 2016-10-23 Repescagem Pirata FC 3-0 Racing Club de Huamachuco 
+   MUDOU_JOGO: 2018-0021 2018-10-28 Oitavas de final Defensor Laure Sur 2-2 Molinos El Pirata   =>  2018-0021 2018-10-28 Oitavas de final Defensor Laure Sur 2-2 Pirata FC 
+   MUDOU_JOGO: 2018-0022 2018-11-04 Oitavas de final Molinos El Pirata 2-2 Defensor Laure Sur   =>  2018-0022 2018-11-04 Oitavas de final Pirata FC 2-2 Defensor Laure Sur 
+   MUDOU_JOGO: 2018-0035 2018-11-11 Quartas de final Credicoop San Cristóbal 3-0 Molinos El Pirata   =>  2018-0035 2018-11-11 Quartas de final Credicoop San Cristóbal 3-0 Pirata FC 
+   MUDOU_JOGO: 2018-0036 2018-11-18 Quartas de final Molinos El Pirata 5-1 Credicoop San Cristóbal   =>  2018-0036 2018-11-18 Quartas de final Pirata FC 5-1 Credicoop San Cristóbal 
+   MUDOU_JOGO: 2018-0041 2018-11-24 Fase final Molinos El Pirata 4-0 Santos FC (Peru)   =>  2018-0041 2018-11-24 Fase final Pirata FC 4-0 Santos FC (Peru) 
+   MUDOU_JOGO: 2018-0044 2018-11-28 Fase final Alianza Universidad 3-1 Molinos El Pirata   =>  2018-0044 2018-11-28 Fase final Alianza Universidad 3-1 Pirata FC 
+   MUDOU_JOGO: 2018-0046 2018-12-02 Fase final Molinos El Pirata 6-0 UD Ascensión   =>  2018-0046 2018-12-02 Fase final Pirata FC 6-0 UD Ascensión 
+   MUDOU_JOGO: 2023-0031 2023-10-15 Dezesseis avos de final UCV Moquegua 1-1 AD Tahuishco   =>  2023-0031 2023-10-15 Dezesseis avos de final Deportivo Moquegua 1-1 AD Tahuishco 
+   MUDOU_JOGO: 2023-0032 2023-10-22 Dezesseis avos de final AD Tahuishco 1-2 UCV Moquegua   =>  2023-0032 2023-10-22 Dezesseis avos de final AD Tahuishco 1-2 Deportivo Moquegua 
+   MUDOU_JOGO: 2023-0033 2023-10-29 Oitavas de final UCV Moquegua 2-1 Miguel Grau (Abancay)   =>  2023-0033 2023-10-29 Oitavas de final Deportivo Moquegua 2-1 Miguel Grau (Abancay) 
+   MUDOU_JOGO: 2023-0034 2023-11-05 Oitavas de final Miguel Grau (Abancay) 0-3 UCV Moquegua   =>  2023-0034 2023-11-05 Oitavas de final Miguel Grau (Abancay) 0-3 Deportivo Moquegua awd
+   ... +115
+   PERDEU_DATA: 2025-0293 2025-10-03 Quartas de final Unión Santo Domingo 1-0 Universitario (reservas)   =>  2025-0293  Primeira fase Rauker FC 0-3 Deportivo Ucrania awd
+   PERDEU_DATA: 2025-0294 2025-10-04 Quartas de final Alianza Lima (reservas) 0-1 CNI   =>  2025-0294  Primeira fase Rauker FC 0-3 Ucayali FC awd
+   PERDEU_DATA: 2025-0295 2025-10-05 Quartas de final José María Arguedas 2-1 Melgar (reservas)   =>  2025-0295  Primeira fase Rauker FC 0-3 Nuevo San Cristóbal awd
+   PERDEU_DATA: 2025-0296 2025-10-05 Quartas de final Nacional FBC (Mollendo) 3-0 Sport Huancayo (reservas)   =>  2025-0296  Primeira fase Rauker FC 0-3 Sport Huancayo (reservas) awd
+   PERDEU_DATA: 2025-0297 2025-10-11 Quartas de final Sport Huancayo (reservas) 4-1 Nacional FBC (Mollendo)   =>  2025-0297  Primeira fase Rauker FC 0-3 ADT (reservas) awd
+   PERDEU_DATA: 2025-0298 2025-10-12 Quartas de final Melgar (reservas) 0-0 José María Arguedas   =>  2025-0298  Primeira fase Rauker FC 0-3 Ecosem Pasco awd
+   PERDEU_DATA: 2025-0299 2025-10-12 Quartas de final CNI 1-1 Alianza Lima (reservas)   =>  2025-0299  Primeira fase Rauker FC 0-3 Deportivo Municipal Pangoa awd
+   PERDEU_DATA: 2025-0300 2025-10-13 Quartas de final Universitario (reservas) 2-0 Unión Santo Domingo   =>  2025-0300  Primeira fase Deportivo Ucrania 3-0 Rauker FC awd
+   PERDEU_DATA: 2025-0301 2025-08-15 Liguillas Melgar (reservas) 2-0 Nacional FBC (Mollendo)   =>  2025-0301  Primeira fase Ucayali FC 3-0 Rauker FC awd
+   PERDEU_DATA: 2025-0302 2025-08-16 Liguillas Deportivo Lute 2-0 Juventus FC (Huamachuco)   =>  2025-0302  Primeira fase Sport Huancayo (reservas) 3-0 Rauker FC awd
+   PERDEU_DATA: 2025-0303 2025-08-16 Liguillas Valle Sagrado FC 0-0 José María Arguedas   =>  2025-0303  Primeira fase ADT (reservas) 3-0 Rauker FC awd
+   PERDEU_DATA: 2025-0304 2025-08-17 Liguillas Unión Huaral 1-3 CNI   =>  2025-0304  Primeira fase UD Ascensión 3-0 Rauker FC awd
+   PERDEU_DATA: 2025-0305 2025-08-17 Liguillas Juventud Cautivo 2-1 Unión Santo Domingo   =>  2025-0305  Primeira fase Ecosem Pasco 3-0 Rauker FC awd
+   PERDEU_DATA: 2025-0306 2025-08-17 Liguillas Alianza Lima (reservas) 1-1 Universitario (reservas)   =>  2025-0306  Primeira fase Deportivo Municipal Pangoa 3-0 Rauker FC awd
+   DATA: 2010-0025 2010-12-05 Semifinal Unión Comercio 2-0 Deportivo Hospital   =>  2010-0025 2010-12-08 Semifinal Unión Comercio 2-0 Deportivo Hospital 
+   DATA: 2010-0026 2010-12-05 Semifinal Alianza Unicachi 3-0 ADT   =>  2010-0026 2010-12-08 Semifinal Alianza Unicachi 3-0 ADT 
+   DATA: 2010-0029 2010-12-12 Final Unión Comercio 2-0 Alianza Unicachi   =>  2010-0029 2010-12-15 Final Unión Comercio 2-0 Alianza Unicachi 
+   DATA: 2025-0307 2025-08-17 Liguillas Nuevo San Cristóbal 2-2 Deportivo Ucrania   =>  2025-0307 2025-10-03 Quartas de final Unión Santo Domingo 1-0 Universitario (reservas) 
+   DATA: 2025-0308 2025-08-18 Liguillas Sport Huancayo (reservas) 1-0 Ucayali FC   =>  2025-0308 2025-10-04 Quartas de final Alianza Lima (reservas) 0-1 CNI 
+   DATA: 2025-0309 2025-08-23 Liguillas CNI 3-0 Juventud Cautivo   =>  2025-0309 2025-10-05 Quartas de final José María Arguedas 2-1 Melgar (reservas) 
+   DATA: 2025-0310 2025-08-23 Liguillas Juventus FC (Huamachuco) 2-0 Alianza Lima (reservas)   =>  2025-0310 2025-10-05 Quartas de final Nacional FBC (Mollendo) 3-0 Sport Huancayo (reservas) 
+   DATA: 2025-0311 2025-08-24 Liguillas Unión Santo Domingo 1-3 Unión Huaral   =>  2025-0311 2025-10-11 Quartas de final Sport Huancayo (reservas) 4-1 Nacional FBC (Mollendo) 
+   DATA: 2025-0312 2025-08-24 Liguillas Universitario (reservas) 2-0 Deportivo Lute   =>  2025-0312 2025-10-12 Quartas de final Melgar (reservas) 0-0 José María Arguedas 
+   DATA: 2025-0313 2025-08-24 Liguillas Nacional FBC (Mollendo) 3-1 Nuevo San Cristóbal   =>  2025-0313 2025-10-12 Quartas de final CNI 1-1 Alianza Lima (reservas) 
+   DATA: 2025-0314 2025-08-24 Liguillas Deportivo Ucrania 0-3 Melgar (reservas)   =>  2025-0314 2025-10-13 Quartas de final Universitario (reservas) 2-0 Unión Santo Domingo 
+   DATA: 2025-0315 2025-08-24 Liguillas Ucayali FC 2-0 Valle Sagrado FC   =>  2025-0315 2025-08-15 Liguillas Melgar (reservas) 2-0 Nacional FBC (Mollendo) 
+   DATA: 2025-0316 2025-08-24 Liguillas José María Arguedas 2-3 Sport Huancayo (reservas)   =>  2025-0316 2025-08-16 Liguillas Deportivo Lute 2-0 Juventus FC (Huamachuco) 
+   DATA: 2025-0317 2025-08-30 Liguillas Unión Huaral 1-0 Juventud Cautivo   =>  2025-0317 2025-08-16 Liguillas Valle Sagrado FC 0-0 José María Arguedas 
+   DATA: 2025-0318 2025-08-30 Liguillas Juventus FC (Huamachuco) 0-1 Universitario (reservas)   =>  2025-0318 2025-08-17 Liguillas Unión Huaral 1-3 CNI 
+   DATA: 2025-0319 2025-08-30 Liguillas Melgar (reservas) 3-2 Nuevo San Cristóbal   =>  2025-0319 2025-08-17 Liguillas Juventud Cautivo 2-1 Unión Santo Domingo 
+   DATA: 2025-0320 2025-08-30 Liguillas Sport Huancayo (reservas) 1-2 Valle Sagrado FC   =>  2025-0320 2025-08-17 Liguillas Alianza Lima (reservas) 1-1 Universitario (reservas) 
+   DATA: 2025-0321 2025-08-31 Liguillas CNI 0-1 Unión Santo Domingo   =>  2025-0321 2025-08-17 Liguillas Nuevo San Cristóbal 2-2 Deportivo Ucrania 
+   DATA: 2025-0322 2025-08-31 Liguillas Deportivo Lute 1-3 Alianza Lima (reservas)   =>  2025-0322 2025-08-18 Liguillas Sport Huancayo (reservas) 1-0 Ucayali FC 
+   DATA: 2025-0323 2025-08-31 Liguillas Nacional FBC (Mollendo) 1-1 Deportivo Ucrania   =>  2025-0323 2025-08-23 Liguillas CNI 3-0 Juventud Cautivo 
+   DATA: 2025-0324 2025-08-31 Liguillas Ucayali FC 0-1 José María Arguedas   =>  2025-0324 2025-08-23 Liguillas Juventus FC (Huamachuco) 2-0 Alianza Lima (reservas) 
+   DATA: 2025-0325 2025-08-05 Liguillas Sport Huancayo (reservas) 2-0 José María Arguedas   =>  2025-0325 2025-08-24 Liguillas Unión Santo Domingo 1-3 Unión Huaral 
+   DATA: 2025-0326 2025-08-06 Liguillas Nuevo San Cristóbal 2-6 Nacional FBC (Mollendo)   =>  2025-0326 2025-08-24 Liguillas Universitario (reservas) 2-0 Deportivo Lute 
+   DATA: 2025-0327 2025-08-07 Liguillas Juventud Cautivo 2-1 CNI   =>  2025-0327 2025-08-24 Liguillas Nacional FBC (Mollendo) 3-1 Nuevo San Cristóbal 
+   DATA: 2025-0328 2025-08-07 Liguillas Unión Huaral 1-0 Unión Santo Domingo   =>  2025-0328 2025-08-24 Liguillas Deportivo Ucrania 0-3 Melgar (reservas) 
+   ... +42
+   PLACAR: 2019-0038 2019-11-03 Oitavas de final Carlos Stein 2-0 Miguel Grau (Abancay)   =>  2019-0038 2019-11-03 Oitavas de final Carlos Stein 3-0 Miguel Grau (Abancay) awd
+   PLACAR: 2019-0047 2019-10-27 Oitavas de final ADT 0-3 Deportivo Municipal Agomarca awd  =>  2019-0047 2019-10-27 Oitavas de final ADT 2-0 Deportivo Municipal Agomarca 
+   PLACAR: 2026-0085 2026-10-01 Primeira fase José María Arguedas 0-3 Corazón de León awd  =>  2026-0085 2026-10-01 Primeira fase José María Arguedas - Corazón de León awd
+   PLACAR: 2026-0238 2026-09-06 Primeira fase Corazón de León 0-3 José María Arguedas awd  =>  2026-0238 2026-09-06 Primeira fase Corazón de León - José María Arguedas awd
+   PLACAR: 2026-0365 2026-12-06 Semifinal Ecosem Pasco 2-0 Valle Sagrado FC   =>  2026-0365 2026-12-02 Semifinal Valle Sagrado FC 1-1 Ecosem Pasco 
+   PLACAR: 2026-0367 2026-12-14 Final Alianza Lima (reservas) 4-1 Ecosem Pasco   =>  2026-0367 2026-12-09 Final Ecosem Pasco 2-0 Alianza Lima (reservas) 
+   ESPECIAL: 2019-0038 2019-11-03 Oitavas de final Carlos Stein 2-0 Miguel Grau (Abancay)   =>  2019-0038 2019-11-03 Oitavas de final Carlos Stein 3-0 Miguel Grau (Abancay) awd
+   ESPECIAL: 2019-0047 2019-10-27 Oitavas de final ADT 0-3 Deportivo Municipal Agomarca awd  =>  2019-0047 2019-10-27 Oitavas de final ADT 2-0 Deportivo Municipal Agomarca 
+   ESPECIAL: 2023-0027 2023-10-15 Dezesseis avos de final Juan Pablo II 3-0 Deportivo Huracán (Peru)   =>  2023-0027 2023-10-15 Dezesseis avos de final Juan Pablo II 3-0 Deportivo Huracán (Peru) awd
+   ESPECIAL: 2023-0034 2023-11-05 Oitavas de final Miguel Grau (Abancay) 0-3 UCV Moquegua   =>  2023-0034 2023-11-05 Oitavas de final Miguel Grau (Abancay) 0-3 Deportivo Moquegua awd
+   ESPECIAL: 2025-0293 2025-10-03 Quartas de final Unión Santo Domingo 1-0 Universitario (reservas)   =>  2025-0293  Primeira fase Rauker FC 0-3 Deportivo Ucrania awd
+   ESPECIAL: 2025-0294 2025-10-04 Quartas de final Alianza Lima (reservas) 0-1 CNI   =>  2025-0294  Primeira fase Rauker FC 0-3 Ucayali FC awd
+   ESPECIAL: 2025-0295 2025-10-05 Quartas de final José María Arguedas 2-1 Melgar (reservas)   =>  2025-0295  Primeira fase Rauker FC 0-3 Nuevo San Cristóbal awd
+   ESPECIAL: 2025-0296 2025-10-05 Quartas de final Nacional FBC (Mollendo) 3-0 Sport Huancayo (reservas)   =>  2025-0296  Primeira fase Rauker FC 0-3 Sport Huancayo (reservas) awd
+   ESPECIAL: 2025-0297 2025-10-11 Quartas de final Sport Huancayo (reservas) 4-1 Nacional FBC (Mollendo)   =>  2025-0297  Primeira fase Rauker FC 0-3 ADT (reservas) awd
+   ESPECIAL: 2025-0298 2025-10-12 Quartas de final Melgar (reservas) 0-0 José María Arguedas   =>  2025-0298  Primeira fase Rauker FC 0-3 Ecosem Pasco awd
+   ESPECIAL: 2025-0299 2025-10-12 Quartas de final CNI 1-1 Alianza Lima (reservas)   =>  2025-0299  Primeira fase Rauker FC 0-3 Deportivo Municipal Pangoa awd
+   ESPECIAL: 2025-0300 2025-10-13 Quartas de final Universitario (reservas) 2-0 Unión Santo Domingo   =>  2025-0300  Primeira fase Deportivo Ucrania 3-0 Rauker FC awd
+   ESPECIAL: 2025-0301 2025-08-15 Liguillas Melgar (reservas) 2-0 Nacional FBC (Mollendo)   =>  2025-0301  Primeira fase Ucayali FC 3-0 Rauker FC awd
+   ESPECIAL: 2025-0302 2025-08-16 Liguillas Deportivo Lute 2-0 Juventus FC (Huamachuco)   =>  2025-0302  Primeira fase Sport Huancayo (reservas) 3-0 Rauker FC awd
+   ESPECIAL: 2025-0303 2025-08-16 Liguillas Valle Sagrado FC 0-0 José María Arguedas   =>  2025-0303  Primeira fase ADT (reservas) 3-0 Rauker FC awd
+   ESPECIAL: 2025-0304 2025-08-17 Liguillas Unión Huaral 1-3 CNI   =>  2025-0304  Primeira fase UD Ascensión 3-0 Rauker FC awd
+   ESPECIAL: 2025-0305 2025-08-17 Liguillas Juventud Cautivo 2-1 Unión Santo Domingo   =>  2025-0305  Primeira fase Ecosem Pasco 3-0 Rauker FC awd
+   ESPECIAL: 2025-0306 2025-08-17 Liguillas Alianza Lima (reservas) 1-1 Universitario (reservas)   =>  2025-0306  Primeira fase Deportivo Municipal Pangoa 3-0 Rauker FC awd
+   ESPECIAL: 2026-0316 2026-10-24 Liguillas Universitario (reservas) 0-1 Alianza Lima (reservas)   =>  2026-0316 2026-10-24 Liguillas Juan Aurich 0-3 Juventud Cautivo awd
+   SO_ATUAL 2025-0357 2025-09-20 Liguillas Juventus FC (Huamachuco) 3-2 Deportivo Lute 
+   SO_ATUAL 2025-0358 2025-09-20 Liguillas Universitario (reservas) 0-0 Alianza Lima (reservas) 
+   SO_ATUAL 2025-0359 2025-09-21 Liguillas Nacional FBC (Mollendo) 0-1 Melgar (reservas) 
+   SO_ATUAL 2025-0360 2025-09-21 Liguillas Deportivo Ucrania 0-2 Nuevo San Cristóbal 
+   SO_ATUAL 2025-0361 2025-09-21 Liguillas José María Arguedas 0-0 Valle Sagrado FC 
+   SO_ATUAL 2025-0362 2025-09-21 Liguillas Ucayali FC 2-1 Sport Huancayo (reservas) 
+   SO_ATUAL 2025-0363 2025-10-19 Semifinal José María Arguedas 0-1 Sport Huancayo (reservas) 
+   SO_ATUAL 2025-0364 2025-10-19 Semifinal CNI 1-0 Universitario (reservas) 
+   SO_ATUAL 2025-0365 2025-10-25 Semifinal Sport Huancayo (reservas) 2-1 José María Arguedas 
+   SO_ATUAL 2025-0366 2025-10-27 Semifinal Universitario (reservas) 0-0 CNI 
+   SO_ATUAL 2025-0367 2025-11-02 Final CNI 1-2 Sport Huancayo (reservas) 
+   SO_ATUAL 2025-0368 2025-11-08 Final Sport Huancayo (reservas) 1-1 CNI 
+   SO_ATUAL 2025-0369 2025-11-23 Desempate do acesso CNI 2-1 ANBA Perú 
+   SO_ATUAL 2025-0370 2025-11-30 Desempate do acesso ANBA Perú 2-1 CNI 
+   SO_ATUAL 2026-0368 2026-12-14 Final Alianza Lima (reservas) 4-1 Ecosem Pasco 
+clube 2 jogos no mesmo dia: base 6, atual 4, novos 0 []
+gols base 3 atual 3; com '_' no atual: 0
+clubes saíram: ['Deportivo Cristal (Tumbes)', 'Molinos El Pirata', 'Sport Pizarro', 'Sporting Cristal de Tumbes', 'UCV Moquegua']
+clubes entraram: ['Cristal Tumbes', 'Deportivo Moquegua', 'Pirata FC']
+============================== per-copa-liga
+ids só base 0; só atual 0; mudou de jogo 0; perdeu data 0; ganhou 0; data trocada 0; placar 0; especial 0
+pares (temporada, clubes) com menos jogos no atual: 0
+clube 2 jogos no mesmo dia: base 0, atual 0, novos 0 []
+gols base 2 atual 168; com '_' no atual: 0
+clubes saíram: []
+clubes entraram: []
+============================== per-copa-bicentenario
+ids só base 0; só atual 0; mudou de jogo 0; perdeu data 0; ganhou 0; data trocada 0; placar 0; especial 0
+pares (temporada, clubes) com menos jogos no atual: 0
+clube 2 jogos no mesmo dia: base 0, atual 0, novos 0 []
+gols base 219 atual 219; com '_' no atual: 0
+   ART saiu ('2019', 'Carlos Neumann', 'Sport Huancayo', '6')
+   ART entrou ('2021', 'Yorleys Mena', 'César Vallejo', '3')
+clubes saíram: []
+clubes entraram: []
+============================== per-supercopa
+ids só base 0; só atual 0; mudou de jogo 0; perdeu data 0; ganhou 0; data trocada 0; placar 0; especial 0
+pares (temporada, clubes) com menos jogos no atual: 0
+clube 2 jogos no mesmo dia: base 0, atual 0, novos 0 []
+gols base 4 atual 4; com '_' no atual: 0
+   ART saiu ('2012', 'Junior Aliberti', 'José Gálvez', '1')
+   ART saiu ('2020', 'Collazos', 'Atlético Grau', '1')
+   ART saiu ('2020', 'Lasso', 'Atlético Grau', '1')
+   ART saiu ('2020', 'Neira', 'Atlético Grau', '1')
+clubes saíram: []
+clubes entraram: []
+============================== per-torneo-inca
+ids só base 0; só atual 0; mudou de jogo 0; perdeu data 0; ganhou 0; data trocada 0; placar 0; especial 0
+pares (temporada, clubes) com menos jogos no atual: 0
+clube 2 jogos no mesmo dia: base 0, atual 0, novos 0 []
+gols base 637 atual 637; com '_' no atual: 0
+   ART saiu ('2011', 'Lenci', 'Sport Áncash', '6')
+   ART saiu ('2014', 'Luis Perea', 'Universidad San Martín', '12')
+   ART saiu ('2015', 'Lionard Pajoy', 'Unión Comercio', '7')
+   ART saiu ('2015', 'Maximiliano Giusti', 'León de Huánuco', '7')
+clubes saíram: []
+clubes entraram: []

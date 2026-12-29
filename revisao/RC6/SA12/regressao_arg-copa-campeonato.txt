@@ -1,0 +1,22 @@
+===== arg-copa-campeonato: 06582ab0 x e9465198d; edições 1 -> 1; clubes 2 -> 2
+  total jogos: 1 -> 1
+  total gols: 1 -> 1
+  total sem_data: 0 -> 0
+  total ncls: 2 -> 2
+  gols com autor: 1 -> 1; artilheiros: 1 -> 0
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  2013/14: edição SUMIU {'campeao': 'River Plate', 'vice': 'San Lorenzo', 'p1': 'River Plate', 'p2': 'San Lorenzo', 'p3': '', 'jogos': 1, 'gols': 1, 'ncls': 2, 'sem_data': 0, 'num_clubes': '2', 'rebaixados': '', 'acesso': ''}
+  2014: edição NOVA {'campeao': 'River Plate', 'vice': 'San Lorenzo', 'p1': 'River Plate', 'p2': 'San Lorenzo', 'p3': '', 'jogos': 1, 'gols': 1, 'ncls': 2, 'sem_data': 0, 'num_clubes': '2', 'rebaixados': '', 'acesso': ''}
+-- jogos: saíram 1, entraram 1, mando trocado 0
+  SAIU: 2013/14 | Final | 2014-05-24 San Lorenzo 0-1 River Plate [rsssf:arg2014:797]
+  ENTROU: 2014 | Final | 2014-05-24 San Lorenzo 0-1 River Plate [rsssf:arg2014:797]
+-- placares mudados: 0
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 0 em 0 edições
+-- partida_id: só no base 1, só no atual 1, mesmo id com outro jogo 0
+  ids só no base: 2013-14-0001
+  ids só no atual: 2014-0001
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras no atual: 0

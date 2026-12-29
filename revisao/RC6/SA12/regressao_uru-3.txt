@@ -1,0 +1,181 @@
+===== uru-3: 06582ab0 x 9b13dd49c; edições 111 -> 111; clubes 71 -> 73
+  total jogos: 2840 -> 2846
+  total gols: 8103 -> 8119
+  total sem_data: 42 -> 41
+  total ncls: 406 -> 420
+  gols com autor: 7260 -> 7278; artilheiros: 19 -> 12
+  clube SUMIU: Bolton Wanderers de Montevideo
+  clube SUMIU: Independencia
+  clube SUMIU: Última Hora de Montevideo
+  clube NOVO: Defensor Sporting
+  clube NOVO: Montevideo Olimpia
+  clube NOVO: Sayago
+  clube NOVO: Uruguayo
+  clube NOVO: Wilson
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  !! 1913: campeao: 'Independencia' -> 'Defensor Sporting'
+  !! 1915: vice: '' -> 'Liverpool de Montevideo'
+  !! 1916: vice: '' -> 'Sayago'
+  !! 1921: vice: '' -> 'Uruguayo'
+  !! 1927: vice: '' -> 'Basáñez'
+  !! 1932: campeao: 'Última Hora de Montevideo' -> 'Wilson'
+  !! 1933: campeao: 'La Luz' -> 'Montevideo Olimpia'
+  !! 1934: campeao: 'Artigas de Montevideo' -> 'Maroñas de Montevideo'
+  !! 1935: campeao: 'Bolton Wanderers de Montevideo' -> 'Miramar'
+  !! 1939: vice: '' -> 'Olivol'
+  !! 1941: vice: '' -> 'Maroñas de Montevideo'
+  !! 1942: vice: '' -> 'Olivol'
+  !! 1943: vice: '' -> 'Deportivo Juventud de Montevideo'
+  !! 1954: vice: '' -> 'Misiones'
+  !! 1959: vice: '' -> 'La Luz'
+  !! 1962: vice: '' -> 'Boston River'
+  !! 1974: vice: '' -> 'La Luz'
+  !! 1979: vice: '' -> 'El Tanque Sisley'
+  !! 1980: vice: '' -> 'Uruguay Montevideo'
+  !! 1982: vice: '' -> 'Parque del Plata'
+  !! 1989: vice: '' -> 'La Luz'
+  !! 1990: vice: '' -> 'La Luz'
+  !! 1991: vice: '' -> 'Villa Teresa'
+  !! 1992: vice: '' -> 'Villa Española'
+  !! 1993: vice: '' -> 'Juventud de Las Piedras'
+  !! 1994: vice: 'Villa Teresa' -> 'Juventud de Las Piedras'; p2: 'Villa Teresa' -> 'Juventud de Las Piedras'; p3: 'Juventud de Las Piedras' -> 'Villa Teresa'; ncls: 7 -> 10; num_clubes: '7' -> '10'
+  1998: ncls: 9 -> 8; num_clubes: '9' -> '8'
+  !! 1999: vice: 'Huracán de Paso de la Arena' -> 'Uruguay Montevideo'; p2: 'Huracán de Paso de la Arena' -> 'Uruguay Montevideo'; p3: 'Oriental de La Paz' -> 'Huracán de Paso de la Arena'; jogos: 63 -> 70; gols: 192 -> 208
+  2006: jogos: 46 -> 45; ncls: 9 -> 7; num_clubes: '9' -> '7'
+  !! 2010/11: vice: 'Platense de Montevideo' -> 'Colón de Montevideo'; p2: 'Platense de Montevideo' -> 'Colón de Montevideo'; p3: 'Montevideo City Torque' -> 'Platense de Montevideo'
+  !! 2011/12: vice: '' -> 'Canadian'; p1: '' -> 'Montevideo City Torque'; p2: '' -> 'Canadian'; p3: '' -> 'Colón de Montevideo'; ncls: 0 -> 14; num_clubes: '0' -> '14'
+  2014/15: p3: 'Potencia' -> 'Albion de Montevideo'
+  !! 2020: vice: 'Basáñez' -> 'Colón de Montevideo'; p2: 'Basáñez' -> 'Colón de Montevideo'
+  !! 2023: vice: 'Basáñez' -> 'Cooper'; p2: 'Basáñez' -> 'Cooper'; p3: 'Bella Italia' -> 'Basáñez'
+  2024: sem_data: 1 -> 0
+  !! 2025: vice: 'Durazno FC' -> 'Huracán de Paso de la Arena'; p2: 'Durazno FC' -> 'Huracán de Paso de la Arena'; p3: 'Huracán de Paso de la Arena' -> 'Bella Vista'
+  !! 2026: vice: 'Deutscher FK' -> ''; p2: 'Deutscher FK' -> 'Deportivo Colonia'; p3: 'Rampla Juniors' -> 'Bella Italia'
+-- jogos: saíram 1, entraram 7, mando trocado 0
+  SAIU: 2006 | Apertura | 2006-11-01 Huracán de Paso de la Arena 0-2 Boston River [rsssf:uru3-06:68]
+  ENTROU: 1999 | Primeira fase | 1999-08-22 Huracán de Paso de la Arena 0-0 Uruguay Montevideo [rsssf:uru3-99:82]
+  ENTROU: 1999 | Segunda fase | 1999-11-07 Huracán de Paso de la Arena 0-4 Uruguay Montevideo [rsssf:uru3-99:240]
+  ENTROU: 1999 | Primeira fase | 1999-10-17 Oriental de La Paz 0-1 Uruguay Montevideo [rsssf:uru3-99:184]
+  ENTROU: 1999 | Segunda fase | 1999-11-14 Oriental de La Paz 1-1 Uruguay Montevideo [rsssf:uru3-99:253]
+  ENTROU: 1999 | Segunda fase | 1999-10-24 Villa Teresa 5-1 Uruguay Montevideo [rsssf:uru3-99:225]
+  ENTROU: 1999 | Final | 1999-12-11 Villa Teresa 1-1 Uruguay Montevideo [rsssf:uru3-99:289]
+  ENTROU: 1999 | Final | 1999-12-19 Villa Teresa 1-0 Uruguay Montevideo [rsssf:uru3-99:294]
+-- placares mudados: 12
+  PLACAR: 2004 | Clausura | 2004-11-14 Oriental de La Paz 3-3 Mar de Fondo [rsssf:uru3-04:182]  era 1-1  pen 3-1 -> pen -
+  PLACAR: 2004 | Desempate da vaga | 2004-10-03 Oriental de La Paz 1-1 Mar de Fondo [rsssf:uru3-04:110]  era 3-3  pen - -> pen 3-1
+  PLACAR: 2006 | Apertura | 2006-10-11 Huracán de Paso de la Arena 0-2 Boston River [rsssf:uru3-06:65]  era - abd pen - -> pen -
+  PLACAR: 2014/15 | Fase final | 2015-03-22 Basáñez 0-0 Oriental de La Paz [rsssf:uru2015:1702]  era 1-2  pen - -> pen -
+  PLACAR: 2014/15 | Desempate da vaga | 2014-12-20 Basáñez 1-2 Oriental de La Paz [rsssf:uru2015:1674]  era 0-0  pen - -> pen -
+  PLACAR: 2018 | Semifinal | 2018-11-17 Bella Vista 2-4 Colón de Montevideo [rsssf:uru2018:2080]  era 1-1  pen 4-5 -> pen 4-5
+  PLACAR: 2018 | Final | 2018-11-24 Bella Vista 2-2 Colón de Montevideo [rsssf:uru2018:2089]  era 2-4  pen 4-5 -> pen -
+  PLACAR: 2018 | Desempate da vaga | 2018-11-10 Bella Vista 1-1 Colón de Montevideo [rsssf:uru2018:2046]  era 2-2  pen - -> pen 4-5
+  PLACAR: 2026 | Torneo Inicial: Final | 2026-07-11 Deutscher FK 3-1 Deportivo Colonia [rsssf:uru2026:2374]  era 0-1  pen - -> pen -
+  PLACAR: 2026 | Fase final | 2026-08-16 Deutscher FK 0-1 Deportivo Colonia [rsssf:uru2026:2498]  era 3-1  pen - -> pen -
+  PLACAR: 2026 | Torneo Inicial: Semifinal | 2026-07-05 Deutscher FK 1-1 Rampla Juniors [rsssf:uru2026:2366]  era 1-0  pen - -> pen 4-2
+  PLACAR: 2026 | Fase final | 2026-08-29 Deutscher FK 1-0 Rampla Juniors [rsssf:uru2026:2535]  era 1-1  pen 4-2 -> pen -
+-- fase/grupo mudados: 103
+  1998: 'Fase final'/'' -> 'Desempate da promoção (contra a 2ª divisão)'/'': 3
+  1998: 'Fase final'/'' -> 'Final'/'': 2
+  1999: 'Segunda fase'/'' -> 'Final'/'': 1
+  2004: 'Apertura'/'' -> 'Clausura'/'': 1
+  2004: 'Clausura'/'' -> 'Desempate da vaga'/'': 2
+  2004: 'Clausura'/'' -> 'Final'/'': 1
+  2014/15: 'Apertura'/'' -> 'Fase final'/'': 1
+  2014/15: 'Fase final'/'' -> 'Desempate da vaga'/'': 1
+  2017: 'Clausura'/'B' -> 'Clausura'/'A': 29
+  2018: 'Clausura'/'' -> 'Semifinal'/'': 1
+  2018: 'Final'/'' -> 'Desempate da vaga'/'': 1
+  2018: 'Semifinal'/'' -> 'Final'/'': 1
+  2024: 'Clausura'/'B' -> 'Clausura'/'A': 15
+  2024: 'Clausura'/'B' -> 'Clausura: Final'/'': 1
+  2024: 'Final'/'' -> 'Desempate do acesso'/'': 1
+  2024: 'Primeira fase'/'' -> 'Apertura: Final'/'': 1
+  2024: 'Primeira fase'/'' -> 'Apertura: Semifinal'/'': 2
+  2025: 'Clausura'/'B' -> 'Clausura'/'A': 21
+  2025: 'Clausura'/'B' -> 'Clausura: Final'/'': 1
+  2025: 'Primeira fase'/'' -> 'Apertura: Final'/'': 1
+  2025: 'Primeira fase'/'' -> 'Apertura: Semifinal'/'': 2
+  2026: 'Fase final'/'' -> 'Torneo Inicial: Final'/'': 1
+  2026: 'Fase final'/'' -> 'Torneo Inicial: Semifinal'/'': 1
+  2026: 'Final'/'' -> 'Fase final'/'': 1
+  2026: 'Primeira fase'/'' -> 'Primeira fase'/'A': 9
+  2026: 'Semifinal'/'' -> 'Fase final'/'': 1
+  2026: 'Semifinal'/'' -> 'Torneo Inicial: Semifinal'/'': 1
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 12 em 5 edições
+  2004 (2): 2004-10-03->2004-11-14 Oriental de La Paz x Mar de Fondo; 2004-11-14->2004-10-03 Oriental de La Paz x Mar de Fondo
+  2014/15 (2): 2014-12-20->2015-03-22 Basáñez x Oriental de La Paz; 2015-03-22->2014-12-20 Basáñez x Oriental de La Paz
+  2018 (3): 2018-11-10->2018-11-17 Bella Vista x Colón de Montevideo; 2018-11-17->2018-11-24 Bella Vista x Colón de Montevideo; 2018-11-24->2018-11-10 Bella Vista x Colón de Montevideo
+  2024 (1): -->2024-12-30 Villa Española x Central Español
+  2026 (4): 2026-08-16->2026-07-11 Deutscher FK x Deportivo Colonia; 2026-07-11->2026-08-16 Deutscher FK x Deportivo Colonia; 2026-08-29->2026-07-05 Deutscher FK x Rampla Juniors; 2026-07-05->2026-08-29 Deutscher FK x Rampla Juniors
+-- partida_id: só no base 40, só no atual 46, mesmo id com outro jogo 265
+  ID 1999-0018: 1999 La Luz x Albion de Montevideo -> 1999 Huracán de Paso de la Arena x Uruguay Montevideo
+  ID 1999-0019: 1999 Deportivo Italiano de Montevideo x Platense de Montevideo -> 1999 La Luz x Albion de Montevideo
+  ID 1999-0020: 1999 Albion de Montevideo x Boston River -> 1999 Deportivo Italiano de Montevideo x Platense de Montevideo
+  ID 1999-0021: 1999 Deportivo Italiano de Montevideo x Parque del Plata -> 1999 Albion de Montevideo x Boston River
+  ID 1999-0022: 1999 Oriental de La Paz x Villa Teresa -> 1999 Deportivo Italiano de Montevideo x Parque del Plata
+  ID 1999-0023: 1999 Uruguay Montevideo x La Luz -> 1999 Oriental de La Paz x Villa Teresa
+  ID 1999-0024: 1999 Huracán de Paso de la Arena x Platense de Montevideo -> 1999 Uruguay Montevideo x La Luz
+  ID 1999-0025: 1999 Uruguay Montevideo x Platense de Montevideo -> 1999 Huracán de Paso de la Arena x Platense de Montevideo
+  ID 1999-0026: 1999 Oriental de La Paz x Alto Perú -> 1999 Uruguay Montevideo x Platense de Montevideo
+  ID 1999-0027: 1999 Parque del Plata x Albion de Montevideo -> 1999 Oriental de La Paz x Alto Perú
+  ID 1999-0028: 1999 Huracán de Paso de la Arena x Deportivo Italiano de Montevideo -> 1999 Parque del Plata x Albion de Montevideo
+  ID 1999-0029: 1999 La Luz x Boston River -> 1999 Huracán de Paso de la Arena x Deportivo Italiano de Montevideo
+  ID 1999-0030: 1999 Deportivo Italiano de Montevideo x Uruguay Montevideo -> 1999 La Luz x Boston River
+  ID 1999-0031: 1999 Alto Perú x Platense de Montevideo -> 1999 Deportivo Italiano de Montevideo x Uruguay Montevideo
+  ID 1999-0032: 1999 Boston River x Villa Teresa -> 1999 Alto Perú x Platense de Montevideo
+  ID 1999-0033: 1999 Parque del Plata x La Luz -> 1999 Boston River x Villa Teresa
+  ID 1999-0034: 1999 Albion de Montevideo x Oriental de La Paz -> 1999 Parque del Plata x La Luz
+  ID 1999-0035: 1999 Uruguay Montevideo x Alto Perú -> 1999 Albion de Montevideo x Oriental de La Paz
+  ID 1999-0036: 1999 Oriental de La Paz x Parque del Plata -> 1999 Uruguay Montevideo x Alto Perú
+  ID 1999-0037: 1999 Deportivo Italiano de Montevideo x Boston River -> 1999 Oriental de La Paz x Parque del Plata
+  ID 1999-0038: 1999 La Luz x Huracán de Paso de la Arena -> 1999 Deportivo Italiano de Montevideo x Boston River
+  ID 1999-0039: 1999 Villa Teresa x Platense de Montevideo -> 1999 La Luz x Huracán de Paso de la Arena
+  ID 1999-0040: 1999 Albion de Montevideo x Platense de Montevideo -> 1999 Villa Teresa x Platense de Montevideo
+  ID 1999-0041: 1999 Villa Teresa x Uruguay Montevideo -> 1999 Albion de Montevideo x Platense de Montevideo
+  ID 1999-0042: 1999 La Luz x Deportivo Italiano de Montevideo -> 1999 Villa Teresa x Uruguay Montevideo
+  ID 1999-0043: 1999 Alto Perú x Huracán de Paso de la Arena -> 1999 La Luz x Deportivo Italiano de Montevideo
+  ID 1999-0044: 1999 Boston River x Oriental de La Paz -> 1999 Alto Perú x Huracán de Paso de la Arena
+  ID 1999-0045: 1999 Boston River x Platense de Montevideo -> 1999 Boston River x Oriental de La Paz
+  ID 1999-0046: 1999 Deportivo Italiano de Montevideo x Oriental de La Paz -> 1999 Boston River x Platense de Montevideo
+  ID 1999-0047: 1999 Parque del Plata x Villa Teresa -> 1999 Deportivo Italiano de Montevideo x Oriental de La Paz
+  ID 1999-0048: 1999 Huracán de Paso de la Arena x Albion de Montevideo -> 1999 Parque del Plata x Villa Teresa
+  ID 1999-0049: 1999 Alto Perú x La Luz -> 1999 Huracán de Paso de la Arena x Albion de Montevideo
+  ID 1999-0050: 1999 Albion de Montevideo x Deportivo Italiano de Montevideo -> 1999 Alto Perú x La Luz
+  ID 1999-0051: 1999 Villa Teresa x Huracán de Paso de la Arena -> 1999 Albion de Montevideo x Deportivo Italiano de Montevideo
+  ID 1999-0052: 1999 Parque del Plata x Alto Perú -> 1999 Villa Teresa x Huracán de Paso de la Arena
+  ID 1999-0053: 1999 La Luz x Platense de Montevideo -> 1999 Oriental de La Paz x Uruguay Montevideo
+  ID 1999-0054: 1999 Oriental de La Paz x Huracán de Paso de la Arena -> 1999 Parque del Plata x Alto Perú
+  ID 1999-0055: 1999 Huracán de Paso de la Arena x Villa Teresa -> 1999 La Luz x Platense de Montevideo
+  ID 1999-0056: 1999 Uruguay Montevideo x Oriental de La Paz -> 1999 Villa Teresa x Uruguay Montevideo
+  ID 1999-0057: 1999 Villa Teresa x Oriental de La Paz -> 1999 Oriental de La Paz x Huracán de Paso de la Arena
+  ID 1999-0058: 1999 Uruguay Montevideo x Villa Teresa -> 1999 Huracán de Paso de la Arena x Villa Teresa
+  ID 1999-0059: 1999 Huracán de Paso de la Arena x Oriental de La Paz -> 1999 Uruguay Montevideo x Oriental de La Paz
+  ID 1999-0060: 1999 Villa Teresa x Huracán de Paso de la Arena -> 1999 Villa Teresa x Oriental de La Paz
+  ID 1999-0061: 1999 Oriental de La Paz x Villa Teresa -> 1999 Huracán de Paso de la Arena x Uruguay Montevideo
+  ID 1999-0062: 1999 Uruguay Montevideo x Huracán de Paso de la Arena -> 1999 Uruguay Montevideo x Villa Teresa
+  ID 1999-0063: 1999 Uruguay Montevideo x Villa Teresa -> 1999 Huracán de Paso de la Arena x Oriental de La Paz
+  ID 2004-0022: 2004 Oriental de La Paz x Mar de Fondo -> 2004 Parque del Plata x Mar de Fondo
+  ID 2004-0023: 2004 Parque del Plata x Mar de Fondo -> 2004 Alto Perú x Boston River
+  ID 2004-0024: 2004 Alto Perú x Boston River -> 2004 Oriental de La Paz x Platense de Montevideo
+  ID 2004-0025: 2004 Oriental de La Paz x Platense de Montevideo -> 2004 Boston River x Parque del Plata
+  ID 2004-0026: 2004 Boston River x Parque del Plata -> 2004 Oriental de La Paz x Albion de Montevideo
+  ID 2004-0027: 2004 Oriental de La Paz x Albion de Montevideo -> 2004 Alto Perú x Platense de Montevideo
+  ID 2004-0028: 2004 Alto Perú x Platense de Montevideo -> 2004 Platense de Montevideo x Boston River
+  ID 2004-0029: 2004 Platense de Montevideo x Boston River -> 2004 Mar de Fondo x Albion de Montevideo
+  ID 2004-0030: 2004 Mar de Fondo x Albion de Montevideo -> 2004 Alto Perú x Oriental de La Paz
+  ID 2004-0031: 2004 Alto Perú x Oriental de La Paz -> 2004 Mar de Fondo x Platense de Montevideo
+  ID 2004-0032: 2004 Mar de Fondo x Platense de Montevideo -> 2004 Albion de Montevideo x Parque del Plata
+  ID 2004-0033: 2004 Albion de Montevideo x Parque del Plata -> 2004 Boston River x Oriental de La Paz
+  ID 2004-0034: 2004 Boston River x Oriental de La Paz -> 2004 Oriental de La Paz x Mar de Fondo
+  ID 2004-0035: 2004 Oriental de La Paz x Mar de Fondo -> 2004 Parque del Plata x Alto Perú
+  ... mais 205
+  ids só no base: 2006-0046, 2007-08-0001, 2007-08-0002, 2007-08-0003, 2007-08-0004, 2007-08-0005, 2007-08-0006, 2007-08-0007, 2007-08-0008, 2007-08-0009, 2007-08-0010, 2007-08-0011, 2007-08-0012, 2007-08-0013, 2007-08-0014, 2007-08-0015, 2007-08-0016, 2007-08-0017, 2007-08-0018, 2007-08-0019, 2007-08-0020, 2007-08-0021, 2007-08-0022, 2007-08-0023, 2007-08-0024, 2007-08-0025, 2007-08-0026, 2007-08-0027, 2007-08-0028, 2007-08-0029, 2007-08-0030, 2007-08-0031, 2007-08-0032, 2007-08-0033, 2007-08-0034, 2007-08-0035, 2007-08-0036, 2007-08-0037, 2007-08-0038, 2007-08-0039
+  ids só no atual: 1999-0064, 1999-0065, 1999-0066, 1999-0067, 1999-0068, 1999-0069, 1999-0070, 2007-0001, 2007-0002, 2007-0003, 2007-0004, 2007-0005, 2007-0006, 2007-0007, 2007-0008, 2007-0009, 2007-0010, 2007-0011, 2007-0012, 2007-0013, 2007-0014, 2007-0015, 2007-0016, 2007-0017, 2007-0018, 2007-0019, 2007-0020, 2007-0021, 2007-0022, 2007-0023, 2007-0024, 2007-0025, 2007-0026, 2007-0027, 2007-0028, 2007-0029, 2007-0030, 2007-0031, 2007-0032, 2007-0033
+-- clube com 2+ jogos no mesmo dia: base 2, atual 0, NOVOS 0
+-- varreduras no atual: 5
+  data fora da temporada: 1998 | Desempate da promoção (contra a 2ª divisão) | 1999-03-06 Villa Teresa 1-0 El Tanque Sisley [rsssf:uru98:1274]
+  data fora da temporada: 1998 | Desempate da promoção (contra a 2ª divisão) | 1999-03-13 El Tanque Sisley 2-1 Villa Teresa [rsssf:uru98:1278]
+  data fora da temporada: 1998 | Desempate da promoção (contra a 2ª divisão) | 1999-03-20 El Tanque Sisley 2-1 Villa Teresa [rsssf:uru98:1282]
+  data fora da temporada: 2019 | Semifinal | 2020-01-12 Rocha FC 2-1 Uruguay Montevideo [rsssf:uru2019:2094]
+  data fora da temporada: 2019 | Semifinal | 2020-01-19 Uruguay Montevideo 1-1 Rocha FC [rsssf:uru2019:2099]

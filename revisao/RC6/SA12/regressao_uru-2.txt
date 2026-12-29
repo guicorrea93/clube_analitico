@@ -1,0 +1,31 @@
+===== uru-2: 06582ab0 x 9b13dd49c; edições 119 -> 119; clubes 69 -> 69
+  total jogos: 6108 -> 6108
+  total gols: 15608 -> 15608
+  total sem_data: 2823 -> 2823
+  total ncls: 611 -> 611
+  gols com autor: 7607 -> 7607; artilheiros: 21 -> 0
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1988: p3: 'El Tanque Sisley' -> 'Sud América'
+  !! 1998: vice: 'Progreso' -> 'Frontera Rivera'; p2: 'Progreso' -> 'Frontera Rivera'
+  !! 2014/15: rebaixados: '' -> 'Cerrito'
+  !! 2015/16: rebaixados: '' -> 'Rocha FC'
+  !! 2017: rebaixados: '' -> 'Canadian, Huracán de Paso de la Arena'
+  !! 2023: rebaixados: '' -> 'Bella Vista, Potencia'
+  !! 2024: rebaixados: '' -> 'Cooper, Sud América'
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 0
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 0 em 0 edições
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras no atual: 6
+  data fora da temporada: 2023 | Semifinal | 2024-01-15 Rampla Juniors 0-0 Uruguay Montevideo [rsssf:uru2023:1880]
+  data fora da temporada: 2023 | Semifinal | 2024-01-15 Rentistas 0-0 Juventud de Las Piedras [rsssf:uru2023:1881]
+  data fora da temporada: 2023 | Semifinal | 2024-01-19 Uruguay Montevideo 0-3 Rampla Juniors [rsssf:uru2023:1884]
+  data fora da temporada: 2023 | Semifinal | 2024-01-19 Juventud de Las Piedras 2-1 Rentistas [rsssf:uru2023:1886]
+  data fora da temporada: 2023 | Final | 2024-01-23 Rampla Juniors 2-1 Juventud de Las Piedras [rsssf:uru2023:1892]
+  data fora da temporada: 2023 | Final | 2024-01-27 Juventud de Las Piedras 0-0 Rampla Juniors [rsssf:uru2023:1897]

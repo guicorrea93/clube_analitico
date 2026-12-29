@@ -1,0 +1,27 @@
+== col-1 edições no site: 101 no pacote: 101 diferenças: 6
+    ('1957', 'jogos/gols', 203, 695, '->', 211, 695)
+    ('1989', '3º', None, '->', 'Junior de Barranquilla')
+    ('1990', 'jogos/gols', 335, 752, '->', 336, 753)
+    ('1995/96', '3º', 'América de Cali', '->', 'Atlético Nacional')
+    ('1995/96', 'jogos/gols', 200, 527, '->', 455, 1216)
+    ('2000', '3º', 'Independiente Santa Fe', '->', 'Deportes Tolima')
+== col-2 edições no site: 40 no pacote: 40 diferenças: 3
+    ('1995/96', 'jogos/gols', 200, 462, '->', 201, 462)
+    ('2012', 'jogos/gols', 379, 976, '->', 380, 978)
+    ('2026-II', 'jogos/gols', 146, 320, '->', 148, 323)
+== col-copa edições no site: 21 no pacote: 21 diferenças: 1
+    ('2010', 'jogos/gols', 209, 583, '->', 210, 583)
+== ecu-1 edições no site: 68 no pacote: 68 diferenças: 3
+    ('1965', 'jogos/gols', 29, 75, '->', 33, 75)
+    ('1997', 'jogos/gols', 233, 679, '->', 234, 679)
+    ('2025', 'jogos/gols', 311, 794, '->', 312, 794)
+== ecu-2 edições no site: 76 no pacote: 76 diferenças: 7
+    ('2003', 'jogos/gols', 177, 558, '->', 180, 558)
+    ('2007', '3º', 'Aucas', '->', 'Técnico Universitario')
+    ('2010', 'jogos/gols', 264, 708, '->', 265, 708)
+    ('2015', 'jogos/gols', 263, 658, '->', 264, 660)
+    ('2019', 'jogos/gols', 179, 384, '->', 186, 404)
+    ('2020', '3º', 'Atlético Porteño', '->', 'América de Quito')
+    ('2020', 'jogos/gols', 86, 185, '->', 90, 196)
+== ecu-copa edições no site: 5 no pacote: 5 diferenças: 1
+    ('1970', 'jogos/gols', 2, 6, '->', 3, 6)

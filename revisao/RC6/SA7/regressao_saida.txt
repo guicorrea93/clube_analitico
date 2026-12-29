@@ -1,0 +1,383 @@
+
+######## chi-1: edições 109 -> 109; jogos 22586 -> 22586; linhas de classificação 1735 -> 1735
+  clubes que saíram: []
+  clubes novos: []
+  TOTAIS chi-1: {}
+
+######## chi-2: edições 89 -> 92; jogos 14187 -> 14339; linhas de classificação 1133 -> 1184
+  edições NOVAS: ['1946', '1950', '1951'] [('1946', 'Fortín Mapocho', ''), ('1950', 'Maestranza Central', 'Rangers de Talca'), ('1951', 'Soinca Bata', 'Maestranza Central')]
+  [1935] vice: '' -> 'Carlos Walker'
+  [1936] vice: '' -> 'Ferroviarios'
+  [1937] vice: '' -> 'Santiago National'
+  [1938] vice: '' -> 'Santiago National'
+  [1940] vice: '' -> 'Colo Colo (reservas)'
+  [1941] vice: '' -> 'Maestranza Central'
+  [1943] vice: '' -> 'Metropolitano de Santiago'
+         nome_oficial: 'División de Honor Amateur 1943' -> 'División de Ascenso 1943'
+  [1944] vice: '' -> 'Iberia'
+         nome_oficial: 'División de Honor Amateur 1944' -> 'División de Ascenso 1944'
+  [1945] nome_oficial: 'División de Honor Amateur 1945' -> 'División de Ascenso 1945'
+  [1947] nome_oficial: 'División de Honor Amateur 1947' -> 'División de Ascenso 1947'
+  [1948] nome_oficial: 'División de Honor Amateur 1948' -> 'División de Ascenso 1948'
+  [1949] vice: '' -> 'Maestranza Central'
+  [1954] campeao: "O'Higgins" -> "O'Higgins Braden"
+         1º: "O'Higgins" -> "O'Higgins Braden"
+         ordem mudou em 1 posições
+  [1968] rebaixados: ['Iberia'] -> []
+         ordem mudou em 5 posições
+  [1970] rebaixados: [] -> ['Municipal de Santiago']
+         ordem mudou em 6 posições
+  [1972] clubes na classificação: 15 -> 14
+         jogos (clubes+placar) que SUMIRAM: 1: Deportes Linares 1-1 Badminton
+         jogos (clubes+placar) NOVOS/trocados: 1: Deportes Linares 1-1 San Luis de Quillota
+         partida_id com OUTRO jogo: 1: 1972-0173: Deportes Linares x Badminton -> Deportes Linares x San Luis de Quillota
+  [1974] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         rebaixados: [] -> ['Coquimbo Unido']
+         jogos: 142 -> 143
+         jogos (clubes+placar) NOVOS/trocados: 1: Malleco Unido - Coquimbo Unido
+  [1976] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         3º: 'Audax Italiano' -> 'Trasandino'
+         rebaixados: ['Rangers de Talca'] -> []
+         clubes na classificação: 18 -> 16
+  [1977] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         3º: 'Cobreloa' -> 'Malleco Unido'
+         rebaixados: ['Santiago Wanderers'] -> []
+         clubes na classificação: 20 -> 18
+  [1978] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         clubes na classificação: 21 -> 19
+  [1979] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         clubes na classificação: 22 -> 20
+  [1980] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         rebaixados: ['Curicó Unido', 'Deportes Aviación', 'Independiente de Cauquenes'] -> ['Curicó Unido', 'Independiente de Cauquenes']
+         clubes na classificação: 24 -> 22
+  [1981] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         clubes na classificação: 24 -> 22
+  [1982] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         3º: 'Unión La Calera' -> 'Trasandino'
+         clubes na classificação: 24 -> 22
+  [1983] ordem mudou em 1 posições
+  [1984] vice: 'Unión Santa Cruz' -> 'Deportes Concepción'
+         formato: 'sem jogos (só a tabela final)' -> 'mata-mata'
+         2º: 'Unión Santa Cruz' -> 'Deportes Concepción'
+         rebaixados: [] -> ['Deportes Laja', 'General Velásquez', 'Iván Mayo']
+         clubes na classificação: 9 -> 18
+         jogos: 0 -> 2
+         jogos (clubes+placar) NOVOS/trocados: 2: Unión La Calera 3-0 Deportes Concepción; Deportes Concepción 2-2 Unión La Calera
+         gols: 0 -> 7
+  [1985] vice: 'Lota Schwager' -> 'Fernández Vial'
+         formato: 'sem jogos (só a tabela final)' -> 'mata-mata + desempate'
+         1º: 'Fernández Vial' -> 'Trasandino'
+         2º: 'Lota Schwager' -> 'Fernández Vial'
+         3º: 'Curicó Unido' -> 'Deportes Santa Cruz'
+         rebaixados: [] -> ['Deportes Victoria', 'Super Lo Miranda']
+         clubes na classificação: 10 -> 20
+         jogos: 0 -> 5
+         jogos (clubes+placar) NOVOS/trocados: 5: Fernández Vial 0-2 Trasandino; Trasandino 0-1 Fernández Vial; Trasandino 1-0 Fernández Vial; Super Lo Miranda 3-0 Deportes Victoria; Deportes Victoria 2-2 Super Lo Miranda
+         gols: 0 -> 11
+  [1986] vice: 'Cobreandino' -> "O'Higgins"
+         formato: 'sem jogos (só a tabela final)' -> 'mata-mata'
+         1º: "O'Higgins" -> 'Lota Schwager'
+         2º: 'Cobreandino' -> "O'Higgins"
+         3º: 'San Marcos de Arica' -> 'Coquimbo Unido'
+         clubes na classificação: 12 -> 24
+  [1987] ano_fim: '1987' -> '1988'
+         formato: 'pontos corridos + mata-mata + desempate' -> 'mata-mata + desempate'
+         3º: "O'Higgins" -> 'Regional Atacama'
+         rebaixados: ['Lota Schwager'] -> ['Deportes Laja', 'Deportes Santa Cruz', 'Iván Mayo', 'Quintero Unido', 'Soinca Bata']
+         clubes na classificação: 5 -> 28
+         partida_id com OUTRO jogo: 4: 1987-0001: O'Higgins x Regional Atacama -> Deportes La Serena x Deportes Valdivia; 1987-0002: Lota Schwager x Regional Atacama -> O'Higgins x Regional Atacama; 1987-0003: O'Higgins x Lota Schwager -> Lota Schwager x Regional Atacama
+  [1988] vice: 'Cobreandino' -> 'Unión San Felipe'
+         ano_fim: '1988' -> '1989'
+         formato: 'pontos corridos + desempate' -> 'desempate'
+         1º: 'Deportes Antofagasta' -> 'Rangers de Talca'
+         2º: 'Cobreandino' -> 'Unión San Felipe'
+         3º: 'Audax Italiano' -> 'Deportes Temuco'
+         rebaixados: [] -> ['Malleco Unido']
+         clubes na classificação: 9 -> 24
+         datas trocadas: 2: 1988-0006 Audax Italiano x Malleco Unido 1988-01-15->1989-01-15; 1988-0007 Malleco Unido x Audax Italiano 1988-01-22->1989-01-22
+         partida_id com OUTRO jogo: 5: 1988-0001: San Marcos de Arica x Deportes Temuco -> Unión San Felipe x Rangers de Talca; 1988-0002: O'Higgins x Deportes Temuco -> Rangers de Talca x Unión San Felipe; 1988-0003: O'Higgins x San Marcos de Arica -> San Marcos de Arica x Deportes Temuco
+  [1989] ano_fim: '1989' -> '1990'
+         formato: 'pontos corridos + mata-mata + desempate' -> 'mata-mata + desempate'
+         3º: 'Lota Schwager' -> 'Magallanes'
+         rebaixados: [] -> ['Unión La Calera']
+         clubes na classificação: 21 -> 24
+         datas trocadas: 4: 1989-0005 Santiago Wanderers x Unión San Felipe 1989-02-24->1990-02-24; 1989-0006 Unión La Calera x General Velásquez 1989-01-28->1990-01-28; 1989-0007 General Velásquez x Unión La Calera 1989-02-04->1990-02-04; 1989-0008 General Velásquez x Unión La Calera 1989-02-09->1990-02-09
+         partida_id com OUTRO jogo: 4: 1989-0001: Santiago Wanderers x Magallanes -> Universidad de Chile x Palestino; 1989-0002: Unión San Felipe x Magallanes -> Santiago Wanderers x Magallanes; 1989-0003: Unión San Felipe x Santiago Wanderers -> Unión San Felipe x Magallanes
+  [1990] ano_fim: '1990' -> '1991'
+         formato: 'pontos corridos + desempate' -> 'desempate'
+         3º: 'Colchagua' -> 'Rangers de Talca'
+         rebaixados: [] -> ['Curicó Unido', 'Deportes Valdivia', 'General Velásquez', 'San Luis de Quillota']
+         clubes na classificação: 26 -> 24
+         datas trocadas: 2: 1990-0009 Deportes Linares x San Marcos de Arica 1990-01-16->1991-01-16; 1990-0010 San Marcos de Arica x Deportes Linares 1990-01-19->1991-01-19
+         partida_id com OUTRO jogo: 8: 1990-0001: Everton de Viña del Mar x Naval de Talcahuano -> Coquimbo Unido x Provincial Osorno; 1990-0002: Deportes Antofagasta x Rangers de Talca -> Provincial Osorno x Coquimbo Unido; 1990-0003: Everton de Viña del Mar x Rangers de Talca -> Naval de Talcahuano x Rangers de Talca
+  [1991] formato: 'pontos corridos + mata-mata' -> 'mata-mata + desempate'
+         3º: 'Lota Schwager' -> 'Deportes Puerto Montt'
+         rebaixados: [] -> ['Cobreandino', 'Deportes Linares', 'Deportes Ovalle', 'Lozapenco', 'Ñublense']
+         clubes na classificação: 22 -> 20
+         partida_id com OUTRO jogo: 7: 1991-0001: Everton de Viña del Mar x Deportes Puerto Montt -> Deportes Temuco x Huachipato; 1991-0002: Universidad de Chile x Soinca Bata -> Everton de Viña del Mar x Deportes Puerto Montt; 1991-0003: Everton de Viña del Mar x Soinca Bata -> Universidad de Chile x Soinca Bata
+  [1993] rebaixados: [] -> ['Magallanes']
+         ordem mudou em 1 posições
+  [1994] rebaixados: [] -> ['Lota Schwager']
+         ordem mudou em 1 posições
+  [1995] rebaixados: [] -> ['Unión La Calera']
+         ordem mudou em 1 posições
+  [1996] ordem mudou em 1 posições
+  [1997 Apertura] ordem mudou em 1 posições
+  [1997 Clausura] rebaixados: [] -> ['Deportes Santa Cruz']
+         ordem mudou em 1 posições
+  [2000] jogos que PERDERAM a data: 111 (sem a nota 'data entre': 0)
+  [2001] jogos que PERDERAM a data: 233 (sem a nota 'data entre': 0)
+  [2002] formato: '2 grupos + pontos corridos + 2 grupos + pontos corridos' -> '2 grupos + pontos corridos + 2 grupos + pontos corridos + desempate'
+         jogos que PERDERAM a data: 64 (sem a nota 'data entre': 0)
+         datas trocadas: 2: 2002-0115 Fernández Vial x Deportes La Serena 2002-09-15->2002-10-16; 2002-0116 Deportes Ovalle x San Marcos de Arica 2002-09-15->2002-10-23
+         partida_id com OUTRO jogo: 114: 2002-0225: Deportes Melipilla x Deportes La Serena -> San Marcos de Arica x Lota Schwager; 2002-0226: San Marcos de Arica x Lota Schwager -> Deportes Iquique x O'Higgins; 2002-0227: Deportes Iquique x O'Higgins -> Fernández Vial x Magallanes
+  [2005] rebaixados: [] -> ['Deportes Ovalle', 'Naval de Talcahuano', 'San Marcos de Arica']
+  [2007] ordem mudou em 3 posições
+         jogos que PERDERAM a data: 5 (sem a nota 'data entre': 0)
+  [2009] ordem mudou em 8 posições
+         jogos: 270 -> 272
+         jogos (clubes+placar) NOVOS/trocados: 2: San Luis de Quillota 2-0 Coquimbo Unido; San Luis de Quillota 1-1 Naval de Talcahuano
+         datas trocadas: 2: 2009-0269 San Marcos de Arica x Palestino 2009-12-06->2009-12-02; 2009-0270 San Luis de Quillota x Curicó Unido 2009-12-06->2009-12-02
+         partida_id com OUTRO jogo: 167: 2009-0102: Deportes Melipilla x Provincial Osorno -> San Luis de Quillota x Naval de Talcahuano; 2009-0103: Lota Schwager x Unión La Calera -> Deportes Melipilla x Provincial Osorno; 2009-0104: Santiago Wanderers x Deportes Antofagasta -> Lota Schwager x Unión La Calera
+         gols: 702 -> 706
+  [2010] rebaixados: [] -> ['Provincial Osorno']
+  [2011] ordem mudou em 2 posições
+  [2013/14] rebaixados: [] -> ['Naval de Talcahuano']
+  [2014/15] rebaixados: [] -> ['Lota Schwager']
+  [2015/16] rebaixados: ['Deportes Barnechea'] -> ['Deportes Barnechea', 'Deportes Concepción']
+         ordem mudou em 7 posições
+         jogos: 236 -> 254
+         jogos (clubes+placar) NOVOS/trocados: 18: Unión San Felipe 1-1 Deportes Puerto Montt; Magallanes 3-2 Everton de Viña del Mar; Deportes La Serena 1-0 Ñublense; Deportes Barnechea 2-1 Deportes Concepción; Santiago Morning 1-0 Deportes Copiapó; Deportes Temuco 1-1 Iberia; Rangers de Talca 2-2 Coquimbo Unido; Unión San Felipe 2-0 Rangers de Talca; Deportes La Serena 2-0 Coquimbo Unido; Ñublense 1-2 Curicó Unido; Everton de Viña del Mar 1-0 Unión San Felipe; Ñublense 2-2 Deportes Temuco
+         partida_id com OUTRO jogo: 236: 2015-16-0001: Cobreloa x Curicó Unido -> Unión San Felipe x Deportes Puerto Montt; 2015-16-0002: Deportes Copiapó x Cobreloa -> Magallanes x Everton de Viña del Mar; 2015-16-0003: Ñublense x Magallanes -> Deportes La Serena x Ñublense
+         gols: 624 -> 670
+  [2016/17] 3º: 'Deportes La Serena' -> 'Coquimbo Unido'
+         ordem mudou em 9 posições
+         jogos: 190 -> 210
+         jogos (clubes+placar) NOVOS/trocados: 20: Unión San Felipe 1-0 Deportes Puerto Montt; Unión La Calera 2-0 Iberia; Santiago Morning 4-1 Deportes Puerto Montt; Cobreloa 2-1 Magallanes; Magallanes 1-0 Unión San Felipe; Coquimbo Unido 1-0 Unión La Calera; Ñublense 4-1 Deportes Valdivia; Iberia 0-2 Curicó Unido; Unión La Calera 1-1 San Marcos de Arica; Magallanes 0-0 Deportes Puerto Montt; Deportes Puerto Montt 1-0 Unión La Calera; San Marcos de Arica 3-0 Cobreloa
+         partida_id com OUTRO jogo: 182: 2016-17-0009: Ñublense x Magallanes -> Unión San Felipe x Deportes Puerto Montt; 2016-17-0010: Deportes La Serena x Coquimbo Unido -> Ñublense x Magallanes; 2016-17-0011: San Marcos de Arica x Deportes Copiapó -> Deportes La Serena x Coquimbo Unido
+         gols: 442 -> 484
+  [2017 Transición] formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + desempate'
+         3º: 'Santiago Wanderers' -> 'San Marcos de Arica'
+         rebaixados: [] -> ['Iberia']
+         clubes na classificação: 17 -> 16
+  [2018] rebaixados: [] -> ['San Marcos de Arica']
+         ordem mudou em 10 posições
+         jogos: 151 -> 248
+         jogos (clubes+placar) NOVOS/trocados: 97: Deportes Puerto Montt 1-0 Magallanes; Coquimbo Unido 2-1 Deportes Barnechea; Magallanes 3-0 Santiago Wanderers; Unión San Felipe 2-1 Deportes Melipilla; Cobresal 2-1 Deportes Puerto Montt; Rangers de Talca 0-0 Santiago Morning; Deportes Puerto Montt 2-1 Santiago Wanderers; Coquimbo Unido 1-0 Unión San Felipe; Deportes Valdivia 1-1 Deportes Barnechea; San Marcos de Arica 3-2 Ñublense; Cobreloa 3-2 Magallanes; Deportes La Serena 2-0 Cobresal
+         partida_id com OUTRO jogo: 135: 2018-0017: San Marcos de Arica x Deportes Copiapó -> Deportes Puerto Montt x Magallanes; 2018-0018: Deportes Valdivia x Cobresal -> San Marcos de Arica x Deportes Copiapó; 2018-0019: Cobreloa x Rangers de Talca -> Deportes Valdivia x Cobresal
+         gols: 383 -> 620
+  [2019] ano_fim: '2019' -> '2020'
+         formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata'
+         datas trocadas: 8: 2019-0214 Ñublense x Deportes Puerto Montt 2019-01-11->2020-01-11; 2019-0215 Deportes Barnechea x Deportes Copiapó 2019-01-11->2020-01-11; 2019-0216 Deportes Melipilla x Unión San Felipe 2019-01-12->2020-01-12; 2019-0217 Cobreloa x Deportes Temuco 2019-01-12->2020-01-12; 2019-0218 Deportes Melipilla x Deportes Copiapó 2019-01-15->2020-01-15; 2019-0219 Ñublense x Deportes Temuco 2019-01-15->2020-01-15
+  [2020] ano_fim: '2020' -> '2021'
+         rebaixados: [] -> ['Deportes Valdivia']
+         jogos: 217 -> 218
+         jogos (clubes+placar) NOVOS/trocados: 1: Deportes Melipilla 0-1 Unión San Felipe
+         datas trocadas: 7: 2020-0211 Deportes Melipilla x Deportes Puerto Montt 2020-01-20->2021-01-20; 2020-0212 Deportes Temuco x Rangers de Talca 2020-01-21->2021-01-21; 2020-0213 Deportes Puerto Montt x Deportes Melipilla 2020-01-24->2021-01-24; 2020-0214 Rangers de Talca x Deportes Temuco 2020-01-24->2021-01-24; 2020-0215 Deportes Melipilla x Rangers de Talca 2020-01-27->2021-01-27; 2020-0216 Rangers de Talca x Deportes Melipilla 2020-01-30->2021-01-30
+         gols: 548 -> 549
+  [2021] ano_fim: '2021' -> '2022'
+         formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + desempate'
+         clubes na classificação: 17 -> 16
+         jogos: 246 -> 248
+         jogos (clubes+placar) que SUMIRAM: 1: San Marcos de Arica 0-3 Deportes Barnechea
+         jogos (clubes+placar) NOVOS/trocados: 3: San Marcos de Arica - Deportes Barnechea; Deportes Copiapó 2-2 Deportes Puerto Montt; Cobreloa - San Marcos de Arica
+         partida_id com OUTRO jogo: 5: 2021-0240: Deportes Copiapó x Huachipato -> Cobreloa x San Marcos de Arica; 2021-0241: Huachipato x Deportes Copiapó -> Santiago Morning x Deportes Temuco; 2021-0242: Santiago Morning x Deportes Temuco -> Deportes Puerto Montt x Deportes Copiapó
+         gols: 603 -> 604
+  [2022] rebaixados: [] -> ['Deportes Melipilla', 'Fernández Vial']
+  [2023] formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata'
+         ordem mudou em 3 posições
+         jogos: 248 -> 252
+         jogos (clubes+placar) que SUMIRAM: 1: Deportes La Serena 0-3 Deportes Iquique
+         jogos (clubes+placar) NOVOS/trocados: 5: Deportes Iquique 3-0 Deportes Antofagasta; Santiago Wanderers 1-1 Deportes Iquique; Deportes La Serena 1-0 Deportes Temuco; Deportes La Serena - Deportes Iquique; Santiago Wanderers 1-0 Deportes Temuco
+         partida_id com OUTRO jogo: 8: 2023-0241: Deportes Antofagasta x Deportes Iquique -> Deportes La Serena x Deportes Temuco; 2023-0242: Deportes Temuco x Santiago Wanderers -> San Luis de Quillota x Deportes Antofagasta; 2023-0243: Deportes Iquique x Santiago Wanderers -> Unión San Felipe x Santiago Wanderers
+         gols: 647 -> 651
+  [2024] formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata'
+         ordem mudou em 11 posições
+         jogos (clubes+placar) que SUMIRAM: 5: Deportes Barnechea 0-3 Deportes Recoleta; Deportes La Serena 2-1 Santiago Morning; Rangers de Talca 3-0 Deportes Barnechea; Deportes Barnechea 0-3 Deportes La Serena; Santiago Wanderers 0-3 Universidad de Concepción
+         jogos (clubes+placar) NOVOS/trocados: 5: Deportes Barnechea - Deportes Recoleta; Deportes La Serena 1-0 Santiago Morning; Rangers de Talca - Deportes Barnechea; Deportes Barnechea - Deportes La Serena; Santiago Wanderers - Universidad de Concepción
+         partida_id com OUTRO jogo: 12: 2024-0241: Deportes Limache x Magallanes -> Deportes Santa Cruz x Rangers de Talca; 2024-0242: Deportes Recoleta x Rangers de Talca -> Santiago Morning x Deportes Recoleta; 2024-0243: Magallanes x Deportes Limache -> Deportes Limache x Deportes Antofagasta
+         gols: 641 -> 627
+  [2025] formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata'
+         ordem mudou em 7 posições
+         partida_id com OUTRO jogo: 12: 2025-0241: Deportes Concepción x Deportes Copiapó -> Rangers de Talca x San Marcos de Arica; 2025-0242: San Marcos de Arica x Cobreloa -> Deportes Concepción x Deportes Antofagasta; 2025-0243: Deportes Copiapó x Deportes Concepción -> Santiago Wanderers x Cobreloa
+  [2026] rebaixados: [] -> ['Rangers de Talca']
+  clubes que saíram: ['Unión Santa Cruz']
+  clubes novos: ['Carlos Walker', 'Colo Colo (reservas)', 'Fortín Mapocho', "O'Higgins Braden"]
+  cidade/região mudou: ['Deportivo Flecha: Santiago/Metropolitana -> Santiago/Metropolitana de Santiago', 'Maestranza Central: San Bernardo/Metropolitana -> San Bernardo/Metropolitana de Santiago', "Bernardo O'Higgins: Santiago/Metropolitana -> Santiago/Metropolitana de Santiago", 'Iván Mayo: / -> Villa Alemana/Valparaíso', 'Walter Müller: Santiago/Metropolitana -> Santiago/Metropolitana de Santiago']
+  TOTAIS chi-2: {'vice': 13, 'campeao': 1, 'ordem': 19, 'rebaixados': 27, 'sumiu': 8, 'entrou': 160, 'id_outro_jogo': 900, 'data_trocada': 27, 'perdeu_data': 413, 'perdeu_sem_nota': 0}
+
+######## chi-3: edições 48 -> 48; jogos 7515 -> 7564; linhas de classificação 924 -> 1061
+  [1983] formato: 'mata-mata' -> '2 grupos + pontos corridos'
+  [1984] formato: 'pontos corridos' -> '2 grupos + pontos corridos + mata-mata + desempate'
+         3º: 'Campos de Batalla' -> 'Lautaro de Buin'
+         clubes na classificação: 4 -> 22
+  [1985 Apertura] vice: 'Deportivo Peumo' -> 'Soinca Bata'
+         formato: 'pontos corridos' -> '2 grupos + pontos corridos + desempate'
+         1º: 'Campos de Batalla' -> 'Deportes Laja'
+         2º: 'Deportivo Peumo' -> 'Soinca Bata'
+         3º: '' -> 'Ñublense'
+         rebaixados: [] -> ['Deportivo Peumo']
+         clubes na classificação: 2 -> 23
+  [1985 Clausura] formato: 'pontos corridos' -> '2 grupos + mata-mata + desempate'
+         3º: 'Deportes Maipo' -> 'Colchagua'
+         rebaixados: [] -> ['San Antonio Atlético']
+         clubes na classificação: 4 -> 20
+  [1986] formato: '2 grupos' -> '2 grupos + pontos corridos'
+         clubes na classificação: 4 -> 22
+  [1987] formato: 'mata-mata' -> '2 grupos + pontos corridos'
+         rebaixados: [] -> ['Ferroviarios']
+         ordem mudou em 7 posições
+  [1988] formato: 'mata-mata' -> '2 grupos + pontos corridos'
+         ordem mudou em 11 posições
+  [1989] vice: 'Unión Santa Cruz' -> 'Deportes Santa Cruz'
+         formato: 'mata-mata' -> '3 grupos + pontos corridos'
+         2º: 'Unión Santa Cruz' -> 'Deportes Santa Cruz'
+         3º: 'Quintero Unido' -> 'Municipal Las Condes'
+         rebaixados: [] -> ['Estudiantes de Quilpué', 'Juventud Puente Alto']
+         clubes na classificação: 27 -> 28
+  [1990] vice: 'Unión Santa Cruz' -> 'Deportes Santa Cruz'
+         formato: 'mata-mata' -> '4 grupos + 2 grupos + pontos corridos'
+         2º: 'Unión Santa Cruz' -> 'Deportes Santa Cruz'
+         3º: 'Santiago Morning' -> 'Deportes Laja'
+         rebaixados: [] -> ["Juventud O'Higgins"]
+         ordem mudou em 25 posições
+  [1991] campeao: 'Unión Santa Cruz' -> 'Deportes Santa Cruz'
+         formato: 'mata-mata' -> 'pontos corridos + 2 grupos + pontos corridos'
+         1º: 'Unión Santa Cruz' -> 'Deportes Santa Cruz'
+         rebaixados: [] -> ['Comercio de Llay-Llay', 'Concón Nacional', 'Juventud Chépica']
+         ordem mudou em 25 posições
+  [1992] formato: 'mata-mata' -> '4 grupos + 2 grupos + pontos corridos'
+         rebaixados: [] -> ['Chiprodal', 'Juventud Ferro']
+         ordem mudou em 24 posições
+  [1993] formato: 'mata-mata' -> '4 grupos + 2 grupos + pontos corridos'
+         rebaixados: [] -> ['Deportes Gasco', 'Lozapenco', 'Tricolor Municipal']
+         ordem mudou em 23 posições
+  [1994] formato: 'mata-mata' -> '2 grupos + pontos corridos'
+         rebaixados: [] -> ['Defensor de Casablanca', "Juventud O'Higgins"]
+         ordem mudou em 15 posições
+  [1995] formato: 'mata-mata' -> '2 grupos + pontos corridos + 2 grupos + pontos corridos + desempate'
+         3º: 'Curicó Unido' -> 'Trasandino'
+         rebaixados: [] -> ['Deportes Maipo', 'Unión Veterana']
+         ordem mudou em 23 posições
+         jogos: 0 -> 1
+         jogos (clubes+placar) NOVOS/trocados: 1: Magallanes 3-2 General Velásquez
+         gols: 0 -> 5
+  [1996] formato: 'mata-mata' -> '3 grupos + 4 grupos + 2 grupos + pontos corridos'
+         rebaixados: [] -> ['Deportes La Unión', 'Deportes Laja', 'Iván Mayo', 'Juventud Puente Alto']
+         ordem mudou em 26 posições
+  [1997] formato: 'pontos corridos' -> '4 grupos + 2 grupos + mata-mata + pontos corridos'
+         rebaixados: [] -> ['Arsenal de Recoleta', 'Deportes Rengo', "Juventud O'Higgins"]
+         clubes na classificação: 4 -> 28
+  [1998] formato: 'mata-mata' -> '2 grupos + mata-mata'
+         3º: '' -> 'San Luis de Quillota'
+         rebaixados: [] -> ['Arturo Prat de Hualañé', 'Luis Matte Larraín']
+         clubes na classificação: 2 -> 29
+         jogos: 1 -> 2
+         jogos (clubes+placar) que SUMIRAM: 1: Deportes Barnechea 0-2 Colchagua
+         jogos (clubes+placar) NOVOS/trocados: 2: Deportes Barnechea 1-1 Colchagua; Colchagua 2-0 Deportes Barnechea
+         gols: 2 -> 4
+  [2000] formato: 'pontos corridos' -> '3 grupos'
+         3º: 'Ferroviarios' -> 'San Luis de Quillota'
+         rebaixados: [] -> ['Deportes La Ligua', 'Ferroviarios']
+         clubes na classificação: 31 -> 32
+         jogos (clubes+placar) que SUMIRAM: 11: Iberia 0-1 Ferroviarios; Ferroviarios 5-1 Deportes Lota; Unión San Vicente de Tagua Tagua 0-2 Ferroviarios; Ferroviarios - Huachipato (reservas); Ferroviarios 3-1 Huachipato (reservas); Constitución Unido 0-1 Ferroviarios; Ferroviarios 1-0 Malleco Unido; UDE Temuco 1-1 Ferroviarios; Ferroviarios 1-1 Unión Santa María; Ferroviarios 2-1 Iberia; Deportes Lota 0-2 Ferroviarios
+         jogos (clubes+placar) NOVOS/trocados: 11: Iberia 0-1 Ferroviarios de Victoria; Ferroviarios de Victoria 5-1 Deportes Lota; Unión San Vicente de Tagua Tagua 0-2 Ferroviarios de Victoria; Ferroviarios de Victoria - Huachipato (reservas); Ferroviarios de Victoria 3-1 Huachipato (reservas); Constitución Unido 0-1 Ferroviarios de Victoria; Ferroviarios de Victoria 1-0 Malleco Unido; UDE Temuco 1-1 Ferroviarios de Victoria; Ferroviarios de Victoria 1-1 Unión Santa María; Ferroviarios de Victoria 2-1 Iberia; Deportes Lota 0-2 Ferroviarios de Victoria
+         jogos que PERDERAM a data: 112 (sem a nota 'data entre': 0)
+         partida_id com OUTRO jogo: 11: 2000-0226: Iberia x Ferroviarios -> Iberia x Ferroviarios de Victoria; 2000-0230: Ferroviarios x Deportes Lota -> Ferroviarios de Victoria x Deportes Lota; 2000-0235: Unión San Vicente de Tagua Tagua x Ferroviarios -> Unión San Vicente de Tagua Tagua x Ferroviarios de Victoria
+  [2001] ordem mudou em 2 posições
+         jogos (clubes+placar) que SUMIRAM: 17: Curicó Unido 0-2 Ferroviarios; Ferroviarios 0-0 Colchagua; Malleco Unido 1-0 Ferroviarios; Ferroviarios 0-1 Iberia; Ferroviarios 1-1 General Velásquez; O'Higgins (reservas) 1-2 Ferroviarios; Ferroviarios 1-4 Constitución Unido; UDE Temuco 2-3 Ferroviarios; Ferroviarios 1-1 Lota Schwager; Deportes Santa Cruz 1-1 Ferroviarios; Ñublense 2-1 Ferroviarios; Ferroviarios 2-3 Unión San Vicente de Tagua Tagua
+         jogos (clubes+placar) NOVOS/trocados: 17: Curicó Unido 0-2 Ferroviarios de Victoria; Ferroviarios de Victoria 0-0 Colchagua; Malleco Unido 1-0 Ferroviarios de Victoria; Ferroviarios de Victoria 0-1 Iberia; Ferroviarios de Victoria 1-1 General Velásquez; O'Higgins (reservas) 1-2 Ferroviarios de Victoria; Ferroviarios de Victoria 1-4 Constitución Unido; UDE Temuco 2-3 Ferroviarios de Victoria; Ferroviarios de Victoria 1-1 Lota Schwager; Deportes Santa Cruz 1-1 Ferroviarios de Victoria; Ñublense 2-1 Ferroviarios de Victoria; Ferroviarios de Victoria 2-3 Unión San Vicente de Tagua Tagua
+         partida_id com OUTRO jogo: 17: 2001-0139: Curicó Unido x Ferroviarios -> Curicó Unido x Ferroviarios de Victoria; 2001-0143: Ferroviarios x Colchagua -> Ferroviarios de Victoria x Colchagua; 2001-0148: Malleco Unido x Ferroviarios -> Malleco Unido x Ferroviarios de Victoria
+  [2002] ordem mudou em 1 posições
+         jogos que PERDERAM a data: 47 (sem a nota 'data entre': 0)
+  [2003] 3º: 'Deportes Barnechea' -> 'Iberia'
+         ordem mudou em 16 posições
+  [2005] ordem mudou em 2 posições
+  [2007] clubes na classificação: 44 -> 43
+         jogos (clubes+placar) que SUMIRAM: 4: Arturo Prat de Hualañé 2-1 San Marcos de Arica; San Marcos de Arica 4-1 Arturo Prat de Hualañé; Municipal Alto Hospicio 2-2 Arturo Prat de Hualañé; Arturo Prat de Hualañé 2-0 Municipal Alto Hospicio
+         jogos (clubes+placar) NOVOS/trocados: 4: Municipal Alto Hospicio 2-2 Universidad Arturo Prat; Universidad Arturo Prat 2-1 San Marcos de Arica; San Marcos de Arica 4-1 Universidad Arturo Prat; Universidad Arturo Prat 2-0 Municipal Alto Hospicio
+         partida_id com OUTRO jogo: 4: 2007-0571: Arturo Prat de Hualañé x San Marcos de Arica -> Universidad Arturo Prat x San Marcos de Arica; 2007-0572: San Marcos de Arica x Arturo Prat de Hualañé -> San Marcos de Arica x Universidad Arturo Prat; 2007-0596: Municipal Alto Hospicio x Arturo Prat de Hualañé -> Municipal Alto Hospicio x Universidad Arturo Prat
+  [2008] rebaixados: [] -> ['Deportes Quilicura', 'Deportes Santa Cruz', 'Ferroviarios', 'General Velásquez', 'Juventud Puente Alto', 'Luis Matte Larraín', 'Provincial Talagante', 'Pudahuel Barrancas', 'Universidad Iberoamericana']
+         ordem mudou em 4 posições
+         jogos (clubes+placar) que SUMIRAM: 2: Deportes Barnechea 1-1 Colchagua; Deportes Valdivia 3-0 Juventud Puente Alto
+         jogos (clubes+placar) NOVOS/trocados: 2: Deportes Barnechea 1-3 Colchagua; Deportes Valdivia 5-0 Juventud Puente Alto
+         gols: 1973 -> 1977
+  [2010] rebaixados: [] -> ['Deportes Linares']
+         ordem mudou em 2 posições
+  [2011] rebaixados: [] -> ['Pudahuel Barrancas']
+  [2012] formato: 'mata-mata' -> 'pontos corridos'
+  [2013 Transición] ordem mudou em 3 posições
+         jogos: 129 -> 132
+         jogos (clubes+placar) NOVOS/trocados: 3: Colo Colo (reservas) 5-3 San Antonio Unido; Ñublense (reservas) 3-0 Unión Española (reservas); Ñublense (reservas) 4-3 Audax Italiano (reservas)
+         partida_id com OUTRO jogo: 121: 2013-transicion-0009: Deportes Valdivia x Trasandino -> Colo Colo (reservas) x San Antonio Unido; 2013-transicion-0010: Deportes Melipilla x Deportes Temuco -> Deportes Valdivia x Trasandino; 2013-transicion-0011: Deportes Puerto Montt x Audax Italiano (reservas) -> Deportes Melipilla x Deportes Temuco
+         gols: 409 -> 427
+  [2013/14] ordem mudou em 5 posições
+         jogos: 89 -> 132
+         jogos (clubes+placar) que SUMIRAM: 10: Trasandino 58-2 Deportes Linares; Audax Italiano (reservas) 58-2 Deportes Melipilla; Deportes Linares 17-0 Ñublense (reservas); Deportes Valdivia 58-2 Iberia; San Antonio Unido 58-2 Ñublense (reservas); Deportes Valdivia 58-2 Malleco Unido; Iberia 58-2 Deportes Puerto Montt; Unión Española (reservas) 58-2 Deportes Melipilla; Colo Colo (reservas) 58-2 Deportes Linares; Audax Italiano (reservas) 58-2 Trasandino
+         jogos (clubes+placar) NOVOS/trocados: 53: Colo Colo (reservas) 1-1 Deportes Melipilla; Deportes Linares 1-3 Audax Italiano (reservas); Deportes Melipilla 0-0 Malleco Unido; Ñublense (reservas) 0-1 Colo Colo (reservas); Iberia 3-2 San Antonio Unido; Ñublense (reservas) 1-4 Malleco Unido; San Antonio Unido 3-0 Deportes Valdivia; Deportes Puerto Montt 3-2 Unión Española (reservas); Iberia 4-2 Colo Colo (reservas); Trasandino 3-2 Deportes Linares; Audax Italiano (reservas) 1-1 Deportes Melipilla; Deportes Linares 0-0 Ñublense (reservas)
+         partida_id com OUTRO jogo: 84: 2013-14-0006: Deportes Valdivia x Deportes Puerto Montt -> Colo Colo (reservas) x Deportes Melipilla; 2013-14-0007: Unión Española (reservas) x Trasandino -> Deportes Linares x Audax Italiano (reservas); 2013-14-0008: Trasandino x Deportes Linares -> Deportes Valdivia x Deportes Puerto Montt
+         gols: 816 -> 436
+  [2014/15] rebaixados: [] -> ['Deportivo Maipo Quilicura']
+  [2015/16] rebaixados: [] -> ['Deportes Linares', 'Deportes Ovalle', 'Municipal Mejillones']
+         ordem mudou em 3 posições
+         partida_id com OUTRO jogo: 72: 2015-16-0157: Naval de Talcahuano x Deportes Valdivia -> Municipal Mejillones x Deportes Ovalle; 2015-16-0158: San Antonio Unido x Deportes Santa Cruz -> Lota Schwager x Malleco Unido; 2015-16-0159: Trasandino x Municipal La Pintana -> Colchagua x Deportes Melipilla
+  [2016/17] rebaixados: [] -> ['Lota Schwager', 'Trasandino']
+  [2017 Transición] formato: 'pontos corridos + mata-mata' -> 'pontos corridos + desempate'
+         3º: 'Deportes Melipilla' -> 'Deportes Santa Cruz'
+         rebaixados: [] -> ['Provincial Osorno']
+         ordem mudou em 6 posições
+  [2018] 3º: 'Iberia' -> 'Independiente de Cauquenes'
+         rebaixados: [] -> ['Malleco Unido']
+         ordem mudou em 6 posições
+  [2019] ordem mudou em 5 posições
+  [2020] rebaixados: [] -> ['Deportes Linares', 'Deportes Vallenar']
+         ordem mudou em 2 posições
+         datas trocadas: 6: 2020-0127 Colchagua x Fernández Vial 2020-02-12->2021-02-12; 2020-0128 Lautaro de Buin x Iberia 2020-02-12->2021-02-12; 2020-0129 San Antonio Unido x Deportes Recoleta 2020-02-12->2021-02-12; 2020-0130 Deportes Colina x Deportes Linares 2020-02-13->2021-02-13; 2020-0131 Deportes Concepción x Deportes Vallenar 2020-02-13->2021-02-13; 2020-0132 Independiente de Cauquenes x General Velásquez 2020-02-13->2021-02-13
+  [2021] rebaixados: [] -> ['Colchagua', 'Deportes Colina']
+         ordem mudou em 2 posições
+         jogos (clubes+placar) que SUMIRAM: 1: Lautaro de Buin 1-1 General Velásquez
+         jogos (clubes+placar) NOVOS/trocados: 1: Lautaro de Buin 3-3 General Velásquez
+         gols: 357 -> 361
+  [2022] rebaixados: [] -> ['Independiente de Cauquenes', 'Rodelindo Román']
+         ordem mudou em 2 posições
+         jogos (clubes+placar) que SUMIRAM: 1: General Velásquez 3-0 Deportes Limache
+         jogos (clubes+placar) NOVOS/trocados: 1: General Velásquez 0-3 Deportes Limache
+  [2023] rebaixados: [] -> ['Deportes Valdivia', 'Iberia']
+  [2024] formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         rebaixados: [] -> ['Fernández Vial', 'Lautaro de Buin']
+         jogos: 182 -> 183
+         jogos (clubes+placar) NOVOS/trocados: 1: Deportes Melipilla 0-0 Deportes Concepción
+  [2025] 3º: 'Deportes Melipilla' -> 'Brujas de Salamanca'
+         rebaixados: [] -> ['Deportes Melipilla', 'San Antonio Unido']
+         ordem mudou em 10 posições
+  [2026] vice: 'General Velásquez' -> 'Colchagua'
+         formato: 'pontos corridos' -> 'pontos corridos + desempate'
+         2º: 'General Velásquez' -> 'Colchagua'
+         3º: '' -> 'Deportes Linares'
+         rebaixados: [] -> ['Real San Joaquín', 'Santiago City', 'Santiago Morning']
+         clubes na classificação: 2 -> 14
+  clubes que saíram: ['Arturo Prat de Punta Arenas', 'Deportes Los Andes', 'Unión Santa Cruz']
+  clubes novos: ['Arsenal de Recoleta', 'Arturo Prat de Hualañé', 'Atlético Colina', 'Chilectra', 'Deportivo Polpaico', 'Ferroviarios de Victoria', 'Juventud 2000', 'Malloco Atlético']
+  cidade/região mudou: ['Iván Mayo: / -> Villa Alemana/Valparaíso']
+  TOTAIS chi-3: {'vice': 4, 'rebaixados': 29, 'ordem': 25, 'campeao': 1, 'entrou': 96, 'sumiu': 47, 'perdeu_data': 159, 'perdeu_sem_nota': 0, 'id_outro_jogo': 309, 'data_trocada': 6}
+
+######## chi-copa: edições 45 -> 45; jogos 4199 -> 4199; linhas de classificação 1473 -> 1473
+  [1992] ordem mudou em 1 posições
+  [1993] ordem mudou em 1 posições
+  [1994] ordem mudou em 1 posições
+  [2010] jogos que PERDERAM a data: 3 (sem a nota 'data entre': 0)
+  [2016] jogos que PERDERAM a data: 1 (sem a nota 'data entre': 0)
+         datas trocadas: 1: 2016-0002 Coquimbo Unido x Palestino 2016-07-08->2016-07-09
+  clubes que saíram: ['Unión Santa Cruz']
+  clubes novos: []
+  TOTAIS chi-copa: {'ordem': 3, 'perdeu_data': 4, 'perdeu_sem_nota': 0, 'data_trocada': 1}
+
+######## chi-copa-liga: edições 1 -> 1; jogos 53 -> 53; linhas de classificação 16 -> 16
+  clubes que saíram: []
+  clubes novos: []
+  TOTAIS chi-copa-liga: {}
+
+######## chi-supercopa: edições 14 -> 14; jogos 16 -> 16; linhas de classificação 30 -> 30
+  clubes que saíram: []
+  clubes novos: []
+  TOTAIS chi-supercopa: {}

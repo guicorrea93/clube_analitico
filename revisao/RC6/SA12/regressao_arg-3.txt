@@ -1,0 +1,33 @@
+===== arg-3: 06582ab0 x c91955e24; edições 140 -> 140; clubes 120 -> 120
+  total jogos: 14341 -> 14341
+  total gols: 31884 -> 31884
+  total sem_data: 37 -> 194
+  total ncls: 821 -> 821
+  gols com autor: 146 -> 146; artilheiros: 3 -> 3
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1988/89: p3: 'Deportivo Laferrere' -> 'Central Córdoba de Rosario'
+  1998/99: sem_data: 0 -> 100
+  1999/00: sem_data: 0 -> 57
+  !! 2012/13: rebaixados: '' -> 'Central Córdoba de Rosario, San Telmo'
+  !! 2026: rebaixados: '' -> 'Ituzaingó, UAI Urquiza'
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 2
+  PLACAR: 1995/96 | Clausura | 1996-05-11 Colegiales - awd Defensores de Belgrano [rsssf:arg3-96:664]  era 0-0  pen - -> pen -
+  PLACAR: 2017/18 | Primeira fase | 2017-09-04 Atlanta 1-0 awd Colegiales [rsssf:arg2018:1638]  era 1-0  pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 157; por edição: 1998/99 (100), 1999/00 (57)
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 20 em 8 edições
+  1986/87 (1): 1987-02-11->1986-12-13 Sportivo Dock Sud x Quilmes
+  1987/88 (1): 1988-01-27->1987-12-12 Deportivo Laferrere x Villa Dálmine
+  1989/90 (7): 1990-02-27->1990-02-24 Argentino de Quilmes x Almagro; 1990-02-27->1990-02-24 Arsenal de Sarandí x Deportivo Morón; 1990-04-09->1990-04-07 Atlanta x Deportivo Laferrere; 1990-02-20->1990-02-17 Defensores de Belgrano x San Miguel (Argentina); 1990-04-09->1990-04-07 El Porvenir x Almagro; 1990-04-09->1990-04-07 Estudiantes de Buenos Aires x Arsenal de Sarandí; 1990-02-07->1989-12-02 Temperley x Atlanta
+  1992/93 (3): 1992-11-16->1992-11-14 Comunicaciones (Argentina) x Luján; 1992-11-16->1992-11-14 Los Andes x Sarmiento; 1992-11-25->1992-10-10 Tigre x Atlanta
+  1993/94 (5): 1993-10-19->1993-10-16 Argentino de Quilmes x Defensores de Cambaceres; 1993-10-19->1993-10-16 Atlanta x Estudiantes de Buenos Aires; 1993-10-27->1993-10-16 Chacarita Juniors x Los Andes; 1993-10-19->1993-10-16 Colegiales x Villa Dálmine; 1993-10-19->1993-10-16 Sportivo Dock Sud x Defensa y Justicia
+  1994/95 (1): 1995-02-08->1994-12-17 Argentino de Rosario x Defensores Unidos
+  2011/12 (1): 2012-03-14->2012-03-03 Nueva Chicago x Sportivo Acassuso
+  2019/20 (1): 2019-11-29->2020-11-29 Sportivo Acassuso x Argentino de Quilmes
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 1, atual 1, NOVOS 0
+-- varreduras no atual: 0

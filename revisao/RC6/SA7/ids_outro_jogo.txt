@@ -1,0 +1,954 @@
+partida_id que passaram a ser OUTRO jogo (06582ab0 -> atual), já descontadas as trocas de nome D-198/D-200/Los Andes/Ferroviarios de Victoria/Arturo Prat
+
+## chi-1: 0 ids com outro jogo; ids novos 0; por temporada {}
+
+## chi-2: 727 ids com outro jogo; ids novos 152; por temporada {'1987': 2, '1988': 4, '1989': 2, '1990': 4, '1991': 5, '2002': 101, '2009': 151, '2015/16': 175, '2016/17': 155, '2018': 110, '2021': 5, '2023': 5, '2024': 2, '2025': 6}
+  1987-0001 O'Higgins x Regional Atacama -> Deportes La Serena x Deportes Valdivia
+  1987-0004 Deportes La Serena x Deportes Valdivia -> O'Higgins x Lota Schwager
+  1988-0001 San Marcos de Arica x Deportes Temuco -> Unión San Felipe x Rangers de Talca
+  1988-0002 O'Higgins x Deportes Temuco -> Rangers de Talca x Unión San Felipe
+  1988-0004 Unión San Felipe x Rangers de Talca -> O'Higgins x Deportes Temuco
+  1988-0005 Rangers de Talca x Unión San Felipe -> O'Higgins x San Marcos de Arica
+  1989-0001 Santiago Wanderers x Magallanes -> Universidad de Chile x Palestino
+  1989-0004 Universidad de Chile x Palestino -> Unión San Felipe x Santiago Wanderers
+  1990-0001 Everton de Viña del Mar x Naval de Talcahuano -> Coquimbo Unido x Provincial Osorno
+  1990-0002 Deportes Antofagasta x Rangers de Talca -> Provincial Osorno x Coquimbo Unido
+  1990-0005 Coquimbo Unido x Provincial Osorno -> Everton de Viña del Mar x Naval de Talcahuano
+  1990-0006 Provincial Osorno x Coquimbo Unido -> Deportes Antofagasta x Rangers de Talca
+  1991-0001 Everton de Viña del Mar x Deportes Puerto Montt -> Deportes Temuco x Huachipato
+  1991-0002 Universidad de Chile x Soinca Bata -> Everton de Viña del Mar x Deportes Puerto Montt
+  1991-0004 Universidad de Chile x Deportes Puerto Montt -> Everton de Viña del Mar x Soinca Bata
+  1991-0006 Everton de Viña del Mar x Universidad de Chile -> Deportes Puerto Montt x Soinca Bata
+  1991-0007 Deportes Temuco x Huachipato -> Everton de Viña del Mar x Universidad de Chile
+  2002-0225 Deportes Melipilla x Deportes La Serena -> San Marcos de Arica x Lota Schwager
+  2002-0226 San Marcos de Arica x Lota Schwager -> Deportes Iquique x O'Higgins
+  2002-0227 Deportes Iquique x O'Higgins -> Fernández Vial x Magallanes
+  2002-0228 Fernández Vial x Magallanes -> Provincial Osorno x Deportes Antofagasta
+  2002-0229 Provincial Osorno x Deportes Antofagasta -> San Marcos de Arica x Lota Schwager
+  2002-0231 O'Higgins x San Marcos de Arica -> Lota Schwager x Deportes Antofagasta
+  2002-0232 Lota Schwager x Deportes Antofagasta -> Fernández Vial x Provincial Osorno
+  2002-0233 Fernández Vial x Provincial Osorno -> Magallanes x Deportes Iquique
+  2002-0235 San Marcos de Arica x Magallanes -> Deportes Antofagasta x O'Higgins
+  2002-0236 Deportes Antofagasta x O'Higgins -> Deportes Iquique x Fernández Vial
+  2002-0237 Deportes Iquique x Fernández Vial -> Provincial Osorno x Lota Schwager
+  2002-0238 Provincial Osorno x Lota Schwager -> Fernández Vial x San Marcos de Arica
+  2002-0239 Fernández Vial x San Marcos de Arica -> Magallanes x Deportes Antofagasta
+  2002-0240 Magallanes x Deportes Antofagasta -> O'Higgins x Lota Schwager
+  2002-0241 O'Higgins x Lota Schwager -> Deportes Iquique x Provincial Osorno
+  2002-0243 San Marcos de Arica x Deportes Iquique -> Lota Schwager x Magallanes
+  2002-0244 Lota Schwager x Magallanes -> Deportes Antofagasta x Fernández Vial
+  2002-0245 Deportes Antofagasta x Fernández Vial -> Provincial Osorno x O'Higgins
+  2002-0247 Magallanes x O'Higgins -> San Marcos de Arica x Provincial Osorno
+  2002-0248 San Marcos de Arica x Provincial Osorno -> Deportes Iquique x Deportes Antofagasta
+  2002-0249 Deportes Iquique x Deportes Antofagasta -> Fernández Vial x Lota Schwager
+  2002-0251 O'Higgins x Fernández Vial -> Lota Schwager x Deportes Iquique
+  2002-0252 Lota Schwager x Deportes Iquique -> Deportes Antofagasta x San Marcos de Arica
+  2002-0253 Deportes Antofagasta x San Marcos de Arica -> Provincial Osorno x Magallanes
+  2002-0254 Provincial Osorno x Magallanes -> O'Higgins x Deportes Iquique
+  2002-0255 O'Higgins x Deportes Iquique -> Magallanes x Fernández Vial
+  2002-0256 Magallanes x Fernández Vial -> Lota Schwager x San Marcos de Arica
+  2002-0257 Lota Schwager x San Marcos de Arica -> Deportes Antofagasta x Provincial Osorno
+  2002-0258 Deportes Antofagasta x Provincial Osorno -> San Marcos de Arica x O'Higgins
+  2002-0259 San Marcos de Arica x O'Higgins -> Deportes Antofagasta x Lota Schwager
+  2002-0260 Deportes Antofagasta x Lota Schwager -> Provincial Osorno x Fernández Vial
+  2002-0261 Provincial Osorno x Fernández Vial -> Deportes Iquique x Magallanes
+  2002-0263 Magallanes x San Marcos de Arica -> Lota Schwager x Provincial Osorno
+  2002-0264 Lota Schwager x Provincial Osorno -> Fernández Vial x Deportes Iquique
+  2002-0265 Fernández Vial x Deportes Iquique -> O'Higgins x Deportes Antofagasta
+  2002-0266 O'Higgins x Deportes Antofagasta -> San Marcos de Arica x Fernández Vial
+  2002-0267 San Marcos de Arica x Fernández Vial -> Lota Schwager x O'Higgins
+  2002-0268 Lota Schwager x O'Higgins -> Provincial Osorno x Deportes Iquique
+  2002-0269 Provincial Osorno x Deportes Iquique -> Deportes Antofagasta x Magallanes
+  2002-0271 Magallanes x Lota Schwager -> Deportes Iquique x San Marcos de Arica
+  2002-0272 Deportes Iquique x San Marcos de Arica -> O'Higgins x Provincial Osorno
+  2002-0273 O'Higgins x Provincial Osorno -> Fernández Vial x Deportes Antofagasta
+  2002-0275 Deportes Antofagasta x Deportes Iquique -> Lota Schwager x Fernández Vial
+  2002-0276 Lota Schwager x Fernández Vial -> Provincial Osorno x San Marcos de Arica
+  2002-0277 Provincial Osorno x San Marcos de Arica -> O'Higgins x Magallanes
+  2002-0279 Fernández Vial x O'Higgins -> Deportes Iquique x Lota Schwager
+  2002-0280 Deportes Iquique x Lota Schwager -> San Marcos de Arica x Deportes Antofagasta
+  2002-0281 San Marcos de Arica x Deportes Antofagasta -> Magallanes x Provincial Osorno
+  2002-0282 Magallanes x Provincial Osorno -> Unión La Calera x O'Higgins
+  2002-0283 Unión La Calera x O'Higgins -> Deportes Antofagasta x Deportes Puerto Montt
+  2002-0284 Deportes Antofagasta x Deportes Puerto Montt -> Naval de Talcahuano x Universidad de Concepción
+  2002-0285 Naval de Talcahuano x Universidad de Concepción -> Everton de Viña del Mar x Deportes Melipilla
+  2002-0286 Everton de Viña del Mar x Deportes Melipilla -> Naval de Talcahuano x Deportes Antofagasta
+  2002-0287 Naval de Talcahuano x Deportes Antofagasta -> Universidad de Concepción x Everton de Viña del Mar
+  2002-0288 Universidad de Concepción x Everton de Viña del Mar -> Deportes Melipilla x Unión La Calera
+  2002-0289 Deportes Melipilla x Unión La Calera -> O'Higgins x Deportes Puerto Montt
+  2002-0290 O'Higgins x Deportes Puerto Montt -> Everton de Viña del Mar x Naval de Talcahuano
+  2002-0291 Everton de Viña del Mar x Naval de Talcahuano -> Deportes Antofagasta x O'Higgins
+  2002-0292 Deportes Antofagasta x O'Higgins -> Unión La Calera x Universidad de Concepción
+  2002-0293 Unión La Calera x Universidad de Concepción -> Deportes Puerto Montt x Deportes Melipilla
+  2002-0294 Deportes Puerto Montt x Deportes Melipilla -> Naval de Talcahuano x Unión La Calera
+  2002-0295 Naval de Talcahuano x Unión La Calera -> Everton de Viña del Mar x Deportes Antofagasta
+  2002-0296 Everton de Viña del Mar x Deportes Antofagasta -> Deportes Melipilla x O'Higgins
+  2002-0297 Deportes Melipilla x O'Higgins -> Universidad de Concepción x Deportes Puerto Montt
+  2002-0299 Deportes Puerto Montt x Naval de Talcahuano -> Unión La Calera x Everton de Viña del Mar
+  2002-0300 Unión La Calera x Everton de Viña del Mar -> O'Higgins x Universidad de Concepción
+  2002-0301 O'Higgins x Universidad de Concepción -> Deportes Antofagasta x Deportes Melipilla
+  2002-0302 Deportes Antofagasta x Deportes Melipilla -> Everton de Viña del Mar x Deportes Puerto Montt
+  2002-0303 Everton de Viña del Mar x Deportes Puerto Montt -> Naval de Talcahuano x O'Higgins
+  2002-0304 Naval de Talcahuano x O'Higgins -> Universidad de Concepción x Deportes Melipilla
+  2002-0305 Universidad de Concepción x Deportes Melipilla -> Unión La Calera x Deportes Antofagasta
+  2002-0306 Unión La Calera x Deportes Antofagasta -> O'Higgins x Everton de Viña del Mar
+  2002-0307 O'Higgins x Everton de Viña del Mar -> Deportes Melipilla x Naval de Talcahuano
+  2002-0308 Deportes Melipilla x Naval de Talcahuano -> Deportes Antofagasta x Universidad de Concepción
+  2002-0309 Deportes Antofagasta x Universidad de Concepción -> Deportes Puerto Montt x Unión La Calera
+  2002-0310 Deportes Puerto Montt x Unión La Calera -> Deportes Melipilla x Everton de Viña del Mar
+  2002-0311 Deportes Melipilla x Everton de Viña del Mar -> Universidad de Concepción x Naval de Talcahuano
+  2002-0312 Universidad de Concepción x Naval de Talcahuano -> O'Higgins x Unión La Calera
+  2002-0313 O'Higgins x Unión La Calera -> Deportes Puerto Montt x Deportes Antofagasta
+  2002-0314 Deportes Puerto Montt x Deportes Antofagasta -> Everton de Viña del Mar x Universidad de Concepción
+  2002-0315 Everton de Viña del Mar x Universidad de Concepción -> Unión La Calera x Deportes Melipilla
+  2002-0316 Unión La Calera x Deportes Melipilla -> Deportes Puerto Montt x O'Higgins
+  2002-0317 Deportes Puerto Montt x O'Higgins -> Deportes Antofagasta x Naval de Talcahuano
+  2002-0318 Deportes Antofagasta x Naval de Talcahuano -> Universidad de Concepción x Unión La Calera
+  2002-0319 Universidad de Concepción x Unión La Calera -> O'Higgins x Deportes Antofagasta
+  2002-0320 O'Higgins x Deportes Antofagasta -> Deportes Melipilla x Deportes Puerto Montt
+  2002-0321 Deportes Melipilla x Deportes Puerto Montt -> Naval de Talcahuano x Everton de Viña del Mar
+  2002-0322 Naval de Talcahuano x Everton de Viña del Mar -> Deportes Puerto Montt x Universidad de Concepción
+  2002-0323 Deportes Puerto Montt x Universidad de Concepción -> O'Higgins x Deportes Melipilla
+  2002-0324 O'Higgins x Deportes Melipilla -> Unión La Calera x Naval de Talcahuano
+  2002-0325 Unión La Calera x Naval de Talcahuano -> Deportes Antofagasta x Everton de Viña del Mar
+  2002-0327 Everton de Viña del Mar x Unión La Calera -> Deportes Melipilla x Deportes Antofagasta
+  2002-0328 Deportes Melipilla x Deportes Antofagasta -> Naval de Talcahuano x Deportes Puerto Montt
+  2002-0329 Naval de Talcahuano x Deportes Puerto Montt -> Universidad de Concepción x O'Higgins
+  2002-0331 Deportes Melipilla x Universidad de Concepción -> O'Higgins x Naval de Talcahuano
+  2002-0332 O'Higgins x Naval de Talcahuano -> Deportes Puerto Montt x Everton de Viña del Mar
+  2002-0333 Deportes Puerto Montt x Everton de Viña del Mar -> Deportes Antofagasta x Unión La Calera
+  2002-0335 Unión La Calera x Deportes Puerto Montt -> Universidad de Concepción x Deportes Antofagasta
+  2002-0336 Universidad de Concepción x Deportes Antofagasta -> Naval de Talcahuano x Deportes Melipilla
+  2002-0337 Naval de Talcahuano x Deportes Melipilla -> Everton de Viña del Mar x O'Higgins
+  2002-0338 Everton de Viña del Mar x O'Higgins -> Deportes Melipilla x Deportes La Serena
+  2009-0102 Deportes Melipilla x Provincial Osorno -> San Luis de Quillota x Naval de Talcahuano
+  2009-0103 Lota Schwager x Unión La Calera -> Deportes Melipilla x Provincial Osorno
+  2009-0104 Santiago Wanderers x Deportes Antofagasta -> Lota Schwager x Unión La Calera
+  2009-0105 Naval de Talcahuano x Deportes Puerto Montt -> Santiago Wanderers x Deportes Antofagasta
+  2009-0106 Deportes Concepción x Deportes Melipilla -> Naval de Talcahuano x Deportes Puerto Montt
+  2009-0107 Unión San Felipe x Unión La Calera -> Deportes Concepción x Deportes Melipilla
+  2009-0108 Deportes Copiapó x Santiago Wanderers -> Unión San Felipe x Unión La Calera
+  2009-0109 Deportes Antofagasta x Lota Schwager -> San Luis de Quillota x Coquimbo Unido
+  2009-0110 Provincial Osorno x San Marcos de Arica -> Deportes Copiapó x Santiago Wanderers
+  2009-0111 Deportes Melipilla x San Luis de Quillota -> Deportes Antofagasta x Lota Schwager
+  2009-0112 Coquimbo Unido x Deportes Concepción -> Provincial Osorno x San Marcos de Arica
+  2009-0113 San Marcos de Arica x Naval de Talcahuano -> Deportes Melipilla x San Luis de Quillota
+  2009-0114 Deportes Puerto Montt x Deportes Antofagasta -> Coquimbo Unido x Deportes Concepción
+  2009-0115 Unión La Calera x Provincial Osorno -> San Marcos de Arica x Naval de Talcahuano
+  2009-0116 Lota Schwager x Deportes Copiapó -> Deportes Puerto Montt x Deportes Antofagasta
+  2009-0117 Santiago Wanderers x Unión San Felipe -> Unión La Calera x Provincial Osorno
+  2009-0118 Naval de Talcahuano x Coquimbo Unido -> Lota Schwager x Deportes Copiapó
+  2009-0119 Deportes Melipilla x San Marcos de Arica -> Santiago Wanderers x Unión San Felipe
+  2009-0120 Deportes Concepción x Santiago Wanderers -> Naval de Talcahuano x Coquimbo Unido
+  2009-0121 Provincial Osorno x Lota Schwager -> Deportes Melipilla x San Marcos de Arica
+  2009-0122 Deportes Copiapó x Unión San Felipe -> Deportes Concepción x Santiago Wanderers
+  2009-0123 Deportes Antofagasta x Unión La Calera -> Provincial Osorno x Lota Schwager
+  2009-0124 San Luis de Quillota x Deportes Puerto Montt -> Deportes Copiapó x Unión San Felipe
+  2009-0125 San Marcos de Arica x San Luis de Quillota -> Deportes Antofagasta x Unión La Calera
+  2009-0126 Coquimbo Unido x Deportes Melipilla -> San Luis de Quillota x Deportes Puerto Montt
+  2009-0127 Deportes Puerto Montt x Deportes Concepción -> San Marcos de Arica x San Luis de Quillota
+  2009-0128 Unión San Felipe x Deportes Antofagasta -> Coquimbo Unido x Deportes Melipilla
+  2009-0129 Lota Schwager x Naval de Talcahuano -> Deportes Puerto Montt x Deportes Concepción
+  2009-0130 Santiago Wanderers x Provincial Osorno -> Unión San Felipe x Deportes Antofagasta
+  2009-0131 Unión La Calera x Deportes Copiapó -> Lota Schwager x Naval de Talcahuano
+  2009-0133 San Marcos de Arica x Coquimbo Unido -> Unión La Calera x Deportes Copiapó
+  2009-0134 San Luis de Quillota x Unión La Calera -> Naval de Talcahuano x Santiago Wanderers
+  2009-0135 Deportes Concepción x Lota Schwager -> San Marcos de Arica x Coquimbo Unido
+  2009-0136 Deportes Melipilla x Deportes Puerto Montt -> San Luis de Quillota x Unión La Calera
+  2009-0137 Provincial Osorno x Unión San Felipe -> Deportes Concepción x Lota Schwager
+  2009-0138 Deportes Copiapó x Deportes Antofagasta -> Deportes Melipilla x Deportes Puerto Montt
+  2009-0139 Deportes Puerto Montt x San Marcos de Arica -> Provincial Osorno x Unión San Felipe
+  2009-0140 Santiago Wanderers x Deportes Melipilla -> Deportes Copiapó x Deportes Antofagasta
+  2009-0141 Unión San Felipe x Naval de Talcahuano -> Deportes Puerto Montt x San Marcos de Arica
+  2009-0142 Unión La Calera x Coquimbo Unido -> Santiago Wanderers x Deportes Melipilla
+  2009-0143 Lota Schwager x San Luis de Quillota -> Unión San Felipe x Naval de Talcahuano
+  2009-0144 Deportes Antofagasta x Provincial Osorno -> Unión La Calera x Coquimbo Unido
+  2009-0145 Deportes Copiapó x Deportes Concepción -> Lota Schwager x San Luis de Quillota
+  2009-0147 San Marcos de Arica x Santiago Wanderers -> Deportes Copiapó x Deportes Concepción
+  2009-0148 Deportes Concepción x Unión La Calera -> Naval de Talcahuano x Deportes Antofagasta
+  2009-0149 Deportes Melipilla x Lota Schwager -> San Marcos de Arica x Santiago Wanderers
+  2009-0150 San Luis de Quillota x Unión San Felipe -> Deportes Concepción x Unión La Calera
+  2009-0151 Coquimbo Unido x Deportes Puerto Montt -> Deportes Melipilla x Lota Schwager
+  2009-0152 Provincial Osorno x Deportes Copiapó -> San Luis de Quillota x Unión San Felipe
+  2009-0153 Deportes Antofagasta x Deportes Concepción -> Coquimbo Unido x Deportes Puerto Montt
+  2009-0154 Lota Schwager x San Marcos de Arica -> Provincial Osorno x Deportes Copiapó
+  2009-0155 Unión La Calera x Naval de Talcahuano -> Deportes Antofagasta x Deportes Concepción
+  2009-0156 Deportes Copiapó x Deportes Melipilla -> Lota Schwager x San Marcos de Arica
+  2009-0157 Santiago Wanderers x San Luis de Quillota -> Unión La Calera x Naval de Talcahuano
+  2009-0158 Unión San Felipe x Coquimbo Unido -> Deportes Copiapó x Deportes Melipilla
+  2009-0159 Provincial Osorno x Deportes Puerto Montt -> Santiago Wanderers x San Luis de Quillota
+  2009-0160 Deportes Puerto Montt x Lota Schwager -> Unión San Felipe x Coquimbo Unido
+  2009-0161 San Luis de Quillota x Deportes Antofagasta -> Provincial Osorno x Deportes Puerto Montt
+  2009-0162 Naval de Talcahuano x Deportes Copiapó -> Deportes Puerto Montt x Lota Schwager
+  2009-0163 Deportes Concepción x Provincial Osorno -> San Luis de Quillota x Deportes Antofagasta
+  2009-0164 Coquimbo Unido x Santiago Wanderers -> Naval de Talcahuano x Deportes Copiapó
+  2009-0165 San Marcos de Arica x Unión San Felipe -> Deportes Concepción x Provincial Osorno
+  2009-0166 Deportes Melipilla x Unión La Calera -> Coquimbo Unido x Santiago Wanderers
+  2009-0169 Lota Schwager x Coquimbo Unido -> Unión San Felipe x Deportes Concepción
+  2009-0170 Deportes Copiapó x San Luis de Quillota -> Unión La Calera x San Marcos de Arica
+  2009-0171 Deportes Antofagasta x Deportes Melipilla -> Lota Schwager x Coquimbo Unido
+  2009-0172 Santiago Wanderers x Deportes Puerto Montt -> Deportes Copiapó x San Luis de Quillota
+  2009-0173 Provincial Osorno x Naval de Talcahuano -> Deportes Antofagasta x Deportes Melipilla
+  2009-0174 Deportes Antofagasta x Coquimbo Unido -> Santiago Wanderers x Deportes Puerto Montt
+  2009-0175 Deportes Copiapó x San Marcos de Arica -> Provincial Osorno x Naval de Talcahuano
+  2009-0176 Unión La Calera x Deportes Puerto Montt -> Deportes Antofagasta x Coquimbo Unido
+  2009-0177 Santiago Wanderers x Lota Schwager -> Deportes Copiapó x San Marcos de Arica
+  2009-0178 Unión San Felipe x Deportes Melipilla -> Unión La Calera x Deportes Puerto Montt
+  2009-0179 Deportes Concepción x Naval de Talcahuano -> Santiago Wanderers x Lota Schwager
+  2009-0180 Provincial Osorno x San Luis de Quillota -> Unión San Felipe x Deportes Melipilla
+  2009-0181 San Marcos de Arica x Deportes Antofagasta -> Deportes Concepción x Naval de Talcahuano
+  2009-0183 Lota Schwager x Unión San Felipe -> San Marcos de Arica x Deportes Antofagasta
+  2009-0184 Deportes Melipilla x Naval de Talcahuano -> Coquimbo Unido x Provincial Osorno
+  2009-0185 Deportes Puerto Montt x Deportes Copiapó -> Lota Schwager x Unión San Felipe
+  2009-0186 Santiago Wanderers x Unión La Calera -> Deportes Melipilla x Naval de Talcahuano
+  2009-0187 San Luis de Quillota x Deportes Concepción -> Deportes Puerto Montt x Deportes Copiapó
+  2009-0188 Naval de Talcahuano x San Luis de Quillota -> Santiago Wanderers x Unión La Calera
+  2009-0189 Unión La Calera x Lota Schwager -> San Luis de Quillota x Deportes Concepción
+  2009-0190 Deportes Copiapó x Coquimbo Unido -> Naval de Talcahuano x San Luis de Quillota
+  2009-0191 Deportes Antofagasta x Santiago Wanderers -> Unión La Calera x Lota Schwager
+  2009-0192 Unión San Felipe x Deportes Puerto Montt -> Deportes Copiapó x Coquimbo Unido
+  2009-0193 Deportes Concepción x San Marcos de Arica -> Deportes Antofagasta x Santiago Wanderers
+  2009-0194 Provincial Osorno x Deportes Melipilla -> Unión San Felipe x Deportes Puerto Montt
+  2009-0196 Coquimbo Unido x San Luis de Quillota -> Provincial Osorno x Deportes Melipilla
+  2009-0197 Lota Schwager x Deportes Antofagasta -> San Marcos de Arica x Provincial Osorno
+  2009-0198 Santiago Wanderers x Deportes Copiapó -> Coquimbo Unido x San Luis de Quillota
+  2009-0199 Deportes Melipilla x Deportes Concepción -> Lota Schwager x Deportes Antofagasta
+  2009-0200 Unión La Calera x Unión San Felipe -> Santiago Wanderers x Deportes Copiapó
+  2009-0201 Deportes Puerto Montt x Naval de Talcahuano -> Deportes Melipilla x Deportes Concepción
+  2009-0202 Deportes Antofagasta x Deportes Puerto Montt -> Unión La Calera x Unión San Felipe
+  2009-0203 Deportes Copiapó x Lota Schwager -> Deportes Puerto Montt x Naval de Talcahuano
+  2009-0204 San Luis de Quillota x Deportes Melipilla -> Deportes Antofagasta x Deportes Puerto Montt
+  2009-0205 Provincial Osorno x Unión La Calera -> Deportes Copiapó x Lota Schwager
+  2009-0206 Deportes Concepción x Coquimbo Unido -> San Luis de Quillota x Deportes Melipilla
+  2009-0207 Naval de Talcahuano x San Marcos de Arica -> Provincial Osorno x Unión La Calera
+  2009-0208 Unión San Felipe x Santiago Wanderers -> Deportes Concepción x Coquimbo Unido
+  2009-0210 Coquimbo Unido x Naval de Talcahuano -> Unión San Felipe x Santiago Wanderers
+  2009-0211 Deportes Puerto Montt x San Luis de Quillota -> San Marcos de Arica x Deportes Melipilla
+  2009-0212 Unión San Felipe x Deportes Copiapó -> Coquimbo Unido x Naval de Talcahuano
+  2009-0213 Santiago Wanderers x Deportes Concepción -> Deportes Puerto Montt x San Luis de Quillota
+  2009-0214 Unión La Calera x Deportes Antofagasta -> Unión San Felipe x Deportes Copiapó
+  2009-0215 Lota Schwager x Provincial Osorno -> Santiago Wanderers x Deportes Concepción
+  2009-0216 Naval de Talcahuano x Lota Schwager -> Unión La Calera x Deportes Antofagasta
+  2009-0218 Deportes Antofagasta x Unión San Felipe -> Naval de Talcahuano x Lota Schwager
+  2009-0219 San Luis de Quillota x San Marcos de Arica -> Provincial Osorno x Santiago Wanderers
+  2009-0220 Deportes Melipilla x Coquimbo Unido -> Deportes Antofagasta x Unión San Felipe
+  2009-0221 Deportes Concepción x Deportes Puerto Montt -> San Luis de Quillota x San Marcos de Arica
+  2009-0222 Deportes Copiapó x Unión La Calera -> Deportes Melipilla x Coquimbo Unido
+  2009-0225 Coquimbo Unido x San Marcos de Arica -> Deportes Puerto Montt x Deportes Melipilla
+  2009-0226 Unión La Calera x San Luis de Quillota -> Deportes Antofagasta x Deportes Copiapó
+  2009-0227 Santiago Wanderers x Naval de Talcahuano -> Coquimbo Unido x San Marcos de Arica
+  2009-0228 Unión San Felipe x Provincial Osorno -> Unión La Calera x San Luis de Quillota
+  2009-0229 Lota Schwager x Deportes Concepción -> Santiago Wanderers x Naval de Talcahuano
+  2009-0230 San Marcos de Arica x Deportes Puerto Montt -> Unión San Felipe x Provincial Osorno
+  2009-0231 Naval de Talcahuano x Unión San Felipe -> Lota Schwager x Deportes Concepción
+  2009-0232 Coquimbo Unido x Unión La Calera -> San Marcos de Arica x Deportes Puerto Montt
+  2009-0233 Deportes Melipilla x Santiago Wanderers -> Naval de Talcahuano x Unión San Felipe
+  2009-0234 Deportes Concepción x Deportes Copiapó -> Coquimbo Unido x Unión La Calera
+  2009-0235 San Luis de Quillota x Lota Schwager -> Deportes Melipilla x Santiago Wanderers
+  2009-0236 Provincial Osorno x Deportes Antofagasta -> Deportes Concepción x Deportes Copiapó
+  2009-0239 Deportes Copiapó x Provincial Osorno -> Unión San Felipe x San Luis de Quillota
+  2009-0240 Unión La Calera x Deportes Concepción -> Deportes Antofagasta x Naval de Talcahuano
+  2009-0241 Lota Schwager x Deportes Melipilla -> Deportes Copiapó x Provincial Osorno
+  2009-0242 Santiago Wanderers x San Marcos de Arica -> Unión La Calera x Deportes Concepción
+  2009-0243 Deportes Puerto Montt x Coquimbo Unido -> Lota Schwager x Deportes Melipilla
+  2009-0244 Naval de Talcahuano x Unión La Calera -> Santiago Wanderers x San Marcos de Arica
+  2009-0245 San Marcos de Arica x Lota Schwager -> Deportes Puerto Montt x Coquimbo Unido
+  2009-0246 San Luis de Quillota x Santiago Wanderers -> Naval de Talcahuano x Unión La Calera
+  2009-0247 Deportes Concepción x Deportes Antofagasta -> San Marcos de Arica x Lota Schwager
+  2009-0248 Deportes Melipilla x Deportes Copiapó -> San Luis de Quillota x Santiago Wanderers
+  2009-0249 Coquimbo Unido x Unión San Felipe -> Deportes Concepción x Deportes Antofagasta
+  2009-0250 Deportes Puerto Montt x Provincial Osorno -> Deportes Melipilla x Deportes Copiapó
+  2009-0251 Deportes Antofagasta x San Luis de Quillota -> Coquimbo Unido x Unión San Felipe
+  2009-0252 Deportes Copiapó x Naval de Talcahuano -> Deportes Puerto Montt x Provincial Osorno
+  2009-0253 Unión La Calera x Deportes Melipilla -> Deportes Antofagasta x San Luis de Quillota
+  2009-0254 Unión San Felipe x San Marcos de Arica -> Deportes Copiapó x Naval de Talcahuano
+  2009-0255 Santiago Wanderers x Coquimbo Unido -> Unión La Calera x Deportes Melipilla
+  2009-0256 Lota Schwager x Deportes Puerto Montt -> Unión San Felipe x San Marcos de Arica
+  2009-0257 Provincial Osorno x Deportes Concepción -> Santiago Wanderers x Coquimbo Unido
+  2009-0260 San Marcos de Arica x Unión La Calera -> Coquimbo Unido x Lota Schwager
+  2009-0261 San Luis de Quillota x Deportes Copiapó -> Deportes Concepción x Unión San Felipe
+  2009-0262 Deportes Melipilla x Deportes Antofagasta -> San Marcos de Arica x Unión La Calera
+  2009-0263 Naval de Talcahuano x Provincial Osorno -> San Luis de Quillota x Deportes Copiapó
+  2009-0264 Deportes Puerto Montt x Santiago Wanderers -> Deportes Melipilla x Deportes Antofagasta
+  2009-0265 San Luis de Quillota x Santiago Wanderers -> Naval de Talcahuano x Provincial Osorno
+  2009-0267 San Marcos de Arica x Palestino -> San Luis de Quillota x Santiago Wanderers
+  2015-16-0001 Cobreloa x Curicó Unido -> Unión San Felipe x Deportes Puerto Montt
+  2015-16-0002 Deportes Copiapó x Cobreloa -> Magallanes x Everton de Viña del Mar
+  2015-16-0004 Curicó Unido x Deportes La Serena -> Deportes Barnechea x Deportes Concepción
+  2015-16-0005 Deportes Puerto Montt x Rangers de Talca -> Santiago Morning x Deportes Copiapó
+  2015-16-0006 Deportes Concepción x Santiago Morning -> Deportes Temuco x Iberia
+  2015-16-0007 Iberia x Deportes Barnechea -> Cobreloa x Curicó Unido
+  2015-16-0008 Everton de Viña del Mar x Deportes Temuco -> Rangers de Talca x Coquimbo Unido
+  2015-16-0009 Coquimbo Unido x Unión San Felipe -> Deportes Copiapó x Cobreloa
+  2015-16-0010 Deportes Copiapó x Everton de Viña del Mar -> Ñublense x Magallanes
+  2015-16-0011 Santiago Morning x Coquimbo Unido -> Curicó Unido x Deportes La Serena
+  2015-16-0012 Deportes La Serena x Iberia -> Deportes Puerto Montt x Rangers de Talca
+  2015-16-0013 Deportes Barnechea x Ñublense -> Deportes Concepción x Santiago Morning
+  2015-16-0014 Magallanes x Deportes Puerto Montt -> Iberia x Deportes Barnechea
+  2015-16-0016 Cobreloa x Deportes Concepción -> Coquimbo Unido x Unión San Felipe
+  2015-16-0017 Deportes Puerto Montt x Deportes Temuco -> Deportes Copiapó x Everton de Viña del Mar
+  2015-16-0018 Everton de Viña del Mar x Cobreloa -> Santiago Morning x Coquimbo Unido
+  2015-16-0019 Ñublense x Santiago Morning -> Deportes La Serena x Iberia
+  2015-16-0020 Deportes Concepción x Unión San Felipe -> Deportes Barnechea x Ñublense
+  2015-16-0021 Curicó Unido x Deportes Copiapó -> Magallanes x Deportes Puerto Montt
+  2015-16-0022 Rangers de Talca x Deportes Barnechea -> Deportes Temuco x Curicó Unido
+  2015-16-0023 Iberia x Magallanes -> Unión San Felipe x Rangers de Talca
+  2015-16-0024 Deportes Copiapó x Ñublense -> Cobreloa x Deportes Concepción
+  2015-16-0026 Deportes Barnechea x Curicó Unido -> Everton de Viña del Mar x Cobreloa
+  2015-16-0027 Santiago Morning x Everton de Viña del Mar -> Deportes La Serena x Coquimbo Unido
+  2015-16-0028 Magallanes x Deportes Concepción -> Ñublense x Santiago Morning
+  2015-16-0029 Cobreloa x Iberia -> Deportes Concepción x Unión San Felipe
+  2015-16-0030 Rangers de Talca x Deportes Temuco -> Curicó Unido x Deportes Copiapó
+  2015-16-0031 Unión San Felipe x Deportes La Serena -> Rangers de Talca x Deportes Barnechea
+  2015-16-0032 Deportes La Serena x Deportes Barnechea -> Iberia x Magallanes
+  2015-16-0033 Deportes Concepción x Coquimbo Unido -> Deportes Copiapó x Ñublense
+  2015-16-0034 Iberia x Unión San Felipe -> Coquimbo Unido x Deportes Puerto Montt
+  2015-16-0035 Everton de Viña del Mar x Rangers de Talca -> Deportes Barnechea x Curicó Unido
+  2015-16-0036 Ñublense x Cobreloa -> Santiago Morning x Everton de Viña del Mar
+  2015-16-0038 Deportes Puerto Montt x Deportes Copiapó -> Cobreloa x Iberia
+  2015-16-0039 Curicó Unido x Santiago Morning -> Rangers de Talca x Deportes Temuco
+  2015-16-0040 Cobreloa x Santiago Morning -> Unión San Felipe x Deportes La Serena
+  2015-16-0041 Unión San Felipe x Magallanes -> Deportes La Serena x Deportes Barnechea
+  2015-16-0042 Deportes Copiapó x Deportes La Serena -> Deportes Concepción x Coquimbo Unido
+  2015-16-0043 Deportes Puerto Montt x Ñublense -> Iberia x Unión San Felipe
+  2015-16-0044 Deportes Barnechea x Deportes Temuco -> Everton de Viña del Mar x Rangers de Talca
+  2015-16-0045 Rangers de Talca x Iberia -> Ñublense x Cobreloa
+  2015-16-0046 Curicó Unido x Deportes Concepción -> Deportes Temuco x Magallanes
+  2015-16-0047 Coquimbo Unido x Everton de Viña del Mar -> Deportes Puerto Montt x Deportes Copiapó
+  2015-16-0048 Deportes Concepción x Deportes Copiapó -> Curicó Unido x Santiago Morning
+  2015-16-0049 Deportes La Serena x Rangers de Talca -> Cobreloa x Santiago Morning
+  2015-16-0050 Santiago Morning x Deportes Puerto Montt -> Unión San Felipe x Magallanes
+  2015-16-0051 Deportes Temuco x Cobreloa -> Deportes Copiapó x Deportes La Serena
+  2015-16-0052 Iberia x Coquimbo Unido -> Deportes Puerto Montt x Ñublense
+  2015-16-0054 Coquimbo Unido x Deportes Copiapó -> Rangers de Talca x Iberia
+  2015-16-0055 Rangers de Talca x Santiago Morning -> Curicó Unido x Deportes Concepción
+  2015-16-0057 Iberia x Deportes Puerto Montt -> Deportes Concepción x Deportes Copiapó
+  2015-16-0058 Deportes Barnechea x Cobreloa -> Deportes La Serena x Rangers de Talca
+  2015-16-0059 Deportes Copiapó x Rangers de Talca -> Santiago Morning x Deportes Puerto Montt
+  2015-16-0061 Santiago Morning x Unión San Felipe -> Ñublense x Curicó Unido
+  2015-16-0062 Magallanes x Curicó Unido -> Iberia x Coquimbo Unido
+  2015-16-0063 Deportes Concepción x Ñublense -> Magallanes x Deportes Barnechea
+  2015-16-0064 Coquimbo Unido x Ñublense -> Everton de Viña del Mar x Unión San Felipe
+  2015-16-0065 Deportes Barnechea x Santiago Morning -> Coquimbo Unido x Deportes Copiapó
+  2015-16-0066 Everton de Viña del Mar x Iberia -> Ñublense x Deportes Temuco
+  2015-16-0067 Curicó Unido x Rangers de Talca -> Cobreloa x Magallanes
+  2015-16-0068 Deportes Temuco x Deportes Concepción -> Deportes Puerto Montt x Deportes La Serena
+  2015-16-0069 Cobreloa x Deportes Puerto Montt -> Curicó Unido x Iberia
+  2015-16-0070 Unión San Felipe x Deportes Copiapó -> Everton de Viña del Mar x Deportes Concepción
+  2015-16-0071 Magallanes x Deportes La Serena -> Unión San Felipe x Deportes Barnechea
+  2015-16-0072 Deportes La Serena x Deportes Temuco -> Rangers de Talca x Santiago Morning
+  2015-16-0073 Deportes Copiapó x Deportes Barnechea -> Deportes La Serena x Everton de Viña del Mar
+  2015-16-0076 Santiago Morning x Magallanes -> Deportes Copiapó x Rangers de Talca
+  2015-16-0077 Rangers de Talca x Deportes Concepción -> Deportes Temuco x Coquimbo Unido
+  2015-16-0078 Iberia x Ñublense -> Santiago Morning x Unión San Felipe
+  2015-16-0080 Magallanes x Deportes Copiapó -> Deportes Concepción x Ñublense
+  2015-16-0081 Deportes La Serena x Cobreloa -> Coquimbo Unido x Ñublense
+  2015-16-0087 Ñublense x Rangers de Talca -> Unión San Felipe x Deportes Copiapó
+  2015-16-0088 Deportes Copiapó x Deportes Temuco -> Magallanes x Deportes La Serena
+  2015-16-0089 Deportes Puerto Montt x Deportes Barnechea -> Deportes La Serena x Deportes Temuco
+  2015-16-0090 Everton de Viña del Mar x Curicó Unido -> Deportes Copiapó x Deportes Barnechea
+  2015-16-0091 Unión San Felipe x Ñublense -> Deportes Puerto Montt x Everton de Viña del Mar
+  2015-16-0092 Deportes Concepción x Iberia -> Cobreloa x Coquimbo Unido
+  2015-16-0095 Coquimbo Unido x Magallanes -> Iberia x Ñublense
+  2015-16-0096 Magallanes x Rangers de Talca -> Unión San Felipe x Curicó Unido
+  2015-16-0099 Curicó Unido x Deportes Puerto Montt -> Iberia x Santiago Morning
+  2015-16-0100 Cobreloa x Unión San Felipe -> Deportes Barnechea x Everton de Viña del Mar
+  2015-16-0101 Deportes Temuco x Santiago Morning -> Curicó Unido x Coquimbo Unido
+  2015-16-0102 Ñublense x Everton de Viña del Mar -> Deportes Temuco x Unión San Felipe
+  2015-16-0103 Deportes Barnechea x Coquimbo Unido -> Deportes Concepción x Deportes Puerto Montt
+  2015-16-0104 Deportes Copiapó x Santiago Morning -> Ñublense x Rangers de Talca
+  2015-16-0105 Deportes Puerto Montt x Unión San Felipe -> Deportes Copiapó x Deportes Temuco
+  2015-16-0106 Iberia x Deportes Temuco -> Deportes Puerto Montt x Deportes Barnechea
+  2015-16-0108 Coquimbo Unido x Rangers de Talca -> Unión San Felipe x Ñublense
+  2015-16-0111 Everton de Viña del Mar x Magallanes -> Rangers de Talca x Cobreloa
+  2015-16-0112 Deportes Barnechea x Iberia -> Coquimbo Unido x Magallanes
+  2015-16-0113 Cobreloa x Deportes Copiapó -> Magallanes x Rangers de Talca
+  2015-16-0114 Deportes Temuco x Everton de Viña del Mar -> Iberia x Deportes Copiapó
+  2015-16-0115 Rangers de Talca x Deportes Puerto Montt -> Deportes La Serena x Deportes Concepción
+  2015-16-0117 Santiago Morning x Deportes Concepción -> Cobreloa x Unión San Felipe
+  2015-16-0118 Magallanes x Ñublense -> Deportes Temuco x Santiago Morning
+  2015-16-0119 Unión San Felipe x Coquimbo Unido -> Ñublense x Everton de Viña del Mar
+  2015-16-0120 Iberia x Deportes La Serena -> Deportes Barnechea x Coquimbo Unido
+  2015-16-0121 Deportes Puerto Montt x Magallanes -> Deportes Copiapó x Santiago Morning
+  2015-16-0122 Everton de Viña del Mar x Deportes Copiapó -> Deportes Puerto Montt x Unión San Felipe
+  2015-16-0123 Rangers de Talca x Unión San Felipe -> Iberia x Deportes Temuco
+  2015-16-0124 Ñublense x Deportes Barnechea -> Curicó Unido x Cobreloa
+  2015-16-0127 Curicó Unido x Deportes Temuco -> Ñublense x Deportes La Serena
+  2015-16-0128 Coquimbo Unido x Deportes La Serena -> Everton de Viña del Mar x Magallanes
+  2015-16-0129 Deportes Copiapó x Curicó Unido -> Deportes Barnechea x Iberia
+  2015-16-0130 Deportes Barnechea x Rangers de Talca -> Cobreloa x Deportes Copiapó
+  2015-16-0132 Santiago Morning x Ñublense -> Rangers de Talca x Deportes Puerto Montt
+  2015-16-0133 Deportes Temuco x Deportes Puerto Montt -> Deportes La Serena x Curicó Unido
+  2015-16-0134 Magallanes x Iberia -> Santiago Morning x Deportes Concepción
+  2015-16-0135 Unión San Felipe x Deportes Concepción -> Magallanes x Ñublense
+  2015-16-0136 Iberia x Cobreloa -> Unión San Felipe x Coquimbo Unido
+  2015-16-0137 Deportes Concepción x Magallanes -> Iberia x Deportes La Serena
+  2015-16-0138 Deportes Temuco x Rangers de Talca -> Deportes Puerto Montt x Magallanes
+  2015-16-0141 Deportes Puerto Montt x Coquimbo Unido -> Ñublense x Deportes Barnechea
+  2015-16-0142 Curicó Unido x Deportes Barnechea -> Coquimbo Unido x Santiago Morning
+  2015-16-0143 Ñublense x Deportes Copiapó -> Deportes Concepción x Cobreloa
+  2015-16-0144 Deportes Copiapó x Deportes Puerto Montt -> Curicó Unido x Deportes Temuco
+  2015-16-0145 Unión San Felipe x Iberia -> Coquimbo Unido x Deportes La Serena
+  2015-16-0146 Cobreloa x Ñublense -> Deportes Copiapó x Curicó Unido
+  2015-16-0148 Coquimbo Unido x Deportes Concepción -> Cobreloa x Everton de Viña del Mar
+  2015-16-0149 Magallanes x Deportes Temuco -> Santiago Morning x Ñublense
+  2015-16-0150 Santiago Morning x Curicó Unido -> Deportes Temuco x Deportes Puerto Montt
+  2015-16-0151 Rangers de Talca x Everton de Viña del Mar -> Magallanes x Iberia
+  2015-16-0152 Iberia x Rangers de Talca -> Unión San Felipe x Deportes Concepción
+  2015-16-0153 Deportes La Serena x Deportes Copiapó -> Iberia x Cobreloa
+  2015-16-0156 Ñublense x Deportes Puerto Montt -> Everton de Viña del Mar x Santiago Morning
+  2015-16-0157 Everton de Viña del Mar x Coquimbo Unido -> Deportes La Serena x Unión San Felipe
+  2015-16-0158 Santiago Morning x Cobreloa -> Deportes Puerto Montt x Coquimbo Unido
+  2015-16-0161 Cobreloa x Deportes Temuco -> Deportes Copiapó x Deportes Puerto Montt
+  2015-16-0163 Deportes Puerto Montt x Santiago Morning -> Cobreloa x Ñublense
+  2015-16-0164 Unión San Felipe x Everton de Viña del Mar -> Deportes Barnechea x Deportes La Serena
+  2015-16-0165 Curicó Unido x Ñublense -> Coquimbo Unido x Deportes Concepción
+  2015-16-0167 Rangers de Talca x Deportes La Serena -> Santiago Morning x Curicó Unido
+  2015-16-0176 Coquimbo Unido x Deportes Temuco -> Deportes Concepción x Curicó Unido
+  2015-16-0177 Cobreloa x Deportes Barnechea -> Deportes Copiapó x Deportes Concepción
+  2015-16-0178 Deportes Puerto Montt x Iberia -> Cobreloa x Deportes Temuco
+  2015-16-0179 Unión San Felipe x Santiago Morning -> Coquimbo Unido x Iberia
+  2015-16-0180 Ñublense x Deportes Concepción -> Deportes Puerto Montt x Santiago Morning
+  2015-16-0181 Rangers de Talca x Deportes Copiapó -> Unión San Felipe x Everton de Viña del Mar
+  2015-16-0182 Everton de Viña del Mar x Deportes La Serena -> Curicó Unido x Ñublense
+  2015-16-0184 Deportes Copiapó x Unión San Felipe -> Rangers de Talca x Deportes La Serena
+  2015-16-0185 Deportes Puerto Montt x Cobreloa -> Santiago Morning x Rangers de Talca
+  2015-16-0187 Deportes La Serena x Magallanes -> Deportes Copiapó x Coquimbo Unido
+  2015-16-0188 Deportes Concepción x Deportes Temuco -> Deportes Barnechea x Unión San Felipe
+  2015-16-0189 Santiago Morning x Deportes Barnechea -> Deportes Temuco x Ñublense
+  2015-16-0190 Rangers de Talca x Curicó Unido -> Deportes La Serena x Deportes Puerto Montt
+  2015-16-0191 Ñublense x Coquimbo Unido -> Deportes Concepción x Everton de Viña del Mar
+  2015-16-0193 Deportes Barnechea x Deportes Copiapó -> Coquimbo Unido x Deportes Temuco
+  2015-16-0196 Deportes Concepción x Rangers de Talca -> Unión San Felipe x Santiago Morning
+  2015-16-0198 Curicó Unido x Unión San Felipe -> Rangers de Talca x Deportes Copiapó
+  2015-16-0200 Unión San Felipe x Deportes Temuco -> Curicó Unido x Magallanes
+  2015-16-0201 Coquimbo Unido x Curicó Unido -> Deportes Copiapó x Unión San Felipe
+  2015-16-0202 Everton de Viña del Mar x Deportes Barnechea -> Deportes Puerto Montt x Cobreloa
+  2015-16-0203 Deportes Copiapó x Magallanes -> Iberia x Everton de Viña del Mar
+  2015-16-0208 Deportes Temuco x Deportes Copiapó -> Ñublense x Coquimbo Unido
+  2015-16-0209 Curicó Unido x Everton de Viña del Mar -> Magallanes x Santiago Morning
+  2015-16-0211 Ñublense x Unión San Felipe -> Coquimbo Unido x Cobreloa
+  2015-16-0212 Iberia x Deportes Concepción -> Everton de Viña del Mar x Deportes Puerto Montt
+  2015-16-0213 Deportes La Serena x Santiago Morning -> Deportes Concepción x Rangers de Talca
+  2015-16-0214 Cobreloa x Rangers de Talca -> Ñublense x Iberia
+  2015-16-0215 Magallanes x Coquimbo Unido -> Curicó Unido x Unión San Felipe
+  2015-16-0216 Rangers de Talca x Magallanes -> Deportes Temuco x Deportes La Serena
+  2015-16-0217 Deportes Copiapó x Iberia -> Unión San Felipe x Deportes Temuco
+  2015-16-0218 Deportes Concepción x Deportes La Serena -> Coquimbo Unido x Curicó Unido
+  2015-16-0219 Deportes Puerto Montt x Curicó Unido -> Everton de Viña del Mar x Deportes Barnechea
+  2015-16-0220 Unión San Felipe x Cobreloa -> Deportes Copiapó x Magallanes
+  2015-16-0221 Everton de Viña del Mar x Ñublense -> Cobreloa x Deportes La Serena
+  2015-16-0222 Coquimbo Unido x Deportes Barnechea -> Deportes Puerto Montt x Deportes Concepción
+  2015-16-0224 Cobreloa x Everton de Viña del Mar -> Rangers de Talca x Ñublense
+  2015-16-0227 Deportes Temuco x Deportes La Serena -> Deportes Barnechea x Deportes Puerto Montt
+  2015-16-0228 Iberia x Curicó Unido -> Ñublense x Unión San Felipe
+  2015-16-0229 Rangers de Talca x Deportes Puerto Montt -> Iberia x Deportes Concepción
+  2015-16-0230 Curicó Unido x Iberia -> Deportes La Serena x Santiago Morning
+  2015-16-0232 Deportes La Serena x Everton de Viña del Mar -> Magallanes x Coquimbo Unido
+  2015-16-0233 Everton de Viña del Mar x Deportes La Serena -> Rangers de Talca x Magallanes
+  2015-16-0235 Deportes Puerto Montt x Iberia -> Deportes Concepción x Deportes La Serena
+  2016-17-0009 Ñublense x Magallanes -> Unión San Felipe x Deportes Puerto Montt
+  2016-17-0010 Deportes La Serena x Coquimbo Unido -> Ñublense x Magallanes
+  2016-17-0011 San Marcos de Arica x Deportes Copiapó -> Deportes La Serena x Coquimbo Unido
+  2016-17-0012 Cobreloa x Iberia -> San Marcos de Arica x Deportes Copiapó
+  2016-17-0013 Unión La Calera x Curicó Unido -> Cobreloa x Iberia
+  2016-17-0014 Coquimbo Unido x Ñublense -> Unión La Calera x Curicó Unido
+  2016-17-0015 Deportes Puerto Montt x San Marcos de Arica -> Coquimbo Unido x Ñublense
+  2016-17-0016 Curicó Unido x Deportes Valdivia -> Deportes Puerto Montt x San Marcos de Arica
+  2016-17-0017 Deportes Copiapó x Unión San Felipe -> Curicó Unido x Deportes Valdivia
+  2016-17-0018 Iberia x Deportes La Serena -> Deportes Copiapó x Unión San Felipe
+  2016-17-0019 Magallanes x Rangers de Talca -> Iberia x Deportes La Serena
+  2016-17-0020 Santiago Morning x Unión La Calera -> Magallanes x Rangers de Talca
+  2016-17-0021 Deportes La Serena x Magallanes -> Santiago Morning x Unión La Calera
+  2016-17-0022 Rangers de Talca x Deportes Copiapó -> Unión La Calera x Iberia
+  2016-17-0023 Ñublense x Deportes Puerto Montt -> Deportes La Serena x Magallanes
+  2016-17-0024 Unión San Felipe x Cobreloa -> Rangers de Talca x Deportes Copiapó
+  2016-17-0025 Deportes Valdivia x Santiago Morning -> Ñublense x Deportes Puerto Montt
+  2016-17-0026 San Marcos de Arica x Coquimbo Unido -> Unión San Felipe x Cobreloa
+  2016-17-0027 Deportes Copiapó x Unión La Calera -> Deportes Valdivia x Santiago Morning
+  2016-17-0029 Deportes Puerto Montt x Deportes La Serena -> Deportes Copiapó x Unión La Calera
+  2016-17-0030 Santiago Morning x Curicó Unido -> Coquimbo Unido x Rangers de Talca
+  2016-17-0031 Iberia x Ñublense -> Deportes Puerto Montt x Deportes La Serena
+  2016-17-0032 Magallanes x Deportes Valdivia -> Santiago Morning x Curicó Unido
+  2016-17-0033 Cobreloa x San Marcos de Arica -> Iberia x Ñublense
+  2016-17-0034 Unión La Calera x Coquimbo Unido -> Magallanes x Deportes Valdivia
+  2016-17-0036 Deportes Valdivia x Deportes Copiapó -> Santiago Morning x Deportes Puerto Montt
+  2016-17-0037 San Marcos de Arica x Unión San Felipe -> Unión La Calera x Coquimbo Unido
+  2016-17-0038 Rangers de Talca x Iberia -> Ñublense x Cobreloa
+  2016-17-0039 Curicó Unido x Magallanes -> Deportes Valdivia x Deportes Copiapó
+  2016-17-0040 Deportes Copiapó x Santiago Morning -> San Marcos de Arica x Unión San Felipe
+  2016-17-0041 Deportes Puerto Montt x Deportes Valdivia -> Rangers de Talca x Iberia
+  2016-17-0043 Iberia x San Marcos de Arica -> Deportes Copiapó x Santiago Morning
+  2016-17-0044 Magallanes x Unión La Calera -> Deportes Puerto Montt x Deportes Valdivia
+  2016-17-0045 Cobreloa x Rangers de Talca -> Deportes La Serena x Curicó Unido
+  2016-17-0046 Unión San Felipe x Ñublense -> Iberia x San Marcos de Arica
+  2016-17-0048 Coquimbo Unido x Iberia -> Cobreloa x Rangers de Talca
+  2016-17-0050 Santiago Morning x Magallanes -> Unión La Calera x Deportes Puerto Montt
+  2016-17-0051 Ñublense x Deportes La Serena -> Coquimbo Unido x Iberia
+  2016-17-0052 Curicó Unido x Deportes Copiapó -> Rangers de Talca x Unión San Felipe
+  2016-17-0053 Deportes Valdivia x Cobreloa -> Santiago Morning x Magallanes
+  2016-17-0054 Deportes Copiapó x Coquimbo Unido -> Ñublense x Deportes La Serena
+  2016-17-0055 Deportes Puerto Montt x Rangers de Talca -> Curicó Unido x Deportes Copiapó
+  2016-17-0056 Iberia x Santiago Morning -> Deportes Valdivia x Cobreloa
+  2016-17-0057 Deportes La Serena x Deportes Valdivia -> Deportes Copiapó x Coquimbo Unido
+  2016-17-0058 Cobreloa x Curicó Unido -> Deportes Puerto Montt x Rangers de Talca
+  2016-17-0059 San Marcos de Arica x Ñublense -> Iberia x Santiago Morning
+  2016-17-0060 Unión San Felipe x Unión La Calera -> Deportes La Serena x Deportes Valdivia
+  2016-17-0061 Deportes Valdivia x Unión San Felipe -> Cobreloa x Curicó Unido
+  2016-17-0062 Santiago Morning x Cobreloa -> San Marcos de Arica x Ñublense
+  2016-17-0063 Rangers de Talca x San Marcos de Arica -> Unión San Felipe x Unión La Calera
+  2016-17-0064 Coquimbo Unido x Deportes Puerto Montt -> Deportes Valdivia x Unión San Felipe
+  2016-17-0065 Magallanes x Deportes Copiapó -> Santiago Morning x Cobreloa
+  2016-17-0066 Curicó Unido x Iberia -> Rangers de Talca x San Marcos de Arica
+  2016-17-0067 Unión La Calera x Deportes La Serena -> Coquimbo Unido x Deportes Puerto Montt
+  2016-17-0068 Deportes Puerto Montt x Curicó Unido -> Magallanes x Deportes Copiapó
+  2016-17-0069 Cobreloa x Deportes La Serena -> Curicó Unido x Iberia
+  2016-17-0070 Coquimbo Unido x Santiago Morning -> Unión La Calera x Deportes La Serena
+  2016-17-0071 Iberia x Deportes Valdivia -> Deportes Puerto Montt x Curicó Unido
+  2016-17-0072 San Marcos de Arica x Unión La Calera -> Cobreloa x Deportes La Serena
+  2016-17-0073 Ñublense x Rangers de Talca -> Coquimbo Unido x Santiago Morning
+  2016-17-0074 Unión San Felipe x Magallanes -> Iberia x Deportes Valdivia
+  2016-17-0075 Deportes Copiapó x Deportes Puerto Montt -> San Marcos de Arica x Unión La Calera
+  2016-17-0076 Deportes La Serena x San Marcos de Arica -> Ñublense x Rangers de Talca
+  2016-17-0078 Deportes Valdivia x Coquimbo Unido -> Deportes Copiapó x Deportes Puerto Montt
+  2016-17-0079 Magallanes x Iberia -> Deportes La Serena x San Marcos de Arica
+  2016-17-0080 Unión La Calera x Cobreloa -> Curicó Unido x Unión San Felipe
+  2016-17-0081 Santiago Morning x Ñublense -> Deportes Valdivia x Coquimbo Unido
+  2016-17-0082 Deportes Copiapó x Cobreloa -> Magallanes x Iberia
+  2016-17-0083 Deportes Puerto Montt x Magallanes -> Unión La Calera x Cobreloa
+  2016-17-0084 Coquimbo Unido x Curicó Unido -> Santiago Morning x Ñublense
+  2016-17-0085 San Marcos de Arica x Deportes Valdivia -> Deportes Copiapó x Cobreloa
+  2016-17-0086 Ñublense x Unión La Calera -> Deportes Puerto Montt x Magallanes
+  2016-17-0087 Rangers de Talca x Deportes La Serena -> Coquimbo Unido x Curicó Unido
+  2016-17-0088 Unión San Felipe x Santiago Morning -> San Marcos de Arica x Deportes Valdivia
+  2016-17-0089 Deportes La Serena x Unión San Felipe -> Ñublense x Unión La Calera
+  2016-17-0090 Curicó Unido x San Marcos de Arica -> Rangers de Talca x Deportes La Serena
+  2016-17-0091 Deportes Valdivia x Ñublense -> Unión San Felipe x Santiago Morning
+  2016-17-0092 Magallanes x Coquimbo Unido -> Deportes La Serena x Unión San Felipe
+  2016-17-0093 Unión La Calera x Rangers de Talca -> Curicó Unido x San Marcos de Arica
+  2016-17-0094 Cobreloa x Deportes Puerto Montt -> Deportes Valdivia x Ñublense
+  2016-17-0095 Iberia x Deportes Copiapó -> Magallanes x Coquimbo Unido
+  2016-17-0096 San Marcos de Arica x Santiago Morning -> Unión La Calera x Rangers de Talca
+  2016-17-0097 Rangers de Talca x Deportes Valdivia -> Cobreloa x Deportes Puerto Montt
+  2016-17-0098 Ñublense x Curicó Unido -> Iberia x Deportes Copiapó
+  2016-17-0099 Deportes La Serena x Deportes Copiapó -> San Marcos de Arica x Santiago Morning
+  2016-17-0100 Deportes Puerto Montt x Iberia -> Rangers de Talca x Deportes Valdivia
+  2016-17-0101 Unión San Felipe x Coquimbo Unido -> Ñublense x Curicó Unido
+  2016-17-0102 Deportes Valdivia x Curicó Unido -> Deportes La Serena x Deportes Copiapó
+  2016-17-0103 Santiago Morning x San Marcos de Arica -> Deportes Puerto Montt x Iberia
+  2016-17-0104 Deportes Puerto Montt x Ñublense -> Cobreloa x Magallanes
+  2016-17-0105 Iberia x Cobreloa -> Unión San Felipe x Coquimbo Unido
+  2016-17-0106 Rangers de Talca x Coquimbo Unido -> Deportes Valdivia x Curicó Unido
+  2016-17-0107 Unión La Calera x Deportes Copiapó -> Santiago Morning x San Marcos de Arica
+  2016-17-0108 Deportes Copiapó x Deportes La Serena -> Deportes Puerto Montt x Ñublense
+  2016-17-0109 Curicó Unido x Deportes Puerto Montt -> Iberia x Cobreloa
+  2016-17-0111 San Marcos de Arica x Iberia -> Unión La Calera x Deportes Copiapó
+  2016-17-0112 Cobreloa x Santiago Morning -> Magallanes x Unión San Felipe
+  2016-17-0113 Deportes Copiapó x Deportes Valdivia -> Coquimbo Unido x Unión La Calera
+  2016-17-0114 Santiago Morning x Rangers de Talca -> Deportes Copiapó x Deportes La Serena
+  2016-17-0117 Cobreloa x Unión La Calera -> Unión San Felipe x Rangers de Talca
+  2016-17-0118 Magallanes x Deportes La Serena -> San Marcos de Arica x Iberia
+  2016-17-0120 Rangers de Talca x Ñublense -> Deportes Copiapó x Deportes Valdivia
+  2016-17-0121 Curicó Unido x Cobreloa -> Santiago Morning x Rangers de Talca
+  2016-17-0122 Coquimbo Unido x Magallanes -> Ñublense x Unión San Felipe
+  2016-17-0123 Unión San Felipe x Iberia -> San Marcos de Arica x Deportes Puerto Montt
+  2016-17-0124 Deportes Valdivia x Deportes La Serena -> Cobreloa x Unión La Calera
+  2016-17-0125 Iberia x Unión La Calera -> Magallanes x Deportes La Serena
+  2016-17-0126 Ñublense x Coquimbo Unido -> Iberia x Curicó Unido
+  2016-17-0127 Deportes La Serena x Rangers de Talca -> Deportes Puerto Montt x Santiago Morning
+  2016-17-0128 San Marcos de Arica x Curicó Unido -> Rangers de Talca x Ñublense
+  2016-17-0129 Cobreloa x Deportes Copiapó -> Unión La Calera x San Marcos de Arica
+  2016-17-0130 Santiago Morning x Deportes Valdivia -> Curicó Unido x Cobreloa
+  2016-17-0131 Deportes Copiapó x Iberia -> Coquimbo Unido x Magallanes
+  2016-17-0132 Deportes Puerto Montt x Cobreloa -> Unión San Felipe x Iberia
+  2016-17-0134 Coquimbo Unido x Unión San Felipe -> Iberia x Unión La Calera
+  2016-17-0135 Deportes Valdivia x San Marcos de Arica -> Ñublense x Coquimbo Unido
+  2016-17-0136 Curicó Unido x Ñublense -> Deportes La Serena x Rangers de Talca
+  2016-17-0137 Rangers de Talca x Magallanes -> San Marcos de Arica x Curicó Unido
+  2016-17-0138 Iberia x Deportes Puerto Montt -> Cobreloa x Deportes Copiapó
+  2016-17-0139 Coquimbo Unido x Deportes Copiapó -> Magallanes x Deportes Puerto Montt
+  2016-17-0140 Unión San Felipe x Curicó Unido -> Santiago Morning x Deportes Valdivia
+  2016-17-0141 San Marcos de Arica x Deportes La Serena -> Deportes Copiapó x Iberia
+  2016-17-0144 Unión La Calera x Magallanes -> Coquimbo Unido x Unión San Felipe
+  2016-17-0146 Santiago Morning x Unión San Felipe -> Curicó Unido x Ñublense
+  2016-17-0149 Magallanes x Ñublense -> Coquimbo Unido x Deportes Copiapó
+  2016-17-0151 Unión San Felipe x Deportes Copiapó -> San Marcos de Arica x Deportes La Serena
+  2016-17-0152 Iberia x Magallanes -> Cobreloa x Deportes Valdivia
+  2016-17-0153 Unión La Calera x Deportes Valdivia -> Ñublense x Santiago Morning
+  2016-17-0154 Curicó Unido x Santiago Morning -> Unión La Calera x Magallanes
+  2016-17-0155 Coquimbo Unido x Deportes La Serena -> Deportes Copiapó x San Marcos de Arica
+  2016-17-0156 Rangers de Talca x Deportes Puerto Montt -> Santiago Morning x Unión San Felipe
+  2016-17-0157 Deportes Copiapó x Rangers de Talca -> Deportes Puerto Montt x Unión La Calera
+  2016-17-0159 Santiago Morning x Coquimbo Unido -> Deportes La Serena x Iberia
+  2016-17-0160 Deportes La Serena x Unión La Calera -> Magallanes x Ñublense
+  2016-17-0161 Ñublense x San Marcos de Arica -> Curicó Unido x Coquimbo Unido
+  2016-17-0164 Unión San Felipe x Deportes La Serena -> Unión La Calera x Deportes Valdivia
+  2016-17-0165 Deportes Puerto Montt x Deportes Copiapó -> Curicó Unido x Santiago Morning
+  2016-17-0166 Coquimbo Unido x Deportes Valdivia -> San Marcos de Arica x Cobreloa
+  2016-17-0167 Rangers de Talca x Cobreloa -> Coquimbo Unido x Deportes La Serena
+  2016-17-0168 Ñublense x Iberia -> Rangers de Talca x Deportes Puerto Montt
+  2016-17-0169 San Marcos de Arica x Magallanes -> Deportes Copiapó x Rangers de Talca
+  2016-17-0170 Curicó Unido x Unión La Calera -> Deportes Valdivia x Iberia
+  2016-17-0172 Iberia x Rangers de Talca -> Deportes La Serena x Unión La Calera
+  2016-17-0174 Deportes Copiapó x Curicó Unido -> Cobreloa x Unión San Felipe
+  2016-17-0175 Cobreloa x Coquimbo Unido -> Magallanes x Curicó Unido
+  2016-17-0177 Deportes Valdivia x Magallanes -> Deportes Puerto Montt x Deportes Copiapó
+  2016-17-0178 Deportes La Serena x Cobreloa -> Coquimbo Unido x Deportes Valdivia
+  2016-17-0179 Unión San Felipe x San Marcos de Arica -> Rangers de Talca x Cobreloa
+  2016-17-0181 Deportes Puerto Montt x Coquimbo Unido -> San Marcos de Arica x Magallanes
+  2016-17-0184 Magallanes x Cobreloa -> Iberia x Rangers de Talca
+  2016-17-0185 Deportes Puerto Montt x Unión San Felipe -> Deportes La Serena x Ñublense
+  2016-17-0186 Rangers de Talca x Unión La Calera -> Deportes Copiapó x Curicó Unido
+  2016-17-0188 Ñublense x Deportes Copiapó -> Deportes Valdivia x Deportes Puerto Montt
+  2016-17-0189 Santiago Morning x Iberia -> Unión La Calera x Unión San Felipe
+  2016-17-0190 Curicó Unido x Deportes La Serena -> Deportes Valdivia x Magallanes
+  2018-0017 San Marcos de Arica x Deportes Copiapó -> Deportes Puerto Montt x Magallanes
+  2018-0018 Deportes Valdivia x Cobresal -> San Marcos de Arica x Deportes Copiapó
+  2018-0019 Cobreloa x Rangers de Talca -> Deportes Valdivia x Cobresal
+  2018-0020 Ñublense x Deportes La Serena -> Cobreloa x Rangers de Talca
+  2018-0021 Unión San Felipe x Santiago Morning -> Ñublense x Deportes La Serena
+  2018-0022 Deportes Melipilla x Santiago Wanderers -> Unión San Felipe x Santiago Morning
+  2018-0023 Deportes Barnechea x Ñublense -> Deportes Melipilla x Santiago Wanderers
+  2018-0025 San Marcos de Arica x Cobreloa -> Deportes Barnechea x Ñublense
+  2018-0026 Cobresal x Unión San Felipe -> Deportes La Serena x Coquimbo Unido
+  2018-0027 Deportes Copiapó x Deportes Puerto Montt -> San Marcos de Arica x Cobreloa
+  2018-0028 Santiago Morning x Deportes Melipilla -> Cobresal x Unión San Felipe
+  2018-0029 Rangers de Talca x Deportes Valdivia -> Deportes Copiapó x Deportes Puerto Montt
+  2018-0030 Deportes Puerto Montt x Deportes La Serena -> Magallanes x Santiago Wanderers
+  2018-0032 Coquimbo Unido x Cobreloa -> Rangers de Talca x Deportes Valdivia
+  2018-0033 Unión San Felipe x Deportes Barnechea -> Deportes Puerto Montt x Deportes La Serena
+  2018-0034 Santiago Wanderers x Santiago Morning -> Deportes Melipilla x Magallanes
+  2018-0035 Deportes Valdivia x San Marcos de Arica -> Coquimbo Unido x Cobreloa
+  2018-0036 Rangers de Talca x Deportes Copiapó -> Unión San Felipe x Deportes Barnechea
+  2018-0037 Cobresal x Ñublense -> Santiago Wanderers x Santiago Morning
+  2018-0038 Deportes Barnechea x Rangers de Talca -> Deportes Valdivia x San Marcos de Arica
+  2018-0039 Deportes Puerto Montt x Coquimbo Unido -> Rangers de Talca x Deportes Copiapó
+  2018-0040 Deportes Copiapó x Santiago Wanderers -> Cobresal x Ñublense
+  2018-0041 San Marcos de Arica x Deportes Melipilla -> Deportes Barnechea x Rangers de Talca
+  2018-0042 Cobreloa x Deportes Valdivia -> Deportes Puerto Montt x Coquimbo Unido
+  2018-0043 Ñublense x Unión San Felipe -> Deportes Copiapó x Santiago Wanderers
+  2018-0044 Magallanes x Cobresal -> San Marcos de Arica x Deportes Melipilla
+  2018-0045 Deportes La Serena x Santiago Morning -> Cobreloa x Deportes Valdivia
+  2018-0047 Deportes Melipilla x Deportes Barnechea -> Magallanes x Cobresal
+  2018-0048 Deportes Puerto Montt x Cobreloa -> Deportes La Serena x Santiago Morning
+  2018-0049 Rangers de Talca x San Marcos de Arica -> Santiago Morning x Ñublense
+  2018-0050 Deportes Valdivia x Coquimbo Unido -> Deportes Melipilla x Deportes Barnechea
+  2018-0051 Cobresal x Deportes Copiapó -> Deportes Puerto Montt x Cobreloa
+  2018-0052 Santiago Wanderers x Unión San Felipe -> Rangers de Talca x San Marcos de Arica
+  2018-0053 Deportes La Serena x Magallanes -> Deportes Valdivia x Coquimbo Unido
+  2018-0055 Coquimbo Unido x Rangers de Talca -> Santiago Wanderers x Unión San Felipe
+  2018-0056 Ñublense x Santiago Wanderers -> Deportes La Serena x Magallanes
+  2018-0057 Cobreloa x Deportes La Serena -> Deportes Barnechea x Cobresal
+  2018-0058 San Marcos de Arica x Deportes Puerto Montt -> Coquimbo Unido x Rangers de Talca
+  2018-0059 Deportes Copiapó x Santiago Morning -> Ñublense x Santiago Wanderers
+  2018-0060 Magallanes x Deportes Valdivia -> Cobreloa x Deportes La Serena
+  2018-0062 Deportes Puerto Montt x Ñublense -> Deportes Copiapó x Santiago Morning
+  2018-0063 Deportes Melipilla x Cobreloa -> Magallanes x Deportes Valdivia
+  2018-0064 Santiago Morning x Magallanes -> Unión San Felipe x Deportes Melipilla
+  2018-0065 Deportes Valdivia x Deportes Copiapó -> Unión San Felipe x San Marcos de Arica
+  2018-0066 Cobresal x Coquimbo Unido -> Deportes Puerto Montt x Ñublense
+  2018-0067 Santiago Wanderers x Rangers de Talca -> Deportes Melipilla x Cobreloa
+  2018-0068 Deportes La Serena x Deportes Barnechea -> Santiago Morning x Magallanes
+  2018-0069 Deportes Barnechea x Magallanes -> Deportes Valdivia x Deportes Copiapó
+  2018-0071 Deportes Puerto Montt x Deportes Valdivia -> Santiago Wanderers x Rangers de Talca
+  2018-0072 Ñublense x Deportes Melipilla -> Deportes La Serena x Deportes Barnechea
+  2018-0073 Cobreloa x Unión San Felipe -> Deportes Barnechea x Magallanes
+  2018-0074 San Marcos de Arica x Santiago Morning -> Rangers de Talca x Cobresal
+  2018-0075 Deportes Copiapó x Deportes La Serena -> Deportes Puerto Montt x Deportes Valdivia
+  2018-0076 Coquimbo Unido x Santiago Wanderers -> Ñublense x Deportes Melipilla
+  2018-0077 Santiago Wanderers x Deportes La Serena -> Cobreloa x Unión San Felipe
+  2018-0079 Unión San Felipe x Deportes Valdivia -> Deportes Copiapó x Deportes La Serena
+  2018-0080 Deportes Barnechea x San Marcos de Arica -> Coquimbo Unido x Santiago Wanderers
+  2018-0081 Magallanes x Deportes Copiapó -> Santiago Wanderers x Deportes La Serena
+  2018-0082 Ñublense x Coquimbo Unido -> Santiago Morning x Cobreloa
+  2018-0083 Deportes Melipilla x Rangers de Talca -> Unión San Felipe x Deportes Valdivia
+  2018-0085 Santiago Wanderers x Coquimbo Unido -> Magallanes x Deportes Copiapó
+  2018-0086 Deportes Puerto Montt x Cobresal -> Ñublense x Coquimbo Unido
+  2018-0087 Deportes Copiapó x Rangers de Talca -> Cobresal x Deportes Puerto Montt
+  2018-0089 San Marcos de Arica x Magallanes -> Rangers de Talca x Santiago Morning
+  2018-0090 Deportes Melipilla x Santiago Morning -> Deportes Puerto Montt x Santiago Wanderers
+  2018-0091 Magallanes x Ñublense -> Coquimbo Unido x Unión San Felipe
+  2018-0092 Unión San Felipe x Deportes La Serena -> Deportes Valdivia x Deportes Barnechea
+  2018-0093 Rangers de Talca x Deportes Puerto Montt -> San Marcos de Arica x Ñublense
+  2018-0096 Santiago Morning x Deportes Valdivia -> Deportes Copiapó x Deportes Melipilla
+  2018-0098 Deportes Copiapó x Magallanes -> Deportes Barnechea x Deportes Puerto Montt
+  2018-0100 Coquimbo Unido x Deportes La Serena -> Deportes Melipilla x Cobresal
+  2018-0101 Deportes Puerto Montt x San Marcos de Arica -> Magallanes x Rangers de Talca
+  2018-0102 Deportes Valdivia x Ñublense -> Santiago Morning x Coquimbo Unido
+  2018-0103 Magallanes x Unión San Felipe -> Deportes La Serena x San Marcos de Arica
+  2018-0105 Santiago Wanderers x Deportes Melipilla -> Deportes Puerto Montt x Unión San Felipe
+  2018-0106 San Marcos de Arica x Cobresal -> Coquimbo Unido x Deportes Melipilla
+  2018-0107 Deportes La Serena x Deportes Copiapó -> Magallanes x San Marcos de Arica
+  2018-0108 Deportes Copiapó x San Marcos de Arica -> Deportes Valdivia x Santiago Morning
+  2018-0110 Rangers de Talca x Deportes Melipilla -> Deportes Copiapó x Ñublense
+  2018-0111 Deportes Melipilla x Unión San Felipe -> Cobreloa x Deportes Barnechea
+  2018-0113 Santiago Morning x San Marcos de Arica -> Deportes Barnechea x Deportes Copiapó
+  2018-0114 Deportes Puerto Montt x Deportes Copiapó -> Santiago Morning x Cobresal
+  2018-0115 Cobresal x Deportes Melipilla -> Unión San Felipe x Rangers de Talca
+  2018-0116 Deportes Valdivia x Magallanes -> Deportes Melipilla x Deportes Puerto Montt
+  2018-0117 Ñublense x Deportes Barnechea -> Santiago Wanderers x Cobreloa
+  2018-0118 Rangers de Talca x Coquimbo Unido -> Deportes La Serena x Deportes Valdivia
+  2018-0119 Deportes La Serena x Santiago Wanderers -> San Marcos de Arica x Coquimbo Unido
+  2018-0121 Deportes Melipilla x Ñublense -> Rangers de Talca x Santiago Wanderers
+  2018-0122 Cobreloa x Santiago Morning -> Unión San Felipe x Deportes Puerto Montt
+  2018-0123 Deportes Copiapó x Unión San Felipe -> Coquimbo Unido x Ñublense
+  2018-0124 Rangers de Talca x Deportes Barnechea -> Cobreloa x Deportes Copiapó
+  2018-0125 Unión San Felipe x Coquimbo Unido -> Magallanes x Deportes La Serena
+  2018-0126 Deportes La Serena x Cobreloa -> Santiago Morning x Deportes Barnechea
+  2018-0128 Santiago Wanderers x Magallanes -> Deportes Melipilla x San Marcos de Arica
+  2018-0129 Deportes Copiapó x Cobresal -> Santiago Wanderers x Coquimbo Unido
+  2018-0131 Magallanes x Deportes Melipilla -> Deportes Puerto Montt x Cobresal
+  2018-0132 Deportes Barnechea x Unión San Felipe -> Deportes Copiapó x Rangers de Talca
+  2018-0135 Rangers de Talca x Magallanes -> Deportes La Serena x Deportes Melipilla
+  2018-0136 Cobreloa x Santiago Wanderers -> San Marcos de Arica x Magallanes
+  2018-0138 Santiago Wanderers x San Marcos de Arica -> Magallanes x Ñublense
+  2018-0139 Ñublense x Deportes Copiapó -> Unión San Felipe x Deportes La Serena
+  2018-0140 Deportes Valdivia x Deportes La Serena -> Rangers de Talca x Deportes Puerto Montt
+  2018-0141 Santiago Morning x Unión San Felipe -> Coquimbo Unido x Deportes Copiapó
+  2018-0143 Coquimbo Unido x Deportes Puerto Montt -> Deportes Valdivia x Santiago Wanderers
+  2018-0144 Santiago Wanderers x Deportes Valdivia -> Cobresal x Deportes Barnechea
+  2018-0145 Santiago Morning x Cobresal -> Deportes Barnechea x Coquimbo Unido
+  2018-0147 Cobresal x Santiago Morning -> Santiago Wanderers x Deportes Puerto Montt
+  2018-0148 Santiago Wanderers x Cobresal -> Cobreloa x Deportes Melipilla
+  2018-0150 Cobresal x Cobreloa -> Deportes Copiapó x Magallanes
+  2018-0151 Cobreloa x Cobresal -> Deportes La Serena x Rangers de Talca
+  2021-0240 Deportes Copiapó x Huachipato -> Cobreloa x San Marcos de Arica
+  2021-0241 Huachipato x Deportes Copiapó -> Santiago Morning x Deportes Temuco
+  2021-0242 Santiago Morning x Deportes Temuco -> Deportes Puerto Montt x Deportes Copiapó
+  2021-0243 Deportes Puerto Montt x Deportes Copiapó -> Deportes Temuco x Santiago Morning
+  2021-0244 Deportes Temuco x Santiago Morning -> Deportes Copiapó x Deportes Puerto Montt
+  2023-0241 Deportes Antofagasta x Deportes Iquique -> Deportes La Serena x Deportes Temuco
+  2023-0242 Deportes Temuco x Santiago Wanderers -> San Luis de Quillota x Deportes Antofagasta
+  2023-0244 San Luis de Quillota x Deportes Antofagasta -> Deportes Temuco x Deportes La Serena
+  2023-0245 Unión San Felipe x Santiago Wanderers -> Deportes Antofagasta x San Luis de Quillota
+  2023-0246 Deportes Temuco x Deportes La Serena -> Santiago Wanderers x Unión San Felipe
+  2024-0241 Deportes Limache x Magallanes -> Deportes Santa Cruz x Rangers de Talca
+  2024-0247 Deportes Santa Cruz x Rangers de Talca -> Deportes Limache x Magallanes
+  2025-0241 Deportes Concepción x Deportes Copiapó -> Rangers de Talca x San Marcos de Arica
+  2025-0242 San Marcos de Arica x Cobreloa -> Deportes Concepción x Deportes Antofagasta
+  2025-0243 Deportes Copiapó x Deportes Concepción -> Santiago Wanderers x Cobreloa
+  2025-0247 Rangers de Talca x San Marcos de Arica -> Deportes Concepción x Deportes Copiapó
+  2025-0248 Deportes Concepción x Deportes Antofagasta -> San Marcos de Arica x Cobreloa
+  2025-0249 Santiago Wanderers x Cobreloa -> Deportes Copiapó x Deportes Concepción
+
+## chi-3: 214 ids com outro jogo; ids novos 49; por temporada {'2013 Transición': 102, '2013/14': 47, '2015/16': 65}
+  2013-transicion-0009 Deportes Valdivia x Trasandino -> Colo Colo (reservas) x San Antonio Unido
+  2013-transicion-0010 Deportes Melipilla x Deportes Temuco -> Deportes Valdivia x Trasandino
+  2013-transicion-0011 Deportes Puerto Montt x Audax Italiano (reservas) -> Deportes Melipilla x Deportes Temuco
+  2013-transicion-0013 Deportes Melipilla x Iberia -> Deportes Valdivia x Audax Italiano (reservas)
+  2013-transicion-0014 Deportes Puerto Montt x Trasandino -> Deportes Melipilla x Iberia
+  2013-transicion-0015 Deportes Linares x Colo Colo (reservas) -> Deportes Puerto Montt x Trasandino
+  2013-transicion-0016 Deportes Temuco x San Antonio Unido -> Deportes Linares x Colo Colo (reservas)
+  2013-transicion-0018 Audax Italiano (reservas) x Deportes Melipilla -> Deportes Temuco x San Antonio Unido
+  2013-transicion-0019 Iberia x Ñublense (reservas) -> Trasandino x Unión Española (reservas)
+  2013-transicion-0020 San Antonio Unido x Deportes Valdivia -> Audax Italiano (reservas) x Deportes Melipilla
+  2013-transicion-0021 Colo Colo (reservas) x Deportes Puerto Montt -> Iberia x Ñublense (reservas)
+  2013-transicion-0022 Deportes Temuco x Deportes Linares -> San Antonio Unido x Deportes Valdivia
+  2013-transicion-0023 Unión Española (reservas) x Audax Italiano (reservas) -> Colo Colo (reservas) x Deportes Puerto Montt
+  2013-transicion-0025 Ñublense (reservas) x Deportes Temuco -> Unión Española (reservas) x Audax Italiano (reservas)
+  2013-transicion-0026 Colo Colo (reservas) x Deportes Valdivia -> Deportes Linares x Iberia
+  2013-transicion-0027 San Antonio Unido x Deportes Puerto Montt -> Ñublense (reservas) x Deportes Temuco
+  2013-transicion-0028 Deportes Melipilla x Trasandino -> Colo Colo (reservas) x Deportes Valdivia
+  2013-transicion-0031 Deportes Temuco x Colo Colo (reservas) -> Deportes Puerto Montt x Deportes Melipilla
+  2013-transicion-0032 Iberia x San Antonio Unido -> Deportes Linares x Trasandino
+  2013-transicion-0033 Deportes Valdivia x Unión Española (reservas) -> Deportes Temuco x Colo Colo (reservas)
+  2013-transicion-0034 Colo Colo (reservas) x Ñublense (reservas) -> Iberia x San Antonio Unido
+  2013-transicion-0036 San Antonio Unido x Deportes Linares -> Ñublense (reservas) x Audax Italiano (reservas)
+  2013-transicion-0037 Deportes Puerto Montt x Unión Española (reservas) -> Colo Colo (reservas) x Ñublense (reservas)
+  2013-transicion-0038 Audax Italiano (reservas) x Iberia -> Deportes Valdivia x Deportes Melipilla
+  2013-transicion-0039 Trasandino x Deportes Temuco -> San Antonio Unido x Deportes Linares
+  2013-transicion-0040 Deportes Melipilla x Colo Colo (reservas) -> Deportes Puerto Montt x Unión Española (reservas)
+  2013-transicion-0041 Unión Española (reservas) x San Antonio Unido -> Audax Italiano (reservas) x Iberia
+  2013-transicion-0042 Deportes Linares x Deportes Puerto Montt -> Trasandino x Deportes Temuco
+  2013-transicion-0043 Trasandino x Iberia -> Deportes Melipilla x Colo Colo (reservas)
+  2013-transicion-0044 Audax Italiano (reservas) x Deportes Temuco -> Unión Española (reservas) x San Antonio Unido
+  2013-transicion-0045 Ñublense (reservas) x Deportes Valdivia -> Deportes Linares x Deportes Puerto Montt
+  2013-transicion-0046 Unión Española (reservas) x Deportes Melipilla -> Trasandino x Iberia
+  2013-transicion-0047 San Antonio Unido x Trasandino -> Audax Italiano (reservas) x Deportes Temuco
+  2013-transicion-0049 Iberia x Colo Colo (reservas) -> Unión Española (reservas) x Deportes Melipilla
+  2013-transicion-0050 Deportes Linares x Audax Italiano (reservas) -> San Antonio Unido x Trasandino
+  2013-transicion-0051 Deportes Temuco x Deportes Valdivia -> Deportes Puerto Montt x Ñublense (reservas)
+  2013-transicion-0052 Ñublense (reservas) x San Antonio Unido -> Iberia x Colo Colo (reservas)
+  2013-transicion-0054 Colo Colo (reservas) x Unión Española (reservas) -> Deportes Temuco x Deportes Valdivia
+  2013-transicion-0055 Deportes Melipilla x Deportes Linares -> Ñublense (reservas) x San Antonio Unido
+  2013-transicion-0056 Deportes Valdivia x Iberia -> Audax Italiano (reservas) x Trasandino
+  2013-transicion-0057 Deportes Temuco x Deportes Puerto Montt -> Colo Colo (reservas) x Unión Española (reservas)
+  2013-transicion-0058 San Antonio Unido x Audax Italiano (reservas) -> Deportes Melipilla x Deportes Linares
+  2013-transicion-0059 Deportes Melipilla x Ñublense (reservas) -> Deportes Valdivia x Iberia
+  2013-transicion-0060 Unión Española (reservas) x Deportes Linares -> Deportes Temuco x Deportes Puerto Montt
+  2013-transicion-0061 Trasandino x Colo Colo (reservas) -> San Antonio Unido x Audax Italiano (reservas)
+  2013-transicion-0062 Iberia x Deportes Temuco -> Deportes Melipilla x Ñublense (reservas)
+  2013-transicion-0063 Deportes Valdivia x Deportes Puerto Montt -> Unión Española (reservas) x Deportes Linares
+  2013-transicion-0065 Deportes Valdivia x Deportes Linares -> Iberia x Deportes Temuco
+  2013-transicion-0067 Deportes Melipilla x San Antonio Unido -> Ñublense (reservas) x Trasandino
+  2013-transicion-0068 Colo Colo (reservas) x Audax Italiano (reservas) -> Deportes Valdivia x Deportes Linares
+  2013-transicion-0069 Deportes Temuco x Unión Española (reservas) -> Deportes Puerto Montt x Iberia
+  2013-transicion-0070 Audax Italiano (reservas) x Deportes Puerto Montt -> Deportes Melipilla x San Antonio Unido
+  2013-transicion-0071 Deportes Linares x Ñublense (reservas) -> Colo Colo (reservas) x Audax Italiano (reservas)
+  2013-transicion-0072 San Antonio Unido x Colo Colo (reservas) -> Deportes Temuco x Unión Española (reservas)
+  2013-transicion-0073 Deportes Temuco x Deportes Melipilla -> Audax Italiano (reservas) x Deportes Puerto Montt
+  2013-transicion-0074 Trasandino x Deportes Valdivia -> Deportes Linares x Ñublense (reservas)
+  2013-transicion-0075 Iberia x Unión Española (reservas) -> San Antonio Unido x Colo Colo (reservas)
+  2013-transicion-0078 Audax Italiano (reservas) x Deportes Valdivia -> Iberia x Unión Española (reservas)
+  2013-transicion-0079 Unión Española (reservas) x Ñublense (reservas) -> Iberia x Deportes Melipilla
+  2013-transicion-0080 Colo Colo (reservas) x Deportes Linares -> Trasandino x Deportes Puerto Montt
+  2013-transicion-0081 San Antonio Unido x Deportes Temuco -> Audax Italiano (reservas) x Deportes Valdivia
+  2013-transicion-0083 Ñublense (reservas) x Iberia -> Colo Colo (reservas) x Deportes Linares
+  2013-transicion-0085 Deportes Puerto Montt x Colo Colo (reservas) -> Unión Española (reservas) x Trasandino
+  2013-transicion-0086 Deportes Melipilla x Audax Italiano (reservas) -> Ñublense (reservas) x Iberia
+  2013-transicion-0087 Deportes Valdivia x San Antonio Unido -> Deportes Linares x Deportes Temuco
+  2013-transicion-0090 Trasandino x Deportes Melipilla -> Deportes Valdivia x San Antonio Unido
+  2013-transicion-0091 Deportes Temuco x Ñublense (reservas) -> Deportes Puerto Montt x San Antonio Unido
+  2013-transicion-0092 Deportes Valdivia x Colo Colo (reservas) -> Audax Italiano (reservas) x Unión Española (reservas)
+  2013-transicion-0093 Iberia x Deportes Linares -> Trasandino x Deportes Melipilla
+  2013-transicion-0095 Trasandino x Deportes Linares -> Deportes Valdivia x Colo Colo (reservas)
+  2013-transicion-0096 Audax Italiano (reservas) x Ñublense (reservas) -> Iberia x Deportes Linares
+  2013-transicion-0097 San Antonio Unido x Iberia -> Colo Colo (reservas) x Deportes Temuco
+  2013-transicion-0098 Deportes Melipilla x Deportes Puerto Montt -> Trasandino x Deportes Linares
+  2013-transicion-0099 Unión Española (reservas) x Deportes Valdivia -> Audax Italiano (reservas) x Ñublense (reservas)
+  2013-transicion-0100 Unión Española (reservas) x Deportes Puerto Montt -> San Antonio Unido x Iberia
+  2013-transicion-0101 Ñublense (reservas) x Colo Colo (reservas) -> Deportes Melipilla x Deportes Puerto Montt
+  2013-transicion-0102 Deportes Linares x San Antonio Unido -> Unión Española (reservas) x Deportes Valdivia
+  2013-transicion-0103 Deportes Melipilla x Deportes Valdivia -> Unión Española (reservas) x Deportes Puerto Montt
+  2013-transicion-0104 Iberia x Audax Italiano (reservas) -> Ñublense (reservas) x Colo Colo (reservas)
+  2013-transicion-0105 Deportes Temuco x Trasandino -> Deportes Linares x San Antonio Unido
+  2013-transicion-0106 Deportes Puerto Montt x Deportes Linares -> Deportes Melipilla x Deportes Valdivia
+  2013-transicion-0108 Deportes Valdivia x Ñublense (reservas) -> Deportes Temuco x Trasandino
+  2013-transicion-0109 San Antonio Unido x Unión Española (reservas) -> Deportes Puerto Montt x Deportes Linares
+  2013-transicion-0110 Iberia x Trasandino -> Deportes Temuco x Audax Italiano (reservas)
+  2013-transicion-0111 Colo Colo (reservas) x Deportes Melipilla -> Deportes Valdivia x Ñublense (reservas)
+  2013-transicion-0112 Ñublense (reservas) x Deportes Puerto Montt -> San Antonio Unido x Unión Española (reservas)
+  2013-transicion-0113 Audax Italiano (reservas) x Deportes Linares -> Iberia x Trasandino
+  2013-transicion-0114 Deportes Valdivia x Deportes Temuco -> Colo Colo (reservas) x Deportes Melipilla
+  2013-transicion-0115 Trasandino x San Antonio Unido -> Ñublense (reservas) x Deportes Puerto Montt
+  2013-transicion-0116 Colo Colo (reservas) x Iberia -> Audax Italiano (reservas) x Deportes Linares
+  2013-transicion-0117 Deportes Melipilla x Unión Española (reservas) -> Deportes Valdivia x Deportes Temuco
+  2013-transicion-0119 Deportes Puerto Montt x Deportes Temuco -> Colo Colo (reservas) x Iberia
+  2013-transicion-0120 Trasandino x Audax Italiano (reservas) -> Deportes Melipilla x Unión Española (reservas)
+  2013-transicion-0121 Deportes Linares x Deportes Melipilla -> San Antonio Unido x Ñublense (reservas)
+  2013-transicion-0122 Iberia x Deportes Valdivia -> Deportes Puerto Montt x Deportes Temuco
+  2013-transicion-0123 Unión Española (reservas) x Colo Colo (reservas) -> Trasandino x Audax Italiano (reservas)
+  2013-transicion-0124 Deportes Puerto Montt x Deportes Valdivia -> Deportes Linares x Deportes Melipilla
+  2013-transicion-0125 Deportes Linares x Unión Española (reservas) -> Iberia x Deportes Valdivia
+  2013-transicion-0126 Ñublense (reservas) x Deportes Melipilla -> Unión Española (reservas) x Colo Colo (reservas)
+  2013-transicion-0127 Deportes Temuco x Iberia -> Deportes Puerto Montt x Deportes Valdivia
+  2013-transicion-0128 Colo Colo (reservas) x Trasandino -> Deportes Linares x Unión Española (reservas)
+  2013-transicion-0129 Audax Italiano (reservas) x San Antonio Unido -> Ñublense (reservas) x Deportes Melipilla
+  2013-14-0006 Deportes Valdivia x Deportes Puerto Montt -> Colo Colo (reservas) x Deportes Melipilla
+  2013-14-0007 Unión Española (reservas) x Trasandino -> Deportes Linares x Audax Italiano (reservas)
+  2013-14-0008 Trasandino x Deportes Linares -> Deportes Valdivia x Deportes Puerto Montt
+  2013-14-0012 San Antonio Unido x Ñublense (reservas) -> Unión Española (reservas) x Trasandino
+  2013-14-0014 Iberia x Deportes Puerto Montt -> San Antonio Unido x Deportes Valdivia
+  2013-14-0018 Deportes Puerto Montt x San Antonio Unido -> Audax Italiano (reservas) x Deportes Melipilla
+  2013-14-0020 Malleco Unido x Trasandino -> Deportes Valdivia x Iberia
+  2013-14-0021 Deportes Melipilla x Iberia -> Malleco Unido x Deportes Puerto Montt
+  2013-14-0022 Ñublense (reservas) x Unión Española (reservas) -> Deportes Melipilla x San Antonio Unido
+  2013-14-0025 Deportes Melipilla x Colo Colo (reservas) -> San Antonio Unido x Audax Italiano (reservas)
+  2013-14-0027 Deportes Valdivia x Audax Italiano (reservas) -> Iberia x Unión Española (reservas)
+  2013-14-0029 Unión Española (reservas) x San Antonio Unido -> Trasandino x Deportes Melipilla
+  2013-14-0030 Trasandino x Unión Española (reservas) -> Colo Colo (reservas) x Malleco Unido
+  2013-14-0031 San Antonio Unido x Iberia -> Deportes Valdivia x Trasandino
+  2013-14-0032 Deportes Puerto Montt x Deportes Valdivia -> Deportes Linares x Iberia
+  2013-14-0033 Colo Colo (reservas) x Ñublense (reservas) -> Malleco Unido x San Antonio Unido
+  2013-14-0035 Audax Italiano (reservas) x Deportes Linares -> Unión Española (reservas) x Colo Colo (reservas)
+  2013-14-0036 Deportes Valdivia x San Antonio Unido -> Audax Italiano (reservas) x Deportes Puerto Montt
+  2013-14-0037 Deportes Melipilla x Audax Italiano (reservas) -> San Antonio Unido x Deportes Linares
+  2013-14-0038 Deportes Linares x Trasandino -> Deportes Melipilla x Deportes Puerto Montt
+  2013-14-0042 San Antonio Unido x Deportes Melipilla -> Iberia x Audax Italiano (reservas)
+  2013-14-0044 Trasandino x Colo Colo (reservas) -> Iberia x Malleco Unido
+  2013-14-0045 Iberia x Deportes Valdivia -> Deportes Linares x Unión Española (reservas)
+  2013-14-0046 Ñublense (reservas) x Deportes Linares -> Colo Colo (reservas) x San Antonio Unido
+  2013-14-0049 Deportes Melipilla x Trasandino -> Deportes Puerto Montt x Colo Colo (reservas)
+  2013-14-0050 Deportes Linares x Deportes Puerto Montt -> Malleco Unido x Audax Italiano (reservas)
+  2013-14-0051 Malleco Unido x Colo Colo (reservas) -> Trasandino x San Antonio Unido
+  2013-14-0052 Audax Italiano (reservas) x San Antonio Unido -> Deportes Melipilla x Deportes Linares
+  2013-14-0054 San Antonio Unido x Malleco Unido -> Unión Española (reservas) x Deportes Valdivia
+  2013-14-0055 Deportes Puerto Montt x Audax Italiano (reservas) -> San Antonio Unido x Ñublense (reservas)
+  2013-14-0056 Deportes Melipilla x Ñublense (reservas) -> Deportes Valdivia x Malleco Unido
+  2013-14-0057 Trasandino x Deportes Valdivia -> Iberia x Deportes Puerto Montt
+  2013-14-0058 Iberia x Deportes Linares -> Unión Española (reservas) x Deportes Melipilla
+  2013-14-0060 Deportes Valdivia x Colo Colo (reservas) -> Audax Italiano (reservas) x Trasandino
+  2013-14-0064 Ñublense (reservas) x Trasandino -> Deportes Melipilla x Iberia
+  2013-14-0065 Audax Italiano (reservas) x Iberia -> Ñublense (reservas) x Unión Española (reservas)
+  2013-14-0067 Deportes Melipilla x Deportes Valdivia -> Iberia x Trasandino
+  2013-14-0068 Trasandino x Deportes Puerto Montt -> Deportes Melipilla x Colo Colo (reservas)
+  2013-14-0071 Unión Española (reservas) x Deportes Linares -> Ñublense (reservas) x Deportes Puerto Montt
+  2013-14-0073 Deportes Linares x Deportes Melipilla -> Trasandino x Unión Española (reservas)
+  2013-14-0078 Deportes Puerto Montt x Iberia -> Audax Italiano (reservas) x Deportes Linares
+  2013-14-0079 Deportes Linares x Colo Colo (reservas) -> Deportes Valdivia x San Antonio Unido
+  2013-14-0081 Malleco Unido x Deportes Valdivia -> Deportes Linares x Trasandino
+  2013-14-0082 Trasandino x Audax Italiano (reservas) -> Malleco Unido x Ñublense (reservas)
+  2013-14-0083 Ñublense (reservas) x San Antonio Unido -> Unión Española (reservas) x Deportes Puerto Montt
+  2013-14-0087 Deportes Valdivia x Deportes Linares -> Trasandino x Colo Colo (reservas)
+  2013-14-0088 Colo Colo (reservas) x Audax Italiano (reservas) -> Iberia x Deportes Valdivia
+  2015-16-0157 Naval de Talcahuano x Deportes Valdivia -> Municipal Mejillones x Deportes Ovalle
+  2015-16-0158 San Antonio Unido x Deportes Santa Cruz -> Lota Schwager x Malleco Unido
+  2015-16-0159 Trasandino x Municipal La Pintana -> Colchagua x Deportes Melipilla
+  2015-16-0160 Deportes Valdivia x Trasandino -> Deportes Melipilla x Deportes Linares
+  2015-16-0161 Municipal La Pintana x San Antonio Unido -> Deportes Ovalle x Colchagua
+  2015-16-0162 Deportes Santa Cruz x Naval de Talcahuano -> Malleco Unido x Municipal Mejillones
+  2015-16-0163 San Antonio Unido x Deportes Valdivia -> Municipal Mejillones x Lota Schwager
+  2015-16-0164 Municipal La Pintana x Deportes Santa Cruz -> Deportes Linares x Deportes Ovalle
+  2015-16-0165 Trasandino x Naval de Talcahuano -> Colchagua x Malleco Unido
+  2015-16-0166 Deportes Valdivia x Deportes Santa Cruz -> Lota Schwager x Colchagua
+  2015-16-0167 Trasandino x San Antonio Unido -> Malleco Unido x Deportes Linares
+  2015-16-0168 Naval de Talcahuano x Municipal La Pintana -> Deportes Ovalle x Deportes Melipilla
+  2015-16-0169 San Antonio Unido x Naval de Talcahuano -> Deportes Melipilla x Malleco Unido
+  2015-16-0170 Municipal La Pintana x Deportes Valdivia -> Deportes Linares x Lota Schwager
+  2015-16-0171 Deportes Santa Cruz x Trasandino -> Colchagua x Municipal Mejillones
+  2015-16-0172 Deportes Santa Cruz x San Antonio Unido -> Lota Schwager x Deportes Melipilla
+  2015-16-0173 Municipal La Pintana x Trasandino -> Municipal Mejillones x Deportes Linares
+  2015-16-0174 Deportes Valdivia x Naval de Talcahuano -> Malleco Unido x Deportes Ovalle
+  2015-16-0175 San Antonio Unido x Municipal La Pintana -> Deportes Ovalle x Lota Schwager
+  2015-16-0176 Trasandino x Deportes Valdivia -> Deportes Melipilla x Municipal Mejillones
+  2015-16-0177 Naval de Talcahuano x Deportes Santa Cruz -> Deportes Linares x Colchagua
+  2015-16-0178 Deportes Valdivia x San Antonio Unido -> Deportes Ovalle x Municipal Mejillones
+  2015-16-0179 Deportes Santa Cruz x Municipal La Pintana -> Deportes Melipilla x Colchagua
+  2015-16-0180 Naval de Talcahuano x Trasandino -> Malleco Unido x Lota Schwager
+  2015-16-0181 San Antonio Unido x Trasandino -> Colchagua x Deportes Ovalle
+  2015-16-0182 Municipal La Pintana x Naval de Talcahuano -> Municipal Mejillones x Malleco Unido
+  2015-16-0183 Deportes Santa Cruz x Deportes Valdivia -> Deportes Linares x Deportes Melipilla
+  2015-16-0184 Naval de Talcahuano x San Antonio Unido -> Lota Schwager x Municipal Mejillones
+  2015-16-0185 Trasandino x Deportes Santa Cruz -> Deportes Ovalle x Deportes Linares
+  2015-16-0186 Deportes Valdivia x Municipal La Pintana -> Malleco Unido x Colchagua
+  2015-16-0193 Municipal Mejillones x Lota Schwager -> Deportes Ovalle x Malleco Unido
+  2015-16-0194 Deportes Linares x Deportes Ovalle -> Deportes Melipilla x Lota Schwager
+  2015-16-0195 Colchagua x Malleco Unido -> Deportes Linares x Municipal Mejillones
+  2015-16-0197 Malleco Unido x Deportes Linares -> Municipal Mejillones x Deportes Melipilla
+  2015-16-0198 Deportes Ovalle x Deportes Melipilla -> Colchagua x Deportes Linares
+  2015-16-0199 Deportes Melipilla x Malleco Unido -> Naval de Talcahuano x Deportes Valdivia
+  2015-16-0200 Deportes Linares x Lota Schwager -> San Antonio Unido x Deportes Santa Cruz
+  2015-16-0201 Colchagua x Municipal Mejillones -> Trasandino x Municipal La Pintana
+  2015-16-0202 Lota Schwager x Deportes Melipilla -> Deportes Valdivia x Trasandino
+  2015-16-0203 Municipal Mejillones x Deportes Linares -> Municipal La Pintana x San Antonio Unido
+  2015-16-0204 Malleco Unido x Deportes Ovalle -> Deportes Santa Cruz x Naval de Talcahuano
+  2015-16-0205 Deportes Ovalle x Lota Schwager -> San Antonio Unido x Deportes Valdivia
+  2015-16-0206 Deportes Melipilla x Municipal Mejillones -> Municipal La Pintana x Deportes Santa Cruz
+  2015-16-0207 Deportes Linares x Colchagua -> Trasandino x Naval de Talcahuano
+  2015-16-0208 Deportes Ovalle x Municipal Mejillones -> Deportes Valdivia x Deportes Santa Cruz
+  2015-16-0209 Deportes Melipilla x Colchagua -> Trasandino x San Antonio Unido
+  2015-16-0210 Malleco Unido x Lota Schwager -> Naval de Talcahuano x Municipal La Pintana
+  2015-16-0211 Colchagua x Deportes Ovalle -> San Antonio Unido x Naval de Talcahuano
+  2015-16-0212 Municipal Mejillones x Malleco Unido -> Municipal La Pintana x Deportes Valdivia
+  2015-16-0213 Deportes Linares x Deportes Melipilla -> Deportes Santa Cruz x Trasandino
+  2015-16-0214 Lota Schwager x Municipal Mejillones -> Deportes Santa Cruz x San Antonio Unido
+  2015-16-0215 Deportes Ovalle x Deportes Linares -> Municipal La Pintana x Trasandino
+  2015-16-0216 Malleco Unido x Colchagua -> Deportes Valdivia x Naval de Talcahuano
+  2015-16-0217 Deportes Melipilla x Deportes Ovalle -> San Antonio Unido x Municipal La Pintana
+  2015-16-0218 Deportes Linares x Malleco Unido -> Trasandino x Deportes Valdivia
+  2015-16-0219 Colchagua x Lota Schwager -> Naval de Talcahuano x Deportes Santa Cruz
+  2015-16-0220 Lota Schwager x Deportes Linares -> Deportes Valdivia x San Antonio Unido
+  2015-16-0221 Municipal Mejillones x Colchagua -> Deportes Santa Cruz x Municipal La Pintana
+  2015-16-0222 Malleco Unido x Deportes Melipilla -> Naval de Talcahuano x Trasandino
+  2015-16-0223 Deportes Ovalle x Malleco Unido -> San Antonio Unido x Trasandino
+  2015-16-0224 Deportes Melipilla x Lota Schwager -> Municipal La Pintana x Naval de Talcahuano
+  2015-16-0225 Deportes Linares x Municipal Mejillones -> Deportes Santa Cruz x Deportes Valdivia
+  2015-16-0226 Lota Schwager x Deportes Ovalle -> Naval de Talcahuano x San Antonio Unido
+  2015-16-0227 Municipal Mejillones x Deportes Melipilla -> Trasandino x Deportes Santa Cruz
+  2015-16-0228 Colchagua x Deportes Linares -> Deportes Valdivia x Municipal La Pintana
+
+## chi-copa: 0 ids com outro jogo; ids novos 0; por temporada {}
+
+## chi-copa-liga: 0 ids com outro jogo; ids novos 0; por temporada {}
+
+## chi-supercopa: 0 ids com outro jogo; ids novos 0; por temporada {}

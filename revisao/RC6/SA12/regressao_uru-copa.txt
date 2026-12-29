@@ -1,0 +1,31 @@
+===== uru-copa: 06582ab0 x 9b13dd49c; edições 4 -> 4; clubes 100 -> 100
+  total jogos: 221 -> 221
+  total gols: 564 -> 564
+  total sem_data: 0 -> 0
+  total ncls: 222 -> 222
+  gols com autor: 538 -> 538; artilheiros: 5 -> 0
+  clube SUMIU: Sportivo Italiano de Montevideo
+  clube NOVO: Deportivo Italiano de Montevideo
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+-- jogos: saíram 3, entraram 3, mando trocado 0
+  SAIU: 2022 | Primeira fase | 2022-07-07 Juanicó 1-2 Sportivo Italiano de Montevideo [rsssf:uru2022:2997]
+  SAIU: 2022 | Segunda fase | 2022-08-10 La Luz 1-1 Sportivo Italiano de Montevideo [rsssf:uru2022:3015]
+  SAIU: 2023 | Primeira fase | 2023-08-21 Basáñez 1-0 Sportivo Italiano de Montevideo [rsssf:uru2023:3052]
+  ENTROU: 2022 | Primeira fase | 2022-07-07 Juanicó 1-2 Deportivo Italiano de Montevideo [rsssf:uru2022:2997]
+  ENTROU: 2022 | Segunda fase | 2022-08-10 La Luz 1-1 Deportivo Italiano de Montevideo [rsssf:uru2022:3015]
+  ENTROU: 2023 | Primeira fase | 2023-08-21 Basáñez 1-0 Deportivo Italiano de Montevideo [rsssf:uru2023:3052]
+-- placares mudados: 2
+  PLACAR: 2022 | Primeira fase | 2022-08-03 Porongos de Flores - wo_v Boquita de Sarandí Grande [rsssf:uru2022:2869]  era - awd pen - -> pen -
+  PLACAR: 2022 | Primeira fase | 2022-07-20 Quilmes de Florida - wo_m Villa Española [rsssf:uru2022:2864]  era - awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 0 em 0 edições
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 3
+  ID 2022-0013: 2022 Juanicó x Sportivo Italiano de Montevideo -> 2022 Juanicó x Deportivo Italiano de Montevideo
+  ID 2022-0039: 2022 La Luz x Sportivo Italiano de Montevideo -> 2022 La Luz x Deportivo Italiano de Montevideo
+  ID 2023-0005: 2023 Basáñez x Sportivo Italiano de Montevideo -> 2023 Basáñez x Deportivo Italiano de Montevideo
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras no atual: 0

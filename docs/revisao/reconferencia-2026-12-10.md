@@ -552,3 +552,18 @@ Oceania 18, CONCACAF 6.
 `achados.csv` em 29/12 (3): 3318 achados, 655 abertos (63 altos, 247 médios, 345 baixos), 2183 corrigidos, 480
 `nao-e-erro`. Abertos por dono: América do Sul 270, Europa 141, Brasil 103, banco e painel 83, Ásia 22, África 20,
 Oceania 10, CONCACAF 6.
+
+## 28. América do Sul: parecer de 23/12 (partes 1 a 4), reconferência de 29/12/2026
+
+- **SA7 a SA12 (Chile; Peru; Venezuela; Bolívia e Paraguai; Equador e Colômbia; Uruguai e Argentina):** 270 ids contra
+  06582ab0: 239 corrigidos, 24 abertos, 7 `nao-e-erro`; 39 dos 42 altos corrigidos (abertos VEN2-002, VEN2-004, URU3-005).
+  Campeões e vices mudados todos com id, decisão ou ok do Guilherme. Novos RC5-388 a 421 (1 alto: RC5-417, arg-2 1994/95,
+  regressão do rebaixado; 16 médios). 30 sobem e 15 recarregam pelo c91955e2; esperam per-1, col-2, chi-copa, ven-copa,
+  ven-2, ven-3, arg-2, uru-3.
+- **Decisões:** D-257 (ven-copa, intervalo no título da fase), D-258 (coluna "Día"), D-259 (jogo suspenso: data do início,
+  regra comum), D-260 (uru-3 2026 vice Bella Italia).
+- Recados: 29/12 à América do Sul e 29/12 (4) ao agente 1. Roteiro: `revisao/RC6/brutos/brief-sa-29-12.md`.
+
+`achados.csv` em 29/12 (4): 3352 achados, 443 abertos (25 altos, 153 médios, 265 baixos), 2422 corrigidos, 487
+`nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 83, América do Sul 58, Ásia 22, África 20,
+Oceania 10, CONCACAF 6.

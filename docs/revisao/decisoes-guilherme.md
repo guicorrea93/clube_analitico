@@ -189,6 +189,10 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-254 (Brasil, 26/12):** o agente 1 (5a862453) subiu ES, AP, DF, MS, RR, RO, RN, PB, MA e SE e recarregou SP, PA, SC e Série C pelo dfd9b513 sem a liberação da revisão (RC5-269 vice de SC 1931 no ar). Resposta: deixar no ar; a coleta Brasil conserta primeiro RC5-269 e as regressões, e o agente 1 recarrega quando a revisão liberar.
 - **D-255 (painel, 26/12):** a nota "data entre ..." (D-228) aparece na aba Jogos no lugar da data, nos jogos sem data; numa etapa própria do agente 1, conferida pela revisão depois.
 - **D-256 (Brasil, PI 2016, 29/12):** a final do 2º turno fica com o 3-1 de campo, a nota do TJD-PI e o -3 do Altos (B); não vira W.O.
+- **D-257 (América do Sul, ven-copa, 29/12):** o intervalo no título de uma fase só de ida e volta numa linha dá as duas datas (ida no 1º dia, volta no último), como o colchete sozinho (A); intervalo longo, de várias semanas, fica sem data.
+- **D-258 (regra comum, 29/12):** quando a página dá o intervalo da rodada e o dia da semana de cada jogo (coluna "Día"), o jogo ganha a data pelo dia da semana dentro do intervalo, com a nota "dia pela coluna Día da página" (A; par-2 2011, como a col-2 2011).
+- **D-259 (regra comum, 29/12):** jogo suspenso e completado depois fica com a data do início e a nota "suspenso em ... e completado em ..." (A; QU-005); vale para as outras coletas daqui para a frente.
+- **D-260 (América do Sul, uru-3, 29/12):** 2026 vice Sportivo Bella Italia (2º do Torneo Final e vencedor do Segundo Ascenso), CD Colonia 3º, com a página nova e os jogos que faltam (A).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3980,6 +3984,17 @@ Provas completas: revisao/RC6/brutos/decisoes_AS6.md, decisoes_AS7.md, decisoes_
 Prova: a tabela da final do 2º turno na página tira 3 pontos do Altos e não dá os pontos ao River; a imprensa fala em perda
 do título do turno, sem W.O.; só o ogol marca "DA"; o projeto já trata jogador irregular como ajuste com o jogo de campo
 (SA-001, RR 2014, RO 2016). Detalhe: revisao/RC6/brutos/decisoes_BR14.md.
+
+## Decisões novas (29/12/2026, América do Sul: reconferência do parecer de 23/12)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-257 | ven-copa | Intervalo no título da fase sobre jogos de ida e volta: dá as duas datas? (345 jogos; 18 perderam a data) | A: as duas datas (**respondida 29/12**) |
+| D-258 | regra comum (par-2 2011) | Intervalo da rodada + coluna "Día" com o dia da semana: data pelo dia? | A: data pela coluna, com nota (**respondida 29/12**) |
+| D-259 | regra comum (QU-005) | Jogo suspenso e completado depois: data do início ou do fim? | A: data do início, com a nota (**respondida 29/12**) |
+| D-260 | uru-3 | 2026: vice Bella Italia, agora que a última rodada saiu? | A: Bella Italia vice, Colonia 3º (**respondida 29/12**) |
+
+Provas: revisao/RC6/brutos/decisoes_SA9.md, decisoes_SA10.md e decisoes_SA12.md.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

@@ -1,0 +1,408 @@
+==================== ven-1
+-- 1981
+    clubes classif. +['Falcón FC (Venezuela)'] -['Falcón FC']
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 22: Atlético Falcón 0-2 Falcón FC; Deportivo Táchira 2-0 Falcón FC; Lara FC 1-0 Falcón FC; Falcón FC 0-1 Valencia FC; Falcón FC 0-1 Atlético Zamora; Deportivo Galicia 1-1 Falcón FC
+    jogos que ENTRARAM 22: Atlético Falcón 0-2 Falcón FC (Venezuela); Deportivo Táchira 2-0 Falcón FC (Venezuela); Lara FC 1-0 Falcón FC (Venezuela); Falcón FC (Venezuela) 0-1 Valencia FC; Falcón FC (Venezuela) 0-1 Atlético Zamora; Deportivo Galicia 1-1 Falcón FC (Venezuela)
+-- 1994/95
+    pódio ['Caracas FC', 'Minervén', 'Mineros de Guayana'] -> ['Caracas FC', 'Minervén', 'Trujillanos']
+    ordem mudou em 14 clubes (ex.: Mineros de Guayana 3->5; Trujillanos 4->3; El Vigía FC 5->9; Estudiantes de Mérida 6->10)
+    jogos 203 -> 204
+    sem data 203 -> 204
+    jogos que ENTRARAM 1: Universidad de Los Andes - Trujillanos
+-- 1997/98
+    ordem mudou em 2 clubes (ex.: Mineros de Guayana 9->10; Nacional Táchira 10->9)
+    gols 745 -> 746
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 1: Nacional Táchira 1-1 Carabobo FC
+    jogos que ENTRARAM 1: Nacional Táchira 3-0 Carabobo FC
+## ids: base 13580 novo 13581; sumiram 0; novos 1; mudaram de jogo 180
+   id 1981-0002: 1981 Atlético Falcón x Falcón FC (1981-05-17) -> 1981 Atlético Falcón x Falcón FC (Venezuela) (1981-05-17)
+   id 1981-0007: 1981 Deportivo Táchira x Falcón FC (1981-05-24) -> 1981 Deportivo Táchira x Falcón FC (Venezuela) (1981-05-24)
+   id 1981-0017: 1981 Lara FC x Falcón FC (1981-05-31) -> 1981 Lara FC x Falcón FC (Venezuela) (1981-05-31)
+   id 1981-0022: 1981 Falcón FC x Valencia FC (1981-06-07) -> 1981 Falcón FC (Venezuela) x Valencia FC (1981-06-07)
+   id 1981-0029: 1981 Falcón FC x Atlético Zamora (1981-06-14) -> 1981 Falcón FC (Venezuela) x Atlético Zamora (1981-06-14)
+   id 1981-0031: 1981 Deportivo Galicia x Falcón FC (1981-06-20) -> 1981 Deportivo Galicia x Falcón FC (Venezuela) (1981-06-20)
+   id 1981-0039: 1981 Deportivo Italia x Falcón FC (1981-06-24) -> 1981 Deportivo Italia x Falcón FC (Venezuela) (1981-06-24)
+   id 1981-0045: 1981 Deportivo Portugués x Falcón FC (1981-07-01) -> 1981 Deportivo Portugués x Falcón FC (Venezuela) (1981-07-01)
+   id 1981-0052: 1981 Falcón FC x Universidad de Los Andes (1981-07-05) -> 1981 Falcón FC (Venezuela) x Universidad de Los Andes (1981-07-05)
+   id 1981-0060: 1981 Portuguesa FC x Falcón FC (1981-07-12) -> 1981 Portuguesa FC x Falcón FC (Venezuela) (1981-07-12)
+   id 1981-0071: 1981 Falcón FC x Atlético Falcón (1981-07-26) -> 1981 Falcón FC (Venezuela) x Atlético Falcón (1981-07-26)
+   id 1981-0073: 1981 Falcón FC x Deportivo Táchira (1981-08-02) -> 1981 Falcón FC (Venezuela) x Deportivo Táchira (1981-08-02)
+   id 1981-0080: 1981 Falcón FC x Lara FC (1981-08-09) -> 1981 Falcón FC (Venezuela) x Lara FC (1981-08-09)
+   id 1981-0086: 1981 Valencia FC x Falcón FC (1981-08-16) -> 1981 Valencia FC x Falcón FC (Venezuela) (1981-08-16)
+   id 1981-0089: 1981 Falcón FC x Estudiantes de Mérida (1981-08-19) -> 1981 Falcón FC (Venezuela) x Estudiantes de Mérida (1981-08-19)
+   id 1981-0092: 1981 Atlético Zamora x Falcón FC (1981-08-23) -> 1981 Atlético Zamora x Falcón FC (Venezuela) (1981-08-23)
+   id 1981-0100: 1981 Falcón FC x Deportivo Galicia (1981-08-30) -> 1981 Falcón FC (Venezuela) x Deportivo Galicia (1981-08-30)
+   id 1981-0105: 1981 Falcón FC x Deportivo Italia (1981-09-06) -> 1981 Falcón FC (Venezuela) x Deportivo Italia (1981-09-06)
+   id 1981-0112: 1981 Estudiantes de Mérida x Falcón FC (1981-09-13) -> 1981 Estudiantes de Mérida x Falcón FC (Venezuela) (1981-09-13)
+   id 1981-0120: 1981 Falcón FC x Deportivo Portugués (1981-09-20) -> 1981 Falcón FC (Venezuela) x Deportivo Portugués (1981-09-20)
+   id 1981-0126: 1981 Universidad de Los Andes x Falcón FC (1981-09-27) -> 1981 Universidad de Los Andes x Falcón FC (Venezuela) (1981-09-27)
+   id 1981-0131: 1981 Portuguesa FC x Falcón FC (1981-10-04) -> 1981 Portuguesa FC x Falcón FC (Venezuela) (1981-10-04)
+   id 1994-95-0046: 1994/95 Mineros de Guayana x Minervén () -> 1994/95 Universidad de Los Andes x Trujillanos ()
+   id 1994-95-0047: 1994/95 Industriales del Caroní x Monagas SC () -> 1994/95 Mineros de Guayana x Minervén ()
+   id 1994-95-0048: 1994/95 El Vigía FC x Estudiantes de Mérida () -> 1994/95 Industriales del Caroní x Monagas SC ()
+   id 1994-95-0049: 1994/95 Deportivo Táchira x Atlético Zulia () -> 1994/95 El Vigía FC x Estudiantes de Mérida ()
+   id 1994-95-0050: 1994/95 Deportivo Italia x CS Marítimo () -> 1994/95 Deportivo Táchira x Atlético Zulia ()
+   id 1994-95-0051: 1994/95 Llaneros de Guanare x Saman de Aragua () -> 1994/95 Deportivo Italia x CS Marítimo ()
+   id 1994-95-0052: 1994/95 Unión Deportiva Lara x Atlético Zamora () -> 1994/95 Llaneros de Guanare x Saman de Aragua ()
+   id 1994-95-0053: 1994/95 Marinos de Sucre x Caracas FC () -> 1994/95 Unión Deportiva Lara x Atlético Zamora ()
+   id 1994-95-0054: 1994/95 Trujillanos x San Cristóbal FC () -> 1994/95 Marinos de Sucre x Caracas FC ()
+   id 1994-95-0055: 1994/95 Industriales del Caroní x Mineros de Guayana () -> 1994/95 Trujillanos x San Cristóbal FC ()
+   id 1994-95-0056: 1994/95 Deportivo Táchira x El Vigía FC () -> 1994/95 Industriales del Caroní x Mineros de Guayana ()
+   id 1994-95-0057: 1994/95 Atlético Zulia x Estudiantes de Mérida () -> 1994/95 Deportivo Táchira x El Vigía FC ()
+   id 1994-95-0058: 1994/95 Valencia FC x CS Marítimo () -> 1994/95 Atlético Zulia x Estudiantes de Mérida ()
+   id 1994-95-0059: 1994/95 Deportivo Italia x Deportivo Tuy () -> 1994/95 Valencia FC x CS Marítimo ()
+   id 1994-95-0060: 1994/95 Llaneros de Guanare x Unión Deportiva Lara () -> 1994/95 Deportivo Italia x Deportivo Tuy ()
+   id 1994-95-0061: 1994/95 Saman de Aragua x Atlético Zamora () -> 1994/95 Llaneros de Guanare x Unión Deportiva Lara ()
+   id 1994-95-0062: 1994/95 Anzoátegui FC (1967) x Caracas FC () -> 1994/95 Saman de Aragua x Atlético Zamora ()
+   id 1994-95-0063: 1994/95 Deportivo Italia x San Cristóbal FC () -> 1994/95 Anzoátegui FC (1967) x Caracas FC ()
+   ... +140
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +['Falcón FC (Venezuela)']
+## clubes.csv -['Falcón FC']
+==================== ven-2
+-- 1979
+    campeao: 'Falcón FC' -> 'Falcón FC (Venezuela)'
+-- 1980
+    campeao: 'Falcón FC' -> 'Falcón FC (Venezuela)'
+-- 2001/02
+    formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata + pontos corridos + desempate'
+    sem data 0 -> 1
+    DATA PERDIDA 1 (ex.: Universidad Central x Caracas FC (reservas))
+-- 2002/03
+    sem data 1 -> 3
+    DATA PERDIDA 2 (ex.: UD Aragua de Maturín x Aragua FC; Universidad Central x Caracas FC (reservas))
+-- 2003/04
+    formato: 'pontos corridos + mata-mata + desempate' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata + desempate'
+    pódio ['UD Marítimo', 'Deportivo Anzoátegui', 'Unión Lara'] -> ['UD Marítimo', 'Deportivo Anzoátegui', 'UPEL Andina']
+    ordem mudou em 2 clubes (ex.: Unión Lara 3->4; UPEL Andina 4->3)
+-- 2004/05
+    formato: 'pontos corridos + desempate' -> 'pontos corridos + mata-mata + desempate'
+-- 2005/06
+    formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos'
+    pódio ['Portuguesa FC', 'Atlético Zamora', 'UPEL Nacional'] -> ['Portuguesa FC', 'Atlético Zamora', 'Unión Lara']
+    ordem mudou em 8 clubes (ex.: UPEL Nacional 3->5; Deportivo Galicia 4->10; Unión Lara 5->3; Deportivo Anzoátegui 6->4)
+    sem data 0 -> 1
+    DATA PERDIDA 1 (ex.: Unión Atlético El Vigía x Deportivo Maracaibo)
+-- 2006/07
+    formato: '2 grupos + pontos corridos + mata-mata' -> '2 grupos + mata-mata + pontos corridos'
+    pódio ['Atlético El Vigía', 'Guaros de Lara', 'Deportivo Anzoátegui'] -> ['Atlético El Vigía', 'Guaros de Lara', 'Estudiantes de Mérida']
+    ordem mudou em 6 clubes (ex.: Deportivo Anzoátegui 3->5; Llaneros de Guanare 4->6; Unión Lara 5->4; Estudiantes de Mérida 6->3)
+-- 2007/08
+    formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos + mata-mata'
+-- 2008/09
+    situação +[('Baralt FC', 'rebaixado'), ('UCLA FC', 'rebaixado')] -[]
+-- 2009/10
+    situação +[('Atlético Nacional (Venezuela)', 'rebaixado'), ('Hermandad Gallega', 'rebaixado')] -[]
+-- 2010/11
+    situação +[('Unión Atlético Maracaibo', 'rebaixado'), ('Unión Atlético Piar', 'rebaixado')] -[]
+    data trocada 2 (ex.: Tucanes de Amazonas x Angostura FC 2011-05-22->2011-05-29; Angostura FC x Tucanes de Amazonas 2011-05-15->2011-06-05)
+-- 2011/12
+    situação +[('Atlético Socopó', 'rebaixado'), ('Caroní FC', 'rebaixado'), ('Deportivo Anzoátegui (reservas)', 'rebaixado'), ('Fundación Cesarger', 'rebaixado'), ('Minasoro', 'rebaixado'), ('Real Bolívar', 'rebaixado'), ('UA Aragua', 'rebaixado')] -[]
+-- 2012/13
+    situação +[('Deportivo Táchira (reservas)', 'rebaixado'), ('Estrella Roja', 'rebaixado'), ('Monagas SC (reservas)', 'rebaixado')] -[]
+-- 2013/14
+    situação +[('Caracas FC (reservas)', 'rebaixado'), ('Deportivo San Antonio', 'rebaixado'), ('Estudiantes de Caroní', 'rebaixado'), ('Real Anzoátegui', 'rebaixado'), ('Universidad de Los Andes', 'rebaixado')] -[]
+-- 2014/15
+    situação +[('Carabobo FC (reservas)', 'rebaixado'), ('Deportivo Anzoátegui (reservas)', 'rebaixado'), ('Unión Lara', 'rebaixado'), ('Zamora FC (reservas)', 'rebaixado')] -[]
+-- 2016
+    num_clubes: '8' -> '24'
+    clubes na classif. 8 -> 24
+    situação +[('Arroceros de Calabozo', 'rebaixado'), ('Deportivo La Guaira (reservas)', 'rebaixado'), ('Mineros de Guayana (reservas)', 'rebaixado'), ('Policía de Lara', 'rebaixado')] -[]
+    clubes classif. +['Angostura FC', 'Arroceros de Calabozo', 'Atlético Venezuela (reservas)', 'Caracas FC (reservas)', 'Deportivo La Guaira (reservas)', 'Diamantes de Guayana', 'GV Maracay', 'Margarita FC'] -[]
+-- 2017
+    formato: '3 grupos + 2 grupos + mata-mata' -> '2 grupos + 3 grupos + mata-mata'
+    situação +[('Atlético Guanare', 'rebaixado'), ('Atlético Venezuela (reservas)', 'rebaixado'), ('Caracas FC (reservas)', 'rebaixado'), ('Tucanes de Amazonas', 'rebaixado'), ('Zamora FC (reservas)', 'rebaixado')] -[]
+-- 2018
+    situação +[('Margarita FC', 'rebaixado'), ('Unión Atlético Falcón', 'rebaixado')] -[]
+-- 2019
+    ordem mudou em 2 clubes (ex.: Yaracuy FC 8->9; Fundación AIFI 9->8)
+-- 2020
+    ordem mudou em 2 clubes (ex.: Atlético El Vigía 7->8; Barquisimeto SC 8->7)
+    gols 146 -> 149
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 3: Llaneros de Guanare 2-0 Barquisimeto SC; Universidad Central 1-0 Llaneros de Guanare; Barquisimeto SC 0-1 Angostura FC
+    jogos que ENTRARAM 3: Llaneros de Guanare 2-1 Barquisimeto SC; Universidad Central 2-0 Llaneros de Guanare; Barquisimeto SC 1-1 Angostura FC
+-- 2022
+    sem data 4 -> 0
+    data trocada 3 (ex.: Atlético La Cruz x Angostura FC ->2022-09-29; Angostura FC x Atlético La Cruz ->2022-10-02; Deportivo Italia x Anzoátegui FC ->2022-09-28)
+-- 2023
+    formato: '2 grupos + mata-mata' -> '2 grupos + mata-mata + 2 grupos + mata-mata'
+    clubes classif. +['Deportivo Italia'] -['Deportivo Miranda']
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 30: Deportivo Miranda 0-0 CS Marítimo; Fundación AIFI 4-1 Deportivo Miranda; Bolívar SC 0-1 Deportivo Miranda; Deportivo Miranda 1-1 Dynamo Puerto; Nueva Esparta FC 0-1 Deportivo Miranda; Deportivo Miranda 2-1 Atlético La Cruz
+    jogos que ENTRARAM 30: Deportivo Italia 0-0 CS Marítimo; Fundación AIFI 4-1 Deportivo Italia; Bolívar SC 0-1 Deportivo Italia; Deportivo Italia 1-1 Dynamo Puerto; Nueva Esparta FC 0-1 Deportivo Italia; Deportivo Italia 2-1 Atlético La Cruz
+-- 2024
+    pódio ['Yaracuyanos', 'Anzoátegui FC', 'Dynamo Puerto'] -> ['Yaracuyanos', 'Anzoátegui FC', 'Trujillanos']
+    clubes classif. +['Deportivo Italia'] -['Deportivo Miranda']
+    sem data 12 -> 0
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 2: Dynamo Puerto 0-0 Deportivo Miranda; Deportivo Miranda 1-1 Dynamo Puerto
+    jogos que ENTRARAM 2: Dynamo Puerto 0-0 Deportivo Italia; Deportivo Italia 1-1 Dynamo Puerto
+    data trocada 10 (ex.: Aragua FC x Yaracuyanos ->2024-10-27; Yaracuyanos x Aragua FC ->2024-11-02; Anzoátegui FC x CS Marítimo ->2024-10-30)
+-- 2025
+    pódio ['Trujillanos', 'Titanes FC', 'Dynamo Puerto'] -> ['Trujillanos', 'Titanes FC', 'Deportivo Italia']
+    clubes classif. +['Deportivo Italia'] -['Deportivo Miranda']
+    jogos 4 -> 14
+    gols 9 -> 28
+    sem data 4 -> 0
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 2: Titanes FC 1-0 Trujillanos; Trujillanos 3-1 Titanes FC
+    jogos que ENTRARAM 12: Aragua FC 0-0 Deportivo Italia; Deportivo Italia 2-1 Aragua FC; Titanes FC 1-0 Barquisimeto SC; Barquisimeto SC 2-1 Titanes FC; Real Frontera 0-1 Trujillanos; Trujillanos 0-0 Real Frontera
+    data trocada 2 (ex.: Dynamo Puerto x Trujillanos ->2025-10-25; Trujillanos x Dynamo Puerto ->2025-11-02)
+-- 2026
+    formato: 'pontos corridos + mata-mata' -> '2 grupos + pontos corridos + mata-mata'
+    pódio ['Barquisimeto SC', 'Deportivo Lara', 'Ureña SC'] -> ['Barquisimeto SC', 'Deportivo Lara', 'Aragua FC']
+    clubes classif. +['Deportivo Italia'] -['Deportivo Miranda']
+    jogos 241 -> 267
+    gols 626 -> 714
+    sem data 2 -> 0
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 30: Deportivo Miranda 1-0 Aragua FC; Atlético Ávila 0-2 Deportivo Miranda; CS Marítimo 1-1 Deportivo Miranda; Deportivo Miranda 0-0 Mineros de Guayana; Dynamo Puerto 1-0 Deportivo Miranda; Deportivo Miranda 0-0 Monagas SC (reservas)
+    jogos que ENTRARAM 56: Deportivo Italia 1-0 Aragua FC; Atlético Ávila 0-2 Deportivo Italia; CS Marítimo 1-1 Deportivo Italia; Deportivo Italia 0-0 Mineros de Guayana; Dynamo Puerto 1-0 Deportivo Italia; Deportivo Italia 0-0 Monagas SC (reservas)
+    data trocada 3 (ex.: Deportivo Lara x Real Frontera 2026-10-04->2026-09-30; Deportivo Lara x Barquisimeto SC ->2026-11-28; Barquisimeto SC x Deportivo Lara ->2026-12-06)
+## ids: base 4259 novo 4295; sumiram 0; novos 36; mudaram de jogo 708
+   id 2001-02-0051: 2001/02 Caracas FC (reservas) x Diorca Oriente (2002-03-13) -> 2001/02 Zulianos x Carabobo FC (2001-12-12)
+   id 2001-02-0052: 2001/02 Zulianos x FA San Cristóbal (2002-03-13) -> 2001/02 Carabobo FC x Zulianos (2001-12-16)
+   id 2001-02-0053: 2001/02 Unión Atlético Maracaibo x Unión Lara (2002-03-13) -> 2001/02 Caracas FC (reservas) x Diorca Oriente (2002-03-13)
+   id 2001-02-0054: 2001/02 Universidad Central x Unión Atlético El Vigía (2002-03-14) -> 2001/02 Zulianos x FA San Cristóbal (2002-03-13)
+   id 2001-02-0055: 2001/02 Carabobo FC x Universidad Central (2002-01-27) -> 2001/02 Unión Atlético Maracaibo x Unión Lara (2002-03-13)
+   id 2001-02-0056: 2001/02 Unión Atlético El Vigía x Unión Atlético Maracaibo (2002-01-27) -> 2001/02 Universidad Central x Unión Atlético El Vigía (2002-03-14)
+   id 2001-02-0057: 2001/02 Unión Lara x Zulianos (2002-01-27) -> 2001/02 Carabobo FC x Universidad Central (2002-01-27)
+   id 2001-02-0058: 2001/02 Caracas FC (reservas) x FA San Cristóbal (2002-02-03) -> 2001/02 Unión Atlético El Vigía x Unión Atlético Maracaibo (2002-01-27)
+   id 2001-02-0059: 2001/02 Diorca Oriente x Unión Lara (2002-02-03) -> 2001/02 Unión Lara x Zulianos (2002-01-27)
+   id 2001-02-0060: 2001/02 Zulianos x Unión Atlético El Vigía (2002-02-03) -> 2001/02 Caracas FC (reservas) x FA San Cristóbal (2002-02-03)
+   id 2001-02-0061: 2001/02 Unión Atlético Maracaibo x Carabobo FC (2002-02-03) -> 2001/02 Diorca Oriente x Unión Lara (2002-02-03)
+   id 2001-02-0062: 2001/02 Universidad Central x Caracas FC (reservas) (2002-02-06) -> 2001/02 Zulianos x Unión Atlético El Vigía (2002-02-03)
+   id 2001-02-0063: 2001/02 Carabobo FC x Zulianos (2002-02-06) -> 2001/02 Unión Atlético Maracaibo x Carabobo FC (2002-02-03)
+   id 2001-02-0064: 2001/02 Unión Atlético El Vigía x Diorca Oriente (2002-02-06) -> 2001/02 Universidad Central x Caracas FC (reservas) (2002-02-06)
+   id 2001-02-0065: 2001/02 Unión Lara x FA San Cristóbal (2002-02-13) -> 2001/02 Carabobo FC x Zulianos (2002-02-06)
+   id 2001-02-0066: 2001/02 FA San Cristóbal x Unión Atlético El Vigía (2002-02-09) -> 2001/02 Unión Atlético El Vigía x Diorca Oriente (2002-02-06)
+   id 2001-02-0067: 2001/02 Caracas FC (reservas) x Unión Lara (2002-02-10) -> 2001/02 Unión Lara x FA San Cristóbal (2002-02-13)
+   id 2001-02-0068: 2001/02 Diorca Oriente x Carabobo FC (2002-02-10) -> 2001/02 FA San Cristóbal x Unión Atlético El Vigía (2002-02-09)
+   id 2001-02-0069: 2001/02 Unión Atlético Maracaibo x Universidad Central (2002-02-10) -> 2001/02 Caracas FC (reservas) x Unión Lara (2002-02-10)
+   id 2001-02-0070: 2001/02 Universidad Central x Zulianos (2002-02-16) -> 2001/02 Diorca Oriente x Carabobo FC (2002-02-10)
+   id 2001-02-0071: 2001/02 Unión Atlético Maracaibo x Caracas FC (reservas) (2002-02-17) -> 2001/02 Unión Atlético Maracaibo x Universidad Central (2002-02-10)
+   id 2001-02-0072: 2001/02 Carabobo FC x FA San Cristóbal (2002-02-17) -> 2001/02 Universidad Central x Zulianos (2002-02-16)
+   id 2001-02-0073: 2001/02 Unión Atlético El Vigía x Unión Lara (2002-02-17) -> 2001/02 Unión Atlético Maracaibo x Caracas FC (reservas) (2002-02-17)
+   id 2001-02-0074: 2001/02 Caracas FC (reservas) x Unión Atlético El Vigía (2002-02-24) -> 2001/02 Carabobo FC x FA San Cristóbal (2002-02-17)
+   id 2001-02-0075: 2001/02 Unión Lara x Carabobo FC (2002-02-24) -> 2001/02 Unión Atlético El Vigía x Unión Lara (2002-02-17)
+   id 2001-02-0076: 2001/02 Diorca Oriente x Universidad Central (2002-02-24) -> 2001/02 Caracas FC (reservas) x Unión Atlético El Vigía (2002-02-24)
+   id 2001-02-0077: 2001/02 Zulianos x Unión Atlético Maracaibo (2002-02-24) -> 2001/02 Unión Lara x Carabobo FC (2002-02-24)
+   id 2001-02-0078: 2001/02 Zulianos x Caracas FC (reservas) (2002-03-10) -> 2001/02 Diorca Oriente x Universidad Central (2002-02-24)
+   id 2001-02-0079: 2001/02 Unión Atlético Maracaibo x Diorca Oriente (2002-03-10) -> 2001/02 Zulianos x Unión Atlético Maracaibo (2002-02-24)
+   id 2001-02-0080: 2001/02 FA San Cristóbal x Universidad Central (2002-03-10) -> 2001/02 Zulianos x Caracas FC (reservas) (2002-03-10)
+   id 2001-02-0081: 2001/02 Carabobo FC x Unión Atlético El Vigía (2002-03-10) -> 2001/02 Unión Atlético Maracaibo x Diorca Oriente (2002-03-10)
+   id 2001-02-0082: 2001/02 Universidad Central x Unión Lara (2002-03-16) -> 2001/02 FA San Cristóbal x Universidad Central (2002-03-10)
+   id 2001-02-0083: 2001/02 Caracas FC (reservas) x Carabobo FC (2002-03-17) -> 2001/02 Carabobo FC x Unión Atlético El Vigía (2002-03-10)
+   id 2001-02-0084: 2001/02 FA San Cristóbal x Unión Atlético Maracaibo (2002-03-17) -> 2001/02 Universidad Central x Unión Lara (2002-03-16)
+   id 2001-02-0085: 2001/02 Diorca Oriente x Zulianos (2002-03-17) -> 2001/02 Caracas FC (reservas) x Carabobo FC (2002-03-17)
+   id 2001-02-0086: 2001/02 FA San Cristóbal x Zulianos (2002-03-23) -> 2001/02 FA San Cristóbal x Unión Atlético Maracaibo (2002-03-17)
+   id 2001-02-0087: 2001/02 Diorca Oriente x Caracas FC (reservas) (2002-03-24) -> 2001/02 Diorca Oriente x Zulianos (2002-03-17)
+   id 2001-02-0088: 2001/02 Unión Lara x Unión Atlético Maracaibo (2002-03-24) -> 2001/02 FA San Cristóbal x Zulianos (2002-03-23)
+   id 2001-02-0089: 2001/02 Unión Atlético El Vigía x Universidad Central (2002-03-24) -> 2001/02 Diorca Oriente x Caracas FC (reservas) (2002-03-24)
+   id 2001-02-0090: 2001/02 Universidad Central x Carabobo FC (2002-04-06) -> 2001/02 Unión Lara x Unión Atlético Maracaibo (2002-03-24)
+   ... +668
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +['Deportivo La Guaira (reservas)', 'Falcón FC (Venezuela)']
+## clubes.csv -['Deportivo Miranda', 'Falcón FC']
+==================== ven-3
+-- 2004/05
+    formato: '2 grupos' -> '5 grupos'
+-- 2005/06
+    num_clubes: '36' -> '41'
+    formato: '6 grupos' -> '6 grupos + 2 grupos + mata-mata'
+    pódio ['Estrella Roja', 'Iberoamericano FC', 'Deportivo Gulima'] -> ['Zulia FC', 'Iberoamericano FC', 'Atlético Turén']
+    clubes na classif. 36 -> 41
+    clubes classif. +['Atlético Zulia (2005)', 'Deportivo Valera', 'EF San Tomé', 'Hermandad Gallega', 'Llaneros de Guanare', 'Unión Atlético El Vigía', 'Zulia FC'] -['Atlético Zulia', 'Unión Deportiva Valera']
+    jogos 177 -> 239
+    gols 588 -> 760
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 18: Unión Liga Municipal 0-0 Unión Deportiva Valera; Atlético Zulia 5-1 Universidad Simón Rodríguez; Unión Deportiva Valera 4-0 Sur del Lago FC; Trujillanos (reservas) 1-0 Atlético Zulia; Atlético Zulia 5-1 Unión Deportiva Valera; Unión Deportiva Valera 3-2 Universidad Simón Rodríguez
+    jogos que ENTRARAM 80: Unión Liga Municipal 0-0 Deportivo Valera; Atlético Zulia (2005) 5-1 Universidad Simón Rodríguez; Deportivo Valera 4-0 Sur del Lago FC; Trujillanos (reservas) 1-0 Atlético Zulia (2005); Atlético Zulia (2005) 5-1 Deportivo Valera; Deportivo Valera 3-2 Universidad Simón Rodríguez
+-- 2006/07
+    formato: 'pontos corridos + mata-mata' -> '2 grupos + mata-mata'
+    pódio ['Zulia FC', 'Iberoamericano FC', 'SD Centro Ítalo'] -> ['Zulia FC', 'Iberoamericano FC', 'UCLA FC']
+    situação +[('Club Atlético Táchira', 'rebaixado'), ('Deportivo Valera', 'rebaixado')] -[]
+    clubes classif. +['Deportivo Valera'] -['Unión Deportiva Valera']
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 12: Unión Deportiva Valera 0-0 Club Atlético Táchira; Policía de Lara 4-0 Unión Deportiva Valera; Unión Deportiva Valera 3-2 Academia Emeritense; Trujillanos (reservas) 2-0 Unión Deportiva Valera; Deportivo Táchira (reservas) 5-0 Unión Deportiva Valera; Unión Deportiva Valera 1-3 Deportivo Gulima
+    jogos que ENTRARAM 12: Deportivo Valera 0-0 Club Atlético Táchira; Policía de Lara 4-0 Deportivo Valera; Deportivo Valera 3-2 Academia Emeritense; Trujillanos (reservas) 2-0 Deportivo Valera; Deportivo Táchira (reservas) 5-0 Deportivo Valera; Deportivo Valera 1-3 Deportivo Gulima
+-- 2007/08
+    formato: 'pontos corridos + mata-mata' -> '2 grupos + mata-mata + 2 grupos + mata-mata'
+    situação +[('Universitario de Monagas', 'rebaixado'), ('Unión Liga Municipal', 'rebaixado')] -[]
+-- 2008/09
+    formato: 'pontos corridos + mata-mata' -> '2 grupos + mata-mata + 2 grupos + mata-mata'
+    situação +[('Academia San José', 'rebaixado'), ('Santa Bárbara FC', 'rebaixado'), ('Unión Atlético Falcón', 'rebaixado')] -[]
+-- 2009/10
+    formato: 'pontos corridos + mata-mata' -> '3 grupos + pontos corridos + 3 grupos + pontos corridos + mata-mata'
+    situação +[('Atlético Córdoba (Venezuela)', 'rebaixado'), ('Minervén', 'rebaixado'), ('Orinoco FC', 'rebaixado'), ('UCV Aragua', 'rebaixado'), ('Unión Atlético Lagunillas', 'rebaixado')] -[]
+    clubes classif. +['Deportivo Lara (reservas)'] -['Lara FC (reservas)']
+    gols 475 -> 478
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 21: Lara FC (reservas) 1-0 UCV Aragua; UA Aragua 3-2 Lara FC (reservas); Lara FC (reservas) 0-1 Atlético Cojedes; La Victoria FC 0-0 Lara FC (reservas); Lara FC (reservas) 1-3 Pellícanos FC; UCV Aragua 1-3 Lara FC (reservas)
+    jogos que ENTRARAM 21: Deportivo Lara (reservas) 1-0 UCV Aragua; UA Aragua 3-2 Deportivo Lara (reservas); Deportivo Lara (reservas) 0-1 Atlético Cojedes; La Victoria FC 0-0 Deportivo Lara (reservas); Deportivo Lara (reservas) 1-3 Pellícanos FC; UCV Aragua 1-3 Deportivo Lara (reservas)
+-- 2010/11
+    formato: '2 grupos + pontos corridos' -> '3 grupos + pontos corridos + 2 grupos + pontos corridos'
+    pódio ['SC Guaraní (Venezuela)', 'Deportivo Anzoátegui (reservas)', 'Deportivo Lara (reservas)'] -> ['SC Guaraní (Venezuela)', 'Deportivo Anzoátegui (reservas)', 'Arroceros de Calabozo']
+    situação +[('Deportivo Apure', 'rebaixado'), ('Deportivo Madeirense', 'rebaixado'), ('Hermandad Gallega', 'rebaixado'), ('Omega FC', 'rebaixado'), ('Unión Atlético Maracaibo (reservas)', 'rebaixado')] -[]
+    ordem mudou em 3 clubes (ex.: Deportivo Lara (reservas) 3->4; Deportivo Táchira (reservas) 4->5; Arroceros de Calabozo 5->3)
+-- 2012/13
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 10: Atlético Socopó 2-1 Unión Deportiva Lara; Atlético Turén 1-1 Unión Deportiva Lara; Unión Lara 0-0 Unión Deportiva Lara; Potros de Barinas 0-0 Unión Deportiva Lara; Unión Deportiva Lara 0-1 Atlético Socopó; Unión Deportiva Lara 0-0 Atlético Turén
+    jogos que ENTRARAM 10: Atlético Socopó 2-1 Unión Deportiva Lara (2012); Atlético Turén 1-1 Unión Deportiva Lara (2012); Unión Lara 0-0 Unión Deportiva Lara (2012); Potros de Barinas 0-0 Unión Deportiva Lara (2012); Unión Deportiva Lara (2012) 0-1 Atlético Socopó; Unión Deportiva Lara (2012) 0-0 Atlético Turén
+-- 2014/15
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 19: Academia Emeritense 2-0 Unión Deportiva Lara; Atlético Guanare 3-0 Unión Deportiva Lara; Deportivo JBL Zulia 3-0 Unión Deportiva Lara; Portuguesa FC (reservas) 2-1 Unión Deportiva Lara; Potros de Barinas 1-1 Unión Deportiva Lara; Tovar FC 1-0 Unión Deportiva Lara
+    jogos que ENTRARAM 19: Academia Emeritense 2-0 Unión Deportiva Lara (2012); Atlético Guanare 3-0 Unión Deportiva Lara (2012); Deportivo JBL Zulia 3-0 Unión Deportiva Lara (2012); Portuguesa FC (reservas) 2-1 Unión Deportiva Lara (2012); Potros de Barinas 1-1 Unión Deportiva Lara (2012); Tovar FC 1-0 Unión Deportiva Lara (2012)
+-- 2016
+    num_clubes: '41' -> '42'
+    pódio [] -> ['Yaracuy FC', 'Ureña SC (reservas)', 'Minasoro']
+    clubes na classif. 0 -> 42
+    situação +[('Atlético Los Andes', 'rebaixado'), ('Atlético Sucre CF', 'rebaixado'), ('Centro Hispano de Aragua', 'rebaixado'), ('Deportivo Italia (reservas)', 'rebaixado'), ('Deportivo Upata', 'rebaixado'), ('FA San Camilo', 'rebaixado'), ('Iutenses FC', 'rebaixado'), ('Junidense FC', 'rebaixado'), ('Libertad SFC', 'rebaixado'), ('Lotería del Táchira', 'rebaixado'), ('Perijaneros FC', 'rebaixado'), ('Trujillanos (reservas)', 'rebaixado'), ('Unión Lara', 'rebaixado'), ('Yaddiel Sport', 'rebaixado'), ('Yaracuyanos (reservas)', 'rebaixado'), ('Yaritagua FC', 'rebaixado')] -[]
+-- 2017
+    pódio [] -> ['Madeira Club Lara', 'Atlético Furrial', 'Próceres FC']
+    clubes na classif. 0 -> 45
+    situação +[('Chorrerón FC', 'rebaixado'), ('Deportivo Anzoátegui (reservas)', 'rebaixado'), ('Hermandad Gallega', 'rebaixado'), ('Internacional Turén', 'rebaixado'), ('Pacairigua SC', 'rebaixado'), ('Policía de Lara', 'rebaixado'), ('Sucre FC (Venezuela)', 'rebaixado'), ('Yaracuy FC (reservas)', 'rebaixado')] -[]
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 25: Arroceros de Calabozo 0-0 Unión Deportiva Lara; Cafetaleros de Biscucuy 0-1 Unión Deportiva Lara; Ortiz FC 1-4 Unión Deportiva Lara; Unión Deportiva Lara 2-2 Arroceros de Calabozo; Unión Deportiva Lara 11-0 Cafetaleros de Biscucuy; Unión Deportiva Lara 2-1 Carabobo FC (reservas)
+    jogos que ENTRARAM 25: Arroceros de Calabozo 0-0 Unión Deportiva Lara (2012); Cafetaleros de Biscucuy 0-1 Unión Deportiva Lara (2012); Ortiz FC 1-4 Unión Deportiva Lara (2012); Unión Deportiva Lara (2012) 2-2 Arroceros de Calabozo; Unión Deportiva Lara (2012) 11-0 Cafetaleros de Biscucuy; Unión Deportiva Lara (2012) 2-1 Carabobo FC (reservas)
+-- 2018
+    num_clubes: '51' -> '49'
+    pódio [] -> ['Alianza Monay', 'Ciudad Vinotinto', 'Deportivo La Guaira (reservas)']
+    clubes na classif. 0 -> 49
+    gols 459 -> 460
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 10: Metropolitanos (reservas) 0-1 Unión Deportiva Lara; Unión Deportiva Lara 2-0 Academia Nuevo Horizonte; Unión Deportiva Lara 2-0 Casa Portuguesa de Aragua; Catia FC 0-1 Unión Deportiva Lara; Unión Deportiva Lara 2-1 Caracas FC (reservas); Pellícanos FC 0-3 Unión Deportiva Lara
+    jogos que ENTRARAM 10: Metropolitanos (reservas) 0-1 Unión Deportiva Lara (2012); Unión Deportiva Lara (2012) 2-0 Academia Nuevo Horizonte; Unión Deportiva Lara (2012) 2-0 Casa Portuguesa de Aragua; Catia FC 0-1 Unión Deportiva Lara (2012); Unión Deportiva Lara (2012) 2-1 Caracas FC (reservas); Pellícanos FC 0-3 Unión Deportiva Lara (2012)
+-- 2019
+    campeao: 'Fundación Lara Deportiva' -> 'Barquisimeto SC'
+    pódio ['Fundación Lara Deportiva', 'Minervén'] -> ['Barquisimeto SC', 'Minervén']
+    clubes classif. +['Barquisimeto SC'] -['Fundación Lara Deportiva']
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 2: Fundación Lara Deportiva 4-0 Minervén; Minervén 1-2 Fundación Lara Deportiva
+    jogos que ENTRARAM 2: Barquisimeto SC 4-0 Minervén; Minervén 1-2 Barquisimeto SC
+-- 2024
+    num_clubes: '9' -> '8'
+    clubes na classif. 9 -> 8
+    clubes classif. +[] -['Minet FC']
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 2: Catia FC 0-2 Minet FC; Minet FC 4-0 Catia FC
+    jogos que ENTRARAM 2: Catia FC 0-2 Parcell FC; Parcell FC 4-0 Catia FC
+## ids: base 2865 novo 2927; sumiram 0; novos 62; mudaram de jogo 515
+   id 2005-06-0061: 2005/06 Unión Liga Municipal x Unión Deportiva Valera (2005-10-09) -> 2005/06 Unión Liga Municipal x Deportivo Valera (2005-10-09)
+   id 2005-06-0062: 2005/06 Atlético Zulia x Universidad Simón Rodríguez (2005-10-09) -> 2005/06 Atlético Zulia (2005) x Universidad Simón Rodríguez (2005-10-09)
+   id 2005-06-0064: 2005/06 Unión Deportiva Valera x Sur del Lago FC (2005-09-25) -> 2005/06 Deportivo Valera x Sur del Lago FC (2005-09-25)
+   id 2005-06-0065: 2005/06 Trujillanos (reservas) x Atlético Zulia (2005-09-25) -> 2005/06 Trujillanos (reservas) x Atlético Zulia (2005) (2005-09-25)
+   id 2005-06-0068: 2005/06 Atlético Zulia x Unión Deportiva Valera (2005-10-02) -> 2005/06 Atlético Zulia (2005) x Deportivo Valera (2005-10-02)
+   id 2005-06-0069: 2005/06 Unión Deportiva Valera x Universidad Simón Rodríguez (2005-10-16) -> 2005/06 Deportivo Valera x Universidad Simón Rodríguez (2005-10-16)
+   id 2005-06-0071: 2005/06 Sur del Lago FC x Atlético Zulia (2005-10-16) -> 2005/06 Sur del Lago FC x Atlético Zulia (2005) (2005-10-16)
+   id 2005-06-0072: 2005/06 Trujillanos (reservas) x Unión Deportiva Valera (2005-10-23) -> 2005/06 Trujillanos (reservas) x Deportivo Valera (2005-10-23)
+   id 2005-06-0073: 2005/06 Atlético Zulia x Unión Liga Municipal (2005-10-23) -> 2005/06 Atlético Zulia (2005) x Unión Liga Municipal (2005-10-23)
+   id 2005-06-0076: 2005/06 Unión Deportiva Valera x Unión Liga Municipal (2005-10-30) -> 2005/06 Deportivo Valera x Unión Liga Municipal (2005-10-30)
+   id 2005-06-0077: 2005/06 Universidad Simón Rodríguez x Atlético Zulia (2005-12-02) -> 2005/06 Universidad Simón Rodríguez x Atlético Zulia (2005) (2005-12-02)
+   id 2005-06-0079: 2005/06 Sur del Lago FC x Unión Deportiva Valera (2005-11-06) -> 2005/06 Sur del Lago FC x Deportivo Valera (2005-11-06)
+   id 2005-06-0080: 2005/06 Atlético Zulia x Trujillanos (reservas) (2005-11-06) -> 2005/06 Atlético Zulia (2005) x Trujillanos (reservas) (2005-11-06)
+   id 2005-06-0082: 2005/06 Unión Deportiva Valera x Atlético Zulia (2005-11-13) -> 2005/06 Deportivo Valera x Atlético Zulia (2005) (2005-11-13)
+   id 2005-06-0084: 2005/06 Universidad Simón Rodríguez x Unión Deportiva Valera (2005-11-20) -> 2005/06 Universidad Simón Rodríguez x Deportivo Valera (2005-11-20)
+   id 2005-06-0086: 2005/06 Atlético Zulia x Sur del Lago FC (2005-11-20) -> 2005/06 Atlético Zulia (2005) x Sur del Lago FC (2005-11-20)
+   id 2005-06-0087: 2005/06 Unión Deportiva Valera x Trujillanos (reservas) (2005-11-27) -> 2005/06 Deportivo Valera x Trujillanos (reservas) (2005-11-27)
+   id 2005-06-0088: 2005/06 Unión Liga Municipal x Atlético Zulia (2005-11-27) -> 2005/06 Unión Liga Municipal x Atlético Zulia (2005) (2005-11-27)
+   id 2006-07-0002: 2006/07 Unión Deportiva Valera x Club Atlético Táchira (2006-09-09) -> 2006/07 Deportivo Valera x Club Atlético Táchira (2006-09-09)
+   id 2006-07-0010: 2006/07 Policía de Lara x Unión Deportiva Valera (2006-09-17) -> 2006/07 Policía de Lara x Deportivo Valera (2006-09-17)
+   id 2006-07-0013: 2006/07 Unión Deportiva Valera x Academia Emeritense (2006-09-23) -> 2006/07 Deportivo Valera x Academia Emeritense (2006-09-23)
+   id 2006-07-0020: 2006/07 Trujillanos (reservas) x Unión Deportiva Valera (2006-09-30) -> 2006/07 Trujillanos (reservas) x Deportivo Valera (2006-09-30)
+   id 2006-07-0026: 2006/07 Deportivo Táchira (reservas) x Unión Deportiva Valera (2006-10-08) -> 2006/07 Deportivo Táchira (reservas) x Deportivo Valera (2006-10-08)
+   id 2006-07-0032: 2006/07 Unión Deportiva Valera x Deportivo Gulima (2006-10-14) -> 2006/07 Deportivo Valera x Deportivo Gulima (2006-10-14)
+   id 2006-07-0042: 2006/07 Club Atlético Táchira x Unión Deportiva Valera (2006-10-22) -> 2006/07 Club Atlético Táchira x Deportivo Valera (2006-10-22)
+   id 2006-07-0044: 2006/07 Unión Deportiva Valera x Policía de Lara (2006-10-28) -> 2006/07 Deportivo Valera x Policía de Lara (2006-10-28)
+   id 2006-07-0050: 2006/07 Academia Emeritense x Unión Deportiva Valera (2006-11-05) -> 2006/07 Academia Emeritense x Deportivo Valera (2006-11-05)
+   id 2006-07-0055: 2006/07 Unión Deportiva Valera x Trujillanos (reservas) (2006-11-11) -> 2006/07 Deportivo Valera x Trujillanos (reservas) (2006-11-11)
+   id 2006-07-0063: 2006/07 Unión Deportiva Valera x Deportivo Táchira (reservas) (2006-11-19) -> 2006/07 Deportivo Valera x Deportivo Táchira (reservas) (2006-11-19)
+   id 2006-07-0068: 2006/07 Deportivo Gulima x Unión Deportiva Valera (2006-11-26) -> 2006/07 Deportivo Gulima x Deportivo Valera (2006-11-26)
+   id 2007-08-0092: 2007/08 Cenfemeca FC x Unión Liga Municipal (2008-02-09) -> 2007/08 Unión Atlético Piar x Deportivo Táchira (reservas) (2007-12-12)
+   id 2007-08-0093: 2007/08 Unión Atlético Falcón x Deportivo Táchira (reservas) (2008-02-09) -> 2007/08 Cenfemeca FC x Unión Liga Municipal (2008-02-09)
+   id 2007-08-0094: 2007/08 Hermandad Gallega x UCV Aragua (2008-02-09) -> 2007/08 Unión Atlético Falcón x Deportivo Táchira (reservas) (2008-02-09)
+   id 2007-08-0095: 2007/08 Universitario de Monagas x Orinoco FC (2008-02-09) -> 2007/08 Hermandad Gallega x UCV Aragua (2008-02-09)
+   id 2007-08-0096: 2007/08 Deportivo Barinas x Yaracuyanos (2008-02-09) -> 2007/08 Universitario de Monagas x Orinoco FC (2008-02-09)
+   id 2007-08-0097: 2007/08 Unión Atlético Piar x Carabobo FC (reservas) (2008-02-10) -> 2007/08 Deportivo Barinas x Yaracuyanos (2008-02-09)
+   id 2007-08-0098: 2007/08 Deportivo Táchira (reservas) x Cenfemeca FC (2008-02-13) -> 2007/08 Unión Atlético Piar x Carabobo FC (reservas) (2008-02-10)
+   id 2007-08-0099: 2007/08 Yaracuyanos x Unión Atlético Falcón (2008-02-13) -> 2007/08 Deportivo Táchira (reservas) x Cenfemeca FC (2008-02-13)
+   id 2007-08-0100: 2007/08 Hermandad Gallega x Orinoco FC (2008-02-13) -> 2007/08 Yaracuyanos x Unión Atlético Falcón (2008-02-13)
+   id 2007-08-0101: 2007/08 Unión Liga Municipal x Deportivo Barinas (2008-02-13) -> 2007/08 Hermandad Gallega x Orinoco FC (2008-02-13)
+   ... +475
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +['Atlético Zulia (2005)', 'Barquisimeto SC', 'Deportivo Valera', 'Fundación Valencia FC', 'Unión Atlético El Vigía', 'Unión Deportiva Lara (2012)']
+## clubes.csv -['Atlético Zulia', 'Fundación Lara Deportiva', 'Lara FC (reservas)', 'Unión Deportiva Lara', 'Unión Deportiva Valera', 'Valencia FC (Venezuela)']
+==================== ven-copa
+-- 1948
+    jogos 11 -> 12
+    sem data 1 -> 2
+    jogos que ENTRARAM 1: La Salle - Deportivo España
+-- 1994
+    jogos 61 -> 62
+    sem data 61 -> 62
+    jogos que ENTRARAM 1: Universidad de Los Andes - Trujillanos
+-- 2007
+    sem data 22 -> 26
+    DATA PERDIDA 4 (ex.: Deportivo Anzoátegui x Monagas SC; Aragua FC x Caracas FC; Guaros de Lara x Unión Atlético Maracaibo)
+-- 2008
+    sem data 0 -> 1
+    DATA PERDIDA 1 (ex.: Carabobo FC x Atlético El Vigía)
+-- 2017
+    clubes classif. +['Atlético El Vigía'] -['El Vigía FC']
+    sem data 47 -> 61
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 2: El Vigía FC 3-3 Universidad de Los Andes; Universidad de Los Andes 2-0 El Vigía FC
+    jogos que ENTRARAM 2: Atlético El Vigía 3-3 Universidad de Los Andes; Universidad de Los Andes 2-0 Atlético El Vigía
+    DATA PERDIDA 13 (ex.: Deportivo Nueva Esparta x Margarita FC; Minasoro x Angostura FC; Hermandad Gallega x Petroleros de Anzoátegui)
+-- 2018
+    sem data 0 -> 29
+    DATA PERDIDA 29 (ex.: Angostura FC x Mineros de Guayana; LALA FC x Monagas SC; Margarita FC x Deportivo Anzoátegui)
+-- 2019
+    num_clubes: '38' -> '39'
+    clubes na classif. 38 -> 39
+    clubes classif. +['Atlético El Vigía', 'Deportivo JBL Zulia'] -['El Vigía FC']
+    jogos 74 -> 76
+    gols 175 -> 183
+    sem data 72 -> 74
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 2: El Vigía FC 1-2 Estudiantes de Mérida; Estudiantes de Mérida 4-2 El Vigía FC
+    jogos que ENTRARAM 4: Atlético El Vigía 4-0 Deportivo JBL Zulia; Deportivo JBL Zulia 2-2 Atlético El Vigía; Atlético El Vigía 1-2 Estudiantes de Mérida; Estudiantes de Mérida 4-2 Atlético El Vigía
+-- 2024
+    clubes classif. +['Deportivo Italia'] -['Deportivo Miranda']
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 4: Metropolitanos 2-0 Deportivo Miranda; Caracas FC 2-0 Deportivo Miranda; Deportivo Miranda 1-2 Metropolitanos; Deportivo Miranda 2-1 Caracas FC
+    jogos que ENTRARAM 4: Metropolitanos 2-0 Deportivo Italia; Caracas FC 2-0 Deportivo Italia; Deportivo Italia 1-2 Metropolitanos; Deportivo Italia 2-1 Caracas FC
+## ids: base 1457 novo 1461; sumiram 0; novos 4; mudaram de jogo 86
+   id 1948-0010: 1948 La Salle x Kadima () -> 1948 La Salle x Deportivo España ()
+   id 1948-0011: 1948 La Salle x Pampero (1948-11-21) -> 1948 La Salle x Kadima ()
+   id 1994-0046: 1994 Mineros de Guayana x Minervén () -> 1994 Universidad de Los Andes x Trujillanos ()
+   id 1994-0047: 1994 Industriales del Caroní x Monagas SC () -> 1994 Mineros de Guayana x Minervén ()
+   id 1994-0048: 1994 El Vigía FC x Estudiantes de Mérida () -> 1994 Industriales del Caroní x Monagas SC ()
+   id 1994-0049: 1994 Deportivo Táchira x Atlético Zulia () -> 1994 El Vigía FC x Estudiantes de Mérida ()
+   id 1994-0050: 1994 Deportivo Italia x CS Marítimo () -> 1994 Deportivo Táchira x Atlético Zulia ()
+   id 1994-0051: 1994 Llaneros de Guanare x Saman de Aragua () -> 1994 Deportivo Italia x CS Marítimo ()
+   id 1994-0052: 1994 Unión Deportiva Lara x Atlético Zamora () -> 1994 Llaneros de Guanare x Saman de Aragua ()
+   id 1994-0053: 1994 Marinos de Sucre x Caracas FC () -> 1994 Unión Deportiva Lara x Atlético Zamora ()
+   id 1994-0054: 1994 Trujillanos x San Cristóbal FC () -> 1994 Marinos de Sucre x Caracas FC ()
+   id 1994-0055: 1994 Industriales del Caroní x Mineros de Guayana () -> 1994 Trujillanos x San Cristóbal FC ()
+   id 1994-0056: 1994 Deportivo Táchira x El Vigía FC () -> 1994 Industriales del Caroní x Mineros de Guayana ()
+   id 1994-0057: 1994 Atlético Zulia x Estudiantes de Mérida () -> 1994 Deportivo Táchira x El Vigía FC ()
+   id 1994-0058: 1994 Valencia FC x CS Marítimo () -> 1994 Atlético Zulia x Estudiantes de Mérida ()
+   id 1994-0059: 1994 Deportivo Italia x Deportivo Tuy () -> 1994 Valencia FC x CS Marítimo ()
+   id 1994-0060: 1994 Llaneros de Guanare x Unión Deportiva Lara () -> 1994 Deportivo Italia x Deportivo Tuy ()
+   id 1994-0061: 1994 Saman de Aragua x Atlético Zamora () -> 1994 Llaneros de Guanare x Unión Deportiva Lara ()
+   id 2017-0012: 2017 El Vigía FC x Universidad de Los Andes (2017-05-24) -> 2017 Atlético El Vigía x Universidad de Los Andes ()
+   id 2017-0026: 2017 Universidad de Los Andes x El Vigía FC () -> 2017 Universidad de Los Andes x Atlético El Vigía ()
+   id 2019-0013: 2019 Ureña SC x Real Frontera () -> 2019 Atlético El Vigía x Deportivo JBL Zulia ()
+   id 2019-0014: 2019 Real Frontera x Ureña SC () -> 2019 Deportivo JBL Zulia x Atlético El Vigía ()
+   id 2019-0015: 2019 Trujillanos x Portuguesa FC () -> 2019 Ureña SC x Real Frontera ()
+   id 2019-0016: 2019 Portuguesa FC x Trujillanos () -> 2019 Real Frontera x Ureña SC ()
+   id 2019-0017: 2019 Llaneros de Guanare x Deportivo Lara () -> 2019 Trujillanos x Portuguesa FC ()
+   id 2019-0018: 2019 Deportivo Lara x Llaneros de Guanare () -> 2019 Portuguesa FC x Trujillanos ()
+   id 2019-0019: 2019 Titanes FC x Academia Puerto Cabello () -> 2019 Llaneros de Guanare x Deportivo Lara ()
+   id 2019-0020: 2019 Academia Puerto Cabello x Titanes FC () -> 2019 Deportivo Lara x Llaneros de Guanare ()
+   id 2019-0021: 2019 El Vigía FC x Estudiantes de Mérida () -> 2019 Titanes FC x Academia Puerto Cabello ()
+   id 2019-0022: 2019 Estudiantes de Mérida x El Vigía FC () -> 2019 Academia Puerto Cabello x Titanes FC ()
+   id 2019-0023: 2019 Real Frontera x Deportivo Táchira () -> 2019 Atlético El Vigía x Estudiantes de Mérida ()
+   id 2019-0024: 2019 Deportivo Táchira x Real Frontera () -> 2019 Estudiantes de Mérida x Atlético El Vigía ()
+   id 2019-0025: 2019 Atlético Furrial x Carabobo FC () -> 2019 Real Frontera x Deportivo Táchira ()
+   id 2019-0026: 2019 Carabobo FC x Atlético Furrial () -> 2019 Deportivo Táchira x Real Frontera ()
+   id 2019-0027: 2019 Hermanos Colmenárez x Zamora FC () -> 2019 Atlético Furrial x Carabobo FC ()
+   id 2019-0028: 2019 Zamora FC x Hermanos Colmenárez () -> 2019 Carabobo FC x Atlético Furrial ()
+   id 2019-0029: 2019 Fundación AIFI x Mineros de Guayana () -> 2019 Hermanos Colmenárez x Zamora FC ()
+   id 2019-0030: 2019 Mineros de Guayana x Fundación AIFI () -> 2019 Zamora FC x Hermanos Colmenárez ()
+   id 2019-0031: 2019 Angostura FC x LALA FC () -> 2019 Fundación AIFI x Mineros de Guayana ()
+   id 2019-0032: 2019 LALA FC x Angostura FC () -> 2019 Mineros de Guayana x Fundación AIFI ()
+   ... +46
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -['Deportivo Miranda']
+==================== ven-supercopa
+## ids: base 1 novo 1; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]

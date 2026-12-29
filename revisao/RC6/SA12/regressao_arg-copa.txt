@@ -1,0 +1,30 @@
+===== arg-copa: 06582ab0 x 9b13dd49c; edições 15 -> 15; clubes 174 -> 174
+  total jogos: 952 -> 952
+  total gols: 2263 -> 2263
+  total sem_data: 0 -> 0
+  total ncls: 889 -> 889
+  gols com autor: 13 -> 13; artilheiros: 0 -> 0
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 1
+  PLACAR: 2022 | Trinta-e-dois-avos de final | 2022-06-01 Tigre 1-0 wo Los Andes [rsssf:arg2022:1167]  era 1-0  pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 82 em 1 edições
+  1969 (82): 1970-01-19->1969-01-19 All Boys de Santa Rosa x Independiente de Trelew; 1970-02-06->1969-02-06 All Boys de Santa Rosa x Platense; 1970-02-09->1969-02-09 All Boys de Santa Rosa x Platense; 1970-01-05->1969-01-05 All Boys de Santa Rosa x Sol de Mayo de Viedma; 1970-02-06->1969-02-06 Altos Hornos Zapla x Almagro; 1970-02-09->1969-02-09 Altos Hornos Zapla x Almagro; 1970-02-13->1969-02-13 Altos Hornos Zapla x Atlanta; 1970-02-15->1969-02-15 Altos Hornos Zapla x Atlanta; 1970-01-19->1969-01-19 Altos Hornos Zapla x Central Norte; 1970-02-06->1969-02-06 Américo Tesorieri x San Lorenzo; 1970-02-08->1969-02-08 Américo Tesorieri x San Lorenzo; 1970-01-17->1969-01-17 Américo Tesorieri x Sportivo Estudiantes; 1969-12-15->1968-12-15 Américo Tesorieri de Catamarca x Central Norte; 1970-02-15->1969-02-15 Argentinos Juniors x San Lorenzo; 1970-07-23->1969-07-23 Atlanta x Boca Juniors ...
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras no atual: 10
+  data fora da temporada: 1969 | Fase regional | 1968-12-15 Américo Tesorieri de Catamarca 1-1 Central Norte [rsssf:argcup69:17]
+  data fora da temporada: 1969 | Fase regional | 1968-12-15 Guaraní Antonio Franco 3-0 Patronato [rsssf:argcup69:26]
+  data fora da temporada: 1969 | Fase regional | 1968-12-15 Pacífico de Neuquén 2-3 Sportivo Estudiantes [rsssf:argcup69:39]
+  data fora da temporada: 1969 | Fase regional | 1968-12-15 Independiente de Trelew 2-1 Talleres Juniors [rsssf:argcup69:48]
+  data fora da temporada: 1969 | Fase regional | 1968-12-22 Central Norte 3-0 Américo Tesorieri de Catamarca [rsssf:argcup69:19]
+  data fora da temporada: 1969 | Fase regional | 1968-12-22 Patronato 1-3 Guaraní Antonio Franco [rsssf:argcup69:30]
+  data fora da temporada: 1969 | Fase regional | 1968-12-22 Sportivo Estudiantes 1-1 Pacífico de Neuquén [rsssf:argcup69:41]
+  data fora da temporada: 1969 | Fase regional | 1968-12-22 Talleres Juniors 0-2 Independiente de Trelew [rsssf:argcup69:52]
+  data fora da temporada: 1969 | Fase regional | 1968-12-29 General San Martín de Formosa 2-3 Chaco For Ever [rsssf:argcup69:28]
+  data fora da temporada: 1969 | Fase regional | 1968-12-29 Sol de Mayo de Viedma 1-1 All Boys de Santa Rosa [rsssf:argcup69:50]

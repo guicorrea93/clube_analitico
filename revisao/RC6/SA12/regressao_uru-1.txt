@@ -1,0 +1,25 @@
+===== uru-1: 06582ab0 x 9b13dd49c; edições 126 -> 126; clubes 84 -> 84
+  total jogos: 12456 -> 12456
+  total gols: 35118 -> 35118
+  total sem_data: 4827 -> 4833
+  total ncls: 1550 -> 1550
+  gols com autor: 19085 -> 19085; artilheiros: 140 -> 132
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1997: sem_data: 6 -> 12
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 0
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 6; por edição: 1997 (6)
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 0 em 0 edições
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 2, atual 2, NOVOS 0
+-- varreduras no atual: 6
+  data fora da temporada: 1933 | Desempate do título | 1934-05-27 Nacional 0-0 Peñarol [rsssf:uru33:234]
+  data fora da temporada: 1933 | Desempate do título | 1934-09-02 Peñarol 0-0 Nacional [rsssf:uru33:257]
+  data fora da temporada: 1933 | Desempate do título | 1934-11-18 Nacional 3-2 Peñarol [rsssf:uru33:267]
+  data fora da temporada: 1939 | Desempate do título | 1940-04-28 Nacional 3-2 Peñarol [rsssf:uru39:224]
+  data fora da temporada: 1952 | Desempate do título | 1953-02-25 Nacional 4-2 Peñarol [rsssf:uru52:175]
+  data fora da temporada: 1959 | Desempate do título | 1960-03-20 Peñarol 2-0 Nacional [rsssf:uru59:173]
