@@ -1150,3 +1150,21 @@ Conferido no navegador:
 - msr-1 sem a goleada fora;
 - as dicas de swe-1 1923 e col-2 2020;
 - as notas de AC 1921 e ES 1956.
+
+## Agente 1 (29/12/2026): nota do intervalo de datas na aba Jogos (D-228, D-255)
+
+- **D-255:** a aba Jogos não mostra a data de nenhum jogo. Por isso o jogo sem data ganha um "ⓘ" ao lado do placar,
+  com a dica "Sem data: entre 18/01/1997 e 19/01/1997", como já faz o jogo sem placar.
+  - O texto vem da observação do jogo ("data entre ... (a página dá só o intervalo)"), sem o parêntese da fonte.
+  - Vale só para o jogo **sem data** no banco. O jogo que ganhou o dia pelo ogol, como em PE 2000 e 2001, tem data e
+    fica sem a dica.
+  - Valem os jogos da tabela (`dn` na edição: índice do jogo → texto) e os desempates (fim da linha de `xj`). O jogo sem
+    placar já mostrava a observação inteira.
+  - **Nas 178: 7.145 jogos com a dica, iguais ao banco** (jogos com placar, sem data e com a nota nas ligas do site).
+  - Conferido no navegador: tun-1 1996/97 (21 jogos na 1ª rodada), bra-pe-1 2000 (Náutico 2 × 1 Ferroviário Serra
+    Talhada, "entre 05/02 e 07/02") e o desempate da alg-1 1997/98 (WA Boufarik 0 × 2 USM Blida).
+- **RC5-336:** como a revisão confirmou (29/12), SP 1973 e BA 1999 ficam como estão: o vice (Palmeiras, Conquista-BA)
+  ocupa o 3º lugar no 1-1-3, e o 4º da tabela já não aparece.
+- Mudaram os dados das 69 competições com jogo sem data e o index.html. Nenhuma recarga.
+- **Teste:** testar_telas com 1.529 telas, 0 erro (todas as abas das 69 que mudaram e duas de cada uma das outras
+  109).

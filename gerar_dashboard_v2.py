@@ -711,6 +711,11 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         jogos[i].append(x)
         if pm is not None and pv_ is not None:
             pen[(i, x[0])] = f"{pm}-{pv_}"
+    # jogo sem data com o intervalo da fonte ("data entre 05/02 e 07/02 (a página dá só o intervalo)"): a aba Jogos mostra
+    # o intervalo na dica do jogo (D-228, D-255)
+    data_entre = {pid: "Sem data: entre " + m.group(1).strip() for pid, obs in con.execute(
+        "SELECT partida_id, observacao FROM f.partida WHERE data IS NULL AND gols_mandante IS NOT NULL AND observacao LIKE '%data entre %'")
+        if (m := re.search(r"data entre ([^;()]+)", obs))}
     # jogos sem placar (W.O., tribunal sem gols, não disputados, abandonados): só na aba Jogos, fora de todas as contas (D-36)
     sem_placar = defaultdict(list)   # edição -> [grupo, mandante, visitante, resultado especial, observação, subgrupo]
     for eid, fid, rod, grupo, m, v, esp, obs in con.execute(
@@ -891,6 +896,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                       "pv": pv, "nota": notas(con).get(chave, "") or nao_oficial.get(i) or ("" if sem_tit.get(i) is None else "Sem campeão: " + sem_tit[i] + ".") or sem_vice.get(i, "") or obs_ed.get(i, ""), "est": estreia.get(i, 0), "j": len(js) + len(xj),
                       "g": sum(x[4] + x[5] for x in js + xj), "gol": goleada.get(i, (None, None))[1], "tab": tab,
                       "grupos": grupos, "disputa": disputa, "jogos": [[g, ci[m], ci[vv], a, b, sg] + ([pen[(i, o)]] if (i, o) in pen else []) for o, g, m, vv, a, b, sg in js],
+                      **({"dn": dn} if (dn := {n: data_entre[o[3]] for n, (o, *_) in enumerate(js) if o[3] in data_entre}) else {}),   # D-255
                       "cor": corrida, "art": sorted(artilheiros[i], key=lambda x: (-x[2], x[0]))[:10], "artof": oficiais[i][:10], "ac": [] if chave in SEM_ACESSO.get(slug_comp, ()) else sorted(subiu[i]) if i in com_acesso else None,
                       "cob": round(sum(x[2] for x in artilheiros[i]) / max(1, sum(x[4] + x[5] for x in js)), 2)}
                      | ({"inc": 1} if i in incompletas else {}) | ({"sp": sem_placar[i]} if i in sem_placar else {}) | ({"co": co_ed[i]} | ({"cov": co_vice[i]} if i in co_vice else {}) if i in co_ed else {})
@@ -905,7 +911,8 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
                      | ({"sv": 1} if len(tab) > 1 and i not in sem_tit and i not in nao_oficial and i not in co_ed and i not in vice_of else {})   # campeão sem vice: só ele no pódio
                      | ({"of": camp_of[i], "ofv": vice_of.get(i)} if i in camp_of and tab and tab[0][0] != camp_of[i]   # campeão oficial fora do 1º (D-37)
                         else {"vo": vice_of[i]} if i in vice_of and len(tab) > 1 and tab[1][0] != vice_of[i] else {})   # vice oficial fora do 2º (Mato-Grossense 2001)
-                     | ({"xj": [[g, m, vv, a, b, sg] + ([pen[(i, o)]] if (i, o) in pen else []) for o, g, m, vv, a, b, sg in xj]} if xj else {}))
+                     | ({"xj": [[g, m, vv, a, b, sg] + ([pen.get((i, o)), None, data_entre[o[3]]] if o[3] in data_entre else [pen[(i, o)]] if (i, o) in pen else [])
+                               for o, g, m, vv, a, b, sg in xj]} if xj else {}))   # desempate sem data: o intervalo no fim (D-255)
     if fechados:
         print(f"  pontos oficiais da fonte no lugar da conta: {fechados[comp_slug]} linhas")
     return saida
@@ -2601,13 +2608,14 @@ function corridaPosicoes(id, medalhas) {
     const t = e.tab, lado = (c, cls) => '<span class="' + cls + '">' + (cls === 'm' ? '<i class="nm">' + esc(nE(c)) + '</i>' + escP(c, true) : escP(c, true) + '<i class="nm">' + esc(nE(c)) + '</i>') + '</span>';   // nm: corta no fim (RV-005)
     let sub = null, html = '';
     // xj: desempates, fora da tabela; sp: jogos sem placar, depois dos outros do mesmo grupo (a ordem estável mantém a da fonte)
-    const lista = e.jogos.map(([g, mi, vi, ...r]) => [g, t[mi][0], t[vi][0], ...r]).concat(e.xj || [], (e.sp || []).map(([g, cm, cv, esp, obs, sg]) => [g, cm, cv, null, null, sg, null, esp, obs]))
+    const dn = e.dn || {}, lista = e.jogos.map(([g, mi, vi, a, b, sg, pen], n) => [g, t[mi][0], t[vi][0], a, b, sg, pen, null, dn[n]]).concat(e.xj || [], (e.sp || []).map(([g, cm, cv, esp, obs, sg]) => [g, cm, cv, null, null, sg, null, esp, obs]))
       .map((x, n) => [x, n]).sort((a, b) => a[0][0] - b[0][0] || (a[0][5] < b[0][5] ? -1 : a[0][5] > b[0][5] ? 1 : 0) || a[1] - b[1]).map(a => a[0]);
     for (const [g, cm, cv, gm, gv, sg, pen, esp, obs] of lista) { if (g !== grupoJ) continue;
       if (sg !== sub) { if (sub !== null) html += '</div>'; html += (sg ? '<h3 class="cp-subgrupo">' + (/^grupo\\b/i.test(sg) ? '' : 'Grupo ') + esc(sg) + '</h3>' : '') + '<div class="cp-jogos">'; sub = sg; }
       if (gm == null) { html += jogoSP(esp, obs, lado(cm, 'm'), lado(cv, 'v')); continue; }
       const [pm, pv] = pen ? pen.split('-').map(Number) : [0, 0], ganha = gm !== gv ? gm > gv : pm > pv;   // empate decidido nos pênaltis
-      html += '<div class="cp-jogo' + (gm === gv && !pen ? '' : ganha ? ' vm' : ' vv') + '">' + lado(cm, 'm') + '<b>' + gm + ' × ' + gv +
+      // jogo sem data, com o intervalo da fonte na dica (D-228, D-255)
+      html += '<div class="cp-jogo' + (gm === gv && !pen ? '' : ganha ? ' vm' : ' vv') + '"' + (obs ? ' data-dica="' + esc(esc(obs)) + '"' : '') + '>' + lado(cm, 'm') + '<b>' + gm + ' × ' + gv + (obs ? ' ⓘ' : '') +
         (pen ? '<small class="pen">pên. ' + pm + ' × ' + pv + '</small>' : '') + '</b>' + lado(cv, 'v') + '</div>'; }
     document.getElementById('cpj-lista').innerHTML = (html || '<p class="cp-nota">Sem jogos registrados.</p>') + (sub !== null ? '</div>' : '');
   }
