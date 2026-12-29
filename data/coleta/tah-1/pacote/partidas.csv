@@ -274,8 +274,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0044,2002/03,Fase regular,,18,2003-02-07,,AS Fei Pi,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti03:172,,
 2002-03-0045,2002/03,Fase regular,,18,2003-02-07,,AS Vénus,AS Arue,2,1,,,,,,,RSSSF,rsssf:tahiti03:173,,
 2002-03-0046,2002/03,Fase regular,,18,2003-02-07,,AS Pirae,AS Manu-Ura,2,2,,,,,,,RSSSF,rsssf:tahiti03:174,,
-2002-03-0047,2002/03,Playoff do título,,1,2003-02-27,,AS Dragon,AS PTT,2,2,,,,,,,RSSSF,rsssf:tahiti03:213,"Joseph Luenu 33, 63; William Denis 23, 90pen",
-2002-03-0048,2002/03,Playoff do título,,1,2003-02-27,,AS Pirae,AS Vénus,3,0,,,,,,,RSSSF,rsssf:tahiti03:215,,
+2002-03-0047,2002/03,Playoff do título,,1,,,AS Dragon,AS PTT,2,2,,,,,,,RSSSF,rsssf:tahiti03:213,"Joseph Luenu 33, 63; William Denis 23, 90pen",data entre 27/02 e 01/03 (a página dá só o intervalo)
+2002-03-0048,2002/03,Playoff do título,,1,,,AS Pirae,AS Vénus,3,0,,,,,,,RSSSF,rsssf:tahiti03:215,,data entre 27/02 e 01/03 (a página dá só o intervalo)
 2002-03-0049,2002/03,Playoff do título,,2,,,AS Vénus,AS Dragon,3,2,,,,,,,RSSSF,rsssf:tahiti03:219,"Laurent Canehmez 17, 85, Pascal Danieri 60pen; Marc Maraeura 28, Efrain Arañeda 65",data entre 8 e 9/03 (a página dá só o intervalo)
 2002-03-0050,2002/03,Playoff do título,,2,,,AS Manu-Ura,AS Pirae,1,0,,,,,,,RSSSF,rsssf:tahiti03:222,,data entre 8 e 9/03 (a página dá só o intervalo)
 2002-03-0051,2002/03,Playoff do título,,3,,,AS Manu-Ura,AS Vénus,2,0,,,,,,,RSSSF,rsssf:tahiti03:227,,data entre 15 e 16/03 (a página dá só o intervalo)
@@ -294,8 +294,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-03-0064,2002/03,Playoff do título,,9,,,AS Manu-Ura,AS PTT,8,0,,,,,,,RSSSF,rsssf:tahiti03:270,,
 2002-03-0065,2002/03,Playoff do título,,10,,,AS PTT,AS Vénus,2,2,,,,,,,RSSSF,rsssf:tahiti03:274,,data entre 3 e 4/05 (a página dá só o intervalo)
 2002-03-0066,2002/03,Playoff do título,,10,,,AS Manu-Ura,AS Dragon,2,1,,,,,,,RSSSF,rsssf:tahiti03:275,,data entre 3 e 4/05 (a página dá só o intervalo)
-2002-03-0067,2002/03,Grupo do rebaixamento,,1,2003-02-27,,Central Sport,AS Tefana,0,4,,,,,,,RSSSF,rsssf:tahiti03:308,,
-2002-03-0068,2002/03,Grupo do rebaixamento,,1,2003-02-27,,AS Fei Pi,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti03:310,,
+2002-03-0067,2002/03,Grupo do rebaixamento,,1,,,Central Sport,AS Tefana,0,4,,,,,,,RSSSF,rsssf:tahiti03:308,,data entre 27/02 e 01/03 (a página dá só o intervalo)
+2002-03-0068,2002/03,Grupo do rebaixamento,,1,,,AS Fei Pi,AS Arue,2,0,,,,,,,RSSSF,rsssf:tahiti03:310,,data entre 27/02 e 01/03 (a página dá só o intervalo)
 2002-03-0069,2002/03,Grupo do rebaixamento,,2,,,AS Tefana,AS Fei Pi,1,1,,,,,,,RSSSF,rsssf:tahiti03:315,Tetiamana Marmouyet 50pen; Richard Gueleme 8,data entre 8 e 9/03 (a página dá só o intervalo)
 2002-03-0070,2002/03,Grupo do rebaixamento,,2,,,Central Sport,AS Jeunes Tahitiens,2,1,,,,,,,RSSSF,rsssf:tahiti03:317,"Calixte Tetuanui 8, Bryan Jamet 89; Heimano Guyon 19",data entre 8 e 9/03 (a página dá só o intervalo)
 2002-03-0071,2002/03,Grupo do rebaixamento,,3,,,AS Arue,Central Sport,3,1,,,,,,,RSSSF,rsssf:tahiti03:322,"Elmour Wabéalo 45, 65, 68; Steven Paero 85",data entre 15 e 16/03 (a página dá só o intervalo)

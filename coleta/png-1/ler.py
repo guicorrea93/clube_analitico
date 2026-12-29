@@ -70,7 +70,10 @@ def linhas(pagina: str) -> tuple[str, ...]:
     ls = [l.replace("–", "-").replace("—", "-") for l in rsssf_oce.texto(PASTA / f"{pagina}.html")]
     # data com estádio e cidade ("[May 6, Laiwaden Oval, Madang]", "Semifinals [Mar 14, Lloyd Robson Oval, Port Moresby]"):
     # fica só a data, que o leitor comum reconhece (sem isso a linha vira "autores" do jogo de cima)
-    ls = [re.sub(r"\[((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \d{1,2})(?:,[^\]]*)?\]", r"[\1]", l) for l in ls]
+    # o intervalo fica inteiro ("[Nov 18,19]", "[Sep 30, Oct 1]"; antes virava "[Nov 18]", com o 1º dia: revisão de
+    # 26/12/2026, RC5-210), para o leitor comum deixar o jogo sem data, com a nota (D-228)
+    _m = "(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
+    ls = [re.sub(r"\[(" + _m + r" \d{1,2}(?:\s*[,/&-]\s*(?:" + _m + r" )?\d{1,2}\b)*)(?:,[^\]]*)?\]", r"[\1]", l) for l in ls]
     # cabeçalho do mata-mata com a data ("Semifinals [Mar 14]", "Third Place Match [Mar 28]"): fica só a data (a fase vem do
     # trecho em edicoes.py), para o leitor comum datar os jogos de baixo
     ls = [re.sub(r"^(?:Semi-?finals?|Third Place Match|3rd Place Match|(?:Grand )?Final|Quarter-?finals?)\s*(?=\[[A-Z][a-z]+ \d{1,2}\]\s*$)",

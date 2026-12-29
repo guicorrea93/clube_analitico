@@ -60,10 +60,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0004,2001,Fase única,,,,,Lepea,Vaitoloa,3,0,,,,,,,RSSSF,rsssf:samoa01:18,,
 2001-0005,2001,Fase única,,,,,Sogi,Lepea,0,0,,,,,,,RSSSF,rsssf:samoa01:22,,"data desconhecida (RSSSF: ""Sep"")"
 2001-0006,2001,Fase única,,9,2001-10-06,,Sogi,Moaula United,13,1,,,,,,,RSSSF,rsssf:samoa01:36,,
-2002-0001,2002,Fase única,,5,2002-08-24,,Vaivase-Tai,Kiwi,0,6,,,,,,,RSSSF,rsssf:samoa02:81,,
-2002-0002,2002,Fase única,,5,2002-08-24,,Sogi,Sinamoga,8,0,,,,,,,RSSSF,rsssf:samoa02:82,,
-2002-0003,2002,Fase única,,5,2002-08-24,,Togafuafua,Lepea,1,4,,,,,,,RSSSF,rsssf:samoa02:83,,
-2002-0004,2002,Fase única,,5,2002-08-24,,Adidas,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa02:84,,
+2002-0001,2002,Fase única,,5,,,Vaivase-Tai,Kiwi,0,6,,,,,,,RSSSF,rsssf:samoa02:81,,data entre 24 e 25/08 (a página dá só o intervalo)
+2002-0002,2002,Fase única,,5,,,Sogi,Sinamoga,8,0,,,,,,,RSSSF,rsssf:samoa02:82,,data entre 24 e 25/08 (a página dá só o intervalo)
+2002-0003,2002,Fase única,,5,,,Togafuafua,Lepea,1,4,,,,,,,RSSSF,rsssf:samoa02:83,,data entre 24 e 25/08 (a página dá só o intervalo)
+2002-0004,2002,Fase única,,5,,,Adidas,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa02:84,,data entre 24 e 25/08 (a página dá só o intervalo)
 2002-0005,2002,Fase única,,6,2002-09-01,,Moata'a,Sogi,2,1,,,,,,,RSSSF,rsssf:samoa02:88,,data aproximada (RSSSF)
 2002-0006,2002,Fase única,,6,2002-09-01,,Lepea,Adidas,7,1,,,,,,,RSSSF,rsssf:samoa02:89,,data aproximada (RSSSF)
 2002-0007,2002,Fase única,,6,2002-09-01,,Togafuafua,Vaivase-Tai,9,0,,,,,,,RSSSF,rsssf:samoa02:90,,data aproximada (RSSSF)
@@ -170,11 +170,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0011,2005,Fase única,,4,2005-05-14,,Vaivase-Tai,Moata'a,,,,,awd,,,,RSSSF,rsssf:samoa05:50,,Moataa dns
 2005-0012,2005,Fase única,,4,2005-05-14,,Central United (Samoa),Kiwi,2,1,,,,,,,RSSSF,rsssf:samoa05:51,,
 2005-0013,2005,Fase única,,4,2005-05-14,,Sinamoga,Moamoa,2,2,,,,,,,RSSSF,rsssf:samoa05:52,,
-2005-0014,2005,Fase única,,8,2005-06-18,,Vaivase-Tai,Sogi,3,1,,,,,,,RSSSF,rsssf:samoa05:62,,
-2005-0015,2005,Fase única,,8,2005-06-18,,Moata'a,Sinamoga,0,3,,,,,,,RSSSF,rsssf:samoa05:63,,
-2005-0016,2005,Fase única,,8,2005-06-18,,Central United (Samoa),Lupe ole Soaga,2,1,,,,,,,RSSSF,rsssf:samoa05:64,,
-2005-0017,2005,Fase única,,8,2005-06-18,,Moamoa,Lepea,0,1,,,,,,,RSSSF,rsssf:samoa05:65,,
-2005-0018,2005,Fase única,,8,2005-06-18,,Fa'atoia United,Kiwi,4,3,,,,,,,RSSSF,rsssf:samoa05:66,,
+2005-0014,2005,Fase única,,8,,,Vaivase-Tai,Sogi,3,1,,,,,,,RSSSF,rsssf:samoa05:62,,data entre 18 e 19/06 (a página dá só o intervalo)
+2005-0015,2005,Fase única,,8,,,Moata'a,Sinamoga,0,3,,,,,,,RSSSF,rsssf:samoa05:63,,data entre 18 e 19/06 (a página dá só o intervalo)
+2005-0016,2005,Fase única,,8,,,Central United (Samoa),Lupe ole Soaga,2,1,,,,,,,RSSSF,rsssf:samoa05:64,,data entre 18 e 19/06 (a página dá só o intervalo)
+2005-0017,2005,Fase única,,8,,,Moamoa,Lepea,0,1,,,,,,,RSSSF,rsssf:samoa05:65,,data entre 18 e 19/06 (a página dá só o intervalo)
+2005-0018,2005,Fase única,,8,,,Fa'atoia United,Kiwi,4,3,,,,,,,RSSSF,rsssf:samoa05:66,,data entre 18 e 19/06 (a página dá só o intervalo)
 2005-0019,2005,Fase única,,9,2005-06-25,,Fa'atoia United,Vaivase-Tai,2,0,,,,,,,RSSSF,rsssf:samoa05:69,,
 2005-0020,2005,Fase única,,9,2005-06-25,,Central United (Samoa),Sogi,1,0,,,,,,,RSSSF,rsssf:samoa05:70,,
 2005-0021,2005,Fase única,,9,2005-06-25,,Kiwi,Lepea,1,0,,,,,,,RSSSF,rsssf:samoa05:71,,
@@ -192,11 +192,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0003,2007,Fase única,,1,2007-03-03,,Lupe ole Soaga,Sinamoga,2,2,,,,,,,RSSSF,rsssf:samoa07:17,,
 2007-0004,2007,Fase única,,1,2007-03-03,,Sogi,Konica,2,3,,,,,,,RSSSF,rsssf:samoa07:18,,
 2007-0005,2007,Fase única,,1,2007-03-03,,Central United (Samoa),Cruz Azul (Samoa),5,2,,,,,,,RSSSF,rsssf:samoa07:19,,
-2007-0006,2007,Fase única,,2,2007-03-10,,Sogi,Kiwi,3,2,,,,,,,RSSSF,rsssf:samoa07:22,,shield match
-2007-0007,2007,Fase única,,2,2007-03-10,,Sinamoga,Lepea,10,0,,,,,,,RSSSF,rsssf:samoa07:23,,
-2007-0008,2007,Fase única,,2,2007-03-10,,Cruz Azul (Samoa),Adidas,3,1,,,,,,,RSSSF,rsssf:samoa07:24,,
-2007-0009,2007,Fase única,,2,2007-03-10,,Vaivase-Tai,Lupe ole Soaga,1,0,,,,,,,RSSSF,rsssf:samoa07:25,,
-2007-0010,2007,Fase única,,2,2007-03-10,,Konica,Central United (Samoa),3,1,,,,,,,RSSSF,rsssf:samoa07:26,,
+2007-0006,2007,Fase única,,2,,,Sogi,Kiwi,3,2,,,,,,,RSSSF,rsssf:samoa07:22,,shield match; data entre 10 e 11/03 (a página dá só o intervalo)
+2007-0007,2007,Fase única,,2,,,Sinamoga,Lepea,10,0,,,,,,,RSSSF,rsssf:samoa07:23,,data entre 10 e 11/03 (a página dá só o intervalo)
+2007-0008,2007,Fase única,,2,,,Cruz Azul (Samoa),Adidas,3,1,,,,,,,RSSSF,rsssf:samoa07:24,,data entre 10 e 11/03 (a página dá só o intervalo)
+2007-0009,2007,Fase única,,2,,,Vaivase-Tai,Lupe ole Soaga,1,0,,,,,,,RSSSF,rsssf:samoa07:25,,data entre 10 e 11/03 (a página dá só o intervalo)
+2007-0010,2007,Fase única,,2,,,Konica,Central United (Samoa),3,1,,,,,,,RSSSF,rsssf:samoa07:26,,data entre 10 e 11/03 (a página dá só o intervalo)
 2007-0011,2007,Fase única,,3,,,Vaivase-Tai,Sogi,3,0,,,,,,,RSSSF,rsssf:samoa07:29,,shield match
 2007-0012,2007,Fase única,,4,,,Sinamoga,Vaivase-Tai,1,0,,,,,,,RSSSF,rsssf:samoa07:32,,shield match
 2007-0013,2007,Fase única,,5,,,Sogi,Sinamoga,4,1,,,,,,,RSSSF,rsssf:samoa07:35,,shield match

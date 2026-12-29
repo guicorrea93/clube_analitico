@@ -10707,7 +10707,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0216,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Miramar Rangers B,0,3,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0217,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Paraparaumu United,3,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0218,2001,Ligas regionais,Capital Premier League,12,2001-06-23,,Western Suburbs,Petone,2,0,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:10|rsssf:nz01:1407,,data e rodada da RSSSF
-2001-0219,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Tawa,7,2,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
+2001-0219,2001,Ligas regionais,Capital Premier League,14,,,Western Suburbs,Tawa,7,2,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:10|rsssf:nz01:1428,,rodada da RSSSF; data entre 6 e 8/07 (a página dá só o intervalo)
 2001-0220,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Waterside Karori,0,5,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,
 2001-0221,2001,Ligas regionais,Capital Premier League,2,2001-04-14,,Western Suburbs,Wellington United,0,4,,,,,,,Ultimate NZ Soccer + RSSSF,unzs:Capital_2001:10|rsssf:nz01:1288,,data e rodada da RSSSF
 2001-0222,2001,Ligas regionais,Capital Premier League,,,,Western Suburbs,Wellington Olympic,4,1,,,,,,,Ultimate NZ Soccer,unzs:Capital_2001:10,,

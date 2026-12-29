@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 518 (513 com placar); **gols:** 1174; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 14; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 246 linhas.
-- **No banco:** sim; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** 66d93b539.
 - **Observação da competição:** A copa nacional de Fiji (Fiji FA Cup Tournament, ou FF Cup), desde 1991, entre os distritos da 1ª divisão: um torneio de poucos dias numa sede só, com dois grupos, semifinais e final. Não houve em 2021 (covid); em 1997 o título foi dividido entre Ba e Labasa.
 
 ## 2. Edições, fontes e regras
@@ -253,7 +253,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-copa.md`):
 
-- FIJC-001 (baixa) C W.O. (vitória sem placar) — 1991; 2011: RSSSF fiji91 ("Ba bt Nasinu"), fiji2011 (linhas 197 e 235): bt/lt = venceu, placar desconhecido, não W.O. É o CIV1-014 / LCA1-007 | SUGESTÃO: código próprio de "vitória sem placar" (o mesmo conserto pedido no LCA1-007), 
 - FIJC-002 (baixa) C datas (semifinal e final no mesmo dia) — 2000; 2002-2012: É o que a RSSSF escreve ("Semifinals [Jun 14]" / "Final [Jun 14]" em fiji04; o mesmo em fiji00, 02 a 12); nenhuma fonte independente confirmou (FBC, Fiji Times e Fiji Sun dão os placares, mas não achei as datas; fiji03 d
 
 ## 10. Arquivos e comandos

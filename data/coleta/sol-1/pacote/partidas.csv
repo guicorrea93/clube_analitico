@@ -458,9 +458,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0031,2016,Fase única,,8,2016-09-25,,Marist,Western United,2,2,,,,,,,RSSSF,rsssf:solom2017:106,,
 2016-0032,2016,Fase única,,8,2016-09-25,,Solomon Warriors,FC Guadalcanal,3,0,,,,,,,RSSSF,rsssf:solom2017:107,,
 2016-0033,2016,Fase única,,9,2016-09-14,,Malaita Kingz,Solomon Warriors,3,1,,,,,,,RSSSF,rsssf:solom2017:112,,data aproximada (RSSSF)
-2016-0034,2016,Fase única,,9,2016-10-01,,West Honiara,Koloale,2,3,,,,,,,RSSSF,rsssf:solom2017:114,,
-2016-0035,2016,Fase única,,9,2016-10-01,,KOSSA,Marist,0,2,,,,,,,RSSSF,rsssf:solom2017:115,,
-2016-0036,2016,Fase única,,9,2016-10-01,,Western United,Real Kakamora,6,2,,,,,,,RSSSF,rsssf:solom2017:116,,
+2016-0034,2016,Fase única,,9,,,West Honiara,Koloale,2,3,,,,,,,RSSSF,rsssf:solom2017:114,,data entre 1 e 2/10 (a página dá só o intervalo)
+2016-0035,2016,Fase única,,9,,,KOSSA,Marist,0,2,,,,,,,RSSSF,rsssf:solom2017:115,,data entre 1 e 2/10 (a página dá só o intervalo)
+2016-0036,2016,Fase única,,9,,,Western United,Real Kakamora,6,2,,,,,,,RSSSF,rsssf:solom2017:116,,data entre 1 e 2/10 (a página dá só o intervalo)
 2016-0037,2016,Fase única,,10,2016-10-15,,Marist,KOSSA,2,4,,,,,,,RSSSF,rsssf:solom2017:133,,
 2016-0038,2016,Fase única,,10,2016-10-15,,Solomon Warriors,Malaita Kingz,1,1,,,,,,,RSSSF,rsssf:solom2017:134,,
 2016-0039,2016,Fase única,,10,2016-10-16,,Koloale,West Honiara,3,1,,,,,,,RSSSF,rsssf:solom2017:136,,
@@ -654,8 +654,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0031,2019/20,Fase única,,8,2019-10-27,,Marist,Malaita Kingz,2,1,,,,,,,RSSSF,rsssf:solom2020:106|ogol:7359308,,
 2019-20-0032,2019/20,Fase única,,8,2019-12-18,,KOSSA,Isabel United,5,2,,,,,,,RSSSF,rsssf:solom2020:108|ogol:7359309,,
 2019-20-0033,2019/20,Fase única,,9,2019-10-16,,Isabel United,Marist,4,2,,,,,,,RSSSF,rsssf:solom2020:113|ogol:7359310,,
-2019-20-0034,2019/20,Fase única,,9,2019-11-02,,Solomon Warriors,FC Guadalcanal,8,0,,,,,,,RSSSF,rsssf:solom2020:115|ogol:7359311,,
-2019-20-0035,2019/20,Fase única,,9,2019-11-02,,Henderson Eels,Laugu United,7,0,,,,,,,RSSSF,rsssf:solom2020:116|ogol:7359312,,
+2019-20-0034,2019/20,Fase única,,9,,,Solomon Warriors,FC Guadalcanal,8,0,,,,,,,RSSSF,rsssf:solom2020:115|ogol:7359311,,"data entre 2 e 3/11 (a página dá só o intervalo); o ogol dá 16/10/2019, fora do intervalo"
+2019-20-0035,2019/20,Fase única,,9,,,Henderson Eels,Laugu United,7,0,,,,,,,RSSSF,rsssf:solom2020:116|ogol:7359312,,"data entre 2 e 3/11 (a página dá só o intervalo); o ogol dá 16/10/2019, fora do intervalo"
 2019-20-0036,2019/20,Fase única,,9,2019-12-11,,Real Kakamora,KOSSA,1,9,,,,,,,RSSSF,rsssf:solom2020:118|ogol:7359313,,
 2019-20-0037,2019/20,Fase única,,10,2019-11-09,,Marist,Solomon Warriors,1,3,,,,,,,RSSSF,rsssf:solom2020:123|ogol:7359314,,
 2019-20-0038,2019/20,Fase única,,10,2019-11-09,,Malaita Kingz,Real Kakamora,6,0,,,,,,,RSSSF,rsssf:solom2020:124|ogol:7359315,,

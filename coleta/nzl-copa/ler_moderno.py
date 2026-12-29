@@ -374,10 +374,15 @@ def _combina(b) -> None:
         # da data aproximada quando houver
         b.data = data_rsssf.data
         nd = re.findall(r"data aproximada \(RSSSF[^)]*\)", data_rsssf.nota or "")
+        # a RSSSF dá o dia que a Wikipédia não dá (ela só o intervalo): sai a nota do intervalo da Wikipédia (RC5-224)
+        b.nota = re.sub(r"(?:; )?data entre [^()]*\(a página dá só o intervalo\)", "", b.nota or "").strip("; ")
         b.nota = "; ".join(x for x in [b.nota, "data da RSSSF"] + nd if x)
     elif not b.data and data_rsssf is not None and (ni := re.findall(r"data entre [^()]*\(a página dá só o intervalo\)",
                                                                      data_rsssf.nota or "")):
-        b.nota = "; ".join(x for x in [b.nota] + ni if x)   # o intervalo da RSSSF, sem data (D-228)
+        # o intervalo da RSSSF, sem data (D-228); com o da Wikipédia (o jogo, não a rodada: "13/14 June" x "[Jun 14-29]"),
+        # vale só o dela (RC5-224)
+        if "data entre" not in (b.nota or ""):
+            b.nota = "; ".join(x for x in [b.nota] + ni if x)
     # a RSSSF às vezes soma os pênaltis ao placar ("6-5" = 1-1 e 5-4 nos pênaltis) ou dá só o dos pênaltis ("3-4" para o
     # 2-2 e 3-4 nos pênaltis): é o mesmo placar da base
     if b.gm is not None and b.gm == b.gv and b.pen_m is not None:

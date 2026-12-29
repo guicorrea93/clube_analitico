@@ -22,6 +22,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-oceania"))
 sys.path.insert(0, str(AQUI))
+import rsssf_oce  # noqa: E402
 import autores  # noqa: E402
 import conferir as conf  # noqa: E402
 from clubes_sol import CLUBES, clube  # noqa: E402
@@ -96,7 +97,7 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
         cand = [x for x in og.get((j.mandante, j.visitante), []) if (x["gols_mandante"], x["gols_visitante"]) == (j.gm, j.gv)]
         if len(cand) == 1:
             j.ogol_id = cand[0]["id"]
-            j.data = j.data or cand[0]["data"]
+            rsssf_oce.data_ogol(j, cand[0]["data"])   # com o intervalo da RSSSF: só dentro dele (D-228; RC5-210)
     fin = [j for j in jogos if j.fase == FINAL]
     if not d["vice"] and fin:
         d["vice"] = fin[-1].visitante if fin[-1].mandante == d["campeao"] else fin[-1].mandante

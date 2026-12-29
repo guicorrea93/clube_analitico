@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1337 (1330 com placar); **gols:** 4704; **gols com autor:** 541 (12%); **cartões:** 0.
 - **Clubes:** 76; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 19 edições; **tabelas publicadas guardadas para conferência:** 200 linhas.
-- **No banco:** sim; **último commit do pacote:** 66d93b539.
+- **No banco:** sim; **último commit do pacote:** fe0dc4e07.
 - **Observação da competição:** 1ª divisão de Papua-Nova Guiné desde 2006: a National Soccer League, semiprofissional, rebatizada Premier Soccer League em 2023, uma edição por título, como na lista de campeões da RSSSF (2021, abandonada, fica de fora). Fase regular (ou conferências regionais) e o mata-mata dos primeiros. O campeonato amador de clubes (1976-2005) não entra.
 
 ## 2. Edições, fontes e regras
@@ -46,7 +46,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2000s | 4 | 204 | 100% | 0% | 93% | 0% | 0% | 0% | 27% | 0.0 |
+| 2000s | 4 | 204 | 99% | 0% | 93% | 0% | 0% | 0% | 27% | 0.0 |
 | 2010s | 10 | 613 | 100% | 0% | 93% | 0% | 0% | 0% | 16% | 0.0 |
 | 2020s | 5 | 520 | 100% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -280,10 +280,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - Cidade desconhecida de alguns clubes regionais de 2019 e 2022 (fica só a província).
 - 2014: o replay de Admiralty Island (então Admiralty Palaiau) x Lae City (1-2) vem da Wikipédia en e do ogol, sem data.
 - Admiralty Palaiau (2014-2015/16) e Admiralty Island (2024-2026) são um clube só, "Admiralty Island" (Guilherme, 10/12/2026; fontes em coleta/png-1/clubes_png.py).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/png-1.md`):
-
-- RC5-168 (baixa) C observação (data do ogol) — 2013: RSSSF png2012a (linhas 95 e 105 do texto: '[date?]'); ogol 2013 (R8 2013-03-23, R9 2013-03-30) | SUGESTÃO: obs 'data do ogol (data da rodada); a RSSSF não tem a data ("date?")', ou deixar sem data se o ogol só dá a data 
 
 ## 10. Arquivos e comandos
 

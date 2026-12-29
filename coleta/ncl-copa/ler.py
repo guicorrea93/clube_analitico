@@ -11,8 +11,12 @@ dado; "abd" seguido do jogo repetido sai (a nota passa ao repetido); "-" (não j
 from __future__ import annotations
 
 import re
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-oceania"))
+import rsssf_oce  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 RSSSF = AQUI.parent.parent / "data" / "coleta" / "ncl-copa" / "rsssf"
@@ -122,6 +126,11 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
             nt = next((f for rx, f in titulos if re.match(rx, s)), None)
             if nt:
                 fase, data, aprox, local, nota_uma = nt, None, False, ("", "", None), ""
+            # intervalo ("1/8 Final [Sep 4,5]", "[Sep 25,26]", "1/16 Finals [Apr 19-21?]"): sem data, com a nota (D-228;
+            # revisão de 26/12/2026, RC5-226)
+            if (nt or s.startswith("[")) and (iv := rsssf_oce.intervalo_colchete(s)):
+                data, aprox, nota_uma = None, False, iv[1]
+                continue
             md = _DATA.search(s) if (nt or s.startswith("[")) else None
             if md:
                 data = f"{ano:04d}-{MESES[md[1]]:02d}-{int(md[2]):02d}"

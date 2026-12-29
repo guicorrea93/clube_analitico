@@ -37,11 +37,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0009,1991,Fase única,,,,,Navutoka,Houmakelikao,3,0,,,,,,,RSSSF,rsssf:tonga91:27,,
 1991-0010,1991,Fase única,,,,,Halapili,Veitongo,4,1,,,,,,,RSSSF,rsssf:tonga91:28,,
 1999-0001,1999,Final,,,,,Lotoha'apai United,Kolofo'ou,2,0,,,,,,,RSSSF,rsssf:tonga99:22,,
-2003-0001,2003,Fase única,,1,2003-05-03,,Ma'ufanga,Kumifonua,3,1,,,,,,,RSSSF,rsssf:tonga03:32,,
-2003-0002,2003,Fase única,,1,2003-05-03,,Kolofo'ou,Funga'onetaka,2,0,,,,,,,RSSSF,rsssf:tonga03:33,,
-2003-0003,2003,Fase única,,1,2003-05-03,,Ngele'ia,Lotoha'apai Dragon,3,0,,,,,,,RSSSF,rsssf:tonga03:34,,
-2003-0004,2003,Fase única,,1,2003-05-03,,Lotoha'apai United,Navutoka,1,1,,,,,,,RSSSF,rsssf:tonga03:35,,
-2003-0005,2003,Fase única,,1,2003-05-03,,'Ahau,Veitongo,3,3,,,,,,,RSSSF,rsssf:tonga03:36,,
+2003-0001,2003,Fase única,,1,,,Ma'ufanga,Kumifonua,3,1,,,,,,,RSSSF,rsssf:tonga03:32,,data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0002,2003,Fase única,,1,,,Kolofo'ou,Funga'onetaka,2,0,,,,,,,RSSSF,rsssf:tonga03:33,,data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0003,2003,Fase única,,1,,,Ngele'ia,Lotoha'apai Dragon,3,0,,,,,,,RSSSF,rsssf:tonga03:34,,data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0004,2003,Fase única,,1,,,Lotoha'apai United,Navutoka,1,1,,,,,,,RSSSF,rsssf:tonga03:35,,data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0005,2003,Fase única,,1,,,'Ahau,Veitongo,3,3,,,,,,,RSSSF,rsssf:tonga03:36,,data entre 3 e 4/05 (a página dá só o intervalo)
 2003-0006,2003,Fase única,,2,2003-05-10,,Ma'ufanga,Veitongo,4,0,,,,,,,RSSSF,rsssf:tonga03:39,,
 2003-0007,2003,Fase única,,2,2003-05-10,,Lotoha'apai United,Funga'onetaka,4,0,,,,,,,RSSSF,rsssf:tonga03:40,,
 2003-0008,2003,Fase única,,2,2003-05-10,,Kumifonua,'Ahau,4,1,,,,,,,RSSSF,rsssf:tonga03:41,,a RSSSF tem dúvida do placar (talvez 3-0 ou 4-0); corrigido: nota da página traduzida
@@ -61,11 +61,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0022,2003,Fase única,,5,2003-06-01,,Lotoha'apai United,Veitongo,11,0,,,,,,,RSSSF,rsssf:tonga03:62,,
 2003-0023,2003,Fase única,,5,2003-06-01,,Ngele'ia,Ma'ufanga,4,3,,,,,,,RSSSF,rsssf:tonga03:64,,
 2003-0024,2003,Fase única,,5,2003-06-01,,Lotoha'apai Dragon,Kumifonua,2,0,,,,,,,RSSSF,rsssf:tonga03:65,,
-2003-0025,2003,Fase única,,7,2003-06-14,,Navutoka,Kumifonua,2,0,,,,,,,RSSSF,rsssf:tonga03:75,,
-2003-0026,2003,Fase única,,7,2003-06-14,,Ma'ufanga,Kolofo'ou,1,1,,,,,,,RSSSF,rsssf:tonga03:76,,
-2003-0027,2003,Fase única,,7,2003-06-14,,Lotoha'apai Dragon,Veitongo,1,0,,,,,,,RSSSF,rsssf:tonga03:77,,
-2003-0028,2003,Fase única,,7,2003-06-14,,Ngele'ia,Funga'onetaka,5,2,,,,,,,RSSSF,rsssf:tonga03:78,,
-2003-0029,2003,Fase única,,7,2003-06-14,,Lotoha'apai United,'Ahau,2,0,,,,,,,RSSSF,rsssf:tonga03:79,,
+2003-0025,2003,Fase única,,7,,,Navutoka,Kumifonua,2,0,,,,,,,RSSSF,rsssf:tonga03:75,,data entre 14 e 15/06 (a página dá só o intervalo)
+2003-0026,2003,Fase única,,7,,,Ma'ufanga,Kolofo'ou,1,1,,,,,,,RSSSF,rsssf:tonga03:76,,data entre 14 e 15/06 (a página dá só o intervalo)
+2003-0027,2003,Fase única,,7,,,Lotoha'apai Dragon,Veitongo,1,0,,,,,,,RSSSF,rsssf:tonga03:77,,data entre 14 e 15/06 (a página dá só o intervalo)
+2003-0028,2003,Fase única,,7,,,Ngele'ia,Funga'onetaka,5,2,,,,,,,RSSSF,rsssf:tonga03:78,,data entre 14 e 15/06 (a página dá só o intervalo)
+2003-0029,2003,Fase única,,7,,,Lotoha'apai United,'Ahau,2,0,,,,,,,RSSSF,rsssf:tonga03:79,,data entre 14 e 15/06 (a página dá só o intervalo)
 2003-0030,2003,Fase única,,8,2003-07-19,,Funga'onetaka,Kumifonua,3,2,,,,,,,RSSSF,rsssf:tonga03:84,,
 2003-0031,2003,Fase única,,8,2003-07-19,,Navutoka,Kolofo'ou,5,0,,,,,,,RSSSF,rsssf:tonga03:85,,
 2003-0032,2003,Fase única,,8,2003-07-19,,Lotoha'apai Dragon,'Ahau,2,0,,,,,,,RSSSF,rsssf:tonga03:86,,
@@ -132,7 +132,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0019,2019,Fase única,,19,2019-11-16,,Marist (Tonga),Lavengatonga,1,1,,,,,,,RSSSF,rsssf:tonga2019:95,,
 2019-0020,2019,Fase única,,19,2019-11-16,,Longoteme,Fahefa,5,0,,,,,,,RSSSF,rsssf:tonga2019:96,,
 2019-0021,2019,Fase única,,19,2019-11-16,,Veitongo,Lotoha'apai United,3,1,,,,,,,RSSSF,rsssf:tonga2019:99,,
-2019-0022,2019,Fase única,,21,2019-11-30,,Veitongo,Longoteme,4,2,,,,,,,RSSSF,rsssf:tonga2019:102,,
+2019-0022,2019,Fase única,,21,,,Veitongo,Longoteme,4,2,,,,,,,RSSSF,rsssf:tonga2019:102,,data entre 30/11 e 01/12 (a página dá só o intervalo)
 2021-0001,2021,Fase regular,,1,2021-10-02,,Fasi moe Afi,Fahefa,3,0,,,awd,,,,RSSSF,rsssf:tonga2021:173,,placar em campo 0-1; awarded 3-0; originally 0-1
 2021-0002,2021,Fase regular,,1,2021-10-02,,Veitongo,Navutoka,9,1,,,,,,,RSSSF,rsssf:tonga2021:174,,outra fonte dá 9-0 (RSSSF); corrigido: nota da página traduzida
 2021-0003,2021,Fase regular,,1,2021-10-02,,Popua,Folaha,2,4,,,,,,,RSSSF,rsssf:tonga2021:175,,

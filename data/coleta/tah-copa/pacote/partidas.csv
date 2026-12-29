@@ -112,15 +112,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0009,2002,Final,,,,,AS Vénus,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti02:219,Michel Hmae 18,
 2003-0001,2003,Dezesseis-avos de final,,,2003-03-16,,AS Pirae,AS Tohiea,3,0,,,,,,,RSSSF,rsssf:tahiti03:402,,
 2003-0002,2003,Dezesseis-avos de final,,,2003-03-16,,AS PTT,AS Tamarii Temanava,4,1,,,,,,,RSSSF,rsssf:tahiti03:403,,
-2003-0003,2003,Dezesseis-avos de final,,,,,AS Otesse,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti03:392,,
-2003-0004,2003,Dezesseis-avos de final,,,,,AS Tefana,AS Phénix,4,0,,,,,,,RSSSF,rsssf:tahiti03:393,,
-2003-0005,2003,Dezesseis-avos de final,,,,,AS Arue,AS Papenoo,2,1,,,,,,,RSSSF,rsssf:tahiti03:394,,
-2003-0006,2003,Dezesseis-avos de final,,,,,AS Manu-Ura,AS Vaiete,5,0,,,,,,,RSSSF,rsssf:tahiti03:395,,
-2003-0007,2003,Dezesseis-avos de final,,,,,AS Tiare Hinano,AS Olympic Mahina,7,1,,,,,,,RSSSF,rsssf:tahiti03:396,,
-2003-0008,2003,Dezesseis-avos de final,,,,,AS Mira,AS Excelsior,2,1,,,,,,,RSSSF,rsssf:tahiti03:397,,depois da prorrogação
-2003-0009,2003,Dezesseis-avos de final,,,,,AS Jeunes Tahitiens,AS Mataiea,9,0,,,,,,,RSSSF,rsssf:tahiti03:398,,
-2003-0010,2003,Dezesseis-avos de final,,,,,AS Tamarii Faa'a,AS Tropic,4,2,,,,,,,RSSSF,rsssf:tahiti03:399,,
-2003-0011,2003,Dezesseis-avos de final,,,,,Brasserie de Tahiti,AS Aorai,4,2,,,,,,,RSSSF,rsssf:tahiti03:400,,
+2003-0003,2003,Dezesseis-avos de final,,,,,AS Otesse,AS Vénus,1,0,,,,,,,RSSSF,rsssf:tahiti03:392,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0004,2003,Dezesseis-avos de final,,,,,AS Tefana,AS Phénix,4,0,,,,,,,RSSSF,rsssf:tahiti03:393,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0005,2003,Dezesseis-avos de final,,,,,AS Arue,AS Papenoo,2,1,,,,,,,RSSSF,rsssf:tahiti03:394,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0006,2003,Dezesseis-avos de final,,,,,AS Manu-Ura,AS Vaiete,5,0,,,,,,,RSSSF,rsssf:tahiti03:395,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0007,2003,Dezesseis-avos de final,,,,,AS Tiare Hinano,AS Olympic Mahina,7,1,,,,,,,RSSSF,rsssf:tahiti03:396,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0008,2003,Dezesseis-avos de final,,,,,AS Mira,AS Excelsior,2,1,,,,,,,RSSSF,rsssf:tahiti03:397,,depois da prorrogação; data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0009,2003,Dezesseis-avos de final,,,,,AS Jeunes Tahitiens,AS Mataiea,9,0,,,,,,,RSSSF,rsssf:tahiti03:398,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0010,2003,Dezesseis-avos de final,,,,,AS Tamarii Faa'a,AS Tropic,4,2,,,,,,,RSSSF,rsssf:tahiti03:399,,data entre 15 e 16/02 (a página dá só o intervalo)
+2003-0011,2003,Dezesseis-avos de final,,,,,Brasserie de Tahiti,AS Aorai,4,2,,,,,,,RSSSF,rsssf:tahiti03:400,,data entre 15 e 16/02 (a página dá só o intervalo)
 2003-0012,2003,Dezesseis-avos de final,,,,,AS Dragon,AS Vairao,8,1,,,,,,,RSSSF,rsssf:tahiti03:405,,
 2003-0013,2003,Dezesseis-avos de final,,,,,Central Sport,AS Taravao AC,2,1,,,,,,,RSSSF,rsssf:tahiti03:406,,
 2003-0014,2003,Oitavas de final,,,2003-03-20,,AS Otesse,Central Sport,0,4,,,,,,,RSSSF,rsssf:tahiti03:410,,
@@ -146,10 +146,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0006,2004,Oitavas de final,,,,,AS Dragon,AS Mira,4,0,,,,,,,RSSSF,rsssf:tahiti04:287,,
 2004-0007,2004,Oitavas de final,,,,,AS Tamarii Faa'a,AS Tiare Hinano,3,1,,,,,,,RSSSF,rsssf:tahiti04:288,,
 2004-0008,2004,Oitavas de final,,,,,AS Tefana,AS Tiare Anani,3,1,,,,,,,RSSSF,rsssf:tahiti04:289,,
-2004-0009,2004,Quartas de final,,,,,AS Tefana,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti04:292,,
-2004-0010,2004,Quartas de final,,,,,AS Excelsior,AS Tamarii Faa'a,3,1,,,,,,,RSSSF,rsssf:tahiti04:293,,
-2004-0011,2004,Quartas de final,,,,,AS Vairao,AS Manu-Ura,0,6,,,,,,,RSSSF,rsssf:tahiti04:294,,
-2004-0012,2004,Quartas de final,,,,,AS Dragon,AS Tiare Tahiti,3,2,,,,,,,RSSSF,rsssf:tahiti04:295,,
+2004-0009,2004,Quartas de final,,,,,AS Tefana,AS Pirae,0,1,,,,,,,RSSSF,rsssf:tahiti04:292,,data entre 20 e 21/03 (a página dá só o intervalo)
+2004-0010,2004,Quartas de final,,,,,AS Excelsior,AS Tamarii Faa'a,3,1,,,,,,,RSSSF,rsssf:tahiti04:293,,data entre 20 e 21/03 (a página dá só o intervalo)
+2004-0011,2004,Quartas de final,,,,,AS Vairao,AS Manu-Ura,0,6,,,,,,,RSSSF,rsssf:tahiti04:294,,data entre 20 e 21/03 (a página dá só o intervalo)
+2004-0012,2004,Quartas de final,,,,,AS Dragon,AS Tiare Tahiti,3,2,,,,,,,RSSSF,rsssf:tahiti04:295,,data entre 20 e 21/03 (a página dá só o intervalo)
 2004-0013,2004,Semifinal,,,2004-04-20,,AS Manu-Ura,AS Pirae,,,,,vit_m,,,,RSSSF,rsssf:tahiti04:298,,vitória do AS Manu-Ura sem placar conhecido (a RSSSF diz só quem venceu)
 2004-0014,2004,Semifinal,,,2004-04-20,,AS Dragon,AS Excelsior,,,,,vit_m,,,,RSSSF,rsssf:tahiti04:299,,vitória do AS Dragon sem placar conhecido (a RSSSF diz só quem venceu)
 2004-0015,2004,Final,,,2004-04-25,,AS Dragon,AS Manu-Ura,1,0,,,,,,,RSSSF,rsssf:tahiti04:302,,

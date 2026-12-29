@@ -138,7 +138,8 @@ CORRIGE: dict[str, tuple[dict, str] | None] = {
                               # semifinais; a página de finais dele e a Wikipédia dão Cashmere Technical 1-2 Fencibles United
     "unzs:2013:12:1": ({"especial": "awd", "gm": None, "gv": None,
                         "nota": "os dois foram desclassificados (jogadores sem registro): nenhum passou; em campo, 4-1 "
-                                "(derrota para os dois; revisão de 23/12, NZLC-016)"},
+                                "(derrota para os dois; revisão de 23/12, NZLC-016); data entre 11 e 12/05 (a página dá só "
+                                "o intervalo)"},   # a Wikipédia dá "11/12 May 2013" (RC5-224)
                        "o Ultimate NZ Soccer marca só a desclassificação do University of Canterbury, mas o FC Twenty 11 também "
                        "não joga a fase seguinte; a RSSSF: \"both sides used unregistered players and were disqualified\""),
     "rsssf:nz2023:269": ({"visitante": "Uni-Mount Bohemian"},

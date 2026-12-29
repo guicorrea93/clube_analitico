@@ -47,18 +47,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0001,1996,Final,,,,,AS Magenta,Uniforme Fayaoué,3,0,,,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1997-0001,1997,Final,,,,,CA Saint-Louis,Gaïtcha FC,1,1,4,3,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
 1998-0001,1998,Final,,,,,JS Traput,CS Nékoué,1,1,5,4,,,,,RSSSF (lista de finais),rsssf:newcalcuphist:0,,
-1999-0001,1999,Oitavas de final,,,,,Wé-Luécilla,Étoile de Banoutr,6,1,,,,,,,RSSSF,rsssf:newcal99:189,,
-1999-0002,1999,Oitavas de final,,,,,AS Poum,CS Nékoué,2,2,5,4,,,,,RSSSF,rsssf:newcal99:190,,
-1999-0003,1999,Oitavas de final,,,,,AS Mont-Dore,AS Auteuil,2,3,,,,,,,RSSSF,rsssf:newcal99:191,,
-1999-0004,1999,Oitavas de final,,,,,Gaïtcha FC,JS Tiéta,,,,,vit_m,,,,RSSSF,rsssf:newcal99:192,,vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
-1999-0005,1999,Oitavas de final,,,,,FC Koh,JS Traput,2,3,,,,,,,RSSSF,rsssf:newcal99:193,,
-1999-0006,1999,Oitavas de final,,,,,Thio Sport,USC Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal99:194,,
+1999-0001,1999,Oitavas de final,,,,,Wé-Luécilla,Étoile de Banoutr,6,1,,,,,,,RSSSF,rsssf:newcal99:189,,data entre 4 e 5/09 (a página dá só o intervalo)
+1999-0002,1999,Oitavas de final,,,,,AS Poum,CS Nékoué,2,2,5,4,,,,,RSSSF,rsssf:newcal99:190,,data entre 4 e 5/09 (a página dá só o intervalo)
+1999-0003,1999,Oitavas de final,,,,,AS Mont-Dore,AS Auteuil,2,3,,,,,,,RSSSF,rsssf:newcal99:191,,data entre 4 e 5/09 (a página dá só o intervalo)
+1999-0004,1999,Oitavas de final,,,,,Gaïtcha FC,JS Tiéta,,,,,vit_m,,,,RSSSF,rsssf:newcal99:192,,data entre 4 e 5/09 (a página dá só o intervalo); vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu)
+1999-0005,1999,Oitavas de final,,,,,FC Koh,JS Traput,2,3,,,,,,,RSSSF,rsssf:newcal99:193,,data entre 4 e 5/09 (a página dá só o intervalo)
+1999-0006,1999,Oitavas de final,,,,,Thio Sport,USC Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal99:194,,data entre 4 e 5/09 (a página dá só o intervalo)
 1999-0007,1999,Oitavas de final,,,,,US Pénélo-Cuaden,AS Magenta,,,,,awd,,,,RSSSF,rsssf:newcal99:195,,"W.O.: o US Pénélo-Cuaden não compareceu (""forfeited""); vitória dada ao Magenta"
-1999-0008,1999,Oitavas de final,,,,,CA Saint-Louis,AS Tchambouène,2,0,,,,,,,RSSSF,rsssf:newcal99:196,,
-1999-0009,1999,Quartas de final,,,,,AS Poum,Thio Sport,2,0,,,,,,,RSSSF,rsssf:newcal99:199,,
-1999-0010,1999,Quartas de final,,,,,JS Traput,Wé-Luécilla,2,1,,,,,,,RSSSF,rsssf:newcal99:200,,
-1999-0011,1999,Quartas de final,,,,,AS Auteuil,Gaïtcha FC,1,0,,,,,,,RSSSF,rsssf:newcal99:201,,
-1999-0012,1999,Quartas de final,,,,,AS Magenta,CA Saint-Louis,3,2,,,,,,,RSSSF,rsssf:newcal99:202,,
+1999-0008,1999,Oitavas de final,,,,,CA Saint-Louis,AS Tchambouène,2,0,,,,,,,RSSSF,rsssf:newcal99:196,,data entre 4 e 5/09 (a página dá só o intervalo)
+1999-0009,1999,Quartas de final,,,,,AS Poum,Thio Sport,2,0,,,,,,,RSSSF,rsssf:newcal99:199,,data entre 25 e 26/09 (a página dá só o intervalo)
+1999-0010,1999,Quartas de final,,,,,JS Traput,Wé-Luécilla,2,1,,,,,,,RSSSF,rsssf:newcal99:200,,data entre 25 e 26/09 (a página dá só o intervalo)
+1999-0011,1999,Quartas de final,,,,,AS Auteuil,Gaïtcha FC,1,0,,,,,,,RSSSF,rsssf:newcal99:201,,data entre 25 e 26/09 (a página dá só o intervalo)
+1999-0012,1999,Quartas de final,,,,,AS Magenta,CA Saint-Louis,3,2,,,,,,,RSSSF,rsssf:newcal99:202,,data entre 25 e 26/09 (a página dá só o intervalo)
 1999-0013,1999,Semifinal,,,1999-11-07,,JS Traput,AS Poum,2,1,,,,,,,RSSSF,rsssf:newcal99:205,,
 1999-0014,1999,Semifinal,,,1999-11-07,,AS Magenta,AS Auteuil,1,4,,,,,,,RSSSF,rsssf:newcal99:206,,
 1999-0015,1999,Final,,,1999-11-14,,JS Traput,AS Auteuil,1,0,,,,,,,RSSSF,rsssf:newcal99:209,,depois da prorrogação
@@ -120,19 +120,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0026,2002,Semifinal,,,2002-08-24,,Gaïtcha FC,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal02:371,,
 2002-0027,2002,Semifinal,,,2002-08-24,,JS Ouvéa,AS Mont-Dore,4,1,,,,,,,RSSSF,rsssf:newcal02:372,,
 2002-0028,2002,Final,,,2002-08-31,,AS Magenta,JS Ouvéa,5,2,,,,Stade Numa-Daly,Nouméa,,RSSSF,rsssf:newcal02:375,"N. Ouka 18, 88, D. Hay 30, C. Taom 47og, F. Watrone 65; D. Kaouma 56, J. Honeme 92",
-2003-0001,2002/03,Dezesseis-avos de final,,,,,AS Auteuil,AO Népoui,7,2,,,,,,,RSSSF,rsssf:newcal03:329,,
-2003-0002,2002/03,Dezesseis-avos de final,,,,,AS Mont-Dore,CS Nékoué,4,2,,,,,,,RSSSF,rsssf:newcal03:330,,
-2003-0003,2002/03,Dezesseis-avos de final,,,,,FC Koh,AS Poum,3,4,,,,,,,RSSSF,rsssf:newcal03:331,,
-2003-0004,2002/03,Dezesseis-avos de final,,,,,AS Témala-Ouélisse,PV Sarraméa,2,1,,,,,,,RSSSF,rsssf:newcal03:332,,
-2003-0005,2002/03,Dezesseis-avos de final,,,,,JS Baco,ASLN Kouaoua,3,0,,,,,,,RSSSF,rsssf:newcal03:333,,
-2003-0006,2002/03,Dezesseis-avos de final,,,,,US Païta 2000,Entente Gélima,4,1,,,,,,,RSSSF,rsssf:newcal03:334,,
-2003-0007,2002/03,Dezesseis-avos de final,,,,,Gaïtcha FC,US Gélima,1,1,3,2,,,,,RSSSF,rsssf:newcal03:335,,depois da prorrogação
-2003-0008,2002/03,Dezesseis-avos de final,,,,,USC Nouméa,RC Poindimié,5,3,,,,,,,RSSSF,rsssf:newcal03:336,,
-2003-0009,2002/03,Dezesseis-avos de final,,,,,JS Ouvéa,JS Tiéta,3,2,,,,,,,RSSSF,rsssf:newcal03:337,,
-2003-0010,2002/03,Dezesseis-avos de final,,,,,AS Magenta,Thio Sport,6,2,,,,,,,RSSSF,rsssf:newcal03:338,,depois da prorrogação
-2003-0011,2002/03,Dezesseis-avos de final,,,,,JS Maré,AS Mouli,4,2,,,,,,,RSSSF,rsssf:newcal03:339,,
-2003-0012,2002/03,Dezesseis-avos de final,,,,,CA Saint-Louis,ACB Poya,4,3,,,,,,,RSSSF,rsssf:newcal03:340,,depois da prorrogação
-2003-0013,2002/03,Dezesseis-avos de final,,,,,Olympique Nouméa,Voh Sport,3,5,,,,,,,RSSSF,rsssf:newcal03:341,,
+2003-0001,2002/03,Dezesseis-avos de final,,,,,AS Auteuil,AO Népoui,7,2,,,,,,,RSSSF,rsssf:newcal03:329,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0002,2002/03,Dezesseis-avos de final,,,,,AS Mont-Dore,CS Nékoué,4,2,,,,,,,RSSSF,rsssf:newcal03:330,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0003,2002/03,Dezesseis-avos de final,,,,,FC Koh,AS Poum,3,4,,,,,,,RSSSF,rsssf:newcal03:331,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0004,2002/03,Dezesseis-avos de final,,,,,AS Témala-Ouélisse,PV Sarraméa,2,1,,,,,,,RSSSF,rsssf:newcal03:332,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0005,2002/03,Dezesseis-avos de final,,,,,JS Baco,ASLN Kouaoua,3,0,,,,,,,RSSSF,rsssf:newcal03:333,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0006,2002/03,Dezesseis-avos de final,,,,,US Païta 2000,Entente Gélima,4,1,,,,,,,RSSSF,rsssf:newcal03:334,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0007,2002/03,Dezesseis-avos de final,,,,,Gaïtcha FC,US Gélima,1,1,3,2,,,,,RSSSF,rsssf:newcal03:335,,depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0008,2002/03,Dezesseis-avos de final,,,,,USC Nouméa,RC Poindimié,5,3,,,,,,,RSSSF,rsssf:newcal03:336,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0009,2002/03,Dezesseis-avos de final,,,,,JS Ouvéa,JS Tiéta,3,2,,,,,,,RSSSF,rsssf:newcal03:337,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0010,2002/03,Dezesseis-avos de final,,,,,AS Magenta,Thio Sport,6,2,,,,,,,RSSSF,rsssf:newcal03:338,,depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0011,2002/03,Dezesseis-avos de final,,,,,JS Maré,AS Mouli,4,2,,,,,,,RSSSF,rsssf:newcal03:339,,data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0012,2002/03,Dezesseis-avos de final,,,,,CA Saint-Louis,ACB Poya,4,3,,,,,,,RSSSF,rsssf:newcal03:340,,depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)
+2003-0013,2002/03,Dezesseis-avos de final,,,,,Olympique Nouméa,Voh Sport,3,5,,,,,,,RSSSF,rsssf:newcal03:341,,data entre 19 e 21/04 (a página dá só o intervalo)
 2003-0014,2002/03,Oitavas de final,,,2003-04-26,,AS Kirikitr,JS Maré,5,2,,,,,,,RSSSF,rsssf:newcal03:349,,
 2003-0015,2002/03,Oitavas de final,,,2003-04-26,,Gaïtcha FC,JS Ouvéa,2,1,,,,,,,RSSSF,rsssf:newcal03:350,,depois da prorrogação
 2003-0016,2002/03,Oitavas de final,,,2003-04-26,,CA Saint-Louis,JS Baco,0,2,,,,,,,RSSSF,rsssf:newcal03:351,,
@@ -141,10 +141,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0019,2002/03,Oitavas de final,,,2003-04-26,,Voh Sport,AS Horizon Patho,4,3,,,,,,,RSSSF,rsssf:newcal03:354,,
 2003-0020,2002/03,Oitavas de final,,,2003-04-27,,AS Magenta,US Païta 2000,2,1,,,,,,,RSSSF,rsssf:newcal03:356,,
 2003-0021,2002/03,Oitavas de final,,,2003-04-27,,AS Mont-Dore,AS Ponoz,4,1,,,,,,,RSSSF,rsssf:newcal03:357,,
-2003-0022,2002/03,Quartas de final,,,,,Gaïtcha FC,AS Poum,2,2,4,2,,,,,RSSSF,rsssf:newcal03:360,,depois da prorrogação
-2003-0023,2002/03,Quartas de final,,,,,Voh Sport,AS Magenta,1,5,,,,,,,RSSSF,rsssf:newcal03:361,,
-2003-0024,2002/03,Quartas de final,,,,,JS Baco,AS Mont-Dore,3,1,,,,,,,RSSSF,rsssf:newcal03:362,,
-2003-0025,2002/03,Quartas de final,,,,,AS Kirikitr,AS Auteuil,0,1,,,,,,,RSSSF,rsssf:newcal03:363,,
+2003-0022,2002/03,Quartas de final,,,,,Gaïtcha FC,AS Poum,2,2,4,2,,,,,RSSSF,rsssf:newcal03:360,,depois da prorrogação; data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0023,2002/03,Quartas de final,,,,,Voh Sport,AS Magenta,1,5,,,,,,,RSSSF,rsssf:newcal03:361,,data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0024,2002/03,Quartas de final,,,,,JS Baco,AS Mont-Dore,3,1,,,,,,,RSSSF,rsssf:newcal03:362,,data entre 3 e 4/05 (a página dá só o intervalo)
+2003-0025,2002/03,Quartas de final,,,,,AS Kirikitr,AS Auteuil,0,1,,,,,,,RSSSF,rsssf:newcal03:363,,data entre 3 e 4/05 (a página dá só o intervalo)
 2003-0026,2002/03,Semifinal,,,2003-05-11,,AS Auteuil,JS Baco,2,2,3,4,,,,,RSSSF,rsssf:newcal03:366,,depois da prorrogação
 2003-0027,2002/03,Semifinal,,,2003-05-11,,Gaïtcha FC,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal03:367,,
 2003-0028,2002/03,Final,,,2003-08-30,,AS Magenta,JS Baco,1,0,,,,,,,RSSSF,rsssf:newcal03:370,André Sinédo 64,
@@ -176,15 +176,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0026,2003/04,Semifinal,,,2004-06-19,,JS Baco,AS Mont-Dore,0,1,,,,,,,RSSSF,rsssf:newcal04:430,Joris Pibée 75,
 2004-0027,2003/04,Semifinal,,,2004-06-19,,AS Magenta,RS Koumac,3,1,,,,,,,RSSSF,rsssf:newcal04:432,,
 2004-0028,2003/04,Final,,,2004-07-10,,AS Mont-Dore,AS Magenta,1,2,,,,,,,RSSSF,rsssf:newcal04:435,"José Euriboa 58; Stevens Longue 53, André Sinédo 68",
-2005-0001,2004/05,Dezesseis-avos de final,,,,,Hienghène Sport,ASC Boulouparis,7,3,,,,,,,RSSSF,rsssf:newcal05:347,,
-2005-0002,2004/05,Dezesseis-avos de final,,,,,SC Xwasu,JS Maré,1,5,,,,,,,RSSSF,rsssf:newcal05:348,,
-2005-0003,2004/05,Dezesseis-avos de final,,,,,Entente Gélima,Entente du Nord,7,1,,,,,,,RSSSF,rsssf:newcal05:349,,
-2005-0004,2004/05,Dezesseis-avos de final,,,,,ACB Poya,AS Tiga Sport,0,4,,,,,,,RSSSF,rsssf:newcal05:350,,
-2005-0005,2004/05,Dezesseis-avos de final,,,,,ASLN Kouaoua,USC Nouméa,0,3,,,,,,,RSSSF,rsssf:newcal05:351,,
-2005-0006,2004/05,Dezesseis-avos de final,,,,,JS Baco,US Gélima,5,2,,,,,,,RSSSF,rsssf:newcal05:352,,
-2005-0007,2004/05,Dezesseis-avos de final,,,,,AS Auteuil,RC Poindimié,2,1,,,,,,,RSSSF,rsssf:newcal05:353,,
-2005-0008,2004/05,Dezesseis-avos de final,,,,,AS Magenta,SC Thuahaïck,11,1,,,,,,,RSSSF,rsssf:newcal05:354,,
-2005-0009,2004/05,Dezesseis-avos de final,,,,,Gaïtcha FC,AS Wetr,4,1,,,,,,,RSSSF,rsssf:newcal05:355,,
+2005-0001,2004/05,Dezesseis-avos de final,,,,,Hienghène Sport,ASC Boulouparis,7,3,,,,,,,RSSSF,rsssf:newcal05:347,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0002,2004/05,Dezesseis-avos de final,,,,,SC Xwasu,JS Maré,1,5,,,,,,,RSSSF,rsssf:newcal05:348,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0003,2004/05,Dezesseis-avos de final,,,,,Entente Gélima,Entente du Nord,7,1,,,,,,,RSSSF,rsssf:newcal05:349,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0004,2004/05,Dezesseis-avos de final,,,,,ACB Poya,AS Tiga Sport,0,4,,,,,,,RSSSF,rsssf:newcal05:350,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0005,2004/05,Dezesseis-avos de final,,,,,ASLN Kouaoua,USC Nouméa,0,3,,,,,,,RSSSF,rsssf:newcal05:351,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0006,2004/05,Dezesseis-avos de final,,,,,JS Baco,US Gélima,5,2,,,,,,,RSSSF,rsssf:newcal05:352,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0007,2004/05,Dezesseis-avos de final,,,,,AS Auteuil,RC Poindimié,2,1,,,,,,,RSSSF,rsssf:newcal05:353,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0008,2004/05,Dezesseis-avos de final,,,,,AS Magenta,SC Thuahaïck,11,1,,,,,,,RSSSF,rsssf:newcal05:354,,data entre 26 e 27/03 (a página dá só o intervalo)
+2005-0009,2004/05,Dezesseis-avos de final,,,,,Gaïtcha FC,AS Wetr,4,1,,,,,,,RSSSF,rsssf:newcal05:355,,data entre 26 e 27/03 (a página dá só o intervalo)
 2005-0010,2004/05,Dezesseis-avos de final,,,2005-04-02,,RS Koumac,SC Ponérihouen,3,5,,,,,,,RSSSF,rsssf:newcal05:358,,
 2005-0011,2004/05,Dezesseis-avos de final,,,2005-04-02,,AS Mont-Dore,Thio Sport,2,2,4,2,,,,,RSSSF,rsssf:newcal05:359,,depois da prorrogação
 2005-0012,2004/05,Dezesseis-avos de final,,,2005-04-02,,AS Témala-Ouélisse,AS Kunié,1,2,,,,,,,RSSSF,rsssf:newcal05:360,,depois da prorrogação

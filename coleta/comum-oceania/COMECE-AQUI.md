@@ -437,7 +437,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    Wikipédia + a soma dos autores); 1996/97 não fecha, 2001 sem a lista da liga nacional, 2011/12+ só a Wikipédia (D-75
    pede duas). Carga OK nas 4. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Ajustes de 25/12").
 55. **Revisão de 26/12, parte 1: os autores da FTF e os artilheiros da nzl-1 (ordem do Guilherme, 29/12).** No GitHub
-   (hash a pôr). `ftf_jogos.py`: o acréscimo "90'+4&#039;" (RC5-248; acima de 20 fica só o minuto); placar "-1" ou gol
+   (22231585). `ftf_jogos.py`: o acréscimo "90'+4&#039;" (RC5-248; acima de 20 fica só o minuto); placar "-1" ou gol
    ilegível = cronologia que não fecha (RC5-246: 7 jogos, 5 da revisão + Arue 0-1 Dragon 2018/19 e Temanava 0-3 Dragon
    2021/22); 2ª conferência pelo resumo dos autores de cada time no topo da página (time 1 "Nome 15'", time 2 "15' Nome";
    10.477 gols batem; sai o Tefana B 3-1 Papara de 2019/20); `casar()` contra todos os jogos (também os sem gols) e
@@ -449,6 +449,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    artilheiros fora (1996/97 só com a RSSSF, T Stevens 14; 2026: a Wikipédia dá 12 na tabela e 10 na caixa). Números
    de 25/12 corrigidos (RC5-253: 4316 e 4442). Agora: tah-1 4884 gols FTF (927 jogos), tah-2 4411 (855), tah-copa 967
    (186). Os resumos `ftf/gols_*.json` refeitos só pelo cache. Carga OK nas 4.
+56. **Revisão de 26/12, parte 2: as datas da D-228 (ordem do Guilherme, 29/12).** No GitHub (hash a pôr).
+   `rsssf_oce.intervalo()`: também 3 dias ou mais ("Jul 6/7/8") e o que atravessa o mês ("Jun 28-Jul 5", "Sep 30, Oct
+   1": "data entre 28/06 e 05/07"); `_linha_de_data` não aceita mais esses como data; "Round 7? [Mar 25, 26]".
+   `intervalo_colchete()` para os leitores das copas (ncl-copa, fij-copa, tah-copa: RC5-226). `data_ogol()`: o ogol só
+   dá a data dentro do intervalo da RSSSF, com a nota; fora dele, o jogo fica sem data e a do ogol vai para a nota (sol-1
+   2019/20); nos 9 importadores das ligas. O re.sub da data com estádio (asa-1, cok-1, png-1, sam-1, sol-1, tga-1,
+   van-1, van-2) não apaga mais o 2º dia ("[Nov 18,19]"). nzl-copa: `wikipedia_cc.intervalo()` ("23/24 June": sem
+   data, com a nota; RC5-224, 162 jogos; com o dia da RSSSF vale ele); com os dois intervalos, só o da Wikipédia.
+   RC5-209 (2009 5ª fase), RC5-210 (nzl-copa 2007; 62 jogos das ligas), RC5-225 (nzl-2 2001-0219 com a rodada 14 e a
+   nota). Carga OK nas 14.
 
 ### Decisões do Guilherme (23/11)
 

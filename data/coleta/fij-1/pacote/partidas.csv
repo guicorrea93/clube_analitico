@@ -91,10 +91,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0016,2000,Fase única,,6,,,Suva,Rewa,0,2,,,,,,,RSSSF,rsssf:fiji00:77,,data entre 17 e 18/03 (a página dá só o intervalo)
 2000-0017,2000,Fase única,,6,,,Nadroga,Ba FC,1,1,,,,,,,RSSSF,rsssf:fiji00:78,,data entre 17 e 18/03 (a página dá só o intervalo)
 2000-0018,2000,Fase única,,6,,,Tavua,Nasinu,2,5,,,,,,,RSSSF,rsssf:fiji00:81,,data entre 17 e 18/03 (a página dá só o intervalo)
-2000-0019,2000,Fase única,,7,2000-03-25,,Rewa,Nadi,0,5,,,,,,,RSSSF,rsssf:fiji00:85,,
-2000-0020,2000,Fase única,,7,2000-03-25,,Suva,Lautoka,1,1,,,,,,,RSSSF,rsssf:fiji00:87,,
-2000-0021,2000,Fase única,,7,2000-03-25,,Nasinu,Nadroga,0,2,,,,,,,RSSSF,rsssf:fiji00:88,,
-2000-0022,2000,Fase única,,7,2000-03-25,,Navua,Labasa,0,3,,,,,,,RSSSF,rsssf:fiji00:89,,
+2000-0019,2000,Fase única,,7,,,Rewa,Nadi,0,5,,,,,,,RSSSF,rsssf:fiji00:85,,data entre 25 e 26/03 (a página dá só o intervalo)
+2000-0020,2000,Fase única,,7,,,Suva,Lautoka,1,1,,,,,,,RSSSF,rsssf:fiji00:87,,data entre 25 e 26/03 (a página dá só o intervalo)
+2000-0021,2000,Fase única,,7,,,Nasinu,Nadroga,0,2,,,,,,,RSSSF,rsssf:fiji00:88,,data entre 25 e 26/03 (a página dá só o intervalo)
+2000-0022,2000,Fase única,,7,,,Navua,Labasa,0,3,,,,,,,RSSSF,rsssf:fiji00:89,,data entre 25 e 26/03 (a página dá só o intervalo)
 2000-0023,2000,Fase única,,7,2000-04-14,,Rewa,Labasa,0,1,,,,,,,RSSSF,rsssf:fiji00:93,,
 2000-0024,2000,Fase única,,7,2000-04-16,,Labasa,Nasinu,3,0,,,,,,,RSSSF,rsssf:fiji00:95,,
 2000-0025,2000,Fase única,,7,,,Nadi,Nasinu,3,0,,,,,,,RSSSF,rsssf:fiji00:98,,data entre 29 e 30/04 (a página dá só o intervalo)

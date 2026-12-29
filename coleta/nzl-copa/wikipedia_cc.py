@@ -97,6 +97,15 @@ def alvo(v: str) -> str | None:
     return m.group(1).strip().replace("_", " ") if m else None
 
 
+def intervalo(v: str) -> str | None:
+    """"23/24 June", "16–17 August", "11/12 May 2013" -> "data entre 23 e 24/06 (a página dá só o intervalo)": o jogo fica
+    sem data (D-228; revisão de 26/12/2026, RC5-224: antes ficava com o 2º dia, sem nota)."""
+    m = re.search(r"(\d{1,2})\s*(?:[/–\-−&]|and)\s*(\d{1,2})\s+([A-Za-z]+)", _limpa(v or ""))
+    if m and m.group(3).lower() in MESES and int(m.group(1)) < int(m.group(2)) <= 31:
+        return f"data entre {int(m.group(1))} e {int(m.group(2))}/{MESES[m.group(3).lower()]:02d} (a página dá só o intervalo)"
+    return None
+
+
 def _data(v: str, ano: int) -> str | None:
     # {{Start date|2022|9|11}} (finais de 2022 em diante; revisão de 23/12, NZLC-014)
     if (m := re.search(r"\{\{\s*start date\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})", v or "", re.I)):
@@ -201,14 +210,17 @@ def jogos(ano: int) -> list[dict]:
         p = placar(c.get("score", ""))
         p["aet"] = p["aet"] or _limpa(c.get("aet", "")).lower() not in ("", "no", "n")   # "| aet = 5-3" (1929): prorrogação (revisão de 23/12, NZLC-007)
         out.append({"ano": ano, "pos": m.start(), "linha": txt.count("\n", 0, m.start()) + 1, "secao": secao,
-                    "data": _data(c.get("date", ""), ano), "mandante": nome(c.get("team1", "")),
+                    "data": None if intervalo(c.get("date", "")) else _data(c.get("date", ""), ano),
+                    "mandante": nome(c.get("team1", "")),
                     "visitante": nome(c.get("team2", "")), "alvo_m": alvo(c.get("team1", "")),
                     "alvo_v": alvo(c.get("team2", "")), **p, "gols_m": gols(c.get("goals1", "")),
                     "gols_v": gols(c.get("goals2", "")), "estadio": nome(c.get("stadium", "")) or None,
                     "cidade": nome(c.get("location", "")) or None,
                     "publico": int(re.sub(r"\D", "", _limpa(c.get("attendance", "")))) if re.search(r"\d", _limpa(c.get("attendance", ""))) else None,
                     "arbitro": nome(c.get("referee", "")) or None,
-                    "nota": " ".join(x for x in (_limpa(c.get("scorenote", "")), _limpa(c.get("event", ""))) if x),
+                    "nota": "; ".join(x for x in (" ".join(x for x in (_limpa(c.get("scorenote", "")),
+                                                                        _limpa(c.get("event", ""))) if x),
+                                                   intervalo(c.get("date", ""))) if x),
                     "nota_placar": _limpa(c.get("scorenote", "")), "evento": _limpa(c.get("event", ""))})
     # {{OneLegResult|time 1||placar|time 2}} (2015): só os times e o placar, numa linha
     for m in re.finditer(r"\{\{\s*OneLegResult\s*\|", txt, re.I):

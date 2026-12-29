@@ -13,8 +13,12 @@ from __future__ import annotations
 
 import importlib.util
 import re
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-oceania"))
+import rsssf_oce  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 RSSSF = AQUI.parent.parent / "data" / "coleta" / "fij-copa" / "rsssf"
@@ -114,6 +118,7 @@ def ler(ano: int) -> tuple[list[Jogo], list[Tabela], list[str]]:
     tabelas: list[Tabela] = []
     sem_res: list[str] = []
     fase, data, aprox, rodada, grupo = FASE_INICIAL.get(ano, GR), None, False, None, ""
+    nota_data = ""   # a nota do intervalo de datas (D-228; RC5-226)
     tab: Tabela | None = None
     ult: Jogo | None = None
     linhas = secao(ano)
@@ -148,9 +153,13 @@ def ler(ano: int) -> tuple[list[Jogo], list[Tabela], list[str]]:
             fase, rodada = T3, None
         elif re.match(r"^Final\b(?! Tables)", s):
             fase, rodada = FI, None
+        # intervalo ("[May 24-28]", 2001): sem data, com a nota (D-228; revisão de 26/12/2026, RC5-226)
+        if not _JOGO.match(s) and (iv := rsssf_oce.intervalo_colchete(s)):
+            data, aprox, nota_data = None, False, iv[1]
+            continue
         if (md := _DATA.search(s)) and not _JOGO.match(s):
             data = f"{int(md[4]) if md[4] else ano:04d}-{MESES[md[1]]:02d}-{int(md[2]):02d}"
-            aprox = bool(md[3])
+            aprox, nota_data = bool(md[3]), ""
             continue
         if s.startswith("[") and ult is not None:
             if re.match(r"^\[[A-Z][a-z]+:", s):   # escalação ("[Labasa: Shamal Kumar, ...") até fechar o colchete
@@ -180,6 +189,8 @@ def ler(ano: int) -> tuple[list[Jogo], list[Tabela], list[str]]:
             sem_res.append(f"{ano}: {mj['a']} x {mj['b']} ({fase.lower()}{', ' + data if data else ''})")
             continue
         ult = Jogo(ano, n, fase, data, rodada if fase == GR else None, mj["a"], mj["b"], r, nota, data_aprox=aprox)
+        if data is None and nota_data:
+            ult.obs.append(nota_data)
         jogos.append(ult)
     return jogos, tabelas, sem_res
 

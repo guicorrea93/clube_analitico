@@ -14,8 +14,12 @@ from __future__ import annotations
 
 import html
 import re
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comum-oceania"))
+import rsssf_oce  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 DADOS = AQUI.parent.parent / "data" / "coleta" / "tah-copa"
@@ -135,7 +139,12 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
             if nt:
                 if pre and pre[0] <= n <= pre[1]:
                     nt = pre[2] + nt.lower()
-                fase, md, ano_exp, local = nt, None, None, ("", "")
+                fase, md, ano_exp, local, nota_data = nt, None, None, ("", ""), ""
+            # o intervalo ("[Feb 15,16]", "Quarterfinals [Mar 20,21]", "[Apr 9-11]"): sem data, com a nota, no título e na
+            # linha de data (D-228; revisão de 26/12/2026, RC5-226: antes só o "D-D" do título)
+            if (nt or s.startswith("[") or re.match(r"^(First|Second) Legs?", s)) and (iv := rsssf_oce.intervalo_colchete(s)):
+                md, ano_exp, nota_data = None, None, iv[1]
+                continue
             m = _DATA.search(s) if (nt or s.startswith("[") or re.match(r"^(First|Second) Legs?", s)) else None
             if m:
                 md, ano_exp = (MESES[m[1]], int(m[2])), (int(m[3]) if m[3] else None)
@@ -143,10 +152,6 @@ def ler(ano: int) -> tuple[list[Jogo], list[str]]:
                 nota_data = ""
                 continue
             if nt or re.match(r"^(First|Second) Legs?", s):
-                mi = re.search(r"\[(" + "|".join(MESES) + r")[a-z]*\.? (\d{1,2})\s*-\s*(\d{1,2})\]", s)
-                if mi:   # sem data, com o intervalo na nota: a regra do leitor comum (D-228, 25/12/2026; RC5-167)
-                    md, ano_exp = None, None
-                    nota_data = f"data entre {int(mi[2])} e {int(mi[3])}/{MESES[mi[1]]:02d} (a página dá só o intervalo)"
                 continue
             if s.startswith("["):
                 if re.match(r"^\[(dates?\b|tba\b|(" + "|".join(MESES) + r")\b)", s):   # data que não serve ("[Mar ?]", "[Feb 15,16]")

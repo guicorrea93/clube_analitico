@@ -2,8 +2,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1991-0001,1991,Semifinal,,,,,Ba FC,Nasinu,,,,,vit_m,,,,RSSSF,rsssf:fiji91:57,,vitória do Ba FC sem placar conhecido (a RSSSF diz só quem venceu)
 1991-0002,1991,Semifinal,,,,,Labasa,Lautoka,3,0,,,,,,,RSSSF,rsssf:fiji91:58,,
 1991-0003,1991,Final,,,,,Ba FC,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji91:61,,
-1992-0001,1992,Semifinal,,,,,Nadroga,Nadi,3,1,,,,,Labasa,,RSSSF,rsssf:fiji92:36,,
-1992-0002,1992,Semifinal,,,,,Labasa,Nasinu,1,0,,,,,Labasa,,RSSSF,rsssf:fiji92:37,,
+1992-0001,1992,Semifinal,,,,,Nadroga,Nadi,3,1,,,,,Labasa,,RSSSF,rsssf:fiji92:36,,data entre 16 e 20/04 (a página dá só o intervalo)
+1992-0002,1992,Semifinal,,,,,Labasa,Nasinu,1,0,,,,,Labasa,,RSSSF,rsssf:fiji92:37,,data entre 16 e 20/04 (a página dá só o intervalo)
 1992-0003,1992,Final,,,1992-04-20,,Labasa,Nadroga,1,0,,,,,Labasa,,RSSSF,rsssf:fiji92:40,Solomone Catarogo 42,
 1993-0001,1993,Final,,,,,Nadroga,Tavua,2,0,,,,,,,RSSSF (lista de campeões),rsssf:fijicuphist:0,,
 1994-0001,1994,Final,,,,,Tavua,Suva,1,0,,,,,,,RSSSF (lista de campeões),rsssf:fijicuphist:0,,
@@ -39,29 +39,29 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0021,2000,Semifinal,,,2000-07-24,,Lautoka,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji00:330,,
 2000-0022,2000,Semifinal,,,2000-07-24,,Nadroga,Nadi,1,0,,,,,,,RSSSF,rsssf:fiji00:331,,
 2000-0023,2000,Final,,,2000-07-24,,Lautoka,Nadroga,2,0,,,,,,,RSSSF,rsssf:fiji00:334,,
-2001-0001,2001,Fase de grupos,A,,,,Lautoka,Nadi,0,2,,,,,,,RSSSF,rsssf:fiji01:304,,
-2001-0002,2001,Fase de grupos,A,,,,Suva,Tavua,1,2,,,,,,,RSSSF,rsssf:fiji01:305,,
-2001-0003,2001,Fase de grupos,A,,,,Tavua,Lautoka,0,3,,,,,,,RSSSF,rsssf:fiji01:306,,
-2001-0004,2001,Fase de grupos,A,,,,Nadi,Rewa,1,1,,,,,,,RSSSF,rsssf:fiji01:307,,
-2001-0005,2001,Fase de grupos,A,,,,Rewa,Suva,4,1,,,,,,,RSSSF,rsssf:fiji01:308,,
-2001-0006,2001,Fase de grupos,A,,,,Nadi,Tavua,0,0,,,,,,,RSSSF,rsssf:fiji01:309,,
-2001-0007,2001,Fase de grupos,A,,,,Lautoka,Suva,4,0,,,,,,,RSSSF,rsssf:fiji01:310,,
-2001-0008,2001,Fase de grupos,A,,,,Tavua,Rewa,2,3,,,,,,,RSSSF,rsssf:fiji01:311,,
-2001-0009,2001,Fase de grupos,A,,,,Lautoka,Rewa,3,1,,,,,,,RSSSF,rsssf:fiji01:312,,
-2001-0010,2001,Fase de grupos,A,,,,Suva,Nadi,0,2,,,,,,,RSSSF,rsssf:fiji01:313,,
-2001-0011,2001,Fase de grupos,B,,,,Nadroga,Labasa,0,0,,,,,,,RSSSF,rsssf:fiji01:324,,
-2001-0012,2001,Fase de grupos,B,,,,Labasa,Nasinu,3,1,,,,,,,RSSSF,rsssf:fiji01:325,,
-2001-0013,2001,Fase de grupos,B,,,,Ba FC,Nadroga,0,1,,,,,,,RSSSF,rsssf:fiji01:326,,
-2001-0014,2001,Fase de grupos,B,,,,Navua,Nasinu,0,2,,,,,,,RSSSF,rsssf:fiji01:327,,
-2001-0015,2001,Fase de grupos,B,,,,Nadroga,Navua,0,0,,,,,,,RSSSF,rsssf:fiji01:328,,
-2001-0016,2001,Fase de grupos,B,,,,Labasa,Ba FC,0,0,,,,,,,RSSSF,rsssf:fiji01:329,,
-2001-0017,2001,Fase de grupos,B,,,,Nasinu,Ba FC,0,3,,,,,,,RSSSF,rsssf:fiji01:330,,
-2001-0018,2001,Fase de grupos,B,,,,Navua,Labasa,1,2,,,,,,,RSSSF,rsssf:fiji01:331,,
-2001-0019,2001,Fase de grupos,B,,,,Nadroga,Nasinu,1,1,,,,,,,RSSSF,rsssf:fiji01:332,,placar deduzido pela RSSSF a partir da tabela
-2001-0020,2001,Fase de grupos,B,,,,Ba FC,Navua,0,0,,,,,,,RSSSF,rsssf:fiji01:333,,placar deduzido pela RSSSF a partir da tabela
-2001-0021,2001,Semifinal,,,,,Lautoka,Nadroga,0,1,,,,,,,RSSSF,rsssf:fiji01:344,,
-2001-0022,2001,Semifinal,,,,,Labasa,Nadi,1,0,,,,,,,RSSSF,rsssf:fiji01:345,,
-2001-0023,2001,Final,,,,,Nadroga,Labasa,1,1,7,6,,,,,RSSSF,rsssf:fiji01:348,,
+2001-0001,2001,Fase de grupos,A,,,,Lautoka,Nadi,0,2,,,,,,,RSSSF,rsssf:fiji01:304,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0002,2001,Fase de grupos,A,,,,Suva,Tavua,1,2,,,,,,,RSSSF,rsssf:fiji01:305,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0003,2001,Fase de grupos,A,,,,Tavua,Lautoka,0,3,,,,,,,RSSSF,rsssf:fiji01:306,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0004,2001,Fase de grupos,A,,,,Nadi,Rewa,1,1,,,,,,,RSSSF,rsssf:fiji01:307,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0005,2001,Fase de grupos,A,,,,Rewa,Suva,4,1,,,,,,,RSSSF,rsssf:fiji01:308,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0006,2001,Fase de grupos,A,,,,Nadi,Tavua,0,0,,,,,,,RSSSF,rsssf:fiji01:309,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0007,2001,Fase de grupos,A,,,,Lautoka,Suva,4,0,,,,,,,RSSSF,rsssf:fiji01:310,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0008,2001,Fase de grupos,A,,,,Tavua,Rewa,2,3,,,,,,,RSSSF,rsssf:fiji01:311,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0009,2001,Fase de grupos,A,,,,Lautoka,Rewa,3,1,,,,,,,RSSSF,rsssf:fiji01:312,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0010,2001,Fase de grupos,A,,,,Suva,Nadi,0,2,,,,,,,RSSSF,rsssf:fiji01:313,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0011,2001,Fase de grupos,B,,,,Nadroga,Labasa,0,0,,,,,,,RSSSF,rsssf:fiji01:324,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0012,2001,Fase de grupos,B,,,,Labasa,Nasinu,3,1,,,,,,,RSSSF,rsssf:fiji01:325,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0013,2001,Fase de grupos,B,,,,Ba FC,Nadroga,0,1,,,,,,,RSSSF,rsssf:fiji01:326,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0014,2001,Fase de grupos,B,,,,Navua,Nasinu,0,2,,,,,,,RSSSF,rsssf:fiji01:327,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0015,2001,Fase de grupos,B,,,,Nadroga,Navua,0,0,,,,,,,RSSSF,rsssf:fiji01:328,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0016,2001,Fase de grupos,B,,,,Labasa,Ba FC,0,0,,,,,,,RSSSF,rsssf:fiji01:329,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0017,2001,Fase de grupos,B,,,,Nasinu,Ba FC,0,3,,,,,,,RSSSF,rsssf:fiji01:330,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0018,2001,Fase de grupos,B,,,,Navua,Labasa,1,2,,,,,,,RSSSF,rsssf:fiji01:331,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0019,2001,Fase de grupos,B,,,,Nadroga,Nasinu,1,1,,,,,,,RSSSF,rsssf:fiji01:332,,data entre 24 e 28/05 (a página dá só o intervalo); placar deduzido pela RSSSF a partir da tabela
+2001-0020,2001,Fase de grupos,B,,,,Ba FC,Navua,0,0,,,,,,,RSSSF,rsssf:fiji01:333,,data entre 24 e 28/05 (a página dá só o intervalo); placar deduzido pela RSSSF a partir da tabela
+2001-0021,2001,Semifinal,,,,,Lautoka,Nadroga,0,1,,,,,,,RSSSF,rsssf:fiji01:344,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0022,2001,Semifinal,,,,,Labasa,Nadi,1,0,,,,,,,RSSSF,rsssf:fiji01:345,,data entre 24 e 28/05 (a página dá só o intervalo)
+2001-0023,2001,Final,,,,,Nadroga,Labasa,1,1,7,6,,,,,RSSSF,rsssf:fiji01:348,,data entre 24 e 28/05 (a página dá só o intervalo)
 2002-0001,2002,Fase de grupos,A,,2002-05-24,,Rewa,Nadi,1,0,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:328,,
 2002-0002,2002,Fase de grupos,A,,2002-05-24,,Tavua,Navua,0,0,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:329,,
 2002-0003,2002,Fase de grupos,B,,2002-05-24,,Lautoka,Labasa,2,0,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:352,,

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 2175 (2170 com placar); **gols:** 6719; **gols com autor:** 326 (5%); **cartões:** 0.
 - **Clubes:** 17; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 50 edições; **tabelas publicadas guardadas para conferência:** 390 linhas.
-- **No banco:** sim; **último commit do pacote:** 54b4adaf9.
+- **No banco:** sim; **último commit do pacote:** fcad2ea49.
 - **Observação da competição:** 1ª divisão de Fiji de 1977 a 2026: a liga das associações dos distritos (National Football League, hoje Fiji Premier League), uma edição por ano, como na lista de campeões da RSSSF. Até 1997 quase só o campeão ou a tabela final; jogos de 1998 em diante (parte deles até 2004; 2011 e 2012 só a tabela). Seleções de base de Fiji jogaram a liga em vários anos (Fiji Olympians, Fiji U-20).
 
 ## 2. Edições, fontes e regras
@@ -53,7 +53,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 3 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 74 | 80% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 893 | 71% | 0% | 80% | 1% | 0% | 0% | 9% | 0.0 |
+| 2000s | 10 | 893 | 70% | 0% | 80% | 1% | 0% | 0% | 9% | 0.0 |
 | 2010s | 10 | 646 | 100% | 0% | 39% | 0% | 0% | 0% | 4% | 0.0 |
 | 2020s | 7 | 562 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 
@@ -312,10 +312,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 1998-2004 com parte dos jogos (as tabelas da página são as publicadas, algumas "based on known results"); 2011 e 2012 só a tabela na RSSSF.
 - Tabelas com erro de digitação na própria página (vitórias + empates + derrotas diferente de jogos) entram com nota.
 - Autores dos gols só em parte de 2001-2010; artilheiros, cartões, estádio e público não coletados.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-1.md`):
-
-- RC5-167 (baixa) C datas (cabeçalho com intervalo ou 'early') — 1999; 2000; 2001; 2003; 2004; 2005: RSSSF fiji00 (linhas 102 e 105 do texto: '[early May]', '[May 13-17]'), fiji01, fiji03, fiji04, fiji05, fiji99 | SUGESTÃO: '[early May]' (e 'mid', 'late', 'end of') zera a data, com 'data desconhecida (RSSSF: "early May"
 
 ## 10. Arquivos e comandos
 

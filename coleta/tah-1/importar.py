@@ -116,7 +116,7 @@ def montar(e: Edicao, cps: dict, wcp: dict) -> dict:
         c = [x for x in og.get((j.mandante, j.visitante), []) if (x["gols_mandante"], x["gols_visitante"]) == (j.gm, j.gv)]
         if len(c) == 1:
             j.ogol_id = c[0]["id"]
-            j.data = j.data or c[0]["data"]
+            rsssf_oce.data_ogol(j, c[0]["data"])   # com o intervalo da RSSSF: só dentro dele (D-228; RC5-210)
     if not vice and e.temporada in MANUAL:
         vice = d["vice"] = MANUAL[e.temporada][1][1][0]
     if not vice:   # vice: o 2º do playoff do título, ou o perdedor da final, ou o 2º da tabela da fase única

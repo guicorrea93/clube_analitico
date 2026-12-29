@@ -1987,3 +1987,42 @@ parte 1 (RC5-245 a 253).
    RC5-209, 210, 224, 225, 226) vem a seguir.
 7. **Ids corrigidos (para a revisão reconferir):** RC5-245, 246, 247, 248, 249, 250, 251, 252 (motivo), 253.
 8. **Próxima:** parte 2 (datas).
+
+## Revisão de 26/12, parte 2: as datas da D-228 — 29/12/2026
+
+Ordem do Guilherme (29/12), parte 2 (RC5-209, 210, 224, 225, 226). Regra: intervalo de datas = sem data, com "data entre
+... (a página dá só o intervalo)" (D-228).
+
+1. **O que foi feito:**
+   - **Leitor comum (`rsssf_oce.py`):** o intervalo de 3 dias ou mais ("Jul 6/7/8": do 1º ao último) e o que atravessa o
+     mês ("Jun 28-Jul 5", "Jan 31- Feb 1", "Sep 30, Oct 1", "Jun 30/Jul 1" -> "data entre 28/06 e 05/07"); a linha
+     com esses não vale mais como data; "Round 7? [Mar 25, 26]" (o "?" da rodada).
+   - **RC5-209 (nzl-copa 2009):** os 8 jogos da 5ª fase com "data entre 28/06 e 05/07" (antes a nota da 4ª fase).
+   - **RC5-210:** nzl-copa 2007 5ª fase, 8 jogos sem data com "data entre 30/06 e 01/07"; e 32 jogos de 2008 (2ª fase,
+     "[May 31-Jun 2]") que já estavam sem data ganham a nota. Ligas, 62 jogos sem o 1º dia e com a nota: nzl-1 1997/98
+     10, tah-1 2002/03 4, ncl-1 2000 4, tga-1 2003 10 e 2019 1, fij-1 2000 4 ("Round 7?"), cok-1 8, sam-1 14, sol-1 2016 3,
+     png-1 2009/10 2. A vírgula: o re.sub da data com estádio nos ler.py de asa-1, cok-1, png-1, sam-1, sol-1, tga-1,
+     van-1 e van-2 não apaga mais o 2º dia ("[Nov 18,19]" ficava "[Nov 18]"). O ogol: nova regra comum `data_ogol()` nos
+     9 importadores das ligas: com o intervalo da RSSSF, a data do ogol só vale dentro dele, com a nota "data do ogol (a
+     RSSSF dá só o intervalo, entre ...)" (cok-1 2018, 3 jogos, como o 2009); fora dele o jogo fica sem data e a nota diz
+     a do ogol (sol-1 2019/20 Solomon Warriors x FC Guadalcanal e Henderson Eels x Laugu United: RSSSF "[Nov 2,3]", ogol
+     16/10/2019).
+   - **RC5-224 (nzl-copa):** o intervalo da Wikipédia ("23/24 June", "16–17 August", "11/12 May 2013") deixa o jogo sem
+     data, com a nota (162 jogos: 2008 1, 2012 16, 2013 77, 2014 68), menos quando a RSSSF dá o dia (2008-0129 East
+     Coast Bays x Nelson Suburbs 16/08; 2014 quartas). Com os dois intervalos (Wikipédia "13/14 June", RSSSF "[Jun
+     14-29]"), fica só o da Wikipédia. O 2013-0021 University of Canterbury x FC Twenty 11 (correção NZLC-016) com a nota.
+   - **RC5-225 (nzl-2):** o 2001-0219 Western Suburbs 7-2 Tawa volta com a rodada 14, a referência rsssf:nz01:1428 e
+     "rodada da RSSSF; data entre 6 e 8/07".
+   - **RC5-226 (copas):** a nota do intervalo nos jogos que já estavam sem data: ncl-copa 37 (1999, 2002/03, 2004/05),
+     fij-copa 25 (2001 "[May 24-28]"), tah-copa 13 (2003 "[Feb 15,16]", 2004 "Quarterfinals [Mar 20,21]").
+   - Clubes com dois jogos no mesmo dia na nzl-copa: 0.
+2. **Commit:** "Coleta Oceania: revisão de 26/12, parte 2 (datas da D-228)".
+3. **Teste de carga:** OK nos dois testes, nas 14 que mudaram (nzl-1, nzl-2, nzl-copa, tga-1, fij-1, fij-copa, cok-1,
+   tah-1, tah-copa, ncl-1, ncl-copa, sam-1, sol-1, png-1); os avisos de mata-mata são os de antes.
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar as 14 (só partidas.csv; na nzl-copa também gols.csv, porque
+   2 jogos de 2008 trocaram de id com a data nova). Todas estão no site.
+5. **Decisões do agente:** a data do ogol fora do intervalo da RSSSF não entra (fica na nota); com os dois intervalos na
+   nzl-copa, vale o da Wikipédia, que é o do jogo (a RSSSF dá o da rodada).
+6. **Ainda não feito:** nada dos 5 ids. Seguem sem fonte nova: NZL1-004, NZLC-005, FIJC-002, NZL2-009.
+7. **Ids corrigidos (para a revisão reconferir):** RC5-209, RC5-210, RC5-224, RC5-225, RC5-226.
+8. **Próxima:** a revisão reconfere as partes 1 e 2. A fase 4 só com o aviso do Guilherme.

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 237 (235 com placar); **gols:** 1147; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 42 edições; **tabelas publicadas guardadas para conferência:** 75 linhas.
-- **No banco:** sim; **último commit do pacote:** 54b4adaf9.
+- **No banco:** sim; **último commit do pacote:** fcad2ea49.
 - **Observação da competição:** 1ª divisão de Tonga: o campeonato de clubes da federação (Lion Shield e A Grade nos anos 1970 e 1980; Tongatapu Inter Club Championship de 1984 a 1991; Tonga Club Championship nos anos 1990; Major League desde 2002), de 1969/70 a 2025, uma edição por título, como na lista de campeões da RSSSF (os anos sem campeão conhecido e os não disputados não entram; 1971/72 tem o título dividido e 1991 o campeão desconhecido: ficam sem campeão). Quase sempre só o campeão ou parte dos jogos; jogos completos da liga em 2013, 2021 e 2022.
 
 ## 2. Edições, fontes e regras
@@ -59,8 +59,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 5 | 13 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 5 | 25 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 42 | 74% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
-| 2010s | 9 | 54 | 93% | 0% | 85% | 0% | 0% | 0% | 1% | 0.0 |
+| 2000s | 10 | 42 | 50% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 9 | 54 | 91% | 0% | 85% | 0% | 0% | 0% | 1% | 0.0 |
 | 2020s | 4 | 103 | 98% | 0% | 89% | 35% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
