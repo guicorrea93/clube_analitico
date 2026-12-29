@@ -67,7 +67,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 6 | 19 (0) | 49 | 0 | 4 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 7 | 27 (0) | 108 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 6 | 23 (0) | 82 | 0 | 1 / 1 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 7 | 43 (0) | 159 | 0 | 0 / 2 | Rio Negro-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 7 | 43 (0) | 158 | 0 | 0 / 2 | Rio Negro-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 7 | 24 (0) | 88 | 0 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF | 7 | 25 (0) | 126 | 0 | 1 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF | 7 | 34 (0) | 148 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -307,7 +307,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 1º Turno / -: GAS tabela [6, 0, 0, 6, 5, 18] jogos [6, 0, 0, 6, 5, 19] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Baré tabela [6, 5, 0, 1, 16, 5] jogos [6, 5, 0, 1, 15, 5] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Náutico-RR tabela [6, 1, 2, 3, 8, 14] jogos [6, 1, 2, 3, 8, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Progresso-RR tabela [6, 1, 0, 5, 5, 10] jogos [6, 1, 0, 5, 4, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: São Raimundo-RR tabela [6, 1, 1, 4, 6, 16] jogos [6, 1, 1, 4, 5, 16] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Progresso-RR tabela [6, 1, 0, 5, 5, 10] jogos [6, 1, 0, 5, 4, 8] — há jogo do clube sem conferência no ogol
 
 ### 2001
 

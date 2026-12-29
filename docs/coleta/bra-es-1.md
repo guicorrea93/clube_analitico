@@ -111,13 +111,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2000 | RSSSF | 12 | 148 (0) | 400 | 0 | 3 / 2 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 10 | 102 (0) | 283 | 70 | 1 / 7 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF | 10 | 96 (0) | 247 | 227 | 0 / 1 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF | 10 | 102 (0) | 285 | 279 | 4 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF | 10 | 102 (0) | 283 | 279 | 2 / 2 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 9 | 72 (0) | 223 | 184 | 1 / 2 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 9 | 78 (0) | 268 | 252 | 3 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 51 (51) | 134 | 120 | 3 / 2 | Linhares FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 120 | 2 / 3 | Linhares FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 96 (96) | 291 | 0 | 2 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 96 (96) | 285 | 0 | 0 / 2 | São Mateus | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 96 (96) | 308 | 308 | 2 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 8 | 62 (62) | 176 | 176 | 1 / 1 | São Mateus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 269 | 269 | 2 / 0 | Aracruz | RSSSF (classificação geral publicada) |
@@ -652,7 +652,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2003
 
-- sem ocorrências
+- tabela publicada x jogos — 1º Turno / -: São Mateus tabela [9, 4, 1, 4, 11, 12] jogos [9, 4, 1, 4, 9, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Estrela do Norte tabela [9, 3, 4, 2, 12, 9] jogos [9, 3, 4, 2, 12, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Estrela do Norte tabela [18, 10, 6, 2, 23, 11] jogos [18, 10, 6, 2, 23, 9] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: São Mateus tabela [18, 5, 5, 8, 19, 28] jogos [18, 5, 5, 8, 17, 28] — há jogo do clube sem conferência no ogol
 
 ### 2004
 
@@ -663,7 +666,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Jaguaré
 - Jaguaré — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jaguaré)
-- 2 datas corrigidas (datas_corrigidas.csv; ex.: Estrela do Norte x Vitória-ES 2005-04-10 -> 2005-04-09, Futebol Nacional e Bola n@ Área; o ogol não tem o jogo (BRES1-005))
+- 4 datas corrigidas (datas_corrigidas.csv; ex.: Estrela do Norte x Vitória-ES 2005-04-10 -> 2005-04-09, Futebol Nacional e Bola n@ Área; o ogol não tem o jogo (BRES1-005))
 
 ### 2006
 
@@ -674,11 +677,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
+- tabela publicada x jogos — 2º Turno / -: Pinheiros-ES tabela [5, 2, 0, 3, 6, 10] jogos [5, 2, 0, 3, 4, 10] — placar diverge entre RSSSF e ogol em Vitória-ES x Pinheiros-ES (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / -: Estrela do Norte tabela [5, 1, 1, 3, 10, 8] jogos [5, 1, 1, 3, 9, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / -: Vitória-ES tabela [5, 1, 2, 2, 5, 7] jogos [5, 1, 2, 2, 5, 5] — placar diverge entre RSSSF e ogol em Vitória-ES x Pinheiros-ES (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / -: Colatinense tabela [9, 6, 1, 2, 13, 9] jogos [11, 6, 1, 4, 13, 11] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — 2º Turno / -: Vilavelhense tabela [9, 5, 3, 1, 21, 11] jogos [11, 5, 4, 2, 23, 15] — a tabela conta 9 jogos e as fontes trazem 11
 - tabela publicada x jogos — 2º Turno / -: Jaguaré tabela [9, 4, 2, 3, 17, 19] jogos [13, 5, 4, 4, 21, 22] — a tabela conta 9 jogos e as fontes trazem 13
+- tabela publicada x jogos — 2º Turno / -: Pinheiros-ES tabela [9, 3, 1, 5, 9, 14] jogos [9, 3, 1, 5, 7, 14] — placar diverge entre RSSSF e ogol em Vitória-ES x Pinheiros-ES (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 2º Turno / -: Linhares FC tabela [9, 2, 4, 3, 7, 7] jogos [13, 5, 5, 3, 10, 7] — a tabela conta 9 jogos e as fontes trazem 13
+- tabela publicada x jogos — 2º Turno / -: Vitória-ES tabela [9, 1, 2, 6, 8, 17] jogos [9, 1, 2, 6, 8, 15] — placar diverge entre RSSSF e ogol em Vitória-ES x Pinheiros-ES (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 
 ### 2008
 
@@ -689,9 +696,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2009
 
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-ES tabela [18, 8, 7, 3, 36, 22] jogos [18, 8, 7, 3, 35, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Rio Branco-ES tabela [22, 10, 8, 4, 43, 28] jogos [22, 10, 8, 4, 42, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: São Mateus tabela [22, 13, 3, 6, 33, 24] jogos [22, 13, 3, 6, 31, 24] — placar diverge entre RSSSF e ogol em São Mateus x Rio Branco-ES (None-None x 2-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Rio Branco-ES tabela [22, 10, 8, 4, 43, 28] jogos [22, 10, 8, 4, 42, 25] — placar diverge entre RSSSF e ogol em São Mateus x Rio Branco-ES (None-None x 2-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar corrigido pelo ogol — Colatinense x Serra (2009-02-14): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
-- 3 datas corrigidas (datas_corrigidas.csv; ex.: Rio Bananal x São Mateus 2009-02-20 -> 2009-02-19, Futebol Nacional, Bola n@ Área e ogol (BRES1-005))
+- 12 datas corrigidas (datas_corrigidas.csv; ex.: Rio Bananal x São Mateus 2009-02-20 -> 2009-02-19, Futebol Nacional, Bola n@ Área e ogol (BRES1-005))
+- vencedor da final pelos jogos (Rio Branco-ES) diferente do campeão oficial (São Mateus); fica o oficial
 - Primeira fase: GEL -6 ponto(s) (tabela da página: 14 pontos com 6 V e 2 E; punição ou bônus)
 
 ### 2010
@@ -714,7 +723,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - mando invertido no ogol — RSSSF Espírito Santo FC 0-0 Real Noroeste, ogol Real Noroeste 0-0 Espírito Santo FC (2013-03-20); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Real Noroeste 2-0 Aracruz: RSSSF 2013-05-01, ogol 2013-05-06; fica a da RSSSF
-- 3 datas corrigidas (datas_corrigidas.csv; ex.: Real Noroeste x Conilon 2013-02-07 -> 2013-02-06, Futebol Nacional, Bola n@ Área e ogol (BRES1-005))
+- 6 datas corrigidas (datas_corrigidas.csv; ex.: Real Noroeste x Conilon 2013-02-07 -> 2013-02-06, Futebol Nacional, Bola n@ Área e ogol (BRES1-005))
 
 ### 2014
 

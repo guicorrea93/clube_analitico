@@ -723,6 +723,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ypiranga-BA
 - 2º Turno: Guarany-BA com 5 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Final: Guarany-BA com 10 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
+- 2º Turno: Guarany-BA -2 ponto(s) (AJUSTE_MANUAL)
 
 ### 1952
 

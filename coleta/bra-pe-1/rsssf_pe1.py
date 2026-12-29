@@ -412,6 +412,11 @@ def _frase_nao_titulo(t: str) -> str:
 _PUBLICO_NO_FIM = (r"^(\S.*?\d+-\d+\s+\S.*?)\s+\d{1,3}(?:\.\d{3})*(?:\s*\((?:em|in)\s[^)]*\))?\s*$", r"\1",
                    "público \"1.968\" no fim da linha do jogo, às vezes com a cidade \"(em Serrinha)\"")
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 2000, rodada 5 [Apr 22,23]: "Ferroviário 0-3 Santa Cruz" é Ferroviário 0-3 Vitória (o Vitória não aparece na rodada; o
+    # Santa Cruz já joga nela, 7-1 no Íbis, e pega o Ferroviário na rodada 6; o ogol dá Ferroviário 0-3 Vitória das
+    # Tabocas em 23/04: RC5-274)
+    ("pe2000.htm", [(r"(Santa Cruz[ \t]+7-1[ \t]+Íbis[ \t]*\n)Ferroviário([ \t]+0-3[ \t]+)Santa Cruz", r"\1Ferroviário\2Vitória",
+                     "o jogo da rodada 5 é contra o Vitória, não o Santa Cruz")]),
     # 1985: o desempate do 1º turno dado ao Íbis no tribunal ("Ferroviário 5-1 Íbis (awd 0-1)"): a linha não era lida e,
     # lida, ficava com o placar de campo (revisão de 23/12, item 1)
     ("pe1985.htm", [(r"^([ \t]*Ferroviário)[ \t]+5-1[ \t]+(Íbis)[ \t]+\(awd 0-1\)[ \t]*\((prel\. Sport x Central)\)[ \t]*$",

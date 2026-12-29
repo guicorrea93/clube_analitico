@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 88, de 1936 a 2026; sem nenhum jogo: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993.
-- **Jogos:** 4027; **gols:** 10979; **gols com autor:** 2283 (21%); **cartões:** 0.
+- **Jogos:** 4027; **gols:** 10977; **gols com autor:** 2283 (21%); **cartões:** 0.
 - **Clubes:** 71; **artilheiros:** 67 temporadas com artilheiro (81 linhas, com empates).
 - **Classificação final:** 62 temporadas; **rodada a rodada:** 13 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1072 linhas.
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 152 tabelas fecham com os jogos e 58 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 151 tabelas fecham com os jogos e 59 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1942, 1953, 1976, 1977, 1979, 1980, 1988, 1990, 1991, 1994, 1996, 1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2012, 2013, 2018, 2019.
 - Temporadas sem tabela para conferir: 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1975, 1981, 1982, 1989, 1992, 1993, 1999, 2024, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
@@ -179,7 +179,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1994: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
 - 1995: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
-- 1997: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
+- 1997: qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026); a página dá 06/05 ao Mixto 2-2 Barra do Garças ("Moved Match [May 6]") e ao Sorriso 3-1 Mixto (rodada 6): uma das duas datas está errada; sem 2ª fonte (RC5-357)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -239,7 +239,7 @@ Registradas nos módulos de `coleta/bra-mt-1/`; cada uma também aparece no rela
 
 - **1994:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
 - **1995:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
-- **1997:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)
+- **1997:** qual Operário de Várzea Grande jogou é incerto: a lista da RSSSF dá o CEOV em 1994, 1995 e 1997, o Futebol Nacional dá o EC Operário nos três e a página de 1995 já escreve "EC Operário"; fica a página de cada ano (CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026) / a página dá 06/05 ao Mixto 2-2 Barra do Garças ("Moved Match [May 6]") e ao Sorriso 3-1 Mixto (rodada 6): uma das duas datas está errada; sem 2ª fonte (RC5-357)
 - **1944:** o jogo Dom Bosco x Mixto (20/08) foi abandonado pelo árbitro e ninguém foi proclamado campeão (RSSSF); a Wikipédia diz "Americano ou não concluído"
 - **1945:** vice pela tabela da RSSSF (Dom Bosco); a Wikipédia dá o Atlético, que não está na página
 - **1949:** vice pela tabela da RSSSF (Americano); a Wikipédia dá o Palmeiras, que não está na página

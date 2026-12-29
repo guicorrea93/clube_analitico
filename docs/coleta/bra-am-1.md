@@ -109,7 +109,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 10 | 92 (92) | 350 | 255 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 43 (43) | 166 | 157 | 3 / 0 | Grêmio Coariense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 68 (68) | 243 | 0 | 1 / 3 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 8 | 45 (45) | 193 | 0 | 4 / 0 | Nacional-AM | RSSSF (classificação geral publicada) |
+| 2007 | RSSSF + ogol | 8 | 45 (45) | 192 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 70 (70) | 249 | 0 | 4 / 0 | Holanda-AM | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 70 (70) | 201 | 183 | 4 / 0 | América-AM | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 4 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
@@ -760,6 +760,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
+- tabela publicada x jogos — Fase final / -: Princesa tabela [12, 7, 3, 2, 32, 14] jogos [12, 7, 3, 2, 31, 14] — placar diverge entre RSSSF e ogol em Princesa x Rio Negro-AM (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Rio Negro-AM tabela [11, 6, 0, 5, 26, 25] jogos [11, 6, 0, 5, 26, 24] — placar diverge entre RSSSF e ogol em Princesa x Rio Negro-AM (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - mando invertido no ogol — RSSSF Nacional-AM 4-3 São Raimundo, ogol São Raimundo 3-4 Nacional-AM (2007-05-11); fica a RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Nacional-AM
 

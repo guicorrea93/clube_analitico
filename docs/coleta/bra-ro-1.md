@@ -75,7 +75,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 7 | 54 (0) | 104 | 0 | 5 / 0 | SE Ariquemes | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 7 | 54 (0) | 133 | 0 | 3 / 0 | Ji-Paraná | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF | 5 | 20 (0) | 43 | 0 | 3 / 0 | Ji-Paraná | RSSSF (classificação geral publicada) |
-| 1997 | RSSSF | 6 | 18 (0) | 51 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 6 | 18 (0) | 49 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 4 | 13 (0) | 44 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 9 | 38 (0) | 107 | 0 | 1 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 11 | 56 (0) | 206 | 0 | 2 / 0 | Guajará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

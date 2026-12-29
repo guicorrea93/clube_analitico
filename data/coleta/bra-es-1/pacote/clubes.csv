@@ -5,7 +5,7 @@ Alegrense,ES,Alegre,BRA,rsssf:Alegrense:2001-2003
 Alfredo Chaves,ES,Alfredo Chaves,BRA,rsssf:Alfredo Chaves:1991-1996
 Americano-ES,ES,Vitória,BRA,fn:Americano:1955-1964|rsssf:AMERICANO:1940-1959|rsssf:Americano:1936-1947
 América de Linhares,ES,Linhares,BRA,rsssf:AMÉRICA:1979|rsssf:América:1973-1982
-América-ES,ES,Vitória,BRA,fn:América:1917-1929|rsssf:AMERICA:1942-1944|rsssf:AMÉRICA:1940
+América-ES,ES,Vitória,BRA,fn:América:1917-1929|rsssf:AMERICA:1942-1944|rsssf:AMÉRICA:1940|rsssf:América:1922-1928
 Aracruz,ES,Aracruz,BRA,ogol:Aracruz:2011-2013|rsssf:Aracruz:1991-2013
 At. Itapemirim,ES,Itapemirim,BRA,ogol:At. Itapemirim:2015-2023|rsssf:Atl. Itapemirim:2023|rsssf:Atlético:2015-2018|rsssf:Atlético Itapemirim:2017-2023|rsssf:C. A. Itapemirim:2019-2020|rsssf:C.A Itapemirim:2020
 Atlético de Jerônimo Monteiro,ES,Jerônimo Monteiro,BRA,rsssf:Atlético:1991|rsssf:Atlético de Jerônimo MOnteiro:1992|rsssf:Atlético de Jerônimo Monteiro:1992-1993
@@ -19,7 +19,7 @@ CTE Colatina,ES,Colatina,BRA,ogol:CTE Colatina:2006-2022|rsssf:CTE Colatina:2022
 Cachoeiro,ES,Cachoeiro de Itapemirim,BRA,fn:Cachoeiro:1951-1971|ogol:Cachoeiro:2006|rsssf:CACHOEIRO:1944-1950|rsssf:Cachoeiro:1948-2006
 Capixaba,ES,Guaçuí,BRA,ogol:Capixaba:2025-2026|rsssf:Capixaba:1997-2026
 Castelo,ES,Castelo,BRA,fn:Castelo:1951-1990|ogol:Castelo:2014-2019|rsssf:Castelo:1978-2015|rsssf:Castelo F. C:2019
-Caxias-ES,ES,Vitória,BRA,fn:Caxias:1955-1964|rsssf:CAXIAS:1942-1959|rsssf:Caxias:1947-1977
+Caxias-ES,ES,Vitória,BRA,fn:Caxias:1955-1964|rsssf:CAXIAS:1942-1959|rsssf:Caxias:1943-1977
 Centenário-ES,ES,Vitória,BRA,rsssf:CENTENÁRIO:1940
 Colatina,ES,Colatina,BRA,fn:AA Colatina:1990|rsssf:COLATINA:1979|rsssf:Colatina:1978-1996
 Colatina SE,ES,Colatina,BRA,ogol:Colatina SE:2011-2014|rsssf:Colatina:2011-2014
@@ -65,8 +65,8 @@ Rio Branco-ES,ES,Vitória,BRA,fn:Rio Branco:1951-1990|fn:Rio Branco FC:1917-1929
 Rio Pardo-ES,ES,Iúna,BRA,rsssf:Rio Pardo:1991-1997
 Santa Maria-ES,ES,Santa Maria de Jetibá,BRA,rsssf:Santa Maria:1999-2001
 Santa Tereza,ES,Santa Teresa,BRA,rsssf:Santa Tereza:1995
-Santo Antônio-ES,ES,Vitória,BRA,fn:Santo Antônio:1926-1957|rsssf:SANTO ANTONIO:1942-1944|rsssf:SANTO ANTÔNIO:1940-1979|rsssf:Santo Antônio:1932-1989
-Santos de Aribiri,ES,Vila Velha,BRA,fn:Santos de Aribiri:1964|rsssf:SANTOS:1942
+Santo Antônio-ES,ES,Vitória,BRA,fn:Santo Antônio:1926-1957|rsssf:SANTO ANTONIO:1942-1944|rsssf:SANTO ANTÔNIO:1940-1979|rsssf:Santo Antônio:1931-1989
+Santos de Aribiri,ES,Vila Velha,BRA,fn:Santos de Aribiri:1964|rsssf:SANTOS:1942|rsssf:Santos de Aribiri:1963
 Santos de Barra de São Francisco,ES,Barra de São Francisco,BRA,rsssf:SANTOS:1979|rsssf:Santos:1970-1993|rsssf:Santos de Barra de São Francisco:1992
 Serra,ES,Serra,BRA,ogol:Serra:2006-2026|rsssf:Serra:1998-2026|rsssf:Serra F.C:2019-2020
 Sport Capixaba,ES,Colatina,BRA,ogol:Sport Club Brasil Capixaba Ltd:2015-2016|rsssf:Sport:2015-2016
@@ -77,7 +77,7 @@ São Mateus,ES,São Mateus,BRA,ogol:São Mateus:2006-2021|rsssf:A.A São Mateus:
 São Silvano,ES,Colatina,BRA,fn:AA São Silvano:1964|rsssf:São Silvano:1975-1976
 Tiradentes-ES,ES,Vitória,BRA,fn:Tiradentes:1921
 Tupy-ES,ES,Vila Velha,BRA,ogol:EC Tupy:2017-2019|rsssf:E.C. Tupy:2019|rsssf:Tupy:2002-2018
-União Colatinense,ES,Colatina,BRA,rsssf:UACEC:1972-1973|rsssf:União Colatinense:1961
+União Colatinense,ES,Colatina,BRA,rsssf:UACEC:1972-1973|rsssf:União Colatinense:1961-1962
 União-ES,ES,Vitória,BRA,rsssf:UNIÃO:1959
 Uruguaiano,ES,Vitória,BRA,fn:Uruguayano:1926-1929|rsssf:Uruguaiano:1932
 Vale do Rio Doce,ES,Vitória,BRA,fn:Vale:1955-1957|rsssf:VALERIODOCE:1945-1959|rsssf:Vale do Rio Doce:1947-1948

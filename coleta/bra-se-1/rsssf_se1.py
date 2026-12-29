@@ -327,7 +327,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
       for _a in (1954, 1957)),
     # 1954: a nota debaixo de "STATE FINALS" virava o título da fase ("Fase final"); a regra dela vai na observação da edição
     ("se1954.htm", [(r"^Notes: First team to reach 4 points wins the finals\.[ \t]*$", "", "nota da final estadual"),
-                    (r"^Final(?=\n\[Sep 05\])", "Tiebreak Final", "final do desempate do 1º turno da capital")]),
+                    (r"^Final(?=\n\[Sep 05\])", "Tiebreak Final", "final do desempate do 1º turno da capital"),
+                    # a tabela do 2º turno não tem a coluna de gols, e a linha "2.Olímpico ... To tiebreak" virava título de
+                    # fase dos 26 jogos (RC5-366): o título do turno de novo, depois da tabela
+                    (r"(8\.Atlético[ \t]+6[ \t]+0[ \t]+1[ \t]+5[ \t]+1[ \t]*\n)(\s*Round 1\s*\n\[Sep 11\])",
+                     r"\1\nDivisão Principal - Segundo turno\n\n\2", "o título do 2º turno depois da tabela sem gols")]),
     # 1987: jogos encerrado e suspenso, com a explicação entre parênteses: não eram lidos (revisão de 23/12, item 1); o placar
     # fica o da página, com a explicação na nota
     ("se1987.htm", [(r"^([ \t]*(?:Vasco[ \t]+0-1[ \t]+Itabaiana|Lagarto[ \t]+1-0[ \t]+Estanciano))[ \t]+\(([^\n]*?)\)\.?[ \t]*$",
@@ -469,19 +473,26 @@ FASE_ANO: dict[str, dict[str, str]] = {
     # 1954: o desempate do 1º turno da capital ("Semifinals" e "Final", sorteado pela federação) e o 2º turno, que herdava o
     # título "Final" (a tabela vem antes dos jogos): com a final estadual, eram 4 clubes na "Final", e tudo virava "Fase
     # final" (achado ao conferir as datas de 1954, RC5-283)
-    "1954": {"Semifinals": "Fase regional|Divisão Principal - Desempate",
-             "Tiebreak Final": "Fase regional|Divisão Principal - Desempate", "Final": "Fase regional|Divisão Principal"},
+    # (e cada parte da Divisão Principal no seu grupo: 1º turno, o desempate dele, 2º turno, o desempate dele e as finais;
+    # RC5-366)
+    "1954": {"Divisão Principal - Primeiro turno": "Fase regional|Divisão Principal - 1º turno",
+             "Semifinals": "Fase regional|Divisão Principal - 1º turno - Desempate",
+             "Tiebreak Final": "Fase regional|Divisão Principal - 1º turno - Desempate",
+             "Divisão Principal - Segundo turno": "Fase regional|Divisão Principal - 2º turno",
+             "Desempate": "Fase regional|Divisão Principal - 2º turno - Desempate",
+             "MAIN DIVISION - FINALS": "Fase regional|Divisão Principal - Final"},
     "2024": {"FIRST STAGE": "Primeira fase", "Relegated Playoff": "Torneio de rebaixamento"},
 }
 # 1943-1958: a divisão da capital ("Divisão Principal") e a do interior (por zonas) à parte, e o campeão estadual nas
 # finais entre os dois ("STATE FINALS"); como a fase regional do Gaúcho e do Catarinense
 for _a in range(1943, 1959):
-    FASE_ANO.setdefault(str(_a), {}).update({
+    _proprio = dict(FASE_ANO.get(str(_a), {}))   # o mapa do próprio ano vence o geral (1954, RC5-366)
+    FASE_ANO[str(_a)] = {**{
         "Fase única": "Fase regional", "Divisão Principal - Primeiro turno": "Fase regional|Divisão Principal",
         "Divisão Principal - Segundo turno": "Fase regional|Divisão Principal",
         "MAIN DIVISION - FINALS": "Fase regional|Divisão Principal - Final", "Final division standings": "Fase regional",
         "Divisão do Interior - Série de Desempate": "Fase regional|Divisão do Interior",
-        "COUNTRYSIDE DIVISION - FINALS": "Fase regional|Divisão do Interior - Final", "STATE FINALS": "Final"})
+        "COUNTRYSIDE DIVISION - FINALS": "Fase regional|Divisão do Interior - Final", "STATE FINALS": "Final"}, **_proprio}
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo
 GRAFIAS: dict[str, str] = {"mItabaiana": "Itabaiana", "Itabiana": "Itabaiana", "Cotingüiba": "Cotinguiba", "Socorernse": "Socorrense", "São Domignos": "São Domingos",

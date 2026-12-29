@@ -103,7 +103,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 273 | 14 | 0 / 1 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 10 | 50 (0) | 139 | 131 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 102 (102) | 260 | 0 | 3 / 0 | América-SE | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 10 | 102 (102) | 303 | 0 | 1 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 102 (102) | 300 | 0 | 0 / 3 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 104 (104) | 276 | 270 | 1 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 275 | 275 | 4 / 0 | River Plate-SE | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 104 (104) | 256 | 253 | 0 / 5 | River Plate-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -440,8 +440,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1954
 
-- tabela publicada x jogos — Fase regional / Divisão Principal: Confiança tabela [7, 4, 2, 1, 14, 7] jogos [7, 3, 3, 1, 14, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase regional / Divisão Principal: Cotinguiba tabela [6, 2, 0, 4, 14, 11] jogos [6, 2, 1, 3, 14, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase regional / Divisão Principal - 1º turno: Confiança tabela [7, 4, 2, 1, 14, 7] jogos [7, 3, 3, 1, 14, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase regional / Divisão Principal - 1º turno: Cotinguiba tabela [6, 2, 0, 4, 14, 11] jogos [6, 2, 1, 3, 14, 11] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlético
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cotinguiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palestra
@@ -742,6 +742,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - 2º Turno - Desempate: Confiança -1 ponto(s) (tabela da página: 0 pontos com 0 V e 1 E; punição ou bônus)
+- 2º Turno - Desempate: Confiança sem o ajuste de -1 (a tabela do 2º turno da página dá 0 ponto com 1 E (erro de conta, sem nota))
 
 ### 1976
 
@@ -1112,6 +1113,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)
 - Vasco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vasco-SE)
 - Segunda fase: Vasco-SE +3 ponto(s) (tabela da página: 17 pontos com 4 V e 2 E; a página fala em pontos de bônus)
+- Fase final: Confiança +5 ponto(s) (AJUSTE_MANUAL)
+- Fase final: Itabaiana +1 ponto(s) (AJUSTE_MANUAL)
+- Fase final: Sergipe +1 ponto(s) (AJUSTE_MANUAL)
 
 ### 1998
 
@@ -1123,6 +1127,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 64 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
 - 2 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Vasco-SE None-None Estanciano
 - Fase final: Vasco-SE +1 ponto(s) (tabela da página: 8 pontos com 2 V e 1 E; punição ou bônus)
+- Fase final: Lagartense +2 ponto(s) (AJUSTE_MANUAL)
 
 ### 1999
 
@@ -1150,6 +1155,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Propriá — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Propriá)
 - SERGIPE Winners of the Second Stage: Confiança com 42 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - classificação geral da página: Coritiba-SE +1 ponto(s) no total (22 pontos com 5 V e 6 E)
+- SERGIPE Winners of the Second Stage: Coritiba-SE sem o ajuste de +1 (a classificação geral dá 22 pontos com 5 V e 6 E (são 21); o "winner of each stage gets bonus points" da página não é do Coritiba, que não venceu fase)
 
 ### 2001
 
@@ -1300,10 +1306,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / -: Confiança tabela [18, 14, 1, 3, 33, 14] jogos [18, 14, 1, 3, 33, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: São Domingos-SE tabela [18, 6, 5, 7, 25, 27] jogos [18, 6, 5, 7, 24, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Boca Júnior-SE tabela [18, 1, 2, 15, 14, 42] jogos [18, 1, 2, 15, 14, 43] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Confiança tabela [24, 18, 1, 5, 45, 23] jogos [24, 18, 1, 5, 45, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase final / -: Confiança tabela [6, 4, 0, 2, 12, 8] jogos [6, 4, 0, 2, 9, 8] — placar diverge entre RSSSF e ogol em Itabaiana x Confiança (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Itabaiana tabela [6, 0, 1, 5, 6, 14] jogos [6, 0, 1, 5, 6, 11] — placar diverge entre RSSSF e ogol em Itabaiana x Confiança (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Confiança tabela [24, 18, 1, 5, 45, 23] jogos [24, 18, 1, 5, 42, 21] — placar diverge entre RSSSF e ogol em Itabaiana x Confiança (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Itabaiana tabela [24, 8, 5, 11, 34, 35] jogos [24, 8, 5, 11, 34, 32] — placar diverge entre RSSSF e ogol em Itabaiana x Confiança (None-None x 0-3) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: São Domingos-SE tabela [18, 6, 5, 7, 25, 27] jogos [18, 6, 5, 7, 24, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Boca Júnior-SE tabela [18, 1, 2, 15, 14, 42] jogos [18, 1, 2, 15, 14, 43] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- Fase final: Confiança +2 ponto(s) (tabela da página: 14 pontos com 4 V e 0 E; punição ou bônus)
+- Fase final: Confiança +2 ponto(s) (tabela da página: 14 pontos com 4 V e 0 E; a página fala em pontos de bônus)
 - Fase final: Sergipe +1 ponto(s) (tabela da página: 12 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 2009

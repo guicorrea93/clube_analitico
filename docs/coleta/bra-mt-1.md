@@ -77,11 +77,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 | RSSSF | 14 | 124 (0) | 268 | 0 | 1 / 4 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 10 | 99 (0) | 241 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 9 | 67 (0) | 160 | 0 | 3 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 9 | 67 (0) | 159 | 0 | 2 / 3 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 112 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 9 | 99 (0) | 296 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 9 | 99 (0) | 295 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 229 | 0 | 2 / 1 | Cuiabá | RSSSF (classificação geral publicada) |
@@ -643,13 +643,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1996
 
+- tabela publicada x jogos — Primeira fase / Northern Group: EC Operário-MT tabela [6, 4, 1, 1, 10, 5] jogos [6, 4, 1, 1, 9, 5] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / Northern Group: Cáceres tabela [6, 1, 2, 3, 5, 9] jogos [6, 1, 2, 3, 5, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Terceira fase / -: Mixto tabela [3, 3, 0, 0, 6, 2] jogos [23, 15, 6, 2, 35, 12] — a tabela conta 3 jogos e as fontes trazem 23
 - tabela publicada x jogos — Terceira fase / -: Sinop tabela [3, 2, 0, 1, 4, 2] jogos [23, 7, 7, 9, 31, 31] — a tabela conta 3 jogos e as fontes trazem 23
-- tabela publicada x jogos — Terceira fase / -: EC Operário-MT tabela [3, 1, 0, 2, 4, 5] jogos [18, 8, 5, 5, 26, 19] — a tabela conta 3 jogos e as fontes trazem 18
+- tabela publicada x jogos — Terceira fase / -: EC Operário-MT tabela [3, 1, 0, 2, 4, 5] jogos [18, 8, 5, 5, 25, 19] — a tabela conta 3 jogos e as fontes trazem 18
 - tabela publicada x jogos — Terceira fase / -: Barra do Garças tabela [3, 0, 0, 3, 3, 8] jogos [20, 8, 4, 8, 27, 29] — a tabela conta 3 jogos e as fontes trazem 20
 - tabela publicada x jogos — Terceira fase / -: Mixto tabela [3, 2, 0, 1, 6, 4] jogos [23, 15, 6, 2, 35, 12] — a tabela conta 3 jogos e as fontes trazem 23
 - tabela publicada x jogos — Terceira fase / -: Barra do Garças tabela [3, 2, 0, 1, 7, 6] jogos [20, 8, 4, 8, 27, 29] — a tabela conta 3 jogos e as fontes trazem 20
-- tabela publicada x jogos — Terceira fase / -: EC Operário-MT tabela [3, 1, 1, 1, 3, 3] jogos [18, 8, 5, 5, 26, 19] — a tabela conta 3 jogos e as fontes trazem 18
+- tabela publicada x jogos — Terceira fase / -: EC Operário-MT tabela [3, 1, 1, 1, 3, 3] jogos [18, 8, 5, 5, 25, 19] — a tabela conta 3 jogos e as fontes trazem 18
 - tabela publicada x jogos — Terceira fase / -: Sinop tabela [3, 0, 1, 2, 4, 7] jogos [23, 7, 7, 9, 31, 31] — a tabela conta 3 jogos e as fontes trazem 23
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cáceres
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
@@ -704,19 +706,21 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2000
 
 - tabela publicada x jogos — Primeira fase / -: Berga tabela [8, 6, 1, 1, 24, 12] jogos [8, 6, 1, 1, 26, 13] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Segunda fase / -: Sinop tabela [8, 6, 2, 0, 21, 5] jogos [14, 8, 4, 2, 31, 14] — a tabela conta 8 jogos e as fontes trazem 14
+- tabela publicada x jogos — Segunda fase / -: Sinop tabela [8, 6, 2, 0, 21, 5] jogos [14, 8, 4, 2, 30, 14] — a tabela conta 8 jogos e as fontes trazem 14
 - tabela publicada x jogos — Segunda fase / -: Juventude-MT tabela [8, 4, 3, 1, 16, 10] jogos [14, 8, 4, 2, 24, 16] — a tabela conta 8 jogos e as fontes trazem 14
-- tabela publicada x jogos — Segunda fase / -: União-MT tabela [8, 4, 2, 2, 15, 11] jogos [14, 5, 5, 4, 22, 21] — a tabela conta 8 jogos e as fontes trazem 14
+- tabela publicada x jogos — Segunda fase / -: União-MT tabela [8, 4, 2, 2, 15, 11] jogos [14, 5, 5, 4, 22, 20] — a tabela conta 8 jogos e as fontes trazem 14
 - tabela publicada x jogos — Segunda fase / -: Berga tabela [8, 4, 1, 3, 23, 12] jogos [14, 6, 3, 5, 30, 18] — a tabela conta 8 jogos e as fontes trazem 14
 - tabela publicada x jogos — Segunda fase / -: Mixto tabela [8, 3, 4, 1, 12, 7] jogos [14, 5, 6, 3, 21, 15] — a tabela conta 8 jogos e as fontes trazem 14
 - tabela publicada x jogos — Segunda fase / -: Mato Grosso EC tabela [8, 1, 5, 2, 7, 5] jogos [14, 3, 5, 6, 12, 12] — a tabela conta 8 jogos e as fontes trazem 14
+- tabela publicada x jogos — Segunda fase / -: Sinop tabela [16, 11, 3, 2, 41, 15] jogos [16, 11, 3, 2, 40, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Berga tabela [16, 10, 2, 4, 47, 24] jogos [16, 10, 2, 4, 49, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: União-MT tabela [16, 7, 5, 4, 27, 19] jogos [16, 7, 5, 4, 27, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Juventude-MT tabela [6, 4, 1, 1, 8, 6] jogos [28, 16, 8, 4, 46, 29] — a tabela conta 6 jogos e as fontes trazem 28
-- tabela publicada x jogos — Segunda fase / -: Sinop tabela [6, 2, 2, 2, 10, 9] jogos [28, 14, 7, 7, 57, 31] — a tabela conta 6 jogos e as fontes trazem 28
+- tabela publicada x jogos — Segunda fase / -: Sinop tabela [6, 2, 2, 2, 10, 9] jogos [28, 14, 7, 7, 56, 31] — a tabela conta 6 jogos e as fontes trazem 28
 - tabela publicada x jogos — Segunda fase / -: Mixto tabela [6, 2, 2, 2, 9, 8] jogos [25, 9, 8, 8, 31, 28] — a tabela conta 6 jogos e as fontes trazem 25
 - tabela publicada x jogos — Segunda fase / -: Berga tabela [6, 2, 2, 2, 7, 6] jogos [25, 12, 6, 7, 58, 34] — a tabela conta 6 jogos e as fontes trazem 25
 - tabela publicada x jogos — Segunda fase / -: Mato Grosso EC tabela [6, 2, 0, 4, 5, 7] jogos [22, 7, 6, 9, 21, 20] — a tabela conta 6 jogos e as fontes trazem 22
-- tabela publicada x jogos — Segunda fase / -: União-MT tabela [6, 1, 3, 2, 7, 10] jogos [22, 8, 8, 6, 34, 29] — a tabela conta 6 jogos e as fontes trazem 22
+- tabela publicada x jogos — Segunda fase / -: União-MT tabela [6, 1, 3, 2, 7, 10] jogos [22, 8, 8, 6, 34, 28] — a tabela conta 6 jogos e as fontes trazem 22
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Berga
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cáceres
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio Jaciara

@@ -212,7 +212,11 @@ _CODIGO_NORMA = {clubes_ma1.norm(k) for k in NOME_CODIGO}
 def _nome_ano(ano, n: str) -> str | None:
     return (_NOME_ANO_NORMA.get((str(ano), clubes_ma1.norm(n))) or (None,))[0]
 # jogos do calendário do ogol que estão errados (a RSSSF e a tabela publicada mostram outro jogo): código do jogo -> motivo
-OGOL_IGNORAR: dict[str, str] = {}
+OGOL_IGNORAR: dict[str, str] = {
+    # RC5-295: o Chapadinha 1-1 Imperatriz de 28/09/2008, só do ogol, repete o de 18/09 (o Futebol Nacional e o Bola n@ Área
+    # têm um jogo só, 18/09; com ele o Imperatriz ficava com 2 jogos em 28/09)
+    "559214": "2008: repete o Chapadinha 1-1 Imperatriz de 18/09 (FN e Bola: um jogo só)",
+}
 # jogos da RSSSF que ficam de fora: (ano, nome do clube) -> motivo
 RSSSF_FORA: dict[tuple[str, str], str] = {}
 # jogos da RSSSF anulados: (ano, mandante, visitante, gols, gols) como na página -> motivo

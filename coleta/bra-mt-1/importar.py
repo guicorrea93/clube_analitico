@@ -1328,6 +1328,8 @@ OBS_EDICAO: dict[str, list[str]] = {
     "1973": ["campeão pela lista da RSSSF e pela Wikipédia (CEOV); a página do ano (2008) dá o Operário de Campo Grande, "
              "com o Mixto vice"],
 }
+OBS_EDICAO.setdefault("1997", []).append("a página dá 06/05 ao Mixto 2-2 Barra do Garças (\"Moved Match [May 6]\") e ao Sorriso "
+                                         "3-1 Mixto (rodada 6): uma das duas datas está errada; sem 2ª fonte (RC5-357)")
 
 
 def _sem_cidade(n: str) -> str:

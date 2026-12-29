@@ -456,6 +456,8 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo
 FASE_ANO: dict[str, dict[str, str]] = {
+    # 1983: a decisão do título em melhor de três (08, 11 e 18/12, "FINALS"), depois da final do 2º turno (04/12): RC5-297
+    "1983": {"2. Turno - FINALS": "Final"},
     # 1931: o desempate do 2º lugar (Pitaguares, Santa Cruz e Internacional), lido desde a revisão de 23/12 ("[X won]")
     "1931": {"SECOND PLACE TIEBREAK": "Desempate do 2º lugar"},
     # 1967: quatro turnos ("1. Turno/1st Stage")

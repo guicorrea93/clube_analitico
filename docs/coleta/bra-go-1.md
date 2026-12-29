@@ -28,7 +28,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1951 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1952 | RSSSF | 6 | 30 (0) | 130 | 0 | 1 / 0 | Goiânia | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 9 | 72 (0) | 280 | 0 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 9 | 72 (0) | 279 | 0 | 0 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 5 | 20 (0) | 63 | 61 | 1 / 1 | Goiânia | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 8 | 56 (0) | 247 | 0 | 2 / 0 | Atlético-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 10 | 90 (0) | 401 | 0 | 1 / 1 | Goiânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -72,10 +72,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 18 | 351 (0) | 826 | 2 | 7 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 17 | 256 (0) | 616 | 0 | 0 / 0 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 167 (0) | 424 | 0 | 2 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 13 | 187 (0) | 506 | 0 | 5 / 0 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 12 | 156 (0) | 480 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 13 | 187 (0) | 505 | 0 | 3 / 2 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 12 | 156 (0) | 479 | 0 | 1 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 132 (132) | 364 | 3 | 0 / 1 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 14 | 210 (0) | 635 | 0 | 1 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 14 | 210 (0) | 634 | 0 | 1 / 5 | Goiás | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 14 | 108 (108) | 327 | 325 | 2 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 109 (108) | 322 | 315 | 4 / 0 | Goiás | RSSSF (classificação geral publicada) |
 | 2003 | RSSSF + ogol | 12 | 80 (79) | 253 | 253 | 1 / 1 | Goiás | RSSSF (classificação geral publicada) |
@@ -206,7 +206,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1953
 
 - tabela publicada x jogos — Fase única / -: Goiás tabela [16, 11, 2, 3, 40, 20] jogos [16, 11, 2, 3, 39, 20] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase única / -: Anapolina tabela [16, 3, 1, 12, 20, 43] jogos [16, 3, 1, 12, 20, 42] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Atlético-GO tabela [16, 11, 1, 4, 40, 19] jogos [16, 11, 1, 4, 39, 19] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Anapolina tabela [16, 3, 1, 12, 20, 43] jogos [16, 3, 1, 12, 20, 41] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Goiás
@@ -659,6 +660,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Santa Helena — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - Primeira fase: Goiânia -1 ponto(s) (tabela da página: 18 pontos com 8 V e 3 E; punição ou bônus)
+- Primeira fase: Goiânia sem o ajuste de -1 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 1977
 
@@ -1352,6 +1354,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1997
 
+- tabela publicada x jogos — Primeira fase / -: Aparecidense tabela [12, 3, 2, 7, 8, 21] jogos [12, 3, 2, 7, 7, 21] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: América-GO tabela [12, 2, 2, 8, 11, 20] jogos [12, 2, 2, 8, 11, 19] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Combined Table Fits and Second Phases / -: América-GO tabela [24, 6, 3, 15, 20, 37] jogos [24, 6, 3, 15, 20, 36] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Combined Table Fits and Second Phases / -: Aparecidense tabela [24, 4, 4, 16, 17, 54] jogos [24, 4, 4, 16, 16, 54] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): América
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anapolina
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Anápolis
@@ -1419,6 +1425,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2000
 
 - tabela publicada x jogos — Primeira fase / -: Goianésia tabela [13, 8, 3, 2, 22, 12] jogos [13, 8, 3, 2, 21, 12] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Goiânia tabela [13, 7, 2, 4, 23, 20] jogos [13, 7, 2, 4, 22, 20] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Aparecida-GO tabela [13, 3, 2, 8, 8, 20] jogos [13, 3, 2, 8, 8, 19] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Caldas tabela [13, 8, 4, 1, 25, 12] jogos [15, 9, 4, 2, 29, 14] — a tabela conta 13 jogos e as fontes trazem 15
 - tabela publicada x jogos — Segunda fase / -: Goiás tabela [13, 10, 0, 3, 38, 9] jogos [15, 12, 0, 3, 41, 10] — a tabela conta 13 jogos e as fontes trazem 15
 - tabela publicada x jogos — Segunda fase / -: Anapolina tabela [13, 9, 3, 1, 32, 14] jogos [15, 10, 4, 1, 38, 19] — a tabela conta 13 jogos e as fontes trazem 15
@@ -1433,7 +1441,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Final / -: Anapolina tabela [26, 17, 5, 4, 53, 27] jogos [32, 18, 8, 6, 63, 38] — a tabela conta 26 jogos e as fontes trazem 32
 - tabela publicada x jogos — Final / -: Anápolis tabela [26, 17, 3, 6, 56, 32] jogos [32, 18, 5, 9, 61, 40] — a tabela conta 26 jogos e as fontes trazem 32
 - tabela publicada x jogos — Final / -: Caldas tabela [26, 13, 9, 4, 51, 29] jogos [32, 14, 9, 9, 56, 40] — a tabela conta 26 jogos e as fontes trazem 32
-- tabela publicada x jogos — Final / -: Goiânia tabela [26, 13, 5, 8, 48, 39] jogos [30, 13, 7, 10, 57, 50] — a tabela conta 26 jogos e as fontes trazem 30
+- tabela publicada x jogos — Final / -: Goiânia tabela [26, 13, 5, 8, 48, 39] jogos [30, 13, 7, 10, 56, 50] — a tabela conta 26 jogos e as fontes trazem 30
 - tabela publicada x jogos — Final / -: Rioverdense tabela [26, 10, 4, 12, 34, 43] jogos [28, 11, 4, 13, 36, 45] — a tabela conta 26 jogos e as fontes trazem 28
 - tabela publicada x jogos — Final / -: Atlético-GO tabela [26, 7, 7, 12, 36, 48] jogos [28, 7, 7, 14, 37, 51] — a tabela conta 26 jogos e as fontes trazem 28
 - tabela publicada x jogos — Final / -: Minaçu tabela [26, 6, 9, 11, 34, 35] jogos [28, 7, 9, 12, 36, 40] — a tabela conta 26 jogos e as fontes trazem 28
@@ -1484,6 +1492,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Novo Horizonte None-None Goiás (2002-06-30)
 - Primeira fase: Anapolina -3 ponto(s) (tabela da página: 37 pontos com 12 V e 4 E; punição ou bônus)
 - Primeira fase: Santa Helena -1 ponto(s) (tabela da página: 19 pontos com 5 V e 5 E; punição ou bônus)
+- Primeira fase: Anapolina sem o ajuste de -3 (a classificação geral da página fecha sem ajuste e a página não o explica)
+- Primeira fase: Santa Helena sem o ajuste de -1 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2003
 

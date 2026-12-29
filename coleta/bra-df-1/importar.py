@@ -1359,6 +1359,9 @@ BONUS_MANUAL: dict[str, dict[tuple[str, str], int]] = {
     # 1989 (BRDF1-007): "Taguatinga ... 9 (+1 bp)", "Ceilândia ... 8 (+1 bp)", "Guará ... 2 (+1 bp)": os campeões dos turnos
     "1989": {("Fase final", "Taguatinga"): 1, ("Fase final", "Ceilândia"): 1, ("Fase final", "Guará"): 1},
 }
+# ajuste que a tabela da página dá sem nota e que outra fonte desmente (ou sem nota e sem 2ª fonte): temporada ->
+# {clube: motivo}; o ajuste sai (RC5-255, 256, 365)
+SEM_AJUSTE: dict[str, dict[str, str]] = {'2004': {'Sobradinho': 'a tabela do Grupo B da página dá 5 pontos com 0 V e 2 E (são 2); o Bola n@ Área dá 2 no grupo e 13 no total, sem bônus'}, '2007': {'Luziânia': 'a tabela da página dá 7 pontos com 2 V e 4 E (são 10); o Bola n@ Área dá 10 (14 J, 2-4-8), sem punição'}, '2002': {'Candango EC': 'a página não fala em pontos e não há 2ª fonte'}}
 OBS_EDICAO: dict[str, list[str]] = {
     "1989": ["nos três turnos, vitória no tempo normal vale 3 pontos; empate vai para os pênaltis, e o vencedor ganha 2 "
              "pontos e o perdedor 1 (página da RSSSF; a classificação e as tabelas do pacote contam 2 por vitória e 1 por "
@@ -1623,6 +1626,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for k in [k for k in ajustes_fase if nome(k[1]) in SEM_AJUSTE.get(str(ano), {})]:   # erro de conta da página
+        log.append(f"{ano}: {k[0]}: {nome(k[1])} sem o ajuste de {ajustes_fase.pop(k):+d} ({SEM_AJUSTE[str(ano)][nome(k[1])]})")
     for (fase, clube), v in BONUS_MANUAL.get(str(ano), {}).items():   # bônus que a tabela da página dá e o leitor não pega
         c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
         if c:

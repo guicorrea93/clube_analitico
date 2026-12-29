@@ -195,7 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021 a 2025: pontos corridos + mata-mata
 - 2026: pontos corridos + mata-mata + pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 1º Turno (65); 2º Turno (62); Fase única (48); Final (32); Primeira fase (19); 1º Turno - Final (17); 2º Turno - Final (17); 2º Turno - Semifinal (16); Fase final (15); 1º Turno - Semifinal (15); 3º Turno (12); Semifinal (12); Fase preliminar (10); Torneio de rebaixamento (6); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); Série B (3); Repescagem (2); Série B - Desempate do último lugar (1); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
+**Fases que aparecem** (número de temporadas): 1º Turno (65); 2º Turno (62); Fase única (48); Final (32); Primeira fase (19); 1º Turno - Final (17); 2º Turno - Final (17); 2º Turno - Semifinal (16); Fase final (15); 1º Turno - Semifinal (15); 3º Turno (12); Semifinal (12); Fase preliminar (10); Torneio de rebaixamento (7); Segunda fase (5); Taça Rio - Semifinal (4); Taça Rio - Final (4); Série B (3); Repescagem (2); Série B - Desempate do último lugar (1); 4º Turno (1); Desempate do vice (1); Terceira fase (1); Torneio extra (1); Quartas de final (1).
 
 **Observações das edições:**
 
@@ -236,7 +236,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: Vasco 2
 - 1994: Fluminense 1
 - 1997: Botafogo 4
-- 2004: Olaria -1
 - 2009: Vasco -6
 - 2010: Flamengo -2
 - 2015: Barra Mansa -15
@@ -499,7 +498,7 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 - **rj2012.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; torneios de consolação entre os turnos ficam de fora; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
 - **rj2013.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; torneios de consolação entre os turnos ficam de fora; turnos (Taça Guanabara e Taça Rio) nos títulos das fases
 - **rj2014.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio
-- **rj2015.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio
+- **rj2015.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; o desempate do rebaixamento é uma fase à parte
 - **rj2016.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; 2016: a 1ª fase (grupos A e B); 2016: a 2ª fase tem o grupo C (Taça Guanabara, os 8 de cima) e o grupo D (Taça Rio, os 8 de baixo); 2016: grupo C da 2ª fase; 2016: semifinal da Taça Rio (vaga na Série D); 2016: final da Taça Rio
 - **rj2017.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio
 - **rj2018.htm:** letras trocadas por "�" na página; data com o mês por extenso na frente do jogo; Fluminense de Nova Friburgo separado do Fluminense do Rio; turnos (Taça Guanabara e Taça Rio) nos títulos das fases

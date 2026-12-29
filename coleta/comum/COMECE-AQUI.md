@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
+Última atualização: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
 D-193 e D-194; seção 6, "Médios e baixos, lote 4"). Antes: 26/12/2026 (lote 3: RR, RO e PI, com a D-177 e a D-189). Antes: 26/12/2026 (lote 2: SE, DF e MS, e os novos da reconferência, RC5-283 a 292).
@@ -1345,6 +1346,22 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   do jogo (`rsssf_rj1.ler`); AM 2020 o 2º campeonato em 2021; RS 1979 `datas_corrigidas` também no ano do FN.
 - **Parecer de 29/12:** RN 1950 ABC +1 (`AJUSTE_MANUAL`, RC5-360) e RO 2003 CFA sem o -3 (`SEM_AJUSTE`, RC5-367). D-256:
   PI 2016 fica o 3-1 de campo, com a nota do TJD-PI.
+
+**Parte B (29/12)**
+- **Punições (`punicoes.py`):** o desconto escrito na página só vale para o clube que a linha cita (`_cita`, com o nome
+  ou a marca "*", "[" ou "+"); o bônus vale pela regra escrita na página (as regras são gerais: "winners get 1 bonus
+  point"); quando a classificação geral fecha sem ajuste, o desconto de fase sem explicação sai.
+- **`AJUSTE_MANUAL` e `SEM_AJUSTE`** também em DF (SEM), MS (SEM), SE, BA e RS (com a nota na edição).
+- **Rótulo do ajuste** nos 27 `pacote.py`: "bônus/desconto de N pontos (tabela ou nota da página)".
+- **W.O. com placar dado (D-59, leitor comum):** sem gols, vitória de quem ganhou, com o placar dado na nota; "(WO)" no
+  fim da linha também; o vencedor do "awarded 1-0 to X" é o nome logo depois do "to".
+- **Notas:** "points awarded to X in Sep 13" e "X fielded five irregular players" traduzidos (`observacao.py`); a nota da
+  prorrogação é refeita quando o placar é corrigido (`placares_corrigidos.py`).
+- **Rebaixamento:** a regra "os N últimos no geral" vai pela soma dos pontos (`rebaixamento.py`).
+- **A2 e Série C:** `ano_fim` pelo último jogo.
+- **Falta (parte C):** D-187, D-192, a cidade do Paraíso, RC5-014 e D-247 (RC5-260), o rótulo das tabelas repetidas
+  (BRDF1-013, BRMS1-007, BRRR1-007, BRRO1-010, RC5-242), RC5-146 (SP autores de ida e volta), RC5-142 (PR Toledo e
+  Maringá), BRAP1-011 (o jogo de 1975 do FN).
 
 ## 7. Decisões do Guilherme já tomadas
 

@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 114, de 1908 a 2026; sem nenhum jogo: 1910, 1915, 1916, 1918, 1919, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1936, 1940, 1941, 1943, 1944, 1945, 1948, 1949, 1950, 1951, 1954, 1955, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1971.
-- **Jogos:** 4664; **gols:** 13248; **gols com autor:** 3589 (27%); **cartões:** 0.
+- **Jogos:** 4664; **gols:** 13247; **gols com autor:** 3589 (27%); **cartões:** 0.
 - **Clubes:** 67; **artilheiros:** 74 temporadas com artilheiro (84 linhas, com empates).
-- **Classificação final:** 76 temporadas; **rodada a rodada:** 31 temporadas.
+- **Classificação final:** 76 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1713 linhas.
-- **No banco (`db/futebol.db`):** sim (114 edições, 4661 jogos).
+- **No banco (`db/futebol.db`):** sim (114 edições, 4664 jogos).
 - **Observação da competição:** 1ª divisão do Pará, de 1908 a 2026 (não houve campeonato em 1909, 1911, 1912, 1935 e 1946). Edições sem página da RSSSF e sem jogos no ogol entram só com campeão e vice.
 
 ## 2. Fontes e regras

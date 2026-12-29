@@ -2685,6 +2685,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Vasco x Flamengo 2004-02-14 -> 2004-02-15, RSSSF e Futebol Nacional (semifinal da Taça Guanabara em 15/02; BRARJ1-015))
 - 6 fases corrigidas (fases_corrigidas.csv, Futebol Nacional (semifinal da Taça Guanabara; BRARJ1-015))
 - 1º Turno / Grupo A: Olaria -1 ponto(s) (tabela da página: 1 pontos com 0 V e 2 E; punição ou bônus)
+- 1º Turno: Olaria sem o ajuste de -1 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2005
 
@@ -2828,7 +2829,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 2015
 
 - Primeira fase: Barra Mansa -15 ponto(s) (tabela da página: -6 pontos com 1 V e 6 E; punição ou bônus)
-- "Os dois últimos da 1ª Fase são rebaixad" na página, mas Tigres do Brasil joga a edição seguinte: não marcado
 - rebaixados pelo nome escrito no texto da página: Nova Iguaçu
 - rebaixados pela regra escrita na página (os últimos da classificação final): Barra Mansa
 

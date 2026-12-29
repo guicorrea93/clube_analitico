@@ -570,6 +570,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2002
 
 - Fase classificatória: Candango EC -2 ponto(s) (tabela da página: 38 pontos com 12 V e 4 E; punição ou bônus)
+- Fase classificatória: Candango EC sem o ajuste de -2 (a página não fala em pontos e não há 2ª fonte)
 
 ### 2003
 
@@ -583,6 +584,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Bandeirante-DF tabela [6, 1, 1, 4, 9, 13] jogos [6, 1, 1, 4, 7, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Brasiliense 2-0 Candango EC, ogol Candango EC 0-2 Brasiliense (2004-02-29); fica a RSSSF
 - 1º Turno / Grupo B: Sobradinho +3 ponto(s) (tabela da página: 5 pontos com 0 V e 2 E; punição ou bônus)
+- 1º Turno: Sobradinho sem o ajuste de +3 (a tabela do Grupo B da página dá 5 pontos com 0 V e 2 E (são 2); o Bola n@ Área dá 2 no grupo e 13 no total, sem bônus)
 
 ### 2005
 
@@ -607,6 +609,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - datas_corrigidas.csv: Ceilândia x Unaí EC achado pelo confronto e o placar (data no pacote 2007-04-21, na linha 2007-04-14) -> 2007-04-21
 - 4 datas corrigidas (datas_corrigidas.csv; ex.: Paranoá x Dom Pedro 2007-04-14 -> 2007-04-21, página da RSSSF ("Round 13 [Apr 21]") e Futebol Nacional (21/04/2007); o ogol dá 14/04, a data da rodada anterior)
 - Fase única: Luziânia -3 ponto(s) (tabela da página: 7 pontos com 2 V e 4 E; punição ou bônus)
+- Fase única: Luziânia sem o ajuste de -3 (a tabela da página dá 7 pontos com 2 V e 4 E (são 10); o Bola n@ Área dá 10 (14 J, 2-4-8), sem punição)
 
 ### 2008
 

@@ -44,7 +44,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1948 | RSSSF | 4 | 13 (0) | 61 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 6 | 10 (0) | 57 | 0 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 4 | 5 (0) | 19 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 10 | 18 (0) | 74 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 10 | 18 (0) | 73 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 10 | 18 (0) | 76 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1953 | RSSSF | 10 | 18 (0) | 93 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 19 (0) | 94 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -93,7 +93,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 138 (0) | 398 | 0 | 3 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 12 | 138 (0) | 397 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 66 (66) | 218 | 181 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -101,7 +101,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 134 (134) | 479 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 12 | 134 (134) | 476 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 2 / 2 | Avaí | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 2 / 2 | Chapecoense | RSSSF (classificação geral publicada) |
@@ -1753,6 +1753,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2000
 
+- tabela publicada x jogos — Primeira fase / -: Marcílio Dias tabela [11, 6, 2, 3, 23, 16] jogos [11, 6, 2, 3, 22, 16] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Fraiburgo tabela [11, 3, 2, 6, 11, 16] jogos [11, 3, 2, 6, 11, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Marcílio Dias tabela [22, 12, 5, 5, 45, 29] jogos [22, 12, 5, 5, 44, 29] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Segunda fase / -: Fraiburgo tabela [22, 9, 5, 8, 27, 31] jogos [22, 9, 5, 8, 27, 30] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brusque
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Chapecoense
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Criciúma
@@ -1966,10 +1970,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 20] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (0-3 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / -: Avaí tabela [11, 7, 3, 1, 31, 9] jogos [11, 7, 3, 1, 28, 9] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / -: Hermann Aichinger tabela [11, 3, 3, 5, 16, 21] jogos [11, 3, 3, 5, 16, 17] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Figueirense tabela [24, 15, 4, 5, 60, 34] jogos [24, 15, 4, 5, 61, 34] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Criciúma tabela [24, 15, 6, 3, 56, 30] jogos [24, 15, 6, 3, 56, 31] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Hermann Aichinger tabela [22, 6, 7, 9, 30, 38] jogos [22, 6, 7, 9, 30, 37] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (0-3 x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Avaí tabela [22, 14, 4, 4, 60, 20] jogos [22, 14, 4, 4, 57, 20] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase final / -: Hermann Aichinger tabela [22, 6, 7, 9, 30, 38] jogos [22, 6, 7, 9, 30, 34] — placar diverge entre RSSSF e ogol em Hermann Aichinger x Avaí (None-None x 0-2) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - mando invertido no ogol — RSSSF Marcílio Dias 1-5 Criciúma, ogol Criciúma 5-1 Marcílio Dias (2008-02-27); fica a RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
 - Primeira fase: Juventus Jaraguá -3 ponto(s) (tabela da página: 6 pontos com 2 V e 3 E; punição ou bônus)
@@ -2102,8 +2108,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em SECOND STAGE:: Internacional-SC 2-0 Avaí (2016-04-24)
 - jogo só no ogol, incluído em Final: Joinville 0-1 Chapecoense (2016-05-01)
 - jogo só no ogol, incluído em Final: Chapecoense 1-1 Joinville (2016-05-08)
-- "Os 2 últimos no geral são rebaixad" na página, mas Avaí joga a edição seguinte: não marcado
-- rebaixados pela regra escrita na página (os últimos da classificação final): Camboriú
+- rebaixados pela regra escrita na página (os últimos da classificação final): Camboriú, Guarani-SC
 
 ### 2017
 

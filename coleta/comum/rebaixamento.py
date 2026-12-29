@@ -186,6 +186,11 @@ def calcular(edicoes: dict, texto_de, marcas_de, nome, log: list[str], mesmo_jog
                     if len(marcas | explicitos) >= n_cai:   # a página já diz quem caiu
                         continue
                     candidatos = [f["clube"] for f in final[-n_cai:]]
+                    if re.search(r"(?i)\bno geral\b|\boverall\b|classifica[çc][ãa]o geral|somando", txt[ini:fim]):
+                        # "Os 2 últimos no geral são rebaixados" (SC 2016, RC5-281): os de menos pontos na soma, não os
+                        # últimos da classificação final, que vai pela fase alcançada e punha o Avaí em último
+                        ordem_pts = sorted(final, key=lambda f: (f.get("pts") or 0, (f.get("gp") or 0) - (f.get("gc") or 0)))
+                        candidatos = [f["clube"] for f in ordem_pts[:n_cai]]
                     destino = regra
                 prox = _clubes(seguinte) if seguinte is not None else None
                 for c in candidatos:

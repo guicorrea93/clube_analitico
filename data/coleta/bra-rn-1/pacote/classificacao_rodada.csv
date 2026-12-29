@@ -833,36 +833,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1981,2º Turno - Final,3,América-RN,2,5,3,2,1,0,6,3,meio
 1981,2º Turno - Final,3,Potyguar Seridoense,3,2,3,1,0,2,4,5,meio
 1981,2º Turno - Final,3,Riachuelo-RN,4,0,3,0,0,3,2,7,meio
-1982,3º Turno,1,América-RN,1,2,1,1,0,0,3,0,meio
-1982,3º Turno,1,Alecrim,2,2,1,1,0,0,4,2,meio
-1982,3º Turno,1,Baraúnas,3,1,1,0,1,0,1,1,meio
-1982,3º Turno,1,Potiguar,4,1,1,0,1,0,1,1,meio
-1982,3º Turno,1,ABC,5,0,1,0,0,1,2,4,meio
-1982,3º Turno,1,Potyguar Seridoense,6,0,1,0,0,1,0,3,meio
-1982,3º Turno,2,América-RN,1,4,2,2,0,0,5,1,meio
-1982,3º Turno,2,Alecrim,2,4,2,2,0,0,5,2,meio
-1982,3º Turno,2,Potiguar,3,1,2,0,1,1,2,3,meio
-1982,3º Turno,2,Baraúnas,4,1,2,0,1,1,1,2,meio
-1982,3º Turno,2,ABC,5,1,2,0,1,1,3,5,meio
-1982,3º Turno,2,Potyguar Seridoense,6,1,2,0,1,1,1,4,meio
-1982,3º Turno,3,América-RN,1,6,3,3,0,0,8,1,meio
-1982,3º Turno,3,Alecrim,2,4,3,2,0,1,5,5,meio
-1982,3º Turno,3,Potiguar,3,3,3,1,1,1,5,5,meio
-1982,3º Turno,3,ABC,4,3,3,1,1,1,5,6,meio
-1982,3º Turno,3,Baraúnas,5,1,3,0,1,2,2,4,meio
-1982,3º Turno,3,Potyguar Seridoense,6,1,3,0,1,2,3,7,meio
-1982,3º Turno,4,América-RN,1,8,4,4,0,0,10,2,meio
-1982,3º Turno,4,Alecrim,2,6,4,3,0,1,9,5,meio
-1982,3º Turno,4,ABC,3,5,4,2,1,1,10,8,meio
-1982,3º Turno,4,Potiguar,4,3,4,1,1,2,7,10,meio
-1982,3º Turno,4,Baraúnas,5,1,4,0,1,3,3,6,meio
-1982,3º Turno,4,Potyguar Seridoense,6,1,4,0,1,3,3,11,meio
-1982,3º Turno,5,América-RN,1,9,5,4,1,0,10,2,meio
-1982,3º Turno,5,Alecrim,2,8,5,4,0,1,13,8,meio
-1982,3º Turno,5,ABC,3,6,5,2,2,1,10,8,meio
-1982,3º Turno,5,Baraúnas,4,3,5,1,1,3,4,6,meio
-1982,3º Turno,5,Potiguar,5,3,5,1,1,3,10,14,meio
-1982,3º Turno,5,Potyguar Seridoense,6,1,5,0,1,4,3,12,meio
 1984,1º Turno - Segunda fase,1,ABC,1,2,1,1,0,0,2,0,meio
 1984,1º Turno - Segunda fase,1,América-RN,2,2,1,1,0,0,2,0,meio
 1984,1º Turno - Segunda fase,1,Alecrim,3,0,1,0,0,1,0,2,meio
@@ -995,30 +965,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1985,3º Turno - Segunda fase,3,América-RN,2,4,3,2,0,1,8,3,meio
 1985,3º Turno - Segunda fase,3,Baraúnas,3,1,3,0,1,2,1,6,meio
 1985,3º Turno - Segunda fase,3,ABC,4,1,3,0,1,2,0,5,meio
-1986,1º Turno - Segunda fase,1,América-RN,1,2,1,1,0,0,2,1,meio
-1986,1º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
-1986,1º Turno - Segunda fase,1,Alecrim,3,1,1,0,1,0,0,0,meio
-1986,1º Turno - Segunda fase,1,Potiguar,4,0,1,0,0,1,1,2,meio
-1986,1º Turno - Segunda fase,2,América-RN,1,3,2,1,1,0,2,1,meio
-1986,1º Turno - Segunda fase,2,Alecrim,2,3,2,1,1,0,1,0,meio
-1986,1º Turno - Segunda fase,2,ABC,3,2,2,0,2,0,0,0,meio
-1986,1º Turno - Segunda fase,2,Potiguar,4,0,2,0,0,2,1,3,meio
-1986,1º Turno - Segunda fase,3,América-RN,1,4,3,1,2,0,3,2,meio
-1986,1º Turno - Segunda fase,3,Alecrim,2,4,3,1,2,0,2,1,meio
-1986,1º Turno - Segunda fase,3,Potiguar,3,2,3,1,0,2,3,4,meio
-1986,1º Turno - Segunda fase,3,ABC,4,2,3,0,2,1,1,2,meio
-1986,1º Turno - Segunda fase,4,Alecrim,1,6,4,2,2,0,5,2,meio
-1986,1º Turno - Segunda fase,4,Potiguar,2,4,4,2,0,2,5,5,meio
-1986,1º Turno - Segunda fase,4,América-RN,3,4,4,1,2,1,4,5,meio
-1986,1º Turno - Segunda fase,4,ABC,4,2,4,0,2,2,2,4,meio
-1986,1º Turno - Segunda fase,5,América-RN,1,6,5,2,2,1,7,5,meio
-1986,1º Turno - Segunda fase,5,Alecrim,2,6,5,2,2,1,5,3,meio
-1986,1º Turno - Segunda fase,5,Potiguar,3,4,5,2,0,3,5,8,meio
-1986,1º Turno - Segunda fase,5,ABC,4,4,5,1,2,2,3,4,meio
-1986,1º Turno - Segunda fase,6,América-RN,1,8,6,3,2,1,8,5,meio
-1986,1º Turno - Segunda fase,6,Alecrim,2,8,6,3,2,1,7,4,meio
-1986,1º Turno - Segunda fase,6,Potiguar,3,4,6,2,0,4,6,10,meio
-1986,1º Turno - Segunda fase,6,ABC,4,4,6,1,2,3,3,5,meio
 1986,2º Turno - Segunda fase,1,Potiguar,1,2,1,1,0,0,2,0,meio
 1986,2º Turno - Segunda fase,1,ABC,2,1,1,0,1,0,0,0,meio
 1986,2º Turno - Segunda fase,1,Alecrim,3,1,1,0,1,0,0,0,meio

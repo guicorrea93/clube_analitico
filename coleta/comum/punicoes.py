@@ -43,6 +43,24 @@ def _texto(ano) -> str:
         return ""
 
 
+def _cita(texto: str, r: dict, padrao: re.Pattern) -> bool:
+    """O desconto (ou o bônus) escrito na página é deste clube? Uma linha do texto com o padrão e o nome do clube (ou a
+    marca da linha da tabela, "*" ou "[1]"). O texto de outro clube não vale (RC5-356: o "*Inter(sm) are punished with 5
+    pts reduced" de RS 1989 liberava o -1 do Passo Fundo; RC5-365: o "winner of each stage gets bonus points" de SE 2000)."""
+    nome = (r.get("nome") or "").strip()
+    nomes = [n.lower() for n in (nome, nome.split()[0] if nome else "") if len(n) >= 4]
+    obs = r.get("obs") or ""
+    for linha in texto.splitlines():
+        if not padrao.search(linha):
+            continue
+        baixa = linha.lower()
+        if any(n in baixa for n in nomes):
+            return True
+        if any(m in obs and linha.lstrip().startswith(m) for m in ("*", "[", "+")):
+            return True
+    return False
+
+
 def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome, log: list[str]) -> dict[tuple, int]:
     texto = None
     ultima: dict[tuple, tuple] = {}
@@ -51,6 +69,7 @@ def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome,
             ultima[(tb.fase, tb.grupo or "", frozenset(linhas))] = (tb, linhas, nome_id)
     saida: dict[tuple, int] = defaultdict(int)
     geral: dict[str, tuple] = {}
+    geral_fecha: dict[str, dict] = {}   # clube cuja linha da classificação geral fecha sem ajuste (RC5-363)
     camp_tudo = campanha(partidas)
     for (fase, grupo, _clubes), (tb, linhas, nome_id) in ultima.items():
         fecha = {p: sum(r["pts"] == p * r["v"] + r["e"] for r in tb.linhas) for p in (2, 3)}
@@ -73,6 +92,8 @@ def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome,
                                f"tabela ({d:+d}), fora da ordem da tabela (erro da página?): sem ajuste")
                     continue
                 dif.append((c, d, r))
+            elif c and not d and linhas.get(c) and linhas[c] == camp_tudo.get(c) and                     linhas[c][0] > (camp.get(c) or [0])[0]:
+                geral_fecha[c] = r
         if not dif:
             continue
         if len(dif) > max(2, len(tb.linhas) // 3):
@@ -92,7 +113,7 @@ def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome,
                 # só com o desconto ou o bônus escrito na página (RC5-270, revisão de 26/12: a "Final standings" de SP 2008
                 # repetia para o São Paulo os pontos da 1ª fase e somava os jogos da semifinal, e o -3 era falso; RS 2008,
                 # MG 2021 e GO 1971 iguais); sem o texto, ficam os ajustes das tabelas das fases
-                if (DESCONTO if d < 0 else BONUS).search(texto):
+                if (_cita(texto, r, DESCONTO) if d < 0 else BONUS.search(texto)):   # o desconto, só o escrito para o clube
                     geral[c] = (d, fase, r)
                 elif linhas[c] == camp_tudo.get(c):
                     log.append(f"{ano}: {fase}{' / ' + grupo if grupo else ''}: {nome(c)} com {r['pts']} pontos na "
@@ -106,7 +127,7 @@ def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome,
                 # os pontos ("* 6 points deducted"): vale a página
                 if texto is None:
                     texto = _texto(ano)
-                if (DESCONTO if d < 0 else BONUS).search(texto):
+                if (_cita(texto, r, DESCONTO) if d < 0 else BONUS.search(texto)):   # o desconto, só o escrito para o clube
                     saida[(fase, c)] += d
                     log.append(f"{ano}: {fase}{' / ' + grupo if grupo else ''}: {nome(c)} {d:+d} ponto(s) (tabela da "
                                f"página: {r['pts']} pontos com {r['v']} V e {r['e']} E; a página fala em pontos "
@@ -124,6 +145,17 @@ def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome,
             saida[(fase, c)] += d - nas_fases
             log.append(f"{ano}: classificação geral da página: {nome(c)} {d:+d} ponto(s) no total ({r['pts']} pontos com "
                        f"{r['v']} V e {r['e']} E){f'; nas fases, {nas_fases:+d}' if nas_fases else ''}")
+    # a classificação geral da página fecha sem ajuste (Pts = pv x V + E, com os jogos lidos): o ajuste de uma fase que a
+    # página não explica é erro de conta da tabela da fase (RC5-363: MA 2008 Sampaio Corrêa, PB 2016 Santa Cruz)
+    for c, r in geral_fecha.items():
+        for k in [k for k, v in saida.items() if k[1] == c and v < 0]:   # só os descontos: o bônus da fase decisiva (o
+            # campeão de turno) a geral muitas vezes não soma
+            if texto is None:
+                texto = _texto(ano)
+            if not _cita(texto, r, DESCONTO):
+                log.append(f"{ano}: {k[0]}: {nome(c)} sem o ajuste de {saida[k]:+d} (a classificação geral da página fecha "
+                           f"sem ajuste e a página não o explica)")
+                saida[k] = 0
     return {k: v for k, v in saida.items() if v}
 
 

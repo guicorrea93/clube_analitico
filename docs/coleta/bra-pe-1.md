@@ -89,7 +89,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1982 | RSSSF | 12 | 177 (0) | 499 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 11 | 166 (0) | 473 | 0 | 5 / 13 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 11 | 158 (0) | 415 | 0 | 9 / 3 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 11 | 158 (0) | 414 | 0 | 8 / 4 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 9 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -104,7 +104,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 137 (0) | 408 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 10 | 121 (121) | 363 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 10 | 121 (121) | 363 | 0 | 5 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 135 (124) | 377 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 92 (92) | 254 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 111 (111) | 363 | 10 | 2 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1413,6 +1413,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 1985
 
+- tabela publicada x jogos — 1º Turno - Desempate / Grupo B: Íbis tabela [4, 2, 1, 1, 2, 4] jogos [4, 2, 1, 1, 1, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno - Desempate / Grupo B: Ferroviário do Recife tabela [4, 0, 2, 2, 3, 5] jogos [4, 0, 2, 2, 3, 4] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / Grupo A: Central tabela [5, 3, 0, 2, 13, 8] jogos [5, 3, 0, 2, 13, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / Grupo B: Íbis tabela [4, 1, 1, 2, 5, 7] jogos [4, 1, 1, 2, 5, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno - Segunda fase / Grupo A: Atlético Caruaru tabela [5, 0, 0, 5, 2, 9] jogos [5, 0, 0, 5, 2, 8] — há jogo do clube sem conferência no ogol
@@ -1673,16 +1675,12 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2000
 
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [9, 7, 1, 1, 23, 11] jogos [10, 8, 1, 1, 26, 11] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Vitória das Tabocas tabela [9, 3, 1, 5, 13, 18] jogos [8, 2, 1, 5, 10, 18] — a tabela conta 9 jogos e as fontes trazem 8
-- tabela publicada x jogos — Segunda fase / -: Santa Cruz tabela [18, 10, 7, 1, 35, 19] jogos [19, 11, 7, 1, 38, 19] — a tabela conta 18 jogos e as fontes trazem 19
 - mando invertido no ogol — RSSSF Santo Amaro-PE 2-2 Sport, ogol Sport 2-2 Santo Amaro-PE (2000-04-22); fica a RSSSF
 - placar corrigido pelo ogol — Íbis x Central (2000-04-29): RSSSF 1-2, ogol 1-3; fica o do ogol, que fecha com a tabela publicada
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 6 jogos, com o Futebol Nacional dando a do ogol (ex.: Sport x Unibol Pernambuco, ogol 2000-03-03); fica a do ogol
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santo Amaro-PE 3-2 Sport: RSSSF 2000-03-01, ogol 2000-03-09; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Santo Amaro-PE 2-2 Náutico: RSSSF 2000-04-09, ogol 2000-04-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Porto-PE 0-0 Unibol Pernambuco: RSSSF 2000-04-22, ogol 2000-04-16; fica a da RSSSF
-- adversário diferente no ogol — RSSSF Ferroviário Serra Talhada 0-3 Santa Cruz, ogol Ferroviário Serra Talhada 0-3 Vitória das Tabocas (2000-04-23); fica a RSSSF
 - datas_corrigidas.csv: Porto-PE x Unibol Pernambuco achado pelo confronto e o placar (data no pacote 2000-04-22, na linha 2000-04-16) -> 2000-04-22
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Porto-PE x Unibol Pernambuco 2000-04-16 -> 2000-04-22, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - Segunda fase: Porto-PE com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
@@ -1770,6 +1768,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - placar diferente no ogol — Serrano-PE x Central (2004-03-28): RSSSF 0-0, ogol 0-2; fica o da RSSSF
 - Segunda fase: Sport -3 ponto(s) (tabela da página: 15 pontos com 5 V e 3 E; punição ou bônus)
 - Segunda fase: Central com 15 pontos na classificação geral (+3), mas a linha não fecha com os jogos lidos: sem ajuste
+- Segunda fase: Sport sem o ajuste de -3 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2005
 

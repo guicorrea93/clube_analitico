@@ -682,6 +682,96 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2000,Primeira fase,9,Unibol Pernambuco,8,7,9,0,7,2,11,13,meio
 2000,Primeira fase,9,Vitória das Tabocas,9,6,9,1,3,5,10,17,meio
 2000,Primeira fase,9,Íbis,10,6,9,1,3,5,11,21,meio
+2000,Segunda fase,1,Náutico,1,3,1,1,0,0,3,0,meio
+2000,Segunda fase,1,Vitória das Tabocas,2,3,1,1,0,0,2,1,meio
+2000,Segunda fase,1,Santa Cruz,3,3,1,1,0,0,1,0,meio
+2000,Segunda fase,1,Sport,4,3,1,1,0,0,1,0,meio
+2000,Segunda fase,1,Porto-PE,5,1,1,0,1,0,1,1,meio
+2000,Segunda fase,1,Santo Amaro-PE,6,1,1,0,1,0,1,1,meio
+2000,Segunda fase,1,Unibol Pernambuco,7,0,1,0,0,1,1,2,meio
+2000,Segunda fase,1,Central,8,0,1,0,0,1,0,1,meio
+2000,Segunda fase,1,Íbis,9,0,1,0,0,1,0,1,meio
+2000,Segunda fase,1,Ferroviário Serra Talhada,10,0,1,0,0,1,0,3,meio
+2000,Segunda fase,2,Sport,1,6,2,2,0,0,4,0,meio
+2000,Segunda fase,2,Santa Cruz,2,6,2,2,0,0,4,1,meio
+2000,Segunda fase,2,Náutico,3,4,2,1,1,0,5,2,meio
+2000,Segunda fase,2,Vitória das Tabocas,4,4,2,1,1,0,3,2,meio
+2000,Segunda fase,2,Santo Amaro-PE,5,2,2,0,2,0,3,3,meio
+2000,Segunda fase,2,Porto-PE,6,2,2,0,2,0,2,2,meio
+2000,Segunda fase,2,Íbis,7,1,2,0,1,1,1,2,meio
+2000,Segunda fase,2,Ferroviário Serra Talhada,8,1,2,0,1,1,1,4,meio
+2000,Segunda fase,2,Unibol Pernambuco,9,0,2,0,0,2,2,5,meio
+2000,Segunda fase,2,Central,10,0,2,0,0,2,0,4,meio
+2000,Segunda fase,3,Sport,1,9,3,3,0,0,7,0,meio
+2000,Segunda fase,3,Náutico,2,7,3,2,1,0,7,2,meio
+2000,Segunda fase,3,Santa Cruz,3,6,3,2,0,1,4,3,meio
+2000,Segunda fase,3,Porto-PE,4,5,3,1,2,0,4,2,meio
+2000,Segunda fase,3,Santo Amaro-PE,5,5,3,1,2,0,5,4,meio
+2000,Segunda fase,3,Vitória das Tabocas,6,4,3,1,1,1,3,4,meio
+2000,Segunda fase,3,Unibol Pernambuco,7,3,3,1,0,2,4,6,meio
+2000,Segunda fase,3,Íbis,8,1,3,0,1,2,2,4,meio
+2000,Segunda fase,3,Ferroviário Serra Talhada,9,1,3,0,1,2,1,7,meio
+2000,Segunda fase,3,Central,10,0,3,0,0,3,1,6,meio
+2000,Segunda fase,4,Sport,1,12,4,4,0,0,10,0,meio
+2000,Segunda fase,4,Náutico,2,8,4,2,2,0,10,5,meio
+2000,Segunda fase,4,Porto-PE,3,8,4,2,2,0,5,2,meio
+2000,Segunda fase,4,Vitória das Tabocas,4,7,4,2,1,1,6,4,meio
+2000,Segunda fase,4,Santa Cruz,5,7,4,2,1,1,7,6,meio
+2000,Segunda fase,4,Santo Amaro-PE,6,6,4,1,3,0,7,6,meio
+2000,Segunda fase,4,Unibol Pernambuco,7,3,4,1,0,3,4,9,meio
+2000,Segunda fase,4,Ferroviário Serra Talhada,8,2,4,0,2,2,3,9,meio
+2000,Segunda fase,4,Íbis,9,1,4,0,1,3,2,7,meio
+2000,Segunda fase,4,Central,10,0,4,0,0,4,1,7,meio
+2000,Segunda fase,5,Sport,1,13,5,4,1,0,12,2,meio
+2000,Segunda fase,5,Santa Cruz,2,10,5,3,1,1,14,7,meio
+2000,Segunda fase,5,Vitória das Tabocas,3,10,5,3,1,1,9,4,meio
+2000,Segunda fase,5,Náutico,4,9,5,2,3,0,11,6,meio
+2000,Segunda fase,5,Porto-PE,5,9,5,2,3,0,5,2,meio
+2000,Segunda fase,5,Santo Amaro-PE,6,7,5,1,4,0,9,8,meio
+2000,Segunda fase,5,Unibol Pernambuco,7,4,5,1,1,3,4,9,meio
+2000,Segunda fase,5,Ferroviário Serra Talhada,8,2,5,0,2,3,3,12,meio
+2000,Segunda fase,5,Central,9,1,5,0,1,4,2,8,meio
+2000,Segunda fase,5,Íbis,10,1,5,0,1,4,3,14,meio
+2000,Segunda fase,6,Sport,1,14,6,4,2,0,14,4,meio
+2000,Segunda fase,6,Santa Cruz,2,13,6,4,1,1,16,7,meio
+2000,Segunda fase,6,Náutico,3,12,6,3,3,0,14,6,meio
+2000,Segunda fase,6,Vitória das Tabocas,4,10,6,3,1,2,11,9,meio
+2000,Segunda fase,6,Santo Amaro-PE,5,10,6,2,4,0,14,10,meio
+2000,Segunda fase,6,Porto-PE,6,10,6,2,4,0,7,4,meio
+2000,Segunda fase,6,Central,7,4,6,1,1,4,5,9,meio
+2000,Segunda fase,6,Unibol Pernambuco,8,4,6,1,1,4,4,12,meio
+2000,Segunda fase,6,Ferroviário Serra Talhada,9,2,6,0,2,4,3,14,meio
+2000,Segunda fase,6,Íbis,10,1,6,0,1,5,4,17,meio
+2000,Segunda fase,7,Sport,1,17,7,5,2,0,18,5,meio
+2000,Segunda fase,7,Santa Cruz,2,16,7,5,1,1,18,8,meio
+2000,Segunda fase,7,Náutico,3,15,7,4,3,0,16,6,meio
+2000,Segunda fase,7,Vitória das Tabocas,4,10,7,3,1,3,12,13,meio
+2000,Segunda fase,7,Santo Amaro-PE,5,10,7,2,4,1,15,12,meio
+2000,Segunda fase,7,Porto-PE,6,10,7,2,4,1,7,6,meio
+2000,Segunda fase,7,Central,7,7,7,2,1,4,7,10,meio
+2000,Segunda fase,7,Unibol Pernambuco,8,7,7,2,1,4,6,12,meio
+2000,Segunda fase,7,Ferroviário Serra Talhada,9,2,7,0,2,5,4,16,meio
+2000,Segunda fase,7,Íbis,10,1,7,0,1,6,4,19,meio
+2000,Segunda fase,8,Santa Cruz,1,19,8,6,1,1,20,9,meio
+2000,Segunda fase,8,Náutico,2,18,8,5,3,0,18,7,meio
+2000,Segunda fase,8,Sport,3,17,8,5,2,1,19,7,meio
+2000,Segunda fase,8,Vitória das Tabocas,4,10,8,3,1,4,13,15,meio
+2000,Segunda fase,8,Central,5,10,8,3,1,4,9,11,meio
+2000,Segunda fase,8,Unibol Pernambuco,6,10,8,3,1,4,7,12,meio
+2000,Segunda fase,8,Santo Amaro-PE,7,10,8,2,4,2,16,14,meio
+2000,Segunda fase,8,Porto-PE,8,10,8,2,4,2,8,10,meio
+2000,Segunda fase,8,Íbis,9,4,8,1,1,6,8,20,meio
+2000,Segunda fase,8,Ferroviário Serra Talhada,10,2,8,0,2,6,4,17,meio
+2000,Segunda fase,9,Santa Cruz,1,22,9,7,1,1,23,11,meio
+2000,Segunda fase,9,Náutico,2,19,9,5,4,0,19,8,meio
+2000,Segunda fase,9,Sport,3,17,9,5,2,2,21,10,meio
+2000,Segunda fase,9,Central,4,13,9,4,1,4,12,11,meio
+2000,Segunda fase,9,Unibol Pernambuco,5,13,9,4,1,4,10,13,meio
+2000,Segunda fase,9,Porto-PE,6,11,9,2,5,2,9,11,meio
+2000,Segunda fase,9,Vitória das Tabocas,7,10,9,3,1,5,13,18,meio
+2000,Segunda fase,9,Santo Amaro-PE,8,10,9,2,4,3,17,17,meio
+2000,Segunda fase,9,Íbis,9,5,9,1,2,6,9,21,meio
+2000,Segunda fase,9,Ferroviário Serra Talhada,10,3,9,0,3,6,5,18,meio
 2000,Terceira fase,1,Sport,1,3,1,1,0,0,3,1,meio
 2000,Terceira fase,1,Santa Cruz,2,3,1,1,0,0,2,1,meio
 2000,Terceira fase,1,Náutico,3,1,1,0,1,0,1,1,meio

@@ -105,7 +105,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 193 | 141 | 3 / 1 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 105 (105) | 294 | 78 | 3 / 0 | Moto Club | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 10 | 104 (104) | 290 | 228 | 3 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 10 | 105 (105) | 266 | 257 | 1 / 3 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 104 (104) | 264 | 257 | 2 / 2 | Moto Club | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 66 (66) | 173 | 173 | 0 / 7 | JV Lideral | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 9 | 72 (72) | 203 | 171 | 0 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | ogol | 10 | 73 (73) | 253 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1039,13 +1039,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- tabela publicada x jogos — Segunda fase / -: Imperatriz tabela [9, 2, 5, 2, 14, 14] jogos [10, 2, 6, 2, 15, 15] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — Segunda fase / -: Luminense tabela [9, 2, 4, 3, 11, 14] jogos [9, 2, 4, 3, 11, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Chapadinha tabela [9, 2, 3, 4, 8, 13] jogos [10, 2, 4, 4, 9, 14] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — Segunda fase / -: Maranhão tabela [9, 2, 2, 5, 10, 13] jogos [9, 2, 2, 5, 10, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Imperatriz tabela [9, 2, 5, 2, 14, 14] jogos [10, 2, 6, 2, 15, 15] — a tabela conta 9 jogos e as fontes trazem 10
-- tabela publicada x jogos — Segunda fase / -: Chapadinha tabela [9, 2, 3, 4, 8, 13] jogos [10, 2, 4, 4, 9, 14] — a tabela conta 9 jogos e as fontes trazem 10
 - tabela publicada x jogos — Fase final / -: Moto Club tabela [24, 13, 8, 3, 41, 19] jogos [24, 13, 8, 3, 40, 19] — há jogo do clube sem conferência no ogol
+- jogo do ogol ignorado — repete o Chapadinha 1-1 Imperatriz de 18/09 (FN e Bola: um jogo só)
 - mando invertido no ogol — RSSSF Imperatriz 1-1 Itinga, ogol Itinga 1-1 Imperatriz (2008-05-22); fica a RSSSF
 - mando invertido no ogol — RSSSF Nacional-MA 1-1 Moto Club, ogol Moto Club 1-1 Nacional-MA (2008-08-10); fica a RSSSF
 - mando invertido no ogol — RSSSF Itinga 2-1 Imperatriz, ogol Imperatriz 1-2 Itinga (2008-08-17); fica a RSSSF
@@ -1058,8 +1055,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional-MA 1-0 Bacabal: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Moto Club 1-1 Maranhão: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Imperatriz 2-3 São José-MA: RSSSF 2008-09-28, ogol 2008-09-21; fica a da RSSSF
-- jogo só no ogol, incluído em SECOND STAGE:: Chapadinha 1-1 Imperatriz (2008-09-28)
 - Segunda fase: Sampaio Corrêa -1 ponto(s) (tabela da página: 14 pontos com 4 V e 3 E; punição ou bônus)
+- Segunda fase: Sampaio Corrêa sem o ajuste de -1 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2009
 
@@ -1201,9 +1198,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santa Quitéria  Nhozinho Santos
 - Santa Quitéria  Nhozinho Santos — casado pelo nome com o clube do calendário do ogol deste ano (Luminense)
 - placar corrigido pelo ogol — Moto Club x Viana (2012-03-01): RSSSF 2-2, ogol 3-3; fica o do ogol, que fecha com a tabela publicada
-- classificação geral da página: São José-MA -3 ponto(s) no total (24 pontos com 6 V e 9 E)
+- Fase final: São José-MA com 24 pontos na classificação geral (-3), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Cordino com 18 pontos na classificação geral (-6), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Moto Club com 16 pontos na classificação geral (-6), sem desconto nem bônus escrito na página: sem ajuste
+- classificação geral da página: São José-MA -3 ponto(s) no total (23 pontos com 6 V e 8 E)
 - classificação geral da página: Moto Club -6 ponto(s) no total (16 pontos com 5 V e 7 E)
-- classificação geral da página: Cordino -6 ponto(s) no total (18 pontos com 5 V e 9 E)
+- classificação geral da página: Cordino -6 ponto(s) no total (14 pontos com 4 V e 8 E)
 - classificação geral da página: Sabiá -3 ponto(s) no total (14 pontos com 4 V e 5 E)
 
 ### 2013

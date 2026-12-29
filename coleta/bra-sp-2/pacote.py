@@ -21,6 +21,14 @@ from rsssf_sp2 import rsssf
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
 
+
+def _ano_fim(ano, ps) -> int:
+    """Ano do último jogo da edição, até o ano seguinte (a edição que termina em janeiro ou fevereiro; RC5-359, como nos
+    estaduais desde o BRMA1-012); sem jogos com data, o ano da temporada."""
+    a0 = int(str(ano)[:4])
+    anos = [int(p.data[:4]) for p in ps if (p.data or "")[:4].isdigit()]
+    return max([a for a in anos if a0 <= a <= a0 + 1] or [a0])
+
 def observacao(texto: str) -> str:
     """Nota da página em português: a tradução comum (coleta/comum/observacao.py) e as notas de tribunal, W.O. e jogo
     adiado das páginas da A2."""
@@ -225,7 +233,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                                 or any(getattr(tb, "fonte", "").startswith("Wikipédia") for tb, _, _ in e["tabs"]))) if ok)
         obs = e.get("obs", [])
         fmt = e.get("formato") or formato(desenho) + (" (jogos incompletos)" if str(ano) in FORMATO_INCOMPLETO else "")
-        linhas_e.append([str(ano), int(str(ano)[:4]), int(str(ano)[:4]), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
+        linhas_e.append([str(ano), int(str(ano)[:4]), _ano_fim(ano, ps), NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes, pontos_vitoria(ano),
                          fmt, nome(campeao) if campeao else "", vice, fontes, "; ".join(obs)])
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)
         conf = e["conf"]

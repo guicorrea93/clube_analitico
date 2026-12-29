@@ -170,7 +170,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934-0010,1934,Fase única,,,1934-07-15,,Cabo Branco,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1934-0011,1934,Fase única,,,1934-07-29,,Botafogo-PB,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
 1934-0012,1934,Fase única,,,1934-08-12,,Sol Levante,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.; Cabo Branco won; interrupted with 8' left, Cabo Branco was winning (the table counts it"
-1934-0013,1934,Fase única,,,1934-08-19,,Botafogo-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; Pitaguares won the points as Botafogo fielded an irregular player
+1934-0013,1934,Fase única,,,1934-08-19,,Botafogo-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pitaguares; o Pitaguares won the points as Botafogo escalou um jogador irregular
 1934-0014,1934,Fase única,,,1934-08-26,,Cabo Branco,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cabo Branco; Cabo Branco won the points as Botafogo withdrew the league early in the week
 1935-0001,1935,Fase única,,,1935-04-28,,Pitaguares,Internacional (João Pessoa),1,3,,,,,,,RSSSF Brasil,,,
 1935-0002,1935,Fase única,,,1935-05-12,,Palmeiras-PB,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
@@ -431,7 +431,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1944-0007,1944,1º Turno,,,1944-05-28,,Felipeia,Treze,0,4,,,,,,,RSSSF Brasil,,,
 1944-0008,1944,1º Turno,,,1944-06-04,,Botafogo-PB,Palmeiras-PB,9,1,,,,,,,RSSSF Brasil,,,
 1944-0009,1944,1º Turno,,,1944-06-11,,Treze,Industrial,1,0,,,,,,,RSSSF Brasil,,,
-1944-0010,1944,1º Turno,,,1944-06-11,,Palmeiras-PB,Felipeia,0,1,,,awd,,,,RSSSF Brasil,,,originally 1-2 but awarded 1-0 to Palmeiras because Felipeia fielded irregular players
+1944-0010,1944,1º Turno,,,1944-06-11,,Palmeiras-PB,Felipeia,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; originally 1-2 but awarded 1-0 to Palmeiras because Felipeia fielded irregular players
 1944-0011,1944,1º Turno,,,1944-06-18,,Botafogo-PB,Dolaport,4,1,,,,,,,RSSSF Brasil,,,
 1944-0012,1944,1º Turno,,,1944-06-25,,Dolaport,Industrial,5,1,,,,,,,RSSSF Brasil,,,
 1944-0013,1944,1º Turno,,,1944-06-25,,Treze,19 de Março,5,0,,,,,,,RSSSF Brasil,,,
@@ -614,7 +614,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1953-0010,1953,Fase única,,,1953-10-25,,Treze,Red Cross,6,1,,,,,,,RSSSF Brasil,,,
 1953-0011,1953,Fase única,,,1953-11-01,,Auto Esporte,União-PB,1,3,,,,,,,RSSSF Brasil,,,
 1953-0012,1953,Fase única,,,1953-11-05,,Red Cross,Botafogo-PB,0,4,,,,,,,RSSSF Brasil,,,
-1953-0013,1953,Fase única,,,1953-11-08,,União-PB,Treze,0,1,,,awd,,,,RSSSF Brasil,,,"originally 2-2 but Treze won the points, awarded 0-1"
+1953-0013,1953,Fase única,,,1953-11-08,,União-PB,Treze,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Treze; originally 2-2 but Treze won the points, awarded 0-1"
 1953-0014,1953,Fase única,,,1953-11-12,,Auto Esporte,Red Cross,4,4,,,,,,,RSSSF Brasil,,,
 1953-0015,1953,Fase única,,,1953-11-15,,Treze,Botafogo-PB,1,1,,,,,,,RSSSF Brasil,,,
 1953-0016,1953,Fase única,,,1953-11-15,,Red Cross,União-PB,0,2,,,,,,,RSSSF Brasil,,,
@@ -2321,7 +2321,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1980-0037,1980,1º Turno - Fase final,,1,1980-08-20,,Campinense,Botafogo-PB,3,2,,,,,,,RSSSF Brasil,,,
 1980-0038,1980,1º Turno - Fase final,,1,1980-08-20,,Nacional-PB,Treze,1,0,,,,,,,RSSSF Brasil,,,
 1980-0039,1980,1º Turno - Fase final,,2,1980-08-24,,Campinense,Nacional-PB,1,0,,,,,,,RSSSF Brasil,,,
-1980-0040,1980,1º Turno - Fase final,,2,1980-08-24,,Botafogo-PB,Treze,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 0-0)
+1980-0040,1980,1º Turno - Fase final,,2,1980-08-24,,Botafogo-PB,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Botafogo-PB; resultado 1-0 dado no tribunal (o jogo terminou 0-0)
 1980-0041,1980,1º Turno - Fase final,,3,1980-08-28,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
 1980-0042,1980,1º Turno - Fase final,,3,1980-08-28,,Nacional-PB,Botafogo-PB,0,0,,,,,,,RSSSF Brasil,,,
 1980-0043,1980,1º Turno - Fase final,,4,1980-08-31,,Botafogo-PB,Campinense,1,0,,,,,,,RSSSF Brasil,,,
@@ -2922,9 +2922,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-0218,1983,2º Turno - Fase final,,10,1983-11-27,,Botafogo-PB,Nacional-PB,2,0,,,,,,,RSSSF Brasil,,,
 1983-0219,1983,2º Turno - Fase final,,10,1983-11-30,,Nacional-PB,Guarabira EC,1,0,,,,,,,RSSSF Brasil,,,
 1983-0220,1983,2º Turno - Final,,,1983-12-04,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
-1983-0221,1983,2º Turno - Final,,,1983-12-08,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
-1983-0222,1983,2º Turno - Final,,,1983-12-11,,Treze,Campinense,2,0,,,,,,,RSSSF Brasil,,,
-1983-0223,1983,2º Turno - Final,,,1983-12-18,,Campinense,Treze,1,2,,,,,,,RSSSF Brasil,,,
+1983-0221,1983,Final,,,1983-12-08,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,
+1983-0222,1983,Final,,,1983-12-11,,Treze,Campinense,2,0,,,,,,,RSSSF Brasil,,,
+1983-0223,1983,Final,,,1983-12-18,,Campinense,Treze,1,2,,,,,,,RSSSF Brasil,,,
 1984-0001,1984,1º Turno,,,1984-04-29,,Botafogo-PB,Santa Cruz-PB,1,0,,,,,,,RSSSF Brasil,,,
 1984-0002,1984,1º Turno,,,1984-04-29,,Guarabira EC,Nacional-PB,0,0,,,,,,,RSSSF Brasil,,,
 1984-0003,1984,1º Turno,,,1984-04-29,,Auto Esporte,Nacional de Cabedelo,0,0,,,,,,,RSSSF Brasil,,,
@@ -4817,7 +4817,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0129,1995,2º Turno,,10,1995-07-02,,Auto Esporte,Santa Cruz-PB,1,2,,,,,,,RSSSF Brasil,,,
 1995-0130,1995,2º Turno,,10,1995-07-02,,Campinense,Vila Branca,0,0,,,,,,,RSSSF Brasil,,,
 1995-0131,1995,2º Turno,,10,1995-07-02,,Sousa,Atlético-PB,3,1,,,,,,,RSSSF Brasil,,,
-1995-0132,1995,2º Turno,,10,1995-07-02,,Nacional-PB,Sociedade,1,0,,,awd,,,,RSSSF Brasil,,,awarded 1-0 since Sociedade abandoned the match
+1995-0132,1995,2º Turno,,10,1995-07-02,,Nacional-PB,Sociedade,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Nacional-PB; awarded 1-0 since Sociedade abandoned the match
 1995-0133,1995,2º Turno - Fase final,,1,1995-07-09,,Botafogo-PB,Nacional-PB,0,1,,,,,,,RSSSF Brasil,,,
 1995-0134,1995,2º Turno - Fase final,,1,1995-07-09,,Esporte de Patos,Santa Cruz-PB,0,1,,,,,,,RSSSF Brasil,,,
 1995-0135,1995,2º Turno - Fase final,,2,1995-07-12,,Santa Cruz-PB,Botafogo-PB,3,2,,,,,,,RSSSF Brasil,,,
@@ -4884,7 +4884,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0040,1996,1º Turno,,7,1996-04-10,,Atalaia,Sousa,0,0,,,,,,,RSSSF Brasil,,,
 1996-0041,1996,1º Turno,,7,1996-04-10,,Socremo,Vila Branca,2,0,,,,,,,RSSSF Brasil,,,
 1996-0042,1996,1º Turno,,7,1996-04-11,,Confiança-PB,Guarabira EC,2,1,,,,,,,RSSSF Brasil,,,
-1996-0043,1996,1º Turno,,8,1996-04-14,,Botafogo-PB,Atalaia,1,0,,,awd,,,,RSSSF Brasil,,,"awarded 1-0, since at 50' Atalaia had 5  Conceição     1-0  Auto Esporte   players sent off"
+1996-0043,1996,1º Turno,,8,1996-04-14,,Botafogo-PB,Atalaia,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Botafogo-PB; awarded 1-0, since at 50' Atalaia had 5  Conceição     1-0  Auto Esporte   players sent off"
 1996-0044,1996,1º Turno,,8,1996-04-14,,Confiança-PB,Ouro Velho,2,0,,,,,,,RSSSF Brasil,,,
 1996-0045,1996,1º Turno,,8,1996-04-14,,Guarabira EC,Vila Branca,0,1,,,,,,,RSSSF Brasil,,,
 1996-0046,1996,1º Turno,,8,1996-04-14,,Atlético-PB,Treze,0,0,,,,,,,RSSSF Brasil,,,

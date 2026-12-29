@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 73, de 1946 a 2026; sem nenhum jogo: 1946, 1948, 1949, 1950, 1951, 1952, 1955, 1956, 1960, 1962, 1963, 1964, 1965, 1967, 1968, 1969, 1975, 1976, 1979, 1980, 1982, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994.
-- **Jogos:** 1011; **gols:** 3643; **gols com autor:** 1803 (49%); **cartões:** 0.
+- **Jogos:** 1011; **gols:** 3642; **gols com autor:** 1803 (50%); **cartões:** 0.
 - **Clubes:** 15; **artilheiros:** 32 temporadas com artilheiro (45 linhas, com empates).
 - **Classificação final:** 44 temporadas; **rodada a rodada:** 19 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 423 linhas.

@@ -4130,3 +4130,47 @@ Fluminense de Feira, PR 1935 Nacional x Ferroviário e x Britânia (a classifica
 **Mudam:** RN, RO, SP, RJ, RS, BA, PR, AL, AM, MG, PB, MA, PE, A2 e Copa. Teste de carga: OK nas 27.
 
 **Agente 1:** recarregar RN, RO, SP, RJ, RS, BA, PR, AL, AM, MG, PB, MA, PE, A2 e Copa (depois da reconferência).
+
+## Parecer da revisão de 29/12 e resto do recado de 26/12 (Brasil): parte B — 29/12/2026
+
+Os itens novos do parecer de 29/12 (RC5-355 a 371 e os reabertos) e o resto do recado de 26/12 que não é das datas
+(parte A, a8310fbb2) nem do código e do cadastro comuns (parte C, a seguir). Nenhum campeão ou vice muda.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-356 (RS 1989) | feito | leitor comum (`punicoes._cita`): o desconto escrito na página só vale para o clube que a linha cita (o "*Inter/SM are punished" liberava o -1 do Passo Fundo). Passo Fundo sem o -1; `AJUSTE_MANUAL` Inter de Santa Maria -5, Aimoré +2 e Esportivo +1 (a nota "**Aimoré have 2 pts of bonification and Esportivo 1 pt"), com a nota na edição |
+| RC5-363 (MA 2008, PB 2016) | feito | leitor comum: quando a classificação geral da página fecha sem ajuste, o desconto de uma fase que a página não explica sai (Sampaio Corrêa 48, Santa Cruz-PB 18). Pela mesma regra saem também CE 1994 América -1, GO 1976 Goiânia -1, GO 2002 Anapolina -3 e Santa Helena -1, MS 2003 Pantanal -3, PE 2004 Sport -3, PR 1972 Colorado -1, RJ 2004 Olaria -1, RS 1996 Veranópolis -1 e RS 2003 Palmeirense -2 (conferir) |
+| RC5-365 (SE) | feito | sem ajuste em 1975 Confiança e 2000 Coritiba (`SEM_AJUSTE`) e 1997 Vasco (pela regra acima); `AJUSTE_MANUAL` 1997 fase final Confiança +5, Itabaiana +1 e Sergipe +1 e 1998 Lagartense +2, com a nota da página |
+| RC5-355 (BA 1951) | feito | Guarany -2 no 2º turno (`AJUSTE_MANUAL`), com a nota (as duas tabelas da página) |
+| RC5-255 (DF) | feito | sem ajuste em 2004 Sobradinho (8º; Unaí 6º, Luziânia 7º), 2007 Luziânia e 2002 Candango (`SEM_AJUSTE`) |
+| RC5-256 (MS) | feito | sem ajuste em 2002 Ponta Porã, 2008 Misto e 2001 Moreninhas (`SEM_AJUSTE`) e 2021 Costa Rica (pela regra do RC5-270); o 2002 Moreninhas +1 fica (o Bola confirma) |
+| RC5-259, 271, 294 | feito | a observação do ajuste diz "bônus de N pontos" ou "desconto de N pontos" "(tabela ou nota da página)", nos 27 estaduais (nas Séries C e D e na Copa o ajuste é da Wikipédia e fica "punição de pontos (Wikipédia)") |
+| RC5-358, 361 (PR, PB, RN) | feito | leitor comum: o W.O. com o placar dado ("awarded 1-0", "(awd 1-0)", "(WO)") fica sem gols, vitória de quem ganhou, com o placar dado na nota (D-59), nos 25 estaduais que usam a leitura comum dos resultados |
+| RC5-362 (PB 1944) | feito | Palmeiras-PB vence o W.O. ("awarded 1-0 to Palmeiras because Felipeia..."): o vencedor é o nome logo depois do "to" |
+| RC5-360, 367 | feitos na parte A (a8310fbb2) | |
+| RC5-368 (PI 1961) | feito | "pontos dados ao Rio Negro em 13/09; o Caiçara escalou cinco jogadores irregulares" (tradução no `observacao.py`) |
+| RC5-369 (PI 2009) | feito | "90 minutos: 2-1 (a página dá 1-2); prorrogação: 0-1" (`placares_corrigidos` refaz a nota da prorrogação) |
+| RC5-364 (MA 2001-2002) | feito | as letras perdidas com uma só leitura (Adão, Cláudio, Cícero, João, Júnior Negão, Luís, Fábio, André e outros); e um defeito antigo: "São Luãs" e "São Josã" (o grupo de 1996) viram "São Luís" e "São José" |
+| RC5-295 (MA 2008) | feito | sai o Chapadinha 1-1 Imperatriz de 28/09, só do ogol (`OGOL_IGNORAR`) |
+| RC5-357 (MT 1997) | não feito | sem 2ª fonte (o FN de 1997 não tem jogos no arquivo da revisão): nota na edição com as duas datas da página |
+| RC5-370 (ES) | feito | o Santos de Aribiri volta a ter "rsssf:Santos de Aribiri:1963" (o nome do pódio entra sempre) |
+| RC5-371 (AP) | feito | o pódio das 8 edições da D-194 diz "vice pela Wikipédia e pelo Bola n@ Área (D-194 A)" |
+| RC5-366 (SE 1954) | feito | grupos "Divisão Principal - 1º turno", "- 1º turno - Desempate", "- 2º turno", "- 2º turno - Desempate" e "- Final" (a tabela do 2º turno sem a coluna de gols virava título de fase) |
+| RC5-359 | feito | `ano_fim` pelo último jogo na A2 (17 edições) e na Série C (1987 Branco) |
+| RC5-274 (PE 2000) | feito | Ferroviário 0-3 Vitória das Tabocas na rodada 5 (correção da página, como o ogol) |
+| RC5-297 (PB 1983) | feito | os 3 jogos de dezembro na fase "Final" |
+| RC5-282 (RJ 2015) | feito | o "Desempate - Descenso" é o torneio de rebaixamento: Nova Iguaçu e Boavista no fim da classificação |
+| RC5-281 (SC 2016) | feito | leitor comum (`rebaixamento`): a regra "os 2 últimos no geral" vai pela soma dos pontos: Camboriú e Guarani-SC rebaixados |
+| RC5-254 (DF) | feito | artilheiros 1971 Dinarte 8, 1972 Celino 8, 1973 Humberto 12, 1974 Nemias e Boy 6 e 1975 Lucas 11 (a seção da página e o FN) |
+| RC5-286 (RN 1943) | feito | o Alecrim 2-8 ABC anulado e não refeito entra como vitória sem gols do ABC (a tabela da página a conta: ABC 10 J) |
+| BRES1-005 | feito | mais 14 datas (2009 nove, 2013 três, 2005 duas) pelo FN, o Bola e o ogol |
+| BRAP1-005 | feito | as 4 que faltavam (2007, 2008 e 2011 duas) pelo FN e o Bola |
+| BRRN1-009 (RN 2004) | não feito | América 5-0 Coríntians fica: a página dá os autores dos 5 gols (a mesma regra dos outros: decide o Guilherme, se quiser) |
+| D-256 (PI 2016) | como está | o 3-1 de campo, a nota do TJD-PI e o -3 do Altos |
+
+Também da parte A: a D-246 pôs a nota "data incerta" em jogos do AC, GO, PA e da Série C (só a nota).
+
+**Mudam:** os 27 estaduais (o rótulo do ajuste e o W.O. sem gols em quase todos; o resto acima), a A2 e a Série C. A Série D
+e a Copa do Brasil rodadas de novo: iguais. Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar os 27 estaduais, a A2 e a Série C (depois da reconferência).

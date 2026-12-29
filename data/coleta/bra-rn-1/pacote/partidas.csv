@@ -167,22 +167,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1943-0012,1943,1º Turno,,,1943-08-08,,América-RN,Santa Cruz Esporte e Cultura,4,4,,,,,,,RSSSF Brasil,,,
 1943-0013,1943,1º Turno,,,1943-08-22,,Atlético Potiguar,América-RN,1,5,,,,,,,RSSSF Brasil,,,
 1943-0014,1943,1º Turno,,,1943-08-23,,ABC,Santa Cruz Esporte e Cultura,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 0-0; Santa Cruz won the points because ABC fielded irregular players
-1943-0015,1943,2º Turno,,,1943-11-07,,Santa Cruz Esporte e Cultura,Alecrim,5,1,,,,,,,RSSSF Brasil,,,
-1943-0016,1943,2º Turno,,,1943-11-14,,Baependi-RN,América-RN,2,3,,,,,,,RSSSF Brasil,,,
-1943-0017,1943,2º Turno,,,1943-11-21,,Santa Cruz Esporte e Cultura,ABC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do ABC; pontos dados fora de campo; placar de campo 8-2; ABC won the points because Santa Cruz fielded irregular players
-1943-0018,1943,2º Turno,,,1943-11-21,,Alecrim,Baependi-RN,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 0-0; Baependi lost all points due to fielding untransfered players
-1943-0019,1943,2º Turno,,,1943-11-28,,América-RN,Atlético Potiguar,4,3,,,,,,,RSSSF Brasil,,,
-1943-0020,1943,2º Turno,,,1943-11-28,,Baependi-RN,Santa Cruz Esporte e Cultura,2,3,,,,,,,RSSSF Brasil,,,
-1943-0021,1943,2º Turno,,,1943-12-05,,América-RN,ABC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 1-5; América won the points because ABC fielded irregular players
-1943-0022,1943,2º Turno,,,1943-12-05,,Atlético Potiguar,Baependi-RN,5,0,,,,,,,RSSSF Brasil,,,Both teams lost the points due to fielding irregular players
-1943-0023,1943,2º Turno,,,1943-12-12,,ABC,Alecrim,5,1,,,,,,,RSSSF Brasil,,,
-1943-0024,1943,2º Turno,,,1943-12-12,,Santa Cruz Esporte e Cultura,Atlético Potiguar,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 2-5; Santa Cruz won the points because Atlético fielded irregular players
-1943-0025,1943,2º Turno,,,1943-12-19,,Alecrim,América-RN,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 5-2; América won the points because Alecrim fielded irregular players
-1943-0026,1943,2º Turno,,,1943-12-19,,Baependi-RN,ABC,0,6,,,,,,,RSSSF Brasil,,,
-1943-0027,1943,2º Turno,,,1943-12-26,,Atlético Potiguar,Alecrim,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Atlético Potiguar; Alecrim did not agree to the scheduled match time and did not show up. As a punishment, they were suspended for 1 year and expelled from the league."
-1943-0028,1943,2º Turno,,,1944-01-09,,Santa Cruz Esporte e Cultura,América-RN,2,1,,,,,,,RSSSF Brasil,,,
-1943-0029,1943,2º Turno,,,1944-01-09,,Atlético Potiguar,ABC,6,4,,,,,,,RSSSF Brasil,,,
-1944-0001,1944,1º Turno,,1,1944-08-06,,América-RN,Alecrim,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 2-0; Alecrim won the points because América fielded an irregular player
+1943-0015,1943,1º Turno,,,1943-08-29,,Alecrim,ABC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do ABC; placar de campo 2-8; o jogo não valeu e não foi refeito: o Alecrim foi expulso da liga; a tabela da página conta a vitória do ABC
+1943-0016,1943,2º Turno,,,1943-11-07,,Santa Cruz Esporte e Cultura,Alecrim,5,1,,,,,,,RSSSF Brasil,,,
+1943-0017,1943,2º Turno,,,1943-11-14,,Baependi-RN,América-RN,2,3,,,,,,,RSSSF Brasil,,,
+1943-0018,1943,2º Turno,,,1943-11-21,,Santa Cruz Esporte e Cultura,ABC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do ABC; pontos dados fora de campo; placar de campo 8-2; ABC won the points because Santa Cruz fielded irregular players
+1943-0019,1943,2º Turno,,,1943-11-21,,Alecrim,Baependi-RN,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 0-0; Baependi lost all points due to fielding untransfered players
+1943-0020,1943,2º Turno,,,1943-11-28,,América-RN,Atlético Potiguar,4,3,,,,,,,RSSSF Brasil,,,
+1943-0021,1943,2º Turno,,,1943-11-28,,Baependi-RN,Santa Cruz Esporte e Cultura,2,3,,,,,,,RSSSF Brasil,,,
+1943-0022,1943,2º Turno,,,1943-12-05,,América-RN,ABC,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 1-5; América won the points because ABC fielded irregular players
+1943-0023,1943,2º Turno,,,1943-12-05,,Atlético Potiguar,Baependi-RN,5,0,,,,,,,RSSSF Brasil,,,Both teams lost the points due to fielding irregular players
+1943-0024,1943,2º Turno,,,1943-12-12,,ABC,Alecrim,5,1,,,,,,,RSSSF Brasil,,,
+1943-0025,1943,2º Turno,,,1943-12-12,,Santa Cruz Esporte e Cultura,Atlético Potiguar,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Santa Cruz Esporte e Cultura; pontos dados fora de campo; placar de campo 2-5; Santa Cruz won the points because Atlético fielded irregular players
+1943-0026,1943,2º Turno,,,1943-12-19,,Alecrim,América-RN,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do América-RN; pontos dados fora de campo; placar de campo 5-2; América won the points because Alecrim fielded irregular players
+1943-0027,1943,2º Turno,,,1943-12-19,,Baependi-RN,ABC,0,6,,,,,,,RSSSF Brasil,,,
+1943-0028,1943,2º Turno,,,1943-12-26,,Atlético Potiguar,Alecrim,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Atlético Potiguar; Alecrim did not agree to the scheduled match time and did not show up. As a punishment, they were suspended for 1 year and expelled from the league."
+1943-0029,1943,2º Turno,,,1944-01-09,,Santa Cruz Esporte e Cultura,América-RN,2,1,,,,,,,RSSSF Brasil,,,
+1943-0030,1943,2º Turno,,,1944-01-09,,Atlético Potiguar,ABC,6,4,,,,,,,RSSSF Brasil,,,
+1944-0001,1944,1º Turno,,1,1944-08-06,,América-RN,Alecrim,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 2-0; o Alecrim won the points because América escalou um jogador irregular
 1944-0002,1944,1º Turno,,1,1944-08-13,,ABC,Santa Cruz Esporte e Cultura,6,2,,,,,,,RSSSF Brasil,,,
 1944-0003,1944,1º Turno,,2,1944-08-20,,Atlético Potiguar,Alecrim,4,1,,,,,,,RSSSF Brasil,,,
 1944-0004,1944,1º Turno,,2,1944-11-05,,Santa Cruz Esporte e Cultura,América-RN,3,1,,,,,,,RSSSF Brasil,,,
@@ -2155,7 +2156,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0079,1982,3º Turno,,4,1982-11-10,,América-RN,Baraúnas,2,1,,,,,,,RSSSF Brasil,,,
 1982-0080,1982,3º Turno,,4,1982-11-10,,Alecrim,Potyguar Seridoense,4,0,,,,,,,RSSSF Brasil,,,
 1982-0081,1982,3º Turno,,5,1982-11-13,,Alecrim,Potiguar,4,3,,,,,,,RSSSF Brasil,,,
-1982-0082,1982,3º Turno,,5,1982-11-14,,Potyguar Seridoense,Baraúnas,0,1,,,awd,,,,RSSSF Brasil,,,"Originally 5-0, awarded 0-1 because Potyguar/CN fielded irregular players"
+1982-0082,1982,3º Turno,,5,1982-11-14,,Potyguar Seridoense,Baraúnas,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Baraúnas; Originally 5-0, awarded 0-1 because Potyguar/CN fielded irregular players"
 1982-0083,1982,3º Turno,,5,1982-11-14,,América-RN,ABC,0,0,,,,,,,RSSSF Brasil,,,
 1982-0084,1982,3º Turno - Semifinal,,,1982-11-17,,ABC,América-RN,0,0,,,,,,,RSSSF Brasil,,,
 1982-0085,1982,3º Turno - Semifinal,,,1982-11-21,,América-RN,ABC,2,2,2,1,,,,,RSSSF Brasil,,,
@@ -2369,7 +2370,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0081,1984,2º Turno - Final,,,1984-09-05,,América-RN,ABC,0,0,,,,,,,RSSSF Brasil,,,
 1984-0082,1984,2º Turno - Final,,,1984-09-09,,ABC,América-RN,1,0,,,,,,,RSSSF Brasil,,,
 1984-0083,1984,3º Turno,,,1984-09-16,,ABC,Atlético Potiguar,2,0,,,,,,,RSSSF Brasil,,,
-1984-0084,1984,3º Turno,,,1984-09-16,,América-RN,Riachuelo-RN,1,0,,,awd,,,,RSSSF Brasil,,,"originally 0-0, awarded 1-0 because Riachuelo fielded irregular players"
+1984-0084,1984,3º Turno,,,1984-09-16,,América-RN,Riachuelo-RN,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do América-RN; originally 0-0, awarded 1-0 because Riachuelo fielded irregular players"
 1984-0085,1984,3º Turno,,,1984-09-16,,Baraúnas,Alecrim,1,1,,,,,,,RSSSF Brasil,,,
 1984-0086,1984,3º Turno,,,1984-09-19,,Atlético Potiguar,América-RN,0,6,,,,,,,RSSSF Brasil,,,
 1984-0087,1984,3º Turno,,,1984-09-19,,Potiguar,Potyguar Seridoense,4,1,,,,,,,RSSSF Brasil,,,
@@ -2497,7 +2498,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0014,1986,1º Turno - Segunda fase,,1,1986-03-02,,Potiguar,América-RN,1,2,,,,,,,RSSSF Brasil,,,
 1986-0015,1986,1º Turno - Segunda fase,,6,1986-03-05,,Alecrim,Potiguar,2,1,,,,,,,RSSSF Brasil,,,
 1986-0016,1986,1º Turno - Segunda fase,,2,1986-03-09,,América-RN,ABC,0,0,,,,,,,RSSSF Brasil,,,
-1986-0017,1986,1º Turno - Segunda fase,,2,1986-03-09,,Potiguar,Alecrim,0,1,,,awd,,,,RSSSF Brasil,,,"originally 2-1, awarded 0-1 in May 22 because Potiguar fielded irregular players"
+1986-0017,1986,1º Turno - Segunda fase,,2,1986-03-09,,Potiguar,Alecrim,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Alecrim; originally 2-1, awarded 0-1 in May 22 because Potiguar fielded irregular players"
 1986-0018,1986,1º Turno - Segunda fase,,4,1986-03-13,,ABC,Potiguar,1,2,,,,,,,RSSSF Brasil,,,
 1986-0019,1986,1º Turno - Segunda fase,,3,1986-03-16,,Alecrim,América-RN,1,1,,,,,,,RSSSF Brasil,,,
 1986-0020,1986,1º Turno - Segunda fase,,3,1986-03-16,,Potiguar,ABC,2,1,,,,,,,RSSSF Brasil,,,

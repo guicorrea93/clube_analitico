@@ -26,6 +26,16 @@ ARTILHEIRO_FORA: dict[str, str] = {
     # D-75 (BRDF1-011): duas versões e nenhuma 3ª fonte (a Bola n@ Área não dá artilheiro de 1967)
     "1967": "a lista da RSSSF dá Luizinho (Rabello), 9 gols; o Futebol Nacional dá Cid (Rabello), 10",
 }
+# artilheiro conferido em duas fontes (D-75): a seção "ARTILHEIROS" da página do ano e o resumo do Futebol Nacional
+# (RC5-254: a parte 8 tirou os de 1971-1975, que eram contagem dos gols com autor): temporada -> [(jogador, clube, gols, fonte)]
+_DF_DUAS = "RSSSF (seção \"ARTILHEIROS\" da página do ano) e Futebol Nacional (resumo)"
+ARTILHEIRO_MANUAL: dict[str, list[tuple[str, str, int, str]]] = {
+    "1971": [("Dinarte", "CEUB", 8, _DF_DUAS)],
+    "1972": [("Celino", "Serviço Gráfico", 8, _DF_DUAS)],
+    "1973": [("Humberto", "Relações Exteriores", 12, _DF_DUAS)],
+    "1974": [("Nemias", "Taguatinga", 6, _DF_DUAS), ("Boy", "Taguatinga", 6, _DF_DUAS + "; a página dá \"Boy (Pioneira)\", o Taguatinga")],
+    "1975": [("Lucas", "CEUB", 11, _DF_DUAS)],
+}
 
 
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
@@ -173,7 +183,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             if c == vice_id and sit == "":
                 sit = "vice"
             linhas_cf.append([str(ano), f["pos"], nome(c), f["j"], f["v"], f["e"], f["d"], f["gp"], f["gc"], f["pts"], f["ajuste"] or 0, sit,
-                              f["fonte"], "punição de pontos (Wikipédia)" if f["ajuste"] else ""])
+                              f["fonte"], (("bônus de %d ponto%s" if f["ajuste"] > 0 else "desconto de %d ponto%s") % (abs(f["ajuste"]), "s" if abs(f["ajuste"]) > 1 else "")
+                                           + " (tabela ou nota da página)") if f["ajuste"] else ""])
         # tabelas publicadas
         for tb, linhas, nome_id in e["tabs"]:
             for r in tb.linhas:
@@ -186,6 +197,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             nota = f"sem artilheiro: {ARTILHEIRO_FORA[str(ano)]} (D-75)"
             if nota not in OBS_EDICAO.get(str(ano), []):
                 OBS_EDICAO.setdefault(str(ano), []).append(nota)
+        elif str(ano) in ARTILHEIRO_MANUAL:
+            for jog, clube_art, n, fonte_art in ARTILHEIRO_MANUAL[str(ano)]:
+                linhas_art.append([str(ano), jog, clube_art, n, fonte_art])
         elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (dftops.htm)"])

@@ -193,6 +193,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1916: só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeão o SC Palmeiras) não é reconhecido
 - 1923: jogos do Futebol Nacional (D-60): a final foi Botafogo 4-1 Yankee (o Futebol Nacional dá vice o Yankee); a Wikipédia dá vice a AA da Bahia, que perdeu o desempate da Série A para o Botafogo
 - 1938: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; título dividido entre Bahia e Botafogo: o cisma do futebol baiano deu dois campeonatos (D-07)
+- 1951: ajuste de pontos pela página: o Guarany tem 2 pontos a menos em duas tabelas da página (a parcial depois de 12 jogos e a final), sem o motivo escrito (RC5-355)
 - 1971: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1974: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1982: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
@@ -229,6 +230,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
+- 1951: Guarany-BA -2
 - 1977: Bahia 1
 - 1977: Vitória -1
 - 1977: Galícia 1
@@ -256,6 +258,11 @@ Registradas nos módulos de `coleta/bra-ba-1/`; cada uma também aparece no rela
 - **1916:** só o campeonato oficial; o da Liga Sportiva da Bahia (LSB, campeão o SC Palmeiras) não é reconhecido
 - **1938:** título dividido entre Bahia e Botafogo: o cisma do futebol baiano deu dois campeonatos (D-07)
 - **1999:** título dividido entre Bahia e Vitória (D-07)
+- **1951:** ajuste de pontos pela página: o Guarany tem 2 pontos a menos em duas tabelas da página (a parcial depois de 12 jogos e a final), sem o motivo escrito (RC5-355)
+
+### Punições em pontos (`importar.AJUSTE_MANUAL`)
+
+- **1951:** ('2º Turno', 'Guarany-BA') → -2
 
 ### Clube do ogol casado à mão com o nome do banco (`clubes_ba1.MANUAL_DB`)
 

@@ -60,6 +60,12 @@ def aplicar(pasta: Path, ano, partidas: list, nome, log: list[str]) -> None:
             raise ValueError(f"{ano}: placar corrigido num jogo com gols de autor que não batem com {r['placar_certo']}: {k}")
         usados.add(k)
         p.gm, p.gv = int(m[1]), int(m[2])
+        # a nota da prorrogação ("90 minutos: 1-2; prorrogação: 0-1") refeita com o placar certo (RC5-369, PI 2009: o 2-2 é
+        # 2-1 nos 90 minutos e 0-1 na prorrogação)
+        if (mp := re.search(r"90 minutos: (\d+)-(\d+); prorrogação: (\d+)-(\d+)", p.obs or "")):
+            a90, b90 = p.gm - int(mp[3]), p.gv - int(mp[4])
+            if a90 >= 0 and b90 >= 0 and (a90, b90) != (int(mp[1]), int(mp[2])):
+                p.obs = p.obs.replace(mp[0], f"90 minutos: {a90}-{b90} (a página dá {mp[1]}-{mp[2]}); prorrogação: {mp[3]}-{mp[4]}")
         nota = f"placar corrigido: {r['placar_pacote']} na página da RSSSF; {r['fonte']}"
         p.obs = f"{p.obs}; {nota}" if p.obs else nota
     faltam = [k for k in por_chave if k not in usados]

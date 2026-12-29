@@ -79,7 +79,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1961-0004,1961,Primeira fase,,,1961-07-09,,Flamengo-PI,Piauí,1,1,,,,,,,RSSSF Brasil,,,
 1961-0005,1961,Primeira fase,,,1961-07-15,,Piauí,Fluminense-PI,2,1,,,,,,,RSSSF Brasil,,,
 1961-0006,1961,Primeira fase,,,1961-07-15,,River-PI,Artístico,6,0,,,,,,,RSSSF Brasil,,,
-1961-0007,1961,Primeira fase,,,1961-07-16,,Caiçara,Rio Negro-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Rio Negro-PI; pontos dados fora de campo; placar de campo 5-1; pontos dados ao Rio Negro in Sep 13; Caiçara fielded five irregular players
+1961-0007,1961,Primeira fase,,,1961-07-16,,Caiçara,Rio Negro-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Rio Negro-PI; pontos dados fora de campo; placar de campo 5-1; pontos dados ao Rio Negro em 13/09; o Caiçara escalou cinco jogadores irregulares
 1961-0008,1961,Primeira fase,,,1961-07-16,,Comercial-PI,Auto Esporte-PI,0,3,,,,,,,RSSSF Brasil,,,
 1961-0009,1961,Primeira fase,,,1961-07-22,,Flamengo-PI,Rio Negro-PI,1,0,,,,,,,RSSSF Brasil,,,
 1961-0010,1961,Primeira fase,,,1961-07-22,,Fluminense-PI,Auto Esporte-PI,1,1,,,,,,,RSSSF Brasil,,,
@@ -1045,10 +1045,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-0095,1983,3º Turno,,,1983-10-30,,Flamengo-PI,Tiradentes-PI,0,0,,,,,,,RSSSF Brasil,,,
 1983-0096,1983,3º Turno,,,1983-10-30,,Caiçara,Comercial-PI,1,1,,,,,,,RSSSF Brasil,,,
 1983-0097,1983,3º Turno,,,1983-10-30,,Parnaíba,River-PI,1,2,,,,,,,RSSSF Brasil,,,
-1983-0098,1983,3º Turno,,,1983-11-03,,Auto Esporte-PI,Caiçara,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 3-3)
+1983-0098,1983,3º Turno,,,1983-11-03,,Auto Esporte-PI,Caiçara,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte-PI; resultado 1-0 dado no tribunal (o jogo terminou 3-3)
 1983-0099,1983,3º Turno,,,1983-11-03,,River-PI,Piauí,0,2,,,,,,,RSSSF Brasil,,,
 1983-0100,1983,3º Turno,,,1983-11-06,,Tiradentes-PI,Auto Esporte-PI,1,0,,,,,,,RSSSF Brasil,,,
-1983-0101,1983,3º Turno,,,1983-11-06,,Caiçara,Flamengo-PI,0,1,,,awd,,,,RSSSF Brasil,,,resultado 0-1 dado no tribunal (o jogo terminou 1-1)
+1983-0101,1983,3º Turno,,,1983-11-06,,Caiçara,Flamengo-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Flamengo-PI; resultado 0-1 dado no tribunal (o jogo terminou 1-1)
 1983-0102,1983,3º Turno,,,1983-11-06,,Parnaíba,Piauí,2,3,,,,,,,RSSSF Brasil,,,
 1983-0103,1983,3º Turno,,,1983-11-09,,Tiradentes-PI,Piauí,0,0,,,,,,,RSSSF Brasil,,,
 1983-0104,1983,3º Turno,,,1983-11-09,,Flamengo-PI,Auto Esporte-PI,2,2,,,,,,,RSSSF Brasil,,,
@@ -1174,7 +1174,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0012,1986,1º Turno,,4,1986-03-16,,Parnaíba,Auto Esporte-PI,1,0,,,,,,,RSSSF Brasil,,,
 1986-0013,1986,1º Turno,,4,1986-03-16,,Flamengo-PI,River-PI,3,0,,,,,,,RSSSF Brasil,,,
 1986-0014,1986,1º Turno,,4,1986-03-16,,Caiçara,Tiradentes-PI,1,0,,,,,,,RSSSF Brasil,,,
-1986-0015,1986,1º Turno,,5,1986-03-19,,Piauí,Auto Esporte-PI,0,1,,,awd,,,,RSSSF Brasil,,,resultado 0-1 dado no tribunal (o jogo terminou 4-1)
+1986-0015,1986,1º Turno,,5,1986-03-19,,Piauí,Auto Esporte-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte-PI; resultado 0-1 dado no tribunal (o jogo terminou 4-1)
 1986-0016,1986,1º Turno,,1,1986-03-23,,River-PI,Auto Esporte-PI,5,1,,,,,,,RSSSF Brasil,,,
 1986-0017,1986,1º Turno,,5,1986-03-23,,Comercial-PI,Parnaíba,1,0,,,,,,,RSSSF Brasil,,,
 1986-0018,1986,1º Turno,,6,1986-03-26,,River-PI,Comercial-PI,2,1,,,,,,,RSSSF Brasil,,,
@@ -1201,7 +1201,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-0039,1986,2º Turno,,,1986-07-09,,Auto Esporte-PI,Caiçara,1,2,,,,,,,RSSSF Brasil,,,
 1986-0040,1986,2º Turno,,,1986-07-13,,Caiçara,Flamengo-PI,0,5,,,,,,,RSSSF Brasil,,,
 1986-0041,1986,2º Turno,,,1986-07-13,,River-PI,Tiradentes-PI,0,1,,,,,,,RSSSF Brasil,,,
-1986-0042,1986,2º Turno,,,1986-07-13,,Parnaíba,Comercial-PI,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 1-1)
+1986-0042,1986,2º Turno,,,1986-07-13,,Parnaíba,Comercial-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Parnaíba; resultado 1-0 dado no tribunal (o jogo terminou 1-1)
 1986-0043,1986,2º Turno,,,1986-07-16,,Auto Esporte-PI,Tiradentes-PI,1,0,,,,,,,RSSSF Brasil,,,
 1986-0044,1986,2º Turno,,,1986-07-16,,Flamengo-PI,Parnaíba,0,0,,,,,,,RSSSF Brasil,,,
 1986-0045,1986,2º Turno,,,1986-07-20,,Comercial-PI,Piauí,2,2,,,,,,,RSSSF Brasil,,,
@@ -1714,7 +1714,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0076,1995,3º Turno - Semifinal,,,1995-09-24,,4 de Julho,Tiradentes-PI,4,2,,,,,,,RSSSF Brasil,,,
 1995-0077,1995,3º Turno - Final,,,1995-09-30,,4 de Julho,Corisabbá,1,0,,,,,,,RSSSF Brasil,,,
 1995-0078,1995,3º Turno - Final,,,1995-10-07,,Corisabbá,4 de Julho,2,0,,,,,,,RSSSF Brasil,,,aet 0-0
-1995-0079,1995,4º Turno,Grupo A,,1995-10-01,,River-PI,Paysandu-PI,1,0,,,awd,,,,RSSSF Brasil,,,"abandoned at 3-3, awarded 1-0"
+1995-0079,1995,4º Turno,Grupo A,,1995-10-01,,River-PI,Paysandu-PI,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do River-PI; abandoned at 3-3, awarded 1-0"
 1995-0080,1995,4º Turno,Grupo A,,1995-10-03,,Flamengo-PI,Parnaíba,4,1,,,,,,,RSSSF Brasil,,,
 1995-0081,1995,4º Turno,Grupo A,,1995-10-08,,Paysandu-PI,Parnaíba,2,0,,,,,,,RSSSF Brasil,,,
 1995-0082,1995,4º Turno,Grupo A,,1995-10-12,,River-PI,Flamengo-PI,2,0,,,,,,,RSSSF Brasil,,,
@@ -1851,7 +1851,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0050,1997,2º Turno,,5,1997-07-13,,Flamengo-PI,River-PI,2,1,,,,,,,RSSSF Brasil,,,
 1997-0051,1997,2º Turno,,5,1997-07-13,,4 de Julho,Caiçara,1,2,,,,,,,RSSSF Brasil,,,
 1997-0052,1997,2º Turno,,5,1997-07-13,,Picos,Parnaíba,3,1,,,,,,,RSSSF Brasil,,,
-1997-0053,1997,2º Turno,,6,1997-07-20,,River-PI,Paysandu-PI,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal; was abandoned at 1-2 when Paysandu had 5 players sent off
+1997-0053,1997,2º Turno,,6,1997-07-20,,River-PI,Paysandu-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do River-PI; resultado 1-0 dado no tribunal; was abandoned at 1-2 when Paysandu had 5 players sent off
 1997-0054,1997,2º Turno,,6,1997-07-20,,Parnaíba,4 de Julho,0,2,,,,,,,RSSSF Brasil,,,
 1997-0055,1997,2º Turno,,6,1997-07-20,,Corisabbá,Picos,1,2,,,,,,,RSSSF Brasil,,,
 1997-0056,1997,2º Turno,,7,1997-07-27,,Paysandu-PI,Corisabbá,2,5,,,,,,,RSSSF Brasil,,,
@@ -2715,7 +2715,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0090,2009,2º Turno - Segunda fase,,,2009-05-21,21:00,Parnaíba,River-PI,0,1,,,,,,,RSSSF Brasil,ogol:817229,,
 2009-0091,2009,2º Turno - Segunda fase,,,2009-05-23,20:30,Picos,4 de Julho,1,1,,,,,,,RSSSF Brasil,ogol:817230,,
 2009-0092,2009,2º Turno - Segunda fase,,,2009-05-24,09:00,Barras,Flamengo-PI,1,2,,,,,,,RSSSF Brasil,ogol:817231,,
-2009-0093,2009,2º Turno - Segunda fase,,,2009-05-24,15:00,Comercial-PI,Oeiras AC,2,2,,,,,,,RSSSF Brasil,ogol:817232,,"aet 0-1; 90 minutos: 1-2; prorrogação: 0-1; placar corrigido: 1-3 na página da RSSSF; ogol (2-2 com a prorrogação) e Bola n@ Área (2-1 nos 90 minutos e 0-1 na prorrogação) (RC5-267); a página dá 1-2 e a prorrogação 0-1, que não fecha com a regra (com o Oeiras vencendo a ida 1-0, só há prorrogação se o Comercial vence a volta)"
+2009-0093,2009,2º Turno - Segunda fase,,,2009-05-24,15:00,Comercial-PI,Oeiras AC,2,2,,,,,,,RSSSF Brasil,ogol:817232,,"aet 0-1; 90 minutos: 2-1 (a página dá 1-2); prorrogação: 0-1; placar corrigido: 1-3 na página da RSSSF; ogol (2-2 com a prorrogação) e Bola n@ Área (2-1 nos 90 minutos e 0-1 na prorrogação) (RC5-267); a página dá 1-2 e a prorrogação 0-1, que não fecha com a regra (com o Oeiras vencendo a ida 1-0, só há prorrogação se o Comercial vence a volta)"
 2009-0094,2009,2º Turno - Segunda fase,,,2009-05-24,17:00,River-PI,Parnaíba,6,0,,,,,,,RSSSF Brasil,ogol:817233,,
 2009-0095,2009,2º Turno - Semifinal,,,2009-05-27,20:00,Flamengo-PI,River-PI,0,0,,,,,,,RSSSF Brasil,ogol:821820,,
 2009-0096,2009,2º Turno - Semifinal,,,2009-05-28,20:00,Oeiras AC,4 de Julho,1,2,,,,,,,RSSSF Brasil,ogol:821819,,

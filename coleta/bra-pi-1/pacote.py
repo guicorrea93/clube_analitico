@@ -167,7 +167,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             if c == vice_id and sit == "":
                 sit = "vice"
             linhas_cf.append([str(ano), f["pos"], nome(c), f["j"], f["v"], f["e"], f["d"], f["gp"], f["gc"], f["pts"], f["ajuste"] or 0, sit,
-                              f["fonte"], "punição de pontos (Wikipédia)" if f["ajuste"] else ""])
+                              f["fonte"], (("bônus de %d ponto%s" if f["ajuste"] > 0 else "desconto de %d ponto%s") % (abs(f["ajuste"]), "s" if abs(f["ajuste"]) > 1 else "")
+                                           + " (tabela ou nota da página)") if f["ajuste"] else ""])
         # tabelas publicadas
         for tb, linhas, nome_id in e["tabs"]:
             for r in tb.linhas:

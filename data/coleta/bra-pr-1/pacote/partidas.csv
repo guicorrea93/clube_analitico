@@ -7215,7 +7215,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0051,1979,Primeira fase,,6,1979-03-25,,Apucarana,Colorado-PR,0,4,,,,,,,RSSSF Brasil,,,
 1979-0052,1979,Primeira fase,,6,1979-03-25,,União Bandeirante,Agroceres,1,1,,,,,,,RSSSF Brasil,,,
 1979-0053,1979,Primeira fase,,6,1979-03-25,,Iguaçu,Matsubara,1,0,,,,,,,RSSSF Brasil,,,
-1979-0054,1979,Primeira fase,,7,1979-03-28,,Athletico-PR,Umuarama,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 2-2)
+1979-0054,1979,Primeira fase,,7,1979-03-28,,Athletico-PR,Umuarama,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Athletico-PR; resultado 1-0 dado no tribunal (o jogo terminou 2-2)
 1979-0055,1979,Primeira fase,,7,1979-03-29,,Rio Branco-PR,União Bandeirante,1,0,,,,,,,RSSSF Brasil,,,
 1979-0056,1979,Primeira fase,,7,1979-03-29,,Agroceres,Coritiba,1,6,,,,,,,RSSSF Brasil,,,
 1979-0057,1979,Primeira fase,,7,1979-03-29,,Apucarana,Iguaçu,1,0,,,,,,,RSSSF Brasil,,,
@@ -11922,7 +11922,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0035,2000,Primeira fase,,6,2000-04-02,,Prudentópolis EC,Portuguesa Londrinense,1,0,,,,,,,RSSSF Brasil,,,
 2000-0036,2000,Primeira fase,,7,2000-04-05,,J.Malucelli,Prudentópolis EC,3,1,,,,,,,RSSSF Brasil,,,
 2000-0037,2000,Primeira fase,,7,2000-04-05,,União Bandeirante,Rio Branco-PR,3,1,,,,,,,RSSSF Brasil,,,
-2000-0038,2000,Primeira fase,,7,2000-04-05,,Londrina,Coritiba,0,1,,,awd,,,,RSSSF Brasil,,"[Apr 6]                               pitch invasion, following a booked penalty","awarded 0-1, abandoned in 2-2 at 80' after"
+2000-0038,2000,Primeira fase,,7,2000-04-05,,Londrina,Coritiba,,,,,awd,,,,RSSSF Brasil,,"[Apr 6]                               pitch invasion, following a booked penalty","W.O.: vitória do Coritiba; awarded 0-1, abandoned in 2-2 at 80' after"
 2000-0039,2000,Primeira fase,,7,2000-04-05,,Operário-PR,Batel,1,1,,,,,,,RSSSF Brasil,,,"for Coritiba,"
 2000-0040,2000,Primeira fase,,7,2000-04-07,,Athletico-PR,Portuguesa Londrinense,4,0,,,,,,,RSSSF Brasil,,,
 2000-0041,2000,Primeira fase,,8,2000-04-08,,Coritiba,Rio Branco-PR,2,2,,,,,,,RSSSF Brasil,,,
@@ -14190,7 +14190,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0079,2021,Final,,1,2021-10-06,15:20,Londrina,FC Cascavel,1,1,,,,,,,RSSSF Brasil,ogol:8212174,[ 7-Victor Daniel Cristalino Rodrigues 13' 1T;  10-João Pedro Heinen Silva 49' 2T],
 2021-0080,2021,Final,,2,2021-10-13,15:20,FC Cascavel,Londrina,1,1,5,6,,,,,RSSSF Brasil,ogol:8212175,[ 4-Willian Da Silva Gomes Dos Santos 49' 1T;  7-Victor Daniel Cristalino Rodrigues 25' 2T],
 2022-0001,2022,Primeira fase,,1,2022-01-22,16:00,Coritiba,Cianorte,1,0,,,,,,,RSSSF Brasil,ogol:8419491,,
-2022-0002,2022,Primeira fase,,1,2022-01-22,19:00,FC Cascavel,Rio Branco-PR,3,0,,,,,,,RSSSF Brasil,ogol:8419494,,WO
+2022-0002,2022,Primeira fase,,1,2022-01-22,19:00,FC Cascavel,Rio Branco-PR,,,,,awd,,,,RSSSF Brasil,ogol:8419494,,W.O.: vitória do FC Cascavel; placar dado 3-0
 2022-0003,2022,Primeira fase,,1,2022-01-23,11:00,São Joseense,Azuriz Futebol,0,0,,,,,,,RSSSF Brasil,ogol:8419492,,
 2022-0004,2022,Primeira fase,,1,2022-01-23,16:00,Londrina,Maringá,2,1,,,,,,,RSSSF Brasil,ogol:8419493,,
 2022-0005,2022,Primeira fase,,1,2022-01-23,16:00,Athletico-PR,Paraná,1,0,,,,,,,RSSSF Brasil,ogol:8419496,,

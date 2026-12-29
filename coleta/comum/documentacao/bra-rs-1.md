@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 107, de 1918 a 2026; sem nenhum jogo: 1918.
-- **Jogos:** 12887; **gols:** 30402; **gols com autor:** 4187 (14%); **cartões:** 0.
+- **Jogos:** 12887; **gols:** 30400; **gols com autor:** 4187 (14%); **cartões:** 0.
 - **Clubes:** 119; **artilheiros:** 66 temporadas com artilheiro (76 linhas, com empates).
 - **Classificação final:** 106 temporadas; **rodada a rodada:** 21 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1906 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 186 tabelas fecham com os jogos e 125 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2007, 2009, 2010, 2011, 2012, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 184 tabelas fecham com os jogos e 127 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1963, 1964, 1966, 1967, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1980, 1981, 1982, 1983, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2000, 2001, 2002, 2003, 2007, 2009, 2010, 2011, 2012, 2024.
 - Temporadas sem tabela para conferir: 1918, 1919, 1920, 1922, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1970, 1978, 1979, 2013, 2025, 2026.
 - Temporadas com menos jogos do que o ogol: 2011 (135 de 136).
 
@@ -194,6 +194,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1918: edição sem jogos; edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)
 - 1930: organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o seu campeonato
+- 1989: ajuste de pontos pela página: "*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -235,19 +236,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987: Internacional 1
 - 1987: Caxias 1
 - 1988: Grêmio 2
-- 1989: Passo Fundo -1
+- 1989: Esportivo-RS 1
+- 1989: Aimoré 2
+- 1989: Inter de Santa Maria -5
 - 1990: Grêmio 1
 - 1993: Lajeadense -5
 - 1996: Brasil de Pelotas 1
 - 1996: Passo Fundo 1
-- 1996: Veranópolis -1
 - 1997: Guarani V. Aires 1
 - 1997: 15 de Novembro 1
 - 1997: Caxias 1
 - 1997: Esportivo-RS -1
 - 1999: Caxias 1
 - 1999: Santo Ângelo 1
-- 2003: Palmeirense -2
 - 2003: São Luiz -1
 - 2004: São Gabriel 1
 - 2012: Cruzeiro-RS -6
@@ -266,6 +267,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 - **1918:** edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)
 - **1930:** organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o seu campeonato
+- **1989:** ajuste de pontos pela página: "*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 
@@ -282,6 +284,10 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 - **1987 · Glória:** [3257] GE Glória, de Vacaria
 - **1987 · Uruguaiana:** [85473] EC Uruguaiana
 - **1987 · Elite:** [rs-rs1-elite] Elite Clube Desportivo, de Santo Ângelo (o ogol não tem)
+
+### Punições em pontos (`importar.AJUSTE_MANUAL`)
+
+- **1989:** ('Segunda fase', 'Inter de Santa Maria') → -5; ('Segunda fase', 'Aimoré') → 2; ('Segunda fase', 'Esportivo-RS') → 1
 
 ### Fases da página renomeadas (por temporada) (`rsssf_rs1.FASE_ANO`)
 

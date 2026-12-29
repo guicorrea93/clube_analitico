@@ -387,14 +387,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2007
 
-- 1 datas corrigidas (datas_corrigidas.csv; ex.: Trem x Santos-AP 2007-07-09 -> 2007-07-07, Futebol Nacional e Bola n@ Área (BRAP1-005))
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: Trem x Santos-AP 2007-07-09 -> 2007-07-07, Futebol Nacional e Bola n@ Área (BRAP1-005))
 - rebaixamento cancelado (página da RSSSF): ninguém cai (as marcas "Relegated" de Santos-AP, São Paulo-AP saem)
 
 ### 2008
 
 - jogo anulado fica de fora (1): Macapá 1-1 Santos — Macapá 1-1 Santos de 12/05/2008, cancelado (Futebol Nacional, como o Ypiranga 0-0 Santos que a página dá como anulado): a 1ª fase é em turno único e a página traz outro Macapá x Santos (5-2, 20/06); a tabela da página conta 9 jogos de cada clube
 - jogo anulado ou cancelado fica de fora: Ypiranga 0-0 Santos (2008-05-08) [annulled]
-- 4 datas corrigidas (datas_corrigidas.csv; ex.: São José-AP x Cristal 2008-04-24 -> 2008-04-21, Futebol Nacional e Bola n@ Área (BRAP1-005))
+- 5 datas corrigidas (datas_corrigidas.csv; ex.: São José-AP x Cristal 2008-04-24 -> 2008-04-21, Futebol Nacional e Bola n@ Área (BRAP1-005))
 - 3 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e Bola n@ Área; com os três, as linhas da tabela da página que não fechavam fecham (BRAP1-002; a página não dá os autores))
 
 ### 2009
@@ -407,7 +407,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2011
 
-- sem ocorrências
+- 2 datas corrigidas (datas_corrigidas.csv; ex.: São Paulo-AP x São José-AP 2011-07-30 -> 2011-07-31, Futebol Nacional e Bola n@ Área (os dois com o mando do São José; BRAP1-005))
 
 ### 2012
 

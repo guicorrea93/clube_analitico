@@ -354,6 +354,10 @@ def tribunal_parenteses(l: str) -> str:
         if venc:
             return (f"{m['ini']}{mandante}  awd  {visitante}  [W.O.: victory awarded to {venc}; pontos dados fora de campo; "
                     f"placar de campo {campo}; {nota}]")
+    if re.fullmatch(r"(?i)W\.?\s?O\.?", nota) and m["gm"] != m["gv"]:
+        # "FC Cascavel  3-0  Rio Branco  (WO)" (Paranaense 2022; RC5-358): W.O. sem gols de quem tem o placar (D-59)
+        venc = mandante if int(m["gm"]) > int(m["gv"]) else visitante
+        return f"{m['ini']}{mandante}  awd  {visitante}  [W.O.: victory awarded to {limpar_nome(venc)}; placar dado {campo}]"
     if re.search(r"(?i)\baet\b|a\.e\.t|extra time|normal time|prorroga", nota):
         return l   # a prorrogação (cada leitor soma a dele; "(normal time 1-1; aet 1-0)" no 2-1 do Goiano 1993 já está no placar)
     return f"{m['ini']}{mandante}  {campo}  {visitante}  [{nota}]"
@@ -555,6 +559,9 @@ def aplicar_tribunal(jogo: "Jogo") -> None:
     m = re.search(r"awarded\s+(\d+)-(\d+)(?:\s+to\s+([^;,\]]+))?", jogo.nota, re.I)
     if m:
         a, b, quem = int(m[1]), int(m[2]), (m[3] or "").strip()
+        # o vencedor é o nome logo depois do "to" ("awarded 1-0 to Palmeiras because Felipeia fielded irregular players", PB
+        # 1944: o resto da frase tem o outro clube e trocava o vencedor; RC5-362)
+        quem = re.split(r"(?i)\s+(?:because|due|for|as|after|por|porque|pois)\b", quem)[0].strip()
         if quem:   # placar visto pelo vencedor
             vis = chave(quem)[:4] in chave(jogo.visitante) or chave(jogo.visitante)[:4] in chave(quem)
             jogo.gm, jogo.gv = (min(a, b), max(a, b)) if vis else (max(a, b), min(a, b))
@@ -909,6 +916,13 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             tabelas.append(tab)
     for j in jogos:
         conferir_data(j, ano)
+        # W.O. com o placar dado ("A  awd  B  [awarded 1-0 ...]", "(awd 1-0)"): sem gols nos estaduais, vitória de quem
+        # ganhou, com o placar dado na nota (D-59 A, D-15; RC5-358 e RC5-361: PB, RN e PR ficavam com o 1-0 no placar)
+        if RESULTADO_SEM_PLACAR and j.especial == "awd" and j.gm is not None and j.gv is not None and j.gm != j.gv:
+            venc = j.mandante if j.gm > j.gv else j.visitante
+            dado = "" if re.search(r"(?i)awarded\s+\d+-\d+", j.nota or "") else f"; placar dado {j.gm}-{j.gv}"
+            j.nota = f"W.O.: victory awarded to {venc}{dado}" + ("; " + j.nota if j.nota else "")
+            j.gm = j.gv = None
         # (não quando a linha do jogo traz o dia dele, "CSA(AL) 0-4 São Paulo(SP) [Feb 18]": o leitor da Copa o lê da nota;
         # RC5-243, Copa de 1999)
         if j.data is None and (iv := intervalo_da_linha.get(j.linha)) and \

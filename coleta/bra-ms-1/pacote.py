@@ -89,7 +89,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         "regiao": "MS", "confederacao": "CONMEBOL",
         # (até a revisão de 23/12, item 9, a observação era a do Potiguar, copiada)
         "observacao": "1ª divisão de Mato Grosso do Sul, de 1979 (a divisão do estado; antes, os clubes jogavam o Mato-Grossense) a "
+
                       "2026. Edições sem jogos em nenhuma fonte entram só com campeão e vice.",
+
         "rotulo_painel": "Sul-Mato-Grossense", "menu_painel": "Sul-Mato-Grossense", "do_painel": "do Sul-Mato-Grossense", "o_painel": "o Sul-Mato-Grossense"},
         ensure_ascii=False, indent=1), encoding="utf-8")
     # ------------------------------------------------------------------ partidas, gols, fases, edições
@@ -164,7 +166,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             if c == vice_id and sit == "":
                 sit = "vice"
             linhas_cf.append([str(ano), f["pos"], nome(c), f["j"], f["v"], f["e"], f["d"], f["gp"], f["gc"], f["pts"], f["ajuste"] or 0, sit,
-                              f["fonte"], "punição de pontos (Wikipédia)" if f["ajuste"] else ""])
+                              f["fonte"], (("bônus de %d ponto%s" if f["ajuste"] > 0 else "desconto de %d ponto%s") % (abs(f["ajuste"]), "s" if abs(f["ajuste"]) > 1 else "")
+                                           + " (tabela ou nota da página)") if f["ajuste"] else ""])
         # tabelas publicadas
         for tb, linhas, nome_id in e["tabs"]:
             for r in tb.linhas:

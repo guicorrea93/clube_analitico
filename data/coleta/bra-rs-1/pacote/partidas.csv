@@ -10287,7 +10287,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0107,2003,Primeira fase,Grupo 2,14,2003-04-27,,Grêmio São José,Esportivo-RS,2,1,,,,,,,RSSSF Brasil,ogol:7727582,,
 2003-0108,2003,Primeira fase,Grupo 2,14,2003-04-27,,Santo Ângelo,Passo Fundo,3,0,,,,,,,RSSSF Brasil,ogol:7727583,,
 2003-0109,2003,Primeira fase,Grupo 2,14,2003-04-27,,Glória,Veranópolis,3,1,,,,,,,RSSSF Brasil,ogol:7727584,,
-2003-0110,2003,Primeira fase,Grupo 2,14,2003-04-27,,Palmeirense,São Gabriel,1,0,,,awd,,,,RSSSF Brasil,ogol:7727585,,resultado 1-0 dado no tribunal (o jogo terminou 1-1)
+2003-0110,2003,Primeira fase,Grupo 2,14,2003-04-27,,Palmeirense,São Gabriel,,,,,awd,,,,RSSSF Brasil,ogol:7727585,,W.O.: vitória do Palmeirense; resultado 1-0 dado no tribunal (o jogo terminou 1-1)
 2003-0111,2003,Primeira fase,Grupo 2,15,2003-04-30,,Santa Cruz-RS,Santo Ângelo,1,2,,,,,,,RSSSF Brasil,ogol:7727586,,
 2003-0112,2003,Primeira fase,Grupo 2,15,2003-04-30,,Guarani V. Aires,Grêmio São José,2,1,,,,,,,RSSSF Brasil,ogol:7727587,,
 2003-0113,2003,Primeira fase,Grupo 2,15,2003-05-04,,São Gabriel,São Luiz,2,1,,,,,,,RSSSF Brasil,ogol:7727588,,
@@ -10329,7 +10329,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0149,2003,Primeira fase,Grupo 2,20,2003-05-18,,São Gabriel,Santo Ângelo,3,1,,,,,,,RSSSF Brasil,ogol:7727624,,
 2003-0150,2003,Primeira fase,Grupo 2,20,2003-05-18,,15 de Novembro,Passo Fundo,8,0,,,,,,,RSSSF Brasil,ogol:7727625,,
 2003-0151,2003,Primeira fase,Grupo 2,20,2003-05-18,,São José-RS,Glória,0,2,,,,,,,RSSSF Brasil,ogol:7727626,,
-2003-0152,2003,Primeira fase,Grupo 2,20,2003-05-18,,Palmeirense,Esportivo-RS,0,1,,,awd,,,,RSSSF Brasil,ogol:7727627,,"awarded 0-1, orginally 2-2"
+2003-0152,2003,Primeira fase,Grupo 2,20,2003-05-18,,Palmeirense,Esportivo-RS,,,,,awd,,,,RSSSF Brasil,ogol:7727627,,"W.O.: vitória do Esportivo-RS; awarded 0-1, orginally 2-2"
 2003-0153,2003,Primeira fase,Grupo 2,21,2003-05-21,,Santa Cruz-RS,São José-RS,1,1,,,,,,,RSSSF Brasil,ogol:7727628,,
 2003-0154,2003,Primeira fase,Grupo 2,21,2003-05-21,,Santo Ângelo,São Luiz,4,0,,,,,,,RSSSF Brasil,ogol:7727629,,
 2003-0155,2003,Primeira fase,Grupo 2,21,2003-05-21,,15 de Novembro,São Gabriel,1,1,,,,,,,RSSSF Brasil,ogol:7727630,,

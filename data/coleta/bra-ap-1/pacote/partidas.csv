@@ -752,7 +752,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0014,2007,1º Turno,,5,2007-05-28,,Santos-AP,Trem,1,6,,,,,,,RSSSF Brasil,,,
 2007-0015,2007,1º Turno,,5,2007-05-31,,São José-AP,Amapá,2,1,,,,,,,RSSSF Brasil,,,
 2007-0016,2007,1º Turno - Final,,,2007-06-04,,São José-AP,Trem,1,3,,,,,,,RSSSF Brasil,,,
-2007-0017,2007,2º Turno,,1,2007-06-06,,São Paulo-AP,São José-AP,0,1,,,,,,,RSSSF Brasil,,,
+2007-0017,2007,2º Turno,,1,2007-06-08,,São Paulo-AP,São José-AP,0,1,,,,,,,RSSSF Brasil,,,
 2007-0018,2007,2º Turno,,1,2007-06-09,,Cristal,Trem,1,1,,,,,,,RSSSF Brasil,,,
 2007-0019,2007,2º Turno,,1,2007-06-11,,Santos-AP,Amapá,1,3,,,,,,,RSSSF Brasil,,,
 2007-0020,2007,2º Turno,,2,2007-06-14,,Trem,São Paulo-AP,1,0,,,,,,,RSSSF Brasil,,,
@@ -787,7 +787,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0015,2008,Primeira fase,,,2008-04-19,,Mazagão,São Paulo-AP,3,1,,,,,,,RSSSF Brasil,,,
 2008-0016,2008,Primeira fase,,,2008-04-20,,Independente-AP,Macapá,2,0,,,,,,,RSSSF Brasil,,,"placar corrigido: 1-0 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as linhas da tabela da página que não fechavam fecham (BRAP1-002; a página não dá os autores"
 2008-0017,2008,Primeira fase,,,2008-04-21,,São José-AP,Cristal,1,0,,,,,,,RSSSF Brasil,,,
-2008-0018,2008,Primeira fase,,,2008-04-25,,São Paulo-AP,Trem,1,2,,,,,,,RSSSF Brasil,,,
+2008-0018,2008,Primeira fase,,,2008-04-24,,São Paulo-AP,Trem,1,2,,,,,,,RSSSF Brasil,,,
 2008-0019,2008,Primeira fase,,,2008-04-26,,Santos-AP,Mazagão,2,3,,,,,,,RSSSF Brasil,,,
 2008-0020,2008,Primeira fase,,,2008-05-01,,Amapá,Macapá,2,2,,,,,,,RSSSF Brasil,,,
 2008-0021,2008,Primeira fase,,,2008-05-03,,São Paulo-AP,Independente-AP,2,0,,,,,,,RSSSF Brasil,,,
@@ -925,7 +925,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0039,2011,2º Turno,Grupo B,1,2011-07-16,,Mazagão,Oratório,2,0,,,,,,,RSSSF Brasil,,,
 2011-0040,2011,2º Turno,Grupo B,1,2011-07-17,,São José-AP,Independente-AP,4,1,,,,,,,RSSSF Brasil,,,
 2011-0041,2011,2º Turno,Grupo B,2,2011-07-23,,Mazagão,Independente-AP,1,0,,,,,,,RSSSF Brasil,,,jogo em Macapá
-2011-0042,2011,2º Turno,Grupo B,2,2011-07-30,,São Paulo-AP,São José-AP,0,2,,,,,,,RSSSF Brasil,,,
+2011-0042,2011,2º Turno,Grupo B,2,2011-07-31,,São Paulo-AP,São José-AP,0,2,,,,,,,RSSSF Brasil,,,
 2011-0043,2011,2º Turno,Grupo B,3,2011-08-06,,Independente-AP,São Paulo-AP,4,2,,,,,,,RSSSF Brasil,,,
 2011-0044,2011,2º Turno,Grupo B,3,2011-08-10,,São José-AP,Oratório,0,1,,,,,,,RSSSF Brasil,,,
 2011-0045,2011,2º Turno,Grupo B,4,2011-08-14,,Oratório,São Paulo-AP,5,1,,,,,,,RSSSF Brasil,,,
@@ -934,7 +934,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0048,2011,2º Turno,Grupo B,5,2011-08-21,,Oratório,Independente-AP,1,1,,,,,,,RSSSF Brasil,,,
 2011-0049,2011,2º Turno - Semifinal,,,2011-08-28,,Mazagão,Ypiranga-AP,0,2,,,,,,,RSSSF Brasil,,,jogo em Macapá
 2011-0050,2011,2º Turno - Semifinal,,,2011-08-30,,Trem,Oratório,0,0,,,,,,,RSSSF Brasil,,,
-2011-0051,2011,2º Turno - Final,,,2011-09-09,,Trem,Ypiranga-AP,0,0,4,3,,,,,RSSSF Brasil,,,
+2011-0051,2011,2º Turno - Final,,,2011-09-08,,Trem,Ypiranga-AP,0,0,4,3,,,,,RSSSF Brasil,,,
 2011-0052,2011,Final,,,2011-09-14,,Trem,Santos-AP,1,0,,,,,,,RSSSF Brasil,,,
 2011-0053,2011,Final,,,2011-09-21,,Santos-AP,Trem,1,0,4,5,,,,,RSSSF Brasil,,,
 2012-0001,2012,1º Turno,,,2012-04-29,,Santos-AP,Ypiranga-AP,1,1,,,,,,,Futebol Nacional,,,

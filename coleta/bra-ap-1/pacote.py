@@ -167,7 +167,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             if c == vice_id and sit == "":
                 sit = "vice"
             linhas_cf.append([str(ano), f["pos"], nome(c), f["j"], f["v"], f["e"], f["d"], f["gp"], f["gc"], f["pts"], f["ajuste"] or 0, sit,
-                              f["fonte"], "punição de pontos (Wikipédia)" if f["ajuste"] else ""])
+                              f["fonte"], (("bônus de %d ponto%s" if f["ajuste"] > 0 else "desconto de %d ponto%s") % (abs(f["ajuste"]), "s" if abs(f["ajuste"]) > 1 else "")
+                                           + " (tabela ou nota da página)") if f["ajuste"] else ""])
         # tabelas publicadas
         for tb, linhas, nome_id in e["tabs"]:
             for r in tb.linhas:
@@ -237,7 +238,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                    if int(str(ano)[:4]) in edicoes_fn.TRES_A_NOVE else "edição sem jogos em nenhuma fonte")
             camp_txt = ("campeão pela Wikipédia e pelo Futebol Nacional (a RSSSF dá título dividido)" if str(ano) == "1972"
                         else "campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional)")
-            vice_txt = ("vice pela Wikipédia e pelo Futebol Nacional" if vice else
+            # (o vice da D-194 vem da Wikipédia e do Bola n@ Área: a nota dela já está na observação; RC5-371)
+            vice_txt = ("vice pela Wikipédia e pelo Bola n@ Área (D-194 A)" if vice and str(ano) in _imp._VICE_D194 else
+                        "vice pela Wikipédia e pelo Futebol Nacional" if vice else
                         "vice indefinido (só a Wikipédia o dá)" if _imp.VICES_WIKI.get(str(ano)) else
                         "vice indefinido (nenhuma das listas o dá)")
             obs.insert(0, f"{sem}; {camp_txt}; {vice_txt}")

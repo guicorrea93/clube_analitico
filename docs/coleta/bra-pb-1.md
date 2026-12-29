@@ -44,7 +44,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1941 | RSSSF | 6 | 29 (0) | 149 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF | 5 | 18 (0) | 79 | 0 | 2 / 1 | Astréa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 | RSSSF | 4 | 9 (0) | 61 | 0 | 5 / 0 | Astréa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1944 | RSSSF | 8 | 29 (0) | 132 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 8 | 29 (0) | 131 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 5 | 21 (0) | 105 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1946 | RSSSF | 5 | 13 (0) | 43 | 0 | 3 / 0 | Felipeia | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 9 | 34 (0) | 155 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -52,7 +52,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1949 | RSSSF | 6 | 19 (0) | 85 | 0 | 0 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 5 | 20 (0) | 75 | 0 | 0 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 6 | 19 (0) | 72 | 0 | 2 / 0 | Red Cross | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 5 | 19 (0) | 73 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 5 | 19 (0) | 72 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 6 | 15 (0) | 72 | 0 | 1 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 6 | 19 (0) | 74 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF | 6 | 30 (0) | 109 | 0 | 1 / 3 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -79,7 +79,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1977 | RSSSF | 12 | 103 (0) | 269 | 0 | 5 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 6 | 45 (0) | 129 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1979 | RSSSF | 10 | 125 (0) | 368 | 0 | 8 / 2 | Campinense | RSSSF (classificação geral publicada) |
-| 1980 | RSSSF | 9 | 99 (0) | 237 | 0 | 7 / 0 | Campinense | RSSSF (classificação geral publicada) |
+| 1980 | RSSSF | 9 | 99 (0) | 236 | 0 | 5 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 9 | 146 (0) | 422 | 0 | 5 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 10 | 175 (0) | 483 | 0 | 3 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 10 | 223 (0) | 657 | 0 | 1 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -93,8 +93,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 | RSSSF | 12 | 269 (0) | 721 | 0 | 3 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 12 | 294 (0) | 704 | 4 | 7 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 12 | 234 (0) | 492 | 0 | 5 / 5 | Sousa | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 12 | 156 (0) | 411 | 0 | 5 / 4 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 13 | 161 (0) | 403 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 12 | 156 (0) | 410 | 0 | 4 / 5 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 13 | 161 (0) | 402 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 15 | 204 (0) | 481 | 0 | 7 / 2 | Confiança-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 216 (0) | 562 | 0 | 0 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -365,8 +365,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1944
 
-- tabela publicada x jogos — 1º Turno / -: Felipeia tabela [6, 1, 1, 4, 8, 16] jogos [9, 4, 1, 4, 9, 17] — a tabela conta 6 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Palmeiras-PB tabela [6, 1, 0, 5, 4, 36] jogos [7, 0, 0, 7, 3, 37] — a tabela conta 6 jogos e as fontes trazem 7
+- tabela publicada x jogos — 1º Turno / -: Felipeia tabela [6, 1, 1, 4, 8, 16] jogos [9, 3, 1, 5, 8, 17] — a tabela conta 6 jogos e as fontes trazem 9
+- tabela publicada x jogos — 1º Turno / -: Palmeiras-PB tabela [6, 1, 0, 5, 4, 36] jogos [7, 1, 0, 6, 3, 36] — a tabela conta 6 jogos e as fontes trazem 7
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 19 de Março
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dolaport
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Felipeia
@@ -475,7 +475,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1953
 
-- tabela publicada x jogos — Fase única / -: Treze tabela [7, 5, 1, 1, 16, 8] jogos [7, 5, 1, 1, 15, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Treze tabela [7, 5, 1, 1, 16, 8] jogos [7, 5, 1, 1, 14, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: União-PB tabela [8, 3, 0, 5, 14, 19] jogos [8, 3, 0, 5, 14, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase única / -: Red Cross tabela [8, 0, 1, 7, 8, 30] jogos [8, 0, 1, 7, 8, 29] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Red Cross
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): União
@@ -798,6 +799,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1980
 
+- tabela publicada x jogos — 1º Turno - Fase final / -: Botafogo-PB tabela [6, 3, 2, 1, 7, 4] jogos [6, 3, 2, 1, 6, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno - Fase final / -: Treze tabela [6, 1, 3, 2, 6, 4] jogos [6, 1, 3, 2, 6, 3] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [31, 13, 12, 6, 41, 25] jogos [31, 13, 12, 6, 40, 25] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Treze tabela [22, 12, 6, 4, 45, 13] jogos [22, 12, 6, 4, 45, 12] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
 - Santos — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santos-PB)
 
@@ -997,6 +1002,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
+- tabela publicada x jogos — 2º Turno / -: Nacional-PB tabela [10, 6, 2, 2, 15, 7] jogos [10, 6, 2, 2, 14, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Sociedade tabela [10, 5, 1, 4, 13, 13] jogos [10, 5, 1, 4, 13, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno - Fase final / -: Santa Cruz-PB tabela [6, 5, 1, 0, 16, 2] jogos [12, 10, 1, 1, 26, 4] — a tabela conta 6 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno - Fase final / -: Botafogo-PB tabela [6, 2, 0, 4, 10, 11] jogos [12, 4, 1, 7, 14, 17] — a tabela conta 6 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno - Fase final / -: Esporte de Patos tabela [6, 1, 0, 5, 8, 16] jogos [12, 2, 0, 10, 12, 25] — a tabela conta 6 jogos e as fontes trazem 12
@@ -1004,7 +1011,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno / -: Santa Cruz-PB tabela [20, 11, 4, 5, 40, 19] jogos [32, 17, 10, 5, 60, 23] — a tabela conta 20 jogos e as fontes trazem 32
 - tabela publicada x jogos — 2º Turno / -: Esporte de Patos tabela [20, 9, 10, 1, 34, 19] jogos [32, 11, 13, 8, 44, 43] — a tabela conta 20 jogos e as fontes trazem 32
 - tabela publicada x jogos — 2º Turno / -: Sousa tabela [20, 11, 3, 6, 44, 24] jogos [26, 13, 5, 8, 55, 33] — a tabela conta 20 jogos e as fontes trazem 26
-- tabela publicada x jogos — 2º Turno / -: Nacional-PB tabela [20, 9, 7, 4, 26, 17] jogos [26, 12, 8, 6, 32, 28] — a tabela conta 20 jogos e as fontes trazem 26
+- tabela publicada x jogos — 2º Turno / -: Nacional-PB tabela [20, 9, 7, 4, 26, 17] jogos [26, 12, 8, 6, 31, 28] — a tabela conta 20 jogos e as fontes trazem 26
+- tabela publicada x jogos — 2º Turno / -: Sociedade tabela [20, 7, 4, 9, 26, 32] jogos [20, 7, 4, 9, 26, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno - Fase final / -: Santa Cruz-PB tabela [6, 5, 0, 1, 10, 2] jogos [12, 10, 1, 1, 26, 4] — a tabela conta 6 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno - Fase final / -: Botafogo-PB tabela [6, 2, 1, 3, 4, 6] jogos [12, 4, 1, 7, 14, 17] — a tabela conta 6 jogos e as fontes trazem 12
 - tabela publicada x jogos — 2º Turno - Fase final / -: Esporte de Patos tabela [6, 1, 0, 5, 4, 9] jogos [12, 2, 0, 10, 12, 25] — a tabela conta 6 jogos e as fontes trazem 12
@@ -1012,7 +1020,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — 2º Turno - Final / -: Sousa tabela [26, 14, 4, 8, 49, 30] jogos [32, 16, 6, 10, 60, 39] — a tabela conta 26 jogos e as fontes trazem 32
 - tabela publicada x jogos — 2º Turno - Final / -: Botafogo-PB tabela [26, 14, 3, 9, 39, 27] jogos [38, 17, 7, 14, 57, 44] — a tabela conta 26 jogos e as fontes trazem 38
 - tabela publicada x jogos — 2º Turno - Final / -: Esporte de Patos tabela [26, 10, 10, 6, 38, 28] jogos [38, 12, 13, 13, 48, 52] — a tabela conta 26 jogos e as fontes trazem 38
-- tabela publicada x jogos — 2º Turno - Final / -: Nacional-PB tabela [20, 9, 7, 4, 26, 17] jogos [26, 12, 8, 6, 32, 28] — a tabela conta 20 jogos e as fontes trazem 26
+- tabela publicada x jogos — 2º Turno - Final / -: Nacional-PB tabela [20, 9, 7, 4, 26, 17] jogos [26, 12, 8, 6, 31, 28] — a tabela conta 20 jogos e as fontes trazem 26
+- tabela publicada x jogos — 2º Turno - Final / -: Sociedade tabela [20, 7, 4, 9, 26, 32] jogos [20, 7, 4, 9, 26, 31] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mil Réis
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sociedade
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Socremo
@@ -1030,11 +1039,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1996
 
 - tabela publicada x jogos — 1º Turno / -: Conceição tabela [12, 5, 5, 2, 14, 11] jogos [10, 3, 5, 2, 13, 11] — a tabela conta 12 jogos e as fontes trazem 10
+- tabela publicada x jogos — 1º Turno / -: Botafogo-PB tabela [12, 4, 3, 5, 14, 14] jogos [12, 4, 3, 5, 13, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Atalaia tabela [12, 2, 6, 4, 7, 11] jogos [12, 2, 6, 4, 7, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Auto Esporte tabela [12, 2, 2, 8, 12, 28] jogos [11, 2, 2, 7, 12, 27] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — 1º Turno / -: Guarabira EC tabela [12, 1, 1, 10, 3, 18] jogos [11, 1, 1, 9, 3, 18] — a tabela conta 12 jogos e as fontes trazem 11
+- tabela publicada x jogos — 2º Turno / -: Botafogo-PB tabela [24, 11, 7, 6, 37, 22] jogos [24, 11, 7, 6, 36, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Conceição tabela [24, 11, 7, 6, 32, 24] jogos [22, 9, 7, 6, 31, 24] — a tabela conta 24 jogos e as fontes trazem 22
 - tabela publicada x jogos — 2º Turno / -: Auto Esporte tabela [24, 7, 4, 13, 28, 49] jogos [23, 7, 4, 12, 28, 48] — a tabela conta 24 jogos e as fontes trazem 23
 - tabela publicada x jogos — 2º Turno / -: Atlético-PB tabela [24, 6, 6, 12, 48, 22] jogos [24, 6, 6, 12, 18, 32] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Atalaia tabela [24, 4, 11, 9, 20, 31] jogos [24, 4, 11, 9, 20, 30] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Guarabira EC tabela [24, 3, 4, 17, 12, 41] jogos [23, 3, 4, 16, 12, 41] — a tabela conta 24 jogos e as fontes trazem 23
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atalaia
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Conceição
@@ -1261,6 +1274,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Serra Branca-PB x Treze 2016-01-11 -> 2016-02-11, ogol e Futebol Nacional ("Paraíba 2-2 Treze"); a página escreve "[Jan 11]" na rodada 4, entre a 3 (06/02) e a 5 (20/02) (RC5-293))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Campinense
 - Primeira fase: Santa Cruz-PB -1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
+- Primeira fase: Santa Cruz-PB sem o ajuste de -1 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2017
 

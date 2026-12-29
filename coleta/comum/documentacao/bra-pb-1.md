@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 104, de 1919 a 2026; sem nenhum jogo: 1920, 1921, 1924, 1925, 1926, 1927.
-- **Jogos:** 7844; **gols:** 22159; **gols com autor:** 2599 (12%); **cartões:** 0.
+- **Jogos:** 7844; **gols:** 22154; **gols com autor:** 2599 (12%); **cartões:** 0.
 - **Clubes:** 76; **artilheiros:** 57 temporadas com artilheiro (58 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 43 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2278 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 225 tabelas fecham com os jogos e 111 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1931, 1933, 1935, 1937, 1938, 1939, 1940, 1941, 1942, 1944, 1947, 1948, 1949, 1950, 1953, 1956, 1957, 1958, 1959, 1960, 1964, 1965, 1967, 1968, 1972, 1974, 1976, 1977, 1979, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2011, 2020, 2022, 2023.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 222 tabelas fecham com os jogos e 114 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1931, 1933, 1935, 1937, 1938, 1939, 1940, 1941, 1942, 1944, 1947, 1948, 1949, 1950, 1953, 1956, 1957, 1958, 1959, 1960, 1964, 1965, 1967, 1968, 1972, 1974, 1976, 1977, 1979, 1980, 1981, 1982, 1983, 1984, 1986, 1987, 1988, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2008, 2011, 2020, 2022, 2023.
 - Temporadas sem tabela para conferir: 1919, 1920, 1921, 1924, 1925, 1926, 1927, 1929, 1932, 1934, 2025.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: 2 grupos + mata-mata
 - 2023 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): 2º Turno (56); 1º Turno (55); Final (44); Primeira fase (27); 2º Turno - Final (22); 1º Turno - Final (19); Fase única (17); Segunda fase (17); 3º Turno (14); Semifinal (14); 1º Turno - Semifinal (12); 2º Turno - Semifinal (12); 2º Turno - Fase final (8); 3º Turno - Final (7); 1º Turno - Fase final (7); Fase final (6); Desempate (4); Desempate do 2º turno (3); 1º Turno - Desempate (3); Terceira fase (3); 2º Turno - Segunda fase (3); 3º Turno - Fase final (3); Fase classificatória (2); 1º Turno - Segunda fase (2); 3º Turno - Segunda fase (2); Desempate do 2º lugar (1); 4º Turno (1); Quarta fase (1); Torneio de rebaixamento (1).
+**Fases que aparecem** (número de temporadas): 2º Turno (56); 1º Turno (55); Final (45); Primeira fase (27); 2º Turno - Final (22); 1º Turno - Final (19); Fase única (17); Segunda fase (17); 3º Turno (14); Semifinal (14); 1º Turno - Semifinal (12); 2º Turno - Semifinal (12); 2º Turno - Fase final (8); 3º Turno - Final (7); 1º Turno - Fase final (7); Fase final (6); Desempate (4); Desempate do 2º turno (3); 1º Turno - Desempate (3); Terceira fase (3); 2º Turno - Segunda fase (3); 3º Turno - Fase final (3); Fase classificatória (2); 1º Turno - Segunda fase (2); 3º Turno - Segunda fase (2); Desempate do 2º lugar (1); 4º Turno (1); Quarta fase (1); Torneio de rebaixamento (1).
 
 **Observações das edições:**
 
@@ -251,7 +251,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: Sousa 1
 - 1995: Sousa 1
 - 1996: Guarabira EC -5
-- 2016: Santa Cruz-PB -1
 
 ## 7. Correções e decisões (com o motivo)
 
@@ -283,6 +282,7 @@ Registradas nos módulos de `coleta/bra-pb-1/`; cada uma também aparece no rela
 
 ### Fases da página renomeadas (por temporada) (`rsssf_pb1.FASE_ANO`)
 
+- **1983:** 2. Turno - FINALS → Final
 - **1931:** SECOND PLACE TIEBREAK → Desempate do 2º lugar
 - **1967:** 1. Turno/1st Stage → 1º Turno; 2. Turno/2nd Stage → 2º Turno; 3. TURNO/3rd Stage → 3º Turno; 4. Turno/4th Stage → 4º Turno
 - **1984:** First Round - First Phase → 1º Turno; First Round - Second Phase → 1º Turno - Fase final; Second Round - First Phase → 2º Turno; Second Round - Second Phase → 2º Turno - Fase final; Third Round - First Phase → 3º Turno; Third Round - Second Phase → 3º Turno - Fase final

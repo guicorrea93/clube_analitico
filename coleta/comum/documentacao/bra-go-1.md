@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 83, de 1944 a 2026; sem nenhum jogo: 1946, 1950, 1951, 1960, 1963, 1965, 1966.
-- **Jogos:** 8759; **gols:** 22549; **gols com autor:** 2965 (13%); **cartões:** 0.
+- **Jogos:** 8759; **gols:** 22545; **gols com autor:** 2965 (13%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 82 temporadas com artilheiro (89 linhas, com empates).
 - **Classificação final:** 76 temporadas; **rodada a rodada:** 18 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1863 linhas.
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 145 tabelas fecham com os jogos e 86 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1947, 1953, 1954, 1956, 1959, 1962, 1964, 1967, 1968, 1969, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1994, 1996, 1998, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2020, 2021, 2024.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 143 tabelas fecham com os jogos e 88 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1947, 1953, 1954, 1956, 1959, 1962, 1964, 1967, 1968, 1969, 1974, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1994, 1996, 1997, 1998, 1999, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2020, 2021, 2024.
 - Temporadas sem tabela para conferir: 1945, 1946, 1950, 1951, 1960, 1963, 1965, 1966, 1995, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.
 
@@ -183,7 +183,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1952: União-GO -1
 - 1958: Atlético-GO -2
 - 1958: Botafogo de Goiânia -2
-- 1976: Goiânia -1
 - 1977: Jataiense 2
 - 1978: Goiás 1
 - 1978: Itumbiara 1
@@ -197,8 +196,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: Anápolis 1
 - 2000: Itumbiara -3
 - 2001: Anápolis -10
-- 2002: Anapolina -3
-- 2002: Santa Helena -1
 
 ## 7. Correções e decisões (com o motivo)
 

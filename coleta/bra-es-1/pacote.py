@@ -173,7 +173,8 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             if c == vice_id and sit == "":
                 sit = "vice"
             linhas_cf.append([str(ano), f["pos"], nome(c), f["j"], f["v"], f["e"], f["d"], f["gp"], f["gc"], f["pts"], f["ajuste"] or 0, sit,
-                              f["fonte"], "punição de pontos (Wikipédia)" if f["ajuste"] else ""])
+                              f["fonte"], (("bônus de %d ponto%s" if f["ajuste"] > 0 else "desconto de %d ponto%s") % (abs(f["ajuste"]), "s" if abs(f["ajuste"]) > 1 else "")
+                                           + " (tabela ou nota da página)") if f["ajuste"] else ""])
         # tabelas publicadas
         for tb, linhas, nome_id in e["tabs"]:
             for r in tb.linhas:
@@ -229,7 +230,9 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
             cods = [codigo_podio(c) for c in PODIO_SEM_JOGOS[str(ano)] if c]
             for c, bruto in zip(cods, PODIO_SEM_JOGOS[str(ano)]):   # o clube do pódio entra no clubes.csv mesmo sem jogo
                 usados.add(c)                                         # (o Orion de 1930)
-                if bruto.startswith("rs:") and not any(not k.startswith("rsssf:" + bruto[3:] + "|") for k in nomes_fonte[c]):
+                # o nome do pódio entra sempre (RC5-370: com o "SANTOS" de 1942 da D-190, o "Santos de Aribiri" do vice de
+                # 1963 deixava de ser gravado)
+                if bruto.startswith("rs:") and ano not in nomes_fonte[c][f"rsssf:{bruto[3:]}"]:
                     nomes_fonte[c][f"rsssf:{bruto[3:]}"].append(ano)
             nome_campeao, vice = nome(cods[0]), (nome(cods[1]) if len(cods) > 1 else "")
             if vice in CAMPEOES_DIVIDIDOS.get(str(ano), []):   # o co-campeão não é vice (D-07; RN 1926: o ABC

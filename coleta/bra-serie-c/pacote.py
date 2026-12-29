@@ -21,6 +21,14 @@ from rsssf_c import rsssf
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
 
+
+def _ano_fim(ano, ps) -> int:
+    """Ano do último jogo da edição, até o ano seguinte (a edição que termina em janeiro ou fevereiro; RC5-359, como nos
+    estaduais desde o BRMA1-012); sem jogos com data, o ano da temporada."""
+    a0 = int(str(ano)[:4])
+    anos = [int(p.data[:4]) for p in ps if (p.data or "")[:4].isdigit()]
+    return max([a for a in anos if a0 <= a <= a0 + 1] or [a0])
+
 def _csv(arquivo: str, cabecalho: list[str], linhas: list[list]) -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     with open(PACOTE / arquivo, "w", encoding="utf-8", newline="") as f:
@@ -197,7 +205,7 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
         if ano == 2019:
             obs.append("jogos pelo ogol (a página da RSSSF parou na 1ª rodada)")
         a = int(str(ano)[:4])
-        linhas_e.append([str(ano), a, a if a != 2020 else 2021, e.get("nome_oficial") or NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes,
+        linhas_e.append([str(ano), a, max(_ano_fim(ano, ps), 2021 if a == 2020 else a), e.get("nome_oficial") or NOME_OFICIAL.get(ano, NOME_PADRAO), num_clubes,
                          pontos_vitoria(ano), formato(desenho), nome(campeao) if campeao else "", vice, fontes, "; ".join(obs),
                          "não" if bola else ""])
         ng = sum((p.gm or 0) + (p.gv or 0) for p in ps)

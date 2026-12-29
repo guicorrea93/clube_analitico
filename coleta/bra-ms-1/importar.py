@@ -1324,6 +1324,9 @@ NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+# ajuste que a tabela da página dá sem nota e que outra fonte desmente (ou sem nota e sem 2ª fonte): temporada ->
+# {clube: motivo}; o ajuste sai (RC5-255, 256, 365)
+SEM_AJUSTE: dict[str, dict[str, str]] = {'2002': {'Ponta Porã': 'a tabela do Grupo H da página tira 1 ponto sem nota; o Bola n@ Área dá 8 (4 J, 2-2-0), sem punição'}, '2008': {'Misto': 'a tabela da página dá 2 pontos a mais sem nota; o Bola n@ Área dá 17 na 1ª fase e 46 no total, sem bônus'}, '2001': {'Moreninhas': 'a página não fala em pontos e não há 2ª fonte'}}
 OBS_EDICAO: dict[str, list[str]] = {
     "1984": ["só o pódio (decisão do Guilherme, 22/12/2026): a página da RSSSF traz só a campanha do campeão (24 placares, "
              "sem mando nem data) e as duas finais jogadas de novo em julho de 1985 (Douradense 0-1 Corumbaense em 28/07 e "
@@ -1568,6 +1571,8 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for k in [k for k in ajustes_fase if nome(k[1]) in SEM_AJUSTE.get(str(ano), {})]:   # erro de conta da página
+        log.append(f"{ano}: {k[0]}: {nome(k[1])} sem o ajuste de {ajustes_fase.pop(k):+d} ({SEM_AJUSTE[str(ano)][nome(k[1])]})")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

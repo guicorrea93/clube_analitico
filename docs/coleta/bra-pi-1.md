@@ -108,10 +108,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 8 | 70 (0) | 215 | 0 | 0 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 8 | 69 (0) | 186 | 0 | 5 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 8 | 117 (0) | 326 | 0 | 5 / 2 | Auto Esporte-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 117 (0) | 324 | 0 | 5 / 2 | Auto Esporte-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 95 (0) | 278 | 0 | 7 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1986 | RSSSF | 8 | 67 (0) | 165 | 0 | 5 / 0 | Flamengo-PI | RSSSF (classificação geral publicada) |
+| 1986 | RSSSF | 8 | 67 (0) | 163 | 0 | 1 / 4 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 8 | 70 (0) | 135 | 0 | 4 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 78 (0) | 159 | 0 | 6 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 54 (0) | 123 | 0 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -120,9 +120,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1995 | RSSSF | 10 | 109 (0) | 272 | 0 | 9 / 0 | Corisabbá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 10 | 109 (0) | 271 | 0 | 8 / 1 | Corisabbá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 7 | 54 (0) | 131 | 0 | 2 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 8 | 68 (0) | 171 | 0 | 2 / 0 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 8 | 68 (0) | 170 | 0 | 1 / 1 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 9 | 51 (0) | 149 | 0 | 2 / 2 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 9 | 59 (0) | 194 | 0 | 4 / 2 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 10 | 95 (95) | 297 | 0 | 5 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -538,13 +538,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1983
 
 - tabela publicada x jogos — 3º Turno / -: Piauí tabela [7, 6, 1, 0, 13, 6] jogos [7, 6, 1, 0, 14, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [7, 3, 2, 2, 9, 7] jogos [7, 3, 2, 2, 9, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [7, 3, 2, 2, 9, 7] jogos [7, 3, 2, 2, 8, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Auto Esporte-PI tabela [7, 3, 1, 3, 11, 8] jogos [7, 3, 1, 3, 10, 8] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Parnaíba tabela [7, 3, 1, 3, 11, 11] jogos [7, 2, 2, 3, 9, 11] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Caiçara tabela [7, 0, 1, 6, 4, 12] jogos [7, 0, 1, 6, 4, 10] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Comercial-PI tabela [7, 0, 1, 6, 5, 20] jogos [7, 0, 2, 5, 5, 18] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [29, 14, 8, 7, 42, 29] jogos [29, 14, 8, 7, 42, 30] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Flamengo-PI tabela [29, 14, 8, 7, 42, 29] jogos [29, 14, 8, 7, 41, 30] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Auto Esporte-PI tabela [30, 15, 5, 10, 52, 34] jogos [30, 15, 5, 10, 51, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: River-PI tabela [30, 13, 7, 10, 51, 45] jogos [30, 13, 7, 10, 48, 40] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Piauí tabela [26, 12, 8, 6, 39, 33] jogos [26, 12, 8, 6, 40, 33] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Parnaíba tabela [21, 6, 7, 8, 26, 28] jogos [21, 5, 8, 8, 24, 28] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 3º Turno / -: Caiçara tabela [21, 2, 6, 13, 18, 36] jogos [21, 2, 6, 13, 18, 34] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 3º Turno / -: Comercial-PI tabela [26, 1, 5, 20, 24, 73] jogos [26, 1, 6, 19, 24, 71] — há jogo do clube sem conferência no ogol
 - Fase final: Tiradentes-PI +2 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
 - Fase final: Piauí +1 ponto(s) (tabela da página: 4 pontos com 1 V e 1 E; punição ou bônus)
@@ -560,7 +564,18 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1986
 
-- sem ocorrências
+- tabela publicada x jogos — 1º Turno / -: Piauí tabela [7, 2, 3, 2, 6, 8] jogos [7, 2, 3, 2, 6, 7] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 1º Turno / -: Auto Esporte-PI tabela [7, 2, 0, 5, 8, 20] jogos [7, 2, 0, 5, 7, 20] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Parnaíba tabela [7, 3, 2, 2, 6, 4] jogos [7, 3, 2, 2, 5, 4] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Comercial-PI tabela [7, 0, 4, 3, 6, 11] jogos [7, 0, 4, 3, 6, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno - Final / -: Piauí tabela [17, 7, 7, 3, 27, 19] jogos [17, 7, 7, 3, 27, 18] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno - Final / -: Parnaíba tabela [15, 4, 3, 8, 8, 14] jogos [15, 4, 3, 8, 7, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno - Final / -: Auto Esporte-PI tabela [14, 4, 1, 9, 15, 33] jogos [14, 4, 1, 9, 14, 33] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno - Final / -: Comercial-PI tabela [14, 1, 4, 9, 11, 23] jogos [14, 1, 4, 9, 11, 22] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Piauí tabela [19, 7, 8, 4, 28, 23] jogos [19, 7, 8, 4, 28, 22] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Parnaíba tabela [15, 4, 3, 8, 8, 14] jogos [15, 4, 3, 8, 7, 14] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Auto Esporte-PI tabela [14, 4, 1, 9, 15, 33] jogos [14, 4, 1, 9, 14, 33] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: Comercial-PI tabela [14, 1, 4, 9, 11, 23] jogos [14, 1, 4, 9, 11, 22] — há jogo do clube sem conferência no ogol
 
 ### 1987
 
@@ -601,6 +616,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1995
 
+- tabela publicada x jogos — 4º Turno / Grupo A: Paysandu-PI tabela [4, 2, 1, 1, 6, 2] jogos [4, 2, 1, 1, 6, 1] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 4º Turno / Grupo A: River-PI tabela [4, 2, 0, 2, 5, 6] jogos [4, 2, 0, 2, 4, 6] — há jogo do clube sem conferência no ogol
 - Fase final: Corisabbá +2 ponto(s) (AJUSTE_MANUAL)
 - Fase final: Caiçara +1 ponto(s) (AJUSTE_MANUAL)
 - Fase final: Parnaíba +1 ponto(s) (AJUSTE_MANUAL)
@@ -611,7 +628,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1997
 
-- sem ocorrências
+- tabela publicada x jogos — 2º Turno / -: River-PI tabela [7, 5, 0, 2, 10, 8] jogos [7, 5, 0, 2, 9, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Paysandu-PI tabela [7, 1, 1, 5, 5, 13] jogos [7, 1, 1, 5, 5, 12] — há jogo do clube sem conferência no ogol
 
 ### 1998
 

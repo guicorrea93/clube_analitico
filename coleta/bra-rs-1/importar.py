@@ -1277,12 +1277,17 @@ NO_FIM: dict[str, dict[str, str]] = {}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+# ajuste da página que punicoes.das_tabelas não pega: temporada -> {(fase, clube): pontos} (revisão de 26 e 29/12)
+AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {'1989': {('Segunda fase', 'Inter de Santa Maria'): -5, ('Segunda fase', 'Aimoré'): 2, ('Segunda fase', 'Esportivo-RS'): 1}}
+NOTA_AJUSTE: dict[str, str] = {'1989': '"*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)'}
 OBS_EDICAO: dict[str, list[str]] = {
     "1918": ["edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são "
              "campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)"],
     "1930": ["organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o "
              "seu campeonato"],
 }
+for _a, _n in NOTA_AJUSTE.items():   # o motivo do ajuste à mão, na observação da edição
+    OBS_EDICAO.setdefault(_a, []).append(f"ajuste de pontos pela página: {_n}")
 
 
 def _sem_cidade(n: str) -> str:
@@ -1465,6 +1470,11 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for (fase, clube), v in AJUSTE_MANUAL.get(str(ano), {}).items():   # ajuste da página que a regra comum não pega
+        c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
+        if c:
+            ajustes_fase[(fase, c)] = ajustes_fase.get((fase, c), 0) + v
+            log.append(f"{ano}: {fase}: {clube} {v:+d} ponto(s) (AJUSTE_MANUAL)")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

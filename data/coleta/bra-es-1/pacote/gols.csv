@@ -1179,14 +1179,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0032,Serra,Índio,,,normal,RSSSF
 2005-0032,Serra,Índio,,,normal,RSSSF
 2005-0032,Serra,Betinho,,,normal,RSSSF
-2005-0033,Estrela do Norte,Vinícius,,,normal,RSSSF
-2005-0033,Estrela do Norte,Edu,,,normal,RSSSF
-2005-0033,Vitória-ES,Edvaldo,,,normal,RSSSF
-2005-0034,CTE Colatina,Rogerinho,,,normal,RSSSF
-2005-0034,CTE Colatina,Rogerinho,,,normal,RSSSF
-2005-0034,CTE Colatina,Oliveira,,,normal,RSSSF
-2005-0035,São Mateus,Niemar,,,normal,RSSSF
-2005-0035,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0033,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0033,CTE Colatina,Rogerinho,,,normal,RSSSF
+2005-0033,CTE Colatina,Oliveira,,,normal,RSSSF
+2005-0034,São Mateus,Niemar,,,normal,RSSSF
+2005-0034,São Mateus,Rigoberto,,,normal,RSSSF
+2005-0035,Estrela do Norte,Vinícius,,,normal,RSSSF
+2005-0035,Estrela do Norte,Edu,,,normal,RSSSF
+2005-0035,Vitória-ES,Edvaldo,,,normal,RSSSF
 2005-0036,Cachoeiro,Vitinho,,,normal,RSSSF
 2005-0036,Cachoeiro,Vitinho,,,normal,RSSSF
 2005-0036,Jaguaré,Kalil,,,normal,RSSSF
@@ -2400,16 +2400,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0015,Desportiva-ES,Carlos Vítor,,,normal,RSSSF
 2013-0015,Desportiva-ES,Ícaro,,,contra,RSSSF
 2013-0015,Espírito Santo FC,Dieguinho,,,normal,RSSSF
-2013-0016,Linhares FC,Frank,,,normal,RSSSF
-2013-0016,Real Noroeste,Jonathan,,,normal,RSSSF
-2013-0016,Real Noroeste,Bruno Alves,,,normal,RSSSF
-2013-0016,Real Noroeste,Bruno Alves,,,normal,RSSSF
-2013-0018,Espírito Santo FC,Vinícius,,,normal,RSSSF
-2013-0018,Rio Branco-ES,Faioli,,,normal,RSSSF
-2013-0019,Conilon,Jeffinho,,,normal,RSSSF
-2013-0019,Aracruz,Bruno,,,normal,RSSSF
-2013-0019,Aracruz,Bombom,,,normal,RSSSF
-2013-0019,Aracruz,Émerson,,,normal,RSSSF
+2013-0017,Espírito Santo FC,Vinícius,,,normal,RSSSF
+2013-0017,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0018,Conilon,Jeffinho,,,normal,RSSSF
+2013-0018,Aracruz,Bruno,,,normal,RSSSF
+2013-0018,Aracruz,Bombom,,,normal,RSSSF
+2013-0018,Aracruz,Émerson,,,normal,RSSSF
+2013-0019,Linhares FC,Frank,,,normal,RSSSF
+2013-0019,Real Noroeste,Jonathan,,,normal,RSSSF
+2013-0019,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0019,Real Noroeste,Bruno Alves,,,normal,RSSSF
 2013-0020,Estrela do Norte,Ciélio,,,normal,RSSSF
 2013-0020,Estrela do Norte,Marcelo,,,normal,RSSSF
 2013-0020,Estrela do Norte,Nei,,,normal,RSSSF
@@ -2517,18 +2517,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0059,Desportiva-ES,David Dener,,,normal,RSSSF
 2013-0059,Desportiva-ES,Evandro,,,normal,RSSSF
 2013-0059,Linhares FC,Diego Brum,,,normal,RSSSF
-2013-0060,Rio Branco-ES,Guga,,,normal,RSSSF
-2013-0060,Rio Branco-ES,Faioli,,,normal,RSSSF
-2013-0060,Rio Branco-ES,Hítalo,,,normal,RSSSF
-2013-0060,Rio Branco-ES,Hítalo,,,normal,RSSSF
-2013-0061,Desportiva-ES,David Dener,,,normal,RSSSF
-2013-0062,Real Noroeste,Willy,,,normal,RSSSF
-2013-0062,Real Noroeste,Willy,,,normal,RSSSF
-2013-0062,Real Noroeste,Bruno Alves,,,normal,RSSSF
-2013-0062,Linhares FC,Arthur,,,normal,RSSSF
-2013-0063,Aracruz,Bombom,,,normal,RSSSF
-2013-0064,São Mateus,Jean,,,normal,RSSSF
-2013-0064,Estrela do Norte,Rincón,,,normal,RSSSF
+2013-0060,Desportiva-ES,David Dener,,,normal,RSSSF
+2013-0061,Real Noroeste,Willy,,,normal,RSSSF
+2013-0061,Real Noroeste,Willy,,,normal,RSSSF
+2013-0061,Real Noroeste,Bruno Alves,,,normal,RSSSF
+2013-0061,Linhares FC,Arthur,,,normal,RSSSF
+2013-0062,Aracruz,Bombom,,,normal,RSSSF
+2013-0063,São Mateus,Jean,,,normal,RSSSF
+2013-0063,Estrela do Norte,Rincón,,,normal,RSSSF
+2013-0064,Rio Branco-ES,Guga,,,normal,RSSSF
+2013-0064,Rio Branco-ES,Faioli,,,normal,RSSSF
+2013-0064,Rio Branco-ES,Hítalo,,,normal,RSSSF
+2013-0064,Rio Branco-ES,Hítalo,,,normal,RSSSF
 2013-0065,Espírito Santo FC,Dieguinho,,,normal,RSSSF
 2013-0065,São Mateus,Erivélton,,,normal,RSSSF
 2013-0065,São Mateus,Erivélton,,,normal,RSSSF
@@ -2588,12 +2588,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0080,Real Noroeste,Bruno Alves,,,normal,RSSSF
 2013-0081,Desportiva-ES,David Dener,,,normal,RSSSF
 2013-0081,Real Noroeste,Pedrinho,,,normal,RSSSF
-2013-0082,São Mateus,Marcinho,,,normal,RSSSF
-2013-0083,Vitória-ES,Estefan,,,normal,RSSSF
-2013-0084,Espírito Santo FC,Maicon,,,normal,RSSSF
-2013-0084,Conilon,Ramires,,,normal,RSSSF
-2013-0084,Conilon,Ramires,,,normal,RSSSF
-2013-0084,Conilon,Nado,,,normal,RSSSF
+2013-0082,Espírito Santo FC,Maicon,,,normal,RSSSF
+2013-0082,Conilon,Ramires,,,normal,RSSSF
+2013-0082,Conilon,Ramires,,,normal,RSSSF
+2013-0082,Conilon,Nado,,,normal,RSSSF
+2013-0083,São Mateus,Marcinho,,,normal,RSSSF
+2013-0084,Vitória-ES,Estefan,,,normal,RSSSF
 2013-0085,Estrela do Norte,Ronicley,,,normal,RSSSF
 2013-0085,Linhares FC,Léo Dias,,,normal,RSSSF
 2013-0085,Linhares FC,Fernando Paulista,,,contra,RSSSF

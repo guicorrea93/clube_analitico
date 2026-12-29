@@ -1334,6 +1334,13 @@ SEM_VICE: dict[str, str] = {
     "2000": "sem vice: o título está sub judice (a Wikipédia não dá vice; o Futebol Nacional não dá campeão nem vice)",
 }
 # observação de cada edição (coluna "observacao" de edicoes.csv)
+# ajuste da página que punicoes.das_tabelas não pega: temporada -> {(fase, clube): pontos} (revisão de 26 e 29/12)
+AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {'1997': {('Fase final', 'Confiança'): 5, ('Fase final', 'Itabaiana'): 1, ('Fase final', 'Sergipe'): 1}, '1998': {('Fase final', 'Lagartense'): 2}}
+NOTA_AJUSTE: dict[str, str] = {'1997': '"Table [bonus points between square brackets]" da fase final: Confiança [5], Itabaiana [1] e Sergipe [1] (RC5-365)', '1998': '"Olimpico Lagartense ... 2 extra points Final Stage" (RC5-365)'}
+# ajuste que a tabela da página dá sem nota e que outra fonte desmente (ou sem nota e sem 2ª fonte): temporada ->
+# {clube: motivo}; o ajuste sai (RC5-255, 256, 365)
+SEM_AJUSTE: dict[str, dict[str, str]] = {'1975': {'Confiança': 'a tabela do 2º turno da página dá 0 ponto com 1 E (erro de conta, sem nota)'},
+    '2000': {'Coritiba-SE': 'a classificação geral dá 22 pontos com 5 V e 6 E (são 21); o "winner of each stage gets bonus points" da página não é do Coritiba, que não venceu fase'}}
 OBS_EDICAO: dict[str, list[str]] = {
     "1922": ["vice indefinido: só a Wikipédia dá (Cotinguiba)"],
     "1932": ["vice indefinido: só a Wikipédia dá (Vasco)"],
@@ -1354,6 +1361,8 @@ OBS_EDICAO: dict[str, list[str]] = {
     "2000": ["campeão: Sergipe (RSSSF; decisão do Guilherme); a Wikipédia dá o título \"sub judice\" e conta também o "
              "Confiança, que pede o título na Justiça (Globo Esporte, 11/06/2013); o Futebol Nacional não dá campeão"],
 }
+for _a, _n in NOTA_AJUSTE.items():   # o motivo do ajuste à mão, na observação da edição
+    OBS_EDICAO.setdefault(_a, []).append(f"ajuste de pontos pela página: {_n}")
 
 def _sem_cidade(n: str) -> str:
     """"Grêmio Foot-ball Porto Alegrense (Porto Alegre)" -> "Grêmio Foot-ball Porto Alegrense"."""
@@ -1568,6 +1577,13 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
         campeao = oficial
     # punições e bônus de pontos pelas tabelas publicadas (revisão de 23/12, item 3; coleta/comum/punicoes.py)
     ajustes_fase = punicoes.das_tabelas(ano, partidas, tabs, pontos_vitoria(ano), campanha, nome, log)
+    for (fase, clube), v in AJUSTE_MANUAL.get(str(ano), {}).items():   # ajuste da página que a regra comum não pega
+        c = next((x for p in partidas for x in (p.mandante, p.visitante) if nome(x) == clube), None)
+        if c:
+            ajustes_fase[(fase, c)] = ajustes_fase.get((fase, c), 0) + v
+            log.append(f"{ano}: {fase}: {clube} {v:+d} ponto(s) (AJUSTE_MANUAL)")
+    for k in [k for k in ajustes_fase if nome(k[1]) in SEM_AJUSTE.get(str(ano), {})]:   # erro de conta da página
+        log.append(f"{ano}: {k[0]}: {nome(k[1])} sem o ajuste de {ajustes_fase.pop(k):+d} ({SEM_AJUSTE[str(ano)][nome(k[1])]})")
     ajustes = punicoes.total(ajustes_fase)
     final = classificacao(ano, partidas, tabs, ajustes, campeao, log, ajustes_fase)
     conf = conferir(ano, partidas, tabs)

@@ -1226,7 +1226,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Finals: Itapipoca 1-0 Calouros do Ar (1994-07-27)
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Quixadá 1-0 Ceará (1994-10-02)
 - jogo só no ogol, incluído em First Phase (top 4 qualify for semifinals): Fortaleza 1-1 Itapipoca (1994-10-02)
-- Primeira fase: América-CE -1 ponto(s) (tabela da página: 3 pontos com 1 V e 2 E; a página fala em pontos descontados)
+- Primeira fase: América-CE com 3 pontos na tabela (-1), mas a linha não fecha com os jogos lidos: sem ajuste
 
 ### 1995
 

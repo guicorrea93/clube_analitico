@@ -185,7 +185,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1953-0019,1953,Fase única,,,1953-05-24,,Goiás,Anapolina,4,0,,,,,,,RSSSF Brasil,,,
 1953-0020,1953,Fase única,,,1953-05-30,,Goiânia,União-GO,5,0,,,,,,,RSSSF Brasil,,,
 1953-0021,1953,Fase única,,,1953-05-30,,São Francisco-GO,Anápolis,1,0,,,,,,,RSSSF Brasil,,,0-1?
-1953-0022,1953,Fase única,,,1953-05-31,,Atlético-GO,Anapolina,1,0,,,awd,,,,RSSSF Brasil,,,resultado 1-0 dado no tribunal (o jogo terminou 3-3); Anapolina fielded irregular player
+1953-0022,1953,Fase única,,,1953-05-31,,Atlético-GO,Anapolina,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Atlético-GO; resultado 1-0 dado no tribunal (o jogo terminou 3-3); Anapolina fielded irregular player
 1953-0023,1953,Fase única,,,1953-05-31,,Ipiranga-GO,Botafogo de Goiânia,3,1,,,,,,,RSSSF Brasil,,,
 1953-0024,1953,Fase única,,,1953-06-07,,Goiás,Anápolis,5,1,,,,,,,RSSSF Brasil,,,
 1953-0025,1953,Fase única,,,1953-06-07,,São Francisco-GO,Goiânia,2,4,,,,,,,RSSSF Brasil,,,
@@ -5789,7 +5789,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0046,1997,Primeira fase,,8,1997-03-02,,Aparecidense,Goiânia,2,1,,,,,,,RSSSF Brasil,,,
 1997-0047,1997,Primeira fase,,8,1997-03-02,,Anapolina,Itumbiara,2,2,,,,,,,RSSSF Brasil,,,
 1997-0048,1997,Primeira fase,,8,1997-03-02,,Santa Helena,CRAC,1,4,,,,,,,RSSSF Brasil,,,
-1997-0049,1997,Primeira fase,,9,1997-03-05,,Aparecidense,América-GO,1,0,,,awd,,,,RSSSF Brasil,,,awarded 1-0 after abd at 82' - score 2-2 - when América had only 6 players left (5 sent off)
+1997-0049,1997,Primeira fase,,9,1997-03-05,,Aparecidense,América-GO,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Aparecidense; awarded 1-0 after abd at 82' - score 2-2 - when América had only 6 players left (5 sent off)
 1997-0050,1997,Primeira fase,,9,1997-03-08,,Goiânia,Vila Nova-GO,0,2,,,,,,,RSSSF Brasil,,,
 1997-0051,1997,Primeira fase,,9,1997-03-09,,Goiás,Santa Helena,2,1,,,,,,,RSSSF Brasil,,,
 1997-0052,1997,Primeira fase,,9,1997-03-09,,CRAC,Atlético-GO,2,2,,,,,,,RSSSF Brasil,,,
@@ -6072,7 +6072,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0142,1998,Segunda fase,,2,1998-05-20,,Atlético-GO,Vila Nova-GO,1,1,,,,,,,RSSSF Brasil,,,
 1998-0143,1998,Segunda fase,,3,1998-05-24,,Goiás,Atlético-GO,2,2,,,,,,,RSSSF Brasil,,,
 1998-0144,1998,Segunda fase,,3,1998-05-24,,Vila Nova-GO,Anápolis,3,2,,,,,,,RSSSF Brasil,,,
-1998-0145,1998,Quartas de final,,,1998-04-26,,Itumbiara,Goiás,0,1,,,awd,,,,RSSSF Brasil,,,resultado 0-1 dado no tribunal; abandoned in 2nd half by Itumbiara at 0-0
+1998-0145,1998,Quartas de final,,,1998-04-26,,Itumbiara,Goiás,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Goiás; resultado 0-1 dado no tribunal; abandoned in 2nd half by Itumbiara at 0-0
 1998-0146,1998,Quartas de final,,,1998-04-26,,Santa Helena,Vila Nova-GO,2,3,,,,,,,RSSSF Brasil,,,
 1998-0147,1998,Quartas de final,,,1998-04-26,,Atlético-GO,CRAC,0,0,,,,,,,RSSSF Brasil,,,
 1998-0148,1998,Quartas de final,,,1998-04-26,,Jataiense,Anápolis,2,3,,,,,,,RSSSF Brasil,,,
@@ -6283,7 +6283,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0065,2000,Primeira fase,,10,2000-03-15,,Goiás,Minaçu,2,1,,,,,,,RSSSF Brasil,,,
 2000-0066,2000,Primeira fase,,10,2000-03-15,,Goiatuba EC,Caldas,1,1,,,,,,,RSSSF Brasil,,,
 2000-0067,2000,Primeira fase,,10,2000-03-15,,Anápolis,União Inhumas,2,6,,,,,,,RSSSF Brasil,,,
-2000-0068,2000,Primeira fase,,10,2000-03-15,,Aparecida-GO,Goiânia,0,1,,,awd,,,,RSSSF Brasil,,,resultado 0-1 dado no tribunal (o jogo terminou 1-1)
+2000-0068,2000,Primeira fase,,10,2000-03-15,,Aparecida-GO,Goiânia,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Goiânia; resultado 0-1 dado no tribunal (o jogo terminou 1-1)
 2000-0069,2000,Primeira fase,,10,2000-03-15,,Rioverdense,Anapolina,1,0,,,,,,,RSSSF Brasil,,,
 2000-0070,2000,Primeira fase,,10,2000-03-16,,Goianésia,Atlético-GO,1,1,,,,,,,RSSSF Brasil,,,
 2000-0071,2000,Primeira fase,,11,2000-03-18,,Vila Nova-GO,Goiatuba EC,3,1,,,,,,,RSSSF Brasil,,,

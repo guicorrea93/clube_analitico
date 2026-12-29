@@ -4783,7 +4783,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1985-0039,1985,1º Turno - Segunda fase,Grupo B,5,1985-06-19,,Atlético Caruaru,América-PE,2,0,,,,,,,RSSSF Brasil,,,
 1985-0040,1985,1º Turno - Segunda fase,Grupo B,4,1985-06-22,,Atlético Caruaru,Íbis,2,0,,,,,,,RSSSF Brasil,,,
 1985-0041,1985,1º Turno - Desempate,,,1985-06-01,,Central,Sport,1,0,,,,,,,RSSSF Brasil,,,
-1985-0042,1985,1º Turno - Desempate,Grupo B,1,1985-05-12,,Ferroviário do Recife,Íbis,0,1,,,awd,,,,RSSSF Brasil,,,resultado 0-1 dado no tribunal; placar de campo 5-1; prel. Sport x Central
+1985-0042,1985,1º Turno - Desempate,Grupo B,1,1985-05-12,,Ferroviário do Recife,Íbis,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Íbis; resultado 0-1 dado no tribunal; placar de campo 5-1; prel. Sport x Central
 1985-0043,1985,1º Turno - Desempate,Grupo B,4,1985-05-16,,Íbis,Santo Amaro-PE,0,0,,,,,,,RSSSF Brasil,,,
 1985-0044,1985,1º Turno - Desempate,Grupo B,2,1985-05-19,,Ferroviário do Recife,Paulistano-PE,2,3,,,,,,,RSSSF Brasil,,,
 1985-0045,1985,1º Turno - Desempate,Grupo B,2,1985-05-19,,Íbis,Atlético Caruaru,1,0,,,,,,,RSSSF Brasil,,,
@@ -6778,7 +6778,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0067,2000,Segunda fase,,5,2000-04-22,,Porto-PE,Unibol Pernambuco,0,0,,,,,,,RSSSF Brasil,ogol:8031916,,
 2000-0068,2000,Segunda fase,,5,2000-04-22,,Central,Náutico,1,1,,,,,,,RSSSF Brasil,ogol:8031920,,
 2000-0069,2000,Segunda fase,,5,2000-04-22,,Santa Cruz,Íbis,7,1,,,,,,,RSSSF Brasil,ogol:8031919,,
-2000-0070,2000,Segunda fase,,5,2000-04-22,,Ferroviário Serra Talhada,Santa Cruz,0,3,,,,,,,RSSSF Brasil,ogol:8031918,,
+2000-0070,2000,Segunda fase,,5,2000-04-22,,Ferroviário Serra Talhada,Vitória das Tabocas,0,3,,,,,,,RSSSF Brasil,ogol:8031918,,
 2000-0071,2000,Segunda fase,,6,2000-04-29,,Porto-PE,Sport,2,2,,,,,,,RSSSF Brasil,ogol:8031921,,
 2000-0072,2000,Segunda fase,,6,2000-04-29,,Ferroviário Serra Talhada,Santa Cruz,0,2,,,,,,,RSSSF Brasil,ogol:8031922,,
 2000-0073,2000,Segunda fase,,6,2000-04-29,,Náutico,Unibol Pernambuco,3,0,,,,,,,RSSSF Brasil,ogol:8031924,,

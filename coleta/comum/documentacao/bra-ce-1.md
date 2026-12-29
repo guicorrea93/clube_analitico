@@ -219,7 +219,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1992: Fortaleza -5
 - 1992: Quixadá -5
-- 1994: América-CE -1
 - 1997: Ceará 4
 - 1997: Fortaleza 1
 - 1997: Ferroviário-CE 1

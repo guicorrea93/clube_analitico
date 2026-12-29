@@ -277,62 +277,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1981,2º Turno - Segunda fase,3,Piauí,2,3,3,1,1,1,5,4,meio
 1981,2º Turno - Segunda fase,3,Flamengo-PI,3,3,3,1,1,1,5,5,meio
 1981,2º Turno - Segunda fase,3,Tiradentes-PI,4,2,3,0,2,1,2,5,meio
-1986,1º Turno,1,River-PI,1,2,1,1,0,0,5,1,meio
-1986,1º Turno,1,Caiçara,2,2,1,1,0,0,2,0,meio
-1986,1º Turno,1,Flamengo-PI,3,2,1,1,0,0,2,0,meio
-1986,1º Turno,1,Piauí,4,1,1,0,1,0,0,0,meio
-1986,1º Turno,1,Tiradentes-PI,5,1,1,0,1,0,0,0,meio
-1986,1º Turno,1,Comercial-PI,6,0,1,0,0,1,0,2,meio
-1986,1º Turno,1,Parnaíba,7,0,1,0,0,1,0,2,meio
-1986,1º Turno,1,Auto Esporte-PI,8,0,1,0,0,1,1,5,meio
-1986,1º Turno,2,Flamengo-PI,1,4,2,2,0,0,7,0,meio
-1986,1º Turno,2,River-PI,2,3,2,1,1,0,5,1,meio
-1986,1º Turno,2,Caiçara,3,3,2,1,1,0,3,1,meio
-1986,1º Turno,2,Tiradentes-PI,4,3,2,1,1,0,1,0,meio
-1986,1º Turno,2,Piauí,5,2,2,0,2,0,1,1,meio
-1986,1º Turno,2,Parnaíba,6,1,2,0,1,1,0,2,meio
-1986,1º Turno,2,Comercial-PI,7,0,2,0,0,2,0,3,meio
-1986,1º Turno,2,Auto Esporte-PI,8,0,2,0,0,2,1,10,meio
-1986,1º Turno,3,Flamengo-PI,1,5,3,2,1,0,9,2,meio
-1986,1º Turno,3,River-PI,2,4,3,1,2,0,5,1,meio
-1986,1º Turno,3,Caiçara,3,4,3,1,2,0,5,3,meio
-1986,1º Turno,3,Piauí,4,4,3,1,2,0,2,1,meio
-1986,1º Turno,3,Tiradentes-PI,5,4,3,1,2,0,1,0,meio
-1986,1º Turno,3,Auto Esporte-PI,6,2,3,1,0,2,4,11,meio
-1986,1º Turno,3,Parnaíba,7,1,3,0,1,2,0,3,meio
-1986,1º Turno,3,Comercial-PI,8,0,3,0,0,3,1,6,meio
-1986,1º Turno,4,Flamengo-PI,1,7,4,3,1,0,12,2,meio
-1986,1º Turno,4,Caiçara,2,6,4,2,2,0,6,3,meio
-1986,1º Turno,4,Piauí,3,6,4,2,2,0,4,2,meio
-1986,1º Turno,4,River-PI,4,4,4,1,2,1,5,4,meio
-1986,1º Turno,4,Tiradentes-PI,5,4,4,1,2,1,1,1,meio
-1986,1º Turno,4,Parnaíba,6,3,4,1,1,2,1,3,meio
-1986,1º Turno,4,Auto Esporte-PI,7,2,4,1,0,3,4,12,meio
-1986,1º Turno,4,Comercial-PI,8,0,4,0,0,4,2,8,meio
-1986,1º Turno,5,Flamengo-PI,1,8,5,3,2,0,13,3,meio
-1986,1º Turno,5,Caiçara,2,8,5,3,2,0,9,5,meio
-1986,1º Turno,5,Piauí,3,6,5,2,2,1,4,3,meio
-1986,1º Turno,5,Tiradentes-PI,4,5,5,1,3,1,2,2,meio
-1986,1º Turno,5,Auto Esporte-PI,5,4,5,2,0,3,5,12,meio
-1986,1º Turno,5,River-PI,6,4,5,1,2,2,7,7,meio
-1986,1º Turno,5,Parnaíba,7,3,5,1,1,3,1,4,meio
-1986,1º Turno,5,Comercial-PI,8,2,5,1,0,4,3,8,meio
-1986,1º Turno,6,Caiçara,1,10,6,4,2,0,14,6,meio
-1986,1º Turno,6,Flamengo-PI,2,9,6,3,3,0,15,5,meio
-1986,1º Turno,6,Tiradentes-PI,3,7,6,2,3,1,5,2,meio
-1986,1º Turno,6,Piauí,4,7,6,2,3,1,6,5,meio
-1986,1º Turno,6,River-PI,5,6,6,2,2,2,9,8,meio
-1986,1º Turno,6,Auto Esporte-PI,6,4,6,2,0,4,6,17,meio
-1986,1º Turno,6,Parnaíba,7,3,6,1,1,4,1,7,meio
-1986,1º Turno,6,Comercial-PI,8,2,6,1,0,5,4,10,meio
-1986,1º Turno,7,Caiçara,1,12,7,5,2,0,16,7,meio
-1986,1º Turno,7,Flamengo-PI,2,11,7,4,3,0,17,6,meio
-1986,1º Turno,7,Tiradentes-PI,3,9,7,3,3,1,8,4,meio
-1986,1º Turno,7,River-PI,4,8,7,3,2,2,12,8,meio
-1986,1º Turno,7,Piauí,5,7,7,2,3,2,6,8,meio
-1986,1º Turno,7,Auto Esporte-PI,6,4,7,2,0,5,8,20,meio
-1986,1º Turno,7,Parnaíba,7,3,7,1,1,5,2,9,meio
-1986,1º Turno,7,Comercial-PI,8,2,7,1,0,6,5,12,meio
 1996,1º Turno,1,River-PI,1,3,1,1,0,0,3,0,meio
 1996,1º Turno,1,Corisabbá,2,3,1,1,0,0,2,1,meio
 1996,1º Turno,1,Paysandu-PI,3,3,1,1,0,0,2,1,meio
@@ -495,70 +439,6 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1997,1º Turno,8,Caiçara,6,7,7,2,1,4,13,13,meio
 1997,1º Turno,8,Parnaíba,7,5,7,1,2,4,5,9,meio
 1997,1º Turno,8,Paysandu-PI,8,5,7,1,2,4,8,14,meio
-1997,2º Turno,1,River-PI,1,3,1,1,0,0,3,1,meio
-1997,2º Turno,1,Parnaíba,2,3,1,1,0,0,2,0,meio
-1997,2º Turno,1,Flamengo-PI,3,3,1,1,0,0,1,0,meio
-1997,2º Turno,1,4 de Julho,4,0,0,0,0,0,0,0,meio
-1997,2º Turno,1,Picos,5,0,0,0,0,0,0,0,meio
-1997,2º Turno,1,Paysandu-PI,6,0,1,0,0,1,0,1,meio
-1997,2º Turno,1,Caiçara,7,0,1,0,0,1,1,3,meio
-1997,2º Turno,1,Corisabbá,8,0,1,0,0,1,0,2,meio
-1997,2º Turno,2,River-PI,1,6,2,2,0,0,4,1,meio
-1997,2º Turno,2,Flamengo-PI,2,4,2,1,1,0,2,1,meio
-1997,2º Turno,2,Paysandu-PI,3,3,2,1,0,1,3,2,meio
-1997,2º Turno,2,Parnaíba,4,3,2,1,0,1,2,1,meio
-1997,2º Turno,2,4 de Julho,5,3,1,1,0,0,1,0,meio
-1997,2º Turno,2,Corisabbá,6,1,2,0,1,1,1,3,meio
-1997,2º Turno,2,Picos,7,0,1,0,0,1,0,1,meio
-1997,2º Turno,2,Caiçara,8,0,2,0,0,2,2,6,meio
-1997,2º Turno,3,River-PI,1,9,3,3,0,0,5,1,meio
-1997,2º Turno,3,Parnaíba,2,6,3,2,0,1,5,1,meio
-1997,2º Turno,3,Flamengo-PI,3,5,3,1,2,0,3,2,meio
-1997,2º Turno,3,4 de Julho,4,4,2,1,1,0,2,1,meio
-1997,2º Turno,3,Picos,5,3,2,1,0,1,1,1,meio
-1997,2º Turno,3,Paysandu-PI,6,3,3,1,0,2,3,5,meio
-1997,2º Turno,3,Corisabbá,7,1,3,0,1,2,1,4,meio
-1997,2º Turno,3,Caiçara,8,0,3,0,0,3,2,7,meio
-1997,2º Turno,4,River-PI,1,12,4,4,0,0,8,3,meio
-1997,2º Turno,4,Parnaíba,2,9,4,3,0,1,7,1,meio
-1997,2º Turno,4,4 de Julho,3,7,3,2,1,0,4,1,meio
-1997,2º Turno,4,Flamengo-PI,4,5,4,1,2,1,3,4,meio
-1997,2º Turno,4,Picos,5,3,3,1,0,2,3,4,meio
-1997,2º Turno,4,Caiçara,6,3,4,1,0,3,3,7,meio
-1997,2º Turno,4,Paysandu-PI,7,3,4,1,0,3,3,7,meio
-1997,2º Turno,4,Corisabbá,8,1,4,0,1,3,1,5,meio
-1997,2º Turno,5,River-PI,1,12,5,4,0,1,9,5,meio
-1997,2º Turno,5,Parnaíba,2,9,5,3,0,2,8,4,meio
-1997,2º Turno,5,Flamengo-PI,3,8,5,2,2,1,5,5,meio
-1997,2º Turno,5,4 de Julho,4,7,4,2,1,1,5,3,meio
-1997,2º Turno,5,Picos,5,6,4,2,0,2,6,5,meio
-1997,2º Turno,5,Caiçara,6,6,5,2,0,3,5,8,meio
-1997,2º Turno,5,Paysandu-PI,7,3,4,1,0,3,3,7,meio
-1997,2º Turno,5,Corisabbá,8,1,4,0,1,3,1,5,meio
-1997,2º Turno,6,River-PI,1,15,6,5,0,1,10,5,meio
-1997,2º Turno,6,4 de Julho,2,10,5,3,1,1,7,3,meio
-1997,2º Turno,6,Parnaíba,3,9,6,3,0,3,8,6,meio
-1997,2º Turno,6,Picos,4,9,5,3,0,2,8,6,meio
-1997,2º Turno,6,Flamengo-PI,5,8,5,2,2,1,5,5,meio
-1997,2º Turno,6,Caiçara,6,6,5,2,0,3,5,8,meio
-1997,2º Turno,6,Paysandu-PI,7,3,5,1,0,4,3,8,meio
-1997,2º Turno,6,Corisabbá,8,1,5,0,1,4,2,7,meio
-1997,2º Turno,7,River-PI,1,15,7,5,0,2,10,8,meio
-1997,2º Turno,7,4 de Julho,2,13,6,4,1,1,10,3,meio
-1997,2º Turno,7,Picos,3,12,6,4,0,2,10,7,meio
-1997,2º Turno,7,Parnaíba,4,10,7,3,1,3,10,8,meio
-1997,2º Turno,7,Flamengo-PI,5,8,6,2,2,2,6,7,meio
-1997,2º Turno,7,Caiçara,6,7,6,2,1,3,7,10,meio
-1997,2º Turno,7,Corisabbá,7,4,6,1,1,4,7,9,meio
-1997,2º Turno,7,Paysandu-PI,8,3,6,1,0,5,5,13,meio
-1997,2º Turno,8,4 de Julho,1,16,7,5,1,1,15,5,meio
-1997,2º Turno,8,River-PI,2,15,7,5,0,2,10,8,meio
-1997,2º Turno,8,Picos,3,13,7,4,1,2,10,7,meio
-1997,2º Turno,8,Flamengo-PI,4,11,7,3,2,2,8,7,meio
-1997,2º Turno,8,Parnaíba,5,10,7,3,1,3,10,8,meio
-1997,2º Turno,8,Caiçara,6,7,7,2,1,4,7,12,meio
-1997,2º Turno,8,Corisabbá,7,4,7,1,1,5,9,14,meio
-1997,2º Turno,8,Paysandu-PI,8,4,7,1,1,5,5,13,meio
 2001,1º Turno,1,Flamengo-PI,1,3,1,1,0,0,3,0,meio
 2001,1º Turno,1,Oeiras AC,2,1,1,0,1,0,3,3,meio
 2001,1º Turno,1,Parnaíba,3,1,1,0,1,0,3,3,meio

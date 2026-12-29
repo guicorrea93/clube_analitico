@@ -70,7 +70,14 @@ TRADUCOES: list[tuple[str, str]] = [
     (r"abandoned at (\d+-\d+) due to pitch invasion, awarded (\d+-\d+)",
      r"encerrado com \1 por invasão de campo; resultado \2 dado no tribunal"),
     (r"awarded (\d+-\d+), originally (\d+-\d+)", r"resultado \1 dado no tribunal (o jogo terminou \2)"),
+    # "points awarded to Rio Negro in Sep 13" e "Caiçara fielded five irregular players" (Piauiense 1961; RC5-368)
+    (r"points awarded to (.+?) in (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? (\d{1,2})",
+     lambda m: f"pontos dados ao {m[1]} em {int(m[3]):02d}/"
+               f"{'jan feb mar apr may jun jul aug sep oct nov dec'.split().index(m[2].lower()[:3]) + 1:02d}"),
     (r"points awarded to (.+)", r"pontos dados ao \1"),
+    (r"(.+?) fielded (an?|one|two|three|four|five|six|\d+) (?:irregular|ineligible) players?",
+     lambda m: f"o {m[1]} escalou {dict(a='um', an='um', one='um', two='dois', three='três', four='quatro', five='cinco', six='seis').get(m[2].lower(), m[2])} "
+               f"jogador{'' if m[2].lower() in ('a', 'an', 'one', '1') else 'es'} irregular{'' if m[2].lower() in ('a', 'an', 'one', '1') else 'es'}"),
     (r"match interrupted at (\d+) minutes", r"jogo interrompido aos \1 min"),
     (r"interrupted at (\d+) minutes", r"interrompido aos \1 min"),
     # "orginally" (sic) e o "Round 3" de outra linha colado na nota (A2 1985; RC4-013)

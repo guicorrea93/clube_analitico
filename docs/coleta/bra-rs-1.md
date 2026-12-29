@@ -104,7 +104,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 0 / 4 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 17 | 174 (170) | 507 | 0 | 8 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 18 | 200 (200) | 568 | 0 | 3 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 18 | 200 (200) | 566 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1843,7 +1843,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Lajeadense 3-0 Aimoré (1989-08-06)
 - só na RSSSF (não achado no ogol): Aimoré 1-1 Santa Cruz-RS (1989-08-13)
 - vencedor da final pelos jogos (Juventude) diferente do campeão oficial (Grêmio); fica o oficial
-- classificação geral da página: Passo Fundo -1 ponto(s) no total (3 pontos com 1 V e 2 E)
+- Quadrangular First Stage Standings: Passo Fundo com 3 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
+- Segunda fase: Inter de Santa Maria -5 ponto(s) (AJUSTE_MANUAL)
+- Segunda fase: Aimoré +2 ponto(s) (AJUSTE_MANUAL)
+- Segunda fase: Esportivo-RS +1 ponto(s) (AJUSTE_MANUAL)
 - vice pela Wikipédia: Internacional (Futebol Nacional (Internacional) e Wikipédia (Internacional-RS); o 2º da tabela é o Juventude)
 - "The Last two are relegated" na página, mas Passo Fundo joga a edição seguinte: não marcado
 - rebaixados pela regra escrita na página (os últimos da classificação final): Inter de Santa Maria
@@ -2503,6 +2506,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Segunda fase / Grupo 2: Veranópolis -1 ponto(s) (tabela da página: 4 pontos com 1 V e 2 E; punição ou bônus)
 - classificação geral da página: Brasil de Pelotas +1 ponto(s) no total (14 pontos com 4 V e 1 E)
 - classificação geral da página: Passo Fundo +1 ponto(s) no total (9 pontos com 2 V e 2 E)
+- Segunda fase: Veranópolis sem o ajuste de -1 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 1997
 
@@ -2599,7 +2603,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2003
 
-- Primeira fase / Grupo 2: Palmeirense -2 ponto(s) (tabela da página: 19 pontos com 5 V e 6 E; punição ou bônus)
+- tabela publicada x jogos — Primeira fase / Grupo 2: São Gabriel tabela [26, 13, 5, 8, 42, 34] jogos [26, 13, 5, 8, 42, 33] — placar diverge entre RSSSF e ogol em Palmeirense x São Gabriel (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 2: Esportivo-RS tabela [26, 10, 8, 8, 37, 31] jogos [26, 10, 8, 8, 36, 31] — placar diverge entre RSSSF e ogol em Palmeirense x Esportivo-RS (None-None x 0-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / Grupo 2: Palmeirense tabela [26, 5, 6, 15, 25, 52] jogos [26, 5, 6, 15, 24, 51] — placar diverge entre RSSSF e ogol em Palmeirense x São Gabriel (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- Primeira fase / Grupo 2: Palmeirense com 19 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Primeira fase / Grupo 2: São Luiz -1 ponto(s) (tabela da página: 17 pontos com 4 V e 6 E; punição ou bônus)
 
 ### 2004

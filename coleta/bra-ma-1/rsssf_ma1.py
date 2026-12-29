@@ -351,8 +351,17 @@ _ACENTOS_PERDIDOS = {"Prorroga\ufffd\ufffdo": "Prorrogação", "prorroga\ufffd\u
                      # Maranhense 1996-2002: as letras acentuadas perdidas na página
                      **{n.replace("?", "\ufffd"): n.replace("?", c) for n, c in (
                          ("A?ailandia", "ç"), ("Cod?", "ó"), ("Coroat?", "á"), ("Ferrovi?rio", "á"), ("Maranh?o", "ã"),
-                         ("Pindar?", "é"), ("Sampaio Corr?a", "ê"), ("S?o Bento", "ã"), ("Santa In?s", "ê"),
-                         ("S?o Lu?s", "ã"), ("S?o Jos?", "ã"))}}
+                         ("Pindar?", "é"), ("Sampaio Corr?a", "ê"), ("S?o Bento", "ã"), ("Santa In?s", "ê"))},
+                     # (com duas letras diferentes: antes "São Luãs" e "São Josã", no grupo de 1996)
+                     **{n.replace("?", "�"): c for n, c in (
+                         ("S?o Lu?s", "São Luís"), ("S?o Jos?", "São José"), ("S?o", "São"),
+                         # autores de 2001 e 2002 (RC5-364): a única letra acentuada que cabe
+                         ("Lu?s", "Luís"), ("Andr?", "André"), ("Ad?o", "Adão"), ("Cl?udio", "Cláudio"), ("M?rcio", "Márcio"),
+                         ("F?bio", "Fábio"), ("Z?", "Zé"), ("Carl?o", "Carlão"), ("L?cio", "Lúcio"), ("C?cero", "Cícero"),
+                         ("Atl?tico", "Atlético"), ("Castel?o", "Castelão"), ("Patr?cio", "Patrício"), ("Fl?vio", "Flávio"),
+                         ("Associa??o", "Associação"), ("C?sar", "César"), ("R?bson", "Róbson"), ("Gen?lson", "Genílson"),
+                         ("Jo?o", "João"), ("J?nior", "Júnior"), ("Neg?o", "Negão"), ("Cl?ber", "Cléber"), ("Mi?do", "Miúdo"),
+                         ("Sarar?", "Sarará"), ("Maraj?", "Marajá"))}}
 
 
 def _acentos(t: str) -> str:

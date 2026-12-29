@@ -108,6 +108,10 @@ for _arq in [f"rj{a}.htm" for a in range(1906, 2027)] + ["rj1979s.htm"]:
     if int(_arq[2:6]) <= 1990:   # em 1993 e 1995 piora a leitura
         rsssf.CORRECOES.setdefault(_arq, []).append((_linha_de_jogo, None, "data dd/mm na frente e o local do jogo no fim"))
 rsssf.CORRECOES["rj1937.htm"].append((_fmd_1937, None, "1937 FMD: data \"dd / mm –\" e os jogos do dia nas linhas de baixo"))
+# 2015: o título "Desempate - Descenso" (Nova Iguaçu x Boavista) não era lido, e os dois jogos ficavam na semifinal: a fase
+# alcançada punha os dois em 5º e 6º, à frente do Madureira (RC5-282); o desempate do rebaixamento não conta como avanço
+rsssf.CORRECOES.setdefault("rj2015.htm", []).append(
+    (r"(?m)^[ \t]*Desempate - Descenso[ \t]*$", "Relegation Playoff", "o desempate do rebaixamento é uma fase à parte"))
 rsssf.CORRECOES.setdefault("rj1921.htm", []).append(
     (r"(?m)^(\[Sep 04, 1921\] Flamengo) 1-1 (América)[ \t]*\n[ \t]*Extra-Time: Flamengo 1-0 América.*$",
      r"\1 2-1 \2  [after extra time; 1-1 after 90 minutes; Flamengo champions]",

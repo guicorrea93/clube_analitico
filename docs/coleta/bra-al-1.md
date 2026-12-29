@@ -38,7 +38,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1938 | RSSSF | 6 | 31 (0) | 128 | 7 | 0 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1940 | RSSSF | 6 | 26 (0) | 134 | 0 | 1 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 6 | 26 (0) | 132 | 0 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1942 | RSSSF | 4 | 18 (0) | 94 | 0 | 1 / 0 | CSA | RSSSF (classificação geral publicada) |
 | 1944 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -241,6 +241,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — 1º Turno / -: Barroso tabela [5, 2, 0, 3, 7, 12] jogos [5, 2, 0, 3, 5, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Santa Cruz-AL tabela [5, 0, 2, 3, 8, 20] jogos [5, 0, 2, 3, 8, 18] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Nordeste tabela [5, 1, 3, 1, 13, 15] jogos [5, 1, 3, 1, 11, 15] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — 2º Turno / -: Barroso tabela [3, 0, 0, 3, 0, 7] jogos [3, 0, 0, 3, 0, 5] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Barroso
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CRB
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): CSA

@@ -111,7 +111,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 197 | 3 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 14 | 105 (104) | 320 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 14 | 105 (104) | 319 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 14 | 143 (143) | 368 | 172 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 2 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1414,9 +1414,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2006
 
-- tabela publicada x jogos — Fase preliminar / -: Castanhal tabela [9, 6, 3, 0, 22, 11] jogos [9, 7, 2, 0, 21, 8] — placar diverge entre RSSSF e ogol em Castanhal x Tiradentes-PA (1-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase preliminar / -: Castanhal tabela [9, 6, 3, 0, 22, 11] jogos [9, 7, 2, 0, 20, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase preliminar / -: Águia tabela [9, 5, 2, 2, 14, 9] jogos [9, 5, 2, 2, 13, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase preliminar / -: Tiradentes-PA tabela [9, 0, 4, 5, 7, 19] jogos [9, 0, 3, 6, 5, 18] — placar diverge entre RSSSF e ogol em Castanhal x Tiradentes-PA (1-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Fase preliminar / -: Tiradentes-PA tabela [9, 0, 4, 5, 7, 19] jogos [9, 0, 3, 6, 5, 17] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase preliminar / -: Izabelense tabela [9, 0, 2, 7, 9, 19] jogos [9, 0, 2, 7, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Abaeté tabela [7, 3, 2, 2, 14, 13] jogos [7, 3, 2, 2, 14, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo B: Ananindeua tabela [7, 2, 2, 3, 10, 12] jogos [7, 2, 3, 2, 10, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

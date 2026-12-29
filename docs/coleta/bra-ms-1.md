@@ -209,6 +209,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / Grupo E: Ivinhema AC tabela [2, 0, 1, 1, 2, 3] jogos [6, 0, 4, 2, 5, 7] — a tabela conta 2 jogos e as fontes trazem 6
 - tabela publicada x jogos — Segunda fase / Grupo D: Ponta Porã tabela [6, 1, 2, 3, 6, 8] jogos [6, 1, 3, 2, 6, 8] — há jogo do clube sem conferência no ogol
 - Fase classificatória / Grupo A: Moreninhas -3 ponto(s) (tabela da página: 4 pontos com 2 V e 1 E; punição ou bônus)
+- Fase classificatória: Moreninhas sem o ajuste de -3 (a página não fala em pontos e não há 2ª fonte)
 
 ### 2002
 
@@ -217,10 +218,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / Grupo E: Coxim tabela [4, 0, 3, 1, 4, 11] jogos [4, 0, 1, 3, 4, 11] — há jogo do clube sem conferência no ogol
 - Primeira fase / Grupo C: Moreninhas +1 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
 - Segunda fase / Grupo H: Ponta Porã -1 ponto(s) (tabela da página: 7 pontos com 2 V e 2 E; punição ou bônus)
+- Segunda fase: Ponta Porã sem o ajuste de -1 (a tabela do Grupo H da página tira 1 ponto sem nota; o Bola n@ Área dá 8 (4 J, 2-2-0), sem punição)
 
 ### 2003
 
 - Primeira fase: Pantanal -3 ponto(s) (tabela da página: 7 pontos com 3 V e 1 E; punição ou bônus)
+- Primeira fase: Pantanal sem o ajuste de -3 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2004
 
@@ -252,6 +255,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Corumbaense x Misto (2008-05-18): RSSSF 1-2, ogol 0-2; fica o da RSSSF
 - 1 placares corrigidos (placares_corrigidos.csv, ogol e Bola n@ Área (as duas dão 0-2; a página não dá os autores))
 - Primeira fase: Misto +2 ponto(s) (tabela da página: 19 pontos com 5 V e 2 E; punição ou bônus)
+- Primeira fase: Misto sem o ajuste de +2 (a tabela da página dá 2 pontos a mais sem nota; o Bola n@ Área dá 17 na 1ª fase e 46 no total, sem bônus)
 
 ### 2009
 
@@ -366,6 +370,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Novoperário 0-3 Dourados AC: RSSSF 2021-02-06, ogol 2021-03-06; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Três Lagoas-MS 3-4 Comercial-MS: RSSSF 2021-04-08, ogol 2021-03-26; fica a da RSSSF
 - Fase final: Costa Rica EC -3 ponto(s) (tabela da página: 22 pontos com 8 V e 1 E; punição ou bônus)
+- Fase final: Costa Rica EC sem o ajuste de -3 (a classificação geral da página fecha sem ajuste e a página não o explica)
 
 ### 2022
 

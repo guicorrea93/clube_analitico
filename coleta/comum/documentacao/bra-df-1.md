@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 71, de 1959 a 2026; sem nenhum jogo: 1964, 1964 Amador, 1965, 1965 Amador, 1966 Amador, 1968, 1969, 1983, 1985, 1990, 1991, 1992, 1993.
 - **Jogos:** 4103; **gols:** 10678; **gols com autor:** 3886 (36%); **cartões:** 0.
-- **Clubes:** 75; **artilheiros:** 58 temporadas com artilheiro (66 linhas, com empates).
+- **Clubes:** 75; **artilheiros:** 62 temporadas com artilheiro (71 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 32 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 916 linhas.
 - **No banco (`db/futebol.db`):** sim (71 edições, 4103 jogos).
@@ -213,9 +213,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1989: Guará 1
 - 1998: Gama 1
 - 1998: Guará 1
-- 2002: Candango EC -2
-- 2004: Sobradinho 3
-- 2007: Luziânia -3
 
 ## 7. Correções e decisões (com o motivo)
 

@@ -332,6 +332,14 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("rn2012.htm", [(r"(?m)^América([ \t]+)1-2([ \t]+)ABC[ \t]*$",
                      r"ABC\g<1>1-2\g<2>América  [mando e placar do ogol e da Bola n@ Área; a página dá América 1-2 ABC]",
                      "semifinal do 2º turno com os clubes trocados")]),
+    # 1943: "Alecrim 2-8 ABC [Match annulled and not replayed because Alecrim was later expelled from the league]": o jogo
+    # saía como anulado, mas a tabela da página conta a vitória do ABC (10 J, 12 pontos): vitória sem gols do ABC, com o
+    # placar de campo na nota (D-15; RC5-286)
+    ("rn1943.htm", [(r"(\[Aug 29\][ \t]+)Alecrim[ \t]+2-8[ \t]+ABC[ \t]+\[Match annulled and not replayed because Alecrim was "
+                     r"later expelled from the league\]",
+                     r"\1Alecrim  awd  ABC  [W.O.: victory awarded to ABC; placar de campo 2-8; o jogo não valeu e não "
+                     r"foi refeito: o Alecrim foi expulso da liga; a tabela da página conta a vitória do ABC]",
+                     "o jogo anulado que a tabela da página conta como vitória do ABC")]),
     # 2021: "8.Palmeira 7 3 1 3 9-11 -2 [2]" ("Had 12 points deducted"): o leitor de tabela perde o sinal dos pontos; a
     # punição vai na coluna entre J e V, como nas outras páginas com pontos perdidos (RC5-289)
     ("rn2021.htm", [(r"^(8\.Palmeira[ \t]+7)([ \t]+3[ \t]+1[ \t]+3[ \t]+9-11[ \t]+-2)\b", r"\1  -12\2",

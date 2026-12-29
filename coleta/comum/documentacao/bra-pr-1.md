@@ -5,9 +5,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 113, de 1915 a 2026.
-- **Jogos:** 14564; **gols:** 41677; **gols com autor:** 2496 (6%); **cartões:** 0.
+- **Jogos:** 14564; **gols:** 41672; **gols com autor:** 2496 (6%); **cartões:** 0.
 - **Clubes:** 144; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
-- **Classificação final:** 113 temporadas; **rodada a rodada:** 27 temporadas.
+- **Classificação final:** 113 temporadas; **rodada a rodada:** 24 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3105 linhas.
 - **No banco (`db/futebol.db`):** sim (113 edições, 14560 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
@@ -22,8 +22,8 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 196 tabelas fecham com os jogos e 189 divergem (cada divergência é explicada no relatório, na temporada).
-- Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1925, 1926, 1927, 1929, 1931, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2024, 2026.
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 193 tabelas fecham com os jogos e 192 divergem (cada divergência é explicada no relatório, na temporada).
+- Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1925, 1926, 1927, 1929, 1931, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2000, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2022, 2024, 2026.
 - Temporadas sem tabela para conferir: 1917, 1924, 1930, 1935, 1955, 1970, 1980, 1994, 1996.
 - Temporadas com menos jogos do que o ogol: 2014 (92 de 94).
 
@@ -240,7 +240,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956: Ferroviário-PR -1
 - 1963: Cambará 1
 - 1963: Platinense -1
-- 1972: Colorado-PR -1
 - 1976: Coritiba 2
 - 1976: Colorado-PR 1
 - 1979: Coritiba 1
