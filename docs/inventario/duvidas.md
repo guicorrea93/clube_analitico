@@ -2674,3 +2674,39 @@ Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvida
 - NGA: a Amachree Gold Cup de 1971 entrou como liga de divisão 1 em linha própria, porque a RSSSF a conta. Ela não tem unificação e o pacote nga-1 não a conta (https://www.rsssf.org/tablesn/nigchamp.html)
 - Para a frente da CAF: a Coupe de l'AOF (Coupe de l'Afrique Occidentale Française, clubes das colônias francesas da África Ocidental, anos 1940-1950) junta vários países de hoje e talvez não esteja na lista dela. Não a listei aqui
 - Fora do ar ou endereço errado: rsssf.org/tablesm/mali2000.html (404; as páginas antigas do Mali não foram tentadas); en.wikipedia.org/wiki/Malian_Super_Cup (404, a página não existe); fr.wikipedia.org/wiki/Supercoupe_de_Côte_d'Ivoire_de_football (404; usei fr.wikipedia.org/wiki/Super_Coupe_Félix_Houphouët-Boigny).
+
+### Revisão das dúvidas do bloco 1 da CAF (29/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `caf-bloco1-decisoes.md`, nesta pasta. O inventário foi de 4.047 para 4.053 competições, com 357 partes;
+o bloco 1 da CAF ficou com 250 competições e 5 partes.
+- **Saíram:** a Coupe de l'Excellence do Marrocos (base: exige 6 jogadores sub-23 em campo, como a Gibraltar Intermediate
+  League); o Coca-Cola Challenge de 1996 (fase de liga da copa da liga, agora na observação dela); a Sales House Cup
+  (repetida do Castle Challenge: os mesmos campeões de 1975 a 1985); a Mulford Cup de Lagos (copa de liga de cidade).
+- **Entraram:** a Professional Rhodesia and Nyasaland Football League e a Inter-Rhodesia Castle Cup (1961, da Federação
+  da Rodésia e Niassalândia, pais CAF); o Stanley Pool Championship, a Stanley Pool Cup e o Championnat de l'Est (Kivu e
+  Usumbura), da era belga e francesa, pais CAF; a Egyptian Second Division (1948-2022, extinta pela EFA em 2023; a Second
+  Division A passa a começar em 2023); o Championnat d'Algérie USFSA (1904 a ?); a Sam China Cup e a Osman Spice Works
+  Cup na África do Sul; a Coupe de la FEMAFOOT (Mali, 1999).
+- **Mantidas:** a African Football League (clubes pelo ranking da CAF por bloco regional, critério fixo da confederação,
+  como a CONCACAF Giants Cup); a CECAFA Nile Basin Cup (da CECAFA, vaga dos campeões das copas); a Coupe du Congo sem
+  parte (a RSSSF a conta como título nacional e também como copa de 1964 a 1997, e isso vai na observação); a Ligi ya
+  Muungano como linha própria de divisão 1, sem parte; as 8 ligas regionais do Mali e a do Distrito de Bamako como linhas
+  próprias, sem parte (o título de 1966-1979 só entre clubes de Bamako vai na observação); a Amachree Gold Cup de 1971
+  com divisão 1 (mata-mata que deu o título nacional); as três ligas da USFSA da Argélia separadas das Divisions d'Honneur;
+  a Nedbank Cup, a Carling Knockout Cup e o MTN 8 com o nome atual (não há nome neutro oficial).
+- **Renomeadas:** a Première Division (LMFA) do Marrocos virou Pré-Honneur (LMFA), como na RSSSF; o Castle Challenge,
+  Champion of Champions Challenge.
+- **Cortes de período e escopo:** as três copas provinciais sul-africanas (O'Reilly, Transvaal e Natal Challenge Cup) até
+  1958, a temporada anterior à copa nacional; a Natal Football League até 1968 (o último playoff de acesso à NFL); a
+  Currie Cup até 1990; a Khartoum League de 1951 a 1991 (depois está dentro das Sudan Local Leagues, que passam a divisão
+  3); a Lagos League passa a local e termina em 1970; as copas do Maghreb com os anos em que foram jogadas; a Coupe
+  d'Algérie colonial desde 1956.
+- **Bruto de outra etapa:** a observação do Campeonato Regional Hispanomarroquí (`esp.csv`) passou a dizer que ele fica só
+  em ESP (federação regional da espanhola, com vaga no Campeonato de España).
+- **Ficou ABERTA (1):** a Division Excellence des Ligues Régionales do Marrocos: falta uma fonte (lnfa.ma ou FRMF) com o
+  período em que ela foi o 5º nível ou mais alto; se houver, fica como nível histórico; se a liga regional teve três
+  divisões desde 1957, sai.
+- **Recados para os blocos 2 e 3:** as Castle Cups de cada Rodésia antes de 1962 e os campeonatos das colônias entram no
+  país de hoje (Zâmbia, Zimbábue, Malawi), e a Governors Cup de 1936 fica fora; o Congo não repete o Stanley Pool
+  Championship nem a Stanley Pool Cup, e o Burundi não repete o Championnat de l'Est (estão em `ang-cod.csv`, pais CAF).

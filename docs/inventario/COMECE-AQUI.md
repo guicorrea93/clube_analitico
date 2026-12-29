@@ -306,7 +306,8 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** Falta a revisão das dúvidas.
+**Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** No GitHub: 2055ab298. A revisão das dúvidas está descrita no fim deste
+bloco.
 - Frentes (workflow `docs/inventario/workflow-caf-bloco1.js`, 8 buscas e 1 conferência): as continentais e internacionais
   da CAF (com as regionais e as da era colonial: Championnat e Coupe d'Afrique du Nord, Coupe de l'A.O.F. e da A.E.F.);
   Egito e Sudão; Marrocos; Argélia e Tunísia; África do Sul; Tanzânia e Zanzibar; Angola e RD Congo; Mali, Costa do
@@ -325,8 +326,15 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as 122 dúvidas (105 das frentes, 10 da conferência e 7 de formato) em `duvidas.md`,
   "Etapa 6, CAF, bloco 1".
 
-**Próximo passo:** a revisão das dúvidas do bloco 1 da CAF (um revisor e um aplicador por frente, como na AFC); depois, o
-bloco 2 da CAF.
+- **Revisão das dúvidas (29/12, revisor e aplicador por frente):** decisões em `caf-bloco1-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 1 da CAF". Total: 4.053 competições e 357 partes; o bloco 1 ficou com 250
+  competições e 5 partes. Saíram a Coupe de l'Excellence (base), duas repetidas sul-africanas e a Mulford Cup (copa de
+  cidade); entraram as competições da Federação da Rodésia e Niassalândia (1961) e as da era belga no Stanley Pool e no
+  Kivu (pais CAF), a antiga 2ª divisão egípcia e outras. Ficou 1 ABERTA (a Division Excellence regional do Marrocos).
+
+**Próximo passo:** o bloco 2 da CAF, as posições 13 a 27 (Líbia, Congo, Zâmbia, Gana, Guiné, Mauritânia, Botsuana,
+Senegal, Camarões, Quênia, Uganda, Moçambique, Togo, Níger e Essuatíni), com os recados do fim da revisão do bloco 1 em
+`duvidas.md` (as Castle Cups das Rodésias; o Congo não repete o Stanley Pool); depois, o bloco 3 (28 a 54).
 
 **Etapa 5 (AFC) FECHADA em 29/12/2026.** Os 47 países e as continentais, em 3 blocos com revisão: 557 competições e 37
 partes (página `inventario-afc.html`, 1,7 MB). Total do inventário: 3.803 competições e 352 partes.
